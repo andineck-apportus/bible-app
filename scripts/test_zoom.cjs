@@ -3,7 +3,8 @@
 // Geprüft wird die Bedienung, nicht der Inhalt: Eintauchen und Auftauchen (Klick, Tasten, Trackpad, zwei Finger), seitwärts
 // (Pfeile, Wischen), Höhenmesser mit gemerkter Spur, Flug durch die Ebenen (Zufall, Verweise), Wort für Wort im Vers, Aufbau
 // schmal (Weg nach unten zuerst, ab Abschnitt der Bibeltext zuerst), Leiste unten und Blatt «Wo du bist», kein seitliches
-// Überlaufen, keine Skriptfehler, kein Hinweis auf KI oder Modelle in der Seite (AGENTS.md).
+// Überlaufen, keine Skriptfehler, kein Hinweis auf KI oder Modelle in der Seite (AGENTS.md); dazu die Regeln der Darstellung aus
+// docs/EBENEN-ZOOM.md (Titelgrösse nach Länge, kein leeres Band am Strukturbild, Themen und Pfad, Adressen, Kunst).
 // Grenzen: Chromium mit nachgestellten Berührungen; echte Geräte (iOS Safari, Android) und Bildschirmleser sind damit nicht geprüft.
 // Voraussetzung: python3 scripts/build_zoom.py (oder --schnell); Playwright (PLAYWRIGHT_MODULE=Pfad oder require('playwright')).
 //   node scripts/test_zoom.cjs                          Fassung neben der App (build/bible/zoom.html)
@@ -114,6 +115,31 @@ const watch = (page, errs) => {
     // Kapitel ohne Bibeltext nennt einen Ausweg
     await page.goto(URL + '#/GEN/1'); await rest(page, 1200);
     ok('Kapitel ohne Bibeltext nennt Bücher mit Text', await page.locator('.empty.more a').count() >= 10);
+    // Regeln der Darstellung (docs/EBENEN-ZOOM.md)
+    await page.goto(URL + '#/MRK/4/35'); await page.reload(); await page.waitForSelector('.ow'); await rest(page, 1200);
+    s = await state(page); ok('Adresse ohne Abschnittsanfang führt zum Vers', s.lv === '6' && await page.evaluate(() => document.querySelector('h1').textContent === 'Markus 4,35'), s);
+    await page.goto(URL + '#/MRK/4/99'); await rest(page, 1500);
+    s = await state(page); ok('Adresse mit unbekanntem Vers führt zum Kapitel', s.lv === '4', s);
+    const band = await page.evaluate(() => { const o = document.querySelector('.pic>svg'), t = o && o.querySelector('svg.ill-tile'), inner = t && t.querySelector('g>svg');
+      return inner ? {n: o.querySelectorAll('text.pn-n').length, vb: +o.getAttribute('viewBox').split(' ')[3], h: +t.getAttribute('height'), inner: +inner.getAttribute('height')} : null; });
+    ok('Strukturbild ohne leeres Band unter den Feldern', band && band.n === 0 && band.vb === band.h && Math.abs(band.h - band.inner) < 1, band);
+    await page.goto(URL + '#/LUK/2'); await rest(page, 1800);
+    const art = await page.evaluate(() => ({heads: [...document.querySelectorAll('#sec-kunst h3')].map(x => x.textContent), caps: [...document.querySelectorAll('#sec-kunst figcaption')].map(x => x.textContent).join(' ')}));
+    ok('Kunst: eine Überschrift je Textteil, keine Platzhalter', art.heads.length >= 2 && new Set(art.heads).size === art.heads.length && !/unknown/i.test(art.caps), art.heads);
+    await page.goto(URL + '#/MAT/5/1'); await rest(page, 2000);
+    const long = await page.evaluate(() => { const h = document.querySelector('h1'), rows = {};
+      document.querySelectorAll('.tab').forEach(t => { const y = Math.round(t.getBoundingClientRect().top); rows[y] = (rows[y] || 0) + 1; });
+      return {cls: h.className, size: parseFloat(getComputedStyle(h).fontSize), rows: Object.values(rows)}; });
+    await page.goto(URL + '#/MRK'); await rest(page, 1500);
+    const short = await page.evaluate(() => parseFloat(getComputedStyle(document.querySelector('h1')).fontSize));
+    ok('Lange Titel stehen kleiner', long.cls === 'h3' && long.size < short * .75, [long, short]);
+    ok('Themen in zwei Zeilen: keine Zeile mit einem einzelnen Thema', long.rows.length <= 2 && (long.rows.length < 2 || Math.min(...long.rows) >= 2), long.rows);
+    await page.goto(URL + '#/t/NT'); await rest(page, 1500);
+    const mm = await page.evaluate(() => { const g = document.querySelector('.boxes'); return {mm: !!g.dataset.mm, lines: +g.dataset.lines}; });
+    ok('Boxen: Vorschau der übernächsten Ebene nur, wo auch der Satz Platz hat', mm.lines >= 1, mm);
+    await page.setViewportSize({width: 1024, height: 700}); await page.goto(URL + '#/MAT/5/1/3'); await rest(page, 1800);
+    const cut = await page.evaluate(() => { const p = document.querySelector('#path'); return {cut: p.classList.contains('cut'), left: p.scrollLeft, over: p.scrollWidth > p.clientWidth}; });
+    ok('Pfad bei wenig Platz: das Ende bleibt sichtbar, der Anfang läuft aus', cut.over && cut.left > 0 && cut.cut, cut);
     ok('Breit ohne Skriptfehler und ohne fehlende Dateien', !errs.length, [...new Set(errs)].slice(0, 4));
     await ctx.close();
   }
@@ -196,5 +222,5 @@ const watch = (page, errs) => {
   await browser.close(); srv.close();
   if (fails.length) { console.log(fails.map(x => 'FEHLER: ' + x).join('\n')); process.exit(1); }
   console.log(`PASS: Ebenen-Zoom bedient (${passed} Prüfungen): Eintauchen und Auftauchen mit Klick, Tasten, Trackpad und zwei Fingern, seitwärts mit Pfeilen und Wischen, ` +
-    'Höhenmesser mit Spur, Flug, Wort für Wort, Aufbau schmal, Leiste unten, Blatt, kein Überlaufen, keine Skriptfehler. Nicht geprüft: echte Geräte, Bildschirmleser.');
+    'Höhenmesser mit Spur, Flug, Wort für Wort, Aufbau schmal, Leiste unten, Blatt, Regeln der Darstellung, kein Überlaufen, keine Skriptfehler. Nicht geprüft: echte Geräte, Bildschirmleser.');
 })().catch(e => { console.log('FEHLER: Abbruch: ' + String(e.message).split('\n').slice(0, 3).join(' / ')); process.exit(1); });

@@ -90,6 +90,7 @@ h1,h2,h3,p{margin:0}
 .brand svg{width:18px;height:19px}
 .path{flex:1;min-width:0}
 .path ol{display:flex;list-style:none;margin:0;padding:0;white-space:nowrap;overflow-x:auto;scrollbar-width:none}
+.path ol.cut{-webkit-mask-image:linear-gradient(90deg,transparent,#000 34px);mask-image:linear-gradient(90deg,transparent,#000 34px)}
 .path li{display:flex;align-items:center}
 .path li::before{content:"";width:6px;height:6px;border:solid var(--ink2);border-width:1.5px 1.5px 0 0;transform:rotate(45deg);margin:0 13px 0 4px;opacity:.6}
 .path a,.path span{display:inline-flex;align-items:center;gap:7px;padding:8px 0;color:var(--ink2);text-decoration:none}
@@ -168,6 +169,8 @@ span.pg{opacity:.3}
 .frame{display:flex;flex-direction:column;border-radius:16px;background:var(--paper);box-shadow:0 0 0 1px color-mix(in srgb,var(--m) 45%,var(--line))}
 .head{flex:none;padding:18px 16px 15px;border-radius:16px 16px 0 0;background:var(--t)}
 h1{font:600 clamp(27px,8.2vw,38px)/1.1 var(--serif);letter-spacing:-.012em;text-wrap:balance}
+h1.h2{font-size:clamp(24px,7vw,32px);line-height:1.13}
+h1.h3{font-size:clamp(22px,6.1vw,27px);line-height:1.17;letter-spacing:-.008em}
 h1:focus-visible{outline:0}
 .sub{margin-top:7px;font-size:15px;line-height:1.4;color:var(--s)}
 .panes{padding:0 16px 22px}
@@ -319,6 +322,7 @@ html[data-full] .panel p,html[data-full] .panel ol,html[data-full] .panel ul,htm
 .art figure{margin:0}
 .art img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:6px;background:var(--fill)}
 .art figcaption{margin-top:7px;font-size:13.5px;line-height:1.45;color:var(--ink2)}
+.art figcaption b,.art figcaption a,.art figcaption span{display:block}
 .art figcaption b{font-weight:600;color:var(--ink)}
 .art figcaption a{color:inherit}
 .panel .open{max-width:36em}
@@ -533,9 +537,13 @@ html[data-lv="0"] .dk-up{background:none}
   .frame{flex:1;min-height:0;border-radius:18px}
   .head{padding:22px clamp(20px,3vw,38px) 19px;border-radius:18px 18px 0 0}
   h1{font-size:clamp(30px,3.5vw,50px);line-height:1.08;letter-spacing:-.016em}
+  h1.h2{font-size:clamp(27px,2.9vw,41px);line-height:1.1}
+  h1.h3{font-size:clamp(24px,2.35vw,33px);line-height:1.14;letter-spacing:-.012em}
   .panes{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-rows:minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:stretch;padding:0 clamp(20px,3vw,38px)}
   .info{margin:0;overflow-y:auto;scrollbar-width:thin;padding:0 10px 28px 0}
-  .tabs{top:0;z-index:1;flex-wrap:wrap;row-gap:8px;overflow:visible;margin:0 0 24px;padding:20px 0 0}
+  /* Breit bleiben alle Themen sichtbar: reicht eine Zeile nicht, verteilen sie sich gleichmässig auf zwei (kein einzelnes Thema allein) */
+  .tabs{top:0;z-index:1;display:block;text-wrap:balance;word-spacing:14px;overflow:visible;margin:0 0 24px;padding:12px 0 0}   /* Abstand als Wortabstand: am Zeilenende zählt er nicht */
+  .tab{display:inline-block;padding-top:8px;word-spacing:normal}
   .info>.panel:first-child{padding-top:24px}
   .down{display:flex;flex-direction:column;min-height:0;padding:22px 0 26px clamp(24px,3.2vw,46px);border-left:1px solid var(--line)}
   .panes:not(.text) .down{clip-path:inset(-40px 0 -40px -40px)}   /* was beim Zugleiten rechts übersteht, ist weg; der Griff links bleibt sichtbar */
@@ -643,7 +651,10 @@ function parse(hash){   // beide Schreibweisen: #/MRK/3/20/24 und #MRK-3-20-24 (
   if(p[0]==='g'&&GROUP[p.slice(1).join('-')])return {lv:2,g:p.slice(1).join('-')};
   const b=BOOK[p[0]];if(!b)return {lv:0};
   const ch=+p[1];if(!(ch>=1&&ch<=b.chapters))return {lv:3,book:b.code};
-  const sec=p[2]&&secsOf(b.code,ch).find(s=>s.v0===+p[2]);if(!sec)return {lv:4,book:b.code,ch};
+  const sec=p[2]&&secsOf(b.code,ch).find(s=>s.v0===+p[2]);
+  if(!sec){   // kein Abschnittsanfang: die Zahl meint den Vers (#/MRK/4/35 führt zu Markus 4,35), sonst das Kapitel
+    const k={c:ch,v:+p[2]},s=p[2]&&!p[3]&&secAt(b.code,k.c,k.v);
+    return s&&versesOf(s).some(x=>x.c===k.c&&x.v===k.v)?verseRoute(s,k):{lv:4,book:b.code,ch};}
   const r={lv:5,book:b.code,ch,sec};
   if(!p[3])return r;
   const [x,y]=p[4]?[+p[3],+p[4]]:p[3].split('.').map(Number),vv=y?{c:x,v:y}:{c:ch,v:x};
@@ -750,6 +761,34 @@ function pictures(r){
   return own?[own]:r.lv===5?r.sec.parts.map(p=>one(p.id)).filter(Boolean):[];
 }
 const picture=r=>pictures(r)[0]||null;
+// Titelgrösse nach Länge: Buch, Kapitel und Vers sind kurz und stehen gross; Abschnittstitel sind oft ganze Zeilen und stehen ein oder zwei Stufen kleiner
+const hSize=t=>t.length>52?' class="h3"':t.length>28?' class="h2"':'';
+// Leeres Stichwortband: Strukturbilder tragen ihre Worte in den Feldern, das Band unter der Kachel bleibt leer. Dann entfallen
+// Nummer und Kreis samt der Fläche des Bands: die Kachel wird um das Band kürzer, und die Reihen darunter rücken nach.
+function trimBands(root){
+  root.querySelectorAll('.pic>svg').forEach(outer=>{
+    const tiles=[...outer.children].filter(t=>t.matches('svg.ill-tile')).map(t=>({t,y:+t.getAttribute('y'),h:+t.getAttribute('height')}));
+    let cut=false;
+    for(const {t,h} of tiles){
+      const n=t.querySelector('text.pn-n'),c=n&&n.previousElementSibling,de=n&&n.nextElementSibling;
+      if(!c||c.tagName!=='circle'||!de||!de.matches('text.lw-de')||de.textContent.trim())continue;
+      const ty=+((n.parentNode.getAttribute('transform')||'').match(/translate\(0 ([-\d.]+)\)/)||[0,0])[1];
+      const top=Math.round((2*(+c.getAttribute('cy')+ty)-h)*10)/10;   // Oberkante des Bands: der Kreis sitzt in dessen Mitte
+      if(!(top>0&&top<h))continue;
+      const gsw=de.nextElementSibling;[c,n,de,gsw&&gsw.matches('text.lw')?gsw:null].forEach(e=>e&&e.remove());
+      t.setAttribute('height',top);t.setAttribute('viewBox',`0 0 ${t.getAttribute('width')} ${top}`);
+      const clip=t.querySelector('clipPath rect');if(clip)clip.setAttribute('height',top);
+      cut=true;
+    }
+    if(!cut)return;
+    let shift=0;   // Kacheln mit gleichem y bilden eine Reihe; jede Reihe ist so hoch wie ihre höchste Kachel
+    for(const y of [...new Set(tiles.map(o=>o.y))].sort((a,b)=>a-b)){const row=tiles.filter(o=>o.y===y);
+      row.forEach(o=>o.t.setAttribute('y',Math.round((y-shift)*10)/10));
+      shift+=Math.max(...row.map(o=>o.h))-Math.max(...row.map(o=>+o.t.getAttribute('height')));}
+    const vb=(outer.getAttribute('viewBox')||'').split(/\s+/).map(Number);
+    if(vb.length===4){vb[3]=Math.round((vb[3]-shift)*10)/10;outer.setAttribute('viewBox',vb.join(' '));}
+  });
+}
 // Fassung ohne einzelne Bilddateien: die Bilder des Bildlexikons (fig/<Prüfsumme>.webp in Strukturbildern und Kapitelkacheln) kommen
 // gebündelt als Pakete f/<n>; fehlt ein Bündel noch, steht ein leeres Bild da, und die Seite zeichnet neu, sobald es geladen ist.
 const BLANK='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
@@ -863,8 +902,8 @@ function fit(){
     else if(h>=210&&w>=190){pic='col';ph=Math.round(Math.min(w*.62,h*.46));}
     else if(h>=44&&w>=64)pic='tile';
   }
-  // Vorschau der übernächsten Ebene: nur wo unter Name und einem Satz noch Platz bleibt
-  const mmH=cur.lv===0?12+5*21:20,mm=(size==='xl'||size==='l')&&pic!=='tile'&&h-ph-2*pad-head-mmH>=(cur.lv===0?line:0);
+  // Vorschau der übernächsten Ebene: nur wo unter dem Namen und einer Zeile des Satzes noch Platz bleibt (der Satz geht vor)
+  const mmH=cur.lv===0?12+5*21:20,mm=(size==='xl'||size==='l')&&pic!=='tile'&&h-ph-2*pad-head-mmH>=line;
   const lines=Math.floor((h-ph-2*pad-head-(mm?mmH:0))/line);
   g.style.cssText=`grid-template-columns:repeat(${c},minmax(0,1fr));grid-auto-rows:${h}px;gap:${gap}px;--lines:${Math.max(1,lines)};--pw:${pw}px;--ph:${ph}px`;
   g.dataset.size=size;g.dataset.pic=pic;
@@ -1101,7 +1140,7 @@ function unclutter(map){
     g.style.transform=`translate(calc(-50% + ${ok.dx}px),calc(-50% + ${ok.dy}px))`;taken.push(ok.q);
   }
 }
-// In der Kunst: Werke zu den Szenen, die in diesem Kapitel oder Abschnitt beginnen; je Szene der Teil des Texts als Überschrift
+// In der Kunst: Werke zu den Szenen, die in diesem Kapitel oder Abschnitt beginnen; der Teil des Texts als Überschrift
 function artHtml(r){
   const n=(c,v)=>c*1000+v,c0=r.lv===4?r.ch:r.sec.c0,v0=r.lv===4?1:r.sec.v0,c1=r.lv===4?r.ch:r.sec.c1,v1=r.lv===4?999:r.sec.v1;
   const hits=[];
@@ -1112,11 +1151,18 @@ function artHtml(r){
   const partAt=p=>{const s=secAt(r.book,p.c,p.v);if(!s)return null;
     return (s.parts.length>1?s.parts:[s]).find(x=>{const [a,z]=x.range.split('-'),q=pt(a),e=pt(z||a);return n(p.c,p.v)>=n(q.c,q.v)&&n(p.c,p.v)<=n(e.c,e.v);})||s;};
   const per=r.lv===4?2:3;
-  return hits.map(({sz,p})=>{const part=partAt(p),s=secAt(r.book,p.c,p.v),to=s&&verseRoute(s,{c:p.c,v:p.v});
+  // Eine Überschrift je Teil des Texts: Szenen, die im selben Teil beginnen, stehen zusammen (die Überschrift führt zum ersten Vers)
+  const groups=[];
+  for(const {sz,p} of hits){const part=partAt(p),last=groups[groups.length-1];
+    if(part&&last&&last.part===part)last.werke.push(...sz.werke.slice(0,per));else groups.push({part,p,werke:sz.werke.slice(0,per)});}
+  // Angaben des Museums unverändert; Platzhalter ohne Aussage («Date unknown», «Unknown artist») entfallen, «c.» heisst «um»
+  const who=k=>!k||/^unknown/i.test(k)?'Unbekannt':k,when=j=>/unknown/i.test(j||'')?'':(j||'').replace(/\bc\.\s*/g,'um ');
+  return groups.map(({part,p,werke})=>{const s=secAt(r.book,p.c,p.v),to=s&&verseRoute(s,{c:p.c,v:p.v});
     const head=part?esc(part.title):esc(refText(`${r.book}.${p.c}.${p.v}`));
-    return `<h3>${to?`<a href="${href(to)}">${head}</a>`:head}</h3><div class="art">${sz.werke.slice(0,per).map(w=>
-      `<figure><img src="${esc(w.img)}" alt="${esc((part?part.title+' – ':'')+(w.k||'unbekannt'))}" loading="lazy" referrerpolicy="no-referrer">`+
-      `<figcaption><b>${esc(w.k||'Unbekannt')}</b>${w.j?` · ${esc(w.j)}`:''}<br><a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.t)}</a></figcaption></figure>`).join('')}</div>`;}).join('')+
+    return `<h3>${to?`<a href="${href(to)}">${head}</a>`:head}</h3><div class="art">${werke.map(w=>
+      `<figure><img src="${esc(w.img)}" alt="${esc((part?part.title+' – ':'')+who(w.k))}" loading="lazy" referrerpolicy="no-referrer">`+
+      `<figcaption><b>${esc(who(w.k))}</b><a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.t)}</a>`+
+      `${when(w.j)?`<span>${esc(when(w.j))}</span>`:''}</figcaption></figure>`).join('')}</div>`;}).join('')+
     `<p class="note">Werke aus dem Art Institute of Chicago, gemeinfrei (Bilder CC0), nach dem Werktitel ausgewählt.</p>`;
 }
 // Karte im Kapitel und Abschnitt: Orte der Verse (OpenBible.info, scripts/zoom_orte.py) auf einem Ausschnitt der Grundkarte
@@ -1283,13 +1329,15 @@ function setFull(on){   // Vollbild an oder aus: nur das Attribut wechseln, die 
   document.documentElement.toggleAttribute('data-full',on);gripText(g);
   if(!on)setTimeout(fit,calm.matches?0:560);   // Boxen an die wieder offene Spalte anpassen, bevor sie einblenden
 }
+const pathCut=()=>{const p=$('#path');p.classList.toggle('cut',p.scrollLeft>1);};
+$('#path').addEventListener('scroll',pathCut,{passive:true});addEventListener('resize',pathCut);
 function paint(){
   const r=cur,stage=$('#stage'),root=document.documentElement;
   need(r).forEach(load);
   root.dataset.lv=r.lv;
   $('#path').innerHTML=chain(r).slice(1).map((x,i,a)=>{const inner=`<i style="--c:var(--b${x.lv})"></i>${esc(crumb(x))}`;
     return i===a.length-1?`<li><span aria-current="page">${inner}</span></li>`:`<li><a href="${href(x)}">${inner}</a></li>`;}).join('');
-  $('#path').scrollLeft=1e6;   // schmale Fenster: das Ende des Pfads (hier bin ich) bleibt sichtbar
+  $('#path').scrollLeft=1e6;pathCut();   // schmale Fenster: das Ende des Pfads (hier bin ich) bleibt sichtbar, der Anfang läuft weich aus
   const again=painted===href(r),kept=again&&$('.info')?$('.info').scrollTop:0;   // Neuzeichnen nach dem Laden eines Pakets: Leseposition halten
   if(!again){jumped=null;visit(r);keepTrail(r);}
   const T=tabs(r),ts=T.list,up=parent(r);
@@ -1304,19 +1352,19 @@ function paint(){
   const ringH=up?`<div class="ring-h"><a class="riser" href="${href(up)}" title="Auftauchen (Taste −)" aria-label="Auftauchen: ${esc(title(up))}">${ICON.up}<span>${esc(title(up))}</span></a>`+
     `<span class="pager">${pg(sibling(r,-1),-1)}<span class="pos">${at+1} von ${sibs.length}</span>${pg(sibling(r,1),1)}</span></div>`:'';
   const info=`<section class="info" aria-label="Zu dieser Ebene">`+(ts.length>1?`<nav class="tabs" aria-label="Themen dieser Ebene">${ts.map((t,i)=>
-      `<button class="tab" type="button" data-sec="${t[0]}" aria-controls="sec-${t[0]}"${i?'':' aria-current="true"'}>${t[1]}</button>`).join('')}</nav>`:'')+
+      `<button class="tab" type="button" data-sec="${t[0]}" aria-controls="sec-${t[0]}"${i?'':' aria-current="true"'}>${t[1]}</button>`).join(' ')}</nav>`:'')+
     `<div class="panel">${ts.map((t,i)=>`<section class="sec" id="sec-${t[0]}" aria-label="${t[1]}">${i?`<h2 class="sec-h">${t[1]}</h2>`:''}${t[2]}</section>`).join('')}</div></section>`;
   const dn=`<section class="down" aria-label="${text?'Bibeltext':'Ebene darunter'}">${grip}${down(r)}</section>`;
   const top=T.top?`<section class="top">${T.top}</section>`:'';
-  stage.innerHTML=figFix((up?`<div class="ring">${ringH}`:'')+`<article class="frame"><header class="head"><h1 tabindex="-1">${esc(title(r))}</h1>${subline(r)?`<p class="sub">${esc(subline(r))}</p>`:''}</header>`+
+  stage.innerHTML=figFix((up?`<div class="ring">${ringH}`:'')+`<article class="frame"><header class="head"><h1 tabindex="-1"${hSize(title(r))}>${esc(title(r))}</h1>${subline(r)?`<p class="sub">${esc(subline(r))}</p>`:''}</header>`+
     `<div class="panes${text?' text':''}">${wide.matches?info+dn:text?dn+info:top+dn+info}</div></article>`+(up?'</div>':''));
   if($('.grip'))gripText($('.grip'));
   if(again&&$('.info'))$('.info').scrollTop=kept;
   painted=href(r);spy();
   stage.querySelectorAll('.map.ort').forEach(unclutter);
   linkHints(stage,r);
+  trimBands(stage);
   fit();
-  stage.querySelectorAll('.pic g>text.lw-de:empty').forEach(x=>{if(x.parentNode.querySelector(':scope>circle'))x.parentNode.remove();});
   railAt=extent(r);peek=false;const sel=$('#rail .sel'),first=!sel.dataset.on;
   sel.classList.remove('fast');
   if(first)sel.style.transition='none';   // beim ersten Zeichnen steht der Rahmen gleich richtig, erst danach wandert er

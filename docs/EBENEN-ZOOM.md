@@ -61,6 +61,18 @@ Allgemeine Regeln, nicht Einzelfälle ([AGENTS.md](../AGENTS.md), Entscheid 2026
    Kein Hinweis auf KI oder Modelle in der Seite. *Prüfung: Text der Ebene Bibel; einmalig alle 158 ausgearbeiteten Seiten.*
 10. **Nichts läuft seitlich über**, hell und dunkel sind gleich sorgfältig, «Bewegung reduzieren» schaltet alle Übergänge ab.
     *Prüfung: Breite der Seite auf fünf Ebenen.*
+11. **Der Platz gehört dem Inhalt.** Titel stehen nach ihrer Länge in drei Grössen (bis 28 Zeichen gross, bis 52 mittel,
+    darüber klein): Buch, Kapitel und Vers sind kurz, Abschnittstitel oft eine ganze Zeile. In den Boxen geht der Satz der
+    Vorschau vor: die Zellen der übernächsten Ebene kommen erst dazu, wenn auch eine Zeile des Satzes Platz hat. Ein
+    Strukturbild ohne Stichwort trägt kein leeres Band. *Prüfung: Titelgrösse, Höhe des Bilds, Boxen.*
+12. **Breit bleiben alle Themen sichtbar.** Reicht eine Zeile nicht, verteilen sie sich gleichmässig auf zwei, kein Thema
+    steht allein; schmal lässt sich die Zeile seitwärts schieben. Der Pfad zeigt immer sein Ende («hier bin ich») und läuft
+    am Anfang weich aus. *Prüfung: Zeilen der Themen, Pfad bei 1024 px.*
+13. **Jede Adresse führt irgendwohin.** `#/MRK/4/35` trifft keinen Abschnittsanfang und führt zum Vers; was es nicht gibt,
+    führt zur nächsten Ebene darüber, die es gibt. *Prüfung: zwei Adressen.*
+14. **Angaben fremder Quellen bleiben, wie die Quelle sie gibt** (Werktitel, Zuschreibung, Datierung des Museums);
+    Platzhalter ohne Aussage («Date unknown», «Unknown artist») entfallen. Was zum selben Teil des Texts gehört, steht unter
+    einer Überschrift. *Prüfung: Kunst in Lukas 2.*
 
 ## Entscheidprotokoll (2026-12-06, selbständig, nicht bestätigt)
 
@@ -84,10 +96,14 @@ Allgemeine Regeln, nicht Einzelfälle ([AGENTS.md](../AGENTS.md), Entscheid 2026
 | 16 | In «Herkunft» steht bei der eigenen Übersetzung «Arbeitsübersetzung im Entwurf, noch nicht fachlich geprüft» statt «KI-Entwurf». Der Bau prüft, dass der Datensatz `draft` ist und keine fachliche Prüfung nennt. Beim Teil «Kunst» ist der falsche Satz «Die Bilder kommen beim Lesen vom Museum» entfernt (sie liegen bei der Seite). | AGENTS.md: keine Hinweise auf KI oder Modelle in der App; nichts behaupten, was nicht stimmt. | – |
 | 17 | `LIZENZEN.md` nachgeführt: Literata, dazu Lionels Bilder des Art Institute of Chicago und die Videoliste von BibleProject, die noch fehlten. | AGENTS.md: jede Fremddatei aufführen. | – |
 | 18 | `scripts/build_zoom.py`: `--schnell` baut nur die Seite (Daten vom letzten vollen Lauf); zweite, eigenständige Fassung `build/zoom-artefakt/` für die Vorschau als Claude-Artefakt (Seite ohne Dokumentgerüst, Pakete als Text, Bilder des Bildlexikons in 33 Bündeln, Adressen wie `#MRK-3-20`, Videos nur als Link). Buchpakete fragt die Seite nur noch für Bücher mit Bibeltext an. | Der volle Bau dauert Minuten; an der Vorlage arbeiten braucht Sekunden. Andi arbeitet auch nur vom Smartphone: ohne Vorschau sieht er den Branch nicht. Der Host lässt höchstens 511 Dateien, 16 MB je Datei und nur einfache Adressen zu. | Vorschau über das Artefakt der App (würde es überschreiben). |
-| 19 | Prüfung `scripts/test_zoom.cjs` (52 Prüfungen, beide Fassungen). Nicht im Workflow `deploy.yml`, weil dieser die Seite gar nicht baut. | Bedienung soll sich maschinell prüfen lassen. | – |
+| 19 | Prüfung `scripts/test_zoom.cjs` (60 Prüfungen, beide Fassungen). Nicht im Workflow `deploy.yml`, weil dieser die Seite gar nicht baut. | Bedienung soll sich maschinell prüfen lassen. | – |
 | 20 | Kein Eintrag im `CHANGELOG.md` und keine Versionsnummer, solange der Branch nicht nach `main` geht. | Versionsnummern laufen auf `main`; ein Eintrag hier gäbe beim Zusammenführen einen Konflikt. | – |
 | 21 | Hell und dunkel folgen dem System; ein Rahmen um die Seite kann die Wahl mit `data-theme` setzen. Kein eigener Schalter. | Wie bei Lionel; der Host der Vorschau setzt die Wahl selbst. | Schalter in der Seite. |
 | 22 | Bewusst nicht gebaut: Ton und Vibration, Punkte und Serien, Züritüütsch (die Seite lädt wie bei Lionel nur Hochdeutsch), Volltextsuche, Lernmodus. | Auftrag war die Bedienung und das Aussehen; diese Teile gibt es in der App oder sie brauchen eigene Entscheide. | – |
+| 23 | Durchsicht aller Ebenen als Bildschirmfotos vor der Vorschau; was auffiel, als Regel 11 bis 14 gefasst statt einzeln geflickt: Titelgrösse nach Länge (der längste Abschnittstitel hat 89 Zeichen und füllte schmal sechs Zeilen), Satz vor Vorschau in den Boxen (bei fünf Boxen in 1440 × 900 stand nur der Name), leeres Stichwortband weg (625 Strukturbilder trugen unten einen leeren Streifen, 617 mit einer Kachel und 8 mit mehreren; dort rücken die Reihen nach). | AGENTS.md: allgemeine Regeln statt Einzelkorrekturen. | Den Abschnittstitel der Bergpredigt kürzen (Inhalt, nicht Darstellung). |
+| 24 | Themen breit gleichmässig auf zwei Zeilen (`text-wrap: balance`, Abstand als Wortabstand); der Pfad läuft am Anfang weich aus, wenn er nicht ganz Platz hat. | Sieben Themen brachen so um, dass «Fragen» allein stand; der Pfad war links hart abgeschnitten. | Breit eine Zeile zum Schieben (Themen ausserhalb wären mit der Maus kaum zu finden). |
+| 25 | Adressen nach Regel 13: Die dritte Zahl meint zuerst den Abschnittsanfang (Lionels Schreibweise bleibt), sonst den Vers. | Von Hand geschriebene oder geteilte Adressen wie `#MRK-4-35` landeten still im Kapitel. | Fehlerseite. |
+| 26 | Kunst nach Regel 14: eine Überschrift je Teil des Texts (in Lukas 2 stand «Die Geburt Jesu» dreimal untereinander), Legende in drei Zeilen (Zuschreibung, Werktitel als Link zum Museum, Datierung), «c.» einheitlich als «um». Die englischen Werktitel und Zuschreibungen des Museums bleiben unübersetzt. | Lesbarkeit; AGENTS.md: vorhandene Metadaten nicht stillschweigend umschreiben. | Zuschreibungen übersetzen («After», «Circle of», «Master of the …»: nicht mechanisch möglich). |
 
 ### Farben (hell / dunkel: kräftig, mittel, Fläche, Fläche betont)
 
@@ -112,7 +128,8 @@ Bild, Zusammenfassung, Kernanalyse, Hintergrund, Zeit, Karte, Kunst, Video, Deut
 alle seine Daten (`videos.json`, `orte.json`, `kunst.json`).
 
 Geändert: Farben und Schrift; Ring mit Namen; Höhenmesser; Aufbau schmal; Gesten; Verweise (Entscheid 10); Verse als Text
-(Entscheid 14); Vers Wort für Wort (Entscheid 13); der Hinweis in «Herkunft» (Entscheid 16); Pakete nur für Bücher mit Text.
+(Entscheid 14); Vers Wort für Wort (Entscheid 13); der Hinweis in «Herkunft» (Entscheid 16); Pakete nur für Bücher mit Text;
+Titelgrösse, Boxen, Stichwortband, Themen, Pfad, Adressen und Kunst nach den Regeln 11 bis 14 (Entscheide 23 bis 26).
 
 Einordnung nach [LESEN-UND-VERTIEFEN.md](LESEN-UND-VERTIEFEN.md): Der Prototyp hat kein Versblatt und kein Blatt «Vertiefen».
 Was dort im Versblatt steht (Urtext Wort für Wort, Übersetzungsentscheide, Lesarten, Querverweise), steht hier auf der Ebene
@@ -131,8 +148,8 @@ ZOOM_FASSUNG=artefakt node scripts/test_zoom.cjs   # eigenständige Fassung
 
 ## Grenzen
 
-- Geprüft in Chromium mit nachgestellten Berührungen, hell in den Grössen 360 × 640, 390 × 844, 834 × 1112, 1024 × 768 und
-  1440 × 900, dunkel in 390 × 844 und 1440 × 900 (angesehen als Bildschirmfotos). **Nicht geprüft:** echte Geräte, iOS Safari, Android, Firefox, Bildschirmleser, langsame Netze.
+- Geprüft in Chromium mit nachgestellten Berührungen, hell in den Grössen 360 × 640, 390 × 844, 834 × 1112, 1024 × 700,
+  1024 × 768, 1280 × 720, 1440 × 900 und 1440 × 1000, dunkel in 390 × 844 und 1440 × 900 (angesehen als Bildschirmfotos). **Nicht geprüft:** echte Geräte, iOS Safari, Android, Firefox, Bildschirmleser, langsame Netze.
   Die Gesten für Safari (eigene `gesture`-Ereignisse) sind nach der Dokumentation geschrieben, nicht ausprobiert.
 - Der Zoom-Übergang braucht View Transitions (Chrome, Edge, Safari ab 18); sonst wechselt die Ebene ohne Bewegung.
 - Das Übersichtspaket der App ist gross (rund 7 MB); auf dem Smartphone kommen Bilder der oberen Ebenen deshalb verzögert.
