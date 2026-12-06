@@ -22,7 +22,7 @@ Zwei Fassungen:
                           nur einfache Adressen durchreichen (Vorschau als Claude-Artefakt): Seite ohne Dokumentgerüst
                           (index.html), Pakete als gzip in Base64 (.gz.txt), Bilder des Bildlexikons gebündelt (f/<n>.gz.txt, rund
                           eine halbe Million Bytes je Bündel, in der Reihenfolge ihres ersten Vorkommens), Adressen wie #MRK-3-20,
-                          Videos nur als Link.
+                          Videos nur als Link, die Schrift zusätzlich in der Seite selbst (falls Dateien daneben nicht laden).
 """
 import base64
 import gzip
@@ -164,6 +164,17 @@ else:
 t = seite.replace("/*__BUILD__*/null", dump({"ext": ".gz.txt", "plain": True, "figs": figs, "embed": False}))
 # ohne Dokumentgerüst (der Host setzt es selbst): Titel als Name der Seite, Stil, Inhalt
 stil = re.search(r"<style>.*?</style>", t, re.S).group(0)
+
+
+def mit_schrift(m):
+    """Schrift doppelt: zuerst die Datei neben der Seite, dann dieselbe Schrift in der Seite selbst. Der Browser nimmt die erste
+    Quelle, die lädt; lässt ein Host Schriftdateien neben der Seite nicht zu, bleibt die Seite trotzdem in Literata."""
+    daten = base64.b64encode((ROOT / "app/zoom/fonts" / m.group(1)).read_bytes()).decode()
+    return f'{m.group(0)},url(data:font/woff2;base64,{daten}) format("woff2")'
+
+
+stil, schriften = re.subn(r'url\(fonts/([a-z-]+\.woff2)\) format\("woff2"\)', mit_schrift, stil)
+assert schriften == 4, f"vier Schriftdateien erwartet, {schriften} gefunden"
 inhalt = re.search(r"<body>\n(.*)</body>", t, re.S).group(1)
 (art / "index.html").write_text(f"<title>Atmo Bible Eintauchen</title>\n{stil}\n{inhalt}", encoding="utf-8")
 dateien = [f for f in art.rglob("*") if f.is_file() and f.name != "index.json"]

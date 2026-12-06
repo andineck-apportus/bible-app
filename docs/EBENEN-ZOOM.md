@@ -146,6 +146,13 @@ node scripts/test_zoom.cjs                    # Fassung neben der App
 ZOOM_FASSUNG=artefakt node scripts/test_zoom.cjs   # eigenständige Fassung
 ```
 
+Vorschau zum Antippen (eigenständige Fassung als Claude-Artefakt, veröffentlicht am 2026-12-06 vom Stand dieses Branchs):
+<https://claude.ai/artifact/RufCPP3J4RgQdeXpYkqcWE>. Sie gehört Andi und ist privat, bis er sie über «Teilen» freigibt; das
+Artefakt der App (Version 133) ist davon unberührt. Neu veröffentlichen: `build/zoom-artefakt/index.html` mit `b/`, `l/de/`,
+`fonts/` und `f/*.gz.txt` in einem Schritt (63 Dateien, 57 MB), `kunst/` in einem zweiten (133 Dateien), weil ein Schritt
+höchstens 64 MB fasst; aus einer anderen Sitzung mit der Adresse des Artefakts, sonst entsteht ein neues. `f/index.json` ist
+nur das Verzeichnis für den Bau und wird nicht veröffentlicht.
+
 ## Grenzen
 
 - Geprüft in Chromium mit nachgestellten Berührungen, hell in den Grössen 360 × 640, 390 × 844, 834 × 1112, 1024 × 700,
@@ -153,7 +160,10 @@ ZOOM_FASSUNG=artefakt node scripts/test_zoom.cjs   # eigenständige Fassung
   Die Gesten für Safari (eigene `gesture`-Ereignisse) sind nach der Dokumentation geschrieben, nicht ausprobiert.
 - Der Zoom-Übergang braucht View Transitions (Chrome, Edge, Safari ab 18); sonst wechselt die Ebene ohne Bewegung.
 - Das Übersichtspaket der App ist gross (rund 7 MB); auf dem Smartphone kommen Bilder der oberen Ebenen deshalb verzögert.
-- In der Vorschau als Artefakt gibt es keine eingebetteten Videos (nur Links); sonst ist sie gleich.
+- In der Vorschau als Artefakt gibt es keine eingebetteten Videos (nur Links); sonst ist sie gleich. Geprüft ist sie in einem
+  nachgebauten Gerüst (`ZOOM_FASSUNG=artefakt`), nicht in der Ansicht von Claude selbst. Weil offen ist, ob der Host
+  Schriftdateien neben der Seite lädt, steckt die Schrift dort zusätzlich in der Seite (zweite Quelle; mit gesperrten
+  Dateien ausprobiert, die Seite bleibt in Literata).
 - Keine Prüfung mit Leserinnen und Lesern. Ob die Farben als Ebenen gelesen werden und ob die Gesten gefunden werden, ist offen.
 - Inhalte sind dieselben wie in der App und dort als Entwurf gekennzeichnet; diese Seite zeigt den Prüfstand der Inhalte
   nicht (kein «Wie das entstanden ist»).
