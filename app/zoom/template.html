@@ -1,59 +1,130 @@
 <!doctype html>
-<html lang="de">
+<html lang="de" data-lv="0">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Atmo Bible · Ebenen</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#0F110F" media="(prefers-color-scheme:dark)">
+<title>Atmo Bible · Eintauchen</title>
 <style>
+/* Schrift: Literata (SIL OFL 1.1, app/zoom/fonts/) für Titel, Bibeltext und Urtext (auch Griechisch mit allen Akzenten);
+   Erklärungen und Bedienung in der Systemschrift. So bleibt sichtbar, was Bibeltext ist und was über ihn gesagt wird. */
+@font-face{font-family:"Literata";font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/literata-latin.woff2) format("woff2");
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Literata";font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/literata-latin-ext.woff2) format("woff2");
+  unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Literata";font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/literata-greek.woff2) format("woff2");
+  unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
+@font-face{font-family:"Literata";font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/literata-greek-ext.woff2) format("woff2");unicode-range:U+1F00-1FFF}
+
+/* Farbe heisst Flughöhe. Jede der sieben Ebenen hat einen Farbton, von der Höhe (Indigo) über Wasser und Land bis zum Boden
+   (Ocker) und zum Ton darunter (Terrakotta); abgeleitet aus der Palette der Bilder (docs/BILDSTIL.md: Blaugrau, Oliv, Sand, Ocker,
+   Terrakotta). Je Ebene vier Stufen: a = kräftig (Schrift, Zeichen), b = mittel (Punkte, Zellen), c = Fläche, d = Fläche betont.
+   Sonst ist die Seite neutral: Papier, Tusche, feine Linien. */
 :root{
-  --bg:#fff;--ink:#141414;--ink2:#5f5f5f;--line:#e6e6e4;--fill:#f3f3f1;
-  --pad:clamp(20px,4vw,48px);
-  --ui:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  --read:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
   color-scheme:light dark;
+  --bg:#fff;--paper:#fff;--ink:#191B17;--ink2:#595C55;--line:#DEDEDA;--fill:#F2F3F0;
+  --a0:#44547C;--b0:#93A4CF;--c0:#E9EFFD;--d0:#DAE3F9;
+  --a1:#2D5A78;--b1:#7EABCA;--c1:#E4F1FC;--d1:#D1E6F7;
+  --a2:#156068;--b2:#71B1B8;--c2:#E1F3F5;--d2:#CBEAED;
+  --a3:#346049;--b3:#85B098;--c3:#E6F3EB;--d3:#D4E9DD;
+  --a4:#525A31;--b4:#A1AA80;--c4:#EEF1E4;--d4:#E1E6D2;
+  --a5:#6A5118;--b5:#BBA16D;--c5:#F6EEDF;--d5:#EEE2C9;
+  --a6:#784829;--b6:#CB9879;--c6:#FCEBE2;--d6:#F7DDCE;
+  --pad:clamp(12px,3vw,40px);
+  --ui:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --serif:"Literata","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --spring:linear(0, 0.05 3%, 0.165 6%, 0.309 9%, 0.456 12%, 0.632 16%, 0.773 20%, 0.895 25%, 0.967 30%, 1.004 35%, 1.018 40%, 1.019 46%, 1.014 52%, 1.007 60%, 1.002 70%, 1 80%, 1);
+  --fs:1;   /* Schriftgrösse von Lesetext und Erklärungen (Knopf «Aa») */
   --sk-flaeche:var(--fill);
 }
-@media (prefers-color-scheme:dark){:root{--bg:#111;--ink:#f0f0ee;--ink2:#a3a3a0;--line:#2b2b2a;--fill:#1d1d1c;
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F110F;--paper:#171917;--ink:#EFEEEB;--ink2:#A4A5A0;--line:#2C2F2C;--fill:#1F211F;
+  --a0:#B5C7F4;--b0:#6E7FAB;--c0:#202635;--d0:#2C354B;
+  --a1:#A0CEEF;--b1:#5886A6;--c1:#192834;--d1:#203849;
+  --a2:#93D4DC;--b2:#488C94;--c2:#132B2D;--d2:#173C40;
+  --a3:#A7D4BA;--b3:#5F8C73;--c3:#1B2A22;--d3:#253B2F;
+  --a4:#C3CDA2;--b4:#7D865B;--c4:#25281A;--d4:#343823;
+  --a5:#DFC48E;--b5:#977C46;--c5:#2E2513;--d5:#413318;
+  --a6:#F0BA9A;--b6:#A77253;--c6:#332217;--d6:#482E1F;
   /* Farbrollen der Strukturbilder (hell steht als Vorgabe im SVG), dunkel wie in der App */
   --sk-karte:#272726;--sk-text:var(--ink);--sk-text-leise:var(--ink2);--sk-linie:#3a3a39;--sk-a:#4A2C25;--sk-a-text:#FF9479;
   --sk-b:#1D3B3E;--sk-b-text:#55C8CE;--sk-c:#24402A;--sk-c-text:#8BCB7D;--sk-betont:#4A4A1E;--sk-marke-text:var(--bg);--sk-gestrichen:#30393D;--sk-pfeil:var(--ink2)}}
+/* s/m/t = diese Ebene, u… = die Ebene darüber (Ring), d… = die Ebene darunter (Boxen), g… = zwei Ebenen darunter (Vorschau in den Boxen) */
+html[data-lv="0"]{--s:var(--a0);--m:var(--b0);--t:var(--c0);--t2:var(--d0);--us:var(--a0);--ut:var(--c0);--ut2:var(--d0);--ds:var(--a1);--dm:var(--b1);--dt:var(--c1);--dt2:var(--d1);--gs:var(--a3);--gm:var(--b3)}
+html[data-lv="1"]{--s:var(--a1);--m:var(--b1);--t:var(--c1);--t2:var(--d1);--us:var(--a0);--ut:var(--c0);--ut2:var(--d0);--ds:var(--a2);--dm:var(--b2);--dt:var(--c2);--dt2:var(--d2);--gs:var(--a3);--gm:var(--b3)}
+html[data-lv="2"]{--s:var(--a2);--m:var(--b2);--t:var(--c2);--t2:var(--d2);--us:var(--a1);--ut:var(--c1);--ut2:var(--d1);--ds:var(--a3);--dm:var(--b3);--dt:var(--c3);--dt2:var(--d3);--gs:var(--a4);--gm:var(--b4)}
+html[data-lv="3"]{--s:var(--a3);--m:var(--b3);--t:var(--c3);--t2:var(--d3);--us:var(--a2);--ut:var(--c2);--ut2:var(--d2);--ds:var(--a4);--dm:var(--b4);--dt:var(--c4);--dt2:var(--d4);--gs:var(--a5);--gm:var(--b5)}
+html[data-lv="4"]{--s:var(--a4);--m:var(--b4);--t:var(--c4);--t2:var(--d4);--us:var(--a3);--ut:var(--c3);--ut2:var(--d3);--ds:var(--a5);--dm:var(--b5);--dt:var(--c5);--dt2:var(--d5);--gs:var(--a6);--gm:var(--b6)}
+html[data-lv="5"]{--s:var(--a5);--m:var(--b5);--t:var(--c5);--t2:var(--d5);--us:var(--a4);--ut:var(--c4);--ut2:var(--d4);--ds:var(--a6);--dm:var(--b6);--dt:var(--c6);--dt2:var(--d6);--gs:var(--a6);--gm:var(--b6)}
+html[data-lv="6"]{--s:var(--a6);--m:var(--b6);--t:var(--c6);--t2:var(--d6);--us:var(--a5);--ut:var(--c5);--ut2:var(--d5);--ds:var(--a6);--dm:var(--b6);--dt:var(--c6);--dt2:var(--d6);--gs:var(--a6);--gm:var(--b6)}
+
 .lw-gsw{display:none}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scrollbar-color:var(--line) transparent}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--ui);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--ui);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
 a{color:inherit}
+button{font:inherit;color:inherit}
 ::selection{background:var(--ink);color:var(--bg)}
 :focus-visible{outline:2px solid var(--ink);outline-offset:3px;border-radius:4px}
 h1,h2,h3,p{margin:0}
 
-/* Leiste: Pfad und Suche */
-.bar{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:24px;height:60px;padding:0 var(--pad);background:var(--bg);border-bottom:1px solid var(--line)}
+/* Leiste oben: Name, Pfad (breit), Werkzeuge */
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;height:56px;padding:0 var(--pad);background:var(--bg);border-bottom:1px solid var(--line);view-transition-name:bar}
+.brand{display:inline-flex;align-items:center;gap:10px;flex:none;color:var(--ink);font-weight:650;text-decoration:none;white-space:nowrap}
+.brand svg{width:18px;height:19px}
 .path{flex:1;min-width:0}
 .path ol{display:flex;list-style:none;margin:0;padding:0;white-space:nowrap;overflow-x:auto;scrollbar-width:none}
 .path li{display:flex;align-items:center}
-.path li+li::before{content:"";width:6px;height:6px;border:solid var(--ink2);border-width:1.5px 1.5px 0 0;transform:rotate(45deg);margin:0 13px 0 8px}
-.path a{color:var(--ink2);text-decoration:none;padding:8px 0}
+.path li::before{content:"";width:6px;height:6px;border:solid var(--ink2);border-width:1.5px 1.5px 0 0;transform:rotate(45deg);margin:0 13px 0 4px;opacity:.6}
+.path a,.path span{display:inline-flex;align-items:center;gap:7px;padding:8px 0;color:var(--ink2);text-decoration:none}
 .path a:hover{color:var(--ink)}
-.path [aria-current]{font-weight:600}
-.path .brand{display:inline-flex;align-items:center;gap:10px;color:var(--ink);font-weight:600}
-.brand svg{width:18px;height:19px}
-.search{position:relative;width:min(280px,40vw)}
+.path [aria-current]{color:var(--ink);font-weight:600}
+.path i{width:8px;height:8px;border-radius:50%;background:var(--c)}   /* Punkt in der Farbe der Ebene */
+.tools{display:flex;align-items:center;gap:8px;flex:none;margin-left:auto}
+.tool{appearance:none;display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 13px;border:0;border-radius:10px;background:none;color:var(--ink2);font-size:14.5px;font-weight:500;cursor:pointer;white-space:nowrap}
+.tool:hover{background:var(--fill);color:var(--ink)}
+.tool svg{width:17px;height:17px;flex:none}
+#aa{font:600 16px/1 var(--serif);padding:0 11px;letter-spacing:.01em}
+.search{position:relative;width:min(270px,34vw)}
 .search svg{position:absolute;left:12px;top:11px;color:var(--ink2);pointer-events:none}
 .search input{width:100%;height:38px;padding:0 12px 0 36px;border:0;border-radius:10px;background:var(--fill);color:var(--ink);font:inherit;font-size:15px;caret-color:var(--ink)}
 .search input::placeholder{color:var(--ink2)}
 .search input::-webkit-search-cancel-button{display:none}
-.hits{position:absolute;right:0;left:0;top:46px;margin:0;padding:6px;list-style:none;background:var(--bg);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.10)}
+.hits{position:absolute;right:0;left:0;top:46px;margin:0;padding:6px;list-style:none;background:var(--paper);border:1px solid var(--line);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.14)}
 .hits:empty{display:none}
-.hits a,.hits span{display:block;padding:8px 10px;border-radius:8px;text-decoration:none;font-size:15px}
+.hits a,.hits span{display:block;padding:9px 10px;border-radius:8px;text-decoration:none;font-size:15px}
 .hits span{color:var(--ink2)}
 .hits a:hover,.hits a.on{background:var(--fill)}
 
-/* Bühne: Titel, darunter links die Beschreibung dieser Ebene, rechts die Ebene darunter */
-main{max-width:1360px;margin:0 auto;padding:20px var(--pad) 96px}
-/* Leiste rechts: ein schmaler Streifen für die ganze Bibel von 1. Mose bis Offenbarung, massstäblich nach Versen, rechts
-   daneben die Namen der zehn Buchgruppen (kleine Gruppen bekommen die Mindesthöhe für ihren Namen). Der dunkle Abschnitt
-   auf dem Streifen zeigt, wo man gerade ist. */
-#rail{display:none;padding:10px 0 10px 6px;view-transition-name:rail}   /* ohne eigenen Kasten: nur Streifen und Namen */
+main{padding:10px 8px calc(92px + env(safe-area-inset-bottom))}
+#stage{touch-action:pan-y}   /* senkrecht scrollt der Browser; Spreizen und Wischen deutet die Seite (siehe Gesten) */
+
+/* Höhenmesser (breit, links): sieben Punkte von der ganzen Bibel bis zum Vers. Darüber: antippen taucht auf. Darunter: die
+   gemerkte Spur, antippen taucht wieder dorthin ein; ohne Spur nur der Name der Ebene. */
+#alt{display:none;view-transition-name:alt}
+#alt ol{display:flex;flex-direction:column;height:100%;margin:0;padding:6px 0 2px;list-style:none}
+#alt li{position:relative;flex:1 1 0;min-height:40px}
+#alt li:last-child{flex:none}
+#alt li::after{content:"";position:absolute;left:12px;top:25px;bottom:-1px;width:0;border-left:2px solid var(--c)}   /* Strecke zur nächsten Ebene */
+#alt li.cur::after,#alt li.trail::after,#alt li.low::after{border-left:2px dotted color-mix(in srgb,var(--ink2) 55%,transparent)}
+#alt li.trail::after{border-left-color:var(--c)}
+#alt li:last-child::after{left:1px;top:30px;bottom:auto;width:24px;height:7px;border-left:0;border-top:2px solid var(--c);
+  background:repeating-linear-gradient(135deg,var(--c) 0 1.5px,transparent 1.5px 5px)}   /* der Boden: Urtext */
+#alt a,#alt li>span{position:relative;z-index:1;display:flex;align-items:flex-start;gap:9px;height:100%;min-height:26px;padding-top:7px;color:var(--ink2);text-decoration:none;font-size:12.5px;line-height:1}
+#alt i{flex:none;width:12px;height:12px;margin:0 7px;border-radius:50%;background:var(--c);transition:transform .25s var(--ease),box-shadow .25s}
+#alt li.low i{background:var(--bg);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--c) 70%,var(--bg))}
+#alt li.trail i{background:var(--bg);box-shadow:inset 0 0 0 2.5px var(--c)}
+#alt li.cur i{background:var(--cs);box-shadow:0 0 0 5px var(--ct);transform:scale(1.25)}
+#alt li.cur span span{color:var(--cs);font-weight:700;font-size:13px}
+#alt a:hover{color:var(--ink)}
+#alt a:hover i{transform:scale(1.3)}
+#alt li.trail a{color:var(--ink)}
+
+/* Leiste rechts (breit): ein schmaler Streifen für die ganze Bibel von 1. Mose bis Offenbarung, massstäblich nach Versen, rechts
+   daneben die Namen der zehn Buchgruppen. Die Marke auf dem Streifen zeigt, wo man gerade ist. */
+#rail{display:none;padding:10px 0 10px 6px;view-transition-name:rail}
 .track{position:relative;display:flex;flex-direction:column;gap:2px;height:100%}
 .grp{position:relative;display:grid;grid-template-columns:8px minmax(0,1fr);column-gap:10px;min-height:19px;color:var(--ink2);text-decoration:none}
 .grp.nt{margin-top:7px}   /* Lücke zwischen Altem und Neuem Testament */
@@ -63,111 +134,171 @@ main{max-width:1360px;margin:0 auto;padding:20px var(--pad) 96px}
 .grp:hover,.grp.on{color:var(--ink)}
 .grp.on span{font-weight:600}
 .sel.fast{transition-duration:.3s}   /* Vorschau beim Draufzeigen folgt schneller als der Zoom */
-.sel{position:absolute;left:-2px;width:12px;border-radius:3px;background:var(--ink);pointer-events:none;
-  transition:top .7s cubic-bezier(.22,1,.36,1),height .7s cubic-bezier(.22,1,.36,1);transition-timing-function:linear(0, 0.05 3%, 0.165 6%, 0.309 9%, 0.456 12%, 0.632 16%, 0.773 20%, 0.895 25%, 0.967 30%, 1.004 35%, 1.018 40%, 1.019 46%, 1.014 52%, 1.007 60%, 1.002 70%, 1 80%, 1)}
-/* Rahmen wie auf einer Karte: aussen die Ebene darüber, darin die Ebene, in der man ist, darin ihre Boxen */
-.ring{border-radius:26px;background:var(--fill);padding:10px}
-.frame{border-radius:18px;background:var(--bg);box-shadow:0 0 0 1px var(--line);padding:30px clamp(18px,3vw,38px) 38px}
-.head{display:flex;align-items:center;justify-content:space-between;gap:24px}
-/* Vollbild: der Griff auf der Trennlinie klappt die Boxen weg (bis Kapitel; ab Abschnitt gibt es ihn nicht). Die Spalte gleitet
-   zu, die Boxen blenden aus, der äussere Ring verschwindet, die Leiste bleibt; der Griff steht dann am rechten Rand und holt
-   alles zurück. Beim Öffnen gleitet die Spalte auf und die Boxen blenden erst danach wieder ein. */
-.grip{position:absolute;top:50%;left:-.5px;transform:translate(-50%,-50%);display:grid;place-items:center;width:28px;height:28px;
-  border:1px solid var(--line);border-radius:50%;background:var(--bg);color:var(--ink2);cursor:pointer;z-index:2}
+.sel{position:absolute;left:-2px;width:12px;border-radius:3px;background:var(--s);pointer-events:none;
+  transition:top .7s var(--ease),height .7s var(--ease),background-color .4s;transition-timing-function:var(--spring)}
+
+/* Rahmen wie Schichten: aussen die Ebene darüber (Ring, mit ihrem Namen: antippen taucht auf), darin die Ebene, in der man ist
+   (Kopf in ihrer Farbe), darin die Boxen der Ebene darunter. Von oben nach unten gelesen: höher, hier, tiefer. */
+.ring{display:flex;flex-direction:column;border-radius:21px;background:var(--ut);padding:0 5px 5px;transition:background-color .3s}
+.ring-h{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:none;height:38px;padding:0 4px 0 2px}
+.riser{display:inline-flex;align-items:center;gap:7px;min-width:0;height:30px;padding:0 13px 0 8px;border-radius:15px;color:var(--us);font-size:14.5px;font-weight:600;text-decoration:none;transition:background-color .2s}
+.riser span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.riser svg{width:15px;height:15px;flex:none}
+.riser:hover,html[data-rise] .riser{background:var(--ut2)}
+.pager{display:none;align-items:center;gap:2px;flex:none;color:var(--us);font-size:13.5px;font-variant-numeric:tabular-nums}
+.pg{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;color:inherit}
+.pg svg{width:15px;height:15px}
+a.pg:hover{background:var(--ut2)}
+span.pg{opacity:.3}
+.frame{display:flex;flex-direction:column;border-radius:16px;background:var(--paper);box-shadow:0 0 0 1px color-mix(in srgb,var(--m) 45%,var(--line))}
+.head{flex:none;padding:18px 16px 15px;border-radius:16px 16px 0 0;background:var(--t)}
+h1{font:600 clamp(27px,8.2vw,38px)/1.1 var(--serif);letter-spacing:-.012em;text-wrap:balance}
+h1:focus-visible{outline:0}
+.sub{margin-top:7px;font-size:15px;line-height:1.4;color:var(--s)}
+.panes{padding:0 16px 22px}
+.top{padding-top:18px}
+.down{position:relative;padding-top:18px}
+.info{margin-top:26px}
+.count{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 12px;margin-bottom:13px;font-size:15px;font-weight:600;color:var(--ds)}
+.count i{align-self:center;width:9px;height:9px;margin-right:-4px;border-radius:50%;background:var(--dm)}
+.count small{font-size:13.5px;font-weight:400;color:var(--ink2)}
+.empty{color:var(--ink2);max-width:34em}
+.empty.more{margin-top:1em}
+.empty a{color:var(--ink);text-underline-offset:3px;text-decoration-thickness:1px}
+
+/* Vollbild (breit): der Griff auf der Trennlinie klappt die Boxen weg (bis Kapitel; ab Abschnitt gibt es ihn nicht). */
+.grip{display:none;position:absolute;top:50%;left:-.5px;transform:translate(-50%,-50%);place-items:center;width:28px;height:28px;
+  border:1px solid var(--line);border-radius:50%;background:var(--paper);color:var(--ink2);cursor:pointer;z-index:2;padding:0}
 .grip:hover{border-color:var(--ink2);color:var(--ink)}
-.grip svg{width:14px;height:14px;transition:transform .5s cubic-bezier(.22,1,.36,1)}
-.panes,.down,.info,.ring{transition:grid-template-columns .55s cubic-bezier(.22,1,.36,1),padding .55s cubic-bezier(.22,1,.36,1),background-color .4s}
-.panel{transition:font-size .55s cubic-bezier(.22,1,.36,1)}
-.panel p,.panel ol,.panel ul,.panel details,.vid{transition:max-width .55s cubic-bezier(.22,1,.36,1)}
-.down>:not(.grip){transition:opacity .35s ease .3s,transform .55s cubic-bezier(.22,1,.36,1) .2s,visibility 0s}
-.panes:not(.text) .down{clip-path:inset(-40px 0 -40px -40px)}   /* was beim Zugleiten rechts übersteht, ist weg; der Griff links bleibt sichtbar */
+.grip svg{width:14px;height:14px;transition:transform .5s var(--ease)}
+.panes,.down,.info{transition:grid-template-columns .55s var(--ease),padding .55s var(--ease)}
+.panel{transition:font-size .55s var(--ease)}
+.panel p,.panel ol,.panel ul,.panel details,.vid{transition:max-width .55s var(--ease)}
+.down>:not(.grip){transition:opacity .35s ease .3s,transform .55s var(--ease) .2s,visibility 0s}
 html[data-full] .grip svg{transform:rotate(180deg)}
-html[data-full] .ring{padding:0;background-color:transparent}
 html[data-full] .panes:not(.text){grid-template-columns:minmax(0,1.05fr) minmax(0,0fr)}
 html[data-full] .panes:not(.text) .down{padding-left:0}
 html[data-full] .panes:not(.text) .down>:not(.grip){opacity:0;transform:translateX(32px);visibility:hidden;
-  transition:opacity .18s ease,transform .4s cubic-bezier(.22,1,.36,1),visibility 0s .4s}
-html[data-full] .panes:not(.text) .info{padding-left:max(0px,(100% - 900px)/2);padding-right:max(10px,(100% - 900px)/2)}   /* Inhalt mittig, höchstens 900 px */
-html[data-full] .panel{font-size:19px;line-height:1.65}
+  transition:opacity .18s ease,transform .4s var(--ease),visibility 0s .4s}
+html[data-full] .panes:not(.text) .info{padding-left:max(0px,(100% - 900px)/2);padding-right:max(10px,(100% - 900px)/2)}
+html[data-full] .panel{font-size:calc(19px*var(--fs));line-height:1.65}
 html[data-full] .panel p,html[data-full] .panel ol,html[data-full] .panel ul,html[data-full] .panel details,html[data-full] .vid{max-width:46em}
-h1{font-size:clamp(28px,3.2vw,42px);line-height:1.12;letter-spacing:-.022em;font-weight:700;text-wrap:balance}
-h1:focus-visible{outline:0}
-.panes{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(32px,4.5vw,64px);margin-top:36px;align-items:start}
-.down{position:sticky;top:84px;padding-left:clamp(24px,3.2vw,48px);border-left:1px solid var(--line)}
-.panes.text .down{position:static}
-.count{font-size:15px;font-weight:400;color:var(--ink2);margin-bottom:18px}
-.empty{color:var(--ink2);max-width:34em}
 
-/* Felder der Ebene darunter: auf jeder Ebene dieselbe Box. Das Script (fit) legt Spalten und Grösse so, dass alle
-   ohne Scrollen ins rechte Feld passen: wenige Boxen gross (xl, l), viele klein (m), sehr viele nur mit Kürzel (s). */
-.boxes{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
-.box{display:flex;min-width:0;min-height:0;overflow:hidden;border-radius:14px;background:var(--fill);text-decoration:none;
-  transition:transform .18s cubic-bezier(.22,1,.36,1),box-shadow .18s,opacity .2s}
-.box:hover,.box:focus-visible{box-shadow:inset 0 0 0 1.5px var(--ink)}
+/* Boxen der Ebene darunter, in ihrer Farbe: Farbe heisst hier auch «hier gibt es Bibeltext», Grau «noch nicht eingebunden».
+   Breit legt das Script (fit) Spalten und Grösse so, dass alle ohne Scrollen ins rechte Feld passen; schmal nach Anzahl. */
+.boxes{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+.box{position:relative;display:flex;min-width:0;min-height:0;overflow:hidden;border-radius:14px;background:var(--dt);text-decoration:none;
+  transition:transform .18s var(--ease),box-shadow .18s,opacity .2s,background-color .2s}
+.box:hover,.box:focus-visible{box-shadow:inset 0 0 0 1.5px var(--ds)}
 .box:active{transform:scale(.965)}
 .box .tx{display:flex;flex-direction:column;flex:1;min-width:0;min-height:0;padding:16px 18px}
-.box .k{display:none}
-.box .t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:none;font-size:17px;font-weight:600;line-height:1.3}
+.box .k{display:none;font-family:var(--serif)}
+.box .t{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;flex:none;font:600 18px/1.25 var(--serif)}
 .box .d{display:-webkit-box;-webkit-line-clamp:var(--lines,4);-webkit-box-orient:vertical;overflow:hidden;flex:none;margin-top:6px;font-size:14.5px;line-height:21px;color:var(--ink2)}
+.box.off{background:var(--fill)}
+.box.off:hover,.box.off:focus-visible{box-shadow:inset 0 0 0 1.5px var(--ink2)}
 .box.off .t,.box.off .k{font-weight:400;color:var(--ink2)}
+.box.seen::after{content:"";position:absolute;top:9px;right:9px;width:8px;height:8px;border-radius:50%;background:var(--ds);box-shadow:0 0 0 2px var(--dt)}   /* schon besucht */
 .boxes[data-size=xl] .box{border-radius:18px}
-.boxes[data-size=xl] .tx{padding:24px 26px}
-.boxes[data-size=xl] .t{font-size:22px;letter-spacing:-.012em}
+.boxes[data-size=xl] .tx{padding:22px 24px}
+.boxes[data-size=xl] .t{font-size:24px;letter-spacing:-.01em}
 .boxes[data-size=xl] .d{margin-top:8px;font-size:16px;line-height:24px}
 .boxes[data-size=m] .box{border-radius:11px}
 .boxes[data-size=m] .tx{justify-content:center;padding:8px 12px}
-.boxes[data-size=m] .t{-webkit-line-clamp:1;font-size:15px}
+.boxes[data-size=m] .t{-webkit-line-clamp:1;font-size:16px}
 .boxes[data-size=m] .d{margin-top:2px;font-size:13px;line-height:18px}
-.boxes[data-size=s] .box{border-radius:7px}
+.boxes[data-size=s] .box{border-radius:8px}
 .boxes[data-size=s] .tx{align-items:center;justify-content:center;padding:0}
-.boxes[data-size=s] .k{display:block;font-size:12px;font-weight:600;font-variant-numeric:tabular-nums}
+.boxes[data-size=s] .k{display:block;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums}
 .boxes[data-size=s] .t,.boxes[data-size=s] .d,.boxes[data-lines="0"] .d{display:none}
 /* passt der Name nicht ganz in die Box, steht nur das Kürzel da (bei Kapiteln die Zahl) */
 .boxes[data-short] .tx{align-items:center}
-.boxes[data-short] .k{display:block;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
+.boxes[data-short] .k{display:block;font-size:18px;font-weight:600;font-variant-numeric:tabular-nums}
 .boxes[data-short] .t,.boxes[data-short] .d{display:none}
 /* Bild in der Box, nur wo Platz ist (fit) und jede Box der Ebene eine gemalte Szene hat: in breiten Boxen links, in hohen oben */
 .box .pic{display:none;flex:none;border-radius:0;background:none}
 .box .scene{width:100%;height:100%;object-fit:cover}
-.boxes[data-pic=row] .pic{display:block;width:var(--pw);height:100%}
+.boxes[data-pic=row] .pic{display:block;width:var(--pw);align-self:stretch}
 .boxes[data-pic=col] .box{flex-direction:column}
 .boxes[data-pic=col] .pic{display:block;width:100%;height:var(--ph)}
 .boxes[data-pic=col] .tx{flex:none}
 /* kleine Boxen mit Bild: das Bild füllt die Box, darauf nur der Name (der Satz steht im Tooltip) */
-.boxes[data-pic=tile] .box{position:relative}
 .boxes[data-pic=tile] .pic{display:block;position:absolute;inset:0}
-.boxes[data-pic=tile] .tx{position:relative;justify-content:flex-end;padding:8px 10px;background:linear-gradient(transparent 40%,rgba(0,0,0,.6))}
-.boxes[data-pic=tile] .t,.boxes[data-pic=tile] .k{-webkit-line-clamp:1;color:#fff;font-size:14px;text-shadow:0 1px 2px rgba(0,0,0,.4)}
+.boxes[data-pic=tile] .tx{position:relative;justify-content:flex-end;align-items:flex-start;padding:8px 10px;background:linear-gradient(transparent 40%,rgba(0,0,0,.62))}
+.boxes[data-pic=tile] .t,.boxes[data-pic=tile] .k{-webkit-line-clamp:1;color:#fff;font-size:15px;text-shadow:0 1px 2px rgba(0,0,0,.45)}
 .boxes[data-pic=tile] .d{display:none}
-.boxes[data-pic=tile][data-short] .tx{align-items:flex-start}
+.boxes[data-pic=tile] .box.seen::after{background:#fff;box-shadow:0 0 0 2px rgba(0,0,0,.35)}
 .box.off .pic{opacity:.45}
+/* Vorschau in der Box: eine Zelle je Kind der Box (Bücher, Kapitel, Verse), in der Farbe ihrer Ebene. Kräftig = schon besucht,
+   mittel = Bibeltext vorhanden, leer = noch nicht eingebunden. So schimmert die übernächste Ebene schon durch. */
+.mm{display:none;gap:2px;align-items:flex-end;margin-top:auto;padding-top:10px}
+.mm i{flex:1 1 0;min-width:0;max-width:13px;height:8px;border-radius:2.5px;background:var(--gm)}
+.mm i.seen{background:var(--gs)}
+.mm i.off{background:none;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink2) 38%,transparent)}
+.mm.rows{flex-direction:column;align-items:stretch;gap:5px;padding-top:12px}
+.mr{display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);column-gap:10px;align-items:center}
+.ml{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12.5px;line-height:1.3;color:var(--ds)}
+.mc{display:flex;gap:2px}
+.mc i{max-width:11px;height:9px}
+.boxes[data-mm="1"] .mm{display:flex}
 /* nach dem Hineinzoomen setzen sich die Boxen nacheinander */
-.boxes.pop .box{animation:box-in .5s cubic-bezier(.22,1,.36,1) both;animation-delay:calc(.2s + min(var(--i),22)*16ms)}
+.boxes.pop .box{animation:box-in .5s var(--ease) both;animation-delay:calc(.2s + min(var(--i),22)*16ms)}
 @keyframes box-in{from{opacity:0;transform:translateY(12px) scale(.95)}}
+/* Geste läuft (Spreizen auf einer Box): sie wächst mit den Fingern, die anderen treten zurück; ab der Schwelle zeigt der Rand «loslassen» */
+.box.aim{z-index:2;box-shadow:inset 0 0 0 1.5px var(--ds)}
+.box.aim.go{box-shadow:inset 0 0 0 3px var(--ds);background:var(--dt2)}
+.aiming .box:not(.aim){opacity:.45}
+.v.aim{background:var(--dt)}
+.v.aim.go{background:var(--dt2)}
 .pic{display:block;border-radius:14px;overflow:hidden;background:var(--fill)}
 .pic svg,.pic img{display:block;width:100%;height:auto}
 
-/* Lesetext (ab Abschnitt) und Vers */
-.read{font:20px/1.72 var(--read);max-width:33em}
+/* Lesetext (ab Abschnitt): Verse sind eine Ebene tiefer, ihre Nummern tragen deren Farbe */
+.read{font:calc(19px*var(--fs))/1.72 var(--serif);max-width:33em}
 .read h2{font:600 16px/1.3 var(--ui);margin:2em 0 .5em}
 .read h2:first-child{margin-top:0}
-.v{text-decoration:none;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.v:hover,.v.hl{background:var(--fill)}
-.box.hl{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.v{border-radius:4px;cursor:pointer;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.v:hover,.v.hl{background:var(--dt)}
+.box.hl{box-shadow:inset 0 0 0 1.5px var(--ds)}
 .boxes:has(.hl) .box:not(.hl){opacity:.45}   /* links gezeigt: die passende Box bleibt, die übrigen treten zurück */
+.v sup{font:650 .58em/0 var(--ui);color:var(--ds);margin-right:3px}
+/* Vers: der Boden. Oben der Vers, darunter der Urtext Wort für Wort; ein Wort antippen zeigt, was zusammengehört. */
+.verse{font:calc(clamp(23px,2.5vw,30px)*var(--fs))/1.5 var(--serif);max-width:25em;margin-bottom:26px;text-wrap:pretty}
+.dw{border-radius:5px;cursor:pointer;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background-color .15s,box-shadow .15s}
+.dw:hover{background:var(--t)}
+.dw.on,.dw.on:hover{background:var(--t2);box-shadow:0 0 0 3px var(--t2)}
+.ur{display:flex;flex-wrap:wrap;gap:14px 14px;max-width:34em;padding:18px 16px 16px;border-radius:14px;background:var(--t)}
+.u{display:inline-flex;flex-direction:column;align-items:center;gap:1px;min-width:0}
+.u .o{display:inline-flex;font:calc(23px*var(--fs))/1.4 var(--serif)}
+.ow{appearance:none;margin:0;padding:0 3px;border:0;border-radius:6px;background:none;font:inherit;color:inherit;cursor:pointer;transition:background-color .15s,box-shadow .15s}
+.u .o .ow+.ow{padding-inline-start:0;margin-inline-start:-3px}   /* Teile eines hebräischen Worts stehen ohne Lücke */
+.ow:hover{background:var(--t2)}
+.ow.on,.ow.on:hover{background:var(--paper);box-shadow:0 0 0 1.5px var(--s)}
+.u .tr{font-size:12.5px;line-height:1.3;color:var(--ink2);direction:ltr}
+.u .de{max-width:9.5em;font-size:13.5px;line-height:1.3;color:var(--s);text-align:center;direction:ltr}
+.wd{max-width:34em;min-height:76px;margin-top:14px;font-size:15.5px;line-height:1.5}
+.wd p{margin:0 0 4px}
+.wd .wo{font:calc(21px*var(--fs))/1.4 var(--serif)}
+.wd .wo small{font:14px/1 var(--ui);color:var(--ink2);margin-left:8px}
+.wd .hint{color:var(--ink2)}
 /* links: die Ebene darunter als Liste zum Lesen; Zeigen hebt die Box rechts hervor, Antippen öffnet sie */
 .kids{max-width:36em;margin:0 0 1em}
 .kid{display:grid;grid-template-columns:minmax(0,1fr);column-gap:16px;row-gap:3px;padding:13px 14px;margin:0 -14px;border-radius:12px;color:inherit;text-decoration:none}
 .kid+.kid{border-top:1px solid var(--line)}
 .kid:hover,.kid.hl,.kid:hover+.kid,.kid.hl+.kid{border-top-color:transparent}
-.kid:hover,.kid.hl{background:var(--fill)}
+.kid:hover,.kid.hl{background:var(--dt)}
 .kid[data-pic]{grid-template-columns:76px minmax(0,1fr)}
 .kid .scene{grid-row:span 3;width:76px;height:76px;object-fit:cover;border-radius:8px}
-.kid b{font-weight:600;line-height:1.35}
+.kid b{font:600 17px/1.35 var(--serif)}
 .kid .km{font-size:14px;line-height:1.4;color:var(--ink2)}
 .kid .ks{font-size:15.5px;line-height:1.55;color:var(--ink2)}
 .kid.off b{font-weight:400;color:var(--ink2)}
-.panel .lead{font-size:19px;line-height:1.55}
+.panel .lead,.top .lead{font-size:calc(19px*var(--fs));line-height:1.55}
+.top .lead{margin:0}
+.top .pic{margin-bottom:16px}
+.top .clip{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.top .lead-rest p{margin-top:.8em;font-size:calc(17px*var(--fs));line-height:1.6}
+.textbtn{appearance:none;margin:6px 0 0;padding:6px 0;border:0;background:none;color:var(--s);font-size:14.5px;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .art{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px;max-width:36em;margin:0 0 1em;align-items:start}
 .art figure{margin:0}
 .art img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;border-radius:6px;background:var(--fill)}
@@ -177,55 +308,62 @@ h1:focus-visible{outline:0}
 .panel .open{max-width:36em}
 .panel .open+.open{margin-top:6px}
 .panel .open h3{margin-top:1.4em}
-.v sup{font:600 11px/0 var(--ui);color:var(--ink2);margin-right:3px}
-.verse{font:clamp(24px,2.4vw,30px)/1.45 var(--read);max-width:25em;margin-bottom:44px;text-wrap:pretty}
-.words{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 28px;max-width:30em}
-.words dt{font:20px/1.4 var(--read)}
-.words dd{margin:0;align-self:center;color:var(--ink2)}
 /* Weiter: unter dem Lesetext zum nächsten Abschnitt, am Kapitelende ins nächste Kapitel */
-.next{display:flex;align-items:center;gap:16px;max-width:33em;margin:40px 0 8px;padding:16px 20px;border-radius:14px;background:var(--fill);text-decoration:none}
+.next{display:flex;align-items:center;gap:16px;max-width:33em;margin:36px 0 8px;padding:16px 20px;border-radius:14px;background:var(--t);text-decoration:none}
 .next span{display:grid;gap:2px;flex:1;min-width:0}
-.next b{font-size:17px}
+.next b{font:600 18px/1.3 var(--serif)}
 .next small{font-size:14px;color:var(--ink2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.next svg{width:18px;height:18px;flex:none;transition:transform .2s}
+.next svg{width:18px;height:18px;flex:none;color:var(--s);transition:transform .2s}
 .next:hover svg{transform:translateX(3px)}
 
-/* Infos rechts */
-/* Links eine einzige Seite zum Scrollen; die Themen oben springen nur zu ihrem Teil und zeigen, wo man gerade liest */
-.tabs{display:flex;flex-wrap:wrap;column-gap:16px;row-gap:10px;border-bottom:1px solid var(--line);margin-bottom:24px}   /* viele Themen (Abschnitt: sieben): zweite Zeile statt versteckt */
-.tab{appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:0 0 12px;font:inherit;font-size:15px;font-weight:500;color:var(--ink2);cursor:pointer;white-space:nowrap}
+/* Themen der Ebene: eine einzige Seite zum Scrollen; die Themen oben springen zu ihrem Teil und zeigen, wo man gerade liest */
+.tabs{position:sticky;top:56px;z-index:3;display:flex;column-gap:18px;margin:0 -16px 22px;padding:10px 16px 0;overflow-x:auto;scrollbar-width:none;background:var(--paper);border-bottom:1px solid var(--line)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{appearance:none;flex:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:0 0 11px;font-size:15px;font-weight:500;color:var(--ink2);cursor:pointer;white-space:nowrap}
 .tab:hover{color:var(--ink)}
-.tab[aria-current=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.tab[aria-current=true]{color:var(--s);border-bottom-color:var(--s);font-weight:600}
 .sec+.sec{margin-top:40px;padding-top:28px;border-top:1px solid var(--line)}
-.sec-h{font-size:20px;line-height:1.3;font-weight:600;margin-bottom:16px}
-/* Bibel: Frage, grosse Geschichte (ein Weg mit acht Punkten, seitwärts), Wo anfangen, Überlieferung */
-.ask{max-width:36em;margin-bottom:32px}
-.ask .q{font-size:24px;line-height:1.3;font-weight:600;letter-spacing:-.01em;text-wrap:balance;margin-bottom:8px}
-.ask p:not(.q){color:var(--ink2)}
+.sec-h{font:600 22px/1.3 var(--serif);margin-bottom:16px}
+/* Eine Frage zum Weiterdenken je Ebene, in ihrer Farbe; «Andere Frage» blättert */
+.ask{max-width:36em;margin:0 0 26px;padding:18px 20px 14px;border-radius:16px;background:var(--t)}
+.ask .q{font:500 calc(21px*var(--fs))/1.32 var(--serif);text-wrap:balance;margin:0}
+.ask .qa{margin:8px 0 0;font-size:15.5px;line-height:1.5;color:var(--ink2);max-width:none}
+.ask .qa:empty{display:none}
+html[data-lv="0"] .ask .q{font-size:calc(25px*var(--fs));line-height:1.25}
+.panel .lead+.ask,.panel .pic+.ask{margin-top:24px}
+/* Einstiege auf der Ebene Bibel: weiterlesen, irgendwo eintauchen */
+.entries{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;max-width:36em;margin:0 0 30px}
+.entry{appearance:none;display:grid;align-content:start;gap:3px;padding:14px 16px;border:0;border-radius:14px;background:var(--fill);text-align:left;text-decoration:none;cursor:pointer;transition:box-shadow .18s,transform .18s var(--ease)}
+.entry b{display:flex;align-items:center;gap:8px;font-size:16px}
+.entry b svg{width:17px;height:17px;flex:none}
+.entry b i{width:9px;height:9px;border-radius:50%;background:var(--b5)}
+.entry span{font-size:14px;line-height:1.42;color:var(--ink2)}
+.entry:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+.entry:active{transform:scale(.975)}
 .story{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(190px,44%);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:0 0 10px!important;margin:0 0 28px!important;max-width:none!important}
 .panel .story li{position:relative;scroll-snap-align:start;margin:0;padding-top:22px}
 .story li::before{content:"";position:absolute;top:4px;left:0;right:-16px;border-top:1px solid var(--line)}
 .story li:last-child::before{right:0}
-.story li::after{content:"";position:absolute;top:0;left:0;width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.story li::after{content:"";position:absolute;top:0;left:0;width:9px;height:9px;border-radius:50%;background:var(--s)}
 .story a{display:flex;flex-direction:column;gap:3px;height:100%;text-decoration:none}
 .story img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px;background:var(--fill);margin-bottom:8px}
-.story b{font-size:16px;line-height:1.3}
+.story b{font:600 17px/1.3 var(--serif)}
 .story b i{font-style:normal;font-weight:500;color:var(--ink2);margin-right:7px;font-variant-numeric:tabular-nums}
 .story span{font-size:14px;line-height:1.45;color:var(--ink2)}
 .story .ref{margin-top:auto;padding-top:4px;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .story a:hover b{text-decoration:underline;text-underline-offset:3px}
 .doors{display:grid;gap:10px;max-width:36em;margin-bottom:10px}
-.door{display:grid;gap:3px;padding:14px 16px;border-radius:12px;background:var(--fill);text-decoration:none}
-.door b{font-size:16px}
+.door{display:grid;gap:3px;padding:14px 16px;border-radius:12px;background:var(--c3);text-decoration:none}
+.door b{font:600 17px/1.3 var(--serif)}
 .door span:not(.note){font-size:15px;line-height:1.45}
-.door:hover b{text-decoration:underline;text-underline-offset:3px}
+.door:hover{box-shadow:inset 0 0 0 1.5px var(--a3)}
 .weg{list-style:none;padding:0 0 0 24px!important;margin-left:4px!important;border-left:1px solid var(--line)}
 .panel .weg li{position:relative;display:grid;gap:2px;margin-bottom:22px}
-.weg li::before{content:"";position:absolute;left:-29px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--ink)}
+.weg li::before{content:"";position:absolute;left:-29px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--s)}
 .panel .weg li:last-child{margin-bottom:0}
 .weg b{font-weight:600}
 .weg .when{font-size:14px;color:var(--ink2)}
-.panel{font-size:17px;line-height:1.62}
+.panel{font-size:calc(17px*var(--fs));line-height:1.62}
 .panel p{max-width:36em;margin-bottom:1em;text-wrap:pretty}
 .panel h3{font-size:17px;line-height:1.35;margin:1.7em 0 .35em}
 .panel h3:first-child{margin-top:0}
@@ -236,7 +374,7 @@ h1:focus-visible{outline:0}
 /* Zusatzinfos sind eingeklappt: zuerst nur Bild und Zusammenfassung */
 .panel details{max-width:36em;border-top:1px solid var(--line)}
 .panel details:last-of-type{border-bottom:1px solid var(--line);margin-bottom:1em}
-.panel summary{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:13px 0;font-weight:600;line-height:1.35;cursor:pointer;list-style:none}
+.panel summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:48px;padding:11px 0;font-weight:600;line-height:1.35;cursor:pointer;list-style:none}
 .panel summary::-webkit-details-marker{display:none}
 .panel summary::after{content:"";flex:none;width:7px;height:7px;margin:0 5px 4px 0;border:solid var(--ink2);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
 .panel details[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
@@ -247,7 +385,7 @@ h1:focus-visible{outline:0}
 .vid .play,.vid iframe{display:grid;place-items:center;width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:var(--fill)}
 .vid .play{position:relative;overflow:hidden;padding:0;cursor:pointer}
 .vid .play img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.vid .play i{position:relative;width:62px;height:62px;border-radius:50%;background:#fff;box-shadow:0 6px 24px rgba(0,0,0,.35);transition:transform .18s cubic-bezier(.22,1,.36,1)}
+.vid .play i{position:relative;width:62px;height:62px;border-radius:50%;background:#fff;box-shadow:0 6px 24px rgba(0,0,0,.35);transition:transform .18s var(--ease)}
 .vid .play i::after{content:"";position:absolute;inset:0;margin:auto;left:5px;width:20px;height:22px;background:#141414;clip-path:polygon(0 0,100% 50%,0 100%)}
 .vid .play:hover i{transform:scale(1.07)}
 .vid figcaption{margin-top:10px;font-size:15px;font-weight:600}
@@ -268,32 +406,121 @@ h1:focus-visible{outline:0}
 .map .g{position:absolute;transform:translate(-50%,-50%);font:italic 13px/1 var(--ui);color:var(--ink2);white-space:nowrap;pointer-events:none}
 .map .g.w{color:var(--sk-b-text,#00939A)}
 
-@media (max-width:860px){
-  .panes{grid-template-columns:minmax(0,1fr)}
-  .down{position:static;padding:28px 0 0;border-left:0;border-top:1px solid var(--line)}
-  .grip{display:none}   /* gestapelt gibt es keine Trennlinie */
-  .ring{padding:6px}
+/* Leiste unten (schmal): für den Daumen. Auftauchen, Höhenmesser (antippen zeigt den Pfad), zurück und weiter. */
+#dock{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;gap:2px;height:58px;padding:0 7px;
+  border-radius:29px;background:var(--paper);box-shadow:0 0 0 1px var(--line),0 10px 30px rgba(0,0,0,.16);transition:transform .35s var(--ease);view-transition-name:dock}
+#dock.away{transform:translateY(calc(100% + 30px))}
+.dk{appearance:none;display:grid;place-items:center;flex:none;width:46px;height:46px;padding:0;border:0;border-radius:50%;background:none;color:var(--ink);text-decoration:none;cursor:pointer}
+.dk svg{width:20px;height:20px}
+.dk.no{opacity:.25}
+.dk-up{background:var(--ut);color:var(--us)}
+html[data-lv="0"] .dk-up{background:none}
+.dk.gauge{flex:1;width:auto;display:flex;flex-direction:column;justify-content:center;gap:6px;border-radius:23px}
+.dk:active{background:var(--fill)}
+.dots{display:flex;align-items:center;gap:7px}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--c)}
+.dots i.low{background:none;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,var(--c) 75%,var(--paper))}
+.dots i.trail{background:none;box-shadow:inset 0 0 0 2px var(--c)}
+.dots i.cur{width:13px;height:13px;background:var(--cs);box-shadow:0 0 0 3px var(--ct)}
+.gauge .lbl{font-size:12px;font-weight:650;line-height:1;color:var(--s)}
+
+/* Blatt «Wo du bist» (schmal): der Pfad als Leiter mit Namen, die Lage in der ganzen Bibel, Zufall */
+#sheet{width:100%;max-width:540px;max-height:88dvh;margin:auto auto 0;padding:0;border:0;border-radius:24px 24px 0 0;background:var(--paper);color:var(--ink);overflow:auto}
+#sheet::backdrop{background:rgba(10,12,10,.4)}
+#sheet[open]{animation:sheet-in .4s var(--ease)}
+@keyframes sheet-in{from{transform:translateY(36%);opacity:0}}
+.sh{padding:6px 16px calc(18px + env(safe-area-inset-bottom))}
+.sh-h{display:flex;align-items:center;justify-content:space-between;height:54px;padding-left:6px}
+.sh-h h2{font:600 20px/1 var(--serif)}
+.sh-x{appearance:none;display:grid;place-items:center;width:44px;height:44px;border:0;border-radius:50%;background:none;cursor:pointer}
+.sh-x svg{width:18px;height:18px}
+.ladder{list-style:none;margin:0 0 14px;padding:0}
+.ladder li{position:relative}
+.ladder li:not(:last-child)::after{content:"";position:absolute;left:20px;top:36px;bottom:-14px;border-left:2px solid var(--c)}
+.ladder li.cur::after,.ladder li.low::after,.ladder li.trail::after{border-left-style:dotted;border-left-color:color-mix(in srgb,var(--ink2) 50%,transparent)}
+.ladder a,.ladder li>span{position:relative;z-index:1;display:grid;grid-template-columns:26px minmax(0,1fr);column-gap:10px;align-items:center;min-height:50px;padding:5px 8px;border-radius:12px;color:inherit;text-decoration:none}
+.ladder a:active{background:var(--fill)}
+.ladder i{justify-self:center;width:12px;height:12px;border-radius:50%;background:var(--c)}
+.ladder li.low i{background:var(--paper);box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--c) 70%,var(--paper))}
+.ladder li.trail i{background:var(--paper);box-shadow:inset 0 0 0 2.5px var(--c)}
+.ladder li.cur i{width:16px;height:16px;background:var(--cs);box-shadow:0 0 0 5px var(--ct)}
+.ladder .lx{display:grid;gap:1px;min-width:0}
+.ladder small{font-size:12.5px;line-height:1.2;color:var(--ink2)}
+.ladder b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:600 17px/1.3 var(--serif)}
+.ladder li.cur b{color:var(--cs)}
+.ladder li.low small{font-size:14.5px}
+.strip{position:relative;display:flex;gap:2px;height:10px;margin:4px 8px 6px}
+.strip b{border-radius:2px;background:color-mix(in srgb,var(--ink) 16%,transparent)}
+.strip b.nt{margin-left:5px}
+.strip i{position:absolute;top:-3px;bottom:-3px;min-width:5px;border-radius:3px;background:var(--s)}
+.strip-l{margin:0 8px 16px;font-size:13px;color:var(--ink2)}
+.sh .entry{width:100%}
+
+#tip{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));z-index:40;transform:translateX(-50%);width:max-content;max-width:min(92vw,540px);padding:12px 16px;border-radius:14px;
+  background:var(--ink);color:var(--bg);font-size:14.5px;line-height:1.42;box-shadow:0 10px 30px rgba(0,0,0,.25);cursor:pointer;animation:tip-in .35s var(--ease)}
+#tip[hidden]{display:none}
+@keyframes tip-in{from{opacity:0;transform:translate(-50%,10px)}}
+
+/* Schmal (Smartphone, Tablet hoch): eine Spalte. Zuerst der Weg nach unten (Bild, Kernsatz, Boxen), dann die Themen zum Lesen;
+   ab Abschnitt zuerst der Bibeltext. Die Suche ist ein Knopf und öffnet sich über die Leiste. */
+@media not all and (min-width:861px) and (min-height:520px){
+  .bar{height:52px;gap:6px}
+  .path,#dice span{display:none}
+  .tools{gap:2px}
+  .tool{width:44px;height:44px;padding:0;justify-content:center}
+  .search{width:44px;transition:width .2s}
+  .search svg{left:14px;top:14px}
+  .search input{height:44px;padding-left:44px;background:none;cursor:pointer}
+  .search:not(:focus-within) input{color:transparent}
+  .search:not(:focus-within) input::placeholder{color:transparent}
+  .search:focus-within{position:absolute;left:8px;right:8px;width:auto;z-index:2}
+  .search:focus-within input{background:var(--fill);cursor:text}
+  .tabs{top:52px}
+  .boxes[data-size=l] .box{min-height:92px}
+  .boxes[data-size=l] .t{font-size:20px}
+  .boxes[data-size=l] .d{-webkit-line-clamp:3}
+  .boxes[data-size=m] .box{min-height:76px}
+  .boxes[data-size=m] .tx{justify-content:flex-start;padding:12px 13px 11px}
+  .boxes[data-size=m] .t{-webkit-line-clamp:2;font-size:17px}
+  .boxes[data-size=m] .d{display:none}
+  .boxes[data-size=s] .box{aspect-ratio:1;border-radius:11px}
+  .boxes[data-size=s] .k{font-size:19px}
+  .boxes[data-pic=tile] .k{font-size:17px}
+  .boxes:not([data-size=s]) .mm{display:flex}
+  .ask{padding:16px 16px 12px}
+  .story{grid-auto-columns:minmax(170px,62%)}
 }
 
-/* Laptop und Tablet quer: der Rahmen füllt das Fenster, die Seite selbst scrollt nicht. Lange Beschreibungen und der
-   Lesetext scrollen in ihrem Feld; die Boxen passen immer ganz hinein (fit). */
+/* Breit (Laptop, Tablet quer): der Rahmen füllt das Fenster, die Seite selbst scrollt nicht. Links die Beschreibung, rechts die
+   Ebene darunter; lange Beschreibungen und der Lesetext scrollen in ihrem Feld, die Boxen passen immer ganz hinein (fit). */
 @media (min-width:861px) and (min-height:520px){
   html,body{height:100%}
   body{display:flex;flex-direction:column;overflow:hidden}
   .bar{flex:none;position:static}
-  main{flex:1;min-height:0;width:100%;display:flex;gap:12px;padding:16px var(--pad)}
+  main{flex:1;min-height:0;width:100%;max-width:1600px;margin:0 auto;display:flex;gap:14px;padding:14px var(--pad) 16px}
   #stage{flex:1;min-width:0;min-height:0;display:flex;flex-direction:column}
   #rail{display:block;flex:none;width:126px}
-  .ring{flex:1;min-height:0;display:flex;flex-direction:column}
-  .frame{flex:1;min-height:0;display:flex;flex-direction:column;padding-bottom:28px}
-  .head{flex:none}
-  .panes{flex:1;min-height:0;grid-template-rows:minmax(0,1fr);align-items:stretch;margin-top:28px}
-  .info{overflow-y:auto;scrollbar-width:thin;padding-right:10px}
-  .tabs{position:sticky;top:0;z-index:1;background:var(--bg)}
-  .down{position:relative;top:0;display:flex;flex-direction:column;min-height:0}   /* relative: Halt für den Griff */
+  #dock{display:none}
+  #tip{bottom:26px}
+  .ring{flex:1;min-height:0;border-radius:25px;padding:0 8px 8px}
+  .ring-h{height:42px;padding:0 6px 0 4px}
+  .pager{display:inline-flex}
+  .frame{flex:1;min-height:0;border-radius:18px}
+  .head{padding:22px clamp(20px,3vw,38px) 19px;border-radius:18px 18px 0 0}
+  h1{font-size:clamp(30px,3.5vw,50px);line-height:1.08;letter-spacing:-.016em}
+  .panes{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-rows:minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:stretch;padding:0 clamp(20px,3vw,38px)}
+  .info{margin:0;overflow-y:auto;scrollbar-width:thin;padding:0 10px 28px 0}
+  .tabs{top:0;z-index:1;flex-wrap:wrap;row-gap:8px;overflow:visible;margin:0 0 24px;padding:20px 0 0}
+  .info>.panel:first-child{padding-top:24px}
+  .down{display:flex;flex-direction:column;min-height:0;padding:22px 0 26px clamp(24px,3.2vw,46px);border-left:1px solid var(--line)}
+  .panes:not(.text) .down{clip-path:inset(-40px 0 -40px -40px)}   /* was beim Zugleiten rechts übersteht, ist weg; der Griff links bleibt sichtbar */
   .panes.text .down{display:block;overflow-y:auto;scrollbar-width:thin;padding-right:10px}
-  .boxes{flex:1;min-height:0;align-content:start}
+  .grip{display:grid}
+  .boxes{flex:1;min-height:0;align-content:start;gap:12px}
+  .read{font-size:calc(20px*var(--fs))}
 }
+@media (min-width:1100px) and (min-height:520px){#alt{display:block;flex:none;width:92px}}
+@media (max-width:1180px){#dice span{display:none}#dice{padding:0 11px}}
 
 /* Endlos-Zoom. Hinein: die angetippte Box wird zum Rahmen (inner), der alte Rahmen wird zum äusseren Ring (outer) und sein
    Inhalt wächst unscharf um die Box herum aus dem Bild. Heraus: dasselbe rückwärts. Die Rahmen bewegen sich mit einer Feder
@@ -301,8 +528,8 @@ h1:focus-visible{outline:0}
 ::view-transition-group(outer),::view-transition-group(inner){animation-duration:.74s;animation-timing-function:cubic-bezier(.22,1,.36,1);animation-timing-function:linear(0, 0.05 3%, 0.165 6%, 0.309 9%, 0.456 12%, 0.632 16%, 0.773 20%, 0.895 25%, 0.967 30%, 1.004 35%, 1.018 40%, 1.019 46%, 1.014 52%, 1.007 60%, 1.002 70%, 1 80%, 1)}
 ::view-transition-old(outer),::view-transition-new(outer),::view-transition-old(inner),::view-transition-new(inner){height:100%;object-fit:cover;object-position:left top}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.26s}
-::view-transition-old(rail){display:none}
-::view-transition-new(rail){animation:none}
+::view-transition-old(rail),::view-transition-old(alt),::view-transition-old(dock),::view-transition-old(bar){display:none}
+::view-transition-new(rail),::view-transition-new(alt),::view-transition-new(dock),::view-transition-new(bar){animation:none}
 html[data-zoom=in]::view-transition-old(outer){transform-origin:var(--zx) var(--zy);animation:.74s cubic-bezier(.22,1,.36,1) both zoom-past;animation-timing-function:linear(0, 0.05 3%, 0.165 6%, 0.309 9%, 0.456 12%, 0.632 16%, 0.773 20%, 0.895 25%, 0.967 30%, 1.004 35%, 1.018 40%, 1.019 46%, 1.014 52%, 1.007 60%, 1.002 70%, 1 80%, 1)}
 html[data-zoom=in]::view-transition-new(outer){animation:.34s .22s ease-out both vt-in}
 html[data-zoom=in]::view-transition-old(inner){animation:.22s ease-out both vt-out}
@@ -326,20 +553,28 @@ html[data-zoom=prev]::view-transition-new(inner){animation:.46s .1s cubic-bezier
 @keyframes slide-in-l{from{transform:translateX(-56px);opacity:0}}
 @keyframes vt-out{to{opacity:0}}
 @keyframes vt-in{from{opacity:0}}
-@media (prefers-reduced-motion:reduce){.panes,.down,.down>*,.info,.ring,.panel,.panel *,.vid,.grip svg{transition:none!important}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 @media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
 </style>
 </head>
 <body>
 <header class="bar">
+  <a class="brand" href="#/" aria-label="Atmo Bible: zur ganzen Bibel"><svg viewBox="0 0 80 84" fill="none" stroke="currentColor" stroke-width="8" aria-hidden="true"><path d="M4 44V22a18 18 0 0 1 36 0a18 18 0 0 1 36 0v22H4Zm36-22v22"/><path d="M4 44v36h72V44M40 44v36"/></svg>Atmo Bible</a>
   <nav class="path" aria-label="Pfad"><ol id="path"></ol></nav>
-  <form class="search" role="search" id="search" autocomplete="off">
-    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.6 10.6 14 14"/></svg>
-    <input type="search" id="q" placeholder="Buch oder Stelle, z. B. Mk 3,24" aria-label="Buch oder Bibelstelle suchen" aria-controls="hits">
-    <ul class="hits" id="hits"></ul>
-  </form>
+  <div class="tools">
+    <button class="tool dice" id="dice" type="button" title="Zufällig in einen ausgearbeiteten Abschnitt eintauchen" aria-label="Irgendwo eintauchen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3"/><g fill="currentColor" stroke="none"><circle cx="5.4" cy="5.4" r="1"/><circle cx="10.6" cy="5.4" r="1"/><circle cx="8" cy="8" r="1"/><circle cx="5.4" cy="10.6" r="1"/><circle cx="10.6" cy="10.6" r="1"/></g></svg><span>Irgendwo eintauchen</span></button>
+    <button class="tool" id="aa" type="button" title="Schriftgrösse ändern" aria-label="Schriftgrösse ändern">Aa</button>
+    <form class="search" role="search" id="search" autocomplete="off">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="7" cy="7" r="4.6"/><path d="M10.6 10.6 14 14"/></svg>
+      <input type="search" id="q" placeholder="Buch oder Stelle, z. B. Mk 3,24" aria-label="Buch oder Bibelstelle suchen" aria-controls="hits">
+      <ul class="hits" id="hits"></ul>
+    </form>
+  </div>
 </header>
-<main><div id="stage"></div><aside id="rail" aria-label="Wo in der Bibel"></aside></main>
+<main><nav id="alt" aria-label="Flughöhe: von der ganzen Bibel bis zum Vers"></nav><div id="stage"></div><aside id="rail" aria-label="Wo in der Bibel"></aside></main>
+<nav id="dock" aria-label="Auftauchen, Flughöhe, zurück und weiter"></nav>
+<dialog id="sheet" aria-label="Wo du bist"></dialog>
+<div id="tip" role="status" hidden></div>
 <script>
 const NAV=/*__NAV__*/null
 const SUMS=/*__SUMMARIES__*/null
@@ -349,6 +584,7 @@ const WORDS=/*__WORDS__*/null     // Wörter je Buch im hochdeutschen Lesetext (
 const WEG=/*__WEG__*/null         // «Wie die Bibel zu dir kam»: Stationen aus Handschriften, Ausgaben und Übersetzungen
 const KUNST=/*__KUNST__*/null     // Werke zu Szenen (app/zoom/kunst.json, Art Institute of Chicago, gemeinfrei)
 const ORTE=/*__ORTE__*/null       // Orte je Vers (app/zoom/orte.json) und Grundkarte für Kapitel und Abschnitt
+const EXT=/*__EXT__*/null||'.json.gz'   // Endung der Pakete: .json.gz, oder .gz.txt (gzip in Base64) für Hosts ohne Binärdateien
 
 // ---------------------------------------------------------------- Gerüst
 const $=(s,r=document)=>r.querySelector(s);
@@ -368,6 +604,7 @@ function versesOf(s){const out=[],n=BOOK[s.book].verses_per_chapter;
   for(let c=s.c0;c<=s.c1;c++)for(let v=c===s.c0?s.v0:1;v<=(c===s.c1?s.v1:n[c-1]);v++)out.push({c,v});
   return out;}
 const span=(c0,v0,c1,v1)=>c0===c1?(v0===v1?`${c0},${v0}`:`${c0},${v0}–${v1}`):`${c0},${v0}–${c1},${v1}`;
+const KIND=['Bibel','Testament','Gruppe','Buch','Kapitel','Abschnitt','Vers'];   // die sieben Flughöhen
 
 // ---------------------------------------------------------------- Adressen: jede Ebene hat eine eigene
 // lv 0 Bibel · 1 Testament · 2 Buchgruppe · 3 Buch · 4 Kapitel · 5 Abschnitt · 6 Vers
@@ -435,20 +672,45 @@ const sumId=r=>r.lv===0?'SUM-BIBLE':r.lv===1?'SUM-'+r.t:r.lv===2?'SUM-'+r.g:r.lv
 const summary=r=>r.lv===5?r.sec.summary:(SUMS[sumId(r)]||{}).text||'';
 const picKey=r=>r.lv<3?sumId(r):r.lv===3?r.book:r.lv===4?`${r.book}.${r.ch}`:r.lv===5?r.sec.id:`${r.book}.${r.c}.${r.v}`;
 
+// ---------------------------------------------------------------- Gemerktes, nur auf diesem Gerät (localStorage): besuchte
+// Abschnitte (Spuren), die letzte Stelle (Weiterlesen), der tiefste Punkt des aktuellen Wegs (Spur im Höhenmesser), Schriftgrösse
+const mem={get(k,d){try{const v=localStorage.getItem('atmo.zoom.'+k);return v==null?d:JSON.parse(v);}catch(e){return d;}},
+  set(k,v){try{localStorage.setItem('atmo.zoom.'+k,JSON.stringify(v));}catch(e){}},
+  del(k){try{localStorage.removeItem('atmo.zoom.'+k);}catch(e){}}};
+const secKey=s=>`${s.book}/${s.c0}/${s.v0}`,SECKEY=Object.fromEntries(SECS.map(s=>[secKey(s),s]));
+let seen=new Set((mem.get('seen',[])||[]).filter(k=>SECKEY[k])),seenBk=new Set(),seenCh=new Set(),trail=mem.get('trail',null);
+function indexSeen(){seenBk=new Set();seenCh=new Set();
+  for(const k of seen){const s=SECKEY[k];seenBk.add(s.book);for(let c=s.c0;c<=s.c1;c++)seenCh.add(s.book+'/'+c);}}
+indexSeen();
+function visit(r){   // Abschnitt (oder ein Vers darin) geöffnet: als besucht merken, dazu die Stelle fürs Weiterlesen
+  if(r.lv<5)return;
+  mem.set('last',href(secRoute(r.sec)));
+  const k=secKey(r.sec);if(seen.has(k))return;
+  seen.add(k);indexSeen();mem.set('seen',[...seen]);
+}
+function keepTrail(r){   // liegt die neue Stelle auf dem gemerkten Weg, bleibt er; sonst beginnt hier ein neuer
+  const t=trail&&parse(trail);
+  if(t&&t.lv>=r.lv&&href(chain(t)[r.lv])===href(r))return;
+  trail=href(r);mem.set('trail',trail);
+}
+const isOff=k=>k.lv>=5?false:k.lv>=3?!hasText(k.book,k.lv===4?k.ch:null):!scopeBooks(k).some(b=>hasText(b));
+const isSeen=k=>k.lv>=5?seen.has(secKey(k.sec)):k.lv===4?seenCh.has(k.book+'/'+k.ch):k.lv===3?seenBk.has(k.book):scopeBooks(k).some(b=>seenBk.has(b));
+
 // ---------------------------------------------------------------- Pakete der App (b/…, l/de/…), bei Bedarf geladen
 const PACK={},pending={};
-let busy=false,dirty=false;   // läuft ein Übergang, wartet das Neuzeichnen bis zu seinem Ende
+let busy=false,dirty=false;   // läuft ein Übergang oder eine Geste, wartet das Neuzeichnen bis zu ihrem Ende
 async function fetchPack(name){
-  const res=await fetch(name+'.json.gz');if(!res.ok)throw new Error(name+': '+res.status);
-  const buf=new Uint8Array(await res.arrayBuffer());   // manche Server liefern .gz schon entpackt aus
+  const res=await fetch(name+EXT);if(!res.ok)throw new Error(name+': '+res.status);
+  let buf=new Uint8Array(await res.arrayBuffer());   // manche Server liefern .gz schon entpackt aus
+  if(EXT.endsWith('.txt')){const s=atob(new TextDecoder().decode(buf).trim());buf=Uint8Array.from(s,c=>c.charCodeAt(0));}   // Hosts ohne Binärdateien: gzip als Base64-Text
   const txt=buf[0]===0x1f&&buf[1]===0x8b?await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text():new TextDecoder().decode(buf);
   return JSON.parse(txt);
 }
 function load(name){
   if(PACK[name]||pending[name])return;
-  pending[name]=fetchPack(name).catch(()=>({})).then(d=>{PACK[name]=d;delete pending[name];if(busy)dirty=true;else paint();});
+  pending[name]=fetchPack(name).catch(()=>({})).then(d=>{PACK[name]=d;delete pending[name];if(busy||gesturing())dirty=true;else paint();});
 }
-const need=r=>['b/_overview',...(r.lv>=3?['b/'+r.book,'l/de/'+r.book]:[])];
+const need=r=>['b/_overview',...(r.lv>=3&&hasText(r.book)?['b/'+r.book,'l/de/'+r.book]:[])];   // Buchpakete gibt es nur für Bücher mit Bibeltext
 const ov=()=>PACK['b/_overview']||{};
 const bk=r=>PACK['b/'+r.book]||{};
 const layer=r=>(PACK['l/de/'+r.book]||{}).layer||{};
@@ -475,15 +737,25 @@ function refText(ref){
 }
 const refLink=ref=>{const r=refRoute(ref);return r?`<a href="${href(r)}">${esc(refText(ref))}</a>`:esc(ref);};
 const rich=s=>esc(s).replace(/\[\[([0-9A-Z]{3}(?:\.[0-9A-Z.\-]+)?)\]\]/g,(m,ref)=>refLink(ref));
-const paras=s=>String(s||'').split(/\n{2,}/).filter(Boolean).map(p=>`<p>${rich(p)}</p>`).join('');
+const paraList=s=>String(s||'').split(/\n{2,}/).filter(Boolean).map(p=>`<p>${rich(p)}</p>`);
+const paras=s=>paraList(s).join('');
 // Bücherangaben aus Zeit und Karte: [["GEN","12–37"],["JOS"]]
 const bookLinks=list=>list.filter(([b])=>BOOK[b]).map(([b,c])=>
   `<a href="${href({lv:3,book:b})}">${esc(BOOK[b].de)}${c?' '+esc(c):''}</a>`).join(', ');
 
-// ---------------------------------------------------------------- rechts: die Ebene darunter
+// ---------------------------------------------------------------- die Ebene darunter: Boxen, Lesetext, Vers
 const plural=(n,one,many)=>`${n} ${n===1?one:many}`;
 const NAMES=[['Testament','Testamente'],['Buchgruppe','Buchgruppen'],['Buch','Bücher'],['Kapitel','Kapitel'],['Abschnitt','Abschnitte']];
 const first=s=>{const m=String(s||'').match(/^.*?[.!?](?=\s|$)/);return m?m[0]:s||'';};
+function subline(r){   // Unterzeile im Kopf: Umfang oder Stelle der Ebene, aus dem Gerüst; Lesezeit wie bei «Wo anfangen?» (200 Wörter pro Minute)
+  if(r.lv===0)return 'Sieben Ebenen, von der ganzen Bibel bis zum einzelnen Wort im Urtext.';
+  if(r.lv===1)return `${plural(scopeBooks(r).length,'Buch','Bücher')} in ${plural(children(r).length,'Buchgruppe','Buchgruppen')}`;
+  if(r.lv===2)return plural(scopeBooks(r).length,'Buch','Bücher');
+  const B=BOOK[r.book];
+  if(r.lv===3){const w=WORDS[r.book],min=w&&Math.max(5,Math.round(w/200/5)*5);return plural(B.chapters,'Kapitel','Kapitel')+(min?`, etwa ${min} Minuten Lesezeit`:'');}
+  if(r.lv===4)return plural(B.verses_per_chapter[r.ch-1],'Vers','Verse');
+  return r.lv===5?`${B.de} ${crumb(r)}`:'';
+}
 function coreOf(r){   // Kernanalyse der Ebene (Buch im Übersichtspaket, Kapitel und Abschnitt im Buchpaket)
   if(r.lv===3)return (ov().core||[]).find(c=>c.ref===r.book);
   if(r.lv===4)return (bk(r).core||[]).find(c=>c.level==='chapter'&&(c.ref===`${r.book}.${r.ch}`||c.ref.startsWith(`${r.book}.${r.ch}.`)));
@@ -502,43 +774,66 @@ function thumb(k){   // Bild für die Box: nur gemalte Szenen. Strukturbilder (F
   }
   return thumbs.get(p.id);
 }
+// Vorschau in der Box: eine Zelle je Kind (Testament: je Gruppe eine Zeile mit ihren Büchern; Gruppe: Bücher; Buch: Kapitel;
+// Abschnitt: Verse). Kapitel haben keine (meist ein einziger Abschnitt); dort zeigt ein Punkt «schon besucht».
+const cell=c=>`<i class="${isOff(c)?'off':isSeen(c)?'seen':'on'}"></i>`;
+function mini(k){
+  if(k.lv===1)return `<span class="mm rows">${children(k).map(g=>`<span class="mr"><span class="ml">${esc(title(g))}</span><span class="mc">${children(g).map(cell).join('')}</span></span>`).join('')}</span>`;
+  if(k.lv===4)return '';
+  if(k.lv===5)return `<span class="mm">${`<i class="${isSeen(k)?'seen':'on'}"></i>`.repeat(versesOf(k.sec).length)}</span>`;
+  const cs=children(k);return cs.length>1?`<span class="mm">${cs.map(cell).join('')}</span>`:'';
+}
+// Wo es schon Bibeltext gibt: die ausgearbeiteten Bücher, als Ausweg aus Ebenen ohne Text
+const withText=()=>{const bs=NAV.books.filter(b=>hasText(b.code));
+  return bs.length?`<p class="empty more">Bibeltext gibt es schon in ${bs.map(b=>`<a href="${href({lv:3,book:b.code})}" data-fly="1">${esc(b.de)}</a>`).join(', ')}.</p>`:'';};
 function down(r){
   if(r.lv===6)return wordsHtml(r);
   if(r.lv===5)return readHtml(r);
   const kids=children(r);
-  if(!kids.length)return `<p class="empty">Für dieses Kapitel ist der Bibeltext noch nicht eingebunden.</p>`;
-  const off=k=>k.lv>=3&&!hasText(k.book,k.ch);
+  if(!kids.length)return `<p class="empty">Für dieses Kapitel ist der Bibeltext noch nicht eingebunden.</p>${withText()}`;
   const pics=kids.map(thumb),withPics=pics.every(Boolean);   // einheitlich: Bilder nur, wenn jede Box der Ebene eine gemalte Szene hat
-  return `<h2 class="count">${plural(kids.length,...NAMES[r.lv])}${kids.some(off)?' · grau: Bibeltext noch nicht eingebunden':''}</h2><div class="boxes"${withPics?' data-haspic="1"':''}>${kids.map((k,i)=>{
-    const name=k.lv===4?'Kapitel '+k.ch:title(k),sum=brief(k);
-    return `<a class="box${off(k)?' off':''}" href="${href(k)}" data-key="${href(k)}" style="--i:${i}" title="${esc(name+(sum?': '+sum:''))}">`+(withPics?`<span class="pic">${pics[i]}</span>`:'')+
-      `<span class="tx"><span class="k">${esc(shortLabel(k))}</span><span class="t">${esc(name)}</span><span class="d">${esc(sum)}</span></span></a>`;}).join('')}</div>`;
+  return `<h2 class="count"><i></i>${plural(kids.length,...NAMES[r.lv])}${kids.some(isOff)?'<small>Grau: Bibeltext noch nicht eingebunden</small>':''}</h2><div class="boxes"${withPics?' data-haspic="1"':''}>${kids.map((k,i)=>{
+    const name=k.lv===4?'Kapitel '+k.ch:title(k),sum=brief(k),off=isOff(k),sn=!off&&isSeen(k);
+    return `<a class="box${off?' off':''}${sn?' seen':''}" href="${href(k)}" data-key="${href(k)}" style="--i:${i}" title="${esc(name+(sum?': '+sum:'')+(sn?' (schon besucht)':''))}">`+(withPics?`<span class="pic">${pics[i]}</span>`:'')+
+      `<span class="tx"><span class="k">${esc(shortLabel(k))}</span><span class="t">${esc(name)}</span><span class="d">${esc(sum)}</span>${mini(k)}</span></a>`;}).join('')}</div>`;
 }
-// Alle Boxen ohne Scrollen ins rechte Feld: Spaltenzahl so, dass die Boxen möglichst gross und breiter als hoch bleiben
+// Breit: alle Boxen ohne Scrollen ins rechte Feld, Spaltenzahl so, dass die Boxen möglichst gross und breiter als hoch bleiben.
+// Schmal: Spalten nach Anzahl (wenige: Karten mit Satz; viele: zwei Spalten; Kapitel: Kacheln mit Zahl), Höhe nach Inhalt.
+const wide=matchMedia('(min-width:861px) and (min-height:520px)');
 function fit(){
   const g=$('.boxes');if(!g)return;
-  if(!matchMedia('(min-width:861px) and (min-height:520px)').matches){g.removeAttribute('style');for(const k of ['size','lines','short','pic'])delete g.dataset[k];return;}
-  const n=g.children.length,gap=n>60?4:n>20?8:12,W=g.clientWidth,H=g.clientHeight;
-  if(W<120)return;   // Spalte zugeklappt (Vollbild): beim Aufklappen rechnet setFull neu   // das Feld füllt den Rest des Rahmens
+  const n=g.children.length,pics=!!g.dataset.haspic;
+  if(!wide.matches){
+    const size=cur.lv===3?'s':n<=6?'l':'m',cols=cur.lv===3?(pics?4:n>60?6:5):n<=6?1:2;
+    g.style.cssText=`grid-template-columns:repeat(${cols},minmax(0,1fr));gap:${size==='s'?6:10}px;--lines:3;--pw:96px`;
+    g.dataset.size=size;g.dataset.pic=pics?(size==='s'?'tile':size==='l'?'row':''):'';
+    for(const k of ['lines','short','mm'])delete g.dataset[k];
+    return;
+  }
+  const gap=n>60?4:n>20?8:12,W=g.clientWidth,H=g.clientHeight;
+  if(W<120)return;   // Spalte zugeklappt (Vollbild): beim Aufklappen rechnet setFull neu
   let best=null;
   for(let c=1;c<=Math.min(n,16);c++){
-    const rows=Math.ceil(n/c),w=(W-gap*(c-1))/c,h=(H-gap*(rows-1))/rows,score=Math.min(w,(g.dataset.haspic&&n>8?1.4:2.2)*h);   // viele Boxen mit Bild: eher quadratisch, damit das Bild etwas zeigt
-    if(!best||score>best.score)best={c,w,h:Math.min(h,260),score};
+    const rows=Math.ceil(n/c),w=(W-gap*(c-1))/c,h=(H-gap*(rows-1))/rows,score=Math.min(w,(pics&&n>8?1.4:2.2)*h);   // viele Boxen mit Bild: eher quadratisch, damit das Bild etwas zeigt
+    if(!best||score>best.score)best={c,w,h:Math.min(h,cur.lv===0?340:260),score};
   }
   const {c,w,h}=best,size=h>=170&&w>=280?'xl':h>=92?'l':h>=40?'m':'s';
-  const [pad,head,line]={xl:[24,37,24],l:[16,28,21],m:[8,22,18],s:[0,0,1]}[size];
+  const [pad,head,line]={xl:[22,39,24],l:[16,30,21],m:[8,22,18],s:[0,0,1]}[size];
   let pic='',pw=0,ph=0;   // Platz für ein Bild: breite Box links, hohe Box oben
-  if(g.dataset.haspic){
+  if(pics){
     if(h>=80&&w>=300){pic='row';pw=Math.round(Math.min(h*1.3,w*.38));}
     else if(h>=210&&w>=190){pic='col';ph=Math.round(Math.min(w*.62,h*.46));}
     else if(h>=44&&w>=64)pic='tile';
   }
-  const lines=Math.floor((h-ph-2*pad-head)/line);
+  // Vorschau der übernächsten Ebene: nur wo unter Name und einem Satz noch Platz bleibt
+  const mmH=cur.lv===0?12+5*21:20,mm=(size==='xl'||size==='l')&&pic!=='tile'&&h-ph-2*pad-head-mmH>=(cur.lv===0?line:0);
+  const lines=Math.floor((h-ph-2*pad-head-(mm?mmH:0))/line);
   g.style.cssText=`grid-template-columns:repeat(${c},minmax(0,1fr));grid-auto-rows:${h}px;gap:${gap}px;--lines:${Math.max(1,lines)};--pw:${pw}px;--ph:${ph}px`;
   g.dataset.size=size;g.dataset.pic=pic;
+  if(mm)g.dataset.mm=1;else delete g.dataset.mm;
   g.dataset.lines=size==='m'&&w<190?0:Math.max(0,lines);   // schmale kleine Boxen: nur der Name, der Satz steht im Tooltip
   delete g.dataset.short;
-  if((size==='m'||pic==='tile')&&[...g.querySelectorAll('.t')].some(x=>x.scrollHeight>x.clientHeight+1))g.dataset.short=1;
+  if((size==='m'||pic==='tile')&&[...g.querySelectorAll('.t')].some(x=>x.scrollHeight>x.clientHeight+8))g.dataset.short=1;
 }
 addEventListener('resize',()=>requestAnimationFrame(fit));
 function readHtml(r){
@@ -551,22 +846,101 @@ function readHtml(r){
     if(p){html+=(open?'</p>':'')+`<h2>${esc(p.t)}</h2>`;open=false;}
     if(!open){html+='<p>';open=true;}
     const kr=verseRoute(r.sec,k);
-    html+=`<a class="v" href="${href(kr)}" data-key="${href(kr)}"><sup>${k.v}</sup>${esc(text[`${r.book}.${k.c}.${k.v}`]||'…')}</a> `;
+    html+=`<span class="v" role="link" tabindex="0" data-key="${href(kr)}"><sup>${k.v}</sup>${esc(text[`${r.book}.${k.c}.${k.v}`]||'…')}</span> `;
   }
   const n=sibling(r,1),where=n&&(n.book!==r.book?BOOK[n.book].de+' ':'')+crumb(n);
   const next=n?`<a class="next" href="${href(n)}"><span><b>Weiter</b><small>${esc(n.sec.title)} · ${esc(where)}</small></span>`+
     `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>`:'';
   return `<div class="read">${html}${open?'</p>':''}</div>${next}`;
 }
+// Vers: Stellen im deutschen Vers finden, die einem Wort (oder mehreren) des Urtexts zugeordnet sind. Die Zuordnung nennt je Wort
+// die deutsche Wiedergabe («ein Reich», getrennte Verben als «trat … auf»). Lange Wiedergaben zuerst, an Wortgrenzen, ohne
+// Überlappung; gleiche Wiedergaben in der Reihenfolge des Urtexts. Was sich nicht eindeutig findet, bleibt im Vers unmarkiert
+// und steht trotzdem beim Wort.
+const letter=ch=>!!ch&&/\p{L}/u.test(ch);
+function placeGroups(text,G){
+  const used=[],out=[],lastAt={};
+  const free=(a,b)=>!used.some(([x,y])=>a<y&&x<b);
+  const find=(part,from)=>{for(let i=text.indexOf(part,from);i>=0;i=text.indexOf(part,i+1)){const j=i+part.length;
+    if(!(letter(text[i-1])&&letter(part[0]))&&!(letter(text[j])&&letter(part[part.length-1]))&&free(i,j))return i;}return -1;};
+  const order=G.map((g,i)=>i).filter(i=>G[i].t).sort((a,b)=>G[b].t.length-G[a].t.length||a-b);
+  for(const gi of order){
+    const parts=G[gi].t.split(/\s*…\s*/).filter(Boolean);
+    const attempt=from=>{const sp=[];for(const p of parts){const i=find(p,from);if(i<0)return null;sp.push([i,i+p.length]);from=i+p.length;}return sp;};
+    const sp=attempt(lastAt[G[gi].t]||0)||attempt(0);
+    if(!sp)continue;
+    lastAt[G[gi].t]=sp[0][0]+1;
+    for(const [a,b] of sp){used.push([a,b]);out.push({a,b,g:gi});}
+  }
+  return out.sort((x,y)=>x.a-y.a);
+}
+/* Umschrift (Griechisch → lateinische Schrift), wie in der App: wissenschaftliche Umschrift nach dem Muster des SBL-Handbuchs:
+   η = ē, ω = ō, θ = th, φ = ph, χ = ch, ψ = ps, υ = y (in Diphthongen u), γγ/γκ/γξ/γχ = ng/nk/nx/nch, Spiritus asper = h,
+   betonte Silbe (Akut/Zirkumflex, nur die erste je Wort) als Akut. */
+const GRK={'α':'a','β':'b','γ':'g','δ':'d','ε':'e','ζ':'z','η':'ē','θ':'th','ι':'i','κ':'k','λ':'l','μ':'m','ν':'n','ξ':'x','ο':'o','π':'p','ρ':'r','σ':'s','ς':'s','ϲ':'s','τ':'t','υ':'y','φ':'ph','χ':'ch','ψ':'ps','ω':'ō'};
+function trWord(w){
+  const L=[];for(const ch of w.normalize('NFD')){if(/[̀-ͯ]/.test(ch)){if(L.length)L[L.length-1].m+=ch;}else L.push({b:ch.toLowerCase(),m:'',up:ch!==ch.toLowerCase()});}
+  let out='',rough=false,first=true,stressed=false;
+  for(let i=0;i<L.length;i++){const c=L[i],n=L[i+1];
+    if(!(c.b in GRK)){out+=c.b==='ʼ'||c.b==='’'?'’':(/[⸀-⸅=~+%^&*\/\\|.,;·:!?()«»"]/.test(c.b)?'':c.b);continue;}
+    let t,m=c.m;
+    if('αεηου'.includes(c.b)&&n&&((n.b==='υ'&&c.b!=='υ')||(c.b==='υ'&&n.b==='ι'))&&!n.m.includes('̈')){t=(c.b==='υ'?'u':GRK[c.b])+(n.b==='υ'?'u':'i');if(c.b==='ο'&&n.b==='υ')t='ou';m+=n.m;i++;}
+    else if(c.b==='ρ'&&m.includes('̔'))t='rh';
+    else if(c.b==='γ'&&n&&'γκξχ'.includes(n.b))t='n';
+    else t=GRK[c.b];
+    if(m.includes('̔')&&c.b!=='ρ')rough=true;
+    if(!stressed&&/[́͂]/.test(m)){t=t.replace(/([aeiouyēō])(?!.*[aeiouyēō])/,'$1́');stressed=true;}
+    if(m.includes('ͅ'))t+='i';
+    if(first&&rough){t='h'+t;}
+    if(first&&(c.up||L[0].up))t=t[0].toUpperCase()+t.slice(1);
+    first=false;rough=false;out+=t;}
+  return out.normalize('NFC');
+}
+let WG=[],picked=null;   // Wortgruppen des gezeigten Verses; die gewählte
+const WHINT='<p class="hint">Tippe ein Wort an, im Vers oder im Urtext: Es zeigt, was zusammengehört.</p>';
 function wordsHtml(r){
-  const ref=`${r.book}.${r.c}.${r.v}`,text=(layer(r).text||{})[ref],al=layer(r).align||{};
+  const ref=`${r.book}.${r.c}.${r.v}`,text=(layer(r).text||{})[ref],al=layer(r).align||{},he=BOOK[r.book].i<39,lang=he?'he':'el';
   const words=(bk(r).words||[]).filter(w=>w.ref===ref).sort((a,b)=>a.n-b.n);
   if(!text)return `<p class="empty">${pending['l/de/'+r.book]?'Text wird geladen …':'Für diesen Vers ist der Bibeltext noch nicht eingebunden.'}</p>`;
-  return `<p class="verse">${esc(text)}</p>`+(words.length?`<h2 class="count">Wort für Wort im ${BOOK[r.book].i<39?'Hebräischen':'Griechischen'}</h2>`+
-    `<dl class="words">${words.map(w=>`<dt lang="${BOOK[r.book].i<39?'he':'el'}">${esc(w.text)}</dt><dd>${esc((al[w.id]||{}).first===false?'':(al[w.id]||{}).target||'–')}</dd>`).join('')}</dl>`:'');
+  WG=[];picked=null;
+  const gOf=new Map();
+  for(const w of words){
+    const a=al[w.id]||{};
+    let g=a.target&&a.first===false?[...WG].reverse().find(x=>x.t===a.target):null;
+    if(!g){g={t:a.target||'',ws:[],note:''};WG.push(g);}
+    g.ws.push({o:w.text,lemma:(w.mac||{}).lemma||'',tr:he?w.wtr||'':trWord(w.word||w.text)});
+    if(a.note&&!g.note)g.note=a.note;
+    gOf.set(w,WG.indexOf(g));
+  }
+  let html='',pos=0;
+  for(const s of placeGroups(text,WG)){html+=esc(text.slice(pos,s.a))+`<span class="dw" role="button" tabindex="0" data-g="${s.g}">${esc(text.slice(s.a,s.b))}</span>`;pos=s.b;}
+  html+=esc(text.slice(pos));
+  if(!words.length)return `<p class="verse">${esc(text)}</p>`;
+  // Urtext in seiner Reihenfolge: je geschriebenes Wort eine Einheit (hebräisch können mehrere Teile dazugehören), darunter Umschrift und Wiedergabe
+  const units=[];
+  for(const w of words){const u=he&&units.length&&units[units.length-1].no===w.word_no?units[units.length-1]:null;
+    if(u)u.ws.push(w);else units.push({no:he?w.word_no:null,ws:[w],tr:he?w.wtr||'':trWord(w.word||w.text)});}
+  const said=new Set();
+  const ur=units.map(u=>{
+    const de=u.ws.map(w=>gOf.get(w)).filter(g=>WG[g].t&&!said.has(g)&&said.add(g)).map(g=>WG[g].t).join(' ');
+    return `<span class="u"><span class="o" lang="${lang}">${u.ws.map(w=>`<button type="button" class="ow" data-g="${gOf.get(w)}">${esc(w.text)}</button>`).join('')}</span>`+
+      `<span class="tr">${esc(u.tr)||'&nbsp;'}</span><span class="de">${esc(de)||'&nbsp;'}</span></span>`;}).join('');
+  return `<p class="verse">${html}</p><h2 class="count"><i></i>Wort für Wort im ${he?'Hebräischen':'Griechischen'}</h2>`+
+    `<div class="ur" dir="${he?'rtl':'ltr'}">${ur}</div><div class="wd" aria-live="polite">${WHINT}</div>`;
+}
+function pick(el){   // Wort im Vers oder im Urtext angetippt: alles hervorheben, was zur selben Zuordnung gehört
+  const d=$('.down'),g=el.dataset.g;
+  d.querySelectorAll('.dw.on,.ow.on').forEach(x=>x.classList.remove('on'));
+  if(g===picked){picked=null;$('.wd').innerHTML=WHINT;return;}
+  picked=g;d.querySelectorAll(`[data-g="${g}"]`).forEach(x=>x.classList.add('on'));
+  const G=WG[g],he=cur.lv===6&&BOOK[cur.book].i<39,lang=he?'he':'el',tr=[...new Set(G.ws.map(w=>w.tr).filter(Boolean))].join(' ');
+  const lem=[...new Set(G.ws.map(w=>w.lemma).filter(Boolean))];
+  $('.wd').innerHTML=`<p class="wo"><span lang="${lang}"${he?' dir="rtl"':''}>${esc(G.ws.map(w=>w.o).join(he?'':' '))}</span>${tr?`<small>${esc(tr)}</small>`:''}</p>`+
+    `<p>${G.t?`Im Vers wiedergegeben mit «${esc(G.t)}».`:'In der Übersetzung ohne eigenes Wort.'}${lem.length?` Grundform: <span lang="${lang}">${esc(lem.join(', '))}</span>.`:''}</p>`+
+    (G.note?`<p class="note">${rich(G.note)}</p>`:'');
 }
 
-// ---------------------------------------------------------------- links: Beschreibung dieser Ebene, als Reiter
+// ---------------------------------------------------------------- Beschreibung dieser Ebene, als Themen
 const fold=(h,html)=>html?`<details><summary><span>${rich(h)}</span></summary>${html}</details>`:'';
 const item=(h,body,note)=>fold(h,paras(body)+(note?`<p class="note">${rich(note)}</p>`:''));
 // offen statt eingeklappt: was man auf der Lernseite der Reihe nach liest (Kernaussage, Hintergrund, Deutungen)
@@ -589,36 +963,51 @@ function kidsHtml(r){
     k.lv===2?plural(GROUP[k.g].books.length,'Buch','Bücher'):k.lv===3?plural(BOOK[k.book].chapters,'Kapitel','Kapitel'):
     k.lv===4?plural(BOOK[k.book].verses_per_chapter[k.ch-1],'Vers','Verse'):(k.sec.c0===k.sec.c1&&k.sec.v0===k.sec.v1?'Vers ':'Verse ')+crumb(k);
   return `<div class="kids">${kids.map((k,i)=>{
-    const off=k.lv>=3&&!hasText(k.book,k.ch),text=sentences(summary(k),2)||brief(k);
+    const off=isOff(k),text=sentences(summary(k),2)||brief(k);
     return `<a class="kid${off?' off':''}" href="${href(k)}" data-to="${href(k)}"${withPics?' data-pic="1"':''}>${withPics?pics[i]:''}`+
       `<b>${esc(k.lv===4?'Kapitel '+k.ch:title(k))}</b><span class="km">${esc(meta(k))}</span>${text?`<span class="ks">${esc(text)}</span>`:''}</a>`;}).join('')}</div>`;
 }
-// Links auf der linken Seite führen nur eine Ebene tiefer: auf die Box rechts, in der das Ziel liegt. Ziele ausserhalb dieser Ebene
-// (oder auf ihr selbst) bleiben Text. So kommt man von links nie an den Boxen vorbei in tiefere Ebenen.
+// Verweise im Text führen an ihr Ziel (im Flug durch die Ebenen, siehe show). Liegt das Ziel unter dieser Ebene, leuchtet beim
+// Zeigen die Box auf, in der es liegt.
 function childOf(r,t){if(t.lv<=r.lv)return null;const c=chain(t);return href(c[r.lv])===href(r)?c[r.lv+1]:null;}
-function scopeLinks(root,r){
-  root.querySelectorAll('a[href^="#/"]').forEach(a=>{
-    if(a.dataset.to)return;
-    const k=childOf(r,parse(a.getAttribute('href')));
-    if(k){a.setAttribute('href',href(k));a.dataset.to=href(k);return;}
-    const s=document.createElement('span');s.className=a.className;s.innerHTML=a.innerHTML;a.replaceWith(s);
-  });
+function linkHints(root,r){
+  root.querySelectorAll('a[href^="#/"]').forEach(a=>{if(a.dataset.to)return;const k=childOf(r,parse(a.getAttribute('href')));if(k)a.dataset.hint=href(k);});
 }
-// Bibel: zuerst die Frage zum Weiterdenken, dann die grosse Geschichte in acht Stationen (Andis «Geschichte», gemalt)
-function bibleTop(){
-  const o=ov(),z=o.zug||{},st=z.story||[];
-  const q=(o.reflections||[]).filter(x=>x.subject==='SUM-BIBLE').sort((a,b)=>a.order-b.order)[0];
-  let h=q?`<div class="ask"><p class="q">${rich(q.q)}</p>${q.note?`<p>${rich(q.note)}</p>`:''}</div>`:'';
-  if(st.length)h+=`<h3>${esc(String(((z.labels||{}).de||{}).story_intro||'').split('.')[0])}</h3><ol class="story">${st.map((s,i)=>{const r=refRoute(s.ref);
+// Fragen zum Weiterdenken der Ebene: Bibel bis Buch aus dem Übersichtspaket, Kapitel (aus seinen Abschnitten) und Abschnitt aus dem Buchpaket
+function questionsOf(r){
+  const sort=l=>l.slice().sort((a,b)=>a.order-b.order);
+  if(r.lv===6)return [];
+  if(r.lv<=3){const sub=r.lv===3?r.book:sumId(r);return sort((ov().reflections||[]).filter(x=>x.subject===sub));}
+  const rf=bk(r).reflections||[];
+  if(r.lv===5)return sort(rf.filter(x=>r.sec.ids.includes(x.subject)));
+  return SECS.filter(s=>s.book===r.book&&r.ch>=s.c0&&r.ch<=s.c1).flatMap(s=>sort(rf.filter(x=>s.ids.includes(x.subject))));
+}
+let askList=[];
+const askHtml=()=>askList.length?`<aside class="ask" data-n="0" aria-label="Frage zum Weiterdenken"><p class="q">${rich(askList[0].q)}</p><p class="qa">${askList[0].note?rich(askList[0].note):''}</p>`+
+  (askList.length>1?'<button class="textbtn qn" type="button">Andere Frage</button>':'')+'</aside>':'';
+function nextAsk(el){const n=(+el.dataset.n+1)%askList.length,x=askList[n];el.dataset.n=n;$('.q',el).innerHTML=rich(x.q);$('.qa',el).innerHTML=x.note?rich(x.note):'';}
+// Einstiege auf der Ebene Bibel: weiterlesen, wo man war; irgendwo eintauchen
+const DICE='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="12" height="12" rx="3"/><g fill="currentColor" stroke="none"><circle cx="5.4" cy="5.4" r="1"/><circle cx="10.6" cy="5.4" r="1"/><circle cx="8" cy="8" r="1"/><circle cx="5.4" cy="10.6" r="1"/><circle cx="10.6" cy="10.6" r="1"/></g></svg>';
+function diceEntry(){
+  const todo=SECS.filter(s=>!seen.has(secKey(s))).length;
+  return `<button class="entry dice" type="button"><b>${DICE}Irgendwo eintauchen</b><span>${todo&&todo<SECS.length?`Zufällig in einen der ${todo} Abschnitte, die du noch nicht besucht hast.`:`Zufällig in einen der ${SECS.length} ausgearbeiteten Abschnitte.`}</span></button>`;
+}
+function entriesHtml(){
+  const l=mem.get('last',null),lr=l&&parse(l),ok=lr&&lr.lv===5;
+  return `<div class="entries">${ok?`<a class="entry" href="${href(lr)}" data-fly="1"><b><i></i>Weiterlesen</b><span>${esc(BOOK[lr.book].de+' '+crumb(lr))}: ${esc(lr.sec.title)}</span></a>`:''}${diceEntry()}</div>`;
+}
+// Bibel: die grosse Geschichte in acht Stationen (Andis «Geschichte», gemalt)
+function storyHtml(){
+  const z=ov().zug||{},st=z.story||[];if(!st.length)return '';
+  return `<h3>${esc(String(((z.labels||{}).de||{}).story_intro||'').split('.')[0])}</h3><ol class="story">${st.map((s,i)=>{const r=refRoute(s.ref);
     return `<li><a href="${r?href(r):'#/'}"><img src="${s.img}" alt=""><b><i>${i+1}</i>${esc(s.de.t)}</b><span>${esc(s.de.x)}</span><span class="ref">${esc(refText(s.ref))}</span></a></li>`;}).join('')}</ol>`;
-  return h;
 }
 // Wo anfangen: drei ganze Bücher mit Lesetext. shortcut: Auswahl von Claude, mit Andi zu klären; später aus den Daten
 const DOORS=['MRK','JON','PHP'];
 function doors(){
   const ds=DOORS.filter(b=>hasText(b));if(!ds.length)return '';
   return `<h3>Wo anfangen?</h3><div class="doors">${ds.map(b=>{const k={lv:3,book:b},w=WORDS[b],min=w&&Math.max(5,Math.round(w/200/5)*5);
-    return `<a class="door" href="${href(k)}"><b>${esc(BOOK[b].de)}</b><span>${esc(brief(k))}</span><span class="note">${plural(BOOK[b].chapters,'Kapitel','Kapitel')}${min?` · etwa ${min} Minuten`:''}</span></a>`;}).join('')}</div>`+
+    return `<a class="door" href="${href(k)}"><b>${esc(BOOK[b].de)}</b><span>${esc(brief(k))}</span><span class="note">${plural(BOOK[b].chapters,'Kapitel','Kapitel')}${min?`, etwa ${min} Minuten`:''}</span></a>`;}).join('')}</div>`+
     `<p class="note">Lesezeit geschätzt mit 200 Wörtern pro Minute.</p>`;
 }
 // ---------------------------------------------------------------- Leiste: wo in der Bibel
@@ -689,7 +1078,7 @@ function artHtml(r){
     return `<h3>${to?`<a href="${href(to)}">${head}</a>`:head}</h3><div class="art">${sz.werke.slice(0,per).map(w=>
       `<figure><img src="${esc(w.img)}" alt="${esc((part?part.title+' – ':'')+(w.k||'unbekannt'))}" loading="lazy" referrerpolicy="no-referrer">`+
       `<figcaption><b>${esc(w.k||'Unbekannt')}</b>${w.j?` · ${esc(w.j)}`:''}<br><a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(w.t)}</a></figcaption></figure>`).join('')}</div>`;}).join('')+
-    `<p class="note">Werke aus dem Art Institute of Chicago, gemeinfrei (Bilder CC0), nach dem Werktitel ausgewählt. Die Bilder kommen beim Lesen vom Museum.</p>`;
+    `<p class="note">Werke aus dem Art Institute of Chicago, gemeinfrei (Bilder CC0), nach dem Werktitel ausgewählt.</p>`;
 }
 // Karte im Kapitel und Abschnitt: Orte der Verse (OpenBible.info, scripts/zoom_orte.py) auf einem Ausschnitt der Grundkarte
 function placesMap(r){
@@ -723,16 +1112,27 @@ function placesMap(r){
     [[1,'Gebiete'],[2,'Gewässer']].map(([g,t])=>{const x=regs.filter(p=>p.g===g);return x.length?`<p>${t}: ${x.map(p=>`${esc(p.de)} (${vlink(p)}${away(p)})`).join('; ')}</p>`:'';}).join('')+
     `<p class="note">Orte und Lage nach OpenBible.info (CC BY 4.0), Namen wie im Bibeltext.${pts.some(p=>p.u&&!p.out)?' Hohler Punkt: Lage unsicher.':''}</p>`;
 }
+// Themen der Ebene. «top» steht schmal über den Boxen (Bild und Zusammenfassung, auf der Ebene Bibel die Frage und die Einstiege);
+// breit gehört alles in die linke Spalte.
 function tabs(r){
   const out=[],o=ov(),b=r.lv>=3?bk(r):{},pics=pictures(r),sum=summary(r);
   const ids=r.lv>=5?r.sec.ids:[];
   const mine=x=>ids.includes(x.subject);
-  // Überblick: ein Bild und die Zusammenfassung; alles Weitere eingeklappt
   const fig=pic=>`<div class="pic" role="img" aria-label="${esc(pic.alt)}">${pic.svg}</div>`;
-  let u=r.lv===0?bibleTop():pics.slice(0,1).map(fig).join('');
-  if(r.lv<6)u+=paras(sum).replace('<p>','<p class="lead">');
-  if(r.lv===0)u+=doors();
-  u+=r.lv===0?fold('Die Bibel in vier Bildern',pics.map(fig).join('')):fold('Weitere Bilder',pics.slice(1).map(fig).join(''));
+  askList=questionsOf(r);
+  const ask=askHtml(),img=pics.slice(0,1).map(fig).join(''),ps=r.lv<6?paraList(sum):[],lead=ps.join('').replace('<p>','<p class="lead">');
+  const stacked=!wide.matches&&r.lv<=4;
+  let top='',u='';
+  if(r.lv===0){
+    top=ask+entriesHtml();
+    u=storyHtml()+lead+doors()+fold('Die Bibel in vier Bildern',pics.map(fig).join(''));
+    if(!stacked){u=top+u;top='';}
+  }else if(stacked){   // schmal: Bild und Zusammenfassung über den Boxen, die Zusammenfassung zuerst gekürzt
+    const long=plain(sum).length>230||ps.length>1;
+    top=img+(ps.length?ps[0].replace('<p>',`<p class="lead${long?' clip':''}">`)+(ps.length>1?`<div class="lead-rest" hidden>${ps.slice(1).join('')}</div>`:'')+
+      (long?'<button class="textbtn lead-more" type="button" aria-expanded="false">Ganz lesen</button>':''):'');
+    u=ask+fold('Weitere Bilder',pics.slice(1).map(fig).join(''));
+  }else u=img+lead+ask+fold('Weitere Bilder',pics.slice(1).map(fig).join(''));
   const core=coreOf(r);
   if(core){
     if(core.gist)u+=open('Kernaussage',core.gist);
@@ -742,14 +1142,15 @@ function tabs(r){
   const panels=pics.flatMap(pic=>pic.panels||[]);
   if(panels.length)u+=fold('Im Bild',`<ol>${panels.map(p=>`<li>${rich(p.action)} ${p.ref?refLink(p.ref):''}</li>`).join('')}</ol>`);
   if(r.lv===5){const f=(b.findings||[]).filter(mine);if(f.length)u+=`<div class="open"><h3>Was auffällt</h3>`+`<ol>${f.map(x=>`<li>${rich(x.claim)}</li>`).join('')}</ol></div>`;}
+  if(r.lv===0&&(seen.size||mem.get('last',null)))u+=`<p class="note">Besuchte Abschnitte und die letzte Stelle merkt sich nur dieses Gerät. <button class="textbtn forget" type="button">Spuren löschen</button></p>`;
   if(r.lv===6){
     const d=(layer(r).decisions||{})[picKey(r)]||[],alt=(layer(r).alternatives||[]).filter(a=>a.ref===picKey(r));
-    u+=d.map(x=>item(`«${x.target}»`,x.note,(x.other_options||[]).length?'Auch möglich: '+x.other_options.join(', '):'')).join('');
+    u=d.map(x=>item(`«${x.target}»`,x.note,(x.other_options||[]).length?'Auch möglich: '+x.other_options.join(', '):'')).join('');
     if(u)out.push(['ueber','Übersetzung',u]);
     if(alt.length)out.push(['les','Lesarten',alt.map(a=>item(`«${a.from}» oder «${a.to}»`,a.note,
       a.of?`${a.support} von ${a.of} verglichenen Textausgaben lesen «${a.to}».`:'')).join('')]);
     if(!out.length)out.push(['ueber','Überblick',`<p class="empty">Zu diesem Vers gibt es noch keine Erklärung. Der Abschnitt hat mehr: <a href="${href(parent(r))}">${esc(title(parent(r)))}</a>.</p>`]);
-  }else out.push(['ueber','Überblick',u||`<p class="empty">Für diese Ebene gibt es noch keine Zusammenfassung.</p>`]);
+  }else if(u||!top)out.push(['ueber','Überblick',u||`<p class="empty">Für diese Ebene gibt es noch keine Zusammenfassung.</p>`]);
   const kd=r.lv<6&&kidsHtml(r);if(kd)out.push(['inhalt',TOPIC[r.lv],kd]);
   if(r.lv===0&&WEG.length)out.push(['weg','Herkunft',`<p>Wie der Text von den ältesten Handschriften bis in diese App kam.</p><ol class="weg">${WEG.map(s=>
     `<li><b>${esc(s.name)}</b><span class="when">${esc(s.date)}</span><span>${esc(s.text)}</span></li>`).join('')}</ol>`]);
@@ -789,8 +1190,46 @@ function tabs(r){
     const x=(b.xref||{})[picKey(r)]||[];
     if(x.length)out.push(['quer','Querverweise',`<ul>${x.map(([ref])=>`<li>${refLink(ref)}</li>`).join('')}</ul><p class="note">Nach Stimmen der Nutzer von OpenBible.info sortiert (CC BY), nicht fachlich geprüft.</p>`]);
   }
-  return out;
+  return {top,list:out};
 }
+
+// ---------------------------------------------------------------- Höhenmesser: sieben Punkte, breit links, schmal in der Leiste unten
+// Darüber liegen die Ebenen des Pfads (antippen taucht auf). Darunter die gemerkte Spur, falls man auf diesem Weg schon tiefer war
+// (antippen taucht im Flug wieder dorthin ein); sonst nur der Name der Ebene.
+function stops(){
+  const A=chain(cur),t=trail&&parse(trail),T=t&&t.lv>cur.lv&&href(chain(t)[cur.lv])===href(cur)?chain(t):[];
+  return KIND.map((k,i)=>({i,k,css:`--c:var(--b${i});--cs:var(--a${i});--ct:var(--d${i})`,...(i<cur.lv?{cls:'up',to:A[i]}:i===cur.lv?{cls:'cur'}:T[i]?{cls:'trail',to:T[i]}:{cls:'low'})}));
+}
+const stopTitle=s=>(s.cls==='up'?'Auftauchen: ':'Wieder eintauchen: ')+title(s.to);
+function drawAlt(){
+  $('#alt').innerHTML=`<ol>${stops().map(s=>`<li class="${s.cls}" style="${s.css}"${s.cls==='cur'?' aria-current="step"':''}>`+
+    (s.to?`<a href="${href(s.to)}"${s.cls==='trail'?' data-fly="1"':''} title="${esc(stopTitle(s))}"><i></i><span>${s.k}</span></a>`:`<span><i></i><span>${s.k}</span></span>`)+'</li>').join('')}</ol>`;
+}
+const ICON={up:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 13V3.5M3.8 7.5 8 3.3l4.2 4.2"/></svg>',
+  prev:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5"/></svg>',
+  next:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg>',
+  x:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg>'};
+function drawDock(){
+  const a=(cls,r,label,svg)=>r?`<a class="dk ${cls}" href="${href(r)}" aria-label="${esc(label+title(r))}">${svg}</a>`:`<span class="dk ${cls} no" aria-hidden="true">${svg}</span>`;
+  $('#dock').innerHTML=a('dk-up',parent(cur),'Auftauchen: ',ICON.up)+
+    `<button class="dk gauge" type="button" aria-haspopup="dialog" aria-label="Flughöhe: ${KIND[cur.lv]}. Pfad zeigen"><span class="dots">${stops().map(s=>`<i class="${s.cls}" style="${s.css}"></i>`).join('')}</span><span class="lbl">${KIND[cur.lv]}</span></button>`+
+    a('dk-prev',sibling(cur,-1),'Zurück: ',ICON.prev)+a('dk-next',sibling(cur,1),'Weiter: ',ICON.next);
+  $('#dock').classList.remove('away');dockHold=performance.now()+900;
+}
+function drawSheet(){
+  const [a,b]=extent(cur),g=NAV.groups.filter(x=>{const [p,q]=groupSpan(x);return p<b&&q>a;});
+  const row=s=>{const r=s.cls==='cur'?cur:s.to,inner=`<i></i><span class="lx"><small>${s.k}</small>${r?`<b>${esc(title(r))}</b>`:''}</span>`;
+    return `<li class="${s.cls}" style="${s.css}"${s.cls==='cur'?' aria-current="step"':''}>${s.to?`<a href="${href(s.to)}"${s.cls==='trail'?' data-fly="1"':''} aria-label="${esc(stopTitle(s))}">${inner}</a>`:`<span>${inner}</span>`}</li>`;};
+  $('#sheet').innerHTML=`<div class="sh"><div class="sh-h"><h2>Wo du bist</h2><button class="sh-x" type="button" aria-label="Schliessen">${ICON.x}</button></div>`+
+    `<ol class="ladder">${stops().map(row).join('')}</ol>`+
+    `<div class="strip" aria-hidden="true">${NAV.groups.map(x=>{const [p,q]=groupSpan(x);return `<b class="${x.books[0]==='MAT'?'nt':''}" style="flex:${q-p} 1 0"></b>`;}).join('')}`+
+    `<i style="left:${(a/TOTAL*100).toFixed(2)}%;width:${((b-a)/TOTAL*100).toFixed(2)}%"></i></div>`+
+    `<p class="strip-l">Lage in der ganzen Bibel${cur.lv?': '+esc(g.length===1?g[0].de:title(chain(cur)[1])):', von 1. Mose bis Offenbarung'}</p>${diceEntry()}</div>`;
+}
+const sheet=$('#sheet');
+function openSheet(){drawSheet();if(!sheet.open)sheet.showModal();}
+function closeSheet(){if(sheet.open)sheet.close();}
+sheet.addEventListener('click',e=>{if(e.target===sheet)closeSheet();});
 
 // ---------------------------------------------------------------- Seite zeichnen
 let cur=null,srcEl=null,full=false,painted='',jumped=null;
@@ -802,30 +1241,37 @@ function setFull(on){   // Vollbild an oder aus: nur das Attribut wechseln, die 
   if(!on)setTimeout(fit,calm.matches?0:560);   // Boxen an die wieder offene Spalte anpassen, bevor sie einblenden
 }
 function paint(){
-  const r=cur,stage=$('#stage');
+  const r=cur,stage=$('#stage'),root=document.documentElement;
   need(r).forEach(load);
-  // Logo der App (app/bible/logo.svg: B über zwei Quadraten) und Name; führt zur ganzen Bibel
-  const brand='<svg viewBox="0 0 80 84" fill="none" stroke="currentColor" stroke-width="8" aria-hidden="true"><path d="M4 44V22a18 18 0 0 1 36 0a18 18 0 0 1 36 0v22H4Zm36-22v22"/><path d="M4 44v36h72V44M40 44v36"/></svg>Atmo Bible';
-  $('#path').innerHTML=chain(r).map((x,i,a)=>i===0?`<li><a class="brand" href="#/"${a.length===1?' aria-current="page"':''}>${brand}</a></li>`:
-    i===a.length-1?`<li><span aria-current="page">${esc(crumb(x))}</span></li>`:`<li><a href="${href(x)}">${esc(crumb(x))}</a></li>`).join('');
+  root.dataset.lv=r.lv;
+  $('#path').innerHTML=chain(r).slice(1).map((x,i,a)=>{const inner=`<i style="--c:var(--b${x.lv})"></i>${esc(crumb(x))}`;
+    return i===a.length-1?`<li><span aria-current="page">${inner}</span></li>`:`<li><a href="${href(x)}">${inner}</a></li>`;}).join('');
   $('#path').scrollLeft=1e6;   // schmale Fenster: das Ende des Pfads (hier bin ich) bleibt sichtbar
-  const ts=tabs(r),up=parent(r);
   const again=painted===href(r),kept=again&&$('.info')?$('.info').scrollTop:0;   // Neuzeichnen nach dem Laden eines Pakets: Leseposition halten
-  if(!again)jumped=null;
+  if(!again){jumped=null;visit(r);keepTrail(r);}
+  const T=tabs(r),ts=T.list,up=parent(r);
   const text=r.lv>=5;   // ab Abschnitt: kein Griff und kein Vollbild, Bibeltext und Erklärung stehen immer nebeneinander
-  document.documentElement.toggleAttribute('data-full',full&&!text);
+  root.toggleAttribute('data-full',full&&!text);
   const grip=text?'':`<button class="grip" type="button">`+
     `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></button>`;
-  stage.innerHTML=(up?'<div class="ring">':'')+`<div class="frame"><div class="head"><h1 tabindex="-1">${esc(title(r))}</h1></div>`+
-    `<div class="panes${r.lv>=5?' text':''}"><section class="info" aria-label="Zu dieser Ebene"><nav class="tabs" aria-label="Themen dieser Ebene">${ts.map((t,i)=>
-      `<button class="tab" type="button" data-sec="${t[0]}" aria-controls="sec-${t[0]}"${i?'':' aria-current="true"'}>${t[1]}</button>`).join('')}</nav>`+
-    `<div class="panel">${ts.map((t,i)=>`<section class="sec" id="sec-${t[0]}" aria-label="${t[1]}">${i?`<h2 class="sec-h">${t[1]}</h2>`:''}${t[2]}</section>`).join('')}</div></section>`+
-    `<section class="down" aria-label="Ebene darunter">${grip}${down(r)}</section></div></div>`+(up?'</div>':'');
+  // Ring: Name der Ebene darüber (auftauchen), rechts zurück und weiter auf dieser Ebene
+  const sibs=up?children(up):[],at=sibs.findIndex(x=>href(x)===href(r));
+  const pg=(s,d)=>{const lab=s&&esc((d<0?'Zurück: ':'Weiter: ')+title(s)),svg=d<0?ICON.prev:ICON.next;
+    return s?`<a class="pg" href="${href(s)}" title="${lab}" aria-label="${lab}">${svg}</a>`:`<span class="pg" aria-hidden="true">${svg}</span>`;};
+  const ringH=up?`<div class="ring-h"><a class="riser" href="${href(up)}" title="Auftauchen (Taste −)" aria-label="Auftauchen: ${esc(title(up))}">${ICON.up}<span>${esc(title(up))}</span></a>`+
+    `<span class="pager">${pg(sibling(r,-1),-1)}<span class="pos">${at+1} von ${sibs.length}</span>${pg(sibling(r,1),1)}</span></div>`:'';
+  const info=`<section class="info" aria-label="Zu dieser Ebene">`+(ts.length>1?`<nav class="tabs" aria-label="Themen dieser Ebene">${ts.map((t,i)=>
+      `<button class="tab" type="button" data-sec="${t[0]}" aria-controls="sec-${t[0]}"${i?'':' aria-current="true"'}>${t[1]}</button>`).join('')}</nav>`:'')+
+    `<div class="panel">${ts.map((t,i)=>`<section class="sec" id="sec-${t[0]}" aria-label="${t[1]}">${i?`<h2 class="sec-h">${t[1]}</h2>`:''}${t[2]}</section>`).join('')}</div></section>`;
+  const dn=`<section class="down" aria-label="${text?'Bibeltext':'Ebene darunter'}">${grip}${down(r)}</section>`;
+  const top=T.top?`<section class="top">${T.top}</section>`:'';
+  stage.innerHTML=(up?`<div class="ring">${ringH}`:'')+`<article class="frame"><header class="head"><h1 tabindex="-1">${esc(title(r))}</h1>${subline(r)?`<p class="sub">${esc(subline(r))}</p>`:''}</header>`+
+    `<div class="panes${text?' text':''}">${wide.matches?info+dn:text?dn+info:top+dn+info}</div></article>`+(up?'</div>':'');
   if($('.grip'))gripText($('.grip'));
-  if(again)$('.info').scrollTop=kept;
+  if(again&&$('.info'))$('.info').scrollTop=kept;
   painted=href(r);spy();
   stage.querySelectorAll('.map.ort').forEach(unclutter);
-  scopeLinks($('.info',stage),r);
+  linkHints(stage,r);
   fit();
   stage.querySelectorAll('.pic g>text.lw-de:empty').forEach(x=>{if(x.parentNode.querySelector(':scope>circle'))x.parentNode.remove();});
   railAt=extent(r);peek=false;const sel=$('#rail .sel'),first=!sel.dataset.on;
@@ -833,48 +1279,61 @@ function paint(){
   if(first)sel.style.transition='none';   // beim ersten Zeichnen steht der Rahmen gleich richtig, erst danach wandert er
   placeSel();
   if(first){sel.offsetHeight;sel.style.transition='';sel.dataset.on=1;}
+  drawAlt();drawDock();if(sheet.open)drawSheet();
   document.title=`${title(r)} · Atmo Bible`;
 }
+wide.addEventListener('change',()=>{if(cur){painted='';paint();}});
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
-// Links: Laptop und Tablet scrollen im Feld (.info, Themen oben bleiben stehen), gestapelt scrollt das Fenster (Leiste 60 px)
+// Breit scrollt die linke Spalte in ihrem Feld (.info, Themen oben bleiben stehen), schmal scrollt das Fenster (Themen kleben unter der Leiste)
 const inField=()=>{const i=$('.info');return i&&getComputedStyle(i).overflowY==='auto';};
 function jump(key){
-  const s=$('#sec-'+key),info=$('.info');if(!s)return;jumped=key;
+  const s=$('#sec-'+key),info=$('.info'),nav=$('.tabs');if(!s)return;jumped=key;
   const behavior=calm.matches?'auto':'smooth';
-  if(inField())info.scrollTo({top:info.scrollTop+s.getBoundingClientRect().top-info.getBoundingClientRect().top-$('.tabs').offsetHeight-16,behavior});
-  else scrollTo({top:scrollY+s.getBoundingClientRect().top-76,behavior});
+  if(inField())info.scrollTo({top:info.scrollTop+s.getBoundingClientRect().top-info.getBoundingClientRect().top-nav.offsetHeight-16,behavior});
+  else scrollTo({top:scrollY+s.getBoundingClientRect().top-52-nav.offsetHeight-14,behavior});
 }
 // Welches Thema gerade oben steht; ganz unten gilt das zuletzt angetippte, wenn es zu sehen ist (kurze letzte Teile erreichen den Rand nie)
 function spy(){
   const info=$('.info'),nav=$('.tabs');if(!info||!nav)return;
   const secs=[...info.querySelectorAll('.sec')],field=inField();
-  const line=field?info.getBoundingClientRect().top+nav.offsetHeight+28:90;
+  const line=field?info.getBoundingClientRect().top+nav.offsetHeight+28:52+nav.offsetHeight+30;
   let on=secs.filter(s=>s.getBoundingClientRect().top<=line).pop()||secs[0];
-  const end=field&&info.scrollTop>0&&info.scrollTop+info.clientHeight>=info.scrollHeight-2;
+  const end=field?info.scrollTop>0&&info.scrollTop+info.clientHeight>=info.scrollHeight-2:scrollY>0&&innerHeight+scrollY>=document.documentElement.scrollHeight-2;
   const j=jumped&&$('#sec-'+jumped);
   if(end)on=j&&j.getBoundingClientRect().bottom>line?j:secs[secs.length-1];
   nav.querySelectorAll('.tab').forEach(b=>b.toggleAttribute('aria-current',b.dataset.sec===on.id.slice(4)));
-  const a=nav.querySelector('[aria-current]');if(a)a.setAttribute('aria-current','true');
+  const a=nav.querySelector('[aria-current]');
+  if(a){a.setAttribute('aria-current','true');if(!field&&nav.scrollWidth>nav.clientWidth)nav.scrollLeft=a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2;}
 }
 document.addEventListener('scroll',()=>requestAnimationFrame(spy),true);
+let lastY=0,dockHold=0;   // schmal, ab Abschnitt: die Leiste unten weicht beim Lesen nach unten und kommt beim Zurückscrollen wieder; nicht, wenn die Seite selbst scrollt (Wechsel der Ebene)
+addEventListener('scroll',()=>{const y=scrollY;if(performance.now()<dockHold){lastY=y;return;}if(Math.abs(y-lastY)<12)return;$('#dock').classList.toggle('away',!!cur&&cur.lv>=5&&y>lastY&&y>220);lastY=y;},{passive:true});
 function aim(box,frame){   // Mittelpunkt und Massstab des Zooms: die Box im Rahmen
   const b=box.getBoundingClientRect(),f=frame.getBoundingClientRect(),s=document.documentElement.style;
   s.setProperty('--zx',(b.left+b.width/2-f.left)/f.width*100+'%');
   s.setProperty('--zy',(b.top+b.height/2-f.top)/f.height*100+'%');
-  s.setProperty('--zk',Math.min(4,f.width/b.width));
+  s.setProperty('--zk',Math.min(4,f.width/Math.max(1,b.width)));
 }
-let navNo=0;
+// Wechsel der Ebene. Ein Schritt (Box, Ring, Nachbar) ist ein Übergang. Mehrere Ebenen nach oben: Ebene um Ebene, etwas schneller.
+// Ein «Flug» (Zufall, Spur, Verweis im Text, Einstiege) taucht zuerst bis zur gemeinsamen Ebene auf und dann Ebene um Ebene ein,
+// damit man sieht, wo das Ziel liegt; ab sieben Schritten (quer durch die Bibel) entfällt er. Antippen während des Flugs kürzt ab.
+let navNo=0,flyTo='',flying=0,skip=false;
 async function show(){
-  const no=++navNo,to=parse(location.hash),src=srcEl;srcEl=null;
+  const no=++navNo,to=parse(location.hash),src=srcEl,fly=flyTo===href(to);srcEl=null;flyTo='';
   const names=need(to);names.forEach(load);
-  if(cur&&names.some(n=>pending[n]))await Promise.race([Promise.all(names.map(n=>pending[n])),new Promise(r=>setTimeout(r,350))]);
+  if(cur&&names.some(n=>pending[n]))await Promise.race([Promise.all(names.map(n=>pending[n])),new Promise(r=>setTimeout(r,fly?1400:350))]);
   if(no!==navNo)return;   // inzwischen woanders hingeklickt
-  const up=cur&&cur.lv-to.lv>1&&chain(cur)[to.lv],steps=up&&href(up)===href(to)&&chain(cur).slice(to.lv,cur.lv).reverse();
-  if(steps&&document.startViewTransition&&!calm.matches){   // mehrere Ebenen zurück: der normale Zoom heraus, Ebene um Ebene und etwas schneller, damit man jede Stufe sieht
-    for(const [i,r] of steps.entries()){await go(r,null,i<steps.length-1?1.6:1.2);if(no!==navNo)return;}
-    return;
+  if(!cur||!document.startViewTransition||calm.matches)return go(to,src,1);
+  const A=chain(cur),B=chain(to);let i=0;while(i<A.length&&i<B.length&&href(A[i])===href(B[i]))i++;
+  const steps=[...A.slice(i-1,-1).reverse(),...B.slice(i)];
+  if(steps.length<2||!(i===B.length||fly&&steps.length<=6))return go(to,src,1);
+  flying=no;skip=false;
+  for(const [k,r] of steps.entries()){
+    if(skip){await go(to,null,1);break;}
+    await go(r,k?null:src,k<steps.length-1?(fly?2:1.6):1.2);
+    if(no!==navNo)break;
   }
-  return go(to,src,1);
+  if(flying===no)flying=0;
 }
 function go(to,src,rate){   // ein Übergang von der aktuellen Ebene zu «to»; gibt das Ende des Übergangs zurück
   const stage=$('#stage'),from=cur;
@@ -900,59 +1359,182 @@ function go(to,src,rate){   // ein Übergang von der aktuellen Ebene zu «to»; 
   });
   vt.ready.then(()=>{if(rate!==1)document.getAnimations().forEach(a=>{if(a.effect?.pseudoElement?.startsWith('::view-transition'))a.playbackRate=rate;});})
     .catch(()=>{});   // verdecktes Fenster: der Übergang entfällt, die Seite wechselt trotzdem
-  return vt.finished.catch(()=>{}).finally(()=>{clear();delete root.dataset.zoom;busy=false;if(dirty){dirty=false;paint();}$('h1',stage).focus({preventScroll:true});});
+  return vt.finished.catch(()=>{}).finally(()=>{clear();delete root.dataset.zoom;busy=false;if(dirty){dirty=false;paint();}$('h1',stage).focus({preventScroll:true});hello();});
 }
-// Zwei Finger auf dem Trackpad (kommt als Rad mit ctrl): auseinander zoomt in die Box unter dem Zeiger, zusammen zur Ebene darüber
-let pinch=0,pinchAt=0;
-addEventListener('wheel',e=>{
+addEventListener('hashchange',show);
+addEventListener('pointerdown',()=>{if(flying)skip=true;},true);
+function dice(){   // Zufall: am liebsten ein Abschnitt, den man noch nicht besucht hat
+  const here=cur&&cur.lv>=5?secKey(cur.sec):'',un=SECS.filter(s=>!seen.has(secKey(s))&&secKey(s)!==here),pool=un.length?un:SECS.filter(s=>secKey(s)!==here);
+  const s=pool[Math.floor(Math.random()*pool.length)];if(!s)return;
+  closeSheet();flyTo=href(secRoute(s));location.hash=flyTo;
+}
+
+// ---------------------------------------------------------------- Gesten
+// Zwei Finger auseinander auf einer Box (oder einem Vers): eintauchen. Zwei Finger zusammen: auftauchen. Ein Finger seitwärts:
+// weiter und zurück auf derselben Ebene. Während der Geste folgt das Bild den Fingern; ab der Schwelle zeigt es «loslassen».
+// Gleiche Regeln für das Trackpad (kommt als Rad mit ctrl, in Safari als gesture-Ereignisse).
+const IN=1.2,OUT=.84,stageEl=$('#stage');
+const boxAt=(x,y)=>{const el=document.elementFromPoint(x,y);return el&&el.closest?el.closest('.down [data-key]'):null;};
+function feel(s,box){
+  const f=$('.frame');if(!f)return;const up=parent(cur);
+  f.style.transition='none';
+  if(s>=1){
+    f.style.transform='';document.documentElement.removeAttribute('data-rise');
+    if(box){box.classList.add('aim');box.classList.toggle('go',s>=IN);box.parentElement.classList.add('aiming');
+      if(box.classList.contains('box')){box.style.transition='none';box.style.transform=`scale(${1+Math.min(.14,(s-1)*.3)})`;}}
+  }else{
+    if(box){box.classList.remove('aim','go');box.style.transform='';box.parentElement.classList.remove('aiming');}
+    f.style.transformOrigin='50% 35%';f.style.transform=`scale(${Math.max(.9,1-(1-s)*(up?.3:.06))})`;
+    document.documentElement.toggleAttribute('data-rise',!!up&&s<=OUT);
+  }
+}
+function settle(done){   // Geste zu Ende: bei Erfolg bleibt der Stand bis zum Übergang, sonst federt alles zurück
+  document.documentElement.removeAttribute('data-rise');
+  if(done)return;
+  setTimeout(()=>{if(dirty&&!busy&&!gesturing()){dirty=false;paint();}},520);   // inzwischen geladene Pakete: nach dem Zurückfedern neu zeichnen
+  const back=el=>{el.style.transition='transform .45s var(--spring),opacity .3s';el.style.transform='';el.style.opacity='';setTimeout(()=>{if(el.isConnected){el.style.transition='';el.style.transformOrigin='';}},480);};
+  const f=$('.frame');if(f)back(f);
+  document.querySelectorAll('.aim').forEach(b=>{b.classList.remove('aim','go');b.parentElement.classList.remove('aiming');back(b);});
+}
+function commit(s,box){
+  if(s>=IN&&box){srcEl=box;location.hash=box.dataset.key;return true;}
+  if(s<=OUT){const p=parent(cur);if(p){location.hash=href(p);return true;}}
+  return false;
+}
+function slide(dx){   // Wischen: der Rahmen geht mit; wo es nicht weitergeht, nur ein wenig
+  const f=$('.frame');if(!f)return;const k=sibling(cur,dx<0?1:-1)?.55:.15;
+  f.style.transition='none';f.style.transform=`translateX(${dx*k}px)`;f.style.opacity=String(1-Math.min(.35,Math.abs(dx)*k/420));
+}
+const T={mode:null};
+let pinch=0,gOn=false;   // Trackpad: aufgelaufener Weg des Rads; Safari: Geste läuft
+function gesturing(){return T.mode==='pinch'||T.mode==='swipe'||pinch!==0||gOn;}
+const hscroll=el=>{for(let e=el;e&&e!==stageEl;e=e.parentElement)if(e.scrollWidth>e.clientWidth+4&&/auto|scroll/.test(getComputedStyle(e).overflowX))return true;return false;};
+stageEl.addEventListener('touchstart',e=>{
+  if(e.touches.length===2&&!busy){const [a,b]=e.touches;if(T.mode==='swipe')settle(false);
+    T.mode='pinch';T.d0=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)||1;T.s=1;
+    T.box=boxAt((a.clientX+b.clientX)/2,(a.clientY+b.clientY)/2)||boxAt(a.clientX,a.clientY)||boxAt(b.clientX,b.clientY);}
+  else if(e.touches.length===1){const t=e.touches[0];T.mode='wait';T.x0=t.clientX;T.y0=t.clientY;T.t0=e.timeStamp;T.dx=0;
+    T.ok=!busy&&!hscroll(e.target)&&t.clientX>22&&t.clientX<innerWidth-22;}   // nicht am Bildschirmrand (dort wischt der Browser zurück) und nicht in seitlich scrollenden Streifen
+  else T.mode=null;
+},{passive:true});
+stageEl.addEventListener('touchmove',e=>{
+  if(T.mode==='pinch'){if(e.touches.length<2)return;const [a,b]=e.touches;if(e.cancelable)e.preventDefault();
+    T.s=Math.hypot(a.clientX-b.clientX,a.clientY-b.clientY)/T.d0;feel(T.s,T.box);return;}
+  if(e.touches.length!==1||!T.ok||T.mode==='scroll')return;
+  const t=e.touches[0],dx=t.clientX-T.x0,dy=t.clientY-T.y0;
+  if(T.mode==='wait'){if(Math.abs(dy)>10&&Math.abs(dy)>=Math.abs(dx)){T.mode='scroll';return;}
+    if(Math.abs(dx)>12&&Math.abs(dx)>1.5*Math.abs(dy))T.mode='swipe';}
+  if(T.mode==='swipe'){if(e.cancelable)e.preventDefault();T.dx=dx;slide(dx);}
+},{passive:false});
+function touchEnd(e){
+  if(T.mode==='pinch'){if(e.touches.length<2){settle(e.type==='touchend'&&commit(T.s,T.box));T.mode='done';}}
+  else if(T.mode==='swipe'){
+    const dx=T.dx,v=dx/Math.max(1,e.timeStamp-T.t0),d=Math.abs(dx)>70||Math.abs(v)>.55&&Math.abs(dx)>28?(dx<0?1:-1):0,s=d&&e.type==='touchend'?sibling(cur,d):null;
+    if(s)location.hash=href(s);
+    settle(!!s);T.mode='done';
+  }
+  if(!e.touches.length)T.mode=null;
+}
+stageEl.addEventListener('touchend',touchEnd);stageEl.addEventListener('touchcancel',touchEnd);
+let pinchAt=0,pinchBox=null,pinchT=0;
+addEventListener('wheel',e=>{   // Trackpad: zwei Finger spreizen kommt als Rad mit ctrl
   if(!e.ctrlKey)return;
   e.preventDefault();
   const now=performance.now();
-  if(now<pinchAt)return;            // kurze Pause nach einem Sprung
-  pinch-=e.deltaY;
-  if(Math.abs(pinch)<28)return;
-  const into=pinch>0;pinch=0;pinchAt=now+650;
-  if(into){const a=e.target.closest&&e.target.closest('a[data-key]');if(a){srcEl=a;location.hash=a.getAttribute('href');}}
-  else{const p=parent(cur);if(p)location.hash=href(p);}
+  if(now<pinchAt||busy)return;      // kurze Pause nach einem Sprung
+  if(!pinch)pinchBox=e.target.closest?e.target.closest('.down [data-key]'):null;
+  pinch-=e.deltaY;clearTimeout(pinchT);
+  const s=pinch>=0?1+pinch/28*(IN-1):1+pinch/28*(1-OUT);   // 28 Einheiten sind die Schwelle
+  if(Math.abs(pinch)>=28){const ok=commit(s,pinchBox);pinch=0;pinchAt=now+650;settle(ok);return;}
+  feel(s,pinchBox);
+  pinchT=setTimeout(()=>{pinch=0;settle(false);},170);
 },{passive:false});
-addEventListener('hashchange',show);
-let peek=false;
+let gBox=null;   // Safari: eigene Ereignisse für das Spreizen (Trackpad am Mac; auf dem iPhone zusätzlich zu den Berührungen)
+addEventListener('gesturestart',e=>{e.preventDefault();if(!T.mode){gOn=true;gBox=boxAt(e.clientX,e.clientY);}},{passive:false});
+addEventListener('gesturechange',e=>{e.preventDefault();if(gOn&&!T.mode&&!busy)feel(e.scale,gBox);},{passive:false});
+addEventListener('gestureend',e=>{e.preventDefault();const was=gOn;gOn=false;if(was&&!T.mode&&!busy)settle(commit(e.scale,gBox));},{passive:false});
+
+let peek=false,hoverBox=null;
 // Zeigen links (Liste, Links) hebt die Box rechts hervor, Zeigen rechts den Eintrag links; Teile eines Abschnitts markieren ihre Verse
 function mark(key,spanOf){
   document.querySelectorAll('.hl').forEach(x=>x.classList.remove('hl'));
   if(!key)return;
   if(spanOf){const [a,z]=spanOf.split('-').map(x=>x.split('.').map(Number)),n=(c,v)=>c*1000+v;
-    document.querySelectorAll('.down .v').forEach(v=>{const p=parse(v.getAttribute('href'));if(n(p.c,p.v)>=n(...a)&&n(p.c,p.v)<=n(...z))v.classList.add('hl');});}
+    document.querySelectorAll('.down .v').forEach(v=>{const p=parse(v.dataset.key);if(n(p.c,p.v)>=n(...a)&&n(p.c,p.v)<=n(...z))v.classList.add('hl');});}
   else document.querySelectorAll(`.down [data-key="${CSS.escape(key)}"]`).forEach(x=>x.classList.add('hl'));
   document.querySelectorAll(`.info .kid[data-to="${CSS.escape(key)}"]`).forEach(x=>x.classList.add('hl'));
 }
 document.addEventListener('pointerover',e=>{
-  const a=e.target.closest&&e.target.closest('a[href^="#/"]');
-  if(a)need(parse(a.getAttribute('href'))).forEach(load);
-  const left=a&&a.closest('.info')&&a.dataset.to;
+  if(e.pointerType==='touch')return;
+  const a=e.target.closest&&e.target.closest('a[href^="#/"],.v');
+  if(a)need(parse(a.dataset.key||a.getAttribute('href'))).forEach(load);
+  const left=a&&a.closest('.info,.top')&&(a.dataset.to||a.dataset.hint);
   let box=a&&a.closest('.down')&&a.matches('[data-key]')?a:null;   // Box oder Vers im rechten Feld
+  hoverBox=box;
   mark(left||(box&&box.dataset.key),left&&a.dataset.span);
   if(left&&!box)box=a;
   if(!box&&!peek)return;
-  peek=!!box;railAt=extent(box?parse(box.getAttribute('href')):cur);
+  peek=!!box;railAt=extent(box?parse(box.dataset.key||box.dataset.to||box.dataset.hint):cur);
   $('#rail .sel').classList.add('fast');placeSel();
 });
 document.addEventListener('click',e=>{
-  if(e.target.closest('.grip')){setFull(!full);return;}
-  const v=e.target.closest('.play');
+  const on=s=>e.target.closest(s);
+  if(on('.grip')){setFull(!full);return;}
+  const v=on('.play');
   if(v){v.outerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.dataset.yt)}?autoplay=1&rel=0&hl=de" title="${esc(v.dataset.name)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;return;}
-  const t=e.target.closest('.tab');
+  const t=on('.tab');
   if(t){jump(t.dataset.sec);return;}
-  const a=e.target.closest('a[href^="#/"]');if(a)srcEl=a.closest('[data-key]');
+  if(on('.dice')){dice();return;}
+  if(on('.qn')){nextAsk(on('.ask'));return;}
+  if(on('.gauge')){openSheet();return;}
+  if(on('.sh-x')){closeSheet();return;}
+  if(on('#aa')){nextSize();return;}
+  if(on('#tip')){$('#tip').hidden=true;return;}
+  if(on('.forget')){forget();return;}
+  const lm=on('.lead-more');
+  if(lm){const openNow=lm.getAttribute('aria-expanded')!=='true',top=lm.closest('.top'),rest=$('.lead-rest',top);
+    lm.setAttribute('aria-expanded',openNow);lm.textContent=openNow?'Weniger':'Ganz lesen';$('.lead',top).classList.toggle('clip',!openNow);if(rest)rest.hidden=!openNow;return;}
+  const w=on('.dw,.ow');
+  if(w){pick(w);return;}
+  const vs=on('.v');
+  if(vs){if(!String(getSelection()).trim()){srcEl=vs;location.hash=vs.dataset.key;}return;}   // Vers antippen taucht ein; beim Markieren von Text nicht
+  const a=on('a[href^="#/"]');
+  if(a){srcEl=a.closest('[data-key]');
+    if(a.dataset.fly||a.closest('.info,.top')&&!a.classList.contains('kid'))flyTo=a.getAttribute('href');   // Verweise und Einstiege: im Flug
+    if(a.closest('#sheet'))closeSheet();}
 });
+function defaultBox(){   // Taste +: die Box unter dem Zeiger, sonst die auf der gemerkten Spur, sonst die erste mit Bibeltext
+  const t=trail&&parse(trail),k=t&&t.lv>cur.lv&&href(chain(t)[cur.lv])===href(cur)?chain(t)[cur.lv+1]:null;
+  return (hoverBox&&hoverBox.isConnected?hoverBox:null)||(k&&$(`.down [data-key="${CSS.escape(href(k))}"]`))||$('.down [data-key]:not(.off)')||$('.down [data-key]');
+}
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&document.documentElement.hasAttribute('data-full')&&!(e.target.closest&&e.target.closest('input'))){setFull(false);return;}
-  if(e.target.closest('input')||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(e.target.closest('input,dialog')||e.metaKey||e.ctrlKey||e.altKey)return;
+  if((e.key==='Enter'||e.key===' ')&&e.target.matches('.dw')){e.preventDefault();pick(e.target);return;}
+  if(e.key==='Enter'&&e.target.matches('.v')){srcEl=e.target;location.hash=e.target.dataset.key;return;}
+  if(e.key==='/'){e.preventDefault();q.focus();return;}
+  if(e.key==='+'||e.key==='='){const f=document.activeElement,a=f&&f.matches&&f.matches('.down [data-key]')?f:defaultBox();if(a){srcEl=a;location.hash=a.dataset.key;}return;}
+  if(e.key==='-'){const p=parent(cur);if(p)location.hash=href(p);return;}
   const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;
   const t=e.target.closest('.tab');
   if(t){const ts=[...document.querySelectorAll('.tab')],n=ts[(ts.indexOf(t)+d+ts.length)%ts.length];n.focus();n.click();return;}
   const s=sibling(cur,d);if(s)location.hash=href(s);
 });
+
+// ---------------------------------------------------------------- Kleines: Hinweis, Schriftgrösse, Spuren löschen
+let tipT=0;
+function say(msg,ms){const el=$('#tip');el.textContent=msg;el.hidden=false;clearTimeout(tipT);tipT=setTimeout(()=>{el.hidden=true;},ms||2400);}
+function hello(){   // einmal, nach dem ersten Eintauchen: wie es auch geht
+  if(!cur||cur.lv<1||mem.get('tip',0))return;mem.set('tip',1);
+  say(matchMedia('(hover:none)').matches?'Zwei Finger auseinander: eintauchen. Zusammen: auftauchen. Seitwärts wischen: weiter.'
+    :'Tasten: + eintauchen, − auftauchen, ← → weiter. Auf dem Trackpad zwei Finger spreizen.',9000);
+}
+const SIZES=[1,1.12,1.26],SIZE_NAME=['normal','gross','sehr gross'];
+let size=Math.min(SIZES.length-1,Math.max(0,+mem.get('fs',0)||0));
+const applySize=()=>document.documentElement.style.setProperty('--fs',SIZES[size]);
+function nextSize(){size=(size+1)%SIZES.length;mem.set('fs',size);applySize();requestAnimationFrame(fit);say('Schrift: '+SIZE_NAME[size]);}
+applySize();
+function forget(){seen=new Set();indexSeen();trail=null;for(const k of ['seen','last','trail'])mem.del(k);painted='';paint();say('Spuren gelöscht.');}
 
 // ---------------------------------------------------------------- Suche: Buch oder Stelle
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]/g,'');
@@ -971,7 +1553,7 @@ const q=$('#q'),hits=$('#hits');
 q.addEventListener('input',()=>{const rs=q.value.trim()?find(q.value):[];
   hits.innerHTML=rs.map((r,i)=>`<li><a href="${href(r)}"${i?'':' class="on"'}>${esc(title(r))}</a></li>`).join('')||(q.value.trim()?'<li><span>Kein Buch und keine Stelle gefunden.</span></li>':'');});
 $('#search').addEventListener('submit',e=>{e.preventDefault();const a=$('a',hits);if(a){location.hash=a.getAttribute('href');q.value='';hits.innerHTML='';q.blur();}});
-hits.addEventListener('click',()=>{q.value='';hits.innerHTML='';});
+hits.addEventListener('click',()=>{q.value='';hits.innerHTML='';q.blur();});
 q.addEventListener('keydown',e=>{if(e.key==='Escape'){q.value='';hits.innerHTML='';q.blur();}});
 document.addEventListener('click',e=>{if(!e.target.closest('#search'))hits.innerHTML='';});
 
