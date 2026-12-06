@@ -14,12 +14,22 @@ Aufruf: python3 scripts/build_zoom.py            baut zuerst die App, weil die P
         python3 scripts/build_zoom.py --schnell  nur die Seite neu aus der Vorlage; Daten und Pakete vom letzten vollen Lauf
                                                 (build/zoom-daten.json; build/ liegt nicht im Repo). Für die Arbeit an der Vorlage.
 Ansehen: python3 -m http.server -d build/bible 8765  und dann http://localhost:8765/zoom.html
-Zwei Fassungen wie bei der App: build/bible/ (Pakete als .json.gz) und build/bible-txt/ (Pakete als gzip in Base64, .gz.txt,
-für Hosts ohne Binärdateien, z. B. die Vorschau als Claude-Artefakt).
+Prüfen:  node scripts/test_zoom.cjs   (Bedienung breit und schmal im Browser)
+
+Zwei Fassungen:
+  build/bible/zoom.html   neben der App: Pakete als .json.gz, Bilder des Bildlexikons einzeln (fig/…), Adressen wie #/MRK/3/20.
+  build/zoom-artefakt/    eigenständig für Hosts, die nur Textdateien und wenige Dateien zulassen, keine fremden Seiten laden und
+                          nur einfache Adressen durchreichen (Vorschau als Claude-Artefakt): Seite ohne Dokumentgerüst
+                          (index.html), Pakete als gzip in Base64 (.gz.txt), Bilder des Bildlexikons gebündelt (f/<n>.gz.txt, rund
+                          eine halbe Million Bytes je Bündel, in der Reihenfolge ihres ersten Vorkommens), Adressen wie #MRK-3-20,
+                          Videos nur als Link.
 """
+import base64
+import gzip
 import json
 import math
 import pathlib
+import re
 import shutil
 import sys
 
@@ -86,18 +96,75 @@ else:
     ZWISCHEN.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
 vorlage = (ROOT / "app/zoom/template.html").read_text(encoding="utf-8")
-for folder, ext in (("bible", ".json.gz"), ("bible-txt", ".gz.txt")):
-    out = ROOT / "build" / folder
-    if not out.is_dir():
-        continue
-    t = vorlage
-    for marker, payload in (("/*__NAV__*/null", d["nav"]), ("/*__SUMMARIES__*/null", d["sums"]), ("/*__SECTIONS__*/null", d["sections"]),
-                            ("/*__VIDEOS__*/null", rec("app/zoom/videos.json")), ("/*__WORDS__*/null", d["words"]),
-                            ("/*__WEG__*/null", d["weg"]), ("/*__ORTE__*/null", d["orte"]), ("/*__KUNST__*/null", rec("app/zoom/kunst.json")),
-                            ("/*__EXT__*/null", ext)):
-        assert t.count(marker) == 1, marker
-        t = t.replace(marker, dump(payload))
-    (out / "zoom.html").write_text(t, encoding="utf-8")
-    shutil.copytree(ROOT / "app/zoom/kunst", out / "kunst", dirs_exist_ok=True)   # Bilder zu «Kunst» (zoom_kunst.py)
-    shutil.copytree(ROOT / "app/zoom/fonts", out / "fonts", dirs_exist_ok=True)   # Schrift (Literata, SIL OFL 1.1)
-    print(f"PASS: build/{folder}/zoom.html")
+# Die dunklen Farben stehen zweimal in der Vorlage (System dunkel; ausdrückliche Wahl data-theme="dark"): beide Blöcke gleich?
+_d1 = re.search(r'@media \(prefers-color-scheme:dark\)\{:root:not\(\[data-theme="light"\]\)\{(.*?)\}\}\n', vorlage, re.S)
+_d2 = re.search(r'\n:root\[data-theme="dark"\]\{(.*?)\}\n', vorlage, re.S)
+assert _d1 and _d2 and _d1.group(1) == _d2.group(1), "Vorlage: die beiden Blöcke der dunklen Farben weichen voneinander ab"
+
+seite = vorlage
+for marker, payload in (("/*__NAV__*/null", d["nav"]), ("/*__SUMMARIES__*/null", d["sums"]), ("/*__SECTIONS__*/null", d["sections"]),
+                        ("/*__VIDEOS__*/null", rec("app/zoom/videos.json")), ("/*__WORDS__*/null", d["words"]),
+                        ("/*__WEG__*/null", d["weg"]), ("/*__ORTE__*/null", d["orte"]), ("/*__KUNST__*/null", rec("app/zoom/kunst.json"))):
+    assert seite.count(marker) == 1, marker
+    seite = seite.replace(marker, dump(payload))
+assert seite.count("/*__BUILD__*/null") == 1
+
+# ---- Fassung neben der App
+out = ROOT / "build/bible"
+(out / "zoom.html").write_text(seite, encoding="utf-8")
+shutil.copytree(ROOT / "app/zoom/kunst", out / "kunst", dirs_exist_ok=True)   # Bilder zu «Kunst» (zoom_kunst.py)
+shutil.copytree(ROOT / "app/zoom/fonts", out / "fonts", dirs_exist_ok=True)   # Schrift (Literata, SIL OFL 1.1)
+print("PASS: build/bible/zoom.html")
+
+# ---- eigenständige Fassung (siehe oben)
+art = ROOT / "build/zoom-artefakt"
+b64 = lambda daten: base64.b64encode(daten) + b"\n"
+index = art / "f/index.json"
+if "--schnell" in sys.argv and index.is_file():
+    figs = json.loads(index.read_text(encoding="utf-8"))   # Pakete und Bündel vom letzten vollen Lauf
+else:
+    if art.is_dir():
+        shutil.rmtree(art)
+    codes = [x["code"] for x in d["nav"]["books"]]
+    pakete = [out / "b/_overview.json.gz"] + [out / f"b/{c}.json.gz" for c in codes if (out / f"b/{c}.json.gz").is_file()]
+    reihe, gesehen = [], set()
+    for f in pakete:   # Pakete in die Textfassung; Bilder in der Reihenfolge ihres ersten Vorkommens
+        daten = f.read_bytes()
+        for ziel in (art / "b" / f.name.replace(".json.gz", ".gz.txt"),):
+            ziel.parent.mkdir(parents=True, exist_ok=True)
+            ziel.write_bytes(b64(daten))
+        for h in re.findall(r"fig/([0-9a-f]{16})\.webp", gzip.decompress(daten).decode("utf-8")):
+            if h not in gesehen:
+                gesehen.add(h)
+                reihe.append(h)
+    for f in sorted((out / "l/de").glob("*.json.gz")):
+        ziel = art / "l/de" / f.name.replace(".json.gz", ".gz.txt")
+        ziel.parent.mkdir(parents=True, exist_ok=True)
+        ziel.write_bytes(b64(f.read_bytes()))
+    figs, buendel, gross, n = {}, {}, 0, 0
+
+    def ablegen():
+        global buendel, gross, n
+        if buendel:
+            (art / "f").mkdir(parents=True, exist_ok=True)
+            (art / f"f/{n}.gz.txt").write_bytes(b64(gzip.compress(json.dumps(buendel, separators=(",", ":")).encode("utf-8"), compresslevel=9, mtime=0)))
+            buendel, gross, n = {}, 0, n + 1
+
+    for h in reihe:
+        daten = (out / f"fig/{h}.webp").read_bytes()
+        buendel[h] = base64.b64encode(daten).decode()
+        figs[h] = n
+        gross += len(daten)
+        if gross >= 500_000:
+            ablegen()
+    ablegen()
+    index.write_text(json.dumps(figs, separators=(",", ":")), encoding="utf-8")
+    shutil.copytree(ROOT / "app/zoom/kunst", art / "kunst", dirs_exist_ok=True)
+    shutil.copytree(ROOT / "app/zoom/fonts", art / "fonts", dirs_exist_ok=True)
+t = seite.replace("/*__BUILD__*/null", dump({"ext": ".gz.txt", "plain": True, "figs": figs, "embed": False}))
+# ohne Dokumentgerüst (der Host setzt es selbst): Titel als Name der Seite, Stil, Inhalt
+stil = re.search(r"<style>.*?</style>", t, re.S).group(0)
+inhalt = re.search(r"<body>\n(.*)</body>", t, re.S).group(1)
+(art / "index.html").write_text(f"<title>Atmo Bible Eintauchen</title>\n{stil}\n{inhalt}", encoding="utf-8")
+dateien = [f for f in art.rglob("*") if f.is_file() and f.name != "index.json"]
+print(f"PASS: build/zoom-artefakt/ ({len(dateien)} Dateien, {sum(f.stat().st_size for f in dateien) / 1e6:.0f} MB, {len(set(figs.values()))} Bildbündel)")

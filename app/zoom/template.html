@@ -22,7 +22,7 @@
    Terrakotta). Je Ebene vier Stufen: a = kräftig (Schrift, Zeichen), b = mittel (Punkte, Zellen), c = Fläche, d = Fläche betont.
    Sonst ist die Seite neutral: Papier, Tusche, feine Linien. */
 :root{
-  color-scheme:light dark;
+  color-scheme:light;
   --bg:#fff;--paper:#fff;--ink:#191B17;--ink2:#595C55;--line:#DEDEDA;--fill:#F2F3F0;
   --a0:#44547C;--b0:#93A4CF;--c0:#E9EFFD;--d0:#DAE3F9;
   --a1:#2D5A78;--b1:#7EABCA;--c1:#E4F1FC;--d1:#D1E6F7;
@@ -39,7 +39,9 @@
   --fs:1;   /* Schriftgrösse von Lesetext und Erklärungen (Knopf «Aa») */
   --sk-flaeche:var(--fill);
 }
-@media (prefers-color-scheme:dark){:root{
+/* Dunkel: einmal für «System dunkel» ohne ausdrückliche Wahl, einmal für die ausdrückliche Wahl (data-theme am Wurzelelement, wie es
+   z. B. ein Rahmen um die Seite setzt). Beide Blöcke müssen gleich sein; scripts/build_zoom.py prüft das. */
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
   --bg:#0F110F;--paper:#171917;--ink:#EFEEEB;--ink2:#A4A5A0;--line:#2C2F2C;--fill:#1F211F;
   --a0:#B5C7F4;--b0:#6E7FAB;--c0:#202635;--d0:#2C354B;
   --a1:#A0CEEF;--b1:#5886A6;--c1:#192834;--d1:#203849;
@@ -51,6 +53,18 @@
   /* Farbrollen der Strukturbilder (hell steht als Vorgabe im SVG), dunkel wie in der App */
   --sk-karte:#272726;--sk-text:var(--ink);--sk-text-leise:var(--ink2);--sk-linie:#3a3a39;--sk-a:#4A2C25;--sk-a-text:#FF9479;
   --sk-b:#1D3B3E;--sk-b-text:#55C8CE;--sk-c:#24402A;--sk-c-text:#8BCB7D;--sk-betont:#4A4A1E;--sk-marke-text:var(--bg);--sk-gestrichen:#30393D;--sk-pfeil:var(--ink2)}}
+:root[data-theme="dark"]{color-scheme:dark;
+  --bg:#0F110F;--paper:#171917;--ink:#EFEEEB;--ink2:#A4A5A0;--line:#2C2F2C;--fill:#1F211F;
+  --a0:#B5C7F4;--b0:#6E7FAB;--c0:#202635;--d0:#2C354B;
+  --a1:#A0CEEF;--b1:#5886A6;--c1:#192834;--d1:#203849;
+  --a2:#93D4DC;--b2:#488C94;--c2:#132B2D;--d2:#173C40;
+  --a3:#A7D4BA;--b3:#5F8C73;--c3:#1B2A22;--d3:#253B2F;
+  --a4:#C3CDA2;--b4:#7D865B;--c4:#25281A;--d4:#343823;
+  --a5:#DFC48E;--b5:#977C46;--c5:#2E2513;--d5:#413318;
+  --a6:#F0BA9A;--b6:#A77253;--c6:#332217;--d6:#482E1F;
+  /* Farbrollen der Strukturbilder (hell steht als Vorgabe im SVG), dunkel wie in der App */
+  --sk-karte:#272726;--sk-text:var(--ink);--sk-text-leise:var(--ink2);--sk-linie:#3a3a39;--sk-a:#4A2C25;--sk-a-text:#FF9479;
+  --sk-b:#1D3B3E;--sk-b-text:#55C8CE;--sk-c:#24402A;--sk-c-text:#8BCB7D;--sk-betont:#4A4A1E;--sk-marke-text:var(--bg);--sk-gestrichen:#30393D;--sk-pfeil:var(--ink2)}
 /* s/m/t = diese Ebene, u… = die Ebene darüber (Ring), d… = die Ebene darunter (Boxen), g… = zwei Ebenen darunter (Vorschau in den Boxen) */
 html[data-lv="0"]{--s:var(--a0);--m:var(--b0);--t:var(--c0);--t2:var(--d0);--us:var(--a0);--ut:var(--c0);--ut2:var(--d0);--ds:var(--a1);--dm:var(--b1);--dt:var(--c1);--dt2:var(--d1);--gs:var(--a3);--gm:var(--b3)}
 html[data-lv="1"]{--s:var(--a1);--m:var(--b1);--t:var(--c1);--t2:var(--d1);--us:var(--a0);--ut:var(--c0);--ut2:var(--d0);--ds:var(--a2);--dm:var(--b2);--dt:var(--c2);--dt2:var(--d2);--gs:var(--a3);--gm:var(--b3)}
@@ -71,7 +85,7 @@ button{font:inherit;color:inherit}
 h1,h2,h3,p{margin:0}
 
 /* Leiste oben: Name, Pfad (breit), Werkzeuge */
-.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:18px;height:56px;padding:0 var(--pad);background:var(--bg);border-bottom:1px solid var(--line);view-transition-name:bar}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;gap:18px;height:56px;padding:0 var(--pad);background:var(--bg);border-bottom:1px solid var(--line);view-transition-name:bar}
 .brand{display:inline-flex;align-items:center;gap:10px;flex:none;color:var(--ink);font-weight:650;text-decoration:none;white-space:nowrap}
 .brand svg{width:18px;height:19px}
 .path{flex:1;min-width:0}
@@ -98,7 +112,8 @@ h1,h2,h3,p{margin:0}
 .hits span{color:var(--ink2)}
 .hits a:hover,.hits a.on{background:var(--fill)}
 
-main{padding:10px 8px calc(92px + env(safe-area-inset-bottom))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:25;background:var(--bg)}   /* Streifen über der Leiste (Kerbe) */
+main{padding:10px max(8px,env(safe-area-inset-left,0px)) calc(92px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-right,0px))}
 #stage{touch-action:pan-y}   /* senkrecht scrollt der Browser; Spreizen und Wischen deutet die Seite (siehe Gesten) */
 
 /* Höhenmesser (breit, links): sieben Punkte von der ganzen Bibel bis zum Vers. Darüber: antippen taucht auf. Darunter: die
@@ -276,7 +291,7 @@ html[data-full] .panel p,html[data-full] .panel ol,html[data-full] .panel ul,htm
 .ow.on,.ow.on:hover{background:var(--paper);box-shadow:0 0 0 1.5px var(--s)}
 .u .tr{font-size:12.5px;line-height:1.3;color:var(--ink2);direction:ltr}
 .u .de{max-width:9.5em;font-size:13.5px;line-height:1.3;color:var(--s);text-align:center;direction:ltr}
-.wd{max-width:34em;min-height:76px;margin-top:14px;font-size:15.5px;line-height:1.5}
+.wd{max-width:34em;min-height:76px;margin-top:14px;font-size:15.5px;line-height:1.5;scroll-margin:16px 0 96px}
 .wd p{margin:0 0 4px}
 .wd .wo{font:calc(21px*var(--fs))/1.4 var(--serif)}
 .wd .wo small{font:14px/1 var(--ui);color:var(--ink2);margin-left:8px}
@@ -296,6 +311,7 @@ html[data-full] .panel p,html[data-full] .panel ol,html[data-full] .panel ul,htm
 .panel .lead,.top .lead{font-size:calc(19px*var(--fs));line-height:1.55}
 .top .lead{margin:0}
 .top .pic{margin-bottom:16px}
+.top .ask,.top .entries{margin-bottom:16px}
 .top .clip{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .top .lead-rest p{margin-top:.8em;font-size:calc(17px*var(--fs));line-height:1.6}
 .textbtn{appearance:none;margin:6px 0 0;padding:6px 0;border:0;background:none;color:var(--s);font-size:14.5px;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
@@ -317,7 +333,7 @@ html[data-full] .panel p,html[data-full] .panel ol,html[data-full] .panel ul,htm
 .next:hover svg{transform:translateX(3px)}
 
 /* Themen der Ebene: eine einzige Seite zum Scrollen; die Themen oben springen zu ihrem Teil und zeigen, wo man gerade liest */
-.tabs{position:sticky;top:56px;z-index:3;display:flex;column-gap:18px;margin:0 -16px 22px;padding:10px 16px 0;overflow-x:auto;scrollbar-width:none;background:var(--paper);border-bottom:1px solid var(--line)}
+.tabs{position:sticky;top:calc(56px + env(safe-area-inset-top,0px));z-index:3;display:flex;column-gap:18px;margin:0 -16px 22px;padding:10px 16px 0;overflow-x:auto;scrollbar-width:none;background:var(--paper);border-bottom:1px solid var(--line)}
 .tabs::-webkit-scrollbar{display:none}
 .tab{appearance:none;flex:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:0 0 11px;font-size:15px;font-weight:500;color:var(--ink2);cursor:pointer;white-space:nowrap}
 .tab:hover{color:var(--ink)}
@@ -407,7 +423,7 @@ html[data-lv="0"] .ask .q{font-size:calc(25px*var(--fs));line-height:1.25}
 .map .g.w{color:var(--sk-b-text,#00939A)}
 
 /* Leiste unten (schmal): für den Daumen. Auftauchen, Höhenmesser (antippen zeigt den Pfad), zurück und weiter. */
-#dock{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:30;display:flex;align-items:center;gap:2px;height:58px;padding:0 7px;
+#dock{position:fixed;left:max(10px,env(safe-area-inset-left,0px));right:max(10px,env(safe-area-inset-right,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:30;display:flex;align-items:center;gap:2px;height:58px;padding:0 7px;
   border-radius:29px;background:var(--paper);box-shadow:0 0 0 1px var(--line),0 10px 30px rgba(0,0,0,.16);transition:transform .35s var(--ease);view-transition-name:dock}
 #dock.away{transform:translateY(calc(100% + 30px))}
 .dk{appearance:none;display:grid;place-items:center;flex:none;width:46px;height:46px;padding:0;border:0;border-radius:50%;background:none;color:var(--ink);text-decoration:none;cursor:pointer}
@@ -455,6 +471,7 @@ html[data-lv="0"] .dk-up{background:none}
 .strip i{position:absolute;top:-3px;bottom:-3px;min-width:5px;border-radius:3px;background:var(--s)}
 .strip-l{margin:0 8px 16px;font-size:13px;color:var(--ink2)}
 .sh .entry{width:100%}
+.sh-n{margin:14px 8px 0}
 
 #tip{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));z-index:40;transform:translateX(-50%);width:max-content;max-width:min(92vw,540px);padding:12px 16px;border-radius:14px;
   background:var(--ink);color:var(--bg);font-size:14.5px;line-height:1.42;box-shadow:0 10px 30px rgba(0,0,0,.25);cursor:pointer;animation:tip-in .35s var(--ease)}
@@ -475,7 +492,7 @@ html[data-lv="0"] .dk-up{background:none}
   .search:not(:focus-within) input::placeholder{color:transparent}
   .search:focus-within{position:absolute;left:8px;right:8px;width:auto;z-index:2}
   .search:focus-within input{background:var(--fill);cursor:text}
-  .tabs{top:52px}
+  .tabs{top:calc(52px + env(safe-area-inset-top,0px))}
   .boxes[data-size=l] .box{min-height:92px}
   .boxes[data-size=l] .t{font-size:20px}
   .boxes[data-size=l] .d{-webkit-line-clamp:3}
@@ -489,7 +506,15 @@ html[data-lv="0"] .dk-up{background:none}
   .boxes:not([data-size=s]) .mm{display:flex}
   .ask{padding:16px 16px 12px}
   .story{grid-auto-columns:minmax(170px,62%)}
+  .entries{grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}   /* Einstiege nebeneinander und knapp, damit die Boxen nah bleiben */
+  .entry{padding:12px 13px}
+  .entry b{font-size:15px;gap:7px}
+  .entry span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px}
 }
+@media not all and (min-width:861px) and (min-height:520px){@media (min-width:600px){
+  .top{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px 24px;align-items:start}
+  .story{grid-auto-columns:minmax(190px,30%)}
+}}
 
 /* Breit (Laptop, Tablet quer): der Rahmen füllt das Fenster, die Seite selbst scrollt nicht. Links die Beschreibung, rechts die
    Ebene darunter; lange Beschreibungen und der Lesetext scrollen in ihrem Feld, die Boxen passen immer ganz hinein (fit). */
@@ -584,7 +609,11 @@ const WORDS=/*__WORDS__*/null     // Wörter je Buch im hochdeutschen Lesetext (
 const WEG=/*__WEG__*/null         // «Wie die Bibel zu dir kam»: Stationen aus Handschriften, Ausgaben und Übersetzungen
 const KUNST=/*__KUNST__*/null     // Werke zu Szenen (app/zoom/kunst.json, Art Institute of Chicago, gemeinfrei)
 const ORTE=/*__ORTE__*/null       // Orte je Vers (app/zoom/orte.json) und Grundkarte für Kapitel und Abschnitt
-const EXT=/*__EXT__*/null||'.json.gz'   // Endung der Pakete: .json.gz, oder .gz.txt (gzip in Base64) für Hosts ohne Binärdateien
+// Fassung der Seite, vom Bau gesetzt (scripts/build_zoom.py). Ohne Angabe: Pakete als .json.gz, Adressen wie #/MRK/3/20, Bilder des
+// Bildlexikons als einzelne Dateien (fig/…), Videos eingebettet. Für Hosts, die nur Textdateien, einfache Adressen (#MRK-3-20) und
+// keine fremden Seiten zulassen (Vorschau als Claude-Artefakt): ext '.gz.txt', plain, figs (Bild → Bündel f/<n>), embed false.
+const BUILD=/*__BUILD__*/null||{}
+const EXT=BUILD.ext||'.json.gz',PLAIN=!!BUILD.plain,FIGS=BUILD.figs||null,EMBED=BUILD.embed!==false;
 
 // ---------------------------------------------------------------- Gerüst
 const $=(s,r=document)=>r.querySelector(s);
@@ -608,22 +637,23 @@ const KIND=['Bibel','Testament','Gruppe','Buch','Kapitel','Abschnitt','Vers'];  
 
 // ---------------------------------------------------------------- Adressen: jede Ebene hat eine eigene
 // lv 0 Bibel · 1 Testament · 2 Buchgruppe · 3 Buch · 4 Kapitel · 5 Abschnitt · 6 Vers
-function parse(hash){
-  const p=decodeURIComponent(hash.replace(/^#\/?/,'')).split('/').filter(Boolean);
+function parse(hash){   // beide Schreibweisen: #/MRK/3/20/24 und #MRK-3-20-24 (Vers in einem anderen Kapitel: …/4.1 bzw. …-4-1)
+  const raw=decodeURIComponent(hash.replace(/^#\/?/,'')),p=(raw.includes('/')?raw.split('/'):raw.split('-')).filter(Boolean);
   if(p[0]==='t'&&TEST[p[1]])return {lv:1,t:p[1]};
-  if(p[0]==='g'&&GROUP[p[1]])return {lv:2,g:p[1]};
+  if(p[0]==='g'&&GROUP[p.slice(1).join('-')])return {lv:2,g:p.slice(1).join('-')};
   const b=BOOK[p[0]];if(!b)return {lv:0};
   const ch=+p[1];if(!(ch>=1&&ch<=b.chapters))return {lv:3,book:b.code};
   const sec=p[2]&&secsOf(b.code,ch).find(s=>s.v0===+p[2]);if(!sec)return {lv:4,book:b.code,ch};
   const r={lv:5,book:b.code,ch,sec};
   if(!p[3])return r;
-  const [x,y]=p[3].split('.').map(Number),vv=y?{c:x,v:y}:{c:ch,v:x};
+  const [x,y]=p[4]?[+p[3],+p[4]]:p[3].split('.').map(Number),vv=y?{c:x,v:y}:{c:ch,v:x};
   return versesOf(sec).some(k=>k.c===vv.c&&k.v===vv.v)?{...r,lv:6,...vv,c:vv.c}:r;
 }
 function href(r){
-  if(r.lv===0)return '#/';if(r.lv===1)return '#/t/'+r.t;if(r.lv===2)return '#/g/'+r.g;
-  let h='#/'+r.book;if(r.lv>=4)h+='/'+r.ch;if(r.lv>=5)h+='/'+r.sec.v0;
-  if(r.lv===6)h+='/'+(r.c===r.ch?r.v:r.c+'.'+r.v);return h;
+  const p=r.lv===0?[]:r.lv===1?['t',r.t]:r.lv===2?['g',r.g]:[r.book];
+  if(r.lv>=4)p.push(r.ch);if(r.lv>=5)p.push(r.sec.v0);
+  if(r.lv===6)p.push(r.c===r.ch?r.v:r.c+(PLAIN?'-':'.')+r.v);
+  return PLAIN?'#'+(p.join('-')||'bibel'):'#/'+p.join('/');
 }
 function parent(r){
   if(r.lv===6)return {lv:5,book:r.book,ch:r.ch,sec:r.sec};
@@ -720,6 +750,13 @@ function pictures(r){
   return own?[own]:r.lv===5?r.sec.parts.map(p=>one(p.id)).filter(Boolean):[];
 }
 const picture=r=>pictures(r)[0]||null;
+// Fassung ohne einzelne Bilddateien: die Bilder des Bildlexikons (fig/<Prüfsumme>.webp in Strukturbildern und Kapitelkacheln) kommen
+// gebündelt als Pakete f/<n>; fehlt ein Bündel noch, steht ein leeres Bild da, und die Seite zeichnet neu, sobald es geladen ist.
+const BLANK='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
+function figFix(html){
+  if(!FIGS)return html;
+  return html.replace(/fig\/([0-9a-f]{16})\.webp/g,(m,h)=>{const n=FIGS[h];if(n==null)return m;const pk=PACK['f/'+n];if(pk)return pk[h]?'data:image/webp;base64,'+pk[h]:BLANK;load('f/'+n);return BLANK;});
+}
 
 // ---------------------------------------------------------------- Text mit Links in die tieferen Ebenen
 function refRoute(ref){
@@ -804,8 +841,9 @@ function fit(){
   const g=$('.boxes');if(!g)return;
   const n=g.children.length,pics=!!g.dataset.haspic;
   if(!wide.matches){
-    const size=cur.lv===3?'s':n<=6?'l':'m',cols=cur.lv===3?(pics?4:n>60?6:5):n<=6?1:2;
-    g.style.cssText=`grid-template-columns:repeat(${cols},minmax(0,1fr));gap:${size==='s'?6:10}px;--lines:3;--pw:96px`;
+    const size=cur.lv===3?'s':n<=6?'l':'m',roomy=g.clientWidth>=620;   // Tablet hoch: mehr Spalten
+    const cols=cur.lv===3?`repeat(auto-fill,minmax(${pics?76:60}px,1fr))`:`repeat(${(n<=6?1:2)+(roomy&&n>1?1:0)},minmax(0,1fr))`;
+    g.style.cssText=`grid-template-columns:${cols};gap:${size==='s'?6:10}px;--lines:3;--pw:96px`;
     g.dataset.size=size;g.dataset.pic=pics?(size==='s'?'tile':size==='l'?'row':''):'';
     for(const k of ['lines','short','mm'])delete g.dataset[k];
     return;
@@ -938,6 +976,7 @@ function pick(el){   // Wort im Vers oder im Urtext angetippt: alles hervorheben
   $('.wd').innerHTML=`<p class="wo"><span lang="${lang}"${he?' dir="rtl"':''}>${esc(G.ws.map(w=>w.o).join(he?'':' '))}</span>${tr?`<small>${esc(tr)}</small>`:''}</p>`+
     `<p>${G.t?`Im Vers wiedergegeben mit «${esc(G.t)}».`:'In der Übersetzung ohne eigenes Wort.'}${lem.length?` Grundform: <span lang="${lang}">${esc(lem.join(', '))}</span>.`:''}</p>`+
     (G.note?`<p class="note">${rich(G.note)}</p>`:'');
+  $('.wd').scrollIntoView({block:'nearest',behavior:calm.matches?'auto':'smooth'});   // die Erklärung zum Wort ins Bild holen
 }
 
 // ---------------------------------------------------------------- Beschreibung dieser Ebene, als Themen
@@ -971,7 +1010,7 @@ function kidsHtml(r){
 // Zeigen die Box auf, in der es liegt.
 function childOf(r,t){if(t.lv<=r.lv)return null;const c=chain(t);return href(c[r.lv])===href(r)?c[r.lv+1]:null;}
 function linkHints(root,r){
-  root.querySelectorAll('a[href^="#/"]').forEach(a=>{if(a.dataset.to)return;const k=childOf(r,parse(a.getAttribute('href')));if(k)a.dataset.hint=href(k);});
+  root.querySelectorAll('a[href^="#"]').forEach(a=>{if(a.dataset.to)return;const k=childOf(r,parse(a.getAttribute('href')));if(k)a.dataset.hint=href(k);});
 }
 // Fragen zum Weiterdenken der Ebene: Bibel bis Buch aus dem Übersichtspaket, Kapitel (aus seinen Abschnitten) und Abschnitt aus dem Buchpaket
 function questionsOf(r){
@@ -1000,7 +1039,7 @@ function entriesHtml(){
 function storyHtml(){
   const z=ov().zug||{},st=z.story||[];if(!st.length)return '';
   return `<h3>${esc(String(((z.labels||{}).de||{}).story_intro||'').split('.')[0])}</h3><ol class="story">${st.map((s,i)=>{const r=refRoute(s.ref);
-    return `<li><a href="${r?href(r):'#/'}"><img src="${s.img}" alt=""><b><i>${i+1}</i>${esc(s.de.t)}</b><span>${esc(s.de.x)}</span><span class="ref">${esc(refText(s.ref))}</span></a></li>`;}).join('')}</ol>`;
+    return `<li><a href="${href(r||{lv:0})}"><img src="${s.img}" alt=""><b><i>${i+1}</i>${esc(s.de.t)}</b><span>${esc(s.de.x)}</span><span class="ref">${esc(refText(s.ref))}</span></a></li>`;}).join('')}</ol>`;
 }
 // Wo anfangen: drei ganze Bücher mit Lesetext. shortcut: Auswahl von Claude, mit Andi zu klären; später aus den Daten
 const DOORS=['MRK','JON','PHP'];
@@ -1023,7 +1062,7 @@ function extent(r){   // erster und letzter Vers der Ebene, gezählt ab 1. Mose 
 const groupSpan=g=>[START[g.books[0]],START[g.books[g.books.length-1]]+VERSES[BOOK[g.books[g.books.length-1]].i]];
 function buildRail(){
   $('#rail').innerHTML=`<div class="track">${NAV.groups.map(g=>{const [a,b]=groupSpan(g);
-    return `<a class="grp${g.books[0]==='MAT'?' nt':''}" href="#/g/${g.id}" data-g="${g.id}" style="flex:${b-a} 1 0" title="${esc(g.de)}">`+
+    return `<a class="grp${g.books[0]==='MAT'?' nt':''}" href="${href({lv:2,g:g.id})}" data-g="${g.id}" style="flex:${b-a} 1 0" title="${esc(g.de)}">`+
       `<b>${g.books.map(c=>`<i data-b="${c}" style="flex:${VERSES[BOOK[c].i]} 1 0"></i>`).join('')}</b><span>${esc(g.de)}</span></a>`;}).join('')}<i class="sel"></i></div>`;
 }
 function railY(pos){   // Lage eines Verses in der Leiste (px ab oberem Rand), gemessen an seinem Buch
@@ -1124,13 +1163,14 @@ function tabs(r){
   const stacked=!wide.matches&&r.lv<=4;
   let top='',u='';
   if(r.lv===0){
-    top=ask+entriesHtml();
+    top=stacked?`<div>${ask}</div><div>${entriesHtml()}</div>`:ask+entriesHtml();
     u=storyHtml()+lead+doors()+fold('Die Bibel in vier Bildern',pics.map(fig).join(''));
     if(!stacked){u=top+u;top='';}
   }else if(stacked){   // schmal: Bild und Zusammenfassung über den Boxen, die Zusammenfassung zuerst gekürzt
     const long=plain(sum).length>230||ps.length>1;
-    top=img+(ps.length?ps[0].replace('<p>',`<p class="lead${long?' clip':''}">`)+(ps.length>1?`<div class="lead-rest" hidden>${ps.slice(1).join('')}</div>`:'')+
-      (long?'<button class="textbtn lead-more" type="button" aria-expanded="false">Ganz lesen</button>':''):'');
+    const tx=ps.length?ps[0].replace('<p>',`<p class="lead${long?' clip':''}">`)+(ps.length>1?`<div class="lead-rest" hidden>${ps.slice(1).join('')}</div>`:'')+
+      (long?'<button class="textbtn lead-more" type="button" aria-expanded="false">Ganz lesen</button>':''):'';
+    top=(img?`<div>${img}</div>`:'')+(tx?`<div>${tx}</div>`:'');
     u=ask+fold('Weitere Bilder',pics.slice(1).map(fig).join(''));
   }else u=img+lead+ask+fold('Weitere Bilder',pics.slice(1).map(fig).join(''));
   const core=coreOf(r);
@@ -1156,7 +1196,9 @@ function tabs(r){
     `<li><b>${esc(s.name)}</b><span class="when">${esc(s.date)}</span><span>${esc(s.text)}</span></li>`).join('')}</ol>`]);
   // Video: Übersicht je Testament, Buchvideo(s) je Buch
   const vids=r.lv===1?VIDEOS.testaments[r.t]:r.lv===3?VIDEOS.books[r.book]:null;
-  if(vids&&vids.length)out.push(['video','Video',vids.map(([id,name])=>`<figure class="vid"><button class="play" type="button" data-yt="${esc(id)}" data-name="${esc(name)}" aria-label="Video abspielen: ${esc(name)}"><img src="https://i.ytimg.com/vi/${encodeURIComponent(id)}/maxresdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><i></i></button>`+
+  if(vids&&vids.length&&!EMBED)out.push(['video','Video',`<ul>${vids.map(([id,name])=>`<li><a href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">${esc(name)}</a></li>`).join('')}</ul>`+
+    `<p class="note">Videos von BibleProject – Deutsch; sie öffnen sich auf YouTube.</p>`]);
+  else if(vids&&vids.length)out.push(['video','Video',vids.map(([id,name])=>`<figure class="vid"><button class="play" type="button" data-yt="${esc(id)}" data-name="${esc(name)}" aria-label="Video abspielen: ${esc(name)}"><img src="https://i.ytimg.com/vi/${encodeURIComponent(id)}/maxresdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><i></i></button>`+
     `<figcaption>${esc(name)}</figcaption></figure>`).join('')+`<p class="note">Videos und Vorschaubilder von BibleProject – Deutsch auf YouTube.</p>`]);
   // Hintergrund
   const bg=r.lv<=3?(o.bg||[]).filter(x=>x.scope===['bible','testament','book_group','book'][r.lv]&&(r.lv===0||[0,x.testament===r.t,x.group===r.g,x.book===r.book][r.lv])):
@@ -1224,7 +1266,8 @@ function drawSheet(){
     `<ol class="ladder">${stops().map(row).join('')}</ol>`+
     `<div class="strip" aria-hidden="true">${NAV.groups.map(x=>{const [p,q]=groupSpan(x);return `<b class="${x.books[0]==='MAT'?'nt':''}" style="flex:${q-p} 1 0"></b>`;}).join('')}`+
     `<i style="left:${(a/TOTAL*100).toFixed(2)}%;width:${((b-a)/TOTAL*100).toFixed(2)}%"></i></div>`+
-    `<p class="strip-l">Lage in der ganzen Bibel${cur.lv?': '+esc(g.length===1?g[0].de:title(chain(cur)[1])):', von 1. Mose bis Offenbarung'}</p>${diceEntry()}</div>`;
+    `<p class="strip-l">Lage in der ganzen Bibel${cur.lv?': '+esc(g.length===1?g[0].de:title(chain(cur)[1])):', von 1. Mose bis Offenbarung'}</p>${diceEntry()}`+
+    `<p class="note sh-n">Zwei Finger auseinander taucht ein, zusammen taucht auf. Seitwärts wischen geht weiter und zurück.</p></div>`;
 }
 const sheet=$('#sheet');
 function openSheet(){drawSheet();if(!sheet.open)sheet.showModal();}
@@ -1265,8 +1308,8 @@ function paint(){
     `<div class="panel">${ts.map((t,i)=>`<section class="sec" id="sec-${t[0]}" aria-label="${t[1]}">${i?`<h2 class="sec-h">${t[1]}</h2>`:''}${t[2]}</section>`).join('')}</div></section>`;
   const dn=`<section class="down" aria-label="${text?'Bibeltext':'Ebene darunter'}">${grip}${down(r)}</section>`;
   const top=T.top?`<section class="top">${T.top}</section>`:'';
-  stage.innerHTML=(up?`<div class="ring">${ringH}`:'')+`<article class="frame"><header class="head"><h1 tabindex="-1">${esc(title(r))}</h1>${subline(r)?`<p class="sub">${esc(subline(r))}</p>`:''}</header>`+
-    `<div class="panes${text?' text':''}">${wide.matches?info+dn:text?dn+info:top+dn+info}</div></article>`+(up?'</div>':'');
+  stage.innerHTML=figFix((up?`<div class="ring">${ringH}`:'')+`<article class="frame"><header class="head"><h1 tabindex="-1">${esc(title(r))}</h1>${subline(r)?`<p class="sub">${esc(subline(r))}</p>`:''}</header>`+
+    `<div class="panes${text?' text':''}">${wide.matches?info+dn:text?dn+info:top+dn+info}</div></article>`+(up?'</div>':''));
   if($('.grip'))gripText($('.grip'));
   if(again&&$('.info'))$('.info').scrollTop=kept;
   painted=href(r);spy();
@@ -1466,7 +1509,7 @@ function mark(key,spanOf){
 }
 document.addEventListener('pointerover',e=>{
   if(e.pointerType==='touch')return;
-  const a=e.target.closest&&e.target.closest('a[href^="#/"],.v');
+  const a=e.target.closest&&e.target.closest('a[href^="#"],.v');
   if(a)need(parse(a.dataset.key||a.getAttribute('href'))).forEach(load);
   const left=a&&a.closest('.info,.top')&&(a.dataset.to||a.dataset.hint);
   let box=a&&a.closest('.down')&&a.matches('[data-key]')?a:null;   // Box oder Vers im rechten Feld
@@ -1498,7 +1541,7 @@ document.addEventListener('click',e=>{
   if(w){pick(w);return;}
   const vs=on('.v');
   if(vs){if(!String(getSelection()).trim()){srcEl=vs;location.hash=vs.dataset.key;}return;}   // Vers antippen taucht ein; beim Markieren von Text nicht
-  const a=on('a[href^="#/"]');
+  const a=on('a[href^="#"]');
   if(a){srcEl=a.closest('[data-key]');
     if(a.dataset.fly||a.closest('.info,.top')&&!a.classList.contains('kid'))flyTo=a.getAttribute('href');   // Verweise und Einstiege: im Flug
     if(a.closest('#sheet'))closeSheet();}
@@ -1557,6 +1600,7 @@ hits.addEventListener('click',()=>{q.value='';hits.innerHTML='';q.blur();});
 q.addEventListener('keydown',e=>{if(e.key==='Escape'){q.value='';hits.innerHTML='';q.blur();}});
 document.addEventListener('click',e=>{if(!e.target.closest('#search'))hits.innerHTML='';});
 
+document.documentElement.lang='de';$('.brand').setAttribute('href',href({lv:0}));
 buildRail();
 show();
 </script>

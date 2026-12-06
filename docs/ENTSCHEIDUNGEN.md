@@ -47,6 +47,7 @@
 38 JSON-Datensätze in v0.6; 6 kontrollierte Tags; generisches Schema mit allen Typen/Statuswerten; Validator für Schema, Verweise und Bibelstellen; MorphGNT-Import Mk 3,22–30 mit Quellnachweis; synthetische Importtests. Der tatsächliche Bestand ist massgeblich gegenüber früheren Zusammenfassungen, die Implementierung und Ziel teilweise vermischen.
 
 ## Noch offen
+- **Ebenen-Zoom (Prototyp neben der App):** Lionel Eisenhuts Entwurf (Branch `ui-level-zoom`) und die darauf aufbauende Fassung «Eintauchen» (Branch `ui-zoom-eintauchen`, [EBENEN-ZOOM.md](EBENEN-ZOOM.md)) stehen zur Auswahl. Die Entscheide in EBENEN-ZOOM.md sind am 2026-12-06 im Auftrag von Andi Neck selbständig getroffen und noch nicht bestätigt.
 - **Repository-Standort:** liegt vorläufig im Konto `andineck-apportus`; Umzug zum Betreiber geplant (per GitHub-Transfer, Historie und Weiterleitungen bleiben erhalten).
 Frontend, Backend, Hosting, Authentifizierung, API, konkrete SQLite-Tabellen, Versifikationsmodell, Revisions-ID-Konvention, vollständige Schemas, Zuständigkeiten für Review, Modell für Gesichertheitsbewertungen sowie genaue Auswahl und Lizenzierung künftiger Textbestände.
 
