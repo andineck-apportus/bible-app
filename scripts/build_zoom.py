@@ -15,6 +15,8 @@ Aufruf: python3 scripts/build_zoom.py            baut zuerst die App, weil die P
                                                 (build/zoom-daten.json; build/ liegt nicht im Repo). Für die Arbeit an der Vorlage.
 Ansehen: python3 -m http.server -d build/bible 8765  und dann http://localhost:8765/zoom.html
 Prüfen:  node scripts/test_zoom.cjs   (Bedienung breit und schmal im Browser)
+Der Bau selbst prüft an der Vorlage: die dunklen Farben stehen in beiden Blöcken gleich, und jede Akzentfarbe einer Ebene hat
+gegen Grund, Papier und Fläche mindestens 3:1 (docs/EBENEN-ZOOM.md, Regel 1).
 
 Zwei Fassungen:
   build/bible/zoom.html   neben der App: Pakete als .json.gz, Bilder des Bildlexikons einzeln (fig/…), Adressen wie #/MRK/3/20.
@@ -100,6 +102,23 @@ vorlage = (ROOT / "app/zoom/template.html").read_text(encoding="utf-8")
 _d1 = re.search(r'@media \(prefers-color-scheme:dark\)\{:root:not\(\[data-theme="light"\]\)\{(.*?)\}\}\n', vorlage, re.S)
 _d2 = re.search(r'\n:root\[data-theme="dark"\]\{(.*?)\}\n', vorlage, re.S)
 assert _d1 and _d2 and _d1.group(1) == _d2.group(1), "Vorlage: die beiden Blöcke der dunklen Farben weichen voneinander ab"
+# Die Akzentfarbe jeder Ebene steht nur an Zeichen (Punkte, Striche, Ecken): gegen Grund, Papier und Fläche mindestens 3:1,
+# hell und dunkel (docs/EBENEN-ZOOM.md, Regel 1).
+def _kontrast(a: str, b: str) -> float:
+    def hell(h: str) -> float:
+        k = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+        r, g, bl = [c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4 for c in k]
+        return 0.2126 * r + 0.7152 * g + 0.0722 * bl
+    x, y = sorted((hell(a), hell(b)), reverse=True)
+    return (x + 0.05) / (y + 0.05)
+_hell = re.search(r'\n:root\{\n(.*?)\n\}\n', vorlage, re.S)
+assert _hell, "Vorlage: Block der hellen Farben nicht gefunden"
+for _name, _block in (("hell", _hell.group(1)), ("dunkel", _d2.group(1))):
+    _t = {k: v if len(v) == 7 else "#" + "".join(c * 2 for c in v[1:]) for k, v in re.findall(r'--([a-z0-9]+):(#(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{3}))\b', _block)}
+    assert all(k in _t for k in ("bg", "paper", "fill", *(f"a{i}" for i in range(7)))), f"Vorlage: Farben ({_name}) unvollständig"
+    for i in range(7):
+        for grund in ("bg", "paper", "fill"):
+            assert _kontrast(_t[f"a{i}"], _t[grund]) >= 3, f"Vorlage: Akzent a{i} ({_name}) hat gegen --{grund} weniger als 3:1"
 
 seite = vorlage
 for marker, payload in (("/*__NAV__*/null", d["nav"]), ("/*__SUMMARIES__*/null", d["sums"]), ("/*__SECTIONS__*/null", d["sections"]),
