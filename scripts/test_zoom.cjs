@@ -4,9 +4,11 @@
 // (Pfeile, Wischen), Höhenmesser mit gemerkter Spur, Flug durch die Ebenen (Zufall, Verweise), Wort für Wort im Vers, Aufbau
 // schmal (Weg nach unten zuerst, ab Abschnitt der Bibeltext zuerst), Leiste unten und Blatt «Wo du bist», kein seitliches
 // Überlaufen, keine Skriptfehler, kein Hinweis auf KI oder Modelle in der Seite (AGENTS.md); dazu die Regeln der Darstellung aus
-// docs/EBENEN-ZOOM.md (Titelgrösse nach Länge, kein leeres Band am Strukturbild, Themen und Pfad, Adressen, Kunst; schlicht:
-// neutrale Flächen, kaum Linien, keine Spalte lässt sich seitlich um wenige Pixel schieben), das Lesen ohne Ablenkung auf jeder
-// Ebene und das Vorlesen (mit nachgestellter Sprachausgabe: geprüft wird, was in welcher Reihenfolge gesprochen würde, nicht der Klang).
+// docs/EBENEN-ZOOM.md (Titelgrösse nach Länge, Titel in der Farbe der Ebene, kein leeres Band am Strukturbild, Pfad, Adressen,
+// Kunst; schlicht: neutrale Flächen, kaum Linien, keine Spalte lässt sich seitlich um wenige Pixel schieben; Steckbrief: die Ebene
+// zeigt von sich aus ein Bild und einen Satz, alles Weitere steht unter «Vertiefen»), das Lesen ohne Ablenkung auf jeder Ebene
+// (gemerkt über Neuladen und Tab hinaus) und das Vorlesen (mit nachgestellter Sprachausgabe: geprüft wird, was in welcher
+// Reihenfolge gesprochen würde, nicht der Klang).
 // Grenzen: Chromium mit nachgestellten Berührungen; echte Geräte (iOS Safari, Android) und Bildschirmleser sind damit nicht geprüft.
 // Voraussetzung: python3 scripts/build_zoom.py (oder --schnell); Playwright (PLAYWRIGHT_MODULE=Pfad oder require('playwright')).
 //   node scripts/test_zoom.cjs                          Fassung neben der App (build/bible/zoom.html)
@@ -49,11 +51,24 @@ const lines = p => p.evaluate(() => [...document.querySelectorAll('main *, .bar 
   if (!r.width || !r.height || r.bottom < 0 || r.top > innerHeight || e.closest('svg')) return false; const cs = getComputedStyle(e);
   return ['Top', 'Right', 'Bottom', 'Left'].some(k => parseFloat(cs['border' + k + 'Width']) > 0 && cs['border' + k + 'Style'] !== 'none' && !/, 0\)$|transparent/.test(cs['border' + k + 'Color'])); })
   .map(e => e.tagName.toLowerCase() + '.' + e.className));
-// Seitlich schieben lässt sich nur, was dafür gemacht ist: die Stationen der Geschichte, der Pfad, und schmal die Themen, wenn sie
-// deutlich nicht in die Zeile passen (mehr als 24 px). Alles andere wäre ein Wackeln um wenige Pixel.
+// Seitlich schieben lässt sich nur, was dafür gemacht ist: die Stationen der Geschichte und der Pfad. Alles andere wäre ein
+// Wackeln um wenige Pixel.
 const wobble = p => p.evaluate(() => [...document.querySelectorAll('body *')].filter(e => { const cs = getComputedStyle(e), d = e.scrollWidth - e.clientWidth;
   if (!e.clientWidth || d <= 0 || !/auto|scroll/.test(cs.overflowX)) return false;
-  return !(e.matches('.story, #path') || e.matches('.tabs') && d > 24); }).map(e => e.tagName.toLowerCase() + '.' + e.className + ' +' + (e.scrollWidth - e.clientWidth)));
+  return !e.matches('.story, #path'); }).map(e => e.tagName.toLowerCase() + '.' + e.className + ' +' + (e.scrollWidth - e.clientWidth)));
+// Steckbrief: was die Ebene von sich aus über sich zeigt. Regel: höchstens ein Bild und ein Satz (ein ganzer, höchstens 240 Zeichen);
+// Reiter und Zeilen der Vertiefung sind zu, bis man «Vertiefen» antippt.
+const brief = p => p.evaluate(() => { const i = document.querySelector('.info'), vis = e => !!(e && e.offsetParent && e.offsetHeight && getComputedStyle(e).visibility !== 'hidden'), lead = i.querySelector('.brief .lead'), t = lead ? lead.textContent.trim() : '', b = document.querySelector('.deepen');
+  return {pics: [...i.querySelectorAll('.pic')].filter(vis).length, leads: [...i.querySelectorAll('.lead')].filter(vis).length, chars: t.length, whole: /[.!?…:][»"’”)\]]*$/.test(t),
+    tabs: [...i.querySelectorAll('.tab')].filter(vis).length, rows: [...i.querySelectorAll('details.row')].filter(vis).length, pill: b ? b.getAttribute('aria-expanded') : null}; });
+const calmBrief = b => b.pics <= 1 && b.leads === 1 && b.chars > 0 && b.chars <= 240 && b.whole && !b.tabs && !b.rows && b.pill === 'false';
+// Vertiefen: breit in der linken Spalte (#deep), schmal als Blatt
+const deepState = p => p.evaluate(() => { const vis = e => !!(e && e.offsetParent && e.offsetHeight && getComputedStyle(e).visibility !== 'hidden'), sh = document.querySelector('#sheet[open] .sh-deep'), root = sh || document.querySelector('#deep'), b = document.querySelector('.deepen');
+  const q = x => root ? [...root.querySelectorAll('.sec:not([hidden]) ' + x)] : [];
+  return {deep: document.documentElement.hasAttribute('data-deep'), sheet: !!sh, pill: b ? b.getAttribute('aria-expanded') : null,
+    tabs: root ? [...root.querySelectorAll('.tab')].map(t => t.textContent + (t.getAttribute('aria-selected') === 'true' ? '*' : '')).join('|') : '',
+    rows: q('details.row').map(d => d.dataset.row), open: q('details.row[open]').map(d => d.dataset.row), ask: q('.ask').filter(vis).length,
+    brief: vis(document.querySelector('.info .brief')), verse: vis(document.querySelector('.info .verse'))}; });
 // Nichts steht über den Fensterrand hinaus (es wäre abgeschnitten), ausser in Streifen, die sich schieben lassen; breit auch nicht
 // über den Rand seiner Spalte (Beschreibung, Boxen, Höhenmesser, Streifen), sonst ragte es in die Nachbarspalte
 const edge = p => p.evaluate(() => { const all = [...document.querySelectorAll('body *')], wide = matchMedia('(min-width:861px) and (min-height:520px)').matches, cw = document.documentElement.clientWidth;
@@ -63,6 +78,15 @@ const edge = p => p.evaluate(() => { const all = [...document.querySelectorAll('
     if (!(r.right > cw + .5 || r.left < -.5 || (cr && (r.right > cr.right + .5 || r.left < cr.left - .5)))) return false;
     return !e.closest('svg') && !rolls.some(s => s !== e && s.contains(e)) && (r.right > cw + .5 || r.left < -.5 || getComputedStyle(e).position !== 'absolute'); })
     .slice(0, 6).map(e => e.tagName.toLowerCase() + '.' + e.className + ' ' + Math.round(e.getBoundingClientRect().left) + '…' + Math.round(e.getBoundingClientRect().right)); });
+// Bilder teilen sich Filter, Muster und Ausschnitte über Kennungen (url(#…)); gültig ist die erste Fassung im Dokument. Steht die in
+// einem ausgeblendeten Teil (display:none, visibility:hidden), bleiben sichtbare Bilder ohne Flächen oder ganz leer.
+const picRefs = p => p.evaluate(() => { const bad = new Set();
+  for (const svg of document.querySelectorAll('.pic>svg')) { if (!svg.getClientRects().length) continue;
+    for (const e of svg.querySelectorAll('[clip-path],[filter],[fill^="url"],[mask]')) for (const at of ['clip-path', 'filter', 'fill', 'mask']) { const m = /url\(#([^)]+)\)/.exec(e.getAttribute(at) || ''); if (!m) continue;
+      const t = document.getElementById(m[1]); if (!t) { bad.add(m[1] + ' fehlt'); continue; }
+      let x = t.ownerSVGElement; while (x && x.ownerSVGElement) x = x.ownerSVGElement;
+      for (; x; x = x.parentElement) { const cs = getComputedStyle(x); if (cs.display === 'none' || cs.visibility === 'hidden') { bad.add(m[1] + ' in ausgeblendetem Teil'); break; } } } }
+  return [...bad].slice(0, 6); });
 const watch = (page, errs) => {
   page.on('pageerror', e => errs.push(e.message));
   page.on('response', r => { if (r.status() >= 400 && r.url().includes('localhost') && !/favicon/.test(r.url())) errs.push(r.status() + ' ' + r.url()); });
@@ -88,17 +112,25 @@ const watch = (page, errs) => {
     ok('Titel in der Systemschrift', !/Literata/.test(home.font) && /system-ui/.test(home.font), home.font);
     const look = await page.evaluate(() => { const rgb = c => (c.match(/[\d.]+/g) || []).map(Number), spread = c => { const [r, g, b] = rgb(c); return Math.max(r, g, b) - Math.min(r, g, b); };
       return {box: spread(getComputedStyle(document.querySelector('.box')).backgroundColor), page: spread(getComputedStyle(document.body).backgroundColor),
-        head: getComputedStyle(document.querySelector('.head')).backgroundColor, lvn: document.querySelector('.lvn').textContent, prog: document.querySelector('.prog').textContent.trim(), say: !!document.querySelector('.head [data-say]')}; });
+        head: getComputedStyle(document.querySelector('.head')).backgroundColor, lvn: document.querySelector('.lvn').textContent, prog: (document.querySelector('.prog') || {textContent: ''}).textContent.trim(), say: !!document.querySelector('.head [data-say]')}; });
     ok('Schlicht: Flächen sind neutral, der Kopf hat keine eigene Fläche', look.box <= 6 && look.page <= 6 && /, 0\)$|transparent/.test(look.head), look);
-    ok('Höhenmesser nennt die Ebene als Zahl, die Zählzeile den Stand «entdeckt»', look.lvn === '1/7' && look.prog === '0/2 entdeckt', look);
+    ok('Höhenmesser nennt die Ebene als Zahl; der Stand «besucht» steht erst da, wenn etwas besucht ist', look.lvn === '1/7' && look.prog === '', look);
+    let bf = await brief(page); ok('Steckbrief (Bibel): ein Bild und ein Satz, sonst nichts', calmBrief(bf), bf);
+    // Titel in der Farbe der Ebene (Textton --st), lesbar auf dem Grund der Seite
+    const tone = () => page.evaluate(() => { const lum = c => { const [r, g, b] = c.match(/[\d.]+/g).map(Number).map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; }); return .2126 * r + .7152 * g + .0722 * b; };
+      const probe = document.createElement('i'); probe.style.color = 'var(--st)'; document.body.append(probe); const st = getComputedStyle(probe).color; probe.remove();
+      const h = getComputedStyle(document.querySelector('#stage h1')).color, a = lum(h), b = lum(getComputedStyle(document.body).backgroundColor);
+      return {h, st, ratio: Math.round((Math.max(a, b) + .05) / (Math.min(a, b) + .05) * 100) / 100}; });
+    const t0 = await tone(); ok('Titel in der Farbe der Ebene, lesbar (mindestens 4,5:1)', t0.h === t0.st && t0.ratio >= 4.5, t0);
     let ln = await lines(page); ok('Kaum Linien (Bibel)', ln.length <= 1, ln);
     let wb = await wobble(page); ok('Keine Spalte lässt sich seitlich um wenige Pixel schieben (Bibel)', !wb.length, wb);
     let eg = await edge(page); ok('Nichts steht über den Rand seiner Spalte (Bibel)', !eg.length, eg);
     await page.click('.box >> nth=1'); await rest(page);
     s = await state(page); ok('Klick auf Box taucht ein', s.hash === '#/t/NT', s);
     eg = await edge(page); ok('Nichts steht über den Rand seiner Spalte (Testament; längster Name im Höhenmesser)', !eg.length, eg);
-    const s1 = await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--s').trim());
-    ok('Jede Ebene hat ihre Farbe', s1 && s1 !== home.s, [home.s, s1]);
+    const s1 = await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--s').trim()), t1 = await tone();
+    ok('Jede Ebene hat ihre Farbe, auch im Titel', s1 && s1 !== home.s && t1.h !== t0.h && t1.h === t1.st && t1.ratio >= 4.5, [home.s, s1, t0, t1]);
+    bf = await brief(page); ok('Steckbrief (Testament): ein Bild und ein Satz, sonst nichts', calmBrief(bf), bf);
     const ring = await page.evaluate(() => ({up: document.querySelector('.riser span')?.textContent, pos: document.querySelector('.pos')?.textContent}));
     ok('Ring nennt die Ebene darüber und die Lage unter den Nachbarn', ring.up === 'Die Bibel' && ring.pos === '2 von 2', ring);
     await page.mouse.move(5, 300); await page.keyboard.press('+'); await rest(page);
@@ -119,7 +151,8 @@ const watch = (page, errs) => {
     s = await state(page); ok('Höhenmesser: auftauchen bis zum Buch', s.lv === '3', s);
     ok('Höhenmesser merkt die Spur nach unten', await page.locator('#alt li.trail').count() === 2);
     ok('Besuchtes Kapitel trägt einen Punkt', await page.locator('.box.seen').count() >= 1);
-    ok('Entdeckt: der Stand zählt das besuchte Kapitel', /^1\/\d+ entdeckt$/.test((await page.locator('.prog').textContent()).trim()));
+    ok('Besucht: der Stand zählt das besuchte Kapitel', /^1 von \d+ besucht$/.test((await page.locator('.prog').textContent()).trim()), await page.locator('.prog').textContent());
+    bf = await brief(page); ok('Steckbrief (Buch): ein Bild und ein Satz, sonst nichts', calmBrief(bf), bf);
     ln = await lines(page); ok('Kaum Linien (Buch)', ln.length <= 1, ln);
     wb = await wobble(page); ok('Keine Spalte lässt sich seitlich schieben (Buch)', !wb.length, wb);
     eg = await edge(page); ok('Nichts steht über den Rand seiner Spalte (Buch)', !eg.length, eg);
@@ -131,6 +164,35 @@ const watch = (page, errs) => {
     ln = await lines(page); ok('Kaum Linien (Abschnitt)', ln.length <= 1, ln);
     wb = await wobble(page); ok('Keine Spalte lässt sich seitlich schieben (Abschnitt)', !wb.length, wb);
     eg = await edge(page); ok('Nichts steht über den Rand seiner Spalte (Abschnitt)', !eg.length, eg);
+    // Steckbrief und Vertiefen (breit): die Ebene zeigt ein Bild und einen Satz; «Vertiefen» am Titel öffnet die Vertiefung an ihrer Stelle
+    bf = await brief(page); ok('Steckbrief (Abschnitt): ein Bild und ein Satz, sonst nichts', calmBrief(bf), bf);
+    await page.click('.deepen'); await rest(page, 500);
+    let dp = await deepState(page);
+    ok('Vertiefen öffnet in der linken Spalte: Reiter «Verstehen» und «Weiterdenken», Zeilen statt Bild und Satz', dp.deep && dp.pill === 'true' && dp.tabs === 'Verstehen*|Weiterdenken' && dp.rows.length >= 4 && dp.open.length <= 1 && !dp.brief, dp);
+    await page.click('details.row[data-row="umfeld"] > summary'); await rest(page, 300);
+    await page.click('details.row[data-row="deut"] > summary'); await rest(page, 300);
+    dp = await deepState(page); ok('Vertiefen: von den Zeilen ist immer nur eine offen', dp.open.join() === 'deut', dp.open);
+    ok('Vertiefen: der Titel der geöffneten Zeile steht im Bild', await page.evaluate(() => { const i = document.querySelector('.info').getBoundingClientRect(), y = document.querySelector('details.row[data-row="deut"] > summary').getBoundingClientRect(); return y.top >= i.top && y.bottom <= i.bottom; }));
+    ln = await lines(page); ok('Kaum Linien (Vertiefen offen)', ln.length <= 1, ln);
+    wb = await wobble(page); ok('Keine Spalte lässt sich seitlich schieben (Vertiefen offen)', !wb.length, wb);
+    eg = await edge(page); ok('Nichts steht über den Rand seiner Spalte (Vertiefen offen)', !eg.length, eg);
+    await page.click('.tab[data-tab=w]'); await rest(page, 300);
+    dp = await deepState(page); const q1 = await page.locator('#deep .ask .q').textContent();
+    await page.click('#deep .ask .qn'); await rest(page, 200);
+    ok('Vertiefen › Weiterdenken: eine Frage, «Andere Frage» blättert', dp.tabs === 'Verstehen|Weiterdenken*' && dp.ask === 1 && (await page.locator('#deep .ask .q').textContent()) !== q1, dp);
+    await page.keyboard.press('Escape'); await rest(page, 300);
+    dp = await deepState(page); ok('Esc schliesst die Vertiefung: wieder Bild und Satz', !dp.deep && dp.pill === 'false' && dp.brief, dp);
+    // jede Ebene beginnt ruhig: Vertiefung zu, und beim Öffnen der erste Reiter
+    await page.click('.deepen'); await rest(page, 300); await page.click('.tab[data-tab=w]'); await rest(page, 200);
+    await page.mouse.move(5, 300); await page.keyboard.press('-'); await rest(page);
+    dp = await deepState(page); bf = await brief(page);
+    ok('Jede Ebene beginnt mit dem Steckbrief, die Vertiefung ist zu (Kapitel)', (await state(page)).hash === '#/MRK/3' && !dp.deep && calmBrief(bf), [dp, bf]);
+    await page.click('.deepen'); await rest(page, 400);
+    dp = await deepState(page); ok('Vertiefen beginnt auf jeder Ebene mit «Verstehen»', dp.deep && dp.tabs === 'Verstehen*|Weiterdenken', dp);
+    ok('Vollbild gibt es nur, solange die Vertiefung offen ist', await page.evaluate(() => !!document.querySelector('.grip').offsetParent));
+    await page.click('.deepen'); await rest(page, 300);
+    ok('Vertiefen ein zweites Mal antippen schliesst', await page.evaluate(() => !document.documentElement.hasAttribute('data-deep') && !document.querySelector('.grip').offsetParent));
+    await page.goto(URL + '#/MRK/3/20'); await page.waitForSelector('.v'); await rest(page, 1500);
     // Vorlesen: Titel des Abschnitts, dann der Bibeltext; der Vers, der gelesen wird, ist markiert; Pause hält an
     await said(page); await page.click('.head [data-say]'); await rest(page, 2600);
     let sp = await said(page);
@@ -157,8 +219,11 @@ const watch = (page, errs) => {
     ln = await lines(page); ok('Kaum Linien (Vers)', ln.length <= 1, ln);
     wb = await wobble(page); ok('Keine Spalte lässt sich seitlich schieben (Vers)', !wb.length, wb);
     eg = await edge(page); ok('Nichts steht über den Rand seiner Spalte (Vers)', !eg.length, eg);
-    // Verweis im Text führt ans Ziel
-    await page.click('#sec-quer a >> nth=0'); await rest(page, 3500);
+    ok('Vers: links der Vers, rechts der Urtext Wort für Wort', await page.evaluate(() => !!document.querySelector('.info .brief .verse') && !!document.querySelector('.down .ur') && !document.querySelector('.info .ur')));
+    // Vertiefen im Vers: der Vers bleibt stehen; gibt es nur eine Zeile, steht sie gleich offen. Ein Verweis führt ans Ziel
+    await page.click('.deepen'); await rest(page, 500);
+    dp = await deepState(page); ok('Vertiefen im Vers: der Vers bleibt stehen, die einzige Zeile steht offen', dp.deep && dp.verse && dp.tabs === '' && dp.rows.join() === 'quer' && dp.open.join() === 'quer', dp);
+    await page.click('details.row[data-row="quer"] a >> nth=0'); await rest(page, 3500);
     s = await state(page); ok('Querverweis führt ans Ziel', s.hash.startsWith('#/1CO/1'), s);
     await page.fill('#q', 'Jona 2'); await page.keyboard.press('Enter'); await rest(page, 2500);
     s = await state(page); ok('Suche nach Buch und Kapitel', s.hash === '#/JON/2', s);
@@ -166,9 +231,10 @@ const watch = (page, errs) => {
     ok('Schriftgrösse wechselt', await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue('--fs').trim() === '1.12'));
     await page.click('#aa'); await page.click('#aa');
     // Lesen: auf jeder Ebene blendet der Schalter alles ausser dem Bibeltext aus; zurück steht man auf derselben Flughöhe
-    const reader = () => page.evaluate(() => { const line = document.querySelector('.bar').getBoundingClientRect().bottom + 12, v = [...document.querySelectorAll('#reader .rv')].find(e => e.getBoundingClientRect().bottom > line);
+    const readerOf = pg => pg.evaluate(() => { const line = document.querySelector('.bar').getBoundingClientRect().bottom + 12, v = [...document.querySelectorAll('#reader .rv')].find(e => e.getBoundingClientRect().bottom > line);
       return {read: document.documentElement.hasAttribute('data-read'), main: getComputedStyle(document.querySelector('main')).display, verses: document.querySelectorAll('#reader .rv').length,
         boxes: [...document.querySelectorAll('.box,.tabs,#alt,#rail')].filter(e => e.offsetParent).length, where: document.querySelector('#where').textContent, first: v ? v.dataset.v : '', pressed: document.querySelector('.md[aria-pressed=true]').dataset.mode}; });
+    const reader = () => readerOf(page);
     await page.goto(URL + '#/MRK/4'); await rest(page, 1800);
     await page.click('.md[data-mode=read]'); await rest(page, 1600);
     let rd = await reader();
@@ -184,6 +250,10 @@ const watch = (page, errs) => {
     // Neuladen mitten im Lesen (Smartphones laden Tabs im Hintergrund neu): dieselbe Ansicht, derselbe Vers oben
     const before = await reader(); await page.reload(); await rest(page, 2600);
     rd = await reader(); ok('Lesen: nach dem Neuladen am selben Vers', rd.read && before.first !== '5.1' && rd.first === before.first && rd.where === 'Markus 5' && rd.verses > 600, [before.first, rd]);
+    // Die Ansicht und die Stelle merkt sich das Gerät, nicht der Tab: ein neuer Tab ohne Stelle in der Adresse beginnt im Lesen am selben Vers
+    const tab2 = await ctx.newPage(); await tab2.goto(URL); await tab2.waitForTimeout(2800);
+    const rd2 = await readerOf(tab2); await tab2.close();
+    ok('Lesen bleibt über den Tab hinaus gemerkt: ein neuer Tab beginnt im Lesen am selben Vers', rd2.read && rd2.first === before.first && rd2.where === 'Markus 5' && rd2.verses > 600, [before.first, rd2]);
     // Schrift grösser stellen im Lesen: der Umbruch des ganzen Buchs ändert sich, die Stelle bleibt (hier ohne die Hilfe des Browsers,
     // der die Stelle von sich aus hält; Safari tut das nicht)
     await page.addStyleTag({content: '*{overflow-anchor:none!important}'});
@@ -197,6 +267,9 @@ const watch = (page, errs) => {
     await page.keyboard.press('Escape'); await rest(page, 1500);
     s = await state(page);
     ok('Lesen verlassen: dieselbe Flughöhe an der gelesenen Stelle', s.hash === '#/MRK/5' && s.lv === '4' && await page.evaluate(() => !document.documentElement.hasAttribute('data-read') && document.querySelector('#stage h1').textContent === 'Markus 5'), s);
+    const tab3 = await ctx.newPage(); await tab3.goto(URL); await tab3.waitForTimeout(1800);
+    ok('«Entdecken» bleibt ebenso gemerkt: ein neuer Tab beginnt auf der Ebene Bibel', await tab3.evaluate(() => !document.documentElement.hasAttribute('data-read') && document.documentElement.dataset.lv === '0'));
+    await tab3.close();
     // Mitten im Flug (vom Kapitel hinauf zur Bibel, Ebene um Ebene) ins Lesen wechseln: der Rest des Wegs entfällt, gelesen wird am
     // Ziel (über dem Buch: an der zuletzt gelesenen Stelle), und zurück steht man am Ziel, nicht auf einer Zwischenebene
     await page.goto(URL + '#/'); await rest(page, 500);
@@ -212,6 +285,12 @@ const watch = (page, errs) => {
       await page.keyboard.press('l'); await rest(page, 1300); s = await state(page);
       ok(`Lesen auf der Ebene ${name}, und zurück an dieselbe Stelle`, fine && s.hash === h, [rd, s]);
     }
+    // Bibel: «Weiterlesen» im Steckbrief nennt den zuletzt besuchten Abschnitt und fliegt dorthin (der Würfel steht breit in der Leiste)
+    await page.goto(URL + '#/'); await page.waitForFunction(() => document.documentElement.dataset.lv === '0' && !document.documentElement.dataset.zoom); await rest(page, 900);
+    const chip = await page.evaluate(() => { const c = document.querySelector('.chips.has-last .chip[data-fly]'), d = document.querySelector('.chip.dice'); return c ? {t: c.textContent, vis: !!c.offsetParent, dice: !!(d && d.offsetParent)} : null; });
+    ok('Bibel: «Weiterlesen» nennt die letzte Stelle', chip && /^Weiterlesen\S/.test(chip.t) && chip.vis && !chip.dice, chip);
+    await page.click('.chips .chip[data-fly]'); await rest(page, 4800);
+    s = await state(page); ok('«Weiterlesen» fliegt zum zuletzt besuchten Abschnitt', s.lv === '5', s);
     await page.keyboard.press('?'); await rest(page, 500);
     ok('Steuerung: Taste ? zeigt Tasten und Gesten', await page.evaluate(() => document.querySelector('#sheet').open && document.querySelectorAll('#sheet kbd').length >= 8));
     await page.keyboard.press('Escape'); await rest(page, 300);
@@ -241,22 +320,53 @@ const watch = (page, errs) => {
       return inner ? {n: o.querySelectorAll('text.pn-n').length, vb: +o.getAttribute('viewBox').split(' ')[3], h: +t.getAttribute('height'), inner: +inner.getAttribute('height')} : null; });
     ok('Strukturbild ohne leeres Band unter den Feldern', band && band.n === 0 && band.vb === band.h && Math.abs(band.h - band.inner) < 1, band);
     await page.goto(URL + '#/LUK/2'); await rest(page, 1800);
-    const art = await page.evaluate(() => ({heads: [...document.querySelectorAll('#sec-kunst h3')].map(x => x.textContent), caps: [...document.querySelectorAll('#sec-kunst figcaption')].map(x => x.textContent).join(' ')}));
-    ok('Kunst: eine Überschrift je Textteil, keine Platzhalter', art.heads.length >= 2 && new Set(art.heads).size === art.heads.length && !/unknown/i.test(art.caps), art.heads);
+    await page.click('.deepen'); await rest(page, 400); await page.click('details.row[data-row="kunst"] > summary'); await rest(page, 400);
+    const art = await page.evaluate(() => { const k = document.querySelector('details.row[data-row="kunst"]'); return {open: k.open, heads: [...k.querySelectorAll('h3')].map(x => x.textContent), caps: [...k.querySelectorAll('figcaption')].map(x => x.textContent).join(' ')}; });
+    ok('Kunst (Vertiefen): eine Überschrift je Textteil, keine Platzhalter', art.open && art.heads.length >= 2 && new Set(art.heads).size === art.heads.length && !/unknown/i.test(art.caps), art.heads);
+    eg = await edge(page); ok('Nichts steht über den Rand seiner Spalte (Kunst offen)', !eg.length, eg);
+    // Steckbrief mit hohem Bild (1. Mose: sechs Bildfelder in drei Reihen): das Bild lässt dem Satz Platz, «Alle 6 Bilder» führt zu allen
+    await page.goto(URL + '#/GEN'); await page.waitForFunction(() => document.documentElement.dataset.lv === '3' && !document.documentElement.dataset.zoom); await rest(page, 1200);
+    const tall = await page.evaluate(() => { const i = document.querySelector('.info').getBoundingClientRect(), l = document.querySelector('.brief .lead').getBoundingClientRect(), w = document.querySelector('.brief .pic-w'), b = w.querySelector('.pic-all'), o = w.querySelector('svg');
+      return {lead: l.top >= i.top && l.bottom <= i.bottom, btn: b ? b.textContent : '', vb: o.getAttribute('viewBox'), full: o.dataset.vb, tiles: o.querySelectorAll(':scope>svg.ill-tile').length}; });
+    ok('Steckbrief mit hohem Bild: nur ganze Reihen, der Satz steht ohne Scrollen in der Spalte, «Alle n Bilder» nennt die Zahl', tall.lead && tall.tiles === 6 && tall.btn === 'Alle 6 Bilder' && tall.vb !== tall.full, tall);
+    if (tall.btn) {   // ohne den Knopf (schon gemeldet) entfallen die Schritte, die ihn brauchen
+      const picBox = await page.locator('.brief .pic').boundingBox(), shotA = await page.screenshot({clip: picBox});
+      await page.click('.pic-all'); await rest(page, 800);
+      const allPics = await page.evaluate(() => { const d = document.querySelector('#deep details.row[data-row="bilder"]'), i = document.querySelector('.info').getBoundingClientRect(), y = d.querySelector('summary').getBoundingClientRect(); return {open: d.open, tiles: d.querySelectorAll('.pic>svg>svg.ill-tile').length, inView: y.top >= i.top && y.bottom <= i.bottom}; });
+      ok('«Alle n Bilder» öffnet Vertiefen › Bilder mit allen Bildfeldern', allPics.open && allPics.tiles === 6 && allPics.inView, allPics);
+      // Dasselbe Bild steht jetzt zweimal im Dokument (Steckbrief, ausgeblendet; Zeile «Bilder»): es muss gezeichnet sein wie vorher
+      const rowBox = await page.locator('#deep details.row[data-row="bilder"] .pic >> nth=0').boundingBox();
+      const shotB = await page.screenshot({clip: {x: rowBox.x, y: rowBox.y, width: picBox.width, height: picBox.height}}), same = shotB.length / shotA.length;
+      const pr = await picRefs(page);
+      ok('Bilder in der Vertiefung sind gezeichnet wie im Steckbrief (gleicher Ausschnitt, Verweise gültig)', same > .9 && same < 1.1 && !pr.length, [shotA.length, shotB.length, pr]);
+      await page.keyboard.press('Escape'); await rest(page, 300);
+      ok('Vertiefung zu: das Bild im Steckbrief steht wieder in ganzen Reihen', await page.evaluate(() => { const o = document.querySelector('.brief .pic-w svg'), b = document.querySelector('.brief .pic-all'); return o.getAttribute('viewBox') !== o.dataset.vb && !!(b && b.offsetParent); }));
+    }
     await page.goto(URL + '#/MAT/5/1'); await rest(page, 2000);
-    const long = await page.evaluate(() => { const h = document.querySelector('h1'), rows = {};
-      document.querySelectorAll('.tab').forEach(t => { const y = Math.round(t.getBoundingClientRect().top); rows[y] = (rows[y] || 0) + 1; });
-      return {cls: h.className, size: parseFloat(getComputedStyle(h).fontSize), rows: Object.values(rows)}; });
+    const long = await page.evaluate(() => { const h = document.querySelector('h1'); return {cls: h.className, size: parseFloat(getComputedStyle(h).fontSize)}; });
     await page.goto(URL + '#/MRK'); await rest(page, 1500);
     const short = await page.evaluate(() => parseFloat(getComputedStyle(document.querySelector('h1')).fontSize));
     ok('Lange Titel stehen kleiner', long.cls === 'h3' && long.size < short * .75, [long, short]);
-    ok('Themen in zwei Zeilen: keine Zeile mit einem einzelnen Thema', long.rows.length <= 2 && (long.rows.length < 2 || Math.min(...long.rows) >= 2), long.rows);
     await page.goto(URL + '#/t/NT'); await rest(page, 1500);
     const mm = await page.evaluate(() => { const g = document.querySelector('.boxes'); return {mm: !!g.dataset.mm, lines: +g.dataset.lines}; });
     ok('Boxen: Vorschau der übernächsten Ebene nur, wo auch der Satz Platz hat', mm.lines >= 1, mm);
     await page.setViewportSize({width: 1024, height: 700}); await page.goto(URL + '#/MAT/5/1/3'); await rest(page, 1800);
     const cut = await page.evaluate(() => { const p = document.querySelector('#path'); return {cut: p.classList.contains('cut'), left: p.scrollLeft, over: p.scrollWidth > p.clientWidth}; });
     ok('Pfad bei wenig Platz: das Ende bleibt sichtbar, der Anfang läuft aus', cut.over && cut.left > 0 && cut.cut, cut);
+    // Regel «ein Satz» über alle Ebenen bis zum Abschnitt (alle Bücher mit Bibeltext geladen): es gibt ihn, er ist ein ganzer Satz und
+    // höchstens 240 Zeichen lang. Gerechnet mit den Funktionen der Seite (keyLine), ohne jede Ebene anzufahren.
+    const lead = await page.evaluate(async () => { const routes = [{lv: 0}];
+      for (const t of Object.keys(TEST)) routes.push({lv: 1, t}); for (const g of NAV.groups) routes.push({lv: 2, g: g.id});
+      const books = NAV.books.map(b => b.code).filter(b => hasText(b));
+      for (const b of NAV.books) { routes.push({lv: 3, book: b.code}); if (hasText(b.code)) for (let c = 1; c <= BOOK[b.code].chapters; c++) routes.push({lv: 4, book: b.code, ch: c}); }
+      for (const x of SECS) routes.push(secRoute(x));
+      for (const b of books) need({lv: 3, book: b}).forEach(load);
+      for (let i = 0; i < 150 && !books.every(b => PACK['b/' + b] && PACK['l/de/' + b]); i++) await new Promise(r => setTimeout(r, 200));
+      const out = {n: routes.length, none: [], long: [], cut: []};
+      for (const r of routes) { const h = href(r), t = plain(keyLine(parse(h)) || '').trim();
+        if (!t) out.none.push(h); else if (t.length > 240) out.long.push(h + ' ' + t.length); else if (!/[.!?…:][»"’”)\]]*$/.test(t)) out.cut.push(h); }
+      return out; });
+    ok('Steckbrief auf allen Ebenen bis zum Abschnitt: ein ganzer Satz, höchstens 240 Zeichen', lead.n > 250 && !lead.none.length && !lead.long.length && !lead.cut.length, {n: lead.n, none: lead.none.slice(0, 5), long: lead.long.slice(0, 5), cut: lead.cut.slice(0, 5)});
     ok('Breit ohne Skriptfehler und ohne fehlende Dateien', !errs.length, [...new Set(errs)].slice(0, 4));
     await ctx.close();
   }
@@ -288,7 +398,8 @@ const watch = (page, errs) => {
     const fits = () => page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth);
     await page.goto(URL + '#/g/GROUP-06'); await page.waitForSelector('.box'); await rest(page, 2200);
     let order = await page.evaluate(() => [...document.querySelector('.panes').children].map(x => x.className));
-    ok('Schmal: zuerst Bild und Zusammenfassung, dann die Boxen, dann die Themen', order.join() === 'top,down,info', order);
+    let bf = await brief(page);
+    ok('Schmal: zuerst der Steckbrief (ein Bild und ein Satz), dann die Boxen', order.join() === 'info,down' && calmBrief(bf), [order, bf]);
     ok('Schmal: Leiste unten mit vier Bedienelementen', await page.locator('#dock .dk').count() === 4);
     const small = await page.evaluate(() => Math.min(...[...document.querySelectorAll('#dock .dk')].map(e => Math.min(e.offsetWidth, e.offsetHeight))));
     ok('Schmal: Bedienelemente mindestens 44 px', small >= 44, small);
@@ -296,6 +407,18 @@ const watch = (page, errs) => {
     ok('Schmal: nichts steht über den Fensterrand hinaus (Gruppe)', !(await edge(page)).length, await edge(page));
     let wb = await wobble(page); ok('Schmal: nichts lässt sich seitlich um wenige Pixel schieben (Gruppe)', !wb.length, wb);
     let ln = await lines(page); ok('Schmal: kaum Linien (Gruppe)', ln.length <= 1, ln);
+    // Vertiefen schmal: ein Blatt über der Seite; die Seite darunter bleibt, wie sie ist
+    ok('Schmal: «Vertiefen» mit mindestens 44 px Tippfläche', await page.evaluate(() => { const b = document.querySelector('.deepen'); return b.offsetHeight - 2 * parseFloat(getComputedStyle(b, '::after').top) >= 44; }));
+    await page.tap('.deepen'); await rest(page, 700);
+    let dp = await deepState(page);
+    ok('Schmal: «Vertiefen» öffnet ein Blatt mit den Reitern, der Steckbrief darunter bleibt', dp.sheet && !dp.deep && dp.pill === 'true' && dp.tabs === 'Verstehen*|Weiterdenken' && dp.rows.length >= 3 && dp.open.length <= 1 && dp.brief, dp);
+    const rowK = dp.rows.find(k => !dp.open.includes(k)); await page.tap(`#sheet details.row[data-row="${rowK}"] > summary`); await rest(page, 400);
+    dp = await deepState(page); ok('Schmal: eine Zeile antippen klappt sie auf, die andere zu', dp.open.join() === rowK, [rowK, dp.open]);
+    ok('Schmal: das Blatt läuft nicht seitlich über', await page.evaluate(() => { const x = document.querySelector('#sheet'); return x.scrollWidth <= x.clientWidth; }) && await fits());
+    await page.tap('#sheet .tab[data-tab=w]'); await rest(page, 300);
+    dp = await deepState(page); ok('Schmal: Weiterdenken zeigt eine Frage', dp.tabs === 'Verstehen|Weiterdenken*' && dp.ask === 1, dp);
+    await page.tap('#sheet .sh-x'); await rest(page, 500);
+    dp = await deepState(page); ok('Schmal: Blatt schliessen; der Knopf steht wieder zu', !dp.sheet && dp.pill === 'false' && dp.brief, dp);
     let [x, y] = await centre('.box >> nth=1');
     let mid = await pinch(x, y, 30, 70); await rest(page);
     let s = await state(page); ok('Zwei Finger auseinander auf einer Box: eintauchen', mid.aim && mid.go && s.hash === '#/MRK', {mid, s});
@@ -325,13 +448,28 @@ const watch = (page, errs) => {
     await page.tap('#sheet .ladder a >> nth=0'); await rest(page, 2600);
     s = await state(page); ok('Blatt: Ebene antippen taucht auf und schliesst das Blatt', s.hash === '#/' && await page.evaluate(() => !document.querySelector('#sheet').open), s);
     order = await page.evaluate(() => [...document.querySelector('.panes').children].map(x => x.className));
-    ok('Schmal, Bibel: Frage und Einstiege, dann die Testamente, dann die Themen', order.join() === 'top,down,info' && await page.locator('.top .ask').count() === 1, order);
+    bf = await brief(page);
+    ok('Schmal, Bibel: Steckbrief mit «Irgendwo eintauchen», dann die Testamente', order.join() === 'info,down' && calmBrief(bf) && await page.evaluate(() => !!document.querySelector('.brief .chip.dice').offsetParent && !document.querySelector('main .ask')), [order, bf]);
     ok('Schmal: nichts läuft seitlich über (Bibel)', await fits());
     ok('Schmal: nichts steht über den Fensterrand hinaus (Bibel)', !(await edge(page)).length, await edge(page));
     wb = await wobble(page); ok('Schmal: nichts lässt sich seitlich um wenige Pixel schieben (Bibel)', !wb.length, wb);
+    await page.tap('.brief .chip.dice'); await rest(page, 4800);
+    s = await state(page); ok('Schmal: «Irgendwo eintauchen» im Steckbrief der Bibel landet in einem Abschnitt', s.lv === '5', s);
+    // Steckbrief mit hohem Bild, schmal: Bild und Satz stehen im ersten Bildschirm über der Leiste; «Alle n Bilder» öffnet das Blatt
+    await page.goto(URL + '#/GEN'); await page.waitForFunction(() => document.documentElement.dataset.lv === '3' && !document.documentElement.dataset.zoom); await rest(page, 1200);
+    const tallM = await page.evaluate(() => { const l = document.querySelector('.brief .lead').getBoundingClientRect(), d = document.querySelector('#dock').getBoundingClientRect(), b = document.querySelector('.brief .pic-all');
+      return {lead: l.bottom <= d.top, btn: b ? b.textContent : '', tap: b ? b.offsetHeight - 2 * parseFloat(getComputedStyle(b, '::after').top) : 0}; });
+    ok('Schmal, Steckbrief mit hohem Bild: Bild und Satz im ersten Bildschirm, «Alle n Bilder» mit 44 px Tippfläche', tallM.lead && tallM.btn === 'Alle 6 Bilder' && tallM.tap >= 44, tallM);
+    if (tallM.btn) {
+      await page.tap('.brief .pic-all'); await rest(page, 800);
+      const allM = await page.evaluate(() => { const d = document.querySelector('#sheet[open] details.row[data-row="bilder"]'); return d ? {open: d.open, tiles: d.querySelectorAll('.pic>svg>svg.ill-tile').length} : null; });
+      ok('Schmal: «Alle n Bilder» öffnet das Blatt bei «Bilder», alle Bildfelder gezeichnet', allM && allM.open && allM.tiles === 6 && !(await picRefs(page)).length && await fits(), [allM, await picRefs(page)]);
+      await page.tap('#sheet .sh-x'); await rest(page, 400);
+    }
     await page.goto(URL + '#/MRK/3/20'); await page.reload(); await page.waitForSelector('.v'); await rest(page, 1500);
     order = await page.evaluate(() => [...document.querySelector('.panes').children].map(x => x.className));
-    ok('Schmal, Abschnitt: der Bibeltext steht zuerst', order.join() === 'down,info', order);
+    bf = await brief(page);
+    ok('Schmal, Abschnitt: der Bibeltext steht zuerst, der Steckbrief danach', order.join() === 'down,info' && calmBrief(bf), [order, bf]);
     ok('Schmal: nichts läuft seitlich über (Abschnitt)', await fits());
     ok('Schmal: nichts steht über den Fensterrand hinaus (Abschnitt)', !(await edge(page)).length, await edge(page));
     wb = await wobble(page); ok('Schmal: nichts lässt sich seitlich um wenige Pixel schieben (Abschnitt)', !wb.length, wb);
@@ -358,8 +496,15 @@ const watch = (page, errs) => {
     await page.waitForSelector('.ow'); await page.tap('.ow >> nth=2');
     const on = await page.evaluate(() => [document.querySelectorAll('.dw.on').length, document.querySelectorAll('.ow.on').length]);
     ok('Wort im Urtext antippen hebt die Übersetzung hervor', on[0] >= 1 && on[1] >= 1, on);
+    ok('Schmal, Vers: zuerst der Vers, dann der Urtext Wort für Wort', await page.evaluate(() => { const v = document.querySelector('.info .verse'), u = document.querySelector('.down .ur'); return !!v && !!u && v.getBoundingClientRect().top < u.getBoundingClientRect().top; }));
     ok('Schmal: nichts läuft seitlich über (Vers)', await fits());
     ok('Schmal: nichts steht über den Fensterrand hinaus (Vers)', !(await edge(page)).length, await edge(page));
+    // Vertiefen im Vers, schmal: ein Verweis im Blatt schliesst das Blatt und führt ans Ziel
+    await page.goto(URL + '#/MRK/3/20/24'); await page.waitForFunction(() => document.documentElement.dataset.lv === '6' && !document.documentElement.dataset.zoom); await rest(page, 900);
+    await page.tap('.deepen'); await rest(page, 700);
+    const dv = await deepState(page);
+    await page.tap('#sheet details.row[data-row="quer"] a >> nth=0'); await rest(page, 4200);
+    s = await state(page); ok('Schmal: Verweis im Blatt «Vertiefen» schliesst das Blatt und führt ans Ziel', dv.sheet && dv.open.join() === 'quer' && s.hash.startsWith('#/1CO/1') && await page.evaluate(() => !document.querySelector('#sheet').open), [dv, s]);
     await page.tap('#q'); await page.keyboard.type('Rut'); await page.keyboard.press('Enter'); await rest(page, 2500);
     s = await state(page); ok('Schmal: Suche öffnet sich über die Leiste', s.hash === '#/RUT', s);
     const widest = await page.evaluate(() => window.__wide);
@@ -371,6 +516,9 @@ const watch = (page, errs) => {
   await browser.close(); srv.close();
   if (fails.length) { console.log(fails.map(x => 'FEHLER: ' + x).join('\n')); process.exit(1); }
   console.log(`PASS: Ebenen-Zoom bedient (${passed} Prüfungen): Eintauchen und Auftauchen mit Klick, Tasten, Trackpad und zwei Fingern, seitwärts mit Pfeilen und Wischen, ` +
-    'Höhenmesser mit Spur, Flug, Wort für Wort, Lesen ohne Ablenkung auf jeder Ebene, Vorlesen und Anhören (Sprachausgabe nachgestellt), Aufbau schmal, Leiste unten, Blatt, ' +
-    'Regeln der Darstellung (schlicht, kaum Linien, nichts wackelt seitlich), kein Überlaufen, keine Skriptfehler. Nicht geprüft: echte Geräte, echte Stimmen, Bildschirmleser.');
-})().catch(e => { console.log('FEHLER: Abbruch: ' + String(e.message).split('\n').slice(0, 3).join(' / ')); process.exit(1); });
+    'Höhenmesser mit Spur, Flug, Wort für Wort, Steckbrief (ein Bild, ein Satz) und Vertiefen (breit in der Spalte, schmal als Blatt), Lesen ohne Ablenkung auf jeder Ebene ' +
+    '(gemerkt über Neuladen und Tab hinaus), Vorlesen und Anhören (Sprachausgabe nachgestellt), Aufbau schmal, Leiste unten, Blätter, Regeln der Darstellung (schlicht, Titel in der ' +
+    'Farbe der Ebene, kaum Linien, nichts wackelt seitlich), kein Überlaufen, keine Skriptfehler. Nicht geprüft: echte Geräte, echte Stimmen, Bildschirmleser.');
+})().catch(e => {   // bricht ein Schritt ab (etwas lässt sich nicht bedienen), stehen die bis dahin gemeldeten Fehler trotzdem da
+  if (fails.length) console.log(fails.map(x => 'FEHLER: ' + x).join('\n'));
+  console.log(`FEHLER: Abbruch nach ${passed + fails.length} Prüfungen: ` + String(e.message).split('\n').slice(0, 3).join(' / ')); process.exit(1); });

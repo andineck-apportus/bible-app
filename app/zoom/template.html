@@ -18,14 +18,16 @@
 @font-face{font-family:"Literata";font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/literata-greek-ext.woff2) format("woff2");unicode-range:U+1F00-1FFF}
 
 /* Schlicht wie die App (app/bible/template.html): ihre neutralen Flächen und ihre Tusche, kleine Radien, fast keine Linien.
-   Dazu je Ebene genau eine Akzentfarbe (a0 bis a6), von Violett ganz oben über Blau und Grün bis Rosa beim Vers: frisch und
-   freundlich, nicht aus der Palette der Bilder. Sie steht nur an Zeichen, nie an Flächen und nie an kleiner Schrift: Ecken der
-   Bühne, Höhenmesser, Punkt vor dem Namen der Ebene, Strich unter dem gewählten Thema, Marken für Besuchtes. Gegen Grund, Papier
-   und Fläche hat jede mindestens 3:1 (hell und dunkel; scripts/build_zoom.py prüft das). */
+   Dazu je Ebene genau eine Farbe, von Violett ganz oben über Blau und Grün bis Rosa beim Vers: freundlich und zurückhaltend,
+   nicht aus der Palette der Bilder. Sie steht im Titel der Ebene (t0 bis t6: hell eine Spur tiefer, damit Schrift 4,5:1
+   erreicht) und an Zeichen (a0 bis a6: Ecken der Bühne, Höhenmesser, Punkt vor dem Namen der Ebene, Strich unter dem gewählten
+   Reiter, Marken für Besuchtes; mindestens 3:1 gegen Grund, Papier und Fläche), nie an Flächen und nie an kleiner Schrift.
+   scripts/build_zoom.py prüft beide Kontraste, hell und dunkel. */
 :root{
   color-scheme:light;
   --bg:#f7f7f6;--paper:#fff;--raise:#fff;--ink:#1f1f1f;--ink2:#6b6b6b;--line:#dcdcda;--fill:#ececea;--fill2:#e1e1de;
   --a0:#9C69FC;--a1:#587EFF;--a2:#008FD2;--a3:#0A95A5;--a4:#00997A;--a5:#049D32;--a6:#F04581;
+  --t0:#7F5CC7;--t1:#4A69CF;--t2:#0076AF;--t3:#027C8A;--t4:#057F66;--t5:#048228;--t6:#BE446B;
   --shade:0 8px 28px rgba(0,0,0,.14),0 0 0 1px rgba(0,0,0,.05);
   --pad:clamp(16px,3vw,40px);   /* Text und Bedienung stehen überall mindestens 16 px vom Rand */
   --r:8px;
@@ -41,6 +43,7 @@
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;
   --bg:#171717;--paper:#1f1f1f;--raise:#3a3a3a;--ink:#ececec;--ink2:#a3a3a3;--line:#343434;--fill:#262626;--fill2:#303030;
   --a0:#C4AFFF;--a1:#A2BCFF;--a2:#76C7FF;--a3:#0FD5EA;--a4:#3EDAB4;--a5:#80D586;--a6:#FE9DB4;
+  --t0:#C4AFFF;--t1:#A2BCFF;--t2:#76C7FF;--t3:#0FD5EA;--t4:#3EDAB4;--t5:#80D586;--t6:#FE9DB4;
   --shade:0 10px 32px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.07);
   /* Farbrollen der Strukturbilder (hell steht als Vorgabe im SVG), dunkel wie in der App */
   --sk-karte:#272726;--sk-text:var(--ink);--sk-text-leise:var(--ink2);--sk-linie:#3a3a39;--sk-a:#4A2C25;--sk-a-text:#FF9479;
@@ -48,24 +51,26 @@
 :root[data-theme="dark"]{color-scheme:dark;
   --bg:#171717;--paper:#1f1f1f;--raise:#3a3a3a;--ink:#ececec;--ink2:#a3a3a3;--line:#343434;--fill:#262626;--fill2:#303030;
   --a0:#C4AFFF;--a1:#A2BCFF;--a2:#76C7FF;--a3:#0FD5EA;--a4:#3EDAB4;--a5:#80D586;--a6:#FE9DB4;
+  --t0:#C4AFFF;--t1:#A2BCFF;--t2:#76C7FF;--t3:#0FD5EA;--t4:#3EDAB4;--t5:#80D586;--t6:#FE9DB4;
   --shade:0 10px 32px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.07);
   /* Farbrollen der Strukturbilder (hell steht als Vorgabe im SVG), dunkel wie in der App */
   --sk-karte:#272726;--sk-text:var(--ink);--sk-text-leise:var(--ink2);--sk-linie:#3a3a39;--sk-a:#4A2C25;--sk-a-text:#FF9479;
   --sk-b:#1D3B3E;--sk-b-text:#55C8CE;--sk-c:#24402A;--sk-c-text:#8BCB7D;--sk-betont:#4A4A1E;--sk-marke-text:var(--bg);--sk-gestrichen:#30393D;--sk-pfeil:var(--ink2)}
-/* s = diese Ebene, us = die Ebene darüber (Pfeil zum Auftauchen), ds = die Ebene darunter (Marken an den Boxen), gs = was die
-   Vorschau in den Boxen zeigt (zwei Ebenen darunter; auf der Ebene Bibel die Bücher) */
-html[data-lv="0"]{--s:var(--a0);--us:var(--a0);--ds:var(--a1);--gs:var(--a3)}
-html[data-lv="1"]{--s:var(--a1);--us:var(--a0);--ds:var(--a2);--gs:var(--a3)}
-html[data-lv="2"]{--s:var(--a2);--us:var(--a1);--ds:var(--a3);--gs:var(--a4)}
-html[data-lv="3"]{--s:var(--a3);--us:var(--a2);--ds:var(--a4);--gs:var(--a5)}
-html[data-lv="4"]{--s:var(--a4);--us:var(--a3);--ds:var(--a5);--gs:var(--a6)}
-html[data-lv="5"]{--s:var(--a5);--us:var(--a4);--ds:var(--a6);--gs:var(--a6)}
-html[data-lv="6"]{--s:var(--a6);--us:var(--a5);--ds:var(--a6);--gs:var(--a6)}
+/* s = diese Ebene, st = ihr Textton (Titel), us = die Ebene darüber (Pfeil zum Auftauchen), ds = die Ebene darunter (Marken an
+   den Boxen), gs = was die Vorschau in den Boxen zeigt (zwei Ebenen darunter; auf der Ebene Bibel die Bücher) */
+html[data-lv="0"]{--s:var(--a0);--st:var(--t0);--us:var(--a0);--ds:var(--a1);--gs:var(--a3)}
+html[data-lv="1"]{--s:var(--a1);--st:var(--t1);--us:var(--a0);--ds:var(--a2);--gs:var(--a3)}
+html[data-lv="2"]{--s:var(--a2);--st:var(--t2);--us:var(--a1);--ds:var(--a3);--gs:var(--a4)}
+html[data-lv="3"]{--s:var(--a3);--st:var(--t3);--us:var(--a2);--ds:var(--a4);--gs:var(--a5)}
+html[data-lv="4"]{--s:var(--a4);--st:var(--t4);--us:var(--a3);--ds:var(--a5);--gs:var(--a6)}
+html[data-lv="5"]{--s:var(--a5);--st:var(--t5);--us:var(--a4);--ds:var(--a6);--gs:var(--a6)}
+html[data-lv="6"]{--s:var(--a6);--st:var(--t6);--us:var(--a5);--ds:var(--a6);--gs:var(--a6)}
 
 .lw-gsw{display:none}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;scrollbar-color:var(--line) transparent}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--ui);-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
+/* overflow-wrap: ein Wort ohne Trennstelle, das länger ist als seine Zeile (ein Dateipfad in einer Anmerkung), bricht um, statt Spalte oder Blatt zu verbreitern */
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--ui);overflow-wrap:break-word;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent}
 a{color:inherit}
 button{font:inherit;color:inherit}
 ::selection{background:var(--ink);color:var(--bg)}
@@ -178,6 +183,7 @@ h1{font:500 clamp(28px,8vw,36px)/1.12 var(--ui);letter-spacing:-.022em;text-wrap
 h1.h2{font-size:clamp(24px,6.8vw,30px);line-height:1.16;letter-spacing:-.018em}
 h1.h3{font-size:clamp(21px,5.8vw,25px);line-height:1.22;letter-spacing:-.012em}
 h1:focus-visible{outline:0}
+#stage h1{color:var(--st)}   /* der Titel trägt die Farbe seiner Ebene */
 .sub{display:flex;flex-wrap:wrap;align-items:center;gap:2px 12px;margin-top:9px;font-size:14.5px;line-height:1.4;color:var(--ink2)}
 .sub b{display:inline-flex;align-items:center;gap:7px;color:var(--ink);font-weight:600}
 .sub b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--s)}   /* die Farbe der Ebene, in der man ist */
@@ -187,13 +193,35 @@ h1:focus-visible{outline:0}
 .say svg{width:16px;height:16px}
 .h-row .say{margin-top:calc(.56em - 18px);font-size:clamp(28px,8vw,36px)}
 .panes{padding:0 0 22px}
-.top{padding-top:4px}
 .down{position:relative;padding-top:18px}
-.info{margin-top:28px}
+/* «Vertiefen»: ein Knopf am Titel jeder Ebene, wie in der App (docs/LESEN-UND-VERTIEFEN.md). Breit öffnet er die Vertiefung in der
+   linken Spalte, an der Stelle von Bild und Satz; schmal als Blatt. Ohne Rand; offen steht er in Tusche. */
+.deepen{appearance:none;position:relative;display:inline-flex;align-items:center;gap:5px;height:30px;margin:-5px 0;padding:0 9px 0 12px;border:0;border-radius:15px;background:var(--fill);color:var(--ink);font-size:13.5px;font-weight:600;line-height:1;cursor:pointer;white-space:nowrap;transition:background-color .16s,color .16s}
+.deepen::after{content:"";position:absolute;inset:-7px -4px}   /* Tippfläche 44 px hoch */
+.deepen:hover{background:var(--fill2)}
+.deepen svg{width:12px;height:12px;transition:transform .3s var(--ease)}
+.deepen[aria-expanded=true]{background:var(--ink);color:var(--bg)}
+.deepen[aria-expanded=true] svg{transform:rotate(180deg)}
+/* Steckbrief der Ebene: ein Bild und ein Satz (die Kernaussage). Sonst nichts; alles Weitere steht unter «Vertiefen». */
+.pic-w{position:relative;margin-bottom:18px}
+/* Sind im Steckbrief nicht alle Bildfelder der Ebene zu sehen, steht unter dem Bild, an seinem rechten Rand, der Weg zu allen */
+.pic-all{appearance:none;position:relative;display:flex;align-items:center;height:30px;margin:8px 0 0 auto;padding:0 12px;border:0;border-radius:15px;background:var(--fill);color:var(--ink);font-size:13px;font-weight:600;line-height:1;cursor:pointer;white-space:nowrap;transition:background-color .16s}
+.pic-all::after{content:"";position:absolute;inset:-7px -4px}   /* Tippfläche 44 px hoch */
+.pic-all:hover{background:var(--fill2)}
+.lead{max-width:34em;font-size:calc(18px*var(--fs));line-height:1.6;text-wrap:pretty}
+.lead a{text-underline-offset:3px;text-decoration-thickness:1px}
+.brief .verse{margin-bottom:0}
+/* Ebene Bibel: weiterlesen, wo man war; schmal dazu der Würfel (breit steht er in der Leiste) */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{appearance:none;position:relative;display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 15px;border:0;border-radius:19px;background:var(--fill);color:var(--ink);font-size:14.5px;font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background-color .16s}
+.chip::after{content:"";position:absolute;inset:-3px 0}   /* Tippfläche 44 px hoch */
+.chip:hover{background:var(--fill2)}
+.chip span{font-weight:400;color:var(--ink2)}
+.chip svg{width:16px;height:16px;flex:none}
 .count{display:flex;align-items:center;flex-wrap:wrap;gap:4px 12px;margin-bottom:12px;font-size:14.5px;font-weight:600;line-height:1.4}
 .count i{flex:none;width:8px;height:8px;margin-right:-4px;border-radius:50%;background:var(--ds)}
 .count small{font-size:13.5px;font-weight:400;color:var(--ink2)}
-/* Entdeckt: wie viele der Boxen mit Bibeltext man schon besucht hat */
+/* Besucht: wie viele der Boxen mit Bibeltext man schon geöffnet hat (steht erst da, wenn es eine ist) */
 .prog{display:inline-flex;align-items:center;gap:8px;margin-left:auto;font-size:13px;font-weight:500;color:var(--ink2);font-variant-numeric:tabular-nums}
 .prog span{display:block;width:56px;height:4px;border-radius:2px;background:color-mix(in srgb,var(--ink) 12%,transparent);overflow:hidden}
 .prog i{display:block;width:var(--p);height:100%;margin:0;border-radius:2px;background:var(--ds);transition:width .6s var(--ease)}
@@ -201,7 +229,7 @@ h1:focus-visible{outline:0}
 .empty.more{margin-top:1em}
 .empty a{color:var(--ink);text-underline-offset:3px;text-decoration-thickness:1px}
 
-/* Vollbild (breit): der Griff zwischen den Spalten klappt die Boxen weg (bis Kapitel; ab Abschnitt gibt es ihn nicht). */
+/* Vollbild (breit, Vertiefen offen): der Griff zwischen den Spalten klappt die Boxen weg (bis Kapitel; ab Abschnitt gibt es ihn nicht). */
 .grip{display:none;position:absolute;top:50%;left:calc(var(--gap,40px)/-2);transform:translate(-50%,-50%);place-items:center;width:28px;height:44px;
   border:0;border-radius:var(--r);background:none;color:var(--ink2);cursor:pointer;z-index:2;padding:0}
 .grip:hover{background:var(--fill);color:var(--ink)}
@@ -327,12 +355,6 @@ html[data-full] .panel p,html[data-full] .panel ol,html[data-full] .panel ul,htm
 .kid .km{font-size:14px;line-height:1.4;color:var(--ink2)}
 .kid .ks{font-size:15.5px;line-height:1.55;color:var(--ink2)}
 .kid.off b{font-weight:400;color:var(--ink2)}
-.panel .lead,.top .lead{font-size:calc(18px*var(--fs));line-height:1.6}
-.top .lead{margin:0}
-.top .pic{margin-bottom:16px}
-.top .ask,.top .entries{margin-bottom:16px}
-.top .clip{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
-.top .lead-rest p{margin-top:.8em;font-size:calc(17px*var(--fs));line-height:1.6}
 .textbtn{appearance:none;margin:6px 0 0;padding:6px 0;border:0;background:none;color:var(--ink);font-size:14.5px;font-weight:600;cursor:pointer;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:var(--s)}
 .art{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px;max-width:36em;margin:0 0 1em;align-items:start}
 .art figure{margin:0}
@@ -353,28 +375,19 @@ html[data-full] .panel p,html[data-full] .panel ol,html[data-full] .panel ul,htm
 .next svg{width:18px;height:18px;flex:none;transition:transform .2s}
 .next:hover svg{transform:translateX(3px)}
 
-/* Themen der Ebene: eine einzige Seite zum Scrollen; die Themen oben springen zu ihrem Teil und zeigen, wo man gerade liest.
-   Ohne Linie; das gewählte Thema trägt einen Strich in der Farbe der Ebene. */
-.tabs{position:sticky;top:calc(52px + env(safe-area-inset-top,0px));z-index:3;display:flex;column-gap:18px;margin:0 calc(-1*var(--gut)) 20px;padding:8px var(--gut) 0;overflow-x:auto;scrollbar-width:none;background:var(--bg)}
-.tabs::-webkit-scrollbar{display:none}
-/* passen nicht alle Themen in die Zeile, lässt sie sich schieben, und der Rand läuft dort weich aus, wo es weitergeht */
-.tabs.more{-webkit-mask-image:linear-gradient(270deg,transparent,#000 40px);mask-image:linear-gradient(270deg,transparent,#000 40px)}
-.tabs.less{-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px);mask-image:linear-gradient(90deg,transparent,#000 40px)}
-.tabs.more.less{-webkit-mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,transparent,#000 40px,#000 calc(100% - 40px),transparent)}
-.tab{appearance:none;flex:none;background:none;border:0;border-bottom:2px solid transparent;padding:0 0 9px;font-size:var(--tf,15px);font-weight:500;color:var(--ink2);cursor:pointer;white-space:nowrap}
+/* Vertiefen: zwei Reiter («Verstehen», «Weiterdenken»; ohne Reiter, wenn es nur für einen etwas gibt), darin aufklappbare Zeilen.
+   Ohne Linie; der gewählte Reiter trägt einen Strich in der Farbe der Ebene. */
+.tabs{display:flex;gap:22px;margin:0 0 18px}
+.tab{appearance:none;position:relative;flex:none;background:none;border:0;border-bottom:2px solid transparent;padding:6px 0 9px;font-size:15px;font-weight:500;color:var(--ink2);cursor:pointer;white-space:nowrap}
+.tab::after{content:"";position:absolute;inset:-4px -8px -4px}   /* Tippfläche 44 px hoch */
 .tab:hover{color:var(--ink)}
-.tab[aria-current=true]{color:var(--ink);border-bottom-color:var(--s);font-weight:600}
-.sec+.sec{margin-top:46px}
-.sec-h{font-size:20px;font-weight:600;line-height:1.3;letter-spacing:-.012em;margin-bottom:14px}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--s);font-weight:600}
 /* Eine Frage zum Weiterdenken je Ebene; «Andere Frage» blättert */
 .ask{max-width:36em;margin:0 0 26px;padding:16px 18px 12px;border-radius:var(--r);background:var(--fill)}
 .ask .q{font-size:calc(18px*var(--fs));font-weight:600;line-height:1.36;letter-spacing:-.008em;text-wrap:balance;margin:0}
 .ask .qa{margin:8px 0 0;font-size:15.5px;line-height:1.5;color:var(--ink2);max-width:none}
 .ask .qa:empty{display:none}
-html[data-lv="0"] .ask .q{font-size:calc(21px*var(--fs));line-height:1.28}
-.panel .lead+.ask,.panel .pic+.ask{margin-top:24px}
-/* Einstiege auf der Ebene Bibel: weiterlesen, irgendwo eintauchen */
-.entries{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;max-width:36em;margin:0 0 30px}
+/* Einstieg im Blatt «Wo du bist»: irgendwo eintauchen */
 .entry{appearance:none;display:grid;align-content:start;gap:3px;padding:14px 16px;border:0;border-radius:var(--r);background:var(--fill);text-align:left;text-decoration:none;cursor:pointer;transition:background-color .16s,transform .16s var(--ease)}
 .entry b{display:flex;align-items:center;gap:8px;font-size:16px}
 .entry b svg{width:17px;height:17px;flex:none}
@@ -382,7 +395,7 @@ html[data-lv="0"] .ask .q{font-size:calc(21px*var(--fs));line-height:1.28}
 .entry span{font-size:14px;line-height:1.42;color:var(--ink2)}
 .entry:hover{background:var(--fill2)}
 .entry:active{transform:scale(.975)}
-.story{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(190px,44%);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:0 0 10px!important;margin:0 0 28px!important;max-width:none!important}
+.story{list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(190px,44%);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:0 0 10px!important;margin:0 0 12px!important;max-width:none!important}
 .panel .story li{scroll-snap-align:start;margin:0}
 .story a{display:flex;flex-direction:column;gap:3px;height:100%;text-decoration:none}
 .story img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--r);background:var(--fill);margin-bottom:8px}
@@ -410,7 +423,7 @@ html[data-lv="0"] .ask .q{font-size:calc(21px*var(--fs));line-height:1.28}
 .panel .pic{margin-bottom:22px}
 .panel ol,.panel ul{margin:0 0 1em;padding-left:1.3em;max-width:36em}
 .panel li{margin-bottom:.45em}
-/* Zusatzinfos sind eingeklappt: zuerst nur Bild und Zusammenfassung. Zeilen ohne Trennstriche; Zeigen legt eine ruhige Fläche darunter. */
+/* Zeilen der Vertiefung: eingeklappt, ohne Trennstriche; Zeigen legt eine ruhige Fläche darunter. */
 .panel details{max-width:36em}
 .panel details+details{margin-top:2px}
 .panel details:last-of-type{margin-bottom:1em}
@@ -420,6 +433,11 @@ html[data-lv="0"] .ask .q{font-size:calc(21px*var(--fs));line-height:1.28}
 .panel summary::after{content:"";flex:none;width:7px;height:7px;margin:0 4px 4px 0;border:solid var(--ink2);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
 .panel details[open]>summary::after{transform:rotate(-135deg);margin-bottom:-4px}
 .panel details>:last-child:not(summary){margin-bottom:18px}
+/* In einer Zeile ist alles eine Stufe leiser als ihr Titel: Zwischentitel kleiner, weitere Aufklapper klein und grau */
+.row h3{font-size:15.5px}
+.row details{margin:-.5em 0 .7em}
+.row details>summary{min-height:44px;font-size:15.5px;font-weight:500;color:var(--ink2)}
+.row details>summary::after{width:6px;height:6px}
 .note{font-size:14px;line-height:1.5;color:var(--ink2)}
 /* Video: das Vorschaubild kommt von YouTube (i.ytimg.com), der Player erst beim Antippen */
 .vid{max-width:36em;margin:0 0 22px}
@@ -500,13 +518,20 @@ html[data-lv="0"] .dk-up{background:none}
 .strip i{position:absolute;top:-3px;bottom:-3px;min-width:5px;border-radius:3px;background:var(--s)}
 .strip-l{margin:0 8px 16px;font-size:13px;color:var(--ink2)}
 .sh .entry{width:100%}
+/* Blatt «Vertiefen» (schmal): Titel und Reiter bleiben oben stehen, der Inhalt scrollt darunter */
+#sheet.deep-sheet{height:88dvh}
+.sh-deep{padding-top:0}
+.sh-deep .sh-h{position:sticky;top:0;z-index:2;height:60px;margin:0 -16px;padding:6px 16px 0 22px;background:var(--paper)}
+.sh-deep .tabs{position:sticky;top:60px;z-index:2;margin:0 -16px 12px;padding:0 22px;background:var(--paper)}
+.sh-deep .panel{padding:2px 6px 8px}
+.sh-deep .panel summary:hover{background:var(--fill)}
 .sh-n{margin:14px 8px 0}
 /* Steuerung: Tasten und Gesten auf einen Blick */
 .keys{display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 16px;align-items:baseline;margin:2px 8px 16px;font-size:15px;line-height:1.4}
 .keys dt{display:flex;gap:4px;margin:0;white-space:nowrap}
 .keys dd{margin:0;color:var(--ink2)}
 kbd{display:inline-grid;place-items:center;min-width:26px;height:26px;padding:0 7px;border-radius:6px;background:var(--fill);font:600 13px/1 var(--ui);color:var(--ink)}
-.sh h3{margin:16px 8px 10px;font-size:13.5px;font-weight:600;color:var(--ink2)}
+.sh:not(.sh-deep) h3{margin:16px 8px 10px;font-size:13.5px;font-weight:600;color:var(--ink2)}
 
 #tip{position:fixed;left:50%;bottom:calc(84px + env(safe-area-inset-bottom));z-index:40;transform:translateX(-50%);width:max-content;max-width:min(92vw,540px);padding:12px 16px;border-radius:10px;
   background:var(--ink);color:var(--bg);font-size:14.5px;line-height:1.42;box-shadow:0 10px 30px rgba(0,0,0,.25);cursor:pointer;animation:tip-in .35s var(--ease)}
@@ -546,8 +571,8 @@ html[data-read][data-calm] .bar{transform:translateY(calc(-100% - env(safe-area-
 html[data-ra] #dock{display:none}
 html[data-ra] #tip{bottom:calc(84px + env(safe-area-inset-bottom,0px))}   /* Hinweise stehen über dem Spieler */
 
-/* Schmal (Smartphone, Tablet hoch): eine Spalte. Zuerst der Weg nach unten (Bild, Kernsatz, Boxen), dann die Themen zum Lesen;
-   ab Abschnitt zuerst der Bibeltext. Die Suche ist ein Knopf und öffnet sich über die Leiste. */
+/* Schmal (Smartphone, Tablet hoch): eine Spalte. Zuerst der Steckbrief (Bild und Satz), dann der Weg nach unten (Boxen); ab
+   Abschnitt zuerst der Bibeltext. Die Vertiefung ist ein Blatt. Die Suche ist ein Knopf und öffnet sich über die Leiste. */
 @media not all and (min-width:861px) and (min-height:520px){
   /* Die Seite selbst lässt sich nie seitlich schieben, auch nicht für einen Augenblick: was während einer Geste oder eines Übergangs
      über den Rand wächst (die Box unter den Fingern, der Rahmen beim Wischen), wird abgeschnitten statt die Seite zu verbreitern */
@@ -584,14 +609,17 @@ html[data-ra] #tip{bottom:calc(84px + env(safe-area-inset-bottom,0px))}   /* Hin
   .boxes:not([data-size=s]) .mm{display:flex}
   .ask{padding:16px 16px 12px}
   .story{grid-auto-columns:minmax(170px,62%)}
-  .entries{grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:8px}   /* Einstiege nebeneinander und knapp, damit die Boxen nah bleiben */
-  .entry{padding:12px 13px}
-  .entry b{font-size:15px;gap:7px}
-  .entry span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px}
+  .sub{row-gap:6px}
+  .deepen{height:34px;margin:0;padding:0 11px 0 14px;border-radius:17px;font-size:14px}   /* rutscht er auf eine eigene Zeile, steht er mit Abstand unter dem Text */
+  .deepen::after{inset:-5px -4px}
+  .chip{height:44px;border-radius:22px}
+  .pic-all{height:34px;border-radius:17px;font-size:13.5px}
+  .pic-all::after{inset:-5px -4px}
+  .panes.text .down+.info{margin-top:34px}   /* ab Abschnitt steht der Bibeltext zuerst, der Steckbrief danach */
   html[data-read] .where{padding-left:2px}
 }
 @media not all and (min-width:861px) and (min-height:520px){@media (min-width:600px){
-  .top{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px 24px;align-items:start}
+  .brief{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:8px 24px;align-items:start}   /* Tablet hoch: Bild und Satz nebeneinander */
   .story{grid-auto-columns:minmax(190px,30%)}
 }}
 
@@ -619,13 +647,18 @@ html[data-ra] #tip{bottom:calc(84px + env(safe-area-inset-bottom,0px))}   /* Hin
   .h-row .say{font-size:clamp(30px,3.2vw,46px);margin-top:calc(.54em - 18px)}
   .panes{--gap:clamp(30px,4vw,60px);flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-rows:minmax(0,1fr);gap:var(--gap);align-items:stretch;padding:0}
   .info{margin:0 0 0 -14px;overflow:hidden auto;scrollbar-width:thin;padding:0 14px 28px}
-  /* Breit bleiben alle Themen sichtbar: reicht eine Zeile nicht, verteilen sie sich gleichmässig auf zwei (kein einzelnes Thema allein) */
-  .tabs{top:0;z-index:1;display:block;text-wrap:balance;word-spacing:14px;overflow:visible;margin:0 -14px 22px;padding:0 14px}   /* Abstand als Wortabstand: am Zeilenende zählt er nicht */
-  .tab{display:inline-block;padding-top:6px;word-spacing:normal}
-  .info>.panel:first-child{padding-top:4px}
+  /* Vertiefen offen: die Vertiefung steht an der Stelle von Bild und Satz (der Vers bleibt stehen), die Reiter bleiben oben */
+  /* Der Steckbrief weicht, bleibt aber gezeichnet (Höhe 0, dazu «inert»): Alle Bilder der Seite teilen sich Filter, Muster und
+     Ausschnitte über gleiche Kennungen, und gültig ist die erste Fassung im Dokument, hier das Bild im Steckbrief. Mit
+     display:none oder visibility:hidden stünden die Bilder in der Vertiefung ohne Flächen oder ganz leer da. */
+  html[data-deep] .info .brief:not(.keep){height:0;overflow:hidden}
+  html[data-deep] .info .brief.keep{margin-bottom:28px}
+  .deep .tabs{position:sticky;top:0;z-index:1;margin:0 -14px 18px;padding:0 14px;background:var(--bg)}
+  .chip.dice{display:none}
+  .chips:not(.has-last){display:none}
   .down{display:flex;flex-direction:column;min-height:0;padding:4px 0 2px}
   .panes.text .down{display:block;overflow:hidden auto;scrollbar-width:thin;padding-right:14px}
-  .grip{display:grid}
+  html[data-deep] .grip{display:grid}   /* der Griff zum Ausblenden der Boxen: nur solange die Vertiefung offen ist */
   .boxes{flex:1;min-height:0;align-content:start;gap:12px}
   .read{font-size:calc(20px*var(--fs))}
   .rd{padding-top:34px}
@@ -875,6 +908,38 @@ function trimBands(root){
     if(vb.length===4){vb[3]=Math.round((vb[3]-shift)*10)/10;outer.setAttribute('viewBox',vb.join(' '));}
   });
 }
+// Steckbrief: Das Bild lässt dem Satz Platz. Vom Bild stehen so viele ganze Reihen von Bildfeldern da, dass Bild und Satz zusammen
+// im Bild sind (breit: in der Spalte; schmal: im ersten Bildschirm über der Leiste, höchstens 400 px; steht der Steckbrief weiter
+// unten, knapp die Hälfte des Fensters), mindestens die erste Reihe; ist schon die zu hoch, steht sie kleiner da (nie unter 180 px).
+// Sind nicht alle Bildfelder der Ebene zu sehen, führt «Alle n Bilder» zu Vertiefen › Bilder.
+// Höhe des Fensters mit eingeblendeten Leisten des Browsers (svh): sie ändert sich beim Scrollen nicht
+function calmHeight(){const e=document.createElement('i');e.style.cssText='position:fixed;top:0;width:0;height:100svh;visibility:hidden';document.body.append(e);const h=e.offsetHeight;e.remove();return h||innerHeight;}
+function capPic(){
+  const wr=$('.brief .pic-w'),o=wr&&wr.querySelector('.pic>svg');if(!o)return;
+  if(wr.closest('html[data-deep] .brief:not(.keep)'))return;   // ausgeblendet (Vertiefung offen): beim Schliessen wieder
+  wr.style.maxWidth='';const w=wr.getBoundingClientRect().width;if(!w)return;
+  const full=o.dataset.vb||(o.dataset.vb=o.getAttribute('viewBox')||''),vb=full.split(/[\s,]+/).map(Number);if(vb.length!==4||!vb[2]||!vb[3])return;
+  const tiles=[...o.children].filter(t=>t.matches('svg.ill-tile')).map(t=>({y:+t.getAttribute('y')||0,h:+t.getAttribute('height')||0}));
+  const rows=[...new Set(tiles.map(t=>t.y))].sort((a,b)=>a-b).map(y=>Math.max(...tiles.filter(t=>t.y===y).map(t=>t.y+t.h)));   // Unterkante je Reihe
+  const k=w/vb[2],tx=$('.brief-t'),info=$('.info');
+  const beside=getComputedStyle(wr.parentNode).display==='grid',th=tx&&!beside?tx.offsetHeight:0;   // Tablet hoch: der Satz steht neben dem Bild
+  let cap;
+  if(wide.matches)cap=info.clientHeight-th-50;
+  else{const vh=calmHeight(),top=wr.getBoundingClientRect().top+scrollY,dock=$('#dock').offsetHeight;
+    cap=top<vh*.6?Math.min(400,vh-top-th-dock-46):Math.min(400,vh*.46);}
+  cap=Math.max(180,cap);
+  const fitRows=c=>{let n=1;while(n<rows.length&&rows[n]*k<=c)n++;return n;},count=n=>n<rows.length?tiles.filter(t=>t.y<rows[n-1]-.5).length:Math.max(1,tiles.length);
+  const all=+wr.dataset.n||1,more=all>count(fitRows(cap));
+  if(more)cap-=wide.matches?38:42;   // der Knopf unter dem Bild braucht selbst Platz
+  const n=fitRows(cap),h=n<rows.length?rows[n-1]:vb[3];
+  o.setAttribute('viewBox',`${vb[0]} ${vb[1]} ${vb[2]} ${h}`);
+  if(h*k>cap)wr.style.maxWidth=Math.floor(cap*vb[2]/h)+'px';
+  let b=$('.pic-all',wr);
+  if(more){if(!b){b=document.createElement('button');b.type='button';b.className='pic-all';wr.append(b);}b.textContent=`Alle ${all} Bilder`;}
+  else if(b)b.remove();
+}
+let capW=innerWidth;   // schmal nur bei neuer Breite: die Höhe ändert sich am Smartphone schon beim Scrollen
+addEventListener('resize',()=>{if(!wide.matches&&innerWidth===capW)return;capW=innerWidth;requestAnimationFrame(capPic);});
 // Fassung ohne einzelne Bilddateien: die Bilder des Bildlexikons (fig/<Prüfsumme>.webp in Strukturbildern und Kapitelkacheln) kommen
 // gebündelt als Pakete f/<n>; fehlt ein Bündel noch, steht ein leeres Bild da, und die Seite zeichnet neu, sobald es geladen ist.
 const BLANK='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
@@ -949,14 +1014,13 @@ function mini(k){
 const withText=()=>{const bs=NAV.books.filter(b=>hasText(b.code));
   return bs.length?`<p class="empty more">Bibeltext gibt es schon in ${bs.map(b=>`<a href="${href({lv:3,book:b.code})}" data-fly="1">${esc(b.de)}</a>`).join(', ')}.</p>`:'';};
 function down(r){
-  if(r.lv===6)return wordsHtml(r);
   if(r.lv===5)return readHtml(r);
   const kids=children(r);
   if(!kids.length)return `<p class="empty">Für dieses Kapitel ist der Bibeltext noch nicht eingebunden.</p>${withText()}`;
   const pics=kids.map(thumb),withPics=pics.every(Boolean);   // einheitlich: Bilder nur, wenn jede Box der Ebene eine gemalte Szene hat
-  // Entdeckt: wie viele der Boxen mit Bibeltext schon besucht sind (ab zwei); ein Stand, keine Punkte
+  // Besucht: wie viele der Boxen mit Bibeltext schon geöffnet waren (ab zwei Boxen, und erst wenn es eine ist); ein Stand, keine Punkte
   const todo=kids.filter(k=>!isOff(k)),done=todo.filter(isSeen).length;
-  const prog=todo.length>1?`<span class="prog" title="${done} von ${todo.length} schon besucht"><span><i style="--p:${Math.round(done/todo.length*100)}%"></i></span>${done}/${todo.length} entdeckt</span>`:'';
+  const prog=todo.length>1&&done?`<span class="prog"><span><i style="--p:${Math.round(done/todo.length*100)}%"></i></span>${done} von ${todo.length} besucht</span>`:'';
   return `<h2 class="count"><i></i>${plural(kids.length,...NAMES[r.lv])}${kids.some(isOff)?'<small>Blass: Bibeltext noch nicht eingebunden</small>':''}${prog}</h2><div class="boxes"${withPics?' data-haspic="1"':''}>${kids.map((k,i)=>{
     const name=k.lv===4?'Kapitel '+k.ch:title(k),sum=brief(k),off=isOff(k),sn=!off&&isSeen(k);
     return `<a class="box${off?' off':''}${sn?' seen':''}" href="${href(k)}" data-key="${href(k)}" style="--i:${i}" title="${esc(name+(sum?': '+sum:'')+(sn?' (schon besucht)':''))}">`+(withPics?`<span class="pic">${pics[i]}</span>`:'')+
@@ -1066,10 +1130,11 @@ function trWord(w){
 }
 let WG=[],picked=null;   // Wortgruppen des gezeigten Verses; die gewählte
 const WHINT='<p class="hint">Tippe ein Wort an, im Vers oder im Urtext: Es zeigt, was zusammengehört.</p>';
-function wordsHtml(r){
+// Vers: links der Vers (er ist der Steckbrief dieser Ebene), rechts der Urtext Wort für Wort
+function verseParts(r){
   const ref=`${r.book}.${r.c}.${r.v}`,text=(layer(r).text||{})[ref],al=layer(r).align||{},he=BOOK[r.book].i<39,lang=he?'he':'el';
   const words=(bk(r).words||[]).filter(w=>w.ref===ref).sort((a,b)=>a.n-b.n);
-  if(!text)return `<p class="empty">${pending['l/de/'+r.book]?'Text wird geladen …':'Für diesen Vers ist der Bibeltext noch nicht eingebunden.'}</p>`;
+  if(!text)return {verse:`<p class="empty">${pending['l/de/'+r.book]?'Text wird geladen …':'Für diesen Vers ist der Bibeltext noch nicht eingebunden.'}</p>`,words:''};
   WG=[];picked=null;
   const gOf=new Map();
   for(const w of words){
@@ -1083,7 +1148,7 @@ function wordsHtml(r){
   let html='',pos=0;
   for(const s of placeGroups(text,WG)){html+=esc(text.slice(pos,s.a))+`<span class="dw" role="button" tabindex="0" data-g="${s.g}">${esc(text.slice(s.a,s.b))}</span>`;pos=s.b;}
   html+=esc(text.slice(pos));
-  if(!words.length)return `<p class="verse">${esc(text)}</p>`;
+  if(!words.length)return {verse:`<p class="verse">${esc(text)}</p>`,words:`<p class="empty">${pending['b/'+r.book]?'Urtext wird geladen …':'Für diesen Vers ist der Urtext noch nicht eingebunden.'}</p>`};
   // Urtext in seiner Reihenfolge: je geschriebenes Wort eine Einheit (hebräisch können mehrere Teile dazugehören), darunter Umschrift und Wiedergabe
   const units=[];
   for(const w of words){const u=he&&units.length&&units[units.length-1].no===w.word_no?units[units.length-1]:null;
@@ -1096,11 +1161,11 @@ function wordsHtml(r){
   // den Vers im Urtext anhören: die Wörter in ihrer Reihenfolge; Hebräisch ohne passende Stimme über die Umschrift
   const hear=canSay?`<button class="say" type="button" data-speak="${esc(units.map(u=>u.ws.map(w=>w.text).join('')).join(' '))}" data-speak-lang="${lang}" data-speak-tr="${esc(units.map(u=>u.tr).join(' '))}" `+
     `title="Den Vers auf ${he?'Hebräisch':'Griechisch'} anhören" aria-label="Den Vers auf ${he?'Hebräisch':'Griechisch'} anhören">${ICON.speak}</button>`:'';
-  return `<p class="verse">${html}</p><h2 class="count"><i></i>Wort für Wort im ${he?'Hebräischen':'Griechischen'}${hear}</h2>`+
-    `<div class="ur" dir="${he?'rtl':'ltr'}">${ur}</div><div class="wd" aria-live="polite">${WHINT}</div>`;
+  return {verse:`<p class="verse">${html}</p>`,words:`<h2 class="count"><i></i>Wort für Wort im ${he?'Hebräischen':'Griechischen'}${hear}</h2>`+
+    `<div class="ur" dir="${he?'rtl':'ltr'}">${ur}</div><div class="wd" aria-live="polite">${WHINT}</div>`};
 }
-function pick(el){   // Wort im Vers oder im Urtext angetippt: alles hervorheben, was zur selben Zuordnung gehört
-  const d=$('.down'),g=el.dataset.g;
+function pick(el){   // Wort im Vers (links) oder im Urtext (rechts) angetippt: alles hervorheben, was zur selben Zuordnung gehört
+  const d=$('#stage'),g=el.dataset.g;
   d.querySelectorAll('.dw.on,.ow.on').forEach(x=>x.classList.remove('on'));
   if(g===picked){picked=null;$('.wd').innerHTML=WHINT;return;}
   picked=g;d.querySelectorAll(`[data-g="${g}"]`).forEach(x=>x.classList.add('on'));
@@ -1114,16 +1179,28 @@ function pick(el){   // Wort im Vers oder im Urtext angetippt: alles hervorheben
   $('.wd').scrollIntoView({block:'nearest',behavior:calm.matches?'auto':'smooth'});   // die Erklärung zum Wort ins Bild holen
 }
 
-// ---------------------------------------------------------------- Beschreibung dieser Ebene, als Themen
+// ---------------------------------------------------------------- Beschreibung dieser Ebene: Steckbrief und Vertiefen
+// Die Ebene selbst zeigt nur ihr Bild und einen Satz (Steckbrief). Alles Weitere steht unter «Vertiefen» am Titel, wie in der App
+// (docs/LESEN-UND-VERTIEFEN.md): zwei Reiter «Verstehen» und «Weiterdenken», darin aufklappbare Zeilen.
 const fold=(h,html)=>html?`<details><summary><span>${rich(h)}</span></summary>${html}</details>`:'';
+// Zeile der Vertiefung: zugeklappt, bis man sie antippt; von den Zeilen eines Reiters ist immer nur eine offen (name)
+const row=(key,h,html,open,group)=>html?`<details class="row" data-row="${key}"${group?` name="${group}"`:''}${open?' open':''}><summary><span>${esc(h)}</span></summary>${html}</details>`:'';
 const item=(h,body,note)=>fold(h,paras(body)+(note?`<p class="note">${rich(note)}</p>`:''));
 // offen statt eingeklappt: was man auf der Lernseite der Reihe nach liest (Kernaussage, Hintergrund, Deutungen)
 const open=(h,body,note)=>`<div class="open"><h3>${rich(h)}</h3>${paras(body)}${note?`<p class="note">${rich(note)}</p>`:''}</div>`;
 const plain=s=>String(s||'').replace(/\[\[([^\]]+)\]\]/g,(m,ref)=>refText(ref));
 // die ersten n Sätze; ein Satzende nach «…?» oder «z. B.» zählt nur, wenn danach ein neuer Satz mit Grossbuchstaben beginnt
 const sentences=(s,n)=>plain(s).split(/(?<=[^\s.]{2}[.!?][»"’)]*)\s+(?=[«"(]?[A-ZÄÖÜ0-9])/).slice(0,n).join(' ');
-// Die Ebene darunter als Liste: Name, Umfang und ein, zwei Sätze. Gleiche Adresse wie die Box rechts (data-to): Zeigen hebt sie hervor
-const TOPIC=['Testamente','Buchgruppen','Bücher','Kapitel','Abschnitte','Aufbau'];
+// Der Satz im Steckbrief: die Kernaussage der Ebene; fehlt sie, der Anfang der Zusammenfassung in ganzen Sätzen (so viele, wie in
+// rund 200 Zeichen Platz haben, mindestens einer). Nie ein abgeschnittener Satz.
+const SENT=/(?<=[^\s.]{2}[.!?][»"’)]*)\s+(?=[«"(\[]*[A-ZÄÖÜ0-9])/;
+function keyLine(r){
+  const g=(coreOf(r)||{}).gist;if(g)return g;
+  const ss=String(summary(r)||'').trim().split(/\n/)[0].split(SENT);let out=ss[0]||'';   // nur die erste Zeile: Aufzählungen darunter gehören nicht zum Satz
+  for(let i=1;i<ss.length&&plain(out+' '+ss[i]).length<=200;i++)out+=' '+ss[i];
+  return out;
+}
+// Gliederung: die Ebene darunter als Liste: Name, Umfang und ein, zwei Sätze. Gleiche Adresse wie die Box rechts (data-to): Zeigen hebt sie hervor
 function kidsHtml(r){
   if(r.lv===5){   // Abschnitt: seine Teile, Zeigen markiert ihre Verse im Text rechts, Antippen öffnet den ersten Vers
     const ps=r.sec.parts||[];if(ps.length<2)return '';
@@ -1166,21 +1243,23 @@ function diceEntry(){
   const todo=SECS.filter(s=>!seen.has(secKey(s))).length;
   return `<button class="entry dice" type="button"><b>${DICE}Irgendwo eintauchen</b><span>${todo&&todo<SECS.length?`Zufällig in einen der ${todo} Abschnitte, die du noch nicht besucht hast.`:`Zufällig in einen der ${SECS.length} ausgearbeiteten Abschnitte.`}</span></button>`;
 }
-function entriesHtml(){
+function chipsHtml(){   // Ebene Bibel: weiterlesen, wo man war; schmal dazu der Würfel (breit steht er in der Leiste)
   const l=mem.get('last',null),lr=l&&parse(l),ok=lr&&lr.lv===5;
-  return `<div class="entries">${ok?`<a class="entry" href="${href(lr)}" data-fly="1"><b><i></i>Weiterlesen</b><span>${esc(BOOK[lr.book].de+' '+crumb(lr))}: ${esc(lr.sec.title)}</span></a>`:''}${diceEntry()}</div>`;
+  return `<div class="chips${ok?' has-last':''}">${ok?`<a class="chip" href="${href(lr)}" data-fly="1" title="${esc(lr.sec.title)}">Weiterlesen<span>${esc(BOOK[lr.book].abbr+' '+crumb(lr))}</span></a>`:''}`+
+    `<button class="chip dice" type="button">${DICE}Irgendwo eintauchen</button></div>`;
 }
 // Bibel: die grosse Geschichte in acht Stationen (Andis «Geschichte», gemalt)
+const storyTitle=()=>String((((ov().zug||{}).labels||{}).de||{}).story_intro||'').split('.')[0]||'Die grosse Geschichte';
 function storyHtml(){
   const z=ov().zug||{},st=z.story||[];if(!st.length)return '';
-  return `<h3>${esc(String(((z.labels||{}).de||{}).story_intro||'').split('.')[0])}</h3><ol class="story">${st.map((s,i)=>{const r=refRoute(s.ref);
+  return `<ol class="story">${st.map((s,i)=>{const r=refRoute(s.ref);
     return `<li><a href="${href(r||{lv:0})}"><img src="${s.img}" alt=""><b><i>${i+1}</i>${esc(s.de.t)}</b><span>${esc(s.de.x)}</span><span class="ref">${esc(refText(s.ref))}</span></a></li>`;}).join('')}</ol>`;
 }
 // Wo anfangen: drei ganze Bücher mit Lesetext. shortcut: Auswahl von Claude, mit Andi zu klären; später aus den Daten
 const DOORS=['MRK','JON','PHP'];
 function doors(){
   const ds=DOORS.filter(b=>hasText(b));if(!ds.length)return '';
-  return `<h3>Wo anfangen?</h3><div class="doors">${ds.map(b=>{const k={lv:3,book:b},w=WORDS[b],min=w&&Math.max(5,Math.round(w/200/5)*5);
+  return `<div class="doors">${ds.map(b=>{const k={lv:3,book:b},w=WORDS[b],min=w&&Math.max(5,Math.round(w/200/5)*5);
     return `<a class="door" href="${href(k)}"><b>${esc(BOOK[b].de)}</b><span>${esc(brief(k))}</span><span class="note">${plural(BOOK[b].chapters,'Kapitel','Kapitel')}${min?`, etwa ${min} Minuten`:''}</span></a>`;}).join('')}</div>`+
     `<p class="note">Lesezeit geschätzt mit 200 Wörtern pro Minute.</p>`;
 }
@@ -1293,88 +1372,124 @@ function placesMap(r){
     [[1,'Gebiete'],[2,'Gewässer']].map(([g,t])=>{const x=regs.filter(p=>p.g===g);return x.length?`<p>${t}: ${x.map(p=>`${esc(p.de)} (${vlink(p)}${away(p)})`).join('; ')}</p>`:'';}).join('')+
     `<p class="note">Orte und Lage nach OpenBible.info (CC BY 4.0), Namen wie im Bibeltext.${pts.some(p=>p.u&&!p.out)?' Hohler Punkt: Lage unsicher.':''}</p>`;
 }
-// Themen der Ebene. «top» steht schmal über den Boxen (Bild und Zusammenfassung, auf der Ebene Bibel die Frage und die Einstiege);
-// breit gehört alles in die linke Spalte.
-function tabs(r){
-  const out=[],o=ov(),b=r.lv>=3?bk(r):{},pics=pictures(r),sum=summary(r);
-  const ids=r.lv>=5?r.sec.ids:[];
-  const mine=x=>ids.includes(x.subject);
+// Was die Ebene zeigt: brief = Steckbrief (Bild und Satz; im Vers der Vers selbst), u = Vertiefen › Verstehen, w = Vertiefen ›
+// Weiterdenken. Verstehen ist eine Liste von Zeilen; die erste ist die ganze Zusammenfassung (wenn der Steckbrief nur einen Teil
+// davon zeigt) und steht offen, solange sie kurz ist.
+let DEEP={u:'',w:''},deep=false,deepTab='u';   // Vertiefung dieser Ebene; offen (breit); gewählter Reiter
+function content(r,V){
+  const o=ov(),b=r.lv>=3?bk(r):{},pics=pictures(r),sum=summary(r),line=r.lv<6?keyLine(r):'';
+  const ids=r.lv>=5?r.sec.ids:[],mine=x=>ids.includes(x.subject);
   const fig=pic=>`<div class="pic" role="img" aria-label="${esc(pic.alt)}">${pic.svg}</div>`;
-  askList=questionsOf(r);
-  const ask=askHtml(),img=pics.slice(0,1).map(fig).join(''),ps=r.lv<6?paraList(sum):[],lead=ps.join('').replace('<p>','<p class="lead">');
-  const stacked=!wide.matches&&r.lv<=4;
-  let top='',u='';
-  if(r.lv===0){
-    top=stacked?`<div>${ask}</div><div>${entriesHtml()}</div>`:ask+entriesHtml();
-    u=storyHtml()+lead+doors()+fold('Die Bibel in vier Bildern',pics.map(fig).join(''));
-    if(!stacked){u=top+u;top='';}
-  }else if(stacked){   // schmal: Bild und Zusammenfassung über den Boxen, die Zusammenfassung zuerst gekürzt
-    const long=plain(sum).length>230||ps.length>1;
-    const tx=ps.length?ps[0].replace('<p>',`<p class="lead${long?' clip':''}">`)+(ps.length>1?`<div class="lead-rest" hidden>${ps.slice(1).join('')}</div>`:'')+
-      (long?'<button class="textbtn lead-more" type="button" aria-expanded="false">Ganz lesen</button>':''):'';
-    top=(img?`<div>${img}</div>`:'')+(tx?`<div>${tx}</div>`:'');
-    u=ask+fold('Weitere Bilder',pics.slice(1).map(fig).join(''));
-  }else u=img+lead+ask+fold('Weitere Bilder',pics.slice(1).map(fig).join(''));
-  const core=coreOf(r);
-  if(core){
-    if(core.gist)u+=open('Kernaussage',core.gist);
-    if(core.purpose)u+=open('Wozu geschrieben',core.purpose);
-    if(core.moments&&core.moments.length)u+=`<div class="open"><h3>Tragende Momente</h3><ul>${core.moments.map(m=>`<li>${rich(m.text)} ${refLink(m.ref)}</li>`).join('')}</ul></div>`;
+  const tilesAll=pics.reduce((a,pic)=>a+((String(pic.svg).match(/class="ill-tile"/g)||[]).length||1),0);   // Bildfelder aller Bilder der Ebene
+  let brief;
+  if(r.lv===6)brief=V.verse;
+  else{
+    const tx=(line?`<p class="lead">${rich(line)}</p>`:'')+(r.lv===0?chipsHtml():'');
+    brief=(pics[0]?`<div class="pic-w" data-n="${tilesAll}">${fig(pics[0])}</div>`:'')+(tx?`<div class="brief-t">${tx}</div>`:'');
+    if(!pics[0]&&!line)brief=`<p class="empty">Für diese Ebene gibt es noch keine Zusammenfassung.</p>`+brief;
   }
-  const panels=pics.flatMap(pic=>pic.panels||[]);
-  if(panels.length)u+=fold('Im Bild',`<ol>${panels.map(p=>`<li>${rich(p.action)} ${p.ref?refLink(p.ref):''}</li>`).join('')}</ol>`);
-  if(r.lv===5){const f=(b.findings||[]).filter(mine);if(f.length)u+=`<div class="open"><h3>Was auffällt</h3>`+`<ol>${f.map(x=>`<li>${rich(x.claim)}</li>`).join('')}</ol></div>`;}
-  if(r.lv===0&&(seen.size||mem.get('last',null)))u+=`<p class="note">Besuchte Abschnitte und die letzte Stelle merkt sich nur dieses Gerät. <button class="textbtn forget" type="button">Spuren löschen</button></p>`;
-  if(r.lv===6){
-    const d=(layer(r).decisions||{})[picKey(r)]||[],alt=(layer(r).alternatives||[]).filter(a=>a.ref===picKey(r));
-    u=d.map(x=>item(`«${x.target}»`,x.note,(x.other_options||[]).length?'Auch möglich: '+x.other_options.join(', '):'')).join('');
-    if(u)out.push(['ueber','Übersetzung',u]);
-    if(alt.length)out.push(['les','Lesarten',alt.map(a=>item(`«${a.from}» oder «${a.to}»`,a.note,
-      a.of?`${a.support} von ${a.of} verglichenen Textausgaben lesen «${a.to}».`:'')).join('')]);
-    if(!out.length)out.push(['ueber','Überblick',`<p class="empty">Zu diesem Vers gibt es noch keine Erklärung. Der Abschnitt hat mehr: <a href="${href(parent(r))}">${esc(title(parent(r)))}</a>.</p>`]);
-  }else if(u||!top)out.push(['ueber','Überblick',u||`<p class="empty">Für diese Ebene gibt es noch keine Zusammenfassung.</p>`]);
-  const kd=r.lv<6&&kidsHtml(r);if(kd)out.push(['inhalt',TOPIC[r.lv],kd]);
-  if(r.lv===0&&WEG.length)out.push(['weg','Herkunft',`<p>Wie der Text von den ältesten Handschriften bis in diese App kam.</p><ol class="weg">${WEG.map(s=>
-    `<li><b>${esc(s.name)}</b><span class="when">${esc(s.date)}</span><span>${esc(s.text)}</span></li>`).join('')}</ol>`]);
-  // Video: Übersicht je Testament, Buchvideo(s) je Buch
-  const vids=r.lv===1?VIDEOS.testaments[r.t]:r.lv===3?VIDEOS.books[r.book]:null;
-  if(vids&&vids.length&&!EMBED)out.push(['video','Video',`<ul>${vids.map(([id,name])=>`<li><a href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">${esc(name)}</a></li>`).join('')}</ul>`+
-    `<p class="note">Videos von BibleProject – Deutsch; sie öffnen sich auf YouTube.</p>`]);
-  else if(vids&&vids.length)out.push(['video','Video',vids.map(([id,name])=>`<figure class="vid"><button class="play" type="button" data-yt="${esc(id)}" data-name="${esc(name)}" aria-label="Video abspielen: ${esc(name)}"><img src="https://i.ytimg.com/vi/${encodeURIComponent(id)}/maxresdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><i></i></button>`+
-    `<figcaption>${esc(name)}</figcaption></figure>`).join('')+`<p class="note">Videos und Vorschaubilder von BibleProject – Deutsch auf YouTube.</p>`]);
-  // Hintergrund
+  const rows=[],add=(k,h,html)=>{if(html)rows.push([k,h,html]);};
+  let first='';   // Zeile, die offen steht
+  // Hintergrund der Ebene (im Vers: was zu diesem Vers gehört)
   const bg=r.lv<=3?(o.bg||[]).filter(x=>x.scope===['bible','testament','book_group','book'][r.lv]&&(r.lv===0||[0,x.testament===r.t,x.group===r.g,x.book===r.book][r.lv])):
     (b.bg||[]).filter(x=>r.lv===4?x.chapter===`${r.book}.${r.ch}`:x.section===r.sec.id&&(r.lv===5||x.chapter===`${r.book}.${r.c}`&&x.from<=r.v&&x.to>=r.v&&!x.wide));
-  if(bg.length)out.push(['hinter','Hintergrund',bg.map(x=>open(x.topic+(r.lv>=4&&x.ref_de?` (${x.ref_de})`:''),x.text,
-    [x.uncertain&&'Unsicher: '+x.uncertain,(x.sources||[]).length&&'Quellen: '+x.sources.join('; ')].filter(Boolean).join(' '))).join('')]);
-  // Zeit und Karte (obere Ebenen): Epochen und Orte, die Bücher darin führen eine Ebene tiefer
-  const z=o.zug,sb=scopeBooks(r),inScope=list=>!sb||list.some(([x])=>sb.includes(x));
-  if(z&&r.lv<=3){
-    const ep=z.time.epochen,rows=[...z.time.folge.map(e=>({...e,y:''})),...ep.flatMap(e=>[{...e,y:`${Math.abs(e.von)}–${year(e.bis)}`},
-      ...z.time.ereignisse.filter(v=>v.nach===e.id).map(v=>({de:v.de,y:year(v.jahr),b:[],ev:1,on:inScope(e.b)}))])];
-    if(rows.some(e=>!e.ev&&inScope(e.b)))out.push(['zeit','Zeit',`<ol class="time">${rows.map(e=>
-      `<li class="${(e.ev?e.on:inScope(e.b))?'':'off'}"><span class="y">${esc(e.y)}</span><span><b>${esc(e.de)}</b><span class="bk">${bookLinks(e.b)}</span></span></li>`).join('')}</ol>`+
-      (z.time.frei.some(inScope1=>inScope([inScope1]))?`<p class="note">Ohne feste Zeit: ${bookLinks(z.time.frei.filter(x=>inScope([x])))}</p>`:'')]);
-    const m=z.map.haupt,orte=m.orte;
-    if(orte.some(p=>inScope(p.b)))out.push(['karte','Karte',`<div class="map">${m.svg}${orte.map((p,i)=>
-      `<i class="${inScope(p.b)?'':'off'}" style="left:${p.x}%;top:${p.y}%" title="${esc(p.de)}">${i+1}</i>`).join('')}</div>`+
-      `<ol class="time">${orte.map((p,i)=>`<li class="${inScope(p.b)?'':'off'}" style="grid-template-columns:2em minmax(0,1fr)"><span class="y">${i+1}</span><span><b>${esc(p.de)}</b><span class="bk">${bookLinks(p.b)}</span></span></li>`).join('')}</ol>`]);
-  }
-  // Kapitel und Abschnitt: Karte mit den Orten dieser Verse
-  if(r.lv===4||r.lv===5){const m=placesMap(r);if(m)out.push(['karte','Karte',m]);const k=artHtml(r);if(k)out.push(['kunst','Kunst',k]);}
-  // Abschnitt: Deutungen und Fragen
-  if(r.lv===5){
-    const it=(b.interpretations||[]).filter(mine);
-    if(it.length)out.push(['deut','Deutungen',it.map(x=>`<p>${rich(x.claim)}</p>`+fold('Einwände und Grenzen',((x.counter||[]).length?`<ul>${x.counter.map(c=>`<li>${rich(c)}</li>`).join('')}</ul>`:'')+
-      (x.caveat?`<p class="note">${rich(x.caveat)}</p>`:''))).join('')]);
-    const q=[...(b.reflections||[]).filter(mine).sort((a,c)=>a.order-c.order).map(x=>[x.q,x.note]),...(b.questions||[]).filter(mine).map(x=>[x.q,x.finding])];
-    if(q.length)out.push(['fragen','Fragen',q.map(([h,t])=>item(h,t||'')).join('')]);
-  }
+  const umfeld=bg.map(x=>open(x.topic+(r.lv>=4&&x.ref_de?` (${x.ref_de})`:''),x.text,
+    [x.uncertain&&'Unsicher: '+x.uncertain,(x.sources||[]).length&&'Quellen: '+x.sources.join('; ')].filter(Boolean).join(' '))).join('');
   if(r.lv===6){
-    const x=(b.xref||{})[picKey(r)]||[];
-    if(x.length)out.push(['quer','Querverweise',`<ul>${x.map(([ref])=>`<li>${refLink(ref)}</li>`).join('')}</ul><p class="note">Nach Stimmen der Nutzer von OpenBible.info sortiert (CC BY), nicht fachlich geprüft.</p>`]);
+    const d=(layer(r).decisions||{})[picKey(r)]||[],alt=(layer(r).alternatives||[]).filter(a=>a.ref===picKey(r)),x=(b.xref||{})[picKey(r)]||[];
+    add('ueber','Übersetzung',d.map(x=>open(`«${x.target}»`,x.note,(x.other_options||[]).length?'Auch möglich: '+x.other_options.join(', '):'')).join(''));
+    add('les','Lesarten',alt.map(a=>open(`«${a.from}» oder «${a.to}»`,a.note,a.of?`${a.support} von ${a.of} verglichenen Textausgaben lesen «${a.to}».`:'')).join(''));
+    add('umfeld','Umfeld damals',umfeld);
+    add('quer','Querverweise',x.length?`<ul>${x.map(([ref])=>`<li>${refLink(ref)}</li>`).join('')}</ul><p class="note">Nach Stimmen der Nutzer von OpenBible.info sortiert (CC BY), nicht fachlich geprüft.</p>`:'');
+  }else{
+    if(sum&&plain(sum).trim()!==plain(line).trim()){add('sum','Zusammenfassung',paras(sum));if(plain(sum).length<=400)first='sum';}
+    const core=coreOf(r)||{};
+    if(r.lv===5){const f=(b.findings||[]).filter(mine);add('auf','Was auffällt',f.length?`<ol>${f.map(x=>`<li>${rich(x.claim)}</li>`).join('')}</ol>`:'');}
+    add('wozu','Wozu geschrieben',core.purpose?paras(core.purpose):'');
+    add('worum','Worum es geht',core.moments&&core.moments.length?`<ul>${core.moments.map(m=>`<li>${rich(m.text)} ${refLink(m.ref)}</li>`).join('')}</ul>`:'');
+    add('gliederung','Gliederung',kidsHtml(r));
+    if(r.lv===0){
+      add('geschichte',storyTitle(),storyHtml());add('einstieg','Wo anfangen?',doors());
+      add('weg','Herkunft',WEG.length?`<p>Wie der Text von den ältesten Handschriften bis in diese App kam.</p><ol class="weg">${WEG.map(s=>
+        `<li><b>${esc(s.name)}</b><span class="when">${esc(s.date)}</span><span>${esc(s.text)}</span></li>`).join('')}</ol>`:'');
+    }
+    add('umfeld','Umfeld damals',umfeld);
+    if(r.lv===5){   // Deutungen mit Einwänden, dazu offene Fragen der Forschung
+      const it=(b.interpretations||[]).filter(mine),qs=(b.questions||[]).filter(mine);
+      add('deut','Wie man es verstehen kann',it.map(x=>`<p>${rich(x.claim)}</p>`+fold('Einwände und Grenzen',((x.counter||[]).length?`<ul>${x.counter.map(c=>`<li>${rich(c)}</li>`).join('')}</ul>`:'')+
+        (x.caveat?`<p class="note">${rich(x.caveat)}</p>`:''))).join('')+(qs.length?`<div class="open"><h3>Offene Fragen</h3>${qs.map(x=>item(x.q,x.finding||'')).join('')}</div>`:''));
+    }
+    // Zeit und Karte (obere Ebenen): Epochen und Orte, die Bücher darin führen eine Ebene tiefer
+    const z=o.zug,sb=scopeBooks(r),inScope=list=>!sb||list.some(([x])=>sb.includes(x));
+    if(z&&r.lv<=3){
+      const ep=z.time.epochen,ts=[...z.time.folge.map(e=>({...e,y:''})),...ep.flatMap(e=>[{...e,y:`${Math.abs(e.von)}–${year(e.bis)}`},
+        ...z.time.ereignisse.filter(v=>v.nach===e.id).map(v=>({de:v.de,y:year(v.jahr),b:[],ev:1,on:inScope(e.b)}))])];
+      if(ts.some(e=>!e.ev&&inScope(e.b)))add('zeit','Zeit',`<ol class="time">${ts.map(e=>
+        `<li class="${(e.ev?e.on:inScope(e.b))?'':'off'}"><span class="y">${esc(e.y)}</span><span><b>${esc(e.de)}</b><span class="bk">${bookLinks(e.b)}</span></span></li>`).join('')}</ol>`+
+        (z.time.frei.some(inScope1=>inScope([inScope1]))?`<p class="note">Ohne feste Zeit: ${bookLinks(z.time.frei.filter(x=>inScope([x])))}</p>`:''));
+      const m=z.map.haupt,orte=m.orte;
+      if(orte.some(p=>inScope(p.b)))add('karte','Karte',`<div class="map">${m.svg}${orte.map((p,i)=>
+        `<i class="${inScope(p.b)?'':'off'}" style="left:${p.x}%;top:${p.y}%" title="${esc(p.de)}">${i+1}</i>`).join('')}</div>`+
+        `<ol class="time">${orte.map((p,i)=>`<li class="${inScope(p.b)?'':'off'}" style="grid-template-columns:2em minmax(0,1fr)"><span class="y">${i+1}</span><span><b>${esc(p.de)}</b><span class="bk">${bookLinks(p.b)}</span></span></li>`).join('')}</ol>`);
+    }
+    // Kapitel und Abschnitt: Karte mit den Orten dieser Verse, Werke der Kunst
+    if(r.lv===4||r.lv===5){add('karte','Karte',placesMap(r));add('kunst','Kunst',artHtml(r));}
+    // Video: Übersicht je Testament, Buchvideo(s) je Buch
+    const vids=r.lv===1?VIDEOS.testaments[r.t]:r.lv===3?VIDEOS.books[r.book]:null;
+    if(vids&&vids.length&&!EMBED)add('video','Video',`<ul>${vids.map(([id,name])=>`<li><a href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">${esc(name)}</a></li>`).join('')}</ul>`+
+      `<p class="note">Videos von BibleProject – Deutsch; sie öffnen sich auf YouTube.</p>`);
+    else if(vids&&vids.length)add('video','Video',vids.map(([id,name])=>`<figure class="vid"><button class="play" type="button" data-yt="${esc(id)}" data-name="${esc(name)}" aria-label="Video abspielen: ${esc(name)}"><img src="https://i.ytimg.com/vi/${encodeURIComponent(id)}/maxresdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><i></i></button>`+
+      `<figcaption>${esc(name)}</figcaption></figure>`).join('')+`<p class="note">Videos und Vorschaubilder von BibleProject – Deutsch auf YouTube.</p>`);
+    // Bilder: alle Bilder der Ebene (der Steckbrief zeigt nur das erste) und was auf ihnen zu sehen ist
+    const panels=pics.flatMap(pic=>pic.panels||[]);
+    if(pics.length>1||panels.length||tilesAll>1)add('bilder','Bilder',pics.map(fig).join('')+
+      (panels.length?`<div class="open"><h3>Im Bild</h3><ol>${panels.map(p=>`<li>${rich(p.action)} ${p.ref?refLink(p.ref):''}</li>`).join('')}</ol></div>`:''));
   }
-  return {top,list:out};
+  const u=rows.map(([k,h,html])=>row(k,h,html,k===first||rows.length===1,'deep-u')).join('');   // eine einzige Zeile steht gleich offen
+  // Weiterdenken: eine Frage gross, «Andere Frage» blättert; darunter alle Fragen der Ebene
+  askList=questionsOf(r);
+  const w=askHtml()+(askList.length>1?row('fragen','Alle Fragen',askList.map(x=>open(x.q,x.note||'')).join('')):'');
+  return {brief,u,w};
+}
+const NAME_DEEP={u:'Verstehen',w:'Weiterdenken'};
+function deepHtml(){
+  const has={u:!!DEEP.u,w:!!DEEP.w},both=has.u&&has.w,t=has[deepTab]?deepTab:has.u?'u':'w';
+  const tab=k=>`<button class="tab" type="button" role="tab" id="tab-${k}" data-tab="${k}" aria-selected="${k===t}" aria-controls="deep-${k}"${k===t?'':' tabindex="-1"'}>${NAME_DEEP[k]}</button>`;
+  return (both?`<div class="tabs" role="tablist" aria-label="Vertiefen">${tab('u')}${tab('w')}</div>`:'')+
+    `<div class="panel">${['u','w'].filter(k=>has[k]).map(k=>`<section class="sec" id="deep-${k}" role="tabpanel" ${both?`aria-labelledby="tab-${k}"`:`aria-label="${NAME_DEEP[k]}"`}${k===t?'':' hidden'}>${DEEP[k]}</section>`).join('')}</div>`;
+}
+// Was erst jetzt zu sehen ist, braucht seine Masse: Namen auf der Karte entzerren (einmal)
+function shown(root){if(root)root.querySelectorAll('.map.ort').forEach(m=>{if(m.offsetWidth&&!m.dataset.done){unclutter(m);m.dataset.done=1;}});}
+document.addEventListener('toggle',e=>{const d=e.target;if(!d||!d.open||!d.matches||!d.matches('details'))return;
+  shown(d);
+  if(!d.classList.contains('row'))return;   // schliesst sich darüber eine andere Zeile, rückt diese nach oben: ihr Titel bleibt im Bild
+  const f=d.closest('#sheet')||(wide.matches?d.closest('.info'):null),top=f?f.getBoundingClientRect().top+(f.id==='sheet'?112:52):60,y=d.getBoundingClientRect().top;
+  if(y<top){if(f)f.scrollTop+=y-top;else scrollBy(0,y-top);}
+},true);
+function pickTab(k,root){
+  deepTab=k;
+  root.querySelectorAll('.tab').forEach(t=>{const on=t.dataset.tab===k;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;});
+  root.querySelectorAll('.sec').forEach(x=>{x.hidden=x.id!=='deep-'+k;});
+  shown(root);
+}
+// Vertiefen öffnen und schliessen. Breit steht die Vertiefung in der linken Spalte an der Stelle von Bild und Satz; schmal ist sie
+// ein Blatt, und die Seite darunter bleibt, wo sie ist. Jede Ebene beginnt geschlossen und mit dem ersten Reiter.
+function setDeep(on){
+  const b=$('.deepen');if(!b)return;
+  if(!wide.matches){if(on)openSheet('deep');else closeSheet();return;}
+  deep=on;document.documentElement.toggleAttribute('data-deep',on);b.setAttribute('aria-expanded',on);
+  const d=$('#deep'),i=$('.info'),bf=$('.info .brief:not(.keep)');
+  if(!on&&d&&d.contains(document.activeElement))b.focus();   // der Fokus stand in der Vertiefung: zurück auf den Knopf
+  if(d)d.hidden=!on;if(i)i.scrollTop=0;if(bf)bf.inert=on;
+  if(!on&&full)setFull(false);
+  if(on)shown(d);else capPic();
+}
+// eine bestimmte Zeile der Vertiefung öffnen (vom Steckbrief aus: «Alle n Bilder»)
+function openRow(k){
+  setDeep(true);const root=$('#sheet[open] .sh-deep')||$('#deep');if(!root)return;
+  if(root.querySelector('.tab'))pickTab('u',root);
+  const d=root.querySelector(`details.row[data-row="${k}"]`);if(!d)return;
+  d.open=true;shown(d);d.scrollIntoView({block:'start'});
 }
 
 // ---------------------------------------------------------------- Höhenmesser: sieben Punkte, breit links, schmal in der Leiste unten
@@ -1393,6 +1508,7 @@ const ICON={up:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" strok
   prev:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3.5 5.5 8 10 12.5"/></svg>',
   next:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg>',
   x:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg>',
+  chev:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6 8 10.5 12.5 6"/></svg>',
   play:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.2v9.6L12.8 8Z"/></svg>',
   pause:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5.6 3.6v8.8M10.4 3.6v8.8"/></svg>',
   speak:'<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.4 6.3v3.4h2.3l3.5 2.8V3.5L4.7 6.3Z"/><path d="M10.6 5.9a3 3 0 0 1 0 4.2M12.4 4.1a5.6 5.6 0 0 1 0 7.8"/></svg>',
@@ -1408,13 +1524,21 @@ function drawDock(){
 // Steuerung: Tasten und Gesten auf einen Blick (Knopf «?» breit, Taste ?)
 const KEYS=[[['+'],'eintauchen: in die Box unter dem Zeiger, sonst in die erste mit Bibeltext'],[['−'],'auftauchen'],[['←','→'],'zurück und weiter auf derselben Ebene; im Lesen ein Kapitel'],
   [['L'],'nur den Bibeltext lesen, und zurück'],[['V'],'vorlesen und anhalten'],[['/'],'Buch oder Stelle suchen'],[['?'],'diese Übersicht'],[['Esc'],'schliessen; Lesen verlassen']];
+// Was sich das Gerät merkt, und der Weg, es zu löschen: steht in den Blättern «Wo du bist» und «Steuerung»
+const keptNote=()=>seen.size||mem.get('last',null)||mem.get('pos',null)?`<p class="note sh-n">Besuchte Abschnitte und die letzte Stelle merkt sich nur dieses Gerät. <button class="textbtn forget" type="button">Spuren löschen</button></p>`:'';
 const helpHtml=()=>`<div class="sh"><div class="sh-h"><h2>Steuerung</h2><button class="sh-x" type="button" aria-label="Schliessen">${ICON.x}</button></div>`+
   `<h3>Tasten</h3><dl class="keys">${KEYS.map(([k,t])=>`<dt>${k.map(x=>`<kbd>${x}</kbd>`).join('')}</dt><dd>${t}</dd>`).join('')}</dl>`+
-  `<h3>Trackpad und Berührung</h3><dl class="keys"><dt>Zwei Finger auseinander</dt><dd>eintauchen</dd><dt>Zwei Finger zusammen</dt><dd>auftauchen</dd><dt>Seitwärts wischen</dt><dd>zurück und weiter</dd></dl></div>`;
+  `<h3>Trackpad und Berührung</h3><dl class="keys"><dt>Zwei Finger auseinander</dt><dd>eintauchen</dd><dt>Zwei Finger zusammen</dt><dd>auftauchen</dd><dt>Seitwärts wischen</dt><dd>zurück und weiter</dd></dl>${keptNote()}</div>`;
 let sheetKind='where';
 function drawSheet(){
-  $('#sheet').setAttribute('aria-label',sheetKind==='help'?'Steuerung':'Wo du bist');
-  if(sheetKind==='help'){$('#sheet').innerHTML=helpHtml();return;}
+  const sh=$('#sheet');
+  sh.setAttribute('aria-label',{help:'Steuerung',deep:'Vertiefen'}[sheetKind]||'Wo du bist');sh.classList.toggle('deep-sheet',sheetKind==='deep');
+  if(sheetKind==='help'){sh.innerHTML=helpHtml();return;}
+  if(sheetKind==='deep'){   // schmal: die Vertiefung der Ebene; beim Neuzeichnen (Paket geladen) bleiben offene Zeilen offen
+    const was=[...sh.querySelectorAll('details.row[open]')].map(d=>d.dataset.row),y=sh.scrollTop;
+    sh.innerHTML=figFix(`<div class="sh sh-deep"><div class="sh-h"><h2>Vertiefen</h2><button class="sh-x" type="button" aria-label="Schliessen">${ICON.x}</button></div>${deepHtml()}</div>`);
+    was.forEach(k=>{const d=sh.querySelector(`details.row[data-row="${k}"]`);if(d)d.open=true;});
+    trimBands(sh);sh.scrollTop=y;return;}
   const [a,b]=extent(cur),g=NAV.groups.filter(x=>{const [p,q]=groupSpan(x);return p<b&&q>a;});
   const row=s=>{const r=s.cls==='cur'?cur:s.to,inner=`<i></i><span class="lx"><small>${s.k}</small>${r?`<b>${esc(title(r))}</b>`:''}</span>`;
     return `<li class="${s.cls}" style="${s.css}"${s.cls==='cur'?' aria-current="step"':''}>${s.to?`<a href="${href(s.to)}"${s.cls==='trail'?' data-fly="1"':''} aria-label="${esc(stopTitle(s))}">${inner}</a>`:`<span>${inner}</span>`}</li>`;};
@@ -1423,12 +1547,16 @@ function drawSheet(){
     `<div class="strip" aria-hidden="true">${NAV.groups.map(x=>{const [p,q]=groupSpan(x);return `<b class="${x.books[0]==='MAT'?'nt':''}" style="flex:${q-p} 1 0"></b>`;}).join('')}`+
     `<i style="left:${(a/TOTAL*100).toFixed(2)}%;width:${((b-a)/TOTAL*100).toFixed(2)}%"></i></div>`+
     `<p class="strip-l">Lage in der ganzen Bibel${cur.lv?': '+esc(g.length===1?g[0].de:title(chain(cur)[1])):', von 1. Mose bis Offenbarung'}</p>${diceEntry()}`+
-    `<p class="note sh-n">Zwei Finger auseinander taucht ein, zusammen taucht auf. Seitwärts wischen geht weiter und zurück.</p></div>`;
+    `<p class="note sh-n">Zwei Finger auseinander taucht ein, zusammen taucht auf. Seitwärts wischen geht weiter und zurück.</p>${keptNote()}</div>`;
 }
 const sheet=$('#sheet');
-function openSheet(kind){sheetKind=kind||'where';drawSheet();if(!sheet.open)sheet.showModal();}
+function openSheet(kind){
+  sheetKind=kind||'where';sheet.innerHTML='';drawSheet();if(!sheet.open)sheet.showModal();
+  if(sheetKind==='deep'){sheet.scrollTop=0;shown(sheet);const b=$('.deepen');if(b)b.setAttribute('aria-expanded','true');}
+}
 function closeSheet(){if(sheet.open)sheet.close();}
 sheet.addEventListener('click',e=>{if(e.target===sheet)closeSheet();});
+sheet.addEventListener('close',()=>{const b=$('.deepen');if(b&&!wide.matches)b.setAttribute('aria-expanded','false');});
 
 // ---------------------------------------------------------------- Vorlesen und Anhören (Stimmen des Geräts, Web Speech API), aus der App
 // übernommen. ▷ liest den Text der Ebene vor: Titel und Zusammenfassung, ab Abschnitt den Bibeltext, im Lesen fortlaufend bis zum
@@ -1599,7 +1727,7 @@ function raControl(a){
 // nichts. Der Schalter oben (Entdecken | Lesen, Taste L) gilt auf jeder Ebene. Gelesen wird dort, wo man ist: im Buch von vorn, im
 // Kapitel, Abschnitt oder Vers an dieser Stelle; über dem Buch an der zuletzt gelesenen Stelle, sonst im ersten Buch mit
 // Bibeltext. Zurück in «Entdecken» steht man auf derselben Flughöhe wie vorher, an der Stelle, bis zu der man gelesen hat.
-let reading=false;try{reading=sessionStorage.getItem('atmo.zoom.read')==='1';}catch(e){}
+let reading=mem.get('read',false)===true;   // die Ansicht bleibt auf dem Gerät gemerkt: wer nur lesen will, landet wieder im Text
 const RD={book:null,from:null,pos:null,goal:null,key:'',vs:null,moved:false,anchor:null},rdEl=$('#reader'),coarse=matchMedia('(hover:none)');
 let rdY=0,rdHold=0,quiet='';
 // Adresse nachführen, ohne dass die Seite darauf reagiert (beim Lesen das Kapitel; beim Verlassen die Stelle)
@@ -1612,14 +1740,14 @@ function readStart(r){
   const b=NAV.books.find(b=>hasText(b.code)&&(!sb||sb.includes(b.code)));
   return b?{lv:3,book:b.code}:null;
 }
-// Nach einem Neuladen im Lesen (Smartphones laden Tabs im Hintergrund oft neu) steht derselbe Text wieder da: gemerkt wird für
-// diesen Tab der Vers oben im Bild, wie hoch er steht und ob die Leiste ausgeblendet war, sobald die Seite zur Ruhe kommt.
+// Wer im Lesen neu lädt oder später wiederkommt, hat denselben Text wieder vor sich: gemerkt wird auf dem Gerät der Vers oben im
+// Bild, wie hoch er steht und ob die Leiste ausgeblendet war, sobald die Seite zur Ruhe kommt.
 let posT=0;
-const forgetPos=()=>{clearTimeout(posT);try{sessionStorage.removeItem('atmo.zoom.pos');}catch(e){}};
+const forgetPos=()=>{clearTimeout(posT);mem.del('pos');};
 function keepPos(){
   const p=RD.pos,el=reading&&p&&rdEl.querySelector(`.rv[data-v="${p.c}.${p.v}"]`);if(!el)return;
   const top=Math.round(el.getBoundingClientRect().top);RD.anchor={c:p.c,v:p.v,top};
-  try{sessionStorage.setItem('atmo.zoom.pos',`${p.book}.${p.c}.${p.v}.${top}.${document.documentElement.hasAttribute('data-calm')?1:0}`);}catch(e){}
+  mem.set('pos',`${p.book}.${p.c}.${p.v}.${top}.${document.documentElement.hasAttribute('data-calm')?1:0}`);
 }
 // Ändert sich der Umbruch des ganzen Buchs (Schriftgrösse, Gerät gedreht, Fenster schmaler), bleibt die Stelle: der gemerkte Vers
 // steht danach wieder auf derselben Höhe. Nicht jeder Browser hält die Stelle von sich aus.
@@ -1629,9 +1757,9 @@ function reAnchor(){
 }
 let rdW=innerWidth;
 addEventListener('resize',()=>{if(innerWidth===rdW)return;rdW=innerWidth;if(reading)requestAnimationFrame(reAnchor);});   // nur die Breite: die Höhe ändert sich am Smartphone schon beim Scrollen
-function resumeAt(to){
-  let p=[];try{p=(sessionStorage.getItem('atmo.zoom.pos')||'').split('.');}catch(e){}
-  if(p.length!==5||to.lv!==4||p[0]!==to.book||+p[1]!==to.ch)return null;
+function resumeAt(to){   // nennt die Adresse keine Stelle (ganze Bibel) oder dasselbe Kapitel, geht es am gemerkten Vers weiter
+  const p=String(mem.get('pos','')||'').split('.');
+  if(p.length!==5||!BOOK[p[0]]||!(to.lv===0||to.lv===4&&p[0]===to.book&&+p[1]===to.ch))return null;
   const k={c:+p[1],v:+p[2]},s=secAt(p[0],k.c,k.v);return s?{...verseRoute(s,k),top:+p[3]||0,calm:p[4]==='1',exact:true}:null;
 }
 const ARROW='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>';
@@ -1717,7 +1845,7 @@ function setReading(on){
     if(on){RD.from=cur;RD.goal=readStart(cur);RD.pos=null;RD.moved=false;RD.key='';reading=true;root.dataset.read='';root.removeAttribute('data-calm');paintReader();}
     else{const to=leaveRoute();reading=false;delete root.dataset.read;root.removeAttribute('data-calm');rdEl.innerHTML='';RD.key='';RD.vs=null;
       cur=to;painted='';setHash(to);paintZoom();scrollTo(0,0);}
-    try{sessionStorage.setItem('atmo.zoom.read',on?'1':'0');}catch(e){}
+    mem.set('read',on);
     modeButtons();
   };
   if(document.startViewTransition&&!calm.matches&&!busy){busy=true;
@@ -1727,7 +1855,7 @@ function setReading(on){
 }
 
 // ---------------------------------------------------------------- Seite zeichnen
-let cur=null,srcEl=null,full=false,painted='',jumped=null;
+let cur=null,srcEl=null,full=false,painted='';
 function gripText(g){g.setAttribute('aria-expanded',!full);g.setAttribute('aria-label',full?'Boxen wieder zeigen':'Boxen ausblenden');
   g.title=full?'Boxen wieder zeigen (Esc)':'Boxen ausblenden, mehr Platz für den Inhalt';}
 function setFull(on){   // Vollbild an oder aus: nur das Attribut wechseln, die Bewegung macht CSS (Spalte gleitet, Boxen blenden)
@@ -1737,23 +1865,6 @@ function setFull(on){   // Vollbild an oder aus: nur das Attribut wechseln, die 
 }
 const pathCut=()=>{const p=$('#path');p.classList.toggle('cut',p.scrollLeft>1);};
 $('#path').addEventListener('scroll',pathCut,{passive:true});addEventListener('resize',pathCut);
-// Schmal: passen die Themen fast in die Zeile, rücken sie zusammen (bis 8 px je Lücke); sonst lässt sich die Zeile schieben, und ihr
-// Rand läuft dort weich aus, wo es weitergeht. So lässt sich nie etwas nur um wenige Pixel schieben.
-function tabsEdge(){const nav=$('.tabs');if(!nav||wide.matches)return;const over=nav.scrollWidth-nav.clientWidth;
-  nav.classList.toggle('more',over>1&&nav.scrollLeft<over-1);nav.classList.toggle('less',over>1&&nav.scrollLeft>1);}
-function fitTabs(){
-  const nav=$('.tabs');if(!nav)return;nav.style.columnGap='';nav.style.removeProperty('--tf');nav.classList.remove('more','less');
-  if(wide.matches)return;
-  // Fehlen nur wenige Pixel, rücken die Themen zusammen (bis 8 px je Lücke); reicht das bei wenigen Themen nicht und fehlen
-  // höchstens 24 px, wird ihre Schrift eine Spur kleiner. Was dann noch übersteht, ist deutlich: die Zeile lässt sich schieben.
-  const n=nav.children.length,over=()=>nav.scrollWidth-nav.clientWidth,o=over();
-  if(o>0&&n>1&&o<=Math.max(24,(n-1)*8)){
-    nav.style.columnGap=18-Math.min(8,Math.ceil(o/(n-1)))+'px';
-    for(const f of [14.5,14,13.5]){if(over()<=0)break;nav.style.setProperty('--tf',f+'px');}
-  }
-  tabsEdge();
-}
-addEventListener('resize',()=>requestAnimationFrame(fitTabs));
 // ▷ neben dem Titel: nur wo es etwas vorzulesen gibt (Zusammenfassung der Ebene, ab Abschnitt der Bibeltext)
 const sayBtn=r=>canSay&&(r.lv>=5?hasText(r.book):!!summary(r))?`<button class="say" type="button" data-say="1" title="Vorlesen (Taste V)" aria-label="Vorlesen">${ICON.play}</button>`:'';
 function paint(){if(reading)paintReader();else paintZoom();}
@@ -1764,11 +1875,15 @@ function paintZoom(){
   $('#path').innerHTML=chain(r).slice(1).map((x,i,a)=>{const inner=`<i style="--c:var(--a${x.lv})"></i>${esc(crumb(x))}`;
     return i===a.length-1?`<li><span aria-current="page">${inner}</span></li>`:`<li><a href="${href(x)}">${inner}</a></li>`;}).join('');
   $('#path').scrollLeft=1e6;pathCut();   // schmale Fenster: das Ende des Pfads (hier bin ich) bleibt sichtbar, der Anfang läuft weich aus
-  const again=painted===href(r),kept=again&&$('.info')?$('.info').scrollTop:0;   // Neuzeichnen nach dem Laden eines Pakets: Leseposition halten
-  if(!again){jumped=null;visit(r);keepTrail(r);if(RA.on)raClose();}
-  const T=tabs(r),ts=T.list,up=parent(r);
+  // Neuzeichnen nach dem Laden eines Pakets: Leseposition und offene Zeilen der Vertiefung halten
+  const again=painted===href(r),kept=again&&$('.info')?$('.info').scrollTop:0,wasOpen=again?[...stage.querySelectorAll('details.row[open]')].map(d=>d.dataset.row):[];
+  if(!again){deep=false;deepTab='u';full=false;visit(r);keepTrail(r);if(RA.on)raClose();if(sheet.open&&sheetKind==='deep')closeSheet();}   // jede Ebene beginnt ruhig: Steckbrief, Vertiefung zu, erster Reiter
+  const V=r.lv===6?verseParts(r):null,C=content(r,V),up=parent(r);
+  DEEP={u:C.u,w:C.w};
+  const hasDeep=!!(C.u||C.w),open=deep&&hasDeep&&wide.matches;
   const text=r.lv>=5;   // ab Abschnitt: kein Griff und kein Vollbild, Bibeltext und Erklärung stehen immer nebeneinander
-  root.toggleAttribute('data-full',full&&!text);
+  root.toggleAttribute('data-deep',open);
+  root.toggleAttribute('data-full',full&&!text&&open);
   const grip=text?'':`<button class="grip" type="button">`+
     `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5 10.5 8 6 12.5"/></svg></button>`;
   // Ring: Name der Ebene darüber (auftauchen), rechts zurück und weiter auf dieser Ebene
@@ -1777,21 +1892,22 @@ function paintZoom(){
     return s?`<a class="pg" href="${href(s)}" title="${lab}" aria-label="${lab}">${svg}</a>`:`<span class="pg" aria-hidden="true">${svg}</span>`;};
   const ringH=up?`<div class="ring-h"><a class="riser" href="${href(up)}" title="Auftauchen (Taste −)" aria-label="Auftauchen: ${esc(title(up))}">${ICON.up}<span>${esc(title(up))}</span></a>`+
     `<span class="pager">${pg(sibling(r,-1),-1)}<span class="pos">${at+1} von ${sibs.length}</span>${pg(sibling(r,1),1)}</span></div>`:'';
-  const info=`<section class="info" aria-label="Zu dieser Ebene">`+(ts.length>1?`<nav class="tabs" aria-label="Themen dieser Ebene">${ts.map((t,i)=>
-      `<button class="tab" type="button" data-sec="${t[0]}" aria-controls="sec-${t[0]}"${i?'':' aria-current="true"'}>${t[1]}</button>`).join(' ')}</nav>`:'')+
-    `<div class="panel">${ts.map((t,i)=>`<section class="sec" id="sec-${t[0]}" aria-label="${t[1]}">${i?`<h2 class="sec-h">${t[1]}</h2>`:''}${t[2]}</section>`).join('')}</div></section>`;
-  const dn=`<section class="down" aria-label="${text?'Bibeltext':'Ebene darunter'}">${grip}${down(r)}</section>`;
-  const top=T.top?`<section class="top">${T.top}</section>`:'';
+  // Steckbrief (Bild und Satz; im Vers der Vers), breit dazu die Vertiefung an derselben Stelle (zu, bis «Vertiefen» sie öffnet)
+  const info=`<section class="info" aria-label="Zu dieser Ebene">${C.brief?`<div class="brief${r.lv===6?' keep':''}"${open&&r.lv!==6?' inert':''}>${C.brief}</div>`:''}`+
+    `${wide.matches&&hasDeep?`<div class="deep" id="deep"${open?'':' hidden'}>${deepHtml()}</div>`:''}</section>`;
+  const dn=`<section class="down" aria-label="${r.lv===6?'Urtext':text?'Bibeltext':'Ebene darunter'}">${grip}${r.lv===6?V.words:down(r)}</section>`;
+  const pill=hasDeep?`<button class="deepen" type="button" aria-expanded="${open||!wide.matches&&sheet.open&&sheetKind==='deep'}"${wide.matches?' aria-controls="deep"':' aria-haspopup="dialog"'} title="Vertiefen: verstehen und weiterdenken">Vertiefen${ICON.chev}</button>`:'';
   stage.innerHTML=figFix((up?`<div class="ring">${ringH}`:'')+`<article class="frame"><header class="head"><div class="h-row"><h1 tabindex="-1"${hSize(title(r))}>${esc(title(r))}</h1>${sayBtn(r)}</div>`+
-    `<p class="sub"><b>${KIND[r.lv]}</b>${subline(r)?`<span>${esc(subline(r))}</span>`:''}</p></header>`+
-    `<div class="panes${text?' text':''}">${wide.matches?info+dn:text?dn+info:top+dn+info}</div></article>`+(up?'</div>':''));
+    `<p class="sub"><b>${KIND[r.lv]}</b>${subline(r)?`<span>${esc(subline(r))}</span>`:''}${pill}</p></header>`+
+    `<div class="panes${text?' text':''}">${wide.matches||r.lv!==5?info+dn:dn+info}</div></article>`+(up?'</div>':''));   // schmal im Abschnitt: der Bibeltext zuerst
   if($('.grip'))gripText($('.grip'));
+  wasOpen.forEach(k=>{const d=stage.querySelector(`details.row[data-row="${k}"]`);if(d)d.open=true;});
   if(again&&$('.info'))$('.info').scrollTop=kept;
-  painted=href(r);spy();
-  stage.querySelectorAll('.map.ort').forEach(unclutter);
+  painted=href(r);
+  if(open)shown($('#deep'));
   linkHints(stage,r);
-  trimBands(stage);
-  fit();fitTabs();raButtons();
+  trimBands(stage);capPic();
+  fit();raButtons();
   railAt=extent(r);peek=false;const sel=$('#rail .sel'),first=!sel.dataset.on;
   sel.classList.remove('fast');
   if(first)sel.style.transition='none';   // beim ersten Zeichnen steht der Rahmen gleich richtig, erst danach wandert er
@@ -1802,28 +1918,6 @@ function paintZoom(){
 }
 wide.addEventListener('change',()=>{if(cur){painted='';paint();}});
 const calm=matchMedia('(prefers-reduced-motion:reduce)');
-// Breit scrollt die linke Spalte in ihrem Feld (.info, Themen oben bleiben stehen), schmal scrollt das Fenster (Themen kleben unter der Leiste)
-const inField=()=>{const i=$('.info');return i&&getComputedStyle(i).overflowY==='auto';};
-function jump(key){
-  const s=$('#sec-'+key),info=$('.info'),nav=$('.tabs');if(!s)return;jumped=key;
-  const behavior=calm.matches?'auto':'smooth';
-  if(inField())info.scrollTo({top:info.scrollTop+s.getBoundingClientRect().top-info.getBoundingClientRect().top-nav.offsetHeight-16,behavior});
-  else scrollTo({top:scrollY+s.getBoundingClientRect().top-52-nav.offsetHeight-14,behavior});
-}
-// Welches Thema gerade oben steht; ganz unten gilt das zuletzt angetippte, wenn es zu sehen ist (kurze letzte Teile erreichen den Rand nie)
-function spy(){
-  const info=$('.info'),nav=$('.tabs');if(!info||!nav)return;
-  const secs=[...info.querySelectorAll('.sec')],field=inField();
-  const line=field?info.getBoundingClientRect().top+nav.offsetHeight+28:52+nav.offsetHeight+30;
-  let on=secs.filter(s=>s.getBoundingClientRect().top<=line).pop()||secs[0];
-  const end=field?info.scrollTop>0&&info.scrollTop+info.clientHeight>=info.scrollHeight-2:scrollY>0&&innerHeight+scrollY>=document.documentElement.scrollHeight-2;
-  const j=jumped&&$('#sec-'+jumped);
-  if(end)on=j&&j.getBoundingClientRect().bottom>line?j:secs[secs.length-1];
-  nav.querySelectorAll('.tab').forEach(b=>b.toggleAttribute('aria-current',b.dataset.sec===on.id.slice(4)));
-  const a=nav.querySelector('[aria-current]');
-  if(a){a.setAttribute('aria-current','true');if(!field&&nav.scrollWidth>nav.clientWidth)nav.scrollLeft=a.offsetLeft-nav.clientWidth/2+a.offsetWidth/2;}
-}
-document.addEventListener('scroll',()=>requestAnimationFrame(()=>{spy();tabsEdge();}),true);
 let lastY=0,dockHold=0;   // schmal, ab Abschnitt: die Leiste unten weicht beim Lesen nach unten und kommt beim Zurückscrollen wieder; nicht, wenn die Seite selbst scrollt (Wechsel der Ebene)
 addEventListener('scroll',()=>{const y=scrollY;if(performance.now()<dockHold){lastY=y;return;}if(Math.abs(y-lastY)<12)return;$('#dock').classList.toggle('away',!!cur&&cur.lv>=5&&y>lastY&&y>220);lastY=y;},{passive:true});
 function aim(box,frame){   // Mittelpunkt und Massstab des Zooms: die Box im Rahmen
@@ -1992,7 +2086,7 @@ document.addEventListener('pointerover',e=>{
   if(e.pointerType==='touch')return;
   const a=e.target.closest&&e.target.closest('a[href^="#"],.v');
   if(a)need(parse(a.dataset.key||a.getAttribute('href'))).forEach(load);
-  const left=a&&a.closest('.info,.top')&&(a.dataset.to||a.dataset.hint);
+  const left=a&&a.closest('.info')&&(a.dataset.to||a.dataset.hint);
   let box=a&&a.closest('.down')&&a.matches('[data-key]')?a:null;   // Box oder Vers im rechten Feld
   hoverBox=box;
   mark(left||(box&&box.dataset.key),left&&a.dataset.span);
@@ -2015,8 +2109,10 @@ document.addEventListener('click',e=>{
   if(on('.grip')){setFull(!full);return;}
   const v=on('.play');
   if(v){v.outerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.dataset.yt)}?autoplay=1&rel=0&hl=de" title="${esc(v.dataset.name)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;return;}
+  if(on('.deepen')){setDeep(wide.matches?!deep:!(sheet.open&&sheetKind==='deep'));return;}
+  if(on('.pic-all')){openRow('bilder');return;}
   const t=on('.tab');
-  if(t){jump(t.dataset.sec);return;}
+  if(t){pickTab(t.dataset.tab,t.closest('.deep,.sh-deep'));return;}
   if(on('.dice')){dice();return;}
   if(on('.qn')){nextAsk(on('.ask'));return;}
   if(on('.gauge')){openSheet();return;}
@@ -2024,16 +2120,13 @@ document.addEventListener('click',e=>{
   if(on('#aa')){nextSize();return;}
   if(on('#tip')){$('#tip').hidden=true;return;}
   if(on('.forget')){forget();return;}
-  const lm=on('.lead-more');
-  if(lm){const openNow=lm.getAttribute('aria-expanded')!=='true',top=lm.closest('.top'),rest=$('.lead-rest',top);
-    lm.setAttribute('aria-expanded',openNow);lm.textContent=openNow?'Weniger':'Ganz lesen';$('.lead',top).classList.toggle('clip',!openNow);if(rest)rest.hidden=!openNow;return;}
   const w=on('.dw,.ow');
   if(w){pick(w);return;}
   const vs=on('.v');
   if(vs){if(!String(getSelection()).trim()){srcEl=vs;location.hash=vs.dataset.key;}return;}   // Vers antippen taucht ein; beim Markieren von Text nicht
   const a=on('a[href^="#"]');
   if(a){srcEl=a.closest('[data-key]');
-    if(a.dataset.fly||a.closest('.info,.top')&&!a.classList.contains('kid'))flyTo=a.getAttribute('href');   // Verweise und Einstiege: im Flug
+    if(a.dataset.fly||a.closest('.info,.sh-deep')&&!a.classList.contains('kid'))flyTo=a.getAttribute('href');   // Verweise und Einstiege (auch aus dem Blatt «Vertiefen»): im Flug
     if(a.closest('#sheet'))closeSheet();}
 });
 function defaultBox(){   // Taste +: die Box unter dem Zeiger, sonst die auf der gemerkten Spur, sonst die erste mit Bibeltext
@@ -2042,7 +2135,10 @@ function defaultBox(){   // Taste +: die Box unter dem Zeiger, sonst die auf der
 }
 document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&document.documentElement.hasAttribute('data-full')&&!(e.target.closest&&e.target.closest('input'))){setFull(false);return;}
+  const tb=(e.key==='ArrowRight'||e.key==='ArrowLeft')&&e.target.closest&&e.target.closest('.tab');   // Reiter der Vertiefung (auch im Blatt): Pfeile wechseln
+  if(tb){const ts=[...tb.parentElement.querySelectorAll('.tab')],n=ts[(ts.indexOf(tb)+(e.key==='ArrowRight'?1:-1)+ts.length)%ts.length];n.focus();n.click();return;}
   if(e.target.closest('input,dialog')||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(e.key==='Escape'&&deep&&!reading){setDeep(false);return;}
   const key=e.key.length===1?e.key.toLowerCase():e.key;
   if(key==='l'){setReading(!reading);return;}
   if(key==='v'){if(RA.on)raControl('toggle');else raStart();return;}
@@ -2060,8 +2156,6 @@ document.addEventListener('keydown',e=>{
   if(e.key==='+'||e.key==='='){const f=document.activeElement,a=f&&f.matches&&f.matches('.down [data-key]')?f:defaultBox();if(a){srcEl=a;location.hash=a.dataset.key;}return;}
   if(e.key==='-'){const p=parent(cur);if(p)location.hash=href(p);return;}
   const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;
-  const t=e.target.closest('.tab');
-  if(t){const ts=[...document.querySelectorAll('.tab')],n=ts[(ts.indexOf(t)+d+ts.length)%ts.length];n.focus();n.click();return;}
   const s=sibling(cur,d);if(s)location.hash=href(s);
 });
 
@@ -2078,7 +2172,7 @@ let size=Math.min(SIZES.length-1,Math.max(0,+mem.get('fs',0)||0));
 const applySize=()=>document.documentElement.style.setProperty('--fs',SIZES[size]);
 function nextSize(){size=(size+1)%SIZES.length;mem.set('fs',size);applySize();reAnchor();requestAnimationFrame(fit);say('Schrift: '+SIZE_NAME[size]);}
 applySize();
-function forget(){seen=new Set();indexSeen();trail=null;for(const k of ['seen','last','trail'])mem.del(k);painted='';paint();say('Spuren gelöscht.');}
+function forget(){seen=new Set();indexSeen();trail=null;for(const k of ['seen','last','trail','pos'])mem.del(k);closeSheet();painted='';paint();say('Spuren gelöscht.');}
 
 // ---------------------------------------------------------------- Suche: Buch oder Stelle
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]/g,'');

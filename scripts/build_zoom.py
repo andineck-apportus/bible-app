@@ -15,8 +15,9 @@ Aufruf: python3 scripts/build_zoom.py            baut zuerst die App, weil die P
                                                 (build/zoom-daten.json; build/ liegt nicht im Repo). Für die Arbeit an der Vorlage.
 Ansehen: python3 -m http.server -d build/bible 8765  und dann http://localhost:8765/zoom.html
 Prüfen:  node scripts/test_zoom.cjs   (Bedienung breit und schmal im Browser)
-Der Bau selbst prüft an der Vorlage: die dunklen Farben stehen in beiden Blöcken gleich, und jede Akzentfarbe einer Ebene hat
-gegen Grund, Papier und Fläche mindestens 3:1 (docs/EBENEN-ZOOM.md, Regel 1).
+Der Bau selbst prüft an der Vorlage: die dunklen Farben stehen in beiden Blöcken gleich; die Farbe jeder Ebene hat als Zeichen
+gegen Grund, Papier und Fläche mindestens 3:1 und als Schrift im Titel gegen Grund und Papier mindestens 4,5:1
+(docs/EBENEN-ZOOM.md, Regel 1).
 
 Zwei Fassungen:
   build/bible/zoom.html   neben der App: Pakete als .json.gz, Bilder des Bildlexikons einzeln (fig/…), Adressen wie #/MRK/3/20.
@@ -102,8 +103,9 @@ vorlage = (ROOT / "app/zoom/template.html").read_text(encoding="utf-8")
 _d1 = re.search(r'@media \(prefers-color-scheme:dark\)\{:root:not\(\[data-theme="light"\]\)\{(.*?)\}\}\n', vorlage, re.S)
 _d2 = re.search(r'\n:root\[data-theme="dark"\]\{(.*?)\}\n', vorlage, re.S)
 assert _d1 and _d2 and _d1.group(1) == _d2.group(1), "Vorlage: die beiden Blöcke der dunklen Farben weichen voneinander ab"
-# Die Akzentfarbe jeder Ebene steht nur an Zeichen (Punkte, Striche, Ecken): gegen Grund, Papier und Fläche mindestens 3:1,
-# hell und dunkel (docs/EBENEN-ZOOM.md, Regel 1).
+# Die Farbe jeder Ebene steht an Zeichen (Punkte, Striche, Ecken; a0 bis a6): gegen Grund, Papier und Fläche mindestens 3:1.
+# Und im Titel der Ebene (Textton t0 bis t6): als Schrift gegen Grund und Papier mindestens 4,5:1. Beides hell und dunkel
+# (docs/EBENEN-ZOOM.md, Regel 1).
 def _kontrast(a: str, b: str) -> float:
     def hell(h: str) -> float:
         k = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
@@ -115,10 +117,12 @@ _hell = re.search(r'\n:root\{\n(.*?)\n\}\n', vorlage, re.S)
 assert _hell, "Vorlage: Block der hellen Farben nicht gefunden"
 for _name, _block in (("hell", _hell.group(1)), ("dunkel", _d2.group(1))):
     _t = {k: v if len(v) == 7 else "#" + "".join(c * 2 for c in v[1:]) for k, v in re.findall(r'--([a-z0-9]+):(#(?:[0-9a-fA-F]{6}|[0-9a-fA-F]{3}))\b', _block)}
-    assert all(k in _t for k in ("bg", "paper", "fill", *(f"a{i}" for i in range(7)))), f"Vorlage: Farben ({_name}) unvollständig"
+    assert all(k in _t for k in ("bg", "paper", "fill", *(f"a{i}" for i in range(7)), *(f"t{i}" for i in range(7)))), f"Vorlage: Farben ({_name}) unvollständig"
     for i in range(7):
         for grund in ("bg", "paper", "fill"):
             assert _kontrast(_t[f"a{i}"], _t[grund]) >= 3, f"Vorlage: Akzent a{i} ({_name}) hat gegen --{grund} weniger als 3:1"
+        for grund in ("bg", "paper"):
+            assert _kontrast(_t[f"t{i}"], _t[grund]) >= 4.5, f"Vorlage: Textton t{i} ({_name}) hat gegen --{grund} weniger als 4,5:1"
 
 seite = vorlage
 for marker, payload in (("/*__NAV__*/null", d["nav"]), ("/*__SUMMARIES__*/null", d["sums"]), ("/*__SECTIONS__*/null", d["sections"]),
