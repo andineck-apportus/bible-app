@@ -179,6 +179,7 @@ a.pg:hover{background:var(--fill)}
 span.pg{opacity:.25}
 .head{flex:none;padding:6px 0 16px}
 .h-row{display:flex;align-items:flex-start;gap:6px}
+.h-row h1{min-width:0;hyphens:auto;hyphenate-limit-chars:14 6 6}   /* ein langes Wort im Titel (Leidensankündigung) darf den Knopf daneben nicht aus dem Fenster schieben */
 h1{font:500 clamp(28px,8vw,36px)/1.12 var(--ui);letter-spacing:-.022em;text-wrap:balance}
 h1.h2{font-size:clamp(24px,6.8vw,30px);line-height:1.16;letter-spacing:-.018em}
 h1.h3{font-size:clamp(21px,5.8vw,25px);line-height:1.22;letter-spacing:-.012em}
@@ -208,6 +209,116 @@ h1:focus-visible{outline:0}
 .pic-all{appearance:none;position:relative;display:flex;align-items:center;height:30px;margin:8px 0 0 auto;padding:0 12px;border:0;border-radius:15px;background:var(--fill);color:var(--ink);font-size:13px;font-weight:600;line-height:1;cursor:pointer;white-space:nowrap;transition:background-color .16s}
 .pic-all::after{content:"";position:absolute;inset:-7px -4px}   /* Tippfläche 44 px hoch */
 .pic-all:hover{background:var(--fill2)}
+/* Gross ansehen: Knopf am Bild und am Merkbild; das Fenster dazu */
+.big{appearance:none;position:relative;display:grid;place-items:center;width:30px;height:30px;padding:0;border:0;border-radius:50%;background:var(--fill);color:var(--ink);cursor:pointer;transition:background-color .16s}
+.big::after{content:"";position:absolute;inset:-7px}
+.big:hover{background:var(--fill2)}
+.big svg{width:14px;height:14px}
+.pic-w.own>.big{position:absolute;z-index:2;top:8px;right:8px;background:var(--paper);box-shadow:0 1px 5px rgba(0,0,0,.16)}
+#view{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--ink);overflow:auto}
+#view::backdrop{background:var(--bg)}
+.vw-x{appearance:none;position:fixed;z-index:3;top:max(12px,env(safe-area-inset-top,0px));right:max(12px,env(safe-area-inset-right,0px));display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--paper);color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.2);cursor:pointer}
+.vw-x svg{width:18px;height:18px}
+.vw-doc{max-width:980px;margin:0 auto;padding:68px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+.vw-doc h2{margin:0 0 18px;font-size:calc(24px*var(--fs));line-height:1.25;color:var(--st);padding-right:48px}
+.vw-doc .merk{font-size:calc(17px*var(--fs))}
+.vw-pic{display:grid;gap:18px;max-width:min(1100px,150dvh);margin:0 auto;padding:68px 16px 32px}
+.vw-pic .pic svg{display:block;width:100%;height:auto}
+.vw-img{margin:0;min-height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto;justify-items:center}
+.vw-img img{display:block;max-width:100%;max-height:calc(100dvh - 76px);width:auto;height:auto;margin:auto;cursor:zoom-in;background:var(--fill)}
+.vw-img.zoom img{max-width:none;max-height:none;width:max(100%,1800px);cursor:zoom-out}
+.vw-img.zoom{justify-items:start}
+.vw-img figcaption{max-width:60em;padding:12px 16px 16px;font-size:13.5px;line-height:1.5;color:var(--ink2)}
+/* BibleProject im Steckbrief von Testament und Buch */
+.bp .vid{max-width:none;margin:0}
+.bp .vid figcaption{margin-top:8px;font-size:14px}
+.bp-more{display:grid;gap:8px;margin-top:12px}
+.vid.small{display:grid;grid-template-columns:120px minmax(0,1fr);gap:12px;align-items:center}
+.vid.small .play{border-radius:8px}
+.vid.small .play i{width:30px;height:30px}
+.vid.small .play i::after{left:3px;width:10px;height:11px}
+.vid.small figcaption{margin:0;font-weight:500}
+.bp-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.bp-a{appearance:none;position:relative;display:inline-flex;align-items:center;height:32px;padding:0 13px;border:0;border-radius:16px;background:var(--fill);color:var(--ink);font:600 13.5px/1 var(--ui);text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .16s}
+.bp-a::after{content:"";position:absolute;inset:-6px -2px}   /* Tippfläche 44 px hoch */
+.bp-a:hover{background:var(--fill2)}
+.bp-n{margin-top:12px;max-width:40em}
+/* Bildtafel der Buchgruppe */
+.tafel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:10px;border-radius:var(--r);background:var(--fill)}
+.tafel[data-n="2"],.tafel[data-n="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.tafel[data-n="10"],.tafel[data-n="11"],.tafel[data-n="12"],.tafel[data-n="13"],.tafel[data-n="14"],.tafel[data-n="15"],.tafel[data-n="16"]{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tf{display:grid;grid-template-rows:auto auto;border-radius:9px;overflow:hidden;background:var(--paper);color:var(--ink);text-decoration:none;transition:box-shadow .16s}
+.tf img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.tf span{padding:5px 8px 6px;font-size:13px;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+.tf.nopic{grid-template-rows:1fr;align-items:center;min-height:56px;background:color-mix(in srgb,var(--ds) 14%,var(--paper))}
+.tf:hover,.tf.hl,.tf:focus-visible{box-shadow:0 0 0 2px var(--ds)}
+/* Merkbild des Abschnitts */
+.brief:has(.merk){display:block}
+.merk{margin:22px 0 0;font-size:calc(15.5px*var(--fs));line-height:1.4}
+.merk figcaption{display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap;margin-bottom:12px}
+.merk figcaption b{font-size:13px;font-weight:600;color:var(--st)}
+.merk figcaption span{flex:1;min-width:8em;font-size:13.5px;color:var(--ink2)}
+.mk{display:grid;gap:8px}
+.mk-n{position:relative;display:grid;gap:3px;align-content:start;min-width:0;padding:10px 12px;border-radius:11px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line)}
+.mk-n.key{box-shadow:inset 0 0 0 2px var(--s)}
+.mk-n>*{min-width:0;max-width:100%;overflow-wrap:anywhere;hyphens:auto}
+.mk-r{font-size:.82em;font-weight:600;color:var(--st);line-height:1.25}
+.mk-r.num{display:grid;place-items:center;width:1.7em;height:1.7em;border-radius:50%;background:var(--s);color:var(--bg);font-size:.78em}
+.mk-l{font-family:var(--serif);font-size:1.04em;line-height:1.42;text-wrap:pretty}
+.mk-ref{justify-self:start;position:relative;font-size:.78em;color:var(--ink2);text-decoration:none;font-variant-numeric:tabular-nums}
+.mk-ref::after{content:"";position:absolute;inset:-12px -10px}
+.mk-ref:hover{color:var(--ink);text-decoration:underline}
+.mk-c{margin-top:6px}
+.mk-c>summary{display:inline-flex;align-items:center;min-height:30px;padding:0 10px;border-radius:15px;background:var(--fill);font-size:.8em;font-weight:600;cursor:pointer;list-style:none}
+.mk-c>summary::-webkit-details-marker{display:none}
+.mk-c>summary::after{content:"+";margin-left:6px;font-weight:400}
+.mk-c[open]>summary::after{content:"–"}
+.mk-c>.mk{margin-top:8px}
+.mk-c .mk-n{background:var(--bg)}
+/* Folge: Punkte an einer Linie */
+.mk-seq,.mk-time,.mk-stairs{padding-left:18px;position:relative}
+.mk-seq::before,.mk-time::before{content:"";position:absolute;left:5px;top:14px;bottom:14px;width:2px;border-radius:1px;background:var(--line)}
+.mk-seq>.mk-n::before,.mk-time>.mk-n::before{content:"";position:absolute;left:-17px;top:14px;width:10px;height:10px;border-radius:50%;background:var(--s);box-shadow:0 0 0 3px var(--bg)}
+.mk-c .mk-seq>.mk-n::before,.mk-c .mk-time>.mk-n::before{box-shadow:0 0 0 3px var(--paper)}
+/* Zeitfolge: die Zeitangabe steht vor dem Wortlaut */
+.mk-time>.mk-n{grid-template-columns:minmax(4.5em,max-content) minmax(0,1fr);column-gap:12px}
+.mk-time>.mk-n>.mk-r{grid-row:span 2}
+.mk-time>.mk-n>:not(.mk-r){grid-column:2}
+/* Kette von Gründen: Pfeile von Glied zu Glied */
+.mk-flow{gap:22px}
+.mk-flow>.mk-n+.mk-n::after{content:"";position:absolute;left:50%;top:-17px;width:9px;height:9px;margin-left:-5px;border-right:2px solid var(--s);border-bottom:2px solid var(--s);transform:rotate(45deg)}
+/* Gegenüber: nebeneinander */
+.mk-cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+.mk-cols>.mk-n{border-top:3px solid var(--s);border-radius:4px 4px 11px 11px}
+.mk-n.wide{grid-column:1/-1}
+/* Ebenen: übereinander, verbunden */
+.mk-bands{gap:20px}
+.mk-bands>.mk-n+.mk-n::after{content:"";position:absolute;left:50%;top:-20px;height:20px;border-left:2px dashed var(--s)}
+.mk-bands>.mk-n{border-left:4px solid var(--s);border-radius:4px 11px 11px 4px}
+/* Stufen: jede Stufe rückt weiter */
+.mk-stairs{padding-left:0}
+.mk-stairs>.mk-n{margin-left:calc(var(--i)*min(7%,26px))}
+/* Reihe: gleiche Felder */
+.mk-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--w,9.5em)),1fr))}   /* lange Glieder: breitere Felder, damit die Zeilen nicht zerfallen */
+/* Linie von Namen */
+.mk-chain{display:flex;flex-wrap:wrap;gap:8px 20px}
+.mk-chain>.mk-n{padding:7px 11px}
+.mk-chain>.mk-n+.mk-n::after{content:"";position:absolute;left:-15px;top:50%;width:7px;height:7px;margin-top:-4px;border-right:2px solid var(--s);border-top:2px solid var(--s);transform:rotate(45deg)}
+/* Gespräch: Stimmen links und rechts, Erzähltes in der Mitte */
+.mk-talk>.mk-n.a{margin-right:12%;border-radius:11px 11px 11px 3px}
+.mk-talk>.mk-n.b{margin-left:12%;border-radius:11px 11px 3px 11px;background:color-mix(in srgb,var(--s) 10%,var(--paper))}
+.mk-talk>.mk-n.m{box-shadow:none;background:var(--fill)}
+/* Rahmen: aussen umschliesst innen */
+.mk-ring{display:grid;gap:8px;padding:8px;border-radius:14px;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--s) 55%,transparent)}
+.mk-in{display:grid;gap:8px;padding:0 0 0 14px}
+/* Stränge: je Strang eine Spalte */
+.mk-lanes{grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+.mk-kw{margin-top:16px}
+.mk-kw b{display:block;margin-bottom:6px;font-size:13px;font-weight:600;color:var(--st)}
+.mk-kw ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.mk-kw li{padding:5px 10px;border-radius:9px;background:var(--fill);font-family:var(--serif);font-style:italic;font-size:1em;line-height:1.35}
+.mk-kw a{color:inherit;text-decoration:none}
+.mk-kw a:hover{text-decoration:underline}
 .lead{max-width:34em;font-size:calc(18px*var(--fs));line-height:1.6;text-wrap:pretty}
 .lead a{text-underline-offset:3px;text-decoration-thickness:1px}
 .brief .verse{margin-bottom:0}
@@ -320,6 +431,15 @@ html[data-full] .panel p,html[data-full] .panel ol,html[data-full] .panel ul,htm
 .read{font:calc(19px*var(--fs))/1.72 var(--serif);max-width:33em}
 .read h2{font:italic 400 calc(17.5px*var(--fs))/1.4 var(--serif);color:var(--ink2);margin:1.7em 0 .45em}
 .read h2:first-child{margin-top:0}
+/* Kapitel: die Abschnitte oben als Übersicht, im Text jeder mit seinem Titel; der Titel taucht in den Abschnitt ein */
+.secnav{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:2px;max-width:33em}
+.secnav a{display:grid;grid-template-columns:5.2em minmax(0,1fr);gap:10px;align-items:baseline;padding:7px 0;text-decoration:none;font-size:15.5px;line-height:1.35;min-height:44px;align-content:center}
+.secnav a span{font-size:13.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.secnav a:hover,.secnav a.hl{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+.secnav a.seen span::after{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--s);margin-left:6px;vertical-align:middle}
+.read h2.sech a{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;color:inherit;text-decoration:none;padding:6px 0}
+.read h2.sech a small{font:400 13.5px/1.3 var(--ui);font-style:normal;color:var(--ink2);font-variant-numeric:tabular-nums}
+.read h2.sech a:hover,.read h2.sech a.hl{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 .v{border-radius:4px;cursor:pointer;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .v:hover,.v.hl{background:var(--fill)}
 .v.say-on,.rv.say-on{background:var(--fill);box-shadow:0 0 0 3px var(--fill);border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}   /* wird gerade vorgelesen */
@@ -726,11 +846,13 @@ html[data-zoom=prev]::view-transition-new(inner){animation:.46s .1s cubic-bezier
 <nav id="dock" aria-label="Auftauchen, Flughöhe, zurück und weiter"></nav>
 <div id="player" role="region" aria-label="Vorlesen" hidden><span class="pl-l" aria-live="polite"></span><button class="pl-b" type="button" data-pl="prev" aria-label="Zum vorherigen Zwischentitel"></button><button class="pl-b" type="button" data-pl="toggle" aria-label="Pause"></button><button class="pl-b" type="button" data-pl="next" aria-label="Zum nächsten Zwischentitel"></button><button class="pl-b pl-r" type="button" data-pl="rate" aria-label="Tempo ändern"></button><button class="pl-b" type="button" data-pl="close" aria-label="Vorlesen beenden"></button></div>
 <dialog id="sheet" aria-label="Wo du bist"></dialog>
+<dialog id="view" aria-label="Gross ansehen"></dialog>
 <div id="tip" role="status" hidden></div>
 <script>
 const NAV=/*__NAV__*/null
 const SUMS=/*__SUMMARIES__*/null
 const SECTIONS=/*__SECTIONS__*/null
+const BP=/*__BP__*/null   // Poster von BibleProject: nur Adressen (app/zoom/bibleproject.json)
 const VIDEOS=/*__VIDEOS__*/null   // Buchvideos von BibleProject – Deutsch (app/zoom/videos.json)
 const WORDS=/*__WORDS__*/null     // Wörter je Buch im hochdeutschen Lesetext (Lesezeit)
 const WEG=/*__WEG__*/null         // «Wie die Bibel zu dir kam»: Stationen aus Handschriften, Ausgaben und Übersetzungen
@@ -750,11 +872,14 @@ const GROUP=Object.fromEntries(NAV.groups.map(g=>[g.id,g]));
 const TEST=Object.fromEntries(NAV.testaments.map(t=>[t.id,t]));
 const groupOf=code=>NAV.groups.find(g=>g.books.includes(code));
 const pt=s=>{const [b,c,v]=s.split('.');return {b,c:+c,v:+v};};
-const SECS=SECTIONS.map(s=>{const [a,z]=s.range.split('-');const p=pt(a),q=pt(z||a);
-  return {...s,book:p.b,c0:p.c,v0:p.v,c1:q.c,v1:q.v,ids:[s.id,...s.parts.map(x=>x.id)]};})
+// Einheiten (meist eine je Kapitel) tragen die Abschnitte. Ebene 5 ist der Abschnitt; die Einheit gehört zum Kapitel.
+const rg=x=>{const [a,z]=x.range.split('-'),p=pt(a),q=pt(z||a);return {book:p.b,c0:p.c,v0:p.v,c1:q.c,v1:q.v};};
+const UNITS=SECTIONS.map(u=>({...u,...rg(u)}));
+const SECS=UNITS.flatMap(u=>(u.parts.length?u.parts:[u]).map(p=>({id:p.id,range:p.range,title:p.title,summary:p.summary,...rg(p),unit:u,ids:[p.id]})))
   .sort((x,y)=>BOOK[x.book].i-BOOK[y.book].i||x.c0-y.c0||x.v0-y.v0);
 const secsOf=(book,ch)=>SECS.filter(s=>s.book===book&&s.c0===ch);
 const secAt=(book,c,v)=>SECS.find(s=>s.book===book&&(c>s.c0||c===s.c0&&v>=s.v0)&&(c<s.c1||c===s.c1&&v<=s.v1));
+const unitIds=(book,ch)=>UNITS.filter(u=>u.book===book&&ch>=u.c0&&ch<=u.c1).map(u=>u.id);
 const hasText=(book,ch)=>SECS.some(s=>s.book===book&&(ch==null||ch>=s.c0&&ch<=s.c1));
 function versesOf(s){const out=[],n=BOOK[s.book].verses_per_chapter;
   for(let c=s.c0;c<=s.c1;c++)for(let v=c===s.c0?s.v0:1;v<=(c===s.c1?s.v1:n[c-1]);v++)out.push({c,v});
@@ -771,7 +896,7 @@ function parse(hash){   // beide Schreibweisen: #/MRK/3/20/24 und #MRK-3-20-24 (
   const b=BOOK[p[0]];if(!b)return {lv:0};
   const ch=+p[1];if(!(ch>=1&&ch<=b.chapters))return {lv:3,book:b.code};
   const sec=p[2]&&secsOf(b.code,ch).find(s=>s.v0===+p[2]);
-  if(!sec){   // kein Abschnittsanfang: die Zahl meint den Vers (#/MRK/4/35 führt zu Markus 4,35), sonst das Kapitel
+  if(!sec){   // kein Abschnittsanfang: die Zahl meint den Vers (#/MRK/4/36 führt zu Markus 4,36), sonst das Kapitel
     const k={c:ch,v:+p[2]},s=p[2]&&!p[3]&&secAt(b.code,k.c,k.v);
     return s&&versesOf(s).some(x=>x.c===k.c&&x.v===k.v)?verseRoute(s,k):{lv:4,book:b.code,ch};}
   const r={lv:5,book:b.code,ch,sec};
@@ -870,14 +995,15 @@ function load(name){
   if(PACK[name]||pending[name])return;
   pending[name]=fetchPack(name).catch(()=>({})).then(d=>{PACK[name]=d;delete pending[name];if(busy||gesturing())dirty=true;else paint();});
 }
-const need=r=>['b/_overview',...(r.lv>=3&&hasText(r.book)?['b/'+r.book,'l/de/'+r.book]:[])];   // Buchpakete gibt es nur für Bücher mit Bibeltext
+const need=r=>['b/_overview',...(r.lv>=3&&hasText(r.book)?['b/'+r.book,'l/de/'+r.book,...(r.lv===5?['z/'+r.book]:[])]:[])];   // Buchpakete gibt es nur für Bücher mit Bibeltext
 const ov=()=>PACK['b/_overview']||{};
 const bk=r=>PACK['b/'+r.book]||{};
 const layer=r=>(PACK['l/de/'+r.book]||{}).layer||{};
 function pictures(r){
   const ill=(r.lv<=3?ov():bk(r)).ill||{},one=k=>ill[k]&&(ill[k].aquarell||Object.values(ill[k])[0]);
+  if(r.lv===5)return [];   // Abschnitt: kein gemaltes Bild, dafür das Merkbild aus der Struktur (merkHtml)
   const own=one(picKey(r));
-  return own?[own]:r.lv===5?r.sec.parts.map(p=>one(p.id)).filter(Boolean):[];
+  return own?[own]:[];
 }
 const picture=r=>pictures(r)[0]||null;
 // Titelgrösse nach Länge: Buch, Kapitel und Vers sind kurz und stehen gross; Abschnittstitel sind oft ganze Zeilen und stehen ein oder zwei Stufen kleiner
@@ -1014,7 +1140,7 @@ function mini(k){
 const withText=()=>{const bs=NAV.books.filter(b=>hasText(b.code));
   return bs.length?`<p class="empty more">Bibeltext gibt es schon in ${bs.map(b=>`<a href="${href({lv:3,book:b.code})}" data-fly="1">${esc(b.de)}</a>`).join(', ')}.</p>`:'';};
 function down(r){
-  if(r.lv===5)return readHtml(r);
+  if(r.lv===5||r.lv===4&&hasText(r.book,r.ch))return readHtml(r);
   const kids=children(r);
   if(!kids.length)return `<p class="empty">Für dieses Kapitel ist der Bibeltext noch nicht eingebunden.</p>${withText()}`;
   const pics=kids.map(thumb),withPics=pics.every(Boolean);   // einheitlich: Bilder nur, wenn jede Box der Ebene eine gemalte Szene hat
@@ -1067,23 +1193,25 @@ function fit(){
   if((size==='m'||pic==='tile')&&[...g.querySelectorAll('.t')].some(x=>x.scrollHeight>x.clientHeight+8))g.dataset.short=1;
 }
 addEventListener('resize',()=>requestAnimationFrame(fit));
-// Teile eines Abschnitts mit eigenem Zwischentitel (nur wenn es mehrere sind)
-const partsOf=s=>s.parts.length>1?s.parts.map(p=>{const [a,z]=p.range.split('-'),x=pt(a),y=pt(z||a);return {t:p.title,c0:x.c,v0:x.v,c1:y.c,v1:y.v};}):[];
+// Bibeltext im rechten Feld. Kapitel: alle Abschnitte hintereinander, jeder mit seinem Titel (der Titel taucht in den Abschnitt
+// ein), oben die Abschnitte als Übersicht. Abschnitt: seine Verse. Am Ende geht es weiter: ins nächste Kapitel, in den nächsten Abschnitt.
 function readHtml(r){
   const text=layer(r).text;
   if(!text)return `<p class="empty">${pending['l/de/'+r.book]?'Text wird geladen …':'Für diesen Abschnitt ist der Bibeltext noch nicht eingebunden.'}</p>`;
-  const parts=partsOf(r.sec);
-  let html='',open=false;
-  for(const k of versesOf(r.sec)){
-    const p=parts.find(p=>p.c0===k.c&&p.v0===k.v);
-    if(p){html+=(open?'</p>':'')+`<h2>${esc(p.t)}</h2>`;open=false;}
-    if(!open){html+='<p>';open=true;}
-    const kr=verseRoute(r.sec,k);
-    html+=`<span class="v" role="link" tabindex="0" data-key="${href(kr)}"><sup>${k.v}</sup>${esc(text[`${r.book}.${k.c}.${k.v}`]||'…')}</span> `;
-  }
-  const n=sibling(r,1),where=n&&(n.book!==r.book?BOOK[n.book].de+' ':'')+crumb(n);
-  const next=n?`<a class="next" href="${href(n)}"><span><b>Weiter</b><small>${esc(n.sec.title)} · ${esc(where)}</small></span>${ARROW}</a>`:'';
-  return `<div class="read">${html}${open?'</p>':''}</div>${next}`;
+  const secs=r.lv===4?secsOf(r.book,r.ch):[r.sec];
+  const vs=s=>'<p>'+versesOf(s).map(k=>`<span class="v" role="link" tabindex="0" data-key="${href(verseRoute(s,k))}"><sup>${k.v}</sup>${esc(text[`${r.book}.${k.c}.${k.v}`]||'…')}</span>`).join(' ')+'</p>';
+  let html='';
+  if(r.lv===4){
+    const todo=secs.length,done=secs.filter(s=>seen.has(secKey(s))).length;
+    html+=`<h2 class="count"><i></i>${plural(todo,...NAMES[4])}${todo>1&&done?`<span class="prog"><span><i style="--p:${Math.round(done/todo*100)}%"></i></span>${done} von ${todo} besucht</span>`:''}</h2>`+
+      `<ol class="secnav">${secs.map(s=>{const k=secRoute(s);return `<li><a href="${href(k)}" data-to="${href(k)}"${seen.has(secKey(s))?' class="seen"':''}><span>${esc(crumb(k))}</span>${esc(s.title)}</a></li>`;}).join('')}</ol>`;
+    html+='<div class="read">'+secs.map(s=>{const k=secRoute(s);
+      return `<h2 class="sech"><a href="${href(k)}" data-key="${href(k)}" title="In den Abschnitt eintauchen">${esc(s.title)}<small>${esc(crumb(k))}</small></a></h2>`+vs(s);}).join('')+'</div>';
+  }else html=`<div class="read">${vs(r.sec)}</div>`;
+  const n=sibling(r,1),other=n&&n.book!==r.book,where=n&&(r.lv===4?(other?BOOK[n.book].de+' '+n.ch:'Kapitel '+n.ch):(other?BOOK[n.book].de+' ':'')+crumb(n));
+  const sub=n&&(r.lv===4?(SUMS[sumId(n)]||{}).title||(isOff(n)?'Bibeltext noch nicht eingebunden':''):n.sec.title);
+  const next=n?`<a class="next" href="${href(n)}"><span><b>Weiter${r.lv===4?': '+esc(where):''}</b><small>${esc(r.lv===4?sub:n.sec.title+' · '+where)}</small></span>${ARROW}</a>`:'';
+  return html+next;
 }
 // Vers: Stellen im deutschen Vers finden, die einem Wort (oder mehreren) des Urtexts zugeordnet sind. Die Zuordnung nennt je Wort
 // die deutsche Wiedergabe («ein Reich», getrennte Verben als «trat … auf»). Lange Wiedergaben zuerst, an Wortgrenzen, ohne
@@ -1203,10 +1331,7 @@ function keyLine(r){
 // Gliederung: die Ebene darunter als Liste: Name, Umfang und ein, zwei Sätze. Gleiche Adresse wie die Box rechts (data-to): Zeigen hebt sie hervor
 function kidsHtml(r){
   if(r.lv===5){   // Abschnitt: seine Teile, Zeigen markiert ihre Verse im Text rechts, Antippen öffnet den ersten Vers
-    const ps=r.sec.parts||[];if(ps.length<2)return '';
-    return `<div class="kids">${ps.map(p=>{const [a,z]=p.range.split('-'),x=pt(a),y=pt(z||a),k=verseRoute(r.sec,{c:x.c,v:x.v});
-      return `<a class="kid" href="${href(k)}" data-to="${href(k)}" data-span="${x.c}.${x.v}-${y.c}.${y.v}"><b>${esc(p.title)}</b>`+
-        `<span class="km">${esc(span(x.c,x.v,y.c,y.v))}</span>${p.summary?`<span class="ks">${esc(sentences(p.summary,2))}</span>`:''}</a>`;}).join('')}</div>`;
+    return '';
   }
   const kids=children(r);if(!kids.length||r.lv>5)return '';
   const pics=kids.map(thumb),withPics=pics.every(Boolean);
@@ -1231,7 +1356,8 @@ function questionsOf(r){
   if(r.lv<=3){const sub=r.lv===3?r.book:sumId(r);return sort((ov().reflections||[]).filter(x=>x.subject===sub));}
   const rf=bk(r).reflections||[];
   if(r.lv===5)return sort(rf.filter(x=>r.sec.ids.includes(x.subject)));
-  return SECS.filter(s=>s.book===r.book&&r.ch>=s.c0&&r.ch<=s.c1).flatMap(s=>sort(rf.filter(x=>s.ids.includes(x.subject))));
+  const us=unitIds(r.book,r.ch);   // Kapitel: zuerst, was an der Einheit hängt, dann je Abschnitt
+  return [...sort(rf.filter(x=>us.includes(x.subject))),...secsOf(r.book,r.ch).flatMap(s=>sort(rf.filter(x=>s.ids.includes(x.subject))))];
 }
 let askList=[];
 const askHtml=()=>askList.length?`<aside class="ask" data-n="0" aria-label="Frage zum Weiterdenken"><p class="q">${rich(askList[0].q)}</p><p class="qa">${askList[0].note?rich(askList[0].note):''}</p>`+
@@ -1323,8 +1449,7 @@ function artHtml(r){
     if(p.b===r.book&&n(p.c,p.v)>=n(c0,v0)&&n(p.c,p.v)<=n(c1,v1)){hits.push({sz,p});break;}}
   if(!hits.length)return '';
   hits.sort((a,b)=>n(a.p.c,a.p.v)-n(b.p.c,b.p.v));
-  const partAt=p=>{const s=secAt(r.book,p.c,p.v);if(!s)return null;
-    return (s.parts.length>1?s.parts:[s]).find(x=>{const [a,z]=x.range.split('-'),q=pt(a),e=pt(z||a);return n(p.c,p.v)>=n(q.c,q.v)&&n(p.c,p.v)<=n(e.c,e.v);})||s;};
+  const partAt=p=>secAt(r.book,p.c,p.v)||null;
   const per=r.lv===4?2:3;
   // Eine Überschrift je Teil des Texts: Szenen, die im selben Teil beginnen, stehen zusammen (die Überschrift führt zum ersten Vers)
   const groups=[];
@@ -1376,23 +1501,105 @@ function placesMap(r){
 // Weiterdenken. Verstehen ist eine Liste von Zeilen; die erste ist die ganze Zusammenfassung (wenn der Steckbrief nur einen Teil
 // davon zeigt) und steht offen, solange sie kurz ist.
 let DEEP={u:'',w:''},deep=false,deepTab='u';   // Vertiefung dieser Ebene; offen (breit); gewählter Reiter
+// ---------------------------------------------------------------- Merkbild des Abschnitts: der Aufbau des Texts als Form mit wenigen
+// Worten, zum Einprägen. Alles aus der Kernanalyse (Paket z/<BUCH>): die Glieder mit Rolle, Wortlaut und Stelle, angeordnet nach
+// der Bildform der Strukturanalyse (docs/STRUKTURKATALOG.md), darunter die Kernworte der tragenden Momente. Echter Text, kein
+// Bild: übersetzbar, wählbar, in jeder Grösse scharf. Gemalte Bilder gibt es auf dieser Ebene nicht.
+const merkOf=r=>r.lv===5?(PACK['z/'+r.book]||{})[r.sec.range]||null:null;
+function mkSpan(r,ref){   // Stelle eines Glieds: Anzeige, Ziel (erster Vers) und die Verse zum Markieren im Text
+  if(!ref)return null;const [a,z]=ref.split('-'),p=pt(a),q=pt(z||a);
+  if(p.b!==r.book||!p.v||!q.v)return null;
+  const to=versesOf(r.sec).some(k=>k.c===p.c&&k.v===p.v)?verseRoute(r.sec,{c:p.c,v:p.v}):refRoute(a);
+  return to?{label:span(p.c,p.v,q.c,q.v),to:href(to),span:`${p.c}.${p.v}-${q.c}.${q.v}`}:null;
+}
+const MK_FORM={scenes:'seq',map:'seq',circle:'seq',timeline:'time',arrows:'flow',columns:'cols',balance:'cols',switch:'cols',mirror:'cols',
+  levels:'bands',stairs:'stairs',grid:'grid',tree:'chain',dialogue:'talk',outline:'frame',rings:'frame',lanes:'lanes'};
+const MK_KEY=/^(Wende|Pointe|Spitze|Mitte|Zentrum|Tiefpunkt|Scharnier)\b/;   // Glieder, an denen der Text dreht: hervorgehoben
+const mkPrime=x=>/^[A-Z]'/.test(x[0]||''),mkBase=x=>(/^([A-Z])'?(?:\s|$|\()/.exec(x[0]||'')||[])[1]||'';
+function mkUnit(r,M,id,all,depth){
+  const u=M.u[id];if(!u)return '';
+  const E=u.e,n=E.length;let form=MK_FORM[u.v]||'seq';
+  if(form==='cols'&&n>4)form=u.v==='mirror'?'seq':'grid';
+  const lanes=form==='lanes'?[...new Set(E.map(e=>e[0]).filter(x=>/^Strang\b/.test(x)))]:[];
+  if(form==='lanes'&&(lanes.length<2||lanes.length>3))form='seq';
+  const roles=new Set(Object.values(M.u).flatMap(x=>x.e.map(e=>e[0])));
+  const who=form==='talk'?E.map(e=>{const w=(/^([^:«»]{2,28}):\s+(?=«)/.exec(e[1])||[])[1]||'';return /\d/.test(w)||roles.has(w)||roles.has(w.split(' ')[0])?'':w;}):[],voices=[...new Set(who.filter(Boolean))];
+  const node=(i,cls='',style='')=>{const [role,label,ref,child]=E[i],sp=mkSpan(r,ref),kid=child&&M.u[child]&&depth<3?M.u[child]:null;
+    const same=i>0&&E[i-1][0]===role&&(form==='grid'||form==='chain'||form==='lanes');   // gleiche Rolle wie davor: einmal nennen
+    return `<div class="mk-n${cls}${MK_KEY.test(role)?' key':''}"${style?` style="${style}"`:''}${sp?` data-span="${sp.span}"`:''}>`+
+      (role&&!same&&!label.startsWith(role+':')?`<b class="mk-r${/^\d+$/.test(role)?' num':''}">${esc(role)}</b>`:'')+`<span class="mk-l">${rich(label)}</span>`+
+      (sp?`<a class="mk-ref" href="${sp.to}" data-to="${sp.to}" data-span="${sp.span}">${esc(sp.label)}</a>`:'')+
+      (kid?`<details class="mk-c"${all?' open':''}><summary>${plural(kid.e.length,'Teil','Teile')}</summary>${mkUnit(r,M,child,all,depth+1)}</details>`:'')+'</div>';};
+  let body;
+  if(form==='frame'){   // Rahmen: A … A' umschliessen, was dazwischen steht
+    const ring=(lo,hi)=>{let out='';for(let i=lo;i<=hi;i++){const x=mkBase(E[i]);let j=-1;
+      if(x&&!mkPrime(E[i]))for(let k=hi;k>i;k--)if(mkBase(E[k])===x&&mkPrime(E[k])){j=k;break;}
+      if(j>0){out+=`<div class="mk-ring">${node(i)}<div class="mk-in">${ring(i+1,j-1)}</div>${node(j)}</div>`;i=j;}else out+=node(i);}return out;};
+    body=ring(0,n-1);
+  }else if(form==='talk')body=E.map((e,i)=>node(i,who[i]?(voices.indexOf(who[i])%2?' b':' a'):' m')).join('');
+  else if(form==='lanes')body=E.map((e,i)=>{const k=lanes.indexOf(e[0]);return node(i,k<0?' wide':'',k<0?'':`grid-column:${k+1}`);}).join('');
+  else if(form==='stairs')body=E.map((e,i)=>node(i,'',`--i:${i}`)).join('');
+  else body=E.map((e,i)=>node(i,form==='cols'&&n===3&&i===2?' wide':'')).join('');
+  return `<div class="mk mk-${form}" data-v="${esc(u.v)}"${form==='lanes'?` style="--n:${lanes.length}"`:form==='grid'?` style="--w:${(L=>L>70?'100%':L>34?'14em':'9.5em')(Math.max(...E.map(e=>e[1].length)))}"`:''}>${body}</div>`;
+}
+function merkHtml(r,all){
+  const M=merkOf(r);if(!M||!M.u[M.root])return '';
+  const t=M.u[M.root].t,kw=(M.k||[]).flatMap(([ref,ws])=>{const sp=mkSpan(r,ref);
+    return ws.map(w=>{const q=/[«»]/.test(w)?esc(w):`«${esc(w)}»`;return sp?`<li><a href="${sp.to}" data-to="${sp.to}" data-span="${sp.span}">${q}</a></li>`:`<li>${q}</li>`;});});
+  return `<figure class="merk"><figcaption><b>Merkbild</b>${t?`<span>${rich(t)}</span>`:''}`+
+    (all?'':`<button class="big" type="button" data-view="merk" title="Gross ansehen" aria-label="Merkbild gross ansehen">${BIG}</button>`)+`</figcaption>`+
+    mkUnit(r,M,M.root,all,0)+(kw.length?`<div class="mk-kw"><b>Kernworte</b><ul>${kw.join('')}</ul></div>`:'')+'</figure>';
+}
+const BIG='<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 2.5h4v4M13.5 2.5 9 7M6.5 13.5h-4v-4M2.5 13.5 7 9"/></svg>';
+// ---------------------------------------------------------------- BibleProject (Testament und Buch): Übersichtsvideo auf Deutsch
+// und Poster. Nichts davon liegt in der App: das Video läuft bei YouTube, das Poster kommt vom Server von BibleProject und erst
+// auf Wunsch (mehrere Megabyte). Der Hinweis auf Urheber und Website steht direkt dabei (Nutzungsbedingungen, LIZENZEN.md).
+function bpOf(r){
+  const vids=r.lv===1?VIDEOS.testaments[r.t]:r.lv===3?VIDEOS.books[r.book]:null,poster=r.lv===1?BP.posters[r.t]:r.lv===3?BP.posters.books[r.book]:null;
+  return vids&&vids.length||poster?{vids:vids||[],poster:poster||''}:null;
+}
+const ytUrl=id=>`https://www.youtube.com/watch?v=${encodeURIComponent(id)}`,ytImg=(id,q)=>`https://i.ytimg.com/vi/${encodeURIComponent(id)}/${q}.jpg`;
+const vidFig=([id,name],cls='')=>`<figure class="vid${cls}"><button class="play" type="button" data-yt="${esc(id)}" data-name="${esc(name)}" aria-label="Video abspielen: ${esc(name)}"><img src="${ytImg(id,cls?'mqdefault':'maxresdefault')}" alt="" loading="lazy" referrerpolicy="no-referrer"><i></i></button><figcaption>${esc(name)}</figcaption></figure>`;
+function bpMain(r){   // neben der App: das Video gross an der Stelle des Bildes; weitere Teile klein darunter
+  const x=EMBED&&bpOf(r);if(!x||!x.vids.length)return '';
+  return `<div class="pic-w bp">${vidFig(x.vids[0])}${x.vids.length>1?`<div class="bp-more">${x.vids.slice(1).map(v=>vidFig(v,' small')).join('')}</div>`:''}</div>`;
+}
+function bpNote(r){   // Wege zu Poster (und, wo nichts eingebettet werden darf, zum Video) und der Hinweis auf BibleProject
+  const x=bpOf(r);if(!x)return '';
+  const a=(href,b,tip)=>`<a class="bp-a" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(tip)}">${esc(b)}</a>`;
+  return `<div class="bp-acts">${EMBED?'':x.vids.map(([id,name])=>a(ytUrl(id),name.replace(/^Buchvideo:\s*/,'Video: ').replace(/^Übersicht:\s*/,'Video: '),'Video von BibleProject – Deutsch, öffnet sich auf YouTube')).join('')}`+
+    (x.poster?(EMBED?`<button class="bp-a" type="button" data-view="poster" title="Gross ansehen; das Poster lädt von bibleproject.com (mehrere Megabyte)">Poster (englisch)</button>`:a(x.poster,'Poster (englisch)','öffnet sich bei bibleproject.com')):'')+
+    a(BP.poster_de,'Poster auf Deutsch','bei BibleProject – Deutsch zum Herunterladen')+`</div>`+
+    `<p class="note bp-n">Videos von <a href="${BP.link_de}" target="_blank" rel="noopener">BibleProject – Deutsch</a> (bibleproject.visiomedia.org), Poster von <a href="${BP.link_en}" target="_blank" rel="noopener">BibleProject</a>. BibleProject ist Urheber und Eigentümer dieser Inhalte; mehr davon auf bibleproject.com.</p>`;
+}
+// ---------------------------------------------------------------- Bildtafel der Buchgruppe: je Buch das erste gemalte Feld seines
+// Bildes, mit dem Namen. Eigene Bilder (höhere Ebenen zeigen die Bilder der Ebene darunter); Bücher ohne gemaltes Bild stehen als Namensfeld da.
+function tafelHtml(r){
+  const ks=children(r),ps=ks.map(thumb);if(ks.length<2||!ps.some(Boolean))return '';
+  return `<div class="pic-w"><div class="tafel" data-n="${ks.length}" role="group" aria-label="Die Bücher dieser Gruppe in Bildern">${ks.map((k,i)=>
+    `<a class="tf${ps[i]?'':' nopic'}" href="${href(k)}" data-to="${href(k)}">${ps[i]||''}<span>${esc(title(k))}</span></a>`).join('')}</div></div>`;
+}
 function content(r,V){
   const o=ov(),b=r.lv>=3?bk(r):{},pics=pictures(r),sum=summary(r),line=r.lv<6?keyLine(r):'';
-  const ids=r.lv>=5?r.sec.ids:[],mine=x=>ids.includes(x.subject);
+  const ids=r.lv>=5?r.sec.ids:r.lv===4?unitIds(r.book,r.ch):[],mine=x=>ids.includes(x.subject);
   const fig=pic=>`<div class="pic" role="img" aria-label="${esc(pic.alt)}">${pic.svg}</div>`;
   const tilesAll=pics.reduce((a,pic)=>a+((String(pic.svg).match(/class="ill-tile"/g)||[]).length||1),0);   // Bildfelder aller Bilder der Ebene
-  let brief;
+  let brief,main='';
   if(r.lv===6)brief=V.verse;
   else{
-    const tx=(line?`<p class="lead">${rich(line)}</p>`:'')+(r.lv===0?chipsHtml():'');
-    brief=(pics[0]?`<div class="pic-w" data-n="${tilesAll}">${fig(pics[0])}</div>`:'')+(tx?`<div class="brief-t">${tx}</div>`:'');
-    if(!pics[0]&&!line)brief=`<p class="empty">Für diese Ebene gibt es noch keine Zusammenfassung.</p>`+brief;
+    const tx=(line?`<p class="lead">${rich(line)}</p>`:'')+(r.lv===0?chipsHtml():'')+bpNote(r);
+    // Hauptbild der Ebene: Testament und Buch das Video von BibleProject (neben der App), Buchgruppe die Bildtafel ihrer Bücher,
+    // Abschnitt das Merkbild; sonst das eigene Bild. Was dadurch weicht, steht unter «Vertiefen › Bilder».
+    main=bpMain(r)||(r.lv===2?tafelHtml(r):'')||(r.lv===5?merkHtml(r):'');
+    const own=!main&&pics[0]?`<div class="pic-w own" data-n="${tilesAll}"><button class="big" type="button" data-view="pic" title="Gross ansehen" aria-label="Bild gross ansehen">${BIG}</button>${fig(pics[0])}</div>`:'';
+    brief=r.lv===5?(tx?`<div class="brief-t">${tx}</div>`:'')+main:(main||own)+(tx?`<div class="brief-t">${tx}</div>`:'');
+    if(!main&&!pics[0]&&!line)brief=`<p class="empty">Für diese Ebene gibt es noch keine Zusammenfassung.</p>`+brief;
   }
   const rows=[],add=(k,h,html)=>{if(html)rows.push([k,h,html]);};
   let first='';   // Zeile, die offen steht
   // Hintergrund der Ebene (im Vers: was zu diesem Vers gehört)
   const bg=r.lv<=3?(o.bg||[]).filter(x=>x.scope===['bible','testament','book_group','book'][r.lv]&&(r.lv===0||[0,x.testament===r.t,x.group===r.g,x.book===r.book][r.lv])):
-    (b.bg||[]).filter(x=>r.lv===4?x.chapter===`${r.book}.${r.ch}`:x.section===r.sec.id&&(r.lv===5||x.chapter===`${r.book}.${r.c}`&&x.from<=r.v&&x.to>=r.v&&!x.wide));
+    (b.bg||[]).filter(x=>r.lv===4?x.chapter===`${r.book}.${r.ch}`:(r.lv===5?x.subject===r.sec.id:x.section===r.sec.unit.id)&&(r.lv===5||x.chapter===`${r.book}.${r.c}`&&x.from<=r.v&&x.to>=r.v&&!x.wide));
   const umfeld=bg.map(x=>open(x.topic+(r.lv>=4&&x.ref_de?` (${x.ref_de})`:''),x.text,
     [x.uncertain&&'Unsicher: '+x.uncertain,(x.sources||[]).length&&'Quellen: '+x.sources.join('; ')].filter(Boolean).join(' '))).join('');
   if(r.lv===6){
@@ -1404,7 +1611,7 @@ function content(r,V){
   }else{
     if(sum&&plain(sum).trim()!==plain(line).trim()){add('sum','Zusammenfassung',paras(sum));if(plain(sum).length<=400)first='sum';}
     const core=coreOf(r)||{};
-    if(r.lv===5){const f=(b.findings||[]).filter(mine);add('auf','Was auffällt',f.length?`<ol>${f.map(x=>`<li>${rich(x.claim)}</li>`).join('')}</ol>`:'');}
+    if(r.lv===4||r.lv===5){const f=(b.findings||[]).filter(mine);add('auf','Was auffällt',f.length?`<ol>${f.map(x=>`<li>${rich(x.claim)}</li>`).join('')}</ol>`:'');}
     add('wozu','Wozu geschrieben',core.purpose?paras(core.purpose):'');
     add('worum','Worum es geht',core.moments&&core.moments.length?`<ul>${core.moments.map(m=>`<li>${rich(m.text)} ${refLink(m.ref)}</li>`).join('')}</ul>`:'');
     add('gliederung','Gliederung',kidsHtml(r));
@@ -1414,7 +1621,7 @@ function content(r,V){
         `<li><b>${esc(s.name)}</b><span class="when">${esc(s.date)}</span><span>${esc(s.text)}</span></li>`).join('')}</ol>`:'');
     }
     add('umfeld','Umfeld damals',umfeld);
-    if(r.lv===5){   // Deutungen mit Einwänden, dazu offene Fragen der Forschung
+    if(r.lv===4||r.lv===5){   // Deutungen mit Einwänden, dazu offene Fragen der Forschung
       const it=(b.interpretations||[]).filter(mine),qs=(b.questions||[]).filter(mine);
       add('deut','Wie man es verstehen kann',it.map(x=>`<p>${rich(x.claim)}</p>`+fold('Einwände und Grenzen',((x.counter||[]).length?`<ul>${x.counter.map(c=>`<li>${rich(c)}</li>`).join('')}</ul>`:'')+
         (x.caveat?`<p class="note">${rich(x.caveat)}</p>`:''))).join('')+(qs.length?`<div class="open"><h3>Offene Fragen</h3>${qs.map(x=>item(x.q,x.finding||'')).join('')}</div>`:''));
@@ -1435,14 +1642,14 @@ function content(r,V){
     // Kapitel und Abschnitt: Karte mit den Orten dieser Verse, Werke der Kunst
     if(r.lv===4||r.lv===5){add('karte','Karte',placesMap(r));add('kunst','Kunst',artHtml(r));}
     // Video: Übersicht je Testament, Buchvideo(s) je Buch
-    const vids=r.lv===1?VIDEOS.testaments[r.t]:r.lv===3?VIDEOS.books[r.book]:null;
+    const vids=r.lv===0?[...(VIDEOS.testaments.OT||[]),...(VIDEOS.testaments.NT||[])]:null;   // Bibel: die Übersichten beider Testamente; Testament und Buch tragen ihr Video im Steckbrief
     if(vids&&vids.length&&!EMBED)add('video','Video',`<ul>${vids.map(([id,name])=>`<li><a href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">${esc(name)}</a></li>`).join('')}</ul>`+
-      `<p class="note">Videos von BibleProject – Deutsch; sie öffnen sich auf YouTube.</p>`);
+      `<p class="note">Videos von <a href="${BP.link_de}" target="_blank" rel="noopener">BibleProject – Deutsch</a> (bibleproject.visiomedia.org); sie öffnen sich auf YouTube. BibleProject ist Urheber und Eigentümer dieser Inhalte.</p>`);
     else if(vids&&vids.length)add('video','Video',vids.map(([id,name])=>`<figure class="vid"><button class="play" type="button" data-yt="${esc(id)}" data-name="${esc(name)}" aria-label="Video abspielen: ${esc(name)}"><img src="https://i.ytimg.com/vi/${encodeURIComponent(id)}/maxresdefault.jpg" alt="" loading="lazy" referrerpolicy="no-referrer"><i></i></button>`+
-      `<figcaption>${esc(name)}</figcaption></figure>`).join('')+`<p class="note">Videos und Vorschaubilder von BibleProject – Deutsch auf YouTube.</p>`);
+      `<figcaption>${esc(name)}</figcaption></figure>`).join('')+`<p class="note">Videos und Vorschaubilder von <a href="${BP.link_de}" target="_blank" rel="noopener">BibleProject – Deutsch</a> (bibleproject.visiomedia.org) auf YouTube. BibleProject ist Urheber und Eigentümer dieser Inhalte.</p>`);
     // Bilder: alle Bilder der Ebene (der Steckbrief zeigt nur das erste) und was auf ihnen zu sehen ist
     const panels=pics.flatMap(pic=>pic.panels||[]);
-    if(pics.length>1||panels.length||tilesAll>1)add('bilder','Bilder',pics.map(fig).join('')+
+    if(pics.length&&(main||pics.length>1||panels.length||tilesAll>1))add('bilder','Bilder',pics.map(fig).join('')+
       (panels.length?`<div class="open"><h3>Im Bild</h3><ol>${panels.map(p=>`<li>${rich(p.action)} ${p.ref?refLink(p.ref):''}</li>`).join('')}</ol></div>`:''));
   }
   const u=rows.map(([k,h,html])=>row(k,h,html,k===first||rows.length===1,'deep-u')).join('');   // eine einzige Zeile steht gleich offen
@@ -1549,6 +1756,20 @@ function drawSheet(){
     `<p class="strip-l">Lage in der ganzen Bibel${cur.lv?': '+esc(g.length===1?g[0].de:title(chain(cur)[1])):', von 1. Mose bis Offenbarung'}</p>${diceEntry()}`+
     `<p class="note sh-n">Zwei Finger auseinander taucht ein, zusammen taucht auf. Seitwärts wischen geht weiter und zurück.</p>${keptNote()}</div>`;
 }
+// Gross ansehen: Bild, Merkbild oder Poster über das ganze Fenster. Das Poster lädt erst jetzt, vom Server von BibleProject.
+const view=$('#view');
+function openView(kind){
+  const r=cur,x=bpOf(r);let html='';
+  if(kind==='merk')html=`<div class="vw-doc"><h2>${esc(title(r))}</h2>${merkHtml(r,true)}</div>`;
+  else if(kind==='pic')html=`<div class="vw-pic">${pictures(r).map(p=>`<div class="pic" role="img" aria-label="${esc(p.alt)}">${p.svg}</div>`).join('')}</div>`;
+  else if(kind==='poster'&&x&&x.poster)html=`<figure class="vw-img"><img src="${esc(x.poster)}" alt="Poster von BibleProject zu: ${esc(title(r))} (englisch)" referrerpolicy="no-referrer">`+
+    `<figcaption>Poster von <a href="${BP.link_en}" target="_blank" rel="noopener">BibleProject</a> (englisch), geladen von bibleproject.com. BibleProject ist Urheber und Eigentümer dieses Inhalts; mehr davon auf bibleproject.com. Antippen vergrössert.</figcaption></figure>`;
+  if(!html)return;
+  view.innerHTML=figFix(`<button class="vw-x" type="button" aria-label="Schliessen">${ICON.x}</button>`+html);
+  if(kind==='pic')trimBands(view);
+  view.showModal();$('.vw-x',view).focus();
+}
+view.addEventListener('close',()=>{view.innerHTML='';});
 const sheet=$('#sheet');
 function openSheet(kind){
   sheetKind=kind||'where';sheet.innerHTML='';drawSheet();if(!sheet.open)sheet.showModal();
@@ -1637,21 +1858,19 @@ function chunkSpans(text,max=280){const spans=sentenceSpans(text).flatMap(sp=>sp
 function raUnits(){
   const verses=(book,secs,sel)=>{const text=((PACK['l/de/'+book]||{}).layer||{}).text;if(!text)return [];
     const B=BOOK[book],name=spokenName(B.de),out=[];let ch=reading?0:-1;
-    for(const s of secs){const parts=partsOf(s);
+    for(const s of secs){
       for(const k of versesOf(s)){const h=[];
-        if(reading&&k.c!==ch){ch=k.c;if(B.chapters>1)h.push(`${name} ${ch}`);}
-        const p=parts.find(p=>p.c0===k.c&&p.v0===k.v),start=k.c===s.c0&&k.v===s.v0;
-        if(start&&(!reading||!parts.length))h.push(spokenRefs(s.title));   // Abschnitt: sein Titel zuerst; im Lesen stehen nur die Zwischentitel da
-        if(p)h.push(spokenRefs(p.t));
+        if(k.c!==ch&&(reading||cur.lv===4)){ch=k.c;if(B.chapters>1)h.push(`${name} ${ch}`);}   // im Lesen und im Kapitel: zuerst das Kapitel nennen
+        if(k.c===s.c0&&k.v===s.v0)h.push(spokenRefs(s.title));   // jeder Abschnitt beginnt mit seinem Titel
         out.push({h,t:text[`${book}.${k.c}.${k.v}`]||'',sel:sel(s,k),label:`${B.de} ${k.c},${k.v}`,c:k.c,v:k.v});}}
     return out;};
   if(reading)return RD.book?verses(RD.book,SECS.filter(s=>s.book===RD.book),(s,k)=>`#reader .rv[data-v="${k.c}.${k.v}"]`):[];
   const r=cur;
-  if(r.lv===5)return verses(r.book,[r.sec],(s,k)=>`.read .v[data-key="${href(verseRoute(s,k))}"]`);
+  if(r.lv===5||r.lv===4&&hasText(r.book,r.ch))return verses(r.book,r.lv===4?secsOf(r.book,r.ch):[r.sec],(s,k)=>`.read .v[data-key="${href(verseRoute(s,k))}"]`);
   if(r.lv===6){const t=(layer(r).text||{})[`${r.book}.${r.c}.${r.v}`];return t?[{h:[spokenTitle(r)],t,label:title(r)}]:[];}
   const sum=summary(r);return sum?[{h:[spokenTitle(r)],t:spokenRefs(sum.replace(/\s*\n+\s*/g,' ')),label:title(r)}]:[];
 }
-const RA={on:false,playing:false,first:false,units:[],i:0,at:0,end:0,chunks:[],ci:0,tok:0,key:''};
+const RA={on:false,playing:false,first:false,units:[],i:0,at:0,end:0,chunks:[],ci:0,tok:0,key:'',carry:''};
 function raButtons(){
   const play=RA.on&&RA.playing,p=$('#player');
   document.querySelectorAll('[data-say]').forEach(b=>{b.innerHTML=play?ICON.pause:ICON.play;b.classList.toggle('on',RA.on);b.setAttribute('aria-label',play?'Vorlesen anhalten':'Vorlesen');});
@@ -1668,7 +1887,7 @@ function raShow(i){   // die Einheit, die gerade gelesen wird: im Spieler nennen
 // Ein Durchgang: alle Einheiten bis zum nächsten Titel (höchstens rund 1500 Zeichen) als ein Text, damit die Satzmelodie über
 // Versgrenzen läuft; jeder Sprechabschnitt weiss, in welchem Vers er beginnt.
 function raLoad(){
-  const U=RA.units;if(RA.i>=U.length){raEnd();return;}
+  const U=RA.units;if(RA.i>=U.length){raAdvance();return;}
   let text='',k=RA.i;const marks=[];
   while(k<U.length){const u=U[k];if(k>RA.i&&(u.h.length||text.length>1500))break;marks.push([text.length+(text?1:0),k]);text+=(text?' ':'')+u.t;k++;}
   const parts=U[RA.i].h.flatMap(t=>[{pause:450},{t,title:true},{pause:600}]);
@@ -1688,6 +1907,22 @@ function raSpeak(){
   u.onend=done;u.onerror=done;synth.speak(u);
 }
 function raEnd(){RA.playing=false;RA.tok++;try{synth.cancel();}catch(e){}raButtons();$('.pl-l').textContent='Ende des Textes';document.querySelectorAll('.say-on').forEach(e=>e.classList.remove('say-on'));}
+// Vorlesen läuft weiter, wie «Weiter»: am Ende der Ebene folgt die nächste auf derselben Flughöhe (Kapitel nach Kapitel, Abschnitt
+// nach Abschnitt, Buch nach Buch; im Lesen das nächste Buch mit Bibeltext). Die Seite geht mit. Erst wo nichts mehr folgt, ist Schluss.
+function raNext(){
+  if(reading){const nb=RD.book&&NAV.books.slice(BOOK[RD.book].i+1).find(b=>hasText(b.code));return nb?{lv:3,book:nb.code}:null;}
+  return cur.lv?sibling(cur,1):null;
+}
+function raAdvance(){
+  const to=raNext();if(!to){raEnd();return;}
+  RA.carry=reading?'read:'+to.book:href(to);RA.tok++;goTo(to);
+}
+function raResume(){   // nach dem Wechsel: sobald der Text der neuen Ebene da ist, liest es dort von vorn
+  const want=reading?'read:'+RD.book:href(cur);if(RA.carry!==want)return;
+  const units=raUnits().filter(u=>u.t);
+  if(!units.length){if(need(cur).some(n=>pending[n])||reading&&pending['l/de/'+RD.book])return;RA.carry='';raEnd();return;}
+  Object.assign(RA,{units,i:0,at:-1,chunks:[],ci:0,key:want,carry:'',playing:true,first:false});raLoad();
+}
 function raStart(){
   if(!canSay){say('Dieser Browser kann nicht vorlesen.');return;}
   const units=raUnits().filter(u=>u.t);
@@ -1697,11 +1932,11 @@ function raStart(){
   if(reading&&RD.pos){i=Math.max(0,units.findIndex(u=>u.c===RD.pos.c&&u.v===RD.pos.v));   // mitten im Text: zuerst die Stelle nennen
     if(!units[i].h.length)units[i]={...units[i],h:[`${spokenName(BOOK[RD.book].de)} ${units[i].c}, ${units[i].v}`]};}
   speakDone();
-  Object.assign(RA,{on:true,playing:true,first:true,units,i,at:-1,chunks:[],ci:0,key:reading?'read:'+RD.book:href(cur)});
+  Object.assign(RA,{on:true,playing:true,first:true,units,i,at:-1,chunks:[],ci:0,carry:'',key:reading?'read:'+RD.book:href(cur)});
   document.documentElement.dataset.ra='';$('#player').hidden=false;raLoad();
 }
 function raClose(){
-  RA.on=false;RA.playing=false;RA.tok++;try{synth.cancel();}catch(e){}
+  RA.on=false;RA.playing=false;RA.carry='';RA.tok++;try{synth.cancel();}catch(e){}
   $('#player').hidden=true;delete document.documentElement.dataset.ra;
   document.querySelectorAll('.say-on').forEach(e=>e.classList.remove('say-on'));raButtons();
 }
@@ -1770,10 +2005,10 @@ function readerHtml(book,text){
   if(!hasText(book))return html+`<p class="empty">Für dieses Buch ist der Bibeltext noch nicht eingebunden.</p>${withText()}</article>`;
   if(!text)return html+`<p class="empty">Text wird geladen …</p></article>`;
   let ch=0,open=false;const shut=()=>{if(open){html+='</p>';open=false;}};
-  for(const s of SECS.filter(s=>s.book===book)){const parts=partsOf(s);
+  for(const s of SECS.filter(s=>s.book===book)){
     for(const k of versesOf(s)){
       if(k.c!==ch){shut();ch=k.c;html+=`<h2 class="rd-ch" id="rd-c${ch}">${B.chapters>1?'Kapitel '+ch:''}</h2>`;}
-      const p=parts.find(p=>p.c0===k.c&&p.v0===k.v),head=p?p.t:!parts.length&&k.c===s.c0&&k.v===s.v0?s.title:'';
+      const head=k.c===s.c0&&k.v===s.v0?s.title:'';
       if(head){shut();html+=`<h3 class="rd-part">${esc(head)}</h3>`;}
       if(!open){html+='<p>';open=true;}
       html+=`<span class="rv" data-v="${k.c}.${k.v}"><sup>${k.v}</sup>${esc(text[`${book}.${k.c}.${k.v}`]||'…')}</span> `;
@@ -1816,14 +2051,14 @@ function paintReader(){
   if(book&&hasText(book))load('l/de/'+book);
   const text=book&&((PACK['l/de/'+book]||{}).layer||{}).text,key=(book||href(cur))+'|'+(text?1:0);
   if(RD.key!==key){
-    if(RA.on&&RA.key!=='read:'+book)raClose();
+    if(RA.on&&RA.key!=='read:'+book&&RA.carry!=='read:'+book)raClose();
     rdEl.innerHTML=readerHtml(book,text);RD.key=key;RD.book=book;RD.vs=null;RD.pos=null;RD.anchor=null;
     $('#where').textContent=book?BOOK[book].de:title(cur);
     if(!text||!RD.goal){rdHold=performance.now()+900;scrollTo(0,0);}
   }
   if(RD.goal&&text){const g=RD.goal;RD.goal=null;rdGoto(g);
     if(document.fonts&&document.fonts.status!=='loaded')document.fonts.ready.then(()=>{if(reading&&!RD.moved)rdGoto(g);});}   // lädt die Schrift erst jetzt, verschiebt sich der Text: noch einmal an die Stelle
-  rdTrack();raButtons();keepPos();
+  rdTrack();raButtons();keepPos();if(RA.on&&RA.carry)raResume();
   document.title=`${book?BOOK[book].de:title(cur)} · Atmo Bible`;
 }
 function leaveRoute(){   // wohin es beim Verlassen geht: dieselbe Flughöhe wie vorher, an der Stelle, bis zu der man gelesen hat
@@ -1866,7 +2101,7 @@ function setFull(on){   // Vollbild an oder aus: nur das Attribut wechseln, die 
 const pathCut=()=>{const p=$('#path');p.classList.toggle('cut',p.scrollLeft>1);};
 $('#path').addEventListener('scroll',pathCut,{passive:true});addEventListener('resize',pathCut);
 // ▷ neben dem Titel: nur wo es etwas vorzulesen gibt (Zusammenfassung der Ebene, ab Abschnitt der Bibeltext)
-const sayBtn=r=>canSay&&(r.lv>=5?hasText(r.book):!!summary(r))?`<button class="say" type="button" data-say="1" title="Vorlesen (Taste V)" aria-label="Vorlesen">${ICON.play}</button>`:'';
+const sayBtn=r=>canSay&&(r.lv>=5?hasText(r.book):r.lv===4&&hasText(r.book,r.ch)||!!summary(r))?`<button class="say" type="button" data-say="1" title="Vorlesen (Taste V)" aria-label="Vorlesen">${ICON.play}</button>`:'';
 function paint(){if(reading)paintReader();else paintZoom();}
 function paintZoom(){
   const r=cur,stage=$('#stage'),root=document.documentElement;
@@ -1877,11 +2112,11 @@ function paintZoom(){
   $('#path').scrollLeft=1e6;pathCut();   // schmale Fenster: das Ende des Pfads (hier bin ich) bleibt sichtbar, der Anfang läuft weich aus
   // Neuzeichnen nach dem Laden eines Pakets: Leseposition und offene Zeilen der Vertiefung halten
   const again=painted===href(r),kept=again&&$('.info')?$('.info').scrollTop:0,wasOpen=again?[...stage.querySelectorAll('details.row[open]')].map(d=>d.dataset.row):[];
-  if(!again){deep=false;deepTab='u';full=false;visit(r);keepTrail(r);if(RA.on)raClose();if(sheet.open&&sheetKind==='deep')closeSheet();}   // jede Ebene beginnt ruhig: Steckbrief, Vertiefung zu, erster Reiter
+  if(!again){deep=false;deepTab='u';full=false;visit(r);keepTrail(r);if(RA.on&&RA.carry!==href(r))raClose();if(sheet.open&&sheetKind==='deep')closeSheet();}   // jede Ebene beginnt ruhig: Steckbrief, Vertiefung zu, erster Reiter
   const V=r.lv===6?verseParts(r):null,C=content(r,V),up=parent(r);
   DEEP={u:C.u,w:C.w};
   const hasDeep=!!(C.u||C.w),open=deep&&hasDeep&&wide.matches;
-  const text=r.lv>=5;   // ab Abschnitt: kein Griff und kein Vollbild, Bibeltext und Erklärung stehen immer nebeneinander
+  const text=r.lv>=5||r.lv===4&&hasText(r.book,r.ch);   // Kapitel mit Bibeltext und ab Abschnitt: kein Griff und kein Vollbild, Bibeltext und Erklärung stehen immer nebeneinander
   root.toggleAttribute('data-deep',open);
   root.toggleAttribute('data-full',full&&!text&&open);
   const grip=text?'':`<button class="grip" type="button">`+
@@ -1899,7 +2134,7 @@ function paintZoom(){
   const pill=hasDeep?`<button class="deepen" type="button" aria-expanded="${open||!wide.matches&&sheet.open&&sheetKind==='deep'}"${wide.matches?' aria-controls="deep"':' aria-haspopup="dialog"'} title="Vertiefen: verstehen und weiterdenken">Vertiefen${ICON.chev}</button>`:'';
   stage.innerHTML=figFix((up?`<div class="ring">${ringH}`:'')+`<article class="frame"><header class="head"><div class="h-row"><h1 tabindex="-1"${hSize(title(r))}>${esc(title(r))}</h1>${sayBtn(r)}</div>`+
     `<p class="sub"><b>${KIND[r.lv]}</b>${subline(r)?`<span>${esc(subline(r))}</span>`:''}${pill}</p></header>`+
-    `<div class="panes${text?' text':''}">${wide.matches||r.lv!==5?info+dn:dn+info}</div></article>`+(up?'</div>':''));   // schmal im Abschnitt: der Bibeltext zuerst
+    `<div class="panes${text?' text':''}">${wide.matches||!text||r.lv===6?info+dn:dn+info}</div></article>`+(up?'</div>':''));   // schmal im Abschnitt: der Bibeltext zuerst
   if($('.grip'))gripText($('.grip'));
   wasOpen.forEach(k=>{const d=stage.querySelector(`details.row[data-row="${k}"]`);if(d)d.open=true;});
   if(again&&$('.info'))$('.info').scrollTop=kept;
@@ -1907,7 +2142,7 @@ function paintZoom(){
   if(open)shown($('#deep'));
   linkHints(stage,r);
   trimBands(stage);capPic();
-  fit();raButtons();
+  fit();raButtons();if(RA.on&&RA.carry)raResume();
   railAt=extent(r);peek=false;const sel=$('#rail .sel'),first=!sel.dataset.on;
   sel.classList.remove('fast');
   if(first)sel.style.transition='none';   // beim ersten Zeichnen steht der Rahmen gleich richtig, erst danach wandert er
@@ -2080,7 +2315,7 @@ function mark(key,spanOf){
   if(spanOf){const [a,z]=spanOf.split('-').map(x=>x.split('.').map(Number)),n=(c,v)=>c*1000+v;
     document.querySelectorAll('.down .v').forEach(v=>{const p=parse(v.dataset.key);if(n(p.c,p.v)>=n(...a)&&n(p.c,p.v)<=n(...z))v.classList.add('hl');});}
   else document.querySelectorAll(`.down [data-key="${CSS.escape(key)}"]`).forEach(x=>x.classList.add('hl'));
-  document.querySelectorAll(`.info .kid[data-to="${CSS.escape(key)}"]`).forEach(x=>x.classList.add('hl'));
+  document.querySelectorAll(`.info .kid[data-to="${CSS.escape(key)}"],.info .tf[data-to="${CSS.escape(key)}"]`).forEach(x=>x.classList.add('hl'));
 }
 document.addEventListener('pointerover',e=>{
   if(e.pointerType==='touch')return;
@@ -2095,6 +2330,10 @@ document.addEventListener('pointerover',e=>{
   peek=!!box;railAt=extent(box?parse(box.dataset.key||box.dataset.to||box.dataset.hint):cur);
   $('#rail .sel').classList.add('fast');placeSel();
 });
+document.addEventListener('pointerover',e=>{   // Merkbild: ein Glied zeigt seine Verse im Text
+  if(e.pointerType==='touch')return;const n=e.target.closest&&e.target.closest('.info .mk-n[data-span]');
+  if(n&&!e.target.closest('a'))mark('merk',n.dataset.span);
+});
 document.addEventListener('click',e=>{
   const on=s=>e.target.closest(s);
   const md=on('.md');
@@ -2108,9 +2347,15 @@ document.addEventListener('click',e=>{
   if(reading&&coarse.matches&&on('#reader')&&!on('a,button')&&!String(getSelection()).trim()){document.documentElement.toggleAttribute('data-calm');return;}
   if(on('.grip')){setFull(!full);return;}
   const v=on('.play');
+  if(v&&v.closest('.bp-more')){const m=$('.bp>.vid');   // weiterer Teil: spielt im grossen Feld
+    m.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.dataset.yt)}?autoplay=1&rel=0&hl=de" title="${esc(v.dataset.name)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe><figcaption>${esc(v.dataset.name)}</figcaption>`;return;}
   if(v){v.outerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v.dataset.yt)}?autoplay=1&rel=0&hl=de" title="${esc(v.dataset.name)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>`;return;}
   if(on('.deepen')){setDeep(wide.matches?!deep:!(sheet.open&&sheetKind==='deep'));return;}
   if(on('.pic-all')){openRow('bilder');return;}
+  const vw=on('[data-view]');
+  if(vw){openView(vw.dataset.view);return;}
+  if(on('.vw-x')||e.target===view){view.close();return;}
+  if(on('.vw-img img')){on('.vw-img').classList.toggle('zoom');return;}
   const t=on('.tab');
   if(t){pickTab(t.dataset.tab,t.closest('.deep,.sh-deep'));return;}
   if(on('.dice')){dice();return;}

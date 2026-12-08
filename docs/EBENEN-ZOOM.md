@@ -1,6 +1,6 @@
 # Ebenen-Zoom «Eintauchen»: von der Flughöhe bis zum Wort
 
-Stand 2026-12-07 (dritte Fassung, nach Andis Antworten zur zweiten Vorschau). Branch `ui-zoom-eintauchen`, aufgebaut auf Lionel
+Stand 2026-12-08 (vierte Fassung, nach Andis Rückmeldung zur dritten Vorschau). Branch `ui-zoom-eintauchen`, aufgebaut auf Lionel
 Eisenhuts Branch `ui-level-zoom` (Commit `3c743ebaa`). Prototyp neben der App, nicht in `main`. Fachlich und mit Leserinnen
 und Lesern nicht geprüft.
 
@@ -47,8 +47,49 @@ Stelle (Regel 16). Der Stand heisst «besucht» und steht erst da, wenn es etwas
 Spalte zeigt von sich aus nur noch ein Bild und einen Satz; alles Weitere steht unter «Vertiefen» am Titel, wie in der App
 (neue Regel 19; Regeln 4, 10, 12, 15 und 18 angepasst; Entscheide 45 bis 60).
 
+Rückmeldung von Andi Neck am 2026-12-07 (abends) zur dritten Vorschau (wörtlich, in ihrer Reihenfolge):
+
+- «Lionel hat ja auch schon das Bible Project mit integriert. Bitte prüft nochmals, wie die Lizenzbedingungen sind, weil wenn
+  wir dies machen dürfen, mit natürlich irgendwo auch Attributierung, dass das von Bible Project ist, das möchten wir auf jeden
+  Fall, dann würde ich gerne weniger Bilder selber generieren und das von Bible Project übernehmen. Wir haben ja bei Bible
+  Project die Bibel grundsätzlich gut zusammengefasst, dann die Testamente, alt und neu, und dann, so wie ich das sehe, jedes
+  einzelne Buch, und das auf Deutsch und auf Englisch, einmal als Video und einmal als Poster. Bitte bezieh dich auf den
+  jeweiligen Ebenen oder binde das von Bible Project ein.»
+- «Bei den Buchgruppen erzeuge bitte selber Bilder nach unserem Muster, wie wir es bereits gemacht haben. Du kannst dich sonst
+  auch gerne von Bible Project inspirieren lassen und etwas in diesem Stil generieren lassen.»
+- «Und auf Abschnittebene, dort denke ich, würde ich grundsätzlich auf diese gemalten Bilder komplett verzichten. Was ich
+  allerdings einmal mehr noch spannend fände, ist zur Unterstützung das ganze Einprägen von dem Gelesenen, dass man mehr mit
+  strukturellen Inhalten arbeitet. Die strukturellen Inhalte müssen dann auch nicht viel Bilder enthalten, sondern können gut
+  als Vektorgrafiken mit Text umgesetzt werden, so dass es auch super einfach ist, das Ganze zu übersetzen. Der Fokus ist
+  wirklich, sich das Gelesene einzuprägen auf einer höheren Ebene mit wenig Worten, mit den prägnanten Worten, die genau diesen
+  Abschnitt ausmachen und das eben visuell so angeordnet, dass es optimal zum Inhalt passt. Strukturanalysen haben wir ja
+  bereits gemacht.»
+- «Dann bin ich froh, wenn du auch nochmals auf den unterschiedlichen Ebenen schaust, dass die Lesbarkeit durchgängig gegeben
+  ist. Das heißt, wenn ich beispielsweise auf Kapitelebene bin, dann möchte ich gerne vom einen Kapitel ins nächste gehen und
+  weiterlesen. Das heißt, ich brauche Navigationsmöglichkeiten oder Scrollen, so wie das früher einmal war. Und auch vom Reader
+  her soll es dann weitergehen, wenn ich mir was vorlesen lasse. Das soll auch auf allen Ebenen möglich sein.»
+- «Zu guter Letzt bitte nochmals auf den einzelnen Ebenen schauen, dass wir das Ganze grafisch gut eingebettet haben.
+  Beispielsweise dürfen diese Bilder vom Bible Project nicht zu klein sein und müssen natürlich auf den ganzen Bildschirm
+  vergrößert werden können. So dass wir mit dem Platz gut umgehen.»
+- «Was mir noch aufgefallen ist, bei den einzelnen Abschnitten hast du jeweils immer nur einen aufgezählt oder aufgelistet.
+  Obwohl es mehrere Abschnitte gibt. Dies bitte gleich mitkorrigieren.»
+- «Bitte zieh durch und protokolliere deine Entscheidungen.»
+
+Daraus folgt für die vierte Fassung (Regeln 20 bis 24 neu; 13, 15, 17 und 19 angepasst; Entscheide 61 bis 84):
+
+- Die Ebene «Abschnitt» sind jetzt die 549 Abschnitte der Kernanalyse; vorher stand dort die grössere Einheit (meist das ganze
+  Kapitel), darum war je Kapitel nur einer aufgelistet (Regel 20).
+- Das Kapitel ist eine Leseebene: der ganze Bibeltext mit den Titeln seiner Abschnitte, am Ende «Weiter» ins nächste Kapitel.
+  Vorlesen läuft auf jeder Ebene von selbst weiter (Regeln 20 und 17).
+- Der Abschnitt hat kein gemaltes Bild mehr, sondern ein Merkbild aus seiner Strukturanalyse: echter Text in einer Form, die
+  zum Aufbau passt (Regel 21).
+- Testament und Buch zeigen Video und Poster von BibleProject, eingebettet bzw. vom Server von BibleProject, mit Hinweis
+  (Regel 22; Lizenz unten). Die Buchgruppe zeigt eine Bildtafel aus den Bildern ihrer Bücher (Regel 23); **neu gemalte
+  Gruppenbilder gibt es noch nicht** (Grenzen).
+- Bild, Merkbild und Poster lassen sich über das ganze Fenster ansehen (Regel 24).
+
 Alle Entscheide unten hat Claude selbständig getroffen. Sie sind von Andi **nicht bestätigt** und gelten nur für diesen
-Branch; bestätigt sind die drei Antworten oben.
+Branch; bestätigt sind die drei Antworten vom 2026-12-07.
 
 ## Leitidee: Flughöhe
 
@@ -125,7 +166,7 @@ Allgemeine Regeln, nicht Einzelfälle ([AGENTS.md](../AGENTS.md), Entscheid 2026
 12. **Der Pfad zeigt sein Ende.** Der Pfad oben zeigt immer sein Ende («hier bin ich») und läuft am Anfang weich aus, wenn
     er nicht ganz Platz hat. (Bis zur zweiten Fassung regelte dieser Punkt auch die Themen der Ebene in einer oder zwei
     Zeilen; mit Regel 19 gibt es dafür nur noch zwei Reiter.) *Prüfung: Pfad bei 1024 px.*
-13. **Jede Adresse führt irgendwohin.** `#/MRK/4/35` trifft keinen Abschnittsanfang und führt zum Vers; was es nicht gibt,
+13. **Jede Adresse führt irgendwohin.** `#/MRK/4/36` trifft keinen Abschnittsanfang und führt zum Vers; was es nicht gibt,
     führt zur nächsten Ebene darüber, die es gibt. *Prüfung: zwei Adressen.*
 14. **Angaben fremder Quellen bleiben, wie die Quelle sie gibt** (Werktitel, Zuschreibung, Datierung des Museums);
     Platzhalter ohne Aussage («Date unknown», «Unknown artist») entfallen. Was zum selben Teil des Texts gehört, steht unter
@@ -134,7 +175,8 @@ Allgemeine Regeln, nicht Einzelfälle ([AGENTS.md](../AGENTS.md), Entscheid 2026
     (`app/bible/template.html`); die Radien sind klein (Boxen 8 px). Flächen haben keinen Rand, Teile sind durch Abstand
     getrennt, nicht durch Trennlinien; was sich antippen lässt, zeigt es durch eine Fläche oder beim Zeigen. Eine Linie
     steht nur, wo sie etwas bedeutet: der Strich unter dem gewählten Reiter, die Achse des Höhenmessers, die Ecken der Bühne,
-    der Rahmen um das, was die Tastatur gerade gewählt hat. *Prüfung: höchstens ein sichtbarer Rand je Ansicht (Bibel, Buch,
+    der Rahmen um das, was die Tastatur gerade gewählt hat. Im Merkbild (Regel 21) sind Linien die Zeichnung selbst (Rahmen,
+    Ebenen, Gegenüber) und zählen wie in einem Bild nicht mit. *Prüfung: höchstens ein sichtbarer Rand je Ansicht (Bibel, Buch,
     Abschnitt, Vers, Vertiefen offen, schmal), im Lesen keiner; Flächen ohne Farbstich; der Kopf hat keine eigene Fläche.*
 16. **Lesen ohne Ablenkung, auf jeder Ebene.** Der Schalter oben («Entdecken | Lesen», Taste `L`) blendet alles aus ausser
     dem Bibeltext: das ganze Buch als ein Lauftext mit Kapiteln, Zwischentiteln und kleinen Versnummern, darüber nur die
@@ -164,20 +206,28 @@ Allgemeine Regeln, nicht Einzelfälle ([AGENTS.md](../AGENTS.md), Entscheid 2026
     Abschnitt Titel und Zusammenfassung der Ebene, im Abschnitt Titel und Bibeltext, im Vers der Vers; im «Lesen» der
     Bibeltext ab der Stelle oben im Bild bis zum Ende des Buchs, Kapitel und Zwischentitel werden angesagt. Der Vers, der
     gerade gelesen wird, ist markiert und bleibt im Bild. Der Spieler unten nennt die Stelle und hat Zurück, Pause, Weiter
-    (zum nächsten Zwischentitel), Tempo (0,85 bis 1,3) und Schliessen; ein Wechsel der Ebene beendet das Vorlesen. Im Vers
+    (zum nächsten Zwischentitel), Tempo (0,85 bis 1,3) und Schliessen. **Vorlesen läuft weiter, wie «Weiter»:** Am Ende der
+    Ebene folgt die nächste auf derselben Flughöhe (Kapitel nach Kapitel, Abschnitt nach Abschnitt, Vers nach Vers, Buch nach
+    Buch, über Buchgrenzen hinweg; im «Lesen» das nächste Buch mit Bibeltext); die Seite geht mit, der Spieler bleibt. Im
+    Kapitel wird der Bibeltext des Kapitels gelesen, mit Kapitel und Titeln der Abschnitte. Schluss ist erst, wo nichts mehr
+    folgt. Wechselt man selbst die Ebene, endet das Vorlesen. Im Vers
     lässt sich der Urtext anhören, als Ganzes und Wort für Wort (griechisch oder hebräisch; fehlt eine hebräische Stimme,
     liest eine deutsche die Umschrift, und die Seite sagt das). Stimme, Tempo, Aussprache und die Leseweise des Gottesnamens
     übernimmt die Seite aus den Einstellungen der App, wenn es sie auf dem Gerät gibt; eigene Einstellungen hat sie nicht.
     Es spricht die Sprachausgabe des Browsers mit den Stimmen des Geräts; kann der Browser nicht vorlesen, fehlen die Knöpfe.
     *Prüfung mit nachgestellter Sprachausgabe: Reihenfolge (Titel, dann Text), Sprache, Markierung, Pause, Ende; Wort und
-    Vers im Urtext. Nicht prüfbar so: Klang und echte Stimmen.*
+    Vers im Urtext; weiter vom Abschnitt in den nächsten und vom Kapitel ins nächste. Nicht prüfbar so: Klang und echte
+    Stimmen, und ob ein echtes Gerät die Sprachausgabe nach dem Wechsel ohne neue Berührung weiterlaufen lässt.*
 18. **Spiel heisst Instrument, nicht Belohnung.** Die Bühne hat vier Ecken in der Farbe der Ebene wie ein Sucher; nach jedem
     Wechsel stellen sie sich kurz neu ein. Der Höhenmesser nennt die Ebene als Zahl («5/7»), schmal steht sie in der Leiste
     unten. Dazu der Stand «besucht» (Regel 8), der Würfel «Irgendwo eintauchen» und das Blatt «Steuerung» (Knopf `?`) mit
     allen Tasten und Gesten. Kein Ton, keine Vibration. Mit «Bewegung reduzieren» stehen die Ecken still. *Prüfung: Zahl im
     Höhenmesser, Stand, Blatt «Steuerung».*
 19. **Ein Bild und ein Satz; alles Weitere unter «Vertiefen».** Die Ebene stellt sich links (schmal: oben) mit ihrem
-    Steckbrief vor: höchstens ein Bild und ein Satz, sonst nichts.
+    Steckbrief vor: höchstens ein Bild und ein Satz, sonst nichts. Welches Bild, hängt seit der vierten Fassung von der
+    Ebene ab: Bibel und Kapitel das eigene Bild, Testament und Buch das Video von BibleProject (Regel 22), Buchgruppe die
+    Bildtafel (Regel 23), Abschnitt das Merkbild (Regel 21; dort steht der Satz zuerst). Weicht das eigene Bild einem
+    anderen, steht es unter Vertiefen › Bilder. Der Satz darf mit einem Zitat enden, das selbst kein Satzzeichen trägt.
     - Der Satz ist die Kernaussage der Ebene aus der Kernanalyse ([VERDICHTUNG.md](VERDICHTUNG.md)); fehlt sie, der Anfang
       der Zusammenfassung in ganzen Sätzen: so viele, wie in rund 200 Zeichen Platz haben, mindestens einer. Nie ein
       abgeschnittener Satz; es zählt nur der erste Absatz bis zum ersten Zeilenwechsel (eine Aufzählung darunter gehört
@@ -220,6 +270,46 @@ Allgemeine Regeln, nicht Einzelfälle ([AGENTS.md](../AGENTS.md), Entscheid 2026
     Bilder gültig). Vertiefen: öffnen, Reiter, eine Zeile offen, Titel im Bild, Weiterdenken, `Esc`, nächste Ebene beginnt
     zu und mit «Verstehen», Vollbild nur offen; im Vers bleibt der Vers; schmal als Blatt mit Tippflächen, Verweis im Blatt
     führt ans Ziel.*
+
+20. **Durchgehend lesen: jede Ebene mit Bibeltext führt weiter.** Ebene 5 ist der Abschnitt der Kernanalyse (549 in zwölf
+    Büchern, zwei bis elf je Einheit). Das Kapitel zeigt rechts seinen ganzen Bibeltext: oben die Abschnitte als Liste (Stelle
+    und Titel, alle), darunter der Text, jeder Abschnitt mit seinem Titel; Liste und Titel tauchen in den Abschnitt ein, ein
+    Vers in den Vers. Am Ende steht «Weiter: Kapitel n» (über das Buch hinaus: «Weiter: Lukas 1»), im Abschnitt «Weiter» mit
+    dem Titel des nächsten. Schmal steht im Kapitel wie im Abschnitt der Bibeltext zuerst und der Steckbrief danach, damit
+    es nach «Weiter» oben gleich mit dem Text weitergeht. Wer ein ganzes Buch am Stück scrollen will, nimmt «Lesen»
+    (Regel 16). Was an der grösseren Einheit hängt (Befunde, Deutungen, Fragen, Umfeld), steht im Kapitel.
+    *Prüfung: Markus 3 mit sechs Abschnitten in Liste und Text, 35 Verse; «Weiter» führt nach Markus 4; Titel taucht ein;
+    schmal Text zuerst.*
+21. **Der Abschnitt hat ein Merkbild, kein gemaltes Bild.** Das Merkbild zeigt den Aufbau des Abschnitts mit wenigen Worten,
+    zum Einprägen: die Glieder der Strukturanalyse (`structure` der Kernanalyse) mit Rolle («Frage», «Wende», «A»), Wortlaut
+    und Stelle, angeordnet nach der Bildform, die die Analyse nennt ([STRUKTURKATALOG.md](STRUKTURKATALOG.md)); darüber, was
+    die Analyse als Form benennt («drei Fragen, drei Antworten»), darunter die Kernworte der tragenden Momente als Zitate.
+    - Formen: Folge an einer Linie (Szenen), Zeitfolge mit der Zeitangabe davor, Kette mit Pfeilen (Gründe), Gegenüber
+      nebeneinander (Gegensatz, Waage, Weiche), Ebenen übereinander (Bild und Sache, Ereignis und Schriftwort), Stufen,
+      Felder einer Reihe, Linie von Namen (Stammbaum), Gespräch mit Stimmen links und rechts, Rahmen (A … A' umschliessen
+      die Mitte), Stränge in Spalten. Was sich nicht eindeutig zuordnen lässt, steht als Folge.
+    - Nur was im Datensatz steht: kein Wort ist neu geschrieben, gekürzt oder umgestellt. Glieder mit eigenem Aufbau lassen
+      sich aufklappen («8 Teile»). Hervorgehoben ist ein Glied nur, wenn seine Rolle es als Dreh- oder Mittelpunkt benennt
+      (Wende, Pointe, Spitze, Mitte, Zentrum, Tiefpunkt, Scharnier).
+    - Echter Text statt Bild: wählbar, in jeder Grösse scharf, mit der Schriftgrösse der Seite; für eine Übersetzung genügt
+      es, die Texte der Analyse zu übersetzen. Bedientext sind nur «Merkbild», «Kernworte» und «n Teile».
+    - Ein Glied zeigt seine Verse im Bibeltext (Zeigen), die Stelle führt zum Vers.
+    *Prüfung: Markus 3,22–30 (Glieder, Kernworte, keine Bilddatei, Text wählbar, Verse markiert, gross mit allen Teilen
+    offen); alle 549 Abschnitte in drei Breiten: jedes hat ein Merkbild, nichts läuft über, kein Glied ist leer.*
+22. **BibleProject: einbetten und nennen, nie kopieren.** Testament und Buch zeigen das Übersichtsvideo von BibleProject –
+    Deutsch gross an der Stelle des Bildes (weitere Teile klein darunter; Antippen spielt im grossen Feld, Vollbild über den
+    Player) und führen zum Poster. Das Video läuft bei YouTube (ohne Cookies), das englische Poster kommt erst auf Wunsch vom
+    Server von BibleProject (mehrere Megabyte), das deutsche gibt es nur als Link auf die Download-Seite von BibleProject –
+    Deutsch. Direkt dabei steht: wer Urheber und Eigentümer ist, mit Link auf bibleproject.visiomedia.org und
+    bibleproject.com. Im Repo liegen nur Adressen (`app/zoom/videos.json`, `app/zoom/bibleproject.json`). Wo ein Host nichts
+    Fremdes einbetten lässt (Vorschau), stehen Links, und das eigene Bild bleibt. Die Ebene Bibel hat die Videos beider
+    Testamente unter Vertiefen › Video. *Prüfung: Hinweis und Links beim Inhalt; neben der App Video in Spaltenbreite,
+    Poster gross vom Server von BibleProject, Player von youtube-nocookie.com; eigenständig nichts Fremdes eingebettet.*
+23. **Die Buchgruppe zeigt die Bilder ihrer Bücher.** Bildtafel: je Buch das erste gemalte Feld seines Bildes mit dem Namen;
+    Bücher ohne gemaltes Bild stehen als Namensfeld da. Jedes Feld führt ins Buch. *Prüfung: Evangelien, vier Felder.*
+24. **Gross ansehen.** Das eigene Bild, das Merkbild und das Poster haben einen Knopf «Gross ansehen»: über das ganze
+    Fenster, mit Schliessen oben rechts und `Esc`. Das Merkbild steht gross mit allen Teilen offen, das Poster zuerst ganz
+    im Fenster und nach Antippen in voller Breite zum Schieben. *Prüfung: alle drei breit, Merkbild auch schmal.*
 
 ## Entscheidprotokoll (2026-12-06, selbständig, nicht bestätigt)
 
@@ -296,6 +386,51 @@ Allgemeine Regeln, nicht Einzelfälle ([AGENTS.md](../AGENTS.md), Entscheid 2026
 | 58 | Der Steckbrief weicht breit mit Höhe 0 und `inert`, nicht mit `display:none` (Regel 19, letzter Punkt). | Gefunden in der Durchsicht: Unter «Bilder» standen die Strukturbilder ohne Flächen und Bildzeichen da, mit `visibility:hidden` ganz leer. Alle Bilder teilen sich Filter, Muster und Ausschnitte über gleiche Kennungen, gültig ist die erste Fassung im Dokument, und die stand im ausgeblendeten Steckbrief. Als Prüfung gefasst: gleicher Ausschnitt verglichen und Verweise der sichtbaren Bilder geprüft. | Kennungen je Kopie umschreiben (träfe nur die Kopie in der Zeile, nicht weitere Bilder der Seite). |
 | 59 | Entfallen: die Themen in einer oder zwei Zeilen samt Zusammenrücken (frühere Regel 12, Entscheid 24), «mehr anzeigen» unter der Zusammenfassung, die Sprungmarken und die mitlaufende Markierung des Themas. | Mit zwei Reitern und Zeilen gibt es das nicht mehr. | – |
 | 60 | Prüfung: 150 Prüfungen je Fassung (neu: Steckbrief, Satz auf allen 304 Ebenen, hohes Bild, Vertiefen breit und schmal, Bilder in der Vertiefung, Titelfarbe, Stand «besucht», «Lesen» über den Tab hinaus). Gegen eine absichtlich falsche Seite gelaufen sind und haben sie gemeldet: die Prüfungen für Titelfarbe, Stand, Länge des Satzes, hohes Bild (breit und schmal), nur eine Zeile offen, Beginn jeder Ebene, «Lesen» nach Neuladen und im neuen Tab, Tippfläche des Knopfs und Bilder in der Vertiefung; die übrigen neuen Prüfungen sind so nicht gegengeprüft. Bricht ein Schritt ab, stehen die bis dahin gemeldeten Fehler jetzt trotzdem da. Durchsicht der Breiten jetzt mit den Kapiteln, mit offener Vertiefung (alle Zeilen aufgeklappt, beide Reiter) und erst, wenn die Ebene wirklich gezeichnet ist: 417 Adressen (Bibel, 2 Testamente, 10 Gruppen, 66 Bücher, 112 Kapitel, 113 Abschnitte und je ein Vers) in zwölf Breiten von 320 bis 1680 px, also 5004 Ansichten im Ruhezustand und 4992 mit offener Vertiefung (ein Vers hat keine), am Schluss ohne Befund. Gefunden und behoben wurde dabei ein Fall: Ein Dateipfad in einer Anmerkung zur Übersetzung (Johannes 10,1) machte das Blatt bei 320 px um 44 px und bei 360 px um 4 px zu breit; Wörter ohne Trennstelle brechen jetzt um. | Berichtigung zu Entscheid 31: Das Skript der Durchsicht fragte die Zahl der Kapitel am falschen Ort ab und liess darum alle 112 Kapitel aus, ohne es zu melden; ausserdem wartete es eine feste Zeit statt auf die gezeichnete Ebene. Beides ist behoben. Die Angabe «305 Adressen mit den Kapiteln» in der zweiten Fassung war falsch. | – |
+
+## Entscheidprotokoll (2026-12-08, vierte Fassung nach Andis Rückmeldung; selbständig, nicht bestätigt)
+
+| Nr. | Entscheid | Grund | Verworfen |
+|---|---|---|---|
+| 61 | BibleProject wird eingebunden, aber nichts davon kopiert: Videos als YouTube-Einbettung, englische Poster vom Server von BibleProject, deutsche Poster als Link. Im Repo nur Adressen. | Lizenz geprüft am 2026-12-08 (unten): Einbetten und Verlinken sind erlaubt, eigenes Bereitstellen, Bearbeiten und Herunterladen in Mengen nicht; AGENTS.md: geschützte Quellen nie übernehmen. | Poster ins Repo oder in die Vorschau legen (nicht erlaubt bzw. nach AGENTS.md ausgeschlossen); auf BibleProject verzichten (gegen Andis Wunsch). |
+| 62 | Der Hinweis steht beim Inhalt, nicht in einem Impressum: «Videos von BibleProject – Deutsch (bibleproject.visiomedia.org), Poster von BibleProject. BibleProject ist Urheber und Eigentümer dieser Inhalte; mehr davon auf bibleproject.com.» | Beide Nutzungsbedingungen verlangen einen deutlichen Hinweis in der Nähe; Andi: «das möchten wir auf jeden Fall». | Nur ein Hinweis unter «Vertiefen». |
+| 63 | Testament und Buch: Das Video ist das Hauptbild (neben der App); das eigene Bild steht unter Vertiefen › Bilder. | Andi: «weniger Bilder selber generieren und das von Bible Project übernehmen»; «nicht zu klein». | Video nur als Zeile unter «Vertiefen» (wie bisher: zu versteckt); beide Bilder im Steckbrief (Regel 19: ein Bild). |
+| 64 | Das Poster lädt erst auf Wunsch, dann über das ganze Fenster. | Die Poster sind 2 bis 6 MB gross (Kopfzeilen geprüft); auf dem Smartphone wäre das ungefragt zu viel. Das Vorschaubild des Videos (YouTube) ist klein und zeigt dieselbe Bildwelt. | Poster gleich im Steckbrief laden. |
+| 65 | Englisch nur beim Poster. Die Videos sind die deutschen; englische Videos sind nicht eingebunden. | Die Seite hat nur den deutschen Lesetext. Englische Poster sind die einzigen, die sich einbetten lassen (deutsche gibt es nur als Dropbox-Download und im Shop). | Englische Videos daneben (ohne englische Oberfläche ohne Nutzen; nachrüstbar, sobald es die Sprache gibt). |
+| 66 | Ebene Bibel: eigenes Bild; die Videos beider Testamente unter Vertiefen › Video. | Für die ganze Bibel gibt es bei BibleProject kein Poster; ein deutsches Video dazu ist in Lionels Liste nicht erfasst und liess sich nicht sicher zuordnen. | Eine Kennung raten. |
+| 67 | Die eigenständige Vorschau zeigt BibleProject nur als Links und behält das eigene Bild. | Der Host der Vorschau lädt keine fremden Bilder und keine eingebetteten Seiten. | – |
+| 68 | Anfrage an BibleProject und BibleProject – Deutsch entworfen, nicht gesendet (`docs/ANFRAGEN.md`, Entwurf 7). | Die Erlaubnis in den Nutzungsbedingungen ist allgemein und widerruflich; für die deutschen Poster braucht es eine Antwort. Senden ist Andis Sache. | – |
+| 69 | Ebene 5 ist der Abschnitt der Kernanalyse (549). Die grössere Einheit (113, meist ein Kapitel) gehört zum Kapitel; was an ihr hängt (56 Befunde, 17 Deutungen, 25 Fragen, 9 Hintergründe), steht dort. | Andi: «immer nur einen aufgezählt … Obwohl es mehrere Abschnitte gibt». Ursache: Die Seite führte die Einheit als Abschnitt und ihre Abschnitte nur als Zwischentitel. Kernanalysen, Bilder, Fragen und fast alle Befunde hängen an den 549. | Eine achte Ebene «Einheit» (deckt sich fast immer mit dem Kapitel). |
+| 70 | Das Kapitel zeigt rechts den ganzen Bibeltext statt Boxen: oben alle Abschnitte als Liste, im Text jeder mit seinem Titel, am Ende «Weiter: Kapitel n». | Andi: «vom einen Kapitel ins nächste gehen und weiterlesen … Navigationsmöglichkeiten oder Scrollen, so wie das früher einmal war». | Boxen je Abschnitt wie bisher (man müsste für jeden Abschnitt eintauchen); endloses Nachladen des nächsten Kapitels (die Ebene wäre nicht mehr ein Kapitel; dafür gibt es «Lesen»). |
+| 71 | Schmal steht im Kapitel der Bibeltext zuerst, der Steckbrief danach (wie im Abschnitt). | Nach «Weiter» soll oben gleich der Text stehen. | Steckbrief zuerst (man scrollte bei jedem Kapitel am Bild vorbei). |
+| 72 | Liste und Titel der Abschnitte tauchen ein; sie zeigen sich beim Zeigen durch Unterstreichen, ohne Fläche. | Eine Fläche mit negativem Rand stand über den Rand der Spalte hinaus (Regel 10; in der Prüfung gefunden). | – |
+| 73 | Vorlesen läuft auf derselben Flughöhe weiter (Regel 17): nächster Abschnitt, nächstes Kapitel, nächster Vers, nächstes Buch; die Seite geht mit. | Andi: «vom Reader her soll es dann weitergehen … auf allen Ebenen». Dieselbe Regel wie «Weiter» ist vorhersehbar. | Von oben nach unten weiterlesen (nach der Zusammenfassung des Buchs in Kapitel 1 abtauchen): Die Flughöhe wechselte ungefragt. |
+| 74 | Auf dem Abschnitt gibt es keine gemalten Bilder mehr, auch nicht unter «Bilder». Die Datensätze bleiben; Kapitel und höher zeigen ihre Bilder weiter. | Andi: «auf diese gemalten Bilder komplett verzichten». | Bilder unter «Vertiefen» behalten. |
+| 75 | Das Merkbild baut die Seite aus den Daten, als HTML mit Text, nicht als gespeicherte Grafik. | Andi: «Vektorgrafiken mit Text … super einfach … zu übersetzen». Text im Dokument ist übersetzbar, wählbar, scharf und folgt der Schriftgrösse; SVG-Text bricht nicht um. Linien und Pfeile zeichnet CSS. | Je Abschnitt eine SVG-Datei erzeugen (549 Dateien je Sprache, kein Umbruch). |
+| 76 | Das Merkbild zeigt die Glieder mit ihrem Wortlaut aus der Analyse, ungekürzt, und die Kernworte darunter. | Regel 9: Inhalte nur aus den Daten. Die Glieder sind im Mittel 61 Zeichen lang; «wenig Worte» erfüllt das nicht überall (Grenzen, Frage 17). | Selbst kürzen oder Stichworte erfinden. |
+| 77 | Elf Formen für siebzehn Bildformen der Analyse; Waage, Weiche und kurzer Spiegel stehen als Gegenüber, Kreis und Karte als Folge; Gegenüber mit mehr als vier Gliedern als Felder. | Die Rollen der Glieder sind frei benannt (über 1200 verschiedene); eine Form darf nichts behaupten, was die Daten nicht eindeutig tragen. | Je Bildform eine eigene Zeichnung (Spiegelachse, Kreis), die bei abweichenden Rollen falsch zuordnet. |
+| 78 | Im Gespräch steht links und rechts nur, wer im Wortlaut vor der wörtlichen Rede genannt ist («Jesus: «…»»); alles andere steht in der Mitte. | In der Durchsicht gefunden: «Frage 2: «Welche?»» galt als Stimme. | Seiten abwechselnd nach Reihenfolge (falsch, wenn dieselbe Person zweimal spricht). |
+| 79 | Wiederholt sich eine Rolle in Feldern, Namenslinie und Strängen, steht sie nur beim ersten; beginnt der Wortlaut mit der Rolle («Urteil: …»), entfällt sie. Felder mit langen Gliedern stehen breiter. | Sonst steht dieselbe Angabe in jedem Feld bzw. doppelt; schmale Felder zerlegten lange Sätze in Silben. | – |
+| 80 | Im Abschnitt steht der Satz vor dem Merkbild. | Erst die Aussage, dann der Aufbau; das Merkbild ist oft höher als die Spalte und scrollt darin. | Merkbild zuerst. |
+| 81 | Buchgruppe: Bildtafel aus den Bildern der Bücher (Regel 23). **Neu gemalte Gruppenbilder sind nicht entstanden.** | Malen läuft nur über die GitHub-Action «bilder-aquarell» mit dem Schlüssel dort; aus dieser Umgebung lässt sie sich nicht starten, und ein Gruppengerüst (Szenenpläne, Prüfregeln wie beim Buchgerüst) fehlt noch. Die Tafel ist aus eigenen Bildern und folgt «höhere Ebenen zeigen die Bilder der Ebene darunter». | Bilder ohne den Bildprozess erzeugen oder ein Fremdbild verwenden. |
+| 82 | «Gross ansehen» ist ein eigenes Fenster über der Seite (Regel 24), kein Vollbild des Browsers. | Vollbild gibt es auf dem iPhone für Seiteninhalte nicht; das Fenster geht überall. Der Videoplayer hat sein eigenes Vollbild. | – |
+| 83 | Die Regel «ein Satz» lässt ein Zitat am Ende zu (Johannes 4,39–42). Die Regel «kaum Linien» zählt das Merkbild nicht. | Beides in der Prüfung gefunden; als Regel gefasst statt einzeln ausgenommen. | – |
+| 84 | Prüfung: 167 Prüfungen neben der App, 169 eigenständig (neu: Kapitel als Leseebene, Merkbild, BibleProject, Bildtafel, Gross ansehen, Vorlesen läuft weiter). Der Satz im Steckbrief jetzt über 740 Ebenen. Durchsicht der Breiten: siehe Grenzen. | – | – |
+
+### Lizenz BibleProject (geprüft am 2026-12-08)
+
+Quellen: <https://bibleproject.com/terms/> (Stand Oktober 2026), <https://help.bibleproject.com/hc/en-us/articles/22547623073687>
+(«For app creators»), <https://bibleproject.visiomedia.org/nutzungsbedingungen/> (Stand 2026-04-02).
+
+- Keine freie Lizenz. Die Erlaubnis ist beschränkt, widerruflich und gilt für unentgeltliche Nutzung.
+- Erlaubt: Videos in eine eigene Website oder App einbetten oder verlinken; Poster herunterladen, wiedergeben und anzeigen.
+- Nicht erlaubt: bearbeiten; Videos auf eigene Server oder andere Plattformen laden; in der App speichern statt einbetten;
+  in grossen Mengen herunterladen; automatisiert abrufen; verkaufen oder hinter einer Bezahlschranke zeigen.
+- Verlangt: ein deutlicher Hinweis beim Inhalt, dass BibleProject Urheber und Eigentümer ist, mit Link auf bibleproject.com;
+  für die deutschen Medien «BibleProject – Deutsch» und bibleproject.visiomedia.org.
+- Deutsch (visiomedia e.V.): Einbetten der Videos in kostenlose Websites und Apps erlaubt; «Es ist nicht erlaubt die Medien
+  auf einem eigenen Server, Webseite oder Streaming Service hochzuladen.» Deutsche Poster gibt es nur zum Herunterladen.
+- Folge für das Projekt: Solange BibleProject gezeigt wird, bleibt die App kostenlos; bei Widerruf entfällt die Einbindung
+  (zwei Dateien mit Adressen und die Regel 22). Das ist keine Rechtsberatung; die Anfrage (Entwurf 7) soll es bestätigen.
 
 ### Farben
 
@@ -374,7 +509,8 @@ ZOOM_FASSUNG=artefakt node scripts/test_zoom.cjs   # eigenständige Fassung
 ```
 
 Vorschau zum Antippen (eigenständige Fassung als Claude-Artefakt, veröffentlicht am 2026-12-06, mit der zweiten und der
-dritten Fassung neu veröffentlicht am 2026-12-07): <https://claude.ai/artifact/RufCPP3J4RgQdeXpYkqcWE>. Sie gehört Andi und
+dritten Fassung neu veröffentlicht am 2026-12-07, mit der vierten am 2026-12-08; neu sind dort die zwölf Pakete `z/*.gz.txt`
+der Merkbilder): <https://claude.ai/artifact/RufCPP3J4RgQdeXpYkqcWE>. Sie gehört Andi und
 ist privat, bis er sie über «Teilen» freigibt; das Artefakt der App (Version 133) ist davon unberührt. Neu veröffentlichen:
 Hat sich nur die Vorlage geändert, genügt `build/zoom-artefakt/index.html` (die übrigen Dateien bleiben). Haben sich Daten geändert:
 `index.html` mit `b/`, `l/de/`, `fonts/` und `f/*.gz.txt` in einem Schritt (63 Dateien, 57 MB), `kunst/` in einem zweiten
@@ -416,6 +552,24 @@ entsteht ein neues. `f/index.json` ist nur das Verzeichnis für den Bau und wird
   Schriftdateien neben der Seite lädt, steckt die Schrift dort zusätzlich in der Seite (zweite Quelle; mit gesperrten
   Dateien ausprobiert, die Seite bleibt in Literata). Die Einstellungen der App (Stimme, Tempo, Gottesname) erreicht die
   Vorschau nicht, weil sie unter einer anderen Adresse liegt; dort gelten die Vorgaben.
+- **Vierte Fassung:** In der Vorschau ist BibleProject nur verlinkt; wie Video und Poster eingebettet aussehen, zeigt nur
+  die Fassung neben der App (Bildschirmfotos). Ob YouTube und der Server von BibleProject die Einbettung auf jedem Gerät
+  zulassen, ist nicht geprüft; die Adressen der 62 Posterdateien sind am 2026-12-08 mit einer Kopfzeilen-Anfrage geprüft,
+  angesehen ist keines.
+- **Neu gemalte Bilder der Buchgruppen fehlen** (Entscheid 81). Die Bildtafel wiederholt breit, was rechts in den Boxen
+  steht; sie ist ein Behelf, bis ein Mallauf möglich ist. 18 Bücher haben kein gemaltes Bild und stehen als Namensfeld da.
+- Das Merkbild ist maschinell geprüft (vorhanden, kein leeres Glied, nichts läuft über), nicht inhaltlich: Ob Form und
+  Wortlaut den Abschnitt treffen, hängt an den Strukturanalysen (Entwurf, fachlich nicht geprüft). Viele Glieder sind ganze
+  Sätze; «wenig Worte» ist damit noch nicht überall erreicht. Nur Deutsch: Die Analysen haben keine zweite Sprache.
+- Vorlesen über Ebenen hinweg ist mit nachgestellter Sprachausgabe geprüft (Abschnitt und Kapitel). Auf dem iPhone kann die
+  Sprachausgabe nach einem Wechsel ohne neue Berührung verstummen; das zeigt nur ein echtes Gerät.
+- Durchsicht der Breiten für die vierte Fassung: 1289 Adressen (alle Ebenen, dazu alle 549 Abschnitte und je
+  ihr erster Vers) in fünf Breiten (320, 390, 820, 1024, 1440 px), im Ruhezustand und mit offener Vertiefung: 12 875
+  Ansichten, am Schluss ohne Befund. Gefunden und behoben: ein langes Wort im Titel («Leidensankündigung») schob bei 320 px
+  den Vorlese-Knopf aus dem Fenster; lange Wörter in schmalen Feldern des Merkbilds; die Liste der Abschnitte stand 10 px
+  über ihre Spalte. Nur die Fassung neben der App; die eigenständige Fassung ist mit ihren 169 Prüfungen geprüft, nicht mit
+  dieser Durchsicht. Als Bildschirmfotos angesehen: Kapitel, Abschnitt mit fünf Formen des Merkbilds, Buch, Testament,
+  Gruppe, Poster und Merkbild gross (1440 × 900 hell und dunkel, 390 × 844).
 - Keine Prüfung mit Leserinnen und Lesern. Ob die Farben als Ebenen gelesen werden, ob die Gesten, der Schalter «Lesen» und
   der Knopf «Vertiefen» gefunden werden, ob ein Satz genügt und ob der Stand «besucht» einlädt oder stört, ist offen.
 - Inhalte sind dieselben wie in der App und dort als Entwurf gekennzeichnet; diese Seite zeigt den Prüfstand der Inhalte
@@ -444,3 +598,13 @@ entsteht ein neues. `f/index.json` ist nur das Verzeichnis für den Bau und wird
 14. Namen und Reihenfolge der Zeilen: «Zeit», «Karte», «Kunst», «Video» und «Bilder» kennt die App unter «Vertiefen» nicht.
     Geht der Zoom in die App über, sind sie in [LESEN-UND-VERTIEFEN.md](LESEN-UND-VERTIEFEN.md) einzuordnen.
 15. Dateipfade in Anmerkungen zur Übersetzung (Grenzen, letzter Punkt zur Breite): in den Inhalten bereinigen?
+16. BibleProject: Anfrage senden (Entwurf 7 in [ANFRAGEN.md](ANFRAGEN.md))? Sind Video als Hauptbild und Poster auf Wunsch
+    richtig gewichtet, oder soll das Poster gleich dastehen (2 bis 6 MB je Poster)? Gibt es ein deutsches Video zur ganzen
+    Bibel, das auf die Ebene Bibel gehört?
+17. Merkbild: Trifft es «wenig Worte»? Wenn nicht, braucht die Kernanalyse je Glied ein kurzes Stichwort (neues Feld,
+    eigener Durchgang über 549 Abschnitte); die Seite kürzt nichts selbst.
+18. Buchgruppen: Mallauf für zehn Gruppenbilder (Gruppengerüst nach dem Muster des Buchgerüsts, dann die Action
+    «bilder-aquarell»)? Bis dahin die Bildtafel behalten oder das bisherige gezeichnete Feld zeigen?
+19. Das Kapitel zeigt keine Boxen mehr, sondern den Text. Die Kapitelbilder zeigen zum Teil weniger Felder, als das Kapitel
+    Abschnitte hat (Markus 3: vier Felder, sechs Abschnitte): beim nächsten Bildlauf angleichen?
+20. Vorlesen läuft ohne Ende weiter (bis zum letzten Buch mit Text). Braucht es einen Schlafmodus («nur dieses Kapitel»)?

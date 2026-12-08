@@ -26,6 +26,7 @@ Nicht in diese Klasse gehört CATSS (Septuaginta): Dort genügt eine unterschrie
 | 6 | Israel Antiquities Authority (Leon Levy Dead Sea Scrolls Digital Library) | Abbildungen biblischer Qumranrollen | Faksimile zu Lesarten im AT | contact@deadseascrolls.org.il (<https://www.deadseascrolls.org.il/terms>) | 2026-10-13 |
 | 7 | CSNTM, Plano (Texas) | Abbildungen von NT-Handschriften | Faksimile zu Lesarten im NT; braucht zusätzlich die Erlaubnis der besitzenden Bibliothek | manuscripts@csntm.org (<https://www.csntm.org/terms-of-use-copyright/>) | 2026-10-13 |
 | 8 | Cambridge University Library (Taylor-Schechter Genizah) | Abbildungen von Geniza-Fragmenten | Masoretische Textgeschichte, später | genizah@lib.cam.ac.uk | 2026-10-09 (docs/QUELLEN.md) |
+| 9 | BibleProject (Portland) und BibleProject – Deutsch (visiomedia e.V.) | Bestätigung, dass Videos (eingebettet) und Poster (vom Server von BibleProject angezeigt) in der kostenlosen App gezeigt werden dürfen; deutsche Poster als einbettbare Dateien | Übersicht je Testament und Buch ohne eigene Bilder (Wunsch Andi Neck 2026-12-07); heute nur nach den allgemeinen, widerruflichen Nutzungsbedingungen | legal@bibleproject.com; info@dasbibelprojekt.de | 2026-12-08 (Nutzungsbedingungen beider Seiten) |
 
 Keine Anfrage nötig oder sinnvoll: Göttinger Septuaginta, BHQ, HALOT, BDAG, moderne deutsche Bibeln (nur zitieren); ECM-Druck (über DBG, siehe Rang 1).
 
@@ -136,8 +137,36 @@ Platzhalter: `[Absender]`, `[Adresse]`, `[Link]` (App oder GitHub `andineck-appo
 > With kind regards,
 > [Absender], [Adresse]
 
+### 7. BibleProject und BibleProject – Deutsch (Deutsch; englische Fassung sinngemäss an legal@bibleproject.com)
+
+Entwurf vom 2026-12-08, **nicht gesendet**. Nach den veröffentlichten Nutzungsbedingungen ist das Einbetten bereits erlaubt
+(LIZENZEN.md); die Anfrage soll das für diese App bestätigen und klärt die deutschen Poster.
+
+> **Betreff:** Einbindung der Buchvideos und Poster in eine kostenlose Bibel-App
+>
+> Guten Tag
+>
+> [Absender] entwickelt eine kostenlose, werbefreie App zum Lesen und Verstehen der Bibel ([Link]). Auf den Ebenen Testament
+> und Buch möchten wir Ihre Übersichtsvideos und Poster zeigen, statt eigene Übersichtsbilder zu erstellen:
+>
+> - Videos: eingebettet über YouTube (Kanal «BibleProject – Deutsch»), unverändert, nicht auf unseren Servern.
+> - Poster: angezeigt direkt von Ihrem Server bzw. verlinkt, unverändert, nicht auf unseren Servern.
+> - Beim Inhalt steht jeweils: «Video von BibleProject – Deutsch (bibleproject.visiomedia.org)» bzw. «Poster von BibleProject.
+>   BibleProject ist Urheber und Eigentümer dieser Inhalte; mehr davon auf bibleproject.com.»
+>
+> Wir verstehen Ihre Nutzungsbedingungen so, dass dies erlaubt ist. Dürfen wir Sie um eine kurze Bestätigung bitten? Zwei Fragen
+> dazu:
+>
+> 1. Die deutschen Poster gibt es bei Ihnen nur zum Herunterladen. Gibt es eine Adresse, von der wir sie in der App anzeigen
+>    dürfen, oder dürfen wir sie dafür selbst bereitstellen?
+> 2. Wünschen Sie einen anderen Wortlaut für den Hinweis?
+>
+> Freundliche Grüsse
+> [Absender], [Adresse]
+
 ## Protokoll
 
 | Datum | Stelle | Gesendet von | Antwort | Folge im Katalog |
 |---|---|---|---|---|
 | 2026-10-13 | NTVMR-Schnittstelle (INTF) | – | – | Aus der Claude-Umgebung gesperrt (Netzwerkregel; robots.txt untersagt automatische Abrufe über WebFetch). Anbindung erst nach Zusage des INTF (Entwurf 2), dann z. B. als GitHub-Action. |
+| 2026-12-08 | BibleProject, BibleProject – Deutsch | – (Entwurf 7, nicht gesendet) | – | Einbindung nach den veröffentlichten Nutzungsbedingungen (einbetten, verlinken, Hinweis; LIZENZEN.md). Nichts liegt im Repo. Bei Widerruf oder Bezahlmodell: Einbindung entfernen. |

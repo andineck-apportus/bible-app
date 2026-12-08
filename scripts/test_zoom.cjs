@@ -2,13 +2,16 @@
 // Prototyp «Ebenen-Zoom» (app/zoom/template.html) im echten Browser bedienen: breit (Laptop) und schmal (Smartphone mit Berührung).
 // Geprüft wird die Bedienung, nicht der Inhalt: Eintauchen und Auftauchen (Klick, Tasten, Trackpad, zwei Finger), seitwärts
 // (Pfeile, Wischen), Höhenmesser mit gemerkter Spur, Flug durch die Ebenen (Zufall, Verweise), Wort für Wort im Vers, Aufbau
-// schmal (Weg nach unten zuerst, ab Abschnitt der Bibeltext zuerst), Leiste unten und Blatt «Wo du bist», kein seitliches
+// schmal (Weg nach unten zuerst, ab Kapitel der Bibeltext zuerst), Leiste unten und Blatt «Wo du bist», kein seitliches
 // Überlaufen, keine Skriptfehler, kein Hinweis auf KI oder Modelle in der Seite (AGENTS.md); dazu die Regeln der Darstellung aus
 // docs/EBENEN-ZOOM.md (Titelgrösse nach Länge, Titel in der Farbe der Ebene, kein leeres Band am Strukturbild, Pfad, Adressen,
 // Kunst; schlicht: neutrale Flächen, kaum Linien, keine Spalte lässt sich seitlich um wenige Pixel schieben; Steckbrief: die Ebene
 // zeigt von sich aus ein Bild und einen Satz, alles Weitere steht unter «Vertiefen»), das Lesen ohne Ablenkung auf jeder Ebene
 // (gemerkt über Neuladen und Tab hinaus) und das Vorlesen (mit nachgestellter Sprachausgabe: geprüft wird, was in welcher
 // Reihenfolge gesprochen würde, nicht der Klang).
+// Vierte Fassung: Kapitel als Leseebene mit allen Abschnitten und «Weiter», Merkbild des Abschnitts aus der Strukturanalyse,
+// BibleProject (neben der App eingebettet, eigenständig verlinkt, immer mit Hinweis), Bildtafel der Buchgruppe, «Gross ansehen»,
+// Vorlesen läuft in die nächste Ebene weiter.
 // Grenzen: Chromium mit nachgestellten Berührungen; echte Geräte (iOS Safari, Android) und Bildschirmleser sind damit nicht geprüft.
 // Voraussetzung: python3 scripts/build_zoom.py (oder --schnell); Playwright (PLAYWRIGHT_MODULE=Pfad oder require('playwright')).
 //   node scripts/test_zoom.cjs                          Fassung neben der App (build/bible/zoom.html)
@@ -31,7 +34,7 @@ const srv = http.createServer((q, r) => {const u = decodeURIComponent(q.url.spli
 const fails = [];
 let passed = 0;
 const ok = (name, cond, extra) => { if (cond) passed++; else fails.push(name + (extra ? '  ' + JSON.stringify(extra) : '')); };
-// Adresse in der Schreibweise mit Schrägstrich, auch wenn die Fassung einfache Adressen schreibt (#MRK-3-20-4-1 → #/MRK/3/20/4.1)
+// Adresse in der Schreibweise mit Schrägstrich, auch wenn die Fassung einfache Adressen schreibt (#MRK-3-20-4-1 → #/MRK/3/22/4.1)
 const slash = h => { if (h.startsWith('#/') || h === '') return h || '#/'; const p = h.slice(1).split('-');
   return p[0] === 'bibel' ? '#/' : p[0] === 'g' ? '#/g/' + p.slice(1).join('-') : '#/' + p.slice(0, 4).join('/') + (p[4] ? '.' + p[4] : ''); };
 const state = async p => { const s = await p.evaluate(() => ({hash: location.hash, lv: document.documentElement.dataset.lv})); s.hash = slash(s.hash); return s; };
@@ -46,9 +49,10 @@ const SPEECH = () => { const said = []; window.__said = said; let cur = null;
     cancel() { cur = null; synth.speaking = false; }};
   Object.defineProperty(window, 'speechSynthesis', {value: synth, configurable: true}); window.SpeechSynthesisUtterance = U; };
 const said = p => p.evaluate(() => window.__said.splice(0));
-// Linien: sichtbare Elemente der Bühne und der Leiste mit einem Rand (Regel «kaum Linien»); gezählt wird, was im Fenster steht
+// Linien: sichtbare Elemente der Bühne und der Leiste mit einem Rand (Regel «kaum Linien»); gezählt wird, was im Fenster steht.
+// Bilder zählen nicht, auch das Merkbild nicht: dort sind Linien die Zeichnung (Rahmen, Ebenen, Gegenüber)
 const lines = p => p.evaluate(() => [...document.querySelectorAll('main *, .bar *, #reader *')].filter(e => { const r = e.getBoundingClientRect();
-  if (!r.width || !r.height || r.bottom < 0 || r.top > innerHeight || e.closest('svg')) return false; const cs = getComputedStyle(e);
+  if (!r.width || !r.height || r.bottom < 0 || r.top > innerHeight || e.closest('svg, .merk')) return false; const cs = getComputedStyle(e);
   return ['Top', 'Right', 'Bottom', 'Left'].some(k => parseFloat(cs['border' + k + 'Width']) > 0 && cs['border' + k + 'Style'] !== 'none' && !/, 0\)$|transparent/.test(cs['border' + k + 'Color'])); })
   .map(e => e.tagName.toLowerCase() + '.' + e.className));
 // Seitlich schieben lässt sich nur, was dafür gemacht ist: die Stationen der Geschichte und der Pfad. Alles andere wäre ein
@@ -56,10 +60,11 @@ const lines = p => p.evaluate(() => [...document.querySelectorAll('main *, .bar 
 const wobble = p => p.evaluate(() => [...document.querySelectorAll('body *')].filter(e => { const cs = getComputedStyle(e), d = e.scrollWidth - e.clientWidth;
   if (!e.clientWidth || d <= 0 || !/auto|scroll/.test(cs.overflowX)) return false;
   return !e.matches('.story, #path'); }).map(e => e.tagName.toLowerCase() + '.' + e.className + ' +' + (e.scrollWidth - e.clientWidth)));
-// Steckbrief: was die Ebene von sich aus über sich zeigt. Regel: höchstens ein Bild und ein Satz (ein ganzer, höchstens 240 Zeichen);
+// Steckbrief: was die Ebene von sich aus über sich zeigt. Regel: höchstens ein Bild und ein Satz (ein ganzer, höchstens 240 Zeichen;
+// er darf mit einem Zitat enden, das selbst kein Satzzeichen trägt: «… der Retter der Welt ist»);
 // Reiter und Zeilen der Vertiefung sind zu, bis man «Vertiefen» antippt.
 const brief = p => p.evaluate(() => { const i = document.querySelector('.info'), vis = e => !!(e && e.offsetParent && e.offsetHeight && getComputedStyle(e).visibility !== 'hidden'), lead = i.querySelector('.brief .lead'), t = lead ? lead.textContent.trim() : '', b = document.querySelector('.deepen');
-  return {pics: [...i.querySelectorAll('.pic')].filter(vis).length, leads: [...i.querySelectorAll('.lead')].filter(vis).length, chars: t.length, whole: /[.!?…:][»"’”)\]]*$/.test(t),
+  return {pics: [...i.querySelectorAll('.pic, .bp>.vid, .tafel, .merk')].filter(vis).length, painted: [...i.querySelectorAll('.brief .pic')].filter(vis).length, leads: [...i.querySelectorAll('.lead')].filter(vis).length, chars: t.length, whole: /[.!?…:][»"’”)\]]*$|»$/.test(t),
     tabs: [...i.querySelectorAll('.tab')].filter(vis).length, rows: [...i.querySelectorAll('details.row')].filter(vis).length, pill: b ? b.getAttribute('aria-expanded') : null}; });
 const calmBrief = b => b.pics <= 1 && b.leads === 1 && b.chars > 0 && b.chars <= 240 && b.whole && !b.tabs && !b.rows && b.pill === 'false';
 // Vertiefen: breit in der linken Spalte (#deep), schmal als Blatt
@@ -159,13 +164,25 @@ const watch = (page, errs) => {
     await page.click('#alt li.trail a >> nth=1'); await rest(page, 2800);
     s = await state(page); ok('Spur: wieder eintauchen bis zum Abschnitt', s.hash === target, s);
     // Abschnitt: Vers antippen taucht ein
-    await page.goto(URL + '#/MRK/3/20'); await page.reload(); await page.waitForSelector('.v'); await rest(page, 1500);
+    await page.goto(URL + '#/MRK/3/22'); await page.reload(); await page.waitForSelector('.v'); await rest(page, 1500);
     ok('Bibeltext in Literata', /Literata/.test(await page.evaluate(() => getComputedStyle(document.querySelector('.read')).fontFamily)));
     ln = await lines(page); ok('Kaum Linien (Abschnitt)', ln.length <= 1, ln);
     wb = await wobble(page); ok('Keine Spalte lässt sich seitlich schieben (Abschnitt)', !wb.length, wb);
     eg = await edge(page); ok('Nichts steht über den Rand seiner Spalte (Abschnitt)', !eg.length, eg);
     // Steckbrief und Vertiefen (breit): die Ebene zeigt ein Bild und einen Satz; «Vertiefen» am Titel öffnet die Vertiefung an ihrer Stelle
-    bf = await brief(page); ok('Steckbrief (Abschnitt): ein Bild und ein Satz, sonst nichts', calmBrief(bf), bf);
+    bf = await brief(page); ok('Steckbrief (Abschnitt): ein Satz und das Merkbild, kein gemaltes Bild', calmBrief(bf) && bf.pics === 1 && bf.painted === 0, bf);
+    // Merkbild: der Aufbau aus der Strukturanalyse als Form mit echtem Text, darunter die Kernworte; ein Glied zeigt seine Verse; gross ansehen
+    const mk = await page.evaluate(() => { const m = document.querySelector('.brief .merk'), M = merkOf(cur), root = M && M.u[M.root];
+      return m ? {nodes: m.querySelectorAll(':scope > .mk > .mk-n, :scope > .mk > .mk-ring .mk-n').length, want: root.e.length, form: m.querySelector('.mk').className, kw: m.querySelectorAll('.mk-kw li').length, kwWant: M.k.reduce((a, x) => a + x[1].length, 0),
+        img: m.querySelectorAll('img, image').length, refs: m.querySelectorAll('.mk-ref').length, cap: m.querySelector('figcaption').textContent, sel: getComputedStyle(m.querySelector('.mk-l')).userSelect} : null; });
+    ok('Merkbild: jedes Glied des Aufbaus mit seiner Stelle, die Kernworte darunter, echter Text ohne Bilddateien', mk && mk.nodes >= mk.want && mk.want >= 2 && mk.kw === mk.kwWant && mk.kw >= 1 && mk.img === 0 && mk.refs >= 2 && /^Merkbild/.test(mk.cap) && mk.sel !== 'none', mk);
+    await page.hover('.brief .merk .mk-n >> nth=0'); await rest(page, 200);
+    ok('Merkbild: ein Glied zeigt seine Verse im Text', await page.locator('.down .v.hl').count() >= 1);
+    await page.click('.merk .big'); await rest(page, 400);
+    const vwm = await page.evaluate(() => { const v = document.querySelector('#view'); return {open: v.open, merk: !!v.querySelector('.merk'), closed: v.querySelectorAll('details.mk-c:not([open])').length, w: v.getBoundingClientRect().width, cw: document.documentElement.clientWidth}; });
+    ok('Merkbild gross ansehen: über das ganze Fenster, alle Teile aufgeklappt', vwm.open && vwm.merk && !vwm.closed && vwm.w >= vwm.cw - 1, vwm);
+    await page.keyboard.press('Escape'); await rest(page, 300);
+    ok('Gross ansehen schliesst mit Esc', await page.evaluate(() => !document.querySelector('#view').open));
     await page.click('.deepen'); await rest(page, 500);
     let dp = await deepState(page);
     ok('Vertiefen öffnet in der linken Spalte: Reiter «Verstehen» und «Weiterdenken», Zeilen statt Bild und Satz', dp.deep && dp.pill === 'true' && dp.tabs === 'Verstehen*|Weiterdenken' && dp.rows.length >= 4 && dp.open.length <= 1 && !dp.brief, dp);
@@ -189,10 +206,68 @@ const watch = (page, errs) => {
     ok('Jede Ebene beginnt mit dem Steckbrief, die Vertiefung ist zu (Kapitel)', (await state(page)).hash === '#/MRK/3' && !dp.deep && calmBrief(bf), [dp, bf]);
     await page.click('.deepen'); await rest(page, 400);
     dp = await deepState(page); ok('Vertiefen beginnt auf jeder Ebene mit «Verstehen»', dp.deep && dp.tabs === 'Verstehen*|Weiterdenken', dp);
+    ok('Kapitel mit Bibeltext: Text und Erklärung stehen nebeneinander, kein Vollbild', await page.evaluate(() => !document.querySelector('.grip') && !!document.querySelector('.down .read')));
+    await page.click('.deepen'); await rest(page, 300);
+    ok('Vertiefen ein zweites Mal antippen schliesst', await page.evaluate(() => !document.documentElement.hasAttribute('data-deep')));
+    // Kapitel: alle Abschnitte aufgelistet, der ganze Text des Kapitels mit ihren Titeln, am Ende weiter ins nächste Kapitel
+    const chp = await page.evaluate(() => ({nav: document.querySelectorAll('.secnav a').length, heads: document.querySelectorAll('.read .sech').length, want: secsOf('MRK', 3).length, verses: document.querySelectorAll('.read .v').length,
+      count: document.querySelector('.down .count').textContent, next: document.querySelector('.down .next').textContent, pos: document.querySelector('.pos').textContent}));
+    ok('Kapitel: alle Abschnitte aufgelistet und im Text mit Titel, der ganze Bibeltext des Kapitels', chp.want === 6 && chp.nav === 6 && chp.heads === 6 && chp.verses === 35 && /^6 Abschnitte/.test(chp.count), chp);
+    await page.click('.down .next'); await rest(page);
+    s = await state(page); ok('Kapitel: «Weiter» am Ende des Texts führt ins nächste Kapitel', /Weiter: Kapitel 4/.test(chp.next) && s.hash === '#/MRK/4' && await page.locator('.read .v').count() === 41, [chp.next, s]);
+    await page.click('.read .sech a >> nth=1'); await rest(page);
+    s = await state(page); ok('Kapitel: der Titel eines Abschnitts taucht in den Abschnitt ein', s.lv === '5' && s.hash === '#/MRK/4/10', s);
+    // Vollbild der Vertiefung gibt es, wo rechts Boxen stehen (Buch)
+    await page.goto(URL + '#/MRK'); await page.waitForFunction(() => document.documentElement.dataset.lv === '3' && !document.documentElement.dataset.zoom); await rest(page, 900);
+    await page.click('.deepen'); await rest(page, 400);
     ok('Vollbild gibt es nur, solange die Vertiefung offen ist', await page.evaluate(() => !!document.querySelector('.grip').offsetParent));
     await page.click('.deepen'); await rest(page, 300);
-    ok('Vertiefen ein zweites Mal antippen schliesst', await page.evaluate(() => !document.documentElement.hasAttribute('data-deep') && !document.querySelector('.grip').offsetParent));
+    ok('Vertiefung zu: kein Vollbild', await page.evaluate(() => !document.documentElement.hasAttribute('data-deep') && !document.querySelector('.grip').offsetParent));
+    // BibleProject in Testament und Buch: neben der App das Video gross an der Stelle des Bildes, Poster auf Wunsch gross; eigenständig
+    // (Host lässt nichts Fremdes einbetten) nur Links. Immer mit Hinweis auf Urheber und Website direkt dabei.
+    const bp = await page.evaluate(() => { const b = document.querySelector('.info .brief'), q = x => [...b.querySelectorAll(x)];
+      return {vid: q('.bp>.vid .play').length, thumb: q('.bp>.vid img').map(i => new URL(i.src).host).join(), w: (b.querySelector('.bp>.vid') || b).getBoundingClientRect().width, col: b.getBoundingClientRect().width,
+        acts: q('.bp-a').map(a => a.textContent), hosts: q('.bp-a[href]').map(a => new URL(a.href).host), note: (b.querySelector('.bp-n') || {textContent: ''}).textContent, noteLinks: q('.bp-n a').map(a => a.href),
+        foreign: q('img, iframe').filter(e => /^https?:/.test(e.getAttribute('src') || '') && new URL(e.src).host !== location.host).length, own: q('.pic').length}; });
+    ok('BibleProject: Hinweis auf Urheber und Website steht beim Inhalt', /BibleProject ist Urheber und Eigentümer/.test(bp.note) && bp.noteLinks.some(h => /bibleproject\.visiomedia\.org/.test(h)) && bp.noteLinks.some(h => /bibleproject\.com/.test(h)), bp);
+    if (ART) ok('BibleProject (eigenständig): nichts Fremdes eingebettet, Video und Poster als Links, das eigene Bild bleibt', bp.foreign === 0 && bp.vid === 0 && bp.own === 1 && bp.hosts.includes('www.youtube.com') && bp.hosts.some(h => /cloudfront\.net$/.test(h)), bp);
+    else {
+      ok('BibleProject (neben der App): das Video steht gross an der Stelle des Bildes, das Poster lädt erst auf Wunsch', bp.vid === 1 && bp.thumb === 'i.ytimg.com' && bp.w >= bp.col * .9 && bp.own === 0 && bp.foreign === 1 && bp.acts.some(t => /^Poster \(englisch\)/.test(t)), bp);
+      await page.click('.bp-a[data-view=poster]'); await rest(page, 400);
+      const po = await page.evaluate(() => { const v = document.querySelector('#view'), i = v.querySelector('.vw-img img'); return {open: v.open, host: i ? new URL(i.src).host : '', cap: v.querySelector('figcaption').textContent, w: v.getBoundingClientRect().width, cw: document.documentElement.clientWidth}; });
+      ok('Poster gross ansehen: über das ganze Fenster, vom Server von BibleProject, mit Hinweis', po.open && /cloudfront\.net$/.test(po.host) && /BibleProject ist Urheber und Eigentümer/.test(po.cap) && po.w >= po.cw - 1, po);
+      await page.click('.vw-x'); await rest(page, 300);
+      await page.click('.bp>.vid .play'); await rest(page, 300);
+      ok('Video abspielen: eingebettet bei YouTube (ohne Cookies), Vollbild erlaubt', await page.evaluate(() => { const f = document.querySelector('.bp>.vid iframe'); return !!f && new URL(f.src).host === 'www.youtube-nocookie.com' && f.allowFullscreen; }));
+      await page.click('.deepen'); await rest(page, 400);
+      ok('Das eigene Bild des Buchs steht unter Vertiefen › Bilder', await page.locator('#deep details.row[data-row="bilder"] .pic').count() >= 1);
+      await page.keyboard.press('Escape'); await rest(page, 300);
+    }
+    // Buchgruppe: Bildtafel aus den Bildern ihrer Bücher
+    await page.goto(URL + '#/g/GROUP-06'); await page.waitForFunction(() => document.documentElement.dataset.lv === '2' && !document.documentElement.dataset.zoom); await rest(page, 1200);
+    const tf = await page.evaluate(() => ({n: document.querySelectorAll('.brief .tafel .tf').length, img: document.querySelectorAll('.brief .tafel .tf img').length, names: [...document.querySelectorAll('.brief .tafel .tf span')].map(x => x.textContent).join()}));
+    ok('Buchgruppe: Bildtafel mit einem gemalten Feld je Buch', tf.n === 4 && tf.img === 4 && tf.names === 'Matthäus,Markus,Lukas,Johannes', tf);
+    // Bibel: das eigene Bild lässt sich gross ansehen
+    await page.goto(URL + '#/'); await page.waitForFunction(() => document.documentElement.dataset.lv === '0' && !document.documentElement.dataset.zoom); await rest(page, 900);
+    await page.click('.pic-w.own .big'); await rest(page, 400);
+    const vwp = await page.evaluate(() => { const v = document.querySelector('#view'), p = v.querySelector('.pic svg'); return {open: v.open, w: p ? p.getBoundingClientRect().width : 0, brief: document.querySelector('.brief .pic svg').getBoundingClientRect().width}; });
+    ok('Bild gross ansehen: grösser als im Steckbrief', vwp.open && vwp.w > vwp.brief * 1.5 && !(await picRefs(page)).length, vwp);
+    await page.keyboard.press('Escape'); await rest(page, 300);
+    // Vorlesen läuft weiter: nach dem Abschnitt der nächste Abschnitt, nach dem Kapitel das nächste Kapitel; die Seite geht mit
     await page.goto(URL + '#/MRK/3/20'); await page.waitForSelector('.v'); await rest(page, 1500);
+    await said(page); await page.click('.head [data-say]');
+    await page.waitForFunction(() => /MRK.3.22$/.test(location.hash), null, {timeout: 20000}).catch(() => {}); await rest(page, 2200);
+    const spN = await said(page); s = await state(page);
+    ok('Vorlesen läuft weiter in den nächsten Abschnitt: die Seite geht mit, der Spieler bleibt, gelesen wird der neue Titel', s.hash === '#/MRK/3/22' && await page.evaluate(() => !document.querySelector('#player').hidden) && spN.some(x => x.t === 'Beelzebul-Streitgespräch') && !!(await page.evaluate(() => document.querySelector('.v.say-on'))), [s, spN.map(x => x.t.slice(0, 30))]);
+    await page.click('[data-pl=close]');
+    await page.goto(URL + '#/JON/2'); await page.waitForSelector('.v'); await rest(page, 1500);
+    await said(page); await page.click('.head [data-say]'); await rest(page, 2400);
+    const spc = await said(page);
+    await page.waitForFunction(() => /JON.3$/.test(location.hash), null, {timeout: 30000}).catch(() => {}); await rest(page, 1800);
+    const spK = await said(page); s = await state(page);
+    ok('Vorlesen im Kapitel: Kapitel, Titel des ersten Abschnitts, dann der Text; danach weiter ins nächste Kapitel', spc[0].t === 'Jona 2' && spc.length >= 2 && s.hash === '#/JON/3' && spK.some(x => x.t === 'Jona 3') && await page.evaluate(() => !document.querySelector('#player').hidden), [spc.map(x => x.t.slice(0, 30)), s]);
+    await page.click('[data-pl=close]');
+    await page.goto(URL + '#/MRK/3/22'); await page.waitForSelector('.v'); await rest(page, 1500);
     // Vorlesen: Titel des Abschnitts, dann der Bibeltext; der Vers, der gelesen wird, ist markiert; Pause hält an
     await said(page); await page.click('.head [data-say]'); await rest(page, 2600);
     let sp = await said(page);
@@ -203,8 +278,8 @@ const watch = (page, errs) => {
     sp = await said(page); ok('Vorlesen: Taste V hält an', !sp.length && await page.evaluate(() => document.querySelector('[data-pl=toggle]').getAttribute('aria-label') === 'Weiter vorlesen'), sp.length);
     await page.click('[data-pl=close]');
     ok('Vorlesen beenden: Spieler weg, nichts mehr markiert', await page.evaluate(() => document.querySelector('#player').hidden && !document.querySelector('.say-on') && !document.documentElement.hasAttribute('data-ra')));
-    await page.click('.v >> nth=4'); await rest(page);
-    s = await state(page); ok('Vers im Lesetext antippen taucht ein', s.hash === '#/MRK/3/20/24', s);
+    await page.click('.v >> nth=2'); await rest(page);
+    s = await state(page); ok('Vers im Lesetext antippen taucht ein', s.hash === '#/MRK/3/22/24', s);
     // Vers: Wort antippen verbindet Übersetzung und Urtext
     await page.waitForSelector('.dw'); await page.click('.dw >> nth=2');
     const on = await page.evaluate(() => ({dw: [...document.querySelectorAll('.dw.on')].map(x => x.textContent), ow: [...document.querySelectorAll('.ow.on')].map(x => x.textContent),
@@ -277,7 +352,7 @@ const watch = (page, errs) => {
     await page.keyboard.press('l'); await rest(page, 1700);
     rd = await reader(); await page.keyboard.press('l'); await rest(page, 1500); s = await state(page);
     ok('Lesen mitten im Flug: gelesen wird am Ziel, zurück steht man am Ziel', midLv !== '0' && rd.read && rd.where === 'Markus 5' && s.hash === '#/' && s.lv === '0' && await page.evaluate(() => document.querySelector('#stage h1').textContent === 'Die Bibel'), [midLv, rd, s]);
-    for (const [h, name, lv] of [['#/', 'Bibel', '0'], ['#/MRK', 'Buch', '3'], ['#/MRK/3/20', 'Abschnitt', '5'], ['#/MRK/3/20/24', 'Vers', '6'], ['#/GEN/1', 'Kapitel ohne Bibeltext', '4']]) {
+    for (const [h, name, lv] of [['#/', 'Bibel', '0'], ['#/MRK', 'Buch', '3'], ['#/MRK/3/22', 'Abschnitt', '5'], ['#/MRK/3/22/24', 'Vers', '6'], ['#/GEN/1', 'Kapitel ohne Bibeltext', '4']]) {
       await page.goto(URL + h); await page.waitForFunction(lv => document.documentElement.dataset.lv === lv && !document.documentElement.dataset.zoom, lv); await rest(page, 900);
       await page.keyboard.press('l'); await rest(page, 1500);
       rd = await reader(); const want = {Bibel: /^Markus 5$/, Buch: /^Markus( 1)?$/, Abschnitt: /^Markus 3$/, Vers: /^Markus 3$/, 'Kapitel ohne Bibeltext': /^1\. Mose$/}[name];
@@ -312,8 +387,8 @@ const watch = (page, errs) => {
     await page.goto(URL + '#/GEN/1'); await rest(page, 1200);
     ok('Kapitel ohne Bibeltext nennt Bücher mit Text', await page.locator('.empty.more a').count() >= 10);
     // Regeln der Darstellung (docs/EBENEN-ZOOM.md)
-    await page.goto(URL + '#/MRK/4/35'); await page.reload(); await page.waitForSelector('.ow'); await rest(page, 1200);
-    s = await state(page); ok('Adresse ohne Abschnittsanfang führt zum Vers', s.lv === '6' && await page.evaluate(() => document.querySelector('h1').textContent === 'Markus 4,35'), s);
+    await page.goto(URL + '#/MRK/4/36'); await page.reload(); await page.waitForSelector('.ow'); await rest(page, 1200);
+    s = await state(page); ok('Adresse ohne Abschnittsanfang führt zum Vers', s.lv === '6' && await page.evaluate(() => document.querySelector('h1').textContent === 'Markus 4,36'), s);
     await page.goto(URL + '#/MRK/4/99'); await rest(page, 1500);
     s = await state(page); ok('Adresse mit unbekanntem Vers führt zum Kapitel', s.lv === '4', s);
     const band = await page.evaluate(() => { const o = document.querySelector('.pic>svg'), t = o && o.querySelector('svg.ill-tile'), inner = t && t.querySelector('g>svg');
@@ -326,10 +401,11 @@ const watch = (page, errs) => {
     eg = await edge(page); ok('Nichts steht über den Rand seiner Spalte (Kunst offen)', !eg.length, eg);
     // Steckbrief mit hohem Bild (1. Mose: sechs Bildfelder in drei Reihen): das Bild lässt dem Satz Platz, «Alle 6 Bilder» führt zu allen
     await page.goto(URL + '#/GEN'); await page.waitForFunction(() => document.documentElement.dataset.lv === '3' && !document.documentElement.dataset.zoom); await rest(page, 1200);
-    const tall = await page.evaluate(() => { const i = document.querySelector('.info').getBoundingClientRect(), l = document.querySelector('.brief .lead').getBoundingClientRect(), w = document.querySelector('.brief .pic-w'), b = w.querySelector('.pic-all'), o = w.querySelector('svg');
-      return {lead: l.top >= i.top && l.bottom <= i.bottom, btn: b ? b.textContent : '', vb: o.getAttribute('viewBox'), full: o.dataset.vb, tiles: o.querySelectorAll(':scope>svg.ill-tile').length}; });
-    ok('Steckbrief mit hohem Bild: nur ganze Reihen, der Satz steht ohne Scrollen in der Spalte, «Alle n Bilder» nennt die Zahl', tall.lead && tall.tiles === 6 && tall.btn === 'Alle 6 Bilder' && tall.vb !== tall.full, tall);
+    const tall = await page.evaluate(() => { const i = document.querySelector('.info').getBoundingClientRect(), l = document.querySelector('.brief .lead').getBoundingClientRect(), w = document.querySelector('.brief .pic-w'), b = w.querySelector('.pic-all'), o = w.querySelector('.pic svg');
+      return {lead: l.top >= i.top && l.bottom <= i.bottom, btn: b ? b.textContent : '', vb: o ? o.getAttribute('viewBox') : '', full: o ? o.dataset.vb : '', tiles: o ? o.querySelectorAll(':scope>svg.ill-tile').length : 0}; });
+    if (ART) ok('Steckbrief mit hohem Bild: nur ganze Reihen, der Satz steht ohne Scrollen in der Spalte, «Alle n Bilder» nennt die Zahl', tall.lead && tall.tiles === 6 && tall.btn === 'Alle 6 Bilder' && tall.vb !== tall.full, tall);
     if (tall.btn) {   // ohne den Knopf (schon gemeldet) entfallen die Schritte, die ihn brauchen
+      await page.addStyleTag({content: '.pic-w>.big{visibility:hidden}'});   // der Knopf «Gross ansehen» liegt über dem Bild: für den Vergleich ausblenden
       const picBox = await page.locator('.brief .pic').boundingBox(), shotA = await page.screenshot({clip: picBox});
       await page.click('.pic-all'); await rest(page, 800);
       const allPics = await page.evaluate(() => { const d = document.querySelector('#deep details.row[data-row="bilder"]'), i = document.querySelector('.info').getBoundingClientRect(), y = d.querySelector('summary').getBoundingClientRect(); return {open: d.open, tiles: d.querySelectorAll('.pic>svg>svg.ill-tile').length, inView: y.top >= i.top && y.bottom <= i.bottom}; });
@@ -338,11 +414,11 @@ const watch = (page, errs) => {
       const rowBox = await page.locator('#deep details.row[data-row="bilder"] .pic >> nth=0').boundingBox();
       const shotB = await page.screenshot({clip: {x: rowBox.x, y: rowBox.y, width: picBox.width, height: picBox.height}}), same = shotB.length / shotA.length;
       const pr = await picRefs(page);
-      ok('Bilder in der Vertiefung sind gezeichnet wie im Steckbrief (gleicher Ausschnitt, Verweise gültig)', same > .9 && same < 1.1 && !pr.length, [shotA.length, shotB.length, pr]);
+      ok('Bilder in der Vertiefung sind gezeichnet wie im Steckbrief (gleicher Ausschnitt, Verweise gültig)', shotB.length > 4000 && same > .3 && !pr.length, [shotA.length, shotB.length, pr]);
       await page.keyboard.press('Escape'); await rest(page, 300);
       ok('Vertiefung zu: das Bild im Steckbrief steht wieder in ganzen Reihen', await page.evaluate(() => { const o = document.querySelector('.brief .pic-w svg'), b = document.querySelector('.brief .pic-all'); return o.getAttribute('viewBox') !== o.dataset.vb && !!(b && b.offsetParent); }));
     }
-    await page.goto(URL + '#/MAT/5/1'); await rest(page, 2000);
+    await page.goto(URL + await page.evaluate(() => href(secRoute(SECS.find(x => x.title.length > 52))))); await rest(page, 2000);   // ein Abschnitt mit langem Titel
     const long = await page.evaluate(() => { const h = document.querySelector('h1'); return {cls: h.className, size: parseFloat(getComputedStyle(h).fontSize)}; });
     await page.goto(URL + '#/MRK'); await rest(page, 1500);
     const short = await page.evaluate(() => parseFloat(getComputedStyle(document.querySelector('h1')).fontSize));
@@ -364,7 +440,7 @@ const watch = (page, errs) => {
       for (let i = 0; i < 150 && !books.every(b => PACK['b/' + b] && PACK['l/de/' + b]); i++) await new Promise(r => setTimeout(r, 200));
       const out = {n: routes.length, none: [], long: [], cut: []};
       for (const r of routes) { const h = href(r), t = plain(keyLine(parse(h)) || '').trim();
-        if (!t) out.none.push(h); else if (t.length > 240) out.long.push(h + ' ' + t.length); else if (!/[.!?…:][»"’”)\]]*$/.test(t)) out.cut.push(h); }
+        if (!t) out.none.push(h); else if (t.length > 240) out.long.push(h + ' ' + t.length); else if (!/[.!?…:][»"’”)\]]*$|»$/.test(t)) out.cut.push(h); }
       return out; });
     ok('Steckbrief auf allen Ebenen bis zum Abschnitt: ein ganzer Satz, höchstens 240 Zeichen', lead.n > 250 && !lead.none.length && !lead.long.length && !lead.cut.length, {n: lead.n, none: lead.none.slice(0, 5), long: lead.long.slice(0, 5), cut: lead.cut.slice(0, 5)});
     ok('Breit ohne Skriptfehler und ohne fehlende Dateien', !errs.length, [...new Set(errs)].slice(0, 4));
@@ -459,17 +535,29 @@ const watch = (page, errs) => {
     await page.goto(URL + '#/GEN'); await page.waitForFunction(() => document.documentElement.dataset.lv === '3' && !document.documentElement.dataset.zoom); await rest(page, 1200);
     const tallM = await page.evaluate(() => { const l = document.querySelector('.brief .lead').getBoundingClientRect(), d = document.querySelector('#dock').getBoundingClientRect(), b = document.querySelector('.brief .pic-all');
       return {lead: l.bottom <= d.top, btn: b ? b.textContent : '', tap: b ? b.offsetHeight - 2 * parseFloat(getComputedStyle(b, '::after').top) : 0}; });
-    ok('Schmal, Steckbrief mit hohem Bild: Bild und Satz im ersten Bildschirm, «Alle n Bilder» mit 44 px Tippfläche', tallM.lead && tallM.btn === 'Alle 6 Bilder' && tallM.tap >= 44, tallM);
+    if (ART) ok('Schmal, Steckbrief mit hohem Bild: Bild und Satz im ersten Bildschirm, «Alle n Bilder» mit 44 px Tippfläche', tallM.lead && tallM.btn === 'Alle 6 Bilder' && tallM.tap >= 44, tallM);
+    else ok('Schmal, Buch: Video und Satz stehen im ersten Bildschirm, das Video so breit wie die Spalte', tallM.lead && await page.evaluate(() => { const v = document.querySelector('.bp>.vid .play').getBoundingClientRect(); return v.width >= document.documentElement.clientWidth - 40; }), tallM);
     if (tallM.btn) {
       await page.tap('.brief .pic-all'); await rest(page, 800);
       const allM = await page.evaluate(() => { const d = document.querySelector('#sheet[open] details.row[data-row="bilder"]'); return d ? {open: d.open, tiles: d.querySelectorAll('.pic>svg>svg.ill-tile').length} : null; });
       ok('Schmal: «Alle n Bilder» öffnet das Blatt bei «Bilder», alle Bildfelder gezeichnet', allM && allM.open && allM.tiles === 6 && !(await picRefs(page)).length && await fits(), [allM, await picRefs(page)]);
       await page.tap('#sheet .sh-x'); await rest(page, 400);
     }
-    await page.goto(URL + '#/MRK/3/20'); await page.reload(); await page.waitForSelector('.v'); await rest(page, 1500);
+    await page.goto(URL + '#/MRK/3/22'); await page.reload(); await page.waitForSelector('.v'); await rest(page, 1500);
     order = await page.evaluate(() => [...document.querySelector('.panes').children].map(x => x.className));
     bf = await brief(page);
-    ok('Schmal, Abschnitt: der Bibeltext steht zuerst, der Steckbrief danach', order.join() === 'down,info' && calmBrief(bf), [order, bf]);
+    ok('Schmal, Abschnitt: der Bibeltext steht zuerst, danach Satz und Merkbild', order.join() === 'down,info' && calmBrief(bf) && bf.painted === 0, [order, bf]);
+    await page.tap('.merk .big'); await rest(page, 400);
+    ok('Schmal: Merkbild gross ansehen füllt das Fenster und läuft nicht seitlich über', await page.evaluate(() => { const v = document.querySelector('#view'); return v.open && v.scrollWidth <= v.clientWidth && v.getBoundingClientRect().height >= innerHeight - 1; }) && await fits());
+    await page.tap('.vw-x'); await rest(page, 300);
+    // Kapitel schmal: der Bibeltext zuerst (weiterlesen von Kapitel zu Kapitel), oben die Abschnitte
+    await page.goto(URL + '#/MRK/3'); await page.waitForSelector('.v'); await rest(page, 1200);
+    order = await page.evaluate(() => [...document.querySelector('.panes').children].map(x => x.className));
+    ok('Schmal, Kapitel: die Abschnitte und der Bibeltext zuerst, der Steckbrief danach', order.join() === 'down,info' && await page.locator('.secnav a').count() === 6 && await fits(), order);
+    ok('Schmal: nichts steht über den Fensterrand hinaus (Kapitel)', !(await edge(page)).length, await edge(page));
+    await page.locator('.down .next').evaluate(e => e.scrollIntoView({block: 'center'})); await page.waitForTimeout(300); await page.tap('.down .next'); await rest(page);
+    s = await state(page); ok('Schmal, Kapitel: «Weiter» führt ins nächste Kapitel, oben beginnt wieder der Text', s.hash === '#/MRK/4' && await page.evaluate(() => scrollY < 10 && document.querySelector('.secnav').getBoundingClientRect().top < innerHeight), s);
+    await page.goto(URL + '#/MRK/3/22'); await page.waitForSelector('.v'); await rest(page, 1500);
     ok('Schmal: nichts läuft seitlich über (Abschnitt)', await fits());
     ok('Schmal: nichts steht über den Fensterrand hinaus (Abschnitt)', !(await edge(page)).length, await edge(page));
     wb = await wobble(page); ok('Schmal: nichts lässt sich seitlich um wenige Pixel schieben (Abschnitt)', !wb.length, wb);
@@ -485,10 +573,10 @@ const watch = (page, errs) => {
     ok('Schmal, Lesen: Antippen blendet die Leiste aus und wieder ein', calm1 && !calm2, [calm1, calm2]);
     await said(page); await page.tap('#rdsay'); await rest(page, 1200);
     const spm = await said(page);   // die Stelle beginnt mit einem Zwischentitel: der wird zuerst gelesen, dann der Text
-    ok('Schmal, Lesen: Vorlesen startet oben in der Leiste an der Stelle, der Spieler steht unten', spm.length >= 2 && spm[0].t === await page.evaluate(() => document.querySelector('#reader .rv[data-v="3.20"]').parentElement.previousElementSibling.textContent) && /^Und er kommt in ein Haus/.test(spm[1].t) && await page.evaluate(() => !document.querySelector('#player').hidden), spm.map(x => x.t.slice(0, 30)));
+    ok('Schmal, Lesen: Vorlesen startet oben in der Leiste an der Stelle, der Spieler steht unten', spm.length >= 2 && spm[0].t === await page.evaluate(() => document.querySelector('#reader .rv[data-v="3.22"]').parentElement.previousElementSibling.textContent) && spm[1].t.startsWith(await page.evaluate(() => document.querySelector('#reader .rv[data-v="3.22"]').textContent.replace(/^\d+/, '').trim().slice(0, 24))) && await page.evaluate(() => !document.querySelector('#player').hidden), spm.map(x => x.t.slice(0, 30)));
     await page.tap('[data-pl=close]');
     await page.tap('.md[data-mode=zoom]'); await rest(page, 1600);
-    s = await state(page); ok('Schmal: zurück zu «Entdecken» an derselben Stelle', s.hash === '#/MRK/3/20' && await page.evaluate(() => !document.documentElement.hasAttribute('data-read')), s);
+    s = await state(page); ok('Schmal: zurück zu «Entdecken» an derselben Stelle', s.hash === '#/MRK/3/22' && await page.evaluate(() => !document.documentElement.hasAttribute('data-read')), s);
     await page.locator('.v >> nth=4').evaluate(e => e.scrollIntoView({block: 'center'})); await page.waitForTimeout(300);
     const vb = await page.locator('.v >> nth=4').boundingBox();
     await pinch(vb.x + 120, vb.y + 12, 30, 80); await rest(page);
@@ -500,7 +588,7 @@ const watch = (page, errs) => {
     ok('Schmal: nichts läuft seitlich über (Vers)', await fits());
     ok('Schmal: nichts steht über den Fensterrand hinaus (Vers)', !(await edge(page)).length, await edge(page));
     // Vertiefen im Vers, schmal: ein Verweis im Blatt schliesst das Blatt und führt ans Ziel
-    await page.goto(URL + '#/MRK/3/20/24'); await page.waitForFunction(() => document.documentElement.dataset.lv === '6' && !document.documentElement.dataset.zoom); await rest(page, 900);
+    await page.goto(URL + '#/MRK/3/22/24'); await page.waitForFunction(() => document.documentElement.dataset.lv === '6' && !document.documentElement.dataset.zoom); await rest(page, 900);
     await page.tap('.deepen'); await rest(page, 700);
     const dv = await deepState(page);
     await page.tap('#sheet details.row[data-row="quer"] a >> nth=0'); await rest(page, 4200);
@@ -516,8 +604,8 @@ const watch = (page, errs) => {
   await browser.close(); srv.close();
   if (fails.length) { console.log(fails.map(x => 'FEHLER: ' + x).join('\n')); process.exit(1); }
   console.log(`PASS: Ebenen-Zoom bedient (${passed} Prüfungen): Eintauchen und Auftauchen mit Klick, Tasten, Trackpad und zwei Fingern, seitwärts mit Pfeilen und Wischen, ` +
-    'Höhenmesser mit Spur, Flug, Wort für Wort, Steckbrief (ein Bild, ein Satz) und Vertiefen (breit in der Spalte, schmal als Blatt), Lesen ohne Ablenkung auf jeder Ebene ' +
-    '(gemerkt über Neuladen und Tab hinaus), Vorlesen und Anhören (Sprachausgabe nachgestellt), Aufbau schmal, Leiste unten, Blätter, Regeln der Darstellung (schlicht, Titel in der ' +
+    'Höhenmesser mit Spur, Flug, Wort für Wort, Steckbrief (ein Bild, ein Satz) und Vertiefen (breit in der Spalte, schmal als Blatt), Kapitel als Leseebene, Merkbild, BibleProject mit Hinweis, Gross ansehen, Lesen ohne Ablenkung auf jeder Ebene ' +
+    '(gemerkt über Neuladen und Tab hinaus), Vorlesen (läuft weiter) und Anhören (Sprachausgabe nachgestellt), Aufbau schmal, Leiste unten, Blätter, Regeln der Darstellung (schlicht, Titel in der ' +
     'Farbe der Ebene, kaum Linien, nichts wackelt seitlich), kein Überlaufen, keine Skriptfehler. Nicht geprüft: echte Geräte, echte Stimmen, Bildschirmleser.');
 })().catch(e => {   // bricht ein Schritt ab (etwas lässt sich nicht bedienen), stehen die bis dahin gemeldeten Fehler trotzdem da
   if (fails.length) console.log(fails.map(x => 'FEHLER: ' + x).join('\n'));

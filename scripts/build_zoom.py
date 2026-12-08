@@ -5,6 +5,8 @@ Die Seite liegt neben der App und lädt dieselben Pakete (b/…, l/de/…, fig/�
 app/zoom/videos.json, die Buchvideos von BibleProject – Deutsch (YouTube-Kennung und Titel je Buch), und app/zoom/orte.json,
 die Orte je Vers für die Karte in Kapitel und Abschnitt (OpenBible.info, CC BY 4.0; erzeugt mit scripts/zoom_orte.py),
 dazu app/zoom/kunst.json, Werke zu biblischen Szenen (Art Institute of Chicago, gemeinfrei; erzeugt mit scripts/zoom_kunst.py).
+app/zoom/bibleproject.json nennt die Adressen der Poster von BibleProject (nur Adressen; LIZENZEN.md). Je Buch mit Kernanalysen
+entsteht ein Paket z/<BUCH> mit dem Aufbau der Abschnitte für das Merkbild (data/core-analyses, siehe merkbilder).
 Dazu kommen zwei Auszüge aus data/: Wörter je Buch im hochdeutschen Lesetext (für die Lesezeit) und die Stationen
 «Wie die Bibel zu dir kam» (Handschriften, Ausgaben, Übersetzungen; Texte und Datierungen aus ihren Datensätzen).
 Die Schrift der Seite (Literata, SIL OFL 1.1) liegt in app/zoom/fonts/ und wird mitkopiert.
@@ -98,6 +100,32 @@ else:
     d = daten_voll()
     ZWISCHEN.write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
+
+
+def merkbilder():
+    """Merkbild je Abschnitt: der Aufbau aus der Kernanalyse (data/core-analyses, Feld structure: Einheiten mit Muster, Bildform
+    und Gliedern) und die Kernworte der tragenden Momente. Nur was im Datensatz steht; die Seite ordnet es nach der Bildform an
+    (docs/STRUKTURKATALOG.md). Ein Paket je Buch (z/<BUCH>), Schlüssel ist der Umfang des Abschnitts."""
+    je_buch = {}
+    for f in sorted((ROOT / "data/core-analyses").glob("CORE-*.json")):
+        r = json.loads(f.read_text(encoding="utf-8"))
+        st = r.get("structure")
+        if r.get("level") != "section" or not st:
+            continue
+        units = {u["id"]: {"v": u.get("visual") or "", "p": u.get("pattern") or "", "t": u.get("subtype") or "",
+                           "e": [[e.get("role") or "", e.get("label") or "", e.get("ref") or "", e.get("child") or ""] for e in u["elements"]]}
+                 for u in st["units"]}
+        assert st["root"] in units and all(not e[3] or e[3] in units for u in units.values() for e in u["e"]), f"{r['id']}: Aufbau verweist ins Leere"
+        je_buch.setdefault(r["reference"].split(".")[0], {})[r["reference"]] = {
+            "root": st["root"], "u": units, "k": [[m["reference"], m.get("keywords") or []] for m in r.get("moments") or []]}
+    return je_buch
+
+
+def paket(daten: dict) -> bytes:
+    return gzip.compress(json.dumps(daten, ensure_ascii=False, separators=(",", ":")).encode("utf-8"), compresslevel=9, mtime=0)
+
+
+MERK = {buch: paket(d) for buch, d in merkbilder().items()}
 vorlage = (ROOT / "app/zoom/template.html").read_text(encoding="utf-8")
 # Die dunklen Farben stehen zweimal in der Vorlage (System dunkel; ausdrückliche Wahl data-theme="dark"): beide Blöcke gleich?
 _d1 = re.search(r'@media \(prefers-color-scheme:dark\)\{:root:not\(\[data-theme="light"\]\)\{(.*?)\}\}\n', vorlage, re.S)
@@ -126,7 +154,7 @@ for _name, _block in (("hell", _hell.group(1)), ("dunkel", _d2.group(1))):
 
 seite = vorlage
 for marker, payload in (("/*__NAV__*/null", d["nav"]), ("/*__SUMMARIES__*/null", d["sums"]), ("/*__SECTIONS__*/null", d["sections"]),
-                        ("/*__VIDEOS__*/null", rec("app/zoom/videos.json")), ("/*__WORDS__*/null", d["words"]),
+                        ("/*__VIDEOS__*/null", rec("app/zoom/videos.json")), ("/*__BP__*/null", {k: v for k, v in rec("app/zoom/bibleproject.json").items() if k != "source"}), ("/*__WORDS__*/null", d["words"]),
                         ("/*__WEG__*/null", d["weg"]), ("/*__ORTE__*/null", d["orte"]), ("/*__KUNST__*/null", rec("app/zoom/kunst.json"))):
     assert seite.count(marker) == 1, marker
     seite = seite.replace(marker, dump(payload))
@@ -137,7 +165,10 @@ out = ROOT / "build/bible"
 (out / "zoom.html").write_text(seite, encoding="utf-8")
 shutil.copytree(ROOT / "app/zoom/kunst", out / "kunst", dirs_exist_ok=True)   # Bilder zu «Kunst» (zoom_kunst.py)
 shutil.copytree(ROOT / "app/zoom/fonts", out / "fonts", dirs_exist_ok=True)   # Schrift (Literata, SIL OFL 1.1)
-print("PASS: build/bible/zoom.html")
+(out / "z").mkdir(exist_ok=True)
+for buch, daten in MERK.items():   # Merkbilder der Abschnitte (siehe merkbilder)
+    (out / f"z/{buch}.json.gz").write_bytes(daten)
+print(f"PASS: build/bible/zoom.html ({len(MERK)} Pakete Merkbilder, {sum(map(len, MERK.values())) // 1000} kB)")
 
 # ---- eigenständige Fassung (siehe oben)
 art = ROOT / "build/zoom-artefakt"
@@ -184,6 +215,9 @@ else:
     index.write_text(json.dumps(figs, separators=(",", ":")), encoding="utf-8")
     shutil.copytree(ROOT / "app/zoom/kunst", art / "kunst", dirs_exist_ok=True)
     shutil.copytree(ROOT / "app/zoom/fonts", art / "fonts", dirs_exist_ok=True)
+(art / "z").mkdir(parents=True, exist_ok=True)
+for buch, daten in MERK.items():
+    (art / f"z/{buch}.gz.txt").write_bytes(b64(daten))
 t = seite.replace("/*__BUILD__*/null", dump({"ext": ".gz.txt", "plain": True, "figs": figs, "embed": False}))
 # ohne Dokumentgerüst (der Host setzt es selbst): Titel als Name der Seite, Stil, Inhalt
 stil = re.search(r"<style>.*?</style>", t, re.S).group(0)
