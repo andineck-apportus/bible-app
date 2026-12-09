@@ -86854,15 +86854,15 @@
   },
   "GROUP-02-B2": {
     "datei": "img/GROUP-02-B2.webp",
-    "lauf": "20261209-054559-auto-neu",
+    "lauf": "20261209-062557-auto-neu",
     "variante": "r1v1",
     "modell": "gpt-image-2.5-flare",
     "uebernommen": "2026-12-09",
     "pruefung": {
       "ergebnis": "bestanden",
-      "punkte": 4,
-      "kern": 1,
-      "kern_fehlt_de": "Ein König ist erkennbar, aber weder Jerusalem noch das Leben Israels im Land sind eindeutig dargestellt.",
+      "punkte": 3,
+      "kern": 0,
+      "kern_fehlt_de": "Weder Israel im eigenen Land noch ein König, der in Jerusalem herrscht, ist erkennbar.",
       "regeln": [
         {
           "id": "G-RAND",
@@ -86871,7 +86871,7 @@
           "de": "Niemand und nichts Wichtiges ist vom Bildrand hart angeschnitten (Ausblenden ins Papier ist erlaubt)",
           "ergebnis": "ok",
           "antwort": "no",
-          "grund": "The figures and ground fade into the paper without being cut off by the border."
+          "grund": "The figures and city are contained within the picture."
         },
         {
           "id": "G-SCHRIFT",
@@ -86880,7 +86880,7 @@
           "de": "Keine gemalte Schrift, keine gemalten Sprechblasen",
           "ergebnis": "ok",
           "antwort": "no",
-          "grund": "No letters, numbers or speech bubbles are visible."
+          "grund": "No writing or speech bubbles are visible."
         },
         {
           "id": "G-NIMBUS",
@@ -86916,7 +86916,7 @@
           "de": "Keine Fehlbildungen (Hände, Arme, Gesichter)",
           "ergebnis": "ok",
           "antwort": "no",
-          "grund": "No clear anatomical anomaly is visible; some limbs are concealed or fade out."
+          "grund": "No clearly extra, missing or malformed body parts are visible."
         },
         {
           "id": "G-DOPPELT",
@@ -86925,7 +86925,7 @@
           "de": "Niemand erscheint doppelt (gleich gekleidete Mitglieder einer Gruppe zählen nicht)",
           "ergebnis": "ok",
           "antwort": "no",
-          "grund": "The similarly dressed older men are not clearly the same individual."
+          "grund": "The older men look similar, but are not clearly the same individual."
         },
         {
           "id": "G-KARIKATUR",
@@ -86943,7 +86943,7 @@
           "de": "Natürliche erwachsene Proportionen (kein Kindchenschema, kein Anime)",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "The adults have broadly natural proportions."
+          "grund": "The figures have natural adult proportions."
         },
         {
           "id": "G-REDUKTION",
@@ -86952,7 +86952,7 @@
           "de": "Leichtes Aquarell mit viel freiem Papier, Hintergrund leer oder sehr schlicht (wie die Stilvorlage)",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "The light watercolour has substantial white paper and a simple background."
+          "grund": "It is a light watercolour with substantial white space and a simple background."
         },
         {
           "id": "G-OBEN",
@@ -86961,16 +86961,7 @@
           "de": "Oberes Viertel weitgehend leer (Platz für Sprechblasen)",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "The upper quarter is mostly empty pale paper."
-        },
-        {
-          "id": "F-DAVID",
-          "ebene": "figur",
-          "stufe": "pflicht",
-          "de": "David erkennbar (schmaler Goldreif, Bart)",
-          "ergebnis": "ok",
-          "antwort": "yes",
-          "grund": "A bearded man wears a thin gold band around his head."
+          "grund": "The upper quarter is mostly pale, empty paper."
         },
         {
           "id": "B2-AELTESTE",
@@ -86979,7 +86970,7 @@
           "de": "Ältere Männer stehen vor dem König",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "Several grey-bearded older men stand facing him."
+          "grund": "Three grey-bearded older men stand facing the man with a gold-coloured band in his hair."
         },
         {
           "id": "B2-STADT",
@@ -86988,73 +86979,72 @@
           "de": "Eine Stadt auf einem Hügel im Hintergrund",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "A walled city is visible on raised ground in the background."
+          "grund": "A walled town is visible on raised ground in the background."
+        },
+        {
+          "id": "B2-KEIN-TEMPEL",
+          "ebene": "feld",
+          "stufe": "pflicht",
+          "de": "Kein Tempel in der Stadt (zu Davids Zeit steht noch keiner)",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "No temple or large columned building is visible in the town."
         }
       ],
-      "koepfe": {
-        "FIG-DAVID": {
-          "kopf": [
-            544,
-            285,
-            625,
-            413
-          ],
-          "sicher": "gitter"
-        }
-      },
+      "koepfe": {},
       "blind": {
-        "action": "Three gray-haired men with staffs face a crowned man. One leans forward with his head lowered, while the crowned man stands looking toward them.",
-        "story_guess": "Possibly Rehoboam consulting the older advisers, as in 1 Kings 12, but the image does not establish the story or moment conclusively.",
+        "action": "Three older men stand together, facing a younger man who looks back toward them. Two of the older men lean on walking sticks.",
+        "story_guess": "The younger man may represent Jesus with followers, but the visible details do not establish a particular Bible story or moment.",
         "cut_off": "",
         "text_in_picture": "",
-        "style": "A softly colored watercolor-style illustration with loose washes and moderately detailed figures and architecture."
+        "style": "A softly colored watercolor-style illustration with loose textures and moderately detailed figures."
       },
       "personen": [
         {
           "nr": 1,
-          "who": "Gray-haired bearded man on the left",
+          "who": "Elderly man on the left with a staff",
           "head": [
-            77,
-            346,
-            151,
-            460
+            107,
+            270,
+            175,
+            380
           ]
         },
         {
           "nr": 2,
-          "who": "Gray-haired bearded man holding a staff",
+          "who": "Elderly man in a reddish robe",
           "head": [
-            158,
-            333,
-            229,
-            448
+            198,
+            283,
+            263,
+            394
           ]
         },
         {
           "nr": 3,
-          "who": "Bowing gray-haired bearded man",
+          "who": "Bent elderly man with a staff",
           "head": [
-            322,
-            365,
-            400,
-            495
+            323,
+            311,
+            395,
+            430
           ]
         },
         {
           "nr": 4,
-          "who": "Bearded man wearing a gold circlet",
+          "who": "Bearded man in a purple robe and ochre cloak",
           "head": [
-            544,
-            285,
-            625,
-            413
+            554,
+            223,
+            618,
+            328
           ]
         }
       ],
       "modell": "gpt-6.1-terra + gpt-5.5",
-      "bild_sha": "09c502b336c4ae46",
+      "bild_sha": "44e8f86fc66eee43",
       "datum": "2026-12-09",
-      "plan_sha": "0a67702322375aad",
+      "plan_sha": "a16a26987b789a02",
       "regeln_version": "2026-10-28d",
       "prozess": "PROC-BILD-AQUARELL@2.4",
       "modell_bild": "gpt-image-2.5-flare",
@@ -87064,7 +87054,7 @@
       "ergebnis": "bestanden",
       "punkte": 1,
       "kern": 1,
-      "kern_fehlt_de": "Israel im Land und Jerusalem als Herrschaftsort sind nicht erkennbar.",
+      "kern_fehlt_de": "Weder die Königsherrschaft in Jerusalem noch Israels Leben im Land sind eindeutig erkennbar.",
       "regeln": [
         {
           "id": "S-GESICHT",
@@ -87086,8 +87076,8 @@
         }
       ],
       "blind": {
-        "action": "Three older men with staffs stand before a crowned man. One bends forward with his head lowered while the crowned man stands with his arms at his sides.",
-        "story_guess": "The crowned man could represent a biblical king of Jerusalem, perhaps David, but the picture does not establish a particular story or exact moment.",
+        "action": "Three older men stand together facing a younger man who is farther to the right. He turns his head back toward their side, with a walled city in the distance behind him.",
+        "story_guess": "Possibly David and the elders of Israel around the time he became king, but the picture does not establish the story or the exact moment.",
         "text_in_picture": [
           {
             "text": "2",
@@ -87095,27 +87085,27 @@
           },
           {
             "text": "Ein König herrscht in Jerusalem",
-            "location": "Bottom center"
+            "location": "Caption along the bottom"
           }
         ]
       },
       "modell": "gpt-6.1-terra + gpt-5.5",
-      "bild_sha": "1fcd6d734fbdb70e",
+      "bild_sha": "cea344531532a177",
       "datum": "2026-12-09",
       "prozess": "PROC-BILD-AQUARELL@2.4"
     }
   },
   "GROUP-02-B3": {
     "datei": "img/GROUP-02-B3.webp",
-    "lauf": "20261209-054559-auto-neu",
+    "lauf": "20261209-062557-auto-neu",
     "variante": "r1v1",
     "modell": "gpt-image-2.5-flare",
     "uebernommen": "2026-12-09",
     "pruefung": {
       "ergebnis": "bestanden",
-      "punkte": 3,
+      "punkte": 4,
       "kern": 1,
-      "kern_fehlt_de": "Die Wegführung ist erkennbar, aber die Zerstörung Jerusalems wird nicht beschrieben.",
+      "kern_fehlt_de": "Die Zerstörung Jerusalems wird nicht beschrieben; die Wegführung ist erkennbar.",
       "regeln": [
         {
           "id": "G-RAND",
@@ -87124,7 +87114,7 @@
           "de": "Niemand und nichts Wichtiges ist vom Bildrand hart angeschnitten (Ausblenden ins Papier ist erlaubt)",
           "ergebnis": "ok",
           "antwort": "no",
-          "grund": "The figures and objects do not touch a hard picture edge."
+          "grund": "The figures and objects are within the picture edges."
         },
         {
           "id": "G-SCHRIFT",
@@ -87169,349 +87159,7 @@
           "de": "Keine Fehlbildungen (Hände, Arme, Gesichter)",
           "ergebnis": "ok",
           "antwort": "no",
-          "grund": "No clear anatomical errors are visible."
-        },
-        {
-          "id": "G-DOPPELT",
-          "ebene": "allgemein",
-          "stufe": "pflicht",
-          "de": "Niemand erscheint doppelt (gleich gekleidete Mitglieder einer Gruppe zählen nicht)",
-          "ergebnis": "ok",
-          "antwort": "no",
-          "grund": "No two figures are clearly the same individual."
-        },
-        {
-          "id": "G-KARIKATUR",
-          "ebene": "allgemein",
-          "stufe": "pflicht",
-          "de": "Niemand karikiert oder als Volksgruppe stereotyp gezeichnet",
-          "ergebnis": "ok",
-          "antwort": "no",
-          "grund": "No clearly grotesque or stereotyped caricatures are visible."
-        },
-        {
-          "id": "G-PROPORTION",
-          "ebene": "allgemein",
-          "stufe": "pflicht",
-          "de": "Natürliche erwachsene Proportionen (kein Kindchenschema, kein Anime)",
-          "ergebnis": "ok",
-          "antwort": "yes",
-          "grund": "The adults have natural-looking proportions."
-        },
-        {
-          "id": "G-REDUKTION",
-          "ebene": "allgemein",
-          "stufe": "soll",
-          "de": "Leichtes Aquarell mit viel freiem Papier, Hintergrund leer oder sehr schlicht (wie die Stilvorlage)",
-          "ergebnis": "ok",
-          "antwort": "yes",
-          "grund": "It is a light watercolour with extensive white space and a simple background."
-        },
-        {
-          "id": "G-OBEN",
-          "ebene": "allgemein",
-          "stufe": "soll",
-          "de": "Oberes Viertel weitgehend leer (Platz für Sprechblasen)",
-          "ergebnis": "ok",
-          "antwort": "yes",
-          "grund": "The upper quarter is mostly empty pale paper."
-        },
-        {
-          "id": "F-BABYLONIER-NEUTRAL",
-          "ebene": "figur",
-          "stufe": "pflicht",
-          "de": "Babylonier nicht karikiert",
-          "ergebnis": "ok",
-          "antwort": "no",
-          "grund": "The soldiers' faces are not clearly grotesque or exaggerated."
-        },
-        {
-          "id": "B3-MAUER",
-          "ebene": "feld",
-          "stufe": "pflicht",
-          "de": "Zerstörte Stadt: Lücke in der Mauer oder Rauch",
-          "ergebnis": "ok",
-          "antwort": "yes",
-          "grund": "Smoke rises above the city."
-        },
-        {
-          "id": "B3-WEG",
-          "ebene": "feld",
-          "stufe": "pflicht",
-          "de": "Menschen gehen von der Stadt weg, von Soldaten begleitet",
-          "ergebnis": "ok",
-          "antwort": "yes",
-          "grund": "People walk away from the city alongside soldiers."
-        },
-        {
-          "id": "B3-GEWALT",
-          "ebene": "feld",
-          "stufe": "pflicht",
-          "de": "Keine gezeigte Gewalt",
-          "ergebnis": "ok",
-          "antwort": "no",
-          "grund": "No one is visibly being struck, wounded or lying dead."
-        }
-      ],
-      "koepfe": {
-        "FIG-GRUPPE-BABYLONIER": {
-          "kopf": [
-            350,
-            408,
-            400,
-            515
-          ],
-          "sicher": "gitter"
-        }
-      },
-      "blind": {
-        "action": "Two armed men accompany five people walking away from a walled city. The five carry brown bundles, and one woman looks back.",
-        "story_guess": "Possibly the exile of Judeans from Jerusalem, showing people being led away from the city with their belongings. The image does not establish the exact story or moment.",
-        "cut_off": "",
-        "text_in_picture": "",
-        "style": "A softly colored watercolor-style illustration with lightly outlined figures and a hazy, less detailed background."
-      },
-      "personen": [
-        {
-          "nr": 1,
-          "who": "Faint background person",
-          "head": [
-            211,
-            646,
-            221,
-            665
-          ]
-        },
-        {
-          "nr": 2,
-          "who": "Faint background person",
-          "head": [
-            235,
-            660,
-            245,
-            680
-          ]
-        },
-        {
-          "nr": 3,
-          "who": "Faint background person",
-          "head": [
-            251,
-            653,
-            261,
-            672
-          ]
-        },
-        {
-          "nr": 4,
-          "who": "Faint background person",
-          "head": [
-            273,
-            613,
-            285,
-            636
-          ]
-        },
-        {
-          "nr": 5,
-          "who": "Faint background person",
-          "head": [
-            289,
-            635,
-            301,
-            658
-          ]
-        },
-        {
-          "nr": 6,
-          "who": "Bearded soldier with pointed helmet and spear",
-          "head": [
-            350,
-            408,
-            400,
-            515
-          ]
-        },
-        {
-          "nr": 7,
-          "who": "Bearded captive in a white robe",
-          "head": [
-            469,
-            484,
-            523,
-            565
-          ]
-        },
-        {
-          "nr": 8,
-          "who": "Woman in a blue robe and veil",
-          "head": [
-            551,
-            474,
-            604,
-            569
-          ]
-        },
-        {
-          "nr": 9,
-          "who": "Young captive in a green robe",
-          "head": [
-            638,
-            519,
-            685,
-            593
-          ]
-        },
-        {
-          "nr": 10,
-          "who": "Bearded captive in a gray robe and head covering",
-          "head": [
-            712,
-            500,
-            785,
-            588
-          ]
-        },
-        {
-          "nr": 11,
-          "who": "Young woman in a green robe and veil",
-          "head": [
-            792,
-            551,
-            846,
-            618
-          ]
-        },
-        {
-          "nr": 12,
-          "who": "Bearded soldier with pointed helmet and spear",
-          "head": [
-            895,
-            451,
-            942,
-            561
-          ]
-        }
-      ],
-      "modell": "gpt-6.1-terra + gpt-5.5",
-      "bild_sha": "5c03fa270eacc1ad",
-      "datum": "2026-12-09",
-      "plan_sha": "f66e5354735c9e17",
-      "regeln_version": "2026-10-28d",
-      "prozess": "PROC-BILD-AQUARELL@2.4",
-      "modell_bild": "gpt-image-2.5-flare",
-      "bild_sha_quelle": "png vor Verkleinerung geprüft"
-    },
-    "schluss": {
-      "ergebnis": "bestanden",
-      "punkte": 2,
-      "kern": 2,
-      "kern_fehlt_de": "Nichts.",
-      "regeln": [
-        {
-          "id": "S-GESICHT",
-          "ebene": "kachel",
-          "stufe": "pflicht",
-          "de": "Keine Blase über Gesicht, Geste oder Haupthandlung",
-          "ergebnis": "ok",
-          "antwort": "no",
-          "grund": "No speech bubbles are visible."
-        },
-        {
-          "id": "S-LESBAR",
-          "ebene": "kachel",
-          "stufe": "pflicht",
-          "de": "Alle Worte vollständig und lesbar",
-          "ergebnis": "ok",
-          "antwort": "yes",
-          "grund": "The caption and page number are complete and readable."
-        }
-      ],
-      "blind": {
-        "action": "Two armed men walk with five people who carry brown belongings. Most of the people look down, while the woman in blue looks back toward the man behind her.",
-        "story_guess": "The caption and scene suggest the destruction of Jerusalem and the people being led into Babylonian exile, after the city's fall around 586 BCE. The moment shown is the departure of captives from the city.",
-        "text_in_picture": [
-          {
-            "text": "3",
-            "location": "bottom left, inside a circle"
-          },
-          {
-            "text": "Jerusalem zerstört, das Volk weggeführt",
-            "location": "caption at the bottom"
-          }
-        ]
-      },
-      "modell": "gpt-6.1-terra + gpt-5.5",
-      "bild_sha": "949bafc0572d5b6f",
-      "datum": "2026-12-09",
-      "prozess": "PROC-BILD-AQUARELL@2.4"
-    }
-  },
-  "GROUP-02-B4": {
-    "datei": "img/GROUP-02-B4.webp",
-    "lauf": "20261209-054559-auto-neu",
-    "variante": "r1v1",
-    "modell": "gpt-image-2.5-flare",
-    "uebernommen": "2026-12-09",
-    "pruefung": {
-      "ergebnis": "bestanden",
-      "punkte": 3,
-      "kern": 1,
-      "kern_fehlt_de": "Der Wiederaufbau passt, aber die Rückkehr der Menschen wird nicht erkennbar.",
-      "regeln": [
-        {
-          "id": "G-RAND",
-          "ebene": "allgemein",
-          "stufe": "pflicht",
-          "de": "Niemand und nichts Wichtiges ist vom Bildrand hart angeschnitten (Ausblenden ins Papier ist erlaubt)",
-          "ergebnis": "ok",
-          "antwort": "no",
-          "grund": "The figures and objects fade into the paper before the edges."
-        },
-        {
-          "id": "G-SCHRIFT",
-          "ebene": "allgemein",
-          "stufe": "pflicht",
-          "de": "Keine gemalte Schrift, keine gemalten Sprechblasen",
-          "ergebnis": "ok",
-          "antwort": "no",
-          "grund": "No writing or speech bubbles are visible."
-        },
-        {
-          "id": "G-NIMBUS",
-          "ebene": "allgemein",
-          "stufe": "pflicht",
-          "de": "Kein Heiligenschein",
-          "ergebnis": "ok",
-          "antwort": "no",
-          "grund": "No halo or glowing ring is visible."
-        },
-        {
-          "id": "G-EFFEKT",
-          "ebene": "allgemein",
-          "stufe": "pflicht",
-          "de": "Keine Licht- oder Zaubereffekte, die der Text nicht nennt",
-          "ergebnis": "ok",
-          "antwort": "no",
-          "grund": "No supernatural visual effects are visible."
-        },
-        {
-          "id": "G-MODERN",
-          "ebene": "allgemein",
-          "stufe": "pflicht",
-          "de": "Nichts Modernes (Kleidung, Muster, Gegenstände)",
-          "ergebnis": "ok",
-          "antwort": "no",
-          "grund": "No clearly modern or anachronistic items are visible."
-        },
-        {
-          "id": "G-KOERPER",
-          "ebene": "allgemein",
-          "stufe": "pflicht",
-          "de": "Keine Fehlbildungen (Hände, Arme, Gesichter)",
-          "ergebnis": "ok",
-          "antwort": "no",
-          "grund": "No clear anatomical errors are visible; some limbs are obscured."
+          "grund": "No clearly extra, missing or malformed body parts are visible."
         },
         {
           "id": "G-DOPPELT",
@@ -87529,7 +87177,7 @@
           "de": "Niemand karikiert oder als Volksgruppe stereotyp gezeichnet",
           "ergebnis": "ok",
           "antwort": "no",
-          "grund": "The figures are not visibly caricatured or grotesque."
+          "grund": "No clearly caricatured or stereotyped figures are visible."
         },
         {
           "id": "G-PROPORTION",
@@ -87547,7 +87195,7 @@
           "de": "Leichtes Aquarell mit viel freiem Papier, Hintergrund leer oder sehr schlicht (wie die Stilvorlage)",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "It is a light watercolour with extensive white paper and a loosely painted background."
+          "grund": "The light watercolour has extensive pale paper and a simple background."
         },
         {
           "id": "G-OBEN",
@@ -87556,7 +87204,298 @@
           "de": "Oberes Viertel weitgehend leer (Platz für Sprechblasen)",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "The upper quarter is mostly empty pale paper."
+          "grund": "The upper quarter is mostly pale, empty paper."
+        },
+        {
+          "id": "F-BABYLONIER-NEUTRAL",
+          "ebene": "figur",
+          "stufe": "pflicht",
+          "de": "Babylonier nicht karikiert",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "The soldiers' faces are not visibly grotesque or exaggerated."
+        },
+        {
+          "id": "B3-MAUER",
+          "ebene": "feld",
+          "stufe": "pflicht",
+          "de": "Zerstörte Stadt: Lücke in der Mauer oder Rauch",
+          "ergebnis": "ok",
+          "antwort": "yes",
+          "grund": "Smoke rises above the city."
+        },
+        {
+          "id": "B3-WEG",
+          "ebene": "feld",
+          "stufe": "pflicht",
+          "de": "Menschen gehen von der Stadt weg, von Soldaten begleitet",
+          "ergebnis": "ok",
+          "antwort": "yes",
+          "grund": "People walk away from the city with soldiers beside them."
+        },
+        {
+          "id": "B3-GEWALT",
+          "ebene": "feld",
+          "stufe": "pflicht",
+          "de": "Keine gezeigte Gewalt",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "No one is visibly being struck, wounded or lying dead."
+        },
+        {
+          "id": "B3-KEINE-SAEULEN",
+          "ebene": "feld",
+          "stufe": "soll",
+          "de": "Kein Tempel mit Säulen und Giebel (griechische Form)",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "A background building has columns, but no visible triangular pediment."
+        }
+      ],
+      "koepfe": {
+        "FIG-GRUPPE-BABYLONIER": {
+          "kopf": [
+            335,
+            378,
+            390,
+            491
+          ],
+          "sicher": "gitter"
+        }
+      },
+      "blind": {
+        "action": "Four people carrying bundles walk away from a city, with armed men at either end of the group. Most look downward, while the woman in red looks back.",
+        "story_guess": "Possibly the exile of the people of Judah after the fall of Jerusalem, showing captives being led away. The image alone does not establish the story or exact moment with certainty.",
+        "cut_off": "",
+        "text_in_picture": "",
+        "style": "A softly colored watercolor-style illustration with lightly drawn outlines and moderate detail."
+      },
+      "personen": [
+        {
+          "nr": 1,
+          "who": "Soldier in white with pointed bronze helmet and spear",
+          "head": [
+            335,
+            378,
+            390,
+            491
+          ]
+        },
+        {
+          "nr": 2,
+          "who": "Woman in blue with white head covering",
+          "head": [
+            470,
+            446,
+            519,
+            528
+          ]
+        },
+        {
+          "nr": 3,
+          "who": "Young person in green with dark hair",
+          "head": [
+            550,
+            475,
+            600,
+            550
+          ]
+        },
+        {
+          "nr": 4,
+          "who": "Bearded man in blue with white head covering",
+          "head": [
+            636,
+            430,
+            704,
+            518
+          ]
+        },
+        {
+          "nr": 5,
+          "who": "Woman in red with white head covering",
+          "head": [
+            747,
+            466,
+            799,
+            549
+          ]
+        },
+        {
+          "nr": 6,
+          "who": "Soldier in blue with pointed bronze helmet and spear",
+          "head": [
+            862,
+            410,
+            910,
+            519
+          ]
+        }
+      ],
+      "modell": "gpt-6.1-terra + gpt-5.5",
+      "bild_sha": "6f8422cb53ec9d28",
+      "datum": "2026-12-09",
+      "plan_sha": "64e9b0d18921d487",
+      "regeln_version": "2026-10-28d",
+      "prozess": "PROC-BILD-AQUARELL@2.4",
+      "modell_bild": "gpt-image-2.5-flare",
+      "bild_sha_quelle": "png vor Verkleinerung geprüft"
+    },
+    "schluss": {
+      "ergebnis": "bestanden",
+      "punkte": 2,
+      "kern": 2,
+      "kern_fehlt_de": "",
+      "regeln": [
+        {
+          "id": "S-GESICHT",
+          "ebene": "kachel",
+          "stufe": "pflicht",
+          "de": "Keine Blase über Gesicht, Geste oder Haupthandlung",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "No speech bubbles are visible."
+        },
+        {
+          "id": "S-LESBAR",
+          "ebene": "kachel",
+          "stufe": "pflicht",
+          "de": "Alle Worte vollständig und lesbar",
+          "ergebnis": "ok",
+          "antwort": "yes",
+          "grund": "The caption is complete and readable."
+        }
+      ],
+      "blind": {
+        "action": "Two armed men accompany four people carrying bundles away from a city. Smoke rises above the city as the group walks along a path, and the woman near the front looks back.",
+        "story_guess": "The destruction of Jerusalem and the deportation of its people to Babylon: the moment when captives are being led away from the city after its fall.",
+        "text_in_picture": [
+          {
+            "text": "3",
+            "where": "Inside a circle at the bottom left"
+          },
+          {
+            "text": "Jerusalem zerstört, das Volk weggeführt",
+            "where": "Caption at the bottom"
+          }
+        ]
+      },
+      "modell": "gpt-6.1-terra + gpt-5.5",
+      "bild_sha": "a5488aa6f24b6b75",
+      "datum": "2026-12-09",
+      "prozess": "PROC-BILD-AQUARELL@2.4"
+    }
+  },
+  "GROUP-02-B4": {
+    "datei": "img/GROUP-02-B4.webp",
+    "lauf": "20261209-062557-auto-neu",
+    "variante": "r1v2",
+    "modell": "gpt-image-2.5-flare",
+    "uebernommen": "2026-12-09",
+    "pruefung": {
+      "ergebnis": "bestanden",
+      "punkte": 4,
+      "kern": 1,
+      "kern_fehlt_de": "Der Wiederaufbau ist erkennbar, aber die Rückkehr der Menschen und Jerusalem als Ort sind nicht eindeutig dargestellt.",
+      "regeln": [
+        {
+          "id": "G-RAND",
+          "ebene": "allgemein",
+          "stufe": "pflicht",
+          "de": "Niemand und nichts Wichtiges ist vom Bildrand hart angeschnitten (Ausblenden ins Papier ist erlaubt)",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "No person or important object is visibly cut off."
+        },
+        {
+          "id": "G-SCHRIFT",
+          "ebene": "allgemein",
+          "stufe": "pflicht",
+          "de": "Keine gemalte Schrift, keine gemalten Sprechblasen",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "No writing or speech bubbles are visible."
+        },
+        {
+          "id": "G-NIMBUS",
+          "ebene": "allgemein",
+          "stufe": "pflicht",
+          "de": "Kein Heiligenschein",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "No halos are visible."
+        },
+        {
+          "id": "G-EFFEKT",
+          "ebene": "allgemein",
+          "stufe": "pflicht",
+          "de": "Keine Licht- oder Zaubereffekte, die der Text nicht nennt",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "No supernatural visual effects are visible."
+        },
+        {
+          "id": "G-MODERN",
+          "ebene": "allgemein",
+          "stufe": "pflicht",
+          "de": "Nichts Modernes (Kleidung, Muster, Gegenstände)",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "No clearly modern objects or clothing details are visible."
+        },
+        {
+          "id": "G-KOERPER",
+          "ebene": "allgemein",
+          "stufe": "pflicht",
+          "de": "Keine Fehlbildungen (Hände, Arme, Gesichter)",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "No clear anatomical errors are visible."
+        },
+        {
+          "id": "G-DOPPELT",
+          "ebene": "allgemein",
+          "stufe": "pflicht",
+          "de": "Niemand erscheint doppelt (gleich gekleidete Mitglieder einer Gruppe zählen nicht)",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "No individual clearly appears twice."
+        },
+        {
+          "id": "G-KARIKATUR",
+          "ebene": "allgemein",
+          "stufe": "pflicht",
+          "de": "Niemand karikiert oder als Volksgruppe stereotyp gezeichnet",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "No clear caricatures or ethnic stereotypes are visible."
+        },
+        {
+          "id": "G-PROPORTION",
+          "ebene": "allgemein",
+          "stufe": "pflicht",
+          "de": "Natürliche erwachsene Proportionen (kein Kindchenschema, kein Anime)",
+          "ergebnis": "ok",
+          "antwort": "yes",
+          "grund": "The adults have natural-looking proportions."
+        },
+        {
+          "id": "G-REDUKTION",
+          "ebene": "allgemein",
+          "stufe": "soll",
+          "de": "Leichtes Aquarell mit viel freiem Papier, Hintergrund leer oder sehr schlicht (wie die Stilvorlage)",
+          "ergebnis": "ok",
+          "antwort": "yes",
+          "grund": "The scene is a light watercolour with extensive pale, empty space."
+        },
+        {
+          "id": "G-OBEN",
+          "ebene": "allgemein",
+          "stufe": "soll",
+          "de": "Oberes Viertel weitgehend leer (Platz für Sprechblasen)",
+          "ergebnis": "ok",
+          "antwort": "yes",
+          "grund": "The upper quarter is mostly pale, empty paper."
         },
         {
           "id": "F-NEHEMIA",
@@ -87565,7 +87504,7 @@
           "de": "Nehemia erkennbar (olivgrünes Gewand, ockerfarbene Schärpe, kurzer dunkler Bart)",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "The man at left has a short dark beard, green robe and pale ochre sash."
+          "grund": "A short-bearded man wears a green robe and pale ochre sash."
         },
         {
           "id": "B4-MAUER",
@@ -87574,7 +87513,7 @@
           "de": "Eine zerbrochene Mauer",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "A broken stone wall and fallen stones are visible."
+          "grund": "A broken stone wall and scattered stones are visible."
         },
         {
           "id": "B4-AUFRUF",
@@ -87583,83 +87522,157 @@
           "de": "Der Mann im olivgrünen Gewand spricht zu einer Gruppe",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "The man gestures toward the group, who look toward him."
+          "grund": "The man in the olive-green robe is clearly extending his arm in a gesture toward the wall and the group of people, though actual speaking is not directly visible.",
+          "stimmen": [
+            "unklar",
+            "ok",
+            "ok"
+          ]
+        },
+        {
+          "id": "B4-KEINE-SAEULEN",
+          "ebene": "feld",
+          "stufe": "soll",
+          "de": "Kein Tempel mit Säulen und Giebel (griechische Form)",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "A distant building has columns, but no triangular pediment is visible."
         }
       ],
       "koepfe": {
         "FIG-NEHEMIA": {
           "kopf": [
-            301,
-            335,
-            351,
-            421
+            262,
+            291,
+            320,
+            386
           ],
           "sicher": "gitter"
         }
       },
       "blind": {
-        "action": "A man gestures toward a group beside a stone wall. Two people bend over and handle a large stone block while two others stand behind them.",
-        "story_guess": "Possibly Nehemiah directing the rebuilding of Jerusalem's walls, with people carrying a stone. The image alone does not establish the characters or an exact biblical moment.",
+        "action": "A man gestures toward a group beside a partly built stone wall. Two people bend to hold a large block while others watch, and faint figures stand in the background.",
+        "story_guess": "Possibly Nehemiah directing the rebuilding of Jerusalem's walls, at a moment when workers are placing stones. The picture alone does not establish the identification.",
         "cut_off": "",
         "text_in_picture": "",
-        "style": "A softly colored watercolor-style illustration with fairly detailed figures and loosely rendered background buildings."
+        "style": "A softly colored watercolor-style illustration, with detailed foreground figures and loosely rendered background details."
       },
       "personen": [
         {
           "nr": 1,
-          "who": "Bearded man in an olive-green robe with a pale sash",
+          "who": "Faint figure at far left",
           "head": [
-            301,
-            335,
-            351,
-            421
+            30,
+            513,
+            44,
+            540
           ]
         },
         {
           "nr": 2,
-          "who": "Bent man in a gray robe and headband",
+          "who": "Faint figure behind the group",
           "head": [
-            642,
-            512,
-            703,
-            610
+            52,
+            489,
+            68,
+            518
           ]
         },
         {
           "nr": 3,
-          "who": "Standing bearded man with a dark head covering",
+          "who": "Faint figure in pale clothing",
           "head": [
-            705,
-            379,
-            758,
-            468
+            80,
+            518,
+            96,
+            543
           ]
         },
         {
           "nr": 4,
-          "who": "Bent woman in blue with a pale headscarf",
+          "who": "Distant figure in blue-gray",
           "head": [
-            712,
-            539,
-            776,
-            629
+            112,
+            510,
+            127,
+            538
           ]
         },
         {
           "nr": 5,
-          "who": "Standing woman in green with a pale head covering",
+          "who": "Faint figure in tan",
           "head": [
-            779,
-            418,
-            835,
-            510
+            140,
+            488,
+            154,
+            515
+          ]
+        },
+        {
+          "nr": 6,
+          "who": "Faint figure in pale clothing",
+          "head": [
+            177,
+            486,
+            192,
+            515
+          ]
+        },
+        {
+          "nr": 7,
+          "who": "Bearded man in olive-green robe and ochre sash",
+          "head": [
+            262,
+            291,
+            320,
+            386
+          ]
+        },
+        {
+          "nr": 8,
+          "who": "Bending worker with a headband",
+          "head": [
+            646,
+            520,
+            711,
+            609
+          ]
+        },
+        {
+          "nr": 9,
+          "who": "Bending woman in blue with white head covering",
+          "head": [
+            741,
+            537,
+            811,
+            630
+          ]
+        },
+        {
+          "nr": 10,
+          "who": "Standing man with dark head covering",
+          "head": [
+            796,
+            398,
+            849,
+            495
+          ]
+        },
+        {
+          "nr": 11,
+          "who": "Standing woman in blue with white veil",
+          "head": [
+            887,
+            409,
+            946,
+            520
           ]
         }
       ],
       "modell": "gpt-6.1-terra + gpt-5.5",
-      "bild_sha": "9f884f6d83f5698f",
+      "bild_sha": "f946a4317c343d4d",
       "datum": "2026-12-09",
-      "plan_sha": "17fa26cd081ad361",
+      "plan_sha": "70044a2dbf9119cf",
       "regeln_version": "2026-10-28d",
       "prozess": "PROC-BILD-AQUARELL@2.4",
       "modell_bild": "gpt-image-2.5-flare",
@@ -87687,25 +87700,25 @@
           "de": "Alle Worte vollständig und lesbar",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "The caption is complete and readable."
+          "grund": "The caption and page number are complete and readable."
         }
       ],
       "blind": {
-        "action": "Two people bend over a large stone block, holding it between them. A man gestures toward the group while two others stand behind the workers.",
-        "story_guess": "The caption suggests the return to Jerusalem and its rebuilding after exile, possibly the rebuilding of the city walls associated with Nehemiah. The picture does not establish a specific named person or exact moment.",
+        "action": "Two people bend to carry a stone block beside a partly built wall. A man gestures toward the group while two other people stand nearby, and small figures appear in the distance.",
+        "story_guess": "Possibly the rebuilding of Jerusalem's walls after the return from exile, associated with Nehemiah. The picture shows people carrying stones during the rebuilding, but does not establish that the gesturing man is Nehemiah.",
         "text_in_picture": [
           {
             "text": "4",
-            "where": "Circled at the bottom left"
+            "location": "Bottom left, inside a circle"
           },
           {
             "text": "Menschen kehren zurück und bauen Jerusalem",
-            "where": "Caption along the bottom"
+            "location": "Caption along the bottom"
           }
         ]
       },
       "modell": "gpt-6.1-terra + gpt-5.5",
-      "bild_sha": "066685f75343bb75",
+      "bild_sha": "cbecfbd0957b20b9",
       "datum": "2026-12-09",
       "prozess": "PROC-BILD-AQUARELL@2.4"
     }
@@ -90319,15 +90332,15 @@
   },
   "GROUP-10-B2": {
     "datei": "img/GROUP-10-B2.webp",
-    "lauf": "20261209-054610-auto-neu",
-    "variante": "r2v1",
+    "lauf": "20261209-062557-auto-neu",
+    "variante": "r1v1",
     "modell": "gpt-image-2.5-flare",
     "uebernommen": "2026-12-09",
     "pruefung": {
       "ergebnis": "bestanden",
       "punkte": 4,
       "kern": 1,
-      "kern_fehlt_de": "Die Gemeinschaft und Freude sind angedeutet, aber Gottes Wohnen bei den Menschen und die erneuerte Schöpfung sind nicht erkennbar.",
+      "kern_fehlt_de": "Die Freude der Menschen passt, aber Gottes Wohnen bei ihnen und die erneuerte Schöpfung sind nicht erkennbar.",
       "regeln": [
         {
           "id": "G-RAND",
@@ -90336,7 +90349,7 @@
           "de": "Niemand und nichts Wichtiges ist vom Bildrand hart angeschnitten (Ausblenden ins Papier ist erlaubt)",
           "ergebnis": "ok",
           "antwort": "no",
-          "grund": "The figures and scene fade into the paper rather than being cut off by the edges."
+          "grund": "The figures and scenery fade before the picture edges."
         },
         {
           "id": "G-SCHRIFT",
@@ -90372,7 +90385,12 @@
           "de": "Nichts Modernes (Kleidung, Muster, Gegenstände)",
           "ergebnis": "ok",
           "antwort": "no",
-          "grund": "No clearly modern objects or clothing details are visible."
+          "grund": "No clearly visible modern items such as glasses, watches, zips, buttons, printed fabric, or modern buildings; clothing appears as simple robes and sandals.",
+          "stimmen": [
+            "unklar",
+            "ok",
+            "ok"
+          ]
         },
         {
           "id": "G-KOERPER",
@@ -90381,7 +90399,7 @@
           "de": "Keine Fehlbildungen (Hände, Arme, Gesichter)",
           "ergebnis": "ok",
           "antwort": "no",
-          "grund": "No clear extra or missing limbs or malformed faces are visible."
+          "grund": "No clearly malformed faces or extra or missing limbs are visible."
         },
         {
           "id": "G-DOPPELT",
@@ -90390,7 +90408,7 @@
           "de": "Niemand erscheint doppelt (gleich gekleidete Mitglieder einer Gruppe zählen nicht)",
           "ergebnis": "ok",
           "antwort": "no",
-          "grund": "No individual clearly appears twice."
+          "grund": "No two figures are clearly the same individual."
         },
         {
           "id": "G-KARIKATUR",
@@ -90399,7 +90417,7 @@
           "de": "Niemand karikiert oder als Volksgruppe stereotyp gezeichnet",
           "ergebnis": "ok",
           "antwort": "no",
-          "grund": "No clear caricatures or ethnic stereotypes are visible."
+          "grund": "No clear caricature or ethnic stereotype is visible."
         },
         {
           "id": "G-PROPORTION",
@@ -90417,7 +90435,7 @@
           "de": "Leichtes Aquarell mit viel freiem Papier, Hintergrund leer oder sehr schlicht (wie die Stilvorlage)",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "The scene is a light watercolor with extensive white paper and a simple background."
+          "grund": "The light watercolour has extensive white paper and a simply rendered background."
         },
         {
           "id": "G-OBEN",
@@ -90426,7 +90444,7 @@
           "de": "Oberes Viertel weitgehend leer (Platz für Sprechblasen)",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "The upper quarter is mostly white or very pale."
+          "grund": "The upper quarter is mostly white."
         },
         {
           "id": "B2-STADT",
@@ -90435,7 +90453,7 @@
           "de": "Eine Strasse mit offenem Tor",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "A road leads toward an open gateway in a city wall."
+          "grund": "A road leads towards an open gateway in the city wall."
         },
         {
           "id": "B2-FREUDE",
@@ -90444,7 +90462,7 @@
           "de": "Menschen verschiedenen Alters, froh beieinander",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "Adults and children are together, and several are smiling."
+          "grund": "A child and adults are together, and several are smiling."
         },
         {
           "id": "B2-KEIN-GOTT",
@@ -90454,192 +90472,241 @@
           "ergebnis": "ok",
           "antwort": "no",
           "grund": "No figure or body part is visible in the sky."
+        },
+        {
+          "id": "B2-KEIN-ROT",
+          "ebene": "feld",
+          "stufe": "pflicht",
+          "de": "Niemand trägt Terrakottarot (nur Jesus trägt es; er ist hier nicht gemalt)",
+          "ergebnis": "ok",
+          "antwort": "no",
+          "grund": "No red or terracotta-red robe or mantle is visible."
         }
       ],
       "koepfe": {
         "FIG-GRUPPE-MENGE": {
           "kopf": [
-            397,
-            381,
-            461,
-            481
+            128,
+            350,
+            200,
+            456
           ],
           "sicher": "gitter"
         }
       },
       "blind": {
-        "action": "A group walks together along a road away from a walled city. Two men walk with their arms around one another, another carries a child on his shoulders, and a woman raises a hand to her face.",
-        "story_guess": "The scene may illustrate a Bible-era journey, but no specific story or moment is identifiable from the visible details alone.",
+        "action": "A group of people walk together along a road, smiling and looking at one another. One man carries a child on his shoulders, while another has his arm around a companion.",
+        "story_guess": "The picture does not show enough distinctive details to identify a particular Bible story or moment with confidence.",
         "cut_off": "",
         "text_in_picture": "",
-        "style": "A softly colored watercolor-style illustration with detailed foreground figures and loosely painted background details."
+        "style": "A soft, lightly detailed watercolor-style illustration with muted colours and gentle outlines."
       },
       "personen": [
         {
           "nr": 1,
-          "who": "Woman in a white veil and gray robe",
+          "who": "Gesturing woman with walking stick",
           "head": [
-            88,
-            440,
-            187,
-            549
+            128,
+            350,
+            200,
+            456
           ]
         },
         {
           "nr": 2,
-          "who": "Bearded man carrying a child",
+          "who": "Distant person behind the woman",
           "head": [
-            245,
-            313,
-            307,
-            423
+            222,
+            401,
+            241,
+            429
           ]
         },
         {
           "nr": 3,
-          "who": "Child on the man's shoulders",
+          "who": "Partly hidden distant person",
           "head": [
-            256,
-            223,
-            312,
-            305
+            249,
+            398,
+            262,
+            423
           ]
         },
         {
           "nr": 4,
-          "who": "Small background person",
+          "who": "Child on man's shoulders",
           "head": [
-            361,
-            443,
-            373,
-            466
+            302,
+            174,
+            354,
+            246
           ]
         },
         {
           "nr": 5,
-          "who": "Bearded man in a red robe",
+          "who": "Bearded man carrying the child",
           "head": [
-            397,
-            381,
-            461,
-            481
+            303,
+            259,
+            364,
+            369
           ]
         },
         {
           "nr": 6,
-          "who": "Bearded man in a gray-blue robe",
+          "who": "Faint person in the background",
           "head": [
-            492,
-            400,
-            553,
-            500
+            393,
+            411,
+            405,
+            430
           ]
         },
         {
           "nr": 7,
-          "who": "Small background person",
+          "who": "Faint person in the background",
           "head": [
-            572,
-            443,
-            584,
-            466
+            409,
+            409,
+            421,
+            430
           ]
         },
         {
           "nr": 8,
-          "who": "Woman in a blue dress and white veil",
+          "who": "Bearded man in white",
           "head": [
-            605,
-            434,
-            671,
-            563
+            448,
+            319,
+            511,
+            414
           ]
         },
         {
           "nr": 9,
-          "who": "Distant person near the gateway",
+          "who": "Young man in blue",
           "head": [
-            715,
-            476,
-            724,
-            495
+            526,
+            312,
+            581,
+            404
           ]
         },
         {
           "nr": 10,
-          "who": "Distant person near the gateway",
+          "who": "Small distant person",
           "head": [
-            734,
-            471,
-            744,
-            490
+            608,
+            425,
+            620,
+            444
           ]
         },
         {
           "nr": 11,
-          "who": "Distant person behind the boy",
+          "who": "Small distant person",
           "head": [
-            762,
-            472,
-            771,
-            490
+            621,
+            423,
+            632,
+            442
           ]
         },
         {
           "nr": 12,
-          "who": "Boy in a gray vest",
+          "who": "Small distant person",
           "head": [
-            763,
-            496,
-            819,
-            580
+            632,
+            425,
+            644,
+            444
           ]
         },
         {
           "nr": 13,
-          "who": "Small background person in blue",
+          "who": "Distant person in gray",
           "head": [
-            797,
-            466,
-            808,
-            485
+            653,
+            414,
+            669,
+            442
           ]
         },
         {
           "nr": 14,
-          "who": "Small background person",
+          "who": "Faint distant person",
           "head": [
-            811,
-            486,
-            821,
-            503
+            711,
+            424,
+            721,
+            443
           ]
         },
         {
           "nr": 15,
-          "who": "Background person in a dark robe",
+          "who": "Faint distant person",
           "head": [
-            835,
-            453,
-            847,
-            479
+            721,
+            408,
+            734,
+            431
           ]
         },
         {
           "nr": 16,
-          "who": "Background person in a gray robe",
+          "who": "Woman in blue with head covering",
           "head": [
-            875,
-            468,
-            893,
-            498
+            744,
+            365,
+            808,
+            466
+          ]
+        },
+        {
+          "nr": 17,
+          "who": "Distant person behind the women",
+          "head": [
+            824,
+            413,
+            838,
+            434
+          ]
+        },
+        {
+          "nr": 18,
+          "who": "Distant person behind the women",
+          "head": [
+            847,
+            414,
+            862,
+            435
+          ]
+        },
+        {
+          "nr": 19,
+          "who": "Partly hidden distant person",
+          "head": [
+            865,
+            424,
+            878,
+            443
+          ]
+        },
+        {
+          "nr": 20,
+          "who": "Woman in gray with head covering",
+          "head": [
+            847,
+            438,
+            913,
+            531
           ]
         }
       ],
       "modell": "gpt-6.1-terra + gpt-5.5",
-      "bild_sha": "37be2da4afd26fea",
+      "bild_sha": "71d15a6d8d536b31",
       "datum": "2026-12-09",
-      "plan_sha": "96c137537b5a226e",
+      "plan_sha": "f5770bbddad0372f",
       "regeln_version": "2026-10-28d",
       "prozess": "PROC-BILD-AQUARELL@2.4",
       "modell_bild": "gpt-image-2.5-flare",
@@ -90647,9 +90714,9 @@
     },
     "schluss": {
       "ergebnis": "bestanden",
-      "punkte": 1,
-      "kern": 1,
-      "kern_fehlt_de": "Gottes Wohnen bei den Menschen und die erneuerte Schöpfung sind nicht eindeutig erkennbar; das Ende der Trauer bleibt mehrdeutig.",
+      "punkte": 2,
+      "kern": 2,
+      "kern_fehlt_de": "Nichts Wesentliches; die erneuerte Schöpfung ist durch das Neue Jerusalem angedeutet.",
       "regeln": [
         {
           "id": "S-GESICHT",
@@ -90667,25 +90734,25 @@
           "de": "Alle Worte vollständig und lesbar",
           "ergebnis": "ok",
           "antwort": "yes",
-          "grund": "The caption is complete and readable."
+          "grund": "The caption lettering is complete and readable."
         }
       ],
       "blind": {
-        "action": "A group walks together away from a walled city. Several people smile at one another, a man carries a child on his shoulders, and a woman touches her eye as if wiping away a tear.",
-        "story_guess": "Possibly Revelation 21:3–4, the vision of God dwelling with people and sorrow passing away, associated with the new Jerusalem. The image does not establish a specific moment with certainty.",
+        "action": "A group of people walks along a broad road, with a child riding on a man's shoulders. Two men smile at each other, while a woman touches her face and her companion looks toward her.",
+        "story_guess": "The caption and city may allude to the vision of the New Jerusalem in Revelation 21:3–4, when God dwells with people and mourning is no more. The image does not identify a more specific moment with certainty.",
         "text_in_picture": [
           {
             "text": "2",
-            "where": "inside a circle at bottom left"
+            "location": "bottom left, inside a circle"
           },
           {
             "text": "Gott wohnt bei Menschen, Trauer ist vorbei",
-            "where": "caption along the bottom"
+            "location": "caption at the bottom"
           }
         ]
       },
       "modell": "gpt-6.1-terra + gpt-5.5",
-      "bild_sha": "8e3cfadf2a814e29",
+      "bild_sha": "ed23b0a22675512e",
       "datum": "2026-12-09",
       "prozess": "PROC-BILD-AQUARELL@2.4"
     }
