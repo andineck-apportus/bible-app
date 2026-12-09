@@ -8,18 +8,33 @@
   "level": "group",
   "target": "SUM-GROUP-04",
   "file": "data/illustrations/aquarell/ILL-AQU-GROUP-04.svg",
-  "depicts": [],
-  "alt_de": "1 Bildfelder (0 gemalt, 1 gezeichnet): 1 Ein Prophet klagt Unrecht an und ruft zur Umkehr. 2 Nach dem Zusammenbruch Jerusalems und im Exil kündigt ein Prophet Trost und Hoffnung an.",
-  "note_de": "Der Prophet ist eine Rollenfigur für Jesaja, Jeremia, Ezechiel und Daniel.",
+  "depicts": [
+    "FIG-GRUPPE-OBERE",
+    "FIG-GRUPPE-VERBANNTE",
+    "FIG-JESAJA",
+    "FIG-ORT-STADTTOR",
+    "FIG-ROLLE-PROPHET",
+    "FIG-ROLLE-WITWE"
+  ],
+  "alt_de": "2 gemalte Bilder: 1 Ein Prophet klagt Unrecht an und ruft zur Umkehr. 2 Nach dem Zusammenbruch Jerusalems und im Exil kündigt ein Prophet Trost und Hoffnung an.",
+  "note_de": "Zwei Szenen nach dem Bildauftrag: Jesaja fordert Recht für Waisen und Witwen ([[ISA.1.16-ISA.1.17]]), und ein Prophet tröstet die Verbannten ([[ISA.40.1-ISA.40.2]]). Ort und Zuhörer nennt der Text an beiden Stellen nicht; sie sind ausgestaltet. Gott, der hier spricht, wird nie gezeigt.",
   "scenes": [
     {
-      "scene": "S-GROUP-04",
-      "image": null,
-      "model": null,
-      "run": null,
-      "variant": null,
-      "reference": "",
-      "form": "struktur",
+      "scene": "GROUP-04-B1",
+      "image": "img/GROUP-04-B1.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054559-auto-neu",
+      "variant": "r1v2",
+      "reference": "ISA.1.16-ISA.1.17",
+      "speech": []
+    },
+    {
+      "scene": "GROUP-04-B2",
+      "image": "img/GROUP-04-B2.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-064851-auto-neu",
+      "variant": "r1v1",
+      "reference": "ISA.40.1-ISA.40.2",
       "speech": []
     }
   ],
@@ -27,72 +42,229 @@
     [
       {
         "s": "B",
-        "ref": "ISA.1.16-ISA.1.17",
-        "de": "Ein Prophet klagt Unrecht an und ruft zur Umkehr."
+        "ref": "ISA.1.16",
+        "de": "Wascht euch, reinigt euch; hört auf, Böses zu tun."
       },
       {
         "s": "B",
-        "ref": "ISA.40.1-ISA.40.2",
-        "de": "Nach dem Zusammenbruch Jerusalems und im Exil kündigt ein Prophet Trost und Hoffnung an."
+        "ref": "ISA.1.17",
+        "de": "Lernt Gutes tun, sucht das Recht; verschafft der Waise Recht, führt den Rechtsstreit der Witwe."
+      },
+      {
+        "s": "R",
+        "de": "Stadttor als Ort des Gerichts und die Zuhörer: Ausgestaltung; die Stelle nennt die «Fürsten» in [[ISA.1.23]]."
+      }
+    ],
+    [
+      {
+        "s": "B",
+        "ref": "ISA.40.1",
+        "de": "Tröstet, tröstet mein Volk, spricht euer Gott."
+      },
+      {
+        "s": "B",
+        "ref": "ISA.40.2",
+        "de": "Redet zum Herzen Jerusalems: Ihr Frondienst ist zu Ende, ihre Schuld ist abgetragen."
+      },
+      {
+        "s": "I",
+        "de": "Wer spricht und wo, sagt die Stelle nicht; das Exil in Babylonien ist der Horizont, den die Zusammenfassung der Gruppe nennt."
       }
     ]
   ],
   "license": "CC0 1.0 (KI-generiert mit dem Bildmodell von OpenAI; keine Urheberrechte beansprucht)",
-  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-11-24 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
+  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-12-09 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
   "knowledge": {
     "asserted_at": "2026-11-24",
     "supersedes": null
   },
   "check": {
     "stufe": "entwurf",
-    "process": "PROC-BILD-AQUARELL@2.5",
+    "process": "PROC-BILD-AQUARELL@2.4",
     "method_de": "Prüfung nach dem Prozess in «process» (docs/PROZESSE.md): je Feld Blindbeschreibung, Prüfregeln auf drei Ebenen (allgemein, Figur, Feld) und Vergleich mit dem Moment durch weitere Instanzen; danach Schlussprüfung der fertigen Kachel.",
     "felder": [
       {
-        "scene": "S-GROUP-04",
-        "ergebnis": "durchgefallen",
+        "scene": "GROUP-04-B1",
+        "ergebnis": "bestanden",
         "punkte": 3,
-        "kern": null,
-        "bild_sha": "15cbcfccdea38cf9",
-        "plan_sha": "5bbfc89c4cdf6775",
+        "kern": 1,
+        "bild_sha": "d189fea56170a542",
+        "plan_sha": "65d2a02bbc9b0cbf",
         "regeln_version": "2026-10-28d",
-        "datum": null,
-        "modell": "Werkzeug (struktur_kachel.py)",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
         "regeln": [
           {
-            "id": "K-LAENGE",
+            "id": "G-RAND",
             "stufe": "pflicht",
             "ergebnis": "ok"
           },
           {
-            "id": "K-WORT",
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
             "stufe": "soll",
             "ergebnis": "ok"
           },
           {
-            "id": "K-STELLEN",
-            "stufe": "pflicht",
-            "ergebnis": "fehler"
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
           },
           {
-            "id": "K-SPRACHEN",
+            "id": "F-JESAJA",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-PROPHET",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-WITWE",
             "stufe": "pflicht",
             "ergebnis": "ok"
           }
         ],
-        "offen_de": [
-          "Alle Stellen gültig (fehler: ISA.1.16-ISA.1.17, ISA.40.1-ISA.40.2)"
-        ],
+        "offen_de": [],
+        "veraltet": true,
         "schluss": {
-          "ergebnis": "durchgefallen",
-          "kern": null,
-          "bild_sha": "15cbcfccdea38cf9",
+          "ergebnis": "bestanden",
+          "kern": 1,
+          "bild_sha": "4987a22fd6d3d12f",
+          "offen_de": [
+            "Moment nicht ganz getroffen: Der Aufruf zur Umkehr fehlt."
+          ]
+        }
+      },
+      {
+        "scene": "GROUP-04-B2",
+        "ergebnis": "bestanden",
+        "punkte": 4,
+        "kern": 1,
+        "bild_sha": "1b42ad6e56395f88",
+        "plan_sha": "a44ef1a9152346ba",
+        "regeln_version": "2026-10-28d",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
+        "regeln": [
+          {
+            "id": "G-RAND",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-TROST",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-KEINE-SOLDATEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          }
+        ],
+        "offen_de": [],
+        "schluss": {
+          "ergebnis": "bestanden",
+          "kern": 2,
+          "bild_sha": "cd32f86a449dfb84",
           "offen_de": []
         }
       }
     ],
     "open_de": [
-      "S-GROUP-04: Alle Stellen gültig (fehler: ISA.1.16-ISA.1.17, ISA.40.1-ISA.40.2)"
+      "GROUP-04-B1: Prüfung veraltet (Regeln oder Szenenplan geändert)",
+      "GROUP-04-B1 (Kachel): Moment nicht ganz getroffen: Der Aufruf zur Umkehr fehlt."
     ],
     "limits_de": "Stand Entwurf: kein Test mit Leserinnen und Lesern, keine fachliche und keine muttersprachliche Prüfung (Züritüütsch). Stufe «ki-geprueft» heisst: alle Pflichtregeln erfüllt, keine fachliche Freigabe."
   }
