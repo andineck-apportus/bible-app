@@ -8,18 +8,55 @@
   "level": "group",
   "target": "SUM-GROUP-02",
   "file": "data/illustrations/aquarell/ILL-AQU-GROUP-02.svg",
-  "depicts": [],
-  "alt_de": "1 Bildfelder (0 gemalt, 1 gezeichnet): 1 Landnahme: Israel zieht über den Jordan in das Land. 2 Israel lebt im Land; ein König herrscht in Jerusalem. 3 Jerusalem wird zerstört und das Volk weggeführt. 4 Rückkehr: Menschen kehren zurück und bauen Jerusalem wieder auf.",
-  "note_de": "Vier Stationen nach der Zusammenfassung: Landnahme, Königszeit, Zusammenbruch, Rückkehr (Esra, Nehemia).",
+  "depicts": [
+    "FIG-DAVID",
+    "FIG-GRUPPE-AELTESTE",
+    "FIG-GRUPPE-BABYLONIER",
+    "FIG-GRUPPE-ISRAEL",
+    "FIG-GRUPPE-PRIESTER",
+    "FIG-GRUPPE-VOLK",
+    "FIG-NEHEMIA",
+    "FIG-OBJ-LADE",
+    "FIG-ORT-JERUSALEM",
+    "FIG-ORT-JORDAN"
+  ],
+  "alt_de": "4 gemalte Bilder: 1 Landnahme: Israel zieht über den Jordan in das Land. 2 Israel lebt im Land; ein König herrscht in Jerusalem. 3 Jerusalem wird zerstört und das Volk weggeführt. 4 Rückkehr: Menschen kehren zurück und bauen Jerusalem wieder auf.",
+  "note_de": "Vier Szenen nach dem Bildauftrag: der Zug durch den Jordan ([[JOS.3.17]]), David als König in Jerusalem ([[2SA.5.3-2SA.5.9]]), die Zerstörung Jerusalems und der Weg ins Exil ([[2KI.25.9-2KI.25.11]]) und der Aufruf Nehemias zum Wiederaufbau ([[NEH.2.17-NEH.2.18]]). Die Lade ist verhüllt gemalt, wie sie getragen wurde ([[NUM.4.5-NUM.4.6]]).",
   "scenes": [
     {
-      "scene": "S-GROUP-02",
-      "image": null,
-      "model": null,
-      "run": null,
-      "variant": null,
-      "reference": "",
-      "form": "struktur",
+      "scene": "GROUP-02-B1",
+      "image": "img/GROUP-02-B1.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054559-auto-neu",
+      "variant": "r1v1",
+      "reference": "JOS.3.14-JOS.3.17",
+      "speech": []
+    },
+    {
+      "scene": "GROUP-02-B2",
+      "image": "img/GROUP-02-B2.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054559-auto-neu",
+      "variant": "r1v1",
+      "reference": "2SA.5.1-2SA.5.10",
+      "speech": []
+    },
+    {
+      "scene": "GROUP-02-B3",
+      "image": "img/GROUP-02-B3.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054559-auto-neu",
+      "variant": "r1v1",
+      "reference": "2KI.25.8-2KI.25.11",
+      "speech": []
+    },
+    {
+      "scene": "GROUP-02-B4",
+      "image": "img/GROUP-02-B4.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054559-auto-neu",
+      "variant": "r1v1",
+      "reference": "NEH.2.17-NEH.2.18",
       "speech": []
     }
   ],
@@ -27,84 +64,467 @@
     [
       {
         "s": "B",
-        "ref": "JOS.3.14-JOS.3.17",
-        "de": "Landnahme: Israel zieht über den Jordan in das Land."
+        "ref": "JOS.3.16",
+        "de": "Das Wasser von oben bleibt stehen, weit entfernt."
       },
       {
         "s": "B",
-        "ref": "2SA.5.1-2SA.5.10",
-        "de": "Israel lebt im Land; ein König herrscht in Jerusalem."
+        "ref": "JOS.3.17",
+        "de": "Die Priester mit der Lade stehen fest auf trockenem Boden mitten im Jordan, während ganz Israel hinüberzieht."
+      },
+      {
+        "s": "R",
+        "de": "Die Lade ist mit einem Tuch verhüllt gemalt, wie sie beim Tragen verhüllt wurde ([[NUM.4.5-NUM.4.6]])."
+      }
+    ],
+    [
+      {
+        "s": "B",
+        "ref": "2SA.5.3",
+        "de": "Alle Ältesten Israels kommen zum König; sie salben David zum König über Israel."
       },
       {
         "s": "B",
-        "ref": "2KI.25.8-2KI.25.11",
-        "de": "Jerusalem wird zerstört und das Volk weggeführt."
+        "ref": "2SA.5.4",
+        "de": "David ist dreissig Jahre alt, als er König wird."
       },
       {
         "s": "B",
-        "ref": "NEH.2.17-NEH.2.18",
-        "de": "Rückkehr: Menschen kehren zurück und bauen Jerusalem wieder auf."
+        "ref": "2SA.5.7",
+        "de": "David nimmt die Burg Zion ein, die Stadt Davids."
+      },
+      {
+        "s": "I",
+        "de": "Salbung in Hebron und Einnahme Jerusalems sind in ein Bild zusammengezogen: Die Stadt steht im Hintergrund."
+      }
+    ],
+    [
+      {
+        "s": "B",
+        "ref": "2KI.25.9",
+        "de": "Das Haus des HERRN, das Haus des Königs und alle Häuser Jerusalems werden verbrannt."
+      },
+      {
+        "s": "B",
+        "ref": "2KI.25.10",
+        "de": "Die Mauern rings um Jerusalem werden niedergerissen."
+      },
+      {
+        "s": "B",
+        "ref": "2KI.25.11",
+        "de": "Der Rest des Volkes wird in die Verbannung geführt."
+      },
+      {
+        "s": "R",
+        "de": "Zahl der Menschen, Bündel und Haltung: plausible Ausgestaltung."
+      }
+    ],
+    [
+      {
+        "s": "B",
+        "ref": "NEH.2.17",
+        "de": "Nehemia sagt: Jerusalem liegt in Trümmern, seine Tore sind verbrannt; er ruft dazu auf, die Mauer wieder aufzubauen."
+      },
+      {
+        "s": "B",
+        "ref": "NEH.2.18",
+        "de": "Sie antworten, sie wollten sich aufmachen und bauen, und sie fassen Mut für das gute Werk."
+      },
+      {
+        "s": "R",
+        "de": "Dass schon Steine gehoben werden, ist Ausgestaltung des Entschlusses."
       }
     ]
   ],
   "license": "CC0 1.0 (KI-generiert mit dem Bildmodell von OpenAI; keine Urheberrechte beansprucht)",
-  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-11-24 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
+  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-12-09 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
   "knowledge": {
     "asserted_at": "2026-11-24",
     "supersedes": null
   },
   "check": {
-    "stufe": "entwurf",
-    "process": "PROC-BILD-AQUARELL@2.5",
+    "stufe": "ki-geprueft",
+    "process": "PROC-BILD-AQUARELL@2.4",
     "method_de": "Prüfung nach dem Prozess in «process» (docs/PROZESSE.md): je Feld Blindbeschreibung, Prüfregeln auf drei Ebenen (allgemein, Figur, Feld) und Vergleich mit dem Moment durch weitere Instanzen; danach Schlussprüfung der fertigen Kachel.",
     "felder": [
       {
-        "scene": "S-GROUP-02",
-        "ergebnis": "durchgefallen",
-        "punkte": 2,
-        "kern": null,
-        "bild_sha": "395e9441ab3ec8b8",
-        "plan_sha": "47a7c8f7c770a8de",
+        "scene": "GROUP-02-B1",
+        "ergebnis": "bestanden",
+        "punkte": 5,
+        "kern": 1,
+        "bild_sha": "ea03221d165dbee2",
+        "plan_sha": "f7fd6b697379f265",
         "regeln_version": "2026-10-28d",
-        "datum": null,
-        "modell": "Werkzeug (struktur_kachel.py)",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
         "regeln": [
           {
-            "id": "K-LAENGE",
+            "id": "G-RAND",
             "stufe": "pflicht",
-            "ergebnis": "fehler"
+            "ergebnis": "ok"
           },
           {
-            "id": "K-WORT",
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
             "stufe": "soll",
             "ergebnis": "ok"
           },
           {
-            "id": "K-STELLEN",
-            "stufe": "pflicht",
-            "ergebnis": "fehler"
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
           },
           {
-            "id": "K-SPRACHEN",
+            "id": "F-LADE-VERHUELLT",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "F-ISRAEL-GEMISCHT",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-LADE",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-TROCKEN",
             "stufe": "pflicht",
             "ergebnis": "ok"
           }
         ],
-        "offen_de": [
-          "Beschriftungen passen in ihre Felder (höchstens 40 Zeichen) (fehler: Menschen kehren zurück und bauen Jerusalem)",
-          "Alle Stellen gültig (fehler: JOS.3.14-JOS.3.17, 2SA.5.1-2SA.5.10, 2KI.25.8-2KI.25.11, NEH.2.17-NEH.2.18)"
-        ],
+        "offen_de": [],
         "schluss": {
-          "ergebnis": "durchgefallen",
-          "kern": null,
-          "bild_sha": "395e9441ab3ec8b8",
+          "ergebnis": "bestanden",
+          "kern": 1,
+          "bild_sha": "0d4e0a15f3657833",
+          "offen_de": [
+            "Moment nicht ganz getroffen: Der Jordanübergang selbst ist nicht eindeutig zu sehen; die Träger befinden sich lediglich am Wasser."
+          ]
+        }
+      },
+      {
+        "scene": "GROUP-02-B2",
+        "ergebnis": "bestanden",
+        "punkte": 4,
+        "kern": 1,
+        "bild_sha": "09c502b336c4ae46",
+        "plan_sha": "0a67702322375aad",
+        "regeln_version": "2026-10-28d",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
+        "regeln": [
+          {
+            "id": "G-RAND",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "F-DAVID",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-AELTESTE",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-STADT",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          }
+        ],
+        "offen_de": [],
+        "schluss": {
+          "ergebnis": "bestanden",
+          "kern": 1,
+          "bild_sha": "1fcd6d734fbdb70e",
+          "offen_de": [
+            "Moment nicht ganz getroffen: Israel im Land und Jerusalem als Herrschaftsort sind nicht erkennbar."
+          ]
+        }
+      },
+      {
+        "scene": "GROUP-02-B3",
+        "ergebnis": "bestanden",
+        "punkte": 3,
+        "kern": 1,
+        "bild_sha": "5c03fa270eacc1ad",
+        "plan_sha": "f66e5354735c9e17",
+        "regeln_version": "2026-10-28d",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
+        "regeln": [
+          {
+            "id": "G-RAND",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "F-BABYLONIER-NEUTRAL",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B3-MAUER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B3-WEG",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B3-GEWALT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          }
+        ],
+        "offen_de": [],
+        "schluss": {
+          "ergebnis": "bestanden",
+          "kern": 2,
+          "bild_sha": "949bafc0572d5b6f",
+          "offen_de": []
+        }
+      },
+      {
+        "scene": "GROUP-02-B4",
+        "ergebnis": "bestanden",
+        "punkte": 3,
+        "kern": 1,
+        "bild_sha": "9f884f6d83f5698f",
+        "plan_sha": "17fa26cd081ad361",
+        "regeln_version": "2026-10-28d",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
+        "regeln": [
+          {
+            "id": "G-RAND",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "F-NEHEMIA",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B4-MAUER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B4-AUFRUF",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          }
+        ],
+        "offen_de": [],
+        "schluss": {
+          "ergebnis": "bestanden",
+          "kern": 2,
+          "bild_sha": "066685f75343bb75",
           "offen_de": []
         }
       }
     ],
     "open_de": [
-      "S-GROUP-02: Beschriftungen passen in ihre Felder (höchstens 40 Zeichen) (fehler: Menschen kehren zurück und bauen Jerusalem)",
-      "S-GROUP-02: Alle Stellen gültig (fehler: JOS.3.14-JOS.3.17, 2SA.5.1-2SA.5.10, 2KI.25.8-2KI.25.11, NEH.2.17-NEH.2.18)"
+      "GROUP-02-B1 (Kachel): Moment nicht ganz getroffen: Der Jordanübergang selbst ist nicht eindeutig zu sehen; die Träger befinden sich lediglich am Wasser.",
+      "GROUP-02-B2 (Kachel): Moment nicht ganz getroffen: Israel im Land und Jerusalem als Herrschaftsort sind nicht erkennbar."
     ],
     "limits_de": "Stand Entwurf: kein Test mit Leserinnen und Lesern, keine fachliche und keine muttersprachliche Prüfung (Züritüütsch). Stufe «ki-geprueft» heisst: alle Pflichtregeln erfüllt, keine fachliche Freigabe."
   }
