@@ -42,6 +42,13 @@ def pruefe(d, gid):
     f = [x for x in f if "Stationen, erlaubt 3–6" not in x]   # Gruppen haben ein bis vier Felder (Bildauftrag)
     if not 1 <= len(d.get("stationen") or []) <= 4:
         f.append(f"{len(d.get('stationen') or [])} Stationen, erlaubt 1–4")
+    # Malbeschreibungen gelten für das ganze Bildlexikon (der Stil-Datensatz übernimmt sie): Eine andere Beschreibung hier würde
+    # das geprüfte Einzelbild des Eintrags als veraltet markieren. Darum muss sie wörtlich die bestehende sein.
+    stil = (B.lade(ROOT / "data/illustrations/styles/ILLSTYLE-AQUARELL.json").get("renderings") or {})
+    for fid, text in (d.get("figuren") or {}).items():
+        alt = (stil.get(fid) or {}).get("description_en")
+        if alt and alt != text:
+            f.append(f"figuren {fid}: Beschreibung weicht vom Stil-Datensatz ab (dort: {alt[:60]}…); wörtlich übernehmen")
     if not (B.BRIEFS / f"BRIEF-{gid}.json").exists():
         f.append(f"Bildauftrag BRIEF-{gid} fehlt")
     karten = KARTEN.get(f"BRIEF-{gid}") or []
