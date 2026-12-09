@@ -8,18 +8,40 @@
   "level": "group",
   "target": "SUM-GROUP-03",
   "file": "data/illustrations/aquarell/ILL-AQU-GROUP-03.svg",
-  "depicts": [],
-  "alt_de": "1 Bildfelder (0 gemalt, 1 gezeichnet): 1 Gebete: Klage und Lob vor Gott. 2 Liebesdichtung: Braut und Bräutigam. 3 Weisheit: Nachdenken über Gerechtigkeit und Vergänglichkeit; alles hat seine Zeit.",
-  "note_de": "Die Waage steht hier für Gerechtigkeit, die Sanduhr für Vergänglichkeit.",
+  "depicts": [
+    "FIG-GELIEBTE",
+    "FIG-GELIEBTER",
+    "FIG-KOHELET",
+    "FIG-OBJ-LEIER"
+  ],
+  "alt_de": "3 gemalte Bilder: 1 Gebete: Klage und Lob vor Gott. 2 Liebesdichtung: Braut und Bräutigam. 3 Weisheit: Nachdenken über Gerechtigkeit und Vergänglichkeit; alles hat seine Zeit.",
+  "note_de": "Drei Szenen nach dem Bildauftrag: ein Beter mit der Leier ([[PSA.13.1-PSA.13.6]]), der Ruf des Geliebten im Frühling ([[SNG.2.8-SNG.2.13]]) und Kohelet, der über die Zeiten nachdenkt ([[ECC.3.1-ECC.3.8]]). Der Beter ist niemand Bestimmtes; Kohelet, der Sprecher des Buchs ([[ECC.1.1]]), ist ins Bild gesetzt, obwohl die Stelle ihn nicht nennt. Gott wird nie gezeigt.",
   "scenes": [
     {
-      "scene": "S-GROUP-03",
-      "image": null,
-      "model": null,
-      "run": null,
-      "variant": null,
-      "reference": "",
-      "form": "struktur",
+      "scene": "GROUP-03-B1",
+      "image": "img/GROUP-03-B1.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054605-auto-neu",
+      "variant": "r1v1",
+      "reference": "PSA.13",
+      "speech": []
+    },
+    {
+      "scene": "GROUP-03-B2",
+      "image": "img/GROUP-03-B2.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054605-auto-neu",
+      "variant": "r1v1",
+      "reference": "SNG.2",
+      "speech": []
+    },
+    {
+      "scene": "GROUP-03-B3",
+      "image": "img/GROUP-03-B3.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054605-auto-neu",
+      "variant": "r1v1",
+      "reference": "ECC.3.1-ECC.3.8",
       "speech": []
     }
   ],
@@ -27,77 +49,343 @@
     [
       {
         "s": "B",
-        "ref": "PSA.13",
-        "de": "Gebete: Klage und Lob vor Gott."
+        "ref": "PSA.13.1",
+        "de": "Der Beter fragt Gott, wie lange er ihn noch vergessen wolle."
       },
       {
         "s": "B",
-        "ref": "SNG.2",
-        "de": "Liebesdichtung: Braut und Bräutigam."
+        "ref": "PSA.13.6",
+        "de": "Er will dem HERRN singen, denn der hat ihm Gutes getan."
+      },
+      {
+        "s": "I",
+        "de": "Der Beter ist niemand Bestimmtes; Gott wird nicht gemalt."
+      },
+      {
+        "s": "R",
+        "de": "Leier, Haltung und Ort: plausible Ausgestaltung (die Psalmen sind Lieder)."
+      }
+    ],
+    [
+      {
+        "s": "B",
+        "ref": "SNG.2.9",
+        "de": "Er steht hinter der Mauer und blickt durch die Fenster."
       },
       {
         "s": "B",
-        "ref": "ECC.3.1-ECC.3.8",
-        "de": "Weisheit: Nachdenken über Gerechtigkeit und Vergänglichkeit; alles hat seine Zeit."
+        "ref": "SNG.2.10",
+        "de": "Er ruft seine Freundin, sie solle aufstehen und kommen."
+      },
+      {
+        "s": "B",
+        "ref": "SNG.2.12",
+        "de": "Die Blumen zeigen sich im Land."
+      },
+      {
+        "s": "B",
+        "ref": "SNG.2.13",
+        "de": "Der Feigenbaum treibt seine Früchte, die Reben blühen."
+      }
+    ],
+    [
+      {
+        "s": "B",
+        "ref": "ECC.3.1",
+        "de": "Für alles gibt es eine Stunde, und jedes Vorhaben unter dem Himmel hat seine Zeit."
+      },
+      {
+        "s": "B",
+        "ref": "ECC.3.2",
+        "de": "Eine Zeit zu pflanzen und eine Zeit, Gepflanztes auszureissen."
+      },
+      {
+        "s": "I",
+        "de": "Die Stelle nennt keinen Sprecher; Kohelet ist der Sprecher des Buchs ([[ECC.1.1]]). Von den Gegensatzpaaren ist nur eines gemalt."
       }
     ]
   ],
   "license": "CC0 1.0 (KI-generiert mit dem Bildmodell von OpenAI; keine Urheberrechte beansprucht)",
-  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-11-24 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
+  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-12-09 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
   "knowledge": {
     "asserted_at": "2026-11-24",
     "supersedes": null
   },
   "check": {
-    "stufe": "entwurf",
-    "process": "PROC-BILD-AQUARELL@2.5",
+    "stufe": "ki-geprueft",
+    "process": "PROC-BILD-AQUARELL@2.4",
     "method_de": "Prüfung nach dem Prozess in «process» (docs/PROZESSE.md): je Feld Blindbeschreibung, Prüfregeln auf drei Ebenen (allgemein, Figur, Feld) und Vergleich mit dem Moment durch weitere Instanzen; danach Schlussprüfung der fertigen Kachel.",
     "felder": [
       {
-        "scene": "S-GROUP-03",
-        "ergebnis": "durchgefallen",
-        "punkte": 3,
-        "kern": null,
-        "bild_sha": "a6d11acf92ec8268",
-        "plan_sha": "c76551870ea08c25",
+        "scene": "GROUP-03-B1",
+        "ergebnis": "bestanden",
+        "punkte": 4,
+        "kern": 1,
+        "bild_sha": "e8fbd5d22fa64876",
+        "plan_sha": "3db2c54e460bbc30",
         "regeln_version": "2026-10-28d",
-        "datum": null,
-        "modell": "Werkzeug (struktur_kachel.py)",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
         "regeln": [
           {
-            "id": "K-LAENGE",
+            "id": "G-RAND",
             "stufe": "pflicht",
             "ergebnis": "ok"
           },
           {
-            "id": "K-WORT",
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
             "stufe": "soll",
             "ergebnis": "ok"
           },
           {
-            "id": "K-STELLEN",
-            "stufe": "pflicht",
-            "ergebnis": "fehler"
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
           },
           {
-            "id": "K-SPRACHEN",
+            "id": "B1-BETER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-LEIER",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-KEIN-GOTT",
             "stufe": "pflicht",
             "ergebnis": "ok"
           }
         ],
-        "offen_de": [
-          "Alle Stellen gültig (fehler: PSA.13, SNG.2, ECC.3.1-ECC.3.8)"
-        ],
+        "offen_de": [],
         "schluss": {
-          "ergebnis": "durchgefallen",
-          "kern": null,
-          "bild_sha": "a6d11acf92ec8268",
+          "ergebnis": "bestanden",
+          "kern": 2,
+          "bild_sha": "80ae6fd662f1b5b9",
           "offen_de": []
+        }
+      },
+      {
+        "scene": "GROUP-03-B2",
+        "ergebnis": "bestanden",
+        "punkte": 5,
+        "kern": 2,
+        "bild_sha": "d76e8e24f0f06c9b",
+        "plan_sha": "3c51ecfeebfba9d7",
+        "regeln_version": "2026-10-28d",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
+        "regeln": [
+          {
+            "id": "G-RAND",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "F-GELIEBTE-BEKLEIDET",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-PAAR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-FRUEHLING",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          }
+        ],
+        "offen_de": [],
+        "schluss": {
+          "ergebnis": "bestanden",
+          "kern": 2,
+          "bild_sha": "a964f89b7ad5824c",
+          "offen_de": []
+        }
+      },
+      {
+        "scene": "GROUP-03-B3",
+        "ergebnis": "bestanden",
+        "punkte": 4,
+        "kern": 1,
+        "bild_sha": "b9670d8cd9ae49e1",
+        "plan_sha": "97c58d8485e49497",
+        "regeln_version": "2026-10-28d",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
+        "regeln": [
+          {
+            "id": "G-RAND",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B3-LEHRER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B3-PFLANZEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          }
+        ],
+        "offen_de": [],
+        "schluss": {
+          "ergebnis": "bestanden",
+          "kern": 1,
+          "bild_sha": "c8bfe34798726275",
+          "offen_de": [
+            "Moment nicht ganz getroffen: Das Nachdenken über Gerechtigkeit wird nicht erkennbar; Vergänglichkeit ist nur indirekt angedeutet."
+          ]
         }
       }
     ],
     "open_de": [
-      "S-GROUP-03: Alle Stellen gültig (fehler: PSA.13, SNG.2, ECC.3.1-ECC.3.8)"
+      "GROUP-03-B3 (Kachel): Moment nicht ganz getroffen: Das Nachdenken über Gerechtigkeit wird nicht erkennbar; Vergänglichkeit ist nur indirekt angedeutet."
     ],
     "limits_de": "Stand Entwurf: kein Test mit Leserinnen und Lesern, keine fachliche und keine muttersprachliche Prüfung (Züritüütsch). Stufe «ki-geprueft» heisst: alle Pflichtregeln erfüllt, keine fachliche Freigabe."
   }

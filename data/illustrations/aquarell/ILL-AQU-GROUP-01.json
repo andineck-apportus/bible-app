@@ -8,18 +8,42 @@
   "level": "group",
   "target": "SUM-GROUP-01",
   "file": "data/illustrations/aquarell/ILL-AQU-GROUP-01.svg",
-  "depicts": [],
-  "alt_de": "1 Bildfelder (0 gemalt, 1 gezeichnet): 1 Schöpfung: Gott spricht, und es wird Licht; Himmel und Erde, Pflanzen, Sonne, Mond und Sterne entstehen. 2 Verheissung: Gott verheisst Abraham Nachkommen, so zahlreich wie die Sterne, und ein Land. 3 Nach dem Weg durch das Meer gibt Gott am Berg die Weisung; Mose bringt die Tafeln zum Volk.",
-  "note_de": "Abraham steht für die Erzeltern, denen Gott Nachkommen und Land verheisst ([[GEN.12.1-GEN.12.3]], [[GEN.15.5]]). Dass die Tora vor dem Einzug ins Land endet, zeigt das Bild nicht.",
+  "depicts": [
+    "FIG-ABRAHAM",
+    "FIG-GRUPPE-ISRAEL",
+    "FIG-MOSE",
+    "FIG-OBJ-GESETZESTAFELN",
+    "FIG-ORT-SINAI",
+    "FIG-ORT-ZELT"
+  ],
+  "alt_de": "3 gemalte Bilder: 1 Schöpfung: Gott spricht, und es wird Licht; Himmel und Erde, Pflanzen, Sonne, Mond und Sterne entstehen. 2 Verheissung: Gott verheisst Abraham Nachkommen, so zahlreich wie die Sterne, und ein Land. 3 Nach dem Weg durch das Meer gibt Gott am Berg die Weisung; Mose bringt die Tafeln zum Volk.",
+  "note_de": "Drei Szenen nach dem Bildauftrag: die Schöpfung ([[GEN.1.1-GEN.1.25]]), Abraham unter den Sternen ([[GEN.15.5]]) und Mose mit den Tafeln am Sinai ([[EXO.34.29]]). Gott wird nie gezeigt: Das Bild zeigt, was entsteht, wer hört und wer die Weisung bringt. Das Schöpfungsbild zieht mehrere Tage in ein Bild zusammen; der Weg durch das Meer ([[EXO.14.21-EXO.14.22]]) ist nicht gemalt.",
   "scenes": [
     {
-      "scene": "S-GROUP-01",
-      "image": null,
-      "model": null,
-      "run": null,
-      "variant": null,
-      "reference": "",
-      "form": "struktur",
+      "scene": "GROUP-01-B1",
+      "image": "img/GROUP-01-B1.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054605-auto-neu",
+      "variant": "r1v1",
+      "reference": "GEN.1",
+      "speech": []
+    },
+    {
+      "scene": "GROUP-01-B2",
+      "image": "img/GROUP-01-B2.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054605-auto-neu",
+      "variant": "r1v1",
+      "reference": "GEN.15.5",
+      "speech": []
+    },
+    {
+      "scene": "GROUP-01-B3",
+      "image": "img/GROUP-01-B3.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054605-auto-neu",
+      "variant": "r1v1",
+      "reference": "EXO.19-EXO.34",
       "speech": []
     }
   ],
@@ -27,79 +51,387 @@
     [
       {
         "s": "B",
-        "ref": "GEN.1",
-        "de": "Schöpfung: Gott spricht, und es wird Licht; Himmel und Erde, Pflanzen, Sonne, Mond und Sterne entstehen."
+        "ref": "GEN.1.3",
+        "de": "Gott spricht, und es wird Licht."
       },
+      {
+        "s": "B",
+        "ref": "GEN.1.9",
+        "de": "Das Wasser sammelt sich, das Trockene wird sichtbar."
+      },
+      {
+        "s": "B",
+        "ref": "GEN.1.11",
+        "de": "Die Erde lässt Grünes, Pflanzen und Fruchtbäume aufgehen."
+      },
+      {
+        "s": "B",
+        "ref": "GEN.1.16",
+        "de": "Zwei grosse Lichter und die Sterne."
+      },
+      {
+        "s": "B",
+        "ref": "GEN.1.20",
+        "de": "Wassertiere und Vögel."
+      },
+      {
+        "s": "I",
+        "de": "Gott wird nicht gemalt; mehrere Schöpfungstage sind in ein Bild zusammengezogen. Der Mensch ([[GEN.1.26-GEN.1.27]]) ist nicht im Bild."
+      }
+    ],
+    [
       {
         "s": "B",
         "ref": "GEN.15.5",
-        "de": "Verheissung: Gott verheisst Abraham Nachkommen, so zahlreich wie die Sterne, und ein Land."
+        "de": "Gott führt Abram hinaus: Er soll zum Himmel blicken und die Sterne zählen; so zahlreich werden seine Nachkommen sein."
       },
       {
         "s": "B",
-        "ref": "EXO.19-EXO.34",
-        "de": "Nach dem Weg durch das Meer gibt Gott am Berg die Weisung; Mose bringt die Tafeln zum Volk."
+        "ref": "GEN.15.18",
+        "de": "Gott sagt Abrams Nachkommen dieses Land zu."
+      },
+      {
+        "s": "I",
+        "de": "Gott wird nicht gemalt; im Bild ist, wer die Verheissung hört. Abraham heisst an dieser Stelle noch Abram."
+      },
+      {
+        "s": "R",
+        "de": "Zelt und Haltung: plausible Ausgestaltung."
+      }
+    ],
+    [
+      {
+        "s": "B",
+        "ref": "EXO.19.2",
+        "de": "Israel lagert in der Wüste vor dem Berg."
+      },
+      {
+        "s": "B",
+        "ref": "EXO.19.16",
+        "de": "Eine schwere Wolke liegt auf dem Berg."
+      },
+      {
+        "s": "B",
+        "ref": "EXO.34.29",
+        "de": "Mose steigt vom Berg Sinai herab, die beiden Tafeln in der Hand."
+      },
+      {
+        "s": "I",
+        "de": "Gott wird nicht gemalt. Dass Moses Gesicht strahlt ([[EXO.34.29-EXO.34.30]]), ist nicht gemalt (keine Lichteffekte). Der Weg durch das Meer, den der Bildauftrag nennt, ist nicht im Bild."
       }
     ]
   ],
   "license": "CC0 1.0 (KI-generiert mit dem Bildmodell von OpenAI; keine Urheberrechte beansprucht)",
-  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-11-24 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
+  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-12-09 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
   "knowledge": {
     "asserted_at": "2026-11-24",
     "supersedes": null
   },
   "check": {
-    "stufe": "entwurf",
-    "process": "PROC-BILD-AQUARELL@2.5",
+    "stufe": "ki-geprueft",
+    "process": "PROC-BILD-AQUARELL@2.4",
     "method_de": "Prüfung nach dem Prozess in «process» (docs/PROZESSE.md): je Feld Blindbeschreibung, Prüfregeln auf drei Ebenen (allgemein, Figur, Feld) und Vergleich mit dem Moment durch weitere Instanzen; danach Schlussprüfung der fertigen Kachel.",
     "felder": [
       {
-        "scene": "S-GROUP-01",
-        "ergebnis": "durchgefallen",
-        "punkte": 2,
-        "kern": null,
-        "bild_sha": "35423360ac76cc3a",
-        "plan_sha": "8856d44ddbe3e0ea",
+        "scene": "GROUP-01-B1",
+        "ergebnis": "bestanden",
+        "punkte": 3,
+        "kern": 1,
+        "bild_sha": "c1ba63a5b5cdad76",
+        "plan_sha": "8bed866bbcc88f98",
         "regeln_version": "2026-10-28d",
-        "datum": null,
-        "modell": "Werkzeug (struktur_kachel.py)",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
         "regeln": [
           {
-            "id": "K-LAENGE",
+            "id": "G-RAND",
             "stufe": "pflicht",
-            "ergebnis": "fehler"
+            "ergebnis": "ok"
           },
           {
-            "id": "K-WORT",
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
             "stufe": "soll",
             "ergebnis": "ok"
           },
           {
-            "id": "K-STELLEN",
+            "id": "B1-LAND",
             "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-LICHTER",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-KEIN-MENSCH",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-KEIN-GOTT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          }
+        ],
+        "offen_de": [],
+        "schluss": {
+          "ergebnis": "bestanden",
+          "kern": 2,
+          "bild_sha": "2033d848e7b531f9",
+          "offen_de": []
+        }
+      },
+      {
+        "scene": "GROUP-01-B2",
+        "ergebnis": "bestanden",
+        "punkte": 2,
+        "kern": 1,
+        "bild_sha": "ac195cd9157eab29",
+        "plan_sha": "4a9ba9734173eeb1",
+        "regeln_version": "2026-10-28d",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
+        "regeln": [
+          {
+            "id": "G-RAND",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "F-ABRAHAM",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "F-ABRAHAM-KEINE-TAFELN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-STERNE",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-BLICK",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-KEIN-GOTT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          }
+        ],
+        "offen_de": [],
+        "schluss": {
+          "ergebnis": "bestanden",
+          "kern": 2,
+          "bild_sha": "66904028a8dfb27e",
+          "offen_de": []
+        }
+      },
+      {
+        "scene": "GROUP-01-B3",
+        "ergebnis": "bestanden",
+        "punkte": 7,
+        "kern": 2,
+        "bild_sha": "af0938715a3f6f58",
+        "plan_sha": "a7fc61076a5980d7",
+        "regeln_version": "2026-10-28d",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
+        "regeln": [
+          {
+            "id": "G-RAND",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "F-MOSE",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "F-MOSE-KEINE-HOERNER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "F-MOSE-OHNE-TAFELN",
+            "stufe": "soll",
             "ergebnis": "fehler"
           },
           {
-            "id": "K-SPRACHEN",
+            "id": "F-ISRAEL-GEMISCHT",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B3-TAFELN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B3-BERG",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B3-VOLK",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B3-KEIN-GOTT",
             "stufe": "pflicht",
             "ergebnis": "ok"
           }
         ],
         "offen_de": [
-          "Beschriftungen passen in ihre Felder (höchstens 40 Zeichen) (fehler: Gott verheisst Abraham Nachkommen und Land)",
-          "Alle Stellen gültig (fehler: GEN.1, GEN.15.5, EXO.19-EXO.34)"
+          "In dieser Szene keine Gesetzestafeln (fehler: He holds stone tablets.)"
         ],
         "schluss": {
-          "ergebnis": "durchgefallen",
-          "kern": null,
-          "bild_sha": "35423360ac76cc3a",
+          "ergebnis": "bestanden",
+          "kern": 2,
+          "bild_sha": "375e274474f36e85",
           "offen_de": []
         }
       }
     ],
     "open_de": [
-      "S-GROUP-01: Beschriftungen passen in ihre Felder (höchstens 40 Zeichen) (fehler: Gott verheisst Abraham Nachkommen und Land)",
-      "S-GROUP-01: Alle Stellen gültig (fehler: GEN.1, GEN.15.5, EXO.19-EXO.34)"
+      "GROUP-01-B3: In dieser Szene keine Gesetzestafeln (fehler: He holds stone tablets.)"
     ],
     "limits_de": "Stand Entwurf: kein Test mit Leserinnen und Lesern, keine fachliche und keine muttersprachliche Prüfung (Züritüütsch). Stufe «ki-geprueft» heisst: alle Pflichtregeln erfüllt, keine fachliche Freigabe."
   }
