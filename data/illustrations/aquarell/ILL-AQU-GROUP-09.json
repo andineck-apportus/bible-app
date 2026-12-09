@@ -8,18 +8,21 @@
   "level": "group",
   "target": "SUM-GROUP-09",
   "file": "data/illustrations/aquarell/ILL-AQU-GROUP-09.svg",
-  "depicts": [],
-  "alt_de": "1 Bildfelder (0 gemalt, 1 gezeichnet): 1 Weitere Briefe ermutigen Gemeinden: am Glauben festhalten, ausharren, einander lieben und Lehren prüfen.",
-  "note_de": "Ein Bote liest einer Hausgemeinde einen Brief vor; die Zeichen nennen die wiederkehrenden Themen. Wer die Briefe schrieb, lässt das Bild offen (Hebräerbrief ohne Verfasserangabe).",
+  "depicts": [
+    "FIG-GRUPPE-GEMEINDE",
+    "FIG-OBJ-BRIEF",
+    "FIG-ORT-HAUS"
+  ],
+  "alt_de": "1 gemalte Bilder: 1 Weitere Briefe ermutigen Gemeinden: am Glauben festhalten, ausharren, einander lieben und Lehren prüfen.",
+  "note_de": "Eine Szene nach dem Bildauftrag: Eine Hausgemeinde ist versammelt, ein Brief wird vorgelesen, Menschen ermutigen einander ([[HEB.10.24-HEB.10.25]]). Dass ein Brief vorgelesen wird, ist Ausgestaltung.",
   "scenes": [
     {
-      "scene": "S-GROUP-09",
-      "image": null,
-      "model": null,
-      "run": null,
-      "variant": null,
-      "reference": "",
-      "form": "struktur",
+      "scene": "GROUP-09-B1",
+      "image": "img/GROUP-09-B1.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054610-auto-neu",
+      "variant": "r2v1",
+      "reference": "HEB.10.23-HEB.10.25",
       "speech": []
     }
   ],
@@ -27,67 +30,126 @@
     [
       {
         "s": "B",
-        "ref": "HEB.10.23-HEB.10.25",
-        "de": "Weitere Briefe ermutigen Gemeinden: am Glauben festhalten, ausharren, einander lieben und Lehren prüfen."
+        "ref": "HEB.10.23",
+        "de": "Am Bekenntnis der Hoffnung festhalten, ohne zu wanken."
+      },
+      {
+        "s": "B",
+        "ref": "HEB.10.24",
+        "de": "Aufeinander achten und einander zur Liebe und zu guten Werken anspornen."
+      },
+      {
+        "s": "B",
+        "ref": "HEB.10.25",
+        "de": "Die eigenen Zusammenkünfte nicht verlassen, sondern einander ermuntern."
+      },
+      {
+        "s": "R",
+        "de": "Hof eines Hauses, Vorlesen eines Briefs und die Vorleserin: Ausgestaltung."
       }
     ]
   ],
   "license": "CC0 1.0 (KI-generiert mit dem Bildmodell von OpenAI; keine Urheberrechte beansprucht)",
-  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-11-24 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
+  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-12-09 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
   "knowledge": {
     "asserted_at": "2026-11-24",
     "supersedes": null
   },
   "check": {
-    "stufe": "entwurf",
-    "process": "PROC-BILD-AQUARELL@2.5",
+    "stufe": "ki-geprueft",
+    "process": "PROC-BILD-AQUARELL@2.4",
     "method_de": "Prüfung nach dem Prozess in «process» (docs/PROZESSE.md): je Feld Blindbeschreibung, Prüfregeln auf drei Ebenen (allgemein, Figur, Feld) und Vergleich mit dem Moment durch weitere Instanzen; danach Schlussprüfung der fertigen Kachel.",
     "felder": [
       {
-        "scene": "S-GROUP-09",
-        "ergebnis": "durchgefallen",
-        "punkte": 3,
-        "kern": null,
-        "bild_sha": "c59dd2a9e90e0682",
-        "plan_sha": "db121a73be2f2ade",
+        "scene": "GROUP-09-B1",
+        "ergebnis": "bestanden",
+        "punkte": 4,
+        "kern": 1,
+        "bild_sha": "447bda2fb72dee2e",
+        "plan_sha": "c5b0404417017ad5",
         "regeln_version": "2026-10-28d",
-        "datum": null,
-        "modell": "Werkzeug (struktur_kachel.py)",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
         "regeln": [
           {
-            "id": "K-LAENGE",
+            "id": "G-RAND",
             "stufe": "pflicht",
             "ergebnis": "ok"
           },
           {
-            "id": "K-WORT",
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
             "stufe": "soll",
             "ergebnis": "ok"
           },
           {
-            "id": "K-STELLEN",
-            "stufe": "pflicht",
-            "ergebnis": "fehler"
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
           },
           {
-            "id": "K-SPRACHEN",
+            "id": "B1-VERSAMMELT",
             "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-VORLESEN",
+            "stufe": "soll",
             "ergebnis": "ok"
           }
         ],
-        "offen_de": [
-          "Alle Stellen gültig (fehler: HEB.10.23-HEB.10.25)"
-        ],
+        "offen_de": [],
         "schluss": {
-          "ergebnis": "durchgefallen",
-          "kern": null,
-          "bild_sha": "c59dd2a9e90e0682",
-          "offen_de": []
+          "ergebnis": "bestanden",
+          "kern": 1,
+          "bild_sha": "dd45bd2d4b109c10",
+          "offen_de": [
+            "Moment nicht ganz getroffen: Die konkreten Ermutigungen zu Glauben, Ausdauer, gegenseitiger Liebe und Prüfung der Lehren werden nicht genannt."
+          ]
         }
       }
     ],
     "open_de": [
-      "S-GROUP-09: Alle Stellen gültig (fehler: HEB.10.23-HEB.10.25)"
+      "GROUP-09-B1 (Kachel): Moment nicht ganz getroffen: Die konkreten Ermutigungen zu Glauben, Ausdauer, gegenseitiger Liebe und Prüfung der Lehren werden nicht genannt."
     ],
     "limits_de": "Stand Entwurf: kein Test mit Leserinnen und Lesern, keine fachliche und keine muttersprachliche Prüfung (Züritüütsch). Stufe «ki-geprueft» heisst: alle Pflichtregeln erfüllt, keine fachliche Freigabe."
   }

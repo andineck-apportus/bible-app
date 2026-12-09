@@ -8,18 +8,31 @@
   "level": "group",
   "target": "SUM-GROUP-10",
   "file": "data/illustrations/aquarell/ILL-AQU-GROUP-10.svg",
-  "depicts": [],
-  "alt_de": "1 Bildfelder (0 gemalt, 1 gezeichnet): 1 Visionen: Über Bedrängnis und Weltmacht steht Gottes Herrschaft. 2 Am Ende: Gott wohnt bei den Menschen in der erneuerten Schöpfung; Trauer ist vorbei.",
-  "note_de": "König und Soldat stehen für Weltmacht allgemein, nicht für eine bestimmte Macht; die Tierbilder der Offenbarung sind nicht gezeichnet.",
+  "depicts": [
+    "FIG-GRUPPE-MENGE",
+    "FIG-JOHANNES-PATMOS",
+    "FIG-OBJ-THRON",
+    "FIG-ORT-NEUES-JERUSALEM"
+  ],
+  "alt_de": "2 gemalte Bilder: 1 Visionen: Über Bedrängnis und Weltmacht steht Gottes Herrschaft. 2 Am Ende: Gott wohnt bei den Menschen in der erneuerten Schöpfung; Trauer ist vorbei.",
+  "note_de": "Zwei Szenen nach dem Bildauftrag: Johannes sieht eine offene Tür im Himmel und einen Thron ([[REV.4.1-REV.4.3]]), und Menschen wohnen in der heiligen Stadt ([[REV.21.2-REV.21.4]]). Der auf dem Thron sitzt, ist nicht gemalt: Gott wird nie gezeigt. Die Ältesten und die vier Wesen sind weggelassen.",
   "scenes": [
     {
-      "scene": "S-GROUP-10",
-      "image": null,
-      "model": null,
-      "run": null,
-      "variant": null,
-      "reference": "",
-      "form": "struktur",
+      "scene": "GROUP-10-B1",
+      "image": "img/GROUP-10-B1.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054610-auto-neu",
+      "variant": "r1v1",
+      "reference": "REV.4.1-REV.4.11",
+      "speech": []
+    },
+    {
+      "scene": "GROUP-10-B2",
+      "image": "img/GROUP-10-B2.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054610-auto-neu",
+      "variant": "r2v1",
+      "reference": "REV.21.1-REV.21.4",
       "speech": []
     }
   ],
@@ -27,74 +40,245 @@
     [
       {
         "s": "B",
-        "ref": "REV.4.1-REV.4.11",
-        "de": "Visionen: Über Bedrängnis und Weltmacht steht Gottes Herrschaft."
+        "ref": "REV.4.1",
+        "de": "Johannes sieht eine geöffnete Tür im Himmel."
       },
       {
         "s": "B",
-        "ref": "REV.21.1-REV.21.4",
-        "de": "Am Ende: Gott wohnt bei den Menschen in der erneuerten Schöpfung; Trauer ist vorbei."
+        "ref": "REV.4.2",
+        "de": "Ein Thron steht im Himmel, und auf dem Thron sitzt einer."
+      },
+      {
+        "s": "B",
+        "ref": "REV.4.3",
+        "de": "Ein Regenbogen ist rings um den Thron, anzusehen wie ein Smaragd."
+      },
+      {
+        "s": "I",
+        "de": "Der auf dem Thron sitzt, wird nicht gemalt: Gott wird nie gezeigt. Die vierundzwanzig Ältesten und die vier Wesen sind weggelassen."
+      }
+    ],
+    [
+      {
+        "s": "B",
+        "ref": "REV.21.2",
+        "de": "Johannes sieht die heilige Stadt, das neue Jerusalem."
+      },
+      {
+        "s": "B",
+        "ref": "REV.21.3",
+        "de": "Das Zelt Gottes ist bei den Menschen; er wird bei ihnen wohnen."
+      },
+      {
+        "s": "B",
+        "ref": "REV.21.4",
+        "de": "Er wird jede Träne von ihren Augen abwischen; der Tod wird nicht mehr sein, weder Trauer noch Klage noch Schmerz."
+      },
+      {
+        "s": "I",
+        "de": "Gott wird nicht gemalt; das Bild zeigt die Menschen, bei denen er wohnt. Dass sie aus vielen Völkern kommen, nach [[REV.21.24]]."
       }
     ]
   ],
   "license": "CC0 1.0 (KI-generiert mit dem Bildmodell von OpenAI; keine Urheberrechte beansprucht)",
-  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-11-24 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
+  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-12-09 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
   "knowledge": {
     "asserted_at": "2026-11-24",
     "supersedes": null
   },
   "check": {
-    "stufe": "entwurf",
-    "process": "PROC-BILD-AQUARELL@2.5",
+    "stufe": "ki-geprueft",
+    "process": "PROC-BILD-AQUARELL@2.4",
     "method_de": "Prüfung nach dem Prozess in «process» (docs/PROZESSE.md): je Feld Blindbeschreibung, Prüfregeln auf drei Ebenen (allgemein, Figur, Feld) und Vergleich mit dem Moment durch weitere Instanzen; danach Schlussprüfung der fertigen Kachel.",
     "felder": [
       {
-        "scene": "S-GROUP-10",
-        "ergebnis": "durchgefallen",
-        "punkte": 2,
-        "kern": null,
-        "bild_sha": "c51e6e7584f823a5",
-        "plan_sha": "007b9047739dac0e",
+        "scene": "GROUP-10-B1",
+        "ergebnis": "bestanden",
+        "punkte": 3,
+        "kern": 1,
+        "bild_sha": "130b00afb54deefc",
+        "plan_sha": "004616028b186012",
         "regeln_version": "2026-10-28d",
-        "datum": null,
-        "modell": "Werkzeug (struktur_kachel.py)",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
         "regeln": [
           {
-            "id": "K-LAENGE",
+            "id": "G-RAND",
             "stufe": "pflicht",
-            "ergebnis": "fehler"
+            "ergebnis": "ok"
           },
           {
-            "id": "K-WORT",
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
             "stufe": "soll",
             "ergebnis": "ok"
           },
           {
-            "id": "K-STELLEN",
+            "id": "F-JOHANNES-PATMOS",
             "stufe": "pflicht",
-            "ergebnis": "fehler"
+            "ergebnis": "ok"
           },
           {
-            "id": "K-SPRACHEN",
+            "id": "B1-THRON",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-SEHER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-BOGEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-NIEMAND",
             "stufe": "pflicht",
             "ergebnis": "ok"
           }
         ],
-        "offen_de": [
-          "Beschriftungen passen in ihre Felder (höchstens 40 Zeichen) (fehler: Visionen: Gottes Herrschaft über Weltmacht; Gott wohnt bei Menschen, Trauer ist vorbei)",
-          "Alle Stellen gültig (fehler: REV.4.1-REV.4.11, REV.21.1-REV.21.4)"
-        ],
+        "offen_de": [],
         "schluss": {
-          "ergebnis": "durchgefallen",
-          "kern": null,
-          "bild_sha": "c51e6e7584f823a5",
-          "offen_de": []
+          "ergebnis": "bestanden",
+          "kern": 1,
+          "bild_sha": "7af352991fe87c7c",
+          "offen_de": [
+            "Moment nicht ganz getroffen: Gottes Herrschaft ist durch den Thron angedeutet; Bedrängnis und Weltmacht sind nicht erkennbar."
+          ]
+        }
+      },
+      {
+        "scene": "GROUP-10-B2",
+        "ergebnis": "bestanden",
+        "punkte": 4,
+        "kern": 1,
+        "bild_sha": "37be2da4afd26fea",
+        "plan_sha": "96c137537b5a226e",
+        "regeln_version": "2026-10-28d",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
+        "regeln": [
+          {
+            "id": "G-RAND",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-STADT",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-FREUDE",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-KEIN-GOTT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          }
+        ],
+        "offen_de": [],
+        "schluss": {
+          "ergebnis": "bestanden",
+          "kern": 1,
+          "bild_sha": "8e3cfadf2a814e29",
+          "offen_de": [
+            "Moment nicht ganz getroffen: Gottes Wohnen bei den Menschen und die erneuerte Schöpfung sind nicht eindeutig erkennbar; das Ende der Trauer bleibt mehrdeutig."
+          ]
         }
       }
     ],
     "open_de": [
-      "S-GROUP-10: Beschriftungen passen in ihre Felder (höchstens 40 Zeichen) (fehler: Visionen: Gottes Herrschaft über Weltmacht; Gott wohnt bei Menschen, Trauer ist vorbei)",
-      "S-GROUP-10: Alle Stellen gültig (fehler: REV.4.1-REV.4.11, REV.21.1-REV.21.4)"
+      "GROUP-10-B1 (Kachel): Moment nicht ganz getroffen: Gottes Herrschaft ist durch den Thron angedeutet; Bedrängnis und Weltmacht sind nicht erkennbar.",
+      "GROUP-10-B2 (Kachel): Moment nicht ganz getroffen: Gottes Wohnen bei den Menschen und die erneuerte Schöpfung sind nicht eindeutig erkennbar; das Ende der Trauer bleibt mehrdeutig."
     ],
     "limits_de": "Stand Entwurf: kein Test mit Leserinnen und Lesern, keine fachliche und keine muttersprachliche Prüfung (Züritüütsch). Stufe «ki-geprueft» heisst: alle Pflichtregeln erfüllt, keine fachliche Freigabe."
   }
