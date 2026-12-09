@@ -8,18 +8,33 @@
   "level": "group",
   "target": "SUM-GROUP-06",
   "file": "data/illustrations/aquarell/ILL-AQU-GROUP-06.svg",
-  "depicts": [],
-  "alt_de": "1 Bildfelder (0 gemalt, 1 gezeichnet): 1 Vier Evangelien erzählen von Jesus. Er verkündet die Nähe von Gottes Reich und ruft: Kehrt um und glaubt. 2 Jesus stirbt am Kreuz; das Grab ist leer: Er ist auferweckt.",
-  "note_de": "Strukturbild: Felder und Stichworte aus dem Bildauftrag, Bilder aus dem Bildlexikon.",
+  "depicts": [
+    "FIG-GRUPPE-FRAUEN",
+    "FIG-GRUPPE-MENGE",
+    "FIG-JESUS",
+    "FIG-MARIA-MAGDALA",
+    "FIG-OBJ-KREUZ",
+    "FIG-ORT-GRAB"
+  ],
+  "alt_de": "2 gemalte Bilder: 1 Vier Evangelien erzählen von Jesus. Er verkündet die Nähe von Gottes Reich und ruft: Kehrt um und glaubt. 2 Jesus stirbt am Kreuz; das Grab ist leer: Er ist auferweckt.",
+  "note_de": "Zwei Szenen nach dem Bildauftrag: Jesus verkündet in Galiläa das Reich Gottes ([[MRK.1.14-MRK.1.15]]), und Frauen kommen am frühen Morgen zum offenen Grab ([[MRK.16.2-MRK.16.4]]); fern stehen die Kreuze ([[MRK.15.24-MRK.15.27]]). Kreuz und Grab sind in ein Bild zusammengezogen. Der Auferstandene ist nicht gemalt: Markus erzählt an dieser Stelle keine Begegnung.",
   "scenes": [
     {
-      "scene": "S-GROUP-06",
-      "image": null,
-      "model": null,
-      "run": null,
-      "variant": null,
-      "reference": "",
-      "form": "struktur",
+      "scene": "GROUP-06-B1",
+      "image": "img/GROUP-06-B1.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054611-auto-neu",
+      "variant": "r1v1",
+      "reference": "MRK.1.14-MRK.1.15",
+      "speech": []
+    },
+    {
+      "scene": "GROUP-06-B2",
+      "image": "img/GROUP-06-B2.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054611-auto-neu",
+      "variant": "r1v1",
+      "reference": "MRK.15-MRK.16",
       "speech": []
     }
   ],
@@ -27,72 +42,250 @@
     [
       {
         "s": "B",
-        "ref": "MRK.1.14-MRK.1.15",
-        "de": "Vier Evangelien erzählen von Jesus. Er verkündet die Nähe von Gottes Reich und ruft: Kehrt um und glaubt."
+        "ref": "MRK.1.14",
+        "de": "Jesus kommt nach Galiläa und verkündigt das Evangelium Gottes."
       },
       {
         "s": "B",
-        "ref": "MRK.15-MRK.16",
-        "de": "Jesus stirbt am Kreuz; das Grab ist leer: Er ist auferweckt."
+        "ref": "MRK.1.15",
+        "de": "«Die Zeit ist erfüllt, und das Reich Gottes ist nahe gekommen. Kehrt um und glaubt an das Evangelium!»"
+      },
+      {
+        "s": "R",
+        "de": "Hang über dem See und Zuhörer: plausible Ausgestaltung; die Stelle nennt nur Galiläa."
+      }
+    ],
+    [
+      {
+        "s": "B",
+        "ref": "MRK.15.24",
+        "de": "Und sie kreuzigen ihn."
+      },
+      {
+        "s": "B",
+        "ref": "MRK.16.2",
+        "de": "Sehr früh am ersten Tag der Woche kommen sie zum Grab, als die Sonne aufgeht."
+      },
+      {
+        "s": "B",
+        "ref": "MRK.16.4",
+        "de": "Sie sehen, dass der Stein weggewälzt ist; er war sehr gross."
+      },
+      {
+        "s": "B",
+        "ref": "MRK.16.6",
+        "de": "«Er ist auferweckt worden, er ist nicht hier.»"
+      },
+      {
+        "s": "I",
+        "de": "Kreuz und Grab sind zusammengezogen; die Kreuze stehen leer, weil Jesus schon begraben ist ([[MRK.15.46]]). Der junge Mann im Grab ([[MRK.16.5]]) und der Auferstandene sind nicht gemalt."
       }
     ]
   ],
   "license": "CC0 1.0 (KI-generiert mit dem Bildmodell von OpenAI; keine Urheberrechte beansprucht)",
-  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-11-24 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
+  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-12-09 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
   "knowledge": {
     "asserted_at": "2026-11-24",
     "supersedes": null
   },
   "check": {
-    "stufe": "entwurf",
-    "process": "PROC-BILD-AQUARELL@2.5",
+    "stufe": "ki-geprueft",
+    "process": "PROC-BILD-AQUARELL@2.4",
     "method_de": "Prüfung nach dem Prozess in «process» (docs/PROZESSE.md): je Feld Blindbeschreibung, Prüfregeln auf drei Ebenen (allgemein, Figur, Feld) und Vergleich mit dem Moment durch weitere Instanzen; danach Schlussprüfung der fertigen Kachel.",
     "felder": [
       {
-        "scene": "S-GROUP-06",
-        "ergebnis": "durchgefallen",
-        "punkte": 3,
-        "kern": null,
-        "bild_sha": "95dd3f31a9d012fc",
-        "plan_sha": "4124cc403740ad6f",
+        "scene": "GROUP-06-B1",
+        "ergebnis": "bestanden",
+        "punkte": 4,
+        "kern": 1,
+        "bild_sha": "14e8b957e1ffd73b",
+        "plan_sha": "797c46d6a56af4ab",
         "regeln_version": "2026-10-28d",
-        "datum": null,
-        "modell": "Werkzeug (struktur_kachel.py)",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
         "regeln": [
           {
-            "id": "K-LAENGE",
+            "id": "G-RAND",
             "stufe": "pflicht",
             "ergebnis": "ok"
           },
           {
-            "id": "K-WORT",
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
             "stufe": "soll",
             "ergebnis": "ok"
           },
           {
-            "id": "K-STELLEN",
-            "stufe": "pflicht",
-            "ergebnis": "fehler"
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
           },
           {
-            "id": "K-SPRACHEN",
+            "id": "G-ROT",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "F-JESUS-GESICHT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-REDE",
             "stufe": "pflicht",
             "ergebnis": "ok"
           }
         ],
-        "offen_de": [
-          "Alle Stellen gültig (fehler: MRK.1.14-MRK.1.15, MRK.15-MRK.16)"
-        ],
+        "offen_de": [],
         "schluss": {
-          "ergebnis": "durchgefallen",
-          "kern": null,
-          "bild_sha": "95dd3f31a9d012fc",
-          "offen_de": []
+          "ergebnis": "bestanden",
+          "kern": 1,
+          "bild_sha": "cafce6e39e2224d3",
+          "offen_de": [
+            "Moment nicht ganz getroffen: Der Aufruf zur Umkehr und zum Glauben wird nicht genannt."
+          ]
+        }
+      },
+      {
+        "scene": "GROUP-06-B2",
+        "ergebnis": "bestanden",
+        "punkte": 4,
+        "kern": 1,
+        "bild_sha": "1c8ea15684589cf4",
+        "plan_sha": "cf4abbfdcc3931bf",
+        "regeln_version": "2026-10-28d",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
+        "regeln": [
+          {
+            "id": "G-RAND",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-GRAB",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-FRAUEN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-KREUZE",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-LEER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          }
+        ],
+        "offen_de": [],
+        "schluss": {
+          "ergebnis": "bestanden",
+          "kern": 1,
+          "bild_sha": "a9b6a92e97922f05",
+          "offen_de": [
+            "Moment nicht ganz getroffen: Das leere Grab ist dargestellt, aber Jesu Tod am Kreuz nicht; die Kreuze erscheinen nur in der Ferne."
+          ]
         }
       }
     ],
     "open_de": [
-      "S-GROUP-06: Alle Stellen gültig (fehler: MRK.1.14-MRK.1.15, MRK.15-MRK.16)"
+      "GROUP-06-B1 (Kachel): Moment nicht ganz getroffen: Der Aufruf zur Umkehr und zum Glauben wird nicht genannt.",
+      "GROUP-06-B2 (Kachel): Moment nicht ganz getroffen: Das leere Grab ist dargestellt, aber Jesu Tod am Kreuz nicht; die Kreuze erscheinen nur in der Ferne."
     ],
     "limits_de": "Stand Entwurf: kein Test mit Leserinnen und Lesern, keine fachliche und keine muttersprachliche Prüfung (Züritüütsch). Stufe «ki-geprueft» heisst: alle Pflichtregeln erfüllt, keine fachliche Freigabe."
   }

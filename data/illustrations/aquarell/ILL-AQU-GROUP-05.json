@@ -8,18 +8,33 @@
   "level": "group",
   "target": "SUM-GROUP-05",
   "file": "data/illustrations/aquarell/ILL-AQU-GROUP-05.svg",
-  "depicts": [],
-  "alt_de": "1 Bildfelder (0 gemalt, 1 gezeichnet): 1 Zwölf Prophetenbücher: Ein Prophet klagt Unrecht an und ruft zu Recht und Umkehr. 2 Gott bleibt treu: Wiederaufbau und neues Wachstum.",
-  "note_de": "Strukturbild: Felder und Stichworte aus dem Bildauftrag, Bilder aus dem Bildlexikon.",
+  "depicts": [
+    "FIG-AMOS",
+    "FIG-GRUPPE-AELTESTE",
+    "FIG-GRUPPE-ARME",
+    "FIG-GRUPPE-VOLK",
+    "FIG-ORT-STADTTOR",
+    "FIG-ORT-WEINBERG"
+  ],
+  "alt_de": "2 gemalte Bilder: 1 Zwölf Prophetenbücher: Ein Prophet klagt Unrecht an und ruft zu Recht und Umkehr. 2 Gott bleibt treu: Wiederaufbau und neues Wachstum.",
+  "note_de": "Zwei Szenen nach dem Bildauftrag, beide aus Amos als einem der zwölf: Amos fordert Recht im Tor ([[AMO.5.14-AMO.5.15]]), und Menschen bauen auf und pflanzen ([[AMO.9.13-AMO.9.15]]). Gott wird nie gezeigt.",
   "scenes": [
     {
-      "scene": "S-GROUP-05",
-      "image": null,
-      "model": null,
-      "run": null,
-      "variant": null,
-      "reference": "",
-      "form": "struktur",
+      "scene": "GROUP-05-B1",
+      "image": "img/GROUP-05-B1.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054611-auto-neu",
+      "variant": "r2v1",
+      "reference": "AMO.5.14-AMO.5.24",
+      "speech": []
+    },
+    {
+      "scene": "GROUP-05-B2",
+      "image": "img/GROUP-05-B2.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054611-auto-neu",
+      "variant": "r1v1",
+      "reference": "AMO.9.13-AMO.9.15",
       "speech": []
     }
   ],
@@ -27,74 +42,233 @@
     [
       {
         "s": "B",
-        "ref": "AMO.5.14-AMO.5.24",
-        "de": "Zwölf Prophetenbücher: Ein Prophet klagt Unrecht an und ruft zu Recht und Umkehr."
+        "ref": "AMO.5.12",
+        "de": "Ihr bedrängt den Gerechten, nehmt Bestechung und weist die Armen im Tor ab."
       },
       {
         "s": "B",
-        "ref": "AMO.9.13-AMO.9.15",
-        "de": "Gott bleibt treu: Wiederaufbau und neues Wachstum."
+        "ref": "AMO.5.15",
+        "de": "Hasst das Böse, liebt das Gute und richtet im Tor das Recht auf."
+      },
+      {
+        "s": "B",
+        "ref": "AMO.5.24",
+        "de": "Das Recht soll strömen wie Wasser, die Gerechtigkeit wie ein Bach, der nie versiegt."
+      },
+      {
+        "s": "R",
+        "de": "Die sitzenden Ältesten und die wartenden Armen: Ausgestaltung des Gerichts im Tor."
+      }
+    ],
+    [
+      {
+        "s": "B",
+        "ref": "AMO.9.13",
+        "de": "Tage kommen, an denen der Pflüger dem Schnitter folgt und der Traubentreter dem Sämann."
+      },
+      {
+        "s": "B",
+        "ref": "AMO.9.14",
+        "de": "Sie bauen die verwüsteten Städte wieder auf und wohnen darin, pflanzen Weinberge und trinken ihren Wein."
+      },
+      {
+        "s": "B",
+        "ref": "AMO.9.15",
+        "de": "Gott pflanzt sie in ihr Land ein, und sie werden nicht mehr ausgerissen."
       }
     ]
   ],
   "license": "CC0 1.0 (KI-generiert mit dem Bildmodell von OpenAI; keine Urheberrechte beansprucht)",
-  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-11-24 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
+  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-12-09 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
   "knowledge": {
     "asserted_at": "2026-11-24",
     "supersedes": null
   },
   "check": {
-    "stufe": "entwurf",
-    "process": "PROC-BILD-AQUARELL@2.5",
+    "stufe": "ki-geprueft",
+    "process": "PROC-BILD-AQUARELL@2.4",
     "method_de": "Prüfung nach dem Prozess in «process» (docs/PROZESSE.md): je Feld Blindbeschreibung, Prüfregeln auf drei Ebenen (allgemein, Figur, Feld) und Vergleich mit dem Moment durch weitere Instanzen; danach Schlussprüfung der fertigen Kachel.",
     "felder": [
       {
-        "scene": "S-GROUP-05",
-        "ergebnis": "durchgefallen",
-        "punkte": 2,
-        "kern": null,
-        "bild_sha": "38702f2846bd69fd",
-        "plan_sha": "de3e3c1e1437985c",
+        "scene": "GROUP-05-B1",
+        "ergebnis": "bestanden",
+        "punkte": 3,
+        "kern": 1,
+        "bild_sha": "dc2f0fc6f682a300",
+        "plan_sha": "c3822e51d2cbe1ee",
         "regeln_version": "2026-10-28d",
-        "datum": null,
-        "modell": "Werkzeug (struktur_kachel.py)",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
         "regeln": [
           {
-            "id": "K-LAENGE",
+            "id": "G-RAND",
             "stufe": "pflicht",
-            "ergebnis": "fehler"
+            "ergebnis": "ok"
           },
           {
-            "id": "K-WORT",
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
             "stufe": "soll",
             "ergebnis": "ok"
           },
           {
-            "id": "K-STELLEN",
-            "stufe": "pflicht",
-            "ergebnis": "fehler"
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
           },
           {
-            "id": "K-SPRACHEN",
+            "id": "F-AMOS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-AMOS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-ARME",
             "stufe": "pflicht",
             "ergebnis": "ok"
           }
         ],
-        "offen_de": [
-          "Beschriftungen passen in ihre Felder (höchstens 40 Zeichen) (fehler: Gott bliibt tröi: Widerufbau und Wachstum)",
-          "Alle Stellen gültig (fehler: AMO.5.14-AMO.5.24, AMO.9.13-AMO.9.15)"
-        ],
+        "offen_de": [],
         "schluss": {
-          "ergebnis": "durchgefallen",
-          "kern": null,
-          "bild_sha": "38702f2846bd69fd",
+          "ergebnis": "bestanden",
+          "kern": 1,
+          "bild_sha": "53ca8476c47ab15f",
+          "offen_de": [
+            "Moment nicht ganz getroffen: Die Anklage des Unrechts und der Ruf zu Recht und Umkehr sind nicht erkennbar."
+          ]
+        }
+      },
+      {
+        "scene": "GROUP-05-B2",
+        "ergebnis": "bestanden",
+        "punkte": 3,
+        "kern": 1,
+        "bild_sha": "0cfc35120612044c",
+        "plan_sha": "e12ccc6d26d3077b",
+        "regeln_version": "2026-10-28d",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
+        "regeln": [
+          {
+            "id": "G-RAND",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-BAUEN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-WEINBERG",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          }
+        ],
+        "offen_de": [],
+        "schluss": {
+          "ergebnis": "bestanden",
+          "kern": 2,
+          "bild_sha": "c434cdb2d2434217",
           "offen_de": []
         }
       }
     ],
     "open_de": [
-      "S-GROUP-05: Beschriftungen passen in ihre Felder (höchstens 40 Zeichen) (fehler: Gott bliibt tröi: Widerufbau und Wachstum)",
-      "S-GROUP-05: Alle Stellen gültig (fehler: AMO.5.14-AMO.5.24, AMO.9.13-AMO.9.15)"
+      "GROUP-05-B1 (Kachel): Moment nicht ganz getroffen: Die Anklage des Unrechts und der Ruf zu Recht und Umkehr sind nicht erkennbar."
     ],
     "limits_de": "Stand Entwurf: kein Test mit Leserinnen und Lesern, keine fachliche und keine muttersprachliche Prüfung (Züritüütsch). Stufe «ki-geprueft» heisst: alle Pflichtregeln erfüllt, keine fachliche Freigabe."
   }

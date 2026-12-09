@@ -8,18 +8,31 @@
   "level": "group",
   "target": "SUM-GROUP-07",
   "file": "data/illustrations/aquarell/ILL-AQU-GROUP-07.svg",
-  "depicts": [],
-  "alt_de": "1 Bildfelder (0 gemalt, 1 gezeichnet): 1 In Jerusalem kommt der Geist auf die Jünger; Zungen wie von Feuer erscheinen auf ihnen. 2 Die Botschaft geht von Jerusalem hinaus, bis nach Rom; dort wird Paulus bewacht.",
-  "note_de": "Der Soldat steht für die Bewachung des Paulus in Rom ([[ACT.28.16]]).",
+  "depicts": [
+    "FIG-GRUPPE-JUENGER",
+    "FIG-GRUPPE-SOLDATEN",
+    "FIG-PAULUS",
+    "FIG-PETRUS"
+  ],
+  "alt_de": "2 gemalte Bilder: 1 In Jerusalem kommt der Geist auf die Jünger; Zungen wie von Feuer erscheinen auf ihnen. 2 Die Botschaft geht von Jerusalem hinaus, bis nach Rom; dort wird Paulus bewacht.",
+  "note_de": "Zwei Szenen nach dem Bildauftrag: Der Geist kommt auf die Jünger ([[ACT.2.1-ACT.2.4]]), und Paulus ist in Rom, bewacht von einem Soldaten ([[ACT.28.16]]). Die Zungen wie von Feuer sind als kleine Flammen gemalt, ohne Leuchten; eine Taube nennt der Text hier nicht.",
   "scenes": [
     {
-      "scene": "S-GROUP-07",
-      "image": null,
-      "model": null,
-      "run": null,
-      "variant": null,
-      "reference": "",
-      "form": "struktur",
+      "scene": "GROUP-07-B1",
+      "image": "img/GROUP-07-B1.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054611-auto-neu",
+      "variant": "r1v2",
+      "reference": "ACT.2.1-ACT.2.4",
+      "speech": []
+    },
+    {
+      "scene": "GROUP-07-B2",
+      "image": "img/GROUP-07-B2.webp",
+      "model": "gpt-image-2.5-flare",
+      "run": "20261209-054611-auto-neu",
+      "variant": "r1v1",
+      "reference": "ACT.28.14-ACT.28.16",
       "speech": []
     }
   ],
@@ -27,73 +40,238 @@
     [
       {
         "s": "B",
-        "ref": "ACT.2.1-ACT.2.4",
-        "de": "In Jerusalem kommt der Geist auf die Jünger; Zungen wie von Feuer erscheinen auf ihnen."
+        "ref": "ACT.2.1",
+        "de": "Am Pfingsttag sind alle am selben Ort beieinander."
       },
       {
         "s": "B",
-        "ref": "ACT.28.14-ACT.28.16",
-        "de": "Die Botschaft geht von Jerusalem hinaus, bis nach Rom; dort wird Paulus bewacht."
+        "ref": "ACT.2.3",
+        "de": "Es erscheinen ihnen Zungen wie von Feuer, die sich verteilen, und auf jeden von ihnen lässt sich eine nieder."
+      },
+      {
+        "s": "B",
+        "ref": "ACT.2.4",
+        "de": "Alle werden mit Heiligem Geist erfüllt und beginnen, in anderen Sprachen zu reden."
+      },
+      {
+        "s": "R",
+        "de": "Obergemach und Zahl der Personen: Ausgestaltung; Frauen sind nach [[ACT.1.14]] dabei."
+      }
+    ],
+    [
+      {
+        "s": "B",
+        "ref": "ACT.28.14",
+        "de": "So kommen sie nach Rom."
+      },
+      {
+        "s": "B",
+        "ref": "ACT.28.16",
+        "de": "Paulus darf für sich wohnen, zusammen mit dem Soldaten, der ihn bewacht."
+      },
+      {
+        "s": "R",
+        "de": "Besucher: Ausgestaltung nach [[ACT.28.30-ACT.28.31]], wo Paulus alle aufnimmt, die zu ihm kommen."
+      },
+      {
+        "s": "R",
+        "de": "Die Kette nach [[ACT.28.20]]."
       }
     ]
   ],
   "license": "CC0 1.0 (KI-generiert mit dem Bildmodell von OpenAI; keine Urheberrechte beansprucht)",
-  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-11-24 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
+  "authorship_de": "KI-Bild: gemalt mit dem Bildmodell von OpenAI nach Szenenplan, Figurenblatt und Stilreferenz (docs/BILDSTIL.md); Auswahl, Blasen und Datensatz KI-Entwurf (Claude) vom 2026-12-09 auf Wunsch von Andi Neck; keine fachliche Prüfung.",
   "knowledge": {
     "asserted_at": "2026-11-24",
     "supersedes": null
   },
   "check": {
-    "stufe": "entwurf",
-    "process": "PROC-BILD-AQUARELL@2.5",
+    "stufe": "ki-geprueft",
+    "process": "PROC-BILD-AQUARELL@2.4",
     "method_de": "Prüfung nach dem Prozess in «process» (docs/PROZESSE.md): je Feld Blindbeschreibung, Prüfregeln auf drei Ebenen (allgemein, Figur, Feld) und Vergleich mit dem Moment durch weitere Instanzen; danach Schlussprüfung der fertigen Kachel.",
     "felder": [
       {
-        "scene": "S-GROUP-07",
-        "ergebnis": "durchgefallen",
-        "punkte": 3,
-        "kern": null,
-        "bild_sha": "c03dddfda53fe1bf",
-        "plan_sha": "ce6e413b4829900b",
+        "scene": "GROUP-07-B1",
+        "ergebnis": "bestanden",
+        "punkte": 5,
+        "kern": 2,
+        "bild_sha": "bd430757d99572b0",
+        "plan_sha": "49ae9802e9095eef",
         "regeln_version": "2026-10-28d",
-        "datum": null,
-        "modell": "Werkzeug (struktur_kachel.py)",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
         "regeln": [
           {
-            "id": "K-LAENGE",
+            "id": "G-RAND",
             "stufe": "pflicht",
             "ergebnis": "ok"
           },
           {
-            "id": "K-WORT",
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
             "stufe": "soll",
             "ergebnis": "ok"
           },
           {
-            "id": "K-STELLEN",
-            "stufe": "pflicht",
-            "ergebnis": "fehler"
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
           },
           {
-            "id": "K-SPRACHEN",
+            "id": "F-PETRUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-FLAMMEN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-KEINE-TAUBE",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B1-GRUPPE",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          }
+        ],
+        "offen_de": [],
+        "schluss": {
+          "ergebnis": "bestanden",
+          "kern": 2,
+          "bild_sha": "592ec175577d55bb",
+          "offen_de": []
+        }
+      },
+      {
+        "scene": "GROUP-07-B2",
+        "ergebnis": "bestanden",
+        "punkte": 4,
+        "kern": 2,
+        "bild_sha": "a6d71098a971487e",
+        "plan_sha": "349469e68b09029b",
+        "regeln_version": "2026-10-28d",
+        "datum": "2026-12-09",
+        "modell": "gpt-6.1-terra + gpt-5.5",
+        "regeln": [
+          {
+            "id": "G-RAND",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-SCHRIFT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-NIMBUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-EFFEKT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-MODERN",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KOERPER",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-DOPPELT",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-KARIKATUR",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-PROPORTION",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-REDUKTION",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "G-OBEN",
+            "stufe": "soll",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "F-PAULUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-PAULUS",
+            "stufe": "pflicht",
+            "ergebnis": "ok"
+          },
+          {
+            "id": "B2-SOLDAT",
             "stufe": "pflicht",
             "ergebnis": "ok"
           }
         ],
-        "offen_de": [
-          "Alle Stellen gültig (fehler: ACT.2.1-ACT.2.4, ACT.28.14-ACT.28.16)"
-        ],
+        "offen_de": [],
         "schluss": {
-          "ergebnis": "durchgefallen",
-          "kern": null,
-          "bild_sha": "c03dddfda53fe1bf",
+          "ergebnis": "bestanden",
+          "kern": 2,
+          "bild_sha": "452cfafa754d0677",
           "offen_de": []
         }
       }
     ],
-    "open_de": [
-      "S-GROUP-07: Alle Stellen gültig (fehler: ACT.2.1-ACT.2.4, ACT.28.14-ACT.28.16)"
-    ],
+    "open_de": [],
     "limits_de": "Stand Entwurf: kein Test mit Leserinnen und Lesern, keine fachliche und keine muttersprachliche Prüfung (Züritüütsch). Stufe «ki-geprueft» heisst: alle Pflichtregeln erfüllt, keine fachliche Freigabe."
   }
 }
