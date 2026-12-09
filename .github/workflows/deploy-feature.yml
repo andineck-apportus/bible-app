@@ -1,0 +1,58 @@
+# Vorschau eines Feature-Branchs veröffentlichen (Cloudflare Pages, Projekt «atmo-bible-feature»):
+# https://atmo-bible-feature.pages.dev/ (App) und https://atmo-bible-feature.pages.dev/zoom.html (Ebenen-Zoom).
+# Entscheid Andi Neck 2026-12-09: Der Feature-Branch wird wie main automatisch veröffentlicht, damit Einbettungen (Videos,
+# Poster) sichtbar sind, die die Artefakt-Vorschau nicht zulässt. Gebaut wird ohne die langen Tests von deploy.yml; die laufen
+# vor dem Push in der Sitzung. Berührt main und https://atmo-bible.pages.dev/ nicht.
+# Weitere Branches: unter «branches» ergänzen. Es gibt eine Vorschau; der zuletzt gepushte Branch gewinnt.
+name: deploy-feature
+
+on:
+  push:
+    branches: [ui-zoom-eintauchen]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-feature
+  cancel-in-progress: true
+
+env:
+  PAGES_PROJECT: atmo-bible-feature
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Zwischenspeicher freigestellte Lexikon-Bilder
+        uses: actions/cache@v4
+        with:
+          path: .cache/freistellen
+          key: freistellen-${{ hashFiles('data/illustrations/aquarell/figuren/**') }}
+          restore-keys: freistellen-
+      - name: App und Ebenen-Zoom bauen
+        run: |
+          pip install -q pillow
+          python3 scripts/build_bible.py | tail -1
+          python3 scripts/build_zoom.py | tail -2
+          echo "${GITHUB_REF_NAME} ${GITHUB_SHA}" > build/bible/stand.txt
+      - name: Pages-Projekt anlegen (nur beim ersten Mal)
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: npx --yes wrangler@3 pages project create "$PAGES_PROJECT" --production-branch=main || true
+      - name: Auf Cloudflare Pages veröffentlichen
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy build/bible --project-name=${{ env.PAGES_PROJECT }} --branch=main --commit-dirty=true
