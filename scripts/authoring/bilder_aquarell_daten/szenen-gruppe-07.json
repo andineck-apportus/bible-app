@@ -1,0 +1,175 @@
+{
+  "_hinweis": "Gruppengerüst GROUP-07 (scripts/authoring/gruppengeruest.py aus gruppe/GROUP-07.json). Jede Station wird gemalt und automatisch geprüft; Felder und Stellen aus dem Bildauftrag, Band aus den Kartentexten (karten.json).",
+  "basis": [],
+  "tags": [],
+  "figurenblatt": null,
+  "stand": "2026-12-09",
+  "figuren": {
+    "FIG-GRUPPE-JUENGER": "The disciples: a few young and middle-aged men with beards in plain ochre and brown belted robes, bare-headed, staying close to Jesus.",
+    "FIG-GRUPPE-SOLDATEN": "Roman soldiers: clean-shaven young men with plain iron helmets without crest, olive-grey tunics and short dull brown cloaks (no red anywhere); no weapons raised.",
+    "FIG-PAULUS": "Paul: a man in his late fifties, balding, grey-flecked dark beard, lined thoughtful face; a plain cream tunic and a deep maroon-brown mantle (clearly darker and browner than terracotta).",
+    "FIG-PETRUS": "Peter: a sturdy fisherman of about forty, short curly greying hair, short grey-flecked beard, broad shoulders, weathered face; an earth-brown belted robe with a saffron-ochre mantle."
+  },
+  "kenn_en": {
+    "FIG-GRUPPE-JUENGER": "bearded men in plain ochre or brown robes near the man in the terracotta-red mantle",
+    "FIG-GRUPPE-SOLDATEN": "soldiers in plain iron helmets and short brown cloaks",
+    "FIG-PAULUS": "a balding older man with a grey-flecked beard in a dark maroon-brown mantle",
+    "FIG-PETRUS": "a sturdy man with short curly greying hair and a grey-flecked beard in a saffron-ochre mantle"
+  },
+  "pruef": {
+    "FIG-PAULUS": [
+      {
+        "id": "F-PAULUS",
+        "art": "muss",
+        "stufe": "pflicht",
+        "de": "Paulus erkennbar (dunkler rotbrauner Mantel, grauer Bart)",
+        "en": "Is there a balding older man with a grey-flecked beard in a dark maroon-brown mantle?"
+      }
+    ],
+    "FIG-PETRUS": [
+      {
+        "id": "F-PETRUS",
+        "art": "muss",
+        "stufe": "pflicht",
+        "de": "Petrus erkennbar (krauses graues Haar, grauer Bart, safrangelber Mantel)",
+        "en": "Is there a sturdy man with short curly greying hair and a grey-flecked beard in a saffron-ochre mantle?"
+      }
+    ]
+  },
+  "bilder": [
+    {
+      "id": "ILL-AQU-GROUP-07",
+      "brief": "BRIEF-GROUP-07",
+      "level": "group",
+      "reference": "",
+      "target": "SUM-GROUP-07",
+      "felder": [
+        "GROUP-07-B1",
+        "GROUP-07-B2"
+      ],
+      "note_de": "Zwei Szenen nach dem Bildauftrag: Der Geist kommt auf die Jünger ([[ACT.2.1-ACT.2.4]]), und Paulus ist in Rom, bewacht von einem Soldaten ([[ACT.28.16]]). Die Zungen wie von Feuer sind als kleine Flammen gemalt, ohne Leuchten; eine Taube nennt der Text hier nicht."
+    }
+  ],
+  "szenen": {
+    "GROUP-07-B1": {
+      "brief": "BRIEF-GROUP-07",
+      "panel": 1,
+      "reference": "ACT.2.1-ACT.2.4",
+      "form": "szene",
+      "form_grund_de": "Ein klarer Moment: alle beieinander, Zungen wie von Feuer auf jedem.",
+      "depicts": [
+        "FIG-PETRUS",
+        "FIG-GRUPPE-JUENGER"
+      ],
+      "bild_en": "Jerusalem, about AD 30, inside a plain upper room with one window. Six disciples, bearded men in plain ochre and brown robes, and two women with pale veils sit and stand close together in the CENTRE; Peter, sturdy, with short curly greying hair and a saffron-ochre mantle, stands in the middle. Above the head of each person floats one small, plain flame shape in soft orange, like a little tongue of fire, not touching the hair. Their faces are clearly visible, astonished and glad; two have begun to speak. No dove, no rays, no glow around the flames, no halo.",
+      "speech": [],
+      "evidence": [
+        {
+          "s": "B",
+          "ref": "ACT.2.1",
+          "de": "Am Pfingsttag sind alle am selben Ort beieinander."
+        },
+        {
+          "s": "B",
+          "ref": "ACT.2.3",
+          "de": "Es erscheinen ihnen Zungen wie von Feuer, die sich verteilen, und auf jeden von ihnen lässt sich eine nieder."
+        },
+        {
+          "s": "B",
+          "ref": "ACT.2.4",
+          "de": "Alle werden mit Heiligem Geist erfüllt und beginnen, in anderen Sprachen zu reden."
+        },
+        {
+          "s": "R",
+          "de": "Obergemach und Zahl der Personen: Ausgestaltung; Frauen sind nach [[ACT.1.14]] dabei."
+        }
+      ],
+      "pruefung": [
+        {
+          "id": "B1-FLAMMEN",
+          "art": "muss",
+          "stufe": "pflicht",
+          "de": "Kleine Flammen über den Köpfen",
+          "en": "Are there small flame shapes above the heads of the people?"
+        },
+        {
+          "id": "B1-KEINE-TAUBE",
+          "art": "nicht",
+          "stufe": "pflicht",
+          "de": "Keine Taube",
+          "en": "Is there a dove or other bird in the picture?"
+        },
+        {
+          "id": "B1-GRUPPE",
+          "art": "muss",
+          "stufe": "soll",
+          "de": "Mehrere Menschen dicht beieinander in einem Raum",
+          "en": "Are several people gathered close together indoors?"
+        }
+      ],
+      "band": {
+        "de": "Der Geist kommt auf die Jünger",
+        "gsw": "De Heilig Geischt chunnt uf d Jünger"
+      },
+      "ausnahmen": [
+        {
+          "id": "G-EFFEKT",
+          "de": "Die Zungen wie von Feuer nennt der Text ([[ACT.2.3]]); sie sind als kleine Flammen ohne Leuchten gemalt."
+        }
+      ]
+    },
+    "GROUP-07-B2": {
+      "brief": "BRIEF-GROUP-07",
+      "panel": 2,
+      "reference": "ACT.28.14-ACT.28.16",
+      "form": "szene",
+      "form_grund_de": "Ein klarer Moment: Paulus in Rom, für sich wohnend, mit dem Soldaten, der ihn bewacht.",
+      "depicts": [
+        "FIG-PAULUS",
+        "FIG-GRUPPE-SOLDATEN"
+      ],
+      "bild_en": "Rome, about AD 60, in a plain rented room with a small window and a low table. Paul sits in the CENTRE on a stool, a light chain on one wrist, speaking with an open hand to two visitors, a man and a woman in plain robes, who sit on the RIGHT and listen; his face is clearly visible, lively and kind. By the door on the LEFT one Roman soldier, clean-shaven, in a plain iron helmet, olive-grey tunic and short dull brown cloak, stands quietly on guard, no weapon raised. Nothing else.",
+      "speech": [],
+      "evidence": [
+        {
+          "s": "B",
+          "ref": "ACT.28.14",
+          "de": "So kommen sie nach Rom."
+        },
+        {
+          "s": "B",
+          "ref": "ACT.28.16",
+          "de": "Paulus darf für sich wohnen, zusammen mit dem Soldaten, der ihn bewacht."
+        },
+        {
+          "s": "R",
+          "de": "Besucher: Ausgestaltung nach [[ACT.28.30-ACT.28.31]], wo Paulus alle aufnimmt, die zu ihm kommen."
+        },
+        {
+          "s": "R",
+          "de": "Die Kette nach [[ACT.28.20]]."
+        }
+      ],
+      "pruefung": [
+        {
+          "id": "B2-PAULUS",
+          "art": "muss",
+          "stufe": "pflicht",
+          "de": "Paulus sitzt und spricht",
+          "en": "Is the balding older man in the dark maroon-brown mantle sitting and speaking?"
+        },
+        {
+          "id": "B2-SOLDAT",
+          "art": "muss",
+          "stufe": "pflicht",
+          "de": "Ein Soldat steht dabei",
+          "en": "Is one soldier in a helmet standing nearby?"
+        }
+      ],
+      "band": {
+        "de": "Die Botschaft geht bis nach Rom",
+        "gsw": "D Botschaft gaat bis uf Rom"
+      }
+    }
+  }
+}

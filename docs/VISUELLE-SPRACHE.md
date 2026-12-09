@@ -82,3 +82,27 @@ Jahreszahlen bis zu den Richtern, ab der Königszeit ungefähre Jahre; Psalmen, 
 (Natural Earth) mit Ausschnitt Land Israel; ein Ort zeigt die Bücher, die dort spielen. Antippen eines Buchs öffnet es im Zoom. Inhalte
 in `scripts/authoring/zugaenge_daten.json` (de, gsw), Werkzeug `scripts/authoring/zugaenge.py`, Prüfung `scripts/test_bible_zugaenge.cjs`.
 Zuordnungen von Büchern zu Zeiten und Orten sind redaktionelle Vereinfachungen (ein Buch kann an mehreren Stellen stehen).
+
+## Gruppengerüst: gemalte Bilder für die zehn Buchgruppen (2026-12-09)
+
+Auftrag Andi Neck (2026-12-07, bestätigt 2026-12-09 «du machst das direkt»): «Bei den Buchgruppen erzeuge bitte selber Bilder nach
+unserem Muster, wie wir es bereits gemacht haben.» Bisher hatten die Gruppen ein gezeichnetes Strukturbild aus dem Bildauftrag
+(strukturgeruest.py). Entscheide (KI-Entwurf, von Andi nicht einzeln bestätigt):
+
+1. **Muster ist das Buchgerüst.** Je Feld des Bildauftrags `BRIEF-GROUP-<nn>` eine gemalte Szene, automatisch geprüft
+   (`scripts/authoring/gruppengeruest.py`, Quellen `bilder_aquarell_daten/gruppe/GROUP-<nn>.json`, Pläne `szenen-gruppe-<nn>.json`).
+   Zusammen 22 Szenen in zehn Bildern (ein bis vier je Gruppe).
+2. **Die Bildaufträge bleiben, wie sie sind:** gleiche Felder, gleiche Stellen. Das Band unter jedem Bild ist der geprüfte
+   Kartentext des bisherigen Strukturbilds (Hochdeutsch und Züritüütsch, `strukturgeruest_daten/karten.json`); es ist kein neuer
+   Text entstanden.
+3. **Personen sehen aus wie auf Buchebene:** Malbeschreibung, Kennzeichen und Figurenregeln stammen wörtlich aus den Buchgerüsten.
+4. **Gott wird nie gemalt.** Wo der Bildauftrag Gott nennt, zeigt das Bild, was entsteht (Schöpfung), wer hört (Abram unter den
+   Sternen) oder wer die Weisung bringt (Mose). Der Thron in Offenbarung 4 steht leer. Jede dieser Szenen hat eine Pflichtregel
+   «keine Gestalt am Himmel».
+5. **Zusammengezogen und ausgestaltet ist gekennzeichnet** (Belege I und R je Szene): mehrere Schöpfungstage in einem Bild; Salbung
+   Davids und Einnahme Jerusalems; Kreuze und offenes Grab; Ort und Zuhörer bei Jesaja 1 und 40 sowie Amos 5; der Beter von
+   Psalm 13 ist niemand Bestimmtes; Kohelet ist ins Bild gesetzt, obwohl Prediger 3 keinen Sprecher nennt.
+6. **Wo ein Text Licht oder Feuer nennt,** ist es schlicht gemalt und als Ausnahme von der Regel «keine Lichteffekte» begründet:
+   die Zungen wie von Feuer (Apostelgeschichte 2,3), der Regenbogen um den Thron (Offenbarung 4,3).
+7. Nicht fachlich geprüft. Die Stellenangaben der Belege sind Inhaltsangaben in eigenen Worten, keine Zitate, ausser bei Markus
+   (eigene Arbeitsübersetzung).

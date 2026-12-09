@@ -1,0 +1,308 @@
+{
+  "_hinweis": "Gruppengerüst GROUP-01 (scripts/authoring/gruppengeruest.py aus gruppe/GROUP-01.json). Jede Station wird gemalt und automatisch geprüft; Felder und Stellen aus dem Bildauftrag, Band aus den Kartentexten (karten.json).",
+  "basis": [],
+  "tags": [],
+  "figurenblatt": null,
+  "stand": "2026-12-09",
+  "figuren": {
+    "FIG-ABRAHAM": "Abraham (Abram): an old man with long white hair and a long white beard, a pale cream head cloth, a cream tunic and an ochre-brown mantle with two broad darker brown stripes, a plain wanderer's staff. Never with stone tablets.",
+    "FIG-GRUPPE-ISRAEL": "The people of Israel: men and women of different ages in light undyed robes with blue mantles; behind them more as loose outlines; no child in front.",
+    "FIG-MOSE": "Moses: an old man with long white hair and a full white beard, a weathered, earnest face; a cream tunic under a plain earth-brown mantle without stripes, a leather belt; a long plain wooden shepherd's staff. No horns, no rays or glow around his head; no stone tablets unless the scene names them.",
+    "FIG-OBJ-GESETZESTAFELN": "Two stone tablets with rounded tops, side by side, with plain line strokes instead of writing; no numbers, no letters.",
+    "FIG-ORT-SINAI": "Mount Sinai: a high, bare mountain of reddish-brown granite rising from the desert, its summit wrapped in a heavy dark-grey cloud; no figures, no lightning.",
+    "FIG-ORT-ZELT": "A nomad tent of dark brown goat hair on a few wooden poles, one side open, drawn with a few lines."
+  },
+  "kenn_en": {
+    "FIG-ABRAHAM": "an old man with a long white beard, a pale head cloth and an ochre-brown striped mantle",
+    "FIG-GRUPPE-ISRAEL": "people in light robes with blue mantles",
+    "FIG-MOSE": "an old man with a long white beard in a plain earth-brown mantle over a cream tunic"
+  },
+  "pruef": {
+    "FIG-ABRAHAM": [
+      {
+        "id": "F-ABRAHAM",
+        "art": "muss",
+        "stufe": "pflicht",
+        "de": "Abraham erkennbar (weisser Bart, gestreifter ockerbrauner Mantel)",
+        "en": "Is there an old man with a long white beard in an ochre-brown mantle with darker stripes?"
+      },
+      {
+        "id": "F-ABRAHAM-KEINE-TAFELN",
+        "art": "nicht",
+        "stufe": "pflicht",
+        "de": "Nicht mit Mose verwechselbar: keine Gesetzestafeln",
+        "en": "Is the old man holding stone tablets?"
+      }
+    ],
+    "FIG-GRUPPE-ISRAEL": [
+      {
+        "id": "F-ISRAEL-GEMISCHT",
+        "art": "muss",
+        "stufe": "soll",
+        "de": "Volk aus Männern und Frauen",
+        "en": "Are there both men and women among the people in light robes with blue mantles?"
+      }
+    ],
+    "FIG-MOSE": [
+      {
+        "id": "F-MOSE",
+        "art": "muss",
+        "stufe": "pflicht",
+        "de": "Mose erkennbar (alter Mann, weisser Bart, erdbrauner Mantel)",
+        "en": "Is there an old man with a long white beard in a plain earth-brown mantle?"
+      },
+      {
+        "id": "F-MOSE-KEINE-HOERNER",
+        "art": "nicht",
+        "stufe": "pflicht",
+        "de": "Keine Hörner, kein Lichtschein um den Kopf",
+        "en": "Does the old man in the earth-brown mantle have horns, or rays or a glow around his head?"
+      },
+      {
+        "id": "F-MOSE-OHNE-TAFELN",
+        "art": "nicht",
+        "stufe": "soll",
+        "de": "In dieser Szene keine Gesetzestafeln",
+        "en": "Is the old man in the earth-brown mantle holding or carrying stone tablets?"
+      }
+    ]
+  },
+  "bilder": [
+    {
+      "id": "ILL-AQU-GROUP-01",
+      "brief": "BRIEF-GROUP-01",
+      "level": "group",
+      "reference": "",
+      "target": "SUM-GROUP-01",
+      "felder": [
+        "GROUP-01-B1",
+        "GROUP-01-B2",
+        "GROUP-01-B3"
+      ],
+      "note_de": "Drei Szenen nach dem Bildauftrag: die Schöpfung ([[GEN.1.1-GEN.1.25]]), Abraham unter den Sternen ([[GEN.15.5]]) und Mose mit den Tafeln am Sinai ([[EXO.34.29]]). Gott wird nie gezeigt: Das Bild zeigt, was entsteht, wer hört und wer die Weisung bringt. Das Schöpfungsbild zieht mehrere Tage in ein Bild zusammen; der Weg durch das Meer ([[EXO.14.21-EXO.14.22]]) ist nicht gemalt."
+    }
+  ],
+  "szenen": {
+    "GROUP-01-B1": {
+      "brief": "BRIEF-GROUP-01",
+      "panel": 1,
+      "reference": "GEN.1",
+      "form": "szene",
+      "form_grund_de": "Die Schöpfung als Landschaft ohne Menschen: Licht, Wasser, Land, Pflanzen, Lichter am Himmel, erste Tiere.",
+      "depicts": [],
+      "bild_en": "The beginning of the world as one quiet, wide landscape, no people anywhere. Calm blue-grey water fills the lower LEFT; on the RIGHT a low strip of land with fresh green plants and one small fruit tree. Low on the LEFT horizon a small plain pale-yellow sun disc; in the upper RIGHT of the sky a thin crescent moon and five or six tiny stars. Two simple birds fly in the middle of the sky, one fish shape shows in the water. No human being, no figure, face or hand in the sky, no rays, no glow. The sky is mostly empty white paper.",
+      "speech": [],
+      "evidence": [
+        {
+          "s": "B",
+          "ref": "GEN.1.3",
+          "de": "Gott spricht, und es wird Licht."
+        },
+        {
+          "s": "B",
+          "ref": "GEN.1.9",
+          "de": "Das Wasser sammelt sich, das Trockene wird sichtbar."
+        },
+        {
+          "s": "B",
+          "ref": "GEN.1.11",
+          "de": "Die Erde lässt Grünes, Pflanzen und Fruchtbäume aufgehen."
+        },
+        {
+          "s": "B",
+          "ref": "GEN.1.16",
+          "de": "Zwei grosse Lichter und die Sterne."
+        },
+        {
+          "s": "B",
+          "ref": "GEN.1.20",
+          "de": "Wassertiere und Vögel."
+        },
+        {
+          "s": "I",
+          "de": "Gott wird nicht gemalt; mehrere Schöpfungstage sind in ein Bild zusammengezogen. Der Mensch ([[GEN.1.26-GEN.1.27]]) ist nicht im Bild."
+        }
+      ],
+      "pruefung": [
+        {
+          "id": "B1-LAND",
+          "art": "muss",
+          "stufe": "pflicht",
+          "de": "Wasser und Land mit grünen Pflanzen",
+          "en": "Does the picture show water and a piece of land with green plants or a tree?"
+        },
+        {
+          "id": "B1-LICHTER",
+          "art": "muss",
+          "stufe": "soll",
+          "de": "Sonne und Mond oder Sterne am Himmel",
+          "en": "Are a sun disc and also a moon or stars visible in the sky?"
+        },
+        {
+          "id": "B1-KEIN-MENSCH",
+          "art": "nicht",
+          "stufe": "pflicht",
+          "de": "Kein Mensch im Bild",
+          "en": "Is there any human being in the picture?"
+        },
+        {
+          "id": "B1-KEIN-GOTT",
+          "art": "nicht",
+          "stufe": "pflicht",
+          "de": "Gott wird nicht gemalt: keine Gestalt, kein Gesicht, keine Hand am Himmel",
+          "en": "Is there any figure, face, hand or eye in the sky or in the clouds?"
+        }
+      ],
+      "band": {
+        "de": "Gott spricht – Licht und Welt entstehen",
+        "gsw": "Gott redt – Liecht und Stern entstönd"
+      },
+      "ausnahmen": [
+        {
+          "id": "G-PROPORTION",
+          "de": "Keine Person im Bild; die Proportionsregel lässt sich nicht anwenden."
+        },
+        {
+          "id": "G-OBEN",
+          "de": "Sonne, Mond und Sterne stehen am Himmel; Sprechblasen gibt es in diesem Bild nicht."
+        }
+      ]
+    },
+    "GROUP-01-B2": {
+      "brief": "BRIEF-GROUP-01",
+      "panel": 2,
+      "reference": "GEN.15.5",
+      "form": "szene",
+      "form_grund_de": "Ein klarer Moment: Abram steht nachts draussen und blickt zu den Sternen.",
+      "depicts": [
+        "FIG-ABRAHAM",
+        "FIG-ORT-ZELT"
+      ],
+      "bild_en": "Canaan, at night, about 1900 BC. Abraham stands alone in the CENTRE-LEFT on open ground outside his tent, head tilted back, looking up at the night sky, one hand slightly raised, his face in profile clearly visible. The dark goat-hair tent stands small on the RIGHT behind him. The sky above is a pale blue-grey night wash scattered with very many small stars. Nobody else. No figure, face or hand in the sky, no rays, no glow around the stars.",
+      "speech": [],
+      "evidence": [
+        {
+          "s": "B",
+          "ref": "GEN.15.5",
+          "de": "Gott führt Abram hinaus: Er soll zum Himmel blicken und die Sterne zählen; so zahlreich werden seine Nachkommen sein."
+        },
+        {
+          "s": "B",
+          "ref": "GEN.15.18",
+          "de": "Gott sagt Abrams Nachkommen dieses Land zu."
+        },
+        {
+          "s": "I",
+          "de": "Gott wird nicht gemalt; im Bild ist, wer die Verheissung hört. Abraham heisst an dieser Stelle noch Abram."
+        },
+        {
+          "s": "R",
+          "de": "Zelt und Haltung: plausible Ausgestaltung."
+        }
+      ],
+      "pruefung": [
+        {
+          "id": "B2-STERNE",
+          "art": "muss",
+          "stufe": "pflicht",
+          "de": "Nachthimmel mit vielen Sternen",
+          "en": "Is there a night sky with many small stars?"
+        },
+        {
+          "id": "B2-BLICK",
+          "art": "muss",
+          "stufe": "pflicht",
+          "de": "Der alte Mann blickt nach oben",
+          "en": "Is the old man with the long white beard looking upwards towards the sky?"
+        },
+        {
+          "id": "B2-KEIN-GOTT",
+          "art": "nicht",
+          "stufe": "pflicht",
+          "de": "Gott wird nicht gemalt: keine Gestalt, kein Gesicht, keine Hand am Himmel",
+          "en": "Is there any figure, face, hand or eye in the sky or in the clouds?"
+        }
+      ],
+      "band": {
+        "de": "Gott verheisst Abraham Nachkommen und Land",
+        "gsw": "Gott verheisst em Abraham vil Nachkomme"
+      },
+      "ausnahmen": [
+        {
+          "id": "G-OBEN",
+          "de": "Der Sternenhimmel ist der Inhalt des Bildes; Sprechblasen gibt es hier nicht."
+        }
+      ]
+    },
+    "GROUP-01-B3": {
+      "brief": "BRIEF-GROUP-01",
+      "panel": 3,
+      "reference": "EXO.19-EXO.34",
+      "form": "szene",
+      "form_grund_de": "Ein klarer Moment: Mose kommt mit den beiden Tafeln vom Berg zum Volk.",
+      "depicts": [
+        "FIG-MOSE",
+        "FIG-OBJ-GESETZESTAFELN",
+        "FIG-ORT-SINAI",
+        "FIG-GRUPPE-ISRAEL"
+      ],
+      "bild_en": "Sinai desert, about 1250 BC. On the LEFT rises the bare reddish-brown mountain, its summit hidden in a heavy grey cloud. Moses walks down the last slope in the CENTRE, holding the two stone tablets with rounded tops in front of his chest with both arms, his face clearly visible and calm. On the RIGHT, at the foot of the mountain, a small group of the people of Israel, men and women, stand waiting and look towards him. No lightning, no rays, no glow around Moses' head, no horns; plain line strokes on the tablets instead of writing.",
+      "speech": [],
+      "evidence": [
+        {
+          "s": "B",
+          "ref": "EXO.19.2",
+          "de": "Israel lagert in der Wüste vor dem Berg."
+        },
+        {
+          "s": "B",
+          "ref": "EXO.19.16",
+          "de": "Eine schwere Wolke liegt auf dem Berg."
+        },
+        {
+          "s": "B",
+          "ref": "EXO.34.29",
+          "de": "Mose steigt vom Berg Sinai herab, die beiden Tafeln in der Hand."
+        },
+        {
+          "s": "I",
+          "de": "Gott wird nicht gemalt. Dass Moses Gesicht strahlt ([[EXO.34.29-EXO.34.30]]), ist nicht gemalt (keine Lichteffekte). Der Weg durch das Meer, den der Bildauftrag nennt, ist nicht im Bild."
+        }
+      ],
+      "pruefung": [
+        {
+          "id": "B3-TAFELN",
+          "art": "muss",
+          "stufe": "pflicht",
+          "de": "Mose trägt zwei Steintafeln",
+          "en": "Is the old man with the long white beard carrying two stone tablets?"
+        },
+        {
+          "id": "B3-BERG",
+          "art": "muss",
+          "stufe": "soll",
+          "de": "Ein Berg mit Wolke am Gipfel",
+          "en": "Is there a mountain whose top is covered by a cloud?"
+        },
+        {
+          "id": "B3-VOLK",
+          "art": "muss",
+          "stufe": "soll",
+          "de": "Menschen warten am Fuss des Berges",
+          "en": "Is there a group of people standing and waiting near the old man?"
+        },
+        {
+          "id": "B3-KEIN-GOTT",
+          "art": "nicht",
+          "stufe": "pflicht",
+          "de": "Gott wird nicht gemalt: keine Gestalt, kein Gesicht, keine Hand am Himmel",
+          "en": "Is there any figure, face, hand or eye in the sky or in the clouds?"
+        }
+      ],
+      "band": {
+        "de": "Gott gibt Mose am Berg die Weisung",
+        "gsw": "Gott git em Mose am Bärg d Wiisig"
+      }
+    }
+  }
+}
