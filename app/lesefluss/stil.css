@@ -136,7 +136,7 @@ details .in{padding:0 0 14px 22px;font-size:calc(15px*var(--fs));line-height:1.5
 .karte svg:not(.i){display:block;width:100%;height:100%}.karte path{vector-effect:non-scaling-stroke}.karte.klein{aspect-ratio:1.45;margin-top:6px}
 .op{position:absolute;display:grid;place-items:center;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;background:var(--paper);box-shadow:0 0 0 1.5px var(--ink);font-size:12.5px;font-weight:650;text-decoration:none}.op.on{background:var(--ink);color:var(--bg)}
 .on2{position:absolute;transform:translateY(-50%);padding-left:9px;font-size:12px;line-height:16px;color:var(--ink2);white-space:nowrap;pointer-events:none}.on2::before{content:"";position:absolute;left:0;top:5px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--ink2)}
-.ol{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:6px}.st .ol li+li{margin:0}.ol a{display:inline-flex;align-items:center;gap:7px;min-height:40px;text-decoration:none;font-size:15px}.ol i{font-style:normal;color:var(--ink2);font-size:13px}.ol small{color:var(--ink2)}
+.ol{margin-top:6px}.ol>a,.ol .pe>summary{gap:9px}.ol>a{display:flex;align-items:center;min-height:44px;text-decoration:none;font-size:15px}.ol i{flex:none;width:20px;font-style:normal;color:var(--ink2);font-size:13px}.ol>a b{font-weight:600}.ol>a span{margin-left:auto;padding-left:12px;font-size:13px;color:var(--ink2);text-align:right}
 .karte.gross{height:max(320px,calc(100dvh - 300px));margin-top:14px;border-radius:18px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}.kb{position:absolute;inset:0}
 .kpt{position:absolute;padding:8px 6px 8px 12px;margin:-18px 0 0 -4px;font-size:13px;line-height:20px;font-weight:600;text-decoration:none;white-space:nowrap;text-shadow:0 0 3px var(--sk-karte),0 0 3px var(--sk-karte),0 0 5px var(--sk-karte)}
 .kpt::before{content:"";position:absolute;left:0;top:14px;width:8px;height:8px;border-radius:50%;background:var(--ink)}.kpt.un::before{background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--ink)}
@@ -145,7 +145,12 @@ details .in{padding:0 0 14px 22px;font-size:calc(15px*var(--fs));line-height:1.5
 .kz{position:absolute;right:12px;top:12px;display:grid;gap:6px}.kz button{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--paper);box-shadow:var(--shade)}
 .kg3{position:absolute;left:12px;bottom:12px;display:flex;gap:6px}.kg3 button{height:40px;padding:0 14px;border-radius:20px;background:var(--paper);box-shadow:var(--shade);font-size:14px;font-weight:550}
 .wahl{display:flex;align-items:center;gap:10px;color:var(--ink2);font-size:14.5px}.wahl select{height:44px;max-width:210px;padding:0 12px;border:0;border-radius:12px;background:var(--fill2);color:var(--ink);font:inherit;font-size:16px}
-#ortkarte{max-width:52em;margin-top:18px}#ortkarte h2{font-size:24px;letter-spacing:-.01em}.ost{margin-top:12px}.ost div{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px}.ost b{min-width:104px;font-weight:600}.ost a{min-height:40px;display:inline-flex;align-items:center;font-variant-numeric:tabular-nums}.ost small{color:var(--ink2)}
+.kb .rd{fill:var(--sk-karte)}.kb .pk{fill:none;stroke:light-dark(#8a8a86,#8f8f8b);stroke-width:4.5px;stroke-linecap:round}.kb .pk.un{stroke:light-dark(#bdbdb8,#5f5f5c)}
+.kpt.rand2{margin-left:0;padding:8px 6px;color:var(--ink2)}.kpt.rand2::before{display:none}.kpt.rand2.on{color:var(--st)}
+#ortkarte{max-width:46em;margin-top:18px}#ortkarte .ot{margin-top:10px;color:var(--ink);max-width:none}#ortkarte h3{margin:26px 0 4px;font-size:16px;font-weight:650}#ortkarte h3 small{margin-left:6px;font-weight:450;color:var(--ink2)}#ortkarte .neben{margin-top:22px}
+@media (min-width:1100px){.og{display:grid;grid-template-columns:minmax(0,1fr) 390px;gap:28px;margin-top:14px}.og .karte.gross{height:max(380px,calc(100dvh - 215px));margin-top:0}.og #ortkarte{margin-top:0;height:max(380px,calc(100dvh - 215px));overflow-y:auto;overscroll-behavior:contain;padding:20px 22px;border-radius:18px;background:var(--paper)}}
+.oe{display:grid}.oe .vw{display:grid;grid-template-columns:118px 1fr;align-items:center;min-height:44px;padding:7px 0}.oe .vw b{font-weight:550;color:var(--st)}.oe .vw span{font:16px/1.45 var(--ui)}
+.oz a{display:grid;grid-template-columns:minmax(120px,15em) 1fr 34px;align-items:center;gap:12px;min-height:34px;text-decoration:none;font-size:14.5px}.oz i{height:7px;border-radius:4px;background:linear-gradient(var(--s),var(--s)) 0/var(--w) 100% no-repeat var(--fill)}.oz small{color:var(--ink2);text-align:right;font-variant-numeric:tabular-nums}#ortkarte h2{font-size:24px;letter-spacing:-.01em}.ost{margin-top:12px}.ost div{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px}.ost b{min-width:104px;font-weight:600}.ost a{min-height:40px;display:inline-flex;align-items:center;font-variant-numeric:tabular-nums}.ost small{color:var(--ink2)}
 /* Stammbaum */
 .ln{display:inline-block;width:.5em;height:.5em;margin-right:.4em;border-radius:50%;background:var(--s);vertical-align:.12em}
 .meilen{display:flex;overflow-x:auto;scrollbar-width:none;margin:10px calc(-1*var(--pad)) 22px;padding:0 var(--pad)}.meilen a{position:relative;flex:1 0 84px;padding:24px 4px 8px;font-size:13.5px;text-align:center;text-decoration:none;color:var(--ink2);white-space:nowrap}
@@ -158,6 +163,23 @@ details .in{padding:0 0 14px 22px;font-size:calc(15px*var(--fs));line-height:1.5
 .ast{width:2px;height:26px;margin:6px auto;background:var(--line)}.rand{margin:12px 0 8px;text-align:center;font-size:13.5px;color:var(--ink2)}.kg2+.kg2{margin-top:8px}
 .mitte{max-width:44em;margin:0 auto;padding:clamp(18px,3vw,30px);border-radius:22px;background:var(--paper);box-shadow:inset 0 0 0 2px var(--s)}.mitte .satz{color:var(--ink)}.mitte h1{margin-top:2px}
 .neben{display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;margin-top:12px}.neben small{min-width:88px;font-size:13px;color:var(--ink2)}.neben a{display:inline-flex;align-items:center;min-height:38px;padding:0 12px;border-radius:19px;background:var(--fill);font-size:14.5px;text-decoration:none}.neben a i:not(.ln){margin-left:5px;font-style:normal;color:var(--ink2)}.neben a.leer{background:none;box-shadow:inset 0 0 0 1px var(--line);color:var(--ink2)}
+/* Reise durch den Stammbaum: eine Bahn, die sich zweimal in die Spuren von Matthäus (mt) und Lukas (lk) teilt */
+.reise,.gh,.gy{--mt:light-dark(#3F67E0,#8FB0FF);--lk:light-dark(#D0700F,#F5AB62)}
+.ansicht{display:flex;padding:4px;border-radius:24px;background:var(--fill2)}.ansicht a{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:20px;font-size:15px;font-weight:550;text-decoration:none;color:var(--ink2)}.ansicht [aria-current]{background:var(--paper);color:var(--ink)}
+.meilen.fest{position:sticky;top:var(--bar);z-index:4;margin-top:18px;padding-top:2px;padding-bottom:2px;background:var(--bg)}
+.reise{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,380px);gap:clamp(20px,4vw,56px);align-items:start}.bahn{--sp:var(--s);padding-bottom:30vh}
+.gl{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;padding:14px 0}.gl::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:4px;margin-left:-2px;background:var(--sp)}
+.gl li{position:relative;max-width:100%;text-align:center}.gn{display:inline-grid;align-content:center;min-height:52px;min-width:150px;padding:8px 20px;border-radius:26px;background:var(--paper);box-shadow:inset 0 0 0 2px var(--sp);text-decoration:none;transition:transform .25s var(--ease),background .2s,color .2s}.gn b{font-size:18px;font-weight:640;line-height:1.25}.gn small{font-size:12.5px;color:var(--ink2)}
+.klein .gn{min-height:44px;min-width:0;padding:6px 16px}.klein .gn b{font-size:15px;font-weight:500}.fehlt .gn{box-shadow:none;outline:2px dashed var(--sp);outline-offset:-2px}
+.jetzt .gn{transform:scale(1.07);background:var(--sp);color:var(--bg)}.jetzt .gn small{color:inherit}
+.gg{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;max-width:440px;margin-top:7px}.gg a{display:inline-flex;align-items:center;min-height:38px;padding:0 12px;border-radius:19px;background:color-mix(in srgb,var(--ink) 7%,var(--bg));font-size:14px;text-decoration:none}
+.ge{margin:16px 0 4px}.ge a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;background:var(--bg);font-size:14px;color:var(--ink2);text-decoration:none}
+.gt{position:relative;max-width:34em;margin:0 auto;padding:20px 24px;border-radius:22px;background:var(--paper)}.gt h2{font-size:21px;font-weight:660;letter-spacing:-.01em}.gt p{margin-top:8px}.gt details{margin-top:10px}.gt.schmal{padding:8px 20px;text-align:center;color:var(--ink2);font-size:15px}.gt.schmal p{margin:0}
+.gy{display:block;width:100%;height:64px}.gy path{fill:none;stroke-width:4px;vector-effect:non-scaling-stroke}.gy .mt{stroke:var(--mt)}.gy .lk{stroke:var(--lk)}
+.g2{display:grid;grid-template-columns:1fr 1fr}.g2 section{display:flex;flex-direction:column;align-items:center;min-width:0}.g2 .mt{--sp:var(--mt)}.g2 .lk{--sp:var(--lk)}.g2 .gl{flex:1;width:100%;justify-content:space-between}.g2 .gn{min-width:0;padding-left:14px;padding-right:14px}
+.gh{min-height:48px;padding:5px 18px;border-radius:24px;background:var(--sp);color:var(--bg);font-weight:650;line-height:1.2}.gh small{display:block;font-size:12.5px;font-weight:450}
+#gp{position:sticky;top:calc(var(--bar) + 78px);max-height:calc(100dvh - var(--bar) - 100px);overflow-y:auto;padding:20px 22px 22px;border-radius:22px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line)}
+.gk{display:flex;align-items:flex-start;gap:4px}.gkt{flex:1;min-width:0;display:grid;text-align:left;cursor:default}.gkt small{font-size:13.5px;color:var(--ink2)}.gkt b{font-size:25px;font-weight:680;letter-spacing:-.015em;line-height:1.25}.gkt span,.gpz{display:none}.gi .satz{color:var(--ink);font-size:16.5px}.gf{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.reiseende{margin-top:0}.inreise{margin:-8px 0 18px;text-align:center}
 .namen{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.namen a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:20px;background:var(--fill);text-decoration:none;font-size:15px}.namen .da{background:color-mix(in srgb,var(--s) 15%,var(--paper))}
 .mf{width:min(100%,280px);height:46px;padding:0 16px;border:0;border-radius:23px;background:var(--fill2);font-size:16px}.stand{display:flex;align-items:center;gap:12px;margin-top:20px}.stand span{width:120px;height:6px;border-radius:3px;background:linear-gradient(var(--s),var(--s)) 0/var(--w) 100% no-repeat var(--fill2)}
 /* Zeit */
@@ -260,6 +282,10 @@ dialog{border:0;padding:0;color:inherit;background:var(--paper);box-shadow:var(-
   .blattklein .ctx{overflow:hidden}.blattklein main{padding-bottom:190px!important}
   .tabs button{padding:0 9px;font-size:14px}.tabs [data-tab=notizen]{display:none}.tabs.nt button{display:none}.tabs.nt [data-tab=notizen]{display:block}   /* Notizen haben unten einen eigenen Knopf */
   .karte.gross{height:calc(100dvh - 330px);margin-left:calc(-1*var(--pad));margin-right:calc(-1*var(--pad));border-radius:0}.kopfz.ok{flex-wrap:wrap}.kopfz .mf{width:100%}.zugang svg{width:92px}.mc{min-width:min(44%,132px)}
+  .reise{display:block}.bahn{padding-bottom:40vh}.reiseende{padding-bottom:200px}.gn b{font-size:17px}.g2 .gn{padding:6px 12px}.g2 .gn b{font-size:15px;overflow-wrap:anywhere}.g2 .gg a{padding:0 9px;font-size:13px}.km .ansicht{width:100%}.km .ansicht a{flex:1;justify-content:center}
+  #gp{position:fixed;z-index:20;left:0;right:0;top:auto;bottom:calc(60px + env(safe-area-inset-bottom,0px));max-height:min(60dvh,520px);padding:12px 16px;border-radius:22px 22px 0 0;box-shadow:var(--shade)}.gkt{cursor:pointer}.gkt b{font-size:19px}.gkt span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:2px;font-size:14px;line-height:1.4;color:var(--ink2)}
+  #gp:not(.offen) .gi{display:none}#gp.offen .gkt span,#gp.offen [data-do=fahrt]{display:none}#gp.offen .gpz{display:grid}#gp.offen .gk{position:sticky;top:-12px;margin:-12px -16px 0;padding:12px 16px 6px;background:var(--paper)}
+  .oe .vw{grid-template-columns:104px 1fr}.oz a{grid-template-columns:minmax(0,11em) 1fr 30px}
   .meilen a{flex-basis:78px}.ebenen{left:10px;right:10px}
   .griff{display:block;width:100%;height:24px;touch-action:none}.griff::before{content:"";display:block;width:40px;height:5px;margin:0 auto;border-radius:3px;background:var(--ink2);opacity:.45}
   .dock{touch-action:none}
@@ -285,8 +311,8 @@ dialog{border:0;padding:0;color:inherit;background:var(--paper);box-shadow:var(-
 /* Zeigen: nur mit Maus oder Trackpad */
 @media (hover:hover){
   .flow .v:hover .t{background:var(--fill)}.flow .v .m:hover{background:var(--h)}
-  .mc:hover,.zugang a:hover,.neben a:hover,.namen a:hover,.zl a:not([aria-current]):hover{background:var(--fill2)}
-  .vw:hover b,.ol a:hover{text-decoration:underline}
+  .mc:hover,.gg a:hover,.zugang a:hover,.neben a:hover,.namen a:hover,.zl a:not([aria-current]):hover{background:var(--fill2)}
+  .vw:hover b,.ol>a:hover b,.oz a:hover span,.ge a:hover{text-decoration:underline}
   .ib:hover{background:var(--fill);color:var(--ink)}
   .ebenen a:hover i{height:7px;opacity:1;background:var(--s)}.ebenen [data-n]:hover::after{content:attr(data-n);position:absolute;top:26px;left:0;padding:5px 10px;border-radius:8px;background:var(--ink);color:var(--bg);font-size:13px;line-height:18px;white-space:nowrap;pointer-events:none}.ebenen [data-n]:nth-child(n+5):hover::after{left:auto;right:0}
   .path a:hover,.path .ort:hover{background:var(--fill);color:var(--ink)}

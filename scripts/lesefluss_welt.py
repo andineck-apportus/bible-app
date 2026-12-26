@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Menschen, Orte und Zeit für die Probe «Lesefluss»: baut w/welt.json.gz und w/<BUCH>.json.gz nach build/bible (aufgerufen von
-scripts/build_lesefluss.py). Quellen: app/lesefluss/welt/ (Personen, Familien, Epochentexte: Entwurf, fachlich ungeprüft),
+scripts/build_lesefluss.py). Quellen: app/lesefluss/welt/ (Personen, Familien, Orte, Epochentexte: Entwurf, fachlich ungeprüft),
 Bildlexikon (Beschreibungen), scripts/authoring/zugaenge_daten.json (Epochen), build/zoom-daten.json (Orte: OpenBible.info CC BY 4.0,
 Karte: Natural Earth), Pakete b/… und l/de/… (Eigennamen im Urtext, Hintergrund, Parallelstellen).
 Der Stammbaum wird gegen den eigenen Bibeltext geprüft: Mt 1,2–16, Lk 3,23–38 und Rut 4,18–22 müssen Namen für Namen aufgehen.
@@ -116,6 +116,46 @@ def pruefe_linien(P, text):
     return len(paare) + 1, len(lk)
 
 
+# Hintergrundtexte, deren Titel einen Ort nennt: hier gilt ein anderer Ort als der gleichnamige, oder keiner.
+HG_ORT = {"Betanien jenseits des Jordan": [("Betanien", 1)], "Syrien und die Dekapolis": [("Syrien", 2), ("Dekapolis", 0)], "Cäsarea Philippi": [],
+          "Josef von Arimatäa und die Bestattung am Rüsttag": [("Arimatäa", 0)], "Beten im Judentum damals": [], "Heuchler, Kammer, Heiden": []}
+
+
+def ortstexte(O, bg):
+    """Eigene Texte zu den Orten (app/lesefluss/welt/orte.txt) und Hintergrund, dessen Titel den Ort nennt. Jede genannte Stelle muss den
+    Ort nach OpenBible.info enthalten, ausser sie trägt «~»."""
+    nach, stellen, T = collections.defaultdict(list), collections.defaultdict(set), {}
+    for i, o in enumerate(O["orte"]):
+        nach[o[0]].append(i)
+    for bc, L in O["verse"].items():
+        for v, i in L:
+            stellen[i].add(f"{bc}.{v}")
+    for z in (ROOT / "app/lesefluss/welt/orte.txt").read_text(encoding="utf-8").splitlines():
+        if not z or z[0] == "#":
+            continue
+        k, heute, text, was = z.split("|")
+        name, _, nr = k.partition("#")
+        assert nr or len(nach[name]) == 1, f"Ort {k}: {len(nach[name])} gleiche Namen"
+        ids = [nach[name][int(x)] for x in nr.split(",")] if nr else nach[name]
+        e = []
+        for x in was.split(" ;; "):
+            ref, t = x.split(": ", 1)
+            assert ref[-1] == "~" or any(ref in stellen[i] for i in ids), f"{k}: {ref} nennt den Ort nicht"
+            e.append([ref.rstrip("~"), t])
+        for i in ids:
+            assert i not in T, f"doppelt: {k}"
+            T[i] = {"h": heute, "t": text, "e": e}
+    H = {}
+    for topic, x in bg.items():
+        if topic in HG_ORT:
+            ids = [nach[n][i] for n, i in HG_ORT[topic]]
+        else:
+            ids = [i for n, L in nach.items() if re.search(rf"\b{re.escape(n)}\b", topic) for i in L if i in T or len(L) == 1]
+        for i in ids:
+            H.setdefault(i, []).append(topic)
+    return T, H
+
+
 def baue(d):
     lex = {}
     for p in (ROOT / "data/illustrations/lexicon").glob("FIG-*.json"):
@@ -194,12 +234,15 @@ def baue(d):
                 fremd[s] = q[:8]
         nt = next(g["testament"] for g in d["nav"]["groups"] if b in g["books"])
         groesse[b] = schreib(b, {"p": vers[b], "x": fremd, "b": [kurz(x) for x in ueber if x.get("book") == b or x["scope"] == "testament" and x["testament"] == nt]})
+    hg = {x["topic"]: kurz(x) for b in buecher for x in pak[b]["bg"]} | {x["topic"]: kurz(x) for x in ueber}
+    ot, oh = ortstexte(O, hg)
     # Buch-Hintergrund für alle 66 Bücher auf der Seite des Buchs
     alle = {}
     for x in ueber:
         if x.get("book"):
             alle.setdefault(x["book"], []).append(kurz(x))
     schreib("buecher", alle)
-    g = schreib("welt", {"p": P, "z": zeit, "o": {k: O[k] for k in ("svg", "w", "h", "lon0", "la1", "s", "kx", "orte", "verse", "namen")}})
-    print(f"PASS: Welt: {len(P)} Menschen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte, {len(zeit)} Epochen, {g // 1000} kB; "
+    g = schreib("welt", {"p": P, "z": zeit, "o": {k: O[k] for k in ("svg", "w", "h", "lon0", "la1", "s", "kx", "orte", "verse", "namen")}
+                         | {"t": ot, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
+    print(f"PASS: Welt: {len(P)} Menschen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte ({len(ot)} mit Text, {len(oh)} mit Hintergrund), {len(zeit)} Epochen, {g // 1000} kB; "
           f"Hintergrund aus Parallelstellen: {sum(1 for s in teile if nach[s])} Abschnitte verknüpft")

@@ -444,6 +444,7 @@ const zeitHin=(id,sofort)=>{const e=$('#z-'+id);if(e)scrollTo({top:e.getBounding
 async function show(first){
   const my=++zug,r=parse(location.hash),old=cur;if($('#nav').open)$('#nav').close();clearTimeout(hashT);
   if(r.lv>3&&!(PACK['b/'+r.b]&&PACK['l/de/'+r.b]&&PACK['z/'+r.b])){if(old.b!==r.b||first)$('#main').innerHTML='<p class="tief leise">Text wird geladen …</p>',FLOW='';try{await loadBook(r.b);}catch(e){if(my===zug)$('#main').innerHTML='<p class="tief">Der Text lässt sich gerade nicht laden. <button class="kn2" onclick="location.reload()">Nochmals versuchen</button></p>';return;}if(my!==zug)return;}
+  if(r.z==='menschen'&&r.id==='alle'){r.alle=true;r.id=undefined;}
   if(r.z){if(!welt()){if(old===cur)$('#main').innerHTML='<p class="tief leise">Wird geladen …</p>';try{await load('w/welt');}catch(e){if(my===zug)$('#main').innerHTML='<p class="tief">Das lässt sich gerade nicht laden. <button class="kn2" onclick="location.reload()">Nochmals versuchen</button></p>';return;}if(my!==zug)return;}
     if(r.z==='menschen'&&!welt().p[r.id]||r.z==='orte'&&!welt().o.orte[r.id]||r.z==='zeit'&&!epoche(r.id))r.id=undefined;
     if(!first&&old.z===r.z&&r.z==='orte'&&$('#karte')){cur=r;ortWahl(r.id===undefined?-1:r.id);chrome();document.title=`${ort(r)} · Atmo Bible`;return;}
@@ -451,7 +452,7 @@ async function show(first){
   if(r.lv===6&&old.lv>3&&old.lv<6)VON=old.lv;else if(r.lv===6&&old.lv<4)VON=5;
   if(old.lv===4&&r.lv===4&&FLOW===r.b){clearSel();cur={...r};jump(r.c,r.v);if(RA.an&&RA.b!==r.b)raStop();return;}
   const paint=()=>{clearSel();cur=r;W.dataset.lv=r.lv;W.classList.remove('ruhig');FLOW='';if(RA.an&&(r.lv<4||r.b!==RA.b))raStop();
-    if(r.lv<4){W.classList.remove('hatctx');blatt='';W.style.setProperty('--bh','0px');drawSeite();$('#ctx').innerHTML='';chrome();scrollTo(0,0);if(r.z==='zeit'&&r.id)zeitHin(r.id,true);}
+    if(r.lv<4){W.classList.remove('hatctx');blatt='';W.style.setProperty('--bh','0px');drawSeite();$('#ctx').innerHTML='';chrome();scrollTo(0,0);if(r.z==='zeit'&&r.id)zeitHin(r.id,true);if($('.reise'))reiseStart(old.z==='menschen'||old.lv>3||old.z);}
     else if(r.lv===4){selSec=null;drawFlow(r);trackV=$$('.flow .v');W.classList.toggle('hatctx',ctxOn());pos=null;jump(r.c,r.v);}
     else{pos={b:r.b,c:r.c,v:r.v};mem.set('stelle',pos);W.classList.toggle('hatctx',ctxOn());if(r.lv===6)wortgruppen();r.lv===5?drawAbschnitt():drawVers();drawCtx();chrome();scrollTo(0,0);}
     document.title=`${ort(r)} · Atmo Bible`;if(RA.an)raShow(RA.L[RA.i]);};
@@ -460,11 +461,11 @@ async function show(first){
 }
 addEventListener('hashchange',()=>show());history.scrollRestoration='manual';
 let lastY=0,tick=false;
-addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;const d=scrollY-lastY;if(Math.abs(d)>6){if(performance.now()>halt)W.classList.toggle('ruhig',cur.lv===4&&d>0&&scrollY>80&&!SEL&&!ctxOn());lastY=scrollY;}track();});},{passive:true});
+addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;const d=scrollY-lastY;if(Math.abs(d)>6){if(performance.now()>halt)W.classList.toggle('ruhig',cur.lv===4&&d>0&&scrollY>80&&!SEL&&!ctxOn());lastY=scrollY;}track();reiseFolgt();});},{passive:true});
 let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth===rw)return;rw=innerWidth;const p=pos&&{...pos};W.classList.toggle('hatctx',ctxOn());drawCtx();chrome();if(cur.lv===4&&p)jump(p.c,p.v);placeStifte();});
 
 // ------------------------------------------------------------------ Bedienung
-const TU={nav:openNav,navzu:()=>$('#nav').close(),buecher:()=>{$('#nav').dataset.stufe='buch';},aa:()=>{drawAa();$('#aa').showModal();},kontext:()=>setCtx(!ctxOn()),griff:()=>setBlatt(blatt==='halb'?'voll':'halb'),vor:raPause,vorzu:raStop,selweg:clearSel,notiz:()=>openNote(),gross:openGross,urton,sichern,einlesen,versmarke:()=>toggleVerse(`${cur.b}.${cur.c}.${cur.v}`)};
+const TU={fahrt:()=>fahrt(!R.fahrt),gpauf:()=>{if(wide.matches)return;R.offen?TU.gpzu():gpZeig(R.id,true);},gpzu:()=>{R.offen=false;R.fest=0;$('#gp').classList.remove('offen');reiseFolgt();},nav:openNav,navzu:()=>$('#nav').close(),buecher:()=>{$('#nav').dataset.stufe='buch';},aa:()=>{drawAa();$('#aa').showModal();},kontext:()=>setCtx(!ctxOn()),griff:()=>setBlatt(blatt==='halb'?'voll':'halb'),vor:raPause,vorzu:raStop,selweg:clearSel,notiz:()=>openNote(),gross:openGross,urton,sichern,einlesen,versmarke:()=>toggleVerse(`${cur.b}.${cur.c}.${cur.v}`)};
 let langT=0;
 document.addEventListener('pointerdown',e=>{if(e.target.closest('.stifte'))e.preventDefault();});   // die Textauswahl bleibt, wenn man zum Stift greift
 document.addEventListener('mousedown',e=>{if(e.target.closest('.stifte'))e.preventDefault();});
@@ -476,6 +477,9 @@ document.addEventListener('click',e=>{const t=e.target,q=s=>t.closest(s);let x;
   if(x=q('[data-film]')){film(x);return;}
   if(x=q('[data-tab]')){CTX.tab=x.dataset.tab;mem.set('kontext',CTX);$('#ctx').dataset.k='';drawCtx();if(!wide.matches&&blatt==='klein')setBlatt('halb');chrome();return;}
   if(x=q('[data-kz],[data-kg]')){x.dataset.kz?karteZoom(x.dataset.kz==='+'?1.7:1/1.7):karteAuf(...GEBIET[x.dataset.kg]);return;}
+  if((x=q('[data-gm]'))&&!e.metaKey&&!e.ctrlKey){e.preventDefault();fahrt(false);gpWahl(x.dataset.gm);return;}
+  if((x=q('[data-lz]'))&&!e.metaKey&&!e.ctrlKey){if($('.reise')){e.preventDefault();fahrt(false);reiseHin(x.dataset.lz);}else R.ziel=x.dataset.lz;return;}
+  if(x=q('[data-spur-w]')){R.spur=x.dataset.spurW;R.fest=0;reiseFolgt();return;}
   if(x=q('[data-rt]'))RT=x.dataset.rt;
   if(x=q('[data-dtab]')){const n=x.dataset.dtab;const nz=CTX.tab==='notizen';setCtx(!(ctxOn()&&blatt!=='klein'&&nz===(n==='notizen')),n==='notizen'?n:nz?'aufbau':'');return;}
   if(x=q('[data-g]')){const s=getSelection();if(s&&!s.isCollapsed)return;pick=pick===+x.dataset.g?null:+x.dataset.g;$$('.dw').forEach(d=>d.classList.toggle('on',+d.dataset.g===pick));CTX.tab='urtext';if(!ctxOn())setCtx(true);else drawCtx();if(pick!=null)$('.wort')?.scrollIntoView({block:'nearest',behavior:'smooth'});return;}
@@ -522,6 +526,7 @@ document.addEventListener('keydown',e=>{if(e.target.matches('input,textarea,sele
   for(const n of ['touchend','touchcancel'])c.addEventListener(n,()=>{if(S){S=null;los();}});
   let D=0;$('#dock').addEventListener('touchstart',e=>{D=e.touches[0].clientY;},{passive:true});   // von den Werkzeugen nach oben wischen öffnet das Blatt
   $('#dock').addEventListener('touchend',e=>{if(cur.lv>3&&!blatt&&D-e.changedTouches[0].clientY>30){e.preventDefault();setCtx(true);}});}
+for(const n of ['wheel','touchstart','keydown'])addEventListener(n,e=>{if(R.fahrt&&(n==='wheel'||!(e.target.closest&&e.target.closest('#gp'))))fahrt(false);},{passive:true});   // wer selbst scrollt, übernimmt
 let T0=null;   // Abschnitt und Vers: seitwärts wischen blättert
 document.addEventListener('touchstart',e=>{T0=e.touches.length===1&&(cur.lv>4||cur.z==='menschen'&&cur.id&&!e.target.closest('.meilen'))&&!SEL&&e.target.closest('main')?[e.touches[0].clientX,e.touches[0].clientY]:null;},{passive:true});
 document.addEventListener('touchend',e=>{if(!T0)return;const x=e.changedTouches[0].clientX-T0[0],y=e.changedTouches[0].clientY-T0[1];T0=null;if(Math.abs(x)<70||Math.abs(x)<2*Math.abs(y)||!(getSelection()||{isCollapsed:true}).isCollapsed)return;const n=neighbours(cur)[x<0?1:0];if(n)location.hash=n.h;},{passive:true});

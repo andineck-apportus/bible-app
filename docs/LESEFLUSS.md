@@ -15,6 +15,9 @@ Zweite Rückmeldung (2026-12-26, zusammengefasst): Blatt auch klein ziehbar; mit
 sind; mehr Kontext fürs Studium (Geschichte, Querverweise, Menschen, Orte, Stammbaum); leere Reiter ausgrauen; auf der obersten
 Ebene zusätzliche Zugänge, die Übersicht bleibt; die Ebenen-Anzeige nochmals ausprobieren.
 
+Dritte Rückmeldung (2026-12-26, zusammengefasst): mehr Kontext zu den Orten; zu Beginn alle Orte zeigen (Rom fehlte); Stammbaum
+spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus sind besonders spannend.
+
 ## Regeln der Oberfläche
 
 1. **Der Text steht links, der Kontext immer rechts.** Man liest von links; beim Öffnen des Kontexts bleibt die Lesestelle stehen.
@@ -51,8 +54,24 @@ Ebene zusätzliche Zugänge, die Übersicht bleibt; die Ebenen-Anzeige nochmals 
 13. **Ebenen-Anzeige:** sieben Stücke am unteren Rand der Leiste, von der Bibel bis zum Vers. Jedes
     Stück ist anklickbar (Wunsch Andi Neck 2026-12-26): hinauf zu dem, was darüber liegt, hinunter dorthin, wo man zuletzt gelesen hat,
     sonst an den Anfang. Ebenen ohne Bibeltext sind blass und kein Ziel. Probe; unter «Aa» abschaltbar.
+14. **Karte:** Beim Öffnen liegen alle Orte im Bild, auf jeder Bildschirmgrösse. Jeder Ort (ausser Gebieten und Gewässern) ist ein
+    Punkt, beschriftet wird, was Platz hat. Was die Grundkarte nicht zeigt (Spanien, Saba, Indien …), steht mit Pfeil am Rand. Ein
+    Tipp ins Gedränge geht näher heran; der Ausschnitt gleitet, damit die Lage nachvollziehbar bleibt.
+15. **Ort:** Lage (Entfernung von Jerusalem in Luftlinie, gerechnet), heutiger Name, kurzer Text, was hier geschieht, Hintergrund, in
+    welcher Zeit er vorkommt, Menschen, Orte in der Nähe, alle Stellen. «Damals» zeigt denselben Text zum Aufklappen.
+    Ab 1100 px steht das rechts neben der Karte, sonst darunter.
+16. **Reise durch den Stammbaum:** `#/menschen` ist eine Bahn von Adam bis Jesus zum Scrollen. Die Tafel daneben (schmal: unten)
+    erzählt ohne Klick von dem Menschen, an dem man vorbeikommt; «Fahrt» scrollt von selbst, bis man selbst eingreift. Ein Tipp auf
+    einen Namen zeigt die Familie in der Tafel, von dort geht es ohne Seitenwechsel weiter. Alle Namen stehen unter `#/menschen/alle`.
+17. **Zwei Linien zu Jesus** laufen als zwei Spuren nebeneinander (Matthäus, Lukas), wo die Listen auseinandergehen, und treffen sich
+    bei Schealtiël, Serubbabel und Josef. Könige, die Matthäus auslässt, sind gestrichelt und zählen nicht als seine Namen. Die
+    Erklärungsversuche stehen als mehrere Deutungen da, mit Gegenargument, ohne Entscheid.
 
-## Inhalte zu Menschen und Zeit
+## Inhalte zu Menschen, Orten und Zeit
+
+`app/lesefluss/welt/orte.txt` enthält eigene Entwürfe zu den am häufigsten genannten Orten, fachlich nicht geprüft; auch die heutigen
+Namen stammen nicht aus einer eigenen Quellenprüfung. Der Bau prüft, dass jede genannte Stelle den Ort nach OpenBible.info enthält
+(Ausnahmen mit «~»). Die übrigen Orte zeigen nur, was sich aus den Daten ergibt.
 
 `app/lesefluss/welt/personen.txt` (293 Menschen und Familien) und `app/lesefluss/welt/zeit.json` (elf Epochen) sind eigene Entwürfe,
 fachlich nicht geprüft. `scripts/lesefluss_welt.py` prüft beim Bauen nur die Form und die Geschlechtsregister in [[MAT.1.1-17]],
