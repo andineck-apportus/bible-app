@@ -28,7 +28,8 @@ const IC={hoch:I('<path d="M12 19V5M6 11l6-6 6 6"/>'),zurueck:I('<path d="m15 5-
 // ------------------------------------------------------------------ Gemerktes, nur auf diesem Gerät
 const mem={get(k,d){try{const v=localStorage.getItem('atmo.lesen.'+k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set(k,v){try{localStorage.setItem('atmo.lesen.'+k,JSON.stringify(v));return true;}catch(e){return false;}}};
 const wide=matchMedia('(min-width:820px)');
-const SET={fs:1,z:true,t:true,m:true,eb:true,zeilen:false,theme:'',...mem.get('ansicht',{})};
+const SET={fs:1,z:true,t:true,m:true,eb:true,zeilen:false,theme:'',spr:'de',apps:false,stimme:{},tempo:1,utempo:.8,aus:'modern',gott:'Jahwe',...mem.get('ansicht',{})};
+const SL=`l/${SET.spr==='gsw'?'gsw':'de'}/`;   // Sprache des Lesetexts: jede ist eine eigene Übersetzung aus dem Urtext
 const CTX={lesen:false,tief:true,tab:'aufbau',...mem.get('kontext',{})};
 function applySet(){W.style.setProperty('--fs',SET.fs);W.classList.toggle('ohnez',!SET.z);W.classList.toggle('ohnet',!SET.t);W.classList.toggle('ohnem',!SET.m);W.classList.toggle('zeilen',SET.zeilen);W.classList.toggle('ohneeb',!SET.eb);
   if(SET.theme)W.dataset.theme=SET.theme;else delete W.dataset.theme;}
@@ -40,6 +41,8 @@ let toastT;const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('
 // #/ · #/t/NT · #/g/… · #/MRK (Buch) · #/MRK/4 oder #/MRK/4,35 (Lesen) · #/MRK/4/35 (Vers). Früher gab es dazwischen den Abschnitt (#/MRK/4/35-): führt jetzt zum Lesen.
 function parse(h){
   const p=decodeURIComponent(h.replace(/^#\/?/,'')).split('/').filter(Boolean);
+  if(p[0]==='orte'&&p[1]==='reise'&&p[2])return {lv:0,z:'orte',reise:p[2],st:parseInt(p[3],10)||0};
+  if(p[0]==='arbeit')return {lv:0,z:'arbeit',id:p[1],fa:p[2]};
   if(['menschen','orte','zeit'].includes(p[0]))return {lv:0,z:p[0],id:p[0]==='orte'?(/^\d+$/.test(p[1]||'')?+p[1]:undefined):p[1]};
   if(p[0]==='t'&&TEST[p[1]])return {lv:1,t:p[1]};if(p[0]==='g'&&GROUP[p[1]])return {lv:2,g:p[1]};
   const b=BOOK[p[0]];if(!b)return {lv:0};if(!p[1]||!hasText(b.code))return {lv:3,b:b.code};
@@ -71,13 +74,16 @@ const satz=s=>{const t=plain(s),re=/[^\s.]{2}[.!?][»"”’)]*(?=\s+[«"A-ZÄÖ
 const PACK={},WAIT={};
 async function fetchPack(n){const res=await fetch(n+'.json.gz');if(!res.ok)throw new Error(n+' '+res.status);const buf=new Uint8Array(await res.arrayBuffer());
   return JSON.parse(buf[0]===0x1f&&buf[1]===0x8b?await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text():new TextDecoder().decode(buf));}
-const load=n=>PACK[n]?Promise.resolve(PACK[n]):WAIT[n]||(WAIT[n]=fetchPack(n).then(d=>{PACK[n]=d;if(n.startsWith('l/de/'))zusaetze(n.slice(5));return d;}).finally(()=>delete WAIT[n]));
-const loadBook=b=>Promise.all([load('l/de/'+b),load('b/'+b),load('z/'+b).catch(()=>PACK['z/'+b]={}),load('w/welt').catch(()=>{}),load('w/'+b).catch(()=>{})]);
+const load=n=>PACK[n]?Promise.resolve(PACK[n]):WAIT[n]||(WAIT[n]=fetchPack(n).then(d=>{PACK[n]=d;if(/^l\/\w+\/[0-9A-Z]{3}$/.test(n))zusaetze(n.slice(-3));return d;}).finally(()=>delete WAIT[n]));
+// Züritüütsch: Titel, Zusammenfassungen und Erklärungen, soweit übersetzt, ersetzen das Hochdeutsche; der Rest bleibt hochdeutsch
+const UEBS={};function uebersetze(b){const L=((PACK[SL+b]||{}).i18n)||{},C=((PACK['l/gsw/common']||{}).i18n)||{},B=PACK['b/'+b];if(SET.spr!=='gsw'||UEBS[b]||!B)return;UEBS[b]=1;for(const k of ['findings','interpretations','principles','applications','questions','reflections','receptions','core','bg'])for(const x of B[k]||[])Object.assign(x,C[x.id],L[x.id]);}
+async function sprache(){if(SET.spr!=='gsw')return;const C=(await load('l/gsw/common').catch(()=>({i18n:{}}))).i18n;for(const s of SECS)Object.assign(s,C[s.id]);for(const k in SUMS)Object.assign(SUMS[k],C[k]);}
+const loadBook=b=>Promise.all([load(SL+b),load('b/'+b),load('z/'+b).catch(()=>PACK['z/'+b]={}),load('w/welt').catch(()=>{}),load('w/'+b).catch(()=>{}),['RUT','JON','OBA'].includes(b)?load('n/'+b).catch(()=>{}):0]).then(()=>uebersetze(b));
 // ⟦ ⟧ in den Daten umschliessen, was in den ältesten Handschriften fehlt. Gezeigt wird es mit Strich und Beschriftung; ZU: Vers → Stelle, an der es beginnt.
 const ZU={};
-function zusaetze(b){const T=((PACK['l/de/'+b]||{}).layer||{}).text;if(!T||ZU[b])return;ZU[b]=1;let an=false;for(const k in T){const t=T[k],i=t.indexOf('⟦');if(an)ZU[k]=0;if(i>=0){ZU[k]=i;an=true;}if(t.includes('⟧'))an=false;if(/[⟦⟧]/.test(t))T[k]=t.replace(/[⟦⟧]/g,'');}}
-const text=(b,c,v)=>((PACK['l/de/'+b]||{}).layer||{text:{}}).text[`${b}.${c}.${v}`]||'';
-const altsOf=(b,c,v)=>(((PACK['l/de/'+b]||{}).layer||{}).alternatives||[]).filter(a=>a.ref===`${b}.${c}.${v}`);
+function zusaetze(b){const T=((PACK[SL+b]||{}).layer||{}).text;if(!T||ZU[b])return;ZU[b]=1;let an=false;for(const k in T){const t=T[k],i=t.indexOf('⟦');if(an)ZU[k]=0;if(i>=0){ZU[k]=i;an=true;}if(t.includes('⟧'))an=false;if(/[⟦⟧]/.test(t))T[k]=t.replace(/[⟦⟧]/g,'');}}
+const text=(b,c,v)=>((PACK[SL+b]||{}).layer||{text:{}}).text[`${b}.${c}.${v}`]||'';
+const altsOf=(b,c,v)=>(((PACK[SL+b]||{}).layer||{}).alternatives||[]).filter(a=>a.ref===`${b}.${c}.${v}`);
 
 // ------------------------------------------------------------------ Eigene Stifte, Markierungen und Notizen
 // Eine Markierung: {id, p:[{r:'MRK.4.35',a,b,q}], f: Stift oder '', n: Notiz, z: Zeit}. a und b sind Zeichen im Verstext, q der Wortlaut:
@@ -195,19 +201,24 @@ function aufbauHtml(s){
   const M=(PACK['z/'+s.book]||{})[s.range],g=(coreOf(s)||{}).gist||satz(s.summary);let h=`<p class="kern">${rich(g)}</p>`;
   if(M&&M.u[M.root]){const t=M.u[M.root].t,kw=(M.k||[]).flatMap(([ref,ws])=>ws.map(w=>`<li><a href="${refHref(ref)}" data-zeig="${ref.split('-')[0]}">${/[«»]/.test(w)?esc(w):`«${esc(w)}»`}</a></li>`));
     h+=`<figure class="merk">${t?`<figcaption>${rich(t)}</figcaption>`:''}${mkUnit(M,M.root,0)}${kw.length?`<div class="mk-kw"><ul>${kw.join('')}</ul></div>`:''}</figure>`;}
-  return h;
+  return h+wegHtml((coreOf(s)||{}).proc||'VERDICHTUNG','So entsteht der Aufbau');
 }
 const det=(h,b,open)=>b?`<details${open?' open':''}><summary>${esc(h)}</summary><div class="in">${b}</div></details>`:'';
 const TRAD={jewish:'Jüdisch',church_fathers:'Alte Kirche',reformation:'Reformation',modern:'Neuzeit'};
+const BRUECKE={narrative:'Was die Erzählung zeigt',parable:'Was das Gleichnis zeigt',law:'Wie Traditionen damit umgehen',prayer:'Mitbeten',psalm:'Mitbeten',prophecy:'Wie es gelesen wurde',apocalyptic:'Wie es gelesen wurde'};   // Brücke je Textart (PROC-DAMALS-HEUTE 2.0)
+// Verweis auf die Arbeitsweise, genau auf die Fassung, nach der der Inhalt entstanden ist
+const wegHtml=(ref,t)=>{const [id,v]=ref.replace('PROC-','').split('@');return `<p class="ak"><a href="#/arbeit/${id}${v?'/'+v:''}">${esc(t)}${v?` (Fassung ${esc(v)})`:''}</a></p>`;};
 function verstehenHtml(s,k){   // Worum es geht, Übersetzung, Deutungen, wie andere die Stelle gelesen haben, Fragen
   const B=PACK['b/'+s.book]||{},mine=x=>[s.id,s.unit].includes(x.subject)||(x.subjects||[]).includes(s.id),core=coreOf(s);
   const qs=(B.reflections||[]).filter(mine),ints=(B.interpretations||[]).filter(mine),rc=(B.receptions||[]).filter(mine);
-  const dec=k?((PACK['l/de/'+s.book]||{}).layer.decisions||{})[`${s.book}.${k.c}.${k.v}`]||[]:[];
+  const dec=k?((PACK[SL+s.book]||{}).layer.decisions||{})[`${s.book}.${k.c}.${k.v}`]||[]:[];
   return `<div class="st">${det('Worum es geht',paras(core&&core.core||s.summary),true)}`+
     det('Zur Übersetzung',dec.map(d=>`<p><b>${esc(d.target)}</b>${d.other_options&&d.other_options.length?` · auch möglich: ${esc(d.other_options.join(', '))}`:''}<br>${rich(d.note||'')}</p>`).join(''),dec.length<3)+
     det('Wie man es verstehen kann',ints.map(x=>`<p>${rich(x.claim)}</p>${x.caveat?`<p class="leise">${rich(x.caveat)}</p>`:''}`).join(''),!k)+
     det('Wie andere es gelesen haben',rc.map(x=>`<p><b>${esc([TRAD[x.tradition],x.period].filter(Boolean).join(', '))}</b><br>${rich(x.text)}</p>`).join(''))+
-    det('Fragen zum Weiterdenken',qs.map(x=>`<p>${rich(x.q)}</p>`).join(''))+'</div>';
+    det(BRUECKE[(core||{}).mode]||'Grundsatz',(core&&['list','genealogy'].includes(core.mode)?[]:(B.principles||[]).filter(mine)).map(x=>`<p>${rich(x.text)}</p>`).join(''))+
+    (SET.apps?det('Ideen für heute',(B.applications||[]).filter(mine).map(x=>`<p>${x.ctx_label?`<b>${esc(x.ctx_label)}</b><br>`:''}${rich(x.text)}</p>${x.limits?`<p class="leise">Grenze: ${rich(x.limits)}</p>`:''}`).join('')):'')+
+    det('Fragen zum Weiterdenken',qs.map(x=>`<p>${rich(x.q)}</p>`).join(''))+'</div>'+wegHtml((ints[0]||{}).proc||'STUDIE','So entstehen Deutungen')+(qs.length?wegHtml(qs[0].proc||'WEITERDENKEN','So entstehen die Fragen'):'');
 }
 
 // ------------------------------------------------------------------ Kontext rechts: Aufbau (im Vers: Urtext), Verstehen, Notizen
@@ -231,7 +242,7 @@ function anchor(){   // die Stelle im Text bleibt stehen, wenn sich die Breite �
 }
 function drawCtx(){
   const c=$('#ctx'),s=cur.lv>4?cur.s:selSec;if(!ctxOn()||!s){c.innerHTML='';c.dataset.k='';urStop();return;}
-  const k=cur.lv===6?{c:cur.c,v:cur.v}:null,vw=verweiseVon(s,k),T=[[k?'urtext':'aufbau',k?'Urtext':'Aufbau',!k||WU.length],['damals','Damals',1],['verweise','Verweise',vw[0].length+vw[1].length],['verstehen','Verstehen',1],['notizen','Notizen',1]];   // [Kennung, Name, hat Inhalt]
+  const k=cur.lv===6?{c:cur.c,v:cur.v}:null,vw=verweiseVon(s,k),T=[[k?'urtext':'aufbau',k?'Urtext':'Aufbau',1],['damals','Damals',1],['verweise','Verweise',vw[0].length+vw[1].length],['verstehen','Verstehen',1],['notizen','Notizen',1]];   // [Kennung, Name, hat Inhalt]
   const tab=(T.find(t=>t[0]===CTX.tab&&t[2])||T.find(t=>t[2]))[0],key=s.id+tab+(k?k.c+'.'+k.v:''),gleich=c.dataset.k===key,y=gleich?c.scrollTop:0;c.dataset.soll=key;
   const auf=gleich?$$('details[open]>summary',c).map(e=>e.textContent):null;   // beim Nachladen bleibt offen, was offen war
   c.innerHTML=`<div class="kopf"><button class="griff" data-do="griff" aria-label="Blatt vergrössern"></button><button class="ib zu" data-do="kontext" aria-label="Kontext ausblenden">${IC.zu}</button><div class="tabs${tab==='notizen'?' nt':''}" role="tablist">${T.map(([i,n,da])=>`<button role="tab" data-tab="${i}" aria-selected="${i===tab}"${da?'':` disabled title="Hier noch ohne Inhalt"`}>${n}</button>`).join('')}</div></div>`+
@@ -277,7 +288,7 @@ function footNav(a,z){return `<nav class="weiter" aria-label="Weiter">${a?`<a hr
 const nachbarBuch=b=>{const i=LESBAR.indexOf(b);return [LESBAR[i-1],LESBAR[i+1]];};
 function sprungText(old,h){if(!old||!(old.lv>3)||old.z)return '';const x=neighbours(old).find(x=>x&&x.b&&x.h===h);if(!x)return '';const n=Math.abs(BOOK[x.b].i-BOOK[old.b].i)-1;return n?`${BOOK[x.b].de}. ${n===1?'Ein Buch':n+' Bücher'} dazwischen ${n===1?'hat':'haben'} noch keinen Text.`:BOOK[x.b].de;}
 function neighbours(r){
-  if(r.z){if(r.z!=='menschen'||!r.id||!welt())return [null,null];const p=mensch(r.id),e=p.v[0]?p.v[0][0]:p.m,L=e?kinderVon(e):[],i=L.indexOf(r.id),g=x=>x&&{h:'#/menschen/'+x,t:mensch(x).n};return [g(L[i-1]),g(L[i+1])];}
+  if(r.reise&&welt()&&reise(r.reise)){const S=reise(r.reise).s,g=i=>i>=0&&i<=S.length?{h:`#/orte/reise/${r.reise}${i?'/'+i:''}`,t:i?welt().o.orte[S[i-1][0]][0]:'Übersicht'}:null,n=r.st||0;return [g(n-1),g(n+1)];}if(r.z){if(r.z!=='menschen'||!r.id||!welt())return [null,null];const p=mensch(r.id),e=p.v[0]?p.v[0][0]:p.m,L=e?kinderVon(e):[],i=L.indexOf(r.id),g=x=>x&&{h:'#/menschen/'+x,t:mensch(x).n};return [g(L[i-1]),g(L[i+1])];}
   if(r.lv===6){const L=secsOf(r.b).flatMap(versesOf),i=L.findIndex(k=>k.c===r.c&&k.v===r.v),f=k=>k&&{h:url.v(r.b,k.c,k.v),t:`${k.c},${k.v}`,s:text(r.b,k.c,k.v)||'fehlt in der Grundausgabe'},[a,z]=nachbarBuch(r.b),
     g=(b,k)=>({h:url.v(b,k[0],k[1]),t:`${BOOK[b].de} ${k[0]},${k[1]}`,s:text(b,...k)||(b===a?'Voriges Buch':'Nächstes Buch'),b});return [f(L[i-1])||(a?g(a,[BOOK[a].n,BOOK[a].verses_per_chapter[BOOK[a].n-1]]):null),f(L[i+1])||(z?g(z,[1,1]):null)];}
   if(r.lv===4){const f=c=>c>=1&&c<=BOOK[r.b].n&&hasText(r.b,c)?{h:url.les(r.b,c),t:'Kapitel '+c}:null,[a,z]=nachbarBuch(r.b),g=(b,c)=>b?{h:url.les(b,c),t:BOOK[b].de+' '+c,b}:null;return [f(r.c-1)||g(a,a&&BOOK[a].n),f(r.c+1)||g(z,1)];}
@@ -292,7 +303,7 @@ function lesartHtml(a){   // zwei Fassungen untereinander: was dasteht und was a
   while(i>0&&letter(f[i-1])&&(letter(f[i])||letter(t[i])))i--;while(j>0&&letter(f[f.length-j])&&(letter(f[f.length-j-1])||letter(t[t.length-j-1])))j--;   // nie mitten im Wort trennen
   const hl=x=>{const m=x.slice(i,x.length-j);return `${esc(x.slice(0,i))}${m.trim()?`<ins>${esc(m)}</ins>`:esc(m)}${esc(x.slice(x.length-j))}`||'<small>ohne diese Worte</small>';};
   const z=(n,of)=>of?`<div class="zahl"><span class="pk" aria-hidden="true">${Array.from({length:of},(_,x)=>`<i${x<n?' class="on"':''}></i>`).join('')}</span>${n} von ${of}</div>`:'<div class="zahl">Hand&shy;schriften</div>';
-  const x=((PACK['l/de/'+cur.b]||{}).alts||{})[a.variant]||{},V=((PACK['b/'+cur.b]||{}).variants||[]).find(v=>v.id===a.variant)||{},As=Object.fromEntries((V.assessment||[]).map(q=>[q.reading,q.editions||[]]));
+  const x=((PACK[SL+cur.b]||{}).alts||{})[a.variant]||{},V=((PACK['b/'+cur.b]||{}).variants||[]).find(v=>v.id===a.variant)||{},As=Object.fromEntries((V.assessment||[]).map(q=>[q.reading,q.editions||[]]));
   const wer=(V.readings||[]).map(q=>{const w=((x.words||{})[q.id]||[]).map(w=>w.text).join(' '),e=(As[q.id]||q.editions||[]).map(e=>EDN[e]||e).concat(q.witnesses||[]);return e.length?`<p><b>${esc(w||q.text)}</b><br>${esc(e.join(' · '))}</p>`:'';}).join('');
   return `<div class="les"><div class="fass">${z(a.base_support,a.of)}<div class="w">${hl(f)}<small>so in dieser Übersetzung</small></div></div><div class="fass">${z(a.support,a.of)}<div class="w">${hl(t)}</div></div>${a.note?`<p class="an">${rich(a.note)}</p>`:''}`+
     det('Wer liest wie?',wer+(a.of?`<p class="leise">Verglichen sind ${a.of} gedruckte Ausgaben des griechischen Texts. Das ist keine Zählung von Handschriften.</p>`:''))+det('Woher kommt der Unterschied?',(x.origin||[]).map(o=>`<p>${rich(o)}</p>`).join(''))+'</div>';
@@ -300,7 +311,8 @@ function lesartHtml(a){   // zwei Fassungen untereinander: was dasteht und was a
 const EDX={Treg:'Tregelles',TR:'Textus Receptus',Byz:'Byzantinischer Text',NA28:'Nestle-Aland 28',NA27:'Nestle-Aland 27',WH:'Westcott-Hort',Tyn:'Tyndale House',SBL:'SBLGNT'};
 function fehltHtml(ref){   // der ganze Vers fehlt in der Grundausgabe (SBLGNT): sagen, was ihn hat; der griechische Wortlaut steht oft beim Vers davor oder hier
   const x=((PACK['b/'+cur.b]||{}).ed_extra||{})[ref]||[];
-  return `<p class="satz" style="margin-top:14px;font-size:18px">Dieser Vers steht nicht in der griechischen Ausgabe, aus der hier übersetzt wird (SBLGNT). Darum hat er hier keinen eigenen Text.</p>${x.map(e=>`<div class="les" style="margin-top:18px"><div class="w" lang="el">${esc(e.grc)}</div><p class="an">Er steht in: ${esc(e.eds.map(n=>EDX[n]||n).join(', '))}</p></div>`).join('')}`;}
+  const t=((PACK['w/'+cur.b]||{}).e||{})[ref];
+  return `<p class="satz" style="margin-top:14px;font-size:18px">Dieser Vers steht nicht in der griechischen Ausgabe, aus der hier übersetzt wird (SBLGNT). Er gilt meist als spätere Ergänzung.</p>${t?`<div class="zusatz"><p class="vers">${esc(t)}</p><p class="leise">So lautet er in: ${esc([...new Set(x.flatMap(e=>e.eds))].map(n=>EDX[n]||n).join(', '))}. Eigene Übersetzung, noch nicht geprüft.</p></div>`:''}<p class="leise zuh">${fehltIn(ref)} <button class="lk" data-tab="urtext">Alle Handschriften</button></p>`;}
 const letter=c=>!!c&&/\p{L}/u.test(c);
 function placeGroups(t,G){const used=[],out=[],last={},free=(a,b)=>!used.some(([x,y])=>a<y&&x<b);
   const find=(p,from)=>{for(let i=t.indexOf(p,from);i>=0;i=t.indexOf(p,i+1)){const j=i+p.length;if(!(letter(t[i-1])&&letter(p[0]))&&!(letter(t[j])&&letter(p[p.length-1]))&&free(i,j))return i;}return -1;};
@@ -317,28 +329,41 @@ function trWord(w){const L=[];for(const ch of w.normalize('NFD')){if(/[\u0300-\u
     if(first&&rough)t='h'+t;if(first&&(c.up||L[0].up))t=t[0].toUpperCase()+t.slice(1);first=false;rough=false;out+=t;}return out.normalize('NFC');}
 let WG=[],WU=[],pick=null;
 function wortgruppen(){
-  const ref=`${cur.b}.${cur.c}.${cur.v}`,he=BOOK[cur.b].i<39,al=((PACK['l/de/'+cur.b]||{}).layer||{}).align||{},ws=((PACK['b/'+cur.b]||{}).words||[]).filter(w=>w.ref===ref).sort((a,b)=>a.n-b.n);WG=[];WU=[];pick=null;
+  const ref=`${cur.b}.${cur.c}.${cur.v}`,he=BOOK[cur.b].i<39,al=((PACK[SL+cur.b]||{}).layer||{}).align||{},ws=((PACK['b/'+cur.b]||{}).words||[]).filter(w=>w.ref===ref).sort((a,b)=>a.n-b.n);WG=[];WU=[];pick=null;
   for(const w of ws){const a=al[w.id]||{};let g=a.target&&a.first===false?[...WG].reverse().find(x=>x.t===a.target):null;if(!g){g={t:a.target||'',ws:[],note:''};WG.push(g);}
     g.ws.push({o:w.text,l:(w.mac||{}).lemma||'',tr:he?w.wtr||'':trWord(w.word||w.text)});if(a.note&&!g.note)g.note=a.note;const gi=WG.indexOf(g),u=he&&WU.length&&WU[WU.length-1].no===w.word_no?WU[WU.length-1]:null;
     if(u){u.o+=w.text;}else WU.push({no:he?w.word_no:null,o:w.text,g:gi,tr:he?w.wtr||'':trWord(w.word||w.text)});}
 }
 function drawVers(){
   const {b,c,v,s}=cur,ref=`${b}.${c}.${v}`,t=text(b,c,v);selSec=s;
-  const al=altsOf(b,c,v).sort((x,y)=>RANG[x.effect]-RANG[y.effect]),big=al.filter(a=>a.effect!=='gering'),small=al.filter(a=>a.effect==='gering'),cmp=(PACK['l/de/'+b].compare||{})[ref]||[];
+  const al=altsOf(b,c,v).sort((x,y)=>RANG[x.effect]-RANG[y.effect]),big=al.filter(a=>a.effect!=='gering'),small=al.filter(a=>a.effect==='gering'),cmp=(PACK[SL+b].compare||{})[ref]||[];
   // Wörter und eigene Markierungen liegen übereinander: an jeder Grenze ein neues Stück
   const G=placeGroups(t,WG),M=(MV[ref]||[]).map(([k,p])=>{const [a,z]=place(p,t);return {k,a,b:z};}),cuts=[...new Set([0,t.length,...G.flatMap(g=>[g.a,g.b]),...M.flatMap(m=>[m.a,m.b]),ZU[ref]||0])].sort((x,y)=>x-y);let h='';
   for(let i=0;i<cuts.length-1;i++){if(ZU[ref]&&cuts[i]===ZU[ref])h+='<span class="zus">';const [x,y]=[cuts[i],cuts[i+1]],g=G.find(g=>g.a<=x&&g.b>=y),m=M.filter(m=>m.a<=x&&m.b>=y&&m.k.f!=='').pop();let q=esc(t.slice(x,y));if(g)q=`<span class="dw${pick===g.g?' on':''}" data-g="${g.g}">${q}</span>`;h+=m?`<mark class="m h${m.k.f}" style="color:inherit">${q}</mark>`:q;}
   if(ZU[ref])h+='</span>';
   h+=(MV[ref]||[]).filter(([k])=>k.n).map(([k])=>`<button class="nz" data-notiz="${k.id}" aria-label="Notiz öffnen">${IC.notiz}</button>`).join('');
-  $('#main').innerHTML=`<div class="tief"><p class="eb"><a href="${url.les(b,s.c0,s.v0)}">${esc(plain(s.title))}</a></p><h1>${esc(BOOK[b].de)} ${c},${v}</h1>${t?`<p class="vers v" data-r="${ref}"><span class="t">${h}</span></p>${ref in ZU?`<p class="leise zuh">${ZU[ref]?'Der abgesetzte Teil':'Dieser Vers'} fehlt in den ältesten erhaltenen Handschriften und gilt meist als spätere Ergänzung.</p>`:''}<p class="akt" style="margin-top:14px"><button class="kn2" data-do="versmarke">${IC.notiz}Markieren</button></p>`:fehltHtml(ref)}`+
+  $('#main').innerHTML=`<div class="tief"><p class="eb"><a href="${url.les(b,s.c0,s.v0)}">${esc(plain(s.title))}</a></p><h1>${esc(BOOK[b].de)} ${c},${v}</h1>${t?`<p class="vers v" data-r="${ref}"><span class="t">${h}</span></p>${ref in ZU?`<p class="leise zuh">${ZU[ref]?'Der abgesetzte Teil':'Dieser Vers'} fehlt in den ältesten erhaltenen Handschriften und gilt meist als spätere Ergänzung. ${ZU[ref]?'':fehltIn(ref)} <button class="lk" data-tab="urtext">Alle Handschriften</button></p>`:''}<p class="akt" style="margin-top:14px"><button class="kn2" data-do="versmarke">${IC.notiz}Markieren</button></p>`:fehltHtml(ref)}`+
     (al.length?`<section class="block" id="lesarten"><h2>${big.length?'Hier gehen die Ausgaben auseinander':'Verschiedene Lesarten'}</h2>${big.map(lesartHtml).join('')}${small.length?`<details><summary>${small.length===1?'Ein kleiner Unterschied':small.length+' kleine Unterschiede'}</summary>${small.map(lesartHtml).join('')}</details>`:''}</section>`:'')+
     (cmp.length?`<section class="block"><h2>Zum Vergleich</h2><div class="ub">${cmp.map(x=>`<p>${esc(x.text)}<small>${esc(x.title)}</small></p>`).join('')}</div></section>`:'')+footNav(...neighbours(cur))+'</div>';
 }
-function urtextHtml(){const he=BOOK[cur.b].i<39,lg=he?'he':'el';if(!WU.length)return '<p class="kern">Für diesen Vers ist der Urtext noch nicht eingebunden.</p>';
+// Woher der Text kommt: Grundausgabe, Handschriften und Ausgaben, die den Vers haben oder nicht. Handschriften: Pakete w/<BUCH> (CNTR), Qumran: n/<BUCH>.
+const EDS={'ED-SR':'Statistical Restoration 2022','ED-WH':'Westcott-Hort 1881','ED-RP':'Robinson-Pierpont 2005 (byzantinisch)','ED-ST':'Textus Receptus 1550','ED-KJTR':'Textus Receptus der King-James-Bibel'};
+function zeugenVon(ref){const q=(PACK['w/'+cur.b]||{}).q,s=q&&q.v[ref];if(!s)return null;const f=(x,e)=>q.z.filter((z,i)=>s[i]===x&&z[4]===e);return {ja:f('1',0),nein:f('0',0),edja:f('1',1),ednein:f('0',1),weg:f('-',0)};}
+const zeugKurz=z=>`${z[1]}${z[2]?` (${z[2].split(/[;,]/)[0].replace('Jahrhundert','Jh.')})`:''}`;
+const reihe=L=>L.length<2?L.join(''):L.slice(0,-1).join(', ')+' und '+L[L.length-1];
+function fehltIn(ref){const z=zeugenVon(ref);if(!z||!z.nein.length)return '';return `<b>Fehlt in:</b> ${esc(reihe(z.nein.map(zeugKurz)))}.${z.ja.length?` <b>Steht in:</b> ${esc(reihe(z.ja.map(zeugKurz)))}${z.edja.length?' sowie in vielen späteren':''}.`:z.edja.length?' <b>Steht in</b> späteren Handschriften.':''}`;}
+function herkunftHtml(ref){const he=BOOK[cur.b].i<39,z=zeugenVon(ref),li=(L,c)=>L.map(x=>`<li class="${c}"><b>${x[0]?`<i>${esc(x[0])}</i> `:''}${esc(x[4]?EDS[x[1]]||x[1]:x[1])}</b><small>${esc(x[4]?x[2]:[x[2],x[3]].filter(Boolean).join(' · '))}</small>${x[5]?`<a href="${esc(x[5])}" target="_blank" rel="noopener">Im Bild ansehen</a>`:''}</li>`).join('');
+  if(he){const N=(PACK['n/'+cur.b]||{}),D=(N.dss||{})[ref]||[];return `<section class="her"><h3>Woher dieser Text kommt</h3><p>Grundtext: <b>Westminster Leningrad Codex</b>. Er gibt den Codex Leningradensis von 1008/1009 wieder, die älteste vollständig erhaltene Handschrift der hebräischen Bibel.</p>${D.length?`<p>Über tausend Jahre älter, aber nur in Stücken erhalten:</p><ul class="zg">${D.map(x=>`<li class="ja"><b>${esc(x.name)}</b><small>${esc(x.place)}</small></li>`).join('')}</ul><p class="leise">Rollen vom Toten Meer: ${esc(N.nc.attribution)}, ${esc(N.nc.license.split(' (')[0])}. Nicht am Bild geprüft.</p>`:'<p class="leise">Aus den Rollen vom Toten Meer ist hier zu diesem Vers nichts erfasst.</p>'}${wegHtml('UEBERSETZUNG','So übersetzen wir')}</section>`;}
+  const fehlt=!text(cur.b,cur.c,cur.v);
+  return `<section class="her"><h3>Woher dieser Text kommt</h3><p>Grundtext: <b>SBL Greek New Testament</b> (2010), eine Ausgabe, die aus vielen Handschriften erarbeitet ist.${fehlt?' Sie lässt diesen Vers weg.':''}</p>`+
+    (z?`${z.nein.length?`<h4>Hier fehlt der Vers</h4><ul class="zg">${li(z.nein,'nein')}</ul>`:''}${z.ja.length?`<h4>${z.nein.length?'Hier steht er':'Handschriften mit diesem Vers'}</h4><ul class="zg">${li(z.ja,'ja')}</ul>`:'<p>Unter den frühen Handschriften, die hier verglichen sind, hat ihn keine erhalten.</p>'}`+
+      det('Gedruckte Ausgaben',`${z.edja.length?`<h4>Mit dem Vers</h4><ul class="zg">${li(z.edja,'ja')}</ul>`:''}${z.ednein.length?`<h4>Ohne den Vers</h4><ul class="zg">${li(z.ednein,'nein')}</ul>`:''}`)+
+      `<p class="leise">Verglichen sind Papyri und grosse Codices bis etwa zum 9. Jahrhundert. Tausende spätere Handschriften zählt die Liste nicht. «Steht hier» heisst, dass mindestens ein Teil des Verses erhalten ist. Abschriften: <a href="https://greekcntr.org/" target="_blank" rel="noopener">CNTR</a>, CC BY-SA 4.0, von uns nicht am Bild geprüft.</p>`:'')+wegHtml('LESARTEN','So gehen wir mit Lesarten um')+'</section>';}
+function urtextHtml(){const he=BOOK[cur.b].i<39,lg=he?'he':'el';const ref=`${cur.b}.${cur.c}.${cur.v}`;if(!WU.length){const x=((PACK['b/'+cur.b]||{}).ed_extra||{})[ref]||[];return x.map(e=>`<div class="les" style="margin-top:10px"><div class="w" lang="el">${esc(e.grc.replace('¶',''))}</div><p class="an">So in: ${esc(e.eds.map(n=>EDX[n]||n).join(', '))}</p></div>`).join('')+herkunftHtml(ref);}
   const said=new Set(),g=pick!=null&&WG[pick];
   return `<div class="kopfz" style="align-items:center;margin-top:4px"><p class="leise" style="flex:1">${he?'Hebräisch':'Griechisch'}, Wort für Wort. Tippe ein Wort an.</p>${canSay?`<button class="ib" data-do="urton" aria-label="Urtext anhören">${IC.ton}</button>`:''}</div>`+
     `<div class="ur" dir="${he?'rtl':'ltr'}">${WU.map(u=>{const de=said.has(u.g)?'':WG[u.g].t;said.add(u.g);return `<button class="u${pick===u.g?' on':''}" data-g="${u.g}"><b lang="${lg}">${esc(u.o.replace(/[⸀-⸅⟦⟧]/g,''))}</b><i>${esc(u.tr)||'&nbsp;'}</i><span>${esc(de)||'&nbsp;'}</span></button>`;}).join('')}</div>`+
-    (g?`<div class="wort" aria-live="polite"><b lang="${lg}">${esc(g.ws.map(w=>w.o).join(he?'':' '))}</b><p>${g.t?`Hier übersetzt mit «${esc(g.t)}».`:'In der Übersetzung ohne eigenes Wort.'} Grundform: <span lang="${lg}">${esc([...new Set(g.ws.map(w=>w.l).filter(Boolean))].join(', '))}</span></p>${g.note?`<p class="leise">${rich(g.note)}</p>`:''}</div>`:'');}
+    (g?`<div class="wort" aria-live="polite"><b lang="${lg}">${esc(g.ws.map(w=>w.o).join(he?'':' '))}</b><p>${g.t?`Hier übersetzt mit «${esc(g.t)}».`:'In der Übersetzung ohne eigenes Wort.'} Grundform: <span lang="${lg}">${esc([...new Set(g.ws.map(w=>w.l).filter(Boolean))].join(', '))}</span></p>${g.note?`<p class="leise">${rich(g.note)}</p>`:''}</div>`:'')+herkunftHtml(ref);}
 
 // ------------------------------------------------------------------ Bibel, Testament, Gruppe, Buch: BibleProject als Übersicht
 // Bilder und Filme liegen nicht in der App (LIZENZEN.md): Poster vom Server von BibleProject, Filme von YouTube, unverändert, mit Hinweis.
@@ -369,7 +394,7 @@ const weiterKnopf=(b)=>{const p=pos&&(!b||pos.b===b)?pos:null;return p?`<a class
 function buchHtml(b){const B=PACK['w/buecher'],L=B&&B[b];if(!B)load('w/buecher').then(()=>{const e=$('#buchhg');if(e&&cur.lv===3&&cur.b===b)e.outerHTML=buchHtml(b);}).catch(()=>{});
   return `<div id="buchhg">${L?`<section class="gruppe hg"><h2>Damals</h2>${L.map((x,i)=>hgHtml(x,!i)).join('')}</section>`:''}</div>`;}
 function drawSeite(){const r=cur;let h;if(r.z){drawZugang(r);return;}
-  if(r.lv===0)h=`<div class="kopfz"><div><h1>Die Bibel</h1><p class="satz">${satzVon('SUM-BIBLE')}</p></div><div class="akt">${weiterKnopf()||`<a class="kn1" href="${url.les('MRK',1)}">Mit Markus beginnen</a>`}</div></div><div class="kacheln gross">${NAV.testaments.map(t=>`<a class="kachel" href="#/t/${t.id}"><span class="b"><img src="${vthumb(VIDEOS.testaments[t.id][0][0],'maxresdefault')}" alt="" referrerpolicy="no-referrer"></span><b>${esc(t.de)}</b><small>${NAV.groups.filter(g=>g.testament===t.id).reduce((n,g)=>n+g.books.length,0)} Bücher</small></a>`).join('')}</div>${zugangHtml()}`+
+  if(r.lv===0)h=`<div class="kopfz"><div><h1>Die Bibel</h1><p class="satz">${satzVon('SUM-BIBLE')}</p></div><div class="akt">${weiterKnopf()||`<a class="kn1" href="${url.les('MRK',1)}">Mit Markus beginnen</a>`}</div></div><div class="kacheln gross">${NAV.testaments.map(t=>`<a class="kachel" href="#/t/${t.id}"><span class="b"><img src="${vthumb(VIDEOS.testaments[t.id][0][0],'maxresdefault')}" alt="" referrerpolicy="no-referrer"></span><b>${esc(t.de)}</b><small>${NAV.groups.filter(g=>g.testament===t.id).reduce((n,g)=>n+g.books.length,0)} Bücher</small></a>`).join('')}</div>${zugangHtml()}<p class="sfuss"><a href="#/arbeit">So arbeiten wir</a><a href="#/arbeit/quellen">Quellen und Rechte</a></p>`+
     `<section class="gruppe"><h2>Schon zum Lesen da</h2><div class="kacheln">${LESBAR.map(kachel).join('')}</div></section><p class="leise" style="margin-top:36px">Bilder aus den Filmen von <a href="${BP.link_de}" target="_blank" rel="noopener">BibleProject – Deutsch</a>. Urheber und Eigentümer ist BibleProject.</p>`;
   if(r.lv===1)h=`<h1>${esc(TEST[r.t].de)}</h1>${bpHtml(VIDEOS.testaments[r.t],poster(r.t))}<p class="satz">${satzVon('SUM-'+r.t)}</p>${NAV.groups.filter(g=>g.testament===r.t).map(g=>`<section class="gruppe"><h2><a href="#/g/${g.id}">${esc(g.de)} ›</a></h2><div class="kacheln">${g.books.map(kachel).join('')}</div></section>`).join('')}`;
   if(r.lv===2)h=`<h1>${esc(GROUP[r.g].de)}</h1><p class="satz">${rich((SUMS['SUM-'+r.g]||{}).text||'')}</p><div class="kacheln gross">${GROUP[r.g].books.map(kachel).join('')}</div><p class="leise" style="margin-top:36px">Bilder aus den Filmen von <a href="${BP.link_de}" target="_blank" rel="noopener">BibleProject – Deutsch</a>. Urheber und Eigentümer ist BibleProject.</p>`;
@@ -392,9 +417,10 @@ function openGross(){const g=$('#gross'),src=$('#bp').dataset.poster;if(!src)ret
   for(const n of ['pointerup','pointercancel'])g.addEventListener(n,e=>Z.p.delete(e.pointerId));}
 
 // ------------------------------------------------------------------ Leisten: oben der Ort (immer sichtbar), unten schmal die Werkzeuge
-const up=r=>r.z?(r.id!==undefined&&r.z!=='zeit'?'#/'+r.z:'#/'):r.lv===6?url.les(r.b,r.c,r.v):r.lv===4?'#/'+r.b:r.lv===3?'#/g/'+groupOf(r.b).id:r.lv===2?'#/t/'+GROUP[r.g].testament:r.lv===1?'#/':'';
-const ZN={menschen:'Menschen',orte:'Orte',zeit:'Zeit'};
-function ort(r){return r.z?(r.z==='menschen'&&r.id&&welt()?mensch(r.id).n:r.z==='orte'&&r.id!==undefined&&welt()?welt().o.orte[r.id][0]:ZN[r.z]):r.lv===0?'Die Bibel':r.lv===1?TEST[r.t].de:r.lv===2?GROUP[r.g].de:r.lv===3?BOOK[r.b].de:`${BOOK[r.b].de} ${r.lv===4?r.c:r.c+','+r.v}`;}
+const up=r=>r.reise?(r.st?'#/orte/reise/'+r.reise:'#/orte'):r.z?(r.id!==undefined&&r.z!=='zeit'?'#/'+r.z:'#/'):r.lv===6?url.les(r.b,r.c,r.v):r.lv===4?'#/'+r.b:r.lv===3?'#/g/'+groupOf(r.b).id:r.lv===2?'#/t/'+GROUP[r.g].testament:r.lv===1?'#/':'';
+const ZN={menschen:'Menschen',orte:'Orte',zeit:'Zeit',arbeit:'So arbeiten wir'};
+const PAKET={arbeit:'w/arbeit'};
+function ort(r){return r.z==='arbeit'&&r.id?r.id==='quellen'?'Quellen und Rechte':((PACK['w/arbeit']||{p:{}}).p[r.id]||{n:ZN.arbeit}).n:r.z?(r.z==='menschen'&&r.id&&welt()?mensch(r.id).n:r.reise&&welt()?reise(r.reise).n:r.z==='orte'&&r.id!==undefined&&welt()?welt().o.orte[r.id][0]:ZN[r.z]):r.lv===0?'Die Bibel':r.lv===1?TEST[r.t].de:r.lv===2?GROUP[r.g].de:r.lv===3?BOOK[r.b].de:`${BOOK[r.b].de} ${r.lv===4?r.c:r.c+','+r.v}`;}
 // Ziel jeder Ebene: hinauf das, was über dir liegt; hinunter dorthin, wo du zuletzt gelesen hast, sonst an den Anfang
 const EN=['Bibel','Testament','Buchgruppe','Buch','Kapitel','','Vers'];   // 5 war der Abschnitt; er gehört jetzt zum Lesen (Aufbau im Kontext)
 function stufen(r){
@@ -437,21 +463,53 @@ function suche(q){const z=$('#nav .zwei');if(!q.trim()){drawNav();return;}const 
   const w=q.trim().toLowerCase();if(w.length>1&&welt()){const f=fold(q);for(const [id,p] of Object.entries(welt().p))if(hit.length<7&&fold(p.n).startsWith(f)&&(p.k||p.t.length>60))hit.push(`<a href="#/menschen/${id}"><small>Mensch</small><span>${esc(p.n)}</span></a>`);
     let n=0;welt().o.orte.forEach((o,i)=>{if(n<4&&fold(o[0]).startsWith(f)&&gewicht(i)){n++;hit.push(`<a href="#/orte/${i}"><small>Ort</small><span>${esc(o[0])}</span></a>`);}});}
   if(w.length>2){for(const s of SECS)if(hit.length<20&&plain(s.title).toLowerCase().includes(w))hit.push(`<a href="${url.les(s.book,s.c0,s.v0)}"><small>${esc(BOOK[s.book].abbr)} ${secSpan(s)}</small>${esc(plain(s.title))}</a>`);
-    for(const b of LESBAR){const T=((PACK['l/de/'+b]||{}).layer||{}).text;if(!T)continue;for(const k in T){if(hit.length>60)break;const t=T[k],i=t.toLowerCase().indexOf(w);if(i<0)continue;const a=Math.max(0,i-50),p=pt(k);hit.push(`<a href="${url.les(b,p.c,p.v)}"><small>${esc(refText(k))}</small><span>${a?'… ':''}${esc(t.slice(a,i))}<mark>${esc(t.slice(i,i+w.length))}</mark>${esc(t.slice(i+w.length,i+w.length+70))}</span></a>`);}}}
+    for(const b of LESBAR){const T=((PACK[SL+b]||{}).layer||{}).text;if(!T)continue;for(const k in T){if(hit.length>60)break;const t=T[k],i=t.toLowerCase().indexOf(w);if(i<0)continue;const a=Math.max(0,i-50),p=pt(k);hit.push(`<a href="${url.les(b,p.c,p.v)}"><small>${esc(refText(k))}</small><span>${a?'… ':''}${esc(t.slice(a,i))}<mark>${esc(t.slice(i,i+w.length))}</mark>${esc(t.slice(i+w.length,i+w.length+70))}</span></a>`);}}}
   z.innerHTML=`<div class="liste tr" style="grid-column:1/-1">${hit.join('')||'<p class="kern">Nichts gefunden.</p>'}</div>`;}
-function drawAa(){const s=(k,l)=>`<label>${l}<input type="checkbox" class="schalter" data-set="${k}"${SET[k]?' checked':''}></label>`,seg=(n,v,l)=>`<button data-${n}="${v}" aria-pressed="${String(SET[n])===String(v)}">${l}</button>`;
-  $('#aa').innerHTML=`<div class="z">Schrift<span class="seg">${[[.88,'klein'],[1,'normal'],[1.15,'gross'],[1.35,'riesig']].map(([v,l],i)=>`<button data-fs="${v}" aria-pressed="${SET.fs===v}" aria-label="Schrift ${l}" style="font-size:${13+i*3}px">A</button>`).join('')}</span></div><div class="z">Farben<span class="seg">${seg('theme','','Auto')}${seg('theme','light','Hell')}${seg('theme','dark','Dunkel')}</span></div>${s('z','Verszahlen')}${s('t','Zwischentitel')}${s('zeilen','Jeder Vers auf eigener Zeile')}${s('m','Meine Markierungen')}${s('eb','Ebenen-Anzeige oben')}<details class="bl"><summary>Zeichen im Text</summary><p class="zei"><span><b>«Er sagt: ‹Komm!›»</b> Einfache Zeichen ‹ › stehen für ein Zitat in der Rede eines anderen.</span><span><b>Strich am Rand</b> Fehlt in den ältesten Handschriften.</span><span><b>[–]</b> Dieser Vers fehlt in der Grundausgabe. Antippen zeigt, wer ihn hat.</span></p></details><button class="kn2 tk" data-do="tasten">Tastenkürzel</button>`;}
+let EINST=new Set();   // aufgeklappte Teile der Einstellungen
+function drawAa(){const s=(k,l,u='')=>`<label><span>${l}${u?`<small>${u}</small>`:''}</span><input type="checkbox" class="schalter" data-set="${k}"${SET[k]?' checked':''}></label>`,seg=(n,v,l)=>`<button data-${n}="${v}" aria-pressed="${String(SET[n])===String(v)}">${l}</button>`,
+    ein=(k,L)=>`<span class="seg">${L.map(([v,l])=>`<button data-ein="${k}:${v}" aria-pressed="${String(SET[k])===String(v)}">${l}</button>`).join('')}</span>`,z=(t,b,u='')=>`<div class="z"><span>${t}${u?`<small>${u}</small>`:''}</span>${b}</div>`,
+    wahl=(l,n)=>{const V=stimmen(l);return V.length?`<div class="z">${n}<button class="ib" data-probe="${l}" aria-label="Probe hören: ${n}">${IC.ton}</button></div>${wahlHtml('st-'+l,n,[['',[['','Automatisch'],...V.map(v=>[v.name,v.name.replace(/\s*\(.*\)$/,'')])]]],SET.stimme[l]||'')}`:`<p class="leise">${n}: Auf diesem Gerät ist keine passende Stimme installiert.</p>`;},
+    auf=(id,t,b)=>`<details class="bl" data-e="${id}"${EINST.has(id)?' open':''}><summary>${t}</summary>${b}</details>`;
+  $('#aa').innerHTML=`<div class="tkopf"><h2 tabindex="-1" autofocus>Einstellungen</h2><button class="ib" data-do="aazu" aria-label="Schliessen">${IC.zu}</button></div>`+
+    z('Schrift',`<span class="seg">${[[.88,'klein'],[1,'normal'],[1.15,'gross'],[1.35,'riesig']].map(([v,l],i)=>`<button data-fs="${v}" aria-pressed="${SET.fs===v}" aria-label="Schrift ${l}" style="font-size:${13+i*3}px">A</button>`).join('')}</span>`)+
+    z('Farben',`<span class="seg">${seg('theme','','Auto')}${seg('theme','light','Hell')}${seg('theme','dark','Dunkel')}</span>`)+
+    z('Lesetext',ein('spr',[['de','Hochdeutsch'],['gsw','Züritüütsch']]))+(SET.spr==='gsw'?'<p class="leise">Eigene Übersetzung aus dem Urtext, noch nicht von Muttersprachigen geprüft. Karte, Menschen und Zeit sind hochdeutsch. <a href="#/arbeit/MUNDART">So übersetzen wir Mundart</a></p>':'')+
+    auf('lesen','Beim Lesen',s('z','Verszahlen')+s('t','Zwischentitel')+s('zeilen','Jeder Vers auf eigener Zeile')+s('m','Meine Markierungen')+s('eb','Ebenen-Anzeige oben')+s('apps','Ideen für heute','Mögliche Anwendungen unter «Verstehen». Sie sind nicht Teil des Bibeltexts.'))+
+    auf('vor','Vorlesen',canSay?wahl('de','Stimme')+z('Tempo',ein('tempo',[[.9,'Ruhig'],[1,'Normal'],[1.1,'Zügig']]))+z('Gottesname',ein('gott',[['Jahwe','Jahwe'],['Adonai','Adonai']]),'Im Text steht JHWH'):'<p class="leise">Dieser Browser kann nicht vorlesen.</p>')+
+    auf('ur','Urtext anhören',canSay?z('Aussprache',ein('aus',[['modern','Heutig'],['schul','Schule']]),SET.aus==='schul'?'Umschrift mit deutscher Stimme':'Griechische und hebräische Stimme')+(SET.aus==='schul'?'':wahl('el','Griechische Stimme')+wahl('he','Hebräische Stimme'))+z('Tempo',ein('utempo',[[.65,'Langsam'],[.8,'Normal']])):'<p class="leise">Dieser Browser kann nicht vorlesen.</p>')+
+    auf('zei','Zeichen im Text','<p class="zei"><span><b>«Er sagt: ‹Komm!›»</b> Einfache Zeichen ‹ › stehen für ein Zitat in der Rede eines anderen.</span><span><b>Strich am Rand</b> Fehlt in den ältesten Handschriften.</span><span><b>[–]</b> Dieser Vers fehlt in der Grundausgabe. Antippen zeigt, wer ihn hat.</span></p>')+
+    `<div class="akt" style="margin-top:14px"><a class="kn2" href="#/arbeit">So arbeiten wir</a><button class="kn2 tk" data-do="tasten">Tastenkürzel</button></div>`;}
+
+// ------------------------------------------------------------------ So arbeiten wir: Vorgehen, versionierte Prozesse, Quellen (Paket w/arbeit aus data/processes/ und dem Quellenkatalog)
+const ROLLE={bearbeitung:'Bearbeitende Instanz',pruefung:'Weitere Instanz prüft',werkzeug:'Werkzeug, feste Prüfung',modell:'Bildmodell',herausgabe:'Herausgeber'},GH='https://github.com/andineck-apportus/bible-app';
+const PG=[['text','Text und Übersetzung'],['inhalt','Verstehen und Weiterdenken'],['freigabe','Prüfen und veröffentlichen'],['bild','Bilder (Archiv)']],datum=d=>d.split('-').reverse().map(Number).join('.');
+function arbeitHtml(r){const A=PACK['w/arbeit'];if(!A)return '<p>Die Seite konnte nicht geladen werden.</p>';if(r.id==='quellen')return quellenHtml(A.q);if(r.id&&A.p[r.id])return prozessHtml(r.id,A.p[r.id],r.fa);
+  const weg=[['QUELLEN','Quellen prüfen','Nur freie Quellen werden übernommen, geschützte nur genannt.'],['UEBERSETZUNG','Aus dem Urtext übersetzen','Eigene Übersetzung aus dem Hebräischen und Griechischen, Wort für Wort zugeordnet. Wo sie glättet oder deutet, steht es beim Vers.'],['LESARTEN','Lesarten zeigen','Wo alte Handschriften abweichen, stehen die Möglichkeiten nebeneinander. Wir entscheiden nicht, was richtig ist.'],['STUDIE','Beobachten, dann deuten','Was dasteht, bleibt getrennt von dem, wie man es verstehen kann. Mehrere Sichtweisen bleiben stehen.'],['VERDICHTUNG','Auf den Kern bringen','Je Abschnitt eine Kernaussage und die tragenden Momente.'],['WEITERDENKEN','Weiterdenken','Fragen und Anwendungen stehen neben dem Bibeltext, nie darin.']].filter(x=>A.p[x[0]]);
+  return `<h1>So arbeiten wir</h1><p class="satz">Der Bibeltext hier ist eine eigene Übersetzung aus dem Urtext. Jeder Schritt folgt einem festgehaltenen Ablauf, und du kannst ihn nachlesen, auch in früheren Fassungen.</p>`+
+    `<p class="hinw"><b>Stand: Entwurf.</b> Weitere Instanzen und feste Prüfungen kontrollieren jeden Schritt. Fachleute und Muttersprachige haben den Text noch nicht geprüft.</p>`+
+    `<section class="gruppe"><h2>Der Weg zu einer Stelle</h2><ol class="pw">${weg.map(([id,t,x])=>`<li><a href="#/arbeit/${id}"><b>${t}</b><span>${x}</span></a></li>`).join('')}</ol></section>`+
+    PG.map(([g,n])=>{const L=Object.entries(A.p).filter(([,p])=>p.g===g);return L.length?`<section class="gruppe"><h2>${n}</h2>${g==='bild'?'<p class="satz">Eigene Bilder verwenden wir nicht mehr. Die Abläufe bleiben zum Nachlesen.</p>':''}<div class="frs">${L.map(([id,p])=>`<a class="vw" href="#/arbeit/${id}"><b>${esc(p.n)}</b><span>Fassung ${esc(p.c)}, seit ${datum(p.v.find(v=>v.version===p.c).valid_from)}${p.v.length>1?` · ${p.v.length-1} frühere`:''}</span></a>`).join('')}</div></section>`:'';}).join('')+
+    `<section class="gruppe"><h2>Quellen und Daten</h2><div class="frs"><a class="vw" href="#/arbeit/quellen"><b>Quellen und Rechte</b><span>${A.q.length} Quellen: was wir verwenden, was nicht und warum</span></a><a class="vw" href="${GH}" target="_blank" rel="noopener"><b>Alles offen auf GitHub ↗</b><span>Daten, Regeln und Prüfprotokolle</span></a></div></section>`;}
+function prozessHtml(id,p,fa){const v=p.v.find(x=>x.version===fa)||p.v.find(x=>x.version===p.c),i=p.v.indexOf(v),alt=v.version!==p.c,nr=k=>v.steps.findIndex(s=>s.id===k)+1,dok=f=>{const [a,b]=f.split('@');return `<a href="${GH}/blob/main/${esc(a)}" target="_blank" rel="noopener">${esc(a.split('/').pop())} ↗</a>${b?` (Stand ${esc(b)})`:''}`;};
+  return `<h1>${esc(p.n)}</h1><p class="satz">${esc(p.z)}</p>${p.v.length>1?`<nav class="fas" aria-label="Fassungen">${p.v.map(x=>`<a href="#/arbeit/${id}/${esc(x.version)}"${x===v?' aria-current="true"':''}>${esc(x.version)}${x.version===p.c?' aktuell':''}</a>`).join('')}</nav>`:''}`+
+    `<p class="${alt?'hinw':'leise'}">${alt?`<b>Frühere Fassung</b>, gültig ab ${datum(v.valid_from)}${p.v[i+1]?` bis ${datum(p.v[i+1].valid_from)}`:''}. Was damals entstanden ist, verweist hierher.`:`Fassung ${esc(v.version)}, gültig seit ${datum(v.valid_from)}.`} ${esc(v.change_de)}</p>`+
+    `<ol class="pw ps">${v.steps.map(s=>`<li><div><b>${esc(s.title_de)}</b><small>${esc(ROLLE[s.role]||s.role)}</small><span>${esc(s.do_de)}</span>${s.checks_de?`<span class="pp">Geprüft wird: ${esc(s.checks_de.join(', '))}</span>`:''}${s.back?`<span class="pp">Zurück zu Schritt ${nr(s.back.to)}, wenn: ${esc(s.back.when_de)}</span>`:''}</div></li>`).join('')}</ol>`+
+    `<p class="satz"><b>Fertig, wenn:</b> ${esc(v.gate_de)}</p>${v.limits_de?`<p class="leise" style="margin-top:14px">${esc(v.limits_de)}</p>`:''}${[...(v.rules||[]),...(v.docs||[])].length?`<p class="leise" style="margin-top:14px">Ausführliche Regeln: ${[...(v.rules||[]),...(v.docs||[])].map(dok).join(', ')}</p>`:''}`;}
+function quellenHtml(Q){const U=[['used','Verwendet'],['cited','Nur genannt'],['nc_planned','Vorgesehen, nicht kommerziell'],['not_used','Nicht verwendet']],LZ={PD:'gemeinfrei',BY:'CC BY','BY-SA':'CC BY-SA','BY-NC':'CC BY-NC',CC0:'CC0'};
+  return `<h1>Quellen und Rechte</h1><p class="satz">Unsere eigenen Texte sind frei (CC0). Fremde Quellen übernehmen wir nur, wenn ihre Lizenz es erlaubt.</p>${U.map(([u,n])=>{const L=Q.filter(x=>x.use===u);return L.length?`<section class="gruppe"><h2>${n} (${L.length})</h2><ul class="ql">${L.map(x=>`<li>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title)} ↗</a>`:`<b>${esc(x.title)}</b>`} <small>${esc(LZ[x.license]||x.license||'')}</small><span>${esc(x.why||'')}</span></li>`).join('')}</ul></section>`:'';}).join('')}`;}
+document.addEventListener('toggle',e=>{const d=e.target;if(d.dataset&&d.dataset.e&&d.isConnected)d.open?EINST.add(d.dataset.e):EINST.delete(d.dataset.e);},true);
 
 // ------------------------------------------------------------------ Vorlesen (Stimme des Geräts): läuft Abschnitt um Abschnitt weiter
 const synth=window.speechSynthesis,canSay=!!(synth&&window.SpeechSynthesisUtterance),RA={an:false,ruht:false,L:[],i:0,tok:0};
-const stimme=l=>{const g=v=>(/premium|natural|neural/i.test(v.name)?6:0)+(/enhanced|erweitert/i.test(v.name)?4:0)+(/google/i.test(v.name)?3:0)-(/compact|espeak|^(Eddy|Flo|Oma|Opa|Grand|Reed|Rocko|Sandy|Shelley)/i.test(v.name)?6:0);return synth.getVoices().filter(v=>v.lang.toLowerCase().startsWith(l)).sort((a,b)=>g(b)-g(a))[0];};
+const stimmen=l=>canSay?synth.getVoices().filter(v=>v.lang.toLowerCase().startsWith(l)):[];
+const stimme=l=>{const eig=stimmen(l).find(v=>v.name===SET.stimme[l]);if(eig)return eig;const g=v=>(/premium|natural|neural/i.test(v.name)?6:0)+(/enhanced|erweitert/i.test(v.name)?4:0)+(/google/i.test(v.name)?3:0)-(/compact|espeak|^(Eddy|Flo|Oma|Opa|Grand|Reed|Rocko|Sandy|Shelley)/i.test(v.name)?6:0);return synth.getVoices().filter(v=>v.lang.toLowerCase().startsWith(l)).sort((a,b)=>g(b)-g(a))[0];};
 function raStart(){if(!canSay){toast('Dieser Browser kann nicht vorlesen');return;}const s=cur.lv>4?cur.s:selSec,b=cur.b,L=[];if(!s)return;const from=cur.lv===4?pos:{c:cur.c,v:cur.v};
   for(const x of secsOf(b).slice(secsOf(b).indexOf(s)))for(const k of versesOf(x)){if(x===s&&(k.c<from.c||k.c===from.c&&k.v<from.v))continue;if(!text(b,k.c,k.v))continue;L.push({...k,s:x,h:k.c===x.c0&&k.v===x.v0?plain(x.title):''});}
   Object.assign(RA,{an:true,ruht:false,L,i:0,b});raNext();raDraw();}
 function raNext(){const tok=++RA.tok,x=RA.L[RA.i];urStop();synth.cancel();if(!x){raStop();return;}
   if(cur.lv===6&&(cur.c!==x.c||cur.v!==x.v))location.hash=url.v(RA.b,x.c,x.v);else raShow(x);
-  const t=text(RA.b,x.c,x.v).replace(/JHWH/g,'Jahwe'),say=(x.h&&cur.lv!==6?[x.h]:[]).concat(t.match(/.{1,240}(?:[.!?;:,]»?(?=\s|$)|$)/gs)||[t]);let j=0;
-  const go=()=>{if(tok!==RA.tok||RA.ruht)return;if(j>=say.length){RA.i++;raNext();return;}const u=new SpeechSynthesisUtterance(say[j]),v=stimme('de');if(v)u.voice=v;u.lang=v?v.lang:'de-CH';u.onend=u.onerror=()=>{if(tok!==RA.tok)return;j++;go();};synth.speak(u);};go();raDraw();}
+  const t=text(RA.b,x.c,x.v).replace(/JHWH/g,SET.gott),say=(x.h&&cur.lv!==6?[x.h]:[]).concat(t.match(/.{1,240}(?:[.!?;:,]»?(?=\s|$)|$)/gs)||[t]);let j=0;
+  const go=()=>{if(tok!==RA.tok||RA.ruht)return;if(j>=say.length){RA.i++;raNext();return;}const u=new SpeechSynthesisUtterance(say[j]),v=stimme('de');if(v)u.voice=v;u.lang=v?v.lang:'de-CH';u.rate=SET.tempo;u.onend=u.onerror=()=>{if(tok!==RA.tok)return;j++;go();};synth.speak(u);};go();raDraw();}
 function raShow(x){$$('.v.say').forEach(e=>e.classList.remove('say'));if(!x||!RA.an)return;const e=$(`.v[data-r="${RA.b}.${x.c}.${x.v}"]`);if(!e)return;if(cur.lv!==6)e.classList.add('say');const q=e.getBoundingClientRect();if(q.top<70||q.bottom>innerHeight-130)scrollTo({top:scrollY+q.top-innerHeight*.3,behavior:'smooth'});}
 function raPause(){if(!RA.an){raStart();return;}RA.ruht=!RA.ruht;RA.tok++;synth.cancel();if(!RA.ruht)raNext();raDraw();}
 function raStop(){RA.an=false;RA.ruht=false;RA.tok++;if(canSay)synth.cancel();raShow();raDraw();}
@@ -460,8 +518,8 @@ function raDraw(){const e=$('#spieler');e.hidden=!RA.an;const x=RA.L[RA.i];if(RA
 let UT=null;
 function urStop(){if(!UT)return;UT=null;synth.cancel();urKnopf();}
 function urKnopf(){const e=$('[data-do=urton]');if(!e)return;e.classList.toggle('an',!!UT);e.setAttribute('aria-pressed',!!UT);e.setAttribute('aria-label',UT?'Anhalten':'Urtext anhören');e.innerHTML=UT?IC.stopp:IC.ton;}
-function urton(){if(UT){urStop();return;}const he=BOOK[cur.b].i<39,v=stimme(he?'he':'el');if(!v){toast(`Auf diesem Gerät fehlt eine ${he?'hebräische':'griechische'} Stimme`);return;}if(RA.an)raStop();synth.cancel();let t=WU.map(u=>u.o.replace(/[⸀-⸅⟦⟧]/g,'')).join(' ').normalize('NFD');t=he?t.replace(/[\u0591-\u05c7]/g,''):t.replace(/[\u0313\u0314\u0345]/g,'').replace(/[\u0300\u0342]/g,'\u0301').normalize('NFC');
-  const u=UT=new SpeechSynthesisUtterance(t);u.wo=location.hash;u.voice=v;u.lang=v.lang;u.rate=.8;u.onend=u.onerror=()=>{if(UT===u){UT=null;urKnopf();}};synth.speak(u);urKnopf();}
+function urton(){if(UT){urStop();return;}const he=BOOK[cur.b].i<39,schul=SET.aus==='schul',v=stimme(schul?'de':he?'he':'el');if(!v){toast(`Auf diesem Gerät fehlt eine ${he?'hebräische':'griechische'} Stimme`);return;}if(RA.an)raStop();synth.cancel();let t=WU.map(u=>u.o.replace(/[⸀-⸅⟦⟧]/g,'')).join(' ').normalize('NFD');t=schul?WU.map(u=>u.tr).join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,''):he?t.replace(/[\u0591-\u05c7]/g,''):t.replace(/[\u0313\u0314\u0345]/g,'').replace(/[\u0300\u0342]/g,'\u0301').normalize('NFC');
+  const u=UT=new SpeechSynthesisUtterance(t);u.wo=location.hash;u.voice=v;u.lang=v.lang;u.rate=SET.utempo;u.onend=u.onerror=()=>{if(UT===u){UT=null;urKnopf();}};synth.speak(u);urKnopf();}
 addEventListener('pagehide',()=>{if(canSay)synth.cancel();});
 
 // ------------------------------------------------------------------ Seite zeigen
@@ -469,11 +527,12 @@ let zug=0,RT='';   // RT: im Stammbaum hinauf, hinunter oder zur Seite
 const zeitHin=(id,sofort)=>{const e=$('#z-'+id);if(e)scrollTo({top:e.getBoundingClientRect().top+scrollY-120,behavior:sofort?'auto':'smooth'});};
 async function show(first){
   const my=++zug,r=parse(location.hash),old=cur,uebers=sprungText(old,location.hash);if($('#nav').open)$('#nav').close();clearTimeout(hashT);
-  if(r.lv>3&&!(PACK['b/'+r.b]&&PACK['l/de/'+r.b]&&PACK['z/'+r.b])){if(old.b!==r.b||first)$('#main').innerHTML='<p class="tief leise">Text wird geladen …</p>',FLOW='';try{await loadBook(r.b);}catch(e){if(my===zug)$('#main').innerHTML='<p class="tief">Der Text lässt sich gerade nicht laden. <button class="kn2" onclick="location.reload()">Nochmals versuchen</button></p>';return;}if(my!==zug)return;}
+  if(r.lv>3&&!(PACK['b/'+r.b]&&PACK[SL+r.b]&&PACK['z/'+r.b])){if(old.b!==r.b||first)$('#main').innerHTML='<p class="tief leise">Text wird geladen …</p>',FLOW='';try{await loadBook(r.b);}catch(e){if(my===zug)$('#main').innerHTML='<p class="tief">Der Text lässt sich gerade nicht laden. <button class="kn2" onclick="location.reload()">Nochmals versuchen</button></p>';return;}if(my!==zug)return;}
   if(r.z==='menschen'&&['alle','frauen'].includes(r.id)){r.alle=r.id;r.id=undefined;}
-  if(r.z){if(!welt()){if(old===cur)$('#main').innerHTML='<p class="tief leise">Wird geladen …</p>';try{await load('w/welt');}catch(e){if(my===zug)$('#main').innerHTML='<p class="tief">Das lässt sich gerade nicht laden. <button class="kn2" onclick="location.reload()">Nochmals versuchen</button></p>';return;}if(my!==zug)return;}
-    if(r.z==='menschen'&&!welt().p[r.id]||r.z==='orte'&&!welt().o.orte[r.id]||r.z==='zeit'&&!epoche(r.id))r.id=undefined;
-    if(!first&&old.z===r.z&&r.z==='orte'&&$('#karte')){cur=r;ortWahl(r.id===undefined?-1:r.id);chrome();document.title=`${ort(r)} · Atmo Bible`;return;}
+  if(r.z){if(!welt()||r.z==='arbeit'&&!PACK['w/arbeit']){if(old===cur)$('#main').innerHTML='<p class="tief leise">Wird geladen …</p>';try{await Promise.all([load('w/welt'),r.z==='arbeit'&&load('w/arbeit')]);}catch(e){if(my===zug)$('#main').innerHTML='<p class="tief">Das lässt sich gerade nicht laden. <button class="kn2" onclick="location.reload()">Nochmals versuchen</button></p>';return;}if(my!==zug)return;}
+    if(r.z==='menschen'&&!welt().p[r.id]||r.z==='orte'&&r.id!==undefined&&!welt().o.orte[r.id]||r.z==='zeit'&&!epoche(r.id))r.id=undefined;if(r.reise&&!reise(r.reise))r.reise=undefined;
+    if(!first&&old.z===r.z&&r.z==='orte'&&$('#karte')){cur=r;karteStand(r);chrome();document.title=`${ort(r)} · Atmo Bible`;return;}
+    if(!first&&old.z===r.z&&r.z==='menschen'&&!r.alle&&$('.reise')){cur=r;if(r.id)personHin(r.id);else TU.gpzu();chrome();document.title=`${ort(r)} · Atmo Bible`;return;}
     if(!first&&old.z===r.z&&r.z==='zeit'){cur=r;$$('[data-ep]').forEach(a=>a.dataset.ep===r.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));zeitHin(r.id);return;}}
   if(old.lv===4&&r.lv===4&&FLOW===r.b){clearSel();cur={...r};jump(r.c,r.v);if(RA.an&&RA.b!==r.b)raStop();return;}
   const paint=()=>{urStop();clearSel();cur=r;W.dataset.lv=r.lv;W.classList.remove('ruhig');FLOW='';if(RA.an&&(r.lv<4||r.b!==RA.b))raStop();
@@ -491,8 +550,28 @@ let lastY=0,tick=false;
 addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;const d=scrollY-lastY;if(Math.abs(d)>6){if(performance.now()>halt)W.classList.toggle('ruhig',cur.lv===4&&d>0&&scrollY>80&&!SEL&&!ctxOn());lastY=scrollY;}track();reiseFolgt();});},{passive:true});
 let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth===rw)return;rw=innerWidth;const p=pos&&{...pos};W.classList.toggle('hatctx',ctxOn());drawCtx();chrome();if(cur.lv===4&&p)jump(p.c,p.v);placeStifte();});
 
+// ------------------------------------------------------------------ Auswahlfeld mit Tippsuche, überall dasselbe. Auf Geräten mit Finger das Rad des Systems: grösser und vertraut.
+const stimmWahl=l=>v=>{SET.stimme={...SET.stimme,[l]:v};mem.set('ansicht',SET);};
+const WAHL={'st-de':stimmWahl('de'),'st-el':stimmWahl('el'),'st-he':stimmWahl('he'),karte:v=>{if(v.startsWith('r:'))location.hash='#/orte/reise/'+v.slice(2);else{const b=v.slice(2);if(cur.reise||cur.id!==undefined){history.pushState(null,'','#/orte');cur={lv:0,z:'orte'};K.r=null;ortWahl(-1,true);chrome();}karteBuch(b);if(!b)karteAuf(...GEBIET.alles);$('#kwahl').innerHTML=karteAuswahl();}}};
+const FINGER=matchMedia('(pointer:coarse)');
+function wahlHtml(id,name,gruppen,wert){const an=gruppen.flatMap(g=>g[1]).find(o=>String(o[0])===String(wert))||gruppen[0][1][0],o=x=>`<option value="${esc(x[0])}"${x===an?' selected':''}>${esc(x[1])}</option>`;
+  if(FINGER.matches)return `<label class="wf" data-wf="${id}"><span class="weg">${esc(name)}</span><select>${gruppen.map(([g,L])=>g?`<optgroup label="${esc(g)}">${L.map(o).join('')}</optgroup>`:L.map(o).join('')).join('')}</select>${IC_AB}</label>`;
+  return `<div class="wf" data-wf="${id}"><button type="button" class="wfk" aria-haspopup="listbox" aria-expanded="false" aria-label="${esc(name)}: ${esc(an[1])}"><span>${esc(an[1])}</span>${IC_AB}</button><div class="wfp" hidden><input type="text" role="combobox" aria-expanded="true" aria-controls="wfl-${id}" aria-autocomplete="list" aria-label="${esc(name)}, tippen zum Suchen" placeholder="Tippen zum Suchen" autocomplete="off" spellcheck="false"><div class="wfl" role="listbox" id="wfl-${id}" aria-label="${esc(name)}">${gruppen.map(([g,L],j)=>`<div role="group"${g?` aria-label="${esc(g)}"`:''}>${g?`<small>${esc(g)}</small>`:''}${L.map((x,i)=>`<div role="option" id="wfo-${id}-${j}-${i}" data-v="${esc(x[0])}" aria-selected="${x===an}">${esc(x[1])}</div>`).join('')}</div>`).join('')}<p class="leise" hidden>Nichts gefunden</p></div></div></div>`;}
+const IC_AB='<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10l5 5 5-5"/></svg>';
+function wfZu(fokus){$$('.wfp:not([hidden])').forEach(p=>{p.hidden=true;const k=p.previousElementSibling;k.setAttribute('aria-expanded','false');if(fokus)k.focus();});}
+function wfAuf(w,z=''){const p=$('.wfp',w),war=p.hidden;wfZu();if(!war)return;p.hidden=false;$('.wfk',w).setAttribute('aria-expanded','true');const i=$('input',p);i.value=z;wfFilter(i);if(!z)wfAn(p,$('[aria-selected=true]',p));i.focus({preventScroll:true});}
+const wfOff=p=>$$('[role=option]',p).filter(o=>!o.hidden);
+function wfAn(p,o){$$('.an',p).forEach(x=>x.classList.remove('an'));const i=$('input',p);if(!o){i.removeAttribute('aria-activedescendant');return;}o.classList.add('an');i.setAttribute('aria-activedescendant',o.id);const l=$('.wfl',p),r=o.offsetTop;if(r<l.scrollTop+34||r+o.offsetHeight>l.scrollTop+l.clientHeight)l.scrollTop=r-l.clientHeight/2;}
+function wfFilter(i){const p=i.closest('.wfp'),f=fold(i.value.trim());$$('[role=group]',p).forEach(g=>{let n=0;$$('[role=option]',g).forEach(o=>{const t=fold(o.textContent);o.hidden=!!f&&!t.includes(f);n+=!o.hidden;});g.hidden=!n;});const L=wfOff(p);$('.wfl>p',p).hidden=!!L.length;wfAn(p,L.find(o=>fold(o.textContent).startsWith(f))||L[0]);}
+function wfNimm(o){const w=o.closest('.wf');$$('[aria-selected=true]',w).forEach(x=>x.setAttribute('aria-selected','false'));o.setAttribute('aria-selected','true');$('.wfk span',w).textContent=o.textContent;$('.wfk',w).setAttribute('aria-label',$('.wfl',w).getAttribute('aria-label')+': '+o.textContent);const id=w.dataset.wf;wfZu(true);WAHL[id](o.dataset.v);}
+function wfTaste(e){const w=e.target.closest('.wf'),p=$('.wfp',w),k=e.key;if(!p||e.metaKey||e.ctrlKey||e.altKey)return false;
+  if(p.hidden){if(k==='ArrowDown'||k==='ArrowUp'){e.preventDefault();wfAuf(w);return true;}if(k.length===1&&/[\p{L}\d]/u.test(k)){e.preventDefault();wfAuf(w,k);return true;}return false;}
+  if(k==='Escape'){e.preventDefault();e.stopPropagation();wfZu(true);return true;}if(k==='Tab'){wfZu();return true;}
+  const L=wfOff(p),i=L.findIndex(o=>o.classList.contains('an')),n={ArrowDown:i+1,ArrowUp:i-1,PageDown:i+8,PageUp:i-8}[k];if(n!==undefined){e.preventDefault();wfAn(p,L[Math.max(0,Math.min(L.length-1,n))]);return true;}
+  if(k==='Enter'){e.preventDefault();if(L[i])wfNimm(L[i]);}return true;}
+
 // ------------------------------------------------------------------ Bedienung
-const TU={fahrt:()=>fahrt(!R.fahrt),heute:heuteUm,gpauf:()=>{if(wide.matches)return;R.offen?TU.gpzu():gpZeig(R.id,true);},gpzu:()=>{R.offen=false;R.fest=0;$('#gp').classList.remove('offen');reiseFolgt();},tasten:drawTasten,tastenzu:()=>$('#tasten').close(),nav:openNav,navzu:()=>$('#nav').close(),buecher:()=>{$('#nav').dataset.stufe='buch';},aa:()=>{drawAa();$('#aa').showModal();},kontext:()=>setCtx(!ctxOn()),griff:()=>setBlatt(blatt==='halb'?'voll':'halb'),vor:raPause,vorzu:raStop,selweg:clearSel,notiz:()=>openNote(),gross:openGross,urton,sichern,einlesen,versmarke:()=>toggleVerse(`${cur.b}.${cur.c}.${cur.v}`)};
+const TU={fahrt:()=>fahrt(!R.fahrt),heute:heuteUm,gpauf:()=>{if(wide.matches)return;R.offen?TU.gpzu():location.hash='#/menschen/'+R.id;},gpzu:()=>{R.offen=false;R.fest=0;personFrei();$('#gp').classList.remove('offen');$('.zweig')?.remove();reiseFolgt();},tasten:drawTasten,tastenzu:()=>$('#tasten').close(),nav:openNav,navzu:()=>$('#nav').close(),buecher:()=>{$('#nav').dataset.stufe='buch';},aazu:()=>$('#aa').close(),aa:()=>{drawAa();$('#aa').showModal();},kontext:()=>setCtx(!ctxOn()),griff:()=>setBlatt(blatt==='halb'?'voll':'halb'),vor:raPause,vorzu:raStop,selweg:clearSel,notiz:()=>openNote(),gross:openGross,urton,sichern,einlesen,versmarke:()=>toggleVerse(`${cur.b}.${cur.c}.${cur.v}`)};
 let langT=0;
 document.addEventListener('pointerdown',e=>{if(e.target.closest('.stifte'))e.preventDefault();});   // die Textauswahl bleibt, wenn man zum Stift greift
 document.addEventListener('mousedown',e=>{if(e.target.closest('.stifte'))e.preventDefault();});
@@ -503,9 +582,11 @@ document.addEventListener('click',e=>{const t=e.target,q=s=>t.closest(s);let x;
   if(x=q('[data-auf]')){const s=getSelection();if(!s||s.isCollapsed)aufbauAuf(x.dataset.auf);return;}
   if(x=q('[data-notiz]')){openNote(x.dataset.notiz);return;}
   if(x=q('[data-film]')){film(x);return;}
-  if(x=q('[data-tab]')){CTX.tab=x.dataset.tab;mem.set('kontext',CTX);$('#ctx').dataset.k='';drawCtx();if(!wide.matches&&blatt==='klein')setBlatt('halb');chrome();return;}
+  if(x=q('[data-tab]')){CTX.tab=x.dataset.tab;mem.set('kontext',CTX);if(!ctxOn()||!q('#ctx')){setCtx(true,CTX.tab);return;}$('#ctx').dataset.k='';drawCtx();if(!wide.matches&&blatt==='klein')setBlatt('halb');chrome();return;}
   if(x=q('[data-kz],[data-kg]')){x.dataset.kz?karteZoom(x.dataset.kz==='+'?1.7:1/1.7):karteAuf(...GEBIET[x.dataset.kg]);return;}
-  if((x=q('[data-gm]'))&&!e.metaKey&&!e.ctrlKey){e.preventDefault();fahrt(false);gpWahl(x.dataset.gm,x);return;}
+  if(!q('.wf'))wfZu();
+  if(x=q('.wfk')){wfAuf(x.closest('.wf'));return;}if(x=q('.wfl [role=option]')){wfNimm(x);return;}
+  if((x=q('[data-gm]'))&&$('.reise')&&x.dataset.gm===cur.id&&!e.metaKey&&!e.ctrlKey){e.preventDefault();personHin(cur.id);return;}
   if((x=q('[data-lz]'))&&!e.metaKey&&!e.ctrlKey){if($('.reise')){e.preventDefault();fahrt(false);reiseHin(x.dataset.lz);}else R.ziel=x.dataset.lz;return;}
   if(x=q('[data-spur-w]')){R.spur=x.dataset.spurW;R.fest=0;reiseFolgt();return;}
   if(x=q('[data-rt]'))RT=x.dataset.rt;
@@ -517,7 +598,9 @@ document.addEventListener('click',e=>{const t=e.target,q=s=>t.closest(s);let x;
   if(x=q('[data-filter]')){noteF=noteF===+x.dataset.filter?'':+x.dataset.filter;drawCtx();return;}
   if(x=q('[data-zu]')){const p=pt(x.dataset.zu);if(!wide.matches)setCtx(false);location.hash=url.les(p.b,p.c,p.v);if(cur.lv===4&&cur.b===p.b)jump(p.c,p.v);return;}
   if(x=q('[data-nkf],[data-nkweg]')){const id=q('.nk').dataset.nk,k=MARKS.find(k=>k.id===id);if(x.dataset.nkf!=null)k.f=k.f===+x.dataset.nkf?'':+x.dataset.nkf;else{if(k.n&&!confirm('Markierung und Notiz entfernen?'))return;MARKS=MARKS.filter(y=>y!==k);}saveMarks();redraw(k.p.map(p=>p.r));return;}
+  if(x=q('[data-ein]')){const [k,v]=x.dataset.ein.split(':');SET[k]=isNaN(v)?v:+v;mem.set('ansicht',SET);if(k==='spr'){location.reload();return;}drawAa();if(k!=='spr')$(`#aa [data-ein="${x.dataset.ein}"]`).focus();return;}if(x=q('[data-probe]')){const l=x.dataset.probe,v=stimme(l);if(!v){toast('Auf diesem Gerät fehlt die Stimme');return;}raStop();const u=new SpeechSynthesisUtterance(l==='de'?`Am Anfang schuf Gott Himmel und Erde. ${SET.gott} ist mein Hirte.`:l==='el'?'Πάτερ ημών ο εν τοις ουρανοίς':'בראשית ברא אלהים');u.voice=v;u.lang=v.lang;u.rate=l==='de'?SET.tempo:SET.utempo;synth.speak(u);return;}
   if(x=q('[data-fs],[data-theme]')){if(x.closest('#aa')){const a=anchor();if(x.dataset.fs)SET.fs=+x.dataset.fs;else SET.theme=x.dataset.theme;mem.set('ansicht',SET);applySet();drawAa();a&&a();return;}}
+  if(q('#aa a')){$('#aa').close();return;}
   if(q('a')&&q('#nav')){const h=q('a').getAttribute('href');$('#nav').close();if(h===location.hash)show();return;}
   if((x=q('.v'))&&cur.lv<6&&!q('a')){const s=getSelection();if(s&&!s.isCollapsed)return;if(SEL&&!SEL.ganz){clearSel();return;}
     // ein Tipp taucht in den Vers ein; markiert wird über die Verszahl, bei offenen Notizen oder wenn schon Verse gewählt sind
@@ -529,8 +612,8 @@ document.addEventListener('selectionchange',()=>{clearTimeout(langT);langT=setTi
 document.addEventListener('input',e=>{const t=e.target;
   if(t.closest('.nk')){const k=MARKS.find(k=>k.id===t.closest('.nk').dataset.nk);if(!k)return;const war=!!k.n;k.n=t.value;k.z=Date.now();saveMarks();if(war!==!!k.n){MV=byVerse();for(const p of k.p){const v=$(`.v[data-r="${p.r}"] .t`),q=pt(p.r);if(v&&cur.lv<6)v.innerHTML=verseInner(p.r,text(q.b,q.c,q.v));}}}
   else if(t.dataset.sn){STIFTE[t.dataset.sn].n=t.value;mem.set('stifte',STIFTE);}else if(t.dataset.san){STIFTE[t.dataset.san].an=t.checked;mem.set('stifte',STIFTE);t.closest('li').classList.toggle('aus',!t.checked);}
-  else if(t.dataset.set){const a=anchor();SET[t.dataset.set]=t.checked;mem.set('ansicht',SET);applySet();a&&a();}else if(t.dataset.mf!=null)filterMenschen(t.value);else if(t.closest('#nav'))suche(t.value);});
-document.addEventListener('change',e=>{if(e.target.dataset.kb!=null)karteBuch(e.target.value);});
+  else if(t.dataset.set){const a=anchor();SET[t.dataset.set]=t.checked;mem.set('ansicht',SET);applySet();if(t.dataset.set==='apps')drawCtx();a&&a();}else if(t.closest('.wfp'))wfFilter(t);else if(t.dataset.mf!=null)filterMenschen(t.value);else if(t.closest('#nav'))suche(t.value);});
+document.addEventListener('change',e=>{const f=e.target.closest('select')&&e.target.closest('.wf');if(f)WAHL[f.dataset.wf](e.target.value);});
 document.addEventListener('toggle',e=>{if(e.target.classList&&e.target.classList.contains('farben'))farbenOffen=e.target.open;},true);
 document.addEventListener('submit',e=>{if(!e.target.closest('#nav'))return;e.preventDefault();const a=$('#nav .tr a');if(a)a.click();});
 // Tasten: übliche Kürzel zuerst. Cmd/Ctrl+F bleibt die Suche des Browsers im Text, Cmd/Ctrl+K sucht in der ganzen Bibel.
@@ -538,6 +621,7 @@ const TASTEN=()=>[['Überall',[[[CMD+'K','/'],'Suchen: Stelle, Wort, Mensch oder
 function drawTasten(){$('#aa').close();const d=$('#tasten');d.innerHTML=`<div class="tkopf"><h2 tabindex="-1" autofocus>Tastenkürzel</h2><button class="ib" data-do="tastenzu" aria-label="Schliessen">${IC.zu}</button></div>${TASTEN().map(([h,L])=>`<h3>${h}</h3><dl>${L.map(([k,t])=>`<div><dt>${t}</dt><dd>${k.map(x=>`<kbd>${esc(x)}</kbd>`).join(' ')}</dd></div>`).join('')}</dl>`).join('')}`;if(!d.open)d.showModal();}
 function tiefer(){const N=stufen(cur),i=N.findIndex((x,i)=>x&&x[0]&&(cur.z?i>0:i>cur.lv));if(i>0)location.hash=N[i][0];}
 document.addEventListener('keydown',e=>{const k=e.key.length===1?e.key.toLowerCase():e.key;
+  if(e.target.closest&&e.target.closest('.wf')&&wfTaste(e))return;
   if((e.metaKey||e.ctrlKey)&&!e.altKey&&!e.shiftKey&&k==='k'){e.preventDefault();const o=$('dialog[open]');if(o)o.close();if(!o||o.id!=='nav'){openNav();$('#nav input').focus();}return;}
   if($('#nav').open&&(k==='ArrowDown'||k==='ArrowUp')){const L=$$('#nav .tr a');if(!L.length)return;e.preventDefault();const i=L.indexOf(document.activeElement)+(k==='ArrowDown'?1:-1);i<0?$('#nav input').focus():L[Math.min(i,L.length-1)].focus();return;}
   if(e.target.matches('input,textarea,select')||$('dialog[open]')||e.metaKey||e.ctrlKey)return;
@@ -577,4 +661,4 @@ for(const n of ['wheel','touchstart','keydown'])addEventListener(n,e=>{if(R.fahr
 let T0=null;   // Vers: seitwärts wischen blättert
 document.addEventListener('touchstart',e=>{T0=e.touches.length===1&&(cur.lv>4||cur.z==='menschen'&&cur.id&&!e.target.closest('.meilen'))&&!SEL&&e.target.closest('main')?[e.touches[0].clientX,e.touches[0].clientY]:null;},{passive:true});
 document.addEventListener('touchend',e=>{if(!T0)return;const x=e.changedTouches[0].clientX-T0[0],y=e.changedTouches[0].clientY-T0[1];T0=null;if(Math.abs(x)<70||Math.abs(x)<2*Math.abs(y)||!(getSelection()||{isCollapsed:true}).isCollapsed)return;const n=neighbours(cur)[x<0?1:0];if(n)location.hash=n.h;},{passive:true});
-show(true);
+sprache().then(()=>show(true));

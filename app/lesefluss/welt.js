@@ -44,11 +44,11 @@ function verweiseVon(s,k,max=10){
   for(const x of [...X.values()].sort((a,b)=>(k?0:les(b)-les(a))||b.n-a.n)){const q=zahl(x.r);if(belegt.some(e=>e[0]===q[0]&&e[1]<=q[2]&&q[1]<=e[2]))continue;belegt.push(q);L.push(x);if(L.length>=(k?12:max))break;}
   return [rel,L];
 }
-function stelleText(r){const [a,z]=r.split('-'),p=pt(a),q=pt(z||a);if(!p.v||!PACK['l/de/'+p.b])return '';let t='',c=p.c,v=p.v;
+function stelleText(r){const [a,z]=r.split('-'),p=pt(a),q=pt(z||a);if(!p.v||!PACK[SL+p.b])return '';let t='',c=p.c,v=p.v;
   for(let i=0;i<4&&(c<q.c||c===q.c&&v<=q.v);i++){t+=(t?' ':'')+text(p.b,c,v);if(++v>BOOK[p.b].verses_per_chapter[c-1]){c++;v=1;}}return t.length>210?t.slice(0,t.lastIndexOf(' ',200))+' …':t;}
 function verweiseHtml(s,k){
-  const [rel,xr]=verweiseVon(s,k),da=x=>{const p=pt(x.r.split('-')[0]);return BOOK[p.b]&&hasText(p.b,p.c||null);},fehlt=new Set([...rel,...xr,...(k?verweiseVon(s,null,40)[1]:[])].filter(da).map(x=>x.r.slice(0,3)).filter(b=>!PACK['l/de/'+b]));
-  if(fehlt.size){const key=$('#ctx').dataset.soll;Promise.allSettled([...fehlt].map(b=>load('l/de/'+b))).then(r=>{if(r.some(x=>x.status==='fulfilled')&&$('#ctx').dataset.k===key)drawCtx();});}
+  const [rel,xr]=verweiseVon(s,k),da=x=>{const p=pt(x.r.split('-')[0]);return BOOK[p.b]&&hasText(p.b,p.c||null);},fehlt=new Set([...rel,...xr,...(k?verweiseVon(s,null,40)[1]:[])].filter(da).map(x=>x.r.slice(0,3)).filter(b=>!PACK[SL+b]));
+  if(fehlt.size){const key=$('#ctx').dataset.soll;Promise.allSettled([...fehlt].map(b=>load(SL+b))).then(r=>{if(r.some(x=>x.status==='fulfilled')&&$('#ctx').dataset.k===key)drawCtx();});}
   const zeile=x=>`<a class="vw" href="${refHref(x.r)}"><b>${esc(refText(x.r))}</b>${x.a?`<small>${esc(x.a)}</small>`:''}<span>${esc(stelleText(x.r))}</span></a>`;
   const ohne=[...rel,...xr].filter(x=>!da(x)),schon=new Set([...rel,...xr].map(x=>x.r)),nah=k?verweiseVon(s,null,40)[1].filter(x=>da(x)&&!schon.has(x.r)).slice(0,6):[];
   return `<div class="st">${teil('Parallelen und Zitate',rel.filter(da).map(zeile).join(''))}${teil('Querverweise',xr.filter(da).map(zeile).join(''))}`+
@@ -59,7 +59,8 @@ function verweiseHtml(s,k){
 // ------------------------------------------------------------------ Karte: ein Ausschnitt der Grundkarte, Punkte darüber
 const kx=i=>{const o=welt().o,p=o.orte[i];return [(p[1]-o.lon0)*o.kx,(o.la1-p[2])*o.s];};
 const ortName=(i,b,c)=>((welt().o.namen||{})[`${b}.${c}`]||{})[i]||welt().o.orte[i][0];
-const karteSvg=(x,y,w,h)=>welt().o.svg.replace(/viewBox="[^"]*" width="[^"]*" height="[^"]*"/,`viewBox="${x} ${y} ${w} ${h}"`);
+const karteSvg=(x,y,w,h,mehr='')=>{const o=welt().o,alle=o.alle||(o.alle=o.land.map(l=>l[1]).join(''));   // Küste unter dem Land, darauf (nur auf der grossen Karte) jedes Land für sich
+  return `<svg viewBox="${x} ${y} ${w} ${h}" preserveAspectRatio="xMidYMid meet" aria-hidden="true" focusable="false"><path class="ku" d="${alle}"/>${mehr?`<g class="ls">${o.land.map((l,i)=>`<path data-l="${i}" d="${l[1]}"/>`).join('')}</g>`:`<path class="lf" d="${alle}"/>`}<path class="fl" d="${o.fl}"/><path class="se" d="${o.see}"/>${mehr}</svg>`;};
 function karteKlein(L,jetzt){   // Orte des Abschnitts; die des Verses sind gefüllt
   const o=welt().o,In=L.filter(i=>{const [x,y]=kx(i);return x>0&&y>0&&x<o.w&&y<o.h;}),Q=In.map(kx);if(!Q.length)return `<p>${L.map(i=>esc(o.orte[i][0])).join(', ')}</p>`;
   const X=Q.map(q=>q[0]),Y=Q.map(q=>q[1]),A=1.45,cx=(Math.min(...X)+Math.max(...X))/2,cy=(Math.min(...Y)+Math.max(...Y))/2;let w=Math.max((Math.max(...X)-Math.min(...X))*1.5,(Math.max(...Y)-Math.min(...Y))*1.5*A,130),h=w/A;
@@ -81,23 +82,6 @@ const nachfahren=(id,s=new Set())=>{for(const k of kinderVon(id))if(!s.has(k)){s
 let ENTDECKT=null;const entdeckt=()=>ENTDECKT||(ENTDECKT=new Set(mem.get('entdeckt',[])));
 const stern='<i class="ln" title="In der Linie zu Jesus"></i>';
 function karteMensch(id,rolle,pfeil,extra=''){const p=mensch(id);return `<a class="mc${entdeckt().has(id)?' da':''}" href="#/menschen/${id}"${rolle==='kind'?' data-rt="tief"':rolle?' data-rt="hoch"':' data-rt="seit"'}>${extra?`<small>${extra}</small>`:''}<b>${linie().has(id)?stern:''}${esc(p.n)}</b>${pfeil?`<span>${pfeil}</span>`:''}</a>`;}
-function meilen(id){const auf=id&&linie().has(id);let vor=-1;if(auf){const N=nachfahren(id);vor=MEILE.findIndex(m=>m===id);if(vor<0)vor=MEILE.findIndex(m=>N.has(m))-.5;}
-  return `<nav class="meilen" aria-label="Linie von Adam zu Jesus">${MEILE.map((m,i)=>`${i&&vor===i-.5?`<b class="du" aria-hidden="true"></b>`:''}<a href="#/menschen/${m}"${m===id?' aria-current="true"':''} class="${vor>=i?'hinter':''}"><i></i>${esc(mensch(m).n)}</a>`).join('')}</nav>${auf?`<p class="inreise"><a class="kn2" href="#/menschen" data-lz="${id}">In der Reise zeigen</a></p>`:''}`;}
-function menschHtml(id){
-  const p=mensch(id),W=welt().p,F=familie(id),e=p.e&&epoche(p.e);if(!entdeckt().has(id)){entdeckt().add(id);mem.set('entdeckt',[...entdeckt()]);}
-  const davor=x=>{const v=W[x].v[0];return v?`und davor ${esc(W[v[0]].n)}`:'';},q={Mt:'Vater nach Matthäus',Lk:'Vater nach Lukas'};
-  const eltern=[...p.v.map(([v,s])=>karteMensch(v,'eltern',davor(v),q[s]||(s?`Vater, ${esc(s)}`:'Vater'))),...(p.m?[karteMensch(p.m,'eltern',davor(p.m),'Mutter')]:[])];
-  const unten=k=>{const n=kinderVon(k).length;return n?`${n} ${n>1?'Kinder':'Kind'}`:'';},gr=new Map();
-  for(const k of F.k){const v=W[k],a=v.m&&v.m!==id?v.m:v.v.length&&v.v[0][0]!==id&&p.g==='w'?v.v[0][0]:'';gr.has(a)?gr.get(a).push(k):gr.set(a,[k]);}
-  const o=welt().o.orte[p.o],kb=Object.entries(p.k||{}),nN=nachfahren(id).size;
-  return `<div class="stamm">${meilen(id)}`+
-    (eltern.length?`<div class="reihe">${eltern.join('')}</div><div class="ast" aria-hidden="true"></div>`:F.some?'<p class="rand">Eltern nicht genannt</p>':'')+
-    `<article class="mitte"><p class="eb">${e?`<a href="#/zeit/${e.id}">${esc(e.kurz)}</a> · ${jahre(e)}`:''}${o?` · <a href="#/orte/${p.o}">${esc(o[0])}</a>`:''}</p><h1>${linie().has(id)?stern:''}${esc(p.n)}</h1><p class="satz">${rich(p.t)}</p>`+
-      (p.p.length?`<p class="neben"><small>${p.g==='w'?(p.p.length>1?'Männer':'Mann'):(p.p.length>1?'Frauen':'Frau')}</small>${p.p.map(x=>`<a href="#/menschen/${x}" data-rt="seit">${esc(W[x].n)}</a>`).join('')}</p>`:'')+
-      (F.g.length?`<p class="neben"><small>Geschwister</small>${F.g.map(x=>`<a href="#/menschen/${x}" data-rt="seit">${linie().has(x)?stern:''}${esc(W[x].n)}</a>`).join('')}</p>`:'')+
-      (kb.length?`<p class="neben"><small>Lesen</small>${kb.map(([b,[n,r]])=>`<a href="${refHref(r[0])}">${esc(refText(r[0]))}${n>1?` <i>+${n-1}</i>`:''}</a>`).join('')}</p>`:p.r?`<p class="neben"><small>Zuerst genannt</small>${rich(`[[${p.r}]]`)}</p>`:'')+'</article>'+
-    (F.k.length?`<div class="ast" aria-hidden="true"></div>${[...gr].map(([a,L])=>`<div class="kg2">${gr.size>1||a?`<p class="rand">${a?`mit ${esc(W[a].n)}`:gr.size>1?'Mutter nicht genannt':''}</p>`:''}<div class="reihe">${L.map(k=>karteMensch(k,'kind',unten(k))).join('')}</div></div>`).join('')}${nN>F.k.length?`<p class="rand">${nN} Nachkommen in diesem Stammbaum</p>`:''}`:F.some?'<p class="rand">Keine Kinder genannt</p>':'')+'</div>';
-}
 // Die Reise: von Adam bis Jesus durchscrollen. Zwischen David und Josef nennen Matthäus und Lukas verschiedene Vorfahren; dort laufen zwei Spuren.
 const FEHLT_MT=['ahasja','joasch','amazja','jojakim'],R={id:'',spur:'mt',fest:0,y:0,offen:false,fahrt:0,ziel:''};
 function kette(von,bis,q){const L=[bis];while(L[L.length-1]!==von){const v=mensch(L[L.length-1]).v;L.push((v.find(x=>x[1]===q)||v[0])[0]);}return L.reverse();}
@@ -109,14 +93,14 @@ function paar(id){const p=mensch(id),M=new Set(kinderVon(id).filter(x=>linie().h
   return L.length?`<p class="gm">mit ${L.map(x=>`<a href="#/menschen/${x}" data-gm="${x}"${M.has(x)?' class="mu"':''}>${esc(mensch(x).n)}</a>`).join(' ')}</p>`:'';}
 const neben=id=>familie(id).g.filter(x=>!linie().has(x));   // alle Geschwister, keines hinter einer Zahl versteckt
 // Jede Linie heisst «Kind von»: Äste gehen vom Stamm aus, also von den Eltern. Ohne Karte in der Mitte läuft der Stamm weiter.
-function aeste(S,m,karte=''){const W=welt().p,h=Math.ceil(S.length/2),chip=x=>gmChip(x,W[x].m&&W[x].m!==m?`<small>von ${esc(W[W[x].m].n)}</small>`:'');
+function aeste(S,m,karte=''){const W=welt().p,h=Math.ceil(S.length/2),chip=x=>gmChip(x,W[x].m&&W[x].m!==m?` <small>von ${esc(W[W[x].m].n)}</small>`:'');
   return `<div class="gr li${S.length>h?' re':''}${karte?'':' leer'}"><p class="gg li">${S.slice(0,h).map(chip).join('')}</p><div class="mi">${karte}</div><p class="gg re">${S.slice(h).map(chip).join('')}</p></div>`;}
 function elternText(id,v,S){const p=mensch(id),W=welt().p;return `${id==='jesus'?'Familie':'Kinder'} von ${esc(und([W[v].n,...(p.m&&S.every(x=>W[x].m===p.m)?[W[p.m].n]:[])]))}`;}
 function station(id,spur,erste){const p=mensch(id),W=welt().p,klein=/^(In der Linie|Nur (im|bei))/.test(p.t)&&!p.p.length,S=erste?[]:neben(id),f=spur==='mt'&&FEHLT_MT.includes(id),v=p.v.length?(p.v.find(x=>x[1]===(spur==='mt'?'Mt':'Lk'))||p.v[0])[0]:'',zwei=!spur&&p.v.length>1;
   const karte=`<div class="paar"><a class="gn" href="#/menschen/${id}" data-gm="${id}"><b>${esc(p.n)}</b>${f?'<small>lässt Matthäus aus</small>':''}</a>${paar(id)}${erste?`<button class="gh" data-spur-w="${spur}">Linie bei ${spur==='mt'?'Matthäus':'Lukas'}</button>`:''}</div>`;
   const eltern=zwei?`<p class="gv">Nach Matthäus Sohn von ${esc(W[p.v.find(x=>x[1]==='Mt')[0]].n.replace(/ \(.*/,''))}, nach Lukas von ${esc(W[p.v.find(x=>x[1]==='Lk')[0]].n.replace(/ \(.*/,''))}</p>`:S.length&&v?`<p class="gv">${elternText(id,v,S)}${id==='jesus'?`<small>Maria hat Jesus geboren (${rich('[[MAT.1.16]]')}), Josef galt als sein Vater (${rich('[[LUK.3.23]]')}).</small>`:''}</p>`:'';
   return `<li class="gs${klein&&!erste?' klein':''}${f?' fehlt':''}" data-g="${id}"${spur?` data-spur="${spur}"`:''}>${eltern}${!S.length?karte:spur?aeste(S,p.m)+karte:aeste(S,p.m,karte)}</li>`;}
-function strang(L){let e='';return `<ol class="gl">${L.map(id=>{const z=mensch(id).e,k=z&&z!==e?`<li class="ge"><a href="#/zeit/${z}">${esc(epoche(z).kurz)}</a></li>`:'';e=z||e;return k+station(id);}).join('')}</ol>`;}
+function strang(L){let e='';return `<ol class="gl">${L.map(id=>{const z=mensch(id).e,k=z&&z!==e?`<li class="ge" data-e="${z}"><a href="#/zeit/${z}">${esc(epoche(z).kurz)}</a></li>`:'';e=z||e;return k+station(id);}).join('')}</ol>`;}
 const gabel=(a,z)=>`<svg class="gy" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path class="mt" d="${a}"/><path class="lk" d="${z}"/></svg>`;
 // Zwei Listen: Zuerst alle Kinder, dann je Liste das Kind, über das sie weitergeht. Die Evangelisten sind Beschriftung, nie eine Station.
 function spuren(a,z,text){const L=['mt','lk'].map(s=>[s,strecke(a,z,s==='mt'?'Mt':'Lk')]),S=neben(L[0][1][0]),zahl=s=>L.find(x=>x[0]===s)[1].filter(x=>s==='lk'||!FEHLT_MT.includes(x)).length;
@@ -133,31 +117,46 @@ const MTF=['tamar','rahab','rut','batseba','maria'];
 function frauenHtml(){const W=welt().p,A=Object.keys(W).filter(x=>W[x].g==='w'),z=x=>`<a class="vw fr" href="#/menschen/${x}"><b>${linie().has(x)?stern:''}${esc(W[x].n)}</b><span>${esc(plain(W[x].t))}</span></a>`;
   return kopfMenschen('frauen')+`<section class="gruppe"><h2>Fünf Frauen im Stammbaum Jesu</h2><p class="satz">Matthäus zählt Väter und Söhne auf. Fünfmal nennt er auch eine Frau (${rich('[[MAT.1.3]]')}, ${rich('[[MAT.1.5]]')}, ${rich('[[MAT.1.6]]')}, ${rich('[[MAT.1.16]]')}).</p><div class="frs">${MTF.map(z).join('')}</div></section>`+
     welt().z.map(e=>{const L=A.filter(x=>W[x].e===e.id&&!MTF.includes(x));return L.length?`<section class="gruppe"><h2><a href="#/zeit/${e.id}">${esc(e.kurz)} ›</a></h2><div class="frs">${L.map(z).join('')}</div></section>`:'';}).join('')+`<p class="leise" style="margin-top:36px">${A.length} Frauen, eine Auswahl. Viele weitere bleiben in der Bibel ohne Namen. Entwurf, fachlich noch nicht geprüft.</p>`;}
-function gpHtml(id){const p=mensch(id),W=welt().p,F=familie(id),e=p.e&&epoche(p.e),q={Mt:' (Matthäus)',Lk:' (Lukas)'},kb=Object.values(p.k||{}).map(x=>x[1][0]).slice(0,3),z=(h,L,c='')=>L.length?`<p class="neben ${c}"><small>${h}</small>${L.join('')}</p>`:'';
+// Die Tafel sagt alles über einen Menschen; eine eigene Seite daneben gibt es nicht. Kopf fest, darunter der Text zum Scrollen.
+function gpHtml(id){const p=mensch(id),W=welt().p,F=familie(id),e=p.e&&epoche(p.e),q={Mt:' (Matthäus)',Lk:' (Lukas)'},kb=Object.values(p.k||{}),o=welt().o.orte[p.o],nN=nachfahren(id).size,rs=reisenVon(id),z=(h,L,c='')=>L.length?`<p class="neben ${c}"><small>${h}</small>${L.join('')}</p>`:'';
   return `<div class="gk"><button class="gkt" data-do="gpauf" aria-expanded="${R.offen}"><small>${e?esc(e.kurz):'&nbsp;'}</small><b>${linie().has(id)?stern:''}${esc(p.n)}</b><span>${esc(plain(p.t))}</span></button><button class="ib" data-do="fahrt" aria-label="${R.fahrt?'Fahrt anhalten':'Fahrt starten'}" ${tip(R.fahrt?'Anhalten':'Von selbst weiterfahren')}>${R.fahrt?IC.pause:IC.spiel}</button><button class="ib gpz" data-do="gpzu" aria-label="Zuklappen">${IC.zu}</button></div>`+
-    `<div class="gi"><p class="satz">${rich(p.t)}</p>${z('Eltern',[...p.v.map(([v,s])=>gmChip(v,q[s]||(s?` (${esc(s)})`:''))),...(p.m?[gmChip(p.m)]:[])])}${z(p.g==='w'?(p.p.length>1?'Männer':'Mann'):(p.p.length>1?'Frauen':'Frau'),p.p.map(x=>gmChip(x)))}${z('Kinder',F.k.map(x=>{const n=kinderVon(x).length;return gmChip(x,n&&!linie().has(x)?` <i>+${n}</i>`:'');}),'kd')}${z('Geschwister',F.g.map(x=>gmChip(x)))}`+
-      `${kb.length?`<p class="neben"><small>Lesen</small>${kb.map(r=>`<a href="${refHref(r)}">${esc(refText(r))}</a>`).join('')}</p>`:p.r?`<p class="neben"><small>Zuerst genannt</small>${rich(`[[${p.r}]]`)}</p>`:''}<p class="gf">${linie().has(id)?'':'<button class="kn2" data-do="gpzu">Zurück zur Linie</button>'}<a class="kn2" href="#/menschen/${id}">Eigene Seite</a></p></div>`;}
+    `<div class="gi" tabindex="-1"><p class="satz">${rich(p.t)}</p>${z('Eltern',[...p.v.map(([v,s])=>gmChip(v,q[s]||(s?` (${esc(s)})`:''))),...(p.m?[gmChip(p.m)]:[])])}${z(p.g==='w'?(p.p.length>1?'Männer':'Mann'):(p.p.length>1?'Frauen':'Frau'),p.p.map(x=>gmChip(x)))}${z('Kinder',F.k.map(x=>{const n=kinderVon(x).length;return gmChip(x,n&&!linie().has(x)?` <i>+${n}</i>`:'');}),'kd')}${z('Geschwister',F.g.map(x=>gmChip(x)))}`+
+      `${kb.length?z('Lesen',kb.map(([n,r])=>`<a href="${refHref(r[0])}">${esc(refText(r[0]))}${n>1?` <i>+${n-1}</i>`:''}</a>`)):p.r?z('Zuerst genannt',[rich(`[[${p.r}]]`)]):''}${z('Zeit und Ort',[...(e?[`<a href="#/zeit/${e.id}">${esc(e.kurz)}</a>`]:[]),...(o?[`<a href="#/orte/${p.o}">${esc(o[0])}</a>`]:[])])}${z('Auf der Karte',rs.map(r=>`<a href="#/orte/reise/${r.id}">${esc(r.n)}</a>`))}`+
+      `${nN>F.k.length?`<p class="leise" style="margin-top:12px">${nN} Nachkommen in diesem Stammbaum.</p>`:''}${linie().has(id)?'':'<p class="gf"><button class="kn2" data-do="gpzu">Weiter der Linie nach</button></p>'}</div>`;}
 function gpZeig(id,fest){if(!$('#gp'))return;if(fest){R.fest=1;R.y=scrollY;R.offen=true;if(!entdeckt().has(id)){entdeckt().add(id);mem.set('entdeckt',[...entdeckt()]);}}
-  if(R.id!==id||fest||!$('#gp').children.length){R.id=id;$('#gp').innerHTML=gpHtml(id);$('#gp').scrollTop=0;}$('#gp').classList.toggle('mitkind',!!fest&&!linie().has(id)&&kinderVon(id).length>0);$('#gp').classList.toggle('offen',R.offen);
+  if(R.id!==id||fest||!$('#gp .gi')){R.id=id;$('#gp').innerHTML=gpHtml(id);}$('#gp').classList.toggle('mitkind',!!fest&&!linie().has(id)&&kinderVon(id).length>0);$('#gp').classList.toggle('offen',R.offen);
   kinderZeigen(fest?id:'');
   $$('.gs.jetzt').forEach(x=>x.classList.remove('jetzt'));$$(`.gs[data-g="${id}"]`).forEach(x=>x.classList.add('jetzt'));}
 // Wer angetippt ist, dessen Kinder leuchten auf der Bahn auf; vor allem bei den Frauen sieht man so, wessen Mutter sie sind.
 function kinderZeigen(id){const K2=id?kinderVon(id):[];$$('.bahn .kind,.bahn .an').forEach(e=>{e.classList.remove('kind','an');});if(!id)return;
   $$(`.bahn .gm [data-gm="${id}"],.bahn .gg [data-gm="${id}"]`).forEach(e=>e.classList.add('an'));
   for(const k of K2)$$(`.bahn .gs[data-g="${k}"] .paar,.bahn .gg [data-gm="${k}"]`).forEach(e=>e.classList.add('kind'));}
-function gpWahl(id,von){const s=$(`.gs[data-g="${id}"]`);if(s&&s.dataset.spur)R.spur=s.dataset.spur;gpZeig(id,true);
-  if(s){const r=s.getBoundingClientRect(),u=wide.matches?innerHeight-80:innerHeight*.4;if(r.top<150||r.bottom>u)scrollTo({top:scrollY+r.top-(wide.matches?innerHeight*.4:190),behavior:'smooth'}),R.y=null;}
-  else if(von&&!von.closest('#gp')){const k=$$('.bahn .kind')[0],o=von.getBoundingClientRect().top,u=wide.matches?innerHeight-60:innerHeight-$('#gp').offsetHeight-80;if(k){const d=Math.min(k.getBoundingClientRect().bottom-u,o-150);if(d>4)scrollTo({top:scrollY+d,behavior:'smooth'}),R.y=null;}}}
+// Wo jemand auf der Bahn steht: als Station, daneben oder als Frau und Mann. Sonst führt der kürzeste Weg über Eltern, Kinder und Ehen dorthin.
+const aufBahn=id=>$(`.bahn .gs[data-g="${id}"]`)||$(`.bahn :is(.gg,.gm) [data-gm="${id}"]`);
+function wegZu(id){const W=welt().p,von=new Map([[id,null]]),Q=[id];while(Q.length){const x=Q.shift();if(x!==id&&$(`.bahn :is(.gs[data-g="${x}"],.gg [data-gm="${x}"],.gm [data-gm="${x}"]):not(.zweig *)`)){const L=[x];while(von.get(L[L.length-1])!==null)L.push(von.get(L[L.length-1]));return L;}
+    for(const y of [...W[x].v.map(v=>v[0]),W[x].m,...W[x].p,...W[x].s,...kinderVon(x)])if(y&&!von.has(y)){von.set(y,x);Q.push(y);}}return null;}
+function zweigHtml(id,L){const W=welt().p;if(!L)return `<li class="zweig"><p class="gv">Lebte in dieser Zeit</p><p class="zw">${gmChip(id)}</p></li>`;
+  return `<li class="zweig"><p class="gv">${W[L[1]].v.some(v=>v[0]===L[0])||W[L[1]].m===L[0]?`Nachkommen von ${esc(W[L[0]].n)}`:`Verwandt mit ${esc(W[L[0]].n)}`}</p><p class="zw">${L.map((x,i)=>{const v=L[i-1],k=v&&(W[x].v.some(y=>y[0]===v)||W[x].m===v),el=v&&(W[v].v.some(y=>y[0]===x)||W[v].m===x);return `${v?`<i>${k?'›':el?'‹ Kind von':W[v].p.includes(x)?'verheiratet mit':'Geschwister von'}</i>`:''}${gmChip(x)}`;}).join('')}</p></li>`;}
+function zeitStelle(z){const E=welt().z.map(e=>e.id),i=E.indexOf(z),L=$$('.bahn .ge[data-e]').filter(g=>!g.closest('.g2'));let b=null;for(const g of L)if(E.indexOf(g.dataset.e)<=i)b=g;return z==='gemeinden'?$$('.bahn .gs').pop():b||L[0];}
+function personHin(id,sofort){   // Mensch wählen: Tafel auf, Bahn an die Stelle; wer nicht darauf steht, bekommt dort einen Zweig
+  fahrt(false);let e=$(`.bahn :is(.gs[data-g="${id}"],.gg [data-gm="${id}"],.gm [data-gm="${id}"]):not(.zweig *)`);const alt=$('.zweig');
+  if(e||!alt||!alt.querySelector(`[data-gm="${id}"]`)){alt&&alt.remove();if(!e){const L=wegZu(id),a=L?aufBahn(L[0]).closest('.gs'):zeitStelle(mensch(id).e);a.insertAdjacentHTML('afterend',zweigHtml(id,L));}}
+  if(!e)e=$(`.zweig [data-gm="${id}"]`);const s=e.closest('.gs');if(s&&s.dataset.spur)R.spur=s.dataset.spur;gpZeig(id,true);
+  const o=150,frei=()=>wide.matches?innerHeight-70:innerHeight-$('#gp').offsetHeight-90,r=e.getBoundingClientRect(),k=$$('.bahn .kind').map(x=>x.getBoundingClientRect()).filter(x=>x.bottom>r.top&&x.bottom-r.top<innerHeight*.5),u=Math.max(r.bottom,...k.map(x=>x.bottom));
+  if(sofort||r.top<o||u>frei()){const ziel=Math.max(0,Math.min(document.documentElement.scrollHeight-innerHeight,scrollY+r.top-Math.max(o,Math.min(innerHeight*(wide.matches?.4:.3),frei()-(u-r.top)))));R.y=ziel;R.gleitet=!sofort&&Math.abs(ziel-scrollY)>2;scrollTo({top:ziel,behavior:sofort?'auto':'smooth'});}else{R.y=scrollY;R.gleitet=false;}}
+// Das Gleiten zur gewählten Person gilt nicht als Weiterscrollen, auch nicht auf langsamen Geräten; erst wer selbst scrollt, löst die Tafel
+const gleitZu=()=>{if(R.gleitet){R.gleitet=false;R.y=scrollY;}};for(const e of ['wheel','touchmove','scrollend'])addEventListener(e,gleitZu,{passive:true});
+function personFrei(){if(cur.z==='menschen'&&cur.id){history.replaceState(null,'','#/menschen');cur={...cur,id:undefined};chrome();}}   // man scrollt weiter: die Bahn erzählt wieder selbst
 function reiseFolgt(){   // beim Scrollen erzählt die Tafel von dem Menschen, an dem man gerade vorbeikommt
   if(!$('.reise'))return;const Y=innerHeight*(wide.matches?.42:.45),L=$$('.meilen.fest a');let i=-1;L.forEach((a,j)=>{if($(`.gs[data-g="${a.dataset.lz}"]`).getBoundingClientRect().top<=Y+30)i=j;});
   L.forEach((a,j)=>{a.classList.toggle('hinter',j<=i);j===i?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');});if(i>=0&&i!==R.m){R.m=i;const n=$('.meilen.fest'),a=L[i];n.scrollTo({left:a.offsetLeft-n.clientWidth/2+a.offsetWidth/2,behavior:'smooth'});}
-  if(R.fest){if(!wide.matches)return;if(R.y===null){clearTimeout(R.t);R.t=setTimeout(()=>R.y=scrollY,160);return;}if(Math.abs(scrollY-R.y)<260)return;R.fest=0;}
+  if(R.fest){if(!wide.matches)return;if(R.gleitet){if(Math.abs(scrollY-R.y)<3)R.gleitet=false;return;}if(Math.abs(scrollY-R.y)<260)return;R.fest=0;personFrei();}
   let best=null,d=1e9;for(const s of $$('.gs')){const r=s.getBoundingClientRect(),x=Math.abs(r.top+22-Y)+(s.dataset.spur&&s.dataset.spur!==R.spur?600:0);if(x<d){d=x;best=s;}}
   if(best)gpZeig(best.dataset.g);}
-function reiseHin(id,sofort){const s=$(`.gs[data-g="${id}"]`);if(!s)return;R.fest=0;R.offen=wide.matches&&R.offen;if(s.dataset.spur)R.spur=s.dataset.spur;scrollTo({top:scrollY+s.getBoundingClientRect().top+22-innerHeight*(wide.matches?.42:.45),behavior:sofort?'auto':'smooth'});}
-function fahrt(an){if(an===!!R.fahrt)return;R.fahrt=an?(R.fahrt||0)+1:0;const my=R.fahrt;if(an){R.fest=0;R.offen=false;let t0=0,y=scrollY;const go=t=>{if(!R.fahrt||my!==R.fahrt||!$('.reise'))return;if(t0){y+=Math.min(60,t-t0)*.11;scrollTo(0,y);}t0=t;if(y>=document.documentElement.scrollHeight-innerHeight-2){fahrt(false);return;}requestAnimationFrame(go);};requestAnimationFrame(go);}
+function reiseHin(id,sofort){const s=$(`.gs[data-g="${id}"]`);if(!s)return;personFrei();R.fest=0;R.offen=wide.matches&&R.offen;if(s.dataset.spur)R.spur=s.dataset.spur;scrollTo({top:scrollY+s.getBoundingClientRect().top+22-innerHeight*(wide.matches?.42:.45),behavior:sofort?'auto':'smooth'});}
+function fahrt(an){if(an===!!R.fahrt)return;R.fahrt=an?(R.fahrt||0)+1:0;const my=R.fahrt;if(an){R.fest=0;R.offen=false;personFrei();let t0=0,y=scrollY;const go=t=>{if(!R.fahrt||my!==R.fahrt||!$('.reise'))return;if(t0){y+=Math.min(60,t-t0)*.11;scrollTo(0,y);}t0=t;if(y>=document.documentElement.scrollHeight-innerHeight-2){fahrt(false);return;}requestAnimationFrame(go);};requestAnimationFrame(go);}
   if($('#gp')){const id=R.id||'adam';R.id='';gpZeig(id);}}
-function reiseStart(zurueck){R.fest=0;R.offen=false;R.fahrt=0;R.m=-1;const id=R.ziel||(zurueck?R.id:'');R.ziel='';if(id&&$(`.gs[data-g="${id}"]`))reiseHin(id,true);R.id='';reiseFolgt();}
+function reiseStart(zurueck){R.fest=0;R.offen=false;R.fahrt=0;R.m=-1;if(cur.id){R.id='';personHin(cur.id,true);reiseFolgt();return;}const id=R.ziel||(zurueck?R.id:'');R.ziel='';if(id&&$(`.gs[data-g="${id}"]`))reiseHin(id,true);R.id='';reiseFolgt();}
 
 const EINSTIEG=['adam','abraham','mose','rut','david','maria','jesus','petrus','paulus'];
 function menschenHtml(){const W=welt().p,A=Object.keys(W),n=A.filter(x=>entdeckt().has(x)).length,ohne=A.filter(x=>!W[x].e);
@@ -179,63 +178,83 @@ function zeitHtml(){const W=welt().p;
 const entry=id=>{const p=mensch(id);return (linie().has(id)?1:0)+(EINSTIEG.includes(id)?9:0)+Math.min(8,kinderVon(id).length)+Math.min(8,Object.values(p.k||{}).reduce((n,x)=>n+x[0],0)/3)+(/STAMMB|Nur (bei|im)|In der Linie/.test(p.t)?-9:0);};
 
 // ------------------------------------------------------------------ Zugang Orte: Karte zum Schieben und Vergrössern
-const K={x:0,y:0,w:0,b:'',sel:-1,st:null,raf:0,heute:null},GEBIET={israel:[34.2,33.4,36.2,30.9],paulus:[11.5,42.8,37,30.8],alles:[11.3,44.4,49.4,23.6]};
+const K={x:0,y:0,w:0,b:'',sel:-1,st:null,raf:0,heute:null},GEBIET={israel:[34.2,33.4,36.2,30.9],paulus:[11.5,42.8,37,30.8],alles:[-13.5,45.5,70,11.5]};
 function ortStellen(){if(!K.st){K.st={};for(const [bc,L] of Object.entries(welt().o.verse)){const [b,c]=bc.split('.');for(const [v,i] of L)((K.st[i]||(K.st[i]={}))[b]||(K.st[i][b]=[])).push([+c,v]);}}return K.st;}
 const gewicht=i=>{const s=ortStellen()[i]||{};return K.b?(s[K.b]||[]).length:Object.values(s).reduce((n,x)=>n+x.length,0);};
 const rang=i=>gewicht(i)/(welt().o.orte[i][4]===1?8:1);   // Städte vor Gebieten, sonst verdeckt «Israel» Jerusalem
-function orteHtml(){K.heute??=mem.get('heute',0);return `<div class="kopfz eng ok"><h1>Orte</h1><label class="wahl"><span>Orte aus</span><select data-kb><option value="">der ganzen Bibel</option>${NAV.books.map(b=>`<option value="${b.code}"${b.code===K.b?' selected':''}>${esc(b.de)}</option>`).join('')}</select></label></div>`+
-  `<div class="og"><div class="karte gross" id="karte" tabindex="0" role="group" aria-label="Karte. Ziehen verschiebt, Plus und Minus vergrössern."><div class="kb"></div><div class="kp"></div><div class="kz"><button data-kz="+" aria-label="Näher" ${tip('Näher','+')}>${I('<path d="M6 12h12M12 6v12"/>')}</button><button data-kz="-" aria-label="Weiter weg" ${tip('Weiter weg','−')}>${I('<path d="M6 12h12"/>')}</button></div><button class="kh" data-do="heute" aria-pressed="${!!K.heute}" ${tip('Heutige Länder und Städte zeigen','H')}><i></i>Heute</button><div class="kg3"><button data-kg="alles">Alle Orte</button><button data-kg="israel">Land Israel</button><button data-kg="paulus">Mittelmeer</button></div></div><div id="ortkarte" aria-live="polite"></div></div>`+
-  `<p class="leise" style="margin-top:22px">Lage der Orte: <a href="https://www.openbible.info/geo/" target="_blank" rel="noopener">OpenBible.info</a> (CC BY 4.0), Grundkarte: Natural Earth. Küsten und Flüsse sind heutige. Heutige Länder und Städte: ungefähre Lage, zur Orientierung. Grenzen: Natural Earth, umstrittene gestrichelt.</p>`;}
+const reise=id=>welt().r.find(r=>r.id===id),reisenVon=id=>welt().r.filter(r=>r.p.includes(id));
+const kwahl=()=>K.r?'r:'+K.r.id:K.b?'b:'+K.b:'';
+const karteAuswahl=()=>wahlHtml('karte','Auf der Karte',[['',[['','Alle Orte der Bibel']]],['Reisen',welt().r.map(r=>['r:'+r.id,r.n])],['Orte aus einem Buch',NAV.books.map(b=>['b:'+b.code,b.de])]],kwahl());
+function orteHtml(){K.heute??=mem.get('heute',0);return `<div class="kopfz eng ok"><h1>Orte</h1><div id="kwahl">${karteAuswahl()}</div></div>`+
+  `<div class="og"><div class="karte gross" id="karte" tabindex="0" role="group" aria-label="Karte. Ziehen verschiebt, Plus und Minus vergrössern."><div class="kb"></div><div class="kp"></div><div class="kz"><button data-kz="+" aria-label="Näher" ${tip('Näher','+')}>${I('<path d="M6 12h12M12 6v12"/>')}</button><button data-kz="-" aria-label="Weiter weg" ${tip('Weiter weg','−')}>${I('<path d="M6 12h12"/>')}</button></div><button class="kh" data-do="heute" aria-pressed="${!!K.heute}" ${tip('Heutige Länder und Städte zeigen','H')}><i></i>Heute</button><p class="kl" aria-live="polite" hidden></p><div class="kg3"><button data-kg="alles">Alles</button><button data-kg="israel">Land Israel</button><button data-kg="paulus">Mittelmeer</button></div></div><div id="ortkarte" aria-live="polite"></div></div>`+
+  `<p class="leise" style="margin-top:22px">Lage der Orte: <a href="https://www.openbible.info/geo/" target="_blank" rel="noopener">OpenBible.info</a> (CC BY 4.0). Küsten, Flüsse, Länder und ihre Namen: Natural Earth, Stand heute; umstrittene Grenzen sind gestrichelt. Heutige Städte: ungefähre Lage.</p>`;}
 const seite=()=>{const e=$('#karte');return [e.clientWidth||600,e.clientHeight||400];};
 function karteAuf(lonA,latO,lonZ,latU,sofort){   // das ganze Gebiet passt ins Fenster, egal ob breit oder hoch
   const o=welt().o,[W,H]=seite(),x=(lonA-o.lon0)*o.kx,y=(o.la1-latO)*o.s,w=(lonZ-lonA)*o.kx,h=(latO-latU)*o.s;const z=Math.max(w,h*W/H);karteFlug(x+w/2,y+h/2,z,sofort);}
-const kmax=()=>{const [W,H]=seite(),o=welt().o;return Math.min(o.w,Math.max(o.h*W/H,1750));};   // hochkant darf über und unter der Karte Land frei bleiben, damit alle Orte Platz haben
-const klemm=()=>{const o=welt().o,[W,H]=seite();K.w=Math.min(kmax(),Math.max(18,K.w));const h=K.w*H/W;K.x=Math.min(o.w-K.w,Math.max(0,K.x));K.y=h>o.h?(o.h-h)/2:Math.min(o.h-h,Math.max(0,K.y));return h;};
+const kmax=()=>{const [W,H]=seite(),o=welt().o;return Math.min(o.w,o.h*W/H);};   // die Karte füllt das Fenster immer ganz
+const klemm=()=>{const o=welt().o,[W,H]=seite();K.w=Math.min(kmax(),Math.max(18,K.w));const h=K.w*H/W;K.x=Math.min(o.w-K.w,Math.max(0,K.x));K.y=Math.min(o.h-h,Math.max(0,K.y));return h;};
 function karteFlug(cx,cy,w,sofort){   // gleitet zum neuen Ausschnitt, damit man sieht, wo er liegt
   const [W,H]=seite(),von=K.w&&{x:K.x+K.w/2,y:K.y+K.w*H/W/2,w:K.w},my=K.flug=(K.flug||0)+1;const setz=(x,y,b)=>{K.w=b;K.x=x-b/2;K.y=y-b*H/W/2;klemm();karteZeig();};
   if(sofort||!von||matchMedia('(prefers-reduced-motion:reduce)').matches){setz(cx,cy,w);return;}
   w=Math.min(kmax(),Math.max(18,w));const t0=performance.now(),D=650,go=t=>{if(my!==K.flug||!$('#karte'))return;const p=Math.min(1,Math.max(0,(t-t0)/D)),e=p<.5?4*p*p*p:1-(2-2*p)**3/2,b=von.w*(w/von.w)**e,f=Math.abs(w-von.w)<1?e:(b-von.w)/(w-von.w);setz(von.x+(cx-von.x)*f,von.y+(cy-von.y)*f,b);if(p<1)requestAnimationFrame(go);};requestAnimationFrame(go);}
 function karteBuch(b){   // nur die Orte eines Buchs, und so weit weg, dass man sie sieht
-  K.b=b;K.ord=null;const o=welt().o,L=o.orte.map((_,i)=>i).filter(i=>b&&gewicht(i)>0).map(i=>o.orte[i]).filter(p=>p[1]>8&&p[1]<54&&p[2]>22&&p[2]<46);if(!L.length){karteZeig();return;}
+  K.b=b;K.r=null;K.ord=null;const o=welt().o,L=o.orte.map((_,i)=>i).filter(i=>b&&gewicht(i)>0).map(i=>o.orte[i]);if(!L.length){karteZeig();return;}
   const X=L.map(p=>p[1]),Y=L.map(p=>p[2]),r=Math.max(.25,(Math.max(...X)-Math.min(...X))*.08);karteAuf(Math.min(...X)-r,Math.max(...Y)+r,Math.max(...X)+r+(Math.max(...X)-Math.min(...X))*.28,Math.min(...Y)-r);}
 function karteZeig(){if(K.raf)return;K.raf=requestAnimationFrame(()=>{K.raf=0;const e=$('#karte');if(!e)return;const o=welt().o,[W,H]=seite();e.classList.toggle('heute',!!K.heute);
-  const h=klemm();const box=`${K.x} ${K.y} ${K.w} ${h}`,s=$('.kb svg',e);if(s)s.setAttribute('viewBox',box);else $('.kb',e).innerHTML=karteSvg(K.x,K.y,K.w,h).replace('</svg>',`<path class="rd" d="M-9-3000H${o.w+9}V9H-9zM-9 ${o.h-9}H${o.w+9}V${o.h+3000}H-9z"/><path class="gz" d="${o.heute.g[0]}"/><path class="gz um" d="${o.heute.g[1]}"/><path class="pk"/><path class="pk un"/></svg>`);
-  if(K.pk!==K.b||!$('.pk',e).getAttribute('d')){K.pk=K.b;for(const u of [0,1])$$('.pk',e)[u].setAttribute('d',o.orte.map((p,i)=>i).filter(i=>o.orte[i][4]===0&&!!o.orte[i][3]===!!u&&gewicht(i)>0).map(i=>{const [x,y]=kx(i);return x>0&&y>0&&x<o.w&&y<o.h?`M${x.toFixed(1)} ${y.toFixed(1)}h0`:'';}).join('')||'M0 0');}   // jeder Ort ein Punkt, auch ohne Platz für den Namen
+  const h=klemm();const box=`${K.x} ${K.y} ${K.w} ${h}`,s=$('.kb svg',e);if(s)s.setAttribute('viewBox',box);else $('.kb',e).innerHTML=karteSvg(K.x,K.y,K.w,h,`<path class="gz" d="${o.heute.g[0]}"/><path class="gz um" d="${o.heute.g[1]}"/><path class="pk"/><path class="pk un"/><path class="rw"/><path class="rw da"/>`);
+  const rk=K.r?K.r.id:K.b;if(K.pk!==rk||!$('.pk',e).getAttribute('d')){K.pk=rk;for(const u of [0,1])$$('.pk',e)[u].setAttribute('d',K.r?'M0 0':o.orte.map((p,i)=>i).filter(i=>o.orte[i][4]===0&&!!o.orte[i][3]===!!u&&gewicht(i)>0).map(i=>{const [x,y]=kx(i);return `M${x.toFixed(1)} ${y.toFixed(1)}h0`;}).join('')||'M0 0');}   // jeder Ort ein Punkt, auch ohne Platz für den Namen
+  {const L=K.r?K.r.s.map(s=>kx(s[0])):[],d=L=>L.length>1?'M'+L.map(q=>q.map(z=>z.toFixed(1)).join(' ')).join('L'):'M0 0';$$('.rw',e)[0].setAttribute('d',d(L));$$('.rw',e)[1].setAttribute('d',d(L.slice(0,K.st1)));}
   // Beschriftet wird, was Platz hat: zuerst der gewählte Ort, dann die am häufigsten genannten
-  const f=W/K.w,frei=[[0,H-60,Math.min(W,330),H],[W-64,0,W,120],[0,0,116,62]],out=[],L=(K.ord||(K.ord=o.orte.map((_,i)=>i).filter(i=>gewicht(i)>0).sort((a,b)=>rang(b)-rang(a))));
+  const f=W/K.w,frei=[[0,H-60,Math.min(W,330),H],[W-64,0,W,120],[0,0,116,62]],out=[];if(K.r)reisePunkte(f,W,H,frei,out);const L=K.r?[]:(K.ord||(K.ord=o.orte.map((_,i)=>i).filter(i=>gewicht(i)>0).sort((a,b)=>rang(b)-rang(a))));
   // «Heute»: zuerst die drei wichtigsten Orte, dann die heutigen Länder, dann weitere Orte und die Städte
   let nB=0,HE=null,st=0;const namen=[],LN=K.heute?new Set(o.heute.l.map(x=>x[0])):null,he_=n=>{if(!HE)HE=heuteZeig(f,W,H,frei,out);if(n&&!st){st=1;HE(namen);}};for(const i of K.sel>=0?[K.sel,...L.filter(x=>x!==K.sel)]:L){if(LN){if(nB>=3&&!HE)he_();if(nB>=(W<600?7:16))he_(1);if(o.orte[i][4]===1&&LN.has(o.orte[i][0]))continue;}
     const [mx,my]=kx(i),x=(mx-K.x)*f,y=(my-K.y)*f;if(x<4||y<4||x>W-4||y>H-4)continue;const n=o.orte[i][0],art=o.orte[i][4],hn=K.heute&&!art?heuteName(i):'',he=x+hn.length*6.3+14>W?'':hn,w=Math.max(n.length*7.2,he.length*6.3)+22,r=art?[x-w/2,y-12,x+w/2,y+12]:[x-9,y-12,x+w,y+(he?27:12)];
     if(frei.some(q=>r[0]<q[2]&&r[2]>q[0]&&r[1]<q[3]&&r[3]>q[1]))continue;frei.push(r);nB++;if(he)namen.push(he);out.push(`<a class="kpt${art===1?' geb':art===2?' was':''}${i===K.sel?' on':''}${o.orte[i][3]?' un':''}" href="#/orte/${i}" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px">${esc(n)}${he?`<small>${esc(he)}</small>`:''}</a>`);if(out.length>70)break;}
   if(LN)he_(1);
-  // Was die Karte nicht mehr zeigt (Spanien, Saba, Indien …), steht mit Pfeil am Rand
-  if(K.w>.6*kmax()||K.sel>=0&&aussen(K.sel))for(const i of L.filter(aussen)){if(K.w<=.6*kmax()&&i!==K.sel)continue;const [mx,my]=kx(i),n=o.orte[i][0],w=n.length*7.2+34,R=mx>o.w,U=my>o.h,l=!R&&!U,x=l?6:R?W-w-6:Math.min(W-w-6,(mx-K.x)*f-w/2),y0=Math.min(H-34,Math.max(20,(my-K.y)*f));
-    for(const d of [0,-26,26,-52,52,-78,78,-104]){const y=y0+d,r=[x,y-12,x+w,y+12];if(y<16||y>H-16||frei.some(q=>r[0]<q[2]&&r[2]>q[0]&&r[1]<q[3]&&r[3]>q[1]))continue;frei.push(r);out.push(`<a class="kpt rand2${i===K.sel?' on':''}" href="#/orte/${i}" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px">${l?'← ':''}${esc(n)}${R?' →':U?' ↓':''}</a>`);break;}}
   $('.kp',e).innerHTML=out.join('');});}
 // Ansicht «Heute»: heutige Länder und Städte über der Karte; bei den Orten der Bibel steht dabei, wo sie heute liegen
 const heuteName=i=>{const T=welt().o.t[i],h=T&&T.h||'';if(!h||/unbekannt|unsicher|umstritten$/.test(h))return '';const k=h.replace(/ \(.*\)/,'');return 'heute '+(k.length>26?k.split(',')[0]:k);};
 function heuteZeig(f,W,H,frei,out){const o=welt().o,p=(a,b)=>[((a-o.lon0)*o.kx-K.x)*f,((o.la1-b)*o.s-K.y)*f],passt=r=>!frei.some(q=>r[0]<q[2]&&r[2]>q[0]&&r[1]<q[3]&&r[3]>q[1]);
   for(const [n,P] of o.heute.l)for(const [a,b] of P){const [x,y]=p(a,b),w=n.length*(W<600?8.6:10.4)+8,r=[x-w/2,y-11,x+w/2,y+11];if(r[0]<2||r[2]>W-2||r[1]<2||r[3]>H-2||!passt(r))continue;frei.push(r);out.push(`<span class="hl" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px">${esc(n)}</span>`);break;}
+  const hand=new Set(o.heute.l.map(x=>x[0]));for(const [n,,[a,b],br] of o.land){const [x,y]=p(a,b),w=n.length*(W<600?8.6:10.4)+8,r=[x-w/2,y-11,x+w/2,y+11];if(hand.has(n)||br*f<w*.9||r[0]<2||r[2]>W-2||r[1]<2||r[3]>H-2||!passt(r))continue;frei.push(r);out.push(`<span class="hl" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px">${esc(n)}</span>`);}
   return namen=>{let m=0;for(const [n,a,b] of o.heute.s){if(namen.some(h=>h.includes(n.split(' (')[0])))continue;   // die Städte kommen nach den wichtigsten Orten der Bibel
     const [x,y]=p(a,b),w=n.length*6.8+18,r=[x-7,y-11,x+w,y+11];if(x<4||y<8||r[2]>W-2||y>H-8||!passt(r))continue;frei.push(r);out.push(`<span class="hs" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px">${esc(n)}</span>`);if(++m>(W<600?8:18))break;}};}
-function heuteUm(){K.heute=K.heute?0:1;mem.set('heute',K.heute);const b=$('.kh');if(b)b.setAttribute('aria-pressed',!!K.heute);karteZeig();}
+function heuteUm(){K.heute=K.heute?0:1;mem.set('heute',K.heute);K.la=-2;landZeig(-1);const b=$('.kh');if(b)b.setAttribute('aria-pressed',!!K.heute);karteZeig();}
 function karteZoom(k,cx,cy){const [W,H]=seite(),f=K.w/W;cx=cx??W/2;cy=cy??H/2;const mx=K.x+cx*f,my=K.y+cy*f,o=welt().o;K.flug=(K.flug||0)+1;K.w=Math.min(kmax(),Math.max(18,K.w/k));K.x=mx-cx*K.w/W;K.y=my-cy*K.w/W;karteZeig();}
-const aussen=i=>{const [x,y]=kx(i),o=welt().o;return x<0||y<0||x>o.w||y>o.h;};
+// Reise: nummerierte Stationen; die gewählte ist gross, wer schon vorbei ist, liegt auf der kräftigen Linie
+function reisePunkte(f,W,H,frei,out){const o=welt().o,S=K.r.s,an=K.st1-1,N=new Map();S.forEach((s,i)=>{const k=o.orte[s[0]].slice(1,3).join();N.has(k)?N.get(k).push(i):N.set(k,[i]);});
+  const L=[...N.values()].sort((a,b)=>b.includes(an)-a.includes(an)||a[0]-b[0]).map(I=>{const [mx,my]=kx(S[I[0]][0]);return {I,x:(mx-K.x)*f,y:(my-K.y)*f};}).filter(p=>p.x>-9&&p.y>-9&&p.x<W+9&&p.y<H+9);
+  for(const p of L)frei.push([p.x-12,p.y-12,p.x+12,p.y+12]);
+  for(const {I,x,y} of L){const on=I.includes(an),n=o.orte[S[I[0]][0]][0],w=n.length*7.4+8,passt=r=>r[0]>2&&r[2]<W-2&&!frei.some(q=>r[0]<q[2]&&r[2]>q[0]&&r[1]<q[3]&&r[3]>q[1]);
+    const r=[[x+13,y-11,x+13+w,y+11,'re'],[x-13-w,y-11,x-13,y+11,'li'],[x-w/2,y+13,x+w/2,y+33,'un2'],[x-w/2,y-33,x+w/2,y-13,'ob']].find(r=>passt(r));if(r)frei.push(r);
+    out.push(`<a class="rp${on?' on':''}${I[0]<K.st1?' da':''} ${r?r[4]:''}" href="#/orte/reise/${K.r.id}/${(on?an:I.find(i=>i>an)??I[0])+1}" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px" aria-label="${I[0]+1}. ${esc(n)}"><i>${(on?an:I[0])+1}</i>${r?`<b>${esc(n)}</b>`:''}</a>`);}}
+function karteReise(id,st,sofort){const R2=reise(id),neu=K.r!==R2;K.r=R2;K.b='';K.sel=-1;K.st1=Math.min(R2.s.length,Math.max(0,st||0));const o=welt().o,P=R2.s.map(s=>o.orte[s[0]]);
+  if(neu||!K.st1){const X=P.map(p=>p[1]),Y=P.map(p=>p[2]),a=Math.min(...X),b=Math.max(...X),c=Math.min(...Y),d=Math.max(...Y),r=Math.max(.2,(b-a)*.13,(d-c)*.1);karteAuf(a-r,d+r,b+r,c-r,sofort);}
+  else{const [x,y]=kx(R2.s[K.st1-1][0]),[W,H]=seite(),h=K.w*H/W;if(x<K.x+K.w*.12||x>K.x+K.w*.88||y<K.y+h*.12||y>K.y+h*.85)karteFlug(x,y,K.w);else karteZeig();}
+  const e=$('#ortkarte'),n=K.st1,s=n&&R2.s[n-1],url=i=>`#/orte/reise/${id}${i?'/'+i:''}`;e.scrollTop=0;
+  e.innerHTML=`${s?`<div class="rs"><small>${esc(R2.n)} · ${n} von ${R2.s.length}</small><h3><a href="#/orte/${s[0]}">${esc(o.orte[s[0]][0])}</a></h3><p>${esc(s[2])}</p><p><a class="kn2" href="${refHref(s[1])}">${esc(refText(s[1]))}</a></p></div>`:`<h2>${esc(R2.n)}</h2><p class="satz ot">${esc(R2.t)}</p>`}`+
+    `<p class="rk">${n?`<a class="kn2" href="${url(n-1)}">${n>1?'‹ Zurück':'Übersicht'}</a>`:''}${n<R2.s.length?`<a class="kn1" href="${url(n+1)}">${n?`Weiter: ${esc(o.orte[R2.s[n][0]][0])}`:'Reise beginnen'} ›</a>`:`<a class="kn1" href="${url(0)}">Von vorn</a>`}</p>`+
+    `<ol class="rl">${R2.s.map((s,i)=>`<li${i===n-1?' class="on"':i<n?' class="da"':''}><a href="${url(i+1)}"${i===n-1?' aria-current="step"':''}><i>${i+1}</i><span><b>${esc(o.orte[s[0]][0])}</b>${i===n-1?'':`<small>${esc(s[2])}</small>`}</span></a></li>`).join('')}</ol>`+
+    `<p class="neben"><small>Menschen</small>${R2.p.map(x=>`<a href="#/menschen/${x}">${esc(mensch(x).n)}</a>`).join('')}</p><p class="neben"><small>Zeit</small><a href="#/zeit/${R2.e}">${esc(epoche(R2.e).kurz)}</a></p>`+
+    `<p class="leise" style="margin-top:16px">${R2.u?esc(R2.u)+' ':''}Die Linie verbindet die Orte gerade; der wirkliche Weg ist meist nicht bekannt. Entwurf, fachlich noch nicht geprüft.</p>`;}
+function karteStand(r,sofort){const von=kwahl();if(r.reise)karteReise(r.reise,r.st,sofort);else{if(K.r){K.r=null;K.ord=null;if(r.id===undefined&&!sofort)karteAuf(...GEBIET.alles);}ortWahl(r.id===undefined?-1:r.id,sofort);}if(von!==kwahl()&&$('#kwahl'))$('#kwahl').innerHTML=karteAuswahl();}
+function landZeig(i){const e=$('#karte');if(!e||K.la===i)return;K.la=i;$$('.ls .an',e).forEach(x=>x.classList.remove('an'));const b=$('.kl',e),p=i>=0&&K.heute&&$(`.ls [data-l="${i}"]`,e);if(p)p.classList.add('an');b.hidden=!p;if(p)b.textContent='Heute: '+welt().o.land[i][0];}
 const JER=[35.234,31.777],km=(a,b)=>{const r=Math.PI/180,x=(b[0]-a[0])*r*Math.cos((a[1]+b[1])/2*r),y=(b[1]-a[1])*r;return Math.hypot(x,y)*6371;};
 const RI=['östlich','nordöstlich','nördlich','nordwestlich','westlich','südwestlich','südlich','südöstlich'];
 function lage(i){const p=welt().o.orte[i];if(p[4]||p[3])return ['','Gebiet','Gewässer'][p[4]];const q=[p[1],p[2]],d=km(JER,q);if(d<2.5)return p[0]==='Jerusalem'?'':'in Jerusalem';   // Luftlinie, gerechnet aus den Koordinaten
   const w=Math.atan2(q[1]-JER[1],(q[0]-JER[0])*.85)*180/Math.PI,n=d<20?Math.round(d):d<200?Math.round(d/5)*5:Math.round(d/50)*50;return `${n} km ${RI[(Math.round(w/45)+8)%8]} von Jerusalem`;}
 const nahe=i=>{const o=welt().o.orte,p=o[i],q=[p[1],p[2]],R=km(JER,q)>350?450:45,L=[],da=new Set([p[0]]);for(const [d,x] of o.map((y,j)=>[km(q,[y[1],y[2]]),j]).filter(y=>y[0]<R&&y[0]>.6).sort((a,b)=>a[0]-b[0])){const y=o[x];if(y[4]||y[3]||da.has(y[0])||!welt().o.t[x])continue;da.add(y[0]);L.push([x,d]);if(L.length>5)break;}return L;};
 function ortZeiten(i){const N=new Map();for(const [b,L] of Object.entries(ortStellen()[i]||{}))for(const [c] of L){const e=welt().z.find(e=>e.b.some(([x,k])=>x===b&&(!k||k.split(',').some(t=>{const [a,z]=t.split('–').map(Number);return c>=a&&c<=(z||a);}))));if(e)N.set(e,(N.get(e)||0)+1);}return N;}
-function ortWahl(i,sofort){K.sel=i;const e=$('#ortkarte'),o=welt().o.orte[i];if(i<0||!o){const n=welt().o.orte.length;e.innerHTML=`<p class="satz">${n} Orte. Tippe einen Namen an, oder einen Punkt, um näher heranzugehen.</p><p class="neben">${['Jerusalem','Ur','Sinai','Babylon','Kafarnaum','Ephesus','Rom'].map(n=>`<a href="#/orte/${welt().o.orte.findIndex(x=>x[0]===n)}">${n}</a>`).join('')}</p>`;karteZeig();return;}
-  const [x,y]=kx(i),weit=o[1]<29||o[1]>40||aussen(i);karteFlug(x,y,aussen(i)?kmax():weit?Math.min(700,Math.max(K.w,420)):K.w>300||K.w<40?(o[4]===1?260:150):K.w,sofort);
+function ortWahl(i,sofort){K.sel=i;const e=$('#ortkarte'),o=welt().o.orte[i];if(i<0||!o){const n=welt().o.orte.length;e.innerHTML=`<p class="satz">${n} Orte. Tippe einen Namen oder Punkt an, oder folge einer Reise.</p><div class="rw2">${welt().r.map(r=>`<a href="#/orte/reise/${r.id}"><b>${esc(r.n)}</b><small>${esc(epoche(r.e).kurz)} · ${r.s.length} Stationen</small></a>`).join('')}</div>`;karteZeig();return;}
+  const [x,y]=kx(i),weit=o[1]<29||o[1]>40;karteFlug(x,y,weit?Math.min(700,Math.max(K.w,420)):K.w>300||K.w<40?(o[4]===1?260:150):K.w,sofort);
   const S=Object.entries(ortStellen()[i]||{}).sort((a,b)=>BOOK[a[0]].i-BOOK[b[0]].i),M=Object.entries(welt().p).filter(([,p])=>p.o===i).map(x=>x[0]);
   const T=welt().o.t[i],Z=ortZeiten(i),nz=Math.max(1,...Z.values()),LA=o[4]||o[3]?'':lage(i),nb=nahe(i),hg=(welt().o.bg[i]||[]).map(t=>welt().o.hg[t]);
   const wann=[...Z].sort((a,b)=>welt().z.indexOf(a[0])-welt().z.indexOf(b[0]));
-  e.scrollTop=0;e.innerHTML=`<h2>${esc(o[0])}</h2><p class="leise">${[['Ort','Gebiet','Gewässer'][o[4]],o[3]?'Lage unsicher':'',aussen(i)?'ausserhalb der Karte':'',LA,T&&T.h?'heute: '+esc(T.h):''].filter(Boolean).join(' · ')}</p>`+
+  e.scrollTop=0;e.innerHTML=`<h2>${esc(o[0])}</h2><p class="leise">${[['Ort','Gebiet','Gewässer'][o[4]],o[3]?'Lage unsicher':'',LA,T&&T.h?'heute: '+esc(T.h):''].filter(Boolean).join(' · ')}</p>`+
     (T?`<p class="satz ot">${rich(T.t)}</p><h3>Was hier geschieht</h3><div class="oe">${T.e.map(([r,t])=>`<a class="vw" href="${refHref(r)}"><b>${esc(refText(r))}</b><span>${rich(t)}</span></a>`).join('')}</div>`:'')+
     (hg.length?`<h3>Hintergrund</h3>${hg.map(x=>hgHtml(x)).join('')}`:'')+
     (wann.length?`<h3>In welcher Zeit der Ort vorkommt</h3><div class="oz">${wann.map(([z,n])=>`<a href="#/zeit/${z.id}"><span>${esc(z.kurz)}</span><i style="--w:${Math.max(3,n/nz*100).toFixed(0)}%"></i><small>${n}</small></a>`).join('')}</div>`:'')+
+    ((x=>x.length?`<p class="neben"><small>Reisen</small>${x.map(r=>`<a href="#/orte/reise/${r.id}/${r.s.findIndex(s=>s[0]===i)+1}">${esc(r.n)}</a>`).join('')}</p>`:'')(welt().r.filter(r=>r.s.some(s=>s[0]===i))))+
     (M.length?`<p class="neben"><small>Menschen</small>${M.sort((a,b)=>entry(b)-entry(a)).slice(0,12).map(x=>`<a href="#/menschen/${x}">${esc(mensch(x).n)}</a>`).join('')}</p>`:'')+
     (nb.length?`<p class="neben"><small>In der Nähe</small>${nb.map(([x,d])=>`<a href="#/orte/${x}">${esc(welt().o.orte[x][0])} <i>${d<10?d.toFixed(0)||1:Math.round(d)} km</i></a>`).join('')}</p>`:'')+
     stellenHtml(S);}
@@ -243,7 +262,7 @@ function ortWahl(i,sofort){K.sel=i;const e=$('#ortkarte'),o=welt().o.orte[i];if(
 function stellenHtml(S){const n=S.reduce((n,x)=>n+x[1].length,0),a=b=>([c,v])=>{const r=`${b}.${c}.${v}`,q=deut({b,c,v});return `<a href="${refHref(r)}">${q.c},${q.v}</a>`;};
   const buch=([b,L])=>`<div><b>${esc(BOOK[b].de)}</b>${L.slice(0,8).map(a(b)).join('')}${L.length>8?`<details><summary>${L.length-8} weitere</summary>${L.slice(8).map(a(b)).join('')}</details>`:''}</div>`,k=S.length>7?5:S.length;
   return `<h3>${n===1?'Die Stelle in der Bibel':`Alle ${n} Stellen in der Bibel`}</h3>${S.some(([b])=>!hasText(b))?'<p class="leise">Mit <span class="aus-pf">↗</span> öffnet sich der Vers in der Lutherbibel auf bibleserver.com, weil das Buch hier noch keinen Text hat.</p>':''}<div class="ost">${S.slice(0,k).map(buch).join('')}</div>${S.length>k?`<details class="mehr"><summary>In ${S.length-k} weiteren Büchern</summary><div class="ost">${S.slice(k).map(buch).join('')}</div></details>`:''}`;}
-function karteStart(id){K.ord=null;if(!K.w)karteAuf(...GEBIET.alles,true);else klemm();ortWahl(id===undefined?-1:id,true);
+function karteStart(r){K.ord=null;K.la=-1;K.pk=null;if(!K.w)karteAuf(...GEBIET.alles,true);else klemm();karteStand(r,true);
   const e=$('#karte'),P=new Map();let weg=0;
   e.addEventListener('wheel',v=>{v.preventDefault();const r=e.getBoundingClientRect();karteZoom(Math.exp(-v.deltaY*(v.ctrlKey?.012:.003)),v.clientX-r.left,v.clientY-r.top);},{passive:false});
   e.addEventListener('pointerdown',v=>{if(v.target.closest('button')){weg=0;return;}P.set(v.pointerId,[v.clientX,v.clientY]);K.flug=(K.flug||0)+1;if(P.size===1)weg=0;});
@@ -253,17 +272,18 @@ function karteStart(id){K.ord=null;if(!K.w)karteAuf(...GEBIET.alles,true);else k
   for(const n of ['pointerup','pointercancel'])e.addEventListener(n,v=>P.delete(v.pointerId));
   e.addEventListener('click',v=>{if(weg>=6){v.preventDefault();v.stopPropagation();weg=0;}},true);e.addEventListener('dragstart',v=>v.preventDefault());
   e.addEventListener('click',v=>{if(v.target.closest('a,button'))return;const r=e.getBoundingClientRect(),f=K.w/r.width,x=K.x+(v.clientX-r.left)*f,y=K.y+(v.clientY-r.top)*f,o=welt().o.orte;   // Punkt ohne Namen: allein → wählen, gedrängt → näher
-    const L=(K.ord||[]).filter(i=>o[i][4]===0).map(i=>{const q=kx(i);return [Math.hypot(q[0]-x,q[1]-y)/f,i];}).filter(q=>q[0]<22).sort((a,b)=>a[0]-b[0]);if(!L.length)return;const eng=new Set(L.map(q=>o[q[1]][1]+','+o[q[1]][2])).size;
+    const L=(K.ord||[]).filter(i=>o[i][4]===0).map(i=>{const q=kx(i);return [Math.hypot(q[0]-x,q[1]-y)/f,i];}).filter(q=>q[0]<22).sort((a,b)=>a[0]-b[0]);if(!L.length){if(K.heute)landZeig(+(v.target.dataset&&v.target.dataset.l||-1));return;}const eng=new Set(L.map(q=>o[q[1]][1]+','+o[q[1]][2])).size;
     if(eng>1&&K.w>40&&L[1][0]-L[0][0]<9){const [cx,cy]=kx(L[0][1]);karteFlug(cx,cy,K.w/3.2);}else location.hash='#/orte/'+L[0][1];});
+  e.addEventListener('pointermove',v=>{if(v.pointerType==='mouse'&&K.heute&&!P.size)landZeig(+(v.target.dataset&&v.target.dataset.l||-1));});e.addEventListener('pointerleave',()=>landZeig(-1));
   e.addEventListener('keydown',v=>{const s=K.w*.15,m={ArrowLeft:[-s,0],ArrowRight:[s,0],ArrowUp:[0,-s],ArrowDown:[0,s]}[v.key];if(m&&v.target===e){v.preventDefault();v.stopPropagation();K.x+=m[0];K.y+=m[1];karteZeig();}else if(v.key==='+'||v.key==='-')karteZoom(v.key==='+'?1.5:1/1.5);});}
 
 // ------------------------------------------------------------------ Die drei Zugänge auf der obersten Ebene
 const zugangHtml=()=>`<section class="gruppe"><h2>Anders eintauchen</h2><div class="zugang">`+
   `<a href="#/menschen"><svg viewBox="0 0 120 70" aria-hidden="true"><path d="M60 18v12M60 30H24v12M60 30h36v12M60 30v12M24 52v4M96 52v4"/><circle cx="60" cy="12" r="7"/><circle cx="24" cy="48" r="6"/><circle class="v" cx="60" cy="48" r="6"/><circle cx="96" cy="48" r="6"/></svg><span><b>Menschen</b><small>Reise von Adam bis Jesus</small></span></a>`+
-  `<a href="#/orte"><svg viewBox="0 0 120 70" aria-hidden="true"><path d="M8 52c14-6 20 2 32-4s10-20 24-22 18 8 28 2 12-14 22-14"/><path d="M78 60c2-8-3-12 0-20"/><circle class="v" cx="72" cy="42" r="5"/><circle cx="92" cy="48" r="3.500"/><circle cx="58" cy="54" r="3.500"/></svg><span><b>Orte</b><small>Karte mit allen Orten der Bibel</small></span></a>`+
+  `<a href="#/orte"><svg viewBox="0 0 120 70" aria-hidden="true"><path d="M8 52c14-6 20 2 32-4s10-20 24-22 18 8 28 2 12-14 22-14"/><path d="M78 60c2-8-3-12 0-20"/><circle class="v" cx="72" cy="42" r="5"/><circle cx="92" cy="48" r="3.500"/><circle cx="58" cy="54" r="3.500"/></svg><span><b>Orte</b><small>Karte mit allen Orten und Reisen</small></span></a>`+
   `<a href="#/zeit"><svg viewBox="0 0 120 70" aria-hidden="true"><path d="M8 40h104"/><circle cx="20" cy="40" r="5"/><circle cx="44" cy="40" r="5"/><circle cx="68" cy="40" r="5"/><circle class="v" cx="94" cy="40" r="7"/><path d="M20 32V20M44 48v10M68 32V20M94 50v10"/></svg><span><b>Zeit</b><small>Was wann geschah</small></span></a></div></section>`;
 function drawZugang(r){const m=$('#main');
-  m.innerHTML=`<div class="seite z-${r.z}">${r.z==='menschen'?(r.id?menschHtml(r.id):r.alle==='frauen'?frauenHtml():r.alle?menschenHtml():reiseHtml()):r.z==='zeit'?zeitHtml():orteHtml()}</div>`;
-  if(r.z==='orte')karteStart(r.id);
+  m.innerHTML=`<div class="seite z-${r.z}">${r.z==='menschen'?(r.alle==='frauen'?frauenHtml():r.alle?menschenHtml():reiseHtml()):r.z==='zeit'?zeitHtml():r.z==='arbeit'?arbeitHtml(r):orteHtml()}</div>`;
+  if(r.z==='orte')karteStart(r);
   if(r.z==='zeit')$$('[data-ep]').forEach(a=>r.id===a.dataset.ep&&a.setAttribute('aria-current','true'));
-  if(r.z==='menschen'&&r.id)$('.meilen [aria-current],.meilen .du')?.scrollIntoView({inline:'center',block:'nearest'});}
+}

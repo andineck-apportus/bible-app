@@ -157,6 +157,78 @@ def ortstexte(O, bg):
     return T, H
 
 
+RAHMEN = (-14.0, -14.0, 82.0, 66.0)   # lon/lat der Karte: weit mehr als die Orte der Bibel, damit beim Herauszoomen nichts abgeschnitten ist
+
+
+def grundkarte(O):
+    """Karte im Massstab der bisherigen, aber von Westafrika bis Indien. Land und Länder: Natural Earth (naturalearth-laender.json),
+    Flüsse und Seen: naturalearth-orient.json. Rückgabe: Masse und Pfade, die Länder einzeln mit Namen und Lage des Namens."""
+    kx, s, (a, u, z, o) = O["kx"], O["s"], RAHMEN
+    M = {"kx": kx, "s": s, "lon0": a, "la1": o, "w": round((z - a) * kx), "h": round((o - u) * s)}
+    ein = lambda f: json.loads((ROOT / "vendor/naturalearth" / f).read_text(encoding="utf-8"))
+    pf = lambda r, zu: "M" + "L".join(f"{(x - a) * kx:.1f} {(o - y) * s:.1f}" for x, y in r) + ("Z" if zu else "")
+
+    def mitte(r):
+        f = [x1 * y2 - x2 * y1 for (x1, y1), (x2, y2) in zip(r, r[1:] + r[:1])]
+        F = sum(f)
+        return [round(sum((p[k] + q[k]) * g for p, q, g in zip(r, r[1:] + r[:1], f)) / (3 * F), 2) for k in (0, 1)] + [abs(F) / 2]
+    L = []
+    for name, ringe in ein("naturalearth-laender.json")["laender"]:
+        gr = max(ringe, key=lambda r: mitte(r)[2])
+        m = mitte(gr)
+        L.append([name, "".join(pf(r, True) for r in ringe), m[:2], round((max(p[0] for p in gr) - min(p[0] for p in gr)) * kx)])
+    n = ein("naturalearth-orient.json")
+    return M | {"land": L, "fl": "".join(pf(z, False) for L in n["fluesse"].values() for z in L), "see": "".join(pf(z, True) for L in n["seen"].values() for z in L)}
+
+
+def reisen(O, P, epochen):
+    """app/lesefluss/welt/reisen.txt. Jede Station muss nach OpenBible.info im genannten Vers stehen («~»: Ausnahme, im Text erklärt)."""
+    nach, im = collections.defaultdict(list), collections.defaultdict(set)
+    for i, o in enumerate(O["orte"]):
+        nach[o[0]].append(i)
+    for bc, L in O["verse"].items():
+        for v, i in L:
+            im[f"{bc}.{v}"].add(i)
+    out = []
+    for z in (ROOT / "app/lesefluss/welt/reisen.txt").read_text(encoding="utf-8").splitlines():
+        if not z or z[0] == "#":
+            continue
+        if z[0] == "@":
+            rid, name, wer, ep, text, offen = z[1:].split("|")
+            wer = wer.split(",")
+            assert ep in epochen and all(p in P for p in wer), f"Reise {rid}: {ep} {[p for p in wer if p not in P]}"
+            out.append({"id": rid, "n": name, "p": wer, "e": ep, "t": text, "u": offen, "s": []})
+            continue
+        k, ref, text = z.split("|")
+        name, _, nr = k.partition("#")
+        ids = [nach[name][int(nr)]] if nr else [i for i in nach[name] if i in im[ref.rstrip("~")]]
+        assert ids and (ref[-1] == "~" or ids[0] in im[ref]), f"Reise {out[-1]['id']}: {ref} nennt {k} nicht"
+        out[-1]["s"].append([ids[0], ref.rstrip("~"), text])
+    return out
+
+
+def zeugen(b):
+    """Welche Handschrift und welche Ausgabe einen Vers hat: aus den CNTR-Transkriptionen (data/witness-texts/, CC BY-SA 4.0, nicht am
+    Faksimile geprüft). Je Vers eine Zeichenkette in der Reihenfolge der Zeugen: 1 = steht da, 0 = fehlt, - = hier nicht erhalten oder unsicher.
+    Verse, die alle grossen Zeugen haben, stehen auch drin: Der Urtext nennt zu jedem Vers seine Handschriften."""
+    jh = lambda w: next((int(x) for x in re.findall(r"(\d+)\. J", w["date_de"])), None) or next((int(x) // 100 + 1 for x in re.findall(r"(\d{3})", w["date_de"])), 99)
+    Z = []
+    for p in sorted((ROOT / "data/witness-texts").glob(f"CNTR-*-{b}.json")):
+        x = json.loads(p.read_text(encoding="utf-8"))
+        if x.get("edition"):
+            e = json.loads((ROOT / f"data/editions/{x['edition']}.json").read_text(encoding="utf-8"))
+            Z.append(((1, 0, x["edition"]), ["", x["edition"], e["about_de"], "", 1], x["verses"]))
+        else:
+            w = json.loads((ROOT / f"data/witnesses/{x['witness']}.json").read_text(encoding="utf-8"))
+            Z.append(((0, jh(w), x["witness"]), [w["symbol"], w["name_de"], w["date_de"], w["location_de"], 0, (w.get("facsimile") or [""])[0]], x["verses"]))
+    Z.sort(key=lambda z: z[0])
+    zeichen = lambda v: "-" if v is None or "~" in v[:2] and not re.search("[α-ωά-ώ]", v) else "0" if v.strip("¶") == "-" else "1"
+    V = {}
+    for r in {r for z in Z for r in z[2]}:
+        V[r] = "".join(zeichen(z[2].get(r)) for z in Z)
+    return {"z": [z[1] for z in Z], "v": V} if Z else None
+
+
 def heutige(orte, karte):
     """Heutige Länder und Städte (app/lesefluss/welt/heute.txt). Geprüft wird nur Grobes: Form, Lage auf dem Land (1:50 Mio., Küste mit
     Spielraum) und höchstens 30 km Abstand zu einem gleichnamigen Ort der Bibel."""
@@ -255,6 +327,9 @@ def baue(d):
     ueber = lies(BAU / "b/_overview.json.gz")["bg"]
     kurz = lambda x: {k: x[k] for k in ("topic", "text", "uncertain", "sources") if x.get(k)}
     groesse = {}
+    zusatz = dict(z.split("|") for z in (ROOT / "app/lesefluss/welt/zusatzverse.txt").read_text(encoding="utf-8").splitlines() if z and z[0] != "#")
+    fehlen = {r for b in buecher for r in (pak[b].get("ed_extra") or {}) if not text[b].get(r)}
+    assert fehlen == set(zusatz), f"zusatzverse.txt: {fehlen ^ set(zusatz)}"
     for b in buecher:
         fremd = {}
         for s in teile:
@@ -265,16 +340,18 @@ def baue(d):
             if q:
                 fremd[s] = q[:8]
         nt = next(g["testament"] for g in d["nav"]["groups"] if b in g["books"])
-        groesse[b] = schreib(b, {"p": vers[b], "x": fremd, "b": [kurz(x) for x in ueber if x.get("book") == b or x["scope"] == "testament" and x["testament"] == nt]})
+        zg = zeugen(b)
+        groesse[b] = schreib(b, {"p": vers[b], "q": zg, "e": {r: t for r, t in zusatz.items() if r[:3] == b}, "x": fremd, "b": [kurz(x) for x in ueber if x.get("book") == b or x["scope"] == "testament" and x["testament"] == nt]})
     hg = {x["topic"]: kurz(x) for b in buecher for x in pak[b]["bg"]} | {x["topic"]: kurz(x) for x in ueber}
     ot, oh = ortstexte(O, hg)
+    karte, R = grundkarte(O), reisen(O, P, {e["id"] for e in zeit})
     # Buch-Hintergrund für alle 66 Bücher auf der Seite des Buchs
     alle = {}
     for x in ueber:
         if x.get("book"):
             alle.setdefault(x["book"], []).append(kurz(x))
     schreib("buecher", alle)
-    g = schreib("welt", {"p": P, "z": zeit, "o": {k: O[k] for k in ("svg", "w", "h", "lon0", "la1", "s", "kx", "orte", "verse", "namen")}
-                         | {"heute": heutige(O["orte"], O), "t": ot, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
-    print(f"PASS: Welt: {len(P)} Menschen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte ({len(ot)} mit Text, {len(oh)} mit Hintergrund), {len(zeit)} Epochen, {g // 1000} kB; "
+    g = schreib("welt", {"p": P, "z": zeit, "r": R, "o": {k: O[k] for k in ("orte", "verse", "namen")} | karte
+                         | {"heute": heutige(O["orte"], karte), "t": ot, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
+    print(f"PASS: Welt: {len(P)} Menschen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte ({len(ot)} mit Text, {len(oh)} mit Hintergrund), {len(zeit)} Epochen, {len(R)} Reisen mit {sum(len(r['s']) for r in R)} Stationen, {g // 1000} kB; "
           f"Hintergrund aus Parallelstellen: {sum(1 for s in teile if nach[s])} Abschnitte verknüpft")

@@ -10,6 +10,7 @@ import json
 import pathlib
 import sys
 
+import build_source_map
 import lesefluss_welt
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -19,6 +20,20 @@ if not ZWISCHEN.is_file():
 d = json.loads(ZWISCHEN.read_text(encoding="utf-8"))
 lesefluss_welt.baue(d)   # Menschen, Orte, Zeit und Hintergrund: w/welt, w/buecher, w/<BUCH>
 lies = lambda p: json.loads((ROOT / p).read_text(encoding="utf-8"))
+
+
+def arbeitsweise():
+    """Wie wir arbeiten: alle Prozesse mit allen Fassungen (data/processes/) und der Quellenkatalog, für die Seiten #/arbeit."""
+    P = {}
+    for p in sorted((ROOT / "data/processes").glob("PROC-*.json")):
+        x = json.loads(p.read_text(encoding="utf-8"))
+        assert x["current"] in [v["version"] for v in x["versions"]], p.name
+        P[x["id"][5:]] = {"n": x["names"]["de"], "g": x["group"], "z": x["purpose_de"], "c": x["current"], "v": x["versions"]}
+    Q = [{k: x.get(k) for k in ("title", "url", "area", "layer", "rights", "license", "use", "why")} for x in build_source_map.catalog()]
+    lesefluss_welt.schreib("arbeit", {"p": P, "q": Q})
+
+
+arbeitsweise()
 
 
 def zaehlung():
