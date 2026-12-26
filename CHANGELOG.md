@@ -2,6 +2,15 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.0 — 2026-12-26 — Lesefluss ist die App
+
+- Neue Bedienung ([docs/LESEFLUSS.md](docs/LESEFLUSS.md)) ersetzt die frühere App: Text links, Kontext rechts bzw. als Blatt, Vers für Vers, Lesarten beim Vers, eigene Farben und Notizen, Suche und Tasten, Menschen im Stammbaum, Orte und dreizehn Reisen auf der Karte, Zeit.
+- Urtext nennt Ausgabe und Handschriften, bei späteren Zusätzen auch, wo der Vers fehlt.
+- «So arbeiten wir»: alle Prozesse mit allen Fassungen und die Quellen in der App; neue Fassungen PROC-VERDICHTUNG 2.3 und PROC-FREIGABE 3.0.
+- Eigene Bilder, Bildwerkstatt und frühere App nach `archive/bilder-2026-12/`. Bau in unter einer Minute statt rund 30 Minuten.
+- Nicht übernommen: englische Bedienung, Merkverse und Lernmodus, Kunstbilder, Einzeldatei zum Offline-Lesen.
+- Alle neuen Texte sind Entwürfe, fachlich nicht geprüft.
+
 ## v0.149 — 2026-11-21 — «Züritüütsch» statt «Züridüütsch»
 
 - Die Mundart heisst überall «Züritüütsch» (App, Daten, Doku, Werkzeuge), wie bei Gallmann und in den Zürcher Bibelausgaben; `tüütsch` mit t als feste Regel. Regelwerk jetzt `docs/ZUERITUEUETSCH.md`; historische Werkzeuge `zueritueuetsch.py`, `zueritueuetsch_inhalte.py`. Frühere Fassungen im revision_log unverändert.
@@ -59,7 +68,7 @@ weiteren Instanz gegen den Text geprüft, keine fachliche und keine muttersprach
 
 ## v0.146 — 2026-10-28 — Bildlexikon im Aquarellstil
 
-Entscheid Andi Neck (2026-10-28): ein Bildlexikon mit gemalten Einzelbildern (PROC-BILD-AQUARELL 2.4, [docs/BILDSTIL.md](docs/BILDSTIL.md) Abschnitt 4).
+Entscheid Andi Neck (2026-10-28): ein Bildlexikon mit gemalten Einzelbildern (PROC-BILD-AQUARELL 2.4, [docs/BILDSTIL.md](archive/bilder-2026-12/docs/BILDSTIL.md) Abschnitt 4).
 - **Einzelporträts:** neuer Schritt `auto-figuren` der Action «bilder-aquarell» (nur malen: `figuren`). Je Lexikon-Eintrag des Stils ein Bild – Personen als Ganzkörper- bzw. Kniestück-Porträt, Gruppen als kleine Gruppe, Gegenstände, Orte, Zeichen als Vignette – nach Beschreibung, Stilreferenz und (Personen aus Joh 2) Figurenblatt. Automatische Prüfung wie bei den Szenen: Blindbeschreibung, Regeln (allgemein, Porträt, Figur; z. B. Maria deutlich älter, auch im Vergleichsbild neben dem Porträt Jesu, Gesicht Jesu voll sichtbar, kein sichtbarer Widerspruch zur Beschreibung, keine Attribute ausser Beschreibung und Lexikon), Vergleich mit Beschreibung; bei Fehlschlag neu malen (höchstens drei Runden). Ablage `data/illustrations/aquarell/figuren/<ID>.webp` (384 × 576), Prüfvermerk in `renderings[ID].check` des Stils. Werkzeug `scripts/authoring/bilder_aquarell_figuren.py`, Regeln `bilder_aquarell_daten/portraets.json`; Trockenlauf ohne API mit `--trocken` (`--platzhalter` spielt die Ablage durch).
 - **Szenen:** Geprüfte Porträts der vorkommenden Figuren gehen beim Malen als Vorlage mit, sofern die Figur im Szenenplan gleich beschrieben ist.
 - **Läufe auf einem anderen Branch als main** bleiben auf `bilder-auto/<Lauf>` und werden nicht automatisch übernommen; `bilder_merge.py` übernimmt Porträts (Bild und Prüfvermerk) wie Szenen.
@@ -110,7 +119,7 @@ Entscheide von Andi Neck (2026-10-28).
 
 ## v0.140 — 2026-10-28 — Bilder: automatische Prüfung, neue Beispiele, Versuche mit Strukturen
 
-Ziel (Andi Neck, 2026-10-28): Prozesse, Regeln und Prüfungen so festlegen, dass später kein Mensch mehr drüberschauen muss; mehr Beispiele, um das Regelwerk zu testen. Regelwerk in [docs/BILDSTIL.md](docs/BILDSTIL.md), Abschnitte 8 und 9.
+Ziel (Andi Neck, 2026-10-28): Prozesse, Regeln und Prüfungen so festlegen, dass später kein Mensch mehr drüberschauen muss; mehr Beispiele, um das Regelwerk zu testen. Regelwerk in [docs/BILDSTIL.md](archive/bilder-2026-12/docs/BILDSTIL.md), Abschnitte 8 und 9.
 - **Prüfregeln auf drei Ebenen:** allgemein (`pruefregeln.json`, versioniert), je Figur (`figuren.json` «pruef»), je Feld (Szenenplan «pruefung», mit B/R/I und Stelle); Pflicht und Soll, Zählregeln.
 - **Automatische Prüfung** (`scripts/authoring/bilder_pruefung.py`): Bildprüfmodell von OpenAI (getrennt vom Malmodell) beschreibt blind, beantwortet jede Regel einzeln, ordnet Figuren zu (Kopfpositionen) und vergleicht mit dem Moment; Schlussprüfung der fertigen Kachel.
 - **Ablauf ohne Handarbeit** (`bilder_aquarell_lauf.py`, Action «bilder-aquarell» `auto-neu` / `auto-pruefen`): malen, prüfen, beste Variante wählen, bei Fehlern mit Hinweis neu malen (höchstens drei Runden), ablegen, Blasen nach Kopfpositionen setzen, Schlussprüfung; Ergebnis auf Branch `bilder-auto/<Lauf>`.
@@ -145,7 +154,7 @@ Hinweis von Andi Neck (2026-10-27): Die Bilder waren am Rand abgeschnitten und z
 ## v0.136 — 2026-10-27 — Bildstil «Visuelle Bibel» V1.2; Johannes 2 als Aquarell-Comic
 
 Entscheid von Andi Neck (2026-10-27): Styleguide «Visuelle Bibel» V1.2 (minimalistischer Aquarell-Comic) ins Konzept aufnehmen und auf Johannes 2 anwenden; die bisherigen Bilder ersetzen.
-- **Konzept:** [docs/BILDSTIL.md](docs/BILDSTIL.md) gibt den Styleguide wieder (Gestaltung, Formen, Evidenz B/R/I, Figuren- und Objektkonsistenz, Kana-Fixpunkte, Freigabe) und ergänzt ihn: Stilreferenz nur für die Bildsprache, Erzählszenen gemalt und Masse/Strukturen aus Daten, B/R/I in der Legende, unsere Übersetzung als Textbasis, weiter geltende Darstellungsregeln (Jesus mit Gesicht, Gott nie als Mensch, «die Juden» neutral, Gewalt ohne Ausmalen), Einzelfelder mit Worten als Text. PDFs und Stilreferenz unter `docs/referenz/`; Verweise in AGENTS.md und BILDSPRACHE.md.
+- **Konzept:** [docs/BILDSTIL.md](archive/bilder-2026-12/docs/BILDSTIL.md) gibt den Styleguide wieder (Gestaltung, Formen, Evidenz B/R/I, Figuren- und Objektkonsistenz, Kana-Fixpunkte, Freigabe) und ergänzt ihn: Stilreferenz nur für die Bildsprache, Erzählszenen gemalt und Masse/Strukturen aus Daten, B/R/I in der Legende, unsere Übersetzung als Textbasis, weiter geltende Darstellungsregeln (Jesus mit Gesicht, Gott nie als Mensch, «die Juden» neutral, Gewalt ohne Ausmalen), Einzelfelder mit Worten als Text. PDFs und Stilreferenz unter `docs/referenz/`; Verweise in AGENTS.md und BILDSPRACHE.md.
 - **Herstellung:** Szenenplan und Figurenblatt (`scripts/authoring/bilder_aquarell_daten/`), Malwerkzeug `bilder_aquarell_gen.py` mit Action «bilder-aquarell» (OpenAI-Bildmodell, Vorlagen: Stilreferenz und Figurenblatt), Ablage `bilder_aquarell.py`: je Bildfeld ein gemaltes Bild (3 : 2), Sprechblasen als Text je Sprache (Hochdeutsch, Züridüütsch) darüber, Stichwortband aus dem Bildauftrag darunter; das Werkzeug prüft jede Blase wörtlich gegen den Lesetext (Kürzungen mit …).
 - **Johannes 2:** sieben gemalte Felder (Kana 3, Tempel 2, Jerusalem 2) auf Abschnittsebene, dieselben drei Hauptszenen auf Kapitelebene; auf der Versebene neben ihren Versen. Sechs zählbare Steinkrüge, Maria sichtbar älter als Jesus, der Speisemeister spricht zum Bräutigam, keine Verwandlungsszene, Geissel erhoben ohne Schlag.
 - **App:** Aquarellbilder ersetzen Anime und Symbol, wo vorhanden (kein Stilumschalter); gemalte Felder auf breiten Bildschirmen untereinander (höchstens 480 px); Legende mit «Was ist belegt?» (B/R/I je Feld mit Stelle), Herkunft als KI-Bild.
@@ -726,7 +735,7 @@ Hinweise Andi Neck:
 
 ## v0.65 — 2026-10-17 — Bilder für alle übersetzten Stellen, zwei Blindrunden
 
-- **Bilder auf allen Ebenen:** Für alle übersetzten Bücher (Matthäus, Markus, Lukas, Johannes, Philipper, Titus, 1–3 Johannes, Rut, Obadja, Jona) gibt es je Buch, Kapitel und Abschnitt ein Bild im Stil Symbol und im Stil Anime (358 Bildaufträge, 716 Bilder). Die Bilder setzt ein neuer Zeichner (`scripts/authoring/bilder_auto.py`) direkt aus dem Bildauftrag; Personen, Zeichen und Orte kommen aus dem Bildlexikon (jetzt 496 Einträge). Anleitung: [docs/BILDAUFTRAEGE-ANLEITUNG.md](docs/BILDAUFTRAEGE-ANLEITUNG.md).
+- **Bilder auf allen Ebenen:** Für alle übersetzten Bücher (Matthäus, Markus, Lukas, Johannes, Philipper, Titus, 1–3 Johannes, Rut, Obadja, Jona) gibt es je Buch, Kapitel und Abschnitt ein Bild im Stil Symbol und im Stil Anime (358 Bildaufträge, 716 Bilder). Die Bilder setzt ein neuer Zeichner (`scripts/authoring/bilder_auto.py`) direkt aus dem Bildauftrag; Personen, Zeichen und Orte kommen aus dem Bildlexikon (jetzt 496 Einträge). Anleitung: [docs/BILDAUFTRAEGE-ANLEITUNG.md](archive/bilder-2026-12/docs/BILDAUFTRAEGE-ANLEITUNG.md).
 - **Obere Ebenen ergänzt:** Erzeltern (Verheissung an Abraham), Landnahme, Königtum, Zerstörung und Rückkehr, Pfingsten mit Feuerzungen, der Weg nach Rom, die Briefe der Offenbarung an die Gemeinden; Propheten mit Linie vom Strahlenkranz.
 - **Zwei KI-Blindrunden** (getrennte Instanzen, nur Bild und Legende): Runde 1 über alle Anime-Bilder und eine Stichprobe der Symbolbilder, danach 20 Bereiche nachgebessert; Runde 2 über je ein Paket pro Bereich und Stil. Behoben im Zeichner: freundlichere Gesichter (feines Lid, höhere Brauen), Handlungslinien über den Köpfen statt durchs Gesicht, verbundene Sprechblasen, Leserichtung (wer zuerst spricht, steht links), Gruppen als Menge, abgewandte Figuren mit Hinterkopf, Sitzen und Knien, Gebetshände, Speien am Fischmaul, Linien zu freien Zeichen. Legenden beschreiben jetzt, was das Zeichen zeigt.
 - **Prüfvermerke** (`check`) für alle neuen Bilder mit Ergebnis und Restpunkten; nicht einzeln geprüfte Symbolbilder sind als solche gekennzeichnet.
@@ -789,7 +798,7 @@ Hinweise Andi Neck:
 - **Blindtest auf Verständlichkeit** in zwei Runden (getrennte KI-Instanz, nur Bild und Legende); Ergebnis und offene Punkte im Bild-Datensatz und im Legendenblatt. Kein Test mit Menschen.
 - **Legende** nach Lexikon: Figuren und Zeichen nach Art sortiert, Bildfelder mit Handlung, Prüfergebnis.
 - **Umschalter Text/Bild** auf dem Handy als kleine Symbolknöpfe neben «Verstehen»/«Geschichte».
-- **Schema v0.11:** neue Typen `figure` und `illustration_brief` (ohne Migration); Stil mit `renderings` statt eigener Figurenliste. Regeln in AGENTS.md (Lexikon, Bildauftrag, Blindtest, Synchronität) und [docs/BILDSPRACHE.md](docs/BILDSPRACHE.md).
+- **Schema v0.11:** neue Typen `figure` und `illustration_brief` (ohne Migration); Stil mit `renderings` statt eigener Figurenliste. Regeln in AGENTS.md (Lexikon, Bildauftrag, Blindtest, Synchronität) und [docs/BILDSPRACHE.md](archive/bilder-2026-12/docs/BILDSPRACHE.md).
 - Offen: ein verständlicheres Gottessymbol (die Hand aus der Wolke wird ersetzt).
 
 ## v0.55 — 2026-10-14 — Bildsprache (Stil «Symbol»)

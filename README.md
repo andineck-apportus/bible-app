@@ -5,17 +5,17 @@
 
 Git-versionierter Bibel-Wissensfundus: Quellen, Textbefunde, konkurrierende Interpretationen, Prinzipien und kontextabhängige Anwendungen nachvollziehbar miteinander verbinden.
 
-**Stand: 20. Oktober 2026 · UI v0.68 · Urtext: Matthäus, Markus, Lukas, Johannes, Philipper, Titus, 1–3 Johannes (Griechisch), Rut, Obadja, Jona (Hebräisch); ausgearbeitet: das Vaterunser (Lk 11,1–4) sowie Matthäus, Markus, Johannes, Rut, Obadja, Jona, Philipper, Titus und 1–3 Johannes ganz; Wörterbuch (UBS, CC BY-SA) im Wortblatt. Der Lesetext geht immer vom Urtext aus.**
+**Stand: 26. Dezember 2026 · Bibeltext aus dem Urtext übersetzt (Hochdeutsch und Züritüütsch): Matthäus, Markus, Lukas, Johannes, Philipper, Titus, 1–3 Johannes (Griechisch), Rut, Obadja, Jona (Hebräisch). KI-Entwürfe, fachlich und muttersprachlich nicht geprüft.**
 
-Dies ist der Konzept- und Datenprototyp, noch keine fertige Benutzer-App. Vorhanden sind 4509 strukturierte Datensätze, darunter:
+Vorhanden sind rund 15 000 strukturierte Datensätze, darunter:
 - der **ganze griechische Text des Markusevangeliums** (SBLGNT, 11 286 Wörter mit stabilen IDs) mit Lemma, Morphologie, Syntaxrollen, Referenten und Glossen aus MACULA Greek als eigener Annotationsschicht,
 - **929 Variantenstellen** auf Editionsebene aus dem SBLGNT-Apparat, an die Wörter gebunden, jede mit einer maschinell berechneten **Gesichertheitsbewertung** (Übereinstimmung der Editionen, Methode offengelegt),
 - die Pilotstudie Mk 3,22–30 mit Befunden, Deutungen, Prinzip, Anwendung und einer vollständigen deutschen Arbeitsübersetzung mit Wortzuordnung (KI-Entwurf, ungeprüft),
 - eine einheitliche Bibelstellen-Konvention, ein generisches Schema und ein Validator.
 
-**Hauptrichtung: die App** (`app/bible/`) – im Browser, veröffentlicht über Cloudflare Pages (siehe «Veröffentlichung»); zum Offline-Lesen als eigenständige HTML-Datei. Man liest die Bibel auf jeder Ebene fortlaufend (ganze Bibel, Testamente, Buchgruppen, Bücher, Kapitel, Abschnitte, Verse) und taucht an jeder Stelle eine Stufe tiefer. Die App ist für Leserinnen und Leser ohne Griechisch und Hebräisch gemacht: Lesarten (auf Wunsch bis zu den alten Handschriften), Hintergrund zur Zeit damals, Erklärungen und Quellen öffnen sich nur auf Wunsch; Urtext und Grammatik gibt es im Modus «Urtext und Details». Ausgearbeitet sind bisher Markus 3,20–35, das Vaterunser (Mt 6,5–15; Lk 11,1–4) sowie ganze Bücher: Philipper und Titus (Griechisch), Rut und Obadja (Hebräisch); sonst gibt es vorerst das Gerüst und ungeprüfte Zusammenfassungen. [Bedienung, Daten und Grenzen](docs/LESETIEFE-PROTOTYP.md).
+**Die App** (`app/lesefluss/`, https://atmo-bible.pages.dev/): ungestört lesen, an jeder Stelle eintauchen. Sechs Ebenen von der ganzen Bibel bis zum Vers; der Text steht links, der Kontext rechts (am Smartphone als Blatt): Damals, Verstehen, Urtext mit Handschriften, Verweise, eigene Notizen. Dazu Zugänge über Menschen (Stammbaum), Orte und Reisen (Karte) und Zeit. Wie gearbeitet wird, steht versioniert in der App unter «So arbeiten wir». [Regeln der Darstellung, Daten und Grenzen](docs/LESEFLUSS.md).
 
-Der frühere Studienprototyp (v0.9/v0.10) ist entfernt; er liegt nur noch in der Git-Historie. SQLite-Projektion und Handschriftenbelege fehlen noch.
+Die frühere App und alle eigenen Bilder liegen seit 2026-12-26 im [Archiv](archive/bilder-2026-12/README.md). SQLite-Projektion und Handschriftenbelege für alle Bücher fehlen noch.
 
 ## Einstieg
 
@@ -24,6 +24,8 @@ Der frühere Studienprototyp (v0.9/v0.10) ist entfernt; er liegt nur noch in der
 | [docs/VISION.md](docs/VISION.md) | Vision in vier Stufen: transparente Textbasis, Übertragung, Zoomstufen und Studienanleitung, Visualisierung und UX |
 | [LIZENZEN.md](LIZENZEN.md) | Eigene Inhalte CC0; freier Kern und Studienschicht; Lizenzen übernommener Fremddaten |
 | [Quellenkarte](app/quellenkarte/index.html) | Alle bekannten Quellen nach Schicht, Nutzungsrecht und Verwendung (aus `data/sources/`); Anfragen an Rechteinhaber: [docs/ANFRAGEN.md](docs/ANFRAGEN.md) |
+| [docs/LESEFLUSS.md](docs/LESEFLUSS.md) | Die App: Regeln der Oberfläche, Inhalte, Grenzen, Bauen |
+| [docs/PROZESSE.md](docs/PROZESSE.md) | Wie wir arbeiten: jeder Ablauf mit allen Fassungen |
 | [docs/GESICHERTHEIT.md](docs/GESICHERTHEIT.md) | Wie Unterschiede ausgegeben und nach Gesichertheit bewertet werden |
 | [CHANGELOG.md](CHANGELOG.md) | Änderungen und Entwicklung von v0.1 bis heute |
 | [docs/KONZEPT.md](docs/KONZEPT.md) | Ziel, Analyseebenen, Zoom-System und Kontextdimensionen |
@@ -48,7 +50,8 @@ python3 scripts/validate.py
 python3 scripts/test_validate.py
 python3 scripts/test_import.py
 python3 scripts/refs.py "Mk 3,22–30"   # Stelle in kanonische Form umwandeln
-python3 scripts/build_bible.py # App aus data/ bauen (Projektion aus scripts/project_study.py)
+python3 scripts/build_app.py            # App bauen (unter einer Minute)
+python3 -m http.server -d build/bible 8765   # ansehen: http://localhost:8765/
 ```
 
 Der Validator prüft das Schema (`schema/record.schema.json`, ausgewertete Teilmenge von JSON Schema), eindeutige IDs, Tags, Verweise zwischen Datensätzen einschliesslich Lesarten (`VAR-…:R1`) und Token-IDs, Annotationen, Bewertungen, alle Bibelstellen und die Trennung von freiem Kern (`data/`) und Studienschicht (`data-nc/`). Ein PASS ist keine wissenschaftliche Freigabe; typspezifische Pflichtfelder werden noch nicht geprüft.
@@ -109,13 +112,11 @@ python3 scripts/import_openbible_crossrefs.py bible_databases/sources/extras/cro
 
 Die Importer schreiben Quelle, Upstream-Commit, SHA-256, Lizenz und Importdatum in die Datensätze und brechen bei unsicherer Zuordnung ab bzw. führen nicht zuordenbare Einträge in `reports/` auf, statt sie zu raten. `scripts/import_morphgnt.py` ist der frühere Pilot-Importer (v0.6) und wird nur noch durch `scripts/test_import.py` geprüft.
 
-Prüfungen für die App (Node.js ≥ 18): `node scripts/test_bible.cjs`; Merkverse und Lernen: `node scripts/test_bible_lernen.cjs` (Playwright); Bedienung zusätzlich mit `npm install --no-save jsdom` und `node scripts/test_bible_dom.cjs`; Vorlesen und Seitenleiste mit Playwright: `node scripts/test_bible_vorlesen.cjs`, `node scripts/test_bible_sidebar.cjs`, `node scripts/test_bible_bilder.cjs`.
+Bedienung der App prüfen (Node.js ≥ 18, Playwright mit Chromium): `node scripts/test_app.cjs`; in zwei Hälften gleichzeitig mit `1/2` und `2/2`.
 
 ## Veröffentlichung
 
-GitHub Actions (`.github/workflows/deploy.yml`) baut und prüft bei jedem Pull Request; bei jedem Push auf `main` wird zusätzlich die aufgeteilte Fassung `build/bible/` auf **Cloudflare Pages** (Projekt `atmo-bible`) veröffentlicht. Die Pakete tragen eine Prüfsumme in der Adresse (`?v=…`) und dürfen deshalb lange im Cache bleiben (`build/bible/_headers`); `index.html` und `manifest.json` werden immer neu geprüft.
-
-Die Einzeldatei `app/bible/index.html` (alle Pakete eingebettet, rund 70 MB) ist nicht mehr im Repo: lokal mit `python3 scripts/build_bible.py` erzeugen; jede Ausführung in GitHub Actions legt sie als Download «atmo-bible-offline» ab.
+GitHub Actions (`.github/workflows/deploy.yml`) baut und prüft bei jedem Pull Request; bei jedem Push auf `main` wird `build/bible/` zusätzlich auf **Cloudflare Pages** (Projekt `atmo-bible`) veröffentlicht. Der Branch `ui-zoom-lesefluss` geht ohne die langen Prüfungen auf die Vorschau https://atmo-bible-feature.pages.dev/ (`deploy-feature.yml`). Die Pakete tragen eine Prüfsumme in der Adresse (`?v=…`) und dürfen deshalb lange im Cache bleiben; `index.html` wird immer neu geprüft. `lesen.html` leitet auf die App weiter.
 
 Einmalig nötig: im Repo die Geheimnisse `CLOUDFLARE_API_TOKEN` (Recht «Cloudflare Pages: Edit») und `CLOUDFLARE_ACCOUNT_ID` hinterlegen.
 
@@ -125,7 +126,8 @@ Einmalig nötig: im Repo die Geheimnisse `CLOUDFLARE_API_TOKEN` (Recht «Cloudfl
 - `data-nc/`: Studienschicht für nicht kommerziell lizenzierte Quellen (noch leer), siehe [LIZENZEN.md](LIZENZEN.md).
 - `schema/`: generisches Schema mit allen Typen und Statuswerten; typspezifische Schemas folgen.
 - `scripts/`: Prüfung, Import, Bibelstellen-Werkzeug; `scripts/migrations/` dokumentierte Datenmigrationen.
-- `app/bible/`: App; `template.html` ist die Vorlage, `index.html` die erzeugte eigenständige Seite (nicht im Repo, nicht von Hand bearbeiten).
+- `app/lesefluss/`: die App (Vorlage, Bedienung, Gestaltung, `welt/` mit Menschen, Orten, Reisen, Zeit); gebaut nach `build/bible/`.
+- `archive/bilder-2026-12/`: eigene Bilder, Bildwerkstatt und frühere App.
 - `reports/`: Auswertungen; `working-text-counts.json` ist eine ältere Demonstration ohne Aussagekraft für die Perikope.
 - `archive/packages/`: fünf unveränderte Originalpakete v0.1–v0.5.
 - `provenance/`: Paketprüfsummen, Dateiinventar und Migrationsprotokolle (`provenance/migrations/`).

@@ -1,5 +1,5 @@
 # Vorschau eines Feature-Branchs veröffentlichen (Cloudflare Pages, Projekt «atmo-bible-feature»):
-# https://atmo-bible-feature.pages.dev/ (App), /zoom.html (Ebenen-Zoom) und /lesen.html (Lesefluss).
+# https://atmo-bible-feature.pages.dev/
 # Entscheid Andi Neck 2026-12-09: Der Feature-Branch wird wie main automatisch veröffentlicht, damit Einbettungen (Videos,
 # Poster) sichtbar sind, die die Artefakt-Vorschau nicht zulässt. Gebaut wird ohne die langen Tests von deploy.yml; die laufen
 # vor dem Push in der Sitzung. Berührt main und https://atmo-bible.pages.dev/ nicht.
@@ -8,7 +8,7 @@ name: deploy-feature
 
 on:
   push:
-    branches: [ui-zoom-eintauchen, ui-zoom-lesefluss]
+    branches: [ui-zoom-lesefluss]
   workflow_dispatch:
 
 permissions:
@@ -24,26 +24,15 @@ env:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-      - name: Zwischenspeicher freigestellte Lexikon-Bilder
-        uses: actions/cache@v4
-        with:
-          path: .cache/freistellen
-          key: freistellen-${{ hashFiles('data/illustrations/aquarell/figuren/**') }}
-          restore-keys: freistellen-
-      - name: App und Ebenen-Zoom bauen
+      - name: App bauen
         run: |
-          pip install -q pillow
-          python3 scripts/build_zoom.py | tail -2   # baut die App gleich mit
-          if [ -f scripts/build_lesefluss.py ]; then python3 scripts/build_lesefluss.py; fi
+          python3 scripts/build_app.py
           echo "${GITHUB_REF_NAME} ${GITHUB_SHA}" > build/bible/stand.txt
       - name: Pages-Projekt anlegen (nur beim ersten Mal)
         env:

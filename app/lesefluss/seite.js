@@ -1,6 +1,6 @@
 'use strict';
-const {nav:NAV,sums:SUMS,sections:SECTIONS,videos:VIDEOS,bp:BP,zahl:ZAHL}=DATEN;
-// ------------------------------------------------------------------ Gerüst (Ebenen und Abschnitte wie in app/zoom/template.html)
+const {nav:NAV,sums:SUMS,sections:SECTIONS,videos:VIDEOS,bp:BP,zahl:ZAHL,v:VERSION}=DATEN;
+// ------------------------------------------------------------------ Gerüst (Ebenen und Abschnitte)
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],W=document.documentElement;
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const BOOK=Object.fromEntries(NAV.books.map((b,i)=>[b.code,{...b,i,n:b.verses_per_chapter.length,abbr:(b.alias||[])[0]||b.abbr}]));
@@ -53,7 +53,7 @@ function parse(h){
 }
 const url={v:(b,c,v)=>`#/${b}/${c}/${v}`,les:(b,c,v)=>`#/${b}/${c}${v>1?','+v:''}`};
 let cur={lv:0},pos=mem.get('stelle',null),selSec=null;   // pos: {b,c,v}, die Stelle oben im Lesetext
-// Bücher ohne eigenen Text: Der Vers öffnet sich in der Lutherbibel, gezählt wie in deutschen Bibeln (DATEN.zahl, scripts/build_lesefluss.py)
+// Bücher ohne eigenen Text: Der Vers öffnet sich in der Lutherbibel, gezählt wie in deutschen Bibeln (DATEN.zahl, scripts/build_app.py)
 const LUT='https://www.bibleserver.com/LUT/',deut=p=>{const x=p.v&&!hasText(p.b,p.c)&&((ZAHL[p.b]||{})[p.c]||[]).find(x=>p.v>=x[0]&&p.v<=x[1]);return x?{b:p.b,c:x[2],v:p.v+x[3]}:p;};
 const extern=p=>LUT+encodeURIComponent(`${BOOK[p.b].de.replace('. ','.')}${p.c}${p.v?','+p.v:''}`);
 const refText=ref=>{const [a,z]=ref.split('-'),p=deut(pt(a)),q=z&&deut(pt(z)),n=(BOOK[p.b]||{}).abbr||p.b;return p.v?`${n} ${q?span(p.c,p.v,q.c,q.v):p.c+','+p.v}`:p.c?`${n} ${p.c}`:(BOOK[p.b]||{}).de||p.b;};
@@ -72,7 +72,7 @@ const satz=s=>{const t=plain(s),re=/[^\s.]{2}[.!?][»"”’)]*(?=\s+[«"A-ZÄÖ
 
 // ------------------------------------------------------------------ Pakete der App (b/…, l/de/…, z/…)
 const PACK={},WAIT={};
-async function fetchPack(n){const res=await fetch(n+'.json.gz');if(!res.ok)throw new Error(n+' '+res.status);const buf=new Uint8Array(await res.arrayBuffer());
+async function fetchPack(n){const res=await fetch(n+'.json.gz'+(VERSION[n]?'?v='+VERSION[n]:''));if(!res.ok)throw new Error(n+' '+res.status);const buf=new Uint8Array(await res.arrayBuffer());
   return JSON.parse(buf[0]===0x1f&&buf[1]===0x8b?await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text():new TextDecoder().decode(buf));}
 const load=n=>PACK[n]?Promise.resolve(PACK[n]):WAIT[n]||(WAIT[n]=fetchPack(n).then(d=>{PACK[n]=d;if(/^l\/\w+\/[0-9A-Z]{3}$/.test(n))zusaetze(n.slice(-3));return d;}).finally(()=>delete WAIT[n]));
 // Züritüütsch: Titel, Zusammenfassungen und Erklärungen, soweit übersetzt, ersetzen das Hochdeutsche; der Rest bleibt hochdeutsch
@@ -207,6 +207,8 @@ const det=(h,b,open)=>b?`<details${open?' open':''}><summary>${esc(h)}</summary>
 const TRAD={jewish:'Jüdisch',church_fathers:'Alte Kirche',reformation:'Reformation',modern:'Neuzeit'};
 const BRUECKE={narrative:'Was die Erzählung zeigt',parable:'Was das Gleichnis zeigt',law:'Wie Traditionen damit umgehen',prayer:'Mitbeten',psalm:'Mitbeten',prophecy:'Wie es gelesen wurde',apocalyptic:'Wie es gelesen wurde'};   // Brücke je Textart (PROC-DAMALS-HEUTE 2.0)
 // Verweis auf die Arbeitsweise, genau auf die Fassung, nach der der Inhalt entstanden ist
+// Unter jedem eigenen Text: was er ist, wie weit er geprüft ist, und die Regeln, nach denen er entstanden ist
+const eigenHtml=b=>`<p class="leise eigen">Eigene Übersetzung aus dem ${groupOf(b).testament==='OT'?'Hebräischen':'Griechischen'}, noch ein Entwurf. <a href="#/arbeit/${SET.spr==='gsw'?'MUNDART':'UEBERSETZUNG'}">So übersetzen wir</a></p>`;
 const wegHtml=(ref,t)=>{const [id,v]=ref.replace('PROC-','').split('@');return `<p class="ak"><a href="#/arbeit/${id}${v?'/'+v:''}">${esc(t)}${v?` (Fassung ${esc(v)})`:''}</a></p>`;};
 function verstehenHtml(s,k){   // Worum es geht, Übersetzung, Deutungen, wie andere die Stelle gelesen haben, Fragen
   const B=PACK['b/'+s.book]||{},mine=x=>[s.id,s.unit].includes(x.subject)||(x.subjects||[]).includes(s.id),core=coreOf(s);
@@ -342,7 +344,7 @@ function drawVers(){
   for(let i=0;i<cuts.length-1;i++){if(ZU[ref]&&cuts[i]===ZU[ref])h+='<span class="zus">';const [x,y]=[cuts[i],cuts[i+1]],g=G.find(g=>g.a<=x&&g.b>=y),m=M.filter(m=>m.a<=x&&m.b>=y&&m.k.f!=='').pop();let q=esc(t.slice(x,y));if(g)q=`<span class="dw${pick===g.g?' on':''}" data-g="${g.g}">${q}</span>`;h+=m?`<mark class="m h${m.k.f}" style="color:inherit">${q}</mark>`:q;}
   if(ZU[ref])h+='</span>';
   h+=(MV[ref]||[]).filter(([k])=>k.n).map(([k])=>`<button class="nz" data-notiz="${k.id}" aria-label="Notiz öffnen">${IC.notiz}</button>`).join('');
-  $('#main').innerHTML=`<div class="tief"><p class="eb"><a href="${url.les(b,s.c0,s.v0)}">${esc(plain(s.title))}</a></p><h1>${esc(BOOK[b].de)} ${c},${v}</h1>${t?`<p class="vers v" data-r="${ref}"><span class="t">${h}</span></p>${ref in ZU?`<p class="leise zuh">${ZU[ref]?'Der abgesetzte Teil':'Dieser Vers'} fehlt in den ältesten erhaltenen Handschriften und gilt meist als spätere Ergänzung. ${ZU[ref]?'':fehltIn(ref)} <button class="lk" data-tab="urtext">Alle Handschriften</button></p>`:''}<p class="akt" style="margin-top:14px"><button class="kn2" data-do="versmarke">${IC.notiz}Markieren</button></p>`:fehltHtml(ref)}`+
+  $('#main').innerHTML=`<div class="tief"><p class="eb"><a href="${url.les(b,s.c0,s.v0)}">${esc(plain(s.title))}</a></p><h1>${esc(BOOK[b].de)} ${c},${v}</h1>${t?`<p class="vers v" data-r="${ref}"><span class="t">${h}</span></p>${ref in ZU?`<p class="leise zuh">${ZU[ref]?'Der abgesetzte Teil':'Dieser Vers'} fehlt in den ältesten erhaltenen Handschriften und gilt meist als spätere Ergänzung. ${ZU[ref]?'':fehltIn(ref)} <button class="lk" data-tab="urtext">Alle Handschriften</button></p>`:''}<p class="akt" style="margin-top:14px"><button class="kn2" data-do="versmarke">${IC.notiz}Markieren</button></p>${eigenHtml(b)}`:fehltHtml(ref)}`+
     (al.length?`<section class="block" id="lesarten"><h2>${big.length?'Hier gehen die Ausgaben auseinander':'Verschiedene Lesarten'}</h2>${big.map(lesartHtml).join('')}${small.length?`<details><summary>${small.length===1?'Ein kleiner Unterschied':small.length+' kleine Unterschiede'}</summary>${small.map(lesartHtml).join('')}</details>`:''}</section>`:'')+
     (cmp.length?`<section class="block"><h2>Zum Vergleich</h2><div class="ub">${cmp.map(x=>`<p>${esc(x.text)}<small>${esc(x.title)}</small></p>`).join('')}</div></section>`:'')+footNav(...neighbours(cur))+'</div>';
 }

@@ -6,6 +6,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 
@@ -15,7 +16,14 @@ def run(root):
                           env={**os.environ, "BIBLE_APP_ROOT": str(root)})
 
 
+POOL, LAEUFE = ThreadPoolExecutor(min(4, os.cpu_count() or 1)), []   # jeder Fall hat seine eigene Kopie der Daten; vier laufen gleichzeitig
+
+
 def case(name, mutate, expect):
+    LAEUFE.append((name, POOL.submit(_case, name, mutate, expect)))
+
+
+def _case(name, mutate, expect):
     with tempfile.TemporaryDirectory() as tmp:
         root = pathlib.Path(tmp)
         shutil.copytree(ROOT / "data", root / "data")
@@ -220,22 +228,6 @@ case("NC-Quelle im freien Kern", nc_in_core, "nicht kommerzielle Quelle im freie
 
 
 
-def portraet_ohne_datei(root):
-    p = root / "data/illustrations/styles/ILLSTYLE-AQUARELL.json"
-    d = json.loads(p.read_text())
-    d["renderings"]["FIG-JESUS"].update(image="data/illustrations/aquarell/figuren/FIG-JESUS-FEHLT.webp",
-                                        check={"stufe": "entwurf", "ergebnis": "bestanden", "datum": "2026-10-28"})
-    write(p, d)
-
-
-def portraet_ohne_check(root):
-    p = root / "data/illustrations/styles/ILLSTYLE-AQUARELL.json"
-    d = json.loads(p.read_text())
-    d["renderings"]["FIG-JESUS"]["image"] = "data/illustrations/aquarell/figurenblatt.webp"
-    d["renderings"]["FIG-JESUS"].pop("check", None)
-    write(p, d)
-
-
-case("Porträt im Bildlexikon ohne Datei", portraet_ohne_datei, "für FIG-JESUS fehlt")
-case("Porträt im Bildlexikon ohne Prüfvermerk", portraet_ohne_check, "ohne Prüfvermerk")
-print("PASS: validator negative tests (NC-Trennung, Annotation, Bewertung, Bibelstelle, Hintergrund, Übersetzungsentscheidung, Lokalisierung inkl. veraltet, Stellen-Marken, Überschneidung, Quellenkatalog, Weiterdenken inkl. Zitate wörtlich, Prüfvermerk, «…?», Kirchliche Lehre, Werktitel, Porträts im Bildlexikon)")
+for name_, lauf in LAEUFE:
+    lauf.result()   # wirft die Abweichung des Falls
+print("PASS: validator negative tests (NC-Trennung, Annotation, Bewertung, Bibelstelle, Hintergrund, Übersetzungsentscheidung, Lokalisierung inkl. veraltet, Stellen-Marken, Überschneidung, Quellenkatalog, Weiterdenken inkl. Zitate wörtlich, Prüfvermerk, «…?», Kirchliche Lehre, Werktitel)")

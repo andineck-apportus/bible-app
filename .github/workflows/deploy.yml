@@ -1,4 +1,4 @@
-# Bauen, prüfen und veröffentlichen (Cloudflare Pages).
+# Bauen, prüfen und veröffentlichen (Cloudflare Pages, https://atmo-bible.pages.dev/).
 # Bei Pull Requests: bauen und prüfen. Bei jedem Push auf main: zusätzlich veröffentlichen.
 # Geheimnisse im Repo (Settings → Secrets and variables → Actions):
 #   CLOUDFLARE_API_TOKEN   Token mit Recht «Cloudflare Pages: Edit»
@@ -22,11 +22,27 @@ env:
   PAGES_PROJECT: atmo-bible
 
 jobs:
-  build:
+  daten:
     runs-on: ubuntu-latest
-    # 75 Minuten: Ohne Zwischenspeicher (er verfällt nach sieben Tagen ohne Lauf) dauert allein
-    # das Freistellen im Schritt «App bauen» rund eine halbe Stunde.
-    timeout-minutes: 75
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Daten prüfen
+        run: |
+          set -o pipefail
+          python3 scripts/validate.py | tail -3
+      - name: Python-Tests
+        run: |
+          python3 scripts/test_validate.py
+          python3 scripts/test_versification.py
+          python3 scripts/test_import.py
+
+  app:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,68 +51,24 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-
-      - name: Daten prüfen
-        run: python3 scripts/validate.py | tail -3
-      - name: Python-Tests
-        run: |
-          python3 scripts/test_validate.py
-          python3 scripts/test_versification.py
-          python3 scripts/test_import.py
-      - name: Zwischenspeicher freigestellte Lexikon-Bilder
-        id: freistellen
-        uses: actions/cache/restore@v4
-        with:
-          path: .cache/freistellen
-          key: freistellen-${{ hashFiles('data/illustrations/aquarell/figuren/**') }}
-          restore-keys: freistellen-
       - name: App bauen
         run: |
-          pip install -q pillow   # Freistellen der Lexikon-Bilder in Strukturbildern (vignetten.freistellen)
-          python3 scripts/build_bible.py | tail -1
-      # Gleich nach dem Bauen sichern, nicht erst am Ende des Jobs: Sonst geht der Zwischenspeicher
-      # verloren, wenn ein späterer Schritt scheitert oder die Zeit abläuft, und der nächste Lauf
-      # stellt wieder alles neu frei.
-      - name: Zwischenspeicher sichern
-        if: steps.freistellen.outputs.cache-hit != 'true'
-        uses: actions/cache/save@v4
-        with:
-          path: .cache/freistellen
-          key: ${{ steps.freistellen.outputs.cache-primary-key }}
-
-      - name: Layout der Strukturbilder (Überlappungen, Abstände, Ränder)
+          python3 scripts/build_app.py
+          echo "${GITHUB_REF_NAME} ${GITHUB_SHA}" > build/bible/stand.txt
+      - name: Bedienung im Browser prüfen
         run: |
-          pip install -q playwright pillow
-          python3 -m playwright install chromium
-          python3 scripts/authoring/struktur_layout.py
-
-      - name: Testwerkzeuge
-        run: |
-          npm install --no-save --no-audit --no-fund jsdom playwright
+          npm install --no-save --no-audit --no-fund playwright
           npx playwright install --with-deps chromium
-      - name: App-Tests
-        run: |
-          set -e
-          for t in test_bible test_bible_dom test_bible_bilder test_bible_sidebar test_bible_vorlesen test_bible_lernen test_bible_navigation test_bible_merkbilder test_bible_zugaenge; do
-            node scripts/$t.cjs
-          done
-          node scripts/test_bible_split.cjs bible
-
-      - name: Veröffentlichung hochladen (aufgeteilte Fassung)
+          node scripts/test_app.cjs
+      - name: Veröffentlichung hochladen
         uses: actions/upload-artifact@v4
         with:
           name: site
           path: build/bible
           retention-days: 7
-      - name: Einzeldatei zum Herunterladen (offline)
-        uses: actions/upload-artifact@v4
-        with:
-          name: atmo-bible-offline
-          path: app/bible/index.html
-          retention-days: 30
 
   deploy:
-    needs: build
+    needs: [daten, app]
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 15

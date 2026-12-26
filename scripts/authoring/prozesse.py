@@ -215,15 +215,17 @@ v22 = [
     s("v5", "pruefung", "Zusammenfassung prüfen", "Eine weitere Instanz prüft gegen den übersetzten Text, dann sprachlich in allen Sprachen.", prueft=["treu", "Umfang je Ebene", "sprachlich richtig"], zurueck=("v4", "Mangel")),
     s("v6", "werkzeug", "Gleichlauf", "Fingerabdrücke der Verse; ändert sich der Text, meldet der Validator die Zusammenfassung als veraltet.", prueft=["Text unverändert seit Prüfung"], zurueck=("v2", "Text geändert")),
 ]
+v23 = v22[:5] + [s("v5b", "werkzeug", "Merkbild zeichnen", "Der Aufbau des Abschnitts wird aus der Kernanalyse gezeichnet, mit Kerngedanke und den Stellen der Glieder.", "Merkbild")] + v22[5:]
 v10 = [s("v4", "bearbeitung", "Zusammenfassen", "Zusammenfassung je Ebene direkt aus dem Text."),
        s("v5", "pruefung", "Prüfen", "Eine weitere Instanz prüft gegen den Text.", prueft=["treu"], zurueck=("v4", "Mangel"))]
 P["PROC-VERDICHTUNG"] = {"names": {"de": "Kernanalyse und Zusammenfassungen", "en": "Core analysis and summaries"}, "group": "inhalt",
-    "purpose_de": "Auf jeder Ebene verdichten, nicht nacherzählen; Zusammenfassung und Bild aus derselben Kernanalyse.",
+    "purpose_de": "Auf jeder Ebene verdichten, nicht nacherzählen; Zusammenfassung und Merkbild aus derselben Kernanalyse.",
     "versions": [
         fassung("1.0", "2026-10-12", "Erste Fassung: Zusammenfassungen direkt aus dem Text.", v10, "Gegen den Text geprüft.", ENTWURF),
         fassung("2.0", "2026-10-23", "Kernanalyse als gemeinsame Grundlage von Zusammenfassung und Bild; feste Umfänge je Ebene.", ohne(v22, "v1"), "Kernanalyse und Zusammenfassung geprüft.", ENTWURF, docs=["docs/VERDICHTUNG.md"]),
         fassung("2.1", "2026-10-24", "Struktur zuerst: Strukturanalyse vor der Kernanalyse; kein Glied der Logik fällt weg.", v22, "Struktur, Kernanalyse und Zusammenfassung geprüft.", ENTWURF, docs=["docs/VERDICHTUNG.md", "docs/STRUKTURKATALOG.md"]),
-        fassung("2.2", "2026-10-25", "Umfang je Ebene geschärft: Abschnitt verliert keine relevante Information; Kapitel enthält jede Abschnitts-Kernaussage.", v22, "Struktur, Kernanalyse und Zusammenfassung geprüft.", ENTWURF, docs=["docs/VERDICHTUNG.md", "docs/STRUKTURKATALOG.md"])]}
+        fassung("2.2", "2026-10-25", "Umfang je Ebene geschärft: Abschnitt verliert keine relevante Information; Kapitel enthält jede Abschnitts-Kernaussage.", v22, "Struktur, Kernanalyse und Zusammenfassung geprüft.", ENTWURF, docs=["docs/VERDICHTUNG.md", "docs/STRUKTURKATALOG.md"]),
+        fassung("2.3", "2026-12-26", "Ohne eigene Bilder (Entscheid Herausgeber): Aus der Kernanalyse entstehen Zusammenfassung und Merkbild (Aufbau des Abschnitts als gezeichnete Struktur mit Kerngedanke).", v23, "Struktur, Kernanalyse, Zusammenfassung und Merkbild geprüft.", ENTWURF, docs=["docs/VERDICHTUNG.md", "docs/STRUKTURKATALOG.md", "docs/LESEFLUSS.md"])]}
 
 # ------------------------------------------------------------------ Bildauftrag
 b20 = [
@@ -235,8 +237,8 @@ b20 = [
 P["PROC-BILDAUFTRAG"] = {"names": {"de": "Bildauftrag", "en": "Picture brief"}, "group": "bild",
     "purpose_de": "Vor jedem Bild steht ein stilunabhängiger Auftrag, der gegen den Text geprüft ist.",
     "versions": [
-        fassung("1.0", "2026-10-14", "Erste Fassung: Bildlexikon und Bildaufträge.", [x for x in b20 if x["id"] != "a2"], "Auftrag geprüft.", docs=["docs/BILDSPRACHE.md", "docs/BILDAUFTRAEGE-ANLEITUNG.md"]),
-        fassung("2.0", "2026-10-23", "Aus der Kernanalyse; Worte im Bild (Stichwortband, Sprechblasen) in allen Sprachen.", b20, "Auftrag und Worte geprüft.", docs=["docs/BILDAUFTRAEGE-ANLEITUNG.md", "docs/VERDICHTUNG.md"])]}
+        fassung("1.0", "2026-10-14", "Erste Fassung: Bildlexikon und Bildaufträge.", [x for x in b20 if x["id"] != "a2"], "Auftrag geprüft.", docs=["archive/bilder-2026-12/docs/BILDSPRACHE.md", "archive/bilder-2026-12/docs/BILDAUFTRAEGE-ANLEITUNG.md"]),
+        fassung("2.0", "2026-10-23", "Aus der Kernanalyse; Worte im Bild (Stichwortband, Sprechblasen) in allen Sprachen.", b20, "Auftrag und Worte geprüft.", docs=["archive/bilder-2026-12/docs/BILDAUFTRAEGE-ANLEITUNG.md", "docs/VERDICHTUNG.md"])]}
 
 z20 = [
     s("z1", "werkzeug", "Zeichnen", "Das Werkzeug zeichnet das Bild aus Bildauftrag und Zeichen des Bildlexikons (Stil Symbol bzw. Anime)."),
@@ -249,8 +251,8 @@ P["PROC-BILD-ZEICHNUNG"] = {"names": {"de": "Gezeichnete Bilder (Symbol, Anime)"
     "purpose_de": "Bilder aus Zeichen des Bildlexikons, mit Blindtest geprüft. Abgelöst durch den Aquarellstil, wo dieser vorliegt.",
     "versions": [
         fassung("1.0", "2026-10-14", "Erste Fassung: Blindtest mit Legende.", ersetze(ohne(z20, "z2"), "z3", s("z3", "pruefung", "Blindtest", "Eine weitere Instanz beschreibt das Bild mit der Legende, ohne den Auftrag.", prueft=["Handelnde", "Wer-zu-wem", "Reihenfolge"], zurueck=("z1", "Abweichung"))),
-                "Blindtest ohne Abweichung oder Restpunkte vermerkt.", docs=["docs/BILDSPRACHE.md"]),
-        fassung("2.0", "2026-10-22", "Blindtest ohne Legende mit Zielwerten; Anordnung im Browser geprüft.", z20, "Zielwerte erreicht oder Restpunkte vermerkt.", docs=["docs/BILDPROZESS.md", "docs/SYMBOLPROZESS.md"])]}
+                "Blindtest ohne Abweichung oder Restpunkte vermerkt.", docs=["archive/bilder-2026-12/docs/BILDSPRACHE.md"]),
+        fassung("2.0", "2026-10-22", "Blindtest ohne Legende mit Zielwerten; Anordnung im Browser geprüft.", z20, "Zielwerte erreicht oder Restpunkte vermerkt.", docs=["archive/bilder-2026-12/docs/BILDPROZESS.md", "archive/bilder-2026-12/docs/SYMBOLPROZESS.md"])]}
 
 # ------------------------------------------------------------------ Aquarell
 aq21 = [
@@ -308,22 +310,22 @@ aq10 = [
 P["PROC-BILD-AQUARELL"] = {"names": {"de": "Bilder im Aquarellstil", "en": "Watercolour pictures"}, "group": "bild",
     "purpose_de": "Gemalte Szenen nach dem Styleguide «Visuelle Bibel», geprüft nach festen Regeln, bis kein Mensch mehr drüberschauen muss.",
     "versions": [
-        fassung("1.0", "2026-10-27", "Styleguide V1.2 übernommen; Auswahl und Blasen von Hand, Blindtest.", aq10, "Blindtest ohne Abweichung, offene Punkte vermerkt.", docs=["docs/BILDSTIL.md"]),
+        fassung("1.0", "2026-10-27", "Styleguide V1.2 übernommen; Auswahl und Blasen von Hand, Blindtest.", aq10, "Blindtest ohne Abweichung, offene Punkte vermerkt.", docs=["archive/bilder-2026-12/docs/BILDSTIL.md"]),
         fassung("2.0", "2026-10-28", "Automatische Prüfung: Regeln auf drei Ebenen, Wahl der Variante, Blasen und Schlussprüfung ohne Handarbeit.", aq20,
-                "Alle Pflichtregeln und die Schlussprüfung bestanden.", regeln=["scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28"], docs=["docs/BILDSTIL.md"]),
+                "Alle Pflichtregeln und die Schlussprüfung bestanden.", regeln=["archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28"], docs=["archive/bilder-2026-12/docs/BILDSTIL.md"]),
         fassung("2.1", "2026-10-28", "Köpfe auf Koordinatengitter, Zweitmeinung (Mehrheit aus drei), beste Blasenanordnung, feste Regeln für Platz, Schriftgrösse und Reihenfolge schon bei der Wahl.", aq21,
-                "Alle Pflichtregeln und die Schlussprüfung bestanden.", regeln=["scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28b"], docs=["docs/BILDSTIL.md"]),
+                "Alle Pflichtregeln und die Schlussprüfung bestanden.", regeln=["archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28b"], docs=["archive/bilder-2026-12/docs/BILDSTIL.md"]),
         fassung("2.2", "2026-10-28", "Blasen nur auf leerem Papier (Belegungskarte aus dem Bild), Mindestabstand zum Rand, keine Spitze durch eine andere Blase; Umriss mit Spitze als eine Linie, abgeschwächt und leicht von Hand gezogen (Hinweise Herausgeber).", aq22,
-                "Alle Pflichtregeln und die Schlussprüfung bestanden.", regeln=["scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28b"], docs=["docs/BILDSTIL.md"]),
+                "Alle Pflichtregeln und die Schlussprüfung bestanden.", regeln=["archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28b"], docs=["archive/bilder-2026-12/docs/BILDSTIL.md"]),
         fassung("2.3", "2026-10-28", "Zwei prüfende Instanzen: eine günstige prüft alles, eine genauere entscheidet nur, wo eine Pflichtregel nicht besteht (Messung am Prüfsatz mit 20 Bildern bekannten Urteils). Gesicht Jesu: auch schräg oder im Profil gilt als sichtbar.", aq23,
-                "Alle Pflichtregeln und die Schlussprüfung bestanden.", regeln=["scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d"], docs=["docs/BILDSTIL.md"]),
+                "Alle Pflichtregeln und die Schlussprüfung bestanden.", regeln=["archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d"], docs=["archive/bilder-2026-12/docs/BILDSTIL.md"]),
         fassung("2.4", "2026-10-28", "Bildlexikon im Aquarellstil (Entscheid Herausgeber): je Lexikon-Eintrag ein gemaltes Einzelporträt bzw. eine Vignette, automatisch geprüft wie die Szenen (Blindbeschreibung, Regeln, Vergleich mit Beschreibung und Lexikon); geprüfte Porträts gehen beim Malen der Szenen als Vorlage mit.", aq24,
                 "Alle Pflichtregeln und die Schlussprüfung bestanden; Porträts: alle Pflichtregeln bestanden.",
-                regeln=["scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d", "scripts/authoring/bilder_aquarell_daten/portraets.json@2026-10-28"], docs=["docs/BILDSTIL.md"]),
+                regeln=["archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d", "archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/portraets.json@2026-10-28"], docs=["archive/bilder-2026-12/docs/BILDSTIL.md"]),
         fassung("2.4", "2026-11-21", "Form je Feld (Entscheid Herausgeber nach der Analyse Visuelle Sprache): gemalt wird nur, was erzählt wird; Strukturbilder zeichnet das Werkzeug aus Daten. Buchgerüst aller 66 Bücher, vorläufig von oben, wo Abschnittsanalysen fehlen.", aq24,
-                "Gemalte Felder: alle Pflichtregeln und die Schlussprüfung bestanden; Strukturfelder: feste Prüfungen des Werkzeugs bestanden.", regeln=["scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d"], docs=["docs/BILDSTIL.md", "docs/VISUELLE-SPRACHE.md"]),
+                "Gemalte Felder: alle Pflichtregeln und die Schlussprüfung bestanden; Strukturfelder: feste Prüfungen des Werkzeugs bestanden.", regeln=["archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d"], docs=["archive/bilder-2026-12/docs/BILDSTIL.md", "archive/bilder-2026-12/docs/VISUELLE-SPRACHE.md"]),
         fassung("2.5", "2026-11-21", "Strukturbilder mit Bildern aus dem Bildlexikon (Rückmeldung Herausgeber): die Anordnung zeichnet das Werkzeug aus Daten, Personen, Orte, Gegenstände und Zeichen der Glieder sind die gemalten, geprüften Einzelbilder des Bildlexikons, Gott der gezeichnete Strahlenkranz; Rahmen und Mitte als ineinanderliegende Rahmen; Betonung als Fläche statt Rahmen, Layoutprüfung aller Kacheln auf Überlappungen.", aq25,
-                "Gemalte Felder: alle Pflichtregeln und die Schlussprüfung bestanden; Strukturfelder: feste Prüfungen und Layoutprüfung bestanden; Bilder des Bildlexikons: alle Pflichtregeln bestanden.", regeln=["scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d"], docs=["docs/BILDSTIL.md", "docs/VISUELLE-SPRACHE.md"])]}
+                "Gemalte Felder: alle Pflichtregeln und die Schlussprüfung bestanden; Strukturfelder: feste Prüfungen und Layoutprüfung bestanden; Bilder des Bildlexikons: alle Pflichtregeln bestanden.", regeln=["archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d"], docs=["archive/bilder-2026-12/docs/BILDSTIL.md", "archive/bilder-2026-12/docs/VISUELLE-SPRACHE.md"])]}
 
 # ------------------------------------------------------------------ Freigabe
 f20 = [
@@ -338,7 +340,10 @@ P["PROC-FREIGABE"] = {"names": {"de": "Prüfen und veröffentlichen", "en": "Che
     "versions": [
         fassung("1.0", "2026-10-09", "Erste Fassung: bearbeitende Instanz führt Änderungen nach bestandenen Prüfungen zusammen.",
                 ersetze(f20, "r3", s("r3", "bearbeitung", "Zusammenführen", "Die bearbeitende Instanz führt geprüfte Änderungen in den Hauptstand.")), "Validator und Tests bestanden.", docs=["AGENTS.md"]),
-        fassung("2.0", "2026-10-28", "Bildläufe werden automatisch zusammengeführt, wenn alle Prüfungen bestanden sind (Entscheid Herausgeber).", f20, "Validator und Tests bestanden.", docs=["AGENTS.md"])]}
+        fassung("2.0", "2026-10-28", "Bildläufe werden automatisch zusammengeführt, wenn alle Prüfungen bestanden sind (Entscheid Herausgeber).", f20, "Validator und Tests bestanden.", docs=["AGENTS.md"]),
+        fassung("3.0", "2026-12-26", "Bildwerkstatt archiviert (Entscheid Herausgeber): Zusammenführen wieder durch die bearbeitende Instanz; Änderungen gehen zuerst auf eine Vorschau.",
+                ersetze(f20, "r3", s("r3", "bearbeitung", "Vorschau und Zusammenführen", "Eine Änderung wird auf der Vorschau veröffentlicht und nach bestandenen Prüfungen in den Hauptstand geführt; fremde Änderungen bleiben erhalten.")),
+                "Validator und Tests bestanden.", docs=["AGENTS.md", "docs/LESEFLUSS.md"])]}
 
 
 def aktuelle(pid):
@@ -355,7 +360,7 @@ def fassung_am(pid, datum):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     md = ["# Prozesse", "", "Versionierte Beschreibung, wie gearbeitet wird. Erzeugt aus `scripts/authoring/prozesse.py` (Daten: `data/processes/`);",
-          "in der App unter Einstellungen → Prozesse als Ablauf dargestellt. Inhalte verweisen auf die Fassung, nach der sie entstanden sind;",
+          "in der App unter «So arbeiten wir» als Ablauf dargestellt. Die Bildprozesse sind seit 2026-12-26 archiviert (`archive/bilder-2026-12/`). Inhalte verweisen auf die Fassung, nach der sie entstanden sind;",
           "frühere Fassungen bleiben abrufbar.", "", "Rollen: " + "; ".join(f"**{v}**" for v in ROLLEN.values()) + ".", ""]
     for pid, p in P.items():
         rec = {"id": pid, "type": "process", "status": "draft", "tags": [], "names": p["names"], "group": p["group"], "purpose_de": p["purpose_de"],

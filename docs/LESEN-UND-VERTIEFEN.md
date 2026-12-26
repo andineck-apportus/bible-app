@@ -1,5 +1,9 @@
 # Lesen und vertiefen: was wo steht
 
+> Seit 2026-12-26 gilt für die Bedienung [LESEFLUSS.md](LESEFLUSS.md). Was hier «Versblatt» heisst, ist dort der Kontext beim Vers:
+> Lesarten stehen direkt unter dem Vers, Urtext, Ausgaben und Quellen unter «Urtext», Querverweise unter «Verweise», Hintergrund unter
+> «Damals». «Vertiefen» (Kernaussage, Befunde, Deutungen, Weiterdenken) steht unter «Verstehen». Prozesse: «So arbeiten wir».
+
 Stand 2026-10-28, festgelegt von Andi Neck (Darstellung «Vertiefen» neu am 2026-10-28). Ziel: ungestört die Bibel lesen können und trotzdem nichts vorenthalten, bis zur
 Quelle. Die Regeln sind fest und nicht einstellbar, damit sie eindeutig sind und geprüft werden können.
 

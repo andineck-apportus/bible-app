@@ -1,7 +1,7 @@
 # Prozesse
 
 Versionierte Beschreibung, wie gearbeitet wird. Erzeugt aus `scripts/authoring/prozesse.py` (Daten: `data/processes/`);
-in der App unter Einstellungen → Prozesse als Ablauf dargestellt. Inhalte verweisen auf die Fassung, nach der sie entstanden sind;
+in der App unter «So arbeiten wir» als Ablauf dargestellt. Die Bildprozesse sind seit 2026-12-26 archiviert (`archive/bilder-2026-12/`). Inhalte verweisen auf die Fassung, nach der sie entstanden sind;
 frühere Fassungen bleiben abrufbar.
 
 Rollen: **Bearbeitende Instanz**; **Weitere Instanz (prüft)**; **Werkzeug (feste Prüfung)**; **Bildmodell**; **Herausgeber**.
@@ -251,9 +251,25 @@ Zum Weiterdenken anregen, ohne die Antwort vorwegzunehmen, und zeigen, wie der T
 
 ## Kernanalyse und Zusammenfassungen (`PROC-VERDICHTUNG`)
 
-Auf jeder Ebene verdichten, nicht nacherzählen; Zusammenfassung und Bild aus derselben Kernanalyse.
+Auf jeder Ebene verdichten, nicht nacherzählen; Zusammenfassung und Merkbild aus derselben Kernanalyse.
 
-### Fassung 2.2 – gültig ab 2026-10-25 (aktuell)
+### Fassung 2.3 – gültig ab 2026-12-26 (aktuell)
+
+*Änderung:* Ohne eigene Bilder (Entscheid Herausgeber): Aus der Kernanalyse entstehen Zusammenfassung und Merkbild (Aufbau des Abschnitts als gezeichnete Struktur mit Kerngedanke).
+
+1. **Struktur bestimmen** (Bearbeitende Instanz): Wie der Text gebaut ist: Reihe, Gegensatz, Bedingung und Folge, Baum, Raum, Weg, Rahmen, Dialog … (Strukturkatalog).
+2. **Kernanalyse** (Bearbeitende Instanz): Kernaussage, tragende Momente in Reihenfolge, Sprecher, bewusst Weggelassenes; kein Glied der Struktur fällt weg.
+3. **Kernanalyse prüfen** (Weitere Instanz (prüft)): Eine weitere Instanz prüft gegen den Text: Handelnde, Wer-zu-wem, Zeitform, Ankündigung statt Bericht, nichts Wesentliches fehlt. Prüft: gibt wieder, was dasteht, Struktur vollständig. Zurück zu «Kernanalyse», wenn Abweichung.
+4. **Zusammenfassen** (Bearbeitende Instanz): Aus der Kernanalyse die Zusammenfassung je Ebene mit festem Umfang; Abschnitt: keine relevante Information geht verloren; Kapitel: Kernaussage jedes Abschnitts.
+5. **Zusammenfassung prüfen** (Weitere Instanz (prüft)): Eine weitere Instanz prüft gegen den übersetzten Text, dann sprachlich in allen Sprachen. Prüft: treu, Umfang je Ebene, sprachlich richtig. Zurück zu «Zusammenfassen», wenn Mangel.
+6. **Merkbild zeichnen** (Werkzeug (feste Prüfung)): Der Aufbau des Abschnitts wird aus der Kernanalyse gezeichnet, mit Kerngedanke und den Stellen der Glieder.
+7. **Gleichlauf** (Werkzeug (feste Prüfung)): Fingerabdrücke der Verse; ändert sich der Text, meldet der Validator die Zusammenfassung als veraltet. Prüft: Text unverändert seit Prüfung. Zurück zu «Kernanalyse», wenn Text geändert.
+
+*Weiter, wenn:* Struktur, Kernanalyse, Zusammenfassung und Merkbild geprüft.
+*Stand:* Stand Entwurf: Eine fachliche Prüfung durch Personen ist vorgesehen und wird erst eingetragen, wenn sie stattgefunden hat.
+*Ausführlich:* docs/VERDICHTUNG.md, docs/STRUKTURKATALOG.md, docs/LESEFLUSS.md
+
+### Fassung 2.2 – gültig ab 2026-10-25
 
 *Änderung:* Umfang je Ebene geschärft: Abschnitt verliert keine relevante Information; Kapitel enthält jede Abschnitts-Kernaussage.
 
@@ -321,7 +337,7 @@ Vor jedem Bild steht ein stilunabhängiger Auftrag, der gegen den Text geprüft 
 4. **Gleichlauf** (Werkzeug (feste Prüfung)): Fingerabdrücke von Versen und Zusammenfassung; ändert sich der Text, meldet der Validator «Bildauftrag veraltet». Prüft: Text unverändert. Zurück zu «Auftrag aus der Kernanalyse», wenn Text geändert.
 
 *Weiter, wenn:* Auftrag und Worte geprüft.
-*Ausführlich:* docs/BILDAUFTRAEGE-ANLEITUNG.md, docs/VERDICHTUNG.md
+*Ausführlich:* archive/bilder-2026-12/docs/BILDAUFTRAEGE-ANLEITUNG.md, docs/VERDICHTUNG.md
 
 ### Fassung 1.0 – gültig ab 2026-10-14
 
@@ -332,7 +348,7 @@ Vor jedem Bild steht ein stilunabhängiger Auftrag, der gegen den Text geprüft 
 3. **Gleichlauf** (Werkzeug (feste Prüfung)): Fingerabdrücke von Versen und Zusammenfassung; ändert sich der Text, meldet der Validator «Bildauftrag veraltet». Prüft: Text unverändert. Zurück zu «Auftrag aus der Kernanalyse», wenn Text geändert.
 
 *Weiter, wenn:* Auftrag geprüft.
-*Ausführlich:* docs/BILDSPRACHE.md, docs/BILDAUFTRAEGE-ANLEITUNG.md
+*Ausführlich:* archive/bilder-2026-12/docs/BILDSPRACHE.md, archive/bilder-2026-12/docs/BILDAUFTRAEGE-ANLEITUNG.md
 
 ## Gezeichnete Bilder (Symbol, Anime) (`PROC-BILD-ZEICHNUNG`)
 
@@ -348,7 +364,7 @@ Bilder aus Zeichen des Bildlexikons, mit Blindtest geprüft. Abgelöst durch den
 4. **Liste offener Punkte** (Herausgeber): Was nach drei Runden offen ist, kommt auf eine kurze Liste für den Herausgeber.
 
 *Weiter, wenn:* Zielwerte erreicht oder Restpunkte vermerkt.
-*Ausführlich:* docs/BILDPROZESS.md, docs/SYMBOLPROZESS.md
+*Ausführlich:* archive/bilder-2026-12/docs/BILDPROZESS.md, archive/bilder-2026-12/docs/SYMBOLPROZESS.md
 
 ### Fassung 1.0 – gültig ab 2026-10-14
 
@@ -359,7 +375,7 @@ Bilder aus Zeichen des Bildlexikons, mit Blindtest geprüft. Abgelöst durch den
 3. **Liste offener Punkte** (Herausgeber): Was nach drei Runden offen ist, kommt auf eine kurze Liste für den Herausgeber.
 
 *Weiter, wenn:* Blindtest ohne Abweichung oder Restpunkte vermerkt.
-*Ausführlich:* docs/BILDSPRACHE.md
+*Ausführlich:* archive/bilder-2026-12/docs/BILDSPRACHE.md
 
 ## Bilder im Aquarellstil (`PROC-BILD-AQUARELL`)
 
@@ -384,8 +400,8 @@ Gemalte Szenen nach dem Styleguide «Visuelle Bibel», geprüft nach festen Rege
 13. **Prüfvermerk** (Werkzeug (feste Prüfung)): Ergebnis mit Fingerabdruck von Bild, Regeln, Szenenplan und Verfahren im Datensatz; Stufe «geprüft» nur, wenn alle Felder bestanden. Ändert sich etwas, gilt die Prüfung als veraltet.
 
 *Weiter, wenn:* Gemalte Felder: alle Pflichtregeln und die Schlussprüfung bestanden; Strukturfelder: feste Prüfungen und Layoutprüfung bestanden; Bilder des Bildlexikons: alle Pflichtregeln bestanden.
-*Regeln:* scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d
-*Ausführlich:* docs/BILDSTIL.md, docs/VISUELLE-SPRACHE.md
+*Regeln:* archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d
+*Ausführlich:* archive/bilder-2026-12/docs/BILDSTIL.md, archive/bilder-2026-12/docs/VISUELLE-SPRACHE.md
 
 ### Fassung 2.4 – gültig ab 2026-11-21
 
@@ -405,8 +421,8 @@ Gemalte Szenen nach dem Styleguide «Visuelle Bibel», geprüft nach festen Rege
 12. **Prüfvermerk** (Werkzeug (feste Prüfung)): Ergebnis mit Fingerabdruck von Bild, Regeln, Szenenplan und Verfahren im Datensatz; Stufe «geprüft» nur, wenn alle Felder bestanden. Ändert sich etwas, gilt die Prüfung als veraltet.
 
 *Weiter, wenn:* Gemalte Felder: alle Pflichtregeln und die Schlussprüfung bestanden; Strukturfelder: feste Prüfungen des Werkzeugs bestanden.
-*Regeln:* scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d
-*Ausführlich:* docs/BILDSTIL.md, docs/VISUELLE-SPRACHE.md
+*Regeln:* archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d
+*Ausführlich:* archive/bilder-2026-12/docs/BILDSTIL.md, archive/bilder-2026-12/docs/VISUELLE-SPRACHE.md
 
 ### Fassung 2.4 – gültig ab 2026-10-28
 
@@ -426,8 +442,8 @@ Gemalte Szenen nach dem Styleguide «Visuelle Bibel», geprüft nach festen Rege
 12. **Prüfvermerk** (Werkzeug (feste Prüfung)): Ergebnis mit Fingerabdruck von Bild, Regeln, Szenenplan und Verfahren im Datensatz; Stufe «geprüft» nur, wenn alle Felder bestanden. Ändert sich etwas, gilt die Prüfung als veraltet.
 
 *Weiter, wenn:* Alle Pflichtregeln und die Schlussprüfung bestanden; Porträts: alle Pflichtregeln bestanden.
-*Regeln:* scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d, scripts/authoring/bilder_aquarell_daten/portraets.json@2026-10-28
-*Ausführlich:* docs/BILDSTIL.md
+*Regeln:* archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d, archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/portraets.json@2026-10-28
+*Ausführlich:* archive/bilder-2026-12/docs/BILDSTIL.md
 
 ### Fassung 2.3 – gültig ab 2026-10-28
 
@@ -445,8 +461,8 @@ Gemalte Szenen nach dem Styleguide «Visuelle Bibel», geprüft nach festen Rege
 10. **Prüfvermerk** (Werkzeug (feste Prüfung)): Ergebnis mit Fingerabdruck von Bild, Regeln, Szenenplan und Verfahren im Datensatz; Stufe «geprüft» nur, wenn alle Felder bestanden. Ändert sich etwas, gilt die Prüfung als veraltet.
 
 *Weiter, wenn:* Alle Pflichtregeln und die Schlussprüfung bestanden.
-*Regeln:* scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d
-*Ausführlich:* docs/BILDSTIL.md
+*Regeln:* archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d
+*Ausführlich:* archive/bilder-2026-12/docs/BILDSTIL.md
 
 ### Fassung 2.2 – gültig ab 2026-10-28
 
@@ -464,8 +480,8 @@ Gemalte Szenen nach dem Styleguide «Visuelle Bibel», geprüft nach festen Rege
 10. **Prüfvermerk** (Werkzeug (feste Prüfung)): Ergebnis mit Fingerabdruck von Bild, Regeln, Szenenplan und Verfahren im Datensatz; Stufe «geprüft» nur, wenn alle Felder bestanden. Ändert sich etwas, gilt die Prüfung als veraltet.
 
 *Weiter, wenn:* Alle Pflichtregeln und die Schlussprüfung bestanden.
-*Regeln:* scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28b
-*Ausführlich:* docs/BILDSTIL.md
+*Regeln:* archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28b
+*Ausführlich:* archive/bilder-2026-12/docs/BILDSTIL.md
 
 ### Fassung 2.1 – gültig ab 2026-10-28
 
@@ -483,8 +499,8 @@ Gemalte Szenen nach dem Styleguide «Visuelle Bibel», geprüft nach festen Rege
 10. **Prüfvermerk** (Werkzeug (feste Prüfung)): Ergebnis mit Fingerabdruck von Bild, Regeln, Szenenplan und Verfahren im Datensatz; Stufe «geprüft» nur, wenn alle Felder bestanden. Ändert sich etwas, gilt die Prüfung als veraltet.
 
 *Weiter, wenn:* Alle Pflichtregeln und die Schlussprüfung bestanden.
-*Regeln:* scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28b
-*Ausführlich:* docs/BILDSTIL.md
+*Regeln:* archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28b
+*Ausführlich:* archive/bilder-2026-12/docs/BILDSTIL.md
 
 ### Fassung 2.0 – gültig ab 2026-10-28
 
@@ -501,8 +517,8 @@ Gemalte Szenen nach dem Styleguide «Visuelle Bibel», geprüft nach festen Rege
 9. **Prüfvermerk** (Werkzeug (feste Prüfung)): Ergebnis mit Fingerabdruck von Bild, Regeln, Szenenplan und Verfahren im Datensatz; Stufe «geprüft» nur, wenn alle Felder bestanden. Ändert sich etwas, gilt die Prüfung als veraltet.
 
 *Weiter, wenn:* Alle Pflichtregeln und die Schlussprüfung bestanden.
-*Regeln:* scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28
-*Ausführlich:* docs/BILDSTIL.md
+*Regeln:* archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28
+*Ausführlich:* archive/bilder-2026-12/docs/BILDSTIL.md
 
 ### Fassung 1.0 – gültig ab 2026-10-27
 
@@ -516,13 +532,26 @@ Gemalte Szenen nach dem Styleguide «Visuelle Bibel», geprüft nach festen Rege
 6. **Prüfvermerk** (Bearbeitende Instanz): Ergebnis und offene Punkte im Datensatz.
 
 *Weiter, wenn:* Blindtest ohne Abweichung, offene Punkte vermerkt.
-*Ausführlich:* docs/BILDSTIL.md
+*Ausführlich:* archive/bilder-2026-12/docs/BILDSTIL.md
 
 ## Prüfen und veröffentlichen (`PROC-FREIGABE`)
 
 Jeder Stand ist geprüft, versioniert und nachvollziehbar.
 
-### Fassung 2.0 – gültig ab 2026-10-28 (aktuell)
+### Fassung 3.0 – gültig ab 2026-12-26 (aktuell)
+
+*Änderung:* Bildwerkstatt archiviert (Entscheid Herausgeber): Zusammenführen wieder durch die bearbeitende Instanz; Änderungen gehen zuerst auf eine Vorschau.
+
+1. **Validator** (Werkzeug (feste Prüfung)): Schema, IDs, Verweise, Bibelstellen, Quellen, Gleichlauf mit dem Text, Prüfvermerke. Prüft: keine Fehler.
+2. **App-Tests** (Werkzeug (feste Prüfung)): Bau der App und automatische Tests im Browser. Prüft: alle Tests bestanden.
+3. **Vorschau und Zusammenführen** (Bearbeitende Instanz): Eine Änderung wird auf der Vorschau veröffentlicht und nach bestandenen Prüfungen in den Hauptstand geführt; fremde Änderungen bleiben erhalten.
+4. **Veröffentlichen** (Werkzeug (feste Prüfung)): Jeder Stand des Hauptzweigs wird gebaut, geprüft und veröffentlicht; jede Änderung bleibt mit Grund in der Versionsgeschichte.
+5. **Grundsätze** (Herausgeber): Der Herausgeber entscheidet Grundsätze und offene Fragen; Entscheide stehen mit Datum in der Dokumentation.
+
+*Weiter, wenn:* Validator und Tests bestanden.
+*Ausführlich:* AGENTS.md, docs/LESEFLUSS.md
+
+### Fassung 2.0 – gültig ab 2026-10-28
 
 *Änderung:* Bildläufe werden automatisch zusammengeführt, wenn alle Prüfungen bestanden sind (Entscheid Herausgeber).
 

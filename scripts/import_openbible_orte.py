@@ -11,7 +11,7 @@ Namen aus mehreren Wörtern («Sea of Galilee») trifft der Wortvergleich nicht:
 «Tal X», «Wilderness of X» «Wüste X». Ohne passendes Wort bleibt der Ort weg (shortcut: rund 180 Orte, meist selten genannt;
 für mehr eine Namensliste von Hand). Kleinteiliges (Tore, Bauten, Teiche, Bäume) fehlt, weil es auf der Karte nicht zu trennen ist.
 
-Aufruf: python3 scripts/zoom_orte.py <Bible-Geocoding-Data> <deu-luther1912.osis.xml>   →  app/zoom/orte.json
+Aufruf: python3 scripts/import_openbible_orte.py <Bible-Geocoding-Data> <deu-luther1912.osis.xml>   →  app/lesefluss/welt/ortsdaten.json
 """
 import collections
 import difflib
@@ -22,7 +22,7 @@ import subprocess
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-OUT = ROOT / "app/zoom/orte.json"
+OUT = ROOT / "app/lesefluss/welt/ortsdaten.json"
 # Namen aus mehreren Wörtern, die der Wortvergleich nicht trifft (Schreibung wie im eigenen Lesetext, sonst üblicher Kartenname)
 HAND = {"Sea of Galilee": "See von Galiläa", "Great Sea": "Mittelmeer", "Salt Sea": "Totes Meer", "Red Sea 1": "Rotes Meer",
         "Red Sea 2": "Rotes Meer", "Red Sea 3": "Rotes Meer", "Brook of Egypt": "Bach Ägyptens", "City of David": "Davidsstadt",

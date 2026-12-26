@@ -9,13 +9,8 @@ build/
 .env.*
 node_modules/
 
-# Erzeugt von scripts/build_bible.py (Einzeldatei, rund 70 MB); wird beim Build und in GitHub Actions gebaut
-app/bible/index.html
-
-# Bildpilot: lokale Ergebnisse (Ergebnisse der Action liegen auf dem Branch bildpilot-ausgabe)
-pilot/malerisch/ausgabe/
-pilot/comic/ausgabe/
-ausgabe/
-pilot/struktur/ausgabe/
-pilot/struktur/ergebnis/*.png
+# Archivierter Bau und Bildläufe (archive/bilder-2026-12): erzeugte Dateien
+archive/bilder-2026-12/app/bible/index.html
+archive/bilder-2026-12/pilot/**/ausgabe/
+archive/bilder-2026-12/pilot/struktur/ergebnis/*.png
 .cache/

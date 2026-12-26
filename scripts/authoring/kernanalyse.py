@@ -79,7 +79,7 @@ FEATURE_KEYS = {"ref", "refs", "note", "word", "role", "who", "to", "kind"}  # M
 VISUALS = {"scenes", "timeline", "lanes", "grid", "columns", "mirror", "switch", "arrows", "tree", "rings", "circle", "stairs",
            "map", "model", "figure", "levels", "dialogue", "balance", "outline", "network"}
 CHILDREN = {}
-LEX = {p.stem for p in (D / "illustrations/lexicon").glob("FIG-*.json")}
+LEX = {p.stem for p in (D / "figures").glob("FIG-*.json")}
 
 
 def _de_text():

@@ -8,8 +8,8 @@
     "en": "Core analysis and summaries"
   },
   "group": "inhalt",
-  "purpose_de": "Auf jeder Ebene verdichten, nicht nacherzählen; Zusammenfassung und Bild aus derselben Kernanalyse.",
-  "current": "2.2",
+  "purpose_de": "Auf jeder Ebene verdichten, nicht nacherzählen; Zusammenfassung und Merkbild aus derselben Kernanalyse.",
+  "current": "2.3",
   "versions": [
     {
       "version": "1.0",
@@ -257,6 +257,90 @@
       "docs": [
         "docs/VERDICHTUNG.md",
         "docs/STRUKTURKATALOG.md"
+      ]
+    },
+    {
+      "version": "2.3",
+      "valid_from": "2026-12-26",
+      "change_de": "Ohne eigene Bilder (Entscheid Herausgeber): Aus der Kernanalyse entstehen Zusammenfassung und Merkbild (Aufbau des Abschnitts als gezeichnete Struktur mit Kerngedanke).",
+      "steps": [
+        {
+          "id": "v1",
+          "role": "bearbeitung",
+          "title_de": "Struktur bestimmen",
+          "do_de": "Wie der Text gebaut ist: Reihe, Gegensatz, Bedingung und Folge, Baum, Raum, Weg, Rahmen, Dialog … (Strukturkatalog).",
+          "result_de": "Strukturanalyse"
+        },
+        {
+          "id": "v2",
+          "role": "bearbeitung",
+          "title_de": "Kernanalyse",
+          "do_de": "Kernaussage, tragende Momente in Reihenfolge, Sprecher, bewusst Weggelassenes; kein Glied der Struktur fällt weg.",
+          "result_de": "Kernanalyse"
+        },
+        {
+          "id": "v3",
+          "role": "pruefung",
+          "title_de": "Kernanalyse prüfen",
+          "do_de": "Eine weitere Instanz prüft gegen den Text: Handelnde, Wer-zu-wem, Zeitform, Ankündigung statt Bericht, nichts Wesentliches fehlt.",
+          "checks_de": [
+            "gibt wieder, was dasteht",
+            "Struktur vollständig"
+          ],
+          "back": {
+            "to": "v2",
+            "when_de": "Abweichung"
+          }
+        },
+        {
+          "id": "v4",
+          "role": "bearbeitung",
+          "title_de": "Zusammenfassen",
+          "do_de": "Aus der Kernanalyse die Zusammenfassung je Ebene mit festem Umfang; Abschnitt: keine relevante Information geht verloren; Kapitel: Kernaussage jedes Abschnitts.",
+          "result_de": "Zusammenfassung"
+        },
+        {
+          "id": "v5",
+          "role": "pruefung",
+          "title_de": "Zusammenfassung prüfen",
+          "do_de": "Eine weitere Instanz prüft gegen den übersetzten Text, dann sprachlich in allen Sprachen.",
+          "checks_de": [
+            "treu",
+            "Umfang je Ebene",
+            "sprachlich richtig"
+          ],
+          "back": {
+            "to": "v4",
+            "when_de": "Mangel"
+          }
+        },
+        {
+          "id": "v5b",
+          "role": "werkzeug",
+          "title_de": "Merkbild zeichnen",
+          "do_de": "Der Aufbau des Abschnitts wird aus der Kernanalyse gezeichnet, mit Kerngedanke und den Stellen der Glieder.",
+          "result_de": "Merkbild"
+        },
+        {
+          "id": "v6",
+          "role": "werkzeug",
+          "title_de": "Gleichlauf",
+          "do_de": "Fingerabdrücke der Verse; ändert sich der Text, meldet der Validator die Zusammenfassung als veraltet.",
+          "checks_de": [
+            "Text unverändert seit Prüfung"
+          ],
+          "back": {
+            "to": "v2",
+            "when_de": "Text geändert"
+          }
+        }
+      ],
+      "gate_de": "Struktur, Kernanalyse, Zusammenfassung und Merkbild geprüft.",
+      "limits_de": "Stand Entwurf: Eine fachliche Prüfung durch Personen ist vorgesehen und wird erst eingetragen, wenn sie stattgefunden hat.",
+      "docs": [
+        "docs/VERDICHTUNG.md",
+        "docs/STRUKTURKATALOG.md",
+        "docs/LESEFLUSS.md"
       ]
     }
   ]

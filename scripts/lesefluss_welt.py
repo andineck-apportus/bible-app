@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Menschen, Orte und Zeit für die Probe «Lesefluss»: baut w/welt.json.gz und w/<BUCH>.json.gz nach build/bible (aufgerufen von
-scripts/build_lesefluss.py). Quellen: app/lesefluss/welt/ (Personen, Familien, Orte, Epochentexte: Entwurf, fachlich ungeprüft),
-Bildlexikon (Beschreibungen), scripts/authoring/zugaenge_daten.json (Epochen), build/zoom-daten.json (Orte: OpenBible.info CC BY 4.0,
+"""Menschen, Orte und Zeit für die App: baut w/welt.json.gz und w/<BUCH>.json.gz nach build/bible (aufgerufen von
+scripts/build_app.py). Quellen: app/lesefluss/welt/ (Personen, Familien, Orte, Epochentexte: Entwurf, fachlich ungeprüft),
+data/figures (Beschreibungen), epochen.json, ortsdaten.json (OpenBible.info CC BY 4.0,
 Karte: Natural Earth), Pakete b/… und l/de/… (Eigennamen im Urtext, Hintergrund, Parallelstellen).
 Der Stammbaum wird gegen den eigenen Bibeltext geprüft: Mt 1,2–16, Lk 3,23–38 und Rut 4,18–22 müssen Namen für Namen aufgehen.
 """
@@ -262,7 +262,7 @@ def heutige(orte, karte):
 
 def baue(d):
     lex = {}
-    for p in (ROOT / "data/illustrations/lexicon").glob("FIG-*.json"):
+    for p in (ROOT / "data/figures").glob("FIG-*.json"):
         x = json.loads(p.read_text(encoding="utf-8"))
         if x.get("kind") in ("person", "divine"):
             lex[p.stem[4:]] = x.get("identity_de") or ""
@@ -270,7 +270,7 @@ def baue(d):
     ortnr = {}
     for i, o in enumerate(O["orte"]):
         ortnr.setdefault(o[0], i)
-    zug = json.loads((ROOT / "scripts/authoring/zugaenge_daten.json").read_text(encoding="utf-8"))["zeit"]
+    zug = json.loads((ROOT / "app/lesefluss/welt/epochen.json").read_text(encoding="utf-8"))
     texte = json.loads((ROOT / "app/lesefluss/welt/zeit.json").read_text(encoding="utf-8"))
     zeit = [{"id": e["id"], "n": e["de"], "von": e.get("von"), "bis": e.get("bis"), "b": e["b"], **texte[e["id"]],
              "ev": [[x["jahr"], x["de"]] for x in zug["ereignisse"] if x["nach"] == e["id"]]} for e in zug["folge"] + zug["epochen"]]

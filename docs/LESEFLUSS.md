@@ -1,8 +1,8 @@
-# Probe «Lesefluss»: lesen, navigieren, eintauchen, markieren
+# Die App: lesen, navigieren, eintauchen, markieren
 
-Stand 2026-12-26. Branch `ui-zoom-lesefluss`, aufgebaut auf `ui-zoom-eintauchen`. Eigene Seite `build/bible/lesen.html` neben der App
-und neben «Eintauchen» (`zoom.html`), damit sich die Fassungen vergleichen lassen. Probe für Markus; sie öffnet jedes Buch mit
-Bibeltext. Nicht mit Leserinnen und Lesern geprüft.
+Stand 2026-12-26. Als Probe «Lesefluss» entstanden, seit 2026-12-26 die App (Entscheid Andi Neck). Quelle `app/lesefluss/`, gebaut nach
+`build/bible/index.html`. Die frühere App liegt in [archive/bilder-2026-12/](../archive/bilder-2026-12/README.md). Sie öffnet jedes
+Buch mit Bibeltext. Nicht mit Leserinnen und Lesern geprüft.
 
 ## Auftrag (Andi Neck, 2026-12-26, zusammengefasst)
 
@@ -94,7 +94,21 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 31. **Keine Fachzeichen ohne Erklärung.** ⟦ ⟧ bleibt in den Daten; gezeigt wird ein Strich am Rand mit «Fehlt in den ältesten Handschriften».
     ‹ › bleibt als übliches Zeichen für ein Zitat im Zitat und ist unter «Ansicht» (Zeichen im Text) erklärt.
 
+32. **Die Karte zeigt zu Beginn alles, ohne etwas abzuschneiden:** von Spanien bis Persien. Unter dem Zeiger hebt sich ein Land hervor.
+33. **Reisen verbinden Orte und Menschen** (`#/orte/reise/<id>`): dreizehn Reisen, Station für Station mit Stelle; der Weg dazwischen ist
+    eine Verbindungslinie, keine belegte Strasse. Ein Mensch nennt seine Reisen, eine Reise ihre Menschen.
+34. **Ein eigenes Auswahlfeld überall,** mit Tippen zum Suchen und Pfeiltasten; auf Geräten mit Fingerbedienung das Rad des Systems.
+35. **Ein Mensch hat ein Zuhause:** die Tafel in der Reise. Ein Link auf einen Menschen öffnet den Stammbaum an seiner Stelle.
+36. **Der Urtext nennt seine Quelle:** Ausgabe und, wo erfasst, die Handschriften, die den Vers haben, und die, in denen er fehlt. Wo nichts
+    erfasst ist, steht das da.
+37. **Einstellungen** enthalten nur Persönliches: Schrift, Farben, Lesetext (Hochdeutsch, Züritüütsch), Beim Lesen, Vorlesen, Urtext anhören.
+38. **Jede Übersetzung verweist auf ihre Arbeitsweise.** «So arbeiten wir» (`#/arbeit`) zeigt jeden Ablauf mit allen Fassungen und die Quellen.
+    Inhalte nennen die Fassung, nach der sie entstanden sind; Entwürfe sind als Entwurf gekennzeichnet.
+
 ## Inhalte zu Menschen, Orten und Zeit
+
+`app/lesefluss/welt/reisen.txt` (Reisen) und `app/lesefluss/welt/zusatzverse.txt` (Handschriften zu späteren Zusätzen) sind eigene Entwürfe,
+fachlich nicht geprüft.
 
 `app/lesefluss/welt/heute.txt` (heutige Länder und Städte) ist ein eigener Entwurf mit ungefähren Lagen. Der Bau prüft nur Form, Lage auf
 dem Land und den Abstand zu gleichnamigen Orten der Bibel.
@@ -118,11 +132,12 @@ Die Linie folgt Matthäus; wo Lukas abweicht, steht es dabei.
 - Die deutschen Poster liegen beim Anbieter auf Dropbox (verlinkt von bibleproject.visiomedia.org/downloads); sie sind 1 bis 9 MB gross. Ob das
   direkte Anzeigen aus dieser Ablage erwünscht ist, steht nicht ausdrücklich in den Bedingungen (Anfrage 7 in ANFRAGEN.md, nicht gesendet).
 - Viele Merkbilder enthalten noch ganze Sätze statt weniger Worte.
-- Geprüft in Chromium mit nachgestellten Berührungen (`scripts/test_lesefluss.cjs`); nicht auf echten Geräten, nicht mit
+- Geprüft in Chromium mit nachgestellten Berührungen (`scripts/test_app.cjs`); nicht auf echten Geräten, nicht mit
   Bildschirmleser, Vorlesen nicht nach Gehör. Braucht einen Browser mit `light-dark()` (Safari ab 17.5, Chrome ab 123, Firefox ab 120).
 
 ## Bauen und ansehen
 
-    python3 scripts/build_zoom.py         # einmal: App, Pakete, Zwischendaten
-    python3 scripts/build_lesefluss.py    # danach, in Sekunden
-    python3 -m http.server -d build/bible 8765   # http://localhost:8765/lesen.html
+    python3 scripts/build_app.py             # alles, unter einer Minute
+    python3 scripts/build_app.py --schnell   # nur Seite, Menschen, Orte, Zeit
+    python3 -m http.server -d build/bible 8765   # http://localhost:8765/
+    node scripts/test_app.cjs                # Bedienung in Chromium (Playwright)

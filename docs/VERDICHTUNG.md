@@ -5,8 +5,9 @@ Testament, Bibel, dazu Merkverse. Zusammenfassung und Bild entstehen aus derselb
 sie dasselbe auswählen und dasselbe weglassen und nicht zweimal überarbeitet werden müssen.
 
 Darauf bauen auf:
-- [BILDPROZESS.md](BILDPROZESS.md): wie aus der Kernanalyse ein verständliches Bild wird;
-- [SYMBOLPROZESS.md](SYMBOLPROZESS.md): wie die Bildzeichen entstehen und geprüft werden.
+- das Merkbild: der Aufbau des Abschnitts als gezeichnete Struktur ([LESEFLUSS.md](LESEFLUSS.md)).
+
+Eigene Bilder sind seit 2026-12-26 [archiviert](../archive/bilder-2026-12/README.md); was unten zu Bildern und Bildaufträgen steht, gilt nicht mehr.
 
 ## Grundsatz
 

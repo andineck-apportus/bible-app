@@ -126,7 +126,7 @@ Entscheid Andi Neck 2026-10-26: «Geld ist ein Wertmittel (von dem her braucht e
 
   Allgemeines Geld heisst in der Mundart einheitlich «Gäld» (nicht «Gält»).
 - **Erklärung:** Der Wert steht in der Übersetzungsentscheidung der Stelle (`decisions`) und, wo es hilft, in einer Hintergrundnotiz (z. B. BG-LUK-0019, BG-MAT-3017, BG-MAT-4014). Ein heutiger Vergleich (etwa in Franken) gehört höchstens in eine Anwendung mit Zielgruppe und Grenze, nie in den Bibeltext, die Zusammenfassung oder das Bild.
-- **Bild:** ein einziges Geld-Zeichen für alle Münzen; die Menge zeigt, wo nötig, die Zahl der Zeichen ([BILDSPRACHE.md](BILDSPRACHE.md)).
+- **Bild:** ein einziges Geld-Zeichen für alle Münzen; die Menge zeigt, wo nötig, die Zahl der Zeichen ([Archiv](../archive/bilder-2026-12/docs/BILDSPRACHE.md)).
 
 ## Zielgruppen
 
