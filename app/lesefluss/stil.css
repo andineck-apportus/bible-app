@@ -10,7 +10,7 @@
   --line:light-dark(#dcdcda,#343434);--fill:light-dark(#ececea,#262626);--fill2:light-dark(#e1e1de,#303030);
   --shade:0 10px 34px light-dark(rgba(0,0,0,.16),rgba(0,0,0,.55)),0 0 0 1px light-dark(rgba(0,0,0,.05),rgba(255,255,255,.08));
   --ui:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--serif:"Literata","Iowan Old Style",Palatino,Georgia,serif;
-  --ease:cubic-bezier(.22,1,.36,1);--fs:1;--pad:clamp(18px,3.4vw,44px);--bar:56px}
+  --ease:cubic-bezier(.22,1,.36,1);--fs:1;--pad:clamp(18px,3.4vw,44px);--bar:70px}.ohneeb{--bar:56px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 [data-lv="0"]{--s:light-dark(#9C69FC,#C4AFFF);--st:light-dark(#7F5CC7,#C4AFFF)}
 [data-lv="1"]{--s:light-dark(#587EFF,#A2BCFF);--st:light-dark(#4A69CF,#A2BCFF)}
@@ -34,9 +34,10 @@ h1,h2,h3,p,figure,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
 svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
 
 /* ---- Leiste oben: bleibt immer da, auch beim Lesen. Links der Weg durch die Ebenen, rechts die Werkzeuge. */
-.bar{position:sticky;top:0;z-index:20;height:calc(var(--bar) + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) calc(var(--pad) - 8px) 0;display:flex;align-items:center;gap:6px;background:var(--bg)}
-.ebenen{position:absolute;left:var(--pad);right:var(--pad);bottom:0;display:flex;gap:4px;height:3px}.ebenen i{flex:1;border-radius:2px;background:var(--fill2);overflow:hidden}
-.ebenen .voll{background:var(--s);opacity:.55}.ebenen .hier{flex:2.4}.ebenen .hier::before{content:"";display:block;height:100%;border-radius:2px;background:var(--s);transform-origin:0 0;transform:scaleX(var(--f,1))}
+.bar{position:sticky;top:0;z-index:20;height:calc(var(--bar) + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) calc(var(--pad) - 8px) calc(var(--bar) - 56px);display:flex;align-items:center;gap:6px;background:var(--bg)}
+.ebenen{position:absolute;left:calc(var(--pad) - 2px);right:calc(var(--pad) - 2px);bottom:-8px;display:flex;height:28px}   /* Strich fein, Tippfläche hoch: sie reicht etwas unter die Leiste */
+.ebenen>*{position:relative;flex:1;padding:0 2px;display:flex;align-items:center}.ebenen i{display:block;width:100%;height:4px;border-radius:4px;background:var(--fill2);overflow:hidden;transition:height .15s var(--ease)}
+.ebenen .voll i{background:var(--s);opacity:.55}.ebenen .hier{flex:2.4}.ebenen .hier i::before{content:"";display:block;height:100%;border-radius:4px;background:var(--s);transform-origin:0 0;transform:scaleX(var(--f,1))}.ebenen .aus i{opacity:.5}
 .ohneeb .ebenen{display:none}
 .ib{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;padding:0 10px;border-radius:10px;color:var(--ink2);font-size:14.5px;white-space:nowrap}
 .ib[aria-pressed=true]{background:var(--fill2);color:var(--ink)}.ib:disabled{opacity:.3;pointer-events:none}
@@ -259,7 +260,7 @@ dialog{border:0;padding:0;color:inherit;background:var(--paper);box-shadow:var(-
   .blattklein .ctx{overflow:hidden}.blattklein main{padding-bottom:190px!important}
   .tabs button{padding:0 9px;font-size:14px}.tabs [data-tab=notizen]{display:none}.tabs.nt button{display:none}.tabs.nt [data-tab=notizen]{display:block}   /* Notizen haben unten einen eigenen Knopf */
   .karte.gross{height:calc(100dvh - 330px);margin-left:calc(-1*var(--pad));margin-right:calc(-1*var(--pad));border-radius:0}.kopfz.ok{flex-wrap:wrap}.kopfz .mf{width:100%}.zugang svg{width:92px}.mc{min-width:min(44%,132px)}
-  .meilen a{flex-basis:78px}.ebenen{left:12px;right:12px}
+  .meilen a{flex-basis:78px}.ebenen{left:10px;right:10px}
   .griff{display:block;width:100%;height:24px;touch-action:none}.griff::before{content:"";display:block;width:40px;height:5px;margin:0 auto;border-radius:3px;background:var(--ink2);opacity:.45}
   .dock{touch-action:none}
   .hatctx main{padding-bottom:calc(52dvh + 90px)}
@@ -287,6 +288,7 @@ dialog{border:0;padding:0;color:inherit;background:var(--paper);box-shadow:var(-
   .mc:hover,.zugang a:hover,.neben a:hover,.namen a:hover,.zl a:not([aria-current]):hover{background:var(--fill2)}
   .vw:hover b,.ol a:hover{text-decoration:underline}
   .ib:hover{background:var(--fill);color:var(--ink)}
+  .ebenen a:hover i{height:7px;opacity:1;background:var(--s)}.ebenen [data-n]:hover::after{content:attr(data-n);position:absolute;top:26px;left:0;padding:5px 10px;border-radius:8px;background:var(--ink);color:var(--bg);font-size:13px;line-height:18px;white-space:nowrap;pointer-events:none}.ebenen [data-n]:nth-child(n+5):hover::after{left:auto;right:0}
   .path a:hover,.path .ort:hover{background:var(--fill);color:var(--ink)}
   .tabs button:hover{color:var(--ink)}
   .flow h3 a:hover{color:var(--ink)}

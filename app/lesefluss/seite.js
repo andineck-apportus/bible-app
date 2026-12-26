@@ -249,14 +249,14 @@ function drawFlow(r){
   $('#main').innerHTML=`<article class="flow">${h}</section></article><div class="weiter"><a href="#/${r.b}"><b>${esc(B.de)}</b><span>Zur Übersicht des Buchs</span></a>${nb?`<a class="vor" href="${url.les(nb,1)}"><b>${esc(BOOK[nb].de)}</b><span>Weiterlesen</span></a>`:''}</div>`;FLOW=r.b;
 }
 let halt=0;
-function jump(c,v){const e=v>1?vEl(c,v):$(`.kap[data-c="${c}"]`);if(!e)return;halt=performance.now()+250;const y=e.getBoundingClientRect().top+scrollY-(v>1?innerHeight*.22:64);scrollTo(0,c===1&&!(v>1)?0:Math.max(0,y));track(true);}
+function jump(c,v){const e=v>1?vEl(c,v):$(`.kap[data-c="${c}"]`);if(!e)return;halt=performance.now()+250;const y=e.getBoundingClientRect().top+scrollY-(v>1?innerHeight*.22:$('#bar').offsetHeight+8);scrollTo(0,c===1&&!(v>1)?0:Math.max(0,y));track(true);}
 let hashT;
 function track(force){   // wo man liest: Ort, Fortschritt, Abschnitt im Kontext, Adresse
   if(cur.lv!==4||FLOW!==cur.b)return;const L=trackV;let lo=0,hi=L.length-1;const line=Math.min(innerHeight*.3,220);
   while(lo<hi){const m=lo+hi>>1;L[m].getBoundingClientRect().bottom>line?hi=m:lo=m+1;}
   const p=pt(L[lo].dataset.r),moved=!pos||pos.c!==p.c||pos.v!==p.v||pos.b!==p.b;W.style.setProperty('--p',scrollY/Math.max(1,document.body.scrollHeight-innerHeight));
   if(!moved&&!force)return;const oc=cur.c;pos=p;cur.c=p.c;cur.v=p.v;const s=secAt(p.b,p.c,p.v);if(s!==selSec){selSec=s;if(!$('#ctx').contains(document.activeElement))drawCtx();}
-  if(oc!==p.c||force)chrome();clearTimeout(hashT);hashT=setTimeout(()=>{if(cur.lv!==4)return;mem.set('stelle',pos);history.replaceState(null,'',url.les(p.b,p.c,p.v));},350);
+  if(oc!==p.c||force)chrome();else stufenNeu();clearTimeout(hashT);hashT=setTimeout(()=>{if(cur.lv!==4)return;mem.set('stelle',pos);history.replaceState(null,'',url.les(p.b,p.c,p.v));},350);
 }
 let trackV=[];
 
@@ -376,18 +376,29 @@ let VON=5;   // von wo man in den Vers getaucht ist: dorthin führt «Eine Ebene
 const up=r=>r.z?(r.id!==undefined&&r.z!=='zeit'?'#/'+r.z:'#/'):r.lv===6?(VON===4?url.les(r.b,r.c,r.v):url.sec(r.s)):r.lv===5?url.les(r.b,r.s.c0,r.s.v0):r.lv===4?'#/'+r.b:r.lv===3?'#/g/'+groupOf(r.b).id:r.lv===2?'#/t/'+GROUP[r.g].testament:r.lv===1?'#/':'';
 const ZN={menschen:'Menschen',orte:'Orte',zeit:'Zeit'};
 function ort(r){return r.z?(r.z==='menschen'&&r.id&&welt()?mensch(r.id).n:r.z==='orte'&&r.id!==undefined&&welt()?welt().o.orte[r.id][0]:ZN[r.z]):r.lv===0?'Die Bibel':r.lv===1?TEST[r.t].de:r.lv===2?GROUP[r.g].de:r.lv===3?BOOK[r.b].de:`${BOOK[r.b].de} ${r.lv===4?r.c:r.lv===5?secSpan(r.s):r.c+','+r.v}`;}
+// Ziel jeder Ebene: hinauf das, was über dir liegt; hinunter dorthin, wo du zuletzt gelesen hast, sonst an den Anfang
+const EN=['Bibel','Testament','Buchgruppe','Buch','Kapitel','Abschnitt','Vers'];
+function stufen(r){
+  const in_=b=>r.lv>2?b===r.b:r.lv===2?GROUP[r.g].books.includes(b):r.lv===1?groupOf(b).testament===r.t:true,erste=L=>L.find(b=>hasText(b))||L[0];
+  let q=r.lv>3?{b:r.b,c:r.c,v:r.v||1}:pos&&BOOK[pos.b]&&in_(pos.b)?{...pos,v:pos.v||1}:null;
+  if(!q){const b=r.lv===3?r.b:r.lv===0?'MRK':erste(NAV.books.map(x=>x.code).filter(in_)),s=hasText(b)?secsOf(b)[0]:null;q={b,c:s?s.c0:1,v:s?s.v0:1};}
+  const g=groupOf(q.b),T=hasText(q.b,q.c),s=T?r.s||secAt(q.b,q.c,q.v):null,n=BOOK[q.b].de;
+  return [['#/','Die Bibel'],['#/t/'+g.testament,TEST[g.testament].de],['#/g/'+g.id,g.de],['#/'+q.b,n],T?[url.les(q.b,q.c,q.v),n+' '+q.c]:['','Noch ohne Bibeltext'],s?[url.sec(s),n+' '+secSpan(s)]:['','Noch ohne Bibeltext'],s?[url.v(q.b,q.c,q.v),`${n} ${q.c},${q.v}`]:['','Noch ohne Bibeltext']];}
+function stufenNeu(){const e=$('.ebenen');if(e)stufen(cur).forEach(([h,t],i)=>{const a=e.children[i];if(a.href&&h){a.setAttribute('href',h);a.dataset.n=t;a.setAttribute('aria-label',EN[i]+': '+t);}});}   // beim Lesen wandert das Ziel mit
 // Tiefe auf einen Blick: sieben Stücke von der Bibel bis zum Vers. Voll ist, was über dir liegt; das eigene Stück zeigt, wie weit du darin bist.
 function ebenen(r){const f=(i,n)=>(i+1)/Math.max(1,n);let p=1;
   if(r.lv===1)p=f(NAV.testaments.findIndex(t=>t.id===r.t),2);if(r.lv===2)p=f(NAV.groups.findIndex(g=>g.id===r.g),NAV.groups.length);if(r.lv===3)p=f(BOOK[r.b].i,NAV.books.length);
   if(r.lv===5)p=f(secsOf(r.b).indexOf(r.s),secsOf(r.b).length);if(r.lv===6){const L=versesOf(r.s);p=f(L.findIndex(k=>k.c===r.c&&k.v===r.v),L.length);}
-  return `<span class="ebenen" title="Ebene ${r.lv+1} von 7">${Array.from({length:7},(_,i)=>`<i data-lv="${i}"${i<r.lv?' class="voll"':i===r.lv?` class="hier" style="--f:${r.lv===4?'var(--p,0)':p.toFixed(3)}"`:''}></i>`).join('')}</span>`;}
+  const N=stufen(r);
+  return `<nav class="ebenen" aria-label="Ebenen">${N.map(([h,t],i)=>{const k=i<r.lv?'voll':i===r.lv?'hier':'',st=k==='hier'?` style="--f:${r.lv===4?'var(--p,0)':p.toFixed(3)}"`:'';
+    return h&&(k!=='hier'||r.z)?`<a href="${h}" data-lv="${i}" class="${k}"${st} aria-label="${EN[i]}: ${esc(t)}" data-n="${esc(t)}"><i></i></a>`:`<span data-lv="${i}" class="${k||'aus'}"${st}${k?` role="img" aria-label="Du bist hier: ${esc(t)}"`:' aria-hidden="true"'} data-n="${esc(t)}"><i></i></span>`;}).join('')}</nav>`;}
 function chrome(){
   const r=cur,P=[];if(r.lv>0||r.z)P.push(['#/','Bibel']);if(r.z&&r.id!==undefined&&r.z!=='zeit')P.push(['#/'+r.z,ZN[r.z]]);const g=r.lv===2?GROUP[r.g]:r.lv>2?groupOf(r.b):null;if(g){P.push(['#/t/'+g.testament,TEST[g.testament].de]);if(r.lv>2)P.push(['#/g/'+g.id,g.de]);}
   if(r.lv>3)P.push(['#/'+r.b,BOOK[r.b].de]);if(r.lv>4)P.push([url.les(r.b,r.c,r.lv===5?r.v:r.v),'Kapitel '+r.c]);if(r.lv>5)P.push([url.sec(r.s),'Abschnitt '+secSpan(r.s)]);
   const [a,z]=neighbours(r),on=ctxOn(),L=r.lv>3,P2=P.slice(-(innerWidth>1180?6:innerWidth>1000?3:2));
   const nx=(x,i,w,c='')=>`<${x?`a href="${x.h}"`:'button disabled'} class="ib ${c}" aria-label="${w}${x?': '+esc(x.t):''}" title="${w}${x?': '+esc(x.t):''}">${i}${c?'':`<span>${w}</span>`}</${x?'a':'button'}>`;
   $('#bar').innerHTML=`${r.lv||r.z?`<a class="ib" href="${up(r)}" aria-label="Eine Ebene höher" title="Eine Ebene höher">${IC.hoch}</a>`:''}<nav class="path" aria-label="Ort">${P2.map(([h,t])=>`<a href="${h}">${esc(t)}</a>`).join('')}<button class="ort" data-do="nav" aria-haspopup="dialog" title="Stelle wählen"><span>${esc(ort(r))}</span></button></nav>`+
-    `${nx(a,IC.zurueck,'Zurück','nb')}${nx(z,IC.vor,'Weiter','nb')}${L?`<button class="ib nb" data-do="vor" aria-label="Vorlesen" title="Vorlesen">${RA.an&&!RA.ruht?IC.pause:IC.spiel}</button><button class="ib nb" data-do="kontext" aria-pressed="${on}">${IC.ctx}Kontext</button>`:''}<button class="ib nb" data-do="nav" aria-label="Suchen" title="Suchen">${IC.such}</button><button class="ib" data-do="aa" aria-label="Ansicht" title="Ansicht">${IC.aa}</button>${r.z?'':ebenen(r)}`;
+    `${nx(a,IC.zurueck,'Zurück','nb')}${nx(z,IC.vor,'Weiter','nb')}${L?`<button class="ib nb" data-do="vor" aria-label="Vorlesen" title="Vorlesen">${RA.an&&!RA.ruht?IC.pause:IC.spiel}</button><button class="ib nb" data-do="kontext" aria-pressed="${on}">${IC.ctx}Kontext</button>`:''}<button class="ib nb" data-do="nav" aria-label="Suchen" title="Suchen">${IC.such}</button><button class="ib" data-do="aa" aria-label="Ansicht" title="Ansicht">${IC.aa}</button>${ebenen(r)}`;
   $('#dock').innerHTML=nx(a,IC.zurueck,'Zurück')+(L?`<button class="ib" data-do="vor">${RA.an&&!RA.ruht?IC.pause:IC.spiel}<span>Vorlesen</span></button>`+`<button class="ib" data-dtab="kontext" aria-pressed="${on&&CTX.tab!=='notizen'}">${IC.ctx}<span>Kontext</span></button>`+`<button class="ib" data-dtab="notizen" aria-pressed="${on&&CTX.tab==='notizen'}">${IC.notiz}<span>Notizen</span></button>`:`<button class="ib" data-do="nav">${IC.such}<span>Suchen</span></button>`)+nx(z,IC.vor,'Weiter');
 }
 

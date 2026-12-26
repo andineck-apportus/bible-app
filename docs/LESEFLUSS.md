@@ -48,7 +48,9 @@ Ebene zusätzliche Zugänge, die Übersicht bleibt; die Ebenen-Anzeige nochmals 
 12. **Drei weitere Zugänge** unter den Testamenten: Menschen (Stammbaum, hinauf zu den Eltern, hinunter zu den Kindern, seitwärts zu
     den Geschwistern; die Linie zu Jesus ist markiert), Orte (Karte, nach Buch filterbar), Zeit (elf Epochen). Alle drei sind
     untereinander und mit dem Text verlinkt; die Suche findet auch Menschen und Orte.
-13. **Ebenen-Anzeige:** sieben Stücke am unteren Rand der Leiste, von der Bibel bis zum Vers. Probe; unter «Aa» abschaltbar.
+13. **Ebenen-Anzeige:** sieben Stücke am unteren Rand der Leiste, von der Bibel bis zum Vers. Jedes
+    Stück ist anklickbar (Wunsch Andi Neck 2026-12-26): hinauf zu dem, was darüber liegt, hinunter dorthin, wo man zuletzt gelesen hat,
+    sonst an den Anfang. Ebenen ohne Bibeltext sind blass und kein Ziel. Probe; unter «Aa» abschaltbar.
 
 ## Inhalte zu Menschen und Zeit
 
