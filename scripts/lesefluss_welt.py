@@ -157,7 +157,7 @@ def ortstexte(O, bg):
     return T, H
 
 
-def heutige(orte):
+def heutige(orte, karte):
     """Heutige Länder und Städte (app/lesefluss/welt/heute.txt). Geprüft wird nur Grobes: Form, Lage auf dem Land (1:50 Mio., Küste mit
     Spielraum) und höchstens 30 km Abstand zu einem gleichnamigen Ort der Bibel."""
     land = json.loads((ROOT / "vendor/naturalearth/naturalearth-orient.json").read_text(encoding="utf-8"))["land"]
@@ -182,7 +182,10 @@ def heutige(orte):
             a = lage[name]
             assert math.hypot((a[0] - P[0][0]) * 95, (a[1] - P[0][1]) * 111) < 30, f"heute.txt: {name} zu weit von {a}"
         (L if art == "L" else S).append([name, P] if art == "L" else [name, *P[0]])
-    return {"l": L, "s": S}
+    # Landesgrenzen: [anerkannt, umstritten] als Pfade in Kartenpunkten
+    g = json.loads((ROOT / "vendor/naturalearth/naturalearth-grenzen.json").read_text(encoding="utf-8"))
+    pfad = lambda Z: "".join("M" + "L".join(f"{(x - karte['lon0']) * karte['kx']:.1f} {(karte['la1'] - y) * karte['s']:.1f}" for x, y in z) for z in Z)
+    return {"l": L, "s": S, "g": [pfad(g["grenzen"]), pfad(g["umstritten"])]}
 
 
 def baue(d):
@@ -272,6 +275,6 @@ def baue(d):
             alle.setdefault(x["book"], []).append(kurz(x))
     schreib("buecher", alle)
     g = schreib("welt", {"p": P, "z": zeit, "o": {k: O[k] for k in ("svg", "w", "h", "lon0", "la1", "s", "kx", "orte", "verse", "namen")}
-                         | {"heute": heutige(O["orte"]), "t": ot, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
+                         | {"heute": heutige(O["orte"], O), "t": ot, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
     print(f"PASS: Welt: {len(P)} Menschen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte ({len(ot)} mit Text, {len(oh)} mit Hintergrund), {len(zeit)} Epochen, {g // 1000} kB; "
           f"Hintergrund aus Parallelstellen: {sum(1 for s in teile if nach[s])} Abschnitte verknüpft")

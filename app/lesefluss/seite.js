@@ -23,7 +23,7 @@ const chInhalt=(b,c)=>chTitle(b,c)||secsOf(b,c).slice(0,2).map(s=>plain(s.title)
 const I=(d,x='')=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"${x}>${d}</svg>`;
 const IC={hoch:I('<path d="M12 19V5M6 11l6-6 6 6"/>'),zurueck:I('<path d="m15 5-7 7 7 7"/>'),vor:I('<path d="m9 5 7 7-7 7"/>'),spiel:I('<path d="M8 5.5v13l10.5-6.5z"/>'),pause:I('<path d="M9 6v12M15 6v12"/>'),
   ctx:I('<rect x="3.5" y="5" width="17" height="14" rx="3"/><path d="M14 5v14"/>'),notiz:I('<path d="M14.5 5.5 18.5 9.5 9 19l-4.5.5L5 15z"/>'),aa:'<b style="font-size:17px;font-weight:600">Aa</b>',zu:I('<path d="M6 6l12 12M18 6 6 18"/>'),
-  such:I('<circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/>'),gross:I('<path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/>'),tief:I('<circle cx="11" cy="11" r="6"/><path d="m16 16 4 4M11 8.500v5M8.500 11h5"/>'),bild:I('<rect x="3.500" y="5" width="17" height="14" rx="2"/><path d="m4 16 5-5 4 4 2-2 5 4"/>'),baum:I('<circle cx="12" cy="5" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M12 7v5M6 16v-4h12v4"/>'),ton:I('<path d="M5 10v4h3l4 3.500v-11L8 10zM15.500 9.500a4 4 0 0 1 0 5M18 7a8 8 0 0 1 0 10"/>')};
+  such:I('<circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/>'),gross:I('<path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/>'),tief:I('<circle cx="11" cy="11" r="6"/><path d="m16 16 4 4M11 8.500v5M8.500 11h5"/>'),bild:I('<rect x="3.500" y="5" width="17" height="14" rx="2"/><path d="m4 16 5-5 4 4 2-2 5 4"/>'),baum:I('<circle cx="12" cy="5" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M12 7v5M6 16v-4h12v4"/>'),stopp:I('<rect x="7" y="7" width="10" height="10" rx="1.5" fill="currentColor"/>'),ton:I('<path d="M5 10v4h3l4 3.500v-11L8 10zM15.500 9.500a4 4 0 0 1 0 5M18 7a8 8 0 0 1 0 10"/>')};
 
 // ------------------------------------------------------------------ Gemerktes, nur auf diesem Gerät
 const mem={get(k,d){try{const v=localStorage.getItem('atmo.lesen.'+k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set(k,v){try{localStorage.setItem('atmo.lesen.'+k,JSON.stringify(v));return true;}catch(e){return false;}}};
@@ -71,8 +71,11 @@ const satz=s=>{const t=plain(s),re=/[^\s.]{2}[.!?][»"”’)]*(?=\s+[«"A-ZÄÖ
 const PACK={},WAIT={};
 async function fetchPack(n){const res=await fetch(n+'.json.gz');if(!res.ok)throw new Error(n+' '+res.status);const buf=new Uint8Array(await res.arrayBuffer());
   return JSON.parse(buf[0]===0x1f&&buf[1]===0x8b?await new Response(new Blob([buf]).stream().pipeThrough(new DecompressionStream('gzip'))).text():new TextDecoder().decode(buf));}
-const load=n=>PACK[n]?Promise.resolve(PACK[n]):WAIT[n]||(WAIT[n]=fetchPack(n).then(d=>PACK[n]=d).finally(()=>delete WAIT[n]));
+const load=n=>PACK[n]?Promise.resolve(PACK[n]):WAIT[n]||(WAIT[n]=fetchPack(n).then(d=>{PACK[n]=d;if(n.startsWith('l/de/'))zusaetze(n.slice(5));return d;}).finally(()=>delete WAIT[n]));
 const loadBook=b=>Promise.all([load('l/de/'+b),load('b/'+b),load('z/'+b).catch(()=>PACK['z/'+b]={}),load('w/welt').catch(()=>{}),load('w/'+b).catch(()=>{})]);
+// ⟦ ⟧ in den Daten umschliessen, was in den ältesten Handschriften fehlt. Gezeigt wird es mit Strich und Beschriftung; ZU: Vers → Stelle, an der es beginnt.
+const ZU={};
+function zusaetze(b){const T=((PACK['l/de/'+b]||{}).layer||{}).text;if(!T||ZU[b])return;ZU[b]=1;let an=false;for(const k in T){const t=T[k],i=t.indexOf('⟦');if(an)ZU[k]=0;if(i>=0){ZU[k]=i;an=true;}if(t.includes('⟧'))an=false;if(/[⟦⟧]/.test(t))T[k]=t.replace(/[⟦⟧]/g,'');}}
 const text=(b,c,v)=>((PACK['l/de/'+b]||{}).layer||{text:{}}).text[`${b}.${c}.${v}`]||'';
 const altsOf=(b,c,v)=>(((PACK['l/de/'+b]||{}).layer||{}).alternatives||[]).filter(a=>a.ref===`${b}.${c}.${v}`);
 
@@ -86,10 +89,11 @@ const byVerse=()=>{const m={};for(const k of MARKS)for(const p of k.p)(m[p.r]||(
 let MV=byVerse();
 function place(p,t){if(t.slice(p.a,p.b)===p.q)return [p.a,p.b];const i=p.q?t.indexOf(p.q):-1;return i<0?[0,t.length]:[i,i+p.q.length];}
 function verseInner(ref,t){
-  const ms=MV[ref];if(!ms)return esc(t);
-  const cuts=new Set([0,t.length]),R=ms.map(([k,p])=>{const [a,b]=place(p,t);cuts.add(a);cuts.add(b);return {k,a,b};}),xs=[...cuts].sort((a,b)=>a-b);let h='';
-  for(let i=0;i<xs.length-1;i++){const [a,b]=[xs[i],xs[i+1]],on=R.filter(x=>x.a<=a&&x.b>=b),f=on.filter(x=>x.k.f!=='').pop(),n=on.some(x=>x.k.n);
+  const z=ZU[ref]||0,ms=MV[ref]||[];if(!ms.length&&!z)return esc(t);
+  const cuts=new Set([0,z,t.length]),R=ms.map(([k,p])=>{const [a,b]=place(p,t);cuts.add(a);cuts.add(b);return {k,a,b};}),xs=[...cuts].sort((a,b)=>a-b);let h='';
+  for(let i=0;i<xs.length-1;i++){if(z&&xs[i]===z)h+='<span class="zus">';const [a,b]=[xs[i],xs[i+1]],on=R.filter(x=>x.a<=a&&x.b>=b),f=on.filter(x=>x.k.f!=='').pop(),n=on.some(x=>x.k.n);
     h+=on.length?`<mark class="m ${f?'h'+f.k.f:n?'nur':''}" style="color:inherit${f?'':';background:none'}">${esc(t.slice(a,b))}</mark>`:esc(t.slice(a,b));}
+  if(z)h+='</span>';
   const nk=ms.filter(([k])=>k.n&&k.p[k.p.length-1].r===ref);
   return h+nk.map(([k])=>`<button class="nz" data-notiz="${k.id}" aria-label="Notiz öffnen">${IC.notiz}</button>`).join('');
 }
@@ -226,7 +230,7 @@ function anchor(){   // die Stelle im Text bleibt stehen, wenn sich die Breite �
   if(cur.lv!==4||!pos)return null;const e=vEl(pos.c,pos.v);if(!e)return null;const y=e.getBoundingClientRect().top;return ()=>scrollBy(0,e.getBoundingClientRect().top-y);
 }
 function drawCtx(){
-  const c=$('#ctx'),s=cur.lv>4?cur.s:selSec;if(!ctxOn()||!s){c.innerHTML='';c.dataset.k='';return;}
+  const c=$('#ctx'),s=cur.lv>4?cur.s:selSec;if(!ctxOn()||!s){c.innerHTML='';c.dataset.k='';urStop();return;}
   const k=cur.lv===6?{c:cur.c,v:cur.v}:null,vw=verweiseVon(s,k),T=[[k?'urtext':'aufbau',k?'Urtext':'Aufbau',!k||WU.length],['damals','Damals',1],['verweise','Verweise',vw[0].length+vw[1].length],['verstehen','Verstehen',1],['notizen','Notizen',1]];   // [Kennung, Name, hat Inhalt]
   const tab=(T.find(t=>t[0]===CTX.tab&&t[2])||T.find(t=>t[2]))[0],key=s.id+tab+(k?k.c+'.'+k.v:''),gleich=c.dataset.k===key,y=gleich?c.scrollTop:0;c.dataset.soll=key;
   const auf=gleich?$$('details[open]>summary',c).map(e=>e.textContent):null;   // beim Nachladen bleibt offen, was offen war
@@ -234,7 +238,7 @@ function drawCtx(){
     (cur.lv===4&&tab!=='notizen'?`<p class="wo"><b>${esc(plain(s.title))}</b>${esc(BOOK[s.book].de)} ${secSpan(s)}</p>`:'')+
     (tab==='urtext'?urtextHtml():tab==='aufbau'?aufbauHtml(s):tab==='damals'?damalsHtml(s,k):tab==='verweise'?verweiseHtml(s,k):tab==='verstehen'?verstehenHtml(s,k):notizenHtml());
   if(auf&&tab==='verweise')$$('details>summary',c).forEach(e=>{if(auf.includes(e.textContent))e.parentNode.open=true;});
-  c.dataset.k=key;c.scrollTop=y;
+  c.dataset.k=key;c.scrollTop=y;if(UT){if(tab==='urtext'&&UT.wo===location.hash)urKnopf();else urStop();}
 }
 
 // ------------------------------------------------------------------ Lesen: das ganze Buch als ein Strom
@@ -243,11 +247,12 @@ const verseHtml=(b,c,v)=>{const r=`${b}.${c}.${v}`,big=altsOf(b,c,v).some(a=>a.e
   return `<span class="v${big?' var':''}" data-r="${r}"><sup>${v}</sup><span class="t">${verseInner(r,text(b,c,v))}</span></span> `;};
 let FLOW='';
 function drawFlow(r){
-  const B=BOOK[r.b];let h='',ch=0;
+  const B=BOOK[r.b];let h='',ch=0,zu=false;
   for(const s of secsOf(r.b)){const vs=versesOf(s);let open=false;
+    const zuBei=k=>ZU[`${r.b}.${k.c}.${k.v}`]===0,abs=k=>{const z=zuBei(k);h+=`${open?'</p>':''}<p${z?` class="zus${zu?'':' erst'}"`:''}>`;zu=z;open=true;};
     const kap=c=>{h+=`${open?'</p>':''}${ch?'</section>':''}<section class="kap" data-c="${c}"><h2 class="kn"${B.n===1?' hidden':''}><b>${c}</b><span>${esc(chTitle(r.b,c))}</span></h2>`;ch=c;open=false;};
-    if(vs[0].c!==ch)kap(vs[0].c);h+=`<h3><button data-auf="${esc(s.id)}" title="Aufbau und Kontext zeigen">${esc(plain(s.title))}</button></h3><p>`;open=true;
-    for(const k of vs){if(k.c!==ch){kap(k.c);h+='<p>';open=true;}h+=verseHtml(r.b,k.c,k.v);}h+='</p>';}
+    if(vs[0].c!==ch)kap(vs[0].c);h+=`<h3><button data-auf="${esc(s.id)}" title="Aufbau und Kontext zeigen">${esc(plain(s.title))}</button></h3>`;
+    for(const k of vs){if(k.c!==ch)kap(k.c);if(!open||zuBei(k)!==zu)abs(k);h+=verseHtml(r.b,k.c,k.v);}h+='</p>';}
   const nb=LESBAR[LESBAR.indexOf(r.b)+1];
   $('#main').innerHTML=`<article class="flow">${h}</section></article><div class="weiter"><a href="#/${r.b}"><b>${esc(B.de)}</b><span>Zur Übersicht des Buchs</span></a>${nb?`<a class="vor" href="${url.les(nb,1)}"><b>${esc(BOOK[nb].de)}</b><span>Weiterlesen</span></a>`:''}</div>`;FLOW=r.b;
 }
@@ -321,17 +326,18 @@ function drawVers(){
   const {b,c,v,s}=cur,ref=`${b}.${c}.${v}`,t=text(b,c,v);selSec=s;
   const al=altsOf(b,c,v).sort((x,y)=>RANG[x.effect]-RANG[y.effect]),big=al.filter(a=>a.effect!=='gering'),small=al.filter(a=>a.effect==='gering'),cmp=(PACK['l/de/'+b].compare||{})[ref]||[];
   // Wörter und eigene Markierungen liegen übereinander: an jeder Grenze ein neues Stück
-  const G=placeGroups(t,WG),M=(MV[ref]||[]).map(([k,p])=>{const [a,z]=place(p,t);return {k,a,b:z};}),cuts=[...new Set([0,t.length,...G.flatMap(g=>[g.a,g.b]),...M.flatMap(m=>[m.a,m.b])])].sort((x,y)=>x-y);let h='';
-  for(let i=0;i<cuts.length-1;i++){const [x,y]=[cuts[i],cuts[i+1]],g=G.find(g=>g.a<=x&&g.b>=y),m=M.filter(m=>m.a<=x&&m.b>=y&&m.k.f!=='').pop();let q=esc(t.slice(x,y));if(g)q=`<span class="dw${pick===g.g?' on':''}" data-g="${g.g}">${q}</span>`;h+=m?`<mark class="m h${m.k.f}" style="color:inherit">${q}</mark>`:q;}
+  const G=placeGroups(t,WG),M=(MV[ref]||[]).map(([k,p])=>{const [a,z]=place(p,t);return {k,a,b:z};}),cuts=[...new Set([0,t.length,...G.flatMap(g=>[g.a,g.b]),...M.flatMap(m=>[m.a,m.b]),ZU[ref]||0])].sort((x,y)=>x-y);let h='';
+  for(let i=0;i<cuts.length-1;i++){if(ZU[ref]&&cuts[i]===ZU[ref])h+='<span class="zus">';const [x,y]=[cuts[i],cuts[i+1]],g=G.find(g=>g.a<=x&&g.b>=y),m=M.filter(m=>m.a<=x&&m.b>=y&&m.k.f!=='').pop();let q=esc(t.slice(x,y));if(g)q=`<span class="dw${pick===g.g?' on':''}" data-g="${g.g}">${q}</span>`;h+=m?`<mark class="m h${m.k.f}" style="color:inherit">${q}</mark>`:q;}
+  if(ZU[ref])h+='</span>';
   h+=(MV[ref]||[]).filter(([k])=>k.n).map(([k])=>`<button class="nz" data-notiz="${k.id}" aria-label="Notiz öffnen">${IC.notiz}</button>`).join('');
-  $('#main').innerHTML=`<div class="tief"><p class="eb"><a href="${url.les(b,s.c0,s.v0)}">${esc(plain(s.title))}</a></p><h1>${esc(BOOK[b].de)} ${c},${v}</h1>${t?`<p class="vers v" data-r="${ref}"><span class="t">${h}</span></p><p class="akt" style="margin-top:14px"><button class="kn2" data-do="versmarke">${IC.notiz}Markieren</button></p>`:fehltHtml(ref)}`+
+  $('#main').innerHTML=`<div class="tief"><p class="eb"><a href="${url.les(b,s.c0,s.v0)}">${esc(plain(s.title))}</a></p><h1>${esc(BOOK[b].de)} ${c},${v}</h1>${t?`<p class="vers v" data-r="${ref}"><span class="t">${h}</span></p>${ref in ZU?`<p class="leise zuh">${ZU[ref]?'Der abgesetzte Teil':'Dieser Vers'} fehlt in den ältesten erhaltenen Handschriften und gilt meist als spätere Ergänzung.</p>`:''}<p class="akt" style="margin-top:14px"><button class="kn2" data-do="versmarke">${IC.notiz}Markieren</button></p>`:fehltHtml(ref)}`+
     (al.length?`<section class="block" id="lesarten"><h2>${big.length?'Hier gehen die Ausgaben auseinander':'Verschiedene Lesarten'}</h2>${big.map(lesartHtml).join('')}${small.length?`<details><summary>${small.length===1?'Ein kleiner Unterschied':small.length+' kleine Unterschiede'}</summary>${small.map(lesartHtml).join('')}</details>`:''}</section>`:'')+
     (cmp.length?`<section class="block"><h2>Zum Vergleich</h2><div class="ub">${cmp.map(x=>`<p>${esc(x.text)}<small>${esc(x.title)}</small></p>`).join('')}</div></section>`:'')+footNav(...neighbours(cur))+'</div>';
 }
 function urtextHtml(){const he=BOOK[cur.b].i<39,lg=he?'he':'el';if(!WU.length)return '<p class="kern">Für diesen Vers ist der Urtext noch nicht eingebunden.</p>';
   const said=new Set(),g=pick!=null&&WG[pick];
   return `<div class="kopfz" style="align-items:center;margin-top:4px"><p class="leise" style="flex:1">${he?'Hebräisch':'Griechisch'}, Wort für Wort. Tippe ein Wort an.</p>${canSay?`<button class="ib" data-do="urton" aria-label="Urtext anhören">${IC.ton}</button>`:''}</div>`+
-    `<div class="ur" dir="${he?'rtl':'ltr'}">${WU.map(u=>{const de=said.has(u.g)?'':WG[u.g].t;said.add(u.g);return `<button class="u${pick===u.g?' on':''}" data-g="${u.g}"><b lang="${lg}">${esc(u.o.replace(/[⸀-⸅]/g,''))}</b><i>${esc(u.tr)||'&nbsp;'}</i><span>${esc(de)||'&nbsp;'}</span></button>`;}).join('')}</div>`+
+    `<div class="ur" dir="${he?'rtl':'ltr'}">${WU.map(u=>{const de=said.has(u.g)?'':WG[u.g].t;said.add(u.g);return `<button class="u${pick===u.g?' on':''}" data-g="${u.g}"><b lang="${lg}">${esc(u.o.replace(/[⸀-⸅⟦⟧]/g,''))}</b><i>${esc(u.tr)||'&nbsp;'}</i><span>${esc(de)||'&nbsp;'}</span></button>`;}).join('')}</div>`+
     (g?`<div class="wort" aria-live="polite"><b lang="${lg}">${esc(g.ws.map(w=>w.o).join(he?'':' '))}</b><p>${g.t?`Hier übersetzt mit «${esc(g.t)}».`:'In der Übersetzung ohne eigenes Wort.'} Grundform: <span lang="${lg}">${esc([...new Set(g.ws.map(w=>w.l).filter(Boolean))].join(', '))}</span></p>${g.note?`<p class="leise">${rich(g.note)}</p>`:''}</div>`:'');}
 
 // ------------------------------------------------------------------ Bibel, Testament, Gruppe, Buch: BibleProject als Übersicht
@@ -434,7 +440,7 @@ function suche(q){const z=$('#nav .zwei');if(!q.trim()){drawNav();return;}const 
     for(const b of LESBAR){const T=((PACK['l/de/'+b]||{}).layer||{}).text;if(!T)continue;for(const k in T){if(hit.length>60)break;const t=T[k],i=t.toLowerCase().indexOf(w);if(i<0)continue;const a=Math.max(0,i-50),p=pt(k);hit.push(`<a href="${url.les(b,p.c,p.v)}"><small>${esc(refText(k))}</small><span>${a?'… ':''}${esc(t.slice(a,i))}<mark>${esc(t.slice(i,i+w.length))}</mark>${esc(t.slice(i+w.length,i+w.length+70))}</span></a>`);}}}
   z.innerHTML=`<div class="liste tr" style="grid-column:1/-1">${hit.join('')||'<p class="kern">Nichts gefunden.</p>'}</div>`;}
 function drawAa(){const s=(k,l)=>`<label>${l}<input type="checkbox" class="schalter" data-set="${k}"${SET[k]?' checked':''}></label>`,seg=(n,v,l)=>`<button data-${n}="${v}" aria-pressed="${String(SET[n])===String(v)}">${l}</button>`;
-  $('#aa').innerHTML=`<div class="z">Schrift<span class="seg">${[[.88,'klein'],[1,'normal'],[1.15,'gross'],[1.35,'riesig']].map(([v,l],i)=>`<button data-fs="${v}" aria-pressed="${SET.fs===v}" aria-label="Schrift ${l}" style="font-size:${13+i*3}px">A</button>`).join('')}</span></div><div class="z">Farben<span class="seg">${seg('theme','','Auto')}${seg('theme','light','Hell')}${seg('theme','dark','Dunkel')}</span></div>${s('z','Verszahlen')}${s('t','Zwischentitel')}${s('zeilen','Jeder Vers auf eigener Zeile')}${s('m','Meine Markierungen')}${s('eb','Ebenen-Anzeige oben')}<button class="kn2 tk" data-do="tasten">Tastenkürzel</button>`;}
+  $('#aa').innerHTML=`<div class="z">Schrift<span class="seg">${[[.88,'klein'],[1,'normal'],[1.15,'gross'],[1.35,'riesig']].map(([v,l],i)=>`<button data-fs="${v}" aria-pressed="${SET.fs===v}" aria-label="Schrift ${l}" style="font-size:${13+i*3}px">A</button>`).join('')}</span></div><div class="z">Farben<span class="seg">${seg('theme','','Auto')}${seg('theme','light','Hell')}${seg('theme','dark','Dunkel')}</span></div>${s('z','Verszahlen')}${s('t','Zwischentitel')}${s('zeilen','Jeder Vers auf eigener Zeile')}${s('m','Meine Markierungen')}${s('eb','Ebenen-Anzeige oben')}<details class="bl"><summary>Zeichen im Text</summary><p class="zei"><span><b>«Er sagt: ‹Komm!›»</b> Einfache Zeichen ‹ › stehen für ein Zitat in der Rede eines anderen.</span><span><b>Strich am Rand</b> Fehlt in den ältesten Handschriften.</span><span><b>[–]</b> Dieser Vers fehlt in der Grundausgabe. Antippen zeigt, wer ihn hat.</span></p></details><button class="kn2 tk" data-do="tasten">Tastenkürzel</button>`;}
 
 // ------------------------------------------------------------------ Vorlesen (Stimme des Geräts): läuft Abschnitt um Abschnitt weiter
 const synth=window.speechSynthesis,canSay=!!(synth&&window.SpeechSynthesisUtterance),RA={an:false,ruht:false,L:[],i:0,tok:0};
@@ -442,15 +448,21 @@ const stimme=l=>{const g=v=>(/premium|natural|neural/i.test(v.name)?6:0)+(/enhan
 function raStart(){if(!canSay){toast('Dieser Browser kann nicht vorlesen');return;}const s=cur.lv>4?cur.s:selSec,b=cur.b,L=[];if(!s)return;const from=cur.lv===4?pos:{c:cur.c,v:cur.v};
   for(const x of secsOf(b).slice(secsOf(b).indexOf(s)))for(const k of versesOf(x)){if(x===s&&(k.c<from.c||k.c===from.c&&k.v<from.v))continue;if(!text(b,k.c,k.v))continue;L.push({...k,s:x,h:k.c===x.c0&&k.v===x.v0?plain(x.title):''});}
   Object.assign(RA,{an:true,ruht:false,L,i:0,b});raNext();raDraw();}
-function raNext(){const tok=++RA.tok,x=RA.L[RA.i];synth.cancel();if(!x){raStop();return;}
+function raNext(){const tok=++RA.tok,x=RA.L[RA.i];urStop();synth.cancel();if(!x){raStop();return;}
   if(cur.lv===6&&(cur.c!==x.c||cur.v!==x.v))location.hash=url.v(RA.b,x.c,x.v);else raShow(x);
-  const t=text(RA.b,x.c,x.v).replace(/[⟦⟧]/g,'').replace(/JHWH/g,'Jahwe'),say=(x.h&&cur.lv!==6?[x.h]:[]).concat(t.match(/.{1,240}(?:[.!?;:,]»?(?=\s|$)|$)/gs)||[t]);let j=0;
+  const t=text(RA.b,x.c,x.v).replace(/JHWH/g,'Jahwe'),say=(x.h&&cur.lv!==6?[x.h]:[]).concat(t.match(/.{1,240}(?:[.!?;:,]»?(?=\s|$)|$)/gs)||[t]);let j=0;
   const go=()=>{if(tok!==RA.tok||RA.ruht)return;if(j>=say.length){RA.i++;raNext();return;}const u=new SpeechSynthesisUtterance(say[j]),v=stimme('de');if(v)u.voice=v;u.lang=v?v.lang:'de-CH';u.onend=u.onerror=()=>{if(tok!==RA.tok)return;j++;go();};synth.speak(u);};go();raDraw();}
 function raShow(x){$$('.v.say').forEach(e=>e.classList.remove('say'));if(!x||!RA.an)return;const e=$(`.v[data-r="${RA.b}.${x.c}.${x.v}"]`);if(!e)return;if(cur.lv!==6)e.classList.add('say');const q=e.getBoundingClientRect();if(q.top<70||q.bottom>innerHeight-130)scrollTo({top:scrollY+q.top-innerHeight*.3,behavior:'smooth'});}
 function raPause(){if(!RA.an){raStart();return;}RA.ruht=!RA.ruht;RA.tok++;synth.cancel();if(!RA.ruht)raNext();raDraw();}
 function raStop(){RA.an=false;RA.ruht=false;RA.tok++;if(canSay)synth.cancel();raShow();raDraw();}
 function raDraw(){const e=$('#spieler');e.hidden=!RA.an;const x=RA.L[RA.i];if(RA.an&&x)e.innerHTML=`<b>${x.c},${x.v}</b><button class="ib" data-do="vor" aria-label="${RA.ruht?'Weiter vorlesen':'Anhalten'}">${RA.ruht?IC.spiel:IC.pause}</button><button class="ib" data-do="vorzu" aria-label="Vorlesen beenden">${IC.zu}</button>`;if($('#bar').innerHTML)chrome();}
-function urton(){const he=BOOK[cur.b].i<39,v=stimme(he?'he':'el');if(!v){toast(`Auf diesem Gerät fehlt eine ${he?'hebräische':'griechische'} Stimme`);return;}if(RA.an)raStop();synth.cancel();let t=WU.map(u=>u.o).join(' ').normalize('NFD');t=he?t.replace(/[\u0591-\u05c7]/g,''):t.replace(/[\u0313\u0314\u0345]/g,'').replace(/[\u0300\u0342]/g,'\u0301').normalize('NFC');const u=new SpeechSynthesisUtterance(t);u.voice=v;u.lang=v.lang;u.rate=.8;synth.speak(u);}
+// Urtext: derselbe Knopf startet und hält an; ist er nicht mehr zu sehen (anderer Vers, anderer Reiter, Kontext zu), hört auch der Ton auf
+let UT=null;
+function urStop(){if(!UT)return;UT=null;synth.cancel();urKnopf();}
+function urKnopf(){const e=$('[data-do=urton]');if(!e)return;e.classList.toggle('an',!!UT);e.setAttribute('aria-pressed',!!UT);e.setAttribute('aria-label',UT?'Anhalten':'Urtext anhören');e.innerHTML=UT?IC.stopp:IC.ton;}
+function urton(){if(UT){urStop();return;}const he=BOOK[cur.b].i<39,v=stimme(he?'he':'el');if(!v){toast(`Auf diesem Gerät fehlt eine ${he?'hebräische':'griechische'} Stimme`);return;}if(RA.an)raStop();synth.cancel();let t=WU.map(u=>u.o.replace(/[⸀-⸅⟦⟧]/g,'')).join(' ').normalize('NFD');t=he?t.replace(/[\u0591-\u05c7]/g,''):t.replace(/[\u0313\u0314\u0345]/g,'').replace(/[\u0300\u0342]/g,'\u0301').normalize('NFC');
+  const u=UT=new SpeechSynthesisUtterance(t);u.wo=location.hash;u.voice=v;u.lang=v.lang;u.rate=.8;u.onend=u.onerror=()=>{if(UT===u){UT=null;urKnopf();}};synth.speak(u);urKnopf();}
+addEventListener('pagehide',()=>{if(canSay)synth.cancel();});
 
 // ------------------------------------------------------------------ Seite zeigen
 let zug=0,RT='';   // RT: im Stammbaum hinauf, hinunter oder zur Seite
@@ -464,7 +476,7 @@ async function show(first){
     if(!first&&old.z===r.z&&r.z==='orte'&&$('#karte')){cur=r;ortWahl(r.id===undefined?-1:r.id);chrome();document.title=`${ort(r)} · Atmo Bible`;return;}
     if(!first&&old.z===r.z&&r.z==='zeit'){cur=r;$$('[data-ep]').forEach(a=>a.dataset.ep===r.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));zeitHin(r.id);return;}}
   if(old.lv===4&&r.lv===4&&FLOW===r.b){clearSel();cur={...r};jump(r.c,r.v);if(RA.an&&RA.b!==r.b)raStop();return;}
-  const paint=()=>{clearSel();cur=r;W.dataset.lv=r.lv;W.classList.remove('ruhig');FLOW='';if(RA.an&&(r.lv<4||r.b!==RA.b))raStop();
+  const paint=()=>{urStop();clearSel();cur=r;W.dataset.lv=r.lv;W.classList.remove('ruhig');FLOW='';if(RA.an&&(r.lv<4||r.b!==RA.b))raStop();
     if(r.lv<4){W.classList.remove('hatctx');blatt='';W.style.setProperty('--bh','0px');drawSeite();$('#ctx').innerHTML='';chrome();scrollTo(0,0);if(r.z==='zeit'&&r.id)zeitHin(r.id,true);if($('.reise'))reiseStart(old.z==='menschen'||old.lv>3||old.z);}
     else if(r.lv===4){selSec=null;drawFlow(r);trackV=$$('.flow .v');W.classList.toggle('hatctx',ctxOn());pos=null;jump(r.c,r.v);}
     else{pos={b:r.b,c:r.c,v:r.v};mem.set('stelle',pos);W.classList.toggle('hatctx',ctxOn());wortgruppen();drawVers();drawCtx();chrome();scrollTo(0,0);}

@@ -84,9 +84,15 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     Alt+↑ führen hinauf, Alt+↓ hinunter, `?` zeigt alle. Cmd/Ctrl+F bleibt die Suche des Browsers im sichtbaren Text.
 25. **Blättern endet nicht am Buch.** Es geht im nächsten Buch weiter, das schon Text hat; übersprungene Bücher nennt eine Meldung.
 26. **Linien im Stammbaum gehen immer von den Eltern aus:** ein Querbalken unter den Eltern, von dort ein Ast zu jedem Kind. Nie eine Linie
-    von Geschwister zu Geschwister. Wer angetippt ist, dessen Kinder leuchten auf, auch die hinter «+8» gezählten.
+    von Geschwister zu Geschwister. Wer angetippt ist, dessen Kinder leuchten auf.
 27. **Karte «Heute»:** legt heutige Länder und Städte in Blau über die Karte; bei den Orten der Bibel steht, wo sie heute liegen. Aus beim
-    ersten Besuch, danach gemerkt. Nur Namen, keine Grenzen, keine Aussage zu strittigen Gebieten.
+    ersten Besuch, danach gemerkt. Grenzen dünn, umstrittene oder nicht anerkannte gestrichelt; die App nimmt dazu nicht Stellung.
+28. **Im Stammbaum heisst jede Linie «Kind von».** Was kein Mensch ist (Evangelist, Zeit, Erklärung), steht nie als Station auf einer Linie,
+    sondern als Beschriftung auf der Karte, als Querstrich oder neben den Linien. Teilt sich der Weg, stehen zuerst alle Kinder.
+29. **Keine Personen hinter einer Zahl.** Geschwister und Frauen werden alle mit Namen gezeigt, die Kinder anderer Mütter mit «von …».
+30. **Was einen Ton startet, hält ihn auch an,** am selben Knopf. Ist der Knopf nicht mehr zu sehen, hört der Ton auf.
+31. **Keine Fachzeichen ohne Erklärung.** ⟦ ⟧ bleibt in den Daten; gezeigt wird ein Strich am Rand mit «Fehlt in den ältesten Handschriften».
+    ‹ › bleibt als übliches Zeichen für ein Zitat im Zitat und ist unter «Ansicht» (Zeichen im Text) erklärt.
 
 ## Inhalte zu Menschen, Orten und Zeit
 
