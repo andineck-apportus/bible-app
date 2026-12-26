@@ -11,6 +11,7 @@ import hashlib
 import json
 import math
 import pathlib
+import re
 import shutil
 import sys
 
@@ -49,6 +50,23 @@ d = {**json.loads(ZWISCHEN.read_text(encoding="utf-8")), "orte": orte()}
 lesefluss_welt.baue(d)   # Menschen, Orte, Zeit und Hintergrund: w/welt, w/buecher, w/<BUCH>
 
 
+def anfragen(quellen):
+    """docs/ANFRAGEN.md: Liste nach Nutzen, Entwürfe und ob schon etwas gesendet ist. Kontaktangaben bleiben draussen."""
+    t = (ROOT / "docs/ANFRAGEN.md").read_text(encoding="utf-8")
+    zeilen = lambda kopf: [[c.strip() for c in z.strip("|").split("|")] for z in t.split(f"\n## {kopf}", 1)[1].split("\n## ")[0].splitlines() if z.startswith("| ")][1:]
+    E = {}
+    for nr, _, rest in re.findall(r"^### (\d+)\. (.*)\n([\s\S]*?)(?=^###? |\Z)", t, re.M):
+        E[nr] = "\n".join(z[2:] if z.startswith("> ") else "" for z in rest.splitlines() if z.startswith(">")).replace("**", "").strip()
+    gesendet = [z[1] for z in zeilen("Protokoll") if not z[2].startswith("–")]
+    out = []
+    for rang, stelle, was, wozu, _, _, nr, src in zeilen("Liste nach Nutzen"):
+        ids = [] if src == "–" else src.split(", ")
+        assert E.get(nr) and set(ids) <= quellen, f"ANFRAGEN.md: Zeile {rang}"
+        out.append({"n": stelle, "w": was, "z": wozu, "e": E[nr], "q": ids, "g": any(stelle[:12] in g for g in gesendet)})
+    assert len(out) >= 9
+    return out
+
+
 def arbeitsweise():
     """Wie wir arbeiten: alle Prozesse mit allen Fassungen (data/processes/) und der Quellenkatalog, für die Seiten #/arbeit."""
     P = {}
@@ -56,8 +74,8 @@ def arbeitsweise():
         x = json.loads(p.read_text(encoding="utf-8"))
         assert x["current"] in [v["version"] for v in x["versions"]], p.name
         P[x["id"][5:]] = {"n": x["names"]["de"], "g": x["group"], "z": x["purpose_de"], "c": x["current"], "v": x["versions"]}
-    Q = [{k: x.get(k) for k in ("title", "url", "area", "layer", "rights", "license", "use", "why")} for x in build_source_map.catalog()]
-    lesefluss_welt.schreib("arbeit", {"p": P, "q": Q})
+    Q = [{k: x.get(k) for k in ("id", "title", "url", "area", "layer", "rights", "license", "use", "why")} for x in build_source_map.catalog()]
+    lesefluss_welt.schreib("arbeit", {"p": P, "q": Q, "a": anfragen({x["id"] for x in Q})})
 
 
 arbeitsweise()

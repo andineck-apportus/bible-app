@@ -92,18 +92,31 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 29. **Keine Personen hinter einer Zahl.** Geschwister und Frauen werden alle mit Namen gezeigt, die Kinder anderer Mütter mit «von …».
 30. **Was einen Ton startet, hält ihn auch an,** am selben Knopf. Ist der Knopf nicht mehr zu sehen, hört der Ton auf.
 31. **Keine Fachzeichen ohne Erklärung.** ⟦ ⟧ bleibt in den Daten; gezeigt wird ein Strich am Rand mit «Fehlt in den ältesten Handschriften».
-    ‹ › bleibt als übliches Zeichen für ein Zitat im Zitat und ist unter «Ansicht» (Zeichen im Text) erklärt.
+    ‹ › bleibt als übliches Zeichen für ein Zitat im Zitat und ist unter «Einstellungen» (Zeichen im Text) erklärt.
 
 32. **Die Karte zeigt zu Beginn alles, ohne etwas abzuschneiden:** von Spanien bis Persien. Unter dem Zeiger hebt sich ein Land hervor.
 33. **Reisen verbinden Orte und Menschen** (`#/orte/reise/<id>`): dreizehn Reisen, Station für Station mit Stelle; der Weg dazwischen ist
     eine Verbindungslinie, keine belegte Strasse. Ein Mensch nennt seine Reisen, eine Reise ihre Menschen.
-34. **Ein eigenes Auswahlfeld überall,** mit Tippen zum Suchen und Pfeiltasten; auf Geräten mit Fingerbedienung das Rad des Systems.
+34. **Ein eigenes Auswahlfeld überall,** mit Pfeiltasten, ab neun Einträgen mit Suchfeld (kürzere Listen überblickt man; dort springt ein Buchstabe zum Eintrag); auf Geräten mit Fingerbedienung das Rad des Systems.
 35. **Ein Mensch hat ein Zuhause:** die Tafel in der Reise. Ein Link auf einen Menschen öffnet den Stammbaum an seiner Stelle.
 36. **Der Urtext nennt seine Quelle:** Ausgabe und, wo erfasst, die Handschriften, die den Vers haben, und die, in denen er fehlt. Wo nichts
     erfasst ist, steht das da.
-37. **Einstellungen** enthalten nur Persönliches: Schrift, Farben, Lesetext (Hochdeutsch, Züritüütsch), Beim Lesen, Vorlesen, Urtext anhören.
+37. **Einstellungen** stehen hinter dem Zahnrad und enthalten nur Persönliches: Lesetext (Hochdeutsch, Züritüütsch), hell oder dunkel,
+    Schriftgrösse, Schriftart (mit oder ohne Serifen; der Urtext bleibt in Literata), Stifte, Beim Lesen, Vorlesen, Urtext anhören. Unten
+    führen Knöpfe zu «So arbeiten wir» und «Quellen und Rechte».
 38. **Jede Übersetzung verweist auf ihre Arbeitsweise.** «So arbeiten wir» (`#/arbeit`) zeigt jeden Ablauf mit allen Fassungen und die Quellen.
     Inhalte nennen die Fassung, nach der sie entstanden sind; Entwürfe sind als Entwurf gekennzeichnet.
+39. **Eine Farbe hat zu jeder Zeit genau eine Bedeutung.** Ändert man sie, obwohl schon Stellen damit markiert sind, fragt die App: neu
+    beginnen (die bisherigen Stellen behalten ihre Bedeutung und wechseln auf eine freie Farbe) oder nur umbenennen. Zwei Farben
+    heissen nie gleich. Beim Einlesen einer Datei sucht jede Farbe ihre Bedeutung, damit nichts vermischt wird.
+40. **Die Karte hat einen Massstab** (runder Wert, gerechnet für die Mitte des Ausschnitts). Dunkel: Land dunkel, Wasser heller.
+41. **Was gewählt ist, sieht man auf den ersten Blick:** kräftige Farbe, Ring und Namensschild; alles andere tritt zurück.
+42. **Gebiete gehören zu einer Zeit** (`#/orte/gebiet/<zeit>[/<nr>]`, `app/lesefluss/welt/gebiete.txt`): zwölf Stämme, David und Salomo, zwei
+    Reiche, Juda allein, Zeit Jesu. Bei Reisen und Büchern dieser Zeit erscheinen sie von selbst, ein Tipp blendet sie aus. Die Grenzen
+    sind grob und eckig, weil man genaue nicht kennt. Der Bau prüft, dass die Orte aus Josua 13–19 im richtigen Stamm liegen.
+43. **Die Startseite sagt zuerst, was das hier ist:** ein eigenes, freies Werk, neu aus dem Urtext übersetzt. BibleProject ist als Gast genannt.
+44. **Quellen in vier Fächern:** verwenden wir, könnten wir verwenden, nur mit Erlaubnis, geschützt; dazu filtern nach Art. Bei «nur mit
+    Erlaubnis» stehen die Anfragen nach Nutzen mit Entwurf zum Kopieren (aus [ANFRAGEN.md](ANFRAGEN.md)). Die App sendet nichts.
 
 ## Inhalte zu Menschen, Orten und Zeit
 

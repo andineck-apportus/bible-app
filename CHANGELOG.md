@@ -2,6 +2,13 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.1 — 2026-12-27 — Gebiete, Massstab, Stifte mit Bedeutung
+
+- Karte: Massstab, neue Farben im Dunkeln, gewählter Ort deutlich, Gebiete zu fünf Zeiten (Entwurf, fachlich nicht geprüft).
+- Einstellungen hinter dem Zahnrad, mit Stiften, Schriftart und «Quellen und Rechte»; kurze Auswahlfelder ohne Suche.
+- Ändert man die Bedeutung einer Farbe, entscheidet man, was mit den bisherigen Stellen geschieht.
+- Startseite nennt das eigene, freie Werk; Quellen zum Filtern, mit Anfragen nach Nutzen und Entwürfen zum Kopieren.
+
 ## v1.0 — 2026-12-26 — Lesefluss ist die App
 
 - Neue Bedienung ([docs/LESEFLUSS.md](docs/LESEFLUSS.md)) ersetzt die frühere App: Text links, Kontext rechts bzw. als Blatt, Vers für Vers, Lesarten beim Vers, eigene Farben und Notizen, Suche und Tasten, Menschen im Stammbaum, Orte und dreizehn Reisen auf der Karte, Zeit.

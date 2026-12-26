@@ -207,6 +207,83 @@ def reisen(O, P, epochen):
     return out
 
 
+JOS = {"Juda": ["15.21-62"], "Simeon": ["19.2-8"], "Benjamin": ["18.21-28"], "Sebulon": ["19.10-16"], "Issachar": ["19.18-22"], "Ascher": ["19.25-30"], "Naftali": ["19.32-38"],
+       "Dan": ["19.41-46"], "Ruben": ["13.16-20"], "Gad": ["13.25-27"], "Manasse im Osten": ["13.30-31"], "Efraim": ["16.1-8"], "Manasse": ["17.7-11"]}
+
+
+def gebiete(O, epochen):
+    """app/lesefluss/welt/gebiete.txt: Flächen je Zeit aus gemeinsamen Eckpunkten. Geprüft wird, dass die genannten Orte darin liegen; bei den
+    Stämmen jeder sicher bestimmte Ort aus Josua 13–19 (höchstens 4 km daneben). Was Josua zwei Stämmen zuteilt oder als Grenzort nennt, zählt für beide."""
+    P, out, ort = {}, [], collections.defaultdict(list)
+    for o in O["orte"]:
+        ort[o[0]].append(o)
+
+    def drin(p, ringe):
+        n = False
+        for r in ringe:
+            for (x1, y1), (x2, y2) in zip(r, r[1:] + r[:1]):
+                if (y1 > p[1]) != (y2 > p[1]) and p[0] < (x2 - x1) * (p[1] - y1) / (y2 - y1) + x1:
+                    n = not n
+        return n
+
+    def abstand(p, ringe):
+        k, m = (94.5, 111.2), 1e9
+        for r in ringe:
+            for a, b in zip(r, r[1:] + r[:1]):
+                (ax, ay), (bx, by) = [((q[0] - p[0]) * k[0], (q[1] - p[1]) * k[1]) for q in (a, b)]
+                dx, dy = bx - ax, by - ay
+                t = max(0, min(1, -(ax * dx + ay * dy) / (dx * dx + dy * dy)))
+                m = min(m, math.hypot(ax + t * dx, ay + t * dy))
+        return m
+    for z in (ROOT / "app/lesefluss/welt/gebiete.txt").read_text(encoding="utf-8").splitlines():
+        if not z or z[0] == "#":
+            continue
+        if z[0] == "=":
+            n, w = z[1:].split()
+            assert n not in P, f"gebiete.txt: Punkt {n} doppelt"
+            P[n] = [float(x) for x in w.split(",")]
+            continue
+        if z[0] == "@":
+            k, n, kurz, e, ref, t, u = z[1:].split("|")
+            assert e in epochen, z
+            out.append({"id": k, "n": n, "k": kurz, "e": e, "r": ref, "t": t, "u": u, "g": []})
+            continue
+        n, farbe, ref, t, ringe, muss, mitte = z.split("|")
+        R = [[P[x] for x in r.split(",")] for r in ringe.split(";")]
+        m = [float(x) for x in mitte.split(",")]
+        assert drin(m, R), f"gebiete.txt: Name von {n} liegt nicht im Gebiet"
+        for x in filter(None, muss.split(",")):
+            name, _, nr = x.partition("#")
+            o = ort[name][int(nr or 0)]
+            assert drin(o[1:3], R), f"gebiete.txt: {out[-1]['id']}: {x} liegt nicht in {n}"
+        out[-1]["g"].append({"n": n, "c": int(farbe), "r": ref, "t": t, "p": R, "m": m})
+    # Küste des Heiligen Landes als grober Rahmen, damit keine Fläche ins Meer reicht
+    land = json.loads((ROOT / "vendor/naturalearth/naturalearth-orient.json").read_text(encoding="utf-8"))["land"]
+    k = max(([p for p in r if 33 < p[0] < 36 and 31 < p[1] < 34.6] for r in land), key=len)
+    assert 12 < len(k) < 40 and all(b[1] > a[1] - .2 for a, b in zip(k, k[1:])), "gebiete.txt: Küste"
+    kueste = k + [[39, k[-1][1]], [39, 29.4], [34.97, 29.55], [k[0][0], 29.4]]
+    fern = []
+    S = next(g for g in out if g["id"] == "staemme")["g"]
+    zahl = 0
+    for g in S:
+        for s in JOS.get(g["n"], []):
+            c, vv = s.split(".")
+            a, b = map(int, vv.split("-"))
+            for i in {i for v, i in O["verse"].get(f"JOS.{c}", []) if a <= v <= b}:
+                o = O["orte"][i]
+                if o[3] or o[4]:
+                    continue
+                zahl += 1
+                if not drin(o[1:3], g["p"]) and not (g["n"] == "Juda" and drin(o[1:3], next(x for x in S if x["n"] == "Simeon")["p"])) and (d := abstand(o[1:3], g["p"])) > 4:
+                    fern.append(f"{g['n']}: {o[0]} {d:.0f} km")
+    erlaubt = {"Manasse: Beth-Sean", "Manasse: Endor",               # Josua 17,11: Städte Manasses «in Issachar und Ascher»
+               "Efraim: Beth-El", "Efraim: Lus", "Efraim: Jericho",   # nennt Josua 16 nur als Grenzpunkte, 18,21–22 gibt sie Benjamin
+               "Gad: Rabba", "Manasse im Osten: Mahanaim"}            # 13,25 «vor Rabba» (Ammon); 13,26.30 Grenzort zwischen Gad und Manasse
+    print("Gebiete:", len(out), "Zeiten,", zahl, "Orte aus Josua geprüft; daneben:", fern)
+    assert {f.rsplit(" ", 2)[0] for f in fern} <= erlaubt, fern
+    return {"k": kueste, "z": out}
+
+
 def zeugen(b):
     """Welche Handschrift und welche Ausgabe einen Vers hat: aus den CNTR-Transkriptionen (data/witness-texts/, CC BY-SA 4.0, nicht am
     Faksimile geprüft). Je Vers eine Zeichenkette in der Reihenfolge der Zeugen: 1 = steht da, 0 = fehlt, - = hier nicht erhalten oder unsicher.
@@ -344,14 +421,14 @@ def baue(d):
         groesse[b] = schreib(b, {"p": vers[b], "q": zg, "e": {r: t for r, t in zusatz.items() if r[:3] == b}, "x": fremd, "b": [kurz(x) for x in ueber if x.get("book") == b or x["scope"] == "testament" and x["testament"] == nt]})
     hg = {x["topic"]: kurz(x) for b in buecher for x in pak[b]["bg"]} | {x["topic"]: kurz(x) for x in ueber}
     ot, oh = ortstexte(O, hg)
-    karte, R = grundkarte(O), reisen(O, P, {e["id"] for e in zeit})
+    karte, R, G = grundkarte(O), reisen(O, P, {e["id"] for e in zeit}), gebiete(O, {e["id"] for e in zeit})
     # Buch-Hintergrund für alle 66 Bücher auf der Seite des Buchs
     alle = {}
     for x in ueber:
         if x.get("book"):
             alle.setdefault(x["book"], []).append(kurz(x))
     schreib("buecher", alle)
-    g = schreib("welt", {"p": P, "z": zeit, "r": R, "o": {k: O[k] for k in ("orte", "verse", "namen")} | karte
+    g = schreib("welt", {"p": P, "z": zeit, "r": R, "g": G, "o": {k: O[k] for k in ("orte", "verse", "namen")} | karte
                          | {"heute": heutige(O["orte"], karte), "t": ot, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
     print(f"PASS: Welt: {len(P)} Menschen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte ({len(ot)} mit Text, {len(oh)} mit Hintergrund), {len(zeit)} Epochen, {len(R)} Reisen mit {sum(len(r['s']) for r in R)} Stationen, {g // 1000} kB; "
           f"Hintergrund aus Parallelstellen: {sum(1 for s in teile if nach[s])} Abschnitte verknüpft")
