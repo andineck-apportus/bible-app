@@ -24,7 +24,9 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    # 75 Minuten: Ohne Zwischenspeicher (er verfällt nach sieben Tagen ohne Lauf) dauert allein
+    # das Freistellen im Schritt «App bauen» rund eine halbe Stunde.
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,7 +44,8 @@ jobs:
           python3 scripts/test_versification.py
           python3 scripts/test_import.py
       - name: Zwischenspeicher freigestellte Lexikon-Bilder
-        uses: actions/cache@v4
+        id: freistellen
+        uses: actions/cache/restore@v4
         with:
           path: .cache/freistellen
           key: freistellen-${{ hashFiles('data/illustrations/aquarell/figuren/**') }}
@@ -51,6 +54,15 @@ jobs:
         run: |
           pip install -q pillow   # Freistellen der Lexikon-Bilder in Strukturbildern (vignetten.freistellen)
           python3 scripts/build_bible.py | tail -1
+      # Gleich nach dem Bauen sichern, nicht erst am Ende des Jobs: Sonst geht der Zwischenspeicher
+      # verloren, wenn ein späterer Schritt scheitert oder die Zeit abläuft, und der nächste Lauf
+      # stellt wieder alles neu frei.
+      - name: Zwischenspeicher sichern
+        if: steps.freistellen.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/freistellen
+          key: ${{ steps.freistellen.outputs.cache-primary-key }}
 
       - name: Layout der Strukturbilder (Überlappungen, Abstände, Ränder)
         run: |
