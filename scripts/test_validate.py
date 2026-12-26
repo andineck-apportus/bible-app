@@ -29,6 +29,7 @@ def _case(name, mutate, expect):
         shutil.copytree(ROOT / "data", root / "data")
         shutil.copytree(ROOT / "data-nc", root / "data-nc")
         shutil.copytree(ROOT / "vendor", root / "vendor")
+        shutil.copytree(ROOT / "app/lesefluss/welt", root / "app/lesefluss/welt")
         mutate(root)
         res = run(root)
         out = res.stdout + res.stderr
@@ -135,6 +136,7 @@ with tempfile.TemporaryDirectory() as tmp:
     shutil.copytree(ROOT / "data", root / "data")
     shutil.copytree(ROOT / "data-nc", root / "data-nc")
     shutil.copytree(ROOT / "vendor", root / "vendor")
+    shutil.copytree(ROOT / "app/lesefluss/welt", root / "app/lesefluss/welt")
     stale_localization(root)
     res = run(root)
     assert res.returncode == 0 and "FIND-LP-0001.json: Feld claim_de veraltet" in res.stdout, res.stdout[-500:]
@@ -209,7 +211,7 @@ case("Prüfvermerk mit ungültigem Ergebnis", bad_zitate, "REFL-LUK-0020.json: c
 case("Prüfvermerk ohne Grenzen", bad_zitate, "REFL-LUK-0021.json: check: Pflichtfeld 'limits_de' fehlt")
 with tempfile.TemporaryDirectory() as tmp:
     root = pathlib.Path(tmp)
-    for d_ in ("data", "data-nc", "vendor"):
+    for d_ in ("data", "data-nc", "vendor", "app/lesefluss/welt"):
         shutil.copytree(ROOT / d_, root / d_)
     good_weiterdenken(root)
     res = run(root)

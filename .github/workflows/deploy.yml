@@ -59,7 +59,7 @@ jobs:
         run: |
           npm install --no-save --no-audit --no-fund playwright
           npx playwright install --with-deps chromium
-          node scripts/test_app.cjs
+          for t in 1/4 2/4 3/4 4/4; do node scripts/test_app.cjs $t; done   # nacheinander: der Rechner hat nur wenige Kerne
       - name: Veröffentlichung hochladen
         uses: actions/upload-artifact@v4
         with:
