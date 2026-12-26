@@ -109,7 +109,16 @@ function drawStifte(){
   if(SEL.ganz)for(const r of SEL.ganz)$(`.v[data-r="${r}"]`)?.classList.add('sel');
   const h=hits(SEL.p),f=h.filter(k=>k.f!=='').map(k=>k.f),one=SEL.p.length===1&&pt(SEL.p[0].r);
   e.innerHTML=`<div class="z1"><b>${esc(selLabel(SEL.p))}</b><button class="ib" data-do="selweg" aria-label="Schliessen">${IC.zu}</button></div><div class="z2">${STIFTE.map((s,i)=>s.an?stiftKnopf(i,f.includes(i)):'').join('')}</div>`+
-    `<div class="z2"><button class="st-t" data-do="notiz">${IC.notiz}Notiz</button>${one&&cur.lv!==6?`<a class="st-t" href="${url.v(one.b,one.c,one.v)}">${IC.tief}In den Vers eintauchen</a>`:''}</div>`;e.hidden=false;
+    `<div class="z2"><button class="st-t" data-do="notiz">${IC.notiz}Notiz</button>${one&&cur.lv!==6?`<a class="st-t" href="${url.v(one.b,one.c,one.v)}">${IC.tief}In den Vers eintauchen</a>`:''}</div>`;e.hidden=false;placeStifte();
+}
+function placeStifte(){   // breit: direkt unter der gewählten Stelle, ohne Platz darunter darüber; schmal: unten beim Daumen (stil.css)
+  const e=$('#stifte');if(e.hidden)return;if(!wide.matches){e.style.left=e.style.top='';return;}
+  const R=[];for(const p of SEL?SEL.p:[]){const t=$(`.v[data-r="${p.r}"] .t`);if(t)R.push(...t.getClientRects());}
+  const s=getSelection();if(SEL&&!SEL.ganz&&s&&!s.isCollapsed)R.splice(0,R.length,...s.getRangeAt(0).getClientRects());
+  const Q=R.filter(r=>r.width>1);if(!Q.length)return;const a=Q[0],z=Q[Q.length-1],m=$('#main').getBoundingClientRect(),w=e.offsetWidth,h=e.offsetHeight;
+  const unten=Math.max(...Q.map(r=>r.bottom))+10,oben=Math.min(...Q.map(r=>r.top))-h-10,y=unten+h<innerHeight-8?unten:oben>64?oben:innerHeight-h-16;
+  const x=Math.min(Math.max((Q.length>1&&SEL.ganz?Math.min(...Q.map(r=>r.left)):z.left),m.left+12),m.right-w-12);
+  e.style.left=Math.max(12,x)+scrollX+'px';e.style.top=y+scrollY+'px';
 }
 function mark(f){   // Stift ansetzen; derselbe Stift nochmals nimmt die Farbe wieder weg
   if(!SEL)return;const p=SEL.p,h=hits(p),weg=h.some(k=>k.f===f),refs=new Set(p.map(x=>x.r));h.forEach(k=>k.p.forEach(x=>refs.add(x.r)));
@@ -123,7 +132,8 @@ function mark(f){   // Stift ansetzen; derselbe Stift nochmals nimmt die Farbe w
 }
 function openNote(id){
   if(!id){if(!SEL)return;let k=MARKS.find(k=>same(k.p,SEL.p));if(!k){k={id:Date.now().toString(36)+'n',p:SEL.p,f:'',n:'',z:Date.now()};MARKS.push(k);}id=k.id;clearSel();}
-  noteAll=false;noteF='';setCtx(true,'notizen');const t=$(`[data-nk="${id}"] textarea`);if(t){t.focus({preventScroll:!wide.matches&&cur.lv===4});t.scrollIntoView({block:'center'});}
+  noteAll=false;noteF='';setCtx(true,'notizen');if(!wide.matches)setBlatt('voll');   // voll: die Notiz steht über der Tastatur
+  const t=$(`[data-nk="${id}"] textarea`);if(!t)return;t.focus({preventScroll:true});if(wide.matches)t.scrollIntoView({block:'center'});else $('#ctx').scrollTop+=t.closest('.nk').getBoundingClientRect().top-$('#ctx').getBoundingClientRect().top-90;
 }
 let noteAll=false,noteF='';
 const hier=()=>cur.lv===6?[{c:cur.c,v:cur.v}]:selSec?versesOf(selSec):[];
@@ -186,10 +196,20 @@ function verstehenHtml(s,k){   // Hintergrund, Deutungen, Parallelen, Fragen des
 }
 
 // ------------------------------------------------------------------ Kontext rechts: Aufbau (im Vers: Urtext), Verstehen, Notizen
-const ctxOn=()=>cur.lv===4?CTX.lesen:cur.lv>4&&(CTX.tief||!wide.matches);
+// Breit eine Spalte rechts (gemerkt für Lesen und für Abschnitt/Vers). Schmal ein Blatt von unten: zu, halb oder voll; auf jeder Ebene gleich.
+let blatt='',blattT=0;
+const ctxOn=()=>cur.lv>3&&(wide.matches?(cur.lv===4?CTX.lesen:CTX.tief):!!blatt);
+const BH={'':'0px',halb:'52dvh',voll:'100dvh'};   // voll wird in stil.css auf den Platz zwischen Leiste und Werkzeugen begrenzt
+function setBlatt(z){
+  const war=blatt;blatt=z;clearTimeout(blattT);W.classList.remove('zieht','ruhig');
+  if(z){if(!W.classList.contains('hatctx')){W.style.setProperty('--bh','0px');W.classList.add('hatctx');}if(!war)drawCtx();void $('#ctx').offsetHeight;}
+  else blattT=setTimeout(()=>{if(!blatt&&!wide.matches){W.classList.remove('hatctx');drawCtx();}},260);
+  W.style.setProperty('--bh',BH[z]);W.classList.toggle('blattvoll',z==='voll');$('.griff')?.setAttribute('aria-label',z==='voll'?'Blatt verkleinern':'Blatt vergrössern');chrome();
+}
 function setCtx(on,tab){
-  const a=anchor();if(tab)CTX.tab=tab;if(cur.lv===4)CTX.lesen=on;else CTX.tief=on;mem.set('kontext',CTX);
-  W.classList.toggle('hatctx',ctxOn());drawCtx();chrome();a&&a();
+  if(tab)CTX.tab=tab;if(!wide.matches){mem.set('kontext',CTX);if(on&&blatt)drawCtx();setBlatt(on?blatt||'halb':'');return;}
+  const a=anchor();if(cur.lv===4)CTX.lesen=on;else CTX.tief=on;mem.set('kontext',CTX);
+  W.classList.toggle('hatctx',ctxOn());drawCtx();chrome();a&&a();placeStifte();
 }
 function anchor(){   // die Stelle im Text bleibt stehen, wenn sich die Breite ändert
   if(cur.lv!==4||!pos)return null;const e=vEl(pos.c,pos.v);if(!e)return null;const y=e.getBoundingClientRect().top;return ()=>scrollBy(0,e.getBoundingClientRect().top-y);
@@ -197,7 +217,7 @@ function anchor(){   // die Stelle im Text bleibt stehen, wenn sich die Breite �
 function drawCtx(){
   const c=$('#ctx'),s=cur.lv>4?cur.s:selSec;if(!ctxOn()||!s){c.innerHTML='';return;}
   const k=cur.lv===6?{c:cur.c,v:cur.v}:null,T=[[k?'urtext':'aufbau',k?'Urtext':'Aufbau'],['verstehen','Verstehen'],['notizen','Notizen']],tab=T.some(t=>t[0]===CTX.tab)?CTX.tab:T[0][0],y=c.dataset.k===s.id+tab+(k?k.v:'')?c.scrollTop:0;
-  c.innerHTML=`<div class="kopf"><button class="ib zu" data-do="kontext" aria-label="Kontext ausblenden">${IC.zu}</button><div class="tabs" role="tablist">${T.map(([i,n])=>`<button role="tab" data-tab="${i}" aria-selected="${i===tab}">${n}</button>`).join('')}</div></div>`+
+  c.innerHTML=`<div class="kopf"><button class="griff" data-do="griff" aria-label="Blatt vergrössern"></button><button class="ib zu" data-do="kontext" aria-label="Kontext ausblenden">${IC.zu}</button><div class="tabs" role="tablist">${T.map(([i,n])=>`<button role="tab" data-tab="${i}" aria-selected="${i===tab}">${n}</button>`).join('')}</div></div>`+
     (cur.lv===4&&tab!=='notizen'?`<a class="wo" href="${url.sec(s)}"><b>${esc(plain(s.title))}</b>${esc(BOOK[s.book].de)} ${secSpan(s)}</a>`:'')+
     (tab==='urtext'?urtextHtml():tab==='aufbau'?aufbauHtml(s):tab==='verstehen'?verstehenHtml(s,k):notizenHtml());
   c.dataset.k=s.id+tab+(k?k.v:'');c.scrollTop=y;
@@ -347,7 +367,7 @@ function chrome(){
   const nx=(x,i,w,c='')=>`<${x?`a href="${x.h}"`:'button disabled'} class="ib ${c}" aria-label="${w}${x?': '+esc(x.t):''}" title="${w}${x?': '+esc(x.t):''}">${i}${c?'':`<span>${w}</span>`}</${x?'a':'button'}>`;
   $('#bar').innerHTML=`${r.lv?`<a class="ib" href="${up(r)}" aria-label="Eine Ebene höher" title="Eine Ebene höher">${IC.hoch}</a>`:''}<nav class="path" aria-label="Ort">${P2.map(([h,t])=>`<a href="${h}">${esc(t)}</a>`).join('')}<button class="ort" data-do="nav" aria-haspopup="dialog" title="Stelle wählen"><span>${esc(ort(r))}</span></button></nav>`+
     `${nx(a,IC.zurueck,'Zurück','nb')}${nx(z,IC.vor,'Weiter','nb')}${L?`<button class="ib nb" data-do="vor" aria-label="Vorlesen" title="Vorlesen">${RA.an&&!RA.ruht?IC.pause:IC.spiel}</button><button class="ib nb" data-do="kontext" aria-pressed="${on}">${IC.ctx}Kontext</button>`:''}<button class="ib nb" data-do="nav" aria-label="Suchen" title="Suchen">${IC.such}</button><button class="ib" data-do="aa" aria-label="Ansicht" title="Ansicht">${IC.aa}</button>${L&&r.lv===4?'<span class="fort"></span>':''}`;
-  $('#dock').innerHTML=nx(a,IC.zurueck,'Zurück')+(L?`<button class="ib" data-do="vor">${RA.an&&!RA.ruht?IC.pause:IC.spiel}<span>Vorlesen</span></button>`+(r.lv===4?`<button class="ib" data-dtab="aufbau" aria-pressed="${on&&CTX.tab!=='notizen'}">${IC.ctx}<span>Kontext</span></button>`:`<button class="ib" data-dtab="${r.lv===5?'aufbau':'urtext'}">${IC.ctx}<span>${r.lv===5?'Aufbau':'Urtext'}</span></button>`)+`<button class="ib" data-dtab="notizen" aria-pressed="${r.lv===4&&on&&CTX.tab==='notizen'}">${IC.notiz}<span>Notizen</span></button>`:`<button class="ib" data-do="nav">${IC.such}<span>Suchen</span></button>`)+nx(z,IC.vor,'Weiter');
+  $('#dock').innerHTML=nx(a,IC.zurueck,'Zurück')+(L?`<button class="ib" data-do="vor">${RA.an&&!RA.ruht?IC.pause:IC.spiel}<span>Vorlesen</span></button>`+`<button class="ib" data-dtab="kontext" aria-pressed="${on&&CTX.tab!=='notizen'}">${IC.ctx}<span>Kontext</span></button>`+`<button class="ib" data-dtab="notizen" aria-pressed="${on&&CTX.tab==='notizen'}">${IC.notiz}<span>Notizen</span></button>`:`<button class="ib" data-do="nav">${IC.such}<span>Suchen</span></button>`)+nx(z,IC.vor,'Weiter');
 }
 
 // ------------------------------------------------------------------ Navigator: Buch, Kapitel, Abschnitt oder Suche
@@ -391,7 +411,7 @@ async function show(first){
   if(r.lv>3&&!(PACK['b/'+r.b]&&PACK['l/de/'+r.b]&&PACK['z/'+r.b])){if(old.b!==r.b||first)$('#main').innerHTML='<p class="tief leise">Text wird geladen …</p>',FLOW='';try{await loadBook(r.b);}catch(e){if(my===zug)$('#main').innerHTML='<p class="tief">Der Text lässt sich gerade nicht laden. <button class="kn2" onclick="location.reload()">Nochmals versuchen</button></p>';return;}if(my!==zug)return;}
   if(old.lv===4&&r.lv===4&&FLOW===r.b){clearSel();cur={...r};jump(r.c,r.v);if(RA.an&&RA.b!==r.b)raStop();return;}
   const paint=()=>{clearSel();cur=r;W.dataset.lv=r.lv;W.classList.remove('ruhig');FLOW='';if(RA.an&&(r.lv<4||r.b!==RA.b))raStop();
-    if(r.lv<4){W.classList.remove('hatctx');drawSeite();$('#ctx').innerHTML='';chrome();scrollTo(0,0);}
+    if(r.lv<4){W.classList.remove('hatctx');blatt='';W.style.setProperty('--bh','0px');drawSeite();$('#ctx').innerHTML='';chrome();scrollTo(0,0);}
     else if(r.lv===4){selSec=null;drawFlow(r);trackV=$$('.flow .v');W.classList.toggle('hatctx',ctxOn());pos=null;jump(r.c,r.v);}
     else{pos={b:r.b,c:r.c,v:r.v};mem.set('stelle',pos);W.classList.toggle('hatctx',ctxOn());if(r.lv===6)wortgruppen();r.lv===5?drawAbschnitt():drawVers();drawCtx();chrome();scrollTo(0,0);}
     document.title=`${ort(r)} · Atmo Bible`;if(RA.an)raShow(RA.L[RA.i]);};
@@ -400,11 +420,11 @@ async function show(first){
 }
 addEventListener('hashchange',()=>show());history.scrollRestoration='manual';
 let lastY=0,tick=false;
-addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;const d=scrollY-lastY;if(Math.abs(d)>6){if(performance.now()>halt)W.classList.toggle('ruhig',cur.lv>3&&d>0&&scrollY>80&&!SEL);lastY=scrollY;}track();});},{passive:true});
-let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth===rw)return;rw=innerWidth;const p=pos&&{...pos};W.classList.toggle('hatctx',ctxOn());drawCtx();chrome();if(cur.lv===4&&p)jump(p.c,p.v);});
+addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;const d=scrollY-lastY;if(Math.abs(d)>6){if(performance.now()>halt)W.classList.toggle('ruhig',cur.lv===4&&d>0&&scrollY>80&&!SEL&&!ctxOn());lastY=scrollY;}track();});},{passive:true});
+let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth===rw)return;rw=innerWidth;const p=pos&&{...pos};W.classList.toggle('hatctx',ctxOn());drawCtx();chrome();if(cur.lv===4&&p)jump(p.c,p.v);placeStifte();});
 
 // ------------------------------------------------------------------ Bedienung
-const TU={nav:openNav,navzu:()=>$('#nav').close(),buecher:()=>{$('#nav').dataset.stufe='buch';},aa:()=>{drawAa();$('#aa').showModal();},kontext:()=>setCtx(!ctxOn()),vor:raPause,vorzu:raStop,selweg:clearSel,notiz:()=>openNote(),gross:openGross,urton,sichern,einlesen,versmarke:()=>toggleVerse(`${cur.b}.${cur.c}.${cur.v}`)};
+const TU={nav:openNav,navzu:()=>$('#nav').close(),buecher:()=>{$('#nav').dataset.stufe='buch';},aa:()=>{drawAa();$('#aa').showModal();},kontext:()=>setCtx(!ctxOn()),griff:()=>setBlatt(blatt==='voll'?'halb':'voll'),vor:raPause,vorzu:raStop,selweg:clearSel,notiz:()=>openNote(),gross:openGross,urton,sichern,einlesen,versmarke:()=>toggleVerse(`${cur.b}.${cur.c}.${cur.v}`)};
 let langT=0;
 document.addEventListener('pointerdown',e=>{if(e.target.closest('.stifte'))e.preventDefault();});   // die Textauswahl bleibt, wenn man zum Stift greift
 document.addEventListener('mousedown',e=>{if(e.target.closest('.stifte'))e.preventDefault();});
@@ -415,13 +435,13 @@ document.addEventListener('click',e=>{const t=e.target,q=s=>t.closest(s);let x;
   if(x=q('[data-notiz]')){openNote(x.dataset.notiz);return;}
   if(x=q('[data-film]')){film(x);return;}
   if(x=q('[data-tab]')){CTX.tab=x.dataset.tab;mem.set('kontext',CTX);$('#ctx').dataset.k='';drawCtx();chrome();return;}
-  if(x=q('[data-dtab]')){const n=x.dataset.dtab;if(cur.lv===4)setCtx(!(ctxOn()&&(CTX.tab==='notizen')===(n==='notizen')),n);else{setCtx(true,n);$('#ctx').scrollIntoView({behavior:'smooth'});}return;}
-  if(x=q('[data-g]')){const s=getSelection();if(s&&!s.isCollapsed)return;pick=pick===+x.dataset.g?null:+x.dataset.g;$$('.dw').forEach(d=>d.classList.toggle('on',+d.dataset.g===pick));CTX.tab='urtext';if(wide.matches&&!ctxOn())setCtx(true);else drawCtx();if(pick!=null&&(wide.matches||q('.u')))$('.wort')?.scrollIntoView({block:'nearest',behavior:'smooth'});return;}
-  if(x=q('[data-zeig]')){const p=pt(x.dataset.zeig),v=$(`.v[data-r="${x.dataset.zeig}"]`);if(v&&cur.lv<6&&!e.metaKey&&!e.ctrlKey){e.preventDefault();v.scrollIntoView({block:'center',behavior:'smooth'});v.classList.add('say');setTimeout(()=>v.classList.remove('say'),1800);}return;}
+  if(x=q('[data-dtab]')){const n=x.dataset.dtab;const nz=CTX.tab==='notizen';setCtx(!(ctxOn()&&nz===(n==='notizen')),n==='notizen'?n:nz?'aufbau':'');return;}
+  if(x=q('[data-g]')){const s=getSelection();if(s&&!s.isCollapsed)return;pick=pick===+x.dataset.g?null:+x.dataset.g;$$('.dw').forEach(d=>d.classList.toggle('on',+d.dataset.g===pick));CTX.tab='urtext';if(!ctxOn())setCtx(true);else drawCtx();if(pick!=null)$('.wort')?.scrollIntoView({block:'nearest',behavior:'smooth'});return;}
+  if(x=q('[data-zeig]')){const p=pt(x.dataset.zeig),v=$(`.v[data-r="${x.dataset.zeig}"]`);if(v&&cur.lv<6&&!e.metaKey&&!e.ctrlKey){e.preventDefault();if(wide.matches)v.scrollIntoView({block:'center',behavior:'smooth'});else{if(blatt==='voll')setBlatt('halb');scrollTo({top:scrollY+v.getBoundingClientRect().top-innerHeight*.18,behavior:'smooth'});}v.classList.add('say');setTimeout(()=>v.classList.remove('say'),1800);}return;}
   if(x=q('[data-nb]')){nb=x.dataset.nb;$('#nav').dataset.stufe='kapitel';drawNav();$('#nav .rechts').scrollTop=0;return;}
   if(x=q('[data-alle]')){noteAll=x.dataset.alle==='1';noteF='';drawCtx();return;}
   if(x=q('[data-filter]')){noteF=noteF===+x.dataset.filter?'':+x.dataset.filter;drawCtx();return;}
-  if(x=q('[data-zu]')){const p=pt(x.dataset.zu);if(!wide.matches&&cur.lv===4)setCtx(false);location.hash=url.les(p.b,p.c,p.v);if(cur.lv===4&&cur.b===p.b)jump(p.c,p.v);return;}
+  if(x=q('[data-zu]')){const p=pt(x.dataset.zu);if(!wide.matches)setCtx(false);location.hash=url.les(p.b,p.c,p.v);if(cur.lv===4&&cur.b===p.b)jump(p.c,p.v);return;}
   if(x=q('[data-nkf],[data-nkweg]')){const id=q('.nk').dataset.nk,k=MARKS.find(k=>k.id===id);if(x.dataset.nkf!=null)k.f=k.f===+x.dataset.nkf?'':+x.dataset.nkf;else{if(k.n&&!confirm('Markierung und Notiz entfernen?'))return;MARKS=MARKS.filter(y=>y!==k);}saveMarks();redraw(k.p.map(p=>p.r));return;}
   if(x=q('[data-fs],[data-theme]')){if(x.closest('#aa')){const a=anchor();if(x.dataset.fs)SET.fs=+x.dataset.fs;else SET.theme=x.dataset.theme;mem.set('ansicht',SET);applySet();drawAa();a&&a();return;}}
   if(q('a')&&q('#nav')){const h=q('a').getAttribute('href');$('#nav').close();if(h===location.hash)show();return;}
@@ -436,7 +456,25 @@ document.addEventListener('input',e=>{const t=e.target;
 document.addEventListener('toggle',e=>{if(e.target.classList&&e.target.classList.contains('farben'))farbenOffen=e.target.open;},true);
 document.addEventListener('submit',e=>{if(!e.target.closest('#nav'))return;e.preventDefault();const a=$('#nav .tr a');if(a)a.click();});
 document.addEventListener('keydown',e=>{if(e.target.matches('input,textarea')||e.metaKey||e.ctrlKey||e.altKey||$('dialog[open]'))return;const go=s=>{const a=$(s);if(a)location.hash=a.getAttribute('href');},[a,z]=neighbours(cur);
-  if(e.key==='ArrowLeft'&&a)location.hash=a.h;else if(e.key==='ArrowRight'&&z)location.hash=z.h;else if(e.key==='Escape')SEL?clearSel():cur.lv&&(location.hash=up(cur));else if(e.key==='/'){e.preventDefault();openNav();}else if(e.key==='k'&&cur.lv>3)setCtx(!ctxOn());else if(e.key==='v'&&cur.lv>3)raPause();});
+  if(e.key==='ArrowLeft'&&a)location.hash=a.h;else if(e.key==='ArrowRight'&&z)location.hash=z.h;else if(e.key==='Escape')SEL?clearSel():blatt&&!wide.matches?setCtx(false):cur.lv&&(location.hash=up(cur));else if(e.key==='/'){e.preventDefault();openNav();}else if(e.key==='k'&&cur.lv>3)setCtx(!ctxOn());else if(e.key==='v'&&cur.lv>3)raPause();});
+// Blatt ziehen: am Kopf mit Finger oder Maus; im Inhalt mit dem Finger, sobald er ganz oben steht. Losgelassen rastet es ein: zu, halb, voll.
+{const c=$('#ctx');let Y=null,H=0,zug=false,L=[],ziel=false;
+  const an=y=>{Y=y;H=c.offsetHeight;zug=false;L=[[performance.now(),y]];};
+  const mit=y=>{if(!zug){zug=true;W.classList.add('zieht');}W.style.setProperty('--bh',Math.max(0,H-(y-Y))+'px');const t=performance.now();L.push([t,y]);L=L.filter(l=>t-l[0]<120);};
+  const los=()=>{if(Y==null)return;Y=null;if(!zug)return;zug=false;ziel=true;setTimeout(()=>ziel=false,60);
+    const t=performance.now();L=L.filter(l=>t-l[0]<120);if(!L.length)L=[[t,0]];   // Schwung zählt nur, wenn der Finger beim Loslassen noch in Bewegung war
+    const h=c.offsetHeight,halb=innerHeight*.52,voll=innerHeight-116,a=L[0],z=L[L.length-1],v=z[0]>a[0]?(z[1]-a[1])/(z[0]-a[0]):0;
+    setBlatt(v>.35?(h>halb+60?'halb':''):v<-.35?(h<halb-60?'halb':'voll'):h<halb*.6?'':h<(halb+voll)/2?'halb':'voll');};
+  c.addEventListener('pointerdown',e=>{if(!wide.matches&&e.isPrimary&&e.button===0&&e.target.closest('.kopf'))an(e.clientY);});
+  c.addEventListener('pointermove',e=>{if(Y==null||e.pointerType==='touch'&&!e.target.closest('.kopf')&&!c.hasPointerCapture(e.pointerId))return;if(!zug&&Math.abs(e.clientY-Y)<6)return;if(!zug)c.setPointerCapture(e.pointerId);mit(e.clientY);});
+  c.addEventListener('pointerup',los);c.addEventListener('pointercancel',e=>{if(e.target.closest('.kopf')||zug&&c.hasPointerCapture(e.pointerId))los();});
+  c.addEventListener('click',e=>{if(ziel){e.stopPropagation();e.preventDefault();}},true);
+  let S=null;
+  c.addEventListener('touchstart',e=>{S=!wide.matches&&e.touches.length===1&&!e.target.closest('.kopf,textarea,input')&&c.scrollTop<=0?[e.touches[0].clientX,e.touches[0].clientY]:null;},{passive:true});
+  c.addEventListener('touchmove',e=>{if(!S)return;const x=e.touches[0].clientX-S[0],y=e.touches[0].clientY-S[1];if(Y==null){if(y<=0||Math.abs(x)>y){S=null;return;}an(S[1]);}e.preventDefault();mit(e.touches[0].clientY);},{passive:false});
+  for(const n of ['touchend','touchcancel'])c.addEventListener(n,()=>{if(S){S=null;los();}});
+  let D=0;$('#dock').addEventListener('touchstart',e=>{D=e.touches[0].clientY;},{passive:true});   // von den Werkzeugen nach oben wischen öffnet das Blatt
+  $('#dock').addEventListener('touchend',e=>{if(cur.lv>3&&!blatt&&D-e.changedTouches[0].clientY>30){e.preventDefault();setCtx(true);}});}
 let T0=null;   // Abschnitt und Vers: seitwärts wischen blättert
 document.addEventListener('touchstart',e=>{T0=e.touches.length===1&&cur.lv>4&&!SEL&&e.target.closest('main')?[e.touches[0].clientX,e.touches[0].clientY]:null;},{passive:true});
 document.addEventListener('touchend',e=>{if(!T0)return;const x=e.changedTouches[0].clientX-T0[0],y=e.changedTouches[0].clientY-T0[1];T0=null;if(Math.abs(x)<70||Math.abs(x)<2*Math.abs(y)||!(getSelection()||{isCollapsed:true}).isCollapsed)return;const n=neighbours(cur)[x<0?1:0];if(n)location.hash=n.h;},{passive:true});

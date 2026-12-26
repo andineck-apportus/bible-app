@@ -44,11 +44,12 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stro
 .path a+a::before,.path a+.ort::before{content:"›";margin:0 10px 0 -8px;opacity:.5}
 .path .ort{gap:7px;color:var(--ink);font-weight:600;flex:0 1 auto;min-width:0}.path .ort span{overflow:hidden;text-overflow:ellipsis}
 .path .ort::after{content:"";width:6px;height:6px;flex:none;border:solid var(--s);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
-.dock{display:none}.dock .ib{text-decoration:none}
+.dock,.griff{display:none}.dock .ib{text-decoration:none}
 
 /* ---- Fläche: der Text steht immer links, der Kontext immer rechts */
 .flaeche{display:grid;grid-template-columns:minmax(0,1fr)}
 main{min-width:0;padding:0 var(--pad) 120px;outline:0}
+#main:focus,#main:focus-visible{outline:none}   /* bekommt den Fokus nur beim Seitenwechsel, für Bildschirmleser */
 .ctx{min-width:0;scroll-margin-top:var(--bar)}
 @media (min-width:820px){
   .hatctx .flaeche{grid-template-columns:minmax(0,1fr) clamp(320px,37vw,520px)}
@@ -160,6 +161,7 @@ details .in{padding:0 0 14px 22px;font-size:calc(15px*var(--fs));line-height:1.5
 
 /* ---- Stifte und Notizen */
 .stifte{position:fixed;z-index:40;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);max-width:calc(100vw - 20px);padding:8px 10px 8px 16px;border-radius:20px;background:var(--paper);box-shadow:var(--shade)}
+@media (min-width:820px){.stifte{position:absolute;z-index:19;left:0;top:0;bottom:auto;transform:none}}   /* breit: seite.js setzt sie an die gewählte Stelle; sie scrollt mit und bleibt unter der Leiste */
 .stifte .z1{display:flex;align-items:center;justify-content:space-between;gap:10px}.stifte .z1 b{font-size:14.5px}
 .stifte .z2{display:flex;align-items:center;flex-wrap:wrap;gap:2px}
 .st-p{display:grid;justify-items:center;align-content:start;gap:4px;min-width:52px;max-width:74px;padding:6px 3px;border-radius:12px;font-size:11.5px;line-height:1.2;color:var(--ink2)}
@@ -200,11 +202,15 @@ dialog{border:0;padding:0;color:inherit;background:var(--paper);box-shadow:var(-
   .ruhig .dock{transform:translateY(110%)}
   .stifte{bottom:calc(10px + env(safe-area-inset-bottom,0px));width:calc(100vw - 20px)}.stifte .z2{justify-content:space-between}
   .spieler{right:50%;transform:translateX(50%);bottom:calc(74px + env(safe-area-inset-bottom,0px))}.ruhig .spieler{bottom:calc(14px + env(safe-area-inset-bottom,0px))}
-  [data-lv="4"].hatctx .ctx{position:fixed;z-index:34;left:0;right:0;bottom:0;height:64dvh;overflow-y:auto;overscroll-behavior:contain;padding:0 18px calc(24px + env(safe-area-inset-bottom,0px));background:var(--paper);border-radius:20px 20px 0 0;box-shadow:var(--shade);animation:hoch .35s var(--ease)}
-  [data-lv="4"].hatctx main{padding-bottom:70dvh}
-  [data-lv="5"] .ctx,[data-lv="6"] .ctx{margin:-70px 0 0;padding:4px 18px 120px;background:var(--paper);border-radius:20px 20px 0 0}
-  [data-lv="5"] .ctx .zu,[data-lv="6"] .ctx .zu{display:none}[data-lv="5"] .ctx .kopf,[data-lv="6"] .ctx .kopf{position:static}
-  [data-lv="5"] .ctx .tabs,[data-lv="6"] .ctx .tabs{margin-right:0}
+  /* Kontext als Blatt über den Werkzeugen: --bh setzt seite.js (zu, halb, voll oder die Höhe beim Ziehen) */
+  .ctx{position:fixed;z-index:28;left:0;right:0;bottom:calc(60px + env(safe-area-inset-bottom,0px));height:var(--bh,0px);max-height:calc(100dvh - var(--bar) - 60px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));overflow-y:auto;overscroll-behavior:contain;padding:0 18px;background:var(--paper);border-radius:20px 20px 0 0;box-shadow:var(--shade);transition:height .26s var(--ease)}
+  .ctx::after{content:"";display:block;height:28px}
+  .zieht .ctx{transition:none;user-select:none;-webkit-user-select:none}
+  .ctx .kopf{padding-top:0;touch-action:none;cursor:grab}.ctx .zu{top:14px}
+  .griff{display:block;width:100%;height:24px;touch-action:none}.griff::before{content:"";display:block;width:40px;height:5px;margin:0 auto;border-radius:3px;background:var(--ink2);opacity:.45}
+  .dock{touch-action:none}
+  .hatctx main{padding-bottom:calc(52dvh + 90px)}
+  .hatctx .spieler{bottom:calc(var(--bh) + 72px + env(safe-area-inset-bottom,0px))}.blattvoll .spieler{display:none}
   #nav{width:100vw;height:calc(100dvh - 40px);margin:40px 0 0;border-radius:20px 20px 0 0}#nav .zwei{display:block;overflow-y:auto}#nav .zwei>div{overflow:visible}
   #nav[data-stufe=buch] .rechts,#nav[data-stufe=kapitel] .links{display:none}
   .bp{margin-left:calc(-1*var(--pad));margin-right:calc(-1*var(--pad));border-radius:0;box-shadow:none}.bp .bild{min-height:0;aspect-ratio:var(--ar,3/2)}.bp .fuss{padding:12px var(--pad)}.bp .fuss p{text-align:left}

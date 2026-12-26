@@ -14,8 +14,10 @@ anstelle des Kontexts.
 ## Regeln der Oberfläche
 
 1. **Der Text steht links, der Kontext immer rechts.** Man liest von links; beim Öffnen des Kontexts bleibt die Lesestelle stehen.
-   Ab 820 px zwei Spalten (Desktop, Tablet). Schmal eine Spalte: beim Lesen kommt der Kontext als Blatt von unten, in Abschnitt und
-   Vers steht er unter dem Text.
+   Ab 820 px zwei Spalten (Desktop, Tablet). Schmal eine Spalte: der Kontext ist auf jeder
+   Leseebene dasselbe Blatt von unten (Rückmeldung Andi Neck 2026-12-26). Es beginnt zu, geht mit «Kontext» oder «Notizen» in der
+   Leiste unten auf, lässt sich am Griff gross und klein ziehen und schliesst durch Herunterziehen, Kreuz oder denselben Knopf. Die
+   Leiste unten bleibt dabei sichtbar; in Abschnitt und Vers weicht sie auch beim Scrollen nicht. Offen bleibt es beim Blättern.
 2. **Lesen heisst: nur der Text.** Ein Buch ist ein durchgehender Strom. Merkbild, Hintergrund und Zeichen für Lesarten erscheinen
    erst mit «Kontext». Eigene Markierungen bleiben sichtbar und lassen sich unter «Aa» ausblenden, ebenso Verszahlen und Zwischentitel.
 3. **Der Ort steht immer oben** und öffnet den Navigator (Buch, Kapitel, Abschnitt, Suche). Auch beim Lesen.
@@ -27,7 +29,7 @@ anstelle des Kontexts.
    Unterschiede sind zugeklappt. Die Zahl meint Ausgaben, nicht Handschriften, und das steht dabei. Fehlt ein Vers in der
    Grundausgabe ganz (z. B. [[MRK.7.16]]), steht im Text «[–]», und der Vers sagt, welche Ausgaben ihn haben.
 8. **Stifte:** acht Farben mit eigenem Namen, fünf davon zu Beginn aktiv. Markiert werden ganze Verse (antippen) oder einzelne Worte
-   (Text auswählen). Derselbe Stift nochmals nimmt die Farbe weg. Notizen stehen rechts anstelle des Aufbaus.
+   (Text auswählen). Breit stehen die Stifte direkt an der gewählten Stelle, schmal unten beim Daumen. Derselbe Stift nochmals nimmt die Farbe weg. Notizen stehen rechts anstelle des Aufbaus.
 
 ## Grenzen
 
