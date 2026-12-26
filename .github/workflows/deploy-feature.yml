@@ -24,7 +24,7 @@ env:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -42,8 +42,7 @@ jobs:
       - name: App und Ebenen-Zoom bauen
         run: |
           pip install -q pillow
-          python3 scripts/build_bible.py | tail -1
-          python3 scripts/build_zoom.py | tail -2
+          python3 scripts/build_zoom.py | tail -2   # baut die App gleich mit
           if [ -f scripts/build_lesefluss.py ]; then python3 scripts/build_lesefluss.py; fi
           echo "${GITHUB_REF_NAME} ${GITHUB_SHA}" > build/bible/stand.txt
       - name: Pages-Projekt anlegen (nur beim ersten Mal)
