@@ -25,23 +25,23 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
    Leseebene dasselbe Blatt von unten (Rückmeldung Andi Neck 2026-12-26). Es beginnt zu, geht mit «Kontext» oder «Notizen» in der
    Leiste unten auf und hat drei Stufen: gross, halb, klein (nur Griff und Reiter). Noch weiter herunterziehen, Kreuz oder derselbe
    Knopf schliessen es; ein Reiter hebt es aus «klein» wieder auf «halb». Die
-   Leiste unten bleibt dabei sichtbar; in Abschnitt und Vers weicht sie auch beim Scrollen nicht. Offen bleibt es beim Blättern.
+   Leiste unten bleibt dabei sichtbar; im Vers weicht sie auch beim Scrollen nicht. Offen bleibt es beim Blättern.
 2. **Lesen heisst: nur der Text.** Ein Buch ist ein durchgehender Strom. Merkbild, Hintergrund und Zeichen für Lesarten erscheinen
    erst mit «Kontext». Eigene Markierungen bleiben sichtbar und lassen sich unter «Aa» ausblenden, ebenso Verszahlen und Zwischentitel.
-3. **Der Ort steht immer oben** und öffnet den Navigator (Buch, Kapitel, Abschnitt, Suche). Auch beim Lesen.
-4. **Eintauchen mit einem Tipp:** Zwischentitel → Abschnitt, Vers → Vers. Der Pfeil nach oben führt zur selben Stelle zurück, auch
+3. **Der Ort steht immer oben** und öffnet den Navigator (Buch, Kapitel, Zwischentitel, Suche). Auch beim Lesen.
+4. **Eintauchen mit einem Tipp:** Vers → Vers. Der Zwischentitel öffnet Aufbau und Kontext daneben, der Text bleibt stehen. Der Pfeil nach oben führt zur selben Stelle zurück, auch
    ins Lesen. Markiert wird über die Verszahl, durch Auswählen von Text oder bei offenen Notizen; sind Verse gewählt, wählt ein Tipp
    weitere dazu, und «In … eintauchen» bleibt möglich (erster gewählter Vers).
 5. **BibleProject über die ganze Breite**, auf Buch und Testament. Der Film-Knopf ist ohne Scrollen sichtbar; der Film läuft an der
    Stelle des Bildes. Das Bild lässt sich vergrössern. Unverändert und mit Hinweis ([LIZENZEN.md](../LIZENZEN.md)).
-6. **Keine gemalten Bilder auf Kapitel, Abschnitt und Vers.** Der Abschnitt zeigt sein Merkbild aus der Kernanalyse.
+6. **Keine gemalten Bilder auf Kapitel und Vers.** Der Aufbau zeigt das Merkbild des Abschnitts aus der Kernanalyse.
 7. **Lesarten beim Vers:** beide Fassungen untereinander, das Abweichende hervorgehoben, dazu die Zahl der gedruckten Ausgaben. Kleine
    Unterschiede sind zugeklappt. Die Zahl meint Ausgaben, nicht Handschriften, und das steht dabei. Fehlt ein Vers in der
    Grundausgabe ganz (z. B. [[MRK.7.16]]), steht im Text «[–]», und der Vers sagt, welche Ausgaben ihn haben.
 8. **Stifte:** acht Farben mit eigenem Namen, fünf davon zu Beginn aktiv. Markiert werden ganze Verse (Verszahl antippen) oder einzelne Worte
    (Text auswählen). Breit stehen die Stifte direkt an der gewählten Stelle, schmal unten beim Daumen. Derselbe Stift nochmals nimmt die Farbe weg. Notizen stehen rechts anstelle des Aufbaus.
 
-9. **Reiter im Kontext:** Aufbau (Abschnitt) bzw. Urtext (Vers) · Damals · Verweise · Verstehen · Notizen, immer in dieser Folge.
+9. **Reiter im Kontext:** Aufbau (Lesen) bzw. Urtext (Vers) · Damals · Verweise · Verstehen · Notizen, immer in dieser Folge.
    Hat ein Reiter an der Stelle keinen Inhalt, ist er ausgegraut statt leer.
 10. **Damals:** zuerst das Nächste, dann das Allgemeine: Hintergrund zur Stelle (auch aus der Parallelstelle, so bezeichnet), die
     Zeit (was geschah, wie man lebte, was unsicher ist), Menschen, Orte mit Karte, Hintergrund zum Buch. Nennt der Abschnitt niemanden
@@ -51,7 +51,7 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 12. **Drei weitere Zugänge** unter den Testamenten: Menschen (Stammbaum, hinauf zu den Eltern, hinunter zu den Kindern, seitwärts zu
     den Geschwistern; die Linie zu Jesus ist markiert), Orte (Karte, nach Buch filterbar), Zeit (elf Epochen). Alle drei sind
     untereinander und mit dem Text verlinkt; die Suche findet auch Menschen und Orte.
-13. **Ebenen-Anzeige:** sieben Stücke am unteren Rand der Leiste, von der Bibel bis zum Vers. Jedes
+13. **Ebenen-Anzeige:** sechs Stücke am unteren Rand der Leiste, von der Bibel bis zum Vers. Jedes
     Stück ist anklickbar (Wunsch Andi Neck 2026-12-26): hinauf zu dem, was darüber liegt, hinunter dorthin, wo man zuletzt gelesen hat,
     sonst an den Anfang. Ebenen ohne Bibeltext sind blass und kein Ziel. Probe; unter «Aa» abschaltbar.
 14. **Karte:** Beim Öffnen liegen alle Orte im Bild, auf jeder Bildschirmgrösse. Jeder Ort (ausser Gebieten und Gewässern) ist ein
@@ -66,6 +66,16 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 17. **Zwei Linien zu Jesus** laufen als zwei Spuren nebeneinander (Matthäus, Lukas), wo die Listen auseinandergehen, und treffen sich
     bei Schealtiël, Serubbabel und Josef. Könige, die Matthäus auslässt, sind gestrichelt und zählen nicht als seine Namen. Die
     Erklärungsversuche stehen als mehrere Deutungen da, mit Gegenargument, ohne Entscheid.
+18. **Keine eigene Abschnittsebene** (Entscheid Andi Neck 2026-12-26): Sie wiederholte das Kapitel. Sechs Ebenen: Bibel, Testament,
+    Buchgruppe, Buch, Kapitel, Vers. Aufbau und Kerngedanke des Abschnitts stehen im Kontext. Alte Adressen (`#/MRK/4/35-`) führen
+    zum Lesen. Auch die Zusammenfassungen aller Abschnitte auf der Buchseite entfallen; die Daten bleiben erhalten.
+19. **Jede genannte Bibelstelle ist anklickbar und führt zum Vers.** Hat das Buch hier noch keinen Text, öffnet sich der Vers mit «↗»
+    in einem eigenen Tab in der Lutherbibel 2017 (bibleserver.com). Nur verlinkt, nichts übernommen. Solche Stellen sind gezählt wie
+    in deutschen Bibeln (Mi 5,1 statt KJV 5,2), umgerechnet mit TVTMS (`data/versification/`). Keine Stellen ohne Verweis aufzählen.
+20. **Stammbaum: eine Zeile ist eine Generation.** Geschwister stehen neben dem Menschen auf gleicher Höhe, nie darunter; darüber steht,
+    wessen Kinder es sind. In den schmalen Spuren sind sie als «Geschwister» angeschrieben. Halbgeschwister nennen ihre Mutter.
+21. **Frauen gehören dazu:** auf der Karte ihres Mannes, wenn ein Kind oder die Ehe genannt ist, die Mutter in der Linie zuerst; dazu eine
+    eigene Ansicht `#/menschen/frauen`. Eine Schwester wird beim Kürzen der Geschwister nie weggelassen.
 
 ## Inhalte zu Menschen, Orten und Zeit
 
@@ -73,7 +83,7 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 Namen stammen nicht aus einer eigenen Quellenprüfung. Der Bau prüft, dass jede genannte Stelle den Ort nach OpenBible.info enthält
 (Ausnahmen mit «~»). Die übrigen Orte zeigen nur, was sich aus den Daten ergibt.
 
-`app/lesefluss/welt/personen.txt` (293 Menschen und Familien) und `app/lesefluss/welt/zeit.json` (elf Epochen) sind eigene Entwürfe,
+`app/lesefluss/welt/personen.txt` (335 Menschen und Familien, davon 94 Frauen) und `app/lesefluss/welt/zeit.json` (elf Epochen) sind eigene Entwürfe,
 fachlich nicht geprüft. `scripts/lesefluss_welt.py` prüft beim Bauen nur die Form und die Geschlechtsregister in [[MAT.1.1-17]],
 [[LUK.3.23-38]] und [[RUT.4.18-22]] gegen den eigenen Lesetext, nicht die übrigen Verwandtschaften und nicht die Jahreszahlen.
 Die Linie folgt Matthäus; wo Lukas abweicht, steht es dabei.

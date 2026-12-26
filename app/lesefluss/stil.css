@@ -77,8 +77,8 @@ html:not(.hatctx) .ctx{display:none}
 .flow .kn b{font-size:3em;line-height:1;font-weight:650;letter-spacing:-.03em;color:var(--st)}
 .flow h3{margin:1.7em 0 .35em;font:600 calc(16px*var(--fs))/1.35 var(--ui);text-wrap:balance}
 .flow .kn+h3{margin-top:.7em}
-.flow h3 a{display:inline-block;text-decoration:none;color:var(--ink2);padding:4px 0}
-.flow h3 a::after{content:"›";margin-left:.4em;color:var(--s);font-weight:700}
+.flow h3 button{padding:4px 0;font:inherit;text-align:left;color:var(--ink2)}
+.flow h3 button::after{content:"›";margin-left:.4em;color:var(--s);font-weight:700}
 .v{cursor:pointer;scroll-margin:40vh}.flow .v sup{position:relative}.flow .v sup::before{content:"";position:absolute;inset:-1.3em -.7em}   /* Verszahl: grössere Fläche zum Markieren */
 .v sup{font:600 .56em/0 var(--ui);color:var(--ink2);margin-right:.35em;vertical-align:.55em;font-variant-numeric:tabular-nums}
 .v.sel .t{text-decoration:underline dotted 2px var(--s);text-underline-offset:.28em}
@@ -169,14 +169,17 @@ details .in{padding:0 0 14px 22px;font-size:calc(15px*var(--fs));line-height:1.5
 .meilen.fest{position:sticky;top:var(--bar);z-index:4;margin-top:18px;padding-top:2px;padding-bottom:2px;background:var(--bg)}
 .reise{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,380px);gap:clamp(20px,4vw,56px);align-items:start}.bahn{--sp:var(--s);padding-bottom:30vh}
 .gl{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;padding:14px 0}.gl::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:4px;margin-left:-2px;background:var(--sp)}
-.gl li{position:relative;max-width:100%;text-align:center}.gn{display:inline-grid;align-content:center;min-height:52px;min-width:150px;padding:8px 20px;border-radius:26px;background:var(--paper);box-shadow:inset 0 0 0 2px var(--sp);text-decoration:none;transition:transform .25s var(--ease),background .2s,color .2s}.gn b{font-size:18px;font-weight:640;line-height:1.25}.gn small{font-size:12.5px;color:var(--ink2)}
-.klein .gn{min-height:44px;min-width:0;padding:6px 16px}.klein .gn b{font-size:15px;font-weight:500}.fehlt .gn{box-shadow:none;outline:2px dashed var(--sp);outline-offset:-2px}
-.jetzt .gn{transform:scale(1.07);background:var(--sp);color:var(--bg)}.jetzt .gn small{color:inherit}
-.gg{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;max-width:440px;margin-top:7px}.gg a{display:inline-flex;align-items:center;min-height:38px;padding:0 12px;border-radius:19px;background:color-mix(in srgb,var(--ink) 7%,var(--bg));font-size:14px;text-decoration:none}
+.gl li{position:relative;max-width:100%;text-align:center}.paar{display:inline-grid;justify-items:center;align-content:center;min-width:150px;max-width:100%;border-radius:26px;background:var(--paper);box-shadow:inset 0 0 0 2px var(--sp);transition:background .2s,color .2s}.gn{display:grid;align-content:center;justify-items:center;min-height:50px;width:100%;padding:8px 20px;text-decoration:none}
+.gm{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 4px;max-width:210px;margin-top:-8px;padding:0 12px 6px;font-size:14px;color:var(--ink2)}.gm a{display:inline-flex;align-items:center;min-height:36px;padding:0 5px;color:inherit;text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor 35%,transparent);text-underline-offset:3px}.gm .mu{color:var(--ink);font-weight:600}.jetzt .gm .mu{color:inherit}
+.gv{position:relative;display:table;margin:4px auto 10px;padding:2px 10px;background:var(--bg);font-size:14px;color:var(--ink2)}.gr{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:16px}.gn b{font-size:18px;font-weight:640;line-height:1.25}.gn small{font-size:12.5px;color:var(--ink2)}
+.klein .paar{min-width:0}.klein .gn{min-height:44px;padding:6px 16px}.klein .gn b{font-size:15px;font-weight:500}.fehlt .paar{box-shadow:none;outline:2px dashed var(--sp);outline-offset:-2px}
+.jetzt .paar{background:var(--sp);color:var(--bg)}.jetzt .paar small,.jetzt .gm{color:inherit}.jetzt .paar .gg a{color:var(--ink)}
+.gl li{width:100%}.gg{display:flex;flex-wrap:wrap;gap:5px}.gg.li{justify-content:flex-end}.gg.re{justify-content:flex-start}.gr .gg:not(:empty){position:relative}.gr .gg:not(:empty)::after{content:"";position:absolute;top:50%;width:16px;height:2px;margin-top:-1px;background:var(--sp)}.gg.li::after{right:-16px}.gg.re::after{left:-16px}.gg a small{margin-left:5px;font-size:12px;color:var(--ink2)}
+.paar .gg{justify-content:center;padding:0 8px 10px}.paar .gg>small{width:100%;font-size:12.5px;color:var(--ink2)}.gg a{display:inline-flex;align-items:center;min-height:38px;padding:0 12px;border-radius:19px;background:color-mix(in srgb,var(--ink) 7%,var(--bg));font-size:14px;text-decoration:none}
 .ge{margin:16px 0 4px}.ge a{display:inline-flex;align-items:center;min-height:36px;padding:0 14px;background:var(--bg);font-size:14px;color:var(--ink2);text-decoration:none}
 .gt{position:relative;max-width:34em;margin:0 auto;padding:20px 24px;border-radius:22px;background:var(--paper)}.gt h2{font-size:21px;font-weight:660;letter-spacing:-.01em}.gt p{margin-top:8px}.gt details{margin-top:10px}.gt.schmal{padding:8px 20px;text-align:center;color:var(--ink2);font-size:15px}.gt.schmal p{margin:0}
 .gy{display:block;width:100%;height:64px}.gy path{fill:none;stroke-width:4px;vector-effect:non-scaling-stroke}.gy .mt{stroke:var(--mt)}.gy .lk{stroke:var(--lk)}
-.g2{display:grid;grid-template-columns:1fr 1fr}.g2 section{display:flex;flex-direction:column;align-items:center;min-width:0}.g2 .mt{--sp:var(--mt)}.g2 .lk{--sp:var(--lk)}.g2 .gl{flex:1;width:100%;justify-content:space-between}.g2 .gn{min-width:0;padding-left:14px;padding-right:14px}
+.g2{display:grid;grid-template-columns:1fr 1fr}.g2 section{display:flex;flex-direction:column;align-items:center;min-width:0}.g2 .mt{--sp:var(--mt)}.g2 .lk{--sp:var(--lk)}.g2 .gl{flex:1;width:100%;justify-content:space-between}.g2 .paar{min-width:0;max-width:calc(100% - 12px)}.g2 .gn{padding-left:14px;padding-right:14px}
 .gh{min-height:48px;padding:5px 18px;border-radius:24px;background:var(--sp);color:var(--bg);font-weight:650;line-height:1.2}.gh small{display:block;font-size:12.5px;font-weight:450}
 #gp{position:sticky;top:calc(var(--bar) + 78px);max-height:calc(100dvh - var(--bar) - 100px);overflow-y:auto;padding:20px 22px 22px;border-radius:22px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--line)}
 .gk{display:flex;align-items:flex-start;gap:4px}.gkt{flex:1;min-width:0;display:grid;text-align:left;cursor:default}.gkt small{font-size:13.5px;color:var(--ink2)}.gkt b{font-size:25px;font-weight:680;letter-spacing:-.015em;line-height:1.25}.gkt span,.gpz{display:none}.gi .satz{color:var(--ink);font-size:16.5px}.gf{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.reiseende{margin-top:0}.inreise{margin:-8px 0 18px;text-align:center}
@@ -282,7 +285,7 @@ dialog{border:0;padding:0;color:inherit;background:var(--paper);box-shadow:var(-
   .blattklein .ctx{overflow:hidden}.blattklein main{padding-bottom:190px!important}
   .tabs button{padding:0 9px;font-size:14px}.tabs [data-tab=notizen]{display:none}.tabs.nt button{display:none}.tabs.nt [data-tab=notizen]{display:block}   /* Notizen haben unten einen eigenen Knopf */
   .karte.gross{height:calc(100dvh - 330px);margin-left:calc(-1*var(--pad));margin-right:calc(-1*var(--pad));border-radius:0}.kopfz.ok{flex-wrap:wrap}.kopfz .mf{width:100%}.zugang svg{width:92px}.mc{min-width:min(44%,132px)}
-  .reise{display:block}.bahn{padding-bottom:40vh}.reiseende{padding-bottom:200px}.gn b{font-size:17px}.g2 .gn{padding:6px 12px}.g2 .gn b{font-size:15px;overflow-wrap:anywhere}.g2 .gg a{padding:0 9px;font-size:13px}.km .ansicht{width:100%}.km .ansicht a{flex:1;justify-content:center}
+  .reise{display:block}.gr{gap:10px}.gr .gg::after{width:10px!important}.gg.li::after{right:-10px}.gg.re::after{left:-10px}.gr .gg.li{flex-direction:column;align-items:flex-end;flex-wrap:nowrap}.gr .gg.re{flex-direction:column;align-items:flex-start;flex-wrap:nowrap}.gr .gg a{flex-wrap:wrap;padding:4px 11px}.paar{min-width:120px}.gr .gm{max-width:150px}.bahn{padding-bottom:40vh}.reiseende{padding-bottom:200px}.gn b{font-size:17px}.g2 .gn{padding:6px 12px}.g2 .gn b{font-size:15px;overflow-wrap:anywhere}.g2 .gg a{padding:0 9px;font-size:13px}.km .ansicht{width:100%}.km .ansicht a{flex:1;justify-content:center}
   #gp{position:fixed;z-index:20;left:0;right:0;top:auto;bottom:calc(60px + env(safe-area-inset-bottom,0px));max-height:min(60dvh,520px);padding:12px 16px;border-radius:22px 22px 0 0;box-shadow:var(--shade)}.gkt{cursor:pointer}.gkt b{font-size:19px}.gkt span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;margin-top:2px;font-size:14px;line-height:1.4;color:var(--ink2)}
   #gp:not(.offen) .gi{display:none}#gp.offen .gkt span,#gp.offen [data-do=fahrt]{display:none}#gp.offen .gpz{display:grid}#gp.offen .gk{position:sticky;top:-12px;margin:-12px -16px 0;padding:12px 16px 6px;background:var(--paper)}
   .oe .vw{grid-template-columns:104px 1fr}.oz a{grid-template-columns:minmax(0,11em) 1fr 30px}
@@ -317,7 +320,7 @@ dialog{border:0;padding:0;color:inherit;background:var(--paper);box-shadow:var(-
   .ebenen a:hover i{height:7px;opacity:1;background:var(--s)}.ebenen [data-n]:hover::after{content:attr(data-n);position:absolute;top:26px;left:0;padding:5px 10px;border-radius:8px;background:var(--ink);color:var(--bg);font-size:13px;line-height:18px;white-space:nowrap;pointer-events:none}.ebenen [data-n]:nth-child(n+5):hover::after{left:auto;right:0}
   .path a:hover,.path .ort:hover{background:var(--fill);color:var(--ink)}
   .tabs button:hover{color:var(--ink)}
-  .flow h3 a:hover{color:var(--ink)}
+  .flow h3 button:hover{color:var(--ink)}
   .weiter a:hover{background:var(--fill2)}
   .eb a:hover{text-decoration:underline}
   .dw:hover{background:var(--fill2)}
@@ -334,3 +337,9 @@ dialog{border:0;padding:0;color:inherit;background:var(--paper);box-shadow:var(-
   #nav .kg a:hover{background:var(--fill2)}
   .liste a:hover{background:var(--fill)}
 }
+
+/* Verweis auf den Vers bei Bibleserver, wo es hier noch keinen Text gibt */
+a[href^="https://www.bibleserver.com"]:not(.vw)::after,a.vw[href^="https://www.bibleserver.com"] b::after{content:"↗";margin-left:.25em;font-size:.85em;color:var(--ink2);text-decoration:none;display:inline-block}.aus-pf{color:var(--ink)}
+.ost details[open],.ost details[open]::details-content{display:contents}.ost summary{display:inline-flex;align-items:center;min-height:38px;padding:0 10px;color:var(--ink2);cursor:pointer;font-size:14.5px}.ost details[open] summary{display:none}.mehr{margin-top:10px}.mehr>summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:550}
+.frs{margin-top:8px;max-width:46em}.fr span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.gl:has([data-g=jesus])::before{bottom:40px}
