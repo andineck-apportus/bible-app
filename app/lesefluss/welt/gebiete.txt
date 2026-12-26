@@ -4,7 +4,13 @@
 # @Kennung|Name|Kurzname|Epoche|Stelle|Worum es geht|Was unsicher ist
 # Name|Farbe 0–7|Stelle|Text|Punkte (Namen von oben; «;» trennt ein Loch)|Orte, die darin liegen müssen (scripts/lesefluss_welt.py prüft es)|Lage des Namens
 # Bei den Stämmen prüft der Bau die sicher bestimmten Orte aus der Liste in Josua; die bekannten Ausnahmen stehen dort im Skript.
+# *Art|Ort[#Nr]|Stelle|Text   wichtige Orte dieser Zeit. Art: haupt, heilig, zuflucht, prophet, kampf, bau, jesus. Die Stelle muss den Ort nennen («~» = nennt ihn anders)
+# +Reich|Name|Kennung aus personen.txt oder leer|Stelle|Regierungszeit|Text   Könige der Reihe nach, mit der Dauer aus den Königsbüchern
 =S1 34.30,32.00
+=j1 34.95,31.62
+=j2 35.02,31.56
+=j3 35.20,31.55
+=j4 35.33,31.42
 =S2 34.40,32.20
 =S3 34.60,32.68
 =S4 34.80,32.88
@@ -210,6 +216,17 @@ Ascher|3|JOS.19.24|Der Küstenstreifen im Norden, bis nach Sidon.|S3,M6,Z2,Z3,Z4
 Naftali|4|JOS.19.32|Obergaliläa, bis zum See Gennesaret.|J2,Jg,J1,L6,L1,N4,N3,N2,N1,Z4,Z5,Z6,I2||35.46,33.09
 Gad|3|JOS.13.24|Östlich des Jordan, auf Wunsch des Stammes: Das Land ist gut für seine Herden ([[NUM.32.1]]).|J6,R2,R3,G2,G3,G4,G5,G6,G7,G8,J2,J3,J4,J5||35.71,32.05
 Ruben|1|JOS.13.15|Östlich des Toten Meers. Rubens Gebiet grenzt an Moab.|J6,T0,T1,R6,R5,R4,R3,R2||35.78,31.62
+*heilig|Silo|JOS.18.1|Hier steht das Zelt mit der Lade. Hier werden die letzten sieben Gebiete verlost.
+*kampf|Gilgal#1|JOS.4.19|Erstes Lager nach dem Durchzug durch den Jordan.
+*kampf|Jericho#0|JOS.6.2|Die erste Stadt, die fällt.
+*kampf|Hazor#0|JOS.11.10|Die mächtigste Stadt im Norden.
+*kampf|Jerusalem|JOS.15.63|Bleibt bei den Jebusitern, bis David sie erobert.
+*zuflucht|Kedes#3|JOS.20.7|Zufluchtsstadt in Galiläa.
+*zuflucht|Sichem|JOS.20.7|Zufluchtsstadt in der Mitte. Hier versammelt Josua am Ende alle Stämme ([[JOS.24.1]]).
+*zuflucht|Hebron|JOS.20.7|Zufluchtsstadt im Süden.
+*zuflucht|Bezer|JOS.20.8|Zufluchtsstadt im Gebiet von Ruben.
+*zuflucht|Ramoth#1|JOS.20.8|Zufluchtsstadt im Gebiet von Gad.
+*zuflucht|Golan|JOS.20.8|Zufluchtsstadt im Gebiet von Manasse.
 @david|Das Reich Davids und Salomos|David und Salomo|koenige|2SA.8.14|David macht Jerusalem zur Hauptstadt und besiegt die Nachbarvölker. Unter Salomo wohnt Israel sicher «von Dan bis Beerscheba» ([[1KI.4.25]]).|Wie gross und wie fest dieses Reich war, ist unter Fachleuten umstritten. Ausserhalb der Bibel gibt es dazu nur wenige Spuren.
 Israel|0|2SA.5.5|Alle Stämme unter einem König: zuerst Saul, dann David und Salomo.|K11,K10,K9,K8,F6,F5,F4,F3,F2,U1,U2,U3,U4,T3,T2,T1,R6,R5,Q5,R3,G2,G3,Y5,Y4,Y3,Y2,Y1,L5,L4,L3,L2,N4,N3,C2,C1,S4|Jerusalem,Dan,Beer-Seba,Hebron,Samaria|35.25,32.15
 Philister|3|2SA.8.1|Fünf Städte an der Küste. David besiegt sie, ihr Land bleibt eigenständig.|K11,K10,K9,K8,F6,F5,F4,F3,F2,F1|Gaza,Asdod,Askalon,Ekron|34.62,31.70
@@ -218,6 +235,16 @@ Moab|2|2SA.8.2|Muss David Abgaben zahlen. Von hier stammt Davids Urgrossmutter R
 Ammon|1|2SA.12.31|Von David unterworfen. Die Hauptstadt Rabba ist das heutige Amman.|R3,G2,G3,Y5,V1,V2,Q5|Rabba|36.08,32.00
 Aramäer|5|2SA.8.6|David setzt Verwalter in Damaskus ein.|L5,Y1,Y2,Y3,Y4,Y5,V1,P1,P2,P3,P4,P5,L4|Damaskus|36.45,33.05
 Phönizien|3|1KI.5.1|Hiram, der König von Tyrus, ist mit David und Salomo befreundet und liefert Holz für den Tempel.|S4,C1,C2,N3,N4,L2,C3,C4,C5,S6|Tyrus,Sidon|35.38,33.68
+*haupt|Hebron|2SA.2.11|Hier regiert David zuerst, siebeneinhalb Jahre, nur über Juda.
+*haupt|Jerusalem|2SA.5.6|David erobert die Stadt und macht sie zur Hauptstadt.
+*heilig|Gibeon|1KI.3.4|Salomo opfert hier, bevor der Tempel steht, und bittet um Weisheit.
+*kampf|Gilboa|1SA.31.1|Saul und drei Söhne fallen im Kampf gegen die Philister.
+*kampf|Mahanaim|2SA.17.24|Hierher flieht David vor seinem Sohn Absalom.
+*bau|Megiddo|1KI.9.15|Salomo baut die Stadt aus.
+*bau|Hazor#0|1KI.9.15|Salomo baut die Stadt aus.
++Alle Stämme|Saul|saul|1SA.13.1||Der erste König. Wie lange er regiert, ist im hebräischen Text nicht klar überliefert.
++Alle Stämme|David|david|2SA.5.4|40 Jahre|Zuerst in Hebron, dann in Jerusalem.
++Alle Stämme|Salomo|salomo|1KI.11.42|40 Jahre|Baut den Tempel.
 @geteilt|Israel und Juda: das geteilte Reich|Zwei Reiche|zwei|1KI.12.16|Nach Salomos Tod trennen sich die Stämme. Zehn folgen Jerobeam und bilden Israel, das Nordreich. Bei Davids Familie bleiben Juda und Benjamin, das Südreich.|Die Grenzen verschoben sich in den rund 200 Jahren mehrmals. Der Norden Moabs etwa gehörte zeitweise zu Israel.
 Israel (Nordreich)|1|1KI.12.20|Zehn Stämme. Hauptstadt ist zuerst Sichem, später Samaria. In Bet-El und Dan stehen eigene Heiligtümer ([[1KI.12.29]]). Hier wirken Elija, Elischa, Amos und Hosea.|K1,K2,K3,K4,K5,K6,K7,K8,K9,K10,K11,S4,C1,C2,N3,N4,L2,L3,L4,L5,Y1,Y2,Y3,Y4,Y5,G3,G2,R3,R2,J6|Samaria,Sichem,Beth-El,Dan,Megiddo,Jericho|35.25,32.30
 Juda (Südreich)|0|1KI.12.21|Juda und Benjamin. Hauptstadt ist Jerusalem mit dem Tempel. Hier regieren die Nachkommen Davids.|K1,K2,K3,K4,K5,K6,K7,K8,F6,F5,F4,F3,F2,U1,U2,U3,U4,T3,T2,T1,T0,J6|Jerusalem,Hebron,Lachis,Beer-Seba,Mizpa#2,Geba|35.03,31.48
@@ -227,6 +254,48 @@ Moab|2|2KI.3.5|Zahlt Israel Abgaben und löst sich nach Ahabs Tod.|J6,T0,T1,T2,T
 Ammon|1|AMO.1.13|Streitet mit Israel um das Land Gilead.|R3,G2,G3,Y5,V1,V2,Q5|Rabba|36.08,32.00
 Aram (Damaskus)|5|1KI.20.1|Der starke Nachbar im Nordosten, oft im Krieg mit Israel.|L5,Y1,Y2,Y3,Y4,Y5,V1,P1,P2,P3,P4,P5,L4|Damaskus|36.45,33.05
 Phönizien|3|1KI.16.31|Handelsstädte am Meer. Von hier kommt Isebel, die Frau Ahabs.|S4,C1,C2,N3,N4,L2,C3,C4,C5,S6|Tyrus,Sidon|35.38,33.68
+*haupt|Jerusalem|1KI.14.21|Hauptstadt von Juda, mit dem Tempel.
+*haupt|Samaria|1KI.16.24|Omri gründet die neue Hauptstadt. Sie bleibt es bis zum Ende.
+*haupt|Sichem|1KI.12.25|Erste Hauptstadt von Israel, ausgebaut von Jerobeam.
+*haupt|Thirza|1KI.15.33|Hauptstadt von Israel bis zu König Omri.
+*heilig|Beth-El#0|1KI.12.29|Jerobeam stellt ein goldenes Kalb auf, damit niemand nach Jerusalem zieht.
+*heilig|Dan|1KI.12.29|Das zweite goldene Kalb, ganz im Norden.
+*prophet|Karmel#1|1KI.18.19|Elija und die Propheten Baals.
+*prophet|Abel-Mehola|1KI.19.16|Heimat von Elischa.
+*prophet|Gath-Hepher|2KI.14.25|Heimat von Jona.
+*prophet|Thekoa|AMO.1.1|Heimat von Amos. Er kommt aus dem Süden und redet im Norden.
++Israel|Jerobeam I.||1KI.14.20|22 Jahre|Führt die zehn Stämme in die Trennung.
++Israel|Nadab||1KI.15.25|2 Jahre|Wird von Bascha umgebracht.
++Israel|Bascha||1KI.15.33|24 Jahre|Reisst die Macht an sich.
++Israel|Ela||1KI.16.8|2 Jahre|Wird von Simri umgebracht.
++Israel|Simri||1KI.16.15|7 Tage|Die kürzeste Regierung.
++Israel|Omri|omri|1KI.16.23|12 Jahre|Gründet Samaria.
++Israel|Ahab|ahab|1KI.16.29|22 Jahre|Mit seiner Frau Isebel Gegenspieler von Elija.
++Israel|Ahasja||1KI.22.51|2 Jahre|Sohn von Ahab.
++Israel|Joram||2KI.3.1|12 Jahre|Zu seiner Zeit wirkt Elischa.
++Israel|Jehu||2KI.10.36|28 Jahre|Beendet das Königshaus Omris mit Gewalt.
++Israel|Joahas||2KI.13.1|17 Jahre|Sohn von Jehu.
++Israel|Joasch||2KI.13.10|16 Jahre|Besucht den sterbenden Elischa.
++Israel|Jerobeam II.||2KI.14.23|41 Jahre|Eine reiche Zeit. Amos und Hosea klagen das Unrecht an.
++Israel|Secharja||2KI.15.8|6 Monate|Letzter aus dem Haus Jehus.
++Israel|Schallum||2KI.15.13|1 Monat|Wird von Menahem umgebracht.
++Israel|Menahem||2KI.15.17|10 Jahre|Zahlt Abgaben an Assyrien.
++Israel|Pekachja||2KI.15.23|2 Jahre|Sohn von Menahem.
++Israel|Pekach||2KI.15.27|20 Jahre|Verliert den Norden an Assyrien.
++Israel|Hoschea||2KI.17.1|9 Jahre|Der letzte König. Samaria fällt.
++Juda|Rehabeam|rehabeam|1KI.14.21|17 Jahre|Sohn Salomos. Unter ihm zerbricht das Reich.
++Juda|Abija|abija|1KI.15.2|3 Jahre|Sohn Rehabeams.
++Juda|Asa|asa|1KI.15.10|41 Jahre|Räumt fremde Kulte weg.
++Juda|Joschafat|joschafat|1KI.22.42|25 Jahre|Schliesst Frieden mit Israel.
++Juda|Joram|joram|2KI.8.17|8 Jahre|Verheiratet mit Atalja.
++Juda|Ahasja|ahasja|2KI.8.26|1 Jahr|Wird von Jehu umgebracht.
++Juda|Atalja|atalja|2KI.11.3|6 Jahre|Die einzige Frau, die über Juda herrscht.
++Juda|Joasch|joasch|2KI.12.1|40 Jahre|Lässt den Tempel ausbessern.
++Juda|Amazja|amazja|2KI.14.2|29 Jahre|Verliert gegen Israel.
++Juda|Usija|usija|2KI.15.2|52 Jahre|Auch Asarja genannt.
++Juda|Jotam|jotam|2KI.15.33|16 Jahre|Baut am Tempel weiter.
++Juda|Ahas|ahas|2KI.16.2|16 Jahre|Ruft Assyrien zu Hilfe.
++Juda|Hiskija|hiskija|2KI.18.2|29 Jahre|Zu seiner Zeit fällt Samaria.
 @juda|Juda allein: nach dem Fall Samarias|Juda allein|zwei|2KI.17.6|Assyrien erobert 722 v. Chr. Samaria und führt viele Menschen weg. Nur Juda bleibt übrig, bis Babylon 586 v. Chr. Jerusalem zerstört.|Grob vereinfacht. Assyrien teilte das Land in mehrere Provinzen, deren Grenzen man nur ungefähr kennt.
 Juda|0|2KI.18.13|Hiskija hält Jerusalem, die befestigten Städte erobert der assyrische König Sanherib. Hier wirken Jesaja, Micha und Jeremia.|K1,K2,K3,K4,K5,K6,K7,K8,F6,F5,F4,F3,F2,U1,U2,U3,U4,T3,T2,T1,T0,J6|Jerusalem,Hebron,Lachis,Beer-Seba|35.03,31.48
 Assyrien: früher Israel|6|2KI.17.24|Der König von Assyrien siedelt Menschen aus anderen Ländern an.|K1,K2,K3,K4,K5,K6,K7,K8,K9,K10,K11,S4,C1,C2,N3,N4,L2,L3,L4,L5,Y1,Y2,Y3,Y4,Y5,G3,G2,R3,R2,J6|Samaria,Megiddo,Dan|35.25,32.30
@@ -236,6 +305,33 @@ Edom|4|OBA.1.1|Der Nachbar im Süden. Obadja klagt ihn an.|T3,U4,U3,H1,H2,H3,H4,
 Moab|2|ISA.15.1|Jesaja klagt über den Untergang Moabs.|J6,T0,T1,T2,T3,Q1,Q2,Q3,Q4,Q5,R3,R2|Dibon|35.82,31.35
 Ammon|1|2KI.24.2|Zieht später mit Babylon gegen Juda.|R3,G2,G3,Y5,V1,V2,Q5|Rabba|36.08,32.00
 Phönizien|3|ISA.23.1|Jesaja kündigt Tyrus den Untergang an.|S4,C1,C2,N3,N4,L2,C3,C4,C5,S6|Tyrus,Sidon|35.38,33.68
+*haupt|Jerusalem|2KI.18.17|Wird 701 v. Chr. belagert und hält stand. 586 v. Chr. fällt die Stadt.
+*kampf|Lachis|2KI.18.14|Hier hat der assyrische König sein Lager. Reliefs aus seinem Palast zeigen die Eroberung.
+*kampf|Megiddo|2KI.23.29|König Joschija fällt im Kampf gegen den Pharao.
+*prophet|Moreseth|MIC.1.1~|Heimat von Micha, «aus Moreschet».
+*prophet|Anathoth|JER.1.1|Heimat von Jeremia.
+*haupt|Mizpa#2|2KI.25.23|Nach der Zerstörung Jerusalems sitzt hier der Statthalter Gedalja.
++Juda|Hiskija|hiskija|2KI.18.2|29 Jahre|Vertraut in der Belagerung auf Gott.
++Juda|Manasse|manasse2|2KI.21.1|55 Jahre|Regiert am längsten und bekommt das härteste Urteil.
++Juda|Amon|amon|2KI.21.19|2 Jahre|Wird von seinen eigenen Leuten umgebracht.
++Juda|Joschija|joschija|2KI.22.1|31 Jahre|Lässt das gefundene Gesetzbuch vorlesen und erneuert den Gottesdienst.
++Juda|Joahas|joahas|2KI.23.31|3 Monate|Wird nach Ägypten gebracht.
++Juda|Jojakim|jojakim|2KI.23.36|11 Jahre|Verbrennt die Buchrolle Jeremias ([[JER.36.23]]).
++Juda|Jojachin|jojachin|2KI.24.8|3 Monate|Wird nach Babylon verschleppt.
++Juda|Zidkija|zidkija|2KI.24.18|11 Jahre|Der letzte König. Jerusalem wird zerstört.
+@rueckkehr|Juda nach der Rückkehr|Nach dem Exil|rueckkehr|NEH.2.7|Persien herrscht über das ganze Gebiet. Juda ist jetzt eine kleine Provinz. Als Nehemia die Mauer baut, hat er Gegner auf allen Seiten ([[NEH.4.7]]).|Wie gross die Provinz war, ist umstritten. Gezeichnet ist eine mittlere Annahme: von Bet-El bis Bet-Zur.
+Juda (Provinz Jehud)|0|EZR.2.1|Hierher kehren die Verschleppten zurück. Es wirken Serubbabel, Esra, Nehemia, Haggai, Sacharja und Maleachi.|J5,B1,B2,B3,B4,B5,D1,D2,j1,j2,j3,j4,T1,T0,J6|Jerusalem,Jericho,Beth-Zur,Mizpa#2,Thekoa|35.20,31.72
+Samaria|2|NEH.4.2|Im Norden: Sanballat verspottet den Bau der Mauer.|J5,B1,B2,B3,B4,B5,D1,D4,D5,D6,b6,b7,M6,M5,M4,M3,M2,J3,J4|Samaria,Sichem|35.22,32.25
+Ammon|1|NEH.4.7|Im Osten: Tobija, «der Ammoniter», hat gute Verbindungen nach Jerusalem.|R3,G2,G3,Y5,V1,V2,Q5|Rabba|36.08,32.00
+Araber|6|NEH.2.19|Im Süden: Geschem der Araber. Hier wohnen auch Edomiter, später heisst die Gegend Idumäa.|j1,j2,j3,j4,T1,T2,T3,U4,H1,W5,F2,F3,F4|Beer-Seba|34.95,31.15
+Aschdod|3|NEH.4.7|Im Westen: die Leute von Aschdod im früheren Land der Philister.|K11,K10,D4,D1,D2,j1,F4,F3,F2,F1|Asdod,Askalon,Gaza|34.62,31.72
+Phönizien|5|NEH.13.16|Händler aus Tyrus verkaufen in Jerusalem Fisch, auch am Sabbat.|S4,C1,C2,N3,N4,L2,C3,C4,C5,S6|Tyrus,Sidon|35.38,33.68
+*haupt|Jerusalem|EZR.3.1|Zuerst entsteht der Altar, 515 v. Chr. der Tempel, um 445 v. Chr. die Mauer.
+*bau|Jericho#0|NEH.3.2|Männer aus Jericho bauen an der Mauer mit.
+*bau|Thekoa|NEH.3.5|Die Leute aus Tekoa bauen mit, ihre Vornehmen nicht.
+*bau|Mizpa#2|NEH.3.7|Männer aus Mizpa bauen mit.
+*bau|Beth-Zur|NEH.3.16|Der Vorsteher des halben Bezirks Bet-Zur baut mit.
+*kampf|Ono|NEH.6.2|Hierher wollen die Gegner Nehemia locken.
 @zeitjesu|Das Land zur Zeit Jesu|Zeit Jesu|jesus|LUK.3.1|Rom herrscht über alles, regiert aber über andere: im Süden durch einen Statthalter, im Norden und Osten durch Söhne Herodes des Grossen.|Stand um 30 n. Chr., Grenzen vereinfacht. Einige Städte an der Küste hatten eigene Rechte.
 Galiläa|1|LUK.3.1|Hier wächst Jesus auf und zieht umher. Es regiert Herodes Antipas.|J2,Jg,J1,a7,a6,a5,a4,Z3,a3,a2,a1|Nazaret,Tiberias,Kafarnaum|35.36,32.85
 Peräa|1|MRK.10.1|Das Land «jenseits des Jordan», ebenfalls unter Herodes Antipas. Es ist mit Galiläa nicht verbunden.|b2,e3,e2,e1,e4,e5,e6,T0,J6,J5,J4||35.69,31.95
@@ -245,3 +341,13 @@ Gebiet des Philippus|3|LUK.3.1|Philippus ist ein Bruder des Antipas. Hier liegen
 Dekapolis|4|MRK.5.20|«Zehn Städte» mit griechischer Lebensweise. Eine davon, Skythopolis, liegt westlich des Jordan.|J2,d1,d2,d3,d4,d5,d6,d7,d8,d9,e1,e2,e3,b2,b1,a1||35.95,32.40
 Syrien|5|MRK.7.24|Römische Provinz mit Tyrus und Sidon.|b7,a2,a3,Z3,a4,a5,a6,a7,f6,f5,g1,C5,S6,S4,S9|Tyrus,Sidon|35.45,33.65
 Nabatäer|6|2CO.11.32|Reich arabischer Händler mit der Hauptstadt Petra. Ihr König Aretas herrscht zeitweise auch in Damaskus.|T2,T1,T0,e6,e5,e4,e1,d9,d8,h1,h2,h3,h4,h5,c2,c3||35.85,30.75
+*haupt|Cäsarea|ACT.23.33|Sitz des römischen Statthalters.
+*haupt|Tiberias|JHN.6.23|Neue Hauptstadt von Herodes Antipas, nach Kaiser Tiberius benannt.
+*heilig|Jerusalem|LUK.2.41|Zum Tempel pilgern dreimal im Jahr Menschen aus allen Gebieten.
+*jesus|Betlehem|MAT.2.1|Hier wird Jesus geboren.
+*jesus|Nazaret|LUK.4.16|Hier wächst Jesus auf.
+*jesus|Kana#0|JHN.2.1|Auf einer Hochzeit wird Wasser zu Wein.
+*jesus|Kafarnaum|MAT.4.13|Hier wohnt Jesus, wenn er in Galiläa umherzieht.
+*jesus|Sychar|JHN.4.5|Gespräch mit einer Frau am Jakobsbrunnen.
+*jesus|Jericho#1|LUK.19.1|Jesus ist zu Gast bei Zachäus.
+*jesus|Betanien#0|JHN.11.1|Das Dorf von Marta, Maria und Lazarus.

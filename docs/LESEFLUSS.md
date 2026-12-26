@@ -117,6 +117,20 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 43. **Die Startseite sagt zuerst, was das hier ist:** ein eigenes, freies Werk, neu aus dem Urtext übersetzt. BibleProject ist als Gast genannt.
 44. **Quellen in vier Fächern:** verwenden wir, könnten wir verwenden, nur mit Erlaubnis, geschützt; dazu filtern nach Art. Bei «nur mit
     Erlaubnis» stehen die Anfragen nach Nutzen mit Entwurf zum Kopieren (aus [ANFRAGEN.md](ANFRAGEN.md)). Die App sendet nichts.
+45. **Keine Rahmen ohne Bedeutung.** Hebt sich eine Fläche schon durch ihre Farbe vom Grund ab, bekommt sie keinen Rahmen, hell wie dunkel.
+    Linien bleiben, wo sie etwas sagen: Verbindungen im Stammbaum, Auswahl, Ungewisses.
+46. **Beim Warten blättert eine Bibel** in den Farben der Ebenen (`ladeBuch()`). Der Text dazu ist nur für Bildschirmleser. Wer weniger
+    Bewegung eingestellt hat, sieht das Buch ruhig.
+47. **Vor jedem Namen steht ♂ oder ♀,** überall gleich (`mw()`). Gott, der Heilige Geist, Gabriel und Satan haben kein Zeichen.
+48. **Frauen** (`#/menschen/frauen`): oben die fünf bei Matthäus als Linie zu Jesus, dann Karten nach Zeit mit ihrer Familie. Filtern lässt
+    sich nach Themen (`app/lesefluss/welt/frauen.txt`). Der Bau prüft, dass jede Frau mindestens ein Thema hat.
+49. **Gebiete zeigen, was in ihrer Zeit wichtig war:** Hauptstädte, Heiligtümer, Zufluchtsstädte, Orte von Propheten, umkämpfte Orte, dazu die
+    Könige mit der Dauer aus den Königsbüchern. Auf der Karte stehen nur Orte, die in den Büchern dieser Zeit vorkommen. Der Name eines
+    Gebiets hat Vorrang vor einem Zeichen. Der Bau prüft, dass die genannte Stelle den Ort nennt.
+50. **Durch die Zeit** (`#/orte/bau/<jerusalem|tempel|jericho>[/<nr>]`, `app/lesefluss/welt/bauzeit.txt`): ein schematischer Plan je Zeit.
+    Voll = gesichert genug zum Zeichnen, gestrichelt = Lage oder Mass ungewiss, rot gepunktet = zerstört. Was umstritten ist, steht darunter.
+51. **Sprachen stehen an einer Stelle** (`SPRACHEN` in `seite.js`). Kommt eine Sprache oder ein Dialekt dazu, stimmen Einstellungen und
+    Startseite von selbst. Die Startseite sagt auch, dass man Eigenes frei in Apps und Projekten verwenden darf.
 
 ## Inhalte zu Menschen, Orten und Zeit
 

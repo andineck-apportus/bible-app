@@ -21,6 +21,8 @@ const LESBAR=NAV.books.filter(b=>hasText(b.code)).map(b=>b.code);
 const chTitle=(b,c)=>(SUMS[`SUM-CH-${b}-${String(c).padStart(3,'0')}`]||{}).title||'';
 const chInhalt=(b,c)=>chTitle(b,c)||secsOf(b,c).slice(0,2).map(s=>plain(s.title)).join(' · ')||'Kapitel '+c;
 const I=(d,x='')=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true"${x}>${d}</svg>`;
+// Warten: eine Bibel, die blättert. Der Text daneben ist nur für Bildschirmleser.
+const ladeBuch=was=>`<span class="warte" role="status"><span class="wb" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><u></u></span><span class="nurohr">${was} wird geladen …</span></span>`;
 const IC={hoch:I('<path d="M12 19V5M6 11l6-6 6 6"/>'),zurueck:I('<path d="m15 5-7 7 7 7"/>'),vor:I('<path d="m9 5 7 7-7 7"/>'),spiel:I('<path d="M8 5.5v13l10.5-6.5z"/>'),pause:I('<path d="M9 6v12M15 6v12"/>'),
   ctx:I('<rect x="3.5" y="5" width="17" height="14" rx="3"/><path d="M14 5v14"/>'),notiz:I('<path d="M14.5 5.5 18.5 9.5 9 19l-4.5.5L5 15z"/>'),rad:I('<path d="M10.2 5.6L10.5 3.1L13.5 3.1L13.8 5.6L15.3 6.3L17.2 4.7L19.3 6.8L17.7 8.7L18.4 10.2L20.9 10.5L20.9 13.5L18.4 13.8L17.7 15.3L19.3 17.2L17.2 19.3L15.3 17.7L13.8 18.4L13.5 20.9L10.5 20.9L10.2 18.4L8.7 17.7L6.8 19.3L4.7 17.2L6.3 15.3L5.6 13.8L3.1 13.5L3.1 10.5L5.6 10.2L6.3 8.7L4.7 6.8L6.8 4.7L8.7 6.3Z"/><circle cx="12" cy="12" r="2.800"/>'),zu:I('<path d="M6 6l12 12M18 6 6 18"/>'),
   such:I('<circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/>'),gross:I('<path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/>'),tief:I('<circle cx="11" cy="11" r="6"/><path d="m16 16 4 4M11 8.500v5M8.500 11h5"/>'),bild:I('<rect x="3.500" y="5" width="17" height="14" rx="2"/><path d="m4 16 5-5 4 4 2-2 5 4"/>'),baum:I('<circle cx="12" cy="5" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M12 7v5M6 16v-4h12v4"/>'),stopp:I('<rect x="7" y="7" width="10" height="10" rx="1.5" fill="currentColor"/>'),ton:I('<path d="M5 10v4h3l4 3.500v-11L8 10zM15.500 9.500a4 4 0 0 1 0 5M18 7a8 8 0 0 1 0 10"/>')};
@@ -43,6 +45,7 @@ function parse(h){
   const p=decodeURIComponent(h.replace(/^#\/?/,'')).split('/').filter(Boolean);
   if(p[0]==='orte'&&p[1]==='reise'&&p[2])return {lv:0,z:'orte',reise:p[2],st:parseInt(p[3],10)||0};
   if(p[0]==='orte'&&p[1]==='gebiet'&&p[2])return {lv:0,z:'orte',geb:p[2],st:parseInt(p[3],10)||0};
+  if(p[0]==='orte'&&p[1]==='bau'&&p[2])return {lv:0,z:'orte',bau:p[2],st:parseInt(p[3],10)||0};
   if(p[0]==='arbeit')return {lv:0,z:'arbeit',id:p[1],fa:p[2]};
   if(['menschen','orte','zeit'].includes(p[0]))return {lv:0,z:p[0],id:p[0]==='orte'?(/^\d+$/.test(p[1]||'')?+p[1]:undefined):p[1]};
   if(p[0]==='t'&&TEST[p[1]])return {lv:1,t:p[1]};if(p[0]==='g'&&GROUP[p[1]])return {lv:2,g:p[1]};
@@ -309,6 +312,7 @@ function footNav(a,z){return `<nav class="weiter" aria-label="Weiter">${a?`<a hr
 const nachbarBuch=b=>{const i=LESBAR.indexOf(b);return [LESBAR[i-1],LESBAR[i+1]];};
 function sprungText(old,h){if(!old||!(old.lv>3)||old.z)return '';const x=neighbours(old).find(x=>x&&x.b&&x.h===h);if(!x)return '';const n=Math.abs(BOOK[x.b].i-BOOK[old.b].i)-1;return n?`${BOOK[x.b].de}. ${n===1?'Ein Buch':n+' Bücher'} dazwischen ${n===1?'hat':'haben'} noch keinen Text.`:BOOK[x.b].de;}
 function neighbours(r){
+  if(r.bau&&welt()&&bau(r.bau)){const B=bau(r.bau),n=r.st||1,g=i=>B.s[i-1]?{h:`#/orte/bau/${B.id}/${i}`,t:B.s[i-1].j}:null;return [g(n-1),g(n+1)];}
   if(r.geb&&welt()&&gebiet(r.geb)){const Z=welt().g.z,i=Z.indexOf(gebiet(r.geb)),g=x=>x&&{h:'#/orte/gebiet/'+x.id,t:x.n};return [g(Z[i-1]),g(Z[i+1])];}
   if(r.reise&&welt()&&reise(r.reise)){const S=reise(r.reise).s,g=i=>i>=0&&i<=S.length?{h:`#/orte/reise/${r.reise}${i?'/'+i:''}`,t:i?welt().o.orte[S[i-1][0]][0]:'Übersicht'}:null,n=r.st||0;return [g(n-1),g(n+1)];}if(r.z){if(r.z!=='menschen'||!r.id||!welt())return [null,null];const p=mensch(r.id),e=p.v[0]?p.v[0][0]:p.m,L=e?kinderVon(e):[],i=L.indexOf(r.id),g=x=>x&&{h:'#/menschen/'+x,t:mensch(x).n};return [g(L[i-1]),g(L[i+1])];}
   if(r.lv===6){const L=secsOf(r.b).flatMap(versesOf),i=L.findIndex(k=>k.c===r.c&&k.v===r.v),f=k=>k&&{h:url.v(r.b,k.c,k.v),t:`${k.c},${k.v}`,s:text(r.b,k.c,k.v)||'fehlt in der Grundausgabe'},[a,z]=nachbarBuch(r.b),
@@ -388,7 +392,9 @@ function urtextHtml(){const he=BOOK[cur.b].i<39,lg=he?'he':'el';const ref=`${cur
     (g?`<div class="wort" aria-live="polite"><b lang="${lg}">${esc(g.ws.map(w=>w.o).join(he?'':' '))}</b><p>${g.t?`Hier übersetzt mit «${esc(g.t)}».`:'In der Übersetzung ohne eigenes Wort.'} Grundform: <span lang="${lg}">${esc([...new Set(g.ws.map(w=>w.l).filter(Boolean))].join(', '))}</span></p>${g.note?`<p class="leise">${rich(g.note)}</p>`:''}</div>`:'')+herkunftHtml(ref);}
 
 // Die Startseite sagt, was das hier ist: ein eigenes, freies Werk. BibleProject ist Gast.
-const werkHtml=()=>`<section class="gruppe werkb" id="werk"><h2>Ein eigenes, freies Werk</h2><div class="wk"><div><b>Eigene Übersetzung</b><p>Wir übersetzen selbst aus dem Hebräischen und Griechischen, auf Hochdeutsch und Züritüütsch. Bisher sind ${LESBAR.length} von 66 Büchern als Entwurf da.</p><a href="#/arbeit">So arbeiten wir</a></div><div><b>Frei für alle</b><p>Unsere Texte darfst du kopieren, verändern und weitergeben, ohne zu fragen (CC0). Die App ist kostenlos.</p><a href="#/arbeit/quellen">Quellen und Rechte</a></div><div><b>Zu Gast: BibleProject</b><p>Übersichtsbilder und Filme stammen von BibleProject und gehören BibleProject. Alles andere machen wir selbst oder nennen die Quelle.</p><a href="${BP.link_de}" target="_blank" rel="noopener">BibleProject – Deutsch ↗</a></div></div></section>`;
+// Sprachen des Lesetexts: hier ergänzen, dann stimmen Einstellungen und Startseite
+const SPRACHEN=[['de','Hochdeutsch'],['gsw','Züritüütsch']];
+const werkHtml=()=>`<section class="gruppe werkb" id="werk"><h2>Ein eigenes, freies Werk</h2><div class="wk"><div><b>Eigene Übersetzung</b><p>Wir übersetzen selbst aus den Ursprachen, in verschiedene Sprachen und Dialekte. Den Anfang machen ${und(SPRACHEN.map(s=>s[1]))}, weitere sollen folgen. Bisher sind ${LESBAR.length} von 66 Büchern als Entwurf da.</p><a href="#/arbeit">So arbeiten wir</a></div><div><b>Frei für alle</b><p>Was wir selbst schreiben und programmieren, gehört allen (CC0). Du darfst es kopieren, verändern und in eigene Apps, Bücher und Projekte einbauen, auch kommerziell und ohne zu fragen. Für Übernommenes gilt die Lizenz der Quelle.</p><p class="wkl"><a href="${GH}" target="_blank" rel="noopener">Daten und Code auf GitHub ↗</a><a href="#/arbeit/quellen">Quellen und Rechte</a></p></div><div><b>Zu Gast: BibleProject</b><p>Übersichtsbilder und Filme stammen von BibleProject und gehören BibleProject. Alles andere machen wir selbst oder nennen die Quelle.</p><a href="${BP.link_de}" target="_blank" rel="noopener">BibleProject – Deutsch ↗</a></div></div></section>`;
 // ------------------------------------------------------------------ Bibel, Testament, Gruppe, Buch: BibleProject als Übersicht
 // Bilder und Filme liegen nicht in der App (LIZENZEN.md): Poster vom Server von BibleProject, Filme von YouTube, unverändert, mit Hinweis.
 const vthumb=(id,q='mqdefault')=>`https://i.ytimg.com/vi/${encodeURIComponent(id)}/${q}.jpg`;
@@ -402,10 +408,10 @@ const BILD=new Map();let UEBER=Promise.resolve();
 function bildDa(u){if(!BILD.has(u)){const i=new Image();i.referrerPolicy='no-referrer';i.decoding='async';i.alt='Übersichtsbild von BibleProject';const p=new Promise((ja,nein)=>{i.onload=()=>ja(i);i.onerror=nein;});i.src=u;p.catch(()=>BILD.delete(u));BILD.set(u,p);if(BILD.size>3)BILD.delete(BILD.keys().next().value);}return BILD.get(u);}
 async function bildLaden(){const f=$('#bp');if(!f||f.dataset.film)return;const W=JSON.parse(f.dataset.wahl),da=()=>f.isConnected&&!f.dataset.film;
   for(const [l,u] of W){const p=bildDa(u);p.catch(()=>{});await UEBER;try{const i=await p;await UEBER;if(!da())return;f.dataset.poster=u;const g=$('[data-do=gross]',f);if(g)g.hidden=l==='film';$('.wer',f).innerHTML=bildVon(l);if(l!=='film')i.dataset.do='gross';else delete i.dataset.do;i.classList.remove('neu');void i.offsetWidth;i.classList.add('neu');$('.bild',f).replaceChildren(i);return;}catch(e){if(!da())return;}}
-  $('.lade',f).textContent='Das Bild lässt sich gerade nicht laden. Den Film kannst du trotzdem starten.';}
+  $('.bild',f).innerHTML='<span class="lade"></span>';$('.lade',f).textContent='Das Bild lässt sich gerade nicht laden. Den Film kannst du trotzdem starten.';}
 function bpHtml(vids,poster){
   if(!poster.length&&!(vids||[]).length)return '';const wahl=[...poster,...((vids||[]).length?[['film',vthumb(vids[0][0],'maxresdefault')]]:[])];
-  return `<figure class="bp" id="bp" data-poster="" data-wahl="${esc(JSON.stringify(wahl))}"><div class="bild"><span class="lade">Übersicht wird geladen …</span></div><figcaption class="fuss">${(vids||[]).map(([id,n],i)=>`<button class="kn1" data-film="${esc(id)}" data-name="${esc(n)}">${IC.spiel}${esc(filmName(n,i,vids.length))}</button>`).join('')}`+
+  return `<figure class="bp" id="bp" data-poster="" data-wahl="${esc(JSON.stringify(wahl))}"><div class="bild">${ladeBuch('Übersicht')}</div><figcaption class="fuss">${(vids||[]).map(([id,n],i)=>`<button class="kn1" data-film="${esc(id)}" data-name="${esc(n)}">${IC.spiel}${esc(filmName(n,i,vids.length))}</button>`).join('')}`+
     `${poster.length?`<button class="kn2" data-do="gross">${IC.gross}Vergrössern</button>`:''}<p><span class="wer">${bildVon(poster.length?poster[0][0]:'de')}</span> Urheber und Eigentümer ist BibleProject.</p></figcaption></figure>`;
 }
 function film(b){const f=$('#bp'),B=$('.bild',f);
@@ -441,10 +447,10 @@ function openGross(){const g=$('#gross'),src=$('#bp').dataset.poster;if(!src)ret
   for(const n of ['pointerup','pointercancel'])g.addEventListener(n,e=>Z.p.delete(e.pointerId));}
 
 // ------------------------------------------------------------------ Leisten: oben der Ort (immer sichtbar), unten schmal die Werkzeuge
-const up=r=>r.geb?(r.st?'#/orte/gebiet/'+r.geb:'#/orte'):r.reise?(r.st?'#/orte/reise/'+r.reise:'#/orte'):r.z?(r.id!==undefined&&r.z!=='zeit'?'#/'+r.z:'#/'):r.lv===6?url.les(r.b,r.c,r.v):r.lv===4?'#/'+r.b:r.lv===3?'#/g/'+groupOf(r.b).id:r.lv===2?'#/t/'+GROUP[r.g].testament:r.lv===1?'#/':'';
+const up=r=>r.bau?'#/orte':r.geb?(r.st?'#/orte/gebiet/'+r.geb:'#/orte'):r.reise?(r.st?'#/orte/reise/'+r.reise:'#/orte'):r.z?(r.id!==undefined&&r.z!=='zeit'?'#/'+r.z:'#/'):r.lv===6?url.les(r.b,r.c,r.v):r.lv===4?'#/'+r.b:r.lv===3?'#/g/'+groupOf(r.b).id:r.lv===2?'#/t/'+GROUP[r.g].testament:r.lv===1?'#/':'';
 const ZN={menschen:'Menschen',orte:'Orte',zeit:'Zeit',arbeit:'So arbeiten wir'};
 const PAKET={arbeit:'w/arbeit'};
-function ort(r){return r.z==='arbeit'&&r.id?r.id==='quellen'?'Quellen und Rechte':((PACK['w/arbeit']||{p:{}}).p[r.id]||{n:ZN.arbeit}).n:r.z?(r.z==='menschen'&&r.id&&welt()?mensch(r.id).n:r.reise&&welt()?reise(r.reise).n:r.geb&&welt()?gebiet(r.geb).n:r.z==='orte'&&r.id!==undefined&&welt()?welt().o.orte[r.id][0]:ZN[r.z]):r.lv===0?'Die Bibel':r.lv===1?TEST[r.t].de:r.lv===2?GROUP[r.g].de:r.lv===3?BOOK[r.b].de:`${BOOK[r.b].de} ${r.lv===4?r.c:r.c+','+r.v}`;}
+function ort(r){return r.z==='arbeit'&&r.id?r.id==='quellen'?'Quellen und Rechte':((PACK['w/arbeit']||{p:{}}).p[r.id]||{n:ZN.arbeit}).n:r.z?(r.z==='menschen'&&r.id&&welt()?mensch(r.id).n:r.reise&&welt()?reise(r.reise).n:r.bau&&welt()?bau(r.bau).n:r.geb&&welt()?gebiet(r.geb).n:r.z==='orte'&&r.id!==undefined&&welt()?welt().o.orte[r.id][0]:ZN[r.z]):r.lv===0?'Die Bibel':r.lv===1?TEST[r.t].de:r.lv===2?GROUP[r.g].de:r.lv===3?BOOK[r.b].de:`${BOOK[r.b].de} ${r.lv===4?r.c:r.c+','+r.v}`;}
 // Ziel jeder Ebene: hinauf das, was über dir liegt; hinunter dorthin, wo du zuletzt gelesen hast, sonst an den Anfang
 const EN=['Bibel','Testament','Buchgruppe','Buch','Kapitel','','Vers'];   // 5 war der Abschnitt; er gehört jetzt zum Lesen (Aufbau im Kontext)
 function stufen(r){
@@ -495,7 +501,7 @@ function drawAa(){const s=(k,l,u='')=>`<label><span>${l}${u?`<small>${u}</small>
     wahl=(l,n)=>{const V=stimmen(l);return V.length?`<div class="z">${n}<button class="ib" data-probe="${l}" aria-label="Probe hören: ${n}">${IC.ton}</button></div>${wahlHtml('st-'+l,n,[['',[['','Automatisch'],...V.map(v=>[v.name,v.name.replace(/\s*\(.*\)$/,'')])]]],SET.stimme[l]||'')}`:`<p class="leise">${n}: Auf diesem Gerät ist keine passende Stimme installiert.</p>`;},
     auf=(id,t,b)=>`<details class="bl" data-e="${id}"${EINST.has(id)?' open':''}><summary>${t}</summary>${b}</details>`;
   $('#aa').innerHTML=`<div class="tkopf"><h2 tabindex="-1" autofocus>Einstellungen</h2><button class="ib" data-do="aazu" aria-label="Schliessen">${IC.zu}</button></div>`+
-    z('Lesetext',ein('spr',[['de','Hochdeutsch'],['gsw','Züritüütsch']]))+(SET.spr==='gsw'?'<p class="leise">Eigene Übersetzung aus dem Urtext, noch nicht von Muttersprachigen geprüft. Karte, Menschen und Zeit sind hochdeutsch. <a href="#/arbeit/MUNDART">So übersetzen wir Mundart</a></p>':'')+
+    z('Lesetext',ein('spr',SPRACHEN))+(SET.spr==='gsw'?'<p class="leise">Eigene Übersetzung aus dem Urtext, noch nicht von Muttersprachigen geprüft. Karte, Menschen und Zeit sind hochdeutsch. <a href="#/arbeit/MUNDART">So übersetzen wir Mundart</a></p>':'')+
     z('Hell oder dunkel',`<span class="seg">${seg('theme','','Auto')}${seg('theme','light','Hell')}${seg('theme','dark','Dunkel')}</span>`)+
     z('Schriftgrösse',`<span class="seg">${[[.88,'klein'],[1,'normal'],[1.15,'gross'],[1.35,'riesig']].map(([v,l],i)=>`<button data-fs="${v}" aria-pressed="${SET.fs===v}" aria-label="Schrift ${l}" style="font-size:${13+i*3}px">A</button>`).join('')}</span>`)+
     z('Schriftart',`<span class="sas">${ein('sa',[['serif','Mit Serifen'],['sans','Ohne Serifen']])}</span>`)+
@@ -566,11 +572,12 @@ let zug=0,RT='';   // RT: im Stammbaum hinauf, hinunter oder zur Seite
 const zeitHin=(id,sofort)=>{const e=$('#z-'+id);if(e)scrollTo({top:e.getBoundingClientRect().top+scrollY-120,behavior:sofort?'auto':'smooth'});};
 async function show(first){
   const my=++zug,r=parse(location.hash),old=cur,uebers=sprungText(old,location.hash);if($('#nav').open)$('#nav').close();clearTimeout(hashT);
-  if(r.lv>3&&!(PACK['b/'+r.b]&&PACK[SL+r.b]&&PACK['z/'+r.b])){if(old.b!==r.b||first)$('#main').innerHTML='<p class="tief leise">Text wird geladen …</p>',FLOW='';try{await loadBook(r.b);}catch(e){if(my===zug)$('#main').innerHTML='<p class="tief">Der Text lässt sich gerade nicht laden. <button class="kn2" onclick="location.reload()">Nochmals versuchen</button></p>';return;}if(my!==zug)return;}
+  if(r.lv>3&&!(PACK['b/'+r.b]&&PACK[SL+r.b]&&PACK['z/'+r.b])){if(old.b!==r.b||first)$('#main').innerHTML=ladeBuch('Text'),FLOW='';try{await loadBook(r.b);}catch(e){if(my===zug)$('#main').innerHTML='<p class="tief">Der Text lässt sich gerade nicht laden. <button class="kn2" onclick="location.reload()">Nochmals versuchen</button></p>';return;}if(my!==zug)return;}
   if(r.z==='menschen'&&['alle','frauen'].includes(r.id)){r.alle=r.id;r.id=undefined;}
-  if(r.z){if(!welt()||r.z==='arbeit'&&!PACK['w/arbeit']){if(old===cur)$('#main').innerHTML='<p class="tief leise">Wird geladen …</p>';try{await Promise.all([load('w/welt'),r.z==='arbeit'&&load('w/arbeit')]);}catch(e){if(my===zug)$('#main').innerHTML='<p class="tief">Das lässt sich gerade nicht laden. <button class="kn2" onclick="location.reload()">Nochmals versuchen</button></p>';return;}if(my!==zug)return;}
-    if(r.z==='menschen'&&!welt().p[r.id]||r.z==='orte'&&r.id!==undefined&&!welt().o.orte[r.id]||r.z==='zeit'&&!epoche(r.id))r.id=undefined;if(r.reise&&!reise(r.reise))r.reise=undefined;if(r.geb&&!gebiet(r.geb))r.geb=undefined;
-    if(!first&&old.z===r.z&&r.z==='orte'&&$('#karte')){cur=r;karteStand(r);chrome();document.title=`${ort(r)} · Atmo Bible`;return;}
+  if(r.z){if(!welt()||r.z==='arbeit'&&!PACK['w/arbeit']){if(old===cur)$('#main').innerHTML=ladeBuch('Seite');try{await Promise.all([load('w/welt'),r.z==='arbeit'&&load('w/arbeit')]);}catch(e){if(my===zug)$('#main').innerHTML='<p class="tief">Das lässt sich gerade nicht laden. <button class="kn2" onclick="location.reload()">Nochmals versuchen</button></p>';return;}if(my!==zug)return;}
+    if(r.z==='menschen'&&!welt().p[r.id]||r.z==='orte'&&r.id!==undefined&&!welt().o.orte[r.id]||r.z==='zeit'&&!epoche(r.id))r.id=undefined;if(r.reise&&!reise(r.reise))r.reise=undefined;if(r.geb&&!gebiet(r.geb))r.geb=undefined;if(r.bau&&!bau(r.bau))r.bau=undefined;
+    if(!first&&old.z===r.z&&r.z==='orte'&&r.bau&&old.bau){const y=scrollY;cur=r;drawSeite();chrome();scrollTo(0,r.bau===old.bau?y:0);document.title=`${ort(r)} · Atmo Bible`;return;}
+    if(!first&&old.z===r.z&&r.z==='orte'&&!r.bau&&$('#karte')){cur=r;karteStand(r);chrome();document.title=`${ort(r)} · Atmo Bible`;return;}
     if(!first&&old.z===r.z&&r.z==='menschen'&&!r.alle&&$('.reise')){cur=r;if(r.id)personHin(r.id);else TU.gpzu();chrome();document.title=`${ort(r)} · Atmo Bible`;return;}
     if(!first&&old.z===r.z&&r.z==='zeit'){cur=r;$$('[data-ep]').forEach(a=>a.dataset.ep===r.id?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));zeitHin(r.id);return;}}
   if(old.lv===4&&r.lv===4&&FLOW===r.b){clearSel();cur={...r};jump(r.c,r.v);if(RA.an&&RA.b!==r.b)raStop();return;}
@@ -619,6 +626,7 @@ document.addEventListener('mousedown',e=>{if(e.target.closest('.stifte'))e.preve
 document.addEventListener('click',e=>{const t=e.target,q=s=>t.closest(s);let x;
   if(t.tagName==='DIALOG'&&t.id!=='gross'){t.close();return;}
   if(x=q('[data-do]')){TU[x.dataset.do]();return;}
+  if(x=q('[data-fth]')){frauenFilter(x.dataset.fth);return;}
   if(x=q('[data-sf]')){stiftFrage(x.dataset.sf);return;}
   if(x=q('[data-kq]')){QF.k=x.dataset.kq;QF.l='';quellenZeig();return;}if(x=q('[data-lq]')){QF.l=QF.l===x.dataset.lq?'':x.dataset.lq;quellenZeig();return;}
   if(x=q('[data-kopie]')){const t=PACK['w/arbeit'].a[x.dataset.kopie].e;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Text kopiert'),()=>toast('Kopieren geht hier nicht. Markiere den Text von Hand.'));return;}

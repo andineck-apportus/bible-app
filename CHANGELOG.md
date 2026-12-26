@@ -2,6 +2,14 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.2 — 2026-12-27 — Durch die Zeit, Frauen, wichtige Orte und Könige
+
+- Jerusalem, Tempel und Jericho durch die Zeit, mit schematischem Plan je Zeit (Entwurf, fachlich nicht geprüft).
+- Gebiete: wichtige Orte, Könige mit Regierungsdauer und neu Juda nach der Rückkehr (Entwurf, fachlich nicht geprüft).
+- Frauen nach Zeit und Thema mit ihrer Familie; vor jedem Namen das Zeichen für Mann oder Frau.
+- Keine Rahmen ohne Bedeutung; beim Warten blättert eine Bibel.
+- Startseite: offen für weitere Sprachen und Dialekte, freie Verwendung in eigenen Apps und Projekten.
+
 ## v1.1 — 2026-12-27 — Gebiete, Massstab, Stifte mit Bedeutung
 
 - Karte: Massstab, neue Farben im Dunkeln, gewählter Ort deutlich, Gebiete zu fünf Zeiten (Entwurf, fachlich nicht geprüft).

@@ -211,7 +211,7 @@ JOS = {"Juda": ["15.21-62"], "Simeon": ["19.2-8"], "Benjamin": ["18.21-28"], "Se
        "Dan": ["19.41-46"], "Ruben": ["13.16-20"], "Gad": ["13.25-27"], "Manasse im Osten": ["13.30-31"], "Efraim": ["16.1-8"], "Manasse": ["17.7-11"]}
 
 
-def gebiete(O, epochen):
+def gebiete(O, epochen, P_):
     """app/lesefluss/welt/gebiete.txt: Flächen je Zeit aus gemeinsamen Eckpunkten. Geprüft wird, dass die genannten Orte darin liegen; bei den
     Stämmen jeder sicher bestimmte Ort aus Josua 13–19 (höchstens 4 km daneben). Was Josua zwei Stämmen zuteilt oder als Grenzort nennt, zählt für beide."""
     P, out, ort = {}, [], collections.defaultdict(list)
@@ -246,7 +246,23 @@ def gebiete(O, epochen):
         if z[0] == "@":
             k, n, kurz, e, ref, t, u = z[1:].split("|")
             assert e in epochen, z
-            out.append({"id": k, "n": n, "k": kurz, "e": e, "r": ref, "t": t, "u": u, "g": []})
+            out.append({"id": k, "n": n, "k": kurz, "e": e, "r": ref, "t": t, "u": u, "g": [], "o": [], "kg": []})
+            continue
+        if z[0] == "*":
+            art, x, ref, t = z[1:].split("|")
+            name, _, nr = x.partition("#")
+            i = [j for j, o in enumerate(O["orte"]) if o[0] == name][int(nr or 0)]
+            bc, v = ref.rstrip("~").rsplit(".", 1)
+            assert art in ("haupt", "heilig", "zuflucht", "prophet", "kampf", "bau", "jesus"), z
+            assert nr or len(ort[name]) == 1, f"gebiete.txt: {name} gibt es {len(ort[name])}-mal"
+            assert ref[-1] == "~" or [int(v), i] in [list(q) for q in O["verse"].get(bc, [])], f"gebiete.txt: {ref} nennt {x} nicht"
+            out[-1]["o"].append([i, art, ref.rstrip("~"), t])
+            continue
+        if z[0] == "+":
+            reich, n, pid, ref, dauer, t = z[1:].split("|")
+            assert not pid or pid in P_, f"gebiete.txt: {pid} fehlt in personen.txt"
+            zahl_, _, einheit = dauer.partition(" ")
+            out[-1]["kg"].append([reich, n, pid, ref, dauer, t, int(zahl_) if einheit.startswith("Jahr") else 0])
             continue
         n, farbe, ref, t, ringe, muss, mitte = z.split("|")
         R = [[P[x] for x in r.split(",")] for r in ringe.split(";")]
@@ -282,6 +298,56 @@ def gebiete(O, epochen):
     print("Gebiete:", len(out), "Zeiten,", zahl, "Orte aus Josua geprüft; daneben:", fern)
     assert {f.rsplit(" ", 2)[0] for f in fern} <= erlaubt, fern
     return {"k": kueste, "z": out}
+
+
+def frauen(P):
+    """app/lesefluss/welt/frauen.txt: Themen der Ansicht «Frauen»."""
+    out, da = [], set()
+    for z in (ROOT / "app/lesefluss/welt/frauen.txt").read_text(encoding="utf-8").splitlines():
+        if not z or z[0] == "#":
+            continue
+        k, zeichen, n, t, ids = z.split("|")
+        ids = ids.split(",")
+        assert len(set(ids)) == len(ids) and all(x in P and P[x]["g"] == "w" for x in ids), f"frauen.txt: {k}: {[x for x in ids if x not in P or P[x]['g'] != 'w']}"
+        da |= set(ids)
+        out.append({"id": k, "i": zeichen, "n": n, "t": t, "p": ids})
+    assert not (f := {x for x in P if P[x]["g"] == "w"} - da), f"frauen.txt: ohne Thema: {f}"
+    return out
+
+
+def bauzeit(O):
+    """app/lesefluss/welt/bauzeit.txt: was an einem Ort wann stand, mit schematischem Plan."""
+    out = []
+    zahl = lambda t: [float(x) for x in t.split(",")]
+    for z in (ROOT / "app/lesefluss/welt/bauzeit.txt").read_text(encoding="utf-8").splitlines():
+        if not z or z[0] == "#":
+            continue
+        f = z[1:].split("|")
+        if z[0] == "@":
+            k, n, orte, art, box, t, u = f
+            I = []
+            for x in orte.split(","):
+                name, _, nr = x.partition("#")
+                L = [i for i, o in enumerate(O["orte"]) if o[0] == name]
+                assert nr or len(L) == 1, f"bauzeit.txt: {x}"
+                I.append(L[int(nr or 0)])
+            assert art in ("geo", "ellen")
+            out.append({"id": k, "n": n, "o": I, "geo": int(art == "geo"), "box": zahl(box), "t": t, "u": u, "f": {}, "s": []})
+        elif z[0] == "%":
+            k, n, art, punkte, lage = f
+            assert k not in out[-1]["f"] and art in ("stadt", "heilig", "hof", "wasser", "tal", "mauer", "punkt", "bau"), z
+            out[-1]["f"][k] = [n, art, [zahl(p) for p in punkte.split(" ")], zahl(lage)]
+        else:
+            assert z[0] == "!", z
+            jahr, n, refs, t, formen, box = f
+            F = [re.fullmatch(r"([x+?]*)(\w+)", x).groups() for x in formen.split(",")]
+            assert all(x in out[-1]["f"] for _, x in F), f"bauzeit.txt: {n}: {F}"
+            assert all(re.fullmatch(r"[1-9A-Z]{3}\.\d+\.\d+", r) for r in refs.split(",") if r), z
+            out[-1]["s"].append({"j": jahr, "n": n, "r": [r for r in refs.split(",") if r], "t": t, "f": F, "box": zahl(box) if box else None})
+    for b in out:
+        benutzt = {x for s in b["s"] for _, x in s["f"]}
+        assert benutzt == set(b["f"]), f"bauzeit.txt: {b['id']}: nie gezeigt {set(b['f']) - benutzt}"
+    return out
 
 
 def zeugen(b):
@@ -421,14 +487,14 @@ def baue(d):
         groesse[b] = schreib(b, {"p": vers[b], "q": zg, "e": {r: t for r, t in zusatz.items() if r[:3] == b}, "x": fremd, "b": [kurz(x) for x in ueber if x.get("book") == b or x["scope"] == "testament" and x["testament"] == nt]})
     hg = {x["topic"]: kurz(x) for b in buecher for x in pak[b]["bg"]} | {x["topic"]: kurz(x) for x in ueber}
     ot, oh = ortstexte(O, hg)
-    karte, R, G = grundkarte(O), reisen(O, P, {e["id"] for e in zeit}), gebiete(O, {e["id"] for e in zeit})
+    karte, R, G = grundkarte(O), reisen(O, P, {e["id"] for e in zeit}), gebiete(O, {e["id"] for e in zeit}, P)
     # Buch-Hintergrund für alle 66 Bücher auf der Seite des Buchs
     alle = {}
     for x in ueber:
         if x.get("book"):
             alle.setdefault(x["book"], []).append(kurz(x))
     schreib("buecher", alle)
-    g = schreib("welt", {"p": P, "z": zeit, "r": R, "g": G, "o": {k: O[k] for k in ("orte", "verse", "namen")} | karte
+    g = schreib("welt", {"p": P, "z": zeit, "r": R, "g": G, "fr": frauen(P), "bz": bauzeit(O), "o": {k: O[k] for k in ("orte", "verse", "namen")} | karte
                          | {"heute": heutige(O["orte"], karte), "t": ot, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
     print(f"PASS: Welt: {len(P)} Menschen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte ({len(ot)} mit Text, {len(oh)} mit Hintergrund), {len(zeit)} Epochen, {len(R)} Reisen mit {sum(len(r['s']) for r in R)} Stationen, {g // 1000} kB; "
           f"Hintergrund aus Parallelstellen: {sum(1 for s in teile if nach[s])} Abschnitte verknüpft")
