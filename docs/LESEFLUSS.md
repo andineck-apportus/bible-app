@@ -11,27 +11,56 @@ gross, Bild als Übersicht und Film gleich dort. Keine alten Bilder auf Abschnit
 Vers für Vers lesen, Unterschiede der Lesarten direkt beim Vers. Kontext immer auf derselben Seite. Eigene Farben und Notizen
 anstelle des Kontexts.
 
+Zweite Rückmeldung (2026-12-26, zusammengefasst): Blatt auch klein ziehbar; mit einem Tipp in den Vers, auch wenn mehrere gewählt
+sind; mehr Kontext fürs Studium (Geschichte, Querverweise, Menschen, Orte, Stammbaum); leere Reiter ausgrauen; auf der obersten
+Ebene zusätzliche Zugänge, die Übersicht bleibt; die Ebenen-Anzeige nochmals ausprobieren.
+
 ## Regeln der Oberfläche
 
 1. **Der Text steht links, der Kontext immer rechts.** Man liest von links; beim Öffnen des Kontexts bleibt die Lesestelle stehen.
    Ab 820 px zwei Spalten (Desktop, Tablet). Schmal eine Spalte: der Kontext ist auf jeder
    Leseebene dasselbe Blatt von unten (Rückmeldung Andi Neck 2026-12-26). Es beginnt zu, geht mit «Kontext» oder «Notizen» in der
-   Leiste unten auf, lässt sich am Griff gross und klein ziehen und schliesst durch Herunterziehen, Kreuz oder denselben Knopf. Die
+   Leiste unten auf und hat drei Stufen: gross, halb, klein (nur Griff und Reiter). Noch weiter herunterziehen, Kreuz oder derselbe
+   Knopf schliessen es; ein Reiter hebt es aus «klein» wieder auf «halb». Die
    Leiste unten bleibt dabei sichtbar; in Abschnitt und Vers weicht sie auch beim Scrollen nicht. Offen bleibt es beim Blättern.
 2. **Lesen heisst: nur der Text.** Ein Buch ist ein durchgehender Strom. Merkbild, Hintergrund und Zeichen für Lesarten erscheinen
    erst mit «Kontext». Eigene Markierungen bleiben sichtbar und lassen sich unter «Aa» ausblenden, ebenso Verszahlen und Zwischentitel.
 3. **Der Ort steht immer oben** und öffnet den Navigator (Buch, Kapitel, Abschnitt, Suche). Auch beim Lesen.
-4. **Eintauchen durch Antippen:** Zwischentitel → Abschnitt, Vers → «In den Vers eintauchen». Der Pfeil nach oben führt zur selben Stelle zurück.
+4. **Eintauchen mit einem Tipp:** Zwischentitel → Abschnitt, Vers → Vers. Der Pfeil nach oben führt zur selben Stelle zurück, auch
+   ins Lesen. Markiert wird über die Verszahl, durch Auswählen von Text oder bei offenen Notizen; sind Verse gewählt, wählt ein Tipp
+   weitere dazu, und «In … eintauchen» bleibt möglich (erster gewählter Vers).
 5. **BibleProject über die ganze Breite**, auf Buch und Testament. Der Film-Knopf ist ohne Scrollen sichtbar; der Film läuft an der
    Stelle des Bildes. Das Bild lässt sich vergrössern. Unverändert und mit Hinweis ([LIZENZEN.md](../LIZENZEN.md)).
 6. **Keine gemalten Bilder auf Kapitel, Abschnitt und Vers.** Der Abschnitt zeigt sein Merkbild aus der Kernanalyse.
 7. **Lesarten beim Vers:** beide Fassungen untereinander, das Abweichende hervorgehoben, dazu die Zahl der gedruckten Ausgaben. Kleine
    Unterschiede sind zugeklappt. Die Zahl meint Ausgaben, nicht Handschriften, und das steht dabei. Fehlt ein Vers in der
    Grundausgabe ganz (z. B. [[MRK.7.16]]), steht im Text «[–]», und der Vers sagt, welche Ausgaben ihn haben.
-8. **Stifte:** acht Farben mit eigenem Namen, fünf davon zu Beginn aktiv. Markiert werden ganze Verse (antippen) oder einzelne Worte
+8. **Stifte:** acht Farben mit eigenem Namen, fünf davon zu Beginn aktiv. Markiert werden ganze Verse (Verszahl antippen) oder einzelne Worte
    (Text auswählen). Breit stehen die Stifte direkt an der gewählten Stelle, schmal unten beim Daumen. Derselbe Stift nochmals nimmt die Farbe weg. Notizen stehen rechts anstelle des Aufbaus.
 
+9. **Reiter im Kontext:** Aufbau (Abschnitt) bzw. Urtext (Vers) · Damals · Verweise · Verstehen · Notizen, immer in dieser Folge.
+   Hat ein Reiter an der Stelle keinen Inhalt, ist er ausgegraut statt leer.
+10. **Damals:** zuerst das Nächste, dann das Allgemeine: Hintergrund zur Stelle (auch aus der Parallelstelle, so bezeichnet), die
+    Zeit (was geschah, wie man lebte, was unsicher ist), Menschen, Orte mit Karte, Hintergrund zum Buch. Nennt der Abschnitt niemanden
+    beim Namen, stehen Menschen und Orte des Kapitels da, so bezeichnet.
+11. **Verweise:** Parallelen und Zitate, dann Querverweise nach Stimmen, mit Text zum Mitlesen. Die eigene Stelle und Überschneidungen
+    fallen weg. Stellen ohne Bibeltext in der App stehen separat und sind nicht verlinkt.
+12. **Drei weitere Zugänge** unter den Testamenten: Menschen (Stammbaum, hinauf zu den Eltern, hinunter zu den Kindern, seitwärts zu
+    den Geschwistern; die Linie zu Jesus ist markiert), Orte (Karte, nach Buch filterbar), Zeit (elf Epochen). Alle drei sind
+    untereinander und mit dem Text verlinkt; die Suche findet auch Menschen und Orte.
+13. **Ebenen-Anzeige:** sieben Stücke am unteren Rand der Leiste, von der Bibel bis zum Vers. Probe; unter «Aa» abschaltbar.
+
+## Inhalte zu Menschen und Zeit
+
+`app/lesefluss/welt/personen.txt` (293 Menschen und Familien) und `app/lesefluss/welt/zeit.json` (elf Epochen) sind eigene Entwürfe,
+fachlich nicht geprüft. `scripts/lesefluss_welt.py` prüft beim Bauen nur die Form und die Geschlechtsregister in [[MAT.1.1-17]],
+[[LUK.3.23-38]] und [[RUT.4.18-22]] gegen den eigenen Lesetext, nicht die übrigen Verwandtschaften und nicht die Jahreszahlen.
+Die Linie folgt Matthäus; wo Lukas abweicht, steht es dabei.
+
 ## Grenzen
+
+- Der Stammbaum ist eine Auswahl, kein vollständiges Verzeichnis. «Keine Kinder genannt» meint diese Auswahl.
+- Bibeltext gibt es erst für zwölf Bücher; darum bleiben viele Querverweise ins Alte Testament ohne Text.
 
 - Markierungen und Notizen liegen nur im Browser des Geräts (localStorage). Mitnehmen geht mit einer Datei («Sichern»). Ein Abgleich
   zwischen Geräten bräuchte ein Konto oder einen Dienst; das ist nicht entschieden.

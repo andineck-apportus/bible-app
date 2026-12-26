@@ -1,0 +1,205 @@
+#!/usr/bin/env python3
+"""Menschen, Orte und Zeit für die Probe «Lesefluss»: baut w/welt.json.gz und w/<BUCH>.json.gz nach build/bible (aufgerufen von
+scripts/build_lesefluss.py). Quellen: app/lesefluss/welt/ (Personen, Familien, Epochentexte: Entwurf, fachlich ungeprüft),
+Bildlexikon (Beschreibungen), scripts/authoring/zugaenge_daten.json (Epochen), build/zoom-daten.json (Orte: OpenBible.info CC BY 4.0,
+Karte: Natural Earth), Pakete b/… und l/de/… (Eigennamen im Urtext, Hintergrund, Parallelstellen).
+Der Stammbaum wird gegen den eigenen Bibeltext geprüft: Mt 1,2–16, Lk 3,23–38 und Rut 4,18–22 müssen Namen für Namen aufgehen.
+"""
+import collections
+import gzip
+import json
+import pathlib
+import re
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+BAU = ROOT / "build/bible"
+# In einzelnen Büchern (Johannes) haben Eigennamen im Paket keine STEP-Kennung; dort gilt die griechische Grundform.
+LEMMA = {"Ναθαναήλ": "natanael", "Νικόδημος": "nikodemus", "Μάλχος": "malchus", "Κηφᾶς": "petrus", "Δίδυμος": "thomas"}
+# Hebräische Bücher: Namen im übersetzten Text. Nur eindeutige Personennamen (Juda ist in Rut meist das Land).
+AT_NAMEN = {"RUT": "rut noomi orpa boas elimelech machlon kiljon obed isai david perez tamar rahel lea hezron ram amminadab nachschon salmon",
+            "JON": "jona", "OBA": "obadja"}
+# Abweichende Namensformen im Text der Geschlechtsregister
+FORM = {"noah": "Noach", "asa": "Asaf", "amon": "Amos", "jojachin": "Jechonja", "obed": "Jobel|Obed", "salmon": "Salmon|Salma|Sala"}
+
+
+def lies(p):
+    return json.loads(gzip.open(p).read())
+
+
+def schreib(name, d):
+    p = BAU / "w" / f"{name}.json.gz"
+    p.parent.mkdir(exist_ok=True)
+    p.write_bytes(gzip.compress(json.dumps(d, ensure_ascii=False, separators=(",", ":")).encode(), 9, mtime=0))
+    return p.stat().st_size
+
+
+def personen(lexikon, ortnr, epochen):
+    P, kennung = {}, collections.defaultdict(list)
+
+    def merke(pid, feld):
+        for k in filter(None, feld.split(",")):
+            code, _, ref = k.partition("@")
+            kennung[code].append((ref, pid))
+    zeilen = (ROOT / "app/lesefluss/welt/personen.txt").read_text(encoding="utf-8").splitlines()
+    for z in zeilen:
+        if not z or z[0] in "#@":
+            continue
+        pid, name, g, vater, mutter, partner, ep, ort, fig, step, ref, text = z.split("|")
+        assert pid not in P, f"doppelt: {pid}"
+        assert not ep or ep in epochen, f"{pid}: Epoche {ep}"
+        assert not ort or ort in ortnr, f"{pid}: Ort {ort}"
+        assert not fig or fig in lexikon, f"{pid}: Bildlexikon {fig}"
+        assert text or fig, f"{pid}: ohne Beschreibung"
+        q = partner.split(",") if partner else []
+        P[pid] = {"n": name, "g": g, "v": [x.partition(":")[::2] for x in vater.split(";") if x], "m": mutter, "e": ep,
+                  "o": ortnr.get(ort, -1), "r": ref, "t": text or lexikon[fig],
+                  "p": [x for x in q if x[0] != "~"], "s": [x[1:] for x in q if x[0] == "~"]}
+        merke(pid, step)
+    for z in zeilen:
+        if not z.startswith("@Lk "):
+            continue
+        davor = None
+        for glied in z[4:].split(";"):
+            pid, name, *step = glied.split()
+            if name != "=":
+                ep = "zwei" if "neri" not in P else "zwischen"
+                P[pid] = {"n": name, "g": "m", "v": [(davor, "")], "m": "", "e": ep, "o": -1, "r": "LUK.3.23-LUK.3.31",
+                          "t": "Nur im Stammbaum bei Lukas genannt.", "p": [], "s": []}
+                merke(pid, step[0])
+            davor = pid
+    for pid, p in P.items():
+        p["v"] = [list(x) for x in p["v"]]
+        for x in [v[0] for v in p["v"]] + [p["m"]] * bool(p["m"]) + p["p"] + p["s"]:
+            assert x in P, f"{pid}: {x} fehlt"
+    for pid, p in P.items():   # Paare in beide Richtungen; gemeinsame Kinder machen ein Paar
+        for x in list(p["p"]):
+            if pid not in P[x]["p"]:
+                P[x]["p"].append(pid)
+        if p["m"]:
+            for v, _ in p["v"]:
+                if p["m"] not in P[v]["p"]:
+                    P[v]["p"].append(p["m"])
+                if v not in P[p["m"]]["p"]:
+                    P[p["m"]]["p"].append(v)
+
+    def ahnen(pid, weg=()):
+        assert pid not in weg, f"Kreis im Stammbaum: {weg}"
+        return {pid}.union(*(ahnen(v, (*weg, pid)) for v, _ in P[pid]["v"]), *([ahnen(P[pid]["m"], (*weg, pid))] if P[pid]["m"] else []))
+    for pid in P:
+        ahnen(pid)
+    return P, kennung
+
+
+def pruefe_linien(P, text):
+    """Geht die Namen der Geschlechtsregister im eigenen Bibeltext durch und vergleicht sie mit dem Stammbaum."""
+    form = lambda pid: FORM.get(pid, P[pid]["n"].split(" (")[0]).split("|")
+
+    def kette(von, bis, linie):
+        out = [bis]
+        while out[-1] != von:
+            v = P[out[-1]]["v"]
+            out.append(next((x for x, q in v if q == linie), v[0][0]))
+        return out[::-1]
+    mt = " ".join(text["MAT"][f"MAT.1.{v}"] for v in range(2, 17))
+    mt = re.sub(r"aber zeugte (\w+) ", r"\1 zeugte ", mt)   # «Nach der Wegführung aber zeugte Jechonja Schealtiël»
+    paare = re.findall(r"(\w+) zeugte (?:den König )?(\w+)", mt)
+    soll = [a for a, _ in paare] + [paare[-1][1]]
+    k = [x for x in kette("abraham", "josef2", "Mt") if x not in ("ahasja", "joasch", "amazja", "jojakim")]   # lässt Matthäus aus
+    assert len(k) == len(soll) and all(s in form(x) for s, x in zip(soll, k)), f"Mt 1 weicht ab: {[(s, x) for s, x in zip(soll, k) if s not in form(x)]}"
+    lk = re.findall(r"des (\w+)", " ".join(text["LUK"][f"LUK.3.{v}"] for v in range(23, 39)))[::-1]
+    soll = [n for n in lk if n not in ("Kainam", "Arni")]
+    k = kette("adam", "josef2", "Lk")
+    f = lambda x: form(x) + (["Admin"] if x == "ram" else [])
+    assert len(k) == len(soll) and all(s in f(x) for s, x in zip(soll, k)), f"Lk 3 weicht ab: {[(s, x) for s, x in zip(soll, k) if s not in f(x)]} {len(k)} {len(soll)}"
+    rut = re.findall(r"(\w+) zeugte", " ".join(text["RUT"][f"RUT.4.{v}"] for v in range(18, 23)))
+    assert all(s in form(x) for s, x in zip(rut, kette("perez", "isai", ""))), "Rut 4 weicht ab"
+    return len(paare) + 1, len(lk)
+
+
+def baue(d):
+    lex = {}
+    for p in (ROOT / "data/illustrations/lexicon").glob("FIG-*.json"):
+        x = json.loads(p.read_text(encoding="utf-8"))
+        if x.get("kind") in ("person", "divine"):
+            lex[p.stem[4:]] = x.get("identity_de") or ""
+    O = d["orte"]
+    ortnr = {}
+    for i, o in enumerate(O["orte"]):
+        ortnr.setdefault(o[0], i)
+    zug = json.loads((ROOT / "scripts/authoring/zugaenge_daten.json").read_text(encoding="utf-8"))["zeit"]
+    texte = json.loads((ROOT / "app/lesefluss/welt/zeit.json").read_text(encoding="utf-8"))
+    zeit = [{"id": e["id"], "n": e["de"], "von": e.get("von"), "bis": e.get("bis"), "b": e["b"], **texte[e["id"]],
+             "ev": [[x["jahr"], x["de"]] for x in zug["ereignisse"] if x["nach"] == e["id"]]} for e in zug["folge"] + zug["epochen"]]
+    P, kennung = personen(lex, ortnr, {e["id"] for e in zeit})
+    buecher = sorted({u["range"][:3] for u in d["sections"]})
+    pak = {b: lies(BAU / f"b/{b}.json.gz") for b in buecher}
+    text = {b: lies(BAU / f"l/de/{b}.json.gz")["layer"]["text"] for b in buecher}
+    mt, lk = pruefe_linien(P, text)
+    vers = {b: collections.defaultdict(list) for b in buecher}
+    for b in buecher:
+        if b in AT_NAMEN:
+            for ref, t in text[b].items():
+                for pid in AT_NAMEN[b].split():
+                    if any(re.search(rf"\b{n}s?\b", t) for n in FORM.get(pid, P[pid]["n"]).split("|")):
+                        vers[b][ref].append(pid)
+            continue
+        for w in pak[b]["words"]:
+            code = ((w.get("lx") or {}).get("t") or "").removeprefix("TG")
+            treffer = [pid for r, pid in kennung.get(code, []) if not r or r == w["ref"]]
+            if not treffer and (w.get("mac") or {}).get("lemma") in LEMMA and (w["mac"].get("subtype") == "proper"):
+                treffer = [LEMMA[w["mac"]["lemma"]]]
+            for pid in treffer:
+                if pid not in vers[b][w["ref"]]:
+                    vers[b][w["ref"]].append(pid)
+    for b in buecher:
+        for ref, ids in vers[b].items():
+            for pid in ids:
+                k = P[pid].setdefault("k", {}).setdefault(b, [0, []])
+                k[0] += 1
+                if len(k[1]) < 6:
+                    k[1].append(ref)
+    # Hintergrund aus der Parallelstelle: steht dort mehr als hier, zeigt ihn der Kontext mit Herkunft
+    teile = {p["id"]: p for u in d["sections"] for p in (u["parts"] or [u])}
+    nach = collections.defaultdict(set)
+    ids = {}
+    for u in d["sections"]:
+        ids[u["range"]] = [p["id"] for p in (u["parts"] or [u])]
+        ids[u["id"]] = ids[u["range"]]
+        for p in u["parts"]:
+            ids[p["range"]] = ids[p["id"]] = [p["id"]]
+    for b in buecher:
+        for r in pak[b]["relations"]:
+            if r["kind"] in ("parallel_passage", "same_event"):
+                for x in ids.get(r["from"], []):
+                    for y in ids.get(r["to"], []):
+                        nach[x].add(y)
+                        nach[y].add(x)
+    zahl = lambda r: [tuple(map(int, y.split(".")[1:])) for y in (r.split("-") if "-" in r else (r, r))]
+
+    def gilt(x, s):   # der Hintergrund trifft Verse dieses Abschnitts
+        c, (a, z) = int(x["chapter"].split(".")[1]), zahl(teile[s]["range"])
+        return x["chapter"][:3] == teile[s]["range"][:3] and not x.get("wide") and (c, x["from"]) <= z and (c, x["to"]) >= a
+    bg = {s: [x for x in pak[teile[s]["range"][:3]]["bg"] if x.get("chapter") and gilt(x, s)] for s in teile}
+    ueber = lies(BAU / "b/_overview.json.gz")["bg"]
+    kurz = lambda x: {k: x[k] for k in ("topic", "text", "uncertain", "sources") if x.get(k)}
+    groesse = {}
+    for b in buecher:
+        fremd = {}
+        for s in teile:
+            if teile[s]["range"][:3] != b:
+                continue
+            eigen = {x["topic"] for x in bg[s]}
+            q = [{**kurz(x), "aus": teile[y]["range"]} for y in sorted(nach[s]) for x in bg[y] if x["topic"] not in eigen]
+            if q:
+                fremd[s] = q[:8]
+        nt = next(g["testament"] for g in d["nav"]["groups"] if b in g["books"])
+        groesse[b] = schreib(b, {"p": vers[b], "x": fremd, "b": [kurz(x) for x in ueber if x.get("book") == b or x["scope"] == "testament" and x["testament"] == nt]})
+    # Buch-Hintergrund für alle 66 Bücher auf der Seite des Buchs
+    alle = {}
+    for x in ueber:
+        if x.get("book"):
+            alle.setdefault(x["book"], []).append(kurz(x))
+    schreib("buecher", alle)
+    g = schreib("welt", {"p": P, "z": zeit, "o": {k: O[k] for k in ("svg", "w", "h", "lon0", "la1", "s", "kx", "orte", "verse", "namen")}})
+    print(f"PASS: Welt: {len(P)} Menschen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte, {len(zeit)} Epochen, {g // 1000} kB; "
+          f"Hintergrund aus Parallelstellen: {sum(1 for s in teile if nach[s])} Abschnitte verknüpft")
