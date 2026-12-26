@@ -1,5 +1,5 @@
 # Vorschau eines Feature-Branchs veröffentlichen (Cloudflare Pages, Projekt «atmo-bible-feature»):
-# https://atmo-bible-feature.pages.dev/ (App) und https://atmo-bible-feature.pages.dev/zoom.html (Ebenen-Zoom).
+# https://atmo-bible-feature.pages.dev/ (App), /zoom.html (Ebenen-Zoom) und /lesen.html (Lesefluss).
 # Entscheid Andi Neck 2026-12-09: Der Feature-Branch wird wie main automatisch veröffentlicht, damit Einbettungen (Videos,
 # Poster) sichtbar sind, die die Artefakt-Vorschau nicht zulässt. Gebaut wird ohne die langen Tests von deploy.yml; die laufen
 # vor dem Push in der Sitzung. Berührt main und https://atmo-bible.pages.dev/ nicht.
@@ -8,7 +8,7 @@ name: deploy-feature
 
 on:
   push:
-    branches: [ui-zoom-eintauchen]
+    branches: [ui-zoom-eintauchen, ui-zoom-lesefluss]
   workflow_dispatch:
 
 permissions:
@@ -44,6 +44,7 @@ jobs:
           pip install -q pillow
           python3 scripts/build_bible.py | tail -1
           python3 scripts/build_zoom.py | tail -2
+          if [ -f scripts/build_lesefluss.py ]; then python3 scripts/build_lesefluss.py; fi
           echo "${GITHUB_REF_NAME} ${GITHUB_SHA}" > build/bible/stand.txt
       - name: Pages-Projekt anlegen (nur beim ersten Mal)
         env:
