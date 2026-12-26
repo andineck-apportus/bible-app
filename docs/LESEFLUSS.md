@@ -76,8 +76,22 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     wessen Kinder es sind. In den schmalen Spuren sind sie als «Geschwister» angeschrieben. Halbgeschwister nennen ihre Mutter.
 21. **Frauen gehören dazu:** auf der Karte ihres Mannes, wenn ein Kind oder die Ehe genannt ist, die Mutter in der Linie zuerst; dazu eine
     eigene Ansicht `#/menschen/frauen`. Eine Schwester wird beim Kürzen der Geschwister nie weggelassen.
+22. **BibleProject in der nächstliegenden Sprache:** Deutsch und Züritüütsch zeigen das deutsche Übersichtsbild und den deutschen Film,
+    sonst folgt Englisch, zuletzt das Bild des Films. Unter dem Bild steht, woher es kommt.
+23. **Der Übergang geht vor.** Grosse Bilder laden im Hintergrund und kommen erst nach dem Ein- oder Auftauchen auf die Seite; ihr Platz ist
+    von Anfang an frei gehalten, damit nichts springt.
+24. **Jeder Knopf der Leiste hat einen Hinweis mit Taste.** Übliche Kürzel zuerst: Cmd/Ctrl+K und `/` suchen, Pfeile blättern, Esc oder
+    Alt+↑ führen hinauf, Alt+↓ hinunter, `?` zeigt alle. Cmd/Ctrl+F bleibt die Suche des Browsers im sichtbaren Text.
+25. **Blättern endet nicht am Buch.** Es geht im nächsten Buch weiter, das schon Text hat; übersprungene Bücher nennt eine Meldung.
+26. **Linien im Stammbaum gehen immer von den Eltern aus:** ein Querbalken unter den Eltern, von dort ein Ast zu jedem Kind. Nie eine Linie
+    von Geschwister zu Geschwister. Wer angetippt ist, dessen Kinder leuchten auf, auch die hinter «+8» gezählten.
+27. **Karte «Heute»:** legt heutige Länder und Städte in Blau über die Karte; bei den Orten der Bibel steht, wo sie heute liegen. Aus beim
+    ersten Besuch, danach gemerkt. Nur Namen, keine Grenzen, keine Aussage zu strittigen Gebieten.
 
 ## Inhalte zu Menschen, Orten und Zeit
+
+`app/lesefluss/welt/heute.txt` (heutige Länder und Städte) ist ein eigener Entwurf mit ungefähren Lagen. Der Bau prüft nur Form, Lage auf
+dem Land und den Abstand zu gleichnamigen Orten der Bibel.
 
 `app/lesefluss/welt/orte.txt` enthält eigene Entwürfe zu den am häufigsten genannten Orten, fachlich nicht geprüft; auch die heutigen
 Namen stammen nicht aus einer eigenen Quellenprüfung. Der Bau prüft, dass jede genannte Stelle den Ort nach OpenBible.info enthält
@@ -95,7 +109,8 @@ Die Linie folgt Matthäus; wo Lukas abweicht, steht es dabei.
 
 - Markierungen und Notizen liegen nur im Browser des Geräts (localStorage). Mitnehmen geht mit einer Datei («Sichern»). Ein Abgleich
   zwischen Geräten bräuchte ein Konto oder einen Dienst; das ist nicht entschieden.
-- Die Poster von BibleProject gibt es zum Einbinden nur englisch; sie sind rund 2,5 bis 5 MB gross und laden beim Öffnen der Seite.
+- Die deutschen Poster liegen beim Anbieter auf Dropbox (verlinkt von bibleproject.visiomedia.org/downloads); sie sind 1 bis 9 MB gross. Ob das
+  direkte Anzeigen aus dieser Ablage erwünscht ist, steht nicht ausdrücklich in den Bedingungen (Anfrage 7 in ANFRAGEN.md, nicht gesendet).
 - Viele Merkbilder enthalten noch ganze Sätze statt weniger Worte.
 - Geprüft in Chromium mit nachgestellten Berührungen (`scripts/test_lesefluss.cjs`); nicht auf echten Geräten, nicht mit
   Bildschirmleser, Vorlesen nicht nach Gehör. Braucht einen Browser mit `light-dark()` (Safari ab 17.5, Chrome ab 123, Firefox ab 120).

@@ -8,6 +8,7 @@ Der Stammbaum wird gegen den eigenen Bibeltext geprüft: Mt 1,2–16, Lk 3,23–
 import collections
 import gzip
 import json
+import math
 import pathlib
 import re
 
@@ -156,6 +157,34 @@ def ortstexte(O, bg):
     return T, H
 
 
+def heutige(orte):
+    """Heutige Länder und Städte (app/lesefluss/welt/heute.txt). Geprüft wird nur Grobes: Form, Lage auf dem Land (1:50 Mio., Küste mit
+    Spielraum) und höchstens 30 km Abstand zu einem gleichnamigen Ort der Bibel."""
+    land = json.loads((ROOT / "vendor/naturalearth/naturalearth-orient.json").read_text(encoding="utf-8"))["land"]
+
+    def drin(x, y):
+        n = False
+        for ring in land:
+            for (x1, y1), (x2, y2) in zip(ring, ring[1:] + ring[:1]):
+                if (y1 > y) != (y2 > y) and x < (x2 - x1) * (y - y1) / (y2 - y1) + x1:
+                    n = not n
+        return n
+    lage, L, S = {o[0]: o[1:3] for o in orte if o[4] == 0}, [], []
+    for z in (ROOT / "app/lesefluss/welt/heute.txt").read_text(encoding="utf-8").splitlines():
+        if not z.strip() or z.startswith("#"):
+            continue
+        art, name, wo = z.split("|")
+        P = [[float(k) for k in p.split(",")] for p in wo.split(";")]
+        for x, y in P:
+            assert 8 < x < 54 and 22 < y < 46, f"heute.txt: {name} liegt ausserhalb der Karte"
+            assert any(drin(x + a, y + b) for a in (0, -.25, .25) for b in (0, -.25, .25)), f"heute.txt: {name} liegt im Meer"
+        if art == "S" and name in lage:
+            a = lage[name]
+            assert math.hypot((a[0] - P[0][0]) * 95, (a[1] - P[0][1]) * 111) < 30, f"heute.txt: {name} zu weit von {a}"
+        (L if art == "L" else S).append([name, P] if art == "L" else [name, *P[0]])
+    return {"l": L, "s": S}
+
+
 def baue(d):
     lex = {}
     for p in (ROOT / "data/illustrations/lexicon").glob("FIG-*.json"):
@@ -243,6 +272,6 @@ def baue(d):
             alle.setdefault(x["book"], []).append(kurz(x))
     schreib("buecher", alle)
     g = schreib("welt", {"p": P, "z": zeit, "o": {k: O[k] for k in ("svg", "w", "h", "lon0", "la1", "s", "kx", "orte", "verse", "namen")}
-                         | {"t": ot, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
+                         | {"heute": heutige(O["orte"]), "t": ot, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
     print(f"PASS: Welt: {len(P)} Menschen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte ({len(ot)} mit Text, {len(oh)} mit Hintergrund), {len(zeit)} Epochen, {g // 1000} kB; "
           f"Hintergrund aus Parallelstellen: {sum(1 for s in teile if nach[s])} Abschnitte verknüpft")

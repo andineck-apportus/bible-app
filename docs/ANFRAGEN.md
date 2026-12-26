@@ -142,6 +142,9 @@ Platzhalter: `[Absender]`, `[Adresse]`, `[Link]` (App oder GitHub `andineck-appo
 Entwurf vom 2026-12-08, **nicht gesendet**. Nach den veröffentlichten Nutzungsbedingungen ist das Einbetten bereits erlaubt
 (LIZENZEN.md); die Anfrage soll das für diese App bestätigen und klärt die deutschen Poster.
 
+Stand 2026-12-26: Die Probe «Lesefluss» zeigt die deutschen Poster direkt über die Adressen der Download-Seite (Dropbox), ohne Kopie.
+Frage 1 klärt, ob das so gewünscht ist.
+
 > **Betreff:** Einbindung der Buchvideos und Poster in eine kostenlose Bibel-App
 >
 > Guten Tag

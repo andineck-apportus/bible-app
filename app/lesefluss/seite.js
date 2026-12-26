@@ -268,10 +268,14 @@ function aufbauAuf(id){   // Zwischentitel: Aufbau und Kontext des Abschnitts da
   setCtx(true,'aufbau');jump(s.c0,s.v0);if(selSec!==s){selSec=s;drawCtx();}}
 // ------------------------------------------------------------------ Vers
 function footNav(a,z){return `<nav class="weiter" aria-label="Weiter">${a?`<a href="${a.h}"><b>‹ ${esc(a.t)}</b><span>${esc(a.s)}</span></a>`:'<a style="visibility:hidden"></a>'}${z?`<a class="vor" href="${z.h}"><b>${esc(z.t)} ›</b><span>${esc(z.s)}</span></a>`:'<a style="visibility:hidden"></a>'}</nav>`;}
+// Am Rand eines Buchs geht es im nächsten weiter, das schon Text hat. Was dabei übersprungen wird, sagt eine kurze Meldung.
+const nachbarBuch=b=>{const i=LESBAR.indexOf(b);return [LESBAR[i-1],LESBAR[i+1]];};
+function sprungText(old,h){if(!old||!(old.lv>3)||old.z)return '';const x=neighbours(old).find(x=>x&&x.b&&x.h===h);if(!x)return '';const n=Math.abs(BOOK[x.b].i-BOOK[old.b].i)-1;return n?`${BOOK[x.b].de}. ${n===1?'Ein Buch':n+' Bücher'} dazwischen ${n===1?'hat':'haben'} noch keinen Text.`:BOOK[x.b].de;}
 function neighbours(r){
   if(r.z){if(r.z!=='menschen'||!r.id||!welt())return [null,null];const p=mensch(r.id),e=p.v[0]?p.v[0][0]:p.m,L=e?kinderVon(e):[],i=L.indexOf(r.id),g=x=>x&&{h:'#/menschen/'+x,t:mensch(x).n};return [g(L[i-1]),g(L[i+1])];}
-  if(r.lv===6){const L=secsOf(r.b).flatMap(versesOf),i=L.findIndex(k=>k.c===r.c&&k.v===r.v),f=k=>k&&{h:url.v(r.b,k.c,k.v),t:`${k.c},${k.v}`,s:text(r.b,k.c,k.v)||'fehlt in der Grundausgabe'};return [f(L[i-1]),f(L[i+1])];}
-  if(r.lv===4){const f=c=>c>=1&&c<=BOOK[r.b].n&&hasText(r.b,c)?{h:url.les(r.b,c),t:'Kapitel '+c}:null;return [f(r.c-1),f(r.c+1)];}
+  if(r.lv===6){const L=secsOf(r.b).flatMap(versesOf),i=L.findIndex(k=>k.c===r.c&&k.v===r.v),f=k=>k&&{h:url.v(r.b,k.c,k.v),t:`${k.c},${k.v}`,s:text(r.b,k.c,k.v)||'fehlt in der Grundausgabe'},[a,z]=nachbarBuch(r.b),
+    g=(b,k)=>({h:url.v(b,k[0],k[1]),t:`${BOOK[b].de} ${k[0]},${k[1]}`,s:text(b,...k)||(b===a?'Voriges Buch':'Nächstes Buch'),b});return [f(L[i-1])||(a?g(a,[BOOK[a].n,BOOK[a].verses_per_chapter[BOOK[a].n-1]]):null),f(L[i+1])||(z?g(z,[1,1]):null)];}
+  if(r.lv===4){const f=c=>c>=1&&c<=BOOK[r.b].n&&hasText(r.b,c)?{h:url.les(r.b,c),t:'Kapitel '+c}:null,[a,z]=nachbarBuch(r.b),g=(b,c)=>b?{h:url.les(b,c),t:BOOK[b].de+' '+c,b}:null;return [f(r.c-1)||g(a,a&&BOOK[a].n),f(r.c+1)||g(z,1)];}
   const f=(L,k,h,t)=>{const i=L.indexOf(k),g=x=>x&&{h:h(x),t:t(x)};return [g(L[i-1]),g(L[i+1])];};
   if(r.lv===3)return f(NAV.books.map(b=>b.code),r.b,b=>'#/'+b,b=>BOOK[b].de);if(r.lv===2)return f(NAV.groups.map(g=>g.id),r.g,g=>'#/g/'+g,g=>GROUP[g].de);
   return r.lv===1?f(NAV.testaments.map(t=>t.id),r.t,t=>'#/t/'+t,t=>TEST[t].de):[null,null];
@@ -334,15 +338,24 @@ function urtextHtml(){const he=BOOK[cur.b].i<39,lg=he?'he':'el';if(!WU.length)re
 // Bilder und Filme liegen nicht in der App (LIZENZEN.md): Poster vom Server von BibleProject, Filme von YouTube, unverändert, mit Hinweis.
 const vthumb=(id,q='mqdefault')=>`https://i.ytimg.com/vi/${encodeURIComponent(id)}/${q}.jpg`;
 const filmName=(n,i,N)=>N===1?'Film ansehen':`Film ${i+1}${(m=>m?': '+m[1]:'')(n.match(/•\s*(.+)$/))}`;
+// Übersichtsbilder in der nächstliegenden Sprache: Züritüütsch → Deutsch, sonst Englisch. Lässt sich eines nicht laden, folgt das nächste.
+const SPRACHE='de',NAH={gsw:['de','en'],de:['de','en']},BPS={de:BP.posters_de,en:BP.posters};
+const poster=k=>(NAH[SPRACHE]||[SPRACHE,'en']).map(l=>[l,BPS[l]&&(BPS[l].books[k]||BPS[l][k])]).filter(x=>x[1]);
+const bildVon=l=>l==='de'?`Bild und Film von <a href="${BP.link_de}" target="_blank" rel="noopener">BibleProject – Deutsch</a>.`:`Bild (englisch) von <a href="${BP.link_en}" target="_blank" rel="noopener">BibleProject</a>, Film von <a href="${BP.link_de}" target="_blank" rel="noopener">BibleProject – Deutsch</a>.`;
+// Die Bilder sind gross (6000 Punkte breit). Damit das Eintauchen nicht stockt, laden sie im Hintergrund und kommen erst nach dem Übergang auf die Seite.
+const BILD=new Map();let UEBER=Promise.resolve();
+function bildDa(u){if(!BILD.has(u)){const i=new Image();i.referrerPolicy='no-referrer';i.decoding='async';i.alt='Übersichtsbild von BibleProject';const p=new Promise((ja,nein)=>{i.onload=()=>ja(i);i.onerror=nein;});i.src=u;p.catch(()=>BILD.delete(u));BILD.set(u,p);if(BILD.size>3)BILD.delete(BILD.keys().next().value);}return BILD.get(u);}
+async function bildLaden(){const f=$('#bp');if(!f||f.dataset.film)return;const W=JSON.parse(f.dataset.wahl),da=()=>f.isConnected&&!f.dataset.film;
+  for(const [l,u] of W){const p=bildDa(u);p.catch(()=>{});await UEBER;try{const i=await p;await UEBER;if(!da())return;f.dataset.poster=u;const g=$('[data-do=gross]',f);if(g)g.hidden=l==='film';$('.wer',f).innerHTML=bildVon(l);if(l!=='film')i.dataset.do='gross';else delete i.dataset.do;i.classList.remove('neu');void i.offsetWidth;i.classList.add('neu');$('.bild',f).replaceChildren(i);return;}catch(e){if(!da())return;}}
+  $('.lade',f).textContent='Das Bild lässt sich gerade nicht laden. Den Film kannst du trotzdem starten.';}
 function bpHtml(vids,poster){
-  if(!poster&&!(vids||[]).length)return '';
-  return `<figure class="bp" id="bp" data-poster="${esc(poster||'')}"><div class="bild">${bildHtml(poster,vids)}</div><figcaption class="fuss">${(vids||[]).map(([id,n],i)=>`<button class="kn1" data-film="${esc(id)}" data-name="${esc(n)}">${IC.spiel}${esc(filmName(n,i,vids.length))}</button>`).join('')}`+
-    `${poster?`<button class="kn2" data-do="gross">${IC.gross}Vergrössern</button>`:''}<p>Bild (englisch) von <a href="${BP.link_en}" target="_blank" rel="noopener">BibleProject</a>, Film von <a href="${BP.link_de}" target="_blank" rel="noopener">BibleProject – Deutsch</a>. Urheber und Eigentümer ist BibleProject.</p></figcaption></figure>`;
+  if(!poster.length&&!(vids||[]).length)return '';const wahl=[...poster,...((vids||[]).length?[['film',vthumb(vids[0][0],'maxresdefault')]]:[])];
+  return `<figure class="bp" id="bp" data-poster="" data-wahl="${esc(JSON.stringify(wahl))}"><div class="bild"><span class="lade">Übersicht wird geladen …</span></div><figcaption class="fuss">${(vids||[]).map(([id,n],i)=>`<button class="kn1" data-film="${esc(id)}" data-name="${esc(n)}">${IC.spiel}${esc(filmName(n,i,vids.length))}</button>`).join('')}`+
+    `${poster.length?`<button class="kn2" data-do="gross">${IC.gross}Vergrössern</button>`:''}<p><span class="wer">${bildVon(poster.length?poster[0][0]:'de')}</span> Urheber und Eigentümer ist BibleProject.</p></figcaption></figure>`;
 }
-const bildHtml=(poster,vids)=>`<span class="lade">Übersicht wird geladen …</span><img src="${esc(poster||vthumb(vids[0][0],'maxresdefault'))}" alt="Übersichtsbild von BibleProject" referrerpolicy="no-referrer"${poster?' data-do="gross"':''}>`;
 function film(b){const f=$('#bp'),B=$('.bild',f);
-  if(b.dataset.film==='zu'){drawSeite();return;}
-  raStop();B.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.film)}?autoplay=1&rel=0&cc_lang_pref=de" title="${esc(b.dataset.name)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;B.style.aspectRatio='auto';
+  if(b.dataset.film==='zu'){drawSeite();bildLaden();return;}
+  raStop();f.dataset.film='1';B.innerHTML=`<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(b.dataset.film)}?autoplay=1&rel=0&cc_lang_pref=de" title="${esc(b.dataset.name)}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;B.classList.add('spielt');
   const z=$('[data-do=gross]',$('.fuss',f));if(z)z.outerHTML=`<button class="kn2" data-film="zu">${IC.bild}Zurück zum Bild</button>`;f.scrollIntoView({block:'nearest'});}
 const satzVon=id=>esc(satz((SUMS[id]||{}).text||''));
 const kachel=b=>{const v=(VIDEOS.books[b]||[])[0];return `<a class="kachel" href="#/${b}"><span class="b">${v?`<img src="${vthumb(v[0])}" alt="" loading="lazy" referrerpolicy="no-referrer">`:''}</span><b>${esc(BOOK[b].de)}</b><small>${hasText(b)?'Lesen und eintauchen':BOOK[b].n+' Kapitel'}</small></a>`;};
@@ -352,14 +365,12 @@ function buchHtml(b){const B=PACK['w/buecher'],L=B&&B[b];if(!B)load('w/buecher')
 function drawSeite(){const r=cur;let h;if(r.z){drawZugang(r);return;}
   if(r.lv===0)h=`<div class="kopfz"><div><h1>Die Bibel</h1><p class="satz">${satzVon('SUM-BIBLE')}</p></div><div class="akt">${weiterKnopf()||`<a class="kn1" href="${url.les('MRK',1)}">Mit Markus beginnen</a>`}</div></div><div class="kacheln gross">${NAV.testaments.map(t=>`<a class="kachel" href="#/t/${t.id}"><span class="b"><img src="${vthumb(VIDEOS.testaments[t.id][0][0],'maxresdefault')}" alt="" referrerpolicy="no-referrer"></span><b>${esc(t.de)}</b><small>${NAV.groups.filter(g=>g.testament===t.id).reduce((n,g)=>n+g.books.length,0)} Bücher</small></a>`).join('')}</div>${zugangHtml()}`+
     `<section class="gruppe"><h2>Schon zum Lesen da</h2><div class="kacheln">${LESBAR.map(kachel).join('')}</div></section><p class="leise" style="margin-top:36px">Bilder aus den Filmen von <a href="${BP.link_de}" target="_blank" rel="noopener">BibleProject – Deutsch</a>. Urheber und Eigentümer ist BibleProject.</p>`;
-  if(r.lv===1)h=`<h1>${esc(TEST[r.t].de)}</h1>${bpHtml(VIDEOS.testaments[r.t],BP.posters[r.t])}<p class="satz">${satzVon('SUM-'+r.t)}</p>${NAV.groups.filter(g=>g.testament===r.t).map(g=>`<section class="gruppe"><h2><a href="#/g/${g.id}">${esc(g.de)} ›</a></h2><div class="kacheln">${g.books.map(kachel).join('')}</div></section>`).join('')}`;
+  if(r.lv===1)h=`<h1>${esc(TEST[r.t].de)}</h1>${bpHtml(VIDEOS.testaments[r.t],poster(r.t))}<p class="satz">${satzVon('SUM-'+r.t)}</p>${NAV.groups.filter(g=>g.testament===r.t).map(g=>`<section class="gruppe"><h2><a href="#/g/${g.id}">${esc(g.de)} ›</a></h2><div class="kacheln">${g.books.map(kachel).join('')}</div></section>`).join('')}`;
   if(r.lv===2)h=`<h1>${esc(GROUP[r.g].de)}</h1><p class="satz">${rich((SUMS['SUM-'+r.g]||{}).text||'')}</p><div class="kacheln gross">${GROUP[r.g].books.map(kachel).join('')}</div><p class="leise" style="margin-top:36px">Bilder aus den Filmen von <a href="${BP.link_de}" target="_blank" rel="noopener">BibleProject – Deutsch</a>. Urheber und Eigentümer ist BibleProject.</p>`;
-  if(r.lv===3){const B=BOOK[r.b],T=hasText(r.b);h=`<div class="kopfz eng"><h1>${esc(B.de)}</h1><div class="akt">${weiterKnopf(r.b)}</div></div>${bpHtml(VIDEOS.books[r.b],BP.posters.books[r.b])}<p class="satz">${satzVon('SUM-BOOK-'+r.b)}</p>`+
+  if(r.lv===3){const B=BOOK[r.b],T=hasText(r.b);h=`<div class="kopfz eng"><h1>${esc(B.de)}</h1><div class="akt">${weiterKnopf(r.b)}</div></div>${bpHtml(VIDEOS.books[r.b],poster(r.b))}<p class="satz">${satzVon('SUM-BOOK-'+r.b)}</p>`+
     `<section class="gruppe"><h2>Kapitel</h2>${T?`<div class="kaps">${B.verses_per_chapter.map((_,i)=>`<a href="${url.les(r.b,i+1)}"${pos&&pos.b===r.b&&pos.c===i+1?' class="hier"':''}><i>${i+1}</i><b>${esc(chInhalt(r.b,i+1))}</b></a>`).join('')}</div>`:'<p class="satz">Der Bibeltext zu diesem Buch ist noch nicht eingebunden.</p>'}</section>${buchHtml(r.b)}`;}
   $('#main').innerHTML=`<div class="seite">${h}</div>`;
 }
-$('#main').addEventListener('load',e=>{const b=e.target.closest&&e.target.closest('.bild');if(b&&e.target.tagName==='IMG'){$('.lade',b)?.remove();b.style.setProperty('--ar',e.target.naturalWidth+'/'+e.target.naturalHeight);}},true);
-$('#main').addEventListener('error',e=>{const b=e.target.closest&&e.target.closest('.bild');if(b&&e.target.tagName==='IMG'){e.target.remove();const l=$('.lade',b);if(l)l.textContent='Das Bild lässt sich gerade nicht laden. Den Film kannst du trotzdem starten.';}},true);
 // Bild gross: mit zwei Fingern, Rad, Doppeltipp oder Knöpfen vergrössern, mit einem Finger schieben
 const Z={k:1,x:0,y:0,p:new Map()};
 function zoomTo(k,cx=innerWidth/2,cy=innerHeight/2){k=Math.min(8,Math.max(1,k));Z.x=cx-(cx-Z.x)*k/Z.k;Z.y=cy-(cy-Z.y)*k/Z.k;Z.k=k;zoomSet();}
@@ -394,13 +405,14 @@ function ebenen(r){const f=(i,n)=>(i+1)/Math.max(1,n);let p=1;
   const N=stufen(r);
   return `<nav class="ebenen" aria-label="Ebenen">${N.map((x,i)=>{if(!x)return '';const [h,t]=x,k=i<r.lv?'voll':i===r.lv?'hier':'',st=k==='hier'?` style="--f:${r.lv===4?'var(--p,0)':p.toFixed(3)}"`:'';
     return h&&(k!=='hier'||r.z)?`<a href="${h}" data-lv="${i}" class="${k}"${st} aria-label="${EN[i]}: ${esc(t)}" data-n="${esc(t)}"><i></i></a>`:`<span data-lv="${i}" class="${k||'aus'}"${st}${k?` role="img" aria-label="Du bist hier: ${esc(t)}"`:' aria-hidden="true"'} data-n="${esc(t)}"><i></i></span>`;}).join('')}</nav>`;}
+const CMD=/Mac|iPhone|iPad/.test(navigator.platform)?'⌘':'Ctrl+',tip=(t,k='')=>`data-tip="${esc(t)}"${k?` data-taste="${esc(k)}"`:''}`;
 function chrome(){
   const r=cur,P=[];if(r.lv>0||r.z)P.push(['#/','Bibel']);if(r.z&&r.id!==undefined&&r.z!=='zeit')P.push(['#/'+r.z,ZN[r.z]]);const g=r.lv===2?GROUP[r.g]:r.lv>2?groupOf(r.b):null;if(g){P.push(['#/t/'+g.testament,TEST[g.testament].de]);if(r.lv>2)P.push(['#/g/'+g.id,g.de]);}
   if(r.lv>3)P.push(['#/'+r.b,BOOK[r.b].de]);if(r.lv>4)P.push([url.les(r.b,r.c,r.v),'Kapitel '+r.c]);
   const [a,z]=neighbours(r),on=ctxOn(),L=r.lv>3,P2=P.slice(-(innerWidth>1180?6:innerWidth>1000?3:2));
-  const nx=(x,i,w,c='')=>`<${x?`a href="${x.h}"`:'button disabled'} class="ib ${c}" aria-label="${w}${x?': '+esc(x.t):''}" title="${w}${x?': '+esc(x.t):''}">${i}${c?'':`<span>${w}</span>`}</${x?'a':'button'}>`;
-  $('#bar').innerHTML=`${r.lv||r.z?`<a class="ib" href="${up(r)}" aria-label="Eine Ebene höher" title="Eine Ebene höher">${IC.hoch}</a>`:''}<nav class="path" aria-label="Ort">${P2.map(([h,t])=>`<a href="${h}">${esc(t)}</a>`).join('')}<button class="ort" data-do="nav" aria-haspopup="dialog" title="Stelle wählen"><span>${esc(ort(r))}</span></button></nav>`+
-    `${nx(a,IC.zurueck,'Zurück','nb')}${nx(z,IC.vor,'Weiter','nb')}${L?`<button class="ib nb" data-do="vor" aria-label="Vorlesen" title="Vorlesen">${RA.an&&!RA.ruht?IC.pause:IC.spiel}</button><button class="ib nb" data-do="kontext" aria-pressed="${on}">${IC.ctx}Kontext</button>`:''}<button class="ib nb" data-do="nav" aria-label="Suchen" title="Suchen">${IC.such}</button><button class="ib" data-do="aa" aria-label="Ansicht" title="Ansicht">${IC.aa}</button>${ebenen(r)}`;
+  const nx=(x,i,w,c='')=>`<${x?`a href="${x.h}"`:'button disabled'} class="ib ${c}" aria-label="${w}${x?': '+esc(x.t):''}" ${tip(x?x.t:w,w==='Weiter'?'→':'←')}>${i}${c?'':`<span>${w}</span>`}</${x?'a':'button'}>`;
+  $('#bar').innerHTML=`${r.lv||r.z?`<a class="ib" href="${up(r)}" aria-label="Eine Ebene höher" ${tip('Eine Ebene höher','Esc')}>${IC.hoch}</a>`:''}<nav class="path" aria-label="Ort">${P2.map(([h,t])=>`<a href="${h}">${esc(t)}</a>`).join('')}<button class="ort" data-do="nav" aria-haspopup="dialog" ${tip('Stelle wählen',CMD+'K')}><span>${esc(ort(r))}</span></button></nav>`+
+    `${nx(a,IC.zurueck,'Zurück','nb')}${nx(z,IC.vor,'Weiter','nb')}${L?`<button class="ib nb" data-do="vor" aria-label="Vorlesen" ${tip(RA.an&&!RA.ruht?'Vorlesen anhalten':'Vorlesen','V')}>${RA.an&&!RA.ruht?IC.pause:IC.spiel}</button><button class="ib nb" data-do="kontext" aria-pressed="${on}" ${tip(on?'Kontext ausblenden':'Kontext einblenden','K')}>${IC.ctx}Kontext</button>`:''}<button class="ib nb" data-do="nav" aria-label="Suchen" ${tip('Suchen',CMD+'K')}>${IC.such}</button><button class="ib" data-do="aa" aria-label="Ansicht" ${tip('Schrift, Farben, Ansicht','A')}>${IC.aa}</button>${ebenen(r)}`;
   $('#dock').innerHTML=nx(a,IC.zurueck,'Zurück')+(L?`<button class="ib" data-do="vor">${RA.an&&!RA.ruht?IC.pause:IC.spiel}<span>Vorlesen</span></button>`+`<button class="ib" data-dtab="kontext" aria-pressed="${on&&CTX.tab!=='notizen'}">${IC.ctx}<span>Kontext</span></button>`+`<button class="ib" data-dtab="notizen" aria-pressed="${on&&CTX.tab==='notizen'}">${IC.notiz}<span>Notizen</span></button>`:`<button class="ib" data-do="nav">${IC.such}<span>Suchen</span></button>`)+nx(z,IC.vor,'Weiter');
 }
 
@@ -422,7 +434,7 @@ function suche(q){const z=$('#nav .zwei');if(!q.trim()){drawNav();return;}const 
     for(const b of LESBAR){const T=((PACK['l/de/'+b]||{}).layer||{}).text;if(!T)continue;for(const k in T){if(hit.length>60)break;const t=T[k],i=t.toLowerCase().indexOf(w);if(i<0)continue;const a=Math.max(0,i-50),p=pt(k);hit.push(`<a href="${url.les(b,p.c,p.v)}"><small>${esc(refText(k))}</small><span>${a?'… ':''}${esc(t.slice(a,i))}<mark>${esc(t.slice(i,i+w.length))}</mark>${esc(t.slice(i+w.length,i+w.length+70))}</span></a>`);}}}
   z.innerHTML=`<div class="liste tr" style="grid-column:1/-1">${hit.join('')||'<p class="kern">Nichts gefunden.</p>'}</div>`;}
 function drawAa(){const s=(k,l)=>`<label>${l}<input type="checkbox" class="schalter" data-set="${k}"${SET[k]?' checked':''}></label>`,seg=(n,v,l)=>`<button data-${n}="${v}" aria-pressed="${String(SET[n])===String(v)}">${l}</button>`;
-  $('#aa').innerHTML=`<div class="z">Schrift<span class="seg">${[[.88,'klein'],[1,'normal'],[1.15,'gross'],[1.35,'riesig']].map(([v,l],i)=>`<button data-fs="${v}" aria-pressed="${SET.fs===v}" aria-label="Schrift ${l}" style="font-size:${13+i*3}px">A</button>`).join('')}</span></div><div class="z">Farben<span class="seg">${seg('theme','','Auto')}${seg('theme','light','Hell')}${seg('theme','dark','Dunkel')}</span></div>${s('z','Verszahlen')}${s('t','Zwischentitel')}${s('zeilen','Jeder Vers auf eigener Zeile')}${s('m','Meine Markierungen')}${s('eb','Ebenen-Anzeige oben')}`;}
+  $('#aa').innerHTML=`<div class="z">Schrift<span class="seg">${[[.88,'klein'],[1,'normal'],[1.15,'gross'],[1.35,'riesig']].map(([v,l],i)=>`<button data-fs="${v}" aria-pressed="${SET.fs===v}" aria-label="Schrift ${l}" style="font-size:${13+i*3}px">A</button>`).join('')}</span></div><div class="z">Farben<span class="seg">${seg('theme','','Auto')}${seg('theme','light','Hell')}${seg('theme','dark','Dunkel')}</span></div>${s('z','Verszahlen')}${s('t','Zwischentitel')}${s('zeilen','Jeder Vers auf eigener Zeile')}${s('m','Meine Markierungen')}${s('eb','Ebenen-Anzeige oben')}<button class="kn2 tk" data-do="tasten">Tastenkürzel</button>`;}
 
 // ------------------------------------------------------------------ Vorlesen (Stimme des Geräts): läuft Abschnitt um Abschnitt weiter
 const synth=window.speechSynthesis,canSay=!!(synth&&window.SpeechSynthesisUtterance),RA={an:false,ruht:false,L:[],i:0,tok:0};
@@ -444,7 +456,7 @@ function urton(){const he=BOOK[cur.b].i<39,v=stimme(he?'he':'el');if(!v){toast(`
 let zug=0,RT='';   // RT: im Stammbaum hinauf, hinunter oder zur Seite
 const zeitHin=(id,sofort)=>{const e=$('#z-'+id);if(e)scrollTo({top:e.getBoundingClientRect().top+scrollY-120,behavior:sofort?'auto':'smooth'});};
 async function show(first){
-  const my=++zug,r=parse(location.hash),old=cur;if($('#nav').open)$('#nav').close();clearTimeout(hashT);
+  const my=++zug,r=parse(location.hash),old=cur,uebers=sprungText(old,location.hash);if($('#nav').open)$('#nav').close();clearTimeout(hashT);
   if(r.lv>3&&!(PACK['b/'+r.b]&&PACK['l/de/'+r.b]&&PACK['z/'+r.b])){if(old.b!==r.b||first)$('#main').innerHTML='<p class="tief leise">Text wird geladen …</p>',FLOW='';try{await loadBook(r.b);}catch(e){if(my===zug)$('#main').innerHTML='<p class="tief">Der Text lässt sich gerade nicht laden. <button class="kn2" onclick="location.reload()">Nochmals versuchen</button></p>';return;}if(my!==zug)return;}
   if(r.z==='menschen'&&['alle','frauen'].includes(r.id)){r.alle=r.id;r.id=undefined;}
   if(r.z){if(!welt()){if(old===cur)$('#main').innerHTML='<p class="tief leise">Wird geladen …</p>';try{await load('w/welt');}catch(e){if(my===zug)$('#main').innerHTML='<p class="tief">Das lässt sich gerade nicht laden. <button class="kn2" onclick="location.reload()">Nochmals versuchen</button></p>';return;}if(my!==zug)return;}
@@ -458,7 +470,9 @@ async function show(first){
     else{pos={b:r.b,c:r.c,v:r.v};mem.set('stelle',pos);W.classList.toggle('hatctx',ctxOn());wortgruppen();drawVers();drawCtx();chrome();scrollTo(0,0);}
     document.title=`${ort(r)} · Atmo Bible`;if(RA.an)raShow(RA.L[RA.i]);};
   W.dataset.richtung=RT||(r.lv>old.lv||r.z&&!old.z?'tief':r.lv<old.lv||old.z&&!r.z?'hoch':'');RT='';
-  if(!first&&(r.lv!==old.lv||r.z!==old.z||r.z==='menschen')&&document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.startViewTransition(paint);else paint();
+  if(!first&&(r.lv!==old.lv||r.z!==old.z||r.z==='menschen')&&document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const t=document.startViewTransition(paint);UEBER=t.finished.catch(()=>{});await t.updateCallbackDone.catch(()=>{});}else paint();
+  if(my===zug)bildLaden();
+  if(uebers)toast(uebers);
 }
 addEventListener('hashchange',()=>show());history.scrollRestoration='manual';
 let lastY=0,tick=false;
@@ -466,7 +480,7 @@ addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()
 let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth===rw)return;rw=innerWidth;const p=pos&&{...pos};W.classList.toggle('hatctx',ctxOn());drawCtx();chrome();if(cur.lv===4&&p)jump(p.c,p.v);placeStifte();});
 
 // ------------------------------------------------------------------ Bedienung
-const TU={fahrt:()=>fahrt(!R.fahrt),gpauf:()=>{if(wide.matches)return;R.offen?TU.gpzu():gpZeig(R.id,true);},gpzu:()=>{R.offen=false;R.fest=0;$('#gp').classList.remove('offen');reiseFolgt();},nav:openNav,navzu:()=>$('#nav').close(),buecher:()=>{$('#nav').dataset.stufe='buch';},aa:()=>{drawAa();$('#aa').showModal();},kontext:()=>setCtx(!ctxOn()),griff:()=>setBlatt(blatt==='halb'?'voll':'halb'),vor:raPause,vorzu:raStop,selweg:clearSel,notiz:()=>openNote(),gross:openGross,urton,sichern,einlesen,versmarke:()=>toggleVerse(`${cur.b}.${cur.c}.${cur.v}`)};
+const TU={fahrt:()=>fahrt(!R.fahrt),heute:heuteUm,gpauf:()=>{if(wide.matches)return;R.offen?TU.gpzu():gpZeig(R.id,true);},gpzu:()=>{R.offen=false;R.fest=0;$('#gp').classList.remove('offen');reiseFolgt();},tasten:drawTasten,tastenzu:()=>$('#tasten').close(),nav:openNav,navzu:()=>$('#nav').close(),buecher:()=>{$('#nav').dataset.stufe='buch';},aa:()=>{drawAa();$('#aa').showModal();},kontext:()=>setCtx(!ctxOn()),griff:()=>setBlatt(blatt==='halb'?'voll':'halb'),vor:raPause,vorzu:raStop,selweg:clearSel,notiz:()=>openNote(),gross:openGross,urton,sichern,einlesen,versmarke:()=>toggleVerse(`${cur.b}.${cur.c}.${cur.v}`)};
 let langT=0;
 document.addEventListener('pointerdown',e=>{if(e.target.closest('.stifte'))e.preventDefault();});   // die Textauswahl bleibt, wenn man zum Stift greift
 document.addEventListener('mousedown',e=>{if(e.target.closest('.stifte'))e.preventDefault();});
@@ -479,7 +493,7 @@ document.addEventListener('click',e=>{const t=e.target,q=s=>t.closest(s);let x;
   if(x=q('[data-film]')){film(x);return;}
   if(x=q('[data-tab]')){CTX.tab=x.dataset.tab;mem.set('kontext',CTX);$('#ctx').dataset.k='';drawCtx();if(!wide.matches&&blatt==='klein')setBlatt('halb');chrome();return;}
   if(x=q('[data-kz],[data-kg]')){x.dataset.kz?karteZoom(x.dataset.kz==='+'?1.7:1/1.7):karteAuf(...GEBIET[x.dataset.kg]);return;}
-  if((x=q('[data-gm]'))&&!e.metaKey&&!e.ctrlKey){e.preventDefault();fahrt(false);gpWahl(x.dataset.gm);return;}
+  if((x=q('[data-gm]'))&&!e.metaKey&&!e.ctrlKey){e.preventDefault();fahrt(false);gpWahl(x.dataset.gm,x);return;}
   if((x=q('[data-lz]'))&&!e.metaKey&&!e.ctrlKey){if($('.reise')){e.preventDefault();fahrt(false);reiseHin(x.dataset.lz);}else R.ziel=x.dataset.lz;return;}
   if(x=q('[data-spur-w]')){R.spur=x.dataset.spurW;R.fest=0;reiseFolgt();return;}
   if(x=q('[data-rt]'))RT=x.dataset.rt;
@@ -507,9 +521,27 @@ document.addEventListener('input',e=>{const t=e.target;
 document.addEventListener('change',e=>{if(e.target.dataset.kb!=null)karteBuch(e.target.value);});
 document.addEventListener('toggle',e=>{if(e.target.classList&&e.target.classList.contains('farben'))farbenOffen=e.target.open;},true);
 document.addEventListener('submit',e=>{if(!e.target.closest('#nav'))return;e.preventDefault();const a=$('#nav .tr a');if(a)a.click();});
-document.addEventListener('keydown',e=>{if(e.target.matches('input,textarea,select')||e.metaKey||e.ctrlKey||e.altKey||$('dialog[open]'))return;const go=s=>{const a=$(s);if(a)location.hash=a.getAttribute('href');},[a,z]=neighbours(cur);
-  if(cur.z==='menschen'&&cur.id&&(e.key==='ArrowUp'||e.key==='ArrowDown')){const p=mensch(cur.id),K2=kinderVon(cur.id),n=e.key==='ArrowUp'?(p.v[0]||[p.m])[0]:K2.find(x=>linie().has(x))||K2[0];if(n){e.preventDefault();RT=e.key==='ArrowUp'?'hoch':'tief';location.hash='#/menschen/'+n;}return;}
-  if(e.key==='ArrowLeft'&&a)location.hash=a.h;else if(e.key==='ArrowRight'&&z)location.hash=z.h;else if(e.key==='Escape')SEL?clearSel():blatt&&!wide.matches?setCtx(false):(cur.lv||cur.z)&&(location.hash=up(cur));else if(e.key==='/'){e.preventDefault();openNav();}else if(e.key==='k'&&cur.lv>3)setCtx(!ctxOn());else if(e.key==='v'&&cur.lv>3)raPause();});
+// Tasten: übliche Kürzel zuerst. Cmd/Ctrl+F bleibt die Suche des Browsers im Text, Cmd/Ctrl+K sucht in der ganzen Bibel.
+const TASTEN=()=>[['Überall',[[[CMD+'K','/'],'Suchen: Stelle, Wort, Mensch oder Ort'],[[CMD+'F'],'Auf dieser Seite suchen (Browser)'],[['←','→'],'Zurück und weiter, auch ins nächste Buch'],[['Esc','⌥↑'.replace('⌥',CMD==='⌘'?'⌥':'Alt+')],'Eine Ebene höher oder schliessen'],[[CMD==='⌘'?'⌥↓':'Alt+↓'],'Eine Ebene tiefer'],[['A'],'Schrift, Farben, Ansicht'],[['?'],'Diese Übersicht']]],['Beim Lesen und beim Vers',[[['K'],'Kontext ein- und ausblenden'],[['N'],'Notizen'],[['V'],'Vorlesen und anhalten']]],['Stammbaum und Karte',[[['↑','↓'],'Bei einem Menschen: zu den Eltern, zu den Kindern'],[['+','−'],'Karte näher und weiter weg'],[['H'],'Karte: heutige Länder und Städte']]]];
+function drawTasten(){$('#aa').close();const d=$('#tasten');d.innerHTML=`<div class="tkopf"><h2 tabindex="-1" autofocus>Tastenkürzel</h2><button class="ib" data-do="tastenzu" aria-label="Schliessen">${IC.zu}</button></div>${TASTEN().map(([h,L])=>`<h3>${h}</h3><dl>${L.map(([k,t])=>`<div><dt>${t}</dt><dd>${k.map(x=>`<kbd>${esc(x)}</kbd>`).join(' ')}</dd></div>`).join('')}</dl>`).join('')}`;if(!d.open)d.showModal();}
+function tiefer(){const N=stufen(cur),i=N.findIndex((x,i)=>x&&x[0]&&(cur.z?i>0:i>cur.lv));if(i>0)location.hash=N[i][0];}
+document.addEventListener('keydown',e=>{const k=e.key.length===1?e.key.toLowerCase():e.key;
+  if((e.metaKey||e.ctrlKey)&&!e.altKey&&!e.shiftKey&&k==='k'){e.preventDefault();const o=$('dialog[open]');if(o)o.close();if(!o||o.id!=='nav'){openNav();$('#nav input').focus();}return;}
+  if($('#nav').open&&(k==='ArrowDown'||k==='ArrowUp')){const L=$$('#nav .tr a');if(!L.length)return;e.preventDefault();const i=L.indexOf(document.activeElement)+(k==='ArrowDown'?1:-1);i<0?$('#nav input').focus():L[Math.min(i,L.length-1)].focus();return;}
+  if(e.target.matches('input,textarea,select')||$('dialog[open]')||e.metaKey||e.ctrlKey)return;
+  if(e.altKey){if(k==='ArrowUp'&&(cur.lv||cur.z)){e.preventDefault();location.hash=up(cur);}else if(k==='ArrowDown'){e.preventDefault();tiefer();}return;}
+  const [a,z]=neighbours(cur);
+  if(cur.z==='menschen'&&cur.id&&(k==='ArrowUp'||k==='ArrowDown')){const p=mensch(cur.id),K2=kinderVon(cur.id),n=k==='ArrowUp'?(p.v[0]||[p.m])[0]:K2.find(x=>linie().has(x))||K2[0];if(n){e.preventDefault();RT=k==='ArrowUp'?'hoch':'tief';location.hash='#/menschen/'+n;}return;}
+  if(k==='ArrowLeft'&&a)location.hash=a.h;else if(k==='ArrowRight'&&z)location.hash=z.h;else if(k==='Escape')SEL?clearSel():blatt&&!wide.matches?setCtx(false):(cur.lv||cur.z)&&(location.hash=up(cur));
+  else if(k==='/'){e.preventDefault();openNav();$('#nav input').focus();}else if(k==='?')drawTasten();else if(k==='a')TU.aa();else if(k==='h'&&cur.z==='orte')TU.heute();
+  else if(cur.lv>3&&k==='k')setCtx(!ctxOn());else if(cur.lv>3&&k==='v')raPause();else if(cur.lv>3&&k==='n'){if(ctxOn()&&CTX.tab==='notizen')setCtx(false);else{CTX.tab='notizen';setCtx(true);}}});
+// Hinweise: Name und Taste, sobald die Maus kurz stehen bleibt oder die Tastatur darauf steht. Mit dem Finger erscheinen sie nicht.
+{const T=$('#tip');let t=0,an=null;
+  const zu=()=>{clearTimeout(t);an=null;T.classList.remove('an');};
+  const auf=(x,w)=>{if(an===x)return;const offen=T.classList.contains('an');zu();an=x;t=setTimeout(()=>{if(!x.isConnected)return zu();T.innerHTML=`${esc(x.dataset.tip)}${x.dataset.taste?`<kbd>${esc(x.dataset.taste)}</kbd>`:''}`;const r=x.getBoundingClientRect(),b=T.offsetWidth,h=T.offsetHeight,u=r.bottom+8+h<innerHeight-4;T.style.left=Math.max(8,Math.min(innerWidth-b-8,r.left+r.width/2-b/2))+'px';T.style.top=(u?r.bottom+8:r.top-h-8)+'px';T.classList.add('an');},offen?0:w);};
+  document.addEventListener('pointerover',e=>{if(e.pointerType!=='mouse')return;const x=e.target.closest('[data-tip]');x?auf(x,350):zu();});
+  document.addEventListener('focusin',e=>{const x=e.target.closest('[data-tip]');x&&x.matches(':focus-visible')?auf(x,0):zu();});
+  for(const n of ['pointerdown','keydown','scroll'])addEventListener(n,zu,{capture:true,passive:true});}
 // Blatt ziehen: am Kopf mit Finger oder Maus; im Inhalt mit dem Finger, sobald er ganz oben steht. Losgelassen rastet es ein: zu, klein, halb, voll.
 {const c=$('#ctx');let Y=null,H=0,zug=false,L=[],ziel=false;
   const an=y=>{Y=y;H=c.offsetHeight;zug=false;L=[[performance.now(),y]];};
