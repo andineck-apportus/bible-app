@@ -25,7 +25,8 @@ unser Schluss und muss sich beim Lesen zeigen.
 2. **Eine Quelle.** Alle Farben kommen aus den zehn Leuchtfarben am Anfang von `stil.css`. Karten bleiben grau und blau (Regel 52 in [LESEFLUSS.md](LESEFLUSS.md)).
 3. **Zwei Töne je Farbe.** `--l-…` darf leuchten, `--t-…` ist im hellen Modus dunkler, damit Schrift und Zeichen lesbar bleiben.
 4. **Gewählt heisst Leuchtrahmen,** überall gleich: Reiter, Filter, Einstellungen, Antworten.
-5. **Markierung lässt den Lesetext in Ruhe.** Voreingestellt ist eine Linie unter dem Text. Unter «Markierungen» gibt es auch Rahmen und
+5. **Markierung lässt den Lesetext in Ruhe.** Voreingestellt ist eine Linie unter dem Text
+   (Entscheid Andi Neck 2026-12-27 nach Vergleich aller drei Arten). Unter «Markierungen» gibt es auch Rahmen und
    Fläche; die Fläche ist im dunklen Modus hell mit dunkler Schrift, wie ein echter Leuchtstift.
 6. **Farbe steht nie allein.** Zeichen, Name oder Text sagen dasselbe.
 
