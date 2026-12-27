@@ -156,6 +156,30 @@ for a, b in zip(folge, folge[1:]):
         if any(x[-k:] == t[:k] and x[-k - 1:-k] == s[-1:] or y[:k] == s[-k:] and x[-1:] == s[-k - 1:-k] for k in range(1, 12)):
             grenzen[a] = b
 assert grenzen == V.GRENZEN_CNTR, grenzen
+# Abgekürzte heilige Namen zählen als ganzes Wort (1 Petr 5,2: κατὰ =θν steht in 01, 02 und 𝔓72, nicht in 03); Mehrdeutiges bleibt offen
+assert [K.wort(w) for w in ("=θ^ν%", "=ισ", "~=πνσ", "=ανοσ", "=πνικον", "=σ⳨ον", "$ιβ", "θν", "ϗ")] == \
+    ["θεον", "ιησουσ", "πνευματοσ", "ανθρωποσ", "πνευματικον", "σταυρον", "δωδεκα", "θν", "και"]
+assert [K.moeglich(*x) for x in (("=θν", ["θεον"]), ("=πρ", ["πατερ"]), ("=πρ", ["λογοσ"]), ("$γ", ["τριτη"]), ("$γ", ["ουσ", "ωνομασεν"]))] == \
+    [False, True, False, True, False]
+petrus = {e["source"].removeprefix("WIT-GA-"): e["result"] for e in K.main("1PE.5.2", schreiben=False)["entries"]
+          if e["variant"].endswith("1PE-005-002-02") and e["hand"] == "first"}
+assert [petrus.get(z) for z in ("01", "02", "P72", "03")] == ["R1", "R1", "R1", "R2"], petrus
+# Zusätzliche Verse (Mt 17,21 steht in 04, 05, 032, nicht in 01, 03), Mischformen (Mt 24,48: 04, 05 haben ἐλθεῖν in der Wortfolge der anderen Lesart)
+# und wiederkehrender Wortlaut (1 Joh 5,13: «die ihr glaubt …» steht in 01, 03 erst am Versende, wie im SBLGNT)
+for stelle, var, soll in (("MAT.17.20", "MAT-017-020-04", {"01": "R1", "03": "R1", "04": "R2", "05": "R2", "032": "R2"}),
+                          ("MAT.24.48", "MAT-024-048-01", {"01": "R1", "032": "R2", "04": "other", "05": "other"}),
+                          ("1JN.5.13", "1JN-005-013-01", {"01": "R1", "03": "R1"}),
+                          ("MAT.23.12-MAT.23.13", "MAT-023-012-01", {"01": "R1", "032": "R2"}),   # Vers 14 steht in 032 vor Vers 13
+                          ("MRK.12.33", "MRK-012-033-02", {"01": "R1", "02": "R2", "03": "R1"}),   # ähnlicher Satzbau, anderes Wort
+                          ("MAT.16.13", "MAT-016-013-01", {"01": "R1", "032": "other"}),   # nur ein Kleinwort (με) mehr
+                          ("1PE.3.21", "1PE-003-021-01", {"04": "other"}),   # «uns» ist nicht «euch»
+                          ("MRK.5.41", "MRK-005-041-02", {"01": "R1", "P45": "unclear"}),   # in 𝔓45 nur ergänzt
+                          ("JHN.1.34", "JHN-001-034-01", {"P5": "unclear"}),   # nur der letzte Buchstabe sichtbar
+                          ("JHN.14.15", "JHN-014-015-01", {"03": "R1", "P75": "unclear"}),   # gerade der entscheidende Buchstabe fehlt
+                          ("JHN.19.28", "JHN-019-028-01", {"01": "R1", "P66": "R1"}),   # als ergänzt markiert, der erhaltene Rest entscheidet
+                          ("JUD.1.22-JUD.1.23", "JUD-001-022-02", {"01": "R1", "02": "R1", "03": "R2"})):   # Lesart über zwei Verse
+    ist = {e["source"][7:]: e["result"] for e in K.main(stelle, schreiben=False)["entries"] if e["variant"].endswith(var) and e["hand"] == "first"}
+    assert {k: ist.get(k) for k in soll} == soll, (stelle, ist)
 print(f"PASS: {verse} Verse der CNTR-Texte liegen beim richtigen Vers des SBLGNT")
 print("PASS: Versifikation hebräisch -> KJV (Joel, Psalmüberschrift, Num 25/26, Jes 63/64, Neh 7,68; Stellen ohne Text)")
 print("PASS: Zählung der alten Übersetzungen (Septuaginta, Vulgata, Peschitta, Koptisch): bekannte Stellen, Ziele, Psalmen")

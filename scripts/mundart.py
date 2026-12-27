@@ -91,6 +91,8 @@ _ZIEL_R4 = {"zügnis": "züügnis", "zügnisse": "züügnisse", "ellei": "elei",
             "voruussag": "vorussag", "voruussetze": "vorussetze", "voruusgsetzt": "vorusgsetzt",
             "chilelich": "chirchlich", "chilchlich": "chirchlich", "straaf": "straf",
             "düütsch": "tüütsch", "düütschi": "tüütschi", "düütsche": "tüütsche", "züridüütsch": "züritüütsch"}
+_ERGAENZT["2 (2026-12-28)"] = "deet böim abzele uusrächne zuekumft"   # aus der Prüfung von 3. Mose; «Berg» → «Bärg» (Regel 1.6) erst aufnehmen, wenn [[GEN.22.14]] angeglichen ist
+_ZIEL_LEV = {"deet": "dört", "böim": "bäum", "abzele": "abzelle", "uusrächne": "usrächne", "zuekumft": "zuekunft"}
 _ZIEL = {
     "broot": "brot", "taag": "tag", "aabig": "abig", "raat": "rat", "schlaaf": "schlaf",
     "schlaafe": "schlafe", "lüüg": "lüg", "ee": "ehe", "vee": "veh", "befeel": "befehl", "befole": "befohle",
@@ -111,6 +113,7 @@ _ZIEL = {
 }
 _ZIEL.update(_ZIEL_R3)
 _ZIEL.update(_ZIEL_R4)
+_ZIEL.update(_ZIEL_LEV)
 for _regel, _woerter in _ERGAENZT.items():
     for _w in _woerter.split():
         WORTLISTE.setdefault(_w, (_ZIEL[_w], _regel))
@@ -125,7 +128,7 @@ MUSTER = [
     # «zum Gott d Ehr z gää» (Zweck: zum … z) bleibt; «em» ist oft Fürwort («seit em Jesus» = sagt ihm Jesus)
     # Gott mit Bestimmung ist Gattungswort und behält den Artikel (Entscheid Andi Neck 2026-11-24): «de Gott vom
     # Abraham», «de Gott vo Israel»; mit Adjektiv («de einzig wahr Gott») trifft das Muster ohnehin nicht
-    (re.compile(r"\b(?:[Dd]e|[Vv]om|[Bb]im) (?:Jesus|Gott(?! vom?\b))\b|\b[Zz]um (?:Jesus|Gott(?! vom?\b))\b(?![^.,;:!?»]{0,40}\bz [a-zäöü])"), "Artikel vor Gott/Jesus", "2 Artikel", "Jesus, Gott; vo/zu/bi Jesus"),
+    (re.compile(r"\b(?:[Dd]e|[Vv]om|[Bb]im) (?:Jesus|Gott(?! (?:und Vatter )?vom?\b))\b|\b[Zz]um (?:Jesus|Gott(?! (?:und Vatter )?vom?\b))\b(?![^.,;:!?»]{0,40}\bz [a-zäöü])"), "Artikel vor Gott/Jesus", "2 Artikel", "Jesus, Gott; vo/zu/bi Jesus"),
     # Gegenrichtung: «Gott vo Israel», «Gott vom Fride» ohne Artikel → «de Gott vo …»; ausgenommen, wo «vo/vom» zum Verb
     # oder zu einem anderen Wort gehört («Gott vo ganzem Herze liebe», «laat Gott vom Böse ab», «was Gott vo sich seit»,
     # «underscheidet de Geischt vo Gott vom Geischt …»)

@@ -1,0 +1,175 @@
+{
+ "id": "CORE-GEN-025-001-006",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.25.1-GEN.25.6",
+ "target": "TU-GEN-025-001-006",
+ "core_de": "Abraham hat mit Ketura sechs weitere Söhne; alles, was ihm gehört, gibt er Isaak, die Söhne der Nebenfrauen schickt er mit Geschenken nach Osten.",
+ "gist_de": "Abraham hat mit Ketura weitere Söhne, gibt aber alles, was ihm gehört, Isaak.",
+ "mode": "genealogy",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Ketura – Nachkommen – Erbe",
+    "range": "GEN.25.1-GEN.25.6",
+    "elements": [
+     {
+      "label": "Abraham nimmt noch einmal eine Frau: Ketura",
+      "ref": "GEN.25.1",
+      "role": "Eröffnung"
+     },
+     {
+      "label": "Nachkommen Keturas",
+      "ref": "GEN.25.2-GEN.25.4",
+      "role": "Stammbaum",
+      "child": "s2"
+     },
+     {
+      "label": "Wer was bekommt",
+      "ref": "GEN.25.5-GEN.25.6",
+      "role": "Erbe",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "GEN.25.1",
+       "note": "Wann Abraham Ketura zur Frau nimmt, sagt der Text nicht; es muss nicht erst nach Saras Tod gewesen sein."
+      },
+      {
+       "ref": "GEN.25.6",
+       "note": "Welche Nebenfrauen gemeint sind, sagt der Text nicht; wohl Hagar und Ketura."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.24.36"
+       ],
+       "note": "Der Knecht sagt dort schon, dass Abraham Isaak alles gegeben hat."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "tree",
+    "subtype": "Söhne Keturas",
+    "range": "GEN.25.2-GEN.25.4",
+    "elements": [
+     {
+      "label": "Simran",
+      "ref": "GEN.25.2",
+      "role": "Glied"
+     },
+     {
+      "label": "Jokschan → Saba und Dedan; Dedan → Aschuriter, Letuschiter, Lëummiter",
+      "ref": "GEN.25.2-GEN.25.3",
+      "role": "Glied"
+     },
+     {
+      "label": "Medan",
+      "ref": "GEN.25.2",
+      "role": "Glied"
+     },
+     {
+      "label": "Midian → Efa, Efer, Henoch, Abida, Eldaa",
+      "ref": "GEN.25.2-GEN.25.4",
+      "role": "Glied"
+     },
+     {
+      "label": "Jischbak",
+      "ref": "GEN.25.2",
+      "role": "Glied"
+     },
+     {
+      "label": "Schuach",
+      "ref": "GEN.25.2",
+      "role": "Glied"
+     }
+    ],
+    "visual": "tree",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "contrast",
+    "subtype": "Isaak und die Söhne der Nebenfrauen",
+    "range": "GEN.25.5-GEN.25.6",
+    "elements": [
+     {
+      "label": "Isaak bekommt alles, was Abraham gehört",
+      "ref": "GEN.25.5",
+      "role": "Erbe"
+     },
+     {
+      "label": "Die Söhne der Nebenfrauen bekommen Geschenke und werden von Isaak weg in das Land des Ostens geschickt",
+      "ref": "GEN.25.6",
+      "role": "Abfindung"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.25.1-GEN.25.4",
+   "text_de": "Ketura gebiert Abraham Simran, Jokschan, Medan, Midian, Jischbak und Schuach; Jokschan zeugt Saba und Dedan, von Dedan stammen die Aschuriter, Letuschiter und Lëummiter; Midians Söhne sind Efa, Efer, Henoch, Abida und Eldaa.",
+   "reason_de": "Ein Stammbaum zählt als ein Moment mit allen Gliedern (Kriterium 1).",
+   "keywords": [
+    "Ketura",
+    "Midian",
+    "Jokschan zeugte Saba und Dedan"
+   ]
+  },
+  {
+   "reference": "GEN.25.5-GEN.25.6",
+   "text_de": "Abraham gibt alles Isaak; den Söhnen der Nebenfrauen gibt er Geschenke und schickt sie noch zu seinen Lebzeiten nach Osten.",
+   "reason_de": "Isaak ist der Erbe (Kriterien 1 und 3).",
+   "keywords": [
+    "alles, was ihm gehörte, Isaak",
+    "Geschenke",
+    "in das Land des Ostens"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der Schlusssatz «Diese alle waren Nachkommen Keturas» (25,4) – in structure"
+ ],
+ "persons": [
+  "FIG-ABRAHAM",
+  "FIG-ISAAK"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.25.1-GEN.25.6",
+   "fingerprint": "e0c4030bbf5a5992"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle Namen des Stammbaums und die Aufteilung des Erbes mit 25,1–6 verglichen; vollständig und richtig zugeordnet.",
+  "changes_de": []
+ }
+}
