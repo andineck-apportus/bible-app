@@ -79,7 +79,7 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Kapitelbild zeigt jeden Abschnitt in einem seiner Felder (höchstens 4 Felder, ein Feld darf mehrere Abschnitte bündeln,
    z. B. als Raster oder Gliederungsbild). Geprüft von `kernanalyse.py`, `zusammenfassungen.py` und `bildauftraege.py`.
 10. **Anweisungen bleiben Anweisungen** (2026-12-27, aus 3. Mose). In Gesetzen und Weisungen stehen Kernaussage, Momente und
-   Zusammenfassung mit «soll» bzw. «darf», wie der Lesetext; das Präsens steht nur in den Stichworten der Struktur. Schreibt ein
+   Zusammenfassung mit «soll» bzw. «darf», wie der Lesetext, auch im Kurzsatz (`gist_de`); das Präsens steht nur in den Stichworten der Struktur. Schreibt ein
    Buch dieselbe Handlung mehrmals vor (Handauflegen, Blut, Fett), nennt jeder Abschnitt sie vollständig, das Kapitel nur
    einmal, dazu die Abweichungen.
 

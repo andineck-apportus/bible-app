@@ -91,9 +91,8 @@ _ZIEL_R4 = {"zügnis": "züügnis", "zügnisse": "züügnisse", "ellei": "elei",
             "voruussag": "vorussag", "voruussetze": "vorussetze", "voruusgsetzt": "vorusgsetzt",
             "chilelich": "chirchlich", "chilchlich": "chirchlich", "straaf": "straf",
             "düütsch": "tüütsch", "düütschi": "tüütschi", "düütsche": "tüütsche", "züridüütsch": "züritüütsch"}
-_ERGAENZT["1.6 (2026-12-28)"] = "berg"   # aus der Prüfung von 3. Mose: Formen, die das Regelwerk schon festlegt, die aber niemand meldete
-_ERGAENZT["2 (2026-12-28)"] = "deet böim abzele uusrächne zuekumft"
-_ZIEL_LEV = {"berg": "bärg", "deet": "dört", "böim": "bäum", "abzele": "abzelle", "uusrächne": "usrächne", "zuekumft": "zuekunft"}
+_ERGAENZT["2 (2026-12-28)"] = "deet böim abzele uusrächne zuekumft"   # aus der Prüfung von 3. Mose; «Berg» → «Bärg» (Regel 1.6) erst aufnehmen, wenn [[GEN.22.14]] angeglichen ist
+_ZIEL_LEV = {"deet": "dört", "böim": "bäum", "abzele": "abzelle", "uusrächne": "usrächne", "zuekumft": "zuekunft"}
 _ZIEL = {
     "broot": "brot", "taag": "tag", "aabig": "abig", "raat": "rat", "schlaaf": "schlaf",
     "schlaafe": "schlafe", "lüüg": "lüg", "ee": "ehe", "vee": "veh", "befeel": "befehl", "befole": "befohle",
