@@ -1,0 +1,186 @@
+{
+ "id": "CORE-LEV-027-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "LEV.27.1-LEV.27.8",
+ "target": "TU-LEV-027-001-008",
+ "core_de": "Erfüllt jemand für JHWH ein Gelübde nach dem Schätzwert für Personen, soll sich der Betrag nach Alter und Geschlecht richten, von drei bis fünfzig Schekel Silber; ist jemand dafür zu arm, soll der Priester danach schätzen, was er sich leisten kann.",
+ "gist_de": "Erfüllt jemand für JHWH ein Gelübde nach dem Schätzwert für Personen, soll sich der Betrag nach Alter und Geschlecht richten. Ist jemand zu arm, soll der Priester danach schätzen, was er sich leisten kann.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "condition",
+    "subtype": "Rechtsfall mit Tarif und Ausnahme",
+    "range": "LEV.27.1-LEV.27.8",
+    "elements": [
+     {
+      "label": "→ fester Schätzwert nach Alter und Geschlecht, nach dem Schekel des Heiligtums",
+      "ref": "LEV.27.2-LEV.27.7",
+      "role": "Gelübde für JHWH",
+      "child": "s2"
+     },
+     {
+      "label": "→ vor den Priester stellen; er schätzt danach, was der leisten kann, der das Gelübde abgelegt hat",
+      "ref": "LEV.27.8",
+      "role": "Zu arm dafür"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "LEV.27.1"
+       ]
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-GRUPPE-ISRAEL (durch Mose)",
+       "refs": [
+        "LEV.27.2-LEV.27.8"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Vorschrift für einen Fall",
+       "ref": "LEV.27.2-LEV.27.8"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "LEV.27.2",
+       "note": "Das Verb hinter «ein Gelübde erfüllt» ist unsicher; auch möglich: «ausdrücklich ein Gelübde ablegt»."
+      },
+      {
+       "ref": "LEV.27.8",
+       "note": "Wer vor den Priester gestellt wird, der versprochene Mensch oder der, der das Gelübde abgelegt hat, lässt der Text offen."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "matrix",
+    "subtype": "Alter × Geschlecht, Beträge in Schekel Silber",
+    "range": "LEV.27.3-LEV.27.7",
+    "elements": [
+     {
+      "label": "50",
+      "ref": "LEV.27.3",
+      "row": "20 bis 60 Jahre",
+      "col": "männlich"
+     },
+     {
+      "label": "30",
+      "ref": "LEV.27.4",
+      "row": "20 bis 60 Jahre",
+      "col": "weiblich"
+     },
+     {
+      "label": "20",
+      "ref": "LEV.27.5",
+      "row": "5 bis 20 Jahre",
+      "col": "männlich"
+     },
+     {
+      "label": "10",
+      "ref": "LEV.27.5",
+      "row": "5 bis 20 Jahre",
+      "col": "weiblich"
+     },
+     {
+      "label": "5",
+      "ref": "LEV.27.6",
+      "row": "1 Monat bis 5 Jahre",
+      "col": "männlich"
+     },
+     {
+      "label": "3",
+      "ref": "LEV.27.6",
+      "row": "1 Monat bis 5 Jahre",
+      "col": "weiblich"
+     },
+     {
+      "label": "15",
+      "ref": "LEV.27.7",
+      "row": "60 Jahre und darüber",
+      "col": "männlich"
+     },
+     {
+      "label": "10",
+      "ref": "LEV.27.7",
+      "row": "60 Jahre und darüber",
+      "col": "weiblich"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "ref": "LEV.27.3-LEV.27.7",
+       "note": "Einen Grund für die Beträge nennt der Text nicht."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "LEV.27.2-LEV.27.7",
+   "text_de": "Bei einem Gelübde soll der Schätzwert für Personen nach Alter und Geschlecht zwischen drei und fünfzig Schekel Silber liegen.",
+   "reason_de": "Der Fall und die Reihe der Beträge (Kriterium 1).",
+   "keywords": [
+    "ein Gelübde erfüllt",
+    "Schätzwert für Personen",
+    "fünfzig Schekel Silber",
+    "drei Schekel Silber"
+   ]
+  },
+  {
+   "reference": "LEV.27.8",
+   "text_de": "Ist jemand zu arm dafür, soll der Priester danach schätzen, was sich der leisten kann, der das Gelübde abgelegt hat.",
+   "reason_de": "Ausnahme (Kriterien 1 und 2).",
+   "keywords": [
+    "zu arm ist für deinen Schätzwert",
+    "was sich der leisten kann"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Einleitung der Rede (27,1–2) – in der Zusammenfassung kurz"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GRUPPE-PRIESTER"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "LEV.27.1-LEV.27.8",
+   "fingerprint": "ffc101f820e81192"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
