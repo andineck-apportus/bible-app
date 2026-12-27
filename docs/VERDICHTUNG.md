@@ -90,6 +90,10 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
 11. **Berichte in der Wir-Form** (2026-12-28, Apostelgeschichte 16; 20–21; 27–28). Sagt der Erzähler «wir», steht in der
    Zusammenfassung «Paulus und seine Begleiter» oder «sie»; dass der Erzähler hier «wir» sagt, steht in der Struktur
    (`speakers`), nicht in der Zusammenfassung. Wer gemeint ist, bleibt offen, wenn der Text es nicht sagt.
+12. **Jede Zusammenfassung ist für sich verständlich** (2026-12-28). Sie nennt die Handelnden am Anfang mit Namen, nicht mit
+   «sie» oder «dieses Wort» im Rückgriff auf den Abschnitt davor; sagt der Text selbst nicht, wer gemeint ist, bleibt das so.
+   Titel und Kurzsätze geben Ankündigungen als Ankündigung wieder wie die Zusammenfassung («Der Herr will Paulus zu den
+   Heiden senden», [[ACT.22.21]]).
 
 ## Die Kernanalyse
 
