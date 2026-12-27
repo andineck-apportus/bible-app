@@ -119,6 +119,8 @@ Ordnungszahl `erscht`, `zweit`, `dritt`. Nach Zahl Einzahl bei Massen: `zwei Gla
   `laa` (laat, lönd, glaa), `säge` (seit, säged, gseit), `gseh` (gseht, gsehnd, gseh), `wärde` (wird, wärded, worde),
   `chöne` (cha, chönd), `wele` (wott, wänd), `müese` (mues, müend), `söle` (söll, söled), `dörfe` (darf, dörfed),
   `wüsse` (weiss, wüssed, gwüsst).
+- `trete`, `uftrete`, `füretrete`: Grundform und Gegenwart mit `e` (`si treted uuf`, `si lönd Züüge la uftrete`), nur das
+  Mittelwort mit `ä` (`er isch ufträtte`). Nach `la` und `z` steht die Grundform.
 - **Zukunft** meist im Präsens mit Zeitangabe (`er chunnt bald`, `dänn gsehnd er`); `wärde` + Infinitiv nur für
   Vermutung oder wo der Urtext das Künftige betont und es sonst unklar bliebe.
 - **Passiv** sparsam; die Mundart zieht das Aktiv vor (`me hät en …`). Beim göttlichen Passiv des Urtexts (Gott als
