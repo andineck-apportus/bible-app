@@ -472,3 +472,6 @@ kbd{display:inline-block;min-width:22px;padding:1px 6px;border-radius:6px;backgr
 @media (max-width:599px){.f5{gap:22px}.f5 .fz{box-shadow:0 0 0 3px var(--bg)}}
 @media (max-width:599px){.bn{font-size:11px}.bn.b-tal,.bn.b-punkt,.bn.b-wasser{font-size:10.5px}}
 .gkt .mw~.ln{margin-left:.35em}
+/* Knöpfe auf der Karte: nebeneinander nach Inhalt, unabhängig von der Schriftbreite. Schmal steht der Massstab über den Knöpfen. */
+.ko{position:absolute;left:12px;top:12px;right:68px;display:flex;flex-wrap:wrap;gap:6px 8px;pointer-events:none}.ko>*{pointer-events:auto}.ko :is(.kh,.kgz){position:static}
+@media (max-width:599px){.kmass{bottom:62px}.kg3{right:12px}.kg3 button{white-space:nowrap;padding:0 12px}}
