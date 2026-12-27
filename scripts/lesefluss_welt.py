@@ -20,7 +20,7 @@ LEMMA = {"Ναθαναήλ": "natanael", "Νικόδημος": "nikodemus", "Μ�
 AT_NAMEN = {"RUT": "rut noomi orpa boas elimelech machlon kiljon obed isai david perez tamar rahel lea hezron ram amminadab nachschon salmon",
             "JON": "jona", "OBA": "obadja"}
 # Abweichende Namensformen im Text der Geschlechtsregister
-FORM = {"noah": "Noach", "asa": "Asaf", "amon": "Amos", "jojachin": "Jechonja", "obed": "Jobel|Obed", "salmon": "Salmon|Salma|Sala"}
+FORM = {"asa": "Asaf", "amon": "Amos", "jojachin": "Jechonja", "obed": "Jobel|Obed", "salmon": "Salmon|Salma|Sala"}
 
 
 def lies(p):

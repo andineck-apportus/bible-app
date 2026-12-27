@@ -1,0 +1,150 @@
+{
+ "id": "CORE-GEN-002-001-003",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.2.1-GEN.2.3",
+ "target": "TU-GEN-002-001-003",
+ "core_de": "Himmel und Erde sind vollendet; am siebten Tag ruht Gott von seinem ganzen Werk, segnet diesen Tag und erklärt ihn für heilig.",
+ "gist_de": "Gott ruht am siebten Tag von seinem Werk, segnet diesen Tag und erklärt ihn für heilig.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Vollendung – Ruhe – Segen",
+    "range": "GEN.2.1-GEN.2.3",
+    "elements": [
+     {
+      "label": "Himmel und Erde vollendet, mit ihrem ganzen Heer",
+      "ref": "GEN.2.1",
+      "role": "Vollendung"
+     },
+     {
+      "label": "Gott vollendet am siebten Tag sein Werk und ruht",
+      "ref": "GEN.2.2",
+      "role": "Ruhe"
+     },
+     {
+      "label": "Der siebte Tag: gesegnet und heilig",
+      "ref": "GEN.2.3",
+      "role": "Segen",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "siebter Tag",
+       "refs": [
+        "GEN.2.2",
+        "GEN.2.3"
+       ],
+       "role": "dreimal genannt"
+      },
+      {
+       "word": "sein Werk, das er gemacht hatte",
+       "refs": [
+        "GEN.2.2",
+        "GEN.2.3"
+       ],
+       "role": "dreimal, zuletzt «das Gott geschaffen und gemacht hatte»"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "GEN.2.2-GEN.2.3",
+       "note": "Beim siebten Tag fehlt der Satz «Es wurde Abend, und es wurde Morgen», der die sechs Tage abschliesst."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "GEN.2.2",
+       "note": "Septuaginta, Peschitta und samaritanischer Text lesen am Anfang «am sechsten Tag»; siehe Entscheid beim Vers."
+      }
+     ],
+     "wordplay": [
+      {
+       "ref": "GEN.2.2",
+       "word": "ruhen",
+       "note": "Im hebräischen Verb klingt «Sabbat» an; das Wort selbst steht hier nicht."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Segen ← Begründung",
+    "range": "GEN.2.3",
+    "elements": [
+     {
+      "label": "Gott segnet den siebten Tag und erklärt ihn für heilig",
+      "ref": "GEN.2.3",
+      "role": "Segen"
+     },
+     {
+      "label": "denn an ihm ruhte er von seinem ganzen Werk",
+      "ref": "GEN.2.3",
+      "role": "Begründung"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.2.1-GEN.2.2",
+   "text_de": "Himmel und Erde sind vollendet; am siebten Tag vollendet Gott sein Werk und ruht von allem, was er gemacht hat.",
+   "reason_de": "Schluss der Schöpfungswoche (Kriterium 3).",
+   "keywords": [
+    "vollendet mit ihrem ganzen Heer",
+    "er ruhte am siebten Tag"
+   ]
+  },
+  {
+   "reference": "GEN.2.3",
+   "text_de": "Gott segnet den siebten Tag und erklärt ihn für heilig, weil er an ihm von seinem ganzen Werk ruhte.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); die Begründung gehört dazu.",
+   "keywords": [
+    "segnete den siebten Tag",
+    "erklärte ihn für heilig"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wiederholungen («sein Werk, das er gemacht hatte») – zusammengezogen"
+ ],
+ "persons": [
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.2.1-GEN.2.3",
+   "fingerprint": "f8ae0b039bd0c491"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Vollendung, Ruhe, Segen und Begründung stimmen; die abweichende Lesart «am sechsten Tag» steht als Textform, nicht im Lesetext.",
+  "changes_de": []
+ }
+}

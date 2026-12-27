@@ -1,0 +1,166 @@
+{
+ "id": "CORE-GEN-005-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.5.1-GEN.5.5",
+ "target": "TU-GEN-005-001-005",
+ "core_de": "Das Verzeichnis beginnt mit Adam: Gott hat den Menschen in seiner Ähnlichkeit gemacht, und Adam zeugt einen Sohn in seiner eigenen Ähnlichkeit, Set.",
+ "gist_de": "Gott hat den Menschen in seiner Ähnlichkeit gemacht; Adam zeugt Set in seiner eigenen Ähnlichkeit und stirbt.",
+ "mode": "genealogy",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Überschrift – Rückblick – Eintrag Adam",
+    "range": "GEN.5.1-GEN.5.5",
+    "elements": [
+     {
+      "label": "Das Buch der Geschichte von Adam",
+      "ref": "GEN.5.1",
+      "role": "Überschrift"
+     },
+     {
+      "label": "Gott schuf den Menschen in der Ähnlichkeit Gottes, männlich und weiblich, segnete sie und nannte sie Mensch",
+      "ref": "GEN.5.1-GEN.5.2",
+      "role": "Rückblick"
+     },
+     {
+      "label": "Eintrag Adam",
+      "ref": "GEN.5.3-GEN.5.5",
+      "role": "1. Glied",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Ähnlichkeit",
+       "refs": [
+        "GEN.1.26",
+        "GEN.5.1",
+        "GEN.5.3"
+       ],
+       "role": "Gott → Mensch, Adam → Set"
+      },
+      {
+       "word": "Das ist das Buch der Geschichte von",
+       "refs": [
+        "GEN.2.4",
+        "GEN.5.1",
+        "GEN.6.9"
+       ],
+       "role": "Überschrift, die das Buch gliedert"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "GEN.5.3",
+       "note": "Septuaginta und samaritanischer Text nennen in diesem Kapitel zum Teil andere Zahlen; der Lesetext folgt dem hebräischen Text. Siehe Entscheid beim Vers."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "sequence",
+    "subtype": "Muster eines Eintrags",
+    "range": "GEN.5.3-GEN.5.5",
+    "elements": [
+     {
+      "label": "130 Jahre → zeugt Set, in seiner Ähnlichkeit, nach seinem Bild",
+      "ref": "GEN.5.3",
+      "role": "Sohn"
+     },
+     {
+      "label": "noch 800 Jahre, Söhne und Töchter",
+      "ref": "GEN.5.4",
+      "role": "weitere Jahre"
+     },
+     {
+      "label": "zusammen 930 Jahre, und er starb",
+      "ref": "GEN.5.5",
+      "role": "Summe und Tod"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "und er starb",
+       "refs": [
+        "GEN.5.5"
+       ],
+       "role": "Schlussformel des Eintrags"
+      }
+     ],
+     "numbers": [
+      {
+       "ref": "GEN.5.3-GEN.5.5",
+       "note": "130 + 800 = 930"
+      }
+     ]
+    },
+    "visual": "timeline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.5.1-GEN.5.2",
+   "text_de": "Das Buch der Geschichte von Adam: Gott schuf den Menschen in der Ähnlichkeit Gottes, männlich und weiblich, segnete sie und gab ihnen den Namen Mensch.",
+   "reason_de": "Überschrift und Rückblick auf Kapitel 1 (Kriterium 2).",
+   "keywords": [
+    "das Buch der Geschichte von Adam",
+    "in der Ähnlichkeit Gottes",
+    "den Namen Mensch"
+   ]
+  },
+  {
+   "reference": "GEN.5.3-GEN.5.5",
+   "text_de": "Adam zeugt mit hundertdreissig Jahren Set, in seiner Ähnlichkeit, nach seinem Bild; er lebt neunhundertdreissig Jahre und stirbt.",
+   "reason_de": "Erstes Glied des Stammbaums und Muster für alle weiteren (Kriterien 1 und 2).",
+   "keywords": [
+    "in seiner Ähnlichkeit, nach seinem Bild",
+    "den Namen Set",
+    "er starb"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Weitere Söhne und Töchter Adams (5,4) – Formel, in structure"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-ADAM"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.5.1-GEN.5.5",
+   "fingerprint": "0882b8c0c25669b7"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Überschrift, Rückblick und Eintrag Adam stimmen; 130 + 800 = 930 nachgerechnet.",
+  "changes_de": [
+   "Zusammenfassung, gsw: «lueget» → «luegt», Schreibung nach Bestand."
+  ]
+ }
+}

@@ -13,6 +13,7 @@ Prüft:
 - Umfang je Ebene (Abschnitt 2–6, so lang wie nötig, ohne relevanten Verlust; Kapitel 3–5, Buch 4–6 Sätze; Mundart gleich viele Sätze ±1); strukturierte Zusammenfassung:
   Zeilen mit «– » sind eine Liste aller Glieder (zählt als ein Satz, beliebig viele Punkte, Mundart gleich viele);
 - kein «ß»;
+- Mundart nach docs/ZUERITUEUETSCH.md (scripts/mundart.py, wie im Validator);
 - keine Stellen-Marken (Zusammenfassungen werden als reiner Text gezeigt);
 - die Momente der Kernanalyse kommen vor: je Moment mindestens ein Schlüsselwort oder ein Wort aus dem Momentsatz
   (Hinweis, kein Fehler).
@@ -37,6 +38,7 @@ D = ROOT / "data"
 sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "scripts/authoring"))
 import localizations  # noqa: E402
+import mundart  # noqa: E402
 from _lib import SUMMARY_SRC, load_summary_overrides  # noqa: E402
 
 LANG = "gsw-u-sd-chzh"
@@ -100,6 +102,8 @@ def check(e, errs, warns):
             errs.append(f"{e['core']}: «ß» in {k}")
         if "[[" in e[k]:
             errs.append(f"{e['core']}: Stellen-Marke in {k} (reiner Text verlangt)")
+    for gef, regel, neu in mundart.pruefe(e["gsw"]):   # gleiche Prüfung wie im Validator, schon beim Schreiben
+        errs.append(f"{e['core']}: Mundart «{gef}» → «{neu}» (Regel {regel}, docs/ZUERITUEUETSCH.md)")
     if core["level"] == "chapter" and core.get("children"):
         # Kapitel: die Kernaussage jedes Abschnitts ist enthalten (Hinweis Andi Neck 2026-10-24); geprüft wird, ob jeder
         # Abschnitt mit einem Schlüsselwort oder einem Wort seiner Kernaussage vorkommt (Inhalt prüft die getrennte Instanz)

@@ -1,0 +1,318 @@
+{
+ "id": "CORE-GEN-027",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "GEN.27.1-GEN.27.46",
+ "target": "SUM-CH-GEN-027",
+ "children": [
+  "CORE-GEN-027-001-004",
+  "CORE-GEN-027-005-017",
+  "CORE-GEN-027-018-029",
+  "CORE-GEN-027-030-040",
+  "CORE-GEN-027-041-046"
+ ],
+ "core_de": "Auf Rebekkas Befehl gibt sich Jakob als Esau aus und erhält von Isaak den Segen, der Esau gelten sollte; zu Esau sagt Isaak, er werde seinem Bruder dienen; Esau will Jakob töten, und Rebekka fordert Jakob zur Flucht nach Haran auf.",
+ "gist_de": "In Esaus Kleidern erhält Jakob den Segen, den Isaak Esau geben wollte; Esau will ihn töten, und Jakob soll fliehen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftrag – Plan – Segen – Esaus Bitte – Rat zur Flucht",
+    "range": "GEN.27.1-GEN.27.46",
+    "elements": [
+     {
+      "label": "Isaak will Esau segnen und schickt ihn auf die Jagd",
+      "ref": "GEN.27.1-GEN.27.4",
+      "role": "Abschnitt: Auftrag"
+     },
+     {
+      "label": "Rebekka schickt Jakob an Esaus Stelle, mit Essen, Kleidern und Fellen",
+      "ref": "GEN.27.5-GEN.27.17",
+      "role": "Abschnitt: Plan"
+     },
+     {
+      "label": "Isaak erkennt Jakob nicht und segnet ihn",
+      "ref": "GEN.27.18-GEN.27.29",
+      "role": "Abschnitt: Segen"
+     },
+     {
+      "label": "Esau kommt zurück, bittet weinend um einen Segen und bekommt ein anderes Wort",
+      "ref": "GEN.27.30-GEN.27.40",
+      "role": "Abschnitt: Esaus Bitte"
+     },
+     {
+      "label": "Esau will Jakob töten; Rebekka rät Jakob zur Flucht und klagt vor Isaak über die Töchter Hets",
+      "ref": "GEN.27.41-GEN.27.46",
+      "role": "Abschnitt: Rat zur Flucht"
+     },
+     {
+      "label": "Querstruktur: Jakob und Esau vor dem Vater",
+      "ref": "GEN.27.18-GEN.27.33",
+      "role": "Vergleich der Begegnungen",
+      "child": "s2"
+     },
+     {
+      "label": "Querstruktur: Isaaks Worte an Jakob und an Esau",
+      "ref": "GEN.27.28-GEN.27.40",
+      "role": "Vergleich der Worte",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "segnen, Segen",
+       "refs": [
+        "GEN.27.4",
+        "GEN.27.7",
+        "GEN.27.10",
+        "GEN.27.12",
+        "GEN.27.19",
+        "GEN.27.23",
+        "GEN.27.25",
+        "GEN.27.27",
+        "GEN.27.29",
+        "GEN.27.30",
+        "GEN.27.31",
+        "GEN.27.33",
+        "GEN.27.34",
+        "GEN.27.35",
+        "GEN.27.36",
+        "GEN.27.38",
+        "GEN.27.41"
+       ],
+       "role": "23-mal in 27,4–41: siebzehnmal das Verb, sechsmal das Nomen; trägt das ganze Kapitel"
+      },
+      {
+       "word": "Bruder",
+       "refs": [
+        "GEN.27.6",
+        "GEN.27.11",
+        "GEN.27.23",
+        "GEN.27.29",
+        "GEN.27.30",
+        "GEN.27.35",
+        "GEN.27.37",
+        "GEN.27.40",
+        "GEN.27.41",
+        "GEN.27.42",
+        "GEN.27.43",
+        "GEN.27.44",
+        "GEN.27.45"
+       ],
+       "role": "dreizehnmal; meist für Jakob und Esau, in 27,43 für Laban, den Bruder Rebekkas"
+      },
+      {
+       "word": "hör auf meine Stimme",
+       "refs": [
+        "GEN.27.8",
+        "GEN.27.13",
+        "GEN.27.43"
+       ],
+       "role": "dreimal Rebekka zu Jakob: beim Plan, nach seinem Einwand und beim Rat zur Flucht"
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "GEN.27.46",
+       "note": "Das Kapitel endet mit Rebekkas Frage; Jakob ist noch nicht aufgebrochen."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "Jakob ↔ Esau vor Isaak",
+    "range": "GEN.27.18-GEN.27.33",
+    "elements": [
+     {
+      "label": "Jakob: «Mein Vater!» ↔ Esau: «Mein Vater möge aufstehen»",
+      "ref": "GEN.27.18",
+      "role": "Anrede",
+      "links": [
+       "GEN.27.31"
+      ]
+     },
+     {
+      "label": "Isaak: «Wer bist du, mein Sohn?» ↔ «Wer bist du?»",
+      "ref": "GEN.27.18",
+      "role": "Frage",
+      "links": [
+       "GEN.27.32"
+      ]
+     },
+     {
+      "label": "Jakob: «Ich bin Esau, dein Erstgeborener» ↔ Esau: «Ich bin dein Sohn, dein Erstgeborener, Esau»",
+      "ref": "GEN.27.19",
+      "role": "Antwort",
+      "links": [
+       "GEN.27.32"
+      ]
+     },
+     {
+      "label": "Beide: vom Wild essen, «damit deine Seele mich segnet»",
+      "ref": "GEN.27.19",
+      "role": "Bitte",
+      "links": [
+       "GEN.27.31"
+      ]
+     },
+     {
+      "label": "Isaak isst und segnet Jakob ↔ Isaak erschrickt; er hat schon gegessen und gesegnet",
+      "ref": "GEN.27.25-GEN.27.29",
+      "role": "Ausgang",
+      "links": [
+       "GEN.27.33"
+      ]
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "contrast",
+    "subtype": "Wort an Jakob ↔ Wort an Esau",
+    "range": "GEN.27.28-GEN.27.40",
+    "elements": [
+     {
+      "label": "Jakob: vom Tau des Himmels und vom Fett der Erde ↔ Esau: fern vom Fett der Erde und fern vom Tau des Himmels",
+      "ref": "GEN.27.28",
+      "role": "Land",
+      "links": [
+       "GEN.27.39"
+      ]
+     },
+     {
+      "label": "Jakob: Sei Herr über deine Brüder ↔ Esau: Deinem Bruder wirst du dienen",
+      "ref": "GEN.27.29",
+      "role": "Brüder",
+      "links": [
+       "GEN.27.40"
+      ]
+     },
+     {
+      "label": "Nur bei Jakob: Korn und neuer Wein in Fülle; Völker sollen dir dienen; wer dich verflucht, soll verflucht, wer dich segnet, gesegnet sein",
+      "ref": "GEN.27.28-GEN.27.29",
+      "role": "Ohne Gegenstück"
+     },
+     {
+      "label": "Nur bei Esau: Von deinem Schwert wirst du leben; wenn du dich losreisst → schüttelst du sein Joch ab",
+      "ref": "GEN.27.40",
+      "role": "Ohne Gegenstück"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "GEN.27.39",
+       "note": "Der Gegensatz beim Land hängt an der Übersetzung «fern vom»; dieselben Wörter können auch «vom» wie bei Jakob heissen. Siehe Entscheid beim Vers."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.27.1-GEN.27.17",
+   "text_de": "Der alte Isaak, der nicht mehr sieht, will Esau segnen und schickt ihn auf die Jagd; Rebekka schickt Jakob an seiner Stelle, in Esaus Kleidern und mit Fellen über Händen und Hals.",
+   "reason_de": "Ausgangslage und Auslöser (Kriterien 1 und 3); fasst die ersten beiden Abschnitte zusammen.",
+   "keywords": [
+    "dass er nicht mehr sehen konnte",
+    "damit meine Seele dich segnet",
+    "die kostbaren Kleider ihres älteren Sohnes Esau"
+   ]
+  },
+  {
+   "reference": "GEN.27.18-GEN.27.29",
+   "text_de": "Jakob sagt, er sei Esau; Isaak hört Jakobs Stimme, erkennt ihn aber nicht und segnet ihn mit Ertrag des Landes und Herrschaft über Völker und Brüder.",
+   "reason_de": "Höhepunkt (Kriterien 1 und 2).",
+   "keywords": [
+    "Ich bin Esau, dein Erstgeborener",
+    "Die Stimme ist die Stimme Jakobs",
+    "Sei Herr über deine Brüder"
+   ]
+  },
+  {
+   "reference": "GEN.27.30-GEN.27.40",
+   "text_de": "Esau kommt, Isaak erschrickt und sagt vom anderen, er werde gesegnet sein; Esau bittet weinend um einen Segen, und Isaak sagt ihm, er werde von seinem Schwert leben, seinem Bruder dienen und, wenn er sich losreisse, dessen Joch abschütteln.",
+   "reason_de": "Wendepunkt und Gegenstück zum Segen (Kriterien 1 und 2).",
+   "keywords": [
+    "Ja, gesegnet wird er sein",
+    "Segne mich, auch mich, mein Vater",
+    "deinem Bruder wirst du dienen"
+   ]
+  },
+  {
+   "reference": "GEN.27.41-GEN.27.46",
+   "text_de": "Esau will Jakob töten; Rebekka fordert Jakob auf, zu ihrem Bruder Laban nach Haran zu fliehen.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "Dann will ich meinen Bruder Jakob töten",
+    "Flieh zu meinem Bruder Laban nach Haran"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Jakobs Einwand und Rebekkas Antwort (27,11–13) – im Abschnitt",
+  "Die einzelnen Fragen Isaaks (27,18–24) – im Abschnitt",
+  "Rebekkas Klage über die Töchter Hets (27,46) – im Abschnitt und in structure"
+ ],
+ "persons": [
+  "FIG-ISAAK",
+  "FIG-JAKOB"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "record": "CORE-GEN-027-001-004",
+   "fingerprint": "1bef9599c5103a59"
+  },
+  {
+   "record": "CORE-GEN-027-005-017",
+   "fingerprint": "a6ecbcf15f892fef"
+  },
+  {
+   "record": "CORE-GEN-027-018-029",
+   "fingerprint": "173ddd13be3d1769"
+  },
+  {
+   "record": "CORE-GEN-027-030-040",
+   "fingerprint": "aaf1948a0246a20b"
+  },
+  {
+   "record": "CORE-GEN-027-041-046",
+   "fingerprint": "22125815840cf39f"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle fünf Abschnitte sind enthalten; die Vergleiche von Jakob und Esau und der beiden Worte Isaaks am Text geprüft, «Bruder» am hebräischen Text nachgezählt: 13-mal.",
+  "changes_de": [
+   "Dritter Moment: Dass der andere gesegnet sein wird, sagt Isaak (27,33); es stand als Bericht da.",
+   "Kernaussage: Satzzeichen, damit «Esau will Jakob töten» nicht als Wort Isaaks gelesen wird.",
+   "Zusammenfassung, de und gsw: Isaak hört Jakobs Stimme (27,22), wie im zweiten Moment."
+  ]
+ }
+}
