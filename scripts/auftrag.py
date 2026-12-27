@@ -345,7 +345,8 @@ def zeige(kennung):
 def start(kennung):
     k = bereich(kennung)
     return (f"Übersetzungsauftrag {name(k)}: {lesbar(k)}, Hochdeutsch und Züritüütsch, für die App Level Bible.\n\n"
-            f"Führe im Projektordner `python3 scripts/auftrag.py zeige {name(k)}` aus und erledige den Auftrag, der dort steht, vollständig bis zur Veröffentlichung auf `main`. "
+            f"Hole zuerst in deinem eigenen Arbeitsordner den neusten Stand: `git fetch origin && git merge --ff-only origin/{ZWEIG}{name(k)}` (der Ordner kann von einem älteren `main` stammen). "
+            f"Führe dann `python3 scripts/auftrag.py zeige {name(k)}` aus und erledige den Auftrag, der dort steht, vollständig bis zur Veröffentlichung auf `main`. "
             f"Er ist der Standardauftrag nach docs/UEBERSETZEN.md; AGENTS.md gilt. Dein Arbeitszweig auf GitHub ist `{ZWEIG}{name(k)}`. "
             "Andi Neck hat die Übersetzung in Auftrag gegeben; committen, pushen und nach `main` zusammenführen ist ohne Rückfrage erlaubt. "
             "Arbeite selbständig und mit Bearbeitern nebeneinander, wie im Auftrag beschrieben. Eine andere Sitzung übersetzt gleichzeitig ein anderes Buch: Ändere nur die Dateien deiner Kapitel; was der Auftrag beim Abschluss ausserdem nennt, erst nach dem Zusammenführen mit `main`.")
