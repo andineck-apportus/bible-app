@@ -1,0 +1,162 @@
+{
+ "id": "CORE-NUM-013-017-024",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.13.17-NUM.13.24",
+ "target": "TU-NUM-013-017-024",
+ "core_de": "Mose trägt den Männern auf, Land, Volk und Städte anzusehen und Früchte mitzubringen; sie erkunden das ganze Land und schneiden im Tal Eschkol eine Traube ab, die sie zu zweit tragen.",
+ "gist_de": "Die Männer sollen Land und Volk ansehen; sie durchziehen das Land und nehmen aus dem Tal Eschkol eine Traube mit, die sie zu zweit tragen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftrag – Weg",
+    "range": "NUM.13.17-NUM.13.24",
+    "elements": [
+     {
+      "label": "Was die Männer sehen und mitnehmen sollen",
+      "ref": "NUM.13.17-NUM.13.20",
+      "role": "Auftrag",
+      "child": "s2"
+     },
+     {
+      "label": "durch das ganze Land",
+      "ref": "NUM.13.21-NUM.13.24",
+      "role": "Weg",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "refs": [
+        "NUM.13.17-NUM.13.20"
+       ],
+       "note": "Mose redet zu den zwölf Männern."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "die Fragen Moses",
+    "range": "NUM.13.18-NUM.13.20",
+    "elements": [
+     {
+      "label": "stark oder schwach, wenige oder viele?",
+      "ref": "NUM.13.18",
+      "role": "Volk"
+     },
+     {
+      "label": "gut oder schlecht?",
+      "ref": "NUM.13.19",
+      "role": "Land"
+     },
+     {
+      "label": "Lager oder Festungen?",
+      "ref": "NUM.13.19",
+      "role": "Städte"
+     },
+     {
+      "label": "fett oder mager, Bäume oder nicht?",
+      "ref": "NUM.13.20",
+      "role": "Boden"
+     },
+     {
+      "label": "mutig sein und davon mitnehmen",
+      "ref": "NUM.13.20",
+      "role": "Früchte"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "route",
+    "subtype": "von Süden nach Norden, mit zwei Stationen",
+    "range": "NUM.13.21-NUM.13.24",
+    "elements": [
+     {
+      "label": "von der Wüste Zin bis Rehob bei Lebo-Hamat",
+      "ref": "NUM.13.21",
+      "role": "Ganze Strecke"
+     },
+     {
+      "label": "Ahiman, Scheschai und Talmai, die Nachkommen Anaks",
+      "ref": "NUM.13.22",
+      "role": "Hebron"
+     },
+     {
+      "label": "eine Traube an der Stange, Granatäpfel und Feigen",
+      "ref": "NUM.13.23-NUM.13.24",
+      "role": "Tal Eschkol"
+     }
+    ],
+    "features": {
+     "wordplay": [
+      {
+       "word": "Eschkol",
+       "ref": "NUM.13.24",
+       "note": "«Eschkol» bedeutet «Traube»."
+      }
+     ]
+    },
+    "visual": "map",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.13.17-NUM.13.20",
+   "text_de": "Mose sendet die Männer in den Negev und ins Bergland; sie sollen sehen, wie Land, Volk, Städte und Boden sind, und Früchte mitnehmen.",
+   "reason_de": "Der Auftrag, an dem der spätere Bericht gemessen wird (Kriterien 1 und 3).",
+   "keywords": [
+    "seht, wie das Land ist",
+    "nehmt von den Früchten des Landes mit"
+   ],
+   "mode": "instruction"
+  },
+  {
+   "reference": "NUM.13.21-NUM.13.24",
+   "text_de": "Sie erkunden das Land von der Wüste Zin bis Rehob, kommen nach Hebron zu den Nachkommen Anaks und tragen im Tal Eschkol eine Traube zu zweit an einer Stange.",
+   "reason_de": "Ausführung (Kriterium 1); die Traube ist das Bild, das man wiedererkennt (Kriterium 4).",
+   "keywords": [
+    "erkundeten das Land",
+    "sie trugen sie zu zweit an einer Stange"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Bemerkung, dass Hebron sieben Jahre vor Zoan gebaut wurde (13,22) – Einschub des Erzählers"
+ ],
+ "persons": [
+  "FIG-MOSE"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.13.17-NUM.13.24",
+   "fingerprint": "700d041ba8e59efd"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ }
+}

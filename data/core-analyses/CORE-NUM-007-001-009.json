@@ -1,0 +1,169 @@
+{
+ "id": "CORE-NUM-007-001-009",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.7.1-NUM.7.9",
+ "target": "TU-NUM-007-001-009",
+ "core_de": "Als Mose die Wohnung aufgerichtet und geheiligt hat, bringen die Anführer der Stämme Wagen und Rinder; Mose gibt sie den Leviten, jedem nach seinem Dienst; die Nachkommen Kehats bekommen nichts, denn das Heilige müssen sie auf der Schulter tragen.",
+ "gist_de": "Mose gibt den Leviten Wagen und Rinder nach ihrem Dienst; die Nachkommen Kehats müssen das Heilige auf der Schulter tragen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Gabe – Anweisung – Verteilung",
+    "range": "NUM.7.1-NUM.7.9",
+    "elements": [
+     {
+      "label": "Mose hat die Wohnung aufgerichtet, salbt und heiligt sie, den Altar und alle Geräte",
+      "ref": "NUM.7.1",
+      "role": "Anlass"
+     },
+     {
+      "label": "Die Anführer bringen sechs Wagen und zwölf Rinder: je zwei einen Wagen, jeder ein Rind",
+      "ref": "NUM.7.2-NUM.7.3",
+      "role": "Gabe"
+     },
+     {
+      "label": "Mose soll sie annehmen und den Leviten geben",
+      "ref": "NUM.7.4-NUM.7.5",
+      "role": "Anweisung"
+     },
+     {
+      "label": "jedem nach seinem Dienst",
+      "ref": "NUM.7.6-NUM.7.9",
+      "role": "Verteilung",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "NUM.7.1-NUM.7.4",
+        "NUM.7.6-NUM.7.9"
+       ]
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "NUM.7.5"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Auftrag",
+       "ref": "NUM.7.5",
+       "note": "JHWH befiehlt es, Mose führt es in 7,6–9 aus."
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "NUM.7.1",
+       "note": "Das Kapitel blickt zurück: Die Wohnung wird nach [[EXO.40.17]] am ersten Tag des ersten Monats aufgerichtet, einen Monat vor der Zählung in [[NUM.1.1]]."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "NUM.4.4-NUM.4.15",
+        "NUM.4.24-NUM.4.28",
+        "NUM.4.29-NUM.4.33"
+       ],
+       "kind": "Bezug",
+       "note": "Was jede Gruppe zu tragen hat, steht in [[NUM.4.4-NUM.4.15]], [[NUM.4.24-NUM.4.28]] und [[NUM.4.29-NUM.4.33]]."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Wagen und Rinder für die Leviten",
+    "range": "NUM.7.6-NUM.7.9",
+    "elements": [
+     {
+      "label": "zwei Wagen und vier Rinder",
+      "ref": "NUM.7.7",
+      "role": "Gerschon"
+     },
+     {
+      "label": "vier Wagen und acht Rinder, unter der Leitung Itamars",
+      "ref": "NUM.7.8",
+      "role": "Merari"
+     },
+     {
+      "label": "nichts, denn sie tragen das Heilige auf der Schulter",
+      "ref": "NUM.7.9",
+      "role": "Kehat"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.7.1-NUM.7.3",
+   "text_de": "Als Mose die Wohnung aufgerichtet, gesalbt und geheiligt hat, bringen die Anführer der Stämme sechs gedeckte Wagen und zwölf Rinder vor JHWH.",
+   "reason_de": "Anfang des Kapitels: Anlass und Gabe (Kriterium 3).",
+   "keywords": [
+    "die Wohnung fertig aufgerichtet",
+    "sechs gedeckte Wagen und zwölf Rinder"
+   ]
+  },
+  {
+   "reference": "NUM.7.4-NUM.7.5",
+   "text_de": "JHWH sagt Mose, er soll die Gaben annehmen und sie den Leviten geben, jedem nach seinem Dienst.",
+   "reason_de": "Rede JHWHs an der entscheidenden Stelle (Kriterium 2).",
+   "keywords": [
+    "jedem nach seinem Dienst"
+   ],
+   "mode": "instruction"
+  },
+  {
+   "reference": "NUM.7.6-NUM.7.9",
+   "text_de": "Mose gibt den Nachkommen Gerschons zwei Wagen und vier Rinder, den Nachkommen Meraris vier Wagen und acht Rinder, den Nachkommen Kehats aber nichts, denn das Heilige müssen sie auf der Schulter tragen.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); die Verteilung zählt als ein Moment mit allen Gliedern.",
+   "keywords": [
+    "Zwei der Wagen und vier der Rinder",
+    "Auf der Schulter mussten sie es tragen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Je zwei Anführer geben zusammen einen Wagen, jeder ein Rind (7,3) – Einzelheit, steht in structure"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.7.1-NUM.7.9",
+   "fingerprint": "9686363a8044dcad"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ }
+}

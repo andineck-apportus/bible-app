@@ -1,0 +1,173 @@
+{
+ "id": "CORE-NUM-007-010-029",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.7.10-NUM.7.29",
+ "target": "TU-NUM-007-010-029",
+ "core_de": "Zur Einweihung des Altars soll jeden Tag ein Anführer seine Opfergabe darbringen; an den ersten drei Tagen sind es die von Juda, Issachar und Sebulon, und jeder bringt das Gleiche.",
+ "gist_de": "Jeden Tag bringt ein Anführer die gleiche Opfergabe zur Einweihung des Altars dar, zuerst Juda, Issachar und Sebulon.",
+ "mode": "list",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "Auftakt und drei gleich gebaute Tage",
+    "range": "NUM.7.10-NUM.7.29",
+    "elements": [
+     {
+      "label": "Jeden Tag soll ein Anführer seine Opfergabe zur Einweihung des Altars darbringen",
+      "ref": "NUM.7.10-NUM.7.11",
+      "role": "Auftakt"
+     },
+     {
+      "label": "Juda: Nachschon, der Sohn Amminadabs",
+      "ref": "NUM.7.12-NUM.7.17",
+      "role": "1. Tag",
+      "child": "s2"
+     },
+     {
+      "label": "Issachar: Netanel, der Sohn Zuars",
+      "ref": "NUM.7.18-NUM.7.23",
+      "role": "2. Tag"
+     },
+     {
+      "label": "Sebulon: Eliab, der Sohn Helons",
+      "ref": "NUM.7.24-NUM.7.29",
+      "role": "3. Tag"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "NUM.7.10",
+        "NUM.7.12-NUM.7.29"
+       ]
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "NUM.7.11"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Das war die Opfergabe",
+       "refs": [
+        "NUM.7.17",
+        "NUM.7.23",
+        "NUM.7.29"
+       ],
+       "role": "schliesst jeden Tag ab"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "NUM.7.12",
+       "note": "Nur bei Nachschon steht «vom Stamm Juda» statt «Anführer»; Anführer heisst er in [[NUM.2.3]]."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "NUM.2.3-NUM.2.31"
+       ],
+       "kind": "Bezug",
+       "note": "Die Reihenfolge der Stämme ist die der Lagerordnung in [[NUM.2.3-NUM.2.31]]."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "die Opfergabe, an allen zwölf Tagen gleich",
+    "range": "NUM.7.13-NUM.7.17",
+    "elements": [
+     {
+      "label": "silberne Schüssel zu 130 Schekel und silberne Sprengschale zu 70 Schekel, beide voll Feinmehl mit Öl",
+      "ref": "NUM.7.13",
+      "role": "Speiseopfer"
+     },
+     {
+      "label": "goldene Schale zu zehn Schekel",
+      "ref": "NUM.7.14",
+      "role": "Räucherwerk"
+     },
+     {
+      "label": "ein junger Stier, ein Widder, ein einjähriges Lamm",
+      "ref": "NUM.7.15",
+      "role": "Brandopfer"
+     },
+     {
+      "label": "ein Ziegenbock",
+      "ref": "NUM.7.16",
+      "role": "Sündopfer"
+     },
+     {
+      "label": "zwei Rinder, fünf Widder, fünf Böcke, fünf einjährige Lämmer",
+      "ref": "NUM.7.17",
+      "role": "Gemeinschaftsopfer"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.7.10-NUM.7.11",
+   "text_de": "Die Anführer bringen Gaben zur Einweihung des Altars; JHWH sagt, dass jeden Tag einer seine Opfergabe darbringen soll.",
+   "reason_de": "Auftakt und Ordnung für alle zwölf Tage (Kriterien 1 und 3).",
+   "keywords": [
+    "Gaben zur Einweihung des Altars",
+    "Jeden Tag ein Anführer"
+   ]
+  },
+  {
+   "reference": "NUM.7.12-NUM.7.29",
+   "text_de": "Nachschon bringt für Juda, Netanel für Issachar und Eliab für Sebulon die gleiche Opfergabe dar.",
+   "reason_de": "Drei gleich gebaute Tage; eine Reihe zählt als ein Moment mit allen Gliedern (Kriterium 2).",
+   "keywords": [
+    "am ersten Tag",
+    "Am zweiten Tag",
+    "Am dritten Tag"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die wörtliche Wiederholung der Opfergabe an den Tagen 2 und 3 (7,19–23.25–29); sie steht in structure einmal"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.7.10-NUM.7.29",
+   "fingerprint": "ea0b9479fcdb43e1"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ }
+}

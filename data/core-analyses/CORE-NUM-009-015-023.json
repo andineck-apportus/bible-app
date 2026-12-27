@@ -1,0 +1,187 @@
+{
+ "id": "CORE-NUM-009-015-023",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.9.15-NUM.9.23",
+ "target": "TU-NUM-009-015-023",
+ "core_de": "Die Israeliten brechen auf und lagern auf Befehl JHWHs: Erhebt sich die Wolke von der Wohnung, ziehen sie weiter; bleibt sie, so lagern sie, ob kurz oder lang.",
+ "gist_de": "Erhebt sich die Wolke, brechen die Israeliten auf; bleibt sie, so lagern sie, beides auf Befehl JHWHs.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Zeichen – Regel – Dauer",
+    "range": "NUM.9.15-NUM.9.23",
+    "elements": [
+     {
+      "label": "Die Wolke bedeckt die Wohnung, bei Nacht wie Feuer",
+      "ref": "NUM.9.15-NUM.9.16",
+      "role": "Zeichen"
+     },
+     {
+      "label": "Aufbrechen und Lagern nach der Wolke",
+      "ref": "NUM.9.17-NUM.9.18",
+      "role": "Regel",
+      "child": "s2"
+     },
+     {
+      "label": "kurz oder lang",
+      "ref": "NUM.9.19-NUM.9.22",
+      "role": "Dauer",
+      "child": "s3"
+     },
+     {
+      "label": "Auf Befehl JHWHs lagern sie und brechen sie auf",
+      "ref": "NUM.9.23",
+      "role": "Schluss"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Auf Befehl JHWHs",
+       "refs": [
+        "NUM.9.18",
+        "NUM.9.20",
+        "NUM.9.23"
+       ],
+       "role": "gliedert den Abschnitt und schliesst ihn ab"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "EXO.40.34-EXO.40.38"
+       ],
+       "kind": "Rückverweis",
+       "note": "Wolke und Aufbruch stehen ähnlich am Schluss von [[EXO.40]]."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Wolke → Israeliten",
+    "range": "NUM.9.17-NUM.9.18",
+    "elements": [
+     {
+      "label": "→ die Israeliten brechen auf",
+      "ref": "NUM.9.17",
+      "role": "Sie erhebt sich"
+     },
+     {
+      "label": "→ dort lagern sie",
+      "ref": "NUM.9.17",
+      "role": "Sie lässt sich nieder"
+     },
+     {
+      "label": "→ sie lagern so lange",
+      "ref": "NUM.9.18",
+      "role": "Sie bleibt"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "wie lange die Wolke bleibt",
+    "range": "NUM.9.19-NUM.9.22",
+    "elements": [
+     {
+      "label": "Sie brechen nicht auf",
+      "ref": "NUM.9.19",
+      "role": "viele Tage"
+     },
+     {
+      "label": "Sie lagern und brechen auf Befehl JHWHs auf",
+      "ref": "NUM.9.20",
+      "role": "wenige Tage"
+     },
+     {
+      "label": "Am Morgen brechen sie auf",
+      "ref": "NUM.9.21",
+      "role": "vom Abend bis zum Morgen"
+     },
+     {
+      "label": "Danach brechen sie auf",
+      "ref": "NUM.9.21",
+      "role": "einen Tag und eine Nacht"
+     },
+     {
+      "label": "Sie lagern, bis sich die Wolke erhebt",
+      "ref": "NUM.9.22",
+      "role": "zwei Tage, einen Monat oder noch länger"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.9.15-NUM.9.16",
+   "text_de": "Seit die Wohnung aufgerichtet ist, bedeckt die Wolke sie; bei Nacht sieht sie aus wie Feuer.",
+   "reason_de": "Das Zeichen, an dem alles Weitere hängt (Kriterium 3).",
+   "keywords": [
+    "bedeckte die Wolke die Wohnung",
+    "bei Nacht sah sie aus wie Feuer"
+   ]
+  },
+  {
+   "reference": "NUM.9.17-NUM.9.18",
+   "text_de": "Erhebt sich die Wolke, brechen die Israeliten auf; wo sie sich niederlässt, lagern sie, beides auf Befehl JHWHs.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "wenn sich die Wolke vom Zelt erhob",
+    "auf Befehl JHWHs lagerten sie"
+   ]
+  },
+  {
+   "reference": "NUM.9.19-NUM.9.23",
+   "text_de": "Ob die Wolke eine Nacht, wenige Tage, einen Monat oder noch länger bleibt: Die Israeliten richten sich nach ihr und halten sich an die Anordnung JHWHs.",
+   "reason_de": "Die Reihe der Zeiten wiederholt die Regel mehrfach (Kriterium 2) und schliesst mit ihr ab (Kriterium 3).",
+   "keywords": [
+    "Ob zwei Tage, ob einen Monat oder noch länger",
+    "Sie hielten sich an die Anordnung JHWHs"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die mehrfache Wiederholung von «Auf Befehl JHWHs …» – als Leitwort in der Struktur festgehalten"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-WOLKE",
+  "FIG-ORT-WUESTE"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.9.15-NUM.9.23",
+   "fingerprint": "ac38a3399710a313"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ }
+}

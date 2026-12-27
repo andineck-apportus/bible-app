@@ -1,0 +1,168 @@
+{
+ "id": "CORE-NUM-012-001-009",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.12.1-NUM.12.9",
+ "target": "TU-NUM-012-001-009",
+ "core_de": "Mirjam und Aaron reden gegen Mose; JHWH stellt sie zur Rede und sagt, dass er mit keinem Propheten so redet wie mit seinem Knecht Mose: von Mund zu Mund.",
+ "gist_de": "Mirjam und Aaron reden gegen Mose; JHWH antwortet, dass er mit Mose redet wie mit keinem Propheten.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Vorwurf – Vorladung – Rede – Zorn",
+    "range": "NUM.12.1-NUM.12.9",
+    "elements": [
+     {
+      "label": "wegen der Kuschitin; JHWH rede nicht nur durch Mose",
+      "ref": "NUM.12.1-NUM.12.2",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Mose ist sehr demütig, mehr als alle Menschen",
+      "ref": "NUM.12.3",
+      "role": "Erzähler"
+     },
+     {
+      "label": "JHWH ruft die drei zum Zelt und kommt in einer Wolkensäule herab",
+      "ref": "NUM.12.4-NUM.12.5",
+      "role": "Vorladung"
+     },
+     {
+      "label": "Prophet und Mose",
+      "ref": "NUM.12.6-NUM.12.8",
+      "role": "Rede JHWHs",
+      "child": "s2"
+     },
+     {
+      "label": "JHWHs Zorn entbrennt, er geht weg",
+      "ref": "NUM.12.9",
+      "role": "Zorn"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-AARON",
+       "refs": [
+        "NUM.12.2"
+       ],
+       "note": "Mirjam und Aaron reden gemeinsam; Mirjam wird zuerst genannt."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "reden",
+       "refs": [
+        "NUM.12.1-NUM.12.2",
+        "NUM.12.6",
+        "NUM.12.8"
+       ],
+       "role": "vom Vorwurf bis zur Schlussfrage JHWHs"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "ein Prophet ↔ Mose",
+    "range": "NUM.12.6-NUM.12.8",
+    "elements": [
+     {
+      "label": "JHWH gibt sich in einer Vision zu erkennen und redet im Traum",
+      "ref": "NUM.12.6",
+      "role": "Ein Prophet"
+     },
+     {
+      "label": "treu im ganzen Haus JHWHs; er redet mit ihm von Mund zu Mund, sichtbar und nicht in Rätseln",
+      "ref": "NUM.12.7-NUM.12.8",
+      "role": "Mose"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-AARON",
+       "refs": [
+        "NUM.12.6-NUM.12.8"
+       ],
+       "note": "Die Rede gilt Aaron und Mirjam."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "NUM.12.8",
+       "note": "Die Septuaginta sagt «die Herrlichkeit des Herrn» statt «die Gestalt JHWHs». Siehe den Entscheid beim Vers."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.12.1-NUM.12.3",
+   "text_de": "Mirjam und Aaron reden gegen Mose wegen seiner kuschitischen Frau und fragen, ob JHWH nicht auch durch sie geredet hat; Mose ist demütiger als alle Menschen.",
+   "reason_de": "Der Anlass, auf den JHWH antwortet (Kriterien 1 und 3).",
+   "keywords": [
+    "redeten gegen Mose",
+    "Hat er nicht auch durch uns geredet"
+   ]
+  },
+  {
+   "reference": "NUM.12.4-NUM.12.8",
+   "text_de": "JHWH ruft die drei zum Zelt und sagt: Einem Propheten gibt er sich in Vision und Traum zu erkennen, mit Mose redet er von Mund zu Mund.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): der Gegensatz in der Rede JHWHs; Höhepunkt in wörtlicher Rede (Kriterium 2).",
+   "keywords": [
+    "in einem Traum rede ich mit ihm",
+    "Von Mund zu Mund rede ich mit ihm"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "NUM.12.9",
+   "text_de": "Der Zorn JHWHs entbrennt gegen Mirjam und Aaron, und er geht weg.",
+   "reason_de": "Schluss der Szene und Übergang zur Folge (Kriterium 3).",
+   "keywords": [
+    "der Zorn JHWHs entbrannte gegen sie"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass die drei hinausgehen und Aaron und Mirjam vortreten (12,4–5) – mit der Rede zusammengefasst"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-AARON"
+ ],
+ "places": [
+  "FIG-ORT-WOLKE"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.12.1-NUM.12.9",
+   "fingerprint": "2e2402ed0c217a4a"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ }
+}

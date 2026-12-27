@@ -1,0 +1,202 @@
+{
+ "id": "CORE-NUM-011-004-009",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.11.4-NUM.11.9",
+ "target": "TU-NUM-011-004-009",
+ "core_de": "Die Israeliten weinen, weil sie Fleisch wollen; sie denken an das Essen in Ägypten und sehen nur noch das Manna, das nachts mit dem Tau auf das Lager fällt.",
+ "gist_de": "Die Israeliten weinen nach Fleisch und denken an das Essen in Ägypten; sie haben nur noch das Manna.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Verlangen – Klage – Manna",
+    "range": "NUM.11.4-NUM.11.9",
+    "elements": [
+     {
+      "label": "zuerst bei der zusammengelaufenen Menge, dann bei den Israeliten",
+      "ref": "NUM.11.4",
+      "role": "Verlangen"
+     },
+     {
+      "label": "Wer gibt uns Fleisch zu essen?",
+      "ref": "NUM.11.4-NUM.11.6",
+      "role": "Klage",
+      "child": "s2"
+     },
+     {
+      "label": "das Manna",
+      "ref": "NUM.11.7-NUM.11.9",
+      "role": "Beschreibung",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "heftiges Verlangen",
+       "refs": [
+        "NUM.11.4",
+        "NUM.11.34"
+       ],
+       "role": "Am Schluss des Kapitels heisst der Ort danach: Kibrot-Taawa"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "EXO.16.13-EXO.16.31"
+       ],
+       "kind": "Rückverweis",
+       "note": "Manna und Wachteln kommen schon in [[EXO.16]] vor."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "damals in Ägypten ↔ jetzt",
+    "range": "NUM.11.5-NUM.11.6",
+    "elements": [
+     {
+      "label": "Fische umsonst, Gurken, Melonen, Lauch, Zwiebeln, Knoblauch",
+      "ref": "NUM.11.5",
+      "role": "In Ägypten"
+     },
+     {
+      "label": "ausgetrocknete Kehle, nichts als Manna",
+      "ref": "NUM.11.6",
+      "role": "Jetzt"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "NUM.11.4-NUM.11.6"
+       ],
+       "note": "So reden die Weinenden; der Erzähler bestätigt es nicht."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "was der Erzähler vom Manna sagt",
+    "range": "NUM.11.7-NUM.11.9",
+    "elements": [
+     {
+      "label": "wie Koriandersamen und wie Bdelliumharz",
+      "ref": "NUM.11.7",
+      "role": "Aussehen"
+     },
+     {
+      "label": "sammeln, mahlen oder zerstossen, kochen, Fladen machen",
+      "ref": "NUM.11.8",
+      "role": "Zubereitung"
+     },
+     {
+      "label": "wie Ölgebäck",
+      "ref": "NUM.11.8",
+      "role": "Geschmack"
+     },
+     {
+      "label": "fällt nachts mit dem Tau",
+      "ref": "NUM.11.9",
+      "role": "Herkunft"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.11.4-NUM.11.6",
+   "text_de": "Die zusammengelaufene Menge überkommt ein heftiges Verlangen, und auch die Israeliten weinen: Sie wollen Fleisch, denken an das Essen in Ägypten und sehen nur das Manna.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1), in wörtlicher Rede (Kriterium 2).",
+   "keywords": [
+    "Wer gibt uns Fleisch zu essen",
+    "nur auf das Manna blicken unsere Augen"
+   ]
+  },
+  {
+   "reference": "NUM.11.7-NUM.11.9",
+   "text_de": "Das Manna ist wie Koriandersamen; das Volk sammelt es und macht Fladen daraus, und in der Nacht fällt es mit dem Tau auf das Lager.",
+   "reason_de": "Der Erzähler stellt der Klage gegenüber, was sie haben (Kriterium 2); die Beschreibung zählt als ein Moment.",
+   "keywords": [
+    "das Manna war wie Koriandersamen",
+    "machten Fladen daraus"
+   ],
+   "mode": "statement"
+  }
+ ],
+ "omitted_de": [
+  "Keine Glieder weggelassen"
+ ],
+ "persons": [
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE",
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.11.4-NUM.11.9",
+   "fingerprint": "2ee19cbc79e41a53"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-27",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "NUM.11.4-NUM.11.6",
+      "text_de": "Die zusammengelaufene Menge überkommt ein heftiges Verlangen, und auch die Israeliten weinen: Sie wollen Fleisch, denken an das Essen in Ägypten und sehen nur das Manna.",
+      "reason_de": "Trägt die Kernaussage (Kriterium 1), in wörtlicher Rede (Kriterium 2).",
+      "keywords": [
+       "Wer gibt uns Fleisch zu essen",
+       "nur auf das Manna blicken unsere Augen"
+      ]
+     },
+     {
+      "reference": "NUM.11.7-NUM.11.9",
+      "text_de": "Der Erzähler beschreibt das Manna: wie es aussieht, wie man es zubereitet, wie es schmeckt und dass es mit dem Tau fällt.",
+      "reason_de": "Der Erzähler stellt der Klage gegenüber, was sie haben (Kriterium 2); die Beschreibung zählt als ein Moment.",
+      "keywords": [
+       "das Manna war wie Koriandersamen",
+       "machten Fladen daraus"
+      ],
+      "mode": "statement"
+     }
+    ]
+   }
+  }
+ ]
+}
