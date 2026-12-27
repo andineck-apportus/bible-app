@@ -1,0 +1,309 @@
+{
+ "id": "CORE-EXO-030-022-033",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.30.22-EXO.30.33",
+ "target": "TU-EXO-030-022-033",
+ "core_de": "Aus besten Duftstoffen und Olivenöl soll Mose ein heiliges Salböl mischen und damit das Zelt, seine Geräte und die Priester salben; niemand darf es nachmachen oder für Unbefugte brauchen.",
+ "gist_de": "Mose soll ein heiliges Salböl mischen und damit das Zelt, die Geräte und die Priester salben; niemand darf es nachmachen oder für Unbefugte brauchen.",
+ "mode": "instruction",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Mischen – Salben – Grenze",
+    "range": "EXO.30.22-EXO.30.33",
+    "elements": [
+     {
+      "label": "Was hineinkommt",
+      "ref": "EXO.30.22-EXO.30.25",
+      "role": "Herstellung",
+      "child": "s2"
+     },
+     {
+      "label": "Was gesalbt wird",
+      "ref": "EXO.30.26-EXO.30.30",
+      "role": "Gebrauch",
+      "child": "s3"
+     },
+     {
+      "label": "Was verboten ist, den Israeliten zu sagen",
+      "ref": "EXO.30.31-EXO.30.33",
+      "role": "Grenze",
+      "child": "s4"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.30.23-EXO.30.33"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "EXO.30.31-EXO.30.33"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Auftrag",
+       "ref": "EXO.30.23-EXO.30.31"
+      },
+      {
+       "kind": "Verbot",
+       "ref": "EXO.30.32-EXO.30.33"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "heilig, heiligen, hochheilig",
+       "refs": [
+        "EXO.30.25",
+        "EXO.30.29",
+        "EXO.30.30",
+        "EXO.30.31",
+        "EXO.30.32"
+       ],
+       "role": "Eigenschaft des Öls und seine Wirkung"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "EXO.37.29",
+       "note": "Dort wird das Salböl gemacht."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "register",
+    "subtype": "Zutaten des Salböls",
+    "range": "EXO.30.23-EXO.30.25",
+    "elements": [
+     {
+      "label": "Flüssige Myrrhe: fünfhundert Schekel",
+      "ref": "EXO.30.23",
+      "role": "Zutat"
+     },
+     {
+      "label": "Wohlriechender Zimt: zweihundertfünfzig",
+      "ref": "EXO.30.23",
+      "role": "Zutat"
+     },
+     {
+      "label": "Wohlriechendes Rohr: zweihundertfünfzig",
+      "ref": "EXO.30.23",
+      "role": "Zutat"
+     },
+     {
+      "label": "Kassia: fünfhundert, nach dem Schekel des Heiligtums",
+      "ref": "EXO.30.24",
+      "role": "Zutat"
+     },
+     {
+      "label": "Olivenöl: ein Hin",
+      "ref": "EXO.30.24",
+      "role": "Zutat"
+     },
+     {
+      "label": "Daraus eine duftende Mischung, wie sie ein Salbenmischer macht",
+      "ref": "EXO.30.25",
+      "role": "Ergebnis"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "ref": "EXO.30.23-EXO.30.24",
+       "note": "500, 250, 250 und 500 Schekel; ein Hin Öl."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "register",
+    "subtype": "Was und wer gesalbt wird",
+    "range": "EXO.30.26-EXO.30.30",
+    "elements": [
+     {
+      "label": "Das Zelt der Begegnung und die Lade des Zeugnisses",
+      "ref": "EXO.30.26",
+      "role": "gesalbt"
+     },
+     {
+      "label": "Der Tisch, der Leuchter und ihre Geräte, der Räucheraltar",
+      "ref": "EXO.30.27",
+      "role": "gesalbt"
+     },
+     {
+      "label": "Der Brandopferaltar mit allen Geräten, das Becken und sein Gestell",
+      "ref": "EXO.30.28",
+      "role": "gesalbt"
+     },
+     {
+      "label": "Sie werden hochheilig; alles, was sie berührt, wird heilig",
+      "ref": "EXO.30.29",
+      "role": "Wirkung"
+     },
+     {
+      "label": "Aaron und seine Söhne, damit sie als Priester dienen",
+      "ref": "EXO.30.30",
+      "role": "gesalbt"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "condition",
+    "subtype": "Verbote mit Folge",
+    "range": "EXO.30.31-EXO.30.33",
+    "elements": [
+     {
+      "label": "Ein heiliges Salböl für JHWH, von Generation zu Generation",
+      "ref": "EXO.30.31",
+      "role": "Bestimmung"
+     },
+     {
+      "label": "Nicht auf den Körper eines Menschen; nichts Gleiches machen",
+      "ref": "EXO.30.32",
+      "role": "Verbot"
+     },
+     {
+      "label": "Wer es nachmacht oder auf einen Unbefugten tut, soll von seinem Volk abgeschnitten werden",
+      "ref": "EXO.30.33",
+      "role": "Folge"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.30.22-EXO.30.25",
+   "text_de": "Aus Myrrhe, Zimt, Rohr, Kassia und Olivenöl soll Mose ein heiliges Salböl machen.",
+   "reason_de": "Erkennungsmoment (Kriterium 4).",
+   "keywords": [
+    "flüssige Myrrhe",
+    "wohlriechenden Zimt",
+    "ein heiliges Salböl"
+   ]
+  },
+  {
+   "reference": "EXO.30.26-EXO.30.30",
+   "text_de": "Mit dem Öl soll Mose das Zelt, alle Geräte und Aaron und seine Söhne salben und heiligen.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "das Zelt der Begegnung salben",
+    "Dann werden sie hochheilig sein",
+    "damit sie mir als Priester dienen"
+   ]
+  },
+  {
+   "reference": "EXO.30.31-EXO.30.33",
+   "text_de": "Das Öl soll nicht auf den Körper eines Menschen gegossen werden, und niemand soll es nachmachen; wer es tut, soll von seinem Volk abgeschnitten werden.",
+   "reason_de": "Vom Text betonte Grenze (Kriterien 2 und 3).",
+   "keywords": [
+    "Auf den Körper eines Menschen soll es nicht gegossen werden",
+    "von seinem Volk abgeschnitten werden"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Mengen der Duftstoffe ([[EXO.30.23-EXO.30.24]]) – in der Struktur"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-AARON",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.30.22-EXO.30.33",
+   "fingerprint": "26f58cb3da1af00d"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle fünf Zutaten mit Mengen, alles Gesalbte, Wirkung und beide Verbote mit der Folge vorhanden.",
+  "changes_de": [
+   "Kernaussage: «kostbaren» steht nicht im Text → «besten» ([[EXO.30.23]]).",
+   "Momente: Aufträge standen als Tatsache da → «soll».",
+   "Kurzfassung (Züritüütsch): «törf» → «darf»."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Aus kostbaren Duftstoffen und Olivenöl soll Mose ein heiliges Salböl mischen und damit das Zelt, seine Geräte und die Priester salben; niemand darf es nachmachen oder für Unbefugte brauchen.",
+    "moments": [
+     {
+      "reference": "EXO.30.22-EXO.30.25",
+      "text_de": "Aus Myrrhe, Zimt, Rohr, Kassia und Olivenöl entsteht ein heiliges Salböl.",
+      "reason_de": "Erkennungsmoment (Kriterium 4).",
+      "keywords": [
+       "flüssige Myrrhe",
+       "wohlriechenden Zimt",
+       "ein heiliges Salböl"
+      ]
+     },
+     {
+      "reference": "EXO.30.26-EXO.30.30",
+      "text_de": "Mit dem Öl werden das Zelt, alle Geräte und Aaron und seine Söhne gesalbt und geheiligt.",
+      "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+      "keywords": [
+       "das Zelt der Begegnung salben",
+       "Dann werden sie hochheilig sein",
+       "damit sie mir als Priester dienen"
+      ]
+     },
+     {
+      "reference": "EXO.30.31-EXO.30.33",
+      "text_de": "Das Öl gehört nicht auf den Körper eines Menschen, und niemand soll es nachmachen; wer es tut, soll von seinem Volk abgeschnitten werden.",
+      "reason_de": "Vom Text betonte Grenze (Kriterien 2 und 3).",
+      "keywords": [
+       "Auf den Körper eines Menschen soll es nicht gegossen werden",
+       "von seinem Volk abgeschnitten werden"
+      ]
+     }
+    ],
+    "gist_de": "Mose soll ein heiliges Salböl mischen und damit das Zelt, die Geräte und die Priester salben; für anderes darf es niemand machen oder brauchen."
+   }
+  }
+ ]
+}
