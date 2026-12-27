@@ -1,0 +1,262 @@
+{
+ "id": "CORE-ACT-005-001-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.5.1-ACT.5.11",
+ "target": "TU-ACT-005-001-011",
+ "core_de": "Hananias und Saphira legen nur einen Teil des Erlöses vor und verschweigen das Übrige; Petrus sagt, dass damit nicht Menschen belogen worden sind, sondern Gott; beide fallen um und sterben, und grosse Furcht kommt über die ganze Gemeinde.",
+ "gist_de": "Hananias und Saphira unterschlagen etwas vom Erlös; «Du hast nicht Menschen belogen, sondern Gott», sagt Petrus zu Hananias; beide sterben, und grosse Furcht kommt über die ganze Gemeinde.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Verkauf – zwei Gespräche mit Petrus – Furcht",
+    "range": "ACT.5.1-ACT.5.11",
+    "elements": [
+     {
+      "label": "Hananias verkauft mit seiner Frau Saphira ein Grundstück, unterschlägt mit ihrem Wissen etwas vom Erlös und legt einen Teil den Aposteln zu Füssen",
+      "ref": "ACT.5.1-ACT.5.2",
+      "role": "Tat"
+     },
+     {
+      "label": "Hananias ↔ Saphira",
+      "ref": "ACT.5.3-ACT.5.10",
+      "role": "zwei Szenen",
+      "child": "s2"
+     },
+     {
+      "label": "Grosse Furcht kommt über die ganze Gemeinde und über alle, die davon hören",
+      "ref": "ACT.5.11",
+      "role": "Ausgang"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "zu Füssen, Füsse",
+       "refs": [
+        "ACT.4.35",
+        "ACT.4.37",
+        "ACT.5.2",
+        "ACT.5.9",
+        "ACT.5.10"
+       ],
+       "role": "verklammernd"
+      },
+      {
+       "word": "grosse Furcht",
+       "refs": [
+        "ACT.5.5",
+        "ACT.5.11"
+       ],
+       "role": "betonend"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "ACT.4.36-ACT.4.37",
+       "kind": "Gegenstück",
+       "note": "Barnabas verkauft einen Acker und bringt das Geld; der Text stellt beides nebeneinander."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ACT.5.2",
+       "note": "«Unterschlagen» ist dasselbe griechische Wort wie in der griechischen Bibel bei Achan ([[JOS.7.1]]); der Text selbst verweist nicht darauf."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "Parallelszenen",
+    "range": "ACT.5.3-ACT.5.10",
+    "elements": [
+     {
+      "label": "Petrus und Hananias",
+      "ref": "ACT.5.3-ACT.5.6",
+      "role": "Szene 1",
+      "child": "s3"
+     },
+     {
+      "label": "Petrus und Saphira, etwa drei Stunden später",
+      "ref": "ACT.5.7-ACT.5.10",
+      "role": "Szene 2",
+      "child": "s4"
+     },
+     {
+      "label": "Petrus fragt nach dem Grundstück und nach dem Warum; umfallen, sterben, von den jungen Männern hinausgetragen und begraben werden",
+      "ref": "ACT.5.3-ACT.5.10",
+      "role": "beide"
+     },
+     {
+      "label": "Saphira weiss nicht, was geschehen ist, und kann zuerst auf eine Frage antworten; ihr sagt er an, was kommt",
+      "ref": "ACT.5.7-ACT.5.9",
+      "role": "nur bei Saphira"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "sequence",
+    "subtype": "Vorhalt – Tod – Begräbnis",
+    "range": "ACT.5.3-ACT.5.6",
+    "elements": [
+     {
+      "label": "Warum hat der Satan dein Herz erfüllt, dass du den Heiligen Geist belogen hast?",
+      "ref": "ACT.5.3",
+      "role": "Vorhalt"
+     },
+     {
+      "label": "Das Grundstück gehörte dir, und auch nach dem Verkauf stand es zu deiner Verfügung; du hast nicht Menschen belogen, sondern Gott",
+      "ref": "ACT.5.4",
+      "role": "Begründung"
+     },
+     {
+      "label": "Hananias fällt um und stirbt; grosse Furcht kommt über alle, die es hören",
+      "ref": "ACT.5.5",
+      "role": "Tod"
+     },
+     {
+      "label": "Die jungen Männer wickeln ihn ein, tragen ihn hinaus und begraben ihn",
+      "ref": "ACT.5.6",
+      "role": "Begräbnis"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PETRUS",
+       "to": "Hananias",
+       "ref": "ACT.5.3-ACT.5.4"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "sequence",
+    "subtype": "Frage – Antwort – Ansage – Tod – Begräbnis",
+    "range": "ACT.5.7-ACT.5.10",
+    "elements": [
+     {
+      "label": "Saphira kommt herein, ohne zu wissen, was geschehen ist",
+      "ref": "ACT.5.7",
+      "role": "Eintritt"
+     },
+     {
+      "label": "«Sag mir, ob ihr das Grundstück für diesen Betrag verkauft habt!» – «Ja, für diesen Betrag.»",
+      "ref": "ACT.5.8",
+      "role": "Frage und Antwort"
+     },
+     {
+      "label": "Warum seid ihr übereingekommen, den Geist des Herrn auf die Probe zu stellen? Sie werden dich hinaustragen",
+      "ref": "ACT.5.9",
+      "role": "Vorhalt und Ansage"
+     },
+     {
+      "label": "Sie fällt sofort zu seinen Füssen nieder und stirbt; die jungen Männer begraben sie neben ihrem Mann",
+      "ref": "ACT.5.10",
+      "role": "Tod und Begräbnis"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PETRUS",
+       "to": "Saphira",
+       "ref": "ACT.5.8-ACT.5.9"
+      },
+      {
+       "who": "Saphira",
+       "to": "FIG-PETRUS",
+       "ref": "ACT.5.8"
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "ACT.5.9"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.5.1-ACT.5.4",
+   "text_de": "Hananias unterschlägt mit Wissen Saphiras etwas vom Erlös; Petrus: Das Grundstück gehörte ihm; er hat nicht Menschen belogen, sondern Gott.",
+   "reason_de": "Tat und Deutung durch Petrus: nicht das Behalten, sondern die Lüge (Kriterien 1 und 2).",
+   "keywords": [
+    "unterschlug etwas vom Erlös",
+    "Gehörte es nicht dir",
+    "Du hast nicht Menschen belogen, sondern Gott"
+   ]
+  },
+  {
+   "reference": "ACT.5.5-ACT.5.10",
+   "text_de": "Hananias fällt um und stirbt; etwa drei Stunden später sagt Saphira: «Ja, für diesen Betrag», fällt nieder und stirbt.",
+   "reason_de": "Zwei gleich gebaute Szenen, der Bogen des Abschnitts (Kriterien 2 und 3).",
+   "keywords": [
+    "fiel er um und starb",
+    "Etwa drei Stunden später",
+    "Ja, für diesen Betrag",
+    "begruben sie neben ihrem Mann"
+   ]
+  },
+  {
+   "reference": "ACT.5.11",
+   "text_de": "Grosse Furcht kommt über die ganze Gemeinde und über alle, die davon hören.",
+   "reason_de": "Ausgang; schon [[ACT.5.5]] sagt es ähnlich (Kriterien 2 und 3).",
+   "keywords": [
+    "grosse Furcht",
+    "über die ganze Gemeinde"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Woran Hananias und Saphira sterben, sagt der Text nicht – nicht als Strafe Gottes ausgegeben",
+  "Welchen Betrag sie genannt haben, sagt der Text nicht – nur «für diesen Betrag»",
+  "Ob «die jungen Männer» eine feste Gruppe mit Aufgaben waren, ist nicht zu erkennen – nicht gedeutet"
+ ],
+ "persons": [
+  "FIG-PETRUS",
+  "FIG-GRUPPE-ZWOELF",
+  "FIG-GRUPPE-GEMEINDE"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.5.1-ACT.5.11",
+   "fingerprint": "141a3a2525e936eb"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
