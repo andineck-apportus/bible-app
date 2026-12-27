@@ -124,6 +124,9 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
   Das gilt auch für `gist_de` und die Momente: «die Glaubenden sollen …», keine Befehlsform mit «ihr».
 - Der Lesetext gilt: Kernaussage und Zusammenfassung enthalten keinen Wortlaut einer nicht gewählten Lesart (gegen `lesarten[].to_text`
   prüfen). Eine offene oder unvollständige Frage des Textes ([[ROM.9.22]]) bleibt auch in Kernaussage und Momenten eine Frage.
+- Verknüpfungen (aus 1. Korinther, 2026-12-28) stehen nur, wo der Text sie hat, in Zusammenfassung, `core_de`, `gist_de` und in den Rollen der
+  Struktur: Ein Zweck («damit») wird nicht zur Folge («so dass», «so kann»), eine blosse Abfolge nicht zu Begründung oder Gegensatz («denn»,
+  «darum», «aber»). «Nicht …, sondern …» stellt nur gegenüber, was der Text gegenüberstellt.
 - Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung. Grusslisten nennen im Abschnitt alle Namen in Gruppen,
   im Kapitel nur die ersten.
 
