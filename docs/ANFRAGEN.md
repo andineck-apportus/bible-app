@@ -81,6 +81,8 @@ Platzhalter: `[Adresse]` (Postadresse des Vereins; steht bewusst nicht in diesem
 >
 > Wir möchten stattdessen auf die Daten der digitalen Editio Critica Maior zurückgreifen, zuerst für Markus: Variantenstellen, Lesarten und Zeugen. Dürfen wir diese Daten in der App anzeigen und speichern, und unter welcher Lizenz? Ausserdem möchten wir wissen, ob die Transkriptionen über die NTVMR-Schnittstelle unter CC BY 4.0 genutzt werden dürfen und ob es Regeln für die Zahl der Abfragen gibt.
 >
+> Eine letzte Frage: Das CrossWire-Modul «CopSahBible2» enthält Ihr sahidisches Neues Testament mit der Angabe «Creative Commons: by-sa». Trifft das zu, und in welcher Version?
+>
 > Das Projekt ist gemeinnützig; alle Daten erscheinen mit Quellenangabe, und Korrekturen melden wir gerne zurück.
 >
 > Freundliche Grüsse

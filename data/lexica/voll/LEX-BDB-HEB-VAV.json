@@ -1,0 +1,68 @@
+{
+ "id": "LEX-BDB-HEB-VAV",
+ "type": "lexicon",
+ "status": "imported_unreviewed",
+ "tags": [],
+ "title": "Brown–Driver–Briggs, A Hebrew and English Lexicon of the Old Testament (1906), Fassung OpenScriptures (unvollständig)",
+ "part": {
+  "letter": "VAV",
+  "number": 1,
+  "of": 1
+ },
+ "language": "hbo",
+ "gloss_language": "en",
+ "key": "Eintrags-ID von OpenScriptures; Zuordnung zu Tokens über strong (aus LexicalIndex.xml, mit Zusatzbuchstaben der OSHB).",
+ "bibliographic_source": "SRC-BDB",
+ "source": {
+  "repository": "https://github.com/openscriptures/HebrewLexicon",
+  "commit": "21c9add13bc727d3a951361778e97e3ff7afd1ce",
+  "files": [
+   {
+    "path": "BrownDriverBriggs.xml",
+    "sha256": "2b52658a4323d91674cda4090ab8b3ebddfff640f4f18143c28300e80b2c38f8"
+   },
+   {
+    "path": "LexicalIndex.xml",
+    "sha256": "8f7a605c58899d2f44430149c143c00903976e1e91232476677972a69e5bc85f"
+   }
+  ],
+  "license": "CC BY 4.0",
+  "attribution": "Open Scriptures Hebrew Bible Project, HebrewLexicon (CC BY 4.0); Text von Brown, Driver, Briggs gemeinfrei",
+  "changes_de": "Alle Einträge der Quelle übernommen; Auszeichnung auf die Marken in format_de verdichtet; Strong-Nummern, Umschrift und Kurzglosse aus LexicalIndex.xml ergänzt (index), dessen TWOT-Nummern und Wurzelverweise weggelassen; OSIS-Stellen in kanonische Stellen umgesetzt."
+ },
+ "format_de": "head, senses[].t, lxx, deriv und related sind XML-Fragmente: <g> Bedeutung; <c> Belegstelle im Wortlaut der Quelle (r = Bibelstelle in der Navigationszählung, q = Bibelstelle in der Zählung der Quelle, u = Kennung des antiken Werks, o = nicht eindeutige Angabe der Quelle); <x> Querverweis; <h s> hebräisches Wort mit Strong-Nummer; <f l> Wort einer anderen Sprache; <i>, <sup>, <sub>; <n> Anmerkung der digitalen Fassung. senses: n = Zählung, l = Stufe, in Lesefolge.",
+ "versification": "hebräisch (BHS/WLC)",
+ "versification_de": "Der BDB zählt nach der hebräischen Bibel. r nur in Kapiteln, in denen TVTMS keine Abweichung zur englischen Zählung nennt; sonst q in hebräischer Zählung, nicht umgerechnet (scripts/versification.py).",
+ "limits_de": "Kein vollständiger BDB. source_status laut Dokumentation der Quelle: done = gibt den gedruckten Artikel ganz wieder; ref = Stellen ergänzt, aber unvollständig; base = nur Grundbedeutungen und Gliederung, ohne Belege; made = Verweis auf einen anderen Eintrag; new, added = Wurzeleinträge ohne Strong-Nummer. cite_full: Der gedruckte BDB nennt alle Stellen (†); hier fehlen sie meist. Arabische, syrische und äthiopische Wörter sind nur als «Arabic», «Syriac», «Ethiopic» vermerkt. Nicht am Druck geprüft.",
+ "counts": {
+  "entries": 13,
+  "senses": 5
+ },
+ "import": {
+  "tool": "scripts/import_lexica_voll.py",
+  "imported_on": "2026-12-27"
+ },
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "lemma_range": [
+  "ו",
+  "וַשְׁתִּי"
+ ],
+ "entries": {
+"f.aa.aa":{"lemma":"ו","kind":"root","source_status":"done","page":251,"index":[{"lemma":"ו","translit":"w"}],"head":"ו <g>Wāw</g>, sixth letter; in modern Heb. = numeral 6; no evidence of this usage in OT times."},
+"f.ab.aa":{"lemma":"וְ","kind":"root","pos":["demonstr.adv","conj"],"source_status":"base","page":251,"index":[{"prefix":"c","lemma":"וְ","translit":"wĕ","pos":"C","gloss":"and"},{"lemma":"וְ","translit":"wĕ"}],"head":"וְ, וּ,וָ, demonstr.adv. and conj. <g>so</g>, <g>then</g>, <g>and</g>","senses":[{"n":"1","l":1,"t":"<g>And</g>"},{"n":"2","l":1,"t":"The ו consecutive"},{"n":"3","l":1,"t":"With a voluntative (cohort. or juss.) וְ expresses an intention <g>that</g> or <g>so that</g>"},{"n":"4","l":1,"t":"It often expresses an informal inference, or consequence, <g>so</g>, <g>then</g>, esp. at the beginning of a speech"},{"n":"5","l":1,"t":"ו introduces the <i>predicate</i> or <i>apodosis</i>"}]},
+"f.ab.ab":{"lemma":"וְדָן","strong":["H2051"],"pos":["n.pr.loc"],"cite_full":true,"source_status":"ref","page":255,"index":[{"strong":"H2051","lemma":"וְדָן","translit":"wĕdān","pos":"Np","gloss":"Dan also"}],"head":"וְדָן, appar. n.pr.loc., only in <c r=\"EZK.27.19\">Ez 27:19</c> but identif. wholly dub."},
+"f.ab.ac":{"lemma":"וָהֵב","strong":["H2052"],"pos":["n.pr.loc"],"cite_full":true,"source_status":"ref","page":255,"index":[{"strong":"H2052","lemma":"וָהֵב","translit":"wāhēb","pos":"Np","gloss":"what he did"}],"head":"וָהֵב, appar. n.pr.loc. <c r=\"NUM.21.14\">Nu 21:14</c>, obj. of a vb. now lost out of the text"},
+"f.ab.ad":{"lemma":"וָו","strong":["H2053"],"pos":["n.[m.]"],"cite_full":true,"form_attested":false,"source_status":"base","page":255,"index":[{"strong":"H2053","lemma":"וָו","translit":"wāw","pos":"N","gloss":"hook"}],"head":"[וָו] n.[m.] <g>hook</g>, <g>pin</g> or <g>peg</g>"},
+"f.ac.aa":{"lemma":"וזר","kind":"root","source_status":"base","page":255,"index":[{"lemma":"וזר","translit":"wzr"}],"head":"וזר (√ of foll.; cf. Ar. <f l=\"ara\">Arabic</f> <g>bear a burden</g>, or <f l=\"ara\">Arabic</f> <g>be guilty</g>, yet v. Fl in De <c r=\"PRO.21.8\">Pr 21:8</c>)."},
+"f.ac.ab":{"lemma":"וָזָר","strong":["H2054"],"pos":["adj"],"cite_full":true,"source_status":"ref","page":255,"index":[{"strong":"H2054","lemma":"וָזָר","translit":"wāzār","pos":"A","gloss":"criminal"}],"head":"וָזָר adj. <g>criminal</g>, <g>guilty</g> <c r=\"PRO.21.8\">Pr 21:8</c>"},
+"f.ac.ac":{"lemma":"וַיְזָתָא","strong":["H2055"],"pos":["n.pr.m"],"cite_full":true,"source_status":"ref","page":255,"index":[{"strong":"H2055","lemma":"וַיְזָתָא","translit":"wayzātāʾ","pos":"Np","gloss":"Vajezatha"}],"head":"וַיְזָתָא n.pr.m. a son of Haman <c r=\"EST.9.9\">Est 9:9</c>."},
+"f.ac.ad":{"lemma":"וָלָד","source_status":"made","page":255,"head":"וָלָד וֶלֶד v. <x to=\"j.bn.aa\">ילד</x>"},
+"f.ac.ae":{"lemma":"וַנְיָה","strong":["H2057"],"pos":["n.pr.m"],"cite_full":true,"source_status":"ref","page":255,"index":[{"strong":"H2057","lemma":"וַנְיָה","translit":"wanyâ","pos":"Np","gloss":"Vaniah"}],"head":"וַנְיָה n.pr.m. one of those with strange wives, <c r=\"EZR.10.36\">Ezr 10:36</c>"},
+"f.ac.af":{"lemma":"וָפְסִי","strong":["H2058"],"pos":["n.pr.m"],"cite_full":true,"source_status":"ref","page":255,"index":[{"strong":"H2058","lemma":"וׇפְסִי","translit":"wopsî","pos":"Np","gloss":"Vophsi"}],"head":"וָפְסִי n.pr.m. a man of Naphtali, <c q=\"NUM.13.14\">Nu 13:14</c>"},
+"f.ac.ag":{"lemma":"וַשְׁנִי","strong":["H2059"],"pos":["n.pr.m"],"cite_full":true,"source_status":"ref","page":255,"index":[{"strong":"H2059","lemma":"וַשְׁנִי","translit":"wašnî","pos":"Np","gloss":"Vashni"}],"head":"וַשְׁנִי acc. to MT appar. n.pr.m. son of Samuel, only <c q=\"1CH.6.13\">1 Ch 6:13</c>"},
+"f.ac.ah":{"lemma":"וַשְׁתִּי","strong":["H2060"],"pos":["n.pr.f"],"cite_full":true,"source_status":"base","page":255,"index":[{"strong":"H2060","lemma":"וַשְׁתִּי","translit":"waštî","pos":"Np","gloss":"Vashti"}],"head":"וַשְׁתִּי n.pr.f. queen of Ahasuerus (Xerxes) king of Persia"}
+ }
+}

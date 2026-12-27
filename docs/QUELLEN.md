@@ -36,7 +36,7 @@ Die laufend gepflegte Übersicht steht im Quellenkatalog (`data/sources/`) und a
 | Aleppo-Codex (um 930, unvollständig) | Masoretischer Mustercodex | Bilder; Texterschliessung «Miqra according to the Masorah» (über Sefaria/Wikisource) | Text 🟢 CC BY-SA; Bilder [ungeprüft] |
 | Kairoer Geniza | Tausende Fragmente, u. a. Bibeltexte | [Cambridge Digital Library](https://cudl.lib.cam.ac.uk/), Friedberg/NLI Ktiv | 🟡 Bilder nur Ansicht; Metadaten Cambridge CC0; Anfrage genizah@lib.cam.ac.uk |
 | Qumran-Schriftrollen | Biblische Rollen 3. Jh. v. Chr. – 1. Jh. n. Chr. | [Leon Levy DSS Digital Library](https://www.deadseascrolls.org.il/terms), Israel Museum | 🟡 Einzelkopien privat; sonst schriftliche Erlaubnis (contact@deadseascrolls.org.il) |
-| Samaritanischer Pentateuch | Eigene Texttradition des Pentateuchs | Transkription Chester Beatty 751 + Garizim 1: [Zenodo](https://zenodo.org/records/10694758); Editio maior (Schorch, De Gruyter) | Transkription 🟢 CC BY 4.0; Edition 🔴 |
+| Samaritanischer Pentateuch | Eigene Texttradition des Pentateuchs | Transkription Chester Beatty 751 + Garizim 1: [GitHub](https://github.com/DT-UCPH/sp); Editio maior (Schorch, De Gruyter) | Transkription 🟠 CC BY-NC 4.0 (berichtigt 2026-12-27; nur das Zenodo-Metadatenfeld nannte CC BY) — **in `data-nc/` importiert**; Edition 🔴 |
 
 ### Kritische Editionen
 | Edition | Stand | Rechte / Zugang |
@@ -85,7 +85,7 @@ Die laufend gepflegte Übersicht steht im Quellenkatalog (`data/sources/`) und a
 |---|---|---|
 | **NTVMR** (INTF Münster) | Katalog aller rund 5800 Handschriften (Kurzgefasste Liste), Bilder, Transkriptionen, öffentliche API | Transkriptionen 🟢 CC BY 4.0; Bilder teils nur mit kostenlosem Konto oder Zusatzrechten ([NTVMR](https://ntvmr.uni-muenster.de), [API-Beschreibung](https://digitalorientalist.com/2025/04/29/exploring-the-new-testament-virtual-manuscript-room-api/)) |
 | **CNTR** | Transkriptionen aller bekannten Handschriften bis 400 n. Chr., Kollation | Freigegebene Transkriptionen 🟢 CC BY-SA 4.0, daraus erstellte Texte CC BY 4.0; vieles noch Beta ([Ressourcen](https://greekcntr.org/resources/)) |
-| **IGNTP** | Rund 350 TEI-Transkriptionen, v. a. Johannes | 🟢 CC BY ([Birmingham](https://www.birmingham.ac.uk/news/2017/igntp-releases-open-data)) |
+| **IGNTP** | Rund 350 TEI-Transkriptionen, v. a. Johannes | 🟢 CC BY ([Birmingham](https://www.birmingham.ac.uk/news/2017/igntp-releases-open-data)) — **231 griechische Handschriften importiert** (`data/witness-texts-igntp/`, 2026-12-27) |
 | Codex Sinaiticus Project | Transkription und Bilder | 🟠 CC BY-NC-SA 3.0 ([Download](https://www.codexsinaiticus.org/en/project/transcription_download.aspx)) |
 | CSNTM | Hochauflösende Bilder | 🟡 Ansicht für nicht kommerzielle Forschung; Weiterverwendung auf Anfrage ([Bedingungen](https://www.csntm.org/terms-of-use-copyright/)) |
 | DigiVatLib | u. a. Codex Vaticanus (B) | 🟡 Ansicht frei (IIIF); Reproduktion über die Vatikanische Bibliothek |
@@ -114,9 +114,9 @@ Die laufend gepflegte Übersicht steht im Quellenkatalog (`data/sources/`) und a
 
 | Bereich | Quellen | Rechte / Zugang |
 |---|---|---|
-| Latein | Vetus Latina Database (Brepols, 800 000 Väterzitate); Stuttgarter Vulgata (DBG); Clementina | Vetus Latina 🔴 Abo; Stuttgarter Vulgata online lesbar, Daten 🟡 DBG; **Clementina 🟢 gemeinfrei** |
-| Syrisch | Leidener Peshitta (Brill online); ETCBC Peshitta (AT); Dukhrana, SEDRA; altsyrische Evangelien | Brill 🔴 Abo; ETCBC Peshitta 🟠 Text CC BY-NC (GitHub-Code MIT, Apparat nicht enthalten); altsyrische Evangelien 🔴 |
-| Koptisch | Coptic Scriptorium (sahidisches AT aus dem Göttinger Projekt); Sahidica NT | **Coptic Scriptorium 🟢 CC BY-SA 4.0**; Sahidica frei für freie Ausgaben mit Nennung |
+| Latein | Vetus Latina Database (Brepols, 800 000 Väterzitate); Stuttgarter Vulgata (DBG); Clementina | Vetus Latina 🔴 Abo; Stuttgarter Vulgata online lesbar, Daten 🟡 DBG; **Clementina 🟢 gemeinfrei** — importiert (`data/version-texts/VULCLEM-*`) |
+| Syrisch | Leidener Peshitta (Brill online); ETCBC Peshitta (AT); Dukhrana, SEDRA; altsyrische Evangelien | Brill 🔴 Abo; ETCBC Peshitta 🟠 Text CC BY-NC (GitHub-Code MIT, Apparat nicht enthalten) — importiert (`data-nc/version-texts/PESH-*`); altsyrische Evangelien 🔴 |
+| Koptisch | Coptic Scriptorium (sahidisches AT aus dem Göttinger Projekt); Sahidica NT | **Coptic Scriptorium 🟢 CC BY-SA 4.0**, **NT nach Horner 🟢 gemeinfrei** — beide importiert; Sahidica 🔴 nur für wissenschaftlichen bzw. nicht kommerziellen Gebrauch, Weitergabe eingeschränkt; sahidisches NT des INTF 🟡 Lizenz dort nicht bestätigt |
 | Gotisch, Armenisch, Georgisch, Äthiopisch | Wulfila-Projekt; TITUS (Frankfurt); Beta maṣāḥǝft | Gotische Texte 🟢, Annotationen 🟠; TITUS lesbar, Weiterverwendung 🟡; äthiopische kritische Texte grösstenteils fehlend |
 | Aramäisch (Targumim) | CAL (Comprehensive Aramaic Lexicon); Targum Onkelos auf Sefaria | CAL frei durchsuchbar, keine Datenlizenz 🟡; Onkelos teils 🟢 gemeinfrei / CC BY-SA |
 | Kirchenväter | Biblindex (rund 400 000 Bibelstellen bei frühen Autoren); TLG; Library of Latin Texts; First1KGreek | Biblindex frei durchsuchbar, Export [ungeprüft]; TLG 🔴 Abo (Abridged gratis); LLT 🔴; **First1KGreek 🟢 CC BY-SA 4.0** |
@@ -127,8 +127,8 @@ Die laufend gepflegte Übersicht steht im Quellenkatalog (`data/sources/`) und a
 
 | Sprache | Offen 🟢 | Geschützt 🔴 |
 |---|---|---|
-| Hebräisch/Aramäisch | BDB (Open-Scriptures-XML CC BY 4.0), STEP TBESH, Gesenius-Kautzsch-Grammatik (engl. 1910) | HALOT (Brill-Abo, Logos), Gesenius 18. Aufl., DCH, Joüon-Muraoka |
-| Griechisch | LSJ (Perseus/Logeion), Abbott-Smith (TEI, gemeinfrei), STEP TBESG/TFLSJ, **UBS Dictionary of the Greek NT** und MARBLE-Daten (CC BY-SA 4.0, [translation.bible](https://translation.bible/open-access-resources/)), Moulton-Milligan (Scans; Status je Land [ungeprüft]) | BDAG, Bauer-Aland, Louw-Nida (Vollausgabe), Blass-Debrunner-Rehkopf, Wallace |
+| Hebräisch/Aramäisch | BDB (Open-Scriptures-XML CC BY 4.0; importiert, nur 560 von 11 845 Einträgen voll ausgeführt), STEP TBESH, Gesenius-Kautzsch-Grammatik (engl. 1910) | HALOT (Brill-Abo, Logos), Gesenius 18. Aufl., DCH, Joüon-Muraoka |
+| Griechisch | LSJ (Perseus, CC BY-SA 4.0; vollständig importiert; die Logeion-Fassung enthält geschützte Ergänzungen), Abbott-Smith (TEI, gemeinfrei; importiert), STEP TBESG/TFLSJ, **UBS Dictionary of the Greek NT** und MARBLE-Daten (CC BY-SA 4.0, [translation.bible](https://translation.bible/open-access-resources/)), Moulton-Milligan (Scans; Status je Land [ungeprüft]) | BDAG, Bauer-Aland, Louw-Nida (Vollausgabe), Blass-Debrunner-Rehkopf, Wallace |
 | Theologische Wörterbücher | — | ThWNT, ThWAT, NIDNTTE: nur als Sekundärliteratur zitieren |
 
 ---
@@ -175,14 +175,14 @@ Bewertung je Schicht: ● gut abgedeckt · ◐ teilweise · ○ fehlt weitgehend
 | Morphologie, Lemma | ● OSHB, MACULA, STEP | ○ nur 🟠 CATSS | ● MorphGNT, MACULA, STEP | ◐ Koptisch, Gotisch |
 | Syntax, Semantik | ● MACULA Hebrew (BHSA 🟠) | ○ | ● MACULA Greek | ○ |
 | Varianten auf Editionsebene | ○ | ○ | ● SBLGNT-Apparat, TAGNT | ○ |
-| Handschriftentranskriptionen | ◐ Samaritanus, Aleppo-Text; Qumran nur 🟠 | ○ | ◐ NTVMR, CNTR (bis 400), IGNTP (Joh) | ○ |
-| Kuratierter kritischer Apparat | ○ BHS/BHQ/HUB geschützt | ○ Göttingen geschützt | ○ ECM/NA28 nur lesbar | ○ |
-| Lexika | ◐ BDB, TBESH (veraltet bzw. kurz) | ◐ LSJ | ◐ LSJ, Abbott-Smith, UBS-Wörterbuch | ◐ CAL lesbar |
+| Handschriftentranskriptionen | ◐ Aleppo-Text; Samaritanus und Qumran nur 🟠 | ○ | ◐ NTVMR, CNTR (bis 400), IGNTP (Joh) | ○ |
+| Kuratierter kritischer Apparat | ◐ HOTTP 🟢 (ausgewählte Stellen, noch nicht importiert); BHS/BHQ/HUB geschützt | ○ Göttingen geschützt | ○ ECM/NA28 nur lesbar | ○ |
+| Lexika | ◐ BDB (unvollständig), TBESH (kurz), UBS | ◐ LSJ | ◐ LSJ, Abbott-Smith, UBS-Wörterbuch | ◐ CAL lesbar |
 | Kontextliteratur | ◐ Sefaria, Qumran 🟠 | ◐ | ◐ First1KGreek, Perseus, Papyri | ◐ |
 
 **Fazit:**
 - **Text, Grammatik und Satzbau** lassen sich für das hebräische AT und das griechische NT mit offenen Quellen sehr gut abbilden — gleichwertig mit dem, was Fachsoftware bietet.
-- **Textkritik** ist die grosse Lücke. Offen gibt es für das NT einen guten Vergleich der gedruckten Editionen und viele Rohtranskriptionen von Handschriften, aber keinen kuratierten Apparat mit bewerteten Zeugen, Versionen und Kirchenvätern. Für das AT und die Septuaginta fehlt Textkritisches offen fast vollständig.
+- **Textkritik** ist die grosse Lücke. Offen gibt es für das NT einen guten Vergleich der gedruckten Editionen und viele Rohtranskriptionen von Handschriften, aber keinen kuratierten Apparat mit bewerteten Zeugen, Versionen und Kirchenvätern. Für das AT und die Septuaginta fehlt Textkritisches offen fast vollständig. **Nachtrag 2026-12-27:** Das Hebrew Old Testament Text Project der UBS (4515 Stellen, Lesarten mit Begründung und Bewertung A–D, [CC BY-SA 4.0](https://github.com/ubsicap/ubs-open-license)) schliesst diese Lücke zu einem grossen Teil; Import empfohlen vor der Übersetzung des Alten Testaments.
 - **Septuaginta** ist der schwächste Bereich: offener Text vorhanden (Swete), aber keine verlässliche offene Morphologie.
 - **Lexikalische Tiefe** (BDAG, HALOT, Louw-Nida) ist nicht offen; offene Lexika sind älter oder knapper.
 - Die geschützten Apparate (ECM, NA28, BHQ) können wir **lesen und zitieren** (mit Fundstelle), nur nicht als Daten übernehmen. Für eine gründliche Studie einzelner Stellen reicht das; für eine flächendeckende Datenbank nicht.
@@ -201,8 +201,8 @@ Festgelegt am 2026-10-09 ([LIZENZEN.md](../LIZENZEN.md)): Die App betreibt ein g
 3. **NT-Handschriften:** NTVMR-API (CC BY 4.0) für konkrete Zeugenbelege, CNTR (CC BY-SA) ergänzend; ECM Markus online lesen und als Fundstelle zitieren.
 4. **Versifikation:** STEPBible TVTMS.
 5. **AT:** WLC/UXLC + OSHB + MACULA Hebrew + STEP (TAHOT für Ketiv ✔ v0.39).
-6. **Lexik:** UBS-Wörterbücher Griechisch und Hebräisch (CC BY-SA 4.0, github.com/ubsicap/ubs-open-license) und STEP-Kurzglossen TBESG/TBESH ✔ (v0.39; TBESH-Bedeutungen sind Abridged BDB von Online Bible und nicht frei); LSJ, Abbott-Smith, BDB; BDAG/HALOT als Verweis (Bibliothek).
-7. **LXX und alte Übersetzungen:** Swete ✔ (Text, 2026-12-27); Rahlfs mit Morphologie in der Studienschicht, sobald eine intakte Datei vorliegt; Prediger ergänzen; Clementina; Coptic Scriptorium.
+6. **Lexik:** UBS-Wörterbücher Griechisch und Hebräisch (CC BY-SA 4.0, github.com/ubsicap/ubs-open-license) und STEP-Kurzglossen TBESG/TBESH ✔ (v0.39; TBESH-Bedeutungen sind Abridged BDB von Online Bible und nicht frei); LSJ, Abbott-Smith, BDB ✔ (Daten 2026-12-27, noch nicht in der App); BDAG/HALOT als Verweis (Bibliothek).
+7. **LXX und alte Übersetzungen:** Swete ✔ (Text, 2026-12-27); Rahlfs mit Morphologie in der Studienschicht, sobald eine intakte Datei vorliegt; Prediger ergänzen; Clementina ✔, Koptisch ✔, Samaritanus ✔ und Peschitta ✔ (die letzten zwei in `data-nc/`; alle 2026-12-27, noch nicht in der App).
 8. **Kontext und Sekundärliteratur:** gezielt pro Studie, mit Fundstelle und Datierung.
 
 Datenmodell: Handschrift (Zeuge) ≠ Edition ≠ Annotation ≠ Übersetzung ≠ Kommentar. Jede Quelle erhält einen eigenen Datensatz mit Version, Locator, Lizenz und tatsächlicher Prüftiefe.
