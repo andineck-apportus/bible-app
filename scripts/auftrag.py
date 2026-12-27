@@ -232,6 +232,7 @@ GEMEINSAM = """## Für alle gilt
 - Arbeite im Arbeitsordner der leitenden Sitzung und nur an den Dateien deiner Kapitel. Kein git, kein validate.py, kein App-Bau, keine App-Tests: das macht die leitende Sitzung.
 - Lies zuerst docs/UEBERSETZEN.md, Abschnitt «Grundentscheide für alle Bücher», und scripts/authoring/texte_daten/{buch}/buch.json (Grundentscheide dieses Buchs). AGENTS.md gilt.
 - Lange Befehlsausgaben werden abgeschnitten. Das Arbeitsblatt schreibt sich dann in eine Datei und nennt den Pfad: Lies sie ganz, in Teilen.
+- Eigene Hilfsskripte und Zwischendateien nur in einem eigenen Unterordner der Ablage, benannt nach Paket und Rolle: Andere Bearbeiter nutzen dieselbe Ablage zur gleichen Zeit.
 - Wer den Text nach der Textprüfung noch ändert, trägt es unter `gegengelesen.aenderungen` ein und meldet es; eine Kernanalyse darüber muss erneut geprüft werden.
 - Erfinde nichts: keine Belege, Zeugen, Quellen, Wortbedeutungen oder Prüfungen. Was unklar bleibt, steht als unklar im Entscheid.
 - Eigene Formulierung aus dem Urtext, nie aus einer veröffentlichten Bibel. Keine Hinweise auf KI oder Modelle in Texten für Leser.

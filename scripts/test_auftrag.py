@@ -78,6 +78,9 @@ assert ohne and meldungen(k, {"verse": gut, "strittig_ohne_wirkung": ohne}).star
 m = meldungen({**k, "abschnitte": [{**k["abschnitte"][0], "bis": 9}]}, {"verse": {**{v: x for v, x in gut.items() if v != "4"}, "5": "Groß{1}"}, "hinweis": []})
 for soll in ("JON.3.4: Vers fehlt", "JON.3.5: ohne Zuordnung", "strittige Stelle nicht beurteilt", "Abschnitte enden bei Vers 9", "unbekannte Felder ['hinweis']"):
     assert soll in m, (soll, m[:600])
+fremd = {"v": 3, "target": B.parse(gut["3"])[0][:12], "kind": "literal", "heb": "יוֹנָה … בְּרֵאשִׁית", "note": "Test"}
+m = meldungen(k, {"verse": gut, "strittig_ohne_wirkung": ohne, "entscheide": [fremd]})
+assert "… בְּרֵאשִׁית steht so nicht im Urtext" in m, m[:600]
 assert "«ß»" in meldungen(k, {"verse": {**gut, "10": gut["10"] + " Groß"}, "strittig_ohne_wirkung": ohne})
 assert "art 'erzaehlung' unbekannt" in meldungen({**k, "abschnitte": [{**k["abschnitte"][0], "art": "erzaehlung"}]}, {"verse": gut, "strittig_ohne_wirkung": ohne})
 

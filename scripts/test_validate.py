@@ -36,7 +36,7 @@ def _vorlage():
     uebersetzt = {p.name.split("-")[1] for p in (ROOT / "data/translations").glob("TRANS-*-WORKING.json")}
     for ordner, feld, leer in (("tokens", "tokens", []), ("annotations", "entries", {})):
         for p in (ziel / "data" / ordner).glob("*.json"):
-            if re.search(r"(?:SBLGNT|WLC)-([1-3]?[A-Z]{2,3})-", p.name).group(1) not in uebersetzt:
+            if re.search(r"(?:SBLGNT|WLC|TAGNT)-([1-3]?[A-Z]{2,3})-", p.name).group(1) not in uebersetzt:
                 write(p, {**json.loads(p.read_text(encoding="utf-8")), feld: leer})
     for muster in ("variants/sblgntapp-*", "assessments/edition-agreement-*", "tagged-alignments/TALIGN-*.json"):
         for p in (ziel / "data").glob(muster):
