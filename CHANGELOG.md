@@ -6,6 +6,7 @@
 
 - Reisen, Pläne und Gebiete laufen auf Wunsch von selbst, im Lesetempo und jederzeit anhaltbar.
 - Reisen: Die aktuelle Station steht immer an derselben Stelle, die Liste gleitet; die Knöpfe bleiben an ihrem Platz, auch bei den Plänen.
+- Sprünge auf der Seite, etwa «Über dieses Projekt», zeigen den Titel ganz unter der oberen Leiste.
 - Tasten: Leertaste (auch im Stammbaum), ← →, Home und End. Auf der angewählten Karte einer Reise blättern ← → jetzt, statt sie zu verschieben.
 
 ## v1.6 — 2026-12-27 — Vier Pläne zu den Evangelien, Menschen in ihrer Zeit

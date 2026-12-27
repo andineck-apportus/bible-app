@@ -153,6 +153,8 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     mindestens fünf Sekunden; ein feiner Balken zeigt die Zeit. Selbst blättern geht jederzeit, am letzten Schritt hält es an.
 57. **Beim Weitergehen springt nichts.** Die Knöpfe stehen fest über dem Inhalt und behalten Platz und Grösse. In einer Liste von
     Schritten steht der aktuelle immer an derselben Stelle, gross und vollständig; die Liste gleitet darunter durch.
+58. **Ein Sprung zeigt den Titel.** Springt die Seite zu einem Abschnitt, steht dessen Titel ganz sichtbar unter der oberen Leiste
+    (`scroll-margin-top` für alle Abschnitte und Titel; nicht `scroll-padding` für die Seite, das verschiebt die Lesestelle).
 
 ## Inhalte zu Menschen, Orten und Zeit
 
