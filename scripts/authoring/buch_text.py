@@ -66,7 +66,7 @@ OBJ = {"de": "Objektzeichen אֵת, im Deutschen nicht wiedergegeben", "gsw": "O
 LEMOR = {"de": "לֵאמֹר «um zu sagen» leitet die Rede ein; im Deutschen durch den Doppelpunkt wiedergegeben",
          "gsw": "לֵאמֹר «zum säge» leitet d Red ii; im Tüütsche dur de Doppelpunkt usdruckt"}
 GELESEN = {"de": "Gegengelesen von einer weiteren Instanz, die die Übersetzung nicht geschrieben hat: Inhalt gegen den Urtext am {}, Sprache am {}. Keine fachliche Prüfung.",
-           "gsw": "Gägegläse vo ere witere Instanz, wo d Übersetzig nöd gschribe hät: Inhalt gäge de Urtext am {}, Sprach am {}. Kei fachlichi und kei muettersprachlichi Prüefig."}
+           "gsw": "Gägegläse vo ere wiitere Instanz, wo d Übersetzig nöd gschribe hät: Inhalt gäge de Urtext am {}, Sprach am {}. Kei fachlichi und kei muettersprachlichi Prüefig."}
 datum_de = lambda d: ".".join(str(int(x)) for x in reversed(d.split("-")))
 lies = lambda p: json.loads(p.read_text(encoding="utf-8"))
 
