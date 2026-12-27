@@ -2,6 +2,13 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.10 — 2026-12-27 — Sprachen auf der Karte, Kontext von Anfang an
+
+- Neu: Karte der Sprachen in neun Zeiten, mit Stellen, an denen man sie in der Bibel hört. Dazu ein Satz «Was man sprach» unter «Damals» und «Zeit». Entwurf, fachlich nicht geprüft.
+- Orte auf Smartphone und kleinem Tablet: Das Wissen liegt als Tafel von unten über der Karte, wie bei den Menschen. Ab 820 px steht es daneben.
+- Der Kontext ist von Anfang an eingeblendet; schmal beim Vers halb offen, beim Lesen klein. Wer ihn schliesst, findet ihn geschlossen vor.
+- Behoben: Auf der Seite eines Menschen konnte ein Tipp neben einen Namen ein leeres Blatt öffnen, das sich nicht schliessen liess.
+
 ## v1.9.2 — 2026-12-27 — Eigene Farben
 
 - Farbe jedes Stifts selbst wählen: Punkt antippen, eine von zwölf Farben nehmen. Vergebene Farben werden getauscht.

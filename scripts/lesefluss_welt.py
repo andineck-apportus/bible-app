@@ -300,6 +300,38 @@ def gebiete(O, epochen, P_):
     return {"k": kueste, "z": out}
 
 
+def sprachen(O, epochen):
+    """app/lesefluss/welt/sprachen.txt: was man wann wo sprach (ungefähre Räume ohne Grenze) und Stellen, an denen man es in der Bibel hört."""
+    S, Z = {}, []
+    for z in (ROOT / "app/lesefluss/welt/sprachen.txt").read_text(encoding="utf-8").splitlines():
+        if not z or z[0] == "#":
+            continue
+        art, f = z[0], z[1:].split("|")
+        if art == "%":
+            S[f[0]] = {"n": f[1], "f": f[2], "t": f[3], "b": f[4]}
+        elif art == "@":
+            e = f[3].split(",")
+            assert set(e) <= epochen, z
+            Z.append({"id": f[0], "n": f[1], "k": f[2], "e": e, "s": f[4], "t": f[5], "u": f[6], "r": [], "h": []})
+        elif art == "&":
+            L = [x.partition(":") for x in f[3].split(",")]
+            assert all(k in S and set(r.split("+")) <= {"Alltag", "Amt", "Schrift"} for k, _, r in L), z
+            Z[-1]["r"].append({"n": f[0], "m": [float(x) for x in f[1].split(",")], "km": int(f[2]), "s": [[k, r.split("+")] for k, _, r in L], "t": f[4]})
+        elif art == "!":
+            name, _, nr = f[1].partition("#")
+            L = [i for i, o in enumerate(O["orte"]) if o[0] == name]
+            assert L and set(f[3].split(",")) <= set(S), f"sprachen.txt: {z}"
+            assert re.fullmatch(r"[1-3A-Z]{3}\.\d+\.\d+", f[0]), z
+            Z[-1]["h"].append({"r": f[0], "o": L[int(nr or 0)], "n": f[2], "s": f[3].split(","), "t": f[4]})
+        else:
+            raise AssertionError(f"sprachen.txt: {z}")
+    e = [x for z in Z for x in z["e"]]
+    assert len(e) == len(set(e)) and epochen - set(e) == {"ur"}, "sprachen.txt: jede Epoche ausser der Urgeschichte genau einmal"
+    benutzt = {k for z in Z for r in z["r"] for k, _ in r["s"]}
+    assert benutzt == set(S), f"sprachen.txt: nie gezeigt {set(S) - benutzt}"
+    return {"s": S, "z": Z}
+
+
 def frauen(P):
     """app/lesefluss/welt/frauen.txt: Themen der Ansicht «Frauen»."""
     out, da = [], set()
@@ -508,7 +540,7 @@ def baue(d):
         if x.get("book"):
             alle.setdefault(x["book"], []).append(kurz(x))
     schreib("buecher", alle)
-    g = schreib("welt", {"p": P, "z": zeit, "r": R, "g": G, "fr": frauen(P), "bz": bauzeit(O), "o": {k: O[k] for k in ("orte", "verse", "namen")} | karte
+    g = schreib("welt", {"p": P, "z": zeit, "r": R, "g": G, "fr": frauen(P), "sp": sprachen(O, {e["id"] for e in zeit}), "bz": bauzeit(O), "o": {k: O[k] for k in ("orte", "verse", "namen")} | karte
                          | {"heute": heutige(O["orte"], karte), "t": ot, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
     print(f"PASS: Welt: {len(P)} Menschen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte ({len(ot)} mit Text, {len(oh)} mit Hintergrund), {len(zeit)} Epochen, {len(R)} Reisen mit {sum(len(r['s']) for r in R)} Stationen, {g // 1000} kB; "
           f"Hintergrund aus Parallelstellen: {sum(1 for s in teile if nach[s])} Abschnitte verknüpft")

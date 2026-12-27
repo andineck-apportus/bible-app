@@ -22,12 +22,15 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 
 1. **Der Text steht links, der Kontext immer rechts.** Man liest von links; beim Öffnen des Kontexts bleibt die Lesestelle stehen.
    Ab 820 px zwei Spalten (Desktop, Tablet). Schmal eine Spalte: der Kontext ist auf jeder
-   Leseebene dasselbe Blatt von unten (Rückmeldung Andi Neck 2026-12-26). Es beginnt zu, geht mit «Kontext» oder «Notizen» in der
-   Leiste unten auf und hat drei Stufen: gross, halb, klein (nur Griff und Reiter). Noch weiter herunterziehen, Kreuz oder derselbe
+   Leseebene dasselbe Blatt von unten (Rückmeldung Andi Neck 2026-12-26). Es ist von Anfang an da (Regel 1a), geht mit «Kontext» oder «Notizen» in der
+   Leiste unten auf und zu und hat drei Stufen: gross, halb, klein (nur Griff und Reiter). Noch weiter herunterziehen, Kreuz oder derselbe
    Knopf schliessen es; ein Reiter hebt es aus «klein» wieder auf «halb». Die
    Leiste unten bleibt dabei sichtbar; im Vers weicht sie auch beim Scrollen nicht. Offen bleibt es beim Blättern.
-2. **Lesen heisst: nur der Text.** Ein Buch ist ein durchgehender Strom. Merkbild, Hintergrund und Zeichen für Lesarten erscheinen
-   erst mit «Kontext». Eigene Markierungen bleiben sichtbar und lassen sich unter «Aa» ausblenden, ebenso Verszahlen und Zwischentitel.
+   **1a. Der Kontext ist von Anfang an eingeblendet** (Entscheid Andi Neck 2026-12-27): breit neben dem Text, schmal beim Vers halb offen, beim
+   Lesen klein (Griff und Reiter), damit der Text Platz hat. Wer ihn schliesst oder anders einstellt, findet es beim nächsten Mal so vor.
+   **1b. Kein leeres Blatt.** Das Kontext-Blatt gibt es nur bei Text und Vers. Auf allen anderen Seiten öffnet es nichts, egal wohin man tippt.
+2. **Lesen heisst: der Text steht im Mittelpunkt.** Ein Buch ist ein durchgehender Strom. Merkbild, Hintergrund und Zeichen für Lesarten gehören
+   zum «Kontext» und verschwinden, wenn man ihn schliesst; schmal erscheinen die Zeichen erst, wenn das Blatt aufgezogen ist. Eigene Markierungen bleiben sichtbar und lassen sich unter «Aa» ausblenden, ebenso Verszahlen und Zwischentitel.
 3. **Der Ort steht immer oben** und öffnet den Navigator (Buch, Kapitel, Zwischentitel, Suche). Auch beim Lesen.
 4. **Eintauchen mit einem Tipp:** Vers → Vers. Der Zwischentitel öffnet Aufbau und Kontext daneben, der Text bleibt stehen. Der Pfeil nach oben führt zur selben Stelle zurück, auch
    ins Lesen. Markiert wird über die Verszahl, durch Auswählen von Text oder bei offenen Notizen; sind Verse gewählt, wählt ein Tipp
@@ -60,7 +63,9 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     Tipp ins Gedränge geht näher heran; der Ausschnitt gleitet, damit die Lage nachvollziehbar bleibt.
 15. **Ort:** Lage (Entfernung von Jerusalem in Luftlinie, gerechnet), heutiger Name, kurzer Text, was hier geschieht, Hintergrund, in
     welcher Zeit er vorkommt, Menschen, Orte in der Nähe, alle Stellen. «Damals» zeigt denselben Text zum Aufklappen.
-    Ab 1100 px steht das rechts neben der Karte, sonst darunter.
+    Ab 820 px steht das rechts neben der Karte. Schmaler liegt es als Tafel von unten über der Karte, gleich wie bei den Menschen (Entscheid
+    Andi Neck 2026-12-27): Bei einem Ort, Gebiet, einer Reise oder Sprachkarte geht sie auf, in der Übersicht beginnt sie zu. Tippen oder
+    Wischen am Kopf öffnet und schliesst sie. Das Gewählte bleibt im freien Teil der Karte sichtbar.
 16. **Reise durch den Stammbaum:** `#/menschen` ist eine Bahn von Adam bis Jesus zum Scrollen. Die Tafel daneben (schmal: unten)
     erzählt ohne Klick von dem Menschen, an dem man vorbeikommt; «Fahrt» scrollt von selbst, bis man selbst eingreift. Ein Tipp auf
     einen Namen zeigt die Familie in der Tafel, von dort geht es ohne Seitenwechsel weiter. Alle Namen stehen unter `#/menschen/alle`.
@@ -167,6 +172,11 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 63. **Farbe eines Weges steht nie allein.** Zeichen und Name sind immer dabei.
 64. **Die Lösung steht dort, wo die Aufgabe stand,** mit eigener Überschrift und dem, was man selbst gewählt hat. Die Rückmeldung unten
     verweist nur darauf und endet nie mit einem Doppelpunkt ins Leere.
+65. **Sprachen sind eine eigene Karte** (`#/orte/sprachen/<zeit>[/<nr>]`, `app/lesefluss/welt/sprachen.txt`): neun Zeiten von Abraham bis zu den
+    ersten Gemeinden, in der Kartenauswahl und in der Übersicht der Orte. Nie zusammen mit Orten, Gebieten oder Reisen, damit die Karte lesbar bleibt.
+    Weiche Farben ohne Rand, weil niemand die Grenzen kennt; Farbe steht nie allein, der Name ist immer dabei. Was unsicher oder umstritten
+    ist, steht dabei. «Damals» und «Zeit» sagen es in einem Satz und führen zur Karte; Stellen, an denen man eine Sprache hört (z. B. [[MRK.5.41]]),
+    stehen auch beim Vers und beim Ort. Der Bau prüft Form, Zeiten, Sprachen und Ortsnamen, nicht den Inhalt.
 
 ## Inhalte zu Menschen, Orten und Zeit
 
@@ -183,7 +193,7 @@ Namen stammen nicht aus einer eigenen Quellenprüfung. Der Bau prüft, dass jede
 `app/lesefluss/welt/personen.txt` (335 Menschen und Familien, davon 94 Frauen) und `app/lesefluss/welt/zeit.json` (elf Epochen) sind eigene Entwürfe,
 fachlich nicht geprüft. `scripts/lesefluss_welt.py` prüft beim Bauen nur die Form und die Geschlechtsregister in [[MAT.1.1-17]],
 [[LUK.3.23-38]] und [[RUT.4.18-22]] gegen den eigenen Lesetext, nicht die übrigen Verwandtschaften und nicht die Jahreszahlen.
-Die Linie folgt Matthäus; wo Lukas abweicht, steht es dabei.
+Die Linie folgt Matthäus; wo Lukas abweicht, steht es dabei. Auch `sprachen.txt` ist ein eigener, fachlich nicht geprüfter Entwurf.
 
 ## Grenzen
 
