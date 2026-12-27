@@ -226,7 +226,7 @@ today = datetime.date.today().isoformat()
 
 
 def lines(path):
-    """{buch: {stelle: text}} in der Zählung der Quelle (SBLGNT-Zählung, für alle Dateien gleich).
+    """{buch: {stelle: text}} in der Zählung der Quelle (wie SBLGNT, ausser TAUSCH; für alle Dateien gleich).
     Steht ein Vers zweimal da (der Schreiber wiederholt einen Abschnitt, Röm 4,4–5 im Vaticanus, 1 Thess 2,13–14 im Sinaiticus),
     folgen beide Fassungen in der Reihenfolge der Handschrift aufeinander; die Stellen stehen in DOPPELT."""
     out = {}
@@ -245,21 +245,27 @@ def lines(path):
 def to_navigation(book, verses):
     """Zählung der Quelle -> Navigation (KJV), wortgenau: ({zielvers: text}, {zielvers: [quellverse]} nur für abweichende).
     Der vollständige Ausgabentext SR füllt fehlende Verse, damit die Regeln auch bei Bruchstücken gleich greifen."""
-    words = {ref: t.split() for ref, t in {**MUSTER.get(book, {}), **verses}.items()}
-    out, origin = {}, {}
+    verses = {TAUSCH.get(ref, ref): t for ref, t in verses.items()}
+    muster = {TAUSCH.get(ref, ref): t for ref, t in MUSTER.get(book, {}).items()}
+    words = {ref: t.split() for ref, t in {**muster, **verses}.items()}
+    out, origin, folge = {}, {}, {ref: i for i, ref in enumerate(verses)}
     for dst, parts in versification.greek_words(book, words).items():
         parts = [(src, words[src][i]) for src, i, _ in parts if src in verses]
         if parts:
             out[dst] = " ".join(w for _, w in parts)
-            srcs = list(dict.fromkeys(src for src, _ in parts))
+            srcs = [TAUSCH.get(src, src) for src in dict.fromkeys(src for src, _ in parts)]
+            folge[dst] = min(folge[src] for src, _ in parts)
             if srcs != [dst]:
                 origin[dst] = srcs
     n = sum(len(t.split()) for t in verses.values())
     if sum(len(t.split()) for t in out.values()) != n:
         sys.exit(f"ERROR: {book}: Wörter gehen bei der Umrechnung der Verszählung verloren")
-    return out, origin
+    return dict(sorted(out.items(), key=lambda x: folge[x[0]])), origin   # Folge der Handschrift
 
 
+# CNTR zählt Phil 1,16–17 wie die KJV («aus Eigennutz» zuerst), SBLGNT und Navigation umgekehrt (versification.TEXTFOLGE).
+# Dass alle übrigen Verse der Ausgabe SR zum SBLGNT passen, prüft scripts/test_versification.py.
+TAUSCH = {"PHP.1.16": "PHP.1.17", "PHP.1.17": "PHP.1.16"}
 BUCH = {n: b for b, n in BOOKNUM.items()}
 DOPPELT = {}
 MUSTER = lines(args.repo / "critical texts" / "SR.txt")
@@ -293,6 +299,10 @@ def scope(verses):
 def write(rel, rec):
     p = ROOT / "data" / rel
     p.parent.mkdir(parents=True, exist_ok=True)
+    if p.exists():   # gleicher Text aus gleicher Quelle: Datum des ersten Imports behalten
+        alt = json.loads(p.read_text(encoding="utf-8"))
+        if alt.get("verses") == rec.get("verses") and alt["source"]["sha256"] == rec["source"]["sha256"]:
+            rec["source"]["imported_at"] = alt["source"]["imported_at"]
     p.write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 

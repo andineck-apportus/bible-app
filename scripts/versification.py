@@ -39,6 +39,11 @@ SPLITS = {"ISA.63.19": "לוא", "PSA.13.6": "אשירה", "ACT.19.40": "και 
 # heutige Übersetzungen: Phil 1,16 = «aus Liebe», 1,17 = «aus Eigennutz» (KJV umgekehrt).
 TEXTFOLGE = {"PHP"}
 
+# Versgrenzen, an denen die Texte des CNTR anders teilen als SBLGNT und Navigation: Der genannte Vers enthält dort schon den Anfang des
+# nächsten (Mk 7,22 μοιχεῖαι; Lk 24,46 καὶ εἶπεν αὐτοῖς; 1 Kor 7,34 καὶ μεμέρισται …; Eph 5,14 πᾶν γὰρ …). Die Transkriptionen bleiben, wie
+# sie sind; wer sie mit dem SBLGNT vergleicht, nimmt beide Verse zusammen. Vollständigkeit prüft scripts/test_versification.py.
+GRENZEN_CNTR = {"MRK.7.21": "MRK.7.22", "LUK.24.45": "LUK.24.46", "1CO.7.33": "1CO.7.34", "EPH.5.13": "EPH.5.14"}
+
 
 def _cons(s):
     s = unicodedata.normalize("NFD", s)

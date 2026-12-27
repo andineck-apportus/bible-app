@@ -2,6 +2,7 @@
 """Tests der Umrechnung hebräisch -> Navigationszählung (scripts/versification.py) mit den echten TVTMS-Daten
 und synthetischem Text (nur Verszahlen und Wortanzahl; für die Teilung ein echtes Teilungswort)."""
 import json
+import re
 import pathlib
 import sys
 
@@ -109,6 +110,38 @@ soll = {b: {f"{b}.{c}.{v}" for c, n in enumerate(k, 1) for v in range(1, n + 1)}
 assert set(da) == set(nav) and all(da[b] <= soll[b] for b in nav)
 assert {r for b in list(nav)[:39] for r in soll[b] - da[b]} == {"NEH.7.68"}
 fehlt_nt = sorted(r for b in list(nav)[39:] for r in soll[b] - da[b])
+# Handschriften und Ausgaben des CNTR: Kein Vers passt deutlich besser zum Nachbarvers des SBLGNT als zum eigenen (so fiel die in der
+# Quelle vertauschte Zählung von Phil 1,16–17 auf). Verglichen werden gemeinsame Wörter ohne Akzente;
+# hat der Vers mindestens die Hälfte der eigenen Wörter, ist er richtig und nur länger (Joh 16,16; Lk 20,30 in der byzantinischen Fassung).
+import collate_witnesses as K  # noqa: E402
+sbl, sbl_folge = collections.defaultdict(set), collections.defaultdict(list)
+for p in (V.ROOT / "data/tokens").glob("SBLGNT-*-[0-9][0-9][0-9].json"):
+    for t in json.loads(p.read_text(encoding="utf-8")).get("tokens") or []:
+        sbl[t["reference"]].add(K.strip(t["word"]))
+        sbl_folge[t["reference"]].append(K.strip(t["word"]))
+folge = [f"{b}.{c}.{v}" for b in list(nav)[39:] for c, n in enumerate(nav[b], 1) for v in range(1, n + 1)]
+stelle, verse, falsch = {r: i for i, r in enumerate(folge)}, 0, []
+for p in sorted((V.ROOT / "data/witness-texts").glob("CNTR-*.json")):
+    for ref, text in json.loads(p.read_text(encoding="utf-8"))["verses"].items():
+        w = {x for x in (K.strip(x) for x in re.sub(r"[/\\|]", "", text).split()) if x}
+        verse += 1
+        nachbarn = [r for r in folge[max(0, stelle[ref] - 2):stelle[ref] + 3] if r != ref]
+        if len(w & sbl[ref]) < len(sbl[ref]) / 2 and any(len(w & sbl[r]) - len(w & sbl[ref]) >= 3 for r in nachbarn):
+            falsch.append((p.stem, ref))
+# Echte Fassungen, die im ganzen Vers stark abweichen (westlicher Text), sind hier am Text geprüft und einzeln ausgenommen;
+# Lk 24,45 im Codex Ephraemi hat nur den Rest «καὶ εἶπεν αὐτοῖς», der im SBLGNT zu 24,46 gehört (GRENZEN_CNTR).
+assert set(falsch) == {("CNTR-GA05-ACT", "ACT.19.14"), ("CNTR-GAP38-ACT", "ACT.19.14"), ("CNTR-GA05-LUK", "LUK.13.20"), ("CNTR-GA04-LUK", "LUK.24.45")}, falsch
+# Versgrenzen: Wo die Ausgabe SR am Versende schon den Anfang des nächsten SBLGNT-Verses hat (oder umgekehrt), steht es in GRENZEN_CNTR
+sr = {ref: [x for x in (K.strip(x) for x in text.split()) if x] for p in (V.ROOT / "data/witness-texts").glob("CNTR-SR-*.json")
+      for ref, text in json.loads(p.read_text(encoding="utf-8"))["verses"].items()}
+grenzen = {}
+for a, b in zip(folge, folge[1:]):
+    if a[:3] == b[:3] and all(r in sr and sbl_folge[r] for r in (a, b)):
+        s, t, x, y = sbl_folge[a], sbl_folge[b], sr[a], sr[b]
+        if any(x[-k:] == t[:k] and x[-k - 1:-k] == s[-1:] or y[:k] == s[-k:] and x[-1:] == s[-k - 1:-k] for k in range(1, 12)):
+            grenzen[a] = b
+assert grenzen == V.GRENZEN_CNTR, grenzen
+print(f"PASS: {verse} Verse der CNTR-Texte liegen beim richtigen Vers des SBLGNT")
 print("PASS: Versifikation hebräisch -> KJV (Joel, Psalmüberschrift, Num 25/26, Jes 63/64, Neh 7,68; Stellen ohne Text)")
 print("PASS: Zählung der alten Übersetzungen (Septuaginta, Vulgata, Peschitta, Koptisch): bekannte Stellen, Ziele, Psalmen")
 print(f"PASS: Urtext aller 66 Bücher in der Navigation; {len(fehlt_nt)} Verse der KJV hat der SBLGNT nicht: {' '.join(fehlt_nt)}")
