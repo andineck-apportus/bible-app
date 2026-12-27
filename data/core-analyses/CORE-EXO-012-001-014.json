@@ -120,7 +120,7 @@
       "ref": "EXO.12.8"
      },
      {
-      "label": "Nichts bis zum Morgen übrig lassen",
+      "label": "Nichts bis zum Morgen übrig lassen; was übrig bleibt, verbrennen",
       "ref": "EXO.12.10"
      },
      {
@@ -193,7 +193,8 @@
  ],
  "omitted_de": [
   "Wie viele auf ein Lamm kommen und dass es ein Schaf oder eine Ziege sein darf (12,4–5) – Einzelheiten; dass sich ein kleines Haus mit dem Nachbarn zusammentut, steht in der Zusammenfassung",
-  "Dass das Fleisch nicht roh oder gekocht gegessen und Übriges verbrannt wird (12,9–10) – steht als Glied in structure"
+  "Dass das Fleisch nicht roh oder gekocht gegessen und Übriges verbrannt wird (12,9–10) – steht als Glied in structure",
+  "Dass das Lamm bis zum vierzehnten Tag in Obhut ist (12,6) und dass Kopf, Beine und Innereien mitgebraten werden (12,9) – Einzelheiten"
  ],
  "persons": [
   "FIG-GOTT",
@@ -217,6 +218,16 @@
   "first_asserted_at": "2026-12-27",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Anordnung, Ankündigung der Nacht und Ordnung für immer am Text bestätigt; nichts davon steht als schon geschehen. Reihe der Bestimmungen für das Mahl mit 12,8–11 verglichen.",
+  "changes_de": [
+   "structure (Mahl): Das Verbrennen der Reste (12,10) fehlte, obwohl omitted_de darauf verwies.",
+   "omitted_de: 12,6 (in Obhut) und 12,9 (Kopf, Beine, Innereien) genannt.",
+   "Zusammenfassung (Hochdeutsch und Züritüütsch): «zum Andenken werden» (12,14), Teil des dritten Moments, ergänzt."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-28",
@@ -225,7 +236,151 @@
     "omitted_de": [
      "Wie viele auf ein Lamm kommen und dass es ein Schaf oder eine Ziege sein darf (12,4–5) – Einzelheiten, «kleine Häuser mit dem Nachbarn» genügt",
      "Dass das Fleisch nicht roh oder gekocht gegessen und Übriges verbrannt wird (12,9–10) – in «am Feuer gebraten» und «nichts übrig lassen» enthalten"
-    ]
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Was wann zu tun ist und was JHWH in dieser Nacht tun wird",
+       "range": "EXO.12.1-EXO.12.14",
+       "elements": [
+        {
+         "label": "Dieser Monat ist für Israel der erste des Jahres",
+         "ref": "EXO.12.2",
+         "role": "Zeitrechnung"
+        },
+        {
+         "label": "Am zehnten Tag: ein Lamm für jedes Haus, fehlerlos, männlich, einjährig",
+         "ref": "EXO.12.3-EXO.12.5",
+         "role": "Auswahl"
+        },
+        {
+         "label": "Am vierzehnten Tag: Die ganze Gemeinschaft schlachtet es in der Abenddämmerung",
+         "ref": "EXO.12.6",
+         "role": "Schlachten"
+        },
+        {
+         "label": "Blut an die beiden Türpfosten und an den Türsturz",
+         "ref": "EXO.12.7",
+         "role": "Blut"
+        },
+        {
+         "label": "Das Fleisch in dieser Nacht essen",
+         "ref": "EXO.12.8-EXO.12.11",
+         "role": "Mahl",
+         "child": "s2"
+        },
+        {
+         "label": "JHWH zieht durch Ägypten",
+         "ref": "EXO.12.12-EXO.12.13",
+         "role": "angekündigt",
+         "child": "s3"
+        },
+        {
+         "label": "Der Tag wird zum Andenken: ein Fest für JHWH, für immer",
+         "ref": "EXO.12.14",
+         "role": "Ordnung für immer"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-MOSE",
+          "refs": [
+           "EXO.12.2-EXO.12.14"
+          ],
+          "note": "Zu Mose und Aaron; sie sollen es der ganzen Gemeinschaft Israels sagen (12,3)."
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Auftrag",
+          "ref": "EXO.12.2-EXO.12.11",
+          "note": "Anordnung; ausgeführt wird sie nach [[EXO.12.28]]."
+         },
+         {
+          "kind": "Ankündigung",
+          "ref": "EXO.12.12-EXO.12.13",
+          "note": "Steht noch bevor; berichtet wird es in [[EXO.12.29]]."
+         },
+         {
+          "kind": "Ordnung für immer",
+          "ref": "EXO.12.14",
+          "note": "Gilt von Generation zu Generation."
+         }
+        ],
+        "wordplay": [
+         {
+          "word": "Passa – vorübergehen",
+          "ref": "EXO.12.13",
+          "note": "Der Satz spielt mit dem Wort Passa aus 12,11; was das seltene hebräische Verb genau heisst, ist umstritten (Entscheid beim Vers)."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "EXO.11.4-EXO.11.7",
+          "note": "Dort hat Mose dem Pharao den Tod der Erstgeborenen angekündigt."
+         }
+        ]
+       },
+       "visual": "timeline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Wie das Passa gegessen wird",
+       "range": "EXO.12.8-EXO.12.11",
+       "elements": [
+        {
+         "label": "Am Feuer gebraten, nicht roh und nicht gekocht",
+         "ref": "EXO.12.8-EXO.12.9"
+        },
+        {
+         "label": "Mit ungesäuerten Broten und bitteren Kräutern",
+         "ref": "EXO.12.8"
+        },
+        {
+         "label": "Nichts bis zum Morgen übrig lassen",
+         "ref": "EXO.12.10"
+        },
+        {
+         "label": "Hüften gegürtet, Sandalen an den Füssen, Stab in der Hand",
+         "ref": "EXO.12.11"
+        },
+        {
+         "label": "In Eile",
+         "ref": "EXO.12.11"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "contrast",
+       "subtype": "Ägypten ↔ Häuser mit dem Blut",
+       "range": "EXO.12.12-EXO.12.13",
+       "elements": [
+        {
+         "label": "Land Ägypten: Jeder Erstgeborene wird erschlagen, vom Menschen bis zum Vieh, und an allen Göttern werden Strafgerichte vollstreckt",
+         "ref": "EXO.12.12",
+         "role": "Ägypten"
+        },
+        {
+         "label": "Häuser mit dem Blut: JHWH sieht das Blut und geht vorüber, kein verderblicher Schlag trifft sie",
+         "ref": "EXO.12.13",
+         "role": "Israel"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
    }
   }
  ]
