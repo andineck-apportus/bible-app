@@ -125,7 +125,7 @@ MUSTER = [
     # «zum Gott d Ehr z gää» (Zweck: zum … z) bleibt; «em» ist oft Fürwort («seit em Jesus» = sagt ihm Jesus)
     # Gott mit Bestimmung ist Gattungswort und behält den Artikel (Entscheid Andi Neck 2026-11-24): «de Gott vom
     # Abraham», «de Gott vo Israel»; mit Adjektiv («de einzig wahr Gott») trifft das Muster ohnehin nicht
-    (re.compile(r"\b(?:[Dd]e|[Vv]om|[Bb]im) (?:Jesus|Gott(?! vom?\b))\b|\b[Zz]um (?:Jesus|Gott(?! vom?\b))\b(?![^.,;:!?»]{0,40}\bz [a-zäöü])"), "Artikel vor Gott/Jesus", "2 Artikel", "Jesus, Gott; vo/zu/bi Jesus"),
+    (re.compile(r"\b(?:[Dd]e|[Vv]om|[Bb]im) (?:Jesus|Gott(?! (?:und Vatter )?vom?\b))\b|\b[Zz]um (?:Jesus|Gott(?! (?:und Vatter )?vom?\b))\b(?![^.,;:!?»]{0,40}\bz [a-zäöü])"), "Artikel vor Gott/Jesus", "2 Artikel", "Jesus, Gott; vo/zu/bi Jesus"),
     # Gegenrichtung: «Gott vo Israel», «Gott vom Fride» ohne Artikel → «de Gott vo …»; ausgenommen, wo «vo/vom» zum Verb
     # oder zu einem anderen Wort gehört («Gott vo ganzem Herze liebe», «laat Gott vom Böse ab», «was Gott vo sich seit»,
     # «underscheidet de Geischt vo Gott vom Geischt …», «hät Gott vo de Tote uferweckt»)

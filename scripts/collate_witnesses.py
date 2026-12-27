@@ -10,9 +10,12 @@ Eingaben (alle aus data/):
 
 Verfahren (METHOD-AUTO-COLLATION-V1):
 1. Für jede Lesart wird der Vers so gebildet, als stünde die Lesart im SBLGNT-Text.
-2. Handschrift und Lesarten werden vereinfacht verglichen: ohne Akzente, Gross/Klein,
-   Zeilenumbrüche und Abkürzungszeichen, mit vereinheitlichter Schreibung gleich klingender Laute
+2. Handschrift und Lesarten werden vereinfacht verglichen: ohne Akzente, Gross/Klein und
+   Zeilenumbrüche, mit vereinheitlichter Schreibung gleich klingender Laute
    (z. B. ει/ι, ω/ο, αι/ε), weil alte Schreiber oft nach Gehör schrieben.
+   Abgekürzte heilige Namen (in der Quelle mit = bezeichnet, z. B. =θν für θεον) werden vorher aufgelöst.
+   Zahlzeichen ($ιβ für δωδεκα) ebenso. Lässt sich ein Zeichen nicht eindeutig auflösen und könnte es für ein Wort einer Lesart
+   stehen, die sonst als fehlend gälte, heisst das Ergebnis «unklar».
 3. Die Wörter einer Lesart müssen im Vers der Handschrift vorkommen (Ähnlichkeit mindestens 0,85);
    so stören Umstellungen in der Nachbarschaft weniger.
    Verglichen wird ein Fenster aus der Stelle und drei Wörtern Kontext links und rechts. Gewählt wird
@@ -56,8 +59,61 @@ def load_all(folder):
 def strip(s):
     s = unicodedata.normalize("NFD", s.lower())
     s = "".join(ch for ch in s if unicodedata.category(ch) != "Mn")
-    s = s.replace("ς", "σ").replace("ϲ", "σ").replace("¯", "ν")
+    s = s.replace("ς", "σ").replace("ϲ", "σ").replace("¯", "ν").replace("ϗ", "και").replace("⳨", "ταυρ")
     return re.sub(r"[^α-ω]", "", s)
+
+
+def _heilige_namen():
+    """Abgekürzte heilige Namen (nomina sacra) mit ihren Fallendungen. Mehrdeutiges fehlt hier und bleibt offen."""
+    t = {}
+    for voll, kurz in {
+            "θεοσ": "θσ", "θεου": "θυ", "θεω": "θω", "θεον": "θν", "θεε": "θε",
+            "κυριοσ": "κσ", "κυριου": "κυ", "κυριω": "κω", "κυριον": "κν", "κυριε": "κε", "κυριων": "κων",
+            "ιησουσ": "ισ ιησ", "ιησου": "ιυ ιηυ ιη ιησυ", "ιησουν": "ιν ιην",
+            "χριστοσ": "χσ χρσ", "χριστου": "χυ χρυ", "χριστω": "χω χρω", "χριστον": "χν χρν", "χριστε": "χε",
+            "πνευμα": "πνα", "πνευματοσ": "πνσ πνοσ πνατοσ", "πνευματι": "πνι πντι", "πνευματα": "πνατα πντα",
+            "πνευματων": "πνατων πνων", "πνευμασι": "πνασι", "πνευμασιν": "πνασιν",
+            "υιοσ": "υσ", "υιου": "υυ υιυ", "υιω": "υω", "υιον": "υν υιν", "υιε": "υε",
+            "πατηρ": "πηρ", "πατροσ": "πρσ προσ", "πατρι": "πρι", "πατερα": "πρα", "πατερ": "περ",
+            "πατερεσ": "πρεσ", "πατερων": "πρων", "πατερασ": "πρασ", "πατρασιν": "πρασιν",
+            "μητηρ": "μηρ", "μητροσ": "μρσ", "μητρι": "μρι", "μητερα": "μρα",
+            "ισραηλ": "ιηλ ισλ ισηλ", "ιερουσαλημ": "ιλημ ιηλμ", "δαυιδ": "δαδ δδ",
+            "σωτηρ": "σηρ", "σωτηροσ": "σρσ", "σωτηρι": "σρι",
+            "σταυροσ": "στροσ", "σταυρου": "στρου σρου", "σταυρω": "στρω", "σταυρον": "στρον στρν"}.items():
+        t.update(dict.fromkeys(kurz.split(), voll))
+    for e in "οσ ου ω ον ε οι ων οισ ουσ".split():
+        t["αν" + e] = "ανθρωπ" + e
+        t["ουν" + e] = t["ουρ" + e] = "ουραν" + e
+    for e in "οσ ου ω ον οι ων οισ ουσ η ησ ην αι αισ ασ α ωσ".split():
+        t["πνικ" + e] = t["πνατικ" + e] = "πνευματικ" + e
+    return t
+
+
+HEILIGE_NAMEN = _heilige_namen()
+
+
+MEHRDEUTIG = {"πρ": "πατηρ"}   # auch πάτερ
+ZAHLEN = dict(zip("β γ δ ε ϛ ζ η θ ι ια ιβ βι ιδ ιε ιη κ λ μ ν ξ ο π ϟ ρ σ τ υ χ".split(),
+                  "δυο τρεισ τεσσαρεσ πεντε εξ επτα οκτω εννεα δεκα ενδεκα δωδεκα δωδεκα δεκατεσσαρεσ δεκαπεντε δεκαοκτω εικοσι τριακοντα "
+                  "τεσσερακοντα πεντηκοντα εξηκοντα εβδομηκοντα ογδοηκοντα ενενηκοντα εκατον διακοσιοι τριακοσιοι τετρακοσιοι εξακοσιοι".split()))
+ZAHLWORT = re.compile(r"εισ$|εν$|ενα$|ενοσ$|μια|δυ|δισ|τρ[ιε]|τεσσ|τετ|πεντ|πεμπ|εξ$|εξ[ηα]κ|εκτ|επτ|εβδ|οκτ|ογδ|ενν|ενεν|εν[αδ]|δεκ|δωδ|εικ|εκατ|διακ|χιλ|μυρ|πρωτ|δευτ")
+
+
+def wort(w):
+    """Ein Wort der Abschrift in der Vergleichsform; abgekürzte heilige Namen und Zahlzeichen aufgelöst."""
+    c = strip(w)
+    if "$" in w:
+        return ZAHLEN.get(re.sub(r"[^α-ωϛϟ]", "", w.lower()), c)
+    return HEILIGE_NAMEN.get(c) or MEHRDEUTIG.get(c, c) if "=" in w else c
+
+
+def moeglich(w, lesart):
+    """Kann eine nicht eindeutig auflösbare Abkürzung oder ein Zahlzeichen (Fallendung und Ordnungszahl offen) für ein Wort der Lesart stehen?"""
+    c = strip(w)
+    if "$" in w:
+        return any(ZAHLWORT.match(x) for x in lesart)
+    return "=" in w and "⳨" not in w and bool(c) and c not in HEILIGE_NAMEN and \
+        any(len(x) > len(c) and x[0] == c[0] and x[-1] == c[-1] for x in lesart)
 
 
 def phon(w):
@@ -106,7 +162,7 @@ def layers(mes):
                     pick = ""
                 text.append(" " + pick + " ")
         raw = re.sub(r"[/\\|]", "", " ".join(text))
-        words = [(w, strip(w)) for w in raw.split()]
+        words = [(w, wort(w)) for w in raw.split()]
         out[layer] = [(w, c) for w, c in words if c]
     if out.get("corr") == out.get("first"):
         out.pop("corr")
@@ -150,7 +206,7 @@ def best_window(cand, wit):
     return best
 
 
-def main(stelle):
+def main(stelle, schreiben=True):
     scope = refs.canonical(stelle)
     a, _, z = scope.partition("-")
     book, ch, v0 = a.split("."); v1 = z.split(".")[2] if z else v0
@@ -200,7 +256,7 @@ def main(stelle):
                                 "note_de": "Der ganze Vers fehlt in dieser " + ("Ausgabe." if t.get("edition") else "Handschrift.")})
                 continue
             if t.get("edition"):
-                ls = {"first": [(w, strip(w)) for w in re.sub(r"[/\\|]", "", mes or "").split() if strip(w)]} if mes else {}
+                ls = {"first": [(w, wort(w)) for w in re.sub(r"[/\\|]", "", mes or "").split() if strip(w)]} if mes else {}
             else:
                 ls = layers(mes)
             if not ls:
@@ -219,6 +275,13 @@ def main(stelle):
                 wins = [best_window(c, wit) for rid, c in cands.items() if core_ok[rid]] or \
                        [best_window(c, wit) for c in cands.values()]
                 s, e = min(w[1] for w in wins), max(w[2] for w in wins)
+                # Kommt derselbe Wortlaut im Vers zweimal vor, liegen die Fenster auseinander: Dann gilt die Umgebung des besten.
+                best = max(wins)
+                if max(w[1] for w in wins) >= min(w[2] for w in wins):
+                    s, e = max(0, best[1] - 1), min(len(wit), best[2] + 1)
+                    core_ok = {rid: (not cores[rid]) or best_window(cores[rid], wit[s:e])[0] >= CORE for rid in cands}
+                    nah = [best_window(c, wit[s:e]) for rid, c in cands.items() if core_ok[rid]] or [(0, 0, e - s)]
+                    s, e = s + min(w[1] for w in nah), s + max(w[2] for w in nah)
                 span = wit[s:e]
                 scores = {rid: (ratio(c, span, phon), ratio(c, span, lambda x: x)) for rid, c in cands.items()}
                 order = sorted(scores.items(), key=lambda kv: (not core_ok[kv[0]], -kv[1][0], -kv[1][1]))
@@ -238,6 +301,8 @@ def main(stelle):
                     result = "unclear"
                 else:
                     result = rid
+                if any(moeglich(w, cores[rid_]) for w in raw for rid_ in cands if result == "other" or not core_ok[rid_]):
+                    result = "unclear"   # diese Lesart fehlt vielleicht nur scheinbar: Abkürzung oder Zahlzeichen nicht eindeutig
                 e_ = {"variant": v["id"], "source": src, "hand": layer, "result": result,
                       "score": round(sc, 3), "margin": round(sc - second, 3),
                       "witness_text": " ".join(raw)}
@@ -266,6 +331,8 @@ def main(stelle):
     if unanchored:
         rec["not_collated"] = {"variants": unanchored,
                                "reason_de": "Lesart mit Auslassung «…» lässt sich im Grundtext nicht verankern"}
+    if not schreiben:
+        return rec
     out = D / "witness-readings" / f"{sid}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     if out.exists():   # erneuter Lauf: Unverändertes bleibt, sonst Änderung mit Datum und Grund festhalten
