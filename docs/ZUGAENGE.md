@@ -1,6 +1,6 @@
 # Zugänge: eine Stelle, fünf Wege
 
-Stand 2026-12-27. Prototyp auf dem Branch `zugaenge-prototyp`, nicht mit Leserinnen und Lesern erprobt. Quelle: `app/lesefluss/wege.js`,
+Stand 2026-12-27. Prototyp, seit 2026-12-27 auf `main`, noch nicht mit Leserinnen und Lesern erprobt. Quelle: `app/lesefluss/wege.js`,
 Pfade: `app/lesefluss/pfade.json`, Arbeitsweise: `PROC-WEGE` ([PROZESSE.md](PROZESSE.md)).
 
 ## Auftrag (Andi Neck, 2026-12-27, zusammengefasst)

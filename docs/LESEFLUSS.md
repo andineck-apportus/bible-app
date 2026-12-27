@@ -40,7 +40,7 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
    Grundausgabe ganz (z. B. [[MRK.7.16]]), steht im Text «[–]», und der Vers sagt, welche Ausgaben ihn haben.
 8. **Stifte:** acht Farben mit eigenem Namen, fünf davon zu Beginn aktiv. Markiert werden ganze Verse (Verszahl antippen) oder einzelne Worte
    (Text auswählen). Breit stehen die Stifte direkt an der gewählten Stelle, schmal unten beim Daumen. Derselbe Stift nochmals nimmt die Farbe weg. Notizen stehen rechts anstelle des Aufbaus.
-   Markiert wird mit einer Linie; die Fläche ist wählbar ([FARBEN.md](FARBEN.md)).
+   Markiert wird mit einer Linie; die Fläche ist wählbar. Ein Tipp auf den Farbpunkt unter «Meine Stifte» ändert die Farbe ([FARBEN.md](FARBEN.md)).
 
 9. **Reiter im Kontext:** Aufbau (Lesen) bzw. Urtext (Vers) · Damals · Verweise · Verstehen · Notizen, immer in dieser Folge.
    Hat ein Reiter an der Stelle keinen Inhalt, ist er ausgegraut statt leer.
@@ -119,7 +119,7 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 44. **Quellen in vier Fächern:** verwenden wir, könnten wir verwenden, nur mit Erlaubnis, geschützt; dazu filtern nach Art. Bei «nur mit
     Erlaubnis» stehen die Anfragen nach Nutzen mit Entwurf zum Kopieren (aus [ANFRAGEN.md](ANFRAGEN.md)). Die App sendet nichts.
 45. **Keine Rahmen ohne Bedeutung.** Hebt sich eine Fläche schon durch ihre Farbe vom Grund ab, bekommt sie keinen Rahmen, hell wie dunkel.
-    Linien bleiben, wo sie etwas sagen: Verbindungen im Stammbaum, Auswahl, Ungewisses. Versuch seit 2026-12-27: Farbe mit Bedeutung (Weg,
+    Linien bleiben, wo sie etwas sagen: Verbindungen im Stammbaum, Auswahl, Ungewisses. Seit 2026-12-27: Farbe mit Bedeutung (Weg,
     Thema, Lösung) steht als Leuchtrahmen statt als getönte Fläche ([FARBEN.md](FARBEN.md)).
 46. **Beim Warten blättert eine Bibel** in den Farben der Ebenen (`ladeBuch()`). Der Text dazu ist nur für Bildschirmleser. Wer weniger
     Bewegung eingestellt hat, sieht das Buch ruhig.

@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.9.2 — 2026-12-27 — Eigene Farben
+
+- Farbe jedes Stifts selbst wählen: Punkt antippen, eine von zwölf Farben nehmen. Vergebene Farben werden getauscht.
+- `?`, `!` und `→` im Weg «Verstehen» tragen dieselbe Farbe wie nachher im Text. Notizen ohne Stift haben eine eigene Farbe statt Schwarz.
+- Behoben: Nach dem Markieren eines Verses ging Wort für Wort mit dem Urtext nicht mehr, bis man die Seite neu lud.
+
 ## v1.9.1 — 2026-12-27 — Hervorhebungen geordnet
 
 - Wörter im Text haben keinen Rahmen mehr: Gewähltes Wort und Urtext, Vorlesen, Lesarten, Suchtreffer und Wortwahl stehen in einem zarten Ton.

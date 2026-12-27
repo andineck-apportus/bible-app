@@ -96,7 +96,17 @@ const altsOf=(b,c,v)=>(((PACK[SL+b]||{}).layer||{}).alternatives||[]).filter(a=>
 // Eine Markierung: {id, p:[{r:'MRK.4.35',a,b,q}], f: Stift oder '', n: Notiz, z: Zeit}. a und b sind Zeichen im Verstext, q der Wortlaut:
 // ändert sich die Übersetzung, wird die Stelle über den Wortlaut wieder gefunden, sonst gilt der ganze Vers.
 const STIFTE0=[['Wichtig',1],['Verheissung',1],['Wer Gott ist',1],['Berührt mich',1],['Auftrag',1],['Frage',0],['Gebet',0],['Später',0]];
-let STIFTE=mem.get('stifte',null)||STIFTE0.map(([n,an])=>({n,an:!!an})),MARKS=mem.get('marken',[]);
+let STIFTE=mem.get('stifte',null)||STIFTE0.map(([n,an])=>({n,an:!!an})),MARKS=mem.get('marken',[]).filter(k=>k.f!==''||k.n);
+// Farbe eines Stifts: Nummer in der Palette (.c), sonst seine eigene Nummer. Platz 8 ist «Notiz»: Stellen mit Notiz, aber ohne Stift.
+const PAL=[['Gelb','gelb','#FFF27A'],['Grün','gruen','#CFF8BF'],['Blau','blau','#C8E9FF'],['Rosa','pink','#FFD3E6'],['Orange','orange','#FFE0B0'],['Violett','violett','#E8DAFF'],['Türkis','mint','#BFF7E6'],['Grau','grau','#E6E9F0'],['Königsblau','indigo','#D6DEFF'],['Cyan','cyan','#C2F3FB'],['Rot','rot','#FFD2D5'],['Limette','lime','#E6F7A0']];
+let NOTIZF=mem.get('notizfarbe',9);
+const PLAETZE=[0,1,2,3,4,5,6,7,8],farbe=i=>i===8?NOTIZF:STIFTE[i].c??i,fn=i=>PAL[farbe(i)][0],stiftArt=i=>i===8?'Notiz':STIFTE[i].n;
+const farbenSetzen=()=>PLAETZE.forEach(i=>{const [,l,h]=PAL[farbe(i)];W.style.setProperty('--p'+i,`var(--l-${l})`);W.style.setProperty('--f'+i,h);});
+const farbeMerken=(i,c)=>{if(i===8){NOTIZF=c;mem.set('notizfarbe',c);}else STIFTE[i].c=c;};
+function farbeWahl(i,c){const j=PLAETZE.find(j=>j!==i&&farbe(j)===c),alt=farbe(i);farbeMerken(i,c);if(j!==undefined){farbeMerken(j,alt);toast(`Getauscht: «${stiftArt(j)}» ist jetzt ${fn(j)}`);}mem.set('stifte',STIFTE);farbenSetzen();}   // nie zwei gleiche: eine vergebene Farbe wird getauscht
+// Die drei Zeichen aus dem Weg «Verstehen» malen mit einem Stift. Er wird über seinen Namen gefunden, sonst über seinen Platz.
+const stift=(n,i)=>{const j=STIFTE.findIndex(s=>s.n===n);return j<0?i:j;},zeichenStift=z=>({'?':()=>stift('Frage',5),'!':()=>stift('Wichtig',0),'→':()=>stift('Auftrag',4)}[z])();
+farbenSetzen();
 const saveMarks=()=>{if(!mem.set('marken',MARKS))toast('Speichern auf diesem Gerät nicht möglich');};
 const byVerse=()=>{const m={};for(const k of MARKS)for(const p of k.p)(m[p.r]||(m[p.r]=[])).push([k,p]);return m;};
 let MV=byVerse();
@@ -104,15 +114,15 @@ function place(p,t){if(t.slice(p.a,p.b)===p.q)return [p.a,p.b];const i=p.q?t.ind
 // Stücke [Markierungsklasse, HTML]: gleiche Nachbarn werden ein Stück, damit eine Fläche über Wörter und Leerzeichen durchläuft
 const markJoin=S=>{let h='',i=0;while(i<S.length){const c=S[i][0];let q='';for(;i<S.length&&S[i][0]===c;i++)q+=S[i][1];h+=c===null?q:`<mark class="m ${c}">${q}</mark>`;}return h;};
 function verseInner(ref,t){
-  const z=ZU[ref]||0,ms=MV[ref]||[];if(!ms.length&&!z)return esc(t);
+  const z=ZU[ref]||0,ms=(MV[ref]||[]).filter(([k])=>k.f!==''||k.n);if(!ms.length&&!z)return esc(t);
   const cuts=new Set([0,z,t.length]),R=ms.map(([k,p])=>{const [a,b]=place(p,t);cuts.add(a);cuts.add(b);return {k,a,b};}),xs=[...cuts].sort((a,b)=>a-b);let h='',S=[];
-  for(let i=0;i<xs.length-1;i++){if(z&&xs[i]===z){h+=markJoin(S)+'<span class="zus">';S=[];}const [a,b]=[xs[i],xs[i+1]],on=R.filter(x=>x.a<=a&&x.b>=b),f=on.filter(x=>x.k.f!=='').pop(),n=on.some(x=>x.k.n);
-    S.push([on.length?f?'h'+f.k.f:n?'nur':'':null,esc(t.slice(a,b))]);}
+  for(let i=0;i<xs.length-1;i++){if(z&&xs[i]===z){h+=markJoin(S)+'<span class="zus">';S=[];}const [a,b]=[xs[i],xs[i+1]],on=R.filter(x=>x.a<=a&&x.b>=b),f=on.filter(x=>x.k.f!=='').pop();
+    S.push([on.length?f?'h'+f.k.f:'h8':null,esc(t.slice(a,b))]);}
   h+=markJoin(S);if(z)h+='</span>';
   const nk=ms.filter(([k])=>k.n&&k.p[k.p.length-1].r===ref);
-  return h+nk.map(([k])=>`<button class="nz" data-notiz="${k.id}" aria-label="Notiz öffnen">${IC.notiz}</button>`).join('');
+  return h+nk.map(([k])=>`<button class="nz h${k.f===''?8:k.f}" data-notiz="${k.id}" aria-label="Notiz öffnen">${IC.notiz}</button>`).join('');
 }
-function redraw(refs){MV=byVerse();for(const r of refs){const e=$(`.v[data-r="${r}"] .t`);if(e){const p=pt(r);e.innerHTML=verseInner(r,text(p.b,p.c,p.v));}}
+function redraw(R){const refs=[...R];MV=byVerse();for(const r of refs){const e=$(`.v[data-r="${r}"] .t`);if(e){const p=pt(r);e.innerHTML=verseInner(r,text(p.b,p.c,p.v));}}
   if(cur.lv===6&&refs.some(r=>r===`${cur.b}.${cur.c}.${cur.v}`))drawVers();if(CTX.tab==='notizen')drawCtx();}
 let SEL=null;   // Auswahl: {p:[…], ganz:Set der angetippten Verse | null}
 const order=r=>{const p=pt(r);return p.c*1000+p.v;};
@@ -171,34 +181,37 @@ function notizenHtml(){
   const here=new Set(hier().map(k=>`${cur.b}.${k.c}.${k.v}`)),L=MARKS.filter(k=>(noteAll||k.p.some(p=>here.has(p.r)))&&(noteF===''||k.f===noteF)).sort((x,y)=>BOOK[pt(x.p[0].r).b].i-BOOK[pt(y.p[0].r).b].i||order(x.p[0].r)-order(y.p[0].r));
   const F=[...new Set(MARKS.map(k=>k.f).filter(f=>f!==''))].sort();
   return `<div class="filter"><button data-alle="0" aria-pressed="${!noteAll}">Hier</button><button data-alle="1" aria-pressed="${noteAll}">Alle (${MARKS.length})</button>${noteAll?F.map(i=>`<button class="h${i}" data-filter="${i}" aria-pressed="${noteF===i}"><i></i>${esc(STIFTE[i].n)}</button>`).join(''):''}</div>`+
-    (L.map(k=>`<div class="nk" data-nk="${k.id}"><button class="q" data-zu="${k.p[0].r}"><small>${esc(selLabel(k.p))}</small><mark class="m ${k.f!==''?'h'+k.f:''}" style="color:inherit${k.f===''?';background:none':''}">${esc((t=>t.length>150?t.slice(0,150)+' …':t)(k.p.map(p=>p.q).join(' ')))}</mark></button>`+
+    (L.map(k=>`<div class="nk" data-nk="${k.id}"><button class="q" data-zu="${k.p[0].r}"><small>${esc(selLabel(k.p))}</small><mark class="m h${k.f===''?8:k.f}">${esc((t=>t.length>150?t.slice(0,150)+' …':t)(k.p.map(p=>p.q).join(' ')))}</mark></button>`+
       `<textarea rows="1" aria-label="Notiz zu ${esc(selLabel(k.p))}" placeholder="Notiz schreiben …">${esc(k.n)}</textarea><div class="un">${STIFTE.map((s,i)=>s.an||k.f===i?`<button class="f h${i}${k.f===i?' an':''}" data-nkf="${i}" title="${esc(s.n)}" aria-label="${esc(s.n)}"><i></i></button>`:'').join('')}<button class="weg" data-nkweg>Entfernen</button></div></div>`).join('')||
       `<p class="kern">${noteAll?'Noch nichts markiert.':'Hier hast du noch nichts markiert.'} Solange die Notizen offen sind, markierst du einen Vers mit einem Tipp. Sonst tippst du auf die Verszahl oder ziehst über ein paar Worte.</p>`)+
-    `<details class="farben" style="margin-top:22px"${farbenOffen?' open':''}><summary>Meine Stifte</summary><p class="leise">Gib jeder Farbe deine eigene Bedeutung.</p><ul data-stl>${stifteListe()}</ul></details>`+
+    `<details class="farben" style="margin-top:22px"${farbenOffen?' open':''}><summary>Meine Stifte</summary><p class="leise">${STHILFE}</p><ul data-stl>${stifteListe()}</ul></details>`+
     `<details><summary>Sichern</summary><div class="in"><p>Markierungen und Notizen liegen nur in diesem Browser. Mit einer Datei nimmst du sie auf ein anderes Gerät mit.</p><p class="akt" style="margin-top:12px"><button class="kn2" data-do="sichern">Datei speichern</button><button class="kn2" data-do="einlesen">Datei einlesen</button></p></div></details>`;
 }
 let farbenOffen=false;
 // Eine Farbe hat zu jeder Zeit genau eine Bedeutung. Wer sie ändert, obwohl schon Stellen damit markiert sind, entscheidet, was mit ihnen geschieht.
-const FN=['Gelb','Grün','Blau','Rosa','Orange','Violett','Türkis','Grau'],mitFarbe=i=>MARKS.filter(k=>k.f===i).length,stellen=n=>n===1?'1 Stelle':n+' Stellen';let SN=null;   // {i,n}: neue Bedeutung, noch nicht entschieden
+const mitFarbe=i=>MARKS.filter(k=>k.f===i).length,stellen=n=>n===1?'1 Stelle':n+' Stellen';let SN=null,PA=null;   // SN {i,n}: neue Bedeutung, noch nicht entschieden; PA: Stift, dessen Palette offen ist
 const freieFarbe=i=>STIFTE.map((s,j)=>j).filter(j=>j!==i&&!mitFarbe(j)).sort((a,b)=>STIFTE[a].an-STIFTE[b].an)[0];
+function farbPunkt(i){const z=i===8?IC.notiz:['?','!','→'].filter(z=>zeichenStift(z)===i).join('');return `<button class="stfb" data-fk="${i}" aria-expanded="${PA===i}" aria-label="Farbe von «${esc(stiftArt(i))}» ändern, jetzt ${fn(i)}"><i class="pkt">${z}</i></button>`;}
+const palette=i=>PA!==i?'':`<li class="stpal" role="group" aria-label="Farbe für «${esc(stiftArt(i))}»">${PAL.map(([n,l],c)=>`<button data-pal="${c}" aria-pressed="${farbe(i)===c}" aria-label="${n}" title="${n}"><i style="background:var(--l-${l})"></i></button>`).join('')}</li>`;
+const STHILFE='Tippe auf einen Punkt, um die Farbe zu ändern. Den Namen kannst du überschreiben. ?, ! und → setzt du im Weg «Verstehen».';
 function stifteListe(){return STIFTE.map((s,i)=>{const n=mitFarbe(i),q=SN&&SN.i===i,j=q?freieFarbe(i):0;
-  return `<li class="h${i}${s.an?'':' aus'}"><span class="pkt"></span><input type="text" maxlength="24" value="${esc(q?SN.n:s.n)}" data-sn="${i}" aria-label="Bedeutung von ${FN[i]}"><small>${n?stellen(n):''}</small><input type="checkbox" class="schalter" data-san="${i}"${s.an?' checked':''} aria-label="${esc(s.n)} verwenden"></li>`+
-    (q?`<li class="sf" role="group" aria-label="Was geschieht mit den bisherigen Stellen?"><p><b>${FN[i]} bedeutet bisher «${esc(s.n)}».</b> ${n===1?'Eine Stelle ist':n+' Stellen sind'} schon so markiert. Was soll mit ${n===1?'ihr':'ihnen'} geschehen?</p>`+
-      (j!==undefined?`<button data-sf="neu"><b>Neu beginnen</b><small>Bisherige Stellen bleiben «${esc(s.n)}» und wechseln zu ${FN[j]}. ${FN[i]} ist ab jetzt «${esc(SN.n)}».</small><span class="sfb"><i class="h${j}"></i>${esc(s.n)}<i class="h${i}"></i>${esc(SN.n)}</span></button>`:`<p class="leise">Alle acht Farben sind schon in Gebrauch. Um neu zu beginnen, entferne zuerst die Markierungen einer Farbe.</p>`)+
-      `<button data-sf="alle"><b>Nur umbenennen</b><small>Auch die bisherigen Stellen bedeuten ab jetzt «${esc(SN.n)}».</small></button><button data-sf="zu"><b>Abbrechen</b></button></li>`:'');}).join('');}
+  return `<li class="h${i}${s.an?'':' aus'}">${farbPunkt(i)}<input type="text" maxlength="24" value="${esc(q?SN.n:s.n)}" data-sn="${i}" aria-label="Bedeutung von ${fn(i)}"><small>${n?stellen(n):''}</small><input type="checkbox" class="schalter" data-san="${i}"${s.an?' checked':''} aria-label="${esc(s.n)} verwenden"></li>`+palette(i)+
+    (q?`<li class="sf" role="group" aria-label="Was geschieht mit den bisherigen Stellen?"><p><b>${fn(i)} bedeutet bisher «${esc(s.n)}».</b> ${n===1?'Eine Stelle ist':n+' Stellen sind'} schon so markiert. Was soll mit ${n===1?'ihr':'ihnen'} geschehen?</p>`+
+      (j!==undefined?`<button data-sf="neu"><b>Neu beginnen</b><small>Bisherige Stellen bleiben «${esc(s.n)}» und wechseln zu ${fn(j)}. ${fn(i)} ist ab jetzt «${esc(SN.n)}».</small><span class="sfb"><i class="h${j}"></i>${esc(s.n)}<i class="h${i}"></i>${esc(SN.n)}</span></button>`:`<p class="leise">Alle acht Farben sind schon in Gebrauch. Um neu zu beginnen, entferne zuerst die Markierungen einer Farbe.</p>`)+
+      `<button data-sf="alle"><b>Nur umbenennen</b><small>Auch die bisherigen Stellen bedeuten ab jetzt «${esc(SN.n)}».</small></button><button data-sf="zu"><b>Abbrechen</b></button></li>`:'');}).join('')+`<li class="h8">${farbPunkt(8)}<span class="stfest">Notiz ohne Stift</span></li>`+palette(8);}
 function stifteZeig(){$$('[data-stl]').forEach(e=>e.innerHTML=stifteListe());}
 function stiftName(i,n){const alt=STIFTE[i].n,d=STIFTE.findIndex((s,j)=>j!==i&&fold(s.n)===fold(n));SN=null;
-  if(n&&n!==alt){if(d>=0)toast(`«${STIFTE[d].n}» gibt es schon: ${FN[d]}`);else if(mitFarbe(i))SN={i,n};else{STIFTE[i].n=n;mem.set('stifte',STIFTE);}}
+  if(n&&n!==alt){if(d>=0)toast(`«${STIFTE[d].n}» gibt es schon: ${fn(d)}`);else if(mitFarbe(i))SN={i,n};else{STIFTE[i].n=n;mem.set('stifte',STIFTE);}}
   stifteZeig();if(SN)($('dialog[open] .sf')||$('.sf')).scrollIntoView({block:'nearest'});}
-function stiftFrage(w){const {i,n}=SN,s=STIFTE[i],j=freieFarbe(i);SN=null;if(w!=='zu'){let R=[];if(w==='neu'){STIFTE[j]={n:s.n,an:true};const L=MARKS.filter(k=>k.f===i);L.forEach(k=>k.f=j);R=L.flatMap(k=>k.p.map(p=>p.r));}
-    STIFTE[i]={n,an:true};mem.set('stifte',STIFTE);if(w==='neu'){saveMarks();redraw([...new Set(R)]);toast(`${FN[i]} ist jetzt «${n}», «${s.n}» ist ${FN[j]}`);}else{if(CTX.tab==='notizen'&&ctxOn())drawCtx();toast(`${FN[i]} ist jetzt «${n}»`);}}
+function stiftFrage(w){const {i,n}=SN,s=STIFTE[i],j=freieFarbe(i);SN=null;if(w!=='zu'){let R=[];if(w==='neu'){STIFTE[j]={...STIFTE[j],n:s.n,an:true};const L=MARKS.filter(k=>k.f===i);L.forEach(k=>k.f=j);R=L.flatMap(k=>k.p.map(p=>p.r));}
+    STIFTE[i]={...s,n,an:true};mem.set('stifte',STIFTE);if(w==='neu'){saveMarks();redraw([...new Set(R)]);toast(`${fn(i)} ist jetzt «${n}», «${s.n}» ist ${fn(j)}`);}else{if(CTX.tab==='notizen'&&ctxOn())drawCtx();toast(`${fn(i)} ist jetzt «${n}»`);}}
   stifteZeig();}
 function sichern(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({art:'atmo-bible-notizen',fassung:1,stifte:STIFTE,marken:MARKS,wege:WEG()},null,1)],{type:'application/json'}));a.download='atmo-bible-notizen.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);}
 function einlesen(){const i=document.createElement('input');i.type='file';i.accept='.json,application/json';i.onchange=async()=>{try{
   const d=JSON.parse(await i.files[0].text()),ok=d.art==='atmo-bible-notizen'&&Array.isArray(d.marken)&&d.marken.every(k=>typeof k.id==='string'&&/^\w+$/.test(k.id)&&(k.f===''||Number.isInteger(k.f)&&k.f>=0&&k.f<8)&&typeof k.n==='string'&&Array.isArray(k.p)&&k.p.length&&k.p.every(p=>/^[0-9A-Z]{3}\.\d+\.\d+$/.test(p.r)&&BOOK[p.r.slice(0,3)]&&Number.isInteger(p.a)&&Number.isInteger(p.b)&&typeof p.q==='string'));
-  if(!ok)throw 0;const ids=new Set(d.marken.map(k=>k.id)),st=Array.isArray(d.stifte)&&d.stifte.length===8&&d.stifte.every(s=>typeof s.n==='string')?d.stifte.map(s=>({n:s.n.slice(0,24),an:!!s.an})):null;
-  if(st){MARKS=MARKS.filter(k=>!ids.has(k.id));if(!MARKS.some(k=>k.f!==''))STIFTE=st;else{   // schon eigene Markierungen: jede Farbe aus der Datei sucht ihre Bedeutung, damit nichts vermischt wird
-    const nach={},voll=new Set(STIFTE.map((s,j)=>j).filter(mitFarbe));for(const j of [...new Set(d.marken.map(k=>k.f))].filter(f=>f!=='')){let z=STIFTE.findIndex(s=>fold(s.n)===fold(st[j].n));if(z<0){z=!voll.has(j)?j:STIFTE.map((s,i)=>i).find(i=>!voll.has(i));if(z===undefined){toast('Zu viele Bedeutungen: Es gibt nur acht Farben');return;}STIFTE[z]={n:st[j].n,an:true};}voll.add(z);nach[j]=z;}
+  if(!ok)throw 0;const ids=new Set(d.marken.map(k=>k.id)),st=Array.isArray(d.stifte)&&d.stifte.length===8&&d.stifte.every(s=>typeof s.n==='string')?d.stifte.map((s,i)=>({n:s.n.slice(0,24),an:!!s.an,c:s.c??i})):null;if(st&&(new Set(st.map(s=>s.c)).size<8||st.some(s=>!PAL[s.c])))st.forEach((s,i)=>s.c=i);
+  if(st){MARKS=MARKS.filter(k=>!ids.has(k.id));if(!MARKS.some(k=>k.f!=='')){STIFTE=st;if(st.some(s=>s.c===NOTIZF))farbeMerken(8,PAL.findIndex((_,c)=>!st.some(s=>s.c===c)));farbenSetzen();}else{   // schon eigene Markierungen: jede Farbe aus der Datei sucht ihre Bedeutung, damit nichts vermischt wird
+    const nach={},voll=new Set(STIFTE.map((s,j)=>j).filter(mitFarbe));for(const j of [...new Set(d.marken.map(k=>k.f))].filter(f=>f!=='')){let z=STIFTE.findIndex(s=>fold(s.n)===fold(st[j].n));if(z<0){z=!voll.has(j)?j:STIFTE.map((s,i)=>i).find(i=>!voll.has(i));if(z===undefined){toast('Zu viele Bedeutungen: Es gibt nur acht Farben');return;}STIFTE[z]={...STIFTE[z],n:st[j].n,an:true};}voll.add(z);nach[j]=z;}
     d.marken.forEach(k=>{if(k.f!=='')k.f=nach[k.f];});}mem.set('stifte',STIFTE);}
   MARKS=[...MARKS.filter(k=>!ids.has(k.id)),...d.marken.map(({id,p,f,n,z})=>({id,f,n,z:+z||0,p:p.map(({r,a,b,q})=>({r,a,b,q}))}))];
   saveMarks();redraw([...new Set(MARKS.flatMap(k=>k.p.map(p=>p.r)))]);wegeLesen(d.wege);toast(`${d.marken.length} Markierungen eingelesen`);}catch(e){toast('Diese Datei passt nicht');}};i.click();}
@@ -386,11 +399,11 @@ function drawVers(){
   const {b,c,v,s}=cur,ref=`${b}.${c}.${v}`,t=text(b,c,v);selSec=s;
   const al=altsOf(b,c,v).sort((x,y)=>RANG[x.effect]-RANG[y.effect]),big=al.filter(a=>a.effect!=='gering'),small=al.filter(a=>a.effect==='gering'),cmp=(PACK[SL+b].compare||{})[ref]||[];
   // Wörter und eigene Markierungen liegen übereinander: an jeder Grenze ein neues Stück
-  const G=placeGroups(t,WG),M=(MV[ref]||[]).map(([k,p])=>{const [a,z]=place(p,t);return {k,a,b:z};}),cuts=[...new Set([0,t.length,...G.flatMap(g=>[g.a,g.b]),...M.flatMap(m=>[m.a,m.b]),ZU[ref]||0])].sort((x,y)=>x-y);let h='',S=[];
-  for(let i=0;i<cuts.length-1;i++){if(ZU[ref]&&cuts[i]===ZU[ref]){h+=markJoin(S)+'<span class="zus">';S=[];}const [x,y]=[cuts[i],cuts[i+1]],g=G.find(g=>g.a<=x&&g.b>=y),m=M.filter(m=>m.a<=x&&m.b>=y&&m.k.f!=='').pop();let q=esc(t.slice(x,y));if(g)q=`<span class="dw${pick===g.g?' on':''}" data-g="${g.g}">${q}</span>`;S.push([m?'h'+m.k.f:null,q]);}
+  const G=placeGroups(t,WG),M=(MV[ref]||[]).filter(([k])=>k.f!==''||k.n).map(([k,p])=>{const [a,z]=place(p,t);return {k,a,b:z};}),cuts=[...new Set([0,t.length,...G.flatMap(g=>[g.a,g.b]),...M.flatMap(m=>[m.a,m.b]),ZU[ref]||0])].sort((x,y)=>x-y);let h='',S=[];
+  for(let i=0;i<cuts.length-1;i++){if(ZU[ref]&&cuts[i]===ZU[ref]){h+=markJoin(S)+'<span class="zus">';S=[];}const [x,y]=[cuts[i],cuts[i+1]],g=G.find(g=>g.a<=x&&g.b>=y),ma=M.filter(m=>m.a<=x&&m.b>=y),m=ma.filter(m=>m.k.f!=='').pop()||ma[0];let q=esc(t.slice(x,y));if(g)q=`<span class="dw${pick===g.g?' on':''}" data-g="${g.g}">${q}</span>`;S.push([m?'h'+(m.k.f===''?8:m.k.f):null,q]);}
   h+=markJoin(S);
   if(ZU[ref])h+='</span>';
-  h+=(MV[ref]||[]).filter(([k])=>k.n).map(([k])=>`<button class="nz" data-notiz="${k.id}" aria-label="Notiz öffnen">${IC.notiz}</button>`).join('');
+  h+=(MV[ref]||[]).filter(([k])=>k.n).map(([k])=>`<button class="nz h${k.f===''?8:k.f}" data-notiz="${k.id}" aria-label="Notiz öffnen">${IC.notiz}</button>`).join('');
   $('#main').innerHTML=`<div class="tief"><p class="eb"><a href="${url.les(b,s.c0,s.v0)}">${esc(plain(s.title))}</a></p><h1>${esc(BOOK[b].de)} ${c},${v}</h1>${t?`<p class="vers v" data-r="${ref}"><span class="t">${h}</span></p>${ref in ZU?`<p class="leise zuh">${ZU[ref]?'Der abgesetzte Teil':'Dieser Vers'} fehlt in den ältesten erhaltenen Handschriften und gilt meist als spätere Ergänzung. ${ZU[ref]?'':fehltIn(ref)} <button class="txl" data-tab="urtext">Alle Handschriften</button></p>`:''}<p class="akt" style="margin-top:14px"><button class="kn2" data-do="versmarke">${IC.notiz}Markieren</button></p>${eigenHtml(b)}`:fehltHtml(ref)}`+
     (al.length?`<section class="block" id="lesarten"><h2>${big.length?'Hier gehen die Ausgaben auseinander':'Verschiedene Lesarten'}</h2>${big.map(lesartHtml).join('')}${small.length?`<details><summary>${small.length===1?'Ein kleiner Unterschied':small.length+' kleine Unterschiede'}</summary>${small.map(lesartHtml).join('')}</details>`:''}</section>`:'')+
     (cmp.length?`<section class="block"><h2>Zum Vergleich</h2><div class="ub">${cmp.map(x=>`<p>${esc(x.text)}<small>${esc(x.title)}</small></p>`).join('')}</div></section>`:'')+footNav(...neighbours(cur))+'</div>';
@@ -530,7 +543,7 @@ function drawAa(){const s=(k,l,u='')=>`<label><span>${l}${u?`<small>${u}</small>
     z('Hell oder dunkel',`<span class="seg">${seg('theme','','Auto')}${seg('theme','light','Hell')}${seg('theme','dark','Dunkel')}</span>`)+
     z('Schriftgrösse',`<span class="seg">${[[.88,'klein'],[1,'normal'],[1.15,'gross'],[1.35,'riesig']].map(([v,l],i)=>`<button data-fs="${v}" aria-pressed="${SET.fs===v}" aria-label="Schrift ${l}" style="font-size:${13+i*3}px">A</button>`).join('')}</span>`)+
     z('Schriftart',`<span class="sas">${ein('sa',[['serif','Mit Serifen'],['sans','Ohne Serifen'],['modern','Modern']])}</span>`)+
-    z('Markierungen',`<span class="mks">${ein('mk',[['linie','Linie'],['flaeche','Fläche']])}</span>`)+auf('stifte','Meine Stifte','<p class="leise">Gib jeder Farbe deine eigene Bedeutung.</p><ul class="farben" data-stl></ul>')+
+    z('Markierungen',`<span class="mks">${ein('mk',[['linie','Linie'],['flaeche','Fläche']])}</span>`)+auf('stifte','Meine Stifte',`<p class="leise">${STHILFE}</p><ul class="farben" data-stl></ul>`)+
     auf('lesen','Beim Lesen',s('z','Verszahlen')+s('t','Zwischentitel')+s('zeilen','Jeder Vers auf eigener Zeile')+s('m','Meine Markierungen')+s('eb','Ebenen-Anzeige oben')+s('apps','Ideen für heute','Mögliche Anwendungen unter «Verstehen». Sie sind nicht Teil des Bibeltexts.'))+
     auf('vor','Vorlesen',canSay?wahl('de','Stimme')+z('Tempo',ein('tempo',[[.9,'Ruhig'],[1,'Normal'],[1.1,'Zügig']]))+z('Gottesname',ein('gott',[['Jahwe','Jahwe'],['Adonai','Adonai']]),'Im Text steht JHWH'):'<p class="leise">Dieser Browser kann nicht vorlesen.</p>')+
     auf('ur','Urtext anhören',canSay?z('Aussprache',ein('aus',[['modern','Heutig'],['schul','Schule']]),SET.aus==='schul'?'Umschrift mit deutscher Stimme':'Griechische und hebräische Stimme')+(SET.aus==='schul'?'':wahl('el','Griechische Stimme')+wahl('he','Hebräische Stimme'))+z('Tempo',ein('utempo',[[.65,'Langsam'],[.8,'Normal']])):'<p class="leise">Dieser Browser kann nicht vorlesen.</p>')+
@@ -654,6 +667,8 @@ document.addEventListener('click',e=>{const t=e.target,q=s=>t.closest(s);let x;
   if(t.tagName==='DIALOG'&&t.id!=='gross'){t.close();return;}
   if(x=q('[data-do]')){TU[x.dataset.do]();return;}
   if(x=q('[data-fth]')){frauenFilter(x.dataset.fth);return;}
+  if(x=q('[data-fk]')){const i=+x.dataset.fk,w=x.closest('[data-stl]');PA=PA===i?null:i;stifteZeig();$(`[data-fk="${i}"]`,w)?.focus();return;}
+  if(x=q('[data-pal]')){const i=PA,w=x.closest('[data-stl]');PA=null;farbeWahl(i,+x.dataset.pal);stifteZeig();$(`[data-fk="${i}"]`,w)?.focus();return;}
   if(x=q('[data-sf]')){stiftFrage(x.dataset.sf);return;}
   if(x=q('[data-kq]')){QF.k=x.dataset.kq;QF.l='';quellenZeig();return;}if(x=q('[data-lq]')){QF.l=QF.l===x.dataset.lq?'':x.dataset.lq;quellenZeig();return;}
   if(x=q('[data-kopie]')){const t=PACK['w/arbeit'].a[x.dataset.kopie].e;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast('Text kopiert'),()=>toast('Kopieren geht hier nicht. Markiere den Text von Hand.'));return;}
@@ -689,7 +704,7 @@ document.addEventListener('click',e=>{const t=e.target,q=s=>t.closest(s);let x;
 document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest(`a[href^="${LUT}"]`);if(a){a.target='_blank';a.rel='noopener';}},true);   // fremde Seite: eigener Tab, die Lesestelle bleibt
 document.addEventListener('selectionchange',()=>{clearTimeout(langT);langT=setTimeout(readSelection,280);});
 document.addEventListener('input',e=>{const t=e.target;
-  if(t.closest('.nk')){const k=MARKS.find(k=>k.id===t.closest('.nk').dataset.nk);if(!k)return;const war=!!k.n;k.n=t.value;k.z=Date.now();saveMarks();if(war!==!!k.n){MV=byVerse();for(const p of k.p){const v=$(`.v[data-r="${p.r}"] .t`),q=pt(p.r);if(v&&cur.lv<6)v.innerHTML=verseInner(p.r,text(q.b,q.c,q.v));}}}
+  if(t.closest('.nk')){const k=MARKS.find(k=>k.id===t.closest('.nk').dataset.nk);if(!k)return;const war=!!k.n;k.n=t.value;k.z=Date.now();saveMarks();if(war!==!!k.n){MV=byVerse();for(const p of k.p){const v=$(`.v[data-r="${p.r}"] .t`),q=pt(p.r);if(v&&cur.lv<6)v.innerHTML=verseInner(p.r,text(q.b,q.c,q.v));else if(v)drawVers();}}}
   else if(t.dataset.sn);else if(t.dataset.san){STIFTE[t.dataset.san].an=t.checked;mem.set('stifte',STIFTE);t.closest('li').classList.toggle('aus',!t.checked);}
   else if(t.dataset.set){const a=anchor();SET[t.dataset.set]=t.checked;mem.set('ansicht',SET);applySet();if(t.dataset.set==='apps')drawCtx();a&&a();}else if(t.closest('.wfp'))wfFilter(t);else if(t.dataset.mf!=null)filterMenschen(t.value);else if(t.closest('#nav'))suche(t.value);});
 document.addEventListener('change',e=>{if(e.target.dataset.sn){stiftName(+e.target.dataset.sn,e.target.value.trim());return;}const f=e.target.closest('select')&&e.target.closest('.wf');if(f)WAHL[f.dataset.wf](e.target.value);});

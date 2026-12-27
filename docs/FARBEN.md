@@ -1,6 +1,6 @@
 # Farben: Leuchtlinie statt dunkler Fläche
 
-Stand 2026-12-27, Versuch auf dem Prototyp-Zweig. Anlass: Rückmeldung von Andi Neck, dass dunkel getönte Flächen (vor allem Orange) und
+Stand 2026-12-27. Anlass: Rückmeldung von Andi Neck, dass dunkel getönte Flächen (vor allem Orange) und
 gedämpfte Farben nicht zum Lesen einladen. Umsetzung: `app/lesefluss/stil.css` (`--l-…` Linie, `--t-…` Schrift und Zeichen).
 
 ## Was Studien sagen
@@ -22,7 +22,7 @@ unser Schluss und muss sich beim Lesen zeigen.
 
 1. **Leuchtfarben nie in dunkle Flächen mischen.** Farbe steht als Rahmen, Linie, Punkt oder Zeichen. Voll gefüllt ist nur, was klein ist
    und gerade zählt (die gewählte Station im Stammbaum, eine Platznummer).
-2. **Eine Quelle.** Alle Farben kommen aus den zehn Leuchtfarben am Anfang von `stil.css`. Karten bleiben grau und blau (Regel 52 in [LESEFLUSS.md](LESEFLUSS.md)).
+2. **Eine Quelle.** Alle Farben kommen aus den zwölf Leuchtfarben am Anfang von `stil.css`. Karten bleiben grau und blau (Regel 52 in [LESEFLUSS.md](LESEFLUSS.md)).
 3. **Zwei Töne je Farbe.** `--l-…` darf leuchten, `--t-…` ist im hellen Modus dunkler, damit Schrift und Zeichen lesbar bleiben.
 4. **Rahmen um Dinge, zarter Ton für Wörter** (Rückmeldung Andi Neck 2026-12-27). Reiter, Filter, Einstellungen, Antworten und Karten
    bekommen einen Leuchtrahmen von 3 px (`--ring`). Wörter und Sätze im Fliesstext bekommen nie einen Rahmen, denn er bricht am Zeilenende
@@ -31,7 +31,12 @@ unser Schluss und muss sich beim Lesen zeigen.
 5. **Eine Linie gehört den eigenen Markierungen.** Sie ist voreingestellt (Entscheid Andi Neck 2026-12-27). Als zweite Art gibt es die
    Fläche, im dunklen Modus hell mit dunkler Schrift, wie ein echter Leuchtstift. Sie läuft über Wörter und Leerzeichen durch.
    Den Rahmen als Markierung gibt es nicht mehr; wer ihn gewählt hatte, bekommt die Linie.
-6. **Farbe steht nie allein.** Zeichen, Name oder Text sagen dasselbe.
+6. **Eine Farbe je Bedeutung, selbst wählbar** (Wunsch Andi Neck 2026-12-27). Ein Tipp auf den Punkt eines Stifts öffnet zwölf Farben,
+   mehr nicht. Freie Farbwerte gibt es bewusst keine: Alle zwölf sind hell und dunkel aufeinander abgestimmt. Ist eine Farbe vergeben,
+   tauschen die beiden Stifte.
+7. **Was im Text steht, hat seine Farbe schon vorher.** `?`, `!` und `→` tragen im Weg «Verstehen» die Farbe des Stifts, mit dem sie
+   nachher im Text stehen (Frage, Wichtig, Auftrag). Eine Notiz ohne Stift hat eine eigene Farbe (Cyan), nie Schwarz oder Grau.
+8. **Farbe steht nie allein.** Zeichen, Name oder Text sagen dasselbe.
 
 ## Geprüft
 
