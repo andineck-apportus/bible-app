@@ -7,7 +7,7 @@
  "reference": "EXO.8.1-EXO.8.15",
  "target": "TU-EXO-008-001-015",
  "core_de": "JHWH lässt Frösche über Ägypten kommen; der Pharao bittet Mose und Aaron, zu JHWH zu beten, und verspricht, das Volk ziehen zu lassen, aber als die Frösche tot sind, verstockt er sein Herz.",
- "gist_de": "Frösche bedecken Ägypten; der Pharao verspricht, das Volk ziehen zu lassen, und verstockt sein Herz, sobald es ihm besser geht.",
+ "gist_de": "Frösche bedecken Ägypten; der Pharao verspricht, das Volk ziehen zu lassen, und verstockt sein Herz, sobald die Frösche tot sind.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -132,7 +132,7 @@
       "role": "Antwort"
      },
      {
-      "label": "Mose: So soll es geschehen, damit du JHWH erkennst",
+      "label": "Mose: So soll es geschehen, damit du erkennst, dass niemand ist wie JHWH",
       "ref": "EXO.8.10-EXO.8.11",
       "role": "Zusage und Zweck"
      }
@@ -212,9 +212,179 @@
    "fingerprint": "688d8f03f573e114"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Forderung, Bedingung und Folge, Plage, Verhandlung, Gebet und Ausgang am Text bestätigt; Sprecher von 8,8–11 stimmen.",
+  "changes_de": [
+   "gist (Hochdeutsch und Züritüütsch): «sobald es ihm besser geht» steht nicht im Text; jetzt «sobald die Frösche tot sind».",
+   "structure s3: Zweck in 8,10 genau wiedergegeben («dass niemand ist wie JHWH»)."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-27",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "Frösche bedecken Ägypten; der Pharao verspricht, das Volk ziehen zu lassen, und verstockt sein Herz, sobald es ihm besser geht.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Drohung – Plage – Versprechen – Gebet – Verstockung",
+       "range": "EXO.8.1-EXO.8.15",
+       "elements": [
+        {
+         "label": "Forderung und Drohung an den Pharao",
+         "ref": "EXO.8.1-EXO.8.4",
+         "role": "Ankündigung",
+         "child": "s2"
+        },
+        {
+         "label": "Aaron streckt die Hand aus; Frösche bedecken das Land",
+         "ref": "EXO.8.5-EXO.8.6",
+         "role": "Ausführung"
+        },
+        {
+         "label": "Die Wahrsagepriester tun dasselbe",
+         "ref": "EXO.8.7",
+         "role": "Gegenprobe"
+        },
+        {
+         "label": "Der Pharao bittet um Gebet und verspricht nachzugeben",
+         "ref": "EXO.8.8-EXO.8.11",
+         "role": "Verhandlung",
+         "child": "s3"
+        },
+        {
+         "label": "Mose schreit zu JHWH; die Frösche sterben",
+         "ref": "EXO.8.12-EXO.8.14",
+         "role": "Gebet und Ende der Plage"
+        },
+        {
+         "label": "Der Pharao verstockt sein Herz und hört nicht",
+         "ref": "EXO.8.15",
+         "role": "Reaktion"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-MOSE",
+          "refs": [
+           "EXO.8.1-EXO.8.5"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "verstockte sein Herz",
+          "refs": [
+           "EXO.8.15",
+           "EXO.8.32",
+           "EXO.9.34"
+          ],
+          "role": "Hier handelt der Pharao selbst"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "EXO.9.14",
+          "note": "«dass niemand ist wie ich»: derselbe Zweck, von JHWH selbst gesagt."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "condition",
+       "subtype": "Wenn du dich weigerst",
+       "range": "EXO.8.1-EXO.8.4",
+       "elements": [
+        {
+         "label": "«Lass mein Volk ziehen, damit es mir dient!»",
+         "ref": "EXO.8.1",
+         "role": "Forderung"
+        },
+        {
+         "label": "Wenn der Pharao sich weigert",
+         "ref": "EXO.8.2",
+         "role": "Bedingung"
+        },
+        {
+         "label": "Frösche im Haus, auf dem Bett, in Backöfen und Backtrögen, bei Pharao, Knechten und Volk",
+         "ref": "EXO.8.2-EXO.8.4",
+         "role": "Folge"
+        }
+       ],
+       "visual": "switch",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "dialogue",
+       "subtype": "Der Pharao und Mose",
+       "range": "EXO.8.8-EXO.8.11",
+       "elements": [
+        {
+         "label": "Pharao: «Betet zu JHWH» – dann will er das Volk ziehen lassen",
+         "ref": "EXO.8.8",
+         "role": "Bitte und Versprechen"
+        },
+        {
+         "label": "Mose: Auf wann soll ich beten?",
+         "ref": "EXO.8.9",
+         "role": "Rückfrage"
+        },
+        {
+         "label": "Pharao: «Auf morgen.»",
+         "ref": "EXO.8.10",
+         "role": "Antwort"
+        },
+        {
+         "label": "Mose: So soll es geschehen, damit du JHWH erkennst",
+         "ref": "EXO.8.10-EXO.8.11",
+         "role": "Zusage und Zweck"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-ROLLE-KOENIG",
+          "to": "FIG-MOSE",
+          "refs": [
+           "EXO.8.8",
+           "EXO.8.10"
+          ],
+          "note": "In 8,8 zu Mose und Aaron."
+         },
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-ROLLE-KOENIG",
+          "refs": [
+           "EXO.8.9",
+           "EXO.8.10-EXO.8.11"
+          ]
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
