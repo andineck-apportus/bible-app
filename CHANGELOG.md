@@ -2,6 +2,14 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.16 — 2026-12-27 — Urtext der ganzen Bibel
+
+- **Urtext und Grammatik für alle 66 Bücher:** neu 36 Bücher des Alten Testaments (Westminster Leningrad Codex über MACULA Hebrew) und 18 des Neuen (SBLGNT mit MACULA Greek). Der hebräische Text aller 23 213 Verse stimmt in Konsonanten und Vokalen mit der unabhängigen Ausgabe der Open Scriptures Hebrew Bible überein (maschineller Vergleich). Aramäische Wörter sind gekennzeichnet.
+- **Texte vom Toten Meer für 36 statt 5 Bücher:** 317 Texte aus 262 Handschriften, in der nicht kommerziellen Schicht. Gebetskapseln und Türpfosten-Texte sind als solche bezeichnet. Die Kurznamen der Rollen sind eine ungeprüfte Zusammenstellung.
+- **Berichtigt:** In sechs Versen (Rut 1,1; 2,6; 4,1; 4,15; Jona 1,9; 1,14) stand der hebräische Text in der Folge des Satzbaums statt des Texts. Die Übersetzung ist davon nicht betroffen, die Wort-IDs bleiben. Der Validator prüft die Reihenfolge jetzt überall.
+- **Berichtigt:** Phil 1,16–17 war in zwei koptischen Texten vertauscht zugeordnet; zwei Verweise der Grammatikdaten in Lukas 1 und 19 zeigten ins Leere; zwei Rollen sind aus Papyrus, nicht aus Leder.
+- Noch nicht importiert: Lesarten für die 18 neuen Bücher des Neuen Testaments und Ketiv/Qere für die 36 des Alten. Die App zeigt die neuen Bücher noch nicht.
+
 ## v1.15 — 2026-12-27 — Strittige Stellen und Verszählung im Alten Testament
 
 - **Regel für strittige Stellen** (`PROC-UEBERSETZUNG@1.4`): Der Lesetext folgt dem hebräischen Text. Der UBS-Bericht und die alten Übersetzungen werden beigezogen; gut begründete andere Lesarten stehen mit Bewertung beim Vers. Der Validator prüft, dass jede Stelle des Berichts beurteilt ist. Rut, Jona und Obadja sind noch nach der früheren Regel übersetzt.

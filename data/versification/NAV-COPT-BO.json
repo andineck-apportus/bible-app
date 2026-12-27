@@ -14,7 +14,7 @@
  "format_de": "Je Buch in «map» nur Verse, die von der gleichen Verszahl abweichen: Vers der Ausgabe -> Navigationsverse; [] = Zusatz oder Vers ohne Gegenstück. «by_content» = nach dem Inhalt statt nach der Regel zugeordnet, «by_hand» = von Hand am Text bestimmt (Grund in notes_de), «uncertain» = Regel und Inhalt widersprechen sich, ohne dass es klar entschieden ist; dann gilt die Regel.",
  "method_de": "TVTMS-Regeln mit Bedingungen am Text; dazu maschineller Wortvergleich mit dem hebräischen Text (WLC nach openscriptures/morphhb), im Neuen Testament mit griechischen Handschriften (CNTR). Ablauf und Schwellen: scripts/zaehlung.py.",
  "limits_de": "Zuordnung ganzer Verse, maschinell erstellt und stichprobenweise am Text angesehen; keine fachliche Prüfung.",
- "counts": {"verses": 22401, "same": 18675, "rule": 1282, "content": 2282, "both": 110, "hand": 2, "addition": 12, "uncertain": 38},
+ "counts": {"verses": 22401, "same": 18675, "rule": 1280, "content": 2282, "both": 110, "hand": 4, "addition": 12, "uncertain": 38},
  "source": {"rules": "data/versification/VRS-TVTMS-*.json", "comparison_url": "https://github.com/openscriptures/morphhb", "comparison_commit": "db6c5c9b46b8f39346f10915ddb1a70dcd429901", "tool": "scripts/zaehlung.py"},
  "books": {
   "GEN": {"map": {"11.32": ["11.31", "11.32"], "15.19": ["15.18", "15.19"], "17.25": ["17.25", "17.26"], "17.26": ["17.27"], "31.51": ["31.52"], "31.52": ["31.53"], "31.53": ["31.54"], "31.54": ["31.55"], "35.16": ["35.15"], "35.17": ["35.16"], "35.18": ["35.17"], "35.19": ["35.18"], "35.20": ["35.19"], "35.21": ["35.20"], "35.23": ["35.22"], "35.24": ["35.23"], "35.25": ["35.24"], "35.26": ["35.25"], "35.27": ["35.26"], "35.28": ["35.27"], "35.29": ["35.28"], "35.30": ["35.29"]}, "by_content": ["11.32", "15.19", "17.25", "17.26", "31.51", "31.52", "31.53", "31.54", "35.16", "35.17", "35.18", "35.19", "35.20", "35.21", "35.23", "35.24", "35.25", "35.26", "35.27", "35.28", "35.29", "35.30"], "uncertain": ["25.15", "49.23"]},
@@ -37,7 +37,7 @@
   "JHN": {"map": {}, "uncertain": ["11.35"]},
   "ACT": {"map": {"19.40": ["19.40", "19.41"]}},
   "2CO": {"map": {"13.12": ["13.12", "13.13"], "13.13": ["13.14"]}},
-  "PHP": {"map": {"1.16": ["1.17"], "1.17": ["1.16"]}},
+  "PHP": {"map": {}, "by_hand": ["1.16", "1.17"], "notes_de": ["1.16–1.17: Reihenfolge wie im SBLGNT: erst aus Liebe, dann aus Streitsucht"]},
   "3JN": {"map": {"1.15": ["1.14"]}}
  }
 }

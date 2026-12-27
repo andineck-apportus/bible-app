@@ -16,6 +16,7 @@ Regeln (TVTMS, Teil «Expanded»):
   (Ziel = Vers 1) und als Überschrift gekennzeichnet (kind "title").
 - «DividedPrev/Next», «MergedPrev»: Ein Quellvers wird an einen Nachbarvers angehängt bzw. geteilt. Wo TVTMS
   keinen Teilungspunkt angibt, steht er in SPLITS (erstes Wort des zweiten Teils, Konsonanten), am Text geprüft.
+- «MergedNext verse»: Der Quellvers behält seine Stelle, ein vorangehender Quellvers wird ihm vorangestellt.
 - «IfEmpty verse»: Vers fehlt im Quelltext; der Zielvers bleibt leer (wird gemeldet, nicht erfunden).
 Nach der Umrechnung prüft der Aufrufer, dass die Verszahlen je Kapitel der Navigation entsprechen.
 """
@@ -27,14 +28,27 @@ import unicodedata
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 VRS = ROOT / "data" / "versification"
 
-# Quellvers -> Konsonanten des ersten Worts, mit dem der zweite Teil («!b») beginnt (Hebräisch, WLC).
+# Quellvers -> Beginn des zweiten Teils («!b»): Konsonanten des ersten Worts (Hebräisch, WLC) bzw. die ersten Wörter ohne
+# Akzente (Griechisch, SBLGNT).
+# ACT 19,40b = KJV 19,41 («And when he had thus spoken, he dismissed the assembly»: καὶ ταῦτα εἰπὼν);
+# 2CO 13,12b = KJV 13,13 («All the saints salute you»: ἀσπάζονται ὑμᾶς).
 # ISA 63,19b = KJV 64,1 («Oh that thou wouldest rend the heavens»: לוּא); PSA 13,6b = KJV 13,6 («I will sing»: אָשִׁירָה).
-SPLITS = {"ISA.63.19": "לוא", "PSA.13.6": "אשירה"}
+SPLITS = {"ISA.63.19": "לוא", "PSA.13.6": "אשירה", "ACT.19.40": "και ταυτα ειπων", "2CO.13.12": "ασπαζονται υμας"}
+
+# «verse*» (Umstellung): Wo SBLGNT und KJV zwei Verse in anderer Folge haben, behält die Navigation die Folge des SBLGNT, wie
+# heutige Übersetzungen: Phil 1,16 = «aus Liebe», 1,17 = «aus Eigennutz» (KJV umgekehrt).
+TEXTFOLGE = {"PHP"}
 
 
 def _cons(s):
     s = unicodedata.normalize("NFD", s)
     return "".join(ch for ch in s if "א" <= ch <= "ת")
+
+
+def _laut(s):
+    """Vergleichsform für SPLITS: hebräische Konsonanten bzw. griechische Buchstaben ohne Akzente, klein."""
+    s = unicodedata.normalize("NFD", s).lower().replace("ς", "σ")
+    return "".join(ch for ch in s if "א" <= ch <= "ת" or "α" <= ch <= "ω")
 
 
 def _rows(book):
@@ -124,6 +138,13 @@ def hebrew_verse_map(book):
     return out
 
 
+def greek_words(book, verses):
+    """Griechische Zählung mit Text -> Navigation, wortgenau: {zielvers: [(quellvers, wortindex, art)]} in Lesereihenfolge.
+    Auch für geteilte Verse (Apg 19,40; 2 Kor 13,12) und vorangestellte (Offb 12,18)."""
+    plan, _ = to_kjv(book, verses, "Greek")
+    return apply(book, verses, plan)
+
+
 def greek_verse_map(book, refs_present):
     """Griechische Zählung (SBLGNT, CNTR) -> Navigation, ganze Verse: {quellvers: zielvers} nur für abweichende Verse.
     Teilverse kommen im NT nur als Anhängen an den Vorvers vor (z. B. 3 Joh 1,15 -> 1,14)."""
@@ -188,6 +209,8 @@ def rule_targets(book, laenge, tradition):
             continue
         if row["action"].rstrip("*") in ("Concatenation", "IfEmpty verse"):
             continue
+        if book in TEXTFOLGE and row["action"].endswith("*"):
+            continue
         q = re.fullmatch(r"\w+\.(\w+):(\d+)(!\w+)?", row["source_ref_raw"])
         z = re.fullmatch(r"(\w+)\.(\w+):(\d+|Title)(!\w+)?", row["standard_ref_raw"])
         if not q or not z or (q[1], int(q[2])) not in laenge:
@@ -210,6 +233,8 @@ def to_kjv(book, verses, tradition):
     chosen = {}
     for row in _rows(book):
         if tradition not in row["source_type"].split("+"):
+            continue
+        if book in TEXTFOLGE and row["action"].endswith("*"):
             continue
         if not all(_test(t, book, verses, last) for t in (row.get("tests") or "").split("&")):
             continue
@@ -242,8 +267,9 @@ def to_kjv(book, verses, tradition):
             dc, dv, _ = _ref(dst_raw, book)
             src = f"{book}.{sc}.{sv}"
             words = verses[src]
-            want = SPLITS.get(src)
-            idx = [i for i, w in enumerate(words) if _cons(w) == want] if want else []
+            want = [_laut(w) for w in SPLITS.get(src, "").split()]
+            forms = [_laut(w) for w in words]
+            idx = [i for i in range(len(forms)) if forms[i:i + len(want)] == want] if want else []
             if len(idx) != 1:
                 raise SystemExit(f"{src}: Teilungspunkt nicht eindeutig (SPLITS)")
             first = plan[src][0]
@@ -252,6 +278,11 @@ def to_kjv(book, verses, tradition):
         elif action == "IfEmpty verse":
             dc, dv, _ = _ref(dst_raw, book)
             empty.append(f"{book}.{dc}.{dv}")
+        elif action == "MergedNext verse":  # ein vorangehender Quellvers kommt an den Anfang (Offb 12,18 vor 13,1)
+            sc, sv, _ = _ref(src_raw, book)
+            dc, dv, _ = _ref(dst_raw, book)
+            if f"{book}.{sc}.{sv}" in verses:
+                plan[f"{book}.{sc}.{sv}"] = [(f"{book}.{dc}.{dv}", 0, None, "same" if (sc, sv) == (dc, dv) else "renumber")]
         elif action == "Concatenation":
             continue  # beschreibt nur das Ergebnis der Teilzeilen
         else:

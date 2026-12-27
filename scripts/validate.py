@@ -100,7 +100,7 @@ def strip_marks(word):
     """Vergleichsform eines griechischen Worts: NFC, ohne Apparatzeichen, Interpunktion und Elisionsvarianten."""
     import unicodedata
     w = unicodedata.normalize("NFC", word).replace("’", "ʼ").replace("'", "ʼ")
-    return re.sub(r"[⸀-⸅,.·;:!?()—⟦⟧\[\]]", "", w)
+    return re.sub(r"[⸀-⸅]\d?|[,.·;:!?()—⟦⟧\[\]]", "", w)
 
 
 def heb_cons(word):
@@ -476,9 +476,16 @@ def main():
                 check_ref(rel, f, v); ref_count += 1
         for key in (r.get("text_by_reference") or {}):
             check_ref(rel, "text_by_reference", key); ref_count += 1
+        stand = {}  # Reihenfolge im Text: je Vers Positionen 1..n, Wortnummern (Hebräisch) nie rückwärts
         for i, tok in enumerate(r.get("tokens") or []):
             check_ref(rel, f"tokens[{i}].reference", tok.get("reference")); ref_count += 1
             check_id(rel, f"tokens[{i}].edition", tok.get("edition"))
+            if r.get("type") == "token_set" and "position" in tok:
+                n, w = stand.get(tok["reference"], (0, 0))
+                if tok["position"] != n + 1 or tok.get("word_no", w) < w:
+                    errors.append(f"{rel}: tokens[{i}] ({tok['id']}): Reihenfolge der Tokens folgt nicht dem Text "
+                                  f"(Position {tok['position']} nach {n}, Wort {tok.get('word_no')} nach {w})")
+                stand[tok["reference"]] = (tok["position"], tok.get("word_no", w))
 
     # Marken im Fliesstext und Überschneidungen von Arbeitsübersetzungen
     mark_count = 0
@@ -570,15 +577,15 @@ def main():
             errors.append(f"{rel}: Quelle auf Anfrage/geschützt als verwendet markiert")
         catalog_urls.update(u.rstrip("/") for u in cat.get("urls", []))
 
-    def provenance_urls(value, key=None):
-        if isinstance(value, dict):
-            for k, v in value.items():
-                yield from provenance_urls(v, k)
-        elif isinstance(value, list):
-            for v in value:
-                yield from provenance_urls(v, key)
-        elif isinstance(value, str) and key in ("url", "repository", "source_url") and value.startswith("http"):
-            yield value
+    def provenance_urls(value):
+        offen = [(None, value)]   # ohne Rekursion: rund 20 Millionen Werte
+        while offen:
+            key, value = offen.pop()
+            for k, v in value.items() if type(value) is dict else ((key, v) for v in value):
+                if type(v) is dict or type(v) is list:
+                    offen.append((k, v))
+                elif k in ("url", "repository", "source_url") and type(v) is str and v.startswith("http"):
+                    yield v
     if catalog_count:
         missing_src = {}
         for rid, (rel, r) in records.items():

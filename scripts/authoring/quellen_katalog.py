@@ -40,7 +40,7 @@ C = [
  # --- Altes Testament
  ("SRC-WLC", "Westminster Leningrad Codex (WLC)", "at", "editions", "free", "PD", "used",
   ["data/tokens/WLC-*.json"], ["https://tanach.us"], "https://tanach.us",
-  "Grundtext des Alten Testaments (über MACULA Hebrew). Umgerechnet in die Navigationszählung."),
+  "Grundtext des Alten Testaments (über MACULA Hebrew), für alle 39 Bücher importiert. Umgerechnet in die Navigationszählung."),
  ("SRC-MACULA-HEBREW", "MACULA Hebrew (mit Cherith-Glossen)", "at", "language_data", "free", "BY", "used",
   ["data/annotations/MACULA-WLC-*.json", "data/counts/WLC-*.json"], ["https://github.com/Clear-Bible/macula-hebrew"],
   "https://github.com/Clear-Bible/macula-hebrew",
@@ -68,7 +68,7 @@ C = [
  ("SRC-ETCBC-DSS", "Texte vom Toten Meer, ETCBC dss (Abegg)", "at", "manuscripts", "nc", "BY-NC", "used",
   ["data-nc/witness-texts/DSS-*.json", "data-nc/witnesses/WIT-DSS-*.json"], ["https://github.com/ETCBC/dss"],
   "https://github.com/ETCBC/dss",
-  "Biblische Rollen aus Qumran und der Wüste Juda, in der nicht kommerziellen Schicht (data-nc). Bisher für Rut und Obadja importiert und maschinell mit dem WLC verglichen."),
+  "Biblische Rollen aus Qumran und der Wüste Juda, in der nicht kommerziellen Schicht (data-nc). Für 36 Bücher importiert (317 Texte aus 262 Handschriften; 1 Chronik, Nehemia und Ester kommen in der Quelle nicht vor) und maschinell mit dem WLC verglichen."),
  ("SRC-GENIZA", "Kairoer Geniza (Cambridge)", "at", "manuscripts", "ask", "Anfrage", "not_used", [], [], "https://cudl.lib.cam.ac.uk/",
   "Bilder nur zur Ansicht."),
  ("SRC-SAMARITAN", "Samaritanischer Pentateuch (DT-UCPH/sp)", "at", "manuscripts", "nc", "BY-NC", "used",

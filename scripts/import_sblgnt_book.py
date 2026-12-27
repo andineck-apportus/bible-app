@@ -33,7 +33,7 @@ import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from nt_books import BOOKS  # noqa: E402
+from nt_books import BOOKS, TAGS  # noqa: E402
 MARKS = "⸀⸁⸂⸃⸄⸅⟦⟧"
 MACULA_FIELDS = {  # TSV-Spalte -> Feldname in der Annotation
     "lemma": "lemma", "normalized": "normalized", "morph": "morph", "class": "pos", "type": "subtype",
@@ -49,8 +49,9 @@ ap.add_argument("--sblgnt", type=pathlib.Path, required=True)
 ap.add_argument("--sblgnt-commit", required=True)
 ap.add_argument("--macula", type=pathlib.Path, required=True)
 ap.add_argument("--macula-commit", required=True)
-ap.add_argument("--tag", action="append", default=[], help="Tag-ID(s) für alle erzeugten Datensätze, z. B. TAG-MARK")
+ap.add_argument("--tag", action="append", default=[], help="Tag-ID(s) für alle erzeugten Datensätze; ohne Angabe der Buch-Tag aus scripts/nt_books.py")
 args = ap.parse_args()
+args.tag = args.tag or [TAGS[args.book]]
 for c in (args.sblgnt_commit, args.macula_commit):
     if not re.fullmatch(r"[0-9a-f]{40}", c):
         sys.exit("ERROR: Commits müssen vollständige 40-stellige Git-SHAs sein")
@@ -67,7 +68,7 @@ def sha(p):
 
 def bare(w):
     w = unicodedata.normalize("NFC", w)
-    w = "".join(ch for ch in w if ch not in MARKS)
+    w = re.sub(f"[{MARKS}]\\d?", "", w)  # Ziffer nach dem Zeichen: mehrere Apparatstellen desselben Worts im Vers (1 Kor 12,10)
     return re.sub(r"[,.·;:!?()—“”‘«»\[\]]", "", w)
 
 
@@ -111,13 +112,8 @@ def tok_id(ch, v, n):
     return f"TOK-SBLGNT-{code}-{ch:03d}-{v:03d}-{n:03d}"
 
 
-def macula_to_tok(mid):
-    m = re.fullmatch(rf"n{macnum}(\d{{3}})(\d{{3}})(\d{{3}})", mid)
-    return tok_id(*map(int, m.groups())) if m else None
-
-
 accent_diffs, problems = [], []
-chapters = collections.defaultdict(lambda: {"tokens": [], "ann": {}})
+paare = {}  # quellvers -> [(SBLGNT-Wort, MACULA-Zeile)]
 for (ch, v) in sorted(verses):
     words = [w for w in verses[(ch, v)] if bare(w)]
     rows = mac[(ch, v)]
@@ -125,10 +121,31 @@ for (ch, v) in sorted(verses):
         problems.append(f"{code}.{ch}.{v}: {len(words)} SBLGNT-Wörter, {len(rows)} MACULA-Wörter")
         continue
     for n, (w, r) in enumerate(zip(words, rows), 1):
+        if r[col["xml:id"]] != f"n{macnum}{ch:03d}{v:03d}{n:03d}":
+            problems.append(f"{code}.{ch}.{v}, Wort {n}: MACULA-ID {r[col['xml:id']]} passt nicht")
+    paare[f"{code}.{ch}.{v}"] = list(zip(words, rows))
+if problems:
+    sys.exit("ERROR: " + "; ".join(problems[:10]) + f" ({len(problems)} Probleme); no output written")
+
+# Verszählung: SBLGNT folgt der griechischen Zählung; abweichende Verse (z. B. 3 Joh 1,15; Apg 19,40; Offb 12,18) werden nach
+# TVTMS auf die Navigation (KJV) umgerechnet, wo nötig wortgenau. Token-IDs folgen der Zielstelle; die Quellstelle bleibt in
+# source_reference.
+import versification  # noqa: E402
+ziele = versification.greek_words(code, {ref: [bare(w) for w, _ in x] for ref, x in paare.items()})
+folge = lambda ref: tuple(int(x) for x in ref.split(".")[1:])
+idmap = {}  # MACULA-ID -> Token-ID
+for dst in ziele:
+    for n, (src, i, _) in enumerate(ziele[dst], 1):
+        idmap[paare[src][i][1][col["xml:id"]]] = tok_id(*folge(dst), n)
+if len(idmap) != sum(map(len, paare.values())):
+    sys.exit("ERROR: Umrechnung der Verszählung verliert oder verdoppelt Wörter; no output written")
+
+chapters = collections.defaultdict(lambda: {"tokens": [], "ann": {}})
+for dst in sorted(ziele, key=folge):
+    ch, v = folge(dst)
+    for n, (src, i, _) in enumerate(ziele[dst], 1):
+        w, r = paare[src][i]
         tid = tok_id(ch, v, n)
-        if macula_to_tok(r[col["xml:id"]]) != tid:
-            problems.append(f"{tid}: MACULA-ID {r[col['xml:id']]} passt nicht")
-            continue
         a, b = comparable(w), comparable(r[col["text"]])
         if a != b:
             if strip_accents(a).casefold() == strip_accents(b).casefold() or (a, b) in ORTHOGRAPHIC:  # Akzent, Gross/Klein, Schreibvariante
@@ -136,59 +153,27 @@ for (ch, v) in sorted(verses):
             else:
                 problems.append(f"{tid}: SBLGNT {w!r} ≠ MACULA {r[col['text']]!r}")
                 continue
-        chapters[ch]["tokens"].append({"id": tid, "reference": f"{code}.{ch}.{v}", "position": n,
-                                       "text": w, "word": bare(w)})
+        tok = {"id": tid, "reference": dst, "position": n, "text": w, "word": bare(w)}
+        if src != dst:
+            tok["source_reference"] = src
+        chapters[ch]["tokens"].append(tok)
         entry = {"macula_id": r[col["xml:id"]]}
-        for src, dst in MACULA_FIELDS.items():
-            if r[col[src]]:
-                entry[dst] = r[col[src]]
+        for feld, ziel in MACULA_FIELDS.items():
+            if r[col[feld]]:
+                entry[ziel] = r[col[feld]]
         if "frame" in entry:  # MACULA-IDs im Rahmen («A0:n41…») in Token-IDs umsetzen
-            entry["frame"] = re.sub(r"n\d{11}", lambda m: macula_to_tok(m.group(0)) or "unresolved", entry["frame"])
-        for src, dst in MACULA_ID_FIELDS.items():
-            raw_ids = r[col[src]].split() if r[col[src]] else []
-            ids = [macula_to_tok(x) for x in raw_ids if macula_to_tok(x)]
-            unresolved = [x for x in raw_ids if not macula_to_tok(x)]
+            entry["frame"] = re.sub(r"n\d{11}", lambda m: idmap.get(m.group(0), "unresolved"), entry["frame"])
+        for feld, ziel in MACULA_ID_FIELDS.items():
+            raw_ids = r[col[feld]].split() if r[col[feld]] else []
+            ids = [idmap[x] for x in raw_ids if x in idmap]
             if ids:
-                entry[dst] = ids
-            if unresolved:  # z. B. Platzhalter n00000000000 = «kein Referent angegeben»
-                entry[f"{dst}_unresolved"] = True
+                entry[ziel] = ids
+            if len(ids) < len(raw_ids):  # z. B. Platzhalter n00000000000 = «kein Referent angegeben»
+                entry[f"{ziel}_unresolved"] = True
         chapters[ch]["ann"][tid] = entry
 
 if problems:
     sys.exit("ERROR: " + "; ".join(problems[:10]) + f" ({len(problems)} Probleme); no output written")
-
-# Verszählung: SBLGNT folgt der griechischen Zählung; abweichende Verse (z. B. 3 Joh 1,15) werden nach TVTMS an den
-# Zielvers der Navigation (KJV) angehängt. Token-IDs folgen der Zielstelle; die Quellstelle bleibt in source_reference.
-sys.path.insert(0, str(ROOT / "scripts"))
-import versification  # noqa: E402
-vmap = versification.greek_verse_map(code, [f"{code}.{c}.{v}" for (c, v) in verses])
-idmap = {}
-if vmap:
-    for ch in chapters:
-        last = {}
-        for tok in chapters[ch]["tokens"]:
-            if tok["reference"] not in vmap:
-                last[tok["reference"]] = max(last.get(tok["reference"], 0), tok["position"])
-        for tok in chapters[ch]["tokens"]:
-            src = tok["reference"]
-            if src in vmap:
-                dst = vmap[src]
-                _, dc, dv = dst.split(".")
-                last[dst] = last.get(dst, 0) + 1
-                new = tok_id(int(dc), int(dv), last[dst])
-                idmap[tok["id"]] = new
-                tok.update({"id": new, "reference": dst, "position": last[dst], "source_reference": src})
-        fix = lambda x: idmap.get(x, x)
-        ann = {}
-        for tid, e in chapters[ch]["ann"].items():
-            for k, v in list(e.items()):
-                if isinstance(v, list):
-                    e[k] = [fix(x) for x in v]
-                elif k == "frame":
-                    e[k] = re.sub(r"TOK-SBLGNT-[0-9A-Z]+-\d{3}-\d{3}-\d{3}", lambda m: fix(m.group(0)), v)
-            ann[fix(tid)] = e
-        chapters[ch]["ann"] = ann
-        chapters[ch]["tokens"].sort(key=lambda t: (int(t["reference"].split(".")[2]), t["position"]))
 
 today = datetime.date.today().isoformat()
 src_text = {"url": "https://github.com/Faithlife/SBLGNT", "upstream_commit": args.sblgnt_commit,
@@ -230,6 +215,9 @@ for ch, d in sorted(chapters.items()):
         tokset["versification"] = "KJV"
         tokset["versification_policy"] = ("SBLGNT folgt der griechischen Zählung; abweichende Verse sind nach TVTMS an den "
                                           "Zielvers der Navigation (KJV) angehängt, Quellstelle in «source_reference».")
+        if code not in ("2JN", "3JN"):  # neuere Importe: auch geteilte und vorangestellte Verse
+            tokset["versification_policy"] = ("SBLGNT folgt der griechischen Zählung; abweichende Verse sind nach TVTMS auf die "
+                                              "Navigation (KJV) umgerechnet, Quellstelle in «source_reference».")
     ann = {"id": f"ANN-MACULA-SBLGNT-{code}-{ch:03d}", "type": "annotation_set", "status": "imported_unreviewed",
            "tags": args.tag, "annotates": tokset["id"], "reference": f"{code}.{ch}",
            "layers": ["morphology", "lemma", "syntax_role", "referents", "semantic_frame", "gloss"],

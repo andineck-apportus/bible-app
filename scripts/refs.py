@@ -8,6 +8,7 @@ Schreibweisen wie «Mk 3,29» sind reine Anzeige.
 Nur Standardbibliothek. Aufruf zum Ausprobieren:
     python3 scripts/refs.py "Mk 3,22–30" "Mt 12:22-32" MRK.3.29
 """
+import functools
 import re
 import sys
 
@@ -121,6 +122,11 @@ def parse(ref):
     Wirft RefError bei nicht kanonischer oder ungültiger Form."""
     if not isinstance(ref, str):
         raise RefError(f"Stelle muss Text sein: {ref!r}")
+    return _parse(ref)
+
+
+@functools.lru_cache(maxsize=None)   # dieselben rund 31 000 Verse kommen millionenfach vor; das Ergebnis ist unveränderlich
+def _parse(ref):
     m = POINT_RE.match(ref)
     if m:
         p = _point(m)

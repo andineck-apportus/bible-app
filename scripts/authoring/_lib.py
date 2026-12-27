@@ -178,8 +178,10 @@ def localize(rid, original, fields, lang, code, ctx, authorship, date):
 
 
 def load_tokens(path):
+    """-> (ID des Sets, {stelle: {nummer: token}}). Nummer = letzter Teil der Token-ID: Sie bleibt fest, auch wo «position»
+    berichtigt wurde (Rut und Jona, 2026-12-27)."""
     t = json.loads(pathlib.Path(path).read_text(encoding="utf-8"))
     by_ref = {}
     for k in t["tokens"]:
-        by_ref.setdefault(k["reference"], {})[k["position"]] = k
+        by_ref.setdefault(k["reference"], {})[int(k["id"].rsplit("-", 1)[1])] = k
     return t["id"], by_ref

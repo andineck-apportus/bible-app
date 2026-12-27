@@ -14,13 +14,13 @@
  "format_de": "Je Buch in «map» nur Verse, die von der gleichen Verszahl abweichen: Vers der Ausgabe -> Navigationsverse; [] = Zusatz oder Vers ohne Gegenstück. «by_content» = nach dem Inhalt statt nach der Regel zugeordnet, «by_hand» = von Hand am Text bestimmt (Grund in notes_de), «uncertain» = Regel und Inhalt widersprechen sich, ohne dass es klar entschieden ist; dann gilt die Regel.",
  "method_de": "TVTMS-Regeln mit Bedingungen am Text; dazu maschineller Wortvergleich mit dem hebräischen Text (WLC nach openscriptures/morphhb), im Neuen Testament mit griechischen Handschriften (CNTR). Ablauf und Schwellen: scripts/zaehlung.py.",
  "limits_de": "Zuordnung ganzer Verse, maschinell erstellt und stichprobenweise am Text angesehen; keine fachliche Prüfung.",
- "counts": {"verses": 7907, "same": 7771, "rule": 130, "both": 3, "uncertain": 3},
+ "counts": {"verses": 7907, "same": 7771, "rule": 128, "both": 3, "hand": 2, "uncertain": 3},
  "source": {"rules": "data/versification/VRS-TVTMS-*.json", "comparison_url": "https://github.com/openscriptures/morphhb", "comparison_commit": "db6c5c9b46b8f39346f10915ddb1a70dcd429901", "tool": "scripts/zaehlung.py"},
  "books": {
   "MAT": {"map": {"12.46": ["12.46", "12.47"]}, "by_content": ["12.46"], "uncertain": ["7.20", "22.9", "27.28"]},
   "MRK": {"map": {"11.25": ["11.25", "11.26"], "15.13": ["15.13", "15.14"]}, "by_content": ["11.25", "15.13"]},
   "2CO": {"map": {"13.12": ["13.12", "13.13"], "13.13": ["13.14"]}},
-  "PHP": {"map": {"1.16": ["1.17"], "1.17": ["1.16"]}},
+  "PHP": {"map": {}, "by_hand": ["1.16", "1.17"], "notes_de": ["1.16–1.17: Reihenfolge wie im SBLGNT: erst aus Liebe, dann aus Streitsucht"]},
   "3JN": {"map": {"1.15": ["1.14"]}},
   "REV": {"map": {"12.18": ["13.1"]}}
  }

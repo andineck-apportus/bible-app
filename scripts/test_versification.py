@@ -92,5 +92,23 @@ for text in Z.TEXTE:
         if b == "PSA" and text != "PESH":   # nach der Umrechnung liegt der Vers im richtigen Psalm: griechisch 11–112 = hebräisch + 1
             assert all(int(r.split(".")[1]) == int(v.split(".")[0]) + 1 for v in da if 10 <= int(v.split(".")[0]) <= 112 for r in Z.navigation(text, b, v)), text
     assert karte["counts"].get("uncertain", 0) <= karte["counts"]["verses"] * .005, text
+# Griechische Zählung (SBLGNT) am importierten Text: geteilte und vorangestellte Verse, beibehaltene Folge in Phil 1,16–17
+woerter = lambda b, c, v: [(t["word"], t.get("source_reference")) for t in json.loads((V.ROOT / f"data/tokens/SBLGNT-{b}-{c:03d}.json").read_text(encoding="utf-8"))["tokens"]
+                           if t["reference"] == f"{b}.{c}.{v}"]
+assert woerter("ACT", 19, 41)[:3] == [("καὶ", "ACT.19.40"), ("ταῦτα", "ACT.19.40"), ("εἰπὼν", "ACT.19.40")] and woerter("ACT", 19, 40)[-1] == ("ταύτης", None)
+assert woerter("2CO", 13, 13)[0] == ("ἀσπάζονται", "2CO.13.12") and len(woerter("2CO", 13, 12)) == 5 and woerter("2CO", 13, 14)[1] == ("χάρις", "2CO.13.13")
+assert woerter("REV", 13, 1)[1] == ("ἐστάθη", "REV.12.18") and woerter("REV", 13, 1)[8] == ("εἶδον", None)
+assert "ἀγάπης" in [w for w, _ in woerter("PHP", 1, 16)] and all(Z.navigation(t, "PHP", "1.16") == ["PHP.1.16"] for t in ("VULCLEM", "COPT-BO", "COPT-SA-HORNER"))
+# Jeder Urtextvers liegt in der Navigation; im Alten Testament fehlt keiner ausser Neh 7,68
+import collections  # noqa: E402
+da = collections.defaultdict(set)
+for p in (V.ROOT / "data/tokens").glob("*-[0-9][0-9][0-9].json"):
+    for t in json.loads(p.read_text(encoding="utf-8")).get("tokens") or []:
+        da[t["reference"].split(".")[0]].add(t["reference"])
+soll = {b: {f"{b}.{c}.{v}" for c, n in enumerate(k, 1) for v in range(1, n + 1)} for b, k in nav.items()}
+assert set(da) == set(nav) and all(da[b] <= soll[b] for b in nav)
+assert {r for b in list(nav)[:39] for r in soll[b] - da[b]} == {"NEH.7.68"}
+fehlt_nt = sorted(r for b in list(nav)[39:] for r in soll[b] - da[b])
 print("PASS: Versifikation hebräisch -> KJV (Joel, Psalmüberschrift, Num 25/26, Jes 63/64, Neh 7,68; Stellen ohne Text)")
 print("PASS: Zählung der alten Übersetzungen (Septuaginta, Vulgata, Peschitta, Koptisch): bekannte Stellen, Ziele, Psalmen")
+print(f"PASS: Urtext aller 66 Bücher in der Navigation; {len(fehlt_nt)} Verse der KJV hat der SBLGNT nicht: {' '.join(fehlt_nt)}")

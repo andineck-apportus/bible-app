@@ -1,11 +1,16 @@
 """Negativtests für scripts/validate.py: Kopie der Daten mit gezielt eingebauten Fehlern."""
+import atexit
+import contextlib
 import json
 import os
 import pathlib
+import queue
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
+import threading
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -14,6 +19,61 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 def run(root):
     return subprocess.run([sys.executable, str(ROOT / "scripts/validate.py")], capture_output=True, text=True,
                           env={**os.environ, "BIBLE_APP_ROOT": str(root)})
+
+
+ORDNER = ("data", "data-nc", "vendor", "app/lesefluss/welt")
+
+
+def _vorlage():
+    """Einmal angelegte Vorlage für die Kopien. Von Büchern ohne eigene Übersetzung bleiben Token- und Annotationssätze als leere Hüllen
+    (alle IDs vorhanden, keine Wörter): Kein Negativtest berührt sie, und jede Kopie wäre sonst doppelt so gross. Die vollständigen
+    Daten prüft scripts/validate.py selbst; dass die Vorlage für sich fehlerfrei ist, zeigt der Lauf mit den zulässigen Fällen."""
+    ziel = pathlib.Path(tempfile.mkdtemp(prefix="bible-vorlage-"))
+    atexit.register(shutil.rmtree, ziel, ignore_errors=True)
+    for d in ORDNER:
+        shutil.copytree(ROOT / d, ziel / d)
+    uebersetzt = {p.name.split("-")[1] for p in (ROOT / "data/translations").glob("TRANS-*-WORKING.json")}
+    for ordner, feld, leer in (("tokens", "tokens", []), ("annotations", "entries", {})):
+        for p in (ziel / "data" / ordner).glob("*.json"):
+            if re.search(r"(?:SBLGNT|WLC)-([1-3]?[A-Z]{2,3})-", p.name).group(1) not in uebersetzt:
+                write(p, {**json.loads(p.read_text(encoding="utf-8")), feld: leer})
+    for p in ziel.rglob("*"):
+        if p.is_file():
+            p.chmod(0o444)   # wer an write() vorbei in eine Kopie schreibt, scheitert, statt die Vorlage zu verändern
+    return ziel
+
+
+FREI, ANLEGEN = queue.LifoQueue(), threading.Lock()
+
+
+def _dateien(root):
+    return {os.path.relpath(os.path.join(o, f), root): os.stat(os.path.join(o, f)).st_ino
+            for d in ORDNER for o, _, fs in os.walk(root / d) for f in fs}
+
+
+@contextlib.contextmanager
+def arbeitskopie():
+    """Eigener Ordnerbaum mit festen Verweisen auf die Dateien der Vorlage: gleicher Inhalt, ohne ihn zu kopieren. Nach dem Lauf wird
+    jede Datei, die nicht mehr die der Vorlage ist (geändert, neu oder gelöscht), zurückgesetzt; der Baum dient dem nächsten Fall."""
+    try:
+        root = FREI.get_nowait()
+    except queue.Empty:
+        with ANLEGEN:   # nacheinander: gleichzeitiges Anlegen bremst sich gegenseitig
+            root = pathlib.Path(tempfile.mkdtemp(prefix="bible-kopie-"))
+            atexit.register(shutil.rmtree, root, ignore_errors=True)
+            for d in ORDNER:
+                shutil.copytree(VORLAGE / d, root / d, copy_function=os.link)
+    try:
+        yield root
+    finally:
+        ist = _dateien(root)
+        for rel in ist.keys() | SOLL.keys():
+            if ist.get(rel) != SOLL.get(rel):
+                (root / rel).unlink(missing_ok=True)
+                if rel in SOLL:
+                    os.link(VORLAGE / rel, root / rel)
+        assert _dateien(root) == SOLL, "Kopie nicht zurückgesetzt"
+        FREI.put(root)
 
 
 # Je eingebauter Fehler (mutate) eine eigene Kopie der Daten und ein Lauf, vier gleichzeitig; mehrere Fälle können denselben Lauf auswerten.
@@ -27,20 +87,21 @@ def case(name, mutate, expect):
 
 
 def _lauf(mutate):
-    with tempfile.TemporaryDirectory() as tmp:
-        root = pathlib.Path(tmp)
-        shutil.copytree(ROOT / "data", root / "data")
-        shutil.copytree(ROOT / "data-nc", root / "data-nc")
-        shutil.copytree(ROOT / "vendor", root / "vendor")
-        shutil.copytree(ROOT / "app/lesefluss/welt", root / "app/lesefluss/welt")
+    with arbeitskopie() as root:
         mutate(root)
         res = run(root)
         return res.returncode, res.stdout + res.stderr
 
 
 def write(path, obj):
+    """Schreibt immer eine neue Datei: Die Kopien teilen sich ihre Dateien mit der Vorlage (siehe arbeitskopie)."""
     path.parent.mkdir(parents=True, exist_ok=True)
+    path.unlink(missing_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False), encoding="utf-8")
+
+
+VORLAGE = _vorlage()
+SOLL = _dateien(VORLAGE)
 
 
 def core_refs_nc(root):
@@ -55,6 +116,17 @@ def bad_annotation(root):
     p = root / "data/annotations/MACULA-SBLGNT-MRK-001.json"
     d = json.loads(p.read_text())
     d["entries"]["TOK-SBLGNT-MRK-002-001-001"] = {"lemma": "x"}
+    write(p, d)
+
+
+def bad_order(root):
+    """Wörter in der Folge des Satzbaums statt des Texts (Rut 1,1: «ein Mann» nach «Moab»)."""
+    p = root / "data/tokens/WLC-RUT-001.json"
+    d = json.loads(p.read_text())
+    i = next(i for i, t in enumerate(d["tokens"]) if t["word_no"] == 9)
+    d["tokens"].insert(i + 9, d["tokens"].pop(i))
+    for n, t in enumerate([t for t in d["tokens"] if t["reference"] == "RUT.1.1"], 1):
+        t["position"] = n
     write(p, d)
 
 
@@ -135,6 +207,7 @@ case("Fassung am Werkzeug vorbei geändert", bad_version, "ausserhalb von script
 case("Veröffentlichte Fassung verschwunden", lost_version, "dürfen nicht verschwinden")
 case("Kern verweist auf NC", core_refs_nc, "verweist aus dem freien Kern auf NC-Datensatz")
 case("Annotation fremdes Token", bad_annotation, "das nicht in TOKSET-SBLGNT-MRK-001 liegt")
+case("Wörter nicht in der Folge des Texts", bad_order, "Reihenfolge der Tokens folgt nicht dem Text")
 case("Bewertung unbekannte Lesart", bad_assessment, "unbekannte Lesart")
 case("Bibelstelle nicht kanonisch", bad_ref, "to_ref")
 case("Hintergrundnotiz ohne Text", bad_background, "background_note ohne text_de")
@@ -146,12 +219,7 @@ case("Stellen-Marke nicht kanonisch", bad_mark, "keine kanonische Stelle")
 case("Überschneidung gleicher Sprache", overlap, "Überschneidung gleicher Sprache")
 case("Lokalisierung Listenlänge", bad_localization, "passt nicht zum Original")
 case("Lokalisierung unbekanntes Feld", bad_localization, "fehlt im Original")
-with tempfile.TemporaryDirectory() as tmp:
-    root = pathlib.Path(tmp)
-    shutil.copytree(ROOT / "data", root / "data")
-    shutil.copytree(ROOT / "data-nc", root / "data-nc")
-    shutil.copytree(ROOT / "vendor", root / "vendor")
-    shutil.copytree(ROOT / "app/lesefluss/welt", root / "app/lesefluss/welt")
+with arbeitskopie() as root:
     stale_localization(root)
     res = run(root)
     assert res.returncode == 0 and "FIND-LP-0001.json: Feld claim_de veraltet" in res.stdout, res.stdout[-500:]
@@ -247,10 +315,7 @@ case("Zitat nicht wörtlich (Mundart)", bad_zitate, "L10N-GSW-ZH-REFL-LUK-0018.j
 case("Zitat nicht wörtlich (Kernaussage)", bad_zitate, "CORE-LUK-015-011-032.json: gist_de: Zitat «Ich renne dir entgegen.» steht nicht wörtlich")
 case("Prüfvermerk mit ungültigem Ergebnis", bad_zitate, "REFL-LUK-0020.json: check.result: Wert 'ok' nicht erlaubt")
 case("Prüfvermerk ohne Grenzen", bad_zitate, "REFL-LUK-0021.json: check: Pflichtfeld 'limits_de' fehlt")
-with tempfile.TemporaryDirectory() as tmp:
-    root = pathlib.Path(tmp)
-    for d_ in ("data", "data-nc", "vendor", "app/lesefluss/welt"):
-        shutil.copytree(ROOT / d_, root / d_)
+with arbeitskopie() as root:
     good_weiterdenken(root)
     strittig(root, True)
     res = run(root)

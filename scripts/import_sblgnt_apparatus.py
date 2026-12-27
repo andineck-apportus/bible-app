@@ -26,7 +26,7 @@ import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from nt_books import BOOKS  # noqa: E402
+from nt_books import BOOKS, TAGS  # noqa: E402
 
 # Bereits vorhandene Variantenstellen (Handschriftenebene), die dieselbe Stelle betreffen
 SAME_UNIT = {("MRK", 3, 29, 1): "VAR-MRK-003-029-001"}
@@ -44,8 +44,9 @@ ap.add_argument("book")
 ap.add_argument("sblgnt", type=pathlib.Path, help="Pfad zum Faithlife/SBLGNT-Repository")
 ap.add_argument("--upstream-commit", required=True)
 ap.add_argument("--source-url", default="https://github.com/Faithlife/SBLGNT")
-ap.add_argument("--tag", action="append", default=[])
+ap.add_argument("--tag", action="append", default=[], help="ohne Angabe der Buch-Tag aus scripts/nt_books.py")
 args = ap.parse_args()
+args.tag = args.tag or [TAGS[args.book]]
 if not re.fullmatch(r"[0-9a-f]{40}", args.upstream_commit):
     sys.exit("ERROR: --upstream-commit muss ein vollständiger 40-stelliger Git-SHA sein")
 code = args.book

@@ -61,6 +61,10 @@ HAND = {
         "PSA": [("13.4", "13.6", None, "Zusatz der griechischen Überlieferung nach Ps 14,3 (vgl. Röm 3,13–18)"),
                 ("58.14", "58.14", "59.17", "Du bist mein Helfer, dir will ich singen")],
         "EXO": [("28.23", "28.23", "28.29", "Aaron trägt die Namen der Söhne Israels auf dem Brustschild")],
+        "PHP": [("1.16", "1.17", "1.16", "Reihenfolge wie im SBLGNT: erst aus Liebe, dann aus Streitsucht")],
+    },
+    "COPT-SA-HORNER": {
+        "PHP": [("1.16", "1.17", "1.16", "Reihenfolge wie im SBLGNT: erst aus Liebe, dann aus Streitsucht")],
     },
     "VULCLEM": {
         "NUM": [("30.4", "30.7", "30.3", "Gelübde der Tochter und der Ehefrau"),

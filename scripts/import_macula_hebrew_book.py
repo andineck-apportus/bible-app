@@ -3,7 +3,8 @@
 MACULA-Hebrew-Annotation als eigene Schicht.
 
 Aufruf:
-    python3 scripts/import_macula_hebrew_book.py OBA --macula PFAD/macula-hebrew --macula-commit <sha> --tag TAG-OBADIAH
+    python3 scripts/import_macula_hebrew_book.py OBA --macula PFAD/macula-hebrew --macula-commit <sha>
+    (Buch-Tag aus scripts/ot_books.py; anderer Tag mit --tag)
 
 Quelle: github.com/Clear-Bible/macula-hebrew, WLC/lowfat/<NN>-<Buch>-<KKK>-lowfat.xml (CC BY 4.0, «MACULA Hebrew
 Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/»). Der hebräische Text ist der
@@ -15,6 +16,8 @@ Vorsilben wie «und», «in», «zu» einzeln zuordnen kann. «word_no» gibt da
 «text» ist das Morphem mit nachfolgendem Zeichen der Edition (z. B. Maqqef ־, Sof Pasuq ׃), «word» ohne dieses.
 Morpheme ohne eigene Schreibung (z. B. der im ב verschmolzene Artikel) werden nicht als Token geführt, sondern in
 «implicit_morphs» aufgeführt.
+
+Aramäische Wörter (Teile von Daniel und Esra, Jer 10,11, zwei Wörter in 1. Mose 31,47) tragen am Token «lang»: «arc».
 
 NICHT übernommen: sdbh, lexdomain, coredomain, sensenumber (Semantic Dictionary of Biblical Hebrew, UBS, nur
 «used with permission») und mandarin.
@@ -39,7 +42,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import refs  # noqa: E402
 import versification  # noqa: E402
 
-from ot_books import FILES  # noqa: E402
+from ot_books import FILES, TAGS  # noqa: E402
 XID = "{http://www.w3.org/XML/1998/namespace}id"
 KEEP = ["lemma", "stronglemma", "morph", "pos", "class", "type", "person", "gender", "number", "state", "stem", "role",
         "gloss", "english", "transliteration", "greek", "greekstrong", "strongnumberx", "frame", "subjref", "participantref"]
@@ -53,8 +56,9 @@ ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
 ap.add_argument("book", choices=sorted(FILES))
 ap.add_argument("--macula", type=pathlib.Path, required=True)
 ap.add_argument("--macula-commit", required=True)
-ap.add_argument("--tag", required=True)
+ap.add_argument("--tag")
 args = ap.parse_args()
+args.tag = args.tag or TAGS[args.book]
 if not re.fullmatch(r"[0-9a-f]{40}", args.macula_commit):
     sys.exit("ERROR: --macula-commit muss eine vollständige 40-stellige Git-SHA sein")
 today = datetime.date.today().isoformat()
@@ -80,6 +84,21 @@ for f in files:
             sys.exit(f"ERROR: unerwartete Stelle {a['ref']}")
         morphs.append((f"{args.book}.{int(m.group(2))}.{int(m.group(3))}", int(m.group(4)), a,
                        unicodedata.normalize("NFC", w.text or "")))
+# Die lowfat-Dateien sind nach dem Satzbaum geordnet; bei unterbrochenen Satzgliedern (z. B. 1. Mose 1,4) weicht das von der
+# Folge im Text ab. Massgeblich ist die Textfolge: Kapitel, Vers, Wort und Morphem in der MACULA-ID.
+def text_order(m):
+    ident = re.fullmatch(r"o\d{2}(\d{3})(\d{3})(\d{3})(\d)(\D*)", m[2][XID])
+    if not ident or (int(ident.group(1)), int(ident.group(2)), int(ident.group(3))) != (*map(int, m[0].split(".")[1:]), m[1]):
+        sys.exit(f"ERROR: MACULA-ID {m[2][XID]} passt nicht zu {m[0]}!{m[1]}")
+    return (*map(int, ident.groups()[:4]), ident.group(5) != "")
+
+
+# Rut, Jona und Obadja wurden 2026-10 in der Folge des Satzbaums nummeriert. Ihre Token-IDs bleiben, weil Übersetzungen und
+# Wortzuordnungen darauf verweisen; «position» und die Reihenfolge der Tokens folgen dem Text. Bei allen anderen Büchern ist die
+# Nummer in der ID gleich der Position.
+LEGACY_IDS = {"RUT", "JON", "OBA"}
+tree_no = {m[2][XID]: i for i, m in enumerate(morphs)}
+morphs.sort(key=text_order)
 words = {}
 for ref, wn, _, text in morphs:
     words.setdefault(ref, {}).setdefault(wn, "")
@@ -115,6 +134,13 @@ src_files = {}
 for f in files:
     for m in re.finditer(rb'<milestone unit="verse" id="[1-3]?[A-Z]{2,3} (\d+):(\d+)"', raws[f.name]):
         src_files[f"{args.book}.{int(m.group(1))}.{int(m.group(2))}"] = f.name
+id_no = {}  # MACULA-ID -> Nummer in der Token-ID, falls sie nicht der Position entspricht
+if args.book in LEGACY_IDS:
+    seen = {}
+    for src, wn, a, text in sorted(morphs, key=lambda m: tree_no[m[2][XID]]):
+        if text:
+            dst = target[(src, wn)][0]
+            id_no[a[XID]] = seen[dst] = seen.get(dst, 0) + 1
 chapters = {}
 pos_in_verse = {}
 for src, wn, a, text in morphs:
@@ -131,7 +157,7 @@ for src, wn, a, text in morphs:
         continue
     _, _, v = dst.split(".")
     n = pos_in_verse[dst] = pos_in_verse.get(dst, 0) + 1
-    tid = f"TOK-WLC-{args.book}-{c:03d}-{int(v):03d}-{n:03d}"
+    tid = f"TOK-WLC-{args.book}-{c:03d}-{int(v):03d}-{id_no.get(a[XID], n):03d}"
     after = a.get("after")
     tok = {"id": tid, "reference": dst, "position": n, "word_no": new_wn,
            "text": text + (after if after and after.strip() else ""), "word": text}
@@ -142,6 +168,8 @@ for src, wn, a, text in morphs:
         tok["source_word_no"] = wn
     if kind == "title":
         tok["title"] = True
+    if a.get("lang") == "A":
+        tok["lang"] = "arc"
     ch["tokens"].append(tok)
     e = {"macula_id": a[XID]}
     for k in KEEP:
@@ -151,12 +179,29 @@ for src, wn, a, text in morphs:
     lemmas_all.setdefault(a.get("lemma"), 0)
     lemmas_all[a.get("lemma")] += 1
 
+
+def write(path, obj, list_key):
+    """JSON mit einem Eintrag pro Zeile für die grosse Liste/Map (kleinere Dateien, lesbare Git-Diffs)."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    head = json.dumps({k: v for k, v in obj.items() if k != list_key}, ensure_ascii=False, indent=1)[:-2]
+    items = obj[list_key]
+    if isinstance(items, dict):
+        block = "{\n" + ",\n".join(f"  {json.dumps(k, ensure_ascii=False)}: {json.dumps(v, ensure_ascii=False)}" for k, v in items.items()) + "\n }"
+    else:
+        block = "[\n" + ",\n".join("  " + json.dumps(x, ensure_ascii=False) for x in items) + "\n ]"
+    path.write_text(f'{head},\n "{list_key}": {block}\n}}\n', encoding="utf-8")
+    if json.loads(path.read_text(encoding="utf-8")) != obj:
+        sys.exit(f"ERROR: {path}: Kontrolle nach dem Schreiben fehlgeschlagen")
+
+
 POLICY = ("Ein Token je Morphem nach MACULA Hebrew; «word_no» = Wort im Vers; «text» mit folgendem Maqqef bzw. "
           "Sof Pasuq, «word» ohne. Morpheme ohne eigene Schreibung stehen in «implicit_morphs».")
 VPOLICY = ("Stellen in der Navigationszählung (KJV), aus der hebräischen Zählung des WLC umgerechnet nach TVTMS "
            "(scripts/versification.py). Wo umgerechnet wurde, stehen hebräische Stelle und Wortnummer in "
            "«source_reference»/«source_word_no»; Psalmüberschriften (eigener hebräischer Vers) sind dem ersten Vers "
            "vorangestellt und mit «title» markiert.")
+LPOLICY = ("«language» nennt die Hauptsprache der Ausgabe. Aramäische Wörter (nach MACULA Hebrew bzw. OpenScriptures Hebrew "
+           "Bible) sind am Token mit «lang»: «arc» gekennzeichnet.")
 for c in sorted(chapters):
     ch = chapters[c]
     names = sorted(ch["files"])
@@ -168,22 +213,23 @@ for c in sorted(chapters):
     ts_id, an_id = f"TOKSET-WLC-{args.book}-{c:03d}", f"ANN-MACULA-WLC-{args.book}-{c:03d}"
     rec = {"id": ts_id, "type": "token_set", "status": "imported_unreviewed", "tags": [args.tag], "edition": "ED-WLC",
            "reference": f"{args.book}.{c}", "language": "he", "token_policy": POLICY}
+    if any("lang" in t for t in ch["tokens"]):
+        rec["languages"] = ["he", "arc"]
+        rec["language_policy"] = LPOLICY
     if converted:
         rec["versification"] = "KJV"
         rec["versification_policy"] = VPOLICY
     rec.update({"source": src, "import": {"tool": "scripts/import_macula_hebrew_book.py", "imported_on": today},
                 "implicit_morphs": ch["implicit"], "tokens": ch["tokens"]})
-    (D / "tokens").mkdir(exist_ok=True)
-    (D / "tokens" / f"WLC-{args.book}-{c:03d}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n",
-                                                               encoding="utf-8")
-    (D / "annotations" / f"MACULA-WLC-{args.book}-{c:03d}.json").write_text(json.dumps({
+    write(D / "tokens" / f"WLC-{args.book}-{c:03d}.json", rec, "tokens")
+    write(D / "annotations" / f"MACULA-WLC-{args.book}-{c:03d}.json", {
         "id": an_id, "type": "annotation_set", "status": "imported_unreviewed", "tags": [args.tag], "annotates": ts_id,
         "reference": f"{args.book}.{c}", "layers": ["morphology", "lemma", "syntax_role", "referents", "semantic_frame", "gloss",
                                                      "transliteration", "septuagint_equivalent"],
         "source": {**src, "excluded_fields": EXCLUDED,
                    "excluded_reason": "Semantic Dictionary of Biblical Hebrew (UBS) nur «used with permission»; mandarin nicht benötigt"},
         "import": {"tool": "scripts/import_macula_hebrew_book.py", "imported_on": today},
-        "entries": ch["entries"]}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        "entries": ch["entries"]}, "entries")
     by_chapter[f"{args.book}.{c}"] = {"tokens": len(ch["tokens"]),
                                       "words": len({(t["reference"], t["word_no"]) for t in ch["tokens"]}),
                                       "unique_lemmas": len({e.get("lemma") for e in ch["entries"].values()})}
