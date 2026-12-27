@@ -1,0 +1,150 @@
+{
+ "id": "CORE-NUM-016-025-035",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.16.25-NUM.16.35",
+ "target": "TU-NUM-016-025-035",
+ "core_de": "Mose nennt ein Zeichen, an dem man erkennen wird, dass JHWH ihn gesandt hat; da verschlingt die Erde Datan und Abiram mit ihren Familien und die Menschen, die zu Korach gehören, und Feuer von JHWH verzehrt die 250 Männer.",
+ "gist_de": "Die Erde verschlingt Datan und Abiram mit ihren Familien und die Menschen Korachs, und Feuer von JHWH verzehrt die 250 Männer.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Warnung – Zeichen – Erde – Flucht – Feuer",
+    "range": "NUM.16.25-NUM.16.35",
+    "elements": [
+     {
+      "label": "Mose geht mit den Ältesten hin; die Gemeinschaft zieht sich von den Zelten zurück",
+      "ref": "NUM.16.25-NUM.16.27",
+      "role": "Warnung"
+     },
+     {
+      "label": "Daran werdet ihr erkennen, dass JHWH mich gesandt hat",
+      "ref": "NUM.16.28-NUM.16.30",
+      "role": "Zeichen",
+      "child": "s2"
+     },
+     {
+      "label": "verschlingt sie, ihre Familien, die Menschen Korachs und den ganzen Besitz",
+      "ref": "NUM.16.31-NUM.16.33",
+      "role": "Erde"
+     },
+     {
+      "label": "Ganz Israel flieht bei ihrem Geschrei",
+      "ref": "NUM.16.34",
+      "role": "Flucht"
+     },
+     {
+      "label": "verzehrt die 250 Männer, die das Räucherwerk dargebracht haben",
+      "ref": "NUM.16.35",
+      "role": "Feuer"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "NUM.16.26",
+        "NUM.16.28-NUM.16.30"
+       ]
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "NUM.16.32",
+       "note": "Wo Korach selbst stirbt, sagt dieses Kapitel nicht ausdrücklich; mehr dazu steht in [[NUM.26.10-NUM.26.11]]."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "zwei Möglichkeiten und was sie zeigen",
+    "range": "NUM.16.28-NUM.16.30",
+    "elements": [
+     {
+      "label": "Dann hat nicht JHWH Mose gesandt",
+      "ref": "NUM.16.29",
+      "role": "Sie sterben wie jeder Mensch"
+     },
+     {
+      "label": "Dann haben diese Männer JHWH verachtet",
+      "ref": "NUM.16.30",
+      "role": "JHWH schafft etwas ganz Neues, und der Erdboden verschlingt sie"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.16.25-NUM.16.27",
+   "text_de": "Mose fordert die Gemeinschaft auf, von den Zelten der gottlosen Männer wegzugehen, und sie zieht sich zurück.",
+   "reason_de": "Wer sich zurückzieht, kommt nicht mit um (Kriterium 3).",
+   "keywords": [
+    "Geht doch weg von den Zelten",
+    "zogen sie sich ringsum"
+   ]
+  },
+  {
+   "reference": "NUM.16.28-NUM.16.30",
+   "text_de": "Mose nennt ein Zeichen: Verschlingt der Erdboden diese Männer, dann haben sie JHWH verachtet, und JHWH hat Mose gesandt.",
+   "reason_de": "Sagt im Voraus, was das Geschehen bedeutet (Kriterien 1 und 2).",
+   "keywords": [
+    "dass JHWH mich gesandt hat",
+    "etwas ganz Neues schafft",
+    "JHWH verachtet haben"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "NUM.16.31-NUM.16.35",
+   "text_de": "Die Erde öffnet ihren Mund und verschlingt sie, ihre Familien und die Menschen Korachs; Feuer von JHWH verzehrt die 250 Männer mit dem Räucherwerk.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1) und das Bild, das man wiedererkennt (Kriterium 4).",
+   "keywords": [
+    "die Erde öffnete ihren Mund",
+    "lebendig ins Totenreich",
+    "Feuer ging von JHWH aus"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen; wo Korach selbst stirbt, sagt der Text hier nicht ausdrücklich"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GRUPPE-AELTESTE"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.16.25-NUM.16.35",
+   "fingerprint": "d979b8c5089cb34e"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ }
+}

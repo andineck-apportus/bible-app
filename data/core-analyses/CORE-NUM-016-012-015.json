@@ -1,0 +1,166 @@
+{
+ "id": "CORE-NUM-016-012-015",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.16.12-NUM.16.15",
+ "target": "TU-NUM-016-012-015",
+ "core_de": "Datan und Abiram weigern sich, zu Mose zu kommen, und werfen ihm vor, er habe sie in die Wüste geführt und mache sich zum Herrscher; Mose wird zornig und bittet JHWH, sich ihrer Gabe nicht zuzuwenden.",
+ "gist_de": "Datan und Abiram kommen nicht zu Mose und werfen ihm vor, er mache sich zum Herrscher über sie.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Ruf – Weigerung – Gebet",
+    "range": "NUM.16.12-NUM.16.15",
+    "elements": [
+     {
+      "label": "lässt Datan und Abiram rufen",
+      "ref": "NUM.16.12",
+      "role": "Mose"
+     },
+     {
+      "label": "Sie kommen nicht und werfen Mose vor, was er getan hat",
+      "ref": "NUM.16.12-NUM.16.14",
+      "role": "Datan und Abiram",
+      "child": "s2"
+     },
+     {
+      "label": "Wende dich nicht ihrer Gabe zu; keinem habe ich Böses getan",
+      "ref": "NUM.16.15",
+      "role": "Mose zu JHWH"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Datan und Abiram",
+       "to": "FIG-MOSE",
+       "refs": [
+        "NUM.16.12-NUM.16.14"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GOTT",
+       "refs": [
+        "NUM.16.15"
+       ]
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "frame",
+    "subtype": "«Wir kommen nicht hinauf!» am Anfang und am Schluss",
+    "range": "NUM.16.12-NUM.16.14",
+    "elements": [
+     {
+      "label": "Wir kommen nicht hinauf!",
+      "ref": "NUM.16.12",
+      "role": "Anfang"
+     },
+     {
+      "label": "aus einem Land mit Milch und Honig heraufgeführt, um sie in der Wüste zu töten",
+      "ref": "NUM.16.13",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Er macht sich auch noch zum Herrscher über sie",
+      "ref": "NUM.16.13",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "in kein Land mit Milch und Honig gebracht, kein Erbteil gegeben",
+      "ref": "NUM.16.14",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Willst du diesen Männern dort die Augen ausstechen?",
+      "ref": "NUM.16.14",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Wir kommen nicht hinauf!",
+      "ref": "NUM.16.14",
+      "role": "Schluss"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "zu wenig",
+       "refs": [
+        "NUM.16.9",
+        "NUM.16.13"
+       ],
+       "role": "Datan und Abiram fragen wie Mose: «Ist es zu wenig …?»"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "NUM.16.13",
+       "note": "«Milch und Honig» heisst sonst das zugesagte Land ([[NUM.13.27]]); hier sagen sie es von Ägypten."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.16.12-NUM.16.14",
+   "text_de": "Datan und Abiram kommen nicht; sie werfen Mose vor, er habe sie aus einem Land mit Milch und Honig in die Wüste geführt und mache sich zum Herrscher über sie.",
+   "reason_de": "Trägt die Kernaussage; die Weigerung rahmt die Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "Wir kommen nicht hinauf!",
+    "zum Herrscher über uns machen"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "NUM.16.15",
+   "text_de": "Mose wird sehr zornig und bittet JHWH, sich ihrer Gabe nicht zuzuwenden; er hat niemandem etwas genommen.",
+   "reason_de": "Antwort an JHWH statt an die beiden (Kriterium 3).",
+   "keywords": [
+    "Da wurde Mose sehr zornig",
+    "Wende dich nicht ihrer Gabe zu!"
+   ],
+   "mode": "prayer"
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen; was mit «die Augen ausstechen» (16,14) gemeint ist, bleibt offen und steht im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GOTT"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.16.12-NUM.16.15",
+   "fingerprint": "7fbcfb1af2aa3b88"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ }
+}
