@@ -1,0 +1,189 @@
+{
+ "id": "CORE-GEN-023",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "GEN.23.1-GEN.23.20",
+ "target": "SUM-CH-GEN-023",
+ "children": [
+  "CORE-GEN-023-001-009",
+  "CORE-GEN-023-010-016",
+  "CORE-GEN-023-017-020"
+ ],
+ "core_de": "Sara stirbt in Hebron, und Abraham, der im Land ein Fremder ist, kauft von Efron für vierhundert Schekel Silber das Feld mit der Höhle Machpela als Besitz für ein Grab und begräbt Sara dort.",
+ "gist_de": "Sara stirbt, und Abraham kauft von Efron das Feld mit der Höhle Machpela und begräbt sie dort.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Tod – Verhandlung – Begräbnis",
+    "range": "GEN.23.1-GEN.23.20",
+    "elements": [
+     {
+      "label": "Sara stirbt; Abraham bittet die Söhne Hets um ein Grab",
+      "ref": "GEN.23.1-GEN.23.9",
+      "role": "Abschnitt: Tod und Bitte"
+     },
+     {
+      "label": "Efron und Abraham werden einig: vierhundert Schekel Silber",
+      "ref": "GEN.23.10-GEN.23.16",
+      "role": "Abschnitt: Kauf"
+     },
+     {
+      "label": "Das Feld gehört Abraham; Sara wird begraben",
+      "ref": "GEN.23.17-GEN.23.20",
+      "role": "Abschnitt: Ergebnis"
+     },
+     {
+      "label": "Querstruktur: drei Runden von Rede und Antwort",
+      "ref": "GEN.23.3-GEN.23.16",
+      "role": "Verhandlung",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "hören",
+       "refs": [
+        "GEN.23.6",
+        "GEN.23.8",
+        "GEN.23.11",
+        "GEN.23.13",
+        "GEN.23.15",
+        "GEN.23.16"
+       ],
+       "role": "im Hebräischen dasselbe Verb: Beide Seiten bitten in ihren Reden, angehört zu werden; am Schluss hört Abraham auf Efron (23,16)"
+      },
+      {
+       "word": "als Besitz",
+       "refs": [
+        "GEN.23.4",
+        "GEN.23.9",
+        "GEN.23.20"
+       ],
+       "role": "Abrahams Bitte um ein Grab als Besitz (23,4; 23,9) und ihr Ergebnis (23,20)"
+      },
+      {
+       "word": "vor den Ohren, vor den Augen",
+       "refs": [
+        "GEN.23.10",
+        "GEN.23.11",
+        "GEN.23.13",
+        "GEN.23.16",
+        "GEN.23.18"
+       ],
+       "role": "Die Verhandlung geschieht öffentlich vor den Söhnen Hets"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.12.7",
+        "GEN.17.8"
+       ],
+       "note": "JHWH hat das Land Abrahams Nachkommen zugesagt; hier kauft er ein Stück davon."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Drei Runden",
+    "range": "GEN.23.3-GEN.23.16",
+    "elements": [
+     {
+      "label": "Abraham bittet um ein Grab als Besitz; die Söhne Hets bieten ihm ihre Gräber an",
+      "ref": "GEN.23.3-GEN.23.6",
+      "role": "erste Runde"
+     },
+     {
+      "label": "Abraham bittet um die Höhle Machpela zum vollen Preis; Efron sagt, er gebe ihm Feld und Höhle",
+      "ref": "GEN.23.7-GEN.23.11",
+      "role": "zweite Runde"
+     },
+     {
+      "label": "Abraham will das Feld bezahlen; Efron nennt den Preis, und Abraham wägt das Silber ab",
+      "ref": "GEN.23.12-GEN.23.16",
+      "role": "dritte Runde"
+     }
+    ],
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.23.1-GEN.23.9",
+   "text_de": "Sara stirbt in Hebron; Abraham bittet als Fremder die Söhne Hets um ein Grab als Besitz.",
+   "reason_de": "Auslöser (Kriterien 1 und 3).",
+   "keywords": [
+    "Sara starb",
+    "Fremder und Zugezogener",
+    "ein Grab als Besitz"
+   ]
+  },
+  {
+   "reference": "GEN.23.10-GEN.23.16",
+   "text_de": "Efron bietet Feld und Höhle an; Abraham will bezahlen und wägt vierhundert Schekel Silber ab.",
+   "reason_de": "Verhandlung und Kauf (Kriterien 1 und 2).",
+   "keywords": [
+    "vierhundert Schekel Silber"
+   ]
+  },
+  {
+   "reference": "GEN.23.17-GEN.23.20",
+   "text_de": "Das Feld mit der Höhle wird Abrahams Eigentum, und er begräbt Sara dort.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "Abrahams gekauftes Eigentum",
+    "begrub Abraham seine Frau Sara"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Das Angebot der Söhne Hets, eines ihrer Gräber zu benutzen (23,6) – im Abschnitt",
+  "Die Bäume und die genaue Lage des Feldes (23,17) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-SARA",
+  "FIG-ABRAHAM"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "record": "CORE-GEN-023-001-009",
+   "fingerprint": "da5286ef5a4e6eab"
+  },
+  {
+   "record": "CORE-GEN-023-010-016",
+   "fingerprint": "36a4f410df47a945"
+  },
+  {
+   "record": "CORE-GEN-023-017-020",
+   "fingerprint": "3470f287bfc99dfd"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle drei Abschnitte sind enthalten; die drei Runden der Verhandlung am Text geprüft.",
+  "changes_de": []
+ }
+}
