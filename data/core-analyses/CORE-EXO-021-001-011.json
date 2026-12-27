@@ -1,0 +1,411 @@
+{
+ "id": "CORE-EXO-021-001-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.21.1-EXO.21.11",
+ "target": "TU-EXO-021-001-011",
+ "core_de": "Ein hebräischer Sklave soll im siebten Jahr frei gehen, ohne zu zahlen, ausser er will bei Herr und Familie bleiben; eine Tochter, die als Sklavin verkauft ist, soll nicht so gehen wie die Sklaven, aber ihr Herr darf sie nicht an ein fremdes Volk verkaufen und ihr Nahrung, Kleidung und ehelichen Umgang nicht kürzen; gewährt er ihr diese drei Dinge nicht, geht sie, ohne zu zahlen.",
+ "gist_de": "Ein hebräischer Sklave kommt im siebten Jahr frei, ohne zu zahlen, eine als Sklavin verkaufte Tochter dann, wenn ihr Herr ihr nicht gewährt, was ihr zusteht.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "Überschrift und zwei Rechtsfälle",
+    "range": "EXO.21.1-EXO.21.11",
+    "elements": [
+     {
+      "label": "Rechtsvorschriften, die Mose vorlegen soll",
+      "ref": "EXO.21.1",
+      "role": "Überschrift"
+     },
+     {
+      "label": "Hebräischer Sklave",
+      "ref": "EXO.21.2-EXO.21.6",
+      "role": "Fall 1",
+      "child": "s2"
+     },
+     {
+      "label": "Tochter, als Sklavin verkauft",
+      "ref": "EXO.21.7-EXO.21.11",
+      "role": "Fall 2",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.21.1-EXO.21.11"
+       ],
+       "note": "Mose soll es den Israeliten vorlegen ([[EXO.21.1]])."
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Rechtsvorschrift",
+       "ref": "EXO.21.2-EXO.21.11"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "DEU.15.12-DEU.15.18",
+       "note": "Dort gilt die Freilassung im siebten Jahr auch für die hebräische Sklavin."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Freilassung im siebten Jahr und ihre Fälle",
+    "range": "EXO.21.2-EXO.21.6",
+    "elements": [
+     {
+      "label": "Grundfall: sechs Jahre dienen → im siebten frei, ohne zu zahlen",
+      "ref": "EXO.21.2",
+      "role": "Regel"
+     },
+     {
+      "label": "Allein gekommen → geht allein",
+      "ref": "EXO.21.3",
+      "role": "Unterfall"
+     },
+     {
+      "label": "Verheiratet gekommen → die Frau geht mit",
+      "ref": "EXO.21.3",
+      "role": "Unterfall"
+     },
+     {
+      "label": "Frau vom Herrn bekommen → sie und die Kinder gehören dem Herrn, er geht allein",
+      "ref": "EXO.21.4",
+      "role": "Unterfall"
+     },
+     {
+      "label": "Er will bleiben → zu Gott geführt, Ohr durchbohrt, Dienst für immer",
+      "ref": "EXO.21.5-EXO.21.6",
+      "role": "Unterfall"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "EXO.21.6",
+       "note": "«Zu Gott» wird auch als «zu den Richtern» verstanden (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Tochter als Sklavin",
+    "range": "EXO.21.7-EXO.21.11",
+    "elements": [
+     {
+      "label": "Sie geht nicht so, wie die Sklaven gehen",
+      "ref": "EXO.21.7",
+      "role": "Regel"
+     },
+     {
+      "label": "Missfällt sie dem Herrn, der sie für sich bestimmt hat → auslösen lassen, nicht an ein fremdes Volk verkaufen",
+      "ref": "EXO.21.8",
+      "role": "Unterfall"
+     },
+     {
+      "label": "Für den Sohn bestimmt → nach dem Recht der Töchter",
+      "ref": "EXO.21.9",
+      "role": "Unterfall"
+     },
+     {
+      "label": "Der Herr nimmt eine andere → Nahrung, Kleidung, ehelichen Umgang nicht kürzen",
+      "ref": "EXO.21.10",
+      "role": "Unterfall"
+     },
+     {
+      "label": "Er gewährt die drei Dinge nicht → sie geht, ohne zu zahlen",
+      "ref": "EXO.21.11",
+      "role": "Folge"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "EXO.21.10",
+       "note": "Die Bedeutung des Wortes für «ehelichen Umgang» ist unsicher (Entscheid beim Vers)."
+      },
+      {
+       "ref": "EXO.21.11",
+       "note": "«Diese drei Dinge» sind entweder Nahrung, Kleidung und ehelicher Umgang oder die drei Möglichkeiten: selbst heiraten, dem Sohn geben oder auslösen lassen (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.21.1-EXO.21.4",
+   "text_de": "Ein hebräischer Sklave dient sechs Jahre und geht im siebten frei, ohne zu zahlen; seine Frau geht mit ihm, ausser der Herr hat sie ihm gegeben.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): der Grundfall mit seinen Unterfällen.",
+   "keywords": [
+    "soll er sechs Jahre dienen",
+    "als freier Mann gehen",
+    "seine Frau mit ihm gehen"
+   ]
+  },
+  {
+   "reference": "EXO.21.5-EXO.21.6",
+   "text_de": "Will der Sklave aus Liebe zu Herr, Frau und Kindern nicht gehen, durchbohrt ihm der Herr das Ohr, und er dient ihm für immer.",
+   "reason_de": "Wörtliche Rede (Kriterium 2) und Erkennungsmoment (Kriterium 4).",
+   "keywords": [
+    "Ich liebe meinen Herrn",
+    "das Ohr mit einem Pfriem",
+    "für immer dienen"
+   ]
+  },
+  {
+   "reference": "EXO.21.7-EXO.21.11",
+   "text_de": "Eine als Sklavin verkaufte Tochter soll nicht so gehen wie die Sklaven; der Herr soll sie auslösen lassen oder nach dem Recht der Töchter behandeln, wenn er sie seinem Sohn gibt, und darf ihr Nahrung, Kleidung und ehelichen Umgang nicht kürzen; gewährt er ihr diese drei Dinge nicht, geht sie, ohne zu zahlen.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): der zweite Fall mit eigenen Regeln.",
+   "keywords": [
+    "nicht so gehen, wie die Sklaven gehen",
+    "An ein fremdes Volk darf er sie nicht verkaufen",
+    "ihre Nahrung, ihre Kleidung und den ehelichen Umgang"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-ROLLE-SKLAVE"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.21.1-EXO.21.11",
+   "fingerprint": "170d07f2202d9d72"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Überschrift und beide Fälle mit allen Unterfällen vorhanden; Bedingungen und Folgen richtig zugeordnet.",
+  "changes_de": [
+   "core_de, Moment 3, structure s3 und Zusammenfassung (Hochdeutsch und Züritüütsch): Worauf sich «diese drei Dinge» ([[EXO.21.11]]) beziehen, lässt der Text offen; core_de und Moment 3 hatten sich verschieden festgelegt. Jetzt wie im Lesetext, die Möglichkeiten als Deutung vermerkt.",
+   "gist (Hochdeutsch und Züritüütsch): «gelten eigene Regeln» sagte nicht, was gilt.",
+   "Züritüütsch: Partizip «verchauft» → «verkauft»."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Ein hebräischer Sklave soll im siebten Jahr frei gehen, ohne zu zahlen, ausser er will bei Herr und Familie bleiben; eine Tochter, die als Sklavin verkauft ist, soll nicht so gehen wie die Sklaven, aber ihr Herr darf sie nicht an ein fremdes Volk verkaufen, und wenn er ihr Nahrung, Kleidung und ehelichen Umgang nicht gewährt, geht sie frei, ohne zu zahlen.",
+    "gist_de": "Ein hebräischer Sklave kommt im siebten Jahr frei, ohne zu zahlen; für eine Tochter, die als Sklavin verkauft ist, gelten eigene Regeln.",
+    "moments": [
+     {
+      "reference": "EXO.21.1-EXO.21.4",
+      "text_de": "Ein hebräischer Sklave dient sechs Jahre und geht im siebten frei, ohne zu zahlen; seine Frau geht mit ihm, ausser der Herr hat sie ihm gegeben.",
+      "reason_de": "Trägt die Kernaussage (Kriterium 1): der Grundfall mit seinen Unterfällen.",
+      "keywords": [
+       "soll er sechs Jahre dienen",
+       "als freier Mann gehen",
+       "seine Frau mit ihm gehen"
+      ]
+     },
+     {
+      "reference": "EXO.21.5-EXO.21.6",
+      "text_de": "Will der Sklave aus Liebe zu Herr, Frau und Kindern nicht gehen, durchbohrt ihm der Herr das Ohr, und er dient ihm für immer.",
+      "reason_de": "Wörtliche Rede (Kriterium 2) und Erkennungsmoment (Kriterium 4).",
+      "keywords": [
+       "Ich liebe meinen Herrn",
+       "das Ohr mit einem Pfriem",
+       "für immer dienen"
+      ]
+     },
+     {
+      "reference": "EXO.21.7-EXO.21.11",
+      "text_de": "Eine als Sklavin verkaufte Tochter soll nicht so gehen wie die Sklaven; der Herr soll sie auslösen lassen, wie eine Tochter behandeln oder ihr Nahrung, Kleidung und ehelichen Umgang gewähren, sonst geht sie frei.",
+      "reason_de": "Trägt die Kernaussage (Kriterium 1): der zweite Fall mit eigenen Regeln.",
+      "keywords": [
+       "nicht so gehen, wie die Sklaven gehen",
+       "An ein fremdes Volk darf er sie nicht verkaufen",
+       "ihre Nahrung, ihre Kleidung und den ehelichen Umgang"
+      ]
+     }
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "series",
+       "subtype": "Überschrift und zwei Rechtsfälle",
+       "range": "EXO.21.1-EXO.21.11",
+       "elements": [
+        {
+         "label": "Rechtsvorschriften, die Mose vorlegen soll",
+         "ref": "EXO.21.1",
+         "role": "Überschrift"
+        },
+        {
+         "label": "Hebräischer Sklave",
+         "ref": "EXO.21.2-EXO.21.6",
+         "role": "Fall 1",
+         "child": "s2"
+        },
+        {
+         "label": "Tochter, als Sklavin verkauft",
+         "ref": "EXO.21.7-EXO.21.11",
+         "role": "Fall 2",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-MOSE",
+          "refs": [
+           "EXO.21.1-EXO.21.11"
+          ],
+          "note": "Mose soll es den Israeliten vorlegen ([[EXO.21.1]])."
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Rechtsvorschrift",
+          "ref": "EXO.21.2-EXO.21.11"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "DEU.15.12-DEU.15.18",
+          "note": "Dort gilt die Freilassung im siebten Jahr auch für die hebräische Sklavin."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "condition",
+       "subtype": "Freilassung im siebten Jahr und ihre Fälle",
+       "range": "EXO.21.2-EXO.21.6",
+       "elements": [
+        {
+         "label": "Grundfall: sechs Jahre dienen → im siebten frei, ohne zu zahlen",
+         "ref": "EXO.21.2",
+         "role": "Regel"
+        },
+        {
+         "label": "Allein gekommen → geht allein",
+         "ref": "EXO.21.3",
+         "role": "Unterfall"
+        },
+        {
+         "label": "Verheiratet gekommen → die Frau geht mit",
+         "ref": "EXO.21.3",
+         "role": "Unterfall"
+        },
+        {
+         "label": "Frau vom Herrn bekommen → sie und die Kinder gehören dem Herrn, er geht allein",
+         "ref": "EXO.21.4",
+         "role": "Unterfall"
+        },
+        {
+         "label": "Er will bleiben → zu Gott geführt, Ohr durchbohrt, Dienst für immer",
+         "ref": "EXO.21.5-EXO.21.6",
+         "role": "Unterfall"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "EXO.21.6",
+          "note": "«Zu Gott» wird auch als «zu den Richtern» verstanden (Entscheid beim Vers)."
+         }
+        ]
+       },
+       "visual": "switch",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "condition",
+       "subtype": "Tochter als Sklavin",
+       "range": "EXO.21.7-EXO.21.11",
+       "elements": [
+        {
+         "label": "Sie geht nicht so, wie die Sklaven gehen",
+         "ref": "EXO.21.7",
+         "role": "Regel"
+        },
+        {
+         "label": "Missfällt sie dem Herrn, der sie für sich bestimmt hat → auslösen lassen, nicht an ein fremdes Volk verkaufen",
+         "ref": "EXO.21.8",
+         "role": "Unterfall"
+        },
+        {
+         "label": "Für den Sohn bestimmt → nach dem Recht der Töchter",
+         "ref": "EXO.21.9",
+         "role": "Unterfall"
+        },
+        {
+         "label": "Der Herr nimmt eine andere → Nahrung, Kleidung, ehelichen Umgang nicht kürzen",
+         "ref": "EXO.21.10",
+         "role": "Unterfall"
+        },
+        {
+         "label": "Er gewährt die drei Dinge nicht → sie geht, ohne zu zahlen",
+         "ref": "EXO.21.11",
+         "role": "Folge"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "EXO.21.10",
+          "note": "Die Bedeutung des Wortes für «ehelichen Umgang» ist unsicher (Entscheid beim Vers)."
+         }
+        ]
+       },
+       "visual": "switch",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

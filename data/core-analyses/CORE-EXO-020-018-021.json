@@ -1,0 +1,276 @@
+{
+ "id": "CORE-EXO-020-018-021",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.20.18-EXO.20.21",
+ "target": "TU-EXO-020-018-021",
+ "core_de": "Das Volk zittert vor Donner, Blitzen und dem rauchenden Berg, bleibt in der Ferne stehen und bittet Mose, dass er und nicht Gott mit ihm redet; Mose sagt, sie sollten sich nicht fürchten, und nähert sich dem Wolkendunkel, in dem Gott ist.",
+ "gist_de": "Das Volk zittert und will, dass Mose statt Gott mit ihm redet; es bleibt in der Ferne, Mose aber nähert sich Gott.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Zittern – Bitte – Antwort – Ferne und Nähe",
+    "range": "EXO.20.18-EXO.20.21",
+    "elements": [
+     {
+      "label": "Donner, Blitze, Hornschall, rauchender Berg: Das Volk zittert und bleibt fern",
+      "ref": "EXO.20.18",
+      "role": "Anlass"
+     },
+     {
+      "label": "Volk: «Rede du mit uns» – nicht Gott, «sonst sterben wir»",
+      "ref": "EXO.20.19",
+      "role": "Bitte"
+     },
+     {
+      "label": "Mose: «Fürchtet euch nicht!» Gott ist gekommen, um euch auf die Probe zu stellen und damit ihr nicht sündigt",
+      "ref": "EXO.20.20",
+      "role": "Antwort"
+     },
+     {
+      "label": "Das Volk fern, Mose nah bei Gott",
+      "ref": "EXO.20.21",
+      "role": "Ausgang",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Volk",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.20.19"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "Volk",
+       "refs": [
+        "EXO.20.20"
+       ]
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.20.18",
+        "EXO.20.21"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "in der Ferne stehen",
+       "refs": [
+        "EXO.20.18",
+        "EXO.20.21"
+       ],
+       "role": "rahmt den Abschnitt"
+      },
+      {
+       "word": "fürchten, Furcht",
+       "refs": [
+        "EXO.20.20"
+       ],
+       "role": "im Hebräischen vom selben Wortstamm: sich nicht fürchten und doch Gott fürchten"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Volk ↔ Mose",
+    "range": "EXO.20.21",
+    "elements": [
+     {
+      "label": "Das Volk bleibt in der Ferne stehen",
+      "ref": "EXO.20.21",
+      "role": "Volk"
+     },
+     {
+      "label": "Mose nähert sich dem Wolkendunkel, in dem Gott ist",
+      "ref": "EXO.20.21",
+      "role": "Mose"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.20.18-EXO.20.19",
+   "text_de": "Das Volk zittert, bleibt in der Ferne stehen und bittet Mose, mit ihnen zu reden; Gott soll es nicht tun, sonst sterben sie.",
+   "reason_de": "Anfang mit wörtlicher Rede (Kriterien 2 und 3).",
+   "keywords": [
+    "blieben in der Ferne stehen",
+    "Rede du mit uns",
+    "sonst sterben wir"
+   ]
+  },
+  {
+   "reference": "EXO.20.20-EXO.20.21",
+   "text_de": "Mose sagt, Gott sei gekommen, um sie auf die Probe zu stellen und damit sie nicht sündigen; das Volk bleibt in der Ferne, Mose nähert sich dem Wolkendunkel.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): Deutung und Ausgang.",
+   "keywords": [
+    "Fürchtet euch nicht",
+    "auf die Probe zu stellen",
+    "näherte sich dem Wolkendunkel"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-BERG"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.20.18-EXO.20.21",
+   "fingerprint": "357a508bdaf55369"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Anlass, Bitte, Antwort und Ausgang vollständig; wer mit wem redet und wer sich nähert, stimmt.",
+  "changes_de": [
+   "structure s1: Moses Antwort nennt zwei Zwecke nebeneinander ([[EXO.20.20]]); der eine war als Folge des anderen dargestellt.",
+   "structure s1, Leitwort: Verb und Nomen sind nicht «dasselbe Wort», sondern vom selben Wortstamm."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Zittern – Bitte – Antwort – Ferne und Nähe",
+       "range": "EXO.20.18-EXO.20.21",
+       "elements": [
+        {
+         "label": "Donner, Blitze, Hornschall, rauchender Berg: Das Volk zittert und bleibt fern",
+         "ref": "EXO.20.18",
+         "role": "Anlass"
+        },
+        {
+         "label": "Volk: «Rede du mit uns» – nicht Gott, «sonst sterben wir»",
+         "ref": "EXO.20.19",
+         "role": "Bitte"
+        },
+        {
+         "label": "Mose: «Fürchtet euch nicht!» Gott stellt euch auf die Probe, damit ihr nicht sündigt",
+         "ref": "EXO.20.20",
+         "role": "Antwort"
+        },
+        {
+         "label": "Das Volk fern, Mose nah bei Gott",
+         "ref": "EXO.20.21",
+         "role": "Ausgang",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Volk",
+          "to": "FIG-MOSE",
+          "refs": [
+           "EXO.20.19"
+          ]
+         },
+         {
+          "who": "FIG-MOSE",
+          "to": "Volk",
+          "refs": [
+           "EXO.20.20"
+          ]
+         },
+         {
+          "who": "Erzähler",
+          "to": "Leser",
+          "refs": [
+           "EXO.20.18",
+           "EXO.20.21"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "in der Ferne stehen",
+          "refs": [
+           "EXO.20.18",
+           "EXO.20.21"
+          ],
+          "role": "rahmt den Abschnitt"
+         },
+         {
+          "word": "fürchten, Furcht",
+          "refs": [
+           "EXO.20.20"
+          ],
+          "role": "im Hebräischen dasselbe Wort: sich nicht fürchten und doch Gott fürchten"
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Volk ↔ Mose",
+       "range": "EXO.20.21",
+       "elements": [
+        {
+         "label": "Das Volk bleibt in der Ferne stehen",
+         "ref": "EXO.20.21",
+         "role": "Volk"
+        },
+        {
+         "label": "Mose nähert sich dem Wolkendunkel, in dem Gott ist",
+         "ref": "EXO.20.21",
+         "role": "Mose"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

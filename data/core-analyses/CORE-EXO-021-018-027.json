@@ -1,0 +1,446 @@
+{
+ "id": "CORE-EXO-021-018-027",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.21.18-EXO.21.27",
+ "target": "TU-EXO-021-018-027",
+ "core_de": "Wer einen anderen verletzt, muss für Ausfall und Heilung aufkommen; wird im Streit eine schwangere Frau gestossen und entsteht ein Schaden, gilt Leben um Leben, Auge um Auge; ein Sklave, dem sein Herr ein Auge zerstört oder einen Zahn ausschlägt, kommt frei.",
+ "gist_de": "Wer einen anderen verletzt, muss dafür aufkommen, je nach Fall mit Zahlung oder «Auge um Auge»; ein Sklave, der Auge oder Zahn verliert, kommt frei.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "Vier Fälle von Körperverletzung",
+    "range": "EXO.21.18-EXO.21.27",
+    "elements": [
+     {
+      "label": "Verletzung im Streit: steht der andere wieder auf → straffrei, aber Ausfall und Heilung zahlen",
+      "ref": "EXO.21.18-EXO.21.19",
+      "role": "Fall 1"
+     },
+     {
+      "label": "Sklave oder Sklavin mit dem Stock geschlagen",
+      "ref": "EXO.21.20-EXO.21.21",
+      "role": "Fall 2",
+      "child": "s2"
+     },
+     {
+      "label": "Schwangere Frau im Streit gestossen",
+      "ref": "EXO.21.22-EXO.21.25",
+      "role": "Fall 3",
+      "child": "s3"
+     },
+     {
+      "label": "Auge oder Zahn eines Sklaven oder einer Sklavin → Freilassung",
+      "ref": "EXO.21.26-EXO.21.27",
+      "role": "Fall 4"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.21.18-EXO.21.27"
+       ],
+       "note": "Mose soll es den Israeliten vorlegen ([[EXO.21.1]])."
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Rechtsvorschrift",
+       "ref": "EXO.21.18-EXO.21.27"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Stirbt sofort oder überlebt",
+    "range": "EXO.21.20-EXO.21.21",
+    "elements": [
+     {
+      "label": "Stirbt unter der Hand des Herrn → muss gerächt werden",
+      "ref": "EXO.21.20",
+      "role": "Zweig 1"
+     },
+     {
+      "label": "Bleibt einen Tag oder zwei am Leben → nicht gerächt; denn er ist sein Silber",
+      "ref": "EXO.21.21",
+      "role": "Zweig 2"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Schaden oder nicht",
+    "range": "EXO.21.22-EXO.21.25",
+    "elements": [
+     {
+      "label": "Kinder kommen vorzeitig zur Welt, kein Schaden → Busse, die der Mann der Frau dem Schuldigen auferlegt, vor Schiedsrichtern",
+      "ref": "EXO.21.22",
+      "role": "Zweig 1"
+     },
+     {
+      "label": "Schaden → Gleiches um Gleiches",
+      "ref": "EXO.21.23-EXO.21.25",
+      "role": "Zweig 2",
+      "child": "s4"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "EXO.21.22-EXO.21.23",
+       "note": "Ob die Kinder leben und wen der «Schaden» meint, sagt der Text nicht (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "series",
+    "subtype": "Gleiches um Gleiches",
+    "range": "EXO.21.23-EXO.21.25",
+    "elements": [
+     {
+      "label": "Leben um Leben",
+      "ref": "EXO.21.23",
+      "role": "Glied"
+     },
+     {
+      "label": "Auge um Auge",
+      "ref": "EXO.21.24",
+      "role": "Glied"
+     },
+     {
+      "label": "Zahn um Zahn",
+      "ref": "EXO.21.24",
+      "role": "Glied"
+     },
+     {
+      "label": "Hand um Hand",
+      "ref": "EXO.21.24",
+      "role": "Glied"
+     },
+     {
+      "label": "Fuss um Fuss",
+      "ref": "EXO.21.24",
+      "role": "Glied"
+     },
+     {
+      "label": "Brandmal um Brandmal",
+      "ref": "EXO.21.25",
+      "role": "Glied"
+     },
+     {
+      "label": "Wunde um Wunde",
+      "ref": "EXO.21.25",
+      "role": "Glied"
+     },
+     {
+      "label": "Strieme um Strieme",
+      "ref": "EXO.21.25",
+      "role": "Glied"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "MAT.5.38",
+       "note": "Zitiert «Auge um Auge, Zahn um Zahn»."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.21.18-EXO.21.21",
+   "text_de": "Wer einen anderen im Streit verletzt, muss für die Zeit des Ausfalls zahlen und für die Heilung sorgen; stirbt ein Sklave unter den Schlägen des Herrn, muss das gerächt werden, überlebt er einen Tag oder zwei, nicht.",
+   "reason_de": "Erste zwei Fälle (Kriterium 1).",
+   "keywords": [
+    "für die Zeit des Ausfalls zahlen",
+    "für die Heilung sorgen",
+    "muss das gerächt werden",
+    "er ist sein Silber"
+   ]
+  },
+  {
+   "reference": "EXO.21.22-EXO.21.25",
+   "text_de": "Stossen raufende Männer eine schwangere Frau, zahlt der Schuldige eine Busse, wenn kein Schaden entsteht; entsteht ein Schaden, gilt Leben um Leben, Auge um Auge.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1) und ist der Erkennungsmoment (Kriterium 4).",
+   "keywords": [
+    "eine schwangere Frau stossen",
+    "eine Busse zahlen",
+    "Leben um Leben",
+    "Auge um Auge, Zahn um Zahn"
+   ]
+  },
+  {
+   "reference": "EXO.21.26-EXO.21.27",
+   "text_de": "Wer seinem Sklaven oder seiner Sklavin ein Auge zerstört oder einen Zahn ausschlägt, muss ihn oder sie freilassen.",
+   "reason_de": "Ausgang der Reihe (Kriterium 3): Auge und Zahn kehren wieder.",
+   "keywords": [
+    "als freien Menschen ziehen lassen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-ROLLE-SKLAVE"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.21.18-EXO.21.27",
+   "fingerprint": "9ca8a8c953347f5b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle vier Fälle mit ihren Zweigen und alle Glieder von «Leben um Leben» bis «Strieme um Strieme» vorhanden.",
+  "changes_de": [
+   "core_de: «entsteht einer schwangeren Frau … ein Schaden» legte fest, wen der Schaden trifft; der Text lässt es offen ([[EXO.21.22-EXO.21.23]]).",
+   "Moment 1: «Heilung bezahlen» → «für die Heilung sorgen», wie im Text.",
+   "structure s3: «die der Mann der Frau auferlegt» war missverständlich; der Schuldige als Empfänger und die vorzeitige Geburt ergänzt.",
+   "Zusammenfassung (Züritüütsch): Wortlaut des Lesetexts («handgriiflich wärded»)."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Wer einen anderen verletzt, muss für Ausfall und Heilung aufkommen; entsteht einer schwangeren Frau, die im Streit gestossen wird, ein Schaden, gilt Leben um Leben, Auge um Auge; ein Sklave, dem sein Herr ein Auge zerstört oder einen Zahn ausschlägt, kommt frei.",
+    "moments": [
+     {
+      "reference": "EXO.21.18-EXO.21.21",
+      "text_de": "Wer einen anderen im Streit verletzt, muss Ausfall und Heilung bezahlen; stirbt ein Sklave unter den Schlägen des Herrn, muss das gerächt werden, überlebt er einen Tag oder zwei, nicht.",
+      "reason_de": "Erste zwei Fälle (Kriterium 1).",
+      "keywords": [
+       "für die Zeit des Ausfalls zahlen",
+       "für die Heilung sorgen",
+       "muss das gerächt werden",
+       "er ist sein Silber"
+      ]
+     },
+     {
+      "reference": "EXO.21.22-EXO.21.25",
+      "text_de": "Stossen raufende Männer eine schwangere Frau, zahlt der Schuldige eine Busse, wenn kein Schaden entsteht; entsteht ein Schaden, gilt Leben um Leben, Auge um Auge.",
+      "reason_de": "Trägt die Kernaussage (Kriterium 1) und ist der Erkennungsmoment (Kriterium 4).",
+      "keywords": [
+       "eine schwangere Frau stossen",
+       "eine Busse zahlen",
+       "Leben um Leben",
+       "Auge um Auge, Zahn um Zahn"
+      ]
+     },
+     {
+      "reference": "EXO.21.26-EXO.21.27",
+      "text_de": "Wer seinem Sklaven oder seiner Sklavin ein Auge zerstört oder einen Zahn ausschlägt, muss ihn oder sie freilassen.",
+      "reason_de": "Ausgang der Reihe (Kriterium 3): Auge und Zahn kehren wieder.",
+      "keywords": [
+       "als freien Menschen ziehen lassen"
+      ]
+     }
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "series",
+       "subtype": "Vier Fälle von Körperverletzung",
+       "range": "EXO.21.18-EXO.21.27",
+       "elements": [
+        {
+         "label": "Verletzung im Streit: steht der andere wieder auf → straffrei, aber Ausfall und Heilung zahlen",
+         "ref": "EXO.21.18-EXO.21.19",
+         "role": "Fall 1"
+        },
+        {
+         "label": "Sklave oder Sklavin mit dem Stock geschlagen",
+         "ref": "EXO.21.20-EXO.21.21",
+         "role": "Fall 2",
+         "child": "s2"
+        },
+        {
+         "label": "Schwangere Frau im Streit gestossen",
+         "ref": "EXO.21.22-EXO.21.25",
+         "role": "Fall 3",
+         "child": "s3"
+        },
+        {
+         "label": "Auge oder Zahn eines Sklaven oder einer Sklavin → Freilassung",
+         "ref": "EXO.21.26-EXO.21.27",
+         "role": "Fall 4"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-MOSE",
+          "refs": [
+           "EXO.21.18-EXO.21.27"
+          ],
+          "note": "Mose soll es den Israeliten vorlegen ([[EXO.21.1]])."
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Rechtsvorschrift",
+          "ref": "EXO.21.18-EXO.21.27"
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "condition",
+       "subtype": "Stirbt sofort oder überlebt",
+       "range": "EXO.21.20-EXO.21.21",
+       "elements": [
+        {
+         "label": "Stirbt unter der Hand des Herrn → muss gerächt werden",
+         "ref": "EXO.21.20",
+         "role": "Zweig 1"
+        },
+        {
+         "label": "Bleibt einen Tag oder zwei am Leben → nicht gerächt; denn er ist sein Silber",
+         "ref": "EXO.21.21",
+         "role": "Zweig 2"
+        }
+       ],
+       "visual": "switch",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "condition",
+       "subtype": "Schaden oder nicht",
+       "range": "EXO.21.22-EXO.21.25",
+       "elements": [
+        {
+         "label": "Kein Schaden → Busse, die der Mann der Frau auferlegt, vor Schiedsrichtern",
+         "ref": "EXO.21.22",
+         "role": "Zweig 1"
+        },
+        {
+         "label": "Schaden → Gleiches um Gleiches",
+         "ref": "EXO.21.23-EXO.21.25",
+         "role": "Zweig 2",
+         "child": "s4"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "EXO.21.22-EXO.21.23",
+          "note": "Ob die Kinder leben und wen der «Schaden» meint, sagt der Text nicht (Entscheid beim Vers)."
+         }
+        ]
+       },
+       "visual": "switch",
+       "basis": "text"
+      },
+      {
+       "id": "s4",
+       "pattern": "series",
+       "subtype": "Gleiches um Gleiches",
+       "range": "EXO.21.23-EXO.21.25",
+       "elements": [
+        {
+         "label": "Leben um Leben",
+         "ref": "EXO.21.23",
+         "role": "Glied"
+        },
+        {
+         "label": "Auge um Auge",
+         "ref": "EXO.21.24",
+         "role": "Glied"
+        },
+        {
+         "label": "Zahn um Zahn",
+         "ref": "EXO.21.24",
+         "role": "Glied"
+        },
+        {
+         "label": "Hand um Hand",
+         "ref": "EXO.21.24",
+         "role": "Glied"
+        },
+        {
+         "label": "Fuss um Fuss",
+         "ref": "EXO.21.24",
+         "role": "Glied"
+        },
+        {
+         "label": "Brandmal um Brandmal",
+         "ref": "EXO.21.25",
+         "role": "Glied"
+        },
+        {
+         "label": "Wunde um Wunde",
+         "ref": "EXO.21.25",
+         "role": "Glied"
+        },
+        {
+         "label": "Strieme um Strieme",
+         "ref": "EXO.21.25",
+         "role": "Glied"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "ref": "MAT.5.38",
+          "note": "Zitiert «Auge um Auge, Zahn um Zahn»."
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

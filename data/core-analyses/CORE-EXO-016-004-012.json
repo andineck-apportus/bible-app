@@ -1,0 +1,238 @@
+{
+ "id": "CORE-EXO-016-004-012",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.16.4-EXO.16.12",
+ "target": "TU-EXO-016-004-012",
+ "core_de": "JHWH hat das Murren gehört und kündigt Fleisch am Abend und Brot vom Himmel am Morgen an; am täglichen Sammeln will er das Volk auf die Probe stellen, und die Israeliten sollen erkennen, dass er JHWH ist, ihr Gott. Mose sagt ihnen, dass ihr Murren sich gegen JHWH richtet, und seine Herrlichkeit erscheint in der Wolke.",
+ "gist_de": "JHWH hat das Murren gehört: Er kündigt Fleisch am Abend und Brot am Morgen an, damit die Israeliten erkennen, dass er ihr Gott ist.",
+ "mode": "speech",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Rede folgt auf Rede",
+    "range": "EXO.16.4-EXO.16.12",
+    "elements": [
+     {
+      "label": "JHWH zu Mose: Brot vom Himmel, Tag für Tag, am sechsten Tag das Doppelte",
+      "ref": "EXO.16.4-EXO.16.5",
+      "role": "Ankündigung",
+      "child": "s2"
+     },
+     {
+      "label": "Mose und Aaron zu den Israeliten: Am Abend werdet ihr erkennen, am Morgen die Herrlichkeit JHWHs sehen",
+      "ref": "EXO.16.6-EXO.16.7",
+      "role": "Weitergabe"
+     },
+     {
+      "label": "Mose: Euer Murren richtet sich gegen JHWH, nicht gegen uns",
+      "ref": "EXO.16.8",
+      "role": "Deutung des Murrens"
+     },
+     {
+      "label": "Aaron ruft die Gemeinschaft vor JHWH",
+      "ref": "EXO.16.9",
+      "role": "Aufruf"
+     },
+     {
+      "label": "Die Herrlichkeit JHWHs erscheint in der Wolke",
+      "ref": "EXO.16.10",
+      "role": "Erscheinung"
+     },
+     {
+      "label": "JHWH: Ich habe das Murren gehört; Fleisch und Brot",
+      "ref": "EXO.16.11-EXO.16.12",
+      "role": "Zusage",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.16.4-EXO.16.5",
+        "EXO.16.11-EXO.16.12"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "EXO.16.6-EXO.16.8"
+       ],
+       "note": "16,6–7 zusammen mit Aaron."
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-AARON",
+       "refs": [
+        "EXO.16.9"
+       ]
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.16.10"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "EXO.16.4-EXO.16.12",
+       "note": "Fleisch und Brot sind angekündigt; sie kommen in [[EXO.16.13-EXO.16.15]]."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "murren",
+       "refs": [
+        "EXO.16.2",
+        "EXO.16.7",
+        "EXO.16.8",
+        "EXO.16.9",
+        "EXO.16.12"
+       ],
+       "role": "JHWH hört das Murren und antwortet darauf"
+      },
+      {
+       "word": "erkennen",
+       "refs": [
+        "EXO.16.6",
+        "EXO.16.12"
+       ],
+       "role": "Ziel: Israel erkennt JHWH"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "JHN.6.31",
+       "note": "Dort nehmen die Leute das Brot vom Himmel auf."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Sammeln und Probe",
+    "range": "EXO.16.4-EXO.16.5",
+    "elements": [
+     {
+      "label": "Tag für Tag sammeln, was das Volk braucht",
+      "ref": "EXO.16.4",
+      "role": "Auftrag"
+     },
+     {
+      "label": "JHWH stellt es auf die Probe, ob es nach seiner Weisung lebt oder nicht",
+      "ref": "EXO.16.4",
+      "role": "Zweck"
+     },
+     {
+      "label": "Am sechsten Tag doppelt so viel",
+      "ref": "EXO.16.5",
+      "role": "Ausnahme"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "parallel",
+    "subtype": "Abend ↔ Morgen",
+    "range": "EXO.16.12",
+    "elements": [
+     {
+      "label": "In der Abenddämmerung: Fleisch",
+      "ref": "EXO.16.12",
+      "role": "Abend"
+     },
+     {
+      "label": "Am Morgen: Brot, bis ihr satt seid",
+      "ref": "EXO.16.12",
+      "role": "Morgen"
+     },
+     {
+      "label": "Und ihr werdet erkennen, dass ich JHWH bin, euer Gott",
+      "ref": "EXO.16.12",
+      "role": "Ziel"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.16.4-EXO.16.5",
+   "text_de": "JHWH lässt Brot vom Himmel regnen; das Volk soll Tag für Tag sammeln, was es braucht, am sechsten Tag das Doppelte; damit stellt er es auf die Probe.",
+   "reason_de": "Trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "Brot vom Himmel regnen",
+    "auf die Probe stelle",
+    "am sechsten Tag",
+    "doppelt so viel"
+   ]
+  },
+  {
+   "reference": "EXO.16.6-EXO.16.8",
+   "text_de": "Mose und Aaron: Am Abend werdet ihr erkennen, am Morgen die Herrlichkeit JHWHs sehen; euer Murren richtet sich gegen JHWH.",
+   "reason_de": "Deutung des Murrens (Kriterien 1 und 2).",
+   "keywords": [
+    "werdet ihr die Herrlichkeit JHWHs sehen",
+    "Nicht gegen uns richtet sich euer Murren sondern gegen JHWH"
+   ]
+  },
+  {
+   "reference": "EXO.16.9-EXO.16.12",
+   "text_de": "Während Aaron redet, erscheint die Herrlichkeit JHWHs in der Wolke; JHWH sagt Fleisch und Brot zu, damit sie erkennen, dass er ihr Gott ist.",
+   "reason_de": "Höhepunkt und Ziel (Kriterien 2 und 3).",
+   "keywords": [
+    "die Herrlichkeit JHWHs erschien in der Wolke",
+    "In der Abenddämmerung werdet ihr Fleisch essen",
+    "dass ich JHWH bin euer Gott"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die doppelte Frage «was sind wir» (16,7.8) – Wiederholung"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-AARON",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE",
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.16.4-EXO.16.12",
+   "fingerprint": "6dd3f75f11b97a3f"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "id": "CORE-EXO-021-028-036",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.21.28-EXO.21.36",
+ "target": "TU-EXO-021-028-036",
+ "core_de": "Tötet ein Rind einen Menschen, muss es gesteinigt werden; sein Besitzer bleibt straffrei, ausser er war gewarnt und hat es nicht beaufsichtigt. Wer eine Grube offen lässt oder ein bekannt stössiges Rind nicht beaufsichtigt, muss das getötete Tier ersetzen.",
+ "gist_de": "Ein Rind, das einen Menschen tötet, muss gesteinigt werden; der Besitzer haftet, wenn er gewarnt war, und wer eine Grube offen lässt, ersetzt das Tier.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "Drei Fälle von Haftung",
+    "range": "EXO.21.28-EXO.21.36",
+    "elements": [
+     {
+      "label": "Rind tötet einen Menschen",
+      "ref": "EXO.21.28-EXO.21.32",
+      "role": "Fall 1",
+      "child": "s2"
+     },
+     {
+      "label": "Offene Grube: Rind oder Esel fällt hinein → Besitzer der Grube ersetzt, das tote Tier gehört ihm",
+      "ref": "EXO.21.33-EXO.21.34",
+      "role": "Fall 2"
+     },
+     {
+      "label": "Rind tötet das Rind eines anderen",
+      "ref": "EXO.21.35-EXO.21.36",
+      "role": "Fall 3",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.21.28-EXO.21.36"
+       ],
+       "note": "Mose soll es den Israeliten vorlegen ([[EXO.21.1]])."
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Rechtsvorschrift",
+       "ref": "EXO.21.28-EXO.21.36"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Rind tötet einen Menschen",
+    "range": "EXO.21.28-EXO.21.32",
+    "elements": [
+     {
+      "label": "Grundfall → Rind steinigen, Fleisch nicht essen, Besitzer straffrei",
+      "ref": "EXO.21.28",
+      "role": "Regel"
+     },
+     {
+      "label": "Schon früher stössig, Besitzer gewarnt, nicht beaufsichtigt → Rind steinigen, Besitzer töten",
+      "ref": "EXO.21.29",
+      "role": "Unterfall"
+     },
+     {
+      "label": "Lösegeld auferlegt → er zahlt alles als Preis für sein Leben",
+      "ref": "EXO.21.30",
+      "role": "Unterfall"
+     },
+     {
+      "label": "Sohn oder Tochter gestossen → gleiches Recht",
+      "ref": "EXO.21.31",
+      "role": "Unterfall"
+     },
+     {
+      "label": "Sklave oder Sklavin gestossen → dreissig Schekel Silber an den Herrn, Rind steinigen",
+      "ref": "EXO.21.32",
+      "role": "Unterfall"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Rind tötet Rind",
+    "range": "EXO.21.35-EXO.21.36",
+    "elements": [
+     {
+      "label": "Nicht bekannt → das lebende verkaufen, Silber und totes Rind teilen",
+      "ref": "EXO.21.35",
+      "role": "Zweig 1"
+     },
+     {
+      "label": "Als stössig bekannt, nicht beaufsichtigt → Rind um Rind ersetzen, das tote gehört ihm",
+      "ref": "EXO.21.36",
+      "role": "Zweig 2"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.21.28-EXO.21.32",
+   "text_de": "Ein Rind, das einen Menschen tötet, muss gesteinigt werden; war es schon früher stössig und der Besitzer gewarnt, muss auch er sterben oder das auferlegte Lösegeld zahlen; für einen Sklaven sind dreissig Schekel zu geben.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): der Hauptfall mit allen Zweigen.",
+   "keywords": [
+    "muss das Rind gesteinigt werden",
+    "schon früher stössig",
+    "ein Lösegeld auferlegt",
+    "dreissig Schekel Silber"
+   ]
+  },
+  {
+   "reference": "EXO.21.33-EXO.21.34",
+   "text_de": "Fällt ein Rind oder ein Esel in eine offene Grube, muss der Besitzer der Grube es ersetzen, und das tote Tier gehört ihm.",
+   "reason_de": "Zweiter Fall (Kriterium 1).",
+   "keywords": [
+    "eine Grube gräbt und sie nicht zudeckt",
+    "der Besitzer der Grube es ersetzen"
+   ]
+  },
+  {
+   "reference": "EXO.21.35-EXO.21.36",
+   "text_de": "Stösst ein Rind das eines anderen tot, teilen beide; war es als stössig bekannt, muss der Besitzer Rind um Rind ersetzen.",
+   "reason_de": "Ausgang (Kriterium 3): dieselbe Unterscheidung wie am Anfang.",
+   "keywords": [
+    "das lebende Rind verkaufen",
+    "Rind um Rind ersetzen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-ROLLE-SKLAVE"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.21.28-EXO.21.36",
+   "fingerprint": "37d4c51dacffd114"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle drei Fälle mit ihren Zweigen vorhanden (Mensch, Sohn oder Tochter, Sklave oder Sklavin, Grube, Rind gegen Rind); wer wem zahlt und wem das tote Tier gehört, stimmt.",
+  "changes_de": []
+ }
+}

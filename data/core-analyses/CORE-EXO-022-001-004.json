@@ -1,0 +1,155 @@
+{
+ "id": "CORE-EXO-022-001-004",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.22.1-EXO.22.4",
+ "target": "TU-EXO-022-001-004",
+ "core_de": "Wer ein Rind oder ein Schaf stiehlt, muss es mehrfach ersetzen, doppelt, wenn das Tier noch lebt; hat er nichts, wird er verkauft. Wird ein Dieb beim Einbruch erschlagen, entsteht keine Blutschuld, nach Sonnenaufgang aber doch.",
+ "gist_de": "Ein Dieb muss mehrfach ersetzen, was er gestohlen hat; wer ihn nach Sonnenaufgang erschlägt, lädt Blutschuld auf sich.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "condition",
+    "subtype": "Diebstahl von Vieh",
+    "range": "EXO.22.1-EXO.22.4",
+    "elements": [
+     {
+      "label": "Geschlachtet oder verkauft → ein Rind mit fünf Rindern, ein Schaf mit vier Schafen ersetzen",
+      "ref": "EXO.22.1",
+      "role": "Fall"
+     },
+     {
+      "label": "Beim Einbruch ertappt und erschlagen",
+      "ref": "EXO.22.2-EXO.22.3",
+      "role": "Zwischenfall",
+      "child": "s2"
+     },
+     {
+      "label": "Er hat nichts → er wird für das Gestohlene verkauft",
+      "ref": "EXO.22.3",
+      "role": "Unterfall"
+     },
+     {
+      "label": "Noch lebend bei ihm gefunden → doppelt ersetzen",
+      "ref": "EXO.22.4",
+      "role": "Fall"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.22.1-EXO.22.4"
+       ],
+       "note": "Mose soll es den Israeliten vorlegen ([[EXO.21.1]])."
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Rechtsvorschrift",
+       "ref": "EXO.22.1-EXO.22.4"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "EXO.22.3",
+       "note": "Dass der Dieb Ersatz leisten muss, ergibt sich aus dem Zusammenhang; der hebräische Text sagt nur «er» (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Vor und nach Sonnenaufgang",
+    "range": "EXO.22.2-EXO.22.3",
+    "elements": [
+     {
+      "label": "Beim Einbruch erschlagen → keine Blutschuld",
+      "ref": "EXO.22.2",
+      "role": "Zweig 1"
+     },
+     {
+      "label": "Die Sonne ist schon aufgegangen → Blutschuld",
+      "ref": "EXO.22.3",
+      "role": "Zweig 2"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.22.1",
+   "text_de": "Wer ein Rind oder ein Schaf stiehlt und schlachtet oder verkauft, ersetzt das Rind mit fünf Rindern, das Schaf mit vier Schafen.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "mit fünf Rindern",
+    "mit vier Schafen"
+   ]
+  },
+  {
+   "reference": "EXO.22.2-EXO.22.3",
+   "text_de": "Wird der Dieb beim Einbruch erschlagen, entsteht keine Blutschuld, nach Sonnenaufgang aber doch; hat er nichts, muss er für das Gestohlene verkauft werden.",
+   "reason_de": "Unterscheidung mit beiden Zweigen (Kriterium 3).",
+   "keywords": [
+    "beim Einbruch ertappt",
+    "keine Blutschuld",
+    "für das Gestohlene verkauft werden"
+   ]
+  },
+  {
+   "reference": "EXO.22.4",
+   "text_de": "Wird das Tier noch lebend bei ihm gefunden, muss er es doppelt ersetzen.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): der mildere Fall.",
+   "keywords": [
+    "noch lebend in seiner Hand",
+    "doppelt ersetzen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-ROLLE-DIEB"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.22.1-EXO.22.4",
+   "fingerprint": "4b4df9728808542b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle Fälle des Diebstahls mit dem jeweiligen Ersatz und beide Zweige beim Einbruch vorhanden; dass der Dieb Ersatz leistet, ist als Deutung vermerkt.",
+  "changes_de": [
+   "Zusammenfassung (Züritüütsch): Partizip «verchauft» → «verkauft»."
+  ]
+ }
+}
