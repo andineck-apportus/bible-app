@@ -11,7 +11,7 @@ Sagt Andi «weiter übersetzen», macht die angesprochene Sitzung Folgendes, ohn
 2. **Abgebrochenes zuerst:** Ist ein Auftrag reserviert, aber keine Sitzung arbeitet mehr daran, wird er in einer neuen Sitzung ab seinem Zweig (`uebersetzung/…`) fortgesetzt. Im Zweifel nachsehen, ob die Sitzung noch läuft; nie zwei Sitzungen am selben Auftrag.
 3. **Auffüllen bis zwei Sitzungen laufen,** eine im Alten und eine im Neuen Testament: `python3 scripts/auftrag.py naechste --reservieren`. Der Befehl wählt die nächsten offenen Kapitel in Bibelreihenfolge, legt je Auftrag den Zweig auf GitHub an und gibt den Starttext aus. Läuft schon eine Sitzung, nur das andere Testament holen (`--at 0` oder `--nt 0`).
 4. **Je Auftrag eine eigene Sitzung starten,** mit eigenem Arbeitsordner und genau dem ausgegebenen Starttext. Die Sitzung holt damit zuerst den Stand ihres Zweigs, weil der neue Ordner von einem älteren `main` stammen kann. Lässt die App keinen direkten Start zu, die Sitzung als Karte vorschlagen; Andi startet sie mit einem Klick.
-5. Kurz melden, welche Aufträge laufen und was danach noch offen ist.
+5. Kurz melden, welche Aufträge laufen und was danach noch offen ist. Sind `ACT.1-ACT.28` und `GEN.1-GEN.27` fertig, dabei einmal an Englisch erinnern ([ENGLISCH.md](ENGLISCH.md)).
 
 Varianten: «weiter übersetzen, drei Sitzungen» (`--nt 2`), «weiter übersetzen mit Römer» (`start ROM.1-ROM.16`, vorher den Zweig reservieren).
 
