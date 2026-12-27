@@ -10,7 +10,22 @@ Rollen: **Bearbeitende Instanz**; **Weitere Instanz (prüft)**; **Werkzeug (fest
 
 Nur Quellen verwenden, deren Recht geklärt ist, und den Urtext nachvollziehbar übernehmen.
 
-### Fassung 1.1 – gültig ab 2026-10-13 (aktuell)
+### Fassung 1.2 – gültig ab 2026-12-27 (aktuell)
+
+*Änderung:* Geregelt, was geschieht, wenn eine Quelle erst nach der Übersetzung dazukommt.
+
+1. **Quelle finden** (Bearbeitende Instanz): Editionen, Handschriften, Übersetzungen und Hilfsmittel für den Abschnitt suchen; Fassung, Fundort und Nutzungsbedingungen festhalten.
+2. **Recht prüfen** (Bearbeitende Instanz): Nutzungsrecht bestimmen: gemeinfrei, CC0, CC BY, CC BY-SA in den freien Kern; nicht kommerzielle Quellen nur in die Studienschicht; geschützte Quellen nur nennen.
+3. **Katalog abgleichen** (Werkzeug (feste Prüfung)): Der Validator prüft, dass jede Herkunftsadresse im Katalog steht und verwendete Quellen auf vorhandene Dateien zeigen. Prüft: Herkunft im Katalog, Schichten nicht vermischt. Zurück zu «Recht prüfen», wenn Herkunft fehlt oder Schicht falsch.
+4. **Urtext übernehmen** (Bearbeitende Instanz): Edition und Datenversion festlegen, Originaldatei mit Prüfsumme nachweisen, Wörter (Token) mit Morphologie übernehmen.
+5. **Vollständigkeit prüfen** (Werkzeug (feste Prüfung)): Versumfang, Verszählung und Wort-IDs gegen die Edition prüfen. Prüft: alle Verse vorhanden, Zählung nach Versifikation. Zurück zu «Urtext übernehmen», wenn Lücke oder Zählfehler.
+6. **Anfragen** (Herausgeber): Bei Quellen mit unklarem Recht fragt der Herausgeber beim Rechteinhaber an; Anfrage und Antwort werden protokolliert.
+7. **Bei übersetzten Abschnitten nachtragen** (Bearbeitende Instanz): Kommt eine Quelle dazu, nachdem ein Abschnitt übersetzt ist, wird er nur dort neu geprüft, wo die Quelle etwas anderes bietet. Ändert sich der Text, entsteht eine neue Fassung; sonst wird nur festgehalten, dass die Quelle beigezogen ist.
+
+*Weiter, wenn:* Quelle im Katalog, Recht geklärt, Text vollständig und geprüft; betroffene Abschnitte bekannt.
+*Ausführlich:* LIZENZEN.md, docs/QUELLEN.md, docs/ANFRAGEN.md, docs/QUELLEN-NACHTRAGEN.md
+
+### Fassung 1.1 – gültig ab 2026-10-13
 
 *Änderung:* Quellenkatalog mit Abgleich im Validator; Anfragen an Rechteinhaber protokolliert.
 
@@ -58,7 +73,23 @@ Zeigen, wo alte Handschriften voneinander abweichen, mit Zeugen, ohne zu entsche
 
 Eine eigene, nachvollziehbare Übersetzung aus dem Urtext: treu, verständlich, mit offengelegten Entscheiden.
 
-### Fassung 1.2 – gültig ab 2026-10-24 (aktuell)
+### Fassung 1.3 – gültig ab 2026-12-27 (aktuell)
+
+*Änderung:* Jede Fassung nennt Regelstand, beigezogene Quellen und Datum; frühere veröffentlichte Fassungen bleiben im Archiv.
+
+1. **Übersetzen** (Bearbeitende Instanz): Aus dem Urtext (Griechisch, Hebräisch) übersetzen, wörtlich orientiert in verständlichem Deutsch; Grundentscheide des Buchs einhalten (Schlüsselwörter, Erzählzeit).
+2. **Wörter zuordnen** (Bearbeitende Instanz): Jedes deutsche Wort den Wörtern des Urtexts zuordnen (Wortzuordnung).
+3. **Entscheide festhalten** (Bearbeitende Instanz): Wo die Übersetzung glättet, deutet oder einer Tradition folgt, Entscheid mit Begründung und Alternative festhalten. Wirkt eine wörtliche Wendung heute gegen ihren Sinn, gibt der Lesetext den Sinn wieder; die wörtliche Fassung steht als Alternative.
+4. **Inhalt prüfen** (Weitere Instanz (prüft)): Eine weitere Instanz prüft gegen den Urtext: Bedeutung, Zeitform, Satzart, Handelnde, Wer-zu-wem. Prüft: treu zum Urtext, nichts ergänzt, nichts weggelassen. Zurück zu «Übersetzen», wenn Abweichung vom Urtext.
+5. **Sprache prüfen** (Weitere Instanz (prüft)): Eine weitere Instanz prüft Grammatik, Schweizer Rechtschreibung, heutigen Ausdruck und Lesefluss; geglättet wird nur, soweit Bedeutung, Zeitform, Satzart und Wortzuordnung erhalten bleiben. Prüft: Grammatik und Rechtschreibung, keine steifen oder wörtlich übertragenen Wendungen. Zurück zu «Übersetzen», wenn sprachlicher Mangel.
+6. **Validator** (Werkzeug (feste Prüfung)): Wortzuordnung, Verse und Verweise prüfen. Prüft: jedes Wort zugeordnet, Verse vollständig.
+7. **Fassung kennzeichnen** (Werkzeug (feste Prüfung)): Regelstand, beigezogene Quellen und Grund der Änderung zur Fassung schreiben; die bisherige veröffentlichte Fassung kommt unverändert ins Archiv. Prüft: Regelstand und Quellen genannt, jede veröffentlichte Fassung wiederherstellbar.
+
+*Weiter, wenn:* Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig, Fassung gekennzeichnet.
+*Stand:* Stand Entwurf: Eine fachliche Prüfung durch Personen ist vorgesehen und wird erst eingetragen, wenn sie stattgefunden hat.
+*Ausführlich:* docs/ENTSCHEIDUNGEN.md, docs/VERSIONIERUNG.md
+
+### Fassung 1.2 – gültig ab 2026-10-24
 
 *Änderung:* Wendungen, die heute gegen ihren Sinn wirken, gibt der Lesetext dem Sinn nach wieder; die wörtliche Fassung bleibt als Alternative (z. B. Mt 5,37).
 
@@ -556,7 +587,20 @@ Dieselbe Stelle auf verschiedene Arten lesen: zur Ruhe kommen, entdecken, verste
 
 Jeder Stand ist geprüft, versioniert und nachvollziehbar.
 
-### Fassung 3.0 – gültig ab 2026-12-26 (aktuell)
+### Fassung 3.1 – gültig ab 2026-12-27 (aktuell)
+
+*Änderung:* Neue Fassungen von Übersetzungen erhalten beim Veröffentlichen ihr Datum; veröffentlichte Fassungen dürfen nicht verschwinden.
+
+1. **Validator** (Werkzeug (feste Prüfung)): Schema, IDs, Verweise, Bibelstellen, Quellen, Gleichlauf mit dem Text, Prüfvermerke. Prüft: keine Fehler.
+2. **App-Tests** (Werkzeug (feste Prüfung)): Bau der App und automatische Tests im Browser. Prüft: alle Tests bestanden.
+3. **Vorschau und Zusammenführen** (Bearbeitende Instanz): Eine Änderung wird auf der Vorschau veröffentlicht und nach bestandenen Prüfungen in den Hauptstand geführt; fremde Änderungen bleiben erhalten. Neue Fassungen von Übersetzungen erhalten davor das Datum des Tages.
+4. **Veröffentlichen** (Werkzeug (feste Prüfung)): Jeder Stand des Hauptzweigs wird gebaut, geprüft und veröffentlicht; jede Änderung bleibt mit Grund in der Versionsgeschichte.
+5. **Grundsätze** (Herausgeber): Der Herausgeber entscheidet Grundsätze und offene Fragen; Entscheide stehen mit Datum in der Dokumentation.
+
+*Weiter, wenn:* Validator und Tests bestanden, alle Fassungen datiert.
+*Ausführlich:* AGENTS.md, docs/LESEFLUSS.md, docs/VERSIONIERUNG.md
+
+### Fassung 3.0 – gültig ab 2026-12-26
 
 *Änderung:* Bildwerkstatt archiviert (Entscheid Herausgeber): Zusammenführen wieder durch die bearbeitende Instanz; Änderungen gehen zuerst auf eine Vorschau.
 

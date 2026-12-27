@@ -42,6 +42,20 @@ jobs:
           python3 scripts/test_validate.py
           python3 scripts/test_versification.py
           python3 scripts/test_import.py
+          python3 scripts/test_fassungen.py
+      # Veröffentlichte Fassungen der Übersetzung dürfen weder verschwinden noch sich ändern (docs/VERSIONIERUNG.md)
+      - name: Fassungen gegen den vorigen Stand prüfen
+        env:
+          VORHER: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -n "$VORHER" ] && git fetch --depth=1 origin "$VORHER"; then
+            python3 scripts/fassungen.py pruefe --gegen "$VORHER"
+          else
+            echo "::warning::Voriger Stand nicht abrufbar, Vergleich der Fassungen ausgelassen"
+          fi
+      - name: Fassungen datiert
+        if: github.ref == 'refs/heads/main'
+        run: python3 scripts/fassungen.py pruefe --datiert
 
   app:
     runs-on: ubuntu-latest

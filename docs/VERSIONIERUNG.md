@@ -1,6 +1,6 @@
 # Fassungen, Zitieren und Ausgaben
 
-**Stand 2026-12-27: Entwurf, noch nicht umgesetzt.** Löst nach der Umsetzung die offene «Revisions-ID-Konvention» in [ENTSCHEIDUNGEN.md](ENTSCHEIDUNGEN.md) ab. Für Arbeitsabläufe gilt weiterhin [PROZESSE.md](PROZESSE.md).
+**Stand 2026-12-27: umgesetzt** mit `scripts/fassungen.py` (Archiv `data/versions/`). Löst die offene «Revisions-ID-Konvention» für Übersetzungen und Wortzuordnungen ab. Für Arbeitsabläufe gilt weiterhin [PROZESSE.md](PROZESSE.md).
 
 ## Kurz
 
@@ -51,11 +51,25 @@ Die App zeigt immer die neueste Fassung, hier jene vom 15.08.2027. Das Zitat und
 4. Datum, Grund, Regelstand und Textgrundlage gehören zu jeder Fassung.
 5. Ein Zitat ohne Datum meint die neueste Fassung.
 6. Werden Abschnitte anders eingeteilt, bleibt die alte Einteilung im Archiv; aufgelöst wird über den Vers.
-7. Vor der Umsetzung entstandene Fassungen behalten das Datum aus dem `revision_log`. Es ist das Datum der Bearbeitung und wird so gekennzeichnet.
+7. Vor der Umsetzung entstandene Fassungen stammen aus der Git-Geschichte von `main`: jeder Stand, der dort je veröffentlicht war, mit dem Tag, an dem er auf `main` kam. Das `revision_log` allein genügte nicht: 331 von 1368 veröffentlichten Ständen fehlten dort oder waren nachträglich angepasst. Regelstand und Quellen dieser Fassungen sind nicht belegt und stehen deshalb leer.
+8. Zwischenstände, die nie veröffentlicht waren, kommen nicht ins Archiv.
 
-## Was es braucht
+## Ablage
 
-- Alte Fassungen aus den Datensätzen in ein kompaktes Archiv auslagern, einschliesslich der Wortzuordnung.
-- Feld für den Regelstand; bei bestehenden Übersetzungen steht «unbekannt», wo er nicht belegt ist.
-- Ein Werkzeug, das Abschnitte mit älterem Regelstand auflistet, und eines, das zu Vers, Übersetzung und Datum die Fassung liefert.
-- Eine Prüfung, dass keine veröffentlichte Fassung verschwindet oder sich ändert.
+- Der Datensatz in `data/translations/` bzw. `data/alignments/` enthält nur die neueste Fassung und im Feld `version` deren Angaben: `date` (leer, solange nicht veröffentlicht), `process` (Regelstand), `sources` (beigezogene Quellen), `change_de` (Grund).
+- Frühere Fassungen stehen in `data/versions/<ID>.jsonl`, älteste zuerst, je als Unterschied zur nächsten. Prüfsummen binden die Kette zusammen.
+- Alle anderen Datensätze (Befunde, Zusammenfassungen, Lokalisierungen …) führen ihre früheren Werte weiterhin im `revision_log`.
+
+## Bedienung
+
+| Aufgabe | Befehl |
+|---|---|
+| Zitat auflösen | `python3 scripts/fassungen.py zeige "Mt 5,37" --datum 2026-10-18` |
+| Alle Fassungen eines Abschnitts | `python3 scripts/fassungen.py liste "Mt 5,37" --sprache LVL-ZRI` |
+| Abschnitte mit älterem Regelstand | `python3 scripts/fassungen.py offen --buch MAT` |
+| Abschnitte, für die eine Quelle noch nicht beigezogen ist | `python3 scripts/fassungen.py offen --quelle SRC-SWETE` |
+| Geprüft, Text bleibt gleich | `python3 scripts/fassungen.py geprueft "Mt 5,3" --regelstand PROC-UEBERSETZUNG@1.2 --quelle SRC-SWETE --grund "…"` |
+| Vor dem Veröffentlichen datieren | `python3 scripts/fassungen.py veroeffentlichen` |
+| Prüfen, dass nichts Veröffentlichtes fehlt | `python3 scripts/fassungen.py pruefe --gegen origin/main` |
+
+Autorenwerkzeuge schreiben über `scripts/authoring/_lib.py`. Beim Übersetzen gehören `BIBLE_SOURCES` (beigezogene Quellen) und bei Überarbeitungen `BIBLE_PROCESS` (Regelstand) und `BIBLE_REVISION_REASON` (Grund) dazu. Die Datenprüfung meldet neue Übersetzungen ohne diese Angaben.

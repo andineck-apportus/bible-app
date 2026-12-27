@@ -9,7 +9,7 @@
   },
   "group": "freigabe",
   "purpose_de": "Jeder Stand ist geprüft, versioniert und nachvollziehbar.",
-  "current": "3.0",
+  "current": "3.1",
   "versions": [
     {
       "version": "1.0",
@@ -151,6 +151,55 @@
       "docs": [
         "AGENTS.md",
         "docs/LESEFLUSS.md"
+      ]
+    },
+    {
+      "version": "3.1",
+      "valid_from": "2026-12-27",
+      "change_de": "Neue Fassungen von Übersetzungen erhalten beim Veröffentlichen ihr Datum; veröffentlichte Fassungen dürfen nicht verschwinden.",
+      "steps": [
+        {
+          "id": "r1",
+          "role": "werkzeug",
+          "title_de": "Validator",
+          "do_de": "Schema, IDs, Verweise, Bibelstellen, Quellen, Gleichlauf mit dem Text, Prüfvermerke.",
+          "checks_de": [
+            "keine Fehler"
+          ]
+        },
+        {
+          "id": "r2",
+          "role": "werkzeug",
+          "title_de": "App-Tests",
+          "do_de": "Bau der App und automatische Tests im Browser.",
+          "checks_de": [
+            "alle Tests bestanden"
+          ]
+        },
+        {
+          "id": "r3",
+          "role": "bearbeitung",
+          "title_de": "Vorschau und Zusammenführen",
+          "do_de": "Eine Änderung wird auf der Vorschau veröffentlicht und nach bestandenen Prüfungen in den Hauptstand geführt; fremde Änderungen bleiben erhalten. Neue Fassungen von Übersetzungen erhalten davor das Datum des Tages."
+        },
+        {
+          "id": "r4",
+          "role": "werkzeug",
+          "title_de": "Veröffentlichen",
+          "do_de": "Jeder Stand des Hauptzweigs wird gebaut, geprüft und veröffentlicht; jede Änderung bleibt mit Grund in der Versionsgeschichte."
+        },
+        {
+          "id": "r5",
+          "role": "herausgabe",
+          "title_de": "Grundsätze",
+          "do_de": "Der Herausgeber entscheidet Grundsätze und offene Fragen; Entscheide stehen mit Datum in der Dokumentation."
+        }
+      ],
+      "gate_de": "Validator und Tests bestanden, alle Fassungen datiert.",
+      "docs": [
+        "AGENTS.md",
+        "docs/LESEFLUSS.md",
+        "docs/VERSIONIERUNG.md"
       ]
     }
   ]

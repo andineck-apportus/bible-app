@@ -74,7 +74,11 @@ P["PROC-QUELLEN"] = {"names": {"de": "Quellen und Urtext", "en": "Sources and or
         fassung("1.0", "2026-10-09", "Lizenzschichten: freier Kern und Studienschicht getrennt.", ohne(q11, "q3", "q6"),
                 "Quelle mit geklärtem Recht und vollständiger, geprüfter Text.", docs=["LIZENZEN.md", "docs/QUELLEN.md"]),
         fassung("1.1", "2026-10-13", "Quellenkatalog mit Abgleich im Validator; Anfragen an Rechteinhaber protokolliert.", q11,
-                "Quelle im Katalog, Recht geklärt, Text vollständig und geprüft.", docs=["LIZENZEN.md", "docs/QUELLEN.md", "docs/ANFRAGEN.md"])]}
+                "Quelle im Katalog, Recht geklärt, Text vollständig und geprüft.", docs=["LIZENZEN.md", "docs/QUELLEN.md", "docs/ANFRAGEN.md"]),
+        fassung("1.2", "2026-12-27", "Geregelt, was geschieht, wenn eine Quelle erst nach der Übersetzung dazukommt.", q11 + [
+                    s("q7", "bearbeitung", "Bei übersetzten Abschnitten nachtragen", "Kommt eine Quelle dazu, nachdem ein Abschnitt übersetzt ist, wird er nur dort neu geprüft, wo die Quelle etwas anderes bietet. Ändert sich der Text, entsteht eine neue Fassung; sonst wird nur festgehalten, dass die Quelle beigezogen ist.",
+                      "Je Abschnitt ersichtlich, welche Quellen beigezogen sind")],
+                "Quelle im Katalog, Recht geklärt, Text vollständig und geprüft; betroffene Abschnitte bekannt.", docs=["LIZENZEN.md", "docs/QUELLEN.md", "docs/ANFRAGEN.md", "docs/QUELLEN-NACHTRAGEN.md"])]}
 
 # ------------------------------------------------------------------ Lesarten
 l10 = [
@@ -108,7 +112,11 @@ P["PROC-UEBERSETZUNG"] = {"names": {"de": "Übersetzung aus dem Urtext", "en": "
         fassung("1.1", "2026-10-13", "Sprachliche Prüfung als eigener Schritt nach der inhaltlichen.", ersetze(u12, "u3", s("u3", "bearbeitung", "Entscheide festhalten", "Wo die Übersetzung glättet, deutet oder einer Tradition folgt, Entscheid mit Begründung und Alternative festhalten.", "Entscheide und Alternativen beim Vers")),
                 "Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig.", ENTWURF),
         fassung("1.2", "2026-10-24", "Wendungen, die heute gegen ihren Sinn wirken, gibt der Lesetext dem Sinn nach wieder; die wörtliche Fassung bleibt als Alternative (z. B. Mt 5,37).", u12,
-                "Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig.", ENTWURF, docs=["docs/ENTSCHEIDUNGEN.md"])]}
+                "Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig.", ENTWURF, docs=["docs/ENTSCHEIDUNGEN.md"]),
+        fassung("1.3", "2026-12-27", "Jede Fassung nennt Regelstand, beigezogene Quellen und Datum; frühere veröffentlichte Fassungen bleiben im Archiv.", u12 + [
+                    s("u7", "werkzeug", "Fassung kennzeichnen", "Regelstand, beigezogene Quellen und Grund der Änderung zur Fassung schreiben; die bisherige veröffentlichte Fassung kommt unverändert ins Archiv.",
+                      prueft=["Regelstand und Quellen genannt", "jede veröffentlichte Fassung wiederherstellbar"])],
+                "Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig, Fassung gekennzeichnet.", ENTWURF, docs=["docs/ENTSCHEIDUNGEN.md", "docs/VERSIONIERUNG.md"])]}
 
 m10 = [
     s("m1", "bearbeitung", "Aus dem Urtext übersetzen", "Jede Sprach- oder Mundartfassung entsteht als eigene Schicht direkt aus dem Urtext, mit Wortzuordnung; die hochdeutsche Fassung dient nur zur Kontrolle.", "Lesetext der Schicht"),
@@ -358,7 +366,10 @@ P["PROC-FREIGABE"] = {"names": {"de": "Prüfen und veröffentlichen", "en": "Che
         fassung("2.0", "2026-10-28", "Bildläufe werden automatisch zusammengeführt, wenn alle Prüfungen bestanden sind (Entscheid Herausgeber).", f20, "Validator und Tests bestanden.", docs=["AGENTS.md"]),
         fassung("3.0", "2026-12-26", "Bildwerkstatt archiviert (Entscheid Herausgeber): Zusammenführen wieder durch die bearbeitende Instanz; Änderungen gehen zuerst auf eine Vorschau.",
                 ersetze(f20, "r3", s("r3", "bearbeitung", "Vorschau und Zusammenführen", "Eine Änderung wird auf der Vorschau veröffentlicht und nach bestandenen Prüfungen in den Hauptstand geführt; fremde Änderungen bleiben erhalten.")),
-                "Validator und Tests bestanden.", docs=["AGENTS.md", "docs/LESEFLUSS.md"])]}
+                "Validator und Tests bestanden.", docs=["AGENTS.md", "docs/LESEFLUSS.md"]),
+        fassung("3.1", "2026-12-27", "Neue Fassungen von Übersetzungen erhalten beim Veröffentlichen ihr Datum; veröffentlichte Fassungen dürfen nicht verschwinden.",
+                ersetze(f20, "r3", s("r3", "bearbeitung", "Vorschau und Zusammenführen", "Eine Änderung wird auf der Vorschau veröffentlicht und nach bestandenen Prüfungen in den Hauptstand geführt; fremde Änderungen bleiben erhalten. Neue Fassungen von Übersetzungen erhalten davor das Datum des Tages.")),
+                "Validator und Tests bestanden, alle Fassungen datiert.", docs=["AGENTS.md", "docs/LESEFLUSS.md", "docs/VERSIONIERUNG.md"])]}
 
 
 def aktuelle(pid):

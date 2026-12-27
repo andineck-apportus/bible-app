@@ -21,6 +21,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 D = ROOT / "data"
 sys.path.insert(0, str(ROOT / "scripts"))
+import fassungen  # noqa: E402
 import localizations  # noqa: E402
 
 GROUP = re.compile(r"\[([^\]]+)\]\{([^}]+)\}|([^\s\[\]{}~]+?)\{([^}]+)\}")
@@ -129,9 +130,12 @@ def summary_override(rec):
 
 
 def write(path, rec, change_de="Inhalt überarbeitet"):
-    """Schreibt nur bei inhaltlicher Änderung; frühere Fassung kommt ins revision_log."""
+    """Schreibt nur bei inhaltlicher Änderung. Bei eigenen Übersetzungen und Wortzuordnungen kommt die veröffentlichte Fassung nach
+    data/versions/ (scripts/fassungen.py), bei allen anderen Datensätzen kommen die früheren Werte ins revision_log."""
     rec = summary_override(rec)
     path = pathlib.Path(path)
+    if fassungen.versioniert(rec):
+        return fassungen.speichere(path, rec, os.environ.get("BIBLE_REVISION_REASON") or change_de, D.parent)
     path.parent.mkdir(parents=True, exist_ok=True)
     if path.exists():
         old = json.loads(path.read_text(encoding="utf-8"))

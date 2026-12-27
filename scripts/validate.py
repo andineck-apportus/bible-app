@@ -24,6 +24,8 @@ Prüft:
 13. Zitate in «…» in Fragen zum Weiterdenken (question_de, note_de) und Kernaussagen (gist_de) stehen wörtlich (Auslassungen
     mit …) im Bibeltext der Stelle: Hochdeutsch gegen die hochdeutsche, Lokalisierungen gegen die Arbeitsübersetzung ihrer
     Sprache (scripts/zitate.py). Zitate aus Stellen ohne Übersetzung in dieser Schicht nur als WARN.
+14. Fassungen (scripts/fassungen.py): jede eigene Übersetzung und Wortzuordnung hat das Feld version; alle früheren Fassungen in
+    data/versions/ lassen sich wiederherstellen, keine fehlt; Regelstand und Quellen lösen auf.
 
 Ein PASS ist keine fachliche Freigabe. Nur Standardbibliothek.
 """
@@ -561,6 +563,13 @@ def main():
             msg_ = f"{wo_}: Mundart «{gef_}» → «{neu_}» (Regel {regel_}, docs/ZUERITUEUETSCH.md)"
             (warnings if wo_.startswith("ILL-") else errors).append(msg_)
 
+    # Fassungen der eigenen Übersetzungen (docs/VERSIONIERUNG.md): jede frühere Fassung ist aus data/versions/ herstellbar
+    import fassungen  # noqa: E402
+    fehler_, _, fassung_count, undatiert_ = fassungen.pruefe(ROOT, records)
+    errors += fehler_
+    if undatiert_:
+        warnings.append(f"{undatiert_} Fassungen noch ohne Datum; vor dem Veröffentlichen: python3 scripts/fassungen.py veroeffentlichen")
+
     for w in warnings:
         print("WARN:", w)
     if errors:
@@ -571,7 +580,7 @@ def main():
           f"tag/ID/reading references, {token_ref_count} token references, {ref_count} bible references, "
           f"{annotation_count} annotations, {assessment_count} assessments valid "
           f"({sum(v == 'nc' for v in layer_of.values())} records in data-nc; "
-          f"{sum(r.get('type') == 'localization' for _, r in records.values())} localizations, {mark_count} Stellen-Marken, {quote_count} Zitate, {catalog_count} Quellen im Katalog, {len(warnings)} Warnungen)")
+          f"{sum(r.get('type') == 'localization' for _, r in records.values())} localizations, {mark_count} Stellen-Marken, {quote_count} Zitate, {catalog_count} Quellen im Katalog, {fassung_count} Fassungen, {len(warnings)} Warnungen)")
 
 
 if __name__ == "__main__":

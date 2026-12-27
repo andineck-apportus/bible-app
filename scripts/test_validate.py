@@ -116,8 +116,21 @@ def overlap(root):
     write(p, d)
 
 
+def bad_version(root):
+    p = root / "data/translations/TRANS-MAT-005-001-048-DE-WORKING.json"
+    d = json.loads(p.read_text())
+    d["text_by_reference"]["MAT.5.37"] += " (am Werkzeug vorbei geändert)"
+    write(p, d)
+
+
+def lost_version(root):
+    (root / "data/translations/TRANS-MAT-005-001-048-DE-WORKING.json").unlink()
+
+
 baseline = run(ROOT)
 assert baseline.returncode == 0, baseline.stdout + baseline.stderr
+case("Fassung am Werkzeug vorbei geändert", bad_version, "ausserhalb von scripts/fassungen.py geändert")
+case("Veröffentlichte Fassung verschwunden", lost_version, "dürfen nicht verschwinden")
 case("Kern verweist auf NC", core_refs_nc, "verweist aus dem freien Kern auf NC-Datensatz")
 case("Annotation fremdes Token", bad_annotation, "das nicht in TOKSET-SBLGNT-MRK-001 liegt")
 case("Bewertung unbekannte Lesart", bad_assessment, "unbekannte Lesart")

@@ -23,7 +23,7 @@ Diese Dokumentation fasst die vereinbarten Anforderungen zusammen. Sie ist kein 
 Git-Zeitpunkte dokumentieren technische Änderungen. Sie ersetzen keine dieser fachlichen Zeitdimensionen. Unbekannte oder nur ungefähr bekannte Zeitangaben dürfen nicht durch erfundene exakte Daten ersetzt werden.
 
 ## Revisionen
-Inhaltliche Änderungen sollen eine neue nachvollziehbare Fassung mit Vorgängerverweis und Änderungsgrund erzeugen. Eine spätere Studie kann ältere Aussagen korrigieren oder deren Geltungsbereich einschränken. Alte Aussagen bleiben rekonstruierbar. Ob Fassungen eigene Datensatz-IDs oder eigene Revisions-IDs erhalten, ist noch als Schemaentscheidung festzulegen.
+Inhaltliche Änderungen sollen eine neue nachvollziehbare Fassung mit Vorgängerverweis und Änderungsgrund erzeugen. Eine spätere Studie kann ältere Aussagen korrigieren oder deren Geltungsbereich einschränken. Alte Aussagen bleiben rekonstruierbar. Für Übersetzungen und Wortzuordnungen ist das seit 2026-12-27 geregelt: Die Datensatz-ID bleibt, die Fassung erkennt man am Datum der Veröffentlichung ([VERSIONIERUNG.md](VERSIONIERUNG.md)). Andere Datensätze führen ein `revision_log`.
 
 ## Provenienz und Status
 `confidence: high` ist eine Einschätzung, keine dokumentierte Quellenprüfung. `secondary_transcription_checked` bedeutet keine eigene Handschriftenprüfung. Ein bekannter Quellenname ohne Locator ist ein Recherchehinweis, kein präziser Beleg. Die Formulierungen der alten Daten müssen bei der nächsten fachlichen Prüfung einzeln bewertet werden.
