@@ -75,6 +75,15 @@ ok("neueste", text(None) == "fünf" and text("2030-01-01") == "fünf")
 ok("Abschnitt über den Vers gefunden", [r["id"] for _, r in F.abschnitte("MAT.1.2", "de")] == [P.stem] and not list(F.abschnitte("MAT.1.3", "de")) and not list(F.abschnitte("MAT.1.2", "gsw")))
 ok("Prüfung ohne Fehler", not fehler())
 
+# Derselbe Weg über das gemeinsame Schreibwerkzeug der Autorenwerkzeuge (scripts/authoring/_lib.py)
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "authoring"))
+import _lib  # noqa: E402
+_lib.D = TMP / "data"
+vorher = P.read_text(encoding="utf-8"), F.archiv(P.stem).read_text(encoding="utf-8")
+ok("_lib.write legt eine neue Fassung an", _lib.write(P, rec("sieben"), "Regel F") and lies()["version"]["change_de"] == "Regel F" and not fehler())
+ok("_lib.write ohne Änderung schreibt nichts", _lib.write(P, rec("sieben"), "Regel G") is False and lies()["version"]["change_de"] == "Regel F")
+P.write_text(vorher[0], encoding="utf-8"); F.archiv(P.stem).write_text(vorher[1], encoding="utf-8")
+
 gut, archiv = P.read_text(encoding="utf-8"), F.archiv(P.stem).read_text(encoding="utf-8")
 P.write_text(gut.replace("fünf", "sechs"), encoding="utf-8")
 ok("Änderung am Werkzeug vorbei fällt auf", any("ausserhalb" in x for x in fehler()))

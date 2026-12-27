@@ -145,7 +145,6 @@ def write(path, rec, change_de="Inhalt überarbeitet"):
         prev = {k: v for k, v in cmp(old).items() if cmp(rec).get(k) != v}
         # Datum und Grund einer Überarbeitung lassen sich für einen Lauf setzen (z. B. Sprachprüfung):
         # BIBLE_REVISION_DATE=2026-10-14 BIBLE_REVISION_REASON="Sprachprüfung: …" python3 scripts/authoring/<werkzeug>.py
-        import os
         rec["revision_log"] = old.get("revision_log", []) + [{
             "date": os.environ.get("BIBLE_REVISION_DATE") or rec.get("knowledge", {}).get("asserted_at", ""),
             "change_de": os.environ.get("BIBLE_REVISION_REASON") or change_de, "previous": prev}]
