@@ -134,7 +134,7 @@ Eigenname ist (z. B. Buchtitel); im Bibeltext nicht.
 
 **Weitere Festlegungen (Neuübersetzung 2026-11-21, aus allen Büchern zusammengeführt):**
 - Fürwörter: `öi`, `öie`, `öii` (nicht «eu», «eui»); Dativ der Besitzwörter `minere`, `irere`, `öiere`, `öiem`;
-  Mehrzahl `ire`, `öise` (nicht «irne», «öisne»); Fragewort und verallgemeinerndes `wär`; `me` für «man», `mer` nur für
+  Mehrzahl `ire`, `öise` (nicht «irne», «öisne»); bei `öie` Dativ Mehrzahl `öine` (`vo öine Füess`; so im ganzen Bibeltext, festgehalten am 2026-12-27, muttersprachlich nicht geprüft); Fragewort und verallgemeinerndes `wär`; `me` für «man», `mer` nur für
   «wir»/«mir»; `niemer`, Dativ `niemerem`; `alli` (nicht «ali»).
 - Zahlen: `zwei` für alle Geschlechter (nicht «zwee», «zwo»), `drü`, `drümal`, `drühundert`, `föif`, `zäh`, `vierzäh`,
   `füfzäh`, `zähtuusig`; Zahlen im Dativ unverändert (`zwei vo ine`).

@@ -23,6 +23,7 @@ buch.json       {"datum": "2026-12-28", "grundsaetze_de": ["…"], "grundsaetze_
                 לֵאמֹר dürfen fehlen, sie werden mit festem Hinweis ergänzt.
   entscheide    {"v": 1, "target": "Wortlaut im Vers", "kind": "literal|adapted|interpretive|traditional", "grc"|"heb": "…",
                  "more_literal": "…", "other_options": ["…"], "note": "Begründung", "disputed": ["HOTTP-…"]}
+                grc bzw. heb: nur Wörter des Verses in seiner Schreibung, ohne «…»; was dazwischen steht, weglassen.
                 Mit disputed (strittige Stelle, Altes Testament) sind other_options Pflicht, und note nennt die Bewertung des UBS-Berichts und die
                 wichtigsten Zeugen. Beispiel: {"v": 8, "target": "…", "kind": "literal", "heb": "אֶל־הֶבֶל", "other_options": ["Lass uns aufs Feld gehen"],
                 "note": "Der hebräische Text sagt nicht, was Kain sagte. UBS-Bericht: B für den hebräischen Text. Septuaginta und Vulgata ergänzen …", "disputed": ["HOTTP-GEN:00015"]}
@@ -51,6 +52,7 @@ import lukas_einheitlich  # noqa: E402
 import nt_books  # noqa: E402
 import ot_books  # noqa: E402
 import versbestand  # noqa: E402
+from validate import heb_cons, strip_marks  # noqa: E402
 
 SRC = pathlib.Path(os.environ.get("BIBLE_TEXT_SRC") or ROOT / "scripts/authoring/texte_daten")
 LANG = {"de": ("de-CH", "DE"), "gsw": ("gsw-u-sd-chzh", "GSW-ZH")}
@@ -145,8 +147,19 @@ def verse_zuordnen(code, kap, lang, d, fehler):
     return tid, texte, zuordnung
 
 
+def nicht_im_vers(e, w):
+    """Wörter aus grc bzw. heb, die der Vers nicht hat; gleicher Vergleich wie im Validator."""
+    ganz = collections.defaultdict(str)
+    for _, t in sorted(w.items()):
+        ganz[t.get("word_no")] += heb_cons(t["word"])
+    heb = {heb_cons(t["word"]) for t in w.values()} | set(ganz.values())
+    return [x for x in (e.get("grc") or "").split() if strip_marks(x) not in {strip_marks(t["word"]) for t in w.values()}] \
+        + [x for x in (e.get("heb") or "").split() if heb_cons(x) not in heb]
+
+
 def entscheide(code, kap, lang, d, texte, fehler):
     B, out, wo = buch(code), [], lambda i, r: f"{r} {lang} entscheide[{i}]"
+    toks = urtext(code, kap)[1]
     for i, e in enumerate(d.get("entscheide", [])):
         r = f"{code}.{kap}.{e.get('v')}"
         if set(e) - ENTSCHEID or e.get("kind") not in KIND or not e.get("target") or not e.get("note"):
@@ -154,6 +167,9 @@ def entscheide(code, kap, lang, d, texte, fehler):
             continue
         if e["target"] not in texte.get(r, ""):
             fehler.append(f"{wo(i, r)}: «{e['target']}» steht nicht im Vers")
+        fremd = nicht_im_vers(e, toks.get(r, {}))
+        if fremd:
+            fehler.append(f"{wo(i, r)}: {' '.join(fremd)} steht so nicht im Urtext des Verses (grc bzw. heb: nur Wörter des Verses in seiner Schreibung, ohne «…»)")
         if e.get("disputed") and not e.get("other_options"):
             fehler.append(f"{wo(i, r)}: strittige Stelle ohne andere Möglichkeit (other_options)")
         for x in e.get("disputed", []):
