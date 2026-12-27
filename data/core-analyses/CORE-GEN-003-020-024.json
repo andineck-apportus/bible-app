@@ -1,0 +1,180 @@
+{
+ "id": "CORE-GEN-003-020-024",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.3.20-GEN.3.24",
+ "target": "TU-GEN-003-020-024",
+ "core_de": "Der Mensch nennt seine Frau Eva; JHWH Gott kleidet die beiden und vertreibt den Menschen aus dem Garten Eden, damit er nicht auch vom Baum des Lebens isst und für immer lebt.",
+ "gist_de": "JHWH Gott macht Kleider für Adam und Eva und vertreibt den Menschen aus dem Garten, damit er nicht auch vom Baum des Lebens isst.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Name – Kleider – Vertreibung",
+    "range": "GEN.3.20-GEN.3.24",
+    "elements": [
+     {
+      "label": "Der Name Eva: Mutter aller, die leben",
+      "ref": "GEN.3.20",
+      "role": "Name"
+     },
+     {
+      "label": "JHWH Gott macht Kleider aus Fell und zieht sie ihnen an",
+      "ref": "GEN.3.21",
+      "role": "Kleider"
+     },
+     {
+      "label": "Vertreibung aus dem Garten Eden",
+      "ref": "GEN.3.22-GEN.3.24",
+      "role": "Vertreibung",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "wordplay": [
+      {
+       "ref": "GEN.3.20",
+       "word": "Eva",
+       "note": "Der Name klingt im Hebräischen an «leben» an; siehe Entscheid beim Vers."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Grund → Vertreibung → Wache",
+    "range": "GEN.3.22-GEN.3.24",
+    "elements": [
+     {
+      "label": "Der Mensch ist geworden wie einer von uns; er soll nicht auch vom Baum des Lebens essen und für immer leben",
+      "ref": "GEN.3.22",
+      "role": "Grund"
+     },
+     {
+      "label": "→ Er schickt ihn aus dem Garten Eden weg, den Erdboden zu bebauen, von dem er genommen war",
+      "ref": "GEN.3.23",
+      "role": "Folge"
+     },
+     {
+      "label": "→ Kerubim und die Flamme des Schwerts bewachen östlich vom Garten den Weg zum Baum des Lebens",
+      "ref": "GEN.3.24",
+      "role": "Wache"
+     }
+    ],
+    "features": {
+     "open_end": [
+      {
+       "ref": "GEN.3.22",
+       "note": "Gottes Satz bricht ab; was geschehen soll, sagt nicht mehr die Rede, sondern die Erzählung (3,23)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.1.26",
+        "GEN.3.5"
+       ],
+       "note": "«Einer von uns» wie die Mehrzahl in 1,26; «Gut und Böse» wie in 3,5."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.3.20-GEN.3.21",
+   "text_de": "Der Mensch gibt seiner Frau den Namen Eva, denn sie wird die Mutter aller, die leben; JHWH Gott macht für Adam und seine Frau Kleider aus Fell und zieht sie ihnen an.",
+   "reason_de": "Zwei kurze Handlungen vor der Vertreibung (Kriterium 2): Name und Kleider.",
+   "keywords": [
+    "den Namen Eva",
+    "die Mutter aller, die leben",
+    "Kleider aus Fell"
+   ]
+  },
+  {
+   "reference": "GEN.3.22-GEN.3.24",
+   "text_de": "Der Mensch ist geworden wie einer von uns, sagt JHWH Gott, und soll nicht auch noch vom Baum des Lebens essen und für immer leben; er schickt ihn aus dem Garten Eden weg, vertreibt ihn und lässt den Weg zum Baum des Lebens bewachen.",
+   "reason_de": "Ausgang des Kapitels und Trägerin der Kernaussage (Kriterien 1 und 3).",
+   "keywords": [
+    "der Mensch ist geworden wie einer von uns",
+    "vertrieb den Menschen",
+    "den Weg zum Baum des Lebens"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wiederholung von Wegschicken und Vertreiben (3,23–24) – zusammengezogen"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-ADAM"
+ ],
+ "places": [
+  "FIG-ORT-GARTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.3.20-GEN.3.24",
+   "fingerprint": "0c81dd50ca323de8"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Name, Kleider und Vertreibung vollständig; der abgebrochene Satz in 3,22 ist erfasst.",
+  "changes_de": [
+   "Moment 2: Gottes Begründung «geworden wie einer von uns» (3,22) fehlte im Text des Moments."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-27",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "GEN.3.20-GEN.3.21",
+      "text_de": "Der Mensch gibt seiner Frau den Namen Eva, denn sie wird die Mutter aller, die leben; JHWH Gott macht für Adam und seine Frau Kleider aus Fell und zieht sie ihnen an.",
+      "reason_de": "Zwei kurze Handlungen vor der Vertreibung (Kriterium 2): Name und Kleider.",
+      "keywords": [
+       "den Namen Eva",
+       "die Mutter aller, die leben",
+       "Kleider aus Fell"
+      ]
+     },
+     {
+      "reference": "GEN.3.22-GEN.3.24",
+      "text_de": "Der Mensch soll nicht auch vom Baum des Lebens essen und für immer leben; JHWH Gott schickt ihn aus dem Garten Eden weg, vertreibt ihn und lässt den Weg zum Baum des Lebens bewachen.",
+      "reason_de": "Ausgang des Kapitels und Trägerin der Kernaussage (Kriterien 1 und 3).",
+      "keywords": [
+       "der Mensch ist geworden wie einer von uns",
+       "vertrieb den Menschen",
+       "den Weg zum Baum des Lebens"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

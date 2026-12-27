@@ -1,0 +1,435 @@
+{
+ "id": "CORE-GEN-001",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "GEN.1.1-GEN.1.31",
+ "target": "SUM-CH-GEN-001",
+ "children": [
+  "CORE-GEN-001-001-005",
+  "CORE-GEN-001-006-013",
+  "CORE-GEN-001-014-019",
+  "CORE-GEN-001-020-023",
+  "CORE-GEN-001-024-031"
+ ],
+ "core_de": "Gott erschafft in sechs Tagen durch sein Wort Himmel und Erde und alles, was darin lebt, zuletzt den Menschen in seinem Bild; und alles, was er gemacht hat, ist sehr gut.",
+ "gist_de": "In sechs Tagen erschafft Gott durch sein Wort Himmel und Erde und alles, was lebt, zuletzt den Menschen in seinem Bild; und alles ist sehr gut.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "numbered",
+    "subtype": "sechs Tage",
+    "range": "GEN.1.1-GEN.1.31",
+    "elements": [
+     {
+      "label": "Im Anfang schuf Gott Himmel und Erde; die Erde öde und leer",
+      "ref": "GEN.1.1-GEN.1.2",
+      "role": "Anfang"
+     },
+     {
+      "label": "Licht, getrennt von der Finsternis",
+      "ref": "GEN.1.3-GEN.1.5",
+      "role": "1. Tag"
+     },
+     {
+      "label": "Gewölbe, genannt Himmel; Wasser oben und unten",
+      "ref": "GEN.1.6-GEN.1.8",
+      "role": "2. Tag"
+     },
+     {
+      "label": "Trockenes Land und Meere; Pflanzen und Bäume",
+      "ref": "GEN.1.9-GEN.1.13",
+      "role": "3. Tag"
+     },
+     {
+      "label": "Lichter am Himmel: das grössere, das kleinere, die Sterne",
+      "ref": "GEN.1.14-GEN.1.19",
+      "role": "4. Tag"
+     },
+     {
+      "label": "Tiere im Wasser und Vögel; Segen",
+      "ref": "GEN.1.20-GEN.1.23",
+      "role": "5. Tag"
+     },
+     {
+      "label": "Landtiere; der Mensch im Bild Gottes, Segen und Auftrag; Nahrung; alles sehr gut",
+      "ref": "GEN.1.24-GEN.1.31",
+      "role": "6. Tag"
+     },
+     {
+      "label": "Querstruktur: Räume ↔ was sie füllt",
+      "ref": "GEN.1.3-GEN.1.31",
+      "role": "Vorschlag",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Gott sah, dass es gut war",
+       "refs": [
+        "GEN.1.4",
+        "GEN.1.10",
+        "GEN.1.12",
+        "GEN.1.18",
+        "GEN.1.21",
+        "GEN.1.25",
+        "GEN.1.31"
+       ],
+       "role": "Formel der Schöpfungstage; in 1,31 gesteigert zu «sehr gut»"
+      },
+      {
+       "word": "es wurde Abend, und es wurde Morgen",
+       "refs": [
+        "GEN.1.5",
+        "GEN.1.8",
+        "GEN.1.13",
+        "GEN.1.19",
+        "GEN.1.23",
+        "GEN.1.31"
+       ],
+       "role": "Schlussformel jedes Tages, gliedert das Kapitel"
+      },
+      {
+       "word": "schaffen",
+       "refs": [
+        "GEN.1.1",
+        "GEN.1.21",
+        "GEN.1.27",
+        "GEN.2.3"
+       ],
+       "role": "nur mit Gott als Handelndem; am Anfang, bei den Tieren im Wasser und den Vögeln und beim Menschen"
+      },
+      {
+       "word": "Gott sagte",
+       "refs": [
+        "GEN.1.3",
+        "GEN.1.6",
+        "GEN.1.9",
+        "GEN.1.11",
+        "GEN.1.14",
+        "GEN.1.20",
+        "GEN.1.24",
+        "GEN.1.26",
+        "GEN.1.28",
+        "GEN.1.29"
+       ],
+       "role": "Gottes Wort geht jedem Werk voran"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "GEN.1.6-GEN.1.8",
+       "note": "Beim zweiten Tag fehlt «Gott sah, dass es gut war»; der dritte und der sechste Tag haben je zwei Werke."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.2.1-GEN.2.3"
+       ],
+       "note": "Der siebte Tag gehört zur selben Reihe, steht aber nach der Kapitelgrenze."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "matrix",
+    "subtype": "Tage 1–3 ↔ Tage 4–6",
+    "range": "GEN.1.3-GEN.1.31",
+    "elements": [
+     {
+      "label": "1. Tag: Licht und Finsternis ↔ 4. Tag: Lichter für Tag und Nacht",
+      "ref": "GEN.1.3-GEN.1.5",
+      "role": "Paar",
+      "links": [
+       "GEN.1.14-GEN.1.19"
+      ]
+     },
+     {
+      "label": "2. Tag: Himmel und Wasser ↔ 5. Tag: Vögel und Tiere im Wasser",
+      "ref": "GEN.1.6-GEN.1.8",
+      "role": "Paar",
+      "links": [
+       "GEN.1.20-GEN.1.23"
+      ]
+     },
+     {
+      "label": "3. Tag: Land und Pflanzen ↔ 6. Tag: Landtiere und Mensch, Pflanzen als Nahrung",
+      "ref": "GEN.1.9-GEN.1.13",
+      "role": "Paar",
+      "links": [
+       "GEN.1.24-GEN.1.31"
+      ]
+     }
+    ],
+    "visual": "columns",
+    "basis": "proposal",
+    "source_de": "Verbreitete Gliederung der Auslegung (Räume ↔ Bewohner); docs/STRUKTURKATALOG.md, 3.7. Der Text zählt die Tage, ordnet sie aber nicht ausdrücklich in Paare."
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.1.1-GEN.1.5",
+   "text_de": "Im Anfang schafft Gott Himmel und Erde; die Erde ist öde und leer, und er sagt: «Es soll Licht werden!»",
+   "reason_de": "Anfang des Bogens (Kriterium 3) und Muster aller Tage.",
+   "keywords": [
+    "Im Anfang schuf Gott",
+    "Es soll Licht werden"
+   ]
+  },
+  {
+   "reference": "GEN.1.6-GEN.1.23",
+   "text_de": "Vom zweiten bis zum fünften Tag entstehen das Himmelsgewölbe, Land und Pflanzen, die Lichter am Himmel, die Tiere im Wasser und die Vögel.",
+   "reason_de": "Die Reihe der Tage trägt das Kapitel (Kriterium 2); alle Glieder stehen in structure.",
+   "keywords": [
+    "ein zweiter Tag",
+    "ein dritter Tag",
+    "ein vierter Tag",
+    "ein fünfter Tag"
+   ]
+  },
+  {
+   "reference": "GEN.1.24-GEN.1.28",
+   "text_de": "Am sechsten Tag macht Gott die Landtiere und schafft den Menschen in seinem Bild, männlich und weiblich; er segnet sie und trägt ihnen auf, über die Tiere zu herrschen.",
+   "reason_de": "Höhepunkt (Kriterien 1 und 2).",
+   "keywords": [
+    "Lasst uns Menschen machen in unserem Bild",
+    "männlich und weiblich"
+   ]
+  },
+  {
+   "reference": "GEN.1.29-GEN.1.31",
+   "text_de": "Gott gibt Menschen und Tieren Pflanzen als Nahrung und sieht, dass alles, was er gemacht hat, sehr gut ist.",
+   "reason_de": "Ausgang des Bogens (Kriterium 3).",
+   "keywords": [
+    "eure Nahrung",
+    "es war sehr gut"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Aufgaben der Lichter im Einzelnen (1,14–18) – im Abschnitt",
+  "Benennungen Tag, Nacht, Himmel, Erde, Meere – in den Abschnitten"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-ROLLE-MENSCH"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "record": "CORE-GEN-001-001-005",
+   "fingerprint": "a9f266250ffe9253"
+  },
+  {
+   "record": "CORE-GEN-001-006-013",
+   "fingerprint": "f1280ff9dcbd7465"
+  },
+  {
+   "record": "CORE-GEN-001-014-019",
+   "fingerprint": "0d1ebc60d20de190"
+  },
+  {
+   "record": "CORE-GEN-001-020-023",
+   "fingerprint": "a1ddc655e68b32cb"
+  },
+  {
+   "record": "CORE-GEN-001-024-031",
+   "fingerprint": "56ed7475c487f42f"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle sechs Tage und das Gesamturteil enthalten; die Zuordnung der Tage 1–3 zu 4–6 ist als Vorschlag gekennzeichnet.",
+  "changes_de": [
+   "Leitwort «schaffen»: Vögel ergänzt (1,21)."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-27",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "numbered",
+       "subtype": "sechs Tage",
+       "range": "GEN.1.1-GEN.1.31",
+       "elements": [
+        {
+         "label": "Im Anfang schuf Gott Himmel und Erde; die Erde öde und leer",
+         "ref": "GEN.1.1-GEN.1.2",
+         "role": "Anfang"
+        },
+        {
+         "label": "Licht, getrennt von der Finsternis",
+         "ref": "GEN.1.3-GEN.1.5",
+         "role": "1. Tag"
+        },
+        {
+         "label": "Gewölbe, genannt Himmel; Wasser oben und unten",
+         "ref": "GEN.1.6-GEN.1.8",
+         "role": "2. Tag"
+        },
+        {
+         "label": "Trockenes Land und Meere; Pflanzen und Bäume",
+         "ref": "GEN.1.9-GEN.1.13",
+         "role": "3. Tag"
+        },
+        {
+         "label": "Lichter am Himmel: das grössere, das kleinere, die Sterne",
+         "ref": "GEN.1.14-GEN.1.19",
+         "role": "4. Tag"
+        },
+        {
+         "label": "Tiere im Wasser und Vögel; Segen",
+         "ref": "GEN.1.20-GEN.1.23",
+         "role": "5. Tag"
+        },
+        {
+         "label": "Landtiere; der Mensch im Bild Gottes, Segen und Auftrag; Nahrung; alles sehr gut",
+         "ref": "GEN.1.24-GEN.1.31",
+         "role": "6. Tag"
+        },
+        {
+         "label": "Querstruktur: Räume ↔ was sie füllt",
+         "ref": "GEN.1.3-GEN.1.31",
+         "role": "Vorschlag",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Gott sah, dass es gut war",
+          "refs": [
+           "GEN.1.4",
+           "GEN.1.10",
+           "GEN.1.12",
+           "GEN.1.18",
+           "GEN.1.21",
+           "GEN.1.25",
+           "GEN.1.31"
+          ],
+          "role": "Formel der Schöpfungstage; in 1,31 gesteigert zu «sehr gut»"
+         },
+         {
+          "word": "es wurde Abend, und es wurde Morgen",
+          "refs": [
+           "GEN.1.5",
+           "GEN.1.8",
+           "GEN.1.13",
+           "GEN.1.19",
+           "GEN.1.23",
+           "GEN.1.31"
+          ],
+          "role": "Schlussformel jedes Tages, gliedert das Kapitel"
+         },
+         {
+          "word": "schaffen",
+          "refs": [
+           "GEN.1.1",
+           "GEN.1.21",
+           "GEN.1.27",
+           "GEN.2.3"
+          ],
+          "role": "nur mit Gott als Handelndem; am Anfang, bei den Wassertieren und beim Menschen"
+         },
+         {
+          "word": "Gott sagte",
+          "refs": [
+           "GEN.1.3",
+           "GEN.1.6",
+           "GEN.1.9",
+           "GEN.1.11",
+           "GEN.1.14",
+           "GEN.1.20",
+           "GEN.1.24",
+           "GEN.1.26",
+           "GEN.1.28",
+           "GEN.1.29"
+          ],
+          "role": "Gottes Wort geht jedem Werk voran"
+         }
+        ],
+        "pattern_break": [
+         {
+          "ref": "GEN.1.6-GEN.1.8",
+          "note": "Beim zweiten Tag fehlt «Gott sah, dass es gut war»; der dritte und der sechste Tag haben je zwei Werke."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.2.1-GEN.2.3"
+          ],
+          "note": "Der siebte Tag gehört zur selben Reihe, steht aber nach der Kapitelgrenze."
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "matrix",
+       "subtype": "Tage 1–3 ↔ Tage 4–6",
+       "range": "GEN.1.3-GEN.1.31",
+       "elements": [
+        {
+         "label": "1. Tag: Licht und Finsternis ↔ 4. Tag: Lichter für Tag und Nacht",
+         "ref": "GEN.1.3-GEN.1.5",
+         "role": "Paar",
+         "links": [
+          "GEN.1.14-GEN.1.19"
+         ]
+        },
+        {
+         "label": "2. Tag: Himmel und Wasser ↔ 5. Tag: Vögel und Tiere im Wasser",
+         "ref": "GEN.1.6-GEN.1.8",
+         "role": "Paar",
+         "links": [
+          "GEN.1.20-GEN.1.23"
+         ]
+        },
+        {
+         "label": "3. Tag: Land und Pflanzen ↔ 6. Tag: Landtiere und Mensch, Pflanzen als Nahrung",
+         "ref": "GEN.1.9-GEN.1.13",
+         "role": "Paar",
+         "links": [
+          "GEN.1.24-GEN.1.31"
+         ]
+        }
+       ],
+       "visual": "columns",
+       "basis": "proposal",
+       "source_de": "Verbreitete Gliederung der Auslegung (Räume ↔ Bewohner); docs/STRUKTURKATALOG.md, 3.7. Der Text zählt die Tage, ordnet sie aber nicht ausdrücklich in Paare."
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

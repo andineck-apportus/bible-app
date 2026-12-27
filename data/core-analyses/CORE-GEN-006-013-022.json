@@ -1,0 +1,290 @@
+{
+ "id": "CORE-GEN-006-013-022",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.6.13-GEN.6.22",
+ "target": "TU-GEN-006-013-022",
+ "core_de": "Gott kündigt Noah an, er werde alles Fleisch mitsamt der Erde verderben, und beauftragt ihn, eine Arche zu bauen; mit Noah richtet er seinen Bund auf, und in der Arche sollen seine Familie und von allen Tieren je zwei am Leben bleiben.",
+ "gist_de": "Gott kündigt die Flut an und beauftragt Noah, eine Arche zu bauen; mit ihm richtet er seinen Bund auf, und Noah macht alles so.",
+ "mode": "speech",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Ankündigung – Bauauftrag – Bund und Rettung – Ausführung",
+    "range": "GEN.6.13-GEN.6.22",
+    "elements": [
+     {
+      "label": "Ankündigung: Das Ende von allem Fleisch; ich verderbe sie mitsamt der Erde",
+      "ref": "GEN.6.13",
+      "role": "Ankündigung"
+     },
+     {
+      "label": "Bauplan der Arche",
+      "ref": "GEN.6.14-GEN.6.16",
+      "role": "Auftrag",
+      "child": "s2"
+     },
+     {
+      "label": "Flut ↔ Bund",
+      "ref": "GEN.6.17-GEN.6.18",
+      "role": "Gegensatz",
+      "child": "s3"
+     },
+     {
+      "label": "Wer und was in die Arche soll",
+      "ref": "GEN.6.18-GEN.6.21",
+      "role": "Auftrag",
+      "child": "s4"
+     },
+     {
+      "label": "Noah macht es, genau wie Gott es ihm befohlen hat",
+      "ref": "GEN.6.22",
+      "role": "Ausführung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-NOAH",
+       "refs": [
+        "GEN.6.13-GEN.6.21"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "verdorben / verderben",
+       "refs": [
+        "GEN.6.11",
+        "GEN.6.12",
+        "GEN.6.13",
+        "GEN.6.17"
+       ],
+       "role": "Die Erde ist verdorben, alles Fleisch hat seinen Weg verdorben, Gott verdirbt sie: im Hebräischen immer derselbe Wortstamm"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "GEN.6.13-GEN.6.21",
+       "kind": "Ankündigung und Auftrag",
+       "note": "Die Flut kommt erst in [[GEN.7.6]]; 6,22 berichtet nur, dass Noah gehorcht."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "space",
+    "subtype": "Bauplan der Arche",
+    "range": "GEN.6.14-GEN.6.16",
+    "elements": [
+     {
+      "label": "aus Goferholz, mit Kammern",
+      "ref": "GEN.6.14",
+      "role": "Material und Innenraum"
+     },
+     {
+      "label": "innen und aussen mit Pech bestrichen",
+      "ref": "GEN.6.14",
+      "role": "Abdichtung"
+     },
+     {
+      "label": "300 Ellen lang, 50 Ellen breit, 30 Ellen hoch",
+      "ref": "GEN.6.15",
+      "role": "Masse"
+     },
+     {
+      "label": "Dach, bis auf eine Elle oben abgeschlossen",
+      "ref": "GEN.6.16",
+      "role": "Dach"
+     },
+     {
+      "label": "Tür an der Seite",
+      "ref": "GEN.6.16",
+      "role": "Tür"
+     },
+     {
+      "label": "drei Stockwerke: ein unteres, ein zweites, ein drittes",
+      "ref": "GEN.6.16",
+      "role": "Stockwerke"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "ref": "GEN.6.15",
+       "note": "Masse wörtlich in Ellen; eine Umrechnung wäre Annahme."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GEN.6.14",
+       "note": "Welche Holzart Goferholz ist, weiss man nicht."
+      },
+      {
+       "ref": "GEN.6.16",
+       "note": "Das Wort für «Dach» ist unsicher; andere denken an eine Öffnung für das Licht. Ein Modell wäre hier Rekonstruktion."
+      }
+     ]
+    },
+    "visual": "model",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "contrast",
+    "subtype": "Flut ↔ Bund",
+    "range": "GEN.6.17-GEN.6.18",
+    "elements": [
+     {
+      "label": "Ich bringe die Flut: Alles, was auf der Erde ist, wird umkommen",
+      "ref": "GEN.6.17",
+      "role": "Untergang"
+     },
+     {
+      "label": "Aber ich richte meinen Bund mit dir auf",
+      "ref": "GEN.6.18",
+      "role": "Rettung"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "series",
+    "subtype": "wer und was in die Arche soll",
+    "range": "GEN.6.18-GEN.6.21",
+    "elements": [
+     {
+      "label": "Noah, seine Söhne, seine Frau und die Frauen seiner Söhne",
+      "ref": "GEN.6.18",
+      "role": "Familie"
+     },
+     {
+      "label": "von allem, was lebt, je zwei, männlich und weiblich: Vögel, Vieh, Kriechtiere",
+      "ref": "GEN.6.19-GEN.6.20",
+      "role": "Tiere"
+     },
+     {
+      "label": "von aller Speise, als Nahrung für Menschen und Tiere",
+      "ref": "GEN.6.21",
+      "role": "Vorrat"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.6.13-GEN.6.16",
+   "text_de": "Gott sagt Noah, die Erde sei voll von Gewalttat und er verderbe alles Fleisch mitsamt der Erde; Noah soll eine Arche aus Goferholz bauen, mit Kammern, Pech, Dach, Tür und drei Stockwerken.",
+   "reason_de": "Ankündigung und Auftrag (Kriterien 1, 3 und 4); der Bauplan zählt als ein Moment mit allen Gliedern.",
+   "keywords": [
+    "Das Ende von allem Fleisch",
+    "Mach dir eine Arche",
+    "dreihundert Ellen"
+   ]
+  },
+  {
+   "reference": "GEN.6.17-GEN.6.21",
+   "text_de": "Gott kündigt die Flut an, aber mit Noah richtet er seinen Bund auf; Noah soll mit seiner Familie in die Arche gehen und von allen Tieren je zwei am Leben erhalten, dazu Nahrung sammeln.",
+   "reason_de": "Mitte der Rede (Kriterien 1 und 2): Untergang und Rettung stehen nebeneinander.",
+   "keywords": [
+    "ich bringe die Flut",
+    "ich richte meinen Bund mit dir auf",
+    "am Leben zu erhalten"
+   ]
+  },
+  {
+   "reference": "GEN.6.22",
+   "text_de": "Noah macht alles genau so, wie Gott es ihm befohlen hat.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "Noah machte es",
+    "wie Gott es ihm befohlen hatte"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wiederholung der Tiergruppen (6,20) – zusammengezogen; in structure"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-NOAH"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.6.13-GEN.6.22",
+   "fingerprint": "2a85086e9b813d20"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ankündigung, Bauplan mit allen Massen, Bund, Tiere, Vorrat und Ausführung vollständig.",
+  "changes_de": [
+   "Moment 2 und Zusammenfassung, de und gsw: «Gott bringt die Flut» las sich als Bericht; in 6,17 kündigt Gott sie erst an."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-27",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "GEN.6.13-GEN.6.16",
+      "text_de": "Gott sagt Noah, die Erde sei voll von Gewalttat und er verderbe alles Fleisch mitsamt der Erde; Noah soll eine Arche aus Goferholz bauen, mit Kammern, Pech, Dach, Tür und drei Stockwerken.",
+      "reason_de": "Ankündigung und Auftrag (Kriterien 1, 3 und 4); der Bauplan zählt als ein Moment mit allen Gliedern.",
+      "keywords": [
+       "Das Ende von allem Fleisch",
+       "Mach dir eine Arche",
+       "dreihundert Ellen"
+      ]
+     },
+     {
+      "reference": "GEN.6.17-GEN.6.21",
+      "text_de": "Gott bringt die Flut, aber mit Noah richtet er seinen Bund auf; Noah soll mit seiner Familie in die Arche gehen und von allen Tieren je zwei am Leben erhalten, dazu Nahrung sammeln.",
+      "reason_de": "Mitte der Rede (Kriterien 1 und 2): Untergang und Rettung stehen nebeneinander.",
+      "keywords": [
+       "ich bringe die Flut",
+       "ich richte meinen Bund mit dir auf",
+       "am Leben zu erhalten"
+      ]
+     },
+     {
+      "reference": "GEN.6.22",
+      "text_de": "Noah macht alles genau so, wie Gott es ihm befohlen hat.",
+      "reason_de": "Ausgang (Kriterium 3).",
+      "keywords": [
+       "Noah machte es",
+       "wie Gott es ihm befohlen hatte"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

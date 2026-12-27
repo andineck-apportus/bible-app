@@ -1,0 +1,215 @@
+{
+ "id": "CORE-GEN-007-006-016",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.7.6-GEN.7.16",
+ "target": "TU-GEN-007-006-016",
+ "core_de": "Als die Flut kommt, gehen Noah, seine Familie und von allen Tieren je zwei in die Arche; die Quellen der Urflut brechen auf, die Fenster des Himmels öffnen sich, und JHWH schliesst hinter Noah zu.",
+ "gist_de": "Als die Flut kommt, gehen Noah, seine Familie und die Tiere in die Arche, und JHWH schliesst hinter ihm zu.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Einzug – Beginn der Flut – Einzug mit Datum",
+    "range": "GEN.7.6-GEN.7.16",
+    "elements": [
+     {
+      "label": "Noah ist sechshundert Jahre alt, als die Flut kommt",
+      "ref": "GEN.7.6",
+      "role": "Zeitangabe"
+     },
+     {
+      "label": "Noah, seine Familie und je zwei von den Tieren gehen in die Arche",
+      "ref": "GEN.7.7-GEN.7.9",
+      "role": "Einzug"
+     },
+     {
+      "label": "Das Wasser kommt: Quellen der Urflut, Fenster des Himmels, Regen",
+      "ref": "GEN.7.10-GEN.7.12",
+      "role": "Flut",
+      "child": "s2"
+     },
+     {
+      "label": "Genau an diesem Tag: Noah, Sem, Ham, Jafet, die Frauen und alle Tiere nach ihrer Art",
+      "ref": "GEN.7.13-GEN.7.16",
+      "role": "Einzug, nochmals erzählt"
+     },
+     {
+      "label": "JHWH schliesst hinter ihm zu",
+      "ref": "GEN.7.16",
+      "role": "Schluss"
+     }
+    ],
+    "features": {
+     "chronology": [
+      {
+       "ref": "GEN.7.10-GEN.7.13",
+       "note": "Sieben Tage nach der Ankündigung; im 600. Lebensjahr Noahs, im 2. Monat, am 17. Tag; vierzig Tage und vierzig Nächte Regen."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "wie Gott / JHWH es ihm befohlen hatte",
+       "refs": [
+        "GEN.6.22",
+        "GEN.7.5",
+        "GEN.7.9",
+        "GEN.7.16"
+       ],
+       "role": "Kehrvers: Noah und die Tiere folgen Gottes Wort"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "GEN.7.7-GEN.7.16",
+       "note": "Der Einzug wird zweimal erzählt (7,7–9 und 7,13–16), und in 7,16 wechselt der Text von «Gott» zu «JHWH». Die Auslegung schliesst daraus oft auf zwei verbundene Erzählungen; das ist Deutung."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "Wasser von unten ↔ von oben",
+    "range": "GEN.7.10-GEN.7.12",
+    "elements": [
+     {
+      "label": "Alle Quellen der grossen Urflut brechen auf",
+      "ref": "GEN.7.11",
+      "role": "unten"
+     },
+     {
+      "label": "Die Fenster des Himmels öffnen sich; der Regen fällt vierzig Tage und vierzig Nächte",
+      "ref": "GEN.7.11-GEN.7.12",
+      "role": "oben"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "GEN.1.2",
+        "GEN.1.6-GEN.1.7"
+       ],
+       "note": "Urflut und Wasser über dem Gewölbe sind aus Kapitel 1 bekannt."
+      }
+     ]
+    },
+    "visual": "levels",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.7.6-GEN.7.9",
+   "text_de": "Noah ist sechshundert Jahre alt, als die Flut kommt; er geht mit seiner Frau, seinen Söhnen und deren Frauen in die Arche, und von den Tieren kommen je zwei zu ihm.",
+   "reason_de": "Anfang des Bogens (Kriterium 3).",
+   "keywords": [
+    "sechshundert Jahre alt",
+    "ging in die Arche",
+    "kamen je zwei zu Noah"
+   ]
+  },
+  {
+   "reference": "GEN.7.10-GEN.7.12",
+   "text_de": "Nach sieben Tagen brechen alle Quellen der grossen Urflut auf, und die Fenster des Himmels öffnen sich; vierzig Tage und vierzig Nächte fällt Regen.",
+   "reason_de": "Wendepunkt: Die Flut beginnt, mit genauem Datum (Kriterium 2).",
+   "keywords": [
+    "Quellen der grossen Urflut",
+    "die Fenster des Himmels",
+    "vierzig Tage und vierzig Nächte"
+   ]
+  },
+  {
+   "reference": "GEN.7.13-GEN.7.16",
+   "text_de": "Genau an diesem Tag gehen Noah, seine Familie und die Tiere nach ihrer Art in die Arche, und JHWH schliesst hinter ihm zu.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "Genau an diesem Tag",
+    "je zwei von allem Fleisch",
+    "JHWH schloss hinter ihm zu"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wiederholte Aufzählung der Familie und der Tiergruppen (7,13–16) – zusammengezogen; die Doppelung steht in structure"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-NOAH"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.7.6-GEN.7.16",
+   "fingerprint": "7a42b952c0860463"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Der doppelt erzählte Einzug und der Beginn der Flut sind richtig erfasst; zwei Erzählungen als Deutung gekennzeichnet.",
+  "changes_de": [
+   "Moment 1: «seiner Frau und deren Frauen» hatte einen falschen Bezug; gemeint sind die Frauen der Söhne.",
+   "Zusammenfassung, de und gsw: Datum (7,11) ergänzt; «Genau an diesem Tag» hing sonst in der Luft."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-27",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "GEN.7.6-GEN.7.9",
+      "text_de": "Noah ist sechshundert Jahre alt, als die Flut kommt; er geht mit seinen Söhnen, seiner Frau und deren Frauen in die Arche, und von den Tieren kommen je zwei zu ihm.",
+      "reason_de": "Anfang des Bogens (Kriterium 3).",
+      "keywords": [
+       "sechshundert Jahre alt",
+       "ging in die Arche",
+       "kamen je zwei zu Noah"
+      ]
+     },
+     {
+      "reference": "GEN.7.10-GEN.7.12",
+      "text_de": "Nach sieben Tagen brechen alle Quellen der grossen Urflut auf, und die Fenster des Himmels öffnen sich; vierzig Tage und vierzig Nächte fällt Regen.",
+      "reason_de": "Wendepunkt: Die Flut beginnt, mit genauem Datum (Kriterium 2).",
+      "keywords": [
+       "Quellen der grossen Urflut",
+       "die Fenster des Himmels",
+       "vierzig Tage und vierzig Nächte"
+      ]
+     },
+     {
+      "reference": "GEN.7.13-GEN.7.16",
+      "text_de": "Genau an diesem Tag gehen Noah, seine Familie und die Tiere nach ihrer Art in die Arche, und JHWH schliesst hinter ihm zu.",
+      "reason_de": "Ausgang (Kriterien 1 und 3).",
+      "keywords": [
+       "Genau an diesem Tag",
+       "je zwei von allem Fleisch",
+       "JHWH schloss hinter ihm zu"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

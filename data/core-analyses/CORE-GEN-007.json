@@ -1,0 +1,206 @@
+{
+ "id": "CORE-GEN-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "GEN.7.1-GEN.7.24",
+ "target": "SUM-CH-GEN-007",
+ "children": [
+  "CORE-GEN-007-001-005",
+  "CORE-GEN-007-006-016",
+  "CORE-GEN-007-017-024"
+ ],
+ "core_de": "JHWH schickt Noah mit seiner Familie und den Tieren in die Arche; die Flut deckt alle hohen Berge zu, alles Fleisch kommt um, und nur Noah bleibt übrig und was mit ihm in der Arche ist.",
+ "gist_de": "Noah geht mit seiner Familie und den Tieren in die Arche; in der Flut kommt alles auf der Erde um, nur sie bleiben übrig.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftrag – Einzug – Flut",
+    "range": "GEN.7.1-GEN.7.24",
+    "elements": [
+     {
+      "label": "JHWH schickt Noah in die Arche und kündigt den Regen an",
+      "ref": "GEN.7.1-GEN.7.5",
+      "role": "Abschnitt: Auftrag"
+     },
+     {
+      "label": "Noah, seine Familie und die Tiere gehen in die Arche; die Flut beginnt; JHWH schliesst zu",
+      "ref": "GEN.7.6-GEN.7.16",
+      "role": "Abschnitt: Einzug"
+     },
+     {
+      "label": "Das Wasser deckt die Berge zu; alles kommt um, nur Noah bleibt übrig",
+      "ref": "GEN.7.17-GEN.7.24",
+      "role": "Abschnitt: Flut"
+     },
+     {
+      "label": "Querstruktur: Ankündigung → Eintreffen",
+      "ref": "GEN.7.4-GEN.7.23",
+      "role": "Bogen",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "wie Gott / JHWH es ihm befohlen hatte",
+       "refs": [
+        "GEN.6.22",
+        "GEN.7.5",
+        "GEN.7.9",
+        "GEN.7.16"
+       ],
+       "role": "Kehrvers: Noah und die Tiere folgen Gottes Wort"
+      },
+      {
+       "word": "anschwellen",
+       "refs": [
+        "GEN.7.18",
+        "GEN.7.19",
+        "GEN.7.20",
+        "GEN.7.24"
+       ],
+       "role": "viermal vom Wasser gesagt"
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "GEN.7.4-GEN.7.24",
+       "note": "Sieben Tage – vierzig Tage und Nächte Regen – hundertfünfzig Tage."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.8.1-GEN.8.14"
+       ],
+       "note": "Das Zurückgehen des Wassers erzählt erst Kapitel 8."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "fulfilment",
+    "subtype": "Ankündigung → Eintreffen",
+    "range": "GEN.7.4-GEN.7.23",
+    "elements": [
+     {
+      "label": "Noch sieben Tage → nach den sieben Tagen kommt das Wasser",
+      "ref": "GEN.7.4",
+      "role": "Bogen",
+      "links": [
+       "GEN.7.10"
+      ]
+     },
+     {
+      "label": "Vierzig Tage und vierzig Nächte Regen → der Regen fällt so lange",
+      "ref": "GEN.7.4",
+      "role": "Bogen",
+      "links": [
+       "GEN.7.12"
+      ]
+     },
+     {
+      "label": "Ich lösche alles Bestehende vom Erdboden aus → er löscht alles Bestehende aus",
+      "ref": "GEN.7.4",
+      "role": "Bogen",
+      "links": [
+       "GEN.7.23"
+      ]
+     }
+    ],
+    "visual": "timeline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.7.1-GEN.7.5",
+   "text_de": "JHWH schickt Noah mit seinem ganzen Haus und mit Tieren in die Arche und kündigt vierzig Tage und vierzig Nächte Regen an; Noah macht alles so.",
+   "reason_de": "Anfang des Bogens (Kriterium 3).",
+   "keywords": [
+    "Geh in die Arche",
+    "vierzig Tage und vierzig Nächte"
+   ]
+  },
+  {
+   "reference": "GEN.7.6-GEN.7.16",
+   "text_de": "Noah, seine Familie und die Tiere gehen in die Arche; die Quellen der Urflut brechen auf, die Fenster des Himmels öffnen sich, und JHWH schliesst hinter Noah zu.",
+   "reason_de": "Wendepunkt (Kriterium 2).",
+   "keywords": [
+    "die Fenster des Himmels",
+    "JHWH schloss hinter ihm zu"
+   ]
+  },
+  {
+   "reference": "GEN.7.17-GEN.7.24",
+   "text_de": "Das Wasser deckt alle hohen Berge zu, alles Fleisch kommt um, und nur Noah bleibt übrig und was mit ihm in der Arche ist.",
+   "reason_de": "Ausgang, trägt die Kernaussage (Kriterien 1 und 3).",
+   "keywords": [
+    "alle hohen Berge",
+    "Da kam alles Fleisch um",
+    "Nur Noah blieb übrig"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Anzahl der reinen und nicht reinen Tiere (7,2–3) – im Abschnitt",
+  "Datum des Flutbeginns (7,11) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-NOAH"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "record": "CORE-GEN-007-001-005",
+   "fingerprint": "bba56f39d8fcf391"
+  },
+  {
+   "record": "CORE-GEN-007-006-016",
+   "fingerprint": "05904276bf0e929b"
+  },
+  {
+   "record": "CORE-GEN-007-017-024",
+   "fingerprint": "59f593880cb3da78"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Die Kernaussagen der drei Abschnitte und der Bogen von der Ankündigung zum Eintreffen stimmen.",
+  "changes_de": [
+   "Kernaussage: «die ganze Erde» → «alle hohen Berge», wie 7,19 sagt.",
+   "Kurzfassung, de und gsw: «die Flut löscht aus» → «in der Flut kommt alles um»; auslöschen sagt der Text von JHWH."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-27",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "JHWH schickt Noah mit seiner Familie und den Tieren in die Arche; die Flut deckt die ganze Erde zu, alles Fleisch kommt um, und nur Noah bleibt übrig und was mit ihm in der Arche ist.",
+    "gist_de": "Noah geht mit seiner Familie und den Tieren in die Arche; die Flut löscht alles auf der Erde aus, nur sie bleiben übrig."
+   }
+  }
+ ]
+}
