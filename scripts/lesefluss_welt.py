@@ -401,6 +401,12 @@ def zeugen(b):
     Faksimile geprüft). Je Vers eine Zeichenkette in der Reihenfolge der Zeugen: 1 = steht da, 0 = fehlt, - = hier nicht erhalten oder unsicher.
     Verse, die alle grossen Zeugen haben, stehen auch drin: Der Urtext nennt zu jedem Vers seine Handschriften."""
     jh = lambda w: next((int(x) for x in re.findall(r"(\d+)\. J", w["date_de"])), None) or next((int(x) // 100 + 1 for x in re.findall(r"(\d{3})", w["date_de"])), 99)
+
+    def angaben(w):   # Kürzel, Name, Alter, Ort; kleine Einzeltexte, zu denen die Quelle weder Alter noch Ort nennt, kommen zuletzt
+        if w.get("date_de"):
+            return jh(w), [w["symbol"], w["name_de"], w["date_de"], w["location_de"]]
+        nr = f"Trismegistos-Nummer {w['trismegistos']}" if w.get("trismegistos") else f"CNTR-Nummer {w['symbol']}"
+        return 100, ["", f"Einzeltext, {nr}", "", "Alter und Ort nennt unsere Quelle nicht"]
     Z = []
     for p in sorted((ROOT / "data/witness-texts").glob(f"CNTR-*-{b}.json")):
         x = json.loads(p.read_text(encoding="utf-8"))
@@ -409,7 +415,8 @@ def zeugen(b):
             Z.append(((1, 0, x["edition"]), ["", x["edition"], e["about_de"], "", 1], x["verses"]))
         else:
             w = json.loads((ROOT / f"data/witnesses/{x['witness']}.json").read_text(encoding="utf-8"))
-            Z.append(((0, jh(w), x["witness"]), [w["symbol"], w["name_de"], w["date_de"], w["location_de"], 0, (w.get("facsimile") or [""])[0]], x["verses"]))
+            alter, zeile = angaben(w)
+            Z.append(((0, alter, x["witness"]), [*zeile, 0, (w.get("facsimile") or [""])[0]], x["verses"]))
     Z.sort(key=lambda z: z[0])
     zeichen = lambda v: "-" if v is None or "~" in v[:2] and not re.search("[α-ωά-ώ]", v) else "0" if v.strip("¶") == "-" else "1"
     V = {}

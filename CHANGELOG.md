@@ -2,6 +2,15 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.18 — 2026-12-27 — Frühe Handschriften zu den übersetzten Büchern
+
+- **67 weitere Abschriften** (CNTR, CC BY-SA 4.0): 28 neue Handschriften mit Gregory-Aland-Nummer, 23 neue Einzeltexte und weitere Bücher schon erfasster Zeugen, zu Matthäus, Markus, Lukas, Johannes, Philipper und 1 Johannes, darunter 𝔓1, 𝔓4, 𝔓37, 𝔓64, 𝔓69 und 0171. Die App nennt sie beim Urtext unter «Woher dieser Text kommt». Zu kleinen Einzeltexten nennt die Quelle weder Alter noch Ort; das steht so da.
+- **Zuordnung zu den Lesarten nachgerechnet:** 2558 Zuordnungen sind neu, von den bisherigen wechselt keine von einer Lesart zu einer anderen. Fehlt in einer Handschrift ein ganzer Vers, heisst das Ergebnis jetzt «der ganze Vers fehlt»; bisher stand dort teils «nicht erhalten».
+- **Elf Einträge des SBLGNT-Apparats ergänzt.** Sechs davon verändern die Übersetzung und stehen neu als andere Lesart beim Vers, in Hochdeutsch und Züritüütsch: Mk 7,21; Lk 24,40; 24,51; 24,52; 1 Joh 1,7; 5,18. Der Lesetext bleibt überall gleich.
+- **Berichtigt:** Phil 1,16–17 war in 9 Texten des Philipperbriefs vertauscht zugeordnet, weil die Quelle dort wie die KJV zählt. 33 Texte zu Matthäus und Lukas trugen das Schlagwort «Markus». An vier Stellen zieht die Quelle die Versgrenze anders; dort werden jetzt beide Verse zusammen verglichen. `scripts/test_versification.py` prüft das für alle 82 137 Verse der Abschriften und Ausgabentexte.
+- **Berichtigt:** Das gemeinsame Schreibwerkzeug brach beim Speichern überarbeiteter Übersetzungen ab; ein Test deckt das jetzt ab.
+- Alles ist maschinell übernommen und nicht fachlich geprüft, die Züritüütsch-Texte nicht muttersprachlich.
+
 ## v1.17 — 2026-12-27 — Lesarten für die ganze Bibel
 
 - **Neues Testament, 18 weitere Bücher:** alle 3100 Einträge des SBLGNT-Apparats mit Bewertung der Ausgaben, die Wörter der gedruckten Ausgaben (STEPBible TAGNT) sowie 88 frühe Handschriften und Einzeltexte (CNTR, CC BY-SA 4.0), dazu fünf Ausgabentexte je Buch.

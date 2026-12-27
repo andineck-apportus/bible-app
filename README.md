@@ -110,7 +110,7 @@ python3 scripts/import_cntr_transcriptions.py JHN transcriptions --upstream-comm
 python3 scripts/collate_witnesses.py JHN.1.1-JHN.1.51   # ebenso je Kapitel 2–21
 python3 scripts/import_comparison_bibles.py JHN --open-bibles open-bibles --bible-databases bible_databases
 python3 scripts/import_stepbible_tagged.py --step STEPBible-Data --step-commit 93ec3621485afd10fd45fcf43630d42de28d8eb8 JHN
-# Lesarten der übrigen Bücher (v1.17): je Buch import_sblgnt_apparatus.py, assess_edition_agreement.py und import_cntr_transcriptions.py
+# Lesarten aller Bücher (v1.17, v1.18): je Buch import_sblgnt_apparatus.py, assess_edition_agreement.py und import_cntr_transcriptions.py
 # mit denselben Fassungen wie oben; import_stepbible_tagged.py nimmt mehrere Bücher auf einmal
 for f in scripts/authoring/johannes_text_*.py scripts/authoring/johannes_study_?.py; do python3 $f; done
 # Querverweise (OpenBible.info, CC BY) über die Kopie in scrollmapper/bible_databases
