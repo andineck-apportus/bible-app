@@ -12,7 +12,7 @@
   "CORE-NUM-019-017-022"
  ],
  "core_de": "Aus der Asche einer roten Kuh und lebendigem Wasser soll Reinigungswasser werden; damit soll entsündigt werden, wer durch einen Toten unrein geworden ist, und wer sich nicht entsündigt, soll abgeschnitten werden.",
- "gist_de": "Wer durch einen Toten unrein geworden ist, soll mit Wasser über der Asche einer roten Kuh entsündigt werden.",
+ "gist_de": "Wer durch einen Toten unrein geworden ist, soll mit Wasser entsündigt werden, das über die Asche einer roten Kuh gegossen worden ist.",
  "mode": "law",
  "voice": {
   "speaker": "FIG-GOTT",
@@ -77,6 +77,8 @@
         "NUM.19.14",
         "NUM.19.15",
         "NUM.19.16",
+        "NUM.19.17",
+        "NUM.19.19",
         "NUM.19.20",
         "NUM.19.21",
         "NUM.19.22"
@@ -153,12 +155,114 @@
   },
   {
    "record": "CORE-NUM-019-017-022",
-   "fingerprint": "8be9ed56c7c65de9"
+   "fingerprint": "f928c210d5904e45"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle drei Abschnitte in Struktur und Zusammenfassung, Kernaussage belegt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "leitwort «unrein»: 19,17 und 19,19 ergänzt.",
+   "gist_de und gsw: «mit Wasser über der Asche» → «das über die Asche … gegossen worden ist», weil es missverständlich war.",
+   "Zusammenfassung Züritüütsch: Nebensatz zum Wasser an das Hochdeutsche angeglichen."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "Wer durch einen Toten unrein geworden ist, soll mit Wasser über der Asche einer roten Kuh entsündigt werden.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Mittel – Anlass – Anwendung",
+       "range": "NUM.19.1-NUM.19.22",
+       "elements": [
+        {
+         "label": "Die Asche der roten Kuh soll bereitliegen",
+         "ref": "NUM.19.1-NUM.19.10",
+         "role": "Mittel"
+        },
+        {
+         "label": "Wer mit einem Toten in Berührung kommt, ist sieben Tage unrein",
+         "ref": "NUM.19.11-NUM.19.16",
+         "role": "Anlass"
+        },
+        {
+         "label": "Das Wasser soll am dritten und am siebten Tag auf ihn gespritzt werden",
+         "ref": "NUM.19.17-NUM.19.19",
+         "role": "Anwendung"
+        },
+        {
+         "label": "Wer sich nicht entsündigt, soll abgeschnitten werden",
+         "ref": "NUM.19.20-NUM.19.22",
+         "role": "Sonst"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-MOSE",
+          "refs": [
+           "NUM.19.2-NUM.19.22"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Gebot",
+          "ref": "NUM.19.2-NUM.19.22",
+          "note": "Das ganze Kapitel ist Anordnung."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "unrein",
+          "refs": [
+           "NUM.19.7",
+           "NUM.19.8",
+           "NUM.19.10",
+           "NUM.19.11",
+           "NUM.19.13",
+           "NUM.19.14",
+           "NUM.19.15",
+           "NUM.19.16",
+           "NUM.19.20",
+           "NUM.19.21",
+           "NUM.19.22"
+          ],
+          "role": "durchzieht das Kapitel, auch bei denen, die reinigen"
+         },
+         {
+          "word": "Reinigungswasser",
+          "refs": [
+           "NUM.19.9",
+           "NUM.19.13",
+           "NUM.19.20",
+           "NUM.19.21"
+          ],
+          "role": "verbindet Asche, Drohung und Anwendung"
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

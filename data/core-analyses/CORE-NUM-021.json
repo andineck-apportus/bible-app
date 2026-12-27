@@ -14,7 +14,7 @@
   "CORE-NUM-021-033-035"
  ],
  "core_de": "Auf dem Weg vom Berg Hor bis nach Basan siegt Israel über die Kanaaniter von Arad, über Sihon und über Og; dazwischen bleiben von Schlangen Gebissene am Leben, wenn sie zu der Schlange aus Bronze aufblicken, und Israel singt dem Brunnen in Beer ein Lied.",
- "gist_de": "Israel zieht um Edom bis nach Basan: Feuerschlangen, ein Lied am Brunnen und Siege über Arad, Sihon und Og.",
+ "gist_de": "Israel zieht um Edom herum bis nach Basan: Feuerschlangen, ein Lied am Brunnen und Siege über Arad, Sihon und Og.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -73,7 +73,7 @@
        "role": "das Land Sihons und das Land Ogs"
       }
      ],
-     "text_forms": [
+     "genre": [
       {
        "ref": "NUM.21.14-NUM.21.30",
        "note": "Drei Stücke in Versform sind eingefügt: der Spruch über den Arnon, das Lied vom Brunnen und der Spruch über Hesbon."
@@ -145,7 +145,7 @@
   },
   {
    "record": "CORE-NUM-021-004-009",
-   "fingerprint": "f27a28cd38308268"
+   "fingerprint": "77820aec110a467a"
   },
   {
    "record": "CORE-NUM-021-010-020",
@@ -160,9 +160,95 @@
    "fingerprint": "86c71568bf1afdb6"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle fünf Abschnitte in Struktur und Zusammenfassung, Weg in der richtigen Reihenfolge. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung: «weil JHWH ihn in Moses Hand gegeben hat» → Relativsatz, weil der Text den Sieg nicht ausdrücklich so begründet; im Züritüütsch war zudem unklar, wer wen schlägt.",
+   "structure: Der Hinweis auf die Stücke in Versform stand unter `text_forms` (Textfassungen); jetzt unter `genre`.",
+   "gist_de: «um Edom bis nach Basan» → «um Edom herum bis nach Basan»."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "Israel zieht um Edom bis nach Basan: Feuerschlangen, ein Lied am Brunnen und Siege über Arad, Sihon und Og.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "route",
+       "subtype": "vom Negev bis nach Basan",
+       "range": "NUM.21.1-NUM.21.35",
+       "elements": [
+        {
+         "label": "Sieg über den König von Arad nach einem Gelübde",
+         "ref": "NUM.21.1-NUM.21.3",
+         "role": "Negev"
+        },
+        {
+         "label": "Feuerschlangen und die Schlange aus Bronze",
+         "ref": "NUM.21.4-NUM.21.9",
+         "role": "Um Edom herum"
+        },
+        {
+         "label": "Von Lager zu Lager; das Lied vom Brunnen",
+         "ref": "NUM.21.10-NUM.21.20",
+         "role": "Bis zum Pisga"
+        },
+        {
+         "label": "Sihon lässt Israel nicht durchziehen und wird geschlagen; Israel wohnt in seinem Land",
+         "ref": "NUM.21.21-NUM.21.32",
+         "role": "Vom Arnon bis zum Jabbok"
+        },
+        {
+         "label": "Og wird geschlagen",
+         "ref": "NUM.21.33-NUM.21.35",
+         "role": "Basan"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "in die Hand geben",
+          "refs": [
+           "NUM.21.2",
+           "NUM.21.34"
+          ],
+          "role": "im ersten und im letzten Sieg: JHWH gibt die Gegner"
+         },
+         {
+          "word": "in Besitz nehmen",
+          "refs": [
+           "NUM.21.24",
+           "NUM.21.35"
+          ],
+          "role": "das Land Sihons und das Land Ogs"
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "NUM.21.14-NUM.21.30",
+          "note": "Drei Stücke in Versform sind eingefügt: der Spruch über den Arnon, das Lied vom Brunnen und der Spruch über Hesbon."
+         }
+        ]
+       },
+       "visual": "map",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

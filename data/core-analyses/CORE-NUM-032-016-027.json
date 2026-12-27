@@ -1,0 +1,235 @@
+{
+ "id": "CORE-NUM-032-016-027",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.32.16-NUM.32.27",
+ "target": "TU-NUM-032-016-027",
+ "core_de": "Die Gaditer und die Rubeniter versprechen, gerüstet vor den Israeliten herzuziehen, bis jeder sein Erbteil hat; Mose sagt ihnen das Land unter dieser Bedingung zu.",
+ "gist_de": "Sie versprechen, vor den Israeliten in den Krieg zu ziehen; unter dieser Bedingung sagt Mose ihnen das Land zu.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Angebot – Bedingung – Zusage",
+    "range": "NUM.32.16-NUM.32.27",
+    "elements": [
+     {
+      "label": "Pferche und Städte hier; selbst gerüstet vor den Israeliten herziehen und erst zurückkehren, wenn jeder sein Erbteil hat; kein Erbteil auf der anderen Seite des Jordan",
+      "ref": "NUM.32.16-NUM.32.19",
+      "role": "Gaditer und Rubeniter"
+     },
+     {
+      "label": "Was gilt, wenn sie mitziehen, und was, wenn nicht",
+      "ref": "NUM.32.20-NUM.32.24",
+      "role": "Mose",
+      "child": "s2"
+     },
+     {
+      "label": "Kinder, Frauen, Herden und Vieh bleiben in den Städten Gileads; alle für den Kampf Gerüsteten ziehen mit",
+      "ref": "NUM.32.25-NUM.32.27",
+      "role": "Gaditer und Rubeniter"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Gaditer und Rubeniter",
+       "to": "FIG-MOSE",
+       "refs": [
+        "NUM.32.16-NUM.32.19",
+        "NUM.32.25-NUM.32.27"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "Gaditer und Rubeniter",
+       "refs": [
+        "NUM.32.20-NUM.32.24"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Versprechen",
+       "ref": "NUM.32.16-NUM.32.19"
+      },
+      {
+       "kind": "Bedingung",
+       "ref": "NUM.32.20-NUM.32.24"
+      },
+      {
+       "kind": "Versprechen",
+       "ref": "NUM.32.25-NUM.32.27"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "vor JHWH",
+       "refs": [
+        "NUM.32.20",
+        "NUM.32.21",
+        "NUM.32.22",
+        "NUM.32.27",
+        "NUM.32.29",
+        "NUM.32.32"
+       ],
+       "role": "Mose bindet die Zusage an JHWH, und sie nehmen es auf"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "NUM.32.16-NUM.32.27",
+       "kind": "Einlösung",
+       "note": "Ob sie ihr Wort halten, erzählt das Buch Josua ([[JOS.4.12-JOS.4.13]]; [[JOS.22.1-JOS.22.6]])."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "beide Zweige",
+    "range": "NUM.32.20-NUM.32.24",
+    "elements": [
+     {
+      "label": "Rüsten sie sich und ziehen über den Jordan, bis das Land vor JHWH unterworfen ist → frei von Schuld gegenüber JHWH und Israel, und dieses Land gehört ihnen",
+      "ref": "NUM.32.20-NUM.32.22",
+      "role": "wenn ja"
+     },
+     {
+      "label": "Handeln sie nicht so → sie haben gegen JHWH gesündigt, und ihre Sünde wird sie finden",
+      "ref": "NUM.32.23",
+      "role": "wenn nein"
+     },
+     {
+      "label": "Städte und Pferche bauen und tun, was sie gesagt haben",
+      "ref": "NUM.32.24",
+      "role": "Aufforderung"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.32.16-NUM.32.19",
+   "text_de": "Sie wollen Pferche und Städte bauen, aber selbst vor den Israeliten herziehen und erst heimkehren, wenn jeder sein Erbteil bekommen hat.",
+   "reason_de": "Das Angebot, das den Streit löst (Kriterien 1 und 3).",
+   "keywords": [
+    "ziehen vor den Israeliten her",
+    "bis von den Israeliten jeder sein Erbteil bekommen hat"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "NUM.32.20-NUM.32.24",
+   "text_de": "Mose stellt die Bedingung: Ziehen sie mit, sind sie frei von Schuld und das Land gehört ihnen; tun sie es nicht, haben sie gegen JHWH gesündigt.",
+   "reason_de": "Beide Zweige der Bedingung (Kriterien 1 und 2).",
+   "keywords": [
+    "frei von Schuld",
+    "dieses Land gehört euch als Besitz vor JHWH",
+    "dass eure Sünde euch finden wird"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "NUM.32.25-NUM.32.27",
+   "text_de": "Sie versprechen, es zu tun, wie Mose befiehlt, und gerüstet vor JHWH mitzuziehen.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "Deine Knechte werden es tun",
+    "ziehen vor JHWH hinüber in den Krieg"
+   ],
+   "mode": "speech"
+  }
+ ],
+ "omitted_de": [
+  "Dass Kinder und Herden zurückbleiben, steht zweimal (32,16–17.26) – in der Zusammenfassung einmal"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-JORDAN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.32.16-NUM.32.27",
+   "fingerprint": "1a36e512c16b3af5"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Angebot, beide Zweige der Bedingung und Zusage stimmen mit 32,16–27 überein; wer was sagt, ist richtig zugeordnet. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "omitted_de: Frauen nennt nur 32,26, nicht 32,16–17; berichtigt.",
+   "Zusammenfassung: ergänzt, dass JHWH seine Feinde vertreibt (32,21)."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "omitted_de": [
+     "Dass Frauen, Kinder und Vieh in Gilead bleiben, steht zweimal (32,16–17.26) – in der Zusammenfassung einmal"
+    ],
+    "moments": [
+     {
+      "reference": "NUM.32.16-NUM.32.19",
+      "text_de": "Sie wollen Pferche und Städte bauen, aber selbst vor den Israeliten herziehen und erst heimkehren, wenn jeder sein Erbteil bekommen hat.",
+      "reason_de": "Das Angebot, das den Streit löst (Kriterien 1 und 3).",
+      "keywords": [
+       "ziehen vor den Israeliten her",
+       "bis von den Israeliten jeder sein Erbteil bekommen hat"
+      ],
+      "mode": "speech"
+     },
+     {
+      "reference": "NUM.32.20-NUM.32.24",
+      "text_de": "Mose stellt die Bedingung: Ziehen sie mit, sind sie frei von Schuld und das Land gehört ihnen; tun sie es nicht, haben sie gegen JHWH gesündigt.",
+      "reason_de": "Beide Zweige der Bedingung (Kriterien 1 und 2).",
+      "keywords": [
+       "frei von Schuld",
+       "dieses Land gehört euch als Besitz vor JHWH",
+       "dass eure Sünde euch finden wird"
+      ],
+      "mode": "speech"
+     },
+     {
+      "reference": "NUM.32.25-NUM.32.27",
+      "text_de": "Sie sagen zu, es zu tun, wie Mose befiehlt.",
+      "reason_de": "Ausgang (Kriterium 3).",
+      "keywords": [
+       "Deine Knechte werden es tun",
+       "ziehen vor JHWH hinüber in den Krieg"
+      ],
+      "mode": "speech"
+     }
+    ]
+   }
+  }
+ ]
+}

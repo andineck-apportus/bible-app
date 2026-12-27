@@ -90,9 +90,9 @@
       "role": "Wunsch"
      },
      {
-      "label": "Warum bringt er uns in dieses Land? Wir fallen durch das Schwert, Frauen und Kinder werden zur Beute",
+      "label": "Warum bringt JHWH uns in dieses Land? Wir fallen durch das Schwert, Frauen und Kinder werden zur Beute",
       "ref": "NUM.14.3",
-      "role": "Frage an JHWH"
+      "role": "Frage"
      },
      {
       "label": "ein Oberhaupt einsetzen und nach Ägypten zurückkehren",
@@ -106,7 +106,7 @@
    {
     "id": "s3",
     "pattern": "argument",
-    "subtype": "warum sie nicht zurückkehren sollen",
+    "subtype": "warum sie das Volk des Landes nicht fürchten sollen",
     "range": "NUM.14.7-NUM.14.9",
     "elements": [
      {
@@ -125,7 +125,7 @@
       "role": "Aufruf"
      },
      {
-      "label": "Sein Schatten ist gewichen, und JHWH ist mit uns",
+      "label": "Sie sind unser Brot, ihr Schatten ist von ihnen gewichen, und JHWH ist mit uns",
       "ref": "NUM.14.9",
       "role": "Grund"
      }
@@ -186,9 +186,151 @@
    "fingerprint": "e863771e638b3124"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-12-27",
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-27",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Murren, Widerspruch und Drohung stimmen, ebenso wer zu wem redet. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "structure s2: Die Frage in 14,3 geht an Mose und Aaron, nicht an JHWH; Rolle und Beschriftung berichtigt.",
+   "structure s3: Untertitel nach dem Aufruf in 14,9 («nicht fürchten») gefasst; «sie sind unser Brot» als Teil des Grundes ergänzt.",
+   "Züritüütsch: «will» → «wott», Form nach Regelwerk."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Murren – Widerspruch – Drohung – Erscheinung",
+       "range": "NUM.14.1-NUM.14.10",
+       "elements": [
+        {
+         "label": "Die Israeliten weinen und murren gegen Mose und Aaron",
+         "ref": "NUM.14.1-NUM.14.4",
+         "role": "Murren",
+         "child": "s2"
+        },
+        {
+         "label": "Sie fallen vor der ganzen Versammlung auf ihr Gesicht",
+         "ref": "NUM.14.5",
+         "role": "Mose und Aaron"
+        },
+        {
+         "label": "Sie zerreissen ihre Kleider und widersprechen",
+         "ref": "NUM.14.6-NUM.14.9",
+         "role": "Josua und Kaleb",
+         "child": "s3"
+        },
+        {
+         "label": "sagt, man solle sie steinigen",
+         "ref": "NUM.14.10",
+         "role": "Die Gemeinschaft"
+        },
+        {
+         "label": "Seine Herrlichkeit erscheint im Zelt der Begegnung allen Israeliten",
+         "ref": "NUM.14.10",
+         "role": "JHWH"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "NUM.14.2-NUM.14.4"
+          ]
+         },
+         {
+          "who": "Josua und Kaleb",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "NUM.14.7-NUM.14.9"
+          ]
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "NUM.14.28-NUM.14.31"
+          ],
+          "kind": "Vorausblick",
+          "note": "JHWH greift ihre eigenen Worte in [[NUM.14.28-NUM.14.31]] auf: das Sterben in der Wüste und die Kinder als Beute."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "was die Israeliten sagen",
+       "range": "NUM.14.2-NUM.14.4",
+       "elements": [
+        {
+         "label": "Wären wir doch in Ägypten oder in dieser Wüste gestorben!",
+         "ref": "NUM.14.2",
+         "role": "Wunsch"
+        },
+        {
+         "label": "Warum bringt er uns in dieses Land? Wir fallen durch das Schwert, Frauen und Kinder werden zur Beute",
+         "ref": "NUM.14.3",
+         "role": "Frage an JHWH"
+        },
+        {
+         "label": "ein Oberhaupt einsetzen und nach Ägypten zurückkehren",
+         "ref": "NUM.14.3-NUM.14.4",
+         "role": "Entschluss"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "argument",
+       "subtype": "warum sie nicht zurückkehren sollen",
+       "range": "NUM.14.7-NUM.14.9",
+       "elements": [
+        {
+         "label": "Es ist sehr, sehr gut",
+         "ref": "NUM.14.7",
+         "role": "Das Land"
+        },
+        {
+         "label": "Hat JHWH Gefallen an uns, bringt er uns in dieses Land und gibt es uns",
+         "ref": "NUM.14.8",
+         "role": "Bedingung"
+        },
+        {
+         "label": "sich nicht gegen JHWH auflehnen, das Volk des Landes nicht fürchten",
+         "ref": "NUM.14.9",
+         "role": "Aufruf"
+        },
+        {
+         "label": "Sein Schatten ist gewichen, und JHWH ist mit uns",
+         "ref": "NUM.14.9",
+         "role": "Grund"
+        }
+       ],
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

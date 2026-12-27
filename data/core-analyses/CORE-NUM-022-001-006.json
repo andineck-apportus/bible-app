@@ -7,7 +7,7 @@
  "reference": "NUM.22.1-NUM.22.6",
  "target": "TU-NUM-022-001-006",
  "core_de": "Moab fürchtet sich vor Israel, und Balak, der König von Moab, schickt Boten zu Bileam, damit er kommt und ihm das Volk verflucht.",
- "gist_de": "Aus Furcht vor Israel ruft Balak Bileam, damit er das Volk verflucht.",
+ "gist_de": "Aus Furcht vor Israel lässt Balak Bileam rufen, damit er das Volk verflucht.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -27,7 +27,7 @@
       "role": "Lage"
      },
      {
-      "label": "Balak hat gesehen, was Israel den Amoritern angetan hat; Moab fürchtet sich und klagt den Ältesten Midians",
+      "label": "Balak hat gesehen, was Israel den Amoritern angetan hat; Moab fürchtet sich und redet darüber mit den Ältesten Midians",
       "ref": "NUM.22.2-NUM.22.4",
       "role": "Furcht"
      },
@@ -123,9 +123,98 @@
    "fingerprint": "a6adf3036aa1b949"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Furcht, Ruf und Zweck stimmen; Balaks Hoffnung steht als «vielleicht». Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "structure: «klagt den Ältesten Midians» → «redet darüber mit …», weil «klagen» nicht im Text steht.",
+   "gist_de und gsw: «ruft» → «lässt … rufen», weil Balak Boten schickt (22,5)."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "Aus Furcht vor Israel ruft Balak Bileam, damit er das Volk verflucht.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "cause",
+       "subtype": "sehen – fürchten – rufen",
+       "range": "NUM.22.1-NUM.22.6",
+       "elements": [
+        {
+         "label": "Israel lagert in den Steppen Moabs bei Jericho",
+         "ref": "NUM.22.1",
+         "role": "Lage"
+        },
+        {
+         "label": "Balak hat gesehen, was Israel den Amoritern angetan hat; Moab fürchtet sich und klagt den Ältesten Midians",
+         "ref": "NUM.22.2-NUM.22.4",
+         "role": "Furcht"
+        },
+        {
+         "label": "Balak schickt Boten zu Bileam nach Petor",
+         "ref": "NUM.22.5",
+         "role": "Ruf"
+        },
+        {
+         "label": "Bileam soll das Volk verfluchen, damit Balak es vielleicht schlagen und vertreiben kann",
+         "ref": "NUM.22.6",
+         "role": "Zweck"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Moab",
+          "to": "Älteste Midians",
+          "refs": [
+           "NUM.22.4"
+          ]
+         },
+         {
+          "who": "FIG-BALAK",
+          "to": "Bileam, durch Boten",
+          "refs": [
+           "NUM.22.5-NUM.22.6"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "vielleicht",
+          "ref": "NUM.22.6",
+          "note": "Balak hofft auf den Sieg; sicher ist er sich nur, dass Bileams Wort wirkt."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "segnen, verfluchen",
+          "refs": [
+           "NUM.22.6",
+           "NUM.22.12"
+          ],
+          "role": "Balaks Bitte und Gottes Antwort"
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

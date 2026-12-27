@@ -1,0 +1,148 @@
+{
+ "id": "CORE-NUM-030-003-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.30.3-NUM.30.5",
+ "target": "TU-NUM-030-003-005",
+ "core_de": "Gelobt eine Frau in ihrer Jugend im Haus ihres Vaters etwas, entscheidet der Vater: Schweigt er, gelten ihre Gelübde; untersagt er sie an dem Tag, an dem er davon hört, gelten sie nicht, und JHWH wird ihr vergeben.",
+ "gist_de": "Der Vater kann die Gelübde seiner jungen Tochter untersagen, aber nur an dem Tag, an dem er davon hört.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "condition",
+    "subtype": "Fall mit zwei Zweigen",
+    "range": "NUM.30.3-NUM.30.5",
+    "elements": [
+     {
+      "label": "Eine Frau legt in ihrer Jugend im Haus ihres Vaters ein Gelübde ab oder geht eine Verpflichtung ein",
+      "ref": "NUM.30.3",
+      "role": "Fall"
+     },
+     {
+      "label": "Der Vater hört davon und schweigt → alle Gelübde und Verpflichtungen gelten",
+      "ref": "NUM.30.4",
+      "role": "schweigt"
+     },
+     {
+      "label": "Der Vater untersagt es an dem Tag, an dem er es hört → nichts davon gilt; JHWH wird ihr vergeben",
+      "ref": "NUM.30.5",
+      "role": "untersagt es"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "Oberhäupter der Stämme der Israeliten",
+       "refs": [
+        "NUM.30.3-NUM.30.5"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Rechtssatz",
+       "ref": "NUM.30.3-NUM.30.5"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "gelten",
+       "refs": [
+        "NUM.30.4",
+        "NUM.30.5",
+        "NUM.30.7",
+        "NUM.30.9",
+        "NUM.30.11",
+        "NUM.30.12",
+        "NUM.30.13",
+        "NUM.30.14"
+       ],
+       "role": "die Frage, um die sich das Kapitel dreht"
+      },
+      {
+       "word": "an dem Tag",
+       "refs": [
+        "NUM.30.5",
+        "NUM.30.7",
+        "NUM.30.8",
+        "NUM.30.12",
+        "NUM.30.14"
+       ],
+       "role": "die Frist für den Einspruch"
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.30.3-NUM.30.4",
+   "text_de": "Hört der Vater von den Gelübden seiner Tochter und schweigt, dann gelten sie.",
+   "reason_de": "Erster Zweig der Bedingung (Kriterium 1).",
+   "keywords": [
+    "im Haus ihres Vaters",
+    "ihr Vater ihr gegenüber schweigt",
+    "dann gelten alle ihre Gelübde"
+   ]
+  },
+  {
+   "reference": "NUM.30.5",
+   "text_de": "Untersagt er es an dem Tag, an dem er es hört, gilt nichts davon, und JHWH wird ihr vergeben.",
+   "reason_de": "Zweiter Zweig der Bedingung (Kriterium 1).",
+   "keywords": [
+    "an dem Tag untersagt",
+    "JHWH wird ihr vergeben"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wie alt die Tochter ist, sagt der Text nicht – nicht ergänzt"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.30.3-NUM.30.5",
+   "fingerprint": "337899bab0385651"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Beide Zweige (schweigt, untersagt) mit Frist und Folge stimmen mit 30,3–5 überein. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "core_de: «soll es am Vater liegen» → «entscheidet der Vater»; Rechtsfolge, kein Befehl, und sprachlich klarer."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Gelobt eine Frau in ihrer Jugend im Haus ihres Vaters etwas, soll es am Vater liegen: Schweigt er, gelten ihre Gelübde; untersagt er sie an dem Tag, an dem er davon hört, gelten sie nicht, und JHWH wird ihr vergeben."
+   }
+  }
+ ]
+}

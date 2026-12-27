@@ -6,8 +6,8 @@
  "level": "section",
  "reference": "NUM.22.36-NUM.22.41",
  "target": "TU-NUM-022-036-041",
- "core_de": "Balak empfängt Bileam an der Grenze; Bileam sagt ihm, er werde nur das Wort reden, das Gott in seinen Mund legt, und Balak führt ihn nach Bamot-Baal hinauf.",
- "gist_de": "Bileam sagt zu Balak, er werde nur das Wort reden, das Gott in seinen Mund legt.",
+ "core_de": "Balak empfängt Bileam an der Grenze; Bileam sagt ihm, er werde das Wort reden, das Gott in seinen Mund legt, und Balak führt ihn nach Bamot-Baal hinauf.",
+ "gist_de": "Bileam sagt zu Balak, er werde das Wort reden, das Gott in seinen Mund legt.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -27,7 +27,7 @@
       "role": "Empfang"
      },
      {
-      "label": "Balak fragt, warum Bileam nicht gekommen sei; Bileam sagt, er werde nur Gottes Wort reden",
+      "label": "Balak fragt, warum Bileam nicht gekommen sei; Bileam sagt, er werde das Wort reden, das Gott in seinen Mund legt",
       "ref": "NUM.22.37-NUM.22.38",
       "role": "Gespräch"
      },
@@ -112,9 +112,87 @@
    "fingerprint": "8a959a5ea27e39b9"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Empfang, Gespräch, Opfer und Höhe stimmen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "core_de, gist_de, structure: «nur das Wort» → «das Wort», weil «nur» in 22,38 nicht steht."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Balak empfängt Bileam an der Grenze; Bileam sagt ihm, er werde nur das Wort reden, das Gott in seinen Mund legt, und Balak führt ihn nach Bamot-Baal hinauf.",
+    "gist_de": "Bileam sagt zu Balak, er werde nur das Wort reden, das Gott in seinen Mund legt.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Empfang – Opfer – Höhe",
+       "range": "NUM.22.36-NUM.22.41",
+       "elements": [
+        {
+         "label": "Balak geht Bileam bis an die Grenze am Arnon entgegen",
+         "ref": "NUM.22.36",
+         "role": "Empfang"
+        },
+        {
+         "label": "Balak fragt, warum Bileam nicht gekommen sei; Bileam sagt, er werde nur Gottes Wort reden",
+         "ref": "NUM.22.37-NUM.22.38",
+         "role": "Gespräch"
+        },
+        {
+         "label": "In Kirjat-Huzot schlachtet Balak Rinder und Kleinvieh als Opfer",
+         "ref": "NUM.22.39-NUM.22.40",
+         "role": "Opfer"
+        },
+        {
+         "label": "Am Morgen führt er Bileam nach Bamot-Baal; von dort sieht er den Rand des Volkes",
+         "ref": "NUM.22.41",
+         "role": "Höhe"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-BALAK",
+          "to": "FIG-BILEAM",
+          "refs": [
+           "NUM.22.37"
+          ]
+         },
+         {
+          "who": "FIG-BILEAM",
+          "to": "FIG-BALAK",
+          "refs": [
+           "NUM.22.38"
+          ]
+         }
+        ],
+        "open_end": [
+         {
+          "ref": "NUM.22.41",
+          "note": "Ob Bileam flucht oder segnet, bleibt am Ende des Kapitels offen; es folgt [[NUM.23]]."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

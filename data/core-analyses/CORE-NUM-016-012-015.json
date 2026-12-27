@@ -27,7 +27,7 @@
       "role": "Mose"
      },
      {
-      "label": "Sie kommen nicht und werfen Mose vor, was er getan hat",
+      "label": "Sie kommen nicht und machen Mose Vorwürfe",
       "ref": "NUM.16.12-NUM.16.14",
       "role": "Datan und Abiram",
       "child": "s2"
@@ -158,9 +158,133 @@
    "fingerprint": "7fbcfb1af2aa3b88"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-12-27",
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-27",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Weigerung, Vorwürfe und Gebet stimmen; die Weigerung rahmt die Rede. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "structure s1: «werfen Mose vor, was er getan hat» → «machen Mose Vorwürfe», weil der Text nicht sagt, dass die Vorwürfe zutreffen."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "dialogue",
+       "subtype": "Ruf – Weigerung – Gebet",
+       "range": "NUM.16.12-NUM.16.15",
+       "elements": [
+        {
+         "label": "lässt Datan und Abiram rufen",
+         "ref": "NUM.16.12",
+         "role": "Mose"
+        },
+        {
+         "label": "Sie kommen nicht und werfen Mose vor, was er getan hat",
+         "ref": "NUM.16.12-NUM.16.14",
+         "role": "Datan und Abiram",
+         "child": "s2"
+        },
+        {
+         "label": "Wende dich nicht ihrer Gabe zu; keinem habe ich Böses getan",
+         "ref": "NUM.16.15",
+         "role": "Mose zu JHWH"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Datan und Abiram",
+          "to": "FIG-MOSE",
+          "refs": [
+           "NUM.16.12-NUM.16.14"
+          ]
+         },
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GOTT",
+          "refs": [
+           "NUM.16.15"
+          ]
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "frame",
+       "subtype": "«Wir kommen nicht hinauf!» am Anfang und am Schluss",
+       "range": "NUM.16.12-NUM.16.14",
+       "elements": [
+        {
+         "label": "Wir kommen nicht hinauf!",
+         "ref": "NUM.16.12",
+         "role": "Anfang"
+        },
+        {
+         "label": "aus einem Land mit Milch und Honig heraufgeführt, um sie in der Wüste zu töten",
+         "ref": "NUM.16.13",
+         "role": "Vorwurf"
+        },
+        {
+         "label": "Er macht sich auch noch zum Herrscher über sie",
+         "ref": "NUM.16.13",
+         "role": "Vorwurf"
+        },
+        {
+         "label": "in kein Land mit Milch und Honig gebracht, kein Erbteil gegeben",
+         "ref": "NUM.16.14",
+         "role": "Vorwurf"
+        },
+        {
+         "label": "Willst du diesen Männern dort die Augen ausstechen?",
+         "ref": "NUM.16.14",
+         "role": "Vorwurf"
+        },
+        {
+         "label": "Wir kommen nicht hinauf!",
+         "ref": "NUM.16.14",
+         "role": "Schluss"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "zu wenig",
+          "refs": [
+           "NUM.16.9",
+           "NUM.16.13"
+          ],
+          "role": "Datan und Abiram fragen wie Mose: «Ist es zu wenig …?»"
+         }
+        ],
+        "pattern_break": [
+         {
+          "ref": "NUM.16.13",
+          "note": "«Milch und Honig» heisst sonst das zugesagte Land ([[NUM.13.27]]); hier sagen sie es von Ägypten."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

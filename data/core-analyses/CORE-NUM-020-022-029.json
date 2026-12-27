@@ -27,7 +27,7 @@
       "role": "Ankunft"
      },
      {
-      "label": "Aaron soll sterben und nicht in das Land kommen, weil sie sich am Wasser von Meriba aufgelehnt haben",
+      "label": "Aaron soll sterben und wird nicht in das Land kommen, weil sie sich am Wasser von Meriba aufgelehnt haben",
       "ref": "NUM.20.23-NUM.20.24",
       "role": "Ankündigung und Grund"
      },
@@ -79,7 +79,7 @@
  "moments": [
   {
    "reference": "NUM.20.22-NUM.20.26",
-   "text_de": "JHWH sagt, dass Aaron sterben und nicht in das Land kommen soll, weil sie sich am Wasser von Meriba aufgelehnt haben; Mose soll seine Kleider Eleasar anziehen.",
+   "text_de": "JHWH sagt, dass Aaron sterben soll und nicht in das Land kommen wird, weil sie sich am Wasser von Meriba aufgelehnt haben; Mose soll seine Kleider Eleasar anziehen.",
    "reason_de": "Ankündigung, Grund und Auftrag (Kriterien 1 und 3).",
    "keywords": [
     "zu seinen Vorfahren versammelt",
@@ -125,9 +125,120 @@
    "fingerprint": "da2776ada5704458"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ankündigung, Grund, Auftrag und Ausführung sind getrennt; die Amtsübergabe ist als Deutung gekennzeichnet. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Moment 1, structure: «nicht in das Land kommen soll» → «wird», wie in 20,24; Züritüütsch der Zusammenfassung ebenso."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "NUM.20.22-NUM.20.26",
+      "text_de": "JHWH sagt, dass Aaron sterben und nicht in das Land kommen soll, weil sie sich am Wasser von Meriba aufgelehnt haben; Mose soll seine Kleider Eleasar anziehen.",
+      "reason_de": "Ankündigung, Grund und Auftrag (Kriterien 1 und 3).",
+      "keywords": [
+       "zu seinen Vorfahren versammelt",
+       "am Wasser von Meriba",
+       "zieh sie seinem Sohn Eleasar an"
+      ],
+      "mode": "speech"
+     },
+     {
+      "reference": "NUM.20.27-NUM.20.28",
+      "text_de": "Mose tut es vor den Augen der ganzen Gemeinschaft; Aaron stirbt auf dem Gipfel des Berges.",
+      "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+      "keywords": [
+       "wie JHWH es befohlen hatte",
+       "Aaron starb dort auf dem Gipfel"
+      ]
+     },
+     {
+      "reference": "NUM.20.29",
+      "text_de": "Das ganze Haus Israel beweint Aaron dreissig Tage lang.",
+      "reason_de": "Ausgang (Kriterium 3).",
+      "keywords": [
+       "beweinte Aaron dreissig Tage lang"
+      ]
+     }
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "fulfilment",
+       "subtype": "Auftrag und Ausführung",
+       "range": "NUM.20.22-NUM.20.29",
+       "elements": [
+        {
+         "label": "Israel kommt von Kades zum Berg Hor",
+         "ref": "NUM.20.22",
+         "role": "Ankunft"
+        },
+        {
+         "label": "Aaron soll sterben und nicht in das Land kommen, weil sie sich am Wasser von Meriba aufgelehnt haben",
+         "ref": "NUM.20.23-NUM.20.24",
+         "role": "Ankündigung und Grund"
+        },
+        {
+         "label": "Mose soll Aaron und Eleasar auf den Berg führen und Aarons Kleider Eleasar anziehen",
+         "ref": "NUM.20.25-NUM.20.26",
+         "role": "Auftrag"
+        },
+        {
+         "label": "Mose tut es; Aaron stirbt auf dem Gipfel, Mose und Eleasar steigen hinunter",
+         "ref": "NUM.20.27-NUM.20.28",
+         "role": "Ausführung"
+        },
+        {
+         "label": "Israel beweint Aaron dreissig Tage lang",
+         "ref": "NUM.20.29",
+         "role": "Trauer"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "Mose und Aaron",
+          "refs": [
+           "NUM.20.23-NUM.20.26"
+          ]
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "NUM.20.24",
+          "kind": "Rückbezug",
+          "note": "Nimmt [[NUM.20.12-NUM.20.13]] auf."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "NUM.20.26",
+          "note": "Dass Eleasar mit den Kleidern das Amt seines Vaters übernimmt, liegt nahe; dieser Abschnitt sagt es nicht ausdrücklich."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

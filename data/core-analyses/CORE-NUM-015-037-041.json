@@ -86,7 +86,7 @@
       "role": "Denken"
      },
      {
-      "label": "sie halten und nicht Herz und Augen nachlaufen",
+      "label": "sie halten und nicht Herz und Augen nachlaufen, denen sie in ihrer Untreue nachgehen",
       "ref": "NUM.15.39-NUM.15.40",
       "role": "Halten"
      },
@@ -166,9 +166,135 @@
    "fingerprint": "da3d134a7b128218"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-12-27",
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-27",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Auftrag, Zweck und Grund stimmen und stehen als Befohlenes mit «soll». Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "«in ihrer Untreue» (15,39) in Zusammenfassung und structure ergänzt, weil «Kein Glied weggelassen» vermerkt war.",
+   "Titel: «… erinnern an die Gebote» → «… sollen an die Gebote erinnern», weil es befohlen und nicht erzählt ist."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Auftrag – Zweck – Grund",
+       "range": "NUM.15.37-NUM.15.41",
+       "elements": [
+        {
+         "label": "Quasten an die Zipfel der Kleider machen, mit einer Schnur aus blauem Purpur",
+         "ref": "NUM.15.37-NUM.15.38",
+         "role": "Auftrag"
+        },
+        {
+         "label": "vom Sehen zum Halten der Gebote",
+         "ref": "NUM.15.39-NUM.15.40",
+         "role": "Zweck",
+         "child": "s2"
+        },
+        {
+         "label": "Ich bin JHWH, euer Gott, der euch aus Ägypten herausgeführt hat",
+         "ref": "NUM.15.41",
+         "role": "Grund"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-MOSE",
+          "refs": [
+           "NUM.15.38-NUM.15.41"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Gebot",
+          "ref": "NUM.15.38-NUM.15.40",
+          "note": "Rede, die Mose den Israeliten weitersagen soll, von Generation zu Generation."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "DEU.22.12"
+          ],
+          "kind": "Bezug",
+          "note": "Kurz steht das Gebot auch in [[DEU.22.12]]."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "was das Sehen bewirken soll",
+       "range": "NUM.15.39-NUM.15.40",
+       "elements": [
+        {
+         "label": "die Quasten ansehen",
+         "ref": "NUM.15.39",
+         "role": "Sehen"
+        },
+        {
+         "label": "an alle Gebote JHWHs denken",
+         "ref": "NUM.15.39-NUM.15.40",
+         "role": "Denken"
+        },
+        {
+         "label": "sie halten und nicht Herz und Augen nachlaufen",
+         "ref": "NUM.15.39-NUM.15.40",
+         "role": "Halten"
+        },
+        {
+         "label": "für ihren Gott heilig sein",
+         "ref": "NUM.15.40",
+         "role": "Sein"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "nachlaufen – erkunden",
+          "refs": [
+           "NUM.14.34",
+           "NUM.15.39"
+          ],
+          "role": "im Hebräischen dasselbe Verb"
+         },
+         {
+          "word": "Untreue",
+          "refs": [
+           "NUM.14.33",
+           "NUM.15.39"
+          ],
+          "role": "dasselbe Bild für die Untreue gegenüber Gott"
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
