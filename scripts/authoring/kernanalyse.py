@@ -244,6 +244,9 @@ def check_structure(u, errs):
         els = x.get("elements") or []
         if len(els) < 2 and x.get("pattern") not in ("space", "figure"):
             errs.append(f"{xid}: weniger als 2 Glieder")
+        if x.get("pattern") == "sequence" and x.get("visual") == "scenes":   # die App lässt diese Glieder ordnen (Weg «Entdecken»)
+            for l in sorted({e["label"] for e in els if e.get("label") and sum(y.get("label") == e["label"] for y in els) > 1}):
+                errs.append(f"{xid}: zwei Glieder heissen gleich («{l}»); sagen, wer oder was jeweils gemeint ist")
         for i, e in enumerate(els, 1):
             if not e.get("label"):
                 errs.append(f"{xid}: Glied {i} ohne label")

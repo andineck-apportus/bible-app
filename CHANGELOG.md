@@ -7,7 +7,7 @@
 - **3. Mose ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 859 Verse in 116 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Das Buch steht neu in der App, noch ohne Hintergrund, Deutungen und Weiterdenken.
 - **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 38 Entscheide nennen eine gut begründete andere Lesart mit Bewertung.
 - **Zusammenfassungen von Gesetzen** ([VERDICHTUNG.md](docs/VERDICHTUNG.md), Regel 10): Anweisungen bleiben Anweisungen («soll», «darf») und werden nicht zum Bericht.
-- **Werkzeuge:** Die Mundart der Zusammenfassungen wird schon beim Schreiben geprüft, fünf weitere Mundartformen fallen auf («Böim», «deet» …), und hebräische Wörter mit Bindestrich (Maqqef) gelten in den Entscheiden nicht mehr als Fehler. Neu im Regelwerk der Mundart: wann der unbestimmte Artikel zusammengezogen wird («vomene», aber «mit eme»).
+- **Werkzeuge:** Die Mundart der Zusammenfassungen wird schon beim Schreiben geprüft, fünf weitere Mundartformen fallen auf («Böim», «deet» …), und hebräische Wörter mit Bindestrich (Maqqef) gelten in den Entscheiden nicht mehr als Fehler. Gleich lautende Schritte in einer Kernanalyse werden gemeldet, weil die App sie im Weg «Entdecken» ordnen lässt. Neu im Regelwerk der Mundart: wann der unbestimmte Artikel zusammengezogen wird («vomene», aber «mit eme»).
 - Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft.
 
 ## v1.23 — 2026-12-28 — 1. Mose 1–27 übersetzt

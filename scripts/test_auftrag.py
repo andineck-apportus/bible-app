@@ -105,4 +105,14 @@ import kernanalyse  # noqa: E402
 k1 = json.loads((B.D / "core-analyses/CORE-JON-001.json").read_text(encoding="utf-8"))
 assert k1["basis"] == kernanalyse.grundlage("chapter", k1["reference"], [x.removeprefix("CORE-") for x in k1["children"]])
 
+# 8. Gleich lautende Glieder einer Szenenfolge fallen auf (die App lässt sie ordnen); an der Fassung im Bestand geprüft
+e8 = next(u for u in json.loads((kernanalyse.SRC / "LEV-016.json").read_text(encoding="utf-8")) if u["suffix"] == "LEV-016-020-028")
+f8 = []
+kernanalyse.check_structure(e8, f8)
+assert not f8, f8
+els8 = e8["structure"]["units"][0]["elements"]
+els8[7]["label"] = els8[5]["label"]
+kernanalyse.check_structure(e8, f8)
+assert len(f8) == 1 and "heissen gleich" in f8[0], f8
+
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")
