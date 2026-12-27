@@ -1,4 +1,6 @@
-# Bauen, prüfen und veröffentlichen (Cloudflare Pages, https://atmo-bible.pages.dev/).
+# Bauen, prüfen und veröffentlichen (Cloudflare Pages, https://levelbible.pages.dev/).
+# Die frühere Adresse https://atmo-bible.pages.dev/ erhält denselben Stand und zeigt einen Hinweis auf die neue: Markierungen und
+# Notizen hängen im Browser an der Adresse, eine Umleitung würde sie unerreichbar machen.
 # Bei Pull Requests: bauen und prüfen. Bei jedem Push auf main: zusätzlich veröffentlichen.
 # Geheimnisse im Repo (Settings → Secrets and variables → Actions):
 #   CLOUDFLARE_API_TOKEN   Token mit Recht «Cloudflare Pages: Edit»
@@ -19,7 +21,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  PAGES_PROJECT: atmo-bible
+  PAGES_PROJECT: levelbible
+  PAGES_PROJECT_ALT: atmo-bible
 
 jobs:
   daten:
@@ -88,3 +91,9 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy site --project-name=${{ env.PAGES_PROJECT }} --branch=main --commit-dirty=true
+      - name: Frühere Adresse nachführen
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy site --project-name=${{ env.PAGES_PROJECT_ALT }} --branch=main --commit-dirty=true

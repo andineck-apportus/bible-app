@@ -2,7 +2,7 @@
 
 ## Grundsatz (festgelegt 2026-10-09)
 
-Das Projekt soll **so frei wie möglich** sein. Betreiber der App ist ein gemeinnütziger Verein; das Projekt verfolgt keinen Erwerbszweck, sondern will neues Wissen schaffen und zugänglich verbreiten.
+Das Projekt soll **so frei wie möglich** sein. Betreiber der App ist der gemeinnützige Verein Christliche Lebensschulung CLS; das Projekt verfolgt keinen Erwerbszweck, sondern will neues Wissen schaffen und zugänglich verbreiten.
 
 Die Daten sind in **zwei Schichten** getrennt:
 

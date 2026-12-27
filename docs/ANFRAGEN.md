@@ -44,11 +44,11 @@ Was ein Verein nicht ändert: Geschützte Werke (NA28, BHQ, BDAG) bleiben gesch�
 
 In der Schweiz entsteht ein Verein mit schriftlichen Statuten und einer Gründungsversammlung (Art. 60 ff. ZGB); ein Eintrag ins Handelsregister ist meist nicht nötig. Für eine Steuerbefreiung wegen Gemeinnützigkeit entscheidet die kantonale Steuerverwaltung. Keine Rechtsberatung; für Statuten und Steuerfragen eine Fachperson beiziehen.
 
-Die Entwürfe unten sind so geschrieben, dass sie mit oder ohne Verein passen: `[Absender]` ist entweder der Verein oder Andi Neck als Projektverantwortlicher.
+Absender der Entwürfe unten ist der Trägerverein Christliche Lebensschulung CLS (Entscheid Andi Neck 2026-12-27), unterschrieben von Andi Neck.
 
 ## Entwürfe
 
-Platzhalter: `[Absender]`, `[Adresse]`, `[Link]` (App oder GitHub `andineck-apportus/bible-app`), `[Datum]`.
+Platzhalter: `[Adresse]` (Postadresse des Vereins; steht bewusst nicht in diesem öffentlichen Repository), `[Datum]`.
 
 ### 1. Deutsche Bibelgesellschaft (Deutsch)
 
@@ -56,7 +56,7 @@ Platzhalter: `[Absender]`, `[Adresse]`, `[Link]` (App oder GitHub `andineck-appo
 >
 > Sehr geehrte Frau Raiser
 >
-> [Absender] entwickelt eine frei zugängliche Studien-App, die die Bibel aus dem Urtext erschliesst: eigene Übersetzungen aus dem Hebräischen und Griechischen mit Wortzuordnung, Lesarten mit Bewertung ihrer Gesichertheit und Hintergrund zur Entstehung. Ziel ist, die Bibel für das Studium verständlicher zu machen; das Projekt ist gemeinnützig und verfolgt keinen Erwerbszweck. Eine Vorschau: [Link].
+> Der gemeinnützige Verein Christliche Lebensschulung CLS entwickelt eine frei zugängliche Studien-App, die die Bibel aus dem Urtext erschliesst: eigene Übersetzungen aus dem Hebräischen und Griechischen mit Wortzuordnung, Lesarten mit Bewertung ihrer Gesichertheit und Hintergrund zur Entstehung. Ziel ist, die Bibel für das Studium verständlicher zu machen; das Projekt ist gemeinnützig und verfolgt keinen Erwerbszweck. Eine Vorschau: https://levelbible.pages.dev/.
 >
 > Wir verwenden bisher nur offen lizenzierte Daten (SBLGNT mit Apparat, Westminster Leningrad Codex, MACULA). Die grösste Lücke ist ein kuratierter textkritischer Apparat. Wir fragen deshalb an, ob und zu welchen Bedingungen wir folgende Daten in der App verwenden dürfen:
 >
@@ -67,7 +67,7 @@ Platzhalter: `[Absender]`, `[Adresse]`, `[Link]` (App oder GitHub `andineck-appo
 > Die Daten würden getrennt von unseren frei lizenzierten Inhalten gespeichert, mit vollständiger Quellenangabe angezeigt und nicht an Dritte weitergegeben. Gerne beschreiben wir Umfang und technische Umsetzung genauer.
 >
 > Freundliche Grüsse
-> [Absender], [Adresse]
+> Andi Neck, Christliche Lebensschulung CLS, [Adresse]
 
 ### 2. INTF Münster (Deutsch)
 
@@ -76,14 +76,14 @@ Platzhalter: `[Absender]`, `[Adresse]`, `[Link]` (App oder GitHub `andineck-appo
 > Sehr geehrter Herr Professor Strutwolf
 > Sehr geehrte Damen und Herren
 >
-> [Absender] entwickelt eine frei zugängliche Studien-App zum Neuen Testament, die Lesarten bis zu den Handschriften nachvollziehbar macht ([Link]). Bisher ordnen wir Handschriften maschinell aus den CNTR-Transkriptionen den Variantenstellen des SBLGNT-Apparats zu und kennzeichnen das als ungeprüft.
+> Der gemeinnützige Verein Christliche Lebensschulung CLS entwickelt eine frei zugängliche Studien-App zum Neuen Testament, die Lesarten bis zu den Handschriften nachvollziehbar macht (https://levelbible.pages.dev/). Bisher ordnen wir Handschriften maschinell aus den CNTR-Transkriptionen den Variantenstellen des SBLGNT-Apparats zu und kennzeichnen das als ungeprüft.
 >
 > Wir möchten stattdessen auf die Daten der digitalen Editio Critica Maior zurückgreifen, zuerst für Markus: Variantenstellen, Lesarten und Zeugen. Dürfen wir diese Daten in der App anzeigen und speichern, und unter welcher Lizenz? Ausserdem möchten wir wissen, ob die Transkriptionen über die NTVMR-Schnittstelle unter CC BY 4.0 genutzt werden dürfen und ob es Regeln für die Zahl der Abfragen gibt.
 >
 > Das Projekt ist gemeinnützig; alle Daten erscheinen mit Quellenangabe, und Korrekturen melden wir gerne zurück.
 >
 > Freundliche Grüsse
-> [Absender], [Adresse]
+> Andi Neck, Christliche Lebensschulung CLS, [Adresse]
 
 ### 3. CATSS (Englisch, Vorabfrage per E-Mail)
 
@@ -91,12 +91,12 @@ Platzhalter: `[Absender]`, `[Adresse]`, `[Link]` (App oder GitHub `andineck-appo
 >
 > Dear Professor Kraft,
 >
-> We are building a free, non-commercial Bible study application that explains the biblical text from the original languages ([Link]). We would like to use the CATSS LXX morphological text, under the terms of the CCAT user declaration, to show the Septuagint alongside the Hebrew text.
+> We are building a free, non-commercial Bible study application that explains the biblical text from the original languages (https://levelbible.pages.dev/). We would like to use the CATSS LXX morphological text, under the terms of the CCAT user declaration, to show the Septuagint alongside the Hebrew text.
 >
 > Could you tell us whether the user declaration is still to be sent to the address in the readme (201 Logan Hall), or whether there is a current form or e-mail procedure? We will acknowledge CATSS in the application and keep the data separate from our openly licensed content.
 >
 > With kind regards,
-> [Absender], [Adresse]
+> Andi Neck, Christliche Lebensschulung CLS, [Adresse]
 
 ### 4. United Bible Societies (Englisch)
 
@@ -104,14 +104,14 @@ Platzhalter: `[Absender]`, `[Adresse]`, `[Link]` (App oder GitHub `andineck-appo
 >
 > Dear Sir or Madam,
 >
-> [Absender] is developing a free, non-profit Bible study application that translates directly from the Hebrew and Greek, with word-by-word alignment and explanations for readers without the biblical languages ([Link]). We use MACULA Hebrew and MACULA Greek (CC BY 4.0).
+> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) is developing a free, non-profit Bible study application that translates directly from the Hebrew and Greek, with word-by-word alignment and explanations for readers without the biblical languages (https://levelbible.pages.dev/). We use MACULA Hebrew and MACULA Greek (CC BY 4.0).
 >
 > The MACULA files also contain data from the Semantic Dictionary of Biblical Hebrew and the MARBLE semantic domains, marked "used with permission". We have left these fields out. May we use them in our application, and under what conditions? They would be shown with full attribution and not passed on to third parties.
 >
 > If this address is not the right one, we would be grateful for a pointer to the responsible office.
 >
 > With kind regards,
-> [Absender], [Adresse]
+> Andi Neck, Christliche Lebensschulung CLS, [Adresse]
 
 ### 5. Crossway / Tyndale House (Englisch)
 
@@ -119,10 +119,10 @@ Platzhalter: `[Absender]`, `[Adresse]`, `[Link]` (App oder GitHub `andineck-appo
 >
 > Dear Sir or Madam,
 >
-> [Absender] is developing a free, non-profit Bible study application that shows textual variants of the Greek New Testament with the editions that support each reading ([Link]). We currently compare the SBLGNT, Westcott-Hort, Robinson-Pierpont and others. We would like to add the Tyndale House Greek New Testament as a comparison text, word by word. May we use the text for this purpose, and under what conditions?
+> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) is developing a free, non-profit Bible study application that shows textual variants of the Greek New Testament with the editions that support each reading (https://levelbible.pages.dev/). We currently compare the SBLGNT, Westcott-Hort, Robinson-Pierpont and others. We would like to add the Tyndale House Greek New Testament as a comparison text, word by word. May we use the text for this purpose, and under what conditions?
 >
 > With kind regards,
-> [Absender], [Adresse]
+> Andi Neck, Christliche Lebensschulung CLS, [Adresse]
 
 ### 6. Bilder: Israel Antiquities Authority, CSNTM (Englisch, Vorlage)
 
@@ -130,14 +130,14 @@ Platzhalter: `[Absender]`, `[Adresse]`, `[Link]` (App oder GitHub `andineck-appo
 >
 > Dear Sir or Madam,
 >
-> [Absender] is developing a free, non-profit Bible study application ([Link]). Where manuscripts differ, readers can trace a reading back to the manuscript. We would like to show the following image(s) next to our transcription:
+> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) is developing a free, non-profit Bible study application (https://levelbible.pages.dev/). Where manuscripts differ, readers can trace a reading back to the manuscript. We would like to show the following image(s) next to our transcription:
 >
 > - [Handschrift / Inventarnummer, Seite, Bibelstelle, Bild-ID oder Link]
 >
 > The images would be shown at screen resolution with full credit as you specify, not offered for download, and not passed on. Please let us know whether this is possible and what conditions or fees apply. [Nur CSNTM: We understand that the owning institution's permission is also needed; please let us know whom to contact.]
 >
 > With kind regards,
-> [Absender], [Adresse]
+> Andi Neck, Christliche Lebensschulung CLS, [Adresse]
 
 ### 7. BibleProject und BibleProject – Deutsch (Deutsch; englische Fassung sinngemäss an legal@bibleproject.com)
 
@@ -151,7 +151,7 @@ Frage 1 klärt, ob das so gewünscht ist.
 >
 > Guten Tag
 >
-> [Absender] entwickelt eine kostenlose, werbefreie App zum Lesen und Verstehen der Bibel ([Link]). Auf den Ebenen Testament
+> Der gemeinnützige Verein Christliche Lebensschulung CLS entwickelt eine kostenlose, werbefreie App zum Lesen und Verstehen der Bibel (https://levelbible.pages.dev/). Auf den Ebenen Testament
 > und Buch möchten wir Ihre Übersichtsvideos und Poster zeigen, statt eigene Übersichtsbilder zu erstellen:
 >
 > - Videos: eingebettet über YouTube (Kanal «BibleProject – Deutsch»), unverändert, nicht auf unseren Servern.
@@ -167,7 +167,7 @@ Frage 1 klärt, ob das so gewünscht ist.
 > 2. Wünschen Sie einen anderen Wortlaut für den Hinweis?
 >
 > Freundliche Grüsse
-> [Absender], [Adresse]
+> Andi Neck, Christliche Lebensschulung CLS, [Adresse]
 
 ## Protokoll
 

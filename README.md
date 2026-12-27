@@ -1,6 +1,6 @@
-# Atmo Bible
+# Level Bible
 
-**Atmo Bible – open, free, from overview to original.** (Repository `bible-app`)
+**Level Bible – open, free, from overview to original.** (Repository `bible-app`)
 
 
 Git-versionierter Bibel-Wissensfundus: Quellen, Textbefunde, konkurrierende Interpretationen, Prinzipien und kontextabhängige Anwendungen nachvollziehbar miteinander verbinden.
@@ -13,7 +13,7 @@ Vorhanden sind rund 15 000 strukturierte Datensätze, darunter:
 - die Pilotstudie Mk 3,22–30 mit Befunden, Deutungen, Prinzip, Anwendung und einer vollständigen deutschen Arbeitsübersetzung mit Wortzuordnung (KI-Entwurf, ungeprüft),
 - eine einheitliche Bibelstellen-Konvention, ein generisches Schema und ein Validator.
 
-**Die App** (`app/lesefluss/`, https://atmo-bible.pages.dev/): ungestört lesen, an jeder Stelle eintauchen. Sechs Ebenen von der ganzen Bibel bis zum Vers; der Text steht links, der Kontext rechts (am Smartphone als Blatt): Damals, Verstehen, Urtext mit Handschriften, Verweise, eigene Notizen. Dazu Zugänge über Menschen (Stammbaum), Orte und Reisen (Karte) und Zeit. Wie gearbeitet wird, steht versioniert in der App unter «So arbeiten wir». [Regeln der Darstellung, Daten und Grenzen](docs/LESEFLUSS.md).
+**Die App** (`app/lesefluss/`, https://levelbible.pages.dev/): ungestört lesen, an jeder Stelle eintauchen. Sechs Ebenen von der ganzen Bibel bis zum Vers; der Text steht links, der Kontext rechts (am Smartphone als Blatt): Damals, Verstehen, Urtext mit Handschriften, Verweise, eigene Notizen. Dazu Zugänge über Menschen (Stammbaum), Orte und Reisen (Karte) und Zeit. Wie gearbeitet wird, steht versioniert in der App unter «So arbeiten wir». [Regeln der Darstellung, Daten und Grenzen](docs/LESEFLUSS.md).
 
 Die frühere App und alle eigenen Bilder liegen seit 2026-12-26 im [Archiv](archive/bilder-2026-12/README.md). SQLite-Projektion und Handschriftenbelege für alle Bücher fehlen noch.
 
@@ -118,7 +118,7 @@ Bedienung der App prüfen (Node.js ≥ 18, Playwright mit Chromium): `node scrip
 
 ## Veröffentlichung
 
-GitHub Actions (`.github/workflows/deploy.yml`) baut und prüft bei jedem Pull Request; bei jedem Push auf `main` wird `build/bible/` zusätzlich auf **Cloudflare Pages** (Projekt `atmo-bible`) veröffentlicht. Der Branch `ui-zoom-lesefluss` geht ohne die langen Prüfungen auf die Vorschau https://atmo-bible-feature.pages.dev/ (`deploy-feature.yml`). Die Pakete tragen eine Prüfsumme in der Adresse (`?v=…`) und dürfen deshalb lange im Cache bleiben; `index.html` wird immer neu geprüft. `lesen.html` leitet auf die App weiter.
+GitHub Actions (`.github/workflows/deploy.yml`) baut und prüft bei jedem Pull Request; bei jedem Push auf `main` wird `build/bible/` zusätzlich auf **Cloudflare Pages** (Projekt `levelbible`) veröffentlicht, dazu auf die frühere Adresse https://atmo-bible.pages.dev/, die auf die neue hinweist. Der Branch `ui-zoom-lesefluss` geht ohne die langen Prüfungen auf die Vorschau https://atmo-bible-feature.pages.dev/ (`deploy-feature.yml`). Die Pakete tragen eine Prüfsumme in der Adresse (`?v=…`) und dürfen deshalb lange im Cache bleiben; `index.html` wird immer neu geprüft. `lesen.html` leitet auf die App weiter.
 
 Einmalig nötig: im Repo die Geheimnisse `CLOUDFLARE_API_TOKEN` (Recht «Cloudflare Pages: Edit») und `CLOUDFLARE_ACCOUNT_ID` hinterlegen.
 

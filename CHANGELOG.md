@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.11 — 2026-12-27 — Level Bible
+
+- Neuer Name «Level Bible» und neue Adresse https://levelbible.pages.dev/.
+- Die frühere Adresse bleibt erreichbar und zeigt einen Hinweis. Markierungen und Notizen lassen sich dort als Datei speichern und an der neuen Adresse einlesen; bestehende Dateien passen weiterhin.
+- Entwürfe der Anfragen mit Trägerverein und neuer Adresse.
+
 ## v1.10 — 2026-12-27 — Sprachen auf der Karte, Kontext von Anfang an
 
 - Neu: Karte der Sprachen in neun Zeiten, mit Stellen, an denen man sie in der Bibel hört. Dazu ein Satz «Was man sprach» unter «Damals» und «Zeit». Entwurf, fachlich nicht geprüft.

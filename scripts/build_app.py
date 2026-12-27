@@ -147,7 +147,7 @@ for marke, inhalt in (("/*__STIL__*/", (QUELLE / "stil.css").read_text(encoding=
     seite = seite.replace(marke, inhalt)
 (ZIEL / "index.html").write_text(seite, encoding="utf-8")
 # frühere Adresse der Probe: Links und gemerkte Seiten führen weiter
-(ZIEL / "lesen.html").write_text('<!doctype html><meta charset="utf-8"><title>Atmo Bible</title><script>location.replace("./"+location.hash)</script><a href="./">Atmo Bible</a>\n', encoding="utf-8")
+(ZIEL / "lesen.html").write_text('<!doctype html><meta charset="utf-8"><title>Level Bible</title><script>location.replace("./"+location.hash)</script><a href="./">Level Bible</a>\n', encoding="utf-8")
 shutil.copytree(QUELLE / "fonts", ZIEL / "fonts", dirs_exist_ok=True)   # Literata und Figtree, SIL OFL 1.1
 KURZ = "".join(f"/{x}\n  Cache-Control: no-cache\n" for x in ("", "index.html", "lesen.html"))
 LANG = "".join(f"/{x}/*\n  Cache-Control: public, max-age=31536000, immutable\n" for x in ("b", "l", "n", "w", "z"))
