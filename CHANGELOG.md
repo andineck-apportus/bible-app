@@ -2,6 +2,14 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.17 — 2026-12-27 — Lesarten für die ganze Bibel
+
+- **Neues Testament, 18 weitere Bücher:** alle 3100 Einträge des SBLGNT-Apparats mit Bewertung der Ausgaben, die Wörter der gedruckten Ausgaben (STEPBible TAGNT) sowie 88 frühe Handschriften und Einzeltexte (CNTR, CC BY-SA 4.0), dazu fünf Ausgabentexte je Buch.
+- **Altes Testament, 36 weitere Bücher:** geschriebene und gelesene Form (Ketiv/Qere, STEPBible TAHOT). 152 Wörter der Quelle sind Ergänzungen nach der Septuaginta; sie sind als solche aufgeführt und nicht zugeordnet.
+- Jahrhundert und Aufbewahrungsort der 60 neuen Handschriften mit Gregory-Aland-Nummer und von 𝔓99 stammen aus der Liste des INTF; bei den übrigen 17 nennt die Quelle nichts, das steht so im Datensatz.
+- Abweichende Verszählung (Apg 19,40–41; 2 Kor 13,12–14; Offb 12,18) ist wortgenau umgerechnet. Zwei Stellen, die ein Schreiber doppelt geschrieben hat (Röm 4,4–5 im Vaticanus, 1 Thess 2,13–14 im Sinaiticus), sind mit beiden Fassungen erhalten und gekennzeichnet.
+- Alles ist ungeprüft übernommen und in der App noch nicht zu sehen.
+
 ## v1.16 — 2026-12-27 — Urtext der ganzen Bibel
 
 - **Urtext und Grammatik für alle 66 Bücher:** neu 36 Bücher des Alten Testaments (Westminster Leningrad Codex über MACULA Hebrew) und 18 des Neuen (SBLGNT mit MACULA Greek). Der hebräische Text aller 23 213 Verse stimmt in Konsonanten und Vokalen mit der unabhängigen Ausgabe der Open Scriptures Hebrew Bible überein (maschineller Vergleich). Aramäische Wörter sind gekennzeichnet.

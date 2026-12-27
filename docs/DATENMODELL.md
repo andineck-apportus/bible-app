@@ -13,9 +13,9 @@
 | tokens | token_set | 1190 | Urtext aller 66 Bücher, ein Set je Kapitel: SBLGNT (260 Kapitel, 137 741 Wörter) und WLC (929 Kapitel, 305 517 Wörter in 469 476 Morphemen); dazu das abgelöste Pilot-Set Mk 3,22–30 (`deprecated`) |
 | annotations | annotation_set | 1190 | Sprachliche Annotation je Token: MACULA Greek und MACULA Hebrew je Kapitel für alle 66 Bücher; MorphGNT für Mk 3,22–30 (Pilot) |
 | counts | lemma_count | 67 | Zählungen je Buch (MACULA) für alle 66 Bücher, Pilot (MorphGNT) |
-| variants | variant | 2884 | Stellen auf Editionsebene aus dem SBLGNT-Apparat: Markus 929, Matthäus 820, Lukas 1133 (`variants/sblgntapp-*/`); 2 Stellen mit berichteten Handschriften (Arbeitsnotizen) |
+| variants | variant | 6914 | Stellen auf Editionsebene aus dem SBLGNT-Apparat für alle 27 Bücher des Neuen Testaments (`variants/sblgntapp-*/`); weicht die Zählung des SBLGNT ab, steht sie in `source_reference` (z. B. Offb 12,18); 2 Stellen mit berichteten Handschriften (Arbeitsnotizen) |
 | textual-decisions | dataset (`kind: textual_decisions`) | 39 | Beurteilte Textstellen zum hebräischen Alten Testament je Buch (UBS HOTTP, CC BY-SA 4.0); Stellen hebräisch in `refs`, abweichende Navigationszählung in `nav`; Bewertung und Gründe in `methods/METHOD-UBS-HOTTP.json` |
-| assessments | assessment_set | 68 | Gesichertheitsbewertungen je Kapitel nach einer offengelegten Methode |
+| assessments | assessment_set | 260 | Gesichertheitsbewertungen je Kapitel nach einer offengelegten Methode |
 | methods | assessment_method | 2 | Beschreibung einer Bewertungsmethode mit Annahmen und Grenzen |
 | findings | finding | 11 | Textliche/literarische/textkritische Befunde |
 | decisions | editorial_decision | 1 | Frühere Lesartpräferenz (historisch; künftig als Bewertung) |
@@ -30,14 +30,14 @@
 | questions | open_question | 3 | Offene Forschungsfrage |
 | tags | tag | 11 | Kontrollierte Tags |
 | navigation | navigation_structure | 1 | Kanon- und Zählgerüst für die Navigation: Testamente, Buchgruppen, Bücher mit Versen je Kapitel (protestantischer Kanon, KJV-Zählung als Testkonfiguration) |
-| witnesses | witness | 15 | Textzeugen: sechs Majuskeln, die Papyri 𝔓45 und 𝔓75 sowie sieben Amulette bzw. Einzeltexte mit dem Vaterunser (Trismegistos-Nummer); mit Gregory-Aland-Nummer, Sigle, Datierung, Material, Aufbewahrungsort, kurzer Beschreibung und Links zu Abbildungen/Katalog |
-| witness-texts | witness_transcription | 46 | Transkriptionen je Textzeuge (`witness`) oder Ausgabe (`edition`) für Matthäus, Markus und Lukas, Format MES, Herkunft mit Commit und SHA-256 (CNTR, CC BY-SA 4.0) |
+| witnesses | witness | 330 | Textzeugen: Majuskeln, Papyri, Minuskeln und Lektionare (IGNTP, CNTR) sowie Amulette bzw. Einzeltexte (Trismegistos-Nummer); nennt die Quelle Ort oder Datierung nicht, steht das so im Datensatz; mit Gregory-Aland-Nummer, Sigle, Datierung, Material, Aufbewahrungsort, kurzer Beschreibung und Links zu Abbildungen/Katalog |
+| witness-texts | witness_transcription | 446 | Transkriptionen je Textzeuge (`witness`) oder Ausgabe (`edition`) und Buch: Septuaginta nach Swete (46), Handschriften und Ausgaben für alle 27 Bücher des Neuen Testaments (400), Format MES; `verses` in der Zählung der Navigation, abweichende Verse der Quelle in `source_references`, vom Schreiber wiederholte Verse in `repeated_by_scribe`; Herkunft mit Commit und SHA-256 (CNTR, CC BY-SA 4.0) |
 | witness-readings | witness_reading_set | 3 | Maschinelle Zuordnung «welche Handschrift/Ausgabe hat welche Lesart» für Mk 3,20–35, Mt 6,5–15 und Lk 11,1–4, getrennt nach Erstschrift und Korrektur, mit Textausschnitt (`METHOD-AUTO-COLLATION-V1`) |
 | background | background_note | 25 | Hintergrund damals zu Mk 3,20–35 und zum Vaterunser: Zeit, Ort, Kultur, Religion; je mit `context`, `subject`, `reference`, `topic_de`, `text_de`, `confidence`, optional `uncertain_de`, `evidence_refs` (Bibelstellen) und `sources_de` (ausserbiblische Fundstellen, nur zitiert) |
 | crossrefs | crossref_set | 66 | Querverweise je Ausgangsbuch (OpenBible.info, CC BY): je Vers die Ziele mit Stimmen, nach Stimmen sortiert; Zielbereiche über Buchgrenzen geteilt und markiert. Der Validator prüft alle Stellen. |
 | summaries | summary | 85 | Zusammenfassungen je Ebene (Bibel, Testament, Gruppe, Buch, Kapitel); `scope`, `reference`, `group`, `text_de`; alle `draft` |
 | lexica | lexicon | 4 | Wörterbücher (seit v0.39): UBS Dictionary of the Greek NT und of Biblical Hebrew (CC BY-SA 4.0), STEPBible TBESG/TBESH (Kurzglossen, CC BY 4.0); nur Einträge für Wörter der importierten Bücher |
-| tagged-alignments | tagged_text_alignment | 11 | Zuordnung getaggter Fremdtexte zu unseren Tokens (seit v0.39): STEPBible TAGNT (Ausgaben je Wort, NT) und TAHOT (Ketiv/Qere, dStrong je Morphem, AT) |
+| tagged-alignments | tagged_text_alignment | 66 | Zuordnung getaggter Fremdtexte zu unseren Tokens (seit v0.39): STEPBible TAGNT (Ausgaben je Wort, NT) und TAHOT (Ketiv/Qere, dStrong je Morphem, AT) |
 
 Gesamt: 3441 Datensätze im freien Kern (`data/`), 0 in der Studienschicht (`data-nc/`).
 

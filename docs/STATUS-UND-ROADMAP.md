@@ -7,13 +7,15 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
 Übersetzt sind 4204 von 31 102 Versen (235 Abschnitte in Hochdeutsch und Züritüütsch).
 
-**Bereit:** Urtext und Grammatik für alle 66 Bücher (v1.16); Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
+**Bereit:** Urtext und Grammatik für alle 66 Bücher (v1.16); Lesarten für alle 66 Bücher (v1.17); Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
 
-**Vor der Übersetzung der übrigen Bücher noch offen – Lesarten:** Für die 12 übersetzten Bücher liegen sie vor, für die neu importierten nicht:
-- 18 Bücher des Neuen Testaments: Apparat des SBLGNT, Wörter der gedruckten Ausgaben (STEPBible TAGNT) und Handschriften bis 400 n. Chr. (CNTR).
-- 36 Bücher des Alten Testaments: geschriebene und gelesene Form (Ketiv/Qere, STEPBible TAHOT). Der importierte Text folgt der gelesenen Form.
+**Lesarten (v1.17):**
+- 18 weitere Bücher des Neuen Testaments: alle 3100 Einträge des SBLGNT-Apparats, die Wörter der gedruckten Ausgaben (STEPBible TAGNT) und 88 frühe Handschriften und Einzeltexte (CNTR). Die Zuordnung der Handschriften zu den Lesarten (`scripts/collate_witnesses.py`) entsteht wie bisher je Abschnitt beim Übersetzen.
+- 36 weitere Bücher des Alten Testaments: geschriebene und gelesene Form (Ketiv/Qere, STEPBible TAHOT). Der importierte Text folgt der gelesenen Form. Ohne Zuordnung bleiben über alle 39 Bücher 8 Zeilen der Quelle und 4 Wörter des hebräischen Texts; sie stehen in den Berichten `reports/stepbible-tagged-*.json`.
 
-Röm 16,25–27 steht im SBLGNT nicht im Text, wohl aber in den meisten Übersetzungen. Wie die Übersetzung solche Verse zeigt, ist vor dem Römerbrief zu entscheiden; betroffen sind 18 Verse der KJV (`scripts/test_versification.py` listet sie).
+**Offen bei den schon übersetzten Büchern:** Die Quelle CNTR enthält für die Evangelien, Philipper und 1 Johannes weitere frühe Handschriften und Einzeltexte (für Matthäus und Lukas u. a. 𝔓1, 𝔓4, 𝔓64, 𝔓69), die früher nicht übernommen wurden. Zudem liest das verbesserte Werkzeug 11 Einträge des Apparats, die bisher als nicht zuordenbar galten (Mk 7,21; Lk 24,40.51.52; 1 Joh 1,7; 3,7; 5,10; 5,18; 2 Joh 5.12; 3 Joh 4). Beides verändert die Belege zu veröffentlichten Übersetzungen und braucht darum einen eigenen Durchgang mit Beurteilung.
+
+**Vor dem Römerbrief zu entscheiden:** Röm 16,25–27 steht im SBLGNT nicht im Text, wohl aber in den meisten Übersetzungen. Wie die Übersetzung solche Verse zeigt, ist noch nicht geregelt; betroffen sind 18 Verse der KJV (`scripts/test_versification.py` listet sie).
 
 **Vor der Übersetzung des Alten Testaments:**
 1. Erledigt (v1.14): Der textkritische Bericht der UBS (HOTTP) liegt mit 4515 Stellen in `data/textual-decisions/`.
