@@ -84,7 +84,7 @@ html:not(.hatctx) .ctx{display:none}
 .flow .kn b{font-size:3em;line-height:1;font-weight:650;letter-spacing:-.03em;color:var(--st)}
 .flow h3{margin:1.7em 0 .35em;font:600 calc(16px*var(--fs))/1.35 var(--ui);text-wrap:balance}
 .flow .kn+h3{margin-top:.7em}
-.flow h3 button{padding:4px 0;font:inherit;text-align:left;color:var(--ink2)}
+.flow h3 button{max-width:100%;overflow-wrap:anywhere;hyphens:auto;-webkit-hyphens:auto;padding:4px 0;font:inherit;text-align:left;color:var(--ink2)}
 .flow h3 button::after{content:"›";margin-left:.4em;color:var(--s);font-weight:700}
 .v{cursor:pointer;scroll-margin:40vh}.flow .v sup{position:relative}.flow .v sup::before{content:"";position:absolute;inset:-1.3em -.7em}   /* Verszahl: grössere Fläche zum Markieren */
 .v sup{font:600 .56em/0 var(--ui);color:var(--ink2);margin-right:.35em;vertical-align:.55em;font-variant-numeric:tabular-nums}
@@ -512,6 +512,8 @@ path.b-wasser.bf{fill-opacity:.35}circle.bf.b-punkt{stroke:none}circle.bf.b-punk
 .spk{display:inline-flex;align-items:center;gap:6px;position:relative;overflow:hidden}.spk svg{width:18px;height:18px}.rk .spk{min-height:44px;font-size:15px}
 .laeuft{position:relative;overflow:hidden}.laeuft::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:3px;border-radius:3px;background:var(--s,currentColor);transform-origin:left;animation:spz var(--sd,8s) linear both}@keyframes spz{from{transform:scaleX(0)}}
 
+/* Sehr schmal: Namen neben der Reise dürfen umbrechen, statt die Seite zu verbreitern */
+@media(max-width:350px){.gr{--as:12px;width:calc(100% + 28px);margin-inline:-14px}.g2 .gr{width:100%;margin-inline:0}.paar{min-width:104px}.gr .gm{max-width:130px}.gr .gg a{max-width:100%;padding:4px 6px;font-size:12px}.gr .gg a>*{min-width:0;overflow-wrap:anywhere}.gr .gg a{overflow-wrap:anywhere}.g2 .gg a{padding:4px 5px;font-size:12px}.g2 .gg a small{white-space:normal;font-size:11px;overflow-wrap:anywhere}}
 /* ---------------------------------------------------------------- Wege in den Text (wege.js): je Weg eine Farbe, immer mit Zeichen und Namen */
 .w-stille,.w-entdecken,.w-verstehen,.w-mitnehmen{--ton:color-mix(in srgb,var(--n) 22%,transparent)}.w-zusammen{--ton:color-mix(in srgb,var(--l-blau) 22%,transparent)}   /* Orange als Ton wäre dunkel braun */
 .w-stille{--n:var(--l-blau);--w:var(--t-blau)}.w-entdecken{--n:var(--l-violett);--w:var(--t-violett)}.w-verstehen{--n:var(--l-mint);--w:var(--t-mint)}.w-mitnehmen{--n:var(--l-pink);--w:var(--t-pink)}.w-zusammen{--n:var(--l-orange);--w:var(--t-orange)}
