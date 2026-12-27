@@ -1,0 +1,143 @@
+{
+ "id": "CORE-EXO-002-023-025",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.2.23-EXO.2.25",
+ "target": "TU-EXO-002-023-025",
+ "core_de": "Der König von Ägypten stirbt; die Israeliten stöhnen unter der Arbeit und schreien, und Gott hört ihr Stöhnen, denkt an seinen Bund mit Abraham, Isaak und Jakob, sieht sie und weiss es.",
+ "gist_de": "Gott hört das Stöhnen der Israeliten und denkt an seinen Bund mit Abraham, Isaak und Jakob.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Hilferuf – Gottes Antwort",
+    "range": "EXO.2.23-EXO.2.25",
+    "elements": [
+     {
+      "label": "Der König von Ägypten stirbt",
+      "ref": "EXO.2.23",
+      "role": "Zeit"
+     },
+     {
+      "label": "Die Israeliten stöhnen und schreien; ihr Ruf steigt auf",
+      "ref": "EXO.2.23",
+      "role": "Not"
+     },
+     {
+      "label": "Gott hört, denkt an seinen Bund, sieht, weiss",
+      "ref": "EXO.2.24-EXO.2.25",
+      "role": "Gott",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.2.23-EXO.2.25"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "EXO.3.7",
+       "note": "Sehen, Hören und Kennen kehren in der Rede am Dornbusch wieder."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Vier Verben mit Gott als Handelndem",
+    "range": "EXO.2.24-EXO.2.25",
+    "elements": [
+     {
+      "label": "hört ihr Stöhnen",
+      "ref": "EXO.2.24",
+      "role": "Gott"
+     },
+     {
+      "label": "denkt an seinen Bund",
+      "ref": "EXO.2.24",
+      "role": "Gott"
+     },
+     {
+      "label": "sieht die Israeliten",
+      "ref": "EXO.2.25",
+      "role": "Gott"
+     },
+     {
+      "label": "weiss es",
+      "ref": "EXO.2.25",
+      "role": "Gott"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.2.23",
+   "text_de": "In jener langen Zeit stirbt der König von Ägypten; die Israeliten stöhnen unter der Arbeit und schreien, und ihr Hilferuf steigt zu Gott auf.",
+   "reason_de": "Anfang (Kriterium 3): die Not, auf die Gott antwortet.",
+   "keywords": [
+    "stöhnten unter der Arbeit",
+    "ihr Hilferuf aus der Arbeit stieg zu Gott auf"
+   ]
+  },
+  {
+   "reference": "EXO.2.24-EXO.2.25",
+   "text_de": "Gott hört ihr Stöhnen, denkt an seinen Bund mit Abraham, Isaak und Jakob, sieht die Israeliten und weiss es.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); der Text nennt viermal «Gott» als Handelnden (Kriterium 2), alle vier Verben stehen in structure.",
+   "keywords": [
+    "Gott hörte ihr Stöhnen",
+    "seinen Bund mit Abraham",
+    "Gott wusste es"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen; nur die Zeitangabe «in jener langen Zeit» ist Übergang"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-ROLLE-KOENIG"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.2.23-EXO.2.25",
+   "fingerprint": "c62852a6b55a2330"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Not und die vier Verben mit Gott als Handelndem vollständig und in der Reihenfolge des Textes; das offene «Gott wusste es» bleibt ungedeutet stehen.",
+  "changes_de": []
+ }
+}

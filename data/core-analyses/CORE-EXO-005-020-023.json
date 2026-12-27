@@ -1,0 +1,311 @@
+{
+ "id": "CORE-EXO-005-020-023",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.5.20-EXO.5.23",
+ "target": "TU-EXO-005-020-023",
+ "core_de": "Die Aufseher werfen Mose und Aaron vor, sie beim Pharao verhasst gemacht zu haben, und Mose wirft JHWH vor, dem Volk Böses angetan und es nicht gerettet zu haben.",
+ "gist_de": "Die Aufseher machen Mose und Aaron Vorwürfe, und Mose fragt JHWH: «Herr, warum hast du diesem Volk Böses angetan?»",
+ "mode": "speech",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Zwei Vorwürfe nacheinander",
+    "range": "EXO.5.20-EXO.5.23",
+    "elements": [
+     {
+      "label": "Aufseher → Mose und Aaron",
+      "ref": "EXO.5.20-EXO.5.21",
+      "role": "Vorwurf 1",
+      "child": "s2"
+     },
+     {
+      "label": "Mose → JHWH",
+      "ref": "EXO.5.22-EXO.5.23",
+      "role": "Vorwurf 2",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Aufseher der Israeliten",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.5.21"
+       ],
+       "note": "Zu Mose und Aaron."
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GOTT",
+       "refs": [
+        "EXO.5.22-EXO.5.23"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Böses antun",
+       "refs": [
+        "EXO.5.22",
+        "EXO.5.23"
+       ],
+       "role": "zweimal: JHWH und der Pharao"
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "EXO.5.23",
+       "note": "Die Antwort JHWHs folgt erst in [[EXO.6.1]]."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Vorwurf der Aufseher",
+    "range": "EXO.5.21",
+    "elements": [
+     {
+      "label": "Ihr habt uns beim Pharao in üblen Geruch gebracht",
+      "ref": "EXO.5.21",
+      "role": "Grund"
+     },
+     {
+      "label": "Damit haben sie ein Schwert in der Hand, um uns zu töten",
+      "ref": "EXO.5.21",
+      "role": "Folge"
+     },
+     {
+      "label": "JHWH soll sehen und richten",
+      "ref": "EXO.5.21",
+      "role": "Wunsch"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "Vorwurf Moses",
+    "range": "EXO.5.22-EXO.5.23",
+    "elements": [
+     {
+      "label": "Warum hast du diesem Volk Böses angetan?",
+      "ref": "EXO.5.22",
+      "role": "Frage 1"
+     },
+     {
+      "label": "Warum hast du mich gesandt?",
+      "ref": "EXO.5.22",
+      "role": "Frage 2"
+     },
+     {
+      "label": "Der Pharao tut dem Volk Böses an",
+      "ref": "EXO.5.23",
+      "role": "Klage 1"
+     },
+     {
+      "label": "«gerettet hast du dein Volk nicht»",
+      "ref": "EXO.5.23",
+      "role": "Klage 2"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.5.20-EXO.5.21",
+   "text_de": "Die Aufseher treffen Mose und Aaron und sagen, JHWH solle auf sie sehen und richten, denn sie hätten sie beim Pharao in üblen Geruch gebracht und ihm und seinen Knechten ein Schwert in die Hand gegeben.",
+   "reason_de": "Erster Vorwurf (Kriterium 2): Der Auftrag bringt Mose Ablehnung im eigenen Volk.",
+   "keywords": [
+    "JHWH soll auf euch sehen und richten",
+    "in üblen Geruch gebracht",
+    "ein Schwert in die Hand gegeben"
+   ]
+  },
+  {
+   "reference": "EXO.5.22-EXO.5.23",
+   "text_de": "Mose fragt JHWH, warum er dem Volk Böses angetan und warum er ihn gesandt hat; seit er zum Pharao geredet hat, tut dieser dem Volk Böses an, und gerettet hat JHWH sein Volk nicht.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1), Höhepunkt und offener Schluss des Kapitels (Kriterien 2 und 3).",
+   "keywords": [
+    "warum hast du diesem Volk Böses angetan",
+    "gerettet hast du dein Volk nicht"
+   ],
+   "mode": "prayer"
+  }
+ ],
+ "omitted_de": [
+  "Dass Mose und Aaron auf die Aufseher gewartet haben (5,20) – Übergang"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-AARON",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-ROLLE-KOENIG"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.5.20-EXO.5.23",
+   "fingerprint": "899909b9596cdb2c"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Zwei Vorwürfe mit richtiger Richtung; der offene Schluss ist vermerkt.",
+  "changes_de": [
+   "structure s2: Das Schwert haben nach 5,21 der Pharao und seine Knechte in der Hand, nicht er allein."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-27",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Zwei Vorwürfe nacheinander",
+       "range": "EXO.5.20-EXO.5.23",
+       "elements": [
+        {
+         "label": "Aufseher → Mose und Aaron",
+         "ref": "EXO.5.20-EXO.5.21",
+         "role": "Vorwurf 1",
+         "child": "s2"
+        },
+        {
+         "label": "Mose → JHWH",
+         "ref": "EXO.5.22-EXO.5.23",
+         "role": "Vorwurf 2",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Aufseher der Israeliten",
+          "to": "FIG-MOSE",
+          "refs": [
+           "EXO.5.21"
+          ],
+          "note": "Zu Mose und Aaron."
+         },
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GOTT",
+          "refs": [
+           "EXO.5.22-EXO.5.23"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Böses antun",
+          "refs": [
+           "EXO.5.22",
+           "EXO.5.23"
+          ],
+          "role": "zweimal: JHWH und der Pharao"
+         }
+        ],
+        "open_end": [
+         {
+          "ref": "EXO.5.23",
+          "note": "Die Antwort JHWHs folgt erst in [[EXO.6.1]]."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "Vorwurf der Aufseher",
+       "range": "EXO.5.21",
+       "elements": [
+        {
+         "label": "Ihr habt uns beim Pharao in üblen Geruch gebracht",
+         "ref": "EXO.5.21",
+         "role": "Grund"
+        },
+        {
+         "label": "Damit hat er ein Schwert in der Hand, uns zu töten",
+         "ref": "EXO.5.21",
+         "role": "Folge"
+        },
+        {
+         "label": "JHWH soll sehen und richten",
+         "ref": "EXO.5.21",
+         "role": "Wunsch"
+        }
+       ],
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "series",
+       "subtype": "Vorwurf Moses",
+       "range": "EXO.5.22-EXO.5.23",
+       "elements": [
+        {
+         "label": "Warum hast du diesem Volk Böses angetan?",
+         "ref": "EXO.5.22",
+         "role": "Frage 1"
+        },
+        {
+         "label": "Warum hast du mich gesandt?",
+         "ref": "EXO.5.22",
+         "role": "Frage 2"
+        },
+        {
+         "label": "Der Pharao tut dem Volk Böses an",
+         "ref": "EXO.5.23",
+         "role": "Klage 1"
+        },
+        {
+         "label": "«gerettet hast du dein Volk nicht»",
+         "ref": "EXO.5.23",
+         "role": "Klage 2"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

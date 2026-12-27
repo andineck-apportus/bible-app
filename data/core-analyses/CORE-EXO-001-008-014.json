@@ -1,0 +1,245 @@
+{
+ "id": "CORE-EXO-001-008-014",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.1.8-EXO.1.14",
+ "target": "TU-EXO-001-008-014",
+ "core_de": "Ein neuer König, der Josef nicht kennt, hält das Volk der Israeliten für zahlreicher und stärker als die Ägypter; man unterdrückt es mit Zwangsarbeit, aber je mehr man es unterdrückt, desto zahlreicher wird es, und die Ägypter machen ihm das Leben mit harter Arbeit bitter.",
+ "gist_de": "Ein neuer König will die Israeliten klein halten, und man unterdrückt sie mit Zwangsarbeit; aber sie werden nur noch zahlreicher.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Neuer König – Rede – Zwangsarbeit – Wirkung – Härte",
+    "range": "EXO.1.8-EXO.1.14",
+    "elements": [
+     {
+      "label": "Ein neuer König, der Josef nicht kennt",
+      "ref": "EXO.1.8",
+      "role": "Wende"
+     },
+     {
+      "label": "Rede an sein Volk: «zahlreicher und stärker als wir»",
+      "ref": "EXO.1.9-EXO.1.10",
+      "role": "Begründung",
+      "child": "s2"
+     },
+     {
+      "label": "Vorsteher, Zwangsarbeit, Vorratsstädte Pitom und Raemses",
+      "ref": "EXO.1.11",
+      "role": "Massnahme"
+     },
+     {
+      "label": "Je mehr unterdrückt, desto zahlreicher",
+      "ref": "EXO.1.12",
+      "role": "Wirkung",
+      "child": "s3"
+     },
+     {
+      "label": "Mit Härte: Lehm, Ziegel, Feldarbeit; das Leben wird bitter",
+      "ref": "EXO.1.13-EXO.1.14",
+      "role": "Verschärfung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ROLLE-KOENIG",
+       "to": "sein Volk",
+       "refs": [
+        "EXO.1.9-EXO.1.10"
+       ]
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.1.8",
+        "EXO.1.11-EXO.1.14"
+       ]
+      }
+     ],
+     "stance": [
+      {
+       "ref": "EXO.1.9-EXO.1.10",
+       "note": "Sicht des Königs in wörtlicher Rede, kein Urteil des Erzählers."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Arbeit, zur Arbeit zwingen",
+       "refs": [
+        "EXO.1.13",
+        "EXO.1.14"
+       ],
+       "role": "gehäuft"
+      },
+      {
+       "word": "mit Härte",
+       "refs": [
+        "EXO.1.13",
+        "EXO.1.14"
+       ],
+       "role": "Wiederholung"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Was der König befürchtet",
+    "range": "EXO.1.9-EXO.1.10",
+    "elements": [
+     {
+      "label": "Klug vorgehen",
+      "ref": "EXO.1.10",
+      "role": "Vorschlag"
+     },
+     {
+      "label": "Sonst: noch zahlreicher",
+      "ref": "EXO.1.10",
+      "role": "Folge ohne Massnahme"
+     },
+     {
+      "label": "Bei einem Krieg: zu den Feinden, gegen uns, weg aus dem Land",
+      "ref": "EXO.1.10",
+      "role": "befürchtete Folge"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "contrast",
+    "subtype": "Absicht ↔ Wirkung",
+    "range": "EXO.1.11-EXO.1.12",
+    "elements": [
+     {
+      "label": "Absicht: das Volk unterdrücken",
+      "ref": "EXO.1.11",
+      "role": "Absicht"
+     },
+     {
+      "label": "Wirkung: zahlreicher, breitet sich aus; den Ägyptern graut",
+      "ref": "EXO.1.12",
+      "role": "Wirkung"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.1.8-EXO.1.10",
+   "text_de": "Ein neuer König, der Josef nicht kennt, sagt zu seinem Volk, die Israeliten seien zahlreicher und stärker als die Ägypter, und will klug vorgehen; in einem Krieg könnten sie sich den Feinden anschliessen, gegen die Ägypter kämpfen und aus dem Land wegziehen.",
+   "reason_de": "Wendepunkt (Kriterium 3); die wörtliche Rede nennt den Grund für alles Folgende (Kriterium 2).",
+   "keywords": [
+    "ein neuer König",
+    "der Josef nicht kannte",
+    "zahlreicher und stärker als wir"
+   ]
+  },
+  {
+   "reference": "EXO.1.11-EXO.1.12",
+   "text_de": "Sie setzen Vorsteher ein, um das Volk mit Zwangsarbeit zu unterdrücken, und es baut die Vorratsstädte Pitom und Raemses; aber je mehr sie es unterdrücken, desto zahlreicher wird es, und ihnen graut vor den Israeliten.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): Absicht und Wirkung laufen gegeneinander; der Gegensatz steht in structure.",
+   "keywords": [
+    "mit Zwangsarbeit zu unterdrücken",
+    "desto zahlreicher wurde es"
+   ]
+  },
+  {
+   "reference": "EXO.1.13-EXO.1.14",
+   "text_de": "Mit Härte zwingen die Ägypter die Israeliten zur Arbeit und machen ihnen das Leben bitter, mit Lehm und Ziegeln und mit aller Arbeit auf dem Feld.",
+   "reason_de": "Ausgang des Abschnitts (Kriterium 3); der Text wiederholt «mit Härte» und «Arbeit» (Kriterium 2).",
+   "keywords": [
+    "mit Härte zur Arbeit",
+    "das Leben bitter"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass alle Arbeit mit Härte erzwungen wird, steht im Text zweimal (1,13 und 1,14) – Wiederholung, nur einmal wiedergegeben"
+ ],
+ "persons": [
+  "FIG-ROLLE-KOENIG",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.1.8-EXO.1.14",
+   "fingerprint": "c1288f1e46cb0664"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ablauf Rede – Massnahme – Wirkung – Verschärfung bestätigt; die Rede ist richtig als Sicht des Königs gekennzeichnet. In der Zusammenfassung fehlte der Vorschlag «klug vorgehen», auf den sich «sonst» bezieht.",
+  "changes_de": [
+   "Moment 1: «stärker als sie» war zweideutig, jetzt «als die Ägypter»; «will klug vorgehen» ergänzt.",
+   "Zusammenfassung (Hochdeutsch und Züritüütsch): «klug vorgehen» (1,10) ergänzt, die Ägypter als Handelnde genannt."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-27",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "EXO.1.8-EXO.1.10",
+      "text_de": "Ein neuer König, der Josef nicht kennt, sagt zu seinem Volk, die Israeliten seien zahlreicher und stärker als sie; in einem Krieg könnten sie sich den Feinden anschliessen, gegen die Ägypter kämpfen und aus dem Land wegziehen.",
+      "reason_de": "Wendepunkt (Kriterium 3); die wörtliche Rede nennt den Grund für alles Folgende (Kriterium 2).",
+      "keywords": [
+       "ein neuer König",
+       "der Josef nicht kannte",
+       "zahlreicher und stärker als wir"
+      ]
+     },
+     {
+      "reference": "EXO.1.11-EXO.1.12",
+      "text_de": "Sie setzen Vorsteher ein, um das Volk mit Zwangsarbeit zu unterdrücken, und es baut die Vorratsstädte Pitom und Raemses; aber je mehr sie es unterdrücken, desto zahlreicher wird es, und ihnen graut vor den Israeliten.",
+      "reason_de": "Trägt die Kernaussage (Kriterium 1): Absicht und Wirkung laufen gegeneinander; der Gegensatz steht in structure.",
+      "keywords": [
+       "mit Zwangsarbeit zu unterdrücken",
+       "desto zahlreicher wurde es"
+      ]
+     },
+     {
+      "reference": "EXO.1.13-EXO.1.14",
+      "text_de": "Mit Härte zwingen die Ägypter die Israeliten zur Arbeit und machen ihnen das Leben bitter, mit Lehm und Ziegeln und mit aller Arbeit auf dem Feld.",
+      "reason_de": "Ausgang des Abschnitts (Kriterium 3); der Text wiederholt «mit Härte» und «Arbeit» (Kriterium 2).",
+      "keywords": [
+       "mit Härte zur Arbeit",
+       "das Leben bitter"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

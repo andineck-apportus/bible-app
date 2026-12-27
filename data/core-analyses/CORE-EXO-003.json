@@ -1,0 +1,234 @@
+{
+ "id": "CORE-EXO-003",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "EXO.3.1-EXO.3.22",
+ "target": "SUM-CH-EXO-003",
+ "children": [
+  "CORE-EXO-003-001-006",
+  "CORE-EXO-003-007-012",
+  "CORE-EXO-003-013-015",
+  "CORE-EXO-003-016-022"
+ ],
+ "core_de": "Aus dem brennenden Dornbusch am Horeb ruft Gott Mose und sendet ihn zum Pharao, um die Israeliten aus Ägypten herauszuführen; er sagt ihm zu, mit ihm zu sein, nennt seinen Namen JHWH und kündigt an, wie der Auszug geschehen wird.",
+ "gist_de": "Gott ruft Mose aus dem brennenden Dornbusch, sagt ihm seinen Namen und sendet ihn, die Israeliten aus Ägypten herauszuführen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Erscheinung – Sendung – Name – Auftrag",
+    "range": "EXO.3.1-EXO.3.22",
+    "elements": [
+     {
+      "label": "Gott ruft Mose aus dem brennenden Dornbusch",
+      "ref": "EXO.3.1-EXO.3.6",
+      "role": "Abschnitt: Dornbusch"
+     },
+     {
+      "label": "Mose soll die Israeliten herausführen; Gott ist mit ihm",
+      "ref": "EXO.3.7-EXO.3.12",
+      "role": "Abschnitt: Sendung"
+     },
+     {
+      "label": "Der Name: «Ich werde sein, der ich sein werde»; JHWH",
+      "ref": "EXO.3.13-EXO.3.15",
+      "role": "Abschnitt: Name"
+     },
+     {
+      "label": "Zu den Ältesten und zum König; der Verlauf wird angekündigt",
+      "ref": "EXO.3.16-EXO.3.22",
+      "role": "Abschnitt: Auftrag"
+     },
+     {
+      "label": "Querstruktur: Berufung mit Einwänden",
+      "ref": "EXO.3.1-EXO.3.15",
+      "role": "Form",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.3.4-EXO.3.10",
+        "EXO.3.12",
+        "EXO.3.14-EXO.3.22"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GOTT",
+       "refs": [
+        "EXO.3.4",
+        "EXO.3.11",
+        "EXO.3.13"
+       ]
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.3.1-EXO.3.2"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Auftrag",
+       "ref": "EXO.3.10-EXO.3.18"
+      },
+      {
+       "kind": "Ankündigung",
+       "ref": "EXO.3.18-EXO.3.22"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "form",
+    "form_type": "call",
+    "subtype": "Berufungsbericht (Fortsetzung bis 4,17)",
+    "range": "EXO.3.1-EXO.3.15",
+    "elements": [
+     {
+      "label": "Begegnung am Dornbusch",
+      "ref": "EXO.3.1-EXO.3.6",
+      "role": "Begegnung"
+     },
+     {
+      "label": "Auftrag: Führe mein Volk heraus",
+      "ref": "EXO.3.7-EXO.3.10",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Einwand 1: «Wer bin ich …?»",
+      "ref": "EXO.3.11",
+      "role": "Einwand"
+     },
+     {
+      "label": "Zusage und Zeichen",
+      "ref": "EXO.3.12",
+      "role": "Zusage und Zeichen"
+     },
+     {
+      "label": "Einwand 2: Was ist sein Name?",
+      "ref": "EXO.3.13",
+      "role": "Einwand"
+     },
+     {
+      "label": "Antwort: der Name",
+      "ref": "EXO.3.14-EXO.3.15",
+      "role": "Zusage"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "EXO.4.1-EXO.4.17",
+       "note": "Drei weitere Einwände Moses folgen in 4,1, 4,10 und 4,13."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "proposal",
+    "source_de": "Gattung «Berufungsbericht» als Einordnung der Forschung, nach docs/STRUKTURKATALOG.md, Abschnitt 3.22 (form_type call, 2. Mose 3,1–4,17); der Text nennt keine Gattung."
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.3.1-EXO.3.6",
+   "text_de": "Am Horeb erscheint Mose der Engel JHWHs in einem Dornbusch, der brennt und nicht verzehrt wird; Gott ruft ihn und stellt sich als Gott Abrahams, Isaaks und Jakobs vor.",
+   "reason_de": "Anfang (Kriterium 3) und Erkennungsmoment (Kriterium 4).",
+   "keywords": [
+    "der Dornbusch wurde nicht verzehrt",
+    "heiliger Boden"
+   ]
+  },
+  {
+   "reference": "EXO.3.7-EXO.3.12",
+   "text_de": "JHWH hat das Elend seines Volkes gesehen und sendet Mose zum Pharao; auf die Frage «Wer bin ich?» sagt er ihm zu, mit ihm zu sein.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): Auftrag und Zusage.",
+   "keywords": [
+    "das Elend meines Volkes",
+    "Ich sende dich zum Pharao",
+    "ich werde mit dir sein"
+   ]
+  },
+  {
+   "reference": "EXO.3.13-EXO.3.15",
+   "text_de": "Auf die Frage nach seinem Namen antwortet Gott: «Ich werde sein, der ich sein werde»; JHWH ist sein Name für immer.",
+   "reason_de": "Höhepunkt des Gesprächs (Kriterium 2) und bekanntester Satz (Kriterium 4).",
+   "keywords": [
+    "Ich werde sein, der ich sein werde",
+    "mein Name für immer"
+   ]
+  },
+  {
+   "reference": "EXO.3.16-EXO.3.20",
+   "text_de": "Mose soll die Ältesten versammeln und mit ihnen zum König gehen; der wird sie erst ziehen lassen, wenn JHWH Ägypten mit seinen Wundertaten geschlagen hat.",
+   "reason_de": "Ausgang (Kriterium 3): Die Ankündigung gibt den Verlauf der nächsten Kapitel vor.",
+   "keywords": [
+    "versammle die Ältesten Israels",
+    "danach wird er euch ziehen lassen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Völker des Landes (3,8 und 3,17) – im Abschnitt",
+  "Silber, Gold und Kleider der Ägypter (3,21–22) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GRUPPE-AELTESTE",
+  "FIG-ROLLE-KOENIG"
+ ],
+ "places": [
+  "FIG-ORT-BERG",
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "record": "CORE-EXO-003-001-006",
+   "fingerprint": "e150d0cd7ef35d89"
+  },
+  {
+   "record": "CORE-EXO-003-007-012",
+   "fingerprint": "555a07436d609089"
+  },
+  {
+   "record": "CORE-EXO-003-013-015",
+   "fingerprint": "8c2554f9c2adeaca"
+  },
+  {
+   "record": "CORE-EXO-003-016-022",
+   "fingerprint": "f88289e08f1bb472"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Vier Abschnitte bestätigt; der Berufungsbericht ist als Vorschlag (basis proposal) gekennzeichnet, seine Glieder sind am Text belegt. Zusammenfassung nennt die Kernaussage jedes Abschnitts.",
+  "changes_de": []
+ }
+}

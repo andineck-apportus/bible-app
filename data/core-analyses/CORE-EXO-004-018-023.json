@@ -1,0 +1,220 @@
+{
+ "id": "CORE-EXO-004-018-023",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.4.18-EXO.4.23",
+ "target": "TU-EXO-004-018-023",
+ "core_de": "Mose kehrt mit seiner Familie und dem Stab Gottes nach Ägypten zurück; JHWH kündigt an, dass er das Herz des Pharaos verhärten wird, und lässt ihm sagen, Israel sei JHWHs erstgeborener Sohn; weil der Pharao diesen nicht ziehen lasse, töte JHWH den Erstgeborenen des Pharaos.",
+ "gist_de": "Mose kehrt nach Ägypten zurück und soll dem Pharao sagen: «Israel ist mein Sohn, mein Erstgeborener.»",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Abschied – Rückkehr – Auftrag",
+    "range": "EXO.4.18-EXO.4.23",
+    "elements": [
+     {
+      "label": "Jitro lässt Mose in Frieden gehen",
+      "ref": "EXO.4.18",
+      "role": "Abschied"
+     },
+     {
+      "label": "JHWH: Die Männer, die dich töten wollten, sind tot",
+      "ref": "EXO.4.19",
+      "role": "Weisung"
+     },
+     {
+      "label": "Mose bricht mit Familie und Stab Gottes auf",
+      "ref": "EXO.4.20",
+      "role": "Rückkehr"
+     },
+     {
+      "label": "Wunder tun; JHWH wird das Herz des Pharaos verhärten",
+      "ref": "EXO.4.21",
+      "role": "Ankündigung"
+     },
+     {
+      "label": "Botschaft an den Pharao",
+      "ref": "EXO.4.22-EXO.4.23",
+      "role": "Botschaft",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "Jitro",
+       "refs": [
+        "EXO.4.18"
+       ]
+      },
+      {
+       "who": "Jitro",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.4.18"
+       ]
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.4.19",
+        "EXO.4.21-EXO.4.23"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Auftrag",
+       "ref": "EXO.4.21-EXO.4.22"
+      },
+      {
+       "kind": "Ankündigung",
+       "ref": "EXO.4.21-EXO.4.23",
+       "note": "Mose soll es sagen; geschehen ist es hier noch nicht."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Sohn gegen Sohn",
+    "range": "EXO.4.22-EXO.4.23",
+    "elements": [
+     {
+      "label": "«mein Sohn, mein Erstgeborener»: Lass ihn ziehen!",
+      "ref": "EXO.4.22-EXO.4.23",
+      "role": "JHWHs Sohn: Israel"
+     },
+     {
+      "label": "«deinen Sohn, deinen Erstgeborenen»: Ich töte ihn",
+      "ref": "EXO.4.23",
+      "role": "Sohn des Pharaos"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.4.18-EXO.4.20",
+   "text_de": "Mose nimmt Abschied von Jitro; JHWH sagt ihm, dass die Männer gestorben sind, die ihm nach dem Leben trachteten, und er kehrt mit Frau, Söhnen und dem Stab Gottes nach Ägypten zurück.",
+   "reason_de": "Anfang des Bogens (Kriterium 3): die Rückkehr, Gegenbewegung zur Flucht in [[EXO.2.15]].",
+   "keywords": [
+    "Geh in Frieden",
+    "kehrte ins Land Ägypten zurück",
+    "den Stab Gottes"
+   ]
+  },
+  {
+   "reference": "EXO.4.21",
+   "text_de": "Mose soll vor dem Pharao alle Wunder tun; JHWH aber wird dessen Herz verhärten, und er wird das Volk nicht ziehen lassen.",
+   "reason_de": "Ankündigung des kommenden Konflikts (Kriterien 1 und 2).",
+   "keywords": [
+    "sein Herz verhärten",
+    "nicht ziehen lassen"
+   ],
+   "mode": "prophecy"
+  },
+  {
+   "reference": "EXO.4.22-EXO.4.23",
+   "text_de": "Mose soll dem Pharao sagen: Israel ist JHWHs erstgeborener Sohn; weil der Pharao sich geweigert habe, ihn ziehen zu lassen, töte JHWH den erstgeborenen Sohn des Pharaos.",
+   "reason_de": "Höhepunkt in wörtlicher Rede (Kriterium 2): Sohn steht gegen Sohn.",
+   "keywords": [
+    "Israel ist mein Sohn, mein Erstgeborener",
+    "ich töte deinen Sohn"
+   ],
+   "mode": "prophecy"
+  }
+ ],
+ "omitted_de": [
+  "Der Esel (4,20) – Ausschmückung"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GOTT",
+  "FIG-ROLLE-KOENIG",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.4.18-EXO.4.23",
+   "fingerprint": "9aad8f6f18e77a74"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Rückkehr, Ankündigung und Botschaft am Text bestätigt. Der Tod des Erstgeborenen war in Kernaussage und Moment 3 wie ein Bericht formuliert, ist im Text aber Teil der Botschaft.",
+  "changes_de": [
+   "core_de und Moment 3: Botschaft an den Pharao (4,22–23) in indirekter Rede; Besitzverhältnisse eindeutig.",
+   "Zusammenfassung (Hochdeutsch und Züritüütsch): JHWHs Weisung zur Rückkehr (4,19) ergänzt."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-27",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Mose kehrt mit seiner Familie und dem Stab Gottes nach Ägypten zurück; JHWH kündigt an, dass er das Herz des Pharaos verhärten wird, und lässt ihm sagen, Israel sei sein erstgeborener Sohn; weil der Pharao ihn nicht ziehen lässt, tötet JHWH dessen Erstgeborenen.",
+    "moments": [
+     {
+      "reference": "EXO.4.18-EXO.4.20",
+      "text_de": "Mose nimmt Abschied von Jitro; JHWH sagt ihm, dass die Männer gestorben sind, die ihm nach dem Leben trachteten, und er kehrt mit Frau, Söhnen und dem Stab Gottes nach Ägypten zurück.",
+      "reason_de": "Anfang des Bogens (Kriterium 3): die Rückkehr, Gegenbewegung zur Flucht in [[EXO.2.15]].",
+      "keywords": [
+       "Geh in Frieden",
+       "kehrte ins Land Ägypten zurück",
+       "den Stab Gottes"
+      ]
+     },
+     {
+      "reference": "EXO.4.21",
+      "text_de": "Mose soll vor dem Pharao alle Wunder tun; JHWH aber wird dessen Herz verhärten, und er wird das Volk nicht ziehen lassen.",
+      "reason_de": "Ankündigung des kommenden Konflikts (Kriterien 1 und 2).",
+      "keywords": [
+       "sein Herz verhärten",
+       "nicht ziehen lassen"
+      ],
+      "mode": "prophecy"
+     },
+     {
+      "reference": "EXO.4.22-EXO.4.23",
+      "text_de": "Mose soll dem Pharao sagen: Israel ist JHWHs erstgeborener Sohn; weil der Pharao sich geweigert hat, ihn ziehen zu lassen, tötet JHWH den erstgeborenen Sohn des Pharaos.",
+      "reason_de": "Höhepunkt in wörtlicher Rede (Kriterium 2): Sohn steht gegen Sohn.",
+      "keywords": [
+       "Israel ist mein Sohn, mein Erstgeborener",
+       "ich töte deinen Sohn"
+      ],
+      "mode": "prophecy"
+     }
+    ]
+   }
+  }
+ ]
+}
