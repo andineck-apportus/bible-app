@@ -89,3 +89,6 @@ Ohne Schriften (einmalig bis 250 kB). Hochgerechnet nach Versen (4215 von 31 102
     python3 scripts/build_app.py
     BIBLE_APP_NO_NC=1 python3 scripts/build_app.py   # ohne nicht kommerzielle Schicht
     node scripts/test_app.cjs laden,offline          # Voraussetzung: Playwright
+    LESEN_WARTE=250 node scripts/test_app.cjs kontext   # langsames Netz: jede Datei kommt 250 ms später
+
+Prüfungen lesen den Inhalt eines Reiters erst, wenn nichts mehr lädt (`reiter` in `scripts/test_app.cjs`). Sonst hängt das Ergebnis davon ab, wie schnell der Rechner ist.
