@@ -64,7 +64,7 @@ BESONDERES = {
             "Herkunft angelegt werden. [[ROM.16.24]] bekommt den Strich am Rand (⟦ ⟧)."],
     "JOS": ["[[JOS.21.36]]–[[JOS.21.37]] nach docs/VERSBESTAND.md in ⟦ ⟧; die Hinweistexte der App sprechen bisher vom griechischen Text und brauchen eine Fassung für das Alte Testament."],
     "NEH": ["[[NEH.7.68]] steht als «[–]» (docs/VERSBESTAND.md); die Hinweistexte der App brauchen eine Fassung für das Alte Testament. Hebräische Zählung beachten."],
-    "GEN": ["Noah: Die bisherigen Übersetzungen schreiben uneinheitlich «Noah» und «Noach». Es gilt die Form aus app/lesefluss/welt/personen.txt; abweichende Stellen beim Abschluss angleichen.",
+    "GEN": ["1. Mose 1–27 ist fertig: Grundentscheide, Formeln und Namensformen in buch.json gelten auch für 28–50. Das Leitwort «Das ist die Geschichte von» (Kernanalyse zu Kapitel 25) mit den Stellen in 36 und 37 ergänzen.",
             "Zitate aus Genesis im Neuen Testament (z. B. [[GEN.1.27]] in [[MRK.10.6]], [[GEN.2.24]] in [[MRK.10.7]]) nachschlagen: gleicher Wortlaut, wo der Urtext dasselbe sagt."],
 }
 
@@ -231,6 +231,8 @@ KNAPP = {"v5b": " Macht die App von selbst.", "u7": " Macht das Werkzeug; das Da
 GEMEINSAM = """## Für alle gilt
 - Arbeite im Arbeitsordner der leitenden Sitzung und nur an den Dateien deiner Kapitel. Kein git, kein validate.py, kein App-Bau, keine App-Tests: das macht die leitende Sitzung.
 - Lies zuerst docs/UEBERSETZEN.md, Abschnitt «Grundentscheide für alle Bücher», und scripts/authoring/texte_daten/{buch}/buch.json (Grundentscheide dieses Buchs). AGENTS.md gilt.
+- Stellen in `[[…]]` folgen der Zählung der Navigation (KJV), nicht der hebräischen; das Arbeitsblatt zeigt die richtige Nummer. Prüfe jede Stelle, die du nennst, am Text.
+- Eigene Hilfsskripte und Zwischendateien nur in einem eigenen Unterordner ausserhalb des Projekts (Name mit deinem Paket): Andere Bearbeiter arbeiten gleichzeitig, gleichnamige Dateien überschreiben sich.
 - Lange Befehlsausgaben werden abgeschnitten. Das Arbeitsblatt schreibt sich dann in eine Datei und nennt den Pfad: Lies sie ganz, in Teilen.
 - Wer den Text nach der Textprüfung noch ändert, trägt es unter `gegengelesen.aenderungen` ein und meldet es; eine Kernanalyse darüber muss erneut geprüft werden.
 - Erfinde nichts: keine Belege, Zeugen, Quellen, Wortbedeutungen oder Prüfungen. Was unklar bleibt, steht als unklar im Entscheid.
@@ -282,7 +284,7 @@ Du hast diese Übersetzung nicht geschrieben. Prüfe sie unabhängig, in zwei ge
 Grundlage ist der geprüfte Text in {T}/ (die prüfende Instanz hat Stellen geändert, lies ihn neu).
 1. docs/VERDICHTUNG.md lesen. Baumuster, Merkmale, Darstellungen und Eingabeformat stehen am Anfang von scripts/authoring/kernanalyse.py und zusammenfassungen.py; bei Bedarf in docs/STRUKTURKATALOG.md nur den Teil zum Buch. Beispiel: scripts/authoring/kernanalysen_daten/JON.json.
 2. Je Kapitel scripts/authoring/kernanalysen_daten/{code}-<KKK>.json: eine Einheit je Abschnitt (`suffix` {code}-<KKK>-<VON>-<BIS>, `target` TU-…), dann das Kapitel (`suffix` {code}-<KKK>, `target` {ids}, `children` alle Abschnitte), jede mit `date` (heute), `gist_de` und `gsw.gist_de`. Struktur zuerst: kein Glied fällt weg. Forschungsgliederungen als Vorschlag kennzeichnen (`basis: proposal`, `source_de`). `persons` und `places` nur mit vorhandenen Kennungen aus data/figures/, sonst weglassen. `review` leer lassen.
-3. Je Kapitel scripts/authoring/zusammenfassungen_daten/{code}-<KKK>.json: je Einheit `core`, `ids`, `de`, `gsw`. Abschnitt: `ids` [TU-…]; Kapitel: [{ids}, TU der ganzen Kapiteleinheit, falls das Kapitel mehrere Abschnitte hat]. Wiedergeben, was dasteht (Handelnde, wer zu wem, Zeitform, Ankündigung statt Bericht), Wesentliches nicht weglassen, keine Deutung als Text ausgeben. Mundart nach docs/ZUERITUEUETSCH.md, Zitate wörtlich aus der jeweiligen Übersetzung.
+3. Je Kapitel scripts/authoring/zusammenfassungen_daten/{code}-<KKK>.json: je Einheit `core`, `ids`, `de`, `gsw`. Abschnitt: `ids` [TU-…]; Kapitel: [{ids}, TU der ganzen Kapiteleinheit, falls das Kapitel mehrere Abschnitte hat]. Wiedergeben, was dasteht (Handelnde, wer zu wem, Zeitform, Ankündigung statt Bericht), Wesentliches nicht weglassen, keine Deutung als Text ausgeben, einen Grund («weil», «denn») nur nennen, wo der Text ihn nennt. Mundart nach docs/ZUERITUEUETSCH.md, Zitate wörtlich aus der jeweiligen Übersetzung.
 4. `python3 scripts/auftrag.py schreibe {kennung}`, bis alles besteht.""")
     else:
         teile.append(f"""## So gehst du vor

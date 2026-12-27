@@ -5,7 +5,7 @@ Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übri
 Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu Bildern und zu `app/bible/` beschreiben den früheren Stand.
 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
-Übersetzt sind 5837 von 31 102 Versen in Hochdeutsch und Züritüütsch: dreizehn ganze Bücher (5063 Verse, 351 Abschnitte; neu 3. Mose, v1.24) und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
+Übersetzt sind 5837 von 31 102 Versen in Hochdeutsch und Züritüütsch: dreizehn ganze Bücher (5063 Verse, 351 Abschnitte; neu 3. Mose, v1.25) und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
 
 **Bereit:** Urtext und Grammatik für alle 66 Bücher (v1.16); Lesarten für alle 66 Bücher (v1.17, v1.18); Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
 
@@ -27,7 +27,7 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
 - **Menschen und Orte:** In `data/figures/` fehlen unter anderem Eva, Set, Rebekka, Esau, Laban, Ismael, Abimelech, die Arche, Babel, Sichem, Haran, Sodom, Gerar, Beer-Seba und Mamre.
 
-**3. Mose ist ganz übersetzt (v1.24)** und steht in der App: Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+**3. Mose ist ganz übersetzt (v1.25)** und steht in der App: Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: die Tiernamen in Kapitel 11, die Hautkrankheiten in 13–14, «Moloch» ([[LEV.18.21]]), ab welchem Sabbat gezählt wird ([[LEV.23.11]]), das Nachholen der Sabbate ([[LEV.26.34]]) und weitere Stellen.
 - **Eine Wiedergabe festlegen** für פָּדָה: 3. Mose hat «loskaufen», 2. und 4. Mose sehen «auslösen» vor.

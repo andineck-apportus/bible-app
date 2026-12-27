@@ -2,13 +2,20 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
-## v1.24 — 2026-12-28 — 3. Mose übersetzt
+## v1.25 — 2026-12-28 — 3. Mose übersetzt
 
 - **3. Mose ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 859 Verse in 116 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Das Buch steht neu in der App, noch ohne Hintergrund, Deutungen und Weiterdenken.
 - **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 38 Entscheide nennen eine gut begründete andere Lesart mit Bewertung.
 - **Zusammenfassungen von Gesetzen** ([VERDICHTUNG.md](docs/VERDICHTUNG.md), Regel 10): Anweisungen bleiben Anweisungen («soll», «darf») und werden nicht zum Bericht.
 - **Werkzeuge:** Die Mundart der Zusammenfassungen wird schon beim Schreiben geprüft, fünf weitere Mundartformen fallen auf («Böim», «deet» …), und hebräische Wörter mit Bindestrich (Maqqef) gelten in den Entscheiden nicht mehr als Fehler. Gleich lautende Schritte in einer Kernanalyse werden gemeldet, weil die App sie im Weg «Entdecken» ordnen lässt. Neu im Regelwerk der Mundart: wann der unbestimmte Artikel zusammengezogen wird («vomene», aber «mit eme»).
 - Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft.
+
+## v1.24 — 2026-12-28 — Hinweise zu Handschriften berichtigt
+
+- **Zusätzliche Verse:** Bei Versen, die nur ein Teil der Handschriften hat (Mt 17,21; 18,11; 23,14; Mk 7,16; 9,44.46; 11,26; 15,28; Lk 17,36; 23,17; Joh 5,4), führte die maschinelle Zuordnung bisher alle Handschriften bei «ohne». Sie vergleicht diese Verse jetzt mit (Methode 1.3).
+- **Ergänzter Wortlaut zählt nicht als Zeugnis:** Ist die entscheidende Stelle in einer beschädigten Handschrift nur von den Herausgebern ergänzt, heisst das Ergebnis jetzt «unklar» (rund 600 Zuordnungen, vor allem Papyri). Bei teilweise erhaltenen Wörtern entscheiden die erhaltenen Buchstaben ([UEBERSETZEN.md](docs/UEBERSETZEN.md), «Handschriften in Hinweisen»). Gefunden bei der Übersetzung der Apostelgeschichte und der Briefe.
+- **Mischformen** gelten als «andere Form» statt als eine der Lesarten, z. B. Mt 24,48 in 04 und 05; «wir» und «ihr» werden trotz gleichem Klang unterschieden. Bei fast gleich klingenden Lesarten entscheidet das buchstäblich vorhandene Wort. Insgesamt haben sich 1129 Zuordnungen an 766 Stellen geändert; mit den gedruckten Ausgaben stimmen 7559 von 7634 überein (vorher 7524).
+- **Hinweise beim Vers** in Hochdeutsch und Züritüütsch nennen jetzt den Befund der Abschriften. Sachlich falsch waren unter anderem Joh 4,42 und 18,5, Mt 8,7 und 28,6 sowie Mk 3,16. Der Bibeltext ist unverändert (`scripts/authoring/nachtrag_handschriften_2026_12.py`).
 
 ## v1.23 — 2026-12-28 — 1. Mose 1–27 übersetzt
 
