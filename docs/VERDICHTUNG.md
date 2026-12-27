@@ -82,7 +82,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    z. B. als Raster oder Gliederungsbild). Geprüft von `kernanalyse.py`, `zusammenfassungen.py` und `bildauftraege.py`.
 10. **Reden: Wer spricht zu wem, bleibt klar** (2026-12-27, Apostelgeschichte). In der Zusammenfassung einer Rede steht für
    «ihr» die angeredete Gruppe («die Zuhörer», «sie»), nicht ein ganzes Volk; «wir» und «unser» der redenden Person werden
-   in der indirekten Rede umgesetzt. Ist offen, wen «wir» einschliesst, wird das nicht enger gefasst als im Text.
+   in der indirekten Rede umgesetzt. Ist offen, wen «wir» einschliesst, wird das nicht enger gefasst als im Text;
+   am sichersten steht die Stelle wörtlich ([[ACT.10.47]]). «Sie» und «ihnen» nur, wenn eine einzige Gruppe gemeint sein kann.
    Vorwürfe, Urteile und Deutungen einer redenden Person bleiben als ihre Rede erkennbar, auch in Kernaussage und Kurzsatz
    («Stephanus sagt: …», «er wirft ihnen vor, …»), nicht als Feststellung des Erzählers. Stellt eine Figur ein Ereignis anders
    dar als der Erzähler (Brief des Lysias [[ACT.23.27]]), wird das der Figur zugeschrieben und in der Struktur vermerkt
@@ -94,6 +95,12 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    «sie» oder «dieses Wort» im Rückgriff auf den Abschnitt davor; sagt der Text selbst nicht, wer gemeint ist, bleibt das so.
    Titel und Kurzsätze geben Ankündigungen als Ankündigung wieder wie die Zusammenfassung («Der Herr will Paulus zu den
    Heiden senden», [[ACT.22.21]]).
+13. **Heilungen und Auferweckungen durch Apostel** (2026-12-28). Es steht, was sie tun und sagen und was geschieht («Petrus
+   betet und sagt: ‹Tabita, steh auf!›, und sie öffnet die Augen»), nicht, dass sie selbst heilen oder auferwecken, ausser der
+   Text sagt es so ([[ACT.28.8]]).
+14. **Nicht verallgemeinern, nicht zählen** (2026-12-28). Mengen- und Einschränkungswörter («viele», «nur», «alle») stehen nur,
+   wenn sie im Text stehen, auch in indirekter Rede. Eine Bedingung für einen bestimmten Fall («wenn dieses Werk von
+   Menschen kommt», [[ACT.5.38]]) wird nicht zur allgemeinen Regel.
 
 ## Die Kernanalyse
 

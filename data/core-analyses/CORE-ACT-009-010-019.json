@@ -67,6 +67,13 @@
        "kind": "Bezug",
        "note": "Paulus erzählt vom Besuch des Hananias später selbst."
       }
+     ],
+     "speakers": [
+      {
+       "who": "Hananias",
+       "to": "FIG-PAULUS",
+       "ref": "ACT.9.17"
+      }
      ]
     },
     "visual": "scenes",
@@ -185,9 +192,147 @@
    "fingerprint": "3d0de801de23aabe"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Auftrag, Einwand, Antwort und Ausführung stimmen in Richtung und Zuordnung; das Leiden bleibt Ankündigung. An Kernaussage und Momenten nichts geändert.",
+  "changes_de": [
+   "Struktur: Sprecher in [[ACT.9.17]] ergänzt.",
+   "Zusammenfassung (beide Sprachen): Die Vollmacht hat Saulus, nicht Hananias; das Fürwort war zweideutig.",
+   "Zusammenfassung (Züritüütsch): Wiederholung von «seit» aufgelöst."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Auftrag – Ausführung – Wirkung",
+       "range": "ACT.9.10-ACT.9.19",
+       "elements": [
+        {
+         "label": "In einer Vision schickt der Herr Hananias zu Saulus, gegen dessen Einwand",
+         "ref": "ACT.9.10-ACT.9.16",
+         "role": "Auftrag",
+         "child": "s2"
+        },
+        {
+         "label": "Hananias legt ihm die Hände auf: «Saul, Bruder, der Herr hat mich gesandt: Jesus»; er soll wieder sehen können und mit heiligem Geist erfüllt werden",
+         "ref": "ACT.9.17",
+         "role": "Ausführung"
+        },
+        {
+         "label": "Etwas wie Schuppen fällt von seinen Augen; er kann wieder sehen, wird getauft, kommt zu Kräften und bleibt einige Tage bei den Jüngern",
+         "ref": "ACT.9.18-ACT.9.19",
+         "role": "Wirkung"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Name (des Herrn)",
+          "refs": [
+           "ACT.9.14",
+           "ACT.9.15",
+           "ACT.9.16"
+          ],
+          "role": "verklammernd"
+         },
+         {
+          "word": "die Hände auflegen, wieder sehen",
+          "refs": [
+           "ACT.9.12",
+           "ACT.9.17",
+           "ACT.9.18"
+          ],
+          "role": "verklammernd: angekündigt und ausgeführt"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "ACT.22.12-ACT.22.16",
+          "kind": "Bezug",
+          "note": "Paulus erzählt vom Besuch des Hananias später selbst."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "dialogue",
+       "subtype": "Ruf – Auftrag – Einwand – Antwort",
+       "range": "ACT.9.10-ACT.9.16",
+       "elements": [
+        {
+         "label": "«Hananias!» – «Hier bin ich, Herr!»",
+         "ref": "ACT.9.10",
+         "role": "Ruf"
+        },
+        {
+         "label": "Geh zu Saulus aus Tarsus! Er betet und hat in einer Vision gesehen, wie du ihm die Hände auflegst",
+         "ref": "ACT.9.11-ACT.9.12",
+         "role": "Auftrag"
+        },
+        {
+         "label": "Von vielen habe ich gehört, wie viel Böses er deinen Heiligen angetan hat; auch hier hat er Vollmacht, alle zu fesseln, die deinen Namen anrufen",
+         "ref": "ACT.9.13-ACT.9.14",
+         "role": "Einwand"
+        },
+        {
+         "label": "«Geh!» Er ist mir ein auserwähltes Werkzeug, um meinen Namen vor Heiden und Könige und die Söhne Israels zu tragen; ich werde ihm zeigen, wie viel er für meinen Namen leiden muss",
+         "ref": "ACT.9.15-ACT.9.16",
+         "role": "Antwort"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "der Herr (Jesus, [[ACT.9.17]])",
+          "to": "Hananias",
+          "ref": "ACT.9.10-ACT.9.12"
+         },
+         {
+          "who": "Hananias",
+          "to": "der Herr",
+          "ref": "ACT.9.13-ACT.9.14"
+         },
+         {
+          "who": "der Herr",
+          "to": "Hananias",
+          "ref": "ACT.9.15-ACT.9.16"
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Auftrag",
+          "ref": "ACT.9.11"
+         },
+         {
+          "kind": "Ankündigung",
+          "ref": "ACT.9.16"
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

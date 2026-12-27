@@ -15,8 +15,8 @@
   "CORE-ACT-013-026-041",
   "CORE-ACT-013-042-052"
  ],
- "core_de": "Vom Heiligen Geist ausgesandt, verkünden Barnabas und Paulus auf Zypern und im pisidischen Antiochien, dass Gott Jesus als Retter gebracht und von den Toten auferweckt hat; weil Juden der Stadt widersprechen, wenden sie sich an die Heiden, und das Wort des Herrn verbreitet sich.",
- "gist_de": "Der Heilige Geist sendet Barnabas und Saulus aus; Paulus verkündet Jesus als den auferweckten Retter, und viele Heiden kommen zum Glauben.",
+ "core_de": "Vom Heiligen Geist ausgesandt, verkünden Barnabas und Saulus auf Zypern das Wort Gottes, und der Prokonsul kommt zum Glauben; im pisidischen Antiochien sagt Paulus, dass Gott für Israel Jesus als Retter gebracht und ihn von den Toten auferweckt hat; weil Juden der Stadt widersprechen, wenden sich die beiden an die Heiden, und das Wort des Herrn verbreitet sich.",
+ "gist_de": "Der Heilige Geist sendet Barnabas und Saulus aus; Paulus verkündet Jesus als den auferweckten Retter, und Heiden kommen zum Glauben.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -70,7 +70,7 @@
      "crossref": [
       {
        "ref": "ACT.1.8",
-       "kind": "Auftrag",
+       "kind": "Zusage",
        "note": "Der Weg führt über Judäa und Samarien hinaus."
       }
      ]
@@ -160,28 +160,129 @@
  "basis": [
   {
    "record": "CORE-ACT-013-001-003",
-   "fingerprint": "0e0b12e99822199d"
+   "fingerprint": "ec777c2990be935f"
   },
   {
    "record": "CORE-ACT-013-004-012",
-   "fingerprint": "788360a852f6dd27"
+   "fingerprint": "72a58d4842b3259b"
   },
   {
    "record": "CORE-ACT-013-013-025",
-   "fingerprint": "bf47b7055b68498d"
+   "fingerprint": "7891b45643f2e7cb"
   },
   {
    "record": "CORE-ACT-013-026-041",
-   "fingerprint": "9ed9417a8fddadc5"
+   "fingerprint": "5ccb71f22aa8e918"
   },
   {
    "record": "CORE-ACT-013-042-052",
-   "fingerprint": "f2785d51fb60a285"
+   "fingerprint": "9f8fcf5ab50af0c7"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle fünf Abschnitte sind in Struktur und Zusammenfassung; die Momente stammen aus den Abschnitten.",
+  "changes_de": [
+   "Kernaussage: Auf Zypern verkünden sie «das Wort Gottes»; dass Gott Jesus als Retter gebracht und auferweckt hat, sagt Paulus erst in Antiochien ([[ACT.13.5]], [[ACT.13.23]], [[ACT.13.30]]).",
+   "Kurzsatz (beide Sprachen): «viele Heiden» → «Heiden», weil der Text keine Menge nennt ([[ACT.13.48]]).",
+   "Zusammenfassung (beide Sprachen): Das Urteil über die Bewohner von Jerusalem ist als Rede des Paulus gekennzeichnet; «die Juden» → «Juden der Stadt».",
+   "Struktur: Bezug auf [[ACT.1.8]] «Auftrag» → «Zusage», wie in den anderen Kapiteln."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Vom Heiligen Geist ausgesandt, verkünden Barnabas und Paulus auf Zypern und im pisidischen Antiochien, dass Gott Jesus als Retter gebracht und von den Toten auferweckt hat; weil Juden der Stadt widersprechen, wenden sie sich an die Heiden, und das Wort des Herrn verbreitet sich.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Aussendung – Zypern – Rede in Antiochien – Wende zu den Heiden",
+       "range": "ACT.13.1-ACT.13.52",
+       "elements": [
+        {
+         "label": "In Antiochien lässt der Heilige Geist Barnabas und Saulus für das Werk aussondern",
+         "ref": "ACT.13.1-ACT.13.3",
+         "role": "1"
+        },
+        {
+         "label": "Zypern: Elymas widersetzt sich und wird eine Zeit lang blind; der Prokonsul kommt zum Glauben",
+         "ref": "ACT.13.4-ACT.13.12",
+         "role": "2"
+        },
+        {
+         "label": "Im pisidischen Antiochien redet Paulus in der Synagoge",
+         "ref": "ACT.13.13-ACT.13.41",
+         "role": "Rede",
+         "child": "s2"
+        },
+        {
+         "label": "Juden der Stadt widersprechen; Paulus und Barnabas wenden sich an die Heiden, das Wort verbreitet sich, die beiden werden vertrieben",
+         "ref": "ACT.13.42-ACT.13.52",
+         "role": "5"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "das Wort Gottes, das Wort des Herrn",
+          "refs": [
+           "ACT.13.5",
+           "ACT.13.7",
+           "ACT.13.44",
+           "ACT.13.46",
+           "ACT.13.48",
+           "ACT.13.49"
+          ],
+          "role": "tragend"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "ACT.1.8",
+          "kind": "Auftrag",
+          "note": "Der Weg führt über Judäa und Samarien hinaus."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "sequence",
+       "subtype": "zwei Teile der Rede",
+       "range": "ACT.13.13-ACT.13.41",
+       "elements": [
+        {
+         "label": "Von den Vätern bis David: Aus seinen Nachkommen hat Gott für Israel einen Retter gebracht, Jesus",
+         "ref": "ACT.13.13-ACT.13.25",
+         "role": "3"
+        },
+        {
+         "label": "Gott hat ihn von den Toten auferweckt; durch ihn wird jeder gerecht gesprochen, der glaubt",
+         "ref": "ACT.13.26-ACT.13.41",
+         "role": "4"
+        }
+       ],
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    },
+    "gist_de": "Der Heilige Geist sendet Barnabas und Saulus aus; Paulus verkündet Jesus als den auferweckten Retter, und viele Heiden kommen zum Glauben."
+   }
+  }
+ ]
 }

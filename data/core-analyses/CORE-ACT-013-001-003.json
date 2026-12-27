@@ -8,7 +8,7 @@
  "level": "section",
  "reference": "ACT.13.1-ACT.13.3",
  "target": "TU-ACT-013-001-003",
- "core_de": "Als fünf Propheten und Lehrer in Antiochien dem Herrn dienen und fasten, sagt der Heilige Geist, sie sollten Barnabas und Saulus für das Werk aussondern, zu dem er sie berufen hat; sie fasten und beten, legen ihnen die Hände auf und lassen sie ziehen.",
+ "core_de": "In der Gemeinde in Antiochien dient man dem Herrn und fastet; da lässt der Heilige Geist Barnabas und Saulus für das Werk aussondern, zu dem er sie berufen hat; man fastet und betet, legt ihnen die Hände auf und lässt sie ziehen.",
  "gist_de": "In Antiochien lässt der Heilige Geist Barnabas und Saulus für das Werk aussondern, zu dem er sie berufen hat.",
  "mode": "narrative",
  "voice": {
@@ -44,7 +44,7 @@
      "speakers": [
       {
        "who": "FIG-HEILIGER-GEIST",
-       "to": "die Propheten und Lehrer",
+       "to": "die, die dem Herrn dienen und fasten",
        "ref": "ACT.13.2"
       }
      ],
@@ -157,9 +157,127 @@
    "fingerprint": "313e4bfd44807399"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Lage, Auftrag und Aussendung sind vollständig, die fünf Namen richtig zugeordnet. Die Kernaussage legte sich fest, dass nur die fünf Männer handeln; der Text lässt das offen.",
+  "changes_de": [
+   "Kernaussage und Sprecherangabe: nicht mehr nur die «fünf Propheten und Lehrer» als Handelnde und Angeredete, sondern «man» bzw. «die, die dem Herrn dienen und fasten», weil [[ACT.13.2]] nicht sagt, wer mit «sie» gemeint ist.",
+   "Zusammenfassung (Züritüütsch): «fasted» → «faschted», wie im Bibeltext."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Als fünf Propheten und Lehrer in Antiochien dem Herrn dienen und fasten, sagt der Heilige Geist, sie sollten Barnabas und Saulus für das Werk aussondern, zu dem er sie berufen hat; sie fasten und beten, legen ihnen die Hände auf und lassen sie ziehen.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Gemeinde – Auftrag – Aussendung",
+       "range": "ACT.13.1-ACT.13.3",
+       "elements": [
+        {
+         "label": "In der Gemeinde in Antiochien: Propheten und Lehrer",
+         "ref": "ACT.13.1",
+         "role": "Lage",
+         "child": "s2"
+        },
+        {
+         "label": "Als sie dem Herrn dienen und fasten, sagt der Heilige Geist: «Sondert mir nun Barnabas und Saulus aus für das Werk, zu dem ich sie berufen habe!»",
+         "ref": "ACT.13.2",
+         "role": "Auftrag"
+        },
+        {
+         "label": "Sie fasten und beten, legen ihnen die Hände auf und lassen sie ziehen",
+         "ref": "ACT.13.3",
+         "role": "Aussendung"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-HEILIGER-GEIST",
+          "to": "die Propheten und Lehrer",
+          "ref": "ACT.13.2"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "das Werk",
+          "refs": [
+           "ACT.13.2",
+           "ACT.14.26"
+          ],
+          "role": "rahmend: Beginn und Abschluss der Reise"
+         },
+         {
+          "word": "fasten",
+          "refs": [
+           "ACT.13.2",
+           "ACT.13.3"
+          ],
+          "role": "wiederholt"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ACT.13.2-ACT.13.3",
+          "note": "Ob mit «sie» nur die fünf Männer oder die ganze Gemeinde gemeint ist, sagt der Text nicht ausdrücklich."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "fünf Namen",
+       "range": "ACT.13.1",
+       "elements": [
+        {
+         "label": "Barnabas",
+         "ref": "ACT.13.1",
+         "role": "1"
+        },
+        {
+         "label": "Simeon, genannt Niger",
+         "ref": "ACT.13.1",
+         "role": "2"
+        },
+        {
+         "label": "Luzius aus Kyrene",
+         "ref": "ACT.13.1",
+         "role": "3"
+        },
+        {
+         "label": "Manaën, mit dem Tetrarchen Herodes aufgewachsen",
+         "ref": "ACT.13.1",
+         "role": "4"
+        },
+        {
+         "label": "Saulus",
+         "ref": "ACT.13.1",
+         "role": "5"
+        }
+       ],
+       "visual": "figure",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
