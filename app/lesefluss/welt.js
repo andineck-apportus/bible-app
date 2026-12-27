@@ -1,6 +1,6 @@
 'use strict';
 // Menschen, Orte und Zeit: Kontext «Damals» und «Verweise», dazu die Zugänge #/menschen, #/orte und #/zeit.
-// Daten: w/welt (für alle), w/<BUCH> (Menschen je Vers, Hintergrund) aus scripts/lesefluss_welt.py. Hilfen ($, esc, rich …) stehen in seite.js.
+// Daten: w/welt (für alle) aus scripts/lesefluss_welt.py; Menschen je Vers und Hintergrund zum Buch: k/<BUCH>.0. Hilfen ($, esc, rich …) stehen in seite.js.
 const welt=()=>PACK['w/welt'];
 const mensch=id=>welt().p[id],epoche=id=>welt().z.find(e=>e.id===id);
 const jahr=j=>j<0?`${-j} v. Chr.`:`${j} n. Chr.`,jahre=e=>e.von==null?'ohne Jahreszahlen':`um ${e.von<0&&e.bis<0?-e.von:jahr(e.von)} bis ${jahr(e.bis)}`;
@@ -9,7 +9,7 @@ const PFEIL={auf:'<path d="M12 19V5M6 11l6-6 6 6"/>',ab:'<path d="M12 5v14M6 13l
 
 // ------------------------------------------------------------------ Kontext: Damals
 const versKey=(b,k)=>`${b}.${k.c}.${k.v}`;
-function menschenIn(b,ks){const P=(PACK['w/'+b]||{}).p||{},n=new Map();for(const k of ks)for(const id of P[versKey(b,k)]||[])n.set(id,(n.get(id)||0)+1);return [...n].sort((x,y)=>y[1]-x[1]).map(x=>x[0]);}
+function menschenIn(b,ks){const P=(PACK[KB(b)]||{}).p||{},n=new Map();for(const k of ks)for(const id of P[versKey(b,k)]||[])n.set(id,(n.get(id)||0)+1);return [...n].sort((x,y)=>y[1]-x[1]).map(x=>x[0]);}
 function orteIn(b,ks){const V=welt().o.verse,s=new Set();for(const k of ks)for(const [v,i] of V[`${b}.${k.c}`]||[])if(v===k.v)s.add(i);return [...s];}
 const hgHtml=(x,open,aus)=>det(x.topic,paras(x.text)+(x.uncertain?`<p class="leise">Unsicher: ${rich(x.uncertain)}</p>`:'')+(aus?`<p class="leise">Steht bei der Parallelstelle ${rich(`[[${aus}]]`)}.</p>`:'')+((x.sources||[]).length?`<p class="leise">Quellen: ${esc(plain(x.sources.map(q=>typeof q==='string'?q:q.title||'').filter(Boolean).join('; ')))}</p>`:''),open);
 const teil=(h,x)=>x?`<section class="teil"><h2>${h}</h2>${x}</section>`:'';
@@ -18,8 +18,8 @@ const verwandt=p=>{const W=welt().p,q=[...p.v.map(v=>[v[0],W[v[0]].g==='w'?'Mutt
 function menschZeile(id){const p=mensch(id);return `<details class="pe" name="pe"><summary><b>${esc(p.n)}</b><span>${esc((p.e&&epoche(p.e).kurz)||'')}</span></summary><div class="in"><p>${rich(p.t)}</p><div class="verw">${verwandt(p)}</div><p><a class="kn2" href="#/menschen/${id}">${IC.baum}${familie(id).some?'Im Stammbaum':'Mehr zur Person'}</a></p></div></details>`;}
 function damalsHtml(s,k){
   if(!welt())return ladeBuch('Der Hintergrund');
-  const b=s.book,B=PACK['b/'+b]||{},W=PACK['w/'+b]||{x:{},b:[]},ks=versesOf(s),e=epocheVon(b),im=(x,c,v)=>x.chapter===`${b}.${c}`&&x.from<=v&&x.to>=v;
-  const alle=(B.bg||[]).filter(x=>ks.some(q=>im(x,q.c,q.v))),hier=k?alle.filter(x=>im(x,k.c,k.v)&&!x.wide):[],rest=alle.filter(x=>!hier.includes(x)),fremd=W.x[s.id]||[];
+  const b=s.book,B=KON(s),ks=versesOf(s),e=epocheVon(b),im=(x,c,v)=>x.chapter===`${b}.${c}`&&x.from<=v&&x.to>=v;
+  const alle=(B.bg||[]).filter(x=>ks.some(q=>im(x,q.c,q.v))),hier=k?alle.filter(x=>im(x,k.c,k.v)&&!x.wide):[],rest=alle.filter(x=>!hier.includes(x)),fremd=(B.x||{})[s.id]||[];
   const kap=Array.from({length:BOOK[b].verses_per_chapter[s.c0-1]},(_,i)=>({c:s.c0,v:i+1}));   // nennt der Abschnitt niemanden beim Namen, hilft das Kapitel
   let ps=menschenIn(b,ks),os=orteIn(b,ks),pk=!ps.length,ok=!os.length;if(pk)ps=menschenIn(b,kap);if(ok)os=orteIn(b,kap);
   const pv=k?menschenIn(b,[k]):[],ov=k?orteIn(b,[k]):[],n=hier.length+rest.length+fremd.length;
@@ -30,7 +30,7 @@ function damalsHtml(s,k){
     (e?teil('Was war das für eine Zeit?',zeitText(e,!n)):'')+
     teil(pv.length?'Menschen in diesem Vers':pk?`Menschen in Kapitel ${s.c0}`:'Menschen in diesem Abschnitt',(pv.length?pv:ps).slice(0,14).map(menschZeile).join(''))+
     (pv.length&&ps.length>pv.length?teil('Im selben Abschnitt',ps.filter(x=>!pv.includes(x)).slice(0,14).map(menschZeile).join('')):'')+
-    teil(ok?`Orte in Kapitel ${s.c0}`:'Orte',os.length?karteKlein(os,ov):'')+teil(`Zum Buch ${esc(BOOK[b].de)}`,W.b.map(x=>hgHtml(x)).join(''))+'</div>';
+    teil(ok?`Orte in Kapitel ${s.c0}`:'Orte',os.length?karteKlein(os,ov):'')+teil(`Zum Buch ${esc(BOOK[b].de)}`,((PACK[KB(b)]||{}).b||[]).map(x=>hgHtml(x)).join(''))+'</div>';
 }
 function zeitText(e,open){const z=(h,t)=>t?`<div><dt>${h}</dt><dd>${rich(t)}</dd></div>`:'';
   const sk=sprachKurz(e),T=z('Was geschah',e.welt)+z('Wie man lebte',e.alltag)+(sk?`<div><dt>Was man sprach</dt><dd>${sk}</dd></div>`:''),O=z('Was unsicher ist',e.offen);return `<dl class="zt">${T}</dl>${det('Was unsicher ist',e.offen?`<p>${rich(e.offen)}</p>`:'')}`;}
@@ -39,7 +39,7 @@ function zeitText(e,open){const z=(h,t)=>t?`<div><dt>${h}</dt><dd>${rich(t)}</dd
 const ART={quotation:'Zitat',allusion:'Anspielung',same_event:'Gleiches Ereignis',background:'Hintergrund',thematic:'Gleiches Thema',motif:'Gleiches Motiv',canonical_context:'Zusammenhang'};
 const art=k=>ART[k]||(k.startsWith('parallel')?'Parallelstelle':'Verwandt');
 function verweiseVon(s,k,max=10){
-  const B=PACK['b/'+s.book]||{},rel=(B.relations||[]).filter(x=>x.from===s.id||x.from===s.unit).map(x=>({r:x.to,a:art(x.kind),n:0})),seen=new Set(rel.map(x=>x.r)),X=new Map();
+  const B=KON(s),rel=(B.relations||[]).filter(x=>x.from===s.id||x.from===s.unit).map(x=>({r:x.to,a:art(x.kind),n:0})),seen=new Set(rel.map(x=>x.r)),X=new Map();
   for(const q of k?[k]:versesOf(s))for(const [r,n] of (B.xref||{})[versKey(s.book,q)]||[])if(!seen.has(r)&&(!X.has(r)||X.get(r).n<n))X.set(r,{r,a:k?'':`zu ${q.c},${q.v}`,n});
   const zahl=r=>{const [a,z]=r.split('-').map(pt);return [a.b,a.c*1000+(a.v||0),(z||a).c*1000+((z||a).v||999)];},belegt=[[s.book,s.c0*1000+s.v0,s.c2*1000+s.v2],...rel.map(x=>zahl(x.r))];   // die eigene Stelle und Überschneidungen weglassen
   const les=x=>{const p=pt(x.r.split('-')[0]);return BOOK[p.b]&&hasText(p.b)?1:0;},L=[];
@@ -49,10 +49,11 @@ function verweiseVon(s,k,max=10){
 function stelleText(r){const [a,z]=r.split('-'),p=pt(a),q=pt(z||a);if(!p.v||!PACK[SL+p.b])return '';let t='',c=p.c,v=p.v;
   for(let i=0;i<4&&(c<q.c||c===q.c&&v<=q.v);i++){t+=(t?' ':'')+text(p.b,c,v);if(++v>BOOK[p.b].verses_per_chapter[c-1]){c++;v=1;}}return t.length>210?t.slice(0,t.lastIndexOf(' ',200))+' …':t;}
 function verweiseHtml(s,k){
-  const [rel,xr]=verweiseVon(s,k),da=x=>{const p=pt(x.r.split('-')[0]);return BOOK[p.b]&&hasText(p.b,p.c||null);},fehlt=new Set([...rel,...xr,...(k?verweiseVon(s,null,40)[1]:[])].filter(da).map(x=>x.r.slice(0,3)).filter(b=>!PACK[SL+b]));
+  const [rel,xr]=verweiseVon(s,k),da=x=>{const p=pt(x.r.split('-')[0]);return BOOK[p.b]&&hasText(p.b,p.c||null);},schon=new Set([...rel,...xr].map(x=>x.r)),nah=k?verweiseVon(s,null,40)[1].filter(x=>da(x)&&!schon.has(x.r)).slice(0,6):[];
+  const fehlt=new Set([...rel,...xr,...nah].filter(da).map(x=>x.r.slice(0,3)).filter(b=>!PACK[SL+b]&&!FEHL[SL+b]));   // zum Mitlesen nur die Bücher, die hier auch dastehen
   if(fehlt.size){const key=$('#ctx').dataset.soll;Promise.allSettled([...fehlt].map(b=>load(SL+b))).then(r=>{if(r.some(x=>x.status==='fulfilled')&&$('#ctx').dataset.k===key)drawCtx();});}
   const zeile=x=>`<a class="vw" href="${refHref(x.r)}"><b>${esc(refText(x.r))}</b>${x.a?`<small>${esc(x.a)}</small>`:''}<span>${esc(stelleText(x.r))}</span></a>`;
-  const ohne=[...rel,...xr].filter(x=>!da(x)),schon=new Set([...rel,...xr].map(x=>x.r)),nah=k?verweiseVon(s,null,40)[1].filter(x=>da(x)&&!schon.has(x.r)).slice(0,6):[];
+  const ohne=[...rel,...xr].filter(x=>!da(x));
   return `<div class="st">${teil('Parallelen und Zitate',rel.filter(da).map(zeile).join(''))}${teil('Querverweise',xr.filter(da).map(zeile).join(''))}`+
     teil('Zum ganzen Abschnitt',nah.map(zeile).join(''))+teil('Noch ohne Bibeltext in der App',ohne.length?`<p class="vo">${ohne.map(x=>`<span>${esc(refText(x.r))}${x.a&&!x.a.startsWith('zu ')?` <small>${esc(x.a)}</small>`:''}</span>`).join('')}</p>`:'')+
     `<p class="leise" style="margin-top:22px">Querverweise: <a href="https://www.openbible.info/labs/cross-references/" target="_blank" rel="noopener">OpenBible.info</a> (CC BY), zuerst die mit den meisten Stimmen.</p></div>`;

@@ -28,6 +28,10 @@ Die frühere App und alle eigenen Bilder liegen seit 2026-12-26 im [Archiv](arch
 | [docs/FARBEN.md](docs/FARBEN.md) | Farben der App: Studien, Regeln, Prüfungen |
 | [docs/ZUGAENGE.md](docs/ZUGAENGE.md) | Fünf Wege in den Text: Überlegungen, Regeln, offene Fragen (Prototyp) |
 | [docs/PROZESSE.md](docs/PROZESSE.md) | Wie wir arbeiten: jeder Ablauf mit allen Fassungen |
+| [docs/VERSIONIERUNG.md](docs/VERSIONIERUNG.md) | Fassungen der Übersetzung, Zitieren, Archiv, Bedienung |
+| [docs/QUELLEN-NACHTRAGEN.md](docs/QUELLEN-NACHTRAGEN.md) | Was zu tun ist, wenn eine Quelle nach der Übersetzung dazukommt |
+| [docs/KONTEXTQUELLEN.md](docs/KONTEXTQUELLEN.md) | Freie Quellen zu Personen, Orten, Sprachen, Alltag und Politik |
+| [docs/PAKETE.md](docs/PAKETE.md) | Pakete der App: laden, Sprachen, offline |
 | [docs/GESICHERTHEIT.md](docs/GESICHERTHEIT.md) | Wie Unterschiede ausgegeben und nach Gesichertheit bewertet werden |
 | [CHANGELOG.md](CHANGELOG.md) | Änderungen und Entwicklung von v0.1 bis heute |
 | [docs/KONZEPT.md](docs/KONZEPT.md) | Ziel, Analyseebenen, Zoom-System und Kontextdimensionen |

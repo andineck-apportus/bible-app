@@ -1,8 +1,22 @@
-# Status und nächste Schritte · 2026-12-26
+# Status und nächste Schritte · 2026-12-27
 
 **Seit 2026-12-26 ist «Lesefluss» die App** ([LESEFLUSS.md](LESEFLUSS.md)); eigene Bilder und frühere App sind [archiviert](../archive/bilder-2026-12/README.md).
 Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 54 Bücher; fachliche und muttersprachliche Prüfung; ob englische
 Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu Bildern und zu `app/bible/` beschreiben den früheren Stand.
+
+## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
+Übersetzt sind 4204 von 31 102 Versen (235 Abschnitte in Hochdeutsch und Züritüütsch).
+
+**Bereit:** Urtexte und Grammatik für alle 66 Bücher; Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
+
+**Vor der Übersetzung des Alten Testaments:**
+1. Textkritischen Bericht der UBS (HOTTP) importieren.
+2. Verszählung der alten Übersetzungen umrechnen: Septuaginta, Vulgata, Peschitta und Koptisch behalten bisher die Zählung ihrer Quelle.
+3. Entscheiden, ob der Prozess die alten Übersetzungen an strittigen Stellen verlangt (Vorschlag, noch keine Regel).
+
+**Später möglich, ohne die Übersetzung zu blockieren:** Antworten von INTF, Bibelgesellschaft und Oxford; Kontextquellen ([KONTEXTQUELLEN.md](KONTEXTQUELLEN.md)). Was neue Quellen dann auslösen: [QUELLEN-NACHTRAGEN.md](QUELLEN-NACHTRAGEN.md).
+
+**Nicht geprüft:** Alle neuen Texte sind ungeprüft übernommen, keine Ausgabe und keine Handschrift wurde verglichen. Die App zeigt sie noch nicht.
 
 ## Gesichert und vorhanden
 - **Matthäusevangelium ganz** (v0.66): Übersetzung Hochdeutsch und Züritüütsch mit Wortzuordnung, Entscheidungen, Lesarten (Apparat und automatische Kollation), Studieninhalte, Kapitel-Zusammenfassungen und Bilder in beiden Stilen. Ungeprüfter KI-Entwurf mit KI-Gegenlesung und Begriffsabgleich. Offen: Mundart muttersprachlich prüfen; fachliche Prüfung; antike Quellen seit v0.67 von der KI nachgeschlagen (`source_check`; 1 Angabe nicht nachprüfbar, 3 teilweise, einige nur über Sekundärquellen) – fachliche Prüfung steht aus. Dieselbe Quellenprüfung für Markus, Johannes und die übrigen Bücher ist noch offen.

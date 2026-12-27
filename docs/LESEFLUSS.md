@@ -1,6 +1,6 @@
 # Die App: lesen, navigieren, eintauchen, markieren
 
-Stand 2026-12-26. Als Probe «Lesefluss» entstanden, seit 2026-12-26 die App (Entscheid Andi Neck). Quelle `app/lesefluss/`, gebaut nach
+Stand 2026-12-27. Als Probe «Lesefluss» entstanden, seit 2026-12-26 die App (Entscheid Andi Neck). Quelle `app/lesefluss/`, gebaut nach
 `build/bible/index.html`. Die frühere App liegt in [archive/bilder-2026-12/](../archive/bilder-2026-12/README.md). Sie öffnet jedes
 Buch mit Bibeltext. Nicht mit Leserinnen und Lesern geprüft.
 
@@ -108,7 +108,7 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 36. **Der Urtext nennt seine Quelle:** Ausgabe und, wo erfasst, die Handschriften, die den Vers haben, und die, in denen er fehlt. Wo nichts
     erfasst ist, steht das da.
 37. **Einstellungen** stehen hinter dem Zahnrad und enthalten nur Persönliches: Lesetext (Hochdeutsch, Züritüütsch), hell oder dunkel,
-    Schriftgrösse, Schriftart (mit Serifen, ohne Serifen, modern in Figtree; der Urtext bleibt in Literata), Stifte, Beim Lesen, Vorlesen, Urtext anhören. Unten
+    Schriftgrösse, Schriftart (mit Serifen, ohne Serifen, modern in Figtree; der Urtext bleibt in Literata), Stifte, Beim Lesen, Vorlesen, Urtext anhören, Offline lesen. Unten
     führen Knöpfe zu «So arbeiten wir» und «Quellen und Rechte».
 38. **Jede Übersetzung verweist auf ihre Arbeitsweise.** «So arbeiten wir» (`#/arbeit`) zeigt jeden Ablauf mit allen Fassungen und die Quellen.
     Inhalte nennen die Fassung, nach der sie entstanden sind; Entwürfe sind als Entwurf gekennzeichnet.
@@ -139,8 +139,8 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     und Pläne verweisen aufeinander. Von jeder Unterseite führt der Pfad zu ihrem Zugang zurück; frühere Adressen (`#/orte/bau/…`) gelten weiter. Bisher: See Gennesaret, Haus in Kafarnaum, Boot, Grab, Jerusalem und Tempel durch die Zeit, Stiftshütte von aussen nach
     innen, letzte Tage Jesu, Arche, Offenbarung. Ein schematischer Plan je Schritt.
     Voll = gesichert genug zum Zeichnen, gestrichelt = Lage oder Mass ungewiss, grau gepunktet, der Name durchgestrichen = zerstört. Was umstritten ist, steht darunter.
-51. **Sprachen stehen an einer Stelle** (`SPRACHEN` in `seite.js`). Kommt eine Sprache oder ein Dialekt dazu, stimmen Einstellungen und
-    Startseite von selbst. Die Startseite sagt auch, dass man Eigenes frei in Apps und Projekten verwenden darf.
+51. **Sprachen stehen an einer Stelle** (`app/lesefluss/sprachen.json`: Name, Kurzname zum Zitieren, Arbeitsweise, Hinweis, Bilder, Stimme).
+    Kommt eine Sprache oder ein Dialekt dazu, stimmen Einstellungen, Startseite und «Offline lesen» von selbst. Die Startseite sagt auch, dass man Eigenes frei in Apps und Projekten verwenden darf.
 52. **Kartenfarben:** nur Grau und Blau, hell und dunkel. Blau sind Israel und seine Teile, Wasser (blasser) und alles, was gewählt ist
     oder unter der Maus liegt; Grau sind Land und Nachbarvölker. Die Art eines Ortes sagt sein Zeichen, nicht eine Farbe. Unter der Maus
     hellt sich immer das ganze Land oder Gebiet auf, auch über seinem Namen.
@@ -177,6 +177,15 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     Weiche Farben ohne Rand, weil niemand die Grenzen kennt; Farbe steht nie allein, der Name ist immer dabei. Was unsicher oder umstritten
     ist, steht dabei. «Damals» und «Zeit» sagen es in einem Satz und führen zur Karte; Stellen, an denen man eine Sprache hört (z. B. [[MRK.5.41]]),
     stehen auch beim Vers und beim Ort. Der Bau prüft Form, Zeiten, Sprachen und Ortsnamen, nicht den Inhalt.
+66. **Zuerst der Text, dann der Rest** ([PAKETE.md](PAKETE.md)). Der Lesetext wartet auf nichts anderes. Der Kontext kommt für das Kapitel
+    im Blick, der Urtext erst, wenn ein Vers offen ist. Wo noch etwas kommt, blättert dort die Bibel (Regel 46), der Text daneben bleibt
+    lesbar und springt nicht. Lässt sich etwas nicht laden, steht an dieser Stelle, was fehlt, mit «Nochmals versuchen»; nie «nichts erfasst».
+67. **Offline: Besuchtes bleibt, der Rest auf Wunsch.** In den Einstellungen lädt man je Sprache Lesetext, Kontext und Urtext, mit Grösse,
+    Fortschritt, Anhalten und Entfernen. Von selbst lädt nichts. Liegt für Geladenes eine neue Fassung bereit, trägt das Zahnrad einen
+    Punkt und die Zeile sagt es; bis dahin gilt ohne Internet die frühere. Notizen und Markierungen sind davon nie betroffen.
+68. **Jeder Vers sagt, wie man ihn zitiert:** Stelle, Kurzname der Übersetzung, Datum der Fassung, z. B. «Mt 5,3 (LVL-DEU, 27.10.2026)». Es
+    steht leise unter dem Hinweis auf die Übersetzung; «Vers kopieren» nimmt den Vers mit Zitat mit. Ist ein Abschnitt noch nicht
+    veröffentlicht, fehlt das Datum ([VERSIONIERUNG.md](VERSIONIERUNG.md)).
 
 ## Inhalte zu Menschen, Orten und Zeit
 
@@ -200,6 +209,10 @@ Die Linie folgt Matthäus; wo Lukas abweicht, steht es dabei. Auch `sprachen.txt
 - Der Stammbaum ist eine Auswahl, kein vollständiges Verzeichnis. «Keine Kinder genannt» meint diese Auswahl.
 - Bibeltext gibt es erst für zwölf Bücher; darum bleiben viele Querverweise ins Alte Testament ohne Text.
 
+- Die Suche im Text findet nur Bücher, die in dieser Sitzung schon offen waren; Titel, Menschen und Orte findet sie überall.
+- Offline: iPhone und iPad zeigen auf dem Startbildschirm kein SVG als Zeichen, sondern ein Bild der Seite. Browser dürfen Gespeichertes
+  räumen, wenn der Platz knapp wird; Safari löscht nach seinen Regeln auch nach rund einer Woche Nutzung ohne Besuch der Seite, ausser sie
+  liegt auf dem Startbildschirm. Das betrifft auch Markierungen und Notizen. «Offline lesen» zeigt, was fehlt.
 - Markierungen und Notizen liegen nur im Browser des Geräts (localStorage). Mitnehmen geht mit einer Datei («Sichern»). Ein Abgleich
   zwischen Geräten bräuchte ein Konto oder einen Dienst; das ist nicht entschieden.
 - Die deutschen Poster liegen beim Anbieter auf Dropbox (verlinkt von bibleproject.visiomedia.org/downloads); sie sind 1 bis 9 MB gross. Ob das
@@ -211,6 +224,6 @@ Die Linie folgt Matthäus; wo Lukas abweicht, steht es dabei. Auch `sprachen.txt
 ## Bauen und ansehen
 
     python3 scripts/build_app.py             # alles, unter einer Minute
-    python3 scripts/build_app.py --schnell   # nur Seite, Menschen, Orte, Zeit
+    python3 scripts/build_app.py --schnell   # nur Seite, Menschen, Orte, Zeit; Buchdaten vom letzten vollen Lauf
     python3 -m http.server -d build/bible 8765   # http://localhost:8765/
     node scripts/test_app.cjs                # Bedienung in Chromium (Playwright)

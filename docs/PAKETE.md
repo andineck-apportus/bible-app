@@ -1,0 +1,91 @@
+# Pakete der App: laden, Sprachen, offline
+
+**Stand 2026-12-27: umgesetzt.** Regeln der Oberfläche dazu: [LESEFLUSS.md](LESEFLUSS.md), Regeln 46, 51, 66 und 67.
+
+## Kurz
+
+- Zuerst kommt nur der **Lesetext** des Buchs. **Kontext** und **Urtext** folgen je Kapitel, wenn man sie anschaut.
+- Jede **Sprache** ist ein eigenes Paket. Wer Hochdeutsch liest, lädt nichts von Züritüütsch.
+- **Besuchtes** bleibt auf dem Gerät. Ganze Sprachen lädt man in den Einstellungen auf Wunsch.
+- Die **nicht kommerzielle Schicht** bleibt in eigenen Paketen und in einem eigenen Speicher.
+
+## Vom Datensatz zum Paket
+
+```mermaid
+flowchart LR
+  D["data/, data-nc/"] --> A["scripts/app_pakete.py<br>scripts/lesefluss_welt.py"]
+  A --> Z["build/buecher/<br>vollständig je Buch,<br>nicht veröffentlicht"]
+  Z --> T["scripts/build_app.py<br>teilen()"]
+  T --> P["build/bible/<br>Pakete der App"]
+```
+
+`teilen()` übernimmt nur Felder, die die App zeigt. Braucht die App ein weiteres Feld, gehört es dort in die Liste (`KONTEXT` bzw. Urtext-Teil).
+
+| Paket | Inhalt | Wann es lädt |
+|---|---|---|
+| `index.html` | Programm, Navigation, Fassungen aller Pakete | immer |
+| `l/<Sprache>/common` | Verzeichnis: Abschnitte mit Titel, Zusammenfassungen von Buch bis Bibel | beim Start |
+| `l/<Sprache>/<BUCH>` | Lesetext, Datum jeder Fassung, Verse mit wichtiger Lesart | Buch öffnen |
+| `k/<BUCH>.<Kapitel>` und `l/<Sprache>/k/…` | Hintergrund, Befunde, Deutungen, Fragen, Aufbau, Querverweise; dazu der Sprachteil | Kontext offen |
+| `k/<BUCH>.0` | Menschen je Vers, Hintergrund zum ganzen Buch | «Damals», Wege |
+| `u/<BUCH>.<Kapitel>` und `l/<Sprache>/u/…` | Wörter, Lesarten, Handschriften; dazu Wortzuordnung und Vergleich | Vers offen |
+| `n/<BUCH>.<Kapitel>` | Rollen vom Toten Meer (nicht kommerziell) | Vers offen |
+| `w/…` | Menschen, Orte, Zeit, Pläne, Arbeitsweise | wo sie vorkommen |
+| `o/pakete` | Grösse jedes Pakets | «Offline lesen» offen |
+
+**Kapitelgrenzen:** Ein Abschnitt liegt immer ganz im Kontext-Paket des Kapitels, in dem er **beginnt**. Der Urtext richtet sich nach dem Kapitel des Verses.
+
+## Fassungen und Zwischenspeicher
+
+- Jede Adresse trägt die Prüfsumme (`?v=…`). Gleiche Adresse heisst gleicher Inhalt; Pakete dürfen darum unbegrenzt gespeichert bleiben.
+- Alle Kapitel eines Buchs teilen je Art eine Prüfsumme. Ändert sich ein Kapitel, gelten alle Kapitel dieses Buchs in dieser Art als neu. Das hält die Startseite klein.
+- `index.html`, `sw.js` und `manifest.webmanifest` fragt der Browser jedes Mal nach.
+- Passt der Aufbau der Pakete nicht mehr zu früheren, `FORMAT` in `scripts/build_app.py` erhöhen: Geräte verwerfen dann ihren Speicher.
+
+## Offline
+
+`app/lesefluss/sw.js` behält, was die Seite holt, und gibt es ohne Netz heraus. Er lädt nichts von sich aus. `app/lesefluss/offline.js` ist die Stelle in den Einstellungen.
+
+| Speicher | Inhalt | Geleert durch |
+|---|---|---|
+| `level1-seite` | die Seite selbst | neue Fassung |
+| `level1-gelesen` | besuchte Pakete und Schriften | «Leeren», neue Fassung |
+| `level1-offline` | auf Wunsch Geladenes | «Entfernen», neue Fassung |
+| `level1-nc` | nicht kommerzielle Pakete, besucht oder geladen | wie oben, immer getrennt |
+
+- Die Stufen bauen auf dem Lesetext auf: Kontext und Urtext nehmen ihn mit.
+- `k/`, `u/` und `w/` gelten für alle Sprachen. Sie gehen erst weg, wenn keine geladene Sprache sie mehr braucht.
+- Eine frühere Fassung wird erst gelöscht, wenn die neue da ist.
+- Notizen und Markierungen liegen im localStorage und bleiben unberührt.
+- Bilder und Filme von BibleProject werden nie gespeichert.
+
+## Eine neue Sprache
+
+1. Übersetzungsschicht anlegen ([DATENMODELL.md](DATENMODELL.md)).
+2. Eintrag in `app/lesefluss/sprachen.json` und Kurzname in `scripts/fassungen.py` (`KURZ`). Der Bau bricht ab, wenn sie nicht zusammenpassen.
+
+Mehr braucht es nicht: Hat eine Sprache erst einzelne Bücher, zeigt die App nur diese.
+
+## Messwerte (gepackt, 27.12.2026)
+
+| | vorher | nachher | ganze Bibel, geschätzt |
+|---|---|---|---|
+| Startseite | 351 kB | 149 kB | rund 160 kB |
+| Verzeichnis der Sprache | in der Startseite | 23 kB | 110 bis 150 kB |
+| Erste Ansicht Markus 4 | 1703 kB | 215 kB | rund 340 kB |
+| Erste Ansicht Matthäus 5 | 2330 kB | 244 kB | rund 370 kB |
+| Einen Vers öffnen | im Buch enthalten | 13 bis 18 kB | gleich |
+
+Ohne Schriften (einmalig bis 250 kB). Hochgerechnet nach Versen (4215 von 31 102) bzw. Kapiteln (112 von 1189). Eine ganze Sprache offline wären rund 1,5 MB Lesetext, 11 MB Kontext und 12 MB Urtext.
+
+## Grenzen
+
+- **Dateizahl:** Cloudflare Pages nimmt im freien Tarif höchstens 20 000 Dateien je Seite und 25 MiB je Datei. Die ganze Bibel braucht rund 3400 gemeinsame Dateien und 2450 je Sprache, also Platz für etwa sechs Sprachen. Der Bau bricht vorher ab. Danach: bezahlter Tarif (100 000 Dateien) oder kleine Kapitel zusammenlegen.
+- **Suche im Text:** findet nur Bücher, die schon offen waren. Eine Suche über die ganze Bibel braucht ein eigenes Register.
+- **Prüfung:** Laden, Sprachtrennung und Offline prüft `scripts/test_app.cjs` (Teile `laden` und `offline`) in Chromium. Safari, Firefox und echte Geräte sind nicht geprüft.
+
+## Ansehen und prüfen
+
+    python3 scripts/build_app.py
+    BIBLE_APP_NO_NC=1 python3 scripts/build_app.py   # ohne nicht kommerzielle Schicht
+    node scripts/test_app.cjs laden,offline          # Voraussetzung: Playwright

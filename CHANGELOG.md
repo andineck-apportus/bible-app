@@ -2,6 +2,19 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.13 — 2026-12-27 — Vorbereitung der ganzen Bibel
+
+- **Schneller:** Zuerst kommt der Lesetext, Kontext und Urtext folgen je Kapitel. Die erste Ansicht von Markus 4 lädt 215 statt 1703 kB, die Startseite 149 statt 351 kB.
+- **Sprachen als Pakete:** Wer Hochdeutsch liest, lädt nichts von Züritüütsch. Eine neue Sprache braucht nur einen Eintrag in `app/lesefluss/sprachen.json` und den Kurznamen in `scripts/fassungen.py`.
+- **Offline lesen:** Was man gelesen hat, bleibt auf dem Gerät. Ganze Sprachen lädt man in den Einstellungen auf Wunsch, getrennt nach Lesetext, Kontext und Urtext. In Chromium geprüft, auf echten Geräten und in Safari nicht.
+- **Zitieren:** Jeder Vers nennt Kurzname und Datum der Fassung, z. B. «Mt 5,3 (LVL-DEU, 27.10.2026)», mit «Vers kopieren».
+- **Fassungen der Übersetzung:** Jede Übersetzung und Wortzuordnung nennt Datum, Regelstand, Quellen und Grund. Frühere Fassungen liegen in `data/versions/` und lassen sich alle wiederherstellen (468 Datensätze, 1217 frühere Fassungen, aus der Git-Geschichte aufgebaut). Die beiden Ordner brauchen noch 37 statt 156 MB. Werkzeug `scripts/fassungen.py`, Umstellung `scripts/migrations/v1_13_fassungen.py`.
+- **Neue Texte in den Daten:** Vulgata Clementina (73 Bücher, gemeinfrei), koptische Bibel (121 Texte, sahidisch und bohairisch; CC BY-SA, CC BY bzw. gemeinfrei), 231 griechische Johannes-Handschriften des IGNTP (CC BY 4.0). In der nicht kommerziellen Schicht: Samaritanischer Pentateuch (5841 Verse) und Peschitta des Alten Testaments (27 835 Verse).
+- **Neue Wörterbücher in den Daten:** Liddell-Scott-Jones (116 497 Einträge, CC BY-SA 4.0), Abbott-Smith (6153, gemeinfrei), Brown-Driver-Briggs (11 845, CC BY 4.0; in der freien Fassung meist nur Grundbedeutungen).
+- Alle neuen Quellen sind ungeprüft übernommen und in der App noch nicht zu sehen.
+- Quellenkatalog mit 99 Einträgen, 35 davon verwendet. Berichtigt: Der Samaritanus ist CC BY-NC, nicht CC BY.
+- Recherche zu freien Quellen für Personen, Orte, Sprachen, Alltag und Politik (`docs/KONTEXTQUELLEN.md`) und Beurteilung, was neue Quellen nach der Übersetzung auslösen (`docs/QUELLEN-NACHTRAGEN.md`).
+
 ## v1.12 — 2026-12-27 — Septuaginta als Quelle
 
 - Neu in den Daten: das griechische Alte Testament nach Swete (First1KGreek, CC BY-SA 4.0), 46 Texte mit rund 27 000 Versen. Der Prediger fehlt in der Quelle. Die Verse behalten die griechische Zählung; Lücken und verdächtige Stellen sind im Datensatz aufgeführt. Nicht an der gedruckten Ausgabe geprüft, in der App noch nicht angezeigt.

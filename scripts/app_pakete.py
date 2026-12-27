@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Baut die Datenpakete der App aus den Projektdaten nach build/bible/ (aufgerufen von scripts/build_app.py).
+"""Stellt die vollständigen Daten der App je Buch zusammen, nach build/buecher/ (aufgerufen von scripts/build_app.py).
 
-Pakete (gzip, einzeln nachladbar):
+Das ist der Zwischenstand, nicht was die App lädt: Daraus schneidet build_app.py, teilen(), die Pakete zu (docs/PAKETE.md). Auch
+scripts/lesefluss_welt.py liest hier.
   b/<BUCH>            sprachunabhängig: Wörter des Urtexts, Varianten, Befunde, Deutungen, Hintergrund, Querverweise, Handschriften-
                       Zuordnungen, Wörterbuch-Einträge (lex), Ketiv/Qere (ketiv, kq_only), Wörter anderer Ausgaben (ed_extra)
   b/_overview         Hintergrund, Fragen und Rezeption der oberen Ebenen (Bibel, Testament, Buchgruppe, Buch)
@@ -9,7 +10,7 @@ Pakete (gzip, einzeln nachladbar):
   l/<Sprache>/common  lokalisierte Titel und Zusammenfassungen
   n/<BUCH>            nicht kommerzielle Studienschicht (data-nc/), nie mit Kernpaketen vermischt; BIBLE_APP_NO_NC=1 baut ohne sie
   z/<BUCH>            Aufbau der Abschnitte (data/core-analyses, docs/STRUKTURKATALOG.md)
-So wächst nichts mit der Zahl der Sprachen oder Bücher, was nicht gebraucht wird. Ergebnis im Speicher: nav, core_sums, core_sections.
+Ergebnis im Speicher: nav, core_sums, core_sections.
 
 Entstanden 2026-12-26 aus scripts/build_bible.py und build_zoom.py ohne die Bilder (archive/bilder-2026-12/README.md).
 """
@@ -96,8 +97,11 @@ wit_meta = {w["id"]: {k: w.get(k) for k in ("gregory_aland", "symbol", "name_de"
             for w in folder("witnesses")}
 editions = {e["id"]: {"title": e["title"], "year": e.get("year"), "about": e.get("about_de")} for e in folder("editions")}
 wanted = set()
+fassungen = {}  # Übersetzungs-ID -> Datum der Fassung (docs/VERSIONIERUNG.md); fehlt, solange sie nicht veröffentlicht ist
 alt_extra = {}  # je Sprachschicht: {"de": {Variante: …}, "gsw": {…}}
 for t in folder("translations"):
+    if (t.get("version") or {}).get("date"):
+        fassungen[t["id"]] = t["version"]["date"]
     lang = (t.get("language") or "de").split("-")[0]
     for a in t.get("alternatives", []):
         vid = a["reading"].split(":")[0]
@@ -158,6 +162,9 @@ for lg, L in study["layers"].items():
     for key in ("text", "source", "decisions"):
         for r, v in L[key].items():
             bundle(f"l/{lg}/{ref_book(r)}").setdefault("layer", {}).setdefault(key, {})[r] = v
+    for r, tid in L["source"].items():
+        if tid in fassungen:
+            bundles[f"l/{lg}/{ref_book(r)}"]["layer"].setdefault("fassung", {})[r] = fassungen[tid]
     for a in L["alternatives"]:
         bundle(f"l/{lg}/{ref_book(a['ref'])}").setdefault("layer", {}).setdefault("alternatives", []).append(a)
     for t, v in L["align"].items():

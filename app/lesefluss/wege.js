@@ -32,12 +32,12 @@ const pfad=id=>{if(!id)return null;if(id.length===3&&BOOK[id]&&hasText(id))retur
 const stZeile=x=>x.zitat&&SET.spr==='de'?`«${x.zitat}»`:x.t||'';
 const warDa=r=>!!WEG().spur[r],stationen=P=>P.s.map(x=>({...x,s:secVon(x.r)})).filter(x=>x.s);
 const naechste=P=>{const L=stationen(P);return L.find(x=>!warDa(x.r))||null;};
-function pfadWahl(p){const z=p.ziele[0];return z==='zusammen'?'gespraech':z==='stille'?'ruhe':p.wissen==='neu'?'erste':p.wissen==='frueher'?'wieder':z==='mitnehmen'?'fragen':p.wissen==='leite'?'gespraech':'MRK';}
+function pfadWahl(p){const z=p.ziele[0];return z==='zusammen'?'gespraech':z==='stille'?'ruhe':p.wissen==='neu'?'erste':p.wissen==='frueher'?'wieder':z==='mitnehmen'?'fragen':p.wissen==='leite'?'gespraech':ANFANG();}
 const minuten=(art,s)=>{const v=versesOf(s).length*22/150,z={3:0,10:1,20:2}[zeitP()],g={stille:[2,6,9],entdecken:[2,4,6],verstehen:[2,6,11],mitnehmen:[2,5,7],zusammen:[10,20,30]}[art][z];return Math.max(2,Math.round((art==='stille'?Math.min(v,2)*2:v)+g));};
 
 // ------------------------------------------------------------------ Startseite: Einladung oder «Heute für dich»
 const tuer=(art,s,grund,kl='')=>`<a class="tuer w-${art} ${kl}" href="${wegUrl(art,s)}">${WA[art].i}<span><b>${WA[art].n}</b><small>${grund||WA[art].t}</small></span></a>`;
-function heutePlan(){const w=WEG();if(!w.p)return null;let P=pfad(w.pfad)||pfad(pfadWahl(w.p)),x=naechste(P);if(!x){P=pfad('MRK');x=naechste(P)||stationen(P)[0];}return {P,x,art:w.p.ziele[0]};}
+function heutePlan(){const w=WEG();if(!w.p)return null;let P=pfad(w.pfad)||pfad(pfadWahl(w.p)),x=naechste(P);if(!x){P=pfad(ANFANG());x=naechste(P)||stationen(P)[0];}return {P,x,art:w.p.ziele[0]};}
 function wegeStart(){
   const w=WEG();if(!w.p)return `<section class="einl"><h2>Womit möchtest du anfangen?</h2><p>Zur Ruhe kommen, Geschichten entdecken, verstehen, etwas mitnehmen: Drei kurze Fragen, dann schlägt dir die App einen Einstieg vor. Deine Antworten bleiben auf diesem Gerät.</p><p class="akt"><a class="kn1" href="#/wege/start">Einstieg finden</a><a class="kn2" href="#/wege">Alle Wege ansehen</a></p></section>`;
   const {P,x,art}=heutePlan(),s=x.s,L=stationen(P),i=L.findIndex(y=>y.r===x.r),andere=[...new Set([...w.p.ziele,...WART])].filter(a=>a!==art);
@@ -57,7 +57,7 @@ function wegeHeute(){   // was von gestern und heute noch da ist: höchstens dre
 const pfadPunkte=P=>`<span class="ppt" aria-hidden="true">${stationen(P).slice(0,16).map(x=>`<i${warDa(x.r)?' class="da"':''}></i>`).join('')}</span>`;
 function wegeHtml(r){
   if(r.id==='start')return startHtml();if(r.id==='pfad'&&pfad(r.pf))return pfadHtml(pfad(r.pf));
-  const w=WEG(),s=pos&&secAt(pos.b,pos.c,pos.v||1)||heutePlan()?.x.s||secVon('MRK.4.35-MRK.4.41');
+  const w=WEG(),s=pos&&secAt(pos.b,pos.c,pos.v||1)||heutePlan()?.x.s||secVon('MRK.4.35-MRK.4.41')||SECS[0];
   return `<h1>Wege in den Text</h1><p class="satz">Fünf Arten, derselben Stelle zu begegnen. Du kannst jederzeit von einer zur anderen wechseln.</p>`+
     `<section class="gruppe"><h2>${esc(plain(s.title))}</h2><p class="satz" style="margin-top:2px">${esc(secOrt(s))}. Beim Lesen findest du die Wege bei jedem Abschnitt.</p><div class="tueren">${WART.map(a=>tuer(a,s)).join('')}</div></section>`+
     `<section class="gruppe"><h2>Pfade</h2><p class="satz" style="margin-top:2px">Ausgewählte Stellen, eine nach der anderen. Pausen machen nichts, dein Platz bleibt.</p><div class="pfade">${DATEN.pfade.map(P=>`<a href="#/wege/pfad/${P.id}"${w.pfad===P.id?' class="an"':''}><b>${esc(P.n)}</b><small>${esc(P.t)}</small>${pfadPunkte(P)}</a>`).join('')}</div></section>`+
@@ -95,10 +95,10 @@ function stuecke(L){const out=[];for(const x of L){let a=0,akt='';const flush=()
 const spaeter=L=>L.some(x=>ZU[x.r]!==undefined)?'<p class="leise">Ein Teil dieser Stelle fehlt in den ältesten Handschriften.</p>':'';
 const textHtml=(L,nr)=>`<div class="wgt">${L.map((x,i)=>`${i&&L[i-1].c!==x.c?'<br>':''}<span data-s="${i}">${nr?`<sup>${x.v}</sup>`:''}${esc(x.t)}</span>`).join(' ')}</div>${spaeter(L)}`;
 const hoerKnopf=()=>canSay?`<button class="kn2 hoer" data-wg="hoeren">${IC.ton}<span>Vorlesen</span></button>`:'';
-const datenVon=(s,k)=>((PACK['b/'+s.book]||{})[k]||[]).filter(x=>[s.id,s.unit].includes(x.subject)||(x.subjects||[]).includes(s.id));
+const datenVon=(s,k)=>(KON(s)[k]||[]).filter(x=>[s.id,s.unit].includes(x.subject)||(x.subjects||[]).includes(s.id));
 const trifft=(x,k)=>x.chapter===`${k.b}.${k.c}`&&x.from<=k.v&&x.to>=k.v;
-const hintergrund=(s,L)=>{const B=((PACK['b/'+s.book]||{}).bg||[]).filter(x=>L.some(k=>trifft(x,k)));return [...B.map(x=>[x]),...(((PACK['w/'+s.book]||{x:{}}).x||{})[s.id]||[]).map(x=>[x,x.aus])];};
-const gistVon=s=>(coreOf(s)||{}).gist||satz(s.summary);
+const hintergrund=(s,L)=>{const B=(KON(s).bg||[]).filter(x=>L.some(k=>trifft(x,k)));return [...B.map(x=>[x]),...((KON(s).x||{})[s.id]||[]).map(x=>[x,x.aus])];};
+const gistVon=s=>(coreOf(s)||{}).gist||satz(zusf(s));
 const PERS=/(^|[^\p{L}])(du|dich|dir|dein\w*|wir|uns|heute|hüt|di|eus)(?=[^\p{L}]|$)/iu;
 const fragenVon=(s,pers)=>{const L=datenVon(s,'reflections'),g=x=>PERS.test(x.q)?1:0;return [...L].sort((a,b)=>pers?g(b)-g(a):g(a)-g(b));};
 const momente=s=>((coreOf(s)||{}).moments||[]);
@@ -107,7 +107,7 @@ const momente=s=>((coreOf(s)||{}).moments||[]);
 let NAMEN=null;const namen=()=>NAMEN||(NAMEN=new Set([...Object.values(welt().p).map(p=>p.n),...welt().o.orte.map(o=>o[0])].flatMap(n=>n.split(/[\s-]+/)).filter(x=>/^[A-ZÄÖÜ]/.test(x))));
 const optN=()=>wissen()==='neu'?3:4;
 function nomen(t){const out=[];for(const m of t.matchAll(/(?<=(^|[^\p{L}])([a-zäöü][\p{L}]*) )([A-ZÄÖÜ][\p{Ll}]{3,})(?![\p{L}-])/gu)){const w=m[3];if(!namen().has(w)&&!/^(Herr|Gott|Jesu|Christ)/.test(w))out.push({w,vor:m[2],i:m.index});}return out;}
-const NOM={};const nomenBuch=b=>NOM[SL+b]||(NOM[SL+b]=(()=>{const m={};for(const t of Object.values(PACK[SL+b].layer.text))for(const x of nomen(t))(m[x.vor]||(m[x.vor]=new Set())).add(x.w);return m;})());
+const NOM={};const nomenBuch=b=>NOM[SL+b]||(NOM[SL+b]=(()=>{const m={};for(const t of Object.values(PACK[SL+b].text))for(const x of nomen(t))(m[x.vor]||(m[x.vor]=new Set())).add(x.w);return m;})());
 const wahlAufgabe=(typ,frage,richtig,alle,nach,mehr={},falsch=[...new Set(alle)].filter(t=>t!==richtig))=>falsch.length<2?null:   // Sätze können sich im Text wiederholen (Lk 14,18.19): jede Antwort steht nur einmal da
   {typ,frage,o:mischen([{t:richtig,ok:true},...falsch.slice(0,optN()-1).map(t=>({t}))]),nach,...mehr};
 const beleg=r=>`<a href="${refHref(r)}">${esc(refText(r))}</a>`;
@@ -120,18 +120,18 @@ const AUF={
       return wahlAufgabe('weiter','Was kommt gleich danach?',S[i+1].t,[...new Set(F)],`Es geht weiter in ${beleg(S[i+1].r)}.`,{vor:`<blockquote>${esc(S[i].t)}</blockquote>`,lang:1});}return null;},
   nicht(s,L,war){const S=mischen(saetzeVon(L).filter(x=>x.t.length>30&&x.t.length<120&&!war.has(x.t))),T=L.map(x=>x.t).join(' ');if(S.length<4)return null;const o=mischen(secsOf(s.book).filter(x=>x!==s&&Math.abs(x.c0-s.c0)>1));
     for(const x of o){const f=saetzeVon(bereich(x.range)).find(y=>y.t.length>30&&y.t.length<120&&!T.includes(y.t));if(f)return wahlAufgabe('nicht','Welcher Satz gehört nicht hierher?',f.t,S.map(y=>y.t),`Dieser Satz steht in ${beleg(f.r)}, bei «${esc(plain(x.title))}».`,{lang:1});}return null;},
-  dabei(s,L){const T=L.map(x=>x.t).join(' '),im=n=>new RegExp(`(^|[^\\p{L}])${n.split(/[\s(]/)[0].replace(/[^\p{L}-]/gu,'')}`,'u').test(T),ids=menschenIn(s.book,L),da=ids.filter(i=>i!=='jesus'&&i!=='gott'&&im(mensch(i).n)),P=(PACK['w/'+s.book]||{}).p||{};if(!da.length)return null;
+  dabei(s,L){const T=L.map(x=>x.t).join(' '),im=n=>new RegExp(`(^|[^\\p{L}])${n.split(/[\s(]/)[0].replace(/[^\p{L}-]/gu,'')}`,'u').test(T),ids=menschenIn(s.book,L),da=ids.filter(i=>i!=='jesus'&&i!=='gott'&&im(mensch(i).n)),P=(PACK[KB(s.book)]||{}).p||{};if(!da.length)return null;
     const oft={};for(const i of Object.values(P).flat())oft[i]=(oft[i]||0)+1;   // zur Wahl stehen Menschen, die im Buch oft vorkommen, keine Namen aus Stammbäumen
     const F=mischen(Object.keys(oft).filter(i=>i!=='jesus'&&i!=='gott'&&!ids.includes(i)&&mensch(i)&&!im(mensch(i).n)).sort((a,b)=>oft[b]-oft[a]).slice(0,12).map(i=>mensch(i).n)),i=mischen(da)[0],n=mensch(i).n;
     return wahlAufgabe('dabei','Wer wird in diesem Abschnitt genannt?',n,[...new Set(F)].filter(x=>!da.some(d=>mensch(d).n===x)),`<b>${esc(n)}</b>: ${rich(satz(mensch(i).t))}`);},
   ort(s,L){const T=L.map(x=>x.t).join(' '),o=welt().o,da=orteIn(s.book,L).filter(i=>T.includes(o.orte[i][0])&&(([x,y])=>x>0&&y>0&&x<o.w&&y<o.h)(kx(i)));if(!da.length)return null;const i=mischen(da)[0],[x0,y0]=kx(i);
     const alle=new Set(Object.entries(o.verse).filter(([k])=>k.startsWith(s.book+'.')).flatMap(([,v])=>v.map(z=>z[1]))),F=mischen([...alle].filter(j=>!T.includes(o.orte[j][0])&&o.orte[j][4]===0&&Math.hypot(kx(j)[0]-x0,kx(j)[1]-y0)>12).map(j=>o.orte[j][0]));
     return wahlAufgabe('ort','Welcher Ort aus dem Text ist hier markiert?',o.orte[i][0],[...new Set(F)],`<b>${esc(o.orte[i][0])}</b>${o.t[i]?': '+rich(satz(o.t[i].t)):''}${o.orte[i][3]?' Die Lage ist nicht gesichert.':''}`,{vor:ortBild(i)});},
-  redner(s,L){if(SET.spr!=='de')return null;const Z=(PACK['z/'+s.book]||{})[s.range],M=Z?Object.values(Z.u).flatMap(u=>u.e).map(e=>[plain(e[1]).match(/^([A-ZÄÖÜ][\p{L}]+(?: [\p{L}]+)?): «([^«»…]{14,150})»$/u),e[2]]).filter(x=>x[0]):[],T=L.map(x=>x.t).join(' ');
+  redner(s,L){if(SET.spr!=='de')return null;const Z=(KON(s).z||{})[s.range],M=Z?Object.values(Z.u).flatMap(u=>u.e).map(e=>[plain(e[1]).match(/^([A-ZÄÖÜ][\p{L}]+(?: [\p{L}]+)?): «([^«»…]{14,150})»$/u),e[2]]).filter(x=>x[0]):[],T=L.map(x=>x.t).join(' ');
     const G=['Jünger','Die Jünger','Pharisäer','Die Pharisäer','Vater','Hausherr','Knechte','Diener','Dämonen','Schriftgelehrte','Schriftgelehrter','Hohepriester','Engel','Menge','Hauptmann'],ok=M.filter(([m])=>(namen().has(m[1])||G.includes(m[1]))&&T.includes(m[2].slice(0,18))),N=[...new Set(ok.map(([m])=>m[1]))];if(N.length<2)return null;
     const [m,r]=mischen(ok)[0],F=[...N.filter(x=>x!==m[1]),...mischen(['Petrus','Pilatus','Johannes','Eine Frau aus der Menge']).filter(x=>!T.includes(x))];return wahlAufgabe('redner','Wer sagt das?',m[1],F,`So steht es in ${beleg(r)}.`,{vor:`<blockquote>${esc(m[2])}</blockquote>`});},
   zeit(s){const e=epocheVon(s.book);if(!e||Object.keys(WEG().spur).some(r=>r.startsWith(s.book+'.')))return null;return wahlAufgabe('zeit','In welcher Zeit spielt das?',e.kurz,mischen(welt().z.filter(x=>x!==e&&x.von!=null).map(x=>x.kurz)),`<b>${esc(e.kurz)}</b>, ${jahre(e)}`);},
-  ordnen(s){const Z=(PACK['z/'+s.book]||{})[s.range],u=Z&&Z.u[Z.root],num=r=>{const p=pt(r.split('-')[0]);return p.c*1000+p.v;};let E=u&&u.v==='scenes'&&u.p==='sequence'&&SET.spr==='de'?u.e.map(e=>({r:e[2],t:plain(e[1])})):momente(s).map(m=>({r:m.ref,t:plain(m.text)}));
+  ordnen(s){const Z=(KON(s).z||{})[s.range],u=Z&&Z.u[Z.root],num=r=>{const p=pt(r.split('-')[0]);return p.c*1000+p.v;};let E=u&&u.v==='scenes'&&u.p==='sequence'&&SET.spr==='de'?u.e.map(e=>({r:e[2],t:plain(e[1])})):momente(s).map(m=>({r:m.ref,t:plain(m.text)}));
     E=E.filter((e,i)=>e.r&&(!i||E[i-1].r&&num(e.r)>num(E[i-1].r))&&e.t.length<190);if(E.length<3)return null;const n=wissen()==='neu'?3:4,W=E.length<=n?E:Array.from({length:n},(_,i)=>E[Math.round(i*(E.length-1)/(n-1))]);
     let M=mischen(W);while(M.every((x,i)=>x===W[i]))M=mischen(W);return {typ:'ordnen',frage:'Bring es in die richtige Reihenfolge.',o:M,soll:W,wahl:[],nach:''};}
 };
@@ -226,7 +226,7 @@ const SCHRITTE={
         aus:()=>{for(const x of L){const q=Z()[x.r];notizSetz('z'+x.r,q?[ganzerVers(x.r)]:[],q?zeichenStift(q):'','');}}},
       z>3&&(leute.length||orte.length)&&{k:'beob',h:'Wer, wo und wann?',u:'Schau dich in der Szene um.',b:()=>`${e?`<p class="zeile"><small>Zeit</small><b>${esc(e.kurz)}</b> ${jahre(e)}</p>`:''}${teil('Menschen',leute.map(menschZeile).join(''))}${teil('Orte',orte.length?karteKlein(orte,[]):'')}`},
       (bg.length||e)&&{k:'damals',h:'Hintergrund von damals.',u:'Was der Text voraussetzt, ohne es zu erklären.',b:()=>(bg.length?bg.slice(0,z>10?9:3).map(([x,aus],i)=>hgHtml(x,!i,aus)).join(''):zeitText(e,true))+(pl.length?`<div class="bzl">${pl.slice(0,2).map(planZeile).join('')}</div>`:'')},
-      {k:'fragen',h:'Zu deinen Fragezeichen.',nur:()=>Object.values(Z()).includes('?'),b:()=>L.filter(x=>Z()[x.r]==='?').map(x=>{const D=((PACK[SL+s.book].layer.decisions||{})[x.r]||[]).slice(0,3),B=bg.filter(([b,aus])=>!aus&&trifft(b,x)&&!b.wide),I=ints.filter(i=>i.ref&&bereich(i.ref).some(y=>y.r===x.r)),h=B.map(([b])=>hgHtml(b)).join('')+det('Zur Übersetzung',D.map(d=>`<p><b>${esc(d.target)}</b>${d.other_options&&d.other_options.length?` · auch möglich: ${esc(d.other_options.join(', '))}`:''}<br>${rich(d.note||'')}</p>`).join(''))+det('Wie man es verstehen kann',I.map(i=>`<p>${rich(i.claim)}</p>`).join(''));
+      {k:'fragen',h:'Zu deinen Fragezeichen.',nur:()=>Object.values(Z()).includes('?'),b:()=>L.filter(x=>Z()[x.r]==='?').map(x=>{const D=((KON(s).decisions||{})[x.r]||[]).slice(0,3),B=bg.filter(([b,aus])=>!aus&&trifft(b,x)&&!b.wide),I=ints.filter(i=>i.ref&&bereich(i.ref).some(y=>y.r===x.r)),h=B.map(([b])=>hgHtml(b)).join('')+det('Zur Übersetzung',D.map(d=>`<p><b>${esc(d.target)}</b>${d.other_options&&d.other_options.length?` · auch möglich: ${esc(d.other_options.join(', '))}`:''}<br>${rich(d.note||'')}</p>`).join(''))+det('Wie man es verstehen kann',I.map(i=>`<p>${rich(i.claim)}</p>`).join(''));
           return `<section class="wfz"><p class="fzt">${zPunkt('?')} ${esc(x.t)} <small>${esc(refText(x.r))}</small></p>${h||'<p class="leise">Dazu haben wir noch nichts geschrieben. Deine Frage bleibt im Text markiert.</p>'}<p class="akt"><a class="kn2" href="${url.v(x.b,x.c,x.v)}">Vers mit Urtext und Verweisen</a></p></section>`;}).join('')},
       z>3&&!wer()&&{k:'aufbau',h:'Wie ist es gebaut?',b:()=>aufbauHtml(s)},
       ints.length&&(z>3||wissen()==='leite')&&{k:'deuten',h:ints.length>1?'Man kann es verschieden verstehen.':'So kann man es verstehen.',u:'Das ist Deutung, nicht der Text selbst.',b:()=>ints.slice(0,z>10?9:3).map(x=>`<div class="deut"><p>${rich(x.claim)}</p>${x.caveat?`<p class="leise">Einwand: ${rich(x.caveat)}</p>`:''}</div>`).join('')},
@@ -269,7 +269,7 @@ function stilleAn(min){const dauer=min*60000,t0=Date.now(),e=$('.stil'),c=$('.st
   navigator.wakeLock?.request('screen').then(w=>{WT?WK=w:w.release();}).catch(()=>{});
   WT=setInterval(()=>{const f=Math.min(1,(Date.now()-t0)/dauer);c.style.strokeDashoffset=100-f*100;if(f<1)return;wegStill();e.classList.remove('an');e.classList.add('aus');$('.stm').textContent='Die Stille ist zu Ende. Bleib, so lange du magst.';wegFuss();if(WEG().ton)tonLeise();},250);}
 function tonLeise(){try{const A=new (window.AudioContext||window.webkitAudioContext)();for(const [f,g] of [[396,.09],[594,.045],[792,.02]]){const o=A.createOscillator(),v=A.createGain();o.frequency.value=f;v.gain.setValueAtTime(0,A.currentTime);v.gain.linearRampToValueAtTime(g,A.currentTime+.04);v.gain.exponentialRampToValueAtTime(.0001,A.currentTime+4);o.connect(v).connect(A.destination);o.start();o.stop(A.currentTime+4.1);}setTimeout(()=>A.close(),4500);}catch(e){}}
-const kopiere=(t,ok)=>(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast(ok),()=>toast('Kopieren geht hier nicht'));
+const kopiere=(t,ok,sonst='')=>(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>toast(ok),()=>toast('Kopieren geht hier nicht.'+sonst));
 function ablauf(s,L){const Q=fragenVon(s),bg=hintergrund(s,L);return `${plain(s.title)} (${secOrt(s)})\n\n1. Reihum lesen\n${L.map(x=>`${x.v} ${x.t}`).join('\n')}\n\n2. Jede Person nennt ein Wort oder einen Satz, ohne Erklärung.\n\n3. Eine Minute Stille\n\n4. Fragen\n${Q.map(x=>`– ${plain(x.q)}`).join('\n')}\n\n5. Was nehmt ihr mit? Jede Person sagt einen Satz.\n\nHintergrund\n${bg.map(([x])=>`– ${plain(x.topic)}: ${plain(x.text)}`).join('\n')||'–'}\n\nWorum es geht\n${plain(gistVon(s))}\n\nAtmo Bible, eigene Übersetzung. Entwurf, fachlich noch nicht geprüft.\n${location.origin+location.pathname+wegUrl('zusammen',s)}\n`;}
 const neuZeig=q=>{const y=scrollY;wegZeig(false);scrollTo(0,y);if(q)$(`[data-wg="${q}"]`)?.focus({preventScroll:true});};
 const WTU={
