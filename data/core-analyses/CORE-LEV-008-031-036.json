@@ -78,7 +78,7 @@
         "LEV.8.35",
         "LEV.8.36"
        ],
-       "role": "verklammernd: jeder Schritt geht auf den Befehl JHWHs zurück"
+       "role": "verklammernd: in 8,31 sagt Mose «wie ich befohlen habe», in 8,35 «so wurde mir befohlen»; in 8,34 und 8,36 befiehlt JHWH"
       }
      ]
     },
@@ -159,11 +159,19 @@
    "fingerprint": "a19087d6bc7ba95a"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-12-27",
+  "asserted_at": "2026-12-28",
   "first_asserted_at": "2026-12-27",
   "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Anweisungen stehen mit «soll»; Dauer, Grund und Zweck richtig zugeordnet; Ausführung erst in 8,36. Zusammenfassung in beiden Sprachen ohne Befund.",
+  "changes_de": [
+   "Struktur, Leitwort «befohlen»: Wer befiehlt, war für 8,31 falsch angegeben (dort sagt Mose «ich»); je Vers berichtigt."
+  ]
  },
  "revision_log": [
   {
@@ -201,6 +209,112 @@
          {
           "who": "FIG-MOSE",
           "to": "FIG-AARON und seine Söhne",
+          "refs": [
+           "LEV.8.31-LEV.8.35"
+          ]
+         },
+         {
+          "who": "Erzähler",
+          "to": "Leser",
+          "refs": [
+           "LEV.8.36"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Vorschrift",
+          "ref": "LEV.8.31-LEV.8.35"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "sieben Tage lang",
+          "refs": [
+           "LEV.8.33",
+           "LEV.8.35"
+          ],
+          "role": "rahmend um die Begründung in 8,34"
+         },
+         {
+          "word": "befohlen",
+          "refs": [
+           "LEV.8.31",
+           "LEV.8.34",
+           "LEV.8.35",
+           "LEV.8.36"
+          ],
+          "role": "verklammernd: jeder Schritt geht auf den Befehl JHWHs zurück"
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "bleiben – denn – damit",
+       "range": "LEV.8.33-LEV.8.35",
+       "elements": [
+        {
+         "label": "sieben Tage nicht weggehen, denn sieben Tage lang wird man euch einsetzen",
+         "ref": "LEV.8.33",
+         "role": "Dauer"
+        },
+        {
+         "label": "JHWH hat es so befohlen, um für euch Sühne zu schaffen",
+         "ref": "LEV.8.34",
+         "role": "Grund"
+        },
+        {
+         "label": "Tag und Nacht bleiben und sich an das halten, was JHWH aufgetragen hat, damit ihr nicht sterbt",
+         "ref": "LEV.8.35",
+         "role": "Zweck"
+        }
+       ],
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "zwei Anweisungen – Ausführung",
+       "range": "LEV.8.31-LEV.8.36",
+       "elements": [
+        {
+         "label": "das Fleisch am Eingang des Zeltes kochen und mit dem Brot essen; den Rest verbrennen",
+         "ref": "LEV.8.31-LEV.8.32",
+         "role": "Anweisung"
+        },
+        {
+         "label": "sieben Tage am Eingang des Zeltes bleiben",
+         "ref": "LEV.8.33-LEV.8.35",
+         "role": "Anweisung",
+         "child": "s2"
+        },
+        {
+         "label": "Aaron und seine Söhne tun alles",
+         "ref": "LEV.8.36",
+         "role": "Ausführung"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "Aaron und seine Söhne",
           "refs": [
            "LEV.8.31-LEV.8.35"
           ]
