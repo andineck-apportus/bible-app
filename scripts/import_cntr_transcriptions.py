@@ -11,7 +11,7 @@ Korrekturen «x{…} {…}», Ergänzungen «~» usw.); er ist eine Sekundärtra
 eigene Prüfung am Faksimile.
 
 Ausgabe:
-    data/witnesses/WIT-GA-<Nr>.json                 Metadaten der Handschrift (nur für bekannte Zeugen)
+    data/witnesses/WIT-GA-<Nr>.json, WIT-TM-<Nr>    Metadaten der Handschrift (vorhandene bleiben unverändert)
     data/witness-texts/CNTR-<Kürzel>-<BUCH>.json    Transkription je Zeuge bzw. Ausgabe
 """
 import argparse
@@ -24,9 +24,10 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import cntr_zeugen  # noqa: E402
 import versification  # noqa: E402
-BOOKNUM = {"MAT": 40, "MRK": 41, "LUK": 42, "JHN": 43, "PHP": 50, "TIT": 56, "1JN": 62, "2JN": 63, "3JN": 64}
-BOOKTAG = {"MAT": "TAG-MATTHEW", "MRK": "TAG-MARK", "LUK": "TAG-LUKE", "JHN": "TAG-JOHN", "PHP": "TAG-PHILIPPIANS", "TIT": "TAG-TITUS", "1JN": "TAG-JOHANNINE", "2JN": "TAG-JOHANNINE", "3JN": "TAG-JOHANNINE"}
+from nt_books import BOOKS, TAGS  # noqa: E402
+BOOKNUM = {b: n for b, (_, n) in BOOKS.items()}
 SOURCE = "SRC-CNTR-TRANSCRIPTIONS"
 UPSTREAM = "https://github.com/Center-for-New-Testament-Restoration/transcriptions"
 
@@ -224,24 +225,61 @@ num = BOOKNUM[args.book]
 today = datetime.date.today().isoformat()
 
 
-def read(path):
-    raw = path.read_bytes()
-    verses = {}
-    for line in raw.decode("utf-8").splitlines():
+def lines(path):
+    """{buch: {stelle: text}} in der Zählung der Quelle (SBLGNT-Zählung, für alle Dateien gleich).
+    Steht ein Vers zweimal da (der Schreiber wiederholt einen Abschnitt, Röm 4,4–5 im Vaticanus, 1 Thess 2,13–14 im Sinaiticus),
+    folgen beide Fassungen in der Reihenfolge der Handschrift aufeinander; die Stellen stehen in DOPPELT."""
+    out = {}
+    for line in path.read_text(encoding="utf-8").splitlines():
         m = re.fullmatch(r"(\d{2})(\d{3})(\d{3}) (.*)", line.strip())
-        if not m:
+        if not m or int(m[1]) not in BUCH:
             continue
-        b, c, v, text = int(m[1]), int(m[2]), int(m[3]), m[4]
-        if b == num:
-            ref = f"{args.book}.{c}.{v}"
-            if ref in verses:
-                sys.exit(f"ERROR: {path.name}: Vers {ref} doppelt")
-            verses[ref] = text
-    # Griechische Zählung -> Navigation (KJV): abweichende Verse an den Zielvers anhängen (z. B. 3 Joh 1,15 -> 1,14)
-    for src, dst in versification.greek_verse_map(args.book, list(verses)).items():
-        if src in verses:
-            verses[dst] = (verses.get(dst, "") + " " + verses.pop(src)).strip()
-    return raw, verses
+        ref = f"{BUCH[int(m[1])]}.{int(m[2])}.{int(m[3])}"
+        verses = out.setdefault(BUCH[int(m[1])], {})
+        if ref in verses:
+            DOPPELT.setdefault(path, set()).add(ref)
+        verses[ref] = f"{verses[ref]} {m[4]}" if ref in verses else m[4]
+    return out
+
+
+def to_navigation(book, verses):
+    """Zählung der Quelle -> Navigation (KJV), wortgenau: ({zielvers: text}, {zielvers: [quellverse]} nur für abweichende).
+    Der vollständige Ausgabentext SR füllt fehlende Verse, damit die Regeln auch bei Bruchstücken gleich greifen."""
+    words = {ref: t.split() for ref, t in {**MUSTER.get(book, {}), **verses}.items()}
+    out, origin = {}, {}
+    for dst, parts in versification.greek_words(book, words).items():
+        parts = [(src, words[src][i]) for src, i, _ in parts if src in verses]
+        if parts:
+            out[dst] = " ".join(w for _, w in parts)
+            srcs = list(dict.fromkeys(src for src, _ in parts))
+            if srcs != [dst]:
+                origin[dst] = srcs
+    n = sum(len(t.split()) for t in verses.values())
+    if sum(len(t.split()) for t in out.values()) != n:
+        sys.exit(f"ERROR: {book}: Wörter gehen bei der Umrechnung der Verszählung verloren")
+    return out, origin
+
+
+BUCH = {n: b for b, n in BOOKNUM.items()}
+DOPPELT = {}
+MUSTER = lines(args.repo / "critical texts" / "SR.txt")
+
+
+def read(path):
+    verses, origin = to_navigation(args.book, lines(path).get(args.book, {}))
+    return path.read_bytes(), verses, origin
+
+
+def umfang_de(path):
+    """Umfang der Transkription über alle Bücher, mit Stellenmarken."""
+    teile = []
+    for book, verses in lines(path).items():
+        refs = list(to_navigation(book, verses)[0])
+        (_, c1, v1), (_, c2, v2) = refs[0].split("."), refs[-1].split(".")
+        teile.append(f"[[{refs[0]}]]" if len(refs) == 1
+                     else f"[[{refs[0]}-{refs[-1]}]]" if c1 == c2 and int(v2) - int(v1) + 1 == len(refs)
+                     else f"{len(refs)} Verse zwischen [[{refs[0]}]] und [[{refs[-1]}]]")
+    return "Die Transkription des CNTR enthält Text aus folgenden Stellen: " + "; ".join(teile) + "."
 
 
 def scope(verses):
@@ -258,39 +296,76 @@ def write(rel, rec):
     p.write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+INTF_DE = "Angaben nach der Handschriftenliste des INTF Münster, abgefragt am 2026-12-27; nicht eigens geprüft."
+OFFEN_DE = "Die Quelle nennt keine Datierung; siehe Katalogeintrag (catalog_url)."
+
+
+def metadata(folder, key, path):
+    """(Kürzel für die Transkription, ID des Zeugen, Metadaten)."""
+    if folder == "class 2":
+        if key in AMULETS:
+            url = f"https://papyri.info/dclp/{key}" if key != "33368" else "https://www.trismegistos.org/text/33368"
+            return "TM" + key, f"WIT-TM-{key}", {
+                "trismegistos": key, "symbol": "TM " + key, "languages": ["grc"], **AMULETS[key], "facsimile": [], "catalog_url": url,
+                "date_source_de": "Angaben nach DCLP/papyri.info bzw. HGV (Trismegistos); nicht eigens geprüft."}
+        m = dict(cntr_zeugen.TM.get(key, {}))
+        zusatz = m.pop("zusatz_de", "")
+        return "TM" + key, f"WIT-TM-{key}", {
+            "trismegistos": key, "symbol": "TM " + key, "name_de": f"Text TM {key}", "languages": ["grc"],
+            "location_de": "In der Quelle nicht angegeben; siehe Katalogeintrag (catalog_url)",
+            "catalog_url": f"https://www.trismegistos.org/text/{key}", **m, "about_de": (zusatz + " " + umfang_de(path)).strip(),
+            "facsimile": [], "date_source_de": INTF_DE if m else OFFEN_DE}
+    if key in WITNESSES:
+        return "GA" + key, f"WIT-GA-{key}", {
+            "gregory_aland": key, **WITNESSES[key], "catalog_url": f"https://ntvmr.uni-muenster.de/manuscript-workspace?docID={20000 + int(key)}",
+            "date_source_de": "Gängige Datierung nach INTF (Kurzgefasste Liste); nicht eigens am Katalog geprüft."}
+    if key in PAPYRI:
+        m = PAPYRI[key]
+        return "GA" + key, f"WIT-GA-{key}", {
+            "gregory_aland": key, **{k: v for k, v in m.items() if k != "catalog_docid"},
+            "catalog_url": f"https://ntvmr.uni-muenster.de/manuscript-workspace?docID={m['catalog_docid']}",
+            "date_source_de": "Datierung umstritten bzw. nach gängiger Einordnung; nicht eigens geprüft."}
+    if key in cntr_zeugen.GA:
+        doc, century, date, place = cntr_zeugen.GA[key]
+        papyrus = key.startswith("P")
+        return "GA" + key, f"WIT-GA-{key}", {
+            "gregory_aland": key, "symbol": "𝔓" + key[1:] if papyrus else key,
+            "name_de": f"Papyrus {key[1:]}" if papyrus else f"Majuskel {key}", "century": century, "date_de": date,
+            **({"material_de": "Papyrus"} if papyrus else {}),
+            "languages": ["grc", "lat"] if key in cntr_zeugen.LATEINISCH else ["grc"], "location_de": place,
+            "about_de": umfang_de(path), "facsimile": [],
+            "catalog_url": f"https://ntvmr.uni-muenster.de/manuscript-workspace?docID={doc}", "date_source_de": INTF_DE}
+    if not re.fullmatch(r"P?\d+", key):   # eigene Kennung des CNTR ohne Gregory-Aland-Nummer (O23)
+        return key, f"WIT-CNTR-{key}", {
+            "symbol": key, "name_de": f"Text {key} (Kennung des CNTR)", "languages": ["grc"],
+            "location_de": "In der Quelle nicht angegeben", "about_de": umfang_de(path), "facsimile": [],
+            "catalog_url": f"{UPSTREAM}/blob/{args.upstream_commit}/{folder.replace(' ', '%20')}/{key}.txt",
+            "date_source_de": "Die Quelle nennt keine Datierung."}
+    sys.exit(f"ERROR: {folder}/{key}: Angaben zur Handschrift fehlen (scripts/cntr_zeugen.py ergänzen)")
+
+
 written = []
-todo = [("class 1", ga, f"WIT-GA-{ga}", {"gregory_aland": ga, **m,
-         "catalog_url": f"https://ntvmr.uni-muenster.de/manuscript-workspace?docID={20000 + int(ga)}",
-         "date_source_de": "Gängige Datierung nach INTF (Kurzgefasste Liste); nicht eigens am Katalog geprüft."})
-        for ga, m in WITNESSES.items()]
-todo += [("class 1", ga, f"WIT-GA-{ga}", {"gregory_aland": ga, **{k: v for k, v in m.items() if k != "catalog_docid"},
-          "catalog_url": f"https://ntvmr.uni-muenster.de/manuscript-workspace?docID={m['catalog_docid']}",
-          "date_source_de": "Datierung umstritten bzw. nach gängiger Einordnung; nicht eigens geprüft."})
-         for ga, m in PAPYRI.items()]
-todo += [("class 2", tm, f"WIT-TM-{tm}", {"trismegistos": tm, "symbol": "TM " + tm, "languages": ["grc"], **m, "facsimile": [],
-          "catalog_url": f"https://papyri.info/dclp/{tm}" if tm != "33368" else "https://www.trismegistos.org/text/33368",
-          "date_source_de": "Angaben nach DCLP/papyri.info bzw. HGV (Trismegistos); nicht eigens geprüft."})
-         for tm, m in AMULETS.items()]
-for folder, key, wid, meta in todo:
-    path = args.repo / folder / f"{key}.txt"
-    raw, verses = read(path)
+for path in sorted((args.repo / "class 1").glob("*.txt")) + sorted((args.repo / "class 2").glob("*.txt")):
+    folder, key = path.parent.name, path.stem
+    raw, verses, origin = read(path)
     if not verses:
         continue
-    if (ROOT / "data" / f"witnesses/{wid}.json").exists():
-        pass  # vorhandene Metadaten nicht überschreiben (nur neue Zeugen anlegen)
-    else:
-      write(f"witnesses/{wid}.json", {
-        "id": wid, "type": "witness", "status": "draft", "tags": ["TAG-TEXT-CRITICISM"], **meta,
-        "authorship_de": f"Metadaten zusammengestellt {today} (KI-Entwurf, Claude); ungeprüft.",
-    })
-    ga = key
-    tid = f"CNTR-{'GA' if folder == 'class 1' else 'TM'}{key}-{args.book}"
+    doppelt = sorted(ref for ref in DOPPELT.get(path, ()) if ref.split(".")[0] == args.book)
+    short, wid, meta = metadata(folder, key, path)
+    if not (ROOT / "data" / f"witnesses/{wid}.json").exists():   # vorhandene Metadaten nicht überschreiben
+        write(f"witnesses/{wid}.json", {
+            "id": wid, "type": "witness", "status": "draft", "tags": ["TAG-TEXT-CRITICISM"], **meta,
+            "bibliographic_source": SOURCE, "authorship_de": f"Metadaten zusammengestellt {today} (KI-Entwurf, Claude); ungeprüft.",
+        })
+    tid = f"CNTR-{short}-{args.book}"
     write(f"witness-texts/{tid}.json", {
         "id": tid, "type": "witness_transcription", "status": "imported_unreviewed",
-        "tags": ["TAG-TEXT-CRITICISM", BOOKTAG[args.book]], "witness": wid, "bibliographic_source": SOURCE,
+        "tags": ["TAG-TEXT-CRITICISM", TAGS[args.book]], "witness": wid, "bibliographic_source": SOURCE,
         "encoding": "MES (Manuscript Encoding Specification, CNTR)",
         "imported_scope": [scope(verses)],
         "verse_count": len(verses),
+        **({"source_references": origin} if origin else {}),
+        **({"repeated_by_scribe": doppelt} if doppelt else {}),
         "source": {"url": UPSTREAM, "path": f"{folder}/{key}.txt", "upstream_commit": args.upstream_commit,
                    "sha256": hashlib.sha256(raw).hexdigest(), "license": "CC BY-SA 4.0",
                    "attribution": "Alan Bunning, Center for New Testament Restoration", "imported_at": today},
@@ -301,12 +376,13 @@ for folder, key, wid, meta in todo:
 
 for short, edid in EDITIONS.items():
     path = args.repo / "critical texts" / f"{short}.txt"
-    raw, verses = read(path)
+    raw, verses, origin = read(path)
     tid = f"CNTR-{short}-{args.book}"
     write(f"witness-texts/{tid}.json", {
         "id": tid, "type": "witness_transcription", "status": "imported_unreviewed",
-        "tags": ["TAG-TEXT-CRITICISM", BOOKTAG[args.book]], "edition": edid, "bibliographic_source": SOURCE,
+        "tags": ["TAG-TEXT-CRITICISM", TAGS[args.book]], "edition": edid, "bibliographic_source": SOURCE,
         "encoding": "Ausgabentext mit Akzenten (CNTR)", "verse_count": len(verses),
+        **({"source_references": origin} if origin else {}),
         "source": {"url": UPSTREAM, "path": f"critical texts/{short}.txt", "upstream_commit": args.upstream_commit,
                    "sha256": hashlib.sha256(raw).hexdigest(), "license": "CC BY-SA 4.0",
                    "attribution": "Alan Bunning, Center for New Testament Restoration", "imported_at": today},
