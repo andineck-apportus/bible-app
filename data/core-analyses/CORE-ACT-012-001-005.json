@@ -1,0 +1,155 @@
+{
+ "id": "CORE-ACT-012-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.12.1-ACT.12.5",
+ "target": "TU-ACT-012-001-005",
+ "core_de": "König Herodes geht gewaltsam gegen die Gemeinde vor: Er lässt Jakobus, den Bruder des Johannes, umbringen und, als er sieht, dass es den Juden gefällt, auch Petrus festnehmen und bewachen; die Gemeinde aber betet inständig für ihn zu Gott.",
+ "gist_de": "König Herodes lässt Jakobus umbringen und Petrus ins Gefängnis setzen; die Gemeinde aber betet inständig für ihn zu Gott.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Gewalt – Festnahme – Bewachung und Gebet",
+    "range": "ACT.12.1-ACT.12.5",
+    "elements": [
+     {
+      "label": "König Herodes legt die Hände an einige aus der Gemeinde, um ihnen Böses anzutun",
+      "ref": "ACT.12.1",
+      "role": "Gewalt"
+     },
+     {
+      "label": "Er lässt Jakobus, den Bruder des Johannes, mit dem Schwert umbringen",
+      "ref": "ACT.12.2",
+      "role": "Tötung"
+     },
+     {
+      "label": "Als er sieht, dass es den Juden gefällt, lässt er in den Tagen der Ungesäuerten Brote auch Petrus festnehmen",
+      "ref": "ACT.12.3",
+      "role": "Festnahme"
+     },
+     {
+      "label": "Er setzt ihn ins Gefängnis, vier Abteilungen von je vier Soldaten sollen ihn bewachen; nach dem Passa will er ihn dem Volk vorführen",
+      "ref": "ACT.12.4",
+      "role": "Absicht"
+     },
+     {
+      "label": "Gefängnis ↔ Gebet",
+      "ref": "ACT.12.5",
+      "role": "Lage",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "chronology": [
+      {
+       "ref": "ACT.12.3-ACT.12.4",
+       "note": "Tage der Ungesäuerten Brote; nach dem Passa"
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Absicht",
+       "ref": "ACT.12.4",
+       "note": "Herodes will Petrus vorführen; dazu kommt es nicht."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ACT.12.3",
+       "note": "Die Festnahme in den Tagen der Ungesäuerten Brote erinnert an die Festnahme Jesu ([[LUK.22.1]], [[LUK.22.54]]); der Text selbst verweist nicht darauf."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Petrus ↔ die Gemeinde",
+    "range": "ACT.12.5",
+    "elements": [
+     {
+      "label": "Petrus wird im Gefängnis bewacht",
+      "ref": "ACT.12.5",
+      "role": "Petrus"
+     },
+     {
+      "label": "von der Gemeinde aber wird inständig für ihn zu Gott gebetet",
+      "ref": "ACT.12.5",
+      "role": "Gemeinde"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.12.1-ACT.12.2",
+   "text_de": "König Herodes legt die Hände an einige aus der Gemeinde und lässt Jakobus, den Bruder des Johannes, mit dem Schwert umbringen.",
+   "reason_de": "Anfang des Bogens: Gewalt gegen die Gemeinde (Kriterium 3).",
+   "keywords": [
+    "die Hände an einige aus der Gemeinde",
+    "mit dem Schwert umbringen"
+   ]
+  },
+  {
+   "reference": "ACT.12.3-ACT.12.4",
+   "text_de": "Als er sieht, dass es den Juden gefällt, lässt er auch Petrus festnehmen und von vier Abteilungen bewachen; nach dem Passa will er ihn dem Volk vorführen.",
+   "reason_de": "Steigerung und Absicht des Herodes, auf die [[ACT.12.6]] zurückkommt (Kriterium 3).",
+   "keywords": [
+    "auch Petrus festnehmen",
+    "vier Abteilungen von je vier Soldaten",
+    "nach dem Passa dem Volk vorführen"
+   ]
+  },
+  {
+   "reference": "ACT.12.5",
+   "text_de": "Petrus wird im Gefängnis bewacht; von der Gemeinde aber wird inständig für ihn zu Gott gebetet.",
+   "reason_de": "Gegensatz «Gefängnis ↔ Gebet», bereitet die Befreiung vor (Kriterien 1 und 2).",
+   "keywords": [
+    "im Gefängnis bewacht",
+    "inständig für ihn zu Gott gebetet"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Welcher Herodes gemeint ist, sagt der Text nicht; er nennt nur «König Herodes» – gehört zum Entscheid beim Vers",
+  "Was denen geschah, an die Herodes sonst noch die Hände legte, erzählt der Text nicht – nicht ergänzt"
+ ],
+ "persons": [
+  "FIG-JAKOBUS-ZEBEDAEUS",
+  "FIG-JOHANNES-ZEBEDAEUS",
+  "FIG-PETRUS",
+  "FIG-GRUPPE-GEMEINDE",
+  "FIG-GRUPPE-SOLDATEN"
+ ],
+ "places": [
+  "FIG-ORT-GEFAENGNIS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.12.1-ACT.12.5",
+   "fingerprint": "80e7c5f862702372"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
