@@ -13,7 +13,7 @@ Sagt Andi «weiter übersetzen», macht die angesprochene Sitzung Folgendes, ohn
 4. **Je Auftrag eine eigene Sitzung starten,** mit eigenem Arbeitsordner und genau dem ausgegebenen Starttext. Die Sitzung holt damit zuerst den Stand ihres Zweigs, weil der neue Ordner von einem älteren `main` stammen kann. Lässt die App keinen direkten Start zu, die Sitzung als Karte vorschlagen; Andi startet sie mit einem Klick.
 5. Kurz melden, welche Aufträge laufen und was danach noch offen ist. Sind `ACT.1-ACT.28` und `GEN.1-GEN.27` fertig, dabei einmal an Englisch erinnern ([ENGLISCH.md](ENGLISCH.md)).
 
-Varianten: «weiter übersetzen, drei Sitzungen» (`--nt 2`), «weiter übersetzen mit Römer» (`start ROM.1-ROM.16`, vorher den Zweig reservieren).
+Varianten: Andi kann mehr Sitzungen verlangen («starte weitere»): `naechste --at 3 --nt 3 --reservieren`, zusammen höchstens acht. Der zweite Teil eines geteilten Buchs folgt erst, wenn der erste auf `main` ist; das Werkzeug lässt ihn so lange aus. Ferner «weiter übersetzen mit Römer» (`start ROM.1-ROM.16`, vorher den Zweig reservieren).
 
 ## Grenzen
 
@@ -24,7 +24,7 @@ Gemessen wird in Wörtern des Grundtexts, nicht in Kapiteln: Ein Kapitel hat zwi
 | Sitzung (ein Auftrag) | 20 000 Wörter | ein grosses Buch, z. B. die Apostelgeschichte mit 28 Kapiteln; kleine Bücher werden gebündelt, grössere geteilt |
 | Paket (ein Bearbeiter) | 2500 Wörter | 2–7 Kapitel, je nach Länge; ein längeres Kapitel ist allein ein Paket |
 | Bearbeiter zugleich in einer Sitzung | 4 | |
-| Sitzungen zugleich | 2 | eine je Testament |
+| Sitzungen zugleich | 2, auf Wunsch von Andi bis 8 | eine je Testament; mehr, solange Nutzungslimit und Rechner reichen |
 
 Grund: Beim Übersetzen und Gegenlesen muss ein Bearbeiter Urtext, Regeln und beide Fassungen zugleich vor sich haben. Wird das Paket grösser, werden die hinteren Kapitel erfahrungsgemäss flüchtiger. Die Werte beruhen auf einem einzigen Buch (Lukas, unten) und sind vorläufig. Nach jedem Auftrag wird die Tabelle «Erfahrungswerte» nachgeführt; passen die Grenzen nicht, werden sie hier und in `scripts/auftrag.py` geändert.
 
@@ -69,6 +69,7 @@ Die Texte erzeugt `scripts/auftrag.py` aus den geltenden Prozessfassungen, für 
 | `rolle text`, `rolle textpruefung`, `rolle verdichtung`, `rolle verdichtungspruefung` `<PAKET>` | die vier Bearbeiteraufträge |
 | `schreibe <PAKET>` | prüfen und schreiben; mit dem ganzen Auftrag auch die Buchebene |
 | `fertig <AUFTRAG>` | Schlusskontrolle: Fehlt ein Text, eine Gegenlesung, eine Zusammenfassung? Hat sich der Text seit der Prüfung geändert? |
+| `pruefungen` | alle Prüfungen des Projekts nebeneinander, je Rechner immer nur eine Sitzung |
 | `pruefe` | Ist jeder Schritt der geltenden Prozesse einer Rolle zugeteilt? |
 
 Aufträge werden nicht von Hand angepasst. Ist etwas falsch oder fehlt etwas, wird die Regel geändert: der Prozess (neue Fassung), dieses Dokument oder das Werkzeug. Was nur ein Buch betrifft, steht in `BESONDERES` in `scripts/auftrag.py`.
@@ -105,6 +106,42 @@ Sie fassen zusammen, wie die zwölf ersten Bücher übersetzt sind. Abweichen da
 - Zitate aus dem Alten Testament folgen dem griechischen Wortlaut der Stelle, nicht dem hebräischen Text.
 
 **Mundart:** [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md) gilt vollständig. `buch_text.py` prüft gegen `scripts/mundart.py` und die strengere Liste in `scripts/authoring/lukas_einheitlich.py` und nennt die gültige Form.
+
+**Leitbegriffe über die Bücher hinweg** (redaktioneller Vorschlag vom 2026-12-27, fachlich nicht geprüft). Weil mehrere Bücher gleichzeitig entstehen, gelten diese Wiedergaben überall, wo der Satz sie trägt; Abweichungen mit Entscheid. «Hochdeutsch / Züritüütsch»; steht nur eine Form, ist sie in beiden gleich.
+
+| Hebräisch | Wiedergabe |
+|---|---|
+| בְּרִית | Bund |
+| חֶסֶד | Treue / Tröii; «Güte» / «Güeti» als andere Möglichkeit im Entscheid |
+| צְדָקָה, צֶדֶק · מִשְׁפָּט | Gerechtigkeit / Grächtigkeit · Recht / Rächt |
+| תּוֹרָה | Weisung / Wiisig; «Gesetz» / «Gsetz», wo die Sammlung der Gebote gemeint ist |
+| רוּחַ · נֶפֶשׁ | Geist, Wind, Atem / Geischt, Wind, Aate · Leben, Seele, Person / Läbe, Seel, Person; je nach Zusammenhang, Leitwort im Entscheid nennen |
+| עֹלָה · מִנְחָה · שְׁלָמִים · זֶבַח | Brandopfer · Speiseopfer, ausserhalb des Opferrechts Gabe / Gab · Gemeinschaftsopfer / Gmeinschaftsopfer · Schlachtopfer |
+| חַטָּאת (Opfer) · אָשָׁם (Opfer) | Sündopfer · Schuldopfer |
+| כִּפֶּר | Sühne schaffen / Süeni schaffe |
+| טָהוֹר · טָמֵא · קָדוֹשׁ | rein · unrein · heilig |
+| מִשְׁכָּן · אֹהֶל מוֹעֵד · אָרוֹן | Wohnung / Wohnig · Zelt der Begegnung / Zält vo de Begägnig · Lade / Lade |
+| כֹּהֵן · לֵוִי | Priester / Prieschter · Levit |
+| קָהָל · עֵדָה | Versammlung / Versammlig · Gemeinschaft / Gmeinschaft («Gemeinde» bleibt für ἐκκλησία) |
+| גֵּר · גֹּאֵל · עֶבֶד | Fremder / Frömde · Löser · Knecht / Chnächt, in Rechtstexten Sklave / Sklav |
+| יהוה צְבָאוֹת · אֲדֹנָי יהוה · מַלְאַךְ יהוה | JHWH der Heerscharen / JHWH vo de Heerschare · Herr JHWH · der Engel JHWHs / de Ängel vo JHWH |
+| שְׁאוֹל · בָּמוֹת · חֵרֶם | Totenreich / Toteriich · Kulthöhen (Mundartform im ersten Buch festlegen, das sie braucht) · dem Bann weihen |
+| גּוֹיִם · עַם | Völker · Volk |
+| פֶּסַח · שַׁבָּת | Passa · Sabbat |
+
+| Griechisch | Wiedergabe |
+|---|---|
+| δικαιοσύνη · δικαιόω | Gerechtigkeit / Grächtigkeit · gerecht sprechen / grächt spräche, mit Entscheid («gerecht machen») |
+| πίστις · πίστις Χριστοῦ | Glaube · Glaube an Christus, mit Entscheid («Treue Christi») |
+| χάρις · χάρισμα | Gnade / Gnad (als Dank «Dank») · Gnadengabe / Gnadegab |
+| νόμος · σάρξ · πνεῦμα | Gesetz / Gsetz · Fleisch, mit Entscheid zur Bedeutung an der Stelle · Geist / Geischt |
+| εὐαγγέλιον · δόξα | Evangelium · Herrlichkeit, auch Ehre / Ehr |
+| σωτηρία · ἀπολύτρωσις · ἱλασμός, ἱλαστήριον | Rettung / Rettig · Erlösung / Erlösig · Sühne / Süeni |
+| δοῦλος · διάκονος · ἐπίσκοπος | Knecht / Chnächt, in Haustafeln Sklave / Sklav · Diener, als Amt Diakon · Aufseher / Ufseher |
+| ἅγιοι · ἐκκλησία · κοινωνία | die Heiligen / di Heilige · Gemeinde / Gmeind · Gemeinschaft / Gmeinschaft |
+| κόσμος · αἰών · παρουσία | Welt / Wält · Weltzeit / Wältziit, in Formeln Ewigkeit / Ewigkeit · Kommen / Aachunft |
+| συνείδησις · ἐπιθυμία · ὑπομονή · θλῖψις | Gewissen / Gwüsse · Begierde / Glüscht · Ausdauer / Usduur · Bedrängnis |
+| μυστήριον · θηρίον · ἀρνίον | Geheimnis / Gheimnis · Tier · Lamm |
 
 **Bekannte Abweichungen im Bestand.** Das Arbeitsblatt zeigt, wie Wörter bisher wiedergegeben sind, auch wo der Bestand diesen Regeln noch nicht folgt. Es gilt die Regel:
 - «heiliger Geist» trotz Artikel in [[JHN.14.26]], [[MAT.12.32]], [[MAT.28.19]]; «Geschwister» in Philipper, 1. und 3. Johannes; «Brüder» in [[MAT.23.8]] und [[JHN.21.23]].

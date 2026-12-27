@@ -11,6 +11,8 @@
     python3 scripts/auftrag.py schreibe ACT.3-ACT.4          Text, Kernanalysen und Zusammenfassungen prüfen und schreiben, soweit da
     python3 scripts/auftrag.py fertig ACT.1-ACT.28           ist alles da und gegengelesen? Mit --bereinigen: Zwischenstände entfernen,
                                                              die nie veröffentlicht waren
+    python3 scripts/auftrag.py pruefungen                    alle Prüfungen des Projekts, in Teilen nebeneinander; auf diesem Rechner immer nur
+                                                             eine Sitzung zugleich, die anderen warten (einige Minuten, im Hintergrund starten)
     python3 scripts/auftrag.py pruefe                        decken die Aufträge jeden Schritt der geltenden Prozesse ab?
 
 Die Aufträge entstehen aus den geltenden Prozessfassungen (data/processes/). Kommt dort ein Schritt dazu, meldet «pruefe», dass er
@@ -18,6 +20,8 @@ noch keiner Rolle zugeteilt ist.
 """
 import argparse
 import collections
+import concurrent.futures
+import fcntl
 import functools
 import json
 import math
@@ -26,6 +30,8 @@ import pathlib
 import re
 import subprocess
 import sys
+import tempfile
+import time
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts/authoring")]
@@ -154,7 +160,9 @@ def auftraege(testament, belegt):
     for b in ORDNUNG:
         if (b in ot_books.TAGS) != (testament == "at"):
             continue
-        offen = [c for c in range(1, KAPITEL[b] + 1) if (b, c) not in uebersetzt() and (b, c) not in belegt]
+        if any(x == b for x, _ in belegt):
+            continue   # der zweite Teil eines Buchs folgt erst, wenn der erste auf main ist: gemeinsame buch.json, gleiche Leitbegriffe
+        offen = [c for c in range(1, KAPITEL[b] + 1) if (b, c) not in uebersetzt()]
         if not offen:
             continue
         w = sum(umfang(b)[c] for c in offen)
@@ -330,13 +338,13 @@ def zeige(kennung):
 4. **Abschliessen,** wenn alle Pakete da sind
    - Einheitlichkeit: `python3 scripts/authoring/buch_text.py <BUCH> --begriffe` zeigt, wo Leitbegriffe anders wiedergegeben sind; jede Abweichung begründen oder angleichen.
 {f'''   - Buchebene (ganz übersetzt: {', '.join(B.buch(b)['name'] for b in ganz)}): Kernanalyse mit `purpose_de` in kernanalysen_daten/<BUCH>.json (target SUM-BOOK-<BUCH>, children alle Kapitel) und Zusammenfassung in zusammenfassungen_daten/<BUCH>.json; `python3 scripts/auftrag.py schreibe {name(kapitel)}` schreibt beide; von einer weiteren Instanz prüfen lassen.
-   - Zusammenfassungen von Buchgruppe, Testament und Bibel gegen den übersetzten Text prüfen, erst nachdem `main` zusammengeführt ist (die andere Sitzung kann sie auch ändern); Abweichungen in allen Sprachen mit scripts/authoring/revise_summary.py berichtigen.
+   - Zusammenfassungen von Buchgruppe, Testament und Bibel gegen den übersetzten Text prüfen, erst nachdem `main` zusammengeführt ist (andere Sitzungen können sie auch ändern); Abweichungen in allen Sprachen mit scripts/authoring/revise_summary.py berichtigen.
 ''' if ganz else '''   - Das Buch ist nach diesem Auftrag noch nicht ganz übersetzt: keine Buchebene; die App zeigt es erst, wenn alle Kapitel da sind.
 '''}   - Neue Warnungen des Validators beheben, vor allem Zitate aus diesen Kapiteln in anderen Inhalten: wörtlich angleichen, in beiden Sprachen. Ändert sich dabei eine schon veröffentlichte Übersetzung, nur über ihr Autorenwerkzeug mit `BIBLE_PROCESS`, `BIBLE_SOURCES` und `BIBLE_REVISION_REASON` (docs/VERSIONIERUNG.md).
    - `python3 scripts/auftrag.py fertig {name(kapitel)} --bereinigen`
-   - `origin/main` holen und zusammenführen (fremde Änderungen nie verwerfen), dann CHANGELOG.md, docs/STATUS-UND-ROADMAP.md und in docs/UEBERSETZEN.md die Tabelle «Erfahrungswerte» nachführen: Dauer, Pakete, was die Prüfungen gefunden haben (erst jetzt, sonst gibt es Konflikte mit der anderen Sitzung). Grenzen anpassen, wenn sie nicht passen.
-   - `python3 scripts/fassungen.py veroeffentlichen` (datiert die Fassungen auf heute), dann alle Prüfungen: validate.py, test_validate.py, test_versification.py, test_fassungen.py, test_import.py, test_auftrag.py, build_app.py, `node scripts/test_app.cjs 1/4` bis `4/4` (höchstens zwei zugleich; PLAYWRIGHT_MODULE auf ein auf diesem Rechner installiertes Playwright setzen, `node_modules/playwright` in einem Nachbarprojekt genügt).
-   - `git push origin HEAD:main`. Lehnt GitHub ab, weil die andere Sitzung schneller war: `main` erneut zusammenführen, validate.py, test_fassungen.py und build_app.py wiederholen, `python3 scripts/fassungen.py pruefe --gegen origin/main --datiert`, wieder pushen.
+   - `origin/main` holen und zusammenführen (fremde Änderungen nie verwerfen), dann CHANGELOG.md, docs/STATUS-UND-ROADMAP.md und in docs/UEBERSETZEN.md die Tabelle «Erfahrungswerte» nachführen: Dauer, Pakete, was die Prüfungen gefunden haben; im Changelog die nächste freie Versionsnummer (erst jetzt, sonst gibt es Konflikte mit den anderen Sitzungen). Grenzen anpassen, wenn sie nicht passen.
+   - `python3 scripts/fassungen.py veroeffentlichen` (datiert die Fassungen auf heute), dann alle Prüfungen: `python3 scripts/auftrag.py pruefungen` (im Hintergrund starten; prüft gerade eine andere Sitzung, wartet der Befehl).
+   - `git push origin HEAD:main`. Lehnt GitHub ab, weil eine andere Sitzung schneller war: `main` erneut zusammenführen, validate.py, test_fassungen.py und build_app.py wiederholen, `python3 scripts/fassungen.py pruefe --gegen origin/main --datiert`, wieder pushen.
    - Den Durchlauf auf GitHub abwarten und beide Adressen prüfen (https://levelbible.pages.dev, https://atmo-bible.pages.dev). Wird der Durchlauf abgebrochen, weil danach etwas Neueres auf `main` kam, zählt der neuere: Er enthält deinen Stand.
    - Aufräumen: `git push origin --delete {zweig}` (erst, wenn alles auf `main` ist); den eigenen Arbeitsordner entfernen, wenn nichts Ungesichertes darin liegt.
 5. **Berichten:** was fertig ist, welche Zweifelsfälle offen sind, was nicht geprüft ist (keine fachliche und keine muttersprachliche Prüfung). Nicht von dir aus den nächsten Auftrag beginnen."""
@@ -349,7 +357,7 @@ def start(kennung):
             f"Führe dann `python3 scripts/auftrag.py zeige {name(k)}` aus und erledige den Auftrag, der dort steht, vollständig bis zur Veröffentlichung auf `main`. "
             f"Er ist der Standardauftrag nach docs/UEBERSETZEN.md; AGENTS.md gilt. Dein Arbeitszweig auf GitHub ist `{ZWEIG}{name(k)}`. "
             "Andi Neck hat die Übersetzung in Auftrag gegeben; committen, pushen und nach `main` zusammenführen ist ohne Rückfrage erlaubt. "
-            "Arbeite selbständig und mit Bearbeitern nebeneinander, wie im Auftrag beschrieben. Eine andere Sitzung übersetzt gleichzeitig ein anderes Buch: Ändere nur die Dateien deiner Kapitel; was der Auftrag beim Abschluss ausserdem nennt, erst nach dem Zusammenführen mit `main`.")
+            "Arbeite selbständig und mit Bearbeitern nebeneinander, wie im Auftrag beschrieben. Andere Sitzungen übersetzen gleichzeitig andere Bücher: Ändere nur die Dateien deiner Kapitel; was der Auftrag beim Abschluss ausserdem nennt, erst nach dem Zusammenführen mit `main`.")
 
 
 # --- Schreiben und Abschluss --------------------------------------------------------------------------------------------------------
@@ -441,6 +449,39 @@ def fertig(kennung, bereinigen):
     print(f"PASS: {name(kapitel)} – {len(kapitel)} Kapitel vollständig und gegengelesen" + (f"; {n} unveröffentlichte Zwischenstände entfernt" if bereinigen else ""))
 
 
+def pruefungen():
+    """Alle Prüfungen in Teilen nebeneinander; eine Sperre je Rechner verhindert, dass Sitzungen einander ausbremsen."""
+    env = dict(os.environ)
+    if "PLAYWRIGHT_MODULE" not in env:
+        haupt = pathlib.Path(git("rev-parse", "--path-format=absolute", "--git-common-dir")).parent
+        startet = lambda p: subprocess.run(["node", "-e", "require(process.argv[1]).chromium.launch().then(b => b.close())", str(p)], capture_output=True).returncode == 0
+        da = next((p for m in ("node_modules", "../*/node_modules", "../*/*/node_modules") for p in sorted(haupt.glob(f"{m}/playwright")) if startet(p)), None)
+        if not da:
+            raise SystemExit("Kein Playwright gefunden, das einen Browser starten kann: PLAYWRIGHT_MODULE setzen")
+        env["PLAYWRIGHT_MODULE"] = str(da)
+
+    def teil(*a):
+        t0 = time.time()
+        aus = subprocess.run(a, cwd=ROOT, env=env, capture_output=True, text=True)
+        z = (aus.stdout + aus.stderr).strip().splitlines() or [""]
+        print(f"{'PASS' if not aus.returncode else 'FEHLER'} {' '.join(a[1:])} ({time.time() - t0:.0f} s): {z[-1][:200]}" + ("" if not aus.returncode else "\n  " + "\n  ".join(z[-25:])), flush=True)
+        return aus.returncode
+
+    py = lambda *namen: [teil(sys.executable, f"scripts/{n}.py") for n in namen]
+    app = lambda *teile: [teil("node", "scripts/test_app.cjs", f"{t}/4") for t in teile]
+    with open(pathlib.Path(tempfile.gettempdir()) / "level-bible-pruefungen.lock", "w") as sperre:
+        try:
+            fcntl.flock(sperre, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            print("Eine andere Sitzung prüft gerade; warte …", flush=True)
+            fcntl.flock(sperre, fcntl.LOCK_EX)
+        with concurrent.futures.ThreadPoolExecutor(3) as ex:
+            f = [x for g in ex.map(lambda a: py(*a), (["validate"], ["build_app"], ["test_versification", "test_fassungen", "test_import", "test_auftrag"])) for x in g]
+            f += [x for g in ex.map(lambda x: x(), (lambda: py("test_validate"), lambda: app(1, 3), lambda: app(4, 2))) for x in g]
+    print("PASS: alle Prüfungen bestanden" if not any(f) else f"FEHLER: {sum(map(bool, f))} Prüfungen nicht bestanden")
+    raise SystemExit(any(f))
+
+
 def pruefe():
     """Jeder Schritt der geltenden Prozesse ist genau einer Rolle zugeteilt; die Texte lassen sich für beide Testamente erzeugen."""
     fehler = []
@@ -460,7 +501,7 @@ def pruefe():
 
 def main():
     ap = argparse.ArgumentParser(formatter_class=argparse.RawDescriptionHelpFormatter, description=__doc__)
-    ap.add_argument("was", choices=("stand", "naechste", "start", "zeige", "rolle", "schreibe", "fertig", "pruefe"))
+    ap.add_argument("was", choices=("stand", "naechste", "start", "zeige", "rolle", "schreibe", "fertig", "pruefungen", "pruefe"))
     ap.add_argument("rest", nargs="*")
     ap.add_argument("--at", type=int, default=1)
     ap.add_argument("--nt", type=int, default=1)
@@ -469,6 +510,8 @@ def main():
     a = ap.parse_args()
     if a.was in ("start", "zeige", "schreibe", "fertig") and len(a.rest) != 1 or a.was == "rolle" and (len(a.rest) != 2 or a.rest[0] not in set(ROLLEN) - {"leitung"}):
         raise SystemExit(__doc__)
+    if a.was == "pruefungen":
+        return pruefungen()
     if a.was == "pruefe":
         f = pruefe()
         print("\n".join("FEHLER: " + x for x in f) or "PASS: Aufträge decken jeden Schritt der geltenden Prozesse ab")
@@ -497,7 +540,12 @@ def main():
             print(f"Offen {t.upper()}: {len(L)} Aufträge, {zahl(sum(woerter(x) for x in L))} Wörter: " + ", ".join(name(x) for x in L))
         return
     for t, n in (("at", a.at), ("nt", a.nt)):
-        for kap in auftraege(t, belegt)[:n]:
+        wahl, buecher = [], set()
+        for kap in auftraege(t, belegt):   # von einem geteilten Buch nur den ersten Teil
+            if len(wahl) < n and not buecher & set(je_buch(kap)):
+                wahl.append(kap)
+            buecher |= set(je_buch(kap))
+        for kap in wahl:
             k = name(kap)
             if a.reservieren:   # schlägt fehl, wenn der Zweig inzwischen besteht: zwei Sitzungen können nie denselben Auftrag nehmen
                 git("push", "--quiet", f"--force-with-lease=refs/heads/{ZWEIG}{k}:", "origin", f"origin/main:refs/heads/{ZWEIG}{k}")
