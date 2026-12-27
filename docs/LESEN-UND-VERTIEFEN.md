@@ -38,6 +38,7 @@ Aussprache, Vorlesen und «Anwendungsideen zeigen» (Standard aus).
 | Kernaussage, Befunde («Was auffällt»), Hintergrund («Umfeld damals»), Deutungen, ähnliche Stellen, Wozu geschrieben | «Vertiefen» › Verstehen, am Titel jeder Ebene | – |
 | Fragen zum Weiterdenken, Grundsatz (Brücke je Textart), Wie man es gelesen hat, Anwendung (nur auf Wunsch) | «Vertiefen» › Weiterdenken ([WEITERDENKEN.md](WEITERDENKEN.md)) | – |
 | Entstehung: Kernanalyse-Status, Prüfung, Prozess, bewusst Weggelassenes, Kennungen | «Vertiefen» › «Wie das entstanden ist» (ganz unten, einmal) | – |
+| Schritte und Aufgaben zu einem Abschnitt, Pfade (Prototyp) | «Wege» ([ZUGAENGE.md](ZUGAENGE.md)); nutzt vorhandene Inhalte, legt keine neuen an | – |
 | Zusammenfassung und Bild | Ebene selbst (Text \| Bild) | – |
 | Vorgehen, Prüfung, Stand, Zeichen | Menü › «So arbeiten wir» | – |
 | Prozesse (Ablauf, Rollen, Prüfungen, frühere Fassungen) | Einstellungen › Prozesse; Verweis «Entstanden nach …» bei Bildern, Übersetzung und unter «Wie das entstanden ist» | – |

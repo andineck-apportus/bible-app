@@ -2,6 +2,13 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.8 — 2026-12-27 — Wege in den Text (Prototyp)
+
+- Neu: fünf Wege zu jedem Abschnitt: Still werden, Entdecken, Verstehen, Mitnehmen, Zusammen. Am Schluss führt jeder Weg zu anderen Wegen an derselben Stelle.
+- Neu: Einstieg mit drei freiwilligen Fragen; Startseite, Pfade, Aufgaben und Tiefe richten sich danach.
+- Neu: fünf Pfade und jedes Buch als Pfad, «Deine Spur», «Weisst du es noch?» und Überblick je Kapitel.
+- Alles Persönliche bleibt im Browser. Keine Punkte, Serien oder Mahnungen. Entwurf, nicht mit Leserinnen und Lesern erprobt: [docs/ZUGAENGE.md](docs/ZUGAENGE.md).
+
 ## v1.7 — 2026-12-27 — Abspielen und Tasten
 
 - Reisen, Pläne und Gebiete laufen auf Wunsch von selbst, im Lesetempo und jederzeit anhaltbar.

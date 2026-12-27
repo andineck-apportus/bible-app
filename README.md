@@ -25,6 +25,7 @@ Die frühere App und alle eigenen Bilder liegen seit 2026-12-26 im [Archiv](arch
 | [LIZENZEN.md](LIZENZEN.md) | Eigene Inhalte CC0; freier Kern und Studienschicht; Lizenzen übernommener Fremddaten |
 | [Quellenkarte](app/quellenkarte/index.html) | Alle bekannten Quellen nach Schicht, Nutzungsrecht und Verwendung (aus `data/sources/`); Anfragen an Rechteinhaber: [docs/ANFRAGEN.md](docs/ANFRAGEN.md) |
 | [docs/LESEFLUSS.md](docs/LESEFLUSS.md) | Die App: Regeln der Oberfläche, Inhalte, Grenzen, Bauen |
+| [docs/ZUGAENGE.md](docs/ZUGAENGE.md) | Fünf Wege in den Text: Überlegungen, Regeln, offene Fragen (Prototyp) |
 | [docs/PROZESSE.md](docs/PROZESSE.md) | Wie wir arbeiten: jeder Ablauf mit allen Fassungen |
 | [docs/GESICHERTHEIT.md](docs/GESICHERTHEIT.md) | Wie Unterschiede ausgegeben und nach Gesichertheit bewertet werden |
 | [CHANGELOG.md](CHANGELOG.md) | Änderungen und Entwicklung von v0.1 bis heute |

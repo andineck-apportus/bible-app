@@ -327,6 +327,21 @@ P["PROC-BILD-AQUARELL"] = {"names": {"de": "Bilder im Aquarellstil", "en": "Wate
         fassung("2.5", "2026-11-21", "Strukturbilder mit Bildern aus dem Bildlexikon (Rückmeldung Herausgeber): die Anordnung zeichnet das Werkzeug aus Daten, Personen, Orte, Gegenstände und Zeichen der Glieder sind die gemalten, geprüften Einzelbilder des Bildlexikons, Gott der gezeichnete Strahlenkranz; Rahmen und Mitte als ineinanderliegende Rahmen; Betonung als Fläche statt Rahmen, Layoutprüfung aller Kacheln auf Überlappungen.", aq25,
                 "Gemalte Felder: alle Pflichtregeln und die Schlussprüfung bestanden; Strukturfelder: feste Prüfungen und Layoutprüfung bestanden; Bilder des Bildlexikons: alle Pflichtregeln bestanden.", regeln=["archive/bilder-2026-12/scripts/authoring/bilder_aquarell_daten/pruefregeln.json@2026-10-28d"], docs=["archive/bilder-2026-12/docs/BILDSTIL.md", "archive/bilder-2026-12/docs/VISUELLE-SPRACHE.md"])]}
 
+# ------------------------------------------------------------------ Wege in den Text
+P["PROC-WEGE"] = {"names": {"de": "Wege in den Text", "en": "Ways into the text"}, "group": "inhalt",
+    "purpose_de": "Dieselbe Stelle auf verschiedene Arten lesen: zur Ruhe kommen, entdecken, verstehen, etwas mitnehmen, zusammen lesen.",
+    "versions": [fassung("1.0", "2026-12-27", "Erste Fassung (Prototyp): fünf Wege je Abschnitt, Einstieg mit drei Fragen, Pfade, Aufgaben nach festen Regeln.", [
+        s("g1", "bearbeitung", "Stellen für die Pfade auswählen", "Kurze Pfade aus bestehenden Abschnitten zusammenstellen, je Stelle ein Satz, der neugierig macht, ohne die Pointe zu verraten. Nur Stellen, die übersetzt sind. Wörtliche Fragen aus dem Text stehen genau so im Vers.", "Pfad"),
+        s("g2", "werkzeug", "Einen Weg zusammenstellen", "Jeder Weg nimmt nur, was zum Abschnitt schon vorliegt: Bibeltext, Kernaussage, Aufbau, Hintergrund, Deutungen, Fragen. Text, Hintergrund und Deutung bleiben getrennt und sind so benannt. Was fehlt, wird ausgelassen und nicht erfunden."),
+        s("g3", "werkzeug", "Aufgaben bilden", "Aufgaben entstehen nach festen Regeln aus dem Text: fehlendes Wort, nächster Satz, fremder Satz, Reihenfolge, Menschen, Orte, Zeit. Gefragt wird nur, was dasteht, nie ein Glaube oder eine Deutung. Genau eine Antwort ist richtig, und zu jeder Antwort steht, woran man sie erkennt.",
+          prueft=["genau eine richtige Antwort", "keine falsche Antwort ist auch richtig"], zurueck=("g2", "eine Aufgabe mehrdeutig ist")),
+        s("g4", "werkzeug", "Alle Abschnitte durchspielen", "Eine Prüfung baut jeden Weg für jeden Abschnitt auf und sucht Lücken, doppelte Antworten und fehlende Texte.",
+          prueft=["jeder Weg läuft bei jedem Abschnitt", "Pfade zeigen auf vorhandene Stellen", "Zitate wörtlich"], zurueck=("g2", "ein Fehler gefunden wird")),
+        s("g5", "herausgabe", "Auswahl und Ton", "Der Herausgeber entscheidet über die Pfade, die Wege und ihren Ton."),
+    ], "Jeder Weg läuft bei jedem Abschnitt, jede Aufgabe hat genau eine richtige Antwort.",
+        "Stand Entwurf: Auswahl der Pfade, Reihenfolge der Schritte und Schwierigkeit der Aufgaben sind noch nicht mit Leserinnen und Lesern erprobt und nicht fachlich geprüft.",
+        docs=["docs/ZUGAENGE.md", "docs/LESEFLUSS.md"])]}
+
 # ------------------------------------------------------------------ Freigabe
 f20 = [
     s("r1", "werkzeug", "Validator", "Schema, IDs, Verweise, Bibelstellen, Quellen, Gleichlauf mit dem Text, Prüfvermerke.", prueft=["keine Fehler"]),

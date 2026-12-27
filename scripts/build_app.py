@@ -7,6 +7,7 @@ Aufruf:  python3 scripts/build_app.py             alles, unter einer Minute
 Ansehen: python3 -m http.server -d build/bible 8765   und dann http://localhost:8765/
 Prüfen:  node scripts/test_app.cjs
 """
+import gzip
 import hashlib
 import json
 import math
@@ -109,11 +110,28 @@ def zaehlung():
 # Version je Paket (Prüfsumme): die Seite lädt «<paket>.json.gz?v=…», damit Pakete lange im Zwischenspeicher bleiben dürfen und eine neue
 # Fassung trotzdem sofort ankommt (_headers)
 versionen = {str(f.relative_to(ZIEL))[:-8]: hashlib.sha256(f.read_bytes()).hexdigest()[:8] for f in sorted(ZIEL.rglob("*.json.gz"))}
-daten = {"v": versionen, "zahl": zaehlung(), "nav": d["nav"], "sums": d["sums"], "sections": d["sections"], "videos": lies("app/lesefluss/videos.json"),
+def pfade():
+    """Pfade der Wege (app/lesefluss/pfade.json): jede Stelle muss ein Abschnitt sein, jedes Kurzstück darin liegen, jedes Zitat wörtlich stimmen."""
+    abschnitte = {p["range"] for u in d["sections"] for p in (u["parts"] or [u])}
+    zahl = lambda r: tuple(int(x) for x in r.split(".")[1:])
+    L = lies("app/lesefluss/pfade.json")["pfade"]
+    for p in L:
+        for s in p["s"]:
+            assert s["r"] in abschnitte, f"Pfad {p['id']}: {s['r']} ist kein Abschnitt"
+            a, z = s["r"].split("-")
+            for q in s.get("kurz", s["r"]).split("-"):
+                assert q[:3] == a[:3] and zahl(a) <= zahl(q) <= zahl(z), f"Pfad {p['id']}: {q} liegt nicht in {s['r']}"
+            if "zitat" in s:
+                b = json.loads(gzip.decompress((ZIEL / f"l/de/{a[:3]}.json.gz").read_bytes()))["layer"]["text"][s["z"]]
+                assert s["zitat"] in b, f"Pfad {p['id']}: «{s['zitat']}» steht nicht in {s['z']}"
+    return L
+
+
+daten = {"v": versionen, "pfade": pfade(), "zahl": zaehlung(), "nav": d["nav"], "sums": d["sums"], "sections": d["sections"], "videos": lies("app/lesefluss/videos.json"),
          "bp": {k: v for k, v in lies("app/lesefluss/bibleproject.json").items() if k != "source"}}
 seite = (QUELLE / "template.html").read_text(encoding="utf-8")
 for marke, inhalt in (("/*__STIL__*/", (QUELLE / "stil.css").read_text(encoding="utf-8")),
-                      ("/*__SKRIPT__*/", (QUELLE / "welt.js").read_text(encoding="utf-8") + (QUELLE / "seite.js").read_text(encoding="utf-8")),
+                      ("/*__SKRIPT__*/", (QUELLE / "welt.js").read_text(encoding="utf-8") + (QUELLE / "wege.js").read_text(encoding="utf-8") + (QUELLE / "seite.js").read_text(encoding="utf-8")),
                       ("/*__DATEN__*/null", json.dumps(daten, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))):
     assert seite.count(marke) == 1, marke
     seite = seite.replace(marke, inhalt)

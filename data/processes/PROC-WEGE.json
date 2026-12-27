@@ -1,0 +1,76 @@
+{
+  "id": "PROC-WEGE",
+  "type": "process",
+  "status": "draft",
+  "tags": [],
+  "names": {
+    "de": "Wege in den Text",
+    "en": "Ways into the text"
+  },
+  "group": "inhalt",
+  "purpose_de": "Dieselbe Stelle auf verschiedene Arten lesen: zur Ruhe kommen, entdecken, verstehen, etwas mitnehmen, zusammen lesen.",
+  "current": "1.0",
+  "versions": [
+    {
+      "version": "1.0",
+      "valid_from": "2026-12-27",
+      "change_de": "Erste Fassung (Prototyp): fünf Wege je Abschnitt, Einstieg mit drei Fragen, Pfade, Aufgaben nach festen Regeln.",
+      "steps": [
+        {
+          "id": "g1",
+          "role": "bearbeitung",
+          "title_de": "Stellen für die Pfade auswählen",
+          "do_de": "Kurze Pfade aus bestehenden Abschnitten zusammenstellen, je Stelle ein Satz, der neugierig macht, ohne die Pointe zu verraten. Nur Stellen, die übersetzt sind. Wörtliche Fragen aus dem Text stehen genau so im Vers.",
+          "result_de": "Pfad"
+        },
+        {
+          "id": "g2",
+          "role": "werkzeug",
+          "title_de": "Einen Weg zusammenstellen",
+          "do_de": "Jeder Weg nimmt nur, was zum Abschnitt schon vorliegt: Bibeltext, Kernaussage, Aufbau, Hintergrund, Deutungen, Fragen. Text, Hintergrund und Deutung bleiben getrennt und sind so benannt. Was fehlt, wird ausgelassen und nicht erfunden."
+        },
+        {
+          "id": "g3",
+          "role": "werkzeug",
+          "title_de": "Aufgaben bilden",
+          "do_de": "Aufgaben entstehen nach festen Regeln aus dem Text: fehlendes Wort, nächster Satz, fremder Satz, Reihenfolge, Menschen, Orte, Zeit. Gefragt wird nur, was dasteht, nie ein Glaube oder eine Deutung. Genau eine Antwort ist richtig, und zu jeder Antwort steht, woran man sie erkennt.",
+          "checks_de": [
+            "genau eine richtige Antwort",
+            "keine falsche Antwort ist auch richtig"
+          ],
+          "back": {
+            "to": "g2",
+            "when_de": "eine Aufgabe mehrdeutig ist"
+          }
+        },
+        {
+          "id": "g4",
+          "role": "werkzeug",
+          "title_de": "Alle Abschnitte durchspielen",
+          "do_de": "Eine Prüfung baut jeden Weg für jeden Abschnitt auf und sucht Lücken, doppelte Antworten und fehlende Texte.",
+          "checks_de": [
+            "jeder Weg läuft bei jedem Abschnitt",
+            "Pfade zeigen auf vorhandene Stellen",
+            "Zitate wörtlich"
+          ],
+          "back": {
+            "to": "g2",
+            "when_de": "ein Fehler gefunden wird"
+          }
+        },
+        {
+          "id": "g5",
+          "role": "herausgabe",
+          "title_de": "Auswahl und Ton",
+          "do_de": "Der Herausgeber entscheidet über die Pfade, die Wege und ihren Ton."
+        }
+      ],
+      "gate_de": "Jeder Weg läuft bei jedem Abschnitt, jede Aufgabe hat genau eine richtige Antwort.",
+      "limits_de": "Stand Entwurf: Auswahl der Pfade, Reihenfolge der Schritte und Schwierigkeit der Aufgaben sind noch nicht mit Leserinnen und Lesern erprobt und nicht fachlich geprüft.",
+      "docs": [
+        "docs/ZUGAENGE.md",
+        "docs/LESEFLUSS.md"
+      ]
+    }
+  ]
+}

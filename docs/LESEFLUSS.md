@@ -156,6 +156,14 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 58. **Ein Sprung zeigt den Titel.** Springt die Seite zu einem Abschnitt, steht dessen Titel ganz sichtbar unter der oberen Leiste
     (`scroll-margin-top` für alle Abschnitte und Titel; nicht `scroll-padding` für die Seite, das verschiebt die Lesestelle).
 
+59. **Wege: eine Stelle, fünf Zugänge** (Prototyp, [ZUGAENGE.md](ZUGAENGE.md)). «Wege» in der Leiste (Taste W) öffnet fünf Türen zum
+    Abschnitt, den man gerade liest. Verlassen führt an dieselbe Lesestelle zurück.
+60. **Im Weg nur eine Sache auf einmal.** Leiste und Knöpfe des Lesens sind weg; «Zurück» und «Weiter» stehen fest unten. Überspringen
+    geht immer. Nach dem Neuladen am selben Tag ist man noch beim selben Schritt.
+61. **Kein Druck.** Keine Punkte, Serien oder Mahnungen. Was die Startseite vorschlägt, lässt sich weglassen, ändern und löschen.
+62. **Ein Hauptknopf auf der Startseite.** Dunkel ist nur der wichtigste nächste Schritt, alles andere ist zurückhaltender.
+63. **Farbe eines Weges steht nie allein.** Zeichen und Name sind immer dabei.
+
 ## Inhalte zu Menschen, Orten und Zeit
 
 `app/lesefluss/welt/reisen.txt` (Reisen) und `app/lesefluss/welt/zusatzverse.txt` (Handschriften zu späteren Zusätzen) sind eigene Entwürfe,

@@ -534,6 +534,24 @@ Gemalte Szenen nach dem Styleguide «Visuelle Bibel», geprüft nach festen Rege
 *Weiter, wenn:* Blindtest ohne Abweichung, offene Punkte vermerkt.
 *Ausführlich:* archive/bilder-2026-12/docs/BILDSTIL.md
 
+## Wege in den Text (`PROC-WEGE`)
+
+Dieselbe Stelle auf verschiedene Arten lesen: zur Ruhe kommen, entdecken, verstehen, etwas mitnehmen, zusammen lesen.
+
+### Fassung 1.0 – gültig ab 2026-12-27 (aktuell)
+
+*Änderung:* Erste Fassung (Prototyp): fünf Wege je Abschnitt, Einstieg mit drei Fragen, Pfade, Aufgaben nach festen Regeln.
+
+1. **Stellen für die Pfade auswählen** (Bearbeitende Instanz): Kurze Pfade aus bestehenden Abschnitten zusammenstellen, je Stelle ein Satz, der neugierig macht, ohne die Pointe zu verraten. Nur Stellen, die übersetzt sind. Wörtliche Fragen aus dem Text stehen genau so im Vers.
+2. **Einen Weg zusammenstellen** (Werkzeug (feste Prüfung)): Jeder Weg nimmt nur, was zum Abschnitt schon vorliegt: Bibeltext, Kernaussage, Aufbau, Hintergrund, Deutungen, Fragen. Text, Hintergrund und Deutung bleiben getrennt und sind so benannt. Was fehlt, wird ausgelassen und nicht erfunden.
+3. **Aufgaben bilden** (Werkzeug (feste Prüfung)): Aufgaben entstehen nach festen Regeln aus dem Text: fehlendes Wort, nächster Satz, fremder Satz, Reihenfolge, Menschen, Orte, Zeit. Gefragt wird nur, was dasteht, nie ein Glaube oder eine Deutung. Genau eine Antwort ist richtig, und zu jeder Antwort steht, woran man sie erkennt. Prüft: genau eine richtige Antwort, keine falsche Antwort ist auch richtig. Zurück zu «Einen Weg zusammenstellen», wenn eine Aufgabe mehrdeutig ist.
+4. **Alle Abschnitte durchspielen** (Werkzeug (feste Prüfung)): Eine Prüfung baut jeden Weg für jeden Abschnitt auf und sucht Lücken, doppelte Antworten und fehlende Texte. Prüft: jeder Weg läuft bei jedem Abschnitt, Pfade zeigen auf vorhandene Stellen, Zitate wörtlich. Zurück zu «Einen Weg zusammenstellen», wenn ein Fehler gefunden wird.
+5. **Auswahl und Ton** (Herausgeber): Der Herausgeber entscheidet über die Pfade, die Wege und ihren Ton.
+
+*Weiter, wenn:* Jeder Weg läuft bei jedem Abschnitt, jede Aufgabe hat genau eine richtige Antwort.
+*Stand:* Stand Entwurf: Auswahl der Pfade, Reihenfolge der Schritte und Schwierigkeit der Aufgaben sind noch nicht mit Leserinnen und Lesern erprobt und nicht fachlich geprüft.
+*Ausführlich:* docs/ZUGAENGE.md, docs/LESEFLUSS.md
+
 ## Prüfen und veröffentlichen (`PROC-FREIGABE`)
 
 Jeder Stand ist geprüft, versioniert und nachvollziehbar.
