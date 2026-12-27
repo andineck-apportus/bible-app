@@ -1,0 +1,1157 @@
+[
+ {
+  "suffix": "LEV-013-001-008",
+  "level": "section",
+  "target": "TU-LEV-013-001-008",
+  "reference": "LEV.13.1-LEV.13.8",
+  "core_de": "Wer eine auffällige Stelle auf der Haut hat, soll zum Priester gebracht werden; dieser soll ihn für unrein erklären, wenn das Haar weiss geworden ist und der Befall tiefer zu liegen scheint als die Haut, und sonst nach sieben und nochmals sieben Tagen prüfen, ob sich der Befall ausgebreitet hat.",
+  "gist_de": "Der Priester soll eine auffällige Stelle auf der Haut ansehen und entscheiden, ob der Mensch rein oder unrein ist. Sind die Zeichen für Aussatz nicht da, soll er abwarten und wieder hinsehen.",
+  "gsw": {
+   "gist_de": "De Prieschter söll en uffälligi Stell uf de Huut aaluege und entscheide, öb de Mänsch rein oder unrein isch. Wänn d Zeiche für Ussatz nöd da sind, söll er abwarte und wider aaluege."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "LEV.13.1-LEV.13.3",
+    "text_de": "Wer auf der Haut eine Schwellung, einen Ausschlag oder einen hellen Fleck hat, soll zum Priester gebracht werden; ist das Haar weiss geworden und scheint der Befall tiefer zu liegen als die Haut, soll der Priester ihn für unrein erklären.",
+    "reason_de": "Der Fall und die Zeichen, nach denen entschieden wird (Kriterien 1 und 2).",
+    "keywords": [
+     "eine Schwellung oder einen Ausschlag oder einen hellen Fleck",
+     "tiefer zu liegen scheint als die Haut",
+     "für unrein erklären"
+    ]
+   },
+   {
+    "reference": "LEV.13.4-LEV.13.6",
+    "text_de": "Fehlen diese Zeichen, soll der Priester ihn sieben Tage einschliessen, wieder ansehen und noch einmal sieben Tage einschliessen; ist der Befall dann verblasst und hat er sich nicht ausgebreitet, soll er ihn für rein erklären.",
+    "reason_de": "Der zweite Zweig mit der Wartezeit (Kriterien 1 und 3).",
+    "keywords": [
+     "sieben Tage lang einschliessen",
+     "noch einmal sieben Tage einschliessen",
+     "verblasst",
+     "für rein erklären"
+    ]
+   },
+   {
+    "reference": "LEV.13.7-LEV.13.8",
+    "text_de": "Breitet sich der Ausschlag danach doch aus, ist es Aussatz, und der Priester soll den Betroffenen für unrein erklären.",
+    "reason_de": "Der dritte Ausgang (Kriterium 1).",
+    "keywords": [
+     "doch ausbreitet",
+     "Es ist Aussatz"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Wiederholung «auf der Haut seines Körpers» (13,2–4) – Formel"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-MOSE",
+   "FIG-AARON"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "condition",
+     "subtype": "Entscheidungsbaum mit Wartezeit",
+     "range": "LEV.13.1-LEV.13.8",
+     "elements": [
+      {
+       "label": "Schwellung, Ausschlag oder heller Fleck → zu Aaron oder einem seiner Söhne, den Priestern, bringen",
+       "ref": "LEV.13.2",
+       "role": "Fall"
+      },
+      {
+       "label": "→ Befall von Aussatz → für unrein erklären",
+       "ref": "LEV.13.3",
+       "role": "Haar weiss geworden, scheint tiefer zu liegen als die Haut"
+      },
+      {
+       "label": "→ sieben Tage einschliessen",
+       "ref": "LEV.13.4",
+       "role": "heller Fleck weiss, Haar nicht weiss geworden, nicht tiefer",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "Erzähler",
+        "to": "Leser",
+        "refs": [
+         "LEV.13.1"
+        ]
+       },
+       {
+        "who": "FIG-GOTT",
+        "to": "Mose und Aaron",
+        "refs": [
+         "LEV.13.2-LEV.13.8"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Vorschrift und Feststellung",
+        "ref": "LEV.13.2-LEV.13.8"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "ansehen",
+        "refs": [
+         "LEV.13.3",
+         "LEV.13.5",
+         "LEV.13.6",
+         "LEV.13.8"
+        ],
+        "role": "verklammernd: Der Priester sieht an und entscheidet; so im ganzen Kapitel"
+       },
+       {
+        "word": "ausbreiten",
+        "refs": [
+         "LEV.13.5",
+         "LEV.13.6",
+         "LEV.13.7",
+         "LEV.13.8"
+        ],
+        "role": "verklammernd: das Zeichen, an dem die Entscheidung nach der Wartezeit hängt"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "LEV.13.3",
+        "note": "Welche Krankheit gemeint ist, sagt der Text nicht. «Aussatz» bezeichnet hier verschiedene Veränderungen, später auch an Stoff und an Häusern."
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "DEU.24.8"
+        ],
+        "note": "Beim Befall von Aussatz soll Israel tun, was die Priester lehren."
+       }
+      ]
+     },
+     "visual": "switch",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "condition",
+     "subtype": "nach der Wartezeit",
+     "range": "LEV.13.5-LEV.13.8",
+     "elements": [
+      {
+       "label": "→ noch einmal sieben Tage einschliessen",
+       "ref": "LEV.13.5",
+       "role": "gleich geblieben, nicht ausgebreitet"
+      },
+      {
+       "label": "→ für rein erklären; es ist ein Ausschlag; Kleider waschen → rein",
+       "ref": "LEV.13.6",
+       "role": "nach weiteren sieben Tagen verblasst, nicht ausgebreitet"
+      },
+      {
+       "label": "→ dem Priester noch einmal zeigen → für unrein erklären; es ist Aussatz",
+       "ref": "LEV.13.7-LEV.13.8",
+       "role": "breitet sich danach doch aus"
+      }
+     ],
+     "visual": "switch",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "suffix": "LEV-013-009-017",
+  "level": "section",
+  "target": "TU-LEV-013-009-017",
+  "reference": "LEV.13.9-LEV.13.17",
+  "core_de": "Eine weisse Schwellung mit weissem Haar und rohem Fleisch ist ein alter Aussatz, und der Priester soll den Menschen für unrein erklären; bedeckt der Aussatz den ganzen Körper und ist alles weiss geworden, soll er ihn für rein erklären. Zeigt sich rohes Fleisch, wird der Mensch unrein; wird es wieder weiss, ist er rein.",
+  "gist_de": "Entscheidend ist das rohe Fleisch: Zeigt es sich, ist der Mensch unrein. Ist er ganz weiss geworden, soll der Priester ihn für rein erklären.",
+  "gsw": {
+   "gist_de": "Uf s roh Fleisch chunnt s aa: Wänn me s gseht, isch de Mänsch unrein. Wänn er ganz wiiss worde isch, söll de Prieschter en für rein erchläre."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "LEV.13.9-LEV.13.11",
+    "text_de": "Eine weisse Schwellung, die das Haar weiss gemacht hat und in der rohes Fleisch ist, ist ein alter Aussatz; der Priester soll den Menschen für unrein erklären, ohne ihn einzuschliessen.",
+    "reason_de": "Erster Fall, ohne Wartezeit (Kriterium 1).",
+    "keywords": [
+     "eine weisse Schwellung",
+     "rohem Fleisch",
+     "ein alter Aussatz",
+     "nicht einschliessen"
+    ]
+   },
+   {
+    "reference": "LEV.13.12-LEV.13.13",
+    "text_de": "Bedeckt der Aussatz den ganzen Körper, soll der Priester den Betroffenen für rein erklären; er ist ganz weiss geworden.",
+    "reason_de": "Gegenfall mit überraschendem Ausgang (Kriterien 1 und 4).",
+    "keywords": [
+     "seinen ganzen Körper bedeckt",
+     "ganz weiss geworden",
+     "er ist rein"
+    ]
+   },
+   {
+    "reference": "LEV.13.14-LEV.13.17",
+    "text_de": "Sobald rohes Fleisch zu sehen ist, wird er unrein; wird es wieder weiss, soll er zum Priester gehen, und dieser soll ihn für rein erklären.",
+    "reason_de": "Beide Richtungen des Wechsels (Kriterien 1 und 3).",
+    "keywords": [
+     "rohes Fleisch",
+     "wird er unrein",
+     "zurückgeht und weiss wird"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "«soweit die Augen des Priesters sehen» (13,12) – nähere Bestimmung"
+  ],
+  "persons": [
+   "FIG-GOTT"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "condition",
+     "subtype": "vier Fälle: weiss oder rohes Fleisch",
+     "range": "LEV.13.9-LEV.13.17",
+     "elements": [
+      {
+       "label": "→ alter Aussatz → für unrein erklären, nicht einschliessen",
+       "ref": "LEV.13.9-LEV.13.11",
+       "role": "weisse Schwellung, weisses Haar, rohes Fleisch"
+      },
+      {
+       "label": "→ für rein erklären",
+       "ref": "LEV.13.12-LEV.13.13",
+       "role": "Aussatz bedeckt den ganzen Körper, alles weiss"
+      },
+      {
+       "label": "→ unrein; es ist Aussatz",
+       "ref": "LEV.13.14-LEV.13.15",
+       "role": "rohes Fleisch ist zu sehen"
+      },
+      {
+       "label": "→ zum Priester gehen → für rein erklären",
+       "ref": "LEV.13.16-LEV.13.17",
+       "role": "rohes Fleisch wird wieder weiss"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "Mose und Aaron",
+        "refs": [
+         "LEV.13.9-LEV.13.17"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Vorschrift und Feststellung",
+        "ref": "LEV.13.9-LEV.13.17"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "rohes Fleisch",
+        "refs": [
+         "LEV.13.10",
+         "LEV.13.14",
+         "LEV.13.15",
+         "LEV.13.16"
+        ],
+        "role": "verklammernd: das Zeichen für «unrein» in diesem Abschnitt"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "LEV.13.12-LEV.13.13",
+        "note": "Warum der Mensch rein ist, wenn der Aussatz den ganzen Körper bedeckt, erklärt der Text nicht; er nennt nur, dass er ganz weiss geworden ist."
+       }
+      ]
+     },
+     "visual": "switch",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "suffix": "LEV-013-018-028",
+  "level": "section",
+  "target": "TU-LEV-013-018-028",
+  "reference": "LEV.13.18-LEV.13.28",
+  "core_de": "Entsteht an einem geheilten Geschwür oder an einer Brandwunde ein heller Fleck, soll der Priester nach denselben Zeichen entscheiden: Weisses Haar und eine tiefer liegende Stelle bedeuten Aussatz; breitet sich der Fleck aus, ist der Betroffene unrein; bleibt er an seiner Stelle, ist es eine Narbe, und er ist rein.",
+  "gist_de": "Auch an einem geheilten Geschwür und an einer Brandwunde soll der Priester helle Flecken prüfen. Breiten sie sich nicht aus, ist es eine Narbe, und der Mensch ist rein.",
+  "gsw": {
+   "gist_de": "Au a eme gheilte Gschwüür und a ere Brandwunde söll de Prieschter helli Fläcke prüefe. Wänn si sich nöd usbreited, isch es e Narbe, und de Mänsch isch rein."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "LEV.13.18-LEV.13.23",
+    "text_de": "Entsteht an einem geheilten Geschwür eine weisse Schwellung oder ein heller Fleck, soll der Priester die Stelle ansehen: Ist das Haar weiss geworden und scheint sie tiefer zu liegen, ist es Aussatz; sonst soll er sieben Tage warten. Breitet sich die Stelle aus, ist der Betroffene unrein; bleibt sie, ist es die Narbe des Geschwürs.",
+    "reason_de": "Erster Fall mit allen Ausgängen (Kriterien 1 und 2).",
+    "keywords": [
+     "an der Stelle des Geschwürs",
+     "im Geschwür ausgebrochen",
+     "sieben Tage lang einschliessen",
+     "die Narbe des Geschwürs"
+    ]
+   },
+   {
+    "reference": "LEV.13.24-LEV.13.28",
+    "text_de": "Bei einer Brandwunde, aus der ein heller Fleck wird, gilt dasselbe bis zum Schluss: Bleibt der Fleck an seiner Stelle, ist es die Narbe der Brandwunde.",
+    "reason_de": "Zweiter Fall, gleich gebaut (Kriterium 2).",
+    "keywords": [
+     "eine Brandwunde vom Feuer",
+     "in der Brandwunde ausgebrochen",
+     "die Narbe der Brandwunde"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Reihenfolge der Zeichen in 13,20.25 – Wiederholung des Schemas"
+  ],
+  "persons": [
+   "FIG-GOTT"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "matrix",
+     "subtype": "Geschwür und Brandwunde × vier Ausgänge",
+     "range": "LEV.13.18-LEV.13.28",
+     "elements": [
+      {
+       "label": "weisse Schwellung oder heller, rötlich weisser Fleck",
+       "ref": "LEV.13.18-LEV.13.19",
+       "row": "Was entsteht",
+       "col": "geheiltes Geschwür"
+      },
+      {
+       "label": "heller Fleck, rötlich weiss oder weiss",
+       "ref": "LEV.13.24",
+       "row": "Was entsteht",
+       "col": "Brandwunde"
+      },
+      {
+       "label": "Aussatz → für unrein erklären",
+       "ref": "LEV.13.20",
+       "row": "Haar weiss, scheint tiefer zu liegen als die Haut",
+       "col": "geheiltes Geschwür"
+      },
+      {
+       "label": "Aussatz → für unrein erklären",
+       "ref": "LEV.13.25",
+       "row": "Haar weiss, scheint tiefer zu liegen als die Haut",
+       "col": "Brandwunde"
+      },
+      {
+       "label": "sieben Tage einschliessen",
+       "ref": "LEV.13.21",
+       "row": "kein weisses Haar, nicht tiefer, verblasst",
+       "col": "geheiltes Geschwür"
+      },
+      {
+       "label": "sieben Tage einschliessen",
+       "ref": "LEV.13.26",
+       "row": "kein weisses Haar, nicht tiefer, verblasst",
+       "col": "Brandwunde"
+      },
+      {
+       "label": "für unrein erklären; ein Befall",
+       "ref": "LEV.13.22",
+       "row": "breitet sich doch aus",
+       "col": "geheiltes Geschwür"
+      },
+      {
+       "label": "für unrein erklären; ein Befall von Aussatz",
+       "ref": "LEV.13.27",
+       "row": "breitet sich doch aus",
+       "col": "Brandwunde"
+      },
+      {
+       "label": "Narbe des Geschwürs → für rein erklären",
+       "ref": "LEV.13.23",
+       "row": "bleibt an seiner Stelle",
+       "col": "geheiltes Geschwür"
+      },
+      {
+       "label": "Schwellung und Narbe der Brandwunde → für rein erklären",
+       "ref": "LEV.13.28",
+       "row": "bleibt an seiner Stelle",
+       "col": "Brandwunde"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "Mose und Aaron",
+        "refs": [
+         "LEV.13.18-LEV.13.28"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Vorschrift und Feststellung",
+        "ref": "LEV.13.18-LEV.13.28"
+       }
+      ]
+     },
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "suffix": "LEV-013-029-037",
+  "level": "section",
+  "target": "TU-LEV-013-029-037",
+  "reference": "LEV.13.29-LEV.13.37",
+  "core_de": "Bei einem Befall am Kopf oder am Kinn soll der Priester auf Tiefe, Ausbreitung und Haarfarbe achten: Dünnes, gelbliches Haar zeigt die Flechte an, die Aussatz ist; breitet sie sich in zweimal sieben Tagen nicht aus oder wächst schwarzes Haar darin, soll er den Menschen für rein erklären.",
+  "gist_de": "Bei einem Befall am Kopf oder am Kinn soll der Priester auf das Haar achten: Gelbliches Haar ist ein Zeichen für Aussatz, schwarzes Haar dafür, dass die Flechte geheilt ist.",
+  "gsw": {
+   "gist_de": "Bi eme Befall am Chopf oder am Chini söll de Prieschter uf s Haar luege: Gälblichs Haar isch es Zeiche für Ussatz, schwarzes Haar defür, dass d Flächte gheilt isch."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "LEV.13.29-LEV.13.30",
+    "text_de": "Scheint der Befall am Kopf oder am Kinn tiefer zu liegen als die Haut und ist dünnes, gelbliches Haar darin, ist es eine Flechte; der Priester soll den Betroffenen für unrein erklären.",
+    "reason_de": "Erster Zweig mit eigenem Zeichen (Kriterien 1 und 4).",
+    "keywords": [
+     "am Kopf oder am Kinn",
+     "dünnes, gelbliches Haar",
+     "Es ist eine Flechte"
+    ]
+   },
+   {
+    "reference": "LEV.13.31-LEV.13.34",
+    "text_de": "Fehlen die Zeichen, soll der Priester den Menschen zweimal sieben Tage einschliessen; dazwischen soll dieser sich rasieren, nur nicht an der Flechte. Hat sie sich nicht ausgebreitet, soll der Priester ihn für rein erklären.",
+    "reason_de": "Zweiter Zweig mit der Wartezeit (Kriterien 1 und 3).",
+    "keywords": [
+     "sieben Tage lang einschliessen",
+     "sich rasieren",
+     "nicht ausgebreitet",
+     "für rein erklären"
+    ]
+   },
+   {
+    "reference": "LEV.13.35-LEV.13.37",
+    "text_de": "Breitet sich die Flechte später doch aus, ist der Mensch unrein; ist sie gleich geblieben und schwarzes Haar darin gewachsen, ist sie geheilt.",
+    "reason_de": "Die beiden letzten Ausgänge (Kriterien 1 und 3).",
+    "keywords": [
+     "doch ausbreitet",
+     "schwarzes Haar",
+     "die Flechte geheilt"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Wiederholung der Zeichen in 13,32.34 – im Schema enthalten"
+  ],
+  "persons": [
+   "FIG-GOTT"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "condition",
+     "subtype": "Entscheidungsbaum mit zwei Wartezeiten",
+     "range": "LEV.13.29-LEV.13.37",
+     "elements": [
+      {
+       "label": "→ Flechte, Aussatz am Kopf oder am Kinn → für unrein erklären",
+       "ref": "LEV.13.29-LEV.13.30",
+       "role": "scheint tiefer zu liegen, dünnes gelbliches Haar"
+      },
+      {
+       "label": "→ sieben Tage einschliessen",
+       "ref": "LEV.13.31",
+       "role": "scheint nicht tiefer zu liegen, aber kein schwarzes Haar",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "Mose und Aaron",
+        "refs": [
+         "LEV.13.29-LEV.13.37"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Vorschrift und Feststellung",
+        "ref": "LEV.13.29-LEV.13.37"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Haar",
+        "refs": [
+         "LEV.13.30",
+         "LEV.13.31",
+         "LEV.13.32",
+         "LEV.13.36",
+         "LEV.13.37"
+        ],
+        "role": "verklammernd: gelbliches Haar als Zeichen für die Flechte, schwarzes für die Heilung"
+       }
+      ]
+     },
+     "visual": "switch",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "condition",
+     "subtype": "nach der Wartezeit",
+     "range": "LEV.13.32-LEV.13.37",
+     "elements": [
+      {
+       "label": "→ rasieren, nur nicht die Flechte; noch einmal sieben Tage einschliessen",
+       "ref": "LEV.13.32-LEV.13.33",
+       "role": "nicht ausgebreitet, kein gelbliches Haar, nicht tiefer"
+      },
+      {
+       "label": "→ für rein erklären; Kleider waschen → rein",
+       "ref": "LEV.13.34",
+       "role": "auch nach weiteren sieben Tagen nicht ausgebreitet, nicht tiefer"
+      },
+      {
+       "label": "→ unrein; nach gelblichem Haar braucht der Priester nicht zu suchen",
+       "ref": "LEV.13.35-LEV.13.36",
+       "role": "breitet sich danach doch aus"
+      },
+      {
+       "label": "→ geheilt → für rein erklären",
+       "ref": "LEV.13.37",
+       "role": "gleich geblieben, schwarzes Haar gewachsen"
+      }
+     ],
+     "visual": "switch",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "suffix": "LEV-013-038-044",
+  "level": "section",
+  "target": "TU-LEV-013-038-044",
+  "reference": "LEV.13.38-LEV.13.44",
+  "core_de": "Blassweisse Flecken sind ein harmloses Leiden, und auch wer eine Glatze bekommt, ist rein; entsteht aber auf der Glatze ein rötlich weisser Befall, der wie Aussatz aussieht, ist der Mensch unrein.",
+  "gist_de": "Blasse Flecken und eine Glatze machen nicht unrein. Unrein ist erst, wer auf der Glatze einen Befall hat, der wie Aussatz aussieht.",
+  "gsw": {
+   "gist_de": "Blassi Fläcke und e Glatze mached nöd unrein. Unrein isch erscht, wär uf de Glatze en Befall hät, wo wie Ussatz usgseht."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "LEV.13.38-LEV.13.39",
+    "text_de": "Hat ein Mann oder eine Frau blassweisse Flecken auf der Haut, ist es ein harmloses Leiden, und der Mensch ist rein.",
+    "reason_de": "Erster Fall: Nicht jeder helle Fleck macht unrein (Kriterium 1).",
+    "keywords": [
+     "blassweiss",
+     "ein harmloses Leiden",
+     "Er ist rein"
+    ]
+   },
+   {
+    "reference": "LEV.13.40-LEV.13.44",
+    "text_de": "Wer die Haare verliert, ist rein; entsteht aber auf der Glatze oder der Stirnglatze ein rötlich weisser Befall, der wie Aussatz auf der Haut aussieht, muss der Priester den Menschen für unrein erklären.",
+    "reason_de": "Regel und Ausnahme bei der Glatze (Kriterien 1 und 2).",
+    "keywords": [
+     "eine Glatze",
+     "eine Stirnglatze",
+     "ein rötlich weisser Befall",
+     "muss ihn für unrein erklären"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Unterschied, von welcher Seite die Haare ausfallen (13,40–41) – in structure"
+  ],
+  "persons": [
+   "FIG-GOTT"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "condition",
+     "subtype": "drei Fälle, zwei rein, einer unrein",
+     "range": "LEV.13.38-LEV.13.44",
+     "elements": [
+      {
+       "label": "→ harmloses Leiden → rein",
+       "ref": "LEV.13.38-LEV.13.39",
+       "role": "blassweisse Flecken auf der Haut"
+      },
+      {
+       "label": "→ Glatze oder Stirnglatze → rein",
+       "ref": "LEV.13.40-LEV.13.41",
+       "role": "die Haare fallen aus"
+      },
+      {
+       "label": "→ Aussatz → der Priester muss für unrein erklären",
+       "ref": "LEV.13.42-LEV.13.44",
+       "role": "rötlich weisser Befall auf Glatze oder Stirnglatze, wie Aussatz auf der Haut"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "Mose und Aaron",
+        "refs": [
+         "LEV.13.38-LEV.13.44"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Vorschrift und Feststellung",
+        "ref": "LEV.13.38-LEV.13.44"
+       }
+      ]
+     },
+     "visual": "switch",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "suffix": "LEV-013-045-046",
+  "level": "section",
+  "target": "TU-LEV-013-045-046",
+  "reference": "LEV.13.45-LEV.13.46",
+  "core_de": "Der Aussätzige soll zerrissene Kleider und offenes Haar tragen, sein Gesicht bis über die Oberlippe verhüllen und «Unrein! Unrein!» rufen; solange der Befall an ihm ist, soll er allein und ausserhalb des Lagers wohnen.",
+  "gist_de": "Solange der Aussätzige unrein ist, soll man es ihm ansehen und hören, und er soll allein ausserhalb des Lagers wohnen.",
+  "gsw": {
+   "gist_de": "Solang de Ussätzig unrein isch, söll me s ihm aagseh und ghöre, und er söll elei usserhalb vom Lager wohne."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "LEV.13.45",
+    "text_de": "Der Aussätzige soll zerrissene Kleider und offenes Haar tragen, das Gesicht bis über die Oberlippe verhüllen und «Unrein! Unrein!» rufen.",
+    "reason_de": "Die Zeichen nach aussen; daran erkennt man die Stelle (Kriterien 1 und 4).",
+    "keywords": [
+     "zerrissene Kleider",
+     "bis über die Oberlippe verhüllen",
+     "Unrein! Unrein!"
+    ]
+   },
+   {
+    "reference": "LEV.13.46",
+    "text_de": "Solange der Befall an ihm ist, ist er unrein und soll allein ausserhalb des Lagers wohnen.",
+    "reason_de": "Die Folge für das Zusammenleben (Kriterium 1).",
+    "keywords": [
+     "Solange der Befall an ihm ist",
+     "allein soll er wohnen",
+     "Ausserhalb des Lagers"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Doppelung «ist er unrein. Unrein ist er» (13,46) – Betonung"
+  ],
+  "persons": [
+   "FIG-GOTT"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "vier Zeichen, ein Wohnort",
+     "range": "LEV.13.45-LEV.13.46",
+     "elements": [
+      {
+       "label": "zerrissen tragen",
+       "ref": "LEV.13.45",
+       "role": "Kleider"
+      },
+      {
+       "label": "offen tragen",
+       "ref": "LEV.13.45",
+       "role": "Haar"
+      },
+      {
+       "label": "bis über die Oberlippe verhüllen",
+       "ref": "LEV.13.45",
+       "role": "Gesicht"
+      },
+      {
+       "label": "«Unrein! Unrein!»",
+       "ref": "LEV.13.45",
+       "role": "Ruf"
+      },
+      {
+       "label": "allein, ausserhalb des Lagers, solange der Befall an ihm ist",
+       "ref": "LEV.13.46",
+       "role": "Wohnung"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "Mose und Aaron",
+        "refs": [
+         "LEV.13.45-LEV.13.46"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Vorschrift",
+        "ref": "LEV.13.45-LEV.13.46"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "LEV.13.45",
+        "note": "Offenes Haar, zerrissene Kleider und eine verhüllte Oberlippe sind an anderen Stellen Zeichen der Trauer. Warum der Aussätzige sie tragen soll, sagt der Text hier nicht."
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "LEV.10.6",
+         "EZK.24.17"
+        ],
+        "note": "Dieselben Zeichen bei der Trauer; an beiden Stellen sollen sie unterbleiben."
+       },
+       {
+        "refs": [
+         "NUM.5.2-NUM.5.3"
+        ],
+        "note": "Aussätzige sollen aus dem Lager geschickt werden."
+       },
+       {
+        "refs": [
+         "LUK.17.12-LUK.17.14"
+        ],
+        "note": "Zehn Aussätzige bleiben in der Ferne stehen; Jesus schickt sie zu den Priestern."
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "suffix": "LEV-013-047-059",
+  "level": "section",
+  "target": "TU-LEV-013-047-059",
+  "reference": "LEV.13.47-LEV.13.59",
+  "core_de": "Auch bei einem Befall an Stoff oder Leder soll der Priester sieben Tage warten: Hat sich der Befall ausgebreitet, soll er das Stück verbrennen; sonst soll es gewaschen werden, und erst wenn der Befall gewichen ist und es ein zweites Mal gewaschen wurde, ist es rein.",
+  "gist_de": "Auch Stoff und Leder können befallen sein. Bleibt der Befall, soll das Stück verbrannt werden; weicht er beim Waschen, ist es nach dem zweiten Waschen rein.",
+  "gsw": {
+   "gist_de": "Au Stoff und Läder chönd en Befall ha. Wänn de Befall bliibt, söll me das Stuck verbränne; wänn er bim Wäsche wiicht, isch es nach em zweite Wäsche rein."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "LEV.13.47-LEV.13.52",
+    "text_de": "Ist an Wolle, Leinen oder Leder ein grünlicher oder rötlicher Befall, soll der Priester das Stück sieben Tage einschliessen; hat sich der Befall ausgebreitet, ist es ein bösartiger Aussatz, und er soll es verbrennen.",
+    "reason_de": "Der Fall und der erste Ausgang (Kriterien 1 und 2).",
+    "keywords": [
+     "grünlich oder rötlich",
+     "sieben Tage lang einschliessen",
+     "ein bösartiger Aussatz",
+     "Im Feuer soll es verbrannt werden"
+    ]
+   },
+   {
+    "reference": "LEV.13.53-LEV.13.58",
+    "text_de": "Hat er sich nicht ausgebreitet, soll man das Stück waschen und noch einmal sieben Tage einschliessen. Sieht der Befall gleich aus, soll es verbrannt werden; ist er verblasst, soll der Priester die Stelle herausreissen; ist er gewichen, soll man es ein zweites Mal waschen, und es ist rein.",
+    "reason_de": "Der zweite Zweig mit allen Ausgängen (Kriterien 1 und 3).",
+    "keywords": [
+     "noch einmal sieben Tage einschliessen",
+     "sein Aussehen nicht verändert",
+     "herausreissen",
+     "ein zweites Mal gewaschen"
+    ]
+   },
+   {
+    "reference": "LEV.13.59",
+    "text_de": "Das ist die Weisung für den Befall an Wolle, Leinen, Fäden und Leder.",
+    "reason_de": "Unterschrift, die den Teil über die Stoffe abschliesst (Kriterium 2).",
+    "keywords": [
+     "Das ist die Weisung für den Befall von Aussatz"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die wiederholte Aufzählung «Kleidungsstück, Kettfäden, Schussfäden, Gegenstand aus Leder» (13,48–59) – einmal genannt"
+  ],
+  "persons": [
+   "FIG-GOTT"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "condition",
+     "subtype": "Entscheidungsbaum mit Waschen und zwei Wartezeiten",
+     "range": "LEV.13.47-LEV.13.59",
+     "elements": [
+      {
+       "label": "an Kleidungsstück, Kett- oder Schussfäden aus Wolle oder Leinen, Leder: grünlich oder rötlich → dem Priester zeigen → sieben Tage einschliessen",
+       "ref": "LEV.13.47-LEV.13.50",
+       "role": "Fall"
+      },
+      {
+       "label": "→ bösartiger Aussatz, unrein → im Feuer verbrennen",
+       "ref": "LEV.13.51-LEV.13.52",
+       "role": "ausgebreitet"
+      },
+      {
+       "label": "→ waschen lassen, noch einmal sieben Tage einschliessen",
+       "ref": "LEV.13.53-LEV.13.54",
+       "role": "nicht ausgebreitet",
+       "child": "s2"
+      },
+      {
+       "label": "Weisung für den Befall an Stoff und Leder",
+       "ref": "LEV.13.59",
+       "role": "Unterschrift"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "Mose und Aaron",
+        "refs": [
+         "LEV.13.47-LEV.13.59"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Vorschrift und Feststellung",
+        "ref": "LEV.13.47-LEV.13.59"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Das ist die Weisung für …",
+        "refs": [
+         "LEV.13.59",
+         "LEV.14.32",
+         "LEV.14.54",
+         "LEV.14.57"
+        ],
+        "role": "gliedernd: Unterschrift"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "LEV.13.47",
+        "note": "Was mit «Aussatz» an Stoff und Leder gemeint ist, sagt der Text nicht; vielleicht Schimmel."
+       }
+      ]
+     },
+     "visual": "switch",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "condition",
+     "subtype": "nach dem Waschen",
+     "range": "LEV.13.55-LEV.13.58",
+     "elements": [
+      {
+       "label": "→ unrein, auch wenn nicht ausgebreitet → im Feuer verbrennen",
+       "ref": "LEV.13.55",
+       "role": "Aussehen nicht verändert"
+      },
+      {
+       "label": "→ die Stelle herausreissen",
+       "ref": "LEV.13.56",
+       "role": "verblasst"
+      },
+      {
+       "label": "→ er ist am Ausbrechen → im Feuer verbrennen",
+       "ref": "LEV.13.57",
+       "role": "erscheint danach noch einmal"
+      },
+      {
+       "label": "→ ein zweites Mal waschen → rein",
+       "ref": "LEV.13.58",
+       "role": "beim Waschen gewichen"
+      }
+     ],
+     "visual": "switch",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27"
+ },
+ {
+  "suffix": "LEV-013",
+  "level": "chapter",
+  "target": "SUM-CH-LEV-013",
+  "reference": "LEV.13.1-LEV.13.59",
+  "children": [
+   "LEV-013-001-008",
+   "LEV-013-009-017",
+   "LEV-013-018-028",
+   "LEV-013-029-037",
+   "LEV-013-038-044",
+   "LEV-013-045-046",
+   "LEV-013-047-059"
+  ],
+  "core_de": "JHWH sagt Mose und Aaron, woran der Priester erkennen soll, ob ein Befall an der Haut, am Kopf oder an Stoff und Leder Aussatz ist, wann er für rein oder für unrein erklären soll und wie der Aussätzige leben soll.",
+  "gist_de": "Der Priester soll genau hinsehen und wenn nötig abwarten, bevor er entscheidet, was rein und was unrein ist. Wer Aussatz hat, soll allein ausserhalb des Lagers wohnen.",
+  "gsw": {
+   "gist_de": "De Prieschter söll gnau aaluege und wänn s nöötig isch abwarte, bevor er entscheidet, was rein und was unrein isch. Wär Ussatz hät, söll elei usserhalb vom Lager wohne."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "LEV.13.1-LEV.13.17",
+    "text_de": "Der Priester soll den Befall auf der Haut ansehen und nach weissem Haar, Tiefe, Ausbreitung und rohem Fleisch entscheiden; sind die Zeichen nicht klar, soll er den Betroffenen sieben Tage einschliessen.",
+    "reason_de": "Die Grundregeln, nach denen das Kapitel gebaut ist (Kriterien 1 und 2).",
+    "keywords": [
+     "tiefer zu liegen scheint als die Haut",
+     "sieben Tage lang einschliessen",
+     "rohes Fleisch"
+    ]
+   },
+   {
+    "reference": "LEV.13.18-LEV.13.44",
+    "text_de": "Dieselben Zeichen gelten bei Geschwür und Brandwunde; bei der Flechte kommt es auf das Haar an; blasse Flecken und Glatze sind rein, solange kein rötlich weisser Befall entsteht.",
+    "reason_de": "Die besonderen Fälle (Kriterium 1).",
+    "keywords": [
+     "die Narbe des Geschwürs",
+     "die Narbe der Brandwunde",
+     "Es ist eine Flechte",
+     "eine Glatze"
+    ]
+   },
+   {
+    "reference": "LEV.13.45-LEV.13.46",
+    "text_de": "Der Aussätzige soll «Unrein! Unrein!» rufen und allein ausserhalb des Lagers wohnen, solange der Befall an ihm ist.",
+    "reason_de": "Die Folge für den Menschen; daran erkennt man das Kapitel (Kriterien 1 und 4).",
+    "keywords": [
+     "Unrein! Unrein!",
+     "allein soll er wohnen"
+    ]
+   },
+   {
+    "reference": "LEV.13.47-LEV.13.59",
+    "text_de": "Befallener Stoff und befallenes Leder sollen geprüft, gewaschen und, wenn der Befall bleibt, verbrannt werden.",
+    "reason_de": "Zweites Thema: Dinge statt Menschen, mit der Unterschrift (Kriterien 1 und 3).",
+    "keywords": [
+     "Im Feuer soll es verbrannt werden",
+     "ein zweites Mal gewaschen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die einzelnen Ausgänge nach jeder Wartezeit – in den Abschnitten",
+   "Waschen der Kleider nach der Reinerklärung (13,6.34) – in den Abschnitten"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-MOSE",
+   "FIG-AARON"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "sechs Abschnitte über Menschen, einer über Dinge",
+     "range": "LEV.13.1-LEV.13.59",
+     "elements": [
+      {
+       "label": "Haar weiss, tiefer als die Haut → unrein; sonst zweimal sieben Tage abwarten: ausgebreitet → unrein, verblasst → rein",
+       "ref": "LEV.13.1-LEV.13.8",
+       "role": "Befall auf der Haut"
+      },
+      {
+       "label": "rohes Fleisch → unrein; ganz weiss → rein",
+       "ref": "LEV.13.9-LEV.13.17",
+       "role": "Weisse Schwellung und rohes Fleisch"
+      },
+      {
+       "label": "dieselben Zeichen; bleibt der Fleck an seiner Stelle → Narbe → rein",
+       "ref": "LEV.13.18-LEV.13.28",
+       "role": "Geschwür und Brandwunde"
+      },
+      {
+       "label": "gelbliches Haar → unrein; schwarzes Haar → geheilt → rein",
+       "ref": "LEV.13.29-LEV.13.37",
+       "role": "Flechte am Kopf oder am Kinn"
+      },
+      {
+       "label": "rein; rötlich weisser Befall auf der Glatze → unrein",
+       "ref": "LEV.13.38-LEV.13.44",
+       "role": "Blasse Flecken und Glatze"
+      },
+      {
+       "label": "zerrissene Kleider, «Unrein! Unrein!», allein ausserhalb des Lagers",
+       "ref": "LEV.13.45-LEV.13.46",
+       "role": "Wie der Aussätzige leben soll"
+      },
+      {
+       "label": "ausgebreitet oder unverändert → verbrennen; gewichen → zweimal gewaschen → rein",
+       "ref": "LEV.13.47-LEV.13.59",
+       "role": "Befall an Stoff und Leder"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "Erzähler",
+        "to": "Leser",
+        "refs": [
+         "LEV.13.1"
+        ]
+       },
+       {
+        "who": "FIG-GOTT",
+        "to": "Mose und Aaron",
+        "refs": [
+         "LEV.13.2-LEV.13.59"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Vorschrift und Feststellung",
+        "ref": "LEV.13.2-LEV.13.59"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "ansehen",
+        "refs": [
+         "LEV.13.3",
+         "LEV.13.5",
+         "LEV.13.10",
+         "LEV.13.20",
+         "LEV.13.25",
+         "LEV.13.30",
+         "LEV.13.36",
+         "LEV.13.39",
+         "LEV.13.43",
+         "LEV.13.50",
+         "LEV.13.55"
+        ],
+        "role": "verklammernd: Der Priester sieht an und entscheidet"
+       },
+       {
+        "word": "für rein erklären / für unrein erklären",
+        "refs": [
+         "LEV.13.3",
+         "LEV.13.6",
+         "LEV.13.13",
+         "LEV.13.15",
+         "LEV.13.23",
+         "LEV.13.30",
+         "LEV.13.37",
+         "LEV.13.44",
+         "LEV.13.59"
+        ],
+        "role": "verklammernd: das Urteil am Ende der Prüfung"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "LEV.13.2",
+        "note": "«Rein» und «unrein» sind hier ein Zustand, keine Schuld. Von einer Sünde des Betroffenen steht in diesem Kapitel nichts."
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "MRK.1.44"
+        ],
+        "note": "Jesus schickt einen geheilten Aussätzigen zum Priester."
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27"
+ }
+]

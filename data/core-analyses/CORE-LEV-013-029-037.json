@@ -1,0 +1,154 @@
+{
+ "id": "CORE-LEV-013-029-037",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "LEV.13.29-LEV.13.37",
+ "target": "TU-LEV-013-029-037",
+ "core_de": "Bei einem Befall am Kopf oder am Kinn soll der Priester auf Tiefe, Ausbreitung und Haarfarbe achten: Dünnes, gelbliches Haar zeigt die Flechte an, die Aussatz ist; breitet sie sich in zweimal sieben Tagen nicht aus oder wächst schwarzes Haar darin, soll er den Menschen für rein erklären.",
+ "gist_de": "Bei einem Befall am Kopf oder am Kinn soll der Priester auf das Haar achten: Gelbliches Haar ist ein Zeichen für Aussatz, schwarzes Haar dafür, dass die Flechte geheilt ist.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "condition",
+    "subtype": "Entscheidungsbaum mit zwei Wartezeiten",
+    "range": "LEV.13.29-LEV.13.37",
+    "elements": [
+     {
+      "label": "→ Flechte, Aussatz am Kopf oder am Kinn → für unrein erklären",
+      "ref": "LEV.13.29-LEV.13.30",
+      "role": "scheint tiefer zu liegen, dünnes gelbliches Haar"
+     },
+     {
+      "label": "→ sieben Tage einschliessen",
+      "ref": "LEV.13.31",
+      "role": "scheint nicht tiefer zu liegen, aber kein schwarzes Haar",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "Mose und Aaron",
+       "refs": [
+        "LEV.13.29-LEV.13.37"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Vorschrift und Feststellung",
+       "ref": "LEV.13.29-LEV.13.37"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Haar",
+       "refs": [
+        "LEV.13.30",
+        "LEV.13.31",
+        "LEV.13.32",
+        "LEV.13.36",
+        "LEV.13.37"
+       ],
+       "role": "verklammernd: gelbliches Haar als Zeichen für die Flechte, schwarzes für die Heilung"
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "nach der Wartezeit",
+    "range": "LEV.13.32-LEV.13.37",
+    "elements": [
+     {
+      "label": "→ rasieren, nur nicht die Flechte; noch einmal sieben Tage einschliessen",
+      "ref": "LEV.13.32-LEV.13.33",
+      "role": "nicht ausgebreitet, kein gelbliches Haar, nicht tiefer"
+     },
+     {
+      "label": "→ für rein erklären; Kleider waschen → rein",
+      "ref": "LEV.13.34",
+      "role": "auch nach weiteren sieben Tagen nicht ausgebreitet, nicht tiefer"
+     },
+     {
+      "label": "→ unrein; nach gelblichem Haar braucht der Priester nicht zu suchen",
+      "ref": "LEV.13.35-LEV.13.36",
+      "role": "breitet sich danach doch aus"
+     },
+     {
+      "label": "→ geheilt → für rein erklären",
+      "ref": "LEV.13.37",
+      "role": "gleich geblieben, schwarzes Haar gewachsen"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "LEV.13.29-LEV.13.30",
+   "text_de": "Scheint der Befall am Kopf oder am Kinn tiefer zu liegen als die Haut und ist dünnes, gelbliches Haar darin, ist es eine Flechte; der Priester soll den Betroffenen für unrein erklären.",
+   "reason_de": "Erster Zweig mit eigenem Zeichen (Kriterien 1 und 4).",
+   "keywords": [
+    "am Kopf oder am Kinn",
+    "dünnes, gelbliches Haar",
+    "Es ist eine Flechte"
+   ]
+  },
+  {
+   "reference": "LEV.13.31-LEV.13.34",
+   "text_de": "Fehlen die Zeichen, soll der Priester den Menschen zweimal sieben Tage einschliessen; dazwischen soll dieser sich rasieren, nur nicht an der Flechte. Hat sie sich nicht ausgebreitet, soll der Priester ihn für rein erklären.",
+   "reason_de": "Zweiter Zweig mit der Wartezeit (Kriterien 1 und 3).",
+   "keywords": [
+    "sieben Tage lang einschliessen",
+    "sich rasieren",
+    "nicht ausgebreitet",
+    "für rein erklären"
+   ]
+  },
+  {
+   "reference": "LEV.13.35-LEV.13.37",
+   "text_de": "Breitet sich die Flechte später doch aus, ist der Mensch unrein; ist sie gleich geblieben und schwarzes Haar darin gewachsen, ist sie geheilt.",
+   "reason_de": "Die beiden letzten Ausgänge (Kriterien 1 und 3).",
+   "keywords": [
+    "doch ausbreitet",
+    "schwarzes Haar",
+    "die Flechte geheilt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wiederholung der Zeichen in 13,32.34 – im Schema enthalten"
+ ],
+ "persons": [
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "LEV.13.29-LEV.13.37",
+   "fingerprint": "77482cfe1eb83107"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ }
+}

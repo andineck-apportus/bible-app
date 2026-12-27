@@ -1,0 +1,145 @@
+{
+ "id": "CORE-LEV-014-043-053",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "LEV.14.43-LEV.14.53",
+ "target": "TU-LEV-014-043-053",
+ "core_de": "Kommt der Befall wieder und hat er sich ausgebreitet, ist das Haus unrein, und man soll es abreissen; hat er sich nicht ausgebreitet, soll der Priester es für rein erklären, mit zwei Vögeln entsündigen und für das Haus Sühne schaffen.",
+ "gist_de": "Kommt der Befall wieder, soll das Haus abgerissen werden. Ist er geheilt, soll der Priester es für rein erklären und für das Haus Sühne schaffen.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "condition",
+    "subtype": "zwei Zweige nach dem Verputzen",
+    "range": "LEV.14.43-LEV.14.53",
+    "elements": [
+     {
+      "label": "→ bösartiger Aussatz, unrein → abreissen; Steine, Holz und Lehm vor die Stadt an einen unreinen Ort",
+      "ref": "LEV.14.43-LEV.14.45",
+      "role": "Befall kommt wieder und hat sich ausgebreitet"
+     },
+     {
+      "label": "betreten → unrein bis zum Abend; schlafen oder essen → Kleider waschen",
+      "ref": "LEV.14.46-LEV.14.47",
+      "role": "wer in das Haus geht"
+     },
+     {
+      "label": "→ für rein erklären; der Befall ist geheilt",
+      "ref": "LEV.14.48",
+      "role": "Befall hat sich nicht ausgebreitet",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "Mose und Aaron",
+       "refs": [
+        "LEV.14.43-LEV.14.53"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Vorschrift und Feststellung",
+       "ref": "LEV.14.43-LEV.14.53"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "LEV.14.4-LEV.14.7"
+       ],
+       "note": "Dieselbe Handlung mit zwei Vögeln bei der Reinigung des Menschen."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "LEV.14.49-LEV.14.53",
+       "note": "Das Haus hat keine Schuld; «entsündigen» und «Sühne» meinen hier, dass es vom Befall gereinigt wird."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "sequence",
+    "subtype": "das Haus entsündigen",
+    "range": "LEV.14.49-LEV.14.53",
+    "elements": [
+     {
+      "label": "einen Vogel in einem Gefäss aus Ton über frischem Wasser schlachten →",
+      "ref": "LEV.14.49-LEV.14.50",
+      "role": "zwei Vögel"
+     },
+     {
+      "label": "Zedernholz, Ysop, Karmesin und den lebenden Vogel in Blut und Wasser tauchen, siebenmal an das Haus spritzen →",
+      "ref": "LEV.14.51-LEV.14.52",
+      "role": "spritzen"
+     },
+     {
+      "label": "den lebenden Vogel vor der Stadt fliegen lassen → Sühne für das Haus → rein",
+      "ref": "LEV.14.53",
+      "role": "freilassen"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "LEV.14.43-LEV.14.47",
+   "text_de": "Hat sich der Befall nach dem Verputzen wieder ausgebreitet, ist es ein bösartiger Aussatz; man soll das Haus abreissen und alles vor die Stadt bringen. Wer das verschlossene Haus betritt, ist unrein bis zum Abend.",
+   "reason_de": "Erster Zweig mit seinen Folgen (Kriterien 1 und 2).",
+   "keywords": [
+    "ein bösartiger Aussatz",
+    "das Haus abreissen",
+    "unrein bis zum Abend"
+   ]
+  },
+  {
+   "reference": "LEV.14.48-LEV.14.53",
+   "text_de": "Hat er sich nicht ausgebreitet, soll der Priester das Haus für rein erklären und es mit zwei Vögeln entsündigen; den lebenden Vogel soll er fliegen lassen. So schafft er für das Haus Sühne.",
+   "reason_de": "Zweiter Zweig, gleich wie die Reinigung des Menschen (Kriterien 1 und 3).",
+   "keywords": [
+    "das Haus für rein erklären",
+    "der Befall ist geheilt",
+    "das Haus entsündigen",
+    "So schafft er für das Haus Sühne"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Aufzählung der Mittel ein zweites Mal (14,52) – Wiederholung"
+ ],
+ "persons": [
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "LEV.14.43-LEV.14.53",
+   "fingerprint": "d327573501e7bd6d"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ }
+}

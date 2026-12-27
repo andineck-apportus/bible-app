@@ -1,0 +1,168 @@
+{
+ "id": "CORE-LEV-013-047-059",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "LEV.13.47-LEV.13.59",
+ "target": "TU-LEV-013-047-059",
+ "core_de": "Auch bei einem Befall an Stoff oder Leder soll der Priester sieben Tage warten: Hat sich der Befall ausgebreitet, soll er das Stück verbrennen; sonst soll es gewaschen werden, und erst wenn der Befall gewichen ist und es ein zweites Mal gewaschen wurde, ist es rein.",
+ "gist_de": "Auch Stoff und Leder können befallen sein. Bleibt der Befall, soll das Stück verbrannt werden; weicht er beim Waschen, ist es nach dem zweiten Waschen rein.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "condition",
+    "subtype": "Entscheidungsbaum mit Waschen und zwei Wartezeiten",
+    "range": "LEV.13.47-LEV.13.59",
+    "elements": [
+     {
+      "label": "an Kleidungsstück, Kett- oder Schussfäden aus Wolle oder Leinen, Leder: grünlich oder rötlich → dem Priester zeigen → sieben Tage einschliessen",
+      "ref": "LEV.13.47-LEV.13.50",
+      "role": "Fall"
+     },
+     {
+      "label": "→ bösartiger Aussatz, unrein → im Feuer verbrennen",
+      "ref": "LEV.13.51-LEV.13.52",
+      "role": "ausgebreitet"
+     },
+     {
+      "label": "→ waschen lassen, noch einmal sieben Tage einschliessen",
+      "ref": "LEV.13.53-LEV.13.54",
+      "role": "nicht ausgebreitet",
+      "child": "s2"
+     },
+     {
+      "label": "Weisung für den Befall an Stoff und Leder",
+      "ref": "LEV.13.59",
+      "role": "Unterschrift"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "Mose und Aaron",
+       "refs": [
+        "LEV.13.47-LEV.13.59"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Vorschrift und Feststellung",
+       "ref": "LEV.13.47-LEV.13.59"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Das ist die Weisung für …",
+       "refs": [
+        "LEV.13.59",
+        "LEV.14.32",
+        "LEV.14.54",
+        "LEV.14.57"
+       ],
+       "role": "gliedernd: Unterschrift"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "LEV.13.47",
+       "note": "Was mit «Aussatz» an Stoff und Leder gemeint ist, sagt der Text nicht; vielleicht Schimmel."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "nach dem Waschen",
+    "range": "LEV.13.55-LEV.13.58",
+    "elements": [
+     {
+      "label": "→ unrein, auch wenn nicht ausgebreitet → im Feuer verbrennen",
+      "ref": "LEV.13.55",
+      "role": "Aussehen nicht verändert"
+     },
+     {
+      "label": "→ die Stelle herausreissen",
+      "ref": "LEV.13.56",
+      "role": "verblasst"
+     },
+     {
+      "label": "→ er ist am Ausbrechen → im Feuer verbrennen",
+      "ref": "LEV.13.57",
+      "role": "erscheint danach noch einmal"
+     },
+     {
+      "label": "→ ein zweites Mal waschen → rein",
+      "ref": "LEV.13.58",
+      "role": "beim Waschen gewichen"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "LEV.13.47-LEV.13.52",
+   "text_de": "Ist an Wolle, Leinen oder Leder ein grünlicher oder rötlicher Befall, soll der Priester das Stück sieben Tage einschliessen; hat sich der Befall ausgebreitet, ist es ein bösartiger Aussatz, und er soll es verbrennen.",
+   "reason_de": "Der Fall und der erste Ausgang (Kriterien 1 und 2).",
+   "keywords": [
+    "grünlich oder rötlich",
+    "sieben Tage lang einschliessen",
+    "ein bösartiger Aussatz",
+    "Im Feuer soll es verbrannt werden"
+   ]
+  },
+  {
+   "reference": "LEV.13.53-LEV.13.58",
+   "text_de": "Hat er sich nicht ausgebreitet, soll man das Stück waschen und noch einmal sieben Tage einschliessen. Sieht der Befall gleich aus, soll es verbrannt werden; ist er verblasst, soll der Priester die Stelle herausreissen; ist er gewichen, soll man es ein zweites Mal waschen, und es ist rein.",
+   "reason_de": "Der zweite Zweig mit allen Ausgängen (Kriterien 1 und 3).",
+   "keywords": [
+    "noch einmal sieben Tage einschliessen",
+    "sein Aussehen nicht verändert",
+    "herausreissen",
+    "ein zweites Mal gewaschen"
+   ]
+  },
+  {
+   "reference": "LEV.13.59",
+   "text_de": "Das ist die Weisung für den Befall an Wolle, Leinen, Fäden und Leder.",
+   "reason_de": "Unterschrift, die den Teil über die Stoffe abschliesst (Kriterium 2).",
+   "keywords": [
+    "Das ist die Weisung für den Befall von Aussatz"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die wiederholte Aufzählung «Kleidungsstück, Kettfäden, Schussfäden, Gegenstand aus Leder» (13,48–59) – einmal genannt"
+ ],
+ "persons": [
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "LEV.13.47-LEV.13.59",
+   "fingerprint": "62dd6e9b24892bb0"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ }
+}

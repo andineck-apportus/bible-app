@@ -1,0 +1,185 @@
+{
+ "id": "CORE-LEV-013-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "LEV.13.1-LEV.13.8",
+ "target": "TU-LEV-013-001-008",
+ "core_de": "Wer eine auffällige Stelle auf der Haut hat, soll zum Priester gebracht werden; dieser soll ihn für unrein erklären, wenn das Haar weiss geworden ist und der Befall tiefer zu liegen scheint als die Haut, und sonst nach sieben und nochmals sieben Tagen prüfen, ob sich der Befall ausgebreitet hat.",
+ "gist_de": "Der Priester soll eine auffällige Stelle auf der Haut ansehen und entscheiden, ob der Mensch rein oder unrein ist. Sind die Zeichen für Aussatz nicht da, soll er abwarten und wieder hinsehen.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "condition",
+    "subtype": "Entscheidungsbaum mit Wartezeit",
+    "range": "LEV.13.1-LEV.13.8",
+    "elements": [
+     {
+      "label": "Schwellung, Ausschlag oder heller Fleck → zu Aaron oder einem seiner Söhne, den Priestern, bringen",
+      "ref": "LEV.13.2",
+      "role": "Fall"
+     },
+     {
+      "label": "→ Befall von Aussatz → für unrein erklären",
+      "ref": "LEV.13.3",
+      "role": "Haar weiss geworden, scheint tiefer zu liegen als die Haut"
+     },
+     {
+      "label": "→ sieben Tage einschliessen",
+      "ref": "LEV.13.4",
+      "role": "heller Fleck weiss, Haar nicht weiss geworden, nicht tiefer",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "LEV.13.1"
+       ]
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "Mose und Aaron",
+       "refs": [
+        "LEV.13.2-LEV.13.8"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Vorschrift und Feststellung",
+       "ref": "LEV.13.2-LEV.13.8"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "ansehen",
+       "refs": [
+        "LEV.13.3",
+        "LEV.13.5",
+        "LEV.13.6",
+        "LEV.13.8"
+       ],
+       "role": "verklammernd: Der Priester sieht an und entscheidet; so im ganzen Kapitel"
+      },
+      {
+       "word": "ausbreiten",
+       "refs": [
+        "LEV.13.5",
+        "LEV.13.6",
+        "LEV.13.7",
+        "LEV.13.8"
+       ],
+       "role": "verklammernd: das Zeichen, an dem die Entscheidung nach der Wartezeit hängt"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "LEV.13.3",
+       "note": "Welche Krankheit gemeint ist, sagt der Text nicht. «Aussatz» bezeichnet hier verschiedene Veränderungen, später auch an Stoff und an Häusern."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "DEU.24.8"
+       ],
+       "note": "Beim Befall von Aussatz soll Israel tun, was die Priester lehren."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "nach der Wartezeit",
+    "range": "LEV.13.5-LEV.13.8",
+    "elements": [
+     {
+      "label": "→ noch einmal sieben Tage einschliessen",
+      "ref": "LEV.13.5",
+      "role": "gleich geblieben, nicht ausgebreitet"
+     },
+     {
+      "label": "→ für rein erklären; es ist ein Ausschlag; Kleider waschen → rein",
+      "ref": "LEV.13.6",
+      "role": "nach weiteren sieben Tagen verblasst, nicht ausgebreitet"
+     },
+     {
+      "label": "→ dem Priester noch einmal zeigen → für unrein erklären; es ist Aussatz",
+      "ref": "LEV.13.7-LEV.13.8",
+      "role": "breitet sich danach doch aus"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "LEV.13.1-LEV.13.3",
+   "text_de": "Wer auf der Haut eine Schwellung, einen Ausschlag oder einen hellen Fleck hat, soll zum Priester gebracht werden; ist das Haar weiss geworden und scheint der Befall tiefer zu liegen als die Haut, soll der Priester ihn für unrein erklären.",
+   "reason_de": "Der Fall und die Zeichen, nach denen entschieden wird (Kriterien 1 und 2).",
+   "keywords": [
+    "eine Schwellung oder einen Ausschlag oder einen hellen Fleck",
+    "tiefer zu liegen scheint als die Haut",
+    "für unrein erklären"
+   ]
+  },
+  {
+   "reference": "LEV.13.4-LEV.13.6",
+   "text_de": "Fehlen diese Zeichen, soll der Priester ihn sieben Tage einschliessen, wieder ansehen und noch einmal sieben Tage einschliessen; ist der Befall dann verblasst und hat er sich nicht ausgebreitet, soll er ihn für rein erklären.",
+   "reason_de": "Der zweite Zweig mit der Wartezeit (Kriterien 1 und 3).",
+   "keywords": [
+    "sieben Tage lang einschliessen",
+    "noch einmal sieben Tage einschliessen",
+    "verblasst",
+    "für rein erklären"
+   ]
+  },
+  {
+   "reference": "LEV.13.7-LEV.13.8",
+   "text_de": "Breitet sich der Ausschlag danach doch aus, ist es Aussatz, und der Priester soll den Betroffenen für unrein erklären.",
+   "reason_de": "Der dritte Ausgang (Kriterium 1).",
+   "keywords": [
+    "doch ausbreitet",
+    "Es ist Aussatz"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wiederholung «auf der Haut seines Körpers» (13,2–4) – Formel"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-AARON"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "LEV.13.1-LEV.13.8",
+   "fingerprint": "f53c67d2b6e0f688"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ }
+}
