@@ -93,7 +93,7 @@ festgehalten; Übersetzungen der Felder als `localization` wie bei Zusammenfassu
 |---|---|
 | `structure` | Strukturanalyse: Baumuster (`pattern`, auch mehrere), ihre Glieder (`elements`: Bezeichnung, Stelle, Verbindungen wie «→», Gegenpaar, Kinder) und die gewählte Darstellung (`visual`) |
 | `core_de` | Kernaussage in einem Satz: was will diese Einheit sagen? |
-| `gist_de` | die Kernaussage für Leser («Verstehen»), auch in Züritüütsch (`gsw.gist_de`): ein Satz, ausnahmsweise zwei, höchstens 45 Wörter; keine Nacherzählung |
+| `gist_de` | die Kernaussage für Leser («Verstehen»), auch in Züritüütsch (`gsw.gist_de`): in der Regel ein Satz, höchstens 45 Wörter (geprüft); keine Nacherzählung |
 | `purpose_de` | nur Buch und höher: wozu das Buch bzw. die Gruppe geschrieben ist (Zweck, Adressaten) |
 | `moments` | die tragenden Momente (Umfang je Ebene unten), je mit Bibelstelle, einem Satz, Begründung der Wahl und Schlüsselwörtern wörtlich aus der Übersetzung (der Erkennungsmoment `recognition_de` gehörte zu den früheren Bildern und entfällt bei neuen Einheiten) |
 | `omitted_de` | was bewusst wegfällt, mit Grund |
