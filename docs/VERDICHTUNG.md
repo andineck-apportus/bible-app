@@ -121,6 +121,7 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
   deren Antwort der Text selbst voraussetzt («Wisst ihr nicht, dass …»), darf als Aussage stehen; auf Kapitelebene ist das die Regel.
 - Anrede in Briefen: «ihr» wird zu den Empfängern («die Glaubenden in Rom», «die Gemeinde»); «wir» bleibt «wir», wo der Text offenlässt,
   wer gemeint ist; «ich» wird zum Namen, ausser der Abschnitt lebt von der Ich-Form ([[ROM.7.7-ROM.7.25]]), dann steht «in der Ich-Form» dabei.
+  Das gilt auch für `gist_de` und die Momente: «die Glaubenden sollen …», keine Befehlsform mit «ihr».
 - Der Lesetext gilt: Kernaussage und Zusammenfassung enthalten keinen Wortlaut einer nicht gewählten Lesart (gegen `lesarten[].to_text`
   prüfen). Eine offene oder unvollständige Frage des Textes ([[ROM.9.22]]) bleibt auch in Kernaussage und Momenten eine Frage.
 - Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung. Grusslisten nennen im Abschnitt alle Namen in Gruppen,

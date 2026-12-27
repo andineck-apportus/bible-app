@@ -1,0 +1,230 @@
+{
+ "id": "CORE-ROM-015-022-033",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.15.22-ROM.15.33",
+ "target": "TU-ROM-015-022-033",
+ "core_de": "Paulus reist jetzt mit der Sammlung für die Armen unter den Heiligen nach Jerusalem und will danach über Rom nach Spanien weiterreisen; er bittet die Glaubenden, gemeinsam mit ihm in den Gebeten zu kämpfen.",
+ "gist_de": "Paulus reist mit einer Sammlung nach Jerusalem, will danach über Rom nach Spanien und bittet um Gebet.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "form",
+    "subtype": "Reisepläne und Bitte um Gebet am Ende des Briefs",
+    "form_type": "letter",
+    "range": "ROM.15.22-ROM.15.33",
+    "elements": [
+     {
+      "label": "Darum bisher oft gehindert; jetzt kein Raum mehr in diesen Gegenden und Sehnsucht seit etlichen Jahren",
+      "ref": "ROM.15.22-ROM.15.24",
+      "role": "Wunsch"
+     },
+     {
+      "label": "Der Weg: Jerusalem – Rom – Spanien",
+      "ref": "ROM.15.24-ROM.15.29",
+      "role": "Reiseplan",
+      "child": "s2"
+     },
+     {
+      "label": "Bitte: Kämpft gemeinsam mit mir in den Gebeten für mich zu Gott",
+      "ref": "ROM.15.30-ROM.15.32",
+      "role": "Bitte um Gebet",
+      "child": "s4"
+     },
+     {
+      "label": "Der Gott des Friedens sei mit euch allen! Amen.",
+      "ref": "ROM.15.33",
+      "role": "Friedenswunsch"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Plan",
+       "ref": "ROM.15.24-ROM.15.29",
+       "note": "Rom und Spanien sind Pläne; der Brief berichtet die Reise nicht."
+      },
+      {
+       "kind": "Segenswunsch",
+       "ref": "ROM.15.33"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "route",
+    "subtype": "geplanter Weg",
+    "range": "ROM.15.24-ROM.15.29",
+    "elements": [
+     {
+      "label": "Jerusalem: den Heiligen dienen und die Sammlung übergeben",
+      "ref": "ROM.15.25-ROM.15.28",
+      "role": "jetzt",
+      "child": "s3"
+     },
+     {
+      "label": "eure Stadt (Rom): auf der Durchreise, mit der Fülle des Segens von Christus; von dort weitergeleitet werden",
+      "ref": "ROM.15.24-ROM.15.29",
+      "role": "danach"
+     },
+     {
+      "label": "Spanien: Ziel der Reise",
+      "ref": "ROM.15.24-ROM.15.28",
+      "role": "Ziel"
+     }
+    ],
+    "visual": "map",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "cause",
+    "subtype": "Warum die Heiden den Heiligen in Jerusalem helfen",
+    "range": "ROM.15.26-ROM.15.27",
+    "elements": [
+     {
+      "label": "Die Heiden haben an ihren geistlichen Gütern Anteil bekommen",
+      "ref": "ROM.15.27",
+      "role": "Grund"
+     },
+     {
+      "label": "Also sind sie auch verpflichtet, ihnen mit den leiblichen Gütern zu dienen",
+      "ref": "ROM.15.27",
+      "role": "Folge"
+     },
+     {
+      "label": "Makedonien und Achaja haben gern beschlossen, für die Armen unter den Heiligen in Jerusalem zu sammeln",
+      "ref": "ROM.15.26-ROM.15.27",
+      "role": "Tat"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "series",
+    "subtype": "wofür sie beten sollen",
+    "range": "ROM.15.31-ROM.15.32",
+    "elements": [
+     {
+      "label": "dass Paulus vor den Ungehorsamen in Judäa gerettet wird",
+      "ref": "ROM.15.31",
+      "role": "Anliegen 1"
+     },
+     {
+      "label": "dass sein Dienst für Jerusalem den Heiligen willkommen ist",
+      "ref": "ROM.15.31",
+      "role": "Anliegen 2"
+     },
+     {
+      "label": "dass er nach Gottes Willen voll Freude zu ihnen kommt und sich mit ihnen erholen kann",
+      "ref": "ROM.15.32",
+      "role": "Ziel"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Bitte",
+       "ref": "ROM.15.31-ROM.15.32"
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.15.22-ROM.15.24",
+   "text_de": "Bisher gehindert, sehnt sich Paulus seit etlichen Jahren danach, nach Rom zu kommen; er hofft, sie auf der Durchreise nach Spanien zu sehen.",
+   "reason_de": "Anfang (Kriterium 3): Wunsch und Ziel.",
+   "keywords": [
+    "so oft daran gehindert worden",
+    "euch auf der Durchreise zu sehen"
+   ]
+  },
+  {
+   "reference": "ROM.15.25-ROM.15.29",
+   "text_de": "Jetzt reist er nach Jerusalem, um den Heiligen die Sammlung aus Makedonien und Achaja zu bringen; danach wird er über Rom nach Spanien weiterreisen.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); Reiseweg (Kriterium 4).",
+   "keywords": [
+    "Jetzt aber reise ich nach Jerusalem",
+    "eine Sammlung durchzuführen für die Armen",
+    "nach Spanien weiterreisen"
+   ]
+  },
+  {
+   "reference": "ROM.15.30-ROM.15.33",
+   "text_de": "Er bittet, mit ihm in den Gebeten zu kämpfen, damit er in Judäa gerettet wird und sein Dienst willkommen ist.",
+   "reason_de": "Bitte und Ausgang (Kriterium 3).",
+   "keywords": [
+    "Kämpft gemeinsam mit mir in den Gebeten",
+    "vor den Ungehorsamen in Judäa gerettet werde"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob Paulus Spanien erreicht hat – der Brief nennt nur den Plan",
+  "Lesarten zu 15,24 und 15,29 – beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GLAUBENDE",
+  "FIG-GOTT",
+  "FIG-JESUS"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.15.22-ROM.15.33",
+   "fingerprint": "2d665ec1bd64e7a5"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Hindernis, Sehnsucht, Reiseweg, Begründung der Sammlung, Bitte und Friedenswunsch vollständig; Rom und Spanien bleiben Pläne.",
+  "changes_de": [
+   "core_de: «für diese Reise» gestrichen; die Bitte nennt Rettung in Judäa und Aufnahme des Dienstes (15,30–31)."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Paulus reist jetzt mit der Sammlung für die Armen unter den Heiligen nach Jerusalem und will danach über Rom nach Spanien weiterreisen; er bittet die Glaubenden, für diese Reise mit ihm im Gebet zu kämpfen."
+   }
+  }
+ ]
+}

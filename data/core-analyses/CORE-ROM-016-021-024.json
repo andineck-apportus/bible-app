@@ -1,0 +1,137 @@
+{
+ "id": "CORE-ROM-016-021-024",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.16.21-ROM.16.24",
+ "target": "TU-ROM-016-021-024",
+ "core_de": "Es grüssen Timotheus, der Mitarbeiter des Paulus, seine Verwandten Luzius, Jason und Sosipater, Tertius, der den Brief geschrieben hat, sein Gastgeber Gaius, Erastus, der Verwalter der Stadt, und Quartus.",
+ "gist_de": "Timotheus, Tertius, der Schreiber des Briefs, Gaius und andere lassen grüssen.",
+ "mode": "list",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "register",
+    "subtype": "Grüsse von denen, die bei Paulus sind",
+    "range": "ROM.16.21-ROM.16.24",
+    "elements": [
+     {
+      "label": "Timotheus, Mitarbeiter des Paulus",
+      "ref": "ROM.16.21",
+      "role": "Gruss"
+     },
+     {
+      "label": "Luzius, Jason und Sosipater, Verwandte des Paulus",
+      "ref": "ROM.16.21",
+      "role": "Gruss"
+     },
+     {
+      "label": "Tertius, der Schreiber dieses Briefs",
+      "ref": "ROM.16.22",
+      "role": "Gruss in der Ich-Form"
+     },
+     {
+      "label": "Gaius, Gastgeber des Paulus und der ganzen Gemeinde",
+      "ref": "ROM.16.23",
+      "role": "Gruss"
+     },
+     {
+      "label": "Erastus, der Verwalter der Stadt, und der Bruder Quartus",
+      "ref": "ROM.16.23",
+      "role": "Gruss"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      },
+      {
+       "who": "Tertius",
+       "to": "FIG-GRUPPE-GLAUBENDE",
+       "ref": "ROM.16.22",
+       "note": "Der Schreiber spricht selbst."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "ROM.16.24",
+       "note": "Der Segenswunsch steht im Lesetext in ⟦ ⟧ als spätere Ergänzung; verdichtet wird ohne ihn."
+      }
+     ]
+    },
+    "visual": "network",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.16.21",
+   "text_de": "Timotheus, der Mitarbeiter des Paulus, und seine Verwandten Luzius, Jason und Sosipater grüssen.",
+   "reason_de": "Anfang (Kriterium 3).",
+   "keywords": [
+    "Timotheus, mein Mitarbeiter",
+    "Luzius, Jason und Sosipater"
+   ]
+  },
+  {
+   "reference": "ROM.16.22-ROM.16.23",
+   "text_de": "Tertius, der Schreiber dieses Briefs, grüsst selbst; dazu Gaius, Erastus und Quartus.",
+   "reason_de": "Erkennungsmoment: Der Schreiber meldet sich (Kriterium 4).",
+   "keywords": [
+    "Ich, Tertius, der Schreiber dieses Briefs",
+    "Gaius, mein Gastgeber",
+    "Erastus, der Verwalter der Stadt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Segenswunsch 16,24 – steht im Lesetext in ⟦ ⟧ als spätere Ergänzung, verdichtet wird ohne ihn; fast gleich steht er in 16,20"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GLAUBENDE",
+  "FIG-TIMOTHEUS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.16.21-ROM.16.24",
+   "fingerprint": "ed82307787f1e848"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle acht Namen mit dem, was der Text von ihnen sagt; 16,24 steht in ⟦ ⟧ und nur in text_forms und omitted_de.",
+  "changes_de": [
+   "core_de: «weitere Mitarbeiter» gestrichen; Mitarbeiter heisst nur Timotheus (16,21).",
+   "Titel 16,21–24: «Die Mitarbeiter des Paulus lassen grüssen» → «Timotheus, Tertius und andere lassen grüssen» (gleicher Grund)."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Es grüssen Timotheus und weitere Mitarbeiter und Verwandte des Paulus, Tertius, der den Brief geschrieben hat, sein Gastgeber Gaius, Erastus, der Verwalter der Stadt, und Quartus."
+   }
+  }
+ ]
+}

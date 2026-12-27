@@ -1,0 +1,292 @@
+{
+ "id": "CORE-ROM-016-001-016",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.16.1-ROM.16.16",
+ "target": "TU-ROM-016-001-016",
+ "core_de": "Paulus empfiehlt die Diakonin Phöbe, die für viele eine Förderin geworden ist, und lässt viele mit Namen grüssen, zuerst Priska und Aquila; alle sollen einander mit einem heiligen Kuss grüssen.",
+ "gist_de": "Paulus empfiehlt Phöbe, Diakonin der Gemeinde in Kenchreä, und lässt viele mit Namen grüssen.",
+ "mode": "list",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "register",
+    "subtype": "Empfehlung und Grussliste",
+    "range": "ROM.16.1-ROM.16.16",
+    "elements": [
+     {
+      "label": "Empfehlung: Phöbe, Schwester, Diakonin der Gemeinde in Kenchreä; aufnehmen und ihr beistehen, denn sie ist für viele eine Förderin geworden, auch für Paulus",
+      "ref": "ROM.16.1-ROM.16.2",
+      "role": "Empfehlung"
+     },
+     {
+      "label": "Priska und Aquila, Mitarbeiter in Christus Jesus, riskierten für sein Leben ihren Hals; ihnen danken er und alle Gemeinden der Heiden; dazu die Gemeinde in ihrem Haus",
+      "ref": "ROM.16.3-ROM.16.5",
+      "role": "erste Grüsse"
+     },
+     {
+      "label": "Weitere Grüsse mit Namen",
+      "ref": "ROM.16.5-ROM.16.13",
+      "role": "Einzelne",
+      "child": "s2"
+     },
+     {
+      "label": "Zwei Gruppen mit denen, die bei ihnen sind",
+      "ref": "ROM.16.14-ROM.16.15",
+      "role": "Gruppen",
+      "child": "s3"
+     },
+     {
+      "label": "Einander mit einem heiligen Kuss grüssen; es grüssen alle Gemeinden Christi",
+      "ref": "ROM.16.16",
+      "role": "Schluss"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Grüsst",
+       "refs": [
+        "ROM.16.3",
+        "ROM.16.5",
+        "ROM.16.6",
+        "ROM.16.7",
+        "ROM.16.8",
+        "ROM.16.9",
+        "ROM.16.10",
+        "ROM.16.11",
+        "ROM.16.12",
+        "ROM.16.13",
+        "ROM.16.14",
+        "ROM.16.15",
+        "ROM.16.16"
+       ],
+       "role": "gliedernd: leitet jeden Gruss ein"
+      },
+      {
+       "word": "im Herrn, in Christus",
+       "refs": [
+        "ROM.16.2",
+        "ROM.16.3",
+        "ROM.16.7",
+        "ROM.16.8",
+        "ROM.16.9",
+        "ROM.16.10",
+        "ROM.16.11",
+        "ROM.16.12",
+        "ROM.16.13"
+       ],
+       "role": "verbindet die Genannten"
+      }
+     ]
+    },
+    "visual": "network",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "register",
+    "subtype": "einzelne Namen mit dem, was Paulus von ihnen sagt",
+    "range": "ROM.16.5-ROM.16.13",
+    "elements": [
+     {
+      "label": "Epänetus, geliebt, Erstlingsgabe der Provinz Asia für Christus",
+      "ref": "ROM.16.5",
+      "role": "Gruss"
+     },
+     {
+      "label": "Maria, die sich sehr für euch abgemüht hat",
+      "ref": "ROM.16.6",
+      "role": "Gruss"
+     },
+     {
+      "label": "Andronikus und Junia, Verwandte und Mitgefangene, angesehen unter den Aposteln, schon vor Paulus in Christus",
+      "ref": "ROM.16.7",
+      "role": "Gruss"
+     },
+     {
+      "label": "Ampliatus, im Herrn geliebt",
+      "ref": "ROM.16.8",
+      "role": "Gruss"
+     },
+     {
+      "label": "Urbanus, Mitarbeiter in Christus, und der geliebte Stachys",
+      "ref": "ROM.16.9",
+      "role": "Gruss"
+     },
+     {
+      "label": "Apelles, der sich in Christus bewährt hat; die aus dem Haus des Aristobul",
+      "ref": "ROM.16.10",
+      "role": "Gruss"
+     },
+     {
+      "label": "Herodion, Verwandter des Paulus; die aus dem Haus des Narzissus, die im Herrn sind",
+      "ref": "ROM.16.11",
+      "role": "Gruss"
+     },
+     {
+      "label": "Tryphäna und Tryphosa, die sich im Herrn abmühen; die geliebte Persis, die sich sehr abgemüht hat",
+      "ref": "ROM.16.12",
+      "role": "Gruss"
+     },
+     {
+      "label": "Rufus, der Auserwählte im Herrn, und seine Mutter, die auch die des Paulus ist",
+      "ref": "ROM.16.13",
+      "role": "Gruss"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "ROM.16.7",
+       "note": "Umstritten ist, ob Andronikus und Junia selbst zu den Aposteln gehören oder bei ihnen angesehen sind; der Entscheid steht beim Vers."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "register",
+    "subtype": "zwei Gruppen",
+    "range": "ROM.16.14-ROM.16.15",
+    "elements": [
+     {
+      "label": "Asynkritus, Phlegon, Hermes, Patrobas, Hermas und die Brüder und Schwestern bei ihnen",
+      "ref": "ROM.16.14",
+      "role": "Gruppe 1"
+     },
+     {
+      "label": "Philologus und Julia, Nereus und seine Schwester, Olympas und alle Heiligen bei ihnen",
+      "ref": "ROM.16.15",
+      "role": "Gruppe 2"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.16.1-ROM.16.2",
+   "text_de": "Paulus empfiehlt die Schwester Phöbe, Diakonin der Gemeinde in Kenchreä: Die Glaubenden in Rom sollen sie aufnehmen und ihr beistehen, denn sie ist für viele eine Förderin geworden.",
+   "reason_de": "Anfang (Kriterium 3); Erkennungsmoment (Kriterium 4).",
+   "keywords": [
+    "unsere Schwester Phöbe",
+    "Diakonin der Gemeinde in Kenchreä",
+    "eine Förderin geworden"
+   ]
+  },
+  {
+   "reference": "ROM.16.3-ROM.16.5",
+   "text_de": "Zuerst grüsst er Priska und Aquila, die für sein Leben ihren eigenen Hals riskiert haben, und die Gemeinde in ihrem Haus.",
+   "reason_de": "Erste und ausführlichste Grüsse (Kriterium 2).",
+   "keywords": [
+    "Priska und Aquila",
+    "ihren eigenen Hals riskiert",
+    "die Gemeinde in ihrem Haus"
+   ]
+  },
+  {
+   "reference": "ROM.16.5-ROM.16.16",
+   "text_de": "Es folgen viele Namen, darunter Andronikus und Junia, Rufus und seine Mutter; alle sollen einander mit einem heiligen Kuss grüssen.",
+   "reason_de": "Liste, die den Abschnitt trägt (Kriterium 1), und Ausgang (Kriterium 3).",
+   "keywords": [
+    "Andronikus und Junia",
+    "Rufus, den Auserwählten im Herrn",
+    "Grüsst einander mit einem heiligen Kuss"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Welche Aufgabe eine Diakonin damals hatte (16,1) – sagt der Text nicht, im Entscheid beim Vers",
+  "Ob Andronikus und Junia selbst Apostel sind (16,7) – umstritten, im Entscheid beim Vers",
+  "Lesart «Junias» (16,7) – beim Vers",
+  "Lesarten zu 16,5 und 16,6 – beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GLAUBENDE",
+  "FIG-JESUS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.16.1-ROM.16.16",
+   "fingerprint": "1da4433a86f28581"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle Namen von 16,1–15 mit der Liste des Textes verglichen, keiner fehlt; Junia als Frau, Phöbe als Diakonin und Förderin; ob Andronikus und Junia Apostel sind, bleibt offen.",
+  "changes_de": [
+   "Zusammenfassung und Moment 1: «man» bzw. «sie» → «die Glaubenden in Rom».",
+   "Zusammenfassung: Persis hat sich «sehr abgemüht» (16,12, Vergangenheit), getrennt von Tryphäna und Tryphosa."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "ROM.16.1-ROM.16.2",
+      "text_de": "Paulus empfiehlt die Schwester Phöbe, Diakonin der Gemeinde in Kenchreä: Sie sollen sie aufnehmen und ihr beistehen, denn sie ist für viele eine Förderin geworden.",
+      "reason_de": "Anfang (Kriterium 3); Erkennungsmoment (Kriterium 4).",
+      "keywords": [
+       "unsere Schwester Phöbe",
+       "Diakonin der Gemeinde in Kenchreä",
+       "eine Förderin geworden"
+      ]
+     },
+     {
+      "reference": "ROM.16.3-ROM.16.5",
+      "text_de": "Zuerst grüsst er Priska und Aquila, die für sein Leben ihren eigenen Hals riskiert haben, und die Gemeinde in ihrem Haus.",
+      "reason_de": "Erste und ausführlichste Grüsse (Kriterium 2).",
+      "keywords": [
+       "Priska und Aquila",
+       "ihren eigenen Hals riskiert",
+       "die Gemeinde in ihrem Haus"
+      ]
+     },
+     {
+      "reference": "ROM.16.5-ROM.16.16",
+      "text_de": "Es folgen viele Namen, darunter Andronikus und Junia, Rufus und seine Mutter; alle sollen einander mit einem heiligen Kuss grüssen.",
+      "reason_de": "Liste, die den Abschnitt trägt (Kriterium 1), und Ausgang (Kriterium 3).",
+      "keywords": [
+       "Andronikus und Junia",
+       "Rufus, den Auserwählten im Herrn",
+       "Grüsst einander mit einem heiligen Kuss"
+      ]
+     }
+    ],
+    "gist_de": "Paulus empfiehlt Phöbe, die Diakonin von Kenchreä, und lässt viele mit Namen grüssen."
+   }
+  }
+ ]
+}
