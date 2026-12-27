@@ -127,6 +127,16 @@ def pfade():
     return L
 
 
+def klassen():
+    """Die Wege haben eigene Klassennamen. Ein Name, den auch seite.js oder welt.js benutzt, hat schon einmal den Stammbaum zerstört (.lk: Lücke und Lukas)."""
+    css = re.sub(r"/\*.*?\*/", "", (QUELLE / "stil.css").read_text(encoding="utf-8").split("Wege in den Text (wege.js)")[1].split("*/", 1)[1], flags=re.S)
+    eigene = {m.group(1) for k in re.findall(r"([^{}]+)\{", css) for x in re.split(r",(?![^(]*\))", k) for m in [re.match(r"^\.([\w-]+)$", x.strip())] if m}
+    andere = "".join((QUELLE / f).read_text(encoding="utf-8") for f in ("seite.js", "welt.js"))
+    fremd = {w for a in re.findall(r"class=\\?[\"']([^\"']*)", andere) for w in re.findall(r"[\w-]+", a)} | {"mt", "lk"}
+    assert len(eigene) > 60 and not eigene & fremd, f"Klassennamen doppelt vergeben: {sorted(eigene & fremd)}"
+
+
+klassen()
 daten = {"v": versionen, "pfade": pfade(), "zahl": zaehlung(), "nav": d["nav"], "sums": d["sums"], "sections": d["sections"], "videos": lies("app/lesefluss/videos.json"),
          "bp": {k: v for k, v in lies("app/lesefluss/bibleproject.json").items() if k != "source"}}
 seite = (QUELLE / "template.html").read_text(encoding="utf-8")

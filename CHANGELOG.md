@@ -2,6 +2,14 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.9 — 2026-12-27 — Leuchtende Farben (Versuch)
+
+- Frischere Farben auf kühlem Grund. Wege, Themen, Auswahl und Lösungen haben einen leuchtenden Rahmen statt einer dunkel getönten Fläche: [docs/FARBEN.md](docs/FARBEN.md).
+- Markierungen sind eine Linie unter dem Text; in den Einstellungen auch als Rahmen oder Fläche.
+- Reihenfolge verfehlt: Die Lösung hat eine eigene Überschrift und zeigt, welchen Platz man selbst gewählt hat.
+- Behoben: In den Aufgaben konnte dieselbe Antwort zweimal stehen, wenn sich ein Satz im Text wiederholt (Lukas 14,18–19).
+- Behoben: zu schmale Lukas-Spur im Stammbaum. Der Klassenname der Lücke in den Wegen traf auch den Stammbaum, «Alle Handschriften», die Lesarten und «Damals». Der Bau lehnt solche Doppelnamen jetzt ab.
+
 ## v1.8 — 2026-12-27 — Wege in den Text (Prototyp)
 
 - Neu: fünf Wege zu jedem Abschnitt: Still werden, Entdecken, Verstehen, Mitnehmen, Zusammen. Am Schluss führt jeder Weg zu anderen Wegen an derselben Stelle.

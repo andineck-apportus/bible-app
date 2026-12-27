@@ -40,6 +40,7 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
    Grundausgabe ganz (z. B. [[MRK.7.16]]), steht im Text «[–]», und der Vers sagt, welche Ausgaben ihn haben.
 8. **Stifte:** acht Farben mit eigenem Namen, fünf davon zu Beginn aktiv. Markiert werden ganze Verse (Verszahl antippen) oder einzelne Worte
    (Text auswählen). Breit stehen die Stifte direkt an der gewählten Stelle, schmal unten beim Daumen. Derselbe Stift nochmals nimmt die Farbe weg. Notizen stehen rechts anstelle des Aufbaus.
+   Markiert wird mit einer Linie; Rahmen oder Fläche sind wählbar ([FARBEN.md](FARBEN.md)).
 
 9. **Reiter im Kontext:** Aufbau (Lesen) bzw. Urtext (Vers) · Damals · Verweise · Verstehen · Notizen, immer in dieser Folge.
    Hat ein Reiter an der Stelle keinen Inhalt, ist er ausgegraut statt leer.
@@ -110,7 +111,7 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     beginnen (die bisherigen Stellen behalten ihre Bedeutung und wechseln auf eine freie Farbe) oder nur umbenennen. Zwei Farben
     heissen nie gleich. Beim Einlesen einer Datei sucht jede Farbe ihre Bedeutung, damit nichts vermischt wird.
 40. **Die Karte hat einen Massstab** (runder Wert, gerechnet für die Mitte des Ausschnitts). Dunkel: Land dunkel, Wasser heller.
-41. **Was gewählt ist, sieht man auf den ersten Blick:** kräftige Farbe, Ring und Namensschild; alles andere tritt zurück.
+41. **Was gewählt ist, sieht man auf den ersten Blick:** ein leuchtender Rahmen, auf der Karte kräftige Farbe, Ring und Namensschild; alles andere tritt zurück.
 42. **Gebiete gehören zu einer Zeit** (`#/orte/gebiet/<zeit>[/<nr>]`, `app/lesefluss/welt/gebiete.txt`): zwölf Stämme, David und Salomo, zwei
     Reiche, Juda allein, Zeit Jesu. Bei Reisen und Büchern dieser Zeit erscheinen sie von selbst, ein Tipp blendet sie aus. Die Grenzen
     sind grob und eckig, weil man genaue nicht kennt. Der Bau prüft, dass die Orte aus Josua 13–19 im richtigen Stamm liegen.
@@ -118,7 +119,8 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 44. **Quellen in vier Fächern:** verwenden wir, könnten wir verwenden, nur mit Erlaubnis, geschützt; dazu filtern nach Art. Bei «nur mit
     Erlaubnis» stehen die Anfragen nach Nutzen mit Entwurf zum Kopieren (aus [ANFRAGEN.md](ANFRAGEN.md)). Die App sendet nichts.
 45. **Keine Rahmen ohne Bedeutung.** Hebt sich eine Fläche schon durch ihre Farbe vom Grund ab, bekommt sie keinen Rahmen, hell wie dunkel.
-    Linien bleiben, wo sie etwas sagen: Verbindungen im Stammbaum, Auswahl, Ungewisses.
+    Linien bleiben, wo sie etwas sagen: Verbindungen im Stammbaum, Auswahl, Ungewisses. Versuch seit 2026-12-27: Farbe mit Bedeutung (Weg,
+    Thema, Lösung) steht als Leuchtrahmen statt als getönte Fläche ([FARBEN.md](FARBEN.md)).
 46. **Beim Warten blättert eine Bibel** in den Farben der Ebenen (`ladeBuch()`). Der Text dazu ist nur für Bildschirmleser. Wer weniger
     Bewegung eingestellt hat, sieht das Buch ruhig.
 47. **Vor jedem Namen steht ♂ oder ♀,** überall gleich (`mw()`). Gott, der Heilige Geist, Gabriel und Satan haben kein Zeichen.
@@ -163,6 +165,8 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 61. **Kein Druck.** Keine Punkte, Serien oder Mahnungen. Was die Startseite vorschlägt, lässt sich weglassen, ändern und löschen.
 62. **Ein Hauptknopf auf der Startseite.** Dunkel ist nur der wichtigste nächste Schritt, alles andere ist zurückhaltender.
 63. **Farbe eines Weges steht nie allein.** Zeichen und Name sind immer dabei.
+64. **Die Lösung steht dort, wo die Aufgabe stand,** mit eigener Überschrift und dem, was man selbst gewählt hat. Die Rückmeldung unten
+    verweist nur darauf und endet nie mit einem Doppelpunkt ins Leere.
 
 ## Inhalte zu Menschen, Orten und Zeit
 
