@@ -141,6 +141,9 @@ def check_gist(u, errs):
     sid, g = u["suffix"], (u.get("gsw") or {}).get("gist_de")
     if g and not u.get("gist_de"):
         errs.append(f"{sid}: gsw.gist_de ohne gist_de")
+    for lang, txt in (("de", u.get("gist_de") or ""), ("gsw", g or "")):   # Kernaussage, keine Nacherzählung (docs/VERDICHTUNG.md)
+        if len(re.findall(r"[.!?]»?(?:\s|$)", txt)) > 2 or len(txt.split()) > 45:
+            errs.append(f"{sid}: gist_de ({lang}) ist zu lang: ein Satz, ausnahmsweise zwei, höchstens 45 Wörter")
     for lang, txt in (("de", u.get("gist_de")), ("gsw", g)):
         if txt:
             for _, q, kind in zitate.check({"gist_de": txt}, lang, layers(), u["reference"]):
