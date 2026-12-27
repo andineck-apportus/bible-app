@@ -319,6 +319,12 @@ def bauzeit(O):
     """app/lesefluss/welt/bauzeit.txt: was an einem Ort wann stand, mit schematischem Plan."""
     out = []
     zahl = lambda t: [float(x) for x in t.split(",")]
+
+    def punkteliste(t):
+        if t.startswith("ring:"):
+            x, y, r, n = zahl(t[5:])
+            return [[round(x + r * math.sin(2 * math.pi * i / n), 2), round(y - r * math.cos(2 * math.pi * i / n), 2)] for i in range(int(n))]
+        return [zahl(p) for p in t.split(" ")]
     for z in (ROOT / "app/lesefluss/welt/bauzeit.txt").read_text(encoding="utf-8").splitlines():
         if not z or z[0] == "#":
             continue
@@ -333,17 +339,24 @@ def bauzeit(O):
                 I.append(L[int(nr or 0)])
             assert art in ("geo", "ellen")
             out.append({"id": k, "n": n, "o": I, "geo": int(art == "geo"), "box": zahl(box), "t": t, "u": u, "f": {}, "s": []})
+        elif z[0] == "=":
+            assert not out[-1]["s"] and f[0] in ("titel", "kurz", "bild", "mass", "richtung", "neu", "neben", "leihen"), z
+            if f[0] == "leihen":
+                von, _, L = f[1].partition(":")
+                out[-1]["f"].update({k: next(b for b in out if b["id"] == von)["f"][k] for k in L.split(",")})
+            else:
+                out[-1][f[0]] = float(f[1]) if f[0] in ("bild", "mass", "neben") else f[1]
         elif z[0] == "%":
             k, n, art, punkte, lage = f
-            assert k not in out[-1]["f"] and art in ("stadt", "heilig", "hof", "wasser", "tal", "mauer", "punkt", "bau"), z
-            out[-1]["f"][k] = [n, art, [zahl(p) for p in punkte.split(" ")], zahl(lage)]
+            assert k not in out[-1]["f"] and art in ("punkte", "weg", "fluss", "stadt", "heilig", "hof", "wasser", "tal", "mauer", "punkt", "bau"), z
+            out[-1]["f"][k] = [n, art, punkteliste(punkte), zahl(lage)]
         else:
             assert z[0] == "!", z
-            jahr, n, refs, t, formen, box = f
-            F = [re.fullmatch(r"([x+?]*)(\w+)", x).groups() for x in formen.split(",")]
+            jahr, n, refs, t, formen, box, *ohne = f
+            F = [re.fullmatch(r"([x+?-]*)(\w+)", x).groups() for x in formen.split(",")]
             assert all(x in out[-1]["f"] for _, x in F), f"bauzeit.txt: {n}: {F}"
             assert all(re.fullmatch(r"[1-9A-Z]{3}\.\d+\.\d+", r) for r in refs.split(",") if r), z
-            out[-1]["s"].append({"j": jahr, "n": n, "r": [r for r in refs.split(",") if r], "t": t, "f": F, "box": zahl(box) if box else None})
+            out[-1]["s"].append({"j": jahr, "n": n, "r": [r for r in refs.split(",") if r], "t": t, "f": F, "box": zahl(box) if box else None, **({"m0": 1} if ohne == ["0"] else {})})
     for b in out:
         benutzt = {x for s in b["s"] for _, x in s["f"]}
         assert benutzt == set(b["f"]), f"bauzeit.txt: {b['id']}: nie gezeigt {set(b['f']) - benutzt}"
