@@ -28,6 +28,8 @@ Die frühere App und alle eigenen Bilder liegen seit 2026-12-26 im [Archiv](arch
 | [docs/FARBEN.md](docs/FARBEN.md) | Farben der App: Studien, Regeln, Prüfungen |
 | [docs/ZUGAENGE.md](docs/ZUGAENGE.md) | Fünf Wege in den Text: Überlegungen, Regeln, offene Fragen (Prototyp) |
 | [docs/PROZESSE.md](docs/PROZESSE.md) | Wie wir arbeiten: jeder Ablauf mit allen Fassungen |
+| [docs/UEBERSETZEN.md](docs/UEBERSETZEN.md) | «Weiter übersetzen»: Aufträge, Grenzen, Ablauf, Grundentscheide |
+| [docs/ENGLISCH.md](docs/ENGLISCH.md) | Englisch, vorgemerkt: was zu entscheiden und zu tun ist |
 | [docs/VERSBESTAND.md](docs/VERSBESTAND.md) | Welche Verse im Lesetext stehen und wie Abweichungen gekennzeichnet sind |
 | [docs/VERSIONIERUNG.md](docs/VERSIONIERUNG.md) | Fassungen der Übersetzung, Zitieren, Archiv, Bedienung |
 | [docs/QUELLEN-NACHTRAGEN.md](docs/QUELLEN-NACHTRAGEN.md) | Was zu tun ist, wenn eine Quelle nach der Übersetzung dazukommt |

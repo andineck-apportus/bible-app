@@ -2,6 +2,13 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.21 — 2026-12-27 — Mehr Übersetzungssitzungen nebeneinander
+
+- **Leitbegriffe über die Bücher hinweg** ([UEBERSETZEN.md](docs/UEBERSETZEN.md)): gemeinsame Wiedergaben für das Alte und das Neue Testament, damit gleichzeitig entstehende Bücher dieselben Wörter verwenden (redaktioneller Vorschlag, fachlich nicht geprüft).
+- **Bis zu acht Sitzungen auf Wunsch;** der zweite Teil eines geteilten Buchs folgt erst nach dem ersten.
+- **Alle Prüfungen mit einem Befehl:** `python3 scripts/auftrag.py pruefungen`, je Rechner immer nur eine Sitzung zugleich.
+- **Englisch vorgemerkt** ([ENGLISCH.md](docs/ENGLISCH.md)).
+
 ## v1.20 — 2026-12-27 — Weiter übersetzen mit Standardaufträgen
 
 - **«Weiter übersetzen» ist festgelegt** ([UEBERSETZEN.md](docs/UEBERSETZEN.md)): Grenzen je Sitzung und je Bearbeiter, Ablauf in vier Stufen, Regeln für das Arbeiten nebeneinander und die Grundentscheide, die für alle Bücher gelten.

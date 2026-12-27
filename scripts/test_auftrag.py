@@ -50,6 +50,9 @@ for kap in range(1, 5):
         assert not fehler and text == alt and paare(zu) == paare(ali), (kap, lang, fehler[:3])
 
 
+# 4b. Ist ein Teil eines Buchs reserviert, wird der andere nicht vergeben
+assert not any(b == "GEN" for k in auftrag.auftraege("at", {("GEN", 1)}) for b, _ in k)
+
 # 5. Fehler werden gesammelt gemeldet: fehlender Vers, nicht zugeordnetes Wort, ß, unbeurteilte strittige Stelle, falscher Abschnitt, Tippfehler im Feldnamen
 def meldungen(k, de):
     with tempfile.TemporaryDirectory() as t:
