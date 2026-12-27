@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """Ordnet an Variantenstellen zu, welche Handschrift bzw. Ausgabe welche Lesart hat (automatische Kollation).
 
-Aufruf: python3 scripts/collate_witnesses.py MRK.3.20-MRK.3.35
+Aufruf: python3 scripts/collate_witnesses.py MRK.3.20-MRK.3.35 [weitere Bereiche …]
 
 Eingaben (alle aus data/):
 - Variantenstellen im Bereich (variant) mit Lesarten und base_tokens
 - SBLGNT-Wörter (token_set) als Gerüst
-- Transkriptionen (witness_transcription) der Handschriften und Ausgaben, Format MES (CNTR)
+- Transkriptionen (witness_transcription) der Handschriften und Ausgaben zum selben Buch, Format MES (CNTR)
 
 Verfahren (METHOD-AUTO-COLLATION-V1):
 1. Für jede Lesart wird der Vers so gebildet, als stünde die Lesart im SBLGNT-Text.
@@ -22,13 +22,17 @@ Verfahren (METHOD-AUTO-COLLATION-V1):
    Unterscheiden sich Lesarten nur in der Schreibweise (z. B. διαρπάσει/διαρπάσῃ), entscheidet die genaue
    Schreibung; bei Handschriften ist das unsicher, weil Schreiber gleich klingende Laute verwechselten.
 5. Ist die Stelle beschädigt oder ergänzt (^, %, ~, +), wird das vermerkt.
+6. Fehlt der ganze Vers («-», in der Quelle «verse absent»), gilt die Lesart, die ihn auslässt; gibt es keine solche, heisst das
+   Ergebnis «absent». «lacuna» bleibt den Versen vorbehalten, die in der Handschrift nicht erhalten sind.
 
 Ergebnis: data/witness-readings/WREAD-CNTR-<BEREICH>.json (status imported_unreviewed). Kein Ergebnis
 ist eine Prüfung am Faksimile.
 """
 import datetime
 import difflib
+import functools
 import json
+import os
 import pathlib
 import re
 import sys
@@ -37,11 +41,14 @@ import unicodedata
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import refs  # noqa: E402
+from nt_books import TAGS as BOOKTAG  # noqa: E402
+from versification import GRENZEN_CNTR  # noqa: E402
 
 D = ROOT / "data"
 THRESHOLD, MARGIN, K, CORE = 0.72, 0.012, 3, 0.85
 
 
+@functools.lru_cache(maxsize=None)
 def load_all(folder):
     return {r["id"]: r for r in (json.loads(p.read_text(encoding="utf-8")) for p in sorted((D / folder).rglob("*.json")))}
 
@@ -106,8 +113,6 @@ def layers(mes):
     return out
 
 
-BOOKTAG = {"MAT": "TAG-MATTHEW", "MRK": "TAG-MARK", "LUK": "TAG-LUKE", "PHP": "TAG-PHILIPPIANS", "TIT": "TAG-TITUS",
-           "1JN": "TAG-JOHANNINE", "2JN": "TAG-JOHANNINE", "3JN": "TAG-JOHANNINE", "JHN": "TAG-JOHN"}
 
 
 def reading_words(text, base_words):
@@ -145,8 +150,8 @@ def best_window(cand, wit):
     return best
 
 
-def main():
-    scope = refs.canonical(sys.argv[1])
+def main(stelle):
+    scope = refs.canonical(stelle)
     a, _, z = scope.partition("-")
     book, ch, v0 = a.split("."); v1 = z.split(".")[2] if z else v0
     ch, v0, v1 = int(ch), int(v0), int(v1)
@@ -157,7 +162,7 @@ def main():
     variants = [v for v in load_all("variants").values()
                 if v.get("reference", "").startswith(f"{book}.{ch}.") and v.get("base_tokens")
                 and v0 <= int(v["reference"].split(".")[2].split("-")[0]) <= v1]
-    texts = [t for t in load_all("witness-texts").values() if t["type"] == "witness_transcription"]
+    texts = [t for t in load_all("witness-texts").values() if t["type"] == "witness_transcription" and t["id"].endswith("-" + book)]
     entries, checks = [], []
     unanchored = []
     for v in sorted(variants, key=lambda x: x["id"]):
@@ -165,6 +170,10 @@ def main():
         # Stelle über mehrere Verse desselben Kapitels (z. B. MAT.16.2-MAT.16.3): Verse aneinanderhängen
         r0, _, r1 = ref.partition("-")
         vrefs = [r0] if not r1 else [f"{book}.{ch}.{n}" for n in range(int(r0.split(".")[2]), int(r1.split(".")[2]) + 1)]
+        # Stelle an einer Versgrenze, die der CNTR anders zieht: beide Verse zusammen vergleichen
+        for vor, nach in GRENZEN_CNTR.items():
+            if {vor, nach} & set(vrefs):
+                vrefs = sorted({vor, nach, *vrefs}, key=lambda r_: int(r_.split(".")[2]))
         vt = [t for r_ in vrefs for t in by_verse[r_]]
         words = [strip(t["word"]) for t in vt]
         idx = [i for i, t in enumerate(vt) if t["id"] in v["base_tokens"]]
@@ -185,14 +194,19 @@ def main():
             src = t.get("witness") or t.get("edition")
             parts_ = [t["verses"].get(r_) for r_ in vrefs]
             mes = None if all(x is None for x in parts_) else " ".join(x for x in parts_ if x and x.strip() != "-")
+            if mes == "":   # alle vorhandenen Verse der Stelle fehlen in diesem Zeugen
+                ohne = next((rid for rid, c in cands.items() if not c), None)
+                entries.append({"variant": v["id"], "source": src, "hand": "first", "result": ohne or "absent",
+                                "note_de": "Der ganze Vers fehlt in dieser " + ("Ausgabe." if t.get("edition") else "Handschrift.")})
+                continue
             if t.get("edition"):
                 ls = {"first": [(w, strip(w)) for w in re.sub(r"[/\\|]", "", mes or "").split() if strip(w)]} if mes else {}
             else:
                 ls = layers(mes)
             if not ls:
                 same_ch = any(k.startswith(f"{book}.{ch}.") and t["verses"][k].strip() != "-" for k in t["verses"])
-                if not same_ch or src.startswith("WIT-TM-"):
-                    continue  # Zeuge enthält dieses Kapitel gar nicht bzw. Amulett mit Auszug
+                if not same_ch or src.startswith(("WIT-TM-", "WIT-CNTR-")):
+                    continue  # Zeuge enthält dieses Kapitel gar nicht bzw. Amulett oder Einzeltext mit Auszug
                 entries.append({"variant": v["id"], "source": src, "hand": "first", "result": "lacuna",
                                 "note_de": "Vers in dieser Handschrift nicht erhalten."})
                 continue
@@ -246,13 +260,27 @@ def main():
            "based_on": sorted({t["id"] for t in texts}), "created_at": today,
            "hands_de": {"first": "Erstschrift bzw. Ausgabentext", "corr": "korrigierter Text (Korrektur des Schreibers oder späterer Hände)"},
            "results_de": {"R…": "Lesart der Variantenstelle", "other": "liest anders als alle erfassten Lesarten",
-                          "unclear": "keine eindeutige Zuordnung möglich", "lacuna": "Stelle nicht erhalten"},
+                          "unclear": "keine eindeutige Zuordnung möglich", "absent": "der ganze Vers fehlt in diesem Zeugen",
+                          "lacuna": "Stelle nicht erhalten"},
            "entries": entries}
     if unanchored:
         rec["not_collated"] = {"variants": unanchored,
                                "reason_de": "Lesart mit Auslassung «…» lässt sich im Grundtext nicht verankern"}
     out = D / "witness-readings" / f"{sid}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
+    if out.exists():   # erneuter Lauf: Unverändertes bleibt, sonst Änderung mit Datum und Grund festhalten
+        alt = json.loads(out.read_text(encoding="utf-8"))
+        if all(alt.get(k) == rec.get(k) for k in ("based_on", "entries", "not_collated")):
+            print(f"PASS: unverändert {out.relative_to(ROOT)}")
+            return
+        key = lambda e: (e["variant"], e["source"], e["hand"])  # noqa: E731
+        vorher, neu = ({key(e): e["result"] for e in d["entries"]} for d in (alt, rec))
+        rec["created_at"] = alt["created_at"]
+        rec["revision_log"] = alt.get("revision_log", []) + [{
+            "date": today, "reason_de": os.environ.get("BIBLE_REVISION_REASON") or sys.exit("ERROR: BIBLE_REVISION_REASON fehlt (Grund der Änderung)"),
+            "change_de": "Nur die Liste der verglichenen Texte nachgeführt; Zuordnungen unverändert." if alt["entries"] == rec["entries"] else
+                         f"{len(neu.keys() - vorher.keys())} Zuordnungen neu, {sum(neu.get(k, r) != r for k, r in vorher.items())} geändert, "
+                         f"{len(vorher.keys() - neu.keys())} entfallen; frühere Fassung in der Git-Geschichte."}]
     out.write_text(json.dumps(rec, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     ok = sum(1 for _, _, exp, res in checks if res in exp)
     bad = [(vid, ed, exp, res) for vid, ed, exp, res in checks if res not in exp]
@@ -262,4 +290,6 @@ def main():
     print(f"PASS: {len(entries)} Zuordnungen für {len(variants)} Variantenstellen -> {out.relative_to(ROOT)}")
 
 
-main()
+if __name__ == "__main__":
+    for stelle in sys.argv[1:]:
+        main(stelle)

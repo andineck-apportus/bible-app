@@ -222,10 +222,18 @@ for (ch, v) in sorted(set(entries) | set(by_verse)):
         records.append(rec)
 
 out_dir.mkdir(parents=True, exist_ok=True)
-for old in out_dir.glob("VAR-SBLGNTAPP-*.json"):
-    old.unlink()
+TOOL = "scripts/import_sblgnt_apparatus.py"
+vorhanden = {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in out_dir.glob("VAR-SBLGNTAPP-*.json")}
+for rid in vorhanden.keys() - {rec["id"] for rec in records}:
+    if vorhanden[rid]["import"]["tool"] == TOOL:
+        (out_dir / f"{rid}.json").unlink()
 for rec in records:
+    alt = vorhanden.get(rec["id"])
+    # von Hand ergänzte Stellen (anderes Werkzeug) und Unverändertes bleiben, wie sie sind
+    if alt and (alt["import"]["tool"] != TOOL or {**alt, "import": 0} == {**rec, "import": 0}):
+        continue
     (out_dir / f"{rec['id']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+unmapped = [u for u in unmapped if u["entry"] not in {re.sub(r"^\d+(?:[–-]\d+)?\s+", "", v["apparatus_entry"]) for v in vorhanden.values()}]
 report = ROOT / "reports" / f"sblgntapp-{code}-nicht-zugeordnet.json"
 report.write_text(json.dumps({"book": code, "source_sha256": source_sha, "imported": len(records),
                               "not_imported": len(unmapped), "entries": unmapped},
