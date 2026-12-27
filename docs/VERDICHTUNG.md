@@ -85,7 +85,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    in der indirekten Rede umgesetzt. Ist offen, wen «wir» einschliesst, wird das nicht enger gefasst als im Text;
    am sichersten steht die Stelle wörtlich ([[ACT.10.47]]). «Sie» und «ihnen» nur, wenn eine einzige Gruppe gemeint sein kann.
    Vorwürfe, Urteile und Deutungen einer redenden Person bleiben als ihre Rede erkennbar, auch in Kernaussage und Kurzsatz
-   («Stephanus sagt: …», «er wirft ihnen vor, …»), nicht als Feststellung des Erzählers. Stellt eine Figur ein Ereignis anders
+   («Stephanus sagt: …», «er wirft ihnen vor, …»), nicht als Feststellung des Erzählers. Vor einem Vorwurf
+   in direkter Rede stehen die Sprechenden («mit dem Vorwurf der Herren: …»). Stellt eine Figur ein Ereignis anders
    dar als der Erzähler (Brief des Lysias [[ACT.23.27]]), wird das der Figur zugeschrieben und in der Struktur vermerkt
    (`stance`, `crossref` «Parallelfassung»).
 11. **Berichte in der Wir-Form** (2026-12-28, Apostelgeschichte 16; 20–21; 27–28). Sagt der Erzähler «wir», steht in der
