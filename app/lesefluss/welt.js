@@ -275,7 +275,7 @@ function spielUm(){if(!spielbar(cur))return;if(SP.an){spielHalt();return;}SP.an=
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&SP.an)spielHalt();});
 function karteReise(id,st,sofort){$('.og').classList.add('lauf');const R2=reise(id),neu=K.r!==R2;opKopf(esc(R2.n),st?`Station ${st} von ${R2.s.length}`:`${R2.s.length} Stationen`);if(neu||sofort)opAuf(true);K.r=R2;K.b='';K.sel=-1;K.st1=Math.min(R2.s.length,Math.max(0,st||0));const o=welt().o,P=R2.s.map(s=>o.orte[s[0]]);
   if(neu||!K.st1){const X=P.map(p=>p[1]),Y=P.map(p=>p[2]),a=Math.min(...X),b=Math.max(...X),c=Math.min(...Y),d=Math.max(...Y),r=Math.max(.2,(b-a)*.13,(d-c)*.1),q=r+(seite()[1]-(K.zu||0)<430?(d-c)*.25:0);karteAuf(a-r,d+q,b+r,c-q,sofort);}   // auf einer niedrigen Karte Platz für die Knöpfe oben und unten
-  else{const [x,y]=kx(R2.s[K.st1-1][0]),[W,H0]=seite(),H=H0-(K.zu||0),h=K.w*H/W,rd=Math.max(.13,62/H);if(x<K.x+K.w*.12||x>K.x+K.w*.88||y<K.y+h*rd||y>K.y+h*(1-rd))karteFlug(x,y,K.w);else karteZeig();}
+  else{const [x,y]=kx(R2.s[K.st1-1][0]),[W,H0]=seite(),H=H0-(K.zu||0),h=K.w*H/W,rd=Math.max(.13,62/H);if(x<K.x+K.w*.12||x>K.x+K.w*.88||y<K.y+h*rd||y>K.y+h*(1-rd))karteFlug(x,y,K.w);else{K.flug=(K.flug||0)+1;karteZeig();}}   // ein noch laufender Flug zur vorigen Station hört auf, sonst trägt er diese aus dem Bild
   const e=$('#ortkarte'),n=K.st1,L=$('.rlauf',e),url=i=>`#/orte/reise/${id}${i?'/'+i:''}`;
   if(L&&L.dataset.r===id){laufHin(n,sofort);return;}
   // Die Liste wird einmal gezeichnet; beim Weitergehen gleitet sie, die aktuelle Station steht immer an derselben Stelle.
@@ -340,7 +340,7 @@ function karteSprachen(id,n,sofort,war){const z=sprachZeit(id),neu=!war||war.z!=
   const nahR=z.r.filter(r=>r.km<=100),R3=nahR.length>2?nahR:z.r,sicht=()=>{const [W,H]=seite(),o=welt().o,h=K.w*(H-(K.zu||0))/W,a=(x.m[0]-o.lon0)*o.kx,b=(o.la1-x.m[1])*o.s;return a>K.x&&a<K.x+K.w&&b>K.y&&b<K.y+h;};
   const fern=x&&(neu||sofort?!R3.includes(x):!sicht());
   if(neu||sofort||fern){const o=(fern?[x]:R3).map(r=>{const y=r.km/111,k=y/Math.cos(r.m[1]*Math.PI/180);return [r.m[0]-k*.8,r.m[1]+y*.8,r.m[0]+k*.8,r.m[1]-y*.8];});karteAuf(Math.min(...o.map(q=>q[0])),Math.max(...o.map(q=>q[1])),Math.max(...o.map(q=>q[2])),Math.min(...o.map(q=>q[3])),sofort);}
-  else karteZeig();
+  else{K.flug=(K.flug||0)+1;karteZeig();}
   const zeile=r=>`<span class="sprs">${r.s.map(([k,R3])=>`<span>${sprachPunkt(k)} <small>${R3.map(y=>SPROLLE[y]).join(', ')}</small></span>`).join('')}</span>`,da=[...new Set([...z.r.flatMap(r=>r.s.map(s=>s[0])),...z.h.flatMap(h=>h.s)])];
   e.scrollTop=0;e.innerHTML=`<nav class="gzt" aria-label="Zeit">${welt().sp.z.map(y=>`<a href="#/orte/sprachen/${y.id}"${y===z?' aria-current="true"':''}>${esc(y.k)}</a>`).join('')}</nav>`+
     (x?`<div class="rs"><small>${esc(z.n)}</small><h3>${esc(x.n)}</h3>${zeile(x)}<p>${rich(x.t)}</p></div>`:`<h2>${esc(z.n)}</h2><p class="satz ot">${rich(z.t)}</p>`)+
