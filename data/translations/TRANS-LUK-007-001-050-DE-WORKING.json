@@ -121,7 +121,7 @@
   "translation_notes": [
     "KI-Entwurf ohne fachliche Prüfung.",
     "KI-Gegenlesung am 2026-10-26 durch eine getrennte KI-Instanz (Claude), die die Übersetzung nicht geschrieben hat: jeder Vers (Hochdeutsch und Züritüütsch) gegen den SBLGNT, Wortzuordnung in Stichproben, Abschnittstitel und Zusammenfassungen, Lesarten-Angaben gegen data/witness-readings und data/witness-texts. Korrekturen stehen im revision_log. Grenzen: keine fachliche (exegetische) und keine muttersprachliche Prüfung; Handschriften nur über die CNTR-Transkriptionen.",
-    "Die Zuordnung von Handschriften zu Lesarten beruht auf maschineller Kollation (METHOD-AUTO-COLLATION-V1, Datensätze WREAD-CNTR-LUK-005-001-039 bis WREAD-CNTR-LUK-008-001-056) bzw. auf den CNTR-Transkriptionen (Sekundärtranskription, nicht am Faksimile geprüft), nicht auf eigener Prüfung der Handschriften. Wo die Zuordnung offensichtlich fehlgeht (Abkürzungen der Gottes- und Jesusnamen, andere Wortfolge), ist das bei der Alternative vermerkt.",
+    "Die Zuordnung von Handschriften zu Lesarten beruht auf maschineller Kollation (METHOD-AUTO-COLLATION-V1, Datensätze WREAD-CNTR-LUK-005-001-039 bis WREAD-CNTR-LUK-008-001-056) bzw. auf den CNTR-Transkriptionen (Sekundärtranskription, nicht am Faksimile geprüft), nicht auf eigener Prüfung der Handschriften. Wo Zuordnung und Wortlaut auseinandergehen, gilt der Wortlaut.",
     "Lukanische Erzählformeln bleiben sichtbar: Ἐγένετο (δέ) «es geschah» am Abschnittsbeginn, ἰδού in der Erzählung «siehe», in direkter Rede «sieh, seht». Ἐπιστάτα ist «Meister», διδάσκαλε «Lehrer». σῴζω ist durchgehend «retten», auch wo es um Heilung geht.",
     "ὅτι vor direkter Rede und λέγων/λέγοντες, wo der Doppelpunkt die Rede einleitet, sind nicht eigens übersetzt. Zeitformen sind beibehalten, auch das seltene historische Präsens ([[LUK.7.40]], [[LUK.8.49]]).",
     "[[LUK.7.29]]–[[LUK.7.30]] stehen im SBLGNT in runden Klammern; die Übersetzung übernimmt sie (siehe Entscheidung).",
@@ -458,7 +458,7 @@
       },
       "origin": [
         "In den Handschriften stehen beide Wörter als Abkürzungen (ΚΝ bzw. ΙΝ), die leicht verwechselt werden; «der Herr» als Bezeichnung Jesu durch den Erzähler ist typisch lukanisch (vgl. [[LUK.7.13]]).",
-        "Nach den CNTR-Transkriptionen haben 03 und 𝔓75 (beschädigt, ergänzt) die Abkürzung für «Herrn», 01, 02 und 032 die für «Jesus»; 05 formuliert den Satz anders, 04 ist hier nicht erhalten. Die automatische Zuordnung erkennt die Abkürzungen nicht und führt alle Handschriften unter «liest anders»."
+        "Nach den CNTR-Transkriptionen haben 03 und 𝔓75 (beschädigt, ergänzt) die Abkürzung für «Herrn», 01, 02 und 032 die für «Jesus»; 05 formuliert den Satz anders, 04 ist hier nicht erhalten."
       ]
     },
     {
@@ -498,6 +498,16 @@
   ],
   "alternatives_note_de": "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. KI-Entwurf (Claude) vom 2026-10-26 auf Wunsch von Andi Neck; keine fachliche Prüfung erfolgt.",
   "alternatives_origin_note": "Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden.",
+  "version": {
+    "date": "2026-12-27",
+    "process": null,
+    "sources": [
+      "SRC-SBLGNT-2010",
+      "SRC-SBLGNT-APPARATUS",
+      "SRC-CNTR-TRANSCRIPTIONS"
+    ],
+    "change_de": "Handschriftenangaben zu anderen Lesarten nach den Abschriften berichtigt; Lesetext unverändert"
+  },
   "revision_log": [
     {
       "date": "2026-10-26",
@@ -511,12 +521,5 @@
       "date": "2026-10-26",
       "change_de": "Vereinheitlichung Lukas 2026-10-26"
     }
-  ],
-  "version": {
-    "date": "2026-11-21",
-    "process": null,
-    "sources": null,
-    "change_de": "Züritüütsch statt Züridüütsch (Name der Mundart, tüütsch mit t); Regelwerk docs/ZUERITUEUETSCH.md",
-    "commit": "52434c9c11937a946c697f8e9f04c20e8a77d25f"
-  }
+  ]
 }

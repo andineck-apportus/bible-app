@@ -143,7 +143,7 @@ Sie fassen zusammen, wie die zwölf ersten Bücher übersetzt sind. Abweichen da
 | συνείδησις · ἐπιθυμία · ὑπομονή · θλῖψις | Gewissen / Gwüsse · Begierde / Glüscht · Ausdauer / Usduur · Bedrängnis |
 | μυστήριον · θηρίον · ἀρνίον | Geheimnis / Gheimnis · Tier · Lamm |
 
-**Handschriften in Hinweisen.** Die Hinweise zu einer Lesart nennen, was in den Abschriften steht («Nach den CNTR-Transkriptionen lesen …»), nicht, was das Werkzeug zuordnen konnte. Sagt die maschinelle Zuordnung etwas anderes als die Abschrift, gilt die Abschrift; der Fehler im Werkzeug wird gemeldet und für alle Bücher behoben.
+**Handschriften in Hinweisen.** Die Hinweise zu einer Lesart nennen, was in den Abschriften steht («Nach den CNTR-Transkriptionen lesen …»), nicht, was das Werkzeug zuordnen konnte. Sagt die maschinelle Zuordnung etwas anderes als die Abschrift, gilt die Abschrift; der Fehler im Werkzeug wird gemeldet und für alle Bücher behoben. In einer beschädigten Handschrift zählt nur, was erhalten ist: Wörter, die die Herausgeber ergänzt haben (`~`, `+`), und fehlende Buchstaben (`^`) sind kein Zeugnis. Fehlt gerade das Entscheidende, steht die Handschrift nicht in der Aufzählung, sondern wird eigens genannt («In 𝔓45 ist der entscheidende Wortlaut nur ergänzt.»).
 
 **Bekannte Abweichungen im Bestand.** Das Arbeitsblatt zeigt, wie Wörter bisher wiedergegeben sind, auch wo der Bestand diesen Regeln noch nicht folgt. Es gilt die Regel:
 - «heiliger Geist» trotz Artikel in [[JHN.14.26]], [[MAT.12.32]], [[MAT.28.19]]; «Geschwister» in Philipper, 1. und 3. Johannes; «Brüder» in [[MAT.23.8]] und [[JHN.21.23]].
