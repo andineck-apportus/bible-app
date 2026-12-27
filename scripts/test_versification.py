@@ -167,6 +167,14 @@ for a, b in zip(folge, folge[1:]):
         if any(x[-k:] == t[:k] and x[-k - 1:-k] == s[-1:] or y[:k] == s[-k:] and x[-1:] == s[-k - 1:-k] for k in range(1, 12)):
             grenzen[a] = b
 assert grenzen == V.GRENZEN_CNTR, grenzen
+# Abgekürzte heilige Namen zählen als ganzes Wort (1 Petr 5,2: κατὰ =θν steht in 01, 02 und 𝔓72, nicht in 03); Mehrdeutiges bleibt offen
+assert [K.wort(w) for w in ("=θ^ν%", "=ισ", "~=πνσ", "=ανοσ", "=πνικον", "=σ⳨ον", "$ιβ", "θν", "ϗ")] == \
+    ["θεον", "ιησουσ", "πνευματοσ", "ανθρωποσ", "πνευματικον", "σταυρον", "δωδεκα", "θν", "και"]
+assert [K.moeglich(*x) for x in (("=θν", ["θεον"]), ("=πρ", ["πατερ"]), ("=πρ", ["λογοσ"]), ("$γ", ["τριτη"]), ("$γ", ["ουσ", "ωνομασεν"]))] == \
+    [False, True, False, True, False]
+petrus = {e["source"].removeprefix("WIT-GA-"): e["result"] for e in K.main("1PE.5.2", schreiben=False)["entries"]
+          if e["variant"].endswith("1PE-005-002-02") and e["hand"] == "first"}
+assert [petrus.get(z) for z in ("01", "02", "P72", "03")] == ["R1", "R1", "R1", "R2"], petrus
 print(f"PASS: {verse} Verse der CNTR-Texte liegen beim richtigen Vers des SBLGNT")
 print("PASS: Versifikation hebräisch -> KJV (Joel, Psalmüberschrift, Num 25/26, Jes 63/64, Neh 7,68; Stellen ohne Text)")
 print("PASS: Zählung der alten Übersetzungen (Septuaginta, Vulgata, Peschitta, Koptisch): bekannte Stellen, Ziele, Psalmen")
