@@ -51,6 +51,10 @@ FILES = {
                       "ab8eaaeb68e17a1dcfa34e1e9350358f22f03bc2a97244d848750ad81044bc8e"),
     "TAGNT Act-Rev": ("TAGNT Act-Rev - Translators Amalgamated Greek NT - STEPBible.org CC-BY.txt",
                       "524e32375361e6d3fa2f7ef00b87605fdc4317a762f395651a05fdc31ad031b7"),
+    "TAHOT Gen-Deu": ("TAHOT Gen-Deu - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+                      "e9b8546ee48fe0bfc57c3b70f5f40e98d96580e803526d19026224e31753368b"),
+    "TAHOT Job-Sng": ("TAHOT Job-Sng - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
+                      "bb508af3af07822fca84cc43a0eba79eb70eecf672aabc0245b8d8cecf329d96"),
     "TAHOT Jos-Est": ("TAHOT Jos-Est - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
                       "195fee1dc3653bab33701f170734eb894ed647c10cd08cc61749375fe8b73775"),
     "TAHOT Isa-Mal": ("TAHOT Isa-Mal - Translators Amalgamated Hebrew OT - STEPBible.org CC BY.txt",
@@ -60,6 +64,8 @@ NT_FILE = {b: "TAGNT Mat-Jhn" for b in ("MAT", "MRK", "LUK", "JHN")}
 OT_FILE = {b: "TAHOT Jos-Est" for b in ("JOS", "JDG", "RUT", "1SA", "2SA", "1KI", "2KI", "1CH", "2CH", "EZR", "NEH", "EST")}
 OT_FILE.update({b: "TAHOT Isa-Mal" for b in ("ISA", "JER", "LAM", "EZK", "DAN", "HOS", "JOL", "AMO", "OBA", "JON", "MIC",
                                               "NAM", "HAB", "ZEP", "HAG", "ZEC", "MAL")})
+OT_FILE.update({b: "TAHOT Gen-Deu" for b in ("GEN", "EXO", "LEV", "NUM", "DEU")})
+OT_FILE.update({b: "TAHOT Job-Sng" for b in ("JOB", "PSA", "PRO", "ECC", "SNG")})
 STEP_CODE = {"MAT": "Mat", "MRK": "Mrk", "LUK": "Luk", "JHN": "Jhn", "ACT": "Act", "ROM": "Rom", "1CO": "1Co",
              "2CO": "2Co", "GAL": "Gal", "EPH": "Eph", "PHP": "Php", "COL": "Col", "1TH": "1Th", "2TH": "2Th",
              "1TI": "1Ti", "2TI": "2Ti", "TIT": "Tit", "PHM": "Phm", "HEB": "Heb", "JAS": "Jas", "1PE": "1Pe",
@@ -67,7 +73,9 @@ STEP_CODE = {"MAT": "Mat", "MRK": "Mrk", "LUK": "Luk", "JHN": "Jhn", "ACT": "Act
              "JOS": "Jos", "JDG": "Jdg", "RUT": "Rut", "1SA": "1Sa", "2SA": "2Sa", "1KI": "1Ki", "2KI": "2Ki",
              "1CH": "1Ch", "2CH": "2Ch", "EZR": "Ezr", "NEH": "Neh", "EST": "Est", "ISA": "Isa", "JER": "Jer",
              "LAM": "Lam", "EZK": "Ezk", "DAN": "Dan", "HOS": "Hos", "JOL": "Jol", "AMO": "Amo", "OBA": "Oba",
-             "JON": "Jon", "MIC": "Mic", "NAM": "Nam", "HAB": "Hab", "ZEP": "Zep", "HAG": "Hag", "ZEC": "Zec", "MAL": "Mal"}
+             "JON": "Jon", "MIC": "Mic", "NAM": "Nam", "HAB": "Hab", "ZEP": "Zep", "HAG": "Hag", "ZEC": "Zec", "MAL": "Mal",
+             "GEN": "Gen", "EXO": "Exo", "LEV": "Lev", "NUM": "Num", "DEU": "Deu", "JOB": "Job", "PSA": "Psa", "PRO": "Pro",
+             "ECC": "Ecc", "SNG": "Sng"}
 MAIN_EDITIONS = ["NA28", "NA27", "Tyn", "SBL", "WH", "Treg", "TR", "Byz"]
 EDITIONS_DE = {"NA28": "Nestle-Aland 28. Auflage (2012)", "NA27": "Nestle-Aland 27. Auflage",
                "Tyn": "Tyndale House Greek New Testament (2017)", "SBL": "SBL Greek New Testament (Holmes 2010)",
@@ -104,7 +112,7 @@ def rows_of(text, code):
         if not m:
             continue
         c, v = int(m["c"]), int(m["v"])
-        alt = re.search(r"\((\d+)\.(\d+)\)", m["alt"] or "")  # Nestle-Aland-Zählung in runden Klammern
+        alt = re.search(r"\((\d+)\.(\d+)\)", m["alt"] or "")  # runde Klammern: Nestle-Aland- bzw. hebräische Zählung
         yield {"id": cols[0].split("=")[0].strip(), "c": c, "v": v, "na": (int(alt[1]), int(alt[2])) if alt else (c, v),
                "n": int(m["n"]), "type": m["type"],
                "cols": cols + [""] * (13 - len(cols))}
@@ -196,10 +204,15 @@ def import_nt(book, text, commit, today):
     rows = list(rows_of(text, book))
     entries, extra, unmatched_tok, unmatched_src, by_pos, ref_diff, bad_mv = {}, [], [], [], 0, [], []
     second_pass = 0
-    chapters = sorted({int(t["reference"].split(".")[1]) for t in toks})
+    src = {t["id"]: t.get("source_reference", t["reference"]) for t in toks}  # Zählung des SBLGNT, wie TAGNT in runden Klammern
+    ziel = {}
+    for t in toks:
+        ziel.setdefault(src[t["id"]], t["reference"])
+    chapters = sorted({int(x.split(".")[1]) for x in src.values()})
     prev_tok = {}
+    nav = {t["id"]: t["reference"] for t in toks}
     for ch in chapters:
-        A = [t for t in toks if int(t["reference"].split(".")[1]) == ch]
+        A = [t for t in toks if int(src[t["id"]].split(".")[1]) == ch]
         R = [r for r in rows if r["na"][0] == ch]
         B = []
         for i, r in enumerate(R):
@@ -235,8 +248,8 @@ def import_nt(book, text, commit, today):
             r, positional, sbl = match[i]
             matched_rows.add(r["id"])
             na_ref = f"{book}.{r['na'][0]}.{r['na'][1]}"
-            if na_ref != t["reference"]:
-                ref_diff.append(f"{t['id']} ({t['reference']}) ↔ {r['id']}")
+            if na_ref != src[t["id"]]:
+                ref_diff.append(f"{t['id']} ({src[t['id']]}) ↔ {r['id']}")
             dstrong, _, grammar = r["cols"][3].partition("=")
             dstrong = dstrong.strip()
             full = set(MAIN_EDITIONS) <= set(r["eds"])
@@ -265,7 +278,7 @@ def import_nt(book, text, commit, today):
             na = lambda r: f"{book}.{r['na'][0]}.{r['na'][1]}"
             hit = None
             for r in R:
-                if r["id"] in used or na(r) != t["reference"]:
+                if r["id"] in used or na(r) != src[t["id"]]:
                     continue
                 if gnorm(r["grc"]) == gnorm(t["word"]) and "SBL" not in r["eds"]:
                     hit = (r, None)
@@ -301,7 +314,9 @@ def import_nt(book, text, commit, today):
             if "SBL" in r["eds"] or r["id"] in used:
                 continue  # SBL-Wort ohne Zuordnung: steht in unmatched
             dstrong, _, grammar = r["cols"][3].partition("=")
-            x = {"src": r["id"], "ref": f"{book}.{r['na'][0]}.{r['na'][1]}", "after": last, "type": r["type"],
+            na_ref = f"{book}.{r['na'][0]}.{r['na'][1]}"
+            ref = nav[last] if last and src[last] == na_ref else ziel.get(na_ref, na_ref)  # Navigationszählung
+            x = {"src": r["id"], "ref": ref, "after": last, "type": r["type"],
                  "grc": r["grc"], "dstrong": dstrong.strip(), "grammar": grammar.strip(), "editions": r["eds"]}
             if r["moved"]:
                 x["moved"] = r["moved"]
@@ -350,18 +365,24 @@ def import_ot(book, text, commit, today):
     for s in sets:
         p = D / "annotations" / f"MACULA-{s['id'].replace('TOKSET-', '')}.json"
         ann.update(json.loads(p.read_text(encoding="utf-8"))["entries"])
-    words = {}  # (reference, word_no) -> [Token]
+    # Verglichen wird in der hebräischen Zählung: TAHOT nennt sie in runden Klammern, unsere Tokens als source_reference
+    words, nav = {}, {}  # (hebräischer Vers, Wort im Text) -> [Token]
     for t in toks:
-        words.setdefault((t["reference"], t["word_no"]), []).append(t)
+        heb = t.get("source_reference", t["reference"])
+        nav.setdefault(heb, t["reference"])
+        words.setdefault((heb, (int(t["reference"].split(".")[1]), int(t["reference"].split(".")[2]), t["word_no"])), []).append(t)
     by_verse = {}
     for (ref, no), ts in words.items():
         by_verse.setdefault(ref, []).append((no, ts))
     rows = list(rows_of(text, book))
-    rows_by_verse = {}
+    rows_by_verse, not_hebrew = {}, []
     for r in rows:
-        rows_by_verse.setdefault(f"{book}.{r['c']}.{r['v']}", []).append(r)
+        if r["type"] == "X":   # laut Quelle Zusätze nach der Septuaginta; der hebräische Text hat sie nicht
+            not_hebrew.append(r["id"])
+            continue
+        rows_by_verse.setdefault(f"{book}.{r['na'][0]}.{r['na'][1]}", []).append(r)
     entries, ketiv_only, dstrong, unmatched_rows, unmatched_words, by_pos = {}, [], {}, [], [], 0
-    by_sequence = 0
+    by_sequence = by_joining = 0
     for ref in sorted(set(by_verse) | set(rows_by_verse), key=lambda x: tuple(int(p) for p in x.split(".")[1:])):
         W = sorted(by_verse.get(ref, []))
         units = []  # (Zeile, Konsonanten)
@@ -381,8 +402,14 @@ def import_ot(book, text, commit, today):
                     row_words.setdefault(units[j1 + k][0]["id"], []).append(W[i1 + k])
                     if op != "equal":
                         by_pos += 1
+            elif "".join(a[i1:i2]) == "".join(b[j1:j2]):   # gleiche Buchstaben, andere Wortgrenze (Gen 30,11 בא גד; אחרי־כן)
+                enden = [len("".join(b[j1:j + 1])) for j in range(j1, j2)]
+                for i in range(i1, i2):
+                    start = len("".join(a[i1:i]))
+                    row_words.setdefault(units[j1 + next(k for k, e in enumerate(enden) if start < e)][0]["id"], []).append(W[i])
+                by_joining += i2 - i1
             else:
-                unmatched_words += [f"{ref}#{W[i][0]} {''.join(t['word'] for t in W[i][1])}" for i in range(i1, i2)]
+                unmatched_words += [f"{W[i][1][0]['reference']}#{W[i][0][2]} {''.join(t['word'] for t in W[i][1])}" for i in range(i1, i2)]
                 unmatched_rows += [units[j][0]["id"] for j in range(j1, j2)]
         last = None
         for r in rows_by_verse.get(ref, []):
@@ -423,19 +450,22 @@ def import_ot(book, text, commit, today):
                     e["macula_qere_mark"] = any((ann.get(t, {}).get("transliteration") or "").startswith("**") for t in tok_ids)
                     entries[tok_ids[0]] = e
                 elif not hcons(r["cols"][1]):
-                    e["ref"] = ref
+                    e["ref"] = nav.get(ref, ref)
                     e["after"] = last
                     ketiv_only.append(e)
                 else:
                     unmatched_rows.append(r["id"])
             if tok_ids:
                 last = tok_ids[-1]
+    unmatched_rows = list(dict.fromkeys(unmatched_rows))
     marked = [t["id"] for t in toks if (ann.get(t["id"], {}).get("transliteration") or "").startswith("**")]
     covered = {t for e in entries.values() for t in e.get("tokens", [])}
     marked_missing = [t for t in marked if t not in covered]
     rid = f"TALIGN-TAHOT-{book}"
     counts = {"tahot_rows": len(rows), "wlc_words": len(words), "ketiv_entries": len(entries),
               "ketiv_without_qere": len(ketiv_only), "matched_by_position": by_pos,
+              **({"matched_by_joining": by_joining} if by_joining else {}),
+              **({"tahot_rows_not_in_hebrew": len(not_hebrew)} if not_hebrew else {}),
               "unmatched_tahot_rows": len(unmatched_rows), "unmatched_wlc_words": len(unmatched_words),
               "macula_qere_marks": len(marked), "macula_qere_marks_without_ketiv_entry": len(marked_missing),
               "dstrong": len(dstrong), "dstrong_by_morpheme_sequence": by_sequence}
@@ -447,7 +477,8 @@ def import_ot(book, text, commit, today):
                                 "(englische Übersetzung des Verses, Grammatik der übrigen Wörter, Varianten anderer "
                                 "Handschriften) weggelassen. Werte sonst wörtlich."),
            "method_de": ("Je Vers werden die TAHOT-Zeilen (Qere-Text, Konsonanten) mit den MACULA-Wörtern verglichen; gleich "
-                         "lange ungleiche Blöcke werden nach Position zugeordnet. «ketiv» ist die geschriebene Form, "
+                         "lange ungleiche Blöcke werden nach Position zugeordnet, Blöcke mit denselben Buchstaben, aber "
+                         "anderer Wortgrenze über die Buchstaben. «ketiv» ist die geschriebene Form, "
                          "«qere» die gelesene; die Vokale des Ketiv sind von Tyndale-Gelehrten ergänzt, die Handschrift "
                          "hat nur die Konsonanten. «leningrad»: Konsonanten des Ketiv mit den Vokalen des Qere, wie im "
                          "Codex. Typ Q(K): Unterschied kann die Übersetzung betreffen; Q(k): geringfügig. "
@@ -456,7 +487,8 @@ def import_ot(book, text, commit, today):
                          "wieder, nicht das Qere."),
            "entries": entries, "ketiv_without_qere": ketiv_only, "dstrong": dstrong,
            "unmatched": {"tahot_rows": unmatched_rows, "wlc_words": unmatched_words,
-                         "macula_qere_marks_without_ketiv_entry": marked_missing},
+                         "macula_qere_marks_without_ketiv_entry": marked_missing,
+                         **({"tahot_rows_not_in_hebrew": not_hebrew} if not_hebrew else {})},
            "counts": counts,
            "import": {"tool": "scripts/import_stepbible_tagged.py", "imported_on": today},
            "knowledge": {"asserted_at": today, "supersedes": None}}

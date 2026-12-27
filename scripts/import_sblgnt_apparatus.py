@@ -32,7 +32,7 @@ from nt_books import BOOKS, TAGS  # noqa: E402
 SAME_UNIT = {("MRK", 3, 29, 1): "VAR-MRK-003-029-001"}
 SIGLA = {
     "WH": "ED-WH", "WHmarg": None, "WHapp": None, "Treg": "ED-TREG", "Tregmarg": None,
-    "NIV": None, "NA28": "ED-NA28", "RP": "ED-RP", "TR": None, "SBL": None,
+    "NIV": None, "NA27": None, "NA28": "ED-NA28", "RP": "ED-RP", "TR": None, "SBL": None,
     "Holmes": None,      # Lesart des SBLGNT-Herausgebers, von keiner der verglichenen Editionen gestützt
     "Greeven": None,     # Greeven (Synopse); keine eigene Edition im Projekt
     "⟦WH⟧": "ED-WH",     # Westcott-Hort, im Text in doppelten eckigen Klammern
@@ -51,13 +51,12 @@ if not re.fullmatch(r"[0-9a-f]{40}", args.upstream_commit):
     sys.exit("ERROR: --upstream-commit muss ein vollständiger 40-stelliger Git-SHA sein")
 code = args.book
 name = BOOKS[code][0]
-HEADING = {"MAT": "Matthew", "PHP": "Philippians", "1JN": "1 John", "2JN": "2 John", "3JN": "3 John"}  # Versüberschrift im Apparat, falls abweichend vom Dateinamen
 source = args.sblgnt / "data/sblgntapp/text" / f"{name}.txt"
 
 
 def norm(word):
     word = unicodedata.normalize("NFC", word).replace("ʼ", "’")
-    return re.sub(r"[⸀-⸅,.·;:!?()—⟦⟧]", "", word)
+    return re.sub(r"[⸀-⸅]\d?|[,.·;:!?()—⟦⟧\[\]]", "", word)
 
 
 def split_sigla(segment):
@@ -81,23 +80,27 @@ def parse_entry(text):
 
 
 # Apparat lesen: {(kapitel, vers): [rohzeile, ...]}
-entries, key = {}, None
+entries, key, zeilen = {}, None, 0
 for line in source.read_text(encoding="utf-8").splitlines():
     line = re.sub(r"\s+", " ", line.replace("\xa0", " ")).strip()
-    m = re.fullmatch(rf"(?:{re.escape(name)}|{re.escape(HEADING.get(code, name))}) (\d+):(\d+)", line)
+    zeilen += " ] " in line
+    m = re.fullmatch(r"(?:[1-3] )?[A-Z][a-z]+ (\d+):(\d+)", line)   # Versüberschrift, z. B. «1 Corinthians 1:1»
     if m:
         key = (int(m.group(1)), int(m.group(2)))
         continue
     if key is None or not line or " ] " not in line:
         continue
-    entries.setdefault(key, []).append(re.sub(r"^(?:\d+(?::\d+)?|•)\s+", "", line))
+    entries.setdefault(key, []).append(re.sub(r"^(?:\d+(?::\d+)?(?:[–-]\d+(?::\d+)?)?|•)\s+(?:[⸀-⸅]\d?\s+)?|^[⸀-⸅]\d?\s+", "", line))
+if not zeilen or sum(map(len, entries.values())) != zeilen:
+    sys.exit(f"ERROR: {source.name}: {zeilen} Apparatzeilen, aber {sum(map(len, entries.values()))} einem Vers zugeordnet")
 
-# Tokens lesen
-by_verse = {}
+# Tokens lesen, nach der Zählung des SBLGNT (weicht an wenigen Stellen von der Navigation ab, z. B. Offb 12,18)
+by_verse, by_chapter = {}, {}
 for p in sorted((ROOT / "data/tokens").glob(f"SBLGNT-{code}-[0-9][0-9][0-9].json")):
     for tok in json.loads(p.read_text(encoding="utf-8"))["tokens"]:
-        _, ch, v = tok["reference"].split(".")
+        _, ch, v = tok.get("source_reference", tok["reference"]).split(".")
         by_verse.setdefault((int(ch), int(v)), []).append(tok)
+        by_chapter.setdefault(int(ch), []).append(tok)
 
 
 def marked_spans(tokens):
@@ -119,6 +122,16 @@ def marked_spans(tokens):
     if stack or any(s is None for s in spans):
         return None
     return [s[1] for s in spans]
+
+
+def spans_of(ch, v):
+    """Markierte Stellen des Verses; reicht eine Stelle in den nächsten Vers (Jud 22–23), aus der Folge des ganzen Kapitels."""
+    im_vers = marked_spans(by_verse.get((ch, v), []))
+    if im_vers is not None:
+        return im_vers
+    im_kapitel = marked_spans(by_chapter.get(ch, []))
+    ids = {t["id"] for t in by_verse.get((ch, v), [])}
+    return None if im_kapitel is None else [s for s in im_kapitel if s[0]["id"] in ids]
 
 
 def lemma_matches(lemma, span):
@@ -155,8 +168,7 @@ for (ch, v) in sorted(set(entries) | set(by_verse)):
     raw = entries.get((ch, v), [])
     if not raw:
         continue
-    tokens = by_verse.get((ch, v), [])
-    spans = marked_spans(tokens)
+    spans = spans_of(ch, v)
     ref = f"{code}.{ch}.{v}"
     if spans is None or len(raw) != len(spans):
         reason = "Markierungen nicht auswertbar" if spans is None else f"{len(raw)} Apparateinträge, aber {len(spans)} markierte Stellen"
@@ -190,7 +202,8 @@ for (ch, v) in sorted(set(entries) | set(by_verse)):
             "type": "variant",
             "status": "imported_unreviewed",
             "tags": args.tag + ["TAG-TEXT-CRITICISM"],
-            "reference": ref,
+            "reference": span[0]["reference"],
+            **({"source_reference": ref} if span[0]["reference"] != ref else {}),
             "evidence_level": "edition_apparatus",
             "apparatus": "SRC-SBLGNT-APPARATUS",
             "base_edition": "ED-SBLGNT",
