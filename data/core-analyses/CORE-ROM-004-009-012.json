@@ -1,0 +1,157 @@
+{
+ "id": "CORE-ROM-004-009-012",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.4.9-ROM.4.12",
+ "target": "TU-ROM-004-009-012",
+ "core_de": "Abraham wurde der Glaube angerechnet, als er noch unbeschnitten war; so sollte er der Vater aller werden, die glauben, der Unbeschnittenen und der Beschnittenen.",
+ "gist_de": "Abraham glaubte, bevor er beschnitten war; so sollte er der Vater aller werden, die glauben.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "argument",
+    "subtype": "Beweis aus der Zeitfolge",
+    "range": "ROM.4.9-ROM.4.12",
+    "elements": [
+     {
+      "label": "Gilt die Seligpreisung den Beschnittenen oder auch den Unbeschnittenen?",
+      "ref": "ROM.4.9",
+      "role": "Frage"
+     },
+     {
+      "label": "zuerst: Der Glaube wird Abraham als Gerechtigkeit angerechnet, als er noch unbeschnitten ist",
+      "ref": "ROM.4.9-ROM.4.10",
+      "role": "zuerst"
+     },
+     {
+      "label": "danach: Er empfängt die Beschneidung als Zeichen und Siegel dieser Gerechtigkeit",
+      "ref": "ROM.4.11",
+      "role": "danach"
+     },
+     {
+      "label": "So sollte er der Vater aller werden, die glauben",
+      "ref": "ROM.4.11-ROM.4.12",
+      "role": "Folgerung",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "GEN.15.6",
+       "kind": "Zitat"
+      },
+      {
+       "ref": "GEN.17.10-GEN.17.24",
+       "kind": "Bezug",
+       "note": "Beschneidung Abrahams, später erzählt"
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "ROM.4.10-ROM.4.11",
+       "note": "Das Argument hängt an der Reihenfolge: erst der Glaube, dann die Beschneidung."
+      }
+     ]
+    },
+    "visual": "timeline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Vater von zwei Gruppen",
+    "range": "ROM.4.11-ROM.4.12",
+    "elements": [
+     {
+      "label": "Vater der Unbeschnittenen, die glauben, damit ihnen die Gerechtigkeit angerechnet wird",
+      "ref": "ROM.4.11",
+      "role": "Unbeschnittene"
+     },
+     {
+      "label": "Vater der Beschnittenen, die auch in den Fussspuren des Glaubens Abrahams gehen",
+      "ref": "ROM.4.12",
+      "role": "Beschnittene"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.4.9-ROM.4.10",
+   "text_de": "Der Glaube wurde Abraham angerechnet, als er noch unbeschnitten war, nicht erst, als er beschnitten war.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); der Text stellt Frage und Antwort ausdrücklich gegenüber (Kriterium 2).",
+   "keywords": [
+    "Der Glaube wurde Abraham als Gerechtigkeit angerechnet",
+    "als er noch unbeschnitten war"
+   ]
+  },
+  {
+   "reference": "ROM.4.11-ROM.4.12",
+   "text_de": "Die Beschneidung ist das Siegel dieser Gerechtigkeit; so sollte Abraham der Vater aller werden, die glauben: der Unbeschnittenen und der Beschnittenen, die in den Fussspuren seines Glaubens gehen.",
+   "reason_de": "Folgerung und Ausgang (Kriterium 3).",
+   "keywords": [
+    "als Siegel der Gerechtigkeit des Glaubens",
+    "der Vater aller werden",
+    "in den Fussspuren des Glaubens"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob 4,12 eine oder zwei Gruppen von Beschnittenen meint – im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-ABRAHAM",
+  "FIG-GRUPPE-GLAUBENDE"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.4.9-ROM.4.12",
+   "fingerprint": "3c1488bd3a077415"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Reihenfolge Glaube → Beschneidung und beide Gruppen richtig; Beschneidung als Siegel, nicht als Bedingung.",
+  "changes_de": [
+   "core_de: «ist er der Vater» → «sollte er der Vater … werden» (4,11, wie in Kurzfassung und Zusammenfassung)."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-27",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Abraham wurde der Glaube angerechnet, als er noch unbeschnitten war; darum ist er der Vater aller, die glauben, der Unbeschnittenen und der Beschnittenen."
+   }
+  }
+ ]
+}

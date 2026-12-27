@@ -1,0 +1,156 @@
+{
+ "id": "CORE-ROM-001-008-015",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.1.8-ROM.1.15",
+ "target": "TU-ROM-001-008-015",
+ "core_de": "Paulus dankt Gott für den Glauben der Gemeinde in Rom und möchte sie endlich besuchen, damit sie einander ermutigen und er auch dort das Evangelium verkünden kann.",
+ "gist_de": "Paulus dankt für den Glauben in Rom und ist bereit, auch dort das Evangelium zu verkünden.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "form",
+    "form_type": "letter",
+    "subtype": "Dank und Reisewunsch am Briefanfang (Proömium)",
+    "range": "ROM.1.8-ROM.1.15",
+    "elements": [
+     {
+      "label": "Dank für alle in Rom, weil ihr Glaube in der ganzen Welt verkündet wird",
+      "ref": "ROM.1.8",
+      "role": "Dank"
+     },
+     {
+      "label": "Gebet: unablässig an sie denken; bitten, endlich zu ihnen zu kommen",
+      "ref": "ROM.1.9-ROM.1.10",
+      "role": "Gebet"
+     },
+     {
+      "label": "Wunsch, sie zu sehen: Zweck und Hindernis",
+      "ref": "ROM.1.11-ROM.1.13",
+      "role": "Reisewunsch",
+      "child": "s2"
+     },
+     {
+      "label": "Verpflichtet gegenüber Griechen und Nichtgriechen, Weisen und Unverständigen → bereit, auch in Rom das Evangelium zu verkünden",
+      "ref": "ROM.1.14-ROM.1.15",
+      "role": "Bereitschaft"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ],
+     "genre": [
+      {
+       "note": "Briefformular (Forschungsbegriff): Dank nach dem Briefkopf."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Wunsch und Zweck («damit»)",
+    "range": "ROM.1.11-ROM.1.13",
+    "elements": [
+     {
+      "label": "Sehnsucht, sie zu sehen",
+      "ref": "ROM.1.11",
+      "role": "Wunsch"
+     },
+     {
+      "label": "damit er ihnen zur Stärkung eine geistliche Gnadengabe weitergibt",
+      "ref": "ROM.1.11",
+      "role": "Zweck"
+     },
+     {
+      "label": "das heisst: damit beide durch den gemeinsamen Glauben ermutigt werden",
+      "ref": "ROM.1.12",
+      "role": "Zweck, von Paulus neu gefasst"
+     },
+     {
+      "label": "damit er auch unter ihnen etwas Frucht hat; bis jetzt gehindert",
+      "ref": "ROM.1.13",
+      "role": "Zweck und Hindernis"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.1.8-ROM.1.10",
+   "text_de": "Paulus dankt Gott für alle in Rom, weil ihr Glaube in der ganzen Welt verkündet wird, denkt unablässig an sie und bittet darum, endlich einmal zu ihnen zu kommen.",
+   "reason_de": "Anfang (Kriterium 3): Dank und Bitte, der übliche zweite Teil des Briefanfangs.",
+   "keywords": [
+    "euer Glaube in der ganzen Welt verkündet wird",
+    "wie unablässig ich an euch denke"
+   ]
+  },
+  {
+   "reference": "ROM.1.11-ROM.1.13",
+   "text_de": "Er will ihnen eine geistliche Gnadengabe weitergeben und mit ihnen zusammen ermutigt werden; oft hat er sich den Besuch vorgenommen und wurde bis jetzt daran gehindert.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): der Zweck des Besuchs und die eigene Verbesserung «das heisst aber» (Kriterium 2).",
+   "keywords": [
+    "eine geistliche Gnadengabe weitergebe",
+    "mit euch zusammen ermutigt werde",
+    "wurde bis jetzt daran gehindert"
+   ]
+  },
+  {
+   "reference": "ROM.1.14-ROM.1.15",
+   "text_de": "Griechen und Nichtgriechen, Weisen und Unverständigen ist Paulus verpflichtet; so ist er bereit, auch in Rom das Evangelium zu verkünden.",
+   "reason_de": "Ausgang (Kriterium 3) und Übergang zum Thema des Briefes.",
+   "keywords": [
+    "Griechen und Nichtgriechen",
+    "auch euch in Rom das Evangelium zu verkünden"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Gott als Zeuge (1,9) – bekräftigt nur, wie unablässig Paulus an sie denkt",
+  "Was ihn gehindert hat (1,13) – der Text sagt es nicht"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GLAUBENDE",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.1.8-ROM.1.15",
+   "fingerprint": "47e5bb4c527f48f8"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Dank, Gebet, Reisewunsch und Bereitschaft in der Reihenfolge des Textes; die drei «damit» (1,11–13) sind erhalten, das Hindernis bleibt offen wie im Text.",
+  "changes_de": [
+   "Zusammenfassung: «durch den Willen Gottes» (1,10) ergänzt; Wunsch (sie zu sehen) und Zweck (eine Gabe weitergeben) wieder getrennt wie in 1,11."
+  ]
+ }
+}

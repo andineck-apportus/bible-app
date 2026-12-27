@@ -110,6 +110,13 @@ Weggelassen werden, wenn sie die Kernaussage nicht tragen: Nebenfiguren, Zahlen,
 Erklärungen gehören in «Hintergrund damals», nicht in Zusammenfassung oder Bild. Nichts wird hinzugefügt, was der Text nicht
 sagt; eine Deutung wird als Deutung gekennzeichnet.
 
+**Wortlaut von Kernaussage und Zusammenfassung** (aus der Prüfung von Römer 1–5, 2026-12-27):
+
+- Ankündigungen bleiben in der Zukunft, auch in der Kernaussage und in der Kurzfassung («Gott wird jedem vergelten»).
+- Kein vorangestelltes Partizip vor «haben»: «Gerecht gesprochen haben wir Frieden» liest sich als Vergangenheit; besser ein
+  ganzer Satz («Da wir gerecht gesprochen sind, haben wir Frieden»).
+- Kein Fürwort und kein «das geschah», wenn dazwischen eine andere Person genannt ist; die Handelnden beim Namen nennen.
+
 ## Umfang je Ebene
 
 | Ebene | Momente | Zusammenfassung | Bild |
