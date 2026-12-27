@@ -10,7 +10,8 @@ Samaritanus, Texte vom Toten Meer. Hilfsmittel für strittige Stellen beim Über
 Die Verszahlen der Ausgaben werden umgerechnet (scripts/zaehlung.py); «~» heisst: Zuordnung des Verses unsicher.
 Die Kennung (HOTTP-RUT:00974) kommt beim Übersetzen in decisions[].disputed oder disputed_unchanged (docs/DATENMODELL.md).
 Zeigt nur Texte aus dem Projekt, beurteilt nichts. Fehlt ein Zeuge, ist der Vers dort nicht erhalten oder nicht importiert.
-Peschitta, Samaritanus und Texte vom Toten Meer sind nicht kommerziell lizenziert (data-nc/): beiziehen und zitieren, nicht in data/ kopieren.
+[NC] = nicht kommerziell lizenziert (data-nc/: Peschitta, Samaritanus, Texte vom Toten Meer): als Zeugen nennen ist erlaubt, den Wortlaut nicht in data/ übernehmen;
+stützen nur solche Zeugen eine Lesart, gehört sie nicht in data/ (LIZENZEN.md).
 """
 import functools
 import glob
@@ -24,7 +25,7 @@ import versification as V  # noqa: E402
 import zaehlung as Z  # noqa: E402
 
 R = V.ROOT
-AUSGABEN = [("SWETE", "Septuaginta (Swete)"), ("VULCLEM", "Vulgata"), ("PESH", "Peschitta"),
+AUSGABEN = [("SWETE", "Septuaginta (Swete)"), ("VULCLEM", "Vulgata"), ("PESH", "[NC] Peschitta"),
             ("COPT-SA", "Koptisch, sahidisch"), ("COPT-SA-HORNER", "Koptisch, sahidisch"), ("COPT-BO", "Koptisch, bohairisch")]
 
 
@@ -84,12 +85,12 @@ def zeugen(ref):
     p = R / f"data-nc/version-texts/SAMP-{b}.json"
     if p.exists():
         karte = _hebraeisch(b)
-        out += [("Samaritanus", r.split(".", 1)[1], x, False) for r, x in _json(p)["verses"].items() if ref in karte.get(r, [r])]
+        out += [("[NC] Samaritanus", r.split(".", 1)[1], x, False) for r, x in _json(p)["verses"].items() if ref in karte.get(r, [r])]
     for f in sorted(glob.glob(str(R / f"data-nc/witness-texts/DSS-*-{b}.json"))):
         w = _json(f)["verses"].get(ref)
         text = " ".join(x["t"] for x in w["words"] if x.get("t")) if w else ""
         if text:
-            out.append(("Totes Meer " + pathlib.Path(f).stem[4:-4], ref.split(".", 1)[1], text, False))
+            out.append(("[NC] Totes Meer " + pathlib.Path(f).stem[4:-4], ref.split(".", 1)[1], text, False))
     return out
 
 

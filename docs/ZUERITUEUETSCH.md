@@ -208,8 +208,8 @@ Prüfung: Sätze mit vorangestelltem, durch Kommas abgetrenntem Satzglied oder m
 - Biblische Begriffe einheitlich: `Riich vo Gott` / `Himmelriich`, `Mänschesohn`, `Heilig Geischt`, `Herr`, `Sünd`,
   `Gnad`, `Erbarme`, `Gsetz`, `Prophet`, `Tempel`, `Synagoge`, `Jünger`, `Apostel`, `Hoheprieschter`, `Schriftglehrti`,
   `Pharisäer`, `Zöllner`, `Sabbat`, `Passa`, `selig` → `selig`, `Amen`.
-- **Namen** in der hochdeutschen Form (`Jesus`, `Christus`, `Johannes`, `Mose`), mit Mundart-Artikel (`de Jesus`, `d
-  Maria`, `em Petrus`).
+- **Namen** in der hochdeutschen Form (`Jesus`, `Christus`, `Johannes`, `Mose`), mit Mundart-Artikel (`de Petrus`, `d
+  Maria`, `em Petrus`); Gott und Jesus ohne Artikel (Abschnitt 2).
 - Zeitgemäss, nicht altertümlich: Gallmanns ältere oder archaische Formen (z. B. `Fäischter`, `Waret`, Dativ Plural
   `de Chinde`) nur, wo sie heute noch üblich sind.
 
@@ -219,7 +219,8 @@ Prüfung: Sätze mit vorangestelltem, durch Kommas abgetrenntem Satzglied oder m
   hochdeutschem Satzbau: Perfekt statt Präteritum, `wo` statt Relativpronomen, Nebensätze nicht verschachteln,
   lieber zwei Sätze.
 - Gleich bleibt: Bedeutung, Personen, Zeitstufe (Vergangenheit bleibt Vergangenheit), Satzart, Wortzuordnung.
-- Erzähltext darf das historische Präsens des Urtexts im Perfekt wiedergeben; direkte Rede wie gesprochen.
+- Erzählt wird im Perfekt. Das erzählende Präsens des Griechischen («er säit zu ine») bleibt in der Regel Präsens; Perfekt, wo das
+  Präsens den Lesefluss stört. Direkte Rede wie gesprochen.
 
 ## 5 Prüfung
 

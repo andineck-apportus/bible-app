@@ -101,13 +101,29 @@ SUMMARY_SRC = pathlib.Path(os.environ.get("BIBLE_SUMMARY_SRC") or ROOT / "script
 _OVERRIDES = None
 
 
+def eigene_dateien(ordner):
+    """Eingabedateien eines Ordners. Ist BIBLE_KAPITEL gesetzt («ACT-003,ACT-004», durch scripts/auftrag.py), bleiben die Kapiteldateien
+    anderer Bearbeiter weg: Sie können gerade halb geschrieben sein. Eine unlesbare Datei wird mit Namen gemeldet."""
+    nur = os.environ.get("BIBLE_KAPITEL")
+    for f in sorted(ordner.glob("*.json")):
+        if nur and "-" in f.stem and f.stem not in nur.split(","):
+            continue
+        try:
+            inhalt = json.loads(f.read_text(encoding="utf-8"))
+        except json.JSONDecodeError as e:
+            raise SystemExit(f"FEHLER: {f.name} ist kein gültiges JSON: {e}")
+        yield f, inhalt
+
+
 def load_summary_overrides():
     """Zusammenfassungen aus der Kernanalyse (scripts/authoring/zusammenfassungen.py): {Datensatz-ID: Eintrag}."""
     global _OVERRIDES
     if _OVERRIDES is None:
         _OVERRIDES = {}
-        for f in sorted(SUMMARY_SRC.glob("*.json")):
-            for e in json.loads(f.read_text(encoding="utf-8")):
+        for f, inhalt in eigene_dateien(SUMMARY_SRC):
+            for i, e in enumerate(inhalt):
+                if not {"core", "ids", "de", "gsw"} <= set(e):
+                    raise SystemExit(f"FEHLER: {f.name}, Eintrag {i + 1}: core, ids, de und gsw nötig")
                 for rid in e["ids"]:
                     _OVERRIDES[rid] = e
     return _OVERRIDES
@@ -149,7 +165,9 @@ def write(path, rec, change_de="Inhalt überarbeitet"):
             "date": os.environ.get("BIBLE_REVISION_DATE") or rec.get("knowledge", {}).get("asserted_at", ""),
             "change_de": os.environ.get("BIBLE_REVISION_REASON") or change_de, "previous": prev}]
         rec["knowledge"] = old.get("knowledge", rec.get("knowledge"))
-    path.write_text(json.dumps(rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    neu = path.with_name(f".{path.name}.{os.getpid()}")   # unteilbar ersetzen: andere Bearbeiter lesen denselben Ordner
+    neu.write_text(json.dumps(rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    os.replace(neu, path)
     return True
 
 

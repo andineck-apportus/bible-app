@@ -1,0 +1,125 @@
+# Weiter übersetzen: Aufträge, Grenzen, Ablauf
+
+Festgelegt am 2026-12-27 auf Wunsch von Andi Neck. Gilt für alle Bücher, die noch nicht übersetzt sind.
+Die Schritte selbst stehen in den Prozessen ([PROZESSE.md](PROZESSE.md)); hier steht, wie sie auf Sitzungen und Bearbeiter verteilt werden.
+
+## «Weiter übersetzen»
+
+Sagt Andi «weiter übersetzen», macht die angesprochene Sitzung Folgendes, ohne nachzufragen:
+
+1. `python3 scripts/auftrag.py stand` zeigt, was übersetzt, was reserviert und was offen ist.
+2. **Abgebrochenes zuerst:** Ist ein Auftrag reserviert, aber keine Sitzung arbeitet mehr daran, wird er in einer neuen Sitzung ab seinem Zweig (`uebersetzung/…`) fortgesetzt. Im Zweifel nachsehen, ob die Sitzung noch läuft; nie zwei Sitzungen am selben Auftrag.
+3. **Auffüllen bis zwei Sitzungen laufen,** eine im Alten und eine im Neuen Testament: `python3 scripts/auftrag.py naechste --reservieren`. Der Befehl wählt die nächsten offenen Kapitel in Bibelreihenfolge, legt je Auftrag den Zweig auf GitHub an und gibt den Starttext aus. Läuft schon eine Sitzung, nur das andere Testament holen (`--at 0` oder `--nt 0`).
+4. **Je Auftrag eine eigene Sitzung starten,** mit eigenem Arbeitsordner und genau dem ausgegebenen Starttext.
+5. Kurz melden, welche Aufträge laufen und was danach noch offen ist.
+
+Varianten: «weiter übersetzen, drei Sitzungen» (`--nt 2`), «weiter übersetzen mit Römer» (`start ROM.1-ROM.16`, vorher den Zweig reservieren).
+
+## Grenzen
+
+Gemessen wird in Wörtern des Grundtexts, nicht in Kapiteln: Ein Kapitel hat zwischen gut 20 und rund 1200 Wörter.
+
+| Einheit | Höchstens | Das ist etwa |
+|---|---|---|
+| Sitzung (ein Auftrag) | 20 000 Wörter | ein grosses Buch, z. B. die Apostelgeschichte mit 28 Kapiteln; kleine Bücher werden gebündelt, grössere geteilt |
+| Paket (ein Bearbeiter) | 2500 Wörter | 2–7 Kapitel, je nach Länge; ein längeres Kapitel ist allein ein Paket |
+| Bearbeiter zugleich in einer Sitzung | 4 | |
+| Sitzungen zugleich | 2 | eine je Testament |
+
+Grund: Beim Übersetzen und Gegenlesen muss ein Bearbeiter Urtext, Regeln und beide Fassungen zugleich vor sich haben. Wird das Paket grösser, werden die hinteren Kapitel erfahrungsgemäss flüchtiger. Die Werte beruhen auf einem einzigen Buch (Lukas, unten) und sind vorläufig. Nach jedem Auftrag wird die Tabelle «Erfahrungswerte» nachgeführt; passen die Grenzen nicht, werden sie hier und in `scripts/auftrag.py` geändert.
+
+## Ablauf eines Auftrags
+
+```mermaid
+flowchart LR
+  V["Vorbereiten:<br>Grundentscheide,<br>Leitbegriffe"] --> P1["Paket 1<br>allein"]
+  P1 --> P2["Pakete 2 bis n<br>nebeneinander,<br>höchstens 4"]
+  P2 --> S["Abschliessen:<br>Einheitlichkeit,<br>Buchebene"] --> M["Alle Prüfungen,<br>online"]
+```
+
+Jedes Paket durchläuft vier Stufen, ohne auf andere Pakete zu warten:
+
+| Stufe | Bearbeiter | Ergebnis |
+|---|---|---|
+| Text | A | Hochdeutsch und Züritüütsch, beide direkt aus dem Urtext, mit Wortzuordnung und Entscheiden |
+| Textprüfung | B | zuerst Inhalt gegen den Urtext, dann in einem eigenen Durchgang die Sprache; Fehler sind berichtigt und aufgeführt |
+| Verdichtung | A | Kernanalyse und Zusammenfassung je Abschnitt und Kapitel |
+| Prüfung der Verdichtung | B | gegen den übersetzten Text, dann sprachlich |
+
+Wer prüft, hat das Geprüfte nie selbst geschrieben. Fachliche und muttersprachliche Prüfungen sind nicht Teil davon und werden nicht behauptet.
+
+**Damit nebeneinander gearbeitet werden kann:**
+- Jedes Kapitel und jede Sprache hat eine eigene Datei; niemand schreibt in fremde Kapitel.
+- Das Werkzeug liest nur die Dateien des eigenen Pakets; eine halb geschriebene Datei eines anderen stört nicht.
+- Bearbeiter führen nur die leichte Prüfung ihres Pakets aus (`python3 scripts/auftrag.py schreibe <PAKET>`). Git, Validator, App-Bau und App-Tests macht nur die leitende Sitzung.
+- Nach jedem Paket wird auf den Zweig des Auftrags gepusht. Nach `main` kommt der ganze Auftrag am Schluss, dann erhält die Übersetzung ihr Datum ([VERSIONIERUNG.md](VERSIONIERUNG.md)).
+- Gemeinsame Dateien (CHANGELOG.md, docs/STATUS-UND-ROADMAP.md) ändert die leitende Sitzung erst ganz am Schluss, nachdem sie `main` geholt hat.
+- Die App zeigt ein Buch, sobald alle Kapitel auf `main` sind.
+
+**Nicht Teil des Auftrags** ist die Vertiefung (Hintergrund, Deutungen, Weiterdenken). Sie ist ein eigener Auftrag und setzt den fertigen Text voraus.
+
+## Die Aufträge
+
+Die Texte erzeugt `scripts/auftrag.py` aus den geltenden Prozessfassungen, für jedes Buch gleich:
+
+| Befehl | Für |
+|---|---|
+| `start <AUFTRAG>` | Text, mit dem eine Sitzung gestartet wird |
+| `zeige <AUFTRAG>` | der ganze Auftrag für die leitende Sitzung |
+| `rolle text`, `rolle textpruefung`, `rolle verdichtung`, `rolle verdichtungspruefung` `<PAKET>` | die vier Bearbeiteraufträge |
+| `schreibe <PAKET>` | prüfen und schreiben; mit dem ganzen Auftrag auch die Buchebene |
+| `fertig <AUFTRAG>` | Schlusskontrolle: Fehlt ein Text, eine Gegenlesung, eine Zusammenfassung? Hat sich der Text seit der Prüfung geändert? |
+| `pruefe` | Ist jeder Schritt der geltenden Prozesse einer Rolle zugeteilt? |
+
+Aufträge werden nicht von Hand angepasst. Ist etwas falsch oder fehlt etwas, wird die Regel geändert: der Prozess (neue Fassung), dieses Dokument oder das Werkzeug. Was nur ein Buch betrifft, steht in `BESONDERES` in `scripts/auftrag.py`.
+
+## Grundentscheide für alle Bücher
+
+Sie fassen zusammen, wie die zwölf ersten Bücher übersetzt sind. Abweichen darf ein Buch nur mit Begründung in seiner `buch.json` oder ein Vers mit einem Entscheid.
+
+**Übersetzungsart**
+- Wörtlich orientiert in verständlichem, heutigem Deutsch: Satzbau, Bilder und Wiederholungen des Urtexts bleiben sichtbar, soweit das Deutsche es trägt.
+- Wirkt eine wörtliche Wendung heute gegen ihren Sinn, steht der Sinn im Text und der Wortlaut im Entscheid.
+- Leitwörter eines Buchs bekommen möglichst überall dieselbe Wiedergabe.
+- Zeitform und Satzart bleiben. Erzählt wird im Deutschen im Präteritum; die Mundart erzählt im Perfekt. Das erzählende Präsens des Griechischen bleibt in beiden Sprachen Präsens.
+- Was der Text offenlässt, bleibt offen. Ergänzt wird nur, was die Sprache verlangt; Ergänzungen bleiben ohne Zuordnung.
+
+**Schreibung**
+- Schweizer Rechtschreibung (ss). Rede in « », Rede in der Rede in ‹ ›, eine dritte Ebene in „ “. Zahlen im Bibeltext als Wörter. Anrede Gottes klein («du»).
+- Namen in der Form der schon übersetzten Bücher, sonst nach `app/lesefluss/welt/personen.txt` und den Ortsnamen der App (Kafarnaum, Nazaret, Betlehem, Elija, Jesaja). Widersprechen sich die beiden, gilt `personen.txt`.
+- Bibelstellen in Hinweisen und Entscheiden als Marke `[[MAT.6.34]]`.
+
+**Altes Testament**
+- Der Gottesname steht als JHWH, in beiden Sprachen. אֲדֹנָי «Herr», אֱלֹהִים «Gott».
+- Die Erzählform (wajjiqtol) steht im Präteritum. Das einleitende «und» wird in der Regel wiedergegeben («und», «da», «so», «aber»); Weglassen ist die Ausnahme, mit Vermerk in der Wortzuordnung.
+- Das Objektzeichen אֵת und einleitendes לֵאמֹר werden nicht übersetzt; das Werkzeug vermerkt es.
+- Gelesene Form (Qere) im Text, geschriebene Form (Ketiv) im Entscheid, wenn sie den Sinn ändert.
+
+**Neues Testament**
+- καί und δέ werden in der Regel wiedergegeben («und», «aber», «da»); Weglassen ist die Ausnahme, mit Vermerk in der Wortzuordnung. ὅτι vor direkter Rede bleibt unübersetzt (Doppelpunkt), mit Vermerk.
+- Feste Wiedergaben: κύριος «Herr», χριστός «Christus», als Titel «der Christus» mit Entscheid («Gesalbter», «Messias» als andere Möglichkeit), ἄγγελος «Engel», ἀμήν «Amen», σημεῖον «Zeichen», μετανοέω «umkehren», βασιλεία τοῦ θεοῦ «Reich Gottes», ἀρχιερεύς «Hohepriester», πρεσβύτερος «Ältester», συνέδριον «Hoher Rat», ἑκατοντάρχης «Hauptmann», ἐκκλησία «Gemeinde», ἀπόστολος «Apostel».
+- ἰδού ist in der Erzählung «siehe» / «lueg». In der direkten Rede bei Lukas und in der Apostelgeschichte nach der Zahl der Angesprochenen «sieh» / «seht», Mundart «lueg» / «lueged»; in den übrigen Büchern auch dort «siehe» / «lueg».
+- πνεῦμα ἅγιον: mit Artikel «der Heilige Geist», ohne Artikel im Hochdeutschen «heiliger Geist»; Mundart nach [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md).
+- ἀδελφοί ist «Brüder und Schwestern», wo die ganze Gemeinde gemeint ist, in der Anrede und in der Erzählung («die Brüder und Schwestern»), mit Entscheid; «Geschwister» nur, wo der Satz die lange Form nicht trägt. «Brüder», wo nur Männer gemeint oder angesprochen sind, und für leibliche Brüder.
+- ἔθνη ist «Völker», auch in Zitaten aus dem Alten Testament; «Heiden» nur, wo der Text selbst Nichtjuden im Gegensatz zu Israel meint, mit Entscheid. Einzahl ἔθνος «Volk»; «Nation», wo im selben Zusammenhang λαός «Volk» steht.
+- Zitate aus dem Alten Testament folgen dem griechischen Wortlaut der Stelle, nicht dem hebräischen Text.
+
+**Mundart:** [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md) gilt vollständig. `buch_text.py` prüft gegen `scripts/mundart.py` und die strengere Liste in `scripts/authoring/lukas_einheitlich.py` und nennt die gültige Form.
+
+**Bekannte Abweichungen im Bestand.** Das Arbeitsblatt zeigt, wie Wörter bisher wiedergegeben sind, auch wo der Bestand diesen Regeln noch nicht folgt. Es gilt die Regel:
+- «heiliger Geist» trotz Artikel in [[JHN.14.26]], [[MAT.12.32]], [[MAT.28.19]]; «Geschwister» in Philipper, 1. und 3. Johannes; «Brüder» in [[MAT.23.8]] und [[JHN.21.23]].
+- 15 von 112 Mundartkapiteln enthalten Formen, die die strengere Liste ablehnt («vilicht», «leged», «schnäll»).
+
+## Dateien
+
+| Ordner | Inhalt |
+|---|---|
+| `scripts/authoring/texte_daten/<BUCH>/` | `buch.json` (Grundentscheide, Leitbegriffe), je Kapitel `<KKK>.json` (Titel, Abschnitte), `<KKK>.de.json`, `<KKK>.gsw.json`; Format in `scripts/authoring/buch_text.py` |
+| `scripts/authoring/kernanalysen_daten/` | `<BUCH>-<KKK>.json`, Buchebene `<BUCH>.json` |
+| `scripts/authoring/zusammenfassungen_daten/` | ebenso |
+
+## Erfahrungswerte
+
+| Auftrag | Wörter | Bearbeiter | Dauer | Beobachtung |
+|---|---|---|---|---|
+| Lukas (2026-10-26, vor dieser Regelung) | 19 446 | 6 Bearbeiter zu rund 3200 Wörtern, 3 Prüfer | rund 1½–2 Stunden, nur Text und Gegenlesung | Kernanalysen und Vertiefung kamen später dazu; die Mundart wurde am 2026-11-21 ganz neu übersetzt |

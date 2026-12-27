@@ -472,7 +472,7 @@ def baue(d):
              "ev": [[x["jahr"], x["de"]] for x in zug["ereignisse"] if x["nach"] == e["id"]]} for e in zug["folge"] + zug["epochen"]]
     P, kennung = personen(lex, ortnr, {e["id"] for e in zeit})
     buecher = sorted({u["range"][:3] for u in d["sections"]})
-    pak = {b: lies(BAU / f"b/{b}.json.gz") for b in buecher}
+    pak = {b: {"relations": [], "bg": []} | lies(BAU / f"b/{b}.json.gz") for b in buecher}   # frisch übersetzte Bücher haben beides noch nicht
     text = {b: lies(BAU / f"l/de/{b}.json.gz")["layer"]["text"] for b in buecher}
     mt, lk = pruefe_linien(P, text)
     vers = {b: collections.defaultdict(list) for b in buecher}

@@ -11,7 +11,7 @@ Eine Einheit:
      "gsw": {"gist_de": "Kernaussage auf Züritüütsch (Lokalisierung; Zitate wörtlich aus der Mundart-Schicht)"},
      "mode": "narrative|speech|parable|instruction|statement|letter|law|prophecy|apocalyptic|wisdom|psalm|prayer|list|genealogy",
      "voice": {"speaker": "FIG-…|narrator", "addressee": "FIG-…"} ,
-     "moments": [{"reference": "RUT.1.16-RUT.1.17", "text_de": "…", "reason_de": "…", "recognition_de": "…",
+     "moments": [{"reference": "RUT.1.16-RUT.1.17", "text_de": "…", "reason_de": "…",
                   "keywords": ["Wo du hingehst"], "mode": "…" (optional, sonst der Einheit)}],
      "omitted_de": ["… (Grund)"], "persons": ["FIG-…"], "places": ["FIG-ORT-…"],
      "structure": {"root": "s1", "units": [{"id": "s1", "pattern": "series", "subtype": "…" (frei, optional),
@@ -39,7 +39,10 @@ Lokalisierung: `gsw.gist_de` wird als localization data/localizations/gsw-u-sd-c
 geschrieben (Fingerabdruck des Originals); geprüft werden Mundart-Schreibung (lukas_einheitlich.pruefe_mundart) und Zitate
 wörtlich (scripts/zitate.py: Hochdeutsch gegen die hochdeutsche, Mundart gegen die Mundart-Arbeitsübersetzung).
 
-    python3 scripts/authoring/kernanalyse.py [--check] [BUCH …]
+    python3 scripts/authoring/kernanalyse.py [--check] [BUCH … | BUCH-KAPITEL …]    # z. B. RUT oder ACT-003
+
+Je Buch eine Datei <BUCH>.json oder je Kapitel eine (ACT-003.json), damit mehrere gleichzeitig arbeiten können; die Buchebene steht
+dann in <BUCH>.json. Neue Einheiten brauchen `date` (JJJJ-MM-TT).
 
 --check: nur prüfen, nichts schreiben. BIBLE_CORE_SRC=<Ordner>: Eingabe aus einem anderen Ordner (Entwürfe).
 """
@@ -53,6 +56,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 D = ROOT / "data"
 sys.path.insert(0, str(ROOT / "scripts"))
+import _lib  # noqa: E402
 import localizations  # noqa: E402
 import zitate  # noqa: E402
 sys.path.insert(0, str(ROOT / "scripts/authoring"))
@@ -183,7 +187,7 @@ def check_unit(u, units, errs):
             errs.append(f"{sid}: Moment {i} {m['reference']} liegt nicht in der Einheit")
         if m.get("mode") and m["mode"] not in MODES:
             errs.append(f"{sid}: Moment {i} mode {m['mode']} unbekannt")
-        for k in ("text_de", "reason_de", "recognition_de", "keywords"):
+        for k in ("text_de", "reason_de", "keywords"):   # recognition_de gehörte zu den früheren Bildern (seit 2026-12-26 archiviert)
             if not m.get(k):
                 errs.append(f"{sid}: Moment {i} Feld {k} fehlt")
         txt = norm(" ".join(DE.get(v, "") for v in sorted(mv)))
@@ -264,12 +268,14 @@ def check_structure(u, errs):
 
 
 def run(books):
-    files = sorted(SRC.glob("*.json"))
     units = {}
-    for f in files:
-        for u in json.loads(f.read_text(encoding="utf-8")):
+    for f, inhalt in _lib.eigene_dateien(SRC):
+        for i, u in enumerate(inhalt):
+            fehlt = {"suffix", "level", "target", "reference", "core_de", "mode", "moments", "omitted_de"} - set(u)
+            if fehlt:
+                raise SystemExit(f"FEHLER: {f.name}, Einheit {i + 1} ({u.get('suffix', '?')}): {', '.join(sorted(fehlt))} fehlt")
             units[u["suffix"]] = u
-    sel = [u for u in units.values() if not books or u["suffix"].split("-")[0] in books]
+    sel = [u for u in units.values() if not books or u["suffix"].split("-")[0] in books or "-".join(u["suffix"].split("-")[:2]) in books]
     errs = []
     CHILDREN.clear()
     CHILDREN.update({sid: [(c, units[c]["reference"]) for c in u.get("children", []) if c in units]
@@ -277,6 +283,8 @@ def run(books):
     for u in sel:
         check_unit(u, units, errs)
         check_gist(u, errs)
+        if not u.get("date") and not (OUT / f"CORE-{u['suffix']}.json").exists():
+            errs.append(f"{u['suffix']}: date (JJJJ-MM-TT) fehlt")
         if u.get("structure") or os.environ.get("BIBLE_STRUCTURE_REQUIRED", "1") == "1":
             check_structure(u, errs)
     if errs:
@@ -285,27 +293,24 @@ def run(books):
     if CHECK_ONLY:
         print(f"PASS: {len(sel)} Kernanalysen geprüft (nur Prüfung)")
         return
-    confirm = os.environ.get("BIBLE_CORE_CONFIRM") == "1"
+    # BIBLE_CORE_CONFIRM: «1» bestätigt die Grundlage aller gewählten Einheiten; «neu» nur bei Einheiten, die noch nicht geprüft sind
+    # oder deren Prüfvermerk erneuert wurde. Ohne Angabe bleibt sie, wie sie bei der letzten Prüfung war.
+    wie = os.environ.get("BIBLE_CORE_CONFIRM")
     OUT.mkdir(parents=True, exist_ok=True)
-    n = 0
+    n, veraltet = 0, []
     order = {"section": 0, "chapter": 1, "book": 2, "group": 3, "testament": 4, "bible": 5}
     for u in sorted(sel, key=lambda x: order[x["level"]]):
         rid = f"CORE-{u['suffix']}"
-        if u["level"] == "section":
-            basis = [{"field": "text_de", "reference": u["reference"],
-                      "fingerprint": localizations.fingerprint(" ".join(DE[v] for v in verses(u["reference"])))}]
-        else:
-            basis = []
-            for c in u["children"]:
-                cp = OUT / f"CORE-{c}.json"
-                core = json.loads(cp.read_text(encoding="utf-8")) if cp.exists() else units[c]
-                basis.append({"record": f"CORE-{c}", "fingerprint": localizations.fingerprint(
-                    json.dumps({k: core.get(k) for k in ("core_de", "moments", "structure") if k != "structure" or core.get(k)}, ensure_ascii=False, sort_keys=True))})
+        basis = grundlage(u["level"], u["reference"], u.get("children", []), units)
         path = OUT / f"{rid}.json"
-        if path.exists() and not confirm:
-            old = {(x.get("record"), x.get("reference")): x["fingerprint"] for x in json.loads(path.read_text(encoding="utf-8")).get("basis", [])}
+        bisher = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+        if bisher and wie != "1" and not (wie == "neu" and (not bisher.get("review") or not u.get("review") or u["review"] != bisher["review"])):
+            old = {(x.get("record"), x.get("reference")): x["fingerprint"] for x in bisher.get("basis", [])}
             for x in basis:
-                x["fingerprint"] = old.get((x.get("record"), x.get("reference")), x["fingerprint"])
+                alt = old.get((x.get("record"), x.get("reference")), x["fingerprint"])
+                if alt != x["fingerprint"] and rid not in veraltet:
+                    veraltet.append(rid)
+                x["fingerprint"] = alt
         rec = {"id": rid, "type": "core_analysis", "status": "draft", "tags": u.get("tags", []), "level": u["level"],
                "reference": u["reference"], "target": u["target"],
                **({"children": [f"CORE-{c}" for c in u["children"]]} if u.get("children") else {}),
@@ -316,7 +321,7 @@ def run(books):
                "moments": u["moments"], "omitted_de": u["omitted_de"],
                "persons": u.get("persons", []), "places": u.get("places", []),
                "basis": basis,
-               "authorship_de": u.get("authorship_de", "KI-Entwurf (Claude) vom 2026-10-23 nach docs/VERDICHTUNG.md; keine fachliche Prüfung."),
+               "authorship_de": u.get("authorship_de", f"KI-Entwurf (Claude) vom {u.get('date', '2026-10-23')} nach docs/VERDICHTUNG.md; keine fachliche Prüfung."),
                "knowledge": {"asserted_at": u.get("date", "2026-10-23"), "supersedes": None}}
         if u.get("review"):
             rec["review"] = u["review"]
@@ -327,7 +332,22 @@ def run(books):
             path.write_text(txt, encoding="utf-8")
             n += 1
         n += _write_loc(u, rec)
-    print(f"PASS: {len(sel)} Kernanalysen geprüft; {n} Dateien geschrieben" + (" (Grundlage bestätigt)" if confirm else ""))
+    for x in veraltet:
+        print(f"HINWEIS: {x}: Text oder Kernanalyse darunter hat sich seit der Prüfung geändert – erneut prüfen und review erneuern")
+    print(f"PASS: {len(sel)} Kernanalysen geprüft; {n} Dateien geschrieben" + (" (Grundlage bestätigt)" if wie == "1" else ""))
+
+
+def grundlage(level, reference, children, units=None):
+    """Worauf eine Kernanalyse beruht, mit Fingerabdruck des heutigen Stands: beim Abschnitt der Text, darüber die Kernanalysen der Kinder."""
+    if level == "section":
+        return [{"field": "text_de", "reference": reference, "fingerprint": localizations.fingerprint(" ".join(DE[v] for v in verses(reference)))}]
+    out = []
+    for c in children:
+        cp = OUT / f"CORE-{c}.json"
+        core = json.loads(cp.read_text(encoding="utf-8")) if cp.exists() else (units or {})[c]
+        out.append({"record": f"CORE-{c}", "fingerprint": localizations.fingerprint(
+            json.dumps({k: core.get(k) for k in ("core_de", "moments", "structure") if k != "structure" or core.get(k)}, ensure_ascii=False, sort_keys=True))})
+    return out
 
 
 def _revision():
@@ -364,7 +384,7 @@ def _write_loc(u, rec):
         return 0
     lid = f"L10N-GSW-ZH-{rec['id']}"
     path = LOC_DIR / f"{lid}.json"
-    date = u.get("gsw", {}).get("date", "2026-10-29")
+    date = u.get("gsw", {}).get("date") or max(u.get("date", ""), "2026-10-29")
     loc = {"id": lid, "type": "localization", "status": "draft", "tags": [], "localizes": rec["id"], **GSW,
            "fields": {"gist_de": g}, "source_fingerprint": {"gist_de": localizations.fingerprint(rec.get("gist_de"))},
            "authorship_de": u.get("gsw", {}).get("authorship_de", f"KI-Entwurf (Claude) vom {date}; Kernaussage aus dem Hochdeutschen in Züritüütsch gefasst, Zitate aus der Mundart-Arbeitsübersetzung; Mundart noch nicht muttersprachlich geprüft."),

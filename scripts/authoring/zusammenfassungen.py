@@ -21,8 +21,11 @@ Schreibt die Felder in die Datensätze, die frühere Fassung ins revision_log, `
 und die Mundart in die Lokalisierung (L10N-GSW-ZH-…) samt Fingerabdruck. Die Autorenwerkzeuge der Bücher übernehmen
 dieselben Texte über scripts/authoring/_lib.py (summary_override), damit ein erneuter Lauf sie nicht zurücksetzt.
 
-    python3 scripts/authoring/zusammenfassungen.py [BUCH …]
+    python3 scripts/authoring/zusammenfassungen.py [--check] [BUCH … | BUCH-KAPITEL …]    # z. B. RUT oder ACT-003
+
+Je Buch eine Datei oder je Kapitel eine (ACT-003.json), wie bei den Kernanalysen.
 """
+import datetime
 import json
 import os
 import pathlib
@@ -39,7 +42,7 @@ from _lib import SUMMARY_SRC, load_summary_overrides  # noqa: E402
 LANG = "gsw-u-sd-chzh"
 # Abschnitt: so lang wie nötig, damit keine relevante Information verloren geht (Hinweis Andi Neck 2026-10-25), daher bis 6
 BUDGET = {"section": (2, 6), "chapter": (3, 5), "book": (4, 6)}
-DATE = os.environ.get("BIBLE_REVISION_DATE", "2026-10-23")
+DATE = os.environ.get("BIBLE_REVISION_DATE") or datetime.date.today().isoformat()
 AUTH = "KI-Entwurf (Claude) vom {d} aus der Kernanalyse {c} (docs/VERDICHTUNG.md); {r}; keine fachliche Prüfung."
 REVIEWED = "von einer getrennten KI-Instanz gegen Text und Kernanalyse geprüft"
 UNREVIEWED = "noch nicht von einer getrennten Instanz geprüft"
@@ -123,7 +126,7 @@ def check(e, errs, warns):
 
 def run(books):
     ov = load_summary_overrides()
-    sel = {rid: e for rid, e in ov.items() if not books or e["core"].split("-")[1] in books}
+    sel = {rid: e for rid, e in ov.items() if not books or e["core"].split("-")[1] in books or "-".join(e["core"].split("-")[1:3]) in books}
     errs, warns = [], []
     cores = {}
     for e in {id(v): v for v in sel.values()}.values():

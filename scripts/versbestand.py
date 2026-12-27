@@ -32,6 +32,8 @@ def buecher():
 @functools.lru_cache(maxsize=None)
 def bestand(buch):
     """{Vers: Fall} für alle Verse des Buchs, bei denen Grundtext und Handschriften nicht alle übereinstimmen."""
+    if buch not in buecher():
+        raise SystemExit(f"{buch}: Diese Prüfung gilt nur für das Neue Testament. Im Alten entscheidet der UBS-Bericht (docs/VERSBESTAND.md): python3 scripts/zeugen.py --strittig {buch}")
     grund = {t["reference"] for p in (ROOT / "data/tokens").glob(f"SBLGNT-{buch}-[0-9][0-9][0-9].json") for t in lies(p).get("tokens") or []}
     texte = [lies(p)["verses"] if p.is_file() else {} for p in (ROOT / f"data/witness-texts/CNTR-GA{z}-{buch}.json" for z in ZEUGEN)]
     out = {}

@@ -16,7 +16,7 @@ Die Daten sind in **zwei Schichten** getrennt:
 - Quellen unter **nicht kommerziellen Lizenzen** (z. B. CC BY-NC, CC BY-NC-SA, Nutzungserklärungen wie bei CATSS) dürfen für den gemeinnützigen Betrieb verwendet werden.
 - Sie liegen **ausschliesslich in `data-nc/`**, jeder Datensatz trägt Lizenz und Quelle. Sie werden nie in Dateien des freien Kerns übernommen oder mit ihnen vermischt.
 - Kerndaten dürfen auf NC-Datensätze nicht verweisen; NC-Datensätze dürfen auf Kerndaten verweisen. So bleibt der Kern ohne NC-Daten vollständig nutzbar.
-- Ergebnisse, die aus einem Vergleich mit NC-Daten entstehen (z. B. eine Gesichertheitsbewertung, die eine NC-Quelle berücksichtigt), gehören ebenfalls in `data-nc/`.
+- Ergebnisse, die aus einem Vergleich mit NC-Daten entstehen (z. B. eine Gesichertheitsbewertung, die eine NC-Quelle berücksichtigt), gehören ebenfalls in `data-nc/`. Einen NC-Zeugen nur zu nennen («so auch die Peschitta»), ohne seinen Wortlaut zu übernehmen, ist ein Zitat und bleibt im freien Kern möglich, wenn das Ergebnis auch ohne ihn begründet ist; beruht es allein auf NC-Quellen, gehört es in `data-nc/` (`PROC-UEBERSETZUNG`, Schritt u3).
 - In der App werden NC-Inhalte mit ihrer Lizenz angezeigt; ein Export «nur freier Kern» lässt sie weg.
 - Vor einer Nutzung ausserhalb des gemeinnützigen Betriebs (z. B. Weitergabe an Dritte zu deren Zwecken) gelten die jeweiligen NC-Bedingungen.
 

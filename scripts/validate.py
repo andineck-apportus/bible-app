@@ -109,6 +109,18 @@ def heb_cons(word):
     return re.sub(r"[^\u05D0-\u05EA]", "", word or "")
 
 
+def arbeitstext(records, buch, _da={}):
+    """[(Kapitel, Vers), Text] eines Buchs aus den hochdeutschen Arbeitsübersetzungen, in Reihenfolge."""
+    if _da.get("von") is not records:
+        _da.clear()
+        _da["von"] = records
+        for rid in sorted(x for x in records if x.startswith("TRANS-") and x.endswith("-DE-WORKING")):
+            for ref, t in (records[rid][1].get("text_by_reference") or {}).items():
+                b, c, v = ref.split(".")
+                _da.setdefault(b, {}).setdefault((int(c), int(v)), t)
+    return sorted(_da.get(buch, {}).items())
+
+
 def main():
     errors = []
     warnings = []
@@ -354,6 +366,17 @@ def main():
                 errors.append(f"{rel}: core_basis verweist auf unbekannte Kernanalyse {cb.get('core')}")
             elif localizations.fingerprint(json.dumps({k: core.get(k) for k in ("core_de", "moments", "structure") if k != "structure" or core.get(k)}, ensure_ascii=False, sort_keys=True)) != cb.get("fingerprint"):
                 warnings.append(f"{rel}: Zusammenfassung veraltet – Kernanalyse {cb.get('core')} hat sich geändert; mit scripts/authoring/zusammenfassungen.py erneuern")
+        if r.get("type") == "core_analysis":
+            # Kernanalyse (docs/VERDICHTUNG.md): veraltet, wenn sich der Text bzw. eine Kernanalyse darunter seit der Prüfung geändert hat
+            for b_ in r.get("basis") or []:
+                if b_.get("record"):
+                    k_ = records.get(b_["record"], (None, {}))[1]
+                    soll_ = json.dumps({k: k_.get(k) for k in ("core_de", "moments", "structure") if k != "structure" or k_.get(k)}, ensure_ascii=False, sort_keys=True)
+                else:
+                    a_, z_ = (tuple(map(int, x.split(".")[1:])) for x in (b_["reference"].split("-") * 2)[:2])
+                    soll_ = " ".join(t for cv, t in arbeitstext(records, b_["reference"][:3]) if a_ <= cv <= z_)
+                if localizations.fingerprint(soll_) != b_["fingerprint"]:
+                    warnings.append(f"{rel}: Kernanalyse veraltet – {b_.get('record') or b_['reference']} hat sich seit der Prüfung geändert; erneut prüfen, dann mit scripts/authoring/kernanalyse.py erneuern")
         if r.get("type") == "lexicon" and not isinstance(r.get("entries"), dict):
             errors.append(f"{rel}: lexicon braucht entries als Objekt (Schlüssel → Eintrag)")
         if r.get("type") == "crossref_set":

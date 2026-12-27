@@ -251,7 +251,7 @@ def pruefe_mundart(texte, wo, streng=True):
     """Bricht ab, wenn ein Mundart-Text eine abgelöste Form der Lukas-Liste (MUNDART) oder – mit streng (Vorgabe) – einen
     Fund von scripts/mundart.py (docs/ZUERITUEUETSCH.md) enthält. Ausgenommen sind die Fehlalarme in FEHLALARM."""
     texte = list(_flach(list(texte)))
-    alt = sorted({w for t in texte for w in _WORT.findall(t) if w.lower() in MUNDART})
+    alt = sorted({f"{w} -> {MUNDART[w.lower()]}" for t in texte for w in _WORT.findall(t) if w.lower() in MUNDART})
     funde = sorted({f"{g} -> {neu} [{regel}]" for t in texte
                     for g, regel, neu in mundart.pruefe(_ohne_fehlalarm(t))}) if streng else []
     if alt or funde:

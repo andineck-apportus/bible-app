@@ -89,7 +89,7 @@ festgehalten; Übersetzungen der Felder als `localization` wie bei Zusammenfassu
 | `structure` | Strukturanalyse: Baumuster (`pattern`, auch mehrere), ihre Glieder (`elements`: Bezeichnung, Stelle, Verbindungen wie «→», Gegenpaar, Kinder) und die gewählte Darstellung (`visual`) |
 | `core_de` | Kernaussage in einem Satz: was will diese Einheit sagen? |
 | `purpose_de` | nur Buch und höher: wozu das Buch bzw. die Gruppe geschrieben ist (Zweck, Adressaten) |
-| `moments` | die tragenden Momente (Umfang je Ebene unten), je mit Bibelstelle, einem Satz, Begründung der Wahl, Erkennungsmoment und Schlüsselwörtern wörtlich aus der Übersetzung |
+| `moments` | die tragenden Momente (Umfang je Ebene unten), je mit Bibelstelle, einem Satz, Begründung der Wahl und Schlüsselwörtern wörtlich aus der Übersetzung (der Erkennungsmoment `recognition_de` gehörte zu den früheren Bildern und entfällt bei neuen Einheiten) |
 | `omitted_de` | was bewusst wegfällt, mit Grund |
 | `mode` | Textart: Erzählung, Rede, Gleichnis, Auftrag, Aussage, Aufzählung, Gebet (bei gemischten Einheiten je Moment) |
 | `voice` | wer im Text spricht (bei Briefen der Verfasser), bei Auftrag zusätzlich der Empfänger |
@@ -145,7 +145,8 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
 
 ## Werkzeug und Ablage
 
-- Eingabe der Bearbeiter: `scripts/authoring/kernanalysen_daten/<BUCH>.json` (eine Liste von Einheiten).
+- Eingabe der Bearbeiter: `scripts/authoring/kernanalysen_daten/<BUCH>.json` oder je Kapitel `<BUCH>-<KKK>.json` (eine Liste von Einheiten);
+  beim Übersetzen neuer Bücher nach [UEBERSETZEN.md](UEBERSETZEN.md).
 - `python3 scripts/authoring/kernanalyse.py [BUCH …]` prüft und schreibt `data/core-analyses/CORE-<suffix>.json`
   (Typ `core_analysis`).
 - Geprüft werden:
@@ -155,7 +156,9 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
   - Personen und Orte im Bildlexikon;
   - Momente höherer Ebenen aus Momenten der Ebene darunter.
 - `basis` hält Fingerabdrücke fest: beim Abschnitt des Textes, darüber der Kernanalysen der Kinder. Erneuert werden sie
-  nur mit `BIBLE_CORE_CONFIRM=1`, nach einer Prüfung.
+  nur mit `BIBLE_CORE_CONFIRM=1`, nach einer Prüfung; mit `BIBLE_CORE_CONFIRM=neu` (so `scripts/auftrag.py schreibe`) nur bei
+  Einheiten, die noch keinen oder einen erneuerten Prüfvermerk haben. Stimmt der Text nicht mehr mit dem Fingerabdruck
+  überein, meldet der Validator die Kernanalyse als veraltet.
 
 - Zusammenfassungen aus der Kernanalyse: `scripts/authoring/zusammenfassungen_daten/<BUCH>.json` (Hochdeutsch und
   Züritüütsch je Einheit), `python3 scripts/authoring/zusammenfassungen.py [BUCH …]` prüft Umfang und Momente und schreibt

@@ -39,9 +39,17 @@ def _span(rng):
     return b, int(c), int(v), int(z.split(".")[2]) if z else int(v)
 
 
+def ganze_buecher(verse):
+    """Bücher, bei denen jedes Kapitel übersetzt ist. Nur sie erscheinen in der App; die Daten eines angefangenen Buchs liegen
+    trotzdem schon auf main (docs/UEBERSETZEN.md). verse: alle übersetzten Verse."""
+    kapitel = {v.rsplit(".", 1)[0] for v in verse}
+    nav = json.loads((D / "navigation/NAV-PROT66-KJV.json").read_text(encoding="utf-8"))
+    return {b["code"] for b in nav["books"] if all(f"{b['code']}.{c}" in kapitel for c in range(1, len(b["verses_per_chapter"]) + 1))}
+
+
 def worked_sections(root=ROOT):
     """Ausgearbeitete Abschnitte: Texteinheiten oberster Ebene (nicht Teil einer anderen), deren Bereich eine
-    Arbeitsübersetzung aus dem Urtext hat; sortiert nach Bibelreihenfolge."""
+    Arbeitsübersetzung aus dem Urtext hat, aus ganz übersetzten Büchern; sortiert nach Bibelreihenfolge."""
     tu = _all("text-units")
     inner = {p for u in tu.values() for p in u.get("parts", [])}
     covered = set()
@@ -49,12 +57,13 @@ def worked_sections(root=ROOT):
         if t.get("translation_kind") == "literal_original_working" and t.get("status") != "deprecated":
             covered.update(t.get("text_by_reference", {}))
     order = {code: i for i, (code, _, _) in enumerate(refs.BOOKS)}
+    fertig = ganze_buecher(covered)
     out = []
     for k, u in tu.items():
         if k in inner or u.get("status") == "deprecated":
             continue
         b, c, v0, v1 = _span(u["range"])
-        if any(f"{b}.{c}.{v}" in covered for v in range(v0, v1 + 1)):
+        if b in fertig and any(f"{b}.{c}.{v}" in covered for v in range(v0, v1 + 1)):
             out.append((order.get(b, 999), c, v0, k))
     return [k for *_, k in sorted(out)]
 

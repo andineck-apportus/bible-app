@@ -56,6 +56,7 @@ Python 3, keine externen Pakete für die vorhandenen Skripte:
 python3 scripts/validate.py
 python3 scripts/test_validate.py
 python3 scripts/test_import.py
+python3 scripts/auftrag.py stand          # was übersetzt ist und was als Nächstes kommt (docs/UEBERSETZEN.md)
 python3 scripts/refs.py "Mk 3,22–30"   # Stelle in kanonische Form umwandeln
 python3 scripts/build_app.py            # App bauen (unter einer Minute)
 python3 -m http.server -d build/bible 8765   # ansehen: http://localhost:8765/

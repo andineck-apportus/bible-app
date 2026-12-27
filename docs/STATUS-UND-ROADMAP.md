@@ -20,6 +20,8 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 - **Apostelgeschichte:** Wortlaut von 8,37; 15,34; 24,7; 28,29 in `app/lesefluss/welt/zusatzverse.txt` ergänzen (der App-Bau verlangt es).
 - **Josua und Nehemia:** Die Hinweise der App sind für das Neue Testament formuliert. Für Jos 21,36–37 und Neh 7,68 braucht es eine eigene Beschriftung; für Jos 21,36–37 bricht der App-Bau sonst ab.
 
+**Weiter übersetzen ist geregelt (v1.20):** [UEBERSETZEN.md](UEBERSETZEN.md). `python3 scripts/auftrag.py stand` zeigt, was übersetzt ist, was reserviert ist und was als Nächstes kommt. Die offenen 54 Bücher ergeben 25 Aufträge zu höchstens 20 000 Wörtern. Die ersten zwei sind die Apostelgeschichte und die erste Hälfte von Genesis.
+
 **Vor der Übersetzung des Alten Testaments:**
 1. Erledigt (v1.14): Der textkritische Bericht der UBS (HOTTP) liegt mit 4515 Stellen in `data/textual-decisions/`.
 2. Erledigt (v1.15): Die Verszählung von Septuaginta, Vulgata, Peschitta und koptischen Texten ist umgerechnet ([BIBELSTELLEN.md](BIBELSTELLEN.md)). Bei 204 von 124 604 Versen ist die Zuordnung unsicher und als unsicher gekennzeichnet.

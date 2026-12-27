@@ -2,6 +2,17 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.20 — 2026-12-27 — Weiter übersetzen mit Standardaufträgen
+
+- **«Weiter übersetzen» ist festgelegt** ([UEBERSETZEN.md](docs/UEBERSETZEN.md)): Grenzen je Sitzung und je Bearbeiter, Ablauf in vier Stufen, Regeln für das Arbeiten nebeneinander und die Grundentscheide, die für alle Bücher gelten.
+- **Aufträge aus den Regeln erzeugt:** `scripts/auftrag.py` zeigt den Stand, wählt die nächsten Kapitel, reserviert sie und gibt die Aufträge für Sitzungen und Bearbeiter aus. Es entnimmt die Schritte den geltenden Prozessfassungen und meldet, wenn ein Schritt keiner Rolle zugeteilt ist.
+- **Ein Werkzeug für alle neuen Bücher:** `scripts/authoring/buch_text.py` ersetzt die eigenen Programme je Buch; für Jona ergibt es denselben Text und dieselbe Wortzuordnung. `scripts/arbeitsblatt.py` stellt je Kapitel Urtext, Grammatik, Lesarten, strittige Stellen und bisherige Wiedergaben zusammen.
+- **Kernanalysen und Zusammenfassungen je Kapitel** in eigenen Dateien; der Erkennungsmoment für die früheren Bilder ist keine Pflicht mehr.
+- **App:** Ein Buch erscheint erst, wenn alle Kapitel übersetzt sind; der App-Bau und die Bedienungstests kommen mit neuen Büchern ohne Vertiefung zurecht.
+- **Veraltete Kernanalysen fallen auf:** Ändert sich der Text nach der Prüfung, meldet es der Validator; die Grundlage wird nur noch mit einem neuen Prüfvermerk erneuert.
+- **Regeln präzisiert** nach einer unabhängigen Prüfung der Aufträge gegen das Regelwerk und den Bestand: «und» im Hebräischen, καί und δέ, ἰδού, χριστός als Titel, ἀδελφοί, ἔθνος, erzählendes Präsens in der Mundart, Artikel vor Jesus, dritte Rede-Ebene; Nennung nicht kommerziell lizenzierter Zeugen ([LIZENZEN.md](LIZENZEN.md)). Bekannte Abweichungen im Bestand stehen in [UEBERSETZEN.md](docs/UEBERSETZEN.md).
+- An den schon übersetzten Texten ändert sich nichts.
+
 ## v1.19 — 2026-12-27 — Welche Verse im Lesetext stehen
 
 - **Eine Regel für die ganze Bibel** ([VERSBESTAND.md](docs/VERSBESTAND.md), `PROC-UEBERSETZUNG@1.5`): Der Lesetext folgt dem Grundtext. Fehlt dort ein ganzer Vers, den die ältesten Handschriften haben, wird er aufgenommen (bisher nur Röm 16,25–27). Was im Grundtext steht, aber den ältesten Handschriften fehlt, bleibt im Text und ist gekennzeichnet.
