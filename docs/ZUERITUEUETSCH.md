@@ -59,8 +59,9 @@ welche Form gilt.
    Wortinnern nach Hochdeutsch (`Sunne`, `Himmel`, `alli`), nie am Wortanfang.
 10. **Partizip:** kein `gg-` oder `gch-` für die Vorsilbe ge-: `gange`, `gää`, `gässe`, `kauft`, `bracht`, `treit`
     (nicht «ggange», «ggää», «ggässe», «gchauft», «praacht»). Verben, die in der Mundart mit ch anfangen, behalten es
-    nach g-: `gchrüüziget`, `umgchehrt`, `gchochet`, `aagchündet`; einzige Ausnahme ist `kauft`/`verkauft`
-    (Merkblatt-Beispiel, allgemein üblich).
+    nach g-: `gchrüüziget`, `umgchehrt`, `gchochet`, `aagchündet`; einzige Ausnahme ist `kauft`
+    (Merkblatt-Beispiel, allgemein üblich). `verchauft` behält sein ch wie `verchaufe`, weil keine Vorsilbe ge-
+    dazukommt (so der ganze Bestand; festgehalten 2026-12-27, muttersprachlich nicht geprüft).
 11. **Wortgrenzen und Apostroph:** Wörter getrennt schreiben, auch Einbuchstabenwörter: `s Wort`, `d Frau`, `i de
     Wält`, `hät s gseh`, `z Jerusalem`. Kein Apostroph (`s Huus`, nicht «'s Huus»). Zusammen nur, was nicht mehr zu
     trennen ist: `gömmer`, `wämmer`, `hämmer`, `simmer`; sonst getrennt: `sind s`, `soll s`, `isch s` (nicht «sinds»).
