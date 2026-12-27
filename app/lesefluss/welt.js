@@ -247,15 +247,46 @@ function reisePunkte(f,W,H,frei,out){const o=welt().o,S=K.r.s,an=K.st1-1,N=new M
   for(const {I,x,y} of L){const on=I.includes(an),n=o.orte[S[I[0]][0]][0],w=n.length*7.4+8,passt=r=>r[0]>2&&r[2]<W-2&&!frei.some(q=>r[0]<q[2]&&r[2]>q[0]&&r[1]<q[3]&&r[3]>q[1]);
     const r=[[x+13,y-11,x+13+w,y+11,'re'],[x-13-w,y-11,x-13,y+11,'li'],[x-w/2,y+13,x+w/2,y+33,'un2'],[x-w/2,y-33,x+w/2,y-13,'ob']].find(r=>passt(r));if(r)frei.push(r);
     out.push(`<a class="rp${on?' on':''}${I[0]<K.st1?' da':''} ${r?r[4]:''}" href="#/orte/reise/${K.r.id}/${(on?an:I.find(i=>i>an)??I[0])+1}" style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px" aria-label="${I[0]+1}. ${esc(n)}"><i>${(on?an:I[0])+1}</i>${r?`<b>${esc(n)}</b>`:''}</a>`);}}
-function karteReise(id,st,sofort){const R2=reise(id),neu=K.r!==R2;K.r=R2;K.b='';K.sel=-1;K.st1=Math.min(R2.s.length,Math.max(0,st||0));const o=welt().o,P=R2.s.map(s=>o.orte[s[0]]);
-  if(neu||!K.st1){const X=P.map(p=>p[1]),Y=P.map(p=>p[2]),a=Math.min(...X),b=Math.max(...X),c=Math.min(...Y),d=Math.max(...Y),r=Math.max(.2,(b-a)*.13,(d-c)*.1);karteAuf(a-r,d+r,b+r,c-r,sofort);}
-  else{const [x,y]=kx(R2.s[K.st1-1][0]),[W,H]=seite(),h=K.w*H/W;if(x<K.x+K.w*.12||x>K.x+K.w*.88||y<K.y+h*.12||y>K.y+h*.85)karteFlug(x,y,K.w);else karteZeig();}
-  const e=$('#ortkarte'),n=K.st1,s=n&&R2.s[n-1],url=i=>`#/orte/reise/${id}${i?'/'+i:''}`;e.scrollTop=0;
-  e.innerHTML=`${s?`<div class="rs"><small>${esc(R2.n)} · ${n} von ${R2.s.length}</small><h3><a href="#/orte/${s[0]}">${esc(o.orte[s[0]][0])}</a></h3><p>${esc(s[2])}</p><p><a class="kn2" href="${refHref(s[1])}">${esc(refText(s[1]))}</a></p></div>`:`<h2>${esc(R2.n)}</h2><p class="satz ot">${esc(R2.t)}</p>`}`+
-    `<p class="rk">${n?`<a class="kn2" href="${url(n-1)}">${n>1?'‹ Zurück':'Übersicht'}</a>`:''}${n<R2.s.length?`<a class="kn1" href="${url(n+1)}">${n?`Weiter: ${esc(o.orte[R2.s[n][0]][0])}`:'Reise beginnen'} ›</a>`:`<a class="kn1" href="${url(0)}">Von vorn</a>`}</p>`+
-    `<ol class="rl">${R2.s.map((s,i)=>`<li${i===n-1?' class="on"':i<n?' class="da"':''}><a href="${url(i+1)}"${i===n-1?' aria-current="step"':''}><i>${i+1}</i><span><b>${esc(o.orte[s[0]][0])}</b>${i===n-1?'':`<small>${esc(s[2])}</small>`}</span></a></li>`).join('')}</ol>`+
-    `<p class="neben"><small>Menschen</small>${R2.p.map(x=>`<a href="#/menschen/${x}">${esc(mensch(x).n)}</a>`).join('')}</p><p class="neben"><small>Zeit</small><a href="#/zeit/${R2.e}">${esc(epoche(R2.e).kurz)}</a></p>`+
-    `<p class="leise" style="margin-top:16px">${R2.u?esc(R2.u)+' ':''}Die Linie verbindet die Orte gerade; der wirkliche Weg ist meist nicht bekannt. Entwurf, fachlich noch nicht geprüft.</p>`;}
+// ------------------------------------------------------------------ Abspielen
+// Reisen, Pläne und Gebiete laufen Schritt für Schritt von selbst. Jeder Schritt bleibt so lange, wie man zum Lesen braucht.
+// Selbst blättern ist jederzeit möglich, es läuft von dort weiter. Am Schluss, beim Verlassen und im Hintergrund hält es an.
+const SP={an:false,t:0,k:'',serie:'',tempo:1};
+const serieVon=r=>r.bau?'b:'+r.bau:r.reise?'r:'+r.reise:r.geb?'g':'',spielbar=r=>!!serieVon(r)&&!!welt();
+const spielKnopf=()=>`<button class="kn2 spk" data-do="spiel"></button>`;
+function spielDauer(){const e=$('.btext .satz')||$('.rl .on small')||$('#ortkarte .satz');return Math.max(5000,2500+55*(e?e.textContent.length:0))*SP.tempo;}
+function spielZeig(){for(const b of $$('[data-do=spiel]')){const t=SP.an?'Anhalten':'Abspielen';b.classList.toggle('laeuft',SP.an);b.innerHTML=(SP.an?IC.pause:IC.spiel)+(b.classList.contains('nb')?'':`<span>${t}</span>`);b.setAttribute('aria-label',t);b.dataset.tip=t;b.dataset.taste='Leertaste';}}
+function spielTakt(){   // nach jedem Zeichnen: neuer Schritt, neue Zeit
+  if(SP.an&&serieVon(cur)!==SP.serie)spielHalt();
+  const k=serieVon(cur)+'/'+(cur.geb||'')+'/'+(cur.st||0);if(SP.an&&k!==SP.k){SP.k=k;clearTimeout(SP.t);if(!neighbours(cur)[1])spielHalt();else{const d=spielDauer();W.style.setProperty('--sd',d+'ms');SP.t=setTimeout(spielVor,d);}}
+  spielZeig();}
+function spielHalt(){SP.an=false;SP.k='';clearTimeout(SP.t);spielZeig();}
+const spielZu=h=>{history.replaceState(null,'',h);show();};   // ohne Eintrag im Verlauf: «Zurück» führt vor das Abspielen
+function spielVor(){if(!SP.an)return;if($('dialog[open]')){SP.t=setTimeout(spielVor,1000);return;}const z=neighbours(cur)[1];z?spielZu(z.h):spielHalt();}
+const ersterSchritt=r=>r.bau?`#/plaene/${r.bau}/1`:r.reise?`#/orte/reise/${r.reise}/1`:'#/orte/gebiet/'+welt().g.z[0].id;
+const letzterSchritt=r=>r.bau?`#/plaene/${r.bau}/${bau(r.bau).s.length}`:r.reise?`#/orte/reise/${r.reise}/${reise(r.reise).s.length}`:'#/orte/gebiet/'+welt().g.z[welt().g.z.length-1].id;
+function spielUm(){if(!spielbar(cur))return;if(SP.an){spielHalt();return;}SP.an=true;SP.k='';SP.serie=serieVon(cur);if(!neighbours(cur)[1]||cur.reise&&!cur.st)spielZu(ersterSchritt(cur));else spielTakt();}
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&SP.an)spielHalt();});
+function karteReise(id,st,sofort){$('.og').classList.add('lauf');const R2=reise(id),neu=K.r!==R2;K.r=R2;K.b='';K.sel=-1;K.st1=Math.min(R2.s.length,Math.max(0,st||0));const o=welt().o,P=R2.s.map(s=>o.orte[s[0]]);
+  if(neu||!K.st1){const X=P.map(p=>p[1]),Y=P.map(p=>p[2]),a=Math.min(...X),b=Math.max(...X),c=Math.min(...Y),d=Math.max(...Y),r=Math.max(.2,(b-a)*.13,(d-c)*.1),q=r+(seite()[1]<430?(d-c)*.25:0);karteAuf(a-r,d+q,b+r,c-q,sofort);}   // auf einer niedrigen Karte Platz für die Knöpfe oben und unten
+  else{const [x,y]=kx(R2.s[K.st1-1][0]),[W,H]=seite(),h=K.w*H/W,rd=Math.max(.13,62/H);if(x<K.x+K.w*.12||x>K.x+K.w*.88||y<K.y+h*rd||y>K.y+h*(1-rd))karteFlug(x,y,K.w);else karteZeig();}
+  const e=$('#ortkarte'),n=K.st1,L=$('.rlauf',e),url=i=>`#/orte/reise/${id}${i?'/'+i:''}`;
+  if(L&&L.dataset.r===id){laufHin(n,sofort);return;}
+  // Die Liste wird einmal gezeichnet; beim Weitergehen gleitet sie, die aktuelle Station steht immer an derselben Stelle.
+  e.innerHTML=`<div class="rkopf"><p><b>${esc(R2.n)}</b><small aria-live="polite"></small></p><p class="rk"></p></div><div class="rlauf" data-r="${id}" tabindex="-1"><p class="satz ot">${esc(R2.t)}</p>`+
+    `<ol class="rl">${R2.s.map((s,i)=>`<li><a href="${url(i+1)}"><i>${i+1}</i><span><b>${esc(o.orte[s[0]][0])}</b><small>${esc(s[2])}</small></span></a><div class="mehr"><p><a class="kn2" href="${refHref(s[1])}">${esc(refText(s[1]))}</a><a class="kn2" href="#/orte/${s[0]}">Zum Ort</a></p></div></li>`).join('')}</ol>`+
+    `<div class="rende"><p class="neben"><small>Menschen</small>${R2.p.map(x=>`<a href="#/menschen/${x}">${esc(mensch(x).n)}</a>`).join('')}</p><p class="neben"><small>Zeit</small><a href="#/zeit/${R2.e}">${esc(epoche(R2.e).kurz)}</a></p>`+
+    `<p class="leise" style="margin-top:16px">${R2.u?esc(R2.u)+' ':''}Die Linie verbindet die Orte gerade; der wirkliche Weg ist meist nicht bekannt. Entwurf, fachlich noch nicht geprüft.</p></div><div class="rluft"></div></div>`;
+  e.scrollTop=0;for(const k of ['wheel','touchstart','pointerdown'])$('.rlauf',e).addEventListener(k,()=>{LAUF++;},{passive:true});laufHin(n,true);}
+let LAUF=0;const ANKER=56;   // so weit unter dem Kopf steht die aktuelle Station; darüber bleibt ein Rest der vorigen sichtbar
+const schrittKnoepfe=(zurueck,vor,anfang)=>`${zurueck?`<a class="kn2 rund" href="${zurueck}" aria-label="Zurück" ${tip('Zurück','←')}>${IC.zurueck}</a>`:`<span class="kn2 rund aus" aria-hidden="true">${IC.zurueck}</span>`}${spielKnopf()}<a class="kn1" href="${vor||anfang}" ${tip(vor?'Weiter':'Von vorn',vor?'→':'')}>${vor?'Weiter ›':'Von vorn'}</a>`;
+function laufHin(n,sofort){const e=$('#ortkarte'),R2=K.r,url=i=>`#/orte/reise/${R2.id}${i?'/'+i:''}`,L=$('.rlauf',e),A=$$('.rl>li',L),x=A[n-1],my=++LAUF,oben=y=>y.getBoundingClientRect().top-L.getBoundingClientRect().top,von=x?oben(x):0,s0=L.scrollTop;
+  $('.rkopf small',e).textContent=n?`Station ${n} von ${A.length}`:`${A.length} Stationen`;$('.rk',e).innerHTML=schrittKnoepfe(n?url(n-1):'',n<A.length?url(n+1):'',url(0));
+  A.forEach((y,i)=>{y.classList.toggle('on',i===n-1);y.classList.toggle('da',i<n-1);const a=$('a',y);i===n-1?a.setAttribute('aria-current','step'):a.removeAttribute('aria-current');$('.mehr',y).inert=i!==n-1;});
+  $('.rluft',L).style.height=L.clientHeight+'px';   // Luft, damit auch die letzte Station den Platz erreicht; am Ende nur so viel wie nötig
+  const ziel=x?ANKER:0,luft=()=>{const r=$('.rluft',L),q=x||A[0];r.style.height=Math.max(0,L.clientHeight-ANKER-(r.getBoundingClientRect().top-q.getBoundingClientRect().top))+'px';};
+  L.classList.toggle('sofort',!!sofort);const setz=p=>{if(x)L.scrollTop+=oben(x)-(von+(ziel-von)*p);else L.scrollTop=s0*(1-p);};if(x)setz(0);
+  if(sofort||matchMedia('(prefers-reduced-motion:reduce)').matches){L.classList.add('sofort');setz(1);luft();return;}
+  const t0=performance.now(),D=520,go=t=>{if(my!==LAUF||!L.isConnected)return;const p=Math.min(1,Math.max(0,(t-t0)/D));setz(1-(1-p)**3);if(p<1)requestAnimationFrame(go);else luft();};requestAnimationFrame(go);}
 // Gebiete: wer zu welcher Zeit wo lebte oder herrschte (gebiete.txt). Bei Reisen und Büchern erscheinen sie von selbst, wenn sie zur Zeit passen.
 const ringe=R=>{const o=welt().o;return R.map(r=>'M'+r.map(([a,b])=>`${((a-o.lon0)*o.kx).toFixed(1)} ${((o.la1-b)*o.s).toFixed(1)}`).join('L')+'Z').join('');};
 const gebiet=id=>welt().g.z.find(g=>g.id===id),gebietZeit=e=>K.gaus?null:welt().g.z.find(g=>g.e===e)||null,gebietBuch=b=>{const Z=welt().z.filter(e=>e.b.some(x=>x[0]===b));return Z.length===1?gebietZeit(Z[0].id):null;};
@@ -287,14 +318,14 @@ function karteGebiet(id,n,sofort){const g=gebiet(id),neu=K.g!==g||K.r||K.b||K.se
   const e=$('#ortkarte'),x=g.g[K.gn],o=welt().o;e.scrollTop=0;
   const orte=x?o.orte.map((_,i)=>i).filter(i=>!o.orte[i][3]&&!o.orte[i][4]&&o.t[i]&&imRing(x.p,o.orte[i][1],o.orte[i][2])).sort((a,b)=>rang(b)-rang(a)).slice(0,8):[];
   e.innerHTML=`<nav class="gzt" aria-label="Zeit">${welt().g.z.map(y=>`<a href="#/orte/gebiet/${y.id}"${y===g?' aria-current="true"':''}>${esc(y.k)}</a>`).join('')}</nav>`+
-    (x?`<div class="rs"><small>${esc(g.n)}</small><h3><i class="gf${x.c}"></i>${esc(x.n)}</h3><p>${rich(x.t)}</p><p><a class="kn2" href="${refHref(x.r)}">${esc(refText(x.r))}</a></p>${orte.length?`<p class="neben"><small>Orte darin</small>${orte.map(i=>`<a href="#/orte/${i}">${esc(o.orte[i][0])}</a>`).join('')}</p>`:''}</div>`:`<h2>${esc(g.n)}</h2><p class="leise">${jahreG(g)}</p><p class="satz ot">${rich(g.t)}</p><p style="margin-top:12px"><a class="kn2" href="${refHref(g.r)}">${esc(refText(g.r))}</a></p>`)+
+    (x?`<div class="rs"><small>${esc(g.n)}</small><h3><i class="gf${x.c}"></i>${esc(x.n)}</h3><p>${rich(x.t)}</p><p><a class="kn2" href="${refHref(x.r)}">${esc(refText(x.r))}</a></p>${orte.length?`<p class="neben"><small>Orte darin</small>${orte.map(i=>`<a href="#/orte/${i}">${esc(o.orte[i][0])}</a>`).join('')}</p>`:''}</div>`:`<h2>${esc(g.n)}</h2><p class="leise">${jahreG(g)}</p><p class="satz ot">${rich(g.t)}</p><p class="rk"><a class="kn2" href="${refHref(g.r)}">${esc(refText(g.r))}</a>${spielKnopf()}</p>`)+
     (x?detailListe(g,x):'')+`<ul class="gbl">${g.g.map((y,i)=>`<li><a href="#/orte/gebiet/${id}/${i+1}"${i===K.gn?' aria-current="true"':''}><i class="gf${y.c}"></i><span><b>${esc(y.n)}</b>${i===K.gn?'':`<small>${plain(y.t)}</small>`}</span></a></li>`).join('')}</ul>`+
     (x?'':detailListe(g))+koenigeHtml(g,x?({'Israel (Nordreich)':'Israel','Juda (Südreich)':'Juda','Juda':'Juda','Israel':'Alle Stämme'})[x.n]||'-':'')+`<p class="neben"><small>Zeit</small><a href="#/zeit/${g.e}">${esc(epoche(g.e).kurz)}</a></p><p class="leise" style="margin-top:16px">${rich(g.u)} Die Grenzen sind darum grob gezeichnet. Entwurf, fachlich noch nicht geprüft.</p>`;}
 function gebietWeg(){if(K.gw){location.hash='#/orte';return;}K.gaus=true;gebietSetz(null);karteZeig();}
 // Massstab: ein runder Wert, der in den Balken passt; gerechnet für die Mitte der Karte, weil sie weiter nördlich gedehnter ist
 function massZeig(e,W,h){const o=welt().o,b=o.la1-(K.y+h/2)/o.s,kmPx=K.w/W/o.kx*111.32*Math.cos(b*Math.PI/180),max=(W<600?72:130)*kmPx,z=10**Math.floor(Math.log10(max)),n=[5,2,1].find(x=>x*z<=max)*z,m=$('.kmass',e);K.mass=[n,n/kmPx];
   $('span',m).textContent=n>=1?n.toLocaleString('de-CH')+' km':n*1000+' m';m.style.setProperty('--b',(n/kmPx).toFixed(1)+'px');}
-function karteStand(r,sofort){const von=kwahl();if(r.reise){gebietSetz(gebietZeit(reise(r.reise).e));karteReise(r.reise,r.st,sofort);}else if(r.geb)karteGebiet(r.geb,r.st,sofort);else{const zurueck=r.id===undefined&&(K.r||K.g&&!K.b);if(zurueck)gebietSetz(null);if(K.r||zurueck){K.r=null;K.ord=null;if(zurueck&&!sofort)karteAuf(...GEBIET.alles);}ortWahl(r.id===undefined?-1:r.id,sofort);}if(von!==kwahl()&&$('#kwahl'))$('#kwahl').innerHTML=karteAuswahl();}
+function karteStand(r,sofort){const von=kwahl();if(r.reise){gebietSetz(gebietZeit(reise(r.reise).e));karteReise(r.reise,r.st,sofort);}else if($('.og').classList.remove('lauf'),r.geb)karteGebiet(r.geb,r.st,sofort);else{const zurueck=r.id===undefined&&(K.r||K.g&&!K.b);if(zurueck)gebietSetz(null);if(K.r||zurueck){K.r=null;K.ord=null;if(zurueck&&!sofort)karteAuf(...GEBIET.alles);}ortWahl(r.id===undefined?-1:r.id,sofort);}if(von!==kwahl()&&$('#kwahl'))$('#kwahl').innerHTML=karteAuswahl();}
 // Unter der Maus: das ganze Gebiet, auch wenn sie auf seinem Namen steht
 function gebietHin(i){$$('#karte .gbs path').forEach(p=>p.classList.toggle('hin',+p.dataset.gb===i));}
 function landZeig(i){const e=$('#karte');if(!e||K.la===i)return;K.la=i;$$('.ls .an',e).forEach(x=>x.classList.remove('an'));const b=$('.kl',e),p=i>=0&&K.heute&&$(`.ls [data-l="${i}"]`,e);if(p)p.classList.add('an');b.hidden=!p;if(p)b.textContent='Heute: '+welt().o.land[i][0];}
@@ -337,7 +368,8 @@ function karteStart(r){K.ord=null;K.gp=null;K.gaus=false;if(!K.b)gebietSetz(null
     const L=(K.ord||[]).filter(i=>o[i][4]===0).map(i=>{const q=kx(i);return [Math.hypot(q[0]-x,q[1]-y)/f,i];}).filter(q=>q[0]<(K.g?9:22)).sort((a,b)=>a[0]-b[0]);if(!L.length){const gb=v.target.dataset&&v.target.dataset.gb;if(K.g&&gb!=null){location.hash=`#/orte/gebiet/${K.g.id}/${+gb+1}`;return;}if(K.heute)landZeig(+(v.target.dataset&&v.target.dataset.l||-1));return;}const eng=new Set(L.map(q=>o[q[1]][1]+','+o[q[1]][2])).size;
     if(eng>1&&K.w>40&&L[1][0]-L[0][0]<9){const [cx,cy]=kx(L[0][1]);karteFlug(cx,cy,K.w/3.2);}else location.hash='#/orte/'+L[0][1];});
   e.addEventListener('pointermove',v=>{if(v.pointerType==='mouse'&&K.heute&&!P.size)landZeig(+(v.target.dataset&&v.target.dataset.l||-1));});e.addEventListener('pointerleave',()=>{landZeig(-1);gebietHin(-1);});e.addEventListener('pointerover',v=>{if(v.pointerType!=='mouse')return;const d=v.target.closest?.('[data-gb],[data-gn]')?.dataset;gebietHin(d?+(d.gb??d.gn):-1);});
-  e.addEventListener('keydown',v=>{const s=K.w*.15,m={ArrowLeft:[-s,0],ArrowRight:[s,0],ArrowUp:[0,-s],ArrowDown:[0,s]}[v.key];if(m&&v.target===e){v.preventDefault();v.stopPropagation();K.x+=m[0];K.y+=m[1];karteZeig();}else if(v.key==='+'||v.key==='-')karteZoom(v.key==='+'?1.5:1/1.5);});}
+  e.addEventListener('keydown',v=>{const s=K.w*.15,m={ArrowLeft:[-s,0],ArrowRight:[s,0],ArrowUp:[0,-s],ArrowDown:[0,s]}[v.key];if((cur.reise||cur.geb)&&!v.shiftKey&&/Left|Right/.test(v.key))return;   // links und rechts blättern hier, mit Umschalt schieben sie die Karte
+    if(m&&v.target===e){v.preventDefault();v.stopPropagation();K.x+=m[0];K.y+=m[1];karteZeig();}else if(v.key==='+'||v.key==='-')karteZoom(v.key==='+'?1.5:1/1.5);});}
 
 // ------------------------------------------------------------------ Die vier Zugänge auf der obersten Ebene
 const zugangHtml=()=>`<section class="gruppe"><h2>Anders eintauchen</h2><div class="zugang">`+
@@ -367,8 +399,7 @@ function bauPlan(b,s){const B=bauBox(b,s),m=s.m0?0:b.mass??(b.geo?1:.5),ziel=(B[
 function bauHtml(r){const b=bau(r.bau),n=Math.min(b.s.length,Math.max(1,r.st||1)),s=b.s[n-1],u=i=>`#/plaene/${b.id}/${i}`,hat=x=>s.f.some(f=>f[0].includes(x));
   return `<div class="kopfz km"><div><a class="zur" href="#/plaene">‹ Alle Pläne</a><h1>${esc(bauTitel(b))}</h1><p class="satz">${rich(b.t)}</p></div></div>${(G=>G.length>1?`<nav class="ansicht bwahl" aria-label="Plan">${G.map(x=>`<a href="#/plaene/${x.id}"${x===b?' aria-current="page"':''}>${esc(x.n.replace('Der ',''))}</a>`).join('')}</nav>`:'')(welt().bz.filter(x=>x.gruppe===b.gruppe&&(!x.neben||x===b)))}`+
     `<nav class="bzeit" aria-label="Zeiten">${b.s.map((x,i)=>`<a href="${u(i+1)}" class="${i<n-1?'da':''}"${i===n-1?' aria-current="step"':''}${tip(x.n)}><i></i>${esc(x.j)}</a>`).join('')}</nav>`+
-    `<div class="bau">${bauPlan(b,s)}<div class="btext" aria-live="polite"><small>${esc(s.j)}</small><h2>${esc(s.n)}</h2><p class="satz">${rich(s.t)}</p>${s.r.length?`<p class="bref">${s.r.map(x=>`<a class="kn2" href="${refHref(x)}">${esc(refText(x))}</a>`).join('')}</p>`:''}`+
-    `<p class="rk">${n>1?`<a class="kn2" href="${u(n-1)}">‹ ${esc(b.s[n-2].j)}</a>`:''}${n<b.s.length?`<a class="kn1" href="${u(n+1)}">${esc(b.s[n].j)} ›</a>`:`<a class="kn1" href="${u(1)}">Von vorn</a>`}</p>`+
+    `<div class="bau">${bauPlan(b,s)}<div class="btext"><p class="rk">${schrittKnoepfe(n>1?u(n-1):'',n<b.s.length?u(n+1):'',u(1))}</p><div aria-live="polite"><small>${esc(s.j)}</small><h2>${esc(s.n)}</h2><p class="satz">${rich(s.t)}</p>${s.r.length?`<p class="bref">${s.r.map(x=>`<a class="kn2" href="${refHref(x)}">${esc(refText(x))}</a>`).join('')}</p>`:''}</div>`+
     `<ul class="bleg">${hat('+')&&b.neu!==''?'<li class="neu"><i></i>neu in dieser Zeit</li>':''}${hat('x')?'<li class="zst"><i></i>zerstört</li>':''}${hat('?')?'<li class="vage"><i></i>Lage oder Mass ungewiss</li>':''}${s.f.some(([,k])=>b.f[k][1]==='weg')?'<li class="wegl"><i></i>Weg, ungefähr</li>':''}</ul></div></div>`+
     (b.id==='tempel'?tempelVergleich():'')+`<p class="leise" style="margin-top:24px;max-width:46em">${rich(b.u)} Eigene, schematische Zeichnung. Entwurf, fachlich noch nicht geprüft.</p><p class="neben"><small>Auf der Karte</small>${b.o.filter((i,n)=>b.o.findIndex(j=>welt().o.orte[j][0]===welt().o.orte[i][0])===n).map(i=>`<a href="#/orte/${i}">${esc(welt().o.orte[i][0])}</a>`).join('')}</p>`;}
 function bauMitte(){for(const a of $$('.bzeit [aria-current],.bwahl [aria-current]'))a.parentNode.scrollLeft=a.offsetLeft-a.parentNode.offsetLeft-a.parentNode.clientWidth/2+a.offsetWidth/2;}

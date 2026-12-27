@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.7 — 2026-12-27 — Abspielen und Tasten
+
+- Reisen, Pläne und Gebiete laufen auf Wunsch von selbst, im Lesetempo und jederzeit anhaltbar.
+- Reisen: Die aktuelle Station steht immer an derselben Stelle, die Liste gleitet; die Knöpfe bleiben an ihrem Platz, auch bei den Plänen.
+- Tasten: Leertaste (auch im Stammbaum), ← →, Home und End. Auf der angewählten Karte einer Reise blättern ← → jetzt, statt sie zu verschieben.
+
 ## v1.6 — 2026-12-27 — Vier Pläne zu den Evangelien, Menschen in ihrer Zeit
 
 - Neu: See Gennesaret, Haus in Kafarnaum, Boot, Grab (Entwurf, fachlich nicht geprüft).

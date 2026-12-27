@@ -148,6 +148,11 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     (Mensch, Auto) macht die Grösse fassbar.
 55. **Jeder Mensch steht in seiner Zeit.** Wer keine Familie auf der Bahn hat, steht in seiner Epoche; in der Zeit der zwei Reiche beim
     König von Juda, zu dessen Zeit die Bibel von ihm erzählt (`BEI` in `welt.js`, mit Stelle). Eine Prüfung stellt das für alle sicher.
+56. **Was Schritte hat, lässt sich abspielen.** Reisen, Pläne und Gebiete haben denselben Knopf und dieselben Tasten: Leertaste spielt ab
+    und hält an, ← → blättern, Home und End springen an Anfang und Schluss. Ein Schritt bleibt so lange, wie man zum Lesen braucht,
+    mindestens fünf Sekunden; ein feiner Balken zeigt die Zeit. Selbst blättern geht jederzeit, am letzten Schritt hält es an.
+57. **Beim Weitergehen springt nichts.** Die Knöpfe stehen fest über dem Inhalt und behalten Platz und Grösse. In einer Liste von
+    Schritten steht der aktuelle immer an derselben Stelle, gross und vollständig; die Liste gleitet darunter durch.
 
 ## Inhalte zu Menschen, Orten und Zeit
 
