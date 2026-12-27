@@ -23,6 +23,7 @@ import sys
 import build_source_map
 import fassungen
 import lesefluss_welt
+import versbestand
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 QUELLE, ZIEL, BUCH, ZWISCHEN = ROOT / "app/lesefluss", ROOT / "build/bible", ROOT / "build/buecher", ROOT / "build/app-daten.json"
@@ -161,6 +162,9 @@ def teilen():
         B, Z, W, N = hol(f"b/{b}"), hol(f"z/{b}"), hol(f"w/{b}"), {} if os.environ.get("BIBLE_APP_NO_NC") else hol(f"n/{b}")
         L = {lg: x for lg in sprachen if (x := hol(f"l/{lg}/{b}")).get("layer", {}).get("text")}
         P[f"k/{b}.0"] = {"p": W["p"], "b": W["b"]}
+        aufgenommen = [r for r, f in versbestand.bestand(b).items() if f == "aufgenommen"] if b in versbestand.buecher() else []
+        # Die Beschriftung «Fehlt in den ältesten Handschriften» ist für das Neue Testament formuliert
+        assert b in versbestand.buecher() or not any("⟦" in t for x in L.values() for t in x["layer"]["text"].values()), f"{b}: Kennzeichnung ⟦ ⟧ im Alten Testament braucht eine eigene Beschriftung"
         for lg, x in L.items():
             T = x["layer"]
             hat[lg] |= {s["id"] for s in S if s["b"] == b and any(T["text"].get(r) for r in s["verse"])}
@@ -168,7 +172,7 @@ def teilen():
             for r in sorted(T["text"], key=platz):
                 if not f or f[-1][2] != T.get("fassung", {}).get(r, ""):
                     f.append([*platz(r), T.get("fassung", {}).get(r, "")])
-            P[f"l/{lg}/{b}"] = {"text": T["text"], "f": f, "var": sorted({a["ref"] for a in T.get("alternatives", []) if a["effect"] != "gering"})}
+            P[f"l/{lg}/{b}"] = {"text": T["text"], "f": f, "var": sorted({a["ref"] for a in T.get("alternatives", []) if a["effect"] != "gering"} | {r for r in aufgenommen if T["text"].get(r)})}
         # Kontext: ein Abschnitt liegt immer ganz in einem Paket, auch wenn er über das Kapitel hinausgeht
         for c in sorted({s["a"][0] for s in S if s["b"] == b}):
             hier = [s for s in S if s["b"] == b and s["a"][0] == c]
@@ -201,6 +205,8 @@ def teilen():
                                        for v in B.get("variants", []) if v["id"] in gebraucht and kap(v["ref"]) == c},
                  "ed_extra": {r: [nur(e, "grc", "eds") for e in x] for r, x in B.get("ed_extra", {}).items() if kap(r) == c},
                  "e": {r: t for r, t in W["e"].items() if kap(r) == c}}
+            if auf := [r for r in aufgenommen if kap(r) == c]:   # im Lesetext, obwohl die Grundausgabe den Vers nicht hat (docs/VERSBESTAND.md)
+                U["auf"] = auf
             for w in B["words"]:
                 if kap(w["ref"]) == c:   # [Nummer, Wort, Grundform, Umschrift (Hebräisch) bzw. Wort ohne Zeichen, Nummer im hebräischen Schriftwort]
                     U["w"].setdefault(w["ref"], []).append([w["n"], w["text"], (w.get("mac") or {}).get("lemma") or "", w.get("wtr") or (w["word"] if w.get("word", w["text"]) != w["text"] else ""), w.get("word_no") or 0])

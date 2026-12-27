@@ -113,9 +113,11 @@ function nachgeladen(n){   // ein Paket ist da (oder nicht zu haben): zeichnen, 
   if(CTX.tab==='notizen'&&c.contains(document.activeElement)){const t=$('[data-tab=verweise]',c),s=cur.lv>4?cur.s:selSec,vw=s&&PACK[n]&&verweiseVon(s,cur.lv===6?{c:cur.c,v:cur.v}:null);if(t&&vw)t.disabled=!(vw[0].length+vw[1].length);return;}   // wer schreibt, wird nicht unterbrochen
   drawCtx();}
 const versDazu=()=>{const n=UN(cur.b,cur.c);if(!PACK[n])load(n).catch(()=>{});};
-// ⟦ ⟧ in den Daten umschliessen, was in den ältesten Handschriften fehlt. Gezeigt wird es mit Strich und Beschriftung; ZU: Vers → Stelle, an der es beginnt.
-const ZU={};
-function zusaetze(b){const T=(PACK[SL+b]||{}).text;if(!T||ZU[b])return;ZU[b]=1;let an=false;for(const k in T){const t=T[k],i=t.indexOf('⟦');if(an)ZU[k]=0;if(i>=0){ZU[k]=i;an=true;}if(t.includes('⟧'))an=false;if(/[⟦⟧]/.test(t))T[k]=t.replace(/[⟦⟧]/g,'');}}
+// ⟦ ⟧ in den Daten umschliessen, was in den ältesten Handschriften fehlt (docs/VERSBESTAND.md). Gezeigt wird es mit Strich und Beschriftung; ZU: Vers → Stelle, an der es beginnt,
+// ZA: Verse, mit denen eine solche Stelle anfängt (nur dort steht die Beschriftung; Mt 16,3 führt weiter, was in 16,2 beginnt).
+// Ein öffnendes « direkt davor rückt mit hinein, damit es nicht allein am Zeilenende steht.
+const ZU={},ZA=new Set();
+function zusaetze(b){const T=(PACK[SL+b]||{}).text;if(!T||ZU[b])return;ZU[b]=1;let an=false;for(const k in T){const t=T[k],i=t.indexOf('⟦');if(an)ZU[k]=0;if(i>=0){ZU[k]=i-(t[i-1]==='«');if(!i)ZA.add(k);an=true;}if(t.includes('⟧'))an=false;if(/[⟦⟧]/.test(t))T[k]=t.replace(/[⟦⟧]/g,'');}}
 const text=(b,c,v)=>((PACK[SL+b]||{}).text||{})[`${b}.${c}.${v}`]||'';
 // Zitat nach docs/VERSIONIERUNG.md: Stelle, Kurzname der Übersetzung, Datum der Fassung. Noch nicht veröffentlicht: ohne Datum (meint die neueste).
 function zitat(b,c,v){let d='';for(const [k,w,x] of (PACK[SL+b]||{}).f||[]){if(k>c||k===c&&w>v)break;d=x;}return `${refText(`${b}.${c}.${v}`)} (${SPR.kurz}${d?', '+d.split('-').reverse().join('.'):''})`;}
@@ -354,7 +356,7 @@ let FLOW='';
 function drawFlow(r){
   const B=BOOK[r.b];let h='',ch=0,zu=false;
   for(const s of secsOf(r.b)){const vs=versesOf(s);let open=false;
-    const zuBei=k=>ZU[`${r.b}.${k.c}.${k.v}`]===0,abs=k=>{const z=zuBei(k);h+=`${open?'</p>':''}<p${z?` class="zus${zu?'':' erst'}"`:''}>`;zu=z;open=true;};
+    const zuBei=k=>ZU[`${r.b}.${k.c}.${k.v}`]===0,abs=k=>{const z=zuBei(k);h+=`${open?'</p>':''}<p${z?` class="zus${ZA.has(`${r.b}.${k.c}.${k.v}`)?' erst':''}"`:''}>`;zu=z;open=true;};
     const kap=c=>{h+=`${open?'</p>':''}${ch?'</section>':''}<section class="kap" data-c="${c}"><h2 class="kn"${B.n===1?' hidden':''}><b>${c}</b><span>${esc(chTitle(r.b,c))}</span></h2>`;ch=c;open=false;};
     if(vs[0].c!==ch)kap(vs[0].c);h+=`<h3><button data-auf="${esc(s.id)}" title="Aufbau und Kontext zeigen">${esc(plain(s.title))}</button></h3>`;
     for(const k of vs){if(k.c!==ch)kap(k.c);if(!open||zuBei(k)!==zu)abs(k);h+=verseHtml(r.b,k.c,k.v);}h+='</p>';}
@@ -408,8 +410,8 @@ function lesartHtml(a){   // zwei Fassungen untereinander: was dasteht und was a
 }
 const EDX={Treg:'Tregelles',TR:'Textus Receptus',Byz:'Byzantinischer Text',NA28:'Nestle-Aland 28',NA27:'Nestle-Aland 27',WH:'Westcott-Hort',Tyn:'Tyndale House',SBL:'SBLGNT'};
 function fehltHtml(ref){   // der ganze Vers fehlt in der Grundausgabe (SBLGNT): sagen, was ihn hat; der griechische Wortlaut steht oft beim Vers davor oder hier
-  const U=UR(cur.b,cur.c),x=(U.ed_extra||{})[ref]||[],t=(U.e||{})[ref];
-  return `<p class="satz" style="margin-top:14px;font-size:18px">Dieser Vers steht nicht in der griechischen Ausgabe, aus der hier übersetzt wird (SBLGNT). Er gilt meist als spätere Ergänzung.</p>${t?`<div class="zusatz"><p class="vers">${esc(t)}</p><p class="leise">So lautet er in: ${esc([...new Set(x.flatMap(e=>e.eds))].map(n=>EDX[n]||n).join(', '))}. Eigene Übersetzung, noch nicht geprüft.</p></div>`:''}<p class="leise zuh">${fehltIn(ref)} <button class="txl" data-tab="urtext">Alle Handschriften</button></p>`;}
+  const z=zeugenVon(ref),alt=z?z.nein.filter(x=>/^Codex (Sinaiticus|Vaticanus)$/.test(x[1])).length:0,U=UR(cur.b,cur.c),x=(U.ed_extra||{})[ref]||[],t=(U.e||{})[ref];
+  return `<p class="satz" style="margin-top:14px;font-size:18px">Dieser Vers steht nicht in der griechischen Ausgabe, aus der hier übersetzt wird (SBLGNT)${alt>1?', und er fehlt in den ältesten erhaltenen Handschriften':alt?'. Die ältesten erhaltenen Handschriften sind sich nicht einig':''}.</p>${t?`<div class="zusatz"><p class="vers">${esc(t)}</p><p class="leise">So lautet er in: ${esc([...new Set(x.flatMap(e=>e.eds))].map(n=>EDX[n]||n).join(', '))}. Eigene Übersetzung, noch nicht geprüft.</p></div>`:''}<p class="leise zuh">${fehltIn(ref)} <button class="txl" data-tab="urtext">Alle Handschriften</button></p>`;}
 const letter=c=>!!c&&/\p{L}/u.test(c);
 function placeGroups(t,G){const used=[],out=[],last={},free=(a,b)=>!used.some(([x,y])=>a<y&&x<b);
   const find=(p,from)=>{for(let i=t.indexOf(p,from);i>=0;i=t.indexOf(p,i+1)){const j=i+p.length;if(!(letter(t[i-1])&&letter(p[0]))&&!(letter(t[j])&&letter(p[p.length-1]))&&free(i,j))return i;}return -1;};
@@ -440,7 +442,7 @@ function drawVers(){
   h+=markJoin(S);
   if(ZU[ref])h+='</span>';
   h+=(MV[ref]||[]).filter(([k])=>k.n).map(([k])=>`<button class="nz h${k.f===''?8:k.f}" data-notiz="${k.id}" aria-label="Notiz öffnen">${IC.notiz}</button>`).join('');
-  $('#main').innerHTML=`<div class="tief"><p class="eb"><a href="${url.les(b,s.c0,s.v0)}">${esc(plain(s.title))}</a></p><h1>${esc(BOOK[b].de)} ${c},${v}</h1>${t?`<p class="vers v" data-r="${ref}"><span class="t">${h}</span></p>${ref in ZU?`<p class="leise zuh">${ZU[ref]?'Der abgesetzte Teil':'Dieser Vers'} fehlt in den ältesten erhaltenen Handschriften und gilt meist als spätere Ergänzung. ${ZU[ref]?'':fehltIn(ref)} <button class="txl" data-tab="urtext">Alle Handschriften</button></p>`:''}<p class="akt" style="margin-top:14px"><button class="kn2" data-do="versmarke">${IC.notiz}Markieren</button></p>${eigenHtml(b)}<p class="leise zit">Zitieren als <span>${esc(zitat(b,c,v))}</span> <button class="txl" data-do="zitat">Vers kopieren</button></p>`:da?fehltHtml(ref):''}`+(da?'':FEHL[UN(b,c)]?fehlHtml('Urtext und Lesarten','teilf'):ladeBuch('Urtext und Lesarten'))+
+  $('#main').innerHTML=`<div class="tief"><p class="eb"><a href="${url.les(b,s.c0,s.v0)}">${esc(plain(s.title))}</a></p><h1>${esc(BOOK[b].de)} ${c},${v}</h1>${t?`<p class="vers v" data-r="${ref}"><span class="t">${h}</span></p>${ref in ZU?`<p class="leise zuh">${ZU[ref]?'Der abgesetzte Teil':'Dieser Vers'} fehlt in den ältesten erhaltenen Handschriften. ${ZU[ref]?'':fehltIn(ref)} <button class="txl" data-tab="urtext">Alle Handschriften</button></p>`:''}${(UR(b,c).auf||[]).includes(ref)?`<p class="leise zuh">Dieser Vers steht nicht in der griechischen Ausgabe, aus der hier übersetzt wird (SBLGNT), aber in den ältesten erhaltenen Handschriften. ${fehltIn(ref)} <button class="txl" data-tab="urtext">Alle Handschriften</button></p>`:''}<p class="akt" style="margin-top:14px"><button class="kn2" data-do="versmarke">${IC.notiz}Markieren</button></p>${eigenHtml(b)}<p class="leise zit">Zitieren als <span>${esc(zitat(b,c,v))}</span> <button class="txl" data-do="zitat">Vers kopieren</button></p>`:da?fehltHtml(ref):''}`+(da?'':FEHL[UN(b,c)]?fehlHtml('Urtext und Lesarten','teilf'):ladeBuch('Urtext und Lesarten'))+
     (al.length?`<section class="block" id="lesarten"><h2>${big.length?'Hier gehen die Ausgaben auseinander':'Verschiedene Lesarten'}</h2>${big.map(lesartHtml).join('')}${small.length?`<details><summary>${small.length===1?'Ein kleiner Unterschied':small.length+' kleine Unterschiede'}</summary>${small.map(lesartHtml).join('')}</details>`:''}</section>`:'')+
     (cmp.length?`<section class="block"><h2>Zum Vergleich</h2><div class="ub">${cmp.map(x=>`<p>${esc(x.text)}<small>${esc(x.title)}</small></p>`).join('')}</div></section>`:'')+footNav(...neighbours(cur))+'</div>';
 }
@@ -564,7 +566,7 @@ function parseRef(q){const m=q.trim().match(/^((?:[1-5]\.?\s*)?\p{L}+\.?(?:\s+\p
   return b?{b:b.code,c:+m[2]||0,v:+m[3]||0}:null;}
 function suche(q){const z=$('#nav .zwei');if(!q.trim()){drawNav();return;}const r=parseRef(q),hit=[];
   if(r)hit.push(`<a href="${r.c&&!hasText(r.b,r.c)?extern(r):refHref(r.b+(r.c?'.'+r.c+(r.v?'.'+r.v:''):''))}"><small>Öffnen</small>${esc(BOOK[r.b].de)}${r.c?' '+r.c:''}${r.v?','+r.v:''}</a>`);
-  const w=q.trim().toLowerCase();if(w.length>1&&!welt()&&!FEHL['w/welt'])load('w/welt').then(()=>{const i=$('#nav input');if($('#nav').open&&i.value===q)suche(q);}).catch(()=>{});   // Menschen, Orte und Pläne kommen dazu, sobald sie da sind
+  const w=q.trim().toLowerCase();if(w.length>1&&!welt()&&!FEHL['w/welt'])load('w/welt').then(()=>{const i=$('#nav input');if(!$('#nav').open||i.value!==q)return;const a=document.activeElement,h=a.matches('#nav .tr a')&&a.getAttribute('href');suche(q);if(h){const L=$$('#nav .tr a');(L.find(x=>x.getAttribute('href')===h)||L[0]||i).focus();}}).catch(()=>{});   // Menschen, Orte und Pläne kommen dazu, sobald sie da sind; wer schon in den Treffern ist, bleibt beim selben
   if(w.length>1&&welt()){const f=fold(q);for(const b of welt().bz){const i=b.s.findIndex(s=>[s.j,...s.n.split(/\s+/)].some(x=>x.length>3&&fold(x).startsWith(f))),da=`${b.n} ${bauTitel(b)}`.split(/\s+/).some(x=>fold(x).startsWith(f));if(da||w.length>3&&i>=0)hit.push(`<a href="#/plaene/${b.id}${da?'':'/'+(i+1)}"><small>Plan</small><span>${esc(da?bauTitel(b):b.s[i].n)}</span></a>`);}for(const [id,p] of Object.entries(welt().p))if(hit.length<7&&fold(p.n).startsWith(f)&&(p.k||p.t.length>60))hit.push(`<a href="#/menschen/${id}"><small>Mensch</small><span>${esc(p.n)}</span></a>`);
     let n=0;welt().o.orte.forEach((o,i)=>{if(n<4&&fold(o[0]).startsWith(f)&&gewicht(i)){n++;hit.push(`<a href="#/orte/${i}"><small>Ort</small><span>${esc(o[0])}</span></a>`);}});}
   if(w.length>2){for(const s of SECS)if(hit.length<20&&plain(s.title).toLowerCase().includes(w))hit.push(`<a href="${url.les(s.book,s.c0,s.v0)}"><small>${esc(BOOK[s.book].abbr)} ${secSpan(s)}</small>${esc(plain(s.title))}</a>`);

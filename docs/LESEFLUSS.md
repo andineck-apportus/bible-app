@@ -39,8 +39,9 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
    Stelle des Bildes. Das Bild lässt sich vergrössern. Unverändert und mit Hinweis ([LIZENZEN.md](../LIZENZEN.md)).
 6. **Keine gemalten Bilder auf Kapitel und Vers.** Der Aufbau zeigt das Merkbild des Abschnitts aus der Kernanalyse.
 7. **Lesarten beim Vers:** beide Fassungen untereinander, das Abweichende hervorgehoben, dazu die Zahl der gedruckten Ausgaben. Kleine
-   Unterschiede sind zugeklappt. Die Zahl meint Ausgaben, nicht Handschriften, und das steht dabei. Fehlt ein Vers in der
-   Grundausgabe ganz (z. B. [[MRK.7.16]]), steht im Text «[–]», und der Vers sagt, welche Ausgaben ihn haben.
+   Unterschiede sind zugeklappt. Die Zahl meint Ausgaben, nicht Handschriften, und das steht dabei. Welche ganzen Verse
+   im Text stehen, regelt [VERSBESTAND.md](VERSBESTAND.md): Steht im Text «[–]» (z. B. [[MRK.7.16]]), sagt der Vers, welche Ausgaben und Handschriften ihn haben. Steht ein
+   Vers im Text, den die Grundausgabe nicht hat, sagt er das ebenfalls. Der Hinweis nennt den Befund und wertet nicht («spätere Ergänzung»).
 8. **Stifte:** acht Farben mit eigenem Namen, fünf davon zu Beginn aktiv. Markiert werden ganze Verse (Verszahl antippen) oder einzelne Worte
    (Text auswählen). Breit stehen die Stifte direkt an der gewählten Stelle, schmal unten beim Daumen. Derselbe Stift nochmals nimmt die Farbe weg. Notizen stehen rechts anstelle des Aufbaus.
    Markiert wird mit einer Linie; die Fläche ist wählbar. Ein Tipp auf den Farbpunkt unter «Meine Stifte» ändert die Farbe ([FARBEN.md](FARBEN.md)).
@@ -97,7 +98,8 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     sondern als Beschriftung auf der Karte, als Querstrich oder neben den Linien. Teilt sich der Weg, stehen zuerst alle Kinder.
 29. **Keine Personen hinter einer Zahl.** Geschwister und Frauen werden alle mit Namen gezeigt, die Kinder anderer Mütter mit «von …».
 30. **Was einen Ton startet, hält ihn auch an,** am selben Knopf. Ist der Knopf nicht mehr zu sehen, hört der Ton auf.
-31. **Keine Fachzeichen ohne Erklärung.** ⟦ ⟧ bleibt in den Daten; gezeigt wird ein Strich am Rand mit «Fehlt in den ältesten Handschriften».
+31. **Keine Fachzeichen ohne Erklärung.** ⟦ ⟧ bleibt in den Daten; gezeigt wird ein Strich am Rand mit «Fehlt in den ältesten Handschriften»,
+    einmal am Anfang der Stelle, auch wenn sie mitten im Vers beginnt ([[MAT.16.2]]; Regel in [VERSBESTAND.md](VERSBESTAND.md)).
     ‹ › bleibt als übliches Zeichen für ein Zitat im Zitat und ist unter «Einstellungen» (Zeichen im Text) erklärt.
 
 32. **Die Karte zeigt zu Beginn alles, ohne etwas abzuschneiden:** von Spanien bis Persien. Unter dem Zeiger hebt sich ein Land hervor.

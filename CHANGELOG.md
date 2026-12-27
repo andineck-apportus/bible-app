@@ -2,6 +2,14 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.19 — 2026-12-27 — Welche Verse im Lesetext stehen
+
+- **Eine Regel für die ganze Bibel** ([VERSBESTAND.md](docs/VERSBESTAND.md), `PROC-UEBERSETZUNG@1.5`): Der Lesetext folgt dem Grundtext. Fehlt dort ein ganzer Vers, den die ältesten Handschriften haben, wird er aufgenommen (bisher nur Röm 16,25–27). Was im Grundtext steht, aber den ältesten Handschriften fehlt, bleibt im Text und ist gekennzeichnet.
+- **Mt 16,2b–3 neu gekennzeichnet**, in Hochdeutsch und Züritüütsch: Die Worte über Abendrot und Morgenhimmel fehlen im Sinaiticus und im Vaticanus. Der Wortlaut bleibt gleich.
+- **Hinweise in der App ohne Wertung:** Statt «gilt meist als spätere Ergänzung» steht, welche Handschriften den Vers haben und welche nicht. Bei Lk 23,17 steht neu, dass sich die ältesten Handschriften nicht einig sind.
+- **Berichtigt:** In der Suche ging die Auswahl mit den Pfeiltasten verloren, wenn Menschen und Orte erst nachträglich dazukamen.
+- **Maschinelle Prüfung:** `scripts/versbestand.py` rechnet die Fälle für das ganze Neue Testament aus; der Validator prüft jede Übersetzung daran. Grundlage sind die Abschriften des CNTR, nicht eine eigene Prüfung an den Handschriften.
+
 ## v1.18 — 2026-12-27 — Frühe Handschriften zu den übersetzten Büchern
 
 - **67 weitere Abschriften** (CNTR, CC BY-SA 4.0): 28 neue Handschriften mit Gregory-Aland-Nummer, 23 neue Einzeltexte und weitere Bücher schon erfasster Zeugen, zu Matthäus, Markus, Lukas, Johannes, Philipper und 1 Johannes, darunter 𝔓1, 𝔓4, 𝔓37, 𝔓64, 𝔓69 und 0171. Die App nennt sie beim Urtext unter «Woher dieser Text kommt». Zu kleinen Einzeltexten nennt die Quelle weder Alter noch Ort; das steht so da.
