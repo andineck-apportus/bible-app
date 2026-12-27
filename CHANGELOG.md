@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.22 — 2026-12-27 — Handschriften richtig zugeordnet
+
+- **Abgekürzte heilige Namen** (θν für θεόν, κσ für κύριος, ισ, χσ, πνα …) liest die maschinelle Zuordnung jetzt als ganze Wörter (`scripts/collate_witnesses.py`, Methode 1.2). Bisher galten solche Handschriften oft als «andere Form» oder gerieten zur falschen Lesart. 829 Zuordnungen an 301 Stellen der übersetzten Bücher sind neu gerechnet, mit den gedruckten Ausgaben stimmen 7524 von 7634 überein (vorher 7519). Gefunden bei der Übersetzung von 1. Petrus.
+- **Zahlzeichen** (ιβʹ für zwölf) sind ebenfalls aufgelöst: In Lk 10,1 und 10,17 stehen 05, 𝔓45 und 𝔓75 jetzt richtig bei «zweiundsiebzig». Lässt sich ein Zeichen nicht eindeutig auflösen, heisst das Ergebnis «unklar».
+- **Mundartprüfung:** «de Gott und Vatter vo …» gilt nicht mehr als Fehler.
+
 ## v1.21 — 2026-12-27 — Mehr Übersetzungssitzungen nebeneinander
 
 - **Leitbegriffe über die Bücher hinweg** ([UEBERSETZEN.md](docs/UEBERSETZEN.md)): gemeinsame Wiedergaben für das Alte und das Neue Testament, damit gleichzeitig entstehende Bücher dieselben Wörter verwenden (redaktioneller Vorschlag, fachlich nicht geprüft).
