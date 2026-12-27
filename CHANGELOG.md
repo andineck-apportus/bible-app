@@ -15,6 +15,7 @@
 - **1. Mose 1–27 aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 774 Verse in 94 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel. Die App zeigt das Buch, sobald alle 50 Kapitel übersetzt sind.
 - **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 71 Entscheide nennen eine gut begründete andere Lesart mit Bewertung.
 - **Eine Namensform:** In Lk 3,36 und in den Zusammenfassungen und Kernanalysen zu Lk 3 und 17 steht jetzt überall «Noah» statt teils «Noach». Die früheren Fassungen bleiben abrufbar.
+- **Berichtigt:** Im Weg «Entdecken» konnte bei der Einstiegsfrage zweimal derselbe Satz zur Wahl stehen, wenn er im Buch mehrmals vorkommt (Mt 6,2.5.16). Jetzt steht jede Antwort nur einmal da.
 - Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Kapiteln fehlen noch.
 
 ## v1.22 — 2026-12-27 — Handschriften richtig zugeordnet
