@@ -1,0 +1,165 @@
+{
+ "id": "CORE-ACT-021-027-036",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.21.27-ACT.21.36",
+ "target": "TU-ACT-021-027-036",
+ "core_de": "Juden aus der Provinz Asia bringen im Tempel die Menge gegen Paulus auf, weil sie meinen, er habe einen Griechen hineingeführt; man will ihn töten, doch der Oberst nimmt ihn fest und lässt ihn in die Kaserne führen.",
+ "gist_de": "Im Tempel wird die Menge gegen Paulus aufgebracht, und man will ihn töten; der römische Oberst nimmt ihn fest und lässt ihn in die Kaserne führen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Vorwurf – Gewalt – Festnahme – Kaserne",
+    "range": "ACT.21.27-ACT.21.36",
+    "elements": [
+     {
+      "label": "Juden aus der Provinz Asia sehen Paulus im Tempel und bringen die Menge in Aufruhr",
+      "ref": "ACT.21.27-ACT.21.29",
+      "role": "Vorwurf",
+      "child": "s2"
+     },
+     {
+      "label": "Das Volk läuft zusammen, schleppt Paulus aus dem Tempel hinaus und versucht, ihn zu töten",
+      "ref": "ACT.21.30-ACT.21.31",
+      "role": "Gewalt"
+     },
+     {
+      "label": "Der Oberst der Kohorte läuft mit Soldaten und Hauptleuten hinunter, nimmt ihn fest, lässt ihn mit zwei Ketten fesseln und fragt, wer er sei",
+      "ref": "ACT.21.31-ACT.21.33",
+      "role": "Festnahme"
+     },
+     {
+      "label": "Die einen rufen dies, die anderen etwas anderes; er lässt ihn in die Kaserne führen; Soldaten tragen ihn; die Menge schreit: «Weg mit ihm!»",
+      "ref": "ACT.21.34-ACT.21.36",
+      "role": "Kaserne"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "ACT.21.11",
+       "kind": "Bezug",
+       "note": "Agabus hatte angekündigt, dass Paulus gefesselt wird."
+      },
+      {
+       "ref": "LUK.23.18",
+       "kind": "Bezug",
+       "note": "Ein ähnlicher Ruf der Menge im Verfahren gegen Jesus; der Text stellt die Verbindung nicht selbst her."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Beobachtung → Vermutung → Vorwurf",
+    "range": "ACT.21.27-ACT.21.29",
+    "elements": [
+     {
+      "label": "Sie hatten Paulus vorher mit dem Epheser Trophimus in der Stadt gesehen",
+      "ref": "ACT.21.29",
+      "role": "Beobachtung"
+     },
+     {
+      "label": "Sie meinten, dass Paulus ihn in den Tempel hineingeführt habe",
+      "ref": "ACT.21.29",
+      "role": "Vermutung"
+     },
+     {
+      "label": "Er lehrt überall gegen das Volk, das Gesetz und diesen Ort; er hat Griechen in den Tempel hineingeführt und den heiligen Ort unrein gemacht",
+      "ref": "ACT.21.28",
+      "role": "Vorwurf"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Juden aus der Provinz Asia",
+       "to": "FIG-GRUPPE-MENGE",
+       "ref": "ACT.21.28"
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Vorwurf",
+       "ref": "ACT.21.28",
+       "note": "nach dem Erzähler beruht der Vorwurf wegen des Tempels auf einer Vermutung ([[ACT.21.29]])"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.21.27-ACT.21.29",
+   "text_de": "Juden aus der Provinz Asia bringen die Menge in Aufruhr: Er lehre überall gegen das Volk, das Gesetz und diesen Ort und habe Griechen in den Tempel hineingeführt; sie meinen das, weil sie ihn mit Trophimus in der Stadt gesehen haben.",
+   "reason_de": "Anfang: Vorwurf und sein Grund, vom Erzähler erklärt (Kriterien 1 und 2).",
+   "keywords": [
+    "die Juden aus der Provinz Asia",
+    "gegen das Volk und gegen das Gesetz und gegen diesen Ort",
+    "Griechen in den Tempel hineingeführt",
+    "den Epheser Trophimus"
+   ]
+  },
+  {
+   "reference": "ACT.21.30-ACT.21.33",
+   "text_de": "Sie schleppen Paulus aus dem Tempel hinaus und versuchen, ihn zu töten; der Oberst läuft mit Soldaten hinunter, nimmt ihn fest und lässt ihn mit zwei Ketten fesseln.",
+   "reason_de": "Wendepunkt (Kriterien 1 und 3).",
+   "keywords": [
+    "schleppten ihn aus dem Tempel hinaus",
+    "ihn zu töten versuchten",
+    "mit zwei Ketten zu fesseln"
+   ]
+  },
+  {
+   "reference": "ACT.21.34-ACT.21.36",
+   "text_de": "Wegen des Tumults erfährt der Oberst nichts Sicheres; Soldaten tragen Paulus zur Kaserne, und die Menge schreit: «Weg mit ihm!»",
+   "reason_de": "Ausgang mit wörtlicher Rede (Kriterien 2 und 3).",
+   "keywords": [
+    "nichts Sicheres erfahren konnte",
+    "in die Kaserne zu führen",
+    "Weg mit ihm"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass die Tore sofort geschlossen werden ([[ACT.21.30]]) – Einzelheit",
+  "Dass sie beim Anblick der Soldaten aufhören, Paulus zu schlagen ([[ACT.21.32]]) – im Eingreifen des Obersten enthalten"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-MENGE",
+  "FIG-GRUPPE-SOLDATEN"
+ ],
+ "places": [
+  "FIG-ORT-TEMPEL"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.21.27-ACT.21.36",
+   "fingerprint": "acba963f9e93546e"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

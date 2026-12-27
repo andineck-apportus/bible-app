@@ -1,0 +1,224 @@
+{
+ "id": "CORE-ACT-023-012-022",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.23.12-ACT.23.22",
+ "target": "TU-ACT-023-012-022",
+ "core_de": "Mehr als vierzig Männer verpflichten sich mit einem Fluch, nichts zu essen und zu trinken, bis sie Paulus getötet haben; der Sohn seiner Schwester hört davon, und seine Meldung gelangt über Paulus und einen Hauptmann zum Obersten.",
+ "gist_de": "Mehr als vierzig Männer verschwören sich, Paulus zu töten; der Sohn seiner Schwester meldet es dem Obersten.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Plan – Aufdeckung – Schweigebefehl",
+    "range": "ACT.23.12-ACT.23.22",
+    "elements": [
+     {
+      "label": "Verschwörung gegen Paulus",
+      "ref": "ACT.23.12-ACT.23.15",
+      "role": "Plan",
+      "child": "s2"
+     },
+     {
+      "label": "Weg der Meldung bis zum Obersten",
+      "ref": "ACT.23.16-ACT.23.21",
+      "role": "Aufdeckung",
+      "child": "s3"
+     },
+     {
+      "label": "Der Oberst entlässt den jungen Mann: Erzähl niemandem, dass du mir das gemeldet hast",
+      "ref": "ACT.23.22",
+      "role": "Schweigebefehl"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "refs": [
+        "ACT.23.13",
+        "ACT.23.21"
+       ],
+       "note": "mehr als vierzig"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Verpflichtung → Bitte → Vorwand → Absicht",
+    "range": "ACT.23.12-ACT.23.15",
+    "elements": [
+     {
+      "label": "Sie verpflichten sich mit einem Fluch, weder zu essen noch zu trinken, bis sie Paulus getötet haben; mehr als vierzig",
+      "ref": "ACT.23.12-ACT.23.13",
+      "role": "Verpflichtung"
+     },
+     {
+      "label": "Sie sagen es den Hohepriestern und Ältesten und bitten sie, sich mit dem Hohen Rat an den Obersten zu wenden",
+      "ref": "ACT.23.14-ACT.23.15",
+      "role": "Bitte"
+     },
+     {
+      "label": "Er soll Paulus herunterbringen, als wollten sie seine Sache genauer untersuchen",
+      "ref": "ACT.23.15",
+      "role": "Vorwand"
+     },
+     {
+      "label": "Sie sind bereit, ihn umzubringen, bevor er in die Nähe kommt",
+      "ref": "ACT.23.15",
+      "role": "Absicht"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Plan",
+       "ref": "ACT.23.15",
+       "note": "wird nicht ausgeführt; was aus der Verpflichtung wurde, sagt der Text nicht"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "ACT.23.12",
+       "note": "Der Mehrheitstext hat «einige der Juden»."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "sequence",
+    "subtype": "Kette der Meldung",
+    "range": "ACT.23.16-ACT.23.21",
+    "elements": [
+     {
+      "label": "Der Sohn der Schwester des Paulus hört vom Hinterhalt und berichtet es Paulus in der Kaserne",
+      "ref": "ACT.23.16",
+      "role": "Neffe → Paulus"
+     },
+     {
+      "label": "Paulus bittet einen Hauptmann, ihn zum Obersten zu bringen",
+      "ref": "ACT.23.17",
+      "role": "Paulus → Hauptmann"
+     },
+     {
+      "label": "Der Hauptmann bringt ihn zum Obersten",
+      "ref": "ACT.23.18",
+      "role": "Hauptmann → Oberst"
+     },
+     {
+      "label": "Der junge Mann sagt dem Obersten allein, was verabredet ist: Lass dich nicht überreden; mehr als vierzig lauern ihm auf",
+      "ref": "ACT.23.19-ACT.23.21",
+      "role": "Neffe → Oberst"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-ROLLE-HAUPTMANN",
+       "ref": "ACT.23.17"
+      },
+      {
+       "who": "FIG-ROLLE-HAUPTMANN",
+       "to": "der Oberst",
+       "ref": "ACT.23.18"
+      },
+      {
+       "who": "der Sohn der Schwester des Paulus",
+       "to": "der Oberst",
+       "ref": "ACT.23.20-ACT.23.21"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.23.12-ACT.23.15",
+   "text_de": "Mehr als vierzig verpflichten sich mit einem Fluch, weder zu essen noch zu trinken, bis sie Paulus getötet haben; die Hohepriester und Ältesten sollen ihn vom Obersten herunterbringen lassen.",
+   "reason_de": "Plan, der die Handlung auslöst (Kriterien 1 und 2).",
+   "keywords": [
+    "Mit einem Fluch",
+    "weder essen noch trinken, bis sie Paulus getötet hätten",
+    "mehr als vierzig",
+    "seine Sache genauer untersuchen"
+   ]
+  },
+  {
+   "reference": "ACT.23.16-ACT.23.21",
+   "text_de": "Der Sohn der Schwester des Paulus hört vom Hinterhalt und berichtet es Paulus; ein Hauptmann bringt ihn zum Obersten, dem er alles sagt.",
+   "reason_de": "Aufdeckung, Wendepunkt (Kriterien 1 und 3).",
+   "keywords": [
+    "Der Sohn der Schwester des Paulus",
+    "hörte von dem Hinterhalt",
+    "Bring diesen jungen Mann zum Obersten",
+    "Lass du dich aber nicht von ihnen überreden"
+   ]
+  },
+  {
+   "reference": "ACT.23.22",
+   "text_de": "Der Oberst entlässt den jungen Mann und befiehlt ihm zu schweigen.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "Erzähl niemandem"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass der Oberst den jungen Mann bei der Hand nimmt und sich mit ihm allein zurückzieht ([[ACT.23.19]]) – Einzelheit der Szene"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-ROLLE-JUNGER-MANN",
+  "FIG-ROLLE-HAUPTMANN",
+  "FIG-GRUPPE-HOHEPRIESTER"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.23.12-ACT.23.22",
+   "fingerprint": "0f43aef0f08d6aeb"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-PAULUS",
+     "FIG-ROLLE-JUNGER-MANN",
+     "FIG-ROLLE-HAUPTMANN",
+     "FIG-GRUPPE-GEGNER",
+     "FIG-GRUPPE-HOHEPRIESTER"
+    ]
+   }
+  }
+ ]
+}

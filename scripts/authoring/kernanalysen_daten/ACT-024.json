@@ -1,0 +1,665 @@
+[
+ {
+  "suffix": "ACT-024-001-009",
+  "level": "section",
+  "target": "TU-ACT-024-001-009",
+  "reference": "ACT.24.1-ACT.24.9",
+  "core_de": "Vor dem Statthalter Felix klagt der Anwalt Tertullus Paulus an: Er sei eine Pest, stifte bei allen Juden Aufruhr, sei ein Anführer der Partei der Nazoräer und habe versucht, den Tempel zu entweihen.",
+  "gist_de": "Tertullus klagt Paulus vor Felix an: Er stifte Aufruhr, führe die Partei der Nazoräer an und habe versucht, den Tempel zu entweihen.",
+  "gsw": {
+   "gist_de": "De Tertullus chlagt de Paulus vor em Felix aa: Er stifti Ufruer, füeri d Partei vo de Nazoräer aa und heb probiert, de Tempel z entweihe."
+  },
+  "mode": "speech",
+  "voice": {
+   "speaker": "Tertullus",
+   "addressee": "Felix"
+  },
+  "moments": [
+   {
+    "reference": "ACT.24.1-ACT.24.4",
+    "text_de": "Der Hohepriester Hananias kommt mit einigen Ältesten und dem Anwalt Tertullus; dieser beginnt mit Lob für Felix.",
+    "reason_de": "Anfang: Kläger und Eröffnung (Kriterium 3).",
+    "keywords": [
+     "der Hohepriester Hananias",
+     "einem gewissen Tertullus",
+     "Grossen Frieden geniessen wir durch dich"
+    ]
+   },
+   {
+    "reference": "ACT.24.5-ACT.24.6",
+    "text_de": "Die Vorwürfe: eine Pest, Aufruhr bei allen Juden, Anführer der Partei der Nazoräer, Versuch, den Tempel zu entweihen.",
+    "reason_de": "Kern der Anklage (Kriterien 1 und 2).",
+    "keywords": [
+     "eine Pest",
+     "bei allen Juden auf der ganzen Welt Aufruhr stiftet",
+     "ein Anführer der Partei der Nazoräer",
+     "den Tempel zu entweihen"
+    ]
+   },
+   {
+    "reference": "ACT.24.8-ACT.24.9",
+    "text_de": "Felix soll Paulus selbst verhören; die Juden behaupten, es verhalte sich so.",
+    "reason_de": "Ausgang (Kriterium 3).",
+    "keywords": [
+     "Wenn du selbst ihn verhörst",
+     "behaupteten, das verhalte sich so"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Bitte, Felix möge in seiner Güte kurz zuhören ([[ACT.24.4]]) – gehört zur Eröffnung, steht in der Struktur"
+  ],
+  "persons": [
+   "FIG-PAULUS",
+   "FIG-ROLLE-HOHEPRIESTER"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "form",
+     "subtype": "Anklage vor dem Statthalter",
+     "range": "ACT.24.1-ACT.24.9",
+     "elements": [
+      {
+       "label": "Nach fünf Tagen: der Hohepriester Hananias mit einigen Ältesten und dem Anwalt Tertullus; Paulus wird gerufen",
+       "ref": "ACT.24.1-ACT.24.2",
+       "role": "Kläger und Vorladung"
+      },
+      {
+       "label": "Lob für Felix: Frieden, Verbesserungen für das Volk, Dankbarkeit; Bitte um kurzes Gehör",
+       "ref": "ACT.24.2-ACT.24.4",
+       "role": "Eröffnung"
+      },
+      {
+       "label": "Vier Vorwürfe gegen Paulus",
+       "ref": "ACT.24.5-ACT.24.6",
+       "role": "Anklage",
+       "child": "s2"
+      },
+      {
+       "label": "Felix kann im Verhör selbst Klarheit gewinnen",
+       "ref": "ACT.24.8",
+       "role": "Verweis auf das Verhör"
+      },
+      {
+       "label": "Die Juden greifen ihn mit an und behaupten, es verhalte sich so",
+       "ref": "ACT.24.9",
+       "role": "Bekräftigung"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "Tertullus",
+        "to": "Felix",
+        "ref": "ACT.24.2-ACT.24.8"
+       }
+      ],
+      "stance": [
+       {
+        "ref": "ACT.24.2-ACT.24.4",
+        "note": "Lob für den Richter; der Erzähler bestätigt es nicht"
+       }
+      ],
+      "pattern_break": [
+       {
+        "ref": "ACT.24.8",
+        "note": "Zeugen für die Vorwürfe werden nicht genannt; vgl. [[ACT.24.13]] und [[ACT.24.19]]"
+       }
+      ],
+      "text_forms": [
+       {
+        "ref": "ACT.24.6-ACT.24.8",
+        "note": "[[ACT.24.7]] fehlt im Lesetext; eine jüngere Fassung klagt darin auch den Obersten Lysias an."
+       }
+      ]
+     },
+     "form_type": "lawsuit",
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "series",
+     "subtype": "Vorwürfe",
+     "range": "ACT.24.5-ACT.24.6",
+     "elements": [
+      {
+       "label": "Er ist eine Pest",
+       "ref": "ACT.24.5",
+       "role": "1"
+      },
+      {
+       "label": "Er stiftet bei allen Juden auf der ganzen Welt Aufruhr",
+       "ref": "ACT.24.5",
+       "role": "2"
+      },
+      {
+       "label": "Er ist ein Anführer der Partei der Nazoräer",
+       "ref": "ACT.24.5",
+       "role": "3"
+      },
+      {
+       "label": "Er hat versucht, den Tempel zu entweihen",
+       "ref": "ACT.24.6",
+       "role": "4"
+      }
+     ],
+     "features": {
+      "modality": [
+       {
+        "kind": "Vorwurf",
+        "ref": "ACT.24.5-ACT.24.6",
+        "note": "Behauptungen des Anklägers, nicht des Erzählers"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "ACT.21.28-ACT.21.29",
+        "kind": "Bezug",
+        "note": "Dort lautet der Vorwurf, Paulus habe Griechen in den Tempel hineingeführt; der Erzähler nennt es eine Vermutung."
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-ACTS"
+  ]
+ },
+ {
+  "suffix": "ACT-024-010-021",
+  "level": "section",
+  "target": "TU-ACT-024-010-021",
+  "reference": "ACT.24.10-ACT.24.21",
+  "core_de": "Paulus verteidigt sich: Man könne ihm nichts von dem beweisen; er bekennt aber, dass er nach dem Weg dem Gott der Väter dient, alles glaubt, was im Gesetz und in den Propheten steht, und auf die Auferstehung hofft; wegen der Auferstehung stehe er vor Gericht.",
+  "gist_de": "Paulus sagt, man könne ihm nichts beweisen; er bekennt, dass er nach dem Weg dem Gott der Väter dient und auf die Auferstehung hofft.",
+  "gsw": {
+   "gist_de": "De Paulus seit, me chön ihm nüüt bewiise; er bekännt, dass er nach em Wäg em Gott vo de Vätter dienet und uf d Uferstehig hofft."
+  },
+  "mode": "speech",
+  "voice": {
+   "speaker": "FIG-PAULUS",
+   "addressee": "Felix"
+  },
+  "moments": [
+   {
+    "reference": "ACT.24.11-ACT.24.13",
+    "text_de": "Vor nicht mehr als zwölf Tagen kam er nach Jerusalem, um anzubeten; man hat ihn nirgends angetroffen, wie er die Menge zu einem Auflauf brachte, und sie können nichts beweisen.",
+    "reason_de": "Bestreitung der Vorwürfe (Kriterien 1 und 2).",
+    "keywords": [
+     "nicht mehr als zwölf Tage",
+     "die Menge zu einem Auflauf brachte",
+     "nicht beweisen"
+    ]
+   },
+   {
+    "reference": "ACT.24.14-ACT.24.16",
+    "text_de": "Er bekennt: Nach dem Weg dient er dem Gott der Väter, glaubt Gesetz und Propheten und hofft auf die Auferstehung der Gerechten und der Ungerechten.",
+    "reason_de": "Bekenntnis in der Mitte; trägt die Kernaussage (Kriterien 1 und 2).",
+    "keywords": [
+     "Nach dem Weg, den sie eine Partei nennen, diene ich dem Gott der Väter",
+     "im Gesetz und in den Propheten",
+     "eine Auferstehung der Gerechten und der Ungerechten"
+    ]
+   },
+   {
+    "reference": "ACT.24.17-ACT.24.21",
+    "text_de": "Er kam mit Almosen und Opfern und war gereinigt im Tempel; die Juden aus Asia müssten ihn anklagen; vor dem Hohen Rat rief er nur: «Wegen der Auferstehung der Toten stehe ich heute bei euch vor Gericht!»",
+    "reason_de": "Anlass des Aufenthalts, fehlende Kläger und Schlusssatz (Kriterien 2 und 3).",
+    "keywords": [
+     "Almosen zu bringen und Opfer",
+     "Einige Juden aus der Provinz Asia",
+     "Wegen der Auferstehung der Toten stehe ich heute bei euch vor Gericht"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Dass Felix ihm ein Zeichen gibt zu reden ([[ACT.24.10]]) – Übergang"
+  ],
+  "persons": [
+   "FIG-PAULUS",
+   "FIG-GOTT"
+  ],
+  "places": [
+   "FIG-ORT-JERUSALEM",
+   "FIG-ORT-TEMPEL"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "argument",
+     "subtype": "Bestreitung – Bekenntnis – Anlass – fehlende Kläger",
+     "range": "ACT.24.10-ACT.24.21",
+     "elements": [
+      {
+       "label": "Paulus verteidigt sich guten Mutes, weil Felix seit vielen Jahren Richter für dieses Volk ist",
+       "ref": "ACT.24.10",
+       "role": "Anrede"
+      },
+      {
+       "label": "Vor nicht mehr als zwölf Tagen kam er zum Anbeten nach Jerusalem; weder im Tempel noch in den Synagogen noch in der Stadt trafen sie ihn an, wie er mit jemandem diskutierte oder die Menge zu einem Auflauf brachte; sie können nichts beweisen",
+       "ref": "ACT.24.11-ACT.24.13",
+       "role": "Bestreitung"
+      },
+      {
+       "label": "Was er bekennt",
+       "ref": "ACT.24.14-ACT.24.16",
+       "role": "Bekenntnis",
+       "child": "s2"
+      },
+      {
+       "label": "Nach mehreren Jahren kam er mit Almosen für sein Volk und mit Opfern; im Tempel fanden sie ihn gereinigt, ohne Menschenmenge und ohne Tumult",
+       "ref": "ACT.24.17-ACT.24.18",
+       "role": "Anlass"
+      },
+      {
+       "label": "Einige Juden aus der Provinz Asia müssten hier sein und ihn anklagen, falls sie etwas gegen ihn hätten",
+       "ref": "ACT.24.19",
+       "role": "fehlende Kläger"
+      },
+      {
+       "label": "Oder die Anwesenden sollen sagen, welches Unrecht sie vor dem Hohen Rat gefunden haben, ausser dem einen Satz: «Wegen der Auferstehung der Toten stehe ich heute bei euch vor Gericht!»",
+       "ref": "ACT.24.20-ACT.24.21",
+       "role": "der eine Satz"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-PAULUS",
+        "to": "Felix",
+        "ref": "ACT.24.10-ACT.24.21"
+       }
+      ],
+      "genre": [
+       {
+        "kind": "Verteidigungsrede",
+        "ref": "ACT.24.10"
+       }
+      ],
+      "numbers": [
+       {
+        "ref": "ACT.24.11",
+        "note": "nicht mehr als zwölf Tage; wie sie zu zählen sind, ist umstritten"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "ACT.21.26-ACT.21.29",
+        "kind": "Bezug",
+        "note": "Reinigung im Tempel und die Juden aus der Provinz Asia"
+       },
+       {
+        "ref": "ACT.23.6",
+        "kind": "Bezug",
+        "note": "der Satz vor dem Hohen Rat"
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "series",
+     "subtype": "Bekenntnis",
+     "range": "ACT.24.14-ACT.24.16",
+     "elements": [
+      {
+       "label": "Nach dem Weg, den sie eine Partei nennen, dient er dem Gott der Väter",
+       "ref": "ACT.24.14",
+       "role": "Dienst"
+      },
+      {
+       "label": "Er glaubt alles, was im Gesetz und in den Propheten geschrieben steht",
+       "ref": "ACT.24.14",
+       "role": "Glaube"
+      },
+      {
+       "label": "Er hofft wie sie auf Gott: Es wird eine Auferstehung der Gerechten und der Ungerechten geben",
+       "ref": "ACT.24.15",
+       "role": "Hoffnung"
+      },
+      {
+       "label": "Darum bemüht er sich um ein Gewissen ohne Anstoss gegenüber Gott und den Menschen",
+       "ref": "ACT.24.16",
+       "role": "Gewissen"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "Partei ↔ Weg",
+        "refs": [
+         "ACT.24.5",
+         "ACT.24.14"
+        ],
+        "role": "deutend: Paulus nimmt das Wort des Anklägers auf und setzt «Weg» dagegen"
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-ACTS"
+  ]
+ },
+ {
+  "suffix": "ACT-024-022-027",
+  "level": "section",
+  "target": "TU-ACT-024-022-027",
+  "reference": "ACT.24.22-ACT.24.27",
+  "core_de": "Felix verschiebt den Entscheid und behält Paulus in erleichterter Haft; als Paulus über Gerechtigkeit, Selbstbeherrschung und das kommende Gericht spricht, erschrickt er; er hofft auf Geld und lässt Paulus nach zwei Jahren gefesselt zurück.",
+  "gist_de": "Felix entscheidet nicht: Er hört Paulus oft, erschrickt, hofft auf Geld und lässt ihn nach zwei Jahren gefesselt zurück.",
+  "gsw": {
+   "gist_de": "De Felix entscheidet nöd: Er lost em Paulus oft zue, verschrickt, hofft uf Gäld und laat en nach zwei Jahr gfesslet zrugg."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "ACT.24.22-ACT.24.23",
+    "text_de": "Felix vertröstet sie, bis der Oberst Lysias kommt; Paulus bleibt in Haft, mit Erleichterung und der Fürsorge der Seinen.",
+    "reason_de": "Folge der Verhandlung: kein Entscheid (Kriterien 1 und 3).",
+    "keywords": [
+     "vertröstete sie auf später",
+     "Wenn der Oberst Lysias herabkommt",
+     "in Haft zu behalten",
+     "Erleichterung"
+    ]
+   },
+   {
+    "reference": "ACT.24.24-ACT.24.25",
+    "text_de": "Felix kommt mit seiner Frau Drusilla und hört Paulus über den Glauben an Christus Jesus; als er über Gerechtigkeit, Selbstbeherrschung und das kommende Gericht spricht, erschrickt Felix.",
+    "reason_de": "Wendepunkt in der Begegnung (Kriterien 1 und 2).",
+    "keywords": [
+     "über den Glauben an Christus Jesus",
+     "über Gerechtigkeit und Selbstbeherrschung und das kommende Gericht",
+     "erschrak Felix"
+    ]
+   },
+   {
+    "reference": "ACT.24.26-ACT.24.27",
+    "text_de": "Er hofft auf Geld; nach zwei Jahren folgt ihm Porzius Festus, und er lässt Paulus gefesselt zurück, um den Juden eine Gunst zu erweisen.",
+    "reason_de": "Ausgang mit den Beweggründen, die der Erzähler nennt (Kriterien 2 und 3).",
+    "keywords": [
+     "von Paulus Geld gegeben werde",
+     "zwei Jahre vergangen",
+     "den Juden eine Gunst erweisen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Dass Felix über den Weg recht genau Bescheid weiss ([[ACT.24.22]]) – steht in der Zusammenfassung; die Kernaussage trägt es nicht"
+  ],
+  "persons": [
+   "FIG-PAULUS"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Aufschub – Gespräche – Zurücklassen",
+     "range": "ACT.24.22-ACT.24.27",
+     "elements": [
+      {
+       "label": "Felix, der über den Weg recht genau Bescheid weiss, vertröstet sie, bis der Oberst Lysias herabkommt; Paulus bleibt in Haft, erleichtert, und die Seinen dürfen für ihn sorgen",
+       "ref": "ACT.24.22-ACT.24.23",
+       "role": "Aufschub"
+      },
+      {
+       "label": "Einige Tage später kommt Felix mit seiner Frau Drusilla, einer Jüdin, lässt Paulus holen und hört ihm zu, als er über den Glauben an Christus Jesus spricht",
+       "ref": "ACT.24.24",
+       "role": "Gespräch",
+       "child": "s2"
+      },
+      {
+       "label": "Felix hofft auf Geld von Paulus und lässt ihn darum recht oft holen",
+       "ref": "ACT.24.26",
+       "role": "Hoffnung auf Geld"
+      },
+      {
+       "label": "Nach zwei Jahren folgt Porzius Festus; um den Juden eine Gunst zu erweisen, lässt Felix Paulus gefesselt zurück",
+       "ref": "ACT.24.27",
+       "role": "Zurücklassen"
+      }
+     ],
+     "features": {
+      "chronology": [
+       {
+        "ref": "ACT.24.24",
+        "note": "einige Tage später"
+       },
+       {
+        "ref": "ACT.24.27",
+        "note": "zwei Jahre"
+       }
+      ],
+      "open_end": [
+       {
+        "ref": "ACT.24.27",
+        "note": "Ein Urteil fällt nicht; das Verfahren geht unter Festus weiter ([[ACT.25.1]])."
+       }
+      ]
+     },
+     "visual": "timeline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "cause",
+     "subtype": "Rede → Schrecken → Aufschub",
+     "range": "ACT.24.24-ACT.24.25",
+     "elements": [
+      {
+       "label": "Paulus spricht über Gerechtigkeit",
+       "ref": "ACT.24.25",
+       "role": "Rede"
+      },
+      {
+       "label": "und Selbstbeherrschung",
+       "ref": "ACT.24.25",
+       "role": "Rede"
+      },
+      {
+       "label": "und das kommende Gericht",
+       "ref": "ACT.24.25",
+       "role": "Rede"
+      },
+      {
+       "label": "Felix erschrickt",
+       "ref": "ACT.24.25",
+       "role": "Wirkung"
+      },
+      {
+       "label": "«Für jetzt kannst du gehen. Wenn ich aber Zeit finde, lasse ich dich wieder rufen.»",
+       "ref": "ACT.24.25",
+       "role": "Aufschub"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-PAULUS",
+        "to": "Felix",
+        "ref": "ACT.24.24-ACT.24.25"
+       },
+       {
+        "who": "Felix",
+        "to": "FIG-PAULUS",
+        "ref": "ACT.24.25"
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-ACTS"
+  ]
+ },
+ {
+  "suffix": "ACT-024",
+  "level": "chapter",
+  "target": "SUM-CH-ACT-024",
+  "reference": "ACT.24.1-ACT.24.27",
+  "children": [
+   "ACT-024-001-009",
+   "ACT-024-010-021",
+   "ACT-024-022-027"
+  ],
+  "core_de": "Vor dem Statthalter Felix wird Paulus als Aufrührer und Anführer der Nazoräer angeklagt; er bestreitet die Vorwürfe und bekennt sich zum Gott der Väter und zur Auferstehung; Felix fällt keinen Entscheid und lässt ihn nach zwei Jahren gefesselt zurück.",
+  "gist_de": "Paulus wird vor Felix angeklagt und verteidigt sich mit seinem Glauben an die Auferstehung; Felix entscheidet nicht und lässt ihn in Haft.",
+  "gsw": {
+   "gist_de": "De Paulus wird vor em Felix aagchlagt und verteidiget sich mit sim Glaube a d Uferstehig; de Felix entscheidet nöd und laat en i Haft."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "ACT.24.5-ACT.24.6",
+    "text_de": "Tertullus: Paulus stifte Aufruhr, sei ein Anführer der Partei der Nazoräer und habe versucht, den Tempel zu entweihen.",
+    "reason_de": "Erster Abschnitt: Anklage (Kriterien 1 und 2).",
+    "keywords": [
+     "Aufruhr stiftet",
+     "ein Anführer der Partei der Nazoräer",
+     "den Tempel zu entweihen"
+    ]
+   },
+   {
+    "reference": "ACT.24.13-ACT.24.21",
+    "text_de": "Paulus: Sie können nichts beweisen; nach dem Weg dient er dem Gott der Väter und hofft auf die Auferstehung.",
+    "reason_de": "Zweiter Abschnitt: Verteidigung; trägt die Kernaussage (Kriterien 1 und 2).",
+    "keywords": [
+     "nicht beweisen",
+     "diene ich dem Gott der Väter",
+     "eine Auferstehung der Gerechten und der Ungerechten"
+    ]
+   },
+   {
+    "reference": "ACT.24.22-ACT.24.27",
+    "text_de": "Felix vertröstet sie, erschrickt über die Rede vom kommenden Gericht und lässt Paulus nach zwei Jahren gefesselt zurück.",
+    "reason_de": "Dritter Abschnitt: Ausgang ohne Urteil (Kriterien 1 und 3).",
+    "keywords": [
+     "vertröstete sie auf später",
+     "das kommende Gericht",
+     "gefesselt zurück"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Das Lob des Tertullus, die zwölf Tage, die Almosen und die Hoffnung auf Geld – stehen in den Abschnitten"
+  ],
+  "persons": [
+   "FIG-PAULUS",
+   "FIG-ROLLE-HOHEPRIESTER"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "form",
+     "subtype": "Verfahren vor dem Statthalter",
+     "range": "ACT.24.1-ACT.24.27",
+     "elements": [
+      {
+       "label": "Der Hohepriester Hananias, einige Älteste und der Anwalt Tertullus klagen Paulus vor Felix an",
+       "ref": "ACT.24.1-ACT.24.9",
+       "role": "Anklage"
+      },
+      {
+       "label": "Paulus bestreitet die Vorwürfe und bekennt, was er glaubt",
+       "ref": "ACT.24.10-ACT.24.21",
+       "role": "Verteidigung",
+       "child": "s2"
+      },
+      {
+       "label": "Felix vertröstet sie; Gespräche mit Paulus; nach zwei Jahren lässt er ihn gefesselt zurück",
+       "ref": "ACT.24.22-ACT.24.27",
+       "role": "kein Urteil"
+      }
+     ],
+     "features": {
+      "pattern_break": [
+       {
+        "ref": "ACT.24.22-ACT.24.27",
+        "note": "Das Urteil fehlt: Felix verschiebt es und wird abgelöst."
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "ACT.24.1-ACT.24.27",
+        "note": "«Verfahren» ist eine Einordnung der Auslegung; der Text spricht von «Anklage» und «verteidigen»."
+       }
+      ]
+     },
+     "form_type": "lawsuit",
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "subtype": "Vorwurf ↔ Antwort",
+     "range": "ACT.24.5-ACT.24.21",
+     "elements": [
+      {
+       "label": "Er stifte bei allen Juden Aufruhr ↔ Weder im Tempel noch in den Synagogen noch in der Stadt haben sie ihn angetroffen, wie er die Menge zu einem Auflauf brachte",
+       "ref": "ACT.24.5-ACT.24.13",
+       "role": "Aufruhr"
+      },
+      {
+       "label": "Er sei ein Anführer der Partei der Nazoräer ↔ Nach dem Weg, den sie eine Partei nennen, dient er dem Gott der Väter",
+       "ref": "ACT.24.5-ACT.24.16",
+       "role": "Partei"
+      },
+      {
+       "label": "Er habe versucht, den Tempel zu entweihen ↔ Im Tempel fanden sie ihn gereinigt, ohne Menschenmenge und ohne Tumult",
+       "ref": "ACT.24.6-ACT.24.18",
+       "role": "Tempel"
+      },
+      {
+       "label": "Offen bleibt nur der eine Satz vor dem Hohen Rat: «Wegen der Auferstehung der Toten stehe ich heute bei euch vor Gericht!»",
+       "ref": "ACT.24.20-ACT.24.21",
+       "role": "der eine Satz"
+      }
+     ],
+     "basis": "proposal",
+     "source_de": "Eigene Gegenüberstellung aus dem Text; ausdrücklich nimmt Paulus nur das Wort «Partei» auf ([[ACT.24.5]], [[ACT.24.14]]).",
+     "visual": "columns"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-ACTS"
+  ]
+ }
+]

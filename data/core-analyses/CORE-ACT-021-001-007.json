@@ -1,0 +1,160 @@
+{
+ "id": "CORE-ACT-021-001-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.21.1-ACT.21.7",
+ "target": "TU-ACT-021-001-007",
+ "core_de": "Paulus und seine Begleiter fahren mit dem Schiff in Richtung Jerusalem; in Tyrus sagen die Jünger zu Paulus durch den Geist, er solle nicht nach Jerusalem gehen; nach dem gemeinsamen Gebet am Strand reisen sie weiter bis Ptolemais.",
+ "gist_de": "Auf der Reise nach Jerusalem sagen die Jünger in Tyrus zu Paulus durch den Geist, er solle nicht dorthin gehen; nach Gebet und Abschied fährt er weiter.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "route",
+    "subtype": "Seereise mit Aufenthalt in Tyrus",
+    "range": "ACT.21.1-ACT.21.7",
+    "elements": [
+     {
+      "label": "Abschied und Fahrt nach Kos, am nächsten Tag nach Rhodus und von dort nach Patara",
+      "ref": "ACT.21.1",
+      "role": "Stationen"
+     },
+     {
+      "label": "In Patara ein Schiff, das nach Phönizien hinüberfährt; Zypern bleibt links liegen",
+      "ref": "ACT.21.2-ACT.21.3",
+      "role": "Überfahrt"
+     },
+     {
+      "label": "Tyrus: sieben Tage bei den Jüngern",
+      "ref": "ACT.21.3-ACT.21.6",
+      "role": "Aufenthalt",
+      "child": "s2"
+     },
+     {
+      "label": "Ptolemais: Begrüssung der Brüder und Schwestern, ein Tag bei ihnen",
+      "ref": "ACT.21.7",
+      "role": "Ende der Seefahrt"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Erzähler, der sich mit «wir» zu den Reisenden zählt",
+       "ref": "ACT.21.1-ACT.21.7"
+      }
+     ],
+     "numbers": [
+      {
+       "ref": "ACT.21.4",
+       "note": "sieben Tage"
+      },
+      {
+       "ref": "ACT.21.7",
+       "note": "ein Tag"
+      }
+     ]
+    },
+    "visual": "map",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "sequence",
+    "subtype": "Warnung – Gebet – Abschied",
+    "range": "ACT.21.3-ACT.21.6",
+    "elements": [
+     {
+      "label": "Die Jünger sagen zu Paulus durch den Geist, er solle nicht nach Jerusalem gehen",
+      "ref": "ACT.21.4",
+      "role": "Warnung"
+     },
+     {
+      "label": "Die Reisenden brechen auf; alle begleiten sie bis vor die Stadt; am Strand knien sie nieder und beten",
+      "ref": "ACT.21.5",
+      "role": "Gebet"
+     },
+     {
+      "label": "Sie nehmen Abschied; die einen steigen ins Schiff, die anderen kehren nach Hause zurück",
+      "ref": "ACT.21.6",
+      "role": "Abschied"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Warnung",
+       "ref": "ACT.21.4",
+       "note": "Paulus geht trotzdem weiter; wie sich das zum «Geist» in [[ACT.20.22]] verhält, sagt der Text nicht"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "ACT.20.22-ACT.20.23",
+        "ACT.21.11-ACT.21.12"
+       ],
+       "kind": "Bezug",
+       "note": "weitere Ankündigungen und Bitten auf demselben Weg"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.21.3-ACT.21.4",
+   "text_de": "In Tyrus bleiben sie sieben Tage bei den Jüngern; diese sagen zu Paulus durch den Geist, er solle nicht nach Jerusalem gehen.",
+   "reason_de": "Mitte des Abschnitts: die erste Warnung im Kapitel; trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "legten in Tyrus an",
+    "sagten zu Paulus durch den Geist",
+    "er solle nicht nach Jerusalem gehen"
+   ]
+  },
+  {
+   "reference": "ACT.21.5-ACT.21.6",
+   "text_de": "Alle begleiten sie mit Frauen und Kindern bis vor die Stadt; am Strand knien sie nieder und beten, dann nehmen sie Abschied.",
+   "reason_de": "Ausgang und Erkennungsmoment (Kriterien 3 und 4).",
+   "keywords": [
+    "mit Frauen und Kindern",
+    "am Strand knieten wir nieder und beteten",
+    "nahmen voneinander Abschied"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass sie Zypern in Sicht bekommen und links hinter sich lassen ([[ACT.21.3]]) – Einzelheit der Fahrt, steht in der Struktur"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-JUENGER",
+  "FIG-HEILIGER-GEIST"
+ ],
+ "places": [
+  "FIG-ORT-UFER"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.21.1-ACT.21.7",
+   "fingerprint": "89dd41afe1fa9141"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
