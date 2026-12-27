@@ -7,12 +7,15 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
 Übersetzt sind 4204 von 31 102 Versen (235 Abschnitte in Hochdeutsch und Züritüütsch).
 
-**Bereit:** Urtexte und Grammatik für alle 66 Bücher; Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
+**Bereit:** Urtext und Grammatik für die 12 übersetzten Bücher; Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
+
+**Vor der Übersetzung aller übrigen Bücher:** Urtext und Grammatik der 54 noch fehlenden Bücher importieren (18 im Neuen, 36 im Alten Testament). Quellen und Werkzeuge stehen fest (`scripts/import_sblgnt_book.py`, `scripts/import_macula_hebrew_book.py`). Eine frühere Fassung dieser Liste nannte die Urtexte irrtümlich als schon für alle 66 Bücher bereit.
 
 **Vor der Übersetzung des Alten Testaments:**
 1. Erledigt (v1.14): Der textkritische Bericht der UBS (HOTTP) liegt mit 4515 Stellen in `data/textual-decisions/`.
-2. Verszählung der alten Übersetzungen umrechnen: Septuaginta, Vulgata, Peschitta und Koptisch behalten bisher die Zählung ihrer Quelle.
-3. Entscheiden, ob der Prozess die alten Übersetzungen an strittigen Stellen verlangt (Vorschlag, noch keine Regel).
+2. Erledigt (v1.15): Die Verszählung von Septuaginta, Vulgata, Peschitta und koptischen Texten ist umgerechnet ([BIBELSTELLEN.md](BIBELSTELLEN.md)). Bei 204 von 124 604 Versen ist die Zuordnung unsicher und als unsicher gekennzeichnet.
+3. Erledigt (v1.15): Regel für strittige Stellen, `PROC-UEBERSETZUNG@1.4` ([PROZESSE.md](PROZESSE.md)). Rut, Jona und Obadja sind noch nach der früheren Regel übersetzt; ihre 26 Stellen im UBS-Bericht sind bei der nächsten Überarbeitung zu beurteilen.
+4. Offen: Texte vom Toten Meer für die übrigen 31 Bücher importieren, die in der Quelle vorkommen (ETCBC dss, `scripts/import_dss.py`). Bisher liegen sie nur für Rut, Jona, Obadja, Jesaja und die Psalmen vor; die Regel verlangt sie, wo der Vers erhalten ist.
 
 **Später möglich, ohne die Übersetzung zu blockieren:** Antworten von INTF, Bibelgesellschaft und Oxford; Kontextquellen ([KONTEXTQUELLEN.md](KONTEXTQUELLEN.md)). Was neue Quellen dann auslösen: [QUELLEN-NACHTRAGEN.md](QUELLEN-NACHTRAGEN.md).
 

@@ -105,6 +105,18 @@ u12 = [
       prueft=["Grammatik und Rechtschreibung", "keine steifen oder wörtlich übertragenen Wendungen"], zurueck=("u1", "sprachlicher Mangel")),
     s("u6", "werkzeug", "Validator", "Wortzuordnung, Verse und Verweise prüfen.", prueft=["jedes Wort zugeordnet", "Verse vollständig"]),
 ]
+# Ab 1.4: strittige Stellen des Alten Testaments (Entscheid Andi Neck 2026-12-27)
+u14 = [
+    s("u8", "bearbeitung", "Strittige Stellen nachschlagen (Altes Testament)", "Grundtext bleibt der hebräische Text (WLC). Für jede Stelle des Abschnitts, die der textkritische Bericht der UBS behandelt, und wo der hebräische Text unverständlich oder lückenhaft wirkt: den Bericht und die alten Zeugen nachschlagen (Septuaginta, Vulgata, Peschitta, koptische Übersetzungen, Samaritanus, Texte vom Toten Meer), soweit sie den Vers enthalten.",
+      "Je strittige Stelle: andere Lesart mit Bewertung oder «ohne Wirkung im Text»")] + ersetze(ersetze(ersetze(u12,
+    "u3", s("u3", "bearbeitung", "Entscheide festhalten", next(x for x in u12 if x["id"] == "u3")["do_de"] + " Strittige Stellen im Alten Testament: Der Lesetext folgt dem hebräischen Grundtext. Eine andere, gut begründete Lesart steht als andere Möglichkeit beim Vers, mit Bewertung und wichtigsten Zeugen. Gut begründet heisst: Der UBS-Bericht zieht sie vor oder bewertet den hebräischen Text nur mit C oder D, oder hebräische Handschriften oder mindestens zwei voneinander unabhängige alte Übersetzungen stützen sie. Beruht sie nur auf nicht kommerziell lizenzierten Quellen, kommt sie in die nicht kommerzielle Schicht.",
+      "Entscheide und Alternativen beim Vers")),
+    "u4", s("u4", "pruefung", "Inhalt prüfen", "Eine weitere Instanz prüft gegen den Urtext: Bedeutung, Zeitform, Satzart, Handelnde, Wer-zu-wem; im Alten Testament auch die Beurteilung der strittigen Stellen.",
+      prueft=["treu zum Urtext", "nichts ergänzt, nichts weggelassen", "strittige Stellen richtig beurteilt, Zeugen stimmen"], zurueck=("u1", "Abweichung vom Urtext"))),
+    "u6", s("u6", "werkzeug", "Validator", "Wortzuordnung, Verse und Verweise prüfen; im Alten Testament, ob jede Stelle des UBS-Berichts im Abschnitt beurteilt ist.",
+      prueft=["jedes Wort zugeordnet", "Verse vollständig", "jede strittige Stelle beurteilt"]))
+u7 = s("u7", "werkzeug", "Fassung kennzeichnen", "Regelstand, beigezogene Quellen und Grund der Änderung zur Fassung schreiben; die bisherige veröffentlichte Fassung kommt unverändert ins Archiv.",
+       prueft=["Regelstand und Quellen genannt", "jede veröffentlichte Fassung wiederherstellbar"])
 P["PROC-UEBERSETZUNG"] = {"names": {"de": "Übersetzung aus dem Urtext", "en": "Translation from the original"}, "group": "text",
     "purpose_de": "Eine eigene, nachvollziehbare Übersetzung aus dem Urtext: treu, verständlich, mit offengelegten Entscheiden.",
     "versions": [
@@ -113,10 +125,12 @@ P["PROC-UEBERSETZUNG"] = {"names": {"de": "Übersetzung aus dem Urtext", "en": "
                 "Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig.", ENTWURF),
         fassung("1.2", "2026-10-24", "Wendungen, die heute gegen ihren Sinn wirken, gibt der Lesetext dem Sinn nach wieder; die wörtliche Fassung bleibt als Alternative (z. B. Mt 5,37).", u12,
                 "Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig.", ENTWURF, docs=["docs/ENTSCHEIDUNGEN.md"]),
-        fassung("1.3", "2026-12-27", "Jede Fassung nennt Regelstand, beigezogene Quellen und Datum; frühere veröffentlichte Fassungen bleiben im Archiv.", u12 + [
-                    s("u7", "werkzeug", "Fassung kennzeichnen", "Regelstand, beigezogene Quellen und Grund der Änderung zur Fassung schreiben; die bisherige veröffentlichte Fassung kommt unverändert ins Archiv.",
-                      prueft=["Regelstand und Quellen genannt", "jede veröffentlichte Fassung wiederherstellbar"])],
-                "Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig, Fassung gekennzeichnet.", ENTWURF, docs=["docs/ENTSCHEIDUNGEN.md", "docs/VERSIONIERUNG.md"])]}
+        fassung("1.3", "2026-12-27", "Jede Fassung nennt Regelstand, beigezogene Quellen und Datum; frühere veröffentlichte Fassungen bleiben im Archiv.", u12 + [u7],
+                "Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig, Fassung gekennzeichnet.", ENTWURF, docs=["docs/ENTSCHEIDUNGEN.md", "docs/VERSIONIERUNG.md"]),
+        fassung("1.4", "2026-12-27", "Strittige Stellen im Alten Testament: Der UBS-Bericht und die alten Übersetzungen werden beigezogen. Der Lesetext folgt weiter dem hebräischen Text; gut begründete andere Lesarten stehen mit Bewertung beim Vers.", u14 + [u7],
+                "Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig, strittige Stellen im Alten Testament beurteilt, Fassung gekennzeichnet.",
+                ENTWURF + " Der UBS-Bericht zum Alten Testament stammt aus den Jahren 1973 bis 1980 und nennt nicht alle Zeugen; die Verszählung der alten Übersetzungen ist maschinell umgerechnet.",
+                docs=["docs/ENTSCHEIDUNGEN.md", "docs/VERSIONIERUNG.md", "docs/DATENMODELL.md"])]}
 
 m10 = [
     s("m1", "bearbeitung", "Aus dem Urtext übersetzen", "Jede Sprach- oder Mundartfassung entsteht als eigene Schicht direkt aus dem Urtext, mit Wortzuordnung; die hochdeutsche Fassung dient nur zur Kontrolle.", "Lesetext der Schicht"),

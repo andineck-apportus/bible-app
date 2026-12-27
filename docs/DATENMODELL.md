@@ -89,6 +89,16 @@ Ausgabe: `build/bible/` (`index.html` und Pakete als `.json.gz`, deterministisch
 ## Versifikation (`versification_map`)
 `data/versification/VRS-TVTMS-<BUCH>.json` enthält die Zuordnungen zwischen den Zähltraditionen (Hebräisch, Latein, Griechisch, Englisch KJV/NRSV und weitere) aus TVTMS (STEPBible, CC BY 4.0), wörtlich mit Handlung (`action`) und den Bedingungen (`tests`), unter denen eine Zeile gilt; wo eindeutig zusätzlich kanonisch (`source_ref`, `standard_ref`, Teilvers `source_sub`/`standard_sub`). Hebräisch → KJV ist umgesetzt (`scripts/versification.py`); umgerechnete `token_set` tragen `versification: "KJV"` und je Token `source_reference`/`source_word_no`, Psalmüberschriften `title: true`. Siehe [BIBELSTELLEN.md](BIBELSTELLEN.md).
 
+**Zählung der alten Übersetzungen (`verse_numbering_map`, neuer Typ, Schema v0.14; nichts zu migrieren).** `data/versification/NAV-<TEXT>.json` und `data-nc/versification/NAV-PESH.json` ordnen die Verse von Septuaginta (Swete), Vulgata, Peschitta und koptischen Texten der Navigationszählung zu. `books.<BUCH>.map` nennt nur Verse, die abweichen: Vers der Ausgabe → Liste der Navigationsverse, leer bei Zusätzen ohne Gegenstück. `by_content` (nach dem Inhalt statt nach der Regel), `by_hand` (von Hand am Text bestimmt, Grund in `notes_de`) und `uncertain` (Regel und Inhalt widersprechen sich, es gilt die Regel) legen die Herkunft offen. Die Texte selbst behalten die Zählung ihrer Quelle. Werkzeug `scripts/zaehlung.py`; Abfrage im Code mit `navigation(text, buch, vers)`.
+
+## Strittige Stellen des Alten Testaments (seit v1.15)
+Übersetzungen aus dem Hebräischen nach `PROC-UEBERSETZUNG@1.4` beurteilen jeden Eintrag des UBS-Berichts (`data/textual-decisions/`) in ihrem Abschnitt:
+
+- Andere Lesart mit eigenem Sinn: Entscheid beim Vers (`decisions`) mit `disputed: ["HOTTP-RUT:00974"]`, der anderen Möglichkeit in `other_options` und Zeugen und Bewertung in `note`.
+- Keine Wirkung im Text: Kennung in `disputed_unchanged` der Übersetzung.
+
+Der Validator prüft, dass jeder Eintrag genau so beurteilt ist und `version.sources` den Bericht nennt. Ältere Fassungen ohne diese Felder bleiben gültig. `python3 scripts/zeugen.py --strittig RUT.4` listet die Kennungen, `python3 scripts/zeugen.py RUT.4.4` zeigt Bericht und alte Zeugen zum Vers.
+
 ## Hebräischer Text (seit v0.33)
 Hebräische `token_set` (`TOKSET-WLC-<BUCH>-<KAP>`, Ausgabe `ED-WLC`) zerlegen nach MACULA Hebrew in **Morpheme**: Token-ID `TOK-WLC-OBA-001-VVV-NNN`, `position` = Morphem im Vers, `word_no` = Wort im Vers, `text` mit folgendem Maqqef bzw. Sof Pasuq, `word` ohne, `after` = Trennzeichen. Morpheme ohne eigene Schreibung (z. B. der in der Präposition aufgegangene Artikel) stehen in `implicit_morphs`. Wortzuordnungen verweisen auf Morpheme; die App fasst sie zu Wörtern zusammen. Übersetzungsentscheidungen nennen das hebräische Wort in `heb` (statt `grc`); der Validator prüft es über die Konsonanten gegen den Text. Umschrift: lesefreundliche Lesehilfe (`scripts/hebrew_translit.py`), keine wissenschaftliche Transliteration (diese steht aus MACULA in der Annotation).
 

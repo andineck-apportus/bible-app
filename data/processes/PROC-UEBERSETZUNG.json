@@ -9,7 +9,7 @@
   },
   "group": "text",
   "purpose_de": "Eine eigene, nachvollziehbare Übersetzung aus dem Urtext: treu, verständlich, mit offengelegten Entscheiden.",
-  "current": "1.3",
+  "current": "1.4",
   "versions": [
     {
       "version": "1.0",
@@ -284,6 +284,98 @@
       "docs": [
         "docs/ENTSCHEIDUNGEN.md",
         "docs/VERSIONIERUNG.md"
+      ]
+    },
+    {
+      "version": "1.4",
+      "valid_from": "2026-12-27",
+      "change_de": "Strittige Stellen im Alten Testament: Der UBS-Bericht und die alten Übersetzungen werden beigezogen. Der Lesetext folgt weiter dem hebräischen Text; gut begründete andere Lesarten stehen mit Bewertung beim Vers.",
+      "steps": [
+        {
+          "id": "u8",
+          "role": "bearbeitung",
+          "title_de": "Strittige Stellen nachschlagen (Altes Testament)",
+          "do_de": "Grundtext bleibt der hebräische Text (WLC). Für jede Stelle des Abschnitts, die der textkritische Bericht der UBS behandelt, und wo der hebräische Text unverständlich oder lückenhaft wirkt: den Bericht und die alten Zeugen nachschlagen (Septuaginta, Vulgata, Peschitta, koptische Übersetzungen, Samaritanus, Texte vom Toten Meer), soweit sie den Vers enthalten.",
+          "result_de": "Je strittige Stelle: andere Lesart mit Bewertung oder «ohne Wirkung im Text»"
+        },
+        {
+          "id": "u1",
+          "role": "bearbeitung",
+          "title_de": "Übersetzen",
+          "do_de": "Aus dem Urtext (Griechisch, Hebräisch) übersetzen, wörtlich orientiert in verständlichem Deutsch; Grundentscheide des Buchs einhalten (Schlüsselwörter, Erzählzeit).",
+          "result_de": "Lesetext je Vers"
+        },
+        {
+          "id": "u2",
+          "role": "bearbeitung",
+          "title_de": "Wörter zuordnen",
+          "do_de": "Jedes deutsche Wort den Wörtern des Urtexts zuordnen (Wortzuordnung).",
+          "result_de": "Wortzuordnung"
+        },
+        {
+          "id": "u3",
+          "role": "bearbeitung",
+          "title_de": "Entscheide festhalten",
+          "do_de": "Wo die Übersetzung glättet, deutet oder einer Tradition folgt, Entscheid mit Begründung und Alternative festhalten. Wirkt eine wörtliche Wendung heute gegen ihren Sinn, gibt der Lesetext den Sinn wieder; die wörtliche Fassung steht als Alternative. Strittige Stellen im Alten Testament: Der Lesetext folgt dem hebräischen Grundtext. Eine andere, gut begründete Lesart steht als andere Möglichkeit beim Vers, mit Bewertung und wichtigsten Zeugen. Gut begründet heisst: Der UBS-Bericht zieht sie vor oder bewertet den hebräischen Text nur mit C oder D, oder hebräische Handschriften oder mindestens zwei voneinander unabhängige alte Übersetzungen stützen sie. Beruht sie nur auf nicht kommerziell lizenzierten Quellen, kommt sie in die nicht kommerzielle Schicht.",
+          "result_de": "Entscheide und Alternativen beim Vers"
+        },
+        {
+          "id": "u4",
+          "role": "pruefung",
+          "title_de": "Inhalt prüfen",
+          "do_de": "Eine weitere Instanz prüft gegen den Urtext: Bedeutung, Zeitform, Satzart, Handelnde, Wer-zu-wem; im Alten Testament auch die Beurteilung der strittigen Stellen.",
+          "checks_de": [
+            "treu zum Urtext",
+            "nichts ergänzt, nichts weggelassen",
+            "strittige Stellen richtig beurteilt, Zeugen stimmen"
+          ],
+          "back": {
+            "to": "u1",
+            "when_de": "Abweichung vom Urtext"
+          }
+        },
+        {
+          "id": "u5",
+          "role": "pruefung",
+          "title_de": "Sprache prüfen",
+          "do_de": "Eine weitere Instanz prüft Grammatik, Schweizer Rechtschreibung, heutigen Ausdruck und Lesefluss; geglättet wird nur, soweit Bedeutung, Zeitform, Satzart und Wortzuordnung erhalten bleiben.",
+          "checks_de": [
+            "Grammatik und Rechtschreibung",
+            "keine steifen oder wörtlich übertragenen Wendungen"
+          ],
+          "back": {
+            "to": "u1",
+            "when_de": "sprachlicher Mangel"
+          }
+        },
+        {
+          "id": "u6",
+          "role": "werkzeug",
+          "title_de": "Validator",
+          "do_de": "Wortzuordnung, Verse und Verweise prüfen; im Alten Testament, ob jede Stelle des UBS-Berichts im Abschnitt beurteilt ist.",
+          "checks_de": [
+            "jedes Wort zugeordnet",
+            "Verse vollständig",
+            "jede strittige Stelle beurteilt"
+          ]
+        },
+        {
+          "id": "u7",
+          "role": "werkzeug",
+          "title_de": "Fassung kennzeichnen",
+          "do_de": "Regelstand, beigezogene Quellen und Grund der Änderung zur Fassung schreiben; die bisherige veröffentlichte Fassung kommt unverändert ins Archiv.",
+          "checks_de": [
+            "Regelstand und Quellen genannt",
+            "jede veröffentlichte Fassung wiederherstellbar"
+          ]
+        }
+      ],
+      "gate_de": "Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig, strittige Stellen im Alten Testament beurteilt, Fassung gekennzeichnet.",
+      "limits_de": "Stand Entwurf: Eine fachliche Prüfung durch Personen ist vorgesehen und wird erst eingetragen, wenn sie stattgefunden hat. Der UBS-Bericht zum Alten Testament stammt aus den Jahren 1973 bis 1980 und nennt nicht alle Zeugen; die Verszählung der alten Übersetzungen ist maschinell umgerechnet.",
+      "docs": [
+        "docs/ENTSCHEIDUNGEN.md",
+        "docs/VERSIONIERUNG.md",
+        "docs/DATENMODELL.md"
       ]
     }
   ]

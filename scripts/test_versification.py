@@ -61,4 +61,36 @@ for b, m in karte.items():
 for b, counts in {"JOL": {1: 20, 2: 27, 3: 5, 4: 21}, "MAL": {1: 14, 2: 17, 3: 24}, "JON": {1: 16, 2: 11, 3: 10, 4: 11}}.items():
     plan, _ = V.heb_to_kjv(b, text(b, counts, special={"MAL.3.22": ["w"] * 9} if b == "MAL" else None))   # TVTMS vergleicht dort Verslängen
     assert {s: [d for d, *_ in p] for s, p in plan.items() if [d for d, *_ in p] != [s]} == karte[b], b
+
+# Zählung der alten Übersetzungen (scripts/zaehlung.py): bekannte Stellen, am Text bestimmt
+import zaehlung as Z  # noqa: E402
+for text, stellen in {
+    "SWETE": {"GEN 1.1": "1.1", "PSA 9.22": "10.1", "PSA 10.1": "11.1", "PSA 22.1": "23.1", "PSA 50.3": "51.1", "PSA 113.1": "114.1",
+              "PSA 113.9": "115.1", "PSA 114.1": "116.1", "PSA 147.1": "147.12", "PSA 151.1": "", "LEV 6.31": "7.1", "PRO 24.24": "30.1", "PRO 24.38": "24.23",
+              "PRO 24.69": "31.1", "PRO 29.28": "31.10", "JER 25.15": "49.35", "JER 38.31": "31.31", "1KI 20.1": "21.1", "1KI 21.1": "20.1", "1KI 22.44": "22.43",
+              "1KI 4.31": "3.1", "SNG 5.17": "6.1", "JOS 9.3": "8.30", "JOS 9.9": "9.3", "JOL 2.28": "2.28", "MAL 4.6": "4.4", "DAN-TH 3.24": "", "DAN-TH 3.91": "3.24",
+              "DAN-TH 4.1": "4.4", "EST 10.1": "", "EST 10.1a": "10.1", "1KI 2.35a": "2.35"},
+    "VULCLEM": {"PSA 9.22": "10.1", "PSA 15.10": "16.10 16.11", "PSA 22.1": "23.1", "PSA 113.1": "114.1", "PSA 113.9": "115.1", "PSA 135.26": "136.26", "DAN 3.24": "",
+                "DAN 3.98": "4.1", "DAN 13.1": "", "EST 11.2": "", "MAT 5.4": "5.5", "MAT 17.20": "17.21", "JHN 3.16": "3.16", "NUM 30.4": "30.3"},
+    "COPT-BO": {"PSA 22.1": "23.1", "PSA 22.0": "23.1", "PSA 13.4": "", "PSA 58.14": "59.17", "LEV 5.20": "6.1", "HAG 2.24": "2.23", "AMO 6.15": "6.14", "JHN 3.16": "3.16"},
+    "COPT-SA": {"JER 38.31": "31.31", "MIC 5.1": "5.2", "DAN 4.17": "4.20", "PSA 151.1": ""},
+    "PESH": {"JOL 3.1": "2.28", "PSA 51.3": "51.1", "2CH 10.21": "11.1", "2CH 10.25": "", "2CH 11.1": ""},
+}.items():
+    for stelle, ziel in stellen.items():
+        b, v = stelle.split()
+        ist = Z.navigation(text, b, v)
+        assert ist == [f"{b[:3]}.{z}" for z in ziel.split()], (text, stelle, ist)
+# Jede Zuordnung: Quellverse gibt es im Text, Ziele in der Navigation, Zahlen stimmen; der grösste Teil ist nach Regel oder gleich
+for text in Z.TEXTE:
+    karte = json.loads(Z.ablage(text).read_text(encoding="utf-8"))
+    quelle = Z.lade(text)
+    assert karte["counts"]["verses"] == sum(map(len, quelle.values())), text
+    for b, e in karte["books"].items():
+        da = {f"{int(c)}.{v}" for c, v in quelle[b]}
+        assert {v for v in e["map"] if v[-1].isdigit()} <= da and all(set(e.get(k, [])) <= da for k in ("by_content", "by_hand", "uncertain")), (text, b)
+        assert all(int(v) <= nav[b[:3]][int(c) - 1] for z in e["map"].values() for c, v in (r.split(".") for r in z)), (text, b)
+        if b == "PSA" and text != "PESH":   # nach der Umrechnung liegt der Vers im richtigen Psalm: griechisch 11–112 = hebräisch + 1
+            assert all(int(r.split(".")[1]) == int(v.split(".")[0]) + 1 for v in da if 10 <= int(v.split(".")[0]) <= 112 for r in Z.navigation(text, b, v)), text
+    assert karte["counts"].get("uncertain", 0) <= karte["counts"]["verses"] * .005, text
 print("PASS: Versifikation hebräisch -> KJV (Joel, Psalmüberschrift, Num 25/26, Jes 63/64, Neh 7,68; Stellen ohne Text)")
+print("PASS: Zählung der alten Übersetzungen (Septuaginta, Vulgata, Peschitta, Koptisch): bekannte Stellen, Ziele, Psalmen")

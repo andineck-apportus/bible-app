@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.15 — 2026-12-27 — Strittige Stellen und Verszählung im Alten Testament
+
+- **Regel für strittige Stellen** (`PROC-UEBERSETZUNG@1.4`): Der Lesetext folgt dem hebräischen Text. Der UBS-Bericht und die alten Übersetzungen werden beigezogen; gut begründete andere Lesarten stehen mit Bewertung beim Vers. Der Validator prüft, dass jede Stelle des Berichts beurteilt ist. Rut, Jona und Obadja sind noch nach der früheren Regel übersetzt.
+- **Verszählung umgerechnet:** Septuaginta, Vulgata, Peschitta und koptische Texte sind unserer Zählung zugeordnet (`scripts/zaehlung.py`, neuer Typ `verse_numbering_map`). Maschinell erstellt, stichprobenweise am Text angesehen; 204 von 124 604 Versen sind als unsicher gekennzeichnet.
+- Neues Werkzeug `scripts/zeugen.py`: zeigt zu einem Vers den UBS-Bericht, die alten Übersetzungen, den Samaritanus und die Texte vom Toten Meer nebeneinander.
+
 ## v1.14 — 2026-12-27 — Textkritik zum Alten Testament
 
 - Neu in den Daten: der textkritische Bericht der United Bible Societies zum hebräischen Alten Testament (HOTTP, CC BY-SA 4.0). 4515 Stellen in allen 39 Büchern mit 10 310 Lesarten, Bewertung A bis D, Gründen und Vorschlag. Ohne die Zitate aus geschützten Übersetzungen. Ungeprüft übernommen, in der App noch nicht zu sehen.

@@ -16,14 +16,17 @@ def run(root):
                           env={**os.environ, "BIBLE_APP_ROOT": str(root)})
 
 
-POOL, LAEUFE = ThreadPoolExecutor(min(4, os.cpu_count() or 1)), []   # jeder Fall hat seine eigene Kopie der Daten; vier laufen gleichzeitig
+# Je eingebauter Fehler (mutate) eine eigene Kopie der Daten und ein Lauf, vier gleichzeitig; mehrere Fälle können denselben Lauf auswerten.
+POOL, LAEUFE, FAELLE = ThreadPoolExecutor(min(4, os.cpu_count() or 1)), {}, []
 
 
 def case(name, mutate, expect):
-    LAEUFE.append((name, POOL.submit(_case, name, mutate, expect)))
+    if mutate not in LAEUFE:
+        LAEUFE[mutate] = POOL.submit(_lauf, mutate)
+    FAELLE.append((name, mutate, expect))
 
 
-def _case(name, mutate, expect):
+def _lauf(mutate):
     with tempfile.TemporaryDirectory() as tmp:
         root = pathlib.Path(tmp)
         shutil.copytree(ROOT / "data", root / "data")
@@ -32,8 +35,7 @@ def _case(name, mutate, expect):
         shutil.copytree(ROOT / "app/lesefluss/welt", root / "app/lesefluss/welt")
         mutate(root)
         res = run(root)
-        out = res.stdout + res.stderr
-        assert res.returncode != 0 and expect in out, (name, out[-500:])
+        return res.returncode, res.stdout + res.stderr
 
 
 def write(path, obj):
@@ -203,6 +205,29 @@ def bad_zitate(root):
     upd("data/reflections/REFL-LUK-0021.json", lambda d: d.update({"check": {k: v for k, v in d["check"].items() if k != "limits_de"}}))
 
 
+def strittig(root, beurteilt):
+    """Rut 4 nach Regelstand 1.4: strittige Stellen des UBS-Berichts beurteilt (oder nicht)."""
+    p = root / "data/translations/TRANS-RUT-004-001-022-DE-WORKING.json"
+    d = json.loads(p.read_text())
+    d["version"].update({"process": ["PROC-UEBERSETZUNG@1.4"], "sources": ["SRC-UBS-HOTTP"] if beurteilt else ["SRC-SWETE"]})
+    bericht = json.loads((root / "data/textual-decisions/HOTTP-RUT.json").read_text())["entries"]
+    im_kapitel = {f"HOTTP-RUT:{k}": e["refs"] for k, e in bericht.items() if e["refs"][0].startswith("RUT.4.")}
+    x = next(k for k, v in im_kapitel.items() if v == ["RUT.4.4"])
+    entscheid = next(e for e in d["decisions"] if e["reference"] == "RUT.4.4" and e.get("other_options"))
+    if beurteilt:
+        entscheid["disputed"] = [x]
+        d["disputed_unchanged"] = [k for k in im_kapitel if k != x]
+    else:
+        falsch = next(e for e in d["decisions"] if e["reference"] != "RUT.4.4" and not e.get("other_options"))
+        falsch["disputed"] = [x]
+        d["disputed_unchanged"] = ["HOTTP-RUT:99999"]
+    write(p, d)
+
+
+def bad_strittig(root):
+    strittig(root, False)
+
+
 def good_weiterdenken(root):
     """Zulässig: Frage endet mit «…?», Tradition church_teaching, Stelle in einem Werktitel, Zitat aus unübersetztem Buch."""
     def upd(rel, f):
@@ -227,12 +252,18 @@ with tempfile.TemporaryDirectory() as tmp:
     for d_ in ("data", "data-nc", "vendor", "app/lesefluss/welt"):
         shutil.copytree(ROOT / d_, root / d_)
     good_weiterdenken(root)
+    strittig(root, True)
     res = run(root)
     out = res.stdout + res.stderr
     assert res.returncode == 0, ("zulässige Weiterdenken-Fälle", out[-800:])
     assert "reflections/REFL-LUK-0017.json" not in out, ("Frage mit «…?» oder Zitat gemeldet", out[-800:])
     assert "Philipper 7,1" not in out, ("Stelle im Werktitel als fehlende Marke gemeldet", out[-800:])
     assert "WARN: data/reflections/REFL-LUK-0023.json: note_de: Zitat «Im Anfang schuf Gott»" in out and "nicht übersetzt" in out, ("Zitat aus unübersetztem Buch nur als Hinweis", out[-800:])
+case("Strittige Stelle nicht beurteilt", bad_strittig, "nicht beurteilt (decisions[].disputed oder disputed_unchanged)")
+case("Strittige Stelle beim falschen Vers", bad_strittig, "gehört nicht zu RUT.4.")
+case("Strittige Stelle ohne andere Möglichkeit", bad_strittig, "strittige Stelle ohne andere Möglichkeit")
+case("Strittige Stelle unbekannt", bad_strittig, "strittige Stelle HOTTP-RUT:99999 gibt es in diesem Abschnitt nicht")
+case("Strittige Stellen ohne Quelle", bad_strittig, "version.sources ohne SRC-UBS-HOTTP")
 case("Prozessfassung unbekannt", bad_weiterdenken, "process 'PROC-WEITERDENKEN@9.9' unbekannt")
 case("Frage zu einem Befund", bad_weiterdenken, "subject muss eine Texteinheit")
 case("Rezeption unbekannte Tradition", bad_weiterdenken, "tradition 'unbekannt' unbekannt")
@@ -243,6 +274,7 @@ case("NC-Quelle im freien Kern", nc_in_core, "nicht kommerzielle Quelle im freie
 
 
 
-for name_, lauf in LAEUFE:
-    lauf.result()   # wirft die Abweichung des Falls
-print("PASS: validator negative tests (NC-Trennung, Annotation, Bewertung, Bibelstelle, Hintergrund, Übersetzungsentscheidung, Lokalisierung inkl. veraltet, Stellen-Marken, Überschneidung, Quellenkatalog, Weiterdenken inkl. Zitate wörtlich, Prüfvermerk, «…?», Kirchliche Lehre, Werktitel)")
+for name_, mutate_, expect_ in FAELLE:
+    code_, out_ = LAEUFE[mutate_].result()
+    assert code_ != 0 and expect_ in out_, (name_, out_[-500:])
+print("PASS: validator negative tests (NC-Trennung, Annotation, Bewertung, Bibelstelle, Hintergrund, Übersetzungsentscheidung, Lokalisierung inkl. veraltet, Stellen-Marken, Überschneidung, Quellenkatalog, Weiterdenken inkl. Zitate wörtlich, Prüfvermerk, strittige Stellen des AT, «…?», Kirchliche Lehre, Werktitel)")

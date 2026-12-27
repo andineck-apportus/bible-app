@@ -1,6 +1,8 @@
 """Umrechnung von Verszählungen nach TVTMS (STEPBible, CC BY 4.0; data/versification/VRS-TVTMS-<BUCH>.json).
 
-Derzeit umgesetzt: hebräische Zählung (WLC/MACULA Hebrew) -> Navigationszählung (KJV, englische Tradition).
+Umgesetzt: hebräische Zählung (WLC/MACULA Hebrew) -> Navigationszählung (KJV, englische Tradition), mit dem Text (heb_to_kjv)
+oder ohne (hebrew_verse_map). rule_targets wertet dieselben Regeln für andere Traditionen aus (Griechisch, Latein; für
+Septuaginta, Vulgata, Peschitta und Koptisch weiterverarbeitet in scripts/zaehlung.py).
 
     plan = heb_to_kjv("JOL", verses)    # verses: {"JOL.3.1": ["וְהָיָה", ...], ...} (Wörter je Vers, Quellzählung)
     plan["JOL.3.1"] -> [("JOL.2.28", 0, None)]   # (Zielvers, ab Wort, bis Wort) – Teilstücke eines Quellverses
@@ -134,6 +136,68 @@ def greek_verse_map(book, refs_present):
         dst = parts[0][0]
         if dst != src:
             out[src] = dst
+    return out
+
+
+_FREI = re.compile(r"[1-4]?[A-Za-z]{1,3}\d?\.(\w+):(TextBeforeV1|\d+)(?:\.(\d+))?")
+
+
+def _test_frei(expr, laenge, last):
+    """Wie _test, aber für alte Übersetzungen: Kapitel als Text («3», «A»), Vers 0 = Text vor Vers 1 (Psalmtitel)."""
+    expr = expr.strip()
+    if not expr:
+        return True
+
+    def stelle(t):
+        m = _FREI.fullmatch(t.strip())
+        return m and (m[1], 0 if m[2] == "TextBeforeV1" else int(m[2]), m[3])
+
+    def summe(seite):
+        n = 0
+        for t in seite.split("+"):
+            t, _, mal = t.partition("*")
+            s = stelle(t)
+            n += int(mal or 1) * (laenge.get(s[:2], 0) if s else 0)
+        return n
+
+    if "=" in expr:
+        ref, bed = expr.split("=")
+        s = stelle(ref)
+        da = bool(s) and not s[2] and s[:2] in laenge
+        return {"Exist": da, "NotExist": not da, "Last": da and last.get(s[0]) == s[1]}[bed.strip()]
+    for op in "<>":
+        if op in expr:
+            a, b = expr.split(op)
+            return summe(a) < summe(b) if op == "<" else summe(a) > summe(b)
+    raise ValueError(expr)
+
+
+def rule_targets(book, laenge, tradition):
+    """Ganze Verse einer alten Übersetzung -> Ziele nach TVTMS: {(kapitel, vers): [(buch, kapitel, vers, teil)]}.
+    laenge: {(kapitel als Text, vers): Wortzahl}. tradition: «Greek», «Latin» oder «Hebrew»; die griechischen Unterarten
+    (Greek2, GreekUndivided, GrkTitle…) entscheiden ihre Bedingungen selbst. Mehrere Ziele: der Vers umfasst mehrere
+    (teil=True) oder die Tabelle kennt mehrere Ordnungen (teil=False); dann entscheidet der Inhalt (scripts/zaehlung.py).
+    Ein Ziel in einem anderen Buch (S3Y, Sus, Bel, Ps2) heisst: Zusatz ohne Gegenstück in der Navigation."""
+    last = {}
+    for c, v in laenge:
+        last[c] = max(last.get(c, 0), v)
+    out = {}
+    for row in _rows(book):
+        art = row["source_type"]
+        if not (tradition in art or (tradition == "Greek" and "Grk" in art)):
+            continue
+        if row["action"].rstrip("*") in ("Concatenation", "IfEmpty verse"):
+            continue
+        q = re.fullmatch(r"\w+\.(\w+):(\d+)(!\w+)?", row["source_ref_raw"])
+        z = re.fullmatch(r"(\w+)\.(\w+):(\d+|Title)(!\w+)?", row["standard_ref_raw"])
+        if not q or not z or (q[1], int(q[2])) not in laenge:
+            continue
+        if not all(_test_frei(t, laenge, last) for t in (row.get("tests") or "").split("&")):
+            continue
+        ziel = (z[1].upper(), z[2], 1 if z[3] in ("Title", "0") else int(z[3]), bool(q[3]))
+        liste = out.setdefault((q[1], int(q[2])), [])
+        if ziel[:3] not in [x[:3] for x in liste]:
+            liste.append(ziel)
     return out
 
 

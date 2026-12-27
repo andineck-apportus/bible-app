@@ -14,7 +14,7 @@
 | Begriff | Gilt für | Beispiel | Wer setzt es |
 |---|---|---|---|
 | Fassung | einen Abschnitt in einer Übersetzung | Mt 5,1–12 in LVL-DEU vom 10.03.2027 | Werkzeug beim Veröffentlichen |
-| Regelstand | eine Fassung | `PROC-UEBERSETZUNG@1.2` | Werkzeug beim Übersetzen oder Prüfen |
+| Regelstand | eine Fassung | `PROC-UEBERSETZUNG@1.4` | Werkzeug beim Übersetzen oder Prüfen |
 | Ausgabe | eine ganze Übersetzung | «NT vollständig» = 30.06.2027 | Herausgeber, selten |
 
 ## Wie eine neue Fassung entsteht
@@ -68,7 +68,7 @@ Die App zeigt immer die neueste Fassung, hier jene vom 15.08.2027. Das Zitat und
 | Alle Fassungen eines Abschnitts | `python3 scripts/fassungen.py liste "Mt 5,37" --sprache LVL-ZRI` |
 | Abschnitte mit älterem Regelstand | `python3 scripts/fassungen.py offen --buch MAT` |
 | Abschnitte, für die eine Quelle noch nicht beigezogen ist | `python3 scripts/fassungen.py offen --quelle SRC-SWETE` |
-| Geprüft, Text bleibt gleich | `python3 scripts/fassungen.py geprueft "Mt 5,3" --regelstand PROC-UEBERSETZUNG@1.2 --quelle SRC-SWETE --grund "…"` |
+| Geprüft, Text bleibt gleich | `python3 scripts/fassungen.py geprueft "Mt 5,3" --regelstand PROC-UEBERSETZUNG@1.4 --quelle SRC-SWETE --grund "…"` |
 | Vor dem Veröffentlichen datieren | `python3 scripts/fassungen.py veroeffentlichen` |
 | Prüfen, dass nichts Veröffentlichtes fehlt | `python3 scripts/fassungen.py pruefe --gegen origin/main` |
 

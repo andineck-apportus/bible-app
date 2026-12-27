@@ -46,7 +46,7 @@
 4. Ändert sich der Text: neue Fassung mit Grund, abhängige Schichten nach der Tabelle oben nachführen.
 5. Ändert er sich nicht: Abschnitt mit `scripts/fassungen.py geprueft … --quelle SRC-…` als geprüft eintragen.
 
-Schritt 2 geht maschinell, wenn die Quelle dieselbe Sprache hat wie der Grundtext (griechische Handschriften, Samaritanus). Bei Übersetzungen wie Septuaginta, Peschitta oder Vulgata lässt sich nur auffälliges Mehr oder Weniger an Text maschinell finden; das Übrige muss gelesen werden. Genau deshalb sollen sie beim ersten Durchgang dabei sein.
+Schritt 2 geht maschinell, wenn die Quelle dieselbe Sprache hat wie der Grundtext (griechische Handschriften, Samaritanus). Bei Übersetzungen wie Septuaginta, Peschitta oder Vulgata lässt sich nur auffälliges Mehr oder Weniger an Text maschinell finden; das Übrige muss gelesen werden. Genau deshalb sind sie an strittigen Stellen des Alten Testaments seit `PROC-UEBERSETZUNG@1.4` beim ersten Durchgang dabei; ihre Verszählung ist umgerechnet ([BIBELSTELLEN.md](BIBELSTELLEN.md)).
 
 ## Grenze durch die Lizenz
 

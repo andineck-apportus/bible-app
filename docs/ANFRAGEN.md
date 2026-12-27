@@ -189,6 +189,8 @@ Frage 1 klärt, ob das so gewünscht ist.
 
 ## Protokoll
 
+**Versand ausgesetzt (2026-12-27):** Die Anfragen an INTF, Deutsche Bibelgesellschaft und Oxford gehen erst hinaus, wenn der Trägerverein unter seiner neuen Domain E-Mails senden und empfangen kann, damit die Antworten an eine bleibende Adresse gehen. Die Übersetzung hängt nicht davon ab ([QUELLEN-NACHTRAGEN.md](QUELLEN-NACHTRAGEN.md)).
+
 | Datum | Stelle | Gesendet von | Antwort | Folge im Katalog |
 |---|---|---|---|---|
 | 2026-10-13 | NTVMR-Schnittstelle (INTF) | – | – | Aus der Claude-Umgebung gesperrt (Netzwerkregel; robots.txt untersagt automatische Abrufe über WebFetch). Anbindung erst nach Zusage des INTF (Entwurf 2), dann z. B. als GitHub-Action. |

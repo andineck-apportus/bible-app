@@ -73,7 +73,24 @@ Zeigen, wo alte Handschriften voneinander abweichen, mit Zeugen, ohne zu entsche
 
 Eine eigene, nachvollziehbare Übersetzung aus dem Urtext: treu, verständlich, mit offengelegten Entscheiden.
 
-### Fassung 1.3 – gültig ab 2026-12-27 (aktuell)
+### Fassung 1.4 – gültig ab 2026-12-27 (aktuell)
+
+*Änderung:* Strittige Stellen im Alten Testament: Der UBS-Bericht und die alten Übersetzungen werden beigezogen. Der Lesetext folgt weiter dem hebräischen Text; gut begründete andere Lesarten stehen mit Bewertung beim Vers.
+
+1. **Strittige Stellen nachschlagen (Altes Testament)** (Bearbeitende Instanz): Grundtext bleibt der hebräische Text (WLC). Für jede Stelle des Abschnitts, die der textkritische Bericht der UBS behandelt, und wo der hebräische Text unverständlich oder lückenhaft wirkt: den Bericht und die alten Zeugen nachschlagen (Septuaginta, Vulgata, Peschitta, koptische Übersetzungen, Samaritanus, Texte vom Toten Meer), soweit sie den Vers enthalten.
+2. **Übersetzen** (Bearbeitende Instanz): Aus dem Urtext (Griechisch, Hebräisch) übersetzen, wörtlich orientiert in verständlichem Deutsch; Grundentscheide des Buchs einhalten (Schlüsselwörter, Erzählzeit).
+3. **Wörter zuordnen** (Bearbeitende Instanz): Jedes deutsche Wort den Wörtern des Urtexts zuordnen (Wortzuordnung).
+4. **Entscheide festhalten** (Bearbeitende Instanz): Wo die Übersetzung glättet, deutet oder einer Tradition folgt, Entscheid mit Begründung und Alternative festhalten. Wirkt eine wörtliche Wendung heute gegen ihren Sinn, gibt der Lesetext den Sinn wieder; die wörtliche Fassung steht als Alternative. Strittige Stellen im Alten Testament: Der Lesetext folgt dem hebräischen Grundtext. Eine andere, gut begründete Lesart steht als andere Möglichkeit beim Vers, mit Bewertung und wichtigsten Zeugen. Gut begründet heisst: Der UBS-Bericht zieht sie vor oder bewertet den hebräischen Text nur mit C oder D, oder hebräische Handschriften oder mindestens zwei voneinander unabhängige alte Übersetzungen stützen sie. Beruht sie nur auf nicht kommerziell lizenzierten Quellen, kommt sie in die nicht kommerzielle Schicht.
+5. **Inhalt prüfen** (Weitere Instanz (prüft)): Eine weitere Instanz prüft gegen den Urtext: Bedeutung, Zeitform, Satzart, Handelnde, Wer-zu-wem; im Alten Testament auch die Beurteilung der strittigen Stellen. Prüft: treu zum Urtext, nichts ergänzt, nichts weggelassen, strittige Stellen richtig beurteilt, Zeugen stimmen. Zurück zu «Übersetzen», wenn Abweichung vom Urtext.
+6. **Sprache prüfen** (Weitere Instanz (prüft)): Eine weitere Instanz prüft Grammatik, Schweizer Rechtschreibung, heutigen Ausdruck und Lesefluss; geglättet wird nur, soweit Bedeutung, Zeitform, Satzart und Wortzuordnung erhalten bleiben. Prüft: Grammatik und Rechtschreibung, keine steifen oder wörtlich übertragenen Wendungen. Zurück zu «Übersetzen», wenn sprachlicher Mangel.
+7. **Validator** (Werkzeug (feste Prüfung)): Wortzuordnung, Verse und Verweise prüfen; im Alten Testament, ob jede Stelle des UBS-Berichts im Abschnitt beurteilt ist. Prüft: jedes Wort zugeordnet, Verse vollständig, jede strittige Stelle beurteilt.
+8. **Fassung kennzeichnen** (Werkzeug (feste Prüfung)): Regelstand, beigezogene Quellen und Grund der Änderung zur Fassung schreiben; die bisherige veröffentlichte Fassung kommt unverändert ins Archiv. Prüft: Regelstand und Quellen genannt, jede veröffentlichte Fassung wiederherstellbar.
+
+*Weiter, wenn:* Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig, strittige Stellen im Alten Testament beurteilt, Fassung gekennzeichnet.
+*Stand:* Stand Entwurf: Eine fachliche Prüfung durch Personen ist vorgesehen und wird erst eingetragen, wenn sie stattgefunden hat. Der UBS-Bericht zum Alten Testament stammt aus den Jahren 1973 bis 1980 und nennt nicht alle Zeugen; die Verszählung der alten Übersetzungen ist maschinell umgerechnet.
+*Ausführlich:* docs/ENTSCHEIDUNGEN.md, docs/VERSIONIERUNG.md, docs/DATENMODELL.md
+
+### Fassung 1.3 – gültig ab 2026-12-27
 
 *Änderung:* Jede Fassung nennt Regelstand, beigezogene Quellen und Datum; frühere veröffentlichte Fassungen bleiben im Archiv.
 

@@ -237,6 +237,33 @@ def main():
                         errors.append(f"{rel}: decisions[{i}] hebräische Wörter {missing} nicht im Vers {dcs.get('reference')}")
                 if dcs.get("target", "\0") not in (r.get("text_by_reference") or {}).get(dcs.get("reference"), ""):
                     errors.append(f"{rel}: decisions[{i}] Zieltext nicht in der Übersetzung von {dcs.get('reference')}")
+            # Strittige Stellen des AT (docs/PROZESSE.md, PROC-UEBERSETZUNG ab 1.4): jeder Eintrag des UBS-Berichts ist beurteilt,
+            # als Entscheid beim Vers (decisions[].disputed) oder ohne Wirkung im Text (disputed_unchanged)
+            verse_ = r.get("text_by_reference") or {}
+            bericht_ = {}
+            if r.get("based_on_edition") == "ED-WLC" and verse_:
+                hid_ = "HOTTP-" + next(iter(verse_)).split(".")[0]
+                bericht_ = {f"{hid_}:{k}": e.get("nav") or e["refs"] for k, e in (records.get(hid_, (None, {}))[1].get("entries") or {}).items()}
+            beurteilt_ = list(r.get("disputed_unchanged") or [])
+            for i, dcs in enumerate(r.get("decisions", [])):
+                for x in dcs.get("disputed") or []:
+                    beurteilt_.append(x)
+                    if x in bericht_ and dcs.get("reference") not in bericht_[x]:
+                        errors.append(f"{rel}: decisions[{i}] strittige Stelle {x} gehört nicht zu {dcs.get('reference')}")
+                if dcs.get("disputed") and not dcs.get("other_options"):
+                    errors.append(f"{rel}: decisions[{i}] strittige Stelle ohne andere Möglichkeit (other_options)")
+            for x in beurteilt_:
+                if x not in bericht_ or not set(bericht_[x]) & set(verse_):
+                    errors.append(f"{rel}: strittige Stelle {x} gibt es in diesem Abschnitt nicht")
+            for x in set(r.get("disputed_unchanged") or []) & {y for d_ in r.get("decisions", []) for y in d_.get("disputed") or []}:
+                errors.append(f"{rel}: strittige Stelle {x} doppelt beurteilt")
+            stand_ = [p_.partition("@")[2] for p_ in (r.get("version") or {}).get("process") or [] if p_.startswith("PROC-UEBERSETZUNG@")]
+            if r.get("based_on_edition") == "ED-WLC" and stand_ and tuple(map(int, stand_[0].split("."))) >= (1, 4):
+                for x, stellen_ in bericht_.items():
+                    if stellen_[0] in verse_ and x not in beurteilt_:
+                        errors.append(f"{rel}: strittige Stelle {x} ({stellen_[0]}) nicht beurteilt (decisions[].disputed oder disputed_unchanged)")
+                if "SRC-UBS-HOTTP" not in (r["version"].get("sources") or []):
+                    errors.append(f"{rel}: version.sources ohne SRC-UBS-HOTTP (strittige Stellen, Altes Testament)")
         for i, tm in enumerate(r.get("terms", []) if isinstance(r.get("terms"), list) else []):
             if tm.get("lang") not in ("grc", "heb", "arc", "lat") or not tm.get("word") or not tm.get("de"):
                 errors.append(f"{rel}: terms[{i}] braucht lang (grc/heb/arc/lat), word und de")
@@ -247,6 +274,14 @@ def main():
                 for f in ("source_ref", "standard_ref"):
                     if f in e:
                         check_ref(rel, f"entries[{i}].{f}", e[f]); ref_count += 1
+        if r.get("type") == "verse_numbering_map":
+            # Zählung alter Übersetzungen (scripts/zaehlung.py): jedes Ziel gibt es in der Navigation
+            for b, e in (r.get("books") or {}).items():
+                for src, ziele in (e.get("map") or {}).items():
+                    for z in ziele:
+                        check_ref(rel, f"books.{b}.map[{src}]", f"{b[:3]}.{z}"); ref_count += 1
+                    if ziele == [src]:
+                        errors.append(f"{rel}: books.{b}.map[{src}] weicht nicht ab")
         if r.get("type") == "tagged_text_alignment":
             # Zuordnung fremder getaggter Texte (STEPBible TAGNT/TAHOT) zu unseren Tokens: alle Token-IDs müssen existieren
             for tid, e in (r.get("entries") or {}).items():
