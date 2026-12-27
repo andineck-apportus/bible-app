@@ -245,7 +245,7 @@ def main():
                     for t in vt:
                         words[t.get("word_no")] = words.get(t.get("word_no"), "") + heb_cons(t["word"])
                     forms |= set(words.values())
-                    missing = [x for x in re.split(r"[\s־…]+", dcs["heb"]) if x and heb_cons(x) not in forms]   # Maqqef («אֶל־הֶבֶל») verbindet Wörter
+                    missing = [x for x in re.split(r"[\s־]+", dcs["heb"]) if x and heb_cons(x) not in forms]   # Maqqef («אֶל־הֶבֶל») verbindet Wörter
                     if missing:
                         errors.append(f"{rel}: decisions[{i}] hebräische Wörter {missing} nicht im Vers {dcs.get('reference')}")
                 if dcs.get("target", "\0") not in (r.get("text_by_reference") or {}).get(dcs.get("reference"), ""):

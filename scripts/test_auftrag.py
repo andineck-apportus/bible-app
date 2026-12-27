@@ -81,7 +81,7 @@ for soll in ("JON.3.4: Vers fehlt", "JON.3.5: ohne Zuordnung", "strittige Stelle
 assert "«ß»" in meldungen(k, {"verse": {**gut, "10": gut["10"] + " Groß"}, "strittig_ohne_wirkung": ohne})
 for heb, passt in (("וַיְהִי", True), ("יְהִי", True), ("דְבַר־יְהוָה", True), ("הַדָּבָר", False)):   # mit und ohne Vorsilbe, mit Maqqef; andere Form als im Vers
     m = meldungen(k, {"verse": gut, "strittig_ohne_wirkung": ohne, "entscheide": [{"v": 1, "target": "JHWH", "kind": "literal", "heb": heb, "note": "a"}]})
-    assert ("steht nicht so im Vers des Urtexts" not in m) == passt, (heb, m[:300])
+    assert ("steht so nicht im Urtext" not in m) == passt, (heb, m[:300])
 assert "art 'erzaehlung' unbekannt" in meldungen({**k, "abschnitte": [{**k["abschnitte"][0], "art": "erzaehlung"}]}, {"verse": gut, "strittig_ohne_wirkung": ohne})
 
 # 6. Eine halb geschriebene Datei eines anderen Bearbeiters stört nicht; ohne Einschränkung wird sie mit Namen gemeldet

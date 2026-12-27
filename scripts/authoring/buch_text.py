@@ -23,6 +23,7 @@ buch.json       {"datum": "2026-12-28", "grundsaetze_de": ["…"], "grundsaetze_
                 לֵאמֹר dürfen fehlen, sie werden mit festem Hinweis ergänzt.
   entscheide    {"v": 1, "target": "Wortlaut im Vers", "kind": "literal|adapted|interpretive|traditional", "grc"|"heb": "…",
                  "more_literal": "…", "other_options": ["…"], "note": "Begründung", "disputed": ["HOTTP-…"]}
+                grc bzw. heb: nur Wörter des Verses in seiner Schreibung, ohne «…»; was dazwischen steht, weglassen.
                 Mit disputed (strittige Stelle, Altes Testament) sind other_options Pflicht, und note nennt die Bewertung des UBS-Berichts und die
                 wichtigsten Zeugen. Beispiel: {"v": 8, "target": "…", "kind": "literal", "heb": "אֶל־הֶבֶל", "other_options": ["Lass uns aufs Feld gehen"],
                 "note": "Der hebräische Text sagt nicht, was Kain sagte. UBS-Bericht: B für den hebräischen Text. Septuaginta und Vulgata ergänzen …", "disputed": ["HOTTP-GEN:00015"]}
@@ -32,7 +33,7 @@ buch.json       {"datum": "2026-12-28", "grundsaetze_de": ["…"], "grundsaetze_
   quellen       zusätzlich beigezogene Quellen (IDs aus data/sources/); Grundtext, Grammatik, Apparat bzw. UBS-Bericht setzt das Werkzeug
 
 Geprüft wird alles auf einmal, die Fehler kommen gesammelt: jedes Wort des Grundtexts genau einmal zugeordnet, Abschnitte
-lückenlos, Entscheide und Lesarten wörtlich im Vers (auch ihre hebräischen und griechischen Wörter), strittige Stellen beurteilt, Bestand der Verse (docs/VERSBESTAND.md),
+lückenlos, Entscheide und Lesarten wörtlich im Vers, strittige Stellen beurteilt, Bestand der Verse (docs/VERSBESTAND.md),
 Schweizer Schreibung, Anführungszeichen, Mundart nach docs/ZUERITUEUETSCH.md. Geschrieben wird nur, wenn nichts mehr offen ist.
 Regelstand und Quellen kommen von selbst zur Fassung (docs/VERSIONIERUNG.md).
 """
@@ -146,23 +147,19 @@ def verse_zuordnen(code, kap, lang, d, fehler):
     return tid, texte, zuordnung
 
 
-@functools.lru_cache(maxsize=None)
-def wortformen(code, kap):
-    """{Vers: Vergleichsformen der Wörter des Urtexts}, wie der Validator sie mit `heb` bzw. `grc` vergleicht."""
-    _, toks, _ = urtext(code, kap)
-    if not buch(code)["at"]:
-        return {r: {strip_marks(t["word"]) for t in w.values()} for r, w in toks.items()}
-    formen = {}
-    for r, w in toks.items():
-        ganz = collections.defaultdict(str)   # Vorsilben sind eigene Wörter der Liste, gelten aber auch mit dem Wort zusammen
-        for _, t in sorted(w.items(), key=lambda x: x[1]["position"]):
-            ganz[t.get("word_no")] += heb_cons(t["word"])
-        formen[r] = {heb_cons(t["word"]) for t in w.values()} | set(ganz.values())
-    return formen
+def nicht_im_vers(e, w):
+    """Wörter aus grc bzw. heb, die der Vers nicht hat; gleicher Vergleich wie im Validator."""
+    ganz = collections.defaultdict(str)
+    for _, t in sorted(w.items()):
+        ganz[t.get("word_no")] += heb_cons(t["word"])
+    heb = {heb_cons(t["word"]) for t in w.values()} | set(ganz.values())
+    return [x for x in (e.get("grc") or "").split() if strip_marks(x) not in {strip_marks(t["word"]) for t in w.values()}] \
+        + [x for x in re.split(r"[\s־]+", e.get("heb") or "") if x and heb_cons(x) not in heb]   # Maqqef («אֶל־הֶבֶל») verbindet Wörter
 
 
 def entscheide(code, kap, lang, d, texte, fehler):
     B, out, wo = buch(code), [], lambda i, r: f"{r} {lang} entscheide[{i}]"
+    toks = urtext(code, kap)[1]
     for i, e in enumerate(d.get("entscheide", [])):
         r = f"{code}.{kap}.{e.get('v')}"
         if set(e) - ENTSCHEID or e.get("kind") not in KIND or not e.get("target") or not e.get("note"):
@@ -170,10 +167,9 @@ def entscheide(code, kap, lang, d, texte, fehler):
             continue
         if e["target"] not in texte.get(r, ""):
             fehler.append(f"{wo(i, r)}: «{e['target']}» steht nicht im Vers")
-        worte = [(x, heb_cons(x)) for x in re.split(r"[\s־…]+", e.get("heb", ""))] if B["at"] else [(x, strip_marks(x)) for x in e.get("grc", "").split()]
-        fremd = [x for x, form in worte if x and form not in wortformen(code, kap).get(r, set())]
+        fremd = nicht_im_vers(e, toks.get(r, {}))
         if fremd:
-            fehler.append(f"{wo(i, r)}: {', '.join(fremd)} steht nicht so im Vers des Urtexts (Form aus dem Arbeitsblatt übernehmen, mit Vorsilbe)")
+            fehler.append(f"{wo(i, r)}: {' '.join(fremd)} steht so nicht im Urtext des Verses (grc bzw. heb: nur Wörter des Verses in seiner Schreibung, ohne «…»)")
         if e.get("disputed") and not e.get("other_options"):
             fehler.append(f"{wo(i, r)}: strittige Stelle ohne andere Möglichkeit (other_options)")
         for x in e.get("disputed", []):
