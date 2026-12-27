@@ -40,6 +40,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import refs  # noqa: E402
 import localizations  # noqa: E402
 import prose_refs  # noqa: E402
+import versbestand  # noqa: E402
 import zitate  # noqa: E402
 
 SCHEMA = json.loads((pathlib.Path(__file__).resolve().parents[1] / "schema" / "record.schema.json").read_text(encoding="utf-8"))
@@ -524,6 +525,15 @@ def main():
                 if other != rid:
                     errors.append(f"{rel}: {ref} ist schon in {other} ({lg}) übersetzt; Überschneidung gleicher Sprache "
                                   "(einen Datensatz auf deprecated setzen oder Bereich teilen)")
+
+    # Bestand der Verse (docs/VERSBESTAND.md, PROC-UEBERSETZUNG ab 1.5): in ⟦ ⟧ steht genau, was den ältesten Handschriften fehlt
+    lesetexte = {}
+    for rel, r in records.values():
+        if r.get("type") == "translation" and r.get("translation_kind") == "literal_original_working" and r.get("status") != "deprecated" and r.get("based_on_edition") == "ED-SBLGNT":
+            for ref, t in (r.get("text_by_reference") or {}).items():
+                lesetexte.setdefault((ref[:3], r["language"]), {})[ref] = t
+    for (buch, sprache), text_ in sorted(lesetexte.items()):
+        errors += [f"Lesetext {buch} ({sprache}): {x}" for x in versbestand.pruefe(buch, text_)]
 
     # Zitate wörtlich (scripts/zitate.py): Fragen zum Weiterdenken und Kernaussagen, Original und Lokalisierungen
     plain_recs = {rid: r for rid, (_, r) in records.items()}

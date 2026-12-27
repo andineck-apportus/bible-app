@@ -15,7 +15,10 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 
 **Schon übersetzte Bücher nachgeführt (v1.18):** 67 weitere Abschriften früher Handschriften und Einzeltexte (u. a. 𝔓1, 𝔓4, 𝔓64, 𝔓69) und 11 weitere Einträge des Apparats sind importiert, die Zuordnung zu den Lesarten ist nachgerechnet. Eine Durchsicht der Anmerkungen ergab zwei überholte Sätze (1 Joh 5,18; Hinweise zu Lk 24), beide sind nachgeführt; sechs Lesarten stehen neu beim Vers. Der Lesetext bleibt gleich. Noch nicht zuordenbar sind 12 Einträge des Apparats (Mt 16,2; Lk 13,9; 22,19–20; 22,43–44; Joh 7,52; 13,2; 18,21; Phil 1,16–17), siehe `reports/sblgntapp-*-nicht-zugeordnet.json`; Mt 16,2 ist von Hand erfasst. Die Anmerkungen nennen weiterhin die sechs grossen Handschriften und einzelne Papyri; die neu importierten Zeugen sind dort noch nicht einzeln erwähnt.
 
-**Vor dem Römerbrief zu entscheiden:** Röm 16,25–27 steht im SBLGNT nicht im Text, wohl aber in den meisten Übersetzungen. Wie die Übersetzung solche Verse zeigt, ist noch nicht geregelt; betroffen sind 18 Verse der KJV (`scripts/test_versification.py` listet sie).
+**Welche Verse im Lesetext stehen, ist geregelt (v1.19):** [VERSBESTAND.md](VERSBESTAND.md), `PROC-UEBERSETZUNG@1.5`. Der Validator prüft es für das Neue Testament. Noch zu tun, bevor die betroffenen Bücher übersetzt werden:
+- **Römerbrief:** Für Röm 16,25–27 fehlen die Wörter des Urtexts, weil der SBLGNT die Verse nicht hat. Sie sind aus einer freien Ausgabe mit Quellenangabe anzulegen, damit die Wortzuordnung möglich ist. Der Hinweis in der App ist vorbereitet.
+- **Apostelgeschichte:** Wortlaut von 8,37; 15,34; 24,7; 28,29 in `app/lesefluss/welt/zusatzverse.txt` ergänzen (der App-Bau verlangt es).
+- **Josua und Nehemia:** Die Hinweise der App sind für das Neue Testament formuliert. Für Jos 21,36–37 und Neh 7,68 braucht es eine eigene Beschriftung; für Jos 21,36–37 bricht der App-Bau sonst ab.
 
 **Vor der Übersetzung des Alten Testaments:**
 1. Erledigt (v1.14): Der textkritische Bericht der UBS (HOTTP) liegt mit 4515 Stellen in `data/textual-decisions/`.

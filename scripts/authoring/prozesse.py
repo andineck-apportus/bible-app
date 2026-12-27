@@ -115,6 +115,15 @@ u14 = [
       prueft=["treu zum Urtext", "nichts ergänzt, nichts weggelassen", "strittige Stellen richtig beurteilt, Zeugen stimmen"], zurueck=("u1", "Abweichung vom Urtext"))),
     "u6", s("u6", "werkzeug", "Validator", "Wortzuordnung, Verse und Verweise prüfen; im Alten Testament, ob jede Stelle des UBS-Berichts im Abschnitt beurteilt ist.",
       prueft=["jedes Wort zugeordnet", "Verse vollständig", "jede strittige Stelle beurteilt"]))
+# Ab 1.5: welche ganzen Verse im Lesetext stehen, für beide Testamente (Entscheid Andi Neck 2026-12-27, docs/VERSBESTAND.md)
+u15 = [
+    s("u9", "bearbeitung", "Bestand der Verse festlegen", "Welche ganzen Verse stehen im Lesetext? Er folgt dem Grundtext (Altes Testament: Westminster Leningrad Codex, Neues Testament: SBLGNT). Fehlt dort ein Vers, den die ältesten Handschriften haben, wird er aufgenommen, mit Hinweis. Hat der Grundtext einen Vers, der in den ältesten Handschriften fehlt, bleibt er im Text, mit Strich am Rand. Fehlt ein Vers im Grundtext und auch in den ältesten Handschriften, oder sind diese uneinig, steht «[–]»; Wortlaut und Herkunft stehen beim Vers. Älteste Handschriften sind im Neuen Testament Sinaiticus und Vaticanus, im Alten die hebräischen Handschriften samt den Texten vom Toten Meer, beurteilt nach dem UBS-Bericht.",
+      "Je Vers: im Text, im Text mit Kennzeichnung oder «[–]»")] + ersetze(ersetze(u14,
+    "u3", s("u3", "bearbeitung", "Entscheide festhalten", next(x for x in u14 if x["id"] == "u3")["do_de"].replace("Strittige Stellen im Alten Testament: Der Lesetext folgt dem hebräischen Grundtext. ",
+      "Einzelne Wörter und Versteile: Der Lesetext folgt in beiden Testamenten dem Grundtext; andere Lesarten, die den Sinn verändern, stehen beim Vers. Strittige Stellen im Alten Testament: "),
+      "Entscheide und Alternativen beim Vers")),
+    "u6", s("u6", "werkzeug", "Validator", "Wortzuordnung, Verse und Verweise prüfen; im Neuen Testament, ob der Bestand der Verse der Regel folgt; im Alten, ob jede Stelle des UBS-Berichts im Abschnitt beurteilt ist.",
+      prueft=["jedes Wort zugeordnet", "Verse vollständig", "gekennzeichnet ist genau, was den ältesten Handschriften fehlt", "jede strittige Stelle beurteilt"]))
 u7 = s("u7", "werkzeug", "Fassung kennzeichnen", "Regelstand, beigezogene Quellen und Grund der Änderung zur Fassung schreiben; die bisherige veröffentlichte Fassung kommt unverändert ins Archiv.",
        prueft=["Regelstand und Quellen genannt", "jede veröffentlichte Fassung wiederherstellbar"])
 P["PROC-UEBERSETZUNG"] = {"names": {"de": "Übersetzung aus dem Urtext", "en": "Translation from the original"}, "group": "text",
@@ -130,7 +139,11 @@ P["PROC-UEBERSETZUNG"] = {"names": {"de": "Übersetzung aus dem Urtext", "en": "
         fassung("1.4", "2026-12-27", "Strittige Stellen im Alten Testament: Der UBS-Bericht und die alten Übersetzungen werden beigezogen. Der Lesetext folgt weiter dem hebräischen Text; gut begründete andere Lesarten stehen mit Bewertung beim Vers.", u14 + [u7],
                 "Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig, strittige Stellen im Alten Testament beurteilt, Fassung gekennzeichnet.",
                 ENTWURF + " Der UBS-Bericht zum Alten Testament stammt aus den Jahren 1973 bis 1980 und nennt nicht alle Zeugen; die Verszählung der alten Übersetzungen ist maschinell umgerechnet.",
-                docs=["docs/ENTSCHEIDUNGEN.md", "docs/VERSIONIERUNG.md", "docs/DATENMODELL.md"])]}
+                docs=["docs/ENTSCHEIDUNGEN.md", "docs/VERSIONIERUNG.md", "docs/DATENMODELL.md"]),
+        fassung("1.5", "2026-12-27", "Geregelt für die ganze Bibel, welche Verse im Lesetext stehen: Er folgt dem Grundtext; fehlt dort ein ganzer Vers, den die ältesten Handschriften haben, wird er aufgenommen. Jede Abweichung ist beim Vers sichtbar.", u15 + [u7],
+                "Bestand der Verse nach der Regel, Lesetext inhaltlich und sprachlich geprüft, Wortzuordnung vollständig, strittige Stellen im Alten Testament beurteilt, Fassung gekennzeichnet.",
+                ENTWURF + " Die Regel sagt nicht, welcher Text ursprünglich ist. Der Bestand der Handschriften im Neuen Testament stammt aus den Abschriften des CNTR, nicht aus eigener Prüfung an den Handschriften. Der UBS-Bericht zum Alten Testament stammt aus den Jahren 1973 bis 1980 und nennt nicht alle Zeugen; die Verszählung der alten Übersetzungen ist maschinell umgerechnet.",
+                docs=["docs/VERSBESTAND.md", "docs/ENTSCHEIDUNGEN.md", "docs/VERSIONIERUNG.md", "docs/DATENMODELL.md"])]}
 
 m10 = [
     s("m1", "bearbeitung", "Aus dem Urtext übersetzen", "Jede Sprach- oder Mundartfassung entsteht als eigene Schicht direkt aus dem Urtext, mit Wortzuordnung; die hochdeutsche Fassung dient nur zur Kontrolle.", "Lesetext der Schicht"),

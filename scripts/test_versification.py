@@ -110,6 +110,21 @@ soll = {b: {f"{b}.{c}.{v}" for c, n in enumerate(k, 1) for v in range(1, n + 1)}
 assert set(da) == set(nav) and all(da[b] <= soll[b] for b in nav)
 assert {r for b in list(nav)[:39] for r in soll[b] - da[b]} == {"NEH.7.68"}
 fehlt_nt = sorted(r for b in list(nav)[39:] for r in soll[b] - da[b])
+# Welche Verse im Lesetext stehen (docs/VERSBESTAND.md): betroffene Stellen des Neuen Testaments, ausgerechnet aus SBLGNT und CNTR
+import versbestand as B  # noqa: E402
+faelle = collections.defaultdict(list)
+for b in list(nav)[39:]:
+    for r, f in B.bestand(b).items():
+        faelle[f].append(r)
+bereich = lambda b, c, a, z: [f"{b}.{c}.{v}" for v in range(a, z + 1)]
+assert faelle["strich"] == ["MAT.16.3"] + bereich("MRK", 16, 9, 20) + ["JHN.7.53"] + bereich("JHN", 8, 1, 11) + ["ROM.16.24"], faelle["strich"]
+assert faelle["aufgenommen"] == bereich("ROM", 16, 25, 27), faelle["aufgenommen"]
+assert sorted(faelle["luecke"] + faelle["aufgenommen"]) == fehlt_nt and len(faelle["luecke"]) == 15 and "LUK.23.17" in faelle["luecke"], faelle["luecke"]
+assert set(faelle["uneinig"]) == {"MAT.12.47", "MAT.24.35", "MRK.1.33", "MRK.10.36", "MRK.15.47", "LUK.10.32", "LUK.22.43", "LUK.22.44", "JHN.9.38",
+                                  "JHN.16.15", "JHN.20.6", "1PE.5.3"}, faelle["uneinig"]
+roemer = {"ROM.16.23": "a", "ROM.16.24": "⟦b⟧", "ROM.16.25": "c", "ROM.16.26": "d", "ROM.16.27": "e"}
+assert B.pruefe("ROM", roemer) == [] and len(B.pruefe("ROM", {r: t for r, t in roemer.items() if r < "ROM.16.25"})) == 3
+assert len(B.pruefe("ROM", {**roemer, "ROM.16.24": "b"})) == 1 and any("wird nicht geschlossen" in x for x in B.pruefe("ROM", {**roemer, "ROM.16.24": "⟦b"}))
 # Handschriften und Ausgaben des CNTR: Kein Vers passt deutlich besser zum Nachbarvers des SBLGNT als zum eigenen (so fiel die in der
 # Quelle vertauschte Zählung von Phil 1,16–17 auf). Verglichen werden gemeinsame Wörter ohne Akzente;
 # hat der Vers mindestens die Hälfte der eigenen Wörter, ist er richtig und nur länger (Joh 16,16; Lk 20,30 in der byzantinischen Fassung).
@@ -144,4 +159,5 @@ assert grenzen == V.GRENZEN_CNTR, grenzen
 print(f"PASS: {verse} Verse der CNTR-Texte liegen beim richtigen Vers des SBLGNT")
 print("PASS: Versifikation hebräisch -> KJV (Joel, Psalmüberschrift, Num 25/26, Jes 63/64, Neh 7,68; Stellen ohne Text)")
 print("PASS: Zählung der alten Übersetzungen (Septuaginta, Vulgata, Peschitta, Koptisch): bekannte Stellen, Ziele, Psalmen")
+print(f"PASS: Bestand der Verse nach der Regel: {', '.join(f'{k} {len(v)}' for k, v in faelle.items())}")
 print(f"PASS: Urtext aller 66 Bücher in der Navigation; {len(fehlt_nt)} Verse der KJV hat der SBLGNT nicht: {' '.join(fehlt_nt)}")

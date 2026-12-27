@@ -301,6 +301,17 @@ def bad_strittig(root):
     strittig(root, False)
 
 
+def bad_versbestand(root):
+    """Kennzeichnung ⟦ ⟧ und Bestand der Verse gegen die Regel (docs/VERSBESTAND.md)."""
+    for rel, verse in (("MRK-016-001-020-DE", {"MRK.16.9": lambda t: t.replace("⟦", "")}), ("MAT-012-001-050-GSW-ZH", {"MAT.12.47": lambda t: f"⟦{t}⟧"}),
+                       ("MRK-007-001-037-DE", {"MRK.7.16": lambda t: "Wenn jemand Ohren hat, um zu hören, der höre!"})):
+        p = root / f"data/translations/TRANS-{rel}-WORKING.json"
+        d = json.loads(p.read_text())
+        for ref, f in verse.items():
+            d["text_by_reference"][ref] = f(d["text_by_reference"].get(ref, ""))
+        write(p, d)
+
+
 def good_weiterdenken(root):
     """Zulässig: Frage endet mit «…?», Tradition church_teaching, Stelle in einem Werktitel, Zitat aus unübersetztem Buch."""
     def upd(rel, f):
@@ -333,6 +344,10 @@ case("Strittige Stelle nicht beurteilt", bad_strittig, "nicht beurteilt (decisio
 case("Strittige Stelle beim falschen Vers", bad_strittig, "gehört nicht zu RUT.4.")
 case("Strittige Stelle ohne andere Möglichkeit", bad_strittig, "strittige Stelle ohne andere Möglichkeit")
 case("Strittige Stelle unbekannt", bad_strittig, "strittige Stelle HOTTP-RUT:99999 gibt es in diesem Abschnitt nicht")
+case("Vers fehlt in den ältesten Handschriften, ohne Kennzeichnung", bad_versbestand, "MRK.16.9: fehlt in beiden ältesten Handschriften, steht aber nicht in ⟦ ⟧")
+case("Kennzeichnung geht nicht auf", bad_versbestand, "MRK.16.20: ⟦ ⟧ gehen nicht auf")
+case("Kennzeichnung ohne Grund", bad_versbestand, "MAT.12.47: steht in ⟦ ⟧, fehlt aber nicht in beiden ältesten Handschriften")
+case("Vers im Lesetext, den nur spätere Handschriften haben", bad_versbestand, "MRK.7.16: steht im Lesetext, gehört aber nur zum Vers")
 case("Strittige Stellen ohne Quelle", bad_strittig, "version.sources ohne SRC-UBS-HOTTP")
 case("Prozessfassung unbekannt", bad_weiterdenken, "process 'PROC-WEITERDENKEN@9.9' unbekannt")
 case("Frage zu einem Befund", bad_weiterdenken, "subject muss eine Texteinheit")

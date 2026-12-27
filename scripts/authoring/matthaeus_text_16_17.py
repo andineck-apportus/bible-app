@@ -14,7 +14,8 @@ Besonderheiten:
 - [[MAT.17.21]] fehlt im SBLGNT (keine Tokens). Der Wortlaut steht als Alternative zu [[MAT.17.20]]
   (VAR-SBLGNTAPP-MAT-017-020-04); die automatische Zuordnung sieht den zusätzlichen Vers nicht, die Angaben zu den
   Handschriften stammen deshalb aus den CNTR-Transkriptionen.
-- [[MAT.16.2]]b–3 steht im SBLGNT im Text (Apparatzeichen ⸂ … ⸃). Der SBLGNT-Apparat führt dazu zwei Einträge (WH setzt
+- [[MAT.16.2]]b–3 steht im SBLGNT im Text (Apparatzeichen ⸂ … ⸃), fehlt aber in 01 und 03; die Übersetzung setzt die Worte deshalb in
+  ⟦ ⟧ (docs/VERSBESTAND.md). Der SBLGNT-Apparat führt dazu zwei Einträge (WH setzt
   die Worte in doppelte eckige Klammern; RP ergänzt «Heuchler»), die der automatische Import nicht zugeordnet hatte. Sie
   sind nachgetragen (VAR-SBLGNTAPP-MAT-016-002-01, VAR-SBLGNTAPP-MAT-016-003-01, sblgntapp_nachtrag_mat.py) und stehen
   als Alternativen; die Handschriften sind dafür automatisch zugeordnet (bei 032 im Widerspruch zur CNTR-Transkription).
@@ -42,8 +43,8 @@ NO_TOKENS = {"MAT.17.21"}  # im SBLGNT nicht enthalten; andere Ausgaben führen 
 DE = {
  # ------------------------------------------------------------ Kapitel 16
  "MAT.16.1": "Und{1} [die Pharisäer]{3,4} und{5} [Sadduzäer]{6} [traten heran]{2}; [um ihn auf die Probe zu stellen]{7}, [forderten sie]{8} [ihn]{9} [auf]{8}, [ihnen]{15} [ein Zeichen]{10} [vom]{11,12} [Himmel]{13} [zu zeigen]{14}.",
- "MAT.16.2": "[Er]{1} [aber]{2} [antwortete]{3} und [sagte]{4} [zu ihnen]{5}: «[Wenn es Abend]{6} [wird]{7}, [sagt ihr]{8}: ‹[Schönes Wetter]{9}! [Denn]{11} [der Himmel]{12,13} [ist rot]{10}.›",
- "MAT.16.3": "[Und]{1} [am Morgen]{2}: ‹[Heute]{3} [kommt ein Unwetter]{4}, [denn]{6} [der Himmel]{8,9} [ist rot]{5} [und düster]{7}.› [Das Aussehen]{10,12} [des Himmels]{13,14} [wisst ihr]{15} [zwar]{11} [zu beurteilen]{16}, [die Zeichen]{17,19} [der Zeiten]{20,21} [aber]{18} [könnt ihr]{23} [nicht]{22} beurteilen.",
+ "MAT.16.2": "[Er]{1} [aber]{2} [antwortete]{3} und [sagte]{4} [zu ihnen]{5}: «⟦[Wenn es Abend]{6} [wird]{7}, [sagt ihr]{8}: ‹[Schönes Wetter]{9}! [Denn]{11} [der Himmel]{12,13} [ist rot]{10}.›",
+ "MAT.16.3": "[Und]{1} [am Morgen]{2}: ‹[Heute]{3} [kommt ein Unwetter]{4}, [denn]{6} [der Himmel]{8,9} [ist rot]{5} [und düster]{7}.› [Das Aussehen]{10,12} [des Himmels]{13,14} [wisst ihr]{15} [zwar]{11} [zu beurteilen]{16}, [die Zeichen]{17,19} [der Zeiten]{20,21} [aber]{18} [könnt ihr]{23} [nicht]{22} beurteilen.⟧",
  "MAT.16.4": "[Ein böses]{2} und{3} [ehebrecherisches]{4} [Geschlecht]{1} [verlangt]{6} [ein Zeichen]{5}, und{7} [ein Zeichen]{8} [wird]{10} [ihm]{11} [nicht]{9} [gegeben werden]{10} [ausser]{12,13} [dem Zeichen]{14,15} [des Jona]{16}.» Und{17} [er verliess]{18} [sie]{19} und [ging weg]{20}.",
  "MAT.16.5": "Und{1} [die Jünger]{3,4} [kamen]{2} [ans]{5,6} [andere Ufer]{7} und [hatten vergessen]{8}, [Brote]{9} [mitzunehmen]{10}.",
  "MAT.16.6": "[Jesus]{1,3} [aber]{2} [sagte]{4} [zu ihnen]{5}: «[Seht zu]{6} und{7} [hütet euch]{8} [vor]{9} [dem Sauerteig]{10,11} [der Pharisäer]{12,13} und{14} [Sadduzäer]{15}!»",
@@ -101,8 +102,8 @@ DE = {
 GSW = {
  # ------------------------------------------------------------ Kapitel 16
  "MAT.16.1": "Und{1} [d Pharisäer]{3,4} und{5} [Sadduzäer]{6} [sind härechoo]{2}; [si händ en wele uf d Prob stelle]{7} und [en]{9} [ufgforderet]{8}, [ine]{15} [es Zeiche]{10} [vom]{11,12} [Himmel]{13} [z zeige]{14}.",
- "MAT.16.2": "[Er]{1} [hät gantwortet]{3} und [zu ine]{5} [gseit]{4}: «[Wänn s Abig]{6} [wird]{7}, [säged ir]{8}: ‹[Schöns Wätter]{9}! [De Himmel]{12,13} [isch]{10} [nämli]{11} [rot]{10}.› ~2(δέ verbindet nu locker; nöd eigens widergää)",
- "MAT.16.3": "[Und]{1} [am Morge]{2}: ‹[Hüt]{3} [chunnt es Unwätter]{4}, [de Himmel]{8,9} [isch]{5} [nämli]{6} [rot]{5} [und trüeb]{7}.› [S Usgseh]{10,12} [vom Himmel]{13,14} [chönd ir]{15} [zwar]{11} [beurteile]{16}, [d Zeiche]{17,19} [vo de Ziite]{20,21} [aber]{18} [chönd ir]{23} [nöd]{22} beurteile.",
+ "MAT.16.2": "[Er]{1} [hät gantwortet]{3} und [zu ine]{5} [gseit]{4}: «⟦[Wänn s Abig]{6} [wird]{7}, [säged ir]{8}: ‹[Schöns Wätter]{9}! [De Himmel]{12,13} [isch]{10} [nämli]{11} [rot]{10}.› ~2(δέ verbindet nu locker; nöd eigens widergää)",
+ "MAT.16.3": "[Und]{1} [am Morge]{2}: ‹[Hüt]{3} [chunnt es Unwätter]{4}, [de Himmel]{8,9} [isch]{5} [nämli]{6} [rot]{5} [und trüeb]{7}.› [S Usgseh]{10,12} [vom Himmel]{13,14} [chönd ir]{15} [zwar]{11} [beurteile]{16}, [d Zeiche]{17,19} [vo de Ziite]{20,21} [aber]{18} [chönd ir]{23} [nöd]{22} beurteile.⟧",
  "MAT.16.4": "[E bösi]{2} und{3} [ehebrecherischi]{4} [Generation]{1} [verlangt]{6} [es Zeiche]{5}, und{7} [si]{11} [überchunnt]{10} [kei]{9} [Zeiche]{8} [usser]{12,13} [em Zeiche]{14,15} [vom Jona]{16}.» Und{17} [er hät]{18} [si]{19} [la staa]{18} und [isch gange]{20}.",
  "MAT.16.5": "Und{1} [d Jünger]{3,4} [sind]{2} [as]{5,6} [ander Ufer]{7} [choo]{2} und [händ vergässe]{8}, [Brot]{9} [mitznäh]{10}.",
  "MAT.16.6": "[Jesus]{1,3} [hät]{4} [zu ine]{5} [gseit]{4}: «[Passed]{6} [uuf]{6} und{7} [hüeted öi]{8} [vor]{9} [em Suurteig]{10,11} [vo de Pharisäer]{12,13} und{14} [Sadduzäer]{15}!» ~2(δέ verbindet nu locker; nöd eigens widergää)",
@@ -166,7 +167,7 @@ DEC_DE = [
  ("MAT.16.1", "ein Zeichen vom Himmel", "literal", "σημεῖον ἐκ τοῦ οὐρανοῦ", None, ["ein Zeichen von Gott"],
   "«Himmel» kann hier den Ort meinen (ein Zeichen am Himmel) oder umschreibend für Gott stehen (ein von Gott beglaubigendes Zeichen). Die Antwort Jesu spielt mit dem sichtbaren Himmel ([[MAT.16.2]]–[[MAT.16.3]]). Vgl. die Zeichenforderung in [[MAT.12.38]]–[[MAT.12.39]]."),
  ("MAT.16.2", "Wenn es Abend wird", "literal", "Ὀψίας γενομένης", "Als es Abend geworden war", None,
-  "Textbefund: [[MAT.16.2]]b–3 («Wenn es Abend wird … nicht beurteilen») steht im SBLGNT im Text. Der SBLGNT-Apparat vermerkt, dass Treg, NA28 und RP die Worte haben und WH sie in doppelte eckige Klammern setzt (nach dem Urteil von WH nicht ursprünglich); das steht als Alternative. Nach den CNTR-Transkriptionen fehlen die Worte in 01 und 03; 04, 05 und 032 haben sie (032 mit einem Sprung von πυρράζει γάρ in [[MAT.16.2]] zu στυγνάζων in [[MAT.16.3]]). Die automatische Zuordnung führt 032 dagegen bei der Auslassung. Die einen halten sie für einen späteren Zusatz nach dem Muster von [[LUK.12.54]]–[[LUK.12.56]], andere für ursprünglich und in Gegenden ausgefallen, wo Abendrot kein gutes Wetter ankündigt. Die Übersetzung folgt den SBLGNT-Tokens."),
+  "Textbefund: [[MAT.16.2]]b–3 («Wenn es Abend wird … nicht beurteilen») steht im SBLGNT im Text. Der SBLGNT-Apparat vermerkt, dass Treg, NA28 und RP die Worte haben und WH sie in doppelte eckige Klammern setzt (nach dem Urteil von WH nicht ursprünglich); das steht als Alternative. Nach den CNTR-Transkriptionen fehlen die Worte in 01 und 03; 04, 05 und 032 haben sie (032 mit einem Sprung von πυρράζει γάρ in [[MAT.16.2]] zu στυγνάζων in [[MAT.16.3]]). Die automatische Zuordnung führt 032 dagegen bei der Auslassung. Die einen halten sie für einen späteren Zusatz nach dem Muster von [[LUK.12.54]]–[[LUK.12.56]], andere für ursprünglich und in Gegenden ausgefallen, wo Abendrot kein gutes Wetter ankündigt. Die Übersetzung folgt dem SBLGNT und kennzeichnet die Worte im Lesetext, weil sie in den beiden ältesten grossen Handschriften (01 und 03) fehlen."),
  ("MAT.16.2", "Schönes Wetter", "literal", "Εὐδία", None, ["Heiteres Wetter"], None),
  ("MAT.16.3", "kommt ein Unwetter", "adapted", "χειμών", "Unwetter", ["Sturm", "schlechtes Wetter"],
   "Der griechische Satz hat kein Verb («Heute Unwetter»); «kommt» ist ergänzt."),
@@ -352,7 +353,7 @@ DEC_DE = [
 DEC_GSW = [
  ('MAT.16.1', 'sind härechoo', 'literal', 'προσελθόντες', None, ['sind zue choo'], 'Einheitlich fürs Matthäusevangelium: προσέρχομαι «härechoo» (bim Matthäus 51-mal).'),
  ('MAT.16.1', 'si händ en wele uf d Prob stelle', 'interpretive', 'πειράζοντες', 'versuechend', ['si händ en wele versueche'], 'Gliich Verb wie bim Versuecher ([[MAT.4.1]]).'),
- ('MAT.16.2', 'Wänn s Abig', 'literal', 'Ὀψίας γενομένης', None, None, 'Textbefund: [[MAT.16.2]]b–3 staat im SBLGNT im Text. Im SBLGNT-Apparat staat, dass WH d Wort i doppleti eckigi Chlammere setzt (nach em Urteil vo WH nöd ursprünglich); das staat als Alternative. Nach de CNTR-Transkriptione fehled d Wort i 01 und 03; 04, 05 und 032 händ si (032 mit eme Sprung vo πυρράζει γάρ i [[MAT.16.2]] zu στυγνάζων i [[MAT.16.3]]). D automatisch Zueornig füert 032 aber bi de Uslassig. D Übersetzig folgt em SBLGNT.'),
+ ('MAT.16.2', 'Wänn s Abig', 'literal', 'Ὀψίας γενομένης', None, None, 'Textbefund: [[MAT.16.2]]b–3 staat im SBLGNT im Text. Im SBLGNT-Apparat staat, dass WH d Wort i doppleti eckigi Chlammere setzt (nach em Urteil vo WH nöd ursprünglich); das staat als Alternative. Nach de CNTR-Transkriptione fehled d Wort i 01 und 03; 04, 05 und 032 händ si (032 mit eme Sprung vo πυρράζει γάρ i [[MAT.16.2]] zu στυγνάζων i [[MAT.16.3]]). D automatisch Zueornig füert 032 aber bi de Uslassig. D Übersetzig folgt em SBLGNT und kennzeichnet d Wort im Läsetext, wil si i de beide ältischte grosse Handschrifte (01 und 03) fehled.'),
  ('MAT.16.3', 'S Usgseh', 'literal', 'τὸ πρόσωπον', 'S Gsicht', None, 'Nach em SBLGNT-Apparat setzt RP «Ir Hüüchler» devor; das staat als Alternative.'),
  ('MAT.16.3', 'chönd ir nöd beurteile', 'adapted', 'οὐ δύνασθε', 'chönd ir nöd', None, 'S Verb isch us em erschte Satzteil ergänzt.'),
  ('MAT.16.4', 'Generation', 'adapted', 'Γενεὰ', None, ['Gschlächt'], 'Wie bim Markus: γενεά «Generation», d Ziitgenosse; «Gschlächt» tönt i de Mundart altmodisch.'),
@@ -414,10 +415,10 @@ DEC_GSW = [
 ALTS = [
  ('VAR-SBLGNTAPP-MAT-016-002-01:R2',
   'MAT.16.2',
-  '«Wenn es Abend wird, sagt ihr: ‹Schönes Wetter! Denn der Himmel ist rot.›',
-  '«⟦Wenn es Abend wird, sagt ihr: ‹Schönes Wetter! Denn der Himmel ist rot.›',
-  '«Wänn s Abig wird, säged ir: ‹Schöns Wätter! De Himmel isch nämli rot.›',
-  '«⟦Wänn s Abig wird, säged ir: ‹Schöns Wätter! De Himmel isch nämli rot.›',
+  'Wenn es Abend wird, sagt ihr: ‹Schönes Wetter! Denn der Himmel ist rot.›',
+  '(fehlt)',
+  'Wänn s Abig wird, säged ir: ‹Schöns Wätter! De Himmel isch nämli rot.›',
+  '(fehlt)',
   'mittel',
   'Westcott-Hort setzen die Wetterworte ([[MAT.16.2]]b–3) in doppelte eckige Klammern: Nach ihrem Urteil gehören sie nicht zum ursprünglichen Text. Ohne sie folgt auf '
   '«sagte zu ihnen:» direkt [[MAT.16.4]].',
@@ -439,10 +440,10 @@ ALTS = [
    'στυγνάζων ([[MAT.16.3]]); d Zueornig vo 032 isch da unsicher.']),
  ('VAR-SBLGNTAPP-MAT-016-002-01:R2',
   'MAT.16.3',
-  'die Zeichen der Zeiten aber könnt ihr nicht beurteilen.',
-  'die Zeichen der Zeiten aber könnt ihr nicht beurteilen.⟧',
-  'd Zeiche vo de Ziite aber chönd ir nöd beurteile.',
-  'd Zeiche vo de Ziite aber chönd ir nöd beurteile.⟧',
+  'Und am Morgen: ‹Heute kommt ein Unwetter, denn der Himmel ist rot und düster.› Das Aussehen des Himmels wisst ihr zwar zu beurteilen, die Zeichen der Zeiten aber könnt ihr nicht beurteilen.',
+  '(fehlt)',
+  'Und am Morge: ‹Hüt chunnt es Unwätter, de Himmel isch nämli rot und trüeb.› S Usgseh vom Himmel chönd ir zwar beurteile, d Zeiche vo de Ziite aber chönd ir nöd beurteile.',
+  '(fehlt)',
   'mittel',
   'Westcott-Hort setzen die Wetterworte ([[MAT.16.2]]b–3) in doppelte eckige Klammern: Nach ihrem Urteil gehören sie nicht zum ursprünglichen Text. Ohne sie folgt auf '
   '«sagte zu ihnen:» direkt [[MAT.16.4]].',
