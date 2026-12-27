@@ -1,0 +1,158 @@
+{
+ "id": "CORE-GEN-017-009-014",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.17.9-GEN.17.14",
+ "target": "TU-GEN-017-009-014",
+ "core_de": "Abraham und seine Nachkommen sollen Gottes Bund halten: Alles Männliche soll beschnitten werden, als Zeichen des Bundes; wer unbeschnitten bleibt, soll von seinem Volk abgeschnitten werden.",
+ "gist_de": "Die Beschneidung alles Männlichen soll das Zeichen des Bundes sein zwischen Gott und Abrahams Nachkommen.",
+ "mode": "instruction",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-ABRAHAM"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "Bestimmungen zum Bund",
+    "range": "GEN.17.9-GEN.17.14",
+    "elements": [
+     {
+      "label": "Du und deine Nachkommen sollt meinen Bund halten, von Generation zu Generation",
+      "ref": "GEN.17.9",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Was: Alles Männliche soll am Fleisch der Vorhaut beschnitten werden",
+      "ref": "GEN.17.10-GEN.17.11",
+      "role": "Bestimmung"
+     },
+     {
+      "label": "Wozu: Zeichen des Bundes zwischen Gott und ihnen",
+      "ref": "GEN.17.11",
+      "role": "Sinn"
+     },
+     {
+      "label": "Wann: mit acht Tagen",
+      "ref": "GEN.17.12",
+      "role": "Bestimmung"
+     },
+     {
+      "label": "Wer: im Haus Geborene und mit Silber von Fremden Gekaufte",
+      "ref": "GEN.17.12-GEN.17.13",
+      "role": "Bestimmung"
+     },
+     {
+      "label": "Beschnitten oder unbeschnitten",
+      "ref": "GEN.17.13-GEN.17.14",
+      "role": "Folge",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-ABRAHAM",
+       "refs": [
+        "GEN.17.9-GEN.17.14"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "ref": "GEN.17.9-GEN.17.14",
+       "kind": "Auftrag",
+       "note": "Anordnung für alle Generationen; ausgeführt wird sie erst in 17,23–27."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Beschnitten – nicht beschnitten",
+    "range": "GEN.17.13-GEN.17.14",
+    "elements": [
+     {
+      "label": "Beschnitten → Gottes Bund an ihrem Fleisch ist ein ewiger Bund",
+      "ref": "GEN.17.13",
+      "role": "Zweig 1"
+     },
+     {
+      "label": "Nicht beschnitten → von seinem Volk abgeschnitten; er hat Gottes Bund gebrochen",
+      "ref": "GEN.17.14",
+      "role": "Zweig 2"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "GEN.17.14",
+       "note": "Was mit «abgeschnitten» gemeint ist, sagt der Text nicht; siehe Entscheid beim Vers."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.17.9-GEN.17.11",
+   "text_de": "Abraham und seine Nachkommen sollen den Bund halten; alles Männliche soll beschnitten werden, und das soll das Zeichen des Bundes sein.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "Du aber sollst meinen Bund halten",
+    "Alles Männliche bei euch soll beschnitten werden",
+    "das Zeichen des Bundes"
+   ]
+  },
+  {
+   "reference": "GEN.17.12-GEN.17.14",
+   "text_de": "Das gilt mit acht Tagen und für alle, im Haus geboren oder mit Silber gekauft; wer nicht beschnitten wird, soll von seinem Volk abgeschnitten werden.",
+   "reason_de": "Geltung und Folge (Kriterium 2); beide Zweige bleiben.",
+   "keywords": [
+    "mit acht Tagen",
+    "wer im Haus geboren ist und wer mit Silber gekauft ist",
+    "von ihrem Volk abgeschnitten"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wiederholung in 17,13, wer beschnitten werden soll – steht schon in 17,12"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-ABRAHAM"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.17.9-GEN.17.14",
+   "fingerprint": "b1ad6aa612025567"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Auftrag, Zeichen, Zeitpunkt, Geltung und beide Zweige vorhanden; als Anordnung, nicht als Bericht erfasst.",
+  "changes_de": [
+   "Zusammenfassung, de und gsw: «denn» vor dem gebrochenen Bund gestrichen; der Text verbindet die Sätze in 17,14 nicht."
+  ]
+ }
+}

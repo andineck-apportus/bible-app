@@ -1,0 +1,186 @@
+{
+ "id": "CORE-GEN-020-001-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.20.1-GEN.20.7",
+ "target": "TU-GEN-020-001-007",
+ "core_de": "Abraham gibt Sara in Gerar als seine Schwester aus, und König Abimelech nimmt sie zu sich; Gott sagt ihm im Traum, dass sie verheiratet ist und dass er am Leben bleibt, wenn er sie zurückgibt, und stirbt, wenn nicht.",
+ "gist_de": "Abraham sagt in Gerar, Sara sei seine Schwester; Gott warnt König Abimelech, der sie zu sich genommen hat, im Traum.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Ausrede – Traum – Weisung",
+    "range": "GEN.20.1-GEN.20.7",
+    "elements": [
+     {
+      "label": "Abraham zieht in den Negev und lebt als Fremder in Gerar",
+      "ref": "GEN.20.1",
+      "role": "Ausgangslage"
+     },
+     {
+      "label": "Abraham: Sie ist meine Schwester; König Abimelech nimmt Sara zu sich",
+      "ref": "GEN.20.2",
+      "role": "Auslöser"
+     },
+     {
+      "label": "Gott redet in der Nacht im Traum mit Abimelech",
+      "ref": "GEN.20.3-GEN.20.7",
+      "role": "Traum",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "GEN.12.10-GEN.12.20",
+        "GEN.26.6-GEN.26.11"
+       ],
+       "note": "Dreimal erzählt 1. Mose, dass ein Mann seine Frau als Schwester ausgibt: Abraham in Ägypten und in Gerar, Isaak in Gerar."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Gott ↔ Abimelech",
+    "range": "GEN.20.3-GEN.20.7",
+    "elements": [
+     {
+      "label": "Gott: Du stirbst wegen der Frau, die du genommen hast, denn sie ist verheiratet",
+      "ref": "GEN.20.3",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Abimelech: Willst du auch ein gerechtes Volk umbringen? Beide haben gesagt, sie seien Geschwister; mit aufrichtigem Herzen und unschuldigen Händen habe ich das getan",
+      "ref": "GEN.20.4-GEN.20.5",
+      "role": "Verteidigung"
+     },
+     {
+      "label": "Gott: Auch ich weiss das; ich habe dich davor bewahrt, gegen mich zu sündigen",
+      "ref": "GEN.20.6",
+      "role": "Antwort"
+     },
+     {
+      "label": "Gott: Gib die Frau zurück",
+      "ref": "GEN.20.7",
+      "role": "Weisung",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "Abimelech",
+       "refs": [
+        "GEN.20.3",
+        "GEN.20.6-GEN.20.7"
+       ]
+      },
+      {
+       "who": "Abimelech",
+       "to": "FIG-GOTT",
+       "refs": [
+        "GEN.20.4-GEN.20.5"
+       ]
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Zurückgeben – nicht zurückgeben",
+    "range": "GEN.20.7",
+    "elements": [
+     {
+      "label": "Gibst du sie zurück → Abraham, der ein Prophet ist, wird für dich beten, und du bleibst am Leben",
+      "ref": "GEN.20.7",
+      "role": "Zweig 1"
+     },
+     {
+      "label": "Gibst du sie nicht zurück → du wirst ganz sicher sterben, du und alle, die zu dir gehören",
+      "ref": "GEN.20.7",
+      "role": "Zweig 2"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.20.1-GEN.20.2",
+   "text_de": "Abraham lebt als Fremder in Gerar und sagt von Sara: «Sie ist meine Schwester»; König Abimelech nimmt sie zu sich.",
+   "reason_de": "Anfang und Auslöser (Kriterien 1 und 3).",
+   "keywords": [
+    "er lebte als Fremder in Gerar",
+    "Sie ist meine Schwester",
+    "nahm Sara zu sich"
+   ]
+  },
+  {
+   "reference": "GEN.20.3-GEN.20.5",
+   "text_de": "Gott sagt Abimelech im Traum, dass er wegen Sara stirbt, denn sie ist verheiratet; Abimelech ist ihr nicht nahe gekommen und hat mit aufrichtigem Herzen gehandelt.",
+   "reason_de": "Vorwurf und Verteidigung in wörtlicher Rede (Kriterium 2).",
+   "keywords": [
+    "du stirbst wegen der Frau",
+    "willst du auch ein gerechtes Volk umbringen",
+    "Mit aufrichtigem Herzen"
+   ]
+  },
+  {
+   "reference": "GEN.20.6-GEN.20.7",
+   "text_de": "Gott hat ihn vor der Sünde bewahrt; er soll die Frau zurückgeben, und Abraham, der ein Prophet ist, wird für ihn beten; sonst stirbt er.",
+   "reason_de": "Trägt die Kernaussage (Kriterien 1 und 2); beide Zweige bleiben.",
+   "keywords": [
+    "davor bewahrt, gegen mich zu sündigen",
+    "er ist ein Prophet",
+    "Du wirst ganz sicher sterben"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der Weg durch den Negev zwischen Kades und Schur (20,1) – Ortsangabe"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-ABRAHAM",
+  "FIG-SARA"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.20.1-GEN.20.7",
+   "fingerprint": "3b902715b13b92f3"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Auslöser, Traumgespräch und beide Zweige der Weisung stimmen; Aussagen über die Geschwister sind als Rede erfasst. Keine Abweichung gefunden.",
+  "changes_de": []
+ }
+}

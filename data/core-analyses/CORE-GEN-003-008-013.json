@@ -1,0 +1,179 @@
+{
+ "id": "CORE-GEN-003-008-013",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.3.8-GEN.3.13",
+ "target": "TU-GEN-003-008-013",
+ "core_de": "JHWH Gott ruft den Menschen, der sich mit seiner Frau versteckt hat, und fragt beide, was sie getan haben; der Mensch verweist auf die Frau, die Frau auf die Schlange.",
+ "gist_de": "JHWH Gott befragt den Menschen und die Frau; der Mensch verweist auf die Frau, die Frau auf die Schlange.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Verstecken – Befragung",
+    "range": "GEN.3.8-GEN.3.13",
+    "elements": [
+     {
+      "label": "Sie hören JHWH Gott im Garten umhergehen und verstecken sich zwischen den Bäumen",
+      "ref": "GEN.3.8",
+      "role": "Verstecken"
+     },
+     {
+      "label": "Vier Fragen, drei Antworten",
+      "ref": "GEN.3.9-GEN.3.13",
+      "role": "Befragung",
+      "child": "s2"
+     }
+    ],
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Frage ↔ Antwort",
+    "range": "GEN.3.9-GEN.3.13",
+    "elements": [
+     {
+      "label": "Gott: «Wo bist du?»",
+      "ref": "GEN.3.9",
+      "role": "Frage"
+     },
+     {
+      "label": "Mensch: gehört, gefürchtet, weil nackt, versteckt",
+      "ref": "GEN.3.10",
+      "role": "Antwort"
+     },
+     {
+      "label": "Gott: «Wer hat dir gesagt, dass du nackt bist?» Hast du von dem Baum gegessen?",
+      "ref": "GEN.3.11",
+      "role": "Fragen"
+     },
+     {
+      "label": "Mensch → die Frau, die du mir zur Seite gegeben hast: «und ich habe gegessen»",
+      "ref": "GEN.3.12",
+      "role": "Antwort"
+     },
+     {
+      "label": "Gott zur Frau: «Was hast du da getan?»",
+      "ref": "GEN.3.13",
+      "role": "Frage"
+     },
+     {
+      "label": "Frau → die Schlange hat mich getäuscht: «und ich habe gegessen»",
+      "ref": "GEN.3.13",
+      "role": "Antwort"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-ADAM",
+       "refs": [
+        "GEN.3.9",
+        "GEN.3.11"
+       ]
+      },
+      {
+       "who": "FIG-ADAM",
+       "to": "FIG-GOTT",
+       "refs": [
+        "GEN.3.10",
+        "GEN.3.12"
+       ]
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "Frau",
+       "refs": [
+        "GEN.3.13"
+       ]
+      },
+      {
+       "who": "Frau",
+       "to": "FIG-GOTT",
+       "refs": [
+        "GEN.3.13"
+       ]
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "GEN.3.13",
+       "note": "Mensch und Frau werden befragt, die Schlange nicht; an sie geht in [[GEN.3.14]] gleich das Urteil."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.4.9-GEN.4.10"
+       ],
+       "note": "Ähnlich fragt JHWH Kain: «Wo ist dein Bruder Abel?» und «Was hast du getan?»"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.3.8-GEN.3.10",
+   "text_de": "Der Mensch und seine Frau verstecken sich vor JHWH Gott; er ruft: «Wo bist du?», und der Mensch antwortet, er habe sich gefürchtet, weil er nackt sei.",
+   "reason_de": "Anfang der Szene (Kriterien 2 und 3): Verstecken und Gottes erste Frage.",
+   "keywords": [
+    "versteckten sich vor JHWH Gott",
+    "Wo bist du",
+    "ich habe mich gefürchtet"
+   ]
+  },
+  {
+   "reference": "GEN.3.11-GEN.3.13",
+   "text_de": "Auf die Frage, ob er vom Baum gegessen habe, sagt der Mensch: «Die Frau, die du mir zur Seite gegeben hast, die hat mir von dem Baum gegeben»; die Frau sagt: «Die Schlange hat mich getäuscht».",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): Beide gestehen, dass sie gegessen haben, und verweisen weiter.",
+   "keywords": [
+    "Hast du von dem Baum gegessen",
+    "Die Frau, die du mir zur Seite gegeben hast",
+    "Die Schlange hat mich getäuscht"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der Tageswind (3,8) – Ausschmückung, in der Zusammenfassung kurz genannt"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-ADAM"
+ ],
+ "places": [
+  "FIG-ORT-GARTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.3.8-GEN.3.13",
+   "fingerprint": "f9f7ac48a6d91ea4"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Vier Fragen und drei Antworten nachgezählt und richtig zugeordnet; keine Abweichung gefunden.",
+  "changes_de": []
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "id": "CORE-GEN-020-008-013",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.20.8-GEN.20.13",
+ "target": "TU-GEN-020-008-013",
+ "core_de": "Abimelech wirft Abraham vor, eine grosse Sünde über ihn und sein Reich gebracht zu haben; Abraham sagt, er habe an diesem Ort keine Ehrfurcht vor Gott erwartet und um sein Leben gefürchtet, und Sara sei auch wirklich seine Schwester.",
+ "gist_de": "Abimelech stellt Abraham zur Rede; Abraham sagt, er habe gedacht, man werde ihn wegen Sara umbringen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Abimelech ↔ Abraham",
+    "range": "GEN.20.8-GEN.20.13",
+    "elements": [
+     {
+      "label": "Früh am Morgen erzählt Abimelech seinen Knechten alles; sie fürchten sich sehr",
+      "ref": "GEN.20.8",
+      "role": "Ausgangslage"
+     },
+     {
+      "label": "Abimelech: Was hast du uns da getan? Taten, die man nicht tut, hast du an mir getan. Was hattest du im Sinn?",
+      "ref": "GEN.20.9-GEN.20.10",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Abraham antwortet",
+      "ref": "GEN.20.11-GEN.20.13",
+      "role": "Antwort",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Abimelech",
+       "to": "FIG-ABRAHAM",
+       "refs": [
+        "GEN.20.9-GEN.20.10"
+       ]
+      },
+      {
+       "who": "FIG-ABRAHAM",
+       "to": "Abimelech",
+       "refs": [
+        "GEN.20.11-GEN.20.13"
+       ]
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Abrahams Antwort in drei Teilen",
+    "range": "GEN.20.11-GEN.20.13",
+    "elements": [
+     {
+      "label": "Ich dachte: An diesem Ort gibt es keine Ehrfurcht vor Gott, und sie werden mich umbringen wegen meiner Frau",
+      "ref": "GEN.20.11",
+      "role": "Grund"
+     },
+     {
+      "label": "Sie ist auch wirklich meine Schwester: Tochter meines Vaters, nicht meiner Mutter",
+      "ref": "GEN.20.12",
+      "role": "Grund"
+     },
+     {
+      "label": "Als Gott mich umherziehen liess, bat ich sie, an jedem Ort zu sagen: Er ist mein Bruder",
+      "ref": "GEN.20.13",
+      "role": "Abmachung"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Treue",
+       "refs": [
+        "GEN.20.13",
+        "GEN.21.23"
+       ],
+       "role": "Sara soll sie Abraham erweisen (20,13), Abraham dem Abimelech (21,23)"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GEN.20.11",
+       "note": "Dass es in Gerar keine Ehrfurcht vor Gott gebe, sagt Abraham; nach 20,8 fürchten sich die Männer dort sehr."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.20.8-GEN.20.10",
+   "text_de": "Abimelech erzählt seinen Knechten alles und wirft Abraham vor, eine grosse Sünde über ihn und sein Reich gebracht zu haben.",
+   "reason_de": "Vorwurf in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "die Männer fürchteten sich sehr",
+    "Was hast du uns da getan",
+    "Was hattest du im Sinn"
+   ]
+  },
+  {
+   "reference": "GEN.20.11-GEN.20.13",
+   "text_de": "Abraham hat keine Ehrfurcht vor Gott erwartet und um sein Leben gefürchtet; Sara ist die Tochter seines Vaters; an jedem Ort soll sie sagen, er sei ihr Bruder.",
+   "reason_de": "Antwort (Kriterien 1 und 2); die drei Teile zählen als ein Moment.",
+   "keywords": [
+    "keine Ehrfurcht vor Gott",
+    "die Tochter meines Vaters",
+    "Erweise mir diese Treue"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass Abimelech zweimal fragt (20,9.10) – zusammengefasst"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-ABRAHAM",
+  "FIG-SARA"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.20.8-GEN.20.13",
+   "fingerprint": "d08ee38518e3b416"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Vorwurf und die drei Teile von Abrahams Antwort vollständig; dass es keine Ehrfurcht vor Gott gebe, ist als seine Aussage gekennzeichnet. Keine Abweichung gefunden.",
+  "changes_de": []
+ }
+}

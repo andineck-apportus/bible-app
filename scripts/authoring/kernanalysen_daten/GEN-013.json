@@ -1,0 +1,549 @@
+[
+ {
+  "suffix": "GEN-013-001-013",
+  "level": "section",
+  "target": "TU-GEN-013-001-013",
+  "reference": "GEN.13.1-GEN.13.13",
+  "core_de": "Weil das Land Abram und Lot nicht beide trägt und ihre Hirten streiten, lässt Abram Lot wählen; Lot nimmt die gut bewässerte Jordanebene bis nach Sodom, Abram bleibt im Land Kanaan.",
+  "gist_de": "Wegen des Streits ihrer Hirten trennen sich Abram und Lot; Lot wählt die gut bewässerte Jordanebene, Abram bleibt in Kanaan.",
+  "gsw": {
+   "gist_de": "Wil iri Hirte striited, tränned sich de Abram und de Lot; de Lot suecht sich di guet bewässeret Jordanebeni uus, de Abram bliibt in Kanaan."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "GEN.13.5-GEN.13.7",
+    "text_de": "Abram und Lot haben so viel Habe, dass das Land sie nicht zusammen trägt; ihre Hirten streiten.",
+    "reason_de": "Anlass (Kriterium 3).",
+    "keywords": [
+     "das Land trug sie nicht",
+     "Streit"
+    ]
+   },
+   {
+    "reference": "GEN.13.8-GEN.13.9",
+    "text_de": "Abram will keinen Streit und lässt Lot wählen, wohin er gehen will.",
+    "reason_de": "Wendepunkt, trägt die Kernaussage (Kriterien 1 und 3).",
+    "keywords": [
+     "Es soll doch kein Streit sein",
+     "Trenne dich doch von mir"
+    ]
+   },
+   {
+    "reference": "GEN.13.10-GEN.13.13",
+    "text_de": "Lot wählt die Jordanebene und zieht bis nach Sodom, wo die Leute böse sind; Abram wohnt im Land Kanaan.",
+    "reason_de": "Ausgang; Erkennung (Kriterien 1, 3 und 4).",
+    "keywords": [
+     "die ganze Jordanebene",
+     "bis nach Sodom",
+     "im Land Kanaan"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Lagerplätze auf dem Weg (13,3)",
+   "Die Kanaaniter und Perisiter wohnen im Land (13,7)"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-ABRAHAM",
+   "FIG-SARA",
+   "FIG-LOT"
+  ],
+  "places": [
+   "FIG-ORT-JORDAN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Rückweg – Streit – Angebot – Wahl – Trennung",
+     "range": "GEN.13.1-GEN.13.13",
+     "elements": [
+      {
+       "label": "Abram zieht von Ägypten über den Negev zum Altar zwischen Beth-El und Ai und ruft den Namen JHWHs an",
+       "ref": "GEN.13.1-GEN.13.4",
+       "role": "Rückweg"
+      },
+      {
+       "label": "Warum es Streit gibt",
+       "ref": "GEN.13.2-GEN.13.7",
+       "role": "Anlass",
+       "child": "s2"
+      },
+      {
+       "label": "Abram lässt Lot wählen",
+       "ref": "GEN.13.8-GEN.13.9",
+       "role": "Angebot",
+       "child": "s3"
+      },
+      {
+       "label": "Lot sieht die gut bewässerte Jordanebene, wählt sie für sich und zieht nach Osten; sie trennen sich",
+       "ref": "GEN.13.10-GEN.13.11",
+       "role": "Wahl"
+      },
+      {
+       "label": "Abram ↔ Lot",
+       "ref": "GEN.13.12-GEN.13.13",
+       "role": "Ergebnis",
+       "child": "s4"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-ABRAHAM",
+        "to": "FIG-LOT",
+        "refs": [
+         "GEN.13.8-GEN.13.9"
+        ]
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "sich trennen",
+        "refs": [
+         "GEN.13.9",
+         "GEN.13.11"
+        ],
+        "role": "Angebot – Ausgang; aufgenommen in 13,14"
+       }
+      ],
+      "chronology": [
+       {
+        "ref": "GEN.13.10",
+        "note": "Der Erzähler greift vor: So sah die Ebene aus, bevor JHWH Sodom und Gomorra zerstörte ([[GEN.19.24]])."
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "GEN.12.8"
+        ],
+        "note": "Der Altar zwischen Beth-El und Ai, den Abram zuerst gemacht hatte."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "cause",
+     "subtype": "Vom Reichtum zum Streit",
+     "range": "GEN.13.2-GEN.13.7",
+     "elements": [
+      {
+       "label": "Abram ist sehr reich an Vieh, Silber und Gold; auch Lot hat Schafe und Ziegen, Rinder und Zelte",
+       "ref": "GEN.13.2-GEN.13.5",
+       "role": "Ursache"
+      },
+      {
+       "label": "Das Land trägt sie nicht beieinander",
+       "ref": "GEN.13.6",
+       "role": "Folge"
+      },
+      {
+       "label": "Streit zwischen den Hirten Abrams und den Hirten Lots",
+       "ref": "GEN.13.7",
+       "role": "Folge"
+      }
+     ],
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "condition",
+     "subtype": "Abrams Angebot",
+     "range": "GEN.13.8-GEN.13.9",
+     "elements": [
+      {
+       "label": "Kein Streit, denn wir sind Brüder; trenne dich von mir",
+       "ref": "GEN.13.8-GEN.13.9",
+       "role": "Grund und Vorschlag"
+      },
+      {
+       "label": "Gehst du nach links, gehe ich nach rechts",
+       "ref": "GEN.13.9",
+       "role": "Möglichkeit 1"
+      },
+      {
+       "label": "Gehst du nach rechts, gehe ich nach links",
+       "ref": "GEN.13.9",
+       "role": "Möglichkeit 2"
+      }
+     ],
+     "features": {
+      "interpretation": [
+       {
+        "ref": "GEN.13.8",
+        "note": "«Brüder» meint hier Verwandte; Lot ist der Sohn von Abrams Bruder ([[GEN.12.5]])."
+       }
+      ]
+     },
+     "visual": "switch",
+     "basis": "text"
+    },
+    {
+     "id": "s4",
+     "pattern": "contrast",
+     "subtype": "Abram ↔ Lot",
+     "range": "GEN.13.12-GEN.13.13",
+     "elements": [
+      {
+       "label": "Abram wohnt im Land Kanaan",
+       "ref": "GEN.13.12",
+       "role": "Abram"
+      },
+      {
+       "label": "Lot wohnt in den Städten der Ebene und zieht mit seinen Zelten bis nach Sodom; die Leute dort sind böse und sündigen schwer gegen JHWH",
+       "ref": "GEN.13.12-GEN.13.13",
+       "role": "Lot"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "refs": [
+         "GEN.19.1-GEN.19.29"
+        ],
+        "note": "Was mit Sodom und mit Lot geschieht."
+       }
+      ]
+     },
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Anlass, Angebot, Wahl und Ergebnis stimmen; Lot und Abram sind richtig zugeordnet.",
+   "changes_de": [
+    "Zusammenfassung, de und gsw: ergänzt, dass Abram in die andere Richtung geht (13,9), der Vergleich mit Ägypten und der Vorgriff auf die Zerstörung (13,10)."
+   ]
+  }
+ },
+ {
+  "suffix": "GEN-013-014-018",
+  "level": "section",
+  "target": "TU-GEN-013-014-018",
+  "reference": "GEN.13.14-GEN.13.18",
+  "core_de": "Nach der Trennung von Lot verspricht JHWH Abram das ganze Land, das er sieht, für ihn und seine Nachkommen für immer, und Nachkommen wie den Staub der Erde.",
+  "gist_de": "JHWH verspricht Abram das ganze Land, das er sieht, und Nachkommen wie den Staub der Erde.",
+  "gsw": {
+   "gist_de": "JHWH verspricht em Abram s ganz Land, won er gseht, und Nachkomme wie de Staub vo de Erde."
+  },
+  "mode": "speech",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "GEN.13.14-GEN.13.15",
+    "text_de": "Nachdem Lot sich getrennt hat, soll Abram in alle vier Richtungen schauen: Das ganze Land, das er sieht, will JHWH ihm und seinen Nachkommen für immer geben.",
+    "reason_de": "Trägt die Kernaussage (Kriterien 1 und 2).",
+    "keywords": [
+     "Heb doch deine Augen auf",
+     "das ganze Land, das du siehst",
+     "für immer"
+    ]
+   },
+   {
+    "reference": "GEN.13.16",
+    "text_de": "JHWH will Abrams Nachkommen wie den Staub der Erde machen.",
+    "reason_de": "Trägt die Kernaussage; Erkennung (Kriterien 1 und 4).",
+    "keywords": [
+     "den Staub der Erde"
+    ]
+   },
+   {
+    "reference": "GEN.13.17-GEN.13.18",
+    "text_de": "Abram soll durch das Land ziehen; er lässt sich bei den Eichen von Mamre nieder und baut einen Altar.",
+    "reason_de": "Ausgang (Kriterium 3).",
+    "keywords": [
+     "zieh durch das Land",
+     "den Eichen von Mamre",
+     "einen Altar"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Keine Glieder weggelassen"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-ABRAHAM"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Zusage und Antwort",
+     "range": "GEN.13.14-GEN.13.18",
+     "elements": [
+      {
+       "label": "Schau nach Norden und nach Süden, nach Osten und nach Westen",
+       "ref": "GEN.13.14",
+       "role": "Auftrag"
+      },
+      {
+       "label": "Das ganze Land, das du siehst, gebe ich dir und deinen Nachkommen für immer",
+       "ref": "GEN.13.15",
+       "role": "Zusage: Land"
+      },
+      {
+       "label": "Deine Nachkommen mache ich wie den Staub der Erde; nur wer den zählen kann, kann auch sie zählen",
+       "ref": "GEN.13.16",
+       "role": "Zusage: Nachkommen"
+      },
+      {
+       "label": "Zieh durch das Land, der Länge und der Breite nach, denn dir gebe ich es",
+       "ref": "GEN.13.17",
+       "role": "Auftrag mit Begründung"
+      },
+      {
+       "label": "Abram zieht zu den Eichen von Mamre bei Hebron und baut für JHWH einen Altar",
+       "ref": "GEN.13.18",
+       "role": "Antwort"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-ABRAHAM",
+        "refs": [
+         "GEN.13.14-GEN.13.17"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "ref": "GEN.13.14-GEN.13.17",
+        "kind": "Zusage und Auftrag",
+        "note": "Abram besitzt das Land noch nicht, und er hat noch keine Nachkommen."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Nachkommen",
+        "refs": [
+         "GEN.13.15",
+         "GEN.13.16"
+        ],
+        "role": "dreimal"
+       },
+       {
+        "word": "ich gebe",
+        "refs": [
+         "GEN.13.15",
+         "GEN.13.17"
+        ],
+        "role": "rahmt die Zusage"
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "GEN.12.2",
+         "GEN.12.7"
+        ],
+        "note": "Die ersten Zusagen von Volk und Land."
+       },
+       {
+        "refs": [
+         "GEN.15.5"
+        ],
+        "note": "Dort steht für die Zahl der Nachkommen das Bild der Sterne."
+       }
+      ],
+      "text_forms": [
+       {
+        "ref": "GEN.13.18",
+        "note": "Eichen oder Terebinthen, Mehrzahl oder Einzahl; siehe Entscheid beim Vers."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Zusage und Auftrag sind auseinandergehalten; «Nachkommen» dreimal nachgezählt.",
+   "changes_de": [
+    "Momente 1 und 2: Land und Nachkommen als Zusage, nicht als Tatsache.",
+    "Zusammenfassung, de und gsw: «Seine Nachkommen» → «Abrams Nachkommen», der Bezug war unklar; Schluss von 13,17 geglättet.",
+    "Weggelassenes: Hebron gestrichen, es steht in der Zusammenfassung."
+   ]
+  }
+ },
+ {
+  "suffix": "GEN-013",
+  "level": "chapter",
+  "target": "SUM-CH-GEN-013",
+  "reference": "GEN.13.1-GEN.13.18",
+  "children": [
+   "GEN-013-001-013",
+   "GEN-013-014-018"
+  ],
+  "core_de": "Abram und Lot trennen sich, weil das Land sie nicht beide trägt; Lot wählt die Jordanebene, und JHWH verspricht Abram und seinen Nachkommen das ganze Land.",
+  "gist_de": "Lot trennt sich von Abram und wählt die Jordanebene; JHWH verspricht Abram und seinen Nachkommen das ganze Land.",
+  "gsw": {
+   "gist_de": "De Lot trännt sich vom Abram und suecht sich d Jordanebeni uus; JHWH verspricht em Abram und sine Nachkomme s ganz Land."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "GEN.13.6-GEN.13.9",
+    "text_de": "Das Land trägt Abram und Lot nicht beieinander, ihre Hirten streiten; Abram lässt Lot wählen.",
+    "reason_de": "Anlass und Wendepunkt (Kriterium 3).",
+    "keywords": [
+     "das Land trug sie nicht",
+     "Streit",
+     "Trenne dich doch von mir"
+    ]
+   },
+   {
+    "reference": "GEN.13.10-GEN.13.13",
+    "text_de": "Lot wählt die Jordanebene und zieht bis nach Sodom; Abram wohnt im Land Kanaan.",
+    "reason_de": "Trägt die Kernaussage (Kriterien 1 und 4).",
+    "keywords": [
+     "die ganze Jordanebene",
+     "bis nach Sodom"
+    ]
+   },
+   {
+    "reference": "GEN.13.14-GEN.13.17",
+    "text_de": "JHWH verspricht Abram das ganze Land für immer und Nachkommen wie den Staub der Erde.",
+    "reason_de": "Ausgang, trägt die Kernaussage (Kriterien 1 und 3).",
+    "keywords": [
+     "das ganze Land, das du siehst",
+     "den Staub der Erde"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Der Rückweg aus Ägypten zum Altar bei Beth-El (13,1–4) – im Abschnitt"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-ABRAHAM",
+   "FIG-LOT"
+  ],
+  "places": [
+   "FIG-ORT-JORDAN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Trennung – Zusage",
+     "range": "GEN.13.1-GEN.13.18",
+     "elements": [
+      {
+       "label": "Streit der Hirten; Abram lässt Lot wählen; Lot zieht in die Jordanebene",
+       "ref": "GEN.13.1-GEN.13.13",
+       "role": "Abschnitt: Trennung"
+      },
+      {
+       "label": "JHWH verspricht Abram Land und Nachkommen; Abram zieht nach Mamre",
+       "ref": "GEN.13.14-GEN.13.18",
+       "role": "Abschnitt: Zusage"
+      },
+      {
+       "label": "Querstruktur: Lot ↔ Abram",
+       "ref": "GEN.13.10-GEN.13.15",
+       "role": "Gegenüber",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "sich trennen",
+        "refs": [
+         "GEN.13.9",
+         "GEN.13.11",
+         "GEN.13.14"
+        ],
+        "role": "verbindet die beiden Abschnitte"
+       },
+       {
+        "word": "Altar",
+        "refs": [
+         "GEN.13.4",
+         "GEN.13.18"
+        ],
+        "role": "Rahmen: bei Beth-El und bei Mamre"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "subtype": "Lot ↔ Abram",
+     "range": "GEN.13.10-GEN.13.15",
+     "elements": [
+      {
+       "label": "Lot hebt seine Augen auf, sieht die Jordanebene und wählt sie für sich",
+       "ref": "GEN.13.10-GEN.13.11",
+       "role": "Lot"
+      },
+      {
+       "label": "Abram soll seine Augen aufheben; JHWH gibt ihm das ganze Land, das er sieht",
+       "ref": "GEN.13.14-GEN.13.15",
+       "role": "Abram"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "die Augen aufheben und sehen",
+        "refs": [
+         "GEN.13.10",
+         "GEN.13.14"
+        ],
+        "role": "dieselbe Wendung bei Lot und bei Abram"
+       }
+      ]
+     },
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Trennung und Zusage sind enthalten; das Gegenüber von 13,10 und 13,14 ist am Wortlaut belegt.",
+   "changes_de": [
+    "Weggelassenes: Die Leute von Sodom und der Altar bei Mamre gestrichen, beide kommen in der Zusammenfassung vor."
+   ]
+  }
+ }
+]

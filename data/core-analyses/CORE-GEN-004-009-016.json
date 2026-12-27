@@ -1,0 +1,220 @@
+{
+ "id": "CORE-GEN-004-009-016",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.4.9-GEN.4.16",
+ "target": "TU-GEN-004-009-016",
+ "core_de": "JHWH fragt Kain nach seinem Bruder; weil das Blut Abels vom Erdboden schreit, ist Kain verflucht, weg vom Erdboden, ruhelos und heimatlos; JHWH schützt ihn aber mit einem Zeichen davor, erschlagen zu werden.",
+ "gist_de": "JHWH verflucht Kain, weg vom Erdboden, und macht doch ein Zeichen für ihn, damit ihn keiner erschlägt.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "JHWH ↔ Kain",
+    "range": "GEN.4.9-GEN.4.16",
+    "elements": [
+     {
+      "label": "JHWH: «Wo ist dein Bruder Abel?» – Kain: «Ich weiss es nicht. Bin ich der Hüter meines Bruders?»",
+      "ref": "GEN.4.9",
+      "role": "Frage und Antwort"
+     },
+     {
+      "label": "JHWH: «Was hast du getan?» Das Blut deines Bruders schreit vom Erdboden zu mir",
+      "ref": "GEN.4.10",
+      "role": "Anklage"
+     },
+     {
+      "label": "JHWH: Fluch",
+      "ref": "GEN.4.11-GEN.4.12",
+      "role": "Urteil",
+      "child": "s2"
+     },
+     {
+      "label": "Kain: Meine Schuld ist zu gross; vertrieben, vor JHWHs Angesicht verborgen, ruhelos und heimatlos; jeder, der mich findet, wird mich töten",
+      "ref": "GEN.4.13-GEN.4.14",
+      "role": "Klage"
+     },
+     {
+      "label": "JHWH: siebenfach gerächt; ein Zeichen für Kain, damit ihn keiner erschlägt",
+      "ref": "GEN.4.15",
+      "role": "Schutz"
+     },
+     {
+      "label": "Kain geht weg von JHWH und wohnt im Land Nod, östlich von Eden",
+      "ref": "GEN.4.16",
+      "role": "Ausgang"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-KAIN",
+       "refs": [
+        "GEN.4.9-GEN.4.12",
+        "GEN.4.15"
+       ]
+      },
+      {
+       "who": "FIG-KAIN",
+       "to": "FIG-GOTT",
+       "refs": [
+        "GEN.4.9",
+        "GEN.4.13-GEN.4.14"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Bruder",
+       "refs": [
+        "GEN.4.2",
+        "GEN.4.8",
+        "GEN.4.9",
+        "GEN.4.10",
+        "GEN.4.11"
+       ],
+       "role": "siebenmal in 4,2–11, immer für Abel als Bruder Kains"
+      },
+      {
+       "word": "Erdboden",
+       "refs": [
+        "GEN.4.2",
+        "GEN.4.3",
+        "GEN.4.10",
+        "GEN.4.11",
+        "GEN.4.12",
+        "GEN.4.14"
+       ],
+       "role": "Kain bebaut ihn, er nimmt Abels Blut auf, Kain wird von ihm vertrieben"
+      },
+      {
+       "word": "siebenfach",
+       "refs": [
+        "GEN.4.15",
+        "GEN.4.24"
+       ],
+       "role": "Kain: siebenfach (4,15); Lamech: siebenundsiebzigfach (4,24)"
+      }
+     ],
+     "wordplay": [
+      {
+       "ref": "GEN.4.16",
+       "word": "Nod",
+       "note": "Klingt im Hebräischen an «umherirrend» (4,12: «heimatlos») an; siehe Entscheid beim Vers."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GEN.4.15",
+       "note": "Was für ein Zeichen es war, sagt der Text nicht. Es schützt Kain; als Schandmal («Kainsmal») ist es erst später verstanden worden."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.3.9-GEN.3.24"
+       ],
+       "note": "Ähnlicher Ablauf wie in Kapitel 3: Frage «Wo», «Was hast du getan», Fluch, Schutz, Weggang nach Osten."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Tat → Fluch → Folge",
+    "range": "GEN.4.10-GEN.4.12",
+    "elements": [
+     {
+      "label": "Der Erdboden hat das Blut deines Bruders aus deiner Hand aufgenommen",
+      "ref": "GEN.4.10-GEN.4.11",
+      "role": "Grund"
+     },
+     {
+      "label": "→ verflucht, weg vom Erdboden",
+      "ref": "GEN.4.11",
+      "role": "Fluch"
+     },
+     {
+      "label": "→ kein Ertrag mehr; ruhelos und heimatlos auf der Erde",
+      "ref": "GEN.4.12",
+      "role": "Folge"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.4.9-GEN.4.10",
+   "text_de": "JHWH fragt: «Wo ist dein Bruder Abel?»; Kain antwortet: «Ich weiss es nicht. Bin ich der Hüter meines Bruders?»; das Blut seines Bruders schreit vom Erdboden zu JHWH.",
+   "reason_de": "Anfang der Szene, bekannteste Frage des Kapitels (Kriterien 2 und 4).",
+   "keywords": [
+    "Wo ist dein Bruder Abel",
+    "Bin ich der Hüter meines Bruders",
+    "Das Blut deines Bruders schreit"
+   ]
+  },
+  {
+   "reference": "GEN.4.11-GEN.4.12",
+   "text_de": "Kain ist verflucht, weg vom Erdboden; der gibt ihm seinen Ertrag nicht mehr, und er wird ruhelos und heimatlos sein.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "Verflucht bist du, weg vom Erdboden",
+    "Ruhelos und heimatlos"
+   ]
+  },
+  {
+   "reference": "GEN.4.13-GEN.4.16",
+   "text_de": "Kain klagt, seine Schuld sei zu gross und jeder, der ihn finde, werde ihn töten; JHWH macht für ihn ein Zeichen, damit ihn keiner erschlägt, und Kain wohnt im Land Nod.",
+   "reason_de": "Wende und Ausgang (Kriterien 2 und 3): Der Verfluchte wird geschützt.",
+   "keywords": [
+    "Meine Schuld ist zu gross",
+    "machte für Kain ein Zeichen",
+    "im Land Nod"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Bild vom Mund des Erdbodens (4,11) – in structure"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-KAIN",
+  "FIG-ABEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.4.9-GEN.4.16",
+   "fingerprint": "13afa2d5bac8caae"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Gespräch, Fluch, Klage, Schutz und Ausgang stimmen; Sprecher richtig zugeordnet.",
+  "changes_de": [
+   "Zusammenfassung, de und gsw: In Kains Klage fehlten die Vertreibung vom Erdboden und das Verbergen vor JHWH (4,14)."
+  ]
+ }
+}
