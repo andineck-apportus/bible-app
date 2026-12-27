@@ -47,6 +47,7 @@ import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from _lib import D, ROOT, alignment_entries, load_summary_overrides, load_tokens, localize, parse, write  # noqa: E402
+import aufgenommen  # noqa: E402
 import lukas_einheitlich  # noqa: E402
 import nt_books  # noqa: E402
 import ot_books  # noqa: E402
@@ -96,6 +97,9 @@ def urtext(code, kap):
     """-> (ID der Wortliste, {Vers: {Nummer: Wort}}, {Vers: {Nummer: fester Hinweis je Sprache}})"""
     B = buch(code)
     tid, toks = load_tokens(D / "tokens" / f"{B['vor']}-{code}-{kap:03d}.json")
+    for t, _ in [] if B["at"] else aufgenommen.woerter(code, kap):   # Verse, die der SBLGNT nicht hat (docs/VERSBESTAND.md)
+        for k in t["tokens"]:
+            toks.setdefault(k["reference"], {})[int(k["id"].rsplit("-", 1)[1])] = k
     frei = {}
     if B["at"]:
         A = lies(D / "annotations" / f"MACULA-WLC-{code}-{kap:03d}.json")["entries"]
@@ -121,7 +125,7 @@ def verse_zuordnen(code, kap, lang, d, fehler):
     for v in sorted(soll & set(d["verse"]), key=int):
         r, m = f"{code}.{kap}.{v}", d["verse"][v]
         if r not in toks:
-            fehler.append(f"{r}: aufgenommener Vers ohne Wörter des Urtexts; zuerst aus einer freien Ausgabe anlegen (docs/STATUS-UND-ROADMAP.md)")
+            fehler.append(f"{r}: aufgenommener Vers ohne Wörter des Urtexts; zuerst anlegen: python3 scripts/aufgenommen.py {code}")
             continue
         try:
             _, links, skips = parse(m)
@@ -224,6 +228,18 @@ def regelstand(lang, at):
     return [f"{x}@{lies(D / 'processes' / f'{x}.json')['current']}" for x in p]
 
 
+def grammatik(code, kap):
+    """{Wort-ID: Angaben} aus MACULA, im Neuen Testament samt den aufgenommenen Versen."""
+    out = dict(lies(D / "annotations" / f"MACULA-{buch(code)['vor']}-{code}-{kap:03d}.json")["entries"])
+    for _, a in [] if buch(code)["at"] else aufgenommen.woerter(code, kap):
+        out.update(a["entries"])
+    return out
+
+
+ZUSATZ = {"de": "{} fehlen im SBLGNT, stehen aber in den ältesten Handschriften und deshalb auch hier (docs/VERSBESTAND.md). Die griechischen Wörter dieser Verse folgen der Ausgabe von Westcott und Hort (1881) nach STEPBible TAGNT.",
+          "gsw": "{} fehled im SBLGNT, stönd aber i de ältischte Handschrifte und drum au da (docs/VERSBESTAND.md). Di griechische Wörter vo dene Vers folged de Usgab vo Westcott und Hort (1881) nach STEPBible TAGNT."}
+
+
 def verwaiste(code, kap, gilt):
     """Abschnittsgrenzen geändert: Einheiten des Kapitels, die es nicht mehr gibt, samt Mundart und Kernanalyse entfernen, soweit nie auf main."""
     n = 0
@@ -270,6 +286,8 @@ def schreibe(code, kap, B, G, k, je):
         n += write(D / f"summaries/{sid}.json", {"id": sid, "type": "summary", "status": "draft", "tags": [B["tag"]], "scope": "chapter", "language": "de",
                                                  "text_de": zus[sid]["de"], "authorship_de": auth, "knowledge": {"asserted_at": datum, "supersedes": None}})
     refs = [r for r in je["de"][1]] if "de" in je else []
+    dazu = [] if at else [t for t, _ in aufgenommen.woerter(code, kap)]   # Wortlisten der aufgenommenen Verse
+    stellen = ", ".join("–".join(f"[[{r}]]" for r in t["reference"].split("-")) for t in dazu)
     for lang in ("de", "gsw"):
         if lang not in je:
             continue
@@ -287,11 +305,11 @@ def schreibe(code, kap, B, G, k, je):
         gg = d.get("gegengelesen") or {}
         rec.update(method_de=(f"Wörtlich orientierte Arbeitsübersetzung aus dem {urt}: Satzbau und Wortwahl des Urtexts möglichst sichtbar, verständliches, zeitgemässes Deutsch; Zeitformen und Satzarten erhalten. Schweizer Rechtschreibung. Eigene Formulierung; nicht aus einer veröffentlichten deutschen Bibel übernommen."
                               if lang == "de" else f"Direkt aus dem {urt} übersetzt, mit Wortzuordnung; die hochdeutsche Arbeitsübersetzung dient nur als Kontrolle. Nicht aus einer veröffentlichten Mundart-Bibel übernommen."),
-                   based_on_edition=B["ausgabe"], based_on_tokens=tid)
+                   based_on_edition=B["ausgabe"], based_on_tokens=tid, **({"supplementary_tokens": [t["id"] for t in dazu]} if dazu else {}))
         if not at:
             rec["follows_readings"] = sorted(f"{vid}:R1" for vid, v in lesarten(code).items() if v["reference"] in set(refs or texte))
         gelesen = [GELESEN[lang].format(*(datum_de(gg[x]) for x in ("inhalt", "sprache")))] if gg.get("inhalt") and gg.get("sprache") else []
-        rec.update(text_by_reference=texte, authorship_de=au, translation_notes=[*gelesen, *G.get(f"grundsaetze_{lang}", []), *d.get("hinweise", [])],
+        rec.update(text_by_reference=texte, authorship_de=au, translation_notes=[*gelesen, *G.get(f"grundsaetze_{lang}", []), *([ZUSATZ[lang].format(stellen)] if dazu else []), *d.get("hinweise", [])],
                    knowledge={"asserted_at": datum, "supersedes": None}, decisions=dec,
                    decisions_note_de="Übersetzungsentscheidungen: wörtlich (literal), sprachlich angepasst (adapted), Deutungsentscheidung (interpretive) oder der vertrauten Wiedergabe folgend (traditional). " + au)
         if ohne:
@@ -303,14 +321,15 @@ def schreibe(code, kap, B, G, k, je):
         alt = D / "translations" / f"{rid}.json"
         if not alt.exists() or not (lies(alt).get("version") or {}).get("date"):   # erste Fassung: Regelstand von heute
             os.environ["BIBLE_PROCESS"] = ",".join(regelstand(lang, at))
-        quellen = {*(("SRC-WLC", "SRC-MACULA-HEBREW", "SRC-UBS-HOTTP") if at else ("SRC-SBLGNT-2010", "SRC-MACULA-GREEK", "SRC-SBLGNT-APPARATUS")), *d.get("quellen", [])}
+        quellen = {*(("SRC-WLC", "SRC-MACULA-HEBREW", "SRC-UBS-HOTTP") if at else ("SRC-SBLGNT-2010", "SRC-MACULA-GREEK", "SRC-SBLGNT-APPARATUS")), *(t["bibliographic_source"] for t in dazu), *d.get("quellen", [])}
         os.environ["BIBLE_SOURCES"] = ",".join(sorted(quellen))
         n += write(alt, rec)
         aid = f"ALIGN-{code}-{kap:03d}-001-{n_v:03d}-{kurz}-001"
         n += write(D / "alignments" / f"{aid}.json", {
             "id": aid, "type": "alignment", "status": "draft", "tags": [B["tag"]], "reference": rec["reference"], "source_language": "he" if at else "grc",
-            "target_language": sprache, "source_basis": B["ausgabe"], "source_tokens_set": tid, "target_translation": rid, "coverage": "complete",
-            "coverage_de": f"Jedes der {sum(len(z['source_tokens']) for z in zuordnung)} {'Morphem' if at else 'SBLGNT'}-Tokens ist genau einer Zuordnung zugewiesen.",
+            "target_language": sprache, "source_basis": B["ausgabe"], "source_tokens_set": tid, **({"supplementary_tokens": [t["id"] for t in dazu]} if dazu else {}), "target_translation": rid, "coverage": "complete",
+            "coverage_de": f"Jedes der {sum(len(z['source_tokens']) for z in zuordnung)} {'Morphem' if at else 'SBLGNT'}-Tokens ist genau einer Zuordnung zugewiesen."
+                           + (f" Davon stammen {sum(len(t['tokens']) for t in dazu)} Wörter ({stellen}) aus der Wortliste {', '.join(t['id'] for t in dazu)}, weil der SBLGNT diese Verse nicht hat." if dazu else ""),
             "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/buch_text.py).",
             "authorship_de": au, "knowledge": {"asserted_at": datum, "supersedes": None}, "alignments": zuordnung})
         for x in ("BIBLE_PROCESS", "BIBLE_SOURCES"):
@@ -325,7 +344,7 @@ def begriffe(code, G):
         for lang, (_, kurz) in LANG.items():
             soll, ab, n = [x.strip().lower() for x in g[lang].split("/")], collections.defaultdict(list), 0
             for p in sorted((D / "alignments").glob(f"ALIGN-{code}-*-{kurz}-001.json")):
-                A = lies(D / "annotations" / f"MACULA-{B['vor']}-{code}-{int(p.name.split('-')[2]):03d}.json")["entries"]
+                A = grammatik(code, int(p.name.split("-")[2]))
                 for z in lies(p)["alignments"]:
                     if any(A.get(t, {}).get("lemma") == g["wort"] for t in z["source_tokens"]):
                         n += 1

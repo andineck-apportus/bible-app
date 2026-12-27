@@ -149,10 +149,10 @@ C = [
   "Lemma, Morphologie, Syntax, Referenten, Glossen (Berean, Cherith)."),
  ("SRC-MORPHGNT-612", None, "nt", "language_data", "sa", "BY-SA", "used", ["data/annotations/MORPHGNT-*.json"],
   ["https://github.com/morphgnt/sblgnt"], None, "Nur der Pilot Mk 3,22–30; sonst MACULA Greek, weil freier (CC BY)."),
- ("SRC-STEP-TAGNT", "STEPBible TAGNT", "nt", "language_data", "free", "BY", "used", ["data/tagged-alignments/TALIGN-TAGNT-*.json"],
+ ("SRC-STEP-TAGNT", "STEPBible TAGNT", "nt", "language_data", "free", "BY", "used", ["data/tagged-alignments/TALIGN-TAGNT-*.json", "data/tokens/TAGNT-*.json", "data/annotations/TAGNT-*.json"],
   ["https://github.com/STEPBible/STEPBible-Data"], "https://github.com/STEPBible/STEPBible-Data",
   "Zeigt für jedes Wort, welche gedruckten Ausgaben es haben (NA27/28, Tyndale House, SBL, WH, Tregelles, TR, Byz); den "
-  "SBLGNT-Wörtern maschinell zugeordnet. Ausgabenbefund, kein Handschriftenbefund."),
+  "SBLGNT-Wörtern maschinell zugeordnet. Ausgabenbefund, kein Handschriftenbefund. Auch Wortlaut und Grammatik der Verse, die der SBLGNT nicht hat und die im Lesetext stehen (Röm 16,25–27)."),
  ("SRC-OPENGNT", "OpenGNT", "nt", "language_data", "sa", "BY-SA", "not_used", [], [], "https://github.com/eliranwong/OpenGNT",
   "Überschneidet sich mit MACULA Greek, das freier lizenziert ist (CC BY)."),
  ("SRC-MARBLE", "MARBLE / Louw-Nida-Bedeutungen (in MACULA Greek)", "nt", "language_data", "ask", "Anfrage", "not_used", [], [], "",

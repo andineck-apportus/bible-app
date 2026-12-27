@@ -104,6 +104,8 @@ assert "ἀγάπης" in [w for w, _ in woerter("PHP", 1, 16)] and all(Z.naviga
 import collections  # noqa: E402
 da = collections.defaultdict(set)
 for p in (V.ROOT / "data/tokens").glob("*-[0-9][0-9][0-9].json"):
+    if p.name.startswith("TAGNT-"):   # aufgenommene Verse: nicht im Grundtext, eigene Prüfung weiter unten
+        continue
     for t in json.loads(p.read_text(encoding="utf-8")).get("tokens") or []:
         da[t["reference"].split(".")[0]].add(t["reference"])
 soll = {b: {f"{b}.{c}.{v}" for c, n in enumerate(k, 1) for v in range(1, n + 1)} for b, k in nav.items()}
@@ -122,6 +124,15 @@ assert faelle["aufgenommen"] == bereich("ROM", 16, 25, 27), faelle["aufgenommen"
 assert sorted(faelle["luecke"] + faelle["aufgenommen"]) == fehlt_nt and len(faelle["luecke"]) == 15 and "LUK.23.17" in faelle["luecke"], faelle["luecke"]
 assert set(faelle["uneinig"]) == {"MAT.12.47", "MAT.24.35", "MRK.1.33", "MRK.10.36", "MRK.15.47", "LUK.10.32", "LUK.22.43", "LUK.22.44", "JHN.9.38",
                                   "JHN.16.15", "JHN.20.6", "1PE.5.3"}, faelle["uneinig"]
+# Ihre griechischen Wörter liegen getrennt vom SBLGNT und stimmen Wort für Wort mit Westcott-Hort überein (CNTR)
+import aufgenommen  # noqa: E402
+wh = json.loads((V.ROOT / "data/witness-texts/CNTR-WH-ROM.json").read_text(encoding="utf-8"))["verses"]
+zusatz = collections.defaultdict(list)
+for t, a in aufgenommen.woerter("ROM", 16):
+    assert set(a["entries"]) == {x["id"] for x in t["tokens"]} and all(e["lemma"] and e["morph"] for e in a["entries"].values())
+    for x in t["tokens"]:
+        zusatz[x["reference"]].append(aufgenommen.schlicht(x["word"]))
+assert dict(zusatz) == {r: [w for w in map(aufgenommen.schlicht, wh[r].split()) if w] for r in faelle["aufgenommen"]}
 roemer = {"ROM.16.23": "a", "ROM.16.24": "⟦b⟧", "ROM.16.25": "c", "ROM.16.26": "d", "ROM.16.27": "e"}
 assert B.pruefe("ROM", roemer) == [] and len(B.pruefe("ROM", {r: t for r, t in roemer.items() if r < "ROM.16.25"})) == 3
 assert len(B.pruefe("ROM", {**roemer, "ROM.16.24": "b"})) == 1 and any("wird nicht geschlossen" in x for x in B.pruefe("ROM", {**roemer, "ROM.16.24": "⟦b"}))

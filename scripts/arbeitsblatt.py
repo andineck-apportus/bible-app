@@ -29,9 +29,18 @@ LANG = 25000
 FUNKTION = {"det", "conj", "prep", "pron", "ptcl", "particle", "conjunction", "preposition", "suffix", "pronoun", "article"}
 
 
-def grammatik(code, kap):
-    vor = "MACULA-" + B.buch(code)["vor"]
-    return lies(D / "annotations" / f"{vor}-{code}-{kap:03d}.json")["entries"]
+grammatik = B.grammatik
+
+
+def handschriften(ref):
+    """Wortlaut der Abschriften (CNTR) zu einem aufgenommenen Vers: Der SBLGNT-Apparat sagt dazu nichts."""
+    out, fehlt = [], []
+    for p in sorted((D / "witness-texts").glob(f"CNTR-GA*-{ref.split('.')[0]}.json")):
+        t = lies(p)["verses"].get(ref)
+        name = p.name.split("-")[1].removeprefix("GA")
+        if t is not None:
+            (fehlt if t.strip("¶ ") in ("", "-") else out).append(name if t.strip("¶ ") in ("", "-") else f"{name}: {t}")
+    return [f"   Handschrift {x}" for x in out] + ([f"   Fehlt an dieser Stelle in: {', '.join(fehlt)}"] if fehlt else [])
 
 
 def wort(n, t, a):
@@ -145,6 +154,9 @@ def blatt(args):
             w = sorted(toks[r].items(), key=lambda x: x[1]["position"])
             quelle = w[0][1].get("source_reference")
             print(f"\n{r}" + (f" (hebräisch {quelle})" if quelle and quelle != r else "") + "  " + "".join(t["text"] + (" " if t.get("after", "" if H["at"] else " ") == " " else "") for _, t in w).strip())
+            if fall.get(r) == "aufgenommen":
+                print("   Bestand: aufgenommen (docs/VERSBESTAND.md); Wörter nach Westcott-Hort, der SBLGNT hat den Vers nicht. Abschriften ohne Akzente, / und | sind Zeilenenden:")
+                print("\n".join(handschriften(r)))
             if fall.get(r) in ("strich", "uneinig"):
                 print(f"   Bestand: {fall[r]} (docs/VERSBESTAND.md)" + (" – in ⟦ ⟧" if fall[r] == "strich" else ""))
             print(zeilen_zu([wort(n, t, A.get(t["id"], {})) + (" (frei)" if n in frei.get(r, {}) else "") for n, t in w]))
