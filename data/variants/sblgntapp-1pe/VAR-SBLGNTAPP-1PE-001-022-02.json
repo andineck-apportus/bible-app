@@ -1,0 +1,59 @@
+{
+  "id": "VAR-SBLGNTAPP-1PE-001-022-02",
+  "type": "variant",
+  "status": "imported_unreviewed",
+  "tags": [
+    "TAG-1-PETER",
+    "TAG-TEXT-CRITICISM"
+  ],
+  "reference": "1PE.1.22",
+  "evidence_level": "edition_apparatus",
+  "apparatus": "SRC-SBLGNT-APPARATUS",
+  "base_edition": "ED-SBLGNT",
+  "base_tokens": [
+    "TOK-SBLGNT-1PE-001-022-013"
+  ],
+  "readings": [
+    {
+      "reading_id": "R1",
+      "text": "ἐκ",
+      "is_sblgnt_text": true,
+      "editions": [
+        "ED-WH",
+        "ED-TREG"
+      ],
+      "sigla": [
+        "WH",
+        "Treg",
+        "NIV"
+      ]
+    },
+    {
+      "reading_id": "R2",
+      "text": "+ καθαρᾶς",
+      "is_sblgnt_text": false,
+      "editions": [
+        "ED-RP",
+        "ED-NA28"
+      ],
+      "sigla": [
+        "RP",
+        "NA28"
+      ],
+      "relation_to_sblgnt": "addition"
+    }
+  ],
+  "apparatus_entry": "ἐκ WH Treg NIV ] + καθαρᾶς RP NA28",
+  "note_de": "Vergleich gedruckter Editionen laut SBLGNT-Apparat; keine Handschriftenbelege.",
+  "source": {
+    "url": "https://github.com/Faithlife/SBLGNT",
+    "upstream_commit": "c4d241a9c1c479a55b989ba35a4976c1d0b8052c",
+    "file": "data/sblgntapp/text/1Pet.txt",
+    "sha256": "b3db0c1116eef118a8374388f7dec0879cced9e95cd1914718f2c63b03941671",
+    "license": "CC BY 4.0, © 2010 Society of Biblical Literature und Logos Bible Software"
+  },
+  "import": {
+    "tool": "scripts/import_sblgnt_apparatus.py",
+    "imported_on": "2026-12-27"
+  }
+}

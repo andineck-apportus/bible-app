@@ -26,7 +26,8 @@ ORDNER = ("data", "data-nc", "vendor", "app/lesefluss/welt")
 
 def _vorlage():
     """Einmal angelegte Vorlage für die Kopien. Von Büchern ohne eigene Übersetzung bleiben Token- und Annotationssätze als leere Hüllen
-    (alle IDs vorhanden, keine Wörter): Kein Negativtest berührt sie, und jede Kopie wäre sonst doppelt so gross. Die vollständigen
+    (alle IDs vorhanden, keine Wörter), und ihre Lesarten, die auf diese Wörter verweisen, fehlen (Apparat, Bewertung der Ausgaben,
+    STEPBible): Kein Negativtest berührt sie, und jede Kopie wäre sonst mehr als doppelt so gross. Die vollständigen
     Daten prüft scripts/validate.py selbst; dass die Vorlage für sich fehlerfrei ist, zeigt der Lauf mit den zulässigen Fällen."""
     ziel = pathlib.Path(tempfile.mkdtemp(prefix="bible-vorlage-"))
     atexit.register(shutil.rmtree, ziel, ignore_errors=True)
@@ -37,6 +38,10 @@ def _vorlage():
         for p in (ziel / "data" / ordner).glob("*.json"):
             if re.search(r"(?:SBLGNT|WLC)-([1-3]?[A-Z]{2,3})-", p.name).group(1) not in uebersetzt:
                 write(p, {**json.loads(p.read_text(encoding="utf-8")), feld: leer})
+    for muster in ("variants/sblgntapp-*", "assessments/edition-agreement-*", "tagged-alignments/TALIGN-*.json"):
+        for p in (ziel / "data").glob(muster):
+            if p.stem.rsplit("-", 1)[1].upper() not in uebersetzt:
+                shutil.rmtree(p) if p.is_dir() else p.unlink()
     for p in ziel.rglob("*"):
         if p.is_file():
             p.chmod(0o444)   # wer an write() vorbei in eine Kopie schreibt, scheitert, statt die Vorlage zu verändern
