@@ -9,6 +9,14 @@
 - **Mischformen** gelten als «andere Form» statt als eine der Lesarten, z. B. Mt 24,48 in 04 und 05; «wir» und «ihr» werden trotz gleichem Klang unterschieden. Bei fast gleich klingenden Lesarten entscheidet das buchstäblich vorhandene Wort. Insgesamt haben sich 1129 Zuordnungen an 766 Stellen geändert; mit den gedruckten Ausgaben stimmen 7559 von 7634 überein (vorher 7524).
 - **Hinweise beim Vers** in Hochdeutsch und Züritüütsch nennen jetzt den Befund der Abschriften. Sachlich falsch waren unter anderem Joh 4,42 und 18,5, Mt 8,7 und 28,6 sowie Mk 3,16. Der Bibeltext ist unverändert (`scripts/authoring/nachtrag_handschriften_2026_12.py`).
 
+## v1.23 — 2026-12-28 — 1. Mose 1–27 übersetzt
+
+- **1. Mose 1–27 aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 774 Verse in 94 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel. Die App zeigt das Buch, sobald alle 50 Kapitel übersetzt sind.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 71 Entscheide nennen eine gut begründete andere Lesart mit Bewertung.
+- **Eine Namensform:** In Lk 3,36 und in den Zusammenfassungen und Kernanalysen zu Lk 3 und 17 steht jetzt überall «Noah» statt teils «Noach». Die früheren Fassungen bleiben abrufbar.
+- **Berichtigt:** Im Weg «Entdecken» konnte bei der Einstiegsfrage zweimal derselbe Satz zur Wahl stehen, wenn er im Buch mehrmals vorkommt (Mt 6,2.5.16). Jetzt steht jede Antwort nur einmal da.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Kapiteln fehlen noch.
+
 ## v1.22 — 2026-12-27 — Handschriften richtig zugeordnet
 
 - **Abgekürzte heilige Namen** (θν für θεόν, κσ für κύριος, ισ, χσ, πνα …) liest die maschinelle Zuordnung jetzt als ganze Wörter (`scripts/collate_witnesses.py`, Methode 1.2). Bisher galten solche Handschriften oft als «andere Form» oder gerieten zur falschen Lesart. 829 Zuordnungen an 301 Stellen der übersetzten Bücher sind neu gerechnet, mit den gedruckten Ausgaben stimmen 7524 von 7634 überein (vorher 7519). Gefunden bei der Übersetzung von 1. Petrus.
