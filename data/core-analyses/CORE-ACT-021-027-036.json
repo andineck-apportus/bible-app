@@ -35,7 +35,7 @@
       "role": "Gewalt"
      },
      {
-      "label": "Der Oberst der Kohorte läuft mit Soldaten und Hauptleuten hinunter, nimmt ihn fest, lässt ihn mit zwei Ketten fesseln und fragt, wer er sei",
+      "label": "Auf die Meldung, ganz Jerusalem sei in Aufruhr, läuft der Oberst der Kohorte mit Soldaten und Hauptleuten hinunter, nimmt ihn fest, lässt ihn mit zwei Ketten fesseln und fragt, wer er sei",
       "ref": "ACT.21.31-ACT.21.33",
       "role": "Festnahme"
      },
@@ -157,9 +157,118 @@
    "fingerprint": "acba963f9e93546e"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Vorwurf, Vermutung des Erzählers, Gewalt, Festnahme und Kaserne sind richtig zugeordnet; der Anklang an [[LUK.23.18]] ist als nicht vom Text hergestellt gekennzeichnet.",
+  "changes_de": [
+   "Struktur und Zusammenfassung (beide Sprachen): die Meldung, ganz Jerusalem sei in Aufruhr, als Grund für das Eingreifen des Obersten ergänzt ([[ACT.21.31]]).",
+   "Zusammenfassung (Mundart): «lauft naa» → «lauft nache», wie im Text."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Vorwurf – Gewalt – Festnahme – Kaserne",
+       "range": "ACT.21.27-ACT.21.36",
+       "elements": [
+        {
+         "label": "Juden aus der Provinz Asia sehen Paulus im Tempel und bringen die Menge in Aufruhr",
+         "ref": "ACT.21.27-ACT.21.29",
+         "role": "Vorwurf",
+         "child": "s2"
+        },
+        {
+         "label": "Das Volk läuft zusammen, schleppt Paulus aus dem Tempel hinaus und versucht, ihn zu töten",
+         "ref": "ACT.21.30-ACT.21.31",
+         "role": "Gewalt"
+        },
+        {
+         "label": "Der Oberst der Kohorte läuft mit Soldaten und Hauptleuten hinunter, nimmt ihn fest, lässt ihn mit zwei Ketten fesseln und fragt, wer er sei",
+         "ref": "ACT.21.31-ACT.21.33",
+         "role": "Festnahme"
+        },
+        {
+         "label": "Die einen rufen dies, die anderen etwas anderes; er lässt ihn in die Kaserne führen; Soldaten tragen ihn; die Menge schreit: «Weg mit ihm!»",
+         "ref": "ACT.21.34-ACT.21.36",
+         "role": "Kaserne"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "ref": "ACT.21.11",
+          "kind": "Bezug",
+          "note": "Agabus hatte angekündigt, dass Paulus gefesselt wird."
+         },
+         {
+          "ref": "LUK.23.18",
+          "kind": "Bezug",
+          "note": "Ein ähnlicher Ruf der Menge im Verfahren gegen Jesus; der Text stellt die Verbindung nicht selbst her."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "Beobachtung → Vermutung → Vorwurf",
+       "range": "ACT.21.27-ACT.21.29",
+       "elements": [
+        {
+         "label": "Sie hatten Paulus vorher mit dem Epheser Trophimus in der Stadt gesehen",
+         "ref": "ACT.21.29",
+         "role": "Beobachtung"
+        },
+        {
+         "label": "Sie meinten, dass Paulus ihn in den Tempel hineingeführt habe",
+         "ref": "ACT.21.29",
+         "role": "Vermutung"
+        },
+        {
+         "label": "Er lehrt überall gegen das Volk, das Gesetz und diesen Ort; er hat Griechen in den Tempel hineingeführt und den heiligen Ort unrein gemacht",
+         "ref": "ACT.21.28",
+         "role": "Vorwurf"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Juden aus der Provinz Asia",
+          "to": "FIG-GRUPPE-MENGE",
+          "ref": "ACT.21.28"
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Vorwurf",
+          "ref": "ACT.21.28",
+          "note": "nach dem Erzähler beruht der Vorwurf wegen des Tempels auf einer Vermutung ([[ACT.21.29]])"
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

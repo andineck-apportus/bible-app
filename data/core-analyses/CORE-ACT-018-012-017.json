@@ -1,0 +1,176 @@
+{
+ "id": "CORE-ACT-018-012-017",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.18.12-ACT.18.17",
+ "target": "TU-ACT-018-012-017",
+ "core_de": "Die Juden klagen Paulus vor dem Prokonsul Gallio an; Gallio lehnt es ab, über Streitfragen ihres Gesetzes zu richten, und jagt sie weg.",
+ "gist_de": "Die Juden klagen Paulus vor dem Prokonsul Gallio an; er will über Streitfragen ihres eigenen Gesetzes nicht Richter sein und jagt sie weg.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "form",
+    "form_type": "lawsuit",
+    "subtype": "Klage und Abweisung vor dem Prokonsul",
+    "range": "ACT.18.12-ACT.18.17",
+    "elements": [
+     {
+      "label": "Die Juden führen Paulus vor den Richterstuhl",
+      "ref": "ACT.18.12",
+      "role": "Vorladung"
+     },
+     {
+      "label": "Vorwurf: Verehrung Gottes gegen das Gesetz",
+      "ref": "ACT.18.13",
+      "role": "Anklage"
+     },
+     {
+      "label": "Paulus will reden, Gallio kommt ihm zuvor",
+      "ref": "ACT.18.14",
+      "role": "Verteidigung entfällt"
+     },
+     {
+      "label": "Antwort Gallios an die Juden",
+      "ref": "ACT.18.14-ACT.18.15",
+      "role": "Entscheid",
+      "child": "s2"
+     },
+     {
+      "label": "Gallio jagt sie weg",
+      "ref": "ACT.18.16",
+      "role": "Abweisung"
+     },
+     {
+      "label": "Sosthenes wird geschlagen, Gallio kümmert sich nicht darum",
+      "ref": "ACT.18.17",
+      "role": "Nachspiel"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "ref": "ACT.18.13",
+       "who": "die Juden",
+       "to": "Gallio"
+      },
+      {
+       "ref": "ACT.18.14-ACT.18.15",
+       "who": "Gallio",
+       "to": "die Juden"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "ACT.18.14",
+       "note": "Der Angeklagte kommt nicht zu Wort."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ACT.18.17",
+       "note": "Wer «alle» sind, die Umstehenden oder die Kläger, steht nicht da."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "ACT.18.17",
+       "note": "«Alle» oder «alle Griechen»: Die Handschriften gehen auseinander."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "1CO.1.1",
+       "note": "Ein Sosthenes wird auch dort genannt; ob es derselbe ist, ist offen."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Zwei Fälle",
+    "range": "ACT.18.14-ACT.18.15",
+    "elements": [
+     {
+      "label": "Unrecht oder schlimmes Verbrechen: Gallio hätte Grund, sie anzuhören",
+      "ref": "ACT.18.14",
+      "role": "nicht gegebener Fall"
+     },
+     {
+      "label": "Streitfragen über Worte, Namen und ihr eigenes Gesetz: «seht selbst zu!»",
+      "ref": "ACT.18.15",
+      "role": "Fall, den Gallio annimmt"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.18.12-ACT.18.13",
+   "text_de": "Die Juden führen Paulus vor den Richterstuhl und klagen ihn an, die Menschen zu einer Verehrung Gottes gegen das Gesetz zu verleiten.",
+   "reason_de": "Anlass (Kriterien 1 und 2).",
+   "keywords": [
+    "Gallio",
+    "vor den Richterstuhl",
+    "gegen das Gesetz"
+   ]
+  },
+  {
+   "reference": "ACT.18.14-ACT.18.16",
+   "text_de": "Gallio unterscheidet Unrecht und Verbrechen von Streitfragen über Worte, Namen und ihr eigenes Gesetz, will darüber nicht Richter sein und jagt sie weg.",
+   "reason_de": "Entscheid und Hauptaussage (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "Streitfragen",
+    "Richter darüber will ich nicht sein",
+    "jagte sie"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "ACT.18.17",
+   "text_de": "Alle packen den Synagogenvorsteher Sosthenes und schlagen ihn; Gallio kümmert sich nicht darum.",
+   "reason_de": "Schluss der Szene (Kriterium 1).",
+   "keywords": [
+    "Sosthenes",
+    "kümmerte sich um nichts"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wer «alle» sind, die Sosthenes schlagen – sagt der Text nicht; als offene Frage in der Struktur.",
+  "Ob das Gesetz der Juden oder das römische gemeint ist (V. 13) – die Kläger lassen es offen, Gallio nennt es ihr eigenes Gesetz."
+ ],
+ "persons": [
+  "FIG-PAULUS"
+ ],
+ "places": [
+  "FIG-ORT-STADT"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.18.12-ACT.18.17",
+   "fingerprint": "454c0541f9c83887"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

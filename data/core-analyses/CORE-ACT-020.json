@@ -1,0 +1,214 @@
+{
+ "id": "CORE-ACT-020",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "chapter",
+ "reference": "ACT.20.1-ACT.20.38",
+ "target": "SUM-CH-ACT-020",
+ "children": [
+  "CORE-ACT-020-001-006",
+  "CORE-ACT-020-007-012",
+  "CORE-ACT-020-013-016",
+  "CORE-ACT-020-017-027",
+  "CORE-ACT-020-028-038"
+ ],
+ "core_de": "Auf dem Weg nach Jerusalem ermutigt Paulus die Jünger und nimmt Abschied: In Troas wird Eutychus nach seinem Sturz lebend herbeigebracht, in Milet blickt Paulus vor den Ältesten von Ephesus zurück und trägt ihnen auf, auf sich selbst und auf die ganze Herde acht zu geben.",
+ "gist_de": "Auf dem Weg nach Jerusalem nimmt Paulus in Milet Abschied von den Ältesten von Ephesus und trägt ihnen auf, auf sich selbst und auf die ganze Herde acht zu geben.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "route",
+    "subtype": "Reise mit zwei Halten",
+    "range": "ACT.20.1-ACT.20.38",
+    "elements": [
+     {
+      "label": "Ephesus – Makedonien – Griechenland – Makedonien – Troas",
+      "ref": "ACT.20.1-ACT.20.6",
+      "role": "Hin und zurück"
+     },
+     {
+      "label": "Troas: Brotbrechen und Eutychus",
+      "ref": "ACT.20.7-ACT.20.12",
+      "role": "Halt"
+     },
+     {
+      "label": "Assos – Mitylene – Chios – Samos – Milet, an Ephesus vorbei",
+      "ref": "ACT.20.13-ACT.20.16",
+      "role": "Fahrt"
+     },
+     {
+      "label": "Milet: Rede an die Ältesten von Ephesus und Abschied",
+      "ref": "ACT.20.17-ACT.20.38",
+      "role": "Halt",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "refs": [
+        "ACT.20.1",
+        "ACT.20.2",
+        "ACT.20.12"
+       ],
+       "word": "ermutigen, trösten",
+       "note": "Im Griechischen dreimal dasselbe Verb"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "ACT.19.21",
+       "note": "Der Plan, nach Jerusalem zu reisen"
+      }
+     ]
+    },
+    "visual": "map",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "form",
+    "form_type": "testament",
+    "subtype": "Abschiedsrede",
+    "range": "ACT.20.17-ACT.20.38",
+    "elements": [
+     {
+      "label": "Rückblick auf das Leben und den Dienst bei ihnen",
+      "ref": "ACT.20.17-ACT.20.21",
+      "role": "Rückblick"
+     },
+     {
+      "label": "Weg nach Jerusalem; sie werden ihn nicht mehr sehen; rein vom Blut aller",
+      "ref": "ACT.20.22-ACT.20.27",
+      "role": "Ankündigung und Rechenschaft"
+     },
+     {
+      "label": "Acht geben auf sich selbst und die Herde",
+      "ref": "ACT.20.28",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Wölfe und Männer aus ihrer Mitte; wach bleiben",
+      "ref": "ACT.20.29-ACT.20.31",
+      "role": "Warnung"
+     },
+     {
+      "label": "Gott und dem Wort seiner Gnade anvertraut; Vorbild der eigenen Arbeit",
+      "ref": "ACT.20.32-ACT.20.35",
+      "role": "Weitergabe"
+     },
+     {
+      "label": "Gebet, Tränen, Schiff",
+      "ref": "ACT.20.36-ACT.20.38",
+      "role": "Abschied"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "ref": "ACT.20.18-ACT.20.35",
+       "who": "Paulus",
+       "to": "die Ältesten der Gemeinde von Ephesus"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "proposal",
+    "source_de": "Einordnung als Abschiedsrede nach docs/STRUKTURKATALOG.md 3.22 (`testament`); ein Forschungsbegriff, der Text selbst nennt keine Gattung."
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.20.9-ACT.20.12",
+   "text_de": "Eutychus stürzt aus dem Fenster und wird tot aufgehoben; Paulus umarmt ihn, und sie bringen den Jungen lebend herbei.",
+   "reason_de": "Szene in Troas (Kriterien 1 und 2).",
+   "keywords": [
+    "Eutychus",
+    "sein Leben ist in ihm",
+    "lebend"
+   ]
+  },
+  {
+   "reference": "ACT.20.22-ACT.20.24",
+   "text_de": "Paulus geht gebunden im Geist nach Jerusalem und will seinen Lauf und seinen Dienst vollenden.",
+   "reason_de": "Ausblick, der das Kapitel bestimmt (Kriterien 2 und 4).",
+   "keywords": [
+    "Gebunden im Geist",
+    "meinen Lauf vollende"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "ACT.20.28-ACT.20.31",
+   "text_de": "Die Ältesten sollen auf sich und die Herde acht geben und wach bleiben, weil Wölfe und Männer aus ihrer Mitte kommen werden.",
+   "reason_de": "Auftrag an die Ältesten (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "Gebt acht",
+    "wilde Wölfe",
+    "bleibt wach"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "ACT.20.36-ACT.20.38",
+   "text_de": "Paulus betet mit allen; sie weinen, am meisten schmerzt sie, dass sie sein Gesicht nicht mehr sehen werden, und sie begleiten ihn zum Schiff.",
+   "reason_de": "Schluss (Kriterien 1 und 2).",
+   "keywords": [
+    "betete mit ihnen allen",
+    "weinten sehr",
+    "zum Schiff"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Namen der Begleiter und einzelne Etappen der Fahrt – in der Abschnittsebene.",
+  "Die eigene Arbeit des Paulus als Vorbild – in der Abschnittsebene."
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-ROLLE-JUNGER-MANN",
+  "FIG-HEILIGER-GEIST"
+ ],
+ "places": [
+  "FIG-ORT-WEG",
+  "FIG-ORT-HAUS",
+  "FIG-ORT-UFER"
+ ],
+ "basis": [
+  {
+   "record": "CORE-ACT-020-001-006",
+   "fingerprint": "7a126f21d6bd96dd"
+  },
+  {
+   "record": "CORE-ACT-020-007-012",
+   "fingerprint": "3d51a154300eb573"
+  },
+  {
+   "record": "CORE-ACT-020-013-016",
+   "fingerprint": "fc235e3e54fcd08d"
+  },
+  {
+   "record": "CORE-ACT-020-017-027",
+   "fingerprint": "dec6e63f22024d2b"
+  },
+  {
+   "record": "CORE-ACT-020-028-038",
+   "fingerprint": "200d3a961174fa85"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

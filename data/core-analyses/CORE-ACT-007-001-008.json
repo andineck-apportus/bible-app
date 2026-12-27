@@ -61,6 +61,11 @@
     "features": {
      "speakers": [
       {
+       "who": "der Hohepriester",
+       "to": "Stephanus",
+       "ref": "ACT.7.1"
+      },
+      {
        "who": "Stephanus",
        "to": "Hohepriester und Hoher Rat («Ihr Brüder und Väter»)",
        "ref": "ACT.7.2-ACT.7.8"
@@ -69,6 +74,11 @@
        "who": "FIG-GOTT",
        "to": "Abraham",
        "ref": "ACT.7.3"
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "Abraham, über seine Nachkommen",
+       "ref": "ACT.7.6-ACT.7.7"
       }
      ],
      "crossref": [
@@ -248,9 +258,208 @@
    "fingerprint": "5e1b99af7f547e75"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ruf, Umsiedlung, Gegensatz «kein Erbe ↔ Versprechen», Ankündigung und Bund sind vollständig und in der richtigen Richtung; die Knechtschaft bleibt Ankündigung, «dieser Ort» bleibt offen. An Kernaussage und Momenten nichts geändert.",
+  "changes_de": [
+   "Struktur: Sprecher ergänzt (die Frage des Hohepriesters, Gottes Ankündigung über die Nachkommen).",
+   "Zusammenfassung (beide Sprachen): Abraham ist wieder der Handelnde bei der Beschneidung Isaaks, nach [[ACT.7.8]]; vorher stand sie ohne Handelnden im Einschub."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Frage – Ruf – Umsiedlung – Versprechen – Ankündigung – Bund",
+       "range": "ACT.7.1-ACT.7.8",
+       "elements": [
+        {
+         "label": "Der Hohepriester fragt: «Ist das so?»",
+         "ref": "ACT.7.1",
+         "role": "Frage"
+        },
+        {
+         "label": "Der Gott der Herrlichkeit erscheint Abraham in Mesopotamien, bevor er sich in Haran niederlässt: Geh weg aus deinem Land und von deiner Verwandtschaft in das Land, das ich dir zeigen werde",
+         "ref": "ACT.7.2-ACT.7.3",
+         "role": "Ruf"
+        },
+        {
+         "label": "Abraham lässt sich in Haran nieder; nach dem Tod seines Vaters lässt Gott ihn in dieses Land umsiedeln, in dem die Zuhörer wohnen",
+         "ref": "ACT.7.4",
+         "role": "Umsiedlung"
+        },
+        {
+         "label": "Kein Erbe ↔ Versprechen",
+         "ref": "ACT.7.5",
+         "role": "Versprechen",
+         "child": "s2"
+        },
+        {
+         "label": "Was Gott über die Nachkommen ankündigt",
+         "ref": "ACT.7.6-ACT.7.7",
+         "role": "Ankündigung",
+         "child": "s3"
+        },
+        {
+         "label": "Bund der Beschneidung; Isaak, Jakob und die zwölf Patriarchen",
+         "ref": "ACT.7.8",
+         "role": "Bund",
+         "child": "s4"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Stephanus",
+          "to": "Hohepriester und Hoher Rat («Ihr Brüder und Väter»)",
+          "ref": "ACT.7.2-ACT.7.8"
+         },
+         {
+          "who": "FIG-GOTT",
+          "to": "Abraham",
+          "ref": "ACT.7.3"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "GEN.12.1",
+          "kind": "Zitat"
+         },
+         {
+          "ref": "GEN.15.13-GEN.15.14",
+          "kind": "Zitat"
+         },
+         {
+          "ref": "EXO.3.12",
+          "kind": "Anklang",
+          "note": "Schluss von [[ACT.7.7]]; dort «auf diesem Berg»"
+         },
+         {
+          "ref": "GEN.17.10-GEN.17.11",
+          "kind": "Bezug"
+         }
+        ]
+       },
+       "visual": "timeline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "nicht ↔ doch",
+       "range": "ACT.7.5",
+       "elements": [
+        {
+         "label": "Gott gibt ihm darin kein Erbe, nicht einmal einen Fussbreit",
+         "ref": "ACT.7.5",
+         "role": "nicht"
+        },
+        {
+         "label": "doch er verspricht, es ihm und seinen Nachkommen zum Besitz zu geben, obwohl er kein Kind hat",
+         "ref": "ACT.7.5",
+         "role": "doch"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "sequence",
+       "subtype": "fremd – versklavt – Gericht – Auszug – Dienst",
+       "range": "ACT.7.6-ACT.7.7",
+       "elements": [
+        {
+         "label": "Die Nachkommen werden Fremde in einem fremden Land sein",
+         "ref": "ACT.7.6",
+         "role": "1"
+        },
+        {
+         "label": "man wird sie versklaven und misshandeln, vierhundert Jahre lang",
+         "ref": "ACT.7.6",
+         "role": "2"
+        },
+        {
+         "label": "Gott wird das Volk richten, dem sie als Sklaven dienen werden",
+         "ref": "ACT.7.7",
+         "role": "3"
+        },
+        {
+         "label": "danach werden sie ausziehen und ihm an diesem Ort dienen",
+         "ref": "ACT.7.7",
+         "role": "4"
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "kind": "Ankündigung",
+          "ref": "ACT.7.6-ACT.7.7"
+         }
+        ],
+        "numbers": [
+         {
+          "ref": "ACT.7.6",
+          "note": "vierhundert Jahre"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ACT.7.7",
+          "note": "Mit «diesem Ort» kann das Land oder der Tempel gemeint sein; der Text legt es nicht fest."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s4",
+       "pattern": "tree",
+       "subtype": "Abraham bis zu den Patriarchen",
+       "range": "ACT.7.8",
+       "elements": [
+        {
+         "label": "Abraham: Gott gibt ihm den Bund der Beschneidung",
+         "ref": "ACT.7.8",
+         "role": "1"
+        },
+        {
+         "label": "Isaak, am achten Tag beschnitten",
+         "ref": "ACT.7.8",
+         "role": "2"
+        },
+        {
+         "label": "Jakob",
+         "ref": "ACT.7.8",
+         "role": "3"
+        },
+        {
+         "label": "die zwölf Patriarchen",
+         "ref": "ACT.7.8",
+         "role": "4"
+        }
+       ],
+       "visual": "tree",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
