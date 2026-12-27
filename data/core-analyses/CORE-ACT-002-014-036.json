@@ -136,8 +136,8 @@
      "speakers": [
       {
        "who": "FIG-GOTT",
-       "to": "durch den Propheten Joel",
-       "ref": "ACT.2.17-ACT.2.21"
+       "ref": "ACT.2.17-ACT.2.21",
+       "note": "Gott spricht durch den Propheten Joel; Petrus zitiert."
       }
      ]
     },
@@ -212,7 +212,7 @@
  "moments": [
   {
    "reference": "ACT.2.14-ACT.2.21",
-   "text_de": "Nicht betrunken: Es ist, was Gott durch Joel gesagt hat. Er giesst von seinem Geist aus auf alle Menschen, und jeder, der den Namen des Herrn anruft, wird gerettet werden.",
+   "text_de": "Nicht betrunken: Es ist, was Gott durch Joel gesagt hat. Er wird von seinem Geist ausgiessen auf alle Menschen, und jeder, der den Namen des Herrn anruft, wird gerettet werden.",
    "reason_de": "Antwort auf die Frage und den Spott, mit Schriftbeleg (Kriterien 1 und 2).",
    "keywords": [
     "was durch den Propheten Joel gesagt worden ist",
@@ -271,11 +271,249 @@
   "first_asserted_at": "2026-12-27",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Der Beweisgang (nicht betrunken → Joel → Jesus → David → erhöht → Herr und Christus) ist vollständig, der Gegensatz «ihr ↔ Gott» richtig zugeordnet, die Lesart in [[ACT.2.30]] als solche genannt. In der Zusammenfassung fehlte ein Glied des Belegs aus David.",
+  "changes_de": [
+   "Erster Moment: «Er giesst … aus» → «Er wird … ausgiessen», weil das Joelwort Ankündigung ist.",
+   "Struktur: Joel stand als Empfänger der Rede Gottes; jetzt als der, durch den Gott spricht.",
+   "Zusammenfassung (beide Sprachen): Schwur Gottes an David ([[ACT.2.30]]) ergänzt, weil er den Schluss auf den Christus trägt; Visionen und Träume ergänzt, weil sonst allen nur das prophetische Reden zugeschrieben war.",
+   "Zusammenfassung (beide Sprachen): Rede in der Rede in ‹ › statt „ “; Mundart: Stellung von «aber»."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-27",
    "change_de": "Überarbeitet",
    "previous": {
+    "moments": [
+     {
+      "reference": "ACT.2.14-ACT.2.21",
+      "text_de": "Nicht betrunken: Es ist, was Gott durch Joel gesagt hat. Er giesst von seinem Geist aus auf alle Menschen, und jeder, der den Namen des Herrn anruft, wird gerettet werden.",
+      "reason_de": "Antwort auf die Frage und den Spott, mit Schriftbeleg (Kriterien 1 und 2).",
+      "keywords": [
+       "was durch den Propheten Joel gesagt worden ist",
+       "Ich werde von meinem Geist ausgiessen auf alle Menschen",
+       "Jeder, der den Namen des Herrn anruft, wird gerettet werden"
+      ]
+     },
+     {
+      "reference": "ACT.2.22-ACT.2.32",
+      "text_de": "Jesus, von Gott beglaubigt, haben sie umgebracht; Gott hat ihn auferstehen lassen, wie David vorausblickte; dafür sind Petrus und die anderen Zeugen.",
+      "reason_de": "Mitte der Rede: Gegensatz und Schriftbeweis (Kriterien 1 und 2).",
+      "keywords": [
+       "ans Kreuz geheftet und umgebracht",
+       "Ihn hat Gott auferstehen lassen",
+       "sprach von der Auferstehung des Christus",
+       "dafür sind wir alle Zeugen"
+      ]
+     },
+     {
+      "reference": "ACT.2.33-ACT.2.36",
+      "text_de": "Zur Rechten Gottes erhöht, hat er den Geist ausgegossen; Gott hat diesen Jesus zum Herrn und zum Christus gemacht.",
+      "reason_de": "Verbindet Jesus mit dem Geschehen des Tages; Folgerung «also» (Kriterien 1 und 2).",
+      "keywords": [
+       "zur Rechten Gottes erhöht",
+       "hat das ausgegossen, was ihr seht und hört",
+       "Gott hat ihn zum Herrn und zum Christus gemacht"
+      ]
+     }
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "argument",
+       "subtype": "Beweisgang mit Schriftbelegen: nicht betrunken → Joel → Jesus auferstanden → erhöht → also Herr und Christus",
+       "range": "ACT.2.14-ACT.2.36",
+       "elements": [
+        {
+         "label": "Diese Leute sind nicht betrunken; es ist ja die dritte Stunde des Tages",
+         "ref": "ACT.2.14-ACT.2.15",
+         "role": "Abwehr"
+        },
+        {
+         "label": "Das ist es, was durch den Propheten Joel gesagt worden ist",
+         "ref": "ACT.2.16-ACT.2.21",
+         "role": "Deutung",
+         "child": "s2"
+        },
+        {
+         "label": "Jesus, von Gott beglaubigt: von euch umgebracht ↔ von Gott auferweckt",
+         "ref": "ACT.2.22-ACT.2.24",
+         "role": "These",
+         "child": "s3"
+        },
+        {
+         "label": "David hat davon gesprochen",
+         "ref": "ACT.2.25-ACT.2.31",
+         "role": "Beleg",
+         "child": "s4"
+        },
+        {
+         "label": "Diesen Jesus hat Gott auferstehen lassen, dafür sind wir alle Zeugen; zur Rechten Gottes erhöht, hat er den verheissenen Geist empfangen und ausgegossen, was ihr seht und hört",
+         "ref": "ACT.2.32-ACT.2.33",
+         "role": "Zeugnis und Erklärung des Tages"
+        },
+        {
+         "label": "Nicht David ist in den Himmel hinaufgestiegen; er sagt: Der Herr sprach zu meinem Herrn: Setze dich zu meiner Rechten",
+         "ref": "ACT.2.34-ACT.2.35",
+         "role": "Beleg"
+        },
+        {
+         "label": "Also soll das ganze Haus Israel erkennen: Gott hat ihn zum Herrn und zum Christus gemacht, diesen Jesus, den ihr gekreuzigt habt",
+         "ref": "ACT.2.36",
+         "role": "Folgerung"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-PETRUS",
+          "to": "jüdische Männer und alle, die in Jerusalem wohnen",
+          "ref": "ACT.2.14-ACT.2.36",
+          "note": "«ihr» sind die angeredeten Zuhörer in Jerusalem."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "JOL.2.28-JOL.2.32",
+          "kind": "Zitat"
+         },
+         {
+          "ref": "PSA.16.8-PSA.16.11",
+          "kind": "Zitat"
+         },
+         {
+          "ref": "PSA.132.11",
+          "kind": "Bezug"
+         },
+         {
+          "ref": "PSA.110.1",
+          "kind": "Zitat"
+         }
+        ],
+        "genre": [
+         {
+          "note": "Rede vor dem Volk (Forschung: «Missionsrede»); Einordnung, nicht Textangabe."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Joel: was Gott ankündigt",
+       "range": "ACT.2.17-ACT.2.21",
+       "elements": [
+        {
+         "label": "Ich werde von meinem Geist ausgiessen auf alle Menschen: Söhne und Töchter, junge Männer und Alte",
+         "ref": "ACT.2.17",
+         "role": "Geist"
+        },
+        {
+         "label": "auch auf Knechte und Mägde; sie werden prophetisch reden",
+         "ref": "ACT.2.18",
+         "role": "Geist"
+        },
+        {
+         "label": "Wunder oben am Himmel und Zeichen unten auf der Erde, bevor der Tag des Herrn kommt",
+         "ref": "ACT.2.19-ACT.2.20",
+         "role": "Zeichen"
+        },
+        {
+         "label": "Jeder, der den Namen des Herrn anruft, wird gerettet werden",
+         "ref": "ACT.2.21",
+         "role": "Rettung"
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "kind": "Ankündigung",
+          "ref": "ACT.2.17-ACT.2.21"
+         }
+        ],
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "durch den Propheten Joel",
+          "ref": "ACT.2.17-ACT.2.21"
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "contrast",
+       "subtype": "ihr ↔ Gott",
+       "range": "ACT.2.22-ACT.2.24",
+       "elements": [
+        {
+         "label": "Gott hat Jesus vor euch beglaubigt durch Machttaten, Wunder und Zeichen",
+         "ref": "ACT.2.22",
+         "role": "Gott"
+        },
+        {
+         "label": "Ihr habt ihn, nach Gottes Plan ausgeliefert, durch die Hand Gesetzloser ans Kreuz geheftet und umgebracht",
+         "ref": "ACT.2.23",
+         "role": "ihr"
+        },
+        {
+         "label": "Gott hat ihn auferstehen lassen; es war nicht möglich, dass er vom Tod festgehalten wurde",
+         "ref": "ACT.2.24",
+         "role": "Gott"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      },
+      {
+       "id": "s4",
+       "pattern": "argument",
+       "subtype": "Zitat → David ist gestorben → also vom Christus gesagt",
+       "range": "ACT.2.25-ACT.2.31",
+       "elements": [
+        {
+         "label": "David: Du wirst meine Seele nicht im Totenreich zurücklassen und nicht zulassen, dass dein Heiliger die Verwesung sieht",
+         "ref": "ACT.2.25-ACT.2.28",
+         "role": "Zitat"
+        },
+        {
+         "label": "David ist gestorben und begraben; sein Grab ist bei uns",
+         "ref": "ACT.2.29",
+         "role": "Beobachtung"
+        },
+        {
+         "label": "Als Prophet wusste er vom Eid Gottes, einen seiner Nachkommen auf seinen Thron zu setzen",
+         "ref": "ACT.2.30",
+         "role": "Grund"
+        },
+        {
+         "label": "So sprach er von der Auferstehung des Christus",
+         "ref": "ACT.2.31",
+         "role": "Folgerung"
+        }
+       ],
+       "features": {
+        "text_forms": [
+         {
+          "ref": "ACT.2.30",
+          "note": "Eine Lesart (Ausgabe RP) spricht schon im Eid davon, «den Christus auferstehen zu lassen»; der Lesetext nicht."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    },
     "gist_de": "Petrus sagt: Gott hat Jesus, den ihr gekreuzigt habt, auferstehen lassen und zum Herrn und zum Christus gemacht; er hat den Geist ausgegossen."
    }
   }

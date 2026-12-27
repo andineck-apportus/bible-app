@@ -58,6 +58,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Übergänge und Nebenhandlung, nicht aber einen Zweig von «wenn → dann» oder eine Verheissung einer Reihe.
 2. **Richtung und Zuordnung stimmen.** Was Bedingung ist, wird nicht zur Folge; was Begründung ist, wird nicht zur Bedingung.
    Die Seiten «damals» und «jetzt» werden nicht vertauscht. Ein Auftrag wird nicht als Tatsache dargestellt.
+   Das gilt auch für den Kurzsatz (`gist_de`): Zusage («ihr werdet Zeugen sein»), Auftrag («seid Zeugen») und Bericht
+   («sie waren Zeugen») bleiben auseinander ([[ACT.1.8]]).
 3. **Die Darstellung folgt der Struktur.** Die Zusammenfassung darf strukturiert sein (Liste, «→», Gegenüberstellung), wo der
    Text so gebaut ist. Das Bild wählt die Darstellung aus der Tabelle; Szenen bleiben für Abläufe.
 4. **Ebenen fügen sich.** Die Struktur einer Einheit wird oben übernommen oder zusammengefasst, nicht übergangen. Das Kapitel
@@ -78,6 +80,9 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Punkt stehen, wenn jeder darin erkennbar bleibt). Die Struktur des Kapitels hat für jeden Abschnitt ein Glied, und das
    Kapitelbild zeigt jeden Abschnitt in einem seiner Felder (höchstens 4 Felder, ein Feld darf mehrere Abschnitte bündeln,
    z. B. als Raster oder Gliederungsbild). Geprüft von `kernanalyse.py`, `zusammenfassungen.py` und `bildauftraege.py`.
+10. **Reden: Wer spricht zu wem, bleibt klar** (2026-12-27, Apostelgeschichte). In der Zusammenfassung einer Rede steht für
+   «ihr» die angeredete Gruppe («die Zuhörer», «sie»), nicht ein ganzes Volk; «wir» und «unser» der redenden Person werden
+   in der indirekten Rede umgesetzt. Ist offen, wen «wir» einschliesst, wird das nicht enger gefasst als im Text.
 
 ## Die Kernanalyse
 
