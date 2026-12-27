@@ -37,6 +37,7 @@ D = ROOT / "data"
 sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT / "scripts/authoring"))
 import localizations  # noqa: E402
+import mundart  # noqa: E402
 from _lib import SUMMARY_SRC, load_summary_overrides  # noqa: E402
 
 LANG = "gsw-u-sd-chzh"
@@ -100,6 +101,7 @@ def check(e, errs, warns):
             errs.append(f"{e['core']}: «ß» in {k}")
         if "[[" in e[k]:
             errs.append(f"{e['core']}: Stellen-Marke in {k} (reiner Text verlangt)")
+    errs += [f"{e['core']}: Mundart «{gef}» → «{neu}» (Regel {regel}, docs/ZUERITUEUETSCH.md)" for gef, regel, neu in mundart.pruefe(e["gsw"])]
     if core["level"] == "chapter" and core.get("children"):
         # Kapitel: die Kernaussage jedes Abschnitts ist enthalten (Hinweis Andi Neck 2026-10-24); geprüft wird, ob jeder
         # Abschnitt mit einem Schlüsselwort oder einem Wort seiner Kernaussage vorkommt (Inhalt prüft die getrennte Instanz)
