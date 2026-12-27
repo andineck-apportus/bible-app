@@ -1,0 +1,230 @@
+{
+ "id": "CORE-GEN-004",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "GEN.4.1-GEN.4.26",
+ "target": "SUM-CH-GEN-004",
+ "children": [
+  "CORE-GEN-004-001-008",
+  "CORE-GEN-004-009-016",
+  "CORE-GEN-004-017-024",
+  "CORE-GEN-004-025-026"
+ ],
+ "core_de": "Kain tötet seinen Bruder Abel; JHWH verflucht ihn, weg vom Erdboden, und schützt ihn zugleich; Kains Linie führt zu Lamech, der sich siebenundsiebzigfach gerächt sieht, und mit Set bekommt Adam einen anderen Nachkommen anstelle von Abel.",
+ "gist_de": "Kain tötet seinen Bruder Abel und wird verflucht, aber geschützt; anstelle von Abel wird Set geboren.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Brudermord – Urteil – Kains Linie – Set",
+    "range": "GEN.4.1-GEN.4.26",
+    "elements": [
+     {
+      "label": "Kain und Abel: Gaben, Mahnung, Mord",
+      "ref": "GEN.4.1-GEN.4.8",
+      "role": "Abschnitt: Tat"
+     },
+     {
+      "label": "JHWH stellt Kain zur Rede: Fluch und Zeichen",
+      "ref": "GEN.4.9-GEN.4.16",
+      "role": "Abschnitt: Urteil und Schutz"
+     },
+     {
+      "label": "Kain und seine Nachkommen bis Lamech: Stadt, Herden, Musik, Schmiedekunst, Rache",
+      "ref": "GEN.4.17-GEN.4.24",
+      "role": "Abschnitt: Kains Linie"
+     },
+     {
+      "label": "Set anstelle von Abel, Enosch; Anrufen des Namens JHWHs",
+      "ref": "GEN.4.25-GEN.4.26",
+      "role": "Abschnitt: Sets Linie"
+     },
+     {
+      "label": "Querstruktur: Adams Söhne",
+      "ref": "GEN.4.1-GEN.4.26",
+      "role": "Stammbaum",
+      "child": "s2"
+     },
+     {
+      "label": "Querstruktur: Töten und Rache",
+      "ref": "GEN.4.8-GEN.4.24",
+      "role": "Vorschlag",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Bruder",
+       "refs": [
+        "GEN.4.2",
+        "GEN.4.8",
+        "GEN.4.9",
+        "GEN.4.10",
+        "GEN.4.11"
+       ],
+       "role": "siebenmal in 4,2–11, immer für Abel als Bruder Kains"
+      },
+      {
+       "word": "siebenfach",
+       "refs": [
+        "GEN.4.15",
+        "GEN.4.24"
+       ],
+       "role": "Kain: siebenfach (4,15); Lamech: siebenundsiebzigfach (4,24)"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "tree",
+    "subtype": "Adams Söhne und ihre Linien",
+    "range": "GEN.4.1-GEN.4.26",
+    "elements": [
+     {
+      "label": "Kain → Henoch → Irad → Mehujaël → Metuschaël → Lamech → Jabal, Jubal, Tubal-Kajin",
+      "ref": "GEN.4.1",
+      "role": "Linie Kains",
+      "links": [
+       "GEN.4.17-GEN.4.22"
+      ]
+     },
+     {
+      "label": "Abel, getötet",
+      "ref": "GEN.4.2",
+      "role": "ohne Nachkommen genannt",
+      "links": [
+       "GEN.4.8"
+      ]
+     },
+     {
+      "label": "Set → Enosch",
+      "ref": "GEN.4.25-GEN.4.26",
+      "role": "Linie Sets"
+     }
+    ],
+    "visual": "tree",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "climax",
+    "subtype": "Töten und Rache nehmen zu",
+    "range": "GEN.4.8-GEN.4.24",
+    "elements": [
+     {
+      "label": "Kain tötet seinen Bruder",
+      "ref": "GEN.4.8",
+      "role": "Stufe 1"
+     },
+     {
+      "label": "Wer Kain tötet: siebenfach gerächt (zum Schutz, von JHWH gesagt)",
+      "ref": "GEN.4.15",
+      "role": "Stufe 2"
+     },
+     {
+      "label": "Lamech tötet für eine Wunde: siebenundsiebzigfach (von ihm selbst gesagt)",
+      "ref": "GEN.4.23-GEN.4.24",
+      "role": "Stufe 3"
+     }
+    ],
+    "visual": "stairs",
+    "basis": "proposal",
+    "source_de": "Verbreitete Deutung der Auslegung: Ausbreitung der Sünde in 1. Mose 3–11 (docs/STRUKTURKATALOG.md, 3.11); der Text stellt die Zahlen nebeneinander, ohne es so zu nennen."
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.4.1-GEN.4.8",
+   "text_de": "JHWH achtet auf Abel und seine Gabe, auf Kain und seine Gabe nicht; Kain wird zornig und tötet seinen Bruder, obwohl JHWH ihn gemahnt hat.",
+   "reason_de": "Auslöser und Tat (Kriterien 1 und 3).",
+   "keywords": [
+    "JHWH achtete auf Abel",
+    "lauert die Sünde an der Tür",
+    "tötete ihn"
+   ]
+  },
+  {
+   "reference": "GEN.4.9-GEN.4.16",
+   "text_de": "«Wo ist dein Bruder Abel?» JHWH verflucht Kain, weg vom Erdboden, und macht für ihn ein Zeichen, damit ihn keiner erschlägt.",
+   "reason_de": "Wendepunkt (Kriterien 1 und 2).",
+   "keywords": [
+    "Wo ist dein Bruder Abel",
+    "ein Zeichen"
+   ]
+  },
+  {
+   "reference": "GEN.4.17-GEN.4.24",
+   "text_de": "Kains Linie führt bis zu Lamech und seinen Söhnen; Lamech verkündet, er werde siebenundsiebzigfach gerächt.",
+   "reason_de": "Fortgang und Steigerung (Kriterium 2).",
+   "keywords": [
+    "zeugte Lamech",
+    "siebenundsiebzigfach"
+   ]
+  },
+  {
+   "reference": "GEN.4.25-GEN.4.26",
+   "text_de": "Anstelle von Abel bekommen Adam und seine Frau Set; damals beginnt man, den Namen JHWHs anzurufen.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "anstelle von Abel",
+    "den Namen JHWHs anzurufen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die einzelnen Namen zwischen Henoch und Lamech (4,18) – im Abschnitt",
+  "Kains Klage (4,13–14) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-ADAM",
+  "FIG-KAIN",
+  "FIG-ABEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "record": "CORE-GEN-004-001-008",
+   "fingerprint": "6bb018aeac7964cb"
+  },
+  {
+   "record": "CORE-GEN-004-009-016",
+   "fingerprint": "60b5d9dcc17c28d9"
+  },
+  {
+   "record": "CORE-GEN-004-017-024",
+   "fingerprint": "93bf4ec5bf780b15"
+  },
+  {
+   "record": "CORE-GEN-004-025-026",
+   "fingerprint": "b1a52f5b659c4734"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Die Kernaussagen der vier Abschnitte sind enthalten; die Steigerung der Rache ist als Vorschlag gekennzeichnet.",
+  "changes_de": [
+   "Struktur, dritter Abschnitt: Die Stadt gehört zu Kain, nicht zu seinen Nachkommen."
+  ]
+ }
+}

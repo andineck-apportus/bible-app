@@ -1,0 +1,212 @@
+{
+ "id": "CORE-GEN-025",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "GEN.25.1-GEN.25.34",
+ "target": "SUM-CH-GEN-025",
+ "children": [
+  "CORE-GEN-025-001-006",
+  "CORE-GEN-025-007-011",
+  "CORE-GEN-025-012-018",
+  "CORE-GEN-025-019-026",
+  "CORE-GEN-025-027-034"
+ ],
+ "core_de": "Abraham gibt alles Isaak und stirbt; von Ismael stammen zwölf Anführer; JHWH kündigt Rebekka an, dass der Ältere dem Jüngeren dienen wird; sie gebiert Esau und Jakob, und Esau verkauft Jakob sein Erstgeburtsrecht.",
+ "gist_de": "Abraham stirbt; Rebekka gebiert Esau und Jakob, und Esau verkauft Jakob sein Erstgeburtsrecht.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Abrahams Ende – Ismael – Isaaks Söhne",
+    "range": "GEN.25.1-GEN.25.34",
+    "elements": [
+     {
+      "label": "Ketura und ihre Söhne; Isaak bekommt alles",
+      "ref": "GEN.25.1-GEN.25.6",
+      "role": "Abschnitt: weitere Söhne"
+     },
+     {
+      "label": "Abraham stirbt und wird begraben; Gott segnet Isaak",
+      "ref": "GEN.25.7-GEN.25.11",
+      "role": "Abschnitt: Tod"
+     },
+     {
+      "label": "Die Geschichte von Ismael",
+      "ref": "GEN.25.12-GEN.25.18",
+      "role": "Abschnitt: Nebenlinie"
+     },
+     {
+      "label": "Die Geschichte von Isaak beginnt: Esau und Jakob werden geboren",
+      "ref": "GEN.25.19-GEN.25.26",
+      "role": "Abschnitt: Hauptlinie"
+     },
+     {
+      "label": "Esau verkauft sein Erstgeburtsrecht",
+      "ref": "GEN.25.27-GEN.25.34",
+      "role": "Abschnitt: Handel"
+     },
+     {
+      "label": "Querstruktur: Abrahams Nachkommen",
+      "ref": "GEN.25.1-GEN.25.26",
+      "role": "Stammbaum",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Das ist die Geschichte von",
+       "refs": [
+        "GEN.2.4",
+        "GEN.5.1",
+        "GEN.6.9",
+        "GEN.10.1",
+        "GEN.11.10",
+        "GEN.11.27",
+        "GEN.25.12",
+        "GEN.25.19"
+       ],
+       "role": "Überschrift, die das Buch gliedert (in 5,1 «das Buch der Geschichte»)"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "tree",
+    "subtype": "Abrahams Nachkommen in drei Linien",
+    "range": "GEN.25.1-GEN.25.26",
+    "elements": [
+     {
+      "label": "Von Ketura: Simran, Jokschan, Medan, Midian, Jischbak, Schuach",
+      "ref": "GEN.25.2-GEN.25.4",
+      "role": "Nebenlinie"
+     },
+     {
+      "label": "Von Hagar: Ismael → zwölf Söhne",
+      "ref": "GEN.25.12-GEN.25.16",
+      "role": "Nebenlinie"
+     },
+     {
+      "label": "Von Sara: Isaak → Esau und Jakob",
+      "ref": "GEN.25.19-GEN.25.26",
+      "role": "Hauptlinie"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "GEN.21.2-GEN.21.3"
+       ],
+       "note": "Sara gebiert Isaak."
+      }
+     ]
+    },
+    "visual": "tree",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.25.1-GEN.25.11",
+   "text_de": "Abraham hat mit Ketura weitere Söhne, gibt aber alles Isaak; er stirbt in gutem Alter, und Isaak und Ismael begraben ihn bei Sara.",
+   "reason_de": "Ende der Abrahamserzählung (Kriterien 1 und 3).",
+   "keywords": [
+    "Ketura",
+    "alles, was ihm gehörte, Isaak",
+    "in gutem Alter"
+   ]
+  },
+  {
+   "reference": "GEN.25.12-GEN.25.18",
+   "text_de": "Von Ismael stammen zwölf Anführer nach ihren Stämmen.",
+   "reason_de": "Nebenlinie, vor der Hauptlinie abgeschlossen (Kriterium 1).",
+   "keywords": [
+    "Geschichte von Ismael",
+    "zwölf Anführer"
+   ]
+  },
+  {
+   "reference": "GEN.25.19-GEN.25.26",
+   "text_de": "JHWH erhört Isaaks Bitte; er kündigt Rebekka zwei Völker an, und Esau und Jakob werden geboren.",
+   "reason_de": "Beginn der neuen Erzählung (Kriterien 1 und 2).",
+   "keywords": [
+    "Zwei Völker sind in deinem Leib",
+    "der Ältere wird dem Jüngeren dienen"
+   ]
+  },
+  {
+   "reference": "GEN.25.27-GEN.25.34",
+   "text_de": "Esau verkauft Jakob unter Schwur sein Erstgeburtsrecht für Brot und ein Linsengericht.",
+   "reason_de": "Erster Schritt im Streit der Brüder (Kriterien 1 und 3).",
+   "keywords": [
+    "Erstgeburtsrecht",
+    "ein Linsengericht"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Namen der Söhne Keturas und Ismaels (25,2–4.13–15) – im Abschnitt",
+  "Ismaels Tod und Wohngebiet (25,17–18) – im Abschnitt",
+  "Das Aussehen Esaus und Jakobs Hand an Esaus Ferse (25,25–26) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-ABRAHAM",
+  "FIG-ISAAK",
+  "FIG-SARA",
+  "FIG-JAKOB",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "record": "CORE-GEN-025-001-006",
+   "fingerprint": "8b541d3d4ac84aac"
+  },
+  {
+   "record": "CORE-GEN-025-007-011",
+   "fingerprint": "15a07dd5c443569d"
+  },
+  {
+   "record": "CORE-GEN-025-012-018",
+   "fingerprint": "b01552c522a5762b"
+  },
+  {
+   "record": "CORE-GEN-025-019-026",
+   "fingerprint": "9d0e25da0e9631ea"
+  },
+  {
+   "record": "CORE-GEN-025-027-034",
+   "fingerprint": "4d3e78c18673f716"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle fünf Abschnitte sind enthalten; die drei Linien von Abrahams Nachkommen am Text geprüft.",
+  "changes_de": [
+   "Kernaussage: Dass der Ältere dem Jüngeren dienen wird, kündigt JHWH an (25,23); es stand als Bericht da.",
+   "Struktur und Zusammenfassung, de und gsw: Segen für Isaak (25,11) ergänzt; er gehört zur Kernaussage des zweiten Abschnitts.",
+   "Weggelassenes: Die Namen der Zwillinge stehen in der Zusammenfassung; Angabe berichtigt.",
+   "Zusammenfassung, de: «Von Ismael stammen zwölf Söhne» sprachlich berichtigt, Satzzeichen vor dem Zitat ergänzt.",
+   "Zusammenfassung, de und gsw: Satz über die zwei Völker (25,23) gleich gefasst wie im Abschnitt."
+  ]
+ }
+}
