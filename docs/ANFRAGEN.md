@@ -29,6 +29,7 @@ Die App zeigt diese Liste und die Entwürfe unter «Quellen und Rechte» (ohne d
 | 7 | CSNTM, Plano (Texas) | Abbildungen von NT-Handschriften | Faksimile zu Lesarten im NT; braucht zusätzlich die Erlaubnis der besitzenden Bibliothek | manuscripts@csntm.org (<https://www.csntm.org/terms-of-use-copyright/>) | 2026-10-13 | 6 | SRC-CSNTM |
 | 8 | Cambridge University Library (Taylor-Schechter Genizah) | Abbildungen von Geniza-Fragmenten | Masoretische Textgeschichte, später | genizah@lib.cam.ac.uk | 2026-10-09 (docs/QUELLEN.md) | 6 | SRC-GENIZA |
 | 9 | BibleProject (Portland) und BibleProject – Deutsch (visiomedia e.V.) | Bestätigung, dass Videos (eingebettet) und Poster (vom Server von BibleProject angezeigt) in der kostenlosen App gezeigt werden dürfen; deutsche Poster als einbettbare Dateien | Übersicht je Testament und Buch ohne eigene Bilder (Wunsch Andi Neck 2026-12-07); heute nur nach den allgemeinen, widerruflichen Nutzungsbedingungen | legal@bibleproject.com; info@dasbibelprojekt.de | 2026-12-08 (Nutzungsbedingungen beider Seiten) | 7 | – |
+| 10 | Oxford Text Archive (Bodleian Libraries) | Vollständige Datei zu Nr. 1101 (CATSS-Septuaginta mit Morphologie, CC BY-NC-SA 3.0); die archivierte Fassung von 2019 ist beschädigt | Septuaginta nach Rahlfs mit Grammatik (in `data-nc/`), ergänzend zu Swete | ota@bodleian.ox.ac.uk (Adresse aus der Datei selbst) | ungeprüft | 8 | SRC-OTA-1101 |
 
 Keine Anfrage nötig oder sinnvoll: Göttinger Septuaginta, BHQ, HALOT, BDAG, moderne deutsche Bibeln (nur zitieren); ECM-Druck (über DBG, siehe Rang 1).
 
@@ -167,6 +168,21 @@ Frage 1 klärt, ob das so gewünscht ist.
 > 2. Wünschen Sie einen anderen Wortlaut für den Hinweis?
 >
 > Freundliche Grüsse
+> Andi Neck, Christliche Lebensschulung CLS, [Adresse]
+
+### 8. Oxford Text Archive (Englisch)
+
+> **Subject:** OTA 1101 (CATSS Septuagint): file appears to be damaged
+>
+> Dear Sir or Madam,
+>
+> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) is developing a free Bible app: https://levelbible.pages.dev/. We would like to use item 1101 under its CC BY-NC-SA 3.0 licence.
+>
+> In about half of the books, every second word is missing. Psalm 1:1 (ps.1101), for example, reads ΜΑΚΑΡΙΟΣ ΟΣ ΕΠΟΡΕΥΘΗ instead of ΜΑΚΑΡΙΟΣ ΑΝΗΡ ΟΣ ΟΥΚ ΕΠΟΡΕΥΘΗ. Genesis, Isaiah, Jeremiah and Job are also affected. We checked an archived copy from 2019, as your server did not respond.
+>
+> Do you hold an intact copy, and could you make it available under the same licence?
+>
+> Kind regards,
 > Andi Neck, Christliche Lebensschulung CLS, [Adresse]
 
 ## Protokoll

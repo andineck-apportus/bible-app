@@ -2,6 +2,11 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.12 — 2026-12-27 — Septuaginta als Quelle
+
+- Neu in den Daten: das griechische Alte Testament nach Swete (First1KGreek, CC BY-SA 4.0), 46 Texte mit rund 27 000 Versen. Der Prediger fehlt in der Quelle. Die Verse behalten die griechische Zählung; Lücken und verdächtige Stellen sind im Datensatz aufgeführt. Nicht an der gedruckten Ausgabe geprüft, in der App noch nicht angezeigt.
+- Quellenkatalog: Swete als verwendet, Oxford Text Archive (Rahlfs mit Grammatik) als vorgesehen; Entwurf der Anfrage.
+
 ## v1.11 — 2026-12-27 — Level Bible
 
 - Neuer Name «Level Bible» und neue Adresse https://levelbible.pages.dev/.

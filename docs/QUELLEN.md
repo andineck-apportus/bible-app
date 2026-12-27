@@ -67,12 +67,14 @@ Die laufend gepflegte Übersicht steht im Quellenkatalog (`data/sources/`) und a
 |---|---|---|
 | **Göttinger Septuaginta** | Kritische Grossedition; 26 von 36 Bänden erschienen, ausstehend u. a. Jos, Ri, 1–4 Kön, 1 Chr, Spr, Hld ([Wikipedia](https://en.wikipedia.org/wiki/Septuaginta:_Vetus_Testamentum_Graecum)) | 🔴 Druck, Logos/Verbum |
 | Rahlfs-Hanhart (2006) | Handausgabe | Lesen online [ungeprüft]; Daten 🟡 Anfrage DBG |
-| **Swete** (1887–94) | Diplomatische Ausgabe nach Codex Vaticanus | 🟢 gemeinfrei (Scans); offener, morphologisch erschlossener Swete-Text nicht gefunden |
+| **Swete** (1887–94) | Diplomatische Ausgabe nach Codex Vaticanus | 🟢 Text gemeinfrei, digitale Fassung CC BY-SA 4.0 ([First1KGreek](https://github.com/OpenGreekAndLatin/First1KGreek)); importiert 2026-12-27 ohne Prediger (fehlt dort), mit Lesefehlern der Texterkennung |
+| Swete mit Grammatik (QuantForgeSoftware/lxx) | Maschinell bestimmte Grundformen und Formen | 🟢 CC BY-SA 4.0; nicht übernommen: Stichprobe gegen CATSS (Exodus, Rut, 1 Könige) Grundform rund 90 %, Fall und Zahl rund 80 % gleich ([GitHub](https://github.com/QuantForgeSoftware/lxx)) |
+| CATSS im Oxford Text Archive (Nr. 1101) | Rahlfs-Text mit Morphologie | 🟠 CC BY-NC-SA 3.0; archivierte Datei von 2019 beschädigt (in rund der Hälfte der Bücher fehlt jedes zweite Wort), Anfrage als Entwurf 8 in docs/ANFRAGEN.md |
 | CATSS | Rahlfs-Text mit Morphologie; Grundlage fast aller freien LXX-Daten | 🟠 nur nach unterschriebener Nutzungserklärung, faktisch nicht kommerziell |
 | Eliran Wong LXX-Rahlfs-1935 | CATSS-Daten mit Lemmata | 🟠 CC BY-NC-SA 4.0 + CATSS-Erklärung ([GitHub](https://github.com/eliranwong/LXX-Rahlfs-1935)) |
 | Brenton (1851) | Englische Übersetzung | 🟢 gemeinfrei |
 
-**Befund:** Ein vollständig offener, kommerziell nutzbarer LXX-Text mit Morphologie existiert nicht. Alle freien Daten gehen auf CATSS zurück.
+**Befund (2026-12-27):** Einen offenen, kommerziell nutzbaren LXX-Text gibt es mit Swete (ohne Prediger). Offene Grammatikangaben dazu sind nur maschinell bestimmt und zu ungenau; verlässliche gehen auf CATSS zurück.
 
 ---
 
@@ -169,7 +171,7 @@ Bewertung je Schicht: ● gut abgedeckt · ◐ teilweise · ○ fehlt weitgehend
 
 | Schicht | AT hebräisch | Septuaginta | NT griechisch | Alte Übersetzungen |
 |---|---|---|---|---|
-| Lesetext | ● WLC/UXLC | ◐ Swete (ohne Daten), Rahlfs nur 🟠 | ● SBLGNT, RP, Nestle 1904 | ◐ Vulgata, Koptisch, Gotisch; Syrisch 🟠 |
+| Lesetext | ● WLC/UXLC | ◐ Swete (ohne Prediger, ungeprüft), Rahlfs nur 🟠 | ● SBLGNT, RP, Nestle 1904 | ◐ Vulgata, Koptisch, Gotisch; Syrisch 🟠 |
 | Morphologie, Lemma | ● OSHB, MACULA, STEP | ○ nur 🟠 CATSS | ● MorphGNT, MACULA, STEP | ◐ Koptisch, Gotisch |
 | Syntax, Semantik | ● MACULA Hebrew (BHSA 🟠) | ○ | ● MACULA Greek | ○ |
 | Varianten auf Editionsebene | ○ | ○ | ● SBLGNT-Apparat, TAGNT | ○ |
@@ -181,7 +183,7 @@ Bewertung je Schicht: ● gut abgedeckt · ◐ teilweise · ○ fehlt weitgehend
 **Fazit:**
 - **Text, Grammatik und Satzbau** lassen sich für das hebräische AT und das griechische NT mit offenen Quellen sehr gut abbilden — gleichwertig mit dem, was Fachsoftware bietet.
 - **Textkritik** ist die grosse Lücke. Offen gibt es für das NT einen guten Vergleich der gedruckten Editionen und viele Rohtranskriptionen von Handschriften, aber keinen kuratierten Apparat mit bewerteten Zeugen, Versionen und Kirchenvätern. Für das AT und die Septuaginta fehlt Textkritisches offen fast vollständig.
-- **Septuaginta** ist der schwächste Bereich: kein offener, kommerziell nutzbarer Text mit Morphologie.
+- **Septuaginta** ist der schwächste Bereich: offener Text vorhanden (Swete), aber keine verlässliche offene Morphologie.
 - **Lexikalische Tiefe** (BDAG, HALOT, Louw-Nida) ist nicht offen; offene Lexika sind älter oder knapper.
 - Die geschützten Apparate (ECM, NA28, BHQ) können wir **lesen und zitieren** (mit Fundstelle), nur nicht als Daten übernehmen. Für eine gründliche Studie einzelner Stellen reicht das; für eine flächendeckende Datenbank nicht.
 
@@ -200,7 +202,7 @@ Festgelegt am 2026-10-09 ([LIZENZEN.md](../LIZENZEN.md)): Die App betreibt ein g
 4. **Versifikation:** STEPBible TVTMS.
 5. **AT:** WLC/UXLC + OSHB + MACULA Hebrew + STEP (TAHOT für Ketiv ✔ v0.39).
 6. **Lexik:** UBS-Wörterbücher Griechisch und Hebräisch (CC BY-SA 4.0, github.com/ubsicap/ubs-open-license) und STEP-Kurzglossen TBESG/TBESH ✔ (v0.39; TBESH-Bedeutungen sind Abridged BDB von Online Bible und nicht frei); LSJ, Abbott-Smith, BDB; BDAG/HALOT als Verweis (Bibliothek).
-7. **LXX und alte Übersetzungen:** CATSS/Rahlfs in der Studienschicht; Swete (gemeinfrei) langfristig selbst erschliessen; Clementina; Coptic Scriptorium.
+7. **LXX und alte Übersetzungen:** Swete ✔ (Text, 2026-12-27); Rahlfs mit Morphologie in der Studienschicht, sobald eine intakte Datei vorliegt; Prediger ergänzen; Clementina; Coptic Scriptorium.
 8. **Kontext und Sekundärliteratur:** gezielt pro Studie, mit Fundstelle und Datierung.
 
 Datenmodell: Handschrift (Zeuge) ≠ Edition ≠ Annotation ≠ Übersetzung ≠ Kommentar. Jede Quelle erhält einen eigenen Datensatz mit Version, Locator, Lizenz und tatsächlicher Prüftiefe.

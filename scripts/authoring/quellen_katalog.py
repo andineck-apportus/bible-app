@@ -25,7 +25,7 @@ from _lib import D, write  # noqa: E402
 
 DATE = "2026-10-13"
 # Einträge, deren Angaben später geprüft bzw. geändert wurden (Prüfdatum je Eintrag; die übrigen behalten DATE)
-CHECKED = {"SRC-NATURAL-EARTH": "2026-12-26", "SRC-TWEMOJI": "2026-12-26", "SRC-OPENBIBLE-GEO": "2026-12-26", **{k: "2026-10-14" for k in ("SRC-SDBH", "SRC-STEP-TAHOT", "SRC-BDB", "SRC-STEP-TBESH", "SRC-UBS-DBH", "SRC-STEP-TAGNT",
+CHECKED = {**{k: "2026-12-27" for k in ("SRC-SWETE", "SRC-SWETE-MORPHEUS", "SRC-OTA-1101", "SRC-CATSS")}, "SRC-NATURAL-EARTH": "2026-12-26", "SRC-TWEMOJI": "2026-12-26", "SRC-OPENBIBLE-GEO": "2026-12-26", **{k: "2026-10-14" for k in ("SRC-SDBH", "SRC-STEP-TAHOT", "SRC-BDB", "SRC-STEP-TBESH", "SRC-UBS-DBH", "SRC-STEP-TAGNT",
                                      "SRC-MARBLE", "SRC-GREEK-LEXICA-FREE", "SRC-STEP-TBESG", "SRC-UBS-DGNT")}}
 AUTH = "Katalogangaben KI-Entwurf (Claude) vom 2026-10-13 nach docs/QUELLEN.md; Lizenzen vor jedem Import erneut prüfen."
 
@@ -93,10 +93,15 @@ C = [
  ("SRC-GOETTINGEN-LXX", "Göttinger Septuaginta", "lxx", "editions", "prot", "©", "not_used", [], [], "", "Geschützt; nur zitieren."),
  ("SRC-RAHLFS-HANHART", "Rahlfs-Hanhart 2006", "lxx", "editions", "ask", "Anfrage", "not_used", [], [], "https://die-bibel.de/en/rights",
   "Daten nur mit Lizenz der Deutschen Bibelgesellschaft."),
- ("SRC-SWETE", "Swete, The Old Testament in Greek (1887–94)", "lxx", "editions", "free", "PD", "not_used", [], [], "",
-  "Gemeinfrei, aber kein frei erschlossener Digitaltext gefunden; selbst erschliessen wäre ein grösseres Projekt."),
+ ("SRC-SWETE", "Swete, The Old Testament in Greek (1887–94)", "lxx", "editions", "sa", "BY-SA", "used",
+  ["data/witness-texts/SWETE-*.json"], ["https://github.com/OpenGreekAndLatin/First1KGreek"], "https://github.com/OpenGreekAndLatin/First1KGreek",
+  "Griechisches Altes Testament zum Vergleich mit dem hebräischen Text. Swetes Text ist gemeinfrei, die digitale Fassung (First1KGreek) steht unter CC BY-SA 4.0. Der Prediger fehlt; Lesefehler der Texterkennung sind möglich."),
+ ("SRC-SWETE-MORPHEUS", "Swete mit Grammatikangaben (QuantForgeSoftware/lxx)", "lxx", "language_data", "sa", "BY-SA", "not_used", [], [],
+  "https://github.com/QuantForgeSoftware/lxx", "Maschinell mit Morpheus bestimmt. Stichprobe gegen CATSS (Exodus, Rut, 1 Könige): Grundform zu rund 90 %, Fall und Zahl zu rund 80 % gleich. Zu ungenau für die App."),
+ ("SRC-OTA-1101", "CATSS-Septuaginta im Oxford Text Archive (Nr. 1101)", "lxx", "language_data", "nc", "BY-NC-SA", "nc_planned", [], [],
+  "https://ota.bodleian.ox.ac.uk/repository/xmlui/handle/20.500.12024/1101", "Rahlfs mit Grammatik unter CC BY-NC-SA 3.0. Die archivierte Datei von 2019 ist beschädigt: In rund der Hälfte der Bücher fehlt jedes zweite Wort. Import in data-nc erst mit einer vollständigen Datei."),
  ("SRC-CATSS", "CATSS (Rahlfs 1935 mit Morphologie)", "lxx", "language_data", "nc", "Erklärung", "nc_planned", [], [],
-  "https://ccat.sas.upenn.edu/gopher/text/religion/biblical/", "Nur nach unterschriebener Nutzungserklärung (Andi Neck als Verantwortlicher); dann in data-nc."),
+  "https://ccat.sas.upenn.edu/gopher/text/religion/biblical/", "Die Erklärung verlangt kontrollierten Zugang und Registrierung der Nutzenden; das passt nicht zum öffentlichen Repository. Weg über das Oxford Text Archive (SRC-OTA-1101)."),
  ("SRC-LXX-RAHLFS-WONG", "LXX-Rahlfs-1935 (Eliran Wong)", "lxx", "language_data", "nc", "BY-NC-SA", "nc_planned", [], [],
   "https://github.com/eliranwong/LXX-Rahlfs-1935", "CATSS-Daten mit Lemmata; setzt die CATSS-Erklärung voraus. Für data-nc vorgesehen."),
  # --- Neues Testament
