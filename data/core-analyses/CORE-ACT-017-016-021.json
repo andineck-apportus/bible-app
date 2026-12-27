@@ -1,0 +1,244 @@
+{
+ "id": "CORE-ACT-017-016-021",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.17.16-ACT.17.21",
+ "target": "TU-ACT-017-016-021",
+ "core_de": "In Athen wird Paulus zornig, weil die Stadt voller Götterbilder ist; er diskutiert in der Synagoge und täglich auf dem Marktplatz, auch mit epikureischen und stoischen Philosophen; sie führen ihn zum Areopag und möchten erfahren, was das für eine neue Lehre ist.",
+ "gist_de": "Paulus diskutiert in Athen täglich auf dem Marktplatz; man führt ihn zum Areopag, um zu erfahren, was das für eine neue Lehre ist.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Götterbilder – Marktplatz – Philosophen – Areopag",
+    "range": "ACT.17.16-ACT.17.21",
+    "elements": [
+     {
+      "label": "Paulus wartet in Athen und wird zornig, weil die Stadt voller Götterbilder ist",
+      "ref": "ACT.17.16",
+      "role": "Götterbilder"
+     },
+     {
+      "label": "Er diskutiert in der Synagoge mit den Juden und denen, die Gott verehren, und jeden Tag auf dem Marktplatz",
+      "ref": "ACT.17.17",
+      "role": "Marktplatz"
+     },
+     {
+      "label": "Epikureische und stoische Philosophen im Gespräch mit ihm",
+      "ref": "ACT.17.18",
+      "role": "Philosophen",
+      "child": "s2"
+     },
+     {
+      "label": "Sie führen ihn zum Areopag: «Können wir erfahren, was das für eine neue Lehre ist …?»",
+      "ref": "ACT.17.19-ACT.17.20",
+      "role": "Areopag"
+     },
+     {
+      "label": "Der Erzähler: Alle Athener und die Fremden dort haben nur für das Neueste Zeit",
+      "ref": "ACT.17.21",
+      "role": "Kommentar"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die, die ihn zum Areopag führen",
+       "to": "FIG-PAULUS",
+       "ref": "ACT.17.19-ACT.17.20"
+      },
+      {
+       "who": "Erzähler",
+       "ref": "ACT.17.21",
+       "note": "Kommentar des Erzählers."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ACT.17.19",
+       "note": "Ob Paulus auf den Hügel oder vor den Rat geführt wird, ist umstritten."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "zwei Meinungen – Grund",
+    "range": "ACT.17.18",
+    "elements": [
+     {
+      "label": "Die einen: «Was will dieser Schwätzer wohl sagen?»",
+      "ref": "ACT.17.18",
+      "role": "einige"
+     },
+     {
+      "label": "Andere: «Er scheint ein Verkünder fremder Götter zu sein.»",
+      "ref": "ACT.17.18",
+      "role": "andere"
+     },
+     {
+      "label": "Denn er brachte die gute Botschaft von Jesus und der Auferstehung",
+      "ref": "ACT.17.18",
+      "role": "Erzähler"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.17.16-ACT.17.18",
+   "text_de": "Paulus wird zornig über die Götterbilder und diskutiert in der Synagoge und auf dem Marktplatz, auch mit Philosophen; er bringt die gute Botschaft von Jesus und der Auferstehung.",
+   "reason_de": "Anlass und Thema (Kriterium 1).",
+   "keywords": [
+    "voller Götterbilder",
+    "auf dem Marktplatz",
+    "von Jesus und der Auferstehung"
+   ]
+  },
+  {
+   "reference": "ACT.17.19-ACT.17.21",
+   "text_de": "Sie führen ihn zum Areopag: Was ist das für eine neue Lehre?",
+   "reason_de": "Wendepunkt: Anlass der Rede (Kriterien 2 und 3).",
+   "keywords": [
+    "zum Areopag",
+    "eine neue Lehre"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob mit dem Areopag der Hügel oder der Rat gemeint ist ([[ACT.17.19]]) – beim Vers",
+  "Dass sie mit den «fremden Göttern» Jesus und die Auferstehung meinen könnten ([[ACT.17.18]]) – beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-JESUS",
+  "FIG-GRUPPE-GRIECHEN"
+ ],
+ "places": [
+  "FIG-ORT-STADT",
+  "FIG-ORT-SYNAGOGE"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.17.16-ACT.17.21",
+   "fingerprint": "c80c2a4afb82b72f"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Götterbilder – Marktplatz – Philosophen – Areopag",
+       "range": "ACT.17.16-ACT.17.21",
+       "elements": [
+        {
+         "label": "Paulus wartet in Athen und wird zornig, weil die Stadt voller Götterbilder ist",
+         "ref": "ACT.17.16",
+         "role": "Götterbilder"
+        },
+        {
+         "label": "Er diskutiert in der Synagoge mit den Juden und denen, die Gott verehren, und jeden Tag auf dem Marktplatz",
+         "ref": "ACT.17.17",
+         "role": "Marktplatz"
+        },
+        {
+         "label": "Epikureische und stoische Philosophen im Gespräch mit ihm",
+         "ref": "ACT.17.18",
+         "role": "Philosophen",
+         "child": "s2"
+        },
+        {
+         "label": "Sie führen ihn zum Areopag: «Können wir erfahren, was das für eine neue Lehre ist …?»",
+         "ref": "ACT.17.19-ACT.17.20",
+         "role": "Areopag"
+        },
+        {
+         "label": "Der Erzähler: Alle Athener und die Fremden dort haben nur für das Neueste Zeit",
+         "ref": "ACT.17.21",
+         "role": "Kommentar"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "einige Philosophen",
+          "to": "FIG-PAULUS",
+          "ref": "ACT.17.19-ACT.17.20"
+         },
+         {
+          "who": "Erzähler",
+          "ref": "ACT.17.21",
+          "note": "Kommentar des Erzählers."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ACT.17.19",
+          "note": "Ob Paulus auf den Hügel oder vor den Rat geführt wird, ist umstritten."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "zwei Meinungen – Grund",
+       "range": "ACT.17.18",
+       "elements": [
+        {
+         "label": "Die einen: «Was will dieser Schwätzer wohl sagen?»",
+         "ref": "ACT.17.18",
+         "role": "einige"
+        },
+        {
+         "label": "Andere: «Er scheint ein Verkünder fremder Götter zu sein.»",
+         "ref": "ACT.17.18",
+         "role": "andere"
+        },
+        {
+         "label": "Denn er brachte die gute Botschaft von Jesus und der Auferstehung",
+         "ref": "ACT.17.18",
+         "role": "Erzähler"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

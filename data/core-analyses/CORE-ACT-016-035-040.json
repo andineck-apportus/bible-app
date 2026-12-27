@@ -1,0 +1,143 @@
+{
+ "id": "CORE-ACT-016-035-040",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.16.35-ACT.16.40",
+ "target": "TU-ACT-016-035-040",
+ "core_de": "Am Morgen wollen die obersten Beamten Paulus und Silas freilassen; Paulus verlangt, dass sie selbst kommen, weil man ihn und Silas ohne Urteil öffentlich geschlagen hat, obwohl sie römische Bürger sind; die Beamten bekommen Angst, führen die beiden hinaus und bitten sie, die Stadt zu verlassen; diese gehen zu Lydia, ermutigen die Brüder und Schwestern und ziehen weiter.",
+ "gist_de": "Paulus und Silas sind römische Bürger und wurden ohne Urteil geschlagen; darum müssen die obersten Beamten selbst kommen und sie aus dem Gefängnis führen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Bescheid – Forderung – Angst – Abschied",
+    "range": "ACT.16.35-ACT.16.40",
+    "elements": [
+     {
+      "label": "Die obersten Beamten lassen durch die Amtsdiener sagen: «Lass jene Menschen frei!»; der Gefängniswärter berichtet es Paulus",
+      "ref": "ACT.16.35-ACT.16.36",
+      "role": "Bescheid"
+     },
+     {
+      "label": "Paulus: nicht heimlich",
+      "ref": "ACT.16.37",
+      "role": "Forderung",
+      "child": "s2"
+     },
+     {
+      "label": "Die Beamten bekommen Angst, als sie hören, dass die beiden Römer sind; sie kommen, führen sie hinaus und bitten sie, die Stadt zu verlassen",
+      "ref": "ACT.16.38-ACT.16.39",
+      "role": "Angst"
+     },
+     {
+      "label": "Bei Lydia sehen sie die Brüder und Schwestern, ermutigen sie und ziehen weiter",
+      "ref": "ACT.16.40",
+      "role": "Abschied"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die obersten Beamten durch die Amtsdiener",
+       "to": "der Gefängniswärter",
+       "ref": "ACT.16.35"
+      },
+      {
+       "who": "der Gefängniswärter",
+       "to": "FIG-PAULUS",
+       "ref": "ACT.16.36"
+      },
+      {
+       "who": "FIG-PAULUS",
+       "to": "die Amtsdiener",
+       "ref": "ACT.16.37"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "öffentlich ↔ heimlich",
+    "range": "ACT.16.37",
+    "elements": [
+     {
+      "label": "Ohne Urteil öffentlich geschlagen, obwohl römische Bürger, und ins Gefängnis geworfen",
+      "ref": "ACT.16.37",
+      "role": "öffentlich"
+     },
+     {
+      "label": "Jetzt wollen sie uns heimlich hinausschaffen? Nein!",
+      "ref": "ACT.16.37",
+      "role": "heimlich"
+     },
+     {
+      "label": "Sie sollen selbst kommen und uns hinausführen",
+      "ref": "ACT.16.37",
+      "role": "Forderung"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.16.35-ACT.16.37",
+   "text_de": "Die Beamten lassen sagen, man solle die beiden freilassen; Paulus antwortet, als römische Bürger ohne Urteil geschlagen, wollten sie nicht heimlich hinausgeschafft werden: «Sie sollen vielmehr selbst kommen und uns hinausführen!»",
+   "reason_de": "Wendepunkt in wörtlicher Rede (Kriterien 1 bis 3).",
+   "keywords": [
+    "Lass jene Menschen frei",
+    "obwohl wir römische Bürger sind",
+    "selbst kommen"
+   ]
+  },
+  {
+   "reference": "ACT.16.38-ACT.16.40",
+   "text_de": "Die Beamten bekommen Angst, führen sie hinaus und bitten sie, die Stadt zu verlassen; bei Lydia ermutigen sie die Brüder und Schwestern und ziehen weiter.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "bekamen sie Angst",
+    "führten sie sie hinaus",
+    "gingen sie zu Lydia"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Warum die Beamten sie am Morgen freilassen wollen ([[ACT.16.35]]), sagt der Text nicht – in der Zusammenfassung ebenso offen"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-OBERE",
+  "FIG-GRUPPE-GEMEINDE"
+ ],
+ "places": [
+  "FIG-ORT-GEFAENGNIS",
+  "FIG-ORT-HAUS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.16.35-ACT.16.40",
+   "fingerprint": "81a2a57085a9c5dd"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
