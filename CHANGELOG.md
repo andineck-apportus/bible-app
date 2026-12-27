@@ -2,6 +2,13 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.25 — 2026-12-28 — 4. Mose übersetzt
+
+- **4. Mose ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1288 Verse in 157 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und für das ganze Buch. Es ist das dreizehnte ganze Buch und in der App lesbar.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 62 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, 79 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Zitate angeglichen:** Der Hintergrund «Sterndeuter und Stern» zu Mt 2 zitiert 4. Mose 23,7 und 24,17 jetzt im Wortlaut der eigenen Übersetzung. Die frühere Fassung bleibt abrufbar.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Deutungen und Weiterdenken zu 4. Mose fehlen noch.
+
 ## v1.24 — 2026-12-28 — Hinweise zu Handschriften berichtigt
 
 - **Zusätzliche Verse:** Bei Versen, die nur ein Teil der Handschriften hat (Mt 17,21; 18,11; 23,14; Mk 7,16; 9,44.46; 11,26; 15,28; Lk 17,36; 23,17; Joh 5,4), führte die maschinelle Zuordnung bisher alle Handschriften bei «ohne». Sie vergleicht diese Verse jetzt mit (Methode 1.3).
