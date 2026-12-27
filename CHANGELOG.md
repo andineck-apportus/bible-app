@@ -2,6 +2,27 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.24 — 2026-12-28 — Hinweise zu Handschriften berichtigt
+
+- **Zusätzliche Verse:** Bei Versen, die nur ein Teil der Handschriften hat (Mt 17,21; 18,11; 23,14; Mk 7,16; 9,44.46; 11,26; 15,28; Lk 17,36; 23,17; Joh 5,4), führte die maschinelle Zuordnung bisher alle Handschriften bei «ohne». Sie vergleicht diese Verse jetzt mit (Methode 1.3).
+- **Ergänzter Wortlaut zählt nicht als Zeugnis:** Ist die entscheidende Stelle in einer beschädigten Handschrift nur von den Herausgebern ergänzt, heisst das Ergebnis jetzt «unklar» (rund 600 Zuordnungen, vor allem Papyri). Bei teilweise erhaltenen Wörtern entscheiden die erhaltenen Buchstaben ([UEBERSETZEN.md](docs/UEBERSETZEN.md), «Handschriften in Hinweisen»). Gefunden bei der Übersetzung der Apostelgeschichte und der Briefe.
+- **Mischformen** gelten als «andere Form» statt als eine der Lesarten, z. B. Mt 24,48 in 04 und 05; «wir» und «ihr» werden trotz gleichem Klang unterschieden. Bei fast gleich klingenden Lesarten entscheidet das buchstäblich vorhandene Wort. Insgesamt haben sich 1129 Zuordnungen an 766 Stellen geändert; mit den gedruckten Ausgaben stimmen 7559 von 7634 überein (vorher 7524).
+- **Hinweise beim Vers** in Hochdeutsch und Züritüütsch nennen jetzt den Befund der Abschriften. Sachlich falsch waren unter anderem Joh 4,42 und 18,5, Mt 8,7 und 28,6 sowie Mk 3,16. Der Bibeltext ist unverändert (`scripts/authoring/nachtrag_handschriften_2026_12.py`).
+
+## v1.23 — 2026-12-28 — 1. Mose 1–27 übersetzt
+
+- **1. Mose 1–27 aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 774 Verse in 94 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel. Die App zeigt das Buch, sobald alle 50 Kapitel übersetzt sind.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 71 Entscheide nennen eine gut begründete andere Lesart mit Bewertung.
+- **Eine Namensform:** In Lk 3,36 und in den Zusammenfassungen und Kernanalysen zu Lk 3 und 17 steht jetzt überall «Noah» statt teils «Noach». Die früheren Fassungen bleiben abrufbar.
+- **Berichtigt:** Im Weg «Entdecken» konnte bei der Einstiegsfrage zweimal derselbe Satz zur Wahl stehen, wenn er im Buch mehrmals vorkommt (Mt 6,2.5.16). Jetzt steht jede Antwort nur einmal da.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Kapiteln fehlen noch.
+
+## v1.22 — 2026-12-27 — Handschriften richtig zugeordnet
+
+- **Abgekürzte heilige Namen** (θν für θεόν, κσ für κύριος, ισ, χσ, πνα …) liest die maschinelle Zuordnung jetzt als ganze Wörter (`scripts/collate_witnesses.py`, Methode 1.2). Bisher galten solche Handschriften oft als «andere Form» oder gerieten zur falschen Lesart. 829 Zuordnungen an 301 Stellen der übersetzten Bücher sind neu gerechnet, mit den gedruckten Ausgaben stimmen 7524 von 7634 überein (vorher 7519). Gefunden bei der Übersetzung von 1. Petrus.
+- **Zahlzeichen** (ιβʹ für zwölf) sind ebenfalls aufgelöst: In Lk 10,1 und 10,17 stehen 05, 𝔓45 und 𝔓75 jetzt richtig bei «zweiundsiebzig». Lässt sich ein Zeichen nicht eindeutig auflösen, heisst das Ergebnis «unklar».
+- **Mundartprüfung:** «de Gott und Vatter vo …» gilt nicht mehr als Fehler.
+
 ## v1.21 — 2026-12-27 — Mehr Übersetzungssitzungen nebeneinander
 
 - **Leitbegriffe über die Bücher hinweg** ([UEBERSETZEN.md](docs/UEBERSETZEN.md)): gemeinsame Wiedergaben für das Alte und das Neue Testament, damit gleichzeitig entstehende Bücher dieselben Wörter verwenden (redaktioneller Vorschlag, fachlich nicht geprüft).

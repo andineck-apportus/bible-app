@@ -1,0 +1,165 @@
+{
+ "id": "CORE-GEN-020",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "GEN.20.1-GEN.20.18",
+ "target": "SUM-CH-GEN-020",
+ "children": [
+  "CORE-GEN-020-001-007",
+  "CORE-GEN-020-008-013",
+  "CORE-GEN-020-014-018"
+ ],
+ "core_de": "Abraham gibt Sara in Gerar als seine Schwester aus, und König Abimelech nimmt sie zu sich; Gott warnt ihn im Traum, Abimelech stellt Abraham zur Rede und gibt Sara zurück, und auf Abrahams Gebet hin heilt Gott Abimelechs Haus.",
+ "gist_de": "Abraham gibt Sara als seine Schwester aus; Gott warnt König Abimelech im Traum, und der gibt sie unberührt zurück.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Traum – Vorwurf – Rückgabe",
+    "range": "GEN.20.1-GEN.20.18",
+    "elements": [
+     {
+      "label": "Abraham gibt Sara als seine Schwester aus; Gott warnt Abimelech im Traum",
+      "ref": "GEN.20.1-GEN.20.7",
+      "role": "Abschnitt: Warnung"
+     },
+     {
+      "label": "Abimelech stellt Abraham zur Rede; Abraham erklärt sich",
+      "ref": "GEN.20.8-GEN.20.13",
+      "role": "Abschnitt: Gespräch"
+     },
+     {
+      "label": "Sara kehrt zurück; Abraham betet, und Gott heilt",
+      "ref": "GEN.20.14-GEN.20.18",
+      "role": "Abschnitt: Rückgabe und Heilung"
+     },
+     {
+      "label": "Querstruktur: Was Gott im Traum sagt, trifft ein",
+      "ref": "GEN.20.7-GEN.20.17",
+      "role": "Bogen",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "GEN.12.10-GEN.12.20",
+        "GEN.26.6-GEN.26.11"
+       ],
+       "note": "Verwandte Erzählungen: Abraham und Sarai in Ägypten, Isaak und Rebekka in Gerar."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "fulfilment",
+    "subtype": "Weisung → Ausführung",
+    "range": "GEN.20.7-GEN.20.17",
+    "elements": [
+     {
+      "label": "Gib die Frau zurück → Abimelech gibt Abraham seine Frau Sara zurück",
+      "ref": "GEN.20.7",
+      "role": "Weisung",
+      "links": [
+       "GEN.20.14"
+      ]
+     },
+     {
+      "label": "Er wird für dich beten → Abraham betet zu Gott",
+      "ref": "GEN.20.7",
+      "role": "Ankündigung",
+      "links": [
+       "GEN.20.17"
+      ]
+     },
+     {
+      "label": "Du bleibst am Leben → Gott heilt Abimelech",
+      "ref": "GEN.20.7",
+      "role": "Zusage",
+      "links": [
+       "GEN.20.17"
+      ]
+     }
+    ],
+    "visual": "timeline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.20.1-GEN.20.7",
+   "text_de": "Abraham sagt, Sara sei seine Schwester; Abimelech nimmt sie zu sich, und Gott warnt ihn im Traum: Gib die Frau zurück, sonst stirbst du.",
+   "reason_de": "Auslöser und Wende (Kriterien 1 und 2).",
+   "keywords": [
+    "Sie ist meine Schwester",
+    "Gib die Frau dieses Mannes zurück"
+   ]
+  },
+  {
+   "reference": "GEN.20.8-GEN.20.13",
+   "text_de": "Abimelech stellt Abraham zur Rede; Abraham hat keine Ehrfurcht vor Gott erwartet und um sein Leben gefürchtet.",
+   "reason_de": "Gespräch in der Mitte (Kriterien 1 und 2).",
+   "keywords": [
+    "Was hast du uns da getan",
+    "keine Ehrfurcht vor Gott"
+   ]
+  },
+  {
+   "reference": "GEN.20.14-GEN.20.18",
+   "text_de": "Abimelech gibt Sara zurück und beschenkt Abraham; Abraham betet, und Gott heilt Abimelechs Haus.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "gab ihm seine Frau Sara zurück",
+    "Abraham betete zu Gott"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass Sara Abrahams Halbschwester ist (20,12) – im Abschnitt",
+  "Abimelechs Wort an Sara (20,16) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-ABRAHAM",
+  "FIG-SARA"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "record": "CORE-GEN-020-001-007",
+   "fingerprint": "bbc0e120f2e012a0"
+  },
+  {
+   "record": "CORE-GEN-020-008-013",
+   "fingerprint": "f777b26d3597cf33"
+  },
+  {
+   "record": "CORE-GEN-020-014-018",
+   "fingerprint": "49ed274bd4ab50f7"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Die Kernaussagen der drei Abschnitte sind enthalten; Weisung (20,7) und Ausführung (20,14.17) passen zusammen. Keine Abweichung gefunden.",
+  "changes_de": []
+ }
+}

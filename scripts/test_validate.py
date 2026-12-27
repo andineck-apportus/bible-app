@@ -14,6 +14,12 @@ import threading
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import refs  # noqa: E402
+
+UEBERSETZT = {p.name.split("-")[1] for p in (ROOT / "data/translations").glob("TRANS-*-WORKING.json")}
+# Beispiel für ein Buch ohne eigene Übersetzung; None, sobald alle Bücher übersetzt sind
+UNUEBERSETZT = next((b[0] for b in refs.BOOKS if b[0] not in UEBERSETZT), None)
 
 
 def run(root):
@@ -33,14 +39,13 @@ def _vorlage():
     atexit.register(shutil.rmtree, ziel, ignore_errors=True)
     for d in ORDNER:
         shutil.copytree(ROOT / d, ziel / d)
-    uebersetzt = {p.name.split("-")[1] for p in (ROOT / "data/translations").glob("TRANS-*-WORKING.json")}
     for ordner, feld, leer in (("tokens", "tokens", []), ("annotations", "entries", {})):
         for p in (ziel / "data" / ordner).glob("*.json"):
-            if re.search(r"(?:SBLGNT|WLC)-([1-3]?[A-Z]{2,3})-", p.name).group(1) not in uebersetzt:
+            if re.search(r"(?:SBLGNT|WLC)-([1-3]?[A-Z]{2,3})-", p.name).group(1) not in UEBERSETZT:
                 write(p, {**json.loads(p.read_text(encoding="utf-8")), feld: leer})
     for muster in ("variants/sblgntapp-*", "assessments/edition-agreement-*", "tagged-alignments/TALIGN-*.json"):
         for p in (ziel / "data").glob(muster):
-            if p.stem.rsplit("-", 1)[1].upper() not in uebersetzt:
+            if p.stem.rsplit("-", 1)[1].upper() not in UEBERSETZT:
                 shutil.rmtree(p) if p.is_dir() else p.unlink()
     for p in ziel.rglob("*"):
         if p.is_file():
@@ -322,7 +327,7 @@ def good_weiterdenken(root):
     upd("data/reflections/REFL-LUK-0017.json", lambda d: d.update({"question_de": "Warum fragt Maria: «Wie wird das geschehen?»"}))
     upd("data/receptions/RCPT-LUK-0001.json", lambda d: d.update({"tradition": "church_teaching"}))
     upd("data/receptions/RCPT-LUK-0002.json", lambda d: d.update({"text_de": d["text_de"] + " Vgl. Polykarp, Brief an die Philipper 7,1."}))
-    upd("data/reflections/REFL-LUK-0023.json", lambda d: d.update({"note_de": "Vgl. «Im Anfang schuf Gott» ([[GEN.1.1]])."}))
+    upd("data/reflections/REFL-LUK-0023.json", lambda d: d.update({"note_de": f"Vgl. «Erfundenes Zitat zur Probe» ([[{UNUEBERSETZT}.1.1]])."} if UNUEBERSETZT else {}))
 
 
 case("Frage ohne Fragezeichen", bad_weiterdenken, "question_de fehlt oder ist keine Frage")
@@ -339,7 +344,7 @@ with arbeitskopie() as root:
     assert res.returncode == 0, ("zulässige Weiterdenken-Fälle", out[-800:])
     assert "reflections/REFL-LUK-0017.json" not in out, ("Frage mit «…?» oder Zitat gemeldet", out[-800:])
     assert "Philipper 7,1" not in out, ("Stelle im Werktitel als fehlende Marke gemeldet", out[-800:])
-    assert "WARN: data/reflections/REFL-LUK-0023.json: note_de: Zitat «Im Anfang schuf Gott»" in out and "nicht übersetzt" in out, ("Zitat aus unübersetztem Buch nur als Hinweis", out[-800:])
+    assert not UNUEBERSETZT or re.search(r"WARN: data/reflections/REFL-LUK-0023\.json: note_de: Zitat «Erfundenes Zitat zur Probe».*nicht übersetzt", out), ("Zitat aus unübersetztem Buch nur als Hinweis", out[-800:])
 case("Strittige Stelle nicht beurteilt", bad_strittig, "nicht beurteilt (decisions[].disputed oder disputed_unchanged)")
 case("Strittige Stelle beim falschen Vers", bad_strittig, "gehört nicht zu RUT.4.")
 case("Strittige Stelle ohne andere Möglichkeit", bad_strittig, "strittige Stelle ohne andere Möglichkeit")

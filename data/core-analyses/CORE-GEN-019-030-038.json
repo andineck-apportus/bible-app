@@ -1,0 +1,180 @@
+{
+ "id": "CORE-GEN-019-030-038",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.19.30-GEN.19.38",
+ "target": "TU-GEN-019-030-038",
+ "core_de": "Lots zwei Töchter geben ihrem Vater Wein zu trinken und schlafen mit ihm, um von ihm Nachkommen zu haben; ihre Söhne Moab und Ben-Ammi sind die Stammväter Moabs und der Ammoniter.",
+ "gist_de": "Lots Töchter bekommen von ihrem Vater die Söhne Moab und Ben-Ammi, die Stammväter Moabs und der Ammoniter.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Höhle – Plan – zwei Nächte – zwei Söhne",
+    "range": "GEN.19.30-GEN.19.38",
+    "elements": [
+     {
+      "label": "Lot fürchtet sich, in Zoar zu bleiben, und wohnt mit seinen zwei Töchtern in einer Höhle im Gebirge",
+      "ref": "GEN.19.30",
+      "role": "Ausgangslage"
+     },
+     {
+      "label": "Die Ältere zur Jüngeren: Unser Vater ist alt, es gibt keinen Mann im Land; wir geben ihm Wein und schlafen mit ihm, damit wir Nachkommen haben",
+      "ref": "GEN.19.31-GEN.19.32",
+      "role": "Plan"
+     },
+     {
+      "label": "Zwei Nächte",
+      "ref": "GEN.19.33-GEN.19.35",
+      "role": "Ausführung",
+      "child": "s2"
+     },
+     {
+      "label": "Beide werden von ihrem Vater schwanger; zwei Söhne",
+      "ref": "GEN.19.36-GEN.19.38",
+      "role": "Ausgang",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die ältere Tochter Lots",
+       "to": "die jüngere Tochter Lots",
+       "refs": [
+        "GEN.19.31-GEN.19.32",
+        "GEN.19.34"
+       ]
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GEN.19.31-GEN.19.36",
+       "note": "Der Text erzählt, was die Töchter tun, ohne es zu bewerten."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "erste Nacht ↔ zweite Nacht",
+    "range": "GEN.19.33-GEN.19.35",
+    "elements": [
+     {
+      "label": "Erste Nacht: Wein; die Ältere schläft mit ihm; er merkt nicht, wie sie sich hinlegt und wie sie aufsteht",
+      "ref": "GEN.19.33",
+      "role": "Nacht 1"
+     },
+     {
+      "label": "Zweite Nacht: Wein; die Jüngere schläft mit ihm; er merkt nicht, wie sie sich hinlegt und wie sie aufsteht",
+      "ref": "GEN.19.34-GEN.19.35",
+      "role": "Nacht 2"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "tree",
+    "subtype": "Lots Nachkommen",
+    "range": "GEN.19.36-GEN.19.38",
+    "elements": [
+     {
+      "label": "Lot und seine zwei Töchter",
+      "ref": "GEN.19.36",
+      "role": "Wurzel"
+     },
+     {
+      "label": "Die Ältere → Moab → Moab, bis heute",
+      "ref": "GEN.19.37",
+      "role": "Linie"
+     },
+     {
+      "label": "Die Jüngere → Ben-Ammi → die Ammoniter, bis heute",
+      "ref": "GEN.19.38",
+      "role": "Linie"
+     }
+    ],
+    "features": {
+     "wordplay": [
+      {
+       "ref": "GEN.19.37-GEN.19.38",
+       "word": "Moab, Ben-Ammi",
+       "note": "Moab klingt an «vom Vater» an, Ben-Ammi heisst «Sohn meines Volkes» oder «Sohn meines Verwandten»; siehe Entscheide bei den Versen."
+      }
+     ]
+    },
+    "visual": "tree",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.19.30-GEN.19.32",
+   "text_de": "Lot wohnt mit seinen zwei Töchtern in einer Höhle; die Ältere will ihm mit der Jüngeren Wein geben und mit ihm schlafen, um Nachkommen zu haben.",
+   "reason_de": "Anfang und Plan in wörtlicher Rede (Kriterien 2 und 3).",
+   "keywords": [
+    "wohnte in einer Höhle",
+    "es gibt keinen Mann im Land",
+    "damit wir von unserem Vater Nachkommen haben"
+   ]
+  },
+  {
+   "reference": "GEN.19.33-GEN.19.35",
+   "text_de": "In zwei Nächten geben sie ihm Wein; zuerst schläft die Ältere mit ihm, dann die Jüngere, und er merkt es nicht.",
+   "reason_de": "Ausführung; zwei gleich gebaute Nächte zählen als ein Moment (Kriterium 2).",
+   "keywords": [
+    "schlief mit ihrem Vater",
+    "er merkte nicht, wie sie sich hinlegte"
+   ]
+  },
+  {
+   "reference": "GEN.19.36-GEN.19.38",
+   "text_de": "Beide werden schwanger; Moab ist der Stammvater Moabs, Ben-Ammi der Stammvater der Ammoniter.",
+   "reason_de": "Ausgang, auf den die Erzählung zielt (Kriterien 1 und 3).",
+   "keywords": [
+    "von ihrem Vater schwanger",
+    "Er ist der Stammvater Moabs",
+    "Er ist der Stammvater der Ammoniter"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Aufforderung vor der zweiten Nacht (19,34) – wiederholt 19,32"
+ ],
+ "persons": [
+  "FIG-LOT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.19.30-GEN.19.38",
+   "fingerprint": "77bde4feaf082b56"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Plan, beide Nächte und beide Söhne vollständig und richtig zugeordnet; das Handeln der Töchter ist nicht bewertet. Keine Abweichung gefunden.",
+  "changes_de": []
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "id": "CORE-GEN-007-017-024",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.7.17-GEN.7.24",
+ "target": "TU-GEN-007-017-024",
+ "core_de": "Das Wasser schwillt an, bis alle hohen Berge zugedeckt sind; alles Fleisch auf der Erde kommt um, und nur Noah bleibt übrig und was mit ihm in der Arche ist.",
+ "gist_de": "Das Wasser deckt alle Berge zu; alles, was auf der Erde lebt, kommt um, nur Noah bleibt übrig und was mit ihm in der Arche ist.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Steigen – Untergang – Rest – Dauer",
+    "range": "GEN.7.17-GEN.7.24",
+    "elements": [
+     {
+      "label": "Das Wasser steigt",
+      "ref": "GEN.7.17-GEN.7.20",
+      "role": "Steigen",
+      "child": "s2"
+     },
+     {
+      "label": "Alles auf der Erde ↔ Noah in der Arche",
+      "ref": "GEN.7.21-GEN.7.23",
+      "role": "Untergang und Rest",
+      "child": "s3"
+     },
+     {
+      "label": "Hundertfünfzig Tage lang",
+      "ref": "GEN.7.24",
+      "role": "Dauer"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "anschwellen",
+       "refs": [
+        "GEN.7.18",
+        "GEN.7.19",
+        "GEN.7.20",
+        "GEN.7.24"
+       ],
+       "role": "viermal vom Wasser gesagt"
+      },
+      {
+       "word": "auslöschen",
+       "refs": [
+        "GEN.6.7",
+        "GEN.7.4",
+        "GEN.7.23"
+       ],
+       "role": "angekündigt (6,7; 7,4) → ausgeführt (7,23)"
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "GEN.7.17-GEN.7.24",
+       "note": "Vierzig Tage kommt die Flut (7,17), hundertfünfzig Tage lang schwillt das Wasser an (7,24); wie sich die Zahlen zueinander verhalten, sagt der Text nicht."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "climax",
+    "subtype": "Das Wasser steigt",
+    "range": "GEN.7.17-GEN.7.20",
+    "elements": [
+     {
+      "label": "Das Wasser wird mehr und hebt die Arche",
+      "ref": "GEN.7.17",
+      "role": "Stufe 1"
+     },
+     {
+      "label": "Es schwillt an und wird gewaltig viel; die Arche fährt auf dem Wasser",
+      "ref": "GEN.7.18",
+      "role": "Stufe 2"
+     },
+     {
+      "label": "Es schwillt immer gewaltiger an; alle hohen Berge unter dem Himmel sind zugedeckt",
+      "ref": "GEN.7.19",
+      "role": "Stufe 3"
+     },
+     {
+      "label": "Fünfzehn Ellen darüber hinaus",
+      "ref": "GEN.7.20",
+      "role": "Ziel"
+     }
+    ],
+    "visual": "stairs",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "contrast",
+    "subtype": "ausgelöscht ↔ übrig",
+    "range": "GEN.7.21-GEN.7.23",
+    "elements": [
+     {
+      "label": "Alles Fleisch: Vögel, Vieh, wilde Tiere, Gewimmel, alle Menschen; alles, was auf dem Trockenen atmet → umgekommen, ausgelöscht",
+      "ref": "GEN.7.21-GEN.7.23",
+      "role": "ausgelöscht"
+     },
+     {
+      "label": "Noah und was mit ihm in der Arche war → übrig geblieben",
+      "ref": "GEN.7.23",
+      "role": "übrig"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.7.17-GEN.7.20",
+   "text_de": "Das Wasser wird mehr und hebt die Arche; es schwillt immer gewaltiger an, bis alle hohen Berge zugedeckt sind, fünfzehn Ellen darüber hinaus.",
+   "reason_de": "Steigerung in Stufen (Kriterien 1 und 2).",
+   "keywords": [
+    "hob die Arche",
+    "schwoll immer gewaltiger an",
+    "alle hohen Berge",
+    "Fünfzehn Ellen"
+   ]
+  },
+  {
+   "reference": "GEN.7.21-GEN.7.23",
+   "text_de": "Alles Fleisch kommt um, Vögel, Vieh, wilde Tiere und alle Menschen; nur Noah bleibt übrig und was mit ihm in der Arche ist.",
+   "reason_de": "Trägt die Kernaussage (Kriterien 1 und 3).",
+   "keywords": [
+    "Da kam alles Fleisch um",
+    "alle Menschen",
+    "Nur Noah blieb übrig"
+   ]
+  },
+  {
+   "reference": "GEN.7.24",
+   "text_de": "Hundertfünfzig Tage lang schwillt das Wasser auf der Erde an.",
+   "reason_de": "Schluss mit Zeitangabe (Kriterium 3).",
+   "keywords": [
+    "hundertfünfzig Tage"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Doppelte Aufzählung der Tiere (7,21; 7,23) – zusammengezogen"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-NOAH"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.7.17-GEN.7.24",
+   "fingerprint": "bad75de023327c18"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Steigen, Untergang, Rest und Dauer stimmen; «anschwellen» viermal nachgezählt.",
+  "changes_de": [
+   "Zusammenfassung, de und gsw: JHWH ist als Handelnder genannt; in 7,23 löscht er aus, nicht das Wasser."
+  ]
+ }
+}
