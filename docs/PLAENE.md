@@ -1,6 +1,6 @@
 # Wo lohnen sich Pläne und Orte im Detail?
 
-Analyse vom 2026-12-27, Entwurf, fachlich nicht geprüft. Vorschläge, noch keine Aufträge. Regel dazu: [LESEFLUSS.md](LESEFLUSS.md) Nr. 54.
+Analyse vom 2026-12-27, Entwurf, fachlich nicht geprüft. ✓ = gezeichnet (Entwurf), alles andere sind Vorschläge. Regel dazu: [LESEFLUSS.md](LESEFLUSS.md) Nr. 54.
 
 ## Wie bewertet wurde
 
@@ -17,10 +17,10 @@ Die Häufigkeit der Orte ist aus den Ortsdaten der App gezählt (Verse in der ga
 
 | Plan | Stellen | Frage, die er beantwortet | Grundlage | Aufwand |
 |---|---|---|---|---|
-| Haus in Kafarnaum | MRK 2,1–12; MRK 1,29–33; LUK 5,17–26 | Wie kommt man durchs Dach? Wo steht die Menge? | Ausgegrabene Hofhäuser aus Basalt mit Aussentreppe und leichtem Dach | klein |
+| ✓ Haus in Kafarnaum | MRK 2,1–12; MRK 1,29–33; LUK 5,17–26 | Wie kommt man durchs Dach? Wo steht die Menge? | Ausgegrabene Hofhäuser aus Basalt mit Aussentreppe und leichtem Dach | klein |
 | Wo im Tempel? (Tempel des Herodes, begehbar) | MRK 11,15; MRK 12,41; LUK 2,27; JHN 10,23; ACT 3,2; ACT 21,28 | Wo geschieht was, und wer darf wie weit? | Teile des Tempelbergs erhalten; Höfe nach Josephus und Mischna | mittel, baut auf dem Tempelplan auf |
-| Das Grab | MRK 15,46; MRK 16,3–5; LUK 24,12; JHN 20,5–12 | Warum muss man sich bücken? Wo sitzt der Engel? | Viele Felsgräber; die meisten Verschlusssteine waren eckig, runde selten (Kloner) | klein |
-| Boot im Sturm | MRK 4,35–41; JHN 21,3–11 | Wie eng ist es, wo schläft Jesus? | Bootsfund von 1986: rund 8,2 × 2,3 m | klein |
+| ✓ Das Grab | MRK 15,46; MRK 16,3–5; LUK 24,12; JHN 20,5–12 | Warum muss man sich bücken? Wo sitzt der Engel? | Viele Felsgräber; die meisten Verschlusssteine waren eckig, runde selten (Kloner) | klein |
+| ✓ Boot im Sturm | MRK 4,35–41; JHN 21,3–11 | Wie eng ist es, wo schläft Jesus? | Bootsfund von 1986: rund 8,2 × 2,3 m | klein |
 | Zu Tisch liegen | JHN 13,23–26; LUK 7,36–38 | Wie lehnt sich einer an Jesus, wie kommt die Frau an die Füsse? | Text nennt das Liegen; Form des Tisches ungewiss, darum gestrichelt | klein |
 | Das Stadttor | RUT 4,1–11; 2SA 18,24–33; GEN 19,1 | Warum sitzt man im Tor, warum wird dort Recht gesprochen? | Tore mit Kammern und Bänken, z. B. Dan | klein |
 
@@ -51,7 +51,7 @@ Eine Detailkarte lohnt sich, wenn an einem Ort viel geschieht oder mehrere Punkt
 
 | Ort | Häufigkeit | Was die Karte zeigt | Stellen |
 |---|---|---|---|
-| **See Gennesaret** | Kafarnaum 16 / 16 | Kafarnaum, Betsaida, Magdala, Tiberias, Ostufer; die Überfahrten bei Markus. Lage von Betsaida und des Ostufers umstritten | MRK 4,35; MRK 5,1; MRK 6,45; MRK 8,10 |
+| ✓ **See Gennesaret** | Kafarnaum 16 / 16 | Kafarnaum, Betsaida, Magdala, Tiberias, Ostufer; die Überfahrten bei Markus. Lage von Betsaida und des Ostufers umstritten | MRK 4,35; MRK 5,1; MRK 6,45; MRK 8,10 |
 | **Sichem mit Ebal und Garizim** | 41 / 0, Sychar 1 / 1 | Zwei Berge, dazwischen die Stadt, Jakobsbrunnen | DEU 27,12–13; JOS 8,33; JHN 4,5–20 |
 | **Ninive** | 19 / 11 | Mauer von rund 12 km, Paläste; Frage der «drei Tagereisen» | JON 3,3–4; 2KI 19,36 |
 | **Babylon** | 248 / 3 | Euphrat, Prozessionsstrasse, Tempelbezirk; Leben im Exil | 2KI 25,11; DAN 4,26–27; PSA 137,1 |
@@ -79,6 +79,8 @@ Bisher nachgeschlagen (nur Kurzfassungen, keine Grabungsberichte):
 
 - Kafarnaum: [Israelisches Aussenministerium](https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Capernaum%20-%20City%20of%20Jesus%20and%20its%20Jewish%20Synagogue.aspx)
 - Boot: [Israelisches Aussenministerium](https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Archaeological%20Sites%20in%20Israel%20-%20The%20Roman%20Boat%20fr.aspx)
+- Boot, Besatzung und Kissen: [Wachsmann, Biblical Archaeology Review 1988](https://cojs.org/galilee-boat-2000-year-old-hull-recovered-intact-shelley-wachsmann-bar-1405-sepoct-1988/)
+- Betsaida: [Biblical Archaeology Society](https://www.biblicalarchaeology.org/daily/news/where-is-biblical-bethsaida/)
 - Magdala: [Israelisches Aussenministerium](https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Unique-ancient-synagogue-exposed-at-Sea-of-Galilee-14-SEP-2009.aspx)
 - Gräber: [Kloner, Biblical Archaeology Review 1999](https://library.biblicalarchaeology.org/article/did-a-rolling-stone-close-jesus-tomb/)
 - Dan: [Biblical Archaeology Society](https://library.biblicalarchaeology.org/book/the-new-encyclopedia-of-archaeological-excavations-in-the-holy-land/dan/)

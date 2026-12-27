@@ -2,6 +2,11 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.6 — 2026-12-27 — Vier Pläne zu den Evangelien, Menschen in ihrer Zeit
+
+- Neu: See Gennesaret, Haus in Kafarnaum, Boot, Grab (Entwurf, fachlich nicht geprüft).
+- Stammbaum: 14 Menschen aus der Zeit der zwei Reiche, darunter Gomer, Hosea, Jesaja und Jeremia, standen bei «Saul, David, Salomo»; sie stehen jetzt beim König ihrer Zeit.
+
 ## v1.5 — 2026-12-27 — Pläne als eigener Zugang
 
 - «Pläne» steht auf der Startseite neben Menschen, Orten und Zeit, mit Übersicht; auch über die Suche erreichbar. Frühere Adressen gelten weiter.
