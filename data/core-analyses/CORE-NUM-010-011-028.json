@@ -6,7 +6,7 @@
  "level": "section",
  "reference": "NUM.10.11-NUM.10.28",
  "target": "TU-NUM-010-011-028",
- "core_de": "Als sich die Wolke erhebt, brechen die Israeliten zum ersten Mal auf, in fester Zugordnung: Juda, Ruben, Efraim und Dan mit ihren Stämmen, dazwischen die Leviten mit der Wohnung und dem Heiligtum.",
+ "core_de": "Als sich die Wolke erhebt, brechen die Israeliten zum ersten Mal auf, in fester Zugordnung: Juda, Ruben, Efraim und Dan mit je zwei weiteren Stämmen, dazwischen die Leviten mit der Wohnung und dem Heiligtum.",
  "gist_de": "Die Israeliten brechen vom Sinai auf, jeder Stamm an seinem Platz im Zug, mit der Wohnung und dem Heiligtum in ihrer Mitte.",
  "mode": "narrative",
  "voice": {
@@ -61,7 +61,7 @@
       "role": "1. Juda"
      },
      {
-      "label": "bauen die Wohnung ab und tragen sie",
+      "label": "tragen die abgebaute Wohnung",
       "ref": "NUM.10.17",
       "role": "2. Gerschon und Merari"
      },
@@ -124,7 +124,8 @@
   }
  ],
  "omitted_de": [
-  "Die Namen der zwölf Anführer – es sind dieselben wie in [[NUM.2]]; dass jedes Heer einen Anführer hat, bleibt erhalten"
+  "Die Namen der zwölf Anführer – es sind dieselben wie in [[NUM.2]]; dass jedes Heer einen Anführer hat, bleibt erhalten",
+  "Die Banner der vier Lager (10,14.18.22.25) – die Lager selbst stehen vollständig in der Struktur"
  ],
  "persons": [
   "FIG-GOTT",
@@ -142,9 +143,122 @@
    "fingerprint": "2ed9daa9100e46e0"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-12-27",
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-27",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Datum, Weg und die sechs Gruppen des Zuges in der richtigen Reihenfolge; Leviten in zwei Gruppen richtig eingeordnet. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "core_de: «mit ihren Stämmen» → «mit je zwei weiteren Stämmen», weil es missverständlich war.",
+   "structure 10,17: Wer die Wohnung abbaut, sagt der Text nicht; jetzt «tragen die abgebaute Wohnung».",
+   "omitted_de: Banner ergänzt."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Als sich die Wolke erhebt, brechen die Israeliten zum ersten Mal auf, in fester Zugordnung: Juda, Ruben, Efraim und Dan mit ihren Stämmen, dazwischen die Leviten mit der Wohnung und dem Heiligtum.",
+    "omitted_de": [
+     "Die Namen der zwölf Anführer – es sind dieselben wie in [[NUM.2]]; dass jedes Heer einen Anführer hat, bleibt erhalten"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Zeichen – Aufbruch – Zugordnung",
+       "range": "NUM.10.11-NUM.10.28",
+       "elements": [
+        {
+         "label": "Die Wolke erhebt sich von der Wohnung",
+         "ref": "NUM.10.11",
+         "role": "Zeichen"
+        },
+        {
+         "label": "aus der Wüste Sinai bis in die Wüste Paran, nach dem Befehl JHWHs",
+         "ref": "NUM.10.12-NUM.10.13",
+         "role": "Aufbruch"
+        },
+        {
+         "label": "Stamm um Stamm",
+         "ref": "NUM.10.14-NUM.10.28",
+         "role": "Zugordnung",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "chronology": [
+         {
+          "ref": "NUM.10.11",
+          "note": "Zwanzigster Tag des zweiten Monats im zweiten Jahr; die Musterung in [[NUM.1.1]] beginnt am ersten Tag desselben Monats."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "wer hinter wem aufbricht",
+       "range": "NUM.10.14-NUM.10.27",
+       "elements": [
+        {
+         "label": "mit Issachar und Sebulon",
+         "ref": "NUM.10.14-NUM.10.16",
+         "role": "1. Juda"
+        },
+        {
+         "label": "bauen die Wohnung ab und tragen sie",
+         "ref": "NUM.10.17",
+         "role": "2. Gerschon und Merari"
+        },
+        {
+         "label": "mit Simeon und Gad",
+         "ref": "NUM.10.18-NUM.10.20",
+         "role": "3. Ruben"
+        },
+        {
+         "label": "tragen das Heiligtum; bis sie kommen, ist die Wohnung aufgerichtet",
+         "ref": "NUM.10.21",
+         "role": "4. Kehatiter"
+        },
+        {
+         "label": "mit Manasse und Benjamin",
+         "ref": "NUM.10.22-NUM.10.24",
+         "role": "5. Efraim"
+        },
+        {
+         "label": "mit Ascher und Naftali, als Nachhut",
+         "ref": "NUM.10.25-NUM.10.27",
+         "role": "6. Dan"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "refs": [
+           "NUM.2.1-NUM.2.34"
+          ],
+          "kind": "Bezug",
+          "note": "Die Reihenfolge der Stämme ist dieselbe wie im Auftrag von [[NUM.2]]. Dort steht das Lager der Leviten als Ganzes in der Mitte; hier ziehen sie in zwei Gruppen."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

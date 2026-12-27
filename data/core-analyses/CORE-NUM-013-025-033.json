@@ -39,7 +39,7 @@
       "child": "s3"
      },
      {
-      "label": "Das Land fresse seine Bewohner; dort seien die Nefilim",
+      "label": "Das Land fresse seine Bewohner; alle seien von hohem Wuchs, und dort seien die Nefilim",
       "ref": "NUM.13.32-NUM.13.33",
       "role": "Böses Gerede"
      }
@@ -182,9 +182,145 @@
    "fingerprint": "b69fcb9ba7d89588"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-12-27",
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-27",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bericht, zwei Stimmen und böses Gerede stimmen; Josua ist richtig erst für 14,6 vermerkt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung: Der Bericht (13,27–28) stand als Tatsache da; jetzt als Aussage der Männer.",
+   "Zusammenfassung und structure 13,32: hoher Wuchs der Bewohner ergänzt."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Rückkehr – Bericht – zwei Stimmen – Gerede",
+       "range": "NUM.13.25-NUM.13.33",
+       "elements": [
+        {
+         "label": "nach vierzig Tagen, nach Kades; sie zeigen die Früchte",
+         "ref": "NUM.13.25-NUM.13.26",
+         "role": "Rückkehr"
+        },
+        {
+         "label": "gutes Land, starkes Volk",
+         "ref": "NUM.13.27-NUM.13.29",
+         "role": "Bericht",
+         "child": "s2"
+        },
+        {
+         "label": "Kaleb und die anderen Männer",
+         "ref": "NUM.13.30-NUM.13.31",
+         "role": "Zwei Stimmen",
+         "child": "s3"
+        },
+        {
+         "label": "Das Land fresse seine Bewohner; dort seien die Nefilim",
+         "ref": "NUM.13.32-NUM.13.33",
+         "role": "Böses Gerede"
+        }
+       ],
+       "features": {
+        "open_end": [
+         {
+          "ref": "NUM.13.33",
+          "note": "Wie das Volk antwortet, steht erst in [[NUM.14.1]]."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "das Land erkunden",
+          "refs": [
+           "NUM.13.2",
+           "NUM.13.16-NUM.13.17",
+           "NUM.13.21",
+           "NUM.13.25",
+           "NUM.13.32"
+          ],
+          "role": "verbindet Auftrag, Weg und Bericht"
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "das Land ↔ seine Bewohner",
+       "range": "NUM.13.27-NUM.13.29",
+       "elements": [
+        {
+         "label": "Milch und Honig fliessen darin; das sind seine Früchte",
+         "ref": "NUM.13.27",
+         "role": "Das Land"
+        },
+        {
+         "label": "stark, in grossen befestigten Städten; Nachkommen Anaks, Amalekiter im Negev, Hetiter, Jebusiter und Amoriter im Bergland, Kanaaniter am Meer und am Jordan",
+         "ref": "NUM.13.28-NUM.13.29",
+         "role": "Die Bewohner"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "contrast",
+       "subtype": "Kaleb ↔ die anderen Männer",
+       "range": "NUM.13.30-NUM.13.31",
+       "elements": [
+        {
+         "label": "Lasst uns hinaufziehen, wir können es bezwingen",
+         "ref": "NUM.13.30",
+         "role": "Kaleb"
+        },
+        {
+         "label": "Wir können nicht, das Volk ist stärker als wir",
+         "ref": "NUM.13.31",
+         "role": "Die Männer"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-KALEB",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "NUM.13.30"
+          ]
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "NUM.14.6-NUM.14.9"
+          ],
+          "kind": "Vorausblick",
+          "note": "Josua nimmt erst in [[NUM.14.6]] mit Kaleb zusammen Stellung."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

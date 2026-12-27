@@ -50,9 +50,10 @@
         "NUM.9.5",
         "NUM.9.8",
         "NUM.9.18",
+        "NUM.9.20",
         "NUM.9.23"
        ],
-       "role": "verbindet die drei Teile: Alles geschieht nach dem Wort JHWHs"
+       "role": "verbindet die drei Teile. Im Hebräischen sind es zwei Ausdrücke: das Verb «befehlen» (9,5.8) und «nach dem Mund JHWHs» (9,18.20.23)"
       }
      ]
     },
@@ -73,7 +74,7 @@
   },
   {
    "reference": "NUM.9.6-NUM.9.14",
-   "text_de": "Wer unrein oder auf einer weiten Reise ist, soll das Passa einen Monat später feiern; für Fremde und Einheimische soll dieselbe Ordnung gelten.",
+   "text_de": "Wer wegen einer Leiche unrein oder auf einer weiten Reise ist, soll das Passa einen Monat später feiern; für Fremde und Einheimische soll dieselbe Ordnung gelten.",
    "reason_de": "Trägt die Kernaussage (Kriterium 1): der Entscheid JHWHs auf die Frage der Unreinen.",
    "keywords": [
     "Im zweiten Monat, am vierzehnten Tag",
@@ -118,9 +119,101 @@
    "fingerprint": "f89339169bf0cef0"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-12-27",
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-27",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle drei Abschnitte in Struktur und Zusammenfassung; Ausgeführtes (Passa, Wolke) und Befohlenes (Passa im zweiten Monat) sind getrennt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Moment 2: «wegen einer Leiche» ergänzt; in der Zusammenfassung «deswegen unrein».",
+   "leitwort «befehlen, Befehl»: vermerkt, dass es im Hebräischen zwei Ausdrücke sind; 9,20 ergänzt."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "NUM.9.1-NUM.9.5",
+      "text_de": "Die Israeliten feiern das Passa in der Wüste Sinai, wie JHWH es Mose befohlen hat.",
+      "reason_de": "Anfang des Kapitels (Kriterium 3) mit der Ausführungsformel (Kriterium 2).",
+      "keywords": [
+       "sie feierten das Passa",
+       "wie JHWH es Mose befohlen hatte"
+      ]
+     },
+     {
+      "reference": "NUM.9.6-NUM.9.14",
+      "text_de": "Wer unrein oder auf einer weiten Reise ist, soll das Passa einen Monat später feiern; für Fremde und Einheimische soll dieselbe Ordnung gelten.",
+      "reason_de": "Trägt die Kernaussage (Kriterium 1): der Entscheid JHWHs auf die Frage der Unreinen.",
+      "keywords": [
+       "Im zweiten Monat, am vierzehnten Tag",
+       "Ein und dieselbe Ordnung"
+      ],
+      "mode": "law"
+     },
+     {
+      "reference": "NUM.9.15-NUM.9.23",
+      "text_de": "Mit der Wolke brechen die Israeliten auf, und mit ihr lagern sie, auf Befehl JHWHs.",
+      "reason_de": "Trägt die Kernaussage (Kriterium 1) und bereitet den Aufbruch in [[NUM.10.11]] vor.",
+      "keywords": [
+       "wenn sich die Wolke vom Zelt erhob",
+       "Auf Befehl JHWHs lagerten sie"
+      ]
+     }
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Passa – Passa im zweiten Monat – Wolke",
+       "range": "NUM.9.1-NUM.9.23",
+       "elements": [
+        {
+         "label": "Die Israeliten feiern es in der Wüste Sinai",
+         "ref": "NUM.9.1-NUM.9.5",
+         "role": "Passa"
+        },
+        {
+         "label": "für Unreine und Reisende; dieselbe Ordnung für Fremde",
+         "ref": "NUM.9.6-NUM.9.14",
+         "role": "Passa im zweiten Monat"
+        },
+        {
+         "label": "Mit ihr brechen die Israeliten auf und lagern sie",
+         "ref": "NUM.9.15-NUM.9.23",
+         "role": "Wolke"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "befehlen, Befehl",
+          "refs": [
+           "NUM.9.5",
+           "NUM.9.8",
+           "NUM.9.18",
+           "NUM.9.23"
+          ],
+          "role": "verbindet die drei Teile: Alles geschieht nach dem Wort JHWHs"
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
