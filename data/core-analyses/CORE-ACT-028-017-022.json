@@ -1,0 +1,181 @@
+{
+ "id": "CORE-ACT-028-017-022",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.28.17-ACT.28.22",
+ "target": "TU-ACT-028-017-022",
+ "core_de": "Paulus sagt den ersten Männern der Juden in Rom, er habe nichts gegen das Volk getan und trage seine Kette wegen der Hoffnung Israels; sie haben nichts Böses über ihn gehört und wollen wissen, was er denkt.",
+ "gist_de": "Paulus sagt den ersten Männern der Juden in Rom, er trage seine Kette wegen der Hoffnung Israels; sie wollen hören, was er denkt.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Rede des Paulus – Antwort der Zuhörer",
+    "range": "ACT.28.17-ACT.28.22",
+    "elements": [
+     {
+      "label": "Drei Tage nach der Ankunft ruft Paulus die ersten Männer der Juden zusammen",
+      "ref": "ACT.28.17",
+      "role": "Einladung"
+     },
+     {
+      "label": "Paulus erklärt, warum er als Gefangener hier ist",
+      "ref": "ACT.28.17-ACT.28.20",
+      "role": "Rede",
+      "child": "s2"
+     },
+     {
+      "label": "Sie haben weder Briefe über ihn aus Judäa bekommen noch etwas Böses gehört",
+      "ref": "ACT.28.21",
+      "role": "Antwort"
+     },
+     {
+      "label": "Sie möchten hören, was er denkt; von dieser Partei ist ihnen bekannt, dass ihr überall widersprochen wird",
+      "ref": "ACT.28.22",
+      "role": "Wunsch"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "die ersten Männer der Juden in Rom",
+       "ref": "ACT.28.17-ACT.28.20"
+      },
+      {
+       "who": "die ersten Männer der Juden in Rom",
+       "to": "FIG-PAULUS",
+       "ref": "ACT.28.21-ACT.28.22"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Hoffnung",
+       "refs": [
+        "ACT.23.6",
+        "ACT.24.15",
+        "ACT.26.6",
+        "ACT.26.7",
+        "ACT.28.20"
+       ],
+       "role": "verklammernd"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "argument",
+    "subtype": "nichts getan – ausgeliefert – verhört – berufen – Grund",
+    "range": "ACT.28.17-ACT.28.20",
+    "elements": [
+     {
+      "label": "Nichts gegen das Volk oder die Bräuche der Väter getan",
+      "ref": "ACT.28.17",
+      "role": "Aussage"
+     },
+     {
+      "label": "Trotzdem von Jerusalem aus in die Hände der Römer ausgeliefert",
+      "ref": "ACT.28.17",
+      "role": "Folge"
+     },
+     {
+      "label": "Die Römer wollten ihn freilassen, weil keine todeswürdige Schuld an ihm war",
+      "ref": "ACT.28.18",
+      "role": "Befund"
+     },
+     {
+      "label": "Weil die Juden widersprachen, musste er sich auf den Kaiser berufen, nicht um etwas gegen sein Volk vorzubringen",
+      "ref": "ACT.28.19",
+      "role": "Berufung"
+     },
+     {
+      "label": "Wegen der Hoffnung Israels trägt er diese Kette",
+      "ref": "ACT.28.20",
+      "role": "Grund"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "ACT.25.7-ACT.25.12",
+        "ACT.26.31-ACT.26.32"
+       ],
+       "kind": "Rückbezug",
+       "note": "Paulus fasst das Verfahren aus seiner Sicht zusammen."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ACT.28.19",
+       "note": "«Die Juden» sind hier die Ankläger aus Jerusalem, nicht alle Juden; auch die Zuhörer sind Juden."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.28.17-ACT.28.19",
+   "text_de": "Paulus hat nichts gegen das Volk oder die Bräuche der Väter getan; er musste sich auf den Kaiser berufen, will aber nichts gegen sein Volk vorbringen.",
+   "reason_de": "Erklärung, warum er als Gefangener in Rom ist (Kriterien 1 und 3).",
+   "keywords": [
+    "nichts gegen das Volk oder die Bräuche der Väter",
+    "mich auf den Kaiser zu berufen"
+   ]
+  },
+  {
+   "reference": "ACT.28.20",
+   "text_de": "Er trägt seine Kette wegen der Hoffnung Israels.",
+   "reason_de": "Tragende Aussage der Rede (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "wegen der Hoffnung Israels"
+   ]
+  },
+  {
+   "reference": "ACT.28.21-ACT.28.22",
+   "text_de": "Die Zuhörer haben nichts Böses über ihn gehört und möchten wissen, was er denkt.",
+   "reason_de": "Antwort, die zum nächsten Treffen führt (Kriterium 3).",
+   "keywords": [
+    "was du denkst",
+    "überall widersprochen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Was Paulus mit der Hoffnung Israels meint, sagt er hier nicht ([[ACT.28.20]]) – nicht ergänzt"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-ROLLE-KAISER"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.28.17-ACT.28.22",
+   "fingerprint": "f63db7ce95fc3eff"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "id": "CORE-ACT-025-013-022",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.25.13-ACT.25.22",
+ "target": "TU-ACT-025-013-022",
+ "core_de": "Festus legt König Agrippa die Sache des Paulus vor: Die Ankläger brachten keine Verbrechen vor, sondern Streitfragen über ihre Religion und über Jesus, der tot ist, von dem Paulus aber behauptet, er lebe; Agrippa will Paulus selbst hören.",
+ "gist_de": "Festus erzählt König Agrippa, es gehe um Streitfragen und um Jesus, von dem Paulus behauptet, er lebe; Agrippa will Paulus hören.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Bericht – Wunsch – Zusage",
+    "range": "ACT.25.13-ACT.25.22",
+    "elements": [
+     {
+      "label": "Festus legt dem König die Sache des Paulus vor, den Felix als Gefangenen zurückgelassen hat",
+      "ref": "ACT.25.13-ACT.25.21",
+      "role": "Bericht",
+      "child": "s2"
+     },
+     {
+      "label": "Agrippa: «Ich möchte den Menschen auch selbst hören»",
+      "ref": "ACT.25.22",
+      "role": "Wunsch"
+     },
+     {
+      "label": "Festus: «Morgen … wirst du ihn hören»",
+      "ref": "ACT.25.22",
+      "role": "Zusage"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Festus",
+       "to": "König Agrippa",
+       "ref": "ACT.25.14-ACT.25.21"
+      },
+      {
+       "who": "König Agrippa",
+       "to": "Festus",
+       "ref": "ACT.25.22"
+      },
+      {
+       "who": "Festus",
+       "to": "König Agrippa",
+       "ref": "ACT.25.22"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "sequence",
+    "subtype": "Festus erzählt den Verlauf",
+    "range": "ACT.25.15-ACT.25.21",
+    "elements": [
+     {
+      "label": "In Jerusalem fordern die Hohepriester und die Ältesten der Juden seine Verurteilung",
+      "ref": "ACT.25.15",
+      "role": "Forderung"
+     },
+     {
+      "label": "Antwort: Bei den Römern wird niemand als Gunst ausgeliefert, bevor er seinen Anklägern gegenübersteht und sich verteidigen kann",
+      "ref": "ACT.25.16",
+      "role": "Grundsatz"
+     },
+     {
+      "label": "Verhandlung am nächsten Tag; keine Anklage wegen Verbrechen, wie Festus sie vermutet hatte",
+      "ref": "ACT.25.17-ACT.25.18",
+      "role": "Verhandlung"
+     },
+     {
+      "label": "Vielmehr Streitfragen über ihre eigene Religion und über Jesus: tot ↔ Paulus behauptet, er lebe",
+      "ref": "ACT.25.19",
+      "role": "Streitpunkt"
+     },
+     {
+      "label": "Festus ist ratlos und fragt, ob Paulus sich in Jerusalem richten lassen wolle",
+      "ref": "ACT.25.20",
+      "role": "Frage"
+     },
+     {
+      "label": "Paulus legt Berufung ein und bleibt in Haft, bis Festus ihn zum Kaiser schickt",
+      "ref": "ACT.25.21",
+      "role": "Berufung"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "ACT.25.1-ACT.25.12",
+       "kind": "Parallelfassung",
+       "note": "Dort nennt der Erzähler als Grund für die Frage, dass Festus den Juden eine Gunst erweisen will ([[ACT.25.9]]); hier nennt Festus seine Ratlosigkeit ([[ACT.25.20]])."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.25.15-ACT.25.16",
+   "text_de": "Die Ankläger forderten eine Verurteilung; Festus antwortete, bei den Römern werde niemand als Gunst ausgeliefert, bevor er sich gegen seine Ankläger verteidigen könne.",
+   "reason_de": "Grundsatz, mit dem Festus sein Vorgehen begründet (Kriterium 2).",
+   "keywords": [
+    "forderten seine Verurteilung",
+    "einen Menschen als Gunst auszuliefern"
+   ]
+  },
+  {
+   "reference": "ACT.25.18-ACT.25.19",
+   "text_de": "Statt Verbrechen brachten sie Streitfragen vor, auch über einen gewissen Jesus, der tot ist, von dem Paulus aber behauptete, er lebe.",
+   "reason_de": "Tragende Aussage: worum es in der Sache geht (Kriterien 1 und 4).",
+   "keywords": [
+    "einige Streitfragen über ihre eigene Religion",
+    "einen gewissen Jesus, der tot ist"
+   ]
+  },
+  {
+   "reference": "ACT.25.20-ACT.25.22",
+   "text_de": "Festus war ratlos, Paulus verlangte die Entscheidung des Kaisers; Agrippa möchte ihn selbst hören.",
+   "reason_de": "Ausgang und Übergang zur Vorführung (Kriterium 3).",
+   "keywords": [
+    "Ich war aber ratlos",
+    "auch selbst hören"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass die Gäste Festus begrüssen und mehrere Tage bleiben ([[ACT.25.13]]–[[ACT.25.14]]) – Rahmen des Gesprächs",
+  "Wie Agrippa und Berenike zueinander stehen, sagt der Text nicht – nicht ergänzt"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-JESUS",
+  "FIG-GRUPPE-HOHEPRIESTER",
+  "FIG-GRUPPE-AELTESTE",
+  "FIG-ROLLE-KAISER"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.25.13-ACT.25.22",
+   "fingerprint": "a84a7c0d4b83d575"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
