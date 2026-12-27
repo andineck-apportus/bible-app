@@ -66,7 +66,11 @@
         "NUM.5.3",
         "NUM.5.13",
         "NUM.5.14",
-        "NUM.5.28"
+        "NUM.5.19",
+        "NUM.5.20",
+        "NUM.5.27",
+        "NUM.5.28",
+        "NUM.5.29"
        ],
        "role": "verbindet die erste und die dritte Rede"
       },
@@ -152,7 +156,7 @@
   }
  ],
  "omitted_de": [
-  "Abgaben an den Priester und der Widder der Sühne (5,8–10) – im Abschnitt",
+  "Der Fall ohne Löser mit dem Widder der Sühne und die Abgaben an den Priester (5,8–10) – im Abschnitt",
   "Die einzelnen Schritte des Priesters (5,16–26) – im Abschnitt"
  ],
  "persons": [
@@ -165,30 +169,39 @@
  "basis": [
   {
    "record": "CORE-NUM-005-001-004",
-   "fingerprint": "6e135892e8133ac4"
+   "fingerprint": "8b33eaab592ad610"
   },
   {
    "record": "CORE-NUM-005-005-010",
-   "fingerprint": "7eaaeca934cc2257"
+   "fingerprint": "79ce4b566da53f9e"
   },
   {
    "record": "CORE-NUM-005-011-015",
-   "fingerprint": "c16566ca757b7090"
+   "fingerprint": "3624ac52e7935924"
   },
   {
    "record": "CORE-NUM-005-016-028",
-   "fingerprint": "de5829762c94e878"
+   "fingerprint": "5bf8185c5ee22151"
   },
   {
    "record": "CORE-NUM-005-029-031",
    "fingerprint": "9d59cca765ff595e"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Nach dem eigenen Durchlesen gegen den Text nachgebessert, vor der Prüfung durch eine weitere Instanz.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-12-27",
+  "asserted_at": "2026-12-28",
   "first_asserted_at": "2026-12-27",
   "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle fünf Abschnitte in Struktur und Zusammenfassung, Kernaussage belegt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "leitwort «unrein»: 5,19, 5,20, 5,27 und 5,29 ergänzt.",
+   "omitted_de: Der Fall ohne Löser (5,8) war nicht als weggelassen genannt."
+  ]
  },
  "revision_log": [
   {
@@ -235,6 +248,107 @@
       ]
      }
     ]
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "omitted_de": [
+     "Abgaben an den Priester und der Widder der Sühne (5,8–10) – im Abschnitt",
+     "Die einzelnen Schritte des Priesters (5,16–26) – im Abschnitt"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "series",
+       "subtype": "drei Reden JHWHs an Mose",
+       "range": "NUM.5.1-NUM.5.31",
+       "elements": [
+        {
+         "label": "Unreine sollen das Lager verlassen",
+         "ref": "NUM.5.1-NUM.5.4",
+         "role": "Unreinheit"
+        },
+        {
+         "label": "bekennen, erstatten, ein Fünftel dazulegen",
+         "ref": "NUM.5.5-NUM.5.10",
+         "role": "Schuld"
+        },
+        {
+         "label": "Die Frau soll vor JHWH gestellt werden",
+         "ref": "NUM.5.11-NUM.5.31",
+         "role": "Verdacht der Untreue",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-MOSE",
+          "refs": [
+           "NUM.5.2-NUM.5.3",
+           "NUM.5.6-NUM.5.10",
+           "NUM.5.12-NUM.5.31"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "unrein",
+          "refs": [
+           "NUM.5.2",
+           "NUM.5.3",
+           "NUM.5.13",
+           "NUM.5.14",
+           "NUM.5.28"
+          ],
+          "role": "verbindet die erste und die dritte Rede"
+         },
+         {
+          "word": "Treuebruch",
+          "refs": [
+           "NUM.5.6",
+           "NUM.5.12",
+           "NUM.5.27"
+          ],
+          "role": "verbindet die zweite und die dritte Rede: Treuebruch gegen JHWH, gegen den Mann"
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "sequence",
+       "subtype": "Verdacht – Schwur – Weisung",
+       "range": "NUM.5.11-NUM.5.31",
+       "elements": [
+        {
+         "label": "Der eifersüchtige Mann soll seine Frau zum Priester bringen",
+         "ref": "NUM.5.11-NUM.5.15",
+         "role": "Verdacht"
+        },
+        {
+         "label": "unrein geworden → Fluch; rein → unversehrt",
+         "ref": "NUM.5.16-NUM.5.28",
+         "role": "Schwur und Wasser"
+        },
+        {
+         "label": "gilt für beide Fälle; der Mann frei von Schuld, jene Frau soll ihre Schuld tragen",
+         "ref": "NUM.5.29-NUM.5.31",
+         "role": "Weisung"
+        }
+       ],
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
    }
   }
  ]
