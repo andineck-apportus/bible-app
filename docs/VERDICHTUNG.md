@@ -116,6 +116,15 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
 - Kein vorangestelltes Partizip vor «haben»: «Gerecht gesprochen haben wir Frieden» liest sich als Vergangenheit; besser ein
   ganzer Satz («Da wir gerecht gesprochen sind, haben wir Frieden»).
 - Kein Fürwort und kein «das geschah», wenn dazwischen eine andere Person genannt ist; die Handelnden beim Namen nennen.
+- Fragen (aus Römer und 1. Korinther, 2026-12-28): Eine Frage, die den Abschnitt eröffnet und gleich beantwortet wird, bleibt eine Frage
+  mit Antwort («Sollen wir sündigen …? Auf keinen Fall»). Eine echte oder offen gelassene Frage heisst «Paulus fragt, ob …». Eine Frage,
+  deren Antwort der Text selbst voraussetzt («Wisst ihr nicht, dass …»), darf als Aussage stehen; auf Kapitelebene ist das die Regel.
+- Anrede in Briefen: «ihr» wird zu den Empfängern («die Glaubenden in Rom», «die Gemeinde»); «wir» bleibt «wir», wo der Text offenlässt,
+  wer gemeint ist; «ich» wird zum Namen, ausser der Abschnitt lebt von der Ich-Form ([[ROM.7.7-ROM.7.25]]), dann steht «in der Ich-Form» dabei.
+- Der Lesetext gilt: Kernaussage und Zusammenfassung enthalten keinen Wortlaut einer nicht gewählten Lesart (gegen `lesarten[].to_text`
+  prüfen). Eine offene oder unvollständige Frage des Textes ([[ROM.9.22]]) bleibt auch in Kernaussage und Momenten eine Frage.
+- Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung. Grusslisten nennen im Abschnitt alle Namen in Gruppen,
+  im Kapitel nur die ersten.
 
 ## Umfang je Ebene
 

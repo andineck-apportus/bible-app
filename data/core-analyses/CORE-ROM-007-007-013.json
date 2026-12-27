@@ -1,0 +1,226 @@
+{
+ "id": "CORE-ROM-007-007-013",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.7.7-ROM.7.13",
+ "target": "TU-ROM-007-007-013",
+ "core_de": "Das Gesetz ist nicht Sünde, sondern heilig; die Sünde aber hat durch das gute Gebot die Begierde bewirkt und den Tod gebracht, damit sie als Sünde sichtbar wird.",
+ "gist_de": "Das Gesetz ist nicht Sünde, sondern heilig; die Sünde aber hat durch das gute Gebot den Tod gebracht.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "objection",
+    "subtype": "zwei Fragen und ihre Antworten",
+    "range": "ROM.7.7-ROM.7.13",
+    "elements": [
+     {
+      "label": "Ist das Gesetz Sünde?",
+      "ref": "ROM.7.7-ROM.7.12",
+      "role": "Frage 1",
+      "child": "s2"
+     },
+     {
+      "label": "Ist das Gute für mich zum Tod geworden?",
+      "ref": "ROM.7.13",
+      "role": "Frage 2",
+      "child": "s4"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "ein gedachtes Gegenüber",
+       "to": "FIG-PAULUS",
+       "note": "Die Fragen nehmen mögliche Einwände auf; der Text kennzeichnet nicht, wer spricht."
+      },
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE",
+       "note": "in der Ich-Form"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ROM.7.7-ROM.7.13",
+       "note": "Wer «ich» sagt, ist seit der alten Kirche umstritten: Paulus selbst, Adam, Israel vor und nach dem Sinai oder der Mensch überhaupt; verdichtet ist die Ich-Form."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Gebot",
+       "refs": [
+        "ROM.7.8",
+        "ROM.7.9",
+        "ROM.7.10",
+        "ROM.7.11",
+        "ROM.7.12",
+        "ROM.7.13"
+       ],
+       "role": "Werkzeug der Sünde und doch heilig, gerecht und gut"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "objection",
+    "range": "ROM.7.7-ROM.7.12",
+    "elements": [
+     {
+      "label": "Ist das Gesetz Sünde?",
+      "ref": "ROM.7.7",
+      "role": "Einwand"
+     },
+     {
+      "label": "Auf keinen Fall! Aber nur durch das Gesetz habe ich die Sünde erkannt; von der Begierde wüsste ich nichts ohne «Du sollst nicht begehren»",
+      "ref": "ROM.7.7",
+      "role": "Antwort"
+     },
+     {
+      "label": "was die Sünde durch das Gebot bewirkte",
+      "ref": "ROM.7.8-ROM.7.11",
+      "role": "Begründung",
+      "child": "s3"
+     },
+     {
+      "label": "Also ist das Gesetz heilig, und das Gebot ist heilig, gerecht und gut",
+      "ref": "ROM.7.12",
+      "role": "Folgerung"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "EXO.20.17",
+       "kind": "Zitat"
+      },
+      {
+       "ref": "DEU.5.21",
+       "kind": "Zitat"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "sequence",
+    "subtype": "vom Leben zum Tod",
+    "range": "ROM.7.8-ROM.7.11",
+    "elements": [
+     {
+      "label": "Ohne Gesetz ist die Sünde tot; ich lebte einst ohne Gesetz",
+      "ref": "ROM.7.8-ROM.7.9",
+      "role": "vorher"
+     },
+     {
+      "label": "Das Gebot kam: Die Sünde ergriff die Gelegenheit, bewirkte jede Art von Begierde und lebte auf",
+      "ref": "ROM.7.8-ROM.7.9",
+      "role": "das Gebot kommt"
+     },
+     {
+      "label": "Ich aber starb: Das Gebot, das zum Leben führen sollte, führte zum Tod",
+      "ref": "ROM.7.10",
+      "role": "Folge"
+     },
+     {
+      "label": "Denn die Sünde täuschte mich durch das Gebot und tötete mich dadurch",
+      "ref": "ROM.7.11",
+      "role": "Grund"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "objection",
+    "range": "ROM.7.13",
+    "elements": [
+     {
+      "label": "Ist also das Gute für mich zum Tod geworden?",
+      "ref": "ROM.7.13",
+      "role": "Einwand"
+     },
+     {
+      "label": "Auf keinen Fall! Die Sünde brachte mir durch das Gute den Tod; so sollte sie als Sünde sichtbar und durch das Gebot über alle Massen sündig werden",
+      "ref": "ROM.7.13",
+      "role": "Antwort und Zweck"
+     }
+    ],
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.7.7-ROM.7.8",
+   "text_de": "Ist das Gesetz Sünde? Auf keinen Fall: Nur durch das Gesetz habe ich die Sünde erkannt; die Sünde aber ergriff die Gelegenheit und bewirkte durch das Gebot jede Art von Begierde.",
+   "reason_de": "Anfang (Kriterium 3): Einwand und Antwort.",
+   "keywords": [
+    "Ist das Gesetz Sünde",
+    "nur durch das Gesetz erkannt",
+    "ergriff die Gelegenheit"
+   ]
+  },
+  {
+   "reference": "ROM.7.9-ROM.7.11",
+   "text_de": "Als das Gebot kam, lebte die Sünde auf, und ich starb: Das Gebot, das zum Leben führen sollte, führte zum Tod.",
+   "reason_de": "Umschlag vom Leben zum Tod, den der Text betont (Kriterium 2); Erkennungsmoment (Kriterium 4).",
+   "keywords": [
+    "lebte die Sünde auf",
+    "das zum Leben führen sollte, führte zum Tod",
+    "täuschte mich durch das Gebot"
+   ]
+  },
+  {
+   "reference": "ROM.7.12-ROM.7.13",
+   "text_de": "Das Gesetz ist heilig, das Gebot heilig, gerecht und gut; durch das Gute brachte mir die Sünde den Tod, damit sie als Sünde sichtbar wird.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); Ausgang (Kriterium 3).",
+   "keywords": [
+    "heilig, gerecht und gut",
+    "als Sünde sichtbar werden",
+    "durch das Gute den Tod brachte"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wer «ich» sagt (7,7–25) – umstritten; in der Struktur und im Entscheid beim Vers",
+  "Anklang an die Schlange im Garten Eden bei «täuschte mich» (7,11) – im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.7.7-ROM.7.13",
+   "fingerprint": "70b9dc44d5bfb4fc"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Beide Fragen mit Antwort, Ablauf vom Leben zum Tod (7,8–11) und Zweck (7,13) in der Richtung des Textes; wer «ich» sagt, ist offen gelassen. Keine Änderung nötig.",
+  "changes_de": []
+ }
+}
