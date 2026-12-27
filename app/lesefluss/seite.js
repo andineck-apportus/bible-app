@@ -70,7 +70,8 @@ const ohneKennung=t=>!t||!KRE.test(t)?t:t
   .replace(new RegExp('[,;]? ?'+KL,'g'),'').replace(/ +([.,;:)])/g,'$1').replace(/ {2,}/g,' ').trim();
 const rich=s=>esc(ohneKennung(String(s||''))).replace(/\[\[([0-9A-Z]{3}(?:\.[0-9A-Z.\-]+)?)\]\]/g,(m,r)=>`<a href="${refHref(r)}">${esc(refText(r))}</a>`);
 const plain=s=>ohneKennung(String(s||'')).replace(/\[\[([^\]]+)\]\]/g,(m,r)=>refText(r));
-const paras=s=>String(s||'').split(/\n{2,}/).filter(Boolean).map(p=>`<p>${rich(p)}</p>`).join('');
+// Absätze; Zeilen mit «– » werden eine Liste, darin Pfeile und Gegensätze Spalten
+const paras=s=>String(s||'').split(/\n{2,}/).filter(Boolean).map(p=>p.split(/\n(?=– )|(?<=(?:^|\n)– [^\n]*)\n(?!– )/).map(z=>z.startsWith('– ')?`<li>${gliedHtml(z.slice(2))}</li>`:`<p>${rich(z)}</p>`).join('').replace(/(?:<li>.*?<\/li>)+/gs,'<ul class="sz-l">$&</ul>')).join('');
 const satz=s=>{const t=plain(s),re=/[^\s.]{2}[.!?][»"”’)]*(?=\s+[«"A-ZÄÖÜ]|\s*$)/g;let m;   // erster ganzer Satz; nie mitten in einem Zitat
   while(m=re.exec(t)){const x=t.slice(0,m.index+m[0].length);if(x.split('«').length===x.split('»').length)return x;}return t;};
 
@@ -198,6 +199,23 @@ function einlesen(){const i=document.createElement('input');i.type='file';i.acce
   MARKS=[...MARKS.filter(k=>!ids.has(k.id)),...d.marken.map(({id,p,f,n,z})=>({id,f,n,z:+z||0,p:p.map(({r,a,b,q})=>({r,a,b,q}))}))];
   saveMarks();redraw([...new Set(MARKS.flatMap(k=>k.p.map(p=>p.r)))]);toast(`${d.marken.length} Markierungen eingelesen`);}catch(e){toast('Diese Datei passt nicht');}};i.click();}
 
+// ------------------------------------------------------------------ Strukturzeichen im Text: «→» (daraus folgt) und «↔» (dagegen) werden Spalten, nicht Fliesstext
+// Zeichen in Klammern und Anführungen gehören zum Wortlaut und trennen nicht.
+function teile(t,trenn){const out=[];let tief=0,a=0;for(let i=0;i<t.length;i++){const c=t[i];if('«‹(['.includes(c))tief++;else if('»›)]'.includes(c))tief=Math.max(0,tief-1);else if(!tief&&t.startsWith(trenn,i)){out.push(t.slice(a,i).trim());a=i+trenn.length;i=a-1;}}out.push(t.slice(a).trim());return out;}
+const GZ=/ (→|↔) /;
+function glied(t){   // → {kopf, zeilen:[{z,s:[…]}]} oder null, wenn nichts zu gliedern ist
+  t=String(t||'').trim();const hat=x=>teile(x,' → ').length>1||teile(x,' ↔ ').length>1;if(!GZ.test(t)||!hat(t))return null;
+  let kopf='';const v=teile(t.slice(0,t.search(GZ)),': ');if(v.length>1&&v[0].length<=44&&!/^«/.test(t.slice(v[0].length+2))&&!hat(v[0])){kopf=v[0];t=t.slice(kopf.length+2).trim();}
+  const zeile=x=>{const g=teile(x,' ↔ ');if(g.length>1)return g.every(y=>teile(y,' → ').length===2)?g.map(y=>({z:'→',s:teile(y,' → ')})):[{z:'↔',s:g}];return [{z:'→',s:teile(x,' → ')}];};
+  for(const tr of ['; ',', ']){const S=teile(t,tr);if(S.length>1&&S.every(hat))return {kopf,zeilen:S.flatMap(zeile)};}   // mehrere Paare: je eine Zeile
+  return {kopf,zeilen:zeile(t)};}
+const GI={'→':'daraus folgt','↔':'dagegen'},gzeichen=z=>`<i class="sz-i" role="img" aria-label="${GI[z]}">${I(z==='→'?'<path d="M5 12h13M13 7l5 5-5 5"/>':'<path d="M5 12h14M9 8l-4 4 4 4M15 8l4 4-4 4"/>')}</i>`;
+const gzeile=({z,s})=>s.length===2?`<span class="sz-p ${z==='→'?'':'sz-gg'}"><span>${rich(s[0])}</span>${gzeichen(z)}<span>${rich(s[1])}</span></span>`:`<span class="sz-k">${s.map((x,i)=>`<span>${i?gzeichen(z):''}<span>${rich(x)}</span></span>`).join('')}</span>`;
+const gliedHtml=(t,g=glied(t))=>/^→ /.test(t)&&!g?`<span class="sz"><span class="sz-k ab"><span>${gzeichen('→')}<span>${rich(t.slice(2))}</span></span></span></span>`:g?`<span class="sz">${g.kopf?`<span class="sz-v">${rich(g.kopf)}</span>`:''}${g.zeilen.map(gzeile).join('')}</span>`:rich(t);
+// Überschrift über den Spalten: «A: wer → Verheissung (Rahmen)» steht als wer | Verheissung über den Teilen, der Rest davor
+function rolleHtml(role,label){const m=/^(.*?)(?: \(([^()]*)\))?$/.exec(role),r=glied(m[1]),l=glied(label);if(!r||!l||r.zeilen.length>1||l.zeilen.some(x=>x.s.length!==2||x.z!==r.zeilen[0].z)||r.zeilen[0].s.length!==2)return '';
+  const vor=[r.kopf==='Paar'?'':r.kopf,m[2]].filter(Boolean).join(' · '),s=r.zeilen[0].s;return `${vor?`<b class="mk-r">${esc(vor)}</b>`:''}<span class="sz-p sz-h${r.zeilen[0].z==='→'?'':' sz-gg'}"><b>${esc(s[0])}</b><i></i><b>${esc(s[1])}</b></span>`;}
+
 // ------------------------------------------------------------------ Merkbild: Aufbau des Abschnitts (Kernanalyse), Formen wie in «Eintauchen»
 const MK_FORM={scenes:'seq',map:'seq',circle:'seq',timeline:'time',arrows:'flow',columns:'cols',balance:'cols',switch:'cols',mirror:'cols',levels:'bands',stairs:'stairs',grid:'grid',tree:'chain',dialogue:'talk',outline:'frame',rings:'frame',lanes:'lanes'};
 const MK_KEY=/^(Wende|Pointe|Spitze|Mitte|Zentrum|Tiefpunkt|Scharnier)\b/,mkPrime=x=>/^[A-Z]'/.test(x[0]||''),mkBase=x=>(/^([A-Z])'?(?:\s|$|\()/.exec(x[0]||'')||[])[1]||'';
@@ -207,7 +225,7 @@ function mkUnit(M,id,depth){
   const lanes=form==='lanes'?[...new Set(E.map(e=>e[0]).filter(x=>/^Strang\b/.test(x)))]:[];if(form==='lanes'&&(lanes.length<2||lanes.length>3))form='seq';
   const roles=new Set(Object.values(M.u).flatMap(x=>x.e.map(e=>e[0]))),who=form==='talk'?E.map(e=>{const w=(/^([^:«»]{2,28}):\s+(?=«)/.exec(e[1])||[])[1]||'';return /\d/.test(w)||roles.has(w)||roles.has(w.split(' ')[0])?'':w;}):[],voices=[...new Set(who.filter(Boolean))];
   const node=(i,cls='',style='')=>{const [role,label,ref,child]=E[i],sp=mkRef(ref),kid=child&&M.u[child]&&depth<3?M.u[child]:null,rep=i>0&&E[i-1][0]===role&&['grid','chain','lanes'].includes(form);
-    return `<div class="mk-n${cls}${MK_KEY.test(role)?' key':''}"${style?` style="${style}"`:''}>`+(role&&!rep&&!label.startsWith(role+':')?`<b class="mk-r${/^\d+$/.test(role)?' num':''}">${esc(role)}</b>`:'')+`<span class="mk-l">${rich(label)}</span>`+
+    return `<div class="mk-n${cls}${MK_KEY.test(role)?' key':''}"${style?` style="${style}"`:''}>`+(role&&!rep&&!label.startsWith(role+':')?rolleHtml(role,label)||`<b class="mk-r${/^\d+$/.test(role)?' num':''}">${esc(role)}</b>`:'')+`<span class="mk-l">${gliedHtml(label)}</span>`+
       (sp?`<a class="mk-ref" href="${refHref(sp.ref)}" data-zeig="${sp.ref}">${esc(sp.label)}</a>`:'')+(kid?`<details class="mk-c"><summary>${kid.e.length} Teile</summary>${mkUnit(M,child,depth+1)}</details>`:'')+'</div>';};
   let body;
   if(form==='frame'){const ring=(lo,hi)=>{let out='';for(let i=lo;i<=hi;i++){const x=mkBase(E[i]);let j=-1;if(x&&!mkPrime(E[i]))for(let k=hi;k>i;k--)if(mkBase(E[k])===x&&mkPrime(E[k])){j=k;break;}
@@ -504,7 +522,7 @@ function drawAa(){const s=(k,l,u='')=>`<label><span>${l}${u?`<small>${u}</small>
     z('Lesetext',ein('spr',SPRACHEN))+(SET.spr==='gsw'?'<p class="leise">Eigene Übersetzung aus dem Urtext, noch nicht von Muttersprachigen geprüft. Karte, Menschen und Zeit sind hochdeutsch. <a href="#/arbeit/MUNDART">So übersetzen wir Mundart</a></p>':'')+
     z('Hell oder dunkel',`<span class="seg">${seg('theme','','Auto')}${seg('theme','light','Hell')}${seg('theme','dark','Dunkel')}</span>`)+
     z('Schriftgrösse',`<span class="seg">${[[.88,'klein'],[1,'normal'],[1.15,'gross'],[1.35,'riesig']].map(([v,l],i)=>`<button data-fs="${v}" aria-pressed="${SET.fs===v}" aria-label="Schrift ${l}" style="font-size:${13+i*3}px">A</button>`).join('')}</span>`)+
-    z('Schriftart',`<span class="sas">${ein('sa',[['serif','Mit Serifen'],['sans','Ohne Serifen']])}</span>`)+
+    z('Schriftart',`<span class="sas">${ein('sa',[['serif','Mit Serifen'],['sans','Ohne Serifen'],['modern','Modern']])}</span>`)+
     auf('stifte','Meine Stifte','<p class="leise">Gib jeder Farbe deine eigene Bedeutung.</p><ul class="farben" data-stl></ul>')+
     auf('lesen','Beim Lesen',s('z','Verszahlen')+s('t','Zwischentitel')+s('zeilen','Jeder Vers auf eigener Zeile')+s('m','Meine Markierungen')+s('eb','Ebenen-Anzeige oben')+s('apps','Ideen für heute','Mögliche Anwendungen unter «Verstehen». Sie sind nicht Teil des Bibeltexts.'))+
     auf('vor','Vorlesen',canSay?wahl('de','Stimme')+z('Tempo',ein('tempo',[[.9,'Ruhig'],[1,'Normal'],[1.1,'Zügig']]))+z('Gottesname',ein('gott',[['Jahwe','Jahwe'],['Adonai','Adonai']]),'Im Text steht JHWH'):'<p class="leise">Dieser Browser kann nicht vorlesen.</p>')+

@@ -102,7 +102,7 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 36. **Der Urtext nennt seine Quelle:** Ausgabe und, wo erfasst, die Handschriften, die den Vers haben, und die, in denen er fehlt. Wo nichts
     erfasst ist, steht das da.
 37. **Einstellungen** stehen hinter dem Zahnrad und enthalten nur Persönliches: Lesetext (Hochdeutsch, Züritüütsch), hell oder dunkel,
-    Schriftgrösse, Schriftart (mit oder ohne Serifen; der Urtext bleibt in Literata), Stifte, Beim Lesen, Vorlesen, Urtext anhören. Unten
+    Schriftgrösse, Schriftart (mit Serifen, ohne Serifen, modern in Figtree; der Urtext bleibt in Literata), Stifte, Beim Lesen, Vorlesen, Urtext anhören. Unten
     führen Knöpfe zu «So arbeiten wir» und «Quellen und Rechte».
 38. **Jede Übersetzung verweist auf ihre Arbeitsweise.** «So arbeiten wir» (`#/arbeit`) zeigt jeden Ablauf mit allen Fassungen und die Quellen.
     Inhalte nennen die Fassung, nach der sie entstanden sind; Entwürfe sind als Entwurf gekennzeichnet.
@@ -128,9 +128,16 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     Könige mit der Dauer aus den Königsbüchern. Auf der Karte stehen nur Orte, die in den Büchern dieser Zeit vorkommen. Der Name eines
     Gebiets hat Vorrang vor einem Zeichen. Der Bau prüft, dass die genannte Stelle den Ort nennt.
 50. **Durch die Zeit** (`#/orte/bau/<jerusalem|tempel|jericho>[/<nr>]`, `app/lesefluss/welt/bauzeit.txt`): ein schematischer Plan je Zeit.
-    Voll = gesichert genug zum Zeichnen, gestrichelt = Lage oder Mass ungewiss, rot gepunktet = zerstört. Was umstritten ist, steht darunter.
+    Voll = gesichert genug zum Zeichnen, gestrichelt = Lage oder Mass ungewiss, grau gepunktet, der Name durchgestrichen = zerstört. Was umstritten ist, steht darunter.
 51. **Sprachen stehen an einer Stelle** (`SPRACHEN` in `seite.js`). Kommt eine Sprache oder ein Dialekt dazu, stimmen Einstellungen und
     Startseite von selbst. Die Startseite sagt auch, dass man Eigenes frei in Apps und Projekten verwenden darf.
+52. **Kartenfarben:** nur Grau und Blau, hell und dunkel. Blau sind Israel und seine Teile, Wasser (blasser) und alles, was gewählt ist
+    oder unter der Maus liegt; Grau sind Land und Nachbarvölker. Die Art eines Ortes sagt sein Zeichen, nicht eine Farbe. Unter der Maus
+    hellt sich immer das ganze Land oder Gebiet auf, auch über seinem Namen.
+53. **Strukturzeichen werden Spalten:** «→» (daraus folgt) und «↔» (dagegen) stehen in den Daten im Text, in der App nie im Fliesstext.
+    Zwei Glieder: links | Zeichen | rechts, in allen Boxen gleich breit; mehrere Paare je eine Zeile; drei und mehr Glieder
+    untereinander. Eine Rolle wie «wer → Verheissung» steht als Überschrift über den Spalten. Zeilen mit «– » werden eine Liste. Zeichen in
+    Klammern und Zitaten bleiben stehen. Es geht kein Wort verloren (Prüfung über alle Bücher).
 
 ## Inhalte zu Menschen, Orten und Zeit
 

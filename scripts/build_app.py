@@ -120,7 +120,7 @@ for marke, inhalt in (("/*__STIL__*/", (QUELLE / "stil.css").read_text(encoding=
 (ZIEL / "index.html").write_text(seite, encoding="utf-8")
 # frühere Adresse der Probe: Links und gemerkte Seiten führen weiter
 (ZIEL / "lesen.html").write_text('<!doctype html><meta charset="utf-8"><title>Atmo Bible</title><script>location.replace("./"+location.hash)</script><a href="./">Atmo Bible</a>\n', encoding="utf-8")
-shutil.copytree(QUELLE / "fonts", ZIEL / "fonts", dirs_exist_ok=True)   # Literata, SIL OFL 1.1
+shutil.copytree(QUELLE / "fonts", ZIEL / "fonts", dirs_exist_ok=True)   # Literata und Figtree, SIL OFL 1.1
 KURZ = "".join(f"/{x}\n  Cache-Control: no-cache\n" for x in ("", "index.html", "lesen.html"))
 LANG = "".join(f"/{x}/*\n  Cache-Control: public, max-age=31536000, immutable\n" for x in ("b", "l", "n", "w", "z"))
 (ZIEL / "_headers").write_text("# Cloudflare Pages: Cache und Sicherheit (erzeugt von scripts/build_app.py)\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n" + KURZ + LANG, encoding="utf-8")

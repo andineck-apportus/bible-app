@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.3 — 2026-12-27 — Karte in Grau und Blau, Schriftart «Modern», Spalten statt Pfeile
+
+- Karte und Pläne neu in Graustufen und Blau, hell und dunkel; unter der Maus hellt sich das ganze Land oder Gebiet auf.
+- Dritte Schriftart «Modern» (Figtree, SIL OFL 1.1).
+- Aufbau und Zusammenfassungen: «→» und «↔» stehen als linke und rechte Spalte statt im Fliesstext.
+
 ## v1.2 — 2026-12-27 — Durch die Zeit, Frauen, wichtige Orte und Könige
 
 - Jerusalem, Tempel und Jericho durch die Zeit, mit schematischem Plan je Zeit (Entwurf, fachlich nicht geprüft).
