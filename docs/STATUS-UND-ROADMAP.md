@@ -1,11 +1,11 @@
 # Status und nächste Schritte · 2026-12-28
 
 **Seit 2026-12-26 ist «Lesefluss» die App** ([LESEFLUSS.md](LESEFLUSS.md)); eigene Bilder und frühere App sind [archiviert](../archive/bilder-2026-12/README.md).
-Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 53 Bücher; fachliche und muttersprachliche Prüfung; ob englische
+Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 52 Bücher; fachliche und muttersprachliche Prüfung; ob englische
 Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu Bildern und zu `app/bible/` beschreiben den früheren Stand.
 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
-Übersetzt sind 6266 von 31 102 Versen in Hochdeutsch und Züritüütsch: dreizehn ganze Bücher (5492 Verse, 392 Abschnitte), zuletzt 4. Mose (v1.25), und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
+Übersetzt sind 7125 von 31 102 Versen in Hochdeutsch und Züritüütsch: vierzehn ganze Bücher (6351 Verse, 508 Abschnitte; neu 3. Mose, v1.25, und 4. Mose, v1.26) und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
 
 **Bereit:** Urtext und Grammatik für alle 66 Bücher (v1.16); Lesarten für alle 66 Bücher (v1.17, v1.18); Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
 
@@ -27,7 +27,13 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
 - **Menschen und Orte:** In `data/figures/` fehlen unter anderem Eva, Set, Rebekka, Esau, Laban, Ismael, Abimelech, die Arche, Babel, Sichem, Haran, Sodom, Gerar, Beer-Seba und Mamre.
 
-**4. Mose ist übersetzt (v1.25):** Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+**3. Mose ist ganz übersetzt (v1.25)** und steht in der App: Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+- **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
+- **Fachlich zu klären,** im Entscheid beim Vers vermerkt: die Tiernamen in Kapitel 11, die Hautkrankheiten in 13–14, «Moloch» ([[LEV.18.21]]), ab welchem Sabbat gezählt wird ([[LEV.23.11]]), das Nachholen der Sabbate ([[LEV.26.34]]) und weitere Stellen.
+- **Eine Wiedergabe festlegen** für פָּדָה: 3. Mose hat «loskaufen», 2. und 4. Mose sehen «auslösen» vor.
+- **Mundart:** In [[GEN.22.14]] steht «Berg» statt «Bärg»; ist das angeglichen, kann `scripts/mundart.py` die Form prüfen.
+
+**4. Mose ist übersetzt (v1.26):** Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund zu den Kapiteln, Deutungen, Weiterdenken) als eigener Auftrag.
 - **Menschen und Orte:** In `data/figures/` fehlen unter anderem Eleasar, Itamar, die Leviten, Mirjam, Hobab, Eldad, Medad, Sihon, Og, die Töchter Zelofhads und das Zelt der Begegnung. In `scripts/lesefluss_welt.py` fehlt 4. Mose noch in `AT_NAMEN`; darum zeigt die App bei seinen Versen keine Menschen an.
 

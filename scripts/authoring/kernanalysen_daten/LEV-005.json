@@ -1,0 +1,618 @@
+[
+ {
+  "suffix": "LEV-005-001-006",
+  "level": "section",
+  "target": "TU-LEV-005-001-006",
+  "reference": "LEV.5.1-LEV.5.6",
+  "core_de": "Wer als Zeuge schweigt, etwas Unreines berührt oder unbedacht schwört und dadurch schuldig wird, soll bekennen, womit er gesündigt hat, und ein weibliches Schaf oder eine weibliche Ziege als Sündopfer bringen; der Priester schafft für ihn Sühne.",
+  "gist_de": "Wer als Zeuge schweigt, Unreines berührt oder unbedacht schwört, soll es bekennen und ein Schaf oder eine Ziege als Sündopfer bringen.",
+  "gsw": {
+   "gist_de": "Wär als Züüge schwiigt, Unreins aarüert oder unüberleit schwört, söll s bekänne und es Schaf oder e Geiss als Sündopfer bringe."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "LEV.5.1-LEV.5.4",
+    "text_de": "Vier Fälle: Ein Zeuge hört den öffentlichen Fluch und meldet nicht, was er weiss; jemand berührt den Kadaver eines unreinen Tieres; jemand berührt die Unreinheit eines Menschen; jemand schwört unbedacht. Dreimal bleibt es ihm zuerst verborgen.",
+    "reason_de": "Die Bedingung mit allen Fällen (Kriterium 1).",
+    "keywords": [
+     "selbst Zeuge ist",
+     "irgendetwas Unreines berührt",
+     "die Unreinheit eines Menschen",
+     "unbedacht mit den Lippen ausspricht"
+    ]
+   },
+   {
+    "reference": "LEV.5.5",
+    "text_de": "Wer in einem dieser Fälle schuldig wird, soll bekennen, womit er gesündigt hat.",
+    "reason_de": "Hier kommt vor dem Opfer das Bekenntnis dazu (Kriterien 1 und 2).",
+    "keywords": [
+     "soll er bekennen, womit er gesündigt hat"
+    ]
+   },
+   {
+    "reference": "LEV.5.6",
+    "text_de": "Als Wiedergutmachung für JHWH soll er ein weibliches Schaf oder eine Ziege als Sündopfer bringen; so schafft der Priester für ihn Sühne.",
+    "reason_de": "Ausgang (Kriterium 3).",
+    "keywords": [
+     "ein Schaf oder eine Ziege",
+     "schafft der Priester für ihn Sühne"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Arten der Kadaver und des Schwurs im Einzelnen (5,2.4) – in structure"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "condition",
+     "subtype": "vier Fälle → bekennen → Sündopfer → Sühne",
+     "range": "LEV.5.1-LEV.5.6",
+     "elements": [
+      {
+       "label": "einer von vier Fällen",
+       "ref": "LEV.5.1-LEV.5.4",
+       "role": "Wenn",
+       "child": "s2"
+      },
+      {
+       "label": "er soll bekennen, womit er gesündigt hat",
+       "ref": "LEV.5.5",
+       "role": "Dann"
+      },
+      {
+       "label": "ein weibliches Tier vom Kleinvieh als Sündopfer bringen: ein Schaf oder eine Ziege",
+       "ref": "LEV.5.6",
+       "role": "Dann"
+      },
+      {
+       "label": "der Priester schafft für ihn Sühne wegen seiner Sünde",
+       "ref": "LEV.5.6",
+       "role": "Zusage"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-GRUPPE-ISRAEL (durch Mose)",
+        "refs": [
+         "LEV.5.1-LEV.5.6"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Bedingung, Vorschrift und Zusage",
+        "ref": "LEV.5.1-LEV.5.6"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "So schafft der Priester für ihn Sühne",
+        "refs": [
+         "LEV.5.6",
+         "LEV.5.10",
+         "LEV.5.13",
+         "LEV.5.18"
+        ],
+        "role": "gliedernd: Abschluss der Fälle"
+       }
+      ],
+      "pattern_break": [
+       {
+        "ref": "LEV.5.1",
+        "note": "Im ersten Fall fehlt «es bleibt ihm verborgen»: Der Zeuge weiss, was er verschweigt; und von den vier Fällen heisst es nur hier «dann trägt er seine Schuld»."
+       },
+       {
+        "ref": "LEV.5.6",
+        "note": "Anders als in 5,10 und 5,13 steht hier nur «Sühne», nicht «es wird ihm vergeben»."
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "series",
+     "subtype": "vier Fälle",
+     "range": "LEV.5.1-LEV.5.4",
+     "elements": [
+      {
+       "label": "hört einen öffentlichen Fluch, hat etwas gesehen oder weiss davon, meldet es aber nicht → trägt seine Schuld",
+       "ref": "LEV.5.1",
+       "role": "Zeuge"
+      },
+      {
+       "label": "berührt einen Kadaver: wildes Tier, Vieh oder Kleingetier; es bleibt ihm verborgen → schuldig",
+       "ref": "LEV.5.2",
+       "role": "Unreines Tier"
+      },
+      {
+       "label": "berührt sie; es bleibt ihm verborgen, dann erfährt er es → schuldig",
+       "ref": "LEV.5.3",
+       "role": "Unreinheit eines Menschen"
+      },
+      {
+       "label": "schwört unbedacht, Böses oder Gutes zu tun; es bleibt ihm verborgen, dann erfährt er es → schuldig",
+       "ref": "LEV.5.4",
+       "role": "Schwur"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Vier Fälle, Bekenntnis und Sündopfer in der Reihenfolge des Texts; dass 5,6 nur Sühne nennt, ist beachtet. Zusammenfassung ohne Befund.",
+   "changes_de": [
+    "pattern_break: «dann trägt er seine Schuld» steht auch in 5,17; die Aussage gilt nur für die vier Fälle in 5,1–4."
+   ]
+  }
+ },
+ {
+  "suffix": "LEV-005-007-013",
+  "level": "section",
+  "target": "TU-LEV-005-007-013",
+  "reference": "LEV.5.7-LEV.5.13",
+  "core_de": "Wer sich kein Schaf leisten kann, soll zwei Tauben bringen, und wer sich auch diese nicht leisten kann, ein Zehntel Efa Feinmehl; auch so schafft der Priester für ihn Sühne, und es wird ihm vergeben.",
+  "gist_de": "Wer sich kein Schaf leisten kann, soll zwei Tauben bringen oder, wenn auch das zu viel ist, Feinmehl; auch so wird ihm vergeben.",
+  "gsw": {
+   "gist_de": "Wär sich keis Schaf leischte cha, söll zwei Tuube bringe oder, wänn au das z vil isch, Fiimehl; au so wird ihm vergää."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "LEV.5.7-LEV.5.10",
+    "text_de": "Wer sich kein Schaf leisten kann, soll zwei Turteltauben oder zwei junge Tauben bringen, eine als Sündopfer und eine als Brandopfer; der Priester schafft für ihn Sühne, und es wird ihm vergeben.",
+    "reason_de": "Zweite Stufe nach dem Schaf (Kriterium 1).",
+    "keywords": [
+     "kein Schaf leisten kann",
+     "eine als Sündopfer und eine als Brandopfer",
+     "es wird ihm vergeben"
+    ]
+   },
+   {
+    "reference": "LEV.5.11-LEV.5.13",
+    "text_de": "Wer sich auch die Tauben nicht leisten kann, soll ein Zehntel Efa Feinmehl bringen, ohne Öl und Weihrauch; eine Handvoll soll in Rauch aufgehen, der Priester schafft Sühne, und es wird ihm vergeben. Der Rest gehört dem Priester.",
+    "reason_de": "Letzte Stufe mit derselben Zusage (Kriterien 1 und 3).",
+    "keywords": [
+     "ein Zehntel Efa Feinmehl",
+     "kein Öl",
+     "es wird ihm vergeben"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Wie der Priester die Taube darbringt (5,8–9) – in structure"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "climax",
+     "subtype": "Staffel nach Vermögen, gleiche Zusage",
+     "range": "LEV.5.7-LEV.5.13",
+     "elements": [
+      {
+       "label": "zwei Turteltauben oder zwei junge Tauben, eine als Sündopfer, eine als Brandopfer",
+       "ref": "LEV.5.7",
+       "role": "Kein Schaf möglich"
+      },
+      {
+       "label": "erste Taube: Kopf am Genick abkneifen, nicht abtrennen; Blut an die Wand und an den Sockel des Altars; zweite nach der Vorschrift als Brandopfer → «es wird ihm vergeben»",
+       "ref": "LEV.5.8-LEV.5.10",
+       "role": "Darbringung"
+      },
+      {
+       "label": "ein Zehntel Efa Feinmehl als Sündopfer, ohne Öl und ohne Weihrauch",
+       "ref": "LEV.5.11",
+       "role": "Auch keine Tauben möglich"
+      },
+      {
+       "label": "eine Handvoll als Gedenkanteil in Rauch → «es wird ihm vergeben»; das Übrige gehört dem Priester",
+       "ref": "LEV.5.12-LEV.5.13",
+       "role": "Darbringung"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-GRUPPE-ISRAEL (durch Mose)",
+        "refs": [
+         "LEV.5.7-LEV.5.13"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Bedingung, Vorschrift und Zusage",
+        "ref": "LEV.5.7-LEV.5.13"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "So schafft der Priester für ihn Sühne",
+        "refs": [
+         "LEV.5.6",
+         "LEV.5.10",
+         "LEV.5.13",
+         "LEV.5.18"
+        ],
+        "role": "gliedernd: Abschluss der Fälle"
+       }
+      ],
+      "numbers": [
+       {
+        "ref": "LEV.5.11",
+        "note": "ein Zehntel Efa"
+       }
+      ],
+      "pattern_break": [
+       {
+        "ref": "LEV.5.11",
+        "note": "Ein Sündopfer ohne Blut; Öl und Weihrauch, die zum Speiseopfer gehören ([[LEV.2.1]]), sind ausdrücklich ausgeschlossen: «denn es ist ein Sündopfer»."
+       }
+      ]
+     },
+     "visual": "stairs",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Abstufung nach Vermögen und Zusage der Vergebung in beiden Fällen belegt. Zusammenfassung ohne Befund.",
+   "changes_de": [
+    "Kernaussage (gist_de, Hochdeutsch und Züritüütsch): Vorschriften standen als Tatsache da; jetzt mit «soll»; «genauso» gestrichen, weil 5,6 nur die Sühne nennt.",
+    "Moment 5,11–13: Vorschriften standen als Tatsache da; jetzt mit «soll»."
+   ]
+  }
+ },
+ {
+  "suffix": "LEV-005-014-019",
+  "level": "section",
+  "target": "TU-LEV-005-014-019",
+  "reference": "LEV.5.14-LEV.5.19",
+  "core_de": "Wer aus Versehen an den heiligen Gaben für JHWH sündigt, soll einen Widder als Schuldopfer bringen und das Genommene mit einem Fünftel dazu ersetzen; auch wer ein Gebot übertritt, ohne es zu wissen, wird schuldig und soll einen Widder bringen, und es wird ihm vergeben.",
+  "gist_de": "Wer sich aus Versehen an JHWHs heiligen Gaben vergreift, soll das Genommene ersetzen, ein Fünftel dazulegen und einen Widder als Schuldopfer bringen. Auch wer nichts davon weiss, wird schuldig.",
+  "gsw": {
+   "gist_de": "Wär us Versehe vo de heilige Gabe für JHWH nimmt, söll s ersetze, es Föiftel dezue lege und en Widder als Schuldopfer bringe. Au wär nüüt devo weiss, wird schuldig."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "LEV.5.14-LEV.5.16",
+    "text_de": "JHWH redet zu Mose: Wer aus Versehen an den heiligen Gaben für JHWH sündigt, soll einen Widder ohne Fehler als Schuldopfer bringen, das Genommene ersetzen und ein Fünftel davon dazulegen; der Priester schafft für ihn Sühne, und es wird ihm vergeben.",
+    "reason_de": "Erster Fall des Schuldopfers mit Ersatz (Kriterien 1 und 3).",
+    "keywords": [
+     "an den heiligen Gaben für JHWH sündigt",
+     "einen Widder ohne Fehler",
+     "ein Fünftel davon dazulegen",
+     "es wird ihm vergeben"
+    ]
+   },
+   {
+    "reference": "LEV.5.17-LEV.5.19",
+    "text_de": "Auch wer gegen ein Gebot JHWHs sündigt und es nicht weiss, wird schuldig; er soll einen Widder als Schuldopfer bringen, und es wird ihm vergeben. Er ist ganz gewiss schuldig geworden vor JHWH.",
+    "reason_de": "Zweiter Fall und Schluss: Unwissen hebt die Schuld nicht auf (Kriterien 1 und 2).",
+    "keywords": [
+     "er es nicht weiss",
+     "ohne es zu wissen",
+     "ganz gewiss schuldig geworden vor JHWH"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Schätzung in Silberschekeln nach dem Schekel des Heiligtums (5,15) – Ausführung, in structure"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-MOSE"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "condition",
+     "subtype": "zwei Fälle, ein Widder, gleiche Zusage",
+     "range": "LEV.5.14-LEV.5.19",
+     "elements": [
+      {
+       "label": "Treuebruch: aus Versehen an den heiligen Gaben für JHWH gesündigt",
+       "ref": "LEV.5.15",
+       "role": "Fall 1"
+      },
+      {
+       "label": "Widder ohne Fehler nach Schätzung, nach dem Schekel des Heiligtums; das Genommene ersetzen und ein Fünftel dazu, an den Priester → «es wird ihm vergeben»",
+       "ref": "LEV.5.15-LEV.5.16",
+       "role": "Folge 1"
+      },
+      {
+       "label": "gegen ein Gebot JHWHs gesündigt, ohne es zu wissen → schuldig, trägt seine Schuld",
+       "ref": "LEV.5.17",
+       "role": "Fall 2"
+      },
+      {
+       "label": "Widder ohne Fehler nach Schätzung als Schuldopfer → «es wird ihm vergeben»",
+       "ref": "LEV.5.18",
+       "role": "Folge 2"
+      },
+      {
+       "label": "«Er ist ganz gewiss schuldig geworden vor JHWH.»",
+       "ref": "LEV.5.19",
+       "role": "Schluss"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "Erzähler",
+        "to": "Leser",
+        "refs": [
+         "LEV.5.14"
+        ]
+       },
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-MOSE",
+        "refs": [
+         "LEV.5.15-LEV.5.19"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Bedingung, Vorschrift und Zusage",
+        "ref": "LEV.5.15-LEV.5.19"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "So schafft der Priester für ihn Sühne",
+        "refs": [
+         "LEV.5.6",
+         "LEV.5.10",
+         "LEV.5.13",
+         "LEV.5.18"
+        ],
+        "role": "gliedernd: Abschluss der Fälle"
+       },
+       {
+        "word": "Und JHWH redete zu Mose",
+        "refs": [
+         "LEV.5.14"
+        ],
+        "role": "gliedernd: neue Rede"
+       }
+      ],
+      "numbers": [
+       {
+        "ref": "LEV.5.16",
+        "note": "ein Fünftel davon dazu"
+       }
+      ],
+      "pattern_break": [
+       {
+        "ref": "LEV.5.18",
+        "note": "Im zweiten Fall ist von Ersatz und Fünftel nicht die Rede."
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Ersatz mit dem Fünftel an den Priester, Widder und unwissentliche Schuld belegt.",
+   "changes_de": [
+    "Struktur und Zusammenfassung (Hochdeutsch und Züritüütsch): Dass Mose den Wert des Widders schätzt, war Deutung; 5,15 sagt nur «nach deiner Schätzung in Silberschekeln» (offen, siehe Entscheid beim Vers)."
+   ]
+  }
+ },
+ {
+  "suffix": "LEV-005",
+  "level": "chapter",
+  "target": "SUM-CH-LEV-005",
+  "reference": "LEV.5.1-LEV.5.19",
+  "children": [
+   "LEV-005-001-006",
+   "LEV-005-007-013",
+   "LEV-005-014-019"
+  ],
+  "core_de": "Wer in besonderen Fällen schuldig wird, soll bekennen und je nach Vermögen ein Schaf oder eine Ziege, zwei Tauben oder Feinmehl als Sündopfer bringen; wer sich an den heiligen Gaben für JHWH verfehlt oder unwissentlich sündigt, soll einen Widder als Schuldopfer bringen.",
+  "gist_de": "Wer schuldig wird, soll bekennen und ein Opfer bringen, das er sich leisten kann; wer JHWHs heilige Gaben antastet, muss sie auch ersetzen.",
+  "gsw": {
+   "gist_de": "Wär schuldig wird, söll bekänne und es Opfer bringe, won er sich leischte cha; wär vo de heilige Gabe für JHWH nimmt, mues si au ersetze."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "LEV.5.1-LEV.5.6",
+    "text_de": "Wer als Zeuge schweigt, Unreines berührt oder unbedacht schwört, soll bekennen und ein Schaf oder eine Ziege als Sündopfer bringen.",
+    "reason_de": "Die Fälle und die Grundregel (Kriterium 1).",
+    "keywords": [
+     "selbst Zeuge ist",
+     "soll er bekennen, womit er gesündigt hat",
+     "ein Schaf oder eine Ziege"
+    ]
+   },
+   {
+    "reference": "LEV.5.7-LEV.5.13",
+    "text_de": "Wer sich das nicht leisten kann, soll zwei Tauben oder ein Zehntel Efa Feinmehl bringen; es wird ihm vergeben.",
+    "reason_de": "Die Staffel nach Vermögen (Kriterien 1 und 2).",
+    "keywords": [
+     "kein Schaf leisten kann",
+     "ein Zehntel Efa Feinmehl",
+     "es wird ihm vergeben"
+    ]
+   },
+   {
+    "reference": "LEV.5.14-LEV.5.16",
+    "text_de": "Wer an den heiligen Gaben für JHWH sündigt, soll sie mit einem Fünftel dazu ersetzen und einen Widder als Schuldopfer bringen.",
+    "reason_de": "Neue Rede, neues Opfer: das Schuldopfer (Kriterien 1 und 3).",
+    "keywords": [
+     "einen Widder ohne Fehler",
+     "ein Fünftel davon dazulegen"
+    ]
+   },
+   {
+    "reference": "LEV.5.17-LEV.5.19",
+    "text_de": "Auch wer es nicht weiss, wird schuldig und soll einen Widder bringen; es wird ihm vergeben.",
+    "reason_de": "Schluss: Unwissen hebt die Schuld nicht auf (Kriterien 2 und 3).",
+    "keywords": [
+     "er es nicht weiss",
+     "ganz gewiss schuldig geworden vor JHWH"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Wie der Priester Tauben und Feinmehl darbringt (5,8–9.12) – im Abschnitt 5,7–13"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-MOSE",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "Sündopfer nach Vermögen, dann das Schuldopfer",
+     "range": "LEV.5.1-LEV.5.19",
+     "elements": [
+      {
+       "label": "schweigender Zeuge, Kadaver, Unreinheit eines Menschen, unbedachter Schwur → bekennen; Schaf oder Ziege als Sündopfer",
+       "ref": "LEV.5.1-LEV.5.6",
+       "role": "Vier Fälle"
+      },
+      {
+       "label": "kein Schaf möglich → zwei Tauben; auch das nicht → ein Zehntel Efa Feinmehl; es wird ihm vergeben",
+       "ref": "LEV.5.7-LEV.5.13",
+       "role": "Nach Vermögen"
+      },
+      {
+       "label": "ersetzen, ein Fünftel dazu, ein Widder → vergeben",
+       "ref": "LEV.5.14-LEV.5.16",
+       "role": "Schuldopfer: heilige Gaben"
+      },
+      {
+       "label": "trotzdem schuldig → ein Widder → vergeben",
+       "ref": "LEV.5.17-LEV.5.19",
+       "role": "Schuldopfer: ohne es zu wissen"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-GRUPPE-ISRAEL (durch Mose)",
+        "refs": [
+         "LEV.5.1-LEV.5.13"
+        ]
+       },
+       {
+        "who": "Erzähler",
+        "to": "Leser",
+        "refs": [
+         "LEV.5.14"
+        ]
+       },
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-MOSE",
+        "refs": [
+         "LEV.5.15-LEV.5.19"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Bedingung, Vorschrift und Zusage",
+        "ref": "LEV.5.1-LEV.5.19"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "So schafft der Priester für ihn Sühne",
+        "refs": [
+         "LEV.5.6",
+         "LEV.5.10",
+         "LEV.5.13",
+         "LEV.5.18"
+        ],
+        "role": "gliedernd: Abschluss der Fälle"
+       },
+       {
+        "word": "Und JHWH redete zu Mose",
+        "refs": [
+         "LEV.5.14"
+        ],
+        "role": "gliedernd: neue Rede, Wechsel vom Sündopfer zum Schuldopfer"
+       }
+      ],
+      "interpretation": [
+       {
+        "note": "Worin sich Sündopfer und Schuldopfer genau unterscheiden, sagt der Text nicht; beim Schuldopfer fallen Treuebruch, Schätzung und Ersatz auf."
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Alle Abschnitte vertreten; dass der Text den Unterschied von Sündopfer und Schuldopfer nicht erklärt, ist vermerkt. Zusammenfassung ohne Befund.",
+   "changes_de": [
+    "Moment 5,7–13: Vorschriften standen als Tatsache da; jetzt mit «soll»."
+   ]
+  }
+ }
+]
