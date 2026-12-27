@@ -326,8 +326,9 @@ function drawFlow(r){
   const nb=LESBAR[LESBAR.indexOf(r.b)+1];
   $('#main').innerHTML=`<article class="flow">${h}</section></article><div class="weiter"><a href="#/${r.b}"><b>${esc(B.de)}</b><span>Zur Übersicht des Buchs</span></a>${nb?`<a class="vor" href="${url.les(nb,1)}"><b>${esc(BOOK[nb].de)}</b><span>Weiterlesen</span></a>`:''}</div>`;FLOW=r.b;
 }
-let halt=0,sprung=null;   // sprung: angesteuerter Vers; er gilt als Lesestelle, bis man selbst scrollt (sonst rutscht sie bei jedem Hin und Her einen Vers zurück)
-function jump(c,v){const e=v>1?vEl(c,v):$(`.kap[data-c="${c}"]`);if(!e)return;halt=performance.now()+250;const y=e.getBoundingClientRect().top+scrollY-(v>1?innerHeight*.22:$('#bar').offsetHeight+8);scrollTo(0,c===1&&!(v>1)?0:Math.max(0,y));sprung=v>1?{r:`${cur.b}.${c}.${v}`,y:scrollY}:null;track(true);}
+let lastY=0,lastH=0,halt=0,sprung=null;   // sprung: angesteuerter Vers; er gilt als Lesestelle, bis man selbst scrollt (sonst rutscht sie bei jedem Hin und Her einen Vers zurück)
+function jump(c,v){const e=v>1?vEl(c,v):$(`.kap[data-c="${c}"]`);if(!e)return;halt=performance.now()+250;const y=e.getBoundingClientRect().top+scrollY-(v>1?innerHeight*.22:$('#bar').offsetHeight+8);scrollTo(0,c===1&&!(v>1)?0:Math.max(0,y));lastY=scrollY;   // ein Sprung ist kein Lesen: die Leiste bleibt, auch wenn ein langsames Gerät das Scrollen erst spät meldet. Ebenso, wenn die Seite wächst (Schrift geladen) und der Browser die Lesestelle nachschiebt (lastH)
+  sprung=v>1?{r:`${cur.b}.${c}.${v}`,y:scrollY}:null;track(true);}
 let hashT;
 function track(force){   // wo man liest: Ort, Fortschritt, Abschnitt im Kontext, Adresse
   if(cur.lv!==4||FLOW!==cur.b)return;const L=trackV;let lo=0,hi=L.length-1;const line=Math.min(innerHeight*.3,220);
@@ -632,8 +633,8 @@ async function show(first){
   if(uebers)toast(uebers);
 }
 let WVON0='';addEventListener('hashchange',e=>{WVON0=(e.oldURL||'').replace(/^[^#]*/,'')||'#/';show();});history.scrollRestoration='manual';
-let lastY=0,tick=false;
-addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;const d=scrollY-lastY;if(Math.abs(d)>6){if(performance.now()>halt)W.classList.toggle('ruhig',cur.lv===4&&d>0&&scrollY>80&&!SEL&&!ctxOn());lastY=scrollY;}track();reiseFolgt();});},{passive:true});
+let tick=false;
+addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;const d=scrollY-lastY,H=document.body.scrollHeight,gewachsen=H!==lastH;lastH=H;if(Math.abs(d)>6){if(performance.now()>halt&&!gewachsen)W.classList.toggle('ruhig',cur.lv===4&&d>0&&scrollY>80&&!SEL&&!ctxOn());lastY=scrollY;}track();reiseFolgt();});},{passive:true});
 let rw=innerWidth;addEventListener('resize',()=>{if(innerWidth===rw)return;rw=innerWidth;const p=pos&&{...pos};W.classList.toggle('hatctx',ctxOn());drawCtx();chrome();if(cur.lv===4&&p)jump(p.c,p.v);placeStifte();});
 
 // ------------------------------------------------------------------ Auswahlfeld mit Tippsuche, überall dasselbe. Auf Geräten mit Finger das Rad des Systems: grösser und vertraut.

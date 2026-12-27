@@ -6,6 +6,7 @@
 
 - Farbe jedes Stifts selbst wählen: Punkt antippen, eine von zwölf Farben nehmen. Vergebene Farben werden getauscht.
 - `?`, `!` und `→` im Weg «Verstehen» tragen dieselbe Farbe wie nachher im Text. Notizen ohne Stift haben eine eigene Farbe statt Schwarz.
+- Behoben: Auf langsamen Geräten verschwand die untere Leiste, wenn man zu einem Vers sprang.
 - Behoben: Nach dem Markieren eines Verses ging Wort für Wort mit dem Urtext nicht mehr, bis man die Seite neu lud.
 
 ## v1.9.1 — 2026-12-27 — Hervorhebungen geordnet
