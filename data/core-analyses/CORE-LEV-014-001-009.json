@@ -6,8 +6,8 @@
  "level": "section",
  "reference": "LEV.14.1-LEV.14.9",
  "target": "TU-LEV-014-001-009",
- "core_de": "Ist der Aussätzige geheilt, soll der Priester ihn ausserhalb des Lagers mit zwei Vögeln reinigen und für rein erklären; nach dem Waschen, Rasieren und Baden darf er in das Lager kommen und nach sieben Tagen und einem zweiten Bad ist er rein.",
- "gist_de": "Der Geheilte soll Schritt für Schritt zurückkehren: Der Priester geht zu ihm hinaus und erklärt ihn für rein, dann darf er in das Lager kommen, aber noch sieben Tage nicht in sein Zelt.",
+ "core_de": "Ist der Aussätzige geheilt, soll der Priester ihn ausserhalb des Lagers mit zwei Vögeln reinigen und für rein erklären; dann soll der Geheilte seine Kleider waschen, sein Haar abrasieren und sich baden; so ist er rein und darf in das Lager kommen, und am siebten Tag soll er es wiederholen.",
+ "gist_de": "Der Geheilte soll Schritt für Schritt zurückkehren: Der Priester soll zu ihm hinausgehen und ihn für rein erklären, dann darf er in das Lager kommen, aber noch sieben Tage nicht in sein Zelt.",
  "mode": "law",
  "voice": {
   "speaker": "FIG-GOTT",
@@ -23,7 +23,7 @@
     "range": "LEV.14.1-LEV.14.9",
     "elements": [
      {
-      "label": "der Priester geht vor das Lager hinaus und sieht ihn an; er ist geheilt →",
+      "label": "er wird zum Priester gebracht; dieser geht vor das Lager hinaus und sieht ihn an; er ist geheilt →",
       "ref": "LEV.14.2-LEV.14.3",
       "role": "ausserhalb des Lagers"
      },
@@ -145,9 +145,115 @@
    "fingerprint": "7e090486d1cf1db6"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-12-27",
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-27",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ablauf vom Ort vor dem Lager bis zum siebten Tag belegt; dass der Text die Mittel nicht erklärt, ist vermerkt; Querverweise stimmen.",
+  "changes_de": [
+   "core_de: Rein heisst der Geheilte schon nach dem ersten Waschen (14,8), nicht erst am siebten Tag; Vorschriften mit «soll».",
+   "Kernaussage (gist_de, Hochdeutsch und Züritüütsch): Vorschriften standen als Tatsache da; jetzt mit «soll».",
+   "Struktur und Zusammenfassung (Hochdeutsch und Züritüütsch): «zum Priester gebracht» ergänzt (14,2).",
+   "Kernaussage (gist_de, Züritüütsch): «na» → «no» (Einheitsschreibung)."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Ist der Aussätzige geheilt, soll der Priester ihn ausserhalb des Lagers mit zwei Vögeln reinigen und für rein erklären; nach dem Waschen, Rasieren und Baden darf er in das Lager kommen und nach sieben Tagen und einem zweiten Bad ist er rein.",
+    "gist_de": "Der Geheilte soll Schritt für Schritt zurückkehren: Der Priester geht zu ihm hinaus und erklärt ihn für rein, dann darf er in das Lager kommen, aber noch sieben Tage nicht in sein Zelt.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "von ausserhalb des Lagers bis in das Lager",
+       "range": "LEV.14.1-LEV.14.9",
+       "elements": [
+        {
+         "label": "der Priester geht vor das Lager hinaus und sieht ihn an; er ist geheilt →",
+         "ref": "LEV.14.2-LEV.14.3",
+         "role": "ausserhalb des Lagers"
+        },
+        {
+         "label": "ein Vogel wird über frischem Wasser geschlachtet; der lebende Vogel, Zedernholz, Karmesin und Ysop werden in das Blut getaucht →",
+         "ref": "LEV.14.4-LEV.14.6",
+         "role": "zwei Vögel"
+        },
+        {
+         "label": "siebenmal spritzen, für rein erklären, den lebenden Vogel fliegen lassen →",
+         "ref": "LEV.14.7",
+         "role": "Reinerklärung"
+        },
+        {
+         "label": "Kleider waschen, Haar abrasieren, baden → rein; im Lager, aber sieben Tage nicht im Zelt →",
+         "ref": "LEV.14.8",
+         "role": "im Lager"
+        },
+        {
+         "label": "noch einmal ganz rasieren, waschen, baden → rein",
+         "ref": "LEV.14.9",
+         "role": "siebter Tag"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Erzähler",
+          "to": "Leser",
+          "refs": [
+           "LEV.14.1"
+          ]
+         },
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-MOSE",
+          "refs": [
+           "LEV.14.2-LEV.14.9"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Vorschrift und Erlaubnis",
+          "ref": "LEV.14.2-LEV.14.9"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "LEV.14.4-LEV.14.7",
+          "note": "Was die zwei Vögel, das Zedernholz, das Karmesin und der Ysop bedeuten, erklärt der Text nicht."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "NUM.19.6"
+          ],
+          "note": "Zedernholz, Ysop und Karmesin auch bei der Asche für das Reinigungswasser."
+         },
+         {
+          "refs": [
+           "PSA.51.7"
+          ],
+          "note": "Ysop als Bild im Gebet um Reinigung von der Sünde."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
