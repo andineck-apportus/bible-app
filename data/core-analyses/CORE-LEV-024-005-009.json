@@ -7,7 +7,7 @@
  "reference": "LEV.24.5-LEV.24.9",
  "target": "TU-LEV-024-005-009",
  "core_de": "Mose soll zwölf Kuchen backen und auf den reinen Tisch vor JHWH legen; Sabbat für Sabbat sollen sie dort liegen, und Aaron und seine Söhne sollen sie an einem heiligen Ort essen.",
- "gist_de": "Sabbat für Sabbat liegen zwölf Kuchen auf dem Tisch vor JHWH, von den Israeliten, als «ein Bund für immer».",
+ "gist_de": "Sabbat für Sabbat sollen zwölf Kuchen auf dem Tisch vor JHWH liegen, von den Israeliten, als «ein Bund für immer».",
  "mode": "law",
  "voice": {
   "speaker": "FIG-GOTT",
@@ -43,7 +43,7 @@
       "role": "Zurechtlegen"
      },
      {
-      "label": "Aaron und seine Söhne an einem heiligen Ort, denn es ist hochheilig",
+      "label": "Aaron und seine Söhne an einem heiligen Ort, denn es ist hochheilig; Anteil für immer",
       "ref": "LEV.24.9",
       "role": "Essen"
      }
@@ -131,9 +131,107 @@
    "fingerprint": "74a61a247917fa05"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ablauf vom Backen bis zum Essen belegt; dass «er» in 24,8 offen ist, steht als Deutung; Zitat wörtlich.",
+  "changes_de": [
+   "gist_de (beide Sprachen): Vorschrift mit «soll» statt Bericht",
+   "Struktur und Zusammenfassung (beide Sprachen): «Anteil für immer» (24,9) ergänzt",
+   "Züritüütsch: Schreibung einzelner Wörter an den berichtigten Bibeltext angeglichen (z. B. «vomene», «e Ornig», «zähte», «verchauft»)"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "Sabbat für Sabbat liegen zwölf Kuchen auf dem Tisch vor JHWH, von den Israeliten, als «ein Bund für immer».",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "backen → auflegen → erneuern → essen",
+       "range": "LEV.24.5-LEV.24.9",
+       "elements": [
+        {
+         "label": "zwölf Kuchen aus Feinmehl",
+         "ref": "LEV.24.5",
+         "role": "Backen"
+        },
+        {
+         "label": "zwei Reihen zu sechs auf dem reinen Tisch vor JHWH",
+         "ref": "LEV.24.6",
+         "role": "Auflegen"
+        },
+        {
+         "label": "auf jede Reihe; Gedenkanteil beim Brot, Feueropfer für JHWH",
+         "ref": "LEV.24.7",
+         "role": "Weihrauch"
+        },
+        {
+         "label": "Sabbat für Sabbat, von den Israeliten, ein Bund für immer",
+         "ref": "LEV.24.8",
+         "role": "Zurechtlegen"
+        },
+        {
+         "label": "Aaron und seine Söhne an einem heiligen Ort, denn es ist hochheilig",
+         "ref": "LEV.24.9",
+         "role": "Essen"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-MOSE",
+          "refs": [
+           "LEV.24.5-LEV.24.9"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Auftrag",
+          "ref": "LEV.24.5-LEV.24.8"
+         },
+         {
+          "kind": "Anteil der Priester",
+          "ref": "LEV.24.9"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "für immer",
+          "refs": [
+           "LEV.24.3",
+           "LEV.24.8",
+           "LEV.24.9"
+          ],
+          "role": "verklammernd: Ordnung, Bund und Anteil"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "LEV.24.8",
+          "note": "Der Satz ist knapp; gemeint ist wohl, dass die Israeliten das Brot geben und dass es ein Zeichen des Bundes ist. Wer es zurechtlegt («er»), sagt der Vers nicht."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
