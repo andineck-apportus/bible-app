@@ -1,0 +1,54 @@
+{
+  "id": "METHOD-UBS-HOTTP",
+  "type": "assessment_method",
+  "status": "draft",
+  "tags": [
+    "TAG-TEXT-CRITICISM",
+    "TAG-UNCERTAINTY"
+  ],
+  "kind": "expert_committee",
+  "name_de": "Beurteilung des Komitees der UBS zum hebräischen Alten Testament",
+  "version": "1",
+  "applies_to": "data/textual-decisions/HOTTP-*.json",
+  "question_de": "Welche Lesart gibt am ehesten den ältesten Text wieder, der sich aus den vorhandenen Zeugen erschliessen lässt?",
+  "procedure_de": "Ein Komitee von Fachleuten beurteilte 1973 bis 1980 jede Stelle und gab der bevorzugten Lesart eine Stufe von A bis D. War es sich nicht einig, gilt die Mehrheit. Zu den anderen Lesarten nennt es meist die Gründe, die gegen sie sprechen, der wichtigste zuerst.",
+  "scale": [
+    {"level": "A", "rule_de": "sehr wahrscheinlich der älteste erreichbare Text"},
+    {"level": "B", "rule_de": "wahrscheinlich, mit einem gewissen Zweifel"},
+    {"level": "C", "rule_de": "möglich, mit erheblichem Zweifel"},
+    {"level": "D", "rule_de": "denkbar, aber höchst unsicher"}
+  ],
+  "factors": [
+    {"n": 1, "de": "nur in einer einzigen Überlieferung bezeugt"},
+    {"n": 2, "de": "scheinbar breit bezeugt, aber alle folgen derselben Auslegung"},
+    {"n": 3, "de": "mehrere Lesarten hängen von einer gemeinsamen früheren ab"},
+    {"n": 4, "de": "erleichtert einen schwierigen Text"},
+    {"n": 5, "de": "an eine ähnliche oder benachbarte Stelle angeglichen"},
+    {"n": 6, "de": "Anpassung, die die Sprache der alten Übersetzung verlangte"},
+    {"n": 7, "de": "deutende Änderung"},
+    {"n": 8, "de": "Sprache nicht mehr verstanden"},
+    {"n": 9, "de": "geschichtliche Verhältnisse nicht mehr verstanden"},
+    {"n": 10, "de": "beim Abschreiben ausgelassen, oft wegen ähnlicher Buchstabenfolgen"},
+    {"n": 11, "de": "beim Abschreiben versehentlich wiederholt"},
+    {"n": 12, "de": "anderer Schreibfehler: Buchstaben verwechselt, Wörter falsch getrennt oder gelesen"},
+    {"n": 13, "de": "zwei Textformen vermischt"},
+    {"n": 14, "de": "blosse Vermutung ohne alten Zeugen"},
+    {"n": 15, "de": "auch der beste erreichbare Text bleibt unbefriedigend"}
+  ],
+  "assumptions_and_limits_de": [
+    "Gefragt ist nach dem ältesten bezeugten Text, nicht nach dem Urtext und nicht nach der besten Übersetzung.",
+    "Die Stufe gilt der bevorzugten Lesart. Ein B oder C heisst nicht, dass die anderen Lesarten gut wären.",
+    "Vorbericht: Die Zeugen sind nicht vollständig genannt, die ausführliche Begründung steht in Barthélemys «Critique textuelle de l'Ancien Testament» (geschützt, nur zitieren).",
+    "Stand der Forschung um 1980.",
+    "Der Grund Nummer 16 kommt einmal vor und ist in der Quelle nicht erklärt."
+  ],
+  "bibliographic_source": "SRC-UBS-HOTTP",
+  "source": {
+    "url": "https://github.com/ubsicap/ubs-open-license",
+    "path": "HOTTP/HOTTP-RATINGS-EN.HTML, HOTTP/HOTTP-FACTORS-EN.HTML",
+    "commit": "cead258c2b143966d9890bbe8e38d375b5fff6a7",
+    "license": "CC BY-SA 4.0",
+    "attribution": "Hebrew Old Testament Text Project (HOTTP), © United Bible Societies 1973-1980, 2003-2023, CC BY-SA 4.0"
+  },
+  "authorship_de": "Deutsche Kurzfassung der englischen Erläuterungen: KI-Entwurf (Claude) vom 2026-12-27, CC BY-SA 4.0 wie die Vorlage; fachlich nicht geprüft."
+}

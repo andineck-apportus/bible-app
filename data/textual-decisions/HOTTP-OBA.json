@@ -1,0 +1,400 @@
+{
+ "id": "HOTTP-OBA",
+ "type": "dataset",
+ "kind": "textual_decisions",
+ "status": "imported_unreviewed",
+ "tags": [
+  "TAG-TEXT-CRITICISM"
+ ],
+ "title": "Hebrew Old Testament Text Project, Preliminary and Interim Report (UBS)",
+ "book": "OBA",
+ "language": "he",
+ "gloss_languages": [
+  "en",
+  "fr"
+ ],
+ "bibliographic_source": "SRC-UBS-HOTTP",
+ "method": "METHOD-UBS-HOTTP",
+ "versification": "Hebräisch (refs); Navigationszählung KJV in nav, wo sie abweicht",
+ "source": {
+  "url": "https://github.com/ubsicap/ubs-open-license",
+  "commit": "cead258c2b143966d9890bbe8e38d375b5fff6a7",
+  "path": "HOTTP/HOTTP.XML",
+  "sha256": "209246ad04bb2c982495f5e45562f2bb752e0dc4a0e708919d238a5a95918c39",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Hebrew Old Testament Text Project (HOTTP), © United Bible Societies 1973-1980, 2003-2023, CC BY-SA 4.0",
+  "changes_de": "Zitate aus RSV, NEB, BJ, LUT und TOB weggelassen, nur die Zuordnung übernommen; Auszeichnung vereinheitlicht; Stellen in Navigationszählung ergänzt."
+ },
+ "format_de": "Felder je Eintrag: siehe scripts/import_hottp.py.",
+ "limits_de": "Vorbericht von 1973–1980, kein Apparat: Die Zeugen sind nicht vollständig genannt. Die Bewertung gilt dem ältesten erreichbaren Text, nicht dem Urtext; reine Vermutungen lehnte das Komitee grundsätzlich ab. Neuere Funde und Veröffentlichungen, etwa vieler Texte vom Toten Meer, sind nicht berücksichtigt.",
+ "verification_de": "Maschinell übernommen; nicht am gedruckten Bericht und nicht an hebräischen Ausgaben geprüft.",
+ "counts": {
+  "entries": 8,
+  "readings": 21,
+  "ratings": {
+   "A": 2,
+   "B": 2,
+   "C": 4
+  }
+ },
+ "import": {
+  "tool": "scripts/import_hottp.py",
+  "imported_on": "2026-12-27"
+ },
+ "entries": {
+  "04246": {
+   "refs": [
+    "OBA.1.1"
+   ],
+   "words": [
+    [
+     10
+    ]
+   ],
+   "suggestion": "we have heard",
+   "suggestion_fr": "nous avons entendu",
+   "readings": [
+    {
+     "text": "שמענו",
+     "literal": "we have heard",
+     "literal_fr": "nous avons entendu",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[שמעתי] (= Brockington)",
+     "literal": "I have heard",
+     "literal_fr": "j'ai entendu",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "04247": {
+   "refs": [
+    "OBA.1.3"
+   ],
+   "words": [
+    [
+     8
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The expression may be translated as follows: \"(0 you, who dwell in the rifts of the rock), in the height of your home\" (lit. \"of his home\", for Hebrew constructs the agreement with the vocative by means of the 3rd person).",
+   "remark_fr": "L'expression peut être traduite ainsi : \"(toi qui habites les fissures du roc,) l'altitude de ta demeure\" (litt. \"de sa demeure\", car l'hébreu construit l'accord avec le vocatif à l'aide de la troisième personne).",
+   "readings": [
+    {
+     "text": "מְרוֹם",
+     "literal": "the height of",
+     "literal_fr": "le hauteur de",
+     "rating": "C",
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "[מרים] (= Brockington)",
+     "literal": "rising / lifting up",
+     "literal_fr": "rendant haut",
+     "factors": [
+      4,
+      6
+     ],
+     "followed_by": [
+      "NEB"
+     ]
+    },
+    {
+     "text": "[מָרוֹם]",
+     "literal": "the height (is)",
+     "literal_fr": "la hauteur (est)",
+     "factors": [
+      4,
+      6
+     ],
+     "followed_by": [
+      "RSV",
+      "TOB"
+     ]
+    },
+    {
+     "text": "מרומים",
+     "literal": "the heights (are)",
+     "literal_fr": "les hauteurs (sont)",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "04248": {
+   "refs": [
+    "OBA.1.4"
+   ],
+   "words": [
+    [
+     10
+    ]
+   ],
+   "suggestion": "(is) set",
+   "suggestion_fr": "(est) placé",
+   "readings": [
+    {
+     "text": "שים",
+     "literal": "set",
+     "literal_fr": "placé",
+     "rating": "C",
+     "followed_by": [
+      "RSV",
+      "NEB"
+     ]
+    },
+    {
+     "text": "[תשים]",
+     "literal": "you set",
+     "literal_fr": "tu places",
+     "factors": [
+      2,
+      5
+     ],
+     "followed_by": [
+      "BJ*",
+      "TOB",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "04249": {
+   "refs": [
+    "OBA.1.12"
+   ],
+   "words": [
+    [
+     4,
+     5,
+     6
+    ]
+   ],
+   "suggestion": "over the day of your brother",
+   "suggestion_fr": "du jour de ton frère",
+   "readings": [
+    {
+     "text": "ביום־אחיך",
+     "literal": "over the day of your brother",
+     "literal_fr": "du jour de ton frère",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "TOB"
+     ]
+    },
+    {
+     "text": "[באחיך]",
+     "literal": "over your brother",
+     "literal_fr": "de ton frère",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "04250": {
+   "refs": [
+    "OBA.1.17"
+   ],
+   "words": [
+    [
+     15
+    ]
+   ],
+   "suggestion": "those who dispossess them",
+   "suggestion_fr": "leurs expropriateurs",
+   "readings": [
+    {
+     "text": "מוֹרָשֵׁיהֶם",
+     "literal": "their possessions",
+     "literal_fr": "leurs possessions",
+     "factors": [
+      12
+     ],
+     "followed_by": [
+      "RSV",
+      "BJ"
+     ]
+    },
+    {
+     "text": "מוֹרִשֵׁיהֶם (= Brockington)",
+     "literal": "those who dispossess them",
+     "literal_fr": "leurs expropriateurs",
+     "rating": "C",
+     "followed_by": [
+      "NEB",
+      "TOB*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "04251": {
+   "refs": [
+    "OBA.1.20"
+   ],
+   "words": [
+    [
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "suggestion": "of this bulwark",
+   "suggestion_fr": "de cet avant-mur",
+   "remark": "For the translation of the whole expression see the Remark in the next case.",
+   "remark_fr": "Pour la traduction de toute l'expression voir la Remarque dans le cas suivant.",
+   "readings": [
+    {
+     "text": "החל־הזה",
+     "literal": "of this bulwark / rampart",
+     "literal_fr": "de cet avant-mur",
+     "rating": "B"
+    },
+    {
+     "text": "[החיל הזה]",
+     "literal": "of this force / this army",
+     "literal_fr": "de cette force / armée",
+     "factors": [
+      6,
+      9
+     ],
+     "followed_by": [
+      "BJ"
+     ]
+    },
+    {
+     "text": "[חלח]",
+     "literal": "in Halah",
+     "literal_fr": "à Halah",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "RSV*"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ"
+     ]
+    }
+   ]
+  },
+  "04252": {
+   "refs": [
+    "OBA.1.20"
+   ],
+   "words": [
+    [
+     10
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The MT is certainly a corrupted text, but it is the earliest attested text, and the other text form of the Septuagint depends upon the MT. It is possible to translate the expression of the MT as follows: \"and those who were deported, (coming from) the bulwark (belonging) to the sons of Israel who (are at ..., will inherit the land) of the Canaanites\".",
+   "remark_fr": "Le TM est sûrement corrompu, mais il est sans aucun doute possible le texte attesté le plus ancien, et la forme textuelle de la Septante en dépend. On peut traduire l'expression du TM comme suit : \"et les déportés (issus) de cet avant-mur (appartenant) aux fils d'Israël qui (sont à ..., hériteront du pays) des Cananéens\".",
+   "readings": [
+    {
+     "text": "אשר 1°",
+     "literal": "which",
+     "literal_fr": "qui",
+     "rating": "A"
+    },
+    {
+     "text": "[תרש] (= Brockington)",
+     "literal": "she will possess",
+     "literal_fr": "elle prendra possession",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*"
+     ]
+    },
+    {
+     "text": "[ירשו]",
+     "literal": "they will possess / expulse",
+     "literal_fr": "ils prendront possession / déposséderont",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*",
+      "TOB*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "04253": {
+   "refs": [
+    "OBA.1.21"
+   ],
+   "words": [
+    [
+     3
+    ]
+   ],
+   "suggestion": "saviors",
+   "suggestion_fr": "des libérateurs",
+   "readings": [
+    {
+     "text": "מֹשִׁעִים",
+     "literal": "saviors",
+     "literal_fr": "des libérateurs",
+     "rating": "C",
+     "followed_by": [
+      "RSV",
+      "TOB*"
+     ]
+    },
+    {
+     "text": "[נושעים / משעים [= מֻשָׁעִים] (= Brockington)",
+     "literal": "those saved",
+     "literal_fr": "des sauvés",
+     "factors": [
+      12
+     ],
+     "followed_by": [
+      "NEB",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  }
+ }
+}

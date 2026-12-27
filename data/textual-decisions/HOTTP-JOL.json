@@ -1,0 +1,379 @@
+{
+ "id": "HOTTP-JOL",
+ "type": "dataset",
+ "kind": "textual_decisions",
+ "status": "imported_unreviewed",
+ "tags": [
+  "TAG-TEXT-CRITICISM"
+ ],
+ "title": "Hebrew Old Testament Text Project, Preliminary and Interim Report (UBS)",
+ "book": "JOL",
+ "language": "he",
+ "gloss_languages": [
+  "en",
+  "fr"
+ ],
+ "bibliographic_source": "SRC-UBS-HOTTP",
+ "method": "METHOD-UBS-HOTTP",
+ "versification": "Hebräisch (refs); Navigationszählung KJV in nav, wo sie abweicht",
+ "source": {
+  "url": "https://github.com/ubsicap/ubs-open-license",
+  "commit": "cead258c2b143966d9890bbe8e38d375b5fff6a7",
+  "path": "HOTTP/HOTTP.XML",
+  "sha256": "209246ad04bb2c982495f5e45562f2bb752e0dc4a0e708919d238a5a95918c39",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Hebrew Old Testament Text Project (HOTTP), © United Bible Societies 1973-1980, 2003-2023, CC BY-SA 4.0",
+  "changes_de": "Zitate aus RSV, NEB, BJ, LUT und TOB weggelassen, nur die Zuordnung übernommen; Auszeichnung vereinheitlicht; Stellen in Navigationszählung ergänzt."
+ },
+ "format_de": "Felder je Eintrag: siehe scripts/import_hottp.py.",
+ "limits_de": "Vorbericht von 1973–1980, kein Apparat: Die Zeugen sind nicht vollständig genannt. Die Bewertung gilt dem ältesten erreichbaren Text, nicht dem Urtext; reine Vermutungen lehnte das Komitee grundsätzlich ab. Neuere Funde und Veröffentlichungen, etwa vieler Texte vom Toten Meer, sind nicht berücksichtigt.",
+ "verification_de": "Maschinell übernommen; nicht am gedruckten Bericht und nicht an hebräischen Ausgaben geprüft.",
+ "counts": {
+  "entries": 8,
+  "readings": 17,
+  "ratings": {
+   "A": 3,
+   "B": 4,
+   "C": 1
+  }
+ },
+ "import": {
+  "tool": "scripts/import_hottp.py",
+  "imported_on": "2026-12-27"
+ },
+ "entries": {
+  "04198": {
+   "refs": [
+    "JOL.1.9"
+   ],
+   "words": [
+    [
+     8,
+     9,
+     10
+    ]
+   ],
+   "suggestion": "the priests mourn",
+   "suggestion_fr": "les prêtres sont en deuil",
+   "readings": [
+    {
+     "text": "אָבְלוּ הכהנים",
+     "literal": "the priests mourn",
+     "literal_fr": "les prêtres sont en deuil",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[אִבְלוּ הכהנים] (= Brockington)",
+     "literal": "mourn, you priests",
+     "literal_fr": "portez le deuil, ô prêtres",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "NEB"
+     ]
+    }
+   ]
+  },
+  "04199": {
+   "refs": [
+    "JOL.2.2"
+   ],
+   "words": [
+    [
+     9,
+     10
+    ]
+   ],
+   "suggestion": "like the dawn",
+   "suggestion_fr": "comme l'aurore",
+   "readings": [
+    {
+     "text": "כְּשַׁחַר",
+     "literal": "like the dawn",
+     "literal_fr": "comme l'aurore",
+     "rating": "A",
+     "followed_by": [
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[כִּשְׁחֹר] (= Brockington)",
+     "literal": "like blackness",
+     "literal_fr": "comme la noirceur",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB"
+     ]
+    }
+   ]
+  },
+  "04200": {
+   "refs": [
+    "JOL.2.7"
+   ],
+   "words": [
+    [
+     14,
+     15,
+     16
+    ]
+   ],
+   "suggestion": "and they do not proceed in a confused manner (on their way)",
+   "suggestion_fr": "et ils n'avancent pas dans la confusion (sur leur chemin)",
+   "readings": [
+    {
+     "text": "ולא יעבטון",
+     "literal": "and they do not proceed in a confused manner (on their way)",
+     "literal_fr": "et ils n'avancent pas dans la confusion (sur leur chemin)",
+     "rating": "A",
+     "followed_by": [
+      "TOB",
+      "NEB"
+     ]
+    },
+    {
+     "text": "[ולא יעותון]",
+     "literal": "and they do not deviate from (their way)",
+     "literal_fr": "et ils ne s'écartent pas de (leur chemin)",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "RSV*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "04201": {
+   "refs": [
+    "JOL.2.23"
+   ],
+   "words": [
+    [
+     22,
+     23,
+     24
+    ]
+   ],
+   "suggestion": "autumn rain and spring rain",
+   "suggestion_fr": "pluie d'automne et pluie de printemps",
+   "readings": [
+    {
+     "text": "מורה ומלקוש",
+     "literal": "autumn rain and spring rain",
+     "literal_fr": "pluie d'automne et pluie de printemps",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-] (= Brockington)",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "04202": {
+   "refs": [
+    "JOL.2.23"
+   ],
+   "words": [
+    [
+     25,
+     27
+    ]
+   ],
+   "suggestion": "in the first (month)",
+   "suggestion_fr": "au premier (mois)",
+   "readings": [
+    {
+     "text": "בראשון",
+     "literal": "in the first (month)",
+     "literal_fr": "au premier (mois)",
+     "rating": "C"
+    },
+    {
+     "text": "[כראשון]",
+     "literal": "like the first / as before",
+     "literal_fr": "comme le premier / comme jadis",
+     "factors": [
+      4,
+      5
+     ],
+     "followed_by": [
+      "RSV",
+      "BJ*",
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[כבראשונה] (= Brockington)",
+     "literal": "as before",
+     "literal_fr": "comme jadis",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "04203": {
+   "refs": [
+    "JOL.3.5"
+   ],
+   "nav": [
+    "JOL.2.32"
+   ],
+   "words": [
+    [
+     23,
+     24,
+     26
+    ]
+   ],
+   "suggestion": "and among the survivors",
+   "suggestion_fr": "et parmi les survivants",
+   "remark": "The expression \"and among the survivors\" is parallel to \"on the mountain of Zion and in Jerusalem (there will be a salvation)\".",
+   "remark_fr": "L'expression \"et parmi les survivants\" est parallèle à \"sur la montagne de Sion et à Jérusalem (il y aura un salut)\".",
+   "readings": [
+    {
+     "text": "ובשרידים",
+     "literal": "and among the survivors",
+     "literal_fr": "et parmi les survivants",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[שרידים] (= Brockington)",
+     "literal": "survivors",
+     "literal_fr": "des survivants",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "04204": {
+   "refs": [
+    "JOL.4.11"
+   ],
+   "nav": [
+    "JOL.3.11"
+   ],
+   "words": [
+    [
+     12,
+     13,
+     14
+    ]
+   ],
+   "suggestion": "O LORD, bring down your warriors",
+   "suggestion_fr": "SEIGNEUR, fais descendre tes braves",
+   "readings": [
+    {
+     "text": "הנחת יהוה גבוריך",
+     "literal": "O LORD, bring down your warriors",
+     "literal_fr": "SEIGNEUR, fais descendre tes braves",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "BJ*",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[הנח יהיה כגבור] (= Brockington)",
+     "literal": "the coward will be like the brave",
+     "literal_fr": "le lâche sera comme le brave",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "04205": {
+   "refs": [
+    "JOL.4.21"
+   ],
+   "nav": [
+    "JOL.3.21"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "suggestion": "and I will not leave unpunished their blood (which) I left (yet) unpunished",
+   "suggestion_fr": "et je ne laisserai pas impuni leur sang (que) j'ai laissé (encore) impuni",
+   "remark": "The expression <h>נקה</h> means here only take away the guilt of bloodshed by punishing those who are responsible for it.",
+   "remark_fr": "Ici, l'expression <h>נקה</h> signifie seulement enlever la faute de ceux qui ont versé du sang innocent, en les punissant de leur crime.",
+   "readings": [
+    {
+     "text": "ונקיתי דמם לא־נקיתי",
+     "literal": "and I will not leave unpunished their blood (which) I have left (yet) unpunished",
+     "literal_fr": "je ne laisserai pas impuni leur sang (que) j'ai laissé (encore) impuni",
+     "rating": "B",
+     "followed_by": [
+      "NEB",
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ונקמתי דמם ולא אנקה]",
+     "literal": "and I will avenge their blood, and I will not clear (the guilty)",
+     "literal_fr": "et je vengerai leur sang, et je ne rendrai pas innocent (le coupable)",
+     "factors": [
+      4,
+      9
+     ],
+     "followed_by": [
+      "RSV*",
+      "BJ*"
+     ]
+    }
+   ]
+  }
+ }
+}

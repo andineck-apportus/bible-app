@@ -1,0 +1,664 @@
+{
+ "id": "HOTTP-RUT",
+ "type": "dataset",
+ "kind": "textual_decisions",
+ "status": "imported_unreviewed",
+ "tags": [
+  "TAG-TEXT-CRITICISM"
+ ],
+ "title": "Hebrew Old Testament Text Project, Preliminary and Interim Report (UBS)",
+ "book": "RUT",
+ "language": "he",
+ "gloss_languages": [
+  "en",
+  "fr"
+ ],
+ "bibliographic_source": "SRC-UBS-HOTTP",
+ "method": "METHOD-UBS-HOTTP",
+ "versification": "Hebräisch (refs); Navigationszählung KJV in nav, wo sie abweicht",
+ "source": {
+  "url": "https://github.com/ubsicap/ubs-open-license",
+  "commit": "cead258c2b143966d9890bbe8e38d375b5fff6a7",
+  "path": "HOTTP/HOTTP.XML",
+  "sha256": "209246ad04bb2c982495f5e45562f2bb752e0dc4a0e708919d238a5a95918c39",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Hebrew Old Testament Text Project (HOTTP), © United Bible Societies 1973-1980, 2003-2023, CC BY-SA 4.0",
+  "changes_de": "Zitate aus RSV, NEB, BJ, LUT und TOB weggelassen, nur die Zuordnung übernommen; Auszeichnung vereinheitlicht; Stellen in Navigationszählung ergänzt."
+ },
+ "format_de": "Felder je Eintrag: siehe scripts/import_hottp.py.",
+ "limits_de": "Vorbericht von 1973–1980, kein Apparat: Die Zeugen sind nicht vollständig genannt. Die Bewertung gilt dem ältesten erreichbaren Text, nicht dem Urtext; reine Vermutungen lehnte das Komitee grundsätzlich ab. Neuere Funde und Veröffentlichungen, etwa vieler Texte vom Toten Meer, sind nicht berücksichtigt.",
+ "verification_de": "Maschinell übernommen; nicht am gedruckten Bericht und nicht an hebräischen Ausgaben geprüft.",
+ "counts": {
+  "entries": 15,
+  "readings": 31,
+  "ratings": {
+   "A": 8,
+   "B": 5,
+   "C": 1,
+   "D": 1
+  }
+ },
+ "source_issues": [
+  "00969"
+ ],
+ "import": {
+  "tool": "scripts/import_hottp.py",
+  "imported_on": "2026-12-27"
+ },
+ "entries": {
+  "00965": {
+   "refs": [
+    "RUT.1.14"
+   ],
+   "words": [
+    [
+     10,
+     11
+    ]
+   ],
+   "suggestion": "her mother-in-law",
+   "suggestion_fr": "sa belle-mère",
+   "remark": "The variant reading of the Septuagint expands the more concise MT and suggests Orpah's kiss to be her farewell-kiss for her mother-in-law.",
+   "remark_fr": "La leçon de la Septante explicite le TM plus concis et suggère que le baiser d'Orpa est son baiser d'adieu pour sa belle-mère.",
+   "readings": [
+    {
+     "text": "לחמותה",
+     "literal": "to her mother-in-law",
+     "literal_fr": "à sa belle-mère",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[לחמותה ותשב אל עמה] = LXX",
+     "literal": "to her mother-in-law and returned to her people",
+     "literal_fr": "à sa belle-mère et retourna vers son peuple",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "00966": {
+   "refs": [
+    "RUT.1.15"
+   ],
+   "words": [
+    [
+     11
+    ]
+   ],
+   "suggestion": "return",
+   "suggestion_fr": "retourne",
+   "readings": [
+    {
+     "text": "שובי",
+     "literal": "return",
+     "literal_fr": "retourne",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB"
+     ]
+    },
+    {
+     "text": "[שובי גם את]",
+     "literal": "return, you too",
+     "literal_fr": "retourne, toi aussi",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "BJ",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "00967": {
+   "refs": [
+    "RUT.1.21"
+   ],
+   "words": [
+    [
+     12,
+     13,
+     14,
+     15
+    ]
+   ],
+   "suggestion": "and the LORD has testified against me",
+   "suggestion_fr": "et le SEIGNEUR a témoigné contre moi",
+   "readings": [
+    {
+     "text": "ויהוה עָנָה בי",
+     "literal": "and the LORD testified against me",
+     "literal_fr": "et le SEIGNEUR témoigna contre moi",
+     "rating": "A",
+     "followed_by": [
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "ויהוה ענה בי [= עִנָּה בי / ויהוה עָנָה]",
+     "literal": "and the LORD afflicted me",
+     "literal_fr": "et le SEIGNEUR m'affligea",
+     "factors": [
+      6,
+      8
+     ],
+     "followed_by": [
+      "RSV*"
+     ]
+    }
+   ]
+  },
+  "00968": {
+   "refs": [
+    "RUT.2.7"
+   ],
+   "words": [
+    [
+     5,
+     6,
+     7,
+     9
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "<h>ואספתי בעמרים</h> may be interpreted in two ways: 1. <h>בעמרים</h> may refer to the sheaves which she will make: \"... that I may glean in order to gather it into sheaves after the reapers\"; 2. \"... that I may glean, and I will gather up the sheaves\".",
+   "remark_fr": "<h>ואספתי בעמרים</h> peut être interprété dans deux sens: 1. <h>בעמרים</h> peut se référer aux gerbes qu'elle constituera: \"... que je puisse glaner afin que je le ramasse en gerbes derrière les moissonneurs\". 2. \"... que je puisse glaner, et je ramasserai les gerbes ...\".",
+   "readings": [
+    {
+     "text": "ואספתי בעמרים",
+     "literal": "and I will gather among the sheaves",
+     "literal_fr": "et je ramasserai parmi les gerbes",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ואספתי]",
+     "literal": "and I will gather",
+     "literal_fr": "et je ramasserai",
+     "factors": [
+      4,
+      1
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "00969": {
+   "refs": [
+    "RUT.2.7"
+   ],
+   "words": [
+    [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28
+    ]
+   ],
+   "suggestion": "See Remark 2",
+   "suggestion_fr": "Voir Remarque 2",
+   "remark": "1. The four modern translations only partially follow the ancient versions. They are conjectural to the extent that they depart from them in varying details. 2. There are two possible translations: (i) (with a change in the MT phrase division) \"and she came and remained standing from morning until just (lit. this) now; her resting (lit. her sitting) in the hut (has only been) for a moment\"; (ii) \"and she came and remained standing from morning until now; this her resting (lit. her sitting) in the hut (has only been) for a moment\".",
+   "remark_fr": "1. Les quatre traductions modernes ne suivent que partiellement les versions anciennes. Là où elles s'en écartent, elles se tournent vers des conjectures. 2. Deux traductions sont possibles: (i) (avec changement de la division de la phrase du TM) \"et elle vint et elle se tenait debout depuis le matin jusqu'à ce moment même (litt. jusqu'à ce maintenant); son repos (litt. le (fait) qu'elle est assise) dans la hutte (n'a été que) peu\"; (ii) \"et elle vint et elle se tenait debout depuis le matin jusqu'à maintenant; son repos (litt. ce (fait\\) qu'elle est assise) dans la hutte (n'a été que) peu\".",
+   "readings": [
+    {
+     "text": "ותבוא ותעמוד מאז הבקר ועד־עתה זה שִׁבְתָּהּ הבית מעְט",
+     "literal": "and she came and remained standing from morning until now; this her sitting (in) the house is just a moment",
+     "literal_fr": "et elle vint et se tenait debout depuis le matin jusqu'à maintenant; le (fait) qu'elle est assise à la maison (n'est que) d'un petit moment",
+     "rating": "B"
+    },
+    {
+     "text": "[ותבוא ותעמוד מאז הבקר ועד־עתה לא שָׁבְתָה מעט]",
+     "literal": "and she came and remained standing from morning until now; she did not rest (even) for a moment",
+     "literal_fr": "et elle vint et se tenait debout depuis le matin jusqu'à maintenant; elle ne s'est (meme) pas reposée un moment",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[מאז הבקר ועד־עתה לא שָׁבְתָה שבת מעט]",
+     "literal": "from morning until now she has not taken (even) a little rest",
+     "literal_fr": "depuis le matin jusqu'à maintenant elle ne s'est (même) pas accordé un instant de repos",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "00970": {
+   "refs": [
+    "RUT.2.14"
+   ],
+   "words": [
+    [
+     28,
+     29,
+     30
+    ]
+   ],
+   "suggestion": "and he passed to her",
+   "suggestion_fr": "et il lui tendit",
+   "readings": [
+    {
+     "text": "ויצבט־לה",
+     "literal": "and he held out to her",
+     "literal_fr": "et il lui tendit",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ויצבר־לה]",
+     "literal": "and he heaped up for her",
+     "literal_fr": "et il lui amassa",
+     "factors": [
+      4,
+      5,
+      8
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "00971": {
+   "refs": [
+    "RUT.2.18"
+   ],
+   "words": [
+    [
+     7,
+     8
+    ]
+   ],
+   "suggestion": "and she saw (i.e. her mother-in-law)",
+   "suggestion_fr": "et elle vit (c.-à-d. sa belle-mère)",
+   "readings": [
+    {
+     "text": "וַתֵּרֶא",
+     "literal": "and she saw",
+     "literal_fr": "et elle vit",
+     "rating": "B",
+     "followed_by": [
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "וַתַּרְא",
+     "literal": "and she showed",
+     "literal_fr": "et elle montra",
+     "factors": [
+      4,
+      5
+     ],
+     "followed_by": [
+      "RSV",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "00972": {
+   "refs": [
+    "RUT.3.14"
+   ],
+   "words": [
+    [
+     8,
+     9
+    ]
+   ],
+   "suggestion": "and she arose",
+   "suggestion_fr": "et elle se leva",
+   "readings": [
+    {
+     "text": "ותקם",
+     "literal": "and she arose",
+     "literal_fr": "et elle se leva",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ויקם]",
+     "literal": "and he arose",
+     "literal_fr": "et il se leva",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "00973": {
+   "refs": [
+    "RUT.3.15"
+   ],
+   "words": [
+    [
+     21,
+     22
+    ]
+   ],
+   "suggestion": "and he went / came",
+   "suggestion_fr": "et il alla / vint",
+   "readings": [
+    {
+     "text": "ויבא",
+     "literal": "and he came",
+     "literal_fr": "et il vint",
+     "rating": "C",
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "ותבא",
+     "literal": "and she came",
+     "literal_fr": "et elle vint",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB*",
+      "BJ"
+     ]
+    }
+   ]
+  },
+  "00974": {
+   "refs": [
+    "RUT.4.4"
+   ],
+   "words": [
+    [
+     19,
+     20,
+     21,
+     22
+    ]
+   ],
+   "suggestion": "and if you do not redeem",
+   "suggestion_fr": "et si tu ne rachètes pas",
+   "readings": [
+    {
+     "text": "ואם־לא יגאל",
+     "literal": "and if he does not redeem",
+     "literal_fr": "et s'il ne rachète pas",
+     "factors": [
+      1,
+      12
+     ],
+     "followed_by": [
+      "NEB"
+     ]
+    },
+    {
+     "text": "ואם־לא תגאל",
+     "literal": "and if you do not redeem",
+     "literal_fr": "et si tu ne rachètes pas",
+     "rating": "D",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "00975": {
+   "refs": [
+    "RUT.4.5"
+   ],
+   "words": [
+    [
+     12,
+     13,
+     14,
+     15
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "<h>מאת</h> in this context means \"on behalf of\" and is somewhat parallel to <h>מיד</h>, \"in the name of\". The phrase may be translated as follows: \"and the day you buy the field (i.e. the rights on the field) in the name of Naomi, you will buy (it) also on behalf of Ruth ...\"",
+   "remark_fr": "<h>מאת</h> signifie dans ce contexte: \"de la part de\" et est plus ou moins parallèle à <h>מיד</h>, \"au nom de\". On pourrait traduire la phrase comme suit: \"et le jour où tu acquiers le champ (c.-à-d. les droits sur le champ) au nom de Noémi, tu (l)'acquiers aussi de la part de Ruth\".",
+   "readings": [
+    {
+     "text": "ומאת רות",
+     "literal": "and from Ruth",
+     "literal_fr": "et de Ruth",
+     "rating": "B"
+    },
+    {
+     "text": "[גם את רות]",
+     "literal": "Ruth also",
+     "literal_fr": "Ruth aussi",
+     "factors": [
+      1,
+      4,
+      8
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "00976": {
+   "refs": [
+    "RUT.4.11"
+   ],
+   "words": [
+    [
+     10,
+     11,
+     12,
+     13
+    ]
+   ],
+   "suggestion": "and the elders, \"(we are) witnesses\"",
+   "suggestion_fr": "et les anciens, \"(nous en sommes) témoins\"",
+   "readings": [
+    {
+     "text": "והזקנים עדים",
+     "literal": "and the elders, \"(we are) witnesses\"",
+     "literal_fr": "et les anciens, \"(nous en sommes) témoins\"",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[עדים ויאמרו הזקנים]",
+     "literal": "\"(we are) witnesses\", and the elders said",
+     "literal_fr": "\"(nous en sommes) témoins\", et les anciens dirent",
+     "factors": [
+      1,
+      4
+     ],
+     "followed_by": [
+      "BJ"
+     ]
+    }
+   ]
+  },
+  "00977": {
+   "refs": [
+    "RUT.4.14"
+   ],
+   "words": [
+    [
+     10,
+     11,
+     12
+    ]
+   ],
+   "suggestion": "he has not left you without",
+   "suggestion_fr": "il ne t'a pas laissé manquer",
+   "remark": "<h>גאל</h>, \"redeemer, goel\" refers here to the child mentioned in vs. 13. <h>שמו</h> may refer to the name of the deceased person, or more likely to the name of this new-born child.",
+   "remark_fr": "<h>גאל</h>, \"rédempteur, goel\" est ici l'enfant mentionné au vs. 13; <h>שמו</h> peut être le nom du défunt ou, plus probablement encore, le nom de cet enfant nouveau-né.",
+   "readings": [
+    {
+     "text": "לא השבית לך",
+     "literal": "he has not left you without",
+     "literal_fr": "il ne t'a pas laissé manquer",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[לא השבית למת]",
+     "literal": "he has not left the dead one without",
+     "literal_fr": "il n'a pas laissé manquer au défunt",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "00978": {
+   "refs": [
+    "RUT.4.20"
+   ],
+   "words": [
+    [
+     9,
+     10
+    ]
+   ],
+   "suggestion": "Salmah",
+   "suggestion_fr": "Salma",
+   "remark": "Salmah (vs. 20), Salmon (vs. 21) and Salma (1 Chron 2.11) are different names for the same person.",
+   "remark_fr": "Salma (vs. 20), Salmôn (vs. 21) et Salma (1 Chr 2.11) sont des noms différents pour le même personnage.",
+   "readings": [
+    {
+     "text": "את־שלמה",
+     "literal": "Salmah",
+     "literal_fr": "Salma",
+     "rating": "A",
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "את־שלמון",
+     "literal": "Salmon",
+     "literal_fr": "Salmôn",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB*",
+      "BJ"
+     ]
+    }
+   ]
+  },
+  "00979": {
+   "refs": [
+    "RUT.4.21"
+   ],
+   "words": [
+    [
+     1,
+     2
+    ]
+   ],
+   "suggestion": "and Salmon",
+   "suggestion_fr": "et Salmôn",
+   "remark": "See preceding case with its Remark.",
+   "remark_fr": "Voir le cas précédent avec sa Remarque.",
+   "readings": [
+    {
+     "text": "ושלמון",
+     "literal": "and Salmon",
+     "literal_fr": "et Salmôn",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ"
+     ]
+    },
+    {
+     "text": "ושלמה",
+     "literal": "and Salmah",
+     "literal_fr": "et Salma",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "LUT"
+     ]
+    }
+   ]
+  }
+ }
+}

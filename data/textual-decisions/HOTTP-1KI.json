@@ -1,0 +1,3671 @@
+{
+ "id": "HOTTP-1KI",
+ "type": "dataset",
+ "kind": "textual_decisions",
+ "status": "imported_unreviewed",
+ "tags": [
+  "TAG-TEXT-CRITICISM"
+ ],
+ "title": "Hebrew Old Testament Text Project, Preliminary and Interim Report (UBS)",
+ "book": "1KI",
+ "language": "he",
+ "gloss_languages": [
+  "en",
+  "fr"
+ ],
+ "bibliographic_source": "SRC-UBS-HOTTP",
+ "method": "METHOD-UBS-HOTTP",
+ "versification": "Hebräisch (refs); Navigationszählung KJV in nav, wo sie abweicht",
+ "source": {
+  "url": "https://github.com/ubsicap/ubs-open-license",
+  "commit": "cead258c2b143966d9890bbe8e38d375b5fff6a7",
+  "path": "HOTTP/HOTTP.XML",
+  "sha256": "209246ad04bb2c982495f5e45562f2bb752e0dc4a0e708919d238a5a95918c39",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Hebrew Old Testament Text Project (HOTTP), © United Bible Societies 1973-1980, 2003-2023, CC BY-SA 4.0",
+  "changes_de": "Zitate aus RSV, NEB, BJ, LUT und TOB weggelassen, nur die Zuordnung übernommen; Auszeichnung vereinheitlicht; Stellen in Navigationszählung ergänzt."
+ },
+ "format_de": "Felder je Eintrag: siehe scripts/import_hottp.py.",
+ "limits_de": "Vorbericht von 1973–1980, kein Apparat: Die Zeugen sind nicht vollständig genannt. Die Bewertung gilt dem ältesten erreichbaren Text, nicht dem Urtext; reine Vermutungen lehnte das Komitee grundsätzlich ab. Neuere Funde und Veröffentlichungen, etwa vieler Texte vom Toten Meer, sind nicht berücksichtigt.",
+ "verification_de": "Maschinell übernommen; nicht am gedruckten Bericht und nicht an hebräischen Ausgaben geprüft.",
+ "counts": {
+  "entries": 87,
+  "readings": 185,
+  "ratings": {
+   "A": 13,
+   "B": 50,
+   "C": 20,
+   "D": 3
+  }
+ },
+ "import": {
+  "tool": "scripts/import_hottp.py",
+  "imported_on": "2026-12-27"
+ },
+ "entries": {
+  "01279": {
+   "refs": [
+    "1KI.1.8"
+   ],
+   "words": [
+    [
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   ],
+   "suggestion": "and Rei and the mighty men",
+   "suggestion_fr": "et Reï et les preux",
+   "readings": [
+    {
+     "text": "ורעי והגבורים",
+     "literal": "and Rei and the mighty men",
+     "literal_fr": "et Reï et les preux",
+     "rating": "C",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ורעיו הגבורים]",
+     "literal": "and his companions, the mighty men",
+     "literal_fr": "et ses compagnons, les preux",
+     "factors": [
+      1,
+      12
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01280": {
+   "refs": [
+    "1KI.1.18"
+   ],
+   "words": [
+    [
+     6,
+     7
+    ]
+   ],
+   "suggestion": "and / but you",
+   "suggestion_fr": "et / mais toi",
+   "remark": "See a similar case below at 1.20.",
+   "remark_fr": "Voir ci-dessous en 1.20 un cas semblable.",
+   "readings": [
+    {
+     "text": "ועתה 2°",
+     "literal": "and now",
+     "literal_fr": "et maintenant",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB"
+     ]
+    },
+    {
+     "text": "ואתה",
+     "literal": "and you",
+     "literal_fr": "et toi",
+     "rating": "C",
+     "followed_by": [
+      "BJ",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01281": {
+   "refs": [
+    "1KI.1.20"
+   ],
+   "words": [
+    [
+     1,
+     2
+    ]
+   ],
+   "suggestion": "and you",
+   "suggestion_fr": "et toi",
+   "remark": "See immediately above, at 1.18.",
+   "remark_fr": "Voir juste ci-dessus, en 1.18.",
+   "readings": [
+    {
+     "text": "ואתה",
+     "literal": "and you",
+     "literal_fr": "et toi",
+     "rating": "C",
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "ועתה",
+     "literal": "and now",
+     "literal_fr": "et maintenant",
+     "factors": [
+      5,
+      12
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB*",
+      "BJ"
+     ]
+    }
+   ]
+  },
+  "01282": {
+   "refs": [
+    "1KI.1.25"
+   ],
+   "words": [
+    [
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   ],
+   "suggestion": "and the commanders of the army",
+   "suggestion_fr": "et les chefs de l'armée",
+   "readings": [
+    {
+     "text": "ולשרי הצבא",
+     "literal": "and to the commanders of the army",
+     "literal_fr": "et aux chefs de l'armée",
+     "rating": "A",
+     "followed_by": [
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[וליואב שר הצבא]",
+     "literal": "and to Joab, commander of the army",
+     "literal_fr": "et à Joab, chef de l'armée",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "01283": {
+   "refs": [
+    "1KI.2.5"
+   ],
+   "words": [
+    [
+     30,
+     31
+    ]
+   ],
+   "suggestion": "and he put",
+   "suggestion_fr": "et il mit",
+   "remark": "<h>בשלם</h>, means here \"in peace (time)\": \"he shed the blood of war in peace (time)\".",
+   "remark_fr": "<h>בשלם</h> signifie ici \"en (temps de) paix\":\"il répandit du sang de guerre en (temps de) paix\".",
+   "readings": [
+    {
+     "text": "וישם",
+     "literal": "and he put",
+     "literal_fr": "et il mit",
+     "rating": "B",
+     "followed_by": [
+      "NEB"
+     ]
+    },
+    {
+     "text": "[ויקם]",
+     "literal": "and he avenged",
+     "literal_fr": "et il vengea",
+     "factors": [
+      1,
+      4,
+      8
+     ],
+     "followed_by": [
+      "RSV*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01284": {
+   "refs": [
+    "1KI.2.5"
+   ],
+   "words": [
+    [
+     38,
+     39
+    ]
+   ],
+   "suggestion": "blood of war",
+   "suggestion_fr": "du sang de guerre",
+   "readings": [
+    {
+     "text": "דמי מלחמה 2°",
+     "literal": "blood of war",
+     "literal_fr": "le sang de guerre",
+     "rating": "B",
+     "followed_by": [
+      "NEB"
+     ]
+    },
+    {
+     "text": "[דמי נקי]",
+     "literal": "innocent blood",
+     "literal_fr": "un sang innocent",
+     "factors": [
+      1,
+      4
+     ],
+     "followed_by": [
+      "RSV*",
+      "BJ",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01285": {
+   "refs": [
+    "1KI.2.5"
+   ],
+   "words": [
+    [
+     40,
+     41,
+     42,
+     43,
+     44,
+     45,
+     46,
+     47,
+     48,
+     49,
+     50
+    ]
+   ],
+   "suggestion": "on his belt about his loins, and on his sandals on his feet",
+   "suggestion_fr": "sur son ceinturon à ses reins, et sur ses sandales à ses pieds",
+   "readings": [
+    {
+     "text": "בחגרתו אשר במתניו ובנעלו אשר ברגליו",
+     "literal": "on his girdle which (is) on his loins, and on his sandal which (is) on his feet",
+     "literal_fr": "sur son ceinturon qui (est) à ses reins, et sur sa sandale qui (est) à ses pieds",
+     "rating": "B",
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "[בחגרתי אשר במתני ובנעלי אשר ברגלי]",
+     "literal": "on my girdle which (is) on my loins, and on my sandal which (is) on my feet",
+     "literal_fr": "sur mon ceinturon qui (est) à mes reins, et sur ma sandale qui (est) à mes pieds",
+     "factors": [
+      1,
+      5
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01286": {
+   "refs": [
+    "1KI.2.13"
+   ],
+   "words": [
+    [
+     8,
+     9
+    ]
+   ],
+   "suggestion": "Solomon's mother",
+   "suggestion_fr": "la mère de Salomon",
+   "readings": [
+    {
+     "text": "אם־שלמה",
+     "literal": "Solomon's mother",
+     "literal_fr": "la mère de Salomon",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[אם־שלמה וישתחו לה]",
+     "literal": "the mother of Solomon, and he prostrated himself before her",
+     "literal_fr": "la mère de Salomon, et il se prosterna devant elle",
+     "factors": [
+      9
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01287": {
+   "refs": [
+    "1KI.2.19"
+   ],
+   "words": [
+    [
+     19,
+     20,
+     21
+    ]
+   ],
+   "suggestion": "and he prostrated himself before her",
+   "suggestion_fr": "et il se prosterna devant elle",
+   "readings": [
+    {
+     "text": "וישתחו לה",
+     "literal": "and he prostrated himself before her",
+     "literal_fr": "et il se prosterna devant elle",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[וישקה]",
+     "literal": "and he kissed her",
+     "literal_fr": "et il la baisa",
+     "factors": [
+      9
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "01288": {
+   "refs": [
+    "1KI.2.22"
+   ],
+   "words": [
+    [
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "These expressions in the dative case ... <h>ולו ולאביתר הכהן וליואב</h>, \"and for him and for Abiathar the priest and for Joab ...\" depend upon the verb <h>ושאלי־לו</h>, \"and ask (i.e. intercede) for him\", within the same vs. Therefore, the meaning of this part of the vs. as a whole would be: \"and ask for him the kingdom since he is my elder brother and (asking) for him (ask as well) for Abiathar the priest and for Joab ...\"",
+   "remark_fr": "Ces expressions au datif <h>ולו ולאביתר הכהן וליואב</h>, \"... et pour lui et pour Abyatar le prêtre et pour Joab\" dépendent du verbe précédent <h>ושאלי־לו</h>, \"et demande pour lui\". C'est pourquoi le sens de toute cette partie du vs. est le suivant: \"et demande pour lui la royauté puisqu'il est mon frère aîné, et (demandant) pour lui (demande aussi bien) pour Abyatar le prêtre et pour Joab ...\".",
+   "readings": [
+    {
+     "text": "ולו ולאביתר הכהן וליואב",
+     "literal": "and for him and for Abiathar the priest and for Joab",
+     "literal_fr": "et pour lui et pour Abiathar le prêtre et pour Joab",
+     "rating": "C"
+    },
+    {
+     "text": "[ולו אביתר הכהן ולו יואב]",
+     "literal": "and for him (is) Abiathar the priest, and for him (is) Joab",
+     "literal_fr": "et pour lui (est) Abiathar le prêtre, et pour lui (est) Joab",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01289": {
+   "refs": [
+    "1KI.2.29"
+   ],
+   "words": [
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "suggestion": "See above",
+   "suggestion_fr": "Voir ci-dessus",
+   "readings": [
+    {
+     "text": "וישלח שלמה",
+     "literal": "and Solomon sent",
+     "literal_fr": "et Salomon envoya",
+     "factors": [
+      10
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[וישלח שלמה אל יואב לאמר מה היה לך כי נסת אל המזבח ויאמר יואב כי יראתי מפניך ואנוס אל יהוה וישלח שלמה]",
+     "literal": "and Solomon sent to Joab, saying, 'what was (the matter) with you that you fled to the altar?', and Joab said, 'because I was afraid of you, I fled unto the LORD', and Solomon sent",
+     "literal_fr": "et Salomon envoya dire à Joab, 'qu'est-ce qui est arrivé toi, que tu t'es réfugié à l'autel?', et Joab dit, 'parce que j'ai eu peur de toi, je me suis réfugié auprès du SEIGNEUR', et Salomon envoya",
+     "rating": "B",
+     "followed_by": [
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01290": {
+   "refs": [
+    "1KI.2.31"
+   ],
+   "words": [
+    [
+     15,
+     16
+    ]
+   ],
+   "suggestion": "and you shall take away",
+   "suggestion_fr": "et tu ôteras",
+   "readings": [
+    {
+     "text": "והסירת",
+     "literal": "and you shall take away",
+     "literal_fr": "et tu ôteras",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[והסירת היום]",
+     "literal": "and you shall take away today",
+     "literal_fr": "et tu ôteras aujourd'hui",
+     "factors": [
+      1,
+      4
+     ],
+     "followed_by": [
+      "BJ"
+     ]
+    }
+   ]
+  },
+  "01291": {
+   "refs": [
+    "1KI.3.13"
+   ],
+   "words": [
+    [
+     20,
+     21
+    ]
+   ],
+   "suggestion": "all your days / your life long",
+   "suggestion_fr": "tous tes jours / toute ta vie",
+   "readings": [
+    {
+     "text": "כל־ימיך",
+     "literal": "all your days",
+     "literal_fr": "tous tes jours",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      1,
+      4,
+      8
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01292": {
+   "refs": [
+    "1KI.4.5"
+   ],
+   "words": [
+    [
+     12
+    ]
+   ],
+   "suggestion": "priest",
+   "suggestion_fr": "prêtre",
+   "readings": [
+    {
+     "text": "כהן",
+     "literal": "priest",
+     "literal_fr": "prêtre",
+     "rating": "B",
+     "followed_by": [
+      "RSV"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      1,
+      7,
+      9
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01293": {
+   "refs": [
+    "1KI.4.6"
+   ],
+   "words": [
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   "suggestion": "in charge of the house",
+   "suggestion_fr": "(préposé) à la maison",
+   "readings": [
+    {
+     "text": "על־הבית",
+     "literal": "over the house",
+     "literal_fr": "sur la maison",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[על־הבית ואליאב בן יואב על הצבא]",
+     "literal": "over the house, and Eliab, son of Joab, over the army",
+     "literal_fr": "sur la maison, et Eliab, fils de Joab, sur l'armée",
+     "factors": [
+      4,
+      7
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01294": {
+   "refs": [
+    "1KI.4.9"
+   ],
+   "words": [
+    [
+     10,
+     11,
+     12
+    ]
+   ],
+   "suggestion": "and Elon-beth-hanan",
+   "suggestion_fr": "et Elôn-Beth-Hanân",
+   "readings": [
+    {
+     "text": "וְאֵילוֹן בית חנן",
+     "literal": "and Elon-beth-hanan",
+     "literal_fr": "et Elôn-Beth-Hanân",
+     "rating": "B",
+     "followed_by": [
+      "RSV"
+     ]
+    },
+    {
+     "text": "וְאֵילוֹן ובית חנן",
+     "literal": "and Elon and Beth-hanan",
+     "literal_fr": "et Elôn et Beth-Hanân",
+     "factors": [
+      9,
+      12
+     ],
+     "followed_by": [
+      "NEB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "ואילון ובית חנן [= וְאַיָּלוֹן ובית חנן]",
+     "literal": "and Ajjalon and Beth-hanan",
+     "literal_fr": "et Ayyalôn et Beth-Hanân",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    },
+    {
+     "text": "[וְאַיָּלוֹן עד בית חנן]",
+     "literal": "and Ajjalon as far as Beth-hanan",
+     "literal_fr": "et Ayyalôn jusqu'à Beth-Hanân",
+     "factors": [
+      5,
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01295": {
+   "refs": [
+    "1KI.5.6"
+   ],
+   "nav": [
+    "1KI.4.26"
+   ],
+   "words": [
+    [
+     5,
+     6
+    ]
+   ],
+   "suggestion": "forty thousand",
+   "suggestion_fr": "quarante mille",
+   "remark": "See the different number in the parallel passage at 2 Chron 9.25. The difference of the two passages should be maintained.",
+   "remark_fr": "Voir le chiffre différent en 2 Ch 9.25. La différence textuelle des deux passages ne devrait pas être supprimée.",
+   "readings": [
+    {
+     "text": "ארבעים אלף",
+     "literal": "forty thousand",
+     "literal_fr": "quarante mille",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB"
+     ]
+    },
+    {
+     "text": "[ארבעת אלפים]",
+     "literal": "four thousand",
+     "literal_fr": "quatre mille",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01296": {
+   "refs": [
+    "1KI.5.14"
+   ],
+   "nav": [
+    "1KI.4.34"
+   ],
+   "words": [
+    [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The two expressions, <h>מכל</h> in vs. 14a and <h>מאת כל</h> in vs. 14b, do not have quite the same meaning. This difference in meaning may be rendered as follows: \"and there came (representatives) from all the peoples to hear the wisdom of Solomon, (they came) on behalf of all the kings of the earth who had heard of his wisdom\".",
+   "remark_fr": "Les deux expressions, <h>מכל</h> en vs. 14a et <h>מאת כל</h> en vs. 14b, n'ont pas exactement le même sens. Cette différence de sens pourrait être rendue comme suit: \"et il venait (des représentants) de tous les peuples pour entendre la sagesse de Salomon, (ils venaient) de la part de tous les rois de la terre qui avaient entendu parler de sa sagesse\".",
+   "readings": [
+    {
+     "text": "מאת כל־מלכי הארץ",
+     "literal": "from all the kings of the earth",
+     "literal_fr": "de tous les rois de la terre",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ויקח מנחה מאת כל־מלכי הארץ]",
+     "literal": "and he took gifts from all the kings of the earth",
+     "literal_fr": "et il reçut un tribut de tous les rois de la terre",
+     "factors": [
+      4,
+      5
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01297": {
+   "refs": [
+    "1KI.5.25"
+   ],
+   "nav": [
+    "1KI.5.11"
+   ],
+   "words": [
+    [
+     13,
+     14,
+     15
+    ]
+   ],
+   "suggestion": "and twenty cors",
+   "suggestion_fr": "et vingt kors",
+   "remark": "See the textual difference in the parallel passage of 2 Chron 2.9. The harmonization of the two text forms should be resisted.",
+   "remark_fr": "Voir la différence du texte dans le passage parallèle de 2 Ch 2.9. Il ne faut pas harmonizer les deux formes textuelles.",
+   "readings": [
+    {
+     "text": "ועשרים כר",
+     "literal": "and twenty cors",
+     "literal_fr": "et vingt kors",
+     "rating": "C",
+     "followed_by": [
+      "NEB"
+     ]
+    },
+    {
+     "text": "[ועשרים אלף כר]",
+     "literal": "and twenty thousand cors",
+     "literal_fr": "et vingt mille kors",
+     "factors": [
+      4,
+      5
+     ],
+     "followed_by": [
+      "RSV*"
+     ]
+    },
+    {
+     "text": "[ועשרים אלף בת]",
+     "literal": "and twenty thousand baths",
+     "literal_fr": "et vingt mille baths",
+     "factors": [
+      4,
+      5
+     ],
+     "followed_by": [
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01298": {
+   "refs": [
+    "1KI.6.2"
+   ],
+   "words": [
+    [
+     17,
+     18
+    ]
+   ],
+   "suggestion": "and thirty",
+   "suggestion_fr": "et trente",
+   "readings": [
+    {
+     "text": "ושלשים",
+     "literal": "and thirty",
+     "literal_fr": "et trente",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[וחמש ועשרים]",
+     "literal": "and twenty-five",
+     "literal_fr": "et vingt-cinq",
+     "factors": [
+      1,
+      9
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01299": {
+   "refs": [
+    "1KI.6.8"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "suggestion": "the entrance to the middle storey",
+   "suggestion_fr": "l'entrée de l'étage intermédiaire",
+   "remark": "These storeys seem to have been open arcades or galeries. Therefore it was necessary to speak, not about the entrance of the open ground-floor, but about the entrances of the first (or middle) and of the second (or highest) floor.",
+   "remark_fr": "Ces étages semblent avoir été des arcades ou galeries ouvertes. Pour cette raison il fallut expliquer non pas l'accès aux arcades ouvertes du rez-de-chaussée, mais bien l'accès au premier étage (l'étage intermédiaire) et au deuxième (l'étage supérieur).",
+   "readings": [
+    {
+     "text": "פתח הצלע התיכנה",
+     "literal": "the entrance of the middle storey",
+     "literal_fr": "l'entrée de l'étage intermédiaire",
+     "rating": "B"
+    },
+    {
+     "text": "[פתח הצלע התחתנה]",
+     "literal": "the entrance of the lower storey",
+     "literal_fr": "l'entrée de l'étage inférieur",
+     "factors": [
+      4,
+      9
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01300": {
+   "refs": [
+    "1KI.6.15"
+   ],
+   "words": [
+    [
+     16,
+     17,
+     18,
+     19
+    ]
+   ],
+   "suggestion": "to the walls of the ceiling",
+   "suggestion_fr": "jusqu'aux parois du plafond",
+   "remark": "The variants, ancient and modern, are obviously attempts to make the MT which is difficult, intelligible, for the precise meaning of this architectural term has been lost. Perhaps these \"ceiling-walls\" refer to the upper part of the walls. See also the following case.",
+   "remark_fr": "Les variantes anciennes et modernes sont des essais évidents pour trouver un sens au TM qui est difficile. Car nous ne connaissons plus la portée exacte de cette terminologie architecturale. Peut-être ces \"parois du plafond\" signifient-elles la partie supérieure des parois. Voir aussi le cas suivant.",
+   "readings": [
+    {
+     "text": "עד־קירות הספן",
+     "literal": "to the walls of the ceiling",
+     "literal_fr": "jusqu'aux parois du plafond",
+     "rating": "D"
+    },
+    {
+     "text": "[עד־קורות הספן]",
+     "literal": "to the rafters of the ceiling",
+     "literal_fr": "jusqu'aux poutres du plafond",
+     "factors": [
+      4,
+      9
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01301": {
+   "refs": [
+    "1KI.6.16"
+   ],
+   "words": [
+    [
+     18,
+     19,
+     20
+    ]
+   ],
+   "suggestion": "to the walls (of the ceiling)",
+   "suggestion_fr": "jusqu'aux parois (du plafond)",
+   "remark": "See preceding case, Remark",
+   "remark_fr": "Voir le cas précédent, Remarque",
+   "readings": [
+    {
+     "text": "עד־הקירות",
+     "literal": "to the walls",
+     "literal_fr": "jusqu'aux parois",
+     "rating": "D"
+    },
+    {
+     "text": "[עד־הקורות]",
+     "literal": "to the rafters",
+     "literal_fr": "jusqu'aux poutres",
+     "factors": [
+      4,
+      9
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01302": {
+   "refs": [
+    "1KI.6.17"
+   ],
+   "words": [
+    [
+     12,
+     13
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "There are two possible ways of interpreting <h>לִפְנָי</h>: (i) as an adverbial form, with the meaning “in front\"; (ii) as the Ketiv for: <h>לְפָנִים</h>, with the adverbial meaning \"in front\".",
+   "remark_fr": "Deux interprétations de <h>לִפְנָי</h> sont possibles: (i) comme adverbe, avec le sens \"antérieur\"; (ii) comme Ketiv pour: <h>לְפָנִים</h>, avec le sens adverbial \"antérieur\".",
+   "readings": [
+    {
+     "text": "לפני",
+     "literal": "in front",
+     "literal_fr": "antérieur",
+     "rating": "C"
+    },
+    {
+     "text": "[לפני הדביר]",
+     "literal": "before the inner sanctuary",
+     "literal_fr": "devant le sanctuaire intérieur",
+     "factors": [
+      1,
+      4
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01303": {
+   "refs": [
+    "1KI.6.20"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "V. 20 may be translated as follows: \"and in front of the inner sanctuary, (whose) twenty cubits' length, twenty cubits' width and twenty cubits' height he overlaid with pure gold, he overlaid (with gold) an altar of cedar\".",
+   "remark_fr": "On doit comprendre le vs. 20 comme suit: \"et devant le sanctuaire intérieur, (dont) il revêtit la longueur de vingt coudées, la largeur de vingt coudées et la hauteur de vingt coudées d'or fin, il revêtit (d'or) un autel de cèdre\".",
+   "readings": [
+    {
+     "text": "ולפני הדביר",
+     "literal": "and in front of the inner sanctuary",
+     "literal_fr": "et devant le sanctuaire intérieur",
+     "rating": "D",
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "[והדביר]",
+     "literal": "and the inner sanctuary",
+     "literal_fr": "et le sanctuaire intérieur",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01304": {
+   "refs": [
+    "1KI.6.34"
+   ],
+   "words": [
+    [
+     15
+    ]
+   ],
+   "suggestion": "leaves",
+   "suggestion_fr": "vantaux",
+   "readings": [
+    {
+     "text": "קלעים",
+     "literal": "curtains",
+     "literal_fr": "des rideaux",
+     "factors": [
+      12
+     ]
+    },
+    {
+     "text": "[צְלָעִים]",
+     "literal": "leaves (of the door)",
+     "literal_fr": "des vantaux",
+     "rating": "C",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01305": {
+   "refs": [
+    "1KI.7.2"
+   ],
+   "words": [
+    [
+     20
+    ]
+   ],
+   "suggestion": "four",
+   "suggestion_fr": "quatre",
+   "readings": [
+    {
+     "text": "ארבעה",
+     "literal": "four",
+     "literal_fr": "quatre",
+     "rating": "B",
+     "followed_by": [
+      "NEB",
+      "BJ"
+     ]
+    },
+    {
+     "text": "[שלשה]",
+     "literal": "three",
+     "literal_fr": "trois",
+     "factors": [
+      1,
+      5,
+      4
+     ],
+     "followed_by": [
+      "RSV*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01306": {
+   "refs": [
+    "1KI.7.2"
+   ],
+   "words": [
+    [
+     24,
+     25
+    ]
+   ],
+   "suggestion": "and beams",
+   "suggestion_fr": "et des madriers",
+   "remark": "<h>כְּרֻתֹת</h>, \"beams\" occurs only in 6.36, 7.12 and here.",
+   "remark_fr": "<h>כְּרֻתֹת</h>, \"des madriers\" ne se trouve qu'en 6.36, 7.12 et ici.",
+   "readings": [
+    {
+     "text": "וכרתות",
+     "literal": "and beams",
+     "literal_fr": "et des madriers",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[וכתרות]",
+     "literal": "and capitals",
+     "literal_fr": "et des chapiteaux",
+     "factors": [
+      4,
+      12
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01307": {
+   "refs": [
+    "1KI.7.5"
+   ],
+   "words": [
+    [
+     5,
+     6,
+     7
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "vs. 5a may be translated as follows: \"and all the doors and jambs (were) rectangular in frame\".",
+   "remark_fr": "Le vs. 5a peut se traduire ainsi: \"et toutes les portes et les montants (étaient) à cadre rectangulaire\".",
+   "readings": [
+    {
+     "text": "והמזוזות",
+     "literal": "and the door-posts",
+     "literal_fr": "et les montants",
+     "rating": "B",
+     "followed_by": [
+      "BJ"
+     ]
+    },
+    {
+     "text": "[והמחזות]",
+     "literal": "and the windows",
+     "literal_fr": "et les fenêtres",
+     "factors": [
+      1,
+      5
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01308": {
+   "refs": [
+    "1KI.7.9"
+   ],
+   "words": [
+    [
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ]
+   ],
+   "suggestion": "and from outside as far as the great court / and on the outer side as far as the great court",
+   "suggestion_fr": "et de l'extérieur jusqu'à la grande cour / et du côté extérieur jusqu'à la grande cour",
+   "remark": "The Hebrew basis of NEB is either the text given by Brockington (identical with RSV's Hebrew basis) or the text given here, which results fromthe literal retranslation of NEB's English text into Hebrew.",
+   "remark_fr": "La base hébraïque de NEB est ou bien le texte que donne Brockington (identique avec la base hébraïque de RSV) ou bien le texte indiqué ci-dessus et résultant d'une retraduction littérale du texte anglais de NEB en hébreu.",
+   "readings": [
+    {
+     "text": "ומחוץ עד־החצר הגדולה",
+     "literal": "and from outside to the great court",
+     "literal_fr": "et de l'extérieur jusqu'à la grande cour",
+     "rating": "B",
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ומחצר בית יהוה עד החצר הגדולה]",
+     "literal": "and from the court of the house of the LORD to the great court",
+     "literal_fr": "et de la cour de la maison du SEIGNEUR jusqu'à la grande cour",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "RSV*"
+     ]
+    },
+    {
+     "text": "[ומחצר הבית עד החצר הגדלה]",
+     "literal": "and from the court of the house to the great court",
+     "literal_fr": "et de la cour de la maison à la grande cour",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01309": {
+   "refs": [
+    "1KI.7.12"
+   ],
+   "words": [
+    [
+     11
+    ]
+   ],
+   "suggestion": "beams",
+   "suggestion_fr": "des madriers",
+   "remark": "See above, 7.2 (2°) Remark.",
+   "remark_fr": "Voir ci-dessus, 7.2 (2°) Remarque.",
+   "readings": [
+    {
+     "text": "כרתת",
+     "literal": "beams",
+     "literal_fr": "des madriers",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01310": {
+   "refs": [
+    "1KI.7.15"
+   ],
+   "words": [
+    [
+     16,
+     17,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ]
+   ],
+   "suggestion": "See Remarks l, 2, and 3",
+   "suggestion_fr": "Voir Remarques l, 2 et 3",
+   "remark": "1. Translators who use notes may quote the parallel passage of Jer 52.21 in its specific form in a note. 2. The MT makes use of a typical elliptic figure of speech: when speaking of the first column and its height, it is understood that the same applies to the second column too; when speaking, then, of the second column and its circumference, it is understood again that the same applies to the first column also. Therefore, vs. 15b might be translated thus: \"eighteen cubits was the height of one (of those two) columns, and a line of twelve cubits measured the circumference of the other (of those two columns)\" (i.e. of each column). 3. The Septuagint reading: \"and a line ... measured it, and the thickness of the column (was) four fingers, (it was) hollow, and thus (was) the second column\" is partially expanded from Jer 52.21. 4. The translations of RSV and NEB are conjectural inasmuch as they do not follow the Septuagint of 7.15 in every detail.",
+   "remark_fr": "1. Les traducteurs qui utilisent des notes peuvent ajouter en note le passage parallèle de Jr 52.21 en sa forme spécifique. 2. Le TM emploie une figure de style typique, uneellipse. En effet, en parlant de la première colonne et de sa hauteur, la proposition suppose sans autre que la même chose vaut aussi pour la seconde colonne, et en parlant de la deuxième colonne et de son épaisseur, elle entend appliquer la même chose à la première colonne également. Le vs. 15b se traduirait donc ainsi: \"dix-huit coudées était la hauteur de l'une (de ces deux)colonnes, et un fil de douze coudées mesurait l'épaisseur de l'autre (de ces deux colonnes)\" (c'est-à-dire de chacune des deux colonnes). 3. La leçon de la Septante: \"et un fil ... la mesura, et l'épaisseur de la colonne fut de quatre doigts, (elle était) creuse, et ainsi (fut) la deuxième colonne\" est complétée par des elements qui viennent de Jr 52.21. 4. Les traductions de RSV et NEB sont des conjectures dans la mesure où elles ne suivent pas la Septante de 7.15 dans tous les détails.",
+   "readings": [
+    {
+     "text": "וחוט ... יסב את־העמוד השני",
+     "literal": "and a line ... encompassed the second pillar",
+     "literal_fr": "et un fil ... entoura la seconde colonne",
+     "rating": "B"
+    },
+    {
+     "text": "[וחוט ... יסב אתו ועביו ארבע אצבעות נבוב וכן העמוד השני]",
+     "literal": "and a line ... encompassed it and its thickness (was) four fingers, (it was) hollow, and thus (was) the second pillar",
+     "literal_fr": "et un fil ... l'entoura, et son épaisseur (était) de quatre doigts, (elle était) creuse, et ainsi (fut) la deuxième colonne",
+     "factors": [
+      5,
+      13,
+      14
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*"
+     ]
+    },
+    {
+     "text": "[וחוט ... יסב אתו וכן העמוד השני]",
+     "literal": "and a line ... encompassed it, and thus (was) the second pillar",
+     "literal_fr": "et un fil ... l'entoura, et ainsi (fut) la deuxième colonne",
+     "factors": [
+      4,
+      5
+     ],
+     "followed_by": [
+      "BJ",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01311": {
+   "refs": [
+    "1KI.7.17"
+   ],
+   "words": [
+    [
+     15,
+     21,
+     22
+    ]
+   ],
+   "suggestion": "seven ... and seven",
+   "suggestion_fr": "sept ... et sept",
+   "readings": [
+    {
+     "text": "שבעה ... ושבעה",
+     "literal": "seven ... and seven",
+     "literal_fr": "sept ... et sept",
+     "rating": "B",
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "[שבכה ... ושבכה]",
+     "literal": "a net ... and a net",
+     "literal_fr": "un filet ... et un filet",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01312": {
+   "refs": [
+    "1KI.7.18"
+   ],
+   "words": [
+    [
+     3,
+     4,
+     5
+    ]
+   ],
+   "suggestion": "the pillars",
+   "suggestion_fr": "les colonnes",
+   "readings": [
+    {
+     "text": "את־העמודים",
+     "literal": "the pillars",
+     "literal_fr": "les colonnes",
+     "rating": "C"
+    },
+    {
+     "text": "את־הרמנים",
+     "literal": "the pomegranates",
+     "literal_fr": "les grenades",
+     "factors": [
+      4,
+      5
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01313": {
+   "refs": [
+    "1KI.7.18"
+   ],
+   "words": [
+    [
+     23,
+     24
+    ]
+   ],
+   "suggestion": "of the pillars",
+   "suggestion_fr": "des colonnes",
+   "remark": "The MT is corrupt, but the 53 MSS which replace <h>הרמנים</h>, \"of the pomegranates\" by <h>העמודים</h>, \"of pillars\", may have done so by conjecture.",
+   "remark_fr": "Le TM est corrompu, mais il se peut que les 53 MSS qui ont remplacé <h>הרמנים</h> , \"des grenades par <h>העמודים</h>, des colonnes\", l’aient fait par conjecture.",
+   "readings": [
+    {
+     "text": "הרמנים",
+     "literal": "of the pomegranates",
+     "literal_fr": "des grenades",
+     "factors": [
+      12
+     ]
+    },
+    {
+     "text": "העמודים",
+     "literal": "of the pillars",
+     "literal_fr": "des colonnes",
+     "rating": "C",
+     "followed_by": [
+      "RSV"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01314": {
+   "refs": [
+    "1KI.7.24"
+   ],
+   "words": [
+    [
+     10,
+     11,
+     13
+    ]
+   ],
+   "suggestion": "ten per cubit",
+   "suggestion_fr": "dix par coudée",
+   "readings": [
+    {
+     "text": "עשר באמה",
+     "literal": "ten per cubit",
+     "literal_fr": "dix par coudée",
+     "rating": "A",
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "[שלשים באמה]",
+     "literal": "thirty per cubit",
+     "literal_fr": "trente par coudée",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01315": {
+   "refs": [
+    "1KI.8.9"
+   ],
+   "words": [
+    [
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "suggestion": "See Remark 1",
+   "suggestion_fr": "Voir Remarque 1",
+   "remark": "1. The meaning of <h>אשר</h> (2°) in this relative clause is: \"by which\". The phrase may therefore be translated: \"there was nothing in the ark except the two tablets of stone, which Moses placed there at Horeb, by which the LORD made (a covenant) with the Israelites ...\". 2. See also the same expression in the parallel passage of 2 Chron 5.10.",
+   "remark_fr": "1. Le sens de <h>אשר</h> (2°) dans cette phrase relative est \"par quoi\". On pourrait donc traduire la phrase comme suit: \"il n'y avait dans l'arche rien d'autre que les deux tables de pierre que Moïse y avait déposées à l'Horeb, par lesquelles le SEIGNEUR avait conclu (une alliance) avec les Israélites ...\". 2. Voir aussi la même expression dans le passage parallèle en 2 Ch 5.10.",
+   "readings": [
+    {
+     "text": "בחרב אשר כרת יהוה",
+     "literal": "at Horeb, which the LORD had cut (a covenant)",
+     "literal_fr": "à Horeb, que le SEIGNEUR avait coupé (une alliance)",
+     "rating": "A",
+     "followed_by": [
+      "RSV"
+     ]
+    },
+    {
+     "text": "[בחרב לחות הברית אשר כרת יהוה]",
+     "literal": "at Horeb, the tablets of the covenant which the LORD made",
+     "literal_fr": "à l'Horeb, les tables de l'alliance que le SEIGNEUR conclut",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01316": {
+   "refs": [
+    "1KI.8.12"
+   ],
+   "words": [
+    [
+     4,
+     5
+    ]
+   ],
+   "suggestion": "the LORD has said",
+   "suggestion_fr": "le SEIGNEUR a dit",
+   "remark": "1. The rendering of this verse by the Septuagint is placed after vs. 53 in a fuller form. 2. Translators who use notes might indicate this in a note as follows: \"For this verse, the Septuagint reads after vs. 53: 'the LORD has established the sun in the heavens, (but) he has said ... '.\" 3. The MT may be the abreviation of an originally fuller form, but that form is not given us by the Septuagint. For the Septuagint text surely is a secondary development.",
+   "remark_fr": "1. La traduction de ce verset par la Septante se trouve après le vs. 53 sous une forme amplifiée. 2. Les traducteurs qui se servent de notes pourraient indiquer ceci en note: \"La Septante place le texte de ce vs. après le vs. 53 sous une forme différente: 'le SEIGNEUR a établi le soleil dans les cieux, (mais) il a dit ... '.\" 3. Il est possible que le TM soit l'abrégé d'une forme plus développée primitivement, mais ce n'était pas la forme présentée par la Septante. Car celle-ci est sûrement secondaire.",
+   "readings": [
+    {
+     "text": "יהוה אמר",
+     "literal": "the LORD has said",
+     "literal_fr": "le SEIGNEUR a dit",
+     "rating": "C",
+     "followed_by": [
+      "BJ"
+     ]
+    },
+    {
+     "text": "[שמש הכין בשמים יהוה אמר]",
+     "literal": "the LORD has established the sun in the heavens, he has said",
+     "literal_fr": "le SEIGNEUR a établi le soleil dans les cieux, il a dit",
+     "factors": [
+      13
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01317": {
+   "refs": [
+    "1KI.8.27"
+   ],
+   "words": [
+    [
+     5
+    ]
+   ],
+   "suggestion": "God",
+   "suggestion_fr": "Dieu",
+   "readings": [
+    {
+     "text": "אלהים",
+     "literal": "God",
+     "literal_fr": "Dieu",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[אלהים את־האדם]",
+     "literal": "God with man",
+     "literal_fr": "Dieu avec l'homme",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01318": {
+   "refs": [
+    "1KI.8.31"
+   ],
+   "words": [
+    [
+     7,
+     8
+    ]
+   ],
+   "suggestion": "See Rem. 1",
+   "suggestion_fr": "Voir Rem. 1",
+   "remark": "1. The beginning of vs. 31 may be translated as follows: \"if a man were to sin against his neighbour and be subjected to (lit. and if they lend him) an oath in order to make him bind himself by imprecation, when he comes (for) the oath ... 2. See 2 Chron 6.22 for a similar textual difficulty.",
+   "remark_fr": "1. Le début du vs. 31 a le sens suivant: \"si un homme pèche contre son prochain, et si on lui soumet (litt. si on lui prête) un serment afin de le faire se lier par imprécation, quand il vient (pour) le serment ...\". 2. Voir une difficulté textuelle analoque en 2 Ch 6.22.",
+   "readings": [
+    {
+     "text": "ונשׁא",
+     "literal": "and he lends / and one lends",
+     "literal_fr": "et il prête/ et on prête",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "ונשׂא",
+     "literal": "and he takes up",
+     "literal_fr": "et il lève",
+     "factors": [
+      8,
+      12
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01319": {
+   "refs": [
+    "1KI.8.36"
+   ],
+   "words": [
+    [
+     10
+    ]
+   ],
+   "suggestion": "of your servants",
+   "suggestion_fr": "de tes serviteurs",
+   "remark": "See the same textual difficulty in the parallel passage of 2 Chron 6.27.",
+   "remark_fr": "Voir la même difficulté textuelle dans le passage parallèle de 2 Chr 6.27.",
+   "readings": [
+    {
+     "text": "עבדיך",
+     "literal": "of your servants",
+     "literal_fr": "de tes serviteurs",
+     "rating": "C",
+     "followed_by": [
+      "RSV",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[עבדך]",
+     "literal": "of your servant",
+     "literal_fr": "de ton serviteur",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ"
+     ]
+    }
+   ]
+  },
+  "01320": {
+   "refs": [
+    "1KI.8.37"
+   ],
+   "words": [
+    [
+     20,
+     21,
+     22
+    ]
+   ],
+   "suggestion": "See Remark 1",
+   "suggestion_fr": "Voir Remarque 1",
+   "remark": "1. The MT is an inverted construct state. The meaning of the expression is \"the gates of his land\", i.e. \"the region of its borderlands\". 2. See the same expression in the parallel passage of 2 Chron 6.28.",
+   "remark_fr": "1. Il s'agit d'un état construit inversé. Le sens de l'expression est \"les portes de son pays\", c'est-à-dire \"la région de ses marches\". 2. Voir la même expression dans le passage parallèle de 2 Chr 6.28.",
+   "readings": [
+    {
+     "text": "בארץ שעריו",
+     "literal": "in the land of his gates",
+     "literal_fr": "dans le pays de ses portes",
+     "rating": "C",
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "[באחד שעריו]",
+     "literal": "in one of his gates",
+     "literal_fr": "dans une de ses portes",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01321": {
+   "refs": [
+    "1KI.8.65"
+   ],
+   "words": [
+    [
+     31,
+     32,
+     33,
+     34,
+     35,
+     36
+    ]
+   ],
+   "suggestion": "and seven days, fourteen days",
+   "suggestion_fr": "et sept jours, quatorze jours",
+   "readings": [
+    {
+     "text": "ושבעת ימים ארבעה עשר יום",
+     "literal": "and seven days, fourteen days",
+     "literal_fr": "et sept jours, quatorze jours",
+     "rating": "B",
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      4,
+      9
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01322": {
+   "refs": [
+    "1KI.9.8"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ]
+   ],
+   "suggestion": "and this house will become a ruin",
+   "suggestion_fr": "et cette maison deviendra une ruine",
+   "remark": "The MT has been altered by a correction of the scribes (called: tiqqun soferim). In the parallel passage of 2 Chron 7.21, the MT, which may well be the original text there, already presupposes an interpretation of 1 Kings 9.8 in harmony with this emendation of the scribes.",
+   "remark_fr": "Le TM a subi une altération délibérée par une correction des scribes (appelée tiqqûn soferîm). Dans le passage parallèle de 2 Ch 7.21, le TM, qui peut bien représenter le texte original là, présuppose déjà une interprétation de 1 R 9.8 en conformité avec cette correction des scribes.",
+   "readings": [
+    {
+     "text": "והבית הזה יהיה עליון",
+     "literal": "and this house shall be high",
+     "literal_fr": "et cette maison sera haute",
+     "factors": [
+      7
+     ]
+    },
+    {
+     "text": "[והבית הזה העליון]",
+     "literal": "and this sublime house",
+     "literal_fr": "et cette maison sublime",
+     "factors": [
+      7,
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    },
+    {
+     "text": "[והבית הזה יהיה לעיין]",
+     "literal": "and this house shall become a ruin",
+     "literal_fr": "et cette maison deviendra une ruine",
+     "rating": "C",
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01323": {
+   "refs": [
+    "1KI.10.1"
+   ],
+   "words": [
+    [
+     8,
+     9,
+     10
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The expression <h>לשם יהוה</h> in this context may be translated as follows: \"now when the queen of Sheba heard of the renown of Solomon to the glory of the LORD ...\"",
+   "remark_fr": "On peut comprendre l'expression <h>לשם יהוה</h> dans ce contexte ainsi: \"or la reine de Saba entendait publier la renommée de Salomon à la gloire du Seigneur ...\"",
+   "readings": [
+    {
+     "text": "לשם יהוה",
+     "literal": "to the name of the LORD",
+     "literal_fr": "au nom du SEIGNEUR",
+     "rating": "B",
+     "followed_by": [
+      "RSV"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      4,
+      1
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01324": {
+   "refs": [
+    "1KI.10.8"
+   ],
+   "words": [
+    [
+     2
+    ]
+   ],
+   "suggestion": "your wives",
+   "suggestion_fr": "tes femmes",
+   "remark": "The MT has been changed by another emendation of the scribes who wanted to cancel the mention of Solomon's badly reputed women. But in the parallel passage of 2 Chr 9.7 the MT seems to be original and reflects, therefore, the same tendency which led the scribes to the correction of the original text in 1 Kings 10.8.",
+   "remark_fr": "Le TM a été modifié par une autre correction de scribes qui voulaient supprimer la mention des femmes de Salomon à cause de leur si mauvaise réputation. Par contre, dans le passage parallèle de 2 Ch 9.7, le TM semble être original. Il reflète donc la même tendance qui a conduit les scribes à corriger le texte original en 1 R 10.8.",
+   "readings": [
+    {
+     "text": "אנשיך",
+     "literal": "your men",
+     "literal_fr": "tes hommes",
+     "factors": [
+      7
+     ],
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "[נשיך]",
+     "literal": "your wives",
+     "literal_fr": "tes femmes",
+     "rating": "C",
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01325": {
+   "refs": [
+    "1KI.10.15"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   ],
+   "suggestion": "apart from (that which came from) the agents (lit. men) of the (great) merchants",
+   "suggestion_fr": "sans compter (ce qui venait des) agents (litt. hommes) des (grands) marchands",
+   "remark": "See the parallel passage in 2 Chron 10.15 where the text of the MT is the same.",
+   "remark_fr": "Voir le passage parallèle en 2 Ch 10.15 où le texte dans le TM est identique.",
+   "readings": [
+    {
+     "text": "לבד מאנשי התרים",
+     "literal": "apart from the men of the merchants",
+     "literal_fr": "sans compter les hommes des marchands",
+     "rating": "C",
+     "followed_by": [
+      "RSV",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[לבד מענשי התרים]",
+     "literal": "apart from the tolls of the merchants",
+     "literal_fr": "sans compter les redevances des marchands",
+     "factors": [
+      3,
+      4
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01326": {
+   "refs": [
+    "1KI.10.16"
+   ],
+   "words": [
+    [
+     6
+    ]
+   ],
+   "suggestion": "two hundred",
+   "suggestion_fr": "deux cents",
+   "readings": [
+    {
+     "text": "מאתים",
+     "literal": "two hundred",
+     "literal_fr": "deux cents",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[שלש מאות]",
+     "literal": "three hundred",
+     "literal_fr": "trois cents",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01327": {
+   "refs": [
+    "1KI.10.28"
+   ],
+   "words": [
+    [
+     8,
+     9
+    ]
+   ],
+   "suggestion": "See the next case",
+   "suggestion_fr": "Voir au cas suivant",
+   "remark": "See the next case with its Remarks.",
+   "remark_fr": "Voir le cas suivant avec ses Remarques",
+   "readings": [
+    {
+     "text": "ממצרים",
+     "literal": "from Egypt",
+     "literal_fr": "d'Egypte",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ממצור]",
+     "literal": "from Muzur",
+     "literal_fr": "de Muçur",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01328": {
+   "refs": [
+    "1KI.10.28"
+   ],
+   "words": [
+    [
+     10,
+     11,
+     16
+    ]
+   ],
+   "suggestion": "See Remarks 1 and 2",
+   "suggestion_fr": "Voir Remarques 1 et 2",
+   "remark": "1. The first name, <h>מצרים</h> usually means \"Egypt\" in the Old Testament. The name may designate here a region in upper Mesopotamia. Translators who use notes may either transliterate the name by \"Mizrajim\", in order to avoid confusion with Egypt, saying in a note that this countryis to be sought in northern Mesopotamia, or translate as everywhere else by \"Egypt\" explaining that this Egypt is distinct from the land of the Nile and must be located in the upper part of Mesopotamia. The same observation applies also to the land <h>מצרים</h>, \"Mizrajim\" or \"Egypt\" of 2 Chron 1.16 and 9.28. 2. The second name <h>מקוה</h> has been misunderstood by some old exegetical traditions, which took it as a common noun meaning \"from a pool or collection\" instead of understanding it as a place name. The translation of the word as a place name, therefore, does not imply a textual change, but a certain understanding of the MT. (J's suggestion of such a textual change is quite unnecessary.) This country may possibly be Cilicia. 3. The same judgments and remarks hold good for the parallel passage in 2 Chron 1.16.",
+   "remark_fr": "1. Dans l'Ancien Testament, le premier nom <h>מצרים</h> signifie d'ordinaire l'Egypte. Il paraît désigner ici une région dans la haute Mésopotamie. Les traducteurs qui utilisent des notes peuvent ou bien transcrire le nom par \"Miçrayîm\" pour écarter la confusion avec l'Egypte en indiquant qu'il s'agit vraisemblablement d'un pays dans le nord de la Mésopotamie, ou bien traduire comme partout ailleurs par \"Egypte\" en précisant que ce n'est pas le pays du Nil, mais une autre région sise en Haute-Mésopotamie. La même observation vaut également pour le pays <h>מצרים</h> en 2 Ch 1.16 et 9.28. 2. Le deuxième nom <h>מקוה</h> a été mal interprété par certaines traditions exégétiques anciennes. Celles-ci, en effet, le prenaient comme nom commun signifiant \"d'un réservoir ou rassemblement\" au lieu de le comprendre comme nom de lieu. Lorsqu'on traduit donc cette expression par un nom de lieu, on ne change pas le TM, mais on en donne une certaine interprétation. (C'est pourquoi la suggestion de J de présupposer un autre texte comme base de sa traduction n'est pas nécessaire.) Il s'agit peut-être de la Cilicie. 3. Les mêmes jugements et remarques valent pour le passage parallèle de 2 Ch 1.16.",
+   "readings": [
+    {
+     "text": "וּמִקְוֵה ... מִקְוֵה",
+     "literal": "and a reservoir ... a reservoir / and from Kueh ... from Kueh",
+     "literal_fr": "et un rassemblement ... un rassemblement / et de Quwé ... de Quwé",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01329": {
+   "refs": [
+    "1KI.11.7"
+   ],
+   "words": [
+    [
+     7,
+     8
+    ]
+   ],
+   "suggestion": "the filth of Moab",
+   "suggestion_fr": "la saleté de Moab",
+   "readings": [
+    {
+     "text": "שקץ מואב",
+     "literal": "the abomination of Moab",
+     "literal_fr": "l'abomination de Moab",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[אלהי מואב]",
+     "literal": "the god of Moab",
+     "literal_fr": "le dieu de Moab",
+     "factors": [
+      6,
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01330": {
+   "refs": [
+    "1KI.11.7"
+   ],
+   "words": [
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   "suggestion": "and for Molech",
+   "suggestion_fr": "et à Molek",
+   "remark": "See 2 Sam 12.30, Remarks, for textual problems with this same proper name.",
+   "remark_fr": "Voir 2 S 12.30, Remarques, pour des problèmes textuels avec ce même nom propre.",
+   "readings": [
+    {
+     "text": "ולמלך",
+     "literal": "and to Molech",
+     "literal_fr": "et à Molek",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ולמלכם]",
+     "literal": "and for Milcom",
+     "literal_fr": "et à Milkôm",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01331": {
+   "refs": [
+    "1KI.11.7"
+   ],
+   "words": [
+    [
+     19,
+     20,
+     21
+    ]
+   ],
+   "suggestion": "the abomination of the Ammonites",
+   "suggestion_fr": "l'abomination des Ammonites",
+   "readings": [
+    {
+     "text": "שקץ בני עמון",
+     "literal": "the abomination of the sons of Ammon",
+     "literal_fr": "l'abomination des fils d'Ammôn",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[אלהי בני עמון]",
+     "literal": "the god of the sons of Ammon",
+     "literal_fr": "le dieu des fils d'Ammôn",
+     "factors": [
+      6,
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01332": {
+   "refs": [
+    "1KI.11.24"
+   ],
+   "words": [
+    [
+     9,
+     10,
+     11,
+     12
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The incision <h>בהרג דוד אתם</h>, \"after David killed them\" gives the reason for his going to Damascus.",
+   "remark_fr": "L'incise <h>בהרג דוד אתם</h>, \"quand David les tua\" donne la raison pourquoi il s'en alla à Damas.",
+   "readings": [
+    {
+     "text": "בהרג דוד אתם",
+     "literal": "when David killed them",
+     "literal_fr": "quand David les tua",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "01333": {
+   "refs": [
+    "1KI.11.25"
+   ],
+   "words": [
+    [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   ],
+   "suggestion": "in addition to the harm which Hadad (did)",
+   "suggestion_fr": "en plus du malheur que (fit) Hadad",
+   "remark": "1. The expression <h>ואת־הרעה</h>, \"and the harm\" should be understood as complementary: \"in addition to the harm\". 2. NEB and J read this phrase after vs. 22. The transposition is conjectural, in so far as the Septuagint reads vs. 25 after vs. 22 only because it has omitted verses 23-24. See the following two cases.",
+   "remark_fr": "1. On doit comprendre l'expression <h>ואת־הרעה</h>, \"et le malheur\" comme un complément: \"en plus du malheur\". 2. NEB et J donnent cette phrase après le vs. 22. La transposition est une conjecture en ce sens que la Septante traduit le vs. 25 après le vs. 22 pour la seule raison qu'elle omet les versets 23-24. Voir les deux cas suivants.",
+   "readings": [
+    {
+     "text": "ואת־הרעה אשר הדד",
+     "literal": "and the evil which Hadad (did)",
+     "literal_fr": "et le mal que (fit) Hadad",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[זאת הרעה אשר עשה הדד]",
+     "literal": "this (is) the evil which Hadad did",
+     "literal_fr": "voici le mal que fit Hadad",
+     "factors": [
+      4,
+      6
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    },
+    {
+     "text": "[זאת הרעה אִשַּׁר הדד]",
+     "literal": "this (is) the evil (which) Hadad caused",
+     "literal_fr": "voici le mal (que) Hadad causa",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "01334": {
+   "refs": [
+    "1KI.11.25"
+   ],
+   "words": [
+    [
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "suggestion": "and he abhorred Israel",
+   "suggestion_fr": "et il prit Israël en aversion",
+   "remark": "In this and the following case, NEB*, J* and L* transpose their translations of these phrases to follow vs. 22. This transposition is conjectural in as much as the Septuagint reads vs. 25 after vs. 22 only because it has omitted verses 23-24. See the preceding case also.",
+   "remark_fr": "Dans ce cas, et dans le cas suivant, NEB*, J* et L* transposent leurs traductions de ces phrases après la fin du vs. 22. Ces transpositions sont des conjectures en ce sens que la Septante traduit le vs. 25 après le vs. 22 uniquement parce qu'elle a omis les versets 23-24. Voir le cas précédent.",
+   "readings": [
+    {
+     "text": "ויקץ בישראל",
+     "literal": "and he abhorred Israel",
+     "literal_fr": "et il prit Israël en aversion",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "BJ*"
+     ]
+    },
+    {
+     "text": "[וישב הדד לארצו ויקץ בישראל]",
+     "literal": "and Hadad returned to his land and he abhorred Israel",
+     "literal_fr": "et Hadad rentra à son pays et il prit Israël en aversion",
+     "factors": [
+      13,
+      1
+     ],
+     "followed_by": [
+      "LUT*"
+     ]
+    },
+    {
+     "text": "[ויצק בישראל]",
+     "literal": "and he oppressed Israel",
+     "literal_fr": "et il opprima Israël",
+     "factors": [
+      12,
+      1
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "01335": {
+   "refs": [
+    "1KI.11.25"
+   ],
+   "words": [
+    [
+     19,
+     20,
+     21,
+     22
+    ]
+   ],
+   "suggestion": "and he reigned over Aram",
+   "suggestion_fr": "et il régna sur Arâm",
+   "remark": "See the two preceding cases with their Remark.",
+   "remark_fr": "Voir les deux cas précédents avec leur Remarque.",
+   "readings": [
+    {
+     "text": "וימלך על־ארם",
+     "literal": "and he reigned over Aram",
+     "literal_fr": "et il régna sur Arâm",
+     "rating": "B",
+     "followed_by": [
+      "RSV"
+     ]
+    },
+    {
+     "text": "[וימלך על־אדם]",
+     "literal": "and he reigned over Edom",
+     "literal_fr": "et il régna sur Edôm",
+     "factors": [
+      5,
+      4
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*",
+      "LUT*"
+     ]
+    }
+   ]
+  },
+  "01336": {
+   "refs": [
+    "1KI.11.33"
+   ],
+   "words": [
+    [
+     3,
+     4,
+     5,
+     20,
+     21,
+     22
+    ]
+   ],
+   "suggestion": "they have forsaken me and worshipped ... and have not gone",
+   "suggestion_fr": "ils m'ont abandonné et se sont prosternés ... et ils n'ont pas marché",
+   "remark": "The subject of the plural verbs is probably the successors of Solomon and David, i.e. the Davidic dynasty. Consequently <h>כדוד אביו</h> might be translated as \"as David, their father\".",
+   "remark_fr": "Le sujet des verbes au pluriel est probablement les successeurs de Salomon et de David. Par conséquent, on peut traduire <h>כדוד אביו</h> par \"comme David, leur père\".",
+   "readings": [
+    {
+     "text": "עזבוני וישתחוו ... ולא־הלכו",
+     "literal": "they have forsaken me and worshipped ... and have not walked",
+     "literal_fr": "ils m'ont abandonné et se sont prosternés ... et ils n'ont pas marché",
+     "rating": "B"
+    },
+    {
+     "text": "[עזבני וישתחו ... ולא־הלך]",
+     "literal": "he has forsaken me and worshipped ... and has not walked",
+     "literal_fr": "il m'a abandonné et s'est prosterné ... et il n'a pas marché",
+     "factors": [
+      4,
+      6
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01337": {
+   "refs": [
+    "1KI.12.2"
+   ],
+   "words": [
+    [
+     20,
+     21,
+     22,
+     23,
+     24
+    ]
+   ],
+   "suggestion": "See Remark 1",
+   "suggestion_fr": "Voir Remarque 1",
+   "remark": "1. In this context <h>וַיֵּשֶׁב</h> may be interpreted as a military technical term: \"but Jeroboam remained (inactive) in Egypt\". 2. See the same textual problem and interpretation in 15.2l. 3. See also the parallel passage in 2 Chron 10.2.",
+   "remark_fr": "1. Dans ce contexte on peut interpreter <h>וַיֵּשֶׁב</h> dans le sens d'un terme technique militaire: \"alors que Jéroboam resta (inactive) en Egypte\". 2. Voir un problème textuel identique avec la même interprétation en 15.21. 3. Voir aussi le passage parallèle en 2 Ch 10.2.",
+   "readings": [
+    {
+     "text": "וַיֵּשֶׁב ירבעם במצרים",
+     "literal": "and Jeroboam dwelt in Egypt",
+     "literal_fr": "et Jéroboam demeura en Egypte",
+     "rating": "C",
+     "followed_by": [
+      "NEB*"
+     ]
+    },
+    {
+     "text": "[וַיָּשָׁב ירבעם ממצרים]",
+     "literal": "and Jeroboam returned from Egypt",
+     "literal_fr": "et Jéroboam revint d'Egypte",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01338": {
+   "refs": [
+    "1KI.12.3"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   ],
+   "suggestion": "and they sent and called him, and Jeroboam came, and all the assembly of Israel",
+   "suggestion_fr": "et ils envoyèrent et l'appelèrent, et Jéroboam vint, et toute l'assemblée d'Israël",
+   "remark": "The Committee gave two ratings for this case. The rating B (given above) is for the non-omission of vs. 3, while the rating A (not given above) is for the Qere <h>וַיָּבֹא</h>, \"and he came\". See the following case, Remark.",
+   "remark_fr": "Le Comité a voté deux fois pour ce cas. Le vote B (donné ci-dessus) est pour la non-omission du vs. 3, tandis que le vote A (passé sous silence ci-dessus) est pour le Qeré <h>וַיָּבֹא</h>, \"et il vint\". Voir le cas suivant, Remarque.",
+   "readings": [
+    {
+     "text": "וישלחו ויקראו־לו ויבאו ירבעם וכל־קהל ישראל QERE = וַיָבֹא",
+     "literal": "and they sent and called him, and Jeroboam came, and all the assembly of Israel",
+     "literal_fr": "et ils envoyèrent et l'appelèrent, et Jéroboam vint, et toute l'assemblée d'Israël",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01339": {
+   "refs": [
+    "1KI.12.12"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   ],
+   "suggestion": "and Jeroboam came, and all the people",
+   "suggestion_fr": "et Jéroboam vint, et tout le peuple",
+   "remark": "As in the preceding case, the Committee gave two ratings for this case. The rating B (given above) is for the non-omission of \"Jeroboam\", while the rating A (not given above) is for the Qere <h>וַיָּבוֹא</h>, \"and he came\".",
+   "remark_fr": "Comme dans le cas précédent, le Comité a voté deux fois pour ce cas. Le vote B (indiqué ci-dessus) est pour la non-omission de \"Jéroboam\", tandis que le vote A (non mentionné ci-dessus) est pour le Qeré <h>וַיָּבוֹא</h>, \"et il vint\".",
+   "readings": [
+    {
+     "text": "ויבו ירבעם וכל־העם QERE = וַיָּבוֹא",
+     "literal": "and Jeroboam came, and all the people",
+     "literal_fr": "et Jéroboam vint, et tout le peuple",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ויבא כל־העם]",
+     "literal": "and all the people came",
+     "literal_fr": "et tout le peuple vint",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01340": {
+   "refs": [
+    "1KI.12.30"
+   ],
+   "words": [
+    [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "suggestion": "before one of them as far as Dan",
+   "suggestion_fr": "devant l'un d'eux jusqu'à Dan",
+   "remark": "1. vs. 30a refers to the initiative of Jeroboam in its entirety, while vs. 30b is only concerned with the procession which carried the image to Dan. 2. The translations of RSV*, NEB* and L are conjectural since they do not follow the Septuagint facilitation exactly.",
+   "remark_fr": "1. Le vs. 30a se réfère à l'initiative de Jéroboam tout entière; le vs. 30b ne concerne plus que la procession à Dan où l'on porta l'image. 2. Les traductions de RSV*, NEB* et L sont des conjectures, puisqu'elles ne suivent pas exactement la leçon facilitante de la Septante.",
+   "readings": [
+    {
+     "text": "לפני האחד עד־דן",
+     "literal": "Before the one, as far as Dan",
+     "literal_fr": "devant l'un, jusqu'à Dan",
+     "rating": "B",
+     "followed_by": [
+      "BJ"
+     ]
+    },
+    {
+     "text": "[לפני האחד אל בית אל ולפני האהד עד דן]",
+     "literal": "before the one to Bethel and before the other as far as Dan",
+     "literal_fr": "devant l'un à Béthel et devant l'autre jusqu'à Dan",
+     "factors": [
+      4,
+      14
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01341": {
+   "refs": [
+    "1KI.13.11"
+   ],
+   "words": [
+    [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ]
+   ],
+   "suggestion": "and one of his sons (lit. a son of his) came and told him",
+   "suggestion_fr": "et l'un de ses fils (litt. un fils à lui) vint lui raconter",
+   "readings": [
+    {
+     "text": "ויבוא בנו ויספר־לו",
+     "literal": "and his son came and told him",
+     "literal_fr": "et son fils vint lui raconter",
+     "rating": "B"
+    },
+    {
+     "text": "[ויבואו בניו ויספרו לו]",
+     "literal": "and his sons came and told him",
+     "literal_fr": "et ses fils vinrent lui raconter",
+     "factors": [
+      4,
+      6
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01342": {
+   "refs": [
+    "1KI.13.12"
+   ],
+   "words": [
+    [
+     10,
+     11
+    ]
+   ],
+   "suggestion": "now, his sons had seen",
+   "suggestion_fr": "or, ses fils avaient vu",
+   "readings": [
+    {
+     "text": "וַיִּרְאוּ",
+     "literal": "and they had seen",
+     "literal_fr": "et ils avaient vu",
+     "rating": "C"
+    },
+    {
+     "text": "[וַיַּראֻהוּ]",
+     "literal": "and they showed him",
+     "literal_fr": "et ils lui montrèrent",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01343": {
+   "refs": [
+    "1KI.13.23",
+    "1KI.13.24"
+   ],
+   "words": [
+    [
+     12,
+     13,
+     14,
+     16,
+     17,
+     18
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "<h>לנביא אשר השיבו</h>, \"of the prophet who had brought him back\" is an explanatory gloss which may be translated as follows: \"... the ass [of the prophet who had brought him back]. And he went\".",
+   "remark_fr": "<h>לנביא אשר השיבו</h>, \"du prophète qui l'avait ramené\" est une glose explicative qu'on pourrait traduire comme suit: \"... l'âne [du prophète qui l'avait ramené]. Et il partit\".",
+   "readings": [
+    {
+     "text": "החמור לנביא אשר השיבו׃ וילך",
+     "literal": "the ass of the prophet who had brought him back. And he went",
+     "literal_fr": "l'âne du prophète qui l'avait ramené. Et il s'en alla",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[החמור׃ וישב וילך]",
+     "literal": "the ass. And he returned and went",
+     "literal_fr": "l'âne. Et il s'en retourna et partit",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01344": {
+   "refs": [
+    "1KI.14.14"
+   ],
+   "words": [
+    [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "These words <h>זה היום ומה גם־עתה</h> constitute one, or even two glosses, the meaning of which is difficult to determine: (i) \"this (is) the day\", (ii) \"and what, already now!\". In any case, all the old and modern textual changes are attempts at making sense of the MT which is, therefore, to be kept as the most original text.",
+   "remark_fr": "Les mots <h>זה היום ומה גם־עתה</h> constituent une, ou même deux gloses, dont le sens est difficile à déterminer: (i) \"voici le jour\", (ii) \"et quoi, déjà maintenant!\". En tout cas, tous les changements textuels, anciens et modernes, ne sont que des essais pour rendre intelligible le TM, qui pour cette raison doit être préféré comme le texte le plus original.",
+   "readings": [
+    {
+     "text": "זה היום ומה גם־עתה",
+     "literal": "this (is) the day, and what now also",
+     "literal_fr": "c'est le jour, et quoi maintenant aussi",
+     "rating": "B",
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "[זה היום וגם מעתה]",
+     "literal": "this (is) the day, and from henceforth",
+     "literal_fr": "c'est le jour, et dès maintenant",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01345": {
+   "refs": [
+    "1KI.15.5"
+   ],
+   "words": [
+    [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ]
+   ],
+   "suggestion": "except in the matter of Uriah the Hittite",
+   "suggestion_fr": "sauf dans l'affaire d'Urie le Hittite",
+   "readings": [
+    {
+     "text": "רק בדבר אוריה החתי",
+     "literal": "except in the matter of Uriah the Hittite",
+     "literal_fr": "sauf dans l'affaire d'Urie le Hittite",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB*",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      10,
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01346": {
+   "refs": [
+    "1KI.15.6"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   ],
+   "suggestion": "now the war (which) had taken place between Rehoboam and Jeroboam (continued) throughout his life-time",
+   "suggestion_fr": "et la guerre (qui) avait eu lieu entre Roboam et Jéroboam (se poursuivit) durant toute sa vie",
+   "remark": "See a similar problem in vs. 32, below.",
+   "remark_fr": "Voir un problème analogue au vs. 32, ci-dessous.",
+   "readings": [
+    {
+     "text": "ומלחמה היתה בין־רחבעם ובין ירבעם כל־ימי חייו",
+     "literal": "and there was war between Rehoboam and Jeroboam, all the days of his life",
+     "literal_fr": "et il y eut la guerre entre Roboam et Jéroboam tous les jours de sa vie",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      10,
+      4
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01347": {
+   "refs": [
+    "1KI.15.21"
+   ],
+   "words": [
+    [
+     13,
+     14,
+     15,
+     16
+    ]
+   ],
+   "suggestion": "See Remark 1",
+   "suggestion_fr": "Voir Remarque 1",
+   "remark": "1. In this context <h>וַיֵּשֶׁב</h> may be interpreted as a military technical term: \"and he remained (inactive) in Tirzah\". 2. See the same textual problem and interpretation in 12.2.",
+   "remark_fr": "1. Dans ce contexte il faut interpréter <h>וַיֵּשֶׁב</h> dans le sens d'un terme technique militaire: \"et il resta (inactive) à Tirça\". 2. Voir un problème identique avec la même interprétation en 12.2.",
+   "readings": [
+    {
+     "text": "וַיֵּשֶׁב בתרצה",
+     "literal": "and he dwelt in Tirzah",
+     "literal_fr": "et il demeura à Tirça",
+     "rating": "B",
+     "followed_by": [
+      "RSV"
+     ]
+    },
+    {
+     "text": "[וַיָּשָׁב תרצתה]",
+     "literal": "and he returned to Tirzah",
+     "literal_fr": "et il retourna à Tirça",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "NEB",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01348": {
+   "refs": [
+    "1KI.15.32"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   ],
+   "suggestion": "and the war (which) had taken place between Asa and Baasha, King of Israel, (continued) all their days",
+   "suggestion_fr": "et la guerre (qui) avait eu lieu entre Asa et Baasha, roi d'Israël, (se poursuivit) durant tous leurs jours",
+   "remark": "See a similar problem in vs. 6 above.",
+   "remark_fr": "Voir un problème analogue au vs. 6 ci-dessus.",
+   "readings": [
+    {
+     "text": "ומלהמה היתה בין אסא ובין בעשא מלך־ישראל כל־ימיהם",
+     "literal": "and there was war between Asa and Baasha King of Israel all their days",
+     "literal_fr": "et il y eut la guerre entre Asa et Baasha, roi d'Israël, tous leurs jours",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01349": {
+   "refs": [
+    "1KI.17.1"
+   ],
+   "words": [
+    [
+     6,
+     7,
+     8
+    ]
+   ],
+   "suggestion": "from Tishbe (in) Gilead",
+   "suggestion_fr": "de Tishbé (en) Galaad",
+   "readings": [
+    {
+     "text": "מִתֹשָׁבֵי גלעד",
+     "literal": "from the settlers of Gilead",
+     "literal_fr": "des résidants de Galaad",
+     "factors": [
+      9,
+      12
+     ]
+    },
+    {
+     "text": "מתשבי גלעד = [מִתִּשְׁבֵּא גלעד]",
+     "literal": "from Tishbe (in) Gilead",
+     "literal_fr": "de Tishbé (en) Galaad",
+     "rating": "B",
+     "followed_by": [
+      "RSV*",
+      "NEB",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01350": {
+   "refs": [
+    "1KI.17.6"
+   ],
+   "words": [
+    [
+     6,
+     7,
+     8,
+     9,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     18
+    ]
+   ],
+   "suggestion": "bread and meat in the morning and bread and meat in the evening",
+   "suggestion_fr": "du pain et de la viande le matin et du pain et de la viande le soir",
+   "readings": [
+    {
+     "text": "לחם ובשר בבקר ולחם ובשר בערב",
+     "literal": "bread and meat in the morning and bread and meat in the evening",
+     "literal_fr": "du pain et de la viande le matin, et du pain et de la viande le soir",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[לחם בבקר ובשר בערב]",
+     "literal": "bread in the morning and meat in the evening",
+     "literal_fr": "du pain le matin et de la viande le soir",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01351": {
+   "refs": [
+    "1KI.17.15"
+   ],
+   "words": [
+    [
+     16,
+     17
+    ]
+   ],
+   "suggestion": "and her household",
+   "suggestion_fr": "et sa maison",
+   "readings": [
+    {
+     "text": "וביתה",
+     "literal": "and her household",
+     "literal_fr": "et sa maison",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB"
+     ]
+    },
+    {
+     "text": "[ובנה]",
+     "literal": "and her son",
+     "literal_fr": "et son fils",
+     "factors": [
+      4,
+      5
+     ],
+     "followed_by": [
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01352": {
+   "refs": [
+    "1KI.18.5"
+   ],
+   "words": [
+    [
+     6
+    ]
+   ],
+   "suggestion": "go!",
+   "suggestion_fr": "va!",
+   "readings": [
+    {
+     "text": "לך",
+     "literal": "go!",
+     "literal_fr": "va!",
+     "rating": "B",
+     "followed_by": [
+      "RSV"
+     ]
+    },
+    {
+     "text": "[לך ונעבר]",
+     "literal": "come, and let us pass through",
+     "literal_fr": "viens, et nous traverserons",
+     "factors": [
+      5,
+      4
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01353": {
+   "refs": [
+    "1KI.18.18"
+   ],
+   "words": [
+    [
+     15,
+     16,
+     17
+    ]
+   ],
+   "suggestion": "the commandments of the LORD",
+   "suggestion_fr": "les commandements du SEIGNEUR",
+   "remark": "1. See the parallel problems in 19.10, 14. 2. J* adopts a conjecture in so far as it does not follow exactly the Septuagint.",
+   "remark_fr": "1. Voir les problèmes parallèles en 19.10, 14. 2. J* est conjecturale dans la mesure où elle ne suit pas complètement la Septante.",
+   "readings": [
+    {
+     "text": "את־מצות יהוה",
+     "literal": "the commandments of the LORD",
+     "literal_fr": "les commandements du SEIGNEUR",
+     "rating": "C",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[את־יהוה]",
+     "literal": "the LORD",
+     "literal_fr": "le SEIGNEUR",
+     "factors": [
+      4,
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01354": {
+   "refs": [
+    "1KI.18.26"
+   ],
+   "words": [
+    [
+     41
+    ]
+   ],
+   "suggestion": "(which) had been made",
+   "suggestion_fr": "on avait fait",
+   "remark": "The singular is impersonal.",
+   "remark_fr": "Il s'agit d'un singulier impersonnel.",
+   "readings": [
+    {
+     "text": "עשה",
+     "literal": "he made / one made",
+     "literal_fr": "il fit / on fit",
+     "rating": "B"
+    },
+    {
+     "text": "עשו",
+     "literal": "they made",
+     "literal_fr": "ils firent",
+     "factors": [
+      4,
+      8
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01355": {
+   "refs": [
+    "1KI.19.3"
+   ],
+   "words": [
+    [
+     1,
+     2
+    ]
+   ],
+   "suggestion": "and he was afraid",
+   "suggestion_fr": "et il eut peur",
+   "readings": [
+    {
+     "text": "וַיַּרְא",
+     "literal": "and he saw",
+     "literal_fr": "et il vit",
+     "factors": [
+      7
+     ]
+    },
+    {
+     "text": "וַיִּרָא",
+     "literal": "and he was afraid",
+     "literal_fr": "et il eut peur",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01356": {
+   "refs": [
+    "1KI.19.10"
+   ],
+   "words": [
+    [
+     9,
+     10,
+     11
+    ]
+   ],
+   "suggestion": "for they have forsaken your covenant",
+   "suggestion_fr": "car ils ont abandonné ton alliance",
+   "remark": "See a parallel problem in 18.18.",
+   "remark_fr": "Voir un problème parallèle en 18.18.",
+   "readings": [
+    {
+     "text": "כי־עזבו בריתך",
+     "literal": "for they have forsaken your covenant",
+     "literal_fr": "car ils ont abandonné ton alliance",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[כי־עזבוך]",
+     "literal": "for they have forsaken you",
+     "literal_fr": "car ils t'ont abandonné",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01357": {
+   "refs": [
+    "1KI.19.14"
+   ],
+   "words": [
+    [
+     9,
+     10,
+     11
+    ]
+   ],
+   "suggestion": "for they have forsaken your covenant",
+   "suggestion_fr": "car ils ont abandonné ton alliance",
+   "remark": "See a parallel problem in 18.18.",
+   "remark_fr": "Voir un problème parallèle en 18.18.",
+   "readings": [
+    {
+     "text": "כי־עזבו בריתך",
+     "literal": "for they have forsaken your covenant",
+     "literal_fr": "car ils ont abandonné ton alliance",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[כי־עזבוך]",
+     "literal": "for they have forsaken you",
+     "literal_fr": "car ils t'ont abandonné",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01358": {
+   "refs": [
+    "1KI.20.3"
+   ],
+   "words": [
+    [
+     18
+    ]
+   ],
+   "suggestion": "(are) mine",
+   "suggestion_fr": "(sont) à moi",
+   "readings": [
+    {
+     "text": "לי 2°",
+     "literal": "to me",
+     "literal_fr": "à moi",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[לך]",
+     "literal": "to you",
+     "literal_fr": "à toi",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01359": {
+   "refs": [
+    "1KI.20.6"
+   ],
+   "words": [
+    [
+     23
+    ]
+   ],
+   "suggestion": "(everything delightsome) in your eyes",
+   "suggestion_fr": "(tout ce qui est délicieux) à tes yeux",
+   "remark": "<h>כל־מחמד עינים</h> means every propriety in which the owner takes delight; see the Remark in the following case.",
+   "remark_fr": "<h>כל־מחמד עינים</h> signifie toute propriété dont le propriétaire fait ses délices; voir la Remarque dans le cas suivant.",
+   "readings": [
+    {
+     "text": "עיניך",
+     "literal": "of your eyes",
+     "literal_fr": "de tes yeux",
+     "rating": "B",
+     "followed_by": [
+      "NEB"
+     ]
+    },
+    {
+     "text": "[עיניהם]",
+     "literal": "of their eyes",
+     "literal_fr": "de leurs yeux",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01360": {
+   "refs": [
+    "1KI.20.7"
+   ],
+   "words": [
+    [
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37
+    ]
+   ],
+   "suggestion": "for my silver and gold, I did not refuse him",
+   "suggestion_fr": "pour mon argent et mon or, je ne lui ai rien refusé",
+   "remark": "The progression between Ben-hadad's first demand (vs. 3) and his second one (vs. 5-6) may be understood in two ways: either it is the additional condition that Ben-hadad's own emissaries should search Samaria's palaces and houses, orit is Ben-hadad's new and special claim on \"every delightsome thing in the eyes\" of the Israelites. Though we do not know what this most precious propriety was, it is clear that it was even more appreciated than the fortune and the family.",
+   "remark_fr": "La progression entre la première exigence de Ben-Hadad (vs. 3) et sa deuxième (vs. 5-6) peut être comprise de deux manières: ou bien c'est la condition supplémentaire autorisant les émissaires de Ben-Hadad à fouiller eux-mêmes les palais et les maisons de Samarie, ou bien c'est l'exigence nouvelle et exorbitante de Ben-Hadad que lui soit livré \"toute chose précieuse aux yeux\" des Israélites. Encore que nous ne sachions pas ce que cette chose précieuse était, il est clair qu'elle était plus appréciée que la fortune et la famille.",
+   "readings": [
+    {
+     "text": "ולכספי ולזהבי ולא מנעתי ממנו",
+     "literal": "and for my silver and for my gold, and I have not refused him",
+     "literal_fr": "pour mon argent et pour mon or, et je ne lui ai rien refusé",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[וכספי וזהבי לא מנעתי ממנו]",
+     "literal": "neither my silver nor my gold I have refused him",
+     "literal_fr": "ni mon argent ni mon or je ne lui ai refusé",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01361": {
+   "refs": [
+    "1KI.20.17"
+   ],
+   "words": [
+    [
+     10,
+     11,
+     12
+    ]
+   ],
+   "suggestion": "and Ben-hadad sent (for information)",
+   "suggestion_fr": "et Ben-hadad envoya (pour s'enquérir)",
+   "readings": [
+    {
+     "text": "וישלח בן־הדד",
+     "literal": "and Ben-hadad sent",
+     "literal_fr": "et Ben-Hadad envoya",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[וישלחו אל בן־הדד]",
+     "literal": "and they sent to Ben-hadad",
+     "literal_fr": "et ils envoyèrent à Ben-Hadad",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB",
+      "BJ"
+     ]
+    }
+   ]
+  },
+  "01362": {
+   "refs": [
+    "1KI.20.21"
+   ],
+   "words": [
+    [
+     5,
+     6
+    ]
+   ],
+   "suggestion": "and he struck",
+   "suggestion_fr": "et il frappa",
+   "remark": "The expression <h>את־הסוס ואת הרכב</h> means \"the cavalry and the armour\", i.e. in a collective meaning all the mounted horsemen and all charioteers with their horses.",
+   "remark_fr": "Le complément <h>את־הסוס ואת הרכב</h> signifie \"la cavalerie et les chars\", donc en un sens collectif l'ensemble des cavaliers et des équipages des chars avec leurs chevaux.",
+   "readings": [
+    {
+     "text": "ויך",
+     "literal": "and he struck",
+     "literal_fr": "et il frappa",
+     "rating": "C",
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ויקח]",
+     "literal": "and he took",
+     "literal_fr": "et il prit",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01363": {
+   "refs": [
+    "1KI.22.28"
+   ],
+   "words": [
+    [
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   ],
+   "suggestion": "and he said, \"hear, all peoples!\"",
+   "suggestion_fr": "et il dit, \"écoutez, tous les peoples!\"",
+   "remark": "See also the parallel passage with the same expression in 2 Chron 18.27.",
+   "remark_fr": "Voir aussi en 2 Ch 18.27 le passage parallèle contenant la même expression.",
+   "readings": [
+    {
+     "text": "ויאמר שמעו עמים כלם",
+     "literal": "and he said, \"hear, all peoples",
+     "literal_fr": "et il dit, écoutez, tous les peuples",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01364": {
+   "refs": [
+    "1KI.22.31"
+   ],
+   "words": [
+    [
+     11,
+     12,
+     13
+    ]
+   ],
+   "suggestion": "thirty-two",
+   "suggestion_fr": "trente-deux",
+   "readings": [
+    {
+     "text": "שלשים ושנים",
+     "literal": "thirty-two",
+     "literal_fr": "trente-deux",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01365": {
+   "refs": [
+    "1KI.22.48"
+   ],
+   "nav": [
+    "1KI.22.47"
+   ],
+   "words": [
+    [
+     6,
+     7
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "vs. 48 may be translated as follows: \"there was no king in Edom, (but) a deputy (exercised) royal functions\".",
+   "remark_fr": "On peut rendre le vs. 48 comme suit: \"il n'y avait pas de roi en Edom, (mais) un préfet (exerçait) la royauté\".",
+   "readings": [
+    {
+     "text": "נצב מלך",
+     "literal": "established, king",
+     "literal_fr": "établi, roi",
+     "rating": "C",
+     "followed_by": [
+      "RSV",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[נצב והמלך]",
+     "literal": "established. And the king",
+     "literal_fr": "établi. Et le roi",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    },
+    {
+     "text": "[רק נציב המלך]",
+     "literal": "only a deputy of the king",
+     "literal_fr": "seulement un préfet du roi",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "id": "HOTTP-JON",
+ "type": "dataset",
+ "kind": "textual_decisions",
+ "status": "imported_unreviewed",
+ "tags": [
+  "TAG-TEXT-CRITICISM"
+ ],
+ "title": "Hebrew Old Testament Text Project, Preliminary and Interim Report (UBS)",
+ "book": "JON",
+ "language": "he",
+ "gloss_languages": [
+  "en",
+  "fr"
+ ],
+ "bibliographic_source": "SRC-UBS-HOTTP",
+ "method": "METHOD-UBS-HOTTP",
+ "versification": "Hebräisch (refs); Navigationszählung KJV in nav, wo sie abweicht",
+ "source": {
+  "url": "https://github.com/ubsicap/ubs-open-license",
+  "commit": "cead258c2b143966d9890bbe8e38d375b5fff6a7",
+  "path": "HOTTP/HOTTP.XML",
+  "sha256": "209246ad04bb2c982495f5e45562f2bb752e0dc4a0e708919d238a5a95918c39",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Hebrew Old Testament Text Project (HOTTP), © United Bible Societies 1973-1980, 2003-2023, CC BY-SA 4.0",
+  "changes_de": "Zitate aus RSV, NEB, BJ, LUT und TOB weggelassen, nur die Zuordnung übernommen; Auszeichnung vereinheitlicht; Stellen in Navigationszählung ergänzt."
+ },
+ "format_de": "Felder je Eintrag: siehe scripts/import_hottp.py.",
+ "limits_de": "Vorbericht von 1973–1980, kein Apparat: Die Zeugen sind nicht vollständig genannt. Die Bewertung gilt dem ältesten erreichbaren Text, nicht dem Urtext; reine Vermutungen lehnte das Komitee grundsätzlich ab. Neuere Funde und Veröffentlichungen, etwa vieler Texte vom Toten Meer, sind nicht berücksichtigt.",
+ "verification_de": "Maschinell übernommen; nicht am gedruckten Bericht und nicht an hebräischen Ausgaben geprüft.",
+ "counts": {
+  "entries": 3,
+  "readings": 6,
+  "ratings": {
+   "A": 2,
+   "B": 1
+  }
+ },
+ "import": {
+  "tool": "scripts/import_hottp.py",
+  "imported_on": "2026-12-27"
+ },
+ "entries": {
+  "04254": {
+   "refs": [
+    "JON.1.8"
+   ],
+   "words": [
+    [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ]
+   ],
+   "suggestion": "because of whom this evil (comes) to us",
+   "suggestion_fr": "à cause de qui ce malheur nous (vient)",
+   "readings": [
+    {
+     "text": "באשר למי־הרעה הזאת לנו",
+     "literal": "because of whom this evil (comes) to us",
+     "literal_fr": "à cause de qui ce malheur nous (vient)",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-] (= Brockington)",
+     "factors": [
+      10
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*",
+      "TOB*"
+     ]
+    }
+   ]
+  },
+  "04255": {
+   "refs": [
+    "JON.2.5"
+   ],
+   "nav": [
+    "JON.2.4"
+   ],
+   "words": [
+    [
+     8
+    ]
+   ],
+   "suggestion": "however",
+   "suggestion_fr": "pourtant",
+   "readings": [
+    {
+     "text": "אך",
+     "literal": "truly / however",
+     "literal_fr": "vraiment / pourtant",
+     "rating": "B",
+     "followed_by": [
+      "NEB",
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[איך]",
+     "literal": "how ?",
+     "literal_fr": "comment ?",
+     "factors": [
+      1
+     ],
+     "followed_by": [
+      "RSV",
+      "BJ"
+     ]
+    }
+   ]
+  },
+  "04256": {
+   "refs": [
+    "JON.3.8"
+   ],
+   "words": [
+    [
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "suggestion": "men and beast",
+   "suggestion_fr": "hommes et bêtes",
+   "readings": [
+    {
+     "text": "האדם והבהמה",
+     "literal": "men and beast",
+     "literal_fr": "hommes et bêtes",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB",
+      "BJ*"
+     ]
+    }
+   ]
+  }
+ }
+}

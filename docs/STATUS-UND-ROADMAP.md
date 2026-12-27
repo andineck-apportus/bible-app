@@ -10,7 +10,7 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 **Bereit:** Urtexte und Grammatik für alle 66 Bücher; Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
 
 **Vor der Übersetzung des Alten Testaments:**
-1. Textkritischen Bericht der UBS (HOTTP) importieren.
+1. Erledigt (v1.14): Der textkritische Bericht der UBS (HOTTP) liegt mit 4515 Stellen in `data/textual-decisions/`.
 2. Verszählung der alten Übersetzungen umrechnen: Septuaginta, Vulgata, Peschitta und Koptisch behalten bisher die Zählung ihrer Quelle.
 3. Entscheiden, ob der Prozess die alten Übersetzungen an strittigen Stellen verlangt (Vorschlag, noch keine Regel).
 

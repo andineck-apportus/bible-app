@@ -237,9 +237,9 @@ C = [
   ["https://github.com/jdecked/twemoji", "https://www.npmjs.com/package/@iconify-json/twemoji"], "https://github.com/jdecked/twemoji",
   "Grundlage der Bildzeichen vom 2026-10-25 bis 2026-12-26; die App zeigt keine eigenen Bilder mehr. Auszug im Archiv: archive/bilder-2026-12/vendor/twemoji/."),
  # --- Textkritik zum Alten Testament und Kontext (Recherche 2026-12-27, docs/KONTEXTQUELLEN.md)
- ("SRC-UBS-HOTTP", "Hebrew Old Testament Text Project, Vorbericht (UBS)", "at", "language_data", "sa", "BY-SA", "not_used", [], [],
-  "https://github.com/ubsicap/ubs-open-license/tree/main/HOTTP",
-  "4515 Textstellen im ganzen hebräischen Alten Testament, je mit Lesarten, Bewertung A bis D, Gründen und Vorschlag (Komitee um Barthélemy, 1973–1980). Schliesst weitgehend die Lücke ohne BHS-Apparat; zum Import empfohlen vor der Übersetzung des Alten Testaments."),
+ ("SRC-UBS-HOTTP", "Hebrew Old Testament Text Project, Vorbericht (UBS)", "at", "language_data", "sa", "BY-SA", "used",
+  ["data/textual-decisions/HOTTP-*.json", "data/methods/METHOD-UBS-HOTTP.json"], ["https://github.com/ubsicap/ubs-open-license"], "https://github.com/ubsicap/ubs-open-license/tree/main/HOTTP",
+  "4515 Textstellen im ganzen hebräischen Alten Testament, je mit Lesarten, Bewertung A bis D, Gründen und Vorschlag (Komitee um Barthélemy, 1973–1980). Schliesst weitgehend die Lücke ohne BHS-Apparat. Ohne die Zitate aus RSV, NEB, BJ, LUT und TOB (geschützt). In der App noch nicht gezeigt."),
  ("SRC-UBS-REALIA", "UBS: Gegenstände, Pflanzen und Tiere der Bibel", "all", "context", "sa", "BY-SA", "not_used", [], [],
   "https://github.com/ubsicap/ubs-open-license/tree/main/flora-fauna-realia",
   "762 Einträge zu Landwirtschaft, Haus, Kleidung, Essen, Musik, Geld, an Wort und Vers gebunden. Erste Wahl für den Alltag. Bilder nicht übernehmen (Rechte je Bild verschieden)."),

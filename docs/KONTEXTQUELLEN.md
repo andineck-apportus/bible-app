@@ -1,12 +1,12 @@
 # Freie Quellen für den vertieften Kontext
 
-**Stand 2026-12-27.** KI-Recherche in fünf Teilen, keine Rechtsberatung, fachlich nicht geprüft. Übernommen ist daraus noch nichts. Alle geprüften Quellen mit Lizenztext, Stichproben und Fallen stehen in den Einzelberichten: [Personen und Zeit](../reports/kontext-2026-12/personen.md), [Orte und Archäologie](../reports/kontext-2026-12/orte.md), [Sprachen und Inschriften](../reports/kontext-2026-12/sprachen.md), [Kultur und Alltag](../reports/kontext-2026-12/kultur.md), [Politik und Geschichte](../reports/kontext-2026-12/politik.md).
+**Stand 2026-12-27.** KI-Recherche in fünf Teilen, keine Rechtsberatung, fachlich nicht geprüft. Übernommen ist daraus bisher nur Nummer 1. Alle geprüften Quellen mit Lizenztext, Stichproben und Fallen stehen in den Einzelberichten: [Personen und Zeit](../reports/kontext-2026-12/personen.md), [Orte und Archäologie](../reports/kontext-2026-12/orte.md), [Sprachen und Inschriften](../reports/kontext-2026-12/sprachen.md), [Kultur und Alltag](../reports/kontext-2026-12/kultur.md), [Politik und Geschichte](../reports/kontext-2026-12/politik.md).
 
 ## Empfohlene Reihenfolge
 
 | | Quelle | Wofür | Lizenz |
 |---|---|---|---|
-| 1 | Hebrew Old Testament Text Project (UBS) | 4515 beurteilte Textstellen im Alten Testament, vor dessen Übersetzung | CC BY-SA 4.0 |
+| 1 | Hebrew Old Testament Text Project (UBS) | 4515 beurteilte Textstellen im Alten Testament; **importiert** (`data/textual-decisions/`) | CC BY-SA 4.0 |
 | 2 | UBS: Gegenstände, Pflanzen, Tiere | Alltag, direkt mit Wort und Vers verbunden | CC BY-SA 4.0 |
 | 3 | OpenBible-Geodaten, ungenutzter Teil | Mehrere mögliche Lagen eines Orts, z. B. Emmaus | CC BY 4.0, schon im Projekt |
 | 4 | STEPBible TIPNR und ACAI | Personen, Verwandtschaft, wer mit «er» gemeint ist | CC BY 4.0, CC BY-SA 4.0 |

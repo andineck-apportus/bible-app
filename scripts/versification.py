@@ -100,6 +100,28 @@ def heb_to_kjv(book, verses):
     return to_kjv(book, verses, "Hebrew")
 
 
+def hebrew_verse_map(book):
+    """Hebräische Zählung -> Navigation, ganze Verse ohne Text: {quellvers: [zielverse]} nur für abweichende Verse.
+    Für Quellen, die nur Stellen nach hebräischer Zählung nennen (z. B. HOTTP). Zwei Ziele: der Vers ist geteilt (SPLITS).
+    Bricht ab, wenn TVTMS für einen Vers mehrere Ziele nennt; dann braucht es den Text (heb_to_kjv)."""
+    ganz, teil = {}, {}
+    for row in _rows(book):
+        if "Hebrew" not in row["source_type"].split("+") or row["action"] in ("IfEmpty verse", "Concatenation"):
+            continue
+        c, v, zweiter_teil = _ref(row["source_ref_raw"], book)
+        zc, zv, _ = _ref(row["standard_ref_raw"], book)   # «!b» am Ziel: der Vers wird dort nur angehängt
+        (teil if zweiter_teil else ganz).setdefault(f"{book}.{c}.{v}", set()).add(f"{book}.{zc}.{max(zv, 1)}")   # Psalmtitel: Vers 1
+    out = {}
+    for src in ganz.keys() | teil.keys():
+        ziele = ganz.get(src, {src})
+        if len(ziele) > 1:
+            raise SystemExit(f"{src}: Ziel nicht eindeutig {ziele}")
+        ziele = sorted(ziele | teil.get(src, set()), key=lambda r: tuple(int(x) for x in r.split(".")[1:]))
+        if ziele != [src]:
+            out[src] = ziele
+    return out
+
+
 def greek_verse_map(book, refs_present):
     """Griechische Zählung (SBLGNT, CNTR) -> Navigation, ganze Verse: {quellvers: zielvers} nur für abweichende Verse.
     Teilverse kommen im NT nur als Anhängen an den Vorvers vor (z. B. 3 Joh 1,15 -> 1,14)."""

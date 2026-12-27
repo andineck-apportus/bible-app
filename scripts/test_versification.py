@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Tests der Umrechnung hebräisch -> Navigationszählung (scripts/versification.py) mit den echten TVTMS-Daten
 und synthetischem Text (nur Verszahlen und Wortanzahl; für die Teilung ein echtes Teilungswort)."""
+import json
 import pathlib
 import sys
 
@@ -45,4 +46,19 @@ counts = {c: 20 for c in range(1, 14)}
 counts[7] = 72
 plan, out, empty = targets("NEH", text("NEH", counts))
 assert empty == ["NEH.7.68"] and "NEH.7.68" not in out and "NEH.7.73" in out
-print("PASS: Versifikation hebräisch -> KJV (Joel, Psalmüberschrift, Num 25/26, Jes 63/64, Neh 7,68)")
+# Umrechnung ohne Text: gleiche Ziele wie mit Text, bekannte Stellen, jedes Ziel gibt es in der Navigation
+nav = {b["code"]: b["verses_per_chapter"] for b in json.loads((V.ROOT / "data/navigation/NAV-PROT66-KJV.json").read_text(encoding="utf-8"))["books"]}
+karte = {b: V.hebrew_verse_map(b) for b in list(nav)[:39]}
+for src, dst in {"GEN.32.1": "GEN.31.55", "EXO.7.26": "EXO.8.1", "NUM.17.1": "NUM.16.36", "1KI.5.1": "1KI.4.21", "JOL.3.1": "JOL.2.28", "MAL.3.19": "MAL.4.1",
+                 "PSA.51.1": "PSA.51.1", "PSA.51.3": "PSA.51.1", "PSA.23.1": "PSA.23.1", "JON.2.1": "JON.1.17", "DAN.6.1": "DAN.5.31", "HOS.14.1": "HOS.13.16"}.items():
+    b = src[:3]
+    assert karte[b].get(src, [src]) == [dst], (src, karte[b].get(src))
+assert karte["ISA"]["ISA.63.19"] == ["ISA.63.19", "ISA.64.1"]
+for b, m in karte.items():
+    for r in (r for z in m.values() for r in z):
+        c, v = (int(x) for x in r.split(".")[1:])
+        assert v <= nav[b][c - 1], r
+for b, counts in {"JOL": {1: 20, 2: 27, 3: 5, 4: 21}, "MAL": {1: 14, 2: 17, 3: 24}, "JON": {1: 16, 2: 11, 3: 10, 4: 11}}.items():
+    plan, _ = V.heb_to_kjv(b, text(b, counts, special={"MAL.3.22": ["w"] * 9} if b == "MAL" else None))   # TVTMS vergleicht dort Verslängen
+    assert {s: [d for d, *_ in p] for s, p in plan.items() if [d for d, *_ in p] != [s]} == karte[b], b
+print("PASS: Versifikation hebräisch -> KJV (Joel, Psalmüberschrift, Num 25/26, Jes 63/64, Neh 7,68; Stellen ohne Text)")

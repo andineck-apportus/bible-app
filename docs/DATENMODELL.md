@@ -14,6 +14,7 @@
 | annotations | annotation_set | 69 | Sprachliche Annotation je Token: MACULA Greek je Kapitel (Mt, Mk, Lk); MorphGNT für Mk 3,22–30 (Pilot) |
 | counts | lemma_count | 4 | Zählungen: ganzes Markusevangelium (MACULA), Pilot (MorphGNT) |
 | variants | variant | 2884 | Stellen auf Editionsebene aus dem SBLGNT-Apparat: Markus 929, Matthäus 820, Lukas 1133 (`variants/sblgntapp-*/`); 2 Stellen mit berichteten Handschriften (Arbeitsnotizen) |
+| textual-decisions | dataset (`kind: textual_decisions`) | 39 | Beurteilte Textstellen zum hebräischen Alten Testament je Buch (UBS HOTTP, CC BY-SA 4.0); Stellen hebräisch in `refs`, abweichende Navigationszählung in `nav`; Bewertung und Gründe in `methods/METHOD-UBS-HOTTP.json` |
 | assessments | assessment_set | 68 | Gesichertheitsbewertungen je Kapitel nach einer offengelegten Methode |
 | methods | assessment_method | 2 | Beschreibung einer Bewertungsmethode mit Annahmen und Grenzen |
 | findings | finding | 11 | Textliche/literarische/textkritische Befunde |

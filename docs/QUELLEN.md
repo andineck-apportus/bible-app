@@ -176,13 +176,13 @@ Bewertung je Schicht: ● gut abgedeckt · ◐ teilweise · ○ fehlt weitgehend
 | Syntax, Semantik | ● MACULA Hebrew (BHSA 🟠) | ○ | ● MACULA Greek | ○ |
 | Varianten auf Editionsebene | ○ | ○ | ● SBLGNT-Apparat, TAGNT | ○ |
 | Handschriftentranskriptionen | ◐ Aleppo-Text; Samaritanus und Qumran nur 🟠 | ○ | ◐ NTVMR, CNTR (bis 400), IGNTP (Joh) | ○ |
-| Kuratierter kritischer Apparat | ◐ HOTTP 🟢 (ausgewählte Stellen, noch nicht importiert); BHS/BHQ/HUB geschützt | ○ Göttingen geschützt | ○ ECM/NA28 nur lesbar | ○ |
+| Kuratierter kritischer Apparat | ◐ HOTTP 🟢 (4515 beurteilte Stellen, importiert); BHS/BHQ/HUB geschützt | ○ Göttingen geschützt | ○ ECM/NA28 nur lesbar | ○ |
 | Lexika | ◐ BDB (unvollständig), TBESH (kurz), UBS | ◐ LSJ | ◐ LSJ, Abbott-Smith, UBS-Wörterbuch | ◐ CAL lesbar |
 | Kontextliteratur | ◐ Sefaria, Qumran 🟠 | ◐ | ◐ First1KGreek, Perseus, Papyri | ◐ |
 
 **Fazit:**
 - **Text, Grammatik und Satzbau** lassen sich für das hebräische AT und das griechische NT mit offenen Quellen sehr gut abbilden — gleichwertig mit dem, was Fachsoftware bietet.
-- **Textkritik** ist die grosse Lücke. Offen gibt es für das NT einen guten Vergleich der gedruckten Editionen und viele Rohtranskriptionen von Handschriften, aber keinen kuratierten Apparat mit bewerteten Zeugen, Versionen und Kirchenvätern. Für das AT und die Septuaginta fehlt Textkritisches offen fast vollständig. **Nachtrag 2026-12-27:** Das Hebrew Old Testament Text Project der UBS (4515 Stellen, Lesarten mit Begründung und Bewertung A–D, [CC BY-SA 4.0](https://github.com/ubsicap/ubs-open-license)) schliesst diese Lücke zu einem grossen Teil; Import empfohlen vor der Übersetzung des Alten Testaments.
+- **Textkritik** ist die grosse Lücke. Offen gibt es für das NT einen guten Vergleich der gedruckten Editionen und viele Rohtranskriptionen von Handschriften, aber keinen kuratierten Apparat mit bewerteten Zeugen, Versionen und Kirchenvätern. Für das AT und die Septuaginta fehlt Textkritisches offen fast vollständig. **Nachtrag 2026-12-27:** Das Hebrew Old Testament Text Project der UBS (4515 Stellen, Lesarten mit Begründung und Bewertung A–D, [CC BY-SA 4.0](https://github.com/ubsicap/ubs-open-license)) schliesst diese Lücke zu einem grossen Teil; importiert nach `data/textual-decisions/`. Es ist kein Apparat: Die Zeugen sind nicht vollständig genannt, und der Stand ist 1980.
 - **Septuaginta** ist der schwächste Bereich: offener Text vorhanden (Swete), aber keine verlässliche offene Morphologie.
 - **Lexikalische Tiefe** (BDAG, HALOT, Louw-Nida) ist nicht offen; offene Lexika sind älter oder knapper.
 - Die geschützten Apparate (ECM, NA28, BHQ) können wir **lesen und zitieren** (mit Fundstelle), nur nicht als Daten übernehmen. Für eine gründliche Studie einzelner Stellen reicht das; für eine flächendeckende Datenbank nicht.

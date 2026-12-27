@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.14 — 2026-12-27 — Textkritik zum Alten Testament
+
+- Neu in den Daten: der textkritische Bericht der United Bible Societies zum hebräischen Alten Testament (HOTTP, CC BY-SA 4.0). 4515 Stellen in allen 39 Büchern mit 10 310 Lesarten, Bewertung A bis D, Gründen und Vorschlag. Ohne die Zitate aus geschützten Übersetzungen. Ungeprüft übernommen, in der App noch nicht zu sehen.
+- Stellen in hebräischer Zählung lassen sich ohne den Text in unsere Zählung umrechnen (`scripts/versification.py`, `hebrew_verse_map`).
+- Bedienungstests warten, bis der Inhalt eines Reiters geladen ist. Auf GitHub war ein Test gescheitert, weil er zu früh las; die App war in Ordnung.
+
 ## v1.13 — 2026-12-27 — Vorbereitung der ganzen Bibel
 
 - **Schneller:** Zuerst kommt der Lesetext, Kontext und Urtext folgen je Kapitel. Die erste Ansicht von Markus 4 lädt 215 statt 1703 kB, die Startseite 149 statt 351 kB.

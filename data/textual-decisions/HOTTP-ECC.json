@@ -1,0 +1,2401 @@
+{
+ "id": "HOTTP-ECC",
+ "type": "dataset",
+ "kind": "textual_decisions",
+ "status": "imported_unreviewed",
+ "tags": [
+  "TAG-TEXT-CRITICISM"
+ ],
+ "title": "Hebrew Old Testament Text Project, Preliminary and Interim Report (UBS)",
+ "book": "ECC",
+ "language": "he",
+ "gloss_languages": [
+  "en",
+  "fr"
+ ],
+ "bibliographic_source": "SRC-UBS-HOTTP",
+ "method": "METHOD-UBS-HOTTP",
+ "versification": "Hebräisch (refs); Navigationszählung KJV in nav, wo sie abweicht",
+ "source": {
+  "url": "https://github.com/ubsicap/ubs-open-license",
+  "commit": "cead258c2b143966d9890bbe8e38d375b5fff6a7",
+  "path": "HOTTP/HOTTP.XML",
+  "sha256": "209246ad04bb2c982495f5e45562f2bb752e0dc4a0e708919d238a5a95918c39",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Hebrew Old Testament Text Project (HOTTP), © United Bible Societies 1973-1980, 2003-2023, CC BY-SA 4.0",
+  "changes_de": "Zitate aus RSV, NEB, BJ, LUT und TOB weggelassen, nur die Zuordnung übernommen; Auszeichnung vereinheitlicht; Stellen in Navigationszählung ergänzt."
+ },
+ "format_de": "Felder je Eintrag: siehe scripts/import_hottp.py.",
+ "limits_de": "Vorbericht von 1973–1980, kein Apparat: Die Zeugen sind nicht vollständig genannt. Die Bewertung gilt dem ältesten erreichbaren Text, nicht dem Urtext; reine Vermutungen lehnte das Komitee grundsätzlich ab. Neuere Funde und Veröffentlichungen, etwa vieler Texte vom Toten Meer, sind nicht berücksichtigt.",
+ "verification_de": "Maschinell übernommen; nicht am gedruckten Bericht und nicht an hebräischen Ausgaben geprüft.",
+ "counts": {
+  "entries": 54,
+  "readings": 123,
+  "ratings": {
+   "A": 18,
+   "B": 21,
+   "C": 14
+  }
+ },
+ "import": {
+  "tool": "scripts/import_hottp.py",
+  "imported_on": "2026-12-27"
+ },
+ "entries": {
+  "02859": {
+   "refs": [
+    "ECC.2.8"
+   ],
+   "words": [
+    [
+     23,
+     24,
+     25
+    ]
+   ],
+   "suggestion": "a wife and wives",
+   "suggestion_fr": "une femme et des femmes",
+   "readings": [
+    {
+     "text": "שדה ושדות",
+     "literal": "a wife and wives",
+     "literal_fr": "une femme et des femmes",
+     "rating": "B",
+     "followed_by": [
+      "RSV*",
+      "TOB*",
+      "BJ*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02860": {
+   "refs": [
+    "ECC.2.12"
+   ],
+   "words": [
+    [
+     11,
+     12,
+     13,
+     14
+    ]
+   ],
+   "suggestion": "for what (will do) the man / for what (is) the man",
+   "suggestion_fr": "car que (réalisera) l'homme / car qu'en (est-il) de l'homme",
+   "remark": "1. NEB transposes the whole clause <h>עשוהו</h> ... <h>כי</h>, \"for ... they did it/to him\" (see the next two cases) to the end of vs. 18. This is a mere conjecture, i.e. there is no textual witness for it. 2. Although RSV does not explain the reading in a note, it seems to presuppose the variant reading instead of the MT for its rendering. 3. See the next two cases also.",
+   "remark_fr": "1. NEB déplace toute la phrase <h>עשוהו</h> ... <h>כי</h>, \"car ... ils le/lui firent\" (voir au cas suivant) à la fin du vs. 18. C'est une conjecture pure, tout appui textual lui faisant défaut. 2. RSV semble supposer la variante comme base textuelle, même si elle ne donne aucune note pour l'affirmer. 3. Voir les deux cas suivants aussi.",
+   "readings": [
+    {
+     "text": "כי מה האדם",
+     "literal": "for what, the man",
+     "literal_fr": "car quoi, l'homme",
+     "rating": "B",
+     "followed_by": [
+      "NEB*",
+      "TOB"
+     ]
+    },
+    {
+     "text": "[כי מה יעשה האדם]",
+     "literal": "for what will the man do",
+     "literal_fr": "car que fera l'homme",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "RSV",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "02861": {
+   "refs": [
+    "ECC.2.12"
+   ],
+   "words": [
+    [
+     15,
+     16,
+     17,
+     18,
+     19
+    ]
+   ],
+   "suggestion": "who will come after the king (translation of the whole vs. in the next case, Rem. 3)",
+   "suggestion_fr": "qui viendra après le roi (traduction de tout le vs. dans le cas suivant, Rem. 3)",
+   "remark": "See the preceding and the following case too.",
+   "remark_fr": "Voir le cas qui précède et celui qui suit aussi.",
+   "readings": [
+    {
+     "text": "שֶׁיָּבוֹא אַחֲרֵי הַמֶּלֶךְ",
+     "literal": "which comes after the king",
+     "literal_fr": "qui vient après le roi",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "BJ*",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[שיבוא אחרי המלך = [שֶׁיָּבוֹא אַחֲרֵי הַמֹּלֵךְ]",
+     "literal": "which comes after me, the owner / one who inherits",
+     "literal_fr": "qui vient après moi, le propriétaire/acquérant",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02862": {
+   "refs": [
+    "ECC.2.12"
+   ],
+   "words": [
+    [
+     20,
+     21,
+     22,
+     23
+    ]
+   ],
+   "suggestion": "See Remark 3",
+   "suggestion_fr": "Voir Remarque 3",
+   "remark": "1. See the two preceding cases also. 2. NEB has transposed by conjecture the whole clause to vs. 18, as indicated in the first case related to 2.12, Rem.l.3. The whole vs. may be interpreted in two ways (see the two preceding cases): \"for what (will) the man (do) who comes after the king? What they have already done\" (i. e. what has already been done), or: \"for what (is) the man who comes after the king whom they have already set up?\".",
+   "remark_fr": "1. Voir aussi les deux cas précédents. 2. NEB a déplacé toute la phrase au vs. 18, comme indiqué dans la Rem.l du premier cas relatif à 2.12. C'est une conjecture. 3. L'ensemble du vs. peut être interprété de deux manières (voir les deux cas précédents) : \"car que (réalisera) l'homme qui viendra après le roi? Ce que déjà on a réalisé\", ou bien \"car que (sera) l'homme qui viendra après le roi qu'on a déjà institué\".",
+   "readings": [
+    {
+     "text": "את־אשר־כבר עָשׂוּהוּ",
+     "literal": "what they already had done / had done to him",
+     "literal_fr": "ce qu'ils avaient déjà fait / lui avaient déjà fait",
+     "rating": "C",
+     "followed_by": [
+      "NEB*",
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "את־אשר־כבר עָשָׂהוּ",
+     "literal": "what he already had done",
+     "literal_fr": "ce qu'il avait déjà fait",
+     "factors": [
+      1,
+      4
+     ],
+     "followed_by": [
+      "RSV"
+     ]
+    },
+    {
+     "text": "[את־אשר־כבר עָשׂוּ]",
+     "literal": "what they already had done",
+     "literal_fr": "ce qu'ils avaient déjà fait",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "02863": {
+   "refs": [
+    "ECC.2.15"
+   ],
+   "words": [
+    [
+     17,
+     18
+    ]
+   ],
+   "suggestion": "then more",
+   "suggestion_fr": "alors davantage",
+   "readings": [
+    {
+     "text": "אז יותר",
+     "literal": "then more",
+     "literal_fr": "alors davantage",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[אין יותר]",
+     "literal": "there is no profit",
+     "literal_fr": "il n'y a pas de profit",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02864": {
+   "refs": [
+    "ECC.2.24"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     6,
+     7
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The whole expression may be interpreted as \"that a man can eat and drink and ... is not a good (that depends) on man\" (the reader should understand: that this is a gift of God, see vs. 24 end). But it is also possible to interpret this text as \"to eat and drink and ... is not a (true) good for man\". See a similar case in 3.12 below.",
+   "remark_fr": "Toute cette expression peut s'interpréter ainsi: \"ce n'est pas un bien (qui depend) de l'homme de pouvoir manger et boire et ...\" (il faut entendre : mais c'est un don de Dieu, voir vs. 24 fin), ou bien on peut interpréter: \"ce n'est pas un (vrai) bien pour l'homme que de manger et de boire et ...\". Voir un cas analogue en 3.12 ci-dessous.",
+   "readings": [
+    {
+     "text": "אין־טוב ... שיאכל",
+     "literal": "it is no good ... to eat",
+     "literal_fr": "ce n'est pas un bien ... que de manger",
+     "rating": "B",
+     "followed_by": [
+      "BJ",
+      "TOB"
+     ]
+    },
+    {
+     "text": "[אין־טוב ... משיאכל]",
+     "literal": "there is nothing better. ..than to eat",
+     "literal_fr": "il n'y a rien de meilleur ... que de manger",
+     "factors": [
+      4,
+      6
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "02865": {
+   "refs": [
+    "ECC.2.25"
+   ],
+   "words": [
+    [
+     6
+    ]
+   ],
+   "suggestion": "has pleasure",
+   "suggestion_fr": "jouit",
+   "remark": "1. The interpretation \"he will drink\", found in several old versions, does not necessarily presuppose a Hebrew text other than the MT. It may very well be an interpretation of the MT. 2. See the next case with its Remark.",
+   "remark_fr": "1. L'interprétation que l'on trouve dans plusieurs traductions anciennes, ne suppose pas nécessairement une base hébraïque différente du TM. Il peut s'agir, en effet, d'un essai d'interprétation du TM. 2. Voir le cas suivant avec sa Remarque.",
+   "readings": [
+    {
+     "text": "יחוש",
+     "literal": "is preoccupied / enjoys",
+     "literal_fr": "est préoccupé / jouit",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ישתה] / יחוש",
+     "literal": "will drink",
+     "literal_fr": "boira",
+     "factors": [
+      6,
+      8
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "02866": {
+   "refs": [
+    "ECC.2.25"
+   ],
+   "words": [
+    [
+     7,
+     8
+    ]
+   ],
+   "suggestion": "except me",
+   "suggestion_fr": "hormis moi",
+   "remark": "The meaning of vs. 25 involves a parenthetical clause, where Koheleth or Solomon refers back to himself: \"(now), who eats and who has pleasure if not I?\".",
+   "remark_fr": "Le vs. 25 a le sens d'une parenthèse où Qohélet ou Salomon revient sur lui-même: \"(or), y a-t-il quelqu'un qui ait mangé ou qui ait joui sinon moi ?\"",
+   "readings": [
+    {
+     "text": "חוץ ממני",
+     "literal": "outside of me / apart from me",
+     "literal_fr": "en dehors de moi",
+     "rating": "B",
+     "followed_by": [
+      "TOB*"
+     ]
+    },
+    {
+     "text": "חוץ ממנו",
+     "literal": "outside of him / apart from him",
+     "literal_fr": "en dehors de lui",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "02867": {
+   "refs": [
+    "ECC.3.12"
+   ],
+   "words": [
+    [
+     5
+    ]
+   ],
+   "suggestion": "in them (see Remark)",
+   "suggestion_fr": "en eux (voir Remarque)",
+   "remark": "The expression may be interpreted as \"that there is no good that (depends) upon them but to enjoy ...\". See a similar case in 2.24 above with its Remark.",
+   "remark_fr": "L'expression peut être interprétée ainsi: \"qu'il n'y a de bien qui (dépende) d'eux que de se réjouir ...\". Voir un cas semblable ci-dessus en 2.24 avec la Remarque en cet endroit.",
+   "readings": [
+    {
+     "text": "בם",
+     "literal": "within them",
+     "literal_fr": "en eux",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[באדם]",
+     "literal": "in man",
+     "literal_fr": "dans l'homme",
+     "factors": [
+      5,
+      6
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "02868": {
+   "refs": [
+    "ECC.3.16"
+   ],
+   "words": [
+    [
+     15,
+     16,
+     18,
+     19
+    ]
+   ],
+   "suggestion": "(and in the court) of justice ... wickedness (prevailed)",
+   "suggestion_fr": "(et au siège) du droit (était) l'iniquité",
+   "remark": "The expression <h>מקום המשפט</h> may be interpreted as \"in the court of judgment\", while <h>ומקום הצדק</h> means \"and in the court of justice\". Thus, the text contains a second expression stronger than the first.",
+   "remark_fr": "L'expression <h>מקום המשפט</h> peut s'interpréter ainsi: \"au siège du jugement\", alors que <h>ומקום הצדק</h> signifie \"et au siège du droit\". Ainsi le texte contient-il une seconde expression plus forte que la première.",
+   "readings": [
+    {
+     "text": "הַצֶּדֶק ... הָרָשַׁע",
+     "literal": "of the righteousness ... the wickedness",
+     "literal_fr": "de la justice ... l'iniquité",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "הצדיק ... הָרָשַׁע",
+     "literal": "of the righteous ... the wicked",
+     "literal_fr": "du juste ... l'inique",
+     "factors": [
+      4,
+      6
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "02869": {
+   "refs": [
+    "ECC.3.17"
+   ],
+   "words": [
+    [
+     25
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The expression <h>שם</h>, \"there\" refers probably back to the expression which occurs in the same vs. <h>ישפט אלהים</h>, \"God judges (them both)\", or it refers back to the word <h>שמה</h>, \"there\", used twice in vs. 16. There are therefore two possible translations: \"for (there is) a moment for every matter (lit.will) and against every deed there\" (i.e. in the divine judgment) translators may say: \"for (there is) a moment there for every matter ...\"), or \"for (there is) a moment for every matter, and against every deed done there\" i.e. in the iniquitous court of vs. 16).",
+   "remark_fr": "L'expression <h>שם</h>, \"là\" se réfère probablement à l'expression qui précède dans le même vs. : <h>ישפט אלהים</h>, \"Dieu (les) juge\", ou bien elle se réfère au mot <h>שמה</h>, \"là\" qui figure deux fois au vs. 16. On peut donc interpréter ainsi la fin du vs. 17: soit \"car (il y a) un moment pour toute affaire (litt. volonté), et contre tout ce qui se fait, là \" (c.-à-d. au jugement divin) (les traducteurs pourraient dire: \"car (il y a) là un moment ...), soit \"car (il y a) un moment pour toute affaire et contre tout ce qui a été accompli là\" (c.-à-d. dans les jugements iniques don't il est question au vs. 16).",
+   "readings": [
+    {
+     "text": "שם",
+     "literal": "there",
+     "literal_fr": "là",
+     "rating": "A",
+     "followed_by": [
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[שם]",
+     "literal": "putting/he put",
+     "literal_fr": "plaçant/il plaça",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02870": {
+   "refs": [
+    "ECC.3.18"
+   ],
+   "words": [
+    [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The Committee gave two votes here. The first, (indicated above) qualifies the infinitive <h>ולראות</h>, \"to see/that they may see\", the second (not indicated above) with the rating of B, concerns the two last words <h>המה להם</h>, \"they for themselves\". The omission of these two words would be a conjecture (Fac.: 14). There are two possible interpretations which may be suggested: either \"and to see (i.e. that God may see) that they are beasts as to themselves\", or \"and to see (i.e. that they may see, <h>המה</h>, \"they\" being the subject of the infinitive) that they are beasts, as to themselves\".",
+   "remark_fr": "Le Comité a voté deux fois ici : le premier vote, indiqué ci-dessus, qualifie l'infinitif <h>ולראות</h>, \"et pour voir/pour qu'ils voient\", le deuxième, qui n'est pas indiqué ci-dessus, donne la qualification B aux deux derniers mots <h>המה להם</h>, \"en ce qui les concerne\". L'omission de ces deux mots serait une conjecture (Fac.: 14). On peut suggérer deux interprétations de ce passage : soit \"et pour voir (c.-à-d. pour que Dieu voie) qu'ils sont des bêtes, eux, en ce qui les concerne\", soit \"et pour qu'ils voient (c.-à-d. que <h>המה</h>, \"eux\" voient) qu'ils sont des bêtes en ce qui les concerne\".",
+   "readings": [
+    {
+     "text": "וְלִרְאוֹת שהם־בְּהֵמָה המה להם",
+     "literal": "and to see that they (are) beasts, they for themselves",
+     "literal_fr": "et pour voir qu'ils (sont) des bêtes, eux pour eux-mêmes",
+     "rating": "C",
+     "followed_by": [
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[וְלַרְאוֹת שהם־בְּהֵמָה המה למה]",
+     "literal": "and to show that they (are) beasts, they for themselves",
+     "literal_fr": "et pour montrer qu'ils (sont) des bêtes, eux pour eux-mêmes",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV"
+     ]
+    },
+    {
+     "text": "[וְלִרְאוֹת שהם־בָּהֵמָּה]",
+     "literal": "and to show that they (are) beasts",
+     "literal_fr": "et pour montrer qu'ils (sont) des bêtes",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    },
+    {
+     "text": "[ולראות שהם־בהמה]",
+     "literal": "and to see what they (are) in themselves",
+     "literal_fr": "et pour voir ce qu'ils (sont) en eux-mêmes",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02871": {
+   "refs": [
+    "ECC.3.19"
+   ],
+   "words": [
+    [
+     2,
+     6,
+     7,
+     10,
+     11,
+     12
+    ]
+   ],
+   "suggestion": "See Remark 2",
+   "suggestion_fr": "Voir Remarque 2",
+   "remark": "1. According to Brockington, NEB follows the variant reading, but in the translation NEB represents the MT. 2. Two interpretations are possible: either \"for humans are an accident and beasts, are an accident, and they are (both) one (and the same) accident\", or \"for humans, (as to their) destiny as well as beasts (as to their) destiny have one (and the same) destiny\".",
+   "remark_fr": "1. Selon Brockington, NEB suit la leçon de la variante, alors que la traduction de NEB représente en réalité le TM. 2. On peut suggérer deux interprétations: \"car les humains sont un accident et les bêtes sont un accident, et ils sont (tous les deux) un (et le même) accident\" ou bien: \"car les humains (quant à leur) destin, et les bêtes (quant à leur) destin, ils ont (tous les deux) un destin unique\".",
+   "readings": [
+    {
+     "text": "מִקְרֶה ... וּמִקְרֶה ... וּמִקְרֶה אֶחָד",
+     "literal": "(it is) a fate ... and (it is) a fate ... and one fate",
+     "literal_fr": "(c'est) un sort ... et (c'est) un sort ... et un sort unique",
+     "rating": "B",
+     "followed_by": [
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[מִקְרֵה ... וּמִקְרֵה ... מִקְרֶה אֶחָד]",
+     "literal": "the fate of ... and the fate of ... (are) one fate",
+     "literal_fr": "le sort de ... et le sort de ... (sont) un sort unique",
+     "factors": [
+      4,
+      6
+     ],
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB"
+     ]
+    }
+   ]
+  },
+  "02872": {
+   "refs": [
+    "ECC.4.3"
+   ],
+   "words": [
+    [
+     1,
+     2
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The accusative <h>וטוב</h>, \"and better (than either of these)\" depends upon the expression <h>ושבח אני</h>, \"and I praise\" of the vs. 2: thus \"and (I praise) more than either of these ...\".",
+   "remark_fr": "L'accusatif <h>וטוב</h>, \"et mieux (que ces deux)\" dépend du verbe <h>ושבח אני</h>, \"et je loue\" au vs. 2, donc: \"et (je loue) plus que ces deux ...\".",
+   "readings": [
+    {
+     "text": "וטוב",
+     "literal": "and better / more fortunate",
+     "literal_fr": "et plus heureux",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[וטוב קראתי]",
+     "literal": "and I called him more fortunate",
+     "literal_fr": "et je l'appelai plus heureux",
+     "factors": [
+      6
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02873": {
+   "refs": [
+    "ECC.4.10"
+   ],
+   "words": [
+    [
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "suggestion": "they fall",
+   "suggestion_fr": "ils tombent",
+   "remark": "1. See the next case also. 2. The most obvious interpretation is: \"for when they fall\".",
+   "remark_fr": "1. Voir aussi le cas suivant. 2. L'interprétation la plus obvie est: \"car quand ils tombent\".",
+   "readings": [
+    {
+     "text": "אם־יפלו האחד",
+     "literal": "if they fall, one",
+     "literal_fr": "s'ils tombent, l'un",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB"
+     ]
+    },
+    {
+     "text": "[אם־יפל האחד]",
+     "literal": "if one (of them) falls",
+     "literal_fr": "si l'un (d'eux) tombe",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "NEB*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "02874": {
+   "refs": [
+    "ECC.4.10"
+   ],
+   "words": [
+    [
+     6
+    ]
+   ],
+   "suggestion": "(one of them) may be able to lift up",
+   "suggestion_fr": "(l'un d'eux) peut relever",
+   "remark": "See the preceding case with its Remarks.",
+   "remark_fr": "Voir le cas précédent avec ses Remarques.",
+   "readings": [
+    {
+     "text": "יקים",
+     "literal": "will lift up",
+     "literal_fr": "relèvera",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[יקים האחר]",
+     "literal": "the other will lift up",
+     "literal_fr": "l'autre relèvera",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02875": {
+   "refs": [
+    "ECC.4.10"
+   ],
+   "words": [
+    [
+     9,
+     10,
+     11
+    ]
+   ],
+   "suggestion": "but woe to him",
+   "suggestion_fr": "mais malheur à lui",
+   "readings": [
+    {
+     "text": "וְאִילוֹ",
+     "literal": "and woe to him / and if he",
+     "literal_fr": "et malheur à lui / et si lui",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "וְאִי לוֹ",
+     "literal": "and woe to him",
+     "literal_fr": "et malheur à lui",
+     "factors": [
+      6
+     ],
+     "followed_by": [
+      "NEB"
+     ]
+    }
+   ]
+  },
+  "02876": {
+   "refs": [
+    "ECC.4.17"
+   ],
+   "nav": [
+    "ECC.5.1"
+   ],
+   "words": [
+    [
+     23,
+     24
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "This difficult expression may be interpreted either as \"for they do not even know how to do evil\", or as \"for they do not know that they do evil\". The second interpretation is the most usual one, but it is rather far from the MT.",
+   "remark_fr": "Cette expression difficile peut être interprétée ou bien: \"car ils n'ont même pas l'intelligence (ou: l'astuce) pour faire le mal\", ou bien \"car ils ne savent pas qu'ils font le mal\". La deuxième interprétation est l'interprétation la plus habituelle, mais elle est assez loin du TM.",
+   "readings": [
+    {
+     "text": "לעשות",
+     "literal": "to do",
+     "literal_fr": "à faire",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "BJ*",
+      "TOB*"
+     ]
+    },
+    {
+     "text": "[מלעשות]",
+     "literal": "than to do (evil)",
+     "literal_fr": "si ce n'est de faire (du mal)",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "02877": {
+   "refs": [
+    "ECC.5.8"
+   ],
+   "nav": [
+    "ECC.5.9"
+   ],
+   "words": [
+    [
+     10,
+     11,
+     12
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The whole vs. may be interpreted in two ways: either \"and in any case, the advantage of a country is that there is a king for the cultivated land\" (i.e. to take care of the security of the cultivated land), or \"and in any case, the advantage of a country is that there is a king who is obeyed for the sake of the agriculture\" (i.e. in favour of a prosperous agriculture). The second interpretation is less likely.",
+   "remark_fr": "L'ensemble du vs. peut recevoir les deux interprétations suivantes : \"et en tout cas, ce qui constitue l'avantage d'un pays, c'est qu'une campagne cultivée ait un roi\" (qui la protège et garantit sa sécurité et sa tranquilité); ou bien \"et en tout cas, ce qui constitue l'avantage d'un pays, c'est qu'un roi soit servi (ou : obéi) pour l'agriculture\" (c.-à-d. pour la prospérité de l'agriculture). La deuxième interprétation est moins probable.",
+   "readings": [
+    {
+     "text": "לשדה נעבד",
+     "literal": "to the field, cultivated / subjected",
+     "literal_fr": "au champ, labouré / soumis",
+     "rating": "A",
+     "followed_by": [
+      "RSV*",
+      "BJ*",
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[לו שדה נעבד]",
+     "literal": "for him a cultivated field",
+     "literal_fr": "pour lui un champ labouré",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02878": {
+   "refs": [
+    "ECC.5.15"
+   ],
+   "nav": [
+    "ECC.5.16"
+   ],
+   "words": [
+    [
+     6,
+     7
+    ]
+   ],
+   "suggestion": "as",
+   "suggestion_fr": "comme",
+   "readings": [
+    {
+     "text": "כל־עמת",
+     "literal": "like/as",
+     "literal_fr": "comme",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[כלעמת]",
+     "literal": "like/as",
+     "literal_fr": "comme",
+     "factors": [
+      8
+     ],
+     "followed_by": [
+      "NEB",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "02879": {
+   "refs": [
+    "ECC.5.16"
+   ],
+   "nav": [
+    "ECC.5.17"
+   ],
+   "words": [
+    [
+     4,
+     6,
+     7
+    ]
+   ],
+   "suggestion": "in darkness he eats",
+   "suggestion_fr": "dans l'obscurité il mange",
+   "remark": "1. See the following case. 2. He eats in obscurity because he lacks even a lamp to give light for his meals.",
+   "remark_fr": "1. Voir le cas suivant. 2. Il mange dans l'obscurité parce qu'il n'a même pas de lampe pour éclairer son repas.",
+   "readings": [
+    {
+     "text": "בחשך יאכל",
+     "literal": "in darkness he eats",
+     "literal_fr": "dans l'obscurité il mange",
+     "rating": "C",
+     "followed_by": [
+      "TOB"
+     ]
+    },
+    {
+     "text": "[בחשך ואבל]",
+     "literal": "in darkness and mourning",
+     "literal_fr": "dans l'obscurité et le deuil",
+     "factors": [
+      4,
+      12
+     ],
+     "followed_by": [
+      "RSV*",
+      "BJ*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[בחשך ואכל]",
+     "literal": "in darkness and consumption (lit. eating up)",
+     "literal_fr": "dans l'obscurité et la consomption",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02880": {
+   "refs": [
+    "ECC.5.16"
+   ],
+   "nav": [
+    "ECC.5.17"
+   ],
+   "words": [
+    [
+     8,
+     9,
+     11,
+     12
+    ]
+   ],
+   "suggestion": "See Remark 2",
+   "suggestion_fr": "Voir Remarque 2",
+   "remark": "1. It is possible to interpret TOB as a free rendering of the MT. ln the absence of any explanatory note, it is difficult to decide with certainty. 2. The expression may be interpreted as \"(and all his days he takes his meals in gloom), and he is very angry, and he is sick (and irritated) \" (lit. and an irritation is his and sickness).",
+   "remark_fr": "1. On peut interpréter la traduction de la TOB comme une version libre du TM. Dans l'absence de toute explication en TOB, il est difficile de trancher cette question. 2. On peut interpréter toute l'expression ainsi: \"(et tous ses jours, c'est dans l'obscurité qu'il prend son repas), et il est très dépité, et il est malade (et irrité)\" (litt. il a de l'irritation et une maladie).",
+   "readings": [
+    {
+     "text": "וְכָעַס ... וחליו",
+     "literal": "and he is angry ... and sickness is his",
+     "literal_fr": "et il est dépité ... et a une maladie",
+     "rating": "C"
+    },
+    {
+     "text": "[וְכַעַס ... וחלי]",
+     "literal": "and he is angry ... and sickness is his",
+     "literal_fr": "et il est dépité ... et a une maladie",
+     "factors": [
+      4,
+      6
+     ],
+     "followed_by": [
+      "TOB"
+     ]
+    },
+    {
+     "text": "[וְכַעַס ... וחלי]",
+     "literal": "and anger ... and sickness",
+     "literal_fr": "et le dépit ... et la maladie",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB*",
+      "BJ",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "02881": {
+   "refs": [
+    "ECC.5.17"
+   ],
+   "nav": [
+    "ECC.5.18"
+   ],
+   "words": [
+    [
+     6,
+     7
+    ]
+   ],
+   "suggestion": "which (is) proper",
+   "suggestion_fr": "qui (est) beau",
+   "readings": [
+    {
+     "text": "אשר־יפה",
+     "literal": "which (is) proper/fitting",
+     "literal_fr": "qui (est) beau",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[אשר־יפה לאדם]",
+     "literal": "which (is) proper for man",
+     "literal_fr": "qui (est) beau pour l'homme",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "02882": {
+   "refs": [
+    "ECC.6.10"
+   ],
+   "words": [
+    [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ]
+   ],
+   "suggestion": "and what a man is, is (already) known / and it is known that he is a man: (so) he cannot",
+   "suggestion_fr": "et ce qu'est un homme est (déjà) connu / et il est connu qu'il est homme: (aussi) ne peut-il",
+   "readings": [
+    {
+     "text": "ונודע אשר־הוא אדם ולא־יוכל",
+     "literal": "and it is known what man is, and he is not able",
+     "literal_fr": "et est connu ce qu'est l'homme, et il ne peut",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ונודע אשר־הוא ואדם לא־יוכל]",
+     "literal": "and it is known what he is; and a man is not able",
+     "literal_fr": "et est connu ce qu'il est; et l'homme ne peut",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB"
+     ]
+    }
+   ]
+  },
+  "02883": {
+   "refs": [
+    "ECC.7.7"
+   ],
+   "words": [
+    [
+     10
+    ]
+   ],
+   "suggestion": "a gift",
+   "suggestion_fr": "un cadeau",
+   "remark": "The whole vs. may be interpreted as \"oppression makes the wise man mad, and a gift corrupts the heart\".",
+   "remark_fr": "Le vs. peut s'interpréter ainsi: \"car l'oppression rend fou le sage, et un cadeau corrompt le coeur\".",
+   "readings": [
+    {
+     "text": "מתנה",
+     "literal": "a gift / bribe",
+     "literal_fr": "un présent / présent corrupteur",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "BJ*",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[המָּתֻן] = [הַמָּתוּן]",
+     "literal": "of a strong man",
+     "literal_fr": "d'un homme fort",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02884": {
+   "refs": [
+    "ECC.7.18"
+   ],
+   "words": [
+    [
+     17
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The interpretation of this expression either is: \"he achieves both things\" (lit. who comes out of all that, i.e. accomplishing all that, with \"all that\" meaning, as often in Ecclesiastes, \"both things\") , or \"he escapes all that\" (i.e. all these misfortunes).",
+   "remark_fr": "L'interprétation de cette expression est: \"il s'acquitte de ces deux choses\" (litt. qui sort de tout cela, c.-à-d. en accomplissant tout cela, et \"tout cela\" a ici, comme souvent dans Qohélet, un sens équivalent à \"toutes les deux choses\"). On peut interpréter aussi: \"il échappe à tout cela\" (c.-à-d. à tous ces malheurs).",
+   "readings": [
+    {
+     "text": "יצא",
+     "literal": "will come out",
+     "literal_fr": "sortira",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ימצא]",
+     "literal": "will find",
+     "literal_fr": "trouvera",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    },
+    {
+     "text": "[יוציא]",
+     "literal": "will lead forth",
+     "literal_fr": "fera sortir",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "TOB"
+     ]
+    }
+   ]
+  },
+  "02885": {
+   "refs": [
+    "ECC.7.25"
+   ],
+   "words": [
+    [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "Two interpretations may be suggested for this expression: \"I proceeded, land my heart, to know and to explore\", or \"I proceeded, and my heart (wanted) to know and to explore\".",
+   "remark_fr": "Deux interprétations peuvent être suggérées pour cette expression: \"je me suis adonné, moi et mon coeur, à connaître et à explorer\", ou bien: \"je me suis adonné, et mon coeur (a voulu) connaître et explorer\".",
+   "readings": [
+    {
+     "text": "ולבי לדעת ולתור",
+     "literal": "and my heart, to know and to explore",
+     "literal_fr": "et mon coeur, pour savoir et pour explorer",
+     "rating": "B",
+     "followed_by": [
+      "TOB*"
+     ]
+    },
+    {
+     "text": "בלבי לדעת ולתור",
+     "literal": "in my heart, to know and to explore",
+     "literal_fr": "dans mon coeur, pour savoir et pour explorer",
+     "factors": [
+      5,
+      6
+     ],
+     "followed_by": [
+      "RSV",
+      "BJ*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ולבי לתור]",
+     "literal": "and my heart to explore",
+     "literal_fr": "et mon coeur pour explorer",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02886": {
+   "refs": [
+    "ECC.8.1"
+   ],
+   "words": [
+    [
+     2,
+     3,
+     4
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The Committee was divided in this case. One half voted for the MT with the rating of C, the other half for the variant reading of Septuagint, also with the rating of C. Translators may therefore choose either one of these text forms. The meaning of the MT would be: \"who is like the wise? And who understands the interpretation of the word / of the thing?\", while the meaning of the Septuagint would be: \"who here is wise? And who understands the interpretation of (this) word?\" The explanation of the development of one text into the other is that there was a wrong interpretation of the consonants of the text (Fac.: 12).",
+   "remark_fr": "Le Comité se trouva divisé dans ce cas : une moitié vota pour le TM en lui donnant la qualification C, l'autre moitié vota pour la leçon de la Septante, en la qualifiant également du degré C. Les traducteurs pourront donc choisir l'une ou l'autre de ces deux formes. Le sens du TM serait: \"qui est comme le sage? Et qui comprend l'interprétation de la parole / de la chose ?\", alors que l'interprétation de la Septante serait : \"qui est ici un sage? Et qui comprend l'interprétation de (cette parole)?\" On peut expliquer le passage d'une forme textuelle à l'autre, par une fausse interprétation des consonnes du texte (Fac.: 12).",
+   "readings": [
+    {
+     "text": "כהחכם",
+     "literal": "like the wise",
+     "literal_fr": "comme le sage",
+     "rating": "C",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[כה חכם]",
+     "literal": "thus wise",
+     "literal_fr": "ainsi sage",
+     "rating": "C",
+     "followed_by": [
+      "NEB"
+     ]
+    }
+   ]
+  },
+  "02887": {
+   "refs": [
+    "ECC.8.1",
+    "ECC.8.2"
+   ],
+   "words": [
+    [
+     17
+    ],
+    [
+     1
+    ]
+   ],
+   "suggestion": "See Remark 2",
+   "suggestion_fr": "Voir Remarque 2",
+   "remark": "1. The Committee voted twice in this case. It gave the rating of C to <h>אֲנִי</h>, \"I\" (vote indicated above); and it gave the rating of B to <h>יְשֻׁנֶּא</h>, \"will be changed\" (this second vote is not indicated above). 2. The expression <h>יְשֻׁנֶּא</h> may be interpreted in two ways: either \"(the rigidity of his countenance [lit. of his face]) is modified\", or \"(the rigidity of his countenance) disappears\". The pronoun <h>אני</h>, \"I\" may be interpreted in the following ways: \"(thus) I declare\" (the following verses being the content of Koheleth's declaration) or \"I (too) know\" (Koheleth quoting in the following verses the current opinions of people around him). The translation will be in any case \"as for me\".",
+   "remark_fr": "1. Le Comité a voté deux fois dans ce cas: il donna d'abord le vote C au mot <h>אֲנִי</h>, \"moi\". Ce vote est indiqué ci-dessus. Le deuxième vote, qui n'est pas indiqué ci-dessus, qualifie le verbe <h>יְשֻׁנֶּא</h>, \"sera changé\" avec le degré B. 2. Cette expression <h>יְשֻׁנֶּא</h> peut être interprétée ici soit \"(et la raideur de son visage) est modifiée\", soit \"(la raideur de son visage) disparaît\". Le pronom <h>אני</h>, \"moi\" peut recevoir les interprétations suivantes: \"(aussi) je déclare\" (les versets qui suivent contiennent la déclaration de Qohélet) ou bien \"moi (aussi) je sais\" (Qohélet cite dans les versets suivants les opinions courantes autour de lui). La traduction sera en tout cas: \"quant à moi\".",
+   "readings": [
+    {
+     "text": "יְשֻׂנֶּא׃ אֲנִי",
+     "literal": "will be changed. I",
+     "literal_fr": "sera changé. Moi",
+     "rating": "C",
+     "followed_by": [
+      "TOB*"
+     ]
+    },
+    {
+     "text": "[יְשֻׁנֶּא׃]",
+     "literal": "will be changed.",
+     "literal_fr": "sera changé.",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV*",
+      "BJ*"
+     ]
+    },
+    {
+     "text": "[ישנא] = [יְשֻׂנֶּא׃]",
+     "literal": "will be hated",
+     "literal_fr": "sera haï",
+     "factors": [
+      12,
+      8
+     ],
+     "followed_by": [
+      "LUT"
+     ]
+    },
+    {
+     "text": "[יַשְׂנִאֶנּוּ]",
+     "literal": "he will make him hated",
+     "literal_fr": "le fera haïr",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02888": {
+   "refs": [
+    "ECC.8.10"
+   ],
+   "words": [
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   ],
+   "suggestion": "buried, and they came (back) / and came ... those who",
+   "suggestion_fr": "ensevelis, et ils revinrent / et vinrent ... ceux qui",
+   "remark": "1. The Committee gave a rating of B for <h>קברים ובאו</h>, \"buried, and they came\" (this vote is indicated above). But a second vote gave the rating of C to <h>וממקום</h>, \"and from the place\" (this vote is not indicated above). 2. For the interpretation, see the following case.",
+   "remark_fr": "1. Le Comité vota B pour <h>קברים ובאו</h>, \"ensevelis, et ils vinrent\". Ce vote est indiqué ci-dessus. Un second vote, cependant, attribue le degré C à <h>וממקום</h>, \"et du lieu\". Ce vote ne figure pas ci-dessus. 2. Pour l'interprétation, voir le cas suivant.",
+   "readings": [
+    {
+     "text": "קברים ובאו וממקום",
+     "literal": "buried, and they came, and from the place",
+     "literal_fr": "ensevelis, et ils vinrent, et du lieu",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[קְבָרִים מוּבָאִים וממקום]",
+     "literal": "to the tombs they are brought, and from the place",
+     "literal_fr": "aux tombeaux on les emmène, et du lieu",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    },
+    {
+     "text": "[קרבים ובאים מקום]",
+     "literal": "approaching and coming to the place",
+     "literal_fr": "approchant et venant au lieu",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02889": {
+   "refs": [
+    "ECC.8.10"
+   ],
+   "words": [
+    [
+     14,
+     15
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The whole vs. may be interpreted in two ways: either as \"and thus I saw the wicked buried; and those who had done right came and went out of the (holy) place (i.e. the holy city) and were forgotten in the city\", or as \"and thus I saw the wicked (men) buried, but they came back (i.e. those wicked who had been considered already dead, had made a come-back), then they would go out of the holy place (i.e. the holy city), while those who had done right would be forgotten in the city\". The second interpretation comes closer to the text and punctuation of the MT.",
+   "remark_fr": "On peut interpréter l'ensemble du vs. de deux manières: soit \"et ainsi j'ai vu des impies ensevelis; et venaient et s'en allaient du lieu saint (c.-à-d. de la ville sainte) ceux qui ont agi avec droiture : ils étaient oubliés dans la ville\", soit \"et ainsi j'ai vu des impies ensevelis qui revenaient (c.-à-d. des impies qu'on avait déjà considérés comme morts et finis), et du lieu saint (c.-à-d. de la ville sainte) ils s'en allaient alors qu'étaient oubliés dans la ville ceux qui avaient agi avec droiture\". La deuxième interprétation respecte mieux le texte et la ponctuation du TM.",
+   "readings": [
+    {
+     "text": "וְיִשְׁתַּכְּחוּ",
+     "literal": "and they are forgotten",
+     "literal_fr": "et ils sont oubliés",
+     "rating": "B",
+     "followed_by": [
+      "BJ*",
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "וַיִּשְׁתַּבְּחוּ",
+     "literal": "and they praised themselves",
+     "literal_fr": "et ils se vantent",
+     "factors": [
+      12
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02890": {
+   "refs": [
+    "ECC.8.12"
+   ],
+   "words": [
+    [
+     5
+    ]
+   ],
+   "suggestion": "a hundred (times)",
+   "suggestion_fr": "cent (fois)",
+   "readings": [
+    {
+     "text": "מאת",
+     "literal": "a hundred (times)",
+     "literal_fr": "cent (fois)",
+     "rating": "C",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02891": {
+   "refs": [
+    "ECC.9.1"
+   ],
+   "words": [
+    [
+     5,
+     6,
+     7
+    ]
+   ],
+   "suggestion": "I took to heart",
+   "suggestion_fr": "j'ai pris à coeur",
+   "readings": [
+    {
+     "text": "נתתי אל־לבי",
+     "literal": "I took to heart",
+     "literal_fr": "j'ai pris à coeur",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "נתתי את־לבי",
+     "literal": "I set my heart / mind to",
+     "literal_fr": "j'ai mis mon coeur / esprit à",
+     "factors": [
+      5
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "02892": {
+   "refs": [
+    "ECC.9.1",
+    "ECC.9.2"
+   ],
+   "words": [
+    [
+     36,
+     37
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   "suggestion": "(all that) (is) before them. Everything",
+   "suggestion_fr": "(tout cela) (est) devant eux. Tout",
+   "remark": "1. L seems to be a free rendering of the MT. 2. The meaning of the expression: <h>לפניהם הכל</h> (vs. 1 end) is: \"everything is before them (the men)\", i.e. no eventuality is eliminated; anything can happen to them. The clause expresses a total incertainty. <h>הכל</h> of vs. 2, may be interpreted as \"everything (is the same thing for everybody, one and the same destiny ...)\", i.e. anything may happen to anybody.",
+   "remark_fr": "1. L semble être une traduction libre du TM. 2. Le sens de l'expression <h>לפניהם הכל</h> (vs. 1 fin) est: \"toute chose est devant eux (les hommes)\", c.-à-d. aucune éventualité n'est exclue. La phrase exprime l'incertitude totale. <h>הכל</h> du vs. 2 peut être interprété: \"tout (est pareil à tout, une destinée unique ...)\", c.-à-d. tout arrive indifféremment à tous.",
+   "readings": [
+    {
+     "text": "לפניהם׃ הכל",
+     "literal": "before them. Everything",
+     "literal_fr": "devant eux. Toute chose",
+     "rating": "A",
+     "followed_by": [
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[לפניהם הבל׃]",
+     "literal": "before them vanity.",
+     "literal_fr": "devant eux la vanité.",
+     "factors": [
+      5,
+      4
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "02893": {
+   "refs": [
+    "ECC.9.2"
+   ],
+   "words": [
+    [
+     17,
+     19
+    ]
+   ],
+   "suggestion": "to the good / for the good",
+   "suggestion_fr": "au bon / pour le bon",
+   "readings": [
+    {
+     "text": "לטוב",
+     "literal": "for the good",
+     "literal_fr": "pour le bon",
+     "rating": "C",
+     "followed_by": [
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[לטוב ולרשע]",
+     "literal": "for the good and for the wicked",
+     "literal_fr": "pour le bon et pour l'impie",
+     "factors": [
+      5,
+      4
+     ],
+     "followed_by": [
+      "RSV*",
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "02894": {
+   "refs": [
+    "ECC.9.3"
+   ],
+   "words": [
+    [
+     30,
+     31
+    ]
+   ],
+   "suggestion": "and thereafter / and after that",
+   "suggestion_fr": "et ensuite / et après cela",
+   "readings": [
+    {
+     "text": "ואחריו",
+     "literal": "and after him / and thereafter",
+     "literal_fr": "et après lui / et ensuite",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ואחריתם]",
+     "literal": "and their end",
+     "literal_fr": "et leur fin",
+     "factors": [
+      6,
+      8
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    },
+    {
+     "text": "[ואחרי־כן ירדו]",
+     "literal": "and after that they go down",
+     "literal_fr": "et après cela ils descendent",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02895": {
+   "refs": [
+    "ECC.9.9"
+   ],
+   "words": [
+    [
+     17,
+     18,
+     19
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The following two interpretations may be suggested for this expression: either \"(all the days of your vain existence that God gave you under the sun,) all your vain days\", or \"(all the days of your vain existence, since it was God who gave it to you under the sun,) all your vain days\". The second interpretation comes closer to the punctuation of the MT.",
+   "remark_fr": "On peut suggérer deux interprétations de cette expression: \"(tous les jours de ta vaine existence que Dieu t'a donnée sous le soleil,) tous tes jours vains\", ou bien \"(tous les jours de ta vaine existence, puisque Dieu te l'a donnée, sous le soleil,) tous tes jours vains\". La deuxième interpretation se rapproche davantage de la ponctuation du TM.",
+   "readings": [
+    {
+     "text": "כל ימי הבלך",
+     "literal": "all the days of your vanity",
+     "literal_fr": "tous les jours de ta vanité",
+     "rating": "C",
+     "followed_by": [
+      "BJ",
+      "TOB*"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      1,
+      4,
+      10
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "02896": {
+   "refs": [
+    "ECC.9.12"
+   ],
+   "words": [
+    [
+     16
+    ]
+   ],
+   "suggestion": "(in an) evil (net)",
+   "suggestion_fr": "(au filet) mauvais / de malheur",
+   "readings": [
+    {
+     "text": "רעה 1°",
+     "literal": "evil",
+     "literal_fr": "méchant",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02897": {
+   "refs": [
+    "ECC.9.14"
+   ],
+   "words": [
+    [
+     18
+    ]
+   ],
+   "suggestion": "siege-works",
+   "suggestion_fr": "des engins",
+   "readings": [
+    {
+     "text": "מצודים",
+     "literal": "snares / siege-works",
+     "literal_fr": "pièges / ouvrages de siège",
+     "rating": "C",
+     "followed_by": [
+      "TOB*"
+     ]
+    },
+    {
+     "text": "מצורים",
+     "literal": "siegeworks",
+     "literal_fr": "ouvrages / retranchements",
+     "factors": [
+      6,
+      12
+     ],
+     "followed_by": [
+      "RSV",
+      "NEB*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "02898": {
+   "refs": [
+    "ECC.9.18"
+   ],
+   "words": [
+    [
+     6,
+     7,
+     8
+    ]
+   ],
+   "suggestion": "and one person who makes a mistake",
+   "suggestion_fr": "et une seule personne qui fait une gaffe",
+   "remark": "<h>וחוטא</h> means a man who makes a mistake or a sinner.",
+   "remark_fr": "<h>וחוטא</h> signifie une personne qui fait une gaffe ou un pécheur.",
+   "readings": [
+    {
+     "text": "וחוטא אחד",
+     "literal": "and one sinner / person who makes a mistake",
+     "literal_fr": "et un pécheur unique / gaffeur unique",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[וחטא אחד]",
+     "literal": "and a unique sin",
+     "literal_fr": "et un péché unique",
+     "factors": [
+      1,
+      6
+     ],
+     "followed_by": [
+      "NEB",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "02899": {
+   "refs": [
+    "ECC.10.1"
+   ],
+   "words": [
+    [
+     1,
+     2
+    ]
+   ],
+   "suggestion": "dead flies",
+   "suggestion_fr": "des mouches mortes",
+   "readings": [
+    {
+     "text": "זבובי מות",
+     "literal": "flies of death / dead flies",
+     "literal_fr": "mouches de mort / des mouches mortes",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[זבוב מת]",
+     "literal": "a dead fly",
+     "literal_fr": "une mouche morte",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "02900": {
+   "refs": [
+    "ECC.10.1"
+   ],
+   "words": [
+    [
+     4
+    ]
+   ],
+   "suggestion": "make ferment / give off",
+   "suggestion_fr": "font fermenter / dégagent",
+   "remark": "The whole expression may be rendered either as \"(dead flies) make stink (and) make ferment\", or \"(dead flies) make (the perfumer's oil) give off a bad odor\".",
+   "remark_fr": "L'expression entière peut s'interpréter ainsi: \"(des mouches mortes) font sentir mauvais (et) font fermenter\" ou : \"(des mouches mortes) confèrent une odeur mauvaise et la dégagent\".",
+   "readings": [
+    {
+     "text": "יביע",
+     "literal": "causes to bubble/ferment",
+     "literal_fr": "fait bouillonner/fermenter",
+     "rating": "C",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "TOB*"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "02901": {
+   "refs": [
+    "ECC.10.1"
+   ],
+   "words": [
+    [
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   ],
+   "suggestion": "(a little folly) counts for more than wisdom, than honour",
+   "suggestion_fr": "(un peu de folie) pèse plus que la sagesse, que la gloire",
+   "readings": [
+    {
+     "text": "יָקָר מחכמה מִכָּבוֹד",
+     "literal": "weightier than wisdom, than honour",
+     "literal_fr": "plus important que la sagesse, que la gloire",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[יְקָר מחכמה מַכְבִּיד] = Brockington",
+     "literal": "the worth, more than wisdom, (a little folly) makes it heavy(?)",
+     "literal_fr": "la valeur, plus que la sagesse, (un peu de sottise) la fait peser (?)",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02902": {
+   "refs": [
+    "ECC.10.6"
+   ],
+   "words": [
+    [
+     2,
+     3
+    ]
+   ],
+   "suggestion": "folly",
+   "suggestion_fr": "la bêtise",
+   "readings": [
+    {
+     "text": "הַסֶּכֶל",
+     "literal": "folly",
+     "literal_fr": "bêtise",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB"
+     ]
+    },
+    {
+     "text": "הסכל = [הַסָּכָל]",
+     "literal": "the fool",
+     "literal_fr": "l'insensé",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "NEB",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "02903": {
+   "refs": [
+    "ECC.10.6"
+   ],
+   "words": [
+    [
+     4,
+     6,
+     7,
+     8,
+     9
+    ]
+   ],
+   "suggestion": "in high places, (while) the great and the rich / in many places of honour, (while) the rich",
+   "suggestion_fr": "dans les hautes places, alors que les grands et les riches / dans nombre de places d'honneur, (alors que) les riches",
+   "remark": "Two interpretations of this vs. may be suggested: \"folly occupies a seat in high places, (while) the great and the rich sit low down\", or: \"folly sits in many places of honour, while the rich sit low down\".",
+   "remark_fr": "Deux interprétations de ce vs. peuvent être suggérées: \"(la bêtise) est haut placée, (alors que) les grands et les riches (sont assis en bas)\", ou bien: \"(à la bêtise) sont attribuées nombre de places d'honneur alors que les riches (sont assis en bas)\".",
+   "readings": [
+    {
+     "text": "במרומים רבים ועשירים",
+     "literal": "in many high places, and rich (men)",
+     "literal_fr": "en beaucoup de hautes places, et des riches",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[במרומים ורבים ועשירים]",
+     "literal": "in high places and the great and the rich",
+     "literal_fr": "en de hautes places, et les grands et les riches",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02904": {
+   "refs": [
+    "ECC.10.10"
+   ],
+   "words": [
+    [
+     7,
+     8,
+     9
+    ]
+   ],
+   "suggestion": "and (if) one, does not whet the edge",
+   "suggestion_fr": "et (si) l'on n'en aiguise pas le tranchant",
+   "readings": [
+    {
+     "text": "לא־פנים קִלְקַל",
+     "literal": "one has not whetted the edge (lit. the face)",
+     "literal_fr": "l'on n'a pas aiguisé la face / le tranchant",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[לא לפנים קֻלְקַל]",
+     "literal": "has not first been whetted",
+     "literal_fr": "n'a pas d'abord été aiguisé",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02905": {
+   "refs": [
+    "ECC.10.15"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "It is possible to interpret this vs. in three ways: (1) \"a labor of fools wearies him because he did not know (enough) to go to a town\" (referring to the 1abor of the peasants who had not been able to find a place in town where life was easier; or (2) \"the labor of the fools (so) wearies everyone of them (the singular pronoun is understood in a distributive sense) so much that he even does not know (how) to go to town\" (there may be a proverbial idiom behind the last part of the vs.: he even does not know how to do the easiest thing in the world). Compare the idiom: \"to come in out of the rain\" or (3) \"let the 1abor of fools so weary him that he may not (even) know (how) to go to town\" (i.e. the foolish man described in W. 12-14).",
+   "remark_fr": "On peut interpréter ce vs. de trois manières: (1) \"un labeur d'insensés l'épuise, car il n'a pas su aller à la ville\" (il s'agit peut-être du labeur de la population de la campagne qui n'a pas su se faire une place dans la ville où la vie est plus aisée); ou bien (2) \"le labeur des insensés épuise chacun d'eux (le pronom au singulier a un sens distributif) au point qu'il ne sait pas aller à la ville\" (il peut y avoir une locution proverbiale derrière la deuxième partie du vs. : il ne sait même pas faire les choses les plus simples du monde), ou (3) \"que le labeur des insensés l'épuise au point qu'il ne sache pas aller à la ville\" (il s'agit de l'imbécile des versets 12-14).",
+   "readings": [
+    {
+     "text": "עמל הכסילים תיגענו",
+     "literal": "the toil of the fools, it wearies him",
+     "literal_fr": "la peine des insensés, cela le fatigue",
+     "rating": "B"
+    },
+    {
+     "text": "עמל הכסיל תיגענו",
+     "literal": "the fool's toil wearies him",
+     "literal_fr": "la peine de l'insensé le fatigue",
+     "factors": [
+      3,
+      4
+     ],
+     "followed_by": [
+      "RSV",
+      "BJ*",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[עמל הכסיל למות ייגענו]",
+     "literal": "the fool's toil wearies him to death",
+     "literal_fr": "la peine de l'insensé le fatigue à mort",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02906": {
+   "refs": [
+    "ECC.12.3"
+   ],
+   "words": [
+    [
+     20,
+     21
+    ]
+   ],
+   "suggestion": "are dimmed",
+   "suggestion_fr": "se ternissent",
+   "readings": [
+    {
+     "text": "וְחָשְׁכוּ",
+     "literal": "and grow gloomy / dim",
+     "literal_fr": "et s'obscurcissent / se ternissent",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "וחשכו = [וְחָשְׂכוּ]",
+     "literal": "and withhold",
+     "literal_fr": "et s'abstiennent / se retiennent",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB"
+     ]
+    }
+   ]
+  },
+  "02907": {
+   "refs": [
+    "ECC.12.4"
+   ],
+   "words": [
+    [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "Three interpretations may be suggested: \"and one rises at the singing of the birds (the Hebrew <h>הצפור</h>, \"the bird\" being taken here in a collective sense \"the birds\"); or \"and springs up at the voice of a bird\", or \"when the bird rises a song\". See the following case too.",
+   "remark_fr": "Trois interprétations sont suggérées: \"on se lève à la voix des oiseaux\" (l'hébreu <h>הצפור</h>, \"ayant un sens collectif \"les oiseaux\") ou \"on sursaute au pépiment d'un oiseau\", ou \"lorsque l'oiseau amorce un chant\". Voir aussi le cas suivant.",
+   "readings": [
+    {
+     "text": "ויקום לקול הצפור",
+     "literal": "and he rises up at the bird's voice",
+     "literal_fr": "et il se lève à la voix de l'oiseau",
+     "rating": "B",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "RSV",
+      "BJ*",
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ויקמל קול הצפור]",
+     "literal": "and the bird's voice grows faint",
+     "literal_fr": "et la voix de l'oiseau se fait fluette",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02908": {
+   "refs": [
+    "ECC.12.4"
+   ],
+   "words": [
+    [
+     18,
+     19
+    ]
+   ],
+   "suggestion": "die away / fall flat",
+   "suggestion_fr": "s'assourdissent",
+   "remark": "The last part of vs. 4 may be interpreted as \"and all the tones die away\" (or: fall flat) (lit.grow weak). See the preceding case.",
+   "remark_fr": "La dernière partie du vs. 4 peut s'interpréter ainsi : \"et tous les sons s'assourdissent\". Voir le cas précédent.",
+   "readings": [
+    {
+     "text": "וישחו",
+     "literal": "and are brought down",
+     "literal_fr": "et sont courbés",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ויחשו]",
+     "literal": "and are silent",
+     "literal_fr": "et se taisent",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "02909": {
+   "refs": [
+    "ECC.12.5"
+   ],
+   "words": [
+    [
+     18,
+     19
+    ]
+   ],
+   "suggestion": "and (the caper berry) breaks open",
+   "suggestion_fr": "et (la baie du câprier) éclate",
+   "readings": [
+    {
+     "text": "וְתָפֵר",
+     "literal": "and bursts / makes fail",
+     "literal_fr": "et éclate / fait échouer",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "ותפר = [וְתֻפַּר]",
+     "literal": "looses its zest",
+     "literal_fr": "perd son goût",
+     "factors": [
+      8
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "02910": {
+   "refs": [
+    "ECC.12.6"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "suggestion": "before (the silver cord) snapps / breaks",
+   "suggestion_fr": "avant que se détache (la corde d'argent)",
+   "remark": "At the beginning of the clause NEB adds \"remember him\" which might be a mere translational link between vs. 5 and 6. At least, there is no textual note either in NEB or in Brockington on this point.",
+   "remark_fr": "Au début de la phrase NEB introduit \"remember him, souviens-toi de lui\". Ce pourrait être un simple élément de liaison entre vs. 5 et 6 pour rendre la traduction plus coulante. Du moins ni NEB ni Brockington ne donnent-ils des notes textuelles à ce sujet.",
+   "readings": [
+    {
+     "text": "עד אשר לא־יֵרָתֵק = QERE",
+     "literal": "as long as (the silver cord) is not snapped / not bound (=before it is snapped/bound)",
+     "literal_fr": "aussi longtemps que (le fil d'argent) n'est pas déchiré/lié (= avant qu'il soit déchiré/lié)",
+     "rating": "C",
+     "followed_by": [
+      "TOB*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "עד אשר לא־ירחק = KETIV",
+     "literal": "as long as (the silver cord) has not been removed (=before it has been removed)",
+     "literal_fr": "aussi longtemps que (le fil d'argent) n'est pas éloigné (= avant qu'il soit éloigné)",
+     "factors": [
+      12
+     ]
+    },
+    {
+     "text": "[עד אשר לא־ינתק]",
+     "literal": "as long as (the silver cord) is not snapped (=before it is snapped)",
+     "literal_fr": "aussi longtemps que (le fil d'argent) n'est pas déchiré (=avant qu'il soit déchiré)",
+     "factors": [
+      8
+     ],
+     "followed_by": [
+      "RSV*",
+      "BJ*"
+     ]
+    },
+    {
+     "text": "[עד אשר לא־יחרק]",
+     "literal": "as long as (the silver cord) has not been ground/ pulverized (=before it has been pulverized)",
+     "literal_fr": "aussi longtemps que (le fil d'argent) n'a pas été broyé/pulvérisé (=avant qu'il ait été pulvérisé)",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "02911": {
+   "refs": [
+    "ECC.12.10"
+   ],
+   "words": [
+    [
+     7,
+     8
+    ]
+   ],
+   "suggestion": "See Remark 2",
+   "suggestion_fr": "Voir Remarque 2",
+   "remark": "1. According to Brockington, the Hebrew text behind NEB is the one given above. 2. Two interpretations may be suggested: either \"(Koheleth sought to find pleasing words) , and here correctly written are (the words ...)\", or \"(Koheleth sought to find pleasing words) and (to give) an accurate edition (of them): (they are words of ...)\".",
+   "remark_fr": "1. Selon Brockington, la base hébraïque de NEB est celle qui est citée ci-dessus. 2. Deux interprétations sont suggérées: ou bien \"(Qohélet a cherché à trouver des paroles bien tournées), et voici exactement transcrites (les paroles ...)\", ou bien \"(Qohélet a cherché à trouver des paroles bien tournées) et une rédaction exacte : (ce sont des paroles ...)\".",
+   "readings": [
+    {
+     "text": "וְכָתוּב",
+     "literal": "and written down",
+     "literal_fr": "et couché par écrit",
+     "rating": "C",
+     "followed_by": [
+      "TOB*"
+     ]
+    },
+    {
+     "text": "וְכָתַב",
+     "literal": "and wrote",
+     "literal_fr": "et écrivit",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "RSV"
+     ]
+    },
+    {
+     "text": "[וְכָתוֹב]",
+     "literal": "and to write",
+     "literal_fr": "et d'écrire",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB",
+      "BJ",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "02912": {
+   "refs": [
+    "ECC.12.13"
+   ],
+   "words": [
+    [
+     16,
+     17,
+     18
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "It is possible to interpret this expression in two ways: \"for that is every man's\", (i.e. every man's duty), or \"for every man is that\" (i.e. for that is the same for/applies to everybody).",
+   "remark_fr": "On peut interpréter de deux façons: \"car cela est de tout homme\", c.-à-d. c'est la tâche de tout homme, ou \"car tout homme est cela\", c.-à-d. car il s'agit de cela pour tout homme/ car cela vaut pour tout homme.\"",
+   "readings": [
+    {
+     "text": "כל־האדם",
+     "literal": "every man / all men",
+     "literal_fr": "tout homme / tous les hommes",
+     "rating": "A",
+     "followed_by": [
+      "RSV*",
+      "TOB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[דבר כל־האדם]",
+     "literal": "the matter of every man / of all men",
+     "literal_fr": "l'affaire de tout homme / de tous les hommes",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB",
+      "BJ*"
+     ]
+    }
+   ]
+  }
+ }
+}

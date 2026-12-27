@@ -1,0 +1,475 @@
+{
+ "id": "HOTTP-EST",
+ "type": "dataset",
+ "kind": "textual_decisions",
+ "status": "imported_unreviewed",
+ "tags": [
+  "TAG-TEXT-CRITICISM"
+ ],
+ "title": "Hebrew Old Testament Text Project, Preliminary and Interim Report (UBS)",
+ "book": "EST",
+ "language": "he",
+ "gloss_languages": [
+  "en",
+  "fr"
+ ],
+ "bibliographic_source": "SRC-UBS-HOTTP",
+ "method": "METHOD-UBS-HOTTP",
+ "versification": "Hebräisch (refs); Navigationszählung KJV in nav, wo sie abweicht",
+ "source": {
+  "url": "https://github.com/ubsicap/ubs-open-license",
+  "commit": "cead258c2b143966d9890bbe8e38d375b5fff6a7",
+  "path": "HOTTP/HOTTP.XML",
+  "sha256": "209246ad04bb2c982495f5e45562f2bb752e0dc4a0e708919d238a5a95918c39",
+  "license": "CC BY-SA 4.0",
+  "attribution": "Hebrew Old Testament Text Project (HOTTP), © United Bible Societies 1973-1980, 2003-2023, CC BY-SA 4.0",
+  "changes_de": "Zitate aus RSV, NEB, BJ, LUT und TOB weggelassen, nur die Zuordnung übernommen; Auszeichnung vereinheitlicht; Stellen in Navigationszählung ergänzt."
+ },
+ "format_de": "Felder je Eintrag: siehe scripts/import_hottp.py.",
+ "limits_de": "Vorbericht von 1973–1980, kein Apparat: Die Zeugen sind nicht vollständig genannt. Die Bewertung gilt dem ältesten erreichbaren Text, nicht dem Urtext; reine Vermutungen lehnte das Komitee grundsätzlich ab. Neuere Funde und Veröffentlichungen, etwa vieler Texte vom Toten Meer, sind nicht berücksichtigt.",
+ "verification_de": "Maschinell übernommen; nicht am gedruckten Bericht und nicht an hebräischen Ausgaben geprüft.",
+ "counts": {
+  "entries": 10,
+  "readings": 23,
+  "ratings": {
+   "A": 5,
+   "B": 4
+  }
+ },
+ "import": {
+  "tool": "scripts/import_hottp.py",
+  "imported_on": "2026-12-27"
+ },
+ "entries": {
+  "01784": {
+   "refs": [
+    "EST.1.13"
+   ],
+   "words": [
+    [
+     8,
+     9,
+     10
+    ]
+   ],
+   "suggestion": "(who) knew the times",
+   "suggestion_fr": "(qui) connaissaient les temps",
+   "readings": [
+    {
+     "text": "ידעי העתים",
+     "literal": "(those who) knew the times",
+     "literal_fr": "(ceux qui) savaient les temps",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB*"
+     ]
+    },
+    {
+     "text": "[ידעי הדתים]",
+     "literal": "(those who) knew the laws",
+     "literal_fr": "(ceux qui) savaient les lois",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01785": {
+   "refs": [
+    "EST.1.22"
+   ],
+   "words": [
+    [
+     29,
+     30,
+     31,
+     32,
+     33
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "This expression may be an idiomatic expression (see the commentaries of Esther for this point) or a usual formula of royal decrees, which is ironically used in this context. The sentence \"that every man be lord in his house and speak according the language of his (own) people\" is not the content of the imperial decree, but it determines the manner in which the king's commandment is to be executed.",
+   "remark_fr": "Il s'agit ou bien d'une formule idiomatique (voir les commentaires d'Esther à ce sujet) ou bien d'une formule habituelle d'un décret royal qui est reprise ici ironiquement. La phrase \"que chacun soit maître dans sa maison et qu'il parle la langue de son peuple\" n'est pas le contenu de l'édit impérial, mais indique les conditions dans lesquelles l'édit doit être exécuté.",
+   "readings": [
+    {
+     "text": "ומדבר כלשון עמו",
+     "literal": "and speaking according to the language of his people",
+     "literal_fr": "et parlant selon la langue de son peuple",
+     "rating": "B",
+     "followed_by": [
+      "RSV"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "BJ*",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ומדבר כל־נשיו עמו]",
+     "literal": "and controlling all his women with him",
+     "literal_fr": "et maîtrisant toutes ses femmes avec lui",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "01786": {
+   "refs": [
+    "EST.2.19"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "suggestion": "and when the virgins were gathered a second time",
+   "suggestion_fr": "et lorsque les jeunes filles furent rassemblées pour la deuxième fois",
+   "readings": [
+    {
+     "text": "ובהקבץ בתולות שנית",
+     "literal": "and when the virgins were gathered a second time",
+     "literal_fr": "et lorsque les jeunes filles furent rassemblées pour la deuxième fois",
+     "rating": "B",
+     "followed_by": [
+      "RSV"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      4
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    },
+    {
+     "text": "[ובהקבץ בתולות בבית נשים שני]",
+     "literal": "and when the virgins were gathered in the second harem",
+     "literal_fr": "et lorsque les jeunes filles furent rassemblées dans le second harem",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01787": {
+   "refs": [
+    "EST.2.19"
+   ],
+   "words": [
+    [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   ],
+   "suggestion": "and Mordecai (was) sitting at the king's gate",
+   "suggestion_fr": "et Mardochée était assis à la porte du roi",
+   "readings": [
+    {
+     "text": "ומרדכי ישב בשער־המלך",
+     "literal": "and Mordecai (was) sitting at the gate of the king",
+     "literal_fr": "et Mardochée était assis à la porte du roi",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01788": {
+   "refs": [
+    "EST.3.7"
+   ],
+   "words": [
+    [
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "There are two ways in which this text may be interpreted. It may either be rendered \"(... from day to day,) and from month (to month) until the twelfth month\", or it may be rendered like NEB and L, since the original text (which cannot be reconstructed through recourse to any of the ancient witnesses) may have been lost through homoeoteleuton: \"(... from day to day) and from month to month, and the lot fell on the thirteenth day of the twelfth month\". Translators might put this second possibility in a note.",
+   "remark_fr": "Deux façons d'interpréter ce texte sont possibles: Ou bien on peut le rendre comme \"(... de jour en jour) et de mois (en mois) jusqu'au douzième mois\", ou bien selon les traductions de NEB et L, puisque le texte original (qu'on ne peut plus restituer à partir d'une version ancienne) a pu être corrompu par homéotéleuton : \"(... de jour en jour) et de mois en mois, et le sort tomba sur le treizième jour du douzième mois\". Les traducteurs pourront indiquer cette deuxième possibilité dans une note.",
+   "readings": [
+    {
+     "text": "ומחדש לחדש שנים־עשר",
+     "literal": "and from month to month, twelfth",
+     "literal_fr": "et mois après mois, douzième",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "BJ*"
+     ]
+    },
+    {
+     "text": "[ומחדש לחדש ויפל הגורל על־שלשה עשר יום לחדש שנים עשר]",
+     "literal": "and from month to month, and the lot fell on the thirteenth day of the twelfth month",
+     "literal_fr": "et mois après mois, et le sort tomba sur le treizième jour du douzième mois",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01789": {
+   "refs": [
+    "EST.6.13"
+   ],
+   "words": [
+    [
+     18
+    ]
+   ],
+   "suggestion": "his wise men",
+   "suggestion_fr": "ses conseillers",
+   "remark": "In fact, the \"wise men\" are Haman's friends. The expression \"wise man\" is ironical: the wise friends of Haman!",
+   "remark_fr": "En fait, les \"sages\" sont les amis de Hamân. La désignation \"sages\" est ironique: les sages amis de Hamân!",
+   "readings": [
+    {
+     "text": "חכמיו",
+     "literal": "his wise men",
+     "literal_fr": "ses conseillers",
+     "rating": "B",
+     "followed_by": [
+      "RSV",
+      "BJ"
+     ]
+    },
+    {
+     "text": "[אהביו]",
+     "literal": "his friends",
+     "literal_fr": "ses amis",
+     "factors": [
+      5,
+      4
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*",
+      "LUT"
+     ]
+    }
+   ]
+  },
+  "01790": {
+   "refs": [
+    "EST.9.16"
+   ],
+   "words": [
+    [
+     15,
+     16,
+     17,
+     18
+    ]
+   ],
+   "suggestion": "and they got respite from their enemies",
+   "suggestion_fr": "et ils obtinrent du repos de leurs ennemis",
+   "remark": "The MT is the original text, for \"to get respite from one's enemies\" is to annihilate them.",
+   "remark_fr": "Il s'agit du texte original, car \"obtenir du repos des ennemis\" c'est les anéantir.",
+   "readings": [
+    {
+     "text": "ונוח מאיביהם",
+     "literal": "and respite from their enemies",
+     "literal_fr": "et du repos de leurs ennemis",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "BJ",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[ונקום מאיביהם]",
+     "literal": "and they took vengeance on their enemies",
+     "literal_fr": "et ils se vengèrent de leurs ennemis",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    }
+   ]
+  },
+  "01791": {
+   "refs": [
+    "EST.9.25"
+   ],
+   "words": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ]
+   ],
+   "suggestion": "See Remark",
+   "suggestion_fr": "Voir Remarque",
+   "remark": "The Committee gave two ratings for this case: the rating A for <h>וּבְבֹאָהּ</h>, with the impersonal feminine suffix \"it\"; the rating B for the phrase <h>עם־הספר</h>, translated as \"at the same time in writing\". The phrase may then be interpreted: \"and when it (i.e. the matter) came before the king, he gave orders at the same time in writing\".",
+   "remark_fr": "Le Comité a donné deux votes pour ce cas: le vote A pour <h>וּבְבֹאָהּ</h> avec le suffixe impersonnel \"cela\"; le vote B pour la phrase <h>עם־הספר</h>, \"en même temps par écrit\". On peut donc interpréter la phrase entière comme suit: \"et quand cela (c.-à-d. l'affaire) vint devant le roi, il ordonna, en même temps par écrit\".",
+   "readings": [
+    {
+     "text": "וּבְבֹאָהּ לפני המלך אמר עם־הספר",
+     "literal": "and when it / she came before the king, he gave orders at the same time in writing",
+     "literal_fr": "et quand cela / elle vint devant le roi, il ordonna, en même temps par écrit",
+     "followed_by": [
+      "RSV",
+      "NEB",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[וּבְבֹאֹה לפני המלך אמר לתלות את מרדכי]",
+     "literal": "and when he came before the king, he said to hang Mordecai",
+     "literal_fr": "et quand il vint devant le roi, il dit de pendre Mardochée",
+     "factors": [
+      13
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01792": {
+   "refs": [
+    "EST.9.29"
+   ],
+   "words": [
+    [
+     8,
+     9
+    ]
+   ],
+   "suggestion": "and Mordecai",
+   "suggestion_fr": "et Mardochée",
+   "readings": [
+    {
+     "text": "ומרדכי",
+     "literal": "and Mordecai",
+     "literal_fr": "et Mardochée",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[למרדכי]",
+     "literal": "to Mordecai",
+     "literal_fr": "à Mardochée",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "BJ*"
+     ]
+    }
+   ]
+  },
+  "01793": {
+   "refs": [
+    "EST.9.31"
+   ],
+   "words": [
+    [
+     18,
+     19,
+     20,
+     21
+    ]
+   ],
+   "suggestion": "and Queen Esther",
+   "suggestion_fr": "et la reine Esther",
+   "readings": [
+    {
+     "text": "ואסתר המלכה",
+     "literal": "and Esther the queen",
+     "literal_fr": "et Esther la reine",
+     "rating": "A",
+     "followed_by": [
+      "RSV",
+      "LUT"
+     ]
+    },
+    {
+     "text": "[-]",
+     "factors": [
+      14
+     ],
+     "followed_by": [
+      "NEB*",
+      "BJ*"
+     ]
+    }
+   ]
+  }
+ }
+}
