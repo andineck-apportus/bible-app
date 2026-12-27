@@ -58,6 +58,7 @@ D = ROOT / "data"
 sys.path.insert(0, str(ROOT / "scripts"))
 import _lib  # noqa: E402
 import localizations  # noqa: E402
+import refs  # noqa: E402
 import zitate  # noqa: E402
 sys.path.insert(0, str(ROOT / "scripts/authoring"))
 import lukas_einheitlich  # noqa: E402
@@ -230,7 +231,12 @@ def check_structure(u, errs):
                 errs.append(f"{xid}: Merkmal {k}: Liste von Objekten mit Schlüsseln aus {sorted(FEATURE_KEYS)} verlangt")
             for i in v if isinstance(v, list) else []:
                 for r in ([i["ref"]] if isinstance(i, dict) and i.get("ref") else []) + (i.get("refs") or [] if isinstance(i, dict) else []):
-                    if k not in ("crossref", "leitwort") and not set(verses(r)) <= unit_vs:
+                    if k in ("crossref", "leitwort"):
+                        try:
+                            refs.parse(r)
+                        except refs.RefError as e:
+                            errs.append(f"{xid}: Merkmal {k}: {e}")
+                    elif not set(verses(r)) <= unit_vs:
                         errs.append(f"{xid}: Merkmal {k}: Stelle {r} liegt nicht in der Einheit")
         rv = set(verses(x["range"])) if x.get("range") else unit_vs
         if not rv or not rv <= unit_vs:
