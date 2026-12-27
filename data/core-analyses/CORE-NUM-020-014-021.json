@@ -1,0 +1,144 @@
+{
+ "id": "CORE-NUM-020-014-021",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.20.14-NUM.20.21",
+ "target": "TU-NUM-020-014-021",
+ "core_de": "Mose bittet den König von Edom, Israel auf der Königsstrasse durchziehen zu lassen; Edom lehnt zweimal ab und zieht Israel mit viel Kriegsvolk entgegen, und Israel biegt ab.",
+ "gist_de": "Israel bittet Edom zweimal um freien Durchzug; Edom weigert sich, und Israel biegt ab.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "zwei Bitten, zwei Absagen",
+    "range": "NUM.20.14-NUM.20.21",
+    "elements": [
+     {
+      "label": "Israel, dein Bruder, hat in Ägypten gelitten, und JHWH hat es herausgeführt; es will nur auf der Königsstrasse durchziehen",
+      "ref": "NUM.20.14-NUM.20.17",
+      "role": "Erste Bitte"
+     },
+     {
+      "label": "Nein, sonst ziehe ich dir mit dem Schwert entgegen",
+      "ref": "NUM.20.18",
+      "role": "Erste Absage"
+     },
+     {
+      "label": "Nur auf der Strasse und zu Fuss; Wasser wird bezahlt",
+      "ref": "NUM.20.19",
+      "role": "Zweite Bitte"
+     },
+     {
+      "label": "Nein; Edom zieht mit viel Kriegsvolk entgegen",
+      "ref": "NUM.20.20",
+      "role": "Zweite Absage"
+     },
+     {
+      "label": "Israel biegt ab",
+      "ref": "NUM.20.21",
+      "role": "Ausgang"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "König von Edom, durch Boten",
+       "refs": [
+        "NUM.20.14-NUM.20.17"
+       ]
+      },
+      {
+       "who": "FIG-GRUPPE-EDOM",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "NUM.20.18",
+        "NUM.20.20"
+       ]
+      },
+      {
+       "who": "FIG-GRUPPE-ISRAEL",
+       "to": "FIG-GRUPPE-EDOM",
+       "refs": [
+        "NUM.20.19"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "NUM.20.17",
+       "kind": "gleiche Wendung",
+       "note": "Fast dieselbe Bitte geht in [[NUM.21.22]] an Sihon."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.20.14-NUM.20.17",
+   "text_de": "Mose lässt dem König von Edom sagen, was Israel erlebt hat, und bittet, auf der Königsstrasse durch sein Land ziehen zu dürfen.",
+   "reason_de": "Die Bitte und ihre Begründung (Kriterium 1).",
+   "keywords": [
+    "dein Bruder Israel",
+    "Lass uns doch durch dein Land ziehen",
+    "Auf der Königsstrasse"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "NUM.20.18-NUM.20.20",
+   "text_de": "Edom verbietet es und droht mit dem Schwert; auch als die Israeliten Bezahlung für das Wasser anbieten, sagt es nein und zieht ihnen mit viel Kriegsvolk entgegen.",
+   "reason_de": "Zweimaliges Nein, im Text betont (Kriterien 1 und 2).",
+   "keywords": [
+    "Du darfst nicht bei mir durchziehen",
+    "mit dem Schwert",
+    "den Preis dafür",
+    "mit viel Kriegsvolk"
+   ]
+  },
+  {
+   "reference": "NUM.20.21",
+   "text_de": "Israel biegt ab und zieht von Edom weg.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "Da bog Israel ab"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der Engel, den JHWH geschickt hat (20,16) – Teil des Rückblicks"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GRUPPE-EDOM",
+  "FIG-GOTT"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.20.14-NUM.20.21",
+   "fingerprint": "eb1b758e93b90921"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
