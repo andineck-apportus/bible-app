@@ -24,13 +24,16 @@ unser Schluss und muss sich beim Lesen zeigen.
    und gerade zählt (die gewählte Station im Stammbaum, eine Platznummer).
 2. **Eine Quelle.** Alle Farben kommen aus den zehn Leuchtfarben am Anfang von `stil.css`. Karten bleiben grau und blau (Regel 52 in [LESEFLUSS.md](LESEFLUSS.md)).
 3. **Zwei Töne je Farbe.** `--l-…` darf leuchten, `--t-…` ist im hellen Modus dunkler, damit Schrift und Zeichen lesbar bleiben.
-4. **Gewählt heisst Leuchtrahmen,** überall gleich: Reiter, Filter, Einstellungen, Antworten.
-5. **Markierung lässt den Lesetext in Ruhe.** Voreingestellt ist eine Linie unter dem Text
-   (Entscheid Andi Neck 2026-12-27 nach Vergleich aller drei Arten). Unter «Markierungen» gibt es auch Rahmen und
-   Fläche; die Fläche ist im dunklen Modus hell mit dunkler Schrift, wie ein echter Leuchtstift.
+4. **Rahmen um Dinge, zarter Ton für Wörter** (Rückmeldung Andi Neck 2026-12-27). Reiter, Filter, Einstellungen, Antworten und Karten
+   bekommen einen Leuchtrahmen von 3 px (`--ring`). Wörter und Sätze im Fliesstext bekommen nie einen Rahmen, denn er bricht am Zeilenende
+   auf. Sie stehen in einem zarten Ton (`--ton`): gewähltes Wort und sein Urtext, Vorlesen, Lesarten, Suchtreffer, Wortwahl in den Wegen.
+   Orange gibt es nicht als Ton (Regel 1).
+5. **Eine Linie gehört den eigenen Markierungen.** Sie ist voreingestellt (Entscheid Andi Neck 2026-12-27). Als zweite Art gibt es die
+   Fläche, im dunklen Modus hell mit dunkler Schrift, wie ein echter Leuchtstift. Sie läuft über Wörter und Leerzeichen durch.
+   Den Rahmen als Markierung gibt es nicht mehr; wer ihn gewählt hatte, bekommt die Linie.
 6. **Farbe steht nie allein.** Zeichen, Name oder Text sagen dasselbe.
 
 ## Geprüft
 
 `scripts/test_app.cjs` misst auf acht Seiten, hell und dunkel: Schriftkontrast nach WCAG AA (4,5, grosse Schrift 3), keine braune oder olive
-Fläche, Markierung verändert Schrift und Grund nicht. Nicht geprüft: Farbfehlsichtigkeit, echte Geräte, Wirkung bei Leserinnen und Lesern.
+Fläche, Markierungslinie verändert Schrift und Grund nicht, kein Rahmen um Wörter, Markierung als ein Stück. Nicht geprüft: Farbfehlsichtigkeit, echte Geräte, Wirkung bei Leserinnen und Lesern.

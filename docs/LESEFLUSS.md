@@ -40,7 +40,7 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
    Grundausgabe ganz (z. B. [[MRK.7.16]]), steht im Text «[–]», und der Vers sagt, welche Ausgaben ihn haben.
 8. **Stifte:** acht Farben mit eigenem Namen, fünf davon zu Beginn aktiv. Markiert werden ganze Verse (Verszahl antippen) oder einzelne Worte
    (Text auswählen). Breit stehen die Stifte direkt an der gewählten Stelle, schmal unten beim Daumen. Derselbe Stift nochmals nimmt die Farbe weg. Notizen stehen rechts anstelle des Aufbaus.
-   Markiert wird mit einer Linie; Rahmen oder Fläche sind wählbar ([FARBEN.md](FARBEN.md)).
+   Markiert wird mit einer Linie; die Fläche ist wählbar ([FARBEN.md](FARBEN.md)).
 
 9. **Reiter im Kontext:** Aufbau (Lesen) bzw. Urtext (Vers) · Damals · Verweise · Verstehen · Notizen, immer in dieser Folge.
    Hat ein Reiter an der Stelle keinen Inhalt, ist er ausgegraut statt leer.
@@ -111,7 +111,7 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     beginnen (die bisherigen Stellen behalten ihre Bedeutung und wechseln auf eine freie Farbe) oder nur umbenennen. Zwei Farben
     heissen nie gleich. Beim Einlesen einer Datei sucht jede Farbe ihre Bedeutung, damit nichts vermischt wird.
 40. **Die Karte hat einen Massstab** (runder Wert, gerechnet für die Mitte des Ausschnitts). Dunkel: Land dunkel, Wasser heller.
-41. **Was gewählt ist, sieht man auf den ersten Blick:** ein leuchtender Rahmen, auf der Karte kräftige Farbe, Ring und Namensschild; alles andere tritt zurück.
+41. **Was gewählt ist, sieht man auf den ersten Blick:** ein leuchtender Rahmen um Dinge, ein zarter Ton hinter Wörtern, auf der Karte kräftige Farbe, Ring und Namensschild; alles andere tritt zurück.
 42. **Gebiete gehören zu einer Zeit** (`#/orte/gebiet/<zeit>[/<nr>]`, `app/lesefluss/welt/gebiete.txt`): zwölf Stämme, David und Salomo, zwei
     Reiche, Juda allein, Zeit Jesu. Bei Reisen und Büchern dieser Zeit erscheinen sie von selbst, ein Tipp blendet sie aus. Die Grenzen
     sind grob und eckig, weil man genaue nicht kennt. Der Bau prüft, dass die Orte aus Josua 13–19 im richtigen Stamm liegen.

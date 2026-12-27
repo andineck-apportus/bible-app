@@ -31,6 +31,7 @@ const IC={hoch:I('<path d="M12 19V5M6 11l6-6 6 6"/>'),zurueck:I('<path d="m15 5-
 const mem={get(k,d){try{const v=localStorage.getItem('atmo.lesen.'+k);return v==null?d:JSON.parse(v);}catch(e){return d;}},set(k,v){try{localStorage.setItem('atmo.lesen.'+k,JSON.stringify(v));return true;}catch(e){return false;}}};
 const wide=matchMedia('(min-width:820px)');
 const SET={fs:1,z:true,t:true,m:true,eb:true,zeilen:false,theme:'',spr:'de',apps:false,stimme:{},tempo:1,utempo:.8,aus:'modern',gott:'Jahwe',sa:'serif',mk:'linie',...mem.get('ansicht',{})};
+if(SET.mk!=='flaeche')SET.mk='linie';   // «Rahmen» gab es kurz (v1.9); wer ihn gewählt hatte, bekommt die Linie
 const SL=`l/${SET.spr==='gsw'?'gsw':'de'}/`;   // Sprache des Lesetexts: jede ist eine eigene Übersetzung aus dem Urtext
 const CTX={lesen:false,tief:true,tab:'aufbau',...mem.get('kontext',{})};
 function applySet(){W.style.setProperty('--fs',SET.fs);W.dataset.sa=SET.sa;W.dataset.mk=SET.mk;W.classList.toggle('ohnez',!SET.z);W.classList.toggle('ohnet',!SET.t);W.classList.toggle('ohnem',!SET.m);W.classList.toggle('zeilen',SET.zeilen);W.classList.toggle('ohneeb',!SET.eb);
@@ -100,12 +101,14 @@ const saveMarks=()=>{if(!mem.set('marken',MARKS))toast('Speichern auf diesem Ger
 const byVerse=()=>{const m={};for(const k of MARKS)for(const p of k.p)(m[p.r]||(m[p.r]=[])).push([k,p]);return m;};
 let MV=byVerse();
 function place(p,t){if(t.slice(p.a,p.b)===p.q)return [p.a,p.b];const i=p.q?t.indexOf(p.q):-1;return i<0?[0,t.length]:[i,i+p.q.length];}
+// Stücke [Markierungsklasse, HTML]: gleiche Nachbarn werden ein Stück, damit eine Fläche über Wörter und Leerzeichen durchläuft
+const markJoin=S=>{let h='',i=0;while(i<S.length){const c=S[i][0];let q='';for(;i<S.length&&S[i][0]===c;i++)q+=S[i][1];h+=c===null?q:`<mark class="m ${c}">${q}</mark>`;}return h;};
 function verseInner(ref,t){
   const z=ZU[ref]||0,ms=MV[ref]||[];if(!ms.length&&!z)return esc(t);
-  const cuts=new Set([0,z,t.length]),R=ms.map(([k,p])=>{const [a,b]=place(p,t);cuts.add(a);cuts.add(b);return {k,a,b};}),xs=[...cuts].sort((a,b)=>a-b);let h='';
-  for(let i=0;i<xs.length-1;i++){if(z&&xs[i]===z)h+='<span class="zus">';const [a,b]=[xs[i],xs[i+1]],on=R.filter(x=>x.a<=a&&x.b>=b),f=on.filter(x=>x.k.f!=='').pop(),n=on.some(x=>x.k.n);
-    h+=on.length?`<mark class="m ${f?'h'+f.k.f:n?'nur':''}" style="color:inherit${f?'':';background:none'}">${esc(t.slice(a,b))}</mark>`:esc(t.slice(a,b));}
-  if(z)h+='</span>';
+  const cuts=new Set([0,z,t.length]),R=ms.map(([k,p])=>{const [a,b]=place(p,t);cuts.add(a);cuts.add(b);return {k,a,b};}),xs=[...cuts].sort((a,b)=>a-b);let h='',S=[];
+  for(let i=0;i<xs.length-1;i++){if(z&&xs[i]===z){h+=markJoin(S)+'<span class="zus">';S=[];}const [a,b]=[xs[i],xs[i+1]],on=R.filter(x=>x.a<=a&&x.b>=b),f=on.filter(x=>x.k.f!=='').pop(),n=on.some(x=>x.k.n);
+    S.push([on.length?f?'h'+f.k.f:n?'nur':'':null,esc(t.slice(a,b))]);}
+  h+=markJoin(S);if(z)h+='</span>';
   const nk=ms.filter(([k])=>k.n&&k.p[k.p.length-1].r===ref);
   return h+nk.map(([k])=>`<button class="nz" data-notiz="${k.id}" aria-label="Notiz öffnen">${IC.notiz}</button>`).join('');
 }
@@ -383,8 +386,9 @@ function drawVers(){
   const {b,c,v,s}=cur,ref=`${b}.${c}.${v}`,t=text(b,c,v);selSec=s;
   const al=altsOf(b,c,v).sort((x,y)=>RANG[x.effect]-RANG[y.effect]),big=al.filter(a=>a.effect!=='gering'),small=al.filter(a=>a.effect==='gering'),cmp=(PACK[SL+b].compare||{})[ref]||[];
   // Wörter und eigene Markierungen liegen übereinander: an jeder Grenze ein neues Stück
-  const G=placeGroups(t,WG),M=(MV[ref]||[]).map(([k,p])=>{const [a,z]=place(p,t);return {k,a,b:z};}),cuts=[...new Set([0,t.length,...G.flatMap(g=>[g.a,g.b]),...M.flatMap(m=>[m.a,m.b]),ZU[ref]||0])].sort((x,y)=>x-y);let h='';
-  for(let i=0;i<cuts.length-1;i++){if(ZU[ref]&&cuts[i]===ZU[ref])h+='<span class="zus">';const [x,y]=[cuts[i],cuts[i+1]],g=G.find(g=>g.a<=x&&g.b>=y),m=M.filter(m=>m.a<=x&&m.b>=y&&m.k.f!=='').pop();let q=esc(t.slice(x,y));if(g)q=`<span class="dw${pick===g.g?' on':''}" data-g="${g.g}">${q}</span>`;h+=m?`<mark class="m h${m.k.f}" style="color:inherit">${q}</mark>`:q;}
+  const G=placeGroups(t,WG),M=(MV[ref]||[]).map(([k,p])=>{const [a,z]=place(p,t);return {k,a,b:z};}),cuts=[...new Set([0,t.length,...G.flatMap(g=>[g.a,g.b]),...M.flatMap(m=>[m.a,m.b]),ZU[ref]||0])].sort((x,y)=>x-y);let h='',S=[];
+  for(let i=0;i<cuts.length-1;i++){if(ZU[ref]&&cuts[i]===ZU[ref]){h+=markJoin(S)+'<span class="zus">';S=[];}const [x,y]=[cuts[i],cuts[i+1]],g=G.find(g=>g.a<=x&&g.b>=y),m=M.filter(m=>m.a<=x&&m.b>=y&&m.k.f!=='').pop();let q=esc(t.slice(x,y));if(g)q=`<span class="dw${pick===g.g?' on':''}" data-g="${g.g}">${q}</span>`;S.push([m?'h'+m.k.f:null,q]);}
+  h+=markJoin(S);
   if(ZU[ref])h+='</span>';
   h+=(MV[ref]||[]).filter(([k])=>k.n).map(([k])=>`<button class="nz" data-notiz="${k.id}" aria-label="Notiz öffnen">${IC.notiz}</button>`).join('');
   $('#main').innerHTML=`<div class="tief"><p class="eb"><a href="${url.les(b,s.c0,s.v0)}">${esc(plain(s.title))}</a></p><h1>${esc(BOOK[b].de)} ${c},${v}</h1>${t?`<p class="vers v" data-r="${ref}"><span class="t">${h}</span></p>${ref in ZU?`<p class="leise zuh">${ZU[ref]?'Der abgesetzte Teil':'Dieser Vers'} fehlt in den ältesten erhaltenen Handschriften und gilt meist als spätere Ergänzung. ${ZU[ref]?'':fehltIn(ref)} <button class="txl" data-tab="urtext">Alle Handschriften</button></p>`:''}<p class="akt" style="margin-top:14px"><button class="kn2" data-do="versmarke">${IC.notiz}Markieren</button></p>${eigenHtml(b)}`:fehltHtml(ref)}`+
@@ -526,7 +530,7 @@ function drawAa(){const s=(k,l,u='')=>`<label><span>${l}${u?`<small>${u}</small>
     z('Hell oder dunkel',`<span class="seg">${seg('theme','','Auto')}${seg('theme','light','Hell')}${seg('theme','dark','Dunkel')}</span>`)+
     z('Schriftgrösse',`<span class="seg">${[[.88,'klein'],[1,'normal'],[1.15,'gross'],[1.35,'riesig']].map(([v,l],i)=>`<button data-fs="${v}" aria-pressed="${SET.fs===v}" aria-label="Schrift ${l}" style="font-size:${13+i*3}px">A</button>`).join('')}</span>`)+
     z('Schriftart',`<span class="sas">${ein('sa',[['serif','Mit Serifen'],['sans','Ohne Serifen'],['modern','Modern']])}</span>`)+
-    z('Markierungen',`<span class="mks">${ein('mk',[['linie','Linie'],['rahmen','Rahmen'],['flaeche','Fläche']])}</span>`)+auf('stifte','Meine Stifte','<p class="leise">Gib jeder Farbe deine eigene Bedeutung.</p><ul class="farben" data-stl></ul>')+
+    z('Markierungen',`<span class="mks">${ein('mk',[['linie','Linie'],['flaeche','Fläche']])}</span>`)+auf('stifte','Meine Stifte','<p class="leise">Gib jeder Farbe deine eigene Bedeutung.</p><ul class="farben" data-stl></ul>')+
     auf('lesen','Beim Lesen',s('z','Verszahlen')+s('t','Zwischentitel')+s('zeilen','Jeder Vers auf eigener Zeile')+s('m','Meine Markierungen')+s('eb','Ebenen-Anzeige oben')+s('apps','Ideen für heute','Mögliche Anwendungen unter «Verstehen». Sie sind nicht Teil des Bibeltexts.'))+
     auf('vor','Vorlesen',canSay?wahl('de','Stimme')+z('Tempo',ein('tempo',[[.9,'Ruhig'],[1,'Normal'],[1.1,'Zügig']]))+z('Gottesname',ein('gott',[['Jahwe','Jahwe'],['Adonai','Adonai']]),'Im Text steht JHWH'):'<p class="leise">Dieser Browser kann nicht vorlesen.</p>')+
     auf('ur','Urtext anhören',canSay?z('Aussprache',ein('aus',[['modern','Heutig'],['schul','Schule']]),SET.aus==='schul'?'Umschrift mit deutscher Stimme':'Griechische und hebräische Stimme')+(SET.aus==='schul'?'':wahl('el','Griechische Stimme')+wahl('he','Hebräische Stimme'))+z('Tempo',ein('utempo',[[.65,'Langsam'],[.8,'Normal']])):'<p class="leise">Dieser Browser kann nicht vorlesen.</p>')+

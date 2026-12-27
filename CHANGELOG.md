@@ -2,6 +2,13 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.9.1 — 2026-12-27 — Hervorhebungen geordnet
+
+- Wörter im Text haben keinen Rahmen mehr: Gewähltes Wort und Urtext, Vorlesen, Lesarten, Suchtreffer und Wortwahl stehen in einem zarten Ton.
+- Markierung als Fläche läuft durch, ohne einzelne Stücke für Wörter und Leerzeichen. «Rahmen» ist als Markierung entfernt.
+- Leuchtrahmen um Knöpfe und Karten sind kräftiger.
+- Behoben: Reiter «Notizen» war rechts abgeschnitten, «Schriftart» brach am Smartphone mitten im Wort um.
+
 ## v1.9 — 2026-12-27 — Leuchtende Farben (Versuch)
 
 - Frischere Farben auf kühlem Grund. Wege, Themen, Auswahl und Lösungen haben einen leuchtenden Rahmen statt einer dunkel getönten Fläche: [docs/FARBEN.md](docs/FARBEN.md).
