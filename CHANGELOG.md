@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.5 — 2026-12-27 — Pläne als eigener Zugang
+
+- «Pläne» steht auf der Startseite neben Menschen, Orten und Zeit, mit Übersicht; auch über die Suche erreichbar. Frühere Adressen gelten weiter.
+- Pfad oben: Pläne, Reisen und Gebiete führen wieder zu ihrem Zugang zurück.
+- Analyse, wo weitere Pläne und Orte im Detail sinnvoll sind: [docs/PLAENE.md](docs/PLAENE.md).
+
 ## v1.4 — 2026-12-27 — Neue Pläne: Stiftshütte, letzte Tage Jesu, Arche, Offenbarung
 
 - Vier neue Pläne zum Durchblättern (Entwurf, fachlich nicht geprüft). Jericho steht nur noch beim Ort.

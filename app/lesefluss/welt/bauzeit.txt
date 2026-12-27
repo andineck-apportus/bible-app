@@ -3,10 +3,12 @@
 # @Kennung|Name|Orte (Name[#Nr], die darauf verweisen)|geo oder ellen|Ausschnitt x0,y0,x1,y1|Worum es geht|Was unsicher ist
 # %Form|Beschriftung|Art: stadt, heilig, hof, wasser, tal, mauer, punkt, bau|Punkte|Lage der Schrift
 # =Schlüssel|Wert (nach der @-Zeile): titel, kurz (Untertitel in Listen), bild (Schritt für das kleine Bild), mass (Meter je Einheit, 0 = kein Massstab),
-#   richtung (Text unten links), neu (Legende zu «+», leer = keine), neben (1 = nicht in der Auswahl, nur beim Ort), leihen (Plan:Form,Form)
+#   richtung (Text unten links), neu (Legende zu «+», leer = keine), gruppe (bau, stadt oder vision; Pflicht), platz (Reihenfolge; Pflicht), neben (1 = nicht in der Auswahl, nur beim Ort), leihen (Plan:Form,Form)
 # Punkte auch als ring:x,y,Radius,Anzahl. Weitere Arten: punkte (jeder Punkt ein Kreis), weg und fluss (offene Linie mit Pfeil). «~» in der Beschriftung = neue Zeile, «-» vor der Form = ohne Beschriftung
 # !Jahr|Titel|Stellen|Text|Formen («x» davor: zerstört, «?» davor: Lage oder Mass nicht bekannt, «+» davor: neu in dieser Zeit)|eigener Ausschnitt oder leer
 @jerusalem|Jerusalem|Jerusalem,Davidsstadt,Zion#0,Zion#1|geo|35.2235,31.7685,35.2470,31.7838|Die Stadt beginnt klein: auf einem schmalen Rücken über einer Quelle. Von dort wächst sie nach Norden und Westen, wird zweimal zerstört und wieder aufgebaut.|Wo die Mauern genau verliefen, ist nur an einzelnen Stellen ausgegraben. Umstritten ist vor allem, wie gross die Stadt unter David und Salomo war und wie weit sie zur Zeit Nehemias reichte.
+=gruppe|stadt
+=platz|4
 =bild|7
 %davidsstadt|Davidsstadt|stadt|35.2347,31.7757 35.2363,31.7758 35.2365,31.7735 35.2361,31.7715 35.2353,31.7703 35.2345,31.7711 35.2344,31.7735|35.2349,31.7722
 %tempel1|Tempel und Palast|heilig|35.2347,31.7757 35.2363,31.7758 35.2367,31.7772 35.2362,31.7795 35.2342,31.7793 35.2345,31.7770|35.2355,31.7779
@@ -32,6 +34,8 @@
 !70 n. Chr.|Rom zerstört Jerusalem|LUK.21.6,LUK.21.20|Im Norden war seit etwa 41 n. Chr. noch eine dritte Mauer dazugekommen. Im Krieg gegen Rom brennt der Tempel, die Stadt wird zerstört. Stützmauern des Tempelbergs bleiben stehen.|xdavidsstadt,xweststadt,x?nordstadt,x?neustadt,tempelberg,golgota,gihon,schiloach,kidron,hinnom,oelberg|
 !heute|Die Altstadt||Die Mauer der Altstadt stammt aus dem 16. Jahrhundert, von Sultan Süleyman. Die älteste Stadt liegt ausserhalb davon. Auf dem Tempelberg stehen seit rund 1300 Jahren der Felsendom und die Al-Aqsa-Moschee; an seiner Westmauer beten Juden.|+altstadt,tempelberg,golgota,gihon,schiloach,kidron,hinnom,oelberg|
 @tempel|Der Tempel|Jerusalem,Morija#0,Morija#1,Zion#1|ellen|-14,-34,116,74|Zuerst ein Zelt, das mitzieht, dann ein Haus aus Stein. Der Aufbau bleibt gleich: Je weiter innen, desto weniger Menschen dürfen hinein. Ganz innen ist das Allerheiligste.|Vom Tempel Salomos und vom zweiten Tempel ist nichts ausgegraben. Die Pläne folgen den Massen in der Bibel, beim Tempel des Herodes der Mischna (um 200 n. Chr.). Eine Elle ist hier mit rund einem halben Meter gerechnet.
+=gruppe|bau
+=platz|3
 =bild|5
 %zhof|Vorhof|hof|0,0 100,0 100,50 0,50|72,44
 %zheilig|Heiliges|heilig|30,20 50,20 50,30 30,30|40,25
@@ -57,6 +61,8 @@
 !ab 20 v. Chr.|Der Tempel des Herodes|JHN.2.20,MRK.13.1,MRK.12.41|Herodes baut das Haus neu und viel grösser, die Vorderseite ist 100 Ellen breit und hoch. Rundherum lässt er den Platz für alle Völker anlegen. An der ganzen Anlage wird über achtzig Jahre gebaut. Hier lehrt Jesus.|+hhof,+hfrauen,+hhaus,+hheilig,+haller,+haltar|-16,-52,338,187
 !70 n. Chr.|Zerstört durch Rom|MRK.13.2|Wenige Jahre nach dem Ende der Bauarbeiten brennt der Tempel im Krieg gegen Rom. Seither gibt es keinen mehr. Erhalten sind Stützmauern der Plattform, darunter die Westmauer («Klagemauer»).|xhhof,xhfrauen,xhhaus,xhheilig,xhaller,xhaltar|-16,-52,338,187
 @jericho|Jericho|Jericho#0,Jericho#1|geo|35.4260,31.8455,35.4710,31.8755|Eine Quelle macht die Wüste zur Oase. Darum siedeln hier Menschen seit über zehntausend Jahren, aber nicht immer am selben Fleck.|Wie die Funde zum Bericht im Buch Josua passen, ist umstritten. Aus der Zeit, in die man Josua meist setzt, wurde auf dem Hügel kaum etwas gefunden. Manche rechnen mit Abtragung, andere mit einer früheren Zeit, wieder andere lesen den Bericht nicht als genauen Ablauf.
+=gruppe|stadt
+=platz|7
 =neben|1
 =bild|6
 %tell|Alte Stadt (Tell es-Sultan)|stadt|35.4434,31.8727 35.4443,31.8728 35.4448,31.8716 35.4447,31.8700 35.4440,31.8694 35.4433,31.8703 35.4431,31.8716|35.4415,31.8738
@@ -72,6 +78,8 @@
 !um 30 n. Chr.|Jesus kommt durch Jericho|MRK.10.46,LUK.19.1|Die Stadt ist reich und liegt am Pilgerweg nach Jerusalem. Jesus heilt den blinden Bartimäus und ist bei Zachäus zu Gast. Der alte Hügel ist längst verlassen.|palast,quelle,wadi|
 !heute|Ariha||Die heutige Stadt liegt östlich der Ruinen in der Oase. Der alte Hügel gehört seit 2023 zum Welterbe der UNESCO.|tell,palast,+stadt,quelle,wadi|
 @stiftshuette|Stiftshütte|Sinai|ellen|-150,-130,250,208|Ein Heiligtum zum Mitnehmen: Israel baut es in der Wüste und lagert rundherum. Jeder Schritt nach innen führt näher zu Gott, und weniger Menschen dürfen ihn gehen.|Die Masse stehen im 2. Buch Mose, eine Elle ist mit rund einem halben Meter gerechnet. Länge und Breite des Zelts ergeben sich aus der Zahl der Bretter. Abstände im Lager, die Reihenfolge der Stämme auf einer Seite und die genaue Stelle der Geräte nennt der Text nicht.
+=gruppe|bau
+=platz|2
 =titel|Die Stiftshütte von aussen nach innen
 =kurz|Vom Lager bis zur Lade
 =bild|2
@@ -107,6 +115,8 @@
 !Zelt|Das Heilige|EXO.26.33,EXO.26.35,EXO.30.6|Hier dürfen nur Priester hinein. Im Norden steht der Tisch mit den Broten, gegenüber der Leuchter. Vor dem Vorhang verbrennt man Räucherwerk.|heilig,aller,vorhang,?tisch,?leuchter,?raeucher,?ladeklein|15,15,55,38|
 !Allerheiligstes|Die Lade|EXO.25.10,EXO.25.22,LEV.16.34|Hinter dem Vorhang steht nur die Lade, ein vergoldeter Kasten von rund 125 mal 75 Zentimetern. Darin liegen die Tafeln mit dem Bund. Auf dem Deckel breiten zwei Kerubim ihre Flügel aus. Nur der Hohepriester geht hinein, einmal im Jahr.|raum,?lade,?stangen,-?stange2,?cherubim|17,19,33,31|
 @passion|Letzte Tage Jesu|Jerusalem,Betanien#0,Golgota,Kidron|geo|35.2255,31.7680,35.2600,31.7838|Von Palmsonntag bis Ostern liegt alles nahe beieinander. Die Wege sind kurz: Vom Tempel zum Ölberg geht man eine Viertelstunde.|Sicher ist die Lage von Tempelberg, Ölberg und Betanien, gut begründet die von Golgota. Getsemani lag am Fuss des Ölbergs, die genaue Stelle ist nicht gesichert. Der Raum des Mahls und das Haus des Hohepriesters folgen späterer Überlieferung. Pilatus wohnte wohl im Palast des Herodes, nach älterer Überlieferung in der Burg Antonia. Die Wege sind gedacht. Beim Tag des letzten Mahls unterscheidet sich Johannes von den anderen drei.
+=gruppe|stadt
+=platz|5
 =titel|Die letzten Tage Jesu in Jerusalem
 =kurz|Von Palmsonntag bis Ostern
 =bild|4
@@ -134,10 +144,12 @@
 !Freitag|Gekreuzigt vor der Stadt|MAT.27.33,MRK.15.22,LUK.23.33,JHN.19.17|Golgota liegt nahe bei der Stadt, ausserhalb der Mauer. Hier wird Jesus gekreuzigt. Noch vor dem Sabbat legt ihn Josef von Arimatäa in ein Grab ganz in der Nähe.|-davidsstadt,-weststadt,-?nordstadt,tempelberg,?palast,golgota,w6|35.2225,31.7685,35.2455,31.7830
 !Ostermorgen|Das Grab ist leer|MAT.28.1,MRK.16.2,LUK.24.1,JHN.20.1|Am ersten Tag der Woche kommen Frauen früh zum Grab und finden es leer. Nach Lukas führt Jesus die Jünger später hinaus bis nach Betanien.|-davidsstadt,-weststadt,-?nordstadt,tempelberg,-kidron,oelberg,betanien,grab|
 @arche|Arche|Ararat|ellen|-10,-14,325,112|Ein Kasten, kein Schiff: Das hebräische Wort steht sonst nur noch für das Körbchen, in dem Mose auf dem Nil liegt. Drei Zahlen und drei Stockwerke genügen dem Text.|Der Text nennt Länge, Breite, Höhe, drei Stockwerke und eine Tür in der Seite. Wie hoch jedes Stockwerk war, wo die Tür sass und wie der Abschluss oben aussah, sagt er nicht. Eine Elle ist mit rund einem halben Meter gerechnet.
+=gruppe|bau
+=platz|1
 =titel|Die Arche nach den Massen im Text
 =kurz|300 × 50 × 30 Ellen
 =richtung|
-=bild|2
+=bild|1
 =neu|
 %boden|Arche|heilig|0,0 300,0 300,50 0,50|150,25
 %vtempel|Tempel Salomos|stadt|0,70 60,70 60,90 0,90|38,99
@@ -150,6 +162,8 @@
 !Von oben|So gross wie drei Schwimmbecken|GEN.6.14,GEN.6.15|300 Ellen lang und 50 breit, also rund 150 mal 25 Meter. Das ist so lang wie drei olympische Schwimmbecken hintereinander und auch so breit. Zum Vergleich stehen Tempel und Stiftshütte daneben.|boden,vtempel,vzelt|
 !Von der Seite|Drei Stockwerke|GEN.6.16,GEN.7.13,GEN.8.4|30 Ellen hoch, rund 15 Meter, mit drei Stockwerken und einer Tür in der Seite. Noah, seine Familie und die Tiere gehen hinein. Nach der Flut setzt die Arche in den Bergen von Ararat auf.|?oben,?mitte,?unten,?tuer,mensch|-10,182,325,286
 @offenbarung|Offenbarung|Patmos|ellen|-78,-64,78,64|Johannes beschreibt genau, wer wo steht und wie die Stadt gebaut ist. Gezeichnet sieht man, was er sagen will: Alles ordnet sich um den Thron.|Das sind Bilder einer Vision, keine Baupläne. Gezeichnet ist nur die Anordnung, die der Text nennt; Abstände und Richtungen im Thronsaal sind gewählt. Ob 12’000 Stadien jede Seite meinen oder den ganzen Umfang, ist umstritten. Viele verstehen die Zahlen als Zeichen: zwölf für das Volk Gottes, tausend für die Fülle.
+=gruppe|vision
+=platz|6
 =titel|Was Johannes in der Offenbarung sieht
 =kurz|Thronsaal und neues Jerusalem
 =richtung|

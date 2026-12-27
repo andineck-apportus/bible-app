@@ -340,12 +340,12 @@ def bauzeit(O):
             assert art in ("geo", "ellen")
             out.append({"id": k, "n": n, "o": I, "geo": int(art == "geo"), "box": zahl(box), "t": t, "u": u, "f": {}, "s": []})
         elif z[0] == "=":
-            assert not out[-1]["s"] and f[0] in ("titel", "kurz", "bild", "mass", "richtung", "neu", "neben", "leihen"), z
+            assert not out[-1]["s"] and f[0] in ("titel", "kurz", "bild", "mass", "richtung", "neu", "neben", "leihen", "gruppe", "platz"), z
             if f[0] == "leihen":
                 von, _, L = f[1].partition(":")
                 out[-1]["f"].update({k: next(b for b in out if b["id"] == von)["f"][k] for k in L.split(",")})
             else:
-                out[-1][f[0]] = float(f[1]) if f[0] in ("bild", "mass", "neben") else f[1]
+                out[-1][f[0]] = float(f[1]) if f[0] in ("bild", "mass", "neben", "platz") else f[1]
         elif z[0] == "%":
             k, n, art, punkte, lage = f
             assert k not in out[-1]["f"] and art in ("punkte", "weg", "fluss", "stadt", "heilig", "hof", "wasser", "tal", "mauer", "punkt", "bau"), z
@@ -358,9 +358,10 @@ def bauzeit(O):
             assert all(re.fullmatch(r"[1-9A-Z]{3}\.\d+\.\d+", r) for r in refs.split(",") if r), z
             out[-1]["s"].append({"j": jahr, "n": n, "r": [r for r in refs.split(",") if r], "t": t, "f": F, "box": zahl(box) if box else None, **({"m0": 1} if ohne == ["0"] else {})})
     for b in out:
+        assert b.get("gruppe") in ("bau", "stadt", "vision"), f"bauzeit.txt: {b['id']}: gruppe fehlt"
         benutzt = {x for s in b["s"] for _, x in s["f"]}
         assert benutzt == set(b["f"]), f"bauzeit.txt: {b['id']}: nie gezeigt {set(b['f']) - benutzt}"
-    return out
+    return sorted(out, key=lambda b: b["platz"])
 
 
 def zeugen(b):

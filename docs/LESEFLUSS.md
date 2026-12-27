@@ -127,7 +127,9 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 49. **Gebiete zeigen, was in ihrer Zeit wichtig war:** Hauptstädte, Heiligtümer, Zufluchtsstädte, Orte von Propheten, umkämpfte Orte, dazu die
     Könige mit der Dauer aus den Königsbüchern. Auf der Karte stehen nur Orte, die in den Büchern dieser Zeit vorkommen. Der Name eines
     Gebiets hat Vorrang vor einem Zeichen. Der Bau prüft, dass die genannte Stelle den Ort nennt.
-50. **Pläne** (`#/orte/bau/<plan>[/<nr>]`, `app/lesefluss/welt/bauzeit.txt`): Jerusalem und Tempel durch die Zeit, Stiftshütte von aussen nach
+50. **Pläne** (`#/plaene`, `#/plaene/<plan>[/<nr>]`, `app/lesefluss/welt/bauzeit.txt`) sind ein eigener Zugang neben Menschen, Orten und Zeit:
+    Orte zeigen, wo etwas liegt, Pläne, wie es gebaut war und wer wo stand. Übersicht nach Bauwerken, Stadt und Wegen, Visionen. Orte
+    und Pläne verweisen aufeinander. Von jeder Unterseite führt der Pfad zu ihrem Zugang zurück; frühere Adressen (`#/orte/bau/…`) gelten weiter. Bisher: Jerusalem und Tempel durch die Zeit, Stiftshütte von aussen nach
     innen, letzte Tage Jesu, Arche, Offenbarung. Ein schematischer Plan je Schritt.
     Voll = gesichert genug zum Zeichnen, gestrichelt = Lage oder Mass ungewiss, grau gepunktet, der Name durchgestrichen = zerstört. Was umstritten ist, steht darunter.
 51. **Sprachen stehen an einer Stelle** (`SPRACHEN` in `seite.js`). Kommt eine Sprache oder ein Dialekt dazu, stimmen Einstellungen und
@@ -142,6 +144,7 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 54. **Wann ein Plan?** Nur wenn der Text (oder ein Fund) Masse oder eine Anordnung nennt und man die Stelle damit besser versteht.
     Was der Text nicht sagt, ist gestrichelt oder steht darunter. Visionen zeigen nur die Anordnung, ohne Massstab. Ein Plan, der wenig
     beiträgt, steht nur beim Ort (Jericho). Im Kontext unter «Damals» führt jede Stelle direkt zum passenden Schritt.
+    Kandidaten und Reihenfolge: [PLAENE.md](PLAENE.md).
 
 ## Inhalte zu Menschen, Orten und Zeit
 
