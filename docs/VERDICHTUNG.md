@@ -58,6 +58,9 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Übergänge und Nebenhandlung, nicht aber einen Zweig von «wenn → dann» oder eine Verheissung einer Reihe.
 2. **Richtung und Zuordnung stimmen.** Was Bedingung ist, wird nicht zur Folge; was Begründung ist, wird nicht zur Bedingung.
    Die Seiten «damals» und «jetzt» werden nicht vertauscht. Ein Auftrag wird nicht als Tatsache dargestellt.
+   **Die Satzart bleibt** (ergänzt 2026-12-27, aus der Prüfung des Galaterbriefs): Frage, Bedingung, Wunsch, Absicht und
+   Aufruf bleiben auch in Kernaussage, Momenten und Zusammenfassung, was sie sind. Sagt der Text «ihr alle» oder «wir», nennt
+   die Zusammenfassung die Angesprochenen («die Galater alle»), statt eine Aussage über alle Menschen daraus zu machen.
 3. **Die Darstellung folgt der Struktur.** Die Zusammenfassung darf strukturiert sein (Liste, «→», Gegenüberstellung), wo der
    Text so gebaut ist. Das Bild wählt die Darstellung aus der Tabelle; Szenen bleiben für Abläufe.
 4. **Ebenen fügen sich.** Die Struktur einer Einheit wird oben übernommen oder zusammengefasst, nicht übergangen. Das Kapitel

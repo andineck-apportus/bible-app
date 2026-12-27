@@ -1,0 +1,155 @@
+{
+ "id": "CORE-GAL-004-008-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GAL.4.8-GAL.4.11",
+ "target": "TU-GAL-004-008-011",
+ "core_de": "Damals, als die Galater Gott nicht kannten, dienten sie als Sklaven Göttern, die von Natur aus keine sind; jetzt haben sie Gott erkannt, oder vielmehr: Sie sind von Gott erkannt worden. Wie können sie da wieder zu den schwachen und armseligen Elementen zurückkehren? Sie achten genau auf Tage, Monate, Festzeiten und Jahre, und Paulus ist in Sorge, ob er sich vergeblich für sie abgemüht hat.",
+ "gist_de": "Paulus fragt die Galater, wie sie, die von Gott erkannt worden sind, zu den schwachen und armseligen Elementen zurückkehren können.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "contrast",
+    "subtype": "damals ↔ jetzt ↔ wieder",
+    "range": "GAL.4.8-GAL.4.11",
+    "elements": [
+     {
+      "label": "Damals: Gott nicht gekannt, Göttern als Sklaven gedient, die von Natur aus keine sind",
+      "ref": "GAL.4.8",
+      "role": "damals"
+     },
+     {
+      "label": "Jetzt: Gott erkannt, oder vielmehr: von Gott erkannt worden",
+      "ref": "GAL.4.9",
+      "role": "jetzt"
+     },
+     {
+      "label": "Wie könnt ihr da wieder zu den schwachen und armseligen Elementen zurückkehren?",
+      "ref": "GAL.4.9",
+      "role": "Frage: Rückkehr"
+     },
+     {
+      "label": "Ihr achtet genau auf bestimmte Zeiten",
+      "ref": "GAL.4.10",
+      "role": "Zeichen der Rückkehr",
+      "child": "s2"
+     },
+     {
+      "label": "Ich bin in Sorge, ob ich mich nicht vergeblich für euch abgemüht habe",
+      "ref": "GAL.4.11",
+      "role": "Sorge"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "GAL.4.11",
+       "kind": "Sorge",
+       "note": "Paulus fürchtet, dass seine Mühe vergeblich war; er stellt es nicht fest."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GAL.4.10",
+       "note": "Welche Tage, Monate, Festzeiten und Jahre gemeint sind, sagt der Text nicht."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "vier Zeiten",
+    "range": "GAL.4.10",
+    "elements": [
+     {
+      "label": "Tage",
+      "ref": "GAL.4.10",
+      "role": "1"
+     },
+     {
+      "label": "Monate",
+      "ref": "GAL.4.10",
+      "role": "2"
+     },
+     {
+      "label": "Festzeiten",
+      "ref": "GAL.4.10",
+      "role": "3"
+     },
+     {
+      "label": "Jahre",
+      "ref": "GAL.4.10",
+      "role": "4"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GAL.4.8-GAL.4.9",
+   "text_de": "Damals dienten sie als Sklaven Göttern, die keine sind; jetzt sind sie von Gott erkannt worden. Wie können sie da wieder zu den schwachen und armseligen Elementen zurückkehren?",
+   "reason_de": "Trägt die Kernaussage: Gegensatz damals ↔ jetzt mit Frage (Kriterium 1 und 2).",
+   "keywords": [
+    "Ihr seid von Gott erkannt worden",
+    "schwachen und armseligen Elementen"
+   ]
+  },
+  {
+   "reference": "GAL.4.10-GAL.4.11",
+   "text_de": "Sie achten genau auf Tage, Monate, Festzeiten und Jahre; Paulus ist in Sorge, ob er sich vergeblich für sie abgemüht hat.",
+   "reason_de": "Zeichen der Rückkehr und Ausgang (Kriterium 3, structure s2).",
+   "keywords": [
+    "Tage und Monate und Festzeiten und Jahre",
+    "Ich bin in Sorge um euch"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "«noch einmal von vorn» ([[GAL.4.9]]) – Verstärkung der Frage"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GLAUBENDE",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GAL.4.8-GAL.4.11",
+   "fingerprint": "03620aa86137f996"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bestätigt: damals, jetzt, Frage nach der Rückkehr, vier Zeiten; die Sorge bleibt Sorge und wird nicht zur Feststellung.",
+  "changes_de": []
+ }
+}
