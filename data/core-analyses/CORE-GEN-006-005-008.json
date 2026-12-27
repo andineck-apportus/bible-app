@@ -1,0 +1,169 @@
+{
+ "id": "CORE-GEN-006-005-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.6.5-GEN.6.8",
+ "target": "TU-GEN-006-005-008",
+ "core_de": "JHWH sieht, wie gross die Bosheit des Menschen ist; es reut ihn, dass er ihn gemacht hat, und er will ihn vom Erdboden auslöschen, Noah aber findet Gunst in seinen Augen.",
+ "gist_de": "JHWH reut es, dass er den Menschen gemacht hat, und er will ihn auslöschen; Noah aber findet Gunst in seinen Augen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Sehen – Reue – Beschluss – Ausnahme",
+    "range": "GEN.6.5-GEN.6.8",
+    "elements": [
+     {
+      "label": "JHWH sieht die Bosheit, es reut ihn, er beschliesst auszulöschen",
+      "ref": "GEN.6.5-GEN.6.7",
+      "role": "Grund und Beschluss",
+      "child": "s2"
+     },
+     {
+      "label": "Noah aber findet Gunst in den Augen JHWHs",
+      "ref": "GEN.6.8",
+      "role": "Wende"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "reuen",
+       "refs": [
+        "GEN.6.6",
+        "GEN.6.7"
+       ],
+       "role": "zweimal von JHWH gesagt; derselbe Stamm wie «trösten» in [[GEN.5.29]]"
+      },
+      {
+       "word": "Herz",
+       "refs": [
+        "GEN.6.5",
+        "GEN.6.6"
+       ],
+       "role": "das Herz des Menschen, das Böses denkt ↔ JHWHs Herz, das schmerzt"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.1.31"
+       ],
+       "note": "Dort sieht Gott alles, was er gemacht hat, und es ist sehr gut; hier sieht JHWH die Bosheit des Menschen."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Grund → Reue → Beschluss",
+    "range": "GEN.6.5-GEN.6.7",
+    "elements": [
+     {
+      "label": "JHWH sieht: die Bosheit gross, jeder Gedanke nur böse",
+      "ref": "GEN.6.5",
+      "role": "Grund"
+     },
+     {
+      "label": "→ Es reut ihn, dass er den Menschen gemacht hat; es schmerzt ihn in seinem Herzen",
+      "ref": "GEN.6.6",
+      "role": "Reue"
+     },
+     {
+      "label": "→ Ich will den Menschen auslöschen, bis zum Vieh, zu den Kriechtieren und den Vögeln",
+      "ref": "GEN.6.7",
+      "role": "Beschluss"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "refs": [
+        "GEN.6.7"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "ref": "GEN.6.7",
+       "kind": "Ankündigung",
+       "note": "Der Beschluss ist angesagt; ausgeführt wird er in [[GEN.7.23]]."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.6.5-GEN.6.6",
+   "text_de": "JHWH sieht, dass die Bosheit des Menschen gross ist und jeder Gedanke seines Herzens die ganze Zeit nur böse; es reut ihn, dass er den Menschen gemacht hat, und es schmerzt ihn in seinem Herzen.",
+   "reason_de": "Trägt die Kernaussage (Kriterien 1 und 2): Grund des ganzen Folgenden.",
+   "keywords": [
+    "die Bosheit des Menschen",
+    "die ganze Zeit nur böse",
+    "Da reute es JHWH",
+    "es schmerzte ihn"
+   ]
+  },
+  {
+   "reference": "GEN.6.7",
+   "text_de": "JHWH sagt, er wolle den Menschen vom Erdboden auslöschen, und mit ihm Vieh, Kriechtiere und Vögel.",
+   "reason_de": "Beschluss in wörtlicher Rede (Kriterium 2).",
+   "keywords": [
+    "vom Erdboden auslöschen",
+    "es reut mich"
+   ]
+  },
+  {
+   "reference": "GEN.6.8",
+   "text_de": "Noah aber findet Gunst in den Augen JHWHs.",
+   "reason_de": "Wendepunkt in einem Satz (Kriterien 1 und 3).",
+   "keywords": [
+    "Noah aber fand Gunst"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Keine Glieder weggelassen"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-NOAH"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.6.5-GEN.6.8",
+   "fingerprint": "141bc92eaadf2d83"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Grund, Reue, Beschluss und Ausnahme in richtiger Reihenfolge; der Beschluss ist als Ankündigung gekennzeichnet.",
+  "changes_de": [
+   "Zusammenfassung, gsw: «us» → «uus», betonte Partikel nach Regelwerk."
+  ]
+ }
+}

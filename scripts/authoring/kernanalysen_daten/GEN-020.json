@@ -1,0 +1,597 @@
+[
+ {
+  "suffix": "GEN-020-001-007",
+  "level": "section",
+  "target": "TU-GEN-020-001-007",
+  "reference": "GEN.20.1-GEN.20.7",
+  "core_de": "Abraham gibt Sara in Gerar als seine Schwester aus, und König Abimelech nimmt sie zu sich; Gott sagt ihm im Traum, dass sie verheiratet ist und dass er am Leben bleibt, wenn er sie zurückgibt, und stirbt, wenn nicht.",
+  "gist_de": "Abraham sagt in Gerar, Sara sei seine Schwester; Gott warnt König Abimelech, der sie zu sich genommen hat, im Traum.",
+  "gsw": {
+   "gist_de": "De Abraham seit z Gerar, d Sara seig sini Schwöschter; Gott warnt de Chönig Abimelech, wo si zu sich gnoo hät, im Traum."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "GEN.20.1-GEN.20.2",
+    "text_de": "Abraham lebt als Fremder in Gerar und sagt von Sara: «Sie ist meine Schwester»; König Abimelech nimmt sie zu sich.",
+    "reason_de": "Anfang und Auslöser (Kriterien 1 und 3).",
+    "keywords": [
+     "er lebte als Fremder in Gerar",
+     "Sie ist meine Schwester",
+     "nahm Sara zu sich"
+    ]
+   },
+   {
+    "reference": "GEN.20.3-GEN.20.5",
+    "text_de": "Gott sagt Abimelech im Traum, dass er wegen Sara stirbt, denn sie ist verheiratet; Abimelech ist ihr nicht nahe gekommen und hat mit aufrichtigem Herzen gehandelt.",
+    "reason_de": "Vorwurf und Verteidigung in wörtlicher Rede (Kriterium 2).",
+    "keywords": [
+     "du stirbst wegen der Frau",
+     "willst du auch ein gerechtes Volk umbringen",
+     "Mit aufrichtigem Herzen"
+    ]
+   },
+   {
+    "reference": "GEN.20.6-GEN.20.7",
+    "text_de": "Gott hat ihn vor der Sünde bewahrt; er soll die Frau zurückgeben, und Abraham, der ein Prophet ist, wird für ihn beten; sonst stirbt er.",
+    "reason_de": "Trägt die Kernaussage (Kriterien 1 und 2); beide Zweige bleiben.",
+    "keywords": [
+     "davor bewahrt, gegen mich zu sündigen",
+     "er ist ein Prophet",
+     "Du wirst ganz sicher sterben"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Der Weg durch den Negev zwischen Kades und Schur (20,1) – Ortsangabe"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-ABRAHAM",
+   "FIG-SARA"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Ausrede – Traum – Weisung",
+     "range": "GEN.20.1-GEN.20.7",
+     "elements": [
+      {
+       "label": "Abraham zieht in den Negev und lebt als Fremder in Gerar",
+       "ref": "GEN.20.1",
+       "role": "Ausgangslage"
+      },
+      {
+       "label": "Abraham: Sie ist meine Schwester; König Abimelech nimmt Sara zu sich",
+       "ref": "GEN.20.2",
+       "role": "Auslöser"
+      },
+      {
+       "label": "Gott redet in der Nacht im Traum mit Abimelech",
+       "ref": "GEN.20.3-GEN.20.7",
+       "role": "Traum",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "refs": [
+         "GEN.12.10-GEN.12.20",
+         "GEN.26.6-GEN.26.11"
+        ],
+        "note": "Dreimal erzählt 1. Mose, dass ein Mann seine Frau als Schwester ausgibt: Abraham in Ägypten und in Gerar, Isaak in Gerar."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "dialogue",
+     "subtype": "Gott ↔ Abimelech",
+     "range": "GEN.20.3-GEN.20.7",
+     "elements": [
+      {
+       "label": "Gott: Du stirbst wegen der Frau, die du genommen hast, denn sie ist verheiratet",
+       "ref": "GEN.20.3",
+       "role": "Vorwurf"
+      },
+      {
+       "label": "Abimelech: Willst du auch ein gerechtes Volk umbringen? Beide haben gesagt, sie seien Geschwister; mit aufrichtigem Herzen und unschuldigen Händen habe ich das getan",
+       "ref": "GEN.20.4-GEN.20.5",
+       "role": "Verteidigung"
+      },
+      {
+       "label": "Gott: Auch ich weiss das; ich habe dich davor bewahrt, gegen mich zu sündigen",
+       "ref": "GEN.20.6",
+       "role": "Antwort"
+      },
+      {
+       "label": "Gott: Gib die Frau zurück",
+       "ref": "GEN.20.7",
+       "role": "Weisung",
+       "child": "s3"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "Abimelech",
+        "refs": [
+         "GEN.20.3",
+         "GEN.20.6-GEN.20.7"
+        ]
+       },
+       {
+        "who": "Abimelech",
+        "to": "FIG-GOTT",
+        "refs": [
+         "GEN.20.4-GEN.20.5"
+        ]
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "condition",
+     "subtype": "Zurückgeben – nicht zurückgeben",
+     "range": "GEN.20.7",
+     "elements": [
+      {
+       "label": "Gibst du sie zurück → Abraham, der ein Prophet ist, wird für dich beten, und du bleibst am Leben",
+       "ref": "GEN.20.7",
+       "role": "Zweig 1"
+      },
+      {
+       "label": "Gibst du sie nicht zurück → du wirst ganz sicher sterben, du und alle, die zu dir gehören",
+       "ref": "GEN.20.7",
+       "role": "Zweig 2"
+      }
+     ],
+     "visual": "switch",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Auslöser, Traumgespräch und beide Zweige der Weisung stimmen; Aussagen über die Geschwister sind als Rede erfasst. Keine Abweichung gefunden.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "GEN-020-008-013",
+  "level": "section",
+  "target": "TU-GEN-020-008-013",
+  "reference": "GEN.20.8-GEN.20.13",
+  "core_de": "Abimelech wirft Abraham vor, eine grosse Sünde über ihn und sein Reich gebracht zu haben; Abraham sagt, er habe an diesem Ort keine Ehrfurcht vor Gott erwartet und um sein Leben gefürchtet, und Sara sei auch wirklich seine Schwester.",
+  "gist_de": "Abimelech stellt Abraham zur Rede; Abraham sagt, er habe gedacht, man werde ihn wegen Sara umbringen.",
+  "gsw": {
+   "gist_de": "De Abimelech stellt de Abraham zur Red; de Abraham seit, er heb dänkt, me bringi en wäge de Sara um."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "GEN.20.8-GEN.20.10",
+    "text_de": "Abimelech erzählt seinen Knechten alles und wirft Abraham vor, eine grosse Sünde über ihn und sein Reich gebracht zu haben.",
+    "reason_de": "Vorwurf in wörtlicher Rede (Kriterien 1 und 2).",
+    "keywords": [
+     "die Männer fürchteten sich sehr",
+     "Was hast du uns da getan",
+     "Was hattest du im Sinn"
+    ]
+   },
+   {
+    "reference": "GEN.20.11-GEN.20.13",
+    "text_de": "Abraham hat keine Ehrfurcht vor Gott erwartet und um sein Leben gefürchtet; Sara ist die Tochter seines Vaters; an jedem Ort soll sie sagen, er sei ihr Bruder.",
+    "reason_de": "Antwort (Kriterien 1 und 2); die drei Teile zählen als ein Moment.",
+    "keywords": [
+     "keine Ehrfurcht vor Gott",
+     "die Tochter meines Vaters",
+     "Erweise mir diese Treue"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Dass Abimelech zweimal fragt (20,9.10) – zusammengefasst"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-ABRAHAM",
+   "FIG-SARA"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "dialogue",
+     "subtype": "Abimelech ↔ Abraham",
+     "range": "GEN.20.8-GEN.20.13",
+     "elements": [
+      {
+       "label": "Früh am Morgen erzählt Abimelech seinen Knechten alles; sie fürchten sich sehr",
+       "ref": "GEN.20.8",
+       "role": "Ausgangslage"
+      },
+      {
+       "label": "Abimelech: Was hast du uns da getan? Taten, die man nicht tut, hast du an mir getan. Was hattest du im Sinn?",
+       "ref": "GEN.20.9-GEN.20.10",
+       "role": "Vorwurf"
+      },
+      {
+       "label": "Abraham antwortet",
+       "ref": "GEN.20.11-GEN.20.13",
+       "role": "Antwort",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "Abimelech",
+        "to": "FIG-ABRAHAM",
+        "refs": [
+         "GEN.20.9-GEN.20.10"
+        ]
+       },
+       {
+        "who": "FIG-ABRAHAM",
+        "to": "Abimelech",
+        "refs": [
+         "GEN.20.11-GEN.20.13"
+        ]
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "series",
+     "subtype": "Abrahams Antwort in drei Teilen",
+     "range": "GEN.20.11-GEN.20.13",
+     "elements": [
+      {
+       "label": "Ich dachte: An diesem Ort gibt es keine Ehrfurcht vor Gott, und sie werden mich umbringen wegen meiner Frau",
+       "ref": "GEN.20.11",
+       "role": "Grund"
+      },
+      {
+       "label": "Sie ist auch wirklich meine Schwester: Tochter meines Vaters, nicht meiner Mutter",
+       "ref": "GEN.20.12",
+       "role": "Grund"
+      },
+      {
+       "label": "Als Gott mich umherziehen liess, bat ich sie, an jedem Ort zu sagen: Er ist mein Bruder",
+       "ref": "GEN.20.13",
+       "role": "Abmachung"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "Treue",
+        "refs": [
+         "GEN.20.13",
+         "GEN.21.23"
+        ],
+        "role": "Sara soll sie Abraham erweisen (20,13), Abraham dem Abimelech (21,23)"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "GEN.20.11",
+        "note": "Dass es in Gerar keine Ehrfurcht vor Gott gebe, sagt Abraham; nach 20,8 fürchten sich die Männer dort sehr."
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Vorwurf und die drei Teile von Abrahams Antwort vollständig; dass es keine Ehrfurcht vor Gott gebe, ist als seine Aussage gekennzeichnet. Keine Abweichung gefunden.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "GEN-020-014-018",
+  "level": "section",
+  "target": "TU-GEN-020-014-018",
+  "reference": "GEN.20.14-GEN.20.18",
+  "core_de": "Abimelech gibt Sara zurück und beschenkt Abraham; Abraham betet, und Gott heilt Abimelech und sein Haus, in dem JHWH wegen Sara jeden Mutterschoss verschlossen hatte.",
+  "gist_de": "Abimelech gibt Abraham Sara mit reichen Gaben zurück; Abraham betet, und Gott heilt Abimelechs Haus.",
+  "gsw": {
+   "gist_de": "De Abimelech git em Abraham d Sara mit vilne Gschänk zrugg; de Abraham bättet, und Gott heilt s Huus vom Abimelech."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "GEN.20.14-GEN.20.16",
+    "text_de": "Abimelech gibt Abraham Tiere, Knechte und Mägde, gibt ihm seine Frau zurück, lässt ihn im Land wohnen und gibt tausend Silberstücke, damit Sara vor allen im Recht ist.",
+    "reason_de": "Wende (Kriterien 1 und 3).",
+    "keywords": [
+     "gab ihm seine Frau Sara zurück",
+     "mein Land liegt vor dir",
+     "tausend Silberstücke",
+     "vor allen bist du im Recht"
+    ]
+   },
+   {
+    "reference": "GEN.20.17-GEN.20.18",
+    "text_de": "Abraham betet, und Gott heilt Abimelech, seine Frau und seine Sklavinnen; JHWH hatte wegen Sara jeden Mutterschoss in seinem Haus verschlossen.",
+    "reason_de": "Ausgang; löst 20,7 ein (Kriterien 1 und 3).",
+    "keywords": [
+     "Abraham betete zu Gott",
+     "Gott heilte Abimelech",
+     "jeden Mutterschoss im Haus Abimelechs ganz verschlossen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Keine Glieder weggelassen"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-ABRAHAM",
+   "FIG-SARA"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Rückgabe – Gebet – Heilung",
+     "range": "GEN.20.14-GEN.20.18",
+     "elements": [
+      {
+       "label": "Abimelech gibt Abraham Schafe, Ziegen, Rinder, Knechte und Mägde, und er gibt ihm seine Frau Sara zurück",
+       "ref": "GEN.20.14",
+       "role": "Rückgabe"
+      },
+      {
+       "label": "Abimelech zu Abraham: Mein Land liegt vor dir; wohne, wo es gut ist in deinen Augen",
+       "ref": "GEN.20.15",
+       "role": "Angebot"
+      },
+      {
+       "label": "Abimelech zu Sara: Tausend Silberstücke für deinen Bruder, eine Decke für die Augen; vor allen bist du im Recht",
+       "ref": "GEN.20.16",
+       "role": "Wiedergutmachung"
+      },
+      {
+       "label": "Abraham betet, und Gott heilt Abimelech, seine Frau und seine Sklavinnen",
+       "ref": "GEN.20.17",
+       "role": "Heilung"
+      },
+      {
+       "label": "JHWH hatte wegen Sara jeden Mutterschoss im Haus Abimelechs verschlossen",
+       "ref": "GEN.20.18",
+       "role": "Erklärung"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "Abimelech",
+        "to": "FIG-ABRAHAM",
+        "refs": [
+         "GEN.20.15"
+        ]
+       },
+       {
+        "who": "Abimelech",
+        "to": "FIG-SARA",
+        "refs": [
+         "GEN.20.16"
+        ]
+       }
+      ],
+      "text_forms": [
+       {
+        "ref": "GEN.20.16",
+        "note": "Der zweite Teil des Verses ist schwer verständlich; siehe Entscheide beim Vers."
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "GEN.16.2"
+        ],
+        "note": "Dasselbe hebräische Verb «verschliessen», dort von Sarai gesagt."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Gaben, Rückgabe, Wort an Sara, Gebet und Heilung stimmen; die Erklärung in 20,18 steht als Rückblick.",
+   "changes_de": [
+    "Moment 1 und Struktur: Tiere, Knechte und Mägde sind Gaben; zurückgegeben wird nur Sara (20,14)."
+   ]
+  }
+ },
+ {
+  "suffix": "GEN-020",
+  "level": "chapter",
+  "target": "SUM-CH-GEN-020",
+  "reference": "GEN.20.1-GEN.20.18",
+  "children": [
+   "GEN-020-001-007",
+   "GEN-020-008-013",
+   "GEN-020-014-018"
+  ],
+  "core_de": "Abraham gibt Sara in Gerar als seine Schwester aus, und König Abimelech nimmt sie zu sich; Gott warnt ihn im Traum, Abimelech stellt Abraham zur Rede und gibt Sara zurück, und auf Abrahams Gebet hin heilt Gott Abimelechs Haus.",
+  "gist_de": "Abraham gibt Sara als seine Schwester aus; Gott warnt König Abimelech im Traum, und der gibt sie unberührt zurück.",
+  "gsw": {
+   "gist_de": "De Abraham git d Sara als sini Schwöschter uus; Gott warnt de Chönig Abimelech im Traum, und dä git si unberüert zrugg."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "GEN.20.1-GEN.20.7",
+    "text_de": "Abraham sagt, Sara sei seine Schwester; Abimelech nimmt sie zu sich, und Gott warnt ihn im Traum: Gib die Frau zurück, sonst stirbst du.",
+    "reason_de": "Auslöser und Wende (Kriterien 1 und 2).",
+    "keywords": [
+     "Sie ist meine Schwester",
+     "Gib die Frau dieses Mannes zurück"
+    ]
+   },
+   {
+    "reference": "GEN.20.8-GEN.20.13",
+    "text_de": "Abimelech stellt Abraham zur Rede; Abraham hat keine Ehrfurcht vor Gott erwartet und um sein Leben gefürchtet.",
+    "reason_de": "Gespräch in der Mitte (Kriterien 1 und 2).",
+    "keywords": [
+     "Was hast du uns da getan",
+     "keine Ehrfurcht vor Gott"
+    ]
+   },
+   {
+    "reference": "GEN.20.14-GEN.20.18",
+    "text_de": "Abimelech gibt Sara zurück und beschenkt Abraham; Abraham betet, und Gott heilt Abimelechs Haus.",
+    "reason_de": "Ausgang (Kriterien 1 und 3).",
+    "keywords": [
+     "gab ihm seine Frau Sara zurück",
+     "Abraham betete zu Gott"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Dass Sara Abrahams Halbschwester ist (20,12) – im Abschnitt",
+   "Abimelechs Wort an Sara (20,16) – im Abschnitt"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-ABRAHAM",
+   "FIG-SARA"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Traum – Vorwurf – Rückgabe",
+     "range": "GEN.20.1-GEN.20.18",
+     "elements": [
+      {
+       "label": "Abraham gibt Sara als seine Schwester aus; Gott warnt Abimelech im Traum",
+       "ref": "GEN.20.1-GEN.20.7",
+       "role": "Abschnitt: Warnung"
+      },
+      {
+       "label": "Abimelech stellt Abraham zur Rede; Abraham erklärt sich",
+       "ref": "GEN.20.8-GEN.20.13",
+       "role": "Abschnitt: Gespräch"
+      },
+      {
+       "label": "Sara kehrt zurück; Abraham betet, und Gott heilt",
+       "ref": "GEN.20.14-GEN.20.18",
+       "role": "Abschnitt: Rückgabe und Heilung"
+      },
+      {
+       "label": "Querstruktur: Was Gott im Traum sagt, trifft ein",
+       "ref": "GEN.20.7-GEN.20.17",
+       "role": "Bogen",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "refs": [
+         "GEN.12.10-GEN.12.20",
+         "GEN.26.6-GEN.26.11"
+        ],
+        "note": "Verwandte Erzählungen: Abraham und Sarai in Ägypten, Isaak und Rebekka in Gerar."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "fulfilment",
+     "subtype": "Weisung → Ausführung",
+     "range": "GEN.20.7-GEN.20.17",
+     "elements": [
+      {
+       "label": "Gib die Frau zurück → Abimelech gibt Abraham seine Frau Sara zurück",
+       "ref": "GEN.20.7",
+       "role": "Weisung",
+       "links": [
+        "GEN.20.14"
+       ]
+      },
+      {
+       "label": "Er wird für dich beten → Abraham betet zu Gott",
+       "ref": "GEN.20.7",
+       "role": "Ankündigung",
+       "links": [
+        "GEN.20.17"
+       ]
+      },
+      {
+       "label": "Du bleibst am Leben → Gott heilt Abimelech",
+       "ref": "GEN.20.7",
+       "role": "Zusage",
+       "links": [
+        "GEN.20.17"
+       ]
+      }
+     ],
+     "visual": "timeline",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Die Kernaussagen der drei Abschnitte sind enthalten; Weisung (20,7) und Ausführung (20,14.17) passen zusammen. Keine Abweichung gefunden.",
+   "changes_de": []
+  }
+ }
+]

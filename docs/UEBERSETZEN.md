@@ -143,6 +143,8 @@ Sie fassen zusammen, wie die zwölf ersten Bücher übersetzt sind. Abweichen da
 | συνείδησις · ἐπιθυμία · ὑπομονή · θλῖψις | Gewissen / Gwüsse · Begierde / Glüscht · Ausdauer / Usduur · Bedrängnis |
 | μυστήριον · θηρίον · ἀρνίον | Geheimnis / Gheimnis · Tier · Lamm |
 
+**Handschriften in Hinweisen.** Die Hinweise zu einer Lesart nennen, was in den Abschriften steht («Nach den CNTR-Transkriptionen lesen …»), nicht, was das Werkzeug zuordnen konnte. Sagt die maschinelle Zuordnung etwas anderes als die Abschrift, gilt die Abschrift; der Fehler im Werkzeug wird gemeldet und für alle Bücher behoben.
+
 **Bekannte Abweichungen im Bestand.** Das Arbeitsblatt zeigt, wie Wörter bisher wiedergegeben sind, auch wo der Bestand diesen Regeln noch nicht folgt. Es gilt die Regel:
 - «heiliger Geist» trotz Artikel in [[JHN.14.26]], [[MAT.12.32]], [[MAT.28.19]]; «Geschwister» in Philipper, 1. und 3. Johannes; «Brüder» in [[MAT.23.8]] und [[JHN.21.23]].
 - 15 von 112 Mundartkapiteln enthalten Formen, die die strengere Liste ablehnt («vilicht», «leged», «schnäll»).
@@ -160,3 +162,4 @@ Sie fassen zusammen, wie die zwölf ersten Bücher übersetzt sind. Abweichen da
 | Auftrag | Wörter | Bearbeiter | Dauer | Beobachtung |
 |---|---|---|---|---|
 | Lukas (2026-10-26, vor dieser Regelung) | 19 446 | 6 Bearbeiter zu rund 3200 Wörtern, 3 Prüfer | rund 1½–2 Stunden, nur Text und Gegenlesung | Kernanalysen und Vertiefung kamen später dazu; die Mundart wurde am 2026-11-21 ganz neu übersetzt |
+| 1. Mose 1–27 (2026-12-27) | 10 265 | 5 Pakete zu 638 bis 2452 Wörtern, je ein Bearbeiter und ein Prüfer; Pakete 2–5 nebeneinander | rund 1¾ Stunden bis zum Abschluss, ohne Schlussprüfungen | Je Paket zu rund 2400 Wörtern: Text 25–29, Textprüfung 8–11, Verdichtung 12–15, deren Prüfung 4–10 Minuten. Die Textprüfung vermerkt 69 Änderungen im Hochdeutschen und 129 in der Mundart, die Prüfung der Verdichtung 160. Häufig: Mundartschreibung, falsche Versangaben durch die hebräische Zählung, fehlende Bewertung der UBS, Bericht statt Ankündigung, Deutung als Text. Die Grenzen passen. |
