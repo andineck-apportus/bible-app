@@ -1,0 +1,171 @@
+{
+ "id": "CORE-ACT-003-001-010",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.3.1-ACT.3.10",
+ "target": "TU-ACT-003-001-010",
+ "core_de": "Ein Mann, der von Mutterleib an lahm ist, erbittet am Tor des Tempels ein Almosen; Petrus hat weder Silber noch Gold, sagt ihm aber im Namen Jesu Christi, des Nazoräers, er solle umhergehen; der Mann springt auf, geht mit in den Tempel und lobt Gott, und das Volk staunt.",
+ "gist_de": "Im Namen Jesu Christi heilt Petrus einen Mann, der von Mutterleib an lahm war; er geht umher und lobt Gott.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Bitte – Wort – Heilung – Staunen",
+    "range": "ACT.3.1-ACT.3.10",
+    "elements": [
+     {
+      "label": "Petrus und Johannes gehen zur Stunde des Gebets, der neunten, zum Tempel; der Lahme am Schönen Tor bittet um ein Almosen",
+      "ref": "ACT.3.1-ACT.3.3",
+      "role": "Bitte"
+     },
+     {
+      "label": "«Sieh uns an!» – er erwartet, etwas zu bekommen",
+      "ref": "ACT.3.4-ACT.3.5",
+      "role": "Erwartung"
+     },
+     {
+      "label": "Was Petrus nicht hat ↔ was er gibt",
+      "ref": "ACT.3.6",
+      "role": "Wort",
+      "child": "s2"
+     },
+     {
+      "label": "Er richtet ihn auf; sofort werden Füsse und Knöchel kräftig; der Mann springt auf, geht umher, geht in den Tempel hinein und lobt Gott",
+      "ref": "ACT.3.7-ACT.3.8",
+      "role": "Heilung"
+     },
+     {
+      "label": "Das ganze Volk erkennt den Bettler vom Tor und ist voll Staunen und ausser sich",
+      "ref": "ACT.3.9-ACT.3.10",
+      "role": "Staunen"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "umhergehen",
+       "refs": [
+        "ACT.3.6",
+        "ACT.3.8",
+        "ACT.3.9",
+        "ACT.3.12"
+       ],
+       "role": "verklammernd, auch mit der Rede"
+      },
+      {
+       "word": "Gott loben",
+       "refs": [
+        "ACT.3.8",
+        "ACT.3.9"
+       ],
+       "role": "betonend"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ACT.3.8",
+       "note": "«Lahm» und «springen» erinnern an [[ISA.35.6]]; der Text selbst verweist nicht darauf."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "nicht ↔ aber",
+    "range": "ACT.3.6",
+    "elements": [
+     {
+      "label": "Silber und Gold besitze ich nicht",
+      "ref": "ACT.3.6",
+      "role": "nicht"
+     },
+     {
+      "label": "was ich aber habe, das gebe ich dir: Im Namen Jesu Christi, des Nazoräers: Geh umher!",
+      "ref": "ACT.3.6",
+      "role": "aber"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PETRUS",
+       "to": "der Lahme",
+       "ref": "ACT.3.6"
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.3.1-ACT.3.5",
+   "text_de": "Ein Mann, von Mutterleib an lahm, wird Tag für Tag an das Schöne Tor gesetzt; er bittet Petrus und Johannes um ein Almosen und erwartet, etwas zu bekommen.",
+   "reason_de": "Anfang des Bogens: Not und Erwartung (Kriterium 3).",
+   "keywords": [
+    "der von Mutterleib an lahm war",
+    "ein Almosen",
+    "erwartete, etwas von ihnen zu bekommen"
+   ]
+  },
+  {
+   "reference": "ACT.3.6-ACT.3.7",
+   "text_de": "«Silber und Gold besitze ich nicht; was ich aber habe, das gebe ich dir. Im Namen Jesu Christi, des Nazoräers: Geh umher!» Petrus richtet ihn auf, und sofort werden seine Füsse und Knöchel kräftig.",
+   "reason_de": "Wendepunkt in wörtlicher Rede; der Name Jesu trägt auch die folgende Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "Silber und Gold besitze ich nicht",
+    "Im Namen Jesu Christi, des Nazoräers",
+    "richtete ihn auf"
+   ]
+  },
+  {
+   "reference": "ACT.3.8-ACT.3.10",
+   "text_de": "Er springt auf, geht mit ihnen in den Tempel hinein und lobt Gott; das ganze Volk erkennt ihn und ist voll Staunen.",
+   "reason_de": "Ausgang; das Staunen ist der Anlass der Rede (Kriterien 2 und 3).",
+   "keywords": [
+    "ging umher und sprang und lobte Gott",
+    "von Staunen erfüllt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass auch Johannes ihn anblickt ([[ACT.3.4]]) – steht in der Zusammenfassung, trägt keinen eigenen Moment",
+  "Wo das Schöne Tor lag, ist nicht gesichert – nicht ergänzt"
+ ],
+ "persons": [
+  "FIG-PETRUS",
+  "FIG-JOHANNES-ZEBEDAEUS",
+  "FIG-GRUPPE-VOLK"
+ ],
+ "places": [
+  "FIG-ORT-TEMPEL",
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.3.1-ACT.3.10",
+   "fingerprint": "7ee9d02ffd8187db"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ }
+}
