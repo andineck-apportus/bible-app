@@ -81,7 +81,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
 10. **Anweisungen bleiben Anweisungen** (2026-12-27, aus 3. Mose). In Gesetzen und Weisungen stehen Kernaussage, Momente und
    Zusammenfassung mit «soll» bzw. «darf», wie der Lesetext, auch im Kurzsatz (`gist_de`); das Präsens steht nur in den Stichworten der Struktur. Schreibt ein
    Buch dieselbe Handlung mehrmals vor (Handauflegen, Blut, Fett), nennt jeder Abschnitt sie vollständig, das Kapitel nur
-   einmal, dazu die Abweichungen.
+   einmal, dazu die Abweichungen. Sind mehrere Personen beteiligt, steht statt «er» die Person («der Priester», «wer es geheiligt
+   hat»), sobald «er» auch die zuletzt genannte meinen könnte.
 
 ## Die Kernanalyse
 
