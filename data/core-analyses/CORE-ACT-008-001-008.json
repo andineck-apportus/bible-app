@@ -1,0 +1,164 @@
+{
+ "id": "CORE-ACT-008-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.8.1-ACT.8.8",
+ "target": "TU-ACT-008-001-008",
+ "core_de": "An dem Tag, an dem Stephanus umgebracht wird, beginnt eine grosse Verfolgung gegen die Gemeinde in Jerusalem, und alle ausser den Aposteln werden zerstreut; die Zerstreuten verkünden das Wort als gute Botschaft, und Philippus verkündigt in Samarien den Christus.",
+ "gist_de": "Die Gemeinde in Jerusalem wird verfolgt und zerstreut; die Zerstreuten verkünden das Wort, und Philippus verkündigt in Samarien den Christus.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Verfolgung – Zerstreuung – Verkündigung – Freude",
+    "range": "ACT.8.1-ACT.8.8",
+    "elements": [
+     {
+      "label": "Saulus ist damit einverstanden, dass man Stephanus umbringt; am selben Tag beginnt eine grosse Verfolgung gegen die Gemeinde in Jerusalem, und alle ausser den Aposteln werden nach Judäa und Samarien zerstreut",
+      "ref": "ACT.8.1",
+      "role": "Verfolgung"
+     },
+     {
+      "label": "Totenklage um Stephanus ↔ Saulus wütet",
+      "ref": "ACT.8.2-ACT.8.3",
+      "role": "Reaktionen",
+      "child": "s2"
+     },
+     {
+      "label": "Die Zerstreuten ziehen umher und verkünden das Wort als gute Botschaft",
+      "ref": "ACT.8.4",
+      "role": "Verkündigung"
+     },
+     {
+      "label": "Philippus verkündigt in der Stadt von Samarien den Christus; die Menschenmengen hören ihm zu, sehen die Zeichen und achten einmütig auf das, was er sagt; unreine Geister fahren aus, Gelähmte und Lahme werden geheilt",
+      "ref": "ACT.8.5-ACT.8.7",
+      "role": "Philippus"
+     },
+     {
+      "label": "Grosse Freude in jener Stadt",
+      "ref": "ACT.8.8",
+      "role": "Freude"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "zerstreut",
+       "refs": [
+        "ACT.8.1",
+        "ACT.8.4"
+       ],
+       "role": "verklammernd"
+      },
+      {
+       "word": "gross",
+       "refs": [
+        "ACT.8.1",
+        "ACT.8.2",
+        "ACT.8.8"
+       ],
+       "role": "grosse Verfolgung, grosse Totenklage, grosse Freude (in [[ACT.8.8]] steht im Griechischen ein anderes Wort)"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "ACT.1.8",
+       "kind": "Zusage",
+       "note": "«in ganz Judäa und Samarien»; der Text hier verweist nicht ausdrücklich darauf"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "fromme Männer ↔ Saulus",
+    "range": "ACT.8.2-ACT.8.3",
+    "elements": [
+     {
+      "label": "Fromme Männer bestatten Stephanus und halten eine grosse Totenklage über ihn",
+      "ref": "ACT.8.2",
+      "role": "fromme Männer"
+     },
+     {
+      "label": "Saulus aber wütet gegen die Gemeinde: Er geht von Haus zu Haus, schleppt Männer und Frauen heraus und liefert sie ins Gefängnis ein",
+      "ref": "ACT.8.3",
+      "role": "Saulus"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.8.1-ACT.8.3",
+   "text_de": "Eine grosse Verfolgung beginnt; alle ausser den Aposteln werden zerstreut, und Saulus liefert Männer und Frauen ins Gefängnis ein.",
+   "reason_de": "Anfang des Bogens und Anlass für alles Weitere (Kriterium 3).",
+   "keywords": [
+    "eine grosse Verfolgung",
+    "zerstreut, ausser den Aposteln",
+    "lieferte sie ins Gefängnis ein"
+   ]
+  },
+  {
+   "reference": "ACT.8.4",
+   "text_de": "Die Zerstreuten ziehen umher und verkünden das Wort als gute Botschaft.",
+   "reason_de": "Wendepunkt: Mit den Zerstreuten kommt das Wort hinaus (Kriterien 1 und 2).",
+   "keywords": [
+    "zerstreut worden waren",
+    "verkündeten das Wort als gute Botschaft"
+   ]
+  },
+  {
+   "reference": "ACT.8.5-ACT.8.8",
+   "text_de": "Philippus verkündigt in der Stadt von Samarien den Christus und tut Zeichen; in der Stadt herrscht grosse Freude.",
+   "reason_de": "Ausgang des Abschnitts (Kriterien 1 und 3).",
+   "keywords": [
+    "verkündigte ihnen den Christus",
+    "die Zeichen sahen, die er tat",
+    "grosse Freude"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob mit der «Stadt von Samarien» die Hauptstadt gemeint ist, sagt der Text nicht – nur wiedergegeben",
+  "Ob die frommen Männer zur Gemeinde gehörten, sagt der Text nicht – offen gelassen"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GEMEINDE",
+  "FIG-PHILIPPUS-EVANGELIST",
+  "FIG-JESUS",
+  "FIG-GRUPPE-MENGE"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM",
+  "FIG-ORT-GEFAENGNIS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.8.1-ACT.8.8",
+   "fingerprint": "80f29686d965b043"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

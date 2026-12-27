@@ -1,0 +1,701 @@
+[
+ {
+  "suffix": "ACT-008-001-008",
+  "level": "section",
+  "target": "TU-ACT-008-001-008",
+  "reference": "ACT.8.1-ACT.8.8",
+  "core_de": "An dem Tag, an dem Stephanus umgebracht wird, beginnt eine grosse Verfolgung gegen die Gemeinde in Jerusalem, und alle ausser den Aposteln werden zerstreut; die Zerstreuten verkünden das Wort als gute Botschaft, und Philippus verkündigt in Samarien den Christus.",
+  "gist_de": "Die Gemeinde in Jerusalem wird verfolgt und zerstreut; die Zerstreuten verkünden das Wort, und Philippus verkündigt in Samarien den Christus.",
+  "gsw": {
+   "gist_de": "D Gmeind z Jerusalem wird verfolgt und verströit; di Verströite verchünded s Wort, und de Philippus verchündet z Samarie de Christus."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "ACT.8.1-ACT.8.3",
+    "text_de": "Eine grosse Verfolgung beginnt; alle ausser den Aposteln werden zerstreut, und Saulus liefert Männer und Frauen ins Gefängnis ein.",
+    "reason_de": "Anfang des Bogens und Anlass für alles Weitere (Kriterium 3).",
+    "keywords": [
+     "eine grosse Verfolgung",
+     "zerstreut, ausser den Aposteln",
+     "lieferte sie ins Gefängnis ein"
+    ]
+   },
+   {
+    "reference": "ACT.8.4",
+    "text_de": "Die Zerstreuten ziehen umher und verkünden das Wort als gute Botschaft.",
+    "reason_de": "Wendepunkt: Mit den Zerstreuten kommt das Wort hinaus (Kriterien 1 und 2).",
+    "keywords": [
+     "zerstreut worden waren",
+     "verkündeten das Wort als gute Botschaft"
+    ]
+   },
+   {
+    "reference": "ACT.8.5-ACT.8.8",
+    "text_de": "Philippus verkündigt in der Stadt von Samarien den Christus und tut Zeichen; in der Stadt herrscht grosse Freude.",
+    "reason_de": "Ausgang des Abschnitts (Kriterien 1 und 3).",
+    "keywords": [
+     "verkündigte ihnen den Christus",
+     "die Zeichen sahen, die er tat",
+     "grosse Freude"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Ob mit der «Stadt von Samarien» die Hauptstadt gemeint ist, sagt der Text nicht – nur wiedergegeben",
+   "Ob die frommen Männer zur Gemeinde gehörten, sagt der Text nicht – offen gelassen"
+  ],
+  "persons": [
+   "FIG-PAULUS",
+   "FIG-GRUPPE-GEMEINDE",
+   "FIG-PHILIPPUS-EVANGELIST",
+   "FIG-JESUS",
+   "FIG-GRUPPE-MENGE"
+  ],
+  "places": [
+   "FIG-ORT-JERUSALEM",
+   "FIG-ORT-GEFAENGNIS"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Verfolgung – Zerstreuung – Verkündigung – Freude",
+     "range": "ACT.8.1-ACT.8.8",
+     "elements": [
+      {
+       "label": "Saulus ist damit einverstanden, dass man Stephanus umbringt; am selben Tag beginnt eine grosse Verfolgung gegen die Gemeinde in Jerusalem, und alle ausser den Aposteln werden nach Judäa und Samarien zerstreut",
+       "ref": "ACT.8.1",
+       "role": "Verfolgung"
+      },
+      {
+       "label": "Totenklage um Stephanus ↔ Saulus wütet",
+       "ref": "ACT.8.2-ACT.8.3",
+       "role": "Reaktionen",
+       "child": "s2"
+      },
+      {
+       "label": "Die Zerstreuten ziehen umher und verkünden das Wort als gute Botschaft",
+       "ref": "ACT.8.4",
+       "role": "Verkündigung"
+      },
+      {
+       "label": "Philippus verkündigt in der Stadt von Samarien den Christus; die Menschenmengen hören ihm zu, sehen die Zeichen und achten einmütig auf das, was er sagt; unreine Geister fahren aus, Gelähmte und Lahme werden geheilt",
+       "ref": "ACT.8.5-ACT.8.7",
+       "role": "Philippus"
+      },
+      {
+       "label": "Grosse Freude in jener Stadt",
+       "ref": "ACT.8.8",
+       "role": "Freude"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "zerstreut",
+        "refs": [
+         "ACT.8.1",
+         "ACT.8.4"
+        ],
+        "role": "verklammernd"
+       },
+       {
+        "word": "gross",
+        "refs": [
+         "ACT.8.1",
+         "ACT.8.2",
+         "ACT.8.8"
+        ],
+        "role": "grosse Verfolgung, grosse Totenklage, grosse Freude (in [[ACT.8.8]] steht im Griechischen ein anderes Wort)"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "ACT.1.8",
+        "kind": "Zusage",
+        "note": "«in ganz Judäa und Samarien»; der Text hier verweist nicht ausdrücklich darauf"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "subtype": "fromme Männer ↔ Saulus",
+     "range": "ACT.8.2-ACT.8.3",
+     "elements": [
+      {
+       "label": "Fromme Männer bestatten Stephanus und halten eine grosse Totenklage über ihn",
+       "ref": "ACT.8.2",
+       "role": "fromme Männer"
+      },
+      {
+       "label": "Saulus aber wütet gegen die Gemeinde: Er geht von Haus zu Haus, schleppt Männer und Frauen heraus und liefert sie ins Gefängnis ein",
+       "ref": "ACT.8.3",
+       "role": "Saulus"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-ACTS"
+  ]
+ },
+ {
+  "suffix": "ACT-008-009-025",
+  "level": "section",
+  "target": "TU-ACT-008-009-025",
+  "reference": "ACT.8.9-ACT.8.25",
+  "core_de": "In Samarien kommen viele zum Glauben und lassen sich taufen, auch der Zauberer Simon; als Petrus und Johannes ihnen die Hände auflegen, empfangen sie heiligen Geist. Simon will diese Macht mit Geld kaufen; Petrus sagt ihm, sein Herz sei nicht aufrichtig vor Gott, und ruft ihn auf, umzukehren.",
+  "gist_de": "Simon will die Gabe Gottes mit Geld kaufen; Petrus sagt ihm, dass sein Herz nicht aufrichtig ist vor Gott, und ruft ihn auf, umzukehren.",
+  "gsw": {
+   "gist_de": "De Simon wott d Gab vo Gott mit Gäld chaufe; de Petrus seit ihm, dass sis Herz nöd ufrichtig isch vor Gott und dass er söll umchehre."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "ACT.8.9-ACT.8.13",
+    "text_de": "Simon hat das Volk mit Zaubereien in Erstaunen versetzt; nun glauben sie Philippus und lassen sich taufen, und auch Simon kommt zum Glauben.",
+    "reason_de": "Anfang des Bogens: Wer zuerst Aufmerksamkeit bekam, staunt jetzt selbst (Kriterien 2 und 3).",
+    "keywords": [
+     "er trieb Zauberei",
+     "Als sie aber Philippus glaubten",
+     "liessen sie sich taufen",
+     "auch Simon selbst kam zum Glauben"
+    ]
+   },
+   {
+    "reference": "ACT.8.14-ACT.8.17",
+    "text_de": "Petrus und Johannes kommen aus Jerusalem, beten für sie und legen ihnen die Hände auf, und sie empfangen heiligen Geist.",
+    "reason_de": "Wendepunkt; Samarien und die Apostel in Jerusalem kommen zusammen (Kriterien 1 und 2).",
+    "keywords": [
+     "Samarien das Wort Gottes angenommen hatte",
+     "legten sie ihnen die Hände auf",
+     "sie empfingen heiligen Geist"
+    ]
+   },
+   {
+    "reference": "ACT.8.18-ACT.8.24",
+    "text_de": "Simon bietet Geld für diese Macht; Petrus antwortet: Die Gabe Gottes ist nicht mit Geld zu kaufen; er soll umkehren und den Herrn bitten.",
+    "reason_de": "Wörtliche Rede an der entscheidenden Stelle (Kriterien 1 und 2).",
+    "keywords": [
+     "bot er ihnen Geld an",
+     "die Gabe Gottes mit Geld kaufen zu können",
+     "Kehr also um",
+     "Bittet ihr den Herrn für mich"
+    ],
+    "mode": "speech"
+   }
+  ],
+  "omitted_de": [
+   "Warum die Getauften den heiligen Geist erst jetzt empfangen, erklärt der Text nicht – nicht ergänzt",
+   "Die Bilder von der bitteren Galle und der Fessel des Unrechts ([[ACT.8.23]]) – stehen in der Struktur",
+   "Was die Leute mit der «Grossen» Kraft genau meinten, sagt der Text nicht – nur zitiert"
+  ],
+  "persons": [
+   "FIG-PHILIPPUS-EVANGELIST",
+   "FIG-PETRUS",
+   "FIG-JOHANNES-ZEBEDAEUS",
+   "FIG-HEILIGER-GEIST",
+   "FIG-GRUPPE-MENGE"
+  ],
+  "places": [
+   "FIG-ORT-JERUSALEM"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Simon – Taufe – Geist – Geld – Rückkehr",
+     "range": "ACT.8.9-ACT.8.25",
+     "elements": [
+      {
+       "label": "Simon treibt Zauberei, versetzt das Volk von Samarien lange Zeit in Erstaunen und sagt, er sei jemand Grosses; alle achten auf ihn und sagen: «Dieser ist die Kraft Gottes, die ‹die Grosse› genannt wird!»",
+       "ref": "ACT.8.9-ACT.8.11",
+       "role": "Simon"
+      },
+      {
+       "label": "Als sie Philippus glauben, lassen sie sich taufen, Männer und Frauen; auch Simon kommt zum Glauben, wird getauft, bleibt bei Philippus und ist über die Zeichen und Machttaten ausser sich vor Staunen",
+       "ref": "ACT.8.12-ACT.8.13",
+       "role": "Taufe"
+      },
+      {
+       "label": "Die Apostel in Jerusalem senden Petrus und Johannes; sie beten für die Getauften, auf die der Geist noch nicht herabgekommen ist, legen ihnen die Hände auf, und sie empfangen heiligen Geist",
+       "ref": "ACT.8.14-ACT.8.17",
+       "role": "Geist"
+      },
+      {
+       "label": "Simon und Petrus: Geld für die Gabe Gottes?",
+       "ref": "ACT.8.18-ACT.8.24",
+       "role": "Geld",
+       "child": "s2"
+      },
+      {
+       "label": "Petrus und Johannes bezeugen das Wort des Herrn, kehren nach Jerusalem zurück und bringen vielen Dörfern der Samaritaner die gute Botschaft",
+       "ref": "ACT.8.25",
+       "role": "Rückkehr"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "in Erstaunen versetzen, ausser sich sein",
+        "refs": [
+         "ACT.8.9",
+         "ACT.8.11",
+         "ACT.8.13"
+        ],
+        "role": "verklammernd: im Griechischen dasselbe Verb"
+       },
+       {
+        "word": "achten auf",
+        "refs": [
+         "ACT.8.6",
+         "ACT.8.10",
+         "ACT.8.11"
+        ],
+        "role": "verklammernd: auf Philippus, auf Simon"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "ACT.8.16",
+        "note": "Der Text berichtet, dass Taufe und Empfang des Geistes hier auseinanderliegen; einen Grund nennt er nicht."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "dialogue",
+     "subtype": "Angebot – Antwort – Bitte",
+     "range": "ACT.8.18-ACT.8.24",
+     "elements": [
+      {
+       "label": "Simon bietet Geld: «Gebt auch mir diese Macht, damit jeder, dem ich die Hände auflege, heiligen Geist empfängt!»",
+       "ref": "ACT.8.18-ACT.8.19",
+       "role": "Simon"
+      },
+      {
+       "label": "Petrus: Dein Silber soll mit dir ins Verderben gehen, weil du gemeint hast, die Gabe Gottes mit Geld kaufen zu können; du hast weder Teil noch Anteil an dieser Sache, denn dein Herz ist nicht aufrichtig vor Gott",
+       "ref": "ACT.8.20-ACT.8.21",
+       "role": "Petrus: Urteil"
+      },
+      {
+       "label": "Petrus: Kehr um und bitte den Herrn, vielleicht wird dir vergeben; denn du bist in bittere Galle und in die Fessel des Unrechts geraten",
+       "ref": "ACT.8.22-ACT.8.23",
+       "role": "Petrus: Aufforderung"
+      },
+      {
+       "label": "Simon: Bittet ihr den Herrn für mich, dass nichts davon über mich kommt",
+       "ref": "ACT.8.24",
+       "role": "Simon"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "Simon, der Zauberei trieb",
+        "to": "Petrus und Johannes",
+        "ref": "ACT.8.19"
+       },
+       {
+        "who": "FIG-PETRUS",
+        "to": "Simon",
+        "ref": "ACT.8.20-ACT.8.23"
+       },
+       {
+        "who": "Simon, der Zauberei trieb",
+        "to": "Petrus und Johannes",
+        "ref": "ACT.8.24"
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Aufforderung, «vielleicht»",
+        "ref": "ACT.8.22",
+        "note": "Vergebung wird nicht zugesagt, sondern offengehalten."
+       }
+      ],
+      "open_end": [
+       {
+        "ref": "ACT.8.24",
+        "note": "Wie es mit Simon ausgeht, erzählt der Text nicht."
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-ACTS"
+  ]
+ },
+ {
+  "suffix": "ACT-008-026-040",
+  "level": "section",
+  "target": "TU-ACT-008-026-040",
+  "reference": "ACT.8.26-ACT.8.40",
+  "core_de": "Der Engel und der Geist führen Philippus zu einem äthiopischen Eunuchen, der auf seinem Wagen den Propheten Jesaja liest; Philippus bringt ihm von diesem Schriftwort aus die gute Botschaft von Jesus und tauft ihn, und der Eunuch geht voll Freude weiter.",
+  "gist_de": "Philippus bringt einem äthiopischen Eunuchen, der Jesaja liest, die gute Botschaft von Jesus und tauft ihn; der geht voll Freude weiter.",
+  "gsw": {
+   "gist_de": "De Philippus bringt emene äthiopische Eunuch, wo de Jesaja list, di gueti Botschaft vo Jesus und tauft en; dä gaat voll Fröid wiiter."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "ACT.8.26-ACT.8.31",
+    "text_de": "Ein Engel schickt Philippus auf den Weg nach Gaza; dort liest ein äthiopischer Eunuch auf seinem Wagen Jesaja. «Verstehst du auch, was du liest?» – «Wie könnte ich das denn, wenn mich niemand anleitet?»",
+    "reason_de": "Anfang des Bogens und Frage, die die Begegnung trägt (Kriterien 2 und 3).",
+    "keywords": [
+     "den Weg, der von Jerusalem nach Gaza hinabführt",
+     "ein Äthiopier",
+     "Verstehst du auch, was du liest",
+     "wenn mich niemand anleitet"
+    ]
+   },
+   {
+    "reference": "ACT.8.32-ACT.8.35",
+    "text_de": "Er liest: «Wie ein Schaf wurde er zum Schlachten geführt», und fragt, von wem der Prophet das sagt; Philippus bringt ihm von diesem Schriftwort aus die gute Botschaft von Jesus.",
+    "reason_de": "Mitte und Kern: Schriftwort, Frage, Antwort (Kriterien 1 und 2).",
+    "keywords": [
+     "Wie ein Schaf wurde er zum Schlachten geführt",
+     "Von wem sagt der Prophet das",
+     "die gute Botschaft von Jesus"
+    ]
+   },
+   {
+    "reference": "ACT.8.36-ACT.8.40",
+    "text_de": "«Was hindert mich daran, getauft zu werden?» Philippus tauft ihn; der Geist reisst Philippus fort, und der Eunuch geht voll Freude seinen Weg weiter.",
+    "reason_de": "Ausgang (Kriterien 1, 3 und 4).",
+    "keywords": [
+     "Was hindert mich daran, getauft zu werden",
+     "er taufte ihn",
+     "voll Freude"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "[[ACT.8.37]] (Frage nach dem Glauben und Bekenntnis vor der Taufe) steht nicht im Lesetext – als Lesart beim Vers, nicht in der Zusammenfassung",
+   "Wie [[ACT.8.33]] im Einzelnen zu verstehen ist («sein Gericht aufgehoben», «sein Geschlecht»), ist offen – nicht gedeutet"
+  ],
+  "persons": [
+   "FIG-PHILIPPUS-EVANGELIST",
+   "FIG-KAEMMERER",
+   "FIG-JESUS",
+   "FIG-HEILIGER-GEIST",
+   "FIG-ROLLE-ENGEL",
+   "FIG-JESAJA"
+  ],
+  "places": [
+   "FIG-ORT-WEG",
+   "FIG-ORT-JERUSALEM"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Auftrag – Begegnung – Gespräch – Taufe – getrennte Wege",
+     "range": "ACT.8.26-ACT.8.40",
+     "elements": [
+      {
+       "label": "Ein Engel des Herrn schickt Philippus nach Süden auf den Weg von Jerusalem nach Gaza hinab; dieser Weg ist einsam",
+       "ref": "ACT.8.26",
+       "role": "Auftrag"
+      },
+      {
+       "label": "Ein Äthiopier, Eunuch und hoher Beamter der Kandake, der Königin der Äthiopier, war in Jerusalem, um anzubeten; auf dem Rückweg liest er auf seinem Wagen den Propheten Jesaja",
+       "ref": "ACT.8.27-ACT.8.28",
+       "role": "Begegnung"
+      },
+      {
+       "label": "Der Geist sagt zu Philippus: Schliess dich diesem Wagen an; Frage und Antwort",
+       "ref": "ACT.8.29-ACT.8.35",
+       "role": "Gespräch",
+       "child": "s2"
+      },
+      {
+       "label": "Sie kommen zu einem Wasser: «Was hindert mich daran, getauft zu werden?» Beide steigen hinab, und Philippus tauft ihn",
+       "ref": "ACT.8.36-ACT.8.38",
+       "role": "Taufe"
+      },
+      {
+       "label": "Der Geist des Herrn reisst Philippus fort; der Eunuch sieht ihn nicht mehr und geht voll Freude seinen Weg weiter",
+       "ref": "ACT.8.39",
+       "role": "Freude"
+      },
+      {
+       "label": "Philippus findet sich in Asdod wieder und bringt allen Städten die gute Botschaft, bis er nach Cäsarea kommt",
+       "ref": "ACT.8.40",
+       "role": "Philippus zieht weiter"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "Weg",
+        "refs": [
+         "ACT.8.26",
+         "ACT.8.36",
+         "ACT.8.39"
+        ],
+        "role": "verklammernd"
+       }
+      ],
+      "text_forms": [
+       {
+        "ref": "ACT.8.36",
+        "note": "Ein Teil der Überlieferung hat danach [[ACT.8.37]]: Philippus fragt nach dem Glauben, und der Eunuch bekennt ihn. Der Vers steht nicht im Grundtext."
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "ACT.8.26",
+        "note": "Der Satz «Dieser Weg ist einsam» kann vom Erzähler oder vom Engel stammen und auch die Stadt Gaza meinen."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "dialogue",
+     "subtype": "Frage – Bitte – Schriftwort – Frage – Botschaft",
+     "range": "ACT.8.30-ACT.8.35",
+     "elements": [
+      {
+       "label": "Philippus: «Verstehst du auch, was du liest?»",
+       "ref": "ACT.8.30",
+       "role": "Philippus fragt"
+      },
+      {
+       "label": "Eunuch: «Wie könnte ich das denn, wenn mich niemand anleitet?»; er bittet Philippus, aufzusteigen und sich zu ihm zu setzen",
+       "ref": "ACT.8.31",
+       "role": "Eunuch bittet"
+      },
+      {
+       "label": "Schriftwort: Wie ein Schaf wurde er zum Schlachten geführt, wie ein Lamm öffnet er seinen Mund nicht; in der Erniedrigung wurde sein Gericht aufgehoben; sein Leben wird von der Erde weggenommen",
+       "ref": "ACT.8.32-ACT.8.33",
+       "role": "Jesaja"
+      },
+      {
+       "label": "Eunuch: «Von wem sagt der Prophet das? Von sich selbst oder von jemand anderem?»",
+       "ref": "ACT.8.34",
+       "role": "Eunuch fragt"
+      },
+      {
+       "label": "Philippus beginnt mit diesem Schriftwort und bringt ihm die gute Botschaft von Jesus",
+       "ref": "ACT.8.35",
+       "role": "Philippus antwortet"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-PHILIPPUS-EVANGELIST",
+        "to": "der Eunuch",
+        "ref": "ACT.8.30"
+       },
+       {
+        "who": "FIG-KAEMMERER",
+        "to": "Philippus",
+        "ref": "ACT.8.31"
+       },
+       {
+        "who": "FIG-KAEMMERER",
+        "to": "Philippus",
+        "ref": "ACT.8.34"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "ISA.53.7-ISA.53.8",
+        "kind": "Zitat",
+        "note": "fast wörtlich nach der griechischen Bibel"
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-ACTS"
+  ]
+ },
+ {
+  "suffix": "ACT-008",
+  "level": "chapter",
+  "target": "SUM-CH-ACT-008",
+  "reference": "ACT.8.1-ACT.8.40",
+  "children": [
+   "ACT-008-001-008",
+   "ACT-008-009-025",
+   "ACT-008-026-040"
+  ],
+  "core_de": "Die Gemeinde in Jerusalem wird verfolgt und zerstreut, und die Zerstreuten verkünden das Wort: Philippus verkündigt in Samarien den Christus, und die Getauften empfangen heiligen Geist; Petrus weist Simon zurück, der diese Gabe mit Geld kaufen will; auf dem Weg nach Gaza bringt Philippus einem äthiopischen Eunuchen die gute Botschaft von Jesus und tauft ihn.",
+  "gist_de": "Die Gemeinde wird zerstreut und verkündet das Wort: In Samarien lassen sich Männer und Frauen taufen, und auf dem Weg nach Gaza ein äthiopischer Eunuch.",
+  "gsw": {
+   "gist_de": "D Gmeind wird verströit und verchündet s Wort: Z Samarie lönd sich Manne und Fraue la taufe, und uf em Wäg uf Gaza en äthiopische Eunuch."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "ACT.8.1-ACT.8.4",
+    "text_de": "Eine grosse Verfolgung zerstreut die Gemeinde; die Zerstreuten verkünden das Wort als gute Botschaft.",
+    "reason_de": "Erster Abschnitt, Anlass und Wendepunkt (Kriterien 1 und 3).",
+    "keywords": [
+     "eine grosse Verfolgung",
+     "verkündeten das Wort als gute Botschaft"
+    ]
+   },
+   {
+    "reference": "ACT.8.12-ACT.8.17",
+    "text_de": "In Samarien glauben sie Philippus und lassen sich taufen; Petrus und Johannes legen ihnen die Hände auf, und sie empfangen heiligen Geist.",
+    "reason_de": "Zweiter Abschnitt (Kriterium 1).",
+    "keywords": [
+     "liessen sie sich taufen",
+     "sie empfingen heiligen Geist"
+    ]
+   },
+   {
+    "reference": "ACT.8.18-ACT.8.22",
+    "text_de": "Simon will die Gabe Gottes mit Geld kaufen; Petrus ruft ihn auf, umzukehren.",
+    "reason_de": "Zweiter Abschnitt, wörtliche Rede (Kriterium 2).",
+    "keywords": [
+     "mit Geld kaufen zu können",
+     "Kehr also um"
+    ]
+   },
+   {
+    "reference": "ACT.8.35-ACT.8.39",
+    "text_de": "Philippus bringt dem Eunuchen von diesem Schriftwort aus die gute Botschaft von Jesus und tauft ihn; dieser geht voll Freude weiter.",
+    "reason_de": "Dritter Abschnitt, Kern und Ausgang (Kriterien 1, 3 und 4).",
+    "keywords": [
+     "die gute Botschaft von Jesus",
+     "er taufte ihn",
+     "voll Freude"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Der Wortlaut aus Jesaja und das Gespräch zwischen Simon und Petrus im Einzelnen – stehen in den Abschnitten",
+   "[[ACT.8.37]] steht nicht im Lesetext – als Lesart beim Vers"
+  ],
+  "persons": [
+   "FIG-PAULUS",
+   "FIG-GRUPPE-GEMEINDE",
+   "FIG-PHILIPPUS-EVANGELIST",
+   "FIG-PETRUS",
+   "FIG-JOHANNES-ZEBEDAEUS",
+   "FIG-KAEMMERER",
+   "FIG-JESUS",
+   "FIG-HEILIGER-GEIST"
+  ],
+  "places": [
+   "FIG-ORT-JERUSALEM",
+   "FIG-ORT-WEG"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Zerstreuung – Samarien – Weg nach Gaza",
+     "range": "ACT.8.1-ACT.8.40",
+     "elements": [
+      {
+       "label": "Verfolgung in Jerusalem: Die Zerstreuten verkünden das Wort als gute Botschaft, Philippus verkündigt in Samarien den Christus, und in der Stadt herrscht grosse Freude",
+       "ref": "ACT.8.1-ACT.8.8",
+       "role": "1"
+      },
+      {
+       "label": "Männer und Frauen lassen sich taufen, auch Simon; Petrus und Johannes legen ihnen die Hände auf, und sie empfangen heiligen Geist; die Gabe Gottes ist nicht mit Geld zu kaufen",
+       "ref": "ACT.8.9-ACT.8.25",
+       "role": "2"
+      },
+      {
+       "label": "Auf dem Weg nach Gaza bringt Philippus einem äthiopischen Eunuchen die gute Botschaft von Jesus und tauft ihn; dieser geht voll Freude weiter",
+       "ref": "ACT.8.26-ACT.8.40",
+       "role": "3"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "die gute Botschaft verkünden, bringen",
+        "refs": [
+         "ACT.8.4",
+         "ACT.8.12",
+         "ACT.8.25",
+         "ACT.8.35",
+         "ACT.8.40"
+        ],
+        "role": "gliedernd und verklammernd: im Griechischen dasselbe Verb"
+       },
+       {
+        "word": "Freude",
+        "refs": [
+         "ACT.8.8",
+         "ACT.8.39"
+        ],
+        "role": "am Schluss des ersten und des dritten Abschnitts"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "ACT.1.8",
+        "kind": "Zusage",
+        "note": "«in ganz Judäa und Samarien und bis ans Ende der Erde»; der Text hier verweist nicht ausdrücklich darauf"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-ACTS"
+  ]
+ }
+]
