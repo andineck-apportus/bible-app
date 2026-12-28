@@ -51,14 +51,14 @@
     "features": {
      "speakers": [
       {
-       "who": "der Obermundschenk",
-       "to": "der Pharao",
+       "who": "FIG-MUNDSCHENK",
+       "to": "FIG-PHARAO-JOSEF",
        "refs": [
         "GEN.41.9-GEN.41.13"
        ]
       },
       {
-       "who": "der Pharao",
+       "who": "FIG-PHARAO-JOSEF",
        "to": "FIG-JOSEF",
        "refs": [
         "GEN.41.15"
@@ -66,7 +66,7 @@
       },
       {
        "who": "FIG-JOSEF",
-       "to": "der Pharao",
+       "to": "FIG-PHARAO-JOSEF",
        "refs": [
         "GEN.41.16"
        ]
@@ -134,7 +134,7 @@
       "role": "Träume"
      },
      {
-      "label": "Ein junger Mann, ein Hebräer, ein Knecht des Befehlshabers der Leibwache, deutete sie ihnen",
+      "label": "Ein junger Mann, ein Hebräer, ein Knecht des Befehlshabers der Leibwache, deutete ihnen die Träume",
       "ref": "GEN.41.12",
       "role": "Deutung"
      },
@@ -194,7 +194,10 @@
  ],
  "persons": [
   "FIG-JOSEF",
-  "FIG-GOTT"
+  "FIG-GOTT",
+  "FIG-PHARAO-JOSEF",
+  "FIG-MUNDSCHENK",
+  "FIG-OBERBAECKER"
  ],
  "places": [
   "FIG-ORT-GEFAENGNIS"
@@ -206,9 +209,178 @@
    "fingerprint": "55bedcfa01d1d76d"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bericht des Obermundschenks mit 41,9–13 und mit Kapitel 40 verglichen; Josefs Antwort steht im Wortlaut.",
+  "changes_de": [
+   "Struktur und Zusammenfassung, de und gsw: «sie» für die Träume hatte keinen Bezug in der Mehrzahl; jetzt «die Träume».",
+   "Zusammenfassung, de und gsw: «er könne» war mehrdeutig (Pharao oder Josef)."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-JOSEF",
+     "FIG-GOTT"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Erinnerung – Holen – Gespräch",
+       "range": "GEN.41.9-GEN.41.16",
+       "elements": [
+        {
+         "label": "Der Obermundschenk redet mit dem Pharao",
+         "ref": "GEN.41.9-GEN.41.13",
+         "role": "Erinnerung",
+         "child": "s2"
+        },
+        {
+         "label": "Der Pharao lässt Josef rufen; man bringt ihn eilig aus dem Loch",
+         "ref": "GEN.41.14",
+         "role": "Holen"
+        },
+        {
+         "label": "Josef rasiert sich, wechselt seine Kleider und kommt zum Pharao",
+         "ref": "GEN.41.14",
+         "role": "Vorbereitung"
+        },
+        {
+         "label": "Der Pharao: Es gibt niemanden, der seinen Traum deutet; er hat gehört, Josef könne einen Traum deuten, wenn er ihn hört",
+         "ref": "GEN.41.15",
+         "role": "Anliegen"
+        },
+        {
+         "label": "Josef: «Nicht ich! Gott wird dem Pharao Gutes antworten.»",
+         "ref": "GEN.41.16",
+         "role": "Antwort"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "der Obermundschenk",
+          "to": "der Pharao",
+          "refs": [
+           "GEN.41.9-GEN.41.13"
+          ]
+         },
+         {
+          "who": "der Pharao",
+          "to": "FIG-JOSEF",
+          "refs": [
+           "GEN.41.15"
+          ]
+         },
+         {
+          "who": "FIG-JOSEF",
+          "to": "der Pharao",
+          "refs": [
+           "GEN.41.16"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "deuten, Deutung",
+          "refs": [
+           "GEN.41.8",
+           "GEN.41.11",
+           "GEN.41.12",
+           "GEN.41.13",
+           "GEN.41.15"
+          ],
+          "role": "siebenmal, je zweimal davon in 41,12 und 41,15: Niemand deutet dem Pharao die Träume, Josef hat gedeutet und kann deuten"
+         },
+         {
+          "word": "in Erinnerung bringen",
+          "refs": [
+           "GEN.40.14",
+           "GEN.40.23",
+           "GEN.41.9"
+          ],
+          "role": "im Hebräischen dasselbe Verb wie in Josefs Bitte und beim Vergessen des Obermundschenks"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.40.8"
+          ],
+          "note": "Auch zu den Hofbeamten hat Josef gesagt, das Deuten sei die Sache Gottes."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "GEN.41.16",
+          "note": "Der Satz lässt sich auch anders verstehen; siehe Entscheid beim Vers."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "sequence",
+       "subtype": "Bericht des Obermundschenks",
+       "range": "GEN.41.9-GEN.41.13",
+       "elements": [
+        {
+         "label": "«Meine Sünden bringe ich heute in Erinnerung.»",
+         "ref": "GEN.41.9",
+         "role": "Eingeständnis"
+        },
+        {
+         "label": "Der Pharao gab ihn und den Oberbäcker in Gewahrsam",
+         "ref": "GEN.41.10",
+         "role": "Gewahrsam"
+        },
+        {
+         "label": "Beide hatten in derselben Nacht einen Traum",
+         "ref": "GEN.41.11",
+         "role": "Träume"
+        },
+        {
+         "label": "Ein junger Mann, ein Hebräer, ein Knecht des Befehlshabers der Leibwache, deutete sie ihnen",
+         "ref": "GEN.41.12",
+         "role": "Deutung"
+        },
+        {
+         "label": "Wie er es gedeutet hatte, so kam es: ihn selbst wieder eingesetzt, den anderen gehängt",
+         "ref": "GEN.41.13",
+         "role": "Eintreffen"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "refs": [
+           "GEN.40.1-GEN.40.23"
+          ],
+          "note": "Der Obermundschenk fasst Kapitel 40 zusammen; Josefs Bitte aus [[GEN.40.14]] erwähnt er nicht, und er nennt ihn nicht mit Namen."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

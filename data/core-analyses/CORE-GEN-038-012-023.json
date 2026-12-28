@@ -138,15 +138,15 @@
     "features": {
      "speakers": [
       {
-       "who": "Juda",
-       "to": "Tamar",
+       "who": "FIG-JUDA",
+       "to": "FIG-TAMAR",
        "refs": [
         "GEN.38.16-GEN.38.18"
        ]
       },
       {
-       "who": "Tamar",
-       "to": "Juda",
+       "who": "FIG-TAMAR",
+       "to": "FIG-JUDA",
        "refs": [
         "GEN.38.16-GEN.38.18"
        ]
@@ -191,15 +191,15 @@
     "features": {
      "speakers": [
       {
-       "who": "Hira, der Adullamiter",
+       "who": "FIG-HIRA",
        "to": "die Leute des Ortes",
        "refs": [
         "GEN.38.21"
        ]
       },
       {
-       "who": "Juda",
-       "to": "Hira, der Adullamiter",
+       "who": "FIG-JUDA",
+       "to": "FIG-HIRA",
        "refs": [
         "GEN.38.23"
        ]
@@ -258,8 +258,15 @@
   "Das Hin und Her um den Preis im Wortlaut (38,16–18) – in structure",
   "Dass der Freund Juda die Worte der Leute wiederholt (38,22) – Wiederholung von 38,21"
  ],
- "persons": [],
- "places": [],
+ "persons": [
+  "FIG-JUDA",
+  "FIG-HIRA",
+  "FIG-TAMAR",
+  "FIG-SOEHNE-JUDAS"
+ ],
+ "places": [
+  "FIG-ORT-ENAJIM"
+ ],
  "basis": [
   {
    "field": "text_de",
@@ -267,9 +274,239 @@
    "fingerprint": "eb6ed7ee82bb1891"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ablauf, Gespräch und Suche mit 38,12–23 verglichen; Pfand und Zicklein je dreimal gezählt. Tamar bleibt für Juda unerkannt, wie im Text.",
+  "changes_de": [
+   "gist (Züritüütsch): «sitzt … am Wäg» an das Hochdeutsche angeglichen («setzt sich … an Wäg»)."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [],
+    "places": [],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Schleier – Pfand – Suche",
+       "range": "GEN.38.12-GEN.38.23",
+       "elements": [
+        {
+         "label": "Judas Frau stirbt; er tröstet sich und geht mit seinem Freund Hira zu den Scherern seiner Schafe nach Timna hinauf",
+         "ref": "GEN.38.12",
+         "role": "Lage"
+        },
+        {
+         "label": "Man berichtet Tamar, dass ihr Schwiegervater nach Timna hinaufgeht",
+         "ref": "GEN.38.13",
+         "role": "Nachricht"
+        },
+        {
+         "label": "Tamar legt die Witwenkleider ab, verhüllt sich und setzt sich an den Eingang von Enajim; sie hat gesehen, dass sie Schela nicht zur Frau gegeben worden ist",
+         "ref": "GEN.38.14",
+         "role": "Tamars Schritt"
+        },
+        {
+         "label": "Juda hält sie für eine Prostituierte",
+         "ref": "GEN.38.15",
+         "role": "Verwechslung"
+        },
+        {
+         "label": "Juda und Tamar verhandeln",
+         "ref": "GEN.38.16-GEN.38.18",
+         "role": "Gespräch",
+         "child": "s2"
+        },
+        {
+         "label": "Tamar geht weg und zieht ihre Witwenkleider wieder an",
+         "ref": "GEN.38.19",
+         "role": "Rückkehr"
+        },
+        {
+         "label": "Judas Freund sucht die Frau",
+         "ref": "GEN.38.20-GEN.38.23",
+         "role": "Suche",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Pfand",
+          "refs": [
+           "GEN.38.17",
+           "GEN.38.18",
+           "GEN.38.20"
+          ],
+          "role": "dreimal: verlangt, bestimmt, nicht zurückgeholt"
+         },
+         {
+          "word": "Zicklein",
+          "refs": [
+           "GEN.38.17",
+           "GEN.38.20",
+           "GEN.38.23"
+          ],
+          "role": "dreimal: versprochen, geschickt, nicht angenommen"
+         },
+         {
+          "word": "Witwenkleider",
+          "refs": [
+           "GEN.38.14",
+           "GEN.38.19"
+          ],
+          "role": "zweimal: Tamar legt sie ab und zieht sie wieder an"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "GEN.38.14",
+          "note": "Was für ein Ort Enajim ist, ist unsicher; siehe Entscheid beim Vers."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "dialogue",
+       "subtype": "Juda ↔ Tamar",
+       "range": "GEN.38.16-GEN.38.18",
+       "elements": [
+        {
+         "label": "Juda: «Komm, lass mich doch zu dir kommen!» Er weiss nicht, dass sie seine Schwiegertochter ist",
+         "ref": "GEN.38.16",
+         "role": "Forderung"
+        },
+        {
+         "label": "Tamar: «Was gibst du mir, wenn du zu mir kommst?»",
+         "ref": "GEN.38.16",
+         "role": "Frage"
+        },
+        {
+         "label": "Juda: ein Zicklein aus der Herde",
+         "ref": "GEN.38.17",
+         "role": "Angebot"
+        },
+        {
+         "label": "Tamar: nur mit einem Pfand, bis er es schickt",
+         "ref": "GEN.38.17",
+         "role": "Bedingung"
+        },
+        {
+         "label": "Juda: «Was ist das Pfand, das ich dir geben soll?»",
+         "ref": "GEN.38.18",
+         "role": "Rückfrage"
+        },
+        {
+         "label": "Tamar: Siegel, Schnur und Stab → Juda gibt es ihr und geht zu ihr, und sie wird schwanger",
+         "ref": "GEN.38.18",
+         "role": "Pfand und Folge"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Juda",
+          "to": "Tamar",
+          "refs": [
+           "GEN.38.16-GEN.38.18"
+          ]
+         },
+         {
+          "who": "Tamar",
+          "to": "Juda",
+          "refs": [
+           "GEN.38.16-GEN.38.18"
+          ]
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "dialogue",
+       "subtype": "Freund – Leute – Juda",
+       "range": "GEN.38.20-GEN.38.23",
+       "elements": [
+        {
+         "label": "Juda schickt das Zicklein durch seinen Freund, um das Pfand zurückzuholen; dieser findet die Frau nicht",
+         "ref": "GEN.38.20",
+         "role": "Auftrag"
+        },
+        {
+         "label": "Freund: «Wo ist die Geweihte, die in Enajim am Weg sass?»",
+         "ref": "GEN.38.21",
+         "role": "Frage"
+        },
+        {
+         "label": "Leute des Ortes: «Hier war keine Geweihte.»",
+         "ref": "GEN.38.21",
+         "role": "Antwort"
+        },
+        {
+         "label": "Freund zu Juda: Er hat sie nicht gefunden",
+         "ref": "GEN.38.22",
+         "role": "Bericht"
+        },
+        {
+         "label": "Juda: «Sie soll es für sich behalten, sonst werden wir zum Gespött.»",
+         "ref": "GEN.38.23",
+         "role": "Schluss"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Hira, der Adullamiter",
+          "to": "die Leute des Ortes",
+          "refs": [
+           "GEN.38.21"
+          ]
+         },
+         {
+          "who": "Juda",
+          "to": "Hira, der Adullamiter",
+          "refs": [
+           "GEN.38.23"
+          ]
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "GEN.38.21",
+          "note": "«Geweihte» ist ein anderes Wort als «Prostituierte» in 38,15; was es genau meint, ist offen. Siehe Entscheid beim Vers."
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "GEN.38.21",
+          "note": "«ihres Ortes» oder «des Ortes» ist verschieden überliefert; siehe Entscheid beim Vers."
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

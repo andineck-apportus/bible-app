@@ -84,7 +84,7 @@
       ]
      },
      {
-      "label": "Er gibt den Becher dem Pharao in die Hand ↔ wie Josef es ihnen gedeutet hatte",
+      "label": "Er gibt den Becher dem Pharao in die Hand, wie Josef es gedeutet hat ↔ er wird gehängt, wie Josef es gedeutet hat",
       "ref": "GEN.40.21",
       "role": "Eintreffen",
       "links": [
@@ -121,7 +121,10 @@
   "Das Festmahl im Einzelnen (40,20) – trägt die Kernaussage nicht"
  ],
  "persons": [
-  "FIG-JOSEF"
+  "FIG-JOSEF",
+  "FIG-PHARAO-JOSEF",
+  "FIG-MUNDSCHENK",
+  "FIG-OBERBAECKER"
  ],
  "places": [],
  "basis": [
@@ -131,9 +134,114 @@
    "fingerprint": "0b7ccf983c51bb53"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Eintreffen beider Deutungen und das Vergessen mit 40,20–23 verglichen.",
+  "changes_de": [
+   "Struktur, Gegenüberstellung: Das zweite Paar war kein Gegensatz; jetzt trifft auf beiden Seiten ein, was Josef gedeutet hat (40,21–22)."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-JOSEF"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Geburtstag – zwei Urteile – Vergessen",
+       "range": "GEN.40.20-GEN.40.23",
+       "elements": [
+        {
+         "label": "Der Pharao gibt an seinem Geburtstag ein Festmahl für alle seine Knechte und erhebt das Haupt der beiden",
+         "ref": "GEN.40.20",
+         "role": "Dritter Tag"
+        },
+        {
+         "label": "Die beiden Hofbeamten",
+         "ref": "GEN.40.21-GEN.40.22",
+         "role": "Zwei Urteile",
+         "child": "s2"
+        },
+        {
+         "label": "Der Obermundschenk behält Josef nicht in Erinnerung, sondern vergisst ihn",
+         "ref": "GEN.40.23",
+         "role": "Vergessen"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "das Haupt erheben",
+          "refs": [
+           "GEN.40.13",
+           "GEN.40.19",
+           "GEN.40.20"
+          ],
+          "role": "dreimal, mit zwei Bedeutungen: beim Obermundschenk annehmen, beim Oberbäcker töten; 40,20 sagt es von beiden zugleich"
+         },
+         {
+          "word": "in Erinnerung behalten, erwähnen",
+          "refs": [
+           "GEN.40.14",
+           "GEN.40.23",
+           "GEN.41.9"
+          ],
+          "role": "Josefs Bitte, zweimal in 40,14; der Obermundschenk behält ihn nicht in Erinnerung; erst in 41,9 bringt er etwas in Erinnerung. Im Hebräischen dasselbe Verb"
+         }
+        ],
+        "open_end": [
+         {
+          "ref": "GEN.40.23",
+          "note": "Josef bleibt im Gefängnis; erst zwei volle Jahre später geht es weiter ([[GEN.41.1]])."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Obermundschenk ↔ Oberbäcker",
+       "range": "GEN.40.21-GEN.40.22",
+       "elements": [
+        {
+         "label": "Der Obermundschenk wird wieder in sein Amt eingesetzt ↔ den Oberbäcker lässt der Pharao hängen",
+         "ref": "GEN.40.21",
+         "role": "Urteil",
+         "links": [
+          "GEN.40.22"
+         ]
+        },
+        {
+         "label": "Er gibt den Becher dem Pharao in die Hand ↔ wie Josef es ihnen gedeutet hatte",
+         "ref": "GEN.40.21",
+         "role": "Eintreffen",
+         "links": [
+          "GEN.40.22"
+         ]
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

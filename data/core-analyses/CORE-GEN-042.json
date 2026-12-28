@@ -141,12 +141,9 @@
       "role": "Erkennen"
      },
      {
-      "label": "Josef denkt an seine Träume von ihnen ↔ sie sagen: «einer ist nicht mehr da»",
-      "ref": "GEN.42.9",
-      "role": "Der fehlende Bruder",
-      "links": [
-       "GEN.42.13"
-      ]
+      "label": "Josef steht vor ihnen ↔ sie sagen von ihm: «einer ist nicht mehr da»",
+      "ref": "GEN.42.13",
+      "role": "Der fehlende Bruder"
      },
      {
       "label": "Josef versteht, was sie reden ↔ sie wissen es nicht",
@@ -213,7 +210,11 @@
  "persons": [
   "FIG-JOSEF",
   "FIG-JAKOB",
-  "FIG-GOTT"
+  "FIG-GOTT",
+  "FIG-SOEHNE-JAKOBS",
+  "FIG-BENJAMIN",
+  "FIG-RUBEN",
+  "FIG-SIMEON-SOHN-JAKOBS"
  ],
  "places": [
   "FIG-ORT-AEGYPTEN",
@@ -226,20 +227,192 @@
   },
   {
    "record": "CORE-GEN-042-006-017",
-   "fingerprint": "846fa3ef38acefc2"
+   "fingerprint": "6fc8a1ad925aa89a"
   },
   {
    "record": "CORE-GEN-042-018-026",
-   "fingerprint": "709404c730859a4e"
+   "fingerprint": "aac30b4d4b06580d"
   },
   {
    "record": "CORE-GEN-042-027-038",
    "fingerprint": "82dd8cfded661a63"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle vier Abschnitte sind enthalten; die Gegenüberstellung dessen, was Josef und was die Brüder wissen, am Text geprüft.",
+  "changes_de": [
+   "Struktur, Gegenüberstellung: Josefs Träume und der fehlende Bruder gehörten nicht zusammen; jetzt steht Josef vor ihnen, während sie von ihm sagen, er sei nicht mehr da (42,13).",
+   "gist (Züritüütsch): Komma vor «go»."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-JOSEF",
+     "FIG-JAKOB",
+     "FIG-GOTT"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Reise – Verhör – Simeon – Heimkehr",
+       "range": "GEN.42.1-GEN.42.38",
+       "elements": [
+        {
+         "label": "Jakob schickt zehn Söhne nach Ägypten, um Getreide zu kaufen",
+         "ref": "GEN.42.1-GEN.42.5",
+         "role": "Abschnitt: Reise"
+        },
+        {
+         "label": "Josef erkennt seine Brüder, stellt sich fremd und nennt sie Kundschafter",
+         "ref": "GEN.42.6-GEN.42.17",
+         "role": "Abschnitt: Verhör"
+        },
+        {
+         "label": "Josef behält Simeon und lässt die anderen mit Getreide gehen",
+         "ref": "GEN.42.18-GEN.42.26",
+         "role": "Abschnitt: Simeon"
+        },
+        {
+         "label": "Die Brüder finden ihr Silber; Jakob gibt Benjamin nicht mit",
+         "ref": "GEN.42.27-GEN.42.38",
+         "role": "Abschnitt: Heimkehr"
+        },
+        {
+         "label": "Querstruktur: was Josef weiss und was die Brüder wissen",
+         "ref": "GEN.42.7-GEN.42.28",
+         "role": "Vergleich",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "erkennen, sich fremd stellen",
+          "refs": [
+           "GEN.42.7",
+           "GEN.42.8",
+           "GEN.37.32",
+           "GEN.37.33"
+          ],
+          "role": "viermal in 42,7–8, im Hebräischen mit denselben Stammlauten: Josef erkennt, stellt sich fremd, erkennt; die Brüder erkennen nicht. Dasselbe Verb steht beim Gewand Josefs"
+         },
+         {
+          "word": "Kundschafter, auskundschaften",
+          "refs": [
+           "GEN.42.9",
+           "GEN.42.11",
+           "GEN.42.14",
+           "GEN.42.16",
+           "GEN.42.30",
+           "GEN.42.31",
+           "GEN.42.34"
+          ],
+          "role": "siebenmal: Josefs Vorwurf, die Antwort der Brüder und ihr Bericht vor Jakob"
+         },
+         {
+          "word": "ehrlich",
+          "refs": [
+           "GEN.42.11",
+           "GEN.42.19",
+           "GEN.42.31",
+           "GEN.42.33",
+           "GEN.42.34"
+          ],
+          "role": "fünfmal: So nennen sich die Brüder, und daran prüft sie Josef"
+         },
+         {
+          "word": "nicht mehr da",
+          "refs": [
+           "GEN.42.13",
+           "GEN.42.32",
+           "GEN.42.36"
+          ],
+          "role": "viermal, zweimal davon in 42,36: zuerst von Josef, am Schluss auch von Simeon"
+         },
+         {
+          "word": "Silber",
+          "refs": [
+           "GEN.42.25",
+           "GEN.42.27",
+           "GEN.42.28",
+           "GEN.42.35"
+          ],
+          "role": "fünfmal, zweimal davon in 42,35: von Josef zurückgelegt, von den Brüdern mit Angst gefunden"
+         },
+         {
+          "word": "ein Unglück zustossen",
+          "refs": [
+           "GEN.42.4",
+           "GEN.42.38",
+           "GEN.44.29"
+          ],
+          "role": "Jakobs Sorge um Benjamin steht am Anfang und am Schluss des Kapitels"
+         }
+        ],
+        "open_end": [
+         {
+          "ref": "GEN.42.38",
+          "note": "Simeon bleibt gefangen, und Jakob lässt Benjamin nicht gehen."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Josef ↔ die Brüder",
+       "range": "GEN.42.7-GEN.42.28",
+       "elements": [
+        {
+         "label": "Josef erkennt seine Brüder ↔ sie erkennen ihn nicht",
+         "ref": "GEN.42.8",
+         "role": "Erkennen"
+        },
+        {
+         "label": "Josef denkt an seine Träume von ihnen ↔ sie sagen: «einer ist nicht mehr da»",
+         "ref": "GEN.42.9",
+         "role": "Der fehlende Bruder",
+         "links": [
+          "GEN.42.13"
+         ]
+        },
+        {
+         "label": "Josef versteht, was sie reden ↔ sie wissen es nicht",
+         "ref": "GEN.42.23",
+         "role": "Verstehen"
+        },
+        {
+         "label": "Josef lässt das Silber zurücklegen ↔ sie fragen: «Was hat Gott uns da getan?»",
+         "ref": "GEN.42.25",
+         "role": "Silber",
+         "links": [
+          "GEN.42.28"
+         ]
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
