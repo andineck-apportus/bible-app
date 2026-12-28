@@ -41,7 +41,7 @@
       "child": "s2"
      },
      {
-      "label": "Man legt einen Kuchen aus Feigen auf das Geschwür; Hiskija bleibt am Leben",
+      "label": "Jesaja lässt einen Kuchen aus Feigen holen; sie legen ihn auf das Geschwür, und Hiskija bleibt am Leben",
       "ref": "2KI.20.7",
       "role": "Heilung"
      },
@@ -73,7 +73,7 @@
      "pattern_break": [
       {
        "ref": "2KI.20.4-2KI.20.6",
-       "note": "Auf die Ankündigung, dass Hiskija sterben wird, folgt nach seinem Gebet die Zusage, dass er lebt."
+       "note": "Auf die Ankündigung, dass Hiskija sterben wird, folgt nach seinem Gebet die Zusage, dass JHWH ihn heilt."
       }
      ],
      "leitwort": [
@@ -153,6 +153,12 @@
       {
        "kind": "Zusage",
        "ref": "2KI.20.5-2KI.20.6"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "2KI.20.6",
+       "note": "Jerusalem ist hier nicht genannt; «diese Stadt» ist nach [[2KI.18.2]] und [[2KI.19.31-2KI.19.32]] Jerusalem."
       }
      ]
     },
@@ -255,6 +261,8 @@
  ],
  "omitted_de": [
   "Der mittlere Hof, aus dem Jesaja noch nicht hinausgegangen ist (20,4) – Nebenangabe; in der Struktur und in der Zusammenfassung",
+  "Der Kuchen aus Feigen (20,7) – in der Struktur und in der Zusammenfassung",
+  "Die Zusage, Hiskija und die Stadt aus der Hand des Königs von Assyrien zu retten (20,6) – in der Struktur und in der Zusammenfassung",
   "Worum es bei den «Stufen des Ahas» geht (20,11) – offen, in der Struktur vermerkt"
  ],
  "persons": [
@@ -262,7 +270,9 @@
   "FIG-HISKIJA",
   "FIG-JESAJA"
  ],
- "places": [],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
  "basis": [
   {
    "field": "text_de",
@@ -270,9 +280,243 @@
    "fingerprint": "554a873b679e8361"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Krankheit, Gebet, Zusage, Heilung und Zeichen am Text 20,1–11 geprüft; die Frage in 20,9 und die offene Bezeichnung der Stufen folgen den Entscheiden beim Vers.",
+  "changes_de": [
+   "Weggelassenes: Kuchen aus Feigen und Rettung der Stadt ergänzt",
+   "Struktur 20,7: Jesaja lässt den Kuchen holen",
+   "Vermerk zu 20,4–6: Zugesagt ist, dass JHWH heilt",
+   "Ort Jerusalem ergänzt und vermerkt, woraus er erschlossen ist",
+   "Zusammenfassung: Zusagen mit «wird»; Hiskijas Bitte vollständig; genannt, wofür das Zeichen steht"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "omitted_de": [
+     "Der mittlere Hof, aus dem Jesaja noch nicht hinausgegangen ist (20,4) – Nebenangabe; in der Struktur und in der Zusammenfassung",
+     "Worum es bei den «Stufen des Ahas» geht (20,11) – offen, in der Struktur vermerkt"
+    ],
+    "places": [],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Ankündigung des Todes – Gebet – Zusage – Heilung – Zeichen",
+       "range": "2KI.20.1-2KI.20.11",
+       "elements": [
+        {
+         "label": "Hiskija wird todkrank; Jesaja sagt als Wort JHWHs: Du wirst sterben und nicht am Leben bleiben",
+         "ref": "2KI.20.1",
+         "role": "Ankündigung"
+        },
+        {
+         "label": "Hiskija dreht sein Gesicht zur Wand, bittet JHWH, daran zu denken, wie er gelebt hat, und weint heftig",
+         "ref": "2KI.20.2-2KI.20.3",
+         "role": "Gebet",
+         "links": [
+          "2KI.18.3"
+         ]
+        },
+        {
+         "label": "Noch bevor Jesaja aus dem mittleren Hof hinausgegangen ist, schickt ihn JHWH mit einer Zusage zurück",
+         "ref": "2KI.20.4-2KI.20.6",
+         "role": "Zusage",
+         "child": "s2"
+        },
+        {
+         "label": "Man legt einen Kuchen aus Feigen auf das Geschwür; Hiskija bleibt am Leben",
+         "ref": "2KI.20.7",
+         "role": "Heilung"
+        },
+        {
+         "label": "Hiskija fragt nach dem Zeichen; der Schatten geht zehn Stufen rückwärts",
+         "ref": "2KI.20.8-2KI.20.11",
+         "role": "Zeichen",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "JHWH (durch Jesaja)",
+          "to": "FIG-HISKIJA",
+          "ref": "2KI.20.1"
+         },
+         {
+          "who": "FIG-HISKIJA",
+          "to": "FIG-GOTT",
+          "ref": "2KI.20.3"
+         },
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-JESAJA",
+          "ref": "2KI.20.5-2KI.20.6"
+         }
+        ],
+        "pattern_break": [
+         {
+          "ref": "2KI.20.4-2KI.20.6",
+          "note": "Auf die Ankündigung, dass Hiskija sterben wird, folgt nach seinem Gebet die Zusage, dass er lebt."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "am Leben bleiben",
+          "refs": [
+           "2KI.20.1",
+           "2KI.20.7"
+          ],
+          "role": "zuerst in der Ankündigung verneint, dann erzählt"
+         }
+        ],
+        "chronology": [
+         {
+          "ref": "2KI.20.6",
+          "note": "Die Rettung aus der Hand des Königs von Assyrien steht hier noch bevor; erzählt hat sie der Text schon in [[2KI.19.35-2KI.19.36]]."
+         }
+        ],
+        "numbers": [
+         {
+          "ref": "2KI.20.6",
+          "note": "Fünfzehn Jahre; Hiskija regiert neunundzwanzig Jahre ([[2KI.18.2]]), und Sanherib kommt im vierzehnten ([[2KI.18.13]])."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "ISA.38.1-ISA.38.22"
+          ],
+          "note": "Dieselbe Erzählung im Buch Jesaja, dort mit einem Lied Hiskijas."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "was JHWH zusagt",
+       "range": "2KI.20.5-2KI.20.6",
+       "elements": [
+        {
+         "label": "Ich habe dein Gebet gehört, ich habe deine Tränen gesehen",
+         "ref": "2KI.20.5",
+         "role": "Erhörung",
+         "links": [
+          "2KI.19.20"
+         ]
+        },
+        {
+         "label": "Ich heile dich; am dritten Tag wirst du in das Haus JHWHs hinaufgehen",
+         "ref": "2KI.20.5",
+         "role": "Zusage"
+        },
+        {
+         "label": "Ich füge deinen Tagen fünfzehn Jahre hinzu",
+         "ref": "2KI.20.6",
+         "role": "Zusage"
+        },
+        {
+         "label": "Aus der Hand des Königs von Assyrien werde ich dich und diese Stadt retten",
+         "ref": "2KI.20.6",
+         "role": "Zusage"
+        },
+        {
+         "label": "Ich werde diese Stadt beschützen, um meinetwillen und um meines Knechtes David willen",
+         "ref": "2KI.20.6",
+         "role": "Zusage",
+         "links": [
+          "2KI.19.34"
+         ]
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "kind": "Zusage",
+          "ref": "2KI.20.5-2KI.20.6"
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "dialogue",
+       "subtype": "Frage – Gegenfrage – Wahl – Zeichen",
+       "range": "2KI.20.8-2KI.20.11",
+       "elements": [
+        {
+         "label": "Hiskija: Was ist das Zeichen, dass JHWH mich heilen wird?",
+         "ref": "2KI.20.8",
+         "role": "Frage"
+        },
+        {
+         "label": "Jesaja: Geht der Schatten zehn Stufen vorwärts, oder geht er zehn Stufen zurück?",
+         "ref": "2KI.20.9",
+         "role": "Gegenfrage"
+        },
+        {
+         "label": "Hiskija: Vorwärts ist leicht; der Schatten soll zehn Stufen rückwärts gehen",
+         "ref": "2KI.20.10",
+         "role": "Wahl"
+        },
+        {
+         "label": "Jesaja ruft zu JHWH, und der Schatten geht auf den Stufen des Ahas zehn Stufen rückwärts",
+         "ref": "2KI.20.11",
+         "role": "Zeichen"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-HISKIJA",
+          "to": "FIG-JESAJA",
+          "ref": "2KI.20.8"
+         },
+         {
+          "who": "FIG-JESAJA",
+          "to": "FIG-HISKIJA",
+          "ref": "2KI.20.9"
+         },
+         {
+          "who": "FIG-HISKIJA",
+          "to": "FIG-JESAJA",
+          "ref": "2KI.20.10"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "2KI.20.9",
+          "note": "Der erste Teil des Satzes kann auch eine Aussage sein: «Der Schatten ist zehn Stufen vorwärts gegangen»; siehe Entscheid beim Vers."
+         },
+         {
+          "ref": "2KI.20.11",
+          "note": "Wohl eine Treppe, an der man den Stand der Sonne ablesen konnte; der Text erklärt es nicht."
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

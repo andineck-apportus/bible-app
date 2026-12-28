@@ -7,7 +7,7 @@
  "reference": "2KI.19.1-2KI.19.7",
  "target": "TU-2KI-019-001-007",
  "core_de": "König Hiskija von Juda hört die Worte des Rabschake, des Gesandten des Königs von Assyrien, zerreisst seine Kleider und bittet den Propheten Jesaja um ein Gebet für den Rest; Jesaja antwortet mit einem Wort JHWHs: Hiskija soll sich nicht fürchten, der König von Assyrien wird in sein Land zurückkehren und dort durch das Schwert fallen.",
- "gist_de": "König Hiskija von Juda zerreisst seine Kleider und bittet den Propheten Jesaja um ein Gebet für den Rest; JHWH lässt ihm sagen, er solle sich nicht fürchten: Der König von Assyrien werde in sein Land zurückkehren und dort durch das Schwert fallen.",
+ "gist_de": "König Hiskija von Juda zerreisst seine Kleider und bittet den Propheten Jesaja um ein Gebet für den Rest; JHWH lässt ihm durch Jesaja sagen, er solle sich nicht fürchten: Der König von Assyrien werde in sein Land zurückkehren und dort durch das Schwert fallen.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -110,7 +110,7 @@
       {
        "kind": "Vermutung",
        "ref": "2KI.19.4",
-       "note": "«Vielleicht»: Hiskija setzt nicht voraus, dass JHWH eingreift."
+       "note": "«Vielleicht hört JHWH …»: eine Hoffnung Hiskijas, keine Zusage."
       }
      ]
     },
@@ -129,7 +129,7 @@
       "role": "Zuspruch"
      },
      {
-      "label": "JHWH legt einen Geist in den König von Assyrien",
+      "label": "JHWH wird einen Geist in den König von Assyrien legen",
       "ref": "2KI.19.7",
       "role": "Ankündigung"
      },
@@ -222,9 +222,187 @@
    "fingerprint": "737027bc31413f46"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Trauer, Botschaft an Jesaja und Antwort am Text 19,1–7 geprüft, dazu die Verweise auf 18,37 und 19,16.31.36–37; Handelnde, Sprecher und «vielleicht» stimmen.",
+  "changes_de": [
+   "Kurzsatz: Wer wem etwas sagen lässt, ist jetzt eindeutig («durch Jesaja»)",
+   "Struktur 19,7: Der Geist, den JHWH in den König von Assyrien legt, steht als Ankündigung («wird … legen»)",
+   "Struktur 19,4: «Vielleicht» als Hoffnung vermerkt, nicht als Aussage über Hiskijas Erwartung"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "König Hiskija von Juda zerreisst seine Kleider und bittet den Propheten Jesaja um ein Gebet für den Rest; JHWH lässt ihm sagen, er solle sich nicht fürchten: Der König von Assyrien werde in sein Land zurückkehren und dort durch das Schwert fallen.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Trauer – Botschaft – Antwort",
+       "range": "2KI.19.1-2KI.19.7",
+       "elements": [
+        {
+         "label": "Hiskija hört die Worte, zerreisst seine Kleider, hüllt sich in Sacktuch und geht in das Haus JHWHs",
+         "ref": "2KI.19.1",
+         "role": "Trauer",
+         "links": [
+          "2KI.18.37"
+         ]
+        },
+        {
+         "label": "Er schickt Eljakim, den Palastvorsteher, Schebna, den Schreiber, und die Ältesten der Priester zu Jesaja",
+         "ref": "2KI.19.2",
+         "role": "Boten"
+        },
+        {
+         "label": "Hiskijas Botschaft an Jesaja",
+         "ref": "2KI.19.3-2KI.19.4",
+         "role": "Bitte",
+         "child": "s2"
+        },
+        {
+         "label": "Jesajas Antwort: ein Wort JHWHs für Hiskija",
+         "ref": "2KI.19.5-2KI.19.7",
+         "role": "Antwort",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Hiskija (durch Boten)",
+          "to": "Jesaja",
+          "ref": "2KI.19.3-2KI.19.4"
+         },
+         {
+          "who": "JHWH (durch Jesaja)",
+          "to": "Hiskija",
+          "ref": "2KI.19.6-2KI.19.7"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "ISA.37.1-ISA.37.7"
+          ],
+          "note": "Dieselbe Erzählung steht im Buch Jesaja."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "argument",
+       "subtype": "Not → Hoffnung → Bitte",
+       "range": "2KI.19.3-2KI.19.4",
+       "elements": [
+        {
+         "label": "Dieser Tag ist ein Tag der Not, der Strafe und der Schande",
+         "ref": "2KI.19.3",
+         "role": "Not"
+        },
+        {
+         "label": "Bild: Die Kinder sind bis an den Muttermund gekommen, und zum Gebären fehlt die Kraft",
+         "ref": "2KI.19.3",
+         "role": "Bild"
+        },
+        {
+         "label": "Vielleicht hört JHWH die Worte des Rabschake, den der König von Assyrien geschickt hat, um den lebendigen Gott zu verhöhnen, und bestraft ihn dafür",
+         "ref": "2KI.19.4",
+         "role": "Hoffnung",
+         "links": [
+          "2KI.19.16"
+         ]
+        },
+        {
+         "label": "Sprich ein Gebet für den Rest, der noch da ist",
+         "ref": "2KI.19.4",
+         "role": "Bitte",
+         "links": [
+          "2KI.19.31"
+         ]
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "kind": "Vermutung",
+          "ref": "2KI.19.4",
+          "note": "«Vielleicht»: Hiskija setzt nicht voraus, dass JHWH eingreift."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "series",
+       "subtype": "Zuspruch und Ankündigungen",
+       "range": "2KI.19.6-2KI.19.7",
+       "elements": [
+        {
+         "label": "Fürchte dich nicht vor den Worten, mit denen die Diener des Königs von Assyrien JHWH gelästert haben",
+         "ref": "2KI.19.6",
+         "role": "Zuspruch"
+        },
+        {
+         "label": "JHWH legt einen Geist in den König von Assyrien",
+         "ref": "2KI.19.7",
+         "role": "Ankündigung"
+        },
+        {
+         "label": "Er wird eine Nachricht hören und in sein Land zurückkehren",
+         "ref": "2KI.19.7",
+         "role": "Ankündigung",
+         "links": [
+          "2KI.19.36"
+         ]
+        },
+        {
+         "label": "JHWH wird ihn in seinem Land durch das Schwert fallen lassen",
+         "ref": "2KI.19.7",
+         "role": "Ankündigung",
+         "links": [
+          "2KI.19.37"
+         ]
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "kind": "Ankündigung",
+          "ref": "2KI.19.7",
+          "note": "Rückkehr und Tod Sanheribs erzählt [[2KI.19.36-2KI.19.37]]."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "2KI.19.7",
+          "note": "Was für ein Geist und was für eine Nachricht gemeint sind, sagt der Text nicht."
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

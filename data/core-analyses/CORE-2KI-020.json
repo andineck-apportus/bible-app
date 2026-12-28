@@ -62,6 +62,12 @@
        "ref": "2KI.20.12",
        "note": "Die Boten kommen «zu jener Zeit», nachdem Hiskija krank gewesen ist."
       }
+     ],
+     "interpretation": [
+      {
+       "ref": "2KI.20.6",
+       "note": "Jerusalem ist hier nicht genannt; «diese Stadt» ist nach [[2KI.18.2]] und [[2KI.19.31-2KI.19.32]] Jerusalem."
+      }
      ]
     },
     "visual": "scenes",
@@ -179,15 +185,17 @@
   "FIG-MERODACH-BALADAN",
   "FIG-MANASSE"
  ],
- "places": [],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
  "basis": [
   {
    "record": "CORE-2KI-020-001-011",
-   "fingerprint": "4558da6c406340b8"
+   "fingerprint": "32367620e4c53c49"
   },
   {
    "record": "CORE-2KI-020-012-021",
-   "fingerprint": "b46e550dca6172f9"
+   "fingerprint": "0f672ef7b0309ed2"
   }
  ],
  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
@@ -196,11 +204,135 @@
   "first_asserted_at": "2026-12-29",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kapitel gegen Text und beide Abschnitte geprüft; Leitwort «verlässlich» (20,3.19) am hebräischen Wort geprüft.",
+  "changes_de": [
+   "Zusammenfassung: «einige von Hiskijas Söhnen»; Züritüütsch: Der angekündigte Tod steht in der Zukunft",
+   "Ort Jerusalem ergänzt und vermerkt, woraus er erschlossen ist"
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-29",
    "change_de": "Überarbeitet",
    "previous": {
+    "places": [],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Krankheit – Boten aus Babylon",
+       "range": "2KI.20.1-2KI.20.21",
+       "elements": [
+        {
+         "label": "Krankheit, Gebet, Heilung und Zeichen",
+         "ref": "2KI.20.1-2KI.20.11",
+         "role": "Krankheit",
+         "child": "s2"
+        },
+        {
+         "label": "Boten aus Babylon, Schätze, Ankündigung und Tod Hiskijas",
+         "ref": "2KI.20.12-2KI.20.21",
+         "role": "Babylon",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "refs": [
+           "ISA.38.1-ISA.39.8"
+          ],
+          "note": "Beide Erzählungen stehen auch im Buch Jesaja."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "verlässlich",
+          "refs": [
+           "2KI.20.3",
+           "2KI.20.19"
+          ],
+          "role": "zuerst in Hiskijas Gebet, dann in seiner Antwort an Jesaja («Verlässlichkeit»)"
+         }
+        ],
+        "chronology": [
+         {
+          "ref": "2KI.20.12",
+          "note": "Die Boten kommen «zu jener Zeit», nachdem Hiskija krank gewesen ist."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "Gebet → Zusage → Zeichen",
+       "range": "2KI.20.1-2KI.20.11",
+       "elements": [
+        {
+         "label": "Jesaja: Du wirst sterben; Hiskija betet und weint",
+         "ref": "2KI.20.1-2KI.20.3",
+         "role": "Gebet"
+        },
+        {
+         "label": "JHWH hat das Gebet gehört: Heilung, fünfzehn Jahre, Rettung und Schutz der Stadt vor dem König von Assyrien",
+         "ref": "2KI.20.4-2KI.20.7",
+         "role": "Zusage"
+        },
+        {
+         "label": "Der Schatten geht auf den Stufen des Ahas zehn Stufen rückwärts",
+         "ref": "2KI.20.8-2KI.20.11",
+         "role": "Zeichen"
+        }
+       ],
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "sequence",
+       "subtype": "Zeigen – Ankündigung – Antwort",
+       "range": "2KI.20.12-2KI.20.21",
+       "elements": [
+        {
+         "label": "Hiskija zeigt den Boten alles, was in seinem Haus ist",
+         "ref": "2KI.20.12-2KI.20.15",
+         "role": "Zeigen"
+        },
+        {
+         "label": "Alles wird nach Babylon weggetragen werden; einige der Söhne werden Hofbeamte in Babylon sein",
+         "ref": "2KI.20.16-2KI.20.18",
+         "role": "Ankündigung",
+         "links": [
+          "2KI.24.13"
+         ]
+        },
+        {
+         "label": "Hiskija nennt das Wort JHWHs gut; er stirbt, und Manasse wird König",
+         "ref": "2KI.20.19-2KI.20.21",
+         "role": "Antwort und Tod"
+        }
+       ],
+       "features": {
+        "open_end": [
+         {
+          "ref": "2KI.20.17",
+          "note": "Wann das geschieht, sagt Jesaja nicht; erzählt wird es in [[2KI.24.10-2KI.24.16]]."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      }
+     ]
+    },
     "persons": [
      "FIG-GOTT",
      "FIG-HISKIJA",
