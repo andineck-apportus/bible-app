@@ -230,6 +230,7 @@ ABGLEICH = [
     (re.compile(r"\b([Ss]) (hebräisch|griechisch|aramäisch)e (?=[A-ZÄÖÜ])"), r"\1 \2 ", "2 Adjektiv", "s hebräisch Wort"),
     (re.compile(r"\b([Ee])ntgäge choo\b"), r"\1ntgägechoo", "2 Richtungswörter", "entgägechoo"),
     (re.compile(r"\b([Ss]|[Aa]m|[Ii]m|[Zz]um|[Bb]im|[Vv]om|[Ee]s|[Dd]äm|[Dd]as) Fescht\b"), r"\1 Fäscht", "3 Wortschatz", "s Fäscht (Fest), fescht (fest)"),
+    (re.compile(r"\bFescht(?=mahl|ässe|tag|tääg|täg|ziit|versammlig|opfer|chleid)"), "Fäscht", "3 Wortschatz", "Fäschtmahl, Fäschttag (Fest), fescht (fest)"),
     (re.compile(r"\b([Gg])ang ich\b"), r"\1aan ich", "2 Verb", "gaan ich"),
     (re.compile(r"\b([Ii])ch gang\b"), r"\1ch gaa", "2 Verb", "ich gaa"),
     (re.compile(r"\b([Ii])n ere (?=(?:[a-zäöü]+ )?[A-ZÄÖÜ])"), r"\1 ere ", "2 Artikel", "i ere"),

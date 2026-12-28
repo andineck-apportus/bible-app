@@ -233,7 +233,7 @@ steht, nicht wie oft. Aus den Texten wird nichts übernommen. Muttersprachlich g
 | dreissig | `driissg` | langes i, wie `drii` |
 | nicht mehr | `nüme` | häufiger als `nümme` |
 | denken, deuten, deutlich | `dänke`, `düüte`, `düütlich` | mit d, so schon neun von zehn Stellen im Bestand |
-| Fest | `s Fäscht`, `Wuchefäscht` | mit ä; `fescht` ist nur das Eigenschaftswort (fest, hart) |
+| Fest | `s Fäscht`, `Wuchefäscht`, `Fäschtmahl`, `Fäschttag` | mit ä, auch in Zusammensetzungen; `fescht` ist nur das Eigenschaftswort (fest, hart) |
 | fehlen | `es fehlt`, `verfehlt` | mit h wie im Hochdeutschen; `gfalle` und `fallt` gehören zu «fallen» |
 | tragen | `er treit`, `treit` (getragen) | nicht `träit`; ebenso `ertreit` |
 | Schwieger- | `Schwiegervatter`, `Schwiegermueter`, `Schwiegersohn` | mit ie, die Grundwörter wie sonst (`Vatter`, `Mueter`) |

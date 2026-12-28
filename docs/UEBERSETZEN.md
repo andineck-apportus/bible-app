@@ -102,7 +102,7 @@ Die Urtexte haben keine Anführungszeichen; sie sind eine Entscheidung der Über
 4. Keine eigenen Zeichen bekommt:
    - was jemand in seiner Rede nur ankündigt und dann selbst sagt: «Amen, ich sage euch: …», «Sag uns: …»;
    - die Botschaft nach der Botenformel: «So spricht JHWH: …», «So sagt dein Knecht Jakob: …». Sie gehört zur Rede des Boten;
-   - ein Text, der als Ganzes Rede ist: Brief, Prophetenbuch, Psalm, Lied. Zeichen stehen dort nur, wo der Text jemand anderen reden lässt («Der Tor sagt in seinem Herzen: …»);
+   - ein Text, der als Ganzes Rede ist: Brief, Prophetenbuch, Psalm, Lied, Verzeichnis, Vertrag. Zeichen stehen dort nur, wo der Text jemand anderen reden lässt («Der Tor sagt in seinem Herzen: …»);
    - was der Erzähler selbst, ohne Redeeinleitung, an Gott oder an die Leser richtet ([[NEH.4.4]]–[[NEH.4.5]], [[NEH.5.19]]): Es gehört zur Erzählung;
    - was nur dem Inhalt nach wiedergegeben ist: mit «dass», im Konjunktiv oder an die Hörer angepasst;
    - Anklänge und Schriftworte ohne Einleitung sowie Fragen und Einwände eines gedachten Gegenübers in den Briefen, ausser der Text legt sie jemandem in den Mund.
