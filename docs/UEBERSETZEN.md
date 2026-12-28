@@ -88,6 +88,7 @@ Sie fassen zusammen, wie die zwölf ersten Bücher übersetzt sind. Abweichen da
 - Leitwörter eines Buchs bekommen möglichst überall dieselbe Wiedergabe.
 - Zeitform und Satzart bleiben. Erzählt wird im Deutschen im Präteritum; die Mundart erzählt im Perfekt. Das erzählende Präsens des Griechischen bleibt in beiden Sprachen Präsens.
 - Was der Text offenlässt, bleibt offen. Ergänzt wird nur, was die Sprache verlangt; Ergänzungen bleiben ohne Zuordnung.
+- Fehlt im Grundtext erkennbar ein Name oder eine Zahl, bleibt die Lücke sichtbar: Im Lesetext steht «…», der Entscheid sagt, was fehlt und was andere Textzeugen haben ([[1SA.13.1]], [[NEH.12.17]]). Nie einen Namen oder eine Zahl aus Vermutung einsetzen.
 
 **Schreibung**
 - Schweizer Rechtschreibung (ss). Anführungszeichen nach «Wörtliche Rede». Zahlen im Bibeltext als Wörter. Anrede Gottes klein («du»).
