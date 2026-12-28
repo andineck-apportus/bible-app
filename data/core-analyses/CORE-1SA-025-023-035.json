@@ -39,7 +39,7 @@
       "child": "s4"
      },
      {
-      "label": "David nimmt aus Abigajils Hand, was sie gebracht hat, und sagt: «Geh in Frieden in dein Haus hinauf!»; er hat auf ihre Stimme gehört",
+      "label": "David nimmt aus Abigajils Hand, was sie gebracht hat, und sagt: «Geh in Frieden in dein Haus hinauf!»; er sagt, dass er auf ihre Stimme gehört und auf sie Rücksicht genommen hat",
       "ref": "1SA.25.35",
       "role": "Friede"
      }
@@ -73,7 +73,7 @@
         "1SA.25.31",
         "1SA.25.33"
        ],
-       "role": "zweimal bei Abigajil, dann in Davids Antwort"
+       "role": "zweimal bei Abigajil (in 25,31 ohne das Wort «Hand»), dann in Davids Antwort"
       }
      ],
      "crossref": [
@@ -289,7 +289,7 @@
   }
  ],
  "omitted_de": [
-  "Dass Abigajil die jungen Männer nicht gesehen hat (25,25), ihr Wunsch über Davids Feinde (25,26) und der Mensch, der sich erhoben hat (25,29), stehen nur in der Struktur"
+  "Dass Abigajil die jungen Männer nicht gesehen hat (25,25), ihr Wunsch über Davids Feinde (25,26), ihre Begründung, dass David die Kriege JHWHs führt (25,28), und der Mensch, der sich erhoben hat (25,29), stehen nur in der Struktur"
  ],
  "persons": [
   "FIG-ABIGAJIL",
@@ -309,15 +309,271 @@
   "first_asserted_at": "2026-12-29",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Abigajils Rede und Davids Antwort an 25,23–35 geprüft: Zusagen stehen als Worte Abigajils da, die Bedingungen sind vollständig. Verweise auf [[1SA.2.35]], [[1SA.13.14]], [[1SA.26.10]] und [[2SA.7.11]] nachgelesen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Leitwort «mit eigener Hand helfen»: In 25,31 steht es ohne das Wort «Hand»",
+   "Struktur: David sagt, dass er auf Abigajils Stimme gehört und auf sie Rücksicht genommen hat (25,35)",
+   "Weggelassenes: ihre Begründung mit den Kriegen JHWHs (25,28) vermerkt"
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-29",
    "change_de": "Überarbeitet",
    "previous": {
-    "core_de": "Abigajil fällt David zu Füssen und bittet ihn, ihr Vergehen zu vergeben. Sie sagt, dass JHWH ihn davon abgehalten hat, in Blutschuld zu geraten, und dass JHWH ihm ein beständiges Haus bauen und ihn zum Fürsten über Israel bestimmen wird. David preist JHWH, der sie ihm entgegengeschickt hat, nimmt an, was sie gebracht hat, und sagt: «Geh in Frieden in dein Haus hinauf!»",
     "omitted_de": [
      "Dass Abigajil die jungen Männer nicht gesehen hat (25,25), und Davids Satz, was sonst geschehen wäre (25,34), stehen in der Struktur; der zweite auch in der Zusammenfassung"
-    ]
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Verneigung – Abigajils Rede – Davids Antwort – Friede",
+       "range": "1SA.25.23-1SA.25.35",
+       "elements": [
+        {
+         "label": "Abigajil sieht David, beeilt sich, steigt vom Esel herab und verneigt sich vor ihm zur Erde",
+         "ref": "1SA.25.23",
+         "role": "Verneigung"
+        },
+        {
+         "label": "Abigajil fällt David zu Füssen und redet",
+         "ref": "1SA.25.24-1SA.25.31",
+         "role": "Abigajils Rede",
+         "child": "s2"
+        },
+        {
+         "label": "David antwortet Abigajil",
+         "ref": "1SA.25.32-1SA.25.34",
+         "role": "Davids Antwort",
+         "child": "s4"
+        },
+        {
+         "label": "David nimmt aus Abigajils Hand, was sie gebracht hat, und sagt: «Geh in Frieden in dein Haus hinauf!»; er hat auf ihre Stimme gehört",
+         "ref": "1SA.25.35",
+         "role": "Friede"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-ABIGAJIL",
+          "to": "FIG-DAVID",
+          "ref": "1SA.25.24-1SA.25.31"
+         },
+         {
+          "who": "FIG-DAVID",
+          "to": "FIG-ABIGAJIL",
+          "ref": "1SA.25.32-1SA.25.35"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "in Blutschuld geraten",
+          "refs": [
+           "1SA.25.26",
+           "1SA.25.33"
+          ],
+          "role": "zuerst sagt Abigajil, dass JHWH David davon abgehalten hat, dann sagt David, dass Abigajil es getan hat"
+         },
+         {
+          "word": "mit eigener Hand helfen",
+          "refs": [
+           "1SA.25.26",
+           "1SA.25.31",
+           "1SA.25.33"
+          ],
+          "role": "zweimal bei Abigajil, dann in Davids Antwort"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "1SA.24.12",
+           "1SA.26.10"
+          ],
+          "kind": "Vergleich",
+          "note": "Auch bei Saul überlässt David das Urteil JHWH."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "argument",
+       "subtype": "Schuld – Nabal – JHWH – Geschenk – Zusage – Bitte",
+       "range": "1SA.25.24-1SA.25.31",
+       "elements": [
+        {
+         "label": "Abigajil sagt, dass auf ihr selbst die Schuld liegt, und bittet David, auf ihre Worte zu hören",
+         "ref": "1SA.25.24",
+         "role": "Schuld"
+        },
+        {
+         "label": "David soll nicht auf Nabal achten, denn wie sein Name, so ist er: Dummkopf; Abigajil hat die jungen Männer nicht gesehen, die David geschickt hat",
+         "ref": "1SA.25.25",
+         "role": "Nabal"
+        },
+        {
+         "label": "JHWH ist es, der David davon abgehalten hat, in Blutschuld zu geraten und sich mit eigener Hand zu helfen; wie Nabal sollen Davids Feinde werden und alle, die Böses gegen ihn suchen",
+         "ref": "1SA.25.26",
+         "role": "JHWH hält David ab"
+        },
+        {
+         "label": "Das Segensgeschenk soll den jungen Männern gegeben werden, die hinter David herziehen",
+         "ref": "1SA.25.27",
+         "role": "Geschenk"
+        },
+        {
+         "label": "David soll ihr Vergehen vergeben; denn JHWH wird ihm ein beständiges Haus bauen, denn David führt die Kriege JHWHs; Böses wird an ihm nicht gefunden, sein Leben lang",
+         "ref": "1SA.25.28",
+         "role": "Bitte und Zusage"
+        },
+        {
+         "label": "Ein Mensch hat sich erhoben, um David zu verfolgen und ihm nach dem Leben zu trachten",
+         "ref": "1SA.25.29",
+         "role": "Davids Leben",
+         "child": "s3"
+        },
+        {
+         "label": "Wenn JHWH David all das Gute tut und ihn zum Fürsten über Israel bestimmt, wird es ihm nicht zur Last auf dem Herzen werden, dass er ohne Grund Blut vergossen und sich selbst geholfen hätte",
+         "ref": "1SA.25.30-1SA.25.31",
+         "role": "Kein Hindernis"
+        },
+        {
+         "label": "Wenn JHWH David Gutes tut, soll er an Abigajil denken",
+         "ref": "1SA.25.31",
+         "role": "Letzte Bitte"
+        }
+       ],
+       "features": {
+        "wordplay": [
+         {
+          "ref": "1SA.25.25",
+          "word": "Nabal",
+          "note": "Der Name klingt wie das hebräische Wort für «Dummkopf»; Abigajil spielt damit."
+         }
+        ],
+        "stance": [
+         {
+          "ref": "1SA.25.26-1SA.25.31",
+          "who": "FIG-ABIGAJIL",
+          "note": "Was JHWH getan hat und tun wird, sagt Abigajil; ein Wort JHWHs steht in diesem Abschnitt nicht."
+         }
+        ],
+        "modality": [
+         {
+          "refs": [
+           "1SA.25.28-1SA.25.31"
+          ],
+          "kind": "Ankündigung einer Figur"
+         },
+         {
+          "refs": [
+           "1SA.25.24",
+           "1SA.25.28",
+           "1SA.25.31"
+          ],
+          "kind": "Bitte"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "1SA.25.29",
+          "note": "Wer der Mensch ist, der sich erhoben hat, sagt Abigajil nicht; gemeint ist wohl Saul (Entscheid beim Vers)."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "1SA.2.35"
+          ],
+          "kind": "gleiche Wendung",
+          "note": "Dort verspricht JHWH einem Priester ein beständiges Haus."
+         },
+         {
+          "refs": [
+           "1SA.13.14"
+          ],
+          "kind": "Rückbezug",
+          "note": "Dort sagt Samuel, dass JHWH einen anderen zum Fürsten über sein Volk bestimmt hat."
+         },
+         {
+          "refs": [
+           "2SA.7.11"
+          ],
+          "kind": "Vorausblick",
+          "note": "Dort sagt JHWH, dass er David ein Haus machen wird."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "contrast",
+       "subtype": "Eingebunden ↔ fortgeschleudert",
+       "range": "1SA.25.29",
+       "elements": [
+        {
+         "label": "Es wird eingebunden sein ins Bündel der Lebenden bei JHWH, seinem Gott",
+         "ref": "1SA.25.29",
+         "role": "Davids Leben"
+        },
+        {
+         "label": "JHWH schleudert es fort aus der Mulde der Schleuder",
+         "ref": "1SA.25.29",
+         "role": "Das Leben der Feinde Davids"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      },
+      {
+       "id": "s4",
+       "pattern": "series",
+       "subtype": "Lob – Segen – was sonst geschehen wäre",
+       "range": "1SA.25.32-1SA.25.34",
+       "elements": [
+        {
+         "label": "Gepriesen sei JHWH, der Gott Israels, der Abigajil geschickt hat",
+         "ref": "1SA.25.32",
+         "role": "Lob"
+        },
+        {
+         "label": "Gesegnet seien ihre Einsicht und sie selbst; denn sie hat David davon abgehalten, in Blutschuld zu geraten und sich mit eigener Hand zu helfen",
+         "ref": "1SA.25.33",
+         "role": "Segen"
+        },
+        {
+         "label": "Wenn Abigajil sich nicht beeilt hätte und David entgegengekommen wäre, dann wäre Nabal bis zum Morgenlicht nichts übrig geblieben, was männlich ist",
+         "ref": "1SA.25.34",
+         "role": "Was sonst geschehen wäre"
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "ref": "1SA.25.34",
+          "kind": "nicht eingetretene Bedingung",
+          "note": "David schwört dabei bei JHWH, der ihn davon abgehalten hat, Abigajil Böses zu tun."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    },
+    "core_de": "Abigajil fällt David zu Füssen und bittet ihn, ihr Vergehen zu vergeben. Sie sagt, dass JHWH ihn davon abgehalten hat, in Blutschuld zu geraten, und dass JHWH ihm ein beständiges Haus bauen und ihn zum Fürsten über Israel bestimmen wird. David preist JHWH, der sie ihm entgegengeschickt hat, nimmt an, was sie gebracht hat, und sagt: «Geh in Frieden in dein Haus hinauf!»"
    }
   }
  ]
