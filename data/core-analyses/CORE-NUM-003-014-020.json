@@ -1,0 +1,137 @@
+{
+ "id": "CORE-NUM-003-014-020",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.3.14-NUM.3.20",
+ "target": "TU-NUM-003-014-020",
+ "core_de": "Mose mustert auf Befehl JHWHs alle männlichen Nachkommen Levis, die einen Monat alt oder älter sind; sie gliedern sich nach Levis Söhnen Gerschon, Kehat und Merari und deren Sippen.",
+ "gist_de": "Mose mustert die Nachkommen Levis nach den Sippen von Gerschon, Kehat und Merari.",
+ "mode": "genealogy",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftrag – Ausführung – Stammbaum",
+    "range": "NUM.3.14-NUM.3.20",
+    "elements": [
+     {
+      "label": "alle männlichen Nachkommen Levis ab einem Monat mustern",
+      "ref": "NUM.3.14-NUM.3.15",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Mose tut es auf Befehl JHWHs",
+      "ref": "NUM.3.16",
+      "role": "Ausführung"
+     },
+     {
+      "label": "Gerschon, Kehat, Merari",
+      "ref": "NUM.3.17-NUM.3.20",
+      "role": "Söhne Levis",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "NUM.3.15"
+       ]
+      }
+     ],
+     "numbers": [
+      {
+       "ref": "NUM.3.15",
+       "note": "Gezählt wird ab einem Monat; in [[NUM.1.3]] ab zwanzig Jahren, in [[NUM.4.3]] von dreissig bis zu fünfzig Jahren."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "tree",
+    "subtype": "Levis Söhne und ihre Söhne, nach denen die Sippen heissen",
+    "range": "NUM.3.17-NUM.3.20",
+    "elements": [
+     {
+      "label": "Libni, Schimi",
+      "ref": "NUM.3.18",
+      "role": "Gerschon"
+     },
+     {
+      "label": "Amram, Jizhar, Hebron, Usiël",
+      "ref": "NUM.3.19",
+      "role": "Kehat"
+     },
+     {
+      "label": "Machli, Muschi",
+      "ref": "NUM.3.20",
+      "role": "Merari"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.3.14-NUM.3.16",
+   "text_de": "JHWH befiehlt Mose, alle männlichen Nachkommen Levis zu mustern, die einen Monat alt oder älter sind, und Mose tut es.",
+   "reason_de": "Auftrag und Ausführung (Kriterien 1 und 3); das Alter unterscheidet diese Musterung von der in Kapitel 1.",
+   "keywords": [
+    "die einen Monat alt oder älter sind",
+    "Mose musterte sie auf Befehl JHWHs"
+   ],
+   "mode": "narrative"
+  },
+  {
+   "reference": "NUM.3.17-NUM.3.20",
+   "text_de": "Levis Söhne sind Gerschon, Kehat und Merari; nach ihren Söhnen heissen die Sippen der Leviten.",
+   "reason_de": "Der Stammbaum gibt die Gliederung für [[NUM.3.21-NUM.3.39]] und [[NUM.4]] vor (Kriterium 1); er zählt als ein Moment mit allen Gliedern.",
+   "keywords": [
+    "Gerschon, Kehat und Merari",
+    "die Sippen der Leviten"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Keine Glieder weggelassen"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.3.14-NUM.3.20",
+   "fingerprint": "ced10845e984ea38"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Auftrag, Ausführung (3,16) und Stammbaum mit drei Söhnen und acht Enkeln Levis vollständig. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": []
+ }
+}

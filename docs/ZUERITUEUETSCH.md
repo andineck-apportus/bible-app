@@ -59,8 +59,9 @@ welche Form gilt.
    Wortinnern nach Hochdeutsch (`Sunne`, `Himmel`, `alli`), nie am Wortanfang.
 10. **Partizip:** kein `gg-` oder `gch-` für die Vorsilbe ge-: `gange`, `gää`, `gässe`, `kauft`, `bracht`, `treit`
     (nicht «ggange», «ggää», «ggässe», «gchauft», «praacht»). Verben, die in der Mundart mit ch anfangen, behalten es
-    nach g-: `gchrüüziget`, `umgchehrt`, `gchochet`, `aagchündet`; einzige Ausnahme ist `kauft`/`verkauft`
-    (Merkblatt-Beispiel, allgemein üblich).
+    nach g-: `gchrüüziget`, `umgchehrt`, `gchochet`, `aagchündet`; einzige Ausnahme ist `kauft`
+    (Merkblatt-Beispiel, allgemein üblich). `verchauft` behält sein ch wie `verchaufe`, weil keine Vorsilbe ge-
+    dazukommt (so der ganze Bestand; festgehalten 2026-12-27, muttersprachlich nicht geprüft).
 11. **Wortgrenzen und Apostroph:** Wörter getrennt schreiben, auch Einbuchstabenwörter: `s Wort`, `d Frau`, `i de
     Wält`, `hät s gseh`, `z Jerusalem`. Kein Apostroph (`s Huus`, nicht «'s Huus»). Zusammen nur, was nicht mehr zu
     trennen ist: `gömmer`, `wämmer`, `hämmer`, `simmer`; sonst getrennt: `sind s`, `soll s`, `isch s` (nicht «sinds»).
@@ -73,6 +74,9 @@ welche Form gilt.
 **Artikel:** `de Maa`, `d Frau`, `s Chind`; Dativ `em Maa`, `de Frau`, `em Chind`; Plural `d Manne`, Dativ `de
 Manne`. Unbestimmt `en Maa`, `e Frau`, `es Chind`; Dativ `eme Maa`, `ere Frau`, `eme Chind`. Zusammengezogen: `vom`,
 `im`, `am`, `ufem`, `bim`, `zum`, `zur`; `amene`, `imene`, `vomene`, `zumene`.
+Nach `mit`, `uf`, `us`, `bi` bleibt der unbestimmte Artikel getrennt (`mit eme Maa`, `uf eme Bärg`), vor weiblichen
+Nomen immer (`vo ere Frau`, `i ere Stadt`; so überwiegend im Bestand, festgehalten 2026-12-28 aus 3. Mose, muttersprachlich
+nicht geprüft).
 
 **Adjektiv:** nach bestimmtem Artikel schwach (`de guet Maa`, `di schön Frau`, `s lieb Chind`, Dativ `em guete
 Maa`), nach unbestimmtem stark (`en guete Maa`, `e gueti Frau`, `es chliises Chind`). Steigerung `schöner`,
@@ -118,6 +122,8 @@ Ordnungszahl `erscht`, `zweit`, `dritt`. Nach Zahl Einzahl bei Massen: `zwei Gla
   `laa` (laat, lönd, glaa), `säge` (seit, säged, gseit), `gseh` (gseht, gsehnd, gseh), `wärde` (wird, wärded, worde),
   `chöne` (cha, chönd), `wele` (wott, wänd), `müese` (mues, müend), `söle` (söll, söled), `dörfe` (darf, dörfed),
   `wüsse` (weiss, wüssed, gwüsst).
+- `trete`, `uftrete`, `füretrete`: Grundform und Gegenwart mit `e` (`si treted uuf`, `si lönd Züüge la uftrete`), nur das
+  Mittelwort mit `ä` (`er isch ufträtte`). Nach `la` und `z` steht die Grundform.
 - **Zukunft** meist im Präsens mit Zeitangabe (`er chunnt bald`, `dänn gsehnd er`); `wärde` + Infinitiv nur für
   Vermutung oder wo der Urtext das Künftige betont und es sonst unklar bliebe.
 - **Passiv** sparsam; die Mundart zieht das Aktiv vor (`me hät en …`). Beim göttlichen Passiv des Urtexts (Gott als

@@ -1,11 +1,11 @@
 # Status und nächste Schritte · 2026-12-28
 
 **Seit 2026-12-26 ist «Lesefluss» die App** ([LESEFLUSS.md](LESEFLUSS.md)); eigene Bilder und frühere App sind [archiviert](../archive/bilder-2026-12/README.md).
-Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 54 Bücher; fachliche und muttersprachliche Prüfung; ob englische
+Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 51 Bücher; fachliche und muttersprachliche Prüfung; ob englische
 Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu Bildern und zu `app/bible/` beschreiben den früheren Stand.
 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
-Übersetzt sind 4978 von 31 102 Versen in Hochdeutsch und Züritüütsch: zwölf ganze Bücher (4204 Verse, 235 Abschnitte) und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
+Übersetzt sind 8128 von 31 102 Versen in Hochdeutsch und Züritüütsch: fünfzehn ganze Bücher (7354 Verse, 621 Abschnitte; neu 3. Mose, v1.25, und 4. Mose, v1.26, und Apostelgeschichte, v1.27) und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
 
 **Bereit:** Urtext und Grammatik für alle 66 Bücher (v1.16); Lesarten für alle 66 Bücher (v1.17, v1.18); Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
 
@@ -17,7 +17,7 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 
 **Welche Verse im Lesetext stehen, ist geregelt (v1.19):** [VERSBESTAND.md](VERSBESTAND.md), `PROC-UEBERSETZUNG@1.5`. Der Validator prüft es für das Neue Testament. Noch zu tun, bevor die betroffenen Bücher übersetzt werden:
 - **Römerbrief:** Für Röm 16,25–27 fehlen die Wörter des Urtexts, weil der SBLGNT die Verse nicht hat. Sie sind aus einer freien Ausgabe mit Quellenangabe anzulegen, damit die Wortzuordnung möglich ist. Der Hinweis in der App ist vorbereitet.
-- **Apostelgeschichte:** Wortlaut von 8,37; 15,34; 24,7; 28,29 in `app/lesefluss/welt/zusatzverse.txt` ergänzen (der App-Bau verlangt es).
+- **Apostelgeschichte:** erledigt (v1.27); der Wortlaut der vier Verse steht in `app/lesefluss/welt/zusatzverse.txt`.
 - **Josua und Nehemia:** Die Hinweise der App sind für das Neue Testament formuliert. Für Jos 21,36–37 und Neh 7,68 braucht es eine eigene Beschriftung; für Jos 21,36–37 bricht der App-Bau sonst ab.
 
 **Weiter übersetzen ist geregelt (v1.20):** [UEBERSETZEN.md](UEBERSETZEN.md). `python3 scripts/auftrag.py stand` zeigt, was übersetzt ist, was reserviert ist und was als Nächstes kommt. Die offenen 54 Bücher ergeben 25 Aufträge zu höchstens 20 000 Wörtern. Die ersten zwei sind die Apostelgeschichte und die erste Hälfte von Genesis.
@@ -26,6 +26,22 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 - **1. Mose 28–50** und danach die Buchebene; erst dann zeigt die App das Buch. Das Leitwort «Das ist die Geschichte von» (Kernanalyse zu Kapitel 25) nennt nur die Stellen bis 25,19 und ist mit den Kapiteln 36 und 37 zu ergänzen.
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
 - **Menschen und Orte:** In `data/figures/` fehlen unter anderem Eva, Set, Rebekka, Esau, Laban, Ismael, Abimelech, die Arche, Babel, Sichem, Haran, Sodom, Gerar, Beer-Seba und Mamre.
+
+**3. Mose ist ganz übersetzt (v1.25)** und steht in der App: Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+- **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
+- **Fachlich zu klären,** im Entscheid beim Vers vermerkt: die Tiernamen in Kapitel 11, die Hautkrankheiten in 13–14, «Moloch» ([[LEV.18.21]]), ab welchem Sabbat gezählt wird ([[LEV.23.11]]), das Nachholen der Sabbate ([[LEV.26.34]]) und weitere Stellen.
+- **Eine Wiedergabe festlegen** für פָּדָה: 3. Mose hat «loskaufen», 2. und 4. Mose sehen «auslösen» vor.
+- **Mundart:** In [[GEN.22.14]] steht «Berg» statt «Bärg»; ist das angeglichen, kann `scripts/mundart.py` die Form prüfen.
+
+**4. Mose ist übersetzt (v1.26):** Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+- **Vertiefung** (Hintergrund zu den Kapiteln, Deutungen, Weiterdenken) als eigener Auftrag.
+- **Menschen und Orte:** In `data/figures/` fehlen unter anderem Eleasar, Itamar, die Leviten, Mirjam, Hobab, Eldad, Medad, Sihon, Og, die Töchter Zelofhads und das Zelt der Begegnung. In `scripts/lesefluss_welt.py` fehlt 4. Mose noch in `AT_NAMEN`; darum zeigt die App bei seinen Versen keine Menschen an.
+
+**Die Apostelgeschichte ist übersetzt (v1.27)** und steht in der App: Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+- **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
+- **Fachlich zu klären,** im Entscheid beim Vers vermerkt: unter anderem [[ACT.1.4]], [[ACT.2.33]], [[ACT.3.20]], [[ACT.4.25]], [[ACT.7.46]], [[ACT.10.36]], [[ACT.12.25]], [[ACT.13.33]], [[ACT.20.28]], [[ACT.26.28]], [[ACT.27.17]] und die Frage, ob die Ämter und Titel (Prokonsul, oberste Beamte, Oberst, Statthalter) so verständlich sind.
+- **Menschen und Orte:** In `data/figures/` fehlen unter anderem Stephanus, Barnabas, Silas, Hananias (drei Personen), Saphira, Gamaliel, Tabita, Lydia, Lysias, Felix, Festus, Agrippa und Berenike, dazu Damaskus, Cäsarea, Antiochien (zwei Orte), Zypern, Malta und Rom.
+- **Mundart im Bestand:** Zwölf Stellen in anderen Büchern haben noch «träte» oder «ufträte» in der Gegenwart, und «Reihe» steht neben «Reie»; vor dem Angleichen die Regel für «Reihe / Reie» festlegen.
 
 **Danach Englisch, amerikanisch und britisch (vorgemerkt, 2026-12-27):** offene Entscheide, Regeln, Werkzeuge und App in [ENGLISCH.md](ENGLISCH.md).
 

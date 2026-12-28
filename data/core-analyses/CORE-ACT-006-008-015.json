@@ -1,0 +1,193 @@
+{
+ "id": "CORE-ACT-006-008-015",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.6.8-ACT.6.15",
+ "target": "TU-ACT-006-008-015",
+ "core_de": "Stephanus tut Wunder und redet mit Weisheit und Geist, denen seine Gegner nicht widerstehen können; da stiften sie Männer an, bringen ihn vor den Hohen Rat und lassen falsche Zeugen auftreten; alle im Rat sehen, dass sein Gesicht wie das Gesicht eines Engels ist.",
+ "gist_de": "Die Gegner des Stephanus können der Weisheit und dem Geist, mit dem er redet, nicht widerstehen; sie führen ihn vor den Hohen Rat, wo falsche Zeugen gegen ihn auftreten.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Wirken – Streit – Anstiftung – Anklage – Gesicht",
+    "range": "ACT.6.8-ACT.6.15",
+    "elements": [
+     {
+      "label": "Stephanus, voll Gnade und Kraft, tut Wunder und grosse Zeichen im Volk",
+      "ref": "ACT.6.8",
+      "role": "Wirken"
+     },
+     {
+      "label": "Einige von der sogenannten Synagoge der Freigelassenen und der Leute aus Kyrene und Alexandria und einige aus Kilikien und der Provinz Asia streiten mit ihm und können der Weisheit und dem Geist nicht widerstehen",
+      "ref": "ACT.6.9-ACT.6.10",
+      "role": "Streit"
+     },
+     {
+      "label": "Sie stiften Männer an: «Wir haben ihn lästerliche Worte gegen Mose und Gott reden hören»",
+      "ref": "ACT.6.11",
+      "role": "Anstiftung"
+     },
+     {
+      "label": "Sie hetzen das Volk, die Ältesten und die Schriftgelehrten auf, packen ihn und führen ihn vor den Hohen Rat",
+      "ref": "ACT.6.12",
+      "role": "Verhaftung"
+     },
+     {
+      "label": "Falsche Zeugen",
+      "ref": "ACT.6.13-ACT.6.14",
+      "role": "Anklage",
+      "child": "s2"
+     },
+     {
+      "label": "Alle im Hohen Rat blicken ihn fest an und sehen, dass sein Gesicht wie das Gesicht eines Engels ist",
+      "ref": "ACT.6.15",
+      "role": "Schlussbild"
+     }
+    ],
+    "features": {
+     "stance": [
+      {
+       "ref": "ACT.6.11",
+       "kind": "angestiftet"
+      },
+      {
+       "ref": "ACT.6.13-ACT.6.14",
+       "kind": "falsches Zeugnis"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "LUK.21.15",
+       "kind": "Zusage",
+       "note": "Weisheit, der die Gegner nicht widerstehen können"
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "ACT.6.15",
+       "note": "Was Stephanus antwortet, folgt in [[ACT.7]]."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Vorwurf ← «Denn»",
+    "range": "ACT.6.13-ACT.6.14",
+    "elements": [
+     {
+      "label": "Dieser Mensch hört nicht auf, Worte gegen den heiligen Ort und das Gesetz zu reden",
+      "ref": "ACT.6.13",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Denn wir haben ihn sagen hören: Dieser Jesus, der Nazoräer, wird diesen Ort niederreissen und die Bräuche ändern, die Mose uns überliefert hat",
+      "ref": "ACT.6.14",
+      "role": "Begründung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "falsche Zeugen",
+       "to": "Hoher Rat",
+       "ref": "ACT.6.13-ACT.6.14",
+       "note": "Der Erzähler nennt sie falsche Zeugen; was Stephanus gesagt hat, gibt er hier nicht selbst wieder."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "MRK.14.58",
+       "kind": "Parallele",
+       "note": "ähnliche Aussage der Zeugen gegen Jesus"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.6.8-ACT.6.10",
+   "text_de": "Stephanus tut Wunder und grosse Zeichen; die mit ihm streiten, können der Weisheit und dem Geist nicht widerstehen.",
+   "reason_de": "Ausgangslage und Grund der Anklage (Kriterien 1 und 2).",
+   "keywords": [
+    "voll Gnade und Kraft",
+    "tat Wunder und grosse Zeichen im Volk",
+    "konnten der Weisheit und dem Geist nicht widerstehen"
+   ]
+  },
+  {
+   "reference": "ACT.6.11-ACT.6.14",
+   "text_de": "Angestiftete Männer und falsche Zeugen sagen, er rede gegen Mose und Gott, gegen den heiligen Ort und das Gesetz; er wird vor den Hohen Rat geführt.",
+   "reason_de": "Anklage, als falsches Zeugnis gekennzeichnet (Kriterien 1 und 3).",
+   "keywords": [
+    "lästerliche Worte gegen Mose und Gott",
+    "führten ihn vor den Hohen Rat",
+    "falsche Zeugen",
+    "gegen den heiligen Ort und das Gesetz"
+   ]
+  },
+  {
+   "reference": "ACT.6.15",
+   "text_de": "Alle im Hohen Rat sehen, dass sein Gesicht wie das Gesicht eines Engels ist.",
+   "reason_de": "Schlussbild vor der Rede (Kriterien 2 und 4).",
+   "keywords": [
+    "wie das Gesicht eines Engels"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob es eine Synagoge ist oder mehrere und ob die Leute aus Kilikien und der Provinz Asia dazugehören, lässt der Satz offen – nahe am Wortlaut geblieben",
+  "Was an der Anklage der Zeugen auf Worte Jesu zurückgeht ([[MRK.14.58]], [[JHN.2.19]]), sagt der Text hier nicht – nicht ergänzt"
+ ],
+ "persons": [
+  "FIG-GRUPPE-VOLK",
+  "FIG-GRUPPE-HOHER-RAT",
+  "FIG-JESUS",
+  "FIG-MOSE"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.6.8-ACT.6.15",
+   "fingerprint": "3b366679df672162"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Wirken, Streit, Anstiftung, Vorführung, Anklage und Schlussbild sind vollständig; die Anklage ist durchgehend als Aussage falscher Zeugen gekennzeichnet.",
+  "changes_de": [
+   "Kernaussage: «darum» → «da», weil [[ACT.6.11]] die Folge nur zeitlich angibt.",
+   "Kurzsatz (beide Sprachen): «Gegner» → «Die Gegner des Stephanus»; in Züritüütsch zudem der Satzbau, weil «wo de Stephanus damit redt» kaum verständlich war.",
+   "Zusammenfassung (beide Sprachen): «und er habe gesagt» → «denn sie hätten ihn sagen hören», weil [[ACT.6.14]] den Vorwurf begründet und die Zeugen sich auf ihr Hören berufen; in Züritüütsch «wird» → «wärd», weil es ihre Aussage ist.",
+   "Titel in Züritüütsch: «aaklagt» → «aagchlagt», nach der Regel zum Partizip.",
+   "Kernaussage und Struktur zu [[ACT.6.15]]: «sehen sein Gesicht wie das eines Engels» → «sehen, dass sein Gesicht wie das Gesicht eines Engels ist», nach dem Wortlaut."
+  ]
+ }
+}

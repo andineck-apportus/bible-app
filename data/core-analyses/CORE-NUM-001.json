@@ -1,0 +1,174 @@
+{
+ "id": "CORE-NUM-001",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "NUM.1.1-NUM.1.54",
+ "target": "SUM-CH-NUM-001",
+ "children": [
+  "CORE-NUM-001-001-016",
+  "CORE-NUM-001-017-046",
+  "CORE-NUM-001-047-054"
+ ],
+ "core_de": "JHWH lässt in der Wüste Sinai alle Männer Israels mustern, die ins Heer ziehen, 603 550 aus zwölf Stämmen; die Leviten werden nicht mitgezählt, Mose soll sie mit der Wohnung des Zeugnisses beauftragen.",
+ "gist_de": "Mose und Aaron mustern die zwölf Stämme, 603 550 Männer; die Leviten werden nicht mitgezählt, sie sollen für die Wohnung sorgen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftrag – Musterung – Ausnahme",
+    "range": "NUM.1.1-NUM.1.54",
+    "elements": [
+     {
+      "label": "Alle mustern, die ins Heer ziehen; zwölf Männer helfen",
+      "ref": "NUM.1.1-NUM.1.16",
+      "role": "Auftrag"
+     },
+     {
+      "label": "zwölf Stämme, 603 550 Gemusterte",
+      "ref": "NUM.1.17-NUM.1.46",
+      "role": "Musterung"
+     },
+     {
+      "label": "Leviten: nicht gemustert, mit der Wohnung beauftragt",
+      "ref": "NUM.1.47-NUM.1.54",
+      "role": "Ausnahme",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "NUM.1.2-NUM.1.15",
+        "NUM.1.49-NUM.1.53"
+       ]
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "NUM.1.1",
+        "NUM.1.16-NUM.1.48",
+        "NUM.1.54"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "NUM.26.1-NUM.26.65"
+       ],
+       "kind": "Parallele im Buch",
+       "note": "Eine zweite Musterung steht in [[NUM.26]]."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "zwölf Stämme ↔ Levi",
+    "range": "NUM.1.44-NUM.1.53",
+    "elements": [
+     {
+      "label": "gemustert, ziehen ins Heer, lagern beim Banner",
+      "ref": "NUM.1.44-NUM.1.52",
+      "role": "Zwölf Stämme"
+     },
+     {
+      "label": "nicht gemustert, tragen die Wohnung, lagern rings um sie",
+      "ref": "NUM.1.47-NUM.1.53",
+      "role": "Leviten"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.1.1-NUM.1.16",
+   "text_de": "JHWH befiehlt Mose, mit Aaron alle männlichen Personen zu mustern, die zwanzig Jahre alt oder älter sind und ins Heer ziehen; aus jedem Stamm soll ihnen ein Mann beistehen.",
+   "reason_de": "Anfang des Bogens und Auftrag, an dem das Kapitel hängt (Kriterien 1 und 3).",
+   "keywords": [
+    "Nehmt die Gesamtzahl",
+    "aus jedem Stamm"
+   ],
+   "mode": "instruction"
+  },
+  {
+   "reference": "NUM.1.17-NUM.1.46",
+   "text_de": "Mose und Aaron mustern die zwölf Stämme, wie JHWH es befohlen hat; zusammen sind es 603 550.",
+   "reason_de": "Hauptteil des Kapitels, zwölffache Reihe mit Summe (Kriterien 1 und 2).",
+   "keywords": [
+    "Wie JHWH es Mose befohlen hatte",
+    "sechshundertdreitausendfünfhundertfünfzig"
+   ],
+   "mode": "list"
+  },
+  {
+   "reference": "NUM.1.47-NUM.1.54",
+   "text_de": "Die Leviten werden nicht gemustert; Mose soll sie mit der Wohnung des Zeugnisses beauftragen, und sie sollen rings um sie lagern, damit kein Zorn über die Gemeinschaft kommt.",
+   "reason_de": "Ausnahme und Gegenstück zur Musterung (Kriterium 2); bereitet [[NUM.3]] und [[NUM.4]] vor.",
+   "keywords": [
+    "Nur den Stamm Levi",
+    "beauftrage die Leviten mit der Wohnung des Zeugnisses"
+   ],
+   "mode": "instruction"
+  }
+ ],
+ "omitted_de": [
+  "Die zwölf Namen (1,5–15) und die zwölf Einzelzahlen (1,20–43) – in den Abschnitten [[NUM.1.1-NUM.1.16]] und [[NUM.1.17-NUM.1.46]]",
+  "Die Grenze für Unbefugte (1,51) – im Abschnitt [[NUM.1.47-NUM.1.54]]"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-AARON",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE"
+ ],
+ "basis": [
+  {
+   "record": "CORE-NUM-001-001-016",
+   "fingerprint": "f8ee830509e4537f"
+  },
+  {
+   "record": "CORE-NUM-001-017-046",
+   "fingerprint": "7ecf1af1c95ff947"
+  },
+  {
+   "record": "CORE-NUM-001-047-054",
+   "fingerprint": "64807e771d66a934"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Die drei Abschnitte tragen die Kernaussage, die Zusammenfassung nennt die Kernaussage jedes Abschnitts. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "core_de, Moment 3: Die Beauftragung der Leviten ist in 1,50 befohlen, nicht erzählt; jetzt als Auftrag formuliert.",
+   "speakers: 1,1 und 1,48 gehören zum Erzähler; ergänzt."
+  ]
+ }
+}

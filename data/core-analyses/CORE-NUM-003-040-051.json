@@ -1,0 +1,165 @@
+{
+ "id": "CORE-NUM-003-040-051",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.3.40-NUM.3.51",
+ "target": "TU-NUM-003-040-051",
+ "core_de": "Die Leviten treten für JHWH an die Stelle der männlichen Erstgeborenen Israels; für die 273 Erstgeborenen, die über die Zahl der Leviten hinausgehen, nimmt Mose je fünf Schekel Lösegeld und gibt es Aaron und seinen Söhnen.",
+ "gist_de": "Die Leviten treten an die Stelle der Erstgeborenen Israels; für die 273 überzähligen nimmt Mose Lösegeld.",
+ "mode": "instruction",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Musterung – Tausch – Lösegeld",
+    "range": "NUM.3.40-NUM.3.51",
+    "elements": [
+     {
+      "label": "Erstgeborene mustern, die Leviten an ihrer Stelle nehmen",
+      "ref": "NUM.3.40-NUM.3.41",
+      "role": "Auftrag"
+     },
+     {
+      "label": "22 273 männliche Erstgeborene ab einem Monat",
+      "ref": "NUM.3.42-NUM.3.43",
+      "role": "Musterung"
+     },
+     {
+      "label": "Leviten für Erstgeborene, Vieh der Leviten für Vieh der Israeliten",
+      "ref": "NUM.3.44-NUM.3.45",
+      "role": "Tausch"
+     },
+     {
+      "label": "für 273 überzählige Erstgeborene",
+      "ref": "NUM.3.46-NUM.3.48",
+      "role": "Lösegeld",
+      "child": "s2"
+     },
+     {
+      "label": "Mose gibt 1365 Schekel Aaron und seinen Söhnen",
+      "ref": "NUM.3.49-NUM.3.51",
+      "role": "Ausführung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "NUM.3.40-NUM.3.41",
+        "NUM.3.45-NUM.3.48"
+       ]
+      }
+     ],
+     "numbers": [
+      {
+       "ref": "NUM.3.46",
+       "note": "22 273 Erstgeborene ([[NUM.3.43]]) und 22 000 Leviten ([[NUM.3.39]]): Der Unterschied ist 273."
+      },
+      {
+       "ref": "NUM.3.50",
+       "note": "273 mal 5 Schekel ergibt 1365 Schekel."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Rechnung des Lösegelds",
+    "range": "NUM.3.46-NUM.3.48",
+    "elements": [
+     {
+      "label": "273 Erstgeborene mehr als Leviten",
+      "ref": "NUM.3.46",
+      "role": "überzählig"
+     },
+     {
+      "label": "je 5 Schekel nach dem Schekel des Heiligtums, 1 Schekel zu 20 Gera",
+      "ref": "NUM.3.47",
+      "role": "Preis"
+     },
+     {
+      "label": "Aaron und seine Söhne",
+      "ref": "NUM.3.48",
+      "role": "Empfänger"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.3.40-NUM.3.43",
+   "text_de": "Mose mustert auf Befehl JHWHs alle männlichen Erstgeborenen der Israeliten, die einen Monat alt oder älter sind: 22 273.",
+   "reason_de": "Anfang des Bogens (Kriterium 3); die Zahl trägt die folgende Rechnung.",
+   "keywords": [
+    "alle männlichen Erstgeborenen",
+    "zweiundzwanzigtausendzweihundertdreiundsiebzig"
+   ],
+   "mode": "narrative"
+  },
+  {
+   "reference": "NUM.3.44-NUM.3.48",
+   "text_de": "Die Leviten sollen anstelle der Erstgeborenen JHWH gehören; für die 273 überzähligen soll Mose je fünf Schekel Lösegeld nehmen und das Geld Aaron und seinen Söhnen geben.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1), mit der Selbstaussage «ich bin JHWH» (Kriterium 2).",
+   "keywords": [
+    "die Leviten sollen mir gehören, ich bin JHWH",
+    "je fünf Schekel für jeden Kopf"
+   ]
+  },
+  {
+   "reference": "NUM.3.49-NUM.3.51",
+   "text_de": "Mose nimmt das Lösegeld, 1365 Schekel, und gibt es Aaron und seinen Söhnen, wie JHWH es befohlen hat.",
+   "reason_de": "Ausgang mit der Formel der Ausführung (Kriterium 3).",
+   "keywords": [
+    "eintausenddreihundertfünfundsechzig Schekel",
+    "gab das Lösegeld Aaron und seinen Söhnen"
+   ],
+   "mode": "narrative"
+  }
+ ],
+ "omitted_de": [
+  "Das Gewicht des Schekels, zwanzig Gera (3,47) – Massangabe; steht in structure"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-AARON",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.3.40-NUM.3.51",
+   "fingerprint": "ad0045aae4c515d8"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Zahlen (22 273, 273, 1365) nachgerechnet; Tausch, Vieh, Lösegeld und Ausführung vollständig. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "core_de: Die Leviten ersetzen nicht alle 22 273 Erstgeborenen, für 273 wird Lösegeld genommen; die Zahl steht jetzt nur beim Moment 3,40–43."
+  ]
+ }
+}

@@ -54,7 +54,7 @@ def lesarten(code, kap):
     zeugen = collections.defaultdict(lambda: collections.defaultdict(list))
     for p in (D / "witness-readings").glob(f"WREAD-CNTR-{code}-{kap:03d}-*.json"):
         for e in lies(p)["entries"]:
-            zeugen[e["variant"]][e.get("result")].append(e["source"].replace("WIT-GA-", "").replace("WIT-", "") + ("" if e.get("hand") in ("first", None) else "c"))
+            zeugen[e["variant"]][e.get("result")].append(e["source"].replace("WIT-GA-", "").replace("WIT-", "") + ("" if e.get("hand") in ("first", None) else "c") + ("(erg.)" if e.get("supplied") else ""))
     out = collections.defaultdict(list)
     for vid, v in sorted(B.lesarten(code).items()):
         if v["reference"].split(".")[1] == str(kap):
@@ -145,7 +145,7 @@ def blatt(args):
         _, toks, frei = B.urtext(code, kap)
         A, zusatz = grammatik(code, kap), (strittig if H["at"] else lesarten)(code, kap)
         fall = {} if H["at"] else versbestand.bestand(code)
-        print(f"# {H['name']} {kap} – {H['ausgabe']}, {H['verse'][kap - 1]} Verse. Zahl vor dem Wort = Nummer für {{n}}; (frei) = darf ohne Zuordnung bleiben")
+        print(f"# {H['name']} {kap} – {H['ausgabe']}, {H['verse'][kap - 1]} Verse. Zahl vor dem Wort = Nummer für {{n}}; (frei) = darf ohne Zuordnung bleiben" + ("" if H["at"] else "; Hss. mit (erg.) = an der Stelle ist mindestens ein Wort nur ergänzt, in data/witness-texts/ nachsehen (~ und + sind kein Beleg); c = Korrektur"))
         for v in range(von, min(bis, H["verse"][kap - 1]) + 1):
             r = f"{code}.{kap}.{v}"
             if r not in toks:

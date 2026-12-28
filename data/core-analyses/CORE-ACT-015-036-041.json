@@ -1,0 +1,157 @@
+{
+ "id": "CORE-ACT-015-036-041",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.15.36-ACT.15.41",
+ "target": "TU-ACT-015-036-041",
+ "core_de": "Paulus will mit Barnabas nach den Brüdern und Schwestern in den Städten sehen, in denen sie das Wort des Herrn verkündet haben; über Johannes Markus kommt es zu einem so heftigen Streit, dass sie sich trennen: Barnabas fährt mit Markus nach Zypern, Paulus zieht mit Silas durch Syrien und Kilikien.",
+ "gist_de": "Paulus und Barnabas streiten, ob sie Markus wieder mitnehmen, und trennen sich: Barnabas fährt nach Zypern, Paulus zieht durch Syrien und Kilikien.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Vorschlag – Streit – Trennung",
+    "range": "ACT.15.36-ACT.15.41",
+    "elements": [
+     {
+      "label": "Paulus zu Barnabas: in jede Stadt zurückkehren und nach den Brüdern und Schwestern sehen",
+      "ref": "ACT.15.36",
+      "role": "Vorschlag"
+     },
+     {
+      "label": "Streit über Markus, so heftig, dass sie sich trennen",
+      "ref": "ACT.15.37-ACT.15.39",
+      "role": "Streit",
+      "child": "s2"
+     },
+     {
+      "label": "Zwei Wege",
+      "ref": "ACT.15.39-ACT.15.41",
+      "role": "Trennung",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "Barnabas",
+       "ref": "ACT.15.36"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "ACT.13.13",
+       "kind": "Rückbezug",
+       "note": "Johannes trennt sich in Pamphylien von ihnen"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "mitnehmen ↔ nicht mitnehmen",
+    "range": "ACT.15.37-ACT.15.38",
+    "elements": [
+     {
+      "label": "Barnabas will auch Johannes, genannt Markus, mitnehmen",
+      "ref": "ACT.15.37",
+      "role": "Barnabas"
+     },
+     {
+      "label": "Paulus hält es für richtig, den nicht mitzunehmen, der sie in Pamphylien verlassen hatte und nicht mit ihnen ans Werk gegangen war",
+      "ref": "ACT.15.38",
+      "role": "Paulus"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "contrast",
+    "subtype": "zwei Wege",
+    "range": "ACT.15.39-ACT.15.41",
+    "elements": [
+     {
+      "label": "Barnabas mit Markus: mit dem Schiff nach Zypern",
+      "ref": "ACT.15.39",
+      "role": "Barnabas"
+     },
+     {
+      "label": "Paulus mit Silas, der Gnade des Herrn übergeben: durch Syrien und Kilikien; er stärkt die Gemeinden",
+      "ref": "ACT.15.40-ACT.15.41",
+      "role": "Paulus"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.15.36-ACT.15.38",
+   "text_de": "Paulus will nach den Brüdern und Schwestern sehen; Barnabas will Markus mitnehmen, Paulus nicht, weil dieser sie in Pamphylien verlassen hatte.",
+   "reason_de": "Anlass und Gegensatz (Kriterien 1 und 2).",
+   "keywords": [
+    "nach den Brüdern und Schwestern sehen",
+    "genannt Markus, mitnehmen",
+    "in Pamphylien verlassen"
+   ]
+  },
+  {
+   "reference": "ACT.15.39-ACT.15.41",
+   "text_de": "Sie trennen sich: Barnabas fährt mit Markus nach Zypern, Paulus zieht mit Silas durch Syrien und Kilikien und stärkt die Gemeinden.",
+   "reason_de": "Wendepunkt und Ausgang (Kriterium 3).",
+   "keywords": [
+    "sie sich voneinander trennten",
+    "nach Zypern",
+    "stärkte die Gemeinden"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wer im Streit recht hat, sagt der Text nicht – in der Zusammenfassung ebenso offen"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GEMEINDE"
+ ],
+ "places": [
+  "FIG-ORT-WEG"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.15.36-ACT.15.41",
+   "fingerprint": "059a87948ebab9ef"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Vorschlag, Streit mit beiden Seiten und die zwei Wege sind richtig zugeordnet; wer recht hat, bleibt offen. An der Kernanalyse nichts geändert.",
+  "changes_de": [
+   "Zusammenfassung (Hochdeutsch): «schlägt Paulus Barnabas vor» → «sagt Paulus zu Barnabas», weil die beiden Namen nebeneinander missverständlich sind."
+  ]
+ }
+}

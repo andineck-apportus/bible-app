@@ -62,9 +62,12 @@ BESONDERES = {
             "die Amtsbezeichnungen (στρατηγός, χιλίαρχος, ἀνθύπατος, ἡγεμών, πολιτάρχης)."],
     "ROM": ["[[ROM.16.25]]–[[ROM.16.27]] werden aufgenommen (docs/VERSBESTAND.md): Die griechischen Wörter fehlen im SBLGNT und müssen zuerst aus einer anderen freien Ausgabe als Wortliste mit "
             "Herkunft angelegt werden. [[ROM.16.24]] bekommt den Strich am Rand (⟦ ⟧)."],
+    "DEU": ["Gesetze und Berichte aus 2., 3. und 4. Mose kehren wieder (Zehn Gebote [[DEU.5.6]]–[[DEU.5.21]] und [[EXO.20.2]]–[[EXO.20.17]], Tierliste in 14 und 3. Mose 11, Kundschafter, Bileam, Festkalender): "
+            "gleicher Wortlaut, wo der Urtext dasselbe sagt; Unterschiede des Urtexts sichtbar lassen. Ist 2. Mose noch nicht auf main, den Zweig uebersetzung/EXO.1-EXO.40 lesen.",
+            "Zitate im Neuen Testament (z. B. [[DEU.6.4]]–[[DEU.6.5]] in [[MRK.12.29]], [[DEU.6.13]], [[DEU.6.16]] und [[DEU.8.3]] in Mt 4, [[DEU.30.12]]–[[DEU.30.14]] in Röm 10) nachschlagen."],
     "JOS": ["[[JOS.21.36]]–[[JOS.21.37]] nach docs/VERSBESTAND.md in ⟦ ⟧; die Hinweistexte der App sprechen bisher vom griechischen Text und brauchen eine Fassung für das Alte Testament."],
     "NEH": ["[[NEH.7.68]] steht als «[–]» (docs/VERSBESTAND.md); die Hinweistexte der App brauchen eine Fassung für das Alte Testament. Hebräische Zählung beachten."],
-    "GEN": ["Noah: Die bisherigen Übersetzungen schreiben uneinheitlich «Noah» und «Noach». Es gilt die Form aus app/lesefluss/welt/personen.txt; abweichende Stellen beim Abschluss angleichen.",
+    "GEN": ["1. Mose 1–27 ist fertig: Grundentscheide, Formeln und Namensformen in buch.json gelten auch für 28–50. Das Leitwort «Das ist die Geschichte von» (Kernanalyse zu Kapitel 25) mit den Stellen in 36 und 37 ergänzen.",
             "Zitate aus Genesis im Neuen Testament (z. B. [[GEN.1.27]] in [[MRK.10.6]], [[GEN.2.24]] in [[MRK.10.7]]) nachschlagen: gleicher Wortlaut, wo der Urtext dasselbe sagt."],
 }
 
@@ -231,6 +234,8 @@ KNAPP = {"v5b": " Macht die App von selbst.", "u7": " Macht das Werkzeug; das Da
 GEMEINSAM = """## Für alle gilt
 - Arbeite im Arbeitsordner der leitenden Sitzung und nur an den Dateien deiner Kapitel. Kein git, kein validate.py, kein App-Bau, keine App-Tests: das macht die leitende Sitzung.
 - Lies zuerst docs/UEBERSETZEN.md, Abschnitt «Grundentscheide für alle Bücher», und scripts/authoring/texte_daten/{buch}/buch.json (Grundentscheide dieses Buchs). AGENTS.md gilt.
+- Stellen in `[[…]]` folgen der Zählung der Navigation (KJV), nicht der hebräischen; das Arbeitsblatt zeigt die richtige Nummer. Prüfe jede Stelle, die du nennst, am Text.
+- Eigene Hilfsskripte und Zwischendateien nur in einem eigenen Unterordner ausserhalb des Projekts (Name mit deinem Paket): Andere Bearbeiter arbeiten gleichzeitig, gleichnamige Dateien überschreiben sich.
 - Lange Befehlsausgaben werden abgeschnitten. Das Arbeitsblatt schreibt sich dann in eine Datei und nennt den Pfad: Lies sie ganz, in Teilen.
 - Eigene Hilfsskripte und Zwischendateien nur in einem eigenen Unterordner der Ablage, benannt nach Paket und Rolle: Andere Bearbeiter nutzen dieselbe Ablage zur gleichen Zeit.
 - Wer den Text nach der Textprüfung noch ändert, trägt es unter `gegengelesen.aenderungen` ein und meldet es; eine Kernanalyse darüber muss erneut geprüft werden.
@@ -261,7 +266,7 @@ def rolle(was, kennung):
 {blatt}
 ```
 {'''3. Strittige Stellen: `python3 scripts/zeugen.py --strittig ''' + code + '.' + str(cs[0]) + '''` (je Kapitel) zeigt den Bericht der UBS, `python3 scripts/zeugen.py <STELLE>` die alten Zeugen. Jede Stelle beurteilen: als Entscheid mit `disputed`, anderer Möglichkeit (`other_options`, Pflicht) und Bewertung mit Zeugen in `note`, oder als Kennung in `strittig_ohne_wirkung`. Ein Beispiel zeigt das Eingabeformat.
-   Zeugen mit [NC] darfst du nennen («so auch die Peschitta»), ihren Wortlaut nicht übernehmen. Stützen nur solche Zeugen eine Lesart, kommt die Kennung in `strittig_ohne_wirkung`, und du meldest die Stelle.''' if at else '''3. Lesarten, die den Sinn verändern, unter `lesarten` aufnehmen (beide Fassungen übersetzt, Wirkung, mögliche Entstehung mehrere nebeneinander). Der Lesetext folgt dem Grundtext. Handschriften nur nennen, soweit das Arbeitsblatt sie zeigt; die Zuordnung ist maschinell.'''}
+   Zeugen mit [NC] darfst du nennen («so auch die Peschitta»), ihren Wortlaut nicht übernehmen. Stützen nur solche Zeugen eine Lesart, kommt die Kennung in `strittig_ohne_wirkung`, und du meldest die Stelle; ausser der UBS-Bericht zieht die Lesart selbst vor: Er ist frei lizenziert und genügt als Grundlage für den Entscheid.''' if at else '''3. Lesarten, die den Sinn verändern, unter `lesarten` aufnehmen (beide Fassungen übersetzt, Wirkung, mögliche Entstehung mehrere nebeneinander). Der Lesetext folgt dem Grundtext. Handschriften nur nennen, soweit das Arbeitsblatt sie zeigt; die Zuordnung ist maschinell.'''}
 4. Je Kapitel schreiben: {T}/<KKK>.json (Titel, Abschnitte), <KKK>.de.json, danach <KKK>.gsw.json. Die Mundart entsteht direkt aus dem {quelle} Text mit eigener Wortzuordnung, nicht aus dem Hochdeutschen; das Hochdeutsche ist nur Kontrolle.
    Abschnitte folgen den Sinneinheiten des Textes (meist 5–20 Verse, mindestens zwei je Kapitel, ausser das Kapitel ist eine einzige Einheit). Titel nennen, was geschieht, ohne Deutung.
 5. `python3 scripts/authoring/buch_text.py {code} {' '.join(map(str, cs))} --pruefen`, bis alles besteht. Nichts nach data/ schreiben und das Feld `gegengelesen` leer lassen: beides kommt nach der Prüfung.
@@ -283,7 +288,7 @@ Du hast diese Übersetzung nicht geschrieben. Prüfe sie unabhängig, in zwei ge
 Grundlage ist der geprüfte Text in {T}/ (die prüfende Instanz hat Stellen geändert, lies ihn neu).
 1. docs/VERDICHTUNG.md lesen. Baumuster, Merkmale, Darstellungen und Eingabeformat stehen am Anfang von scripts/authoring/kernanalyse.py und zusammenfassungen.py; bei Bedarf in docs/STRUKTURKATALOG.md nur den Teil zum Buch. Beispiel: scripts/authoring/kernanalysen_daten/JON.json.
 2. Je Kapitel scripts/authoring/kernanalysen_daten/{code}-<KKK>.json: eine Einheit je Abschnitt (`suffix` {code}-<KKK>-<VON>-<BIS>, `target` TU-…), dann das Kapitel (`suffix` {code}-<KKK>, `target` {ids}, `children` alle Abschnitte), jede mit `date` (heute), `gist_de` und `gsw.gist_de`. Struktur zuerst: kein Glied fällt weg. Forschungsgliederungen als Vorschlag kennzeichnen (`basis: proposal`, `source_de`). `persons` und `places` nur mit vorhandenen Kennungen aus data/figures/, sonst weglassen. `review` leer lassen.
-3. Je Kapitel scripts/authoring/zusammenfassungen_daten/{code}-<KKK>.json: je Einheit `core`, `ids`, `de`, `gsw`. Abschnitt: `ids` [TU-…]; Kapitel: [{ids}, TU der ganzen Kapiteleinheit, falls das Kapitel mehrere Abschnitte hat]. Wiedergeben, was dasteht (Handelnde, wer zu wem, Zeitform, Ankündigung statt Bericht), Wesentliches nicht weglassen, keine Deutung als Text ausgeben. Mundart nach docs/ZUERITUEUETSCH.md, Zitate wörtlich aus der jeweiligen Übersetzung.
+3. Je Kapitel scripts/authoring/zusammenfassungen_daten/{code}-<KKK>.json: je Einheit `core`, `ids`, `de`, `gsw`. Abschnitt: `ids` [TU-…]; Kapitel: [{ids}, TU der ganzen Kapiteleinheit, falls das Kapitel mehrere Abschnitte hat]. Wiedergeben, was dasteht (Handelnde, wer zu wem, Zeitform, Ankündigung statt Bericht), Wesentliches nicht weglassen, keine Deutung als Text ausgeben, einen Grund («weil», «denn») nur nennen, wo der Text ihn nennt. Mundart nach docs/ZUERITUEUETSCH.md, Zitate wörtlich aus der jeweiligen Übersetzung.
 4. `python3 scripts/auftrag.py schreibe {kennung}`, bis alles besteht.""")
     else:
         teile.append(f"""## So gehst du vor

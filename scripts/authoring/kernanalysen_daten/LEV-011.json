@@ -1,0 +1,1040 @@
+[
+ {
+  "suffix": "LEV-011-001-008",
+  "level": "section",
+  "target": "TU-LEV-011-001-008",
+  "reference": "LEV.11.1-LEV.11.8",
+  "core_de": "Von den Tieren auf dem Land dürfen die Israeliten essen, was ganz gespaltene Hufe hat und ausserdem wiederkäut; Kamel, Klippdachs, Hase und Schwein haben nur eines von beidem und sind für sie unrein.",
+  "gist_de": "Von den Landtieren dürfen die Israeliten essen, was ganz gespaltene Hufe hat und wiederkäut. Fehlt eines von beidem, ist das Tier für sie unrein.",
+  "gsw": {
+   "gist_de": "Vo de Landtier dörfed d Israelite ässe, was ganz gspaltni Hüef hät und widerchäut. Fehlt eis vo beidem, isch s Tier für si unrein."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-GRUPPE-ISRAEL"
+  },
+  "moments": [
+   {
+    "reference": "LEV.11.1-LEV.11.3",
+    "text_de": "JHWH lässt den Israeliten sagen, welche Landtiere sie essen dürfen: alles, was ganz gespaltene Hufe hat und ausserdem wiederkäut.",
+    "reason_de": "Die Regel mit zwei Merkmalen, die beide zutreffen müssen (Kriterien 1 und 2).",
+    "keywords": [
+     "Das sind die Lebewesen, die ihr essen dürft",
+     "ganz gespaltene Hufe",
+     "ausserdem wiederkäut"
+    ]
+   },
+   {
+    "reference": "LEV.11.4-LEV.11.8",
+    "text_de": "Kamel, Klippdachs, Hase und Schwein haben nur eines der beiden Merkmale; sie sind unrein, ihr Fleisch dürfen die Israeliten nicht essen und ihre Kadaver nicht berühren.",
+    "reason_de": "Vier Gegenbeispiele, jedes mit «für euch unrein» (Kriterien 1, 2 und 4).",
+    "keywords": [
+     "das Kamel",
+     "den Klippdachs",
+     "den Hasen",
+     "das Schwein",
+     "ihre Kadaver dürft ihr nicht berühren"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Doppelte Redeeinleitung (11,1–2) – Übergang"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-MOSE",
+   "FIG-AARON",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "condition",
+     "subtype": "beide Merkmale → essen; nur eines → unrein",
+     "range": "LEV.11.1-LEV.11.8",
+     "elements": [
+      {
+       "label": "ganz gespaltene Hufe und Wiederkäuen → das dürft ihr essen",
+       "ref": "LEV.11.2-LEV.11.3",
+       "role": "beide Merkmale"
+      },
+      {
+       "label": "für euch unrein: Fleisch nicht essen, Kadaver nicht berühren",
+       "ref": "LEV.11.4-LEV.11.8",
+       "role": "nur eines",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "Mose und Aaron",
+        "refs": [
+         "LEV.11.1-LEV.11.2"
+        ]
+       },
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-GRUPPE-ISRAEL (durch Mose und Aaron)",
+        "refs": [
+         "LEV.11.2-LEV.11.8"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Erlaubnis",
+        "ref": "LEV.11.2-LEV.11.3"
+       },
+       {
+        "kind": "Verbot",
+        "ref": "LEV.11.4-LEV.11.8"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "für euch unrein",
+        "refs": [
+         "LEV.11.4",
+         "LEV.11.5",
+         "LEV.11.6",
+         "LEV.11.7",
+         "LEV.11.8"
+        ],
+        "role": "gliedernd: Schluss jedes Beispiels und der ganzen Reihe"
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "DEU.14.3-DEU.14.21"
+        ],
+        "note": "Eine ähnliche Liste mit denselben Merkmalen; dort stehen auch Beispiele für Tiere, die gegessen werden dürfen."
+       }
+      ]
+     },
+     "visual": "switch",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "matrix",
+     "subtype": "vier Tiere × zwei Merkmale",
+     "range": "LEV.11.4-LEV.11.7",
+     "elements": [
+      {
+       "label": "käut wieder, hat keine Hufe",
+       "ref": "LEV.11.4",
+       "role": "Kamel"
+      },
+      {
+       "label": "käut wieder, hat keine Hufe",
+       "ref": "LEV.11.5",
+       "role": "Klippdachs"
+      },
+      {
+       "label": "käut wieder, hat keine Hufe",
+       "ref": "LEV.11.6",
+       "role": "Hase"
+      },
+      {
+       "label": "hat ganz gespaltene Hufe, käut nicht wieder",
+       "ref": "LEV.11.7",
+       "role": "Schwein"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Beide Merkmale müssen zutreffen; jedes der vier Tiere hat das richtige Merkmal. Zusammenfassung in beiden Sprachen ohne Befund.",
+   "changes_de": [
+    "Moment 11,4–8, Begründung: Die Wendung «für euch unrein» steht nicht vier-, sondern fünfmal (auch 11,8); jetzt «jedes mit …».",
+    "Kurzfassung (Züritüütsch): «Fählt» → «Fehlt», Schreibung wie im übrigen Buch."
+   ]
+  }
+ },
+ {
+  "suffix": "LEV-011-009-012",
+  "level": "section",
+  "target": "TU-LEV-011-009-012",
+  "reference": "LEV.11.9-LEV.11.12",
+  "core_de": "Von den Tieren im Wasser dürfen die Israeliten essen, was Flossen und Schuppen hat; alles andere im Wasser ist für sie etwas Abscheuliches.",
+  "gist_de": "Von den Wassertieren dürfen die Israeliten essen, was Flossen und Schuppen hat; alles andere ist für sie etwas Abscheuliches.",
+  "gsw": {
+   "gist_de": "Vo de Wassertier dörfed d Israelite ässe, was Flosse und Schuppe hät; alles ander isch für si öppis Abschüülichs."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-GRUPPE-ISRAEL"
+  },
+  "moments": [
+   {
+    "reference": "LEV.11.9-LEV.11.12",
+    "text_de": "Was im Wasser Flossen und Schuppen hat, dürfen die Israeliten essen; was keine hat, ist für sie etwas Abscheuliches: Sie dürfen das Fleisch nicht essen und sollen die Kadaver verabscheuen.",
+    "reason_de": "Ein Gegensatz mit beiden Seiten, der die Kernaussage trägt (Kriterien 1 und 2).",
+    "keywords": [
+     "Alles, was im Wasser Flossen und Schuppen hat",
+     "keine Flossen und Schuppen",
+     "etwas Abscheuliches",
+     "ihre Kadaver sollt ihr verabscheuen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Zweite Fassung des Verbots (11,12) – Wiederholung von 11,10"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "contrast",
+     "subtype": "mit ↔ ohne Flossen und Schuppen",
+     "range": "LEV.11.9-LEV.11.12",
+     "elements": [
+      {
+       "label": "in den Meeren und in den Bächen → das dürft ihr essen",
+       "ref": "LEV.11.9",
+       "role": "mit Flossen und Schuppen"
+      },
+      {
+       "label": "auch das Kleingetier des Wassers → etwas Abscheuliches: Fleisch nicht essen, Kadaver verabscheuen",
+       "ref": "LEV.11.10-LEV.11.12",
+       "role": "ohne Flossen und Schuppen"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-GRUPPE-ISRAEL (durch Mose und Aaron)",
+        "refs": [
+         "LEV.11.9-LEV.11.12"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Erlaubnis",
+        "ref": "LEV.11.9"
+       },
+       {
+        "kind": "Verbot",
+        "ref": "LEV.11.10-LEV.11.12"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "etwas Abscheuliches",
+        "refs": [
+         "LEV.11.10",
+         "LEV.11.11",
+         "LEV.11.12",
+         "LEV.11.13",
+         "LEV.11.20",
+         "LEV.11.23",
+         "LEV.11.41",
+         "LEV.11.42"
+        ],
+        "role": "verklammernd: Urteil über Wassertiere ohne Flossen, Vögel und Kleingetier"
+       }
+      ]
+     },
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Beide Seiten des Gegensatzes belegt; Verbot (nicht essen) und Anweisung (verabscheuen) auseinandergehalten. Zusammenfassung in beiden Sprachen ohne Befund.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "LEV-011-013-023",
+  "level": "section",
+  "target": "TU-LEV-011-013-023",
+  "reference": "LEV.11.13-LEV.11.23",
+  "core_de": "Die aufgezählten Vögel und das geflügelte Kleingetier, das auf vier Füssen geht, sind für die Israeliten etwas Abscheuliches; vom Kleingetier dürfen sie nur essen, was Sprungbeine hat: Heuschrecken und Grashüpfer.",
+  "gist_de": "Eine Reihe von Vögeln dürfen die Israeliten nicht essen. Vom geflügelten Kleingetier dürfen sie nur Heuschrecken und Grashüpfer essen.",
+  "gsw": {
+   "gist_de": "E Reihe vo Vögel dörfed d Israelite nöd ässe. Vom Chliitier mit Flügel dörfed si nu Höischrecke und Höigümper ässe."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-GRUPPE-ISRAEL"
+  },
+  "moments": [
+   {
+    "reference": "LEV.11.13-LEV.11.19",
+    "text_de": "Zwanzig Namen von Vögeln, vom Adler bis zur Fledermaus: Die Israeliten sollen sie verabscheuen und dürfen sie nicht essen.",
+    "reason_de": "Die Reihe zählt als Ganzes; ein Merkmal nennt der Text hier nicht (Kriterium 1).",
+    "keywords": [
+     "diese unter den Vögeln sollt ihr verabscheuen",
+     "den Adler",
+     "die Fledermaus"
+    ]
+   },
+   {
+    "reference": "LEV.11.20-LEV.11.23",
+    "text_de": "Geflügeltes Kleingetier auf vier Füssen ist etwas Abscheuliches; essen dürfen sie nur, was Sprungbeine hat: alle Arten von Heuschrecken und Grashüpfern, die der Text mit vier Namen nennt.",
+    "reason_de": "Regel mit Ausnahme (Kriterien 1 und 2).",
+    "keywords": [
+     "Alles geflügelte Kleingetier, das auf vier Füssen geht",
+     "Sprungbeine",
+     "alle Arten von Wanderheuschrecken"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Zweite Fassung der Regel (11,23) – Wiederholung von 11,20"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "Vögel, geflügeltes Kleingetier",
+     "range": "LEV.11.13-LEV.11.23",
+     "elements": [
+      {
+       "label": "verabscheuen, nicht essen",
+       "ref": "LEV.11.13-LEV.11.19",
+       "role": "Vögel",
+       "child": "s2"
+      },
+      {
+       "label": "etwas Abscheuliches, mit einer Ausnahme",
+       "ref": "LEV.11.20-LEV.11.23",
+       "role": "geflügeltes Kleingetier",
+       "child": "s3"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-GRUPPE-ISRAEL (durch Mose und Aaron)",
+        "refs": [
+         "LEV.11.13-LEV.11.23"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Verbot",
+        "ref": "LEV.11.13-LEV.11.20"
+       },
+       {
+        "kind": "Erlaubnis",
+        "ref": "LEV.11.21-LEV.11.22"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "etwas Abscheuliches",
+        "refs": [
+         "LEV.11.10",
+         "LEV.11.11",
+         "LEV.11.12",
+         "LEV.11.13",
+         "LEV.11.20",
+         "LEV.11.23",
+         "LEV.11.41",
+         "LEV.11.42"
+        ],
+        "role": "verklammernd: Urteil über Wassertiere ohne Flossen, Vögel und Kleingetier"
+       }
+      ],
+      "pattern_break": [
+       {
+        "ref": "LEV.11.13-LEV.11.19",
+        "note": "Bei den Vögeln nennt der Text kein Merkmal, nur Namen."
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "LEV.11.13-LEV.11.19",
+        "note": "Welche Vögel gemeint sind, ist bei vielen Namen unsicher."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "series",
+     "subtype": "zwanzig Namen",
+     "range": "LEV.11.13-LEV.11.19",
+     "elements": [
+      {
+       "label": "Adler, Bartgeier, Mönchsgeier",
+       "ref": "LEV.11.13"
+      },
+      {
+       "label": "Milan, alle Arten von Weihen",
+       "ref": "LEV.11.14"
+      },
+      {
+       "label": "alle Arten von Raben",
+       "ref": "LEV.11.15"
+      },
+      {
+       "label": "Strauss, Ohreule, Möwe, alle Arten von Habichten",
+       "ref": "LEV.11.16"
+      },
+      {
+       "label": "Steinkauz, Kormoran, Uhu",
+       "ref": "LEV.11.17"
+      },
+      {
+       "label": "Schleiereule, Pelikan, Schmutzgeier",
+       "ref": "LEV.11.18"
+      },
+      {
+       "label": "Storch, alle Arten von Reihern, Wiedehopf, Fledermaus",
+       "ref": "LEV.11.19"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "condition",
+     "subtype": "mit ↔ ohne Sprungbeine",
+     "range": "LEV.11.20-LEV.11.23",
+     "elements": [
+      {
+       "label": "das dürft ihr essen: Wanderheuschrecken, Solam-Heuschrecken, Chargol-Heuschrecken, Grashüpfer, alle Arten",
+       "ref": "LEV.11.21-LEV.11.22",
+       "role": "mit Sprungbeinen, um auf der Erde zu hüpfen"
+      },
+      {
+       "label": "etwas Abscheuliches",
+       "ref": "LEV.11.20",
+       "role": "alles andere auf vier Füssen",
+       "links": [
+        "LEV.11.23"
+       ]
+      }
+     ],
+     "visual": "switch",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Alle zwanzig Vogelnamen und die vier Namen der Heuschrecken und Grashüpfer vorhanden; dass der Text bei den Vögeln kein Merkmal nennt und viele Namen unsicher sind, ist vermerkt.",
+   "changes_de": [
+    "Kernaussage: «davon» bezog sich auch auf die Vögel; jetzt «vom Kleingetier».",
+    "Kernaussage und Moment 11,20–23: «vier Arten» → vier Namen, weil der Text bei jedem Namen «alle Arten von» sagt.",
+    "Zusammenfassung (Hochdeutsch und Züritüütsch), erster Satz: umgestellt, weil «Diese Vögel sollen die Israeliten verabscheuen» auch umgekehrt gelesen werden konnte."
+   ]
+  }
+ },
+ {
+  "suffix": "LEV-011-024-040",
+  "level": "section",
+  "target": "TU-LEV-011-024-040",
+  "reference": "LEV.11.24-LEV.11.40",
+  "core_de": "Wer den Kadaver eines Tieres berührt oder trägt, ist unrein bis zum Abend, auch bei Tieren, die man essen darf; auch Geräte, Gefässe, Speisen, Getränke und nasses Saatgut werden durch totes Kleingetier unrein, während Quelle, Zisterne und trockenes Saatgut rein bleiben.",
+  "gist_de": "Wer tote Tiere berührt oder trägt, ist unrein bis zum Abend. Auch Geräte, Gefässe, Speisen und Getränke können durch tote Tiere unrein werden.",
+  "gsw": {
+   "gist_de": "Wär toti Tier aarüert oder treit, isch unrein bis am Abig. Au Grät, Gschirr, Spiise und Getränk chönd dur toti Tier unrein wärde."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-GRUPPE-ISRAEL"
+  },
+  "moments": [
+   {
+    "reference": "LEV.11.24-LEV.11.31",
+    "text_de": "Wer den Kadaver eines unreinen Tieres berührt, ist unrein bis zum Abend; wer ihn trägt, soll auch seine Kleider waschen. Das gilt für Huftiere, denen eines der beiden Merkmale fehlt, und für Tiere, die auf Pfoten gehen; beim Kleingetier (acht Namen) steht nur das Berühren.",
+    "reason_de": "Die Grundregel, für drei Gruppen von Tieren wiederholt (Kriterien 1 und 2).",
+    "keywords": [
+     "Jeder, der ihre Kadaver berührt, ist unrein bis zum Abend",
+     "soll seine Kleider waschen",
+     "das Wiesel, die Maus"
+    ]
+   },
+   {
+    "reference": "LEV.11.32-LEV.11.38",
+    "text_de": "Fällt totes Kleingetier auf Geräte, in Gefässe oder auf nasses Saatgut, werden sie unrein; Quelle, Zisterne und trockenes Saatgut bleiben rein.",
+    "reason_de": "Reihe von Fällen mit je eigener Folge (Kriterium 1); alle Glieder in structure.",
+    "keywords": [
+     "jedes Gerät",
+     "das Gefäss sollt ihr zerbrechen",
+     "Ofen und Herd sollen zerschlagen werden",
+     "eine Quelle und eine Zisterne"
+    ]
+   },
+   {
+    "reference": "LEV.11.39-LEV.11.40",
+    "text_de": "Auch der Kadaver eines Tieres, das man essen darf, macht unrein, wer ihn berührt, davon isst oder ihn trägt.",
+    "reason_de": "Letzter Fall: gilt auch bei essbaren Tieren (Kriterien 1 und 3).",
+    "keywords": [
+     "die euch als Nahrung dienen",
+     "wer etwas von seinem Kadaver isst"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Mehrfaches «sie sind für euch unrein» (11,26–28.35) – Wiederholung"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "wer unrein wird – was unrein wird – essbare Tiere",
+     "range": "LEV.11.24-LEV.11.40",
+     "elements": [
+      {
+       "label": "berühren → unrein bis zum Abend; tragen → Kleider waschen, unrein bis zum Abend",
+       "ref": "LEV.11.24-LEV.11.28",
+       "role": "Huftiere ohne ganz gespaltene Hufe oder ohne Wiederkäuen; Tiere auf Pfoten"
+      },
+      {
+       "label": "Wiesel, Maus, grosse Echsen, Gecko, Waran, Eidechse, Skink, Chamäleon: tot berühren → unrein bis zum Abend",
+       "ref": "LEV.11.29-LEV.11.31",
+       "role": "Kleingetier, das auf der Erde wimmelt"
+      },
+      {
+       "label": "worauf totes Kleingetier fällt",
+       "ref": "LEV.11.32-LEV.11.38",
+       "role": "Dinge",
+       "child": "s2"
+      },
+      {
+       "label": "berühren → unrein bis zum Abend; essen oder tragen → Kleider waschen, unrein bis zum Abend",
+       "ref": "LEV.11.39-LEV.11.40",
+       "role": "Tiere, die man essen darf"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-GRUPPE-ISRAEL (durch Mose und Aaron)",
+        "refs": [
+         "LEV.11.24-LEV.11.40"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Feststellung und Vorschrift",
+        "ref": "LEV.11.24-LEV.11.40"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "unrein bis zum Abend",
+        "refs": [
+         "LEV.11.24",
+         "LEV.11.25",
+         "LEV.11.27",
+         "LEV.11.28",
+         "LEV.11.31",
+         "LEV.11.32",
+         "LEV.11.39",
+         "LEV.11.40"
+        ],
+        "role": "verklammernd: dieselbe Folge bei jeder Berührung"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "LEV.11.34",
+        "note": "Naheliegend ist, dass das Wasser aus einem unrein gewordenen Gefäss kommt; ausdrücklich sagt der Vers es nicht."
+       }
+      ],
+      "numbers": [
+       {
+        "ref": "LEV.11.29-LEV.11.30",
+        "note": "Acht Namen; bei vielen ist unsicher, welches Tier gemeint ist."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "matrix",
+     "subtype": "Gegenstand → Folge",
+     "range": "LEV.11.32-LEV.11.38",
+     "elements": [
+      {
+       "label": "ins Wasser legen, unrein bis zum Abend, dann rein",
+       "ref": "LEV.11.32",
+       "role": "Gerät aus Holz, Kleidung, Leder, Sacktuch"
+      },
+      {
+       "label": "alles darin wird unrein; das Gefäss zerbrechen",
+       "ref": "LEV.11.33",
+       "role": "Gefäss aus Ton"
+      },
+      {
+       "label": "wird unrein",
+       "ref": "LEV.11.34",
+       "role": "Speise, an die Wasser kommt; Getränk in einem solchen Gefäss"
+      },
+      {
+       "label": "zerschlagen; unrein",
+       "ref": "LEV.11.35",
+       "role": "Ofen und Herd"
+      },
+      {
+       "label": "bleiben rein; wer den Kadaver berührt, ist unrein",
+       "ref": "LEV.11.36",
+       "role": "Quelle und Zisterne"
+      },
+      {
+       "label": "bleibt rein",
+       "ref": "LEV.11.37",
+       "role": "Saatgut, trocken"
+      },
+      {
+       "label": "wird unrein",
+       "ref": "LEV.11.38",
+       "role": "Saatgut, auf das Wasser gekommen ist"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Alle Fälle mit ihrer Folge in Struktur und Liste vorhanden; Quelle, Zisterne und trockenes Saatgut als Ausnahmen richtig; die offene Frage zum Wasser (11,34) ist als Deutung vermerkt.",
+   "changes_de": [
+    "Moment 11,24–31: Die Folge beim Tragen (Kleider waschen) war auch dem Kleingetier zugeschrieben; in 11,29–31 steht nur das Berühren. «Huftiere» genauer gefasst (11,26).",
+    "Moment 11,32–38: «wird es unrein» → «werden sie unrein», weil der Bezug falsch war.",
+    "Zusammenfassung (Züritüütsch): «en Eidechse» → «e Eidechse», weil das Wort weiblich ist."
+   ]
+  }
+ },
+ {
+  "suffix": "LEV-011-041-047",
+  "level": "section",
+  "target": "TU-LEV-011-041-047",
+  "reference": "LEV.11.41-LEV.11.47",
+  "core_de": "Kleingetier, das auf der Erde wimmelt, dürfen die Israeliten nicht essen; sie sollen sich nicht damit unrein machen, sondern heilig sein, denn JHWH, der sie aus Ägypten heraufgeführt hat, ist heilig. Die Weisung soll zwischen dem Unreinen und dem Reinen unterscheiden.",
+  "gist_de": "Kleingetier am Boden dürfen die Israeliten nicht essen. JHWH begründet das mit den Worten «Seid heilig, denn ich bin heilig».",
+  "gsw": {
+   "gist_de": "Chliitier am Bode dörfed d Israelite nöd ässe. JHWH begründet das mit de Wort «Sind heilig, dänn ich bi heilig»."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-GRUPPE-ISRAEL"
+  },
+  "moments": [
+   {
+    "reference": "LEV.11.41-LEV.11.43",
+    "text_de": "Alles Kleingetier, das auf der Erde wimmelt, ist etwas Abscheuliches und darf nicht gegessen werden; die Israeliten sollen sich nicht daran verunreinigen.",
+    "reason_de": "Letzte Tiergruppe (Kriterium 1).",
+    "keywords": [
+     "alles Kleingetier, das auf der Erde wimmelt",
+     "man darf es nicht essen",
+     "Ihr sollt euch nicht daran verunreinigen"
+    ]
+   },
+   {
+    "reference": "LEV.11.44-LEV.11.45",
+    "text_de": "JHWH begründet: Er ist ihr Gott, der sie aus dem Land Ägypten heraufgeführt hat; sie sollen heilig sein, denn er ist heilig.",
+    "reason_de": "Höhepunkt und Begründung, zweimal «seid heilig, denn ich bin heilig» (Kriterien 1, 2 und 4).",
+    "keywords": [
+     "Denn ich bin JHWH, euer Gott",
+     "aus dem Land Ägypten heraufgeführt",
+     "Seid heilig, denn ich bin heilig"
+    ]
+   },
+   {
+    "reference": "LEV.11.46-LEV.11.47",
+    "text_de": "Das ist die Weisung für die Tiere, um zwischen dem Unreinen und dem Reinen zu unterscheiden.",
+    "reason_de": "Unterschrift unter das Kapitel mit dem Zweck (Kriterien 1 und 3).",
+    "keywords": [
+     "Das ist die Weisung",
+     "zwischen dem Unreinen und dem Reinen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Zweites Verbot, sich unrein zu machen (11,44) – Wiederholung von 11,43"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "places": [
+   "FIG-ORT-AEGYPTEN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Verbot – Begründung – Unterschrift",
+     "range": "LEV.11.41-LEV.11.47",
+     "elements": [
+      {
+       "label": "was auf dem Bauch kriecht, auf vier Füssen geht oder viele Füsse hat: nicht essen, euch nicht damit unrein machen",
+       "ref": "LEV.11.41-LEV.11.43",
+       "role": "Verbot"
+      },
+      {
+       "label": "zweimal «denn ich bin JHWH»",
+       "ref": "LEV.11.44-LEV.11.45",
+       "role": "Begründung",
+       "child": "s2"
+      },
+      {
+       "label": "die Weisung für Landtiere, Vögel, Wassertiere und Kleingetier",
+       "ref": "LEV.11.46-LEV.11.47",
+       "role": "Unterschrift",
+       "child": "s3"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-GRUPPE-ISRAEL (durch Mose und Aaron)",
+        "refs": [
+         "LEV.11.41-LEV.11.47"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Verbot",
+        "ref": "LEV.11.41-LEV.11.43"
+       },
+       {
+        "kind": "Aufforderung",
+        "ref": "LEV.11.44-LEV.11.45"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "etwas Abscheuliches",
+        "refs": [
+         "LEV.11.10",
+         "LEV.11.11",
+         "LEV.11.12",
+         "LEV.11.13",
+         "LEV.11.20",
+         "LEV.11.23",
+         "LEV.11.41",
+         "LEV.11.42"
+        ],
+        "role": "verklammernd: Urteil über Wassertiere ohne Flossen, Vögel und Kleingetier"
+       },
+       {
+        "word": "heilig",
+        "refs": [
+         "LEV.11.44",
+         "LEV.11.45"
+        ],
+        "role": "verklammernd: «seid heilig, denn ich bin heilig» steht zweimal"
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "LEV.19.2",
+         "LEV.20.26"
+        ],
+        "note": "Derselbe Gedanke: heilig sein, weil JHWH heilig ist."
+       },
+       {
+        "refs": [
+         "1PE.1.16"
+        ],
+        "note": "Der erste Petrusbrief nimmt die Worte auf."
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "cause",
+     "subtype": "wer JHWH ist → was die Israeliten sein sollen",
+     "range": "LEV.11.44-LEV.11.45",
+     "elements": [
+      {
+       "label": "Ich bin JHWH, euer Gott → heiligt euch und seid heilig, denn ich bin heilig",
+       "ref": "LEV.11.44"
+      },
+      {
+       "label": "Ich bin JHWH, der euch aus dem Land Ägypten heraufgeführt hat, um euer Gott zu sein → seid heilig, denn ich bin heilig",
+       "ref": "LEV.11.45"
+      }
+     ],
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "contrast",
+     "subtype": "zwei Paare",
+     "range": "LEV.11.47",
+     "elements": [
+      {
+       "label": "das Unreine ↔ das Reine",
+       "ref": "LEV.11.47"
+      },
+      {
+       "label": "Tiere, die man essen darf ↔ Tiere, die man nicht essen darf",
+       "ref": "LEV.11.47"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Verbot, zweifache Begründung (11,44.45) und Unterschrift mit Zweck belegt; Aufforderung bleibt Aufforderung. Zusammenfassung in beiden Sprachen ohne Befund.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "LEV-011",
+  "level": "chapter",
+  "target": "SUM-CH-LEV-011",
+  "reference": "LEV.11.1-LEV.11.47",
+  "children": [
+   "LEV-011-001-008",
+   "LEV-011-009-012",
+   "LEV-011-013-023",
+   "LEV-011-024-040",
+   "LEV-011-041-047"
+  ],
+  "core_de": "JHWH lässt den Israeliten durch Mose und Aaron sagen, welche Tiere sie essen dürfen und welche für sie unrein sind, und wie tote Tiere unrein machen; er begründet es damit, dass sie heilig sein sollen, weil er heilig ist.",
+  "gist_de": "JHWH sagt, welche Tiere die Israeliten essen dürfen und welche nicht. Der Grund: «Seid heilig, denn ich bin heilig.»",
+  "gsw": {
+   "gist_de": "JHWH seit, was für Tier d Israelite ässe dörfed und was für nöd. De Grund: «Sind heilig, dänn ich bi heilig.»"
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-GRUPPE-ISRAEL"
+  },
+  "moments": [
+   {
+    "reference": "LEV.11.1-LEV.11.8",
+    "text_de": "Landtiere dürfen die Israeliten essen, wenn sie ganz gespaltene Hufe haben und wiederkäuen.",
+    "reason_de": "Erste Tiergruppe mit der bekanntesten Regel (Kriterien 1 und 4).",
+    "keywords": [
+     "ganz gespaltene Hufe",
+     "das Schwein"
+    ]
+   },
+   {
+    "reference": "LEV.11.9-LEV.11.23",
+    "text_de": "Im Wasser gelten Flossen und Schuppen als Merkmal; bei den Vögeln zählt der Text Namen auf, beim geflügelten Kleingetier sind nur Tiere mit Sprungbeinen erlaubt.",
+    "reason_de": "Zweite und dritte Tiergruppe (Kriterium 1).",
+    "keywords": [
+     "Flossen und Schuppen",
+     "diese unter den Vögeln",
+     "Sprungbeine"
+    ]
+   },
+   {
+    "reference": "LEV.11.24-LEV.11.40",
+    "text_de": "Wer tote Tiere berührt oder trägt, ist unrein bis zum Abend; auch Geräte, Gefässe und Speisen können unrein werden.",
+    "reason_de": "Zweites Thema: Berühren statt Essen (Kriterien 1 und 2).",
+    "keywords": [
+     "ihre Kadaver berührt",
+     "unrein bis zum Abend"
+    ]
+   },
+   {
+    "reference": "LEV.11.41-LEV.11.47",
+    "text_de": "Auch Kleingetier am Boden dürfen sie nicht essen; JHWH begründet: Seid heilig, denn ich bin heilig.",
+    "reason_de": "Begründung und Unterschrift der ganzen Weisung (Kriterien 1, 2 und 3).",
+    "keywords": [
+     "alles Kleingetier, das auf der Erde wimmelt",
+     "Seid heilig, denn ich bin heilig"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die einzelnen Namen der Vögel und des Kleingetiers (11,13–19.22.29–30) – in den Abschnitten",
+   "Die einzelnen Geräte und Gefässe (11,32–38) – im Abschnitt 11,24–40"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-MOSE",
+   "FIG-AARON",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "places": [
+   "FIG-ORT-AEGYPTEN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "drei Lebensräume, tote Tiere, Kleingetier am Boden mit Begründung",
+     "range": "LEV.11.1-LEV.11.47",
+     "elements": [
+      {
+       "label": "ganz gespaltene Hufe und Wiederkäuen → essen; nur eines davon (Kamel, Klippdachs, Hase, Schwein) → unrein",
+       "ref": "LEV.11.1-LEV.11.8",
+       "role": "Auf dem Land"
+      },
+      {
+       "label": "Flossen und Schuppen → essen; sonst etwas Abscheuliches",
+       "ref": "LEV.11.9-LEV.11.12",
+       "role": "Im Wasser"
+      },
+      {
+       "label": "aufgezählte Vögel nicht essen; geflügeltes Kleingetier nur mit Sprungbeinen",
+       "ref": "LEV.11.13-LEV.11.23",
+       "role": "Vögel und geflügeltes Kleingetier"
+      },
+      {
+       "label": "berühren oder tragen → unrein bis zum Abend; auch Dinge werden unrein",
+       "ref": "LEV.11.24-LEV.11.40",
+       "role": "Tote Tiere"
+      },
+      {
+       "label": "nicht essen; «Seid heilig, denn ich bin heilig»; Unterschrift",
+       "ref": "LEV.11.41-LEV.11.47",
+       "role": "Kleingetier am Boden und Begründung"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "Mose und Aaron",
+        "refs": [
+         "LEV.11.1-LEV.11.2"
+        ]
+       },
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-GRUPPE-ISRAEL (durch Mose und Aaron)",
+        "refs": [
+         "LEV.11.2-LEV.11.47"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Erlaubnis und Verbot",
+        "ref": "LEV.11.2-LEV.11.23"
+       },
+       {
+        "kind": "Feststellung und Vorschrift",
+        "ref": "LEV.11.24-LEV.11.40"
+       },
+       {
+        "kind": "Aufforderung",
+        "ref": "LEV.11.44-LEV.11.45"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "etwas Abscheuliches",
+        "refs": [
+         "LEV.11.10",
+         "LEV.11.11",
+         "LEV.11.12",
+         "LEV.11.13",
+         "LEV.11.20",
+         "LEV.11.23",
+         "LEV.11.41",
+         "LEV.11.42"
+        ],
+        "role": "verklammernd: Urteil über Wassertiere ohne Flossen, Vögel und Kleingetier"
+       },
+       {
+        "word": "unrein bis zum Abend",
+        "refs": [
+         "LEV.11.24",
+         "LEV.11.25",
+         "LEV.11.27",
+         "LEV.11.28",
+         "LEV.11.31",
+         "LEV.11.32",
+         "LEV.11.39",
+         "LEV.11.40"
+        ],
+        "role": "verklammernd: dieselbe Folge bei jeder Berührung"
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "DEU.14.3-DEU.14.21"
+        ],
+        "note": "Eine ähnliche Liste der Tiere, kürzer und ohne die Regeln für Geräte und Gefässe."
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Alle fünf Abschnitte in Struktur, Momenten und Liste vertreten; Erlaubnis und Verbot richtig zugeordnet. Nach den Berichtigungen in den Abschnitten erneut verglichen. Zusammenfassung in beiden Sprachen ohne Befund.",
+   "changes_de": []
+  }
+ }
+]

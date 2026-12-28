@@ -58,6 +58,7 @@ D = ROOT / "data"
 sys.path.insert(0, str(ROOT / "scripts"))
 import _lib  # noqa: E402
 import localizations  # noqa: E402
+import refs  # noqa: E402
 import zitate  # noqa: E402
 sys.path.insert(0, str(ROOT / "scripts/authoring"))
 import lukas_einheitlich  # noqa: E402
@@ -141,6 +142,9 @@ def check_gist(u, errs):
     sid, g = u["suffix"], (u.get("gsw") or {}).get("gist_de")
     if g and not u.get("gist_de"):
         errs.append(f"{sid}: gsw.gist_de ohne gist_de")
+    for lang, txt in (("de", u.get("gist_de") or ""), ("gsw", g or "")):   # Kernaussage, keine Nacherzählung (docs/VERDICHTUNG.md)
+        if len(txt.split()) > 45:
+            errs.append(f"{sid}: gist_de ({lang}) hat {len(txt.split())} Wörter: in der Regel ein Satz, höchstens 45 Wörter")
     for lang, txt in (("de", u.get("gist_de")), ("gsw", g)):
         if txt:
             for _, q, kind in zitate.check({"gist_de": txt}, lang, layers(), u["reference"]):
@@ -230,7 +234,12 @@ def check_structure(u, errs):
                 errs.append(f"{xid}: Merkmal {k}: Liste von Objekten mit Schlüsseln aus {sorted(FEATURE_KEYS)} verlangt")
             for i in v if isinstance(v, list) else []:
                 for r in ([i["ref"]] if isinstance(i, dict) and i.get("ref") else []) + (i.get("refs") or [] if isinstance(i, dict) else []):
-                    if k not in ("crossref", "leitwort") and not set(verses(r)) <= unit_vs:
+                    if k in ("crossref", "leitwort"):
+                        try:
+                            refs.parse(r)
+                        except refs.RefError as e:
+                            errs.append(f"{xid}: Merkmal {k}: {e}")
+                    elif not set(verses(r)) <= unit_vs:
                         errs.append(f"{xid}: Merkmal {k}: Stelle {r} liegt nicht in der Einheit")
         rv = set(verses(x["range"])) if x.get("range") else unit_vs
         if not rv or not rv <= unit_vs:
@@ -238,6 +247,9 @@ def check_structure(u, errs):
         els = x.get("elements") or []
         if len(els) < 2 and x.get("pattern") not in ("space", "figure"):
             errs.append(f"{xid}: weniger als 2 Glieder")
+        if x.get("pattern") == "sequence" and x.get("visual") == "scenes":   # die App lässt diese Glieder ordnen (Weg «Entdecken»)
+            for l in sorted({e["label"] for e in els if e.get("label") and sum(y.get("label") == e["label"] for y in els) > 1}):
+                errs.append(f"{xid}: zwei Glieder heissen gleich («{l}»); sagen, wer oder was jeweils gemeint ist")
         for i, e in enumerate(els, 1):
             if not e.get("label"):
                 errs.append(f"{xid}: Glied {i} ohne label")
