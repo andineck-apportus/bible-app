@@ -49,7 +49,7 @@
      ],
      "genre": [
       {
-       "note": "Die Forschung sieht darin einen Hymnus; der Text selbst nennt ihn nicht so."
+       "note": "In der Auslegung gilt der Abschnitt oft als Hymnus; der Text selbst nennt ihn nicht so."
       }
      ],
      "leitwort": [
@@ -117,7 +117,7 @@
      {
       "label": "er ist vor allem, und alles hat in ihm Bestand",
       "ref": "COL.1.17",
-      "role": "Folgerung"
+      "role": "dazu"
      }
     ],
     "visual": "outline",
@@ -168,7 +168,7 @@
   },
   {
    "reference": "COL.1.18",
-   "text_de": "Er ist das Haupt des Leibes, der Gemeinde, der Anfang, der Erstgeborene aus den Toten, damit er in allem der Erste wird.",
+   "text_de": "Er ist das Haupt des Leibes, der Gemeinde; er ist der Anfang, der Erstgeborene aus den Toten, damit er in allem der Erste wird.",
    "reason_de": "Übergang von der Schöpfung zur Gemeinde (Kriterium 2 und 3).",
    "keywords": [
     "das Haupt des Leibes, der Gemeinde",
@@ -203,9 +203,201 @@
    "fingerprint": "a274c9d740d8f4c9"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bestätigt: Schöpfung und Versöhnung mit ihren Begründungen; die Einteilung in zwei Teile ist als Vorschlag gekennzeichnet, «die ganze Fülle» bleibt offen, die Versöhnung bleibt Absicht.",
+  "changes_de": [
+   "1,18: «Haupt des Leibes, der Gemeinde, der Anfang» → zwei Sätze, weil «der Anfang» sonst zur Gemeinde gelesen wird",
+   "1,17: «Folgerung» → «dazu», der Vers schliesst mit «und» an (Struktur)",
+   "«Die Forschung sieht darin einen Hymnus» → «gilt oft als Hymnus», weil es nicht für alle gilt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "COL.1.15-COL.1.17",
+      "text_de": "Er ist das Bild des unsichtbaren Gottes, der Erstgeborene der ganzen Schöpfung; in ihm, durch ihn und auf ihn hin ist alles erschaffen, und alles hat in ihm Bestand.",
+      "reason_de": "Erster Teil: Christus und die Schöpfung (Kriterium 1, 2 und 4, structure s2).",
+      "keywords": [
+       "das Bild des unsichtbaren Gottes",
+       "der Erstgeborene der ganzen Schöpfung",
+       "alles hat in ihm Bestand"
+      ]
+     },
+     {
+      "reference": "COL.1.18",
+      "text_de": "Er ist das Haupt des Leibes, der Gemeinde, der Anfang, der Erstgeborene aus den Toten, damit er in allem der Erste wird.",
+      "reason_de": "Übergang von der Schöpfung zur Gemeinde (Kriterium 2 und 3).",
+      "keywords": [
+       "das Haupt des Leibes, der Gemeinde",
+       "der Erstgeborene aus den Toten"
+      ]
+     },
+     {
+      "reference": "COL.1.19-COL.1.20",
+      "text_de": "Es gefiel der ganzen Fülle, in ihm zu wohnen und durch ihn alles auf ihn hin zu versöhnen; er hat Frieden gestiftet durch das Blut seines Kreuzes.",
+      "reason_de": "Zweiter Teil: Christus und die Versöhnung (Kriterium 1 und 2, structure s3).",
+      "keywords": [
+       "es gefiel der ganzen Fülle",
+       "alles auf ihn hin zu versöhnen",
+       "Frieden gestiftet durch das Blut seines Kreuzes"
+      ]
+     }
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "parallel",
+       "subtype": "zwei Teile: Erstgeborener der Schöpfung ↔ Erstgeborener aus den Toten",
+       "range": "COL.1.15-COL.1.20",
+       "elements": [
+        {
+         "label": "Er ist das Bild des unsichtbaren Gottes, der Erstgeborene der ganzen Schöpfung",
+         "ref": "COL.1.15-COL.1.17",
+         "role": "Schöpfung",
+         "child": "s2"
+        },
+        {
+         "label": "Er ist das Haupt des Leibes, der Gemeinde",
+         "ref": "COL.1.18",
+         "role": "Übergang"
+        },
+        {
+         "label": "Er ist der Anfang, der Erstgeborene aus den Toten",
+         "ref": "COL.1.18-COL.1.20",
+         "role": "Versöhnung",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-PAULUS",
+          "to": "FIG-GRUPPE-GLAUBENDE"
+         }
+        ],
+        "genre": [
+         {
+          "note": "Die Forschung sieht darin einen Hymnus; der Text selbst nennt ihn nicht so."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "alles",
+          "refs": [
+           "COL.1.16",
+           "COL.1.17",
+           "COL.1.18",
+           "COL.1.20"
+          ],
+          "role": "Umfang der Schöpfung und der Versöhnung"
+         },
+         {
+          "word": "in ihm, durch ihn, auf ihn hin",
+          "refs": [
+           "COL.1.16",
+           "COL.1.17",
+           "COL.1.19",
+           "COL.1.20"
+          ],
+          "role": "in beiden Teilen"
+         },
+         {
+          "word": "der Erstgeborene",
+          "refs": [
+           "COL.1.15",
+           "COL.1.18"
+          ],
+          "role": "Anfang beider Teile"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "COL.1.19",
+          "note": "Wer oder was mit «der ganzen Fülle» gemeint ist, legt der Vers nicht fest; vgl. [[COL.2.9]]."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "proposal",
+       "source_de": "Strukturkatalog (2026-10-24), Bücherübersicht Kol: «Hymnus in zwei Strophen [[COL.1.15-COL.1.20]]» – Beobachtung der Auslegung; die Wiederholungen stehen im Text, die Einteilung in zwei Teile ist ein Vorschlag"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "wer er ist ← alles in ihm erschaffen",
+       "range": "COL.1.15-COL.1.17",
+       "elements": [
+        {
+         "label": "das Bild des unsichtbaren Gottes, der Erstgeborene der ganzen Schöpfung",
+         "ref": "COL.1.15",
+         "role": "wer er ist"
+        },
+        {
+         "label": "denn in ihm wurde alles erschaffen, im Himmel und auf der Erde, das Sichtbare und das Unsichtbare, ob Throne oder Herrschaften, Mächte oder Gewalten",
+         "ref": "COL.1.16",
+         "role": "Grund"
+        },
+        {
+         "label": "alles ist durch ihn und auf ihn hin erschaffen",
+         "ref": "COL.1.16",
+         "role": "Grund, zusammengefasst"
+        },
+        {
+         "label": "er ist vor allem, und alles hat in ihm Bestand",
+         "ref": "COL.1.17",
+         "role": "Folgerung"
+        }
+       ],
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "cause",
+       "subtype": "wer er ist ← die ganze Fülle in ihm",
+       "range": "COL.1.18-COL.1.20",
+       "elements": [
+        {
+         "label": "der Anfang, der Erstgeborene aus den Toten, damit in allem er der Erste wird",
+         "ref": "COL.1.18",
+         "role": "wer er ist, mit Ziel"
+        },
+        {
+         "label": "denn es gefiel der ganzen Fülle, in ihm zu wohnen",
+         "ref": "COL.1.19",
+         "role": "Grund"
+        },
+        {
+         "label": "und durch ihn alles auf ihn hin zu versöhnen, sei es auf der Erde oder im Himmel",
+         "ref": "COL.1.20",
+         "role": "Grund"
+        },
+        {
+         "label": "er hat Frieden gestiftet durch das Blut seines Kreuzes",
+         "ref": "COL.1.20",
+         "role": "wodurch"
+        }
+       ],
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

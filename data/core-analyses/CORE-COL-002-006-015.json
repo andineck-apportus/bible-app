@@ -129,18 +129,18 @@
    {
     "id": "s3",
     "pattern": "contrast",
-    "subtype": "wonach?",
+    "subtype": "wonach ↔ wonach nicht",
     "range": "COL.2.8",
     "elements": [
      {
       "label": "durch die Philosophie und leeren Betrug, nach der Überlieferung der Menschen, nach den Elementen der Welt",
       "ref": "COL.2.8",
-      "role": "nicht"
+      "role": "wonach"
      },
      {
-      "label": "nach Christus",
+      "label": "nicht nach Christus",
       "ref": "COL.2.8",
-      "role": "sondern"
+      "role": "wonach nicht"
      }
     ],
     "visual": "columns",
@@ -168,7 +168,7 @@
       "role": "3"
      },
      {
-      "label": "tot in den Verfehlungen; mit ihm lebendig gemacht: alle Verfehlungen vergeben",
+      "label": "tot in den Verfehlungen und im Unbeschnittensein eures Fleisches; mit ihm lebendig gemacht: alle Verfehlungen vergeben",
       "ref": "COL.2.13",
       "role": "4"
      },
@@ -222,7 +222,8 @@
  ],
  "omitted_de": [
   "Die Bilder «verwurzelt», «aufgebaut», «gefestigt» ([[COL.2.7]]) – Ausführung, in structure",
-  "Ob «in ihm» ([[COL.2.15]]) Christus oder das Kreuz meint – steht als Entscheid beim Vers"
+  "Ob «in ihm» ([[COL.2.15]]) Christus oder das Kreuz meint – steht als Entscheid beim Vers",
+  "Näheres zur Beschneidung ohne Hände: das Ablegen des Leibes aus Fleisch, die Beschneidung Christi ([[COL.2.11]]) – in structure"
  ],
  "persons": [
   "FIG-PAULUS",
@@ -245,6 +246,15 @@
   "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bestätigt: Aufruf, Warnung, Grund und die Reihe dessen, was geschehen ist; «Elemente der Welt» und «in ihm» (2,15) bleiben offen.",
+  "changes_de": [
+   "2,8: Die Rollen «nicht ↔ sondern» kehrten die Aussage um → «wonach ↔ wonach nicht» (Struktur)",
+   "2,12–13 und 2,15: «der ihn von den Toten auferweckt hat», «im Unbeschnittensein ihres Fleisches» und «in ihm» in der Zusammenfassung ergänzt"
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-28",
@@ -253,7 +263,182 @@
     "omitted_de": [
      "Die Bilder «verwurzelt», «aufgebaut», «gefestigt» ([[COL.2.7]]) – Ausführung, in structure",
      "Ob in [[COL.2.14-COL.2.15]] Gott oder Christus handelt – steht als Entscheid beim Vers"
-    ]
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "argument",
+       "subtype": "Aufruf → Warnung → Grund → was geschehen ist",
+       "range": "COL.2.6-COL.2.15",
+       "elements": [
+        {
+         "label": "Wie ihr Christus Jesus, den Herrn, angenommen habt, so lebt in ihm",
+         "ref": "COL.2.6-COL.2.7",
+         "role": "Aufruf",
+         "child": "s2"
+        },
+        {
+         "label": "Passt auf, dass euch niemand als Beute wegführt",
+         "ref": "COL.2.8",
+         "role": "Warnung",
+         "child": "s3"
+        },
+        {
+         "label": "Denn in ihm wohnt die ganze Fülle der Gottheit leibhaftig, und in ihm seid ihr erfüllt; er ist das Haupt jeder Macht und Gewalt",
+         "ref": "COL.2.9-COL.2.10",
+         "role": "Grund"
+        },
+        {
+         "label": "Was in ihm und mit ihm geschehen ist",
+         "ref": "COL.2.11-COL.2.15",
+         "role": "Grund, ausgeführt",
+         "child": "s4"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-PAULUS",
+          "to": "FIG-GRUPPE-GLAUBENDE"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "in ihm, mit ihm",
+          "refs": [
+           "COL.2.6",
+           "COL.2.7",
+           "COL.2.9",
+           "COL.2.10",
+           "COL.2.11",
+           "COL.2.12",
+           "COL.2.13",
+           "COL.2.15"
+          ],
+          "role": "trägt den Abschnitt"
+         },
+         {
+          "word": "Fülle, erfüllt",
+          "refs": [
+           "COL.1.19",
+           "COL.2.9",
+           "COL.2.10"
+          ],
+          "role": "die Fülle in ihm, die Kolosser erfüllt"
+         },
+         {
+          "word": "Mächte und Gewalten",
+          "refs": [
+           "COL.1.16",
+           "COL.2.10",
+           "COL.2.15"
+          ],
+          "role": "erschaffen, unter dem Haupt, entwaffnet"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "COL.2.8",
+          "note": "Was die «Elemente der Welt» sind, ist umstritten; die Übersetzung lässt es offen."
+         },
+         {
+          "ref": "COL.2.15",
+          "note": "«In ihm» kann Christus oder das Kreuz meinen."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "wie sie in ihm leben sollen",
+       "range": "COL.2.7",
+       "elements": [
+        {
+         "label": "verwurzelt und aufgebaut in ihm",
+         "ref": "COL.2.7",
+         "role": "1"
+        },
+        {
+         "label": "gefestigt im Glauben, wie ihr es gelernt habt",
+         "ref": "COL.2.7",
+         "role": "2"
+        },
+        {
+         "label": "überreich an Dank",
+         "ref": "COL.2.7",
+         "role": "3"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "contrast",
+       "subtype": "wonach?",
+       "range": "COL.2.8",
+       "elements": [
+        {
+         "label": "durch die Philosophie und leeren Betrug, nach der Überlieferung der Menschen, nach den Elementen der Welt",
+         "ref": "COL.2.8",
+         "role": "nicht"
+        },
+        {
+         "label": "nach Christus",
+         "ref": "COL.2.8",
+         "role": "sondern"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      },
+      {
+       "id": "s4",
+       "pattern": "series",
+       "subtype": "was in ihm und mit ihm geschehen ist",
+       "range": "COL.2.11-COL.2.15",
+       "elements": [
+        {
+         "label": "beschnitten mit einer Beschneidung, die nicht mit Händen gemacht ist, durch das Ablegen des Leibes aus Fleisch, durch die Beschneidung Christi",
+         "ref": "COL.2.11",
+         "role": "1"
+        },
+        {
+         "label": "mit ihm begraben in der Taufe",
+         "ref": "COL.2.12",
+         "role": "2"
+        },
+        {
+         "label": "mit ihm auferweckt durch den Glauben an das Wirken Gottes, der ihn von den Toten auferweckt hat",
+         "ref": "COL.2.12",
+         "role": "3"
+        },
+        {
+         "label": "tot in den Verfehlungen; mit ihm lebendig gemacht: alle Verfehlungen vergeben",
+         "ref": "COL.2.13",
+         "role": "4"
+        },
+        {
+         "label": "der Schuldschein, der gegen uns stand, ausgelöscht, aus dem Weg geräumt, ans Kreuz genagelt",
+         "ref": "COL.2.14",
+         "role": "5"
+        },
+        {
+         "label": "die Mächte und Gewalten entwaffnet, öffentlich blossgestellt, in ihm über sie triumphiert",
+         "ref": "COL.2.15",
+         "role": "6"
+        }
+       ],
+       "visual": "stairs",
+       "basis": "text"
+      }
+     ]
+    }
    }
   }
  ]
