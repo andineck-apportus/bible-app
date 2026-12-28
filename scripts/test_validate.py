@@ -1,25 +1,21 @@
-"""Negativtests für scripts/validate.py: Kopie der Daten mit gezielt eingebauten Fehlern."""
+"""Negativtests für scripts/validate.py: Ausschnitt der Daten mit gezielt eingebauten Fehlern. Den ganzen Bestand prüft scripts/validate.py."""
 import atexit
 import contextlib
 import json
 import os
 import pathlib
-import queue
 import re
 import shutil
 import subprocess
 import sys
 import tempfile
-import threading
 from concurrent.futures import ThreadPoolExecutor
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import prose_refs  # noqa: E402
 import refs  # noqa: E402
-
-UEBERSETZT = {p.name.split("-")[1] for p in (ROOT / "data/translations").glob("TRANS-*-WORKING.json")}
-# Beispiel für ein Buch ohne eigene Übersetzung; None, sobald alle Bücher übersetzt sind
-UNUEBERSETZT = next((b[0] for b in refs.BOOKS if b[0] not in UEBERSETZT), None)
+import versbestand  # noqa: E402
 
 
 def run(root):
@@ -27,66 +23,85 @@ def run(root):
                           env={**os.environ, "BIBLE_APP_ROOT": str(root)})
 
 
-ORDNER = ("data", "data-nc", "vendor", "app/lesefluss/welt")
+# Was die Fälle lesen, ändern oder neu nennen. Wer einen Fall ergänzt, trägt seine Dateien hier ein; worauf sie verweisen, nimmt _vorlage() dazu.
+BEISPIELE = """
+annotations/MACULA-SBLGNT-MRK-001 assessments/edition-agreement-mrk/ASMSET-EDA-MRK-003 background/BG-MRK-0001
+core-analyses/CORE-LUK-015-011-032 findings/FIND-LP-0001 findings/FIND-LP-0004 findings/FIND-LUK-0508
+localizations/gsw-u-sd-chzh/FIND-LP-0001 localizations/gsw-u-sd-chzh/INT-LP-0001 localizations/gsw-u-sd-chzh/L10N-GSW-ZH-REFL-LUK-0018
+navigation/NAV-PROT66-KJV processes/PROC-UEBERSETZUNG processes/PROC-WEITERDENKEN receptions/RCPT-LUK-0001 receptions/RCPT-LUK-0002
+reflections/REFL-LUK-0007 reflections/REFL-LUK-0017 reflections/REFL-LUK-0020 reflections/REFL-LUK-0021 reflections/REFL-LUK-0023
+relations/REL-MRK-0001 sources/* textual-decisions/HOTTP-RUT tokens/WLC-RUT-001
+translations/TRANS-MAT-005-001-048-DE-WORKING translations/TRANS-MAT-006-005-015-DE-WORKING translations/TRANS-MAT-012-001-050-GSW-ZH-WORKING
+translations/TRANS-MRK-003-*-DE-WORKING translations/TRANS-MRK-007-001-037-DE-WORKING translations/TRANS-MRK-016-001-020-DE-WORKING
+translations/TRANS-RUT-004-001-022-DE-WORKING works/WORK-MRK
+""".split()
+VORSATZ = {"tokens": "TOKSET-", "annotations": "ANN-", "counts": "COUNT-"}   # dort steht der Anfang der ID nicht im Dateinamen
 
 
 def _vorlage():
-    """Einmal angelegte Vorlage für die Kopien. Von Büchern ohne eigene Übersetzung bleiben Token- und Annotationssätze als leere Hüllen
-    (alle IDs vorhanden, keine Wörter), und ihre Lesarten, die auf diese Wörter verweisen, fehlen (Apparat, Bewertung der Ausgaben,
-    STEPBible): Kein Negativtest berührt sie, und jede Kopie wäre sonst mehr als doppelt so gross. Die vollständigen
-    Daten prüft scripts/validate.py selbst; dass die Vorlage für sich fehlerfrei ist, zeigt der Lauf mit den zulässigen Fällen."""
+    """Ausschnitt der Daten für die Fälle: BEISPIELE und alles, worauf sie verweisen, dazu das, was validate.py ohne Verweis beizieht (frühere
+    Fassungen, Versbestand, Bibeltext zu Zitaten, je Quelle eine der Dateien, für die sie verwendet ist). Damit hängt die Laufzeit nicht
+    davon ab, wie viele Bücher übersetzt sind. Dass der Ausschnitt für sich fehlerfrei ist und keine der erwarteten Meldungen
+    schon ohne den eingebauten Fehler kommt, zeigt der Lauf GRUND."""
     ziel = pathlib.Path(tempfile.mkdtemp(prefix="bible-vorlage-"))
     atexit.register(shutil.rmtree, ziel, ignore_errors=True)
-    for d in ORDNER:
-        shutil.copytree(ROOT / d, ziel / d)
-    for ordner, feld, leer in (("tokens", "tokens", []), ("annotations", "entries", {})):
-        for p in (ziel / "data" / ordner).glob("*.json"):
-            if re.search(r"(?:SBLGNT|WLC|TAGNT)-([1-3]?[A-Z]{2,3})-", p.name).group(1) not in UEBERSETZT:
-                write(p, {**json.loads(p.read_text(encoding="utf-8")), feld: leer})
-    for muster in ("variants/sblgntapp-*", "assessments/edition-agreement-*", "tagged-alignments/TALIGN-*.json"):
-        for p in (ziel / "data").glob(muster):
-            if p.stem.rsplit("-", 1)[1].upper() not in UEBERSETZT:
-                shutil.rmtree(p) if p.is_dir() else p.unlink()
-    for p in ziel.rglob("*"):
-        if p.is_file():
-            p.chmod(0o444)   # wer an write() vorbei in eine Kopie schreibt, scheitert, statt die Vorlage zu verändern
+    datei = {VORSATZ.get(p.parent.name, "") + p.stem: p for d in ("data", "data-nc") for p in (ROOT / d).rglob("*.json") if "localizations" not in p.parts}
+    da, offen = set(), []
+
+    def dazu(pfade):
+        neu = set(pfade) - da
+        da.update(neu)
+        offen.extend(neu)
+
+    def verweise():
+        while offen:
+            p = offen.pop()
+            r = json.loads(p.read_text(encoding="utf-8")) if p.suffix == ".json" else {}
+            if "imported_records" in r:   # Ausgaben zählen alle ihre Wortlisten auf, also die ganze Bibel: Diese Liste folgt dem Ausschnitt
+                gekuerzt[p] = r
+                r = {k: v for k, v in r.items() if k != "imported_records"}
+            text = json.dumps(r, ensure_ascii=False)
+            ids = {re.sub(r"^TOK-(.+-\d{3})-\d{3}-\d{3}$", r"TOKSET-\1", x) for x in re.findall(r'"([A-Z][\w-]+)[":@]', text)}   # auch «VAR-…:R1», «PROC-…@1.4»
+            dazu(datei[x] for x in ids if x in datei)
+            dazu((ROOT / "data/versions").glob(f"{r.get('id')}.jsonl"))
+            if r.get("translation_kind") == "literal_original_working" and r.get("based_on_edition") == "ED-SBLGNT":
+                b = r["reference"][:3]
+                dazu(x for m in (f"tokens/SBLGNT-{b}-*", *(f"witness-texts/CNTR-GA{z}-{b}" for z in versbestand.ZEUGEN)) for x in (ROOT / "data").glob(f"{m}.json"))
+            if r.get("type") in ("text_unit", "core_analysis", "reflection", "localization"):   # Zitate stehen im Bibeltext der Stelle und der Marken
+                for ref in {x for x in (r.get("range"), r.get("reference"), *prose_refs.marks(text)) if refs.is_canonical(x)}:
+                    (b, von, _), (_, bis, _) = refs.parse(ref)
+                    dazu(x for x in (ROOT / "data/translations").glob(f"TRANS-{b}-*-WORKING.json") if von is None or von <= int(x.stem.split("-")[2]) <= bis)
+
+    gekuerzt = {}
+    for muster in BEISPIELE:
+        treffer = list((ROOT / "data").glob(f"{muster}.json"))
+        assert treffer, f"BEISPIELE: {muster} gibt es nicht"
+        dazu(treffer)
+    verweise()
+    for p in sorted((ROOT / "data/sources").glob("*.json")):
+        kat = json.loads(p.read_text(encoding="utf-8")).get("catalog") or {}
+        for muster in kat.get("used_in", []) if kat.get("use") == "used" else []:
+            treffer = set(ROOT.glob(muster))
+            if treffer and not treffer & da:
+                dazu([min(treffer, key=lambda x: (x.stat().st_size, x.name))])
+                verweise()
+    ids = {i for i, p in datei.items() if p in da}
+    for p in da:
+        z = ziel / p.relative_to(ROOT)
+        z.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(p, z)
+        if p in gekuerzt:
+            write(z, {**gekuerzt[p], "imported_records": [x for x in gekuerzt[p]["imported_records"] if x in ids]})
     return ziel
-
-
-FREI, ANLEGEN = queue.LifoQueue(), threading.Lock()
-
-
-def _dateien(root):
-    return {os.path.relpath(os.path.join(o, f), root): os.stat(os.path.join(o, f)).st_ino
-            for d in ORDNER for o, _, fs in os.walk(root / d) for f in fs}
 
 
 @contextlib.contextmanager
 def arbeitskopie():
-    """Eigener Ordnerbaum mit festen Verweisen auf die Dateien der Vorlage: gleicher Inhalt, ohne ihn zu kopieren. Nach dem Lauf wird
-    jede Datei, die nicht mehr die der Vorlage ist (geändert, neu oder gelöscht), zurückgesetzt; der Baum dient dem nächsten Fall."""
-    try:
-        root = FREI.get_nowait()
-    except queue.Empty:
-        with ANLEGEN:   # nacheinander: gleichzeitiges Anlegen bremst sich gegenseitig
-            root = pathlib.Path(tempfile.mkdtemp(prefix="bible-kopie-"))
-            atexit.register(shutil.rmtree, root, ignore_errors=True)
-            for d in ORDNER:
-                shutil.copytree(VORLAGE / d, root / d, copy_function=os.link)
-    try:
-        yield root
-    finally:
-        ist = _dateien(root)
-        for rel in ist.keys() | SOLL.keys():
-            if ist.get(rel) != SOLL.get(rel):
-                (root / rel).unlink(missing_ok=True)
-                if rel in SOLL:
-                    os.link(VORLAGE / rel, root / rel)
-        assert _dateien(root) == SOLL, "Kopie nicht zurückgesetzt"
-        FREI.put(root)
+    with tempfile.TemporaryDirectory(prefix="bible-kopie-") as tmp:
+        yield pathlib.Path(shutil.copytree(VORLAGE, pathlib.Path(tmp) / "kopie"))
 
 
-# Je eingebauter Fehler (mutate) eine eigene Kopie der Daten und ein Lauf, vier gleichzeitig; mehrere Fälle können denselben Lauf auswerten.
+# Je eingebauter Fehler (mutate) eine eigene Kopie der Vorlage und ein Lauf, vier gleichzeitig; mehrere Fälle können denselben Lauf auswerten.
 POOL, LAEUFE, FAELLE = ThreadPoolExecutor(min(4, os.cpu_count() or 1)), {}, []
 
 
@@ -104,14 +119,13 @@ def _lauf(mutate):
 
 
 def write(path, obj):
-    """Schreibt immer eine neue Datei: Die Kopien teilen sich ihre Dateien mit der Vorlage (siehe arbeitskopie)."""
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.unlink(missing_ok=True)
     path.write_text(json.dumps(obj, ensure_ascii=False), encoding="utf-8")
 
 
 VORLAGE = _vorlage()
-SOLL = _dateien(VORLAGE)
+# Beispiel für ein Buch ohne eigene Übersetzung (im Ausschnitt)
+UNUEBERSETZT = next(b[0] for b in refs.BOOKS if not any((VORLAGE / "data/translations").glob(f"TRANS-{b[0]}-*-WORKING.json")))
 
 
 def core_refs_nc(root):
@@ -211,8 +225,7 @@ def lost_version(root):
     (root / "data/translations/TRANS-MAT-005-001-048-DE-WORKING.json").unlink()
 
 
-baseline = run(ROOT)
-assert baseline.returncode == 0, baseline.stdout + baseline.stderr
+GRUND = POOL.submit(_lauf, lambda root: None)   # ohne eingebauten Fehler
 case("Fassung am Werkzeug vorbei geändert", bad_version, "ausserhalb von scripts/fassungen.py geändert")
 case("Veröffentlichte Fassung verschwunden", lost_version, "dürfen nicht verschwinden")
 case("Kern verweist auf NC", core_refs_nc, "verweist aus dem freien Kern auf NC-Datensatz")
@@ -327,7 +340,7 @@ def good_weiterdenken(root):
     upd("data/reflections/REFL-LUK-0017.json", lambda d: d.update({"question_de": "Warum fragt Maria: «Wie wird das geschehen?»"}))
     upd("data/receptions/RCPT-LUK-0001.json", lambda d: d.update({"tradition": "church_teaching"}))
     upd("data/receptions/RCPT-LUK-0002.json", lambda d: d.update({"text_de": d["text_de"] + " Vgl. Polykarp, Brief an die Philipper 7,1."}))
-    upd("data/reflections/REFL-LUK-0023.json", lambda d: d.update({"note_de": f"Vgl. «Erfundenes Zitat zur Probe» ([[{UNUEBERSETZT}.1.1]])."} if UNUEBERSETZT else {}))
+    upd("data/reflections/REFL-LUK-0023.json", lambda d: d.update({"note_de": f"Vgl. «Erfundenes Zitat zur Probe» ([[{UNUEBERSETZT}.1.1]])."}))
 
 
 case("Frage ohne Fragezeichen", bad_weiterdenken, "question_de fehlt oder ist keine Frage")
@@ -344,7 +357,7 @@ with arbeitskopie() as root:
     assert res.returncode == 0, ("zulässige Weiterdenken-Fälle", out[-800:])
     assert "reflections/REFL-LUK-0017.json" not in out, ("Frage mit «…?» oder Zitat gemeldet", out[-800:])
     assert "Philipper 7,1" not in out, ("Stelle im Werktitel als fehlende Marke gemeldet", out[-800:])
-    assert not UNUEBERSETZT or re.search(r"WARN: data/reflections/REFL-LUK-0023\.json: note_de: Zitat «Erfundenes Zitat zur Probe».*nicht übersetzt", out), ("Zitat aus unübersetztem Buch nur als Hinweis", out[-800:])
+    assert re.search(r"WARN: data/reflections/REFL-LUK-0023\.json: note_de: Zitat «Erfundenes Zitat zur Probe».*nicht übersetzt", out), ("Zitat aus unübersetztem Buch nur als Hinweis", out[-800:])
 case("Strittige Stelle nicht beurteilt", bad_strittig, "nicht beurteilt (decisions[].disputed oder disputed_unchanged)")
 case("Strittige Stelle beim falschen Vers", bad_strittig, "gehört nicht zu RUT.4.")
 case("Strittige Stelle ohne andere Möglichkeit", bad_strittig, "strittige Stelle ohne andere Möglichkeit")
@@ -363,8 +376,10 @@ case("Verwendete Quelle ohne Dateien", used_without_files, "passt auf keine Date
 case("NC-Quelle im freien Kern", nc_in_core, "nicht kommerzielle Quelle im freien Kern")
 
 
-
+code_, grund_ = GRUND.result()
+assert code_ == 0, ("Ausschnitt ohne eingebauten Fehler", grund_[-2000:])
 for name_, mutate_, expect_ in FAELLE:
+    assert expect_ not in grund_, (name_, "Meldung kommt auch ohne den eingebauten Fehler")
     code_, out_ = LAEUFE[mutate_].result()
     assert code_ != 0 and expect_ in out_, (name_, out_[-500:])
 print("PASS: validator negative tests (NC-Trennung, Annotation, Bewertung, Bibelstelle, Hintergrund, Übersetzungsentscheidung, Lokalisierung inkl. veraltet, Stellen-Marken, Überschneidung, Quellenkatalog, Weiterdenken inkl. Zitate wörtlich, Prüfvermerk, strittige Stellen des AT, «…?», Kirchliche Lehre, Werktitel)")

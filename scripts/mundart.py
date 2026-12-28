@@ -17,7 +17,7 @@ import re
 import sys
 from collections import Counter, defaultdict
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.environ.get("BIBLE_APP_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 # Abgelöste Form -> gültige Form, je mit Regel (Abschnitt in docs/ZUERITUEUETSCH.md). Kleinschreibung; Gross am
 # Satzanfang wird mitgeprüft.
