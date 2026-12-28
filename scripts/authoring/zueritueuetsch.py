@@ -84,11 +84,11 @@ MT = {
     6: "Du aber, wänn du bätisch, gang i dini Chammer, mach d Tür zue und bätt zu diim Vatter, wo im Verborgne isch; und diin Vatter, wo is Verborgne gseet, wird s dir vergälte.",
     7: "Wänn ir bätted, söled ir nöd plappere wie d Heide; die meined nämli, si wärded erhört, wänn si vil Wort mached.",
     8: "Mached s also nöd wie sii; öie Vatter weiss nämli, was ir bruuched, bevor ir en drum bitted.",
-    9: "Eso söled ir also bätte: Öise Vatter i de Himmel, diin Name söll gheiliget wärde,",
+    9: "Eso söled ir also bätte: ‹Öise Vatter i de Himmel, diin Name söll gheiliget wärde,",
     10: "diis Riich söll choo, diin Wile söll gscheh, wie im Himmel, eso au uf de Erde.",
     11: "Öises täglich Broot gib üs hüt.",
     12: "Und vergib öis öisi Schulde, wie au mir öise Schuldner vergää händ.",
-    13: "Und füer öis nöd i d Versuechig, sondern rett öis vor em Bööse.",
+    13: "Und füer öis nöd i d Versuechig, sondern rett öis vor em Bööse.›",
     14: "Wänn ir nämli de Lüüt iri Fääler vergänd, wird eu eue himmlisch Vatter au vergää;",
     15: "wänn ir aber de Lüüt nöd vergänd, wird au öie Vatter öii Fääler nöd vergää.",
 }
@@ -132,10 +132,10 @@ w("translations", {"id": "TRANS-MAT-006-005-015-GSW-ZH-WORKING", **COMMON, "tags
 
 # ---------------------------------------------------------------- Lukas 11,1–4
 LK = {
-    1: "Und es isch gsii, won er amene Ort am Bätte gsii isch: Won er ufghört hät, hät eine vo sine Jünger zu ihm gseit: Herr, leer öis bätte, wie au de Johannes sini Jünger glehrt hät.",
-    2: "Er hät zu ine gseit: Wänn ir bätted, säged: Vatter, diin Name söll gheiliget wärde, diis Riich söll choo.",
+    1: "Und es isch gsii, won er amene Ort am Bätte gsii isch: Won er ufghört hät, hät eine vo sine Jünger zu ihm gseit: «Herr, leer öis bätte, wie au de Johannes sini Jünger glehrt hät.»",
+    2: "Er hät zu ine gseit: «Wänn ir bätted, säged: ‹Vatter, diin Name söll gheiliget wärde, diis Riich söll choo.",
     3: "Öises täglich Broot gib üs Taag für Taag.",
-    4: "Und vergib öis öisi Sünde, dänn au mir sälber vergänd jedem, wo öis öppis schuldig isch; und füer öis nöd i d Versuechig.",
+    4: "Und vergib öis öisi Sünde, dänn au mir sälber vergänd jedem, wo öis öppis schuldig isch; und füer öis nöd i d Versuechig.›»",
 }
 LK_DEC = [
     dec("Lk 11,1", "Und es isch gsii", "literal", "Καὶ ἐγένετο", note="Lukanische Erzählformel; in Mundart ungewohnt, aber möglich."),

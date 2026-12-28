@@ -58,7 +58,7 @@ def parse(markup):
         target = m.group(1) or m.group(3)
         lead = ""
         if m.group(3):  # vorangestellte Satzzeichen («, „, () gehören zum Text, nicht zur Zuordnung
-            lead = re.match(r"^[«»„“\"'(–-]*", target).group(0)
+            lead = re.match(r"^[«»‹›„“\"'(–-]*", target).group(0)
             target = target[len(lead):]
         pos, kind = _positions(m.group(2) or m.group(4))
         if pos not in links:

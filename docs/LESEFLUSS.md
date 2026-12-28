@@ -105,7 +105,8 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 30. **Was einen Ton startet, hält ihn auch an,** am selben Knopf. Ist der Knopf nicht mehr zu sehen, hört der Ton auf.
 31. **Keine Fachzeichen ohne Erklärung.** ⟦ ⟧ bleibt in den Daten; gezeigt wird ein Strich am Rand mit «Fehlt in den ältesten Handschriften»,
     einmal am Anfang der Stelle, auch wenn sie mitten im Vers beginnt ([[MAT.16.2]]; Regel in [VERSBESTAND.md](VERSBESTAND.md)).
-    ‹ › bleibt als übliches Zeichen für ein Zitat im Zitat und ist unter «Einstellungen» (Zeichen im Text) erklärt.
+    ‹ › und „ “ bleiben als übliche Zeichen für ein Zitat im Zitat und sind unter «Einstellungen» (Zeichen im Text) erklärt,
+    ebenso dass eine lange Rede nur am Anfang und am Ende Zeichen hat (Regel in [UEBERSETZEN.md](UEBERSETZEN.md), «Wörtliche Rede»).
 
 32. **Die Karte zeigt zu Beginn alles, ohne etwas abzuschneiden:** von Spanien bis Persien. Unter dem Zeiger hebt sich ein Land hervor.
 33. **Reisen verbinden Orte und Menschen** (`#/orte/reise/<id>`): dreizehn Reisen, Station für Station mit Stelle; der Weg dazwischen ist

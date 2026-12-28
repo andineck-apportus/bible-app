@@ -14,8 +14,8 @@ Datei wendet sie an und begründet nur, was in Kapitel 14–17 neu hinzukommt.
 
 Besonderheiten:
 - In Kapitel 14–17 fehlt im SBLGNT kein Vers; alle Verse haben Tokens.
-- Die Rede Jesu von [[JHN.15.1]] bis [[JHN.16.16]] schliesst ohne neue Redeeinleitung an [[JHN.14.31]] an und steht
-  ohne Anführungszeichen, ebenso [[JHN.14.1]]–[[JHN.14.4]] als Fortsetzung der in Kapitel 13 begonnenen Rede.
+- Die Rede Jesu von [[JHN.15.1]] bis [[JHN.16.16]] schliesst ohne neue Redeeinleitung an [[JHN.14.31]] an, ebenso
+  [[JHN.14.1]]–[[JHN.14.4]] an die in Kapitel 13 begonnene Rede: Die Zeichen stehen nur am Anfang und am Ende der ganzen Rede.
 
 KI-Entwurf (Claude) vom 2026-10-14 auf Wunsch von Andi Neck; keine fachliche Prüfung erfolgt. Die Mundart ist noch
 nicht muttersprachlich geprüft. Handschriftenangaben stammen aus der maschinellen Zuordnung (METHOD-AUTO-COLLATION-V1)
@@ -40,7 +40,7 @@ DE = {
  "JHN.14.1": "[Euer]{3} [Herz]{4,5} [sei]{2} [nicht]{1} [erschüttert]{2}. [Glaubt]{6} [an]{7} [Gott]{8,9}, und{10} [glaubt]{13} [an]{11} [mich]{12}!",
  "JHN.14.2": "[Im]{1,2} [Haus]{3} [meines]{6} [Vaters]{4,5} [gibt es]{9} [viele]{8} [Wohnungen]{7}. [Wenn]{10} [es aber]{11} [nicht]{12} so wäre, [hätte]{14} [ich]{13} [euch]{15} dann [gesagt]{13}, [dass]{16} [ich hingehe]{17}, [um]{18} [euch]{20} [einen Ort]{19} [zu bereiten]{18}?",
  "JHN.14.3": "Und{1} [wenn]{2} [ich hingegangen bin]{3} und{4} [euch]{7} [einen Ort]{6} [bereitet habe]{5}, [komme ich]{9} [wieder]{8} und{10} [werde]{11} [euch]{12} [zu]{13} [mir]{14} [nehmen]{11}, [damit]{15} [auch]{19} [ihr]{20} [dort seid]{21}, [wo]{16} [ich]{18} [bin]{17}.",
- "JHN.14.4": "Und{1} [wohin]{2} [ich]{3} [gehe]{4}, [dahin kennt ihr]{5} [den]{6} [Weg]{7}.",
+ "JHN.14.4": "Und{1} [wohin]{2} [ich]{3} [gehe]{4}, [dahin kennt ihr]{5} [den]{6} [Weg]{7}.»",
  "JHN.14.5": "[Thomas]{3} [sagt]{1} [zu ihm]{2}: «[Herr]{4}, [wir wissen]{6} [nicht]{5}, [wohin]{7} [du gehst]{8}. [Wie]{9} [können wir]{10} [den]{11} [Weg]{12} [kennen]{13}?»",
  "JHN.14.6": "[Jesus]{3,4} [sagt]{1} [zu ihm]{2}: «[Ich]{5} [bin]{6} [der]{7} [Weg]{8} und{9} [die]{10} [Wahrheit]{11} und{12} [das]{13} [Leben]{14}. [Niemand]{15} [kommt]{16} [zum]{17,18} [Vater]{19} [ausser]{20,21} [durch]{22} [mich]{23}.",
  "JHN.14.7": "[Wenn]{1} [ihr]{2} [mich]{3} [erkannt hättet]{2}, [würdet ihr]{8} [auch]{4} [meinen]{7} [Vater]{5,6} [kennen]{9}. [Von]{10} [jetzt an]{11} [kennt ihr]{12} [ihn]{13} und{14} [habt]{15} [ihn]{16} [gesehen]{15}.»",
@@ -67,7 +67,7 @@ DE = {
  "JHN.14.28": "[Ihr habt gehört]{1}, [dass]{2} [ich]{3} [euch]{5} [gesagt habe]{4}: ‹[Ich gehe]{6} und{7} [komme]{8} [zu]{9} [euch]{10}.› [Wenn]{11} [ihr]{12} [mich]{13} [lieben würdet]{12}, [würdet ihr]{15} [euch freuen]{14}, [dass]{16} [ich]{17} [zum]{18,19} [Vater]{20} [gehe]{17}, [denn]{21} [der]{22} [Vater]{23} [ist]{26} [grösser]{24} [als ich]{25}.",
  "JHN.14.29": "Und{1} [jetzt]{2} [habe ich es]{3} [euch]{4} [gesagt]{3}, [bevor]{5} [es geschieht]{6}, [damit]{7} [ihr]{10}, [wenn]{8} [es geschieht]{9}, [glaubt]{10}.",
  "JHN.14.30": "[Ich werde]{3} [nicht mehr]{1} [viel]{2} [mit]{4} [euch]{5} [reden]{3}, [denn]{7} [der]{8} [Herrscher]{11} [der]{9} [Welt]{10} [kommt]{6}. Und{12} [an]{13} [mir]{14} [hat er]{16} [nichts]{15,17};",
- "JHN.14.31": "[aber]{1} [die]{4} [Welt]{5} [soll]{2} [erkennen]{3}, [dass]{6} [ich]{7} [den]{8} [Vater]{9} [liebe]{7} und{10} [so]{16} [handle]{17}, [wie]{11} [der]{14} [Vater]{15} [mir]{13} [geboten hat]{12}. [Steht auf]{18}, [lasst uns]{19} [von hier]{20} [gehen]{19}!»",
+ "JHN.14.31": "[aber]{1} [die]{4} [Welt]{5} [soll]{2} [erkennen]{3}, [dass]{6} [ich]{7} [den]{8} [Vater]{9} [liebe]{7} und{10} [so]{16} [handle]{17}, [wie]{11} [der]{14} [Vater]{15} [mir]{13} [geboten hat]{12}. [Steht auf]{18}, [lasst uns]{19} [von hier]{20} [gehen]{19}!",
  # ------------------------------------------------------------ Kapitel 15
  "JHN.15.1": "[Ich]{1} [bin]{2} [der]{3,5} [wahre]{6} [Weinstock]{4}, und{7} [mein]{10} [Vater]{8,9} [ist]{13} [der]{11} [Weingärtner]{12}.",
  "JHN.15.2": "[Jede]{1} [Rebe]{2} [an]{3} [mir]{4}, [die]{6} [keine]{5} [Frucht]{7} [bringt]{6}, [nimmt er]{8} [weg]{8}, und{10} [jede]{11}, [die]{12} [Frucht]{13} [bringt]{14}, [reinigt er]{15}, [damit]{17} sie [mehr]{19} [Frucht]{18} [bringt]{20}. ~9(αὐτό nimmt «jede Rebe» wieder auf; im Deutschen nicht eigens wiedergegeben) ~16(αὐτό als Objekt von καθαίρει; im Deutschen im Relativsatz mitgemeint)",
@@ -88,12 +88,12 @@ DE = {
  "JHN.15.17": "[Das]{1} [gebiete ich]{2} [euch]{3}: [dass]{4} [ihr]{5} [einander]{6} [liebt]{5}.",
  "JHN.15.18": "[Wenn]{1} [die]{2} [Welt]{3} [euch]{4} [hasst]{5}, [so wisst]{6}, [dass]{7} [sie]{11} [mich]{8} [vor]{9} [euch]{10} [gehasst hat]{11}.",
  "JHN.15.19": "[Wenn]{1} [ihr]{5} [aus]{2} [der]{3} [Welt]{4} [wärt]{5}, [würde]{8} [die]{6} [Welt]{7} [ihr]{9} [Eigenes]{10} [lieb haben]{11}. [Weil]{12} [ihr]{18} [aber]{13} [nicht]{17} [aus]{14} [der]{15} [Welt]{16} [seid]{18}, [sondern]{19} [ich]{20} [euch]{22} [aus]{23} [der]{24} [Welt]{25} [erwählt habe]{21}, [darum]{26,27} [hasst]{28} [euch]{29} [die]{30} [Welt]{31}.",
- "JHN.15.20": "[Erinnert euch]{1} [an das]{2} [Wort]{3}, [das]{4} [ich]{5} [euch]{7} [gesagt habe]{6}: «[Ein Knecht]{10} [ist]{9} [nicht]{8} [grösser]{11} [als]{12} [sein]{14} [Herr]{13}.» [Wenn]{15} [sie]{17} [mich]{16} [verfolgt haben]{17}, [werden sie]{20} [auch]{18} [euch]{19} [verfolgen]{20}; [wenn]{21} [sie]{25} [mein]{24} [Wort]{22,23} [gehalten haben]{25}, [werden sie]{29} [auch]{26} [das eure]{27,28} [halten]{29}.",
+ "JHN.15.20": "[Erinnert euch]{1} [an das]{2} [Wort]{3}, [das]{4} [ich]{5} [euch]{7} [gesagt habe]{6}: ‹[Ein Knecht]{10} [ist]{9} [nicht]{8} [grösser]{11} [als]{12} [sein]{14} [Herr]{13}.› [Wenn]{15} [sie]{17} [mich]{16} [verfolgt haben]{17}, [werden sie]{20} [auch]{18} [euch]{19} [verfolgen]{20}; [wenn]{21} [sie]{25} [mein]{24} [Wort]{22,23} [gehalten haben]{25}, [werden sie]{29} [auch]{26} [das eure]{27,28} [halten]{29}.",
  "JHN.15.21": "[Aber]{1} [das]{2} [alles]{3} [werden sie]{4} [euch]{5,6} [antun]{4} [um]{7} [meines]{10} [Namens]{8,9} [willen]{7}, [weil]{11} [sie]{13} [den]{14} [nicht]{12} [kennen]{13}, [der]{15} [mich]{16} [gesandt hat]{15}.",
  "JHN.15.22": "[Wenn]{1} [ich]{3} [nicht]{2} [gekommen wäre]{3} und{4} [zu ihnen]{6} [geredet hätte]{5}, [hätten sie]{9} [keine]{8} [Sünde]{7}; [jetzt]{10} [aber]{11} [haben sie]{14} [keine]{13} [Ausrede]{12} [für]{15} [ihre]{16,18} [Sünde]{17}.",
  "JHN.15.23": "[Wer]{1} [mich]{2} [hasst]{3}, [hasst]{8} [auch]{4} [meinen]{7} [Vater]{5,6}.",
  "JHN.15.24": "[Wenn]{1} [ich]{5} [nicht]{4} [die]{2} [Werke]{3} [unter]{6} [ihnen]{7} [getan hätte]{5}, [die]{8} [kein]{9} [anderer]{10} [getan hat]{11}, [hätten sie]{14} [keine]{13} [Sünde]{12}; [jetzt]{15} [aber]{16} [haben sie]{18} sie [gesehen]{18} [und]{19} [gehasst]{20} – [sowohl]{21} [mich]{22} [als auch]{23} [meinen]{26} [Vater]{24,25}. ~17(καί vor ἑωράκασιν, «sowohl … als auch», im Deutschen nicht eigens wiedergegeben)",
- "JHN.15.25": "[Aber]{1} das geschieht, [damit]{2} [das]{4} [Wort]{5} [erfüllt wird]{3}, [das]{6} [in]{7} [ihrem]{8,10} [Gesetz]{9} [geschrieben steht]{11}: «[Sie haben]{13} [mich]{14} [ohne Grund]{15} [gehasst]{13}.» ~12(ὅτι leitet das Zitat ein)",
+ "JHN.15.25": "[Aber]{1} das geschieht, [damit]{2} [das]{4} [Wort]{5} [erfüllt wird]{3}, [das]{6} [in]{7} [ihrem]{8,10} [Gesetz]{9} [geschrieben steht]{11}: ‹[Sie haben]{13} [mich]{14} [ohne Grund]{15} [gehasst]{13}.› ~12(ὅτι leitet das Zitat ein)",
  "JHN.15.26": "[Wenn]{1} [der]{3} [Beistand]{4} [kommt]{2}, [den]{5} [ich]{6} [euch]{8} [vom]{9,10} [Vater]{11} [senden werde]{7}, [der Geist]{12,13} [der]{14} [Wahrheit]{15}, [der]{16} [vom]{17,18} [Vater]{19} [ausgeht]{20}, [der]{21} [wird]{22} [über]{23} [mich]{24} [Zeugnis ablegen]{22}.",
  "JHN.15.27": "[Und]{3} [auch]{1} [ihr]{2} [legt Zeugnis ab]{4}, [weil]{5} [ihr]{10} [von]{6} [Anfang]{7} [an]{6} [bei]{8} [mir]{9} [seid]{10}.",
  # ------------------------------------------------------------ Kapitel 16
@@ -101,7 +101,7 @@ DE = {
  "JHN.16.2": "[Aus der Synagoge]{1} [werden sie]{2} [euch]{3} [ausschliessen]{2}; [ja]{4}, [es kommt]{5} [die Stunde]{6}, [in der]{7} [jeder]{8}, [der]{9} [euch]{11} [tötet]{10}, [meinen wird]{12}, [Gott]{15,16} [einen heiligen Dienst]{13} [darzubringen]{14}.",
  "JHN.16.3": "Und{1} [das]{2} [werden sie tun]{3}, [weil]{4} [sie]{6} [weder]{5} [den]{7} [Vater]{8} [noch]{9} [mich]{10} [erkannt haben]{6}.",
  "JHN.16.4": "[Aber]{1} [das]{2} [habe ich]{3} [zu euch]{4} [gesagt]{3}, [damit]{5} [ihr]{11}, [wenn]{6} [ihre]{10} [Stunde]{8,9} [kommt]{7}, [euch]{11} [daran]{12} [erinnert]{11}, [dass]{13} [ich]{14} [es euch]{16} [gesagt habe]{15}. [Das]{17} [aber]{18} [habe ich]{23} [euch]{19} [nicht]{22} [von]{20} [Anfang]{21} [an]{20} [gesagt]{23}, [weil]{24} [ich]{27} [bei]{25} [euch]{26} [war]{27}.",
- "JHN.16.5": "[Jetzt]{1} [aber]{2} [gehe ich]{3} [zu]{4} [dem]{5}, [der]{6} [mich]{7} [gesandt hat]{6}, und{8} [keiner]{9} [von]{10} [euch]{11} [fragt]{12} [mich]{13}: «[Wohin]{14} [gehst du]{15}?»",
+ "JHN.16.5": "[Jetzt]{1} [aber]{2} [gehe ich]{3} [zu]{4} [dem]{5}, [der]{6} [mich]{7} [gesandt hat]{6}, und{8} [keiner]{9} [von]{10} [euch]{11} [fragt]{12} [mich]{13}: ‹[Wohin]{14} [gehst du]{15}?›",
  "JHN.16.6": "[Sondern]{1} [weil]{2} [ich]{4} [das]{3} [zu euch]{5} [gesagt habe]{4}, [hat]{8} [die]{6} [Trauer]{7} [euer]{9} [Herz]{10,11} [erfüllt]{8}.",
  "JHN.16.7": "[Aber]{1} [ich]{2} [sage]{5} [euch]{6} [die]{3} [Wahrheit]{4}: [Es ist gut]{7} [für euch]{8}, [dass]{9} [ich]{10} [weggehe]{11}. [Denn]{13} [wenn]{12} [ich]{15} [nicht]{14} [weggehe]{15}, [wird]{20} [der]{16} [Beistand]{17} [gewiss nicht]{18,19} [zu]{21} [euch]{22} [kommen]{20}; [wenn]{23} [ich]{25} [aber]{24} [gehe]{25}, [werde ich]{26} [ihn]{27} [zu]{28} [euch]{29} [senden]{26}.",
  "JHN.16.8": "Und{1} [wenn]{2} [jener]{3} [kommt]{2}, [wird er]{4} [die]{5} [Welt]{6} [überführen]{4}: [hinsichtlich]{7} [der Sünde]{8} und{9} [hinsichtlich]{10} [der Gerechtigkeit]{11} und{12} [hinsichtlich]{13} [des Gerichts]{14};",
@@ -112,7 +112,7 @@ DE = {
  "JHN.16.13": "[Wenn]{1} [aber]{2} [jener]{4} [kommt]{3}, [der Geist]{5,6} [der]{7} [Wahrheit]{8}, [wird er]{9} [euch]{10} [in]{11} [der]{12} [ganzen]{14} [Wahrheit]{13} [leiten]{9}; [denn]{16} [er wird]{17} [nicht]{15} [von]{18} [sich aus]{19} [reden]{17}, [sondern]{20} [was]{21} [er hören wird]{22}, [wird er]{23} [reden]{23}, und{24} [das]{25} [Kommende]{26} [wird er]{27} [euch]{28} [verkünden]{27}.",
  "JHN.16.14": "[Er]{1} [wird]{3} [mich]{2} [verherrlichen]{3}, [denn]{4} [er wird]{8} [von]{5} [dem]{6} [Meinen]{7} [nehmen]{8} und{9} es [euch]{11} [verkünden]{10}.",
  "JHN.16.15": "[Alles]{1}, [was]{2} [der]{4} [Vater]{5} [hat]{3}, [ist]{7} [mein]{6}. [Darum]{8,9} [habe ich gesagt]{10}, [dass]{11} [er]{15} [von]{12} [dem]{13} [Meinen]{14} [nimmt]{15} und{16} es [euch]{18} [verkünden wird]{17}.",
- "JHN.16.16": "[Eine kleine Weile]{1}, und{2} [ihr seht]{4} [mich]{5} [nicht mehr]{3}, und{6} [wieder]{7} [eine kleine Weile]{8}, und{9} [ihr werdet]{10} [mich]{11} [sehen]{10}.",
+ "JHN.16.16": "[Eine kleine Weile]{1}, und{2} [ihr seht]{4} [mich]{5} [nicht mehr]{3}, und{6} [wieder]{7} [eine kleine Weile]{8}, und{9} [ihr werdet]{10} [mich]{11} [sehen]{10}.»",
  "JHN.16.17": "[Da]{2} [sagten]{1} [einige von]{3} [seinen]{4,6} [Jüngern]{5} [zueinander]{7,8}: «[Was]{9} [ist]{10} [das]{11}, [was]{12} [er]{13} [zu uns]{14} [sagt]{13}: ‹[Eine kleine Weile]{15}, und{16} [ihr seht]{18} [mich]{19} [nicht]{17}, und{20} [wieder]{21} [eine kleine Weile]{22}, und{23} [ihr werdet]{24} [mich]{25} [sehen]{24}›, und{26}: ‹[Ich gehe]{28} [zum]{29,30} [Vater]{31}›?» ~27(ὅτι leitet das Zitat ein)",
  "JHN.16.18": "[Sie sagten]{1} [nun]{2}: «[Was]{3} [ist]{4} [das]{5}, [was]{6} [er sagt]{7}: ‹[Eine kleine Weile]{8}›? [Wir wissen]{10} [nicht]{9}, [wovon]{11} [er redet]{12}.»",
  "JHN.16.19": "[Jesus]{2} [merkte]{1}, [dass]{3} [sie]{4} [ihn]{5} [fragen]{6} [wollten]{4}, und{7} [sagte]{8} [zu ihnen]{9}: «[Darüber]{10,11} [fragt ihr euch]{12} [untereinander]{13,14}, [dass]{15} [ich gesagt habe]{16}: ‹[Eine kleine Weile]{17}, und{18} [ihr seht]{20} [mich]{21} [nicht]{19}, und{22} [wieder]{23} [eine kleine Weile]{24}, und{25} [ihr werdet]{26} [mich]{27} [sehen]{26}›?",
@@ -164,7 +164,7 @@ GSW = {
  "JHN.14.1": "[Öies]{3} [Herz]{4,5} [söll]{2} [nöd]{1} [ufgwüehlt sii]{2}. [Glaubed]{6} [a]{7} [Gott]{8,9}, und{10} [glaubed]{13} [a]{11} [mich]{12}!",
  "JHN.14.2": "[Im]{1,2} [Huus]{3} [vo mim]{6} [Vatter]{4,5} [hät s]{9} [vil]{8} [Wohnige]{7}. [Wänn]{10} [s aber]{11} [nöd]{12} so wär, [hett]{14} [ich]{13} [öi]{15} dänn [gseit]{13}, [dass]{16} [ich gaa]{17} [go]{18} [öi]{20} [en Platz]{19} [parat mache]{18}?",
  "JHN.14.3": "Und{1} [wänn]{2} [ich gange bi]{3} und{4} [öi]{7} [en Platz]{6} [parat gmacht han]{5}, [chume ich]{9} [wider]{8} und{10} [hol]{11} [öi]{12} [zu]{13} [mir]{14}, [damit]{15} [au]{19} [ir]{20} [deet sind]{21}, [wo]{16} [ich]{18} [bi]{17}.",
- "JHN.14.4": "Und{1} [ir känned]{5} [de]{6} [Wäg]{7} dört ane, [wo]{2} [ich]{3} [ane gaa]{4}.",
+ "JHN.14.4": "Und{1} [ir känned]{5} [de]{6} [Wäg]{7} dört ane, [wo]{2} [ich]{3} [ane gaa]{4}.»",
  "JHN.14.5": "[De Thomas]{3} [seit]{1} [zu ihm]{2}: «[Herr]{4}, [mir wüssed]{6} [nöd]{5}, [wo]{7} [du ane gaasch]{8}. [Wie]{9} [chönd mir]{10} [de]{11} [Wäg]{12} [känne]{13}?»",
  "JHN.14.6": "[Jesus]{3,4} [seit]{1} [zu ihm]{2}: «[Ich]{5} [bi]{6} [de]{7} [Wäg]{8} und{9} [d]{10} [Wahrheit]{11} und{12} [s]{13} [Läbe]{14}. [Niemer]{15} [chunnt]{16} [zum]{17,18} [Vatter]{19} [usser]{20,21} [dur]{22} [mich]{23}.",
  "JHN.14.7": "[Wänn]{1} [ir]{2} [mich]{3} [erchännt hetted]{2}, [dänn würded ir]{8} [au]{4} [min]{7} [Vatter]{5,6} [känne]{9}. [Vo]{10} [jetzt aa]{11} [känned ir]{12} [en]{13} und{14} [händ]{15} [en]{16} [gseh]{15}.»",
@@ -191,7 +191,7 @@ GSW = {
  "JHN.14.28": "[Ir händ ghört]{1}, [dass]{2} [ich]{3} [öi]{5} [gseit han]{4}: ‹[Ich gaa]{6} und{7} [chume]{8} [zu]{9} [öi]{10}.› [Wänn]{11} [ir]{12} [mich]{13} [würded liebe]{12}, [dänn würded ir]{15} [öi fröie]{14}, [dass]{16} [ich]{17} [zum]{18,19} [Vatter]{20} [gaa]{17}, [wil]{21} [de]{22} [Vatter]{23} [grösser]{24} [isch]{26} [als ich]{25}.",
  "JHN.14.29": "Und{1} [jetzt]{2} [han ich s]{3} [öi]{4} [gseit]{3}, [bevor]{5} [s gschiet]{6}, [damit]{7} [ir]{10} [glaubed]{10}, [wänn]{8} [s dänn gschiet]{9}.",
  "JHN.14.30": "[Ich rede]{3} [nüme]{1} [vil]{2} [mit]{4} [öi]{5}, [dänn]{7} [de]{8} [Herrscher]{11} [vo de]{9} [Wält]{10} [chunnt]{6}. Und{12} [a]{13} [mir]{14} [hät er]{16} [nüüt]{15,17};",
- "JHN.14.31": "[aber]{1} [d]{4} [Wält]{5} [söll]{2} [erchänne]{3}, [dass]{6} [ich]{7} [de]{8} [Vatter]{9} [liebe]{7} und{10} [so]{16} [mache]{17}, [wie]{11} [de]{14} [Vatter]{15} [mir]{13} [uftreit hät]{12}. [Stönd uuf]{18}, [mir gönd]{19} [vo da]{20} [wäg]{19}!»",
+ "JHN.14.31": "[aber]{1} [d]{4} [Wält]{5} [söll]{2} [erchänne]{3}, [dass]{6} [ich]{7} [de]{8} [Vatter]{9} [liebe]{7} und{10} [so]{16} [mache]{17}, [wie]{11} [de]{14} [Vatter]{15} [mir]{13} [uftreit hät]{12}. [Stönd uuf]{18}, [mir gönd]{19} [vo da]{20} [wäg]{19}!",
  # ------------------------------------------------------------ Kapitel 15
  "JHN.15.1": "[Ich]{1} [bi]{2} [de]{3,5} [wahr]{6} [Wiistock]{4}, und{7} [min]{10} [Vatter]{8,9} [isch]{13} [de]{11} [Wiibuur]{12}.",
  "JHN.15.2": "[Jede]{1} [Schoss]{2} [a]{3} [mir]{4}, [wo]{6} [kei]{5} [Frucht]{7} [bringt]{6}, [nimmt er]{8} [wäg]{8}, und{10} [jede]{11}, [wo]{12} [Frucht]{13} [bringt]{14}, [macht er rein]{15}, [damit]{17} er [meh]{19} [Frucht]{18} [bringt]{20}. ~9(αὐτό nimmt «jede Schoss» wider uuf; nöd eigens widergää) ~16(αὐτό als Objekt vo καθαίρει; im Relativsatz mitgmeint)",
@@ -236,7 +236,7 @@ GSW = {
  "JHN.16.13": "[Wänn]{1} [aber]{2} [dä]{4} [chunnt]{3}, [de Geischt]{5,6} [vo de]{7} [Wahrheit]{8}, [wird er]{9} [öi]{10} [i]{11} [de]{12} [ganze]{14} [Wahrheit]{13} [füere]{9}; [dänn]{16} [er wird]{17} [nöd]{15} [vo]{18} [sich us]{19} [rede]{17}, [sondern]{20} [was]{21} [er ghöre wird]{22}, [das wird er]{23} [rede]{23}, und{24} [was chunnt]{25,26}, [wird er]{27} [öi]{28} [verchünde]{27}.",
  "JHN.16.14": "[Dä]{1} [verherrlicht]{3} [mich]{2}, [dänn]{4} [er nimmt]{8} [vo]{5} [däm]{6}, [wo mir ghört]{7}, und{9} [verchündet]{10} s [öi]{11}.",
  "JHN.16.15": "[Alles]{1}, [wo]{2} [de]{4} [Vatter]{5} [hät]{3}, [isch]{7} [mis]{6}. [Drum]{8,9} [han ich gseit]{10}, [dass]{11} [er]{15} [vo]{12} [däm]{13}, [wo mir ghört]{14}, [nimmt]{15} und{16} s [öi]{18} [verchündet]{17}.",
- "JHN.16.16": "[Es Wiili]{1}, und{2} [ir gsehnd]{4} [mich]{5} [nüme]{3}, und{6} [wider]{7} [es Wiili]{8}, und{9} [ir wärded]{10} [mich]{11} [gseh]{10}.",
+ "JHN.16.16": "[Es Wiili]{1}, und{2} [ir gsehnd]{4} [mich]{5} [nüme]{3}, und{6} [wider]{7} [es Wiili]{8}, und{9} [ir wärded]{10} [mich]{11} [gseh]{10}.»",
  "JHN.16.17": "[Da]{2} [händ]{1} [es paar vo]{3} [sine]{4,6} [Jünger]{5} [zunenand]{7,8} [gseit]{1}: «[Was]{9} [isch]{10} [das]{11}, [won]{12} [er]{13} [zu öis]{14} [seit]{13}: ‹[Es Wiili]{15}, und{16} [ir gsehnd]{18} [mich]{19} [nöd]{17}, und{20} [wider]{21} [es Wiili]{22}, und{23} [ir wärded]{24} [mich]{25} [gseh]{24}›, und{26}: ‹[Ich gaa]{28} [zum]{29,30} [Vatter]{31}›?» ~27(ὅτι leitet s Zitat ii)",
  "JHN.16.18": "[Si händ]{1} [also]{2} [gseit]{1}: «[Was]{3} [isch]{4} [das]{5}, [won]{6} [er seit]{7}: ‹[Es Wiili]{8}›? [Mir wüssed]{10} [nöd]{9}, [vo was]{11} [er redt]{12}.»",
  "JHN.16.19": "[Jesus]{2} [hät gmerkt]{1}, [dass]{3} [si]{4} [en]{5} [händ wele]{4} [fröge]{6}, und{7} [hät]{8} [zu ine]{9} [gseit]{8}: «[Drüber]{10,11} [rätsled ir]{12} [mitenand]{13,14}, [dass]{15} [ich gseit han]{16}: ‹[Es Wiili]{17}, und{18} [ir gsehnd]{20} [mich]{21} [nöd]{19}, und{22} [wider]{23} [es Wiili]{24}, und{25} [ir wärded]{26} [mich]{27} [gseh]{26}›?",
@@ -655,7 +655,7 @@ NOTES_DE = [
   "ἀγαπάω «lieben», φιλέω «lieb haben» ([[JHN.15.19]], [[JHN.16.27]]); ἐρωτάω je nach Zusammenhang «fragen» oder «bitten»; "
   "λύπη «Trauer» (in [[JHN.16.21]] «Schmerz»); θλῖψις «Bedrängnis». ὅτι vor direkter Rede oder Zitat ist nicht eigens übersetzt."),
  ("Anführungszeichen: [[JHN.14.1]]–[[JHN.14.4]] setzen die in Kapitel 13 begonnene Rede fort, [[JHN.15.1]]–[[JHN.16.16]] schliessen "
-  "ohne neue Redeeinleitung an [[JHN.14.31]] an; diese Redeteile stehen ohne äussere Anführungszeichen, Zitate darin in «». "
+  "ohne neue Redeeinleitung an [[JHN.14.31]] an; die Zeichen stehen darum nur am Anfang und am Ende der ganzen Rede ([[JHN.13.38]]–[[JHN.14.4]], [[JHN.14.23]]–[[JHN.16.16]]), Zitate darin in ‹ ›. "
   "Wo Erzählung und Rede wechseln (Fragen der Jünger, [[JHN.16.17]]–[[JHN.16.33]], Gebet in Kapitel 17), steht die Rede in «»."),
  ("Auf [[JHN.14.31]] («Steht auf, lasst uns von hier gehen!») folgen Kapitel 15–17 ohne Ortswechsel bis [[JHN.18.1]]. Wie diese "
   "Abfolge entstanden ist, wird in der Forschung unterschiedlich beurteilt; die Übersetzung gibt den Text in der vorliegenden Reihenfolge wieder."),
@@ -675,8 +675,7 @@ NOTES_GSW = [
   "κόσμος «Wält», παράκλητος «Biistand»; Gott heisst «Gott», de Vatter «de Vatter». οἱ Ἰουδαῖοι chunnt i Kapitel 14–17 nöd vor."),
  ("Wiiteri Wortwahl: τηρέω mit Gebot und Wort «halte», mit Persone «bhüete»; ἀγαπάω «liebe», φιλέω «gern haa»; "
   "κλῆμα «Schoss», ἄμπελος «Wiistock»."),
- ("Aafüerigszeiche: [[JHN.14.1]]–[[JHN.14.4]] und [[JHN.15.1]]–[[JHN.16.16]] sind Fortsetzige vo de Red ohni nöi Iileitig und "
-  "stönd ohni üsseri Aafüerigszeiche; Zitat drin stönd in «»."),
+ ("Aafüerigszeiche: [[JHN.14.1]]–[[JHN.14.4]] und [[JHN.15.1]]–[[JHN.16.16]] sind Fortsetzige vo de Red ohni nöi Iileitig; d Zeiche stönd drum nur am Aafang und am Änd vo de ganze Red, Zitat drin i ‹ ›."),
 ]
 
 

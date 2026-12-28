@@ -37,7 +37,7 @@ SCRIPT = "scripts/authoring/johannes_text_10_11.py"
 
 DE = {
  # ------------------------------------------------------------ Kapitel 10
- "JHN.10.1": "«[Amen]{1}, [amen]{2}, [ich sage]{3} [euch]{4}: [Wer]{5} [nicht]{6} [durch]{8} [die Tür]{9,10} [in]{11} [den Hof]{12,13} [der Schafe]{14,15} [hineingeht]{7}, [sondern]{16} [anderswo]{18} [hinübersteigt]{17}, [der]{19} [ist]{21} [ein Dieb]{20} und{22} [ein Räuber]{23}.",
+ "JHN.10.1": "[Amen]{1}, [amen]{2}, [ich sage]{3} [euch]{4}: [Wer]{5} [nicht]{6} [durch]{8} [die Tür]{9,10} [in]{11} [den Hof]{12,13} [der Schafe]{14,15} [hineingeht]{7}, [sondern]{16} [anderswo]{18} [hinübersteigt]{17}, [der]{19} [ist]{21} [ein Dieb]{20} und{22} [ein Räuber]{23}.",
  "JHN.10.2": "[Wer]{1} [aber]{2} [durch]{4} [die Tür]{5,6} [hineingeht]{3}, [ist]{8} [Hirte]{7} [der Schafe]{9,10}.",
  "JHN.10.3": "[Ihm]{1} [öffnet]{4} [der Türhüter]{2,3}, und{5} [die Schafe]{6,7} [hören]{11} auf [seine]{10} [Stimme]{8,9}, und{12} [er ruft]{16} [die eigenen]{13,14} [Schafe]{15} [mit]{17} [Namen]{18} und{19} [führt]{20} [sie]{21} [hinaus]{20}.",
  "JHN.10.4": "[Wenn]{1} [er]{5} [alle]{4} [seine eigenen]{2,3} [hinausgetrieben hat]{5}, [geht er]{8} [vor]{6} [ihnen]{7} [her]{6}, und{9} [die Schafe]{10,11} [folgen]{13} [ihm]{12}, [denn]{14} [sie kennen]{15} [seine]{18} [Stimme]{16,17}.",
@@ -70,7 +70,7 @@ DE = {
  "JHN.10.31": "[Da]{2} [hoben]{1} [die Juden]{5,6} [wieder]{3} [Steine]{4} [auf]{1}, [um]{7} [ihn]{9} [zu steinigen]{8}.",
  "JHN.10.32": "[Jesus]{3,4} [antwortete]{1} [ihnen]{2}: «[Viele]{5} [gute]{7} [Werke]{6} [habe ich]{8} [euch]{9} [gezeigt]{8}, [vom]{10,11} [Vater]{12} her. [Für]{13} [welches]{14} [dieser]{15} [Werke]{16} [steinigt ihr]{18} [mich]{17}?»",
  "JHN.10.33": "[Die Juden]{3,4} [antworteten]{1} [ihm]{2}: «[Wegen]{5} [eines guten]{6} [Werkes]{7} [steinigen wir]{9} [dich]{10} [nicht]{8}, [sondern]{11} [wegen]{12} [Lästerung]{13}, und{14} [weil]{15} [du]{16}, [der du]{18} [ein Mensch]{17} [bist]{18}, [dich selbst]{20} [zu Gott]{21} [machst]{19}.»",
- "JHN.10.34": "[Jesus]{3,4} [antwortete]{1} [ihnen]{2}: «[Steht]{6} [nicht]{5} [in]{8} [eurem]{11} [Gesetz]{9,10} [geschrieben]{7}: ‹[Ich]{13} [habe gesagt]{14}: [Ihr seid]{16} [Götter]{15}›? ~12(ὅτι leitet das Zitat ein)",
+ "JHN.10.34": "[Jesus]{3,4} [antwortete]{1} [ihnen]{2}: «[Steht]{6} [nicht]{5} [in]{8} [eurem]{11} [Gesetz]{9,10} [geschrieben]{7}: ‹[Ich]{13} [habe gesagt]{14}: „[Ihr seid]{16} [Götter]{15}“›? ~12(ὅτι leitet das Zitat ein)",
  "JHN.10.35": "[Wenn]{1} [er]{3} [jene]{2} [Götter]{4} [genannt hat]{3}, [an]{5} [die]{6} [das Wort]{7,8} [Gottes]{9,10} [erging]{11} – und{12} [die Schrift]{16,17} [kann]{14} [nicht]{13} [aufgehoben werden]{15} –,",
  "JHN.10.36": "[sagt]{11} [ihr]{10} dann [von dem]{1}, den [der Vater]{2,3} [geheiligt]{4} und{5} [in]{7} [die Welt]{8,9} [gesandt hat]{6}: ‹[Du lästerst]{13}›, [weil]{14} [ich gesagt habe]{15}: ‹[Ich bin]{19} [Gottes]{17,18} [Sohn]{16}›? ~12(ὅτι leitet die direkte Rede ein)",
  "JHN.10.37": "[Wenn]{1} [ich]{3} [die Werke]{4,5} [meines]{8} [Vaters]{6,7} [nicht]{2} [tue]{3}, [dann glaubt]{10} [mir]{11} [nicht]{9}.",
@@ -119,7 +119,7 @@ DE = {
  "JHN.11.37": "[Einige]{1} [von]{3} [ihnen]{4} [aber]{2} [sagten]{5}: «[Konnte]{7} [dieser]{8}, [der]{9} [dem Blinden]{13,14} [die Augen]{11,12} [geöffnet hat]{10}, [nicht]{6} [bewirken]{15}, [dass]{16} [auch]{17} [dieser]{18} [nicht]{19} [stürbe]{20}?»",
  "JHN.11.38": "[Da]{2} [kommt]{7} [Jesus]{1}, [wieder]{3} [innerlich]{5,6} [zornig erregt]{4}, [zum]{8,9} [Grab]{10}. [Es war]{11} [aber]{12} [eine Höhle]{13}, und{14} [ein Stein]{15} [lag]{16} [darauf]{17,18}.",
  "JHN.11.39": "[Jesus]{2,3} [sagt]{1}: «[Nehmt]{4} [den Stein]{5,6} [weg]{4}!» [Marta]{13}, [die Schwester]{9,10} [des Verstorbenen]{11,12}, [sagt]{7} [zu ihm]{8}: «[Herr]{14}, [er riecht]{16} [schon]{15}; [denn]{18} [es ist]{19} [der vierte Tag]{17}.»",
- "JHN.11.40": "[Jesus]{3,4} [sagt]{1} [zu ihr]{2}: «[Habe ich]{6} [dir]{7} [nicht]{5} [gesagt]{6}: [Wenn]{9} [du glaubst]{10}, [wirst du]{11} [die Herrlichkeit]{12,13} [Gottes]{14,15} [sehen]{11}?» ~8(ὅτι leitet die direkte Rede ein)",
+ "JHN.11.40": "[Jesus]{3,4} [sagt]{1} [zu ihr]{2}: «[Habe ich]{6} [dir]{7} [nicht]{5} [gesagt]{6}: ‹[Wenn]{9} [du glaubst]{10}, [wirst du]{11} [die Herrlichkeit]{12,13} [Gottes]{14,15} [sehen]{11}›?» ~8(ὅτι leitet die direkte Rede ein)",
  "JHN.11.41": "[Da]{2} [nahmen sie]{1} [den Stein]{3,4} [weg]{1}. [Jesus]{5,7} [aber]{6} [hob]{8} [die Augen]{9,10} [empor]{11} und{12} [sagte]{13}: «[Vater]{14}, [ich danke]{15} [dir]{16}, [dass]{17} [du]{18} [mich]{19} [erhört hast]{18}.",
  "JHN.11.42": "[Ich]{1} [aber]{2} [wusste]{3}, [dass]{4} [du]{7} [mich]{6} [immer]{5} [erhörst]{7}; [aber]{8} [wegen]{9} [der Menge]{10,11}, [die]{12} [herumsteht]{13}, [habe ich es gesagt]{14}, [damit]{15} [sie glauben]{16}, [dass]{17} [du]{18} [mich]{19} [gesandt hast]{20}.»",
  "JHN.11.43": "Und{1} [als er]{3} [das]{2} [gesagt hatte]{3}, [rief er]{6} [mit lauter]{5} [Stimme]{4}: «[Lazarus]{7}, [komm]{8} [heraus]{9}!»",
@@ -141,7 +141,7 @@ DE = {
 
 GSW = {
  # ------------------------------------------------------------ Kapitel 10
- "JHN.10.1": "«[Amen]{1}, [amen]{2}, [ich säge]{3} [öi]{4}: [Wär]{5} [nöd]{6} [dur]{8} [d Tür]{9,10} [in]{11} [de Pferch]{12,13} [vo de Schaf]{14,15} [ine gaat]{7}, [sondern]{16} [anderswo]{18} [überechlätteret]{17}, [dä]{19} [isch]{21} [en Dieb]{20} und{22} [en Röiber]{23}.",
+ "JHN.10.1": "[Amen]{1}, [amen]{2}, [ich säge]{3} [öi]{4}: [Wär]{5} [nöd]{6} [dur]{8} [d Tür]{9,10} [in]{11} [de Pferch]{12,13} [vo de Schaf]{14,15} [ine gaat]{7}, [sondern]{16} [anderswo]{18} [überechlätteret]{17}, [dä]{19} [isch]{21} [en Dieb]{20} und{22} [en Röiber]{23}.",
  "JHN.10.2": "[Wär]{1} [aber]{2} [dur]{4} [d Tür]{5,6} [ine gaat]{3}, [isch]{8} [Hirt]{7} [vo de Schaf]{9,10}.",
  "JHN.10.3": "[Ihm]{1} [macht]{4} [de Türhüeter]{2,3} [uuf]{4}, und{5} [d Schaf]{6,7} [losed]{11} uf [sini]{10} [Stimm]{8,9}, und{12} [er rüeft]{16} [sini eigete]{13,14} [Schaf]{15} [bim]{17} [Name]{18} und{19} [füert]{20} [si]{21} [use]{20}.",
  "JHN.10.4": "[Wänn]{1} [er]{5} [alli]{4} [sini eigete]{2,3} [usetribe hät]{5}, [gaat er]{8} [vor]{6} [ine]{7} [här]{6}, und{9} [d Schaf]{10,11} [folged]{13} [em]{12}, [wil]{14} [si]{15} [sini]{18} [Stimm]{16,17} [känned]{15}.",
@@ -174,7 +174,7 @@ GSW = {
  "JHN.10.31": "[Da]{2} [händ]{1} [d Jude]{5,6} [wider]{3} [Stei]{4} [ufgnoo]{1}, [zum]{7} [en]{9} [steinige]{8}.",
  "JHN.10.32": "[Jesus]{3,4} [hät]{1} [ine]{2} [gantwortet]{1}: «[Ich han]{8} [öi]{9} [vili]{5} [gueti]{7} [Wärch]{6} [vom]{10,11} [Vatter]{12} här [zeigt]{8}. [Für]{13} [weles]{14} [vo dene]{15} [Wärch]{16} [steiniged ir]{18} [mich]{17}?»",
  "JHN.10.33": "[D Jude]{3,4} [händ]{1} [em]{2} [gantwortet]{1}: «[Wäge]{5} [eme guete]{6} [Wärch]{7} [steiniged mir]{9} [dich]{10} [nöd]{8}, [sondern]{11} [wäge]{12} [Gottesläschterig]{13}, und{14} [wil]{15} [du]{16} [als]{18} [Mänsch]{17} [dich sälber]{20} [zu Gott]{21} [machsch]{19}.»",
- "JHN.10.34": "[Jesus]{3,4} [hät]{1} [ine]{2} [gantwortet]{1}: «[Staat]{6} [nöd]{5} [i]{8} [öiem]{11} [Gsetz]{9,10} [gschribe]{7}: ‹[Ich]{13} [han gseit]{14}: [Ir sind]{16} [Götter]{15}›? ~12(ὅτι leitet s Zitat ii)",
+ "JHN.10.34": "[Jesus]{3,4} [hät]{1} [ine]{2} [gantwortet]{1}: «[Staat]{6} [nöd]{5} [i]{8} [öiem]{11} [Gsetz]{9,10} [gschribe]{7}: ‹[Ich]{13} [han gseit]{14}: „[Ir sind]{16} [Götter]{15}“›? ~12(ὅτι leitet s Zitat ii)",
  "JHN.10.35": "[Wänn]{1} [er]{3} [die]{2} [Götter]{4} [gnännt hät]{3}, [wo]{6} [s Wort]{7,8} [vo Gott]{9,10} [a]{5} [si]{6} [choo isch]{11} – und{12} [d Schrift]{16,17} [cha]{14} [nöd]{13} [ufghobe wärde]{15} –,",
  "JHN.10.36": "[säged]{11} [ir]{10} dänn [vo däm]{1}, wo [de Vatter]{2,3} [gheiliget]{4} und{5} [i]{7} [d Wält]{8,9} [gschickt hät]{6}: ‹[Du läschterisch Gott]{13}›, [wil]{14} [ich gseit han]{15}: ‹[Ich bi]{19} [de Sohn]{16} [vo Gott]{17,18}›? ~12(ὅτι leitet d direkt Red ii)",
  "JHN.10.37": "[Wänn]{1} [ich]{3} [d Wärch]{4,5} [vo mim]{8} [Vatter]{6,7} [nöd]{2} [tue]{3}, [dänn glaubed]{10} [mir]{11} [nöd]{9}.",
@@ -223,7 +223,7 @@ GSW = {
  "JHN.11.37": "[Es paar]{1} [vo]{3} [ine]{4} [händ]{5} [aber]{2} [gseit]{5}: «[Hett]{7} [dä]{8}, [won]{9} [em Blinde]{13,14} [d Auge]{11,12} [uftaa hät]{10}, [nöd]{6} [chöne]{7} [mache]{15}, [dass]{16} [au]{17} [dä]{18} [nöd]{19} [stirbt]{20}?»",
  "JHN.11.38": "[Da]{2} [chunnt]{7} [Jesus]{1} [wider]{3} [innerlich]{5,6} [zornig]{4} [zum]{8,9} [Grab]{10}. [Es isch]{11} [aber]{12} [e Höhli]{13} [gsii]{11}, und{14} [en Stei]{15} [isch]{16} [druf]{17,18} [gläge]{16}.",
  "JHN.11.39": "[Jesus]{2,3} [seit]{1}: «[Nämed]{4} [de Stei]{5,6} [wäg]{4}!» [D Marta]{13}, [d Schwöschter]{9,10} [vom Verstorbne]{11,12}, [seit]{7} [zu ihm]{8}: «[Herr]{14}, [er schmöckt]{16} [scho]{15}; [es isch]{19} [nämli]{18} [de viert Tag]{17}.»",
- "JHN.11.40": "[Jesus]{3,4} [seit]{1} [zu ire]{2}: «[Han ich]{6} [dir]{7} [nöd]{5} [gseit]{6}: [Wänn]{9} [du glaubsch]{10}, [gsehsch]{11} [d Herrlichkeit]{12,13} [vo Gott]{14,15}?» ~8(ὅτι leitet d direkt Red ii)",
+ "JHN.11.40": "[Jesus]{3,4} [seit]{1} [zu ire]{2}: «[Han ich]{6} [dir]{7} [nöd]{5} [gseit]{6}: ‹[Wänn]{9} [du glaubsch]{10}, [gsehsch]{11} [d Herrlichkeit]{12,13} [vo Gott]{14,15}›?» ~8(ὅτι leitet d direkt Red ii)",
  "JHN.11.41": "[Da]{2} [händ si]{1} [de Stei]{3,4} [wäggnoo]{1}. [Jesus]{5,7} [hät]{8} [aber]{6} [d Auge]{9,10} [nach obe]{11} [ghebt]{8} und{12} [hät gseit]{13}: «[Vatter]{14}, [ich danke]{15} [dir]{16}, [dass]{17} [du]{18} [mich]{19} [erhört häsch]{18}.",
  "JHN.11.42": "[Ich]{1} [han]{3} [aber]{2} [gwüsst]{3}, [dass]{4} [du]{7} [mich]{6} [immer]{5} [erhörsch]{7}; [aber]{8} [wäge]{9} [de Lüüt]{10,11}, [wo]{12} [da umestönd]{13}, [han ich s gseit]{14}, [damit]{15} [si glaubed]{16}, [dass]{17} [du]{18} [mich]{19} [gschickt häsch]{20}.»",
  "JHN.11.43": "Und{1} [won er]{3} [das]{2} [gseit hät]{3}, [hät er]{6} [mit luuter]{5} [Stimm]{4} [grüeft]{6}: «[Lazarus]{7}, [chumm]{8} [use]{9}!»",

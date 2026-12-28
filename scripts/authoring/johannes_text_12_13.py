@@ -126,7 +126,7 @@ DE = {
  "JHN.13.35": "[Daran]{1,2} [werden]{3} [alle]{4} [erkennen]{3}, [dass]{5} [ihr]{8} [meine]{6} [Jünger]{7} [seid]{8}: [wenn]{9} [ihr]{11} [Liebe]{10} [untereinander]{12,13} [habt]{11}.»",
  "JHN.13.36": "[Simon]{3} [Petrus]{4} [sagt]{1} [zu ihm]{2}: «[Herr]{5}, [wohin]{6} [gehst du]{7}?» [Jesus]{9} [antwortete]{8}: «[Wohin]{10} [ich gehe]{11}, [dahin kannst du]{13} [mir]{14} [jetzt]{15} [nicht]{12} [folgen]{16}; [du wirst]{17} [aber]{18} [später]{19} [folgen]{17}.»",
  "JHN.13.37": "[Petrus]{3,4} [sagt]{1} [zu ihm]{2}: «[Herr]{5}, [warum]{6,7} [kann ich]{9} [dir]{10} [jetzt]{12} [nicht]{8} [folgen]{11}? [Mein]{15} [Leben]{13,14} [werde ich]{18} [für]{16} [dich]{17} [hingeben]{18}.»",
- "JHN.13.38": "[Jesus]{2} [antwortet]{1}: «[Dein]{5} [Leben]{3,4} [wirst du]{8} [für]{6} [mich]{7} [hingeben]{8}? [Amen]{9}, [amen]{10}, [ich sage]{11} [dir]{12}: [Ein Hahn]{15} [wird]{16} [nicht]{13,14} [krähen]{16}, [bis]{17,18} [du]{19} [mich]{20} [dreimal]{21} [verleugnet hast]{19}.»",
+ "JHN.13.38": "[Jesus]{2} [antwortet]{1}: «[Dein]{5} [Leben]{3,4} [wirst du]{8} [für]{6} [mich]{7} [hingeben]{8}? [Amen]{9}, [amen]{10}, [ich sage]{11} [dir]{12}: [Ein Hahn]{15} [wird]{16} [nicht]{13,14} [krähen]{16}, [bis]{17,18} [du]{19} [mich]{20} [dreimal]{21} [verleugnet hast]{19}.",
 }
 
 GSW = {
@@ -210,7 +210,7 @@ GSW = {
  "JHN.13.26": "[Jesus]{2,3} [antwortet]{1}: «[Dä]{4} [isch es]{5}, [wo]{6} [ich]{7} [de Bisse]{9,10} [iituuche]{8} und{11} [ihm]{13} [gib]{12}.» [Er tuucht]{14} [dänn]{15} [de Bisse]{16,17} [ii]{14} und [git en]{18} [em Judas]{19}, [em Sohn vom Simon]{20} [Iskariot]{21}.",
  "JHN.13.27": "Und{1} [nach]{2} [em]{3} [Bisse]{4} [isch]{6} [da]{5} [de Satan]{9,10} [in]{7} [en]{8} [ine gfahre]{6}. [Jesus]{14,15} [seit]{11} [dänn]{12} [zu ihm]{13}: «[Was]{16} [du machsch]{17}, [das mach]{18} [schnell]{19}!»",
  "JHN.13.28": "[Aber]{2} [keine]{3} [vo dene]{5}, [wo am Tisch gläge sind]{6}, [hät verstande]{4}, [wieso]{7,8} [er]{9} [ihm]{10} [das]{1} [gseit hät]{9}.",
- "JHN.13.29": "[Es paar]{1} [händ]{3} [nämli]{2} [gmeint]{3}, [wil]{4} [de Judas]{8} [d Kasse]{5,6} [ghaa hät]{7}, [Jesus]{12,13} [säg]{10} [zu ihm]{11}: ‹[Chauf]{14}, [was]{15} mir [für]{18} [s Fäscht]{19,20} [bruuched]{16,17}›, [oder]{21} er [söll]{24} [de Arme]{22,23} [öppis]{25} [gää]{26}. ~9(ὅτι leitet d indirekt Red ii)",
+ "JHN.13.29": "[Es paar]{1} [händ]{3} [nämli]{2} [gmeint]{3}, [wil]{4} [de Judas]{8} [d Kasse]{5,6} [ghaa hät]{7}, [Jesus]{12,13} [säg]{10} [zu ihm]{11}: «[Chauf]{14}, [was]{15} mir [für]{18} [s Fäscht]{19,20} [bruuched]{16,17}», [oder]{21} er [söll]{24} [de Arme]{22,23} [öppis]{25} [gää]{26}. ~9(ὅτι leitet d indirekt Red ii)",
  "JHN.13.30": "[Dä]{5} [hät]{1} [dänn]{2} [de Bisse]{3,4} [gnoo]{1} und [isch]{6} [grad]{7} [usegange]{6}. [Es isch]{8} [aber]{9} [Nacht]{10} [gsii]{8}.",
  "JHN.13.31": "[Won]{1} [er]{3} [dänn]{2} [usegange isch]{3}, [seit]{4} [Jesus]{5}: «[Jetzt]{6} [isch]{7} [de Mänschesohn]{8-11} [verherrlicht worde]{7}, und{12} [Gott]{13,14} [isch]{15} [in]{16} [ihm]{17} [verherrlicht worde]{15}.",
  "JHN.13.32": "[Wänn]{1} [Gott]{2,3} [in]{5} [ihm]{6} [verherrlicht worde isch]{4}, [dänn verherrlicht]{10} [au]{7} [Gott]{8,9} [ihn]{11} [in]{12} [sich sälber]{13}, und{14} [er verherrlicht]{16} [en]{17} [sofort]{15}.",
@@ -219,7 +219,7 @@ GSW = {
  "JHN.13.35": "[Dra]{1,2} [merked]{3} [alli]{4}, [dass]{5} [ir]{8} [mini]{6} [Jünger]{7} [sind]{8}: [wänn]{9} [ir]{11} [Liebi]{10} [underenand]{12,13} [händ]{11}.»",
  "JHN.13.36": "[De Simon]{3} [Petrus]{4} [seit]{1} [zu ihm]{2}: «[Herr]{5}, [wo]{6} [gaasch du ane]{7}?» [Jesus]{9} [hät gantwortet]{8}: «[Wo]{10} [ich ane gaa]{11}, [chasch du]{13} [mir]{14} [jetzt]{15} [nöd]{12} [nachechoo]{16}; [aber]{18} [spöter]{19} [chunnsch mer nache]{17}.»",
  "JHN.13.37": "[De Petrus]{3,4} [seit]{1} [zu ihm]{2}: «[Herr]{5}, [wieso]{6,7} [chan ich]{9} [dir]{10} [jetzt]{12} [nöd]{8} [nachechoo]{11}? [Mis]{15} [Läbe]{13,14} [gibe ich]{18} [für]{16} [dich]{17} [här]{18}.»",
- "JHN.13.38": "[Jesus]{2} [antwortet]{1}: «[Dis]{5} [Läbe]{3,4} [gisch du]{8} [für]{6} [mich]{7} [här]{8}? [Amen]{9}, [amen]{10}, [ich säge]{11} [dir]{12}: [De Güggel]{15} [chräht]{16} [nöd]{13,14}, [bis]{17,18} [du]{19} [mich]{20} [drümal]{21} [verleugnet häsch]{19}.»",
+ "JHN.13.38": "[Jesus]{2} [antwortet]{1}: «[Dis]{5} [Läbe]{3,4} [gisch du]{8} [für]{6} [mich]{7} [här]{8}? [Amen]{9}, [amen]{10}, [ich säge]{11} [dir]{12}: [De Güggel]{15} [chräht]{16} [nöd]{13,14}, [bis]{17,18} [du]{19} [mich]{20} [drümal]{21} [verleugnet häsch]{19}.",
 }
 
 GRUND = "Grundentscheid für das ganze Evangelium (begründet in scripts/authoring/johannes_text_01_03.py): "

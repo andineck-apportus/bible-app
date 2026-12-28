@@ -11,8 +11,8 @@ WORK-MAT besteht bereits und wird hier nur referenziert, nicht geschrieben.
 
 Besonderheiten:
 - In Matthäus 5 fehlt im SBLGNT kein Vers (per Skript geprüft); alle 48 Verse haben Tokens.
-- Die Rede ([[MAT.5.3]]–[[MAT.7.27]]) steht ohne Anführungszeichen, wie in TRANS-MAT-006-005-015; Zitate innerhalb der
-  Rede («Du sollst nicht töten», «Raka», «Ja, ja») stehen in «».
+- Die Rede ([[MAT.5.3]]–[[MAT.7.27]]) steht als eine Rede in « »; Zitate innerhalb der Rede («Du sollst nicht
+  töten», «Raka», «Ja, ja») stehen in ‹ › (docs/UEBERSETZEN.md, «Wörtliche Rede»).
 - [[MAT.5.39]]: Der SBLGNT liest σιαγόνα ohne σου (mit RP, gegen WH, Treg, NA28); die Übersetzung folgt ihm.
 - [[MAT.6.5-MAT.6.15]] (Vaterunser) besteht schon; Begriffe («Vater in den Himmeln», «himmlischer Vater», «Lohn», «Heiden»,
   «vom Bösen») sind darauf abgestimmt.
@@ -40,7 +40,7 @@ CHAPTERS = ((5, 48),)
 DE = {
  "MAT.5.1": "[Als er]{1} [aber]{2} [die Menschenmengen]{3,4} [sah]{1}, [stieg er]{5} [auf]{6} [den Berg]{7,8}; und{9} [als]{10} [er]{11} [sich gesetzt hatte]{10}, [traten]{12} [seine]{16} [Jünger]{14,15} [zu ihm]{13} [heran]{12}.",
  "MAT.5.2": "Und{1} [er öffnete]{2} [seinen]{5} [Mund]{3,4}, [lehrte]{6} [sie]{7} und [sagte]{8}:",
- "MAT.5.3": "[Selig]{1} sind [die]{2} [Armen]{3} [im]{4} [Geist]{5}, [denn]{6} [ihnen]{7} [gehört]{8} [das Reich]{9,10} [der Himmel]{11,12}.",
+ "MAT.5.3": "«[Selig]{1} sind [die]{2} [Armen]{3} [im]{4} [Geist]{5}, [denn]{6} [ihnen]{7} [gehört]{8} [das Reich]{9,10} [der Himmel]{11,12}.",
  "MAT.5.4": "[Selig]{1} sind [die]{2} [Trauernden]{3}, [denn]{4} [sie]{5} [werden getröstet werden]{6}.",
  "MAT.5.5": "[Selig]{1} sind [die]{2} [Sanftmütigen]{3}, [denn]{4} [sie]{5} [werden]{6} [die Erde]{7,8} [erben]{6}.",
  "MAT.5.6": "[Selig]{1} sind [die, die]{2} [nach der Gerechtigkeit]{6,7} [hungern]{3} und{4} [dürsten]{5}, [denn]{8} [sie]{9} [werden satt werden]{10}.",
@@ -58,29 +58,29 @@ DE = {
  "MAT.5.18": "[Amen]{1}, [ich sage]{3} [euch]{4} [nämlich]{2}: [Bis]{5} [der Himmel]{8,9} und{10} [die Erde]{11,12} [vergehen]{7}, [wird]{20} [gewiss nicht]{18,19} [ein einziges]{14} [Jota]{13} [oder]{15} [ein einziges]{16} [Häkchen]{17} [vom]{21,22} [Gesetz]{23} [vergehen]{20}, [bis]{24} [alles]{26} [geschieht]{27}. ~6(ἄν macht den Nebensatz unbestimmt; nicht eigens wiedergegeben) ~25(ἄν macht den Nebensatz unbestimmt; nicht eigens wiedergegeben)",
  "MAT.5.19": "[Wer]{1,2} [also]{3} [eines]{5} [dieser]{8} [kleinsten]{9,10} [Gebote]{6,7} [auflöst]{4} und{11} [die Menschen]{14,15} [so]{13} [lehrt]{12}, [wird]{17} [im]{18,19} [Reich]{20} [der Himmel]{21,22} [der Kleinste]{16} [genannt werden]{17}; [wer]{23,25} sie [aber]{24} [tut]{26} und{27} [lehrt]{28}, [der]{29} [wird]{31} [im]{32,33} [Reich]{34} [der Himmel]{35,36} [gross]{30} [genannt werden]{31}.",
  "MAT.5.20": "[Denn]{2} [ich sage]{1} [euch]{3}: [Wenn]{5} [eure]{8} [Gerechtigkeit]{9,10} [nicht]{6} [weit über]{11} [die der Schriftgelehrten]{12,13} und{14} [Pharisäer]{15} [hinausgeht]{7}, [werdet ihr]{18} [gewiss nicht]{16,17} [in]{19} [das Reich]{20,21} [der Himmel]{22,23} [hineinkommen]{18}. ~4(ὅτι leitet die Aussage ein; durch den Doppelpunkt wiedergegeben)",
- "MAT.5.21": "[Ihr habt gehört]{1}, [dass]{2} [zu den Alten]{4,5} [gesagt worden ist]{3}: «[Du sollst]{7} [nicht]{6} [töten]{7}; [wer]{8,10} [aber]{9} [tötet]{11}, [wird]{13} [dem Gericht]{14,15} [verfallen]{12}.»",
- "MAT.5.22": "[Ich]{1} [aber]{2} [sage]{3} [euch]{4}: [Jeder, der]{6,7} [seinem]{11} [Bruder]{9,10} [zürnt]{8}, [wird]{13} [dem Gericht]{14,15} [verfallen]{12}; [wer]{16,18} [aber]{17} zu [seinem]{22} [Bruder]{20,21} [sagt]{19}: «[Raka]{23}!», [wird]{25} [dem Hohen Rat]{26,27} [verfallen]{24}; [wer]{28,30} [aber]{29} [sagt]{31}: «[Du Narr]{32}!», [wird]{34} [dem Feuer]{38,39} [der Hölle]{35-37} [verfallen]{33}. ~5(ὅτι leitet die Aussage ein; durch den Doppelpunkt wiedergegeben)",
+ "MAT.5.21": "[Ihr habt gehört]{1}, [dass]{2} [zu den Alten]{4,5} [gesagt worden ist]{3}: ‹[Du sollst]{7} [nicht]{6} [töten]{7}; [wer]{8,10} [aber]{9} [tötet]{11}, [wird]{13} [dem Gericht]{14,15} [verfallen]{12}.›",
+ "MAT.5.22": "[Ich]{1} [aber]{2} [sage]{3} [euch]{4}: [Jeder, der]{6,7} [seinem]{11} [Bruder]{9,10} [zürnt]{8}, [wird]{13} [dem Gericht]{14,15} [verfallen]{12}; [wer]{16,18} [aber]{17} zu [seinem]{22} [Bruder]{20,21} [sagt]{19}: ‹[Raka]{23}!›, [wird]{25} [dem Hohen Rat]{26,27} [verfallen]{24}; [wer]{28,30} [aber]{29} [sagt]{31}: ‹[Du Narr]{32}!›, [wird]{34} [dem Feuer]{38,39} [der Hölle]{35-37} [verfallen]{33}. ~5(ὅτι leitet die Aussage ein; durch den Doppelpunkt wiedergegeben)",
  "MAT.5.23": "[Wenn]{1} [du]{3} [nun]{2} [deine]{6} [Gabe]{4,5} [zum]{7,8} [Altar]{9} [bringst]{3} [und]{10} [dich]{11} [dort]{10} [erinnerst]{11}, [dass]{12} [dein]{15} [Bruder]{13,14} [etwas]{17} [gegen]{18} [dich]{19} [hat]{16},",
  "MAT.5.24": "so [lass]{1} [deine]{5} [Gabe]{3,4} [dort]{2} [vor]{6} [dem Altar]{7,8} und{9} [geh]{10}; [versöhne dich]{12} [zuerst]{11} [mit]{13} [deinem]{15} [Bruder]{14}, und{16} [dann]{17} [komm]{18} und [bring]{19} [deine]{22} [Gabe]{20,21} [dar]{19}.",
  "MAT.5.25": "[Einige dich]{1,2} [schnell]{6} [mit]{3} [deinem]{5} [Gegner]{4}, [solange]{7,8} [du]{9} [mit]{10} [ihm]{11} [unterwegs]{12-14} [bist]{9}, [damit]{15} [dich]{16} [der Gegner]{18,19} [nicht]{15} [dem Richter]{20,21} [übergibt]{17} und{22} [der Richter]{23,24} [dem Gerichtsdiener]{25,26} und{27} [du]{30} [ins]{28} [Gefängnis]{29} [geworfen wirst]{30}.",
  "MAT.5.26": "[Amen]{1}, [ich sage]{2} [dir]{3}: [Du wirst]{6} [gewiss nicht]{4,5} [von dort]{7} [herauskommen]{6}, [bis]{8} [du]{10} [den letzten]{11,12} [Quadrans]{13} [bezahlt hast]{10}. ~9(ἄν macht den Nebensatz unbestimmt; nicht eigens wiedergegeben)",
- "MAT.5.27": "[Ihr habt gehört]{1}, [dass]{2} [gesagt worden ist]{3}: «[Du sollst]{5} [nicht]{4} [ehebrechen]{5}.»",
+ "MAT.5.27": "[Ihr habt gehört]{1}, [dass]{2} [gesagt worden ist]{3}: ‹[Du sollst]{5} [nicht]{4} [ehebrechen]{5}.›",
  "MAT.5.28": "[Ich]{1} [aber]{2} [sage]{3} [euch]{4}: [Jeder, der]{6,7} [eine Frau]{9} [ansieht]{8}, [um]{10,11} [sie]{13} [zu begehren]{12}, [hat]{15} [in]{17} [seinem]{20} [Herzen]{18,19} [schon]{14} [mit ihr]{16} [die Ehe gebrochen]{15}. ~5(ὅτι leitet die Aussage ein; durch den Doppelpunkt wiedergegeben)",
  "MAT.5.29": "[Wenn]{1} [aber]{2} [dein]{5} [rechtes]{6,7} [Auge]{3,4} [dich]{9} [zu Fall bringt]{8}, [reiss]{10} [es]{11} [heraus]{10} und{12} [wirf]{13} es [von]{14} [dir]{15} [weg]{13}! [Denn]{17} [es ist besser]{16} [für dich]{18}, [dass]{19} [eines]{21} [deiner]{24} [Glieder]{22,23} [verloren geht]{20} und{25} [nicht]{26} [dein]{30} [ganzer]{27} [Leib]{28,29} [in]{32} [die Hölle]{33} [geworfen wird]{31}.",
  "MAT.5.30": "Und{1} [wenn]{2} [deine]{5} [rechte]{3,4} [Hand]{6} [dich]{8} [zu Fall bringt]{7}, [hau]{9} [sie]{10} [ab]{9} und{11} [wirf]{12} sie [von]{13} [dir]{14} [weg]{12}! [Denn]{16} [es ist besser]{15} [für dich]{17}, [dass]{18} [eines]{20} [deiner]{23} [Glieder]{21,22} [verloren geht]{19} und{24} [nicht]{25} [dein]{29} [ganzer]{26} [Leib]{27,28} [in]{30} [die Hölle]{31} [kommt]{32}.",
- "MAT.5.31": "[Es ist]{1} [aber]{2} [gesagt worden]{1}: «[Wer]{3,4} [seine]{8} [Frau]{6,7} [entlässt]{5}, [soll]{9} [ihr]{10} [einen Scheidebrief]{11} [geben]{9}.»",
+ "MAT.5.31": "[Es ist]{1} [aber]{2} [gesagt worden]{1}: ‹[Wer]{3,4} [seine]{8} [Frau]{6,7} [entlässt]{5}, [soll]{9} [ihr]{10} [einen Scheidebrief]{11} [geben]{9}.›",
  "MAT.5.32": "[Ich]{1} [aber]{2} [sage]{3} [euch]{4}: [Jeder, der]{6,7} [seine]{11} [Frau]{9,10} [entlässt]{8} – [ausser]{12} [wegen]{13} [Unzucht]{14} –, [macht]{15}, [dass]{15} [mit ihr]{16} [die Ehe gebrochen wird]{17}; und{18} [wer]{19,20} [eine Entlassene]{21} [heiratet]{22}, [bricht die Ehe]{23}. ~5(ὅτι leitet die Aussage ein; durch den Doppelpunkt wiedergegeben)",
- "MAT.5.33": "[Ihr habt]{2} [weiter]{1} [gehört]{2}, [dass]{3} [zu den Alten]{5,6} [gesagt worden ist]{4}: «[Du sollst]{8} [keinen]{7} [Meineid schwören]{8}; [du sollst]{9} [aber]{10} [dem Herrn]{11,12} [deine]{15} [Eide]{13,14} [halten]{9}.»",
+ "MAT.5.33": "[Ihr habt]{2} [weiter]{1} [gehört]{2}, [dass]{3} [zu den Alten]{5,6} [gesagt worden ist]{4}: ‹[Du sollst]{8} [keinen]{7} [Meineid schwören]{8}; [du sollst]{9} [aber]{10} [dem Herrn]{11,12} [deine]{15} [Eide]{13,14} [halten]{9}.›",
  "MAT.5.34": "[Ich]{1} [aber]{2} [sage]{3} [euch]{4}: [Ihr sollt]{6} [überhaupt]{7} [nicht]{5} [schwören]{6}, [weder]{8} [beim]{9,10} [Himmel]{11}, [denn]{12} [er ist]{14} [der Thron]{13} [Gottes]{15,16},",
  "MAT.5.35": "[noch]{1} [bei]{2} [der Erde]{3,4}, [denn]{5} [sie ist]{7} [der Schemel]{6} [seiner]{10} [Füsse]{8,9}, [noch]{11} [bei]{12} [Jerusalem]{13}, [denn]{14} [es ist]{16} [die Stadt]{15} [des grossen]{17,18} [Königs]{19}.",
  "MAT.5.36": "[Schwöre]{6} [auch nicht]{1} [bei]{2} [deinem]{5} [Kopf]{3,4}, [denn]{7} [du kannst]{9} [nicht]{8} [ein einziges]{10} [Haar]{11} [weiss]{12} [oder]{14} [schwarz]{15} [machen]{13}.",
  "MAT.5.37": "[Euer]{3,4,5} [Ja]{6} [sei]{1,2} [ein Ja]{7}, [euer Nein]{8} [ein Nein]{9}; [was]{10} [aber]{11} [darüber hinausgeht]{12,13}, [ist]{17} [vom]{14,15} [Bösen]{16}.",
- "MAT.5.38": "[Ihr habt gehört]{1}, [dass]{2} [gesagt worden ist]{3}: «[Auge]{4} [um]{5} [Auge]{6} und{7} [Zahn]{8} [um]{9} [Zahn]{10}.»",
+ "MAT.5.38": "[Ihr habt gehört]{1}, [dass]{2} [gesagt worden ist]{3}: ‹[Auge]{4} [um]{5} [Auge]{6} und{7} [Zahn]{8} [um]{9} [Zahn]{10}.›",
  "MAT.5.39": "[Ich]{1} [aber]{2} [sage]{3} [euch]{4}: [Ihr sollt]{6} [dem Bösen]{7,8} [nicht]{5} [widerstehen]{6}; [sondern]{9}: [Wer]{10} [dich]{11} [auf]{13} [die rechte]{14,15} [Wange]{16} [schlägt]{12}, [dem]{18} [halte]{17} [auch]{19} [die andere]{20,21} [hin]{17}.",
  "MAT.5.40": "Und{1} [wer]{2} [mit dir]{4} [vor Gericht gehen]{5} und{6} [dein]{9} [Hemd]{7,8} [nehmen]{10} [will]{3}, [dem]{12} [lass]{11} [auch]{13} [den Mantel]{14,15}.",
  "MAT.5.41": "Und{1} [wer]{2} [dich]{3} [zwingt]{4}, [eine]{6} [Meile]{5} [mitzugehen]{4}, [mit]{8} [dem]{9} [geh]{7} [zwei]{10}.",
  "MAT.5.42": "[Gib]{4} [dem, der]{1} [dich]{3} [bittet]{2}, und{5} [wende dich]{12} [nicht]{11} [ab]{12} [von dem, der]{6} [von]{8} [dir]{9} [borgen]{10} [will]{7}.",
- "MAT.5.43": "[Ihr habt gehört]{1}, [dass]{2} [gesagt worden ist]{3}: «[Du sollst]{4} [deinen]{7} [Nächsten]{5,6} [lieben]{4} und{8} [deinen]{12} [Feind]{10,11} [hassen]{9}.»",
+ "MAT.5.43": "[Ihr habt gehört]{1}, [dass]{2} [gesagt worden ist]{3}: ‹[Du sollst]{4} [deinen]{7} [Nächsten]{5,6} [lieben]{4} und{8} [deinen]{12} [Feind]{10,11} [hassen]{9}.›",
  "MAT.5.44": "[Ich]{1} [aber]{2} [sage]{3} [euch]{4}: [Liebt]{5} [eure]{8} [Feinde]{6,7} und{9} [betet]{10} [für]{11} [die, die]{12} [euch]{14} [verfolgen]{13},",
  "MAT.5.45": "[damit]{1} [ihr]{2} [Söhne]{3} [eures]{6} [Vaters]{4,5} [in]{7,8} [den Himmeln]{9} [werdet]{2}; [denn]{10} [er lässt]{14} [seine]{13} [Sonne]{11,12} [aufgehen]{14} [über]{15} [Böse]{16} und{17} [Gute]{18} und{19} [lässt regnen]{20} [über]{21} [Gerechte]{22} und{23} [Ungerechte]{24}.",
  "MAT.5.46": "[Denn]{2} [wenn]{1} [ihr]{3} [die]{4} [liebt]{3}, [die]{4} [euch]{6} [lieben]{5}, [welchen]{7} [Lohn]{8} [habt ihr]{9}? [Tun]{16} [nicht]{10} [auch]{11} [die Zöllner]{12,13} [dasselbe]{14,15}?",
@@ -91,7 +91,7 @@ DE = {
 GSW = {
  "MAT.5.1": "[Won er]{1} [aber]{2} [d Lüüt]{3,4} [gseh hät]{1}, [isch er]{5} [uf]{6} [de Bärg]{7,8} [ufegstige]{5}; und{9} [won]{10} [er]{11} [abgsässe isch]{10}, [sind]{12} [sini]{16} [Jünger]{14,15} [zu ihm]{13} [härechoo]{12}.",
  "MAT.5.2": "Und{1} [er hät aagfange z rede]{2-5:idiom}, [hät]{6} [si]{7} [glehrt]{6} und [gseit]{8}:",
- "MAT.5.3": "[Selig]{1} sind [di]{2} [Arme]{3} [im]{4} [Geischt]{5}, [dänn]{6} [ine]{7} [ghört]{8} [s Himmelriich]{9-12}.",
+ "MAT.5.3": "«[Selig]{1} sind [di]{2} [Arme]{3} [im]{4} [Geischt]{5}, [dänn]{6} [ine]{7} [ghört]{8} [s Himmelriich]{9-12}.",
  "MAT.5.4": "[Selig]{1} sind [die]{2}, [wo truured]{3}, [dänn]{4} [si]{5} [wärded tröschtet]{6}.",
  "MAT.5.5": "[Selig]{1} sind [di]{2} [Sanftmüetige]{3}, [dänn]{4} [si]{5} [wärded]{6} [d Erde]{7,8} [erbe]{6}.",
  "MAT.5.6": "[Selig]{1} sind [die, wo]{2} [nach de Grächtigkeit]{6,7} [hungered]{3} und{4} [dürschted]{5}, [dänn]{8} [si]{9} [wärded satt]{10}.",
@@ -109,29 +109,29 @@ GSW = {
  "MAT.5.18": "[Amen]{1}, [ich säge]{3} [öi]{4} [nämli]{2}: [Bis]{5} [de Himmel]{8,9} und{10} [d Erde]{11,12} [vergönd]{7}, [gaat]{20} [vom]{21,22} [Gsetz]{23} [sicher nöd]{18,19} [es einzigs]{14} [Jota]{13} [oder]{15} [es einzigs]{16} [Häggli]{17} [verlore]{20}, [bis]{24} [alles]{26} [gscheh isch]{27}. ~6(ἄν macht de Nebesatz unbestimmt; nöd eigens widergää) ~25(ἄν macht de Nebesatz unbestimmt; nöd eigens widergää)",
  "MAT.5.19": "[Wär]{1,2} [also]{3} [eis]{5} [vo dene]{8} [chliinschte]{9,10} [Gebot]{6,7} [uflöst]{4} und{11} [d Lüüt]{14,15} [so]{13} [lehrt]{12}, [dä wird]{17} [im]{18,19} [Himmelriich]{20-22} [de Chliinscht]{16} [gnännt]{17}; [wär]{23,25} si [aber]{24} [tuet]{26} und{27} [lehrt]{28}, [dä]{29} [wird]{31} [im]{32,33} [Himmelriich]{34-36} [gross]{30} [gnännt]{31}.",
  "MAT.5.20": "[Ich säge]{1} [öi]{3} [nämli]{2}: [Wänn]{5} [öii]{8} [Grächtigkeit]{9,10} [nöd]{6} [wiit über]{11} [die vo de Schriftglehrte]{12,13} und{14} [Pharisäer]{15} [usegaat]{7}, [chömed ir]{18} [sicher nöd]{16,17} [is]{19} [Himmelriich]{20-23} [ine]{18}. ~4(ὅτι leitet d Ussag ii; mit em Doppelpunkt widergää)",
- "MAT.5.21": "[Ir händ ghört]{1}, [dass]{2} [zu de Alte]{4,5} [gseit worde isch]{3}: «[Du söllsch]{7} [nöd]{6} [töte]{7}; [wär]{8,10} [aber]{9} [tötet]{11}, [mues]{12,13} [vors Gricht]{14,15}.»",
- "MAT.5.22": "[Ich]{1} [aber]{2} [säg]{3} [öi]{4}: [Jede, wo]{6,7} [uf sin]{11} [Brüeder]{9,10} [wüetig isch]{8}, [mues]{12,13} [vors Gricht]{14,15}; [wär]{16,18} [aber]{17} zu [sim]{22} [Brüeder]{20,21} [seit]{19}: «[Raka]{23}!», [mues]{24,25} [vor de Hoch Rat]{26,27}; [wär]{28,30} [aber]{29} [seit]{31}: «[Du Tubel]{32}!», [mues]{33,34} [is Füür]{38,39} [vo de Höll]{35-37}. ~5(ὅτι leitet d Ussag ii; mit em Doppelpunkt widergää)",
+ "MAT.5.21": "[Ir händ ghört]{1}, [dass]{2} [zu de Alte]{4,5} [gseit worde isch]{3}: ‹[Du söllsch]{7} [nöd]{6} [töte]{7}; [wär]{8,10} [aber]{9} [tötet]{11}, [mues]{12,13} [vors Gricht]{14,15}.›",
+ "MAT.5.22": "[Ich]{1} [aber]{2} [säg]{3} [öi]{4}: [Jede, wo]{6,7} [uf sin]{11} [Brüeder]{9,10} [wüetig isch]{8}, [mues]{12,13} [vors Gricht]{14,15}; [wär]{16,18} [aber]{17} zu [sim]{22} [Brüeder]{20,21} [seit]{19}: ‹[Raka]{23}!›, [mues]{24,25} [vor de Hoch Rat]{26,27}; [wär]{28,30} [aber]{29} [seit]{31}: ‹[Du Tubel]{32}!›, [mues]{33,34} [is Füür]{38,39} [vo de Höll]{35-37}. ~5(ὅτι leitet d Ussag ii; mit em Doppelpunkt widergää)",
  "MAT.5.23": "[Wänn]{1} [du]{3} [also]{2} [dis]{6} [Gschänk]{4,5} [zum]{7,8} [Altar]{9} [bringsch]{3} [und]{10} [dir]{11} [deet]{10} [in Sinn chunnt]{11}, [dass]{12} [din]{15} [Brüeder]{13,14} [öppis]{17} [gäge]{18} [dich]{19} [hät]{16},",
  "MAT.5.24": "dänn [lass]{1} [dis]{5} [Gschänk]{3,4} [dört]{2} [vor]{6} [em Altar]{7,8} staa und{9} [gang]{10}; [versöhn di]{12} [zerscht]{11} [mit]{13} [dim]{15} [Brueder]{14}, und{16} [dänn]{17} [chumm]{18} und [bring]{19} [dis]{22} [Gschänk]{20,21} [dar]{19}.",
  "MAT.5.25": "[Wird]{1} [schnell]{6} [einig]{2} [mit]{3} [dim]{5} [Gägner]{4}, [solang]{7,8} [du]{9} [mit]{10} [ihm]{11} [underwägs]{12-14} [bisch]{9}, [damit]{15} [di]{16} [de Gägner]{18,19} [nöd]{15} [em Richter]{20,21} [übergit]{17} und{22} [de Richter]{23,24} [em Grichtsdiener]{25,26} und{27} [me di]{30} [is]{28} [Gfängnis]{29} [wirft]{30}.",
  "MAT.5.26": "[Amen]{1}, [ich säge]{2} [dir]{3}: [Du chunnsch]{6} [sicher nöd]{4,5} [vo deet]{7} [use]{6}, [bis]{8} [du]{10} [de letscht]{11,12} [Quadrans]{13} [zahlt häsch]{10}. ~9(ἄν macht de Nebesatz unbestimmt; nöd eigens widergää)",
- "MAT.5.27": "[Ir händ ghört]{1}, [dass]{2} [gseit worde isch]{3}: «[Du söllsch]{5} [nöd]{4} [d Ehe bräche]{5}.»",
+ "MAT.5.27": "[Ir händ ghört]{1}, [dass]{2} [gseit worde isch]{3}: ‹[Du söllsch]{5} [nöd]{4} [d Ehe bräche]{5}.›",
  "MAT.5.28": "[Ich]{1} [aber]{2} [säg]{3} [öi]{4}: [Jede, wo]{6,7} [e Frau]{9} [aaluegt]{8}, [so dass er]{10,11} [si]{13} [begehrt]{12}, [hät]{15} [i]{17} [sim]{20} [Herz]{18,19} [scho]{14} [mit ire]{16} [d Ehe broche]{15}. ~5(ὅτι leitet d Ussag ii; mit em Doppelpunkt widergää)",
  "MAT.5.29": "[Wänn]{1} [aber]{2} [dis]{5} [rächt]{6,7} [Aug]{3,4} [dich]{9} [z Fall bringt]{8}, [riiss]{10} [s]{11} [use]{10} und{12} [wirf]{13} s [vo]{14} [dir]{15} [wäg]{13}! [Es isch]{16} [nämli]{17} [besser]{16} [für dich]{18}, [dass]{19} [eis]{21} [vo dine]{24} [Glider]{22,23} [verlore gaat]{20} und{25} [nöd]{26} [din]{30} [ganz]{27} [Liib]{28,29} [i]{32} [d Höll]{33} [gworfe wird]{31}.",
  "MAT.5.30": "Und{1} [wänn]{2} [dini]{5} [rächt]{3,4} [Hand]{6} [dich]{8} [z Fall bringt]{7}, [hau]{9} [si]{10} [ab]{9} und{11} [wirf]{12} si [vo]{13} [dir]{14} [wäg]{12}! [Es isch]{15} [nämli]{16} [besser]{15} [für dich]{17}, [dass]{18} [eis]{20} [vo dine]{23} [Glider]{21,22} [verlore gaat]{19} und{24} [nöd]{25} [din]{29} [ganz]{26} [Liib]{27,28} [i]{30} [d Höll]{31} [chunnt]{32}.",
- "MAT.5.31": "[Es isch]{1} [aber]{2} [gseit worde]{1}: «[Wär]{3,4} [sini]{8} [Frau]{6,7} [entlaat]{5}, [söll]{9} [ire]{10} [en Scheidigsbrief]{11} [gää]{9}.»",
+ "MAT.5.31": "[Es isch]{1} [aber]{2} [gseit worde]{1}: ‹[Wär]{3,4} [sini]{8} [Frau]{6,7} [entlaat]{5}, [söll]{9} [ire]{10} [en Scheidigsbrief]{11} [gää]{9}.›",
  "MAT.5.32": "[Ich]{1} [aber]{2} [säg]{3} [öi]{4}: [Jede, wo]{6,7} [sini]{11} [Frau]{9,10} [entlaat]{8} – [ussert]{12} [wäge]{13} [Unzucht]{14} –, [macht]{15}, [dass]{15} [mit ire]{16} [d Ehe broche wird]{17}; und{18} [wär]{19,20} [e Gschideni]{21} [hüratet]{22}, [bricht d Ehe]{23}. ~5(ὅτι leitet d Ussag ii; mit em Doppelpunkt widergää)",
- "MAT.5.33": "[Ir händ]{2} [wiiter]{1} [ghört]{2}, [dass]{3} [zu de Alte]{5,6} [gseit worde isch]{4}: «[Du söllsch]{8} [kei]{7} [Meineid schwöre]{8}; [du söllsch]{9} [aber]{10} [em Herr]{11,12} [dini]{15} [Eid]{13,14} [halte]{9}.»",
+ "MAT.5.33": "[Ir händ]{2} [wiiter]{1} [ghört]{2}, [dass]{3} [zu de Alte]{5,6} [gseit worde isch]{4}: ‹[Du söllsch]{8} [kei]{7} [Meineid schwöre]{8}; [du söllsch]{9} [aber]{10} [em Herr]{11,12} [dini]{15} [Eid]{13,14} [halte]{9}.›",
  "MAT.5.34": "[Ich]{1} [aber]{2} [säg]{3} [öi]{4}: [Ir söled]{6} [überhaupt]{7} [nöd]{5} [schwöre]{6}, [weder]{8} [bim]{9,10} [Himmel]{11}, [dänn]{12} [er isch]{14} [de Thron]{13} [vo Gott]{15,16},",
  "MAT.5.35": "[no]{1} [bi]{2} [de Erde]{3,4}, [dänn]{5} [si isch]{7} [de Schämel]{6} [für sini]{10} [Füess]{8,9}, [no]{11} [bi]{12} [Jerusalem]{13}, [dänn]{14} [es isch]{16} [d Stadt]{15} [vom grosse]{17,18} [Chönig]{19}.",
  "MAT.5.36": "[Schwör]{6} [au nöd]{1} [bi]{2} [dim]{5} [Chopf]{3,4}, [dänn]{7} [du chasch]{9} [nöd]{8} [es einzigs]{10} [Haar]{11} [wiiss]{12} [oder]{14} [schwarz]{15} [mache]{13}.",
  "MAT.5.37": "[Öies]{3,4,5} [Ja]{6} [söll]{1,2} [es Ja sii]{7}, [öies Nei]{8} [es Nei]{9}; [was]{10} [aber]{11} [meh isch als das]{12,13}, [isch]{17} [vom]{14,15} [Böse]{16}.",
- "MAT.5.38": "[Ir händ ghört]{1}, [dass]{2} [gseit worde isch]{3}: «[Aug]{4} [um]{5} [Aug]{6} und{7} [Zahn]{8} [um]{9} [Zahn]{10}.»",
+ "MAT.5.38": "[Ir händ ghört]{1}, [dass]{2} [gseit worde isch]{3}: ‹[Aug]{4} [um]{5} [Aug]{6} und{7} [Zahn]{8} [um]{9} [Zahn]{10}.›",
  "MAT.5.39": "[Ich]{1} [aber]{2} [säg]{3} [öi]{4}: [Ir söled]{6} [em Böse]{7,8} [nöd]{5} [widerstaa]{6}; [sondern]{9}: [Wär]{10} [dich]{11} [uf]{13} [de rächt]{14,15} [Bagge]{16} [schlaat]{12}, [däm]{18} [heb]{17} [au]{19} [de ander]{20,21} [ane]{17}.",
  "MAT.5.40": "Und{1} [wär]{2} [mit dir]{4} [vor Gricht gaa]{5} und{6} [dis]{9} [Hemd]{7,8} [näh]{10} [wott]{3}, [däm]{12} [lass]{11} [au]{13} [de Mantel]{14,15}.",
  "MAT.5.41": "Und{1} [wär]{2} [dich]{3} [zwingt]{4}, [ei]{6} [Meile]{5} [mit ihm z gaa]{4}, [mit]{8} [däm]{9} [gang]{7} [zwei]{10}.",
  "MAT.5.42": "[Gib]{4} [däm, wo]{1} [dich]{3} [bittet]{2}, und{5} [chehr di]{12} [nöd]{11} [ab]{12} [vo däm, wo]{6} [vo]{8} [dir]{9} [öppis entlehne]{10} [wott]{7}.",
- "MAT.5.43": "[Ir händ ghört]{1}, [dass]{2} [gseit worde isch]{3}: «[Du söllsch]{4} [din]{7} [Nächschte]{5,6} [liebe]{4} und{8} [din]{12} [Fiind]{10,11} [hasse]{9}.»",
+ "MAT.5.43": "[Ir händ ghört]{1}, [dass]{2} [gseit worde isch]{3}: ‹[Du söllsch]{4} [din]{7} [Nächschte]{5,6} [liebe]{4} und{8} [din]{12} [Fiind]{10,11} [hasse]{9}.›",
  "MAT.5.44": "[Ich]{1} [aber]{2} [säg]{3} [öi]{4}: [Liebed]{5} [öii]{8} [Fiind]{6,7} und{9} [bätted]{10} [für]{11} [die, wo]{12} [öi]{14} [verfolged]{13},",
  "MAT.5.45": "[damit]{1} [ir]{2} [Söhn]{3} [vo öiem]{4,6} [Vatter]{5} [i]{7,8} [de Himmel]{9} [wärded]{2}; [dänn]{10} [er laat]{14} [sini]{13} [Sunne]{11,12} [ufgaa]{14} [über]{15} [Bösi]{16} und{17} [Gueti]{18} und{19} [laat s rägne]{20} [über]{21} [Grächti]{22} und{23} [Ungrächti]{24}.",
  "MAT.5.46": "[Wänn]{1} [ir]{3} [nämli]{2} [die]{4} [liebed]{3}, [wo]{4} [öi]{6} [liebed]{5}, [was für en]{7} [Lohn]{8} [händ ir]{9}? [Mached]{16} [nöd]{10} [au]{11} [d Zöllner]{12,13} [s Gliiche]{14,15}?",
@@ -571,7 +571,7 @@ NOTES_DE = [
   "Fall bringen» (14-mal, wie Markus); γέεννα «Hölle» (7-mal); μισθός «Lohn» (10-mal); οὐ μή «gewiss nicht»; "
   "ἄνθρωποι «die Menschen» (Mundart «d Lüüt»); ἐθνικοί «Heiden»; τελῶναι «Zöllner»; τέλειος «vollkommen»; δοξάζω (von Menschen "
   "gegenüber Gott) «preisen»; ἀδελφός «Bruder»."),
- ("Die Rede ([[MAT.5.3]]–[[MAT.7.27]]) steht ohne Anführungszeichen, wie in TRANS-MAT-006-005-015; Zitate in der Rede stehen in «». "
+ ("Die Rede ([[MAT.5.3]]–[[MAT.7.27]]) steht als eine Rede in « », auch über die Kapitelgrenzen hinweg; Zitate darin stehen in ‹ ›. "
   "Anführungszeichen sind eine Entscheidung der Übersetzung, das Griechische hat keine. Die sechs Gegenüberstellungen "
   "([[MAT.5.21]]–[[MAT.5.48]]) sind durchgehend mit «Ihr habt gehört, dass … gesagt worden ist» und «Ich aber sage euch» "
   "wiedergegeben, damit ihre Form sichtbar bleibt. ὅτι vor einer Aussage ist nicht eigens übersetzt."),
@@ -595,8 +595,7 @@ NOTES_GSW = [
   "ich säge öi»; «Vatter i de Himmel», «himmlisch»; «Schriftglehrti», «Pharisäer»; μακάριος «selig»; δικαιοσύνη «Grächtigkeit»; "
   "σκανδαλίζω «z Fall bringe»; γέεννα «Höll»; μισθός «Lohn»; οὐ μή «sicher nöd»; ἄνθρωποι «d Lüüt»; ὄχλος «d Mängi», "
   "οἱ ὄχλοι «d Lüüt»; προσέρχομαι «härechoo»; δοξάζω «priise»."),
- ("Mundart: Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv («s Riich vo de Himmel»). D Red staat "
-  "ohni Aafüerigszeiche wie im Vaterunser; Zitat i de Red stönd i «»."),
+ ("Mundart: Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv («s Riich vo de Himmel»). D Bärgpredig staat als ei Red i « », vo [[MAT.5.3]] bis [[MAT.7.27]]; Zitat drin stönd i ‹ ›."),
  "Eigeti Formulierig; nöd us ere veröffentlichte Mundart-Bible übernoo.",
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "

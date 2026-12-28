@@ -643,6 +643,10 @@ def main():
             msg_ = f"{wo_}: Mundart «{gef_}» → «{neu_}» (Regel {regel_}, docs/ZUERITUEUETSCH.md)"
             (warnings if wo_.startswith("ILL-") else errors).append(msg_)
 
+    # Anführungszeichen der wörtlichen Rede, je Buch über Kapitelgrenzen (docs/UEBERSETZEN.md, «Wörtliche Rede»)
+    import rede  # noqa: E402
+    errors += [f"Wörtliche Rede: {e}" for e in rede.pruefe(rede.texte(ROOT), rede.kapitelzahl(ROOT))]
+
     # Fassungen der eigenen Übersetzungen (docs/VERSIONIERUNG.md): jede frühere Fassung ist aus data/versions/ herstellbar
     import fassungen  # noqa: E402
     fehler_, _, fassung_count, undatiert_ = fassungen.pruefe(ROOT, records)

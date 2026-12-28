@@ -44,9 +44,9 @@ DE = {
  "MAT.10.2": "[Die Namen]{5,6} [der]{1} [zwölf]{3} [Apostel]{4} [aber]{2} [sind]{7} [diese]{8}: [zuerst]{9} [Simon]{10}, [der]{11} [Petrus]{13} [genannt wird]{12}, und{14} [Andreas]{15}, [sein]{18} [Bruder]{16,17}, [Jakobus]{19}, [der Sohn]{20} [des]{21} [Zebedäus]{22}, und{23} [Johannes]{24}, [sein]{27} [Bruder]{25,26},",
  "MAT.10.3": "[Philippus]{1} und{2} [Bartholomäus]{3}, [Thomas]{4} und{5} [Matthäus]{6}, [der]{7} [Zöllner]{8}, [Jakobus]{9}, [der Sohn]{10} [des]{11} [Alphäus]{12}, und{13} [Thaddäus]{14},",
  "MAT.10.4": "[Simon]{1}, [der]{2} [Kananäer]{3}, und{4} [Judas]{5} [Iskariot]{6,7}, [der]{8} [ihn]{11} [auch]{9} [auslieferte]{10}.",
- "MAT.10.5": "[Diese]{1} [Zwölf]{2,3} [sandte]{4} [Jesus]{5,6} [aus]{4} und [gebot]{7} [ihnen]{8}: [Geht]{14} [nicht]{13} [auf]{10} [einen Weg]{11} [zu den Heiden]{12} [und]{15} [geht]{20} [in]{16} [keine]{19} [Stadt]{17} [der Samaritaner]{18} [hinein]{20}! ~9(λέγων «sagend» leitet die direkte Rede ein)",
+ "MAT.10.5": "[Diese]{1} [Zwölf]{2,3} [sandte]{4} [Jesus]{5,6} [aus]{4} und [gebot]{7} [ihnen]{8}: «[Geht]{14} [nicht]{13} [auf]{10} [einen Weg]{11} [zu den Heiden]{12} [und]{15} [geht]{20} [in]{16} [keine]{19} [Stadt]{17} [der Samaritaner]{18} [hinein]{20}! ~9(λέγων «sagend» leitet die direkte Rede ein)",
  "MAT.10.6": "[Geht]{1} [vielmehr]{3} [zu]{4} [den]{5} [verlorenen]{7,8} [Schafen]{6} [des Hauses]{9} [Israel]{10}! ~2(δέ verbindet mit dem Vorigen; durch «vielmehr» mit ausgedrückt)",
- "MAT.10.7": "[Unterwegs]{1} [aber]{2} [verkündigt]{3} und [sagt]{4}: «[Das Reich]{7,8} [der Himmel]{9,10} [ist nahe gekommen]{6}.» ~5(ὅτι leitet die direkte Rede ein)",
+ "MAT.10.7": "[Unterwegs]{1} [aber]{2} [verkündigt]{3} und [sagt]{4}: ‹[Das Reich]{7,8} [der Himmel]{9,10} [ist nahe gekommen]{6}.› ~5(ὅτι leitet die direkte Rede ein)",
  "MAT.10.8": "[Heilt]{2} [Kranke]{1}, [weckt]{4} [Tote]{3} [auf]{4}, [macht]{6} [Aussätzige]{5} [rein]{6}, [treibt]{8} [Dämonen]{7} [aus]{8}! [Umsonst]{9} [habt ihr empfangen]{10}, [umsonst]{11} [gebt]{12}!",
  "MAT.10.9": "[Verschafft euch]{2} [kein]{1} [Gold]{3}, [kein]{4} [Silber]{5} [und kein]{6} [Kupfergeld]{7} [für]{8} [eure]{11} [Gürtel]{9,10},",
  "MAT.10.10": "[keinen]{1} [Beutel]{2} [für]{3} [den Weg]{4}, [nicht]{5} [zwei]{6} [Untergewänder]{7}, [keine]{8} [Sandalen]{9} [und keinen]{10} [Stab]{11}; [denn]{13} [der]{14} [Arbeiter]{15} ist [seiner]{18} [Nahrung]{16,17} [wert]{12}.",
@@ -81,7 +81,7 @@ DE = {
  "MAT.10.39": "[Wer]{1} [sein]{3,5} [Leben]{4} [gefunden hat]{2}, [wird]{6} [es]{7} [verlieren]{6}, und{8} [wer]{9} [sein]{11,13} [Leben]{12} [um meinetwillen]{14,15} [verloren hat]{10}, [wird]{16} [es]{17} [finden]{16}.",
  "MAT.10.40": "[Wer]{1} [euch]{3} [aufnimmt]{2}, [nimmt]{5} [mich]{4} [auf]{5}; und{6} [wer]{7} [mich]{8} [aufnimmt]{9}, [nimmt]{10} [den]{11} [auf]{10}, [der]{12} [mich]{13} [gesandt hat]{12}.",
  "MAT.10.41": "[Wer]{1} [einen Propheten]{3} [aufnimmt]{2}, [weil er ein Prophet ist]{4-6:idiom}, [wird]{9} [den Lohn]{7} [eines Propheten]{8} [empfangen]{9}; und{10} [wer]{11} [einen Gerechten]{13} [aufnimmt]{12}, [weil er ein Gerechter ist]{14-16:idiom}, [wird]{19} [den Lohn]{17} [eines Gerechten]{18} [empfangen]{19}.",
- "MAT.10.42": "Und{1} [wer]{2,3} [einem]{5} [dieser]{6,8} [Kleinen]{7} auch [nur]{11} [einen Becher]{9} [kaltes Wasser]{10} [zu trinken gibt]{4}, [weil er ein Jünger ist]{12-14:idiom} – [Amen]{15}, [ich sage]{16} [euch]{17}: [Er wird]{20} [seinen]{21,23} [Lohn]{22} [gewiss nicht]{18,19} [verlieren]{20}.",
+ "MAT.10.42": "Und{1} [wer]{2,3} [einem]{5} [dieser]{6,8} [Kleinen]{7} auch [nur]{11} [einen Becher]{9} [kaltes Wasser]{10} [zu trinken gibt]{4}, [weil er ein Jünger ist]{12-14:idiom} – [Amen]{15}, [ich sage]{16} [euch]{17}: [Er wird]{20} [seinen]{21,23} [Lohn]{22} [gewiss nicht]{18,19} [verlieren]{20}.»",
  # ------------------------------------------------------------ Kapitel 11
  "MAT.11.1": "Und{1} [es geschah]{2}: [Als]{3} [Jesus]{5,6} [die Anweisungen]{7} [an]{8} [seine]{11} [zwölf]{9} [Jünger]{10} [beendet hatte]{4}, [zog er]{12} [von dort]{13} [weiter]{12}, [um]{14} [in]{18} [ihren]{21} [Städten]{19,20} [zu lehren]{15} und{16} [zu verkündigen]{17}.",
  "MAT.11.2": "Als [Johannes]{1,3} [aber]{2} [im]{5,6} [Gefängnis]{7} [von den Werken]{8,9} [des Christus]{10,11} [hörte]{4}, [sandte er]{12} [durch]{13} [seine]{14,16} [Jünger]{15}",
@@ -121,9 +121,9 @@ GSW = {
  "MAT.10.2": "[D Näme]{5,6} [vo de]{1} [zwölf]{3} [Apostel]{4} [sind]{7} [die]{8}: [zerscht]{9} [de Simon]{10}, [wo]{11} [men em]{12} [Petrus]{13} [seit]{12}, und{14} [sin]{18} [Brüeder]{16,17} [Andreas]{15}, [de Jakobus]{19}, [de Sohn]{20} [vom]{21} [Zebedäus]{22}, und{23} [sin]{27} [Brüeder]{25,26} [Johannes]{24}, ~2(δέ verbindet nu locker mit em Vorige; nöd eigens widergää)",
  "MAT.10.3": "[de Philippus]{1} und{2} [de Bartholomäus]{3}, [de Thomas]{4} und{5} [de Matthäus]{6}, [de]{7} [Zöllner]{8}, [de Jakobus]{9}, [de Sohn]{10} [vom]{11} [Alphäus]{12}, und{13} [de Thaddäus]{14},",
  "MAT.10.4": "[de Simon]{1}, [de]{2} [Kananäer]{3}, und{4} [de Judas]{5} [Iskariot]{6,7}, [won]{8} [en]{11} [au]{9} [usgliferet hät]{10}.",
- "MAT.10.5": "[Jesus]{5,6} [hät]{4} [die]{1} [Zwölf]{2,3} [usgschickt]{4} und [ine]{8} [befohle]{7}: [Gönd]{14} [nöd]{13} [uf]{10} [en Wäg]{11} [zu de Heide]{12}, [und]{15} [gönd]{20} [i]{16} [kei]{19} [Stadt]{17} [vo de Samaritaner]{18} [ine]{20}! ~9(λέγων «sägend» leitet d direkt Red ii)",
+ "MAT.10.5": "[Jesus]{5,6} [hät]{4} [die]{1} [Zwölf]{2,3} [usgschickt]{4} und [ine]{8} [befohle]{7}: «[Gönd]{14} [nöd]{13} [uf]{10} [en Wäg]{11} [zu de Heide]{12}, [und]{15} [gönd]{20} [i]{16} [kei]{19} [Stadt]{17} [vo de Samaritaner]{18} [ine]{20}! ~9(λέγων «sägend» leitet d direkt Red ii)",
  "MAT.10.6": "[Gönd]{1} [vilmeh]{3} [zu]{4} [de]{5} [verlorene]{7,8} [Schaf]{6} [vom Huus]{9} [Israel]{10}! ~2(δέ verbindet mit em Vorige; mit «vilmeh» usdrückt)",
- "MAT.10.7": "[Und]{2} [underwägs]{1} [verchünded]{3} und [säged]{4}: «[S Himmelriich]{7-10} [isch nöch choo]{6}.» ~5(ὅτι leitet d direkt Red ii)",
+ "MAT.10.7": "[Und]{2} [underwägs]{1} [verchünded]{3} und [säged]{4}: ‹[S Himmelriich]{7-10} [isch nöch choo]{6}.› ~5(ὅτι leitet d direkt Red ii)",
  "MAT.10.8": "[Heiled]{2} [Chranki]{1}, [wecked]{4} [Toti]{3} [uuf]{4}, [mached]{6} [Ussätzigi]{5} [rein]{6}, [triibed]{8} [Dämone]{7} [uus]{8}! [Umesuscht]{9} [händ ir überchoo]{10}, [umesuscht]{11} [gänd]{12}!",
  "MAT.10.9": "[Schaffed öi]{2} [kei]{1} [Gold]{3}, [kei]{4} [Silber]{5} [und kei]{6} [Chupfergäld]{7} [für]{8} [öii]{11} [Gürtel]{9,10} [aa]{2},",
  "MAT.10.10": "[kei]{1} [Täsche]{2} [für]{3} [de Wäg]{4}, [nöd]{5} [zwei]{6} [Underchleider]{7}, [kei]{8} [Sandale]{9} [und kei]{10} [Stäcke]{11}; [de]{14} [Arbeiter]{15} [isch]{12} [nämli]{13} [sis]{18} [Ässe]{16,17} [wärt]{12}.",
@@ -158,7 +158,7 @@ GSW = {
  "MAT.10.39": "[Wär]{1} [sis]{3,5} [Läbe]{4} [gfunde hät]{2}, [verlüürt]{6} [s]{7}, und{8} [wär]{9} [sis]{11,13} [Läbe]{12} [wäge mir]{14,15} [verlore hät]{10}, [findet]{16} [s]{17}.",
  "MAT.10.40": "[Wär]{1} [öi]{3} [ufnimmt]{2}, [nimmt]{5} [mich]{4} [uuf]{5}; und{6} [wär]{7} [mich]{8} [ufnimmt]{9}, [nimmt]{10} [dä]{11} [uuf]{10}, [wo]{12} [mich]{13} [gschickt hät]{12}.",
  "MAT.10.41": "[Wär]{1} [en Prophet]{3} [ufnimmt]{2}, [wil er en Prophet isch]{4-6:idiom}, [überchunnt]{9} [de Lohn]{7} [vomene Prophet]{8}; und{10} [wär]{11} [en Grächte]{13} [ufnimmt]{12}, [wil er en Grächte isch]{14-16:idiom}, [überchunnt]{19} [de Lohn]{17} [vomene Grächte]{18}.",
- "MAT.10.42": "Und{1} [wär]{2,3} [eim]{5} [vo dene]{6,8} [Chliine]{7} au [nur]{11} [en Bächer]{9} [chalts Wasser]{10} [z trinke git]{4}, [wil er en Jünger isch]{12-14:idiom} – [Amen]{15}, [ich säge]{16} [öi]{17}: [Dä]{20} [verlüürt]{20} [sin]{21,23} [Lohn]{22} [sicher nöd]{18,19}.",
+ "MAT.10.42": "Und{1} [wär]{2,3} [eim]{5} [vo dene]{6,8} [Chliine]{7} au [nur]{11} [en Bächer]{9} [chalts Wasser]{10} [z trinke git]{4}, [wil er en Jünger isch]{12-14:idiom} – [Amen]{15}, [ich säge]{16} [öi]{17}: [Dä]{20} [verlüürt]{20} [sin]{21,23} [Lohn]{22} [sicher nöd]{18,19}.»",
  # ------------------------------------------------------------ Kapitel 11
  "MAT.11.1": "Und{1} [wo]{3} [Jesus]{5,6} [fertig gsii isch]{4} [mit de Aawiisige]{7} [a]{8} [sini]{11} [zwölf]{9} [Jünger]{10}, [isch er]{12} [vo deet]{13} [wiiterzoge]{12}, [zum]{14} [i]{18} [ire]{21} [Städt]{19,20} [lehre]{15} und{16} [verchünde]{17}. ~2(ἐγένετο «es isch gscheh» leitet d Erzählig ii; i de Mundart nöd eigens widergää)",
  "MAT.11.2": "Wo [de Johannes]{1,3} [aber]{2} [im]{5,6} [Gfängnis]{7} [vo de Wärch]{8,9} [vom Christus]{10,11} [ghört hät]{4}, [hät er]{12} [sini]{14,16} [Jünger]{15} [gschickt]{12} ~13(διά «dur»: d Jünger sind d Bote; mit «gschickt» usdrückt)",
@@ -779,7 +779,7 @@ NOTES_DE = [
   "Entscheidung; ὄχλος «die Menge», οἱ ὄχλοι «die Menschenmengen» (Mundart «d Mängi», «d Lüüt»); δοῦλος im Gegenüber zu κύριος «Knecht» (Mundart «Chnächt»); "
   "εὐαγγελίζομαι «das Evangelium verkündigen»; μεριμνάω «sich sorgen»."),
  ("Erzählweise und Redegrenzen: Anführungszeichen sind eine Entscheidung der Übersetzung, denn das Griechische hat keine. "
-  "Die Aussendungsrede [[MAT.10.5]]–[[MAT.10.42]] steht wie die übrigen grossen Reden ohne äussere Anführungszeichen (wie [[MAT.6.5-MAT.6.15]]); wörtliche Rede in ihr steht in «…» ([[MAT.10.7]]). In Kapitel 11 stehen die Reden [[MAT.11.4]]–[[MAT.11.6]], "
+  "Die Aussendungsrede [[MAT.10.5]]–[[MAT.10.42]] steht wie jede wörtliche Rede in « »; Rede in ihr steht in ‹ › ([[MAT.10.7]]). In Kapitel 11 stehen die Reden [[MAT.11.4]]–[[MAT.11.6]], "
   "[[MAT.11.7]]–[[MAT.11.19]], [[MAT.11.21]]–[[MAT.11.24]] und [[MAT.11.25]]–[[MAT.11.30]] in Anführungszeichen. "
   "Wörtliche Rede innerhalb dieser Reden steht in ‹ ›. ὅτι und λέγων vor direkter Rede sind nicht eigens übersetzt."),
  ("Text: Die Übersetzung folgt den SBLGNT-Tokens. Abweichende Lesarten stehen als Alternativen, soweit sie die Übersetzung "

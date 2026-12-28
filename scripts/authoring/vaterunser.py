@@ -92,19 +92,19 @@ MT = {
     6: "Du aber, wenn du betest, geh in deine Kammer, schliess deine Tür und bete zu deinem Vater, der im Verborgenen ist; und dein Vater, der ins Verborgene sieht, wird es dir vergelten.",
     7: "Wenn ihr aber betet, plappert nicht wie die Heiden; denn sie meinen, sie würden erhört, wenn sie viele Worte machen.",
     8: "Seid ihnen also nicht gleich; denn euer Vater weiss, was ihr braucht, bevor ihr ihn bittet.",
-    9: "So sollt ihr nun beten: Unser Vater in den Himmeln, dein Name werde geheiligt;",
+    9: "So sollt ihr nun beten: ‹Unser Vater in den Himmeln, dein Name werde geheiligt;",
     10: "dein Reich komme; dein Wille geschehe, wie im Himmel, so auch auf Erden.",
     11: "Unser tägliches Brot gib uns heute.",
     12: "Und vergib uns unsere Schulden, wie auch wir unseren Schuldnern vergeben haben.",
-    13: "Und führe uns nicht in Versuchung, sondern rette uns vor dem Bösen.",
+    13: "Und führe uns nicht in Versuchung, sondern rette uns vor dem Bösen.›",
     14: "Denn wenn ihr den Menschen ihre Verfehlungen vergebt, wird euer himmlischer Vater auch euch vergeben;",
     15: "wenn ihr aber den Menschen nicht vergebt, wird euer Vater eure Verfehlungen auch nicht vergeben.",
 }
 LK = {
-    1: "Und es geschah, als er an einem Ort betete: Als er aufgehört hatte, sagte einer seiner Jünger zu ihm: Herr, lehre uns beten, wie auch Johannes seine Jünger gelehrt hat.",
-    2: "Er aber sagte zu ihnen: Wenn ihr betet, sprecht: Vater, dein Name werde geheiligt; dein Reich komme.",
+    1: "Und es geschah, als er an einem Ort betete: Als er aufgehört hatte, sagte einer seiner Jünger zu ihm: «Herr, lehre uns beten, wie auch Johannes seine Jünger gelehrt hat.»",
+    2: "Er aber sagte zu ihnen: «Wenn ihr betet, sprecht: ‹Vater, dein Name werde geheiligt; dein Reich komme.",
     3: "Unser tägliches Brot gib uns Tag für Tag.",
-    4: "Und vergib uns unsere Sünden, denn auch wir selbst vergeben jedem, der uns etwas schuldet; und führe uns nicht in Versuchung.",
+    4: "Und vergib uns unsere Sünden, denn auch wir selbst vergeben jedem, der uns etwas schuldet; und führe uns nicht in Versuchung.›»",
 }
 
 ORIGIN_NOTE = "Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden. " + AUTH

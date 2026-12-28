@@ -2,6 +2,15 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.42 — 2026-12-28 — Wörtliche Rede überall gleich gekennzeichnet
+
+- **Jede wörtliche Rede hat Anführungszeichen am Anfang und am Ende**, in Hochdeutsch und Züritüütsch. Neu haben sie die grossen Reden bei Matthäus (Bergpredigt, Kapitel 10, 13, 18, 23 und 24–25) und die Abschiedsrede bei Johannes (Kapitel 13–16), dazu einzelne Worte in Lukas 11, Obadja und 2. Thessalonicher 3. Die grossen Reden standen bisher ohne Zeichen, anders als bei Markus und Lukas.
+- **Fehler berichtigt:** fehlende Schlusszeichen in [[RUT.2.9]] und [[MAT.25.30]], ein Schlusszeichen ohne Anfang in [[MAT.18.35]], falsche Ebenen in der Mundart ([[JHN.13.29]], [[JHN.15.20]], [[JHN.15.25]], [[JHN.16.5]], [[MAT.15.5]]). Rede in der Rede ist an 20 weiteren Stellen gekennzeichnet, zum Beispiel im Vaterunser. Zusammen ändern sich 235 Verse, beide Sprachen gezählt; der Wortlaut ist unverändert.
+- **Regel:** Wann Zeichen stehen, wann nicht und auf welcher Ebene, steht in [docs/UEBERSETZEN.md](docs/UEBERSETZEN.md) («Wörtliche Rede») und gilt für die ganze Bibel. Die Einstellungen der App erklären die Zeichen.
+- **Prüfung:** `scripts/rede.py` prüft jedes Buch über die Kapitelgrenzen hinweg: fehlender Anfang oder Schluss, falsche Ebene, Redeeinleitung ohne Zeichen, Unterschiede zwischen den Sprachen. Das Werkzeug `scripts/authoring/redezeichen.py` hat die Zeichen gesetzt.
+- **Wortzuordnung:** Ein vorangestelltes ‹ gehört nicht mehr zum zugeordneten Wort (386 Einträge).
+- Der Hinweis kam aus der App der CLS.
+
 ## v1.41 — 2026-12-28 — 5. Mose übersetzt, die Tora ist vollständig
 
 - **5. Mose ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 959 Verse in 120 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das fünfunddreissigste ganze Buch in der App; damit sind alle fünf Bücher der Tora lesbar.

@@ -90,9 +90,24 @@ Sie fassen zusammen, wie die zwölf ersten Bücher übersetzt sind. Abweichen da
 - Was der Text offenlässt, bleibt offen. Ergänzt wird nur, was die Sprache verlangt; Ergänzungen bleiben ohne Zuordnung.
 
 **Schreibung**
-- Schweizer Rechtschreibung (ss). Rede in « », Rede in der Rede in ‹ ›, eine dritte Ebene in „ “. Zahlen im Bibeltext als Wörter. Anrede Gottes klein («du»).
+- Schweizer Rechtschreibung (ss). Anführungszeichen nach «Wörtliche Rede». Zahlen im Bibeltext als Wörter. Anrede Gottes klein («du»).
 - Namen in der Form der schon übersetzten Bücher, sonst nach `app/lesefluss/welt/personen.txt` und den Ortsnamen der App (Kafarnaum, Nazaret, Betlehem, Elija, Jesaja). Widersprechen sich die beiden, gilt `personen.txt`.
 - Bibelstellen in Hinweisen und Entscheiden als Marke `[[MAT.6.34]]`.
+
+**Wörtliche Rede**
+Die Urtexte haben keine Anführungszeichen; sie sind eine Entscheidung der Übersetzung. Darum gilt überall dieselbe Regel, geprüft von `scripts/rede.py` in der Datenprüfung:
+1. Jede wörtliche Rede hat ein Zeichen am Anfang und am Ende, auch eine lange. Ebenso ein Schriftwort, das der Text ausdrücklich anführt («Es steht geschrieben: …»), und ein Gedanke («Er dachte: …»).
+2. Aussen steht «…», darin ‹…›, darin „…“. Kommt aussen eine Ebene dazu, rücken die inneren nach. Eine vierte Ebene gibt es nicht; die innerste Rede bleibt dann ohne Zeichen.
+3. Geht eine Rede über Verse oder Kapitel weiter, stehen die Zeichen nur an ihrem Anfang und an ihrem Ende (Bergpredigt: [[MAT.5.3]] bis [[MAT.7.27]]). Spricht dieselbe Person ohne neue Einleitung weiter, ist es eine einzige Rede.
+4. Keine eigenen Zeichen bekommt:
+   - was jemand in seiner Rede nur ankündigt und dann selbst sagt: «Amen, ich sage euch: …», «Sag uns: …»;
+   - die Botschaft nach der Botenformel: «So spricht JHWH: …», «So sagt dein Knecht Jakob: …». Sie gehört zur Rede des Boten;
+   - ein Text, der als Ganzes Rede ist: Brief, Prophetenbuch, Psalm, Lied. Zeichen stehen dort nur, wo der Text jemand anderen reden lässt («Der Tor sagt in seinem Herzen: …»);
+   - was nur dem Inhalt nach wiedergegeben ist: mit «dass», im Konjunktiv oder an die Hörer angepasst;
+   - Anklänge und Schriftworte ohne Einleitung sowie Fragen und Einwände eines gedachten Gegenübers in den Briefen, ausser der Text legt sie jemandem in den Mund.
+5. Frühere Rede oder die Rede eines anderen, mit eigener Einleitung angeführt, hat Zeichen, auch wenn der Sprecher sich selbst anführt («Habe ich dir nicht gesagt: ‹…›?»).
+6. Alle Sprachen setzen Anfang, Ende und Ebene gleich. Nur einzelne Wörter in Zeichen («Golgota») dürfen abweichen. Hat eine Sprache andere Zeichen (Englisch “…”, darin ‘…’), gelten dieselben Ebenen.
+7. Ist umstritten, wer spricht oder wo eine Rede endet, schliessen die Zeichen dort, wo der Text den Wechsel erkennen lässt; ein Entscheid beim Vers nennt die anderen Möglichkeiten ([[JHN.3.16]], [[GAL.2.14]], [[DEU.32.28]]).
 
 **Altes Testament**
 - Der Gottesname steht als JHWH, in beiden Sprachen. אֲדֹנָי «Herr», אֱלֹהִים «Gott».

@@ -14,6 +14,7 @@ from concurrent.futures import ThreadPoolExecutor
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import prose_refs  # noqa: E402
+import rede  # noqa: E402
 import refs  # noqa: E402
 import versbestand  # noqa: E402
 
@@ -330,6 +331,16 @@ def bad_versbestand(root):
         write(p, d)
 
 
+def bad_rede(root):
+    """Anführungszeichen der wörtlichen Rede (docs/UEBERSETZEN.md, «Wörtliche Rede»)."""
+    p = root / "data/translations/TRANS-RUT-004-001-022-DE-WORKING.json"
+    d = json.loads(p.read_text())
+    T = d["text_by_reference"]
+    T["RUT.4.2"] = T["RUT.4.2"].replace("hierher!»", "hierher!")
+    T["RUT.4.5"] = T["RUT.4.5"].replace("sagte Boas: «", "sagte Boas: ")
+    write(p, d)
+
+
 def good_weiterdenken(root):
     """Zulässig: Frage endet mit «…?», Tradition church_teaching, Stelle in einem Werktitel, Zitat aus unübersetztem Buch."""
     def upd(rel, f):
@@ -363,6 +374,8 @@ case("Strittige Stelle beim falschen Vers", bad_strittig, "gehört nicht zu RUT.
 case("Strittige Stelle ohne andere Möglichkeit", bad_strittig, "strittige Stelle ohne andere Möglichkeit")
 case("Strittige Stelle unbekannt", bad_strittig, "strittige Stelle HOTTP-RUT:99999 gibt es in diesem Abschnitt nicht")
 case("Vers fehlt in den ältesten Handschriften, ohne Kennzeichnung", bad_versbestand, "MRK.16.9: fehlt in beiden ältesten Handschriften, steht aber nicht in ⟦ ⟧")
+case("Rede nicht geschlossen", bad_rede, "RUT.4.3: « steht auf Ebene 2, dort gehört ‹ hin (offen seit RUT.4.2: Schluss fehlt?) (DE)")
+case("Redeeinleitung ohne Zeichen", bad_rede, "RUT.4.5: nach «Da sagte Boas:» beginnt eine Rede ohne Anführungszeichen (DE)")
 case("Kennzeichnung geht nicht auf", bad_versbestand, "MRK.16.20: ⟦ ⟧ gehen nicht auf")
 case("Kennzeichnung ohne Grund", bad_versbestand, "MAT.12.47: steht in ⟦ ⟧, fehlt aber nicht in beiden ältesten Handschriften")
 case("Vers im Lesetext, den nur spätere Handschriften haben", bad_versbestand, "MRK.7.16: steht im Lesetext, gehört aber nur zum Vers")
@@ -375,6 +388,20 @@ case("Herkunft nicht im Quellenkatalog", uncatalogued, "fehlt im Quellenkatalog"
 case("Verwendete Quelle ohne Dateien", used_without_files, "passt auf keine Datei")
 case("NC-Quelle im freien Kern", nc_in_core, "nicht kommerzielle Quelle im freien Kern")
 
+
+# Wörtliche Rede ohne Umweg über die Dateien: Bücher mit zwei Kapiteln
+def _rede(de, gsw=None):
+    return rede.pruefe({("RUT", l): {f"RUT.{k}": t for k, t in V.items()} for l, V in (("DE", de), ("GSW-ZH", gsw)) if V}, {"RUT": 2})
+
+
+LANG = {"1.1": "Er sagte: «Geh!", "2.1": "Er sagte zu mir: ‹Komm! Es heisst: „Eil!“›»"}
+assert _rede(LANG, LANG) == [], ("Rede über Kapitel, drei Ebenen", _rede(LANG, LANG))
+assert _rede({"1.1": "Er sagte: «Geh!"}) == [], "offene Rede am Rand eines teilweise übersetzten Buchs"
+assert "wird nicht geschlossen" in _rede({"1.1": "Er sagte: «Geh!", "2.1": "Und er ging."})[0]
+assert "die nicht begonnen hat" in _rede({"1.1": "Geh!»"})[0]
+assert _rede({"1.1": "«Amen, ich sage euch: Geht! So spricht JHWH: Geht!»"}) == [], "Ankündigung der eigenen Worte, Botenformel"
+assert _rede({"1.1": "Er sagte: «Geh!»"}, {"1.1": "Er hät gseit: ‹Gang!›"})[-1] == "RUT.1.1: Zeichen «» (DE), ‹› (GSW-ZH)"
+assert _rede({"1.1": "Der Ort heisst «Golgota»."}, {"1.1": "De Ort heisst Golgota."}) == [], "einzelne Wörter dürfen abweichen"
 
 code_, grund_ = GRUND.result()
 assert code_ == 0, ("Ausschnitt ohne eingebauten Fehler", grund_[-2000:])

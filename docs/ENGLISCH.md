@@ -21,6 +21,7 @@ Entscheid Andi Neck 2026-12-27: Englisch (amerikanisch und britisch) kommt nach.
 ## Werkzeuge
 
 - `scripts/authoring/buch_text.py` und `scripts/auftrag.py` kennen nur Hochdeutsch und Züritüütsch (`LANG`, Dateien `<KKK>.de.json` und `<KKK>.gsw.json`, Rollen, Schlusskontrolle). Nötig: ein Auftrag nur für Englisch, der Gliederung, Lesarten, strittige Stellen und Kernanalyse übernimmt und nur Text, Wortzuordnung, Entscheide, Titel und Zusammenfassungen neu schreibt.
+- `scripts/rede.py`: Anführungszeichen je Sprache (“…”, darin ‘…’) und englische Redeeinleitungen; Anfang, Ende und Ebene bleiben gleich wie im Hochdeutschen.
 - `scripts/arbeitsblatt.py`: bisherige englische Wiedergaben zeigen.
 - `scripts/authoring/zusammenfassungen.py` und `kernanalyse.py`: dritte Sprache; heute sind `de` und `gsw` fest vorgesehen.
 - Maschinelle Prüfung der englischen Schreibung, dazu das Ableiten und Prüfen der zweiten Fassung.

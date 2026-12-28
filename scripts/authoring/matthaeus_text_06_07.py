@@ -61,7 +61,7 @@ DE = {
  "MAT.6.28": "Und{1} [warum]{4} [sorgt ihr euch]{5} [um]{2} [Kleidung]{3}? [Seht euch]{6} [die Lilien]{7,8} [des Feldes]{9,10} [genau an]{6}, wie{11} [sie wachsen]{12}: [Sie mühen sich]{14} nicht{13} [ab]{14} und [spinnen]{16} [auch nicht]{15}.",
  "MAT.6.29": "[Ich sage]{1} [euch]{3} aber{2}: [Nicht einmal]{5} Salomo{6} [in]{7} [all]{8} [seiner]{11} [Pracht]{9,10} [war gekleidet]{12} wie{13} [eine]{14} [von diesen]{15}. ~4(leitet die Rede ein)",
  "MAT.6.30": "Wenn{1} aber{2} Gott{14,15} [das Gras]{3,4} [des Feldes]{5,6}, [das]{8} heute{7} [steht]{8} und{9} morgen{10} [in]{11} [den Ofen]{12} [geworfen wird]{13}, so{16} [kleidet]{17}, wird er dann nicht{18} [viel]{19} [mehr]{20} [euch]{21} kleiden, [ihr Kleingläubigen]{22}?",
- "MAT.6.31": "[Sorgt euch]{3} also{2} nicht{1} [und sagt]{4}: «Was{5} [sollen wir essen]{6}?», oder{7}: «Was{8} [sollen wir trinken]{9}?», oder{10}: «Was{11} [sollen wir anziehen]{12}?»",
+ "MAT.6.31": "[Sorgt euch]{3} also{2} nicht{1} [und sagt]{4}: ‹Was{5} [sollen wir essen]{6}?›, oder{7}: ‹Was{8} [sollen wir trinken]{9}?›, oder{10}: ‹Was{11} [sollen wir anziehen]{12}?›",
  "MAT.6.32": "Denn{2} [nach all dem]{1,3} [trachten]{6} [die Heiden]{4,5}; [euer]{11} [himmlischer]{12,13} [Vater]{9,10} [weiss]{7} ja{8}, dass{14} [ihr]{15} [das alles]{16,17} [braucht]{15}.",
  "MAT.6.33": "[Sucht]{1} aber{2} zuerst{3} [das Reich]{4,5} und{6} [seine]{9} [Gerechtigkeit]{7,8}, und{10} [dies alles]{11,12} [wird]{13} [euch]{14} [dazugegeben]{13}.",
  "MAT.6.34": "[Sorgt euch]{3} also{2} nicht{1} [um]{4} [den morgigen Tag]{5,6}; denn{8} [der morgige Tag]{7,9} [wird]{10} [für sich selbst]{11} [sorgen]{10}. [Es genügt]{12} [dem]{13} [Tag]{14} [seine]{17} [eigene Plage]{15,16}.",
@@ -69,7 +69,7 @@ DE = {
  "MAT.7.1": "[Richtet]{2} nicht{1}, damit{3} [ihr]{5} nicht{4} [gerichtet werdet]{5}.",
  "MAT.7.2": "Denn{3} [mit welchem]{1,2} [Urteil]{4} [ihr richtet]{5}, [werdet ihr gerichtet werden]{6}, und{7} [mit welchem]{8,9} [Mass]{10} [ihr messt]{11}, [wird]{12} [euch]{13} [gemessen werden]{12}.",
  "MAT.7.3": "Warum{1} aber{2} [siehst du]{3} [den Splitter]{4,5} [im]{6-8} [Auge]{9} [deines]{12} [Bruders]{10,11}, [den Balken]{13,19} aber{14} [in]{15,16} [deinem eigenen]{17} [Auge]{18} [bemerkst du]{21} nicht{20}?",
- "MAT.7.4": "Oder{1} wie{2} [kannst du]{3} [zu]{4} [deinem]{6} [Bruder]{5} [sagen]{3}: «[Lass mich]{7} [den Splitter]{9,10} [aus]{11} [deinem]{14} [Auge]{12,13} [herausziehen]{8}», und{15} siehe{16}, [in]{19,20} [deinem]{22} [Auge]{21} ist [der Balken]{17,18}?",
+ "MAT.7.4": "Oder{1} wie{2} [kannst du]{3} [zu]{4} [deinem]{6} [Bruder]{5} [sagen]{3}: ‹[Lass mich]{7} [den Splitter]{9,10} [aus]{11} [deinem]{14} [Auge]{12,13} [herausziehen]{8}›, und{15} siehe{16}, [in]{19,20} [deinem]{22} [Auge]{21} ist [der Balken]{17,18}?",
  "MAT.7.5": "[Du Heuchler]{1}! [Zieh]{2} zuerst{3} [den Balken]{8,9} [aus]{4} [deinem]{7} [Auge]{5,6} [heraus]{2}, und{10} dann{11} [wirst du klar sehen]{12}, um [den Splitter]{14,15} [aus]{16} [dem Auge]{17,18} [deines]{21} [Bruders]{19,20} [herauszuziehen]{13}.",
  "MAT.7.6": "[Gebt]{2} [das Heilige]{3,4} nicht{1} [den Hunden]{5,6}, [und werft]{8} [eure]{11} [Perlen]{9,10} [auch nicht]{7} [vor]{12} [die Schweine]{13,14}, damit{15} [sie]{16} [diese]{17} nicht{15} [mit]{18} [ihren]{21} [Füssen]{19,20} [zertreten]{16} und{22} [sich umdrehen]{23} und [euch]{25} [zerreissen]{24}.",
  "MAT.7.7": "Bittet{1}, und{2} [es wird]{3} [euch]{4} [gegeben werden]{3}; sucht{5}, und{6} [ihr werdet finden]{7}; [klopft an]{8}, und{9} [es wird]{10} [euch]{11} [geöffnet werden]{10}.",
@@ -86,13 +86,13 @@ DE = {
  "MAT.7.18": "[Ein guter]{4} [Baum]{3} kann{2} nicht{1} [schlechte]{6} [Früchte]{5} [bringen]{7}, [und ebenso wenig]{8} kann [ein fauler]{10} [Baum]{9} [gute]{12} [Früchte]{11} [bringen]{13}.",
  "MAT.7.19": "[Jeder]{1} [Baum]{2}, [der]{4} [keine]{3} [gute]{6} [Frucht]{5} [bringt]{4}, [wird umgehauen]{7} und{8} [ins]{9} [Feuer]{10} [geworfen]{11}.",
  "MAT.7.20": "[Also]{1,2} [an]{3} [ihren]{6} [Früchten]{4,5} [werdet ihr]{7} [sie]{8} [erkennen]{7}.",
- "MAT.7.21": "[Nicht]{1} [jeder]{2}, [der]{3} [zu mir]{5} [sagt]{4}: «Herr{6}, Herr{7}!», [wird]{8} [in]{9} [das Reich]{10,11} [der Himmel]{12,13} [hineinkommen]{8}, sondern{14} [wer]{15} [den Willen]{17,18} [meines]{21} [Vaters]{19,20} [in den Himmeln]{22-25} [tut]{16}.",
- "MAT.7.22": "Viele{1} [werden]{2} [an]{4} [jenem]{5} [Tag]{6,7} [zu mir]{3} [sagen]{2}: «Herr{8}, Herr{9}, [haben wir]{14} nicht{10} [in deinem]{11,12} [Namen]{13} [prophezeit]{14} und{15} [in deinem]{16,17} [Namen]{18} [Dämonen]{19} [ausgetrieben]{20} und{21} [in deinem]{22,23} [Namen]{24} [viele]{26} [Machttaten]{25} [getan]{27}?»",
- "MAT.7.23": "Und{1} dann{2} [werde ich]{3} [ihnen]{4} [offen erklären]{3}: «[Nie]{6} [habe ich]{7} [euch]{8} [gekannt]{7}. [Weicht]{9} [von]{10} [mir]{11}, [die ihr]{12,13} [Gesetzlosigkeit]{14,15} [übt]{12,13}!» ~5(leitet die direkte Rede ein)",
+ "MAT.7.21": "[Nicht]{1} [jeder]{2}, [der]{3} [zu mir]{5} [sagt]{4}: ‹Herr{6}, Herr{7}!›, [wird]{8} [in]{9} [das Reich]{10,11} [der Himmel]{12,13} [hineinkommen]{8}, sondern{14} [wer]{15} [den Willen]{17,18} [meines]{21} [Vaters]{19,20} [in den Himmeln]{22-25} [tut]{16}.",
+ "MAT.7.22": "Viele{1} [werden]{2} [an]{4} [jenem]{5} [Tag]{6,7} [zu mir]{3} [sagen]{2}: ‹Herr{8}, Herr{9}, [haben wir]{14} nicht{10} [in deinem]{11,12} [Namen]{13} [prophezeit]{14} und{15} [in deinem]{16,17} [Namen]{18} [Dämonen]{19} [ausgetrieben]{20} und{21} [in deinem]{22,23} [Namen]{24} [viele]{26} [Machttaten]{25} [getan]{27}?›",
+ "MAT.7.23": "Und{1} dann{2} [werde ich]{3} [ihnen]{4} [offen erklären]{3}: ‹[Nie]{6} [habe ich]{7} [euch]{8} [gekannt]{7}. [Weicht]{9} [von]{10} [mir]{11}, [die ihr]{12,13} [Gesetzlosigkeit]{14,15} [übt]{12,13}!› ~5(leitet die direkte Rede ein)",
  "MAT.7.24": "[Jeder]{1} nun{2}, [der]{3} [diese]{8} [meine]{5} [Worte]{6,7} [hört]{4} und{9} [sie]{11} [tut]{10}, [wird]{12} [einem klugen]{14} [Mann]{13} [gleichen]{12}, [der]{15} [sein]{17} [Haus]{18,19} [auf]{20} [den Felsen]{21,22} [gebaut hat]{16}.",
  "MAT.7.25": "Und{1} [der Regen]{3,4} [fiel]{2}, und{5} [die Fluten]{7,8} [kamen]{6}, und{9} [die Winde]{11,12} [wehten]{10} und{13} [prallten]{14} [gegen]{15} [jenes]{17} [Haus]{16}, und{18} [es stürzte]{20} nicht{19} [ein]{20}; denn{22} [es war]{21} [auf]{23} [den Felsen]{24,25} [gegründet]{21}.",
  "MAT.7.26": "Und{1} [jeder]{2}, [der]{3} [diese]{8} [meine]{5} [Worte]{6,7} [hört]{4} und{9} [sie]{12} nicht{10} [tut]{11}, [wird]{13} [einem törichten]{15} [Mann]{14} [gleichen]{13}, [der]{16} [sein]{18} [Haus]{19,20} [auf]{21} [den Sand]{22,23} [gebaut hat]{17}.",
- "MAT.7.27": "Und{1} [der Regen]{3,4} [fiel]{2}, und{5} [die Fluten]{7,8} [kamen]{6}, und{9} [die Winde]{11,12} [wehten]{10} und{13} [schlugen]{14} [an]{15} [jenes]{17} [Haus]{16}, und{18} [es stürzte ein]{19}, und{20} [sein]{24} [Einsturz]{22,23} [war]{21} [gewaltig]{25}.",
+ "MAT.7.27": "Und{1} [der Regen]{3,4} [fiel]{2}, und{5} [die Fluten]{7,8} [kamen]{6}, und{9} [die Winde]{11,12} [wehten]{10} und{13} [schlugen]{14} [an]{15} [jenes]{17} [Haus]{16}, und{18} [es stürzte ein]{19}, und{20} [sein]{24} [Einsturz]{22,23} [war]{21} [gewaltig]{25}.»",
  "MAT.7.28": "Und{1} [es geschah]{2}, als{3} Jesus{5,6} [diese]{9} [Worte]{7,8} [beendet hatte]{4}, [da waren]{10} [die Menschenmengen]{11,12} [überwältigt]{10} [von]{13} [seiner]{16} [Lehre]{14,15};",
  "MAT.7.29": "denn{2} [er lehrte]{1,3} [sie]{4} [wie]{5} einer, der [Vollmacht]{6} [hat]{7}, und{8} nicht{9} [wie]{10} [ihre]{13} [Schriftgelehrten]{11,12}.",
 }
@@ -119,7 +119,7 @@ GSW = {
  "MAT.6.28": "Und{1} [wieso]{4} [mached ir öi Sorge]{5} [um]{2} [d Chleider]{3}? [Lueged]{6} [d Lilie]{7,8} [uf em Fäld]{9,10} [genau aa]{6}, wie{11} [si wachsed]{12}: [Si chrampfed]{14} nöd{13} und [spinned]{16} [au nöd]{15}.",
  "MAT.6.29": "[Ich säge]{1} [öi]{3} aber{2}: [Nöd emal]{5} [de Salomo]{6} [i]{7} [all]{8} [sinere]{11} [Pracht]{9,10} [isch aagleit gsii]{12} wie{13} [eini]{14} [vo dene]{15}. ~4(ὅτι leitet di direkt Red ii)",
  "MAT.6.30": "Wänn{1} aber{2} [Gott]{14,15} [s Gras]{3,4} so{16} [aaleit]{17}, [wo]{8} hüt{7} [uf em Fäld]{5,6} [staat]{8} und{9} [wo me]{13} morn{10} [in]{11} [Ofe]{12} [wirft]{13}, [tuet er s]{18} [dänn nöd]{18} [vil]{19} [meh]{20} [für öi]{21}, [ir Chliigläubige]{22}?",
- "MAT.6.31": "[Mached öi]{3} also{2} kei{1} [Sorge]{3} [und säged]{4}: «Was{5} [söled mir ässe]{6}?», oder{7}: «Was{8} [söled mir trinke]{9}?», oder{10}: «Was{11} [söled mir aalegge]{12}?»",
+ "MAT.6.31": "[Mached öi]{3} also{2} kei{1} [Sorge]{3} [und säged]{4}: ‹Was{5} [söled mir ässe]{6}?›, oder{7}: ‹Was{8} [söled mir trinke]{9}?›, oder{10}: ‹Was{11} [söled mir aalegge]{12}?›",
  "MAT.6.32": "[Das alles]{1,3} [sueched]{6} nämli{2} [d Heide]{4,5}; [öie]{11} [himmlisch]{12,13} [Vatter]{9,10} [weiss]{7} ja{8}, dass{14} [ir]{15} [das alles]{16,17} [bruuched]{15}.",
  "MAT.6.33": "[Sueched]{1} aber{2} zerscht{3} [s Riich]{4,5} und{6} [sini]{9} [Grächtigkeit]{7,8}, und{10} [das alles]{11,12} [wird]{13} [öi]{14} [dezuegää]{13}.",
  "MAT.6.34": "[Mached öi]{3} also{2} kei{1} [Sorge]{3} [um]{4} [de morgig Tag]{5,6}; dänn{8} [de morgig Tag]{7,9} [wird]{10} [für sich sälber]{11} [sorge]{10}. [Jedem]{13} [Tag]{14} [längt]{12} [sini]{17} [eiget Plag]{15,16}.",
@@ -127,7 +127,7 @@ GSW = {
  "MAT.7.1": "[Richted]{2} nöd{1}, damit{3} [ir]{5} nöd{4} [grichtet wärded]{5}.",
  "MAT.7.2": "Dänn{3} [mit em]{1} [Urteil]{4}, [wo]{2} [ir richted]{5}, [wärded ir grichtet]{6}, und{7} [mit em]{8} [Mass]{10}, [wo]{9} [ir mässed]{11}, [wird]{12} [öi]{13} [gmässe]{12}.",
  "MAT.7.3": "Wieso{1} [gsehsch du]{3} aber{2} [de Splitter]{4,5} [im]{6-8} [Aug]{9} [vo dim]{12} [Brüeder]{10,11} und{14} [merksch]{21} [de Balke]{13,19} [i]{15,16} [dim eigete]{17} [Aug]{18} nöd{20}?",
- "MAT.7.4": "Oder{1} wie{2} [chasch du]{3} [zu]{4} [dim]{6} [Brüeder]{5} [säge]{3}: «[Lass mi]{7} [de Splitter]{9,10} [us]{11} [dim]{14} [Aug]{12,13} [usezieh]{8}», und{15} lueg{16}, [i]{19,20} [dim]{22} [Aug]{21} isch [de Balke]{17,18}?",
+ "MAT.7.4": "Oder{1} wie{2} [chasch du]{3} [zu]{4} [dim]{6} [Brüeder]{5} [säge]{3}: ‹[Lass mi]{7} [de Splitter]{9,10} [us]{11} [dim]{14} [Aug]{12,13} [usezieh]{8}›, und{15} lueg{16}, [i]{19,20} [dim]{22} [Aug]{21} isch [de Balke]{17,18}?",
  "MAT.7.5": "[Du Hüüchler]{1}! [Zieh]{2} zerscht{3} [de Balke]{8,9} [us]{4} [dim]{7} [Aug]{5,6} [use]{2}, und{10} dänn{11} [gsehsch du klar]{12}, zum [de Splitter]{14,15} [us]{16} [em Aug]{17,18} [vo dim]{21} [Brüeder]{19,20} [usezieh]{13}.",
  "MAT.7.6": "[Gänd]{2} [s Heilig]{3,4} nöd{1} [de Hünd]{5,6}, [und rüered]{8} [öii]{11} [Perle]{9,10} [au nöd]{7} [vor]{12} [d Säu]{13,14}, damit{15} [si]{16} [die]{17} nöd{15} [mit]{18} [ire]{21} [Füess]{19,20} [vertrampled]{16} und{22} [sich umdräied]{23} und [öi]{25} [verriissed]{24}.",
  "MAT.7.7": "Bitted{1}, und{2} [es wird]{3} [öi]{4} [gää]{3}; sueched{5}, und{6} [ir finded]{7}; [chlopfed aa]{8}, und{9} [es wird]{10} [öi]{11} [uftaa]{10}.",
@@ -144,13 +144,13 @@ GSW = {
  "MAT.7.18": "[En guete]{4} [Baum]{3} [cha]{2} kei{1} [schlächti]{6} [Frücht]{5} [bringe]{7}, [und au]{8} [en fuule]{10} [Baum]{9} cha [kei]{8} [gueti]{12} [Frücht]{11} [bringe]{13}.",
  "MAT.7.19": "[Jede]{1} [Baum]{2}, [wo]{4} [kei]{3} [gueti]{6} [Frucht]{5} [bringt]{4}, [wird umghaue]{7} und{8} [is]{9} [Füür]{10} [gworfe]{11}.",
  "MAT.7.20": "[Also]{1,2} [a]{3} [ire]{6} [Frücht]{4,5} [wärded ir]{7} [si]{8} [erchänne]{7}.",
- "MAT.7.21": "[Nöd]{1} [jede]{2}, [wo]{3} [zu mir]{5} [seit]{4}: «Herr{6}, Herr{7}!», [chunnt]{8} [is]{9,10} [Himmelriich]{11-13} [ine]{8}, sondern{14} [wär]{15} [de Wille]{17,18} [vo mim]{21} [Vatter]{19,20} [i de Himmel]{22-25} [tuet]{16}.",
- "MAT.7.22": "[A]{4} [däm]{5} [Tag]{6,7} [säged]{2} vil{1} [zu mir]{3}: «Herr{8}, Herr{9}, [händ mir]{14} nöd{10} [i dim]{11,12} [Name]{13} [prophezeit]{14} und{15} [i dim]{16,17} [Name]{18} [Dämone]{19} [usgtribe]{20} und{21} [i dim]{22,23} [Name]{24} [vil]{26} [Machttate]{25} [taa]{27}?»",
- "MAT.7.23": "Und{1} dänn{2} [säge ich]{3} [ine]{4} [offe]{3}: «[Ich han]{7} [öi]{8} [nie]{6} [kännt]{7}. [Gönd wäg]{9} [vo]{10} [mir]{11}, [ir, wo]{12,13} [Gsetzlosigkeit]{14,15} [tüend]{12,13}!» ~5(ὅτι leitet di direkt Red ii)",
+ "MAT.7.21": "[Nöd]{1} [jede]{2}, [wo]{3} [zu mir]{5} [seit]{4}: ‹Herr{6}, Herr{7}!›, [chunnt]{8} [is]{9,10} [Himmelriich]{11-13} [ine]{8}, sondern{14} [wär]{15} [de Wille]{17,18} [vo mim]{21} [Vatter]{19,20} [i de Himmel]{22-25} [tuet]{16}.",
+ "MAT.7.22": "[A]{4} [däm]{5} [Tag]{6,7} [säged]{2} vil{1} [zu mir]{3}: ‹Herr{8}, Herr{9}, [händ mir]{14} nöd{10} [i dim]{11,12} [Name]{13} [prophezeit]{14} und{15} [i dim]{16,17} [Name]{18} [Dämone]{19} [usgtribe]{20} und{21} [i dim]{22,23} [Name]{24} [vil]{26} [Machttate]{25} [taa]{27}?›",
+ "MAT.7.23": "Und{1} dänn{2} [säge ich]{3} [ine]{4} [offe]{3}: ‹[Ich han]{7} [öi]{8} [nie]{6} [kännt]{7}. [Gönd wäg]{9} [vo]{10} [mir]{11}, [ir, wo]{12,13} [Gsetzlosigkeit]{14,15} [tüend]{12,13}!› ~5(ὅτι leitet di direkt Red ii)",
  "MAT.7.24": "[Jede]{1} also{2}, [wo]{3} [die]{8} [Wort]{6,7} [vo mir]{5} [ghört]{4} und{9} [si]{11} [tuet]{10}, [isch wien]{12} [en gschiide]{14} [Maa]{13}, [wo]{15} [sis]{17} [Huus]{18,19} [uf]{20} [de Fels]{21,22} [baut hät]{16}.",
  "MAT.7.25": "Und{1} [de Räge]{3,4} [isch abechoo]{2}, und{5} [s Hochwasser]{7,8} [isch choo]{6}, und{9} [d Wind]{11,12} [händ blase]{10} und{13} [sind]{14} [gäge]{15} [das]{17} [Huus]{16} [prallt]{14}, und{18} [es isch]{20} nöd{19} [iigstürzt]{20}; [es isch]{21} nämli{22} [uf]{23} [de Fels]{24,25} [baut gsii]{21}.",
  "MAT.7.26": "Und{1} [jede]{2}, [wo]{3} [die]{8} [Wort]{6,7} [vo mir]{5} [ghört]{4} und{9} [si]{12} nöd{10} [tuet]{11}, [isch wien]{13} [en dumme]{15} [Maa]{14}, [wo]{16} [sis]{18} [Huus]{19,20} [uf]{21} [de Sand]{22,23} [baut hät]{17}.",
- "MAT.7.27": "Und{1} [de Räge]{3,4} [isch abechoo]{2}, und{5} [s Hochwasser]{7,8} [isch choo]{6}, und{9} [d Wind]{11,12} [händ blase]{10} und{13} [händ]{14} [a]{15} [das]{17} [Huus]{16} [gschlage]{14}, und{18} [es isch iigstürzt]{19}, und{20} [sin]{24} [Iisturz]{22,23} [isch]{21} [gwaltig]{25} [gsii]{21}.",
+ "MAT.7.27": "Und{1} [de Räge]{3,4} [isch abechoo]{2}, und{5} [s Hochwasser]{7,8} [isch choo]{6}, und{9} [d Wind]{11,12} [händ blase]{10} und{13} [händ]{14} [a]{15} [das]{17} [Huus]{16} [gschlage]{14}, und{18} [es isch iigstürzt]{19}, und{20} [sin]{24} [Iisturz]{22,23} [isch]{21} [gwaltig]{25} [gsii]{21}.»",
  "MAT.7.28": "Und{1} [won]{3} [Jesus]{5,6} [die]{9} [Wort]{7,8} [fertig gredt hät]{4}, [händ]{10} [d Lüüt]{11,12} [über]{13} [sini]{16} [Lehr]{14,15} [gstuunt]{10}; ~2(ἐγένετο «es isch gscheh» leitet de Satz ii; nöd eigens widergää)",
  "MAT.7.29": "[er hät]{1,3} [si]{4} nämli{2} [glehrt]{1,3} [wie]{5} eine, wo [Vollmacht]{6} [hät]{7}, und{8} nöd{9} [wie]{10} [iri]{13} [Schriftglehrte]{11,12}.",
 }
@@ -577,8 +577,7 @@ NOTES_DE = [
   "«Gerechtigkeit» (auch [[MAT.6.1]], wo sie Almosen, Beten und Fasten überschreibt); μισθός «Lohn»; ἐλεημοσύνη «Almosen»; μεριμνάω «sich "
   "sorgen»; ὀλιγόπιστοι «Kleingläubige»; ἔθνη «Heiden» (wie ἐθνικοί in [[MAT.6.7]]); μαμωνᾶς «Mammon»; κρίνω «richten»; καρπός «Frucht»; "
   "ψευδοπροφῆται «falsche Propheten»; ἀνομία «Gesetzlosigkeit»; δυνάμεις «Machttaten»; ὄχλος «die Menge», οἱ ὄχλοι «die Menschenmengen»."),
- ("Redegrenzen: Die Bergpredigt ([[MAT.5.3-MAT.7.27]]) ist eine durchgehende Rede Jesu. Wie in [[MAT.6.5-MAT.6.15]] steht sie ohne "
-  "äussere Anführungszeichen; Zitate innerhalb der Rede ([[MAT.6.31]], [[MAT.7.4]], [[MAT.7.21-MAT.7.23]]) stehen in «»."),
+ ("Redegrenzen: Die Bergpredigt ([[MAT.5.3-MAT.7.27]]) ist eine durchgehende Rede Jesu. Sie steht in « », mit Zeichen nur an ihrem Anfang und Ende; Rede in der Rede ([[MAT.6.9-MAT.6.13]], [[MAT.6.31]], [[MAT.7.4]], [[MAT.7.21-MAT.7.23]]) steht in ‹ ›."),
  ("Zeitformen: Futur bleibt Futur, wo das Deutsche es trägt («wird es dir vergelten», «werdet ihr sie erkennen»); das Gleichnis vom "
   "Hausbau erzählt im Präteritum. ὅτι vor direkter Rede ist nicht eigens übersetzt."),
  ("Text: Die Übersetzung folgt an allen Apparatstellen dem SBLGNT (follows_readings), auch wo er gegen die meisten erfassten Editionen "
@@ -603,7 +602,7 @@ NOTES_GSW = [
   "und bim Markus «Hüüchler»."),
  ("Mundart: Näme mit Artikel («de Salomo», «Jesus»); Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv («s Riich vo de Himmel»); "
   "s griechisch Futur oft mit em Präsens («er hanget am eint aa»)."),
- "D Bärgpredig staat wie i [[MAT.6.5-MAT.6.15]] ohni üsseri Aafüerigszeiche; Zitat i de Red staat i «».",
+ "D Bärgpredig staat als ei Red i « », vo [[MAT.5.3]] bis [[MAT.7.27]]; Zitat drin stönd i ‹ ›.",
  "D Übersetzig folgt a allne Apparatstelle em SBLGNT, au i [[MAT.6.25]], [[MAT.6.33]] und [[MAT.7.14]]. I Matthäus 6–7 fehlt im SBLGNT kei Vers.",
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "

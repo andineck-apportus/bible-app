@@ -37,7 +37,7 @@ CHAPTERS = ((20, 34), (21, 46))
 
 DE = {
  # ------------------------------------------------------------ Kapitel 20
- "MAT.20.1": "«[Denn]{2} [das Reich]{4,5} [der Himmel]{6,7} [ist]{3} [gleich]{1} [einem Hausherrn]{8,9}, [der]{10} [frühmorgens]{12,13} [hinausging]{11}, [um]{14} [Arbeiter]{15} [für]{16} [seinen]{17,19} [Weinberg]{18} [anzuwerben]{14}.",
+ "MAT.20.1": "[Denn]{2} [das Reich]{4,5} [der Himmel]{6,7} [ist]{3} [gleich]{1} [einem Hausherrn]{8,9}, [der]{10} [frühmorgens]{12,13} [hinausging]{11}, [um]{14} [Arbeiter]{15} [für]{16} [seinen]{17,19} [Weinberg]{18} [anzuwerben]{14}.",
  "MAT.20.2": "[Nachdem er sich]{1} [aber]{2} [mit]{3} [den Arbeitern]{4,5} [auf]{6} [einen Denar]{7} [für den]{8} [Tag]{9} [geeinigt hatte]{1}, [schickte er]{10} [sie]{11} [in]{12} [seinen]{13,15} [Weinberg]{14}.",
  "MAT.20.3": "Und{1} [als er]{2} [um]{3} [die dritte]{4} [Stunde]{5} [hinausging]{2}, [sah er]{6} [andere]{7} [untätig]{12} [auf]{9} [dem]{10} [Markt]{11} [stehen]{8}.",
  "MAT.20.4": "Und{1} [zu jenen]{2} [sagte er]{3}: ‹[Geht]{4} [auch]{5} [ihr]{6} [in]{7} [den]{8} [Weinberg]{9}, und{10} [was]{11,12} [recht]{14} [ist]{13}, [werde ich]{15} [euch]{16} [geben]{15}.›",
@@ -98,8 +98,8 @@ DE = {
  "MAT.21.24": "[Jesus]{3,4} [aber]{2} [antwortete]{1} und [sagte]{5} [zu ihnen]{6}: «[Auch ich]{9} [werde]{7} [euch]{8} [eine]{11} [Frage]{10} [stellen]{7}; [wenn]{13} [ihr]{14} [sie]{12} [mir]{15} [beantwortet]{14}, [werde]{18} [auch ich]{16} [euch]{17} [sagen]{18}, [in]{19} [welcher]{20} [Vollmacht]{21} [ich]{23} [das]{22} [tue]{23}.",
  "MAT.21.25": "[Die Taufe]{1,2} [des Johannes]{3,4} – [woher]{5} [war sie]{6}? [Vom]{7} [Himmel]{8} [oder]{9} [von]{10} [Menschen]{11}?» [Sie]{12} [aber]{13} [überlegten]{14} [untereinander]{15,16} und [sagten]{17}: «[Wenn]{18} [wir sagen]{19}: ‹[Vom]{20} [Himmel]{21}›, [wird er]{22} [zu uns]{23} [sagen]{22}: ‹[Warum]{24,25} [habt ihr]{28} [ihm]{29} [dann]{26} [nicht]{27} [geglaubt]{28}?›",
  "MAT.21.26": "[Wenn]{1} [wir]{3} [aber]{2} [sagen]{3}: ‹[Von]{4} [Menschen]{5}›, [fürchten wir]{6} [die Menge]{7,8}; [denn]{10} [alle]{9} [halten]{13} [Johannes]{14,15} [für]{11} [einen Propheten]{12}.»",
- "MAT.21.27": "Und{1} [sie antworteten]{2} [Jesus]{3,4} und [sagten]{5}: «[Wir wissen es]{7} [nicht]{6}.» [Und]{10} [er]{11} [sagte]{8} [zu ihnen]{9}: «[Auch ich]{13} [sage]{14} [euch]{15} [nicht]{12}, [in]{16} [welcher]{17} [Vollmacht]{18} [ich]{20} [das]{19} [tue]{20}.»",
- "MAT.21.28": "«[Was]{1} [aber]{2} [meint]{4} [ihr]{3}? [Ein Mensch]{5} [hatte]{6} [zwei]{8} [Kinder]{7}. [Er trat]{9} [an den]{10} [ersten]{11} [heran]{9} und [sagte]{12}: ‹[Kind]{13}, [geh]{14}, [arbeite]{16} [heute]{15} [im]{17,18} [Weinberg]{19}!›",
+ "MAT.21.27": "Und{1} [sie antworteten]{2} [Jesus]{3,4} und [sagten]{5}: «[Wir wissen es]{7} [nicht]{6}.» [Und]{10} [er]{11} [sagte]{8} [zu ihnen]{9}: «[Auch ich]{13} [sage]{14} [euch]{15} [nicht]{12}, [in]{16} [welcher]{17} [Vollmacht]{18} [ich]{20} [das]{19} [tue]{20}.",
+ "MAT.21.28": "[Was]{1} [aber]{2} [meint]{4} [ihr]{3}? [Ein Mensch]{5} [hatte]{6} [zwei]{8} [Kinder]{7}. [Er trat]{9} [an den]{10} [ersten]{11} [heran]{9} und [sagte]{12}: ‹[Kind]{13}, [geh]{14}, [arbeite]{16} [heute]{15} [im]{17,18} [Weinberg]{19}!›",
  "MAT.21.29": "[Er]{1} [aber]{2} [antwortete]{3} und [sagte]{4}: ‹[Ich will]{6} [nicht]{5}.› [Später]{7} [aber]{8} [bereute er es]{9}, und [er ging hin]{10}.",
  "MAT.21.30": "[Er trat]{1} [aber]{2} [an den]{3} [zweiten]{4} [heran]{1} und [sagte]{5} [dasselbe]{6}. [Der]{7} [aber]{8} [antwortete]{9} und [sagte]{10}: ‹[Ich]{11} gehe, [Herr]{12}!› Und{13} [er ging]{15} [nicht]{14} [hin]{15}.",
  "MAT.21.31": "[Wer]{1} [von]{2} [den]{3} [beiden]{4} [hat]{5} [den Willen]{6,7} [des Vaters]{8,9} [getan]{5}?» [Sie sagen]{10}: «[Der erste]{11,12}.» [Jesus]{15,16} [sagt]{13} [zu ihnen]{14}: «[Amen]{17}, [ich sage]{18} [euch]{19}: [Die Zöllner]{21,22} und{23} [die Prostituierten]{24,25} [gehen]{26} [euch]{27} [voran]{26} [in]{28} [das Reich]{29,30} [Gottes]{31,32}. ~20(ὅτι leitet die direkte Rede ein; durch den Doppelpunkt wiedergegeben)",
@@ -122,7 +122,7 @@ DE = {
 
 GSW = {
  # ------------------------------------------------------------ Kapitel 20
- "MAT.20.1": "«[Dänn]{2} [mit em Himmelriich]{4-7} [isch es]{3} [wie]{1} [mit eme Huusherr]{8,9}, [wo]{10} [am Morge früe]{12,13} [use isch]{11}, [go]{14} [Arbeiter]{15} [für]{16} [sin]{17,19} [Wiibärg]{18} [aastelle]{14}.",
+ "MAT.20.1": "[Dänn]{2} [mit em Himmelriich]{4-7} [isch es]{3} [wie]{1} [mit eme Huusherr]{8,9}, [wo]{10} [am Morge früe]{12,13} [use isch]{11}, [go]{14} [Arbeiter]{15} [für]{16} [sin]{17,19} [Wiibärg]{18} [aastelle]{14}.",
  "MAT.20.2": "[Er isch sich]{1} [mit]{3} [de Arbeiter]{4,5} [uf]{6} [en Denar]{7} [im]{8} [Tag]{9} [einig worde]{1}, und{2} [dänn hät er]{10} [si]{11} [i]{12} [sin]{13,15} [Wiibärg]{14} [gschickt]{10}.",
  "MAT.20.3": "Und{1} [won er]{2} [um]{3} [di dritt]{4} [Stund]{5} [use isch]{2}, [hät er]{6} [anderi]{7} [ohni Arbet]{12} [uf]{9} [em]{10} [Märt]{11} [umestaa]{8} [gseh]{6}.",
  "MAT.20.4": "Und{1} [zu dene]{2} [hät er]{3} [gseit]{3}: ‹[Gönd]{4} [au]{5} [ir]{6} [in]{7,8} [Wiibärg]{9}, und{10} [ich gibe]{15} [öi]{16}, [was]{11,12} [rächt]{14} [isch]{13}.›",
@@ -183,8 +183,8 @@ GSW = {
  "MAT.21.24": "[Jesus]{3,4} [hät]{1,5} [ine]{6} [aber]{2} [gantwortet]{1,5}: «[Ich]{9} [stelle]{7} [öi]{8} [au]{9} [e]{11} [Frag]{10}; [wänn]{13} [ir]{14} [mir]{15} [druf]{12} [e Antwort gänd]{14}, [dänn säge]{18} [ich]{16} [öi]{17} [au]{16}, [mit]{19} [was für ere]{20} [Vollmacht]{21} [ich]{23} [das]{22} [mache]{23}.",
  "MAT.21.25": "[D Taufi]{1,2} [vom Johannes]{3,4}: [Vo wo]{5} [isch die gsii]{6}? [Vom]{7} [Himmel]{8} [oder]{9} [vo]{10} [Mänsche]{11}?» [Si]{12} [händ]{14} [aber]{13} [under sich]{15,16} [hin und här überleit]{14} und [gseit]{17}: «[Wänn]{18} [mir säged]{19}: ‹[Vom]{20} [Himmel]{21}›, [dänn seit er]{22} [zu öis]{23}: ‹[Wieso]{24,25} [händ ir]{28} [em]{29} [dänn]{26} [nöd]{27} [glaubt]{28}?›",
  "MAT.21.26": "[Wänn]{1} [mir]{3} [aber]{2} [säged]{3}: ‹[Vo]{4} [Mänsche]{5}›, [händ mir Angscht]{6} [vor de Mängi]{7,8}; [dänn]{10} [alli]{9} [halted]{13} [de Johannes]{14,15} [für]{11} [en Prophet]{12}.»",
- "MAT.21.27": "Und{1} [si händ]{2,5} [Jesus]{3,4} [gantwortet]{2,5}: «[Mir wüssed s]{7} [nöd]{6}.» [Da hät]{8} [au]{10} [er]{11} [zu ine]{9} [gseit]{8}: «[Dänn]{12} [säge]{14} [ich]{13} [öi]{15} [au nöd]{12}, [mit]{16} [was für ere]{17} [Vollmacht]{18} [ich]{20} [das]{19} [mache]{20}.»",
- "MAT.21.28": "«[Was]{1} [meined]{4} [ir]{3} [dezue]{2}? [En Mänsch]{5} [hät]{6} [zwei]{8} [Chind]{7} [ghaa]{6}. [Er isch]{9} [zum]{10} [erschte]{11} [härechoo]{9} und [hät gseit]{12}: ‹[Chind]{13}, [gang]{14} [hüt]{15} [go schaffe]{16} [im]{17,18} [Wiibärg]{19}!›",
+ "MAT.21.27": "Und{1} [si händ]{2,5} [Jesus]{3,4} [gantwortet]{2,5}: «[Mir wüssed s]{7} [nöd]{6}.» [Da hät]{8} [au]{10} [er]{11} [zu ine]{9} [gseit]{8}: «[Dänn]{12} [säge]{14} [ich]{13} [öi]{15} [au nöd]{12}, [mit]{16} [was für ere]{17} [Vollmacht]{18} [ich]{20} [das]{19} [mache]{20}.",
+ "MAT.21.28": "[Was]{1} [meined]{4} [ir]{3} [dezue]{2}? [En Mänsch]{5} [hät]{6} [zwei]{8} [Chind]{7} [ghaa]{6}. [Er isch]{9} [zum]{10} [erschte]{11} [härechoo]{9} und [hät gseit]{12}: ‹[Chind]{13}, [gang]{14} [hüt]{15} [go schaffe]{16} [im]{17,18} [Wiibärg]{19}!›",
  "MAT.21.29": "[Er]{1} [hät]{3,4} [aber]{2} [gantwortet]{3,4}: ‹[Ich wott]{6} [nöd]{5}.› [Spöter]{7} [hät s en]{9} [aber]{8} [groue]{9}, und [er isch doch gange]{10}.",
  "MAT.21.30": "[Er isch]{1} [aber]{2} [zum]{3} [zweite]{4} [härechoo]{1} und [hät]{5} [s gliich]{6} [gseit]{5}. [Dä]{7} [hät]{9,10} [aber]{8} [gantwortet]{9,10}: ‹Ja, [ich]{11} gaa, [Herr]{12}!› Und{13} [er isch]{15} [nöd]{14} [gange]{15}.",
  "MAT.21.31": "[Wele]{1} [vo]{2} [de]{3} [beide]{4} [hät]{5} [de Wille]{6,7} [vom Vatter]{8,9} [taa]{5}?» [Si säged]{10}: «[De erscht]{11,12}.» [Jesus]{15,16} [seit]{13} [zu ine]{14}: «[Amen]{17}, [ich säge]{18} [öi]{19}: [D Zöllner]{21,22} und{23} [d Prostituierte]{24,25} [gönd vor]{26} [öi]{27} [is]{28,29} [Riich]{30} [vo Gott]{31,32}. ~20(ὅτι leitet d direkt Red ii; mit em Doppelpunkt widergää)",
@@ -622,8 +622,7 @@ NOTES_DE = [
   "ἀμπελών «Weinberg» («Wiibärg»), γεωργοί «Weinbauern» («Wiibuure»), οἰκοδεσπότης «Hausherr» («Huusherr»), μισθός «Lohn» "
   "(«Loon»); τέκνον «Kind»; ἐξουσία «Vollmacht»; ποτήριον «Becher»; παραδίδωμι «ausliefern»; ἐγείρω (passiv) «auferweckt "
   "werden»; Ὡσαννά «Hosanna»."),
- ("Redegrenzen: Das Gleichnis [[MAT.20.1]]–[[MAT.20.16]] setzt die Rede Jesu aus Kapitel 19 fort; es beginnt hier mit einem "
-  "eigenen öffnenden Anführungszeichen. Reden innerhalb von Reden und Gleichnissen stehen in ‹ ›. Das Griechische hat keine "
+ ("Redegrenzen: Das Gleichnis [[MAT.20.1]]–[[MAT.20.16]] setzt die Rede Jesu aus Kapitel 19 fort; die Anführungszeichen schliessen darum erst am Ende des Gleichnisses. Reden innerhalb von Reden und Gleichnissen stehen in ‹ ›. Das Griechische hat keine "
   "Anführungszeichen; ὅτι und λέγων/λέγοντες vor direkter Rede sind nicht eigens übersetzt. Das erzählende Präsens "
   "(λέγει «sagt») ist beibehalten."),
  ("Text: Die Übersetzung folgt den SBLGNT-Tokens, auch wo der SBLGNT nur mit einem Teil der Ausgaben geht (z. B. "

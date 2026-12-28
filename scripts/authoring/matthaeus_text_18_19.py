@@ -43,7 +43,7 @@ DE = {
  # ------------------------------------------------------------ Kapitel 18
  "MAT.18.1": "[In]{1} [jener]{2} [Stunde]{3,4} [traten]{5} [die Jünger]{6,7} [an Jesus]{8,9} [heran]{5} und [sagten]{10}: «[Wer]{11} [ist]{14} [denn]{12} [der Grösste]{13} [im]{15,16} [Reich]{17} [der Himmel]{18,19}?»",
  "MAT.18.2": "Und{1} [er rief]{2} [ein Kind]{3} [herbei]{2}, [stellte]{4} [es]{5} [in]{6} [ihre]{8} [Mitte]{7}",
- "MAT.18.3": "und{1} [sagte]{2}: [Amen]{3}, [ich sage]{4} [euch]{5}: [Wenn]{6} [ihr euch]{8} [nicht]{7} [umwendet]{8} und{9} [wie]{11} [die Kinder]{12,13} [werdet]{10}, [werdet ihr]{16} [gewiss nicht]{14,15} [in]{17} [das Reich]{18,19} [der Himmel]{20,21} [hineinkommen]{16}.",
+ "MAT.18.3": "und{1} [sagte]{2}: «[Amen]{3}, [ich sage]{4} [euch]{5}: [Wenn]{6} [ihr euch]{8} [nicht]{7} [umwendet]{8} und{9} [wie]{11} [die Kinder]{12,13} [werdet]{10}, [werdet ihr]{16} [gewiss nicht]{14,15} [in]{17} [das Reich]{18,19} [der Himmel]{20,21} [hineinkommen]{16}.",
  "MAT.18.4": "[Wer]{1} [sich]{4} [nun]{2} [klein macht]{3} [wie]{5} [dieses]{8} [Kind]{6,7}, [der]{9} [ist]{10} [der Grösste]{11,12} [im]{13,14} [Reich]{15} [der Himmel]{16,17}.",
  "MAT.18.5": "Und{1} [wer]{2,3} [ein]{5} [solches]{7} [Kind]{6} [in]{8} [meinem]{11} [Namen]{9,10} [aufnimmt]{4}, [nimmt]{13} [mich]{12} [auf]{13}.",
  "MAT.18.6": "[Wer]{1,3} [aber]{2} [einen]{5} [dieser]{8} [Kleinen]{6,7}, [die]{9} [an]{11} [mich]{12} [glauben]{10}, [zu Fall bringt]{4}, [für den]{14} [wäre es besser]{13}, [dass]{15} [ihm]{22} [ein grosser Mühlstein]{17,18} [um]{19} [den Hals]{20,21} [gehängt würde]{16} und{23} [er]{24} [in]{25} [der Tiefe]{26,27} [des Meeres]{28,29} [versenkt würde]{24}.",
@@ -59,22 +59,22 @@ DE = {
  "MAT.18.17": "[Wenn]{1} [er]{3} [aber]{2} [nicht]{3} auf [sie]{4} [hört]{3}, [sag es]{5} [der Gemeinde]{6,7}; [wenn]{8} [er]{13} [aber]{9} [auch]{10} auf [die Gemeinde]{11,12} [nicht]{13} [hört]{13}, [soll er]{14} [für dich]{15} [sein]{14} [wie]{16} [der Heide]{17,18} und{19} [der Zöllner]{20,21}.",
  "MAT.18.18": "[Amen]{1}, [ich sage]{2} [euch]{3}: [Alles, was]{4,5} [ihr]{6} [auf]{7} [der Erde]{8,9} [bindet]{6}, [wird]{10} [im]{12} [Himmel]{13} [gebunden sein]{11}, und{14} [alles, was]{15,16} [ihr]{17} [auf]{18} [der Erde]{19,20} [löst]{17}, [wird]{21} [im]{23} [Himmel]{24} [gelöst sein]{22}.",
  "MAT.18.19": "[Wiederum]{1}, [amen]{2}, [ich sage]{3} [euch]{4}: [Wenn]{6} [zwei]{7} [von]{9} [euch]{10} [auf]{11} [der Erde]{12,13} [einig werden]{8} [über]{14} [irgendeine]{15} [Sache]{16}, [um die]{17,18} [sie bitten]{19}, [wird sie]{20} [ihnen]{21} [von]{22} [meinem]{25} [Vater]{23,24} [in den Himmeln]{26-28} [zuteilwerden]{20}. ~5(ὅτι leitet die Aussage ein; durch den Doppelpunkt wiedergegeben)",
- "MAT.18.20": "[Denn]{2} [wo]{1} [zwei]{4} [oder]{5} [drei]{6} [in]{8} [meinem]{9,10} [Namen]{11} [versammelt]{7} [sind]{3}, [da]{12} [bin ich]{13} [mitten]{14,15} [unter ihnen]{16}.",
+ "MAT.18.20": "[Denn]{2} [wo]{1} [zwei]{4} [oder]{5} [drei]{6} [in]{8} [meinem]{9,10} [Namen]{11} [versammelt]{7} [sind]{3}, [da]{12} [bin ich]{13} [mitten]{14,15} [unter ihnen]{16}.»",
  "MAT.18.21": "[Da]{1} [trat]{2} [Petrus]{4,5} [an ihn]{3} [heran]{2} und [sagte]{6}: «[Herr]{7}, [wie oft]{8} [wird]{9} [mein]{14} [Bruder]{12,13} [gegen]{10} [mich]{11} [sündigen]{9} und{15} [ich]{16} [ihm]{17} [vergeben]{16}? [Bis zu]{18} [siebenmal]{19}?»",
- "MAT.18.22": "[Jesus]{3,4} [sagt]{1} [zu ihm]{2}: [Ich sage]{6} [dir]{7} [nicht]{5}: [bis zu]{8} [siebenmal]{9}, [sondern]{10} [bis zu]{11} [siebenundsiebzigmal]{12,13}.",
+ "MAT.18.22": "[Jesus]{3,4} [sagt]{1} [zu ihm]{2}: «[Ich sage]{6} [dir]{7} [nicht]{5}: [bis zu]{8} [siebenmal]{9}, [sondern]{10} [bis zu]{11} [siebenundsiebzigmal]{12,13}.",
  "MAT.18.23": "[Darum]{1,2} [gleicht]{3} [das Reich]{4,5} [der Himmel]{6,7} [einem König]{9}, [der]{10} [mit]{14} [seinen]{17} [Knechten]{15,16} [abrechnen]{12,13} [wollte]{11}. ~8(ἀνθρώπῳ «einem Menschen» vor βασιλεῖ «König» ist semitisierende Ausdrucksweise; in «einem König» enthalten)",
  "MAT.18.24": "[Als]{1} [er]{3} [aber]{2} [anfing]{1} [abzurechnen]{4}, [wurde]{5} [einer]{7} [zu ihm]{6} [gebracht]{5}, [der]{8} [zehntausend]{9} [Talente]{10} [schuldete]{8}.",
  "MAT.18.25": "Da [er]{4} [aber]{3} [nicht]{1} [zahlen]{5} [konnte]{2}, [befahl]{6} [der Herr]{8,9}, [ihn]{7} [zu verkaufen]{10}, [samt]{11} [seiner Frau]{12,13} und{14} [den Kindern]{15,16} und{17} [allem]{18}, [was]{19} [er hat]{20}, und{21} [so die Schuld zu bezahlen]{22}.",
- "MAT.18.26": "[Da]{2} [fiel]{1} [der Knecht]{3,4} [zu Boden]{1}, [warf sich]{5} [vor ihm]{6} [nieder]{5} und [sagte]{7}: «[Hab Geduld]{8} [mit]{9} [mir]{10}, und{11} [ich werde]{13} [dir]{14} [alles]{12} [zurückzahlen]{13}!»",
+ "MAT.18.26": "[Da]{2} [fiel]{1} [der Knecht]{3,4} [zu Boden]{1}, [warf sich]{5} [vor ihm]{6} [nieder]{5} und [sagte]{7}: ‹[Hab Geduld]{8} [mit]{9} [mir]{10}, und{11} [ich werde]{13} [dir]{14} [alles]{12} [zurückzahlen]{13}!›",
  "MAT.18.27": "[Der Herr]{3,4} [jenes]{7} [Knechtes]{5,6} [aber]{2} [hatte Erbarmen]{1}, [liess]{8} [ihn]{9} [frei]{8} und{10} [erliess]{13} [ihm]{14} [das Darlehen]{11,12}.",
- "MAT.18.28": "[Jener]{5} [Knecht]{3,4} [aber]{2} [ging hinaus]{1} und [fand]{6} [einen]{7} [seiner]{10} [Mitknechte]{8,9}, [der]{11} [ihm]{13} [hundert]{14} [Denare]{15} [schuldete]{12}; und{16} [er packte]{17} [ihn]{18}, [würgte ihn]{19} und [sagte]{20}: «[Bezahl]{21}, [wenn]{22} [du]{24} [etwas]{23} [schuldest]{24}!»",
- "MAT.18.29": "[Da]{2} [fiel]{1} [sein]{5} [Mitknecht]{3,4} [nieder]{1}, [bat]{6} [ihn]{7} und [sagte]{8}: «[Hab Geduld]{9} [mit]{10} [mir]{11}, und{12} [ich werde]{13} es [dir]{14} [zurückzahlen]{13}!»",
+ "MAT.18.28": "[Jener]{5} [Knecht]{3,4} [aber]{2} [ging hinaus]{1} und [fand]{6} [einen]{7} [seiner]{10} [Mitknechte]{8,9}, [der]{11} [ihm]{13} [hundert]{14} [Denare]{15} [schuldete]{12}; und{16} [er packte]{17} [ihn]{18}, [würgte ihn]{19} und [sagte]{20}: ‹[Bezahl]{21}, [wenn]{22} [du]{24} [etwas]{23} [schuldest]{24}!›",
+ "MAT.18.29": "[Da]{2} [fiel]{1} [sein]{5} [Mitknecht]{3,4} [nieder]{1}, [bat]{6} [ihn]{7} und [sagte]{8}: ‹[Hab Geduld]{9} [mit]{10} [mir]{11}, und{12} [ich werde]{13} es [dir]{14} [zurückzahlen]{13}!›",
  "MAT.18.30": "[Er]{1} [aber]{2} [wollte]{4} [nicht]{3}, [sondern]{5} [ging hin]{6} und [warf]{7} [ihn]{8} [ins]{9} [Gefängnis]{10}, [bis]{11,12} [er]{13} [die Schuld]{14,15} [bezahlt hätte]{13}.",
  "MAT.18.31": "[Als]{1} [nun]{2} [seine]{5} [Mitknechte]{3,4} [sahen]{1}, [was]{6} [geschehen war]{7}, [wurden sie]{8} [sehr]{9} [traurig]{8}, und{10} [sie gingen]{11} und [berichteten]{12} [ihrem]{15} [Herrn]{13,14} [alles]{16}, [was]{17} [geschehen war]{18}.",
- "MAT.18.32": "[Da]{1} [rief]{2} [ihn]{3} [sein]{6} [Herr]{4,5} [zu sich]{2} und [sagt]{7} [zu ihm]{8}: «Du [böser]{10} [Knecht]{9}! [Jene]{14} [ganze]{11} [Schuld]{12,13} [habe ich]{15} [dir]{16} [erlassen]{15}, [weil]{17} [du]{18} [mich]{19} [gebeten hast]{18}.",
- "MAT.18.33": "[Hättest]{2} [nicht]{1} [auch]{3} [du]{4} dich über [deinen]{8} [Mitknecht]{6,7} [erbarmen]{5} [müssen]{2}, [wie]{9} [auch ich]{10} mich über [dich]{11} [erbarmt habe]{12}?»",
+ "MAT.18.32": "[Da]{1} [rief]{2} [ihn]{3} [sein]{6} [Herr]{4,5} [zu sich]{2} und [sagt]{7} [zu ihm]{8}: ‹Du [böser]{10} [Knecht]{9}! [Jene]{14} [ganze]{11} [Schuld]{12,13} [habe ich]{15} [dir]{16} [erlassen]{15}, [weil]{17} [du]{18} [mich]{19} [gebeten hast]{18}.",
+ "MAT.18.33": "[Hättest]{2} [nicht]{1} [auch]{3} [du]{4} dich über [deinen]{8} [Mitknecht]{6,7} [erbarmen]{5} [müssen]{2}, [wie]{9} [auch ich]{10} mich über [dich]{11} [erbarmt habe]{12}?›",
  "MAT.18.34": "Und{1} [sein]{5} [Herr]{3,4} [wurde zornig]{2} und [lieferte]{6} [ihn]{7} [den]{8} [Folterknechten]{9} [aus]{6}, [bis]{10,11} [er]{12} [die]{14} [ganze]{13} [Schuld]{15} [bezahlt hätte]{12}.",
- "MAT.18.35": "[So]{1} [wird]{8} [auch]{2} [mein]{5} [himmlischer]{6,7} [Vater]{3,4} [mit euch]{9} [verfahren]{8}, [wenn]{10} [ihr]{12} [nicht]{11} [von]{17} [Herzen]{18-20} [vergebt]{12}, [jeder]{13} [seinem]{16} [Bruder]{14,15}.",
+ "MAT.18.35": "[So]{1} [wird]{8} [auch]{2} [mein]{5} [himmlischer]{6,7} [Vater]{3,4} [mit euch]{9} [verfahren]{8}, [wenn]{10} [ihr]{12} [nicht]{11} [von]{17} [Herzen]{18-20} [vergebt]{12}, [jeder]{13} [seinem]{16} [Bruder]{14,15}.»",
  # ------------------------------------------------------------ Kapitel 19
  "MAT.19.1": "Und{1} [es geschah]{2}, [als]{3} [Jesus]{5,6} [diese]{9} [Worte]{7,8} [beendet hatte]{4}, da [brach er]{10} [von]{11} [Galiläa]{12,13} [auf]{10} und{14} [kam]{15} [in]{16} [das Gebiet]{17,18} [von Judäa]{19,20} [jenseits]{21} [des Jordan]{22,23}.",
  "MAT.19.2": "Und{1} [grosse]{5} [Menschenmengen]{4} [folgten]{2} [ihm]{3}, und{6} [er heilte]{7} [sie]{8} [dort]{9}.",
@@ -105,14 +105,14 @@ DE = {
  "MAT.19.27": "[Da]{1} [antwortete]{2} [Petrus]{3,4} und [sagte]{5} [zu ihm]{6}: «[Siehe]{7}, [wir]{8} [haben]{9} [alles]{10} [verlassen]{9} und{11} [sind]{12} [dir]{13} [nachgefolgt]{12}. [Was]{14} [wird]{16} [uns]{17} [also]{15} [zuteil]{16}?»",
  "MAT.19.28": "[Jesus]{1,3} [aber]{2} [sagte]{4} [zu ihnen]{5}: «[Amen]{6}, [ich sage]{7} [euch]{8}: [Ihr]{10}, [die]{11} ihr [mir]{13} [nachgefolgt seid]{12} – [in]{14} [der Neuschöpfung]{15,16}, [wenn]{17} [der Menschensohn]{19-22} sich [auf]{23} [den Thron]{24} [seiner]{26} [Herrlichkeit]{25} [setzt]{18}, [werdet]{27} [auch]{28} [ihr]{29} [auf]{30} [zwölf]{31} [Thronen]{32} [sitzen]{27} und [die zwölf]{34,35} [Stämme]{36} [Israels]{37,38} [richten]{33}. ~9(ὅτι leitet die Aussage ein; durch den Doppelpunkt wiedergegeben)",
  "MAT.19.29": "Und{1} [jeder]{2}, [der]{3} [Häuser]{5} [oder]{6} [Brüder]{7} [oder]{8} [Schwestern]{9} [oder]{10} [Vater]{11} [oder]{12} [Mutter]{13} [oder]{14} [Frau]{15} [oder]{16} [Kinder]{17} [oder]{18} [Äcker]{19} [um]{20} [meines]{23} [Namens]{21,22} [willen]{20} [verlassen hat]{4}, [wird]{25} [Hundertfaches]{24} [empfangen]{25} und{26} [ewiges]{28} [Leben]{27} [erben]{29}.",
- "MAT.19.30": "[Viele]{1} [Erste]{4} [aber]{2} [werden]{3} [Letzte]{5} [sein]{3}, und{6} [Letzte]{7} [Erste]{8}.»",
+ "MAT.19.30": "[Viele]{1} [Erste]{4} [aber]{2} [werden]{3} [Letzte]{5} [sein]{3}, und{6} [Letzte]{7} [Erste]{8}.",
 }
 
 GSW = {
  # ------------------------------------------------------------ Kapitel 18
  "MAT.18.1": "[I]{1} [dere]{2} [Stund]{3,4} [sind]{5} [d Jünger]{6,7} [zu Jesus]{8,9} [härechoo]{5} und [händ gseit]{10}: «[Wär]{11} [isch]{14} [dänn]{12} [de Gröscht]{13} [im]{15,16} [Himmelriich]{17-19}?»",
  "MAT.18.2": "Und{1} [er hät]{2} [es Chind]{3} [zu sich grüeft]{2}, [hät]{4} [s]{5} [i]{6} [iri]{8} [Mitti]{7} [gstellt]{4}",
- "MAT.18.3": "und{1} [hät gseit]{2}: [Amen]{3}, [ich säge]{4} [öi]{5}: [Wänn]{6} [ir öi]{8} [nöd]{7} [umwänded]{8} und{9} [wie]{11} [d Chind]{12,13} [wärded]{10}, [chömed ir]{16} [sicher nöd]{14,15} [is]{17,18} [Himmelriich]{19-21} [ine]{16}.",
+ "MAT.18.3": "und{1} [hät gseit]{2}: «[Amen]{3}, [ich säge]{4} [öi]{5}: [Wänn]{6} [ir öi]{8} [nöd]{7} [umwänded]{8} und{9} [wie]{11} [d Chind]{12,13} [wärded]{10}, [chömed ir]{16} [sicher nöd]{14,15} [is]{17,18} [Himmelriich]{19-21} [ine]{16}.",
  "MAT.18.4": "[Wär]{1} [sich]{4} [also]{2} [chlii macht]{3} [wie]{5} [das]{8} [Chind]{6,7} [da]{8}, [dä]{9} [isch]{10} [de Gröscht]{11,12} [im]{13,14} [Himmelriich]{15-17}.",
  "MAT.18.5": "Und{1} [wär]{2,3} [es]{5} [settigs]{7} [Chind]{6} [i]{8} [mim]{11} [Name]{9,10} [ufnimmt]{4}, [nimmt]{13} [mich]{12} [uuf]{13}.",
  "MAT.18.6": "[Wär]{1,3} [aber]{2} [eis]{5} [vo dene]{6,8} [Chliine]{7} [z Fall bringt]{4}, [wo]{9} [a]{11} [mich]{12} [glaubed]{10}, [für dä]{14} [wär s besser]{13}, [wänn]{15} [me]{16} [ihm]{22} [en Mülistei]{17,18} [um]{19} [de Hals]{20,21} [hänke]{16} und{23} [en]{24} [im]{25,26} [offne Meer]{27-29} [versänke]{24} [würd]{16}.",
@@ -128,20 +128,20 @@ GSW = {
  "MAT.18.17": "[Wänn]{1} [er]{3} [aber]{2} [au]{3} uf [die]{4} [nöd]{3} [lost]{3}, [säg s]{5} [de Gmeind]{6,7}; [wänn]{8} [er]{13} [aber]{9} [au]{10} uf [d Gmeind]{11,12} [nöd]{13} [lost]{13}, [dänn söll er]{14} [für dich]{15} [sii]{14} [wien]{16} [en Heid]{17,18} und{19} [en Zöllner]{20,21}.",
  "MAT.18.18": "[Amen]{1}, [ich säge]{2} [öi]{3}: [Alles, wo]{4,5} [ir]{6} [uf]{7} [de Erde]{8,9} [binded]{6}, [wird]{10} [im]{12} [Himmel]{13} [bunde sii]{11}, und{14} [alles, wo]{15,16} [ir]{17} [uf]{18} [de Erde]{19,20} [lösed]{17}, [wird]{21} [im]{23} [Himmel]{24} [glöst sii]{22}.",
  "MAT.18.19": "[Wider]{1}, [amen]{2}, [ich säge]{3} [öi]{4}: [Wänn]{6} [zwei]{7} [vo]{9} [öi]{10} [sich]{8} [uf]{11} [de Erde]{12,13} [einig sind]{8} [über]{14} [irgend e]{15} [Sach]{16}, [wo]{17,18} [si]{19} [drum bitted]{19}, dänn [überchömed si s]{20,21} [vo]{22} [mim Vatter]{23-25} [i de Himmel]{26-28}. ~5(ὅτι leitet d Ussag ii; mit em Doppelpunkt widergää)",
- "MAT.18.20": "[Wo]{1} [nämli]{2} [zwei]{4} [oder]{5} [drü]{6} [i]{8} [mim]{9,10} [Name]{11} [binenand]{7} [sind]{3}, [dört]{12} [bi ich]{13} [mitten]{14,15} [under ine]{16}.",
+ "MAT.18.20": "[Wo]{1} [nämli]{2} [zwei]{4} [oder]{5} [drü]{6} [i]{8} [mim]{9,10} [Name]{11} [binenand]{7} [sind]{3}, [dört]{12} [bi ich]{13} [mitten]{14,15} [under ine]{16}.»",
  "MAT.18.21": "[Dänn]{1} [isch]{2} [de Petrus]{4,5} [zu ihm]{3} [härechoo]{2} und [hät gseit]{6}: «[Herr]{7}, [wie mängisch]{8} [darf]{9} [min]{14} [Brüeder]{12,13} [gäge]{10} [mich]{11} [sündige]{9}, und{15} [ich]{16} [vergibe]{16} [em]{17}? [Bis]{18} [sibe Mal]{19}?»",
- "MAT.18.22": "[Jesus]{3,4} [seit]{1} [zu ihm]{2}: «[Ich säge]{6} [dir]{7}: [nöd]{5} [bis]{8} [sibe Mal]{9}, [sondern]{10} [bis]{11} [sibenesibezg Mal]{12,13}.»",
+ "MAT.18.22": "[Jesus]{3,4} [seit]{1} [zu ihm]{2}: «[Ich säge]{6} [dir]{7}: [nöd]{5} [bis]{8} [sibe Mal]{9}, [sondern]{10} [bis]{11} [sibenesibezg Mal]{12,13}.",
  "MAT.18.23": "[Drum]{1,2} [isch]{3} [s Himmelriich]{4-7} [wien]{3} [en Chönig]{9}, [wo]{10} [mit]{14} [sine]{17} [Chnächt]{15,16} [hät wele]{11} [abrächne]{12,13}. ~8(ἀνθρώπῳ «eme Mänsch» vor βασιλεῖ «Chönig» isch semitischi Usdrucksart; i «en Chönig» enthalte)",
  "MAT.18.24": "[Won]{1} [er]{3} [aber]{2} [aagfange hät]{1} [abzrächne]{4}, [hät me]{5} [ihm]{6} [eine]{7} [bracht]{5}, [wo]{8} [ihm]{8} [zähtuusig]{9} [Talänt]{10} [gschuldet hät]{8}.",
  "MAT.18.25": "Wil [er]{4} [aber]{3} [nöd]{1} [hät chöne]{2} [zahle]{5}, [hät]{6} [de Herr]{8,9} [befohle]{6}, [me söll en]{7} [mitsamt]{11} [sinere Frau]{12,13} und{14} [de Chind]{15,16} und{17} [allem]{18} [verchaufe]{10}, [won]{19} [er hät]{20}, und{21} [eso d Schuld zahle]{22}.",
- "MAT.18.26": "[De Chnächt]{3,4} [isch]{1} [drum]{2} [uf de Bode gfalle]{1}, [hät sich]{5} [vor ihm]{6} [nidergworfe]{5} und [hät gseit]{7}: «[Häb Geduld]{8} [mit]{9} [mir]{10}, und{11} [ich zahle]{13} [dir]{14} [alles]{12} [zrugg]{13}!»",
+ "MAT.18.26": "[De Chnächt]{3,4} [isch]{1} [drum]{2} [uf de Bode gfalle]{1}, [hät sich]{5} [vor ihm]{6} [nidergworfe]{5} und [hät gseit]{7}: ‹[Häb Geduld]{8} [mit]{9} [mir]{10}, und{11} [ich zahle]{13} [dir]{14} [alles]{12} [zrugg]{13}!›",
  "MAT.18.27": "[De Herr]{3,4} [vo däm]{5,7} [Chnächt]{6} [hät]{1} [aber]{2} [Erbarme ghaa]{1}, [hät]{8} [en]{9} [la gaa]{8} und{10} [hät]{13} [ihm]{14} [d Schuld]{11,12} [erlaa]{13}.",
- "MAT.18.28": "[Dä]{3,5} [Chnächt]{4} [isch]{1} [aber]{2} [use gange]{1} und [hät]{6} [eine]{7} [vo sine]{8,10} [Mitchnächt]{9} [aatroffe]{6}, [wo]{11} [ihm]{13} [hundert]{14} [Denar]{15} [gschuldet hät]{12}; und{16} [er hät]{17} [en]{18} [packt]{17}, [hät en gwürgt]{19} und [gseit]{20}: «[Zahl]{21}, [was]{22,23} [du]{24} [schuldisch]{24}!»",
- "MAT.18.29": "[Sin]{5} [Mitchnächt]{3,4} [isch]{1} [drum]{2} [uf de Bode gfalle]{1}, [hät]{6} [en]{7} [aagfleht]{6} und [gseit]{8}: «[Häb Geduld]{9} [mit]{10} [mir]{11}, und{12} [ich zahle]{13} [dir]{14} s [zrugg]{13}!»",
+ "MAT.18.28": "[Dä]{3,5} [Chnächt]{4} [isch]{1} [aber]{2} [use gange]{1} und [hät]{6} [eine]{7} [vo sine]{8,10} [Mitchnächt]{9} [aatroffe]{6}, [wo]{11} [ihm]{13} [hundert]{14} [Denar]{15} [gschuldet hät]{12}; und{16} [er hät]{17} [en]{18} [packt]{17}, [hät en gwürgt]{19} und [gseit]{20}: ‹[Zahl]{21}, [was]{22,23} [du]{24} [schuldisch]{24}!›",
+ "MAT.18.29": "[Sin]{5} [Mitchnächt]{3,4} [isch]{1} [drum]{2} [uf de Bode gfalle]{1}, [hät]{6} [en]{7} [aagfleht]{6} und [gseit]{8}: ‹[Häb Geduld]{9} [mit]{10} [mir]{11}, und{12} [ich zahle]{13} [dir]{14} s [zrugg]{13}!›",
  "MAT.18.30": "[Er]{1} [hät]{4} [aber]{2} [nöd]{3} [wele]{4}, [sondern]{5} [isch gange]{6} und [hät]{7} [en]{8} [is]{9} [Gfängnis]{10} [gworfe]{7}, [bis]{11,12} [er]{13} [d Schuld]{14,15} [zahlt hät]{13}.",
  "MAT.18.31": "[Wo]{1} [sini]{5} [Mitchnächt]{3,4} [also]{2} [gseh händ]{1}, [was]{6} [passiert isch]{7}, [sind si]{8} [sehr]{9} [truurig worde]{8}. Und{10} [si sind gange]{11} und [händ]{12} [irem]{15} [Herr]{13,14} [alles]{16} [verzellt]{12}, [was]{17} [passiert isch]{18}.",
- "MAT.18.32": "[Dänn]{1} [hät]{2} [en]{3} [sin]{6} [Herr]{4,5} [zu sich grüeft]{2} und [seit]{7} [zu ihm]{8}: «Du [böse]{10} [Chnächt]{9}! [Die]{12,14} [ganz]{11} [Schuld]{13} [han ich]{15} [dir]{16} [erlaa]{15}, [wil]{17} [du]{18} [mich]{19} [aagfleht häsch]{18}.",
- "MAT.18.33": "[Hettsch]{2} [du]{4} [nöd]{1} [au]{3} mit [dim]{8} [Mitchnächt]{6,7} [söle]{2} [Erbarme haa]{5}, [wie]{9} [au ich]{10} mit [dir]{11} [Erbarme ghaa han]{12}?»",
+ "MAT.18.32": "[Dänn]{1} [hät]{2} [en]{3} [sin]{6} [Herr]{4,5} [zu sich grüeft]{2} und [seit]{7} [zu ihm]{8}: ‹Du [böse]{10} [Chnächt]{9}! [Die]{12,14} [ganz]{11} [Schuld]{13} [han ich]{15} [dir]{16} [erlaa]{15}, [wil]{17} [du]{18} [mich]{19} [aagfleht häsch]{18}.",
+ "MAT.18.33": "[Hettsch]{2} [du]{4} [nöd]{1} [au]{3} mit [dim]{8} [Mitchnächt]{6,7} [söle]{2} [Erbarme haa]{5}, [wie]{9} [au ich]{10} mit [dir]{11} [Erbarme ghaa han]{12}?›",
  "MAT.18.34": "Und{1} [sin]{5} [Herr]{3,4} [isch wüetig worde]{2} und [hät]{6} [en]{7} [de]{8} [Folterchnächt]{9} [übergää]{6}, [bis]{10,11} [er]{12} [di]{14} [ganz]{13} [Schuld]{15} [zahlt hät]{12}.",
  "MAT.18.35": "[Eso]{1} [macht s]{8} [au]{2} [min]{5} [himmlisch]{6,7} [Vatter]{3,4} [mit öi]{9}, [wänn]{10} [ir]{12} [nöd]{11} [jede]{13} [sim]{16} [Brüeder]{14,15} [vo]{17} [Herze]{18-20} [vergänd]{12}.»",
  # ------------------------------------------------------------ Kapitel 19
@@ -174,7 +174,7 @@ GSW = {
  "MAT.19.27": "[Dänn]{1} [hät]{2} [de Petrus]{3,4} [gantwortet]{2} und [zu ihm]{6} [gseit]{5}: «[Lueg]{7}, [mir]{8} [händ]{9} [alles]{10} [verlaa]{9} und{11} [sind]{12} [dir]{13} [nachegange]{12}. [Was]{14} [überchömed mir]{16,17} [also]{15} defür?»",
  "MAT.19.28": "[Jesus]{1,3} [hät]{4} [zu ine]{5} [gseit]{4}: «[Amen]{6}, [ich säge]{7} [öi]{8}: [Wänn]{17} [sich]{18} [de Mänschesohn]{19-22} [i]{14} [de Nöischöpfig]{15,16} [uf]{23} [de Thron]{24} [vo sinere]{26} [Herrlichkeit]{25} [setzt]{18}, [dänn sitzed]{27} [au]{28} [ir]{10,29}, [wo]{11} [mir]{13} [nachegange sind]{12}, [uf]{30} [zwölf]{31} [Thron]{32} und [richted]{33} [di zwölf]{34,35} [Stämm]{36} [vo Israel]{37,38}. ~2(δέ verbindet nu locker; nöd eigens widergää) ~9(ὅτι leitet d Ussag ii; mit em Doppelpunkt widergää)",
  "MAT.19.29": "Und{1} [jede]{2}, [wo]{3} [Hüüser]{5} [oder]{6} [Brüeder]{7} [oder]{8} [Schwöschtere]{9} [oder]{10} [Vatter]{11} [oder]{12} [Mueter]{13} [oder]{14} [Frau]{15} [oder]{16} [Chind]{17} [oder]{18} [Äcker]{19} [wäge]{20} [mim]{23} [Name]{21,22} [verlaa hät]{4}, [überchunnt]{25} [hundertfach]{24} und{26} [erbt]{29} [ewigs]{28} [Läbe]{27}.",
- "MAT.19.30": "[Aber]{2} [vil]{1} [Erschti]{4} [wärded]{3} [Letschti]{5} [sii]{3} und{6} [Letschti]{7} [Erschti]{8}.»",
+ "MAT.19.30": "[Aber]{2} [vil]{1} [Erschti]{4} [wärded]{3} [Letschti]{5} [sii]{3} und{6} [Letschti]{7} [Erschti]{8}.",
 }
 
 # (Stelle, Zieltext, Art, griechisch, wörtlicher, weitere Möglichkeiten, Begründung)
@@ -515,10 +515,10 @@ ALTS = [
   ['S Wort cha churz nach [[MAT.18.18]] ergänzt worde sii; oder s isch usgfalle.', 'Nach de automatische Zueornig läsed 01 und 05 ohni «Amen», 03 mit; 032 list anders.']),
  ('VAR-SBLGNTAPP-MAT-018-026-01:R2',
   'MAT.18.26',
-  '«Hab Geduld mit mir',
-  '«Herr, hab Geduld mit mir',
-  '«Häb Geduld mit mir',
-  '«Herr, häb Geduld mit mir',
+  '‹Hab Geduld mit mir',
+  '‹Herr, hab Geduld mit mir',
+  '‹Häb Geduld mit mir',
+  '‹Herr, häb Geduld mit mir',
   'gering',
   'Der Knecht redet seinen Herrn ausdrücklich an.',
   'De Chnächt redt sin Herr usdrücklich aa.',
@@ -801,8 +801,7 @@ NOTES_DE = [
   "von μετανοέω «umkehren»); οἱ μικροὶ οὗτοι «diese Kleinen»; ζωὴ αἰώνιος «ewiges Leben»; εἰσέρχομαι εἰς τὴν βασιλείαν "
   "«in das Reich hineinkommen»."),
  ("Abgrenzung: Kapitel 18 ist die vierte der fünf grossen Reden; die Rede Jesu läuft von [[MAT.18.3]] bis [[MAT.18.20]] "
-  "und nach der Frage des Petrus von [[MAT.18.22]] bis [[MAT.18.35]]. Wie alle grossen Reden steht sie ohne äussere "
-  "Anführungszeichen (vgl. [[MAT.6.5-MAT.6.15]]); Reden innerhalb des Gleichnisses stehen in « ». "
+  "und nach der Frage des Petrus von [[MAT.18.22]] bis [[MAT.18.35]]. Sie steht in « »; Reden innerhalb des Gleichnisses stehen in ‹ ›. "
   "[[MAT.19.1]] schliesst die Rede mit der Formel «Und es geschah, als Jesus diese Worte beendet hatte». [[MAT.19.30]] "
   "gehört sachlich zum folgenden Gleichnis ([[MAT.20.1]]–[[MAT.20.16]])."),
  ("Parallelen: [[MAT.18.1]]–[[MAT.18.9]] entspricht [[MRK.9.33]]–[[MRK.9.48]], [[MAT.19.1]]–[[MAT.19.30]] entspricht "

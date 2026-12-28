@@ -139,7 +139,7 @@ DE = {
  "JHN.9.38": "[Er]{1} [aber]{2} [sagte]{3}: «[Ich glaube]{4}, [Herr]{5}!» Und{6} [er fiel]{7} [vor ihm]{8} [nieder]{7}.",
  "JHN.9.39": "Und{1} [Jesus]{3,4} [sagte]{2}: «[Zum]{5} [Gericht]{6} [bin]{12} [ich]{7} [in]{8} [diese]{11} [Welt]{9,10} [gekommen]{12}, [damit]{13} [die]{14} [nicht]{15} [Sehenden]{16} [sehen]{17} und{18} [die]{19} [Sehenden]{20} [blind]{21} [werden]{22}.»",
  "JHN.9.40": "[Das]{5} [hörten]{1} [von]{2} [den Pharisäern]{3,4} [die]{6}, [die]{9} [bei]{7} [ihm]{8} [waren]{9}, und{10} [sagten]{11} [zu ihm]{12}: «[Sind]{17} [etwa]{13} [auch]{14} [wir]{15} [blind]{16}?»",
- "JHN.9.41": "[Jesus]{3,4} [sagte]{1} [zu ihnen]{2}: «[Wenn]{5} [ihr]{7} [blind]{6} [wärt]{7}, [hättet ihr]{9,10} [keine]{8} [Sünde]{11}; [nun]{12} [aber]{13} [sagt ihr]{14}: ‹[Wir sehen]{16}.› [Eure]{19} [Sünde]{17,18} [bleibt]{20}.» ~15(ὅτι leitet die direkte Rede ein)",
+ "JHN.9.41": "[Jesus]{3,4} [sagte]{1} [zu ihnen]{2}: «[Wenn]{5} [ihr]{7} [blind]{6} [wärt]{7}, [hättet ihr]{9,10} [keine]{8} [Sünde]{11}; [nun]{12} [aber]{13} [sagt ihr]{14}: ‹[Wir sehen]{16}.› [Eure]{19} [Sünde]{17,18} [bleibt]{20}. ~15(ὅτι leitet die direkte Rede ein)",
 }
 
 GSW = {
@@ -244,7 +244,7 @@ GSW = {
  "JHN.9.38": "[Da]{2} [hät er]{1} [gseit]{3}: «[Ich glaube]{4}, [Herr]{5}!» Und{6} [er isch]{7} [vor ihm]{8} [uf d Chnü gfalle]{7}.",
  "JHN.9.39": "Und{1} [Jesus]{3,4} [hät gseit]{2}: «[Zum]{5} [Gricht]{6} [bin]{12} [ich]{7} [i]{8} [die]{11} [Wält]{9,10} [choo]{12}, [damit]{13} [die]{14}, [wo nöd]{15} [gsehnd]{16}, [gsehnd]{17} und{18} [die]{19}, [wo gsehnd]{20}, [blind]{21} [wärded]{22}.»",
  "JHN.9.40": "[Pharisäer]{2,3,4}, [wo]{9} [bi]{7} [ihm]{8} [gsii sind]{9}, [händ]{1} [das]{5} [ghört]{1} und{10} [händ]{11} [zu ihm]{12} [gseit]{11}: «[Sind]{17} [öppe]{13} [au]{14} [mir]{15} [blind]{16}?» ~6(οἱ «die»: nöd eigens widergää)",
- "JHN.9.41": "[Jesus]{3,4} [hät]{1} [zu ine]{2} [gseit]{1}: «[Wänn]{5} [ir]{7} [blind]{6} [wäred]{7}, [hetted ir]{9,10} [kei]{8} [Sünd]{11}; [aber]{13} [jetzt]{12} [säged ir]{14}: ‹[Mir gsehnd]{16}.› [Öii]{19} [Sünd]{17,18} [bliibt]{20}.» ~15(ὅτι leitet d direkt Red ii)",
+ "JHN.9.41": "[Jesus]{3,4} [hät]{1} [zu ine]{2} [gseit]{1}: «[Wänn]{5} [ir]{7} [blind]{6} [wäred]{7}, [hetted ir]{9,10} [kei]{8} [Sünd]{11}; [aber]{13} [jetzt]{12} [säged ir]{14}: ‹[Mir gsehnd]{16}.› [Öii]{19} [Sünd]{17,18} [bliibt]{20}. ~15(ὅτι leitet d direkt Red ii)",
 }
 
 # Was die CNTR-Transkriptionen zu [[JHN.7.53]]–[[JHN.8.11]] zeigen (per Skript aus data/witness-texts ermittelt,
