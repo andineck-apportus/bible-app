@@ -1,0 +1,180 @@
+{
+ "id": "CORE-ACT-024-022-027",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.24.22-ACT.24.27",
+ "target": "TU-ACT-024-022-027",
+ "core_de": "Felix verschiebt den Entscheid und behält Paulus in erleichterter Haft; als Paulus über Gerechtigkeit, Selbstbeherrschung und das kommende Gericht spricht, erschrickt Felix; er hofft auf Geld und lässt Paulus nach zwei Jahren gefesselt zurück.",
+ "gist_de": "Felix entscheidet nicht: Er hört Paulus oft, erschrickt, hofft auf Geld und lässt ihn nach zwei Jahren gefesselt zurück.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Aufschub – Gespräche – Zurücklassen",
+    "range": "ACT.24.22-ACT.24.27",
+    "elements": [
+     {
+      "label": "Felix, der über den Weg recht genau Bescheid weiss, vertröstet sie, bis der Oberst Lysias herabkommt; Paulus bleibt in Haft, erleichtert, und die Seinen dürfen für ihn sorgen",
+      "ref": "ACT.24.22-ACT.24.23",
+      "role": "Aufschub"
+     },
+     {
+      "label": "Einige Tage später kommt Felix mit seiner Frau Drusilla, einer Jüdin, lässt Paulus holen und hört ihm zu, als er über den Glauben an Christus Jesus spricht",
+      "ref": "ACT.24.24",
+      "role": "Gespräch",
+      "child": "s2"
+     },
+     {
+      "label": "Felix hofft auf Geld von Paulus und lässt ihn darum recht oft holen",
+      "ref": "ACT.24.26",
+      "role": "Hoffnung auf Geld"
+     },
+     {
+      "label": "Nach zwei Jahren folgt Porzius Festus; um den Juden eine Gunst zu erweisen, lässt Felix Paulus gefesselt zurück",
+      "ref": "ACT.24.27",
+      "role": "Zurücklassen"
+     }
+    ],
+    "features": {
+     "chronology": [
+      {
+       "ref": "ACT.24.24",
+       "note": "einige Tage später"
+      },
+      {
+       "ref": "ACT.24.27",
+       "note": "zwei Jahre"
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "ACT.24.27",
+       "note": "Ein Urteil fällt nicht; das Verfahren geht unter Festus weiter ([[ACT.25.1]])."
+      }
+     ]
+    },
+    "visual": "timeline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Rede → Schrecken → Aufschub",
+    "range": "ACT.24.24-ACT.24.25",
+    "elements": [
+     {
+      "label": "Paulus spricht über Gerechtigkeit",
+      "ref": "ACT.24.25",
+      "role": "Rede"
+     },
+     {
+      "label": "und Selbstbeherrschung",
+      "ref": "ACT.24.25",
+      "role": "Rede"
+     },
+     {
+      "label": "und das kommende Gericht",
+      "ref": "ACT.24.25",
+      "role": "Rede"
+     },
+     {
+      "label": "Felix erschrickt",
+      "ref": "ACT.24.25",
+      "role": "Wirkung"
+     },
+     {
+      "label": "«Für jetzt kannst du gehen. Wenn ich aber Zeit finde, lasse ich dich wieder rufen.»",
+      "ref": "ACT.24.25",
+      "role": "Aufschub"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "Felix",
+       "ref": "ACT.24.24-ACT.24.25"
+      },
+      {
+       "who": "Felix",
+       "to": "FIG-PAULUS",
+       "ref": "ACT.24.25"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.24.22-ACT.24.23",
+   "text_de": "Felix vertröstet sie, bis der Oberst Lysias kommt; Paulus bleibt in Haft, mit Erleichterung und der Fürsorge der Seinen.",
+   "reason_de": "Folge der Verhandlung: kein Entscheid (Kriterien 1 und 3).",
+   "keywords": [
+    "vertröstete sie auf später",
+    "Wenn der Oberst Lysias herabkommt",
+    "in Haft zu behalten",
+    "Erleichterung"
+   ]
+  },
+  {
+   "reference": "ACT.24.24-ACT.24.25",
+   "text_de": "Felix kommt mit seiner Frau Drusilla und hört Paulus über den Glauben an Christus Jesus; als er über Gerechtigkeit, Selbstbeherrschung und das kommende Gericht spricht, erschrickt Felix.",
+   "reason_de": "Wendepunkt in der Begegnung (Kriterien 1 und 2).",
+   "keywords": [
+    "über den Glauben an Christus Jesus",
+    "über Gerechtigkeit und Selbstbeherrschung und das kommende Gericht",
+    "erschrak Felix"
+   ]
+  },
+  {
+   "reference": "ACT.24.26-ACT.24.27",
+   "text_de": "Er hofft auf Geld; nach zwei Jahren folgt ihm Porzius Festus, und er lässt Paulus gefesselt zurück, um den Juden eine Gunst zu erweisen.",
+   "reason_de": "Ausgang mit den Beweggründen, die der Erzähler nennt (Kriterien 2 und 3).",
+   "keywords": [
+    "von Paulus Geld gegeben werde",
+    "zwei Jahre vergangen",
+    "den Juden eine Gunst erweisen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass Felix über den Weg recht genau Bescheid weiss ([[ACT.24.22]]) – steht in der Zusammenfassung; die Kernaussage trägt es nicht"
+ ],
+ "persons": [
+  "FIG-PAULUS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.24.22-ACT.24.27",
+   "fingerprint": "e3eb114713ff15de"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Aufschub, Gespräch, Hoffnung auf Geld und Zurücklassen stimmen; die Beweggründe nennt der Erzähler selbst. Zusammenfassung in beiden Sprachen geprüft, nichts geändert.",
+  "changes_de": [
+   "Kernaussage: «erschrickt er» war auf Paulus beziehbar → «erschrickt Felix»."
+  ]
+ }
+}

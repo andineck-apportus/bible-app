@@ -1,0 +1,217 @@
+{
+ "id": "CORE-ACT-023-023-035",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.23.23-ACT.23.35",
+ "target": "TU-ACT-023-023-035",
+ "core_de": "Unter starker Bewachung lässt der Oberst Paulus nachts nach Cäsarea zum Statthalter Felix bringen; in seinem Brief schreibt er, Paulus werde nichts vorgeworfen, was Tod oder Fesseln verdient; Felix will ihn anhören, sobald die Ankläger da sind.",
+ "gist_de": "Der Oberst lässt Paulus nach Cäsarea bringen und schreibt dem Statthalter Felix, ihm werde nichts vorgeworfen, was Tod oder Fesseln verdient.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Befehl – Brief – Überführung",
+    "range": "ACT.23.23-ACT.23.35",
+    "elements": [
+     {
+      "label": "Ab der dritten Stunde der Nacht: 200 Soldaten, 70 Reiter, 200 Lanzenträger, dazu Reittiere für Paulus",
+      "ref": "ACT.23.23-ACT.23.24",
+      "role": "Befehl"
+     },
+     {
+      "label": "Brief des Obersten an den Statthalter Felix",
+      "ref": "ACT.23.25-ACT.23.30",
+      "role": "Brief",
+      "child": "s2"
+     },
+     {
+      "label": "Weg nach Cäsarea und Übergabe",
+      "ref": "ACT.23.31-ACT.23.35",
+      "role": "Überführung",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "ref": "ACT.23.23",
+       "note": "zweihundert Soldaten, siebzig Reiter, zweihundert Lanzenträger"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "form",
+    "subtype": "Brief: Gruss – Vorfall – Untersuchung – Befund – Überstellung",
+    "range": "ACT.23.25-ACT.23.30",
+    "elements": [
+     {
+      "label": "Claudius Lysias grüsst den hochverehrten Statthalter Felix",
+      "ref": "ACT.23.26",
+      "role": "Gruss"
+     },
+     {
+      "label": "Die Juden hatten den Mann ergriffen und wollten ihn umbringen; er kam dazu und befreite ihn, weil er erfahren hatte, dass er Römer ist",
+      "ref": "ACT.23.27",
+      "role": "Vorfall"
+     },
+     {
+      "label": "Er brachte ihn vor ihren Hohen Rat, um den Grund der Beschuldigung zu erfahren",
+      "ref": "ACT.23.28",
+      "role": "Untersuchung"
+     },
+     {
+      "label": "Beschuldigt wegen Streitfragen ihres Gesetzes; nichts, was Tod oder Fesseln verdient",
+      "ref": "ACT.23.29",
+      "role": "Befund"
+     },
+     {
+      "label": "Wegen eines geplanten Anschlags schickt er ihn sofort und befiehlt den Anklägern, vor Felix gegen ihn zu reden",
+      "ref": "ACT.23.30",
+      "role": "Überstellung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Claudius Lysias",
+       "to": "Felix",
+       "ref": "ACT.23.26-ACT.23.30"
+      }
+     ],
+     "stance": [
+      {
+       "ref": "ACT.23.27",
+       "note": "Darstellung des Obersten: Nach dem Erzähler erfuhr er erst nach der Festnahme, dass Paulus Römer ist; dass er ihn hatte fesseln lassen und unter Geisselhieben verhören lassen wollte, steht nicht im Brief."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "ACT.21.31-ACT.21.33",
+        "ACT.22.24-ACT.22.29"
+       ],
+       "kind": "Parallelfassung",
+       "note": "Bericht des Erzählers"
+      },
+      {
+       "refs": [
+        "ACT.25.25",
+        "ACT.26.31"
+       ],
+       "kind": "Bezug",
+       "note": "weitere Feststellungen, dass Paulus nichts getan hat, was den Tod verdient"
+      }
+     ]
+    },
+    "form_type": "letter",
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "route",
+    "subtype": "Jerusalem – Antipatris – Cäsarea",
+    "range": "ACT.23.31-ACT.23.35",
+    "elements": [
+     {
+      "label": "In der Nacht mit den Soldaten nach Antipatris",
+      "ref": "ACT.23.31",
+      "role": "Etappe"
+     },
+     {
+      "label": "Am nächsten Tag ziehen die Reiter mit ihm weiter; die Soldaten kehren in die Kaserne zurück",
+      "ref": "ACT.23.32",
+      "role": "Etappe"
+     },
+     {
+      "label": "Cäsarea: Übergabe von Brief und Gefangenem",
+      "ref": "ACT.23.33",
+      "role": "Ziel"
+     },
+     {
+      "label": "Felix fragt nach der Provinz (Kilikien), will ihn anhören, sobald die Ankläger da sind, und lässt ihn im Prätorium des Herodes bewachen",
+      "ref": "ACT.23.34-ACT.23.35",
+      "role": "Ergebnis"
+     }
+    ],
+    "visual": "map",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.23.23-ACT.23.24",
+   "text_de": "Zweihundert Soldaten, siebzig Reiter und zweihundert Lanzenträger sollen Paulus sicher zum Statthalter Felix bringen.",
+   "reason_de": "Befehl als Folge der Meldung (Kriterium 3).",
+   "keywords": [
+    "zweihundert Soldaten",
+    "siebzig Reiter und zweihundert Lanzenträger",
+    "sicher zum Statthalter Felix"
+   ]
+  },
+  {
+   "reference": "ACT.23.26-ACT.23.30",
+   "text_de": "Brief des Claudius Lysias: Paulus wird wegen Streitfragen ihres Gesetzes beschuldigt, aber nichts, was Tod oder Fesseln verdient; wegen des geplanten Anschlags schickt er ihn.",
+   "reason_de": "Brief im Wortlaut; trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "wegen Streitfragen ihres Gesetzes",
+    "was Tod oder Fesseln verdient",
+    "ein Anschlag geplant"
+   ]
+  },
+  {
+   "reference": "ACT.23.31-ACT.23.35",
+   "text_de": "Sie bringen Paulus über Antipatris nach Cäsarea; Felix will ihn anhören, sobald die Ankläger da sind, und lässt ihn im Prätorium des Herodes bewachen.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "nach Antipatris",
+    "sobald auch deine Ankläger da sind",
+    "im Prätorium des Herodes"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die dritte Stunde der Nacht und die Reittiere ([[ACT.23.23]], [[ACT.23.24]]) – Einzelheiten des Befehls, stehen in der Struktur"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-ROLLE-HAUPTMANN",
+  "FIG-GRUPPE-SOLDATEN"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.23.23-ACT.23.35",
+   "fingerprint": "5cc6f0afce592944"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Befehl, Brief mit allen Gliedern und Überführung stimmen; die Darstellung im Brief ist vom Bericht des Erzählers unterschieden.",
+  "changes_de": [
+   "Zusammenfassung (beide Sprachen): Befehl an die zwei Hauptleute eindeutig formuliert; Claudius Lysias als der Oberst kenntlich gemacht."
+  ]
+ }
+}

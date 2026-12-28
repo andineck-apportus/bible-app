@@ -131,9 +131,9 @@ MUSTER = [
     (re.compile(r"\b(?:[Dd]e|[Vv]om|[Bb]im) (?:Jesus|Gott(?! (?:und Vatter )?vom?\b))\b|\b[Zz]um (?:Jesus|Gott(?! (?:und Vatter )?vom?\b))\b(?![^.,;:!?»]{0,40}\bz [a-zäöü])"), "Artikel vor Gott/Jesus", "2 Artikel", "Jesus, Gott; vo/zu/bi Jesus"),
     # Gegenrichtung: «Gott vo Israel», «Gott vom Fride» ohne Artikel → «de Gott vo …»; ausgenommen, wo «vo/vom» zum Verb
     # oder zu einem anderen Wort gehört («Gott vo ganzem Herze liebe», «laat Gott vom Böse ab», «was Gott vo sich seit»,
-    # «underscheidet de Geischt vo Gott vom Geischt …»)
+    # «underscheidet de Geischt vo Gott vom Geischt …», «hät Gott vo de Tote uferweckt»)
     (re.compile(r"(?<!\b[Dd]e )(?<!\b[Ee]n )(?<!\b[Ee]m )(?<!\b[Vv]om )(?<!\b[Zz]um )(?<!\b[Bb]im )(?<!\b[Ii]m )(?<!\bkei )"
-                r"(?<!\bsin )(?<!\bmin )(?<!\bdin )(?<!\böise )\bGott vom? (?!ganzem\b|sich\b|Böse\b|Chliinere\b|Geischt\b)"), "Gott vo … ohne Artikel", "2 Artikel", "de Gott vo …"),
+                r"(?<!\bsin )(?<!\bmin )(?<!\bdin )(?<!\böise )\bGott vom? (?!ganzem\b|sich\b|Böse\b|Chliinere\b|Geischt\b|de Tote\b)"), "Gott vo … ohne Artikel", "2 Artikel", "de Gott vo …"),
     # nicht umschreiben mit «em Abraham sin Gott» (Entscheid Andi Neck 2026-11-24)
     (re.compile(r"\bem [A-ZÄÖÜ][a-zäöü]+ sin Gott\b"), "em … sin Gott", "2 Artikel", "de Gott vom …"),
     # vergää (vergeben: er vergit) ≠ vergaa (vergehen: es vergaat) – Sünde und Schuld werden vergää (Prüfung 2026-11-24)
@@ -142,7 +142,7 @@ MUSTER = [
     (re.compile(r"\bum z\b", re.I), "um z", "2 Infinitiv", "zum / damit"),
     (re.compile(r"[A-Za-zäöü]['’][A-Za-zäöü]|(?<![A-Za-zäöü])['’]s\b|\b[sdz]['’]"), "Apostroph", "1.11", "ohne Apostroph"),
     (re.compile(r"\bdes\b"), "Genitiv «des»", "2 Genitiv", "vo + Dativ"),
-    (re.compile(r"\b(?:[Ww]o|[Ww]ie|[Zz]ue|[Cc]ha) (?:er|es|em|en)\b"), "Gleit-n fehlt", "1.12", "won er, wien es, zuen em, chan er"),
+    (re.compile(r"\b(?:[Ww]o|[Ww]ie|[Zz]ue|[Cc]ha) (?:er|es|em|en)\b"), "Gleit-n fehlt", "1.12", "won er, wien es, zuen em, chan er; auch vor dem Artikel: won en Maa, chan en Lahme"),
     (re.compile(r"\b(?:[Ww]on|[Ww]ien) (?:ich|si|me|mer|ir)\b"), "Gleit-n zu viel", "1.12", "wo ich, wie si"),
     (re.compile(r"\b(?!(?:Sprung|Ursprung|Absprung|Schwung|Zwung|[A-ZÄÖÜa-zäöü]*[Zz]unge)\b)[A-ZÄÖÜ][a-zäöü]+ung(?:e|en)?\b"), "Endung -ung", "1.13", "-ig"),
     (re.compile(r"\b(?:sinds|solls|isch's|hät's|gits)\b"), "Kleinwort angehängt", "1.11", "sind s, soll s"),

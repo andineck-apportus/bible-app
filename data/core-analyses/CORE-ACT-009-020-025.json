@@ -1,0 +1,145 @@
+{
+ "id": "CORE-ACT-009-020-025",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.9.20-ACT.9.25",
+ "target": "TU-ACT-009-020-025",
+ "core_de": "Saulus, der in Jerusalem die vernichten wollte, die den Namen Jesu anrufen, verkündigt in den Synagogen von Damaskus Jesus als Sohn Gottes und beweist, dass er der Christus ist; als man ihn umbringen will, lassen ihn seine Jünger bei Nacht in einem Korb durch die Mauer hinunter.",
+ "gist_de": "Saulus, der Verfolger, verkündigt in Damaskus Jesus als Sohn Gottes; als man ihn umbringen will, entkommt er bei Nacht in einem Korb durch die Mauer.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Verkündigung – Staunen – Beweis – Anschlag – Flucht",
+    "range": "ACT.9.20-ACT.9.25",
+    "elements": [
+     {
+      "label": "Früher ↔ jetzt",
+      "ref": "ACT.9.20-ACT.9.21",
+      "role": "Verkündigung und Staunen",
+      "child": "s2"
+     },
+     {
+      "label": "Er wird immer stärker und bringt die Juden in Damaskus in Verwirrung: Er beweist, dass dieser der Christus ist",
+      "ref": "ACT.9.22",
+      "role": "Beweis"
+     },
+     {
+      "label": "Sie beschliessen, ihn umzubringen, und bewachen Tag und Nacht die Tore; der Anschlag wird Saulus bekannt",
+      "ref": "ACT.9.23-ACT.9.24",
+      "role": "Anschlag"
+     },
+     {
+      "label": "Seine Jünger lassen ihn bei Nacht in einem Korb durch die Mauer hinunter",
+      "ref": "ACT.9.25",
+      "role": "Flucht"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "2CO.11.32-2CO.11.33",
+       "kind": "Bezug",
+       "note": "Paulus erwähnt seine Flucht aus Damaskus selbst."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "der Verfolger ↔ der Verkündiger",
+    "range": "ACT.9.20-ACT.9.21",
+    "elements": [
+     {
+      "label": "In Jerusalem wollte er die vernichten, die diesen Namen anrufen, und kam hierher, um sie gefesselt zu den Hohepriestern zu führen",
+      "ref": "ACT.9.21",
+      "role": "früher"
+     },
+     {
+      "label": "Er verkündigt in den Synagogen Jesus: dass dieser der Sohn Gottes ist",
+      "ref": "ACT.9.20",
+      "role": "jetzt"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "alle, die es hören",
+       "ref": "ACT.9.21"
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.9.20-ACT.9.22",
+   "text_de": "Saulus verkündigt in den Synagogen, dass Jesus der Sohn Gottes ist; alle, die es hören, sind ausser sich, denn er wollte die vernichten, die diesen Namen anrufen.",
+   "reason_de": "Trägt die Kernaussage: Gegensatz zwischen früher und jetzt (Kriterien 1 und 2).",
+   "keywords": [
+    "verkündigte er in den Synagogen Jesus",
+    "der Sohn Gottes",
+    "waren ausser sich",
+    "dass dieser der Christus ist"
+   ]
+  },
+  {
+   "reference": "ACT.9.23-ACT.9.25",
+   "text_de": "Die Juden in Damaskus beschliessen, ihn umzubringen, und lassen die Tore bewachen; seine Jünger lassen ihn bei Nacht in einem Korb durch die Mauer hinunter.",
+   "reason_de": "Ausgang und Erkennungsmoment (Kriterien 3 und 4).",
+   "keywords": [
+    "ihn umzubringen",
+    "bewachten sogar die Tore",
+    "in einem Korb durch die Mauer"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wie viel Zeit vergeht, sagt der Text nur mit «viele Tage» ([[ACT.9.23]]) – nicht ergänzt",
+  "Der Bericht des Paulus über seine Flucht aus Damaskus in [[2CO.11.32-2CO.11.33]] – nicht angeglichen"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-JUENGER"
+ ],
+ "places": [
+  "FIG-ORT-SYNAGOGE"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.9.20-ACT.9.25",
+   "fingerprint": "cfb115b6400768fc"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Verkündigung, Staunen, Beweis, Anschlag und Flucht sind vollständig; «die Juden» steht nur, wo der Vers es sagt ([[ACT.9.22]]–[[ACT.9.23]]).",
+  "changes_de": [
+   "Kernaussage für Leser (beide Sprachen): Saulus und Damaskus sind genannt; «in einem Korb aus Damaskus» war missverständlich.",
+   "Zusammenfassung (beide Sprachen): klar gesagt, dass «dieser» Jesus ist; ein «doch» entfernt, das nicht im Text steht ([[ACT.9.24]])."
+  ]
+ }
+}

@@ -59,8 +59,9 @@ welche Form gilt.
    Wortinnern nach Hochdeutsch (`Sunne`, `Himmel`, `alli`), nie am Wortanfang.
 10. **Partizip:** kein `gg-` oder `gch-` für die Vorsilbe ge-: `gange`, `gää`, `gässe`, `kauft`, `bracht`, `treit`
     (nicht «ggange», «ggää», «ggässe», «gchauft», «praacht»). Verben, die in der Mundart mit ch anfangen, behalten es
-    nach g-: `gchrüüziget`, `umgchehrt`, `gchochet`, `aagchündet`; einzige Ausnahme ist `kauft`/`verkauft`
-    (Merkblatt-Beispiel, allgemein üblich).
+    nach g-: `gchrüüziget`, `umgchehrt`, `gchochet`, `aagchündet`; einzige Ausnahme ist `kauft`
+    (Merkblatt-Beispiel, allgemein üblich). `verchauft` behält sein ch wie `verchaufe`, weil keine Vorsilbe ge-
+    dazukommt (so der ganze Bestand; festgehalten 2026-12-27, muttersprachlich nicht geprüft).
 11. **Wortgrenzen und Apostroph:** Wörter getrennt schreiben, auch Einbuchstabenwörter: `s Wort`, `d Frau`, `i de
     Wält`, `hät s gseh`, `z Jerusalem`. Kein Apostroph (`s Huus`, nicht «'s Huus»). Zusammen nur, was nicht mehr zu
     trennen ist: `gömmer`, `wämmer`, `hämmer`, `simmer`; sonst getrennt: `sind s`, `soll s`, `isch s` (nicht «sinds»).
@@ -121,6 +122,8 @@ Ordnungszahl `erscht`, `zweit`, `dritt`. Nach Zahl Einzahl bei Massen: `zwei Gla
   `laa` (laat, lönd, glaa), `säge` (seit, säged, gseit), `gseh` (gseht, gsehnd, gseh), `wärde` (wird, wärded, worde),
   `chöne` (cha, chönd), `wele` (wott, wänd), `müese` (mues, müend), `söle` (söll, söled), `dörfe` (darf, dörfed),
   `wüsse` (weiss, wüssed, gwüsst).
+- `trete`, `uftrete`, `füretrete`: Grundform und Gegenwart mit `e` (`si treted uuf`, `si lönd Züüge la uftrete`), nur das
+  Mittelwort mit `ä` (`er isch ufträtte`). Nach `la` und `z` steht die Grundform.
 - **Zukunft** meist im Präsens mit Zeitangabe (`er chunnt bald`, `dänn gsehnd er`); `wärde` + Infinitiv nur für
   Vermutung oder wo der Urtext das Künftige betont und es sonst unklar bliebe.
 - **Passiv** sparsam; die Mundart zieht das Aktiv vor (`me hät en …`). Beim göttlichen Passiv des Urtexts (Gott als
@@ -137,7 +140,7 @@ Eigenname ist (z. B. Buchtitel); im Bibeltext nicht.
 
 **Weitere Festlegungen (Neuübersetzung 2026-11-21, aus allen Büchern zusammengeführt):**
 - Fürwörter: `öi`, `öie`, `öii` (nicht «eu», «eui»); Dativ der Besitzwörter `minere`, `irere`, `öiere`, `öiem`;
-  Mehrzahl `ire`, `öise` (nicht «irne», «öisne»); Fragewort und verallgemeinerndes `wär`; `me` für «man», `mer` nur für
+  Mehrzahl `ire`, `öise` (nicht «irne», «öisne»); bei `öie` Dativ Mehrzahl `öine` (`vo öine Füess`; so im ganzen Bibeltext, festgehalten am 2026-12-27, muttersprachlich nicht geprüft); Fragewort und verallgemeinerndes `wär`; `me` für «man», `mer` nur für
   «wir»/«mir»; `niemer`, Dativ `niemerem`; `alli` (nicht «ali»).
 - Zahlen: `zwei` für alle Geschlechter (nicht «zwee», «zwo»), `drü`, `drümal`, `drühundert`, `föif`, `zäh`, `vierzäh`,
   `füfzäh`, `zähtuusig`; Zahlen im Dativ unverändert (`zwei vo ine`).

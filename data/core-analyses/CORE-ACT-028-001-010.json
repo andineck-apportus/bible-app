@@ -1,0 +1,173 @@
+{
+ "id": "CORE-ACT-028-001-010",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.28.1-ACT.28.10",
+ "target": "TU-ACT-028-001-010",
+ "core_de": "Auf Malta erweisen die Einheimischen den Geretteten eine ungewöhnliche Menschenfreundlichkeit; eine Viper schadet Paulus nicht, und er betet, legt dem Vater des Publius die Hände auf und heilt ihn; danach werden auch andere Kranke geheilt.",
+ "gist_de": "Auf Malta werden die Geretteten freundlich aufgenommen; Paulus bleibt nach dem Biss einer Viper unversehrt, und Kranke werden geheilt.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Aufnahme – Viper – Heilungen – Abschied",
+    "range": "ACT.28.1-ACT.28.10",
+    "elements": [
+     {
+      "label": "Die Geretteten erfahren, dass die Insel Malta heisst; die Einheimischen zünden ein Feuer an und holen alle heran",
+      "ref": "ACT.28.1-ACT.28.2",
+      "role": "Aufnahme"
+     },
+     {
+      "label": "Die Viper und die Meinung der Einheimischen",
+      "ref": "ACT.28.3-ACT.28.6",
+      "role": "Viper",
+      "child": "s2"
+     },
+     {
+      "label": "Publius bewirtet sie drei Tage lang; Paulus betet, legt dem kranken Vater die Hände auf und heilt ihn",
+      "ref": "ACT.28.7-ACT.28.8",
+      "role": "Heilung"
+     },
+     {
+      "label": "Auch die Übrigen mit Krankheiten kommen und werden geheilt",
+      "ref": "ACT.28.9",
+      "role": "weitere Heilungen"
+     },
+     {
+      "label": "Sie erweisen ihnen viele Ehren und geben ihnen mit, was sie brauchen",
+      "ref": "ACT.28.10",
+      "role": "Abschied"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Erzähler, der sich mit «wir» zu den Reisenden zählt",
+       "ref": "ACT.28.1-ACT.28.10"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "LUK.4.38-LUK.4.40",
+       "kind": "Parallele",
+       "note": "zuerst eine Kranke mit Fieber, dann weitere Kranke"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Mörder ↔ Gott",
+    "range": "ACT.28.3-ACT.28.6",
+    "elements": [
+     {
+      "label": "Die Viper beisst sich an der Hand fest → «ganz gewiss ein Mörder»",
+      "ref": "ACT.28.3-ACT.28.4",
+      "role": "erste Meinung"
+     },
+     {
+      "label": "Er schüttelt sie ab, und es geschieht ihm nichts → «er sei ein Gott»",
+      "ref": "ACT.28.5-ACT.28.6",
+      "role": "geänderte Meinung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die Einheimischen",
+       "to": "zueinander",
+       "ref": "ACT.28.4"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ACT.28.6",
+       "note": "Der Text gibt die Meinung der Einheimischen wieder und bewertet sie nicht; in [[ACT.14.11]]–[[ACT.14.15]] wehrt sich Paulus dagegen, für einen Gott gehalten zu werden."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.28.1-ACT.28.2",
+   "text_de": "Die Einheimischen von Malta erweisen den Geretteten eine ungewöhnliche Menschenfreundlichkeit und zünden ein Feuer an.",
+   "reason_de": "Aufnahme nach dem Schiffbruch (Kriterien 1 und 4).",
+   "keywords": [
+    "eine ungewöhnliche Menschenfreundlichkeit"
+   ]
+  },
+  {
+   "reference": "ACT.28.3-ACT.28.6",
+   "text_de": "Eine Viper beisst sich an der Hand des Paulus fest; die Einheimischen halten ihn erst für einen Mörder, dann, als ihm nichts geschieht, für einen Gott.",
+   "reason_de": "Szene mit Umschlag der Meinung (Kriterien 1, 3 und 4).",
+   "keywords": [
+    "kam wegen der Hitze eine Viper heraus",
+    "ganz gewiss ein Mörder",
+    "er sei ein Gott"
+   ]
+  },
+  {
+   "reference": "ACT.28.7-ACT.28.9",
+   "text_de": "Publius nimmt sie auf; Paulus betet, legt dessen Vater die Hände auf und heilt ihn, und auch andere Kranke werden geheilt.",
+   "reason_de": "Heilungen auf der Insel (Kriterium 1).",
+   "keywords": [
+    "und betete",
+    "heilte ihn",
+    "wurden geheilt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass die Leute von Malta sie mit vielen Ehren und mit dem Nötigen ziehen lassen ([[ACT.28.10]]) – Abschluss, in Struktur und Zusammenfassung",
+  "Ob mit «der Gerechtigkeit» ([[ACT.28.4]]) eine Göttin gemeint ist, sagt der Text nicht – nicht gedeutet"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-REISENDE",
+  "FIG-ROLLE-KRANKER",
+  "FIG-GRUPPE-KRANKE"
+ ],
+ "places": [
+  "FIG-ORT-UFER"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.28.1-ACT.28.10",
+   "fingerprint": "600043b54f4303a3"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Aufnahme, Viper mit doppeltem Urteil der Einheimischen, Heilungen und Abschied sind vollständig; ob eine Göttin gemeint ist, bleibt offen.",
+  "changes_de": [
+   "Kernaussage: «durch Gebet und Handauflegung heilt er» → was Paulus der Reihe nach tut ([[ACT.28.8]]).",
+   "Struktur: Wir-Form bei den Sprechern ergänzt.",
+   "Zusammenfassung (beide Sprachen): «Die Geretteten» → «Paulus und die anderen Geretteten», für sich verständlich."
+  ]
+ }
+}

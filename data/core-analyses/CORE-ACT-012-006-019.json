@@ -1,0 +1,246 @@
+{
+ "id": "CORE-ACT-012-006-019",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.12.6-ACT.12.19",
+ "target": "TU-ACT-012-006-019",
+ "core_de": "In der Nacht, bevor Herodes ihn vorführen lassen will, führt ein Engel des Herrn den gefesselten Petrus aus dem bewachten Gefängnis; im Haus der Maria glaubt man der Magd Rhode zuerst nicht, bis man Petrus sieht und er erzählt, wie der Herr ihn herausgeführt hat; Herodes lässt ihn vergeblich suchen.",
+ "gist_de": "Ein Engel des Herrn führt Petrus in der Nacht aus dem bewachten Gefängnis; Petrus erzählt den Versammelten, wie der Herr ihn herausgeführt hat.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Gefängnis – Befreiung – Erkenntnis – Haus der Maria – Weggang – Suche",
+    "range": "ACT.12.6-ACT.12.19",
+    "elements": [
+     {
+      "label": "In der Nacht, bevor Herodes ihn vorführen lassen will, schläft Petrus zwischen zwei Soldaten, mit zwei Ketten gefesselt; Wachen vor der Tür",
+      "ref": "ACT.12.6",
+      "role": "Gefängnis"
+     },
+     {
+      "label": "Ein Engel des Herrn tritt hinzu, Licht leuchtet, er weckt Petrus, die Ketten fallen; Petrus zieht sich an, folgt ihm und meint, eine Vision zu sehen",
+      "ref": "ACT.12.7-ACT.12.9",
+      "role": "Befreiung"
+     },
+     {
+      "label": "Der Weg aus dem Gefängnis",
+      "ref": "ACT.12.10",
+      "role": "Weg",
+      "child": "s2"
+     },
+     {
+      "label": "Petrus kommt zu sich: Jetzt weiss ich wirklich, dass der Herr mich befreit hat aus der Hand des Herodes und von allem, was das Volk der Juden erwartete",
+      "ref": "ACT.12.11",
+      "role": "Erkenntnis"
+     },
+     {
+      "label": "Vor dem Tor des Hauses der Maria, wo viele beten",
+      "ref": "ACT.12.12-ACT.12.16",
+      "role": "Haus der Maria",
+      "child": "s3"
+     },
+     {
+      "label": "Petrus erzählt, wie der Herr ihn herausgeführt hat, lässt es Jakobus und den Brüdern und Schwestern berichten und zieht an einen anderen Ort",
+      "ref": "ACT.12.17",
+      "role": "Weggang"
+     },
+     {
+      "label": "Aufregung unter den Soldaten; Herodes lässt ihn suchen, findet ihn nicht, verhört die Wachen, lässt sie abführen und geht nach Cäsarea hinab",
+      "ref": "ACT.12.18-ACT.12.19",
+      "role": "Suche"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ROLLE-ENGEL",
+       "to": "Petrus",
+       "ref": "ACT.12.7-ACT.12.8"
+      },
+      {
+       "who": "FIG-PETRUS",
+       "to": "sich selbst",
+       "ref": "ACT.12.11"
+      },
+      {
+       "who": "FIG-PETRUS",
+       "to": "die Versammelten",
+       "ref": "ACT.12.17"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "beten",
+       "refs": [
+        "ACT.12.5",
+        "ACT.12.12"
+       ],
+       "role": "verklammernd mit dem Abschnitt davor"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "ACT.5.19",
+       "kind": "Parallele",
+       "note": "Auch dort führt ein Engel des Herrn in der Nacht aus dem Gefängnis."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ACT.12.17",
+       "note": "Welcher Jakobus gemeint ist, erklärt der Text nicht; es ist nicht der Bruder des Johannes ([[ACT.12.2]]), wohl aber der, der in [[ACT.15.13]] in Jerusalem hervortritt."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "route",
+    "subtype": "aus dem Gefängnis in die Stadt",
+    "range": "ACT.12.10",
+    "elements": [
+     {
+      "label": "an der ersten Wache vorbei",
+      "ref": "ACT.12.10",
+      "role": "1"
+     },
+     {
+      "label": "an der zweiten Wache vorbei",
+      "ref": "ACT.12.10",
+      "role": "2"
+     },
+     {
+      "label": "durch das eiserne Tor zur Stadt, das sich von selbst öffnet",
+      "ref": "ACT.12.10",
+      "role": "3"
+     },
+     {
+      "label": "eine Gasse weit; dann verlässt ihn der Engel",
+      "ref": "ACT.12.10",
+      "role": "4"
+     }
+    ],
+    "visual": "model",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "dialogue",
+    "subtype": "Rhode ↔ die Versammelten",
+    "range": "ACT.12.13-ACT.12.16",
+    "elements": [
+     {
+      "label": "Rhode erkennt die Stimme des Petrus, öffnet vor Freude nicht und meldet, er stehe vor dem Tor",
+      "ref": "ACT.12.13-ACT.12.14",
+      "role": "Rhode"
+     },
+     {
+      "label": "«Du bist von Sinnen!»",
+      "ref": "ACT.12.15",
+      "role": "die Versammelten"
+     },
+     {
+      "label": "Sie beteuert, es sei so",
+      "ref": "ACT.12.15",
+      "role": "Rhode"
+     },
+     {
+      "label": "«Es ist sein Engel.»",
+      "ref": "ACT.12.15",
+      "role": "die Versammelten"
+     },
+     {
+      "label": "Petrus klopft weiter; sie öffnen, sehen ihn und sind ausser sich",
+      "ref": "ACT.12.16",
+      "role": "Ausgang"
+     }
+    ],
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.12.6-ACT.12.11",
+   "text_de": "Petrus schläft gefesselt zwischen zwei Soldaten; ein Engel des Herrn weckt ihn, die Ketten fallen ab, und er führt ihn an den Wachen vorbei durch das eiserne Tor, das sich von selbst öffnet. Da weiss Petrus wirklich, dass der Herr ihn aus der Hand des Herodes befreit hat.",
+   "reason_de": "Wendepunkt; was geschehen ist, deutet Petrus selbst in wörtlicher Rede (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "mit zwei Ketten gefesselt",
+    "ein Engel des Herrn",
+    "die Ketten fielen ihm von den Händen",
+    "dieses öffnete sich ihnen von selbst",
+    "aus der Hand des Herodes befreit"
+   ]
+  },
+  {
+   "reference": "ACT.12.12-ACT.12.17",
+   "text_de": "Im Haus der Maria sind viele versammelt und beten; die Magd Rhode öffnet vor Freude nicht, und man glaubt ihr nicht. Als sie Petrus sehen, sind sie ausser sich, und er erzählt, wie der Herr ihn herausgeführt hat.",
+   "reason_de": "Die Betenden erfahren die Befreiung; nimmt [[ACT.12.5]] auf (Kriterien 2 und 3).",
+   "keywords": [
+    "wo viele versammelt waren und beteten",
+    "öffnete sie vor Freude das Tor nicht",
+    "wie der Herr ihn aus dem Gefängnis herausgeführt hatte"
+   ]
+  },
+  {
+   "reference": "ACT.12.18-ACT.12.19",
+   "text_de": "Am Morgen herrscht Aufregung unter den Soldaten; Herodes lässt Petrus suchen, findet ihn nicht und lässt die Wachen abführen.",
+   "reason_de": "Ausgang auf der Seite des Herodes (Kriterium 3).",
+   "keywords": [
+    "keine geringe Aufregung",
+    "als er ihn nicht fand"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der Schlag an die Seite und die einzelnen Anweisungen beim Anziehen ([[ACT.12.7]]–[[ACT.12.8]]) – stehen in der Struktur, in der Zusammenfassung verkürzt",
+  "Wohin Petrus zieht ([[ACT.12.17]]), sagt der Text nicht – nicht ergänzt",
+  "Ob «abführen» in [[ACT.12.19]] die Hinrichtung meint – gehört zum Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-PETRUS",
+  "FIG-ROLLE-ENGEL",
+  "FIG-GRUPPE-SOLDATEN",
+  "FIG-ROLLE-MAGD",
+  "FIG-GRUPPE-GEMEINDE"
+ ],
+ "places": [
+  "FIG-ORT-GEFAENGNIS",
+  "FIG-ORT-HAUS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.12.6-ACT.12.19",
+   "fingerprint": "f3413bda3e6c1f52"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Befreiung, Erkenntnis, Haus der Maria und Suche sind vollständig und in der richtigen Reihenfolge; Sprecher stimmen. An der Kernanalyse nichts geändert.",
+  "changes_de": [
+   "Zusammenfassung (beide Sprachen): ergänzt, dass Petrus zum Haus der Maria geht und klopft und dass Rhode ihn meldet ([[ACT.12.12]]–[[ACT.12.14]]), weil die Antwort der anderen sonst keinen Anlass hat.",
+   "Zusammenfassung (Züritüütsch): «gaat em nache und use» → «gaat em nache use», flüssiger."
+  ]
+ }
+}

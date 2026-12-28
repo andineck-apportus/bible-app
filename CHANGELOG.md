@@ -2,12 +2,20 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
-## v1.27 — 2026-12-28 — 1. und 2. Petrus, Judas und Offenbarung übersetzt
+## v1.28 — 2026-12-28 — 1. und 2. Petrus, Judas und Offenbarung übersetzt
 
-- **1. Petrus, 2. Petrus, Judas und die Offenbarung ganz aus dem Griechischen übersetzt**, in Hochdeutsch und Züritüütsch: 595 Verse in 93 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Damit sind achtzehn ganze Bücher in der App lesbar.
+- **1. Petrus, 2. Petrus, Judas und die Offenbarung ganz aus dem Griechischen übersetzt**, in Hochdeutsch und Züritüütsch: 595 Verse in 93 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Damit sind neunzehn ganze Bücher in der App lesbar.
 - **Lesarten beim Vers:** An 215 Stellen steht, was sich mit einer anderen Lesart ändert, woher der Unterschied kommen kann und welche frühen Handschriften wie lesen, z. B. die Zahl 666 oder 616 (Offb 13,18 in 𝔓115 und 04). Die Handschriften sind mit Methode 1.3 zugeordnet; die Hinweise nennen ergänzten Wortlaut als ergänzt.
 - **Zusammenfassungen darüber geprüft:** «Hebräer bis Judas» nennt jetzt auch die Hoffnung im Leiden, «Offenbarung» die sieben Gemeinden, das Lamm und Gottes Wohnen bei den Menschen; dort und bei der ganzen Bibel steht «ein neuer Himmel und eine neue Erde» statt «eine erneuerte Schöpfung», wie im Text (Offb 21,1). Die früheren Fassungen bleiben erhalten.
 - Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Büchern fehlen noch.
+
+## v1.27 — 2026-12-28 — Apostelgeschichte übersetzt
+
+- **Apostelgeschichte ganz aus dem Griechischen übersetzt**, in Hochdeutsch und Züritüütsch: 1003 Verse in 113 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Das Buch steht neu in der App, noch ohne Hintergrund, Deutungen und Weiterdenken.
+- **Andere Lesarten:** 286 stehen beim Vers, mit Angaben dazu, was in den Abschriften der frühen Handschriften steht. Die vier Verse, die den ältesten Handschriften fehlen (Apg 8,37; 15,34; 24,7; 28,29), zeigt die App wie im übrigen Neuen Testament als Hinweis, in eigener Übersetzung.
+- **Zusammenfassungen von Reden und Reiseberichten** ([VERDICHTUNG.md](docs/VERDICHTUNG.md), Regeln 11–15): Vorwürfe und Urteile bleiben als Rede erkennbar, Berichte in der Wir-Form heissen überall gleich, die Handelnden stehen am Anfang mit Namen, und nichts wird verallgemeinert. Die Zusammenfassung der Buchgruppe Apostelgeschichte ist am Text geprüft und ergänzt.
+- **Werkzeuge und Mundart:** Die Kernaussage für Leser hat höchstens 45 Wörter (geprüft). Das Arbeitsblatt kennzeichnet Handschriften, deren Wortlaut nur ergänzt ist. Festgelegt sind «trete / träte», «verchauft» und «öine» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md)).
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft.
 
 ## v1.26 — 2026-12-28 — 4. Mose übersetzt
 
