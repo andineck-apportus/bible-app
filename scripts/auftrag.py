@@ -65,8 +65,8 @@ BESONDERES = {
     "DEU": ["Gesetze und Berichte aus 2., 3. und 4. Mose kehren wieder (Zehn Gebote [[DEU.5.6]]–[[DEU.5.21]] und [[EXO.20.2]]–[[EXO.20.17]], Tierliste in 14 und 3. Mose 11, Kundschafter, Bileam, Festkalender): "
             "gleicher Wortlaut, wo der Urtext dasselbe sagt; Unterschiede des Urtexts sichtbar lassen. Ist 2. Mose noch nicht auf main, den Zweig uebersetzung/EXO.1-EXO.40 lesen.",
             "Zitate im Neuen Testament (z. B. [[DEU.6.4]]–[[DEU.6.5]] in [[MRK.12.29]], [[DEU.6.13]], [[DEU.6.16]] und [[DEU.8.3]] in Mt 4, [[DEU.30.12]]–[[DEU.30.14]] in Röm 10) nachschlagen."],
-    "JOS": ["[[JOS.21.36]]–[[JOS.21.37]] nach docs/VERSBESTAND.md in ⟦ ⟧; die Hinweistexte der App sprechen bisher vom griechischen Text und brauchen eine Fassung für das Alte Testament."],
-    "NEH": ["[[NEH.7.68]] steht als «[–]» (docs/VERSBESTAND.md); die Hinweistexte der App brauchen eine Fassung für das Alte Testament. Hebräische Zählung beachten."],
+    "JOS": ["[[JOS.21.36]]–[[JOS.21.37]] nach docs/VERSBESTAND.md in ⟦ ⟧; die App beschriftet sie mit «Fehlt in fast allen hebräischen Handschriften»."],
+    "NEH": ["[[NEH.7.68]] steht als «[–]» (docs/VERSBESTAND.md): in scripts/versbestand.py unter AT als \"luecke\" eintragen; der Hinweistext der App dazu (fehltHtml in app/lesefluss/seite.js) spricht bisher nur vom griechischen Text und braucht eine Fassung für das Alte Testament. Hebräische Zählung beachten."],
     "GEN": ["1. Mose 1–27 ist fertig: Grundentscheide, Formeln und Namensformen in buch.json gelten auch für 28–50. Das Leitwort «Das ist die Geschichte von» (Kernanalyse zu Kapitel 25) mit den Stellen in 36 und 37 ergänzen.",
             "Zitate aus Genesis im Neuen Testament (z. B. [[GEN.1.27]] in [[MRK.10.6]], [[GEN.2.24]] in [[MRK.10.7]]) nachschlagen: gleicher Wortlaut, wo der Urtext dasselbe sagt."],
 }

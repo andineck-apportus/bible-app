@@ -120,7 +120,7 @@ def urtext(code, kap):
 def verse_zuordnen(code, kap, lang, d, fehler):
     B, (tid, toks, frei) = buch(code), urtext(code, kap)
     texte, zuordnung = {}, []
-    auf = {r for r, f in (versbestand.bestand(code) if not B["at"] else {}).items() if f == "aufgenommen"}
+    auf = {r for r, f in versbestand.bestand(code).items() if f == "aufgenommen"}
     soll = {r.split(".")[2] for r in toks} | {r.split(".")[2] for r in auf if r.split(".")[1] == str(kap)}
     for v in sorted(soll ^ set(d["verse"]), key=int):
         fehler.append(f"{code}.{kap}.{v}: {'Vers fehlt' if v in soll else 'Vers steht nicht im Grundtext (docs/VERSBESTAND.md)'}")
@@ -401,8 +401,7 @@ def main(args):
             je[lang] = verse_zuordnen(code, kap, lang, d, fehler)
             je["entscheide"][lang] = entscheide(code, kap, lang, d, je[lang][1], fehler)
             je["lesarten"][lang] = andere_lesarten(code, kap, lang, d, je[lang][1], fehler)
-            if not B["at"]:
-                fehler += [f"{x} ({lang})" for x in versbestand.pruefe(code, je[lang][1])]
+            fehler += [f"{x} ({lang})" for x in versbestand.pruefe(code, je[lang][1])]
         if "gsw" in daten:
             mundart(code, kap, k, daten["gsw"], je["gsw"][1], fehler)
         fertig.append((kap, k, je))
