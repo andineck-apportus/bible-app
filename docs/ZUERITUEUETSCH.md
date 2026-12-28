@@ -105,6 +105,8 @@ Maa`), nach unbestimmtem stark (`en guete Maa`, `e gueti Frau`, `es chliises Chi
 - **Bezugssatz nur, wenn klar ist, wer handelt** (2026-12-28, aus 2. Thessalonicher): `wo` zeigt keinen Fall an. Kann der Satz
   auf zwei Arten verstanden werden («de Gsetzlos, wo de Herr Jesus töte wird»: Wer tötet wen?), steht ein Hauptsatz:
   `de Herr Jesus wird en töte`.
+- **Wer fragt, steht vor der Frage** (2026-12-28, aus Hebräer): `De Verfasser fröget: Zu welem vo de Ängel hät Gott je
+  gseit …?`, nicht mitten in der Frage («Zu welem, fröget de Verfasser, hät Gott …?»).
 - Unbestimmt: `öpper` (jemand), `öppis` (etwas), `niemer` (niemand), `nüüt` (nichts), `mänge`, `jede`, `alli`,
   `es paar`, `me` (man), `kei`, `keini` (kein).
 
