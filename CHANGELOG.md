@@ -2,14 +2,24 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
-## v1.45 — 2026-12-29 — 2. Könige übersetzt
+## v1.46 — 2026-12-29 — 2. Könige übersetzt
 
-- **2. Könige ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 719 Verse in 99 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das neununddreissigste ganze Buch in der App.
+- **2. Könige ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 719 Verse in 99 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das vierzigste ganze Buch in der App.
 - **Wiederkehrende Sätze überall gleich:** Die Rahmensätze zu den Königen (Antritt, Dauer, Urteil, Verweis auf ein anderes Buch, Tod, Nachfolger) haben im ganzen Buch denselben Wortlaut, wo der Urtext dasselbe sagt; Namen, Ämter und Tempelteile sind mit 1. Könige abgesprochen.
 - **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 52 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, 57 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten. Beispiele: der längere Text der Septuaginta zum Grab des Mannes Gottes ([[2KI.23.16]]), «Edom» oder «Aram» ([[2KI.3.26]]).
 - **Offenes bleibt offen:** Wo sich die Jahreszahlen der Könige nicht miteinander verrechnen lassen, stehen sie, wie der Text sie nennt; ob Pul und Tiglat-Pileser derselbe König sind, sagt 2. Könige nicht.
-- **Menschen, Gruppen, Wesen und Orte:** 86 neue Einträge (50 Menschen, 23 Gruppen, 2 Wesen, 11 Orte), mit den Kernanalysen verknüpft, zum Beispiel Naaman und die junge Israelitin, Gehasi, Hasaël, Jehu, Atalja, Joscheba, Sanherib, die Prophetin Hulda, der Pharao Necho, Zidkija und Gedalja; dazu Ergänzungen bei bestehenden wie dem Engel JHWHs, den Aramäern und Mizpa.
+- **Menschen, Gruppen, Wesen und Orte:** 85 neue Einträge (50 Menschen, 23 Gruppen, 2 Wesen, 10 Orte), mit den Kernanalysen verknüpft, zum Beispiel Naaman und die junge Israelitin, Gehasi, Hasaël, Jehu, Atalja, Joscheba, Sanherib, die Prophetin Hulda, der Pharao Necho, Zidkija und Gedalja; dazu Ergänzungen bei bestehenden wie dem Engel JHWHs, den Aramäern, Mizpa und Bet-Schemesch.
 - **Zusammenfassung des Buchs** am übersetzten Text neu geschrieben.
+- **Stammbaum:** Wer in der Zeit der zwei Reiche lebt und keine Familie auf der Bahn hat, steht jetzt nach einer Regel beim König von Juda, zu dessen Zeit die Königsbücher zuerst von ihm erzählen; vorher war das eine Liste von Hand.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesem Buch fehlen noch.
+
+## v1.45 — 2026-12-29 — 1. Samuel übersetzt
+
+- **1. Samuel ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 810 Verse in 108 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das neununddreissigste ganze Buch in der App.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 103 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, zum Beispiel, was Saul beim Los sagt ([[1SA.14.41]]) und ob er schweigt oder ob ein Monat vergeht ([[1SA.10.27]]); 23 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten. In [[1SA.13.1]] fehlt im hebräischen Text eine Zahl; der Lesetext lässt die Lücke offen.
+- **Gleicher Wortlaut, wo der Urtext dasselbe sagt:** Samuels Rückblick auf die Zeit der Richter (Kapitel 12) und die Auswahl durch das Los (Kapitel 10) sind mit Josua und Richter abgeglichen. Namen, Titel und Leitwörter sind mit 2. Samuel und den Büchern der Könige abgesprochen.
+- **Menschen, Gruppen und Orte:** 69 neue Einträge (30 Menschen, 15 Gruppen, 24 Orte), mit den Kernanalysen verknüpft, zum Beispiel Hanna, Jonatan, Abigajil, Doëg und die Frau in En-Dor. Weitere Einträge sind um 1. Samuel ergänzt: fünf aus 2. Samuel (Abner, Abischai, Abjatar, Gad, Palti) und zehn ältere, darunter die Philister, Amalek, Schilo und Gibea. Im Stammbaum steht Sauls Familie neu mit Frau, Onkel und den Söhnen aus [[1SA.14.49]] und [[1SA.31.2]].
+- **Zusammenfassungen:** Regel 28 und Ergänzungen zu den Regeln 11, 20, 25 und 27 in [docs/VERDICHTUNG.md](docs/VERDICHTUNG.md): offen lassen, wer gemeint ist oder wer tötet, wenn der Text es offen lässt; Gezähltes heisst wie im Text.
 - Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesem Buch fehlen noch.
 
 ## v1.44 — 2026-12-29 — 2. Samuel übersetzt

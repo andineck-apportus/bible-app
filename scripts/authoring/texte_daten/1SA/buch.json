@@ -1,0 +1,966 @@
+{
+ "datum": "2026-12-28",
+ "grundsaetze_de": [
+  "Der Gottesname steht als JHWH, wie er im hebräischen Text steht. יהוה צְבָאוֹת ist «JHWH der Heerscharen»; der Titel kommt in der Bibel hier zum ersten Mal vor ([[1SA.1.3]]).",
+  "מָשִׁיחַ ist «der Gesalbte», מָשַׁח «salben». Mit dem «Gesalbten JHWHs» ist in diesem Buch der König gemeint, meistens Saul.",
+  "מֶלֶךְ ist «König», נָגִיד «Fürst»: Wo JHWH Saul oder David bestimmt, steht oft das zweite Wort. Die «Fürsten» der Philister heissen im Hebräischen anders (סְרָנִים).",
+  "רוּחַ יהוה ist «der Geist JHWHs». Ab [[1SA.16.14]] nennt der Text auch einen «bösen Geist» von JHWH; das steht so da, wie der Text es sagt.",
+  "נָחַם ist mit «reuen» wiedergegeben. Kapitel 15 sagt, dass es JHWH reut ([[1SA.15.11]], [[1SA.15.35]]), und zugleich, dass ihn nichts reut ([[1SA.15.29]]). Die Spannung bleibt stehen.",
+  "חֵרֶם und הֶחֱרִים (Kapitel 15) sind mit «Bann» und «dem Bann weihen» wiedergegeben wie in 5. Mose und Josua. Es heisst hier, dass Menschen und Tiere getötet werden. Der Text ist nicht abgeschwächt.",
+  "Der hebräische Text von 1. Samuel ist an vielen Stellen schwierig oder lückenhaft, etwa bei Sauls Alter in [[1SA.13.1]]. Der Lesetext folgt ihm; wo alte Übersetzungen oder die Texte vom Toten Meer etwas anderes haben, steht das beim Vers.",
+  "Manches wird zweimal oder verschieden erzählt, zum Beispiel wie Saul König wird (Kapitel 9–11), wie David zu Saul kommt (Kapitel 16–17) oder wie David Saul verschont (Kapitel 24 und 26). Der Text ist nicht ausgeglichen; gleiche Sätze sind gleich übersetzt."
+ ],
+ "grundsaetze_gsw": [
+  "De Gottesname staat als JHWH, so wien er im hebräische Text staat. יהוה צְבָאוֹת isch «JHWH vo de Heerschare»; de Titel chunnt i de Bible da zum erschte Mal vor ([[1SA.1.3]]).",
+  "מָשִׁיחַ isch «de Gsalbt», מָשַׁח «salbe». Mit em «Gsalbte vo JHWH» isch i däm Buech de Chönig gmeint, meischtens de Saul.",
+  "מֶלֶךְ isch «Chönig», נָגִיד «Fürscht»: Wo JHWH de Saul oder de David bestimmt, staat vilmal s zweit Wort. D «Fürschte» vo de Philister heissed im Hebräische anders (סְרָנִים).",
+  "רוּחַ יהוה isch «de Geischt vo JHWH». Ab [[1SA.16.14]] nännt de Text au en «böse Geischt» vo JHWH; das staat eso da, wie s de Text seit.",
+  "נָחַם isch mit «röie» übersetzt. S Kapitel 15 seit, dass es JHWH röit ([[1SA.15.11]], [[1SA.15.35]]), und gliichziitig, dass en nüüt röit ([[1SA.15.29]]). D Spannig bliibt staa.",
+  "חֵרֶם und הֶחֱרִים (Kapitel 15) sind mit «Bann» und «em Bann weihe» übersetzt wie im 5. Mose und im Josua. Es heisst da, dass Mänsche und Tier umbracht wärded. De Text isch nöd abgschwächt.",
+  "De hebräisch Text vom 1. Samuel isch a vilne Stelle schwirig oder lückehaft, zum Biispil bim Alter vom Saul i [[1SA.13.1]]. De Läsetext folget ihm; wo alti Übersetzige oder d Text vom Tote Meer öppis anders händ, staat das bim Vers.",
+  "Mängs wird zweimal oder verschide verzellt, zum Biispil wie de Saul Chönig wird (Kapitel 9–11), wie de David zum Saul chunnt (Kapitel 16–17) oder wie de David de Saul verschont (Kapitel 24 und 26). De Text isch nöd usgliche; gliichi Sätz sind gliich übersetzt."
+ ],
+ "arbeitsregeln_de": [
+  "Nur für Bearbeiter, erscheint nicht in der App.",
+  "Zahlen als Wörter: «hundertzwanzig»; Mundart: zwänzg, driissg, vierzg, füfzg, sächzg, sibezg, achzg, nüünzg, «föif», «füfzäh».",
+  "Infinitivus absolutus (מוֹת תָּמוּת, אָבֹד תֹּאבֵדוּן) mit einem verstärkenden Wort («ganz gewiss», «unbedingt», «wirklich»; Mundart «ganz sicher», «unbedingt», «würkli»); bei Todesrecht מוֹת יוּמָת «muss mit dem Tod bestraft werden», blosses וּמֵת «soll sterben».",
+  "Feld heb der Entscheide: nur zusammenhängende Wörter des Verses in seiner Schreibung mit Vor- und Nachsilben, ohne «…».",
+  "Alte Zeugen in Entscheiden nur mit dem Wortlaut nennen, den scripts/zeugen.py für genau diesen Vers zeigt. Die koptischen Übersetzungen des Alten Testaments sind aus dem Griechischen gemacht und zählen mit der Septuaginta zusammen als ein Zeuge.",
+  "Gleicher Entscheid zum selben Wort nur beim ersten Vorkommen je Kapitel. Aussagen über Geschichte, Natur, Recht der Umwelt und Bräuche nur, wenn eine Quelle im Projekt sie trägt; sonst weglassen oder als unsicher bezeichnen.",
+  "Mundart, Schreibung: massgeblich ist docs/ZUERITUEUETSCH.md in der Fassung vom 28.12.2026 («deet», «nur», «morn», «susch», «bin ich», «ine choo» getrennt, «vomene», «i ere»). «will» gibt es nicht: «wott» oder «wil». Befehl von sii: «Bis …!» / «Sind …!».",
+  "Mundart, «dass du sie in Besitz nimmst»: «zum s in Bsitz näh» (zum + Grundform ohne z); «um dort zu wohnen»: «zum deet wohne».",
+  "Verdichtung: grosse Zahlen und Mengen ab 13 als Ziffern, Zeitspannen und Alter als Wörter (vierzig Jahre), wie in 4. Mose.",
+  "Mundart, Richtungswörter mit Verb zusammen («übereziehnd», «anefüere», «usegfüert»), auch mit «z» dazwischen («usezfüere», «ufezzieh», «usezhole», «aazbätte», «uszlifere»); getrennt nur bei «ine» («ine chömed», «ine z choo»). «Wohin» heisst «wohii», nicht «wo ane».",
+  "Mundart, Ortsangaben: «z» nur vor Ortschaften und Lagerplätzen («z Hesbon», «z Kades», «z Edreï»), «in» vor Ländern, Landschaften und Völkern («in Ägypte», «in Basan», «in Gilead», «in Seir», «in Moab»). Richtung: «uf Ägypte», «uf Kades».",
+  "Andere Möglichkeiten im Entscheid nur, wenn sie nach der Regel gut begründet sind; steht eine Lesart nur in einem nicht kommerziell lizenzierten Zeugen und zieht der UBS-Bericht sie nicht vor, kommt die Kennung nach strittig_ohne_wirkung (Beispiel 4,48).",
+  "Mundart: «Bote», nicht «Botte»; vom Gebot «Gebot», Mehrzahl «Gebot».",
+  "Mundart: «das, wo» (nicht «das, was»), wenn «das» ein Satzglied aufnimmt; nach «alles» und «nüüt» wie bisher «wo» oder «was» nach docs/ZUERITUEUETSCH.md.",
+  "Mundart: «so dass» getrennt; «füfzg»; «alli Manne», «alli Ältischte» (nicht «all Manne»), aber «all die …», «all mini …».",
+  "Mundart: Bei Personen «vo ine», «vor ine», «mit ine», nicht «devo», «devor», «dermit». «Büüt», nicht «Büüti».",
+  "Mundart: «Wulle»; «an es Holz»; «e» vor weiblichen Nomen auch mit Vokal («e Abschrift»).",
+  "Mundart: «dermit» für «mit dem, womit» («wo dich JHWH dermit usegfüert hät»), «damit» nur für den Zweck; «nachane» für zeitliches «danach» (nicht «nachher»).",
+  "Mundart: Sächliches Adjektiv auch nach «das», «mis», «dis», «sis», «ires» ohne -e («das guet Land», «das ganz Gebot», «dis ganz Läbe»).",
+  "Hochdeutsch «sodass» zusammen, wie im grössten Teil der übrigen Bücher; Mundart «so dass» getrennt.",
+  "Mundart: «alli» direkt vor dem Hauptwort in der Mehrzahl («alli Völker», «alli Wort»), «all» vor Artikel oder Fürwort («all die Flüech», «all sini Gebot»).",
+  "Züritüütsch: «irgend eme/ere/es» getrennt; Partizip «uszoge», nicht «uuszoge»; «wohned», nicht «woned»; «Gfäss», nicht «Gfääss».",
+  "Züritüütsch: «Züüg» ist erster und vierter Fall Einzahl, «Züüge» Wemfall und Mehrzahl.",
+  "Züritüütsch: Steht der Empfänger im Wemfall vor «sini/iri», klingt es wie ein Besitzer («em Prophet sini Wort»); umstellen oder Fürwort setzen.",
+  "Züritüütsch, Schreibung im ganzen Buch: «uftue», «uszieh», «drus», «schäre» (Verb und Nomen).",
+  "Züritüütsch: «befihlt» (langes i, Regel 5), nicht «befiehlt»; «findet», nicht «findt».",
+  "Zählen nur bei Gliedern, die der Text einzeln aufzählt («zwölf Fluchworte», «sechs Stämme»), nicht bei eigenen Einteilungen («sechs Weisungen»).",
+  "Personennamen in der Mundart mit Artikel («de Josua», «em Kaleb», «vom Gideon», «d Debora»); JHWH, Israel, Völker, Stämme und Länder ohne («vo Israel», «vo Juda»). Steht ein Stammesname für den Stamm, kein Artikel; steht er für die Person, mit Artikel.",
+  "Namen: Form der schon übersetzten Bücher, dann app/lesefluss/welt/personen.txt, dann die Liste der Namen in begriffe. Übrige Namen nach denselben Mustern: שׁ sch (ausser Hesbon, Beer-Seba, Simson), צ z, ז s, ח h, am Schluss ch, כ ch oder k, ק k, ת und ט t, פ f, am Anfang p, ו w, י j; zusammengesetzte mit Bindestrich (Bet-…, En-…, Hazar-…, Kirjat-…, Baal-…, Gat-…). Trennpunkt wie bisher (Edreï, Jaël, Otniël). Schon übersetzt sind Beth-El und Beth-Peor (mit th); alle anderen Bet-…. Derselbe Ort heisst überall gleich; ein erklärter Name steht als Name, die Bedeutung im Entscheid.",
+  "Einwohnernamen auf -iter («die Gibeoniter», «der Gileaditer»), wie in der Tora («Hiwiter», «Rubeniter»).",
+  "Wörtliche Rede: docs/UEBERSETZEN.md. Nach der Botenformel «So spricht JHWH» keine eigenen Zeichen; Rede in Rede in ‹ ›.",
+  "Harte Stellen (Bann, Tötungen, Gewalt an Frauen) weder abschwächen noch erklären, auch nicht in Titeln, Kernanalysen und Zusammenfassungen; nennen, wer es tut, und nur dort einen Auftrag JHWHs angeben, wo der Text ihn nennt.",
+  "Verdichtung: Wo der Text Zahlen, Orte oder Namen aufzählt, reichen Art und Umfang der Liste; die Zusammenfassung sagt, was die Liste leistet.",
+  "Israel als Volk ohne Artikel; אִישׁ יִשְׂרָאֵל «die Männer Israels» / «d Manne vo Israel», בַּעֲלֵי שְׁכֶם «die Bürger von Sichem» / «d Bürger vo Sichem».",
+  "Feste Wiedergaben aus Josua 1–6 (de / gsw): רגל «auskundschaften» / «uskundschafte»; גִּבּוֹר חַיִל «tüchtiger Krieger» / «tüchtige Chrieger»; תְּרוּעָה, הֵרִיעַ «das Kriegsgeschrei erheben» / «s Chriegsgschrei aafange»; נָמַס לֵבָב «das Herz verliert den Mut» / «s Herz verlüürt de Muet»; נָמוֹג «vor Angst vergehen» / «vor Angscht vergaa»; עָשָׂה חֶסֶד «Treue erweisen» / «Tröii zeige»; אֱמֶת daneben «Verlässlichkeit»; הָלַךְ עִם, הָיָה עִם von JHWH «ist mit dir» / «isch mit dir».",
+  "Ketiv und Qere: ein Entscheid nur, wenn sich der Sinn ändert; sonst genügt die gelesene Form im Text.",
+  "Züritüütsch, aus der Textprüfung von Josua 1–6: «zu ire» (nicht «zuen ere»), «wäge öi», «wäge öis» (ohne n); «zmitzt» (nicht «zmitts»); «anegaa», «häreträge», «vorusgaa» zusammen; Reihenfolge «s ire», «s ine», «s em» (nicht «ire s»); «ringsum» wie bisher, «Ernteziit». Hochdeutsch «Nachricht» (nicht «Kunde»).",
+  "Verdichtung: Wo der Text «dem Bann weihen» sagt und Menschen getötet werden, nennt mindestens die Zusammenfassung des Kapitels das Töten ausdrücklich (nicht nur «dem Bann weihen»).",
+  "Züritüütsch: «uflüpfe» für hochheben (nicht «ufhebe», «ufezlüpfe»); «solang» als Bindewort zusammen; «bindet» (nicht «bindt»). In der Verdichtung Zahlen ab 13 als Ziffern (2000 Ellen, 40 000).",
+  "Verdichtung: Nach «JHWH sagt zu X, dass er …» steht statt «sein» und «er» der Name, sobald beide gemeint sein können («in Josuas Hand»); Wiederholtes je Tag heisst «sechs Tage lang einmal am Tag».",
+  "שֵׁמַע, שֹׁמַע «was man über jemanden hört»: «von … hören», «hörte man von ihm» / «vo ihm ghöre» (nicht «Kunde», «Nachricht von ihm»); so Josua 6,27.",
+  "בְּנֵי mit Stammesnamen: «die Nachkommen Rubens», «die Nachkommen Judas» / «d Nachkomme vom Ruben»; «Rubeniter», «Gaditer», «Daniter» usw. nur für die Form mit ־ִי. «So spricht» nur für JHWH (Botenformel); bei Menschen «So sagt …» / «So seit …». מָחָר für spätere Zeit «künftig» / «spöter emal».",
+  "Züritüütsch: Mehrzahl «Chönige» (d Chönige, de Chönige); als Verhältniswort «näbed» (nicht «näbe»).",
+  "Philister: סֶרֶן «Fürst» / «Fürscht» («die fünf Fürsten der Philister»). נָתַן ohne genanntes Subjekt: «man gab» / «me hät … gää». Regionen mit הַר: «das Gebirge Efraim», «das Gebirge Juda».",
+  "Verdeutlichen: Ist nach «in die Hand Israels» oder nach JHWH unklar, wer «er» ist, steht der Name, immer mit Entscheid. גּוֹי für Israel «Nation». Mundart «nachane» für «danach». Kriegsvolk «Kriegsvolk» / «Chriegsvolk», Hinterhalt «Hinterhalt» / «Hinderhalt», «keinen Überlebenden übrig lassen» / «niemer am Läbe laa»; Nachhut «Nachhut» / «Nachhuet».",
+  "Züritüütsch: «ligged» (nicht «liged»), «baued» (nicht «boued»); Partizip «trätte» («si sind häreträtte»), Grundform «trete» («la häretrete»). שָׁלָל «Raubgut»; וַיְדַבֵּר יְהוָה אֶל «redete zu» / «hät zum … gredt».",
+  "Satzbau: Das Objekt nicht an den Satzanfang stellen, wenn Form und Verb nicht zeigen, wer handelt (nicht «Die Geschuriter vertrieben die Israeliten nicht»). Mundart: Gehört etwas einem Stamm, «zu Manasse ghöre», «zu Efraim ghöre» (ohne Artikel; «em Manasse» ist die Person); «kei Erbteil», auch als Objekt; «s em» vor dem Namen («hät s JHWH em Mose …»).",
+  "Mundart in Erklärungen: «s hebräisch Wort», «s griechisch Verb», «s gliich Wort» (ohne -e); «i [[…]]» (nicht «in [[…]]»); «wäge em»; «entgägechoo», «entgägezoge» zusammen. Für «fliehen» «flüchte» (nicht «d Flucht ergriife»).",
+  "תָּמִים mit אֱמֶת «ungeteilt und verlässlich» / «unteilt und verlässlich» (Josua 24,14; Richter 9,16.19); הֵסִיר bei Göttern «wegschaffen» / «wägschaffe» (Josua 24,14.23; Richter 10,16); בּוֹא בְּ bei Völkern «sich einlassen mit» / «sich iilaa mit»; נָפַל vom Wort «unerfüllt bleiben» / «unerfüllt bliibe».",
+  "כֹּל יְמֵי mit Person: «solange Josua lebte» / «solang de Josua gläbt hät», wörtlicher Wortlaut im Entscheid (Josua 24,31; Richter 2,7.18). Mundart: «bezieht», «Erliechterig».",
+  "Verdichtung: kein Objekt am Satzanfang, wenn es auch Handelnder sein könnte (nicht «Alle Personen tötet Josua»).",
+  "Verdichtung, Zahlen ab 13: Ziffern in Kernaussage und Zusammenfassung, Wörter in den Beschriftungen des Aufbaus. Mundart «ire» (nicht «iren»): «dene ire Aateil».",
+  "Zieht der UBS-Bericht nur andere Vokale oder eine andere Satzteilung vor, bleibt der Lesetext bei der masoretischen Lesung, und die andere steht als Möglichkeit beim Vers (5,13).",
+  "Name statt «er», wenn sich das Fürwort sonst auf JHWH oder auf eine andere Person beziehen lässt, mit Entscheid beim Vers (3,13 Eglon; 4,3 Jabin).",
+  "Mundart: «Philister», «Philistäa» wie im Hochdeutschen (Name), nicht «Philischter».",
+  "Mundart «ich gaa», «gaan ich» (nicht «ich gang», «gang ich»); «treit» (nicht «träit»).",
+  "מַחֲנֶה «Lager», wo es lagert oder das Lager gemeint ist, «Heer», wo die Leute gemeint sind, mit Entscheid (4,16; 8,10). כנע «unterwerfen» / «underwerfe»; mit «unter die Hand» «gebeugt werden» (3,30).",
+  "Mundart: «nachejage, nachegjagt» (nicht «naagjagt»), «nachechoo»; נתץ «niderriisse, nidergrisse» (nicht «aberiisse»).",
+  "Mundart: «Fels» Einzahl, «Felse» Mehrzahl. Nach «Angscht haa» «z» + Grundform («Angscht, abe z gaa»); «zum» nur bei einem Zweck.",
+  "Verdoppeltes Verb (Infinitiv) in der Frage «wirklich», in der Erzählung freier (9,8 «einmal»). Fehlt im Hebräischen Verb oder Subjekt, ergänzen, immer mit Entscheid (10,11; 13,19).",
+  "Quelle der allgemeinen Regeln oben: Josua und Richter (Zweig uebersetzung/JOS.1-JDG.21). Personen- und Ortsnamen dieses Buchs gelten auch für 2. Samuel und 1.–2. Könige.",
+  "Reuen, Mundart nach dem Bestand (1. Mose 6,6; 2. Mose 32,14): «es hät JHWH gröit», «es röit mich», «dass en öppis röit» (öi, nicht eu). Hochdeutsch «es reut mich», «es reute JHWH», «dass ihn etwas reut».",
+  "Kapitel- und Verszählung: Die Navigation folgt der KJV. 21 beginnt mit Davids Ankunft in Nob, 24 mit Davids Rückkehr (Vers 1 «Und es geschah, als Saul von den Philistern zurückkehrte»); die hebräische Zählung ist in 21 und 24 um eins verschoben. Verse nur mit der Nummer aus dem Arbeitsblatt nennen.",
+  "13,1: Im hebräischen Text fehlt die Zahl der Jahre. Im Lesetext steht eine sichtbare Lücke: «Saul war … Jahre alt, als er König wurde, und zwei Jahre regierte er über Israel.» / «De Saul isch … Jahr alt gsii, won er Chönig worde isch, und zwei Jahr hät er über Israel regiert.», mit Entscheid nach dem UBS-Bericht. Nichts ergänzen.",
+  "Schwur (3,17; 14,44; 20,13; 25,22): כֹּה יַעֲשֶׂה … וְכֹה יוֹסִף «So soll Gott dir tun, und so soll er fortfahren» / «So söll Gott mit dir mache, und no meh» (Muster [[RUT.1.17]]), Entscheid wie dort. חַי־יהוה «So wahr JHWH lebt» / «So wahr JHWH läbt»; וְחֵי נַפְשְׁךָ «und so wahr du selbst lebst» / «und so wahr du sälber läbsch».",
+  "חָלִילָה «Das ist undenkbar für …» / «Das isch undänkbar für …» (wie [[GEN.18.25]], [[JOS.22.29]]). בִּי אֲדֹנִי «Bitte, mein Herr!» / «Bitte, min Herr!».",
+  "אָמָה (von sich selbst) «Dienerin» / «Dieneri», שִׁפְחָה «Magd» / «Magd», wie [[RUT.3.9]] und [[RUT.2.13]]; עֶבֶד «Knecht» / «Chnächt», auch die Leute am Hof Sauls («die Knechte Sauls»). In 1,11 im Entscheid auf [[LUK.1.48]] hinweisen.",
+  "מָצָא חֵן בְּעֵינֵי «Gunst finden in deinen Augen» / «Gnad finde i dine Auge». חֶסֶד «Treue» / «Tröii».",
+  "נַעַר: Samuel und der Junge mit den Pfeilen (20) «der Junge» / «de Bueb»; Diener des Priesters (2,13–17) und Sauls Begleiter (9) «Diener» / «Diener»; die Leute Davids «die jungen Männer» / «di junge Manne»; David in 16–17 «Junge» / «Bueb» nach dem Zusammenhang, mit Entscheid.",
+  "שָׁאַל ist in 1–2, 8 und 12 «erbitten, bitten» / «erbätte, bitte» (Anklang an den Namen Samuel in 1,20.27–28, der auch zu Saul passt; Entscheid in 1,20 und 1,28); שָׁאַל בַּיהוה / בֵּאלֹהִים «JHWH befragen», «Gott befragen» / «JHWH fröge», «Gott fröge».",
+  "הִתְפַּלֵּל «beten» / «bätte»; נָבָא (Nifal und Hitpael) «prophetisch reden» / «prophetisch rede» wie [[NUM.11.25]], auch in 18,10 und 19,20–24, dort mit Entscheid («geriet ausser sich» als andere Möglichkeit). Prophet «Prophet», רֹאֶה «Seher», אִישׁ אֱלֹהִים «Mann Gottes» / «Maa vo Gott».",
+  "צָלְחָה עַל vom Geist «durchdrang» / «hät … durdrunge» wie [[JDG.14.6]] (10,6.10; 11,6; 16,13; 18,10), mit Entscheid beim ersten Vorkommen je Kapitel. רוּחַ־יהוה רָעָה «ein böser Geist von JHWH» / «en böse Geischt vo JHWH»; בִּעֵת «quälen» / «plage», mit Entscheid.",
+  "נָגִיד «Fürst» / «Fürscht», mit Entscheid beim ersten Vorkommen je Kapitel («nicht dasselbe Wort wie bei den Fürsten der Philister»). סֶרֶן «Fürst» / «Fürscht», immer «der Philister». שַׂר אֶלֶף «Anführer über tausend» / «Aafüerer über tuusig», שַׂר צָבָא «Heerführer» / «Heerfüerer», שָׂרֵי פְלִשְׁתִּים «die Heerführer der Philister» / «d Heerfüerer vo de Philister», שַׂר in 22,2 «Anführer» / «Aafüerer».",
+  "Königtum: מְלוּכָה, מַמְלָכָה, מַלְכוּת «Königtum» / «Chönigtum»; Mehrzahl «Königreiche» / «Chönigriich» (10,18). הִמְלִיךְ «zum König machen» / «zum Chönig mache»; מָלַךְ «König werden, König sein, regieren».",
+  "מִשְׁפָּט in 2,13 «was den Priestern zustand» / «was de Prieschter zuegstande isch»; 8,9.11 «das Recht des Königs» / «s Rächt vom Chönig»; 10,25 «das Recht des Königtums» / «s Rächt vom Chönigtum»; je mit Entscheid (Anspruch, Brauch oder Ordnung).",
+  "שָׁמַע בְּקוֹל «auf die Stimme … hören» / «uf d Stimm … lose»: Leitwort in 8, 12, 15 und 28, überall sichtbar lassen.",
+  "מָאַס «verwerfen» / «verwerfe»: Leitwort in 8,7; 10,19; 15,23.26; 16,1.7. חָמַל «verschonen» / «verschone»: Leitwort in 15 (auch 23,21 «Mitleid haben» / «Mitliid haa»). בָּחַר «erwählen» / «erwähle», bei Menschen «auswählen» / «uswähle».",
+  "פָּקַד von JHWH für jemanden (2,21) «sich annehmen» / «sich aanäh»; vom Heer «mustern» / «muschtere».",
+  "הֵרִיעַ, תְּרוּעָה «das Kriegsgeschrei erheben», «Kriegsgeschrei» / «s Chriegsgschrei aafange», «Chriegsgschrei» im Kampf; in 4,5–6 und 10,24 «jubeln», «Jubelgeschrei» / «juble», «Jubelgschrei», mit Entscheid.",
+  "עֳפָלִים (geschrieben) und טְחֹרִים (gelesen) in 5–6 «Beulen» / «Büüle» wie [[DEU.28.27]]; עַכְבָּר «Maus» / «Muus», «Müüs»; אָשָׁם in 6 «Schuldopfer» / «Schuldopfer», mit Entscheid (hier Gegenstände aus Gold).",
+  "בָּמָה Einzahl «Kulthöhe» / «Kulthöchi», Mehrzahl «Kulthöhen» / «Kulthöchene». לִשְׁכָּה (9,22) «Raum» / «Ruum». מִנְחָה ausserhalb des Opfers «Gabe» / «Gab».",
+  "אֵפוֹד «Efod» (der Efod / de Efod); אֵפוֹד בָּד «leinener Efod» / «liinige Efod». אוּרִים «Urim», תֻּמִּים «Tummim» wie [[EXO.28.30]]. תְּרָפִים 15,23 «Hausgötter» / «Huusgötter», 19,13.16 «Hausgott» / «Huusgott» (dort ein einziger Gegenstand), mit Entscheid.",
+  "אוֹב «Totengeist» / «Totegeischt», יִדְּעֹנִי «Wahrsagegeist» / «Wahrsagegeischt» wie [[LEV.19.31]]; בַּעֲלַת־אוֹב «eine Frau, die über einen Totengeist verfügt» / «e Frau, wo en Totegeischt hät», mit Entscheid; קֶסֶם, קָסַם «Wahrsagerei», «wahrsagen» / «Wahrsägerei», «wahrsäge»; אֱלֹהִים in 28,13 «ein Gotteswesen» / «es Gotteswäse», mit Entscheid (Verb in der Mehrzahl).",
+  "Waffen: חֲנִית «Speer» / «Speer»; כִּידוֹן (17,6.45) «Wurfspiess» / «Wurfspiess», mit Entscheid (in [[JOS.8.18]] steht dafür «Speer»; dort ist es die einzige Waffe); חֶרֶב «Schwert» / «Schwärt»; קֶלַע «Schleuder» / «Schlüüdere»; נֹשֵׂא כֵלִים «Waffenträger» / «Waffeträger»; נֹשֵׂא הַצִּנָּה «Schildträger» / «Schildträger»; שִׁרְיוֹן «Panzer» / «Panzer».",
+  "מַעֲרָכָה «Schlachtreihe» / «Schlachtreihe»; מַצָּב «Vorposten» / «Vorposchte» (13–14); נְצִיב «Posten» / «Poschte» (10,5; 13,3–4), mit Entscheid («Statthalter», «Säule»); מַשְׁחִית «Plündertrupp» / «Plünderigstrupp»; גְּדוּד «Trupp» / «Trupp»; כֵּלִים als Ausrüstung «Gepäck» / «Gepäck»; אִישׁ־הַבֵּנַיִם (17,4.23) «Einzelkämpfer» / «Einzelkämpfer», mit Entscheid.",
+  "חָרַף «verhöhnen» / «verspotte», חֶרְפָּה «Schande» / «Schand» (17; 25,39): Leitwort in 17. עָרֵל «Unbeschnittener» / «Unbeschnittene».",
+  "בֶּן־בְּלִיַּעַל, אִישׁ בְּלִיַּעַל, בְּלִיַּעַל «niederträchtiger Mensch», «niederträchtige Leute» / «niderträchtige Mänsch», «niderträchtigi Lüüt»; 1,16 «eine niederträchtige Frau» / «e niderträchtigi Frau». נָבָל, נְבָלָה (25,25): Wortspiel mit dem Namen Nabal, «Dummkopf», «Dummheit» / «Dummchopf», «Dummheit», mit Entscheid.",
+  "מַשְׁתִּין בְּקִיר (25,22.34) «was männlich ist» / «was männlich isch», wörtlich «wer an die Wand pinkelt» im Entscheid. הָסֵךְ רַגְלָיו (24) «seine Notdurft verrichten» / «sini Notdurft verrichte» wie [[JDG.3.24]].",
+  "גָּלָה אֹזֶן «jemanden wissen lassen» / «öpperem säge», mit Entscheid («das Ohr aufdecken») beim ersten Vorkommen je Kapitel; von JHWH in 9,15 «dem Samuel offenbart» / «em Samuel offebaaret». נִגְלָה «sich offenbaren» / «sich offebaare».",
+  "שָׁאַל לְשָׁלוֹם «grüssen, nach dem Wohl fragen» / «grüesse, fröge, wie s gaat», mit Entscheid; לֵךְ לְשָׁלוֹם «Geh in Frieden!» / «Gang im Fride!».",
+  "הִשְׁתַּחֲוָה vor Menschen «sich verneigen» / «sich verneige», vor JHWH «anbeten» / «aabätte» (wie 1. Mose). קָדַד «sich verbeugen» / «sich verbüüge».",
+  "מָלַט «entkommen, sich retten» / «entchoo, sich rette», בָּרַח «fliehen» / «flüchte», נוּס «fliehen» / «flüchte»; בָּרַח und נוּס sind im Lesetext gleich, das ist in Ordnung.",
+  "Musik: כִּנּוֹר «Leier» / «Leier», נֵבֶל «Harfe» / «Harfe», תֹּף «Handtrommel» / «Handtrummle», חָלִיל «Flöte» / «Flöte»; מְחֹלוֹת «Reigentanz» / «Reigetanz».",
+  "נֶגֶב «Negev» / «Negev» als Landschaft, sonst «Süden» / «Süde». הַר אֶפְרַיִם «das Gebirge Efraim». עֵמֶק הָאֵלָה (17,2.19; 21,9) «Terebinthental» / «Terebinthetal». יְשִׁימֹן (23,19.24; 26,1.3) «die Einöde» / «d Eiödi» wie [[NUM.21.20]].",
+  "Herkunft: הַיִּזְרְעֵאלִית «aus Jesreel» / «us Jesreel», הַכַּרְמְלִי / הַכַּרְמְלִית «aus Karmel» / «us Karmel», בֵּית הַלַּחְמִי «der Betlehemiter» / «de Betlehemiter», יְמִינִי «Benjaminiter»; יָבֵשׁ גִּלְעָד «Jabesch-Gilead». כַּרְמֶל ist hier der Ort in Juda, nicht der Berg (Entscheid beim ersten Vorkommen, 15,12).",
+  "אֶפְרָתִי: 1,1 «Efratiter» (hier wohl ein Mann aus Efraim), 17,12 «Efratiter» (aus Efrata, Betlehem), je mit Entscheid.",
+  "Gleiche Sätze überall gleich, der zweite Bearbeiter übernimmt sie aus der früheren Stelle: 10,11–12 und 19,24 «Ist auch Saul unter den Propheten?» / «Isch au de Saul under de Prophete?»; 18,7; 21,11; 29,5 «Saul hat seine Tausende erschlagen und David seine Zehntausende» / «De Saul hät sini Tuusige erschlage und de David sini Zähtuusige»; 25,1 und 28,3 (Samuels Tod); 23,19 und 26,1 (die Sifiter in Gibea); 24,6 und 26,9.11 («der Gesalbte JHWHs», «meine Hand gegen ihn ausstrecken» / «mini Hand gäge ihn usstrecke»); 15,28 und 28,17; 14,49 und 31,2.",
+  "Parallelstellen, vor dem Übersetzen nachlesen und den Wortlaut übernehmen, wo der hebräische Text dasselbe sagt: 1,11 mit NUM 6,5 und [[JDG.13.5]]; 2,1–10 mit [[LUK.1.46]]–[[LUK.1.55]] (dort griechisch); 2,26 mit [[LUK.2.52]]; 2,22 mit [[EXO.38.8]]; 8 und 10,25 mit DEU 17,14–20; 12,8–11 mit den Rahmenformeln der Richter ([[JDG.3.7]]; [[JDG.10.10]]); 10,20–21 mit [[JOS.7.14]]–[[JOS.7.18]]; 13,14 mit [[ACT.13.22]]; 15,2–3.6 mit EXO 17,8–16; [[DEU.25.17]]–[[DEU.25.19]]; [[NUM.10.29]]; 15,29 mit [[NUM.23.19]]; 14,24–45 mit [[JDG.11.30]]–[[JDG.11.40]]; 21,1–6 mit LEV 24,5–9 und [[MRK.2.26]]; 28 mit LEV 19,31; DEU 18,10–11. Texte: scripts/authoring/texte_daten/<BUCH>/, für Josua und Richter in der Ablage der leitenden Sitzung (Pfad in dieser Regel unten).",
+  "Josua und Richter zum Nachlesen, solange sie nicht auf main sind: `git show origin/uebersetzung/JOS.1-JDG.21:scripts/authoring/texte_daten/JDG/013.de.json` (nur lesen; der einzige erlaubte git-Befehl für Bearbeiter).",
+  "Der hebräische Text bleibt Grundlage, auch wo er holpert: Lücken nicht still aus der Septuaginta füllen. Entscheide zu C- und D-Stellen und zu gut bezeugten anderen Lesarten nach dem UBS-Bericht; lange Zusätze der Septuaginta (z. B. 10,1; 10,27; 14,41; 13,15) im Entscheid zusammenfassen, nicht in den Text nehmen.",
+  "Die Septuaginta (Swete) lässt in 17–18 grosse Teile weg (17,12–31.41.50.55–58; 18,1–5.10–11 und weiteres). Ein Entscheid beim ersten betroffenen Vers, nur soweit `scripts/zeugen.py` es für den Vers zeigt.",
+  "Namen aus 1. Samuel (Hochdeutsch und Mundart gleich): Elkana, Jeroham, Elihu, Tohu, Zuf, Hanna, Peninna, Eli, Hofni, Pinhas, Samuel, Ikabod, Dagon, Eben-Eser, Abinadab, Eleasar, Joël, Abija, Kisch, Abiël, Zeror, Bechorat, Afiach, Saul, Nahasch, Bedan, Jonatan, Ahija, Ahitub, Jischwi, Malkischua, Merab, Michal, Ahinoam, Ahimaaz, Abner, Ner, Agag, Isai, Eliab, Schamma, David, Goliat, Adriël, Ahimelech, Doëg, Achisch, Abjatar, Nabal, Abigajil, Palti, Lajisch, Abischai, Zeruja, Joab, Maoch; Orte: Ramatajim-Zofim, Rama, Schilo, Afek, Bet-Kar, Schen, Schalischa, Schaalim, Zelzach, Besek, Michmas, Zeboïm, Migron, Bozez, Senne, Zoba, Telaïm, Hawila, Schur, Karmel, Socho, Aseka, Efes-Dammim, Schaarajim, Najot, Sechu, Asel (Stein), Nob, Heret, Keïla, Sif, Horescha, Hachila, Maon, Sela-Machlekot, En-Gedi, Paran, Gallim, Ziklag, Schunem, Gilboa, En-Dor, Besor, Ramot im Negev, Jattir, Aroër, Sifmot, Eschtemoa, Rachal, Horma, Bor-Aschan, Atach, Hebron, Bet-Schean; Gruppen: Aschdoditer, Ekroniter, Matriter, Keniter, Amalekiter, Meholatiter, Sifiter, Kalebiter, Geschuriter, Gisriter, Jerachmeeliter, Keretiter.",
+  "Aus Kapitel 1–6 (de / gsw), gilt für das ganze Buch: גָּמַל «entwöhnen» / «abstille»; עוֹלֵלָה, יֶלֶד je nach Zusammenhang; נֶאֱמָן von Menschen «zuverlässig» / «zueverlässig» (2,35; 3,20; 22,14), vom Haus «beständig» / «beständig» (2,35 und 25,28 gleich: «ein beständiges Haus» / «es beständigs Huus»); חָזוֹן «Schauung» / «Schauig», מַרְאָה «Vision» / «Vision»; לָקַח von der Lade «wegnehmen» / «wäggnoo»; גָּלָה כָבוֹד «die Herrlichkeit ist fortgezogen» / «d Herrlichkeit isch furtzoge»; מַכָּה, מַגֵּפָה im Kampf «Niederlage» / «Niderlag», sonst «Schlag», «Plage» / «Schlag», «Plag»; נִגַּף לִפְנֵי «wurde von … geschlagen» / «isch vo … gschlage worde»; מְהוּמָה «Verwirrung» / «Durenand» (auch 14,20); אָשָׁם «Schuldopfer», הֵשִׁיב אָשָׁם «erstatten» / «zrugggää»; זֶבַח הַיָּמִים «das jährliche Schlachtopfer» / «s jährlich Schlachtopfer» (auch 20,6); אִישׁ הָאֱלֹהִים «Mann Gottes» / «Maa vo Gott» (auch 9,6–10).",
+  "Wendungen, überall gleich (Vorbild 1–6): וַיַּשְׁכֵּם «stand(en) am Morgen früh auf» / «isch / sind am Morge früe ufgstande»; בַּיּוֹם הַהוּא «an jenem Tag» / «a säbem Tag»; רָאָה «Sieh» / «Lueg» in der Rede, «und siehe:» / «und lueg:» in der Erzählung; וַיַּעַן וַיֹּאמֶר «antwortete und sagte» / «hät gantwortet und hät gseit»; אִישׁ רַגְלִי «zu Fuss» / «z Fuess»; שָׁלַח «schicken» / «schicke», auch שָׁלַח מַלְאָכִים «schickte Boten» / «hät Bote gschickt» (wie [[NUM.20.14]]), nicht «sandte»; בְּעֵינֶיךָ הַטּוֹב «was gut ist in deinen Augen» / «was guet isch i dine Auge» (1,23; 3,18; 11,10; 14,36.40; 24,4); הִגִּיד «berichten» / «verzelle».",
+  "Zieht der UBS-Bericht selbst eine andere Lesart vor, bleibt der Lesetext beim hebräischen Text; die andere Lesart steht mit der Bewertung des Berichts (A bis D) als Möglichkeit im Entscheid. In den Vers gehört nie «…» als Zeichen für Ausgelassenes, ausser der begründeten Lücke in 13,1.",
+  "Mundart, aus der Gegenlesung von 1–6 (nach dem Bestand): «wieso», nie «warum». Nach vor, mit, vo, bi, ohni, gäge die volle Form «vor ihm», «mit ihm», «vo ihm», nur «zuen em» bleibt kurz. «aafange» mit «z» und Grundform («händ aagfange, schwach z wärde»). Kann «wo» sich auf zwei Wörter beziehen, «vo däm, wo …», «für dä, wo …». Wünsche mit «söll» («Dini Magd söll Gnad finde»), nicht mit «möcht». «während» für «als … noch», wo «wo» unklar ist. «es isch amene Tag gscheh, dass». Schreibung: nomal, graduus, Biispil, Schwurformle, düütlich, drooht → droht. נִגַּשׁ, הִתְיַצֵּב von JHWH «trat heran» / «isch häretrete».",
+  "Zwei verschiedene hebräische Verben im selben Vers bekommen zwei verschiedene Wörter, wo es geht (2,30 «verachtet» und «gering geachtet»); bleibt es gleich, steht es im Entscheid. Umstellungen der Reihenfolge gegenüber dem Hebräischen (6,7) stehen im Entscheid.",
+  "Gemeinsam mit 2. Samuel und Könige: כֹּה אָמַר יהוה «So spricht JHWH» / «So seit JHWH». Titel mit Name (הַמֶּלֶךְ דָּוִד, הַמֶּלֶךְ שָׁאוּל): «König Saul» ohne Artikel, nach «mein Herr» und mit Beifügung mit Artikel («mein Herr, der König») / «de Chönig Saul». Herkunft nach dem Namen mit Komma: «Ahimelech, der Hetiter» / «de Ahimelech, de Hetiter», «Doëg, der Edomiter» / «de Doëg, de Edomiter», «Isai, der Betlehemiter» / «de Isai, de Betlehemiter»; «aus Jesreel», «aus Karmel» bleiben.",
+  "עָמַד לִפְנֵי am Hof (16,21.22): «in den Dienst treten» / «in Dienscht trete, isch in Dienscht trätte», «im Dienst bleiben» / «im Dienscht bliibe», wörtlich («vor jemandem stehen») im Entscheid; sonst «vor … stehen» / «vor … staa». Das Heer mustern: «muschtere, gmuschteret» (nicht «gmusteret»). Onkel: «Unggle»; Leier: «Leier».",
+  "גִּבּוֹר חַיִל ohne Kampf im Zusammenhang (9,1): «vermögender Mann» wie Rut 2,1, sonst «tüchtiger Krieger»; Entscheid beim Vers. הִתְהַלֵּךְ לִפְנֵי von Führenden (12,2) «vor … hergehen», sonst «vor … seinen Weg gehen» (2,30.35).",
+  "Wendungen aus Kapitel 7–12, im ganzen Buch gleich: הִתְנַבֵּא «prophetisch reden» / «prophetisch rede» (10; 19,20–24; 18,10 mit Entscheid); גִּבְעַת שָׁאוּל «Gibea Sauls» / «Gibea vom Saul» (11,4; 15,34); מָרָה אֶת פִּי «sich gegen den Befehl auflehnen» / «sich gäge de Befehl uflehne»; נָטַשׁ «aufgeben» / «ufgää»; פַּחַד יְהוָה «Schrecken JHWHs» / «Schrecke vo JHWH»; כֹּפֶר «Lösegeld» / «Lösegäld»; עָשַׁק «ausbeuten» / «usnütze», רָצַץ «schinden» / «schinde»; חָנָה עַל gegen eine Stadt «vor … sein Lager aufschlagen» / «vor … sis Lager ufschlaa».",
+  "Mundart, im ganzen Buch gleich: «dahäre» (nicht «dahere»), «zerströit, zerströie» (nicht «zerstreut»), «gwändet» (nicht «gwändt»).",
+  "וְעַתָּה in der Rede: «Und jetzt» / «Und jetzt», nie «Und nun». רָב רִיב «Rechtsstreit führen» / «Rächtsstriit füere» (24,15; 25,39).",
+  "Wendungen aus Kapitel 21–25, im ganzen Buch gleich: מְצוּדָה «Bergfeste» / «Bärgfeschtig»; הִסְגִּיר «ausliefern» / «uslifere»; בִּקֵּשׁ נֶפֶשׁ «nach dem Leben trachten» / «as Läbe wele»; פָּגַע בְּ «herfallen über» / «härefalle über»; כַּיּוֹם הַזֶּה «wie es heute ist» / «wie s hüt isch»; רָצִים «Läufer» / «Läufer»; בּוֹא בְדָמִים «in Blutschuld geraten» / «i Bluetschuld graate»; הוֹשִׁיעַ יָד לוֹ «sich mit eigener Hand helfen» / «sich mit de eigete Hand hälfe». Gleicher Wortlaut an Parallelstellen: 23,19 und 26,1; 24,6 und 26,9.11; 25,1 und 28,3.",
+  "Strittige Stellen: Hat eine Lesart einen eigenen Sinn und einen frei lizenzierten Zeugen (Septuaginta, Vulgata, Handschrift vom Toten Meer im UBS-Bericht) oder zieht der UBS-Bericht sie vor, steht sie als `disputed` mit `other_options` im Entscheid, auch wenn sie nur wenig ändert. In `strittig_ohne_wirkung` stehen nur Stellen, die im Deutschen gleich lauten, solche mit nur [NC]-Zeugen und blosse Vermutungen ohne alten Zeugen, die der UBS-Bericht nicht vorzieht. Die Septuaginta «hat» etwas, sie «fügt» nichts «an»; Beweggründe nur nennen, wenn der UBS-Bericht sie nennt.",
+  "Mundart, aus der Gegenlesung von 13–16: «auf etwas sehen» «uf öppis luege», nie «gseh uf»; in der Formel «vom Maa bis zur Frau» (15,3; 22,19); Partizip «gsiegt». «hierherkommen» zusammen («hierherkommt»). «siehe» nur beim Erzähler, in der Rede «sieh» / «seht».",
+  "Wendungen aus Kapitel 17–20, im ganzen Buch gleich: שָׂכַל «Erfolg haben» / «Erfolg haa»; הִתְחַתֵּן «Schwiegersohn werden» / «Schwiegersohn wärde»; אָהֵב in der Mundart «gern haa», nicht «liebe»; חֹדֶשׁ «Neumond» / «Nöimond»; מַעְגָּל «Lagerwall» (17,20; 26,5.7); בֶּן־מָוֶת «hat den Tod verdient» / «hät de Tod verdient» (20,31; 26,16; 2. Samuel 12,5); מֵעִם כָּלְתָה הָרָעָה «das Böse ist beschlossen» / «s Böse isch beschlosse»; כִּידוֹן «Wurfspiess»; חָרַף «verhöhnen» / «verspotte»; עַד־עוֹלָם «für immer».",
+  "הָיָה לִפְנֵי am Hof (19,7) wie עָמַד לִפְנֵי: «in seinem Dienst sein» / «i sim Dienscht sii», wörtlich im Entscheid. Name mit Verwandtschaftswort (יוֹנָתָן בְּנוֹ): «sein Sohn Jonatan» / «sin Sohn Jonatan», nicht nachgestellt. Ein ergänzter Name für ein blosses «er» hat immer einen Entscheid.",
+  "Mundart: «gfolget» (nicht «gfolgt»), «findt, bindt», «spilt», «ähnlich», «Vers» (nicht «Värs»), «öisen Herr». גִּדְרוֹת הַצֹּאן «Schafpferche» / «Schafpferch»; פָּגַשׁ «begegnen» / «begägne».",
+  "Aus der Gegenlesung 17–20: Hat ein Finalsatz im Hebräischen kein Subjekt, bleibt es offen (19,15 «damit er getötet wird»). Gilt eine Verneinung für zwei Verben, muss das eindeutig sein. מַכָּה גְדוֹלָה «eine grosse Niederlage beibringen» / «e grossi Niderlag zuefüege». Mundart: «susch» (nicht «suscht»), «beschlosse» (nicht «bschlosse», wie in den meisten Büchern), «Schwiegersohn, Schwiegertochter» (nicht «Schwiger-»), Mittelwort «isch häreträtte».",
+  "הַיּוֹם הַזֶּה in der Rede: «heute» / «hüt», wenn nur der Zeitpunkt gemeint ist (17,10.46); «an diesem Tag» / «a däm Tag», wenn der Tag als besonderer hervorgehoben ist (24,11.19; 25,32–33; 26,21.24; 28,18).",
+  "Wendungen aus Kapitel 26–31, im ganzen Buch gleich: הֵסִית «aufstacheln» / «ufstachle»; קֹרֵא «Rebhuhn» / «Rebhuen»; צַפַּחַת «Wasserkrug» / «Wasserchrueg»; שֹׁמֵר לְרֹאשׁ «Leibwächter» / «Liibwächter»; נַחַל הַבְּשׂוֹר «Bach Besor»; מוֹרִים «Schützen» / «Schütze»; בִּשֵּׂר «Siegesbotschaft verkünden» / «Siegesbotschaft verchünde»; כֵּלִים am Körper getragen «Rüstung» / «Rüschtig» (31,9.10), sonst «Waffen» / «Waffe» (17,54). הַגִּזְרִי (27,8) nach dem Qere «Gisriter», Ketiv und Vulgata im Entscheid."
+ ],
+ "begriffe": [
+  {
+   "wort": "יהוה",
+   "de": "JHWH",
+   "gsw": "JHWH",
+   "regel_de": "«JHWH, euer Gott» / «JHWH, öie Gott»; יהוה אֱלֹהֵי יִשְׂרָאֵל «JHWH, der Gott Israels» / «JHWH, de Gott vo Israel». עֶבֶד יהוה «der Knecht JHWHs» / «de Chnächt vo JHWH». מַלְאַךְ יהוה «der Engel JHWHs» / «de Ängel vo JHWH»."
+  },
+  {
+   "wort": "אֱלֹהִים",
+   "de": "Gott / Götter",
+   "gsw": "Gott / Götter"
+  },
+  {
+   "wort": "בֵּן",
+   "de": "Sohn / Nachkomme",
+   "gsw": "Sohn / Nachkomme",
+   "regel_de": "בְּנֵי יִשְׂרָאֵל «die Israeliten» / «d Israelite»; bei Stämmen «die Nachkommen Judas» / «d Nachkomme vom Juda», bei Völkern der Volksname («die Ammoniter»); ohne Volksnamen «Söhne»."
+  },
+  {
+   "wort": "אָב",
+   "de": "Vater / Vorfahren",
+   "gsw": "Vatter / Vorfahre",
+   "regel_de": "Mehrzahl von früheren Generationen «Vorfahren» / «Vorfahre». בֵּית אָב «Grossfamilie» / «Grossfamilie», wo die Gliederung des Volks gemeint ist; «das Haus meines Vaters» bei Einzelnen. רָאשֵׁי אָבוֹת «die Oberhäupter der Grossfamilien»."
+  },
+  {
+   "wort": "יָרַשׁ",
+   "de": "in Besitz nehmen / vertreiben",
+   "gsw": "in Bsitz näh / vertriibe",
+   "regel_de": "Qal «in Besitz nehmen», Hifil «vertreiben»; wie 5. Mose."
+  },
+  {
+   "wort": "נַחֲלָה",
+   "de": "Erbteil",
+   "gsw": "Erbteil"
+  },
+  {
+   "wort": "שֵׁבֶט",
+   "de": "Stamm",
+   "gsw": "Stamm"
+  },
+  {
+   "wort": "מִשְׁפָּחָה",
+   "de": "Sippe",
+   "gsw": "Sippe"
+  },
+  {
+   "wort": "חָרַם",
+   "de": "dem Bann weihen",
+   "gsw": "em Bann weihe",
+   "regel_de": "הֶחֱרִים «dem Bann weihen»; חֵרֶם als Sache «das Gebannte» / «s Bannte», als Verfügung «Bann»; mit Entscheid beim ersten Vorkommen je Kapitel. Wie 5. Mose."
+  },
+  {
+   "wort": "נָכָה",
+   "de": "schlagen / erschlagen",
+   "gsw": "schlaa / erschlaa",
+   "regel_de": "לְפִי־חֶרֶב «mit der Schärfe des Schwerts» / «mit de Schärfi vom Schwärt»."
+  },
+  {
+   "wort": "לָכַד",
+   "de": "einnehmen / gefangen nehmen",
+   "gsw": "iinäh / gfange näh"
+  },
+  {
+   "wort": "לָחַם",
+   "de": "kämpfen",
+   "gsw": "kämpfe"
+  },
+  {
+   "wort": "נָתַן",
+   "de": "geben",
+   "gsw": "gää",
+   "regel_de": "נָתַן בְּיָד «in die Hand geben» / «i d Hand gää»."
+  },
+  {
+   "wort": "בְּרִית",
+   "de": "Bund",
+   "gsw": "Bund",
+   "regel_de": "«einen Bund schliessen» / «en Bund schlüüsse»; אֲרוֹן בְּרִית יהוה «die Lade des Bundes JHWHs» / «d Lade vom Bund vo JHWH»."
+  },
+  {
+   "wort": "עָבַד",
+   "de": "dienen",
+   "gsw": "diene"
+  },
+  {
+   "wort": "בַּעַל",
+   "de": "Baal / Herr",
+   "gsw": "Baal / Herr",
+   "regel_de": "Gottheit «der Baal» / «de Baal», Mehrzahl הַבְּעָלִים «die Baale» / «d Baal»; בַּעֲלֵי einer Stadt «die Bürger von …» / «d Bürger vo …»."
+  },
+  {
+   "wort": "עַשְׁתֹּרֶת",
+   "de": "Astarte",
+   "gsw": "Astarte",
+   "regel_de": "Mehrzahl «die Astarten» / «d Astarte»; der Ort heisst Aschtarot."
+  },
+  {
+   "wort": "זָקֵן",
+   "de": "Ältester / alt",
+   "gsw": "Ältischte / alt"
+  },
+  {
+   "wort": "רֹאשׁ",
+   "de": "Oberhaupt / Kopf / Abteilung",
+   "gsw": "Oberhaupt / Chopf / Abteilig"
+  },
+  {
+   "wort": "קָהָל",
+   "de": "Versammlung",
+   "gsw": "Versammlig"
+  },
+  {
+   "wort": "עַם",
+   "de": "Volk",
+   "gsw": "Volk"
+  },
+  {
+   "wort": "גּוֹי",
+   "de": "Nation / Volk",
+   "gsw": "Nation / Volk"
+  },
+  {
+   "wort": "זָעַק",
+   "de": "schreien / aufbieten",
+   "gsw": "schreie / ufbüüte",
+   "regel_de": "«sie schrien zu JHWH» / «si händ zu JHWH gschroue»; Nifal und Hifil vom Heer «aufgeboten werden, aufbieten»."
+  },
+  {
+   "wort": "בַּת",
+   "de": "Tochter / Ortschaft",
+   "gsw": "Tochter / Ortschaft",
+   "regel_de": "בְּנוֹתֶיהָ bei Städten «die dazugehörigen Ortschaften» / «d Ortschafte, wo dezueghöred», wie [[NUM.21.25]]."
+  },
+  {
+   "wort": "שָׁפַט",
+   "de": "Richter / richten",
+   "gsw": "Richter / richte",
+   "regel_de": "als Amt «Richter», «er richtete Israel zwanzig Jahre lang» / «er hät Israel zwänzg Jahr lang grichtet»."
+  },
+  {
+   "wort": "יָשַׁע",
+   "de": "retten",
+   "gsw": "rette",
+   "regel_de": "מוֹשִׁיעַ «Retter»."
+  },
+  {
+   "wort": "רוּחַ",
+   "de": "Geist / Atem",
+   "gsw": "Geischt / Aate"
+  },
+  {
+   "wort": "מַלְאָךְ",
+   "de": "Engel / Bote",
+   "gsw": "Ängel / Bote"
+  },
+  {
+   "wort": "פְּלִשְׁתִּי",
+   "de": "Philister",
+   "gsw": "Philister"
+  },
+  {
+   "wort": "בֵּית לֶחֶם",
+   "de": "Betlehem",
+   "gsw": "Betlehem"
+  },
+  {
+   "wort": "בֵּית אֵל",
+   "de": "Beth-El",
+   "gsw": "Beth-El"
+  },
+  {
+   "wort": "גִּלְגָּל",
+   "de": "Gilgal",
+   "gsw": "Gilgal"
+  },
+  {
+   "wort": "קִרְיַת יְעָרִים",
+   "de": "Kirjat-Jearim",
+   "gsw": "Kirjat-Jearim"
+  },
+  {
+   "wort": "גִּבְעָה",
+   "de": "Gibea",
+   "gsw": "Gibea"
+  },
+  {
+   "wort": "גֶּבַע",
+   "de": "Geba",
+   "gsw": "Geba"
+  },
+  {
+   "wort": "בֵּית שֶׁמֶשׁ",
+   "de": "Bet-Schemesch",
+   "gsw": "Bet-Schemesch"
+  },
+  {
+   "wort": "חָצוֹר",
+   "de": "Hazor",
+   "gsw": "Hazor"
+  },
+  {
+   "wort": "שִׁלֹה",
+   "de": "Schilo",
+   "gsw": "Schilo"
+  },
+  {
+   "wort": "מִצְפָּה",
+   "de": "Mizpa",
+   "gsw": "Mizpa"
+  },
+  {
+   "wort": "מִצְפֶּה",
+   "de": "Mizpe",
+   "gsw": "Mizpe"
+  },
+  {
+   "wort": "בֵּית חֹורֹון",
+   "de": "Bet-Horon",
+   "gsw": "Bet-Horon"
+  },
+  {
+   "wort": "עֶקְרוֹן",
+   "de": "Ekron",
+   "gsw": "Ekron"
+  },
+  {
+   "wort": "בֵּית שְׁאָן",
+   "de": "Bet-Schean",
+   "gsw": "Bet-Schean"
+  },
+  {
+   "wort": "עׇפְרָה",
+   "de": "Ofra",
+   "gsw": "Ofra"
+  },
+  {
+   "wort": "אַיָּלוֹן",
+   "de": "Ajalon",
+   "gsw": "Ajalon"
+  },
+  {
+   "wort": "תָּבוֹר",
+   "de": "Tabor",
+   "gsw": "Tabor"
+  },
+  {
+   "wort": "בֵּית אָוֶן",
+   "de": "Bet-Awen",
+   "gsw": "Bet-Awen"
+  },
+  {
+   "wort": "יִזְרְעֶאל",
+   "de": "Jesreel",
+   "gsw": "Jesreel"
+  },
+  {
+   "wort": "עֲזֵקָה",
+   "de": "Aseka",
+   "gsw": "Aseka"
+  },
+  {
+   "wort": "אַשְׁדּוֹד",
+   "de": "Aschdod",
+   "gsw": "Aschdod"
+  },
+  {
+   "wort": "אַשְׁקְלוֹן",
+   "de": "Aschkelon",
+   "gsw": "Aschkelon"
+  },
+  {
+   "wort": "גַּת",
+   "de": "Gat",
+   "gsw": "Gat"
+  },
+  {
+   "wort": "עַזָּה",
+   "de": "Gaza",
+   "gsw": "Gaza"
+  },
+  {
+   "wort": "אֲפֵק",
+   "de": "Afek",
+   "gsw": "Afek"
+  },
+  {
+   "wort": "עֲדֻלָּם",
+   "de": "Adullam",
+   "gsw": "Adullam"
+  },
+  {
+   "wort": "צִקְלַג",
+   "de": "Ziklag",
+   "gsw": "Ziklag"
+  },
+  {
+   "wort": "יַתִּר",
+   "de": "Jattir",
+   "gsw": "Jattir"
+  },
+  {
+   "wort": "אֶשְׁתְּמֹעַ",
+   "de": "Eschtemoa",
+   "gsw": "Eschtemoa"
+  },
+  {
+   "wort": "יְרֻבַּעַל",
+   "de": "Jerubbaal",
+   "gsw": "Jerubbaal"
+  },
+  {
+   "wort": "יִפְתָּח",
+   "de": "Jiftach",
+   "gsw": "Jiftach"
+  },
+  {
+   "wort": "סִיסְרָא",
+   "de": "Sisera",
+   "gsw": "Sisera"
+  },
+  {
+   "wort": "יָעֵל",
+   "de": "Jaël",
+   "gsw": "Jaël"
+  },
+  {
+   "wort": "לַיִשׁ",
+   "de": "Lajisch",
+   "gsw": "Lajisch"
+  },
+  {
+   "wort": "מֶלֶךְ",
+   "de": "König",
+   "gsw": "Chönig"
+  },
+  {
+   "wort": "נָגִיד",
+   "de": "Fürst",
+   "gsw": "Fürscht",
+   "regel_de": "nicht dasselbe Wort wie סֶרֶן; Entscheid beim ersten Vorkommen je Kapitel."
+  },
+  {
+   "wort": "סֶרֶן",
+   "de": "Fürst",
+   "gsw": "Fürscht",
+   "regel_de": "immer «die Fürsten der Philister» / «d Fürschte vo de Philister»."
+  },
+  {
+   "wort": "מָשַׁח",
+   "de": "salben",
+   "gsw": "salbe"
+  },
+  {
+   "wort": "מָשִׁיחַ",
+   "de": "Gesalbte",
+   "gsw": "Gsalbte",
+   "regel_de": "מְשִׁיחַ יהוה «der Gesalbte JHWHs» / «de Gsalbt vo JHWH»."
+  },
+  {
+   "wort": "מְלוּכָה",
+   "de": "Königtum",
+   "gsw": "Chönigtum"
+  },
+  {
+   "wort": "מַמְלָכָה",
+   "de": "Königtum / Königreich / Königsstadt",
+   "gsw": "Chönigtum / Chönigriich / Chönigsstadt"
+  },
+  {
+   "wort": "צָבָא",
+   "de": "Heerscharen / Heer",
+   "gsw": "Heerschare / Heer",
+   "regel_de": "יהוה צְבָאוֹת «JHWH der Heerscharen» / «JHWH vo de Heerschare»."
+  },
+  {
+   "wort": "חֶסֶד",
+   "de": "Treue",
+   "gsw": "Tröii"
+  },
+  {
+   "wort": "חֵן",
+   "de": "Gunst",
+   "gsw": "Gnad"
+  },
+  {
+   "wort": "מָאַס",
+   "de": "verwerfen / verworfen",
+   "gsw": "verwerfe / verworfe"
+  },
+  {
+   "wort": "חָמַל",
+   "de": "verschonen / Mitleid",
+   "gsw": "verschone / Mitliid"
+  },
+  {
+   "wort": "נָחַם",
+   "de": "reuen / reute",
+   "gsw": "röie / gröit"
+  },
+  {
+   "wort": "נָבָא",
+   "de": "prophetisch reden",
+   "gsw": "prophetisch rede"
+  },
+  {
+   "wort": "נָבִיא",
+   "de": "Prophet",
+   "gsw": "Prophet"
+  },
+  {
+   "wort": "רֹאֶה",
+   "de": "Seher",
+   "gsw": "Seher"
+  },
+  {
+   "wort": "אָמָה",
+   "de": "Dienerin",
+   "gsw": "Dieneri"
+  },
+  {
+   "wort": "שִׁפְחָה",
+   "de": "Magd",
+   "gsw": "Magd"
+  },
+  {
+   "wort": "עֶבֶד",
+   "de": "Knecht",
+   "gsw": "Chnächt",
+   "regel_de": "Mehrzahl vor Königen auch «Knechte»; im Rechtssinn (8,17) «Sklaven» / «Sklave»."
+  },
+  {
+   "wort": "אֵפֹד",
+   "de": "Efod",
+   "gsw": "Efod"
+  },
+  {
+   "wort": "בָּמָה",
+   "de": "Kulthöhe",
+   "gsw": "Kulthöchi",
+   "regel_de": "Mehrzahl «Kulthöhen» / «Kulthöchene»."
+  },
+  {
+   "wort": "טְחֹרִים",
+   "de": "Beulen",
+   "gsw": "Büüle"
+  },
+  {
+   "wort": "חֲנִית",
+   "de": "Speer",
+   "gsw": "Speer"
+  },
+  {
+   "wort": "מַעֲרָכָה",
+   "de": "Schlachtreihe",
+   "gsw": "Schlachtreihe"
+  },
+  {
+   "wort": "מַצָּב",
+   "de": "Vorposten",
+   "gsw": "Vorposchte"
+  },
+  {
+   "wort": "חָרַף",
+   "de": "verhöhnen / verhöhnt",
+   "gsw": "verspotte / verspottet"
+  },
+  {
+   "wort": "עָרֵל",
+   "de": "Unbeschnittener",
+   "gsw": "Unbeschnittene"
+  },
+  {
+   "wort": "בְּלִיַּעַל",
+   "de": "niederträchtig",
+   "gsw": "niderträchtig"
+  },
+  {
+   "wort": "אוֹב",
+   "de": "Totengeist",
+   "gsw": "Totegeischt"
+  },
+  {
+   "wort": "נֶגֶב",
+   "de": "Negev / Süden",
+   "gsw": "Negev / Süde"
+  },
+  {
+   "wort": "בְּרִית",
+   "de": "Bund",
+   "gsw": "Bund",
+   "regel_de": "«einen Bund schliessen» / «en Bund schlüüsse»; אֲרוֹן בְּרִית יהוה «die Lade des Bundes JHWHs» / «d Lade vom Bund vo JHWH»."
+  },
+  {
+   "wort": "אֲרוֹן",
+   "de": "Lade",
+   "gsw": "Lade",
+   "regel_de": "אֲרוֹן אֱלֹהִים «die Lade Gottes» / «d Lade vo Gott»."
+  },
+  {
+   "wort": "פָּלַל",
+   "de": "beten",
+   "gsw": "bätte"
+  },
+  {
+   "wort": "נַעַר",
+   "de": "Junge / Diener / junger Mann",
+   "gsw": "Bueb / Diener / junge Maa"
+  },
+  {
+   "wort": "רָמָה",
+   "de": "Rama",
+   "gsw": "Rama"
+  },
+  {
+   "wort": "אֶלְקָנָה",
+   "de": "Elkana",
+   "gsw": "Elkana"
+  },
+  {
+   "wort": "חַנָּה",
+   "de": "Hanna",
+   "gsw": "Hanna"
+  },
+  {
+   "wort": "פְּנִנָּה",
+   "de": "Peninna",
+   "gsw": "Peninna"
+  },
+  {
+   "wort": "עֵלִי",
+   "de": "Eli",
+   "gsw": "Eli"
+  },
+  {
+   "wort": "חׇפְנִי",
+   "de": "Hofni",
+   "gsw": "Hofni"
+  },
+  {
+   "wort": "פִּינְחָס",
+   "de": "Pinhas",
+   "gsw": "Pinhas"
+  },
+  {
+   "wort": "שְׁמוּאֵל",
+   "de": "Samuel",
+   "gsw": "Samuel"
+  },
+  {
+   "wort": "אֶבֶן הָעֵזֶר",
+   "de": "Eben-Eser",
+   "gsw": "Eben-Eser"
+  },
+  {
+   "wort": "אִיכָבוֹד",
+   "de": "Ikabod",
+   "gsw": "Ikabod"
+  },
+  {
+   "wort": "דָּגוֹן",
+   "de": "Dagon",
+   "gsw": "Dagon"
+  },
+  {
+   "wort": "אֲבִינָדָב",
+   "de": "Abinadab",
+   "gsw": "Abinadab"
+  },
+  {
+   "wort": "קִישׁ",
+   "de": "Kisch",
+   "gsw": "Kisch"
+  },
+  {
+   "wort": "שָׁאוּל",
+   "de": "Saul",
+   "gsw": "Saul"
+  },
+  {
+   "wort": "נָחָשׁ",
+   "de": "Nahasch",
+   "gsw": "Nahasch"
+  },
+  {
+   "wort": "יָבֵישׁ",
+   "de": "Jabesch",
+   "gsw": "Jabesch"
+  },
+  {
+   "wort": "בְּדָן",
+   "de": "Bedan",
+   "gsw": "Bedan"
+  },
+  {
+   "wort": "מִכְמָשׂ",
+   "de": "Michmas",
+   "gsw": "Michmas"
+  },
+  {
+   "wort": "יוֹנָתָן",
+   "de": "Jonatan",
+   "gsw": "Jonatan"
+  },
+  {
+   "wort": "יְהוֹנָתָן",
+   "de": "Jonatan",
+   "gsw": "Jonatan"
+  },
+  {
+   "wort": "יְהֹונָתָן",
+   "de": "Jonatan",
+   "gsw": "Jonatan"
+  },
+  {
+   "wort": "אֲחִיָּה",
+   "de": "Ahija",
+   "gsw": "Ahija"
+  },
+  {
+   "wort": "אֲחִיטוּב",
+   "de": "Ahitub",
+   "gsw": "Ahitub"
+  },
+  {
+   "wort": "מֵרָב",
+   "de": "Merab",
+   "gsw": "Merab"
+  },
+  {
+   "wort": "מִיכַל",
+   "de": "Michal",
+   "gsw": "Michal"
+  },
+  {
+   "wort": "אֲחִינֹעַם",
+   "de": "Ahinoam",
+   "gsw": "Ahinoam"
+  },
+  {
+   "wort": "אַבְנֵר",
+   "de": "Abner",
+   "gsw": "Abner"
+  },
+  {
+   "wort": "נֵר",
+   "de": "Ner",
+   "gsw": "Ner"
+  },
+  {
+   "wort": "אֲגָג",
+   "de": "Agag",
+   "gsw": "Agag"
+  },
+  {
+   "wort": "כַּרְמֶל",
+   "de": "Karmel",
+   "gsw": "Karmel"
+  },
+  {
+   "wort": "יִשַׁי",
+   "de": "Isai",
+   "gsw": "Isai"
+  },
+  {
+   "wort": "אֱלִיאָב",
+   "de": "Eliab",
+   "gsw": "Eliab"
+  },
+  {
+   "wort": "שַׁמָּה",
+   "de": "Schamma",
+   "gsw": "Schamma"
+  },
+  {
+   "wort": "דָּוִד",
+   "de": "David",
+   "gsw": "David"
+  },
+  {
+   "wort": "גׇּלְיַת",
+   "de": "Goliat",
+   "gsw": "Goliat"
+  },
+  {
+   "wort": "שׂוֹכֹה",
+   "de": "Socho",
+   "gsw": "Socho"
+  },
+  {
+   "wort": "נָיֹות",
+   "de": "Najot",
+   "gsw": "Najot"
+  },
+  {
+   "wort": "נֹב",
+   "de": "Nob",
+   "gsw": "Nob"
+  },
+  {
+   "wort": "אֲחִימֶלֶךְ",
+   "de": "Ahimelech",
+   "gsw": "Ahimelech"
+  },
+  {
+   "wort": "דֹּאֵג",
+   "de": "Doëg",
+   "gsw": "Doëg"
+  },
+  {
+   "wort": "אָכִישׁ",
+   "de": "Achisch",
+   "gsw": "Achisch"
+  },
+  {
+   "wort": "אֶבְיָתָר",
+   "de": "Abjatar",
+   "gsw": "Abjatar"
+  },
+  {
+   "wort": "קְעִילָה",
+   "de": "Keïla",
+   "gsw": "Keïla"
+  },
+  {
+   "wort": "זִיף",
+   "de": "Sif",
+   "gsw": "Sif"
+  },
+  {
+   "wort": "זִיפִי",
+   "de": "Sifiter",
+   "gsw": "Sifiter"
+  },
+  {
+   "wort": "חֹרְשָׁה",
+   "de": "Horescha",
+   "gsw": "Horescha"
+  },
+  {
+   "wort": "חֲכִילָה",
+   "de": "Hachila",
+   "gsw": "Hachila"
+  },
+  {
+   "wort": "מָעוֹן",
+   "de": "Maon",
+   "gsw": "Maon"
+  },
+  {
+   "wort": "עֵין גֶּדִי",
+   "de": "En-Gedi",
+   "gsw": "En-Gedi"
+  },
+  {
+   "wort": "נָבָל",
+   "de": "Nabal",
+   "gsw": "Nabal"
+  },
+  {
+   "wort": "אֲבִיגַיִל",
+   "de": "Abigajil",
+   "gsw": "Abigajil"
+  },
+  {
+   "wort": "אֲבִישַׁי",
+   "de": "Abischai",
+   "gsw": "Abischai"
+  },
+  {
+   "wort": "יוֹאָב",
+   "de": "Joab",
+   "gsw": "Joab"
+  },
+  {
+   "wort": "עֲמָלֵק",
+   "de": "Amalek",
+   "gsw": "Amalek"
+  },
+  {
+   "wort": "עֲמָלֵקִי",
+   "de": "Amalekiter",
+   "gsw": "Amalekiter"
+  },
+  {
+   "wort": "קֵינִי",
+   "de": "Keniter",
+   "gsw": "Keniter"
+  },
+  {
+   "wort": "גִּלְבֹּעַ",
+   "de": "Gilboa",
+   "gsw": "Gilboa"
+  },
+  {
+   "wort": "בְּשׂוֹר",
+   "de": "Besor",
+   "gsw": "Besor"
+  },
+  {
+   "wort": "שׁוּר",
+   "de": "Schur",
+   "gsw": "Schur"
+  },
+  {
+   "wort": "עַדְרִיאֵל",
+   "de": "Adriël",
+   "gsw": "Adriël"
+  },
+  {
+   "wort": "מַלְכִּי שׁוּעַ",
+   "de": "Malkischua",
+   "gsw": "Malkischua"
+  },
+  {
+   "wort": "מַלְכִּישׁוּעַ",
+   "de": "Malkischua",
+   "gsw": "Malkischua"
+  }
+ ]
+}

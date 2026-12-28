@@ -1,0 +1,246 @@
+{
+ "id": "CORE-1SA-020-024-034",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.20.24-1SA.20.34",
+ "target": "TU-1SA-020-024-034",
+ "core_de": "Davids Platz am Tisch bleibt leer, und Sauls Zorn entbrennt gegen Jonatan. Saul sagt, dass David den Tod verdient hat, und wirft den Speer nach Jonatan; Jonatan erkennt, dass es von seinem Vater beschlossen ist, David zu töten.",
+ "gist_de": "Davids Platz am Tisch des Königs bleibt leer. Saul sagt zu Jonatan, dass David den Tod verdient hat, und wirft den Speer nach Jonatan; Jonatan erkennt, dass es von seinem Vater beschlossen ist, David zu töten.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Erster Tag – zweiter Tag – Speer – Jonatans Zorn",
+    "range": "1SA.20.24-1SA.20.34",
+    "elements": [
+     {
+      "label": "David versteckt sich auf dem Feld; am Neumond setzt sich der König zur Mahlzeit, Jonatan steht auf, Abner setzt sich neben Saul, und Davids Platz bleibt leer",
+      "ref": "1SA.20.24-1SA.20.25",
+      "role": "Neumond"
+     },
+     {
+      "label": "Saul sagt an jenem Tag nichts; er sagt sich, dass es ein Zufall ist und dass David nicht rein ist",
+      "ref": "1SA.20.26",
+      "role": "Sauls Schweigen"
+     },
+     {
+      "label": "Am Tag nach dem Neumond bleibt Davids Platz wieder leer, und Saul redet mit Jonatan darüber",
+      "ref": "1SA.20.27-1SA.20.32",
+      "role": "Zweiter Tag",
+      "child": "s2"
+     },
+     {
+      "label": "Saul wirft den Speer nach Jonatan, um ihn zu treffen, und Jonatan erkennt, dass es von seinem Vater beschlossen ist, David zu töten",
+      "ref": "1SA.20.33",
+      "role": "Speer"
+     },
+     {
+      "label": "Jonatan steht in glühendem Zorn vom Tisch auf und isst nichts; denn es schmerzt ihn wegen David, weil sein Vater ihn beschimpft hat",
+      "ref": "1SA.20.34",
+      "role": "Jonatans Zorn"
+     }
+    ],
+    "features": {
+     "chronology": [
+      {
+       "refs": [
+        "1SA.20.24",
+        "1SA.20.27",
+        "1SA.20.34"
+       ],
+       "note": "Der Neumond und der Tag danach, der zweite Tag des Neumonds."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "leer bleiben, vermissen",
+       "refs": [
+        "1SA.20.6",
+        "1SA.20.18",
+        "1SA.20.25",
+        "1SA.20.27"
+       ],
+       "role": "dasselbe hebräische Verb: zuerst in Davids und Jonatans Verabredung, dann an beiden Tagen von Davids Platz"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "1SA.20.25",
+       "note": "Warum Jonatan aufsteht, sagt der Text nicht (Entscheid beim Vers)."
+      },
+      {
+       "ref": "1SA.20.34",
+       "note": "Offen ist, wen Saul beschimpft hat, David oder Jonatan (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.20.7"
+       ],
+       "kind": "Rückbezug",
+       "note": "David hat gesagt: Wird Saul sehr zornig, ist das Böse von ihm beschlossen."
+      },
+      {
+       "refs": [
+        "1SA.18.11",
+        "1SA.19.10"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort hat Saul David mit dem Speer treffen wollen; hier wirft er ihn nach seinem eigenen Sohn."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Saul und Jonatan",
+    "range": "1SA.20.27-1SA.20.32",
+    "elements": [
+     {
+      "label": "fragt, warum der Sohn Isais weder gestern noch heute zum Essen gekommen ist",
+      "ref": "1SA.20.27",
+      "role": "Saul"
+     },
+     {
+      "label": "sagt, dass David dringend gebeten hat, zum Schlachtopfer der Sippe nach Betlehem gehen zu dürfen, und dass er deshalb nicht gekommen ist",
+      "ref": "1SA.20.28-1SA.20.29",
+      "role": "Jonatan"
+     },
+     {
+      "label": "beschimpft Jonatan und wirft ihm vor, dass er den Sohn Isais erwählt, sich und seiner Mutter zur Schande",
+      "ref": "1SA.20.30",
+      "role": "Saul"
+     },
+     {
+      "label": "sagt: Solange der Sohn Isais auf der Erde lebt, haben weder Jonatan noch Jonatans Königtum Bestand; Jonatan soll ihn holen lassen, denn er hat den Tod verdient",
+      "ref": "1SA.20.31",
+      "role": "Saul"
+     },
+     {
+      "label": "fragt: «Warum soll er getötet werden? Was hat er getan?»",
+      "ref": "1SA.20.32",
+      "role": "Jonatan"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SAUL",
+       "to": "FIG-JONATAN",
+       "refs": [
+        "1SA.20.27",
+        "1SA.20.30-1SA.20.31"
+       ]
+      },
+      {
+       "who": "FIG-JONATAN",
+       "to": "FIG-SAUL",
+       "refs": [
+        "1SA.20.28-1SA.20.29",
+        "1SA.20.32"
+       ]
+      }
+     ],
+     "stance": [
+      {
+       "refs": [
+        "1SA.20.27",
+        "1SA.20.30-1SA.20.31"
+       ],
+       "note": "Saul sagt «der Sohn Isais», Jonatan sagt «David»."
+      },
+      {
+       "ref": "1SA.20.31",
+       "note": "Dass David den Tod verdient hat, ist Sauls Urteil, nicht das des Erzählers (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.20.6"
+       ],
+       "kind": "Rückbezug",
+       "note": "So hat David es mit Jonatan abgemacht; Jonatan erzählt es Saul ausführlicher."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.20.24-1SA.20.29",
+   "text_de": "Am Neumond und am Tag danach bleibt Davids Platz leer; Saul fragt Jonatan nach dem Sohn Isais, und Jonatan sagt, dass David dringend gebeten hat, nach Betlehem gehen zu dürfen.",
+   "reason_de": "Anfang: Der Plan wird ausgeführt (Kriterium 3).",
+   "keywords": [
+    "der Platz Davids blieb leer",
+    "Warum ist der Sohn Isais weder gestern noch heute zum Essen gekommen",
+    "nach Betlehem gehen zu dürfen"
+   ]
+  },
+  {
+   "reference": "1SA.20.30-1SA.20.31",
+   "text_de": "Saul beschimpft Jonatan und sagt: Solange der Sohn Isais lebt, haben weder Jonatan noch sein Königtum Bestand; Jonatan soll ihn holen lassen, denn er hat den Tod verdient.",
+   "reason_de": "Höhepunkt in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "der Zorn Sauls entbrannte gegen Jonatan",
+    "haben weder du noch dein Königtum Bestand",
+    "er hat den Tod verdient"
+   ]
+  },
+  {
+   "reference": "1SA.20.32-1SA.20.34",
+   "text_de": "Jonatan fragt, was David getan hat; Saul wirft den Speer nach Jonatan, und Jonatan erkennt, dass es von seinem Vater beschlossen ist, David zu töten.",
+   "reason_de": "Wendepunkt und Ausgang (Kriterien 1, 3 und 4).",
+   "keywords": [
+    "Warum soll er getötet werden",
+    "warf Saul den Speer nach ihm",
+    "dass es von seinem Vater beschlossen war"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wer wo am Tisch sitzt (20,25), steht nur in der Struktur"
+ ],
+ "persons": [
+  "FIG-SAUL",
+  "FIG-JONATAN",
+  "FIG-DAVID",
+  "FIG-ABNER"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.20.24-1SA.20.34",
+   "fingerprint": "0d6d6344859f54a6"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Sauls Fragen und Vorwurf, Jonatans Antworten und der Speer an 20,24–34 geprüft: Sprecher und Zuordnung stimmen; Sauls Urteil steht als sein Wort. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung in beiden Sprachen: Jonatan steht vom Tisch auf; «er» konnte auch Saul oder David meinen (20,34)"
+  ]
+ }
+}
