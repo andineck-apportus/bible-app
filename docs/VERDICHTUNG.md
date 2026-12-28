@@ -99,6 +99,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    (`speakers`: «Erzähler, der sich mit «wir» zu den Reisenden zählt»), nicht in der Zusammenfassung. Wer gemeint ist, bleibt offen, wenn der Text es nicht sagt.
 13. **Jede Zusammenfassung ist für sich verständlich** (2026-12-28). Sie nennt die Handelnden am Anfang mit Namen, nicht mit
    «sie» oder «dieses Wort» im Rückgriff auf den Abschnitt davor; sagt der Text selbst nicht, wer gemeint ist, bleibt das so.
+   Ein Ausdruck, der ohne sein Kapitel nicht verständlich ist («Gnadenwerk», [[2CO.8.6]]), bekommt auf Buchebene eine Beifügung
+   aus dem Text («ihre Gabe für die Heiligen», [[2CO.8.20]]).
    Titel und Kurzsätze geben Ankündigungen als Ankündigung wieder wie die Zusammenfassung («Der Herr will Paulus zu den
    Heiden senden», [[ACT.22.21]]).
 14. **Heilungen und Auferweckungen durch Apostel** (2026-12-28). Es steht, was sie tun und sagen und was geschieht («Petrus
