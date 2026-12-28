@@ -21,7 +21,7 @@ REFLECTIONS = [
      "question_de": "Wie würde Diotrephes diesen Konflikt erzählen?",
      "note_de": "Wir hören nur die Sicht des Ältesten ([[3JN.1.9-3JN.1.10]]); eine Antwort des Diotrephes ist nicht überliefert.",
      "gsw": {"question_de": "Wie würd de Diotrephes dä Konflikt verzelle?",
-             "note_de": "Mir ghöred nu d Sicht vom Eltischte ([[3JN.1.9-3JN.1.10]]); e Antwort vom Diotrephes isch nöd überliferet."}},
+             "note_de": "Mir ghöred nur d Sicht vom Eltischte ([[3JN.1.9-3JN.1.10]]); e Antwort vom Diotrephes isch nöd überliferet."}},
     {"id": "REFL-3JN-0002", "subject": "SUM-BOOK-3JN", "order": 2,
      "question_de": "Was bedeutet es, die Tür für Fremde offen zu halten?",
      "note_de": "Gaius handelt treu an Geschwistern, «und noch dazu an Fremden» ([[3JN.1.5]]).",

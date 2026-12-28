@@ -83,7 +83,7 @@ REFLECTIONS = [
      "question_de": "Ist der Fisch eine Strafe oder eine Rettung?",
      "note_de": "Der Text sagt nur: «JHWH bestimmte einen grossen Fisch, um Jona zu verschlingen» ([[JON.1.17]]).",
      "gsw": {"question_de": "Isch de Fisch e Strof oder e Rettig?",
-             "note_de": "De Text seit nu: «JHWH hät en grosse Fisch bstellt, dass er de Jona verschluckt» ([[JON.1.17]])."}},
+             "note_de": "De Text seit nur: «JHWH hät en grosse Fisch bstellt, dass er de Jona verschluckt» ([[JON.1.17]])."}},
     {"id": "REFL-JON-0014", "subject": "TU-JON-001-017-017", "order": 2,
      "question_de": "Was geschieht in drei Tagen, in denen äusserlich nichts geschieht?",
      "note_de": "Jona ist «drei Tage und drei Nächte» im Bauch des Fisches ([[JON.1.17]]).",
@@ -94,7 +94,7 @@ REFLECTIONS = [
      "question_de": "Wann hast du aus einer Tiefe heraus gerufen – und wer hat dich gehört?",
      "note_de": "Jona betet: «Ich rief aus meiner Not zu JHWH, und er antwortete mir» ([[JON.2.2]]).",
      "gsw": {"question_de": "Wänn häsch du us ere Tüüfi use grüeft – und wär hät dich ghört?",
-             "note_de": "De Jona bätet: «Ich han i minere Not zu JHWH grüeft, und er hät mir gantwortet» ([[JON.2.2]])."}},
+             "note_de": "De Jona bättet: «Ich han i minere Not zu JHWH grüeft, und er hät mir gantwortet» ([[JON.2.2]])."}},
     {"id": "REFL-JON-0016", "subject": "TU-JON-002-001-009", "order": 2,
      "question_de": "Welche Worte dieses Gebets könntest du mitbeten, welche nicht?",
      "note_de": "Das Gebet klagt («Verstossen bin ich aus deinen Augen», [[JON.2.4]]) und dankt («Die Rettung gehört JHWH», [[JON.2.9]]).",
@@ -124,7 +124,7 @@ REFLECTIONS = [
      "question_de": "Warum ist Jonas Botschaft so kurz?",
      "note_de": "Im hebräischen Text sind es nur fünf Wörter ([[JON.3.4]]); von Umkehr oder Gnade sagt Jona nichts.",
      "gsw": {"question_de": "Wieso isch d Botschaft vom Jona so churz?",
-             "note_de": "Im hebräische Text sind s nu föif Wörter ([[JON.3.4]]); vo Umkehr oder Gnad seit de Jona nüüt."}},
+             "note_de": "Im hebräische Text sind s nur föif Wörter ([[JON.3.4]]); vo Umkehr oder Gnad seit de Jona nüüt."}},
     # 3,5–10
     {"id": "REFL-JON-0022", "subject": "TU-JON-003-005-010", "order": 1,
      "question_de": "«Wer weiss, ob Gott umkehrt» – worauf hofft der König?",
@@ -166,7 +166,7 @@ REFLECTIONS = [
     {"id": "REFL-JON-0029", "subject": "TU-JON-004-005-011", "order": 3,
      "question_de": "Wem gilt dein Mitleid – und wem gilt es nicht?",
      "note_de": "Gott vergleicht Jonas Mitleid mit dem Rizinus mit seinem eigenen Mitleid mit Ninive ([[JON.4.10-JON.4.11]]).",
-     "gsw": {"question_de": "Wem gilt dis Mitleid – und wem gilt s nöd?",
+     "gsw": {"question_de": "Wäm gilt dis Mitleid – und wäm gilt s nöd?",
              "note_de": "Gott vergliicht s Mitleid vom Jona mit em Rizinus mit sim eigete Mitleid mit Ninive ([[JON.4.10-JON.4.11]])."}},
 ]
 

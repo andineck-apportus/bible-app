@@ -166,7 +166,7 @@ GSW = {
  "JHN.1.5": "Und{1} [s Liecht]{2,3} [schiint]{7} [i]{4} [de Fiischteri]{5,6}, und{8} [d Fiischteri]{9,10} [hät]{13} [s]{11} [nöd]{12} [packt]{13}.",
  "JHN.1.6": "[Es hät]{1} [en Mänsch]{2} [gää]{1}, [vo]{4} [Gott]{5} [gschickt]{3}; [er hät]{7} [Johannes]{8} [gheisse]{6}.",
  "JHN.1.7": "[Dä]{1} [isch]{2} [zum]{3} [Züügnis]{4} [choo]{2}: [Er hät söle]{5} [vom]{7,8} [Liecht]{9} [Züügnis gää]{6}, [damit]{10} [alli]{11} [dur]{13} [ihn]{14} [zum Glaube chömed]{12}.",
- "JHN.1.8": "[Er]{3} [isch]{2} [nöd]{1} [s Liecht]{4,5} [gsii]{2}; [er hät]{7} [nu]{6} [söle]{7} [vom]{9,10} [Liecht]{11} [Züügnis gää]{8}.",
+ "JHN.1.8": "[Er]{3} [isch]{2} [nöd]{1} [s Liecht]{4,5} [gsii]{2}; [er hät]{7} [nur]{6} [söle]{7} [vom]{9,10} [Liecht]{11} [Züügnis gää]{8}.",
  "JHN.1.9": "[S]{2,4} [wahr]{5} [Liecht]{3}, [wo]{6} [jede]{8} [Mänsch]{9} [erlüüchtet]{7}, [isch]{1} [i]{11} [d Wält]{12,13} [choo]{10}.",
  "JHN.1.10": "[Er isch]{4} [i]{1} [de Wält]{2,3} [gsii]{4}, und{5} [d Wält]{6,7} [isch]{10} [dur]{8} [ihn]{9} [worde]{10}, und{11} doch [hät]{16} [d Wält]{12,13} [en]{14} [nöd]{15} [erchännt]{16}.",
  "JHN.1.11": "[Er isch]{4} [zu]{1} [sim Eigete]{2,3} [choo]{4}, und{5} [di Sine]{6,7} [händ]{10} [en]{8} [nöd]{9} [ufgnoo]{10}.",
@@ -201,7 +201,7 @@ GSW = {
  "JHN.1.40": "[De Andreas]{2}, [de Brüeder]{3,4} [vom Simon]{5} [Petrus]{6}, [isch]{1} [eine]{7} [vo]{8} [dene]{9} [zwei]{10} [gsii]{1}, [wo]{11} s [vom]{13} [Johannes]{14} [ghört händ]{12} und{15} [ihm]{17} [nachegange sind]{16}.",
  "JHN.1.41": "[Dä]{2} [findet]{1} [zerscht]{3} [sin eigete]{6,7} [Brüeder]{4,5}, [de Simon]{8}, und{9} [seit]{10} [zu ihm]{11}: «[Mir händ]{12} [de Messias]{13,14} [gfunde]{12}» ([das]{15} [heisst]{16} [übersetzt]{17}: [Christus]{18}).",
  "JHN.1.42": "[Er hät]{1} [en]{2} [zu]{3,4} Jesus{5} [bracht]{1}. [Jesus]{8,9} [hät]{6} [en]{7} [aagluegt]{6} und [gseit]{10}: «[Du]{11} [bisch]{12} [de Simon]{13}, [de Sohn]{14,15} [vom Johannes]{16}; [du]{17} [wirsch]{18} [Kephas]{19} [heisse]{18}» ([das]{20} [heisst übersetzt]{21}: [Petrus]{22}).",
- "JHN.1.43": "[Am nächschte Tag]{1,2} [hät er]{3} [uf]{5} [Galiläa]{6,7} [wele]{3} [ufbreche]{4}. Und{8} [er findet]{9} [de Philippus]{10}, und{11} [Jesus]{14,15} [seit]{12} [zu ihm]{13}: «[Chumm]{16} [mir]{17} [nache]{16}!»",
+ "JHN.1.43": "[Am nächschte Tag]{1,2} [hät er]{3} [uf]{5} [Galiläa]{6,7} [wele]{3} [ufbräche]{4}. Und{8} [er findet]{9} [de Philippus]{10}, und{11} [Jesus]{14,15} [seit]{12} [zu ihm]{13}: «[Chumm]{16} [mir]{17} [nache]{16}!»",
  "JHN.1.44": "[De Philippus]{3,4} [isch]{1} [aber]{2} [vo]{5} [Betsaida]{6} [gsii]{1}, [us]{7} [de]{8} [Stadt]{9} [vom Andreas]{10} und{11} [vom Petrus]{12}.",
  "JHN.1.45": "[De Philippus]{2} [findet]{1} [de Natanaël]{3,4} und{5} [seit]{6} [zu ihm]{7}: «[Mir händ dä gfunde]{17}, [vo däm]{8} [de Mose]{10} [im]{11,12} [Gsetz]{13} [gschribe hät]{9}, und{14} [d Prophete]{15,16} au: [Jesus]{18}, [de Sohn]{19} [vom Josef]{20,21}, [dä]{22} [vo]{23} [Nazaret]{24}.»",
  "JHN.1.46": "Und{1} [de Natanaël]{4} [hät]{2} [zu ihm]{3} [gseit]{2}: «[Cha]{7} [us]{5} [Nazaret]{6} [öppis]{8} [Guets]{9} [choo]{10}?» [De Philippus]{13,14} [seit]{11} [zu ihm]{12}: «[Chumm]{15} und{16} [lueg]{17}!»",
@@ -463,9 +463,9 @@ DEC_DE = [
 
 DEC_GSW = [
  ("JHN.1.1", "s Wort", "literal", "λόγος", None, ["de Logos", "d Red"],
-  "Grundentscheid fürs ganz Evangelium: λόγος heisst «Wort, Red», i de griechische Philosophie au «Vernunft». De Prolog nimmt [[GEN.1.1]] uf («Im Aafang») und s Wort, wo Gott dur s alles erschafft ([[PSA.33.6]]). Als Titel staat s Wort nu im Prolog; susch heisst λόγος s gredt Wort und isch au «Wort» widergää. Bis [[JHN.1.5]] «es», ab [[JHN.1.10]] «er, en», wil de Text dört vo ere Person redt."),
+  "Grundentscheid fürs ganz Evangelium: λόγος heisst «Wort, Red», i de griechische Philosophie au «Vernunft». De Prolog nimmt [[GEN.1.1]] uf («Im Aafang») und s Wort, wo Gott dur s alles erschafft ([[PSA.33.6]]). Als Titel staat s Wort nur im Prolog; susch heisst λόγος s gredt Wort und isch au «Wort» widergää. Bis [[JHN.1.5]] «es», ab [[JHN.1.10]] «er, en», wil de Text dört vo ere Person redt."),
  ("JHN.1.1", "s Wort isch Gott gsii", "interpretive", "θεὸς ἦν ὁ λόγος", "Gott isch s Wort gsii", ["s Wort isch göttlich gsii", "en Gott isch s Wort gsii"],
-  "θεός staat voraa und ohni Artikel, ὁ λόγος mit Artikel isch s Subjekt. S Wort isch nöd eifach dä Gott, bi däm es isch, aber es wird ihm zuegsproche, was Gott isch. «Göttlich» schwächt nach verbreitetem Urteil ab; «en Gott» händ nu einzelni Übersetzige. Redaktionelle Entscheid."),
+  "θεός staat voraa und ohni Artikel, ὁ λόγος mit Artikel isch s Subjekt. S Wort isch nöd eifach dä Gott, bi däm es isch, aber es wird ihm zuegsproche, was Gott isch. «Göttlich» schwächt nach verbreitetem Urteil ab; «en Gott» händ nur einzelni Übersetzige. Redaktionelle Entscheid."),
  ("JHN.1.3", "rein gar nüüt", "adapted", "οὐδὲ ἕν", "nöd emal eis", ["nüüt", "kei einzigs Ding"],
   "οὐδὲ ἕν betont: «nöd emal eis». I de Mundart seit me das eso: «rein gar nüüt»."),
  ("JHN.1.3", "Was worde isch", "interpretive", "ὃ γέγονεν", None, ["… und ohni es isch rein gar nüüt worde, was worde isch. In ihm isch Läbe gsii"],
@@ -492,7 +492,7 @@ DEC_GSW = [
   "μονογενής heisst «einzig i sinere Art, einzigs Chind». «Sohn» staat da nöd im Text. Gliich i [[JHN.1.18]], [[JHN.3.16]], [[JHN.3.18]]."),
  ("JHN.1.16", "Gnad um Gnad", "interpretive", "χάριν ἀντὶ χάριτος", "Gnad statt Gnad", ["Gnad über Gnad"], None),
  ("JHN.1.18", "de Einzig, Gott,", "interpretive", "μονογενὴς θεὸς", "einzig gebore Gott", ["de einzig Sohn, wo Gott isch"],
-  "De SBLGNT list μονογενὴς θεός (lueg d Alternative zur Läsart «de einzig Sohn»). D Kommas trenned di zwei Wort, damit nöd de Iidruck vomene zweite Gott näbem Vatter entstaat; redaktionelle Entscheid."),
+  "De SBLGNT list μονογενὴς θεός (lueg d Alternative zur Läsart «de einzig Sohn»). D Kommas tränned di zwei Wort, damit nöd de Iidruck vomene zweite Gott näbem Vatter entstaat; redaktionelle Entscheid."),
  ("JHN.1.18", "hät vo ihm verzellt", "interpretive", "ἐξηγήσατο", "hät usgleit", ["hät Bricht gää", "hät en bekannt gmacht"],
   "ἐξηγέομαι heisst «verzelle, uslegge». Es Objekt fehlt im Griechische; «vo ihm» isch ergänzt, gmeint isch Gott, wo niemer gseh hät."),
  ("JHN.1.19", "d Jude", "interpretive", "οἱ Ἰουδαῖοι", None, ["di jüdische Behörde", "di jüdische Füerer"],
@@ -795,11 +795,11 @@ NOTES_GSW = [
   "CNTR-Transkriptione, nöd uf eigeter Prüefig vo de Handschrifte."),
  ("Grundentscheid fürs ganz Johannesevangelium (usfüerlich i de hochtüütsche translation_notes): λόγος «s Wort»; φῶς «Liecht», "
   "σκοτία «Fiischteri»; κόσμος «Wält»; δόξα «Herrlichkeit»; σημεῖον «Zeiche», nöd «Wunder»; μένω «bliibe» (au «Wo bliibsch?», [[JHN.1.38]]); ἀμὴν ἀμήν "
-  "«Amen, amen, ich säge öi / dir»; ἐγώ εἰμι «Ich bi …» (als Antwort «Ich bi s», absolut «ich bi»); ἀγαπάω «liebe», φιλέω «gern haa»; δόξα nu bim Aasehe vo Mänsche «Ehr»; ὑψόω «erhöche»; ἄνωθεν «vo obe»; παράκλητος «Biistand»; "
+  "«Amen, amen, ich säge öi / dir»; ἐγώ εἰμι «Ich bi …» (als Antwort «Ich bi s», absolut «ich bi»); ἀγαπάω «liebe», φιλέω «gern haa»; δόξα nur bim Aasehe vo Mänsche «Ehr»; ὑψόω «erhöche»; ἄνωθεν «vo obe»; παράκλητος «Biistand»; "
   "οἱ Ἰουδαῖοι wörtlich «d Jude» (Düütigsentscheid, lueg decisions)."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel («Jesus», «de Johannes»); Gott heisst «Gott», de Vatter «de Vatter»; Perfekt statt Präteritum; "
-  "«wo» als Relativwort; kei Genitiv («s Lamm vo Gott»); «öis», «öi»; Künftigs meischtens im Präsens; Passiv nu, wo s de "
+  "«wo» als Relativwort; kei Genitiv («s Lamm vo Gott»); «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
   "Urtext bruucht (göttlichs Passiv)."),
  ("Redegränze: S Griechisch hät kei Aafüerigszeiche. D Übersetzig laat d Red vo Jesus bis [[JHN.3.21]] und die vom Täufer bis "
   "[[JHN.3.36]] laufe; öb dört de Evangelischt erklärt, isch offe."),

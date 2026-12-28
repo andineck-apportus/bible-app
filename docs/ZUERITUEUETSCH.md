@@ -210,6 +210,33 @@ Eigenname ist (z. B. Buchtitel); im Bibeltext nicht.
 Diese Formen meldet und ersetzt `scripts/mundart.py`; `scripts/authoring/mundart_angleichen.py` wendet sie auf den ganzen Bestand samt
 Wortzuordnung und Quellen an.
 
+### Festlegungen aus dem Vergleich mit echten Texten (2026-12-28)
+
+Massstab für Wörter, zu denen die Regeln oben nichts sagen oder die im Bestand verschieden geschrieben waren (Anregung Andi Neck: «echt geschriebene Blogs, Kolumnen»):
+Zuerst zählt, was Leute aus dem Raum Zürich heute schreiben, danach die einheitliche Form in unseren Büchern. Gezählt wird, **in wie vielen Texten** eine Form
+steht, nicht wie oft. Aus den Texten wird nichts übernommen. Muttersprachlich geprüft ist die Liste nicht.
+
+- **Verglichen:** 327 Artikel «uf Züritüütsch» der [Alemannischen Wikipedia](https://als.wikipedia.org/wiki/Kategorie:Artikel_uf_Züritüütsch) (rund 250 000 Wörter),
+  zwei Reiseblogs, die [Predigt zum Bibelsonntag 2017 in Rorbas](https://www.die-bibel.ch/wp-content/uploads/2018/07/Dialektpredigt_Bibelsonntag_2017.pdf), die
+  [Leseprobe von Josua Boeschs Johannesevangelium](https://www.tvz-verlag.ch/_files_media/leseproben/9783290184803.pdf), Texte von
+  [Walter Hegetschweiler](https://mundartforum.ch/hegetschweiler/) und das [Slängikon von zuri.net](https://zuri.net/de/zurich/sl%C3%A4ngikon-smalltalk.htm).
+- **Grenzen:** Aktuelle Blogs und Kolumnen aus Zürich fanden sich kaum; bei den Reiseblogs ist die Herkunft nicht belegt, die Wikipedia schreibt eher traditionell.
+
+| Wort | Form | Begründung |
+|---|---|---|
+| nur | `nur` (`nöd nur mini Füess`) | Andi Neck 2026-12-28; so auch die Blogs und Hegetschweiler. `nume` ist ebenfalls richtig, `nu` in echten Texten häufig (auch `nöd nu`); eine Regel nach dem folgenden Laut zeigt sich nicht. Damit der Text einheitlich ist, steht überall `nur`. Das Nomen bleibt: `im Nu`. |
+| Gebet, beten | `s Gebät`, `bätte` | Andi Neck 2026-12-28. Boesch schreibt `Gebätt`; mehr Belege fanden sich nicht. |
+| legen | `legge`, `er leit`, `gleit` | einheitlich in den Vergleichstexten (`ablegge`, `feschtlegge` ebenso); `belege`, `pflege` bleiben |
+| dreissig | `driissg` | langes i, wie `drii` |
+| nicht mehr | `nüme` | häufiger als `nümme` |
+
+**Vokal e oder ä** (aus der Mehrheit im Bestand und den Vergleichstexten): ä in `bräche`, `tränne`, `känne`, `rächne`, `sträng`, `eländ`, `volländet`, `befläckt`, `Schwärt`, `Talänt`;
+e in `werfe`, `Schmerz`, `schnell`, `Quelle`, `Felse`, `sterbe`, `Befehl`, `Fundament`.
+
+**Grundform und Mittelwort auseinanderhalten:** `trete` / `träte`, `häretrete` / `häreträtte`, `priise` / `prise`, `bliibe` / `blibe` (auch `zruggblibe`, `überblibe`).
+
+**Weitere Formen:** `chume ich`, `imene` (nicht «in eme»), `i ere`, `vo ere`, `Ernte`, `Fiind`, `Fride`, `Rue`, `ruehig`, `Ruem`, `Mueter`, `Wohnig`, `Gschwür`, `voruus`, `eme` (nicht «emene»), `irere`, `mues`, `chöne`, `elei`, `dänn`.
+
 **Name (Andi, 2026-11-21):** `Züritüütsch`, `tüütsch`, `Hochtüütsch` mit t (Gallmann; so heissen auch die Zürcher
 Bibelausgaben von Weber und Boesch und Schobingers Grammatik). Fester Name, geht der Regel 1.9 vor.
 

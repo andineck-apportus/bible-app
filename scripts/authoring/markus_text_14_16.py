@@ -202,10 +202,10 @@ GSW = {
  "MRK.14.20": "[Er]{1} [hät]{3} [zu ine]{4} [gseit]{3}: «[Eine]{5} [vo de Zwölf]{6,7}, [eine, wo]{8} [mit]{10} [mir]{11} [i]{12} [d]{13} [Schüssle]{14} [tunkt]{9}. ~2(δέ zeigt de Sprächerwächsel aa; nöd eigens widergää)",
  "MRK.14.21": "[Dänn]{1} [de Mänschesohn]{2,4-6} [gaat]{7} [zwar]{3} [sin Wäg]{7}, [wie]{8} s [über]{10} [en]{11} [gschribe staat]{9}; [aber]{13} [wehe]{12} [däm]{16} [Mänsch]{14,15}, [wo]{17,18} [de Mänschesohn]{19-22} [usliferet]{23}! [Für dä]{25} [wär s besser]{24}, [wänn]{26} [dä]{31} [Mänsch]{29,30} [nie]{27} [gebore worde wär]{28}.»",
  "MRK.14.22": "Und{1} [während si]{3} [am Ässe gsii sind]{2}, [hät er]{4} [Brot]{5} [gnoo]{4}, [de Lobpriis gsproche]{6}, [s broche]{7} und{8} [ine]{10} [gää]{9} und{11} [gseit]{12}: «[Nämed]{13}! [Das]{14} [isch]{15} [min]{18} [Liib]{16,17}.»",
- "MRK.14.23": "Und{1} [er hät]{2} [en Bächer]{3} [gnoo]{2}, [s Dankgebätt gsproche]{4} und [ine]{6} [gää]{5}, und{7} [si händ]{8} [alli]{11} [drus]{9,10} [trunke]{8}.",
+ "MRK.14.23": "Und{1} [er hät]{2} [en Bächer]{3} [gnoo]{2}, [s Dankgebät gsproche]{4} und [ine]{6} [gää]{5}, und{7} [si händ]{8} [alli]{11} [drus]{9,10} [trunke]{8}.",
  "MRK.14.24": "Und{1} [er hät]{2} [zu ine]{3} [gseit]{2}: «[Das]{4} [isch]{5} [mis]{8} [Bluet]{6,7} [vom Bund]{9,10}, [wo]{11} [für]{13} [vili]{14} [vergosse wird]{12}.",
  "MRK.14.25": "[Amen]{1}, [ich säge]{2} [öi]{3}: [Ich trinke]{8} [nie meh]{5-7} [vom]{9,10} [Gwächs]{11} [vom Wiistock]{12,13} [bis]{14} [zu däm]{15,17} [Tag]{16}, [wo]{18} [ich]{20} [s]{19} [nöi]{21} [trinke]{20} [im]{22,23} [Riich]{24} [vo Gott]{25,26}.» ~4(ὅτι leitet di direkt Red ii)",
- "MRK.14.26": "Und{1} [si händ de Lobgsang gsunge]{2} [und sind dänn]{3} [uf de]{4,5} [Ölberg]{6-8} [usegange]{3}.",
+ "MRK.14.26": "Und{1} [si händ de Lobgsang gsunge]{2} [und sind dänn]{3} [uf de]{4,5} [Ölbärg]{6-8} [usegange]{3}.",
  "MRK.14.27": "Und{1} [Jesus]{4,5} [seit]{2} [zu ine]{3}: «[Ir chömed]{8} [alli]{7} [z Fall]{8}, dänn{9} [es staat gschribe]{10}: ‹[Ich schlaa]{11} [de Hirt]{12,13}, und{14} [d Schaf]{15,16} [wärded verströit]{17}.› ~6(ὅτι leitet di direkt Red ii)",
  "MRK.14.28": "[Aber]{1} [wänn]{2,3} [ich]{5} [uferweckt worde bi]{4}, [gaa ich]{6} [öi]{7} [voruus]{6} [nach]{8} [Galiläa]{9,10}.»",
  "MRK.14.29": "[De Petrus]{1,3} [hät]{4} [aber]{2} [zuen em]{5} [gseit]{4}: «[Au wänn]{6,7} [alli]{8} [z Fall chömed]{9}, [ich]{12} [aber]{10} [nöd]{11}!»",
@@ -250,13 +250,13 @@ GSW = {
  "MRK.14.68": "[Er]{1} [hät s]{3} [aber]{2} [abgstritte]{3} [und gseit]{4}: «[Ich weiss]{6} [nöd]{5} [und verstaa]{8} [nöd]{7}, [was]{10} [du]{9} [seisch]{11}.» Und{12} [er isch]{13} [use]{14} [in]{15} [de]{16} [Vorhof]{17} [gange]{13}; und{18} [en Güggel]{19} [hät gchräht]{20}.",
  "MRK.14.69": "Und{1} [wo]{4} [d Magd]{2,3} [en]{5} [gseh hät]{4}, [hät si]{6} [wider]{7} [aagfange]{6}, [de Umstehende]{9,10} [z säge]{8}: «[Dä]{12} [isch]{15} [eine vo]{13} [ine]{14}!» ~11(ὅτι leitet di direkt Red ii)",
  "MRK.14.70": "[Er]{1} [hät s]{4} [aber]{2} [wider]{3} [abgstritte]{4}. Und{5} [churz]{7} [druf]{6} [händ]{11} [d Umstehende]{9,10} [wider]{8} [zum Petrus]{12,13} [gseit]{11}: «[Du bisch]{17} [würkli]{14} [eine vo]{15} [ine]{16}; [du bisch]{21} [ja]{19} [au]{18} [en Galiläer]{20}, und{22} [dini]{25} [Sprach]{23,24} [passt dezue]{26}!»",
- "MRK.14.71": "[Er]{1} [hät]{3} [aber]{2} [aagfange]{3}, [sich z verflueche]{4} und{5} [z schwöre]{6}: «[Ich kenne]{9} [dä]{12} [Mänsch]{10,11} [nöd]{8}, [wo ir vo ihm]{13} [reded]{14}!» ~7(ὅτι leitet di direkt Red ii)",
+ "MRK.14.71": "[Er]{1} [hät]{3} [aber]{2} [aagfange]{3}, [sich z verflueche]{4} und{5} [z schwöre]{6}: «[Ich känne]{9} [dä]{12} [Mänsch]{10,11} [nöd]{8}, [wo ir vo ihm]{13} [reded]{14}!» ~7(ὅτι leitet di direkt Red ii)",
  "MRK.14.72": "Und{1} [grad]{2} [hät]{6} [en Güggel]{5} [zum zweite Mal]{3,4} [gchräht]{6}. Und{7} [de Petrus]{9,10} [hät sich]{8} [as]{11} [Wort]{12} [erinneret]{8}, [wie]{13} [Jesus]{16,17} [zuen em]{15} [gseit hät]{14}: «[Bevor]{19} [en Güggel]{20} [zweimal]{22} [chräht]{21}, [verleugnisch du]{25} [mich]{24} [drümal]{23}.» Und{26} [er hät dra dänkt]{27} und [hät briegget]{28}. ~18(ὅτι leitet di direkt Red ii)",
  # ------------------------------------------------------------ Kapitel 15
  "MRK.15.1": "Und{1} [grad]{2} [am Morge früe]{3} [händ]{5} [d Hoheprieschter]{6,7} [mit]{8} [de Ältischte]{9,10} und{11} [Schriftglehrte]{12} und{13} [de ganz]{14,15} [Hohe Rat]{16} [en Bschluss]{4} [gfasst]{5}; [si händ]{17} [Jesus]{18,19} [gfesslet]{17}, [abgfüert]{20} und{21} [em Pilatus]{23} [usgliferet]{22}.",
  "MRK.15.2": "Und{1} [de Pilatus]{4,5} [hät]{2} [en]{3} [gfröget]{2}: «[Bisch]{7} [du]{6} [de Chönig]{8,9} [vo de Jude]{10,11}?» [Und]{13} [er]{12} [git]{14,16} [em]{15} [zur Antwort]{14,16}: «[Du]{17} [seisch es]{18}.»",
  "MRK.15.3": "Und{1} [d Hoheprieschter]{4,5} [händ]{2} [en]{3} [wäge vilne Sache]{6} [aagchlagt]{2}.",
- "MRK.15.4": "[Dänn]{2} [hät]{5} [de Pilatus]{1,3} [en]{6} [wider]{4} [gfröget]{5}: «[Gisch]{9} [kei]{8,10} [Antwort]{9}? [Lueg]{11}, [was si]{14} [dir]{13} [alles]{12} [vorwärfed]{14}!» ~7(λέγων leitet di direkt Red ii)",
+ "MRK.15.4": "[Dänn]{2} [hät]{5} [de Pilatus]{1,3} [en]{6} [wider]{4} [gfröget]{5}: «[Gisch]{9} [kei]{8,10} [Antwort]{9}? [Lueg]{11}, [was si]{14} [dir]{13} [alles]{12} [vorwerfed]{14}!» ~7(λέγων leitet di direkt Red ii)",
  "MRK.15.5": "[Jesus]{1,3} [hät]{6} [aber]{2} [nüüt meh]{4,5} [gantwortet]{6}, [so dass]{7} [de Pilatus]{9,10} [gstuunt hät]{8}.",
  "MRK.15.6": "[Zum]{1} [Fäscht]{3} [hät er]{4} [ine]{5} [aber]{2} [jedesmal en]{6} [Gfangne]{7} [freiglaa]{4}, [wo]{8} [si sich gwünscht händ]{9}.",
  "MRK.15.7": "[Es hät]{1} [aber]{2} [eine]{3} [gää]{1}, [wo]{3} [Barabbas]{5} [gheisse hät]{4}; [dä isch]{9} [mit]{6} [de Ufständische]{7,8} [gfange gsii]{9}, [wo]{10} [bim]{11,12} [Ufstand]{13} [en Mord]{14} [begange ghaa händ]{15}.",
@@ -317,7 +317,7 @@ GSW = {
  "MRK.16.15": "Und{1} [er hät]{2} [zu ine]{3} [gseit]{2}: «[Gönd]{4} [i]{5} [di ganz]{6,8} [Wält]{7} und [verchünded]{9} [s Evangelium]{10,11} [de ganze]{12,13} [Schöpfig]{14}.",
  "MRK.16.16": "[Wär]{1} [glaubt]{2} und{3} [sich taufe laat]{4}, [wird grettet]{5}; [wär]{6} [aber]{7} [nöd glaubt]{8}, [wird verurteilt]{9}.",
  "MRK.16.17": "[Die]{5} [Zeiche]{1} [aber]{2} [begleited]{6} [die]{3}, [wo glaubed]{4}: [I]{7} [mim]{10} [Name]{8,9} [triibed si]{12} [Dämone]{11} [uus]{12}, [si reded]{14} [i nöie]{15} [Sprache]{13},",
- "MRK.16.18": "[Schlange]{1} [nämed si i d Händ]{2}, [und wänn]{3} [si]{6} [öppis]{5} [Tödlichs]{4} [trinked]{6}, [schadet s]{10} [ine]{9} [sicher nöd]{7,8}; [Chranke]{11,12} [leged si]{14} [d Händ]{13} [uuf]{14}, und{15} [die wärded gsund]{16,17}.»",
+ "MRK.16.18": "[Schlange]{1} [nämed si i d Händ]{2}, [und wänn]{3} [si]{6} [öppis]{5} [Tödlichs]{4} [trinked]{6}, [schadet s]{10} [ine]{9} [sicher nöd]{7,8}; [Chranke]{11,12} [legged si]{14} [d Händ]{13} [uuf]{14}, und{15} [die wärded gsund]{16,17}.»",
  "MRK.16.19": "[Wo]{6,7} [de Herr]{1,4} [Jesus]{5} [also]{2,3} [mit ine]{9} [gredt hät]{8}, [isch er]{10} [in]{11} [Himmel]{12,13} [ufgnoo worde]{10} und{14} [hät sich]{15} [rächts]{16,17} [vo Gott]{18,19} [gsetzt]{15}.",
  "MRK.16.20": "[Si]{1} [sind]{3} [aber]{2} [uszoge]{3} und [händ]{4} [überall]{5} [verchündet]{4}; [de Herr]{6,7} [hät mitgschaffet]{8} und{9} [s Wort]{10,11} [bestätiget]{12} [dur]{13} [d]{14} [Zeiche]{16}, [wo dezue choo sind]{15}.⟧",
 }
@@ -466,7 +466,7 @@ ALTS = [
   ["Der Zusatz entspricht dem Wortlaut in [[MAT.26.26]]; Abschreiber haben Paralleltexte oft angeglichen.",
    "Laut der automatischen Zuordnung lesen 01, 02, 03, 04, 05 und 032 ohne «esst»; den Zusatz haben unter den erfassten Texten nur die gedruckten Ausgaben KJTR, RP und Stephanus."],
   ["De Zuesatz entspricht em Wortluut i [[MAT.26.26]]; Abschriiber händ Paralleltext oft aaglichen.",
-   "Nach de automatische Zueornig läsed 01, 02, 03, 04, 05 und 032 ohni «ässed»; de Zuesatz händ under de erfasste Text nu di druckte Usgabe KJTR, RP und Stephanus."]),
+   "Nach de automatische Zueornig läsed 01, 02, 03, 04, 05 und 032 ohni «ässed»; de Zuesatz händ under de erfasste Text nur di druckte Usgabe KJTR, RP und Stephanus."]),
  ("VAR-SBLGNTAPP-MRK-014-024-01:R3", "MRK.14.24", "mein Blut des Bundes", "mein Blut, das des neuen Bundes", "mis Bluet vom Bund", "mis Bluet vom nöie Bund", "mittel",
   "Der Becher wird ausdrücklich mit dem «neuen Bund» verbunden.", "De Bächer wird usdrücklich mit em «nöie Bund» verbunde.",
   {"R1": [("τῆς διαθήκης", "des Bundes", None)], "R2": [("τὸ τῆς διαθήκης", "das des Bundes", "mit Artikel")], "R3": [("τὸ τῆς καινῆς διαθήκης", "das des neuen Bundes", "mit «neu»")]},
@@ -618,9 +618,9 @@ UNITS = [
   "Der Auferstandene erscheint Maria aus Magdala, dann zwei Jüngern unterwegs; man glaubt ihnen nicht. Schliesslich erscheint er den Elf, tadelt ihren Unglauben und sendet sie in alle Welt, das Evangelium zu verkündigen; Zeichen sollen die Glaubenden begleiten. Er wird in den Himmel aufgenommen, die Jünger verkündigen überall. Der SBLGNT setzt den Abschnitt in Doppelklammern ⟦ ⟧ und kennzeichnet ihn damit als spätere Ergänzung; so urteilt die Textforschung weithin, eine Minderheit hält ihn für ursprünglich, viele Kirchen anerkennen ihn als kanonisch. In den CNTR-Transkriptionen von 01 und 03 endet der Text mit [[MRK.16.8]]; 02, 04 und 032 enthalten den Abschnitt (032 mit einem zusätzlichen Einschub nach [[MRK.16.14]]).", None),
 ]
 UNITS_GSW = {
- "TU-MRK-014-001-072": ("Salbig, Abigmahl, Getsemani und Verhör", "Zwei Täg vor em Passa sueched d Hoheprieschter und d Schriftglehrte en Wäg, wie si Jesus mit Lischt chönnted packe und umbringe. E Frau salbt en z Betanie, de Judas bietet aa, en uszlifere. Bim Passamaal seit Jesus, dass eine vo de Zwölf en usliferet, und düütet s Brot und de Bächer uf sin Liib und sis Bluet. Z Getsemani ringt er im Gebätt, während d Jünger schlaafed; er wird gfange gnoo, alli flüchted. Vor em Hohe Rat bekännt er sich als Christus und wird zum Tod verurteilt, während de Petrus en im Hof drümal verleugnet."),
+ "TU-MRK-014-001-072": ("Salbig, Abigmahl, Getsemani und Verhör", "Zwei Täg vor em Passa sueched d Hoheprieschter und d Schriftglehrte en Wäg, wie si Jesus mit Lischt chönnted packe und umbringe. E Frau salbt en z Betanie, de Judas bietet aa, en uszlifere. Bim Passamahl seit Jesus, dass eine vo de Zwölf en usliferet, und düütet s Brot und de Bächer uf sin Liib und sis Bluet. Z Getsemani ringt er im Gebät, während d Jünger schlaafed; er wird gfange gnoo, alli flüchted. Vor em Hohe Rat bekännt er sich als Christus und wird zum Tod verurteilt, während de Petrus en im Hof drümal verleugnet."),
  "TU-MRK-014-001-011": ("D Salbig z Betanie", "Zwüsche em Plan vo de Hoheprieschter und em Aagebot vom Judas staat d Salbig: E Frau ohni Name salbt Jesus mit tüürem Öl. De Vorwurf vo Verschwändig wiist Jesus zrugg: Si heb sin Liib zum voruus für s Begräbnis gsalbet, und wo immer s Evangelium verchündet wärd, wärd me verzelle, was si gmacht hät."),
- "TU-MRK-014-012-021": ("Vorbereitig vom Passamaal und Aasag vo de Usliferig", "Zwei Jünger finded de Ruum, wie s Jesus gseit hät. Bim Ässe seit Jesus, dass eine, wo mit ihm isst, en wird uslifere; de Wäg vom Mänschesohn entspricht de Schrift, aber wehe däm Mänsch, won en usliferet."),
+ "TU-MRK-014-012-021": ("Vorbereitig vom Passamahl und Aasag vo de Usliferig", "Zwei Jünger finded de Ruum, wie s Jesus gseit hät. Bim Ässe seit Jesus, dass eine, wo mit ihm isst, en wird uslifere; de Wäg vom Mänschesohn entspricht de Schrift, aber wehe däm Mänsch, won en usliferet."),
  "TU-MRK-014-022-025": ("Brot und Bächer", "Jesus git s Brot als sin Liib und de Bächer als sis Bluet vom Bund, wo für vili vergosse wird, und luegt voruus uf s nöi Trinke im Riich vo Gott."),
  "TU-MRK-014-026-031": ("Aasag vo de Flucht und de Verleugnig", "Uf em Wäg zum Ölberg seit Jesus mit [[ZEC.13.7]] voruus, dass alli z Fall chömed, und verspricht, ine nach de Uferweckig uf Galiläa voruszgaa. De Petrus beteuret sini Tröii; Jesus seit em sini drüfach Verleugnig aa."),
  "TU-MRK-014-032-042": ("Getsemani", "Jesus bättet i Todesangscht, de Bächer söll a ihm verbii gaa, und git sich doch em Wille vom Vatter häre. Drümal findet er d Jünger am Schlafe; dänn isch d Stund vo de Usliferig da."),
@@ -665,7 +665,7 @@ NOTES_GSW = [
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel («Jesus», «de Petrus»); Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv («s Riich vo Gott»); "
-  "«öis», «öi»; Künftigs meischtens im Präsens; Passiv nu, wo s de Urtext bruucht (göttlichs Passiv)."),
+  "«öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de Urtext bruucht (göttlichs Passiv)."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de "
   "CNTR-Transkriptione, nöd uf eigeter Prüefig vo de Handschrifte."),
  ("[[MRK.15.28]] staat nöd im SBLGNT und hät drum da kei Text; de Vers staat als Alternative bi [[MRK.15.27]]."),

@@ -83,7 +83,7 @@ EGEN_DE = ("Erzählformel ἐγένετο («es geschah») nach dem Vorbild der 
 EGEN_GSW = ("Erzählformle ἐγένετο («es isch gsii») nach em Vorbild vo de griechische Bible. Regle für de ganz Lukas: Wo si "
             "en Abschnitt aafangt, isch si widergää – καὶ ἐγένετο «Und es isch gsii», ἐγένετο δέ «Es isch aber gsii», wie i "
             "[[LUK.11.1]] (" + _marken(ABSCHNITTSBEGINN) + "). Innerhalb vom Abschnitt, wo si nume de nächscht Schritt "
-            "aahänkt, isch si nöd eigens widergää, wil si de Satz dört nume schwärfällig macht (" + _marken(INNERHALB) + "). "
+            "aahänkt, isch si nöd eigens widergää, wil si de Satz dört nur schwärfällig macht (" + _marken(INNERHALB) + "). "
             "Wo ἐγένετο es eigets Verb isch («isch worde», «isch choo», «isch gsii», «hät s gää»), isch es eso übersetzt.")
 EGEN_SKIP_DE = "ἐγένετο «es geschah»: Erzählformel innerhalb des Abschnitts; nicht eigens wiedergegeben"
 EGEN_SKIP_GSW = "ἐγένετο «es isch gsii»: Erzählformle innerhalb vom Abschnitt; nöd eigens widergää"

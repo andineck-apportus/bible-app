@@ -88,7 +88,7 @@ NEU = {
                 "Laut der automatischen Zuordnung lesen Sinaiticus und Vaticanus wie der SBLGNT. Alexandrinus und Washingtonianus beginnen mit "
                 "«Ehebrüche», der Washingtonianus stellt danach «Diebstähle» vor «Morde». Bezae hat eine eigene Reihe."]),
         "GSW-ZH": ("Unzucht, Diebstähl, Mord,", "Ehebrüch, Unzucht, Mord, Diebstähl,",
-                   "Nu d Reihefolg isch anders; «Ehebrüch» staat dänn nöd erscht i [[MRK.7.22]].",
+                   "Nur d Reihefolg isch anders; «Ehebrüch» staat dänn nöd erscht i [[MRK.7.22]].",
                    "Unzucht, Diebstähl, Mord, Ehebrüch", "Ehebrüch, Unzucht, Mord, Diebstähl",
                    ["I lange Ufzellige hät sich bim Abschriibe d Reihefolg liecht verschobe; au [[MAT.15.19]] hät en eigeti.",
                     "Nach de automatische Zueornig läsed de Sinaiticus und de Vaticanus wie de SBLGNT. De Alexandrinus und de Washingtonianus fanged "

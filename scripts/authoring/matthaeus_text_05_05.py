@@ -113,9 +113,9 @@ GSW = {
  "MAT.5.22": "[Ich]{1} [aber]{2} [säg]{3} [öi]{4}: [Jede, wo]{6,7} [uf sin]{11} [Brüeder]{9,10} [wüetig isch]{8}, [mues]{12,13} [vors Gricht]{14,15}; [wär]{16,18} [aber]{17} zu [sim]{22} [Brüeder]{20,21} [seit]{19}: «[Raka]{23}!», [mues]{24,25} [vor de Hoch Rat]{26,27}; [wär]{28,30} [aber]{29} [seit]{31}: «[Du Tubel]{32}!», [mues]{33,34} [is Füür]{38,39} [vo de Höll]{35-37}. ~5(ὅτι leitet d Ussag ii; mit em Doppelpunkt widergää)",
  "MAT.5.23": "[Wänn]{1} [du]{3} [also]{2} [dis]{6} [Gschänk]{4,5} [zum]{7,8} [Altar]{9} [bringsch]{3} [und]{10} [dir]{11} [dört]{10} [in Sinn chunnt]{11}, [dass]{12} [din]{15} [Brüeder]{13,14} [öppis]{17} [gäge]{18} [dich]{19} [hät]{16},",
  "MAT.5.24": "dänn [lass]{1} [dis]{5} [Gschänk]{3,4} [dört]{2} [vor]{6} [em Altar]{7,8} staa und{9} [gang]{10}; [versöhn di]{12} [zerscht]{11} [mit]{13} [dim]{15} [Brueder]{14}, und{16} [dänn]{17} [chumm]{18} und [bring]{19} [dis]{22} [Gschänk]{20,21} [dar]{19}.",
- "MAT.5.25": "[Wird]{1} [schnäll]{6} [einig]{2} [mit]{3} [dim]{5} [Gägner]{4}, [solang]{7,8} [du]{9} [mit]{10} [ihm]{11} [underwägs]{12-14} [bisch]{9}, [damit]{15} [di]{16} [de Gägner]{18,19} [nöd]{15} [em Richter]{20,21} [übergit]{17} und{22} [de Richter]{23,24} [em Grichtsdiener]{25,26} und{27} [me di]{30} [is]{28} [Gfängnis]{29} [wirft]{30}.",
+ "MAT.5.25": "[Wird]{1} [schnell]{6} [einig]{2} [mit]{3} [dim]{5} [Gägner]{4}, [solang]{7,8} [du]{9} [mit]{10} [ihm]{11} [underwägs]{12-14} [bisch]{9}, [damit]{15} [di]{16} [de Gägner]{18,19} [nöd]{15} [em Richter]{20,21} [übergit]{17} und{22} [de Richter]{23,24} [em Grichtsdiener]{25,26} und{27} [me di]{30} [is]{28} [Gfängnis]{29} [wirft]{30}.",
  "MAT.5.26": "[Amen]{1}, [ich säge]{2} [dir]{3}: [Du chunnsch]{6} [sicher nöd]{4,5} [vo dört]{7} [use]{6}, [bis]{8} [du]{10} [de letscht]{11,12} [Quadrans]{13} [zahlt häsch]{10}. ~9(ἄν macht de Nebesatz unbestimmt; nöd eigens widergää)",
- "MAT.5.27": "[Ir händ ghört]{1}, [dass]{2} [gseit worde isch]{3}: «[Du söllsch]{5} [nöd]{4} [d Ehe breche]{5}.»",
+ "MAT.5.27": "[Ir händ ghört]{1}, [dass]{2} [gseit worde isch]{3}: «[Du söllsch]{5} [nöd]{4} [d Ehe bräche]{5}.»",
  "MAT.5.28": "[Ich]{1} [aber]{2} [säg]{3} [öi]{4}: [Jede, wo]{6,7} [e Frau]{9} [aaluegt]{8}, [so dass er]{10,11} [si]{13} [begehrt]{12}, [hät]{15} [i]{17} [sim]{20} [Herz]{18,19} [scho]{14} [mit ire]{16} [d Ehe broche]{15}. ~5(ὅτι leitet d Ussag ii; mit em Doppelpunkt widergää)",
  "MAT.5.29": "[Wänn]{1} [aber]{2} [dis]{5} [rächt]{6,7} [Aug]{3,4} [dich]{9} [z Fall bringt]{8}, [riiss]{10} [s]{11} [use]{10} und{12} [wirf]{13} s [vo]{14} [dir]{15} [wäg]{13}! [Es isch]{16} [nämli]{17} [besser]{16} [für dich]{18}, [dass]{19} [eis]{21} [vo dine]{24} [Glider]{22,23} [verlore gaat]{20} und{25} [nöd]{26} [din]{30} [ganz]{27} [Liib]{28,29} [i]{32} [d Höll]{33} [gworfe wird]{31}.",
  "MAT.5.30": "Und{1} [wänn]{2} [dini]{5} [rächt]{3,4} [Hand]{6} [dich]{8} [z Fall bringt]{7}, [hau]{9} [si]{10} [ab]{9} und{11} [wirf]{12} si [vo]{13} [dir]{14} [wäg]{12}! [Es isch]{15} [nämli]{16} [besser]{15} [für dich]{17}, [dass]{18} [eis]{20} [vo dine]{23} [Glider]{21,22} [verlore gaat]{19} und{24} [nöd]{25} [din]{29} [ganz]{26} [Liib]{27,28} [i]{30} [d Höll]{31} [chunnt]{32}.",
@@ -135,7 +135,7 @@ GSW = {
  "MAT.5.44": "[Ich]{1} [aber]{2} [säg]{3} [öi]{4}: [Liebed]{5} [öii]{8} [Fiind]{6,7} und{9} [bätted]{10} [für]{11} [die, wo]{12} [öi]{14} [verfolged]{13},",
  "MAT.5.45": "[damit]{1} [ir]{2} [Söhn]{3} [vo öiem]{4,6} [Vatter]{5} [i]{7,8} [de Himmel]{9} [wärded]{2}; [dänn]{10} [er laat]{14} [sini]{13} [Sunne]{11,12} [ufgaa]{14} [über]{15} [Bösi]{16} und{17} [Gueti]{18} und{19} [laat s rägne]{20} [über]{21} [Grächti]{22} und{23} [Ungrächti]{24}.",
  "MAT.5.46": "[Wänn]{1} [ir]{3} [nämli]{2} [die]{4} [liebed]{3}, [wo]{4} [öi]{6} [liebed]{5}, [was für en]{7} [Lohn]{8} [händ ir]{9}? [Mached]{16} [nöd]{10} [au]{11} [d Zöllner]{12,13} [s Gliiche]{14,15}?",
- "MAT.5.47": "Und{1} [wänn]{2} [ir]{3} [nu]{7} [öii]{6} [Brüeder]{4,5} [grüessed]{3}, [was]{8} [mached ir]{10} [Bsunders]{9}? [Mached]{17} [nöd]{11} [au]{12} [d Heide]{13,14} [s Gliiche]{15,16}?",
+ "MAT.5.47": "Und{1} [wänn]{2} [ir]{3} [nur]{7} [öii]{6} [Brüeder]{4,5} [grüessed]{3}, [was]{8} [mached ir]{10} [Bsunders]{9}? [Mached]{17} [nöd]{11} [au]{12} [d Heide]{13,14} [s Gliiche]{15,16}?",
  "MAT.5.48": "[Ir]{3} [söled]{1} [also]{2} [vollkomme]{4} [sii]{1}, [wie]{5} [öie]{8} [himmlisch]{9,10} [Vatter]{6,7} [vollkomme]{11} [isch]{12}.",
 }
 
@@ -349,7 +349,7 @@ DEC_GSW = [
  ("MAT.5.29", "z Fall bringt", "adapted", "σκανδαλίζει", "zum Aastoss wird", None,
   "Einheitlich im Matthäus: σκανδαλίζω aktiv «z Fall bringe», wie [[MRK.9.43]]–[[MRK.9.47]]; passiv gägenüber ere Person «Aastoss näh», susch «z Fall choo»; σκάνδαλον «Fallstrick». Ebeso [[MAT.5.30]]."),
  ("MAT.5.32", "ussert wäge Unzucht", "interpretive", "παρεκτὸς λόγου πορνείας", None, ["ussert bi Ebruch", "ussert bi sexueller Untreui"],
-  "D Usnahm staat nu bi Matthäus (vgl. [[MAT.19.9]]); πορνεία isch wiiter als «Ebruch» und meint uverlaubti sexuelli Beziehige allgemein."),
+  "D Usnahm staat nur bi Matthäus (vgl. [[MAT.19.9]]); πορνεία isch wiiter als «Ebruch» und meint uverlaubti sexuelli Beziehige allgemein."),
  ("MAT.5.32", "macht, dass mit ire d Ehe broche wird", "literal", "ποιεῖ αὐτὴν μοιχευθῆναι", None, ["macht si zur Ehebrächerin"],
   "Passiv; de Satz setzt voruus, dass di entlasse Frau wider hüratet."),
  ("MAT.5.33", "Meineid schwöre", "literal", "ἐπιορκήσεις", None, ["falsch schwöre"], None),
@@ -384,7 +384,7 @@ ALTS = [
  ("VAR-SBLGNTAPP-MAT-005-022-01:R2", "MAT.5.22", "Jeder, der seinem Bruder zürnt", "Jeder, der seinem Bruder ohne Grund zürnt",
   "Jede, wo uf sin Brüeder wüetig isch", "Jede, wo ohni Grund uf sin Brüeder wüetig isch", "bedeutsam",
   "Mit εἰκῇ («ohne Grund») ist nicht jeder Zorn verurteilt, sondern nur grundloser Zorn.",
-  "Mit εἰκῇ («ohni Grund») isch nöd jede Zorn verurteilt, sondern nu de grundlos.",
+  "Mit εἰκῇ («ohni Grund») isch nöd jede Zorn verurteilt, sondern nur de grundlos.",
   {"R1": [("αὐτοῦ", "seinem Bruder (ohne Zusatz)", "SBLGNT, WH, NA28")], "R2": [("αὐτοῦ εἰκῇ", "seinem Bruder ohne Grund", "Treg, RP")]},
   {"R1": [("αὐτοῦ", "sim Brueder (ohni Zuesatz)", "SBLGNT, WH, NA28")], "R2": [("αὐτοῦ εἰκῇ", "sim Brueder ohni Grund", "Treg, RP")]},
   ["Der Zusatz kann die harte Forderung abgemildert haben, damit sie zu berechtigtem Zorn passt (vgl. Jesu Zorn in [[MRK.3.5]], [[EPH.4.26]]).",
@@ -541,15 +541,15 @@ UNITS_GSW = {
  "TU-MAT-005-017-020": ("S Gsetz und d Prophete erfülle",
   "Jesus seit, er seig nöd choo, zum s Gsetz oder d Prophete ufhebe, sondern zum erfülle. Bis de Himmel und d Erde vergönd, vergöng vom Gsetz nöd es einzigs Jota oder es einzigs Häggli, bis alles gscheh isch. Wär eis vo de chliinschte Gebot uflöst und eso lehrt, wärd de Chliinscht im Riich vo de Himmel gnännt, wär si tuet und lehrt, gross. Wänn d Grächtigkeit vo sine Zuehörer nöd wiit über die vo de Schriftglehrte und Pharisäer usegaat, chömed si sicher nöd is Riich vo de Himmel ine."),
  "TU-MAT-005-021-026": ("Vom Töte und vom Zorn",
-  "Zum Gebot «Du söllsch nöd töte» seit Jesus: Scho wär uf sin Brüeder wüetig isch, isch em Gricht verfalle; wär zu ihm «Raka» seit, em Hoche Rat, wär «Du Tubel» seit, em Füür vo de Höll. Wär sis Gschänk zum Altar bringt und sich dört erinneret, dass sin Brüeder öppis gäge ihn hät, söll s Gschänk la staa, sich zerscht mit em Brüeder versöhne und s dänn darbringe. Mit em Gägner söll me sich underwägs schnäll einige, damit er eim nöd em Richter übergit und me is Gfängnis gworfe wird, wo me erscht wider usechunnt, wänn me de letscht Quadrans zahlt hät."),
+  "Zum Gebot «Du söllsch nöd töte» seit Jesus: Scho wär uf sin Brüeder wüetig isch, isch em Gricht verfalle; wär zu ihm «Raka» seit, em Hoche Rat, wär «Du Tubel» seit, em Füür vo de Höll. Wär sis Gschänk zum Altar bringt und sich dört erinneret, dass sin Brüeder öppis gäge ihn hät, söll s Gschänk la staa, sich zerscht mit em Brüeder versöhne und s dänn darbringe. Mit em Gägner söll me sich underwägs schnell einige, damit er eim nöd em Richter übergit und me is Gfängnis gworfe wird, wo me erscht wider usechunnt, wänn me de letscht Quadrans zahlt hät."),
  "TU-MAT-005-027-032": ("Vom Ebruch und vo de Scheidig",
-  "Zum Gebot «Du söllsch nöd d Ehe breche» seit Jesus: Wär e Frau aaluegt, zum si begehre, hät i sim Herz scho mit ire d Ehe broche. Wänn s rächt Aug oder di rächt Hand eim z Fall bringt, söll me s Aug usriisse und d Hand abhaue; s isch besser, es Glid z verlüüre, als dass de ganz Liib i d Höll chunnt. Zur Wiisig, wär sini Frau entlaat, söll ire en Scheidigsbrief gää, seit er: Wär sini Frau entlaat, ussert wäge Unzucht, macht, dass mit ire d Ehe broche wird, und wär e Entlasseni hüratet, bricht d Ehe."),
+  "Zum Gebot «Du söllsch nöd d Ehe bräche» seit Jesus: Wär e Frau aaluegt, zum si begehre, hät i sim Herz scho mit ire d Ehe broche. Wänn s rächt Aug oder di rächt Hand eim z Fall bringt, söll me s Aug usriisse und d Hand abhaue; s isch besser, es Glid z verlüüre, als dass de ganz Liib i d Höll chunnt. Zur Wiisig, wär sini Frau entlaat, söll ire en Scheidigsbrief gää, seit er: Wär sini Frau entlaat, ussert wäge Unzucht, macht, dass mit ire d Ehe broche wird, und wär e Entlasseni hüratet, bricht d Ehe."),
  "TU-MAT-005-033-037": ("Vom Schwöre",
   "Zu de Alte isch gseit worde, si söled kei Meineid schwöre und em Herr iri Eid halte. Jesus seit, me söll überhaupt nöd schwöre: nöd bim Himmel, em Thron vo Gott, nöd bi de Erde, em Schämel für sini Füess, nöd bi Jerusalem, de Stadt vom grosse Chönig, und nöd bim eigete Chopf, dänn me chan kei einzigs Haar wiiss oder schwarz mache. Ires Ja söll es Ja sii, ires Nei es Nei; was meh isch, isch vom Böse."),
  "TU-MAT-005-038-042": ("Vo de Vergältig",
   "Em Satz «Aug um Aug und Zahn um Zahn» stellt Jesus gägenüber: Me söll em Böse nöd widerstaa. Wär eim uf de rächt Bagge schlaat, däm söll me au de ander anehebe; wär vor Gricht s Hemd wott näh, däm au de Mantel laa; wär eim zwingt, ei Meile mitzgaa, mit däm söll me zwei gaa. Wär bittet, däm söll me gää, und vo däm, wo öppis entlehne wott, söll me sich nöd abcheere."),
  "TU-MAT-005-043-048": ("Vo de Findesliebi",
-  "Zum Wort «Du söllsch din Nächschte liebe und din Fiind hasse» seit Jesus: Liebed öii Fiind und bätted für die, wo öi verfolged, damit ir Söhn vo öiem Vatter i de Himmel wärded; dänn er laat sini Sunne über Böse und Gueti ufgaa und laat s rägne über Grächti und Ungrächti. Wär nu die liebt, wo ihn liebed, und nu sini Brüeder grüesst, macht nüüt Bsunders; das mached au d Zöllner und d Heide. Ir söled also vollkomme sii, wie öie himmlisch Vatter vollkomme isch."),
+  "Zum Wort «Du söllsch din Nächschte liebe und din Fiind hasse» seit Jesus: Liebed öii Fiind und bätted für die, wo öi verfolged, damit ir Söhn vo öiem Vatter i de Himmel wärded; dänn er laat sini Sunne über Böse und Gueti ufgaa und laat s rägne über Grächti und Ungrächti. Wär nur die liebt, wo ihn liebed, und nur sini Brüeder grüesst, macht nüüt Bsunders; das mached au d Zöllner und d Heide. Ir söled also vollkomme sii, wie öie himmlisch Vatter vollkomme isch."),
 }
 
 NOTES_DE = [
@@ -599,7 +599,7 @@ NOTES_GSW = [
   "ohni Aafüerigszeiche wie im Vaterunser; Zitat i de Red stönd i «»."),
  "Eigeti Formulierig; nöd us ere veröffentlichte Mundart-Bible übernoo.",
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nu, wo s de "
+  "Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
   "Urtext bruucht (göttlichs Passiv) oder kei Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
 ]
 

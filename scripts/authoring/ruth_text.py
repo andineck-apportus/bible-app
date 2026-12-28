@@ -141,7 +141,7 @@ GSW = {
  "RUT.1.14": "Da{1} [händ si]{2,3,4:idiom} [nomal]{7} [lut]{2,3,4:idiom} [briegget]{6}. Und{8} [d Orpa]{10} [hät]{9} [iri Schwigermueter]{11,12,13} [küsst]{9}, [aber]{14} [d Rut]{15} [hät sich]{16} [a]{17} [ire]{18} [feschtghebt]{16}. ~5(" + VAV_G + ")",
  "RUT.1.15": "Da{1} [hät si gseit]{2}: «[Lueg]{3}, [dini Schwägerin]{5,6} [isch]{4} [zu]{7} [irem Volk]{8,9} und{10} [zu]{11} [ire Götter]{12,13} [zrugggange]{4}. [Gang]{14} au [zrugg]{14}, [dinere Schwägerin]{16,17} [nache]{15}!»",
  "RUT.1.16": "Aber{1} [d Rut]{3} [hät gseit]{2}: «[Dräng]{5} [mich]{6,7} [nöd]{4}, [dass ich dich verlaa]{8,9,10} und [vo dir wäg]{13,14,15} [umchehre]{11,12}! Dänn{16} [wo]{17,18} [du anegaasch]{19}, [gaa ich ane]{20}, und{21} [wo]{22,23} [du übernachtisch]{24}, [übernachte ich]{25}. [Dis Volk]{26,27} isch [mis Volk]{28,29}, und{30} [din Gott]{31,32} isch [min Gott]{33,34}.",
- "RUT.1.17": "[Wo]{1,2} [du stirbsch]{3}, [stirbe ich]{4}, und{5} [dört]{6} [wott ich begrabe wärde]{7}. [So]{8} [söll]{9} [JHWH]{10} [mit mir]{11,12} [mache]{9}, und{13} [no meh]{14,15:idiom}: [nume]{16} [de Tod]{17,18} [trännt]{19} [mich]{20,21} und{22} [dich]{23,24}!»",
+ "RUT.1.17": "[Wo]{1,2} [du stirbsch]{3}, [stirbe ich]{4}, und{5} [dört]{6} [wott ich begrabe wärde]{7}. [So]{8} [söll]{9} [JHWH]{10} [mit mir]{11,12} [mache]{9}, und{13} [no meh]{14,15:idiom}: [nur]{16} [de Tod]{17,18} [trännt]{19} [mich]{20,21} und{22} [dich]{23,24}!»",
  "RUT.1.18": "Wo{1} [si gseh hät]{2}, [dass]{3} [si]{5} [fescht entschlosse isch]{4}, [mit ere]{8,9} [z gaa]{6,7}, da{10} [hät si ufghört]{11}, [uf si iizrede]{12,13,14,15}.",
  "RUT.1.19": "So{1} [sind]{2} [di beide]{3,4} [gange]{2}, [bis]{5} [si]{7} [uf Betlehem]{8,9} [choo sind]{6}. [Wo]{12} [si]{14} [z Betlehem]{15,16} [aachoo sind]{13}, da{17} [isch]{18} [di ganz Stadt]{19,20,21} [wäge ine]{22,23} [in Ufregig choo]{18}, und{24} [d Fraue händ gseit]{25}: «[Isch das]{26,27} [d Noomi]{28}?» ~10(" + WAYHI_G + ") ~11(" + WAYHI_G + ")",
  "RUT.1.20": "Aber{1} [si hät]{2} [zu ine]{3,4} [gseit]{2}: «[Säged]{6} [mir]{7,8} [nöd]{5} [Noomi]{9}, [säged]{10} [mir]{11,12} [Mara]{13}! Dänn{14} [de Allmächtig]{16} [hät]{15} [mir]{17,18} [sehr]{19} [bitter mitgspilt]{15}.",
@@ -154,7 +154,7 @@ GSW = {
  "RUT.2.4": "Und{1} [grad da]{2} [isch]{4} [de Boas]{3} [vo]{5} [Betlehem]{6,7} [choo]{4} und{8} [hät]{9} [zu de Schnitter]{10,11} [gseit]{9}: «[JHWH]{12} seig [mit öi]{13,14}!» Und{15} [si händ]{16} [zu ihm]{17,18} [gseit]{16}: «[JHWH]{21} [söll]{19} [dich]{20} [sägne]{19}!»",
  "RUT.2.5": "Und{1} [de Boas]{3} [hät]{2} [zu]{4} [sim Chnächt]{5,6} [gseit]{2}, [wo]{7} [d Ufsicht]{8} [über]{9} [d Schnitter]{10,11} [ghaa hät]{8}: «[Zu wäm ghört]{12,13} [die]{16,17} [jung Frau]{14,15}?»",
  "RUT.2.6": "Und{1} [de Chnächt]{3,4}, [wo]{5} [d Ufsicht]{6} [über]{7} [d Schnitter]{8,9} [ghaa hät]{6}, [hät gantwortet]{2} und{10} [gseit]{11}: «[Das isch]{12} [e jungi Frau]{13} [us Moab]{14}, [wo]{15} [mit]{17} [de Noomi]{18} [us]{19} [em Gebiet]{20} [vo Moab]{21} [zruggchoo isch]{16}.",
- "RUT.2.7": "Und{1} [si hät gseit]{2}: ‹[Lass mich bitte]{4} [Ähre ufläse]{3} und{5} [zwüsche]{7} [de Garbe]{8} [zämeläse]{6}, [hinder]{9} [de Schnitter]{10,11} [här]{9}.› So{12} [isch si choo]{13} und{14} [isch]{15} [da]{15}, [vom]{16,17} [Morge]{18,19} [aa]{16,17} [bis]{20,21} [jetzt]{22}; [da]{23} [isch si]{24,25} [nume chuum]{28} [im Huus]{26,27} [gsässe]{24,25}.»",
+ "RUT.2.7": "Und{1} [si hät gseit]{2}: ‹[Lass mich bitte]{4} [Ähre ufläse]{3} und{5} [zwüsche]{7} [de Garbe]{8} [zämeläse]{6}, [hinder]{9} [de Schnitter]{10,11} [här]{9}.› So{12} [isch si choo]{13} und{14} [isch]{15} [da]{15}, [vom]{16,17} [Morge]{18,19} [aa]{16,17} [bis]{20,21} [jetzt]{22}; [da]{23} [isch si]{24,25} [nur chuum]{28} [im Huus]{26,27} [gsässe]{24,25}.»",
  "RUT.2.8": "Da{1} [hät]{2} [de Boas]{3} [zu]{4} [de Rut]{5} [gseit]{2}: «[Los]{8} [emal]{6,7}, [mini Tochter]{9,10}: [Gang]{12} [nöd]{11} [uf]{15} [es anders]{17} [Fäld]{16} [go ufläse]{13,14}, und{18} [gang]{21} [au]{19} [nöd]{20} [vo da]{22,23} [wäg]{21}, und{24} [bliib]{26,27} [da]{25} [bi]{28} [mine Arbeiterinne]{29,30}.",
  "RUT.2.9": "[Lueg]{1,2} [uf s Fäld]{3,4}, [wo]{5} [si schnided]{6,7}, und{8} [gang]{9} [hinder]{10} [ine]{11} [här]{10}. [Han ich]{14} [de Chnächt]{16,17} [nöd]{12,13} [befohle]{14}, [dass si dich]{21} [nöd]{18,19} [aalanged]{20}? Und{22} [wänn du Durscht häsch]{23}, [dänn]{24} [gang]{25} [zu]{26} [de Chrüeg]{27,28} und{29} [trink]{30} [vo däm]{31}, [wo]{32} [d Chnächt]{35,36} [schöpfed]{33,34}. ~15(" + OBJ_G + ")",
  "RUT.2.10": "Da{1} [isch si]{2} [uf]{3} [s Gsicht]{4,5} [gfalle]{2} und{6} [hät sich]{7} [bis uf de Bode]{8,9} [verneigt]{7} und{10} [hät]{11} [zu ihm]{12,13} [gseit]{11}: «[Wieso]{14} [han ich]{15} [Gnad]{16} [gfunde]{15} [bi]{17} [dir]{18,19}, [dass du]{20} [mich]{22} [beachtisch]{21}, [wo ich doch]{23,24} [e Frömdi]{25} bi?»",
@@ -175,7 +175,7 @@ GSW = {
  "RUT.3.1": "Und{1} [iri Schwigermueter]{6,7} [Noomi]{5} [hät]{2} [zu ire]{3,4} [gseit]{2}: «[Mini Tochter]{8,9}, [söll ich]{12} [dir]{13,14} [nöd]{10,11} [es Daheim]{15} [sueche]{12}, [wo]{16} [s dir]{18,19} [guet gaat]{17}?",
  "RUT.3.2": "[Also]{1,2}: [Isch]{3} [de Boas]{5} [nöd]{4} [öise Verwandte]{6,7}, [wo]{8} [du]{9} [bi]{10} [sine Arbeiterinne]{11,12} [gsii bisch]{9}? [Lueg]{13}, [er]{14} [worflet]{15} [hüt znacht]{20,21} [d Gerschte]{18,19} [uf de Tänn]{17}. ~16(" + OBJ_G + ")",
  "RUT.3.3": "[Wäsch dich]{2} und{3} [salb dich]{4} und{5} [zieh]{6} [dini Chleider]{7,8} [aa]{9,10}, und{11} [gang abe]{12} [uf d Tänn]{13,14}. [Zeig dich]{16} [em Maa]{17,18} [nöd]{15}, [bis er]{19,21} [fertig]{20} [gässe]{22,23} und{24} [trunke]{25,26} [hät]{20}. ~1(" + VAV_G + ")",
- "RUT.3.4": "Und{1} [wänn]{2,3} [er]{5} [sich häreleit]{4}, [dänn]{6} [merk dir]{7} [de Ort]{9,10}, [won]{11,13} [er sich häreleit]{12}, und{14} [gang ane]{15} und{16} [deck]{17} [sini Füess]{18,19} [uuf]{17} und{20} [leg dich ane]{21}. Und{22} [er]{23} [seit]{24} [dir]{25,26} dänn, [was]{28} [du söllsch mache]{29,30}.» ~8(" + OBJ_G + ") ~27(" + OBJ_G + ")",
+ "RUT.3.4": "Und{1} [wänn]{2,3} [er]{5} [sich häreleit]{4}, [dänn]{6} [merk dir]{7} [de Ort]{9,10}, [won]{11,13} [er sich häreleit]{12}, und{14} [gang ane]{15} und{16} [deck]{17} [sini Füess]{18,19} [uuf]{17} und{20} [legg dich ane]{21}. Und{22} [er]{23} [seit]{24} [dir]{25,26} dänn, [was]{28} [du söllsch mache]{29,30}.» ~8(" + OBJ_G + ") ~27(" + OBJ_G + ")",
  "RUT.3.5": "Und{1} [si hät]{2} [zu ire]{3,4} [gseit]{2}: «[Alles]{5}, [wo]{6} [du]{7} [mir]{8,9} [seisch]{7}, [mache ich]{10}.»",
  "RUT.3.6": "So{1} [isch si]{2} [uf d Tänn]{3,4} [abegange]{2} und{5} [hät]{6} [alles]{8} [gnau so]{7} [gmacht]{6}, [wie]{9} [s iri Schwigermueter]{12,13} [ire]{11} [gseit hät]{10}.",
  "RUT.3.7": "Und{1} [de Boas]{3} [hät gässe]{2} und{4} [trunke]{5}, und{6} [es isch]{7} [ihm]{9} [wohl gsii]{7} [ums Herz]{8}. Und{10} [er isch gange]{11}, [go abligge]{12,13} [am]{14} [Änd]{15} [vom Chornhuufe]{16,17}. [Da]{18} [isch si]{19} [liisli]{20,21} [choo]{19} und{22} [hät]{23} [sini Füess]{24,25} [ufdeckt]{23} und{26} [sich häregleit]{27}.",
@@ -420,7 +420,7 @@ DEC_GSW = [
  ("RUT.1.12", "z alt für en Maa", "adapted", "מִהְיוֹת לְאִישׁ", "z alt, zum für en Maa z sii", ["z alt zum Hürate"],
   "הָיָה לְאִישׁ isch e Wändig für s Ghürate-Sii; gliich i [[RUT.1.13]]."),
  ("RUT.1.13", "zruggbhalte", "interpretive", "תֵּעָגֵנָה", None, ["abschliesse", "elei bliibe"],
-  "S Verb chunnt i de Bible nu da vor; d Bedüütig schlüüsst me us em Zämehang. Im spötere Hebräisch heisst e Frau, wo nöd wider cha "
+  "S Verb chunnt i de Bible nur da vor; d Bedüütig schlüüsst me us em Zämehang. Im spötere Hebräisch heisst e Frau, wo nöd wider cha "
   "hürate, עֲגוּנָה."),
  ("RUT.1.13", "bitterer als für öi", "interpretive", "מַר מְאֹד מִכֶּם", None, ["es isch mir wäge öi sehr bitter"],
   "מִן cha vergliiche («meh als öi») oder de Grund aagää («wäge öi»). Beides isch grammatisch möglich."),
@@ -430,7 +430,7 @@ DEC_GSW = [
   "אֱלֹהִים isch e Mehrzahlform und cha ein Gott oder mehreri Götter meine. Im Muul vo de Noomi über Moab liit «Götter» nöch; di gliich "
   "Form heisst i [[RUT.1.16]] «din Gott»."),
  ("RUT.1.16", "wo du anegaasch, gaa ich ane", "literal", "תֵּלְכִי אֵלֵךְ", None, ["wo du hiegaasch, gaa ich au hii"],
-  "D Verbforme chönd Gägewart, Zuekunft oder Absicht usdrucke. D Wort vo de Rut gälted irer Schwigermueter; si binded si a dere ire Wäg, "
+  "D Verbforme chönd Gägewart, Zuekunft oder Absicht usdrucke. D Wort vo de Rut gälted irere Schwigermueter; si binded si a dere ire Wäg, "
   "ires Volk, ire Gott und ires Grab ([[RUT.1.17]]). Hüt list me si oft a Hochziite."),
  ("RUT.1.16", "übernachtisch", "literal", "תָּלִינִי", None, ["bliibsch"],
   "לִין heisst «übernachte». Di vertraut Widergab «wo du bleibst, da bleibe ich auch» düütet s uf s dauerhafte Wohne."),
@@ -439,7 +439,7 @@ DEC_GSW = [
  ("RUT.1.17", "So söll JHWH mit mir mache", "literal", "כֹּה יַעֲשֶׂה", None, ["JHWH söll mich straafe"],
   "Feschti Schwuerformle: Wär schwört, rüeft e Straf uf sich abe, falls er s Versproche bricht. D Rut schwört bim Gott vo Israel."),
  ("RUT.1.17", "nume de Tod", "interpretive", "כִּי הַמָּוֶת", None, ["wänn mich öppis anders als de Tod vo dir trännt", "nöd emal de Tod"],
-  "כִּי cha i Schwüer öppis beteuere oder e Bedingig iileite. Je nach Läsart trännt nu de Tod die zwei oder nöd emal er."),
+  "כִּי cha i Schwüer öppis beteuere oder e Bedingig iileite. Je nach Läsart trännt nur de Tod die zwei oder nöd emal er."),
  ("RUT.1.20", "Mara", "literal", "מָרָא", None, None,
   "Noomi (נָעֳמִי) heisst öppe «mini Liebliichi», Mara «di Bitter». Mara isch da ungwöhnlich mit א statt mit ה gschribe. D Schriibig «Noomi» "
   "folgt verbreitete tüütsche Bible (änglisch Naomi)."),
@@ -465,7 +465,7 @@ DEC_GSW = [
   "D Erzälig redt betont vom Zuefall; vili Usleger gsänd drin e absichtlichi Undertriibig, wo Gott sini Füerig dahinder staat. De Text "
   "seit das nöd usdrücklich."),
  ("RUT.2.7", "chuum", "interpretive", "מְעָט", None, ["nu churz"],
-  "De Schluss vom Vers isch schwär verständlich; vilicht isch de Text beschädiget. «Huus» meint wohl e Schutzhütte uf em Fäld. Di alte "
+  "De Schluss vom Vers isch schwär verständlich; villicht isch de Text beschädiget. «Huus» meint wohl e Schutzhütte uf em Fäld. Di alte "
   "Übersetzige wiiched da ab (i de Date nöd erfasst)."),
  ("RUT.2.8", "Los", "adapted", "לוֹא שָׁמַעַתְּ", "Häsch nöd ghört", None, "Rhetorischi Frag, wo Ufmerksamkeit verlangt."),
  ("RUT.2.8", "Arbeiterinne", "adapted", "נַעֲרֹתָי", "junge Fraue", ["Mägd"],
@@ -529,14 +529,14 @@ DEC_GSW = [
   "S gliich Wort wie i de Chlag vo de Noomi [[RUT.1.21]]: «leer hät mich JHWH zruggbracht»."),
  # Kapitel 4
  ("RUT.4.1", "du Soundso", "interpretive", "פְּלֹנִי אַלְמֹנִי", "Peloni Almoni", ["min Fründ"],
-  "Feschti Wändig für e Person, wo nöd gnännt wird. De Boas wird de Maa bim Name grüeft ha; de Erzähler verschwiigt en – vilicht, wil "
+  "Feschti Wändig für e Person, wo nöd gnännt wird. De Boas wird de Maa bim Name grüeft ha; de Erzähler verschwiigt en – villicht, wil "
   "dä Löser de Name vom Verstorbne nöd wott erhalte ([[RUT.4.6]])."),
  ("RUT.4.3", "verchauft", "interpretive", "מָכְרָה", None, ["hät verchauft", "wott verchaufe"],
   "D Vergangeheitsform chan en gfasste Entschluss usdrucke. Wie d Noomi zu däm Fäld choo isch und öb s scho verchauft isch, seit de Text nöd."),
  ("RUT.4.3", "öisem Brüeder", "literal", "לְאָחִינוּ", None, ["öisem Verwandte"], "«Brüeder» meint da en Verwandte."),
  ("RUT.4.4", "ich sött dir s säge", "adapted", "אֶגְלֶה אָזְנְךָ", "ich wott dis Ohr ufdecke", ["ich legge dir s offe"], "Wändig für «öpperem öppis mitteile»."),
  ("RUT.4.4", "wänn er nöd löse wott", "literal", "יִגְאַל", None, ["wänn du nöd löse wottsch"],
-  "De masoretisch Text hät di 3. Person; vilicht wändet sich de Boas churz a d Ältischte. Vili Handschrifte und alti Übersetzige händ di "
+  "De masoretisch Text hät di 3. Person; villicht wändet sich de Boas churz a d Ältischte. Vili Handschrifte und alti Übersetzige händ di "
   "2. Person (i de Date nöd erfasst)."),
  ("RUT.4.5", "erwirbsch du", "interpretive", "קָנִיתָה", "häsch du erworbe", ["erwirbsch du au d Rut", "erwirbe ich (Ketiv)"],
   "Schlüsselstell. D Tokens folged em Qere «du erwirbsch» (i MACULA als Qere markiert); s gschribni Ketiv list me als «ich erwirbe» – "

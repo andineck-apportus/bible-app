@@ -53,7 +53,7 @@ REFLECTIONS = [
      "question_de": "Warum bleibt der nähere Löser namenlos?",
      "note_de": "Boas spricht ihn nur mit «du Soundso» an ([[RUT.4.1]]); er verzichtet, um sein eigenes Erbteil nicht zu schädigen ([[RUT.4.6]]).",
      "gsw": {"question_de": "Wieso bliibt de nöcher Löser ohni Name?",
-             "note_de": "De Boas redt en nu mit «du Soundso» aa ([[RUT.4.1]]); er verzichtet, damit er sis eiget Erbteil nöd schädiget ([[RUT.4.6]])."}},
+             "note_de": "De Boas redt en nur mit «du Soundso» aa ([[RUT.4.1]]); er verzichtet, damit er sis eiget Erbteil nöd schädiget ([[RUT.4.6]])."}},
     # 1,1–5
     {"id": "REFL-RUT-0008", "subject": "TU-RUT-001-001-005", "order": 1,
      "question_de": "Wie lebt es sich als Fremde in einem anderen Land?",
@@ -64,7 +64,7 @@ REFLECTIONS = [
      "question_de": "Was bleibt einer Frau, die ohne Mann und ohne Kinder zurückbleibt?",
      "note_de": "Zweimal heisst es, Noomi «blieb zurück» ([[RUT.1.3]]; [[RUT.1.5]]).",
      "gsw": {"question_de": "Was bliibt ere Frau, wo ohni Maa und ohni Chind zrugg bliibt?",
-             "note_de": "Zwei Mal heisst s, d Noomi «isch … zruggbliibe» ([[RUT.1.3]]; [[RUT.1.5]])."}},
+             "note_de": "Zwei Mal heisst s, d Noomi «isch … zruggblibe» ([[RUT.1.3]]; [[RUT.1.5]])."}},
     # 1,6–18
     {"id": "REFL-RUT-0010", "subject": "TU-RUT-001-006-018", "order": 1,
      "question_de": "Orpa geht zurück, Rut bleibt – hat eine von beiden falsch gehandelt?",
@@ -195,7 +195,7 @@ REFLECTIONS = [
      "question_de": "Welche Namen aus der Geschichte fehlen in diesem Stammbaum?",
      "note_de": "Der Stammbaum nennt nur Männer von Perez bis David ([[RUT.4.18-RUT.4.22]]); Rut, Noomi und Elimelech kommen darin nicht vor.",
      "gsw": {"question_de": "Weli Näme us de Gschicht fehled i däm Stammbaum?",
-             "note_de": "De Stammbaum nännt nu Manne vom Perez bis zum David ([[RUT.4.18-RUT.4.22]]); d Rut, d Noomi und de Elimelech chömed nöd vor."}},
+             "note_de": "De Stammbaum nännt nur Manne vom Perez bis zum David ([[RUT.4.18-RUT.4.22]]); d Rut, d Noomi und de Elimelech chömed nöd vor."}},
     {"id": "REFL-RUT-0034", "subject": "TU-RUT-004-018-022", "order": 2,
      "question_de": "Wie liest sich die ganze Geschichte anders, wenn man ihr Ende bei David kennt?",
      "gsw": {"question_de": "Wie list sich di ganz Gschicht andersch, wänn me ires Änd bim David kännt?"}},

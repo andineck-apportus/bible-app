@@ -13,6 +13,8 @@ Sagt Andi «weiter übersetzen», macht die angesprochene Sitzung Folgendes, ohn
 4. **Je Auftrag eine eigene Sitzung starten,** mit eigenem Arbeitsordner und genau dem ausgegebenen Starttext. Die Sitzung holt damit zuerst den Stand ihres Zweigs, weil der neue Ordner von einem älteren `main` stammen kann. Lässt die App keinen direkten Start zu, die Sitzung als Karte vorschlagen; Andi startet sie mit einem Klick.
 5. Kurz melden, welche Aufträge laufen und was danach noch offen ist. Sind `ACT.1-ACT.28` und `GEN.1-GEN.27` fertig, dabei einmal an Englisch erinnern ([ENGLISCH.md](ENGLISCH.md)).
 
+**Folgearbeiten laufen bei der leitenden Sitzung zusammen** (Regel vom 2026-12-28, nach einer Rückfrage von Andi): Andi muss nicht in den einzelnen Sitzungen nachsehen, was noch zu tun ist. Eine Übersetzungssitzung schlägt keine eigenen Folgeaufgaben als Karte vor, sondern hält sie in `docs/STATUS-UND-ROADMAP.md` fest und nennt sie im Schlussbericht. Die leitende Sitzung liest jeden Bericht, sammelt die Punkte über alle Bücher, erledigt, was zu ihrem Auftrag gehört, und legt Andi den Rest gebündelt vor, jede Sache nur einmal.
+
 Varianten: Andi kann mehr Sitzungen verlangen («starte weitere»): `naechste --at 3 --nt 3 --reservieren`, zusammen höchstens acht. Der zweite Teil eines geteilten Buchs folgt erst, wenn der erste auf `main` ist; das Werkzeug lässt ihn so lange aus. Ferner «weiter übersetzen mit Römer» (`start ROM.1-ROM.16`, vorher den Zweig reservieren).
 
 ## Grenzen

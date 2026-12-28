@@ -168,20 +168,20 @@ GSW = {
  "MAT.22.41": "[Wo]{1} [aber]{2} [d Pharisäer]{3,4} [binenand gsii sind]{1}, [hät]{5} [Jesus]{7,8} [si]{6} [gfröget]{5}",
  "MAT.22.42": "[und gseit]{1}: «[Was]{2} [meined]{4} [ir]{3} [über]{5} [de Christus]{6,7}? [Vo wäm]{8} [isch er]{10} [de Sohn]{9}?» [Si säged]{11} [zu ihm]{12}: «[Vom David]{13,14}.»",
  "MAT.22.43": "[Er seit]{1} [zu ine]{2}: «[Wie]{3} [nännt]{8} [en]{9} [dänn]{4} [de David]{5} [im]{6} [Geischt]{7} ‹[Herr]{10}›, [won er seit]{11}:",
- "MAT.22.44": "‹[De Herr]{2} [hät]{1} [zu mim]{3,5} [Herr]{4} [gseit]{1}: [Sitz]{6} [rächts]{8} [vo]{7} [mir]{9}, [bis]{10,11} [ich]{12} [dini]{15} [Fiind]{13,14} [under]{16} [dini]{19} [Füess]{17,18} [lege]{12}›?",
+ "MAT.22.44": "‹[De Herr]{2} [hät]{1} [zu mim]{3,5} [Herr]{4} [gseit]{1}: [Sitz]{6} [rächts]{8} [vo]{7} [mir]{9}, [bis]{10,11} [ich]{12} [dini]{15} [Fiind]{13,14} [under]{16} [dini]{19} [Füess]{17,18} [legge]{12}›?",
  "MAT.22.45": "[Wänn]{1} [also]{2} [de David]{3} [en]{5} ‹[Herr]{6}› [nännt]{4}, [wie]{7} [isch er]{10} dänn [sin]{9} [Sohn]{8}?»",
  "MAT.22.46": "Und{1} [niemer]{2} [hät]{3} [ihm]{5} [es Wort]{6} [chöne]{3} [antworte]{4}, und [vo]{10} [däm]{11} [Tag]{12,13} [aa]{10} [hät sich]{8} [au]{7} [niemer]{9} [meh]{16} [traut]{8}, [en]{15} [öppis z fröge]{14}.",
  # ------------------------------------------------------------ Kapitel 23
  "MAT.23.1": "[Dänn]{1} [hät]{4} [Jesus]{2,3} [zu de Lüüt]{5,6} und{7} [zu sine]{8,10} [Jünger]{9} [gredt]{4}",
  "MAT.23.2": "[und gseit]{1}: [Uf]{2} [de]{3} [Stuel]{5} [vom Mose]{4} [händ sich]{6} [d Schriftglehrte]{7,8} und{9} [d Pharisäer]{10,11} [gsetzt]{6}.",
  "MAT.23.3": "[Drum]{2} [mached]{7} und{8} [halted]{9} [alles]{1}, [wo]{3} [si]{5} [öi]{6} [säged]{5}; [aber]{11} [richted öi]{16} [nöd]{15} [nach]{10} [däm, wo si]{12,14} [tüend]{13}; [dänn]{18} [si säged s]{17} und{19} [tüend s]{21} [nöd]{20}. ~4(ἐάν verallgemeineret «alles, wo»; nöd eigens widergää)",
- "MAT.23.4": "[Und]{2} [si binded]{1} [schweri]{4} [Laschte]{3} [zäme]{1} und{5} [leged]{6} si [de Mänsche]{10,11} [uf]{7} [d Schultere]{8,9}; [aber]{13} [si sälber]{12} [wänd]{18} [si]{20} [nöd emal]{17} [mit]{14} [irem]{16} [Finger]{15} [verrode]{19}.",
+ "MAT.23.4": "[Und]{2} [si binded]{1} [schweri]{4} [Laschte]{3} [zäme]{1} und{5} [legged]{6} si [de Mänsche]{10,11} [uf]{7} [d Schultere]{8,9}; [aber]{13} [si sälber]{12} [wänd]{18} [si]{20} [nöd emal]{17} [mit]{14} [irem]{16} [Finger]{15} [verrode]{19}.",
  "MAT.23.5": "[Und]{2} [alles]{1}, [wo si]{5} [mached]{3,4}, [mached si]{6}, [damit]{7,8} [d Mänsche]{10,11} [si gsehnd]{9}; [dänn]{13} [si mached]{12} [iri]{16} [Gebetsrieme]{14,15} [breit]{12} und{17} [d Quaste]{19,20} [lang]{18}.",
  "MAT.23.6": "[Si händ]{1} [au]{2} [gern]{1} [de]{3} [Ehreplatz]{4} [bi]{5} [de]{6} [Fäschtässe]{7} und{8} [di]{9} [vorderschte Plätz]{10} [i]{11} [de]{12} [Synagoge]{13}",
  "MAT.23.7": "und{1} [d]{2} [Grüess]{3} [uf]{4} [de]{5} [Märtplätz]{6} und{7} [dass]{8} [d Mänsche]{9-11} [si]{8} «[Rabbi]{12}» [nänned]{8}.",
- "MAT.23.8": "[Aber]{2} [ir]{1} [lönd öi]{4} [nöd]{3} «[Rabbi]{5}» [nänne]{4}; [dänn]{7} [nu eine]{6} [isch]{8} [öie]{9} [Lehrer]{10,11}, [und]{13} [ir]{14} [sind]{16} [alli]{12} [Brüeder]{15}.",
- "MAT.23.9": "Und{1} [nänned]{4} [niemer]{3} [uf]{6} [de Erde]{7,8} [öie]{5} [Vatter]{2}; [dänn]{10} [nu eine]{9} [isch]{11} [öie]{12} [Vatter]{13,14}, [de im Himmel]{15,16}.",
- "MAT.23.10": "[Lönd öi]{2} [au nöd]{1} «[Lehrmeischter]{3}» [nänne]{2}; [dänn]{4} [nu eine]{8} [isch]{7} [öie]{6} [Lehrmeischter]{5}: [de Christus]{9,10}.",
+ "MAT.23.8": "[Aber]{2} [ir]{1} [lönd öi]{4} [nöd]{3} «[Rabbi]{5}» [nänne]{4}; [dänn]{7} [nur eine]{6} [isch]{8} [öie]{9} [Lehrer]{10,11}, [und]{13} [ir]{14} [sind]{16} [alli]{12} [Brüeder]{15}.",
+ "MAT.23.9": "Und{1} [nänned]{4} [niemer]{3} [uf]{6} [de Erde]{7,8} [öie]{5} [Vatter]{2}; [dänn]{10} [nur eine]{9} [isch]{11} [öie]{12} [Vatter]{13,14}, [de im Himmel]{15,16}.",
+ "MAT.23.10": "[Lönd öi]{2} [au nöd]{1} «[Lehrmeischter]{3}» [nänne]{2}; [dänn]{4} [nur eine]{8} [isch]{7} [öie]{6} [Lehrmeischter]{5}: [de Christus]{9,10}.",
  "MAT.23.11": "[Wär]{1} [aber]{2} [under öi]{4} [de Gröscht]{3} isch, [dä söll]{5} [öie]{6} [Diener]{7} [sii]{5}.",
  "MAT.23.12": "[Wär]{1} [sich]{4} [aber]{2} [sälber]{4} [erhöcht]{3}, [dä wird ernidriget]{5}, und{6} [wär]{7} [sich sälber]{9} [ernidriget]{8}, [dä wird erhöcht]{10}.",
  "MAT.23.13": "[Aber]{2} [wehe]{1} [öi]{3}, [ir Schriftglehrte]{4} und{5} [Pharisäer]{6}, [ir Hüüchler]{7}, [dänn]{8} [ir schlüüssed]{9} [s Himmelriich]{10-13} [vor]{14} [de Mänsche]{15,16} [zue]{9}! [Ir]{17} sälber [gönd]{20} [ja]{18} [nöd]{19} [ine]{20}, [und]{21} [die, wo]{22} [ine wänd]{23}, [lönd ir]{24} [au nöd]{21} [ine]{25}.",
@@ -209,7 +209,7 @@ GSW = {
  "MAT.23.36": "[Amen]{1}, [ich säge]{2} [öi]{3}: [Das]{5} [alles]{6} [chunnt]{4} [über]{7} [die]{8,10} [Generation]{9}.",
  "MAT.23.37": "[Jerusalem]{1}, [Jerusalem]{2}, [wo]{3} [d Prophete]{5,6} [umbringt]{4} und{7} die [steiniget]{8}, [wo]{9} [zu]{11} [ire]{12} [gschickt worde sind]{10}! [Wie mängisch]{13} [han ich]{14} [dini]{18} [Chind]{16,17} [wele]{14} [zämehole]{15}, [wie]{19,20} [e Huen]{21} [iri]{25} [Bibeli]{23,24} [under]{26} [d Flügel]{27,28} [nimmt]{22}, und{29} [ir händ]{31} [nöd]{30} [wele]{31}!",
  "MAT.23.38": "[Lueg]{1}, [öies]{6} [Huus]{4,5} [wird]{2} [öi]{3} [leer]{7} [überlaa]{2}.",
- "MAT.23.39": "[Ich säge]{1} [öi]{3} [nämli]{2}: [Ir gsehnd]{7} [mich]{6} [vo jetzt aa]{8,9} [nümme]{4,5}, [bis]{10,11} [ir säged]{12}: «[Gsägnet seig]{13} [dä, wo]{14} [chunnt]{15} [im]{16} [Name]{17} [vom Herr]{18}!»",
+ "MAT.23.39": "[Ich säge]{1} [öi]{3} [nämli]{2}: [Ir gsehnd]{7} [mich]{6} [vo jetzt aa]{8,9} [nüme]{4,5}, [bis]{10,11} [ir säged]{12}: «[Gsägnet seig]{13} [dä, wo]{14} [chunnt]{15} [im]{16} [Name]{17} [vom Herr]{18}!»",
 }
 
 # (Stelle, Zieltext, Art, griechisch, wörtlicher, weitere Möglichkeiten, Begründung)
@@ -409,7 +409,7 @@ DEC_GSW = [
  ("MAT.22.2", "Himmelriich", "traditional", "ἡ βασιλεία τῶν οὐρανῶν", "Himmelriich", ["s Riich vo Gott"],
   "Gmeinsami Widergab fürs ganz Matthäusevangelium nach docs/ZUERITUEUETSCH.md. De Matthäus seit meischtens «Himmelriich» (griechisch Plural), wo de Markus und de Lukas «Riich vo Gott» händ; «Himmel» gilt vilne als ehrfürchtigi Umschriibig für Gott."),
  ("MAT.22.2", "Mit em Himmelriich isch es wie mit eme Chönig", "adapted", "Ὡμοιώθη ἡ βασιλεία τῶν οὐρανῶν ἀνθρώπῳ βασιλεῖ", "S Himmelriich isch gliich worde wien en Mänsch, en Chönig", None,
-  "ὡμοιώθη (Aorist Passiv) heisst «isch gliich worde»; so faat de Matthäus au [[MAT.13.24]] und [[MAT.18.23]] aa. Vergliche wird di ganz Gschicht, nöd nu de Chönig; d Mundart seit drum «isch es wie mit»."),
+  "ὡμοιώθη (Aorist Passiv) heisst «isch gliich worde»; so faat de Matthäus au [[MAT.13.24]] und [[MAT.18.23]] aa. Vergliche wird di ganz Gschicht, nöd nur de Chönig; d Mundart seit drum «isch es wie mit»."),
  ("MAT.22.3", "Chnächt", "literal", "δούλους", None, ["Sklave", "Diener"],
   "δοῦλος isch en unfreie Diener; «Chnächt» wie i de Markus-Übersetzig. D διάκονοι i [[MAT.22.13]] heissed «Diener»."),
  ("MAT.22.3", "Iigladne", "literal", "κεκλημένους", None, None,
@@ -432,7 +432,7 @@ DEC_GSW = [
  ("MAT.22.18", "ir Hüüchler", "literal", "ὑποκριταί", None, ["ir Schiiheilige", "ir Schauspiler"],
   "Gmeinsami Widergab fürs ganz Matthäusevangelium. ὑποκριτής heisst ursprünglich «Schauspiler»: öpper, wo sis Tue nöd zu däm passt, was er zeigt oder seit."),
  ("MAT.22.21", "Gänd", "interpretive", "Ἀπόδοτε", "Gänd zrugg", ["Zahled"],
-  "ἀποδίδωμι heisst «zruggää, abgää, was me schuldig isch»; d Übersetzig bliibt bi «gää» wie i [[MRK.12.17]]."),
+  "ἀποδίδωμι heisst «zrugggää, abgää, was me schuldig isch»; d Übersetzig bliibt bi «gää» wie i [[MRK.12.17]]."),
  ("MAT.22.24", "söll sin Brüeder sini Frau hürate", "adapted", "ἐπιγαμβρεύσει ὁ ἀδελφὸς αὐτοῦ τὴν γυναῖκα αὐτοῦ", "wird sin Brüeder sini Frau als Schwager hürate", None,
   "Futur als Gebot. Schwagerehe (Leviratsehe) nach [[DEU.25.5]]–[[DEU.25.6]]."),
  ("MAT.22.24", "Nachkomme verschaffe", "adapted", "ἀναστήσει σπέρμα", "wird Same ufstaa laa", ["Nachkomme erwecke"],
@@ -473,7 +473,7 @@ DEC_GSW = [
   "D Quaste a de Egge vom Obergwand nach [[NUM.15.38]]–[[NUM.15.39]]; au Jesus hät si treit ([[MAT.9.20]])."),
  ("MAT.23.7", "dass d Mänsche si «Rabbi» nänned", "adapted", "καλεῖσθαι ὑπὸ τῶν ἀνθρώπων Ῥαββί", "dass si vo de Mänsche «Rabbi» gnännt wärded", None, "S Passiv mit Täter isch als Aktiv widergää."),
  ("MAT.23.10", "Lehrmeischter", "interpretive", "καθηγηταί", None, ["Füerer", "Lehrer"],
-  "καθηγητής chunnt im Neue Teschtament nu i däm Vers vor; «Lehrmeischter» underscheidet s vo διδάσκαλος «Lehrer»."),
+  "καθηγητής chunnt im Neue Teschtament nur i däm Vers vor; «Lehrmeischter» underscheidet s vo διδάσκαλος «Lehrer»."),
  ("MAT.23.12", "dä wird ernidriget", "interpretive", "ταπεινωθήσεται", None, ["dä wird chlii gmacht"],
   "S Passiv laat offe, wär handlet; vili verstönd s als Umschriibig für s Handle vo Gott. Drum bliibt s Passiv."),
  ("MAT.23.13", "wehe", "literal", "Οὐαὶ", None, None,
@@ -496,7 +496,7 @@ DEC_GSW = [
  ("MAT.23.24", "d Mugge ussiebed", "literal", "διϋλίζοντες τὸν κώνωπα", None, None,
   "Me hät de Wii dur es Tuech gsiebt, wil chliini Tierli als unrein gulte händ ([[LEV.11.41]]); au s Kamel isch unrein ([[LEV.11.4]]). Bildhafti Übertriibig."),
  ("MAT.23.27", "wiiss gstricheni Gräber", "literal", "τάφοις κεκονιαμένοις", None, None,
-  "Gräber mached unrein ([[NUM.19.16]]); nach spötere rabbinische Quälle hät me s mit Chalch zeichnet."),
+  "Gräber mached unrein ([[NUM.19.16]]); nach spötere rabbinische Quelle hät me s mit Chalch zeichnet."),
  ("MAT.23.32", "mached ir s Mass vo öine Vätter voll", "interpretive", "πληρώσατε τὸ μέτρον τῶν πατέρων ὑμῶν", None, None,
   "Imperativ mit ironischem Sinn: Si söled fertig mache, was d Vätter aagfange händ."),
  ("MAT.23.33", "ir Viperebruet", "literal", "γεννήματα ἐχιδνῶν", "Bruet vo Vipere", ["ir Schlangebruet", "ir Natterebruet"],
@@ -533,7 +533,7 @@ V14_COLL_DE = ("Die automatische Zuordnung hat nur den Wortlaut am Ende von [[MA
                "zusätzliche Vers steht, lässt sich daraus nicht ablesen. Sie ordnet auch die Ausgaben RP und KJTR der "
                "Lesart ohne Zusatz zu; nach dem Apparat hat RP den Vers. Es gilt der Apparat; die Zuordnung ist an dieser "
                "Stelle unzuverlässig.")
-V14_COLL_GSW = ("D automatisch Zueornig hät nu de Wortluut am Änd vo [[MAT.23.12]] bzw. [[MAT.23.13]] vergliche und 01, 03, 032 "
+V14_COLL_GSW = ("D automatisch Zueornig hät nur de Wortluut am Änd vo [[MAT.23.12]] bzw. [[MAT.23.13]] vergliche und 01, 03, 032 "
                 "und 05 de Läsart ohni Zuesatz zueteilt; öb bi ine de zuesätzlich Vers staat, cha mer drus nöd abläse. Si "
                 "teilt au d Usgabe RP und KJTR ohni Zuesatz ii; nach em Apparat hät RP de Vers. Es gilt de Apparat.")
 

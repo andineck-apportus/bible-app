@@ -161,7 +161,7 @@ w("translations", {"id": "TRANS-LUK-011-001-004-GSW-ZH-WORKING", **COMMON, "tags
 MK = {
     20: "Und er chunnt i es Huus; und wider chunnt d Mängi zäme, so dass si nöd emal händ chöne Brot ässe.",
     21: "Und wo das sini Lüüt ghört händ, sind si usegange, zum en feschthebe; si händ nämli gseit: «Er isch nüme bi Troscht.»",
-    22: "Und d Schriftglehrte, wo vo Jerusalem abe choo sind, händ gseit: «Er hät de Beelzebul», und: «Dur de Herrscher vo de Dämone tribt er d Dämone us.»",
+    22: "Und d Schriftglehrte, wo vo Jerusalem abe choo sind, händ gseit: «Er hät de Beelzebul», und: «Dur de Herrscher vo de Dämone triibt er d Dämone us.»",
     23: "Und er hät si zu sich grüeft und i Gliichnis zu ine gseit: «Wie cha de Satan de Satan ustriibe?",
     24: "Und wänn es Riich gäge sich sälber gspalte isch, cha das Riich nöd bestaa.",
     25: "Und wänn es Huus gäge sich sälber gspalte isch, wird das Huus nöd chöne bestaa.",

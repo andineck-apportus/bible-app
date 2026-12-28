@@ -98,6 +98,23 @@ _ERGAENZT["2 (2026-12-28, Abgleich)"] = ("brueder berg berge greber prophetegreb
 _ZIEL_ABGLEICH = {"brueder": "brüeder", "berg": "bärg", "berge": "bärge", "greber": "gräber", "prophetegreber": "prophetegräber",
                   "gescht": "gäscht", "reie": "reihe", "reiefolg": "reihefolg", "chünig": "chönig", "ehner": "eher",
                   "forcht": "furcht", "schwer": "schwär", "mazedonie": "makedonie", "stah": "staa", "will": "wott / wil", "bin": "bi"}
+# Vergleich mit echten Züritüütsch-Texten (2026-12-28, docs/ZUERITUEUETSCH.md «Festlegungen aus dem Vergleich»): eine Form je Wort.
+# Ganze Wortfamilien stehen in STAEMME.
+_ZIEL_VERGLEICH = {
+    "nume": "nur", "numme": "nur", "leg": "legg", "tribt": "triibt", "ustribt": "ustriibt", "vertribt": "vertriibt", "betribt": "betriibt",
+    "kenne": "känne", "kenned": "känned", "gmeldet": "gmäldet", "talent": "talänt", "schwert": "schwärt", "schwefel": "schwäfel", "tenn": "tänn",
+    "weggange": "wäggange", "wäggnimmt": "wägnimmt", "bretter": "brätter", "indäm": "indem", "stärbed": "sterbed", "befäle": "befehle",
+    "befähl": "befehl", "befelshaber": "befehlshaber", "befählshaber": "befehlshaber", "fälse": "felse", "äbeso": "ebeso", "vorhär": "vorher",
+    "lengi": "längi", "lenger": "länger", "wem": "wäm", "zähnte": "zehnte", "stäle": "stähle", "narig": "nahrig", "blaase": "blase",
+    "blaast": "blast", "ufblaase": "ufblase", "ufblaast": "ufblast", "schooss": "schoss", "rach": "raach", "plaant": "plant", "ruehm": "ruem",
+    "rueh": "rue", "unrueh": "unrue", "unruehe": "unrue", "muetter": "mueter", "muetterliib": "mueterliib", "vilicht": "villicht",
+    "befil": "befihl", "bätet": "bättet", "versiglet": "versieglet", "nümme": "nüme", "morn": "moorn", "devoo": "devo", "hüttige": "hütige",
+    "hüttigi": "hütigi", "chömmende": "chömende", "chönted": "chönnted", "vorus": "voruus", "voruusgange": "vorusgange", "daastaa": "dastaa",
+    "zruggää": "zrugggää", "allei": "elei", "denn": "dänn", "friede": "fride", "emene": "eme", "irer": "irere", "ärn": "ernte",
+    "hüchelei": "hüüchelei", "glichnis": "gliichnis", "opfergaab": "opfergab", "muess": "mues", "chönne": "chöne", "usggange": "usgange",
+    "schwigervatter": "schwiegervatter", "änet": "ännet", "toterich": "toteriich", "füfzä": "füfzäh", "verfälig": "verfehlig",
+    "passamaal": "passamahl", "menschesohn": "mänschesohn", "chum": "chume", "gschieht": "gschiet", "gstärkt": "gstärcht"}
+_ERGAENZT["Vergleich 2026-12-28"] = " ".join(_ZIEL_VERGLEICH)
 _ZIEL_LEV = {"deet": "dört", "böim": "bäum", "abzele": "abzelle", "uusrächne": "usrächne", "zuekumft": "zuekunft"}
 _ZIEL = {
     "broot": "brot", "taag": "tag", "aabig": "abig", "raat": "rat", "schlaaf": "schlaf",
@@ -121,6 +138,7 @@ _ZIEL.update(_ZIEL_R3)
 _ZIEL.update(_ZIEL_R4)
 _ZIEL.update(_ZIEL_LEV)
 _ZIEL.update(_ZIEL_ABGLEICH)
+_ZIEL.update(_ZIEL_VERGLEICH)
 for _regel, _woerter in _ERGAENZT.items():
     for _w in _woerter.split():
         WORTLISTE.setdefault(_w, (_ZIEL[_w], _regel))
@@ -159,7 +177,35 @@ MUSTER = [
 # (Muster, Ersatz, Regel, Vorschlag); gemeldet von pruefe() und angewendet von ersetze()
 _PERFEKT = r"(?:isch|sind|seig|seiged|bisch|(?<=\bich )bi(?! (?:öi|öine|ihm|ine|dir|ire)\b)|wäred|wär)"   # «bi» allein ist meist das Verhältniswort
 _INFINITIV = r"(?:söll\w*|söled|sölid|wird|wirsch|wärded|wott|wele|wänd|cha|chan|chasch|chönd|chöne|chönnt\w*|mues|muesch|müend|müese|la|laa|laat|lönd|z|möcht\w*|darf|dörf\w*|sött\w*|würd\w*|zum|am)"
+# Wortfamilien: derselbe Stamm in allen Beugungen und Zusammensetzungen gleich (Muster, Ersatz, Vorschlag)
+STAEMME = [
+    (r"([Gg])ebätt|([Gg])ebet(?=s?\b|s[a-z])", lambda m: (m.group(1) or m.group(2)) + "ebät", "Gebät (Nomen), bätte (Verb)"),
+    (r"(?<!\b[Bb]e)(?<!\b[Gg]e)(?<!ol)(?<!vi)(?<![Pp]f)(?<![a-zäöü]be)leg(?=e\b|ed\b)", "legg", "legge, legged"),
+    (r"\bLeg(?=e\b|ed\b)", "Legg", "legge, legged"),
+    (r"(?<!\b[Bb]e)(?<![Pp]f)(?<!gepf)legt\b", "leit", "leit, gleit"),
+    (r"([Dd])rissg", r"\1riissg", "driissg"),
+    (r"([Qq])uäll", r"\1uell", "Quelle"),
+    (r"(?<![Ss]ch)([Ww])ärf(?=e|t\b)", r"\1erf", "werfe (vor r bleibt e)"),
+    (r"([Ss])chmärz", r"\1chmerz", "Schmerz (vor r bleibt e)"),
+    (r"([Ss])chnäll", r"\1chnell", "schnell"),
+    (r"([Ff])undamänt", r"\1undament", "Fundament"),
+    (r"([Bb])rech(?=[a-z])", r"\1räch", "bräche"),
+    (r"(?<!\b[Ww]et)([Tt])renn(?=e|t|ig)", r"\1ränn", "tränne"),
+    (r"([Ss])treng", r"\1träng", "sträng"),
+    (r"\b([Ee])lend", r"\1länd", "eländ"),
+    (r"([Vv])ollend", r"\1olländ", "volländet"),
+    (r"([Bb])efleck", r"\1efläck", "befläckt"),
+    (r"([Rr])echn(?=e|ig)", r"\1ächn", "rächne"),
+    (r"([Ff])eind", r"\1iind", "Fiind"),
+    (r"([Ww])onig", r"\1ohnig", "Wohnig"),
+    (r"([Ss])chwüür", r"\1chwür", "Gschwür, Schwür"),
+    (r"([Rr])u(?:hig|eig)", r"\1uehig", "ruehig, beruehige"),
+    (r"([Tt])rett(?=ig|ne\b)", r"\1rätt", "überträttig"),
+    (r"(\b|Öl|öl|Tempel|Wii)([Bb])erg(?=predig|land|e?\b)", r"\1\2ärg", "Bärg, Ölbärg"),
+]
 ABGLEICH = [
+    *((re.compile(rx), neu, "Vergleich 2026-12-28", hinweis) for rx, neu, hinweis in STAEMME),
+    (re.compile(r"\b(?<![Ii]m )([Nn])u\b"), r"\1ur", "Vergleich 2026-12-28", "nur («im Nu» bleibt)"),
     (re.compile(r"\b([Ii])nez(?=(?:gaa|choo|bringe|fahre|luege)\b)"), r"\1ne z ", "2 Richtungswörter", "ine z gaa"),
     (re.compile(r"\b([Ii])ne(?!nand|rlich|z(?:gaa|choo|bringe|fahre|luege)\b)(?=[a-zäöü]{3,})"), r"\1ne ", "2 Richtungswörter", "ine gaa, ine choo (getrennt)"),
     (re.compile(r"\b([Vv]o|[Zz]u|[Aa]|[Ii]) eme\b"), lambda m: {"vo": "vomene", "zu": "zumene", "a": "amene", "i": "imene"}[m.group(1).lower()] if m.group(1).islower()
@@ -168,8 +214,19 @@ ABGLEICH = [
     (re.compile(r"\b([Ii])n ere (?=(?:[a-zäöü]+ )?[A-ZÄÖÜ])"), r"\1 ere ", "2 Artikel", "i ere"),
     (re.compile(r"\b([Aa]) s(?= [A-Za-zÄÖÜäöü«‹])"), r"\1s", "2 Artikel", "as (an das), is (in das)"),
     (re.compile(r"\b([Ii]) s(?= [A-ZÄÖÜ])"), r"\1s", "2 Artikel", "as (an das), is (in das)"),
-    (re.compile(r"\bbliibe(?= " + _PERFEKT + r"\b)"), "blibe", "2 Partizip", "blibe (geblieben), bliibe (bleiben)"),
-    (re.compile(r"\b(" + _PERFEKT + r"\b(?:(?!\b" + _INFINITIV + r"\b)[^.,;:!?«»‹›–]){1,80}?\b)bliibe\b"), r"\1blibe", "2 Partizip", "blibe (geblieben), bliibe (bleiben)"),
+    (re.compile(r"\b(zrugg|übrig|über)?bliibe(?= (?:z sii|" + _PERFEKT + r")\b)"), r"\1blibe", "2 Partizip", "blibe (geblieben), bliibe (bleiben)"),
+    (re.compile(r"\b(" + _PERFEKT + r"\b(?:(?!\b" + _INFINITIV + r"\b)[^.,;:!?«»‹›–]){1,80}?\b(?:zrugg|übrig|über)?)bliibe\b"), r"\1blibe", "2 Partizip", "blibe (geblieben), bliibe (bleiben)"),
+    (re.compile(r"\b((?:hät|händ|han|häsch|heb|hebed)\b(?:(?!\b" + _INFINITIV + r"\b)[^.,;:!?«»‹›–]){1,60}?\b)priise\b"), r"\1prise", "2 Partizip", "prise (gepriesen), priise (preisen)"),
+    (re.compile(r"\bpriise(?= (?:händ|hät|worde|wärded|wird)\b)"), "prise", "2 Partizip", "prise (gepriesen), priise (preisen)"),
+    (re.compile(r"\b((?:wird|wärded)\b[^.;:!?«»]{0,60}\b(?:selig|als Heil) )priise\b"), r"\1prise", "2 Partizip", "prise (gepriesen), priise (preisen)"),
+    (re.compile(r"\b(" + _INFINITIV + r"\b[^.;:!?«»‹›]{1,60}?\b(?:häre|uf|füre|ii))trette\b"), r"\1trete", "2 Verb", "häretrete (Grundform), häreträtte (Mittelwort)"),
+    (re.compile(r"\bz träte\b"), "z trete", "2 Verb", "trete (Grundform), träte (Mittelwort)"),
+    (re.compile(r"\b(söll\b[^.;:!?«»]{1,60}?\b)träte\b"), r"\1trete", "2 Verb", "trete (Grundform), träte (Mittelwort)"),
+    (re.compile(r"\b([Ii])n eme\b"), r"\1mene", "2 Artikel", "imene"),
+    (re.compile(r"\b([Ii])n ?ere\b"), r"\1 ere", "2 Artikel", "i ere"),
+    (re.compile(r"\b([Vv]o|[Bb]i|[Aa])nere\b"), r"\1 ere", "2 Artikel", "vo ere, bi ere, a ere"),
+    (re.compile(r"\b(häre|uf|füre)trette(?=, zum\b)"), r"\1trete", "2 Verb", "häretrete (Grundform), häreträtte (Mittelwort)"),
+    (re.compile(r"\b(häre|uf|füre|ii|ver)trette\b"), r"\1trätte", "2 Verb", "häretrete (Grundform), häreträtte (Mittelwort)"),
 ]
 
 _GLEIT = re.compile(r"\b([Ww]o|[Ww]ie|[Zz]ue|[Cc]ha) (er|es|em|en)\b")

@@ -321,7 +321,7 @@ DEC_GSW = [
  ("MAT.6.4", "vergälte", "literal", "ἀποδώσει", None, ["belohne"], "Zu de Läsarte «er sälber» und «öffentlich» lueg d Alternative."),
  ("MAT.6.16", "mached kei suurs Gsicht", "adapted", "μὴ γίνεσθε ὡς οἱ ὑποκριταὶ σκυθρωποί", "wärded nöd fiischter dreiluegend", None, None),
  ("MAT.6.16", "ires Gsicht unkänntlich", "interpretive", "ἀφανίζουσιν τὰ πρόσωπα αὐτῶν", "lönd ires Gsicht verschwinde", ["verstelled ires Gsicht"],
-  "ἀφανίζω heisst «unsichtbar mache»; Wortspil mit φανῶσιν («damit si gseh wärded»). Gmeint isch wohl Ungflegt-Sii, Äsche uf em Chopf oder Verhülle als Zeiche vo Truur."),
+  "ἀφανίζω heisst «unsichtbar mache»; Wortspil mit φανῶσιν («damit si gseh wärded»). Gmeint isch wohl Ungfleit-Sii, Äsche uf em Chopf oder Verhülle als Zeiche vo Truur."),
  ("MAT.6.17", "salb din Chopf", "literal", "ἄλειψαί σου τὴν κεφαλὴν", None, None, "Öl uf Chopf und Haar hät zur tägliche Pfleg ghört; i de Truur hät me s wägglaa."),
  ("MAT.6.19", "Schabe", "adapted", "σὴς", "Motte", None, "«Schabe» isch s Mundartwort für d Chleidermotte."),
  ("MAT.6.19", "Frass", "interpretive", "βρῶσις", "Ässe", ["Rost"], "Wohl en Schädling, wo Vorrät oder Stoff frisst; d Düütig «Rost» isch vom Wort här nöd zwingend."),
@@ -386,7 +386,7 @@ AUTO_G = "Nach de automatische Zueornig"
 ALTS = [
  ("VAR-SBLGNTAPP-MAT-006-001-02:R2", "MAT.6.1", "eure Gerechtigkeit", "eure Almosen", "öii Grächtigkeit", "öies Almose", "mittel",
   "Mit «Almosen» bezieht sich der Satz nur auf das Geben ([[MAT.6.2-MAT.6.4]]) und ist nicht mehr Überschrift auch über Beten und Fasten.",
-  "Mit «Almose» bezieht sich de Satz nu ufs Gää ([[MAT.6.2-MAT.6.4]]) und isch nüme d Überschrift au über Bätte und Faschte.",
+  "Mit «Almose» bezieht sich de Satz nur ufs Gää ([[MAT.6.2-MAT.6.4]]) und isch nüme d Überschrift au über Bätte und Faschte.",
   {"R1": [("δικαιοσύνην", "Gerechtigkeit", "SBLGNT, WH, Treg, NA28")], "R2": [("ἐλεημοσύνην", "Almosen", "RP")]},
   {"R1": [("δικαιοσύνην", "Grächtigkeit", "SBLGNT, WH, Treg, NA28")], "R2": [("ἐλεημοσύνην", "Almose", "RP")]},
   ["Ein Schreiber konnte das allgemeine Wort an das folgende Stichwort «Almosen» ([[MAT.6.2]]) angleichen; im späteren Sprachgebrauch konnte δικαιοσύνη selbst «Wohltätigkeit» bedeuten, was den Austausch erleichterte.",
@@ -413,7 +413,7 @@ ALTS = [
    AUTO + " haben Sinaiticus, Vaticanus und Bezae den kurzen Text, nur Washingtonianus den Zusatz."],
   ["De Gägesatz «im Verborgne – öffentlich» isch nöch gläge und cha als Erklärig ergänzt worde sii; di gliich Erwiiterig staat i [[MAT.6.6]].",
    "Umgekeert chönnt d Wändig gstriche worde sii, wott en öffentliche Lohn em Gedanke vo de Stell schiinbar widersproche hät.",
-   AUTO_G + " händ de Sinaiticus, de Vaticanus und de Bezae de churz Text, nu de Washingtonianus de Zuesatz."]),
+   AUTO_G + " händ de Sinaiticus, de Vaticanus und de Bezae de churz Text, nur de Washingtonianus de Zuesatz."]),
  ("VAR-SBLGNTAPP-MAT-006-021-01:R2", "MAT.6.21", "wo dein Schatz ist", "wo euer Schatz ist", "wo din Schatz isch", "wo öie Schatz isch", "gering",
   "Mit «euer» passt der Vers zur Anrede in der Mehrzahl in [[MAT.6.19-MAT.6.20]].",
   "Mit «öie» passt de Vers zur Aared i de Mehrzahl i [[MAT.6.19-MAT.6.20]].",
@@ -606,7 +606,7 @@ NOTES_GSW = [
  "D Bärgpredig staat wie i [[MAT.6.5-MAT.6.15]] ohni üsseri Aafüerigszeiche; Zitat i de Red staat i «».",
  "D Übersetzig folgt a allne Apparatstelle em SBLGNT, au i [[MAT.6.25]], [[MAT.6.33]] und [[MAT.7.14]]. I Matthäus 6–7 fehlt im SBLGNT kei Vers.",
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nu, wo s de "
+  "Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
   "Urtext bruucht (göttlichs Passiv) oder kei Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
 ]
 

@@ -69,7 +69,7 @@ REFLECTIONS = [
      "question_de": "Warum soll Liebe an Erkenntnis zunehmen?",
      "note_de": "Paulus betet, dass ihre Liebe an Erkenntnis wächst, «sodass ihr prüfen könnt, worauf es ankommt» ([[PHP.1.9-PHP.1.10]]).",
      "gsw": {"question_de": "Wieso söll Liebi a Erkänntnis zuenäh?",
-             "note_de": "De Paulus bätet, dass iri Liebi a Erkänntnis wachst, «so dass ir chönd prüefe, was wichtig isch» ([[PHP.1.9-PHP.1.10]])."}},
+             "note_de": "De Paulus bättet, dass iri Liebi a Erkänntnis wachst, «so dass ir chönd prüefe, was wichtig isch» ([[PHP.1.9-PHP.1.10]])."}},
     # 1,12–26
     {"id": "REFL-PHP-0011", "subject": "TU-PHP-001-012-026", "order": 1,
      "question_de": "Kann aus einer Niederlage etwas Gutes werden?",
@@ -96,13 +96,13 @@ REFLECTIONS = [
      "question_de": "Kann Leiden ein Geschenk sein?",
      "note_de": "Paulus schreibt, es sei ihnen «geschenkt», nicht nur an Christus zu glauben, sondern auch für ihn zu leiden ([[PHP.1.29]]).",
      "gsw": {"question_de": "Chan Liide es Gschänk sii?",
-             "note_de": "De Paulus schriibt, es seig ine «gschänkt», nöd nu a Christus z glaube, sondern au für en z liide ([[PHP.1.29]])."}},
+             "note_de": "De Paulus schriibt, es seig ine «gschänkt», nöd nur a Christus z glaube, sondern au für en z liide ([[PHP.1.29]])."}},
     # 2,1–11
     {"id": "REFL-PHP-0016", "subject": "TU-PHP-002-001-011", "order": 1,
      "question_de": "Was müsste sich ändern, wenn jeder auf das achtet, was den anderen dient?",
      "note_de": "«Jeder achte nicht nur auf das Eigene, sondern jeder auch auf das der anderen» ([[PHP.2.4]]).",
      "gsw": {"question_de": "Was müessti sich ändere, wänn jede uf das luegt, was de andere dient?",
-             "note_de": "«Jede söll nöd nume uf s Eigete luege, sondern jede au uf das vo de andere» ([[PHP.2.4]])."}},
+             "note_de": "«Jede söll nöd nur uf s Eigete luege, sondern jede au uf das vo de andere» ([[PHP.2.4]])."}},
     {"id": "REFL-PHP-0017", "subject": "TU-PHP-002-001-011", "order": 2,
      "question_de": "Was bedeutet es, an Gottgleichheit nicht festzuhalten wie an einer Beute?",
      "note_de": "Christus «hielt es nicht für ein Beutestück, Gott gleich zu sein», sondern entäusserte sich ([[PHP.2.6-PHP.2.7]]).",
@@ -202,7 +202,7 @@ REFLECTIONS = [
              "note_de": "De Paulus richtet Grüess uus, «bsunders aber die us em Huus vom Kaiser» ([[PHP.4.22]]); wär gmeint isch, seit de Text nöd."}},
     {"id": "REFL-PHP-0035", "subject": "TU-PHP-004-021-023", "order": 2,
      "question_de": "Wem würdest du zum Schluss eines Briefes «Gnade» wünschen?",
-     "gsw": {"question_de": "Wem würdsch du am Schluss vo me Brief «Gnad» wünsche?"}},
+     "gsw": {"question_de": "Wäm würdsch du am Schluss vo me Brief «Gnad» wünsche?"}},
 ]
 
 RECEPTIONS = [

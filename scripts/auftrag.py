@@ -353,7 +353,7 @@ def zeige(kennung):
    - `git push origin HEAD:main`. Lehnt GitHub ab, weil eine andere Sitzung schneller war: `main` erneut zusammenführen, validate.py, test_fassungen.py und build_app.py wiederholen, `python3 scripts/fassungen.py pruefe --gegen origin/main --datiert`, wieder pushen.
    - Den Durchlauf auf GitHub abwarten und beide Adressen prüfen (https://levelbible.pages.dev, https://atmo-bible.pages.dev). Wird der Durchlauf abgebrochen, weil danach etwas Neueres auf `main` kam, zählt der neuere: Er enthält deinen Stand.
    - Aufräumen: `git push origin --delete {zweig}` (erst, wenn alles auf `main` ist); den eigenen Arbeitsordner entfernen, wenn nichts Ungesichertes darin liegt.
-5. **Berichten:** was fertig ist, welche Zweifelsfälle offen sind, was nicht geprüft ist (keine fachliche und keine muttersprachliche Prüfung). Nicht von dir aus den nächsten Auftrag beginnen."""
+5. **Berichten:** was fertig ist, welche Zweifelsfälle offen sind, was nicht geprüft ist (keine fachliche und keine muttersprachliche Prüfung). Folgearbeiten ausserhalb des Auftrags (z. B. fehlende Menschen und Orte, Angleichungen in anderen Büchern) in docs/STATUS-UND-ROADMAP.md festhalten und im Bericht nennen, nicht selbst als Aufgabe oder Karte vorschlagen: Die leitende Sitzung sammelt sie über alle Bücher und legt sie Andi gebündelt vor. Nicht von dir aus den nächsten Auftrag beginnen."""
 
 
 def start(kennung):

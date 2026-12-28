@@ -145,7 +145,7 @@ NOTES = [
                      "hebräisch Täxt vo de mittelalterliche Handschrifte, wo di meischte Bibelübersetzige druf "
                      "baued. Es fehlt zum Biispiil [[JER.33.14-JER.33.26]], und d Sprüch gäge d Völker, im "
                      "Hebräische [[JER.46.1-JER.51.64]], stönd dört nach [[JER.25.13]] und in ere andere "
-                     "Reihefolg. Das isch nöd nu Freiheit vo de Übersetzer: Under de hebräische "
+                     "Reihefolg. Das isch nöd nur Freiheit vo de Übersetzer: Under de hebräische "
                      "Jeremia-Fragmänt us Qumran entspräched es paar de chürzere Form, anderi de längere. Beid "
                      "Fassige sind also uf Hebräisch im Umlauf gsii. Vili Forscher halted di chürzer für en elteri "
                      "Usgaab vom Buech und di länger für e spöteri Erwiiterig.",
@@ -216,7 +216,7 @@ NOTES = [
                      "«Jojachin, de Chönig vo Juda». S Buech isch klar gliederet: Grichtswort gäge Jerusalem bis "
                      "zur Nachricht vom Fall vo de Stadt ([[EZK.33.21]]), Sprüch gäge d Völker, dänn Hoffnig uf "
                      "Ernöierig, mit de Vision vo de Totechnoche ([[EZK.37.1-EZK.37.14]]) und em Entwurf "
-                     "vo me nöie Tempel ([[EZK.40.1-EZK.48.35]]). Gott redt de Ezechiel immer als «ben adam» aa, «Menschesohn».",
+                     "vo me nöie Tempel ([[EZK.40.1-EZK.48.35]]). Gott redt de Ezechiel immer als «ben adam» aa, «Mänschesohn».",
              "uncertain": "Wie vil vom Buech uf de Ezechiel sälber zruggaat und wie vil uf e spöteri Schuel, isch "
                           "umstritte; vili Forscher rächned mit Fortschriibige, anderi läsed s Buech als "
                           "wiitgehend einheitlich. Was s «driissigscht Jahr» i [[EZK.1.1]] meint (vilicht s Alter "
@@ -327,7 +327,7 @@ NOTES = [
                      "Untröii vo Israel gägenüber Gott, wo gliich a sim Volk feschthaltet "
                      "([[HOS.1.2-HOS.1.9]]; [[HOS.3.1-HOS.3.5]]; [[HOS.11.1-HOS.11.9]]). Nach em Fall vo "
                      "Samaria 722/720 v. Chr. isch s Buech wohl z Juda überliferet und wiitergschribe worde.",
-             "uncertain": "Öb d Ehe vom Hosea es würklichs Gscheh, e Zeichehandlig oder es Glichnis isch und öb "
+             "uncertain": "Öb d Ehe vom Hosea es würklichs Gscheh, e Zeichehandlig oder es Gliichnis isch und öb "
                           "[[HOS.1.2-HOS.1.9]] und [[HOS.3.1-HOS.3.5]] di gliich Frau meined, isch umstritte. Wie "
                           "wiit d Erwähnige vo Juda (z. B. [[HOS.1.7]]) uf e spöteri judäischi Bearbeitig "
                           "zruggönd, isch offe. De hebräisch Täxt isch a vilne Stelle schwär z verstaa.",
@@ -439,7 +439,7 @@ NOTES = [
              "uncertain": "Traditionell wird s Buech als Bricht über Ereigniss vom 8. Jahrhundert v. Chr. gläse; "
                           "defür wird oft uf d Wort vo Jesus verwise. Vili Forscher läsed s als Lehrverzellig us "
                           "persischer oder hellenistischer Ziit, wäge späte Sprachforme, em Titel «Chönig vo "
-                          "Ninive» ([[JON.3.6]]), de Grössi vo de Stadt ([[JON.3.3]]) und wott assyrischi Quälle "
+                          "Ninive» ([[JON.3.6]]), de Grössi vo de Stadt ([[JON.3.3]]) und wott assyrischi Quelle "
                           "kei Umkehr vo Ninive känned. Öb de Psalm [[JON.2.2-JON.2.9]] vo Aafang aa zum Buech "
                           "ghört hät, isch umstritte.",
              "terms": ["Jona: «Tuube»"]}},
@@ -511,7 +511,7 @@ NOTES = [
              "uncertain": "Öb s Buech vor 612 v. Chr. als Aachündigig entstande oder dänach als Ruggblick, öppe für "
                           "de Gottesdienscht, gstaltet worde isch, isch umstritte. Öb de Hymnus "
                           "[[NAM.1.2-NAM.1.8]] emal es vollständigs Alphabet-Gedicht gsii isch, isch offe. Wie me d "
-                          "Fröid über de Undergang vo me Feind hüt söll läse, wird theologisch verschide beurteilt.",
+                          "Fröid über de Undergang vo me Fiind hüt söll läse, wird theologisch verschide beurteilt.",
              "terms": ["Nahum: «Troscht»"]}},
     # ---------------------------------------------------------------- Habakuk
     {"id": "BG-HAB-BOOK-0001", "book": "HAB", "context": IP, "confidence": "probable",
@@ -544,7 +544,7 @@ NOTES = [
              "uncertain": "D Datierig isch umstritte: Vorgschlage wärded Ziite vor, wäred oder nach em Ufstiig vo "
                           "Babylon; es paar Forscher vermueted, elteri Chlage über Unrächt z Juda seged spöter uf d "
                           "Babylonier bezoge worde. Öb de Psalm [[HAB.3.1-HAB.3.19]] ursprünglich zum Buech "
-                          "ghört hät, isch offe; dass de Qumran-Kommentar en nöd uslegt, bewiist nüüt. Wie me "
+                          "ghört hät, isch offe; dass de Qumran-Kommentar en nöd usleit, bewiist nüüt. Wie me "
                           "«emuna» i [[HAB.2.4]] söll widergää (Glaube oder Tröii, und weme sini Tröii), wird "
                           "verschide beurteilt.",
              "terms": ["Verlässlichkeit, Tröii, Vertroue"]}},

@@ -59,7 +59,7 @@ REFLECTIONS = [
     {"id": "REFL-OBA-0008", "subject": "TU-OBA-001-010-014", "order": 1,
      "question_de": "Kann man schuldig werden, indem man nur danebensteht?",
      "note_de": "Der Vorwurf beginnt nicht mit einer Tat: «Am Tag, als du abseits standest … warst auch du wie einer von ihnen» ([[OBA.1.11]]).",
-     "gsw": {"question_de": "Chan me schuldig wärde, wänn me nu dernäbe staat?",
+     "gsw": {"question_de": "Chan me schuldig wärde, wänn me nur dernäbe staat?",
              "note_de": "De Vorwurf fangt nöd mit ere Tat aa: «Du bisch abseits gstande … A däm Tag bisch au du wie eine vo ine gsii» ([[OBA.1.11]])."}},
     {"id": "REFL-OBA-0009", "subject": "TU-OBA-001-010-014", "order": 2,
      "question_de": "Was bewirkt es, dass «am Tag» so oft wiederholt wird?",
@@ -76,7 +76,7 @@ REFLECTIONS = [
      "question_de": "Warum weitet sich der Blick hier von Edom auf alle Völker?",
      "note_de": "«Nahe ist der Tag JHWHs über alle Völker» ([[OBA.1.15]]); zuvor ging es nur um Edom.",
      "gsw": {"question_de": "Wieso wiitet sich de Blick da vo Edom uf alli Völker?",
-             "note_de": "«Dänn de Tag vo JHWH isch nöch über alli Völker» ([[OBA.1.15]]); vorher isch es nu um Edom gange."}},
+             "note_de": "«Dänn de Tag vo JHWH isch nöch über alli Völker» ([[OBA.1.15]]); vorher isch es nur um Edom gange."}},
     {"id": "REFL-OBA-0012", "subject": "TU-OBA-001-015-018", "order": 2,
      "question_de": "Was ist mit dem Bild vom Trinken gemeint?",
      "note_de": "«Wie ihr getrunken habt auf meinem heiligen Berg, werden alle Völker trinken» ([[OBA.1.16]]); der Text erklärt das Bild nicht.",
@@ -107,7 +107,7 @@ RECEPTIONS = [
      "sources_de": ["Babylonischer Talmud, Sanhedrin 39b"],
      "confidence": "high",
      "gsw": {"period_de": "Babylonische Talmud, öppe 3.–6. Jahrhundert",
-             "text_de": "De Talmud setzt de Prophet mit em Obadja gliich, wo am Hof vom Ahab gläbt und Prophete vor de Isebel versteckt hät ([[1KI.18.3-1KI.18.4]]), und verzellt, er seig en Edomiter gsii, wo zum Judetum übertrete seig. Dezue passt s Sprichwort: Us em Wald sälber chunnt de Stil vo de Axt. S Buech sälber seit über sin Verfasser nu de Name ([[OBA.1.1]])."}},
+             "text_de": "De Talmud setzt de Prophet mit em Obadja gliich, wo am Hof vom Ahab gläbt und Prophete vor de Isebel versteckt hät ([[1KI.18.3-1KI.18.4]]), und verzellt, er seig en Edomiter gsii, wo zum Judetum übertrete seig. Dezue passt s Sprichwort: Us em Wald sälber chunnt de Stil vo de Axt. S Buech sälber seit über sin Verfasser nur de Name ([[OBA.1.1]])."}},
     {"id": "RCPT-OBA-0003", "subject": "TU-OBA-001-019-021", "tradition": "jewish", "period_de": "Targum, Spätantike; seit dem Mittelalter",
      "text_de": "Der Ort Sefarad ([[OBA.1.20]]) ist unbekannt. Die aramäische Übersetzung (Targum Jonathan) gibt ihn als «Ispamia» wieder, also Spanien. Daher heisst Spanien im Hebräischen bis heute Sefarad, und die Nachfahren der spanischen Juden nennen sich Sefarden.",
      "sources_de": ["Targum Jonathan zu Obadja 1,20"],
@@ -118,7 +118,7 @@ RECEPTIONS = [
      "text_de": "Die Forschung verbindet die Anklage mit der Eroberung Jerusalems durch die Babylonier 587/586 v. Chr. Auch andere biblische Texte werfen Edom vor, sich an jenem Tag gegen Jerusalem gestellt zu haben (etwa [[PSA.137.7]]); zudem haben [[OBA.1.1-OBA.1.9]] eine enge Parallele in [[JER.49.7-JER.49.22]]. Wann Obadja selbst entstand, ist umstritten.",
      "confidence": "probable",
      "gsw": {"period_de": "20. und 21. Jahrhundert",
-             "text_de": "D Forschig verbindet d Aachlag mit de Eroberig vo Jerusalem dur d Babylonier 587/586 v. Chr. Au anderi biblischi Text wärfed Edom vor, es heb sich a däm Tag gäge Jerusalem gstellt (öppe [[PSA.137.7]]); usserdem händ [[OBA.1.1-OBA.1.9]] e engi Parallele i [[JER.49.7-JER.49.22]]. Wänn de Obadja sälber entstande isch, isch umstritte."}},
+             "text_de": "D Forschig verbindet d Aachlag mit de Eroberig vo Jerusalem dur d Babylonier 587/586 v. Chr. Au anderi biblischi Text werfed Edom vor, es heb sich a däm Tag gäge Jerusalem gstellt (öppe [[PSA.137.7]]); usserdem händ [[OBA.1.1-OBA.1.9]] e engi Parallele i [[JER.49.7-JER.49.22]]. Wänn de Obadja sälber entstande isch, isch umstritte."}},
 ]
 
 # Quellenprüfung (docs/QUELLENPRUEFUNG.md)

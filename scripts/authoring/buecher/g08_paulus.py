@@ -25,7 +25,7 @@ NOTES = [
   "evidence_refs": ["ROM.1.7", "ROM.1.13", "ROM.15.24-ROM.15.28", "ROM.16.1-ROM.16.2", "ROM.16.23"],
   "sources": [], "terms": [],
   "gsw": {"topic": "En Brief a e Gmeind, wo de Paulus nöd gründet ghaa hät",
-          "text": "Rom isch d Hauptstadt vom Riich gsii und mit vilicht ere Million Iiwohner di gröscht Stadt vo de "
+          "text": "Rom isch d Hauptstadt vom Riich gsii und mit villicht ere Million Iiwohner di gröscht Stadt vo de "
                   "Mittelmeerwält; dört hät au e grossi jüdischi Gmeinschaft gläbt. D christlich Gmeind isch ohni de Paulus "
                   "entstande und hät sich i mehreri Husgmeinde troffe ([[ROM.16.3-ROM.16.5]]; [[ROM.16.14-ROM.16.15]]). De "
                   "Paulus hät wahrschiinli um 56/57 n. Chr. vo Korinth us gschribe: Er empfiilt d Phöbe us em nöche "
@@ -99,7 +99,7 @@ NOTES = [
                   "([[1CO.7.1]]). En früenere Brief vom Paulus isch verlore ([[1CO.5.9]]). Dass er vom Paulus isch, isch "
                   "unbestritte.",
           "uncertain": "S Jahr wird zwüsche öppe 53 und 57 n. Chr. aagsetzt. Wie gross und wie sozial gmischt d Gmeind gsii "
-                       "isch, cha me nu us Aadüütige erschliesse ([[1CO.1.26]]; [[1CO.11.21-1CO.11.22]]). E Bauinschrift z "
+                       "isch, cha me nur us Aadüütige erschliesse ([[1CO.1.26]]; [[1CO.11.21-1CO.11.22]]). E Bauinschrift z "
                        "Korinth nännt en Erastus als städtische Beamte; öb er de Erastus us [[ROM.16.23]] isch, isch "
                        "umstritte.",
           "terms": []}},
@@ -247,7 +247,7 @@ NOTES = [
                   "Spöter gilt Ephesus als de Ort, wo de Timotheus gwürkt hät ([[1TI.1.3]]), und erschiint under de sibe "
                   "Gmeinde vo de Offebarig ([[REV.2.1-REV.2.7]]).",
           "uncertain": "Öb Ephesus förmlich d Hauptstadt vo de Provinz gsii isch oder die Rolle mit Pergamon teilt hät, isch "
-                       "nöd ganz klar; Iiwohnerzahle sind blossi Schätzige. Wie lang de Paulus dört gsii isch, wüssed mer nu "
+                       "nöd ganz klar; Iiwohnerzahle sind blossi Schätzige. Wie lang de Paulus dört gsii isch, wüssed mer nur "
                        "us de Apostelgschicht. E Haft vom Paulus z Ephesus wird vermuetet, isch aber nöd bleit.",
           "terms": []}},
  {"id": "BG-EPH-BOOK-0002", "book": "EPH", "context": EC, "confidence": "possible",
@@ -275,7 +275,7 @@ NOTES = [
                   "wäge em Stil mit sehr lange Sätz, ere wiiterentwicklete Sicht vo de Chile als wältwiiti Grössi und de "
                   "ängen Aalehnig a de Kolosserbrief; d Notiz über de Bott Tychikus ([[EPH.6.21-EPH.6.22]]) gliicht fascht "
                   "wörtlich [[COL.4.7-COL.4.8]].",
-          "uncertain": "Offe isch, öb d Ortsaagaab ursprünglich isch und öb de Brief es Rundschriibe oder vilicht de i "
+          "uncertain": "Offe isch, öb d Ortsaagaab ursprünglich isch und öb de Brief es Rundschriibe oder villicht de i "
                        "[[COL.4.16]] erwähnt Brief uf Laodizea isch. D Verfasserfrag hangt devo ab, wie me Stil, Theologie "
                        "und d Nöchi zum Kolosserbrief gwichtet; es paar rächned au mit eme Mitarbeiter, wo im Uftrag vom "
                        "Paulus gschribe hät.",
@@ -335,7 +335,7 @@ NOTES = [
                   "[[2CO.11.23]]): Di vile Botegäng zwüsche em Paulus und Philippi ([[PHP.2.19-PHP.2.30]]) wäred vo dört uus "
                   "liechter möglich gsii, und Amtssitz vom Statthalter wie au kaiserlichi Sklave und Freiglassni hät s au i "
                   "de Provinze gää. E dritti Möglichkeit isch d Haft z Cäsarea um 57–59 n. Chr. ([[ACT.23.33-ACT.24.27]]).",
-          "uncertain": "Kei vo de drü Aanahme isch gsicheret. E Haft z Ephesus wird nu erschlosse; d Apostelgschicht "
+          "uncertain": "Kei vo de drü Aanahme isch gsicheret. E Haft z Ephesus wird nur erschlosse; d Apostelgschicht "
                        "erwähnt si nöd. D Wahl beiiflusst d Datierig und d Iiornig vom Brief under di andere Paulusbrief; di "
                        "gliich Frag stellt sich bim Philemonbrief und, falls vom Paulus, bim Kolosserbrief.",
           "terms": ["Prätorium: Amtssitz vo me Statthalter oder di kaiserlich Garde"]}},
@@ -525,7 +525,7 @@ NOTES = [
   "terms": [T("grc", "Ὀνήσιμος", "Onesimus: «nützlich»")],
   "gsw": {"topic": "En Brief über en Sklav",
           "text": "De chürzischt Paulusbrief richtet sich a de Philemon und d Huusgmeind, wo sich bi ihm troffe "
-                  "hät ([[PHM.1.1-PHM.1.2]]), wahrschiinli z Kolossä, wie gliichi Näme im Kolosserbrief nahleged "
+                  "hät ([[PHM.1.1-PHM.1.2]]), wahrschiinli z Kolossä, wie gliichi Näme im Kolosserbrief nahlegged "
                   "([[COL.4.9]]; [[COL.4.17]]). De Paulus schriibt als Gfangne ([[PHM.1.9-PHM.1.10]]). Bi im isch de "
                   "Onesimus, en Sklav vom Philemon, wo dur de Paulus Christ worde isch. De Paulus schickt en zrugg und "
                   "bittet de Philemon, en als Brueder ufznäh ([[PHM.1.15-PHM.1.17]]); en allfällige Schade "

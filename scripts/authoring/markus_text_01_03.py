@@ -146,7 +146,7 @@ GSW = {
  "MRK.1.13": "Und{1} [er isch]{2} [vierzg]{6} [Täg]{7} [i]{3} [de Wüeschti]{4,5} [gsii]{2}, und [de Satan]{9-11} [hät en versuecht]{8}; und{12} [er isch]{13} [bi]{14} [de wilde Tier]{15,16} [gsii]{13}, und{17} [d Ängel]{18,19} [händ]{20} [ihm]{21} [dienet]{20}.",
  "MRK.1.14": "Und{1} [nachdem]{2,3} [de Johannes]{5,6} [usgliferet worde isch]{4}, [isch]{7} [Jesus]{8,9} [uf]{10} [Galiläa]{11,12} [choo]{7} [und hät]{13} [s Evangelium]{14,15} [vo Gott]{16,17} [verchündet]{13}.",
  "MRK.1.15": "Und{1} [er hät gseit]{2}: «[D Ziit]{5,6} [isch erfüllt]{4}, und{7} [s Riich]{9,10} [vo Gott]{11,12} [isch nöch choo]{8}. [Chehred um]{13} und{14} [glaubed]{15} [a s]{16,17} [Evangelium]{18}!» ~3(ὅτι leitet d direkt Red ii)",
- "MRK.1.16": "Und{1} [won er]{2} [am]{3,4} [See]{5} [vo Galiläa]{6,7} [entlang gange isch]{2}, [hät er]{8} [de Simon]{9} und{10} [sin]{14} [Brüeder]{12,13} [Andreas]{11} [gseh]{8}, [wie si]{15} [im]{16,17} [See]{18} [d Netz uswärfed]{15}; [si sind]{19} [nämli]{20} [Fischer]{21} [gsii]{19}.",
+ "MRK.1.16": "Und{1} [won er]{2} [am]{3,4} [See]{5} [vo Galiläa]{6,7} [entlang gange isch]{2}, [hät er]{8} [de Simon]{9} und{10} [sin]{14} [Brüeder]{12,13} [Andreas]{11} [gseh]{8}, [wie si]{15} [im]{16,17} [See]{18} [d Netz uswerfed]{15}; [si sind]{19} [nämli]{20} [Fischer]{21} [gsii]{19}.",
  "MRK.1.17": "Und{1} [Jesus]{4,5} [hät]{2} [zu ine]{3} [gseit]{2}: «[Chömed]{6} [mir]{8} [nache]{7}, und{9} [ich mache]{10,12} [us öi]{11} [Mänschefischer]{13,14}.»",
  "MRK.1.18": "Und{1} [grad]{2} [händ si]{3} [d Netz]{4,5} [la ligge]{3} [und sind]{6} [ihm]{7} [nachegange]{6}.",
  "MRK.1.19": "Und{1} [won er]{2} [es Stuck]{3} [wiiter gange isch]{2}, [hät er]{4} [em Zebedäus]{8} [sin Sohn]{6,7} [Jakobus]{5} und{9} [dä sin]{13} [Brüeder]{11,12} [Johannes]{10} [gseh]{4}; und{14} [si]{15} [händ]{19} [im]{16,17} [Boot]{18} [d Netz]{20,21} [gflickt]{19}.",
@@ -342,7 +342,7 @@ DEC_GSW = [
  ("MRK.1.22", "Vollmacht", "interpretive", "ἐξουσίαν", "Befuegnis", ["Autorität"], "ἐξουσία isch rächtmässigi, übertreiti Befuegnis; s Wort chunnt i [[MRK.1.27]], [[MRK.2.10]] und [[MRK.3.15]] wider."),
  ("MRK.1.24", "Was wottsch vo öis", "adapted", "Τί ἡμῖν καὶ σοί", "Was öis und dir?", ["Was händ mir mit dir z tue?", "Lass öis in Rue!"], "Semitischi Wändig, wo Abgränzig usdruckt (vgl. [[1KI.17.18]]). D Mundart seit das am eifachschte als Frag «Was wottsch vo öis?»."),
  ("MRK.1.25", "aagfahre", "interpretive", "ἐπετίμησεν", "bedroht", ["zrächtgwise"], "ἐπιτιμάω heisst scharf zrächtwiise; au i [[MRK.4.39]] und [[MRK.3.12]]."),
- ("MRK.1.40", "Ussätzige", "traditional", "λεπρὸς", None, ["Hautchranke"], "λέπρα sind verschideni Hautchranket, nöd nu di hütig Lepra; si händ nach [[LEV.13.45-LEV.13.46]] unrein gmacht und us de Gmeinschaft usgschlosse."),
+ ("MRK.1.40", "Ussätzige", "traditional", "λεπρὸς", None, ["Hautchranke"], "λέπρα sind verschideni Hautchranket, nöd nur di hütig Lepra; si händ nach [[LEV.13.45-LEV.13.46]] unrein gmacht und us de Gmeinschaft usgschlosse."),
  ("MRK.1.41", "voll Zorn", "literal", "ὀργισθεὶς", "zornig worde", ["empört"], "De SBLGNT list ὀργισθείς, di andere erfasste Usgabe σπλαγχνισθείς («voll Erbarme», lueg d Alternative). Über was Jesus zornig isch, seit de Text nöd. Vgl. [[MRK.3.5]] und [[MRK.1.43]]."),
  ("MRK.1.41", "aagrüert", "adapted", "ἥψατο", None, None, "S Objekt «en» isch ergänzt; αὐτοῦ ghört nach de MACULA-Analyse zu «Hand»."),
  ("MRK.1.43", "hert aagfahre", "interpretive", "ἐμβριμησάμενος", "aagschnaubt", ["sträng ermahnt", "hert aagschnauzt"], "ἐμβριμάομαι isch heftigi Erregig, ursprünglich s Schnaube."),
@@ -403,7 +403,7 @@ ALTS = [
   ["Da das Zitat nicht nur aus Jesaja stammt, konnte ein Schreiber die Angabe zu «den Propheten» berichtigen; die Nennung Jesajas wäre dann die schwierigere, ursprünglichere Lesart.",
    "Umgekehrt kann «Jesaja» eingesetzt worden sein, weil der bekannteste Teil des Zitats ([[ISA.40.3]]) aus Jesaja stammt.",
    AUTO + " lesen Sinaiticus, Vaticanus und Bezae «Jesaja» (Bezae ohne Artikel), Alexandrinus und Washingtonianus «die Propheten». Ephraemi und 𝔓137 sind an dieser Stelle nicht erhalten."],
-  ["Wil s Zitat nöd nu us em Jesaja stammt, hät en Schriiber d Aagab zu «de Prophete» chöne verbessere; dänn wär «Jesaja» di schwierigeri, ursprünglicheri Läsart.",
+  ["Wil s Zitat nöd nur us em Jesaja stammt, hät en Schriiber d Aagab zu «de Prophete» chöne verbessere; dänn wär «Jesaja» di schwierigeri, ursprünglicheri Läsart.",
    "Umgekehrt cha «Jesaja» iigsetzt worde sii, wil de bekanntischt Teil vom Zitat ([[ISA.40.3]]) us em Jesaja chunnt.",
    "Nach de automatische Zueornig läsed de Sinaiticus, de Vaticanus und de Bezae «Jesaja» (de Bezae ohni Artikel), de Alexandrinus und de Washingtonianus «d Prophete». De Ephraemi und 𝔓137 sind a dere Stell nöd erhalte."]),
  ("VAR-SBLGNTAPP-MRK-001-014-02:R2", "MRK.1.14", "das Evangelium Gottes", "das Evangelium vom Reich Gottes", "s Evangelium vo Gott", "s Evangelium vom Riich vo Gott", "gering",
@@ -434,7 +434,7 @@ ALTS = [
    AUTO + " hat nur Bezae «von Zorn ergriffen»; Sinaiticus, Alexandrinus, Vaticanus, Washingtonianus und Ephraemi lesen «von Erbarmen ergriffen». 𝔓137 ist nicht erhalten."],
   ["Zorn als Regig vo Jesus hät chöne aastössig wirke; en Schriiber hät en eher dur Erbarme ersetzt als umgekehrt. De Matthäus und de Lukas nänned da gar kei Gfühl. Das redt für «Zorn» als schwierigeri Läsart.",
    "Für «Erbarme» reded di breit Bezüügig und de Zämehang vo ere Bitt um Heilig; mänggi vermueted au, dass zwei ähnlichi Wörter imene aramäische Vorbild verwächslet worde sind (Hypothese).",
-   "Nach de automatische Zueornig hät nu de Bezae «voll Zorn»; de Sinaiticus, de Alexandrinus, de Vaticanus, de Washingtonianus und de Ephraemi läsed «voll Erbarme». 𝔓137 isch nöd erhalte."]),
+   "Nach de automatische Zueornig hät nur de Bezae «voll Zorn»; de Sinaiticus, de Alexandrinus, de Vaticanus, de Washingtonianus und de Ephraemi läsed «voll Erbarme». 𝔓137 isch nöd erhalte."]),
  ("VAR-SBLGNTAPP-MRK-002-016-07:R2", "MRK.2.16", "Sündern?»", "Sündern und trinkt?»", "Sünder?»", "Sünder und trinkt?»", "gering",
   "Der Zusatz vervollständigt das Bild des Mahls.", "De Zuesatz macht s Bild vom Ässe vollständig.",
   {"R1": [("ἐσθίει", "isst er", "SBLGNT, WH, NA28")], "R2": [("ἐσθίει καὶ πίνει", "isst und trinkt er", "Treg, RP")]},
@@ -450,7 +450,7 @@ ALTS = [
   ["Die Parallele [[LUK.5.32]] hat «zur Umkehr»; der Zusatz kann von dort übernommen sein.",
    AUTO + " hat nur Ephraemi den Zusatz; Sinaiticus, Alexandrinus, Vaticanus, Washingtonianus, Bezae und 𝔓88 haben den kurzen Text."],
   ["D Parallele [[LUK.5.32]] hät «zur Umkehr»; de Zuesatz cha vo dört übernoo sii.",
-   "Nach de automatische Zueornig hät nu de Ephraemi de Zuesatz; de Sinaiticus, de Alexandrinus, de Vaticanus, de Washingtonianus, de Bezae und 𝔓88 händ de churz Text."]),
+   "Nach de automatische Zueornig hät nur de Ephraemi de Zuesatz; de Sinaiticus, de Alexandrinus, de Vaticanus, de Washingtonianus, de Bezae und 𝔓88 händ de churz Text."]),
  ("VAR-SBLGNTAPP-MRK-003-014-01:R2", "MRK.3.14", "Und er setzte zwölf ein,", "Und er setzte zwölf ein, die er auch Apostel nannte,", "Und er hät zwölf iigsetzt,", "Und er hät zwölf iigsetzt, won er au Apostel gnännt hät,", "mittel",
   "Mit dem Zusatz erhalten die Zwölf schon hier den Titel «Apostel» (vgl. [[MRK.6.30]]). Die Editionen sind geteilt.",
   "Mit em Zuesatz überchömed d Zwölf scho da de Titel «Apostel» (vgl. [[MRK.6.30]]). D Usgabe sind teilt.",
@@ -526,13 +526,13 @@ UNITS = [
   "Auf dem Berg ruft Jesus die zu sich, die er will, und setzt zwölf ein: Sie sollen bei ihm sein, verkündigen und Vollmacht haben, Dämonen auszutreiben. Die Liste nennt ihre Namen und Beinamen, zuletzt Judas Iskariot, der ihn auslieferte."),
 ]
 UNITS_GSW = {
- "TU-MRK-001-001-045": ("De Aafang vom Evangelium", "De Johannes de Täufer chündet en Stärchere aa. Jesus wird tauft, vom Geischt i d Wüeschti tribe und verchündet z Galiläa, dass s Riich vo Gott nöch isch. Er rüeft di erschte Jünger, lehrt mit Vollmacht, tribt Dämone uus, heilt Chranki und macht en Ussätzige rein; sin Ruef verbreitet sich eso, dass er nüme offe in e Stadt cha."),
+ "TU-MRK-001-001-045": ("De Aafang vom Evangelium", "De Johannes de Täufer chündet en Stärchere aa. Jesus wird tauft, vom Geischt i d Wüeschti tribe und verchündet z Galiläa, dass s Riich vo Gott nöch isch. Er rüeft di erschte Jünger, lehrt mit Vollmacht, triibt Dämone uus, heilt Chranki und macht en Ussätzige rein; sin Ruef verbreitet sich eso, dass er nüme offe in e Stadt cha."),
  "TU-MRK-001-001-008": ("De Johannes de Täufer", "Nach de Überschrift fangt s Buech mit eme Schriftwort und em Uftrete vom Johannes i de Wüeschti aa. Er verchündet e Taufi vo de Umkehr zur Vergäbig vo de Sünde und chündet en Stärchere aa, wo mit Heiligem Geischt wird taufe."),
  "TU-MRK-001-009-011": ("D Taufi vo Jesus", "Jesus chunnt vo Nazaret und laat sich vom Johannes taufe. Er gseht d Himmel ufriisse und de Geischt abechoo; e Stimm nännt en de lieb Sohn."),
- "TU-MRK-001-012-013": ("I de Wüeschti", "De Geischt tribt Jesus i d Wüeschti; dört wird er vierzg Täg vom Satan versuecht, isch bi de wilde Tier, und Ängel dieneds em."),
+ "TU-MRK-001-012-013": ("I de Wüeschti", "De Geischt triibt Jesus i d Wüeschti; dört wird er vierzg Täg vom Satan versuecht, isch bi de wilde Tier, und Ängel dieneds em."),
  "TU-MRK-001-014-015": ("S Riich vo Gott isch nöch", "Nachdem de Johannes usgliferet worde isch, verchündet Jesus z Galiläa: D Ziit isch erfüllt, s Riich vo Gott isch nöch choo; chehred um und glaubed as Evangelium."),
  "TU-MRK-001-016-020": ("Di erschte Jünger", "Am See rüeft Jesus d Fischer Simon und Andreas, dänn de Jakobus und de Johannes. Si lönd Netz, Boot und Vatter zrugg und gönd em nache."),
- "TU-MRK-001-021-028": ("Vollmacht i de Synagoge vo Kafarnaum", "Jesus lehrt am Sabbat mit Vollmacht, andersch als d Schriftglehrte. En unreine Geischt kännt en als de Heilig vo Gott; Jesus bringt en zum Schwiige und tribt en uus. De Ruef verbreitet sich i ganz Galiläa."),
+ "TU-MRK-001-021-028": ("Vollmacht i de Synagoge vo Kafarnaum", "Jesus lehrt am Sabbat mit Vollmacht, andersch als d Schriftglehrte. En unreine Geischt kännt en als de Heilig vo Gott; Jesus bringt en zum Schwiige und triibt en uus. De Ruef verbreitet sich i ganz Galiläa."),
  "TU-MRK-001-029-034": ("Am Abig wärded vil Chranki gheilt", "Im Huus vom Simon und vom Andreas richtet Jesus d Schwigermueter mit Fieber uuf. Am Abig bringt me alli Chranke und Bsässne; er heilt vil und verbüütet de Dämone z rede."),
  "TU-MRK-001-035-039": ("Ufbruch i anderi Ort", "Früe, no i de Nacht, bättet Jesus amene einsame Ort. De Simon und sini Begleiter finded en und säged: «Alli sueched dich.» Er aber wott wiiterzieh, zum au anderswo verchünde, und zieht dur ganz Galiläa."),
  "TU-MRK-001-040-045": ("En Ussätzige wird rein", "En Ussätzige bittet Jesus: «Wänn du wottsch, chasch du mich rein mache.» Jesus rüert en aa und macht en rein, schickt en zum Prieschter und verbüütet em, öppis z säge. De Maa verzellt s überall, so dass Jesus nüme offe in e Stadt cha."),
@@ -567,7 +567,7 @@ NOTES_GSW = [
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel («Jesus», «de Johannes»); Perfekt statt Präteritum, s historisch Präsens vom Markus bliibt; «wo» als Relativwort; "
-  "kei Genitiv («s Riich vo Gott»); «öis», «öi»; Künftigs meischtens im Präsens; Passiv nu, wo s de Urtext bruucht (göttlichs Passiv); "
+  "kei Genitiv («s Riich vo Gott»); «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de Urtext bruucht (göttlichs Passiv); "
   "εὐθύς meischtens «grad»."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf em erfasste Wortluut vo de "
   "CNTR-Transkription, nöd uf eigeter Prüefig vo de Handschrifte."),

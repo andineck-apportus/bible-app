@@ -144,7 +144,7 @@ DE = {
 
 GSW = {
  # ------------------------------------------------------------ Kapitel 8
- "JHN.8.1": "[Jesus]{1} [isch]{3} [aber]{2} [uf]{4} [de]{5} [Ölberg]{6-8} [gange]{3}.",
+ "JHN.8.1": "[Jesus]{1} [isch]{3} [aber]{2} [uf]{4} [de]{5} [Ölbärg]{6-8} [gange]{3}.",
  "JHN.8.2": "[Am Morge früe]{1} [isch er]{4} [aber]{2} [wider]{3} [in]{5} [de]{6} [Tempel]{7} [choo]{4}, und{8} [s ganz]{9,10} [Volk]{11} [isch]{12} [zu ihm choo]{12}; und{13} [er isch abgsässe]{14} [und hät]{15} [si]{16} [glehrt]{15}.",
  "JHN.8.3": "[Da]{2} [bringed]{1} [d Schriftglehrte]{3,4} und{5} [d Pharisäer]{6,7} [e Frau]{10} [zu]{8} [ihm]{9}, [wo me]{13} [bim]{11} [Ehebruch]{12} [verwütscht hät]{13}; und{14} [si stelled]{15} [si]{16} [i]{17} [d Mitti]{18}",
  "JHN.8.4": "und [säged]{1} [zu ihm]{2}, [zum]{3} en [uf d Prob stelle]{3}: «[Lehrer]{4}, [die]{5} [Frau]{6,7} [isch]{8} [uf früscher Tat]{9,10} [bim Ehebruch]{11} [verwütscht worde]{8}.",
@@ -510,7 +510,7 @@ ALTS = [
   ["D Wort erinnered a [[LUK.4.30]], und παράγων staat i [[JHN.9.1]]; de Zuesatz cha drus bildet sii.",
    "Nach de automatische Zueornig läsed 01, 03, 05, 032, 𝔓66 und 𝔓75 ohni Zuesatz, 02 und 04 mit."]),
  ("VAR-SBLGNTAPP-JHN-009-004-01:R2", "JHN.9.4", "Wir müssen", "Ich muss", "Mir müend", "Ich mues", "mittel",
-  "Mit ἐμέ sagt Jesus es nur von sich; mit ἡμᾶς bezieht er die Jünger ein.", "Mit ἐμέ seit Jesus s nu vo sich; mit ἡμᾶς nimmt er d Jünger dezue.",
+  "Mit ἐμέ sagt Jesus es nur von sich; mit ἡμᾶς bezieht er die Jünger ein.", "Mit ἐμέ seit Jesus s nur vo sich; mit ἡμᾶς nimmt er d Jünger dezue.",
   {"R1": [("ἡμᾶς", "wir", None)], "R2": [("Ἐμὲ", "ich", None)]},
   {"R1": [("ἡμᾶς", "mir", None)], "R2": [("Ἐμὲ", "ich", None)]},
   ["«Ich» passt zu «der mich gesandt hat» und kann daran angeglichen sein; umgekehrt kann «wir» die Jünger in den Auftrag einbeziehen wollen.",
@@ -609,11 +609,11 @@ UNITS_GSW = {
  "TU-JHN-008-001-059": ("D Frau vor Jesus, s Liecht vo de Wält und de Striit um de Abraham",
   "Im Tempel bringed Schriftglehrti und Pharisäer e Frau zu Jesus, wo bim Ehebruch verwütscht worde isch; er verurteilt si nöd (dä Abschnitt, [[JHN.7.53]]–[[JHN.8.11]], staat "
   "im SBLGNT i Doppelklammere ⟦ ⟧). Dänn nännt sich Jesus s Liecht vo de Wält und berüeft sich gägenüber de Pharisäer uf s Züügnis vom Vatter. Er seit, dass er wäggaat und "
-  "dass si i irer Sünd sterbed, wänn si nöd glaubed, «dass ich bi»; wänn si de Mänschesohn erhöcht händ, wärded si s erchänne. Zu Jude, wo ihm glaubt händ, seit er, wänn si i sim Wort bliibed, wärd d Wahrheit "
+  "dass si i irere Sünd sterbed, wänn si nöd glaubed, «dass ich bi»; wänn si de Mänschesohn erhöcht händ, wärded si s erchänne. Zu Jude, wo ihm glaubt händ, seit er, wänn si i sim Wort bliibed, wärd d Wahrheit "
   "si frei mache; im Striit, wär ire Vatter seig – de Abraham, Gott oder de Tüüfel –, wirft er ine vor, si welled en töte. Si heissed en en Samaritaner mit eme Dämon. Uf sis "
   "Wort «Bevor de Abraham worde isch, bi ich» nämed si Stei uuf; Jesus versteckt sich und gaat us em Tempel use."),
  "TU-JHN-008-001-011": ("Jesus und d Frau, wo bim Ehebruch verwütscht worde isch",
-  "Jesus gaat uf de Ölberg und lehrt am Morge früe im Tempel. D Schriftglehrte und d Pharisäer bringed e Frau, wo bim Ehebruch verwütscht worde isch, stelled si i d Mitti "
+  "Jesus gaat uf de Ölbärg und lehrt am Morge früe im Tempel. D Schriftglehrte und d Pharisäer bringed e Frau, wo bim Ehebruch verwütscht worde isch, stelled si i d Mitti "
   "und fröged en, zum en uf d Prob z stelle, was er zum Gebot vom Mose säg, settigi z steinige. Jesus bückt sich und schriibt uf de Bode; dänn seit er, wär vo ine ohni Sünd "
   "seig, söll als Erschte en Stei uf si rüere. Eine nach em andere gaat use, aagfange bi de Ältischte. Jesus fröget d Frau, öb si niemer verurteilt heb, seit, au er verurteili "
   "si nöd, und schickt si furt: Si söll nüme sündige. De SBLGNT setzt de Abschnitt ([[JHN.7.53]]–[[JHN.8.11]]) i Doppelklammere ⟦ ⟧; i de Textforschig wird er wiitume als "
@@ -624,13 +624,13 @@ UNITS_GSW = {
   "gang; nach irem Gsetz gälti s Züügnis vo zwei, und näbe ihm legi de Vatter, won en gschickt hät, Züügnis ab. Er wirft ine vor, si känned weder ihn no sin Vatter. Das seit er bi de "
   "Schatzchammer im Tempel, und niemer nimmt en gfange, wil sini Stund no nöd choo isch."),
  "TU-JHN-008-021-030": ("«Wo ich ane gaa, chönd ir nöd häre choo»",
-  "Jesus seit, er gang wäg, si wärded en sueche und i irer Sünd sterbe. D Jude fröged sich, öb er sich sälber well umbringe. Er seit, si seiged vo unde, er vo obe; wänn si nöd glaubed, "
+  "Jesus seit, er gang wäg, si wärded en sueche und i irere Sünd sterbe. D Jude fröged sich, öb er sich sälber well umbringe. Er seit, si seiged vo unde, er vo obe; wänn si nöd glaubed, "
   "«dass ich bi», wärded si i ire Sünde sterbe. Uf d Frag «Wär bisch du?» antwortet er mit eme schwär verständliche Satz und verwiist uf dä, won en gschickt hät; si verstönd nöd, dass er vom Vatter redt. Wänn si de "
   "Mänschesohn erhöcht händ, wärded si erchänne, «dass ich bi» und dass er redt, wie de Vatter en glehrt hät. Vili glaubed a ihn."),
  "TU-JHN-008-031-047": ("Wahrheit, Freiheit und d Frag nach em Vatter",
   "Zu de Jude, wo ihm glaubt händ, seit Jesus: Wänn si i sim Wort bliibed, wärded si d Wahrheit erchänne, und d Wahrheit wird si frei mache. Si berüefed sich druf, dass si "
   "Nachkomme vom Abraham seiged und niemerem je als Sklave dient hebed. Jesus antwortet, wär d Sünd tuet, seig en Sklav vo de Sünd; wänn de Sohn si frei machi, seiged si würkli frei. Dass si en "
-  "welled töte, zeigi, dass si nöd d Wärch vom Abraham tüend; si säged, si hebed nu ein Vatter: Gott. Jesus seit, wänn Gott ire Vatter wär, würded si en liebe; si stammed vom Vatter, em Tüüfel, "
+  "welled töte, zeigi, dass si nöd d Wärch vom Abraham tüend; si säged, si hebed nur ein Vatter: Gott. Jesus seit, wänn Gott ire Vatter wär, würded si en liebe; si stammed vom Vatter, em Tüüfel, "
   "em Lügner und Mänschemörder vo Aafang aa, und ghöred nöd, wil si nöd us Gott seiged."),
  "TU-JHN-008-048-059": ("«Bevor de Abraham worde isch, bi ich»",
   "D Jude säged Jesus, er seig en Samaritaner und heb en Dämon. Jesus seit, er ehri sin Vatter, und wär sis Wort bhalti, wärd de Tod i Ewigkeit nöd gseh. Si händ em "
@@ -649,7 +649,7 @@ UNITS_GSW = {
   "dass er ire blind gebore Sohn isch, verwiised aber für alles Wiitere uf en sälber, wil si vor de Jude Angscht händ: Die händ beschlosse, jede us de Synagoge uszschlüüsse, "
   "wo Jesus als Christus bekännt."),
  "TU-JHN-009-024-034": ("S zweit Verhör und de Usschluss",
-  "De Gheilt wird zum zweite Mal grüeft und ufgforderet, Gott d Ehr z gää; die, won en befröged, säged, Jesus seig en Sünder. Er seit, das wüssi er nöd, er wüssi nu, dass er blind gsii isch und jetzt gseht, "
+  "De Gheilt wird zum zweite Mal grüeft und ufgforderet, Gott d Ehr z gää; die, won en befröged, säged, Jesus seig en Sünder. Er seit, das wüssi er nöd, er wüssi nur, dass er blind gsii isch und jetzt gseht, "
   "und fröget, öb au si sini Jünger welled wärde. Si beschimpfed en und berüefed sich uf de Mose. Er hebt ine entgäge, Gott losi nöd uf Sünder, und no nie heb me ghört, dass eim, wo blind gebore isch, d Auge ufgmacht worde seiged; wär dä nöd vo Gott, "
   "chönnt er nüüt mache. Si säged, er seig ganz i Sünde gebore, und rüered en use."),
  "TU-JHN-009-035-041": ("Gseh und blind sii",

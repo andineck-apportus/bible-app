@@ -18,7 +18,7 @@ import mundart  # noqa: E402
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 OHNE = {"id", "type", "status", "tags", "reference", "language", "kind", "grc", "heb", "reading", "source", "source_tokens", "version",
         "revision_log", "knowledge", "terms_source", "gegengelesen"}
-VERSCHMELZUNG = {("a", "s"): "as", ("i", "s"): "is", ("vo", "eme"): "vomene", ("zu", "eme"): "zumene", ("a", "eme"): "amene", ("i", "eme"): "imene"}
+VERSCHMELZUNG = {("a", "s"): "as", ("i", "s"): "is", ("vo", "eme"): "vomene", ("zu", "eme"): "zumene", ("a", "eme"): "amene", ("i", "eme"): "imene", ("in", "eme"): "imene"}
 # «will» heisst als Verb «wott», als Bindewort «wil»: In Hintergrund und Deutungen steht überall das Bindewort, sonst das Verb.
 WILL = re.compile(r"\b([Ww])ill\b")
 # Partizip ohne eindeutiges Hilfsverb davor («und bi füfzäh Täg bi ihm bliibe»)
@@ -41,7 +41,7 @@ def auszeichnung(t):
         p, w = m.group(1), VERSCHMELZUNG.get((m.group(1).lower(), m.group(3)))
         w = w[:1].upper() + w[1:] if p[:1].isupper() else w
         return f"{w}{{{m.group(2)}}} [{m.group(4)}]{{{m.group(5)}}}" if m.group(4) else f"{w}{{{m.group(2)},{m.group(5)}}}"
-    t = re.sub(r"\b([Aa]|[Ii]|[Vv]o|[Zz]u)\{([\d,-]+)\} \[(s|eme) ([^\]]+)\]\{([\d,-]+)\}",
+    t = re.sub(r"\b([Aa]|[Ii]n?|[Vv]o|[Zz]u)\{([\d,-]+)\} \[(s|eme) ([^\]]+)\]\{([\d,-]+)\}",
                lambda m: verschmilz(m) if (m.group(1).lower(), m.group(3)) in VERSCHMELZUNG else m.group(0), t)
     teile = MARKE.split(t)
     for i, s in enumerate(teile):

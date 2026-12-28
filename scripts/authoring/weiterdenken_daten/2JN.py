@@ -70,7 +70,7 @@ REFLECTIONS = [
     {"id": "REFL-2JN-0010", "subject": "TU-2JN-001-012-013", "order": 1,
      "question_de": "Was lässt sich nicht schreiben, sondern nur von Angesicht zu Angesicht sagen?",
      "note_de": "Der Älteste will nicht «mit Papier und Tinte» schreiben, sondern hofft, «von Mund zu Mund zu reden» ([[2JN.1.12]]).",
-     "gsw": {"question_de": "Was laat sich nöd schriibe, sondern nu vo Aagsicht zu Aagsicht säge?",
+     "gsw": {"question_de": "Was laat sich nöd schriibe, sondern nur vo Aagsicht zu Aagsicht säge?",
              "note_de": "De Eltischt wott nöd «mit Papier und Tinte» schriibe, sondern hofft, «vo Muul zu Muul z rede» ([[2JN.1.12]])."}},
     {"id": "REFL-2JN-0011", "subject": "TU-2JN-001-012-013", "order": 2,
      "question_de": "Warum ist die Freude erst vollkommen, wenn man sich sieht?",

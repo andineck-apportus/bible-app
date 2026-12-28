@@ -92,8 +92,8 @@ GSW = {
  "JON.1.3": "Da{1} [hät sich]{2} [de Jona]{3} [ufgmacht]{2}, [go]{4} [wäg vom Aagsicht]{8,9,10} [vo JHWH]{11} [uf]{7} [Tarschisch]{6} [flüchte]{5}. Und{12} [er isch]{13} [uf Jafo]{14} [abegange]{13} und{15} [hät]{16} [es Schiff]{17} [gfunde]{16}, [wo]{18} [uf Tarschisch]{19} [gfahre isch]{18}; und{20} [er hät]{21} [de Fahrpriis]{22} [defür]{23} [zahlt]{21} und{24} [isch]{25} [is Schiff]{26,27} [iigstige]{25}, [damit er]{28} [mit]{30} [ine]{31} [wäg vom Aagsicht]{34,35,36} [vo JHWH]{37} [uf]{33} [Tarschisch]{32} [fahrt]{29}.",
  "JON.1.4": "Aber{1} [JHWH]{2} [hät]{3} [en grosse]{5} [Wind]{4} [uf]{6} [s]{7} [Meer]{8} [gschlöideret]{3}, und{9} [es hät]{10} [en grosse]{12} [Sturm]{11} [uf em]{13} [Meer]{14} [gää]{10}, und{15} [s]{16} [Schiff]{17} [isch nöch draa gsii]{18} [z]{19} [verbräche]{20}.",
  "JON.1.5": "Da{1} [händ]{2} [d]{3} [Seelüüt]{4} [Angscht überchoo]{2}, und{5} [jede]{7} [hät]{6} [zu]{8} [sim]{10} [Gott]{9} [gschroue]{6}, und{11} [si händ]{12} [d]{14} [Ladig]{15}, [wo]{16} [im]{17} [Schiff]{18} gsii isch, [is]{19,20} [Meer]{21} [grüert]{12}, [damit]{22} es [für si]{24,25,26} [liechter wird]{23}. [De Jona]{28} aber{27} [isch]{29} [is]{30} [Innere]{31} [vom]{32} [Schiff]{33} [abegstige]{29} und{34} [hät sich anegleit]{35} und{36} [isch tüüf iigschlafe]{37}. ~13(" + OBJ_G + ")",
- "JON.1.6": "Da{1} [isch]{2} [de Kapitän]{5,6,7} [zu]{3} [ihm]{4} [choo]{2} und{8} [hät]{9} [zu]{10} [ihm]{11} [gseit]{9}: «[Was isch]{12,13} [mit dir]{14}, [dass du schlafsch]{15}? [Stand uuf]{16}, [rüef]{17} [zu]{18} [dim]{20} [Gott]{19}! [Vilicht]{21} [dänkt]{22} [Gott]{23,24} [a]{22} [öis]{25,26}, und{27} [mir gönd]{29} [nöd]{28} [zgrund]{29}.»",
- "JON.1.7": "Und{1} [si händ]{2} [zu]{4} [enand]{3,5,6} [gseit]{2}: «[Chömed]{7}, und{8} [mir wärfed]{9} [s Los]{10}, [damit]{11} [mir erfahred]{12}, [wäge wäm]{13-16} [das]{17,19,20} [Unheil]{18} [über öis]{21,22} choo isch!» Und{23} [si händ]{24} [s Los]{25} [gworfe]{24}, und{26} [s]{28} [Los]{29} [isch]{27} [uf]{30} [de Jona]{31} [gfalle]{27}.",
+ "JON.1.6": "Da{1} [isch]{2} [de Kapitän]{5,6,7} [zu]{3} [ihm]{4} [choo]{2} und{8} [hät]{9} [zu]{10} [ihm]{11} [gseit]{9}: «[Was isch]{12,13} [mit dir]{14}, [dass du schlafsch]{15}? [Stand uuf]{16}, [rüef]{17} [zu]{18} [dim]{20} [Gott]{19}! [Villicht]{21} [dänkt]{22} [Gott]{23,24} [a]{22} [öis]{25,26}, und{27} [mir gönd]{29} [nöd]{28} [zgrund]{29}.»",
+ "JON.1.7": "Und{1} [si händ]{2} [zu]{4} [enand]{3,5,6} [gseit]{2}: «[Chömed]{7}, und{8} [mir werfed]{9} [s Los]{10}, [damit]{11} [mir erfahred]{12}, [wäge wäm]{13-16} [das]{17,19,20} [Unheil]{18} [über öis]{21,22} choo isch!» Und{23} [si händ]{24} [s Los]{25} [gworfe]{24}, und{26} [s]{28} [Los]{29} [isch]{27} [uf]{30} [de Jona]{31} [gfalle]{27}.",
  "JON.1.8": "Da{1} [händ si]{2} [zu]{3} [ihm]{4} [gseit]{2}: «[Säg]{5,6} [öis]{8,9} [doch]{7}, [wäge wäm]{10-13} [das]{14,16,17} [Unheil]{15} [über öis]{18,19} choo isch! [Was]{20} isch [din]{22} [Bruef]{21}, und{23} [vo wo]{24,25} [chunnsch]{26}? [Was]{27} isch [dis]{29} [Land]{28}, und{30} [us welem]{31,32,33} [Volk]{34} [bisch du]{35}?»",
  "JON.1.9": "Und{1} [er hät]{2} [zu]{3} [ine]{4} [gseit]{2}: «[Ich bi]{6} [en Hebräer]{5}, und{7} [ich]{22} [fürchte]{23} [JHWH]{9}, de [Gott]{10} [vom]{11} [Himmel]{12}, [wo]{13} [s]{16} [Meer]{17} und{18} [s]{20} [troche Land]{21} [gmacht hät]{14}.» ~8(" + OBJ_G + ") ~15(" + OBJ_G + ") ~19(" + OBJ_G + ")",
  "JON.1.10": "Da{1} [händ]{2} [d]{3} [Manne]{4} [grossi]{6} [Angscht]{5} [überchoo]{2} und{7} [händ]{8} [zu]{9} [ihm]{10} [gseit]{8}: «[Was]{11} [häsch du]{13} [da]{12} [gmacht]{13}!» [Dänn]{14} [d]{16} [Manne]{17} [händ gwüsst]{15}, [dass]{18} [er]{23} [vor]{19,20,21} [JHWH]{22} [am Flüchte isch]{24}; [dänn]{25} [er hät]{26} s [ine]{27,28} [verzellt]{26}.",
@@ -124,7 +124,7 @@ GSW = {
  "JON.3.6": "Und{1} [d]{3} [Nachricht]{4} [isch]{2} [zum]{5} [Chönig]{6} [vo Ninive]{7} [choo]{2}; und{8} [er isch]{9} [vo]{10} [sim]{12} [Thron]{11} [ufgstande]{9} und{13} [hät]{14,17,18,19} [sin]{16} [Mantel]{15} [abgleit]{14,17,18,19} und{20} [hät sich]{21} [in Sacktuech]{22} [ghüllt]{21} und{23} [sich]{24} [i]{25} [d]{26} [Äsche]{27} [gsetzt]{24}.",
  "JON.3.7": "Und{1} [er hät laa usrüefe]{2} und{3} [säge]{4} [z]{5} [Ninive]{6}: «[Uf Befehl]{7,8} [vom]{9} [Chönig]{10} und{11} [vo sine]{13} [Grosse]{12}: [Mänsch]{16,17} und{18} [Veh]{19,20}, [Rinder]{21,22} und{23} [Schaf]{24,25} [söled]{27} [nüüt]{26,28} [versueche]{27}; [si söled]{30} [nöd]{29} [weide]{30}, und{31} [si söled]{34} [kei]{33} [Wasser]{32} [trinke]{34}. ~14(" + LEMOR_G + ") ~15(" + LEMOR_G + ")",
  "JON.3.8": "Und{1} [Mänsch]{4,5} und{6} [Veh]{7,8} [söled sich]{2} [in Sacktuech]{3} [hülle]{2}, und{9} [si söled]{10} [mit]{13} [aller Chraft]{14} [zu]{11} [Gott]{12} [rüefe]{10}, und{15} [si söled umchehre]{16}, [jede]{17} [vo]{18} [sim]{20} [böse]{21,22} [Wäg]{19} und{23} [vo]{24} [de]{25} [Gwalt]{26}, [wo]{27} [a]{28} [ire]{30} [Händ]{29} [chläbt]{27}.",
- "JON.3.9": "[Wär]{1} [weiss]{2}, vilicht [chehrt]{3} [Gott]{6,7} [um]{3} und{4} [s röit en]{5}, und{8} [er laat ab]{9} [vo]{10} [sim]{13} [glüehende]{11} [Zorn]{12}, und{14} [mir]{16} [gönd]{16} [nöd]{15} [zgrund]{16}.»",
+ "JON.3.9": "[Wär]{1} [weiss]{2}, villicht [chehrt]{3} [Gott]{6,7} [um]{3} und{4} [s röit en]{5}, und{8} [er laat ab]{9} [vo]{10} [sim]{13} [glüehende]{11} [Zorn]{12}, und{14} [mir]{16} [gönd]{16} [nöd]{15} [zgrund]{16}.»",
  "JON.3.10": "Und{1} [Gott]{3,4} [hät gseh]{2}, [was si gmacht händ]{6,7}: [dass]{8} [si umgchehrt sind]{9} [vo]{10} [irem]{12} [böse]{13,14} [Wäg]{11}. Da{15} [hät s]{16} [Gott]{17,18} [gröit]{16} [wäge]{19,20} [em Unheil]{21}, [won]{22} [er gseit hät]{23}, [er well s]{24,25} [ine]{26,27} [aatue]{24,25}, und{28} [er hät s]{30} [nöd]{29} [gmacht]{30}. ~5(" + OBJ_G + ")",
  # ------------------------------------------------------------ Kapitel 4
  "JON.4.1": "Das aber{1} [isch]{2} [em Jona]{3,4} [bös]{2} [vorchoo]{2}, [en grosse]{6} [Ärger]{5}, und{7} [er isch wüetend worde]{8-10:idiom}.",
@@ -400,7 +400,7 @@ DEC_GSW = [
   "Tarschisch liit im wiite Weschte am Meer; oft dänkt me a Tartessos z Südspanie, sicher isch das nöd. De Jona flüchtet i di anderi "
   "Richtig als Ninive im Oschte."),
  ("JON.1.3", "abegange", "literal", "וַיֵּרֶד", None, None,
-  "«Abegaa» (יָרַד) zieht sich dur d Flucht: uf Jafo, is Schiff ([[JON.1.3]]), is Innerscht ([[JON.1.5]]) und im Gebätt bis zu de Wurzle vo "
+  "«Abegaa» (יָרַד) zieht sich dur d Flucht: uf Jafo, is Schiff ([[JON.1.3]]), is Innerscht ([[JON.1.5]]) und im Gebät bis zu de Wurzle vo "
   "de Bärg ([[JON.2.6]])."),
  ("JON.1.4", "gschlöideret", "literal", "הֵטִיל", None, ["grüert"],
   "S gliich Verb staat für s Rüere vo de Ladig ([[JON.1.5]]) und vom Jona ([[JON.1.12]], [[JON.1.15]])."),
@@ -435,7 +435,7 @@ DEC_GSW = [
   "Da staat di wiiblich Form דָּגָה, i [[JON.1.17]] und [[JON.2.10]] דָּג. Meischtens gilt das als gliichbedüütendi Nebeform; e jüdischi "
   "Uslegigstradition, wo de Raschi ufnimmt, verzellt drus vo me zweite, wiibliche Fisch."),
  ("JON.2.2", "zu JHWH grüeft", "interpretive", "קָרָאתִי", None, ["Ich rüefe"],
-  "S Gebätt ([[JON.2.2]]–[[JON.2.9]]) isch als Danklied vo me Einzelne gstaltet: Es luegt uf Not, Hilferuef und Rettig zrugg und hört mit "
+  "S Gebät ([[JON.2.2]]–[[JON.2.9]]) isch als Danklied vo me Einzelne gstaltet: Es luegt uf Not, Hilferuef und Rettig zrugg und hört mit "
   "Opfer, Versproche und Bekänntnis uf ([[JON.2.9]]). Vili Wändige erinnered a Psalme (z. B. [[PSA.120.1]], [[PSA.18.6]], [[PSA.42.7]], "
   "[[PSA.69.1]]). Umstritte isch, öb s Liid vo Aafang aa zur Erzählig ghört hät und wie s zu de Lag vom Jona passt: Die einte läsed s "
   "Verschluckt-Wärde dur de Fisch scho als Rettig us em Vertränke; anderi gsänd e gwollti Spannig, wil de Jona danket, ohni sini Flucht z "
@@ -492,17 +492,17 @@ DEC_GSW = [
   "De Jona zitiert s Gottesbekänntnis us [[EXO.34.6]] (dört umgchehrt «barmherzig und gnädig»). Genau di gliich Reie mit em Schluss «und es "
   "röit en s Unheil» staat i [[JOL.2.13]]; vgl. [[PSA.86.15]], [[PSA.103.8]], [[NEH.9.17]]. Was Israel tröschtet, nännt de Jona als Grund "
   "für sini Flucht."),
- ("JON.4.2", "langsam", "literal", "אֶרֶךְ אַפַּיִם", "lang a de Nase", ["gedultig"], "«Lang a de Nase (Ate)» heisst: De Zorn chunnt nöd schnäll."),
+ ("JON.4.2", "langsam", "literal", "אֶרֶךְ אַפַּיִם", "lang a de Nase", ["gedultig"], "«Lang a de Nase (Ate)» heisst: De Zorn chunnt nöd schnell."),
  ("JON.4.2", "a Tröii", "interpretive", "חֶסֶד", None, ["a Gnad", "a Güeti"], "Wie im Buech Rut staat für חֶסֶד «Tröii»; vgl. [[JON.2.8]]."),
  ("JON.4.4", "Isch es rächt", "interpretive", "הַהֵיטֵב", None, ["Bisch du sehr wüetend?"],
   "הֵיטֵב cha «guet, rächt» oder verstercht «sehr» heisse. De Jona git da kei Antwort."),
  ("JON.4.5", "anegsetzt", "interpretive", "וַיֵּשֶׁב", None, None,
   "Es paar halted 4,5 für e Ruggbländ (de Jona wär scho während de vierzg Täg usegange); anderi läsed s der Reie nach."),
  ("JON.4.6", "en Rizinus", "interpretive", "קִיקָיוֹן", None, ["en Chürbis", "en Efeu", "en Wunderbaum"],
-  "D Pflanze cha me nöd sicher bestimme; s Wort chunnt nu i Jona 4 vor (füüfmal nach MACULA). D Septuaginta seit «Chürbis», de Hieronymus "
+  "D Pflanze cha me nöd sicher bestimme; s Wort chunnt nur i Jona 4 vor (füüfmal nach MACULA). D Septuaginta seit «Chürbis», de Hieronymus "
   "hät i de Vulgata «Efeu» übersetzt; de Augustinus hät im deswäge gschribe (Brief 71), wil di nöi Widergaab i ere Gmeind Unrue usglöst hät."),
  ("JON.4.6", "Unmuet", "interpretive", "מֵרָעָתוֹ", "sim Böse", ["sim Unglück"],
-  "Wider s Leitwort רָעָה ([[JON.1.2]]); gmeint isch wohl de Ärger vom Jona ([[JON.4.1]]), vilicht au d Hitz."),
+  "Wider s Leitwort רָעָה ([[JON.1.2]]); gmeint isch wohl de Ärger vom Jona ([[JON.4.1]]), villicht au d Hitz."),
  ("JON.4.8", "heisse", "interpretive", "חֲרִישִׁית", None, ["schwüele"], "S Wort isch suscht nöd belegt; d Bedüütig «heiss, sängig» isch erschlosse."),
  ("JON.4.10", "häsch Mitleid", "interpretive", "חַסְתָּ", None, ["es tuet dir leid um", "du schonsch"],
   "חוּס heisst «Mitleid ha, verschone»; s gliich Verb staat i de Gägefraag vo Gott [[JON.4.11]]."),
@@ -514,7 +514,7 @@ DEC_GSW = [
  ("JON.4.11", "hundertzwänzgtuusig", "adapted", "שְׁתֵּים עֶשְׂרֵה רִבּוֹ", "zwölf Zäätuusigi", None, "רִבּוֹ isch e Zäätuusig."),
  ("JON.4.11", "chönd underscheide", "interpretive", "לֹא יָדַע בֵּין", "nöd wüsse zwüsche", None,
   "D Wändig cha chliini Chind meine, wo rächts und links no nöd underscheided; oder alli Iiwoner, wo d Wiisig vo Gott nöd känned und drum "
-  "Rächt und Unrächt nöd chönd underscheide. Beides wird vertrette."),
+  "Rächt und Unrächt nöd chönd underscheide. Beides wird verträtte."),
  ("JON.4.11", "Veh", "literal", "בְהֵמָה", None, None,
   "S Buech hört mit «vill Veh» uuf: S Mitleid vo Gott schliesst au d Tier ii (vgl. [[JON.3.7]], [[PSA.36.6]])."),
 ]
@@ -601,7 +601,7 @@ def notes_for(c, lang):
                  "hebräisch 2,1–11 isch da 1,17–2,10. D Tokens träged dört di hebräisch Stell i «source_reference». Tüütschi Bible wie Luther 1912 "
                  "und Elberfelder 1905 zelled wie s Hebräisch.",
                  "Us de Wüescht Juda sind Teil vom Jona i Zwölfprophete-Rolle erhalte (MurXII us em Wadi Murabbaat und 4QXIIa, 4QXIIf und 4QXIIg "
-                 "us Qumran). Iri Transkription git s nu under ere nöd kommerzielle Lizänz; drum ghöred si nöd zum freie Datechärn. Nach eme "
+                 "us Qumran). Iri Transkription git s nur under ere nöd kommerzielle Lizänz; drum ghöred si nöd zum freie Datechärn. Nach eme "
                  "maschinelle Vergliich mit em WLC (Sekundärtranskription, nöd am Faksimile prüeft; vili Wörter sind vo de Herusgäber ergänzt) "
                  "stimmed di erhaltene Wörter fascht alli überii oder sind nu anders gschribe; über alli vier Handschrifte zäme sind zäh Wörter "
                  "mit andere Konsonante markiert. D Übersetzig folgt em WLC.",

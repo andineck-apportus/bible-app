@@ -76,7 +76,7 @@ REFLECTIONS = [
      "question_de": "«Alles ist rein für die Reinen» – was sagt dieser Satz über den Blick des Betrachters?",
      "note_de": "Für die Befleckten ist nichts rein, «befleckt sind sowohl ihr Verstand als auch ihr Gewissen» ([[TIT.1.15]]).",
      "gsw": {"question_de": "«Alles isch rein für die Reine» – was seit dä Satz über de Blick vo däm, wo aaluegt?",
-             "note_de": "Für di Befleckte isch nüüt rein, «ire Verstand und ires Gwüsse sind befleckt» ([[TIT.1.15]])."}},
+             "note_de": "Für di Befläckte isch nüüt rein, «ire Verstand und ires Gwüsse sind befläckt» ([[TIT.1.15]])."}},
     # 2,1–10
     {"id": "REFL-TIT-0012", "subject": "TU-TIT-002-001-010", "order": 1,
      "question_de": "Was an diesen Anweisungen gehört zur Gesellschaft von damals, was nicht?",

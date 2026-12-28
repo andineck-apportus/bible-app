@@ -81,7 +81,7 @@ GSW = {
  "TIT.1.3": "[Er hät]{1} aber{2} [zu sinere Ziit]{3,4} [sis]{7} [Wort]{5,6} [offebaret]{1} [i de Verchündigig]{8,9}, [wo]{10} [mir]{12} [aavertraut worde isch]{11}, [nach]{13} [em Uftrag]{14} vo Gott{18}, [öisem]{17} [Retter]{15,16}.",
  "TIT.1.4": "Am Titus{1}, mim [ächte]{2} Chind{3} [im]{4} [gmeinsame]{5} Glaube{6}: Gnad{7} und{8} Fride{9} [vo]{10} Gott{11}, [em Vatter]{12}, und{13} [vo Christus Jesus]{14,15}, [öisem]{18} [Retter]{16,17}.",
  "TIT.1.5": "[Drum]{1,2} [han ich]{3} dich{4} [z]{5} Kreta{6} [zrugglaa]{3}, [damit]{7} du [in Ornig bringsch]{10}, [was]{8} [no fehlt]{9}, und{11} [i jeder]{13} Stadt{14} [Ältischte]{15} [iisetzisch]{12}, [wie]{16} ich{17} [dir]{18} [s aagordnet han]{19}:",
- "TIT.1.6": "[wänn]{1} [öpper]{2} [untadelig]{4} [isch]{3}, [de Maa]{7} [vo nume einere Frau]{5,6}, [wo gläubigi]{10} Chind{8} [hät]{9}, [wo nöd]{11} [im Ruef]{12,13} [vomene liederliche Läbe]{14} stönd [oder]{15} [widerspänstig]{16} sind.",
+ "TIT.1.6": "[wänn]{1} [öpper]{2} [untadelig]{4} [isch]{3}, [de Maa]{7} [vo nur einere Frau]{5,6}, [wo gläubigi]{10} Chind{8} [hät]{9}, [wo nöd]{11} [im Ruef]{12,13} [vomene liederliche Läbe]{14} stönd [oder]{15} [widerspänstig]{16} sind.",
  "TIT.1.7": "Dänn{2} [de]{3} Ufseher{4} [mues]{1} [als]{7} Verwalter{9} vo Gott{8} untadelig{5} sii{6}: nöd{10} [eigemächtig]{11}, nöd{12} [jähzornig]{13}, [kei]{14} [Süffel]{15}, [kei]{16} [Schläger]{17}, nöd{18} [uf schändliche Gwünn uus]{19},",
  "TIT.1.8": "sondern{1} [gaschtfründlich]{2}, [eine, wo s Gueti liebt]{3}, [bsunne]{4}, [grächt]{5}, [fromm]{6}, [beherrscht]{7};",
  "TIT.1.9": "eine, wo sich [a s]{2} [zueverlässige]{6} Wort{7} [haltet]{1}, wo [de]{4} Lehr{5} [entspricht]{3}, [damit]{8} er [fähig]{9} [isch]{10}, [mit]{13} [de]{14} [gsunde]{16,17} Lehr{15} [z ermahne]{12} [und]{11,18} [die]{19}, [wo widerspräched]{20}, [zrächtzwiise]{21}.",
@@ -90,7 +90,7 @@ GSW = {
  "TIT.1.12": "[Eine]{2} [vo]{3} [ine]{4}, [ire]{6} [eiget]{5} [Prophet]{7}, [hät gseit]{1}: «Kreter{8} sind [immer]{9} [Lugner]{10}, [bösi]{11} [Tier]{12}, [fuuli]{14} [Büüch]{13}.»",
  "TIT.1.13": "[Das]{3} [Züügnis]{1,2} [isch]{4} [wahr]{5}. [Us]{6} [däm]{7} [Grund]{8} [wiis]{9} [si]{10} [scharf]{11} [zrächt]{9}, [damit]{12} [si gsund]{13} [im]{14,15} [Glaube]{16} [sind]{13}",
  "TIT.1.14": "und [nöd]{1} [uf]{2} [jüdischi]{3} [Mythe]{4} [losed]{2} [und]{5} [uf Gebot]{6} [vo Mänsche]{7}, [wo sich]{8} [vo de]{9} [Wahrheit]{10} [abwänded]{8}.",
- "TIT.1.15": "[Alles]{1} isch [rein]{2} [für die]{3} [Reine]{4}; [für die]{5} [Befleckte]{7} und{8} [Ungläubige]{9} [aber]{6} isch [nüüt]{10} [rein]{11}, [sondern]{12} [ire]{14} [Verstand]{16,17} [und]{15,18} [ires Gwüsse]{19,20} [sind befleckt]{13}.",
+ "TIT.1.15": "[Alles]{1} isch [rein]{2} [für die]{3} [Reine]{4}; [für die]{5} [Befläckte]{7} und{8} [Ungläubige]{9} [aber]{6} isch [nüüt]{10} [rein]{11}, [sondern]{12} [ire]{14} [Verstand]{16,17} [und]{15,18} [ires Gwüsse]{19,20} [sind befläckt]{13}.",
  "TIT.1.16": "Si [säged]{2}, si [känned]{3} Gott{1}, [aber]{5} [mit de]{4} [Wärch]{6} [verleugned si en]{7}; [si sind]{9} [abschüülich]{8} und{10} [unghorsam]{11} und{12} [für]{13} [jedes]{14} [guete]{16} [Wärch]{15} [unbruuchbar]{17}.",
  "TIT.2.1": "[Säg]{3} [du]{1} [aber]{2}, [was]{4} [de]{6} [gsunde]{7} [Lehr]{8} [entspricht]{5}.",
  "TIT.2.2": "[Älteri Manne]{1} [söled]{3} [nüechter]{2} [sii]{3}, [würdig]{4}, [bsunne]{5}, [gsund]{6} [im]{7} [Glaube]{8}, [i de]{9} [Liebi]{10}, [i de]{11} [Usduur]{12}.",
@@ -152,7 +152,7 @@ DEC_GSW = [
  ("TIT.1.1", "für de Glaube", "interpretive", "κατὰ πίστιν", "gemäss em Glaube", ["wäge em Glaube"], "κατά cha de Massstab («gemäss») oder s Ziil («für, wäge») aagää; da isch de Dienscht am Glaube vo de Userwählte gmeint."),
  ("TIT.1.3", "zu sinere Ziit", "interpretive", "καιροῖς ἰδίοις", "zu eigete Ziite", ["zur rächte Ziit"], "Gmeint isch d Ziit, wo Gott feschtgleit hät."),
  ("TIT.1.5", "Ältischte", "literal", "πρεσβυτέρους", None, ["Presbyter"], "D Ältischte händ d Gmeinde gleitet. I [[TIT.1.7]] heisst de gliich Chreis offebar «Ufseher»."),
- ("TIT.1.6", "Maa vo nume einere Frau", "literal", "μιᾶς γυναικὸς ἀνήρ", None, ["einere Frau tröi", "nu eimal ghürate"], "D Bedüütig isch umstritte: Tröii i de Ehe, kei zweiti Ehe nach Scheidig oder Tod oder kei Vilehe."),
+ ("TIT.1.6", "Maa vo nur einere Frau", "literal", "μιᾶς γυναικὸς ἀνήρ", None, ["einere Frau tröi", "nu eimal ghürate"], "D Bedüütig isch umstritte: Tröii i de Ehe, kei zweiti Ehe nach Scheidig oder Tod oder kei Vilehe."),
  ("TIT.1.6", "gläubigi", "interpretive", "πιστά", None, ["zueverlässigi", "tröii"], "πιστός heisst «gläubig» oder «zueverlässig». Öb d Chind sälber Christe söled sii oder öb ires Verhalte gmeint isch, bliibt offe."),
  ("TIT.1.7", "Ufseher", "literal", "ἐπίσκοπον", None, ["Bischof", "Gmeindleiter"], "Us ἐπίσκοπος isch s Wort «Bischof» worde. Es Bischofsamt im spötere Sinn isch da no nöd vorusgsetzt."),
  ("TIT.1.11", "Familie", "interpretive", "οἴκους", "Hüüser", ["Huusgmeinschafte"], "Gmeint sind Hushaltige; i ine händ sich au d Gmeinde versammlet."),
@@ -212,7 +212,7 @@ ALTS = [
   {"R1": [("ὑμῶν", "euch", "ohne Amen")], "R2": [("ὑμῶν ἀμήν", "euch. Amen", "mit Amen")]},
   {"R1": [("ὑμῶν", "öi", "ohni Amen")], "R2": [("ὑμῶν ἀμήν", "öi. Amen", "mit Amen")]},
   ["Briefe wurden im Gottesdienst vorgelesen; ein «Amen» am Schluss lag nahe und wurde vielen Briefen später angefügt."],
-  ["Brief sind im Gottesdienscht vorgläse worde; es «Amen» am Schluss isch nöch glege und isch vilne Brief spöter aaghänkt worde."]),
+  ["Brief sind im Gottesdienscht vorgläse worde; es «Amen» am Schluss isch nöch glegge und isch vilne Brief spöter aaghänkt worde."]),
 ]
 
 UNITS = [

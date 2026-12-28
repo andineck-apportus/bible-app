@@ -195,9 +195,9 @@ GSW = {
  "MAT.27.61": "[Es sind]{1} [aber]{2} [dört]{3} [d Maria]{4} [vo Magdala]{5,6} und{7} [di]{8} [ander]{9} [Maria]{10} [gsii]{1}; [si sind]{11} [gägenüber]{12} [vom Grab]{13,14} [gsässe]{11}.",
  "MAT.27.62": "[Am]{1} [nächschte Tag]{3}, [wo]{4} [uf]{6} [de Rüschttag]{7,8} [folgt]{5}, [sind]{9} [aber]{2} [d Hoheprieschter]{10,11} und{12} [d Pharisäer]{13,14} [bim]{15} [Pilatus]{16} [zämechoo]{9}",
  "MAT.27.63": "[und händ gseit]{1}: «[Herr]{2}, [es isch öis in Sinn choo]{3}, [dass]{4} [dä]{5} [Verfüerer]{6,7} [no]{9} [zu Läbziite]{10} [gseit hät]{8}: ‹[Nach]{11} [drü]{12} [Täg]{13} [wird ich uferweckt]{14}.›",
- "MAT.27.64": "[Befil]{1} [drum]{2}, [dass me]{3} [s Grab]{4,5} [bis]{6} [zum dritte]{7,8} [Tag]{9} [sicheret]{3}, [damit nöd]{10} [sini]{14} [Jünger]{12,13} [chömed]{11}, [en]{16} [stähled]{15} und{17} [em Volk]{19,20} [säged]{18}: ‹[Er isch]{21} [vo]{22} [de Tote]{23,24} [uferweckt worde]{21}›; und{25} [dänn isch]{26} [di letscht]{27,28} [Verfüerig]{29} [schlimmer]{30} [als di]{31} [erscht]{32}.»",
+ "MAT.27.64": "[Befihl]{1} [drum]{2}, [dass me]{3} [s Grab]{4,5} [bis]{6} [zum dritte]{7,8} [Tag]{9} [sicheret]{3}, [damit nöd]{10} [sini]{14} [Jünger]{12,13} [chömed]{11}, [en]{16} [stähled]{15} und{17} [em Volk]{19,20} [säged]{18}: ‹[Er isch]{21} [vo]{22} [de Tote]{23,24} [uferweckt worde]{21}›; und{25} [dänn isch]{26} [di letscht]{27,28} [Verfüerig]{29} [schlimmer]{30} [als di]{31} [erscht]{32}.»",
  "MAT.27.65": "[De Pilatus]{3,4} [hät]{1} [zu ine]{2} [gseit]{1}: «[Ir händ]{5} [e Wach]{6}. [Gönd]{7} [und sicheret s]{8}, [so guet]{9} [ir chönd]{10}!»",
- "MAT.27.66": "[Und]{2} [si]{1} [sind gange]{3} und [händ]{4} [s Grab]{5,6} [mit]{10} [de Wach]{11,12} [gsicheret]{4} und [de Stei]{8,9} [versiglet]{7}.",
+ "MAT.27.66": "[Und]{2} [si]{1} [sind gange]{3} und [händ]{4} [s Grab]{5,6} [mit]{10} [de Wach]{11,12} [gsicheret]{4} und [de Stei]{8,9} [versieglet]{7}.",
  # ------------------------------------------------------------ Kapitel 28
  "MAT.28.1": "[Wo]{4} [nach]{1} [em Sabbat]{3} [de erscht Tag]{7} [vo de Wuche]{8} [aabroche isch]{5,6}, [sind]{9} [aber]{2} [d Maria]{10} [vo Magdala]{11,12} und{13} [di]{14} [ander]{15} [Maria]{16} [choo]{9}, [go]{17} [s Grab]{18,19} [aaluege]{17}.",
  "MAT.28.2": "Und{1} [lueg]{2}: [Es hät]{4} [es grosses]{5} [Erdbebe]{3} [gää]{4}; [en Ängel]{6} [vom Herr]{8} [isch]{9} [nämli]{7} [vom]{10} [Himmel]{11} [abechoo]{9} und{12} [isch härechoo]{13}, [hät]{14} [de Stei]{15,16} [wäggrollt]{14} und{17} [isch]{18} [druf]{19,20} [gsässe]{18}.",
@@ -205,11 +205,11 @@ GSW = {
  "MAT.28.4": "[Us]{1} [Angscht]{3,4} [vor ihm]{5} [händ]{6} [aber]{2} [d Wächter]{7,8} [zitteret]{6}, und{9} [si sind]{10} [wie]{11} [Toti]{12} [worde]{10}.",
  "MAT.28.5": "[De Ängel]{3,4} [hät]{1,5} [aber]{2} [zu de]{6} [Fraue]{7} [gseit]{1,5}: «[Händ]{9} [ir]{10} [kei]{8} [Angscht]{9}! [Ich weiss]{11} [ja]{12}, [dass]{13} [ir]{17} [Jesus]{14} [sueched]{17}, [wo gchrüüziget worde isch]{15,16}.",
  "MAT.28.6": "[Er isch]{2} [nöd]{1} [da]{3}; [dänn]{5} [er isch uferweckt worde]{4}, [wien]{6} [er gseit hät]{7}. [Chömed]{8}, [lueged]{9} [de Ort]{10,11} [aa]{9}, [won]{12} [er gläge isch]{13}!",
- "MAT.28.7": "Und{1} [gönd]{3} [schnäll]{2} und [säged]{4} [sine]{7} [Jünger]{5,6}: ‹[Er isch]{9} [vo]{10} [de Tote]{11,12} [uferweckt worde]{9}; und{13} [lueg]{14}, [er gaat]{15} [öi]{16} [voruus]{15} [nach]{17} [Galiläa]{18,19}; [dört]{20} [gsehnd ir]{22} [en]{21}.› [Lueg]{23}, [ich han s]{24} [öi]{25} [gseit]{24}.» ~8(ὅτι leitet d direkt Red ii)",
+ "MAT.28.7": "Und{1} [gönd]{3} [schnell]{2} und [säged]{4} [sine]{7} [Jünger]{5,6}: ‹[Er isch]{9} [vo]{10} [de Tote]{11,12} [uferweckt worde]{9}; und{13} [lueg]{14}, [er gaat]{15} [öi]{16} [voruus]{15} [nach]{17} [Galiläa]{18,19}; [dört]{20} [gsehnd ir]{22} [en]{21}.› [Lueg]{23}, [ich han s]{24} [öi]{25} [gseit]{24}.» ~8(ὅτι leitet d direkt Red ii)",
  "MAT.28.8": "Und{1} [si sind]{2} [schnäll]{3} [vom]{4,5} [Grab]{6} [wäggange]{2}, [mit]{7} [Angscht]{8} und{9} [grosser]{11} [Fröid]{10}, und [sind grännt]{12}, [go]{13} [sine]{16} [Jünger]{14,15} [Bricht gää]{13}.",
  "MAT.28.9": "Und{1} [lueg]{2}: [Jesus]{3} [isch]{4} [ine]{5} [entgägechoo]{4} und [hät gseit]{6}: «[Grüess öi]{7}!» [Si]{8} [sind härechoo]{10}, [händ]{11} [sini]{12} [Füess]{13,14} [umfasst]{11} und{15} [händ sich]{16} [vor ihm]{17} [nidergworfe]{16}. ~9(δέ verbindet nu locker; nöd eigens widergää)",
  "MAT.28.10": "[Dänn]{1} [seit]{2} [Jesus]{4,5} [zu ine]{3}: «[Händ]{7} [kei]{6} [Angscht]{7}! [Gönd]{8} [und säged]{9} [mine]{12} [Brüeder]{10,11}, [si söled]{13} [nach]{15} [Galiläa]{16,17} [gaa]{14}; [und dört]{18} [gsehnd si]{20} [mich]{19}.»",
- "MAT.28.11": "[Während]{1} [si]{3} [aber]{2} [underwägs gsii sind]{1}, [lueg]{4}, [da sind]{8} [es paar]{5} [vo de]{6} [Wach]{7} [i]{9} [d Stadt]{10,11} [choo]{8} und [händ]{12} [de Hoheprieschter]{13,14} [alles]{15} [gmeldet]{12}, [wo]{16} [passiert isch]{17}.",
+ "MAT.28.11": "[Während]{1} [si]{3} [aber]{2} [underwägs gsii sind]{1}, [lueg]{4}, [da sind]{8} [es paar]{5} [vo de]{6} [Wach]{7} [i]{9} [d Stadt]{10,11} [choo]{8} und [händ]{12} [de Hoheprieschter]{13,14} [alles]{15} [gmäldet]{12}, [wo]{16} [passiert isch]{17}.",
  "MAT.28.12": "Und{1} [die händ sich]{2} [mit]{3} [de Ältischte]{4,5} [versammlet]{2}, [händ sich berate]{6,8:idiom} und{7} [händ]{11} [de Soldate]{12,13} [rächt vil]{10} [Silberstück]{9} [gää]{11}",
  "MAT.28.13": "[und gseit]{1}: «[Säged]{2}: ‹[Sini]{6} [Jünger]{4,5} [sind]{8} [znacht]{7} [choo]{8} und [händ]{9} [en]{10} [gstohle]{9}, [während mir]{11} [gschlafe händ]{12}.› ~3(ὅτι leitet d direkt Red ii)",
  "MAT.28.14": "Und{1} [wänn]{2} [das]{4} [em Statthalter]{5-7} [z Ohre chunnt]{3}, [dänn überzüüged]{9} [mir]{8} [en]{10} und{11} [sorged]{14} [defür, dass ir]{12} [nüüt z befürchte händ]{13}.»",
@@ -218,7 +218,7 @@ GSW = {
  "MAT.28.17": "Und{1} [wo si]{2} [en]{3} [gseh händ]{2}, [händ si sich nidergworfe]{4}; [aber]{6} [es paar]{5} [händ zwiiflet]{7}.",
  "MAT.28.18": "Und{1} [Jesus]{3,4} [isch härechoo]{2} und [hät]{5} [zu ine]{6} [gseit]{5}: «[Mir]{9} [isch]{8} [alli]{10} [Vollmacht]{11} [gää worde]{8} [im]{12} [Himmel]{13} und{14} [uf]{15} [de Erde]{16,17}. ~7(λέγων «sägend» leitet d direkt Red ii)",
  "MAT.28.19": "[Drum]{2} [gönd]{1} und [mached]{3} [alli]{4} [Völker]{5,6} [zu Jünger]{3}: [Taufed]{7} [si]{8} [uf]{9} [de Name]{10,11} [vom Vatter]{12,13} und{14} [vom Sohn]{15,16} und{17} [vom Heilige]{18,19} [Geischt]{20}",
- "MAT.28.20": "[und lehred]{1} [si]{2}, [alles]{4} [z halte]{3}, [wo]{5} [ich]{6} [öi]{7} [befohle han]{6}. Und{8} [lueg]{9}: [Ich]{10} [bi]{13} [bi]{11} [öi]{12} [alli]{14,15} [Täg]{16}, [bis]{17} [zur Vollendig]{18,19} [vo de Wältziit]{20,21}.»",
+ "MAT.28.20": "[und lehred]{1} [si]{2}, [alles]{4} [z halte]{3}, [wo]{5} [ich]{6} [öi]{7} [befohle han]{6}. Und{8} [lueg]{9}: [Ich]{10} [bi]{13} [bi]{11} [öi]{12} [alli]{14,15} [Täg]{16}, [bis]{17} [zur Volländig]{18,19} [vo de Wältziit]{20,21}.»",
 }
 
 # (Stelle, Zieltext, Art, griechisch, wörtlicher, weitere Möglichkeiten, Begründung)
@@ -505,7 +505,7 @@ DEC_GSW = [
  ("MAT.28.9", "Grüess öi", "adapted", "Χαίρετε", "Fröied öi", ["Sind grüesst"],
   "De gwöhnlich griechisch Gruess, wie bim Judas ([[MAT.26.49]]) und bim Spott vo de Soldate ([[MAT.27.29]], «Grüess di»)."),
  ("MAT.28.9", "händ sich vor ihm nidergworfe", "interpretive", "προσεκύνησαν αὐτῷ", None, ["händ en aabätet", "händ em ghuldiget"],
-  "προσκυνέω: sich vor öpperem niderwärfe, als Ehr vor eme Chönig oder als Aabättig vo Gott; was da mitschwingt, isch e Düütigsfrag. Gmeinsami Widergab: vor Mänsche und vor Jesus «sich niderwärfe», mit Gott als Empfänger «aabätte»; gliich [[MAT.28.17]]."),
+  "προσκυνέω: sich vor öpperem niderwerfe, als Ehr vor eme Chönig oder als Aabättig vo Gott; was da mitschwingt, isch e Düütigsfrag. Gmeinsami Widergab: vor Mänsche und vor Jesus «sich niderwerfe», mit Gott als Empfänger «aabätte»; gliich [[MAT.28.17]]."),
  ("MAT.28.14", "z Ohre chunnt", "adapted", "ἀκουσθῇ", "ghört wird", None, "Mundart-Wändig für s Passiv."),
  ("MAT.28.15", "bi Jude", "interpretive", "παρὰ Ἰουδαίοις", None, ["bi de Jude"],
   "Ohni Artikel: under Jude, nöd «bi allne Jude». De Satz spieglet en Striit zur Ziit vom Evangelischt; er isch kei Ussag übers jüdisch Volk."),
@@ -516,7 +516,7 @@ DEC_GSW = [
   "ἔθνη: «Völker», i andere Zämehäng au «Heide». Öb Israel iigschlosse isch, wird verschide beantwortet."),
  ("MAT.28.19", "Taufed", "adapted", "βαπτίζοντες", "taufend", None,
   "D Partizip beschriibed, wie s Zu-Jünger-Mache gschieht; als Ufforderig widergää."),
- ("MAT.28.20", "bis zur Vollendig vo de Wältziit", "literal", "ἕως τῆς συντελείας τοῦ αἰῶνος", None, ["bis as Änd vo de Wält"],
+ ("MAT.28.20", "bis zur Volländig vo de Wältziit", "literal", "ἕως τῆς συντελείας τοῦ αἰῶνος", None, ["bis as Änd vo de Wält"],
   "αἰών meint di jetzig Wältziit, nöd de Kosmos."),
 ]
 

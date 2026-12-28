@@ -102,7 +102,7 @@ REFLECTIONS = [
      "gsw": {"question_de": "D Jünger verstönd s Wort vom Tempel erscht nach sinere Uferweckig: Was verstaat me oft erscht im Ruggblick?", "note_de": "«Won er dänn vo de Tote uferweckt worde isch, händ sini Jünger dra dänkt» ([[JHN.2.22]])."}},
     {"id": "REFL-JHN-0022", "subject": "TU-JHN-002-013-022", "order": 2,
      "question_de": "Was mögen die Händler und Geldwechsler empfunden haben, deren Arbeit doch dem Tempel diente?",
-     "gsw": {"question_de": "Was händ ächt d Händler und Gäldwächsler gfühlt, wo mit irer Arbet doch em Tempel dient händ?"}},
+     "gsw": {"question_de": "Was händ ächt d Händler und Gäldwächsler gfühlt, wo mit irere Arbet doch em Tempel dient händ?"}},
     # TU-JHN-002-023-025
     {"id": "REFL-JHN-0023", "subject": "TU-JHN-002-023-025", "order": 1,
      "question_de": "Viele glauben, und Jesus vertraut sich ihnen nicht an: Was für ein Glaube ist das?",
@@ -120,7 +120,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0026", "subject": "TU-JHN-003-001-015", "order": 1,
      "question_de": "Warum kommt Nikodemus bei Nacht?",
      "note_de": "Der Text sagt es nicht; er nennt nur die Zeit ([[JHN.3.2]]).",
-     "gsw": {"question_de": "Wieso chunnt de Nikodemus znacht?", "note_de": "De Text seit s nöd; er nännt nu d Ziit ([[JHN.3.2]])."}},
+     "gsw": {"question_de": "Wieso chunnt de Nikodemus znacht?", "note_de": "De Text seit s nöd; er nännt nur d Ziit ([[JHN.3.2]])."}},
     {"id": "REFL-JHN-0027", "subject": "TU-JHN-003-001-015", "order": 2,
      "question_de": "«Von oben geboren» – man kann auch übersetzen: neu geboren. Was hörst du in diesem Wort?",
      "gsw": {"question_de": "«Vo obe gebore» – me cha au übersetze: nöi gebore. Was ghörsch du i däm Wort?"}},
@@ -131,7 +131,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0029", "subject": "TU-JHN-003-016-021", "order": 1,
      "question_de": "Was heisst es, dass Gott «die Welt» liebt – und nicht nur einige?",
      "note_de": "Im selben Abschnitt liebt «die Welt» die Finsternis mehr als das Licht ([[JHN.3.16]], [[JHN.3.19]]).",
-     "gsw": {"question_de": "Was heisst s, dass Gott «d Wält» liebt – und nöd nu es paar?", "note_de": "Im gliiche Abschnitt hät «d Wält» d Fiischteri lieber als s Liecht ([[JHN.3.16]], [[JHN.3.19]])."}},
+     "gsw": {"question_de": "Was heisst s, dass Gott «d Wält» liebt – und nöd nur es paar?", "note_de": "Im gliiche Abschnitt hät «d Wält» d Fiischteri lieber als s Liecht ([[JHN.3.16]], [[JHN.3.19]])."}},
     {"id": "REFL-JHN-0030", "subject": "TU-JHN-003-016-021", "order": 2,
      "question_de": "«Das aber ist das Gericht: Das Licht ist in die Welt gekommen …»: Was heisst «Gericht», wenn es so beschrieben wird?",
      "gsw": {"question_de": "«Und das isch s Gricht: S Liecht isch i d Wält choo …»: Was heisst «Gricht», wänn s eso beschribe wird?"}},
@@ -160,7 +160,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0036", "subject": "TU-JHN-004-001-015", "order": 1,
      "question_de": "Jesus bittet zuerst um Wasser: Was ändert es, dass er selbst durstig ist?",
      "note_de": "Er ist müde von der Reise und sitzt an der Quelle ([[JHN.4.6-JHN.4.7]]).",
-     "gsw": {"question_de": "Jesus bittet zerscht um Wasser: Was änderet s, dass er sälber Durscht hät?", "note_de": "Er isch müed vom Wäg und sitzt bi de Quälle ab ([[JHN.4.6-JHN.4.7]])."}},
+     "gsw": {"question_de": "Jesus bittet zerscht um Wasser: Was änderet s, dass er sälber Durscht hät?", "note_de": "Er isch müed vom Wäg und sitzt bi de Quelle ab ([[JHN.4.6-JHN.4.7]])."}},
     {"id": "REFL-JHN-0037", "subject": "TU-JHN-004-001-015", "order": 2,
      "question_de": "Die Frau wundert sich, dass ein Jude eine Samariterin anspricht: Welche Grenzen werden hier überschritten?",
      "gsw": {"question_de": "D Frau wundered sich, dass en Jud e Samariterin aaredt: Weli Gränze wärded da überschritte?"}},
@@ -227,7 +227,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0053", "subject": "TU-JHN-005-019-030", "order": 1,
      "question_de": "Der Sohn tut nichts von sich aus: Ist das Abhängigkeit oder Nähe?",
      "note_de": "«Der Sohn kann nichts von sich selbst aus tun, ausser was er den Vater tun sieht» ([[JHN.5.19]]).",
-     "gsw": {"question_de": "De Sohn macht nüüt vo sich uus: Isch das Abhängigkeit oder Nöchi?", "note_de": "«De Sohn cha nüüt vo sich us mache, nu das, won er de Vatter gseht mache» ([[JHN.5.19]])."}},
+     "gsw": {"question_de": "De Sohn macht nüüt vo sich uus: Isch das Abhängigkeit oder Nöchi?", "note_de": "«De Sohn cha nüüt vo sich us mache, nur das, won er de Vatter gseht mache» ([[JHN.5.19]])."}},
     {"id": "REFL-JHN-0054", "subject": "TU-JHN-005-019-030", "order": 2,
      "question_de": "«Aus dem Tod in das Leben hinübergegangen» – schon jetzt: Was könnte das heissen?",
      "gsw": {"question_de": "«Vom Tod is Läbe übere gange» – scho jetzt: Was chönnt das heisse?"}},
@@ -384,7 +384,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0092", "subject": "TU-JHN-008-001-011", "order": 1,
      "question_de": "Was schreibt Jesus auf die Erde?",
      "note_de": "Der Text sagt es nicht; er erzählt nur, dass Jesus sich bückt und mit dem Finger schreibt ([[JHN.8.6]], [[JHN.8.8]]).",
-     "gsw": {"question_de": "Was schriibt Jesus uf de Bode?", "note_de": "De Text seit s nöd; er verzellt nu, dass Jesus sich bückt und mit em Finger schriibt ([[JHN.8.6]], [[JHN.8.8]])."}},
+     "gsw": {"question_de": "Was schriibt Jesus uf de Bode?", "note_de": "De Text seit s nöd; er verzellt nur, dass Jesus sich bückt und mit em Finger schriibt ([[JHN.8.6]], [[JHN.8.8]])."}},
     {"id": "REFL-JHN-0093", "subject": "TU-JHN-008-001-011", "order": 2,
      "question_de": "Wo ist der Mann, mit dem die Frau ergriffen wurde?",
      "gsw": {"question_de": "Wo isch de Maa, mit däm d Frau ertappt worde isch?"}},
@@ -591,7 +591,7 @@ REFLECTIONS = [
      "gsw": {"question_de": "Grieche möchted Jesus gseh, und er redt vom Weizechorn: Isch das e Antwort uf iri Bitt?", "note_de": "«Herr, mir wetted Jesus gseh» ([[JHN.12.21]], [[JHN.12.24]])."}},
     {"id": "REFL-JHN-0143", "subject": "TU-JHN-012-020-036", "order": 2,
      "question_de": "Jesus ist erschüttert und betet doch nicht um Rettung: Was hörst du in diesem Gebet?",
-     "gsw": {"question_de": "Jesus isch erschüttered und bättet glich nöd um Rettig: Was ghörsch du i däm Gebätt?"}},
+     "gsw": {"question_de": "Jesus isch erschüttered und bättet glich nöd um Rettig: Was ghörsch du i däm Gebät?"}},
     {"id": "REFL-JHN-0144", "subject": "TU-JHN-012-020-036", "order": 3,
      "question_de": "Dieselbe Stimme vom Himmel – die einen hören Donner, die andern einen Engel: Wovon hängt ab, was man hört?",
      "gsw": {"question_de": "Di gliich Stimm vom Himmel – di eine ghöred en Dunner, di andere en Ängel: Vo was hangt s ab, was me ghört?"}},
@@ -739,7 +739,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0179", "subject": "TU-JHN-016-016-024", "order": 1,
      "question_de": "Warum wählt Jesus das Bild einer Frau, die gebiert?",
      "note_de": "Ihr Schmerz geht in Freude über, weil ein Mensch zur Welt gekommen ist ([[JHN.16.21]]).",
-     "gsw": {"question_de": "Wieso wählt Jesus s Bild vo ere Frau, won es Chind überchunnt?", "note_de": "Ire Schmärz gaat i Fröid über, wil en Mänsch uf d Wält choo isch ([[JHN.16.21]])."}},
+     "gsw": {"question_de": "Wieso wählt Jesus s Bild vo ere Frau, won es Chind überchunnt?", "note_de": "Ire Schmerz gaat i Fröid über, wil en Mänsch uf d Wält choo isch ([[JHN.16.21]])."}},
     {"id": "REFL-JHN-0180", "subject": "TU-JHN-016-016-024", "order": 2,
      "question_de": "«Eure Freude nimmt niemand von euch»: Gibt es so etwas?",
      "gsw": {"question_de": "«öii Fröid nimmt niemer vo öi wäg»: Git s öppis Söttigs?"}},
@@ -755,12 +755,12 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0183", "subject": "SUM-CH-JHN-017", "order": 1,
      "question_de": "Jesus betet für sich, für die Jünger und für spätere Glaubende: Für wen würdest du – im Gebet oder in Gedanken – so eintreten?",
      "note_de": "Der Kreis weitet sich: «Ich bitte aber nicht nur für diese, sondern auch für die, die durch ihr Wort an mich glauben» ([[JHN.17.20]]).",
-     "gsw": {"question_de": "Jesus bättet für sich, für d Jünger und für spöteri Glaubendi: Für wän würdsch du – im Gebätt oder i Gedanke – eso iiträte?", "note_de": "De Chreis wird wiiter: «Ich bitte aber nöd nu für die, sondern au für die, wo dur ires Wort a mich glaubed» ([[JHN.17.20]])."}},
+     "gsw": {"question_de": "Jesus bättet für sich, für d Jünger und für spöteri Glaubendi: Für wän würdsch du – im Gebätt oder i Gedanke – eso iiträte?", "note_de": "De Chreis wird wiiter: «Ich bitte aber nöd nur für die, sondern au für die, wo dur ires Wort a mich glaubed» ([[JHN.17.20]])."}},
     # TU-JHN-017-001-005
     {"id": "REFL-JHN-0184", "subject": "TU-JHN-017-001-005", "order": 1,
      "question_de": "«Das aber ist das ewige Leben: dass sie dich … erkennen» – ist ewiges Leben hier eine Zeitdauer oder eine Beziehung?",
      "note_de": "So bestimmt Jesus im Gebet, was ewiges Leben ist ([[JHN.17.3]]).",
-     "gsw": {"question_de": "«Das isch aber s ewig Läbe: dass si dich … känned» – isch ewigs Läbe da e Ziitduur oder e Beziehig?", "note_de": "So bestimmt Jesus im Gebätt, was ewigs Läbe isch ([[JHN.17.3]])."}},
+     "gsw": {"question_de": "«Das isch aber s ewig Läbe: dass si dich … känned» – isch ewigs Läbe da e Ziitduur oder e Beziehig?", "note_de": "So bestimmt Jesus im Gebät, was ewigs Läbe isch ([[JHN.17.3]])."}},
     {"id": "REFL-JHN-0185", "subject": "TU-JHN-017-001-005", "order": 2,
      "question_de": "Bei welcher Aufgabe in deinem Leben möchtest du am Ende sagen können, sie sei vollendet?",
      "note_de": "Jesus betet: «… indem ich das Werk vollendet habe, das du mir gegeben hast» ([[JHN.17.4]]).",
@@ -780,7 +780,7 @@ REFLECTIONS = [
      "gsw": {"question_de": "«damit alli eis sind» – was hiess Einheit under Mänsche, wo verschide glaubed?", "note_de": "Jesus bittet um Einheit, «damit d Wält glaubt» ([[JHN.17.21]])."}},
     {"id": "REFL-JHN-0189", "subject": "TU-JHN-017-020-026", "order": 2,
      "question_de": "Jesus bittet auch für die, die später glauben werden: Welcher Satz dieses Gebets spricht dich an, welcher bleibt dir fremd?",
-     "gsw": {"question_de": "Jesus bittet au für die, wo spöter glaubed: Wele Satz vo däm Gebätt redt dich aa, wele bliibt dir frömd?"}},
+     "gsw": {"question_de": "Jesus bittet au für die, wo spöter glaubed: Wele Satz vo däm Gebät redt dich aa, wele bliibt dir frömd?"}},
     # SUM-CH-JHN-018
     {"id": "REFL-JHN-0190", "subject": "SUM-CH-JHN-018", "order": 1,
      "question_de": "Jesus sagt «Ich bin es», Petrus «Ich bin es nicht»: Was zeigt dieser Gegensatz?",
@@ -809,7 +809,7 @@ REFLECTIONS = [
      "gsw": {"question_de": "De Petrus staat bim Füür vo de andere und wärmt sich: Wo staasch du, wänn s chalt wird?", "note_de": "Chnächt und Diener händ es Cholefüür gmacht, wil s chalt isch ([[JHN.18.18]])."}},
     {"id": "REFL-JHN-0196", "subject": "TU-JHN-018-015-018", "order": 2,
      "question_de": "Die Magd fragt nur: «Bist du etwa auch einer der Jünger dieses Menschen?» Warum fällt die Antwort so aus?",
-     "gsw": {"question_de": "D Magd fröget nu: «Bisch du öppe au eine vo de Jünger vo däm Mänsch?» Wieso fallt d Antwort eso uus?"}},
+     "gsw": {"question_de": "D Magd fröget nur: «Bisch du öppe au eine vo de Jünger vo däm Mänsch?» Wieso fallt d Antwort eso uus?"}},
     # TU-JHN-018-019-024
     {"id": "REFL-JHN-0197", "subject": "TU-JHN-018-019-024", "order": 1,
      "question_de": "«Wenn aber recht, warum schlägst du mich?» – wie widersteht Jesus hier?",
@@ -1345,7 +1345,7 @@ RECEPTIONS = [
      },
      "gsw": {
       "period_de": "1724",
-      "text_de": "De Johann Sebastian Bach vertont i de Johannes-Passion de Bricht vo [[JHN.18.1-JHN.19.42]] mit Choräl und Arie. Di erscht Uffüerig isch am Karfriitig, 7. April 1724, i de Nikolaichile z Leipzig gsii. Wil im vertonte Bibeltext Sätz, wo s Evangelium «de Jude» zueschriibt, vom Chor gsunge wärded (öppe [[JHN.19.7]], [[JHN.19.12]]), wird gfröget, öb s Wärch Judefeindschaft wiitergit; de Michael Marissen chunnt 1998 zum Schluss, Feindschaft gäge Jude z fördere seig weder s Thema no de Zwäck vo de Vertonig vom Bach."
+      "text_de": "De Johann Sebastian Bach vertont i de Johannes-Passion de Bricht vo [[JHN.18.1-JHN.19.42]] mit Choräl und Arie. Di erscht Uffüerig isch am Karfriitig, 7. April 1724, i de Nikolaichile z Leipzig gsii. Wil im vertonte Bibeltext Sätz, wo s Evangelium «de Jude» zueschriibt, vom Chor gsunge wärded (öppe [[JHN.19.7]], [[JHN.19.12]]), wird gfröget, öb s Wärch Judefiindschaft wiitergit; de Michael Marissen chunnt 1998 zum Schluss, Fiindschaft gäge Jude z fördere seig weder s Thema no de Zwäck vo de Vertonig vom Bach."
      }
     },
     {
@@ -1378,7 +1378,7 @@ RECEPTIONS = [
      },
      "gsw": {
       "period_de": "1965 bis hüt",
-      "text_de": "D Passionsgschicht vom Johannes, i dere oft pauschal «d Jude» handled, isch dur Jahrhundert zur Aaklag vo allne Jude bruucht worde und hät Judefeindschaft gnährt. S Zweit Vatikanisch Konzil haltet i de Erklärig «Nostra aetate» fescht: Zwar hebed jüdischi Obrigkeite mit ire Aahänger uf de Tod vo Christus drängt (mit Verwiis uf [[JHN.19.6]]); aber me dörf das Gscheh weder allne Jude, wo dänn gläbt händ, no de hütige Jude zur Lascht lege. Nöieri Uslegig fröget, wän s Evangelium mit «de Jude» jewiils meint."
+      "text_de": "D Passionsgschicht vom Johannes, i dere oft pauschal «d Jude» handled, isch dur Jahrhundert zur Aaklag vo allne Jude bruucht worde und hät Judefiindschaft gnährt. S Zweit Vatikanisch Konzil haltet i de Erklärig «Nostra aetate» fescht: Zwar hebed jüdischi Obrigkeite mit ire Aahänger uf de Tod vo Christus drängt (mit Verwiis uf [[JHN.19.6]]); aber me dörf das Gscheh weder allne Jude, wo dänn gläbt händ, no de hütige Jude zur Lascht legge. Nöieri Uslegig fröget, wän s Evangelium mit «de Jude» jewiils meint."
      }
     },
     {
@@ -1459,7 +1459,7 @@ RECEPTIONS = [
      },
      "gsw": {
       "period_de": "um 420",
-      "text_de": "De Augustinus düütet di 153 Fisch ([[JHN.21.11]]) als Zahl: 153 isch d Summe vo allne Zahle vo 1 bis 17, und 17 verbindet di zäh Gebot mit de sibe Gabe vom Geischt. Gmeint seiged nöd nu 153 Mänsche, sondern Tuusigi, wo a de Gnad teilhäbed."
+      "text_de": "De Augustinus düütet di 153 Fisch ([[JHN.21.11]]) als Zahl: 153 isch d Summe vo allne Zahle vo 1 bis 17, und 17 verbindet di zäh Gebot mit de sibe Gabe vom Geischt. Gmeint seiged nöd nur 153 Mänsche, sondern Tuusigi, wo a de Gnad teilhäbed."
      }
     },
 ]
@@ -1492,7 +1492,7 @@ RECEPTIONS += [{**_COMMON, **_x} for _x in [
     {
      "source": "Adele Reinhartz, Befriending the Beloved Disciple (2001), Auszüge",
      "found_at": "https://bibelwelt.de/wp-content/uploads/2021/04/Befriending.pdf (Helmut Schütz, Auseinandersetzung mit dem Buch, mit Zitaten); Verlagsangabe auch https://bibleodyssey.com/author/adele-reinhartz",
-     "finding_de": "Nachprüfung 2026-10-29 (weitere Instanz): Continuum 2001 bestätigt. In den Zitaten heisst der geliebte Jünger «the implied author of the Gospel of John», nicht Erzähler; das sympathetic reading sucht das Verbindende, das engaged reading nimmt das Trennende ernst und anerkennt die Andersheit des Anderen. Berichtigt: «Erzähler» durch «im Text greifbarer Verfasser (impliziter Autor)» ersetzt, die beiden letzten Lesarten genauer gefasst und das Mundart-Zitat an die Arbeitsübersetzung angeglichen (alt: «Jünger, wo Jesus gern gha hät»)."
+     "finding_de": "Nachprüfung 2026-10-29 (weitere Instanz): Continuum 2001 bestätigt. In den Zitaten heisst der geliebte Jünger «the implied author of the Gospel of John», nicht Erzähler; das sympathetic reading sucht das Verbindende, das engaged reading nimmt das Trännende ernst und anerkennt die Andersheit des Anderen. Berichtigt: «Erzähler» durch «im Text greifbarer Verfasser (impliziter Autor)» ersetzt, die beiden letzten Lesarten genauer gefasst und das Mundart-Zitat an die Arbeitsübersetzung angeglichen (alt: «Jünger, wo Jesus gern gha hät»)."
     }
    ]
   },
