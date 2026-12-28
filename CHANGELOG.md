@@ -2,6 +2,15 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.36 — 2026-12-28 — Menschen, Gruppen und Orte in allen übersetzten Büchern
+
+- **422 neue Einträge** für 1. Mose 1–27, 2. bis 4. Mose, die Apostelgeschichte und Römer bis Offenbarung: 171 Menschen, 106 Gruppen, 35 Wesen, 108 Orte und 2 Gegenstände, in Hochdeutsch und Züritüütsch. Jeder Eintrag sagt kurz, wer oder was es ist, mit den Bibelstellen dazu, und trennt, was im Text steht, von dem, was andere Quellen oder die Überlieferung sagen.
+- **Gleiche Namen sind getrennt,** zum Beispiel drei Hananias, zwei Henoch, zwei Lamech, vier Männer namens Gaius und mehrere Jakobus und Judas. Wo offen ist, ob zwei dieselbe Person sind, steht es im Eintrag.
+- **In der App beim Vers:** Welche Menschen in einem Vers vorkommen, liest die App jetzt aus den Eigennamen des Urtexts (STEPBible) statt aus einer Liste von Hand; ergänzt sind Verse, in denen jemand ohne Namen handelt. Damit zeigen auch 2. bis 4. Mose Menschen an.
+- **Kernanalysen verknüpft:** Rund 900 Abschnitte, Kapitel und Bücher nennen jetzt die bestimmte Person oder den Ort statt eines Platzhalters.
+- **Werkzeug und Prüfung:** `scripts/authoring/figuren.py` schreibt die Einträge aus `scripts/authoring/figuren_daten/` und prüft, dass Bibelstellen in beiden Sprachen übereinstimmen, Zitate wörtlich in der Übersetzung stehen und die Mundart den Regeln folgt. Aufnahmeregeln in [DATENMODELL.md](docs/DATENMODELL.md).
+- Von weiteren Instanzen inhaltlich und getrennt davon sprachlich gegengelesen; nicht fachlich und nicht muttersprachlich geprüft.
+
 ## v1.35 — 2026-12-28 — Züritüütsch: «deet», «bin ich», «morn»
 
 - **Drei Formen nach dem Vergleich mit echten Texten umgestellt** (Entscheid Andi Neck): «deet» statt «dört», «bin ich» statt «bi ich», «morn» statt «moorn», an rund 940 Stellen in allen Büchern, samt Wortzuordnung. Ebenso einheitlich «chan ich». Belege und Zählung stehen in [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), «Festlegungen aus dem Vergleich». Muttersprachlich nicht geprüft.

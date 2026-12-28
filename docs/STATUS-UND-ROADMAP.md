@@ -22,7 +22,10 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 
 **Weiter übersetzen ist geregelt (v1.20):** [UEBERSETZEN.md](UEBERSETZEN.md). `python3 scripts/auftrag.py stand` zeigt, was übersetzt ist, was reserviert ist und was als Nächstes kommt. Die offenen 54 Bücher ergeben 25 Aufträge zu höchstens 20 000 Wörtern. Die ersten zwei sind die Apostelgeschichte und die erste Hälfte von Genesis.
 
-@@MUO@@
+**Menschen und Orte sind erfasst (v1.36):** Für 1. Mose 1–27, 2. bis 4. Mose, Apostelgeschichte und Römer bis Offenbarung haben die handelnden Menschen, Gruppen und Wesen und die Schauplätze der Abschnitte Einträge in `data/figures/`, 422 neue, in Hochdeutsch und Züritüütsch, verknüpft mit den Kernanalysen und in der App beim Vers. Quelle ist `scripts/authoring/figuren_daten/`, geschrieben von `scripts/authoring/figuren.py`; die Aufnahmeregeln stehen in [DATENMODELL.md](DATENMODELL.md), Abschnitt `figure`. Inhaltlich und getrennt davon sprachlich gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+- **1. Mose 28–50 und jedes weitere Buch:** Menschen und Orte gleich beim Übersetzen in `figuren_daten` erfassen.
+- **Fachlich zu klären,** im Eintrag offen gelassen: ob Abimelech und Pichol in Kapitel 20–21 und 26 dieselben sind, wie Jitro, Reguël und Hobab zusammengehören, ob die kuschitische Frau Zippora ist, wer die «Überapostel» sind, wie [[ROM.16.7]] Junia und Andronikus einordnet, ob gleiche Namen dieselbe Person meinen (Gaius, Erastus, Sosthenes, Krispus, Demetrius, Rufus, Alexander, Jason), wer die Briefe von Jakobus und Judas geschrieben hat, und die Bilder der Offenbarung (zwei Zeugen, Frau mit der Sonne, 144 000, Babylon).
+- **Allgemeine Einträge:** «Priester», «Hohepriester», «Älteste», «Kinder» und weitere aus dem früheren Bildlexikon nennen nur Beispiele aus dem Neuen Testament. Sie sind unverändert; wo der Text eine bestimmte Gruppe meint, gibt es einen eigenen Eintrag.
 
 **1. Mose 1–27 ist übersetzt (v1.23):** Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **1. Mose 28–50** und danach die Buchebene; erst dann zeigt die App das Buch. Das Leitwort «Das ist die Geschichte von» (Kernanalyse zu Kapitel 25) nennt nur die Stellen bis 25,19 und ist mit den Kapiteln 36 und 37 zu ergänzen.
