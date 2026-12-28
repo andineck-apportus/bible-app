@@ -66,6 +66,7 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 - **Verweise auf noch nicht übersetzte Bücher prüfen:** [[HOS.2.15]], [[2SA.21.2]], [[2SA.1.18]], [[HAB.3.11]], [[1KI.16.34]].
 - **Regeln festlegen:** זִמָּה neben נְבָלָה ([[JDG.20.6]], [[LEV.18.17]]); Geba und Gibea; überlieferte Vokale, wenn der UBS-Bericht bei gleichen Buchstaben andere vorzieht ([[JDG.20.45]]); Textart der Lieder ([[EXO.15.1]], [[DEU.32.1]], [[JDG.5.1]]).
 - **Mundart festlegen,** mit Belegen aus echten Texten gesammelt: «kei» oder «keis» vor sächlichen Wörtern, «go» oder «zum» nach einer Bewegung, «zeiget» oder «zeigt» als Mittelwort.
+- **Menschen und Orte:** Jerusalem und Betlehem gibt es nur als alte Einträge aus dem Bildlexikon, ihr Text steht in `app/lesefluss/welt/orte.txt`, nur auf Deutsch; vorgeschlagene Regel: alle alten Einträge in `figuren_daten/` überführen. «Nicht zu verwechseln mit» steht bei 80 Paaren nur auf einer Seite; `figuren.py` könnte beide Seiten aus einer ableiten. Eine Regel für bekannte Orte ohne Ortsdaten fehlt (Tal Jesreel, Tal Sorek). Noch ohne Eintrag: Aruma, Zalmon, Kirjat-Jearim, Zafon, Megiddo.
 - **Zusammenfassung der Geschichtsbücher** ist geprüft und stimmt weiterhin; am übersetzten Text neu schreiben, sobald alle Geschichtsbücher vorliegen.
 
 **Die Apostelgeschichte ist übersetzt (v1.27)** und steht in der App: Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
