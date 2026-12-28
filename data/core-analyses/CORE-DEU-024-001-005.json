@@ -1,0 +1,183 @@
+{
+ "id": "CORE-DEU-024-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "DEU.24.1-DEU.24.5",
+ "target": "TU-DEU-024-001-005",
+ "core_de": "Hat ein Mann seine Frau mit einem Scheidebrief entlassen und ist sie die Frau eines anderen geworden, darf er sie nicht noch einmal zur Frau nehmen, auch wenn der zweite Mann sie entlässt oder stirbt; denn das ist ein Gräuel vor JHWH. Ein Mann, der gerade geheiratet hat, soll ein Jahr lang für sein Haus frei sein und seiner Frau Freude machen.",
+ "gist_de": "Hat ein Mann seine Frau entlassen und ist sie die Frau eines anderen geworden, darf er sie nicht noch einmal zur Frau nehmen, auch wenn dieser sie entlässt oder stirbt. Wer gerade geheiratet hat, soll ein Jahr lang frei sein und seiner Frau Freude machen.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-MOSE",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "zwei Weisungen zur Ehe",
+    "range": "DEU.24.1-DEU.24.5",
+    "elements": [
+     {
+      "label": "darf der erste Mann nicht noch einmal zur Frau nehmen, wenn sie die Frau eines anderen geworden ist",
+      "ref": "DEU.24.1-DEU.24.4",
+      "role": "Entlassene Frau",
+      "child": "s2"
+     },
+     {
+      "label": "nicht mit dem Heer ausziehen, keinerlei Aufgabe; ein Jahr lang für sein Haus frei sein und seiner Frau Freude machen",
+      "ref": "DEU.24.5",
+      "role": "Mann, der gerade geheiratet hat"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "DEU.24.1-DEU.24.5"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Fall",
+       "ref": "DEU.24.1-DEU.24.3"
+      },
+      {
+       "kind": "Verbot",
+       "ref": "DEU.24.4"
+      },
+      {
+       "kind": "Gebot",
+       "ref": "DEU.24.5"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "DEU.20.7"
+       ],
+       "kind": "Bezug",
+       "note": "Dort soll in sein Haus zurückkehren, wer verlobt ist und die Frau noch nicht geheiratet hat."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "wenn … und wenn … oder wenn … → dann",
+    "range": "DEU.24.1-DEU.24.4",
+    "elements": [
+     {
+      "label": "Ein Mann findet an seiner Frau etwas Anstössiges, schreibt ihr einen Scheidebrief und entlässt sie",
+      "ref": "DEU.24.1",
+      "role": "Wenn"
+     },
+     {
+      "label": "Sie wird die Frau eines anderen Mannes",
+      "ref": "DEU.24.2",
+      "role": "Und wenn"
+     },
+     {
+      "label": "Auch der zweite Mann entlässt sie mit einem Scheidebrief, oder er stirbt",
+      "ref": "DEU.24.3",
+      "role": "Und wenn"
+     },
+     {
+      "label": "darf ihr erster Mann sie nicht noch einmal zur Frau nehmen, nachdem sie unrein geworden ist",
+      "ref": "DEU.24.4",
+      "role": "Dann"
+     },
+     {
+      "label": "Das ist ein Gräuel vor JHWH; Israel soll keine Sünde über das Land bringen",
+      "ref": "DEU.24.4",
+      "role": "Denn"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "DEU.24.1",
+       "note": "Der Text setzt voraus, dass ein Mann seine Frau entlassen kann; er ordnet die Scheidung nicht an. Was mit «etwas Anstössiges» gemeint ist, sagt er nicht."
+      },
+      {
+       "ref": "DEU.24.4",
+       "note": "Worin die Unreinheit besteht, sagt der Text nicht; die zweite Ehe selbst verbietet er nicht."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "MAT.5.31",
+        "MRK.10.4"
+       ],
+       "kind": "Bezug",
+       "note": "Beide Stellen beziehen sich auf den Scheidebrief."
+      },
+      {
+       "refs": [
+        "JER.3.1"
+       ],
+       "kind": "Bezug",
+       "note": "Der Fall wird dort aufgenommen."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "DEU.24.1-DEU.24.4",
+   "text_de": "Hat ein Mann seine Frau mit einem Scheidebrief entlassen und ist sie die Frau eines anderen geworden, darf er sie nicht noch einmal zur Frau nehmen, auch wenn der zweite Mann sie entlässt oder stirbt; denn das ist ein Gräuel vor JHWH.",
+   "reason_de": "Trägt die Kernaussage: ein langer Fall, der auf ein Verbot zuläuft (Kriterien 1 und 2).",
+   "keywords": [
+    "einen Scheidebrief schreibt",
+    "nicht noch einmal zur Frau nehmen",
+    "ein Gräuel vor JHWH"
+   ]
+  },
+  {
+   "reference": "DEU.24.5",
+   "text_de": "Ein Mann, der gerade geheiratet hat, soll nicht mit dem Heer ausziehen; ein Jahr lang soll er für sein Haus frei sein und seiner Frau Freude machen.",
+   "reason_de": "Zweite Weisung zur Ehe (Kriterien 1 und 3).",
+   "keywords": [
+    "nicht mit dem Heer ausziehen",
+    "ein Jahr lang",
+    "Freude machen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "DEU.24.1-DEU.24.5",
+   "fingerprint": "02caaa7768a31204"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
