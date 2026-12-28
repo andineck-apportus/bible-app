@@ -1,0 +1,256 @@
+{
+ "id": "CORE-1KI-018",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "1KI.18.1-1KI.18.46",
+ "target": "SUM-CH-1KI-018",
+ "children": [
+  "CORE-1KI-018-001-016",
+  "CORE-1KI-018-017-024",
+  "CORE-1KI-018-025-029",
+  "CORE-1KI-018-030-040",
+  "CORE-1KI-018-041-046"
+ ],
+ "core_de": "Auf dem Karmel sagt Elija dem Volk, es solle JHWH nachfolgen, wenn JHWH Gott ist, und dem Baal, wenn der Baal es ist. Den Propheten des Baal antwortet keiner; auf Elijas Bitte fällt das Feuer JHWHs herab, und das Volk sagt: JHWH, er ist Gott. Elija schlachtet die Propheten des Baal ab, und danach kommt der Regen, den JHWH angesagt hat.",
+ "gist_de": "Auf dem Karmel antwortet den Propheten des Baal keiner; auf Elijas Bitte fällt das Feuer JHWHs herab, und das Volk sagt: «JHWH, er ist Gott!» Elija schlachtet die Propheten des Baal ab, und danach kommt der Regen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Obadja – Volk – Propheten des Baal – Feuer – Regen",
+    "range": "1KI.18.1-1KI.18.46",
+    "elements": [
+     {
+      "label": "JHWH schickt Elija zu Ahab und sagt, er wolle Regen geben; Obadja meldet Elija bei Ahab",
+      "ref": "1KI.18.1-1KI.18.16",
+      "role": "Abschnitt: Obadja"
+     },
+     {
+      "label": "Elija stellt das Volk vor die Wahl zwischen JHWH und dem Baal und schlägt eine Probe vor",
+      "ref": "1KI.18.17-1KI.18.24",
+      "role": "Abschnitt: die Wahl"
+     },
+     {
+      "label": "Die Propheten des Baal rufen, und keiner antwortet",
+      "ref": "1KI.18.25-1KI.18.29",
+      "role": "Abschnitt: keine Antwort"
+     },
+     {
+      "label": "Das Feuer JHWHs fällt herab, das Volk sagt, JHWH ist Gott, und Elija schlachtet die Propheten des Baal ab",
+      "ref": "1KI.18.30-1KI.18.40",
+      "role": "Abschnitt: Feuer"
+     },
+     {
+      "label": "Es kommt ein starker Regen",
+      "ref": "1KI.18.41-1KI.18.46",
+      "role": "Abschnitt: Regen"
+     },
+     {
+      "label": "Querstruktur: die Propheten des Baal und Elija",
+      "ref": "1KI.18.22-1KI.18.38",
+      "role": "Zusammenhang",
+      "child": "s2"
+     },
+     {
+      "label": "Querstruktur: Regen angesagt und eingetroffen",
+      "ref": "1KI.18.1-1KI.18.45",
+      "role": "Zusammenhang",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "antworten",
+       "refs": [
+        "1KI.18.21",
+        "1KI.18.24",
+        "1KI.18.26",
+        "1KI.18.29",
+        "1KI.18.37"
+       ],
+       "role": "das Volk antwortet zuerst nicht, dem Rufen der Propheten antwortet keiner, Elija bittet JHWH um Antwort"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Propheten des Baal ↔ Elija",
+    "range": "1KI.18.22-1KI.18.38",
+    "elements": [
+     {
+      "label": "vierhundertfünfzig Propheten ↔ Elija allein",
+      "ref": "1KI.18.22",
+      "role": "wer"
+     },
+     {
+      "label": "ein Altar, den man gemacht hatte ↔ der Altar JHWHs, den Elija wiederherstellt",
+      "ref": "1KI.18.26",
+      "role": "Altar",
+      "links": [
+       "1KI.18.30"
+      ]
+     },
+     {
+      "label": "«Baal, antworte uns!» ↔ «Antworte mir, JHWH, antworte mir»",
+      "ref": "1KI.18.26",
+      "role": "Ruf",
+      "links": [
+       "1KI.18.37"
+      ]
+     },
+     {
+      "label": "vom Morgen bis zur Zeit des Speiseopfers ↔ zu der Zeit, in der man das Speiseopfer darbringt",
+      "ref": "1KI.18.29",
+      "role": "Dauer",
+      "links": [
+       "1KI.18.36"
+      ]
+     },
+     {
+      "label": "sie ritzen sich mit Schwertern und Speeren wund ↔ Elija lässt dreimal Wasser über Opfer und Holz giessen",
+      "ref": "1KI.18.28",
+      "role": "Tun",
+      "links": [
+       "1KI.18.34"
+      ]
+     },
+     {
+      "label": "kein Laut und keiner, der antwortet ↔ das Feuer JHWHs fällt herab",
+      "ref": "1KI.18.29",
+      "role": "Antwort",
+      "links": [
+       "1KI.18.38"
+      ]
+     }
+    ],
+    "features": {},
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "fulfilment",
+    "subtype": "angesagt → eingetroffen",
+    "range": "1KI.18.1-1KI.18.45",
+    "elements": [
+     {
+      "label": "JHWH sagt zu Elija, er wolle Regen auf den Erdboden geben → es kommt ein starker Regen",
+      "ref": "1KI.18.1",
+      "role": "Regen",
+      "links": [
+       "1KI.18.45"
+      ]
+     },
+     {
+      "label": "Elija sagt zu Ahab, da sei das Geräusch von rauschendem Regen → der Himmel wird schwarz von Wolken und Wind",
+      "ref": "1KI.18.41",
+      "role": "Geräusch",
+      "links": [
+       "1KI.18.45"
+      ]
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "1KI.17.1",
+       "kind": "Rückbezug",
+       "note": "Dort schwört Elija, es werde weder Tau noch Regen geben, ausser auf sein Wort."
+      }
+     ]
+    },
+    "visual": "timeline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1KI.18.21-1KI.18.24",
+   "text_de": "Elija sagt dem Volk, es solle JHWH nachfolgen, wenn JHWH Gott ist, und dem Baal, wenn der Baal es ist; der Gott, der mit Feuer antwortet, der ist Gott.",
+   "reason_de": "Frage, die das Kapitel bestimmt (Kriterien 1, 2 und 3).",
+   "keywords": [
+    "Wenn JHWH Gott ist",
+    "Der Gott, der mit Feuer antwortet"
+   ]
+  },
+  {
+   "reference": "1KI.18.26-1KI.18.29",
+   "text_de": "Die Propheten des Baal rufen vom Morgen bis zur Zeit des Speiseopfers; da ist kein Laut und keiner, der antwortet.",
+   "reason_de": "Gegenbild zur Antwort JHWHs (Kriterien 1 und 2).",
+   "keywords": [
+    "Baal, antworte uns",
+    "kein Laut und keiner, der antwortete"
+   ]
+  },
+  {
+   "reference": "1KI.18.36-1KI.18.40",
+   "text_de": "Auf Elijas Bitte fällt das Feuer JHWHs herab, und das ganze Volk sagt: JHWH, er ist Gott; Elija schlachtet die Propheten des Baal ab.",
+   "reason_de": "Höhepunkt und Folge (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "das Feuer JHWHs fiel herab",
+    "JHWH, er ist Gott",
+    "schlachtete sie dort ab"
+   ]
+  },
+  {
+   "reference": "1KI.18.44-1KI.18.45",
+   "text_de": "Eine Wolke, klein wie die Hand eines Menschen, steigt aus dem Meer auf, und es kommt ein starker Regen.",
+   "reason_de": "Ende der Dürre, wie JHWH gesagt hat (Kriterien 3 und 4).",
+   "keywords": [
+    "eine Wolke, klein wie die Hand eines Menschen",
+    "es kam ein starker Regen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Obadjas Einwand (18,9–14) – im Abschnitt",
+  "Elijas Spott (18,27) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-ELIJA",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "record": "CORE-1KI-018-001-016",
+   "fingerprint": "84be0af8d419e329"
+  },
+  {
+   "record": "CORE-1KI-018-017-024",
+   "fingerprint": "a80ac617051b6675"
+  },
+  {
+   "record": "CORE-1KI-018-025-029",
+   "fingerprint": "d83f6c2db1b88b16"
+  },
+  {
+   "record": "CORE-1KI-018-030-040",
+   "fingerprint": "07e4abc8376d17d3"
+  },
+  {
+   "record": "CORE-1KI-018-041-046",
+   "fingerprint": "91f9e5676e70cf5f"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
