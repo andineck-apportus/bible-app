@@ -7,7 +7,7 @@
  "reference": "1SA.28.20-1SA.28.25",
  "target": "TU-1SA-028-020-025",
  "core_de": "Saul fällt der Länge nach auf die Erde; er fürchtet sich sehr wegen der Worte Samuels und hat keine Kraft mehr. Die Frau bittet ihn zu essen. Er weigert sich, aber seine Knechte und die Frau drängen ihn, und er hört auf sie. Sie schlachtet ihr gemästetes Kalb und backt Brote; Saul und seine Knechte essen und gehen in jener Nacht weg.",
- "gist_de": "Saul fällt auf die Erde; er fürchtet sich sehr wegen der Worte Samuels. Die Frau bittet ihn zu essen; er weigert sich, bis sie und seine Knechte ihn drängen. Sie essen und gehen in jener Nacht weg.",
+ "gist_de": "Saul fällt auf die Erde; er fürchtet sich sehr wegen der Worte Samuels. Die Frau bittet ihn zu essen; er weigert sich, bis sie und seine Knechte ihn drängen. Saul und seine Knechte essen und gehen in jener Nacht weg.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -69,7 +69,7 @@
     "range": "1SA.28.21-1SA.28.23",
     "elements": [
      {
-      "label": "sagt, dass sie auf Sauls Stimme gehört und ihr Leben aufs Spiel gesetzt hat; jetzt soll auch er auf ihre Stimme hören und essen, damit er Kraft hat, wenn er seinen Weg geht",
+      "label": "sagt, dass sie auf Sauls Stimme gehört und ihr Leben aufs Spiel gesetzt hat; jetzt soll auch er auf ihre Stimme hören und essen; dann hat er Kraft, wenn er seinen Weg geht",
       "ref": "1SA.28.21-1SA.28.22",
       "role": "Frau"
      },
@@ -166,9 +166,132 @@
    "fingerprint": "db0fda6954121c3f"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Struktur und Zusammenfassung an 28,20–25 geprüft: Bitte, Weigerung und Drängen sind richtig zugeordnet; das Leitwort «auf die Stimme hören» an 28,18.21–23 nachgesehen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur und Zusammenfassung in beiden Sprachen: «dann hat er Kraft, wenn er seinen Weg geht» statt «damit er Kraft hat»; im Text Folge, nicht Zweck (28,22)",
+   "Kurzsatz in beiden Sprachen: Saul und seine Knechte essen; «sie» schloss die Frau ein (28,25)",
+   "Zusammenfassung in beiden Sprachen: «dass jetzt auch er auf ihre Stimme hören und essen soll»; vorher liess «auch auf ihre Stimme» offen, was «auch» meint (28,22)"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "Saul fällt auf die Erde; er fürchtet sich sehr wegen der Worte Samuels. Die Frau bittet ihn zu essen; er weigert sich, bis sie und seine Knechte ihn drängen. Sie essen und gehen in jener Nacht weg.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Sauls Schwäche – Bitte der Frau – Essen – Weggang",
+       "range": "1SA.28.20-1SA.28.25",
+       "elements": [
+        {
+         "label": "Saul fällt sofort der Länge nach auf die Erde und fürchtet sich sehr wegen der Worte Samuels; es ist keine Kraft mehr in ihm, denn er hat den ganzen Tag und die ganze Nacht kein Brot gegessen",
+         "ref": "1SA.28.20",
+         "role": "Sauls Schwäche"
+        },
+        {
+         "label": "Die Frau sieht, dass Saul ganz bestürzt ist, und bittet ihn zu essen",
+         "ref": "1SA.28.21-1SA.28.23",
+         "role": "Bitte",
+         "child": "s2"
+        },
+        {
+         "label": "Saul steht von der Erde auf und setzt sich auf das Bett",
+         "ref": "1SA.28.23",
+         "role": "Saul steht auf"
+        },
+        {
+         "label": "Die Frau schlachtet schnell ihr gemästetes Kalb, knetet Mehl und backt ungesäuerte Brote",
+         "ref": "1SA.28.24",
+         "role": "Mahlzeit"
+        },
+        {
+         "label": "Sie setzt es Saul und seinen Knechten vor; sie essen, stehen auf und gehen in jener Nacht weg",
+         "ref": "1SA.28.25",
+         "role": "Weggang"
+        }
+       ],
+       "features": {
+        "chronology": [
+         {
+          "refs": [
+           "1SA.28.20",
+           "1SA.28.25"
+          ],
+          "note": "Saul hat den ganzen Tag und die ganze Nacht nichts gegessen; noch in jener Nacht geht er weg."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "dialogue",
+       "subtype": "Die Frau und Saul",
+       "range": "1SA.28.21-1SA.28.23",
+       "elements": [
+        {
+         "label": "sagt, dass sie auf Sauls Stimme gehört und ihr Leben aufs Spiel gesetzt hat; jetzt soll auch er auf ihre Stimme hören und essen, damit er Kraft hat, wenn er seinen Weg geht",
+         "ref": "1SA.28.21-1SA.28.22",
+         "role": "Frau"
+        },
+        {
+         "label": "weigert sich und sagt: «Ich esse nicht.»",
+         "ref": "1SA.28.23",
+         "role": "Saul"
+        },
+        {
+         "label": "drängen ihn, und er hört auf ihre Stimme",
+         "ref": "1SA.28.23",
+         "role": "Knechte und Frau"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-FRAU-VON-EN-DOR",
+          "to": "FIG-SAUL",
+          "ref": "1SA.28.21-1SA.28.22"
+         },
+         {
+          "who": "FIG-SAUL",
+          "to": "FIG-FRAU-VON-EN-DOR",
+          "ref": "1SA.28.23"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "auf die Stimme hören",
+          "refs": [
+           "1SA.28.18",
+           "1SA.28.21",
+           "1SA.28.22",
+           "1SA.28.23"
+          ],
+          "role": "Saul hat nicht auf die Stimme JHWHs gehört (28,18); die Frau hat auf Sauls Stimme gehört, und jetzt hört Saul auf die Stimme der Frau und der Knechte"
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
