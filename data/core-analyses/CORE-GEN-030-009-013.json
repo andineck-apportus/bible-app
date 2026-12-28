@@ -77,7 +77,7 @@
     "features": {
      "speakers": [
       {
-       "who": "Lea",
+       "who": "FIG-LEA",
        "refs": [
         "GEN.30.11",
         "GEN.30.13"
@@ -127,9 +127,13 @@
   "Dass Silpa zweimal «die Magd Leas» heisst (30,10.12) – Wiederholung"
  ],
  "persons": [
-  "FIG-JAKOB"
+  "FIG-JAKOB",
+  "FIG-LEA",
+  "FIG-SILPA"
  ],
- "places": [],
+ "places": [
+  "FIG-ORT-HARAN"
+ ],
  "basis": [
   {
    "field": "text_de",
@@ -137,9 +141,10 @@
    "fingerprint": "4f1d4cf79758c1a9"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
  "review": {
@@ -147,5 +152,108 @@
   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
   "summary_de": "Anlass, Silpas Söhne und Leas Worte mit 30,9–13 verglichen; keine Abweichung.",
   "changes_de": []
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-JAKOB"
+    ],
+    "places": [],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Anlass – Silpa – zwei Söhne",
+       "range": "GEN.30.9-GEN.30.13",
+       "elements": [
+        {
+         "label": "Lea sieht, dass sie aufgehört hat zu gebären",
+         "ref": "GEN.30.9",
+         "role": "Anlass"
+        },
+        {
+         "label": "Lea nimmt ihre Magd Silpa und gibt sie Jakob zur Frau",
+         "ref": "GEN.30.9",
+         "role": "Entscheidung"
+        },
+        {
+         "label": "Silpa gebiert zwei Söhne, Lea gibt die Namen",
+         "ref": "GEN.30.10-GEN.30.13",
+         "role": "Söhne",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "refs": [
+           "GEN.30.3-GEN.30.4"
+          ],
+          "note": "Ebenso hat Rahel vorher Jakob ihre Magd Bilha gegeben."
+         },
+         {
+          "refs": [
+           "GEN.29.35"
+          ],
+          "note": "Dort steht, dass Lea nach Juda aufhört zu gebären."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Sohn Silpas – Leas Wort",
+       "range": "GEN.30.10-GEN.30.13",
+       "elements": [
+        {
+         "label": "Gad: «Das Glück ist gekommen!»",
+         "ref": "GEN.30.10-GEN.30.11",
+         "role": "Erster Sohn"
+        },
+        {
+         "label": "Ascher: «Wie glücklich bin ich! Denn die Frauen preisen mich glücklich.»",
+         "ref": "GEN.30.12-GEN.30.13",
+         "role": "Zweiter Sohn"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Lea",
+          "refs": [
+           "GEN.30.11",
+           "GEN.30.13"
+          ],
+          "note": "Ein Angeredeter wird nicht genannt."
+         }
+        ],
+        "wordplay": [
+         {
+          "ref": "GEN.30.11",
+          "word": "Gad",
+          "note": "Der Name ist im Hebräischen dasselbe Wort wie «Glück»."
+         },
+         {
+          "ref": "GEN.30.13",
+          "word": "Ascher",
+          "note": "Der Name klingt an «glücklich» an."
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

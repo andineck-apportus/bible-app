@@ -120,7 +120,7 @@
     "features": {
      "speakers": [
       {
-       "who": "Esau",
+       "who": "FIG-ESAU",
        "to": "FIG-JAKOB",
        "refs": [
         "GEN.33.12",
@@ -129,7 +129,7 @@
       },
       {
        "who": "FIG-JAKOB",
-       "to": "Esau",
+       "to": "FIG-ESAU",
        "refs": [
         "GEN.33.13-GEN.33.15"
        ]
@@ -166,9 +166,13 @@
   "Dass Jakob Esau hier viermal «mein Herr» nennt und einmal «sein Knecht» sagt – in structure (Leitwort)"
  ],
  "persons": [
-  "FIG-JAKOB"
+  "FIG-JAKOB",
+  "FIG-ESAU"
  ],
- "places": [],
+ "places": [
+  "FIG-ORT-SEIR",
+  "FIG-ORT-SUKKOTH-JORDAN"
+ ],
  "basis": [
   {
    "field": "text_de",
@@ -176,9 +180,151 @@
    "fingerprint": "c5d71e2dc79561b0"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-JAKOB"
+    ],
+    "places": [],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Angebote – Trennung",
+       "range": "GEN.33.12-GEN.33.17",
+       "elements": [
+        {
+         "label": "Esau macht zwei Angebote, und Jakob lehnt sie ab",
+         "ref": "GEN.33.12-GEN.33.15",
+         "role": "Gespräch",
+         "child": "s2"
+        },
+        {
+         "label": "Esau kehrt an jenem Tag nach Seir zurück",
+         "ref": "GEN.33.16",
+         "role": "Esau"
+        },
+        {
+         "label": "Jakob bricht nach Sukkoth auf, baut sich ein Haus und macht Hütten für sein Vieh; darum heisst der Ort Sukkoth",
+         "ref": "GEN.33.17",
+         "role": "Jakob"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Herr, Knecht",
+          "refs": [
+           "GEN.32.4",
+           "GEN.32.5",
+           "GEN.32.18",
+           "GEN.32.20",
+           "GEN.33.5",
+           "GEN.33.8",
+           "GEN.33.13",
+           "GEN.33.14",
+           "GEN.33.15"
+          ],
+          "role": "Jakob nennt Esau «mein Herr» und sich selbst «dein Knecht»; Esau nennt ihn in 33,9 «mein Bruder»"
+         },
+         {
+          "word": "Gunst, Gnade",
+          "refs": [
+           "GEN.32.5",
+           "GEN.33.5",
+           "GEN.33.8",
+           "GEN.33.10",
+           "GEN.33.11",
+           "GEN.33.15"
+          ],
+          "role": "viermal «Gunst finden» in Esaus Augen; mit einem verwandten hebräischen Verb sagt Jakob zweimal, Gott sei ihm gnädig gewesen (33,5.11)"
+         }
+        ],
+        "wordplay": [
+         {
+          "ref": "GEN.33.17",
+          "word": "Sukkoth",
+          "note": "Der Name heisst «Hütten»; so erklärt ihn der Vers."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "GEN.33.14-GEN.33.17",
+          "note": "Jakob sagt, er komme nach Seir; erzählt wird, dass er nach Sukkoth zieht. Warum, sagt der Text nicht."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "dialogue",
+       "subtype": "Esau bietet an, Jakob lehnt ab",
+       "range": "GEN.33.12-GEN.33.15",
+       "elements": [
+        {
+         "label": "Esau: gemeinsam weiterziehen, er will vor Jakob hergehen",
+         "ref": "GEN.33.12",
+         "role": "Angebot"
+        },
+        {
+         "label": "Jakob: Die Kinder sind zart, und die Tiere säugen; treibt man sie nur einen Tag zu hart, sterben alle Schafe und Ziegen",
+         "ref": "GEN.33.13",
+         "role": "Grund"
+        },
+        {
+         "label": "Jakob: Esau soll vorausziehen, er selbst will gemächlich nachkommen, bis er zu ihm nach Seir kommt",
+         "ref": "GEN.33.14",
+         "role": "Gegenvorschlag"
+        },
+        {
+         "label": "Esau: Er will einige seiner Leute bei Jakob zurücklassen",
+         "ref": "GEN.33.15",
+         "role": "Zweites Angebot"
+        },
+        {
+         "label": "Jakob: «Wozu denn? Wenn ich nur Gunst in den Augen meines Herrn finde!»",
+         "ref": "GEN.33.15",
+         "role": "Ablehnung"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Esau",
+          "to": "FIG-JAKOB",
+          "refs": [
+           "GEN.33.12",
+           "GEN.33.15"
+          ]
+         },
+         {
+          "who": "FIG-JAKOB",
+          "to": "Esau",
+          "refs": [
+           "GEN.33.13-GEN.33.15"
+          ]
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

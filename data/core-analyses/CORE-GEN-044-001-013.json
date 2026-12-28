@@ -176,13 +176,13 @@
      "speakers": [
       {
        "who": "die Brüder",
-       "to": "der Verwalter",
+       "to": "FIG-HAUSVERWALTER-JOSEFS",
        "refs": [
         "GEN.44.7-GEN.44.9"
        ]
       },
       {
-       "who": "der Verwalter",
+       "who": "FIG-HAUSVERWALTER-JOSEFS",
        "to": "die Brüder",
        "refs": [
         "GEN.44.10"
@@ -228,7 +228,10 @@
   "Dass Josef aus dem Becher auch wahrsage, wie der Verwalter sagen soll (44,5) – in structure; der Text erklärt es nicht"
  ],
  "persons": [
-  "FIG-JOSEF"
+  "FIG-JOSEF",
+  "FIG-SOEHNE-JAKOBS",
+  "FIG-HAUSVERWALTER-JOSEFS",
+  "FIG-BENJAMIN"
  ],
  "places": [
   "FIG-ORT-AEGYPTEN"
@@ -251,6 +254,192 @@
    "date": "2026-12-28",
    "change_de": "Überarbeitet",
    "previous": {
+    "persons": [
+     "FIG-JOSEF"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Auftrag – Verfolgung – Wortwechsel – Fund – Rückkehr",
+       "range": "GEN.44.1-GEN.44.13",
+       "elements": [
+        {
+         "label": "Josef sagt dem Verwalter, was er in die Säcke legen soll, und dieser macht es so",
+         "ref": "GEN.44.1-GEN.44.2",
+         "role": "Auftrag",
+         "child": "s2"
+        },
+        {
+         "label": "Am Morgen schickt man die Männer mit ihren Eseln auf den Weg",
+         "ref": "GEN.44.3",
+         "role": "Aufbruch"
+        },
+        {
+         "label": "Josef befiehlt dem Verwalter, ihnen nachzujagen, und gibt ihm die Worte mit: «Warum habt ihr Böses für Gutes vergolten?»",
+         "ref": "GEN.44.4-GEN.44.5",
+         "role": "Verfolgung"
+        },
+        {
+         "label": "Der Verwalter holt sie ein und sagt diese Worte zu ihnen",
+         "ref": "GEN.44.6",
+         "role": "Vorwurf"
+        },
+        {
+         "label": "Die Brüder bestreiten es und machen ein Angebot",
+         "ref": "GEN.44.7-GEN.44.10",
+         "role": "Wortwechsel",
+         "child": "s3"
+        },
+        {
+         "label": "Jeder hebt seinen Sack herunter und öffnet ihn",
+         "ref": "GEN.44.11",
+         "role": "Säcke"
+        },
+        {
+         "label": "Der Verwalter sucht vom Ältesten bis zum Jüngsten; der Becher wird in Benjamins Sack gefunden",
+         "ref": "GEN.44.12",
+         "role": "Fund"
+        },
+        {
+         "label": "Die Brüder zerreissen ihre Kleider, beladen ihre Esel und kehren in die Stadt zurück",
+         "ref": "GEN.44.13",
+         "role": "Rückkehr"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "finden",
+          "refs": [
+           "GEN.44.8",
+           "GEN.44.9",
+           "GEN.44.10",
+           "GEN.44.12",
+           "GEN.44.16",
+           "GEN.44.17"
+          ],
+          "role": "siebenmal im Kapitel vom Silber, vom Becher und von der Schuld: in der Antwort der Brüder, im Entscheid des Verwalters, beim Fund, bei Juda und bei Josef"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.42.25"
+          ],
+          "note": "Schon bei der ersten Reise lässt Josef das Silber in die Säcke legen."
+         },
+         {
+          "refs": [
+           "GEN.31.32"
+          ],
+          "note": "Ähnlich sagt Jakob zu Laban, bei wem er seine Götter finde, der solle nicht am Leben bleiben; er weiss nicht, dass Rahel sie hat."
+         },
+         {
+          "refs": [
+           "GEN.37.29",
+           "GEN.37.34"
+          ],
+          "note": "Ruben und Jakob zerreissen ihre Kleider wegen Josef; hier tun es alle Brüder wegen Benjamin."
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "GEN.44.4",
+          "note": "Die Septuaginta nennt hier den Becher ausdrücklich; der hebräische Text nennt ihn in der Rede nicht. Siehe Entscheid beim Vers."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "GEN.44.5",
+          "note": "Ob Josef wirklich aus dem Becher wahrsagte oder es nur sagen lässt, erklärt der Text nicht."
+         },
+         {
+          "ref": "GEN.44.1-GEN.44.2",
+          "note": "Warum Josef das tut, sagt der Text nicht."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Was in die Säcke kommt",
+       "range": "GEN.44.1-GEN.44.2",
+       "elements": [
+        {
+         "label": "Nahrung, so viel die Männer tragen können",
+         "ref": "GEN.44.1",
+         "role": "Alle"
+        },
+        {
+         "label": "Das Silber eines jeden oben in seinen Sack",
+         "ref": "GEN.44.1",
+         "role": "Jeder"
+        },
+        {
+         "label": "Josefs silberner Becher und das Silber für das Getreide oben in den Sack des Jüngsten",
+         "ref": "GEN.44.2",
+         "role": "Der Jüngste"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "objection",
+       "subtype": "Abwehr – Grund – Angebot – Antwort",
+       "range": "GEN.44.7-GEN.44.10",
+       "elements": [
+        {
+         "label": "Brüder: «Das ist undenkbar für deine Knechte, so etwas zu tun.»",
+         "ref": "GEN.44.7",
+         "role": "Abwehr"
+        },
+        {
+         "label": "Brüder: Wir haben das Silber aus unseren Säcken zurückgebracht; wie sollten wir aus dem Haus deines Herrn Silber oder Gold stehlen?",
+         "ref": "GEN.44.8",
+         "role": "Grund"
+        },
+        {
+         "label": "Brüder: Bei wem er gefunden wird → der soll sterben, und auch wir wollen Sklaven meines Herrn sein",
+         "ref": "GEN.44.9",
+         "role": "Angebot"
+        },
+        {
+         "label": "Verwalter: Bei wem er gefunden wird → der wird mein Sklave sein; ihr aber werdet unschuldig sein",
+         "ref": "GEN.44.10",
+         "role": "Antwort"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "die Brüder",
+          "to": "der Verwalter",
+          "refs": [
+           "GEN.44.7-GEN.44.9"
+          ]
+         },
+         {
+          "who": "der Verwalter",
+          "to": "die Brüder",
+          "refs": [
+           "GEN.44.10"
+          ]
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      }
+     ]
+    },
     "core_de": "Josef lässt seinen silbernen Becher in den Sack des Jüngsten legen und seine Brüder unterwegs einholen; sie sagen, bei wem er gefunden werde, der solle sterben; der Becher wird in Benjamins Sack gefunden, und sie kehren in die Stadt zurück.",
     "moments": [
      {

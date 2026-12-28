@@ -36,7 +36,7 @@
     "features": {
      "speakers": [
       {
-       "who": "der Pharao",
+       "who": "FIG-PHARAO-JOSEF",
        "to": "FIG-JOSEF",
        "refs": [
         "GEN.45.17-GEN.45.20"
@@ -145,10 +145,14 @@
  ],
  "persons": [
   "FIG-JOSEF",
-  "FIG-JAKOB"
+  "FIG-JAKOB",
+  "FIG-PHARAO-JOSEF",
+  "FIG-SOEHNE-JAKOBS",
+  "FIG-HAUS-JAKOBS"
  ],
  "places": [
-  "FIG-ORT-AEGYPTEN"
+  "FIG-ORT-AEGYPTEN",
+  "FIG-ORT-KANAAN"
  ],
  "basis": [
   {
@@ -157,9 +161,124 @@
    "fingerprint": "2764abf973e1006b"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-JOSEF",
+     "FIG-JAKOB"
+    ],
+    "places": [
+     "FIG-ORT-AEGYPTEN"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Nachricht – Auftrag",
+       "range": "GEN.45.16-GEN.45.20",
+       "elements": [
+        {
+         "label": "Im Haus des Pharaos hört man: «Die Brüder Josefs sind gekommen!»; das ist gut in den Augen des Pharaos und seiner Knechte",
+         "ref": "GEN.45.16",
+         "role": "Nachricht"
+        },
+        {
+         "label": "Der Pharao sagt Josef, was er seinen Brüdern ausrichten soll",
+         "ref": "GEN.45.17-GEN.45.20",
+         "role": "Auftrag",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "der Pharao",
+          "to": "FIG-JOSEF",
+          "refs": [
+           "GEN.45.17-GEN.45.20"
+          ]
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.45.9-GEN.45.10"
+          ],
+          "note": "Josef hat seinen Vater schon selbst eingeladen, vor der Einladung des Pharaos."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "parallel",
+       "subtype": "zweimal «Tut das»",
+       "range": "GEN.45.17-GEN.45.20",
+       "elements": [
+        {
+         "label": "Beladet eure Tiere und zieht ins Land Kanaan ↔ Nehmt aus Ägypten Wagen für eure kleinen Kinder und eure Frauen",
+         "ref": "GEN.45.17",
+         "role": "Aufbruch",
+         "links": [
+          "GEN.45.19"
+         ]
+        },
+        {
+         "label": "Holt euren Vater und eure Familien und kommt zu mir ↔ Holt euren Vater ab und kommt",
+         "ref": "GEN.45.18",
+         "role": "Holen",
+         "links": [
+          "GEN.45.19"
+         ]
+        },
+        {
+         "label": "Ich will euch das Beste des Landes geben, und ihr sollt das Fett des Landes essen ↔ Das Beste des ganzen Landes soll euch gehören",
+         "ref": "GEN.45.18",
+         "role": "Zusage",
+         "links": [
+          "GEN.45.20"
+         ]
+        },
+        {
+         "label": "Nur beim zweiten Mal: Schaut nicht mit Bedauern auf euren Hausrat",
+         "ref": "GEN.45.20",
+         "role": "Zurücklassen"
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "kind": "Zusage",
+          "ref": "GEN.45.18",
+          "note": "Der Pharao sagt, was er geben will."
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "GEN.45.19",
+          "note": "Septuaginta und Vulgata haben hier einen Befehl an Josef; siehe Entscheid beim Vers."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

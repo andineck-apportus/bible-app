@@ -141,13 +141,13 @@
      "speakers": [
       {
        "who": "FIG-JAKOB",
-       "to": "die Hirten",
+       "to": "FIG-HIRTEN-HARAN",
        "refs": [
         "GEN.29.4-GEN.29.7"
        ]
       },
       {
-       "who": "die Hirten",
+       "who": "FIG-HIRTEN-HARAN",
        "to": "FIG-JAKOB",
        "refs": [
         "GEN.29.4-GEN.29.6",
@@ -195,9 +195,15 @@
   "Dass Jakob die Hirten mit «Meine Brüder» anredet (29,4) – in structure"
  ],
  "persons": [
-  "FIG-JAKOB"
+  "FIG-JAKOB",
+  "FIG-HIRTEN-HARAN",
+  "FIG-LABAN",
+  "FIG-NAHOR",
+  "FIG-RAHEL"
  ],
- "places": [],
+ "places": [
+  "FIG-ORT-HARAN"
+ ],
  "basis": [
   {
    "field": "text_de",
@@ -205,9 +211,10 @@
    "fingerprint": "97b2f538b3d475e4"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
  "review": {
@@ -215,5 +222,166 @@
   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
   "summary_de": "Brunnen, Brauch und Gespräch mit 29,1–8 verglichen; wer fragt und wer antwortet, stimmt. «Stein» am hebräischen Text nachgezählt: fünfmal.",
   "changes_de": []
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-JAKOB"
+    ],
+    "places": [],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Ankunft – Brauch am Brunnen – Gespräch",
+       "range": "GEN.29.1-GEN.29.8",
+       "elements": [
+        {
+         "label": "Jakob geht ins Land der Leute des Ostens",
+         "ref": "GEN.29.1",
+         "role": "Ankunft"
+        },
+        {
+         "label": "Er sieht einen Brunnen auf dem Feld, drei Herden Schafe und Ziegen und auf der Öffnung einen grossen Stein",
+         "ref": "GEN.29.2",
+         "role": "Ort"
+        },
+        {
+         "label": "Wie man die Herden tränkt",
+         "ref": "GEN.29.3",
+         "role": "Brauch",
+         "child": "s2"
+        },
+        {
+         "label": "Jakob redet mit den Hirten",
+         "ref": "GEN.29.4-GEN.29.8",
+         "role": "Gespräch",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Stein",
+          "refs": [
+           "GEN.29.2",
+           "GEN.29.3",
+           "GEN.29.8",
+           "GEN.29.10"
+          ],
+          "role": "fünfmal: der grosse Stein auf der Öffnung des Brunnens, den am Ende Jakob wegwälzt"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.24.11"
+          ],
+          "note": "Auch der Knecht Abrahams kommt in dieser Gegend zuerst zu einem Brunnen und trifft dort Rebekka."
+         },
+         {
+          "refs": [
+           "GEN.28.5"
+          ],
+          "note": "Laban ist der Sohn Betuëls; «Sohn Nahors» in 29,5 meint den Enkel. Siehe Entscheid beim Vers."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cycle",
+       "subtype": "so geschieht es jeweils",
+       "range": "GEN.29.3",
+       "elements": [
+        {
+         "label": "Alle Herden werden zusammengetrieben",
+         "ref": "GEN.29.3",
+         "role": "Sammeln"
+        },
+        {
+         "label": "Man wälzt den Stein von der Öffnung des Brunnens",
+         "ref": "GEN.29.3",
+         "role": "Öffnen"
+        },
+        {
+         "label": "Man tränkt die Schafe und Ziegen",
+         "ref": "GEN.29.3",
+         "role": "Tränken"
+        },
+        {
+         "label": "Man legt den Stein wieder an seinen Platz",
+         "ref": "GEN.29.3",
+         "role": "Schliessen"
+        }
+       ],
+       "visual": "circle",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "dialogue",
+       "subtype": "Fragen und Antworten",
+       "range": "GEN.29.4-GEN.29.8",
+       "elements": [
+        {
+         "label": "Jakob: «Meine Brüder, woher seid ihr?» – Hirten: «Wir sind aus Haran.»",
+         "ref": "GEN.29.4",
+         "role": "Erste Frage"
+        },
+        {
+         "label": "Jakob: «Kennt ihr Laban, den Sohn Nahors?» – Hirten: «Ja, wir kennen ihn.»",
+         "ref": "GEN.29.5",
+         "role": "Zweite Frage"
+        },
+        {
+         "label": "Jakob: «Geht es ihm gut?» – Hirten: «Es geht ihm gut. Und sieh, da kommt seine Tochter Rahel mit den Schafen und Ziegen.»",
+         "ref": "GEN.29.6",
+         "role": "Dritte Frage"
+        },
+        {
+         "label": "Jakob: Der Tag ist noch lang; tränkt die Tiere und geht sie weiden!",
+         "ref": "GEN.29.7",
+         "role": "Aufforderung"
+        },
+        {
+         "label": "Hirten: Das können wir nicht, bevor alle Herden zusammengetrieben sind und man den Stein wegwälzt",
+         "ref": "GEN.29.8",
+         "role": "Antwort"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-JAKOB",
+          "to": "die Hirten",
+          "refs": [
+           "GEN.29.4-GEN.29.7"
+          ]
+         },
+         {
+          "who": "die Hirten",
+          "to": "FIG-JAKOB",
+          "refs": [
+           "GEN.29.4-GEN.29.6",
+           "GEN.29.8"
+          ]
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

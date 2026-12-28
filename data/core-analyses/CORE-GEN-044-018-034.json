@@ -10,7 +10,8 @@
  "gist_de": "Juda sagt zu Josef, der Vater werde sterben, wenn der Junge nicht mit zurückkomme; er bittet, an der Stelle des Jungen, für den er gebürgt hat, als Sklave bleiben zu dürfen.",
  "mode": "speech",
  "voice": {
-  "speaker": "narrator"
+  "speaker": "FIG-JUDA",
+  "addressee": "FIG-JOSEF"
  },
  "structure": {
   "root": "s1",
@@ -56,7 +57,7 @@
     "features": {
      "speakers": [
       {
-       "who": "Juda",
+       "who": "FIG-JUDA",
        "to": "FIG-JOSEF",
        "refs": [
         "GEN.44.18-GEN.44.34"
@@ -274,7 +275,10 @@
  ],
  "persons": [
   "FIG-JOSEF",
-  "FIG-JAKOB"
+  "FIG-JAKOB",
+  "FIG-JUDA",
+  "FIG-PHARAO-JOSEF",
+  "FIG-BENJAMIN"
  ],
  "places": [],
  "basis": [
@@ -284,9 +288,253 @@
    "fingerprint": "60a727628218d930"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-JOSEF",
+     "FIG-JAKOB"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "argument",
+       "subtype": "Bitte um Gehör – Rückblick – Folge – Bürgschaft – Bitte",
+       "range": "GEN.44.18-GEN.44.34",
+       "elements": [
+        {
+         "label": "Juda bittet Josef, reden zu dürfen und nicht zornig zu werden: «Du bist wie der Pharao»",
+         "ref": "GEN.44.18",
+         "role": "Bitte um Gehör"
+        },
+        {
+         "label": "Juda erinnert an die Gespräche mit Josef und mit dem Vater",
+         "ref": "GEN.44.19-GEN.44.29",
+         "role": "Rückblick",
+         "child": "s2"
+        },
+        {
+         "label": "Wenn Juda zum Vater kommt und der Junge ist nicht bei ihnen → dann stirbt der Vater; am Leben des Jungen hängt doch das Leben des Vaters",
+         "ref": "GEN.44.30-GEN.44.31",
+         "role": "Folge"
+        },
+        {
+         "label": "Juda hat beim Vater für den Jungen gebürgt: Bringt er ihn nicht zurück, ist er alle Tage schuldig",
+         "ref": "GEN.44.32",
+         "role": "Bürgschaft"
+        },
+        {
+         "label": "Lass deinen Knecht anstelle des Jungen als Sklaven hierbleiben; der Junge soll mit seinen Brüdern hinaufziehen",
+         "ref": "GEN.44.33",
+         "role": "Bitte"
+        },
+        {
+         "label": "Wie könnte Juda ohne den Jungen hinaufziehen? Sonst müsste er das Leid mit ansehen, das den Vater trifft",
+         "ref": "GEN.44.34",
+         "role": "Grund"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Juda",
+          "to": "FIG-JOSEF",
+          "refs": [
+           "GEN.44.18-GEN.44.34"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Vater",
+          "refs": [
+           "GEN.44.19",
+           "GEN.44.20",
+           "GEN.44.22",
+           "GEN.44.24",
+           "GEN.44.25",
+           "GEN.44.27",
+           "GEN.44.30",
+           "GEN.44.31",
+           "GEN.44.32",
+           "GEN.44.34"
+          ],
+          "role": "vierzehnmal in Judas Rede, von der Frage Josefs bis zum letzten Satz"
+         },
+         {
+          "word": "Junge",
+          "refs": [
+           "GEN.44.22",
+           "GEN.44.30",
+           "GEN.44.31",
+           "GEN.44.32",
+           "GEN.44.33",
+           "GEN.44.34"
+          ],
+          "role": "siebenmal, fast immer im zweiten Teil: von der Folge für den Vater bis zu Judas Bitte"
+         },
+         {
+          "word": "Knecht, Sklave",
+          "refs": [
+           "GEN.44.18",
+           "GEN.44.19",
+           "GEN.44.21",
+           "GEN.44.23",
+           "GEN.44.24",
+           "GEN.44.27",
+           "GEN.44.30",
+           "GEN.44.31",
+           "GEN.44.32",
+           "GEN.44.33"
+          ],
+          "role": "dreizehnmal dasselbe hebräische Wort: für Juda, die Brüder und den Vater; am Schluss heisst es «Sklave», wo Juda sich an Benjamins Stelle anbietet"
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Bitte",
+          "ref": "GEN.44.33",
+          "note": "Was Josef darauf tut, steht erst in [[GEN.45.1]]."
+         },
+         {
+          "kind": "Bedingung",
+          "ref": "GEN.44.30-GEN.44.31",
+          "note": "Juda sagt voraus, was geschieht, wenn der Junge fehlt."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.37.26-GEN.37.27"
+          ],
+          "note": "Juda hat vorgeschlagen, Josef zu verkaufen; hier bietet er sich selbst an Benjamins Stelle an."
+         },
+         {
+          "refs": [
+           "GEN.43.8-GEN.43.9"
+          ],
+          "note": "Judas Bürgschaft beim Vater."
+         }
+        ],
+        "weight": [
+         {
+          "ref": "GEN.44.18-GEN.44.34",
+          "note": "Judas Rede umfasst die Hälfte der Verse des Kapitels."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "dialogue",
+       "subtype": "Gespräche, die Juda wiedergibt",
+       "range": "GEN.44.19-GEN.44.29",
+       "elements": [
+        {
+         "label": "Josef: «Habt ihr einen Vater oder einen Bruder?»",
+         "ref": "GEN.44.19",
+         "role": "Frage Josefs"
+        },
+        {
+         "label": "Brüder: Ein alter Vater und der Jüngste; dessen Bruder ist tot, er allein ist von seiner Mutter übrig geblieben, und sein Vater liebt ihn",
+         "ref": "GEN.44.20",
+         "role": "Antwort der Brüder"
+        },
+        {
+         "label": "Josef: «Bringt ihn zu mir herunter, damit ich mein Auge auf ihn richte!»",
+         "ref": "GEN.44.21",
+         "role": "Forderung Josefs"
+        },
+        {
+         "label": "Brüder: Der Junge kann seinen Vater nicht verlassen; sonst stirbt er",
+         "ref": "GEN.44.22",
+         "role": "Einwand der Brüder"
+        },
+        {
+         "label": "Josef: Ohne euren jüngsten Bruder werdet ihr mein Gesicht nicht mehr sehen",
+         "ref": "GEN.44.23",
+         "role": "Bedingung Josefs"
+        },
+        {
+         "label": "Die Brüder berichten es dem Vater; er sagt: «Geht zurück, kauft uns ein wenig Nahrung!»",
+         "ref": "GEN.44.24-GEN.44.25",
+         "role": "Auftrag des Vaters"
+        },
+        {
+         "label": "Brüder: Nur wenn unser jüngster Bruder bei uns ist, ziehen wir hinunter",
+         "ref": "GEN.44.26",
+         "role": "Bedingung der Brüder"
+        },
+        {
+         "label": "Vater: Meine Frau hat mir zwei Söhne geboren; der eine ist weggegangen, gewiss in Stücke zerrissen",
+         "ref": "GEN.44.27-GEN.44.28",
+         "role": "Klage des Vaters"
+        },
+        {
+         "label": "Vater: Stösst auch diesem ein Unglück zu → dann bringt ihr meine grauen Haare mit Leid ins Totenreich hinunter",
+         "ref": "GEN.44.29",
+         "role": "Sorge des Vaters"
+        }
+       ],
+       "features": {
+        "stance": [
+         {
+          "ref": "GEN.44.19-GEN.44.23",
+          "note": "Juda erzählt die erste Reise verkürzt: Dass Josef die Brüder Kundschafter nannte und Simeon fesseln liess ([[GEN.42.9]]; [[GEN.42.24]]), erwähnt er nicht; dass Josef nach Vater und Bruder gefragt hat, steht in Kapitel 42 nicht ([[GEN.42.13]])."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.37.33"
+          ],
+          "note": "Jakobs Worte beim Anblick des blutigen Gewands."
+         },
+         {
+          "refs": [
+           "GEN.42.38"
+          ],
+          "note": "Fast dieselben Worte Jakobs nach der ersten Reise."
+         },
+         {
+          "refs": [
+           "GEN.43.2-GEN.43.5"
+          ],
+          "note": "Auftrag des Vaters und Antwort Judas vor der zweiten Reise."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "GEN.44.22",
+          "note": "Wer stirbt, der Junge oder der Vater, lässt der Satz offen."
+         },
+         {
+          "ref": "GEN.44.20",
+          "note": "Juda sagt, Josef sei tot; in [[GEN.42.13]] sagten die Brüder: «einer ist nicht mehr da»."
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      }
+     ]
+    },
+    "voice": {
+     "speaker": "narrator"
+    }
+   }
+  }
+ ]
 }

@@ -109,7 +109,7 @@
     "features": {
      "speakers": [
       {
-       "who": "Lea",
+       "who": "FIG-LEA",
        "refs": [
         "GEN.29.32-GEN.29.35"
        ],
@@ -191,9 +191,16 @@
  ],
  "persons": [
   "FIG-GOTT",
-  "FIG-RAHEL"
+  "FIG-RAHEL",
+  "FIG-LEA",
+  "FIG-RUBEN",
+  "FIG-SIMEON-SOHN-JAKOBS",
+  "FIG-LEVI-SOHN-JAKOBS",
+  "FIG-JUDA"
  ],
- "places": [],
+ "places": [
+  "FIG-ORT-HARAN"
+ ],
  "basis": [
   {
    "field": "text_de",
@@ -220,6 +227,155 @@
    "date": "2026-12-28",
    "change_de": "Überarbeitet",
    "previous": {
+    "persons": [
+     "FIG-GOTT",
+     "FIG-RAHEL"
+    ],
+    "places": [],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Lage – vier Söhne – Ende",
+       "range": "GEN.29.31-GEN.29.35",
+       "elements": [
+        {
+         "label": "JHWH sieht, dass Lea ungeliebt ist, und öffnet ihren Mutterschoss ↔ Rahel ist unfruchtbar",
+         "ref": "GEN.29.31",
+         "role": "Lage"
+        },
+        {
+         "label": "Lea gebiert vier Söhne",
+         "ref": "GEN.29.32-GEN.29.35",
+         "role": "Söhne",
+         "child": "s2"
+        },
+        {
+         "label": "Lea hört auf zu gebären",
+         "ref": "GEN.29.35",
+         "role": "Ende"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "lieben",
+          "refs": [
+           "GEN.29.18",
+           "GEN.29.20",
+           "GEN.29.30",
+           "GEN.29.32"
+          ],
+          "role": "viermal: Jakob liebt Rahel; Lea sagt, jetzt werde ihr Mann sie lieben"
+         },
+         {
+          "word": "JHWH bzw. Gott hört",
+          "refs": [
+           "GEN.29.33",
+           "GEN.30.6",
+           "GEN.30.17",
+           "GEN.30.22"
+          ],
+          "role": "Lea und Rahel sagen es bei Simeon und Dan, der Erzähler sagt es von beiden Schwestern"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.30.22"
+          ],
+          "note": "Später öffnet Gott auch den Mutterschoss Rahels."
+         },
+         {
+          "refs": [
+           "GEN.30.9"
+          ],
+          "note": "Dass Lea aufgehört hat zu gebären, ist dort der Anlass, Jakob ihre Magd zu geben."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Sohn – Leas Wort",
+       "range": "GEN.29.32-GEN.29.35",
+       "elements": [
+        {
+         "label": "Ruben: «JHWH hat auf mein Elend gesehen. Ja, jetzt wird mein Mann mich lieben.»",
+         "ref": "GEN.29.32",
+         "role": "Erster Sohn"
+        },
+        {
+         "label": "Simeon: «JHWH hat gehört, dass ich ungeliebt bin, und er hat mir auch diesen gegeben.»",
+         "ref": "GEN.29.33",
+         "role": "Zweiter Sohn"
+        },
+        {
+         "label": "Levi: «Jetzt, diesmal, wird mein Mann sich mir anschliessen, denn ich habe ihm drei Söhne geboren.»",
+         "ref": "GEN.29.34",
+         "role": "Dritter Sohn"
+        },
+        {
+         "label": "Juda: «Diesmal will ich JHWH preisen.»",
+         "ref": "GEN.29.35",
+         "role": "Vierter Sohn"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Lea",
+          "refs": [
+           "GEN.29.32-GEN.29.35"
+          ],
+          "note": "Ein Angeredeter wird nicht genannt."
+         }
+        ],
+        "wordplay": [
+         {
+          "ref": "GEN.29.32",
+          "word": "Ruben",
+          "note": "Lea erklärt den Namen mit dem Verb «sehen»."
+         },
+         {
+          "ref": "GEN.29.33",
+          "word": "Simeon",
+          "note": "Der Name klingt an «hören» an."
+         },
+         {
+          "ref": "GEN.29.34",
+          "word": "Levi",
+          "note": "Der Name klingt an «sich anschliessen» an."
+         },
+         {
+          "ref": "GEN.29.35",
+          "word": "Juda",
+          "note": "Der Name klingt an «preisen» an."
+         }
+        ],
+        "pattern_break": [
+         {
+          "ref": "GEN.29.35",
+          "note": "Beim vierten Sohn spricht Lea nicht mehr von ihrem Mann oder ihrem Elend."
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "GEN.29.34",
+          "note": "Wer Levi den Namen gibt, ist verschieden überliefert; siehe Entscheid beim Vers."
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    },
     "moments": [
      {
       "reference": "GEN.29.31",

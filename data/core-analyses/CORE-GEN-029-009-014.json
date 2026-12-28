@@ -55,7 +55,7 @@
     "features": {
      "speakers": [
       {
-       "who": "Laban",
+       "who": "FIG-LABAN",
        "to": "FIG-JAKOB",
        "refs": [
         "GEN.29.14"
@@ -149,9 +149,13 @@
  ],
  "persons": [
   "FIG-JAKOB",
-  "FIG-RAHEL"
+  "FIG-RAHEL",
+  "FIG-LABAN",
+  "FIG-REBEKKA"
  ],
- "places": [],
+ "places": [
+  "FIG-ORT-HARAN"
+ ],
  "basis": [
   {
    "field": "text_de",
@@ -159,9 +163,10 @@
    "fingerprint": "274155670430dcf8"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
  "review": {
@@ -169,5 +174,120 @@
   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
   "summary_de": "Begegnung, Jakobs Tat und Aufnahme bei Laban mit 29,9–14 verglichen; das Wortspiel in 29,10–11 am hebräischen Text geprüft.",
   "changes_de": []
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-JAKOB",
+     "FIG-RAHEL"
+    ],
+    "places": [],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Begegnung – Tat – Erkennen – Aufnahme",
+       "range": "GEN.29.9-GEN.29.14",
+       "elements": [
+        {
+         "label": "Während Jakob noch redet, kommt Rahel, die Hirtin, mit den Schafen und Ziegen ihres Vaters",
+         "ref": "GEN.29.9",
+         "role": "Begegnung"
+        },
+        {
+         "label": "Jakob sieht Rahel und die Tiere Labans, wälzt den Stein vom Brunnen und tränkt sie",
+         "ref": "GEN.29.10",
+         "role": "Tat"
+        },
+        {
+         "label": "Jakob küsst Rahel und weint laut",
+         "ref": "GEN.29.11",
+         "role": "Kuss"
+        },
+        {
+         "label": "Jakob sagt Rahel, wer er ist; sie läuft und erzählt es ihrem Vater",
+         "ref": "GEN.29.12",
+         "role": "Erkennen"
+        },
+        {
+         "label": "Laban läuft Jakob entgegen, umarmt und küsst ihn und führt ihn in sein Haus; Jakob erzählt ihm alle diese Dinge",
+         "ref": "GEN.29.13",
+         "role": "Aufnahme"
+        },
+        {
+         "label": "Laban: «Ja, du bist mein Knochen und mein Fleisch!»; Jakob bleibt einen ganzen Monat",
+         "ref": "GEN.29.14",
+         "role": "Wort und Bleiben"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Laban",
+          "to": "FIG-JAKOB",
+          "refs": [
+           "GEN.29.14"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Stein",
+          "refs": [
+           "GEN.29.2",
+           "GEN.29.3",
+           "GEN.29.8",
+           "GEN.29.10"
+          ],
+          "role": "fünfmal: der grosse Stein auf der Öffnung des Brunnens, den am Ende Jakob wegwälzt"
+         },
+         {
+          "word": "der Bruder seiner Mutter",
+          "refs": [
+           "GEN.29.10"
+          ],
+          "role": "dreimal in einem Vers: Rahel und die Tiere werden jedes Mal über Laban auf Jakobs Mutter bezogen"
+         }
+        ],
+        "wordplay": [
+         {
+          "ref": "GEN.29.10-GEN.29.11",
+          "word": "tränken, küssen",
+          "note": "«Er tränkte» und «er küsste» werden im Hebräischen mit denselben Buchstaben geschrieben."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "GEN.29.10",
+          "note": "Die Hirten warten, bis alle Herden da sind; Jakob wälzt den Stein sofort weg. Der Text nennt dafür keinen Grund."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.24.28-GEN.24.32"
+          ],
+          "note": "Auch dort läuft eine junge Frau vom Brunnen nach Hause, und Laban läuft dem Mann entgegen und holt ihn ins Haus."
+         },
+         {
+          "refs": [
+           "GEN.2.23"
+          ],
+          "note": "Mit «Knochen» und «Fleisch» drückt schon der Mensch im Garten die engste Verwandtschaft aus."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

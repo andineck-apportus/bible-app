@@ -176,7 +176,7 @@
        ]
       },
       {
-       "who": "Ruben",
+       "who": "FIG-RUBEN",
        "to": "die Brüder",
        "refs": [
         "GEN.37.21-GEN.37.22"
@@ -243,9 +243,14 @@
  ],
  "persons": [
   "FIG-JOSEF",
-  "FIG-JAKOB"
+  "FIG-JAKOB",
+  "FIG-SOEHNE-JAKOBS",
+  "FIG-RUBEN"
  ],
- "places": [],
+ "places": [
+  "FIG-ORT-SICHEM",
+  "FIG-ORT-DOTAN"
+ ],
  "basis": [
   {
    "field": "text_de",
@@ -253,9 +258,217 @@
    "fingerprint": "75b87d700496ff5c"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-JOSEF",
+     "FIG-JAKOB"
+    ],
+    "places": [],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Sendung – Suche – Plan – Zisterne",
+       "range": "GEN.37.12-GEN.37.24",
+       "elements": [
+        {
+         "label": "Die Brüder hüten die Herde bei Sichem",
+         "ref": "GEN.37.12",
+         "role": "Ausgangslage"
+        },
+        {
+         "label": "Jakob schickt Josef: Er soll nachsehen, ob es ihnen und der Herde gut geht, und Nachricht bringen",
+         "ref": "GEN.37.13-GEN.37.14",
+         "role": "Sendung"
+        },
+        {
+         "label": "Josef irrt umher; ein Mann hat gehört, dass die Brüder nach Dotan wollten, und dort findet er sie",
+         "ref": "GEN.37.15-GEN.37.17",
+         "role": "Suche"
+        },
+        {
+         "label": "Die Brüder wollen Josef töten, und Ruben stellt sich dagegen",
+         "ref": "GEN.37.18-GEN.37.22",
+         "role": "Plan und Einspruch",
+         "child": "s2"
+        },
+        {
+         "label": "Sie ziehen Josef das lange Gewand mit Ärmeln aus",
+         "ref": "GEN.37.23",
+         "role": "Gewand"
+        },
+        {
+         "label": "Sie werfen ihn in die Zisterne; sie ist leer, es ist kein Wasser darin",
+         "ref": "GEN.37.24",
+         "role": "Zisterne"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-JAKOB",
+          "to": "FIG-JOSEF",
+          "refs": [
+           "GEN.37.13-GEN.37.14"
+          ]
+         },
+         {
+          "who": "ein Mann",
+          "to": "FIG-JOSEF",
+          "refs": [
+           "GEN.37.15",
+           "GEN.37.17"
+          ]
+         },
+         {
+          "who": "FIG-JOSEF",
+          "to": "ein Mann",
+          "refs": [
+           "GEN.37.16"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Zisterne",
+          "refs": [
+           "GEN.37.20",
+           "GEN.37.22",
+           "GEN.37.24",
+           "GEN.37.28",
+           "GEN.37.29"
+          ],
+          "role": "siebenmal: im Plan der Brüder, in Rubens Vorschlag, als Ort Josefs und leer bei Rubens Rückkehr"
+         },
+         {
+          "word": "Gewand",
+          "refs": [
+           "GEN.37.3",
+           "GEN.37.23",
+           "GEN.37.31",
+           "GEN.37.32",
+           "GEN.37.33"
+          ],
+          "role": "achtmal: Zeichen der Liebe des Vaters, dann den Brüdern in der Hand, in Blut getaucht und vom Vater erkannt"
+         },
+         {
+          "word": "Traum, Träumer",
+          "refs": [
+           "GEN.37.5",
+           "GEN.37.6",
+           "GEN.37.8",
+           "GEN.37.9",
+           "GEN.37.10",
+           "GEN.37.19",
+           "GEN.37.20"
+          ],
+          "role": "zuerst Josefs Erzählung, dann im Spott der Brüder, als sie ihn töten wollen"
+         },
+         {
+          "word": "freundlich, gut gehen",
+          "refs": [
+           "GEN.37.4",
+           "GEN.37.14"
+          ],
+          "role": "im Hebräischen dasselbe Wort «schalom»: Die Brüder können nicht freundlich mit Josef reden; er soll nachsehen, ob es ihnen gut geht"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.42.21-GEN.42.22"
+          ],
+          "note": "Später erinnern sich die Brüder, wie Josef sie angefleht hat; hier steht davon nichts."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Die Brüder und Ruben",
+       "range": "GEN.37.18-GEN.37.22",
+       "elements": [
+        {
+         "label": "Die Brüder: Kommt, wir töten ihn und werfen ihn in eine Zisterne ↔ Ruben: «Wir wollen ihm nicht das Leben nehmen!»",
+         "ref": "GEN.37.20",
+         "role": "Leben",
+         "links": [
+          "GEN.37.21"
+         ]
+        },
+        {
+         "label": "Die Brüder: Wir sagen, ein wildes Tier hat ihn gefressen ↔ Ruben: «Vergiesst kein Blut!» Werft ihn in diese Zisterne, aber legt nicht Hand an ihn",
+         "ref": "GEN.37.20",
+         "role": "Vorgehen",
+         "links": [
+          "GEN.37.22"
+         ]
+        },
+        {
+         "label": "Absicht der Brüder: sehen, was aus seinen Träumen wird ↔ Absicht Rubens: ihn retten und zu seinem Vater zurückbringen",
+         "ref": "GEN.37.20",
+         "role": "Absicht",
+         "links": [
+          "GEN.37.22"
+         ]
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "die Brüder",
+          "to": "einander",
+          "refs": [
+           "GEN.37.19-GEN.37.20"
+          ]
+         },
+         {
+          "who": "Ruben",
+          "to": "die Brüder",
+          "refs": [
+           "GEN.37.21-GEN.37.22"
+          ]
+         }
+        ],
+        "stance": [
+         {
+          "ref": "GEN.37.19",
+          "note": "«dieser Träumer» ist Spott der Brüder."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Hand",
+          "refs": [
+           "GEN.37.21",
+           "GEN.37.22",
+           "GEN.37.27"
+          ],
+          "role": "Ruben will Josef aus der Hand der Brüder retten; Ruben und Juda sagen beide, sie sollen nicht Hand an ihn legen"
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
