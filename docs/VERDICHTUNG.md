@@ -81,6 +81,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
 8. **Eine Textfassung je Verdichtung.** Verdichtet wird die Grundlage der Arbeitsübersetzung. Abweichende Fassungen (Ester
    hebräisch ↔ griechisch, Jeremia MT ↔ LXX, Zusätze zu Daniel, Markus-Schluss) werden in Zusammenfassung und Kernanalyse als
    Hinweis genannt, im Bild nicht gezeigt: Varianten gehören ins vertiefte Studium auf Versebene.
+   Für Verse in ⟦ ⟧ gilt: Einzelne Verse innerhalb eines Abschnitts ([[ROM.16.24]], [[JOS.21.36]]–[[JOS.21.37]]) stehen nur in `text_forms` und
+   `omitted_de`; bildet die Stelle einen eigenen Abschnitt ([[MRK.16.9]]–[[MRK.16.20]]), wird sie zusammengefasst und der Hinweis steht dabei.
 9. **Kapitel enthalten die Kernaussage jedes Abschnitts** (Hinweis Andi Neck 2026-10-24). Die Kapitel-Zusammenfassung
    nennt jeden Abschnitt mit seiner Kernaussage (ein Satz oder ein Listenpunkt; gleich gebaute Abschnitte dürfen in einem
    Punkt stehen, wenn jeder darin erkennbar bleibt). Die Struktur des Kapitels hat für jeden Abschnitt ein Glied, und das
@@ -204,7 +206,9 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
 - Ein Auftrag steht nicht als Tatsache und eine Ankündigung bleibt Zukunft, auch in den Beschriftungen des Aufbaus (`structure`, `label`).
 - Bricht ein Satz im Text ab ([[1CO.9.15]]), sagt die Zusammenfassung das und ergänzt ihn nicht. «Nicht …, damit» nur, wo eindeutig ist, dass
   der Zweck zum verneinten Verb gehört; sonst umstellen («Er verzichtet darauf, damit …»).
-- Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung. Grusslisten nennen im Abschnitt alle Namen in Gruppen,
+- Weicht bei Listen die Zahl im Text von den aufgezählten Namen ab ([[JOS.19.6]]), gilt in der Zusammenfassung die Zahl des Textes; der Unterschied steht
+  immer in `numbers`.
+- Einzelne Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung (Regel 8). Grusslisten nennen im Abschnitt alle Namen in Gruppen,
   im Kapitel nur die ersten.
 
 ## Umfang je Ebene
