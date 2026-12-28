@@ -56,7 +56,7 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 - **Mundart festlegen:** «nu» oder «nume» (Matthäus und 1. Mose haben «nu», Lukas «nume»), «ufem» oder «uf em», «Brueder» oder «Brüeder»; danach als Prüfung in `scripts/mundart.py`.
 
 **Römer, 1. und 2. Korinther sind übersetzt (v1.30):** Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
-- **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
+- **Vertiefung** (Hintergrund zu den Abschnitten, Deutungen, Weiterdenken) als eigener Auftrag; Hintergrund zu den Büchern als Ganzes gibt es schon.
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: unter anderem [[ROM.5.12]], [[ROM.8.28]], [[ROM.9.5]], [[ROM.10.4]], [[ROM.11.26]], [[ROM.13.1]], [[ROM.16.1]], [[ROM.16.7]], [[1CO.6.9]], [[1CO.7.21]], [[1CO.7.36-1CO.7.38]], [[1CO.11.3]], [[1CO.11.10]], [[1CO.13.3]], [[1CO.14.34-1CO.14.35]], [[1CO.15.29]], [[2CO.3.14-2CO.3.18]], [[2CO.5.3]], [[2CO.5.19]], [[2CO.5.21]], [[2CO.6.14-2CO.7.1]] und [[2CO.12.7]]. In den Hinweisen zu [[1CO.9.24]], [[1CO.9.25]], [[1CO.10.4]], [[1CO.10.16]], [[1CO.10.25]] und [[1CO.11.20]] stehen Sachangaben, für die noch keine Quelle im Projekt erfasst ist.
 - **Lesarten:** Einige Lesarten einzelner Handschriften fehlen im Apparat des SBLGNT, zum Beispiel in [[1CO.15.51]], [[2CO.3.2]], [[2CO.5.12]] und [[2CO.6.11]]; sie stehen im Hinweis beim Vers. Eine Regel, wo solche Lesarten erfasst werden, fehlt noch.
 - **Menschen und Orte:** In `data/figures/` fehlen unter anderem Phöbe, Priska, Aquila, Junia, Stephanas, Chloe, Krispus, Sosthenes und Rebekka, dazu Korinth, Rom, Ephesus, Makedonien und Achaja.

@@ -10,7 +10,7 @@
 - **Strittige Auslegungen offen benannt,** im Entscheid beim Vers, unter anderem Röm 9,5; 16,7 (Junia), 1 Kor 7,36–38; 11,10; 14,34–35 und 2 Kor 5,21.
 - **Zusammenfassungen darüber geprüft:** «Briefe des Paulus» nennt jetzt Tod und Auferweckung Christi, Gottes Gnade für Juden und Heiden und den Dienst des Paulus; «Neues Testament» nennt neu Jesus als den Christus, seinen Tod und seine Auferstehung, das Reich Gottes und die Zeugen. Die früheren Fassungen bleiben erhalten.
 - **Regeln ergänzt** ([VERDICHTUNG.md](docs/VERDICHTUNG.md)): Fragen, Verknüpfungen, Satzabbrüche, Ironie sowie «ich» und «wir» in Briefen.
-- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Büchern fehlen noch.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund gibt es erst zu den Büchern als Ganzes; Hintergrund zu den Abschnitten, Deutungen und Weiterdenken fehlen noch.
 
 ## v1.29 — 2026-12-28 — 1. und 2. Petrus, Judas und Offenbarung übersetzt
 
