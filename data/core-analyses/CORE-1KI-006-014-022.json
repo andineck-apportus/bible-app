@@ -32,7 +32,7 @@
       "role": "Boden"
      },
      {
-      "label": "Hauptraum vorn: vierzig Ellen lang",
+      "label": "Hauptraum vorn: 40 Ellen lang",
       "ref": "1KI.6.17",
       "role": "vorn"
      },
@@ -89,7 +89,7 @@
     "range": "1KI.6.16-1KI.6.22",
     "elements": [
      {
-      "label": "Ganz hinten im Haus, zwanzig Ellen, zum Allerheiligsten ausgebaut",
+      "label": "Ganz hinten im Haus, 20 Ellen, zum Allerheiligsten ausgebaut",
       "ref": "1KI.6.16",
       "role": "Lage"
      },
@@ -99,7 +99,7 @@
       "role": "Zweck"
      },
      {
-      "label": "Zwanzig Ellen lang, breit und hoch, mit lauterem Gold überzogen",
+      "label": "20 Ellen lang, breit und hoch, mit lauterem Gold überzogen",
       "ref": "1KI.6.20",
       "role": "Gestalt"
      },
@@ -200,7 +200,8 @@
    "Kurzsatz und Momente nennen Salomo als Handelnden; in beiden Sprachen",
    "Zahlen ab dreizehn als Ziffer in Kernaussage und Momenten",
    "Personen: Bundeslade gestrichen (sie wird erst in [[1KI.8.6]] hineingebracht)",
-   "Orte: Jerusalem ergänzt, mit Vermerk, dass der Abschnitt es nicht nennt; erschlossen aus [[1KI.3.1]] und [[1KI.9.15]]"
+   "Orte: Jerusalem ergänzt, mit Vermerk, dass der Abschnitt es nicht nennt; erschlossen aus [[1KI.3.1]] und [[1KI.9.15]]",
+   "Struktur: gezählte Mengen ab dreizehn als Ziffern, wie im ganzen Buch (leitende Sitzung, nur Schreibweise)."
   ]
  },
  "revision_log": [
@@ -208,6 +209,132 @@
    "date": "2026-12-29",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "space",
+       "subtype": "Das Haus von innen",
+       "range": "1KI.6.14-1KI.6.22",
+       "elements": [
+        {
+         "label": "Wände: innen Bretter aus Zedernholz, vom Boden bis an die Wände der Decke",
+         "ref": "1KI.6.15",
+         "role": "Wände"
+        },
+        {
+         "label": "Boden: Bretter aus Zypressenholz",
+         "ref": "1KI.6.15",
+         "role": "Boden"
+        },
+        {
+         "label": "Hauptraum vorn: vierzig Ellen lang",
+         "ref": "1KI.6.17",
+         "role": "vorn"
+        },
+        {
+         "label": "Schnitzwerk im Zedernholz: Kürbisse und offene Blüten; kein Stein ist zu sehen",
+         "ref": "1KI.6.18",
+         "role": "Schmuck"
+        },
+        {
+         "label": "Der hintere Raum, das Allerheiligste",
+         "ref": "1KI.6.16-1KI.6.21",
+         "role": "hinten",
+         "child": "s2"
+        },
+        {
+         "label": "Das ganze Haus ist mit Gold überzogen",
+         "ref": "1KI.6.21-1KI.6.22",
+         "role": "Gold"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "überzog",
+          "refs": [
+           "1KI.6.15",
+           "1KI.6.20",
+           "1KI.6.21",
+           "1KI.6.22"
+          ],
+          "role": "zuerst bei den Brettern aus Holz, danach beim Gold"
+         }
+        ],
+        "numbers": [
+         {
+          "ref": "1KI.6.16-1KI.6.20",
+          "note": "Vierzig Ellen Hauptraum und zwanzig Ellen hinterer Raum ergeben die sechzig Ellen von [[1KI.6.2]]."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "1KI.6.15",
+          "note": "Was mit den «Wänden der Decke» genau gemeint ist, ist unsicher."
+         }
+        ]
+       },
+       "visual": "model",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "space",
+       "subtype": "Der hintere Raum",
+       "range": "1KI.6.16-1KI.6.22",
+       "elements": [
+        {
+         "label": "Ganz hinten im Haus, zwanzig Ellen, zum Allerheiligsten ausgebaut",
+         "ref": "1KI.6.16",
+         "role": "Lage"
+        },
+        {
+         "label": "Eingerichtet, um die Lade des Bundes JHWHs dort hineinzustellen",
+         "ref": "1KI.6.19",
+         "role": "Zweck"
+        },
+        {
+         "label": "Zwanzig Ellen lang, breit und hoch, mit lauterem Gold überzogen",
+         "ref": "1KI.6.20",
+         "role": "Gestalt"
+        },
+        {
+         "label": "Davor Ketten aus Gold",
+         "ref": "1KI.6.21",
+         "role": "Ketten"
+        },
+        {
+         "label": "Davor ein Altar aus Zedernholz, der zum hinteren Raum gehört, ganz mit Gold überzogen",
+         "ref": "1KI.6.20-1KI.6.22",
+         "role": "Altar"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "1KI.6.20",
+          "note": "Der hebräische Satz ist schwierig; der Lesetext verbindet «vor dem hinteren Raum» mit dem Altar (Entscheid beim Vers)."
+         },
+         {
+          "ref": "1KI.6.21",
+          "note": "Wozu die Ketten dienten, sagt der Text nicht."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "1KI.8.6",
+          "kind": "Ausführung",
+          "note": "Dort bringen die Priester die Lade in diesen Raum."
+         }
+        ]
+       },
+       "visual": "model",
+       "basis": "text"
+      }
+     ]
+    },
     "gist_de": "Innen ist das Haus mit Holz ausgekleidet und mit Gold überzogen; ganz hinten richtet Salomo das Allerheiligste für die Lade des Bundes JHWHs ein.",
     "moments": [
      {

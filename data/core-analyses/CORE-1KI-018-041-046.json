@@ -69,14 +69,14 @@
       },
       {
        "who": "FIG-ELIJA",
-       "to": "sein Diener",
+       "to": "FIG-ROLLE-DIENER",
        "refs": [
         "1KI.18.43",
         "1KI.18.44"
        ]
       },
       {
-       "who": "sein Diener",
+       "who": "FIG-ROLLE-DIENER",
        "to": "FIG-ELIJA",
        "refs": [
         "1KI.18.43",
@@ -188,7 +188,8 @@
  ],
  "persons": [
   "FIG-ELIJA",
-  "FIG-GOTT"
+  "FIG-GOTT",
+  "FIG-ROLLE-DIENER"
  ],
  "places": [],
  "basis": [
@@ -198,9 +199,172 @@
    "fingerprint": "04c64da07786a8fd"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-12-28",
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ansage des Regens, siebenmaliges Schauen, Wolke, Regen und Lauf nach Jesreel stimmen mit 18,41–46 überein; dass Elija hier betet, wird nicht behauptet. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Personen und Sprecher: der Diener ergänzt, der hier redet und handelt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-ELIJA",
+     "FIG-GOTT"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Geräusch – Wolke – Regen – Lauf",
+       "range": "1KI.18.41-1KI.18.46",
+       "elements": [
+        {
+         "label": "Elija sagt zu Ahab, er solle hinaufgehen, essen und trinken, denn da ist das Geräusch von rauschendem Regen",
+         "ref": "1KI.18.41",
+         "role": "Ansage"
+        },
+        {
+         "label": "Ahab geht hinauf, um zu essen und zu trinken",
+         "ref": "1KI.18.42",
+         "role": "Ahab"
+        },
+        {
+         "label": "Elija steigt auf den Gipfel des Karmel, beugt sich zur Erde und legt sein Gesicht zwischen seine Knie",
+         "ref": "1KI.18.42",
+         "role": "Elija"
+        },
+        {
+         "label": "Vom leeren Himmel zum starken Regen",
+         "ref": "1KI.18.43-1KI.18.45",
+         "role": "Wende",
+         "child": "s2"
+        },
+        {
+         "label": "Elija lässt Ahab sagen, er solle anspannen und hinunterfahren, damit ihn der Regen nicht aufhält",
+         "ref": "1KI.18.44",
+         "role": "Botschaft"
+        },
+        {
+         "label": "Ahab steigt auf den Wagen und fährt nach Jesreel",
+         "ref": "1KI.18.45",
+         "role": "Fahrt"
+        },
+        {
+         "label": "Die Hand JHWHs kommt über Elija; er gürtet seine Hüften und läuft vor Ahab her bis nach Jesreel",
+         "ref": "1KI.18.46",
+         "role": "Lauf"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-ELIJA",
+          "to": "Ahab",
+          "refs": [
+           "1KI.18.41"
+          ]
+         },
+         {
+          "who": "FIG-ELIJA",
+          "to": "sein Diener",
+          "refs": [
+           "1KI.18.43",
+           "1KI.18.44"
+          ]
+         },
+         {
+          "who": "sein Diener",
+          "to": "FIG-ELIJA",
+          "refs": [
+           "1KI.18.43",
+           "1KI.18.44"
+          ]
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "1KI.18.42",
+          "note": "Dass Elija hier betet, sagt der Text nicht ausdrücklich."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "JAS.5.18",
+          "kind": "Aufnahme",
+          "note": "Der Jakobusbrief sagt, Elija habe wieder gebetet, und der Himmel gab Regen."
+         },
+         {
+          "ref": "1KI.18.1",
+          "kind": "Ankündigung",
+          "note": "Dort sagt JHWH, er wolle Regen geben."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "climax",
+       "subtype": "nichts – Wolke – schwarzer Himmel – Regen",
+       "range": "1KI.18.43-1KI.18.45",
+       "elements": [
+        {
+         "label": "Der Diener schaut in Richtung Meer: «Da ist nichts.»",
+         "ref": "1KI.18.43",
+         "role": "erstes Schauen"
+        },
+        {
+         "label": "Elija: «Geh wieder hin, siebenmal!»",
+         "ref": "1KI.18.43",
+         "role": "Auftrag"
+        },
+        {
+         "label": "Beim siebten Mal steigt eine Wolke aus dem Meer auf, klein wie die Hand eines Menschen",
+         "ref": "1KI.18.44",
+         "role": "siebtes Mal"
+        },
+        {
+         "label": "Der Himmel wird schwarz von Wolken und Wind",
+         "ref": "1KI.18.45",
+         "role": "Himmel"
+        },
+        {
+         "label": "Es kommt ein starker Regen",
+         "ref": "1KI.18.45",
+         "role": "Regen"
+        }
+       ],
+       "features": {
+        "numbers": [
+         {
+          "refs": [
+           "1KI.18.43",
+           "1KI.18.44"
+          ],
+          "note": "siebenmal, beim siebten Mal"
+         }
+        ]
+       },
+       "visual": "stairs",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

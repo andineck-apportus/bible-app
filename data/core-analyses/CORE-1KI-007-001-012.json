@@ -33,7 +33,7 @@
       "child": "s2"
      },
      {
-      "label": "Säulenhalle, fünfzig Ellen lang und dreissig breit, davor eine Vorhalle, Säulen und ein Vordach",
+      "label": "Säulenhalle, 50 Ellen lang und 30 breit, davor eine Vorhalle, Säulen und ein Vordach",
       "ref": "1KI.7.6",
       "role": "Säulenhalle"
      },
@@ -104,7 +104,7 @@
     "range": "1KI.7.2-1KI.7.5",
     "elements": [
      {
-      "label": "Hundert Ellen lang, fünfzig breit, dreissig hoch",
+      "label": "100 Ellen lang, 50 breit, 30 hoch",
       "ref": "1KI.7.2",
       "role": "Masse"
      },
@@ -114,7 +114,7 @@
       "role": "Säulen"
      },
      {
-      "label": "Oben mit Zedernholz gedeckt, über den Seitenräumen auf den Säulen: fünfundvierzig, fünfzehn in jeder Reihe",
+      "label": "Oben mit Zedernholz gedeckt, über den Seitenräumen auf den Säulen: 45, je 15 in jeder Reihe",
       "ref": "1KI.7.3",
       "role": "Decke"
      },
@@ -221,7 +221,8 @@
   "changes_de": [
    "Moment zu 7,9–12: «ringsum liegt der grosse Hof» steht nicht im Text; es sind die Steinreihen, die ringsum laufen (7,12)",
    "Moment zu 7,2–8 als Satz mit dem Handelnden",
-   "Orte: Jerusalem ergänzt, mit Vermerk, dass der Abschnitt es nicht nennt; erschlossen aus [[1KI.3.1]] und [[1KI.9.15]]"
+   "Orte: Jerusalem ergänzt, mit Vermerk, dass der Abschnitt es nicht nennt; erschlossen aus [[1KI.3.1]] und [[1KI.9.15]]",
+   "Struktur: gezählte Mengen ab dreizehn als Ziffern, wie im ganzen Buch (leitende Sitzung, nur Schreibweise)."
   ]
  },
  "revision_log": [
@@ -229,6 +230,156 @@
    "date": "2026-12-29",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "space",
+       "subtype": "Salomos Palast",
+       "range": "1KI.7.1-1KI.7.12",
+       "elements": [
+        {
+         "label": "Dreizehn Jahre baut Salomo an seinem Haus und vollendet es",
+         "ref": "1KI.7.1",
+         "role": "Bauzeit"
+        },
+        {
+         "label": "Haus des Libanonwalds",
+         "ref": "1KI.7.2-1KI.7.5",
+         "role": "erstes Gebäude",
+         "child": "s2"
+        },
+        {
+         "label": "Säulenhalle, fünfzig Ellen lang und dreissig breit, davor eine Vorhalle, Säulen und ein Vordach",
+         "ref": "1KI.7.6",
+         "role": "Säulenhalle"
+        },
+        {
+         "label": "Thronhalle, wo er Recht spricht, die Gerichtshalle, mit Zedernholz getäfelt",
+         "ref": "1KI.7.7",
+         "role": "Thronhalle"
+        },
+        {
+         "label": "Sein Wohnhaus im anderen Hof hinter der Halle, von der gleichen Bauart",
+         "ref": "1KI.7.8",
+         "role": "Wohnhaus"
+        },
+        {
+         "label": "Ein Haus nach der Art dieser Halle für die Tochter des Pharaos, die Salomo zur Frau genommen hat",
+         "ref": "1KI.7.8",
+         "role": "Haus für seine Frau"
+        },
+        {
+         "label": "Steine und Holz",
+         "ref": "1KI.7.9-1KI.7.11",
+         "role": "Bauweise",
+         "child": "s3"
+        },
+        {
+         "label": "Der grosse Hof: ringsum drei Reihen behauener Steine und eine Reihe zugehauener Balken aus Zedernholz, ebenso der innere Vorhof des Hauses JHWHs und die Vorhalle des Hauses",
+         "ref": "1KI.7.12",
+         "role": "Hof"
+        }
+       ],
+       "features": {
+        "numbers": [
+         {
+          "ref": "1KI.7.1",
+          "note": "Dreizehn Jahre; am Haus für JHWH baut Salomo sieben ([[1KI.6.38]]). Der Text stellt die Zahlen nebeneinander, ohne sie zu bewerten."
+         },
+         {
+          "ref": "1KI.7.2-1KI.7.6",
+          "note": "Masse in Ellen, wie im Text; nicht umrechnen."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "1KI.7.7",
+          "note": "«Vom Boden bis zum Boden» meint vielleicht die ganze Wand bis zum Boden des oberen Stockwerks."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "1KI.3.1",
+          "kind": "Rückbezug",
+          "note": "Dort nimmt Salomo die Tochter des Pharaos zur Frau."
+         },
+         {
+          "ref": "1KI.10.17",
+          "kind": "gleiches Gebäude",
+          "note": "Dort bringt Salomo Schilde aus Gold in das Haus des Libanonwalds."
+         }
+        ]
+       },
+       "visual": "model",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "space",
+       "subtype": "Haus des Libanonwalds",
+       "range": "1KI.7.2-1KI.7.5",
+       "elements": [
+        {
+         "label": "Hundert Ellen lang, fünfzig breit, dreissig hoch",
+         "ref": "1KI.7.2",
+         "role": "Masse"
+        },
+        {
+         "label": "Vier Reihen von Säulen aus Zedernholz, darauf zugehauene Balken aus Zedernholz",
+         "ref": "1KI.7.2",
+         "role": "Säulen"
+        },
+        {
+         "label": "Oben mit Zedernholz gedeckt, über den Seitenräumen auf den Säulen: fünfundvierzig, fünfzehn in jeder Reihe",
+         "ref": "1KI.7.3",
+         "role": "Decke"
+        },
+        {
+         "label": "Fenster in drei Reihen, einander gegenüber; Eingänge und Türpfosten viereckig gerahmt",
+         "ref": "1KI.7.4-1KI.7.5",
+         "role": "Fenster und Eingänge"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "1KI.7.3",
+          "note": "Offen ist, ob fünfundvierzig Räume oder Säulen gezählt werden."
+         }
+        ]
+       },
+       "visual": "model",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "space",
+       "subtype": "Bauweise von unten nach oben",
+       "range": "1KI.7.9-1KI.7.11",
+       "elements": [
+        {
+         "label": "Alles aus wertvollen Steinen, nach Mass behauen und mit der Säge zugeschnitten, innen und aussen",
+         "ref": "1KI.7.9",
+         "role": "alles"
+        },
+        {
+         "label": "Fundament: grosse, wertvolle Steine von zehn und von acht Ellen",
+         "ref": "1KI.7.10",
+         "role": "unten"
+        },
+        {
+         "label": "Darüber wertvolle Steine, nach Mass behauen, und Zedernholz",
+         "ref": "1KI.7.11",
+         "role": "darüber"
+        }
+       ],
+       "visual": "model",
+       "basis": "text"
+      }
+     ]
+    },
     "moments": [
      {
       "reference": "1KI.7.1",
