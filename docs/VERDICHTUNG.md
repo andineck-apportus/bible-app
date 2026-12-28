@@ -96,6 +96,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    klar ist, wer handelt: «die die Gemeinde bedrängen», nicht «die sie bedrängen» ([[2TH.1.6]]). Hat ein «sie» im Text keinen Bezug,
    steht «die Leute» ([[2TI.2.14]]), und die Kernanalyse vermerkt die offene Frage; ebenso bleibt ein anderer offener Bezug
    offen («diese alle», [[HEB.11.13]]), genannt wird nur, wer sicher gemeint ist.
+   Stehen zwei Namen ohne erkennbaren Fall im Satz, steht der Handelnde zuerst: «Paulus hat Tychikus geschickt», nicht «Tychikus hat
+   Paulus geschickt» ([[2TI.4.12]]). In der Mundart gilt das auch mit Artikel, weil «de» Wer- und Wen-Fall ist.
 12. **Ein angeführtes Schriftwort behält seinen Sprecher** (2026-12-28, aus der Prüfung des Hebräerbriefs). Führt der Text ein
    Wort aus der Schrift an, sagt die Zusammenfassung, wer es sagt («Zum Sohn sagt Gott: …»), statt es als eigene Aussage oder
    als Tatsache zu erzählen. Was der Verfasser daraus schliesst, steht in einem eigenen Satz.
@@ -107,7 +109,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    leiblichem Bruder. Ebenso wird aus der Anrede «Brüder und Schwestern» nicht «ihre Brüder und Schwestern».
 14. **Ein Zweck bleibt bei seinem Verb** (2026-12-28, aus 1. Thessalonicher). Wird ein Satz gekürzt, bleibt ein «damit»- oder
    «denn»-Satz bei der Aussage, zu der er im Text gehört ([[1TH.5.9-1TH.5.10]]: Christus ist gestorben, damit wir mit ihm leben).
-   Umgekehrt stellt die Kurzfassung keinen Zusammenhang her, den der Text nicht nennt: Stehen Mahnungen nebeneinander, wird die
+   Umgekehrt stellt die Kurzfassung keinen Zusammenhang her, den der Text nicht nennt: Beim Kürzen kommt kein «denn», «weil» oder
+   «darum» dazu, das der Text nicht hat; stehen Mahnungen nebeneinander, wird die
    erste nicht mit einem Doppelpunkt zur Überschrift der übrigen ([[HEB.13.1-HEB.13.6]]).
 
 ## Die Kernanalyse
