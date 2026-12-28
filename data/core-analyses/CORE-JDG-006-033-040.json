@@ -37,7 +37,7 @@
       "role": "Aufgebot"
      },
      {
-      "label": "Gideon bittet Gott um zwei Proben mit geschorener Wolle",
+      "label": "Gideon macht zweimal mit geschorener Wolle eine Probe",
       "ref": "JDG.6.36-JDG.6.40",
       "role": "Proben",
       "child": "s2"
@@ -176,9 +176,151 @@
    "fingerprint": "3ce63cb6998579b2"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Struktur und Sprecher an 6,33–40 geprüft: Aufmarsch, Geist JHWHs, Aufgebot und beide Proben stimmen; die Proben sind nicht vertauscht. Verweise auf [[JDG.3.10]], [[GEN.18.32]] und [[DEU.6.16]] nachgelesen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur: «bittet Gott um zwei Proben» → «macht zweimal eine Probe», weil 6,36–37 eine Bedingung ist und erst 6,39 eine Bitte",
+   "Kurzsatz und Zusammenfassung in Züritüütsch: «gscheet» → «gscheht», Schreibung wie im Bestand"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Aufmarsch – Geist JHWHs – Aufgebot – zwei Proben",
+       "range": "JDG.6.33-JDG.6.40",
+       "elements": [
+        {
+         "label": "Ganz Midian, Amalek und die Leute des Ostens schlagen im Tal Jesreel ihr Lager auf",
+         "ref": "JDG.6.33",
+         "role": "Aufmarsch"
+        },
+        {
+         "label": "Der Geist JHWHs umkleidet Gideon; er bläst ins Horn, und Abiëser folgt ihm",
+         "ref": "JDG.6.34",
+         "role": "Geist JHWHs"
+        },
+        {
+         "label": "Gideon schickt Boten: Manasse folgt ihm, Ascher, Sebulon und Naftali ziehen herauf",
+         "ref": "JDG.6.35",
+         "role": "Aufgebot"
+        },
+        {
+         "label": "Gideon bittet Gott um zwei Proben mit geschorener Wolle",
+         "ref": "JDG.6.36-JDG.6.40",
+         "role": "Proben",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GIDEON",
+          "to": "FIG-GOTT",
+          "ref": "JDG.6.36-JDG.6.37"
+         },
+         {
+          "who": "FIG-GIDEON",
+          "to": "FIG-GOTT",
+          "ref": "JDG.6.39"
+         }
+        ],
+        "modality": [
+         {
+          "ref": "JDG.6.36-JDG.6.37",
+          "kind": "Bedingung"
+         },
+         {
+          "ref": "JDG.6.39",
+          "kind": "Bitte"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "wie du gesagt hast",
+          "refs": [
+           "JDG.6.36",
+           "JDG.6.37"
+          ],
+          "role": "Gideon beruft sich zweimal auf das, was Gott gesagt hat"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "JDG.6.14-JDG.6.16"
+          ],
+          "kind": "Rückbezug",
+          "note": "Dort sagt JHWH, dass Gideon Israel aus der Hand Midians retten wird."
+         },
+         {
+          "refs": [
+           "JDG.3.10"
+          ],
+          "kind": "Parallele",
+          "note": "Auch über Otniël kommt der Geist JHWHs; dort steht ein anderes Verb."
+         },
+         {
+          "refs": [
+           "GEN.18.32"
+          ],
+          "kind": "Parallele",
+          "note": "Dort bittet Abraham Gott mit einem ähnlichen Satz, «nur dieses Mal noch» reden zu dürfen."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Erste Probe ↔ zweite Probe",
+       "range": "JDG.6.36-JDG.6.40",
+       "elements": [
+        {
+         "label": "nur auf der Wolle liegt Tau, der ganze Boden ist trocken; Gideon presst eine Schale voll Wasser aus der Wolle",
+         "ref": "JDG.6.37-JDG.6.38",
+         "role": "Erste Probe"
+        },
+        {
+         "label": "nur die Wolle ist trocken, auf dem ganzen Boden liegt Tau",
+         "ref": "JDG.6.39-JDG.6.40",
+         "role": "Zweite Probe"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "refs": [
+           "DEU.6.16"
+          ],
+          "kind": "Bezug",
+          "note": "Dasselbe hebräische Verb wie in «eine Probe machen» (6,39) steht dort im Verbot, JHWH auf die Probe zu stellen."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
