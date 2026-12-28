@@ -125,7 +125,7 @@ Ordnungszahl `erscht`, `zweit`, `dritt`. Nach Zahl Einzahl bei Massen: `zwei Gla
 - Häufige Verben: `gaa` (gaat, gönd, gange), `staa` (staat, stönd, gstande), `choo` (chunnt, chömed, choo), `haa` (hät,
   händ, ghaa), `sii` (isch, sind, gsii), `tue` (tuet, tüend, taa), `gää` (git, gänd, gää), `näh` (nimmt, nämed, gnoo),
   `laa` (laat, lönd, glaa), `säge` (seit, säged, gseit), `gseh` (gseht, gsehnd, gseh), `wärde` (wird, wärded, worde),
-  `chöne` (cha, chönd), `wele` (wott, wänd), `müese` (mues, müend), `söle` (söll, söled), `dörfe` (darf, dörfed),
+  `chöne` (cha, chönd), `wele` (wott, wänd), `müese` (mues, müend; nicht «müesse»), `söle` (söll, söled), `dörfe` (darf, dörfed),
   `wüsse` (weiss, wüssed, gwüsst).
 - `trete`, `uftrete`, `füretrete`: Grundform und Gegenwart mit `e` (`si treted uuf`, `si lönd Züüge la uftrete`), nur das
   Mittelwort mit `ä` (`er isch ufträtte`). Nach `la` und `z` steht die Grundform.
@@ -205,7 +205,7 @@ Eigenname ist (z. B. Buchtitel); im Bibeltext nicht.
 - **Zusammengezogen auch** `as` (an das) und `is` (in das): `as Land`, `is Huus` (nicht «a s», «i s»).
 - **`will`** gibt es nicht: Verb `wott` (`er wott`), Bindewort `wil` (weil). **`bi`** ohne n (`ich bi`, `wär ich bi`), nur vor `ich` mit (`bin ich`).
 - **Mehrzahl mit ä wie im Hochdeutschen:** `Gäscht`, `Gräber`. `Brüeder` für Ein- und Mehrzahl.
-- Weitere Einzelformen: `Reihe`, `Reihefolg`, `Chönig`, `eher`, `Furcht`, `Makedonie`, `staa`.
+- Weitere Einzelformen: `Reihe`, `Reihefolg`, `Chönig`, `eher`, `Furcht`, `Makedonie`, `staa`, `si ligged`, `si baued`, Mehrzahl `Chönige`.
 
 Diese Formen meldet und ersetzt `scripts/mundart.py`; `scripts/authoring/mundart_angleichen.py` wendet sie auf den ganzen Bestand samt
 Wortzuordnung und Quellen an.
@@ -233,6 +233,15 @@ steht, nicht wie oft. Aus den Texten wird nichts übernommen. Muttersprachlich g
 | dreissig | `driissg` | langes i, wie `drii` |
 | nicht mehr | `nüme` | häufiger als `nümme` |
 | denken, deuten, deutlich | `dänke`, `düüte`, `düütlich` | mit d, so schon neun von zehn Stellen im Bestand |
+| Fest | `s Fäscht`, `Wuchefäscht` | mit ä; `fescht` ist nur das Eigenschaftswort (fest, hart) |
+| fehlen | `es fehlt`, `verfehlt` | mit h wie im Hochdeutschen; `gfalle` und `fallt` gehören zu «fallen» |
+| tragen | `er treit`, `treit` (getragen) | nicht `träit`; ebenso `ertreit` |
+| Schwieger- | `Schwiegervatter`, `Schwiegermueter`, `Schwiegersohn` | mit ie, die Grundwörter wie sonst (`Vatter`, `Mueter`) |
+| mitten, neben, zuerst | `zmitzt`, `näbed`, `zerscht` | eine Form im ganzen Bestand; `zeerscht` steht in der Wikipedia häufiger, die Blogs schreiben `zerscht` |
+| jagen, hüten nach | `nachejage`, `nachegjagt`, `nachhuet` | mit ch wie `nachane` |
+| gehen, 1. Person | `ich gaa`, `gaan ich` | wie `ich staa`; nicht `ich gang` |
+| entgegenkommen | `entgägechoo` | ein Wort, wie `zruggchoo` |
+| Philister | `Philister` | Name ohne sch, anders als `Prieschter` |
 
 **Vokal e oder ä** (aus der Mehrheit im Bestand und den Vergleichstexten): ä in `bräche`, `tränne`, `känne`, `rächne`, `sträng`, `eländ`, `volländet`, `befläckt`, `Schwärt`, `Talänt`;
 e in `werfe`, `Schmerz`, `schnell`, `Quelle`, `Felse`, `sterbe`, `Befehl`, `Fundament`.

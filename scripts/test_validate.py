@@ -323,7 +323,8 @@ def bad_strittig(root):
 def bad_versbestand(root):
     """Kennzeichnung ⟦ ⟧ und Bestand der Verse gegen die Regel (docs/VERSBESTAND.md)."""
     for rel, verse in (("MRK-016-001-020-DE", {"MRK.16.9": lambda t: t.replace("⟦", "")}), ("MAT-012-001-050-GSW-ZH", {"MAT.12.47": lambda t: f"⟦{t}⟧"}),
-                       ("MRK-007-001-037-DE", {"MRK.7.16": lambda t: "Wenn jemand Ohren hat, um zu hören, der höre!"})):
+                       ("MRK-007-001-037-DE", {"MRK.7.16": lambda t: "Wenn jemand Ohren hat, um zu hören, der höre!"}),
+                       ("RUT-004-001-022-DE", {"RUT.4.12": lambda t: f"⟦{t}⟧"})):
         p = root / f"data/translations/TRANS-{rel}-WORKING.json"
         d = json.loads(p.read_text())
         for ref, f in verse.items():
@@ -378,6 +379,7 @@ case("Rede nicht geschlossen", bad_rede, "RUT.4.3: « steht auf Ebene 2, dort ge
 case("Redeeinleitung ohne Zeichen", bad_rede, "RUT.4.5: nach «Da sagte Boas:» beginnt eine Rede ohne Anführungszeichen (DE)")
 case("Kennzeichnung geht nicht auf", bad_versbestand, "MRK.16.20: ⟦ ⟧ gehen nicht auf")
 case("Kennzeichnung ohne Grund", bad_versbestand, "MAT.12.47: steht in ⟦ ⟧, fehlt aber nicht in beiden ältesten Handschriften")
+case("Kennzeichnung im Alten Testament ohne Grund", bad_versbestand, "RUT.4.12: steht in ⟦ ⟧, fehlt aber nach dem UBS-Bericht nicht in fast allen hebräischen Handschriften")
 case("Vers im Lesetext, den nur spätere Handschriften haben", bad_versbestand, "MRK.7.16: steht im Lesetext, gehört aber nur zum Vers")
 case("Strittige Stellen ohne Quelle", bad_strittig, "version.sources ohne SRC-UBS-HOTTP")
 case("Prozessfassung unbekannt", bad_weiterdenken, "process 'PROC-WEITERDENKEN@9.9' unbekannt")

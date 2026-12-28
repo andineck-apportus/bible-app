@@ -33,4 +33,4 @@ Beginnt oder endet eine solche Stelle mitten in einem Nachbarvers ([[MAT.16.2]]b
 
 Die griechischen Wörter eines aufgenommenen Verses liegen in einer eigenen Wortliste, getrennt vom SBLGNT: `python3 scripts/aufgenommen.py <BUCH>` legt sie nach STEPBible TAGNT an und vergleicht sie Wort für Wort mit der Ausgabe von Westcott und Hort.
 
-Zwei Grenzen: Bei keinem abweichenden Vers ist eine der beiden Handschriften verloren. Käme das nach neuen Daten vor, bricht das Werkzeug ab, denn die Regel sagt dazu nichts. Im Alten Testament gibt es keine solche Rechnung; dort entscheidet die Beurteilung des UBS-Berichts beim Übersetzen (`disputed`, [DATENMODELL.md](DATENMODELL.md)).
+Zwei Grenzen: Bei keinem abweichenden Vers ist eine der beiden Handschriften verloren. Käme das nach neuen Daten vor, bricht das Werkzeug ab, denn die Regel sagt dazu nichts. Im Alten Testament gibt es keine solche Rechnung; dort entscheidet die Beurteilung des UBS-Berichts beim Übersetzen (`disputed`, [DATENMODELL.md](DATENMODELL.md)). Die beurteilten Verse stehen in `AT` in `scripts/versbestand.py`; daran prüft der Validator die Kennzeichnung ⟦ ⟧ auch im Alten Testament.

@@ -45,6 +45,7 @@ import pathlib
 import re
 import subprocess
 import sys
+import unicodedata
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from _lib import D, ROOT, alignment_entries, load_summary_overrides, load_tokens, localize, parse, write  # noqa: E402
@@ -120,7 +121,7 @@ def urtext(code, kap):
 def verse_zuordnen(code, kap, lang, d, fehler):
     B, (tid, toks, frei) = buch(code), urtext(code, kap)
     texte, zuordnung = {}, []
-    auf = {r for r, f in (versbestand.bestand(code) if not B["at"] else {}).items() if f == "aufgenommen"}
+    auf = {r for r, f in versbestand.bestand(code).items() if f == "aufgenommen"}
     soll = {r.split(".")[2] for r in toks} | {r.split(".")[2] for r in auf if r.split(".")[1] == str(kap)}
     for v in sorted(soll ^ set(d["verse"]), key=int):
         fehler.append(f"{code}.{kap}.{v}: {'Vers fehlt' if v in soll else 'Vers steht nicht im Grundtext (docs/VERSBESTAND.md)'}")
@@ -355,14 +356,14 @@ def schreibe(code, kap, B, G, k, je):
 
 def begriffe(code, G):
     """Für jeden Begriff aus buch.json: Stellen, deren Wiedergabe den festgelegten Wortlaut nicht enthält (von Hand beurteilen)."""
-    B = buch(code)
+    B, nfc = buch(code), lambda w: unicodedata.normalize("NFC", w or "")   # Punkte und Vokalzeichen stehen je nach Quelle in anderer Reihenfolge
     for g in G.get("begriffe", []):
         for lang, (_, kurz) in LANG.items():
             soll, ab, n = [x.strip().lower() for x in g[lang].split("/")], collections.defaultdict(list), 0
             for p in sorted((D / "alignments").glob(f"ALIGN-{code}-*-{kurz}-001.json")):
                 A = grammatik(code, int(p.name.split("-")[2]))
                 for z in lies(p)["alignments"]:
-                    if any(A.get(t, {}).get("lemma") == g["wort"] for t in z["source_tokens"]):
+                    if any(nfc(A.get(t, {}).get("lemma")) == nfc(g["wort"]) for t in z["source_tokens"]):
                         n += 1
                         if not any(x[:max(4, len(x) - 2)] in (z["target"] or "").lower() for x in soll):
                             ab[z["target"] or "(nicht wiedergegeben)"].append(z["reference"].split(".", 1)[1])
@@ -401,8 +402,7 @@ def main(args):
             je[lang] = verse_zuordnen(code, kap, lang, d, fehler)
             je["entscheide"][lang] = entscheide(code, kap, lang, d, je[lang][1], fehler)
             je["lesarten"][lang] = andere_lesarten(code, kap, lang, d, je[lang][1], fehler)
-            if not B["at"]:
-                fehler += [f"{x} ({lang})" for x in versbestand.pruefe(code, je[lang][1])]
+            fehler += [f"{x} ({lang})" for x in versbestand.pruefe(code, je[lang][1])]
         if "gsw" in daten:
             mundart(code, kap, k, daten["gsw"], je["gsw"][1], fehler)
         fertig.append((kap, k, je))

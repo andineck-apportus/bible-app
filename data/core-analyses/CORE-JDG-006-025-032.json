@@ -1,0 +1,238 @@
+{
+ "id": "CORE-JDG-006-025-032",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JDG.6.25-JDG.6.32",
+ "target": "TU-JDG-006-025-032",
+ "core_de": "JHWH trägt Gideon auf, den Altar des Baal niederzureissen, der Gideons Vater gehört, die Aschere umzuhauen und für JHWH einen Altar zu bauen. Gideon tut es in der Nacht, weil er sich fürchtet. Die Männer der Stadt verlangen Gideons Tod; sein Vater Joasch sagt, dass der Baal für sich selbst streiten soll, wenn er ein Gott ist, und man nennt Gideon Jerubbaal.",
+ "gist_de": "Gideon reisst im Auftrag JHWHs in der Nacht den Altar des Baal nieder. Die Männer der Stadt verlangen seinen Tod. Gideons Vater Joasch sagt, dass der Baal für sich selbst streiten soll, wenn er ein Gott ist, und man nennt Gideon Jerubbaal.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftrag – Tat – Entdeckung – Streit – Name",
+    "range": "JDG.6.25-JDG.6.32",
+    "elements": [
+     {
+      "label": "JHWH: Gideon soll den Altar des Baal niederreissen, der seinem Vater gehört, und die Aschere umhauen",
+      "ref": "JDG.6.25",
+      "role": "Auftrag: niederreissen"
+     },
+     {
+      "label": "JHWH: Gideon soll oben auf der Festung für JHWH einen Altar bauen und den zweiten Stier mit dem Holz der Aschere als Brandopfer darbringen",
+      "ref": "JDG.6.26",
+      "role": "Auftrag: bauen"
+     },
+     {
+      "label": "Gideon tut es mit zehn Dienern, in der Nacht, weil er sich vor dem Haus seines Vaters und vor den Männern der Stadt fürchtet",
+      "ref": "JDG.6.27",
+      "role": "Ausführung"
+     },
+     {
+      "label": "Die Männer der Stadt sehen es am Morgen, forschen nach und nennen Gideon",
+      "ref": "JDG.6.28-JDG.6.29",
+      "role": "Entdeckung"
+     },
+     {
+      "label": "Die Männer der Stadt und Joasch",
+      "ref": "JDG.6.30-JDG.6.31",
+      "role": "Streit",
+      "child": "s2"
+     },
+     {
+      "label": "Man nennt Gideon Jerubbaal: «Der Baal soll gegen ihn streiten!»",
+      "ref": "JDG.6.32",
+      "role": "Name"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-GIDEON",
+       "ref": "JDG.6.25-JDG.6.26"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "JDG.6.25-JDG.6.26",
+       "kind": "Auftrag"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "niedergerissen",
+       "refs": [
+        "JDG.6.28",
+        "JDG.6.30",
+        "JDG.6.31",
+        "JDG.6.32"
+       ],
+       "role": "steht bei der Entdeckung und in jeder Begründung danach; im Auftrag (6,25) steht im Hebräischen ein anderes Verb"
+      },
+      {
+       "word": "streiten",
+       "refs": [
+        "JDG.6.31",
+        "JDG.6.32"
+       ],
+       "role": "führt von Joaschs Antwort zum Namen Jerubbaal"
+      }
+     ],
+     "wordplay": [
+      {
+       "ref": "JDG.6.32",
+       "note": "«Jerubbaal» klingt im Hebräischen wie «Der Baal soll streiten»."
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "JDG.6.25",
+       "note": "Ob ein Stier oder zwei gemeint sind, ist nicht klar (Entscheid beim Vers)."
+      },
+      {
+       "ref": "JDG.6.32",
+       "note": "Wer Gideon den Namen gibt, sagt der Text nicht (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "JDG.2.2"
+       ],
+       "kind": "Bezug",
+       "note": "Dort hält der Engel JHWHs den Israeliten vor, dass sie die Altäre der Bewohner des Landes niederreissen sollten und nicht gehört haben."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Forderung – Antwort",
+    "range": "JDG.6.30-JDG.6.31",
+    "elements": [
+     {
+      "label": "Joasch soll seinen Sohn herausbringen; Gideon muss sterben, denn er hat den Altar des Baal niedergerissen und die Aschere umgehauen",
+      "ref": "JDG.6.30",
+      "role": "Männer der Stadt: Forderung"
+     },
+     {
+      "label": "«Wollt ihr für den Baal streiten? Oder wollt ihr ihn retten?»",
+      "ref": "JDG.6.31",
+      "role": "Joasch: Frage"
+     },
+     {
+      "label": "Wer für den Baal streitet, soll noch vor dem Morgen getötet werden",
+      "ref": "JDG.6.31",
+      "role": "Joasch: Drohung"
+     },
+     {
+      "label": "Wenn der Baal ein Gott ist, soll er für sich selbst streiten",
+      "ref": "JDG.6.31",
+      "role": "Joasch: Schluss"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die Männer der Stadt",
+       "to": "Joasch",
+       "ref": "JDG.6.30"
+      },
+      {
+       "who": "Joasch",
+       "to": "alle, die vor ihm stehen",
+       "ref": "JDG.6.31"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "JDG.6.30",
+       "kind": "Forderung"
+      },
+      {
+       "ref": "JDG.6.31",
+       "kind": "Frage, Drohung und Bedingung"
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "JDG.6.31",
+       "note": "«Wer für ihn streitet» verstehen andere umgekehrt als «wer gegen ihn streitet» (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JDG.6.25-JDG.6.27",
+   "text_de": "JHWH trägt Gideon auf, den Altar des Baal niederzureissen, die Aschere umzuhauen und für JHWH einen Altar zu bauen; Gideon tut es in der Nacht, weil er sich fürchtet.",
+   "reason_de": "Auftrag und Ausführung (Kriterien 1 und 3).",
+   "keywords": [
+    "reiss den Altar des Baal nieder",
+    "tat er es in der Nacht"
+   ]
+  },
+  {
+   "reference": "JDG.6.30-JDG.6.32",
+   "text_de": "Die Männer der Stadt verlangen Gideons Tod; Joasch sagt, dass der Baal für sich selbst streiten soll, wenn er ein Gott ist, und man nennt Gideon Jerubbaal.",
+   "reason_de": "Höhepunkt in wörtlicher Rede und Ausgang (Kriterien 1, 2 und 3).",
+   "keywords": [
+    "Er muss sterben",
+    "für sich selbst streiten",
+    "Jerubbaal"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-GIDEON",
+  "FIG-GOTT",
+  "FIG-JOASCH-VATER-GIDEONS",
+  "FIG-MAENNER-OFRA",
+  "FIG-BAAL",
+  "FIG-ASCHERA"
+ ],
+ "places": [
+  "FIG-ORT-OFRA"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JDG.6.25-JDG.6.32",
+   "fingerprint": "f25b53963dacbcfc"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Struktur und Sprecher an 6,25–32 geprüft. Die Bedingung «wenn er ein Gott ist» (6,31) steht in Kernaussage, Kurzsatz und Zusammenfassung. Leitwörter am hebräischen Wort geprüft: «niederreissen» ist in 6,28.30.31.32 dasselbe Verb, in 6,25 ein anderes; so steht es in der Struktur. Verweis auf [[JDG.2.2]] nachgelesen. Ofra ist in diesen Versen nicht genannt; es ist nach 6,11 und 8,27 Gideons Stadt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung in beiden Sprachen: Joasch redet zu allen, die vor ihm stehen (6,31), nicht nur zu den Männern der Stadt",
+   "Zusammenfassung in beiden Sprachen: Frist «noch vor dem Morgen» ergänzt (6,31)",
+   "Zusammenfassung in beiden Sprachen: Die Begründung für den Namen steht als Rede der Leute, nicht als Satz des Erzählers (6,32)"
+  ]
+ }
+}

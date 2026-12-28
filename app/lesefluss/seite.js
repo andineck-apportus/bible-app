@@ -115,6 +115,7 @@ function nachgeladen(n){   // ein Paket ist da (oder nicht zu haben): zeichnen, 
 const versDazu=()=>{const n=UN(cur.b,cur.c);if(!PACK[n])load(n).catch(()=>{});};
 // ⟦ ⟧ in den Daten umschliessen, was in den ältesten Handschriften fehlt (docs/VERSBESTAND.md). Gezeigt wird es mit Strich und Beschriftung; ZU: Vers → Stelle, an der es beginnt,
 // ZA: Verse, mit denen eine solche Stelle anfängt (nur dort steht die Beschriftung; Mt 16,3 führt weiter, was in 16,2 beginnt).
+// Im Alten Testament sind es Verse, die nach dem UBS-Bericht in fast allen hebräischen Handschriften fehlen (Jos 21,36–37): eigene Beschriftung (.at).
 // Ein öffnendes « direkt davor rückt mit hinein, damit es nicht allein am Zeilenende steht.
 const ZU={},ZA=new Set();
 function zusaetze(b){const T=(PACK[SL+b]||{}).text;if(!T||ZU[b])return;ZU[b]=1;let an=false;for(const k in T){const t=T[k],i=t.indexOf('⟦');if(an)ZU[k]=0;if(i>=0){ZU[k]=i-(t[i-1]==='«');if(!i)ZA.add(k);an=true;}if(t.includes('⟧'))an=false;if(/[⟦⟧]/.test(t))T[k]=t.replace(/[⟦⟧]/g,'');}}
@@ -301,7 +302,9 @@ const wegHtml=(ref,t)=>{const [id,v]=ref.replace('PROC-','').split('@');return `
 function verstehenHtml(s,k){   // Worum es geht, Übersetzung, Deutungen, wie andere die Stelle gelesen haben, Fragen
   const B=KON(s),mine=x=>[s.id,s.unit].includes(x.subject)||(x.subjects||[]).includes(s.id),core=coreOf(s);
   const qs=(B.reflections||[]).filter(mine),ints=(B.interpretations||[]).filter(mine),rc=(B.receptions||[]).filter(mine);
-  const dec=k?(B.decisions||{})[`${s.book}.${k.c}.${k.v}`]||[]:[];
+  const D=B.decisions||{},ref=k&&`${s.book}.${k.c}.${k.v}`,dec=k?[...(D[ref]||[])]:[];
+  // Fehlt eine Stelle über mehrere Verse (Jos 21,36–37), steht die Begründung beim ersten; die folgenden zeigen sie auch.
+  if(k&&BOOK[s.book].i<39&&ref in ZU&&!ZA.has(ref)){let v=k.v;while(v>1&&!ZA.has(`${s.book}.${k.c}.${v}`))v--;dec.push(...(D[`${s.book}.${k.c}.${v}`]||[]));}
   return `<div class="st">${det('Worum es geht',paras(core&&core.core||zusf(s)),true)}`+
     det('Zur Übersetzung',dec.map(d=>`<p><b>${esc(d.target)}</b>${d.other_options&&d.other_options.length?` · auch möglich: ${esc(d.other_options.join(', '))}`:''}<br>${rich(d.note||'')}</p>`).join(''),dec.length<3)+
     det('Wie man es verstehen kann',ints.map(x=>`<p>${rich(x.claim)}</p>${x.caveat?`<p class="leise">${rich(x.caveat)}</p>`:''}`).join(''),!k)+
@@ -356,7 +359,7 @@ let FLOW='';
 function drawFlow(r){
   const B=BOOK[r.b];let h='',ch=0,zu=false;
   for(const s of secsOf(r.b)){const vs=versesOf(s);let open=false;
-    const zuBei=k=>ZU[`${r.b}.${k.c}.${k.v}`]===0,abs=k=>{const z=zuBei(k);h+=`${open?'</p>':''}<p${z?` class="zus${ZA.has(`${r.b}.${k.c}.${k.v}`)?' erst':''}"`:''}>`;zu=z;open=true;};
+    const zuBei=k=>ZU[`${r.b}.${k.c}.${k.v}`]===0,abs=k=>{const z=zuBei(k);h+=`${open?'</p>':''}<p${z?` class="zus${ZA.has(`${r.b}.${k.c}.${k.v}`)?' erst':''}${BOOK[r.b].i<39?' at':''}"`:''}>`;zu=z;open=true;};
     const kap=c=>{h+=`${open?'</p>':''}${ch?'</section>':''}<section class="kap" data-c="${c}"><h2 class="kn"${B.n===1?' hidden':''}><b>${c}</b><span>${esc(chTitle(r.b,c))}</span></h2>`;ch=c;open=false;};
     if(vs[0].c!==ch)kap(vs[0].c);h+=`<h3><button data-auf="${esc(s.id)}" title="Aufbau und Kontext zeigen">${esc(plain(s.title))}</button></h3>`;
     for(const k of vs){if(k.c!==ch)kap(k.c);if(!open||zuBei(k)!==zu)abs(k);h+=verseHtml(r.b,k.c,k.v);}h+='</p>';}
@@ -442,7 +445,7 @@ function drawVers(){
   h+=markJoin(S);
   if(ZU[ref])h+='</span>';
   h+=(MV[ref]||[]).filter(([k])=>k.n).map(([k])=>`<button class="nz h${k.f===''?8:k.f}" data-notiz="${k.id}" aria-label="Notiz öffnen">${IC.notiz}</button>`).join('');
-  $('#main').innerHTML=`<div class="tief"><p class="eb"><a href="${url.les(b,s.c0,s.v0)}">${esc(plain(s.title))}</a></p><h1>${esc(BOOK[b].de)} ${c},${v}</h1>${t?`<p class="vers v" data-r="${ref}"><span class="t">${h}</span></p>${ref in ZU?`<p class="leise zuh">${ZU[ref]?'Der abgesetzte Teil':'Dieser Vers'} fehlt in den ältesten erhaltenen Handschriften. ${ZU[ref]?'':fehltIn(ref)} <button class="txl" data-tab="urtext">Alle Handschriften</button></p>`:''}${(UR(b,c).auf||[]).includes(ref)?`<p class="leise zuh">Dieser Vers steht nicht in der griechischen Ausgabe, aus der hier übersetzt wird (SBLGNT), aber in den ältesten erhaltenen Handschriften. ${fehltIn(ref)} <button class="txl" data-tab="urtext">Alle Handschriften</button></p>`:''}<p class="akt" style="margin-top:14px"><button class="kn2" data-do="versmarke">${IC.notiz}Markieren</button></p>${eigenHtml(b)}<p class="leise zit">Zitieren als <span>${esc(zitat(b,c,v))}</span> <button class="txl" data-do="zitat">Vers kopieren</button></p>`:da?fehltHtml(ref):''}`+(da?'':FEHL[UN(b,c)]?fehlHtml('Urtext und Lesarten','teilf'):ladeBuch('Urtext und Lesarten'))+
+  $('#main').innerHTML=`<div class="tief"><p class="eb"><a href="${url.les(b,s.c0,s.v0)}">${esc(plain(s.title))}</a></p><h1>${esc(BOOK[b].de)} ${c},${v}</h1>${t?`<p class="vers v" data-r="${ref}"><span class="t">${h}</span></p>${ref in ZU?BOOK[b].i<39?`<p class="leise zuh">Dieser Vers fehlt in fast allen hebräischen Handschriften der masoretischen Überlieferung. <button class="txl" data-tab="verstehen">Warum er hier steht</button></p>`:`<p class="leise zuh">${ZU[ref]?'Der abgesetzte Teil':'Dieser Vers'} fehlt in den ältesten erhaltenen Handschriften. ${ZU[ref]?'':fehltIn(ref)} <button class="txl" data-tab="urtext">Alle Handschriften</button></p>`:''}${(UR(b,c).auf||[]).includes(ref)?`<p class="leise zuh">Dieser Vers steht nicht in der griechischen Ausgabe, aus der hier übersetzt wird (SBLGNT), aber in den ältesten erhaltenen Handschriften. ${fehltIn(ref)} <button class="txl" data-tab="urtext">Alle Handschriften</button></p>`:''}<p class="akt" style="margin-top:14px"><button class="kn2" data-do="versmarke">${IC.notiz}Markieren</button></p>${eigenHtml(b)}<p class="leise zit">Zitieren als <span>${esc(zitat(b,c,v))}</span> <button class="txl" data-do="zitat">Vers kopieren</button></p>`:da?fehltHtml(ref):''}`+(da?'':FEHL[UN(b,c)]?fehlHtml('Urtext und Lesarten','teilf'):ladeBuch('Urtext und Lesarten'))+
     (al.length?`<section class="block" id="lesarten"><h2>${big.length?'Hier gehen die Ausgaben auseinander':'Verschiedene Lesarten'}</h2>${big.map(lesartHtml).join('')}${small.length?`<details><summary>${small.length===1?'Ein kleiner Unterschied':small.length+' kleine Unterschiede'}</summary>${small.map(lesartHtml).join('')}</details>`:''}</section>`:'')+
     (cmp.length?`<section class="block"><h2>Zum Vergleich</h2><div class="ub">${cmp.map(x=>`<p>${esc(x.text)}<small>${esc(x.title)}</small></p>`).join('')}</div></section>`:'')+footNav(...neighbours(cur))+'</div>';
 }
@@ -588,7 +591,7 @@ function drawAa(){const s=(k,l,u='')=>`<label><span>${l}${u?`<small>${u}</small>
     auf('ur','Urtext anhören',canSay?z('Aussprache',ein('aus',[['modern','Heutig'],['schul','Schule']]),SET.aus==='schul'?'Umschrift mit deutscher Stimme':'Griechische und hebräische Stimme')+(SET.aus==='schul'?'':wahl('el','Griechische Stimme')+wahl('he','Hebräische Stimme'))+z('Tempo',ein('utempo',[[.65,'Langsam'],[.8,'Normal']])):'<p class="leise">Dieser Browser kann nicht vorlesen.</p>')+
     auf('offline','Offline lesen',offlineHtml())+
     z('Dein Einstieg',`<a class="kn2" href="#/wege/start">${WEG().p?'Ändern':'Finden'}</a>`,'Was dir die Startseite vorschlägt')+
-    auf('zei','Zeichen im Text','<p class="zei"><span><b>«Er sagt: ‹Komm!›»</b> Einfache Zeichen ‹ › stehen für ein Zitat in der Rede eines anderen, „ “ für ein Zitat darin. Eine lange Rede hat nur am Anfang und am Ende Zeichen, auch über Kapitel hinweg.</span><span><b>Strich am Rand</b> Fehlt in den ältesten Handschriften.</span><span><b>[–]</b> Dieser Vers fehlt in der Grundausgabe. Antippen zeigt, wer ihn hat.</span></p>')+
+    auf('zei','Zeichen im Text','<p class="zei"><span><b>«Er sagt: ‹Komm!›»</b> Einfache Zeichen ‹ › stehen für ein Zitat in der Rede eines anderen, „ “ für ein Zitat darin. Eine lange Rede hat nur am Anfang und am Ende Zeichen, auch über Kapitel hinweg.</span><span><b>Strich am Rand</b> Fehlt in den ältesten Handschriften, im Alten Testament in fast allen hebräischen.</span><span><b>[–]</b> Dieser Vers fehlt in der Grundausgabe. Antippen zeigt, wer ihn hat.</span></p>')+
     `<div class="akt" style="margin-top:14px"><a class="kn2" href="#/arbeit">So arbeiten wir</a><a class="kn2" href="#/arbeit/quellen">Quellen und Rechte</a><button class="kn2 tk" data-do="tasten">Tastenkürzel</button></div>`;stifteZeig();if(EINST.has('offline'))offZeig();}
 
 // ------------------------------------------------------------------ So arbeiten wir: Vorgehen, versionierte Prozesse, Quellen (Paket w/arbeit aus data/processes/ und dem Quellenkatalog)

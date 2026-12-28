@@ -94,10 +94,14 @@ _ZIEL_R4 = {"zügnis": "züügnis", "zügnisse": "züügnisse", "ellei": "elei",
 _ERGAENZT["2 (2026-12-28)"] = "böim abzele uusrächne zuekumft"   # aus der Prüfung von 3. Mose
 # Abgleich über alle Bücher nach der ersten Übersetzungsrunde: Formen, die das Regelwerk schon entscheidet
 _ERGAENZT["2 (2026-12-28, Abgleich)"] = ("brueder berg berge greber prophetegreber gescht reie reiefolg chünig ehner forcht schwer "
-                                         "mazedonie stah will")
+                                         "mazedonie stah will müesse naagjagt naajage "
+                                         "näbe beziet erliichterig erliichterige zmitts naahuet philischter zeerscht versteckted iren fählt fähled verfählt wuchefescht")
 _ZIEL_ABGLEICH = {"brueder": "brüeder", "berg": "bärg", "berge": "bärge", "greber": "gräber", "prophetegreber": "prophetegräber",
                   "gescht": "gäscht", "reie": "reihe", "reiefolg": "reihefolg", "chünig": "chönig", "ehner": "eher",
-                  "forcht": "furcht", "schwer": "schwär", "mazedonie": "makedonie", "stah": "staa", "will": "wott / wil"}
+                  "forcht": "furcht", "schwer": "schwär", "mazedonie": "makedonie", "stah": "staa", "will": "wott / wil", "müesse": "müese",
+                  "naagjagt": "nachegjagt", "naajage": "nachejage",
+                  "näbe": "näbed", "beziet": "bezieht", "erliichterig": "erliechterig", "erliichterige": "erliechterige", "zmitts": "zmitzt", "naahuet": "nachhuet", "philischter": "philister", "zeerscht": "zerscht", "versteckted": "verstecked", "iren": "ire",
+                  "fählt": "fehlt", "fähled": "fehled", "verfählt": "verfehlt", "wuchefescht": "wuchefäscht"}
 # Vergleich mit echten Züritüütsch-Texten (2026-12-28, docs/ZUERITUEUETSCH.md «Festlegungen aus dem Vergleich»): eine Form je Wort.
 # Ganze Wortfamilien stehen in STAEMME.
 _ZIEL_VERGLEICH = {
@@ -112,7 +116,7 @@ _ZIEL_VERGLEICH = {
     "hüttigi": "hütigi", "chömmende": "chömende", "chönted": "chönnted", "vorus": "voruus", "voruusgange": "vorusgange", "daastaa": "dastaa",
     "zruggää": "zrugggää", "allei": "elei", "denn": "dänn", "friede": "fride", "emene": "eme", "irer": "irere", "ärn": "ernte",
     "hüchelei": "hüüchelei", "glichnis": "gliichnis", "opfergaab": "opfergab", "muess": "mues", "chönne": "chöne", "usggange": "usgange",
-    "schwigervatter": "schwiegervatter", "änet": "ännet", "toterich": "toteriich", "füfzä": "füfzäh", "verfälig": "verfehlig",
+    "schwigervatter": "schwiegervatter", "schwiegervater": "schwiegervatter", "schwiegermuetter": "schwiegermueter", "änet": "ännet", "toterich": "toteriich", "füfzä": "füfzäh", "verfälig": "verfehlig",
     "passamaal": "passamahl", "menschesohn": "mänschesohn", "chum": "chume", "gschieht": "gschiet", "gstärkt": "gstärcht",
     "dört": "deet", "dörthi": "deethii", "dörthii": "deethii", "moorn": "morn",
     "dethii": "deethii", "dethi": "deethii", "dethär": "deethär", "tänke": "dänke", "tänk": "dänk", "tänkt": "dänkt", "tänked": "dänked", "tänksch": "dänksch",
@@ -128,7 +132,7 @@ _ZIEL = {
     "ärnte": "ernte", "gärn": "gern", "stärbe": "sterbe", "ewägg": "wäg", "weg": "wäg", "könig": "chönig",
     "könige": "chönige", "knecht": "chnächt", "knächt": "chnächt", "zwee": "zwei", "zwo": "zwei", "füüf": "föif",
     "ali": "alli", "mane": "manne", "irne": "ire", "öisne": "öise", "welle": "wele", "sölle": "söle",
-    "werum": "wieso", "sig": "seig", "sigi": "seig", "seg": "seig", "seigid": "seiged", "heig": "heb", "heg": "heb",
+    "liged": "ligged", "boued": "baued", "werum": "wieso", "sig": "seig", "sigi": "seig", "seg": "seig", "seigid": "seiged", "heig": "heb", "heg": "heb",
     "häig": "heb", "heiged": "hebed", "heigid": "hebed", "wärdi": "wärd", "wärdid": "wärded",
     "wüssid": "wüssed", "übercho": "überchoo", "niemert": "niemer", "chünige": "chönige", "jumpfere": "jungfraue",
     "gsehne": "gseh", "frögt": "fröget", "himel": "himmel", "schriftgleerte": "schriftglehrte",
@@ -205,11 +209,14 @@ STAEMME = [
     (r"([Ss])chwüür", r"\1chwür", "Gschwür, Schwür"),
     (r"([Rr])u(?:hig|eig)", r"\1uehig", "ruehig, beruehige"),
     (r"([Tt])rett(?=ig|ne\b)", r"\1rätt", "überträttig"),
+    (r"([Tt])räit\b", r"\1reit", "treit, überträit → übertreit"),
+    (r"\b([Ss])chwiger(?=sohn|söhn|tocht|töcht|mueter|muetter|vat|elt)", r"\1chwieger", "Schwieger-"),
     (r"(\b|Öl|öl|Tempel|Wii)([Bb])erg(?=predig|land|e?\b)", r"\1\2ärg", "Bärg, Ölbärg"),
 ]
 ABGLEICH = [
     *((re.compile(rx), neu, "Vergleich 2026-12-28", hinweis) for rx, neu, hinweis in STAEMME),
     (re.compile(r"\b([Bb])i(?= ich\b)"), r"\1in", "Vergleich 2026-12-28", "bin ich (sonst bi)"),
+    (re.compile(r"\b([Ss]o) spricht(?= (?:JHWH|de)\b)"), r"\1 seit", "Leitbegriffe", "So seit JHWH (Botenformel)"),
     (re.compile(r"\b([Bb])in\b(?! ich\b)"), r"\1i", "Vergleich 2026-12-28", "bi (nur vor ich: bin ich)"),
     (re.compile(r"\b([Cc]h)a(?= ich\b)"), r"\1an", "Vergleich 2026-12-28", "chan ich"),
     (re.compile(r"\b(?<![Ii]m )([Nn])u\b"), r"\1ur", "Vergleich 2026-12-28", "nur («im Nu» bleibt)"),
@@ -218,6 +225,13 @@ ABGLEICH = [
     (re.compile(r"\b([Vv]o|[Zz]u|[Aa]|[Ii]) eme\b"), lambda m: {"vo": "vomene", "zu": "zumene", "a": "amene", "i": "imene"}[m.group(1).lower()] if m.group(1).islower()
         else {"vo": "Vomene", "zu": "Zumene", "a": "Amene", "i": "Imene"}[m.group(1).lower()], "2 Artikel", "vomene, zumene, amene, imene"),
     (re.compile(r"\bnere\b"), "ere", "2 Artikel", "vo ere, i ere, zu ere"),
+    (re.compile(r"\b([Ii])n (?=\[\[)"), r"\1 ", "2 Artikel", "i [[Stelle]]"),
+    (re.compile(r"\b([Ww])äg em\b"), r"\1äge em", "3 Wortschatz", "wäge em"),
+    (re.compile(r"\b([Ss]) (hebräisch|griechisch|aramäisch)e (?=[A-ZÄÖÜ])"), r"\1 \2 ", "2 Adjektiv", "s hebräisch Wort"),
+    (re.compile(r"\b([Ee])ntgäge choo\b"), r"\1ntgägechoo", "2 Richtungswörter", "entgägechoo"),
+    (re.compile(r"\b([Ss]|[Aa]m|[Ii]m|[Zz]um|[Bb]im|[Vv]om|[Ee]s|[Dd]äm|[Dd]as) Fescht\b"), r"\1 Fäscht", "3 Wortschatz", "s Fäscht (Fest), fescht (fest)"),
+    (re.compile(r"\b([Gg])ang ich\b"), r"\1aan ich", "2 Verb", "gaan ich"),
+    (re.compile(r"\b([Ii])ch gang\b"), r"\1ch gaa", "2 Verb", "ich gaa"),
     (re.compile(r"\b([Ii])n ere (?=(?:[a-zäöü]+ )?[A-ZÄÖÜ])"), r"\1 ere ", "2 Artikel", "i ere"),
     (re.compile(r"\b([Aa]) s(?= [A-Za-zÄÖÜäöü«‹])"), r"\1s", "2 Artikel", "as (an das), is (in das)"),
     (re.compile(r"\b([Ii]) s(?= [A-ZÄÖÜ])"), r"\1s", "2 Artikel", "as (an das), is (in das)"),
