@@ -1,0 +1,155 @@
+{
+ "id": "CORE-DEU-002-016-023",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "DEU.2.16-DEU.2.23",
+ "target": "TU-DEU-002-016-023",
+ "core_de": "Als alle Kriegsleute gestorben waren, sagte JHWH zu Mose, Israel ziehe nun durch Moab und solle die Ammoniter nicht bedrängen, denn ihr Land hat er den Nachkommen Lots als Besitz gegeben.",
+ "gist_de": "Als alle Kriegsleute gestorben waren, sagte JHWH zu Mose, er solle die Ammoniter nicht bedrängen, denn ihr Land hat er den Nachkommen Lots als Besitz gegeben.",
+ "mode": "speech",
+ "voice": {
+  "speaker": "FIG-MOSE",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Zeitpunkt – Ansage – Verbot – Einschub",
+    "range": "DEU.2.16-DEU.2.23",
+    "elements": [
+     {
+      "label": "Alle Kriegsleute sind aus dem Volk weggestorben; da redet JHWH zu Mose",
+      "ref": "DEU.2.16-DEU.2.17",
+      "role": "Zeitpunkt"
+     },
+     {
+      "label": "Mose zieht heute durch das Gebiet Moabs, durch Ar, und nähert sich den Ammonitern",
+      "ref": "DEU.2.18-DEU.2.19",
+      "role": "Ansage"
+     },
+     {
+      "label": "die Ammoniter nicht bedrängen, sich nicht auf Streit einlassen → ihr Land hat JHWH den Nachkommen Lots als Besitz gegeben",
+      "ref": "DEU.2.19",
+      "role": "Verbot"
+     },
+     {
+      "label": "wer früher in diesen Ländern wohnte",
+      "ref": "DEU.2.20-DEU.2.23",
+      "role": "Einschub",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "DEU.2.18-DEU.2.19"
+       ]
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "DEU.2.20-DEU.2.23",
+       "note": "Angaben über frühere Völker unterbrechen die Rede JHWHs, wie in 2,10–12. Ob Mose oder der Erzähler sie einfügt, bleibt offen."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "frühere Bewohner → wer nach ihnen kam",
+    "range": "DEU.2.20-DEU.2.23",
+    "elements": [
+     {
+      "label": "von den Ammonitern Samsummiter genannt, hochgewachsen wie die Anakiter: JHWH vernichtete sie, und die Ammoniter wohnten an ihrer Stelle",
+      "ref": "DEU.2.20-DEU.2.21",
+      "role": "Refaiter im Land der Ammoniter"
+     },
+     {
+      "label": "JHWH vernichtete sie, und die Nachkommen Esaus wohnen dort bis zum heutigen Tag",
+      "ref": "DEU.2.22",
+      "role": "Die Horiter in Seir"
+     },
+     {
+      "label": "Kaftoriter vernichteten sie und wohnten an ihrer Stelle",
+      "ref": "DEU.2.23",
+      "role": "Die Awiter in Dörfern bis nach Gaza"
+     }
+    ],
+    "features": {
+     "pattern_break": [
+      {
+       "ref": "DEU.2.23",
+       "note": "Bei den Refaitern und den Horitern sagt der Text, dass JHWH sie vernichtete, bei den Awitern nennt er nur die Kaftoriter."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "DEU.2.16-DEU.2.18",
+   "text_de": "Als alle Kriegsleute weggestorben waren, sagte JHWH zu Mose, er ziehe heute durch das Gebiet Moabs.",
+   "reason_de": "Zeitpunkt des neuen Befehls (Kriterium 3).",
+   "keywords": [
+    "alle Kriegsleute",
+    "durch das Gebiet Moabs"
+   ]
+  },
+  {
+   "reference": "DEU.2.19",
+   "text_de": "Er sollte die Ammoniter nicht bedrängen, denn ihr Land hat JHWH den Nachkommen Lots als Besitz gegeben.",
+   "reason_de": "Drittes Verbot, wieder mit dem Grund (Kriterien 1 und 2).",
+   "keywords": [
+    "Bedränge sie nicht",
+    "den Nachkommen Lots habe ich es als Besitz gegeben"
+   ]
+  },
+  {
+   "reference": "DEU.2.20-DEU.2.23",
+   "text_de": "Auch in diesem Land wohnten früher Refaiter; JHWH vernichtete sie vor den Ammonitern, wie er für die Nachkommen Esaus die Horiter vernichtete.",
+   "reason_de": "Der Einschub sagt, dass JHWH auch anderen Völkern ihr Land verschafft hat (Kriterium 2).",
+   "keywords": [
+    "Refaiter wohnten früher darin",
+    "JHWH vernichtete sie vor den Ammonitern",
+    "wohnten an ihrer Stelle"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der Vergleich der Samsummiter mit den Anakitern (2,21) – in der Struktur genannt"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-MOAB"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "DEU.2.16-DEU.2.23",
+   "fingerprint": "7e94e14bc0deada3"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

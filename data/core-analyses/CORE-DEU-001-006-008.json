@@ -1,0 +1,158 @@
+{
+ "id": "CORE-DEU-001-006-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "DEU.1.6-DEU.1.8",
+ "target": "TU-DEU-001-006-008",
+ "core_de": "Mose erinnert Israel an die Rede JHWHs am Horeb: Sie sollten aufbrechen und das Land in Besitz nehmen, das er vor sie hingelegt und ihren Vätern Abraham, Isaak und Jakob geschworen hat.",
+ "gist_de": "Mose erinnert Israel an den Auftrag am Horeb: Sie sollten aufbrechen und das Land in Besitz nehmen, von dem JHWH Abraham, Isaak und Jakob geschworen hat, es ihnen und ihren Nachkommen zu geben.",
+ "mode": "speech",
+ "voice": {
+  "speaker": "FIG-MOSE",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "Rede JHWHs: Feststellung – Auftrag – Ziel – Gabe – Schwur",
+    "range": "DEU.1.6-DEU.1.8",
+    "elements": [
+     {
+      "label": "Lange genug an diesem Berg geblieben",
+      "ref": "DEU.1.6",
+      "role": "Feststellung"
+     },
+     {
+      "label": "sich umwenden und aufbrechen",
+      "ref": "DEU.1.7",
+      "role": "Auftrag"
+     },
+     {
+      "label": "das Gebirge der Amoriter und alle seine Nachbarn",
+      "ref": "DEU.1.7",
+      "role": "Ziel",
+      "child": "s2"
+     },
+     {
+      "label": "JHWH hat das Land vor sie hingelegt; sie sollen hineinkommen und es in Besitz nehmen",
+      "ref": "DEU.1.8",
+      "role": "Gabe"
+     },
+     {
+      "label": "Abraham, Isaak und Jakob und ihren Nachkommen das Land zu geben",
+      "ref": "DEU.1.8",
+      "role": "Schwur"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "DEU.1.6-DEU.1.8"
+       ],
+       "note": "Mose führt die Rede JHWHs an; in 1,8 redet JHWH von sich selbst in der dritten Person."
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Auftrag",
+       "ref": "DEU.1.7-DEU.1.8",
+       "note": "Aufbrechen und in Besitz nehmen ist hier befohlen, nicht erzählt."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.15.18"
+       ],
+       "kind": "Bezug",
+       "note": "Bis zum Strom Euphrat reicht das Land auch in [[GEN.15.18]]."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "territory",
+    "subtype": "wohin Israel ziehen soll",
+    "range": "DEU.1.7",
+    "elements": [
+     {
+      "label": "Gebirge der Amoriter",
+      "ref": "DEU.1.7",
+      "role": "Hauptziel"
+     },
+     {
+      "label": "Araba, Gebirge, Schefela, Negev und Küste des Meeres",
+      "ref": "DEU.1.7",
+      "role": "Nachbarn"
+     },
+     {
+      "label": "Land der Kanaaniter und Libanon",
+      "ref": "DEU.1.7",
+      "role": "Weiter"
+     },
+     {
+      "label": "bis zum grossen Strom, dem Euphrat",
+      "ref": "DEU.1.7",
+      "role": "Grenze"
+     }
+    ],
+    "visual": "map",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "DEU.1.6-DEU.1.7",
+   "text_de": "JHWH sagte am Horeb, die Israeliten seien lange genug an diesem Berg geblieben; sie sollten aufbrechen und zum Gebirge der Amoriter und zu seinen Nachbarn ziehen, bis zum Euphrat.",
+   "reason_de": "Auftrag, der den ganzen Weg auslöst (Kriterien 1 und 3).",
+   "keywords": [
+    "lange genug an diesem Berg geblieben",
+    "brecht auf"
+   ]
+  },
+  {
+   "reference": "DEU.1.8",
+   "text_de": "Er hat das Land vor sie hingelegt; sie sollten es in Besitz nehmen, wie er es den Vätern geschworen hat.",
+   "reason_de": "Gabe und Schwur tragen den Auftrag (Kriterien 1 und 2).",
+   "keywords": [
+    "ich habe das Land vor euch hingelegt",
+    "nehmt das Land in Besitz"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die einzelnen Landstriche Araba, Schefela, Negev und Küste (1,7) – in der Struktur aufgezählt"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-BERG"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "DEU.1.6-DEU.1.8",
+   "fingerprint": "0bd9fd416d88689c"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
