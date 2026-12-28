@@ -13,6 +13,7 @@
 - **Zusammenfassungen:** fünf neue Regeln in [docs/VERDICHTUNG.md](docs/VERDICHTUNG.md), unter anderem: eine Bedingung auch im Kurzsatz nennen, Gefühle und Gründe nur aus dem Text.
 - **Züritüütsch** über alle Bücher an das Regelwerk angeglichen, zum Beispiel «müese», «nachejage», «treit», «Fäscht», «zmitzt»; `scripts/mundart.py` prüft die Formen.
 - **Warnung beim Beiziehen der Septuaginta:** Bei drei Versen steht in der digitalen Ausgabe von Swete der Apparat im Lauftext ([[JDG.18.8]], [[1SA.11.11]], [[2KI.23.31]]); `scripts/zeugen.py` weist darauf hin.
+- **Kernanalysen bestätigt:** 70 Kernanalysen galten seit v1.42 als veraltet. Der Vergleich mit dem Wortlaut zur Zeit ihrer Prüfung zeigt, dass sich nur Anführungszeichen geändert haben; die Meldungen sind damit erledigt.
 - **Aufträge:** Die zwei Bücher der Chronik warten, bis Samuel und Könige auf `main` sind, damit Gleiches gleich übersetzt wird.
 - Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Büchern fehlen noch.
 
