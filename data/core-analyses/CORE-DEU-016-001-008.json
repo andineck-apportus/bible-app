@@ -147,7 +147,7 @@
    {
     "id": "s3",
     "pattern": "contrast",
-    "subtype": "nicht in irgendeinem Tor ↔ am erwählten Ort",
+    "subtype": "nicht in irgendeinem Tor ↔ an dem Ort, den JHWH erwählen wird",
     "range": "DEU.16.5-DEU.16.7",
     "elements": [
      {
@@ -156,7 +156,7 @@
       "role": "Nicht"
      },
      {
-      "label": "an dem Ort, den JHWH erwählen wird: am Abend bei Sonnenuntergang schlachten, kochen und essen; am Morgen darfst du zu deinen Zelten gehen",
+      "label": "an dem Ort, den JHWH erwählen wird: am Abend bei Sonnenuntergang schlachten, zu der Zeit, als du aus Ägypten ausgezogen bist, kochen und essen; am Morgen darfst du zu deinen Zelten gehen",
       "ref": "DEU.16.6-DEU.16.7",
       "role": "Sondern"
      }
@@ -207,7 +207,8 @@
   "FIG-GRUPPE-ISRAEL"
  ],
  "places": [
-  "FIG-ORT-AEGYPTEN"
+  "FIG-ORT-AEGYPTEN",
+  "FIG-ORT-ERWAEHLT"
  ],
  "basis": [
   {
@@ -216,9 +217,183 @@
    "fingerprint": "2af469e0923a27ae"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Zeit, Grund, Brot, Ort und siebter Tag stimmen; offene Fragen zu 16,2 und 16,6 sind vermerkt. Hochdeutsch und Züritüütsch sprachlich gelesen. Danach nur die Wendung «am erwählten Ort» in «an dem Ort, den JHWH erwählen wird» geändert, wie in den Kapiteln 17 und 18; am Text nachgeprüft.",
+  "changes_de": [
+   "Zusammenfassung in beiden Sprachen: Das Denken an den Auszug steht als Zweck («damit», 16,3), wie im überarbeiteten Lesetext; das Arbeitsverbot (16,8) gilt Israel",
+   "Struktur und Zusammenfassung in beiden Sprachen: Zeitangabe «zu der Zeit, als du aus Ägypten ausgezogen bist» (16,6) ergänzt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "places": [
+     "FIG-ORT-AEGYPTEN"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "series",
+       "subtype": "Zeit und Grund – Opfer – Brot – Ort – siebter Tag",
+       "range": "DEU.16.1-DEU.16.8",
+       "elements": [
+        {
+         "label": "im Monat Abib; denn da hat JHWH Israel bei Nacht aus Ägypten herausgeführt",
+         "ref": "DEU.16.1",
+         "role": "Wann und warum"
+        },
+        {
+         "label": "das Passa schlachten, Kleinvieh und Rinder, an dem Ort, den JHWH erwählen wird",
+         "ref": "DEU.16.2",
+         "role": "Was"
+        },
+        {
+         "label": "nichts Gesäuertes",
+         "ref": "DEU.16.3-DEU.16.4",
+         "role": "Das Brot",
+         "child": "s2"
+        },
+        {
+         "label": "nicht irgendwo",
+         "ref": "DEU.16.5-DEU.16.7",
+         "role": "Der Ort",
+         "child": "s3"
+        },
+        {
+         "label": "Festversammlung für JHWH, keine Arbeit",
+         "ref": "DEU.16.8",
+         "role": "Der siebte Tag"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "DEU.16.1-DEU.16.8"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Gebot",
+          "ref": "DEU.16.1-DEU.16.3"
+         },
+         {
+          "kind": "Zweck",
+          "ref": "DEU.16.3"
+         },
+         {
+          "kind": "Verbot",
+          "ref": "DEU.16.4-DEU.16.5"
+         },
+         {
+          "kind": "Gebot",
+          "ref": "DEU.16.6-DEU.16.7"
+         },
+         {
+          "kind": "Verbot",
+          "ref": "DEU.16.8"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "ausgezogen",
+          "refs": [
+           "DEU.16.3",
+           "DEU.16.6"
+          ],
+          "role": "steht beim Brot und bei der Zeit des Schlachtens"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "DEU.16.2",
+          "note": "Warum hier auch Rinder stehen, sagt der Text nicht."
+         },
+         {
+          "ref": "DEU.16.6",
+          "note": "Ob die Tageszeit oder der Tag im Jahr gemeint ist, bleibt offen."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "EXO.12.1-EXO.12.20"
+          ],
+          "note": "Das erste Passa. Nach [[EXO.12.9]] soll das Fleisch am Feuer gebraten und nicht in Wasser gekocht sein."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "sieben Tage ohne Sauerteig",
+       "range": "DEU.16.3-DEU.16.4",
+       "elements": [
+        {
+         "label": "sieben Tage ungesäuerte Brote, Brot des Elends, denn in Eile bist du ausgezogen",
+         "ref": "DEU.16.3",
+         "role": "Brot"
+        },
+        {
+         "label": "damit du dein ganzes Leben lang an den Tag des Auszugs denkst",
+         "ref": "DEU.16.3",
+         "role": "Zweck"
+        },
+        {
+         "label": "sieben Tage lang im ganzen Gebiet keiner zu sehen",
+         "ref": "DEU.16.4",
+         "role": "Sauerteig"
+        },
+        {
+         "label": "nichts bis zum Morgen liegen lassen",
+         "ref": "DEU.16.4",
+         "role": "Fleisch"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "contrast",
+       "subtype": "nicht in irgendeinem Tor ↔ am erwählten Ort",
+       "range": "DEU.16.5-DEU.16.7",
+       "elements": [
+        {
+         "label": "in irgendeinem deiner Tore",
+         "ref": "DEU.16.5",
+         "role": "Nicht"
+        },
+        {
+         "label": "an dem Ort, den JHWH erwählen wird: am Abend bei Sonnenuntergang schlachten, kochen und essen; am Morgen darfst du zu deinen Zelten gehen",
+         "ref": "DEU.16.6-DEU.16.7",
+         "role": "Sondern"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

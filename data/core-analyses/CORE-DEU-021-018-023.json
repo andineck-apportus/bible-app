@@ -1,0 +1,332 @@
+{
+ "id": "CORE-DEU-021-018-023",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "DEU.21.18-DEU.21.23",
+ "target": "TU-DEU-021-018-023",
+ "core_de": "Hört ein widerspenstiger Sohn trotz Strafe nicht auf Vater und Mutter, sollen sie ihn zu den Ältesten bringen, und alle Männer der Stadt sollen ihn steinigen. Die Leiche eines Hingerichteten, der an ein Holz gehängt wurde, soll am selben Tag begraben werden; Israel soll den Erdboden nicht unrein machen.",
+ "gist_de": "Ein widerspenstiger Sohn, der auch nach Strafe nicht auf Vater und Mutter hört, soll auf ihre Anklage hin gesteinigt werden. Wer nach der Hinrichtung an ein Holz gehängt wurde, soll am selben Tag begraben werden.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-MOSE",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "zwei Fälle",
+    "range": "DEU.21.18-DEU.21.23",
+    "elements": [
+     {
+      "label": "von der Strafe der Eltern bis zur Steinigung",
+      "ref": "DEU.21.18-DEU.21.21",
+      "role": "Der widerspenstige Sohn",
+      "child": "s2"
+     },
+     {
+      "label": "begraben am selben Tag",
+      "ref": "DEU.21.22-DEU.21.23",
+      "role": "Der Gehängte",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "DEU.21.18-DEU.21.23"
+       ]
+      },
+      {
+       "who": "Vater und Mutter",
+       "to": "Die Ältesten der Stadt",
+       "refs": [
+        "DEU.21.20"
+       ],
+       "note": "Mose gibt vor, was sie sagen sollen."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "sequence",
+    "subtype": "Fall – Eltern – Anklage – Strafe – Schluss",
+    "range": "DEU.21.18-DEU.21.21",
+    "elements": [
+     {
+      "label": "Der Sohn hört nicht auf Vater und Mutter, auch nicht, wenn sie ihn bestrafen",
+      "ref": "DEU.21.18",
+      "role": "Fall"
+     },
+     {
+      "label": "Beide sollen ihn ergreifen und zu den Ältesten ans Tor führen",
+      "ref": "DEU.21.19",
+      "role": "Eltern"
+     },
+     {
+      "label": "störrisch und widerspenstig, ein Schlemmer und ein Trinker",
+      "ref": "DEU.21.20",
+      "role": "Anklage"
+     },
+     {
+      "label": "Alle Männer der Stadt sollen ihn mit Steinen steinigen, sodass er stirbt",
+      "ref": "DEU.21.21",
+      "role": "Strafe"
+     },
+     {
+      "label": "So soll Israel das Böse entfernen; ganz Israel soll davon hören und sich fürchten",
+      "ref": "DEU.21.21",
+      "role": "Schluss"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "cause",
+    "subtype": "Fall → Weisung → Grund",
+    "range": "DEU.21.22-DEU.21.23",
+    "elements": [
+     {
+      "label": "Jemand wird wegen einer Schuld, auf der der Tod steht, getötet und an ein Holz gehängt",
+      "ref": "DEU.21.22",
+      "role": "Fall"
+     },
+     {
+      "label": "die Leiche nicht über Nacht am Holz lassen, sondern am selben Tag begraben",
+      "ref": "DEU.21.23",
+      "role": "Weisung"
+     },
+     {
+      "label": "Ein Gehängter ist von Gott verflucht, und Israel soll den Erdboden nicht unrein machen",
+      "ref": "DEU.21.23",
+      "role": "Denn"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "DEU.21.23",
+       "note": "«Fluch Gottes» kann den Fluch meinen, der von Gott kommt, oder eine Schmähung Gottes (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GAL.3.13"
+       ],
+       "kind": "Zitat",
+       "note": "Paulus nimmt den Satz nach dem griechischen Wortlaut auf."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "DEU.21.18-DEU.21.21",
+   "text_de": "Einen Sohn, der trotz Strafe nicht auf Vater und Mutter hört, sollen die Eltern zu den Ältesten ans Tor führen; die Männer der Stadt sollen ihn steinigen, und ganz Israel soll davon hören und sich fürchten.",
+   "reason_de": "Erster Fall mit Verfahren und Wirkung (Kriterien 1 bis 3).",
+   "keywords": [
+    "störrischen und widerspenstigen Sohn",
+    "zu den Ältesten seiner Stadt",
+    "mit Steinen steinigen"
+   ]
+  },
+  {
+   "reference": "DEU.21.22-DEU.21.23",
+   "text_de": "Die Leiche eines Hingerichteten soll nicht über Nacht am Holz bleiben, sondern am selben Tag begraben werden; denn ein Gehängter ist von Gott verflucht.",
+   "reason_de": "Zweiter Fall mit Begründung (Kriterien 1, 3 und 4).",
+   "keywords": [
+    "nicht über Nacht am Holz bleiben",
+    "am selben Tag begraben",
+    "ein Gehängter ist von Gott verflucht"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GRUPPE-AELTESTE"
+ ],
+ "places": [
+  "FIG-ORT-STADTTOR"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "DEU.21.18-DEU.21.23",
+   "fingerprint": "0f8f81985f4148e5"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Beide Fälle mit Verfahren, Strafe und Grund stimmen mit dem Text überein; der Hinweis zu 21,23 entspricht dem Entscheid beim Vers. Verweis auf [[GAL.3.13]] am Text geprüft. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur, 21,21: «Ziel» → «Schluss»; Abfolge nennt die Anklage statt der Ältesten, wie die Glieder darunter"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-MOSE",
+     "FIG-GOTT",
+     "FIG-GRUPPE-ISRAEL",
+     "FIG-AELTESTE-ISRAELS"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "series",
+       "subtype": "zwei Fälle",
+       "range": "DEU.21.18-DEU.21.23",
+       "elements": [
+        {
+         "label": "von der Strafe der Eltern bis zur Steinigung",
+         "ref": "DEU.21.18-DEU.21.21",
+         "role": "Der widerspenstige Sohn",
+         "child": "s2"
+        },
+        {
+         "label": "begraben am selben Tag",
+         "ref": "DEU.21.22-DEU.21.23",
+         "role": "Der Gehängte",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "DEU.21.18-DEU.21.23"
+          ]
+         },
+         {
+          "who": "Vater und Mutter",
+          "to": "Die Ältesten der Stadt",
+          "refs": [
+           "DEU.21.20"
+          ],
+          "note": "Mose gibt vor, was sie sagen sollen."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "sequence",
+       "subtype": "Fall – Eltern – Älteste – Strafe – Ziel",
+       "range": "DEU.21.18-DEU.21.21",
+       "elements": [
+        {
+         "label": "Der Sohn hört nicht auf Vater und Mutter, auch nicht, wenn sie ihn bestrafen",
+         "ref": "DEU.21.18",
+         "role": "Fall"
+        },
+        {
+         "label": "Beide sollen ihn ergreifen und zu den Ältesten ans Tor führen",
+         "ref": "DEU.21.19",
+         "role": "Eltern"
+        },
+        {
+         "label": "störrisch und widerspenstig, ein Schlemmer und ein Trinker",
+         "ref": "DEU.21.20",
+         "role": "Anklage"
+        },
+        {
+         "label": "Alle Männer der Stadt sollen ihn mit Steinen steinigen, sodass er stirbt",
+         "ref": "DEU.21.21",
+         "role": "Strafe"
+        },
+        {
+         "label": "das Böse entfernen; ganz Israel soll davon hören und sich fürchten",
+         "ref": "DEU.21.21",
+         "role": "Ziel"
+        }
+       ],
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "cause",
+       "subtype": "Fall → Weisung → Grund",
+       "range": "DEU.21.22-DEU.21.23",
+       "elements": [
+        {
+         "label": "Jemand wird wegen einer Schuld, auf der der Tod steht, getötet und an ein Holz gehängt",
+         "ref": "DEU.21.22",
+         "role": "Fall"
+        },
+        {
+         "label": "die Leiche nicht über Nacht hängen lassen, sondern am selben Tag begraben",
+         "ref": "DEU.21.23",
+         "role": "Weisung"
+        },
+        {
+         "label": "Ein Gehängter ist von Gott verflucht; der Erdboden soll nicht unrein werden",
+         "ref": "DEU.21.23",
+         "role": "Denn"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "DEU.21.23",
+          "note": "«Fluch Gottes» kann den Fluch meinen, der von Gott kommt, oder eine Schmähung Gottes (Entscheid beim Vers)."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GAL.3.13"
+          ],
+          "kind": "Zitat",
+          "note": "Paulus nimmt den Satz nach dem griechischen Wortlaut auf."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    },
+    "core_de": "Hört ein widerspenstiger Sohn trotz Strafe nicht auf Vater und Mutter, sollen sie ihn zu den Ältesten bringen, und alle Männer der Stadt sollen ihn steinigen. Die Leiche eines Hingerichteten, der an ein Holz gehängt wurde, soll am selben Tag begraben werden, damit der Erdboden nicht unrein wird."
+   }
+  }
+ ]
+}

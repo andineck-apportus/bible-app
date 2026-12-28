@@ -1,0 +1,328 @@
+{
+ "id": "CORE-DEU-022-022-030",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "DEU.22.22-DEU.22.30",
+ "target": "TU-DEU-022-022-030",
+ "core_de": "Schläft ein Mann mit einer verheirateten oder in der Stadt mit einer verlobten Frau, sollen beide sterben; hält er die Verlobte auf dem Feld fest und schläft mit ihr, soll nur er sterben, denn sie hat geschrien, und niemand hat sie gerettet. Ergreift er eine Jungfrau, die nicht verlobt ist, und schläft mit ihr, soll er zahlen und sie heiraten. Ein Mann soll die Frau seines Vaters nicht heiraten.",
+ "gist_de": "Bei Ehebruch sollen beide sterben; hält ein Mann eine Verlobte auf dem Feld fest und schläft mit ihr, soll nur er sterben, denn auf ihr liegt keine Schuld. Wer eine nicht verlobte Frau ergreift und mit ihr schläft, soll zahlen und sie heiraten.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-MOSE",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "Fall → Folge",
+    "range": "DEU.22.22-DEU.22.30",
+    "elements": [
+     {
+      "label": "Beide sollen sterben: der Mann und die Frau",
+      "ref": "DEU.22.22",
+      "role": "Verheiratete Frau"
+     },
+     {
+      "label": "in der Stadt oder auf dem Feld",
+      "ref": "DEU.22.23-DEU.22.27",
+      "role": "Verlobte Jungfrau",
+      "child": "s2"
+     },
+     {
+      "label": "Der Mann, der sie ergreift und mit ihr schläft, soll ihrem Vater fünfzig Silberstücke geben; sie soll seine Frau werden, und er darf sie nicht entlassen, solange er lebt",
+      "ref": "DEU.22.28-DEU.22.29",
+      "role": "Jungfrau, die nicht verlobt ist"
+     },
+     {
+      "label": "Ein Mann soll sie nicht heiraten und den Gewandzipfel seines Vaters nicht aufdecken",
+      "ref": "DEU.22.30",
+      "role": "Frau des Vaters"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "DEU.22.22-DEU.22.30"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "gedemütigt",
+       "refs": [
+        "DEU.22.24",
+        "DEU.22.29"
+       ],
+       "role": "begründet zweimal, was mit dem Mann geschehen soll"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "DEU.22.29",
+       "note": "Ob der Vater die Heirat verweigern kann wie in [[EXO.22.17]], sagt der Text nicht (Entscheid beim Vers)."
+      },
+      {
+       "ref": "DEU.22.30",
+       "note": "Der Gewandzipfel steht als Bild für den ehelichen Bereich des Vaters (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "LEV.20.10-LEV.20.11",
+        "LEV.18.8"
+       ],
+       "kind": "Bezug",
+       "note": "Ehebruch und die Frau des Vaters"
+      },
+      {
+       "refs": [
+        "EXO.22.16-EXO.22.17"
+       ],
+       "kind": "Bezug",
+       "note": "Dort verführt ein Mann eine Jungfrau, die nicht verlobt ist, und muss den Brautpreis zahlen."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "in der Stadt ↔ auf dem Feld",
+    "range": "DEU.22.23-DEU.22.27",
+    "elements": [
+     {
+      "label": "Beide sollen gesteinigt werden: sie, weil sie nicht geschrien hat, er, weil er die Frau seines Nächsten gedemütigt hat",
+      "ref": "DEU.22.23-DEU.22.24",
+      "role": "In der Stadt"
+     },
+     {
+      "label": "Nur der Mann soll sterben; der Fall ist so, wie wenn jemand seinen Nächsten überfällt und ermordet. Sie hat geschrien, aber niemand rettete sie",
+      "ref": "DEU.22.25-DEU.22.27",
+      "role": "Auf dem Feld"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "DEU.22.22-DEU.22.24",
+   "text_de": "Schläft ein Mann mit einer verheirateten Frau oder in der Stadt mit einer Verlobten, sollen beide sterben.",
+   "reason_de": "Zwei Fälle mit gleicher Folge (Kriterien 1 und 3).",
+   "keywords": [
+    "mit einer verheirateten Frau",
+    "alle beide sterben",
+    "in der Stadt nicht geschrien"
+   ]
+  },
+  {
+   "reference": "DEU.22.25-DEU.22.27",
+   "text_de": "Hält ein Mann die Verlobte auf dem Feld fest und schläft mit ihr, soll nur er sterben; auf ihr liegt keine Schuld, denn sie hat geschrien, und niemand war da, der sie rettete.",
+   "reason_de": "Gegenfall, vom Text ausführlich begründet (Kriterien 1 und 2).",
+   "keywords": [
+    "soll nur der Mann sterben",
+    "Auf ihr liegt keine Schuld",
+    "niemand war da, der sie rettete"
+   ]
+  },
+  {
+   "reference": "DEU.22.28-DEU.22.30",
+   "text_de": "Ergreift ein Mann eine nicht verlobte Jungfrau und schläft mit ihr, soll er ihrem Vater fünfzig Silberstücke geben und sie heiraten; ein Mann soll die Frau seines Vaters nicht heiraten.",
+   "reason_de": "Die letzten Fälle (Kriterien 1 und 3).",
+   "keywords": [
+    "die nicht verlobt ist",
+    "fünfzig Silberstücke",
+    "die Frau seines Vaters nicht heiraten"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-STADTTOR",
+  "FIG-ORT-FELD"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "DEU.22.22-DEU.22.30",
+   "fingerprint": "cc77396954791e15"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle Fälle mit Ort, Folge und Begründung stimmen mit dem Text überein. Verweise auf [[LEV.18.8]], [[LEV.20.10-LEV.20.11]] und [[EXO.22.16-EXO.22.17]] am Text geprüft. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage, Kurzsatz, Momente und Struktur: Beim Fall auf dem Feld und bei der nicht verlobten Frau fehlte, dass der Mann sie festhält bzw. ergreift und mit ihr schläft",
+   "«soll niemand heiraten» → «ein Mann soll die Frau seines Vaters nicht heiraten»",
+   "Zusammenfassung in beiden Sprachen: «dabei ertappt»"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Schläft ein Mann mit einer verheirateten oder in der Stadt mit einer verlobten Frau, sollen beide sterben; trifft er die Verlobte auf dem Feld, soll nur er sterben, denn sie hat geschrien, und niemand hat sie gerettet. Schläft er mit einer nicht verlobten Jungfrau, soll er zahlen und sie heiraten. Die Frau des Vaters soll niemand heiraten.",
+    "gist_de": "Bei Ehebruch sollen beide sterben; überfällt ein Mann eine Verlobte auf dem Feld, soll nur er sterben, denn auf ihr liegt keine Schuld. Wer eine nicht verlobte Frau ergreift, soll zahlen und darf sie nie entlassen.",
+    "moments": [
+     {
+      "reference": "DEU.22.22-DEU.22.24",
+      "text_de": "Schläft ein Mann mit einer verheirateten Frau oder in der Stadt mit einer Verlobten, sollen beide sterben.",
+      "reason_de": "Zwei Fälle mit gleicher Folge (Kriterien 1 und 3).",
+      "keywords": [
+       "mit einer verheirateten Frau",
+       "alle beide sterben",
+       "in der Stadt nicht geschrien"
+      ]
+     },
+     {
+      "reference": "DEU.22.25-DEU.22.27",
+      "text_de": "Trifft er die Verlobte auf dem Feld, soll nur der Mann sterben; auf ihr liegt keine Schuld, denn sie hat geschrien, und niemand war da, der sie rettete.",
+      "reason_de": "Gegenfall, vom Text ausführlich begründet (Kriterien 1 und 2).",
+      "keywords": [
+       "soll nur der Mann sterben",
+       "Auf ihr liegt keine Schuld",
+       "niemand war da, der sie rettete"
+      ]
+     },
+     {
+      "reference": "DEU.22.28-DEU.22.30",
+      "text_de": "Ergreift ein Mann eine nicht verlobte Jungfrau, soll er dem Vater fünfzig Silberstücke geben und sie heiraten; die Frau des Vaters soll niemand heiraten.",
+      "reason_de": "Die letzten Fälle (Kriterien 1 und 3).",
+      "keywords": [
+       "die nicht verlobt ist",
+       "fünfzig Silberstücke",
+       "die Frau seines Vaters nicht heiraten"
+      ]
+     }
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "series",
+       "subtype": "Fall → Folge",
+       "range": "DEU.22.22-DEU.22.30",
+       "elements": [
+        {
+         "label": "Beide sollen sterben: der Mann und die Frau",
+         "ref": "DEU.22.22",
+         "role": "Verheiratete Frau"
+        },
+        {
+         "label": "in der Stadt oder auf dem Feld",
+         "ref": "DEU.22.23-DEU.22.27",
+         "role": "Verlobte Jungfrau",
+         "child": "s2"
+        },
+        {
+         "label": "Der Mann, der sie ergreift, soll ihrem Vater fünfzig Silberstücke geben; sie soll seine Frau werden, und er darf sie nicht entlassen, solange er lebt",
+         "ref": "DEU.22.28-DEU.22.29",
+         "role": "Jungfrau, die nicht verlobt ist"
+        },
+        {
+         "label": "Ein Mann soll sie nicht heiraten",
+         "ref": "DEU.22.30",
+         "role": "Frau des Vaters"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "DEU.22.22-DEU.22.30"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "gedemütigt",
+          "refs": [
+           "DEU.22.24",
+           "DEU.22.29"
+          ],
+          "role": "begründet zweimal, was mit dem Mann geschehen soll"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "DEU.22.29",
+          "note": "Ob der Vater die Heirat verweigern kann wie in [[EXO.22.17]], sagt der Text nicht (Entscheid beim Vers)."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "LEV.20.10-LEV.20.11",
+           "LEV.18.8"
+          ],
+          "kind": "Bezug",
+          "note": "Ehebruch und die Frau des Vaters"
+         },
+         {
+          "refs": [
+           "EXO.22.16-EXO.22.17"
+          ],
+          "kind": "Bezug",
+          "note": "Dort überredet ein Mann eine Jungfrau, die nicht verlobt ist."
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "in der Stadt ↔ auf dem Feld",
+       "range": "DEU.22.23-DEU.22.27",
+       "elements": [
+        {
+         "label": "Beide sollen gesteinigt werden: sie, weil sie nicht geschrien hat, er, weil er die Frau seines Nächsten gedemütigt hat",
+         "ref": "DEU.22.23-DEU.22.24",
+         "role": "In der Stadt"
+        },
+        {
+         "label": "Nur der Mann soll sterben; der Fall ist so, wie wenn jemand seinen Nächsten überfällt und ermordet. Sie hat geschrien, aber niemand rettete sie",
+         "ref": "DEU.22.25-DEU.22.27",
+         "role": "Auf dem Feld"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

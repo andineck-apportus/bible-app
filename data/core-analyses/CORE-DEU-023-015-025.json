@@ -1,0 +1,461 @@
+{
+ "id": "CORE-DEU-023-015-025",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "DEU.23.15-DEU.23.25",
+ "target": "TU-DEU-023-015-025",
+ "core_de": "Israel soll einen geflohenen Sklaven nicht ausliefern, vom Bruder keinen Zins nehmen und ein Gelübde halten; Tempelprostituierte soll es in Israel nicht geben. Im Weinberg und im Kornfeld des Nächsten darf man essen, aber nichts ins Gefäss tun und keine Sichel schwingen.",
+ "gist_de": "Israel soll einen geflohenen Sklaven nicht ausliefern, keine Tempelprostituierten haben, vom Bruder keinen Zins nehmen und Gelübde halten; im Weinberg und im Kornfeld des Nächsten darf man essen, aber nichts ins Gefäss tun und keine Sichel schwingen.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-MOSE",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "sechs Weisungen",
+    "range": "DEU.23.15-DEU.23.25",
+    "elements": [
+     {
+      "label": "nicht ausliefern; er soll wohnen, wo es ihm gefällt; ihn nicht unterdrücken",
+      "ref": "DEU.23.15-DEU.23.16",
+      "role": "Geflohener Sklave"
+     },
+     {
+      "label": "soll es unter den Töchtern und den Söhnen Israels nicht geben",
+      "ref": "DEU.23.17",
+      "role": "Tempelprostituierte"
+     },
+     {
+      "label": "nicht für ein Gelübde ins Haus JHWHs bringen; beide sind ein Gräuel für JHWH",
+      "ref": "DEU.23.18",
+      "role": "Lohn einer Prostituierten und Preis eines Hundes"
+     },
+     {
+      "label": "vom Bruder nicht nehmen, vom Ausländer darf man",
+      "ref": "DEU.23.19-DEU.23.20",
+      "role": "Zins",
+      "child": "s2"
+     },
+     {
+      "label": "erfüllen oder keines ablegen",
+      "ref": "DEU.23.21-DEU.23.23",
+      "role": "Gelübde",
+      "child": "s3"
+     },
+     {
+      "label": "essen, aber nichts ins Gefäss tun und keine Sichel schwingen",
+      "ref": "DEU.23.24-DEU.23.25",
+      "role": "Weinberg und Kornfeld des Nächsten",
+      "child": "s4"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "DEU.23.15-DEU.23.25"
+       ]
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "DEU.23.17-DEU.23.18",
+       "note": "Was die Tempelprostituierten taten, sagt der Text nicht; «Hund» kann ein abschätziges Wort für einen männlichen Prostituierten sein oder wirklich einen Hund meinen (Entscheid beim Vers)."
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Verbot",
+       "ref": "DEU.23.15-DEU.23.19"
+      },
+      {
+       "kind": "Erlaubnis",
+       "ref": "DEU.23.20"
+      },
+      {
+       "kind": "Gebot",
+       "ref": "DEU.23.21-DEU.23.23"
+      },
+      {
+       "kind": "Erlaubnis und Verbot",
+       "ref": "DEU.23.24-DEU.23.25"
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Bruder ↔ Ausländer",
+    "range": "DEU.23.19-DEU.23.20",
+    "elements": [
+     {
+      "label": "keinen Zins nehmen, damit JHWH segnet, was Israel unternimmt",
+      "ref": "DEU.23.19-DEU.23.20",
+      "role": "Vom Bruder"
+     },
+     {
+      "label": "darf man Zins nehmen",
+      "ref": "DEU.23.20",
+      "role": "Vom Ausländer"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "EXO.22.25",
+        "LEV.25.36-LEV.25.37"
+       ],
+       "kind": "Bezug",
+       "note": "Auch dort das Verbot, Zins zu nehmen"
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "abgelegt ↔ nicht abgelegt",
+    "range": "DEU.23.21-DEU.23.23",
+    "elements": [
+     {
+      "label": "→ soll es ohne Zögern erfüllen; denn JHWH wird es einfordern, und dann liegt eine Sünde auf ihm",
+      "ref": "DEU.23.21",
+      "role": "Wer JHWH ein Gelübde ablegt"
+     },
+     {
+      "label": "→ Auf ihm liegt keine Sünde",
+      "ref": "DEU.23.22",
+      "role": "Wer darauf verzichtet"
+     },
+     {
+      "label": "→ soll man halten",
+      "ref": "DEU.23.23",
+      "role": "Was über die Lippen gekommen ist"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "NUM.30.2",
+        "ECC.5.4-ECC.5.5"
+       ],
+       "kind": "Bezug",
+       "note": "Auch dort: ein Gelübde halten bzw. besser keines ablegen"
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "parallel",
+    "subtype": "zweimal: darf ↔ soll nicht",
+    "range": "DEU.23.24-DEU.23.25",
+    "elements": [
+     {
+      "label": "Trauben essen, bis man satt ist; nichts ins Gefäss tun",
+      "ref": "DEU.23.24",
+      "role": "Weinberg"
+     },
+     {
+      "label": "mit der Hand Ähren abreissen; keine Sichel schwingen",
+      "ref": "DEU.23.25",
+      "role": "Kornfeld"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "MRK.2.23"
+       ],
+       "kind": "Bezug",
+       "note": "Die Jünger reissen in einem Kornfeld Ähren ab."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "DEU.23.15-DEU.23.16",
+   "text_de": "Einen Sklaven, der zu Israel geflohen ist, soll es nicht seinem Herrn ausliefern; er soll wohnen, wo es ihm gefällt, und nicht unterdrückt werden.",
+   "reason_de": "Anfang der Reihe (Kriterien 1 und 3).",
+   "keywords": [
+    "nicht seinem Herrn ausliefern",
+    "wo es ihm gefällt"
+   ]
+  },
+  {
+   "reference": "DEU.23.17-DEU.23.23",
+   "text_de": "In Israel soll es keine Tempelprostituierten geben; vom Bruder soll Israel keinen Zins nehmen; ein Gelübde an JHWH soll es ohne Zögern erfüllen.",
+   "reason_de": "Weisungen zu Heiligtum, Geld und Gelübde (Kriterium 1).",
+   "keywords": [
+    "keine Tempelprostituierte",
+    "von deinem Bruder keinen Zins",
+    "ein Gelübde ablegst"
+   ]
+  },
+  {
+   "reference": "DEU.23.24-DEU.23.25",
+   "text_de": "Im Weinberg und im Kornfeld des Nächsten darf man essen, aber nichts ins Gefäss tun und keine Sichel schwingen.",
+   "reason_de": "Zwei gleich gebaute Weisungen am Schluss (Kriterien 1 und 3).",
+   "keywords": [
+    "bis du satt bist",
+    "eine Sichel"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-SKLAVEN-IN-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-WEINBERG",
+  "FIG-ORT-KORNFELD"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "DEU.23.15-DEU.23.25",
+   "fingerprint": "35a1d089ea643a1b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle sechs Weisungen sind vorhanden, Verbot und Erlaubnis richtig verteilt; die offenen Fragen in 23,17–18 sind vermerkt. Verweise auf [[EXO.22.25]], [[LEV.25.36-LEV.25.37]] und [[NUM.30.2]] am Text geprüft. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur, 23,21: «und sonst» → «denn …, und dann», wie im Text",
+   "Satzart: Gebot für 23,21–23 ergänzt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-MOSE",
+     "FIG-GOTT",
+     "FIG-GRUPPE-ISRAEL"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "series",
+       "subtype": "sechs Weisungen",
+       "range": "DEU.23.15-DEU.23.25",
+       "elements": [
+        {
+         "label": "nicht ausliefern; er soll wohnen, wo es ihm gefällt; ihn nicht unterdrücken",
+         "ref": "DEU.23.15-DEU.23.16",
+         "role": "Geflohener Sklave"
+        },
+        {
+         "label": "soll es unter den Töchtern und den Söhnen Israels nicht geben",
+         "ref": "DEU.23.17",
+         "role": "Tempelprostituierte"
+        },
+        {
+         "label": "nicht für ein Gelübde ins Haus JHWHs bringen; beide sind ein Gräuel für JHWH",
+         "ref": "DEU.23.18",
+         "role": "Lohn einer Prostituierten und Preis eines Hundes"
+        },
+        {
+         "label": "vom Bruder nicht nehmen, vom Ausländer darf man",
+         "ref": "DEU.23.19-DEU.23.20",
+         "role": "Zins",
+         "child": "s2"
+        },
+        {
+         "label": "erfüllen oder keines ablegen",
+         "ref": "DEU.23.21-DEU.23.23",
+         "role": "Gelübde",
+         "child": "s3"
+        },
+        {
+         "label": "essen, aber nichts mitnehmen",
+         "ref": "DEU.23.24-DEU.23.25",
+         "role": "Weinberg und Kornfeld des Nächsten",
+         "child": "s4"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "DEU.23.15-DEU.23.25"
+          ]
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "DEU.23.17-DEU.23.18",
+          "note": "Was die Tempelprostituierten taten, sagt der Text nicht; «Hund» kann ein abschätziges Wort für einen männlichen Prostituierten sein oder wirklich einen Hund meinen (Entscheid beim Vers)."
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Verbot",
+          "ref": "DEU.23.15-DEU.23.19"
+         },
+         {
+          "kind": "Erlaubnis",
+          "ref": "DEU.23.20"
+         },
+         {
+          "kind": "Erlaubnis und Verbot",
+          "ref": "DEU.23.24-DEU.23.25"
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Bruder ↔ Ausländer",
+       "range": "DEU.23.19-DEU.23.20",
+       "elements": [
+        {
+         "label": "keinen Zins nehmen, damit JHWH segnet, was Israel unternimmt",
+         "ref": "DEU.23.19-DEU.23.20",
+         "role": "Vom Bruder"
+        },
+        {
+         "label": "darf man Zins nehmen",
+         "ref": "DEU.23.20",
+         "role": "Vom Ausländer"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "refs": [
+           "EXO.22.25",
+           "LEV.25.36-LEV.25.37"
+          ],
+          "kind": "Bezug",
+          "note": "Auch dort das Verbot, Zins zu nehmen"
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "condition",
+       "subtype": "abgelegt ↔ nicht abgelegt",
+       "range": "DEU.23.21-DEU.23.23",
+       "elements": [
+        {
+         "label": "→ soll es ohne Zögern erfüllen; JHWH wird es einfordern, und sonst liegt eine Sünde auf ihm",
+         "ref": "DEU.23.21",
+         "role": "Wer JHWH ein Gelübde ablegt"
+        },
+        {
+         "label": "→ Auf ihm liegt keine Sünde",
+         "ref": "DEU.23.22",
+         "role": "Wer darauf verzichtet"
+        },
+        {
+         "label": "→ soll man halten",
+         "ref": "DEU.23.23",
+         "role": "Was über die Lippen gekommen ist"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "refs": [
+           "NUM.30.2",
+           "ECC.5.4-ECC.5.5"
+          ],
+          "kind": "Bezug",
+          "note": "Auch dort: ein Gelübde halten bzw. besser keines ablegen"
+         }
+        ]
+       },
+       "visual": "switch",
+       "basis": "text"
+      },
+      {
+       "id": "s4",
+       "pattern": "parallel",
+       "subtype": "zweimal: darf ↔ soll nicht",
+       "range": "DEU.23.24-DEU.23.25",
+       "elements": [
+        {
+         "label": "Trauben essen, bis man satt ist; nichts ins Gefäss tun",
+         "ref": "DEU.23.24",
+         "role": "Weinberg"
+        },
+        {
+         "label": "mit der Hand Ähren abreissen; keine Sichel schwingen",
+         "ref": "DEU.23.25",
+         "role": "Kornfeld"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "refs": [
+           "MRK.2.23"
+          ],
+          "kind": "Bezug",
+          "note": "Die Jünger reissen in einem Kornfeld Ähren ab."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    },
+    "core_de": "Israel soll einen geflohenen Sklaven nicht ausliefern, keine Tempelprostitution dulden, vom Bruder keinen Zins nehmen und ein Gelübde halten; im Weinberg und im Kornfeld des Nächsten darf man essen, aber nichts mitnehmen und nicht mit der Sichel ernten.",
+    "gist_de": "Israel soll einen geflohenen Sklaven nicht ausliefern, keine Tempelprostituierten haben, vom Bruder keinen Zins nehmen und Gelübde halten; im Weinberg und im Kornfeld des Nächsten darf man essen, aber keine Vorräte mitnehmen.",
+    "omitted_de": [
+     "Die Zinsarten Geld, Nahrung und anderes ([[DEU.23.19]])"
+    ]
+   }
+  }
+ ]
+}

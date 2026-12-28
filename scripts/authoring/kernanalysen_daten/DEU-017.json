@@ -1,0 +1,783 @@
+[
+ {
+  "suffix": "DEU-017-001-007",
+  "level": "section",
+  "target": "TU-DEU-017-001-007",
+  "reference": "DEU.17.1-DEU.17.7",
+  "date": "2026-12-28",
+  "core_de": "Israel soll JHWH kein Tier mit einem Makel opfern. Hat ein Mann oder eine Frau anderen Göttern gedient, soll Israel das genau untersuchen; steht es fest, sollen sie auf die Aussage von zwei oder drei Zeugen hin gesteinigt werden, nicht auf die Aussage eines einzigen.",
+  "gist_de": "Israel soll JHWH kein Tier mit einem Makel opfern; hat jemand anderen Göttern gedient, soll er nach genauer Untersuchung und auf die Aussage von zwei oder drei Zeugen hin gesteinigt werden.",
+  "gsw": {
+   "gist_de": "Israel söll JHWH keis Tier mit eme Makel opfere; hät öpper andere Götter dienet, söll er nach ere gnaue Undersuechig und uf d Ussag vo zwei oder drü Züüge hii gsteiniget wärde."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-MOSE",
+   "addressee": "FIG-GRUPPE-ISRAEL"
+  },
+  "moments": [
+   {
+    "reference": "DEU.17.1",
+    "text_de": "Israel soll JHWH kein Rind und kein Schaf mit einem Makel opfern; denn das ist ein Gräuel für JHWH.",
+    "reason_de": "Eigenes Verbot am Anfang (Kriterium 3).",
+    "keywords": [
+     "an dem ein Makel ist",
+     "ein Gräuel für JHWH"
+    ]
+   },
+   {
+    "reference": "DEU.17.2-DEU.17.5",
+    "text_de": "Hat ein Mann oder eine Frau anderen Göttern gedient, soll Israel es genau untersuchen; zeigt sich, dass es wahr ist, soll es sie zu den Toren hinausführen und steinigen.",
+    "reason_de": "Trägt die Kernaussage: Fall, Untersuchung und Strafe (Kriterien 1 und 2).",
+    "keywords": [
+     "anderen Göttern gedient",
+     "genau untersuchen",
+     "mit Steinen steinigen"
+    ]
+   },
+   {
+    "reference": "DEU.17.6-DEU.17.7",
+    "text_de": "Mit dem Tod bestraft werden soll jemand auf die Aussage von zwei oder drei Zeugen hin, nicht auf die eines einzigen; die Hand der Zeugen soll sich als erste erheben, danach die des ganzen Volkes.",
+    "reason_de": "Trägt die Kernaussage und schliesst mit der Formel vom Bösen (Kriterien 1 und 3).",
+    "keywords": [
+     "zwei oder drei Zeugen",
+     "eines einzigen Zeugen",
+     "Die Hand der Zeugen",
+     "das Böse aus deiner Mitte entfernen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Kein Glied weggelassen; «was ich nicht befohlen habe» ([[DEU.17.3]]) steht nur in structure, weil offen ist, ob sich der Satz auf das Anbeten oder auf die Götter bezieht"
+  ],
+  "persons": [
+   "FIG-MOSE",
+   "FIG-GOTT",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "places": [
+   "FIG-ORT-STADTTOR"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "zwei Vorschriften",
+     "range": "DEU.17.1-DEU.17.7",
+     "elements": [
+      {
+       "label": "kein Rind und kein Schaf, an dem ein Makel ist; denn das ist ein Gräuel für JHWH",
+       "ref": "DEU.17.1",
+       "role": "Opfer"
+      },
+      {
+       "label": "ein Mann oder eine Frau übertritt den Bund JHWHs",
+       "ref": "DEU.17.2-DEU.17.7",
+       "role": "Dienst für andere Götter",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-MOSE",
+        "to": "FIG-GRUPPE-ISRAEL",
+        "refs": [
+         "DEU.17.1-DEU.17.7"
+        ],
+        "note": "In 17,3 meint «ich» JHWH, obwohl Mose redet (Entscheid beim Vers)."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Gräuel",
+        "refs": [
+         "DEU.17.1",
+         "DEU.17.4"
+        ],
+        "role": "steht beim Opfer mit einem Makel und beim Dienst für andere Götter"
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "DEU.15.21"
+        ],
+        "kind": "Bezug",
+        "note": "Kein Opfer mit einem Makel: dort bei den Erstgeborenen der Tiere"
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "sequence",
+     "subtype": "Fall – Untersuchung – Strafe – Zeugen",
+     "range": "DEU.17.2-DEU.17.7",
+     "elements": [
+      {
+       "label": "Jemand hat anderen Göttern gedient und sie angebetet: Sonne, Mond oder das ganze Heer des Himmels",
+       "ref": "DEU.17.2-DEU.17.3",
+       "role": "Fall"
+      },
+      {
+       "label": "Israel hört davon und soll es genau untersuchen",
+       "ref": "DEU.17.4",
+       "role": "Untersuchung"
+      },
+      {
+       "label": "zu den Toren hinausführen und steinigen, sodass sie sterben",
+       "ref": "DEU.17.4-DEU.17.5",
+       "role": "Wenn es wahr ist und feststeht"
+      },
+      {
+       "label": "die Zahl der Zeugen",
+       "ref": "DEU.17.6",
+       "role": "Auf wessen Aussage hin",
+       "child": "s3"
+      },
+      {
+       "label": "zuerst die Hand der Zeugen, danach die des ganzen Volkes",
+       "ref": "DEU.17.7",
+       "role": "Wessen Hand"
+      },
+      {
+       "label": "So soll Israel das Böse aus seiner Mitte entfernen",
+       "ref": "DEU.17.7",
+       "role": "Schlusssatz"
+      }
+     ],
+     "features": {
+      "modality": [
+       {
+        "kind": "Fall",
+        "ref": "DEU.17.2-DEU.17.4"
+       },
+       {
+        "kind": "Strafe",
+        "ref": "DEU.17.5-DEU.17.7"
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "DEU.13.9"
+        ],
+        "kind": "Bezug",
+        "note": "Auch dort erhebt sich zuerst eine bestimmte Hand, danach die des ganzen Volkes."
+       },
+       {
+        "refs": [
+         "1CO.5.13"
+        ],
+        "kind": "Zitat",
+        "note": "Paulus nimmt den Satz vom Entfernen des Bösen auf."
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "contrast",
+     "subtype": "zwei oder drei ↔ ein einziger",
+     "range": "DEU.17.6",
+     "elements": [
+      {
+       "label": "auf ihre Aussage hin soll mit dem Tod bestraft werden, wer sterben soll",
+       "ref": "DEU.17.6",
+       "role": "Zwei oder drei Zeugen"
+      },
+      {
+       "label": "auf seine Aussage hin nicht",
+       "ref": "DEU.17.6",
+       "role": "Ein einziger Zeuge"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "refs": [
+         "NUM.35.30",
+         "DEU.19.15"
+        ],
+        "kind": "Bezug",
+        "note": "Dieselbe Regel für die Zeugen"
+       }
+      ]
+     },
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Opferverbot und Fall des Dienstes für andere Götter stehen getrennt wie im Text; Untersuchung, Zahl der Zeugen und Reihenfolge der Hände stimmen. Verweise auf [[DEU.15.21]], [[DEU.13.9]], [[NUM.35.30]] und [[1CO.5.13]] am Text geprüft. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Struktur, 17,7: «Ziel» → «Schlusssatz», der Text sagt «So sollst du …», nicht «damit»",
+    "Titel in beiden Sprachen: «wird gesteinigt» → «soll gesteinigt werden», weil es eine Anweisung ist"
+   ]
+  }
+ },
+ {
+  "suffix": "DEU-017-008-013",
+  "level": "section",
+  "target": "TU-DEU-017-008-013",
+  "reference": "DEU.17.8-DEU.17.13",
+  "date": "2026-12-28",
+  "core_de": "Ist Israel ein Rechtsfall zu schwierig, soll es an den Ort hinaufziehen, den JHWH erwählen wird, die levitischen Priester und den Richter fragen und alles so tun, wie sie es sagen. Wer so überheblich handelt, dass er nicht auf sie hört, soll sterben.",
+  "gist_de": "Ist Israel ein Rechtsfall zu schwierig, soll es am Ort, den JHWH erwählen wird, die levitischen Priester und den Richter fragen und genau nach ihrem Wort handeln; wer überheblich nicht auf sie hört, soll sterben.",
+  "gsw": {
+   "gist_de": "Isch Israel en Rächtsfall z schwirig, söll s am Ort, wo JHWH uswählt, di levitische Prieschter und de Richter fröge und gnau nach irem Wort handle; wär so überheblich isch, dass er nöd uf si lost, söll sterbe."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-MOSE",
+   "addressee": "FIG-GRUPPE-ISRAEL"
+  },
+  "moments": [
+   {
+    "reference": "DEU.17.8-DEU.17.9",
+    "text_de": "Ist ein Fall zu schwierig, soll Israel zu dem Ort hinaufziehen, den JHWH erwählen wird, und die levitischen Priester und den Richter fragen; sie werden das Urteil mitteilen.",
+    "reason_de": "Fall und Weg: trägt die Kernaussage (Kriterien 1 und 3).",
+    "keywords": [
+     "zu schwierig ist für ein Urteil",
+     "zu dem Ort hinaufziehen",
+     "zu den levitischen Priestern und zu dem Richter"
+    ]
+   },
+   {
+    "reference": "DEU.17.10-DEU.17.11",
+    "text_de": "Israel soll nach ihrer Weisung und ihrem Urteil handeln und nicht nach rechts oder nach links davon abweichen.",
+    "reason_de": "Der Text sagt es mehrmals (Kriterien 1 und 2).",
+    "keywords": [
+     "Nach der Weisung",
+     "nicht nach rechts oder nach links abweichen"
+    ]
+   },
+   {
+    "reference": "DEU.17.12-DEU.17.13",
+    "text_de": "Wer überheblich nicht auf den Priester oder den Richter hört, soll sterben; das ganze Volk soll davon hören und sich fürchten.",
+    "reason_de": "Folge und Ausgang (Kriterien 1 und 3).",
+    "keywords": [
+     "so überheblich handelt",
+     "das Böse aus Israel entfernen",
+     "sich fürchten"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die mehrfache Weisung, nach dem mitgeteilten Wort zu handeln ([[DEU.17.10-DEU.17.11]]) – in der Zusammenfassung einmal"
+  ],
+  "persons": [
+   "FIG-MOSE",
+   "FIG-GOTT",
+   "FIG-GRUPPE-ISRAEL",
+   "FIG-PRIESTER-ISRAEL"
+  ],
+  "places": ["FIG-ORT-ERWAEHLT"],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Fall – Weg – Auskunft – Handeln",
+     "range": "DEU.17.8-DEU.17.13",
+     "elements": [
+      {
+       "label": "zu schwierig für ein Urteil: zwischen Blut und Blut, Klage und Klage, Verletzung und Verletzung",
+       "ref": "DEU.17.8",
+       "role": "Fall"
+      },
+      {
+       "label": "zu dem Ort hinaufziehen, den JHWH erwählen wird",
+       "ref": "DEU.17.8",
+       "role": "Weg"
+      },
+      {
+       "label": "die levitischen Priester und den Richter fragen; sie werden das Urteil mitteilen",
+       "ref": "DEU.17.9",
+       "role": "Auskunft"
+      },
+      {
+       "label": "nach ihrer Weisung oder überheblich dagegen",
+       "ref": "DEU.17.10-DEU.17.13",
+       "role": "Handeln",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-MOSE",
+        "to": "FIG-GRUPPE-ISRAEL",
+        "refs": [
+         "DEU.17.8-DEU.17.13"
+        ]
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "überheblich",
+        "refs": [
+         "DEU.17.12",
+         "DEU.17.13"
+        ],
+        "role": "steht bei dem Mann, der nicht hört, und am Schluss beim ganzen Volk, das nicht mehr so handeln soll"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "DEU.17.8",
+        "note": "Offen ist, ob ähnliche Fälle zu unterscheiden sind oder ob zwischen zwei Parteien zu entscheiden ist (Entscheid beim Vers)."
+       },
+       {
+        "ref": "DEU.17.9",
+        "note": "Im hebräischen Text fragt, wer den Fall vorbringt; in der Septuaginta und im Samaritanus untersuchen die Gefragten die Sache."
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "condition",
+     "subtype": "nach dem Wort handeln ↔ nicht hören",
+     "range": "DEU.17.10-DEU.17.13",
+     "elements": [
+      {
+       "label": "→ danach handeln, nicht nach rechts oder nach links abweichen",
+       "ref": "DEU.17.10-DEU.17.11",
+       "role": "Weisung und Urteil"
+      },
+      {
+       "label": "→ soll sterben; das Böse aus Israel entfernen",
+       "ref": "DEU.17.12",
+       "role": "Wer überheblich nicht auf Priester oder Richter hört"
+      },
+      {
+       "label": "→ soll davon hören, sich fürchten und nicht mehr überheblich handeln",
+       "ref": "DEU.17.13",
+       "role": "Das ganze Volk"
+      }
+     ],
+     "features": {
+      "modality": [
+       {
+        "kind": "Gebot",
+        "ref": "DEU.17.10-DEU.17.11"
+       },
+       {
+        "kind": "Strafe",
+        "ref": "DEU.17.12"
+       }
+      ]
+     },
+     "visual": "switch",
+     "basis": "text"
+    }
+   ]
+  },
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Fall, Weg, Auskunft und Folge stimmen in Reihenfolge und Zuordnung; der Ort steht als Ankündigung. Die Hinweise zu 17,8 und 17,9 entsprechen den Entscheiden beim Vers. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Titel in beiden Sprachen: «kommen an den Ort, den JHWH erwählt» → «gehören an den Ort, den JHWH erwählen wird»"
+   ]
+  }
+ },
+ {
+  "suffix": "DEU-017-014-020",
+  "level": "section",
+  "target": "TU-DEU-017-014-020",
+  "reference": "DEU.17.14-DEU.17.20",
+  "date": "2026-12-28",
+  "core_de": "Will Israel im Land einen König einsetzen, soll es den sein, den JHWH erwählen wird, einer aus den Brüdern. Der König soll nicht viele Pferde und Frauen und nicht übermässig Silber und Gold haben; er soll die Weisung abschreiben und alle Tage darin lesen, damit er lernt, JHWH zu fürchten, und sein Herz nicht überheblich wird gegenüber seinen Brüdern.",
+  "gist_de": "Will Israel einen König, soll es den einsetzen, den JHWH erwählen wird, einen aus den Brüdern; der König soll alle Tage in der Weisung lesen, damit er lernt, JHWH zu fürchten, und sein Herz gegenüber seinen Brüdern nicht überheblich wird.",
+  "gsw": {
+   "gist_de": "Wott Israel en Chönig, söll s dä iisetze, wo JHWH uswählt, eine us de Brüeder; de Chönig söll alli Täg i de Wiisig läse, damit er lernt, JHWH z fürchte, und sis Herz gägenüber sine Brüeder nöd überheblich wird."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-MOSE",
+   "addressee": "FIG-GRUPPE-ISRAEL"
+  },
+  "moments": [
+   {
+    "reference": "DEU.17.14-DEU.17.15",
+    "text_de": "Will Israel im Land einen König haben wie alle Nationen ringsum, soll es den einsetzen, den JHWH erwählen wird, einen aus der Mitte der Brüder und keinen Ausländer.",
+    "reason_de": "Anlass und Bedingung (Kriterien 1 und 3).",
+    "keywords": [
+     "wie alle Nationen",
+     "Aus der Mitte deiner Brüder",
+     "keinen Ausländer"
+    ]
+   },
+   {
+    "reference": "DEU.17.16-DEU.17.17",
+    "text_de": "Der König soll nicht viele Pferde anschaffen, nicht viele Frauen nehmen und Silber und Gold nicht in übergrosser Menge anhäufen.",
+    "reason_de": "Reihe von drei Verboten (Kriterien 1 und 4).",
+    "keywords": [
+     "nicht viele Pferde",
+     "nicht viele Frauen",
+     "Silber und Gold"
+    ]
+   },
+   {
+    "reference": "DEU.17.18-DEU.17.20",
+    "text_de": "Der König soll sich eine Abschrift der Weisung schreiben und alle Tage seines Lebens darin lesen, damit er lernt, JHWH zu fürchten, sein Herz nicht überheblich wird und er nicht vom Gebot abweicht.",
+    "reason_de": "Trägt die Kernaussage; hier nennt der Text den Zweck (Kriterien 1 bis 3).",
+    "keywords": [
+     "eine Abschrift dieser Weisung",
+     "alle Tage seines Lebens darin lesen",
+     "nicht überheblich wird gegenüber seinen Brüdern"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Kein Glied weggelassen"
+  ],
+  "persons": [
+   "FIG-MOSE",
+   "FIG-GOTT",
+   "FIG-GRUPPE-ISRAEL",
+   "FIG-PRIESTER-ISRAEL"
+  ],
+  "places": [
+   "FIG-ORT-AEGYPTEN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "Wunsch – wer – was nicht – was",
+     "range": "DEU.17.14-DEU.17.20",
+     "elements": [
+      {
+       "label": "‹Ich will einen König über mich einsetzen wie alle Nationen, die rings um mich sind›",
+       "ref": "DEU.17.14",
+       "role": "Wunsch"
+      },
+      {
+       "label": "den JHWH erwählen wird",
+       "ref": "DEU.17.15",
+       "role": "Wer König werden soll",
+       "child": "s2"
+      },
+      {
+       "label": "drei Verbote",
+       "ref": "DEU.17.16-DEU.17.17",
+       "role": "Was der König lassen soll",
+       "child": "s3"
+      },
+      {
+       "label": "die Weisung abschreiben und darin lesen",
+       "ref": "DEU.17.18-DEU.17.20",
+       "role": "Was der König tun soll",
+       "child": "s4"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-MOSE",
+        "to": "FIG-GRUPPE-ISRAEL",
+        "refs": [
+         "DEU.17.14-DEU.17.20"
+        ],
+        "note": "Mose führt an, was Israel sagen wird (17,14) und was JHWH gesagt hat (17,16)."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Brüder",
+        "refs": [
+         "DEU.17.15",
+         "DEU.17.20"
+        ],
+        "role": "rahmt: Der König kommt aus der Mitte der Brüder, und sein Herz soll ihnen gegenüber nicht überheblich werden"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "DEU.17.15",
+        "note": "Der Satz kann das Einsetzen eines Königs erlauben oder betonen, dass es der sein muss, den JHWH erwählt (Entscheid beim Vers)."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "subtype": "Bruder ↔ Ausländer",
+     "range": "DEU.17.15",
+     "elements": [
+      {
+       "label": "einer aus der Mitte der Brüder",
+       "ref": "DEU.17.15",
+       "role": "Soll"
+      },
+      {
+       "label": "ein Ausländer, der nicht Bruder ist",
+       "ref": "DEU.17.15",
+       "role": "Darf nicht"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "series",
+     "subtype": "drei Verbote für den König",
+     "range": "DEU.17.16-DEU.17.17",
+     "elements": [
+      {
+       "label": "nicht viele, und das Volk nicht nach Ägypten zurückbringen, um noch mehr zu bekommen",
+       "ref": "DEU.17.16",
+       "role": "Pferde"
+      },
+      {
+       "label": "nicht viele, damit sein Herz nicht abweicht",
+       "ref": "DEU.17.17",
+       "role": "Frauen"
+      },
+      {
+       "label": "nicht in übergrosser Menge",
+       "ref": "DEU.17.17",
+       "role": "Silber und Gold"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "refs": [
+         "DEU.28.68"
+        ],
+        "kind": "Bezug",
+        "note": "Dort nimmt der Text den Satz vom Weg nach Ägypten auf."
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "DEU.17.16",
+        "note": "Der angeführte Satz JHWHs kann ein Verbot oder eine Ankündigung sein; in diesem Wortlaut steht er vorher in den fünf Büchern Mose nicht (Entscheid beim Vers)."
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    },
+    {
+     "id": "s4",
+     "pattern": "cause",
+     "subtype": "Lesen → wozu",
+     "range": "DEU.17.18-DEU.17.20",
+     "elements": [
+      {
+       "label": "sich eine Abschrift der Weisung in ein Buch schreiben, nach der Vorlage bei den levitischen Priestern",
+       "ref": "DEU.17.18",
+       "role": "Abschrift"
+      },
+      {
+       "label": "sie soll bei ihm sein, und er soll alle Tage seines Lebens darin lesen",
+       "ref": "DEU.17.19",
+       "role": "Lesen"
+      },
+      {
+       "label": "er lernt, JHWH zu fürchten und alle Worte der Weisung und die Ordnungen zu halten und zu tun",
+       "ref": "DEU.17.19",
+       "role": "Damit"
+      },
+      {
+       "label": "sein Herz nicht überheblich wird und er nicht vom Gebot abweicht",
+       "ref": "DEU.17.20",
+       "role": "Damit"
+      },
+      {
+       "label": "er und seine Söhne lange im Königreich bleiben",
+       "ref": "DEU.17.20",
+       "role": "Damit"
+      }
+     ],
+     "visual": "arrows",
+     "basis": "text"
+    }
+   ]
+  },
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Wunsch, Wahl, drei Verbote, Abschrift und die drei Zwecke sind vollständig; offen bleibt, ob der Text das Königtum erlaubt oder nur begrenzt. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Kurzsatz in beiden Sprachen: Die Bedingung «will Israel einen König» fehlte",
+    "Kernaussage, Kurzsatz und Moment 17,18–20: «damit er JHWH fürchtet» → «damit er lernt, JHWH zu fürchten»"
+   ]
+  }
+ },
+ {
+  "suffix": "DEU-017",
+  "level": "chapter",
+  "target": "SUM-CH-DEU-017",
+  "reference": "DEU.17.1-DEU.17.20",
+  "date": "2026-12-28",
+  "children": [
+   "DEU-017-001-007",
+   "DEU-017-008-013",
+   "DEU-017-014-020"
+  ],
+  "core_de": "Wer anderen Göttern gedient hat, soll nach genauer Untersuchung auf die Aussage von zwei oder drei Zeugen hin gesteinigt werden; schwierige Rechtsfälle sollen die Priester und der Richter an dem Ort entscheiden, den JHWH erwählen wird; und der König, den JHWH erwählen wird, soll alle Tage in der Weisung lesen und nicht vom Gebot abweichen.",
+  "gist_de": "Mose sagt, wie Israel urteilen soll: auf die Aussage von zwei oder drei Zeugen hin und, wenn ein Fall zu schwierig ist, nach dem Wort der Priester und des Richters. Der König soll alle Tage in der Weisung lesen und nicht vom Gebot abweichen.",
+  "gsw": {
+   "gist_de": "De Mose seit, wie Israel söll urteile: uf d Ussag vo zwei oder drü Züüge hii und, isch en Fall z schwirig, nach em Wort vo de Prieschter und vom Richter. De Chönig söll alli Täg i de Wiisig läse und nöd vom Gebot abwiiche."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-MOSE",
+   "addressee": "FIG-GRUPPE-ISRAEL"
+  },
+  "moments": [
+   {
+    "reference": "DEU.17.2-DEU.17.7",
+    "text_de": "Hat jemand anderen Göttern gedient, soll Israel es genau untersuchen und ihn, wenn es wahr ist, auf die Aussage von zwei oder drei Zeugen hin steinigen.",
+    "reason_de": "Trägt die Kernaussage (Kriterien 1 und 3).",
+    "keywords": [
+     "anderen Göttern gedient",
+     "zwei oder drei Zeugen"
+    ]
+   },
+   {
+    "reference": "DEU.17.8-DEU.17.13",
+    "text_de": "Schwierige Fälle soll Israel an dem Ort, den JHWH erwählen wird, den levitischen Priestern und dem Richter vorlegen und genau nach ihrem Wort handeln.",
+    "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+    "keywords": [
+     "zu schwierig ist für ein Urteil",
+     "nicht nach rechts oder nach links abweichen"
+    ]
+   },
+   {
+    "reference": "DEU.17.14-DEU.17.20",
+    "text_de": "Der König, den JHWH erwählen wird, soll nicht viele Pferde und Frauen und nicht übermässig Silber und Gold haben; er soll alle Tage in der Weisung lesen.",
+    "reason_de": "Ausgang des Kapitels (Kriterien 1 und 3).",
+    "keywords": [
+     "den JHWH, dein Gott, erwählen wird",
+     "alle Tage seines Lebens darin lesen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Das Verbot, ein Tier mit einem Makel zu opfern ([[DEU.17.1]]) – steht in Aufbau und Zusammenfassung, trägt aber die Kernaussage des Kapitels nicht",
+   "Der Weg des Falls im Einzelnen und die Zwecke des Lesens ([[DEU.17.19-DEU.17.20]]) – im Abschnitt; das Verbot, das Volk nach Ägypten zurückzubringen ([[DEU.17.16]]) – im Abschnitt"
+  ],
+  "persons": [
+   "FIG-MOSE",
+   "FIG-GOTT",
+   "FIG-GRUPPE-ISRAEL",
+   "FIG-PRIESTER-ISRAEL"
+  ],
+  "places": [
+   "FIG-ORT-AEGYPTEN",
+   "FIG-ORT-ERWAEHLT"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "Opfer und Todesstrafe – schwierige Fälle – König",
+     "range": "DEU.17.1-DEU.17.20",
+     "elements": [
+      {
+       "label": "kein Opfer mit einem Makel; wer anderen Göttern gedient hat, soll auf die Aussage von zwei oder drei Zeugen hin gesteinigt werden",
+       "ref": "DEU.17.1-DEU.17.7",
+       "role": "Abschnitt: Opfer und andere Götter"
+      },
+      {
+       "label": "an dem Ort, den JHWH erwählen wird, die Priester und den Richter fragen und nach ihrem Wort handeln",
+       "ref": "DEU.17.8-DEU.17.13",
+       "role": "Abschnitt: schwierige Rechtsfälle"
+      },
+      {
+       "label": "der, den JHWH erwählen wird, einer aus den Brüdern; er soll alle Tage in der Weisung lesen",
+       "ref": "DEU.17.14-DEU.17.20",
+       "role": "Abschnitt: der König"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-MOSE",
+        "to": "FIG-GRUPPE-ISRAEL",
+        "refs": [
+         "DEU.17.1-DEU.17.20"
+        ]
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "nach rechts oder nach links abweichen",
+        "refs": [
+         "DEU.17.11",
+         "DEU.17.20"
+        ],
+        "role": "gilt dem Volk beim Urteil und dem König beim Gebot"
+       },
+       {
+        "word": "überheblich",
+        "refs": [
+         "DEU.17.12",
+         "DEU.17.13",
+         "DEU.17.20"
+        ],
+        "role": "steht beim Volk und beim König"
+       },
+       {
+        "word": "das Böse entfernen",
+        "refs": [
+         "DEU.17.7",
+         "DEU.17.12"
+        ],
+        "role": "steht bei beiden Fällen mit Todesstrafe"
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Gebot und Verbot",
+        "ref": "DEU.17.1-DEU.17.20"
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    }
+   ]
+  },
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Alle drei Abschnitte haben ein Glied in der Struktur und stehen in der Zusammenfassung. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Kernaussage, Momente und Struktur: Wahl des Ortes und des Königs als Ankündigung («erwählen wird»)",
+    "Kurzsatz in beiden Sprachen: Aussage der Zeugen und Wort der Priester und des Richters genauer, «auch» gestrichen",
+    "Moment 17,2–7: Bedingung «wenn es wahr ist» ergänzt",
+    "Moment 17,14–20: «Schätze» → «Silber und Gold»",
+    "Weggelassenes: 17,1 ergänzt"
+   ]
+  }
+ }
+]

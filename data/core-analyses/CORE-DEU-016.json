@@ -76,7 +76,7 @@
         "DEU.16.14",
         "DEU.16.18"
        ],
-       "role": "steht für die Ortschaften: beim Passa als Gegensatz zum erwählten Ort, dann bei Leviten und Richtern"
+       "role": "steht für die Ortschaften: beim Passa als Gegensatz zu dem Ort, den JHWH erwählen wird, dann bei Leviten und Richtern"
       }
      ],
      "modality": [
@@ -105,17 +105,17 @@
       "role": "Passa und ungesäuerte Brote"
      },
      {
-      "label": "sieben Wochen nach dem Beginn der Ernte; freiwillige Gabe, Freude mit allen",
+      "label": "sieben Wochen nach dem Beginn der Ernte; freiwillige Gabe, Freude mit Kindern, Sklaven, Leviten, Fremden, Waisen und Witwen",
       "ref": "DEU.16.9-DEU.16.12",
       "role": "Wochenfest"
      },
      {
-      "label": "beim Einsammeln von Tenne und Kelter, sieben Tage; Freude mit allen",
+      "label": "beim Einsammeln von Tenne und Kelter, sieben Tage; Freude mit Kindern, Sklaven, Leviten, Fremden, Waisen und Witwen",
       "ref": "DEU.16.13-DEU.16.15",
       "role": "Laubhüttenfest"
      },
      {
-      "label": "Alle Männer erscheinen vor JHWH, nicht mit leeren Händen",
+      "label": "Alle Männer sollen vor JHWH erscheinen, nicht mit leeren Händen",
       "ref": "DEU.16.16-DEU.16.17",
       "role": "Für alle drei"
      }
@@ -172,27 +172,30 @@
   "FIG-MOSE",
   "FIG-GOTT",
   "FIG-GRUPPE-ISRAEL",
-  "FIG-LEVITEN"
+  "FIG-LEVITEN",
+  "FIG-ARME-FREMDE-WAISEN-WITWEN",
+  "FIG-SKLAVEN-IN-ISRAEL"
  ],
  "places": [
-  "FIG-ORT-AEGYPTEN"
+  "FIG-ORT-AEGYPTEN",
+  "FIG-ORT-ERWAEHLT"
  ],
  "basis": [
   {
    "record": "CORE-DEU-016-001-008",
-   "fingerprint": "922c126def102c7d"
+   "fingerprint": "e23f5db12857c382"
   },
   {
    "record": "CORE-DEU-016-009-012",
-   "fingerprint": "6a446fc2cdf03365"
+   "fingerprint": "d9eb68c5b916f287"
   },
   {
    "record": "CORE-DEU-016-013-017",
-   "fingerprint": "c437b0c88b7db777"
+   "fingerprint": "5912e881aed75802"
   },
   {
    "record": "CORE-DEU-016-018-022",
-   "fingerprint": "e8260d75fd689db4"
+   "fingerprint": "03d2122ab6211cb6"
   }
  ],
  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
@@ -201,11 +204,137 @@
   "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Die drei Feste mit Zeit und Brauch, die Richter und die zwei Verbote sind vertreten. Hochdeutsch und Züritüütsch sprachlich gelesen. Danach nur die Wendung «am erwählten Ort» in «an dem Ort, den JHWH erwählen wird» geändert, wie in den Kapiteln 17 und 18; am Text nachgeprüft.",
+  "changes_de": [
+   "Struktur: Regel für die drei Feste als Auftrag («sollen») gefasst; Person Witwe ergänzt",
+   "Struktur: Mitfeiernde einzeln genannt; «alle» steht nicht im Text",
+   "Zusammenfassung in beiden Sprachen: Erinnerung an die Sklaverei (16,12) ergänzt",
+   "Person Sklave / Sklavin ergänzt"
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-28",
    "change_de": "Überarbeitet",
    "previous": {
+    "persons": [
+     "FIG-MOSE",
+     "FIG-GOTT",
+     "FIG-GRUPPE-ISRAEL",
+     "FIG-LEVITEN"
+    ],
+    "places": [
+     "FIG-ORT-AEGYPTEN"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "series",
+       "subtype": "drei Feste, dann Richter und zwei Verbote",
+       "range": "DEU.16.1-DEU.16.22",
+       "elements": [
+        {
+         "label": "an dem Ort, den JHWH erwählen wird",
+         "ref": "DEU.16.1-DEU.16.17",
+         "role": "Drei Feste",
+         "child": "s2"
+        },
+        {
+         "label": "in allen Toren gerecht richten; der Gerechtigkeit nachjagen",
+         "ref": "DEU.16.18-DEU.16.20",
+         "role": "Richter und Aufseher"
+        },
+        {
+         "label": "eine Aschere neben dem Altar JHWHs, ein Steinmal",
+         "ref": "DEU.16.21-DEU.16.22",
+         "role": "Verboten"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "DEU.16.1-DEU.16.22"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "an dem Ort, den JHWH erwählen wird",
+          "refs": [
+           "DEU.16.2",
+           "DEU.16.6",
+           "DEU.16.7",
+           "DEU.16.11",
+           "DEU.16.15",
+           "DEU.16.16"
+          ],
+          "role": "steht bei jedem der drei Feste und in der Regel für alle drei"
+         },
+         {
+          "word": "in deinen Toren",
+          "refs": [
+           "DEU.16.5",
+           "DEU.16.11",
+           "DEU.16.14",
+           "DEU.16.18"
+          ],
+          "role": "steht für die Ortschaften: beim Passa als Gegensatz zum erwählten Ort, dann bei Leviten und Richtern"
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Gebot",
+          "ref": "DEU.16.1-DEU.16.20"
+         },
+         {
+          "kind": "Verbot",
+          "ref": "DEU.16.21-DEU.16.22"
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "drei Feste mit Zeit und Brauch",
+       "range": "DEU.16.1-DEU.16.17",
+       "elements": [
+        {
+         "label": "im Monat Abib, sieben Tage; ungesäuertes Brot, damit Israel an den Auszug denkt",
+         "ref": "DEU.16.1-DEU.16.8",
+         "role": "Passa und ungesäuerte Brote"
+        },
+        {
+         "label": "sieben Wochen nach dem Beginn der Ernte; freiwillige Gabe, Freude mit allen",
+         "ref": "DEU.16.9-DEU.16.12",
+         "role": "Wochenfest"
+        },
+        {
+         "label": "beim Einsammeln von Tenne und Kelter, sieben Tage; Freude mit allen",
+         "ref": "DEU.16.13-DEU.16.15",
+         "role": "Laubhüttenfest"
+        },
+        {
+         "label": "Alle Männer erscheinen vor JHWH, nicht mit leeren Händen",
+         "ref": "DEU.16.16-DEU.16.17",
+         "role": "Für alle drei"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    },
     "core_de": "Dreimal im Jahr soll Israel an dem Ort feiern, den JHWH erwählen wird: Passa mit ungesäuerten Broten, Wochenfest und Laubhüttenfest; in allen Toren sollen Richter gerecht richten, und Aschere und Steinmal sind verboten.",
     "gist_de": "Dreimal im Jahr soll Israel an dem Ort feiern, den JHWH erwählen wird: Passa mit ungesäuerten Broten, Wochenfest und Laubhüttenfest. In allen Toren soll es Richter einsetzen und der Gerechtigkeit nachjagen; Aschere und Steinmal sind ihm verboten."
    }

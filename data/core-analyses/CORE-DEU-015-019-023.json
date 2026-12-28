@@ -23,7 +23,7 @@
     "range": "DEU.15.19-DEU.15.23",
     "elements": [
      {
-      "label": "Alles männliche Erstgeborene JHWH heiligen: nicht damit arbeiten, nicht scheren, Jahr für Jahr mit der Familie am erwählten Ort vor JHWH essen",
+      "label": "Alles männliche Erstgeborene JHWH heiligen: nicht damit arbeiten, nicht scheren, Jahr für Jahr mit der Familie vor JHWH essen, an dem Ort, den er erwählen wird",
       "ref": "DEU.15.19-DEU.15.20",
       "role": "Regel"
      },
@@ -85,7 +85,7 @@
  "moments": [
   {
    "reference": "DEU.15.19-DEU.15.20",
-   "text_de": "Die männlichen Erstgeborenen von Rindern und Kleinvieh soll Israel JHWH heiligen und Jahr für Jahr am erwählten Ort vor ihm essen.",
+   "text_de": "Die männlichen Erstgeborenen von Rindern und Kleinvieh soll Israel JHWH heiligen und Jahr für Jahr vor ihm essen, an dem Ort, den er erwählen wird.",
    "reason_de": "Regel (Kriterium 1).",
    "keywords": [
     "Alles männliche Erstgeborene",
@@ -112,7 +112,9 @@
   "FIG-GOTT",
   "FIG-GRUPPE-ISRAEL"
  ],
- "places": [],
+ "places": [
+  "FIG-ORT-ERWAEHLT"
+ ],
  "basis": [
   {
    "field": "text_de",
@@ -120,9 +122,118 @@
    "fingerprint": "239492f6c3bb01d3"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Regel und Ausnahme mit dem Makel stimmen. Kernanalyse ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen. Danach nur die Wendung «am erwählten Ort» in «an dem Ort, den JHWH erwählen wird» geändert, wie in den Kapiteln 17 und 18; am Text nachgeprüft.",
+  "changes_de": [
+   "Zusammenfassung in beiden Sprachen: Vergleich mit Gazelle und Hirsch (15,22) ergänzt; Züritüütsch: Satz zum Makel klarer gestellt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "places": [],
+    "moments": [
+     {
+      "reference": "DEU.15.19-DEU.15.20",
+      "text_de": "Die männlichen Erstgeborenen von Rindern und Kleinvieh soll Israel JHWH heiligen und Jahr für Jahr am erwählten Ort vor ihm essen.",
+      "reason_de": "Regel (Kriterium 1).",
+      "keywords": [
+       "Alles männliche Erstgeborene",
+       "heiligen",
+       "Jahr für Jahr"
+      ]
+     },
+     {
+      "reference": "DEU.15.21-DEU.15.23",
+      "text_de": "Hat ein Tier einen Makel, darf Israel es nicht opfern, aber in seinen Toren essen, nur nicht das Blut.",
+      "reason_de": "Ausnahme mit ihrer Grenze (Kriterien 1 und 4).",
+      "keywords": [
+       "einen Makel",
+       "nicht opfern",
+       "Nur sein Blut darfst du nicht essen"
+      ]
+     }
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "condition",
+       "subtype": "ohne Makel → vor JHWH; mit Makel → in den Toren",
+       "range": "DEU.15.19-DEU.15.23",
+       "elements": [
+        {
+         "label": "Alles männliche Erstgeborene JHWH heiligen: nicht damit arbeiten, nicht scheren, Jahr für Jahr mit der Familie am erwählten Ort vor JHWH essen",
+         "ref": "DEU.15.19-DEU.15.20",
+         "role": "Regel"
+        },
+        {
+         "label": "lahm, blind oder ein anderer schlimmer Makel: nicht opfern, sondern in den Toren essen, Unreine und Reine; das Blut nicht, sondern auf die Erde ausgiessen",
+         "ref": "DEU.15.21-DEU.15.23",
+         "role": "Wenn es einen Makel hat"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "DEU.15.19-DEU.15.23"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Gebot",
+          "ref": "DEU.15.19-DEU.15.20"
+         },
+         {
+          "kind": "Verbot",
+          "ref": "DEU.15.21"
+         },
+         {
+          "kind": "Erlaubnis",
+          "ref": "DEU.15.22"
+         },
+         {
+          "kind": "Verbot",
+          "ref": "DEU.15.23"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "DEU.12.15-DEU.12.16",
+           "DEU.12.22-DEU.12.24"
+          ],
+          "note": "Dieselbe Regel für das Essen in den Toren und für das Blut."
+         },
+         {
+          "refs": [
+           "EXO.13.12-EXO.13.13"
+          ],
+          "note": "Auch dort gehört das männliche Erstgeborene JHWH."
+         }
+        ]
+       },
+       "visual": "switch",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

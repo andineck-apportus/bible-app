@@ -1,0 +1,240 @@
+{
+ "id": "CORE-DEU-022-001-004",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "DEU.22.1-DEU.22.4",
+ "target": "TU-DEU-022-001-004",
+ "core_de": "Sieht ein Israelit, wie sich ein Tier seines Bruders verläuft oder auf dem Weg gestürzt ist, soll er nicht wegschauen: Er soll das verlaufene Tier zurückbringen und das gestürzte zusammen mit dem Bruder aufrichten; dasselbe gilt für jede verlorene Sache.",
+ "gist_de": "Ein Israelit soll nicht wegschauen, wenn sich ein Tier seines Bruders verläuft oder stürzt oder wenn er etwas findet, was dem Bruder verloren gegangen ist: Er soll das Verlorene zurückgeben und das gestürzte Tier mit ihm aufrichten.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-MOSE",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "parallel",
+    "subtype": "zwei gleich gebaute Fälle",
+    "range": "DEU.22.1-DEU.22.4",
+    "elements": [
+     {
+      "label": "nicht wegschauen, zurückbringen",
+      "ref": "DEU.22.1-DEU.22.3",
+      "role": "Verlaufen oder verloren",
+      "child": "s2"
+     },
+     {
+      "label": "nicht wegschauen, zusammen mit dem Bruder aufrichten",
+      "ref": "DEU.22.4",
+      "role": "Auf dem Weg gestürzt"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "DEU.22.1-DEU.22.4"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "wegschauen",
+       "refs": [
+        "DEU.22.1",
+        "DEU.22.3",
+        "DEU.22.4"
+       ],
+       "role": "steht in beiden Fällen und beim Abschluss des ersten"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "EXO.23.4-EXO.23.5"
+       ],
+       "kind": "Bezug",
+       "note": "Dort steht eine ähnliche Vorschrift für das Tier eines Feindes."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "nahe und bekannt ↔ fern oder unbekannt",
+    "range": "DEU.22.1-DEU.22.3",
+    "elements": [
+     {
+      "label": "→ unbedingt zurückbringen",
+      "ref": "DEU.22.1",
+      "role": "Rind oder Schaf des Bruders verläuft sich"
+     },
+     {
+      "label": "→ zu sich nehmen, bis er es sucht, dann zurückgeben",
+      "ref": "DEU.22.2",
+      "role": "Der Bruder wohnt nicht in der Nähe oder ist unbekannt"
+     },
+     {
+      "label": "→ ebenso",
+      "ref": "DEU.22.3",
+      "role": "Esel, Kleid, jede verlorene Sache"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "DEU.22.1-DEU.22.3",
+   "text_de": "Ein verlaufenes Rind oder Schaf soll ein Israelit seinem Bruder zurückbringen oder bei sich behalten, bis der Bruder es sucht; ebenso Esel, Kleid und jede verlorene Sache.",
+   "reason_de": "Erster Fall, mit der Ausweitung auf alles Verlorene (Kriterien 1 bis 3).",
+   "keywords": [
+    "unbedingt zurückbringen",
+    "bis dein Bruder es sucht",
+    "jeder verlorenen Sache"
+   ]
+  },
+  {
+   "reference": "DEU.22.4",
+   "text_de": "Ist ein Esel oder ein Rind des Bruders auf dem Weg gestürzt, soll er es zusammen mit ihm aufrichten.",
+   "reason_de": "Zweiter, gleich gebauter Fall (Kriterien 1 und 2).",
+   "keywords": [
+    "auf dem Weg gestürzt",
+    "zusammen mit ihm aufrichten"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "DEU.22.1-DEU.22.4",
+   "fingerprint": "40bfc4e5c9ba0f3b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Beide Fälle, die Ausweitung auf alles Verlorene und das Leitwort stimmen mit dem Text überein. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Verweis auf [[EXO.23.4-EXO.23.5]]: «dieselbe» → «eine ähnliche Vorschrift»",
+   "Zusammenfassung in beiden Sprachen: «kennt er ihn nicht» → der Israelit genannt, weil «er» auch der Bruder sein konnte"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "parallel",
+       "subtype": "zwei gleich gebaute Fälle",
+       "range": "DEU.22.1-DEU.22.4",
+       "elements": [
+        {
+         "label": "nicht wegschauen, zurückbringen",
+         "ref": "DEU.22.1-DEU.22.3",
+         "role": "Verlaufen oder verloren",
+         "child": "s2"
+        },
+        {
+         "label": "nicht wegschauen, zusammen mit dem Bruder aufrichten",
+         "ref": "DEU.22.4",
+         "role": "Auf dem Weg gestürzt"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "DEU.22.1-DEU.22.4"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "wegschauen",
+          "refs": [
+           "DEU.22.1",
+           "DEU.22.3",
+           "DEU.22.4"
+          ],
+          "role": "steht in beiden Fällen und beim Abschluss des ersten"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "EXO.23.4-EXO.23.5"
+          ],
+          "kind": "Bezug",
+          "note": "Dort gilt dieselbe Vorschrift für das Tier eines Feindes."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "condition",
+       "subtype": "nahe und bekannt ↔ fern oder unbekannt",
+       "range": "DEU.22.1-DEU.22.3",
+       "elements": [
+        {
+         "label": "→ unbedingt zurückbringen",
+         "ref": "DEU.22.1",
+         "role": "Rind oder Schaf des Bruders verläuft sich"
+        },
+        {
+         "label": "→ zu sich nehmen, bis er es sucht, dann zurückgeben",
+         "ref": "DEU.22.2",
+         "role": "Der Bruder wohnt nicht in der Nähe oder ist unbekannt"
+        },
+        {
+         "label": "→ ebenso",
+         "ref": "DEU.22.3",
+         "role": "Esel, Kleid, jede verlorene Sache"
+        }
+       ],
+       "visual": "switch",
+       "basis": "text"
+      }
+     ]
+    },
+    "gist_de": "Ein Israelit soll nicht wegschauen, wenn sich ein Tier seines Bruders verläuft oder stürzt oder wenn er etwas findet, was dem Bruder verloren gegangen ist: Er soll es zurückgeben und das Tier mit ihm aufrichten."
+   }
+  }
+ ]
+}

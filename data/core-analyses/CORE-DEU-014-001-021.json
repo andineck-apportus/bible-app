@@ -98,7 +98,7 @@
        "refs": [
         "LEV.11.1-LEV.11.47"
        ],
-       "note": "Eine ähnliche Liste mit denselben Merkmalen; dort ohne Beispiele für erlaubte Landtiere, aber mit Regeln für das Berühren toter Tiere."
+       "note": "Eine ähnliche Liste mit denselben Merkmalen; dort ohne Beispiele für erlaubte Landtiere, aber mit mehr Regeln für das Berühren toter Tiere."
       }
      ]
     },
@@ -313,9 +313,278 @@
    "fingerprint": "f212f155778026b7"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Rahmen, vier Tiergruppen und die zwei Verbote am Schluss stimmen; alle Tiere des Textes sind genannt, die unsicheren Namen vermerkt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung in beiden Sprachen: Dass Israel das Fleisch dieser Tiere nicht essen darf (14,7–8), fehlte",
+   "Querverweis auf 3. Mose 11: Das Verbot, Kadaver zu berühren, steht auch hier (14,8)",
+   "Zusammenfassung in beiden Sprachen: Essverbot für geflügeltes Kleingetier (14,19) ergänzt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "frame",
+       "subtype": "«ein heiliges Volk» am Anfang und am Schluss",
+       "range": "DEU.14.1-DEU.14.21",
+       "elements": [
+        {
+         "label": "Kinder JHWHs, ein heiliges Volk",
+         "ref": "DEU.14.1-DEU.14.2",
+         "role": "Rahmen",
+         "child": "s2"
+        },
+        {
+         "label": "Nichts essen, was ein Gräuel ist",
+         "ref": "DEU.14.3-DEU.14.20",
+         "role": "Mitte",
+         "child": "s3"
+        },
+        {
+         "label": "kein Kadaver, denn du bist ein heiliges Volk; das Zicklein nicht in der Milch seiner Mutter kochen",
+         "ref": "DEU.14.21",
+         "role": "Rahmen",
+         "child": "s6"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "DEU.14.1-DEU.14.21"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Zuspruch",
+          "ref": "DEU.14.1-DEU.14.2"
+         },
+         {
+          "kind": "Verbot",
+          "ref": "DEU.14.1"
+         },
+         {
+          "kind": "Verbot",
+          "ref": "DEU.14.3"
+         },
+         {
+          "kind": "Erlaubnis und Verbot",
+          "ref": "DEU.14.4-DEU.14.20"
+         },
+         {
+          "kind": "Verbot",
+          "ref": "DEU.14.21"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "ein heiliges Volk für JHWH",
+          "refs": [
+           "DEU.14.2",
+           "DEU.14.21"
+          ],
+          "role": "steht am Anfang und am Schluss des Abschnitts als Begründung"
+         },
+         {
+          "word": "für euch unrein",
+          "refs": [
+           "DEU.14.7",
+           "DEU.14.8",
+           "DEU.14.10",
+           "DEU.14.19"
+          ],
+          "role": "steht als Urteil bei Landtieren, Wassertieren und geflügeltem Kleingetier"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "LEV.11.1-LEV.11.47"
+          ],
+          "note": "Eine ähnliche Liste mit denselben Merkmalen; dort ohne Beispiele für erlaubte Landtiere, aber mit Regeln für das Berühren toter Tiere."
+         }
+        ]
+       },
+       "visual": "rings",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "wer Israel ist – was es nicht tun soll – warum",
+       "range": "DEU.14.1-DEU.14.2",
+       "elements": [
+        {
+         "label": "Ihr seid Kinder JHWHs",
+         "ref": "DEU.14.1",
+         "role": "Zuspruch"
+        },
+        {
+         "label": "sich für einen Toten nicht wund ritzen und über der Stirn keine Glatze scheren",
+         "ref": "DEU.14.1",
+         "role": "Verbot"
+        },
+        {
+         "label": "Denn du bist ein heiliges Volk für JHWH; er hat dich aus allen Völkern erwählt, damit du sein persönliches Eigentum wirst",
+         "ref": "DEU.14.2",
+         "role": "Begründung"
+        }
+       ],
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "series",
+       "subtype": "Grundsatz, dann vier Gruppen",
+       "range": "DEU.14.3-DEU.14.20",
+       "elements": [
+        {
+         "label": "nichts essen, was ein Gräuel ist",
+         "ref": "DEU.14.3",
+         "role": "Grundsatz"
+        },
+        {
+         "label": "zwei Merkmale",
+         "ref": "DEU.14.4-DEU.14.8",
+         "role": "Landtiere",
+         "child": "s4"
+        },
+        {
+         "label": "mit Flossen und Schuppen: essen; ohne: unrein",
+         "ref": "DEU.14.9-DEU.14.10",
+         "role": "Im Wasser"
+        },
+        {
+         "label": "reine dürft ihr essen, die genannten nicht",
+         "ref": "DEU.14.11-DEU.14.18",
+         "role": "Vögel",
+         "child": "s5"
+        },
+        {
+         "label": "unrein, nicht essen; alles Reine, was Flügel hat, dürft ihr essen",
+         "ref": "DEU.14.19-DEU.14.20",
+         "role": "Geflügeltes Kleingetier"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "DEU.14.5",
+          "note": "Welche Tiere mit den letzten fünf Namen gemeint sind, ist unsicher."
+         },
+         {
+          "ref": "DEU.14.12-DEU.14.18",
+          "note": "Bei vielen Vogelnamen ist unsicher, welche Vögel gemeint sind."
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s4",
+       "pattern": "condition",
+       "subtype": "beide Merkmale → essen; nur eines → unrein",
+       "range": "DEU.14.4-DEU.14.8",
+       "elements": [
+        {
+         "label": "essen: Rind, Schaf, Ziege, Hirsch, Gazelle, Reh, Wildziege, Steinbock, Antilope, Wildschaf",
+         "ref": "DEU.14.4-DEU.14.6",
+         "role": "Zwei ganz gespaltene Hufe und Wiederkäuen"
+        },
+        {
+         "label": "unrein: Kamel, Hase, Klippdachs",
+         "ref": "DEU.14.7",
+         "role": "Nur Wiederkäuen"
+        },
+        {
+         "label": "unrein: Schwein",
+         "ref": "DEU.14.8",
+         "role": "Nur Hufe"
+        }
+       ],
+       "visual": "switch",
+       "basis": "text"
+      },
+      {
+       "id": "s5",
+       "pattern": "contrast",
+       "subtype": "reine Vögel ↔ genannte Vögel",
+       "range": "DEU.14.11-DEU.14.18",
+       "elements": [
+        {
+         "label": "alle reinen Vögel",
+         "ref": "DEU.14.11",
+         "role": "Essen"
+        },
+        {
+         "label": "Adler, Bartgeier, Mönchsgeier, Milan, Weihe, Gabelweihen, Raben, Strauss, Ohreule, Möwe, Habichte, Steinkauz, Uhu, Schleiereule, Pelikan, Schmutzgeier, Kormoran, Storch, Reiher, Wiedehopf, Fledermaus",
+         "ref": "DEU.14.12-DEU.14.18",
+         "role": "Nicht essen"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      },
+      {
+       "id": "s6",
+       "pattern": "series",
+       "subtype": "zwei Verbote am Schluss",
+       "range": "DEU.14.21",
+       "elements": [
+        {
+         "label": "nicht essen; dem Fremden in deinen Toren geben oder einem Ausländer verkaufen darfst du ihn",
+         "ref": "DEU.14.21",
+         "role": "Kadaver"
+        },
+        {
+         "label": "nicht in der Milch seiner Mutter kochen",
+         "ref": "DEU.14.21",
+         "role": "Zicklein"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "DEU.14.21",
+          "note": "Einen Grund für das Verbot mit dem Zicklein nennt der Text nicht."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "EXO.23.19",
+           "EXO.34.26"
+          ],
+          "note": "Dasselbe Verbot über das Zicklein."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
