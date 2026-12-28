@@ -1,0 +1,208 @@
+{
+ "id": "CORE-1SA-019-001-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.19.1-1SA.19.7",
+ "target": "TU-1SA-019-001-007",
+ "core_de": "Saul will David töten; Jonatan redet zu seinem Vater Gutes über David, und Saul schwört bei JHWH, dass David nicht getötet werden soll.",
+ "gist_de": "Saul will David töten. Sein Sohn Jonatan warnt David und fragt Saul, warum er David ohne Grund töten will. Saul schwört: «So wahr JHWH lebt: Er soll nicht getötet werden!», und David ist in Sauls Dienst wie früher.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Absicht – Warnung – Fürsprache – Schwur – Rückkehr",
+    "range": "1SA.19.1-1SA.19.7",
+    "elements": [
+     {
+      "label": "Saul redet mit seinem Sohn Jonatan und mit allen seinen Knechten davon, David zu töten; Jonatan hat grossen Gefallen an David",
+      "ref": "1SA.19.1",
+      "role": "Absicht"
+     },
+     {
+      "label": "Jonatan sagt David, dass Saul ihn töten will und dass er sich am Morgen versteckt halten soll; Jonatan will mit seinem Vater reden und es David berichten, wenn er etwas sieht",
+      "ref": "1SA.19.2-1SA.19.3",
+      "role": "Warnung"
+     },
+     {
+      "label": "Jonatan redet zu Saul Gutes über David",
+      "ref": "1SA.19.4-1SA.19.5",
+      "role": "Fürsprache",
+      "child": "s2"
+     },
+     {
+      "label": "Saul hört auf die Stimme Jonatans und schwört: «So wahr JHWH lebt: Er soll nicht getötet werden!»",
+      "ref": "1SA.19.6",
+      "role": "Schwur"
+     },
+     {
+      "label": "Jonatan berichtet David alles und bringt ihn zu Saul, und David ist in Sauls Dienst wie früher",
+      "ref": "1SA.19.7",
+      "role": "Rückkehr"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-JONATAN",
+       "to": "FIG-DAVID",
+       "ref": "1SA.19.2-1SA.19.3"
+      },
+      {
+       "who": "FIG-JONATAN",
+       "to": "FIG-SAUL",
+       "ref": "1SA.19.4-1SA.19.5"
+      },
+      {
+       "who": "FIG-SAUL",
+       "ref": "1SA.19.6"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "töten",
+       "refs": [
+        "1SA.19.1",
+        "1SA.19.2",
+        "1SA.19.5",
+        "1SA.19.6",
+        "1SA.19.11",
+        "1SA.19.15",
+        "1SA.19.17"
+       ],
+       "role": "in diesem Abschnitt in Sauls Absicht, Jonatans Warnung, seiner Frage und Sauls Schwur; danach bei den Boten und bei Michal"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "1SA.19.6",
+       "kind": "Schwur"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.19.10-1SA.19.11"
+       ],
+       "kind": "Vorausblick",
+       "note": "Dort will Saul David wieder töten; seinen Schwur erwähnt der Text dort nicht."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "argument",
+    "subtype": "Was Jonatan zu Saul sagt",
+    "range": "1SA.19.4-1SA.19.5",
+    "elements": [
+     {
+      "label": "Der König soll nicht gegen seinen Knecht David sündigen",
+      "ref": "1SA.19.4",
+      "role": "Bitte"
+     },
+     {
+      "label": "denn David hat nicht gegen Saul gesündigt, und seine Taten sind sehr gut für Saul",
+      "ref": "1SA.19.4",
+      "role": "Begründung"
+     },
+     {
+      "label": "David hat sein Leben aufs Spiel gesetzt und den Philister erschlagen, und JHWH hat für ganz Israel eine grosse Rettung geschaffen; Saul hat es gesehen und sich gefreut",
+      "ref": "1SA.19.5",
+      "role": "Erinnerung"
+     },
+     {
+      "label": "Warum will Saul gegen unschuldiges Blut sündigen, indem er David ohne Grund tötet?",
+      "ref": "1SA.19.5",
+      "role": "Frage"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "sündigen",
+       "refs": [
+        "1SA.19.4",
+        "1SA.19.5"
+       ],
+       "role": "dreimal: Saul soll nicht sündigen, David hat nicht gesündigt, warum will Saul sündigen"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.17.49-1SA.17.52"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort erschlägt David den Philister."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.19.1-1SA.19.3",
+   "text_de": "Saul redet davon, David zu töten; Jonatan hat grossen Gefallen an David und sagt ihm, dass er sich versteckt halten soll.",
+   "reason_de": "Anfang: Absicht und Warnung (Kriterien 1 und 3).",
+   "keywords": [
+    "davon, David zu töten",
+    "Mein Vater Saul will dich töten",
+    "bleib in einem Versteck"
+   ]
+  },
+  {
+   "reference": "1SA.19.4-1SA.19.5",
+   "text_de": "Jonatan sagt zu Saul, dass David nicht gegen ihn gesündigt hat, und fragt, warum Saul gegen unschuldiges Blut sündigen will.",
+   "reason_de": "Die Fürsprache in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "er hat nicht gegen dich gesündigt",
+    "er hat sein Leben aufs Spiel gesetzt",
+    "gegen unschuldiges Blut sündigen"
+   ]
+  },
+  {
+   "reference": "1SA.19.6-1SA.19.7",
+   "text_de": "Saul hört auf Jonatan und schwört, dass David nicht getötet werden soll; Jonatan bringt David zu Saul.",
+   "reason_de": "Wendepunkt und Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "Er soll nicht getötet werden",
+    "er war in seinem Dienst wie früher"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-SAUL",
+  "FIG-JONATAN",
+  "FIG-DAVID",
+  "FIG-KNECHTE-SAULS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.19.1-1SA.19.7",
+   "fingerprint": "1f2f85dcb275575d"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

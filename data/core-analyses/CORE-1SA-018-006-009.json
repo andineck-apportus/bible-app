@@ -1,0 +1,139 @@
+{
+ "id": "CORE-1SA-018-006-009",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.18.6-1SA.18.9",
+ "target": "TU-1SA-018-006-009",
+ "core_de": "Die Frauen Israels singen, dass Saul seine Tausende und David seine Zehntausende erschlagen hat. Saul wird sehr zornig und betrachtet David von jenem Tag an mit Misstrauen.",
+ "gist_de": "Die Frauen Israels singen: «Saul hat seine Tausende erschlagen und David seine Zehntausende!» Saul wird sehr zornig, sagt, dass David nur noch das Königtum fehlt, und betrachtet ihn von jenem Tag an mit Misstrauen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Heimkehr – Lied – Zorn – Misstrauen",
+    "range": "1SA.18.6-1SA.18.9",
+    "elements": [
+     {
+      "label": "Als David zurückkehrt, nachdem er den Philister erschlagen hat, ziehen die Frauen aus allen Städten Israels König Saul entgegen, mit Gesang und Reigentanz, mit Handtrommeln, mit Freude und mit Zimbeln",
+      "ref": "1SA.18.6",
+      "role": "Heimkehr"
+     },
+     {
+      "label": "Die Frauen singen im Wechsel von Saul und David",
+      "ref": "1SA.18.7",
+      "role": "Lied",
+      "child": "s2"
+     },
+     {
+      "label": "Saul wird sehr zornig; er sagt, dass sie David die Zehntausende gegeben haben und ihm die Tausende und dass David nur noch das Königtum fehlt",
+      "ref": "1SA.18.8",
+      "role": "Zorn"
+     },
+     {
+      "label": "Saul betrachtet David von jenem Tag an mit Misstrauen",
+      "ref": "1SA.18.9",
+      "role": "Misstrauen"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die Frauen, die spielen",
+       "ref": "1SA.18.7"
+      },
+      {
+       "who": "FIG-SAUL",
+       "ref": "1SA.18.8"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "1SA.18.6",
+       "note": "Die Septuaginta hat eine kürzere Fassung: Tanzende Frauen ziehen David entgegen (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.21.11",
+        "1SA.29.5"
+       ],
+       "kind": "Wiederaufnahme",
+       "note": "Bei den Philistern wird das Lied zweimal wieder angeführt."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "Saul ↔ David im Lied der Frauen",
+    "range": "1SA.18.7",
+    "elements": [
+     {
+      "label": "Saul → seine Tausende",
+      "ref": "1SA.18.7",
+      "role": "Saul"
+     },
+     {
+      "label": "David → seine Zehntausende",
+      "ref": "1SA.18.7",
+      "role": "David"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.18.6-1SA.18.7",
+   "text_de": "Die Frauen aus allen Städten Israels ziehen König Saul entgegen und singen: «Saul hat seine Tausende erschlagen und David seine Zehntausende!»",
+   "reason_de": "Auslöser und Erkennungsmoment (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "Saul hat seine Tausende erschlagen und David seine Zehntausende"
+   ]
+  },
+  {
+   "reference": "1SA.18.8-1SA.18.9",
+   "text_de": "Saul wird sehr zornig, sagt, dass David nur noch das Königtum fehlt, und betrachtet ihn von jenem Tag an mit Misstrauen.",
+   "reason_de": "Wendepunkt im Verhältnis von Saul und David (Kriterien 1 und 3).",
+   "keywords": [
+    "Saul wurde sehr zornig",
+    "Nun fehlt ihm nur noch das Königtum",
+    "mit Misstrauen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-SAUL",
+  "FIG-DAVID"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.18.6-1SA.18.9",
+   "fingerprint": "0c425bf7629dd076"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

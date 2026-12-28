@@ -1,0 +1,155 @@
+{
+ "id": "CORE-1SA-018-017-019",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.18.17-1SA.18.19",
+ "target": "TU-1SA-018-017-019",
+ "core_de": "Saul sagt David seine ältere Tochter Merab zur Frau zu und sagt sich dabei, dass die Hand der Philister gegen David sein soll. Zu der Zeit, als Merab David gegeben werden soll, wird sie Adriël zur Frau gegeben.",
+ "gist_de": "Saul sagt David seine ältere Tochter Merab zur Frau zu; er sagt sich, dass die Hand der Philister gegen David sein soll. Zu der Zeit, als Merab David gegeben werden soll, wird sie Adriël zur Frau gegeben.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Zusage – Antwort – Ausgang",
+    "range": "1SA.18.17-1SA.18.19",
+    "elements": [
+     {
+      "label": "Saul sagt David seine ältere Tochter Merab zur Frau zu",
+      "ref": "1SA.18.17",
+      "role": "Zusage",
+      "child": "s2"
+     },
+     {
+      "label": "David fragt, wer er ist, was sein Leben und was die Sippe seines Vaters in Israel ist, dass er der Schwiegersohn des Königs werden soll",
+      "ref": "1SA.18.18",
+      "role": "Antwort"
+     },
+     {
+      "label": "Zu der Zeit, als Merab David gegeben werden soll, wird sie Adriël, dem Meholatiter, zur Frau gegeben",
+      "ref": "1SA.18.19",
+      "role": "Ausgang"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SAUL",
+       "to": "FIG-DAVID",
+       "ref": "1SA.18.17"
+      },
+      {
+       "who": "FIG-DAVID",
+       "to": "FIG-SAUL",
+       "ref": "1SA.18.18"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "1SA.18.19",
+       "note": "Saul hat Merab David zugesagt, und sie wird einem anderen gegeben; warum, sagt der Text nicht."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "1SA.18.17-1SA.18.19",
+       "note": "In der verglichenen Ausgabe der Septuaginta (Swete) fehlen diese Verse (Entscheid bei 18,1)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.17.25"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort sagen die Männer Israels, dass der König seine Tochter dem geben wird, der den Philister erschlägt; hier ist davon nicht die Rede."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Was Saul zu David sagt ↔ was er sich sagt",
+    "range": "1SA.18.17",
+    "elements": [
+     {
+      "label": "Zu David: Er gibt ihm Merab zur Frau; David soll ihm nur ein tüchtiger Mann sein und die Kriege JHWHs führen",
+      "ref": "1SA.18.17",
+      "role": "Was Saul sagt"
+     },
+     {
+      "label": "Zu sich: Nicht seine Hand soll gegen David sein, sondern die Hand der Philister",
+      "ref": "1SA.18.17",
+      "role": "Was Saul sich sagt"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "die Hand der Philister",
+       "refs": [
+        "1SA.18.17",
+        "1SA.18.21",
+        "1SA.18.25"
+       ],
+       "role": "steht bei Merab und zweimal bei Michal, immer als das, was Saul sich sagt oder plant"
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.18.17",
+   "text_de": "Saul sagt David seine ältere Tochter Merab zur Frau zu; David soll die Kriege JHWHs führen, und Saul sagt sich, dass die Hand der Philister gegen David sein soll.",
+   "reason_de": "Was Saul sagt und was er sich sagt, in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "sie gebe ich dir zur Frau",
+    "die Hand der Philister soll gegen ihn sein"
+   ]
+  },
+  {
+   "reference": "1SA.18.18-1SA.18.19",
+   "text_de": "David fragt, wer er ist, dass er der Schwiegersohn des Königs werden soll; zu der Zeit, als Merab David gegeben werden soll, wird sie Adriël zur Frau gegeben.",
+   "reason_de": "Antwort und Ausgang (Kriterium 3).",
+   "keywords": [
+    "Wer bin ich",
+    "wurde sie Adriël, dem Meholatiter, zur Frau gegeben"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-SAUL",
+  "FIG-DAVID",
+  "FIG-MERAB"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.18.17-1SA.18.19",
+   "fingerprint": "eb065a6007b106f2"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

@@ -1,0 +1,235 @@
+{
+ "id": "CORE-1SA-017-001-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.17.1-1SA.17.11",
+ "target": "TU-1SA-017-001-011",
+ "core_de": "Goliat, ein Einzelkämpfer der Philister aus Gat, verhöhnt die Schlachtreihen Israels und verlangt einen Mann, der mit ihm kämpft: Das Volk dessen, der erschlagen wird, soll dem anderen als Knechte dienen. Saul und ganz Israel erschrecken und fürchten sich sehr.",
+ "gist_de": "Goliat, ein Einzelkämpfer der Philister, verlangt von Israel einen Mann: Erschlägt dieser ihn, werden die Philister Israels Knechte sein; erschlägt Goliat ihn, wird Israel ihnen dienen. Saul und ganz Israel erschrecken und fürchten sich sehr.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Heere – Einzelkämpfer – Rede – Furcht",
+    "range": "1SA.17.1-1SA.17.11",
+    "elements": [
+     {
+      "label": "Die Philister versammeln ihre Heere bei Socho in Juda und lagern zwischen Socho und Aseka; Saul und die Männer Israels lagern im Terebinthental und stellen sich zum Kampf auf",
+      "ref": "1SA.17.1-1SA.17.2",
+      "role": "Heere"
+     },
+     {
+      "label": "Die Philister stehen auf dem Berg auf der einen Seite, Israel auf dem Berg auf der anderen; das Tal liegt zwischen ihnen",
+      "ref": "1SA.17.3",
+      "role": "Lage"
+     },
+     {
+      "label": "Goliat aus Gat, sechs Ellen und eine Spanne gross, tritt aus den Lagern der Philister heraus",
+      "ref": "1SA.17.4-1SA.17.7",
+      "role": "Einzelkämpfer",
+      "child": "s2"
+     },
+     {
+      "label": "Goliat ruft den Schlachtreihen Israels zu, dass sie einen Mann auswählen sollen, der mit ihm kämpft",
+      "ref": "1SA.17.8-1SA.17.10",
+      "role": "Rede",
+      "child": "s3"
+     },
+     {
+      "label": "Saul und ganz Israel hören die Worte des Philisters, erschrecken und fürchten sich sehr",
+      "ref": "1SA.17.11",
+      "role": "Furcht"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOLIAT",
+       "to": "die Schlachtreihen Israels",
+       "ref": "1SA.17.8-1SA.17.10"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "verhöhnen",
+       "refs": [
+        "1SA.17.10",
+        "1SA.17.25",
+        "1SA.17.26",
+        "1SA.17.36",
+        "1SA.17.45"
+       ],
+       "role": "hier sagt es Goliat von sich; später sagen es die Männer Israels und David von ihm"
+      },
+      {
+       "word": "Schlachtreihe",
+       "refs": [
+        "1SA.17.8",
+        "1SA.17.10",
+        "1SA.17.26",
+        "1SA.17.36",
+        "1SA.17.45"
+       ],
+       "role": "Goliat ruft den Schlachtreihen Israels zu; David nennt sie die Schlachtreihen des lebendigen Gottes"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "1SA.17.4",
+       "note": "Die Septuaginta und ein Text vom Toten Meer (4Q51) haben vier Ellen und eine Spanne (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.17.51-1SA.17.52"
+       ],
+       "kind": "Vorausblick",
+       "note": "Dort fliehen die Philister, als Goliat tot ist; davon, dass sie Knechte sein werden, ist nicht mehr die Rede."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Rüstung und Waffen Goliats",
+    "range": "1SA.17.5-1SA.17.7",
+    "elements": [
+     {
+      "label": "Helm aus Bronze auf dem Kopf",
+      "ref": "1SA.17.5",
+      "role": "Helm"
+     },
+     {
+      "label": "Schuppenpanzer: 5000 Schekel Bronze",
+      "ref": "1SA.17.5",
+      "role": "Panzer"
+     },
+     {
+      "label": "Beinschienen aus Bronze an den Beinen",
+      "ref": "1SA.17.6",
+      "role": "Beinschienen"
+     },
+     {
+      "label": "Wurfspiess aus Bronze zwischen den Schultern",
+      "ref": "1SA.17.6",
+      "role": "Wurfspiess"
+     },
+     {
+      "label": "Speer: der Schaft wie ein Weberbaum, die Spitze 600 Schekel Eisen",
+      "ref": "1SA.17.7",
+      "role": "Speer"
+     },
+     {
+      "label": "Der Schildträger geht vor ihm her",
+      "ref": "1SA.17.7",
+      "role": "Schild"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "1SA.17.6",
+       "note": "Was für eine Waffe mit «Wurfspiess» gemeint ist, ist nicht sicher (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Wer erschlägt wen → wer dient wem",
+    "range": "1SA.17.9",
+    "elements": [
+     {
+      "label": "Kann der Mann mit Goliat kämpfen und erschlägt ihn → die Philister werden Knechte Israels sein",
+      "ref": "1SA.17.9",
+      "role": "Wenn der Mann siegt"
+     },
+     {
+      "label": "Ist Goliat dem Mann überlegen und erschlägt ihn → Israel wird Knecht der Philister sein und ihnen dienen müssen",
+      "ref": "1SA.17.9",
+      "role": "Wenn Goliat siegt"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "1SA.17.9",
+       "kind": "Bedingung und Folge, von Goliat angeboten"
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.17.1-1SA.17.3",
+   "text_de": "Die Philister und Israel stehen auf zwei Bergen einander gegenüber, und das Tal liegt zwischen ihnen.",
+   "reason_de": "Anfang: die Lage (Kriterium 3).",
+   "keywords": [
+    "auf dem Berg auf der einen Seite",
+    "das Tal lag zwischen ihnen"
+   ]
+  },
+  {
+   "reference": "1SA.17.4-1SA.17.10",
+   "text_de": "Goliat aus Gat, sechs Ellen und eine Spanne gross und schwer gerüstet, verhöhnt die Schlachtreihen Israels und verlangt einen Mann: Kann dieser mit ihm kämpfen und erschlägt ihn, werden die Philister Israels Knechte sein; ist Goliat ihm überlegen und erschlägt ihn, wird Israel den Philistern dienen.",
+   "reason_de": "Auslöser der ganzen Erzählung, in wörtlicher Rede (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "ein Einzelkämpfer",
+    "Er hiess Goliat",
+    "Wählt euch einen Mann aus",
+    "die Schlachtreihen Israels verhöhnt"
+   ]
+  },
+  {
+   "reference": "1SA.17.11",
+   "text_de": "Saul und ganz Israel hören die Worte des Philisters, erschrecken und fürchten sich sehr.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "sie erschraken und fürchteten sich sehr"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Gewichte von Panzer und Speerspitze (17,5.7) stehen nur in der Struktur"
+ ],
+ "persons": [
+  "FIG-GOLIAT",
+  "FIG-PHILISTER",
+  "FIG-SAUL",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-TEREBINTHENTAL"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.17.1-1SA.17.11",
+   "fingerprint": "c38e2c0c55c7e792"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

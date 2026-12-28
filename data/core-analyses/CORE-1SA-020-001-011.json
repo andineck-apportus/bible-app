@@ -1,0 +1,227 @@
+{
+ "id": "CORE-1SA-020-001-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.20.1-1SA.20.11",
+ "target": "TU-1SA-020-001-011",
+ "core_de": "David sagt zu Jonatan, dass Saul ihm nach dem Leben trachtet, und will am Neumond beim Essen fehlen. An Sauls Antwort soll Jonatan erkennen, ob David in Sicherheit ist oder ob das Böse von Saul beschlossen ist.",
+ "gist_de": "David sagt zu Jonatan, dass Saul ihm nach dem Leben trachtet, und will am Neumond beim Essen fehlen: Sagt Saul: «Gut!», ist David in Sicherheit; wird Saul sehr zornig, ist das Böse von ihm beschlossen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "David und Jonatan",
+    "range": "1SA.20.1-1SA.20.11",
+    "elements": [
+     {
+      "label": "flieht aus Najot in Rama und fragt Jonatan, was er getan hat und was seine Schuld und seine Sünde vor Saul ist, dass Saul ihm nach dem Leben trachtet",
+      "ref": "1SA.20.1",
+      "role": "David"
+     },
+     {
+      "label": "sagt, dass das undenkbar ist: David wird nicht sterben; sein Vater tut nichts Grosses oder Kleines, ohne es ihn wissen zu lassen",
+      "ref": "1SA.20.2",
+      "role": "Jonatan"
+     },
+     {
+      "label": "schwört: Saul weiss, dass David Gunst in Jonatans Augen gefunden hat, und hat sich gesagt, dass Jonatan es nicht wissen soll, weil es ihn sonst schmerzt; zwischen David und dem Tod ist nur noch ein Schritt",
+      "ref": "1SA.20.3",
+      "role": "David"
+     },
+     {
+      "label": "sagt, dass er für David tun will, was David auch sagt",
+      "ref": "1SA.20.4",
+      "role": "Jonatan"
+     },
+     {
+      "label": "sagt: Am Neumond sollte er mit dem König beim Essen sitzen; er will sich aber bis zum dritten Abend auf dem Feld verstecken, und wenn Saul ihn vermisst, soll Jonatan sagen, dass David dringend gebeten hat, zum jährlichen Schlachtopfer der Sippe nach Betlehem eilen zu dürfen",
+      "ref": "1SA.20.5-1SA.20.6",
+      "role": "David"
+     },
+     {
+      "label": "sagt, woran Jonatan erkennen soll, was Saul beschlossen hat",
+      "ref": "1SA.20.7",
+      "role": "David",
+      "child": "s2"
+     },
+     {
+      "label": "bittet um Treue, denn Jonatan hat ihn mit sich in einen Bund JHWHs gebracht; wenn aber eine Schuld an David ist, soll Jonatan ihn töten; David fragt, warum Jonatan ihn zu Saul bringen sollte",
+      "ref": "1SA.20.8",
+      "role": "David"
+     },
+     {
+      "label": "sagt, dass das undenkbar ist: Wenn er erfährt, dass das Böse von seinem Vater beschlossen ist, sollte er es David dann nicht berichten?",
+      "ref": "1SA.20.9",
+      "role": "Jonatan"
+     },
+     {
+      "label": "fragt, wer es ihm berichtet, wenn Saul Jonatan etwas Hartes antwortet",
+      "ref": "1SA.20.10",
+      "role": "David"
+     },
+     {
+      "label": "sagt, dass sie auf das Feld hinausgehen wollen, und die beiden gehen hinaus",
+      "ref": "1SA.20.11",
+      "role": "Jonatan"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-DAVID",
+       "to": "FIG-JONATAN",
+       "refs": [
+        "1SA.20.1",
+        "1SA.20.3",
+        "1SA.20.5-1SA.20.8",
+        "1SA.20.10"
+       ]
+      },
+      {
+       "who": "FIG-JONATAN",
+       "to": "FIG-DAVID",
+       "refs": [
+        "1SA.20.2",
+        "1SA.20.4",
+        "1SA.20.9",
+        "1SA.20.11"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "beschlossen",
+       "refs": [
+        "1SA.20.7",
+        "1SA.20.9",
+        "1SA.20.33"
+       ],
+       "role": "zuerst sagt es David, dann Jonatan als Möglichkeit; in 20,33 erkennt Jonatan, dass es so ist"
+      },
+      {
+       "word": "Treue",
+       "refs": [
+        "1SA.20.8",
+        "1SA.20.14",
+        "1SA.20.15"
+       ],
+       "role": "hier bittet David Jonatan darum, danach Jonatan David"
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "1SA.20.10",
+       "note": "Auf Davids Frage, wer es ihm berichtet, antwortet Jonatan hier noch nicht; auf dem Feld vereinbart er das Zeichen (20,18–22)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.18.3"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort schliessen Jonatan und David den Bund, an den David erinnert."
+      },
+      {
+       "refs": [
+        "1SA.19.1-1SA.19.6"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort hat Saul mit Jonatan davon geredet, David zu töten, und danach geschworen, dass David nicht getötet werden soll. Darauf geht Jonatan hier nicht ein."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Was Saul sagt → was es heisst",
+    "range": "1SA.20.7",
+    "elements": [
+     {
+      "label": "Sagt Saul: «Gut!» → David ist in Sicherheit",
+      "ref": "1SA.20.7",
+      "role": "Wenn Saul zustimmt"
+     },
+     {
+      "label": "Wird Saul sehr zornig → das Böse ist von ihm beschlossen",
+      "ref": "1SA.20.7",
+      "role": "Wenn Saul zornig wird"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "1SA.20.7",
+       "kind": "Bedingung und Folge"
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.20.1-1SA.20.4",
+   "text_de": "David fragt Jonatan, was er getan hat, dass Saul ihm nach dem Leben trachtet; Jonatan hält das für undenkbar, David aber schwört, dass zwischen ihm und dem Tod nur noch ein Schritt ist.",
+   "reason_de": "Anfang: Klage und Widerspruch in wörtlicher Rede (Kriterien 1 bis 3).",
+   "keywords": [
+    "Was habe ich getan",
+    "Das ist undenkbar",
+    "Zwischen mir und dem Tod ist nur noch ein Schritt"
+   ]
+  },
+  {
+   "reference": "1SA.20.5-1SA.20.7",
+   "text_de": "David will am Neumond nicht mit dem König essen; an Sauls Antwort soll Jonatan erkennen, ob David in Sicherheit ist oder ob das Böse beschlossen ist.",
+   "reason_de": "Der Plan mit beiden Möglichkeiten (Kriterien 1 und 3).",
+   "keywords": [
+    "morgen ist Neumond",
+    "dann ist dein Knecht in Sicherheit",
+    "dass das Böse von ihm beschlossen ist"
+   ]
+  },
+  {
+   "reference": "1SA.20.8-1SA.20.9",
+   "text_de": "David bittet Jonatan um Treue, denn Jonatan hat ihn mit sich in einen Bund JHWHs gebracht; Jonatan sagt, dass er es David berichten würde.",
+   "reason_de": "Der Bund als Grund der Bitte (Kriterien 1 und 2).",
+   "keywords": [
+    "erweise deinem Knecht Treue",
+    "in einen Bund JHWHs gebracht",
+    "sollte ich es dir dann nicht berichten"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-JONATAN"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.20.1-1SA.20.11",
+   "fingerprint": "51259a7495b39e9b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

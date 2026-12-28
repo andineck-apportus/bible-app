@@ -49,6 +49,18 @@
      }
     ],
     "features": {
+     "speakers": [
+      {
+       "who": "die Leute, die Saul von früher kennen",
+       "to": "einander",
+       "ref": "1SA.10.11"
+      },
+      {
+       "who": "ein Mann von dort",
+       "ref": "1SA.10.12",
+       "note": "An wen er seine Rückfrage richtet, sagt der Text nicht."
+      }
+     ],
      "leitwort": [
       {
        "word": "Prophet, prophetisch reden",
@@ -124,7 +136,7 @@
      {
       "label": "sagt, dass die Eselinnen gefunden sind; was Samuel vom Königtum gesagt hat, berichtet er nicht",
       "ref": "1SA.10.16",
-      "role": "Saul: Teil der Antwort"
+      "role": "Saul: Antwort"
      }
     ],
     "features": {
@@ -206,11 +218,160 @@
   "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Struktur und das Gespräch mit dem Onkel an 10,9–16 geprüft: Verwandlung, Zeichen, Sprichwort und das Verschwiegene stimmen; die Rückfrage in 10,12 bleibt offen. Verweis auf [[1SA.19.24]] nachgelesen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur: die Leute und der Mann von dort als Sprecher ergänzt (10,11–12)",
+   "Struktur 10,16: Rolle «Saul: Antwort» statt «Teil der Antwort»"
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-28",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Herz – Propheten – Sprichwort – Onkel",
+       "range": "1SA.10.9-1SA.10.16",
+       "elements": [
+        {
+         "label": "Als Saul von Samuel weggeht, verwandelt Gott sein Herz in ein anderes; all die Zeichen treffen an jenem Tag ein",
+         "ref": "1SA.10.9",
+         "role": "Verwandlung"
+        },
+        {
+         "label": "In Gibea kommt Saul eine Schar Propheten entgegen; der Geist Gottes durchdringt ihn, und er redet mitten unter ihnen prophetisch",
+         "ref": "1SA.10.10",
+         "role": "Unter den Propheten"
+        },
+        {
+         "label": "Die Leute, die Saul von früher kennen, fragen, was mit ihm geschehen ist; ein Mann fragt: «Und wer ist ihr Vater?» Es wird zum Sprichwort: «Ist auch Saul unter den Propheten?»",
+         "ref": "1SA.10.11-1SA.10.12",
+         "role": "Sprichwort"
+        },
+        {
+         "label": "Saul hört auf, prophetisch zu reden, und kommt zur Kulthöhe",
+         "ref": "1SA.10.13",
+         "role": "Übergang"
+        },
+        {
+         "label": "Saul redet mit seinem Onkel",
+         "ref": "1SA.10.14-1SA.10.16",
+         "role": "Onkel",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Prophet, prophetisch reden",
+          "refs": [
+           "1SA.10.5",
+           "1SA.10.6",
+           "1SA.10.10",
+           "1SA.10.11",
+           "1SA.10.12",
+           "1SA.10.13"
+          ],
+          "role": "zuerst in Samuels Ankündigung, dann in dem, was geschieht und was die Leute sagen"
+         },
+         {
+          "word": "verwandeln",
+          "refs": [
+           "1SA.10.6",
+           "1SA.10.9"
+          ],
+          "role": "angekündigt in 10,6 und erzählt in 10,9"
+         }
+        ],
+        "weight": [
+         {
+          "ref": "1SA.10.9-1SA.10.12",
+          "note": "Nur die Begegnung mit den Propheten wird erzählt; von den anderen Zeichen steht nur, dass sie eintreffen."
+         }
+        ],
+        "open_end": [
+         {
+          "ref": "1SA.10.12",
+          "note": "Was die Rückfrage «Und wer ist ihr Vater?» meint, bleibt offen (Entscheid beim Vers)."
+         },
+         {
+          "ref": "1SA.10.16",
+          "note": "Warum Saul seinem Onkel nichts vom Königtum berichtet, sagt der Text nicht."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "1SA.19.24"
+          ],
+          "kind": "Vorausblick",
+          "note": "Dasselbe Sprichwort steht dort mit einer anderen Geschichte."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "dialogue",
+       "subtype": "Frage – Antwort – Bitte – Antwort",
+       "range": "1SA.10.14-1SA.10.16",
+       "elements": [
+        {
+         "label": "fragt Saul und seinen Diener, wohin sie gegangen sind",
+         "ref": "1SA.10.14",
+         "role": "Onkel: Frage"
+        },
+        {
+         "label": "sagt, dass sie die Eselinnen gesucht haben und zu Samuel gegangen sind",
+         "ref": "1SA.10.14",
+         "role": "Saul: Antwort"
+        },
+        {
+         "label": "will wissen, was Samuel zu ihnen gesagt hat",
+         "ref": "1SA.10.15",
+         "role": "Onkel: Bitte"
+        },
+        {
+         "label": "sagt, dass die Eselinnen gefunden sind; was Samuel vom Königtum gesagt hat, berichtet er nicht",
+         "ref": "1SA.10.16",
+         "role": "Saul: Teil der Antwort"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Sauls Onkel",
+          "to": "Saul und sein Diener",
+          "refs": [
+           "1SA.10.14",
+           "1SA.10.15"
+          ]
+         },
+         {
+          "who": "FIG-SAUL",
+          "to": "sein Onkel",
+          "refs": [
+           "1SA.10.14",
+           "1SA.10.16"
+          ]
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      }
+     ]
+    },
     "persons": [
      "FIG-SAUL",
      "FIG-GOTT"

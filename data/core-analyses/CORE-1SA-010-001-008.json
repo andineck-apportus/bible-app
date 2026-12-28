@@ -114,7 +114,7 @@
       "role": "Zweite Begegnung"
      },
      {
-      "label": "Gibea Gottes: eine Schar Propheten mit Harfe, Handtrommel, Flöte und Leier → der Geist JHWHs wird Saul durchdringen, er wird mit ihnen prophetisch reden und in einen anderen Mann verwandelt werden",
+      "label": "Gibea Gottes, wo die Posten der Philister sind: eine Schar Propheten mit Harfe, Handtrommel, Flöte und Leier → der Geist JHWHs wird Saul durchdringen, er wird mit ihnen prophetisch reden und in einen anderen Mann verwandelt werden",
       "ref": "1SA.10.5-1SA.10.6",
       "role": "Dritte Begegnung"
      }
@@ -180,10 +180,7 @@
   "FIG-GOTT",
   "FIG-PROPHETENGRUPPE-SAMUEL"
  ],
- "places": [
-  "FIG-ORT-GILGAL",
-  "FIG-ORT-BETH-EL"
- ],
+ "places": [],
  "basis": [
   {
    "field": "text_de",
@@ -191,21 +188,167 @@
    "fingerprint": "acc30e89108821b2"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-12-28",
+  "asserted_at": "2026-12-29",
   "first_asserted_at": "2026-12-28",
   "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Struktur und Aufträge an 10,1–8 geprüft: Die Begegnungen und das Durchdringen durch den Geist stehen als Ankündigung, 10,7–8 als Auftrag. Verweis auf [[1SA.13.8]] nachgelesen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur 10,5: die Posten der Philister ergänzt",
+   "Zusammenfassung in beiden Sprachen: «Saul wird … prophetisch reden» statt «er», das den Geist meinen konnte (10,6)",
+   "places: Gilgal und Beth-El gestrichen; sie kommen nur in der Ankündigung Samuels vor, der Abschnitt spielt nicht dort (Regel 25)"
+  ]
  },
  "revision_log": [
   {
    "date": "2026-12-28",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Salbung – Zeichen – Aufträge",
+       "range": "1SA.10.1-1SA.10.8",
+       "elements": [
+        {
+         "label": "Samuel giesst Saul Öl über den Kopf, küsst ihn und sagt: JHWH hat ihn zum Fürsten über sein Erbteil gesalbt",
+         "ref": "1SA.10.1",
+         "role": "Salbung"
+        },
+        {
+         "label": "Samuel sagt, wem Saul auf dem Weg begegnen wird",
+         "ref": "1SA.10.2-1SA.10.6",
+         "role": "Zeichen",
+         "child": "s2"
+        },
+        {
+         "label": "Wenn diese Zeichen eintreffen → soll Saul tun, was seine Hand findet; denn Gott ist mit ihm",
+         "ref": "1SA.10.7",
+         "role": "Auftrag"
+        },
+        {
+         "label": "Saul soll nach Gilgal hinabgehen und sieben Tage warten, bis Samuel kommt, um Opfer darzubringen, und ihm mitteilt, was er tun soll",
+         "ref": "1SA.10.8",
+         "role": "Auftrag für Gilgal"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-SAMUEL",
+          "to": "FIG-SAUL",
+          "ref": "1SA.10.1-1SA.10.8",
+          "note": "In diesem Abschnitt redet nur Samuel; eine Antwort Sauls steht nicht da."
+         }
+        ],
+        "modality": [
+         {
+          "ref": "1SA.10.2-1SA.10.6",
+          "kind": "Ankündigung"
+         },
+         {
+          "ref": "1SA.10.7-1SA.10.8",
+          "kind": "Auftrag"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "zum Fürsten salben",
+          "refs": [
+           "1SA.9.16",
+           "1SA.10.1"
+          ],
+          "role": "in 9,16 als Auftrag JHWHs an Samuel, hier als Wort Samuels zu Saul"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "1SA.10.1",
+          "note": "Samuel sagt «Fürst», nicht «König» (Entscheid beim Vers)."
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "1SA.10.1",
+          "note": "Septuaginta und sahidisch-koptische Übersetzung haben hier eine längere Rede Samuels (Entscheid beim Vers)."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "1SA.13.8"
+          ],
+          "kind": "Vorausblick",
+          "note": "Dort wartet Saul in Gilgal sieben Tage. Wie sich das zum Treffen in Gilgal in [[1SA.11.14]] verhält, sagt der Text nicht."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "route",
+       "subtype": "Stationen: wem Saul begegnet → was geschieht",
+       "range": "1SA.10.2-1SA.10.6",
+       "elements": [
+        {
+         "label": "Beim Grab Rahels, bei Zelzach: zwei Männer → sagen, dass die Eselinnen gefunden sind und der Vater sich Sorgen um Saul und den Diener macht",
+         "ref": "1SA.10.2",
+         "role": "Erste Begegnung"
+        },
+        {
+         "label": "Eiche Tabor: drei Männer auf dem Weg zu Gott nach Beth-El → geben Saul zwei Brote, und er soll sie annehmen",
+         "ref": "1SA.10.3-1SA.10.4",
+         "role": "Zweite Begegnung"
+        },
+        {
+         "label": "Gibea Gottes: eine Schar Propheten mit Harfe, Handtrommel, Flöte und Leier → der Geist JHWHs wird Saul durchdringen, er wird mit ihnen prophetisch reden und in einen anderen Mann verwandelt werden",
+         "ref": "1SA.10.5-1SA.10.6",
+         "role": "Dritte Begegnung"
+        }
+       ],
+       "features": {
+        "numbers": [
+         {
+          "ref": "1SA.10.3",
+          "note": "Drei Männer tragen drei Zicklein, drei runde Brote und einen Krug Wein."
+         }
+        ],
+        "open_end": [
+         {
+          "ref": "1SA.10.5",
+          "note": "Mit «Gibea Gottes» ist wohl Sauls Wohnort Gibea gemeint; sicher ist das nicht, möglich ist auch «Hügel Gottes» (Entscheid beim Vers)."
+         }
+        ]
+       },
+       "visual": "map",
+       "basis": "text"
+      }
+     ]
+    },
     "persons": [
      "FIG-SAMUEL",
      "FIG-SAUL",
      "FIG-GOTT"
+    ]
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "places": [
+     "FIG-ORT-GILGAL",
+     "FIG-ORT-BETH-EL"
     ]
    }
   }
