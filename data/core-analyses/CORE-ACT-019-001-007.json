@@ -1,0 +1,182 @@
+{
+ "id": "CORE-ACT-019-001-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.19.1-ACT.19.7",
+ "target": "TU-ACT-019-001-007",
+ "core_de": "Paulus trifft in Ephesus etwa zwölf Jünger, die nur die Taufe des Johannes kennen; sie lassen sich auf den Namen des Herrn Jesus taufen, und als Paulus ihnen die Hände auflegt, kommt der Heilige Geist auf sie.",
+ "gist_de": "Etwa zwölf Jünger, die nur die Taufe des Johannes kennen, lassen sich auf den Namen des Herrn Jesus taufen; Paulus legt ihnen die Hände auf, und der Heilige Geist kommt auf sie.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Gespräch und Handlung",
+    "range": "ACT.19.1-ACT.19.7",
+    "elements": [
+     {
+      "label": "Paulus kommt nach Ephesus und findet einige Jünger",
+      "ref": "ACT.19.1",
+      "role": "Lage"
+     },
+     {
+      "label": "Fragen und Antworten",
+      "ref": "ACT.19.2-ACT.19.4",
+      "role": "Gespräch",
+      "child": "s2"
+     },
+     {
+      "label": "Taufe auf den Namen des Herrn Jesus",
+      "ref": "ACT.19.5",
+      "role": "Folge"
+     },
+     {
+      "label": "Handauflegung: Der Heilige Geist kommt auf sie, sie reden in Sprachen und prophetisch",
+      "ref": "ACT.19.6",
+      "role": "Ziel"
+     },
+     {
+      "label": "Im Ganzen etwa zwölf Männer",
+      "ref": "ACT.19.7",
+      "role": "Angabe zum Schluss"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "ACT.19.1",
+       "note": "«Jünger» heissen in der Apostelgeschichte sonst die, die zu Jesus gehören; wessen Jünger sie sind, steht hier nicht da, und sie kennen nur die Taufe des Johannes."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "ACT.8.16",
+        "ACT.8.17"
+       ],
+       "note": "Auch in Samaria kommt der Heilige Geist bei der Handauflegung nach der Taufe"
+      },
+      {
+       "ref": "ACT.10.44-ACT.10.48",
+       "note": "Bei Kornelius kommt er vor der Taufe"
+      },
+      {
+       "ref": "ACT.18.25",
+       "note": "Apollos kennt nur die Taufe des Johannes"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Zwei Fragen und eine Erklärung",
+    "range": "ACT.19.2-ACT.19.4",
+    "elements": [
+     {
+      "label": "Habt ihr heiligen Geist empfangen? – Nein, wir haben nicht einmal gehört, ob es heiligen Geist gibt",
+      "ref": "ACT.19.2",
+      "role": "Frage 1 und Antwort"
+     },
+     {
+      "label": "Worauf seid ihr getauft? – Auf die Taufe des Johannes",
+      "ref": "ACT.19.3",
+      "role": "Frage 2 und Antwort"
+     },
+     {
+      "label": "Johannes: Taufe der Umkehr; das Volk soll an den glauben, der nach ihm kommt, an Jesus",
+      "ref": "ACT.19.4",
+      "role": "Erklärung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "ref": "ACT.19.2-ACT.19.4",
+       "who": "Paulus",
+       "to": "die Jünger in Ephesus"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.19.1-ACT.19.3",
+   "text_de": "Paulus fragt einige Jünger in Ephesus, ob sie heiligen Geist empfangen haben; sie haben nicht einmal gehört, ob es heiligen Geist gibt, und sind auf die Taufe des Johannes getauft.",
+   "reason_de": "Frage, die den Abschnitt eröffnet (Kriterien 1 und 2).",
+   "keywords": [
+    "einige Jünger",
+    "heiligen Geist empfangen",
+    "Auf die Taufe des Johannes"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "ACT.19.4",
+   "text_de": "Paulus sagt, Johannes habe mit einer Taufe der Umkehr getauft und das Volk an den gewiesen, der nach ihm kommt, an Jesus.",
+   "reason_de": "Erklärung, die zur Taufe führt (Kriterien 2 und 4).",
+   "keywords": [
+    "einer Taufe der Umkehr",
+    "der nach ihm kommt"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "ACT.19.5-ACT.19.7",
+   "text_de": "Sie lassen sich auf den Namen des Herrn Jesus taufen; Paulus legt ihnen die Hände auf, der Heilige Geist kommt auf sie, und sie reden in Sprachen und prophetisch.",
+   "reason_de": "Ziel des Abschnitts (Kriterien 1 und 2).",
+   "keywords": [
+    "auf den Namen des Herrn Jesus taufen",
+    "die Hände auflegte",
+    "der Heilige Geist"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wessen Jünger sie bis dahin sind – sagt der Text nicht; als Deutung in der Struktur."
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-JUENGER",
+  "FIG-JOHANNES-TAEUFER",
+  "FIG-HEILIGER-GEIST"
+ ],
+ "places": [
+  "FIG-ORT-STADT"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.19.1-ACT.19.7",
+   "fingerprint": "1704d2d212b8e07c"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Fragen, Antworten, Taufe und Handauflegung stehen in der richtigen Reihenfolge; wessen Jünger die Männer sind, bleibt offen. Zusammenfassung in beiden Sprachen geprüft.",
+  "changes_de": [
+   "Erster Moment und Struktur: «nicht einmal davon gehört» → «nicht einmal gehört, ob es heiligen Geist gibt», wie in [[ACT.19.2]]."
+  ]
+ }
+}

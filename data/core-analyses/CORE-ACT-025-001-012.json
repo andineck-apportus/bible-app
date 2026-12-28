@@ -1,0 +1,248 @@
+{
+ "id": "CORE-ACT-025-001-012",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.25.1-ACT.25.12",
+ "target": "TU-ACT-025-001-012",
+ "core_de": "Die Ankläger können Paulus nichts beweisen; Festus will den Juden eine Gunst erweisen und fragt ihn, ob er sich in Jerusalem richten lassen wolle, doch Paulus beruft sich auf den Kaiser, und Festus bestimmt, dass er zum Kaiser gehen wird.",
+ "gist_de": "Die Ankläger können Paulus nichts beweisen; als Festus ihn fragt, ob er sich in Jerusalem richten lassen wolle, beruft er sich auf den Kaiser.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Jerusalem – Cäsarea",
+    "range": "ACT.25.1-ACT.25.12",
+    "elements": [
+     {
+      "label": "Jerusalem: Die Hohepriester und die ersten Männer der Juden klagen Paulus an und bitten, ihn nach Jerusalem holen zu lassen; sie planen, ihn unterwegs umzubringen",
+      "ref": "ACT.25.1-ACT.25.3",
+      "role": "Bitte und Absicht"
+     },
+     {
+      "label": "Festus: Paulus ist in Cäsarea in Haft; die Einflussreichen sollen mitkommen und ihn dort anklagen, wenn etwas Unrechtes an ihm ist",
+      "ref": "ACT.25.4-ACT.25.5",
+      "role": "Antwort"
+     },
+     {
+      "label": "Cäsarea: Verhandlung vor dem Richterstuhl",
+      "ref": "ACT.25.6-ACT.25.12",
+      "role": "Verhandlung",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Gunst, als Gunst ausliefern",
+       "refs": [
+        "ACT.25.3",
+        "ACT.25.9",
+        "ACT.25.11",
+        "ACT.25.16"
+       ],
+       "role": "verklammernd"
+      }
+     ],
+     "numbers": [
+      {
+       "ref": "ACT.25.1",
+       "note": "drei Tage nach der Ankunft"
+      },
+      {
+       "ref": "ACT.25.6",
+       "note": "nicht mehr als acht oder zehn Tage"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "ACT.23.12-ACT.23.15",
+       "kind": "Rückbezug",
+       "note": "schon dort ein Plan, Paulus umzubringen"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "form",
+    "subtype": "Verhandlung vor dem Statthalter",
+    "range": "ACT.25.6-ACT.25.12",
+    "form_type": "lawsuit",
+    "elements": [
+     {
+      "label": "Festus setzt sich auf den Richterstuhl und lässt Paulus vorführen",
+      "ref": "ACT.25.6",
+      "role": "Vorladung"
+     },
+     {
+      "label": "Die Juden, die von Jerusalem herabgekommen sind, bringen viele und schwere Anklagen vor",
+      "ref": "ACT.25.7",
+      "role": "Anklage"
+     },
+     {
+      "label": "Sie können sie nicht beweisen",
+      "ref": "ACT.25.7",
+      "role": "Beweis fehlt"
+     },
+     {
+      "label": "Paulus: nichts gegen das Gesetz der Juden, nichts gegen den Tempel, nichts gegen den Kaiser",
+      "ref": "ACT.25.8",
+      "role": "Verteidigung"
+     },
+     {
+      "label": "Festus will den Juden eine Gunst erweisen: «Willst du nach Jerusalem hinaufgehen und dich dort … vor mir richten lassen?»",
+      "ref": "ACT.25.9",
+      "role": "Frage"
+     },
+     {
+      "label": "Paulus steht vor dem Richterstuhl des Kaisers und beruft sich auf den Kaiser",
+      "ref": "ACT.25.10-ACT.25.11",
+      "role": "Berufung",
+      "child": "s3"
+     },
+     {
+      "label": "Festus bespricht sich mit seinem Rat: «Auf den Kaiser hast du dich berufen, zum Kaiser wirst du gehen»",
+      "ref": "ACT.25.12",
+      "role": "Entscheid"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "Festus",
+       "ref": "ACT.25.8"
+      },
+      {
+       "who": "Festus",
+       "to": "FIG-PAULUS",
+       "ref": "ACT.25.9"
+      },
+      {
+       "who": "FIG-PAULUS",
+       "to": "Festus",
+       "ref": "ACT.25.10-ACT.25.11"
+      },
+      {
+       "who": "Festus",
+       "to": "FIG-PAULUS",
+       "ref": "ACT.25.12"
+      }
+     ],
+     "genre": [
+      {
+       "kind": "Gerichtsverhandlung",
+       "ref": "ACT.25.6",
+       "note": "Der Text nennt den Richterstuhl, die Anklagen und die Verteidigung."
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "ACT.25.12",
+       "note": "«zum Kaiser wirst du gehen»; die Reise beginnt in [[ACT.27.1]]"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "zwei Fälle",
+    "range": "ACT.25.11",
+    "elements": [
+     {
+      "label": "Hat er etwas getan, das den Tod verdient → er weigert sich nicht zu sterben",
+      "ref": "ACT.25.11",
+      "role": "wenn schuldig"
+     },
+     {
+      "label": "Ist nichts an den Anklagen → niemand kann ihn als Gunst ausliefern",
+      "ref": "ACT.25.11",
+      "role": "wenn nicht schuldig"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.25.2-ACT.25.5",
+   "text_de": "Die Hohepriester und die ersten Männer der Juden klagen Paulus an und bitten um die Gunst, ihn nach Jerusalem holen zu lassen; sie planen, ihn unterwegs umzubringen. Festus sagt, sie sollen ihn in Cäsarea anklagen.",
+   "reason_de": "Ausgangslage: Anklage und geplanter Hinterhalt (Kriterium 3).",
+   "keywords": [
+    "baten um eine Gunst gegen Paulus",
+    "planten sie einen Hinterhalt",
+    "ihn anklagen"
+   ]
+  },
+  {
+   "reference": "ACT.25.7-ACT.25.8",
+   "text_de": "Vor dem Richterstuhl können die Ankläger nichts beweisen; Paulus sagt, er habe sich weder gegen das Gesetz noch gegen den Tempel noch gegen den Kaiser vergangen.",
+   "reason_de": "Anklage und Verteidigung (Kriterien 1 und 2).",
+   "keywords": [
+    "die sie nicht beweisen konnten",
+    "Weder gegen das Gesetz der Juden noch gegen den Tempel noch gegen den Kaiser"
+   ]
+  },
+  {
+   "reference": "ACT.25.9-ACT.25.12",
+   "text_de": "Festus fragt, ob Paulus sich in Jerusalem richten lassen wolle; Paulus beruft sich auf den Kaiser, und Festus antwortet, er werde zum Kaiser gehen.",
+   "reason_de": "Wendepunkt und Entscheid, in wörtlicher Rede (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "Ich berufe mich auf den Kaiser",
+    "zum Kaiser wirst du gehen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wie lange Festus in Jerusalem bleibt, nicht mehr als acht oder zehn Tage ([[ACT.25.6]]) – Zeitangabe, trägt die Kernaussage nicht",
+  "Welche Anklagen es im Einzelnen sind, sagt der Text hier nicht ([[ACT.25.7]]) – nicht ergänzt"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-HOHEPRIESTER",
+  "FIG-ROLLE-KAISER"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.25.1-ACT.25.12",
+   "fingerprint": "564cc9baac1cabe6"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bitte und geplanter Hinterhalt, Verhandlung mit fehlendem Beweis, Frage, Berufung und Entscheid sind vollständig und richtig zugeordnet.",
+  "changes_de": [
+   "Kernaussage und Kurzsatz (beide Sprachen): «niemand kann etwas beweisen» → «die Ankläger können nichts beweisen» ([[ACT.25.7]]).",
+   "Kurzsatz (beide Sprachen): Festus fragt, ob Paulus sich in Jerusalem richten lassen wolle; er ordnet es nicht an ([[ACT.25.9]]).",
+   "Zusammenfassung (Mundart): «dass er en uf Jerusalem hole laat» → «er söll en uf Jerusalem la hole», wie im Text."
+  ]
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "id": "CORE-ACT-002-037-041",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.2.37-ACT.2.41",
+ "target": "TU-ACT-002-037-041",
+ "core_de": "Die Zuhörer sind ins Herz getroffen und fragen: «Was sollen wir tun, ihr Brüder?»; Petrus ruft sie auf, umzukehren und sich auf den Namen Jesu Christi taufen zu lassen zur Vergebung ihrer Sünden, und sagt ihnen die Gabe des Heiligen Geistes zu; etwa dreitausend werden an jenem Tag hinzugefügt.",
+ "gist_de": "«Was sollen wir tun, ihr Brüder?» Umkehren und sich auf den Namen Jesu Christi taufen lassen; die Verheissung gilt ihnen, ihren Kindern und allen in der Ferne.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Frage – Antwort – Wirkung",
+    "range": "ACT.2.37-ACT.2.41",
+    "elements": [
+     {
+      "label": "Die Zuhörer, ins Herz getroffen: «Was sollen wir tun, ihr Brüder?»",
+      "ref": "ACT.2.37",
+      "role": "Frage"
+     },
+     {
+      "label": "Petrus: Kehrt um und lasst euch taufen",
+      "ref": "ACT.2.38-ACT.2.39",
+      "role": "Antwort",
+      "child": "s2"
+     },
+     {
+      "label": "Petrus mit vielen anderen Worten: «Lasst euch retten aus diesem krummen Geschlecht!»",
+      "ref": "ACT.2.40",
+      "role": "Zureden"
+     },
+     {
+      "label": "Die sein Wort annehmen, lassen sich taufen; etwa dreitausend werden hinzugefügt",
+      "ref": "ACT.2.41",
+      "role": "Wirkung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die Zuhörer",
+       "to": "Petrus und die anderen Apostel",
+       "ref": "ACT.2.37"
+      },
+      {
+       "who": "FIG-PETRUS",
+       "to": "die Zuhörer",
+       "ref": "ACT.2.38-ACT.2.40"
+      }
+     ],
+     "numbers": [
+      {
+       "ref": "ACT.2.41",
+       "note": "etwa dreitausend"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Aufforderung → Zusage → Begründung «Denn»",
+    "range": "ACT.2.38-ACT.2.39",
+    "elements": [
+     {
+      "label": "Kehrt um; jeder soll sich auf den Namen Jesu Christi taufen lassen zur Vergebung eurer Sünden",
+      "ref": "ACT.2.38",
+      "role": "Aufforderung"
+     },
+     {
+      "label": "und ihr werdet die Gabe des Heiligen Geistes empfangen",
+      "ref": "ACT.2.38",
+      "role": "Zusage"
+     },
+     {
+      "label": "Denn die Verheissung gilt: wem?",
+      "ref": "ACT.2.39",
+      "role": "Begründung",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Aufforderung",
+       "ref": "ACT.2.38"
+      },
+      {
+       "kind": "Zusage",
+       "ref": "ACT.2.38-ACT.2.39"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "outward",
+    "subtype": "wem die Verheissung gilt",
+    "range": "ACT.2.39",
+    "elements": [
+     {
+      "label": "euch",
+      "ref": "ACT.2.39",
+      "role": "Zentrum"
+     },
+     {
+      "label": "euren Kindern",
+      "ref": "ACT.2.39",
+      "role": "nächster Ring"
+     },
+     {
+      "label": "allen in der Ferne, so viele der Herr, unser Gott, zu sich rufen wird",
+      "ref": "ACT.2.39",
+      "role": "äusserster Ring"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "ACT.2.39",
+       "note": "Ob mit «in der Ferne» Juden in anderen Ländern oder auch andere Völker gemeint sind, sagt der Text nicht."
+      }
+     ]
+    },
+    "visual": "rings",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.2.37",
+   "text_de": "Es geht ihnen ein Stich durchs Herz, und sie fragen: «Was sollen wir tun, ihr Brüder?»",
+   "reason_de": "Wendepunkt: von der Rede zur Frage (Kriterium 2).",
+   "keywords": [
+    "ein Stich durchs Herz",
+    "Was sollen wir tun, ihr Brüder?"
+   ]
+  },
+  {
+   "reference": "ACT.2.38-ACT.2.40",
+   "text_de": "Umkehren, sich taufen lassen zur Vergebung der Sünden; sie werden die Gabe des Heiligen Geistes empfangen, denn die Verheissung gilt ihnen, ihren Kindern und allen in der Ferne.",
+   "reason_de": "Antwort mit Aufforderung, Zusage und Begründung (Kriterien 1 und 2).",
+   "keywords": [
+    "Kehrt um",
+    "auf den Namen Jesu Christi taufen lassen",
+    "die Gabe des Heiligen Geistes",
+    "euch gilt die Verheissung",
+    "Lasst euch retten"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "ACT.2.41",
+   "text_de": "Die sein Wort annehmen, lassen sich taufen; etwa dreitausend Menschen werden hinzugefügt.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "liessen sich taufen",
+    "etwa dreitausend Menschen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die «vielen anderen Worte» des Petrus ([[ACT.2.40]]) gibt der Text nicht wieder – nur erwähnt"
+ ],
+ "persons": [
+  "FIG-PETRUS",
+  "FIG-GRUPPE-ZWOELF",
+  "FIG-GRUPPE-MENGE",
+  "FIG-HEILIGER-GEIST"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.2.37-ACT.2.41",
+   "fingerprint": "1bc325b73e68afec"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Frage, Aufforderung, Zusage, Begründung und Wirkung sind vollständig und in der richtigen Richtung; wer mit «in der Ferne» gemeint ist, bleibt offen. An Kernaussage, Momenten und Struktur nichts geändert.",
+  "changes_de": [
+   "Zusammenfassung (beide Sprachen): «sie» am Anfang → «die Zuhörer», weil der Bezug fehlte; «der Herr, unser Gott» → «Gott, der Herr», weil «unser» in der indirekten Rede beim Erzähler läge.",
+   "Zusammenfassung (beide Sprachen): «bezeugt er es eindringlich» aus [[ACT.2.40]] ergänzt."
+  ]
+ }
+}
