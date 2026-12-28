@@ -1,0 +1,220 @@
+{
+ "id": "CORE-2SA-010-006-014",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.10.6-2SA.10.14",
+ "target": "TU-2SA-010-006-014",
+ "core_de": "Die Ammoniter werben Aramäer und andere an, und Joab teilt das Heer mit seinem Bruder Abischai; Joab sagt, jeder solle dem anderen zur Rettung kommen, wenn dessen Gegner stärker ist, und JHWH werde tun, was gut ist in seinen Augen; die Aramäer fliehen, und dann auch die Ammoniter.",
+ "gist_de": "Joab teilt das Heer mit seinem Bruder Abischai und sagt: «Und JHWH wird tun, was gut ist in seinen Augen»; die Aramäer fliehen vor Joab und die Ammoniter vor Abischai.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Aufgebot – Aufstellung – Rede – Flucht",
+    "range": "2SA.10.6-2SA.10.14",
+    "elements": [
+     {
+      "label": "Die Ammoniter sehen, dass sie sich bei David verhasst gemacht haben, und werben Hilfe an: Aramäer von Bet-Rehob und Zoba, zwanzigtausend Mann zu Fuss, den König von Maacha mit tausend Mann und zwölftausend Männer von Tob",
+      "ref": "2SA.10.6",
+      "role": "Aufgebot"
+     },
+     {
+      "label": "David hört es und schickt Joab und das ganze Heer, die Helden",
+      "ref": "2SA.10.7",
+      "role": "Gegenzug"
+     },
+     {
+      "label": "Zwei Heere stehen Joab gegenüber, und er teilt seine Leute mit seinem Bruder Abischai",
+      "ref": "2SA.10.8-2SA.10.10",
+      "role": "Aufstellung",
+      "child": "s2"
+     },
+     {
+      "label": "Joab spricht mit Abischai ab, dass sie einander retten, und ermutigt ihn",
+      "ref": "2SA.10.11-2SA.10.12",
+      "role": "Rede",
+      "child": "s3"
+     },
+     {
+      "label": "Die Aramäer fliehen vor Joab; als die Ammoniter das sehen, fliehen sie vor Abischai in die Stadt",
+      "ref": "2SA.10.13-2SA.10.14",
+      "role": "Flucht"
+     },
+     {
+      "label": "Joab kehrt zurück und kommt nach Jerusalem",
+      "ref": "2SA.10.14",
+      "role": "Heimkehr"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "ref": "2SA.10.6",
+       "note": "Der Text nennt die Zahlen der angeworbenen Männer einzeln, ohne Summe."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Zwei Seiten des Kampfes",
+    "range": "2SA.10.8-2SA.10.14",
+    "elements": [
+     {
+      "label": "die Aramäer von Zoba und Rehob und die Männer von Tob und Maacha ↔ die Ammoniter",
+      "ref": "2SA.10.8",
+      "role": "Gegner"
+     },
+     {
+      "label": "für sich auf dem Feld ↔ am Eingang des Tors",
+      "ref": "2SA.10.8",
+      "role": "Ort"
+     },
+     {
+      "label": "Joab mit ausgewählten Männern Israels ↔ Abischai mit dem Rest des Volkes",
+      "ref": "2SA.10.9-2SA.10.10",
+      "role": "Wer ihnen gegenübersteht"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Wenn … stärker ist, dann …",
+    "range": "2SA.10.11-2SA.10.12",
+    "elements": [
+     {
+      "label": "Wenn die Aramäer stärker sind als ich → dann sollst du mir zur Rettung kommen",
+      "ref": "2SA.10.11",
+      "role": "erster Zweig"
+     },
+     {
+      "label": "Wenn die Ammoniter stärker sind als du → dann komme ich, um dich zu retten",
+      "ref": "2SA.10.11",
+      "role": "zweiter Zweig"
+     },
+     {
+      "label": "Sei stark, und zeigen wir uns stark für unser Volk und für die Städte unseres Gottes!",
+      "ref": "2SA.10.12",
+      "role": "Aufruf"
+     },
+     {
+      "label": "JHWH wird tun, was gut ist in seinen Augen",
+      "ref": "2SA.10.12",
+      "role": "Schluss der Rede"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.10.11-2SA.10.12"
+       ],
+       "who": "FIG-JOAB",
+       "to": "FIG-ABISCHAI"
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.10.11",
+        "2SA.10.19"
+       ],
+       "word": "retten, Rettung",
+       "role": "hier die Brüder füreinander, am Schluss des Kapitels die Aramäer, die sich fürchten, die Ammoniter noch einmal zu retten"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "2SA.10.12",
+       "kind": "Erwartung",
+       "note": "Die hebräische Verbform kann auch einen Wunsch ausdrücken."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.10.6-2SA.10.8",
+   "text_de": "Die Ammoniter werben Aramäer und andere an; David schickt Joab und das ganze Heer.",
+   "reason_de": "Aus der Demütigung wird Krieg (Kriterien 1 und 3).",
+   "keywords": [
+    "bei David verhasst gemacht hatten",
+    "schickte Joab und das ganze Heer"
+   ]
+  },
+  {
+   "reference": "2SA.10.9-2SA.10.12",
+   "text_de": "Joab sieht den Kampf von vorn und von hinten auf sich zukommen, teilt das Heer mit Abischai und sagt, sie sollten einander retten, sich stark zeigen, und JHWH werde tun, was gut ist in seinen Augen.",
+   "reason_de": "Die Rede Joabs trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "von vorn und von hinten",
+    "dann komme ich, um dich zu retten",
+    "was gut ist in seinen Augen"
+   ]
+  },
+  {
+   "reference": "2SA.10.13-2SA.10.14",
+   "text_de": "Die Aramäer fliehen vor Joab, die Ammoniter vor Abischai in die Stadt, und Joab kommt nach Jerusalem.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "die flohen vor ihm",
+    "flohen sie vor Abischai"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob Joab mit «JHWH wird tun, was gut ist» eine Erwartung oder einen Wunsch ausspricht (10,12) – die Verbform kann beides ausdrücken; Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-AMMONITER",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-JOAB",
+  "FIG-ABISCHAI",
+  "FIG-ARAMAEER"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.10.6-2SA.10.14",
+   "fingerprint": "4b6e81d873fa6a2c"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Wer gegen wen steht, Zahlen, beide Bedingungen in Joabs Rede und die Folge der Flucht stimmen mit 10,6–14 überein; Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage: Absprache und Satz über JHWH als Rede Joabs gekennzeichnet",
+   "Struktur: Rolle «Vertrauen» für 10,12 → «Schluss der Rede»; ob Erwartung oder Wunsch, ist offen"
+  ]
+ }
+}

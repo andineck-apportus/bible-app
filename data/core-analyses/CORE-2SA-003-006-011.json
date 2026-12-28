@@ -1,0 +1,182 @@
+{
+ "id": "CORE-2SA-003-006-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.3.6-2SA.3.11",
+ "target": "TU-2SA-003-006-011",
+ "core_de": "Isch-Boschet fragt Abner, warum er zu Sauls Nebenfrau Rizpa gegangen sei; Abner wird sehr zornig und schwört, das Königtum vom Haus Sauls wegzunehmen und den Thron Davids aufzurichten, wie JHWH es David geschworen hat.",
+ "gist_de": "Isch-Boschet stellt Abner wegen Rizpa, der Nebenfrau Sauls, zur Rede; da schwört Abner, den Thron Davids über Israel und über Juda aufzurichten.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Vorwurf – Zorn – Schwur – Schweigen",
+    "range": "2SA.3.6-2SA.3.11",
+    "elements": [
+     {
+      "label": "Abner gewinnt im Haus Sauls immer mehr Macht",
+      "ref": "2SA.3.6",
+      "role": "Lage"
+     },
+     {
+      "label": "Isch-Boschet: Warum bist du zur Nebenfrau meines Vaters gegangen?",
+      "ref": "2SA.3.7",
+      "role": "Vorwurf als Frage"
+     },
+     {
+      "label": "Abner, sehr zornig: Ich erweise dem Haus Sauls Treue, und du ziehst mich zur Rechenschaft",
+      "ref": "2SA.3.8",
+      "role": "Antwort"
+     },
+     {
+      "label": "Abner schwört, für David zu tun, was JHWH ihm geschworen hat",
+      "ref": "2SA.3.9-2SA.3.10",
+      "role": "Schwur",
+      "child": "s2"
+     },
+     {
+      "label": "Isch-Boschet kann ihm kein Wort mehr erwidern, weil er ihn fürchtet",
+      "ref": "2SA.3.11",
+      "role": "Schweigen"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.3.7"
+       ],
+       "who": "FIG-ISCH-BOSCHET",
+       "to": "FIG-ABNER"
+      },
+      {
+       "refs": [
+        "2SA.3.8-2SA.3.10"
+       ],
+       "who": "FIG-ABNER",
+       "to": "FIG-ISCH-BOSCHET"
+      }
+     ],
+     "stance": [
+      {
+       "ref": "2SA.3.7-2SA.3.8",
+       "note": "Ob Isch-Boschets Vorwurf zutrifft, sagt der Text nicht: Abner bestreitet ihn nicht und gibt ihn nicht zu."
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.2.5",
+        "2SA.2.6",
+        "2SA.3.8"
+       ],
+       "word": "Treue",
+       "role": "David lobt damit die Männer von Jabesch, Abner nimmt es für sich selbst in Anspruch"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.21.8-2SA.21.11"
+       ],
+       "note": "Dort wird von Rizpa und ihren Söhnen weiter erzählt."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Haus Sauls ↔ David",
+    "range": "2SA.3.10",
+    "elements": [
+     {
+      "label": "das Königtum vom Haus Sauls wegnehmen",
+      "ref": "2SA.3.10",
+      "role": "Haus Sauls"
+     },
+     {
+      "label": "den Thron Davids aufrichten über Israel und über Juda, von Dan bis Beer-Seba",
+      "ref": "2SA.3.10",
+      "role": "David"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "2SA.3.9-2SA.3.10",
+       "kind": "Schwur",
+       "note": "Abner kündigt an, was er tun will; es ist noch nicht geschehen."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.3.6-2SA.3.8",
+   "text_de": "Abner gewinnt im Haus Sauls immer mehr Macht; Isch-Boschet fragt ihn, warum er zur Nebenfrau seines Vaters gegangen sei, und Abner wird sehr zornig.",
+   "reason_de": "Der Anlass des Bruchs (Kriterien 1 und 3).",
+   "keywords": [
+    "immer mehr Macht",
+    "Warum bist du zur Nebenfrau meines Vaters gegangen",
+    "sehr zornig"
+   ]
+  },
+  {
+   "reference": "2SA.3.9-2SA.3.11",
+   "text_de": "Abner schwört, für David zu tun, was JHWH ihm geschworen hat: das Königtum vom Haus Sauls wegzunehmen und den Thron Davids aufzurichten; Isch-Boschet kann ihm kein Wort mehr erwidern, weil er ihn fürchtet.",
+   "reason_de": "Wendepunkt des Kapitels (Kriterien 1 und 2).",
+   "keywords": [
+    "den Thron Davids aufrichten",
+    "kein Wort mehr erwidern"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der Ausdruck «Hundekopf, der zu Juda gehört» (3,8) – kommt sonst nicht vor; Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-SAUL",
+  "FIG-DAVID",
+  "FIG-ABNER",
+  "FIG-ISCH-BOSCHET",
+  "FIG-RIZPA"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.3.6-2SA.3.11",
+   "fingerprint": "776c605195caf980"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Vorwurf, Zorn, Schwur und Schweigen stimmen mit 3,6–11 überein; ob der Vorwurf zutrifft, bleibt offen, und der Schwur steht als Ankündigung. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung: Isch-Boschet statt «dieser» bzw. «dä» genannt, in beiden Sprachen",
+   "Zusammenfassung in der Mundart: Schwur als Ankündigung («er wärd … tue»)"
+  ]
+ }
+}
