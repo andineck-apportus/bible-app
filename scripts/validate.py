@@ -525,6 +525,8 @@ def main():
     def walk(v, path, rel):
         nonlocal mark_count
         if isinstance(v, str):
+            if v.startswith("TOK-"):   # Kennung eines Worts (rund 2 Millionen), nie eine Bibelstelle in Schreibweise
+                return
             for m in prose_refs.marks(v):
                 mark_count += 1
                 if not refs.is_canonical(m):
