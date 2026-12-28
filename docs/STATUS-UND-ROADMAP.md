@@ -22,51 +22,49 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 
 **Weiter übersetzen ist geregelt (v1.20):** [UEBERSETZEN.md](UEBERSETZEN.md). `python3 scripts/auftrag.py stand` zeigt, was übersetzt ist, was reserviert ist und was als Nächstes kommt. Die offenen 54 Bücher ergeben 25 Aufträge zu höchstens 20 000 Wörtern. Die ersten zwei sind die Apostelgeschichte und die erste Hälfte von Genesis.
 
+**Menschen und Orte sind erfasst (v1.36):** Für 1. Mose 1–27, 2. bis 4. Mose, Apostelgeschichte und Römer bis Offenbarung haben die handelnden Menschen, Gruppen und Wesen und die Schauplätze der Abschnitte Einträge in `data/figures/`, 422 neue, in Hochdeutsch und Züritüütsch, verknüpft mit den Kernanalysen und in der App beim Vers. Quelle ist `scripts/authoring/figuren_daten/`, geschrieben von `scripts/authoring/figuren.py`; die Aufnahmeregeln stehen in [DATENMODELL.md](DATENMODELL.md), Abschnitt `figure`. Inhaltlich und getrennt davon sprachlich gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+- **Jedes weitere Buch:** Menschen und Orte gehören seit v1.38 zum Übersetzungsauftrag, die leitende Sitzung erfasst sie beim Abschliessen ([UEBERSETZEN.md](UEBERSETZEN.md)).
+- **Fachlich zu klären,** im Eintrag offen gelassen: ob Abimelech und Pichol in Kapitel 20–21 und 26 dieselben sind, wie Jitro, Reguël und Hobab zusammengehören, ob die kuschitische Frau Zippora ist, wer die «Überapostel» sind, wie [[ROM.16.7]] Junia und Andronikus einordnet, ob gleiche Namen dieselbe Person meinen (Gaius, Erastus, Sosthenes, Krispus, Demetrius, Rufus, Alexander, Jason), wer die Briefe von Jakobus und Judas geschrieben hat, und die Bilder der Offenbarung (zwei Zeugen, Frau mit der Sonne, 144 000, Babylon).
+- **Allgemeine Einträge:** «Priester», «Hohepriester», «Älteste», «Kinder» und weitere aus dem früheren Bildlexikon nennen nur Beispiele aus dem Neuen Testament. Sie sind unverändert; wo der Text eine bestimmte Gruppe meint, gibt es einen eigenen Eintrag.
+
 **1. Mose 1–27 ist übersetzt (v1.23):** Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **1. Mose 28–50** und danach die Buchebene; erst dann zeigt die App das Buch. Das Leitwort «Das ist die Geschichte von» (Kernanalyse zu Kapitel 25) nennt nur die Stellen bis 25,19 und ist mit den Kapiteln 36 und 37 zu ergänzen.
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
-- **Menschen und Orte:** In `data/figures/` fehlen unter anderem Eva, Set, Rebekka, Esau, Laban, Ismael, Abimelech, die Arche, Babel, Sichem, Haran, Sodom, Gerar, Beer-Seba und Mamre.
 
 **2. Mose ist übersetzt (v1.28):** Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: der Gottesname in [[EXO.3.14]], der Überfall in der Nacht ([[EXO.4.24-EXO.4.26]]), die Länge des Aufenthalts in Ägypten ([[EXO.12.40]]), das ungeborene Kind ([[EXO.21.22]]), wer auf die zweiten Tafeln schreibt ([[EXO.34.28]]), Masse und Bauteile der Wohnung (Kapitel 26–28 und 36–39) und weitere Stellen.
-- **Menschen und Orte:** In `data/figures/` fehlen unter anderem Zippora, Jitro, Mirjam, Nadab, Abihu, Eleasar, Itamar, Hur, Bezalel, Oholiab, Midian, der Horeb und die Wohnung. Auch 2. Mose fehlt in `AT_NAMEN` (`scripts/lesefluss_welt.py`).
 - **Mundart über den ganzen Bestand festlegen:** «Furcht» oder «Forcht» und «Biispil» oder «Biispiil» (2. Mose hat je die erste Form).
 
 **3. Mose ist ganz übersetzt (v1.25)** und steht in der App: Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: die Tiernamen in Kapitel 11, die Hautkrankheiten in 13–14, «Moloch» ([[LEV.18.21]]), ab welchem Sabbat gezählt wird ([[LEV.23.11]]), das Nachholen der Sabbate ([[LEV.26.34]]) und weitere Stellen.
-- **Wiedergaben angleichen** nach [UEBERSETZEN.md](UEBERSETZEN.md): פָּדָה «loskaufen» (vorgeschlagen; 2. und 4. Mose haben «auslösen»), הִנֵּה in der direkten Rede «sieh» / «seht» (4. Mose hat «siehe»).
+- **Wiedergaben angleichen** nach [UEBERSETZEN.md](UEBERSETZEN.md): פָּדָה «loskaufen» (vorgeschlagen; 2. und 4. Mose haben «auslösen»).
 - **Mundart:** In [[GEN.22.14]] steht «Berg» statt «Bärg»; ist das angeglichen, kann `scripts/mundart.py` die Form prüfen.
 
 **4. Mose ist übersetzt (v1.26):** Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund zu den Kapiteln, Deutungen, Weiterdenken) als eigener Auftrag.
-- **Menschen und Orte:** In `data/figures/` fehlen unter anderem Eleasar, Itamar, die Leviten, Mirjam, Hobab, Eldad, Medad, Sihon, Og, die Töchter Zelofhads und das Zelt der Begegnung. In `scripts/lesefluss_welt.py` fehlt 4. Mose noch in `AT_NAMEN`; darum zeigt die App bei seinen Versen keine Menschen an.
 
 **Die Apostelgeschichte ist übersetzt (v1.27)** und steht in der App: Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: unter anderem [[ACT.1.4]], [[ACT.2.33]], [[ACT.3.20]], [[ACT.4.25]], [[ACT.7.46]], [[ACT.10.36]], [[ACT.12.25]], [[ACT.13.33]], [[ACT.20.28]], [[ACT.26.28]], [[ACT.27.17]] und die Frage, ob die Ämter und Titel (Prokonsul, oberste Beamte, Oberst, Statthalter) so verständlich sind.
-- **Menschen und Orte:** In `data/figures/` fehlen unter anderem Stephanus, Barnabas, Silas, Hananias (drei Personen), Saphira, Gamaliel, Tabita, Lydia, Lysias, Felix, Festus, Agrippa und Berenike, dazu Damaskus, Cäsarea, Antiochien (zwei Orte), Zypern, Malta und Rom.
 - **Mundart im Bestand:** Zwölf Stellen in anderen Büchern haben noch «träte» oder «ufträte» in der Gegenwart, und «Reihe» steht neben «Reie»; vor dem Angleichen die Regel für «Reihe / Reie» festlegen.
 
 **1. und 2. Petrus, Judas und Offenbarung sind übersetzt (v1.29):** Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: die Geister im Gefängnis ([[1PE.3.19]]), ob die Taufe «Bitte» oder «Zusage» an Gott ist ([[1PE.3.21]]), «Jesus» rettet das Volk aus Ägypten ([[JUD.1.5]]), die Zahl der Gruppen ([[JUD.1.22]]), «werden aufgedeckt werden» ([[2PE.3.10]]), «der Anfang der Schöpfung Gottes» ([[REV.3.14]]) und weitere Stellen.
-- **Menschen und Orte:** In `data/figures/` fehlen unter anderem Judas (Bruder des Jakobus), Korach, Michael, die vier Lebewesen, die 24 Ältesten, das Tier, die zwei Zeugen, Patmos, Babylon und die sieben Städte der Gemeinden.
 - **Mundart festlegen:** «nu» oder «nume» (Matthäus und 1. Mose haben «nu», Lukas «nume»), «ufem» oder «uf em», «Brueder» oder «Brüeder»; danach als Prüfung in `scripts/mundart.py`.
 
 **Römer, 1. und 2. Korinther sind übersetzt (v1.30):** Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund zu den Abschnitten, Deutungen, Weiterdenken) als eigener Auftrag; Hintergrund zu den Büchern als Ganzes gibt es schon.
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: unter anderem [[ROM.5.12]], [[ROM.8.28]], [[ROM.9.5]], [[ROM.10.4]], [[ROM.11.26]], [[ROM.13.1]], [[ROM.16.1]], [[ROM.16.7]], [[1CO.6.9]], [[1CO.7.21]], [[1CO.7.36-1CO.7.38]], [[1CO.11.3]], [[1CO.11.10]], [[1CO.13.3]], [[1CO.14.34-1CO.14.35]], [[1CO.15.29]], [[2CO.3.14-2CO.3.18]], [[2CO.5.3]], [[2CO.5.19]], [[2CO.5.21]], [[2CO.6.14-2CO.7.1]] und [[2CO.12.7]]. In den Hinweisen zu [[1CO.9.24]], [[1CO.9.25]], [[1CO.10.4]], [[1CO.10.16]], [[1CO.10.25]] und [[1CO.11.20]] stehen Sachangaben, für die noch keine Quelle im Projekt erfasst ist.
 - **Lesarten:** Einige Lesarten einzelner Handschriften fehlen im Apparat des SBLGNT, zum Beispiel in [[1CO.15.51]], [[2CO.3.2]], [[2CO.5.12]] und [[2CO.6.11]]; sie stehen im Hinweis beim Vers. Eine Regel, wo solche Lesarten erfasst werden, fehlt noch.
-- **Menschen und Orte:** In `data/figures/` fehlen unter anderem Phöbe, Priska, Aquila, Junia, Stephanas, Chloe, Krispus, Sosthenes und Rebekka, dazu Korinth, Rom, Ephesus, Makedonien und Achaja.
 - **Zusammenfassungen darüber:** «Evangelien» nennt noch nicht das Reich Gottes, das Heilen und Jesus als den Christus; das steht in den Zusammenfassungen der Bücher.
 - **Mundart festlegen:** «Gebätt» oder «Gebät», «Reihefolg» oder «Reiefolg», «eher» oder «ehner» und der Artikel vor hauptwörtlichen Adjektiven («d Gläubige», aber «di Heilige»); danach als Prüfung in `scripts/mundart.py`.
 
 **Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus sind übersetzt (v1.31):** Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund zu den Abschnitten, Deutungen, Weiterdenken) als eigener Auftrag; Hintergrund zu den Büchern als Ganzes gibt es schon.
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: «Glaube an Christus» oder «Treue Christi» ([[GAL.2.16]]), die «Elemente der Welt» ([[GAL.4.3]]; [[COL.2.8]]), «alles in Christus zusammenzufassen» ([[EPH.1.10]]), der Satz über die Juden ([[1TH.2.14-1TH.2.16]]), «mit seinem eigenen Leib» ([[1TH.4.4]]), der Mensch der Gesetzlosigkeit und was ihn aufhält ([[2TH.2.3-2TH.2.7]]), die Weisungen an Frauen ([[1TI.2.11-1TI.2.15]]), der Abfall ([[HEB.6.4-HEB.6.6]]), Sara oder Abraham ([[HEB.11.11]]), der Geist, der begehrt ([[JAS.4.5]]) und weitere Stellen.
-- **Menschen und Orte:** In `data/figures/` fehlen unter anderem Tychikus, Epaphras, Aristarch, Markus, Barnabas, Lukas, Demas, Nympha, Archippus, Apphia, Silvanus, Jakobus (Bruder des Herrn) und Esau, dazu Ephesus, Antiochien, Damaskus und Makedonien.
 - **Mundart im Bestand angleichen:** In anderen Büchern stehen noch «emene» statt «eme» (1. Mose 24 und 25, Markus 4), «irer» statt «irere» (unter anderem Matthäus, Markus, Lukas, Rut) und «bin ich» statt «bi ich» (Lukas, Johannes); danach als Prüfung in `scripts/mundart.py`.
 
 **Danach Englisch, amerikanisch und britisch (vorgemerkt, 2026-12-27):** offene Entscheide, Regeln, Werkzeuge und App in [ENGLISCH.md](ENGLISCH.md).

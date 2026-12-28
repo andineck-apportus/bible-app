@@ -114,7 +114,9 @@ _ZIEL_VERGLEICH = {
     "hüchelei": "hüüchelei", "glichnis": "gliichnis", "opfergaab": "opfergab", "muess": "mues", "chönne": "chöne", "usggange": "usgange",
     "schwigervatter": "schwiegervatter", "änet": "ännet", "toterich": "toteriich", "füfzä": "füfzäh", "verfälig": "verfehlig",
     "passamaal": "passamahl", "menschesohn": "mänschesohn", "chum": "chume", "gschieht": "gschiet", "gstärkt": "gstärcht",
-    "dört": "deet", "dörthi": "deethii", "dörthii": "deethii", "moorn": "morn"}
+    "dört": "deet", "dörthi": "deethii", "dörthii": "deethii", "moorn": "morn",
+    "dethii": "deethii", "dethi": "deethii", "dethär": "deethär", "tänke": "dänke", "tänk": "dänk", "tänkt": "dänkt", "tänked": "dänked", "tänksch": "dänksch",
+    "tüüte": "düüte", "tüütet": "düütet", "tüüted": "düüted", "tüütli": "düütli", "tüütlich": "düütlich", "tüütlichi": "düütlichi", "tüütlicher": "düütlicher"}
 _ERGAENZT["Vergleich 2026-12-28"] = " ".join(_ZIEL_VERGLEICH)
 _ZIEL_LEV = {"böim": "bäum", "abzele": "abzelle", "uusrächne": "usrächne", "zuekumft": "zuekunft"}
 _ZIEL = {

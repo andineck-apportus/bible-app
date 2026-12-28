@@ -48,6 +48,8 @@ Jedes Paket durchläuft vier Stufen, ohne auf andere Pakete zu warten:
 | Verdichtung | A | Kernanalyse und Zusammenfassung je Abschnitt und Kapitel |
 | Prüfung der Verdichtung | B | gegen den übersetzten Text, dann sprachlich |
 
+**Menschen, Gruppen, Wesen und Orte** des Auftrags erfasst die leitende Sitzung beim Abschliessen, nachdem sie `main` geholt hat (Regel vom 2026-12-28): Aufnahmeregeln in [DATENMODELL.md](DATENMODELL.md), Werkzeug `scripts/authoring/figuren.py`. So entsteht eine Person, die in mehreren Büchern vorkommt, nur einmal.
+
 Wer prüft, hat das Geprüfte nie selbst geschrieben. Fachliche und muttersprachliche Prüfungen sind nicht Teil davon und werden nicht behauptet.
 
 **Damit nebeneinander gearbeitet werden kann:**
@@ -97,7 +99,7 @@ Sie fassen zusammen, wie die zwölf ersten Bücher übersetzt sind. Abweichen da
 - Die Erzählform (wajjiqtol) steht im Präteritum. Das einleitende «und» wird in der Regel wiedergegeben («und», «da», «so», «aber»); Weglassen ist die Ausnahme, mit Vermerk in der Wortzuordnung.
 - Das Objektzeichen אֵת und einleitendes לֵאמֹר werden nicht übersetzt; das Werkzeug vermerkt es.
 - Gelesene Form (Qere) im Text, geschriebene Form (Ketiv) im Entscheid, wenn sie den Sinn ändert.
-- הִנֵּה ist in der Erzählung «siehe» / «lueg», in der direkten Rede nach der Zahl der Angesprochenen «sieh» / «seht», Mundart «lueg» / «lueged», wie ἰδού bei Lukas und in der Apostelgeschichte. Wo es nur einen Befund einführt, passt auch «zeigt sich» (so 3. Mose 13–14). 1. und 2. Mose folgen dieser Regel meist, 4. Mose hat noch überall «siehe».
+- הִנֵּה ist in der Erzählung «siehe» / «lueg», in der direkten Rede nach der Zahl der Angesprochenen «sieh» / «seht», Mundart «lueg» / «lueged», wie ἰδού bei Lukas und in der Apostelgeschichte. Wo es nur einen Befund einführt, passt auch «zeigt sich» (so 3. Mose 13–14). Ist niemand Bestimmtes angesprochen, bleibt «siehe» / «lueg» (4. Mose 23,9; 25,12).
 
 **Neues Testament**
 - καί und δέ werden in der Regel wiedergegeben («und», «aber», «da»); Weglassen ist die Ausnahme, mit Vermerk in der Wortzuordnung. ὅτι vor direkter Rede bleibt unübersetzt (Doppelpunkt), mit Vermerk.

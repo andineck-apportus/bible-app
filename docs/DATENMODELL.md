@@ -118,13 +118,37 @@ Hebräische `token_set` (`TOKSET-WLC-<BUCH>-<KAP>`, Ausgabe `ED-WLC`) zerlegen n
 ## Typnamen und Schema
 Seit v0.6 sind die Typnamen kanonisch in `snake_case` (`study`, `text_unit`); das Schema listet alle verwendeten Typen und Statuswerte. Die Umstellung der v0.5-Daten (`studie`, `text-unit`) erfolgte per `scripts/migrations/v0_6.py` und ist in `provenance/migrations/2026-10-09-v0.6.json` protokolliert. Das Schema ist weiterhin generisch; typspezifische Pflichtfelder folgen.
 
+## Menschen, Gruppen, Wesen und Orte (`figure`)
+
+`data/figures/FIG-<KENNUNG>.json`, Mundart als `localization`. Seit v1.36 entstehen neue Einträge aus `scripts/authoring/figuren_daten/*.txt` mit `python3 scripts/authoring/figuren.py` (Eingabeformat am Anfang des Werkzeugs); `--check` prüft nur.
+
+**Felder:** `kind` (`person`, `group`, `being`, `place`, `object`, dazu aus dem Bildlexikon `divine`, `role`, `action`, `sign`), `names` (de/en; Züritüütsch in der Lokalisierung), `identity_de` (wer oder was es ist, mit Stellen als Marke), `distinct_from` (nicht zu verwechseln mit), dazu
+- `mentions`: wo der Eintrag vorkommt. `strong` sind Kennungen der Eigennamen nach STEPBible (`H2332`), bei Bedarf auf ein Buch, ein Kapitel oder einen Vers begrenzt (`G1216@ACT.19.24`); `refs` sind Verse und Bereiche, in denen er ohne Namen vorkommt oder Schauplatz ist.
+- `world` (Menschen, Gruppen, Wesen): `person` = Kennung in `app/lesefluss/welt/personen.txt` (Familie, Zeit, Ort) oder eigene Angaben zu Geschlecht, Zeit und erster Stelle.
+- `geo` (Orte): Name in `app/lesefluss/welt/ortsdaten.json` (OpenBible.info, CC BY 4.0). Fehlt er, ist die Lage nicht bekannt, und das steht im Text.
+
+`being` ist neu (v1.36): Engel, Tiere und Gestalten einer Vision, Götter der Völker. Rein additiv, nichts zu migrieren.
+
+**Wer einen Eintrag bekommt:**
+1. Jeder Mensch, der handelt, spricht oder von dem einzeln erzählt wird, auch ohne Namen (die Tochter des Pharaos). Im Neuen Testament dazu jeder namentlich genannte Zeitgenosse.
+2. Namen, die nur in Listen stehen (Stammbäume, Musterung, Grüsse), kommen in einen Sammeleintrag.
+3. Gruppen und Völker, die handeln. «Israel» und «die Juden» sind Einträge, erscheinen aber nicht bei jedem Vers.
+4. Jeder Schauplatz und jedes Ziel eines Abschnitts.
+5. Gleichnamige sind getrennt und nennen einander in `distinct_from`. Ist offen, ob zwei dieselben sind, sagt der Text das; entschieden wird es nicht.
+
+**Text eines Eintrags:** nur, was der Bibeltext sagt, mit Stelle. Zitate stehen wörtlich so in der Übersetzung derselben Sprache (geprüft); die Bedeutung eines Namens steht in ‹…›. Überlieferung und Geschichtswissen sind als solche bezeichnet, eine unbekannte Lage ebenso.
+
+**Zuordnung zum Vers** (`scripts/eigennamen.py`): über die Kennung des Eigennamens im Urtext, für beide Testamente; sie trennt Gleichnamige und braucht keine Handliste je Buch. Von Hand kommen nur die Verse dazu, in denen jemand ohne Namen handelt oder ein Ort Schauplatz ist.
+
+**Kernanalysen** (`persons`, `places`, `voice`): Ein Eintrag wird verknüpft, wenn er in der Einheit vorkommt und die Analyse ihn nennt; beim Abschnitt auch, wenn er in mindestens zwei Versen vorkommt, bei Abschnitt und Kapitel, wenn er in einem Fünftel der Verse vorkommt; beim Buch nur, wenn die Analyse ihn nennt. Allgemeine Einträge wie `FIG-ROLLE-KOENIG` stehen nur, wo der Text offen lässt, wer gemeint ist.
+
 ## Bildsprache (v0.55 bis 2026-12-26, archiviert)
 
-Nur noch `figure` (jetzt `data/figures/`, Personen und Orte der Kernanalysen) und `process` werden verwendet. Die übrigen Typen liegen in `archive/bilder-2026-12/data/illustrations/` und werden nicht mehr geprüft.
+Nur noch `figure` (jetzt `data/figures/`, Abschnitt oben) und `process` werden verwendet. Die übrigen Typen liegen in `archive/bilder-2026-12/data/illustrations/` und werden nicht mehr geprüft.
 
 **Schemaänderungen:** v0.10 führte `illustration_style` und `illustration` ein, v0.11 `figure` und `illustration_brief` (Titel jetzt «v0.11»). Rein additiv; bestehende Datensätze sind nicht betroffen, es gibt nichts zu migrieren. Ablauf und Regeln: [BILDSPRACHE.md](../archive/bilder-2026-12/docs/BILDSPRACHE.md).
 
-- **`figure`** (Bildlexikon, `data/figures/FIG-*.json`, stilunabhängig): `kind` (`divine`, `person`, `role`, `group`, `object`, `place`, `action`, `sign`), `names` (de/en), `identity_de`, `traits` (je `trait_de`, `basis` = `text` | `tradition` | `design`, optional `ref`, `note_de`), `palette`, `rules_de`, `distinct_from`, `appears_in`; Mundart als `localization`. Werkzeug: `scripts/authoring/bildlexikon.py`.
+- **`figure`** (`data/figures/FIG-*.json`): Mensch, Gruppe, Wesen, Ort oder Sache, siehe [Menschen, Gruppen, Wesen und Orte](#menschen-gruppen-wesen-und-orte-figure). Die Einträge des früheren Bildlexikons haben zusätzlich `traits` (je `trait_de`, `basis` = `text` | `tradition` | `design`, optional `ref`, `note_de`), `palette`, `rules_de`, `appears_in`; sie bleiben, werden aber nicht mehr gepflegt (Werkzeug im Archiv).
 - **`illustration_brief`** (Bildauftrag, `data/illustrations/briefs/BRIEF-<STELLE>.json`, stilunabhängig): `level` (`bible`, `testament`, `group`, `book`, `chapter`, `section`), `reference` (fehlt bei Bibel, Testament und Buchgruppe; dann ist `target` die Zusammenfassung und der Schlüssel in der App), `target`, `translation`, `panels` (je `n`, `reference`, `figures`, `objects`, `signs`, `speech` = Liste von `{from, to, icons}`, `action_de`), `captions_de` (Bildhilfe je Feld für die Legende: «Kurztitel: was man sieht, wofür die Zeichen stehen»), `interpretation_note_de`, `basis` (Fingerabdrücke der Verse je Feld und der Zusammenfassung des Ziels). Alle IDs müssen im Lexikon stehen. Werkzeug: `scripts/authoring/bildauftraege.py` (ohne `BIBLE_BRIEF_CONFIRM=1` bleiben die alten Fingerabdrücke stehen).
 - **`illustration_style`** (`data/illustrations/styles/ILLSTYLE-<STIL>.json`): `key` (z. B. `symbol`), `labels` (de/en), `description_de`, `library` (SVG-Bibliothek), `renderings` (Lexikon-ID → `symbol`, `viewbox`: wie dieser Stil den Eintrag zeichnet), `license`, `authorship_de`.
 - **`process`** (`data/processes/PROC-*.json`, erzeugt von `scripts/authoring/prozesse.py`): `names`, `group`, `purpose_de`, `current`, `versions` (je Fassung `version`, `valid_from`, `change_de`, `steps` mit `id`, `role` bearbeitung/pruefung/werkzeug/modell/herausgabe, `title_de`, `do_de`, optional `result_de`, `checks_de`, `back` {`to`, `when_de`}; `gate_de`, optional `limits_de`, `rules`, `docs`). Inhalte verweisen mit «PROC-…@Fassung» (z. B. `check.process` bei Bildern).

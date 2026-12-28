@@ -10,27 +10,30 @@ const PFEIL={auf:'<path d="M12 19V5M6 11l6-6 6 6"/>',ab:'<path d="M12 5v14M6 13l
 // ------------------------------------------------------------------ Kontext: Damals
 const versKey=(b,k)=>`${b}.${k.c}.${k.v}`;
 function menschenIn(b,ks){const P=(PACK[KB(b)]||{}).p||{},n=new Map();for(const k of ks)for(const id of P[versKey(b,k)]||[])n.set(id,(n.get(id)||0)+1);return [...n].sort((x,y)=>y[1]-x[1]).map(x=>x[0]);}
-function orteIn(b,ks){const V=welt().o.verse,s=new Set();for(const k of ks)for(const [v,i] of V[`${b}.${k.c}`]||[])if(v===k.v)s.add(i);return [...s];}
+// Orte: genannte (OpenBible.info) und Schauplätze, deren Name im Vers nicht fällt (sv); solche ohne bekannte Lage (Eden, die Wohnung in der Wüste) stehen nicht auf der Karte
+function orteAlle(b,ks){const o=welt().o,s=new Set();for(const k of ks)for(const V of [o.verse,o.sv])for(const [v,i] of V[`${b}.${k.c}`]||[])if(v===k.v)s.add(i);return [...s];}
+const orteIn=(b,ks)=>orteAlle(b,ks).filter(i=>i<welt().o.orte.length),orteOhne=(b,ks)=>orteAlle(b,ks).map(i=>welt().o.ol[i-welt().o.orte.length]).filter(Boolean);
+const ortOhne=x=>`<details class="pe" name="oe"><summary><b>${esc(x.n)}</b><span>nicht auf der Karte</span></summary><div class="in"><p>${rich(x.t)}</p></div></details>`;
 const hgHtml=(x,open,aus)=>det(x.topic,paras(x.text)+(x.uncertain?`<p class="leise">Unsicher: ${rich(x.uncertain)}</p>`:'')+(aus?`<p class="leise">Steht bei der Parallelstelle ${rich(`[[${aus}]]`)}.</p>`:'')+((x.sources||[]).length?`<p class="leise">Quellen: ${esc(plain(x.sources.map(q=>typeof q==='string'?q:q.title||'').filter(Boolean).join('; ')))}</p>`:''),open);
 const teil=(h,x)=>x?`<section class="teil"><h2>${h}</h2>${x}</section>`:'';
 const verwandt=p=>{const W=welt().p,q=[...p.v.map(v=>[v[0],W[v[0]].g==='w'?'Mutter':'Vater',v[1]]),...(p.m?[[p.m,'Mutter','']]:[]),...p.p.map(x=>[x,W[x].g==='w'?'Frau':'Mann',''])];
   return q.slice(0,5).map(([id,r,s])=>`<a href="#/menschen/${id}"><small>${r}${s==='Mt'?' (Matthäus)':s==='Lk'?' (Lukas)':''}</small>${esc(W[id].n)}</a>`).join('');};
-function menschZeile(id){const p=mensch(id);return `<details class="pe" name="pe"><summary><b>${esc(p.n)}</b><span>${esc((p.e&&epoche(p.e).kurz)||'')}</span></summary><div class="in"><p>${rich(p.t)}</p><div class="verw">${verwandt(p)}</div><p><a class="kn2" href="#/menschen/${id}">${IC.baum}${familie(id).some?'Im Stammbaum':'Mehr zur Person'}</a></p></div></details>`;}
+function menschZeile(id){const p=mensch(id);return `<details class="pe" name="pe"><summary><b>${esc(p.n)}</b><span>${esc((p.e&&epoche(p.e).kurz)||'')}</span></summary><div class="in"><p>${rich(p.t)}</p><div class="verw">${verwandt(p)}</div><p><a class="kn2" href="#/menschen/${id}">${IC.baum}${familie(id).some?'Im Stammbaum':p.a?'Mehr dazu':'Mehr zur Person'}</a></p></div></details>`;}
 function damalsHtml(s,k){
   if(!welt())return ladeBuch('Der Hintergrund');
   const b=s.book,B=KON(s),ks=versesOf(s),e=epocheVon(b),im=(x,c,v)=>x.chapter===`${b}.${c}`&&x.from<=v&&x.to>=v;
   const alle=(B.bg||[]).filter(x=>ks.some(q=>im(x,q.c,q.v))),hier=k?alle.filter(x=>im(x,k.c,k.v)&&!x.wide):[],rest=alle.filter(x=>!hier.includes(x)),fremd=(B.x||{})[s.id]||[];
   const kap=Array.from({length:BOOK[b].verses_per_chapter[s.c0-1]},(_,i)=>({c:s.c0,v:i+1}));   // nennt der Abschnitt niemanden beim Namen, hilft das Kapitel
-  let ps=menschenIn(b,ks),os=orteIn(b,ks),pk=!ps.length,ok=!os.length;if(pk)ps=menschenIn(b,kap);if(ok)os=orteIn(b,kap);
+  let ps=[...new Set([...menschenIn(b,ks),...(((PACK[KB(b)]||{}).pa||{})[s.id]||[])])],os=orteIn(b,ks),oz=orteOhne(b,ks),pk=!ps.length,ok=!os.length&&!oz.length;if(pk)ps=menschenIn(b,kap);if(ok){os=orteIn(b,kap);oz=orteOhne(b,kap);}
   const pv=k?menschenIn(b,[k]):[],ov=k?orteIn(b,[k]):[],n=hier.length+rest.length+fremd.length;
   return `<div class="st">${e?`<a class="zz" href="#/zeit/${e.id}"><span class="zb">${welt().z.map(x=>`<i${x===e?' class="on"':''}></i>`).join('')}</span><b>${esc(e.kurz)}</b><span>${jahre(e)}</span></a>`:''}`+
     teil(k?'Zu diesem Vers':'Zu diesem Abschnitt',(k?hier:rest).map((x,i)=>hgHtml(x,!i)).join(''))+teil('Zum Abschnitt',k?rest.map((x,i)=>hgHtml(x,!i&&!hier.length)).join(''):'')+teil('Aus der Parallelstelle',fremd.map((x,i)=>hgHtml(x,!i&&!alle.length,x.aus)).join(''))+
     (L=>L.length?teil(L.length>1?'Pläne':'Plan',`<div class="bzl">${L.map(planZeile).join('')}</div>`):'')(bauZu(b,ks,k))+
     (L=>L.length?teil(L.length>1?'Sprachen an dieser Stelle':'Sprache an dieser Stelle',L.map(h=>`<p class="sph"><strong>${k?'':esc(refText(h.r))+' · '}${esc(h.n)}</strong> ${esc(h.t)} <small class="sps">${h.s.map(x=>sprachPunkt(x)).join('')}</small></p>`).join('')):'')(sprachBeiStelle(b,k?[k]:ks))+
     (e?teil('Was war das für eine Zeit?',zeitText(e,!n)):'')+
-    teil(pv.length?'Menschen in diesem Vers':pk?`Menschen in Kapitel ${s.c0}`:'Menschen in diesem Abschnitt',(pv.length?pv:ps).slice(0,14).map(menschZeile).join(''))+
+    teil(pv.length?'Wer in diesem Vers vorkommt':pk?`Wer in Kapitel ${s.c0} vorkommt`:'Wer in diesem Abschnitt vorkommt',(pv.length?pv:ps).slice(0,14).map(menschZeile).join(''))+
     (pv.length&&ps.length>pv.length?teil('Im selben Abschnitt',ps.filter(x=>!pv.includes(x)).slice(0,14).map(menschZeile).join('')):'')+
-    teil(ok?`Orte in Kapitel ${s.c0}`:'Orte',os.length?karteKlein(os,ov):'')+teil(`Zum Buch ${esc(BOOK[b].de)}`,((PACK[KB(b)]||{}).b||[]).map(x=>hgHtml(x)).join(''))+'</div>';
+    teil(ok?`Orte in Kapitel ${s.c0}`:'Orte',(os.length?karteKlein(os,ov):'')+oz.map(ortOhne).join(''))+teil(`Zum Buch ${esc(BOOK[b].de)}`,((PACK[KB(b)]||{}).b||[]).map(x=>hgHtml(x)).join(''))+'</div>';
 }
 function zeitText(e,open){const z=(h,t)=>t?`<div><dt>${h}</dt><dd>${rich(t)}</dd></div>`:'';
   const sk=sprachKurz(e),T=z('Was geschah',e.welt)+z('Wie man lebte',e.alltag)+(sk?`<div><dt>Was man sprach</dt><dd>${sk}</dd></div>`:''),O=z('Was unsicher ist',e.offen);return `<dl class="zt">${T}</dl>${det('Was unsicher ist',e.offen?`<p>${rich(e.offen)}</p>`:'')}`;}
@@ -83,8 +86,8 @@ function linie(){if(!LINIE){LINIE=new Set();const go=id=>{if(LINIE.has(id))retur
 function familie(id){const p=mensch(id),k=kinderVon(id),g=[...new Set([...p.v.map(v=>v[0]),p.m].filter(Boolean).flatMap(kinderVon).concat(p.s))].filter(x=>x!==id);return {k,g,some:!!(k.length||g.length||p.v.length||p.m||p.p.length)};}
 const nachfahren=(id,s=new Set())=>{for(const k of kinderVon(id))if(!s.has(k)){s.add(k);nachfahren(k,s);}return s;};
 let ENTDECKT=null;const entdeckt=()=>ENTDECKT||(ENTDECKT=new Set(mem.get('entdeckt',[])));
-// Mann oder Frau: das übliche Zeichen, klein vor dem Namen. Gott, Heiliger Geist, Gabriel und Satan haben keines.
-const mw=id=>{const g=mensch(id).g,w=g==='w';return !g?'':`<svg class="mw ${w?'w':'m'}" viewBox="0 0 16 16" role="img" aria-label="${w?'Frau':'Mann'}">${w?'<circle cx="8" cy="5.500" r="4"/><path d="M8 9.500v5.500M5.300 12.400h5.400"/>':'<circle cx="6.300" cy="9.700" r="4"/><path d="M9.200 6.800 14 2M10 2h4v4"/>'}</svg>`;};
+// Mann oder Frau: das übliche Zeichen, klein vor dem Namen. Gott, Heiliger Geist, Gabriel, Satan, Gruppen (a: g) und Wesen (a: w) haben keines, Gruppen von Frauen schon.
+const mw=id=>{const g=mensch(id).g,w=g==='w';return !g?'':`<svg class="mw ${w?'w':'m'}" viewBox="0 0 16 16" role="img" aria-label="${w?mensch(id).a?'Frauen':'Frau':'Mann'}">${w?'<circle cx="8" cy="5.500" r="4"/><path d="M8 9.500v5.500M5.300 12.400h5.400"/>':'<circle cx="6.300" cy="9.700" r="4"/><path d="M9.200 6.800 14 2M10 2h4v4"/>'}</svg>`;};
 const stern='<i class="ln" title="In der Linie zu Jesus"></i>';
 function karteMensch(id,rolle,pfeil,extra=''){const p=mensch(id);return `<a class="mc${entdeckt().has(id)?' da':''}" href="#/menschen/${id}"${rolle==='kind'?' data-rt="tief"':rolle?' data-rt="hoch"':' data-rt="seit"'}>${extra?`<small>${extra}</small>`:''}<b>${linie().has(id)?stern:''}${mw(id)}${esc(p.n)}</b>${pfeil?`<span>${pfeil}</span>`:''}</a>`;}
 // Die Reise: von Adam bis Jesus durchscrollen. Zwischen David und Josef nennen Matthäus und Lukas verschiedene Vorfahren; dort laufen zwei Spuren.
@@ -111,7 +114,8 @@ const gabel=(a,z)=>`<svg class="gy" viewBox="0 0 100 40" preserveAspectRatio="no
 function spuren(a,z,text){const L=['mt','lk'].map(s=>[s,strecke(a,z,s==='mt'?'Mt':'Lk')]),S=neben(L[0][1][0]),zahl=s=>L.find(x=>x[0]===s)[1].filter(x=>s==='lk'||!FEHLT_MT.includes(x)).length;
   const g2=f=>`<div class="g2">${L.map(([s,K2])=>`<section class="${s}"><ol class="gl">${f(K2,s)}</ol></section>`).join('')}</div>`;
   return `<div class="gl"><p class="gv">Kinder von ${esc(mensch(a).n)}</p>${S.length?aeste(S,''):''}</div>`+gabel('M50 0C50 24 25 14 25 40','M50 0C50 24 75 14 75 40')+g2((K2,s)=>station(K2[0],s,true))+`<div class="durch">${text(zahl('mt'),zahl('lk'))}</div>`+g2((K2,s)=>K2.slice(1).map(x=>station(x,s)).join(''))+gabel('M25 0C25 26 50 16 50 40','M75 0C75 26 50 16 50 40');}
-function reiseHtml(){const A=Object.keys(welt().p),n=A.filter(x=>entdeckt().has(x)).length;
+const einzelne=()=>Object.keys(welt().p).filter(x=>!mensch(x).a);   // Menschen ohne Gruppen und Wesen
+function reiseHtml(){const A=einzelne(),n=A.filter(x=>entdeckt().has(x)).length;
   return kopfMenschen('')+`<nav class="meilen fest" aria-label="Springen">${MEILE.map(m=>`<a href="#/menschen/${m}" data-lz="${m}"><i></i>${esc(mensch(m).n)}</a>`).join('')}</nav><div class="reise"><div class="bahn">`+
     strang([...kette('adam','david','')])+
     spuren('david','schealtiel',(m,l)=>`<div class="gt"><h2>Zwei Wege zu Jesus</h2><p>Matthäus führt über Salomo und die Könige zu Jesus ([[MAT.1.6-MAT.1.16]]), Lukas über Natan, einen anderen Sohn Davids ([[LUK.3.23-LUK.3.31]]). Bis Schealtiël nennt Matthäus ${m} Namen, Lukas ${l}. Gemeinsam sind bis Josef nur Schealtiël und Serubbabel.</p><details class="bl"><summary>Warum unterscheiden sich die beiden?</summary><div class="in"><p>Die Bibel erklärt es nicht. Vorgeschlagen werden vor allem drei Antworten:</p><p><b>Recht und Abstammung.</b> Die eine Liste zeige die Thronfolge, die andere die leiblichen Vorfahren. Julius Africanus dachte schon im 3. Jahrhundert an eine Schwagerehe ([[DEU.25.5-DEU.25.6]]): Dann hätte Josef einen leiblichen und einen rechtlichen Vater.</p><p><b>Die Linie Marias.</b> Lukas nenne Marias Vorfahren, und Eli sei ihr Vater. Dagegen spricht, dass der Text Josef nennt ([[LUK.3.23]]).</p><p><b>Zwei Aussagen.</b> Matthäus ordnet von Abraham an in dreimal vierzehn Generationen und lässt dafür Könige weg: Jesus ist der Sohn Davids ([[MAT.1.17]]). Lukas geht zurück bis Adam: Jesus gehört zu allen Menschen ([[LUK.3.38]]). Wer so liest, muss die Listen nicht ausgleichen.</p><p class="leise">Entwurf, fachlich noch nicht geprüft.</p></div></details></div>`.replace(/\[\[[^\]]+\]\]/g,x=>rich(x)))+strang(['schealtiel','serubbabel'])+spuren('serubbabel','josef2',(m,l)=>`<div class="gt schmal"><p>Nochmals zwei Wege: ${m} Namen bei Matthäus, ${l} bei Lukas.</p></div>`)+strang(['josef2','jesus'])+
@@ -150,7 +154,7 @@ function wegZu(id){const W=welt().p,von=new Map([[id,null]]),Q=[id];while(Q.leng
     for(const y of [...W[x].v.map(v=>v[0]),W[x].m,...W[x].p,...W[x].s,...kinderVon(x)])if(y&&!von.has(y)){von.set(y,x);Q.push(y);}}return null;}
 // Wer in der Zeit der zwei Reiche ohne Familie auf der Bahn ist, steht beim König von Juda, zu dessen Zeit die Bibel von ihm erzählt:
 // Elija 1Kön 22,41 (Ahab) · Elisa, Naaman, Schunem 2Kön 3,1; 8,16 · Jona 2Kön 14,23-25 · Hosea Hos 1,1 · Jesaja Jes 1,1 · Jeremia Jer 1,2 · Hulda 2Kön 22,14
-const BEI={elija:'joschafat',sarepta:'joschafat',elisa:'joram',naaman:'joram',schunem:'joram',jona:'amazja',hosea:'usija',gomer:'usija',jesreel:'usija',loruhama:'usija',loammi:'usija',jesaja:'usija',jeremia:'joschija',hulda:'joschija'};
+const BEI={elija:'joschafat',sarepta:'joschafat',elisa:'joram',naaman:'joram',schunem:'joram',jona:'amazja',seeleute:'amazja',hosea:'usija',gomer:'usija',jesreel:'usija',loruhama:'usija',loammi:'usija',jesaja:'usija',jeremia:'joschija',hulda:'joschija'};
 function zweigHtml(id,L){const W=welt().p;if(!L)return `<li class="zweig"><p class="gv">${BEI[id]?`Zur Zeit von König ${esc(W[BEI[id]].n)}`:'Lebte in dieser Zeit'}</p><p class="zw">${gmChip(id)}</p></li>`;
   return `<li class="zweig"><p class="gv">${W[L[1]].v.some(v=>v[0]===L[0])||W[L[1]].m===L[0]?`Nachkommen von ${esc(W[L[0]].n)}`:`Verwandt mit ${esc(W[L[0]].n)}`}</p><p class="zw">${L.map((x,i)=>{const v=L[i-1],k=v&&(W[x].v.some(y=>y[0]===v)||W[x].m===v),el=v&&(W[v].v.some(y=>y[0]===x)||W[v].m===x);return `${v?`<i>${k?'›':el?'‹ Kind von':W[v].p.includes(x)?'verheiratet mit':'Geschwister von'}</i>`:''}${gmChip(x)}`;}).join('')}</p></li>`;}
 function zeitStelle(z,id){if(BEI[id])return $(`.bahn .gs[data-g="${BEI[id]}"]`);const E=welt().z.map(e=>e.id),i=E.indexOf(z),L=$$('.bahn .ge[data-e]').filter(g=>!g.closest('.g2'));let b=null;for(const g of L)if(E.indexOf(g.dataset.e)<=i)b=g;return z==='gemeinden'?$$('.bahn .gs').pop():b||L[0];}
@@ -178,18 +182,18 @@ function fahrt(an){if(an===!!R.fahrt)return;R.fahrt=an?(R.fahrt||0)+1:0;const my
 function reiseStart(zurueck){R.fest=0;R.offen=false;R.fahrt=0;R.m=-1;if(cur.id){R.id='';personHin(cur.id,true);reiseFolgt();return;}const id=R.ziel||(zurueck?R.id:'');R.ziel='';if(id&&$(`.gs[data-g="${id}"]`))reiseHin(id,true);R.id='';reiseFolgt();}
 
 const EINSTIEG=['adam','abraham','mose','rut','david','maria','jesus','petrus','paulus'];
-function menschenHtml(){const W=welt().p,A=Object.keys(W),n=A.filter(x=>entdeckt().has(x)).length,ohne=A.filter(x=>!W[x].e);
+function menschenHtml(){const W=welt().p,A=einzelne(),mehr=(h,a)=>`<section class="gruppe" data-mg><h2>${h}</h2><div class="namen">${Object.keys(W).filter(x=>W[x].a===a).map(namenChip).join('')}</div></section>`,n=A.filter(x=>entdeckt().has(x)).length,ohne=A.filter(x=>!W[x].e);
   return kopfMenschen('alle')+`<input type="search" class="mf" data-mf placeholder="Name suchen" aria-label="Name suchen" autocomplete="off">`+
     `<div class="reihe links" style="margin-top:18px">${EINSTIEG.map(x=>karteMensch(x,'kind',esc(epoche(W[x].e).kurz))).join('')}</div>${n?`<p class="leise stand"><span style="--w:${(n/A.length*100).toFixed(1)}%"></span>${n} von ${A.length} Menschen entdeckt</p>`:''}`+
     welt().z.map(e=>{const L=A.filter(x=>W[x].e===e.id);return `<section class="gruppe" data-mg><h2><a href="#/zeit/${e.id}">${esc(e.kurz)} ›</a></h2><div class="namen">${L.map(namenChip).join('')}</div></section>`;}).join('')+
-    `<section class="gruppe" data-mg><h2>Nicht an eine Zeit gebunden</h2><div class="namen">${ohne.map(namenChip).join('')}</div></section><p class="leise" style="margin-top:36px">Entwurf, fachlich noch nicht geprüft. Die Geschlechtsregister in ${rich('[[MAT.1.1-MAT.1.17]]')}, ${rich('[[LUK.3.23-LUK.3.38]]')} und ${rich('[[RUT.4.18-RUT.4.22]]')} sind Name für Name mit dem Text verglichen.</p>`;}
+    `<section class="gruppe" data-mg><h2>Nicht an eine Zeit gebunden</h2><div class="namen">${ohne.map(namenChip).join('')}</div></section>${mehr('Gruppen und Völker','g')}${mehr('Engel, Tiere und Gestalten','w')}<p class="leise" style="margin-top:36px">Entwurf, fachlich noch nicht geprüft. Die Geschlechtsregister in ${rich('[[MAT.1.1-MAT.1.17]]')}, ${rich('[[LUK.3.23-LUK.3.38]]')} und ${rich('[[RUT.4.18-RUT.4.22]]')} sind Name für Name mit dem Text verglichen.</p>`;}
 const namenChip=x=>`<a href="#/menschen/${x}"${entdeckt().has(x)?' class="da"':''}>${linie().has(x)?stern:''}${mw(x)}${esc(mensch(x).n)}</a>`;
 function filterMenschen(q){const f=fold(q);$$('[data-mg]').forEach(g=>{let n=0;$$('.namen a',g).forEach(a=>{a.hidden=!!f&&!fold(a.textContent).includes(f);n+=!a.hidden;});g.hidden=!n;});}
 
 // ------------------------------------------------------------------ Zugang Zeit: alle Epochen untereinander, oben als Leiste
 function zeitHtml(){const W=welt().p;
   return `<h1>Zeit</h1><p class="satz">Von den Anfängen bis zu den ersten Gemeinden: was die Bibel erzählt und was sonst in der Welt geschah.</p><nav class="zl" aria-label="Epochen">${welt().z.map(e=>`<a href="#/zeit/${e.id}" data-ep="${e.id}">${esc(e.kurz)}</a>`).join('')}</nav>`+
-    `<ol class="strahl">${welt().z.map(e=>{const M=Object.keys(W).filter(x=>W[x].e===e.id),wichtig=M.sort((a,b)=>(entry(b)-entry(a))).slice(0,9);
+    `<ol class="strahl">${welt().z.map(e=>{const M=einzelne().filter(x=>W[x].e===e.id),wichtig=M.sort((a,b)=>(entry(b)-entry(a))).slice(0,9);
       return `<li id="z-${e.id}"><p class="jahr">${jahre(e)}</p><h2>${esc(e.kurz)}</h2><dl class="zt"><div><dt>In der Bibel</dt><dd>${rich(e.bibel)}</dd></div>${e.welt?`<div><dt>In der Welt</dt><dd>${rich(e.welt)}</dd></div>`:''}${e.alltag?`<div><dt>Wie man lebte</dt><dd>${rich(e.alltag)}</dd></div>`:''}${sprachKurz(e)?`<div><dt>Was man sprach</dt><dd>${sprachKurz(e)}</dd></div>`:''}</dl>`+
         (e.ev.length?`<p class="evs">${e.ev.map(([j,t])=>`<span><b>${jahr(j)}</b> ${esc(t)}</span>`).join('')}</p>`:'')+
         (wichtig.length?`<p class="neben"><small>Menschen</small>${wichtig.map(x=>`<a href="#/menschen/${x}">${esc(W[x].n)}</a>`).join('')}</p>`:'')+
@@ -377,13 +381,13 @@ function ortZeiten(i){const N=new Map();for(const [b,L] of Object.entries(ortSte
 function ortWahl(i,sofort){K.sel=i;K.s=null;const e=$('#ortkarte'),o=welt().o.orte[i];if(i<0||!o){const n=welt().o.orte.length;opKopf(K.b?`Orte in ${esc(BOOK[K.b].de)}`:`${n} Orte der Bibel`,'Gebiete, Sprachen, Reisen und Pläne');opAuf(false);e.scrollTop=0;e.innerHTML=`<p class="satz">${n} Orte. Tippe einen Namen oder Punkt an, sieh dir die Gebiete einer Zeit an oder folge einer Reise.</p><h3>Wer lebte wo?</h3><div class="rw2">${welt().g.z.map(g=>`<a href="#/orte/gebiet/${g.id}"><b>${esc(g.n)}</b><small>${jahreG(g)}</small></a>`).join('')}</div><h3>Welche Sprache sprach man wo?</h3><div class="rw2">${welt().sp.z.map(z=>`<a href="#/orte/sprachen/${z.id}"><b>${esc(z.k)}</b><small>${esc(sprachHaupt(z))}</small></a>`).join('')}</div><h3>Reisen</h3><div class="rw2">${welt().r.map(r=>`<a href="#/orte/reise/${r.id}"><b>${esc(r.n)}</b><small>${esc(epoche(r.e).kurz)} · ${r.s.length} Stationen</small></a>`).join('')}</div><p style="margin-top:20px"><a class="kn2" href="#/plaene">Pläne von Städten und Bauwerken</a></p>`;karteZeig();return;}
   opKopf(esc(o[0]),[['Ort','Gebiet','Gewässer'][o[4]],o[3]?'Lage unsicher':'',o[4]||o[3]?'':lage(i)].filter(Boolean).join(' · '));opAuf(true);
   const [x,y]=kx(i),weit=o[1]<29||o[1]>40;karteFlug(x,y,weit?Math.min(700,Math.max(K.w,420)):K.w>300||K.w<40?(o[4]===1?260:150):K.w,sofort);
-  const S=Object.entries(ortStellen()[i]||{}).sort((a,b)=>BOOK[a[0]].i-BOOK[b[0]].i),M=Object.entries(welt().p).filter(([,p])=>p.o===i).map(x=>x[0]);
+  const S=Object.entries(ortStellen()[i]||{}).sort((a,b)=>BOOK[a[0]].i-BOOK[b[0]].i),M=einzelne().filter(x=>mensch(x).o===i);
   const T=welt().o.t[i],Z=ortZeiten(i),nz=Math.max(1,...Z.values()),LA=o[4]||o[3]?'':lage(i),nb=nahe(i),hg=(welt().o.bg[i]||[]).map(t=>welt().o.hg[t]);
   const wann=[...Z].sort((a,b)=>welt().z.indexOf(a[0])-welt().z.indexOf(b[0]));
   e.scrollTop=0;e.innerHTML=`<h2>${esc(o[0])}</h2><p class="leise">${[['Ort','Gebiet','Gewässer'][o[4]],o[3]?'Lage unsicher':'',LA,T&&T.h?'heute: '+esc(T.h):''].filter(Boolean).join(' · ')}</p>`+
     (T?`<p class="satz ot">${rich(T.t)}</p>`:'')+
     ((B=>B.length?`<div class="bzl">${B.map(b=>`<a href="#/plaene/${b.id}">${bauKlein(b)}<span><b>${esc(bauTitel(b))}</b><small>${esc(bauKurz(b))}, mit Plan</small></span></a>`).join('')}</div>`:'')(welt().bz.filter(b=>b.o.includes(i))))+
-    (T?`<h3>Was hier geschieht</h3><div class="oe">${T.e.map(([r,t])=>`<a class="vw" href="${refHref(r)}"><b>${esc(refText(r))}</b><span>${rich(t)}</span></a>`).join('')}</div>`:'')+
+    (T&&T.e.length?`<h3>Was hier geschieht</h3><div class="oe">${T.e.map(([r,t])=>`<a class="vw" href="${refHref(r)}"><b>${esc(refText(r))}</b><span>${rich(t)}</span></a>`).join('')}</div>`:'')+
     (L=>L.length?`<h3>Sprachen, die man hier hört</h3><div class="oe">${L.map(([z,h])=>hoerZeile(h,z)).join('')}</div>`:'')(welt().sp.z.flatMap(z=>z.h.filter(h=>h.o===i).map(h=>[z,h])))+
     (hg.length?`<h3>Hintergrund</h3>${hg.map(x=>hgHtml(x)).join('')}`:'')+
     (wann.length?`<h3>In welcher Zeit der Ort vorkommt</h3><div class="oz">${wann.map(([z,n])=>`<a href="#/zeit/${z.id}"><span>${esc(z.kurz)}</span><i style="--w:${Math.max(3,n/nz*100).toFixed(0)}%"></i><small>${n}</small></a>`).join('')}</div>`:'')+
