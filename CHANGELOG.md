@@ -2,6 +2,15 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.44 — 2026-12-29 — 1. Samuel übersetzt
+
+- **1. Samuel ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 810 Verse in 108 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das achtunddreissigste ganze Buch in der App.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 103 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, zum Beispiel, was Saul beim Los sagt ([[1SA.14.41]]) und ob er schweigt oder ob ein Monat vergeht ([[1SA.10.27]]); 23 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten. In [[1SA.13.1]] fehlt im hebräischen Text eine Zahl; der Lesetext lässt die Lücke offen.
+- **Gleicher Wortlaut, wo der Urtext dasselbe sagt:** Samuels Rückblick auf die Zeit der Richter (Kapitel 12) und die Auswahl durch das Los (Kapitel 10) sind mit Josua und Richter abgeglichen. Namen, Titel und Leitwörter sind mit 2. Samuel und den Büchern der Könige abgesprochen.
+- **Menschen, Gruppen und Orte:** 74 neue Einträge (35 Menschen, 15 Gruppen, 24 Orte), mit den Kernanalysen verknüpft, zum Beispiel Hanna, Eli, Abigajil, Abjatar, Doëg und die Frau in En-Dor. Fünf Einträge aus dem Richterbuch sind um 1. Samuel ergänzt, darunter Gibea und Jabesch-Gilead.
+- **Zusammenfassungen:** Regel 28 und Ergänzungen zu den Regeln 11, 20, 25 und 27 in [docs/VERDICHTUNG.md](docs/VERDICHTUNG.md): offen lassen, wer gemeint ist oder wer tötet, wenn der Text es offen lässt; Gezähltes heisst wie im Text.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesem Buch fehlen noch.
+
 ## v1.43 — 2026-12-28 — Josua und Richter übersetzt
 
 - **Josua und Richter ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1276 Verse in 213 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für jedes der zwei Bücher. Damit sind siebenunddreissig ganze Bücher in der App lesbar.

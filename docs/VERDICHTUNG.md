@@ -102,6 +102,7 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    in direkter Rede stehen die Sprechenden («mit dem Vorwurf der Herren: …»). Stellt eine Figur ein Ereignis anders
    dar als der Erzähler (Brief des Lysias [[ACT.23.27]]), wird das der Figur zugeschrieben und in der Struktur vermerkt
    (`stance`, `crossref` «Parallelfassung»).
+   Geht die Rede über mehrere Sätze, steht «X sagt: …»; nach «X sagt, dass …» ist der nächste Satz nicht mehr als Rede erkennbar ([[1SA.13.13-1SA.13.14]]).
 12. **Berichte in der Wir-Form** (2026-12-28, Apostelgeschichte 16; 20–21; 27–28). Sagt der Erzähler «wir», steht in der
    Zusammenfassung «Paulus und seine Begleiter» oder «sie»; dass der Erzähler hier «wir» sagt, steht in der Struktur
    (`speakers`: «Erzähler, der sich mit «wir» zu den Reisenden zählt»), nicht in der Zusammenfassung. Wer gemeint ist, bleibt offen, wenn der Text es nicht sagt.
@@ -145,7 +146,7 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
 20. **Ein Zweck bleibt bei seinem Verb** (2026-12-28, aus 1. Thessalonicher). Wird ein Satz gekürzt, bleibt ein «damit»- oder
    «denn»-Satz bei der Aussage, zu der er im Text gehört ([[1TH.5.9-1TH.5.10]]: Christus ist gestorben, damit wir mit ihm leben).
    Umgekehrt stellt die Kurzfassung keinen Zusammenhang her, den der Text nicht nennt: Beim Kürzen kommt kein «denn», «weil»,
-   «also», «darum» oder «dann» dazu, das der Text nicht hat; stehen Mahnungen nebeneinander, wird die
+   «also», «darum», «dann», «trotzdem», «obwohl» oder «dabei» dazu, das der Text nicht hat ([[1SA.8.19]]); stehen Mahnungen nebeneinander, wird die
    erste nicht mit einem Doppelpunkt zur Überschrift der übrigen ([[HEB.13.1-HEB.13.6]]).
 21. **Bedingung, Wahl und Angebot bleiben auch im Kurzsatz** (2026-12-28, aus Josua und Richter). Ein Gelübde, eine Drohung, ein
    Angebot oder eine Wahl steht mit allen Bedingungen und beiden Seiten, auch in Kurzsatz, Moment und Struktur: «Wenn JHWH die
@@ -160,12 +161,17 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Deutschen gleich, gehört es nicht dorthin.
 25. **Orte und Menschen der Einheit** (2026-12-28). `persons` und `places` nennen, wer im Abschnitt handelt oder spricht und wo er
    spielt. Ist der Ort dort nicht genannt, aber aus dem Kapitel klar, vermerkt die Struktur, woraus er erschlossen ist.
+   Orte, die nur angekündigt oder in einer Rede genannt sind, zählen nicht ([[1SA.10.3-1SA.10.8]]).
 26. **Zweimal erzählt, einmal gezählt** (2026-12-28, aus Richter 20). Erzählt der Text dasselbe Ereignis zweimal, zuerst kurz und
    dann genauer, sagt die Zusammenfassung das ausdrücklich ([[JDG.20.29-JDG.20.48]]). Zahlen und Taten stehen nur einmal;
    abweichende Zahlen bleiben beide stehen und werden nicht ausgeglichen. Was doppelt vorkommt, steht in `omitted_de`.
 27. **Gewalt mit den Worten des Lesetexts** (2026-12-28, aus Richter 19–21). Töten, Misshandeln und Rauben werden weder gemildert
    noch verschärft: Die Zusammenfassung nimmt das Verb des Lesetexts und nennt, wer es tut. Ein Befehl zum Töten ist kein Bericht
-   davon, dass er ausgeführt wurde ([[JDG.21.10-JDG.21.12]]).
+   davon, dass er ausgeführt wurde ([[JDG.21.10-JDG.21.12]]). Lässt der Text offen, wer tötet oder zerstört, steht die Passivform,
+   und die Struktur vermerkt es ([[1SA.22.19]]).
+28. **Gezählt und benannt wie im Text** (2026-12-29, aus 1. Samuel). Zu einer Zahl gehört das Wort, das im Text dabeisteht: «85 Männer», nicht
+   «85 Priester» ([[1SA.22.18]]). Lässt der Entscheid beim Vers offen, wer gemeint ist («die jungen Männer», [[1SA.2.17]]), nennen auch Titel, Kurzsatz
+   und Zusammenfassung des Abschnitts nur, was dasteht. Ist eine Zahl selbst unsicher ([[1SA.6.19]]), steht sie wörtlich in Anführungszeichen.
 
 ## Die Kernanalyse
 

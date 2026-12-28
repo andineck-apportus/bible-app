@@ -1,11 +1,11 @@
-# Status und nächste Schritte · 2026-12-28
+# Status und nächste Schritte · 2026-12-29
 
 **Seit 2026-12-26 ist «Lesefluss» die App** ([LESEFLUSS.md](LESEFLUSS.md)); eigene Bilder und frühere App sind [archiviert](../archive/bilder-2026-12/README.md).
-Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 29 Bücher; fachliche und muttersprachliche Prüfung; ob englische
+Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 28 Bücher; fachliche und muttersprachliche Prüfung; ob englische
 Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu Bildern und zu `app/bible/` beschreiben den früheren Stand.
 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
-Übersetzt sind 15 224 von 31 102 Versen in Hochdeutsch und Züritüütsch, 2015 Abschnitte: siebenunddreissig ganze Bücher, darunter die ganze Tora und das ganze Neue Testament (neu 3. Mose, v1.25, 4. Mose, v1.26, Apostelgeschichte, v1.27, und 2. Mose, v1.28; dazu 1. und 2. Petrus, Judas und Offenbarung, v1.29; Römer, 1. und 2. Korinther, v1.30; Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus, v1.31; 1. Mose, v1.23 und v1.40; 5. Mose, v1.41; Josua und Richter, v1.43).
+Übersetzt sind 16 034 von 31 102 Versen in Hochdeutsch und Züritüütsch, 2123 Abschnitte: achtunddreissig ganze Bücher, darunter die ganze Tora und das ganze Neue Testament (neu 3. Mose, v1.25, 4. Mose, v1.26, Apostelgeschichte, v1.27, und 2. Mose, v1.28; dazu 1. und 2. Petrus, Judas und Offenbarung, v1.29; Römer, 1. und 2. Korinther, v1.30; Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus, v1.31; 1. Mose, v1.23 und v1.40; 5. Mose, v1.41; Josua und Richter, v1.43; 1. Samuel, v1.44).
 
 **Bereit:** Urtext und Grammatik für alle 66 Bücher (v1.16); Lesarten für alle 66 Bücher (v1.17, v1.18); Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
 
@@ -68,6 +68,16 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 - **Mundart festlegen,** mit Belegen aus echten Texten gesammelt: «kei» oder «keis» vor sächlichen Wörtern, «go» oder «zum» nach einer Bewegung, «zeiget» oder «zeigt» als Mittelwort.
 - **Menschen und Orte:** Jerusalem und Betlehem gibt es nur als alte Einträge aus dem Bildlexikon, ihr Text steht in `app/lesefluss/welt/orte.txt`, nur auf Deutsch; vorgeschlagene Regel: alle alten Einträge in `figuren_daten/` überführen. «Nicht zu verwechseln mit» steht bei 80 Paaren nur auf einer Seite; `figuren.py` könnte beide Seiten aus einer ableiten. Eine Regel für bekannte Orte ohne Ortsdaten fehlt (Tal Jesreel, Tal Sorek). Noch ohne Eintrag: Aruma, Zalmon, Kirjat-Jearim, Zafon, Megiddo.
 - **Zusammenfassung der Geschichtsbücher** ist geprüft und stimmt weiterhin; am übersetzten Text neu schreiben, sobald alle Geschichtsbücher vorliegen.
+
+**1. Samuel ist übersetzt (v1.44)** und steht in der App: Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, Menschen und Orte, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+- **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
+- **Fachlich zu klären,** im Entscheid beim Vers vermerkt: Stellen, an denen der UBS-Bericht eine andere Lesart vorzieht als der Lesetext ([[1SA.1.24]], [[1SA.2.22]], [[1SA.3.13]], [[1SA.6.18]], [[1SA.14.41]], [[1SA.14.47]], [[1SA.20.5]], [[1SA.20.25]], [[1SA.20.41]], [[1SA.22.14]], [[1SA.25.22]], [[1SA.28.17]], [[1SA.29.10]], [[1SA.30.27]], [[1SA.30.28]]); «Lade» oder «Efod» in [[1SA.14.18]]; die Zahl der Toten in [[1SA.6.19]]; Geba und Gibea in den Kapiteln 13–14; warum Saul in [[1SA.17.55-1SA.17.58]] nicht weiss, wessen Sohn David ist; schwer verständliche Sätze wie [[1SA.2.29]], [[1SA.20.14-1SA.20.16]] und [[1SA.25.31]].
+- **Verweise auf noch nicht übersetzte Bücher prüfen:** 2. Samuel 3 und 7, 1. Könige 2, Psalm 54 und [[HOS.6.6]].
+- **Regeln festlegen:** ob Ziffern ab dreizehn (Regel 23 in [VERDICHTUNG.md](VERDICHTUNG.md)) auch in der Struktur gelten; ob beim Bann auch der Kurzsatz des Kapitels das Töten nennt (in 1. Samuel 15 so gemacht).
+- **Mundart festlegen und danach in `scripts/mundart.py` prüfen:** «gscheht» oder «gschiet», «uf s» oder «ufs», «allne sine» oder «all sine», «glupft» oder «glüpft», «gfolgt» oder «gfolget»; Zusammensetzungen mit «-nää» statt «-näh», «erkänne» statt «erchänne» (rund 100 Stellen), «Eltischte» statt «Ältischte», «törf» statt «darf», «bschlosse» statt «beschlosse», «drohet» statt «droht» ([[ACT.4.21]]). «gleert» (geleert) lehnt das Werkzeug zu Unrecht ab.
+- **Werkzeuge:** `buch_text.py --pruefen` könnte Zitate in «…» in Entscheiden mit dem Verstext vergleichen; Sammelersetzungen dürfen `gegengelesen.aenderungen` nicht verändern, und Einträge «X → X» sollten gemeldet werden (noch in Richter 9, 14, 15 und 17); beim ersten Schreiben eines Abschnitts entsteht ein leerer Eintrag im revision_log, den erst `fertig --bereinigen` entfernt.
+- **Menschen und Orte:** 104 Einträge aus dem früheren Bildlexikon haben noch keinen Text in Züritüütsch, darunter Eli, Samuel, Saul und Michal; David, Saul und Samuel sind für ihre Bedeutung sehr knapp beschrieben. Noch ohne Eintrag: Wüste Maon, Horescha, Heret, Mizpe in Moab, Schunem, die Ältesten Judas.
+- **Wiedergabe angleichen:** «gmusteret» in 4. Mose, «gmuschteret» in 1. Samuel.
 
 **Die Apostelgeschichte ist übersetzt (v1.27)** und steht in der App: Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
