@@ -1,0 +1,175 @@
+{
+ "id": "CORE-EXO-009-001-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.9.1-EXO.9.7",
+ "target": "TU-EXO-009-001-007",
+ "core_de": "Eine sehr schwere Pest tötet alle Herden der Ägypter, aber kein einziges Tier der Israeliten, wie JHWH es angekündigt hat; der Pharao lässt nachsehen, doch sein Herz ist verstockt, und er lässt das Volk nicht ziehen.",
+ "gist_de": "Eine schwere Pest tötet die Herden der Ägypter, aber kein Tier der Israeliten; der Pharao erfährt es und lässt das Volk trotzdem nicht ziehen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Drohung – Zeitpunkt – Eintreffen – Reaktion",
+    "range": "EXO.9.1-EXO.9.7",
+    "elements": [
+     {
+      "label": "Forderung; sonst kommt eine sehr schwere Pest über die Herden",
+      "ref": "EXO.9.1-EXO.9.3",
+      "role": "Drohung"
+     },
+     {
+      "label": "JHWH wird zwischen den Herden Israels und Ägyptens unterscheiden",
+      "ref": "EXO.9.4",
+      "role": "Zusage für Israel"
+     },
+     {
+      "label": "«Morgen wird JHWH das im Land tun»",
+      "ref": "EXO.9.5",
+      "role": "Zeitpunkt"
+     },
+     {
+      "label": "Es trifft ein",
+      "ref": "EXO.9.6",
+      "role": "Erfüllung",
+      "child": "s2"
+     },
+     {
+      "label": "Der Pharao lässt nachsehen; sein Herz ist verstockt",
+      "ref": "EXO.9.7",
+      "role": "Reaktion"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.9.1-EXO.9.4"
+       ],
+       "note": "Darin die Botschaft an den Pharao."
+      },
+      {
+       "who": "FIG-GOTT",
+       "refs": [
+        "EXO.9.5"
+       ],
+       "note": "Wem JHWH den Zeitpunkt nennt, sagt der Text nicht."
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "EXO.9.2-EXO.9.5",
+       "note": "Berichtet wird es in 9,6."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Hand JHWHs",
+       "refs": [
+        "EXO.7.4",
+        "EXO.7.5",
+        "EXO.9.3",
+        "EXO.9.15"
+       ],
+       "role": "sein machtvolles Eingreifen"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Ägypten ↔ Israel",
+    "range": "EXO.9.6-EXO.9.7",
+    "elements": [
+     {
+      "label": "Herden der Ägypter: alle gestorben",
+      "ref": "EXO.9.6",
+      "role": "Ägypten"
+     },
+     {
+      "label": "Herden der Israeliten: nicht ein einziges Tier",
+      "ref": "EXO.9.6-EXO.9.7",
+      "role": "Israel"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "EXO.9.6",
+       "note": "In [[EXO.9.19]] haben die Ägypter wieder Herden auf dem Feld; der Text gleicht die beiden Aussagen nicht aus (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.9.1-EXO.9.5",
+   "text_de": "JHWH lässt dem Pharao eine sehr schwere Pest über seine Herden ankündigen, wenn er das Volk nicht ziehen lässt; er wird zwischen den Herden Israels und Ägyptens einen Unterschied machen und setzt den nächsten Tag fest.",
+   "reason_de": "Anfang (Kriterium 3): Forderung, Drohung und Unterschied.",
+   "keywords": [
+    "eine sehr schwere Pest",
+    "einen Unterschied machen"
+   ]
+  },
+  {
+   "reference": "EXO.9.6-EXO.9.7",
+   "text_de": "Alle Herden der Ägypter sterben, von den Israeliten nicht ein einziges Tier; der Pharao lässt nachsehen, aber sein Herz ist verstockt.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1) und Ausgang (Kriterium 3).",
+   "keywords": [
+    "alle Herden der Ägypter starben",
+    "nicht ein einziges Tier",
+    "war verstockt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Aufzählung der Tiere (9,3) – in «Herden» enthalten"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-ROLLE-KOENIG",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.9.1-EXO.9.7",
+   "fingerprint": "4ec2a01fcc85314b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Drohung, Unterschied, Zeitpunkt und Eintreffen am Text bestätigt; der Widerspruch zu 9,19 ist vermerkt und nicht ausgeglichen.",
+  "changes_de": [
+   "gist (Züritüütsch): «töödt» → «tötet», Schreibung wie im Bestand."
+  ]
+ }
+}

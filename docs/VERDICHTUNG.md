@@ -107,6 +107,12 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
 15. **Nicht verallgemeinern, nicht zählen** (2026-12-28). Mengen- und Einschränkungswörter («viele», «nur», «alle») stehen nur,
    wenn sie im Text stehen, auch in indirekter Rede. Eine Bedingung für einen bestimmten Fall («wenn dieses Werk von
    Menschen kommt», [[ACT.5.38]]) wird nicht zur allgemeinen Regel.
+16. **Offenes bleibt offen, Unterschiedenes unterschieden** (2026-12-28, aus 2. Mose). Lässt der Entscheid beim Vers offen, wer
+   gemeint ist oder worauf sich etwas bezieht (z. B. wer in [[EXO.34.28]] schreibt), legt sich die Zusammenfassung nicht fest.
+   Unterscheidet der Text ähnliche Aussagen, unterscheidet sie auch die Verdichtung: Das Herz des Pharaos «ist hart», er
+   «verstockt» es selbst, oder JHWH «verhärtet» es. Zusagen und Ankündigungen stehen mit «wird» oder «will», nicht als Bericht.
+   Wertende Beiwörter, die der Text nicht hat, fallen weg. Beim Merkmal `leitwort` nennt `role`, wo das Wort steht und wie es
+   den Text gliedert; was es bedeutet, steht unter `interpretation`.
 
 ## Die Kernanalyse
 

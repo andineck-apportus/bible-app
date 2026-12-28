@@ -1,0 +1,186 @@
+{
+ "id": "CORE-EXO-002-016-022",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.2.16-EXO.2.22",
+ "target": "TU-EXO-002-016-022",
+ "core_de": "In Midian hilft Mose den Töchtern des Priesters gegen die Hirten; ihr Vater Reguël nimmt ihn auf und gibt ihm seine Tochter Zippora, und Mose nennt ihren Sohn Gerschom, weil er ein Fremder in einem fremden Land geworden ist.",
+ "gist_de": "Mose hilft in Midian den Töchtern des Priesters, wohnt bei ihrem Vater und bekommt mit Zippora einen Sohn, Gerschom.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Hilfe – Aufnahme – Familie",
+    "range": "EXO.2.16-EXO.2.22",
+    "elements": [
+     {
+      "label": "Hirten vertreiben die sieben Töchter; Mose hilft ihnen",
+      "ref": "EXO.2.16-EXO.2.17",
+      "role": "Hilfe am Brunnen"
+     },
+     {
+      "label": "Reguël hört davon und lässt ihn rufen",
+      "ref": "EXO.2.18-EXO.2.20",
+      "role": "Einladung",
+      "child": "s2"
+     },
+     {
+      "label": "Mose bleibt; Reguël gibt ihm Zippora",
+      "ref": "EXO.2.21",
+      "role": "Aufnahme"
+     },
+     {
+      "label": "Ein Sohn: Gerschom",
+      "ref": "EXO.2.22",
+      "role": "Name",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Reguël",
+       "to": "seine Töchter",
+       "refs": [
+        "EXO.2.18",
+        "EXO.2.20"
+       ]
+      },
+      {
+       "who": "die Töchter",
+       "to": "Reguël",
+       "refs": [
+        "EXO.2.19"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "refs": [
+        "EXO.2.22"
+       ]
+      }
+     ],
+     "wordplay": [
+      {
+       "ref": "EXO.2.22",
+       "word": "Gerschom – Fremder",
+       "note": "Der Name klingt an das hebräische Wort für «Fremder» an (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Reguël und seine Töchter",
+    "range": "EXO.2.18-EXO.2.20",
+    "elements": [
+     {
+      "label": "Reguël: Warum seid ihr so schnell zurück?",
+      "ref": "EXO.2.18",
+      "role": "Frage"
+     },
+     {
+      "label": "Töchter: Ein Ägypter hat uns gerettet",
+      "ref": "EXO.2.19",
+      "role": "Antwort"
+     },
+     {
+      "label": "Reguël: Ruft ihn zum Essen!",
+      "ref": "EXO.2.20",
+      "role": "Auftrag"
+     }
+    ],
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "cause",
+    "subtype": "Name und Begründung",
+    "range": "EXO.2.22",
+    "elements": [
+     {
+      "label": "Ein Fremder in einem fremden Land",
+      "ref": "EXO.2.22",
+      "role": "Grund"
+     },
+     {
+      "label": "Name: Gerschom",
+      "ref": "EXO.2.22",
+      "role": "Folge"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.2.16-EXO.2.17",
+   "text_de": "Die sieben Töchter des Priesters von Midian schöpfen Wasser für die Schafe und Ziegen ihres Vaters; Hirten vertreiben sie, aber Mose steht auf, kommt ihnen zu Hilfe und tränkt die Tiere.",
+   "reason_de": "Anfang des Bogens (Kriterien 1 und 3): Mose greift wieder für Bedrängte ein.",
+   "keywords": [
+    "der Priester von Midian",
+    "kam ihnen zu Hilfe"
+   ]
+  },
+  {
+   "reference": "EXO.2.18-EXO.2.21",
+   "text_de": "Ihr Vater Reguël hört, ein Ägypter habe sie gerettet, und lässt ihn zum Essen rufen; Mose willigt ein, bei ihm zu wohnen, und bekommt seine Tochter Zippora.",
+   "reason_de": "Zeigt den Bogen (Kriterium 3) von der Hilfe zur Aufnahme; das Gespräch steht in structure.",
+   "keywords": [
+    "Ein Ägypter hat uns aus der Hand der Hirten gerettet",
+    "willigte ein",
+    "seine Tochter Zippora"
+   ]
+  },
+  {
+   "reference": "EXO.2.22",
+   "text_de": "Zippora gebiert einen Sohn, und Mose nennt ihn Gerschom; denn er ist ein Fremder geworden in einem fremden Land.",
+   "reason_de": "Ausgang mit wörtlicher Rede (Kriterien 2 und 3): Der Name deutet Moses Lage.",
+   "keywords": [
+    "den Namen Gerschom",
+    "Ein Fremder bin ich geworden in einem fremden Land"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass die Töchter früher als sonst zurückkommen (2,18) – Zwischenschritt des Gesprächs, steht in structure"
+ ],
+ "persons": [
+  "FIG-MOSE"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.2.16-EXO.2.22",
+   "fingerprint": "96790d3493b8cced"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Hilfe am Brunnen, Gespräch, Aufnahme und Namengebung am Text bestätigt; Sprecher stimmen.",
+  "changes_de": [
+   "Zusammenfassung (Hochdeutsch und Züritüütsch): Die Hirten kommen erst, als die Töchter tränken wollen (2,17); im Züritüütschen war zudem unklar, wer wen vertreibt."
+  ]
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "id": "CORE-EXO-015-019-021",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.15.19-EXO.15.21",
+ "target": "TU-EXO-015-019-021",
+ "core_de": "JHWH hat das Wasser über das Heer des Pharaos zurückkommen lassen, und Israel ist auf dem Trockenen hindurchgegangen; da nimmt die Prophetin Mirjam die Handtrommel, alle Frauen ziehen mit Tanz hinter ihr hinaus, und sie ruft dazu auf, JHWH zu singen.",
+ "gist_de": "Die Prophetin Mirjam nimmt die Handtrommel, alle Frauen ziehen mit Tanz hinter ihr hinaus, und sie singt: «Singt JHWH, denn hoch erhaben ist er!»",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Grund – Tanz – Lied",
+    "range": "EXO.15.19-EXO.15.21",
+    "elements": [
+     {
+      "label": "Was am Meer geschehen ist",
+      "ref": "EXO.15.19",
+      "role": "Grund",
+      "child": "s2"
+     },
+     {
+      "label": "Mirjam nimmt die Handtrommel, und alle Frauen ziehen mit Tanz hinter ihr hinaus",
+      "ref": "EXO.15.20",
+      "role": "Tanz"
+     },
+     {
+      "label": "«Singt JHWH»: Pferd und Reiter warf er ins Meer",
+      "ref": "EXO.15.21",
+      "role": "Lied"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.15.19-EXO.15.20"
+       ]
+      },
+      {
+       "who": "Mirjam",
+       "refs": [
+        "EXO.15.21"
+       ],
+       "note": "Sie singt «ihnen» vor."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "EXO.15.1",
+       "note": "Mirjam nimmt den Anfang des Liedes auf, hier als Aufforderung an mehrere: «Singt»."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Pharao ↔ Israeliten",
+    "range": "EXO.15.19",
+    "elements": [
+     {
+      "label": "Pferde, Streitwagen und Reiter des Pharaos: Das Wasser kommt über sie zurück",
+      "ref": "EXO.15.19",
+      "role": "Pharao"
+     },
+     {
+      "label": "Israeliten: auf dem Trockenen mitten durch das Meer",
+      "ref": "EXO.15.19",
+      "role": "Israeliten"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.15.19",
+   "text_de": "Die Pferde des Pharaos kamen mit Streitwagen und Reitern ins Meer, und JHWH liess das Wasser über sie zurückkommen; die Israeliten gingen auf dem Trockenen hindurch.",
+   "reason_de": "Grund des Singens (Kriterium 1).",
+   "keywords": [
+    "das Wasser des Meeres über sie zurückkommen",
+    "auf dem Trockenen mitten durch das Meer"
+   ]
+  },
+  {
+   "reference": "EXO.15.20-EXO.15.21",
+   "text_de": "Mirjam, die Prophetin, nimmt die Handtrommel; alle Frauen ziehen mit Handtrommeln und Tanz hinter ihr hinaus, und sie singt ihnen vor.",
+   "reason_de": "Trägt die Kernaussage und ist der Erkennungsmoment (Kriterien 1 und 4).",
+   "keywords": [
+    "Mirjam die Prophetin",
+    "mit Handtrommeln und mit Tanz",
+    "Singt JHWH"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass Mirjam die Schwester Aarons ist (15,20), steht in der Zusammenfassung, trägt aber keinen eigenen Moment"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-ROLLE-KOENIG"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.15.19-EXO.15.21",
+   "fingerprint": "32a38b364a6ae69d"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Grund, Tanz und Ruf Mirjams am Text bestätigt; wem sie vorsingt, bleibt offen; der Ruf entspricht 15,1.",
+  "changes_de": [
+   "core_de: «Weil … nimmt Mirjam» legte eine Verbindung fest, die beim Vers als offen vermerkt ist (15,19 «Denn» oder «Als»); jetzt nur die Folge des Textes."
+  ]
+ }
+}

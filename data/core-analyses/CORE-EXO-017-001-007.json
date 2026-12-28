@@ -1,0 +1,236 @@
+{
+ "id": "CORE-EXO-017-001-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.17.1-EXO.17.7",
+ "target": "TU-EXO-017-001-007",
+ "core_de": "In Refidim hat das Volk kein Wasser und streitet mit Mose; JHWH weist Mose an, an den Felsen am Horeb zu schlagen, damit Wasser herauskommt, und der Ort heisst Massa und Meriba, weil die Israeliten gestritten und JHWH auf die Probe gestellt haben.",
+ "gist_de": "Das durstige Volk streitet mit Mose; JHWH lässt ihn an den Felsen am Horeb schlagen, damit Wasser herauskommt und das Volk trinken kann.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Not – Streit – Schrei – Weisung – Ausführung – Name",
+    "range": "EXO.17.1-EXO.17.7",
+    "elements": [
+     {
+      "label": "Lager in Refidim, kein Wasser",
+      "ref": "EXO.17.1",
+      "role": "Not"
+     },
+     {
+      "label": "Das Volk streitet und murrt: «Gebt uns Wasser»",
+      "ref": "EXO.17.2-EXO.17.3",
+      "role": "Streit"
+     },
+     {
+      "label": "Mose schreit zu JHWH: «Was soll ich mit diesem Volk tun?»",
+      "ref": "EXO.17.4",
+      "role": "Klage"
+     },
+     {
+      "label": "JHWH: mit Ältesten und Stab vorausgehen, an den Felsen schlagen → Wasser kommt heraus",
+      "ref": "EXO.17.5-EXO.17.6",
+      "role": "Weisung und Zusage"
+     },
+     {
+      "label": "Mose macht es so vor den Augen der Ältesten",
+      "ref": "EXO.17.6",
+      "role": "Ausführung"
+     },
+     {
+      "label": "Der Ort heisst Massa und Meriba",
+      "ref": "EXO.17.7",
+      "role": "Name",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Volk",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.17.2",
+        "EXO.17.3"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "Volk",
+       "refs": [
+        "EXO.17.2"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GOTT",
+       "refs": [
+        "EXO.17.4"
+       ]
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.17.5-EXO.17.6"
+       ]
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.17.1",
+        "EXO.17.7"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Auftrag",
+       "ref": "EXO.17.5-EXO.17.6"
+      },
+      {
+       "kind": "Zusage",
+       "ref": "EXO.17.6",
+       "note": "Dass Wasser herauskommt, kündigt JHWH an; der Text berichtet danach nur, dass Mose es so machte."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "streiten",
+       "refs": [
+        "EXO.17.2",
+        "EXO.17.7"
+       ],
+       "role": "erklärt den Namen Meriba"
+      },
+      {
+       "word": "auf die Probe stellen",
+       "refs": [
+        "EXO.17.2",
+        "EXO.17.7"
+       ],
+       "role": "erklärt den Namen Massa"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "NUM.20.1-NUM.20.13",
+       "note": "Auch dort kommt Wasser aus einem Felsen, und der Ort heisst Meriba."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Ereignis → Name",
+    "range": "EXO.17.7",
+    "elements": [
+     {
+      "label": "Die Israeliten haben gestritten → Meriba",
+      "ref": "EXO.17.7",
+      "role": "Grund"
+     },
+     {
+      "label": "Sie haben JHWH auf die Probe gestellt → Massa",
+      "ref": "EXO.17.7",
+      "role": "Grund"
+     },
+     {
+      "label": "«Ist JHWH in unserer Mitte oder nicht?»",
+      "ref": "EXO.17.7",
+      "role": "die Frage dahinter"
+     }
+    ],
+    "features": {
+     "wordplay": [
+      {
+       "ref": "EXO.17.7",
+       "word": "Massa und Meriba",
+       "note": "Massa klingt an «auf die Probe stellen» an, Meriba an «streiten» (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.17.1-EXO.17.3",
+   "text_de": "In Refidim hat das Volk kein Wasser; es streitet mit Mose, murrt und wirft ihm vor, es aus Ägypten heraufgeführt zu haben, um es vor Durst sterben zu lassen, und Mose fragt, warum sie JHWH auf die Probe stellen.",
+   "reason_de": "Anfang (Kriterium 3): die Not und der Streit, die alles Weitere auslösen.",
+   "keywords": [
+    "Gebt uns Wasser",
+    "Warum stellt ihr JHWH auf die Probe",
+    "vor Durst sterben zu lassen"
+   ]
+  },
+  {
+   "reference": "EXO.17.4-EXO.17.6",
+   "text_de": "Mose schreit zu JHWH; er soll mit einigen Ältesten und mit seinem Stab vor dem Volk hergehen und an den Felsen am Horeb schlagen, auf dem JHWH stehen wird, dann wird Wasser herauskommen; Mose macht es so.",
+   "reason_de": "Wendepunkt mit wörtlicher Rede (Kriterium 2) und Erkennungsmoment (Kriterium 4).",
+   "keywords": [
+    "auf dem Felsen am Horeb",
+    "an den Felsen schlagen",
+    "dann wird Wasser aus ihm herauskommen"
+   ]
+  },
+  {
+   "reference": "EXO.17.7",
+   "text_de": "Mose nennt den Ort Massa und Meriba, weil die Israeliten gestritten und JHWH auf die Probe gestellt haben mit der Frage, ob er in ihrer Mitte ist.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): Der Schluss sagt, worum es im Streit ging.",
+   "keywords": [
+    "Massa und Meriba",
+    "Ist JHWH in unserer Mitte oder nicht"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Zweimalige Nennung des Durstes und des Murrens ([[EXO.17.2-EXO.17.3]]) – in der Zusammenfassung zusammengezogen"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GRUPPE-AELTESTE"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE",
+  "FIG-ORT-BERG"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.17.1-EXO.17.7",
+   "fingerprint": "e716052e1b006054"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Not, Streit, Schrei, Weisung, Ausführung und Name vollständig und in der Reihenfolge des Textes; dass Wasser herauskommt, bleibt Ankündigung JHWHs.",
+  "changes_de": [
+   "Zusammenfassung (Hochdeutsch und Züritüütsch): Zweck «das Volk kann trinken» ([[EXO.17.6]]) ergänzt.",
+   "Zusammenfassung (Züritüütsch): Wortlaut des Lesetexts übernommen («so wie s JHWH befohle hät», «s Lager ufschlaa»)."
+  ]
+ }
+}

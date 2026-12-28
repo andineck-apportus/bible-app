@@ -1,0 +1,195 @@
+{
+ "id": "CORE-EXO-013-017-022",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.13.17-EXO.13.22",
+ "target": "TU-EXO-013-017-022",
+ "core_de": "Gott führt das Volk nicht auf dem näheren Weg zum Land der Philister, damit es nicht wegen eines Krieges nach Ägypten zurückkehrt, sondern auf einem Umweg durch die Wüste zum Schilfmeer; Mose nimmt die Gebeine Josefs mit, und JHWH geht bei Tag in einer Wolkensäule und bei Nacht in einer Feuersäule voran.",
+ "gist_de": "Gott führt das Volk auf einem Umweg durch die Wüste zum Schilfmeer; JHWH geht ihm voran, bei Tag in einer Wolkensäule, bei Nacht in einer Feuersäule.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "route",
+    "subtype": "Ägypten → Sukkoth → Etam, Richtung Schilfmeer",
+    "range": "EXO.13.17-EXO.13.22",
+    "elements": [
+     {
+      "label": "Welchen Weg Gott wählt",
+      "ref": "EXO.13.17-EXO.13.18",
+      "role": "Wegwahl",
+      "child": "s2"
+     },
+     {
+      "label": "Mose nimmt die Gebeine Josefs mit",
+      "ref": "EXO.13.19",
+      "role": "Mitgenommen"
+     },
+     {
+      "label": "Von Sukkoth nach Etam, am Rand der Wüste",
+      "ref": "EXO.13.20",
+      "role": "Station"
+     },
+     {
+      "label": "JHWH geht voran",
+      "ref": "EXO.13.21-EXO.13.22",
+      "role": "Führung",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "refs": [
+        "EXO.13.17"
+       ],
+       "note": "Was Gott bei der Wahl des Weges sagt."
+      },
+      {
+       "who": "FIG-JOSEF",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "EXO.13.19"
+       ],
+       "note": "Zitat aus dem Schwur."
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.13.17-EXO.13.22"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "GEN.50.24-GEN.50.25",
+       "note": "Dort lässt Josef die Israeliten schwören, seine Gebeine mitzunehmen."
+      },
+      {
+       "ref": "EXO.12.37",
+       "note": "Dort beginnt der Weg, von Raemses nach Sukkoth."
+      }
+     ]
+    },
+    "visual": "map",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "naher Weg ↔ Umweg",
+    "range": "EXO.13.17-EXO.13.18",
+    "elements": [
+     {
+      "label": "Weg zum Land der Philister: näher, aber das Volk könnte Krieg sehen und nach Ägypten zurückkehren",
+      "ref": "EXO.13.17",
+      "role": "nicht gewählt"
+     },
+     {
+      "label": "Weg durch die Wüste zum Schilfmeer: ein Umweg",
+      "ref": "EXO.13.18",
+      "role": "gewählt"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "parallel",
+    "subtype": "Tag ↔ Nacht",
+    "range": "EXO.13.21-EXO.13.22",
+    "elements": [
+     {
+      "label": "Bei Tag: Wolkensäule, um sie zu führen",
+      "ref": "EXO.13.21",
+      "role": "Tag"
+     },
+     {
+      "label": "Bei Nacht: Feuersäule, um ihnen zu leuchten",
+      "ref": "EXO.13.21",
+      "role": "Nacht"
+     },
+     {
+      "label": "Beide weichen nicht von ihrem Platz vor dem Volk",
+      "ref": "EXO.13.22",
+      "role": "Tag und Nacht"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.13.17-EXO.13.18",
+   "text_de": "Gott führt das Volk nicht auf dem näheren Weg zum Land der Philister, weil es beim Anblick von Krieg umkehren könnte, sondern auf einem Umweg durch die Wüste zum Schilfmeer.",
+   "reason_de": "Trägt die Kernaussage (Kriterien 1 und 2): Weg und Grund.",
+   "keywords": [
+    "nicht auf dem Weg zum Land der Philister",
+    "wenn es Krieg sieht",
+    "durch die Wüste zum Schilfmeer"
+   ]
+  },
+  {
+   "reference": "EXO.13.19",
+   "text_de": "Mose nimmt die Gebeine Josefs mit, wie dieser es die Israeliten hat schwören lassen.",
+   "reason_de": "Bogen zurück zu Josef (Kriterium 3).",
+   "keywords": [
+    "die Gebeine Josefs",
+    "Gott wird sich wirklich eurer annehmen"
+   ]
+  },
+  {
+   "reference": "EXO.13.20-EXO.13.22",
+   "text_de": "Von Sukkoth nach Etam; JHWH geht vor ihnen her, bei Tag in einer Wolkensäule, bei Nacht in einer Feuersäule.",
+   "reason_de": "Erkennungsmoment (Kriterium 4) und Ausgang.",
+   "keywords": [
+    "bei Tag in einer Wolkensäule",
+    "bei Nacht in einer Feuersäule"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Andere Möglichkeiten, «kampfbereit» zu verstehen (13,18) – im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-JOSEF",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-ROLLE-KOENIG"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN",
+  "FIG-ORT-WUESTE"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.13.17-EXO.13.22",
+   "fingerprint": "1099d1c0accb0ef6"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Wegwahl mit Grund, Gebeine Josefs, Stationen und Führung vollständig; der Wechsel zwischen «Gott» und «JHWH» folgt dem Text; [[GEN.50.25]] nachgelesen. Hochdeutsch und Züritüütsch ohne Befund.",
+  "changes_de": []
+ }
+}

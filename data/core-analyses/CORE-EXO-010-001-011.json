@@ -1,0 +1,285 @@
+{
+ "id": "CORE-EXO-010-001-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.10.1-EXO.10.11",
+ "target": "TU-EXO-010-001-011",
+ "core_de": "JHWH sagt Mose, dass er das Herz des Pharaos verstockt hat, damit er seine Zeichen tut und davon Kindern und Enkeln erzählt wird; Mose und Aaron kündigen dem Pharao Heuschrecken an, seine Knechte raten ihm, die Leute ziehen zu lassen, aber er will nur die Männer gehen lassen, und Mose und Aaron werden vertrieben.",
+ "gist_de": "Mose und Aaron kündigen dem Pharao Heuschrecken an; er will nur die Männer gehen lassen, und man vertreibt die beiden.",
+ "mode": "speech",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Zweck – Drohung – Rat der Knechte – Verhandlung",
+    "range": "EXO.10.1-EXO.10.11",
+    "elements": [
+     {
+      "label": "JHWH sagt Mose, wozu er das Herz verstockt hat",
+      "ref": "EXO.10.1-EXO.10.2",
+      "role": "Zweck",
+      "child": "s2"
+     },
+     {
+      "label": "Mose und Aaron vor dem Pharao",
+      "ref": "EXO.10.3-EXO.10.6",
+      "role": "Forderung und Drohung",
+      "child": "s3"
+     },
+     {
+      "label": "Die Knechte: Lass die Leute ziehen, Ägypten ist verloren",
+      "ref": "EXO.10.7",
+      "role": "Rat an den Pharao"
+     },
+     {
+      "label": "Wer darf gehen?",
+      "ref": "EXO.10.8-EXO.10.11",
+      "role": "Verhandlung und Bruch",
+      "child": "s4"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.10.1-EXO.10.2"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-ROLLE-KOENIG",
+       "refs": [
+        "EXO.10.3-EXO.10.6"
+       ],
+       "note": "Mose und Aaron, mit dem Wort JHWHs."
+      },
+      {
+       "who": "Knechte des Pharaos",
+       "to": "FIG-ROLLE-KOENIG",
+       "refs": [
+        "EXO.10.7"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "wie lange",
+       "refs": [
+        "EXO.10.3",
+        "EXO.10.7"
+       ],
+       "role": "JHWH fragt den Pharao, und seine eigenen Knechte fragen ihn"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Verstockt – damit",
+    "range": "EXO.10.1-EXO.10.2",
+    "elements": [
+     {
+      "label": "JHWH hat das Herz des Pharaos und seiner Knechte verstockt",
+      "ref": "EXO.10.1",
+      "role": "Tun JHWHs"
+     },
+     {
+      "label": "damit er seine Zeichen unter ihnen tut",
+      "ref": "EXO.10.1",
+      "role": "Zweck 1"
+     },
+     {
+      "label": "damit Mose seinem Sohn und seinem Enkel davon erzählt",
+      "ref": "EXO.10.2",
+      "role": "Zweck 2"
+     },
+     {
+      "label": "«Und ihr werdet erkennen, dass ich JHWH bin»",
+      "ref": "EXO.10.2",
+      "role": "Ergebnis"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "EXO.10.1",
+       "note": "In 8,15.32 und 9,34 verstockt der Pharao sein Herz selbst; der Text stellt beide Aussagen nebeneinander (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Wenn du dich weigerst",
+    "range": "EXO.10.3-EXO.10.6",
+    "elements": [
+     {
+      "label": "«Wie lange weigerst du dich noch …? Lass mein Volk ziehen»",
+      "ref": "EXO.10.3",
+      "role": "Frage und Forderung"
+     },
+     {
+      "label": "Wenn der Pharao sich weigert",
+      "ref": "EXO.10.4",
+      "role": "Bedingung"
+     },
+     {
+      "label": "Heuschrecken bedecken das Land, fressen den Rest und füllen die Häuser",
+      "ref": "EXO.10.4-EXO.10.6",
+      "role": "Folge"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "EXO.10.4-EXO.10.6",
+       "note": "Berichtet wird es in 10,13–15."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "dialogue",
+    "subtype": "Wer darf gehen?",
+    "range": "EXO.10.8-EXO.10.11",
+    "elements": [
+     {
+      "label": "Pharao: «Geht … Wer alles soll denn gehen?»",
+      "ref": "EXO.10.8",
+      "role": "Zugeständnis und Frage"
+     },
+     {
+      "label": "Mose: Junge und Alte, Söhne und Töchter, alle Herden",
+      "ref": "EXO.10.9",
+      "role": "Forderung"
+     },
+     {
+      "label": "Pharao: «ihr habt Böses im Sinn»",
+      "ref": "EXO.10.10",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Pharao: Nur die Männer",
+      "ref": "EXO.10.11",
+      "role": "Einschränkung"
+     },
+     {
+      "label": "Man vertreibt Mose und Aaron",
+      "ref": "EXO.10.11",
+      "role": "Bruch"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ROLLE-KOENIG",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.10.8",
+        "EXO.10.10-EXO.10.11"
+       ],
+       "note": "Zu Mose und Aaron."
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-ROLLE-KOENIG",
+       "refs": [
+        "EXO.10.9"
+       ]
+      }
+     ],
+     "stance": [
+      {
+       "ref": "EXO.10.10",
+       "note": "Der Wunsch, JHWH möge mit ihnen sein, ist wohl spöttisch gemeint (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.10.1-EXO.10.2",
+   "text_de": "JHWH hat das Herz des Pharaos und seiner Knechte verstockt, damit er seine Zeichen unter ihnen tut und Mose seinem Sohn und seinem Enkel davon erzählt; so werden sie JHWH erkennen.",
+   "reason_de": "Nennt den Zweck der Zeichen für Israel (Kriterium 1).",
+   "keywords": [
+    "das Herz seiner Knechte verstockt",
+    "deines Sohnes und deines Enkels"
+   ]
+  },
+  {
+   "reference": "EXO.10.3-EXO.10.6",
+   "text_de": "Mose und Aaron fragen den Pharao im Namen JHWHs, wie lange er sich noch weigert, sich zu demütigen, und kündigen für den nächsten Tag Heuschrecken an, die alles fressen, was der Hagel verschont hat.",
+   "reason_de": "Forderung und Drohung in wörtlicher Rede (Kriterium 2).",
+   "keywords": [
+    "Wie lange weigerst du dich noch",
+    "dann bringe ich morgen Heuschrecken"
+   ]
+  },
+  {
+   "reference": "EXO.10.7-EXO.10.11",
+   "text_de": "Die Knechte raten dem Pharao, die Leute ziehen zu lassen; Mose will mit allen und mit den Herden gehen, der Pharao aber nur die Männer gehen lassen, und man vertreibt Mose und Aaron.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1) und Ausgang (Kriterium 3).",
+   "keywords": [
+    "dass Ägypten verloren ist",
+    "Mit unseren Jungen und mit unseren Alten",
+    "Geht doch, ihr Männer"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass die Häuser voll Heuschrecken sein werden wie nie zuvor (10,6) – Ausmass der Drohung"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-AARON",
+  "FIG-ROLLE-KOENIG",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.10.1-EXO.10.11",
+   "fingerprint": "ffdf664d6cec6210"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Zweck, Drohung, Rat der Knechte und Verhandlung am Text bestätigt; Richtung von Verstocken und Zweck stimmt; wer vertreibt, bleibt offen wie im Lesetext.",
+  "changes_de": [
+   "gist (Hochdeutsch und Züritüütsch): «man vertreibt sie» konnte die Männer meinen; jetzt «die beiden»."
+  ]
+ }
+}

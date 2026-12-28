@@ -1,0 +1,214 @@
+{
+ "id": "CORE-EXO-002-001-010",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.2.1-EXO.2.10",
+ "target": "TU-EXO-002-001-010",
+ "core_de": "Eine Mutter aus der Familie Levis versteckt ihren Sohn und setzt ihn dann in einem Kästchen ins Schilf am Nil; die Tochter des Pharaos findet ihn, hat Mitleid und lässt ihn stillen, von seiner eigenen Mutter, und er wird ihr Sohn: Mose.",
+ "gist_de": "Die Tochter des Pharaos findet im Schilf am Nil einen hebräischen Jungen, und er wird ihr Sohn: Mose.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Verstecken – Finden – Aufnehmen",
+    "range": "EXO.2.1-EXO.2.10",
+    "elements": [
+     {
+      "label": "Ein Sohn wird geboren und drei Monate versteckt",
+      "ref": "EXO.2.1-EXO.2.2",
+      "role": "Geburt"
+     },
+     {
+      "label": "Im Kästchen ins Schilf am Nil; die Schwester schaut zu",
+      "ref": "EXO.2.3-EXO.2.4",
+      "role": "Aussetzen"
+     },
+     {
+      "label": "Die Tochter des Pharaos findet ihn und hat Mitleid",
+      "ref": "EXO.2.5-EXO.2.6",
+      "role": "Finden"
+     },
+     {
+      "label": "Die Schwester holt die Mutter als Amme",
+      "ref": "EXO.2.7-EXO.2.9",
+      "role": "Gespräch",
+      "child": "s2"
+     },
+     {
+      "label": "Er wird ihr Sohn und heisst Mose",
+      "ref": "EXO.2.10",
+      "role": "Name",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Tochter des Pharaos",
+       "refs": [
+        "EXO.2.6",
+        "EXO.2.10"
+       ]
+      },
+      {
+       "who": "Schwester",
+       "to": "Tochter des Pharaos",
+       "refs": [
+        "EXO.2.7"
+       ]
+      },
+      {
+       "who": "Tochter des Pharaos",
+       "to": "Schwester",
+       "refs": [
+        "EXO.2.8"
+       ]
+      },
+      {
+       "who": "Tochter des Pharaos",
+       "to": "Mutter",
+       "refs": [
+        "EXO.2.9"
+       ]
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.2.1-EXO.2.5"
+       ]
+      }
+     ],
+     "wordplay": [
+      {
+       "ref": "EXO.2.10",
+       "word": "Mose – gezogen",
+       "note": "Der Text erklärt den Namen mit einem ähnlich klingenden hebräischen Wort für «herausziehen» (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "EXO.1.22",
+       "note": "Der Pharao hat befohlen, jeden Sohn in den Nil zu werfen; am Nil wird dieser Sohn von seiner Tochter gefunden."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Schwester – Tochter des Pharaos – Mutter",
+    "range": "EXO.2.7-EXO.2.9",
+    "elements": [
+     {
+      "label": "Schwester: Soll ich eine Amme rufen?",
+      "ref": "EXO.2.7",
+      "role": "Vorschlag"
+     },
+     {
+      "label": "Tochter des Pharaos: «Geh!»",
+      "ref": "EXO.2.8",
+      "role": "Antwort"
+     },
+     {
+      "label": "Zur Mutter: «still es für mich!», gegen Lohn",
+      "ref": "EXO.2.9",
+      "role": "Auftrag"
+     }
+    ],
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "cause",
+    "subtype": "Name und Begründung",
+    "range": "EXO.2.10",
+    "elements": [
+     {
+      "label": "Aus dem Wasser gezogen",
+      "ref": "EXO.2.10",
+      "role": "Grund"
+     },
+     {
+      "label": "Name: Mose",
+      "ref": "EXO.2.10",
+      "role": "Folge"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.2.1-EXO.2.4",
+   "text_de": "Ein Mann aus dem Haus Levi nimmt die Tochter Levis zur Frau; sie bekommt einen Sohn, versteckt ihn drei Monate und setzt ihn dann in einem Kästchen aus Papyrus ins Schilf am Ufer des Nils, und seine Schwester schaut, was mit ihm geschieht.",
+   "reason_de": "Anfang des Bogens (Kriterium 3) und Erkennungsmoment (Kriterium 4): das Kind im Kästchen am Nil.",
+   "keywords": [
+    "drei Monate lang",
+    "ein Kästchen aus Papyrus",
+    "ins Schilf am Ufer des Nils"
+   ]
+  },
+  {
+   "reference": "EXO.2.5-EXO.2.6",
+   "text_de": "Die Tochter des Pharaos geht zum Nil hinab, sieht das Kästchen, findet den weinenden Jungen und hat Mitleid: «Das ist eines von den Kindern der Hebräer.»",
+   "reason_de": "Wendepunkt (Kriterien 1 und 2): Sie weiss, dass es ein hebräisches Kind ist, und hat Mitleid.",
+   "keywords": [
+    "Mitleid mit ihm",
+    "eines von den Kindern der Hebräer"
+   ]
+  },
+  {
+   "reference": "EXO.2.7-EXO.2.10",
+   "text_de": "Auf Vorschlag der Schwester stillt die Mutter das Kind gegen Lohn; als es gross geworden ist, bringt sie es zur Tochter des Pharaos, es wird ihr Sohn, und sie nennt es Mose, denn aus dem Wasser hat sie ihn gezogen.",
+   "reason_de": "Ausgang mit der Namengebung (Kriterien 2 und 3); das Gespräch und die Begründung des Namens stehen in structure.",
+   "keywords": [
+    "rief die Mutter des Kindes",
+    "es wurde ihr Sohn",
+    "aus dem Wasser habe ich ihn gezogen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Abdichten mit Asphalt und Pech (2,3), Begleiterinnen und Dienerin (2,5) – Ausschmückung"
+ ],
+ "persons": [
+  "FIG-MOSE"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.2.1-EXO.2.10",
+   "fingerprint": "aec96a5dfd64d886"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ablauf und Gespräch am Nil, Namengebung und Bezug zu 1,22 am Text bestätigt.",
+  "changes_de": [
+   "speakers: Antwort der Tochter des Pharaos an die Schwester (2,8) ergänzt."
+  ]
+ }
+}

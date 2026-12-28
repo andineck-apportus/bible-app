@@ -1,0 +1,166 @@
+{
+ "id": "CORE-EXO-021-012-017",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.21.12-EXO.21.17",
+ "target": "TU-EXO-021-012-017",
+ "core_de": "Wer einen Menschen so schlägt, dass er stirbt, wer Vater oder Mutter schlägt oder verflucht und wer einen Menschen entführt, muss mit dem Tod bestraft werden; für den, der dem anderen nicht aufgelauert hat, will JHWH einen Ort bestimmen, an den er fliehen kann.",
+ "gist_de": "Wer einen Menschen erschlägt oder entführt oder die Eltern schlägt oder verflucht, muss sterben; wer ohne Absicht getötet hat, soll fliehen können.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "Vier Taten mit derselben Folge",
+    "range": "EXO.21.12-EXO.21.17",
+    "elements": [
+     {
+      "label": "Einen Menschen erschlagen",
+      "ref": "EXO.21.12-EXO.21.14",
+      "role": "Tat",
+      "child": "s2"
+     },
+     {
+      "label": "Vater oder Mutter schlagen",
+      "ref": "EXO.21.15",
+      "role": "Tat"
+     },
+     {
+      "label": "Einen Menschen entführen, ob verkauft oder noch in der Hand",
+      "ref": "EXO.21.16",
+      "role": "Tat"
+     },
+     {
+      "label": "Vater oder Mutter verfluchen",
+      "ref": "EXO.21.17",
+      "role": "Tat"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.21.12-EXO.21.17"
+       ],
+       "note": "Mose soll es den Israeliten vorlegen ([[EXO.21.1]])."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "muss mit dem Tod bestraft werden",
+       "refs": [
+        "EXO.21.12",
+        "EXO.21.15",
+        "EXO.21.16",
+        "EXO.21.17"
+       ],
+       "role": "gleiche Formel am Ende jedes Satzes"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "EXO.20.12-EXO.20.13",
+       "note": "Die Gebote über die Eltern und das Töten."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Nach der Absicht",
+    "range": "EXO.21.12-EXO.21.14",
+    "elements": [
+     {
+      "label": "Grundfall: So geschlagen, dass er stirbt → Tod",
+      "ref": "EXO.21.12",
+      "role": "Regel"
+     },
+     {
+      "label": "Nicht aufgelauert, Gott hat es geschehen lassen → JHWH bestimmt einen Ort zum Fliehen",
+      "ref": "EXO.21.13",
+      "role": "ohne Absicht"
+     },
+     {
+      "label": "Hinterlistig umgebracht → sogar vom Altar wegholen, damit er stirbt",
+      "ref": "EXO.21.14",
+      "role": "mit Absicht"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "EXO.21.13",
+       "note": "Der Ort wird erst bestimmt werden."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.21.12-EXO.21.14",
+   "text_de": "Wer einen Menschen so schlägt, dass er stirbt, muss mit dem Tod bestraft werden; hat er ihm nicht aufgelauert, kann er an einen Ort fliehen, hat er hinterlistig getötet, wird er sogar vom Altar weggeholt.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): Grundfall und Unterscheidung nach der Absicht.",
+   "keywords": [
+    "muss mit dem Tod bestraft werden",
+    "an den er fliehen kann",
+    "sogar von meinem Altar wegholen"
+   ]
+  },
+  {
+   "reference": "EXO.21.15-EXO.21.17",
+   "text_de": "Wer Vater oder Mutter schlägt, wer einen Menschen entführt und wer Vater oder Mutter verflucht, muss mit dem Tod bestraft werden.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): gleich gebaute Reihe (Kriterium 2).",
+   "keywords": [
+    "seinen Vater oder seine Mutter schlägt",
+    "einen Menschen entführt",
+    "seinen Vater oder seine Mutter verflucht"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.21.12-EXO.21.17",
+   "fingerprint": "8f7af1ed08f5c6f3"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle vier Taten mit gleicher Folge vorhanden, dazu die Unterscheidung nach dem Auflauern; der Ort zum Fliehen ist Ankündigung.",
+  "changes_de": [
+   "Zusammenfassung (Züritüütsch): Partizip «verchauft» → «verkauft»."
+  ]
+ }
+}

@@ -1,0 +1,257 @@
+{
+ "id": "CORE-EXO-001-015-022",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.1.15-EXO.1.22",
+ "target": "TU-EXO-001-015-022",
+ "core_de": "Der König von Ägypten befiehlt den hebräischen Hebammen, die neugeborenen Söhne zu töten; sie aber fürchten Gott und lassen die Kinder leben, und Gott tut ihnen Gutes; da befiehlt der Pharao seinem ganzen Volk, jeden Sohn, der geboren wird, in den Nil zu werfen.",
+ "gist_de": "Die Hebammen fürchten Gott und lassen die Kinder leben, obwohl der König von Ägypten ihnen befohlen hat, die Söhne zu töten.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Befehl – Weigerung – Verhör – Lohn – neuer Befehl",
+    "range": "EXO.1.15-EXO.1.22",
+    "elements": [
+     {
+      "label": "Befehl an die Hebammen Schifra und Pua",
+      "ref": "EXO.1.15-EXO.1.16",
+      "role": "Befehl 1",
+      "child": "s2"
+     },
+     {
+      "label": "Sie fürchten Gott und lassen die Kinder leben",
+      "ref": "EXO.1.17",
+      "role": "Weigerung"
+     },
+     {
+      "label": "Der König stellt sie zur Rede",
+      "ref": "EXO.1.18-EXO.1.19",
+      "role": "Verhör",
+      "child": "s3"
+     },
+     {
+      "label": "Gott tut den Hebammen Gutes; das Volk wächst",
+      "ref": "EXO.1.20-EXO.1.21",
+      "role": "Gottes Antwort",
+      "child": "s4"
+     },
+     {
+      "label": "Befehl an das ganze Volk",
+      "ref": "EXO.1.22",
+      "role": "Befehl 2",
+      "child": "s5"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ROLLE-KOENIG",
+       "to": "Hebammen",
+       "refs": [
+        "EXO.1.16",
+        "EXO.1.18"
+       ]
+      },
+      {
+       "who": "Hebammen",
+       "to": "FIG-ROLLE-KOENIG",
+       "refs": [
+        "EXO.1.19"
+       ]
+      },
+      {
+       "who": "FIG-ROLLE-KOENIG",
+       "to": "sein ganzes Volk",
+       "refs": [
+        "EXO.1.22"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "leben (lassen)",
+       "refs": [
+        "EXO.1.16",
+        "EXO.1.17",
+        "EXO.1.18",
+        "EXO.1.22"
+       ],
+       "role": "Gegenwort zum Töten"
+      },
+      {
+       "word": "Gott fürchten",
+       "refs": [
+        "EXO.1.17",
+        "EXO.1.21"
+       ],
+       "role": "rahmt die Mitte"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "EXO.1.22",
+       "note": "Der hebräische Text sagt nicht, wessen Söhne gemeint sind; Samaritanus und Septuaginta ergänzen «den Hebräern» (Entscheid beim Vers)."
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "EXO.1.22",
+       "note": "Ob der Befehl ausgeführt wird, erzählt der Abschnitt nicht; [[EXO.2.1-EXO.2.10]] setzt ihn voraus."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Zwei Fälle",
+    "range": "EXO.1.16",
+    "elements": [
+     {
+      "label": "Sohn → töten",
+      "ref": "EXO.1.16",
+      "role": "Fall 1"
+     },
+     {
+      "label": "Tochter → leben lassen",
+      "ref": "EXO.1.16",
+      "role": "Fall 2"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "dialogue",
+    "subtype": "Frage und Antwort",
+    "range": "EXO.1.18-EXO.1.19",
+    "elements": [
+     {
+      "label": "König: «Warum habt ihr das getan?»",
+      "ref": "EXO.1.18",
+      "role": "Frage"
+     },
+     {
+      "label": "Hebammen: Sie gebären, bevor wir kommen",
+      "ref": "EXO.1.19",
+      "role": "Antwort"
+     }
+    ],
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "cause",
+    "subtype": "Weil … gab er",
+    "range": "EXO.1.20-EXO.1.21",
+    "elements": [
+     {
+      "label": "Die Hebammen fürchten Gott",
+      "ref": "EXO.1.21",
+      "role": "Grund"
+     },
+     {
+      "label": "Gott gibt ihnen Familien",
+      "ref": "EXO.1.21",
+      "role": "Folge"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s5",
+    "pattern": "condition",
+    "subtype": "Zwei Fälle",
+    "range": "EXO.1.22",
+    "elements": [
+     {
+      "label": "Jeder Sohn → in den Nil werfen",
+      "ref": "EXO.1.22",
+      "role": "Fall 1"
+     },
+     {
+      "label": "Jede Tochter → leben lassen",
+      "ref": "EXO.1.22",
+      "role": "Fall 2"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.1.15-EXO.1.16",
+   "text_de": "Der König von Ägypten befiehlt den hebräischen Hebammen Schifra und Pua, bei der Geburt jeden Sohn zu töten und jede Tochter leben zu lassen.",
+   "reason_de": "Anfang des Bogens (Kriterium 3); der Befehl mit seinen zwei Fällen steht in structure.",
+   "keywords": [
+    "hebräischen Hebammen",
+    "dann tötet ihn",
+    "dann soll sie leben"
+   ]
+  },
+  {
+   "reference": "EXO.1.17-EXO.1.21",
+   "text_de": "Die Hebammen fürchten Gott, lassen die Kinder leben und erklären dem Pharao, die hebräischen Frauen gebären schon, bevor die Hebamme kommt; Gott tut ihnen Gutes und gibt ihnen Familien, und das Volk wird zahlreich und sehr stark.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); «fürchteten Gott» rahmt die Szene (1,17 und 1,21; Kriterium 2).",
+   "keywords": [
+    "die Hebammen fürchteten Gott",
+    "liessen die Kinder leben",
+    "Gott tat den Hebammen Gutes"
+   ]
+  },
+  {
+   "reference": "EXO.1.22",
+   "text_de": "Der Pharao befiehlt seinem ganzen Volk, jeden Sohn, der geboren wird, in den Nil zu werfen und jede Tochter leben zu lassen.",
+   "reason_de": "Ausgang mit wörtlicher Rede (Kriterien 2 und 3); aus diesem Befehl folgt die Lage in Kapitel 2.",
+   "keywords": [
+    "in den Nil werfen",
+    "seinem ganzen Volk"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die «beiden Steine» bei der Geburt (1,16) – Einzelheit mit unsicherer Bedeutung"
+ ],
+ "persons": [
+  "FIG-ROLLE-KOENIG",
+  "FIG-GRUPPE-FRAUEN",
+  "FIG-GOTT"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.1.15-EXO.1.22",
+   "fingerprint": "56d3d73068c1ce27"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Beide Befehle mit ihren zwei Fällen, das Verhör und die Begründung in 1,21 am Text bestätigt; Sprecher und Adressaten stimmen; dass der Text in 1,22 nicht sagt, wessen Söhne gemeint sind, ist vermerkt.",
+  "changes_de": []
+ }
+}

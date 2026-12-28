@@ -1,0 +1,220 @@
+{
+ "id": "CORE-EXO-012-021-028",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.12.21-EXO.12.28",
+ "target": "TU-EXO-012-021-028",
+ "core_de": "Mose gibt die Anweisung an die Ältesten weiter: das Passa schlachten, das Blut an die Tür streichen und bis zum Morgen im Haus bleiben; JHWH wird hindurchziehen, um Ägypten zu schlagen, und an der Tür mit dem Blut vorübergehen. Auch im Land, das JHWH geben wird, sollen sie den Dienst halten und ihn ihren Kindern erklären. Das Volk betet an, und die Israeliten tun, was JHWH befohlen hat.",
+ "gist_de": "Mose sagt den Ältesten, wie sie das Passa halten und was sie später ihren Kindern antworten sollen; das Volk betet an, und die Israeliten tun, was JHWH befohlen hat.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftrag – Zusage – Weitergabe – Ausführung",
+    "range": "EXO.12.21-EXO.12.28",
+    "elements": [
+     {
+      "label": "Die Ältesten sollen Schafe oder Ziegen holen, das Passa schlachten, das Blut an die Tür streichen und im Haus bleiben",
+      "ref": "EXO.12.21-EXO.12.22",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Wo JHWH das Blut sieht, geht er vorüber",
+      "ref": "EXO.12.23",
+      "role": "Zusage",
+      "child": "s2"
+     },
+     {
+      "label": "Eine Ordnung für immer, auch in dem Land, das JHWH geben wird",
+      "ref": "EXO.12.24-EXO.12.25",
+      "role": "Dauer"
+     },
+     {
+      "label": "Die Frage der Kinder",
+      "ref": "EXO.12.26-EXO.12.27",
+      "role": "Weitergabe",
+      "child": "s3"
+     },
+     {
+      "label": "Das Volk verneigt sich und betet an",
+      "ref": "EXO.12.27",
+      "role": "Antwort des Volkes"
+     },
+     {
+      "label": "Die Israeliten tun, wie JHWH befohlen hat",
+      "ref": "EXO.12.28",
+      "role": "Ausführung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-AELTESTE",
+       "refs": [
+        "EXO.12.21-EXO.12.27"
+       ]
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.12.27-EXO.12.28"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "EXO.12.23",
+       "note": "Was JHWH in der Nacht tun wird, steht noch bevor ([[EXO.12.29]])."
+      },
+      {
+       "kind": "Auftrag für später",
+       "ref": "EXO.12.25-EXO.12.27",
+       "note": "Gilt für die Zeit im Land."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "EXO.12.23",
+       "note": "Wer der Verderber ist und wie er zu JHWH gehört, sagt der Text nicht (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "EXO.12.7-EXO.12.13",
+       "note": "Mose gibt weiter, was JHWH dort gesagt hat; neu sind der Ysop und das Verbot, hinauszugehen."
+      },
+      {
+       "ref": "EXO.13.14",
+       "note": "Auch dort fragt das Kind nach der Bedeutung."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Blut an der Tür → JHWH geht vorüber",
+    "range": "EXO.12.23",
+    "elements": [
+     {
+      "label": "JHWH zieht hindurch, um Ägypten zu schlagen",
+      "ref": "EXO.12.23",
+      "role": "Anlass"
+     },
+     {
+      "label": "Er sieht das Blut am Türsturz und an den Türpfosten",
+      "ref": "EXO.12.23",
+      "role": "Zeichen"
+     },
+     {
+      "label": "Er geht an der Tür vorüber und lässt den Verderber nicht hinein",
+      "ref": "EXO.12.23",
+      "role": "Folge"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "dialogue",
+    "subtype": "Kinder – Eltern",
+    "range": "EXO.12.26-EXO.12.27",
+    "elements": [
+     {
+      "label": "Kinder: «Was bedeutet euch dieser Dienst?»",
+      "ref": "EXO.12.26",
+      "role": "Frage"
+     },
+     {
+      "label": "Eltern: Das Schlachtopfer des Passa für JHWH, der an den Häusern der Israeliten vorüberging und sie rettete",
+      "ref": "EXO.12.27",
+      "role": "Antwort"
+     }
+    ],
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.12.21-EXO.12.23",
+   "text_de": "Mose lässt die Ältesten das Passa schlachten und das Blut mit Ysop an die Tür streichen; keiner soll bis zum Morgen hinausgehen; JHWH wird das Blut sehen, an der Tür vorübergehen und den Verderber nicht hineinlassen.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "schlachtet das Passa",
+    "ein Büschel Ysop",
+    "den Verderber nicht in eure Häuser kommen lassen"
+   ],
+   "mode": "instruction"
+  },
+  {
+   "reference": "EXO.12.24-EXO.12.27",
+   "text_de": "Der Dienst gilt für immer, auch im Land; wenn die Kinder fragen, sollen sie antworten, dass JHWH an den Häusern der Israeliten vorüberging und sie rettete.",
+   "reason_de": "Betont durch die wörtliche Frage und Antwort (Kriterium 2).",
+   "keywords": [
+    "Was bedeutet euch dieser Dienst",
+    "das Schlachtopfer des Passa für JHWH",
+    "unsere Häuser aber rettete"
+   ],
+   "mode": "instruction"
+  },
+  {
+   "reference": "EXO.12.27-EXO.12.28",
+   "text_de": "Das Volk verneigt sich und betet an; die Israeliten tun, wie JHWH es befohlen hat.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "verneigte sich das Volk und betete an",
+    "taten wie JHWH es Mose und Aaron befohlen hatte"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Schale mit dem Blut (12,22) – Einzelheit der Ausführung"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-AARON",
+  "FIG-GRUPPE-AELTESTE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.12.21-EXO.12.28",
+   "fingerprint": "9c240377fe266b7a"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Weitergabe, Zusage, Frage der Kinder und Ausführung am Text bestätigt; Mose spricht, JHWHs Handeln steht noch bevor.",
+  "changes_de": [
+   "core_de und Moment 1: «denn» gab eine Begründung an, die 12,22–23 nicht ausspricht, und «dort» bezog das Vorübergehen auf das Haus; jetzt in der Folge des Textes.",
+   "gist (Hochdeutsch und Züritüütsch): «gibt das Passa weiter, auch für die späteren Fragen der Kinder» war unklar; jetzt steht, was Mose sagt."
+  ]
+ }
+}
