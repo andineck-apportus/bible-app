@@ -26,8 +26,8 @@ def _lies(p):
 
 @functools.lru_cache(None)
 def woerter(buch):
-    """{Vers: [Kennung, …]} eines Buchs, so weit Urtext und Zuordnung vorliegen. Im Neuen Testament gilt die Strong-Nummer aus MACULA,
-    wo STEPBible zu einem Wort keine Kennung hat."""
+    """{Vers: [Kennung, …]} eines Buchs, so weit Urtext und Zuordnung vorliegen. Im Neuen Testament gilt die blosse Strong-Nummer
+    (MACULA), wo STEPBible zu einem Wort keine Kennung hat."""
     out = collections.defaultdict(list)
     at = D / f"tagged-alignments/TALIGN-TAHOT-{buch}.json"
     nt = D / f"tagged-alignments/TALIGN-TAGNT-{buch}.json"
@@ -39,12 +39,13 @@ def woerter(buch):
                     out[t["reference"]].append(k)
     if nt.exists():
         eintrag = _lies(nt)["entries"]
-        for p in sorted((D / "tokens").glob(f"SBLGNT-{buch}-???.json")):
-            m = D / "annotations" / f"MACULA-{p.name}"
-            macula = _lies(m)["entries"] if m.exists() else {}
+        zusatz = sorted((D / "tokens").glob(f"TAGNT-{buch}-*.json"))   # Verse, die der SBLGNT nicht hat (docs/VERSBESTAND.md)
+        for p in sorted((D / "tokens").glob(f"SBLGNT-{buch}-???.json")) + zusatz:
+            m = D / "annotations" / (p.name if p in zusatz else f"MACULA-{p.name}")
+            form = _lies(m)["entries"] if m.exists() else {}
             for t in _lies(p)["tokens"]:
                 k = ((eintrag.get(t["id"]) or {}).get("dstrong") or "").rstrip("\\")
-                if not k and (s := re.match(r"\d+", str((macula.get(t["id"]) or {}).get("strong") or ""))):
+                if not k and (s := re.match(r"\d+", str((form.get(t["id"]) or {}).get("strong") or ""))):
                     k = f"G{int(s[0]):04d}"
                 if k:
                     out[t["reference"]].append(k)
