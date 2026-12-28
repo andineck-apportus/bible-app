@@ -97,6 +97,7 @@ Sie fassen zusammen, wie die zwölf ersten Bücher übersetzt sind. Abweichen da
 - Die Erzählform (wajjiqtol) steht im Präteritum. Das einleitende «und» wird in der Regel wiedergegeben («und», «da», «so», «aber»); Weglassen ist die Ausnahme, mit Vermerk in der Wortzuordnung.
 - Das Objektzeichen אֵת und einleitendes לֵאמֹר werden nicht übersetzt; das Werkzeug vermerkt es.
 - Gelesene Form (Qere) im Text, geschriebene Form (Ketiv) im Entscheid, wenn sie den Sinn ändert.
+- הִנֵּה ist in der Erzählung «siehe» / «lueg», in der direkten Rede nach der Zahl der Angesprochenen «sieh» / «seht», Mundart «lueg» / «lueged», wie ἰδού bei Lukas und in der Apostelgeschichte. Wo es nur einen Befund einführt, passt auch «zeigt sich» (so 3. Mose 13–14). 1. und 2. Mose folgen dieser Regel meist, 4. Mose hat noch überall «siehe».
 
 **Neues Testament**
 - καί und δέ werden in der Regel wiedergegeben («und», «aber», «da»); Weglassen ist die Ausnahme, mit Vermerk in der Wortzuordnung. ὅτι vor direkter Rede bleibt unübersetzt (Doppelpunkt), mit Vermerk.
@@ -125,6 +126,7 @@ Sie fassen zusammen, wie die zwölf ersten Bücher übersetzt sind. Abweichen da
 | מִשְׁכָּן · אֹהֶל מוֹעֵד · אָרוֹן | Wohnung / Wohnig · Zelt der Begegnung / Zält vo de Begägnig · Lade / Lade |
 | כֹּהֵן · לֵוִי | Priester / Prieschter · Levit |
 | קָהָל · עֵדָה | Versammlung / Versammlig · Gemeinschaft / Gmeinschaft («Gemeinde» bleibt für ἐκκλησία) |
+| פָּדָה · גָּאַל | loskaufen / loschaufe (Vorschlag 2026-12-28; 2. und 4. Mose haben noch «auslösen») · lösen / löse, von Gott gesagt erlösen / erlöse |
 | גֵּר · גֹּאֵל · עֶבֶד | Fremder / Frömde · Löser · Knecht / Chnächt, in Rechtstexten Sklave / Sklav |
 | יהוה צְבָאוֹת · אֲדֹנָי יהוה · מַלְאַךְ יהוה | JHWH der Heerscharen / JHWH vo de Heerschare · Herr JHWH · der Engel JHWHs / de Ängel vo JHWH |
 | שְׁאוֹל · בָּמוֹת · חֵרֶם | Totenreich / Toteriich · Kulthöhen (Mundartform im ersten Buch festlegen, das sie braucht) · dem Bann weihen |
