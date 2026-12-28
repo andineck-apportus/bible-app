@@ -163,10 +163,9 @@
    "fingerprint": "1d7e3d2641979792"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
  "knowledge": {
   "asserted_at": "2026-12-28",
-  "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
  "review": {
@@ -178,138 +177,5 @@
    "Kernaussage, de und gsw: Der Besitz liegt im besten Teil des Landes, im Land Raemses (47,11); «im Land Gosen» steht dort nicht.",
    "Struktur: «Das Volk lässt Josef …» war doppeldeutig."
   ]
- },
- "revision_log": [
-  {
-   "date": "2026-12-28",
-   "change_de": "Überarbeitet",
-   "previous": {
-    "core_de": "Jakobs Familie bekommt Besitz im besten Teil Ägyptens und wird von Josef versorgt; in der Hungersnot geben die Ägypter für Brot ihr Vieh und ihren Boden; Josef schwört seinem Vater, ihn nicht in Ägypten zu begraben.",
-    "gist_de": "Jakobs Familie bekommt Besitz im Land Gosen, und Josef versorgt sie; die Ägypter geben für Brot ihr Vieh und ihren Boden; Josef schwört seinem Vater, ihn nicht in Ägypten zu begraben.",
-    "moments": [
-     {
-      "reference": "GEN.47.1-GEN.47.12",
-      "text_de": "Der Pharao lässt Josefs Familie im Land Gosen wohnen, und Jakob segnet den Pharao; Josef gibt ihnen Besitz und versorgt sie mit Brot.",
-      "reason_de": "Ansiedlung (Kriterien 1 und 3).",
-      "keywords": [
-       "Und Jakob segnete den Pharao",
-       "gab ihnen Besitz im Land Ägypten"
-      ]
-     },
-     {
-      "reference": "GEN.47.13-GEN.47.26",
-      "text_de": "In der Hungersnot geben die Ägypter für Brot ihr Silber, ihr Vieh und ihren Boden; ein Fünftel der Ernten sollen sie dem Pharao geben.",
-      "reason_de": "Der längste Abschnitt des Kapitels (Kriterien 1 und 2).",
-      "keywords": [
-       "Kauf uns und unseren Boden für Brot",
-       "gebt ihr dem Pharao ein Fünftel"
-      ]
-     },
-     {
-      "reference": "GEN.47.27-GEN.47.31",
-      "text_de": "Israel lässt Josef schwören, ihn nicht in Ägypten zu begraben, sondern im Grab seiner Vorfahren.",
-      "reason_de": "Ausgang, der auf Kapitel 50 vorausweist (Kriterien 1 und 3).",
-      "keywords": [
-       "Begrab mich doch nicht in Ägypten",
-       "Und er schwor ihm"
-      ]
-     }
-    ],
-    "structure": {
-     "root": "s1",
-     "units": [
-      {
-       "id": "s1",
-       "pattern": "sequence",
-       "subtype": "Ansiedlung – Hungersnot – Schwur",
-       "range": "GEN.47.1-GEN.47.31",
-       "elements": [
-        {
-         "label": "Der Pharao lässt Jakobs Familie in Gosen wohnen; Jakob segnet den Pharao, und Josef gibt ihnen Besitz",
-         "ref": "GEN.47.1-GEN.47.12",
-         "role": "Abschnitt: Ansiedlung"
-        },
-        {
-         "label": "Die Ägypter geben für Brot ihr Silber, ihr Vieh und ihren Boden",
-         "ref": "GEN.47.13-GEN.47.26",
-         "role": "Abschnitt: Hungersnot"
-        },
-        {
-         "label": "Josef schwört Israel, ihn nicht in Ägypten zu begraben",
-         "ref": "GEN.47.27-GEN.47.31",
-         "role": "Abschnitt: Schwur"
-        },
-        {
-         "label": "Querstruktur: Jakobs Familie und die Ägypter",
-         "ref": "GEN.47.11-GEN.47.27",
-         "role": "Vergleich",
-         "child": "s2"
-        }
-       ],
-       "features": {
-        "weight": [
-         {
-          "ref": "GEN.47.13-GEN.47.26",
-          "note": "Die Hungersnot in Ägypten nimmt vierzehn der einunddreissig Verse ein."
-         }
-        ]
-       },
-       "visual": "scenes",
-       "basis": "text"
-      },
-      {
-       "id": "s2",
-       "pattern": "contrast",
-       "subtype": "Jakobs Familie ↔ die Ägypter",
-       "range": "GEN.47.11-GEN.47.27",
-       "elements": [
-        {
-         "label": "Josef gibt der Familie Besitz im besten Teil des Landes ↔ Die Ägypter verkaufen ihr Feld, und das Land gehört dem Pharao",
-         "ref": "GEN.47.11",
-         "role": "Land",
-         "links": [
-          "GEN.47.20"
-         ]
-        },
-        {
-         "label": "Josef versorgt die Familie mit Brot ↔ Die Ägypter bekommen Brot für ihr Vieh und ihren Boden",
-         "ref": "GEN.47.12",
-         "role": "Brot",
-         "links": [
-          "GEN.47.17",
-          "GEN.47.19"
-         ]
-        },
-        {
-         "label": "Die Familie wohnt in Gosen und wird ansässig ↔ Das Volk lässt Josef in die Städte ziehen",
-         "ref": "GEN.47.27",
-         "role": "Wohnort",
-         "links": [
-          "GEN.47.21"
-         ]
-        }
-       ],
-       "features": {
-        "interpretation": [
-         {
-          "ref": "GEN.47.11-GEN.47.27",
-          "note": "Den Vergleich zieht der Text nicht ausdrücklich; er stellt die beiden Berichte nebeneinander."
-         }
-        ]
-       },
-       "visual": "columns",
-       "basis": "text"
-      }
-     ]
-    },
-    "persons": [
-     "FIG-JAKOB",
-     "FIG-JOSEF"
-    ],
-    "places": [
-     "FIG-ORT-AEGYPTEN"
-    ]
-   }
-  }
- ]
+ }
 }
