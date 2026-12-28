@@ -181,7 +181,14 @@ def main(argv):
     if fehler:
         print(*fehler, sep="\n")
         raise SystemExit(f"FEHLER: {len(fehler)}")
-    if "--check" not in argv:
+    if "--check" in argv:   # stimmen die Datensätze mit den Quelldateien überein?
+        def lies(pfad):
+            return json.loads(pfad.read_text(encoding="utf-8")) if pfad.exists() else {}
+        alt = [e["id"] for e in E if any(lies(D / f"figures/FIG-{e['id']}.json").get(k) != v for k, v in e["rec"].items() if k not in ("authorship_de", "knowledge"))
+               or (lies(D / f"localizations/gsw-u-sd-chzh/FIG-{e['id']}.json").get("fields") or {}).get("identity_de") != e["z"]]
+        if alt:
+            raise SystemExit(f"FEHLER: {len(alt)} Datensätze sind nicht auf dem Stand der Quelldateien (figuren.py ohne --check ausführen): {', '.join(alt[:20])}")
+    else:
         for e in E:
             rec = e["rec"]
             neu += bool(_lib.write(D / f"figures/{rec['id']}.json", rec))

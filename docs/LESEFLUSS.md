@@ -50,11 +50,15 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
    Hat ein Reiter an der Stelle keinen Inhalt, ist er ausgegraut statt leer.
 10. **Damals:** zuerst das Nächste, dann das Allgemeine: Hintergrund zur Stelle (auch aus der Parallelstelle, so bezeichnet), die
     Zeit (was geschah, wie man lebte, was unsicher ist), Menschen, Orte mit Karte, Hintergrund zum Buch. Nennt der Abschnitt niemanden
-    beim Namen, stehen Menschen und Orte des Kapitels da, so bezeichnet.
+    beim Namen, stehen Menschen und Orte des Kapitels da, so bezeichnet. **Wer in einem Vers vorkommt,** entscheiden die Eigennamen des
+    Urtexts (Kennung nach STEPBible), in beiden Testamenten; dazu kommen Verse, in denen jemand ohne Namen handelt oder ein Ort
+    Schauplatz ist ([DATENMODELL.md](DATENMODELL.md)). Gruppen, Völker, Engel und Gestalten einer Vision stehen in derselben Liste. Orte ohne
+    bekannte Lage (Eden, Refidim, die Wohnung) stehen unter der Karte mit dem Vermerk «nicht auf der Karte».
 11. **Verweise:** Parallelen und Zitate, dann Querverweise nach Stimmen, mit Text zum Mitlesen. Die eigene Stelle und Überschneidungen
     fallen weg. Stellen ohne Bibeltext in der App stehen separat und sind nicht verlinkt.
 12. **Drei weitere Zugänge** unter den Testamenten: Menschen (Stammbaum, hinauf zu den Eltern, hinunter zu den Kindern, seitwärts zu
-    den Geschwistern; die Linie zu Jesus ist markiert), Orte (Karte, nach Buch filterbar), Zeit (elf Epochen). Alle drei sind
+    den Geschwistern; die Linie zu Jesus ist markiert), Orte (Karte, nach Buch filterbar), Zeit (elf Epochen). Gruppen und Völker sowie Engel, Tiere und Gestalten stehen bei den Menschen am
+    Schluss in eigenen Teilen, nicht im Stammbaum und nicht in der Zählung der Reise. Alle drei sind
     untereinander und mit dem Text verlinkt; die Suche findet auch Menschen und Orte.
 13. **Ebenen-Anzeige:** sechs Stücke am unteren Rand der Leiste, von der Bibel bis zum Vers. Jedes
     Stück ist anklickbar (Wunsch Andi Neck 2026-12-26): hinauf zu dem, was darüber liegt, hinunter dorthin, wo man zuletzt gelesen hat,
