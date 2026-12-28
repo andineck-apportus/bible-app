@@ -302,7 +302,9 @@ const wegHtml=(ref,t)=>{const [id,v]=ref.replace('PROC-','').split('@');return `
 function verstehenHtml(s,k){   // Worum es geht, Übersetzung, Deutungen, wie andere die Stelle gelesen haben, Fragen
   const B=KON(s),mine=x=>[s.id,s.unit].includes(x.subject)||(x.subjects||[]).includes(s.id),core=coreOf(s);
   const qs=(B.reflections||[]).filter(mine),ints=(B.interpretations||[]).filter(mine),rc=(B.receptions||[]).filter(mine);
-  const dec=k?(B.decisions||{})[`${s.book}.${k.c}.${k.v}`]||[]:[];
+  const D=B.decisions||{},ref=k&&`${s.book}.${k.c}.${k.v}`,dec=k?[...(D[ref]||[])]:[];
+  // Fehlt eine Stelle über mehrere Verse (Jos 21,36–37), steht die Begründung beim ersten; die folgenden zeigen sie auch.
+  if(k&&BOOK[s.book].i<39&&ref in ZU&&!ZA.has(ref)){let v=k.v;while(v>1&&!ZA.has(`${s.book}.${k.c}.${v}`))v--;dec.push(...(D[`${s.book}.${k.c}.${v}`]||[]));}
   return `<div class="st">${det('Worum es geht',paras(core&&core.core||zusf(s)),true)}`+
     det('Zur Übersetzung',dec.map(d=>`<p><b>${esc(d.target)}</b>${d.other_options&&d.other_options.length?` · auch möglich: ${esc(d.other_options.join(', '))}`:''}<br>${rich(d.note||'')}</p>`).join(''),dec.length<3)+
     det('Wie man es verstehen kann',ints.map(x=>`<p>${rich(x.claim)}</p>${x.caveat?`<p class="leise">${rich(x.caveat)}</p>`:''}`).join(''),!k)+
