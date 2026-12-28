@@ -2,6 +2,14 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.25 — 2026-12-28 — 3. Mose übersetzt
+
+- **3. Mose ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 859 Verse in 116 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Das Buch steht neu in der App, noch ohne Hintergrund, Deutungen und Weiterdenken.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 38 Entscheide nennen eine gut begründete andere Lesart mit Bewertung.
+- **Zusammenfassungen von Gesetzen** ([VERDICHTUNG.md](docs/VERDICHTUNG.md), Regel 10): Anweisungen bleiben Anweisungen («soll», «darf») und werden nicht zum Bericht.
+- **Werkzeuge:** Die Mundart der Zusammenfassungen wird schon beim Schreiben geprüft, fünf weitere Mundartformen fallen auf («Böim», «deet» …), und hebräische Wörter mit Bindestrich (Maqqef) gelten in den Entscheiden nicht mehr als Fehler. Gleich lautende Schritte in einer Kernanalyse werden gemeldet, weil die App sie im Weg «Entdecken» ordnen lässt. Neu im Regelwerk der Mundart: wann der unbestimmte Artikel zusammengezogen wird («vomene», aber «mit eme»).
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft.
+
 ## v1.24 — 2026-12-28 — Hinweise zu Handschriften berichtigt
 
 - **Zusätzliche Verse:** Bei Versen, die nur ein Teil der Handschriften hat (Mt 17,21; 18,11; 23,14; Mk 7,16; 9,44.46; 11,26; 15,28; Lk 17,36; 23,17; Joh 5,4), führte die maschinelle Zuordnung bisher alle Handschriften bei «ohne». Sie vergleicht diese Verse jetzt mit (Methode 1.3).

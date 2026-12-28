@@ -74,6 +74,9 @@ welche Form gilt.
 **Artikel:** `de Maa`, `d Frau`, `s Chind`; Dativ `em Maa`, `de Frau`, `em Chind`; Plural `d Manne`, Dativ `de
 Manne`. Unbestimmt `en Maa`, `e Frau`, `es Chind`; Dativ `eme Maa`, `ere Frau`, `eme Chind`. Zusammengezogen: `vom`,
 `im`, `am`, `ufem`, `bim`, `zum`, `zur`; `amene`, `imene`, `vomene`, `zumene`.
+Nach `mit`, `uf`, `us`, `bi` bleibt der unbestimmte Artikel getrennt (`mit eme Maa`, `uf eme Bärg`), vor weiblichen
+Nomen immer (`vo ere Frau`, `i ere Stadt`; so überwiegend im Bestand, festgehalten 2026-12-28 aus 3. Mose, muttersprachlich
+nicht geprüft).
 
 **Adjektiv:** nach bestimmtem Artikel schwach (`de guet Maa`, `di schön Frau`, `s lieb Chind`, Dativ `em guete
 Maa`), nach unbestimmtem stark (`en guete Maa`, `e gueti Frau`, `es chliises Chind`). Steigerung `schöner`,

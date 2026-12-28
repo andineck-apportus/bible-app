@@ -80,7 +80,12 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Punkt stehen, wenn jeder darin erkennbar bleibt). Die Struktur des Kapitels hat für jeden Abschnitt ein Glied, und das
    Kapitelbild zeigt jeden Abschnitt in einem seiner Felder (höchstens 4 Felder, ein Feld darf mehrere Abschnitte bündeln,
    z. B. als Raster oder Gliederungsbild). Geprüft von `kernanalyse.py`, `zusammenfassungen.py` und `bildauftraege.py`.
-10. **Reden: Wer spricht zu wem, bleibt klar** (2026-12-27, Apostelgeschichte). In der Zusammenfassung einer Rede steht für
+10. **Anweisungen bleiben Anweisungen** (2026-12-27, aus 3. Mose). In Gesetzen und Weisungen stehen Kernaussage, Momente und
+   Zusammenfassung mit «soll» bzw. «darf», wie der Lesetext, auch im Kurzsatz (`gist_de`); das Präsens steht nur in den Stichworten der Struktur. Schreibt ein
+   Buch dieselbe Handlung mehrmals vor (Handauflegen, Blut, Fett), nennt jeder Abschnitt sie vollständig, das Kapitel nur
+   einmal, dazu die Abweichungen. Sind mehrere Personen beteiligt, steht statt «er» die Person («der Priester», «wer es geheiligt
+   hat»), sobald «er» auch die zuletzt genannte meinen könnte.
+11. **Reden: Wer spricht zu wem, bleibt klar** (2026-12-27, Apostelgeschichte). In der Zusammenfassung einer Rede steht für
    «ihr» die angeredete Gruppe («die Zuhörer», «sie»), nicht ein ganzes Volk; «wir» und «unser» der redenden Person werden
    in der indirekten Rede umgesetzt. Ist offen, wen «wir» einschliesst, wird das nicht enger gefasst als im Text;
    am sichersten steht die Stelle wörtlich ([[ACT.10.47]]). «Sie» und «ihnen» nur, wenn eine einzige Gruppe gemeint sein kann.
@@ -89,17 +94,17 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    in direkter Rede stehen die Sprechenden («mit dem Vorwurf der Herren: …»). Stellt eine Figur ein Ereignis anders
    dar als der Erzähler (Brief des Lysias [[ACT.23.27]]), wird das der Figur zugeschrieben und in der Struktur vermerkt
    (`stance`, `crossref` «Parallelfassung»).
-11. **Berichte in der Wir-Form** (2026-12-28, Apostelgeschichte 16; 20–21; 27–28). Sagt der Erzähler «wir», steht in der
+12. **Berichte in der Wir-Form** (2026-12-28, Apostelgeschichte 16; 20–21; 27–28). Sagt der Erzähler «wir», steht in der
    Zusammenfassung «Paulus und seine Begleiter» oder «sie»; dass der Erzähler hier «wir» sagt, steht in der Struktur
    (`speakers`), nicht in der Zusammenfassung. Wer gemeint ist, bleibt offen, wenn der Text es nicht sagt.
-12. **Jede Zusammenfassung ist für sich verständlich** (2026-12-28). Sie nennt die Handelnden am Anfang mit Namen, nicht mit
+13. **Jede Zusammenfassung ist für sich verständlich** (2026-12-28). Sie nennt die Handelnden am Anfang mit Namen, nicht mit
    «sie» oder «dieses Wort» im Rückgriff auf den Abschnitt davor; sagt der Text selbst nicht, wer gemeint ist, bleibt das so.
    Titel und Kurzsätze geben Ankündigungen als Ankündigung wieder wie die Zusammenfassung («Der Herr will Paulus zu den
    Heiden senden», [[ACT.22.21]]).
-13. **Heilungen und Auferweckungen durch Apostel** (2026-12-28). Es steht, was sie tun und sagen und was geschieht («Petrus
+14. **Heilungen und Auferweckungen durch Apostel** (2026-12-28). Es steht, was sie tun und sagen und was geschieht («Petrus
    betet und sagt: ‹Tabita, steh auf!›, und sie öffnet die Augen»), nicht, dass sie selbst heilen oder auferwecken, ausser der
    Text sagt es so ([[ACT.28.8]]).
-14. **Nicht verallgemeinern, nicht zählen** (2026-12-28). Mengen- und Einschränkungswörter («viele», «nur», «alle») stehen nur,
+15. **Nicht verallgemeinern, nicht zählen** (2026-12-28). Mengen- und Einschränkungswörter («viele», «nur», «alle») stehen nur,
    wenn sie im Text stehen, auch in indirekter Rede. Eine Bedingung für einen bestimmten Fall («wenn dieses Werk von
    Menschen kommt», [[ACT.5.38]]) wird nicht zur allgemeinen Regel.
 

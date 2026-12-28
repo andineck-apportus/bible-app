@@ -66,7 +66,7 @@ OBJ = {"de": "Objektzeichen אֵת, im Deutschen nicht wiedergegeben", "gsw": "O
 LEMOR = {"de": "לֵאמֹר «um zu sagen» leitet die Rede ein; im Deutschen durch den Doppelpunkt wiedergegeben",
          "gsw": "לֵאמֹר «zum säge» leitet d Red ii; im Tüütsche dur de Doppelpunkt usdruckt"}
 GELESEN = {"de": "Gegengelesen von einer weiteren Instanz, die die Übersetzung nicht geschrieben hat: Inhalt gegen den Urtext am {}, Sprache am {}. Keine fachliche Prüfung.",
-           "gsw": "Gägegläse vo ere witere Instanz, wo d Übersetzig nöd gschribe hät: Inhalt gäge de Urtext am {}, Sprach am {}. Kei fachlichi und kei muettersprachlichi Prüefig."}
+           "gsw": "Gägegläse vo ere wiitere Instanz, wo d Übersetzig nöd gschribe hät: Inhalt gäge de Urtext am {}, Sprach am {}. Kei fachlichi und kei muettersprachlichi Prüefig."}
 datum_de = lambda d: ".".join(str(int(x)) for x in reversed(d.split("-")))
 lies = lambda p: json.loads(p.read_text(encoding="utf-8"))
 
@@ -154,7 +154,7 @@ def nicht_im_vers(e, w):
         ganz[t.get("word_no")] += heb_cons(t["word"])
     heb = {heb_cons(t["word"]) for t in w.values()} | set(ganz.values())
     return [x for x in (e.get("grc") or "").split() if strip_marks(x) not in {strip_marks(t["word"]) for t in w.values()}] \
-        + [x for x in (e.get("heb") or "").split() if heb_cons(x) not in heb]
+        + [x for x in re.split(r"[\s־]+", e.get("heb") or "") if x and heb_cons(x) not in heb]   # Maqqef («אֶל־הֶבֶל») verbindet Wörter
 
 
 def entscheide(code, kap, lang, d, texte, fehler):
