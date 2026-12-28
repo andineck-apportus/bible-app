@@ -205,7 +205,7 @@ Eigenname ist (z. B. Buchtitel); im Bibeltext nicht.
 - **Zusammengezogen auch** `as` (an das) und `is` (in das): `as Land`, `is Huus` (nicht «a s», «i s»).
 - **`will`** gibt es nicht: Verb `wott` (`er wott`), Bindewort `wil` (weil). **`bi`** ohne n (`ich bi`, `wär ich bi`), nur vor `ich` mit (`bin ich`).
 - **Mehrzahl mit ä wie im Hochdeutschen:** `Gäscht`, `Gräber`. `Brüeder` für Ein- und Mehrzahl.
-- Weitere Einzelformen: `Reihe`, `Reihefolg`, `Chönig`, `eher`, `Furcht`, `Makedonie`, `staa`.
+- Weitere Einzelformen: `Reihe`, `Reihefolg`, `Chönig`, `eher`, `Furcht`, `Makedonie`, `staa`, `si ligged`, `si baued`, Mehrzahl `Chönige`.
 
 Diese Formen meldet und ersetzt `scripts/mundart.py`; `scripts/authoring/mundart_angleichen.py` wendet sie auf den ganzen Bestand samt
 Wortzuordnung und Quellen an.

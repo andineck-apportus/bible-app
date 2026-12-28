@@ -128,7 +128,7 @@ _ZIEL = {
     "ärnte": "ernte", "gärn": "gern", "stärbe": "sterbe", "ewägg": "wäg", "weg": "wäg", "könig": "chönig",
     "könige": "chönige", "knecht": "chnächt", "knächt": "chnächt", "zwee": "zwei", "zwo": "zwei", "füüf": "föif",
     "ali": "alli", "mane": "manne", "irne": "ire", "öisne": "öise", "welle": "wele", "sölle": "söle",
-    "werum": "wieso", "sig": "seig", "sigi": "seig", "seg": "seig", "seigid": "seiged", "heig": "heb", "heg": "heb",
+    "liged": "ligged", "boued": "baued", "werum": "wieso", "sig": "seig", "sigi": "seig", "seg": "seig", "seigid": "seiged", "heig": "heb", "heg": "heb",
     "häig": "heb", "heiged": "hebed", "heigid": "hebed", "wärdi": "wärd", "wärdid": "wärded",
     "wüssid": "wüssed", "übercho": "überchoo", "niemert": "niemer", "chünige": "chönige", "jumpfere": "jungfraue",
     "gsehne": "gseh", "frögt": "fröget", "himel": "himmel", "schriftgleerte": "schriftglehrte",
