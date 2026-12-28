@@ -1,0 +1,194 @@
+{
+ "id": "CORE-ACT-024-001-009",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.24.1-ACT.24.9",
+ "target": "TU-ACT-024-001-009",
+ "core_de": "Vor dem Statthalter Felix klagt der Anwalt Tertullus Paulus an: Er sei eine Pest, stifte bei allen Juden Aufruhr, sei ein Anführer der Partei der Nazoräer und habe versucht, den Tempel zu entweihen.",
+ "gist_de": "Tertullus klagt Paulus vor Felix an: Er stifte Aufruhr, führe die Partei der Nazoräer an und habe versucht, den Tempel zu entweihen.",
+ "mode": "speech",
+ "voice": {
+  "speaker": "Tertullus",
+  "addressee": "Felix"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "form",
+    "subtype": "Anklage vor dem Statthalter",
+    "range": "ACT.24.1-ACT.24.9",
+    "elements": [
+     {
+      "label": "Nach fünf Tagen: der Hohepriester Hananias mit einigen Ältesten und dem Anwalt Tertullus; Paulus wird gerufen",
+      "ref": "ACT.24.1-ACT.24.2",
+      "role": "Kläger und Vorladung"
+     },
+     {
+      "label": "Lob für Felix: Frieden, Verbesserungen für das Volk, Dankbarkeit; Bitte um kurzes Gehör",
+      "ref": "ACT.24.2-ACT.24.4",
+      "role": "Eröffnung"
+     },
+     {
+      "label": "Vier Vorwürfe gegen Paulus",
+      "ref": "ACT.24.5-ACT.24.6",
+      "role": "Anklage",
+      "child": "s2"
+     },
+     {
+      "label": "Felix kann im Verhör selbst Klarheit gewinnen",
+      "ref": "ACT.24.8",
+      "role": "Verweis auf das Verhör"
+     },
+     {
+      "label": "Die Juden greifen ihn mit an und behaupten, es verhalte sich so",
+      "ref": "ACT.24.9",
+      "role": "Bekräftigung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Tertullus",
+       "to": "Felix",
+       "ref": "ACT.24.2-ACT.24.8"
+      }
+     ],
+     "stance": [
+      {
+       "ref": "ACT.24.2-ACT.24.4",
+       "note": "Lob für den Richter; der Erzähler bestätigt es nicht"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "ACT.24.8",
+       "note": "Zeugen für die Vorwürfe werden nicht genannt; vgl. [[ACT.24.13]] und [[ACT.24.19]]"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "ACT.24.6-ACT.24.8",
+       "note": "[[ACT.24.7]] fehlt im Lesetext; eine jüngere Fassung klagt darin auch den Obersten Lysias an."
+      }
+     ]
+    },
+    "form_type": "lawsuit",
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Vorwürfe",
+    "range": "ACT.24.5-ACT.24.6",
+    "elements": [
+     {
+      "label": "Er ist eine Pest",
+      "ref": "ACT.24.5",
+      "role": "1"
+     },
+     {
+      "label": "Er stiftet bei allen Juden auf der ganzen Welt Aufruhr",
+      "ref": "ACT.24.5",
+      "role": "2"
+     },
+     {
+      "label": "Er ist ein Anführer der Partei der Nazoräer",
+      "ref": "ACT.24.5",
+      "role": "3"
+     },
+     {
+      "label": "Er hat versucht, den Tempel zu entweihen",
+      "ref": "ACT.24.6",
+      "role": "4"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Vorwurf",
+       "ref": "ACT.24.5-ACT.24.6",
+       "note": "Behauptungen des Anklägers, nicht des Erzählers"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "ACT.21.28-ACT.21.29",
+       "kind": "Bezug",
+       "note": "Dort lautet der Vorwurf, Paulus habe Griechen in den Tempel hineingeführt; der Erzähler nennt es eine Vermutung."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.24.1-ACT.24.4",
+   "text_de": "Der Hohepriester Hananias kommt mit einigen Ältesten und dem Anwalt Tertullus; dieser beginnt mit Lob für Felix.",
+   "reason_de": "Anfang: Kläger und Eröffnung (Kriterium 3).",
+   "keywords": [
+    "der Hohepriester Hananias",
+    "einem gewissen Tertullus",
+    "Grossen Frieden geniessen wir durch dich"
+   ]
+  },
+  {
+   "reference": "ACT.24.5-ACT.24.6",
+   "text_de": "Die Vorwürfe: eine Pest, Aufruhr bei allen Juden, Anführer der Partei der Nazoräer, Versuch, den Tempel zu entweihen.",
+   "reason_de": "Kern der Anklage (Kriterien 1 und 2).",
+   "keywords": [
+    "eine Pest",
+    "bei allen Juden auf der ganzen Welt Aufruhr stiftet",
+    "ein Anführer der Partei der Nazoräer",
+    "den Tempel zu entweihen"
+   ]
+  },
+  {
+   "reference": "ACT.24.8-ACT.24.9",
+   "text_de": "Felix soll Paulus selbst verhören; die Juden behaupten, es verhalte sich so.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "Wenn du selbst ihn verhörst",
+    "behaupteten, das verhalte sich so"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Bitte, Felix möge in seiner Güte kurz zuhören ([[ACT.24.4]]) – gehört zur Eröffnung; steht in der Zusammenfassung, die Kernaussage trägt es nicht"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-ROLLE-HOHEPRIESTER"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.24.1-ACT.24.9",
+   "fingerprint": "8d9bf6a4acb80391"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Eröffnung, vier Vorwürfe und Bekräftigung sind vollständig und als Behauptungen gekennzeichnet; das Fehlen von [[ACT.24.7]] ist vermerkt.",
+  "changes_de": [
+   "Weggelassenes: Die Bitte um kurzes Gehör steht in der Zusammenfassung; Begründung berichtigt.",
+   "Zusammenfassung (beide Sprachen): «und da hätten sie ihn ergriffen» → «und sie hätten ihn ergriffen», ohne zusätzliche zeitliche Verbindung."
+  ]
+ }
+}

@@ -60,6 +60,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    verschiebt (ergänzt 2026-12-28; Anlass [[1TI.2.12]]).
 2. **Richtung und Zuordnung stimmen.** Was Bedingung ist, wird nicht zur Folge; was Begründung ist, wird nicht zur Bedingung.
    Die Seiten «damals» und «jetzt» werden nicht vertauscht. Ein Auftrag wird nicht als Tatsache dargestellt.
+   Das gilt auch für den Kurzsatz (`gist_de`): Zusage («ihr werdet Zeugen sein»), Auftrag («seid Zeugen») und Bericht
+   («sie waren Zeugen») bleiben auseinander ([[ACT.1.8]]).
    **Die Satzart bleibt** (ergänzt 2026-12-27, aus der Prüfung des Galaterbriefs): Frage, Bedingung, Wunsch, Absicht und
    Aufruf bleiben auch in Kernaussage, Momenten und Zusammenfassung, was sie sind. Sagt der Text «ihr alle» oder «wir», nennt
    die Zusammenfassung die Angesprochenen («die Galater alle»), statt eine Aussage über alle Menschen daraus zu machen.
@@ -88,7 +90,35 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Buch dieselbe Handlung mehrmals vor (Handauflegen, Blut, Fett), nennt jeder Abschnitt sie vollständig, das Kapitel nur
    einmal, dazu die Abweichungen. Sind mehrere Personen beteiligt, steht statt «er» die Person («der Priester», «wer es geheiligt
    hat»), sobald «er» auch die zuletzt genannte meinen könnte.
-11. **Jede Kurzfassung steht für sich** (2026-12-28, aus der Prüfung von Epheser und Jakobus). Kurzsatz (`gist_de`), Kernaussage
+11. **Reden: Wer spricht zu wem, bleibt klar** (2026-12-27, Apostelgeschichte). In der Zusammenfassung einer Rede steht für
+   «ihr» die angeredete Gruppe («die Zuhörer», «sie»), nicht ein ganzes Volk; «wir» und «unser» der redenden Person werden
+   in der indirekten Rede umgesetzt. Ist offen, wen «wir» einschliesst, wird das nicht enger gefasst als im Text;
+   am sichersten steht die Stelle wörtlich ([[ACT.10.47]]). «Sie» und «ihnen» nur, wenn eine einzige Gruppe gemeint sein kann.
+   Vorwürfe, Urteile und Deutungen einer redenden Person bleiben als ihre Rede erkennbar, auch in Kernaussage, Momenten und Kurzsatz
+   («Stephanus sagt: …», «er wirft ihnen vor, …»), nicht als Feststellung des Erzählers. Vor einem Vorwurf
+   in direkter Rede stehen die Sprechenden («mit dem Vorwurf der Herren: …»). Stellt eine Figur ein Ereignis anders
+   dar als der Erzähler (Brief des Lysias [[ACT.23.27]]), wird das der Figur zugeschrieben und in der Struktur vermerkt
+   (`stance`, `crossref` «Parallelfassung»).
+12. **Berichte in der Wir-Form** (2026-12-28, Apostelgeschichte 16; 20–21; 27–28). Sagt der Erzähler «wir», steht in der
+   Zusammenfassung «Paulus und seine Begleiter» oder «sie»; dass der Erzähler hier «wir» sagt, steht in der Struktur
+   (`speakers`: «Erzähler, der sich mit «wir» zu den Reisenden zählt»), nicht in der Zusammenfassung. Wer gemeint ist, bleibt offen, wenn der Text es nicht sagt.
+13. **Jede Zusammenfassung ist für sich verständlich** (2026-12-28). Sie nennt die Handelnden am Anfang mit Namen, nicht mit
+   «sie» oder «dieses Wort» im Rückgriff auf den Abschnitt davor; sagt der Text selbst nicht, wer gemeint ist, bleibt das so.
+   Titel und Kurzsätze geben Ankündigungen als Ankündigung wieder wie die Zusammenfassung («Der Herr will Paulus zu den
+   Heiden senden», [[ACT.22.21]]).
+14. **Heilungen und Auferweckungen durch Apostel** (2026-12-28). Es steht, was sie tun und sagen und was geschieht («Petrus
+   betet und sagt: ‹Tabita, steh auf!›, und sie öffnet die Augen»), nicht, dass sie selbst heilen oder auferwecken, ausser der
+   Text sagt es so ([[ACT.28.8]]).
+15. **Nicht verallgemeinern, nicht zählen** (2026-12-28). Mengen- und Einschränkungswörter («viele», «nur», «alle») stehen nur,
+   wenn sie im Text stehen, auch in indirekter Rede. Eine Bedingung für einen bestimmten Fall («wenn dieses Werk von
+   Menschen kommt», [[ACT.5.38]]) wird nicht zur allgemeinen Regel.
+16. **Offenes bleibt offen, Unterschiedenes unterschieden** (2026-12-28, aus 2. Mose). Lässt der Entscheid beim Vers offen, wer
+   gemeint ist oder worauf sich etwas bezieht (z. B. wer in [[EXO.34.28]] schreibt), legt sich die Zusammenfassung nicht fest.
+   Unterscheidet der Text ähnliche Aussagen, unterscheidet sie auch die Verdichtung: Das Herz des Pharaos «ist hart», er
+   «verstockt» es selbst, oder JHWH «verhärtet» es. Zusagen und Ankündigungen stehen mit «wird» oder «will», nicht als Bericht.
+   Wertende Beiwörter, die der Text nicht hat, fallen weg. Beim Merkmal `leitwort` nennt `role`, wo das Wort steht und wie es
+   den Text gliedert; was es bedeutet, steht unter `interpretation`.
+17. **Jede Kurzfassung steht für sich** (2026-12-28, aus der Prüfung von Epheser und Jakobus). Kurzsatz (`gist_de`), Kernaussage
    und Zusammenfassung nennen die Handelnden und die Angesprochenen beim ersten Mal («Die Epheser …», «Die Brüder und
    Schwestern …»), nicht «er», «sie» oder «die beiden» ohne Bezug, und wieder, sobald die handelnde Person wechselt. Aus
    «wenn ihr …» wird nicht «wer …»; eine Frage bleibt eine Frage. Nach «wünscht» steht «Frieden», nicht «Friede». Ein «sie selbst»,
@@ -98,16 +128,16 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    offen («diese alle», [[HEB.11.13]]), genannt wird nur, wer sicher gemeint ist.
    Stehen zwei Namen ohne erkennbaren Fall im Satz, steht der Handelnde zuerst: «Paulus hat Tychikus geschickt», nicht «Tychikus hat
    Paulus geschickt» ([[2TI.4.12]]). In der Mundart gilt das auch mit Artikel, weil «de» Wer- und Wen-Fall ist.
-12. **Ein angeführtes Schriftwort behält seinen Sprecher** (2026-12-28, aus der Prüfung des Hebräerbriefs). Führt der Text ein
+18. **Ein angeführtes Schriftwort behält seinen Sprecher** (2026-12-28, aus der Prüfung des Hebräerbriefs). Führt der Text ein
    Wort aus der Schrift an, sagt die Zusammenfassung, wer es sagt («Zum Sohn sagt Gott: …»), statt es als eigene Aussage oder
    als Tatsache zu erzählen. Was der Verfasser daraus schliesst, steht in einem eigenen Satz.
-13. **Das «wir» der Briefabsender** (2026-12-28, aus Kolosser und 1. Thessalonicher). Nennt der Brief mehrere Absender, stehen sie
+19. **Das «wir» der Briefabsender** (2026-12-28, aus Kolosser und 1. Thessalonicher). Nennt der Brief mehrere Absender, stehen sie
    bei der ersten Nennung mit Namen («Paulus und Timotheus»), bei drei und mehr danach «Paulus und seine Begleiter». Lässt der
    Text offen, wer ausser Paulus gemeint ist, steht nur «Paulus», und die Kernanalyse vermerkt die offene Frage. «Wir» für alle
    Glaubenden bleibt «wir», ebenso ein «wir», das die Absender oder alle Glaubenden meinen kann ([[1TI.4.10]]); auch das
    vermerkt die Kernanalyse. Aus «unser Bruder Timotheus» wird «der Bruder Timotheus», nicht «sein Bruder»: Das klänge nach
    leiblichem Bruder. Ebenso wird aus der Anrede «Brüder und Schwestern» nicht «ihre Brüder und Schwestern».
-14. **Ein Zweck bleibt bei seinem Verb** (2026-12-28, aus 1. Thessalonicher). Wird ein Satz gekürzt, bleibt ein «damit»- oder
+20. **Ein Zweck bleibt bei seinem Verb** (2026-12-28, aus 1. Thessalonicher). Wird ein Satz gekürzt, bleibt ein «damit»- oder
    «denn»-Satz bei der Aussage, zu der er im Text gehört ([[1TH.5.9-1TH.5.10]]: Christus ist gestorben, damit wir mit ihm leben).
    Umgekehrt stellt die Kurzfassung keinen Zusammenhang her, den der Text nicht nennt: Beim Kürzen kommt kein «denn», «weil» oder
    «darum» dazu, das der Text nicht hat; stehen Mahnungen nebeneinander, wird die
@@ -122,6 +152,7 @@ festgehalten; Übersetzungen der Felder als `localization` wie bei Zusammenfassu
 |---|---|
 | `structure` | Strukturanalyse: Baumuster (`pattern`, auch mehrere), ihre Glieder (`elements`: Bezeichnung, Stelle, Verbindungen wie «→», Gegenpaar, Kinder) und die gewählte Darstellung (`visual`) |
 | `core_de` | Kernaussage in einem Satz: was will diese Einheit sagen? |
+| `gist_de` | die Kernaussage für Leser («Verstehen»), auch in Züritüütsch (`gsw.gist_de`): in der Regel ein Satz, höchstens 45 Wörter (geprüft); keine Nacherzählung |
 | `purpose_de` | nur Buch und höher: wozu das Buch bzw. die Gruppe geschrieben ist (Zweck, Adressaten) |
 | `moments` | die tragenden Momente (Umfang je Ebene unten), je mit Bibelstelle, einem Satz, Begründung der Wahl und Schlüsselwörtern wörtlich aus der Übersetzung (der Erkennungsmoment `recognition_de` gehörte zu den früheren Bildern und entfällt bei neuen Einheiten) |
 | `omitted_de` | was bewusst wegfällt, mit Grund |

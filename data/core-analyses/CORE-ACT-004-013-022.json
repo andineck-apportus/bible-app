@@ -1,0 +1,228 @@
+{
+ "id": "CORE-ACT-004-013-022",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.4.13-ACT.4.22",
+ "target": "TU-ACT-004-013-022",
+ "core_de": "Der Hohe Rat staunt über den Freimut des Petrus und des Johannes, kann das Zeichen nicht leugnen und verbietet ihnen dennoch, im Namen Jesu zu sprechen oder zu lehren; sie aber können nicht schweigen von dem, was sie gesehen und gehört haben.",
+ "gist_de": "Der Hohe Rat verbietet Petrus und Johannes, im Namen Jesu zu reden; sie antworten, dass sie nicht schweigen können von dem, was sie gesehen und gehört haben.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Staunen – Beratung – Verbot – Antwort – Freilassung",
+    "range": "ACT.4.13-ACT.4.22",
+    "elements": [
+     {
+      "label": "Sie sehen den Freimut, merken, dass es ungebildete Menschen und Laien sind, staunen und erkennen, dass die beiden mit Jesus zusammen gewesen sind",
+      "ref": "ACT.4.13",
+      "role": "Staunen"
+     },
+     {
+      "label": "Der Geheilte steht bei ihnen: Sie können nichts dagegen sagen",
+      "ref": "ACT.4.14",
+      "role": "Beleg"
+     },
+     {
+      "label": "Unter sich: Was sollen wir mit diesen Menschen machen?",
+      "ref": "ACT.4.15-ACT.4.17",
+      "role": "Beratung",
+      "child": "s2"
+     },
+     {
+      "label": "Verbot und Antwort",
+      "ref": "ACT.4.18-ACT.4.20",
+      "role": "Wendepunkt",
+      "child": "s3"
+     },
+     {
+      "label": "Weitere Drohung und Freilassung wegen des Volkes: Alle preisen Gott; der Geheilte war mehr als vierzig Jahre alt",
+      "ref": "ACT.4.21-ACT.4.22",
+      "role": "Ausgang"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "in diesem Namen, im Namen Jesu",
+       "refs": [
+        "ACT.4.17",
+        "ACT.4.18"
+       ],
+       "role": "verklammernd mit [[ACT.4.7]] und [[ACT.4.12]]"
+      }
+     ],
+     "numbers": [
+      {
+       "ref": "ACT.4.22",
+       "note": "mehr als vierzig Jahre"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "ACT.5.28-ACT.5.29",
+       "kind": "Vorausbezug",
+       "note": "Verbot und Antwort kehren wieder"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "nicht zu leugnen → drohen, damit es sich nicht verbreitet",
+    "range": "ACT.4.15-ACT.4.17",
+    "elements": [
+     {
+      "label": "Das Zeichen ist allen klar, die in Jerusalem wohnen; wir können es nicht leugnen",
+      "ref": "ACT.4.16",
+      "role": "Lage"
+     },
+     {
+      "label": "Damit es sich nicht noch weiter im Volk verbreitet",
+      "ref": "ACT.4.17",
+      "role": "Zweck"
+     },
+     {
+      "label": "wollen wir ihnen drohen: Sie sollen in diesem Namen zu keinem Menschen mehr reden",
+      "ref": "ACT.4.17",
+      "role": "Beschluss"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GRUPPE-HOHER-RAT",
+       "to": "untereinander",
+       "ref": "ACT.4.16-ACT.4.17",
+       "note": "Petrus und Johannes sind hinausgeschickt."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "dialogue",
+    "subtype": "Befehl ↔ Antwort",
+    "range": "ACT.4.18-ACT.4.20",
+    "elements": [
+     {
+      "label": "Der Rat befiehlt, überhaupt nicht im Namen Jesu zu sprechen oder zu lehren",
+      "ref": "ACT.4.18",
+      "role": "Befehl"
+     },
+     {
+      "label": "Petrus und Johannes: Ob es vor Gott recht ist, mehr auf euch zu hören als auf Gott, das beurteilt selbst!",
+      "ref": "ACT.4.19",
+      "role": "Entgegnung"
+     },
+     {
+      "label": "Denn wir können nicht schweigen von dem, was wir gesehen und gehört haben",
+      "ref": "ACT.4.20",
+      "role": "Begründung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GRUPPE-HOHER-RAT",
+       "to": "Petrus und Johannes",
+       "ref": "ACT.4.18"
+      },
+      {
+       "who": "Petrus und Johannes",
+       "to": "Hoher Rat",
+       "ref": "ACT.4.19-ACT.4.20"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.4.13-ACT.4.16",
+   "text_de": "Der Rat staunt über den Freimut ungebildeter Menschen; weil der Geheilte bei ihnen steht, kann er nichts dagegen sagen und das Zeichen nicht leugnen.",
+   "reason_de": "Verlegenheit des Rates; der Geheilte steht als Beleg da (Kriterien 2 und 3).",
+   "keywords": [
+    "den Freimut des Petrus und des Johannes",
+    "ungebildete Menschen und Laien",
+    "ein unübersehbares Zeichen",
+    "wir können es nicht leugnen"
+   ]
+  },
+  {
+   "reference": "ACT.4.17-ACT.4.20",
+   "text_de": "Sie sollen überhaupt nicht im Namen Jesu sprechen oder lehren; sie antworten: «Ob es vor Gott recht ist, mehr auf euch zu hören als auf Gott, das beurteilt selbst!»",
+   "reason_de": "Verbot und Antwort, Mitte des Abschnitts; [[ACT.5.28-ACT.5.29]] nimmt beides auf (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "im Namen Jesu zu sprechen oder zu lehren",
+    "mehr auf euch zu hören als auf Gott",
+    "wir können nicht schweigen"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "ACT.4.21-ACT.4.22",
+   "text_de": "Der Rat droht noch mehr und lässt sie wegen des Volkes frei; alle preisen Gott.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "drohten ihnen noch mehr und liessen sie frei",
+    "wegen des Volkes",
+    "alle priesen Gott"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wie viel Bildung Petrus und Johannes mit «ungebildet» abgesprochen wird, ist umstritten – nur wiedergegeben",
+  "Den Namen Jesu spricht der Rat in der Beratung nicht aus ([[ACT.4.17]]: «in diesem Namen») – steht in der Struktur"
+ ],
+ "persons": [
+  "FIG-PETRUS",
+  "FIG-JOHANNES-ZEBEDAEUS",
+  "FIG-GRUPPE-HOHER-RAT",
+  "FIG-JESUS",
+  "FIG-GRUPPE-VOLK"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.4.13-ACT.4.22",
+   "fingerprint": "54a754e29dac042f"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Staunen, Beratung, Verbot, Entgegnung und Freilassung sind vollständig; Begründung («wegen des Volkes») und Zweck der Drohung stimmen in der Richtung.",
+  "changes_de": [
+   "Struktur: Rolle von [[ACT.4.19]] «Gegenfrage» → «Entgegnung», weil der Satz zum Urteilen auffordert und nicht fragt.",
+   "Zusammenfassung (beide Sprachen): «alt war» → «alt ist», weil der Text durchgehend in der Gegenwart erzählt wird und der Mann noch da ist.",
+   "Titel in Züritüütsch: «verbütet» → «verbüütet», wie im Bestand."
+  ]
+ }
+}

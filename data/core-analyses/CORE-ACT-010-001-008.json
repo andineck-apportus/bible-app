@@ -1,0 +1,166 @@
+{
+ "id": "CORE-ACT-010-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.10.1-ACT.10.8",
+ "target": "TU-ACT-010-001-008",
+ "core_de": "Der Hauptmann Kornelius in Cäsarea, fromm und gottesfürchtig, sieht in einer Vision einen Engel Gottes: Seine Gebete und Almosen sind vor Gott hinaufgestiegen, und er soll Simon Petrus aus Jafo holen lassen; er schickt drei Männer dorthin.",
+ "gist_de": "Ein Engel sagt dem Hauptmann Kornelius in einer Vision, er solle Petrus aus Jafo holen lassen; Kornelius schickt Männer dorthin.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Vorstellung – Vision mit Auftrag – Ausführung",
+    "range": "ACT.10.1-ACT.10.8",
+    "elements": [
+     {
+      "label": "Kornelius, Hauptmann der Italischen Kohorte in Cäsarea: fromm, gottesfürchtig mit seinem ganzen Haus, viele Almosen, ständiges Gebet",
+      "ref": "ACT.10.1-ACT.10.2",
+      "role": "Vorstellung"
+     },
+     {
+      "label": "Um die neunte Stunde sieht er in einer Vision einen Engel Gottes",
+      "ref": "ACT.10.3-ACT.10.6",
+      "role": "Vision mit Auftrag",
+      "child": "s2"
+     },
+     {
+      "label": "Er ruft zwei Diener und einen frommen Soldaten, erzählt ihnen alles und schickt sie nach Jafo",
+      "ref": "ACT.10.7-ACT.10.8",
+      "role": "Ausführung"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "ref": "ACT.10.3",
+       "note": "neunte Stunde des Tages"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Anrede – Frage – Zuspruch und Auftrag",
+    "range": "ACT.10.3-ACT.10.6",
+    "elements": [
+     {
+      "label": "«Kornelius!»",
+      "ref": "ACT.10.3",
+      "role": "Engel"
+     },
+     {
+      "label": "«Was ist, Herr?»",
+      "ref": "ACT.10.4",
+      "role": "Kornelius"
+     },
+     {
+      "label": "Deine Gebete und deine Almosen sind als Gedenkopfer vor Gott hinaufgestiegen",
+      "ref": "ACT.10.4",
+      "role": "Engel: Zuspruch"
+     },
+     {
+      "label": "Schicke Männer nach Jafo und lass Simon Petrus holen; er ist zu Gast beim Gerber Simon am Meer",
+      "ref": "ACT.10.5-ACT.10.6",
+      "role": "Engel: Auftrag"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ROLLE-ENGEL",
+       "to": "FIG-KORNELIUS",
+       "ref": "ACT.10.3-ACT.10.6"
+      },
+      {
+       "who": "FIG-KORNELIUS",
+       "to": "FIG-ROLLE-ENGEL",
+       "ref": "ACT.10.4"
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Auftrag",
+       "ref": "ACT.10.5"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.10.1-ACT.10.2",
+   "text_de": "Kornelius, ein Hauptmann, ist fromm und fürchtet Gott mit seinem ganzen Haus; er gibt dem Volk viele Almosen und betet ständig.",
+   "reason_de": "Anfang: wer Kornelius ist; vom Text betont und in [[ACT.10.22]] wiederholt (Kriterien 2 und 3).",
+   "keywords": [
+    "ein Hauptmann",
+    "fromm und fürchtete Gott mit seinem ganzen Haus",
+    "viele Almosen"
+   ]
+  },
+  {
+   "reference": "ACT.10.3-ACT.10.6",
+   "text_de": "Ein Engel Gottes sagt ihm, seine Gebete und Almosen seien vor Gott hinaufgestiegen; er soll Simon Petrus aus Jafo holen lassen.",
+   "reason_de": "Auftrag in wörtlicher Rede, setzt die Handlung in Gang (Kriterien 1 und 2).",
+   "keywords": [
+    "einen Engel Gottes",
+    "Deine Gebete und deine Almosen",
+    "Simon mit dem Beinamen Petrus holen"
+   ]
+  },
+  {
+   "reference": "ACT.10.7-ACT.10.8",
+   "text_de": "Er erzählt zwei Dienern und einem frommen Soldaten alles und schickt sie nach Jafo.",
+   "reason_de": "Ausgang: Kornelius tut, was ihm gesagt ist (Kriterium 3).",
+   "keywords": [
+    "schickte sie nach Jafo"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wozu Petrus geholt werden soll, sagt der Engel hier noch nicht; das berichten erst [[ACT.10.22]] und [[ACT.11.14]]"
+ ],
+ "persons": [
+  "FIG-KORNELIUS",
+  "FIG-ROLLE-ENGEL",
+  "FIG-GOTT",
+  "FIG-GRUPPE-DIENER"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.10.1-ACT.10.8",
+   "fingerprint": "13af7d7efc9da264"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Vorstellung, Vision mit Auftrag und Ausführung sind vollständig; dass der Engel den Zweck noch nicht nennt, ist festgehalten. An der Kernanalyse nichts geändert.",
+  "changes_de": [
+   "Zusammenfassung (Züritüütsch): verschachtelten Satz über den Gerber Simon aufgelöst."
+  ]
+ }
+}

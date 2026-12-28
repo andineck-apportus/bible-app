@@ -1,0 +1,295 @@
+{
+ "id": "CORE-EXO-006-001-009",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.6.1-EXO.6.9",
+ "target": "TU-EXO-006-001-009",
+ "core_de": "JHWH antwortet Mose, der Pharao werde das Volk ziehen lassen, und sagt: «Ich bin JHWH»; er denkt an seinen Bund mit Abraham, Isaak und Jakob und wird die Israeliten herausführen, als sein Volk annehmen und in das Land bringen; sie aber hören nicht auf Mose.",
+ "gist_de": "JHWH sagt zu, die Israeliten aus der Zwangsarbeit herauszuführen und als sein Volk anzunehmen; sie aber hören nicht auf Mose.",
+ "mode": "speech",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Ankündigung – Rede – Reaktion",
+    "range": "EXO.6.1-EXO.6.9",
+    "elements": [
+     {
+      "label": "Der Pharao wird sie ziehen lassen und vertreiben",
+      "ref": "EXO.6.1",
+      "role": "Ankündigung"
+     },
+     {
+      "label": "Rede «Ich bin JHWH»",
+      "ref": "EXO.6.2-EXO.6.8",
+      "role": "Rede",
+      "child": "s2"
+     },
+     {
+      "label": "Die Israeliten hören nicht: mutlos, harte Arbeit",
+      "ref": "EXO.6.9",
+      "role": "Reaktion"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.6.1-EXO.6.8"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "EXO.6.9"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "EXO.6.1"
+      },
+      {
+       "kind": "Zusage",
+       "ref": "EXO.6.6-EXO.6.8",
+       "note": "Alles steht in der Zukunft; geschehen ist es hier noch nicht."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "frame",
+    "subtype": "«Ich bin JHWH» am Anfang, in der Mitte und am Schluss",
+    "range": "EXO.6.2-EXO.6.8",
+    "elements": [
+     {
+      "label": "«Ich bin JHWH»",
+      "ref": "EXO.6.2",
+      "role": "Rahmen"
+     },
+     {
+      "label": "Rückblick: Väter, Bund, Stöhnen",
+      "ref": "EXO.6.3-EXO.6.5",
+      "role": "Grund",
+      "child": "s3"
+     },
+     {
+      "label": "«Ich bin JHWH»",
+      "ref": "EXO.6.6",
+      "role": "Mitte"
+     },
+     {
+      "label": "Zusagen an die Israeliten",
+      "ref": "EXO.6.6-EXO.6.8",
+      "role": "Zusage",
+      "child": "s4"
+     },
+     {
+      "label": "«Ich bin JHWH»",
+      "ref": "EXO.6.8",
+      "role": "Rahmen"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Ich bin JHWH",
+       "refs": [
+        "EXO.6.2",
+        "EXO.6.6",
+        "EXO.6.7",
+        "EXO.6.8"
+       ],
+       "role": "Rahmen und Ziel der Rede (6,7: erkennen)"
+      },
+      {
+       "word": "Bund",
+       "refs": [
+        "EXO.6.4",
+        "EXO.6.5"
+       ],
+       "role": "Grund der Rettung"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "EXO.2.24",
+       "note": "Gott hört das Stöhnen und denkt an seinen Bund."
+      },
+      {
+       "ref": "EXO.3.14-EXO.3.15",
+       "note": "Der Name am Dornbusch."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "EXO.6.3",
+       "note": "Im 1. Buch Mose kommt der Name JHWH schon vor; wie sich das zu 6,3 verhält, wird verschieden erklärt (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "Rückblick",
+    "range": "EXO.6.3-EXO.6.5",
+    "elements": [
+     {
+      "label": "Den Vätern erschienen als Gott, der Allmächtige",
+      "ref": "EXO.6.3",
+      "role": "1"
+     },
+     {
+      "label": "Den Namen JHWH ihnen nicht zu erkennen gegeben",
+      "ref": "EXO.6.3",
+      "role": "2"
+     },
+     {
+      "label": "Bund: das Land Kanaan, wo sie Fremde waren",
+      "ref": "EXO.6.4",
+      "role": "3"
+     },
+     {
+      "label": "Das Stöhnen gehört, an den Bund gedacht",
+      "ref": "EXO.6.5",
+      "role": "4"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "series",
+    "subtype": "Zusagen",
+    "range": "EXO.6.6-EXO.6.8",
+    "elements": [
+     {
+      "label": "herausführen aus der Zwangsarbeit",
+      "ref": "EXO.6.6",
+      "role": "Zusage 1"
+     },
+     {
+      "label": "retten aus der Arbeit für die Ägypter",
+      "ref": "EXO.6.6",
+      "role": "Zusage 2"
+     },
+     {
+      "label": "erlösen mit ausgestrecktem Arm und Strafgerichten",
+      "ref": "EXO.6.6",
+      "role": "Zusage 3"
+     },
+     {
+      "label": "als sein Volk annehmen",
+      "ref": "EXO.6.7",
+      "role": "Zusage 4"
+     },
+     {
+      "label": "für sie Gott sein; sie werden JHWH erkennen",
+      "ref": "EXO.6.7",
+      "role": "Zusage 5"
+     },
+     {
+      "label": "in das Land bringen, das er geschworen hat",
+      "ref": "EXO.6.8",
+      "role": "Zusage 6"
+     },
+     {
+      "label": "es ihnen zum Besitz geben",
+      "ref": "EXO.6.8",
+      "role": "Zusage 7"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.6.1-EXO.6.5",
+   "text_de": "JHWH kündigt an, dass der Pharao das Volk durch eine starke Hand ziehen lassen wird; er sagt: «Ich bin JHWH», ist Abraham, Isaak und Jakob erschienen, hat seinen Bund mit ihnen aufgerichtet und das Stöhnen der Israeliten gehört.",
+   "reason_de": "Anfang und Grund der Zusage (Kriterien 1 und 3); Antwort auf den Vorwurf in [[EXO.5.22-EXO.5.23]].",
+   "keywords": [
+    "durch eine starke Hand",
+    "als Gott, der Allmächtige",
+    "ich habe an meinen Bund gedacht"
+   ]
+  },
+  {
+   "reference": "EXO.6.6-EXO.6.8",
+   "text_de": "Mose soll den Israeliten sagen: JHWH wird sie herausführen, retten und erlösen, sie als sein Volk annehmen, für sie Gott sein und sie in das Land bringen, das er den Vätern geschworen hat.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); die Reihe der Zusagen, gerahmt von «Ich bin JHWH» (Kriterium 2), steht vollständig in structure.",
+   "keywords": [
+    "aus der Zwangsarbeit bei den Ägyptern herausführen",
+    "als mein Volk annehmen",
+    "in das Land bringen"
+   ],
+   "mode": "prophecy"
+  },
+  {
+   "reference": "EXO.6.9",
+   "text_de": "Mose sagt es den Israeliten, aber sie hören nicht auf ihn, vor Mutlosigkeit und wegen der harten Arbeit.",
+   "reason_de": "Ausgang (Kriterium 3) und Anlass für Moses Einwand im nächsten Abschnitt.",
+   "keywords": [
+    "sie hörten nicht auf Mose",
+    "vor Mutlosigkeit"
+   ],
+   "mode": "narrative"
+  }
+ ],
+ "omitted_de": [
+  "Nähere Bestimmung des Landes als Land, in dem die Väter als Fremde lebten (6,4) – Nebenangabe, steht in structure"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-ROLLE-KOENIG",
+  "FIG-ABRAHAM",
+  "FIG-ISAAK",
+  "FIG-JAKOB"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.6.1-EXO.6.9",
+   "fingerprint": "5bd32e27fdb1c2d0"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Rahmen «Ich bin JHWH», Rückblick und alle Zusagen vollständig; die Zusagen stehen als Zukunft; die Frage zu 6,3 ist als Deutung vermerkt.",
+  "changes_de": [
+   "core_de und Moment 1: «er ist JHWH» konnte auf den Pharao bezogen werden; jetzt als Rede JHWHs.",
+   "Zusammenfassung (Hochdeutsch und Züritüütsch): Gott als Sprecher von 6,2 genannt."
+  ]
+ }
+}

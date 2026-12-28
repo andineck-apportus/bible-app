@@ -1,0 +1,248 @@
+{
+ "id": "CORE-EXO-022-005-015",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.22.5-EXO.22.15",
+ "target": "TU-EXO-022-005-015",
+ "core_de": "Wer ein fremdes Feld abweiden lässt oder in Brand steckt, muss Ersatz leisten; bei anvertrautem und ausgeliehenem Gut hängt es davon ab, was geschehen ist, und lässt es sich nicht feststellen, kommt die Sache vor Gott, oder ein Schwur bei JHWH entscheidet.",
+ "gist_de": "Wer einem anderen schadet, muss Ersatz leisten; ist bei anvertrautem Gut unklar, was geschehen ist, entscheidet Gott oder ein Schwur bei JHWH.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "Fälle von Schaden und anvertrautem Gut",
+    "range": "EXO.22.5-EXO.22.15",
+    "elements": [
+     {
+      "label": "Vieh weidet auf fremdem Feld → das Beste von Feld und Weinberg als Ersatz",
+      "ref": "EXO.22.5",
+      "role": "Fall 1"
+     },
+     {
+      "label": "Feuer verbrennt Garben, Korn oder Feld → wer den Brand gelegt hat, ersetzt",
+      "ref": "EXO.22.6",
+      "role": "Fall 2"
+     },
+     {
+      "label": "Silber oder Gegenstände zum Aufbewahren",
+      "ref": "EXO.22.7-EXO.22.8",
+      "role": "Fall 3",
+      "child": "s2"
+     },
+     {
+      "label": "Jeder Streit um Tier, Kleid oder Verlorenes → vor Gott; der Schuldige ersetzt doppelt",
+      "ref": "EXO.22.9",
+      "role": "Regel"
+     },
+     {
+      "label": "Tiere zum Hüten",
+      "ref": "EXO.22.10-EXO.22.13",
+      "role": "Fall 4",
+      "child": "s3"
+     },
+     {
+      "label": "Ausgeliehen oder gemietet",
+      "ref": "EXO.22.14-EXO.22.15",
+      "role": "Fall 5",
+      "child": "s4"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.22.5-EXO.22.15"
+       ],
+       "note": "Mose soll es den Israeliten vorlegen ([[EXO.21.1]])."
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Rechtsvorschrift",
+       "ref": "EXO.22.5-EXO.22.15"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "ersetzen",
+       "refs": [
+        "EXO.22.5",
+        "EXO.22.6",
+        "EXO.22.7",
+        "EXO.22.9",
+        "EXO.22.11",
+        "EXO.22.12",
+        "EXO.22.13",
+        "EXO.22.14",
+        "EXO.22.15"
+       ],
+       "role": "Stichwort jedes Falls"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "EXO.22.8-EXO.22.9",
+       "note": "«Gott» wird hier auch als «die Richter» verstanden (Entscheide bei den Versen)."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Aufbewahrtes wird gestohlen",
+    "range": "EXO.22.7-EXO.22.8",
+    "elements": [
+     {
+      "label": "Der Dieb wird gefunden → er ersetzt doppelt",
+      "ref": "EXO.22.7",
+      "role": "Zweig 1"
+     },
+     {
+      "label": "Er wird nicht gefunden → der Herr des Hauses tritt vor Gott",
+      "ref": "EXO.22.8",
+      "role": "Zweig 2"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Gehütetes Tier",
+    "range": "EXO.22.10-EXO.22.13",
+    "elements": [
+     {
+      "label": "Stirbt, kommt zu Schaden oder wird weggetrieben, ohne Zeugen → Schwur bei JHWH, kein Ersatz",
+      "ref": "EXO.22.10-EXO.22.11",
+      "role": "Zweig 1"
+     },
+     {
+      "label": "Beim Hüter gestohlen → ersetzen",
+      "ref": "EXO.22.12",
+      "role": "Zweig 2"
+     },
+     {
+      "label": "Von einem Raubtier zerrissen → als Beweis bringen, kein Ersatz",
+      "ref": "EXO.22.13",
+      "role": "Zweig 3"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "condition",
+    "subtype": "Ausgeliehenes und Gemietetes",
+    "range": "EXO.22.14-EXO.22.15",
+    "elements": [
+     {
+      "label": "Besitzer nicht dabei → ersetzen",
+      "ref": "EXO.22.14",
+      "role": "Zweig 1"
+     },
+     {
+      "label": "Besitzer dabei → nicht ersetzen",
+      "ref": "EXO.22.15",
+      "role": "Zweig 2"
+     },
+     {
+      "label": "Gemietet → mit dem Mietpreis abgegolten",
+      "ref": "EXO.22.15",
+      "role": "Zweig 3"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "EXO.22.15",
+       "note": "Statt «gemietet» kann auch ein Lohnarbeiter gemeint sein (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.22.5-EXO.22.6",
+   "text_de": "Wer sein Vieh auf einem fremden Feld weiden lässt oder einen Brand legt, der Garben, Korn oder Feld verbrennt, muss Ersatz leisten.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): Schaden am Feld.",
+   "keywords": [
+    "das Beste seines Feldes",
+    "der den Brand gelegt hat"
+   ]
+  },
+  {
+   "reference": "EXO.22.7-EXO.22.9",
+   "text_de": "Wird Anvertrautes gestohlen, ersetzt es der Dieb doppelt; findet man ihn nicht oder streiten zwei um etwas Verlorenes, kommt die Sache vor Gott.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): die Entscheidung vor Gott.",
+   "keywords": [
+    "zum Aufbewahren gibt",
+    "die Sache der beiden vor Gott kommen",
+    "doppelt ersetzen"
+   ]
+  },
+  {
+   "reference": "EXO.22.10-EXO.22.15",
+   "text_de": "Geht ein gehütetes Tier ohne Zeugen zugrunde, entscheidet ein Schwur bei JHWH; ist es gestohlen, muss der Hüter es ersetzen, ist es zerrissen, nicht; Ausgeliehenes wird ersetzt, ausser der Besitzer war dabei.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): die Fälle mit und ohne Ersatz.",
+   "keywords": [
+    "ein Schwur bei JHWH",
+    "von einem Raubtier zerrissen",
+    "ausleiht",
+    "mit dem Mietpreis abgegolten"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Aufzählung der Tiere und Dinge ([[EXO.22.9-EXO.22.10]]) – in der Zusammenfassung verkürzt"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-ROLLE-DIEB"
+ ],
+ "places": [
+  "FIG-ORT-FELD",
+  "FIG-ORT-WEINBERG"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.22.5-EXO.22.15",
+   "fingerprint": "e7bbaac24ffb3c95"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle Fälle mit ihren Zweigen vorhanden; wer ersetzt, wer schwört und wer annimmt, stimmt; «Gott» oder «die Richter» und «gemietet» oder «Lohnarbeiter» sind als Deutungsfragen vermerkt.",
+  "changes_de": [
+   "Zusammenfassung (Hochdeutsch und Züritüütsch): Worüber der Schwur entscheidet ([[EXO.22.11]]), ergänzt.",
+   "Zusammenfassung (Züritüütsch): «devo gnoo» → «d Hand dernaa usgstreckt» ([[EXO.22.8]]); «es usglehnts Tier» → «öppis», weil der Text nicht nennt, was ausgeliehen wird ([[EXO.22.14]])."
+  ]
+ }
+}

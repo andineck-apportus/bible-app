@@ -1,0 +1,175 @@
+{
+ "id": "CORE-ACT-020-007-012",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [
+  "TAG-ACTS"
+ ],
+ "level": "section",
+ "reference": "ACT.20.7-ACT.20.12",
+ "target": "TU-ACT-020-007-012",
+ "core_de": "In Troas redet Paulus bis Mitternacht; Eutychus fällt aus dem Fenster und wird tot aufgehoben, Paulus umarmt ihn und sagt, sein Leben sei in ihm, und nach dem Mahl und der Rede bis zum Morgengrauen bringen sie den Jungen lebend herbei.",
+ "gist_de": "In Troas fällt Eutychus während der langen Rede des Paulus aus dem Fenster und wird tot aufgehoben; Paulus umarmt ihn, und sie bringen ihn lebend herbei.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "interleave",
+    "subtype": "Versammlung und Unglück",
+    "range": "ACT.20.7-ACT.20.12",
+    "elements": [
+     {
+      "label": "Versammlung: Brot brechen, Rede bis Mitternacht, viele Lampen",
+      "ref": "ACT.20.7-ACT.20.8",
+      "role": "Versammlung"
+     },
+     {
+      "label": "Sturz des Eutychus und Wort des Paulus",
+      "ref": "ACT.20.9-ACT.20.10",
+      "role": "Unglück",
+      "child": "s2"
+     },
+     {
+      "label": "Brot, Rede bis zum Morgengrauen, Aufbruch",
+      "ref": "ACT.20.11",
+      "role": "Versammlung"
+     },
+     {
+      "label": "Der Junge wird lebend herbeigebracht, sie werden getröstet",
+      "ref": "ACT.20.12",
+      "role": "Ausgang des Unglücks"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "ref": "ACT.20.7-ACT.20.8",
+       "who": "Erzähler, der sich mit «wir» zu den Versammelten zählt"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ACT.20.7",
+       "note": "Ob der erste Tag der Woche hier am Samstagabend beginnt oder der Sonntagabend gemeint ist, und ob das Brotbrechen das Abendmahl ist, sagt der Text nicht."
+      }
+     ]
+    },
+    "visual": "lanes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "reversal",
+    "subtype": "Vom Fall zum Leben",
+    "range": "ACT.20.9-ACT.20.10",
+    "elements": [
+     {
+      "label": "Eutychus schläft ein, fällt hinunter und wird tot aufgehoben",
+      "ref": "ACT.20.9",
+      "role": "Abstieg"
+     },
+     {
+      "label": "Paulus geht hinunter, umarmt ihn: «sein Leben ist in ihm»",
+      "ref": "ACT.20.10",
+      "role": "Umkehr"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "ref": "ACT.20.10",
+       "who": "Paulus",
+       "to": "die Versammelten"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ACT.20.10",
+       "note": "Verschieden verstanden: Eutychus lebt noch, oder er lebt wieder."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "1KI.17.21-1KI.17.22",
+       "note": "Elija legt sich über ein totes Kind"
+      },
+      {
+       "ref": "2KI.4.34",
+       "note": "Elischa ebenso"
+      }
+     ]
+    },
+    "visual": "mirror",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ACT.20.7-ACT.20.8",
+   "text_de": "Am ersten Tag der Woche kommen sie im Obersaal zusammen, um Brot zu brechen; Paulus redet bis Mitternacht.",
+   "reason_de": "Rahmen der Szene (Kriterien 1 und 2).",
+   "keywords": [
+    "um Brot zu brechen",
+    "bis Mitternacht"
+   ]
+  },
+  {
+   "reference": "ACT.20.9-ACT.20.10",
+   "text_de": "Eutychus fällt aus dem dritten Stock und wird tot aufgehoben; Paulus umarmt ihn und sagt, sein Leben sei in ihm.",
+   "reason_de": "Wendepunkt (Kriterien 1 und 2).",
+   "keywords": [
+    "Eutychus",
+    "tot aufgehoben",
+    "sein Leben ist in ihm"
+   ]
+  },
+  {
+   "reference": "ACT.20.11-ACT.20.12",
+   "text_de": "Paulus bricht das Brot, redet bis zum Morgengrauen und bricht auf; der Junge wird lebend herbeigebracht, und sie werden getröstet.",
+   "reason_de": "Schluss (Kriterien 1 und 2).",
+   "keywords": [
+    "brach das Brot",
+    "lebend",
+    "getröstet"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Lampen im Obersaal – Einzelheit der Szene, in der Struktur.",
+  "Ob Eutychus wieder lebt oder noch lebt – der Text sagt «tot» und nennt keine Erklärung; als Deutung in der Struktur."
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GEMEINDE",
+  "FIG-ROLLE-JUNGER-MANN"
+ ],
+ "places": [
+  "FIG-ORT-HAUS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ACT.20.7-ACT.20.12",
+   "fingerprint": "3d05eac34d1058c9"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Versammlung, Sturz, Wort des Paulus und Ausgang sind vollständig; ob Eutychus noch oder wieder lebt, bleibt offen, und dass Paulus ihn auferweckt, wird nicht behauptet. Wir-Form des Erzählers in der Struktur einheitlich benannt (Regel «Berichte in der Wir-Form»), sonst nichts geändert.",
+  "changes_de": [
+   "Zusammenfassung (beide Sprachen): «sie» am Anfang ohne Bezug → «Paulus und seine Begleiter»; «weil» gestrichen, denn der Text nennt die Abreise nicht ausdrücklich als Grund ([[ACT.20.7]])."
+  ]
+ }
+}

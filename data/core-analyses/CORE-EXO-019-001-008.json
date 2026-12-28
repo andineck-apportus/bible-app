@@ -1,0 +1,227 @@
+{
+ "id": "CORE-EXO-019-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.19.1-EXO.19.8",
+ "target": "TU-EXO-019-001-008",
+ "core_de": "Am Sinai lässt JHWH den Israeliten durch Mose sagen: Wenn sie auf seine Stimme hören und seinen Bund halten, werden sie aus allen Völkern sein persönliches Eigentum sein, ein Königreich von Priestern und eine heilige Nation; das ganze Volk antwortet, es wolle alles tun, was JHWH geredet hat.",
+ "gist_de": "JHWH bietet Israel am Sinai seinen Bund an: Wenn es ihn hält, wird es sein persönliches Eigentum sein; das Volk will alles tun.",
+ "mode": "speech",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Ankunft – Wort – Antwort",
+    "range": "EXO.19.1-EXO.19.8",
+    "elements": [
+     {
+      "label": "Im dritten Monat: Israel lagert in der Wüste Sinai dem Berg gegenüber",
+      "ref": "EXO.19.1-EXO.19.2",
+      "role": "Ankunft"
+     },
+     {
+      "label": "Mose steigt zu Gott hinauf; JHWH gibt ihm sein Wort an Israel",
+      "ref": "EXO.19.3-EXO.19.6",
+      "role": "Auftrag und Botschaft",
+      "child": "s2"
+     },
+     {
+      "label": "Mose legt den Ältesten die Worte vor",
+      "ref": "EXO.19.7",
+      "role": "Übermittlung"
+     },
+     {
+      "label": "Das ganze Volk: «Alles, was JHWH geredet hat, wollen wir tun»",
+      "ref": "EXO.19.8",
+      "role": "Antwort"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.19.3-EXO.19.6"
+       ],
+       "note": "Mose soll es den Israeliten verkünden."
+      },
+      {
+       "who": "Volk",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.19.8"
+       ]
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.19.1-EXO.19.3",
+        "EXO.19.7-EXO.19.8"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Auftrag",
+       "ref": "EXO.19.3"
+      },
+      {
+       "kind": "Selbstverpflichtung",
+       "ref": "EXO.19.8"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Was JHWH getan hat → Bedingung → Zusage",
+    "range": "EXO.19.4-EXO.19.6",
+    "elements": [
+     {
+      "label": "Ihr habt gesehen: Ägypten, Adlerflügel, zu mir gebracht",
+      "ref": "EXO.19.4",
+      "role": "Vorgeschichte"
+     },
+     {
+      "label": "Und jetzt: Wenn ihr hört und den Bund haltet, dann …",
+      "ref": "EXO.19.5-EXO.19.6",
+      "role": "Bedingung und Zusage",
+      "child": "s3"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Bedingung mit dreifacher Zusage",
+    "range": "EXO.19.5-EXO.19.6",
+    "elements": [
+     {
+      "label": "Wenn ihr auf meine Stimme hört und meinen Bund haltet",
+      "ref": "EXO.19.5",
+      "role": "Bedingung"
+     },
+     {
+      "label": "→ mein persönliches Eigentum aus allen Völkern; denn mir gehört die ganze Erde",
+      "ref": "EXO.19.5",
+      "role": "Zusage"
+     },
+     {
+      "label": "→ ein Königreich von Priestern",
+      "ref": "EXO.19.6",
+      "role": "Zusage"
+     },
+     {
+      "label": "→ eine heilige Nation",
+      "ref": "EXO.19.6",
+      "role": "Zusage"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Zusage",
+       "ref": "EXO.19.5-EXO.19.6",
+       "note": "An eine Bedingung gebunden; was geschieht, wenn Israel den Bund nicht hält, sagt der Text hier nicht."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "EXO.19.6",
+       "note": "«Ein Königreich von Priestern» wird verschieden verstanden (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "1PE.2.9",
+       "note": "Nimmt die Zusagen aus der Fassung der Septuaginta auf."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.19.1-EXO.19.4",
+   "text_de": "Im dritten Monat nach dem Auszug lagert Israel dem Berg gegenüber; JHWH erinnert daran, wie er es auf Adlerflügeln getragen und zu sich gebracht hat.",
+   "reason_de": "Anfang (Kriterium 3): Was JHWH getan hat, steht vor dem, was er verlangt.",
+   "keywords": [
+    "Israel lagerte dort dem Berg gegenüber",
+    "auf Adlerflügeln getragen",
+    "zu mir gebracht habe"
+   ]
+  },
+  {
+   "reference": "EXO.19.5-EXO.19.6",
+   "text_de": "Wenn sie auf JHWHs Stimme hören und seinen Bund halten, werden sie sein persönliches Eigentum sein, ein Königreich von Priestern und eine heilige Nation.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): Bedingung und Zusage.",
+   "keywords": [
+    "meinen Bund haltet",
+    "mein persönliches Eigentum",
+    "ein Königreich von Priestern",
+    "eine heilige Nation"
+   ]
+  },
+  {
+   "reference": "EXO.19.7-EXO.19.8",
+   "text_de": "Mose legt den Ältesten die Worte vor, und das ganze Volk antwortet, es wolle alles tun, was JHWH geredet hat.",
+   "reason_de": "Ausgang mit wörtlicher Rede (Kriterien 2 und 3).",
+   "keywords": [
+    "das ganze Volk antwortete gemeinsam",
+    "Alles, was JHWH geredet hat, wollen wir tun"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Doppelte Angabe der Ankunft ([[EXO.19.1-EXO.19.2]]) – Wiederholung"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GRUPPE-AELTESTE"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE",
+  "FIG-ORT-BERG"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.19.1-EXO.19.8",
+   "fingerprint": "123bf72b999deb3f"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ankunft, Wort JHWHs und Antwort des Volkes vollständig; die Zusage ist an die Bedingung gebunden und dreigliedrig wie im Text; Empfänger (Mose, für die Israeliten) stimmt.",
+  "changes_de": [
+   "structure s3: Querverweis hatte eine fehlerhafte Stelle → [[1PE.2.9]].",
+   "Zusammenfassung (Züritüütsch): «händ … s Lager» → «schlönd … s Lager uuf»."
+  ]
+ }
+}

@@ -1,0 +1,185 @@
+{
+ "id": "CORE-EXO-004-001-009",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.4.1-EXO.4.9",
+ "target": "TU-EXO-004-001-009",
+ "core_de": "Mose sagt, die Israeliten würden ihm nicht glauben; JHWH gibt ihm drei Zeichen, damit sie glauben, dass er ihm erschienen ist: den Stab, der zur Schlange wird, die Hand, die aussätzig und wieder heil wird, und Wasser aus dem Nil, das zu Blut werden wird.",
+ "gist_de": "Mose sagt, man werde ihm nicht glauben; JHWH gibt ihm drei Zeichen: Stab und Schlange, die aussätzige Hand, Nilwasser und Blut.",
+ "mode": "speech",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Einwand – Zeichen",
+    "range": "EXO.4.1-EXO.4.9",
+    "elements": [
+     {
+      "label": "Mose: «sie werden mir nicht glauben»",
+      "ref": "EXO.4.1",
+      "role": "Einwand 3"
+     },
+     {
+      "label": "JHWH: drei Zeichen",
+      "ref": "EXO.4.2-EXO.4.9",
+      "role": "Antwort",
+      "child": "s2"
+     },
+     {
+      "label": "Zweck: «damit sie glauben, dass JHWH dir erschienen ist»",
+      "ref": "EXO.4.5",
+      "role": "Zweck"
+     },
+     {
+      "label": "Stufen, falls sie nicht glauben",
+      "ref": "EXO.4.8-EXO.4.9",
+      "role": "Bedingung",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GOTT",
+       "refs": [
+        "EXO.4.1",
+        "EXO.4.2"
+       ]
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.4.2-EXO.4.9"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "glauben",
+       "refs": [
+        "EXO.4.1",
+        "EXO.4.5",
+        "EXO.4.8",
+        "EXO.4.9",
+        "EXO.4.31"
+       ],
+       "role": "Einwand, Zweck und am Schluss des Kapitels die Wirkung"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "EXO.3.11-EXO.3.13",
+       "note": "Die ersten zwei Einwände: «Wer bin ich?» und die Frage nach dem Namen."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "numbered",
+    "subtype": "Drei Zeichen",
+    "range": "EXO.4.2-EXO.4.9",
+    "elements": [
+     {
+      "label": "Stab → Schlange → Stab",
+      "ref": "EXO.4.2-EXO.4.4",
+      "role": "Zeichen 1"
+     },
+     {
+      "label": "Hand → aussätzig → wieder heil",
+      "ref": "EXO.4.6-EXO.4.7",
+      "role": "Zeichen 2"
+     },
+     {
+      "label": "Wasser aus dem Nil → Blut",
+      "ref": "EXO.4.9",
+      "role": "Zeichen 3, nur angekündigt"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Wenn sie nicht glauben",
+    "range": "EXO.4.8-EXO.4.9",
+    "elements": [
+     {
+      "label": "Dem ersten Zeichen nicht → dem zweiten werden sie glauben",
+      "ref": "EXO.4.8",
+      "role": "Stufe 1"
+     },
+     {
+      "label": "Auch beiden nicht → Wasser aus dem Nil nehmen",
+      "ref": "EXO.4.9",
+      "role": "Stufe 2"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.4.1",
+   "text_de": "Mose wendet ein, die Israeliten würden ihm nicht glauben, sondern sagen, JHWH sei ihm nicht erschienen.",
+   "reason_de": "Anlass (Kriterium 3): Der Einwand löst die Zeichen aus; «glauben» trägt den ganzen Abschnitt.",
+   "keywords": [
+    "sie werden mir nicht glauben"
+   ]
+  },
+  {
+   "reference": "EXO.4.2-EXO.4.9",
+   "text_de": "JHWH gibt Mose drei Zeichen: Der Stab wird zur Schlange und wieder zum Stab, die Hand wird aussätzig und wieder heil; glauben sie beiden nicht, soll er Wasser aus dem Nil auf das trockene Land giessen, und es wird zu Blut werden.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1) und Erkennungsmoment (Kriterium 4); die Reihe zählt als ein Moment, alle drei Zeichen und ihre Stufung stehen in structure.",
+   "keywords": [
+    "er wurde zu einer Schlange",
+    "weiss wie Schnee",
+    "zu Blut werden",
+    "damit sie glauben"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass Mose vor der Schlange flieht (4,3) – Ausschmückung",
+  "Aufzählung «Abraham, Isaak und Jakob» (4,5) – Wiederholung aus [[EXO.3.6]]"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.4.1-EXO.4.9",
+   "fingerprint": "51543da69d25df33"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Einwand, drei Zeichen, Zweck und Stufung vollständig; das dritte Zeichen ist richtig nur angekündigt.",
+  "changes_de": []
+ }
+}

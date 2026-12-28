@@ -59,8 +59,9 @@ welche Form gilt.
    Wortinnern nach Hochdeutsch (`Sunne`, `Himmel`, `alli`), nie am Wortanfang.
 10. **Partizip:** kein `gg-` oder `gch-` für die Vorsilbe ge-: `gange`, `gää`, `gässe`, `kauft`, `bracht`, `treit`
     (nicht «ggange», «ggää», «ggässe», «gchauft», «praacht»). Verben, die in der Mundart mit ch anfangen, behalten es
-    nach g-: `gchrüüziget`, `umgchehrt`, `gchochet`, `aagchündet`; einzige Ausnahme ist `kauft`/`verkauft`
-    (Merkblatt-Beispiel, allgemein üblich).
+    nach g-: `gchrüüziget`, `umgchehrt`, `gchochet`, `aagchündet`; einzige Ausnahme ist `kauft`
+    (Merkblatt-Beispiel, allgemein üblich). `verchauft` behält sein ch wie `verchaufe`, weil keine Vorsilbe ge-
+    dazukommt (so der ganze Bestand; festgehalten 2026-12-27, muttersprachlich nicht geprüft).
 11. **Wortgrenzen und Apostroph:** Wörter getrennt schreiben, auch Einbuchstabenwörter: `s Wort`, `d Frau`, `i de
     Wält`, `hät s gseh`, `z Jerusalem`. Kein Apostroph (`s Huus`, nicht «'s Huus»). Zusammen nur, was nicht mehr zu
     trennen ist: `gömmer`, `wämmer`, `hämmer`, `simmer`; sonst getrennt: `sind s`, `soll s`, `isch s` (nicht «sinds»).
@@ -126,6 +127,8 @@ Ordnungszahl `erscht`, `zweit`, `dritt`. Nach Zahl Einzahl bei Massen: `zwei Gla
   `laa` (laat, lönd, glaa), `säge` (seit, säged, gseit), `gseh` (gseht, gsehnd, gseh), `wärde` (wird, wärded, worde),
   `chöne` (cha, chönd), `wele` (wott, wänd), `müese` (mues, müend), `söle` (söll, söled), `dörfe` (darf, dörfed),
   `wüsse` (weiss, wüssed, gwüsst).
+- `trete`, `uftrete`, `füretrete`: Grundform und Gegenwart mit `e` (`si treted uuf`, `si lönd Züüge la uftrete`), nur das
+  Mittelwort mit `ä` (`er isch ufträtte`). Nach `la` und `z` steht die Grundform.
 - **Zukunft** meist im Präsens mit Zeitangabe (`er chunnt bald`, `dänn gsehnd er`); `wärde` + Infinitiv nur für
   Vermutung oder wo der Urtext das Künftige betont und es sonst unklar bliebe.
 - **Passiv** sparsam; die Mundart zieht das Aktiv vor (`me hät en …`). Beim göttlichen Passiv des Urtexts (Gott als
@@ -186,6 +189,15 @@ Eigenname ist (z. B. Buchtitel); im Bibeltext nicht.
 - `am` bleibt, wo es `a` + `em` ist (`Brief am Titus`, `am Jona handle`); reiner Dativ vor Namen `em`. Nomen auf -kehr mit
   k wie `Umkehr` (`Heimkehr`, `Rückkehr`); Adjektiv zu Chile `chirchlich`. Nachgestellte betonte Partikel lang (`vo dört
   uus`). Kein Gleit-n nach Verben ausser `cha` vor er/es/em/en.
+
+**Festlegungen aus 2. Mose (2026-12-28, nach dem überwiegenden Gebrauch im Bestand; muttersprachlich nicht geprüft):**
+- **Richtungswörter vor dem Verb:** `ine` (hinein) getrennt (`ine gaa`, `ine stelle`, `ine schütte`); `use-`, `ufe-`, `abe-`, `häre-`,
+  `zrugg-` zusammen (`usegaa`, `ufestiige`, `häretrete`, `zruggchoo`).
+- **Sächliches Adjektiv nach `s` ohne -e:** `s heilig Salböl`, `s bitter Wasser`, `s ganz Volk`, `s gosse Chalb` (nicht «s heilige
+  Salböl»).
+- **`wo s` und `won es`:** `wo s` beim Fürwort (`wo s gseh hät`), `won es` nur vor dem unbestimmten Artikel (`won es Chind`).
+- Einheitlich: `schwär`, `stärcher`/`Sterchi`, `Fehler`, `Befehl`, `Biispil`, `Läsart`, `rächne`, `Wiirauch`, `Bärg`.
+- צִוָּה mit Infinitiv: `wo JHWH befohle hät z mache` (nicht «zum Mache befohle hät»).
 
 **Name (Andi, 2026-11-21):** `Züritüütsch`, `tüütsch`, `Hochtüütsch` mit t (Gallmann; so heissen auch die Zürcher
 Bibelausgaben von Weber und Boesch und Schobingers Grammatik). Fester Name, geht der Regel 1.9 vor.

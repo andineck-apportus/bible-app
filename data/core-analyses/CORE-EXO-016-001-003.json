@@ -1,0 +1,158 @@
+{
+ "id": "CORE-EXO-016-001-003",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.16.1-EXO.16.3",
+ "target": "TU-EXO-016-001-003",
+ "core_de": "In der Wüste Sin murrt die ganze Gemeinschaft der Israeliten gegen Mose und Aaron: Lieber wären sie in Ägypten an den Fleischtöpfen gestorben, als in dieser Wüste vor Hunger zu sterben.",
+ "gist_de": "In der Wüste Sin murrt die ganze Gemeinschaft gegen Mose und Aaron; lieber wären sie satt in Ägypten gestorben als in der Wüste vor Hunger.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Ankunft – Murren – Vorwurf",
+    "range": "EXO.16.1-EXO.16.3",
+    "elements": [
+     {
+      "label": "Von Elim in die Wüste Sin, am fünfzehnten Tag des zweiten Monats nach dem Auszug",
+      "ref": "EXO.16.1",
+      "role": "Ankunft"
+     },
+     {
+      "label": "Die ganze Gemeinschaft murrt gegen Mose und Aaron",
+      "ref": "EXO.16.2",
+      "role": "Murren"
+     },
+     {
+      "label": "Der Vorwurf",
+      "ref": "EXO.16.3",
+      "role": "Rede",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GRUPPE-ISRAEL",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.16.3"
+       ],
+       "note": "Zu Mose und Aaron."
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.16.1-EXO.16.2"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "murren",
+       "refs": [
+        "EXO.15.24",
+        "EXO.16.2",
+        "EXO.16.7",
+        "EXO.16.8",
+        "EXO.16.9",
+        "EXO.16.12"
+       ],
+       "role": "JHWH hört das Murren und antwortet darauf"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "EXO.14.11-EXO.14.12",
+       "note": "Auch dort werfen die Israeliten Mose vor, sie zum Sterben in die Wüste geführt zu haben."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Ägypten ↔ Wüste, wie das Volk es sieht",
+    "range": "EXO.16.3",
+    "elements": [
+     {
+      "label": "Ägypten: an den Fleischtöpfen sitzen, Brot essen, satt sein",
+      "ref": "EXO.16.3",
+      "role": "damals"
+     },
+     {
+      "label": "Wüste: vor Hunger sterben",
+      "ref": "EXO.16.3",
+      "role": "jetzt"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.16.1-EXO.16.2",
+   "text_de": "Am fünfzehnten Tag des zweiten Monats nach dem Auszug kommt die ganze Gemeinschaft in die Wüste Sin und murrt gegen Mose und Aaron.",
+   "reason_de": "Anlass des ganzen Kapitels (Kriterien 1 und 3).",
+   "keywords": [
+    "in die Wüste Sin",
+    "murrte die ganze Gemeinschaft der Israeliten"
+   ]
+  },
+  {
+   "reference": "EXO.16.3",
+   "text_de": "Sie wären lieber in Ägypten gestorben, wo sie an den Fleischtöpfen sassen, und werfen Mose und Aaron vor, sie in der Wüste vor Hunger sterben zu lassen.",
+   "reason_de": "Trägt die Kernaussage in wörtlicher Rede (Kriterium 2).",
+   "keywords": [
+    "als wir an den Fleischtöpfen sassen",
+    "vor Hunger sterben zu lassen"
+   ],
+   "mode": "speech"
+  }
+ ],
+ "omitted_de": [
+  "Lage der Wüste Sin zwischen Elim und dem Sinai (16,1) – Ortsangabe"
+ ],
+ "persons": [
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-MOSE",
+  "FIG-AARON"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE",
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.16.1-EXO.16.3",
+   "fingerprint": "3ca15e0215ec19f6"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ankunft, Murren und Vorwurf am Text bestätigt; die Sicht auf Ägypten ist als Sicht des Volkes gekennzeichnet.",
+  "changes_de": [
+   "Moment 1: «Einen Monat nach dem Auszug» war gerechnet; jetzt die Angabe aus 16,1."
+  ]
+ }
+}

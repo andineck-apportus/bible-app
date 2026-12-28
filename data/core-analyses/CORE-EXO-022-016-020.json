@@ -1,0 +1,146 @@
+{
+ "id": "CORE-EXO-022-016-020",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.22.16-EXO.22.20",
+ "target": "TU-EXO-022-016-020",
+ "core_de": "Wer eine nicht verlobte Jungfrau verführt, muss den Brautpreis zahlen, auch wenn ihr Vater sie ihm nicht gibt; eine Zauberin soll nicht am Leben bleiben, wer mit einem Tier schläft, muss sterben, und wer den Göttern opfert und nicht JHWH allein, muss dem Bann geweiht werden.",
+ "gist_de": "Wer eine Jungfrau verführt, muss den Brautpreis zahlen; auf Zauberei, Verkehr mit Tieren und Opfer für andere Götter steht der Tod.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "Vier Rechtssätze",
+    "range": "EXO.22.16-EXO.22.20",
+    "elements": [
+     {
+      "label": "Eine nicht verlobte Jungfrau verführen",
+      "ref": "EXO.22.16-EXO.22.17",
+      "role": "Fall",
+      "child": "s2"
+     },
+     {
+      "label": "Eine Zauberin → nicht am Leben lassen",
+      "ref": "EXO.22.18",
+      "role": "Verbot"
+     },
+     {
+      "label": "Mit einem Tier schlafen → Tod",
+      "ref": "EXO.22.19",
+      "role": "Todessatz"
+     },
+     {
+      "label": "Den Göttern opfern und nicht JHWH allein → dem Bann geweiht",
+      "ref": "EXO.22.20",
+      "role": "Todessatz"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.22.16-EXO.22.20"
+       ],
+       "note": "Mose soll es den Israeliten vorlegen ([[EXO.21.1]])."
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Rechtsvorschrift",
+       "ref": "EXO.22.16-EXO.22.20"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "EXO.22.20",
+       "note": "Der Wortlaut ist umstritten; dem Bann geweiht heisst bei Menschen: getötet (Entscheide beim Vers)."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Brautpreis in beiden Fällen",
+    "range": "EXO.22.16-EXO.22.17",
+    "elements": [
+     {
+      "label": "Der Mann zahlt den Brautpreis → sie wird seine Frau",
+      "ref": "EXO.22.16",
+      "role": "Zweig 1"
+     },
+     {
+      "label": "Der Vater weigert sich → er wiegt trotzdem so viel Silber ab wie den Brautpreis",
+      "ref": "EXO.22.17",
+      "role": "Zweig 2"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.22.16-EXO.22.17",
+   "text_de": "Ein Mann, der eine nicht verlobte Jungfrau verführt, muss den Brautpreis zahlen, damit sie seine Frau wird, und so viel Silber auch dann, wenn ihr Vater sich weigert.",
+   "reason_de": "Erster Fall mit beiden Zweigen (Kriterium 1).",
+   "keywords": [
+    "eine Jungfrau verführt",
+    "den Brautpreis für sie zahlen",
+    "Wenn sich ihr Vater aber weigert"
+   ]
+  },
+  {
+   "reference": "EXO.22.18-EXO.22.20",
+   "text_de": "Eine Zauberin soll man nicht am Leben lassen; wer mit einem Tier schläft, muss sterben; wer den Göttern opfert und nicht JHWH allein, muss dem Bann geweiht werden.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): drei kurze Sätze mit der schwersten Folge.",
+   "keywords": [
+    "Eine Zauberin",
+    "mit einem Tier schläft",
+    "dem Bann geweiht werden"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.22.16-EXO.22.20",
+   "fingerprint": "7e673a2c7edb0e11"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle vier Rechtssätze vorhanden, beim ersten beide Zweige; der umstrittene Wortlaut von [[EXO.22.20]] ist vermerkt.",
+  "changes_de": [
+   "Zusammenfassung (Hochdeutsch und Züritüütsch): «er» konnte den Vater meinen → «der Mann»; «Eine Zauberin soll Israel …» war zweideutig, umgestellt; «und mit ihr schläft» ([[EXO.22.16]]) ergänzt."
+  ]
+ }
+}
