@@ -309,7 +309,7 @@ DEC_GSW = [
  ("MAT.6.1", "damit si öi gsehnd", "adapted", "πρὸς τὸ θεαθῆναι αὐτοῖς", "zum vo ine gseh wärde", None, "S Passiv isch i de Mundart umständlich; umgstellt."),
  ("MAT.6.1", "suscht", "adapted", "εἰ δὲ μή γε", "wänn aber nöd", None, "Feschti Wändig."),
  ("MAT.6.1", "Lohn", "literal", "μισθὸν", None, None, "Wie i [[MAT.6.5]]."),
- ("MAT.6.2", "Almose", "traditional", "ἐλεημοσύνην", "Barmherzigkeit", ["Spänd"], "D Gab für Armi; näbe Bätte und Faschte e Grundüebig vo de jüdische Frömmigkeit."),
+ ("MAT.6.2", "Almose", "traditional", "ἐλεημοσύνην", "Barmherzigkeit", ["Spänd"], "D Gab für Armi; näbed Bätte und Faschte e Grundüebig vo de jüdische Frömmigkeit."),
  ("MAT.6.2", "blas nöd d Posuune vor dir här", "interpretive", "μὴ σαλπίσῃς ἔμπροσθέν σου", "trumpeet nöd vor dir här", None,
   "Öb en würkliche Bruuch gmeint isch oder es Bild für Sälbschtdarstellig, isch unsicher."),
  ("MAT.6.2", "Hüüchler", "traditional", "ὑποκριταὶ", "Schauspiler", None,

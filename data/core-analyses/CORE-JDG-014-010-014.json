@@ -1,0 +1,147 @@
+{
+ "id": "CORE-JDG-014-010-014",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JDG.14.10-JDG.14.14",
+ "target": "TU-JDG-014-010-014",
+ "core_de": "Simson gibt beim Festmahl 30 Gefährten ein Rätsel auf: Wenn sie ihm in den sieben Tagen die Lösung sagen, gibt er ihnen 30 Leinengewänder und 30 Kleider zum Wechseln; wenn sie sie nicht sagen können, geben sie ihm ebenso viel. Drei Tage lang können sie die Lösung nicht sagen.",
+ "gist_de": "Simson gibt beim Festmahl 30 Gefährten ein Rätsel auf: Wenn sie ihm die Lösung sagen, gibt er ihnen 30 Leinengewänder und 30 Kleider zum Wechseln; wenn sie sie nicht sagen können, geben sie ihm ebenso viel.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Festmahl – Abmachung – Rätsel",
+    "range": "JDG.14.10-JDG.14.14",
+    "elements": [
+     {
+      "label": "Simson macht bei der Frau ein Festmahl, wie es die jungen Männer machen; dreissig Gefährten sind bei ihm",
+      "ref": "JDG.14.10-JDG.14.11",
+      "role": "Festmahl"
+     },
+     {
+      "label": "Simson will den Gefährten ein Rätsel aufgeben und nennt, was in beiden Fällen gilt; sie wollen es hören",
+      "ref": "JDG.14.12-JDG.14.13",
+      "role": "Abmachung",
+      "child": "s2"
+     },
+     {
+      "label": "«Aus dem Esser kam Essen heraus, und aus dem Starken kam Süsses heraus»; drei Tage lang können die Gefährten die Lösung nicht sagen",
+      "ref": "JDG.14.14",
+      "role": "Rätsel"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SIMSON",
+       "to": "Gefährten",
+       "ref": "JDG.14.12-JDG.14.14"
+      },
+      {
+       "who": "Gefährten",
+       "to": "FIG-SIMSON",
+       "ref": "JDG.14.13"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "JDG.14.8-JDG.14.9",
+        "JDG.14.18"
+       ],
+       "kind": "Bezug",
+       "note": "Dem Rätsel liegen der Löwe und der Honig zugrunde; die Lösung steht in 14,18."
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "JDG.14.11",
+       "note": "Wer Simson sieht und die Gefährten nimmt, sagt der Text nicht (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Lösung gesagt ↔ nicht gesagt",
+    "range": "JDG.14.12-JDG.14.13",
+    "elements": [
+     {
+      "label": "Wenn die Gefährten in den sieben Tagen des Festmahls die Lösung sagen → gibt Simson ihnen dreissig Leinengewänder und dreissig Kleider zum Wechseln",
+      "ref": "JDG.14.12",
+      "role": "Wenn sie es können"
+     },
+     {
+      "label": "Wenn die Gefährten die Lösung nicht sagen können → geben sie Simson dreissig Leinengewänder und dreissig Kleider zum Wechseln",
+      "ref": "JDG.14.13",
+      "role": "Wenn sie es nicht können"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "JDG.14.12-JDG.14.13",
+       "kind": "Bedingung"
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JDG.14.12-JDG.14.13",
+   "text_de": "Simson gibt den Gefährten ein Rätsel auf und nennt beide Fälle: Sagen sie ihm die Lösung, gibt er ihnen 30 Leinengewänder und 30 Kleider; können sie es nicht, geben sie ihm ebenso viel.",
+   "reason_de": "Bedingung mit beiden Zweigen (Kriterien 1 und 2).",
+   "keywords": [
+    "ein Rätsel aufgeben",
+    "dreissig Leinengewänder und dreissig Kleider zum Wechseln"
+   ]
+  },
+  {
+   "reference": "JDG.14.14",
+   "text_de": "Simson sagt das Rätsel vom Esser und vom Starken, und drei Tage lang können die Gefährten die Lösung nicht sagen.",
+   "reason_de": "Das Rätsel im Wortlaut (Kriterien 2 und 4).",
+   "keywords": [
+    "Aus dem Esser kam Essen heraus",
+    "aus dem Starken kam Süsses heraus"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-SIMSON",
+  "FIG-FRAU-SIMSONS-TIMNA",
+  "FIG-MANOACH"
+ ],
+ "places": [
+  "FIG-ORT-TIMNA-PHILISTER"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JDG.14.10-JDG.14.14",
+   "fingerprint": "1938f09ad5667cc4"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

@@ -160,7 +160,7 @@ GSW = {
  "MRK.1.27": "Und{1} [alli]{3} [sind erschrocke]{2}, [so dass]{4} si [underenand]{6,7} [diskutiert händ]{5}: «[Was]{9} [isch]{10} [das]{11}? [E nöi]{13} [Lehr]{12} [mit]{14} [Vollmacht]{15}! [Sogar]{16} [de unreine Geischter]{17-20} [befiehlt er]{21}, und{22} [si folged]{23} [ihm]{24}!» ~8(λέγοντας «sägend» leitet d direkt Red ii)",
  "MRK.1.28": "Und{1} [de Ruef]{3,4} [vo ihm]{5} [hät sich]{2} [grad]{6} [überall]{7} [i]{8} [de ganze]{9,10} [Gäged]{11} [vo Galiläa]{12,13} [verbreitet]{2}.",
  "MRK.1.29": "Und{1} [grad]{2} [wo si]{6} [us]{3} [de Synagoge]{4,5} [usegange sind]{6}, [sind si]{7} [mit]{14} [em Jakobus]{15} und{16} [em Johannes]{17} [is]{8,9} [Huus]{10} [vom Simon]{11} und{12} [vom Andreas]{13} [gange]{7}.",
- "MRK.1.30": "[D Schwigermueter]{1,3} [vom Simon]{4} [isch]{5} [aber]{2} [mit Fieber]{6} [im Bett gläge]{5}, und{7} [grad]{8} [verzelled si]{9} [em]{10} [vo]{11} [ire]{12}.",
+ "MRK.1.30": "[D Schwiegermueter]{1,3} [vom Simon]{4} [isch]{5} [aber]{2} [mit Fieber]{6} [im Bett gläge]{5}, und{7} [grad]{8} [verzelled si]{9} [em]{10} [vo]{11} [ire]{12}.",
  "MRK.1.31": "Und{1} [er isch zue ere gange]{2}, [hät]{5} [si a de Hand]{6,7} [gnoo]{5} [und hät]{3} [ere]{4} [ufgholfe]{3}. Und{8} [s Fieber]{11,12} [isch]{9} [vo ire]{10} [gwiche]{9}, und{13} [si hät]{14} [ene]{15} [ufgwartet]{14}.",
  "MRK.1.32": "[Am Abig]{1,3}, [wo]{4} [d Sunne]{6,7} [undergange isch]{5}, [händ si]{8} [dänn]{2} [alli]{11} [Chranke]{12-14} und{15} [Bsässne]{16,17} [zu]{9} [ihm]{10} [bracht]{8},",
  "MRK.1.33": "und{1} [di ganz]{3,4} [Stadt]{5} [isch]{2} [vor]{7} [de Tür]{8,9} [zämegloffe]{6}.",

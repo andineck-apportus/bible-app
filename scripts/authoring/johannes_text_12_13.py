@@ -373,7 +373,7 @@ ALTS = [
   {"R1": [("ἵνα … τηρήσῃ", "si söll ufbhalte", "WH, Treg, NA28")], "R2": [("τετήρηκεν", "hät si ufbhalte", "RP (ohni ἵνα)")]},
   ["Die Perfektform glättet die Schwierigkeit, dass Maria das Öl schon verwendet hat; deshalb wird sie oft als spätere Erleichterung beurteilt.",
    "Laut der automatischen Zuordnung lesen 01, 03, 032, 05, 𝔓66 und 𝔓75 τηρήσῃ; 02 hat τετήρηκεν und lässt auch ἵνα weg."],
-  ["D Perfektform macht de Satz eifacher, wil d Maria s Öl scho bruucht hät; drum gilt si oft als spöteri Erliichterig.",
+  ["D Perfektform macht de Satz eifacher, wil d Maria s Öl scho bruucht hät; drum gilt si oft als spöteri Erliechterig.",
    "Nach de automatische Zueornig läsed 01, 03, 032, 05, 𝔓66 und 𝔓75 τηρήσῃ; 02 hät τετήρηκεν und laat au ἵνα wäg."]),
  ("VAR-SBLGNTAPP-JHN-012-013-02:R2", "JHN.12.13", "und der König Israels", "der König Israels", "und de Chönig vo Israel", "de Chönig vo Israel", "gering",
   "Ohne «und»: «der König Israels» wird zur Apposition zu «der da kommt».", "Ohni «und»: «de Chönig vo Israel» erklärt, wär «dä, wo chunnt» isch.",

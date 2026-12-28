@@ -845,7 +845,7 @@ NOTES_GSW = [
   "CNTR-Transkriptione, nöd uf eigeter Prüefig vo de Handschrifte."),
  ("De Lukas faat Abschnitt oft mit ἐγένετο «es isch gsii» aa; am Aafang vo me Abschnitt isch d Formle widergää, "
   "innerhalb nöd eigens. ὅτι vor direkter Red "
-  "und λέγων/λέγοντες «sägend» näbe eme andere Verb vom Säge sind nöd eigens widergää."),
+  "und λέγων/λέγοντες «sägend» näbed eme andere Verb vom Säge sind nöd eigens widergää."),
  ("Mundart hät kei Präteritum und kei Genitiv: d Vergangeheit staat im Perfekt, de Genitiv mit «vo» oder «em/de» (z. B. "
   "«s Riich vo Gott», «de Sohn vom David»)."),
 ]

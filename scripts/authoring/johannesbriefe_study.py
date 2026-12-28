@@ -521,7 +521,7 @@ INTERPRETATIONS_2JN = [
   "«De Ältischt» ([[2JN.1.1]]; [[3JN.1.1]]) isch am eheschte en bekannte, älter Leiter mit Aaseh über mehreri Gmeinde ewäg, wo sich als Träger vo de Überliferig «vo Aafang aa» verstaat; de Titel länget, ohni Name, wil d Empfänger en känned. Wär er gsii isch, cha me nöd sicher säge.",
   "D Bezeichnig cha s Alter, es Amt oder d Rolle als Träger vo de Tradition meine; de Brief erklärt si nöd (lueg BG-2JN-BOOK-0001).",
   ["Di chirchlich Überliferig gseht i im de Apostel Johannes; defür spricht d Nöchi zum 1. Brief und zum Evangelium, dergäge, dass sich en Apostel chuum nu «de Ältischt» nänne würd (vgl. aber [[1PE.5.1]], wo sich de Petrus «Mitältischte» nännt).",
-   "Vili dänked a de «Presbyter Johannes», wo de Papias nach em Eusebius näbe em Apostel nännt; de Eusebius erwähnt au, dass me z Ephesus zwei Gräber zeigt hät, wo beidi em Johannes zuegschribe worde sind (Chilegschicht, Buech 3, Kapitel 39, Abschnitt 4–6).",
+   "Vili dänked a de «Presbyter Johannes», wo de Papias nach em Eusebius näbed em Apostel nännt; de Eusebius erwähnt au, dass me z Ephesus zwei Gräber zeigt hät, wo beidi em Johannes zuegschribe worde sind (Chilegschicht, Buech 3, Kapitel 39, Abschnitt 4–6).",
    "Anderi haltet de Ältischt für en süscht unbekannte Leiter; öb er au de 1. Brief gschribe hät, isch dänn offe."],
   ["de Älter, de Ältischt; Ältischte als Leitigsamt"]),
 ]

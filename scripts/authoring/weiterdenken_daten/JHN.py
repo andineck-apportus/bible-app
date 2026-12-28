@@ -1082,7 +1082,7 @@ RECEPTIONS = [
      },
      "gsw": {
       "period_de": "um 200 (überliferet um 325)",
-      "text_de": "Nach em Klemens vo Alexandria, wo de Eusebius zitiert, hät de Johannes gseh, dass s Üsserlich i de andere Evangelie scho dargstellt gsii isch, und hät uf Bitt vo sine Fründ und vom Geischt bewegt es «geischtlichs Evangelium» gschribe. D Bezeichnig prägt bis hüt, wie me de Johannes näbe de andere drü Evangelie lisst."
+      "text_de": "Nach em Klemens vo Alexandria, wo de Eusebius zitiert, hät de Johannes gseh, dass s Üsserlich i de andere Evangelie scho dargstellt gsii isch, und hät uf Bitt vo sine Fründ und vom Geischt bewegt es «geischtlichs Evangelium» gschribe. D Bezeichnig prägt bis hüt, wie me de Johannes näbed de andere drü Evangelie lisst."
      }
     },
     {

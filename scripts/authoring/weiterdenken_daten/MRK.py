@@ -883,7 +883,7 @@ RECEPTIONS = [
                               "https://voices.sefaria.org/sheets/435098 (Sefaria, Textauszug mit Stellenangabe); https://en.wikipedia.org/wiki/Simeon_ben_Menasya",
                               "Bestätigt: R. Schimon ben Menasja: «Der Sabbat ist euch gegeben, und ihr seid nicht dem Sabbat gegeben», zu [[EXO.31.14]]; Wikipedia vergleicht ausdrücklich mit [[MRK.2.27]].")]),
      "gsw": {"period_de": "2.–3. Jahrhundert (Midrasch)",
-             "text_de": "En ähnliche Gedanke staat i de jüdische Uslegig vo [[EXO.31.14]]: De Rabbi Simeon ben Menasja seit, de Sabbat seig «öi übergää», nöd ir em Sabbat. De Satz wird oft näbe [[MRK.2.27]] gstellt; e Abhängigkeit i di eint oder ander Richtig cha me drus nöd ableite."}},
+             "text_de": "En ähnliche Gedanke staat i de jüdische Uslegig vo [[EXO.31.14]]: De Rabbi Simeon ben Menasja seit, de Sabbat seig «öi übergää», nöd ir em Sabbat. De Satz wird oft näbed [[MRK.2.27]] gstellt; e Abhängigkeit i di eint oder ander Richtig cha me drus nöd ableite."}},
     {"id": "RCPT-MRK-0007", "subject": _tu("007-001-023"), "tradition": "jewish", "period_de": "um 200 (Mischna)",
      "text_de": "Auch die rabbinische Tradition kennt das Problem, dass ein Gelübde den Eltern Hilfe entziehen kann: Nach Rabbi Eliezer darf ein solches Gelübde mit Rücksicht auf die Ehre von Vater und Mutter gelöst werden; die Mehrheit der Gelehrten ist zurückhaltender und lässt es nur zu, wo das Gelübde die Eltern selbst betrifft. Die Mischna zeigt, dass die Frage hinter [[MRK.7.11-MRK.7.12]] auch innerjüdisch verhandelt wurde.",
      "sources_de": ["Mischna Nedarim 9,1"], "confidence": "probable",

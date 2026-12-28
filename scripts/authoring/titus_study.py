@@ -91,7 +91,7 @@ INTERPRETATIONS = [
   [("grc", "ἐπιφάνεια", "Erscheinen"), ("grc", "σωτήρ", "Retter")],
   "[[TIT.2.13]] nännt Jesus Christus «öise grosse Gott und Retter»: En einzige Artikel verbindet «Gott» und «Retter», und erwartet wird s Erschiine vo Christus, nöd s Erschiine vo Gott em Vatter.",
   "D Stell isch für d Frag, öb s Nöi Teschtamänt Jesus «Gott» nännt, wichtig und drum sit langem umstritte.",
-  ["Anderi läsed zwei Persone: «d Herrlichkeit vom grosse Gott und vo öisem Retter Jesus Christus». Im Brief meint «Gott» süscht immer de Vatter; Jesus Christus wird näbe im gnännt ([[TIT.1.4]])."],
+  ["Anderi läsed zwei Persone: «d Herrlichkeit vom grosse Gott und vo öisem Retter Jesus Christus». Im Brief meint «Gott» süscht immer de Vatter; Jesus Christus wird näbed im gnännt ([[TIT.1.4]])."],
   ["Erschiine", "Retter"]),
  ("INT-TIT-0004", "TU-TIT-002-001-010", ["FIND-TIT-0005"],
   "Die Haustafel übernimmt die damals übliche Ordnung des Hauses und begründet sie mit dem Ruf der Gemeinde: Die Glaubenden sollen keinen Anlass zu Verachtung geben. Sie ist damit an die Gesellschaft ihrer Zeit gebunden.",
