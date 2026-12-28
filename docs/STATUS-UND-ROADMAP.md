@@ -39,7 +39,7 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 **3. Mose ist ganz übersetzt (v1.25)** und steht in der App: Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: die Tiernamen in Kapitel 11, die Hautkrankheiten in 13–14, «Moloch» ([[LEV.18.21]]), ab welchem Sabbat gezählt wird ([[LEV.23.11]]), das Nachholen der Sabbate ([[LEV.26.34]]) und weitere Stellen.
-- **Wiedergaben angleichen** nach [UEBERSETZEN.md](UEBERSETZEN.md): פָּדָה «loskaufen» (vorgeschlagen; 2. und 4. Mose haben «auslösen»), הִנֵּה in der direkten Rede «sieh» / «seht» (4. Mose hat «siehe»).
+- **Wiedergaben angleichen** nach [UEBERSETZEN.md](UEBERSETZEN.md): פָּדָה «loskaufen» (vorgeschlagen; 2. und 4. Mose haben «auslösen»).
 - **Mundart:** In [[GEN.22.14]] steht «Berg» statt «Bärg»; ist das angeglichen, kann `scripts/mundart.py` die Form prüfen.
 
 **4. Mose ist übersetzt (v1.26):** Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
