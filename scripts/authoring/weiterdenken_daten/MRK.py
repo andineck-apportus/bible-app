@@ -682,7 +682,7 @@ _Q = [
     (183, _tu("014-001-011"), 1, "Warum soll man überall von dieser Frau erzählen – obwohl ihr Name nicht genannt wird?",
      "Jesus sagt: «Wo immer das Evangelium verkündigt wird …, wird auch erzählt werden, was sie getan hat» ([[MRK.14.9]]).",
      "Wieso söll me überall vo dere Frau verzelle – obwohl ire Name nöd gnännt wird?",
-     "Jesus seit: «Wo immer me i de ganze Wält s Evangelium verchündet, dört verzellt me au, was die gmacht hät» ([[MRK.14.9]])."),
+     "Jesus seit: «Wo immer me i de ganze Wält s Evangelium verchündet, deet verzellt me au, was die gmacht hät» ([[MRK.14.9]])."),
     (184, _tu("014-001-011"), 2, "Ist das Salböl verschwendet?",
      None, "Isch s Salböl verschwändet?", None),
     (185, _tu("014-001-011"), 3, "Was mag Judas bewogen haben, zu den Hohepriestern zu gehen – wo der Text keinen Grund nennt?",
@@ -794,7 +794,7 @@ _Q = [
     # 16,1–8
     (216, _tu("016-001-008"), 1, "Was heisst es: «Er geht euch voraus nach Galiläa» – dorthin, wo alles begann?",
      "Der junge Mann im Grab trägt den Frauen auf, den Jüngern und Petrus das auszurichten ([[MRK.16.7]], [[MRK.14.28]]).",
-     "Was heisst s: «Er gaat öi voruus nach Galiläa» – dört häre, wo alles aagfange hät?",
+     "Was heisst s: «Er gaat öi voruus nach Galiläa» – deet häre, wo alles aagfange hät?",
      "De jung Maa im Grab git de Fraue de Uftrag, das de Jünger und em Petrus uszrichte ([[MRK.16.7]], [[MRK.14.28]])."),
     (217, _tu("016-001-008"), 2, "Warum wird Petrus eigens genannt?",
      None, "Wieso wird de Petrus extra gnännt?", None),

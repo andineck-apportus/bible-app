@@ -157,7 +157,7 @@ NOTES = [
   ["ISA.1.1", "ISA.45.1", "JER.1.1-JER.1.3", "EZK.1.1-EZK.1.3"], ["Prophetentexte aus Mari (18. Jh. v. Chr.)"],
   [T("heb", "נָבִיא", "Prophet", "navi")],
   "Prophete i Chriseziite",
-  "Prophetie hät s im ganze Alte Orient gää; us Mari und Assyrie sind Prophetesprüch überliferet. Di grosse Prophetebüecher begleited d Krise vo Juda: De Jesaja hät im 8. Jh. v. Chr. z Jerusalem gwürkt, i de Ziit vo de assyrische Bedrohig; de Jeremia hät de Undergang vo Juda 587/586 v. Chr. erläbt; de Ezechiel hät under de Verschleppte z Babylonie gwürkt. Vili Forscher gsend i Jesaja 40–55 e spöteri Fortschriibig us de Exilsziit, wil dört de Perserchönig Kyros gnännt wird ([[ISA.45.1]]). S Buech Daniel spilt im Exil.",
+  "Prophetie hät s im ganze Alte Orient gää; us Mari und Assyrie sind Prophetesprüch überliferet. Di grosse Prophetebüecher begleited d Krise vo Juda: De Jesaja hät im 8. Jh. v. Chr. z Jerusalem gwürkt, i de Ziit vo de assyrische Bedrohig; de Jeremia hät de Undergang vo Juda 587/586 v. Chr. erläbt; de Ezechiel hät under de Verschleppte z Babylonie gwürkt. Vili Forscher gsend i Jesaja 40–55 e spöteri Fortschriibig us de Exilsziit, wil deet de Perserchönig Kyros gnännt wird ([[ISA.45.1]]). S Buech Daniel spilt im Exil.",
   "D Ufteilig vom Jesaja i mehreri Teil isch verbreitet, wird aber vo traditionelle Usleger abglehnt. De Daniel wird vo de historisch-kritische Forschig meischtens i d Ziit vo de Verfolgig under em Antiochus IV. (167–164 v. Chr.) datiert, traditionell is 6. Jh. v. Chr. Im Judetum ghöred de Daniel und d Chlaglieder nöd zu de Prophete, sondern zu de Schrifte.",
   ["Prophet"]),
  ("BG-GROUP-05-0001", "book_group", "GROUP-05", "CTX-HIST-ISRAEL-IRON-PERSIAN", "probable",

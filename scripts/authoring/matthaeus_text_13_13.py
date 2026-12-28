@@ -153,12 +153,12 @@ GSW = {
  "MAT.13.50": "und{1} [si rüered]{2} [si]{3} [i]{4} [de]{5} [Füürofe]{6-8}; [dört]{9} [wird]{10} [s Hüüle]{11,12} und{13} [s Zändchnirsche]{14-17} [sii]{10}.",
  "MAT.13.51": "«[Händ ir]{1} [das]{2} [alles]{3} [verstande]{1}?» [Si säged]{4} [zu ihm]{5}: «[Ja]{6}.»",
  "MAT.13.52": "[Er]{1} [aber]{2} [hät]{3} [zu ine]{4} [gseit]{3}: «[Drum]{5,6} [isch]{15} [jede]{7} [Schriftglehrte]{8}, wo [fürs]{10} [Himmelriich]{11-13} [en Jünger worde isch]{9}, [wien]{14} [en Huusherr]{16,17}, [wo]{18} [us]{20} [sim]{23} [Vorrat]{21,22} [Nöis]{24} und{25} [Alts]{26} [füürenimmt]{19}.»",
- "MAT.13.53": "Und{1} [es isch passiert]{2}: [Wo]{3} [Jesus]{5,6} [mit]{4} [dene]{9} [Gliichnis]{7,8} [fertig gsii isch]{4}, [isch er]{10} [vo dört]{11} [wiiterzoge]{10}.",
+ "MAT.13.53": "Und{1} [es isch passiert]{2}: [Wo]{3} [Jesus]{5,6} [mit]{4} [dene]{9} [Gliichnis]{7,8} [fertig gsii isch]{4}, [isch er]{10} [vo deet]{11} [wiiterzoge]{10}.",
  "MAT.13.54": "Und{1} [er isch]{2} [i]{3} [sini]{6} [Heimet]{4,5} [choo]{2} und [hät]{7} [d Lüüt]{8} [i]{9} [irere]{12} [Synagoge]{10,11} [glehrt]{7}, [so dass]{13} [si]{15} [gstuunt]{14} und{16} [gseit händ]{17}: «[Vo wo]{18} [hät dä]{19} [die]{22} [Wiisheit]{20,21} und{23} [d Chrafttate]{24,25}?",
  "MAT.13.55": "[Isch]{3} [dä]{2} [nöd]{1} [de]{4} [Sohn]{7} [vom Zimmermaa]{5,6}? [Heisst]{12} [nöd]{8} [sini]{11} [Mueter]{9,10} [Maria]{13}, und{14} [sini]{17} [Brüeder]{15,16} [Jakobus]{18} und{19} [Josef]{20} und{21} [Simon]{22} und{23} [Judas]{24}?",
  "MAT.13.56": "Und{1} [sind]{9} [nöd]{5} [sini]{4} [Schwöschtere]{2,3} [alli]{6} [da bi]{7} [öis]{8}? [Vo wo]{10} [hät dä]{12} [dänn]{11} [das]{13} [alles]{14}?»",
  "MAT.13.57": "Und{1} [si händ]{2} [a]{3} [ihm]{4} [Aastoss gnoo]{2}. [Jesus]{5,7} [aber]{6} [hät]{8} [zu ine]{9} [gseit]{8}: «[En Prophet]{12} [gilt]{11} [nöd]{10} [nüüt]{13}, [usser]{14,15} [i]{16} [de]{17} [Heimet]{18} und{19} [i]{20} [sim]{23} [Huus]{21,22}.»",
- "MAT.13.58": "Und{1} [wäge]{7} [irem]{10} [Unglaube]{8,9} [hät er]{3} [dört]{4} [nöd]{2} [vil]{6} [Chrafttate]{5} [gmacht]{3}.",
+ "MAT.13.58": "Und{1} [wäge]{7} [irem]{10} [Unglaube]{8,9} [hät er]{3} [deet]{4} [nöd]{2} [vil]{6} [Chrafttate]{5} [gmacht]{3}.",
 }
 
 # (Stelle, Zieltext, Art, griechisch, wörtlicher, weitere Möglichkeiten, Begründung)

@@ -317,7 +317,7 @@ NOTES = [
      "sources": ["Annalen Tiglat-Pilesers III. (zu Menahem und Hoschea)"],
      "terms": [],
      "gsw": {"topic": "De Hosea: di letschte Jahrzehnt vom Nordriich",
-             "text": "De Hosea hät im Nordriich Israel gwürkt und isch wohl au vo dört choo, anders als de Amos, wo "
+             "text": "De Hosea hät im Nordriich Israel gwürkt und isch wohl au vo deet choo, anders als de Amos, wo "
                      "us Juda choo isch. D Überschrift nännt de Chönig Jerobeam II. vo Israel und di judäische Chönig Usija "
                      "bis Hiskija ([[HOS.1.1]]); meischtens wird sis Würke um 750–725 v. Chr. aagsetzt. Uf d "
                      "Blüeteziit under em Jerobeam sind Chönigsmord churz hinderenand gfolgt "
@@ -393,7 +393,7 @@ NOTES = [
      "gsw": {"topic": "De Amos: en Judäer prediget im riiche Nordriich",
              "text": "De Amos isch vo Tekoa z Juda choo und isch Schafzüchter gsii, hebräisch «noked» ([[AMO.1.1]]; "
                      "vgl. [[AMO.7.14]]). Er isch im Nordriich Israel ufträte, under anderem am Chönigsheiligtum vo "
-                     "Bet-El, und isch vo dört usgwise worde ([[AMO.7.10-AMO.7.17]]). D Überschrift datiert en "
+                     "Bet-El, und isch vo deet usgwise worde ([[AMO.7.10-AMO.7.17]]). D Überschrift datiert en "
                      "under em Jerobeam II. «zwei Jahr vor em Erdbebe», meischtens um 760–750 v. Chr.; Archäologe "
                      "bringed Zerstörigsspure a mehreri Ort, öppe z Hazor, mit eme starche Bebe um d Mitti vom 8. "
                      "Jahrhundert in Verbindig, und no [[ZEC.14.5]] erinneret draa. Es isch e Ziit vo Wohlstand und "

@@ -211,20 +211,20 @@ GSW = {
  "JHN.1.50": "[Jesus]{2} [hät gantwortet]{1} und{3} [zu ihm]{5} [gseit]{4}: «[Glaubsch]{15}, [wil]{6} [ich]{7} [dir]{8} [gseit han]{7}, [dass]{9} [ich]{10} [dich]{11} [under]{12} [em]{13} [Fiigebaum]{14} [gseh han]{10}? [Du wirsch]{18} [Grössers]{16} [gseh]{18} [als das]{17}.»",
  "JHN.1.51": "Und{1} [er seit]{2} [zu ihm]{3}: «[Amen]{4}, [amen]{5}, [ich säge]{6} [öi]{7}: [Ir wärded]{8} [de Himmel]{9,10} [offe]{11} [gseh]{8} und{12} [d Ängel]{13,14} [vo Gott]{15,16} [ufestiige]{17} und{18} [abestiige]{19} [uf]{20} [de Mänschesohn]{21-24}.»",
  # ------------------------------------------------------------ Kapitel 2
- "JHN.2.1": "Und{1} [am]{2} [dritte]{4,5} [Tag]{3} [isch]{7} [z]{8} [Kana]{9} [in Galiläa]{10,11} [e Hochziit]{6} [gsii]{7}, und{12} [d Mueter]{14,15} [vo Jesus]{16,17} [isch]{13} [dört]{18} [gsii]{13}.",
+ "JHN.2.1": "Und{1} [am]{2} [dritte]{4,5} [Tag]{3} [isch]{7} [z]{8} [Kana]{9} [in Galiläa]{10,11} [e Hochziit]{6} [gsii]{7}, und{12} [d Mueter]{14,15} [vo Jesus]{16,17} [isch]{13} [deet]{18} [gsii]{13}.",
  "JHN.2.2": "[Au]{3} [Jesus]{4,5} und{6} [sini]{9} [Jünger]{7,8} [sind]{1} [a d]{10,11} [Hochziit]{12} [iiglade worde]{1}. ~2(δέ «aber» verbindet nu locker mit em Vorige; nöd eigens widergää)",
  "JHN.2.3": "Und{1} [wo]{2} [de Wii]{3} [usgange isch]{2}, [seit]{4} [d Mueter]{5,6} [vo Jesus]{7,8} [zu]{9} [ihm]{10}: «[Si händ]{13} [kei]{12} [Wii]{11} meh.»",
  "JHN.2.4": "Und{1} [Jesus]{4,5} [seit]{2} [zu ire]{3}: «[Was]{6} [han ich]{7} [mit]{8} [dir]{9} [z tue]{6}, [Frau]{10}? [Mini]{15} [Stund]{13,14} [isch]{12} [no nöd]{11} [choo]{12}.»",
  "JHN.2.5": "[Sini]{4} [Mueter]{2,3} [seit]{1} [zu de]{5} [Diener]{6}: «[Was]{7,8} [er]{10} [öi]{11} [au]{9} [seit]{10}, [das mached]{12}!»",
- "JHN.2.6": "[Dört]{3} [sind]{1} [aber]{2} [sächs]{6} [steinerni]{4} [Wasserchrüeg]{5} [für]{7} [d]{8} [Reinigig]{9} [vo de Jude]{10,11} [gstande]{12}; [i jede]{14} [sind]{13} [zwei]{16} [oder]{17} [drü]{18} [Metrete]{15} [ine gange]{13}.",
+ "JHN.2.6": "[Deet]{3} [sind]{1} [aber]{2} [sächs]{6} [steinerni]{4} [Wasserchrüeg]{5} [für]{7} [d]{8} [Reinigig]{9} [vo de Jude]{10,11} [gstande]{12}; [i jede]{14} [sind]{13} [zwei]{16} [oder]{17} [drü]{18} [Metrete]{15} [ine gange]{13}.",
  "JHN.2.7": "[Jesus]{3,4} [seit]{1} [zu ine]{2}: «[Fülled]{5} [d Chrüeg]{6,7} [mit Wasser]{8}!» Und{9} [si händ]{10} [si]{11} [bis]{12} [obe ane]{13} [gfüllt]{10}.",
  "JHN.2.8": "Und{1} [er seit]{2} [zu ine]{3}: «[Schöpfed]{4} [jetzt]{5} und{6} [bringed]{7} s [em Spiismeischter]{8,9}!» [Und si]{10,11} [händ s bracht]{12}.",
  "JHN.2.9": "[Wo]{1} [de Spiismeischter]{4,5} [aber]{2} [s Wasser]{6,7} [probiert hät]{3}, wo [zu Wii]{8} [worde isch]{9} – und{10} [er hät]{12} [nöd]{11} [gwüsst]{12}, [vo wo]{13} de Wii [chunnt]{14}, [aber]{16} [d Diener]{15,17}, [wo]{19} [s Wasser]{21,22} [gschöpft händ]{20}, [händ s gwüsst]{18} –, [rüeft]{23} [de Spiismeischter]{26,27} [de Brüütigam]{24,25}",
  "JHN.2.10": "und{1} [seit]{2} [zu ihm]{3}: «[Jede]{4,5} [tischt]{10} [zerscht]{6} [de guet]{7,8} [Wii]{9} [uuf]{10}, und{11} [wänn]{12} [d Lüüt gnueg trunke händ]{13}, [de schlächter]{14,15}. [Du]{16} [häsch]{17} [de guet]{18,19} [Wii]{20} [bis]{21} [jetzt]{22} [ufbhalte]{17}.»",
  "JHN.2.11": "[Das]{1} [hät]{2} [Jesus]{6,7} [z]{8} [Kana]{9} [in Galiläa]{10,11} [als Aafang]{3} [vo de Zeiche]{4,5} [gmacht]{2} und{12} [hät]{13} [sini]{16} [Herrlichkeit]{14,15} [offebaret]{13}, und{17} [sini]{23} [Jünger]{21,22} [händ]{18} [a]{19} [ihn]{20} [glaubt]{18}.",
- "JHN.2.12": "[Nachane]{1,2} [isch]{3} [er]{6} [mit]{7} [sinere]{10} [Mueter]{8,9}, [de Brüeder]{12,13} und{14} [sine]{17} [Jünger]{15,16} [uf]{4} [Kafarnaum]{5} [abegange]{3}, und{18} [si sind]{20} [dört]{19} [nöd]{21} [vil]{22} [Täg]{23} [bliibe]{20}. ~11(καί «und» zwüsche de Ufzellte; mit em Komma widergää)",
+ "JHN.2.12": "[Nachane]{1,2} [isch]{3} [er]{6} [mit]{7} [sinere]{10} [Mueter]{8,9}, [de Brüeder]{12,13} und{14} [sine]{17} [Jünger]{15,16} [uf]{4} [Kafarnaum]{5} [abegange]{3}, und{18} [si sind]{20} [deet]{19} [nöd]{21} [vil]{22} [Täg]{23} [bliibe]{20}. ~11(καί «und» zwüsche de Ufzellte; mit em Komma widergää)",
  "JHN.2.13": "Und{1} [s Passa]{4,5} [vo de Jude]{6,7} [isch]{3} [nöch]{2} [gsii]{3}, und{8} [Jesus]{12,13} [isch]{9} [uf]{10} [Jerusalem]{11} [ufegange]{9}.",
- "JHN.2.14": "Und{1} [im]{3,4} [Tempel]{5} [hät er]{2} [d Lüüt]{6} [aatroffe]{2}, [wo]{6} [Rinder]{8} und{9} [Schaf]{10} und{11} [Tuube]{12} [verchauft händ]{7}, und{13} [d]{14} [Gäldwächsler]{15}, [wo dört gsässe sind]{16}.",
+ "JHN.2.14": "Und{1} [im]{3,4} [Tempel]{5} [hät er]{2} [d Lüüt]{6} [aatroffe]{2}, [wo]{6} [Rinder]{8} und{9} [Schaf]{10} und{11} [Tuube]{12} [verchauft händ]{7}, und{13} [d]{14} [Gäldwächsler]{15}, [wo deet gsässe sind]{16}.",
  "JHN.2.15": "Und{1} [er hät]{2} [us]{4} [Strick]{5} [e Geissle]{3} [gmacht]{2} und [hät]{7} [alli]{6} [us]{8} [em]{9} [Tempel]{10} [usegjagt]{7}, [mitsamt]{12} [de]{11} [Schaf]{13} [und]{14} [de]{15} [Rinder]{16}; und{17} [de Gäldwächsler]{18,19} [hät er]{20} [s Münz]{21,22} [usgschüttet]{20} und{23} [d Tisch]{24,25} [umgheit]{26},",
  "JHN.2.16": "und{1} [zu dene, wo]{2} [Tuube]{3,4} [verchauft händ]{5}, [hät er gseit]{6}: «[Tüend]{7} [das]{8} [da]{9} [wäg]{7}! [Mached]{11} [s Huus]{12,13} [vo mim]{16} [Vatter]{14,15} [nöd]{10} [zumene Chaufhuus]{17,18}!»",
  "JHN.2.17": "[Sini]{4} [Jünger]{2,3} [händ dra dänkt]{1}, [dass]{5} [gschribe]{6} [staat]{7}: «[De Iifer]{8,9} [für]{10} [dis]{12} [Huus]{11} [wird]{13} [mich]{14} [uffrässe]{13}.»",
@@ -258,8 +258,8 @@ GSW = {
  "JHN.3.19": "[Und]{2} [das]{1} [isch]{3} [s Gricht]{4,5}: [S Liecht]{7,8} [isch]{9} [i]{10} [d Wält]{11,12} [choo]{9}, und{13} [d Mänsche]{15,16} [händ]{14} [d Fiischteri]{18,19} [meh]{17} [gliebt]{14} [als]{20} [s Liecht]{21,22}; [dänn]{24} [iri]{25} [Wärch]{27,28} [sind]{23} [bös]{26} [gsii]{23}. ~6(ὅτι leitet de Inhalt ii; mit em Doppelpunkt widergää)",
  "JHN.3.20": "[Dänn]{2} [jede]{1}, [wo]{3} [Schlächts]{4} [tuet]{5}, [hasst]{6} [s Liecht]{7,8} und{9} [chunnt]{11} [nöd]{10} [zum]{12,13} [Liecht]{14}, [damit]{15} [sini]{20} [Wärch]{18,19} [nöd]{16} [ufdeckt wärded]{17}.",
  "JHN.3.21": "[Wär]{1} [aber]{2} [d Wahrheit]{4,5} [tuet]{3}, [chunnt]{6} [zum]{7,8} [Liecht]{9}, [damit]{10} [sichtbar wird]{11}, [dass]{15} [sini]{12} [Wärch]{13,14} [in]{16} [Gott]{17} [taa]{19} [sind]{18}.»",
- "JHN.3.22": "[Nachane]{1,2} [sind]{3} [Jesus]{4,5} und{6} [sini]{9} [Jünger]{7,8} [is]{10,11} [Land]{13} [Judäa]{12} [choo]{3}, und{14} [er hät sich]{16} [dört]{15} [mit]{17} [ine]{18} [ufghalte]{16} und{19} [hät tauft]{20}.",
- "JHN.3.23": "[Au]{3} [de Johannes]{4,5} [hät]{1} [aber]{2} [z]{7} [Änon]{8} [nöch]{9} [bi Salim]{10,11} [tauft]{6}, [wil]{12} [s]{15} [dört]{16} [vil]{14} [Wasser]{13} [ghaa hät]{15}; und{17} [d Lüüt sind choo]{18} und{19} [händ sich la taufe]{20}.",
+ "JHN.3.22": "[Nachane]{1,2} [sind]{3} [Jesus]{4,5} und{6} [sini]{9} [Jünger]{7,8} [is]{10,11} [Land]{13} [Judäa]{12} [choo]{3}, und{14} [er hät sich]{16} [deet]{15} [mit]{17} [ine]{18} [ufghalte]{16} und{19} [hät tauft]{20}.",
+ "JHN.3.23": "[Au]{3} [de Johannes]{4,5} [hät]{1} [aber]{2} [z]{7} [Änon]{8} [nöch]{9} [bi Salim]{10,11} [tauft]{6}, [wil]{12} [s]{15} [deet]{16} [vil]{14} [Wasser]{13} [ghaa hät]{15}; und{17} [d Lüüt sind choo]{18} und{19} [händ sich la taufe]{20}.",
  "JHN.3.24": "[De Johannes]{8,9} [isch]{3} [nämli]{2} [no nöd]{1} [is]{5,6} [Gfängnis]{7} [gworfe worde]{4}.",
  "JHN.3.25": "[Da]{2} [isch es]{1} [zumene Striit]{3} [choo]{1} [zwüsche]{4} [de Jünger]{5,6} [vom Johannes]{7} [und]{8} [eme Jud]{9} [über]{10} [d Reinigig]{11}.",
  "JHN.3.26": "Und{1} [si sind]{2} [zum]{3,4} [Johannes]{5} [choo]{2} und{6} [händ]{7} [zu ihm]{8} [gseit]{7}: «[Rabbi]{9}, [lueg]{20}: [Dä, wo]{10} [ännet]{14} [em Jordan]{15,16} [bi]{12} [dir]{13} [gsii isch]{11} und [wo]{17} [du]{18} [für ihn]{17} [Züügnis gää häsch]{19}, [dä]{21} [tauft]{22}, und{23} [alli]{24} [chömed]{25} [zu]{26} [ihm]{27}!»",
@@ -463,7 +463,7 @@ DEC_DE = [
 
 DEC_GSW = [
  ("JHN.1.1", "s Wort", "literal", "λόγος", None, ["de Logos", "d Red"],
-  "Grundentscheid fürs ganz Evangelium: λόγος heisst «Wort, Red», i de griechische Philosophie au «Vernunft». De Prolog nimmt [[GEN.1.1]] uf («Im Aafang») und s Wort, wo Gott dur s alles erschafft ([[PSA.33.6]]). Als Titel staat s Wort nur im Prolog; susch heisst λόγος s gredt Wort und isch au «Wort» widergää. Bis [[JHN.1.5]] «es», ab [[JHN.1.10]] «er, en», wil de Text dört vo ere Person redt."),
+  "Grundentscheid fürs ganz Evangelium: λόγος heisst «Wort, Red», i de griechische Philosophie au «Vernunft». De Prolog nimmt [[GEN.1.1]] uf («Im Aafang») und s Wort, wo Gott dur s alles erschafft ([[PSA.33.6]]). Als Titel staat s Wort nur im Prolog; susch heisst λόγος s gredt Wort und isch au «Wort» widergää. Bis [[JHN.1.5]] «es», ab [[JHN.1.10]] «er, en», wil de Text deet vo ere Person redt."),
  ("JHN.1.1", "s Wort isch Gott gsii", "interpretive", "θεὸς ἦν ὁ λόγος", "Gott isch s Wort gsii", ["s Wort isch göttlich gsii", "en Gott isch s Wort gsii"],
   "θεός staat voraa und ohni Artikel, ὁ λόγος mit Artikel isch s Subjekt. S Wort isch nöd eifach dä Gott, bi däm es isch, aber es wird ihm zuegsproche, was Gott isch. «Göttlich» schwächt nach verbreitetem Urteil ab; «en Gott» händ nur einzelni Übersetzige. Redaktionelle Entscheid."),
  ("JHN.1.3", "rein gar nüüt", "adapted", "οὐδὲ ἕν", "nöd emal eis", ["nüüt", "kei einzigs Ding"],
@@ -627,7 +627,7 @@ ALTS = [
   {"R1": [("ὑμῖν", "öi", "WH, Treg, NA28")], "R2": [("ὑμῖν ἀπʼ ἄρτι", "öi: Vo jetzt aa", "RP")]},
   ["Die Wendung steht in [[MAT.26.64]] und kann von dort übernommen sein.",
    "Laut der automatischen Zuordnung lesen 01, 03, 032, 𝔓66, 𝔓75 und 𝔓134 ohne Zusatz, 02 mit ihm."],
-  ["D Wändig staat i [[MAT.26.64]] und cha vo dört übernoo sii.",
+  ["D Wändig staat i [[MAT.26.64]] und cha vo deet übernoo sii.",
    "Nach de automatische Zueornig läsed 01, 03, 032, 𝔓66, 𝔓75 und 𝔓134 ohni Zuesatz, 02 mit."]),
  ("VAR-SBLGNTAPP-JHN-003-013-01:R2", "JHN.3.13", "dem Menschensohn.", "dem Menschensohn, der im Himmel ist.", "de Mänschesohn.", "de Mänschesohn, wo im Himmel isch.", "mittel",
   "Der Zusatz sagt, dass der Menschensohn zugleich im Himmel ist.", "De Zuesatz seit, dass de Mänschesohn gliichziitig im Himmel isch.",
@@ -802,7 +802,7 @@ NOTES_GSW = [
   "«wo» als Relativwort; kei Genitiv («s Lamm vo Gott»); «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
   "Urtext bruucht (göttlichs Passiv)."),
  ("Redegränze: S Griechisch hät kei Aafüerigszeiche. D Übersetzig laat d Red vo Jesus bis [[JHN.3.21]] und die vom Täufer bis "
-  "[[JHN.3.36]] laufe; öb dört de Evangelischt erklärt, isch offe."),
+  "[[JHN.3.36]] laufe; öb deet de Evangelischt erklärt, isch offe."),
 ]
 
 

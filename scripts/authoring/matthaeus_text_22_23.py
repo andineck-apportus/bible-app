@@ -135,9 +135,9 @@ GSW = {
  "MAT.22.8": "[Dänn]{1} [seit er]{2} [zu sine]{3,5} [Chnächt]{4}: ‹[S Hochziitfäscht]{6,8} [isch]{10} [scho]{7} [parat]{9}, [aber]{12} [di]{11} [Iigladne]{13} [sind]{15} s [nöd]{14} [wärt]{16} [gsii]{15}.",
  "MAT.22.9": "[Gönd]{1} [drum]{2} [a]{3} [d]{4} [Usgäng]{5} [vo de Strasse]{6,7}, und{8} [laded]{12} [alli, wo]{9} [ir finded]{11}, [as]{13,14} [Hochziitfäscht]{15} [ii]{12}!› ~10(ἐάν verallgemeineret «alli, wo»; nöd eigens widergää)",
  "MAT.22.10": "Und{1} [die]{5} [Chnächt]{3,4} [sind]{2} [uf]{6} [d]{7} [Strasse]{8} [use]{2} und [händ]{9} [alli]{10} [zämegholt]{9}, [wo]{11} [si gfunde händ]{12}, [Bösi]{13} [und]{14,15} [Gueti]{16}; und{17} [s Hochziitfäscht]{19,20} [isch voll]{18} [Gäscht]{21} [worde]{18}.",
- "MAT.22.11": "[Wo]{1} [aber]{2} [de Chönig]{3,4} [ine choo isch]{1}, [go]{5} [d Gäscht]{6,7} [aaluege]{5}, [hät er]{8} [dört]{9} [en Mänsch]{10} [gseh]{8}, [wo]{12} [kei]{11} [Hochziitgwand]{13,14} [aaghaa hät]{12}.",
+ "MAT.22.11": "[Wo]{1} [aber]{2} [de Chönig]{3,4} [ine choo isch]{1}, [go]{5} [d Gäscht]{6,7} [aaluege]{5}, [hät er]{8} [deet]{9} [en Mänsch]{10} [gseh]{8}, [wo]{12} [kei]{11} [Hochziitgwand]{13,14} [aaghaa hät]{12}.",
  "MAT.22.12": "Und{1} [er seit]{2} [zu ihm]{3}: ‹[Fründ]{4}, [wie]{5} [bisch du]{6} [da]{7} [ine choo]{6}, [ohni]{8,9} [es Hochziitgwand]{10,11}?› [Und]{13} [er]{12} [isch stumm blibe]{14}.",
- "MAT.22.13": "[Dänn]{1} [hät]{4} [de Chönig]{2,3} [zu de]{5} [Diener]{6} [gseit]{4}: ‹[Binded]{7} [ihm]{8} [d Füess]{9} und{10} [d Händ]{11} und [rüered]{12} [en]{13} [use]{12} [i]{14} [d]{15} [Fiischteri]{16} [dusse]{17,18}! [Dört]{19} [git s]{20} [Hüüle]{21,22} und{23} [Zändchnirsche]{24-27}.›",
+ "MAT.22.13": "[Dänn]{1} [hät]{4} [de Chönig]{2,3} [zu de]{5} [Diener]{6} [gseit]{4}: ‹[Binded]{7} [ihm]{8} [d Füess]{9} und{10} [d Händ]{11} und [rüered]{12} [en]{13} [use]{12} [i]{14} [d]{15} [Fiischteri]{16} [dusse]{17,18}! [Deet]{19} [git s]{20} [Hüüle]{21,22} und{23} [Zändchnirsche]{24-27}.›",
  "MAT.22.14": "[Vili]{1} [sind]{3} [nämli]{2} [iiglade]{4}, [aber]{6} [wenig]{5} [userwählt]{7}.»",
  "MAT.22.15": "[Dänn]{1} [sind]{2} [d Pharisäer]{3,4} [gange]{2} und [händ sich berate]{5,6}, [wie]{7} [si]{9} [en]{8} [mit]{10} [ere Ussag]{11} [i d Falle locke chönnted]{9}.",
  "MAT.22.16": "Und{1} [si schicked]{2} [iri]{6} [Jünger]{4,5} [mit]{7} [de Herodianer]{8,9} [zu ihm]{3}, [und die säged]{10}: «[Lehrer]{11}, [mir wüssed]{12}, [dass]{13} [du]{15} [ehrlich]{14} [bisch]{15} und{16} [de Wäg]{17,18} [vo Gott]{19,20} [nach de]{21} [Wahrheit]{22} [lehrsch]{23}, und{24} [du]{27} [chümmersch di]{26} [um]{28} [niemer]{25,29}; [dänn]{31} [du luegsch]{32} [nöd]{30} [uf]{33} [s Aaseh]{34} [vo de Mänsche]{35}.",
@@ -525,7 +525,7 @@ V14_ORIGIN_DE = ("Der Weheruf entspricht wörtlich weitgehend [[MRK.12.40]] und 
                  "übernommen worden sein, was auch erklären würde, dass er an zwei verschiedenen Stellen (vor oder nach "
                  "[[MAT.23.13]]) eingefügt ist. Ebenso denkbar ist, dass er beim Abschreiben wegen der gleich beginnenden "
                  "Weherufe ausgefallen ist.")
-V14_ORIGIN_GSW = ("De Weheruef entspricht wiitgehend [[MRK.12.40]] und [[LUK.20.47]] und cha vo dört übernoo sii; das würd "
+V14_ORIGIN_GSW = ("De Weheruef entspricht wiitgehend [[MRK.12.40]] und [[LUK.20.47]] und cha vo deet übernoo sii; das würd "
                   "au erkläre, wieso er a zwei verschidne Stelle staat. Oder er isch bim Abschriibe usgfalle, wil d "
                   "Weherüef gliich aafanged.")
 V14_COLL_DE = ("Die automatische Zuordnung hat nur den Wortlaut am Ende von [[MAT.23.12]] bzw. [[MAT.23.13]] verglichen und "

@@ -420,7 +420,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0101", "subject": "TU-JHN-008-048-059", "order": 1,
      "question_de": "«Bevor Abraham wurde, bin ich» – warum heben sie gerade bei diesem Satz Steine auf?",
      "note_de": "Vorher hatten sie gefragt: «Bist du etwa grösser als unser Vater Abraham?» ([[JHN.8.53]], [[JHN.8.58-JHN.8.59]])",
-     "gsw": {"question_de": "«Bevor de Abraham worde isch, bi ich» – wieso läsed si grad bi däm Satz Stei uuf?", "note_de": "Vorher händ si gfröget: «Bisch du öppe grösser als öise Vatter Abraham, wo gstorbe isch?» ([[JHN.8.53]], [[JHN.8.58-JHN.8.59]])"}},
+     "gsw": {"question_de": "«Bevor de Abraham worde isch, bin ich» – wieso läsed si grad bi däm Satz Stei uuf?", "note_de": "Vorher händ si gfröget: «Bisch du öppe grösser als öise Vatter Abraham, wo gstorbe isch?» ([[JHN.8.53]], [[JHN.8.58-JHN.8.59]])"}},
     {"id": "REFL-JHN-0102", "subject": "TU-JHN-008-048-059", "order": 2,
      "question_de": "Jesus verbirgt sich und geht hinaus: Warum weicht er hier aus?",
      "gsw": {"question_de": "Jesus versteckt sich und gaat use: Wieso wiicht er da uus?"}},
@@ -1109,7 +1109,7 @@ RECEPTIONS = [
      },
      "gsw": {
       "period_de": "um 400",
-      "text_de": "De Augustinus verzellt i sine Bekenntnis, er heb i Büecher vo de Platoniker sinngmäss gläse: «Im Aafang isch s Wort gsii, und s Wort isch bi Gott gsii»; dass aber «s Wort Fleisch worde isch und under öis gwohnt hät», heb er dört nöd gfunde. Für ihn liit s Unterscheidend im Satz [[JHN.1.14]]."
+      "text_de": "De Augustinus verzellt i sine Bekenntnis, er heb i Büecher vo de Platoniker sinngmäss gläse: «Im Aafang isch s Wort gsii, und s Wort isch bi Gott gsii»; dass aber «s Wort Fleisch worde isch und under öis gwohnt hät», heb er deet nöd gfunde. Für ihn liit s Unterscheidend im Satz [[JHN.1.14]]."
      }
     },
     {

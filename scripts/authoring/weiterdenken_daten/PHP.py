@@ -211,7 +211,7 @@ RECEPTIONS = [
      "sources_de": ["Polykarp, Brief an die Philipper 3,2"],
      "confidence": "high",
      "gsw": {"period_de": "erschti Hälfti 2. Jahrhundert",
-             "text_de": "De Polykarp, Bischof vo Smyrna, schriibt sälber en Brief a d Gmeind z Philippi. Drin erinneret er dra, dass de Paulus bi ine gsii isch und ine Brief gschribe hät, wo si sich söled drii vertüüfe – en früene Hiiwiis, dass me de Philipperbrief dört gläse hät."}},
+             "text_de": "De Polykarp, Bischof vo Smyrna, schriibt sälber en Brief a d Gmeind z Philippi. Drin erinneret er dra, dass de Paulus bi ine gsii isch und ine Brief gschribe hät, wo si sich söled drii vertüüfe – en früene Hiiwiis, dass me de Philipperbrief deet gläse hät."}},
     {"id": "RCPT-PHP-0002", "subject": "TU-PHP-002-001-011", "tradition": "modern_scholarship", "period_de": "seit 1927/1928",
      "text_de": "Ernst Lohmeyer gliederte [[PHP.2.6-PHP.2.11]] als Lied in sechs Strophen zu je drei Zeilen; seine Untersuchung gilt als grundlegend. Seither wird der Abschnitt oft «Christushymnus» genannt; ob Paulus ihn selbst verfasst oder übernommen hat und wie er zu gliedern ist, wird bis heute diskutiert.",
      "sources_de": ["Ernst Lohmeyer, Kyrios Jesus. Eine Untersuchung zu Phil. 2,5–11 (1927/1928)"],

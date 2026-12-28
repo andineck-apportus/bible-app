@@ -376,7 +376,7 @@ ALTS = [
   ["«Das Wort Gottes» kann als naheliegende Verdeutlichung zum knappen «das Wort» ergänzt worden sein; umgekehrt kann der Zusatz beim Abschreiben ausgefallen sein.",
    "Laut der automatischen Zuordnung haben Sinaiticus, Alexandrinus und Vaticanus (4./5. Jh.) den Zusatz, 𝔓46 (um 200) nicht; dessen Wortlaut ist an dieser Stelle teilweise beschädigt bzw. ergänzt."],
   ["«S Wort vo Gott» cha als nöchligendi Verdüütlichig zum churze «s Wort» ergänzt worde sii; umgekehrt cha de Zuesatz bim Abschriibe usgfalle sii.",
-   "Nach de automatische Zueornig händ de Sinaiticus, de Alexandrinus und de Vaticanus (4./5. Jh.) de Zuesatz, 𝔓46 (um 200) nöd; dört isch de Wortluut a dere Stell zum Teil beschädiget oder ergänzt."]),
+   "Nach de automatische Zueornig händ de Sinaiticus, de Alexandrinus und de Vaticanus (4./5. Jh.) de Zuesatz, 𝔓46 (um 200) nöd; deet isch de Wortluut a dere Stell zum Teil beschädiget oder ergänzt."]),
  ("VAR-SBLGNTAPP-PHP-002-005-01:R2", "PHP.2.5", "Habt diese Gesinnung unter euch", "Denn diese Gesinnung soll unter euch sein", "Händ die Gsinnig under öi", "Dänn die Gsinnig söll under öi sii", "gering",
   "Mit «denn» und Passiv wird der Vers enger an das Vorangehende angeschlossen.", "Mit «dänn» und Passiv wird de Vers änger as Vorhärige aaghänkt.",
   {"R1": [("τοῦτο φρονεῖτε", "das denkt", "Aufforderung")], "R2": [("τοῦτο γὰρ φρονείσθω", "denn das soll gedacht werden", "mit «denn», Passiv")]},

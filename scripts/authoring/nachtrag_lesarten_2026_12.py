@@ -56,7 +56,7 @@ NEU = {
         "GSW-ZH": ("Und won er das gseit hät, hät er ine d Händ und d Füess zeigt.", "(fehlt)",
                    "Ohni de Vers zeigt de Jesus d Händ und d Füess nöd eige; dass si söled luege, staat scho i [[LUK.24.39]].",
                    "Vers 40", "(fehlt)",
-                   ["De Vers berüert sich äng mit [[JHN.20.20]]; er cha vo dört choo. Er cha aber au wäggfalle sii, wil [[LUK.24.39]] scho vo Händ und "
+                   ["De Vers berüert sich äng mit [[JHN.20.20]]; er cha vo deet choo. Er cha aber au wäggfalle sii, wil [[LUK.24.39]] scho vo Händ und "
                     "Füess redt.",
                     "Nach de CNTR-Transkriptione fehlt de Vers nu in 05."])}),
     "LUK-024-051-01": ("LUK.24.51", "bedeutsam", "καὶ ἀνεφέρετο εἰς τὸν οὐρανόν", ALLE, "–", WH, {

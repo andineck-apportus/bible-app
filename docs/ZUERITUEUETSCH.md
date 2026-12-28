@@ -66,7 +66,7 @@ welche Form gilt.
     Wält`, `hät s gseh`, `z Jerusalem`. Kein Apostroph (`s Huus`, nicht «'s Huus»). Zusammen nur, was nicht mehr zu
     trennen ist: `gömmer`, `wämmer`, `hämmer`, `simmer`; sonst getrennt: `sind s`, `soll s`, `isch s` (nicht «sinds»).
 12. **Gleit-n:** nach `wo`, `wie`, `zue`, `cha` vor `er`, `es`, `em`, `en` (Fürwort oder Artikel) ans Wort davor:
-    `won er`, `won en Maa`, `wien es Chind`, `zuen em`, `chan er`. Nicht vor `ich`, `si`, `me`, `mer`, `ir`.
+    `won er`, `won en Maa`, `wien es Chind`, `zuen em`, `chan er`. Nicht vor `si`, `me`, `mer`, `ir`; vor `ich` nur `chan ich` (und `bin ich`).
 13. **Endung -ung** wird `-ig`: `Wohnig`, `Beerdigig`, `Chrüüzigig`, `Ussag`, `Überliferig` (nicht «-ung»).
 
 ## 2 Formen (nach Gallmann, Kap. 6)
@@ -182,12 +182,12 @@ Eigenname ist (z. B. Buchtitel); im Bibeltext nicht.
 **Festlegungen Runde 4 (2026-11-21, Angleichung zwischen den Büchern):**
 - `vorus-` in Zusammensetzungen kurz wie jede Vorsilbe (`vorussetze`, `Vorussag`, `vorusgseit`); allein `voruus`.
 - Hochdeutsches `ie` in Lehn- und Fachwörtern bleibt (`Sieg`, `Siegel`, `Gier`, `Trieb`, `Papier`, `-iere`); gelehrte
-  `eu`-Wörter bleiben (`ungeheuer`, `beteuere`). Nach `bi` kein Gleit-n (`bi ich`).
-- Einheitlich: `Züügnis`, `züüge` (eu → üü, Regel 1.2), `elei`, `dört`, `fürchte`, `gfürchtet`, `verrisse`,
+  `eu`-Wörter bleiben (`ungeheuer`, `beteuere`). Vor `ich` stehen `bin` und `chan` (`bin ich`, `chan ich`).
+- Einheitlich: `Züügnis`, `züüge` (eu → üü, Regel 1.2), `elei`, `deet`, `fürchte`, `gfürchtet`, `verrisse`,
   `umchehre`, `umgchehrt`, `chrähe`, `ernidrige`, `aagchündet`, `Stern`.
 - Werktitel und wörtliche fremdsprachige Zitate bleiben in ihrer Sprache und Schreibung.
 - `am` bleibt, wo es `a` + `em` ist (`Brief am Titus`, `am Jona handle`); reiner Dativ vor Namen `em`. Nomen auf -kehr mit
-  k wie `Umkehr` (`Heimkehr`, `Rückkehr`); Adjektiv zu Chile `chirchlich`. Nachgestellte betonte Partikel lang (`vo dört
+  k wie `Umkehr` (`Heimkehr`, `Rückkehr`); Adjektiv zu Chile `chirchlich`. Nachgestellte betonte Partikel lang (`vo deet
   uus`). Kein Gleit-n nach Verben ausser `cha` vor er/es/em/en.
 
 **Festlegungen aus 2. Mose (2026-12-28, nach dem überwiegenden Gebrauch im Bestand; muttersprachlich nicht geprüft):**
@@ -203,7 +203,7 @@ Eigenname ist (z. B. Buchtitel); im Bibeltext nicht.
 **Abgleich über alle Bücher (2026-12-28, aus den Regeln oben abgeleitet; muttersprachlich nicht geprüft):**
 - **`bliibe` und `blibe`:** Grundform mit langem i (`er wott bliibe`), Partizip mit kurzem (`er isch blibe`), wie `schriibe` und `gschribe`.
 - **Zusammengezogen auch** `as` (an das) und `is` (in das): `as Land`, `is Huus` (nicht «a s», «i s»).
-- **`will`** gibt es nicht: Verb `wott` (`er wott`), Bindewort `wil` (weil). **`bi`** immer ohne n (`bi ich`, `wär ich bi`).
+- **`will`** gibt es nicht: Verb `wott` (`er wott`), Bindewort `wil` (weil). **`bi`** ohne n (`ich bi`, `wär ich bi`), nur vor `ich` mit (`bin ich`).
 - **Mehrzahl mit ä wie im Hochdeutschen:** `Gäscht`, `Gräber`. `Brüeder` für Ein- und Mehrzahl.
 - Weitere Einzelformen: `Reihe`, `Reihefolg`, `Chönig`, `eher`, `Furcht`, `Makedonie`, `staa`.
 
@@ -226,6 +226,9 @@ steht, nicht wie oft. Aus den Texten wird nichts übernommen. Muttersprachlich g
 |---|---|---|
 | nur | `nur` (`nöd nur mini Füess`) | Andi Neck 2026-12-28; so auch die Blogs und Hegetschweiler. `nume` ist ebenfalls richtig, `nu` in echten Texten häufig (auch `nöd nu`); eine Regel nach dem folgenden Laut zeigt sich nicht. Damit der Text einheitlich ist, steht überall `nur`. Das Nomen bleibt: `im Nu`. |
 | Gebet, beten | `s Gebät`, `bätte` | Andi Neck 2026-12-28. Boesch schreibt `Gebätt`; mehr Belege fanden sich nicht. |
+| dort | `deet` (`deet ane`, `deethii`) | Andi Neck 2026-12-28. Wikipedia: `deet` in 128 Artikeln, `det` in 15, `dört` in einem; ein Reiseblog immer `det`. |
+| bin ich, kann ich | `bin ich`, `chan ich` | `bin ich`: Andi Neck 2026-12-28; wenige Belege, aber alle mit n. `chan ich` ebenso, damit beides gleich geht. Sonst ohne n: `ich bi` (die Blogs schreiben auch `ich bin`), `ich cha`. |
+| morgen (Tag) | `morn` | Andi Neck 2026-12-28; Reiseblog und Slängikon, `moorn` nirgends |
 | legen | `legge`, `er leit`, `gleit` | einheitlich in den Vergleichstexten (`ablegge`, `feschtlegge` ebenso); `belege`, `pflege` bleiben |
 | dreissig | `driissg` | langes i, wie `drii` |
 | nicht mehr | `nüme` | häufiger als `nümme` |
@@ -258,7 +261,7 @@ Prüfung: Sätze mit vorangestelltem, durch Kommas abgetrenntem Satzglied oder m
 ## 3 Wortwahl
 
 - Mundartwörter vor hochdeutschen Wörtern mit Mundart-Endung: `luege` (schauen), `lose` (zuhören), `ghöre` (hören),
-  `poschte`, `öppe`, `glii` (bald), `geschter`, `moorn`, `hüt`, `jetzt`, `nachane`, `zerscht`, `äntli`, `gäge`,
+  `poschte`, `öppe`, `glii` (bald), `geschter`, `morn`, `hüt`, `jetzt`, `nachane`, `zerscht`, `äntli`, `gäge`,
   `wäge`, `dur` (durch), `ohni`, `zwüsche`, `ane`, `abe`, `ufe`, `use`, `ine`, `ume`, `füre`.
 - Keine **falschen Vermundartlichungen** (Gallmann 5.6): hochdeutsches langes `ü`/`u` wird nicht zu `üe`/`ue`, wo
   die Mundart keinen Zwielaut hat: `Gfühl` (nicht «Gfüel»), `Stufe` (nicht «Stuefe»). Umgekehrt nicht `ii`/`uu`, wo
