@@ -22,8 +22,9 @@ import sys
 ROOT = pathlib.Path(os.environ.get("BIBLE_APP_ROOT") or pathlib.Path(__file__).resolve().parents[1])
 ZEUGEN = ("01", "03")
 FAELLE = ("strich", "aufgenommen", "luecke", "uneinig")
-# Altes Testament, nach dem UBS-Bericht: JOS 21,36–37 fehlt in fast allen masoretischen Handschriften (HOTTP-JOS:00829)
-AT = {"JOS.21.36": "strich", "JOS.21.37": "strich"}
+# Altes Testament, nach dem UBS-Bericht: JOS 21,36–37 fehlt in fast allen masoretischen Handschriften (HOTTP-JOS:00829);
+# NEH 7,68 steht nicht im hebräischen Text, vermutlich beim Abschreiben ausgefallen (HOTTP-NEH:01762)
+AT = {"JOS.21.36": "strich", "JOS.21.37": "strich", "NEH.7.68": "luecke"}
 lies = lambda p: json.loads(p.read_text(encoding="utf-8"))
 
 
