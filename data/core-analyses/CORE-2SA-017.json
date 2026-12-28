@@ -11,8 +11,8 @@
   "CORE-2SA-017-015-023",
   "CORE-2SA-017-024-029"
  ],
- "core_de": "Absalom folgt Huschais Rat statt dem Rat Ahitofels, den JHWH zunichtezumachen befohlen hatte; David wird gewarnt und geht über den Jordan, Ahitofel erhängt sich, und in Mahanaim bringen drei Männer David und seinem Volk, was sie brauchen.",
- "gist_de": "Absalom hält Huschais Rat für besser als den Rat Ahitofels; Huschai lässt David warnen, und dieser geht mit dem ganzen Volk über den Jordan. Ahitofel erhängt sich, und in Mahanaim bekommt David Betten und Essen.",
+ "core_de": "JHWH hatte befohlen, Ahitofels guten Rat zunichtezumachen, und Absalom hält Huschais Rat für besser; David wird gewarnt und geht über den Jordan, Ahitofel erhängt sich, und in Mahanaim bringen drei Männer David und dem Volk Betten, Geschirr und Essen.",
+ "gist_de": "Absalom hält Huschais Rat für besser als den Rat Ahitofels; JHWH hatte befohlen, Ahitofels guten Rat zunichtezumachen. David wird gewarnt und geht mit dem ganzen Volk über den Jordan; Ahitofel erhängt sich, und in Mahanaim bekommt David Betten und Essen.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -27,7 +27,7 @@
     "range": "2SA.17.1-2SA.17.29",
     "elements": [
      {
-      "label": "Ahitofel und Huschai raten Absalom, und er folgt Huschai; JHWH hatte befohlen, Ahitofels Rat zunichtezumachen",
+      "label": "Ahitofel und Huschai raten Absalom, und er folgt Huschai; JHWH hatte befohlen, Ahitofels guten Rat zunichtezumachen",
       "ref": "2SA.17.1-2SA.17.14",
       "role": "Abschnitt: Ratschläge"
      },
@@ -102,30 +102,115 @@
  "persons": [
   "FIG-DAVID",
   "FIG-ABSALOM",
-  "FIG-GOTT"
+  "FIG-GOTT",
+  "FIG-AHITOFEL",
+  "FIG-HUSCHAI",
+  "FIG-ZADOK",
+  "FIG-ABJATAR",
+  "FIG-AHIMAAZ-JONATAN",
+  "FIG-MAGD-EN-ROGEL",
+  "FIG-FRAU-BAHURIM",
+  "FIG-AMASA",
+  "FIG-SCHOBI",
+  "FIG-MACHIR-LO-DABAR",
+  "FIG-BARSILLAI"
  ],
  "places": [
   "FIG-ORT-JORDAN",
   "FIG-ORT-MAHANAIM",
-  "FIG-ORT-GILEAD"
+  "FIG-ORT-GILEAD",
+  "FIG-ORT-EN-ROGEL",
+  "FIG-ORT-BAHURIM"
  ],
  "basis": [
   {
    "record": "CORE-2SA-017-001-014",
-   "fingerprint": "c217ac18f835be39"
+   "fingerprint": "86b1d8f9e728d530"
   },
   {
    "record": "CORE-2SA-017-015-023",
-   "fingerprint": "5816f278b4afa5d0"
+   "fingerprint": "e83b42d1ddf50254"
   },
   {
    "record": "CORE-2SA-017-024-029",
-   "fingerprint": "4bd777f6eeee31ae"
+   "fingerprint": "b4b20211ab8bc2c8"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle drei Abschnitte stehen mit ihrer Kernaussage in Struktur und Kapitelfassung; die Bemerkung des Erzählers über JHWH trägt das Kapitel. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage: umständlicher Satz über den Rat aufgelöst; «was sie brauchen» → Betten, Geschirr und Essen, wie im Text",
+   "Kernsatz: die Bemerkung über JHWH (17,14) ergänzt, in beiden Sprachen",
+   "Zusammenfassung: Ahitofel will selbst nachjagen, nicht Absalom, in beiden Sprachen",
+   "Struktur: Ahitofels «guter» Rat, wie im Text"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-DAVID",
+     "FIG-ABSALOM",
+     "FIG-GOTT"
+    ],
+    "places": [
+     "FIG-ORT-JORDAN",
+     "FIG-ORT-MAHANAIM",
+     "FIG-ORT-GILEAD"
+    ],
+    "core_de": "Absalom folgt Huschais Rat statt dem Rat Ahitofels, den JHWH zunichtezumachen befohlen hatte; David wird gewarnt und geht über den Jordan, Ahitofel erhängt sich, und in Mahanaim bringen drei Männer David und seinem Volk, was sie brauchen.",
+    "gist_de": "Absalom hält Huschais Rat für besser als den Rat Ahitofels; Huschai lässt David warnen, und dieser geht mit dem ganzen Volk über den Jordan. Ahitofel erhängt sich, und in Mahanaim bekommt David Betten und Essen.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Zwei Ratschläge – Warnung und Übergang – Mahanaim",
+       "range": "2SA.17.1-2SA.17.29",
+       "elements": [
+        {
+         "label": "Ahitofel und Huschai raten Absalom, und er folgt Huschai; JHWH hatte befohlen, Ahitofels Rat zunichtezumachen",
+         "ref": "2SA.17.1-2SA.17.14",
+         "role": "Abschnitt: Ratschläge"
+        },
+        {
+         "label": "David wird gewarnt und geht über den Jordan; Ahitofel erhängt sich",
+         "ref": "2SA.17.15-2SA.17.23",
+         "role": "Abschnitt: Warnung und Übergang"
+        },
+        {
+         "label": "In Mahanaim bringen drei Männer David und dem Volk Betten, Geschirr und Essen; Absalom lagert in Gilead",
+         "ref": "2SA.17.24-2SA.17.29",
+         "role": "Abschnitt: Mahanaim"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "refs": [
+           "2SA.15.31-2SA.15.37"
+          ],
+          "note": "Dort bittet David JHWH, Ahitofels Rat zur Torheit zu machen, und schickt Huschai in die Stadt."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
