@@ -1,0 +1,185 @@
+{
+ "id": "CORE-2SA-019-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.19.1-2SA.19.8",
+ "target": "TU-2SA-019-001-008",
+ "core_de": "Davids Trauer um Absalom macht die Rettung für das ganze Volk zur Trauer; Joab wirft ihm vor, die zu lieben, die ihn hassen, und seine Knechte zu beschämen, und David setzt sich ins Tor, wo das ganze Volk vor ihn kommt.",
+ "gist_de": "Der König weint um Absalom, und die Rettung wird für das Volk zur Trauer; Joab wirft ihm vor, seine Knechte zu beschämen, die ihm das Leben gerettet haben, und David setzt sich vor allen ins Tor.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Trauer – Vorwurf – Gang ins Tor",
+    "range": "2SA.19.1-2SA.19.8",
+    "elements": [
+     {
+      "label": "Man meldet Joab, dass der König um Absalom weint; die Rettung wird für das ganze Volk zur Trauer",
+      "ref": "2SA.19.1-2SA.19.2",
+      "role": "Trauer"
+     },
+     {
+      "label": "Das Volk stiehlt sich in die Stadt wie Leute, die sich schämen",
+      "ref": "2SA.19.3",
+      "role": "Wirkung auf das Volk"
+     },
+     {
+      "label": "Der König hat sein Gesicht verhüllt und schreit nach Absalom, seinem Sohn",
+      "ref": "2SA.19.4",
+      "role": "Klage"
+     },
+     {
+      "label": "Joab geht zum König ins Haus und redet mit ihm",
+      "ref": "2SA.19.5-2SA.19.7",
+      "role": "Rede",
+      "child": "s2"
+     },
+     {
+      "label": "Der König setzt sich ins Tor, und das ganze Volk kommt vor ihn; Israel ist geflohen, jeder zu seinem Zelt",
+      "ref": "2SA.19.8",
+      "role": "Ausgang"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Joab",
+       "to": "FIG-DAVID",
+       "refs": [
+        "2SA.19.5-2SA.19.7"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.18.33"
+       ],
+       "note": "Dort beginnt die Klage, die hier wiederkehrt."
+      },
+      {
+       "refs": [
+        "2SA.19.41"
+       ],
+       "note": "Dort steht dasselbe Verb: Die Männer Judas hätten den König «gestohlen»."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "argument",
+    "subtype": "Vorwurf, Beweis und Drohung",
+    "range": "2SA.19.5-2SA.19.7",
+    "elements": [
+     {
+      "label": "Heute hast du alle deine Knechte beschämt, die dein Leben und das Leben deiner Familie gerettet haben",
+      "ref": "2SA.19.5",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Du liebst die, die dich hassen ↔ und hasst die, die dich lieben",
+      "ref": "2SA.19.6",
+      "role": "Gegensatz"
+     },
+     {
+      "label": "Wenn Absalom lebte und wir alle tot wären → dann wäre es recht in deinen Augen",
+      "ref": "2SA.19.6",
+      "role": "Beweis aus einem gedachten Fall"
+     },
+     {
+      "label": "Steh auf, geh hinaus und rede deinen Knechten freundlich zu",
+      "ref": "2SA.19.7",
+      "role": "Aufforderung"
+     },
+     {
+      "label": "Wenn du nicht hinausgehst → bleibt heute Nacht kein einziger Mann bei dir, und das ist schlimmer als alles Böse seit deiner Jugend",
+      "ref": "2SA.19.7",
+      "role": "Bedingung und Folge, mit Schwur"
+     }
+    ],
+    "features": {
+     "stance": [
+      {
+       "note": "Dass David seine Anführer und Knechte für nichts halte, ist Joabs Vorwurf; der Erzähler sagt es nicht.",
+       "ref": "2SA.19.5-2SA.19.7"
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Drohung",
+       "note": "Joab schwört bei JHWH, was geschehen werde, wenn der König nicht hinausgeht.",
+       "ref": "2SA.19.7"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.19.1-2SA.19.4",
+   "text_de": "Der König weint mit verhülltem Gesicht um Absalom; die Rettung wird für das ganze Volk zur Trauer, und es stiehlt sich in die Stadt wie Leute, die sich schämen, weil sie in der Schlacht geflohen sind.",
+   "reason_de": "Die Lage, die Joabs Rede auslöst (Kriterium 3).",
+   "keywords": [
+    "die Rettung",
+    "stahl sich an jenem Tag in die Stadt",
+    "mein Sohn Absalom"
+   ]
+  },
+  {
+   "reference": "2SA.19.5-2SA.19.7",
+   "text_de": "Joab wirft David vor, er beschäme die, die ihm das Leben gerettet haben, er liebe die, die ihn hassen, und hasse die, die ihn lieben; er fordert ihn auf, hinauszugehen, sonst bleibe in dieser Nacht keiner bei ihm.",
+   "reason_de": "Joabs Rede; danach geht David hinaus (Kriterien 1 und 2).",
+   "keywords": [
+    "Heute hast du alle deine Knechte beschämt",
+    "du liebst die, die dich hassen",
+    "rede deinen Knechten freundlich zu"
+   ]
+  },
+  {
+   "reference": "2SA.19.8",
+   "text_de": "David setzt sich ins Tor, und das ganze Volk kommt vor den König; Israel aber ist geflohen.",
+   "reason_de": "Ausgang der Szene (Kriterium 3).",
+   "keywords": [
+    "setzte sich ins Tor",
+    "kam vor den König"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob Joab mit den Knechten auch sich selbst meint – der Text sagt es nicht",
+  "Dass die Rettung im Hebräischen auch «Sieg» heissen kann (19,2) – beim Vers"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-ABSALOM"
+ ],
+ "places": [
+  "FIG-ORT-STADTTOR"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.19.1-2SA.19.8",
+   "fingerprint": "01d14f8371b22c82"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
