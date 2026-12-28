@@ -7,6 +7,7 @@
 - **Verglichen mit dem, was Leute heute schreiben:** 327 Züritüütsch-Artikel der Alemannischen Wikipedia, dazu Blogs, eine Predigt, Geschichten und eine Leseprobe. Gezählt wurde nur die Schreibweise, übernommen ist nichts. Quellen, Zählweise und Grenzen stehen in [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), «Festlegungen aus dem Vergleich».
 - **«nur» und «Gebät»** (Entscheid Andi Neck): überall «nöd nur mini Füess» statt «nu» oder «nume», und «s Gebät» neben «bätte».
 - **Rund 2700 Stellen in allen Büchern angeglichen,** zum Beispiel «legge», «driissg», «Quelle», «Schmerz», «bräche», «Ernte». Grundform und Mittelwort sind unterschieden («häretrete» und «häreträtte», «priise» und «prise»). Der Sinn bleibt gleich. Muttersprachlich nicht geprüft.
+- **Berichtigt:** In 1. Mose 26,11 stand der Rest einer Anmerkung mitten im Vers, in beiden Sprachen (die App zeigt das Buch noch nicht). Das Autorenwerkzeug liest solche Angaben jetzt richtig, und die Datenprüfung meldet jede Zahl, Klammer oder jedes griechische und hebräische Zeichen im Lesetext.
 - **Ablauf:** Übersetzungssitzungen melden Folgearbeiten im Schlussbericht, die leitende Sitzung sammelt sie über alle Bücher ([UEBERSETZEN.md](docs/UEBERSETZEN.md)).
 
 ## v1.33 — 2026-12-28 — Negativtests der Datenprüfung in Sekunden statt Minuten
