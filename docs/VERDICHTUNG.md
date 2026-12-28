@@ -90,6 +90,9 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    und Zusammenfassung nennen die Handelnden und die Angesprochenen beim ersten Mal («Die Epheser …», «Die Brüder und
    Schwestern …»), nicht «er», «sie» oder «die beiden» ohne Bezug, und wieder, sobald die handelnde Person wechselt. Aus
    «wenn ihr …» wird nicht «wer …»; eine Frage bleibt eine Frage. Nach «wünscht» steht «Frieden», nicht «Friede».
+12. **Ein angeführtes Schriftwort behält seinen Sprecher** (2026-12-28, aus der Prüfung des Hebräerbriefs). Führt der Text ein
+   Wort aus der Schrift an, sagt die Zusammenfassung, wer es sagt («Zum Sohn sagt Gott: …»), statt es als eigene Aussage oder
+   als Tatsache zu erzählen. Was der Verfasser daraus schliesst, steht in einem eigenen Satz.
 
 ## Die Kernanalyse
 
