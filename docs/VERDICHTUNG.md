@@ -57,7 +57,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Baums die Aussage tragen, bleiben sie alle erhalten, nur knapp. Weglassen darf man Ausschmückung, Wiederholung,
    Übergänge und Nebenhandlung, nicht aber einen Zweig von «wenn → dann» oder eine Verheissung einer Reihe. Das gilt
    auch für den Kurzsatz (`gist_de`): Ein Verbot oder eine Bedingung verliert dort kein Glied, wenn sich dadurch der Sinn
-   verschiebt (ergänzt 2026-12-28; Anlass [[1TI.2.12]]).
+   verschiebt (ergänzt 2026-12-28; Anlass [[1TI.2.12]]). Eine Weisung an einen Teil der Gemeinde gilt auch dort nur diesem Teil
+   («wer unordentlich lebt, soll arbeiten», [[2TH.3.11-2TH.3.12]]).
 2. **Richtung und Zuordnung stimmen.** Was Bedingung ist, wird nicht zur Folge; was Begründung ist, wird nicht zur Bedingung.
    Die Seiten «damals» und «jetzt» werden nicht vertauscht. Ein Auftrag wird nicht als Tatsache dargestellt.
    Das gilt auch für den Kurzsatz (`gist_de`): Zusage («ihr werdet Zeugen sein»), Auftrag («seid Zeugen») und Bericht
@@ -139,8 +140,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    leiblichem Bruder. Ebenso wird aus der Anrede «Brüder und Schwestern» nicht «ihre Brüder und Schwestern».
 20. **Ein Zweck bleibt bei seinem Verb** (2026-12-28, aus 1. Thessalonicher). Wird ein Satz gekürzt, bleibt ein «damit»- oder
    «denn»-Satz bei der Aussage, zu der er im Text gehört ([[1TH.5.9-1TH.5.10]]: Christus ist gestorben, damit wir mit ihm leben).
-   Umgekehrt stellt die Kurzfassung keinen Zusammenhang her, den der Text nicht nennt: Beim Kürzen kommt kein «denn», «weil» oder
-   «darum» dazu, das der Text nicht hat; stehen Mahnungen nebeneinander, wird die
+   Umgekehrt stellt die Kurzfassung keinen Zusammenhang her, den der Text nicht nennt: Beim Kürzen kommt kein «denn», «weil»,
+   «also», «darum» oder «dann» dazu, das der Text nicht hat; stehen Mahnungen nebeneinander, wird die
    erste nicht mit einem Doppelpunkt zur Überschrift der übrigen ([[HEB.13.1-HEB.13.6]]).
 
 ## Die Kernanalyse

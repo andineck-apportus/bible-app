@@ -1,11 +1,11 @@
 # Status und nächste Schritte · 2026-12-28
 
 **Seit 2026-12-26 ist «Lesefluss» die App** ([LESEFLUSS.md](LESEFLUSS.md)); eigene Bilder und frühere App sind [archiviert](../archive/bilder-2026-12/README.md).
-Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 46 Bücher; fachliche und muttersprachliche Prüfung; ob englische
+Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 36 Bücher; fachliche und muttersprachliche Prüfung; ob englische
 Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu Bildern und zu `app/bible/` beschreiben den früheren Stand.
 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
-Übersetzt sind 9936 von 31 102 Versen in Hochdeutsch und Züritüütsch: zwanzig ganze Bücher (9162 Verse, 865 Abschnitte; neu 3. Mose, v1.25, 4. Mose, v1.26, Apostelgeschichte, v1.27, und 2. Mose, v1.28; dazu 1. und 2. Petrus, Judas und Offenbarung, v1.29) und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
+Übersetzt sind 11 103 von 31 102 Versen in Hochdeutsch und Züritüütsch: dreissig ganze Bücher (10 329 Verse, 1030 Abschnitte; neu 3. Mose, v1.25, 4. Mose, v1.26, Apostelgeschichte, v1.27, und 2. Mose, v1.28; dazu 1. und 2. Petrus, Judas und Offenbarung, v1.29; Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus, v1.30) und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
 
 **Bereit:** Urtext und Grammatik für alle 66 Bücher (v1.16); Lesarten für alle 66 Bücher (v1.17, v1.18); Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
 
@@ -54,6 +54,12 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: die Geister im Gefängnis ([[1PE.3.19]]), ob die Taufe «Bitte» oder «Zusage» an Gott ist ([[1PE.3.21]]), «Jesus» rettet das Volk aus Ägypten ([[JUD.1.5]]), die Zahl der Gruppen ([[JUD.1.22]]), «werden aufgedeckt werden» ([[2PE.3.10]]), «der Anfang der Schöpfung Gottes» ([[REV.3.14]]) und weitere Stellen.
 - **Menschen und Orte:** In `data/figures/` fehlen unter anderem Judas (Bruder des Jakobus), Korach, Michael, die vier Lebewesen, die 24 Ältesten, das Tier, die zwei Zeugen, Patmos, Babylon und die sieben Städte der Gemeinden.
 - **Mundart festlegen:** «nu» oder «nume» (Matthäus und 1. Mose haben «nu», Lukas «nume»), «ufem» oder «uf em», «Brueder» oder «Brüeder»; danach als Prüfung in `scripts/mundart.py`.
+
+**Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus sind übersetzt (v1.30):** Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+- **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
+- **Fachlich zu klären,** im Entscheid beim Vers vermerkt: «Glaube an Christus» oder «Treue Christi» ([[GAL.2.16]]), die «Elemente der Welt» ([[GAL.4.3]]; [[COL.2.8]]), «alles in Christus zusammenzufassen» ([[EPH.1.10]]), der Satz über die Juden ([[1TH.2.14-1TH.2.16]]), «mit seinem eigenen Leib» ([[1TH.4.4]]), der Mensch der Gesetzlosigkeit und was ihn aufhält ([[2TH.2.3-2TH.2.7]]), die Weisungen an Frauen ([[1TI.2.11-1TI.2.15]]), der Abfall ([[HEB.6.4-HEB.6.6]]), Sara oder Abraham ([[HEB.11.11]]), der Geist, der begehrt ([[JAS.4.5]]) und weitere Stellen.
+- **Menschen und Orte:** In `data/figures/` fehlen unter anderem Tychikus, Epaphras, Aristarch, Markus, Barnabas, Lukas, Demas, Nympha, Archippus, Apphia, Silvanus, Jakobus (Bruder des Herrn) und Esau, dazu Ephesus, Antiochien, Damaskus und Makedonien.
+- **Mundart im Bestand angleichen:** In anderen Büchern stehen noch «emene» statt «eme» (1. Mose 24 und 25, Markus 4), «irer» statt «irere» (unter anderem Matthäus, Markus, Lukas, Rut) und «bin ich» statt «bi ich» (Lukas, Johannes); danach als Prüfung in `scripts/mundart.py`.
 
 **Danach Englisch, amerikanisch und britisch (vorgemerkt, 2026-12-27):** offene Entscheide, Regeln, Werkzeuge und App in [ENGLISCH.md](ENGLISCH.md).
 
