@@ -1,0 +1,387 @@
+{
+ "id": "CORE-1KI-008-031-040",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1KI.8.31-1KI.8.40",
+ "target": "TU-1KI-008-031-040",
+ "core_de": "Salomo bittet JHWH, im Himmel zu hören, wenn jemand vor dem Altar schwört, wenn Israel geschlagen wird oder keinen Regen hat, umkehrt und betet und wenn jemand bei einer Plage zu diesem Haus hin betet; er soll richten, vergeben und jedem nach seinen Wegen geben, damit sie ihn fürchten.",
+ "gist_de": "Salomo bittet JHWH, im Himmel zu hören, wenn jemand vor dem Altar schwört, wenn Israel geschlagen wird oder keinen Regen hat und umkehrt und wenn jemand bei einer Plage betet. JHWH soll richten, vergeben und jedem nach seinen Wegen geben, damit sie ihn fürchten.",
+ "mode": "prayer",
+ "voice": {
+  "speaker": "FIG-SALOMO",
+  "addressee": "FIG-GOTT"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "wenn → dann soll JHWH hören",
+    "range": "1KI.8.31-1KI.8.40",
+    "elements": [
+     {
+      "label": "Wenn jemand gegen seinen Nächsten sündigt und vor dem Altar in diesem Haus schwören muss → JHWH soll im Himmel hören und richten: den verurteilen, der im Unrecht ist, und den freisprechen, der im Recht ist",
+      "ref": "1KI.8.31-1KI.8.32",
+      "role": "Eid"
+     },
+     {
+      "label": "Wenn Israel vor einem Feind geschlagen wird, weil es gesündigt hat, und umkehrt, JHWHs Namen bekennt und betet → JHWH soll im Himmel hören, vergeben und das Volk auf den Erdboden zurückbringen, den er den Vorfahren gegeben hat",
+      "ref": "1KI.8.33-1KI.8.34",
+      "role": "Niederlage"
+     },
+     {
+      "label": "Wenn kein Regen fällt, weil sie gesündigt haben, und sie beten, JHWHs Namen bekennen und von ihrer Sünde umkehren → JHWH soll im Himmel hören, vergeben und Regen auf sein Land geben; denn er zeigt ihnen den guten Weg",
+      "ref": "1KI.8.35-1KI.8.36",
+      "role": "kein Regen"
+     },
+     {
+      "label": "Wenn eine Not kommt und jemand betet und seine Hände zu diesem Haus hin ausbreitet → JHWH soll im Himmel hören, vergeben, handeln und jedem nach seinen Wegen geben; denn er allein kennt das Herz aller Menschen",
+      "ref": "1KI.8.37-1KI.8.39",
+      "role": "Not",
+      "child": "s2"
+     },
+     {
+      "label": "Damit sie JHWH fürchten, solange sie auf dem Erdboden leben, den er den Vorfahren gegeben hat",
+      "ref": "1KI.8.40",
+      "role": "Zweck"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SALOMO",
+       "to": "FIG-GOTT",
+       "refs": [
+        "1KI.8.31-1KI.8.40"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Bitte für einen Fall",
+       "ref": "1KI.8.31-1KI.8.39",
+       "note": "«Wenn» nennt Fälle, die eintreten können; es ist keine Ankündigung."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "dann höre du im Himmel",
+       "refs": [
+        "1KI.8.32",
+        "1KI.8.34",
+        "1KI.8.36",
+        "1KI.8.39"
+       ],
+       "role": "eröffnet in jedem Fall die Bitte; die Reihe geht in [[1KI.8.43]], [[1KI.8.45]] und [[1KI.8.49]] weiter"
+      },
+      {
+       "word": "vergib",
+       "refs": [
+        "1KI.8.34",
+        "1KI.8.36",
+        "1KI.8.39"
+       ],
+       "role": "in allen Fällen ausser dem ersten; dort steht «richte deine Knechte»"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "1KI.8.36",
+       "note": "Die Septuaginta liest «deines Knechtes»; der UBS-Bericht bleibt bei der Mehrzahl «deiner Knechte»."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "1KI.8.31",
+       "note": "Der Wortlaut zum Eid ist knapp und schwierig (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "EXO.22.10-EXO.22.11",
+       "kind": "Schwur im Streitfall",
+       "note": "Dort entscheidet ein Schwur bei JHWH zwischen zwei Leuten."
+      },
+      {
+       "ref": "DEU.28.22-DEU.28.25",
+       "kind": "gleiche Nöte",
+       "note": "Dort stehen Getreidebrand, Mehltau, ein Himmel aus Bronze und die Niederlage unter den Flüchen."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "register",
+    "subtype": "Welche Not und wer betet",
+    "range": "1KI.8.37-1KI.8.38",
+    "elements": [
+     {
+      "label": "Hungersnot",
+      "ref": "1KI.8.37",
+      "role": "Not"
+     },
+     {
+      "label": "Pest",
+      "ref": "1KI.8.37",
+      "role": "Not"
+     },
+     {
+      "label": "Getreidebrand und Mehltau",
+      "ref": "1KI.8.37",
+      "role": "Not"
+     },
+     {
+      "label": "Heuschrecken und andere Schädlinge",
+      "ref": "1KI.8.37",
+      "role": "Not"
+     },
+     {
+      "label": "Ein Feind bedrängt das Volk in seinem Land, an seinen Toren",
+      "ref": "1KI.8.37",
+      "role": "Not"
+     },
+     {
+      "label": "Jede Plage und jede Krankheit",
+      "ref": "1KI.8.37",
+      "role": "Not"
+     },
+     {
+      "label": "Jedes Gebet und jedes Flehen, das von irgendeinem Menschen aus dem ganzen Volk kommt, wenn jeder erkennt, was sein Herz plagt",
+      "ref": "1KI.8.38",
+      "role": "wer betet"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "1KI.8.37",
+       "note": "Welche Schädlinge das Wort meint, ist nicht sicher; auch der Ausdruck «in seinem Land, an seinen Toren» ist schwierig."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1KI.8.31-1KI.8.39",
+   "text_de": "Salomo bittet, dass JHWH in jedem dieser Fälle im Himmel hört: wenn jemand vor dem Altar schwören muss, wenn Israel wegen seiner Sünde geschlagen wird oder keinen Regen hat und umkehrt und betet, wenn jemand bei Hungersnot, Plage oder Krankheit betet.",
+   "reason_de": "Die Reihe trägt die Kernaussage; der Satz «dann höre du im Himmel» kehrt wieder (Kriterien 1 und 2).",
+   "keywords": [
+    "dann höre du im Himmel",
+    "vor deinem Altar",
+    "vor einem Feind geschlagen",
+    "kein Regen fällt",
+    "eine Hungersnot im Land"
+   ]
+  },
+  {
+   "reference": "1KI.8.39-1KI.8.40",
+   "text_de": "JHWH soll jedem nach seinen Wegen geben, weil er sein Herz kennt, damit sie ihn fürchten, solange sie auf dem Erdboden leben.",
+   "reason_de": "Ziel der Bitten (Kriterien 1 und 3).",
+   "keywords": [
+    "du allein kennst das Herz aller Menschen",
+    "damit sie dich fürchten"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-SALOMO",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1KI.8.31-1KI.8.40",
+   "fingerprint": "71ee5d6260e121d5"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Salomo bittet JHWH, im Himmel zu hören, wenn jemand vor dem Altar schwört, wenn Israel nach einer Niederlage oder ohne Regen umkehrt und betet und wenn jemand bei einer Plage zu diesem Haus hin betet; er soll richten, vergeben und jedem nach seinen Wegen geben, damit sie ihn fürchten.",
+    "gist_de": "Salomo bittet JHWH, im Himmel zu hören, wenn jemand vor dem Altar schwört, wenn Israel nach einer Niederlage oder ohne Regen umkehrt und wenn jemand bei einer Plage betet. JHWH soll richten, vergeben und jedem nach seinen Wegen geben, damit sie ihn fürchten.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "series",
+       "subtype": "wenn → dann soll JHWH hören",
+       "range": "1KI.8.31-1KI.8.40",
+       "elements": [
+        {
+         "label": "Wenn jemand gegen seinen Nächsten sündigt und vor dem Altar in diesem Haus schwören muss → JHWH soll im Himmel hören und richten: den verurteilen, der im Unrecht ist, und den freisprechen, der im Recht ist",
+         "ref": "1KI.8.31-1KI.8.32",
+         "role": "Eid"
+        },
+        {
+         "label": "Wenn Israel vor einem Feind geschlagen wird, weil es gesündigt hat, und umkehrt, JHWHs Namen bekennt und betet → JHWH soll im Himmel hören, vergeben und das Volk auf den Erdboden zurückbringen, den er den Vorfahren gegeben hat",
+         "ref": "1KI.8.33-1KI.8.34",
+         "role": "Niederlage"
+        },
+        {
+         "label": "Wenn kein Regen fällt, weil sie gesündigt haben, und sie beten, JHWHs Namen bekennen und von ihrer Sünde umkehren → JHWH soll im Himmel hören, vergeben und Regen auf sein Land geben; denn er zeigt ihnen den guten Weg",
+         "ref": "1KI.8.35-1KI.8.36",
+         "role": "kein Regen"
+        },
+        {
+         "label": "Wenn eine Not kommt und jemand betet und seine Hände zu diesem Haus hin ausbreitet → JHWH soll im Himmel hören, vergeben, handeln und jedem nach seinen Wegen geben; denn er allein kennt das Herz aller Menschen",
+         "ref": "1KI.8.37-1KI.8.39",
+         "role": "Not",
+         "child": "s2"
+        },
+        {
+         "label": "Damit sie JHWH fürchten, solange sie auf dem Erdboden leben, den er den Vorfahren gegeben hat",
+         "ref": "1KI.8.40",
+         "role": "Zweck"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-SALOMO",
+          "to": "FIG-GOTT",
+          "refs": [
+           "1KI.8.31-1KI.8.40"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Bitte für einen Fall",
+          "ref": "1KI.8.31-1KI.8.39",
+          "note": "«Wenn» nennt Fälle, die eintreten können; es ist keine Ankündigung."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "dann höre du im Himmel",
+          "refs": [
+           "1KI.8.32",
+           "1KI.8.34",
+           "1KI.8.36",
+           "1KI.8.39"
+          ],
+          "role": "eröffnet in jedem Fall die Bitte; die Reihe geht in [[1KI.8.43]], [[1KI.8.45]] und [[1KI.8.49]] weiter"
+         },
+         {
+          "word": "vergib",
+          "refs": [
+           "1KI.8.34",
+           "1KI.8.36",
+           "1KI.8.39"
+          ],
+          "role": "in allen Fällen ausser dem ersten; dort steht «richte deine Knechte»"
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "1KI.8.36",
+          "note": "Die Septuaginta liest «deines Knechtes»; der UBS-Bericht bleibt bei der Mehrzahl «deiner Knechte»."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "1KI.8.31",
+          "note": "Der Wortlaut zum Eid ist knapp und schwierig (Entscheid beim Vers)."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "EXO.22.10-EXO.22.11",
+          "kind": "Schwur im Streitfall",
+          "note": "Dort entscheidet ein Schwur bei JHWH zwischen zwei Leuten."
+         },
+         {
+          "ref": "DEU.28.22-DEU.28.25",
+          "kind": "gleiche Nöte",
+          "note": "Dort stehen Getreidebrand, Mehltau, ein Himmel wie Bronze und die Niederlage unter den Flüchen."
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "register",
+       "subtype": "Welche Not und wer betet",
+       "range": "1KI.8.37-1KI.8.38",
+       "elements": [
+        {
+         "label": "Hungersnot",
+         "ref": "1KI.8.37",
+         "role": "Not"
+        },
+        {
+         "label": "Pest",
+         "ref": "1KI.8.37",
+         "role": "Not"
+        },
+        {
+         "label": "Getreidebrand und Mehltau",
+         "ref": "1KI.8.37",
+         "role": "Not"
+        },
+        {
+         "label": "Heuschrecken und andere Schädlinge",
+         "ref": "1KI.8.37",
+         "role": "Not"
+        },
+        {
+         "label": "Ein Feind bedrängt das Volk in seinem Land, an seinen Toren",
+         "ref": "1KI.8.37",
+         "role": "Not"
+        },
+        {
+         "label": "Jede Plage und jede Krankheit",
+         "ref": "1KI.8.37",
+         "role": "Not"
+        },
+        {
+         "label": "Jedes Gebet und jedes Flehen, das von irgendeinem Menschen aus dem ganzen Volk kommt, wenn jeder erkennt, was sein Herz plagt",
+         "ref": "1KI.8.38",
+         "role": "wer betet"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "1KI.8.37",
+          "note": "Welche Schädlinge das Wort meint, ist nicht sicher; auch der Ausdruck «in seinem Land, an seinen Toren» ist schwierig."
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
