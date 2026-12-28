@@ -1,0 +1,225 @@
+{
+ "id": "CORE-EXO-019-009-015",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.19.9-EXO.19.15",
+ "target": "TU-EXO-019-009-015",
+ "core_de": "JHWH kündigt an, am dritten Tag vor den Augen des ganzen Volkes auf den Berg Sinai herabzusteigen; bis dahin soll Mose das Volk heiligen und eine Grenze ziehen, denn wer den Berg berührt, muss mit dem Tod bestraft werden.",
+ "gist_de": "Mose soll das Volk heiligen und vom Berg fernhalten; am dritten Tag will JHWH auf den Sinai herabsteigen.",
+ "mode": "speech",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Ankündigung – Weisung – Ausführung",
+    "range": "EXO.19.9-EXO.19.15",
+    "elements": [
+     {
+      "label": "JHWH kommt in einer dichten Wolke zu Mose, damit das Volk auch ihm glaubt",
+      "ref": "EXO.19.9",
+      "role": "Ankündigung und Zweck"
+     },
+     {
+      "label": "Weisungen für den dritten Tag",
+      "ref": "EXO.19.10-EXO.19.13",
+      "role": "Auftrag",
+      "child": "s2"
+     },
+     {
+      "label": "Mose heiligt das Volk; sie waschen ihre Kleider",
+      "ref": "EXO.19.14",
+      "role": "Ausführung"
+     },
+     {
+      "label": "Mose: bereit sein in drei Tagen, keiner Frau nähern",
+      "ref": "EXO.19.15",
+      "role": "Weisung an das Volk"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.19.9",
+        "EXO.19.10-EXO.19.13"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "Volk",
+       "refs": [
+        "EXO.19.15"
+       ]
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.19.14"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "EXO.19.11"
+      },
+      {
+       "kind": "Auftrag",
+       "ref": "EXO.19.10-EXO.19.13"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "heiligen",
+       "refs": [
+        "EXO.19.10",
+        "EXO.19.14",
+        "EXO.19.22",
+        "EXO.19.23"
+       ],
+       "role": "von Mose, Volk, Priestern und Berg"
+      },
+      {
+       "word": "dritter Tag",
+       "refs": [
+        "EXO.19.11",
+        "EXO.19.15",
+        "EXO.19.16"
+       ],
+       "role": "Zeitziel des Abschnitts"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Weisungen bis zum dritten Tag",
+    "range": "EXO.19.10-EXO.19.13",
+    "elements": [
+     {
+      "label": "Das Volk heute und morgen heiligen; Kleider waschen",
+      "ref": "EXO.19.10",
+      "role": "Weisung"
+     },
+     {
+      "label": "Bereit sein für den dritten Tag; denn JHWH steigt vor aller Augen herab",
+      "ref": "EXO.19.11",
+      "role": "Weisung und Grund"
+     },
+     {
+      "label": "Eine Grenze ziehen; niemand steigt auf den Berg oder berührt ihn",
+      "ref": "EXO.19.12-EXO.19.13",
+      "role": "Weisung",
+      "child": "s3"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Grenze am Berg",
+    "range": "EXO.19.12-EXO.19.13",
+    "elements": [
+     {
+      "label": "Wer den Berg berührt, ob Vieh oder Mensch → Tod durch Steine oder Pfeile, keine Hand berührt ihn",
+      "ref": "EXO.19.12-EXO.19.13",
+      "role": "Übertretung"
+     },
+     {
+      "label": "Wenn das Widderhorn lang ertönt → sie dürfen auf den Berg steigen",
+      "ref": "EXO.19.13",
+      "role": "Freigabe"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "EXO.19.13",
+       "note": "Wer «sie» sind und wann das geschehen soll, ist offen (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.19.9",
+   "text_de": "JHWH will in einer dichten Wolke zu Mose kommen, damit das Volk hört, wenn er mit ihm redet, und auch ihm für immer glaubt.",
+   "reason_de": "Anfang (Kriterium 3): der Zweck des Kommens.",
+   "keywords": [
+    "in einer dichten Wolke",
+    "auch dir für immer glauben"
+   ]
+  },
+  {
+   "reference": "EXO.19.10-EXO.19.13",
+   "text_de": "Mose soll das Volk heute und morgen heiligen und ringsum eine Grenze ziehen, denn am dritten Tag wird JHWH herabsteigen; wer den Berg berührt, muss sterben.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): Vorbereitung und Grenze.",
+   "keywords": [
+    "heilige sie heute und morgen",
+    "am dritten Tag wird JHWH",
+    "Jeder, der den Berg berührt"
+   ],
+   "mode": "instruction"
+  },
+  {
+   "reference": "EXO.19.14-EXO.19.15",
+   "text_de": "Mose heiligt das Volk, sie waschen ihre Kleider, und er sagt, sie sollen in drei Tagen bereit sein.",
+   "reason_de": "Ausgang (Kriterium 3): Der Auftrag wird ausgeführt.",
+   "keywords": [
+    "sie wuschen ihre Kleider",
+    "Seid in drei Tagen bereit"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Zweite Meldung der Worte des Volkes an JHWH ([[EXO.19.9]]) – Wiederholung aus [[EXO.19.8]]"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-BERG"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.19.9-EXO.19.15",
+   "fingerprint": "54ebef9e74603ab1"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ankündigung, Weisungen und Ausführung vollständig und unterschieden; das Herabsteigen ist angekündigt, nicht berichtet; wer beim Widderhorn hinaufsteigen darf, ist als offen vermerkt.",
+  "changes_de": [
+   "Zusammenfassung (Hochdeutsch und Züritüütsch): Art der Strafe und «keine Hand» ([[EXO.19.13]]) ergänzt."
+  ]
+ }
+}

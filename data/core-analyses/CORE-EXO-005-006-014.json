@@ -1,0 +1,180 @@
+{
+ "id": "CORE-EXO-005-006-014",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.5.6-EXO.5.14",
+ "target": "TU-EXO-005-006-014",
+ "core_de": "Der Pharao lässt dem Volk kein Stroh mehr geben, verlangt aber gleich viele Ziegel; das Volk muss im ganzen Land Stoppeln suchen, und die israelitischen Aufseher werden geschlagen, weil die Menge nicht erreicht wird.",
+ "gist_de": "Der Pharao gibt den Israeliten kein Stroh mehr und verlangt trotzdem gleich viele Ziegel wie bisher.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Befehl – Weitergabe – Folgen",
+    "range": "EXO.5.6-EXO.5.14",
+    "elements": [
+     {
+      "label": "Der Pharao befiehlt: kein Stroh, gleich viele Ziegel",
+      "ref": "EXO.5.6-EXO.5.9",
+      "role": "Befehl",
+      "child": "s2"
+     },
+     {
+      "label": "Antreiber und Aufseher: «So spricht der Pharao»",
+      "ref": "EXO.5.10-EXO.5.11",
+      "role": "Weitergabe"
+     },
+     {
+      "label": "Das Volk sucht im ganzen Land Stoppeln",
+      "ref": "EXO.5.12",
+      "role": "Folge"
+     },
+     {
+      "label": "Die Antreiber drängen auf das Tagewerk",
+      "ref": "EXO.5.13",
+      "role": "Druck"
+     },
+     {
+      "label": "Die israelitischen Aufseher werden geschlagen",
+      "ref": "EXO.5.14",
+      "role": "Strafe"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ROLLE-KOENIG",
+       "to": "Antreiber und Aufseher",
+       "refs": [
+        "EXO.5.6-EXO.5.9"
+       ]
+      },
+      {
+       "who": "Antreiber und Aufseher",
+       "to": "das Volk",
+       "refs": [
+        "EXO.5.10-EXO.5.11"
+       ]
+      },
+      {
+       "who": "Antreiber",
+       "to": "das Volk",
+       "refs": [
+        "EXO.5.13"
+       ]
+      }
+     ],
+     "stance": [
+      {
+       "ref": "EXO.5.8-EXO.5.9",
+       "note": "«Faul» und «verlogene Worte» sind Vorwürfe des Pharaos, kein Urteil des Erzählers."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "So spricht",
+       "refs": [
+        "EXO.5.1",
+        "EXO.5.10"
+       ],
+       "role": "«So spricht JHWH» steht gegen «So spricht der Pharao»"
+      },
+      {
+       "word": "Stroh",
+       "refs": [
+        "EXO.5.7",
+        "EXO.5.10",
+        "EXO.5.11",
+        "EXO.5.12",
+        "EXO.5.13"
+       ],
+       "role": "trägt den Abschnitt"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Bisher ↔ jetzt",
+    "range": "EXO.5.7-EXO.5.8",
+    "elements": [
+     {
+      "label": "Stroh: bisher gegeben ↔ jetzt selbst suchen",
+      "ref": "EXO.5.7",
+      "role": "verändert"
+     },
+     {
+      "label": "Zahl der Ziegel: bisher ↔ jetzt gleich viele",
+      "ref": "EXO.5.8",
+      "role": "unverändert"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.5.6-EXO.5.9",
+   "text_de": "Der Pharao befiehlt, dem Volk kein Stroh mehr zu geben, aber die festgesetzte Zahl der Ziegel zu verlangen; er nennt sie faul, und die Arbeit soll schwer auf ihnen lasten.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); der Gegensatz bisher – jetzt steht in structure.",
+   "keywords": [
+    "nicht mehr wie bisher Stroh",
+    "die festgesetzte Zahl der Ziegel",
+    "Schwer soll die Arbeit"
+   ]
+  },
+  {
+   "reference": "EXO.5.10-EXO.5.14",
+   "text_de": "Die Antreiber und Aufseher geben den Befehl weiter; das Volk zerstreut sich im ganzen Land, um Stoppeln zu suchen, die Antreiber drängen, und die Aufseher der Israeliten werden geschlagen.",
+   "reason_de": "Wirkung und Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "zerstreute sich das Volk im ganzen Land Ägypten",
+    "die Antreiber drängten",
+    "wurden geschlagen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wiederholung des Befehls im Mund der Antreiber (5,10–11) – nur als Weitergabe genannt"
+ ],
+ "persons": [
+  "FIG-ROLLE-KOENIG",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.5.6-EXO.5.14",
+   "fingerprint": "b25baade4a5afe7e"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Befehl, Weitergabe und Folgen vollständig; der Gegensatz bisher – jetzt stimmt; «faul» und «verlogene Worte» sind als Vorwürfe des Pharaos gekennzeichnet.",
+  "changes_de": [
+   "speakers: In 5,13 reden nur die Antreiber; getrennt erfasst."
+  ]
+ }
+}

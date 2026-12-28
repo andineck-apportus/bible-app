@@ -209,7 +209,7 @@ Die Linie folgt Matthäus; wo Lukas abweicht, steht es dabei. Auch `sprachen.txt
 ## Grenzen
 
 - Der Stammbaum ist eine Auswahl, kein vollständiges Verzeichnis. «Keine Kinder genannt» meint diese Auswahl.
-- Bibeltext gibt es erst für neunzehn ganze Bücher; darum bleiben viele Querverweise ins Alte Testament ohne Text.
+- Bibeltext gibt es erst für zwanzig ganze Bücher; darum bleiben viele Querverweise ins Alte Testament ohne Text.
 
 - Die Suche im Text findet nur Bücher, die in dieser Sitzung schon offen waren; Titel, Menschen und Orte findet sie überall.
 - Offline: iPhone und iPad zeigen auf dem Startbildschirm kein SVG als Zeichen, sondern ein Bild der Seite. Browser dürfen Gespeichertes

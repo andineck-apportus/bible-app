@@ -1,0 +1,245 @@
+{
+ "id": "CORE-EXO-018-001-012",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.18.1-EXO.18.12",
+ "target": "TU-EXO-018-001-012",
+ "core_de": "Jitro, der Priester von Midian und Schwiegervater Moses, kommt mit Zippora und ihren zwei Söhnen zu Mose an den Berg Gottes; als er hört, wie JHWH Israel gerettet hat, preist er JHWH, bekennt, dass er grösser ist als alle Götter, und isst mit Aaron und den Ältesten vor Gott Brot.",
+ "gist_de": "Jitro bringt Zippora und ihre Söhne zu Mose, hört von der Rettung Israels und bekennt, dass JHWH grösser ist als alle Götter.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Hören – Kommen – Erzählen – Bekennen – Mahl",
+    "range": "EXO.18.1-EXO.18.12",
+    "elements": [
+     {
+      "label": "Jitro hört, dass JHWH Israel herausgeführt hat",
+      "ref": "EXO.18.1",
+      "role": "Anlass"
+     },
+     {
+      "label": "Er bringt Zippora und ihre zwei Söhne zu Mose",
+      "ref": "EXO.18.2-EXO.18.6",
+      "role": "Kommen",
+      "child": "s2"
+     },
+     {
+      "label": "Mose geht ihm entgegen und küsst ihn",
+      "ref": "EXO.18.7",
+      "role": "Begrüssung"
+     },
+     {
+      "label": "Mose erzählt von Mühsal und Rettung",
+      "ref": "EXO.18.8",
+      "role": "Bericht"
+     },
+     {
+      "label": "Jitro freut sich und preist JHWH: grösser als alle Götter",
+      "ref": "EXO.18.9-EXO.18.11",
+      "role": "Bekenntnis",
+      "child": "s3"
+     },
+     {
+      "label": "Opfer für Gott; Aaron und die Ältesten essen mit ihm vor Gott Brot",
+      "ref": "EXO.18.12",
+      "role": "Mahl"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Jitro",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.18.6",
+        "EXO.18.10-EXO.18.11"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "Jitro",
+       "refs": [
+        "EXO.18.8"
+       ],
+       "note": "Moses Bericht ist nur zusammengefasst."
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.18.1-EXO.18.5",
+        "EXO.18.7-EXO.18.9",
+        "EXO.18.12"
+       ]
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "EXO.18.11",
+       "note": "Der Schluss von Jitros Satz ist schwierig (Entscheid beim Vers)."
+      },
+      {
+       "ref": "EXO.18.12",
+       "note": "Der Text sagt nur, dass Jitro die Opfer nahm; ob er selbst opferte, bleibt offen (Entscheid beim Vers)."
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "EXO.18.5",
+       "note": "Der Berg Gottes ist hier schon genannt; die Ankunft am Sinai erzählt erst [[EXO.19.1-EXO.19.2]]."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Zwei Söhne: Name und Erklärung",
+    "range": "EXO.18.3-EXO.18.4",
+    "elements": [
+     {
+      "label": "Gerschom: ein Fremder in einem fremden Land",
+      "ref": "EXO.18.3",
+      "role": "Name und Grund"
+     },
+     {
+      "label": "Eliëser: der Gott meines Vaters war meine Hilfe",
+      "ref": "EXO.18.4",
+      "role": "Name und Grund"
+     }
+    ],
+    "features": {
+     "wordplay": [
+      {
+       "ref": "EXO.18.3",
+       "word": "Gerschom",
+       "note": "Der Name klingt an das hebräische Wort für «Fremder» an."
+      },
+      {
+       "ref": "EXO.18.4",
+       "word": "Eliëser",
+       "note": "Der Name heisst «Mein Gott ist Hilfe»."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "cause",
+    "subtype": "Rettung → Freude und Lob → Erkenntnis",
+    "range": "EXO.18.9-EXO.18.11",
+    "elements": [
+     {
+      "label": "JHWH hat Israel aus der Hand der Ägypter gerettet",
+      "ref": "EXO.18.9",
+      "role": "Grund"
+     },
+     {
+      "label": "Jitro freut sich: «Gepriesen sei JHWH»",
+      "ref": "EXO.18.9-EXO.18.10",
+      "role": "Lob"
+     },
+     {
+      "label": "«Jetzt weiss ich, dass JHWH grösser ist als alle Götter»",
+      "ref": "EXO.18.11",
+      "role": "Erkenntnis"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "retten",
+       "refs": [
+        "EXO.18.4",
+        "EXO.18.8",
+        "EXO.18.9",
+        "EXO.18.10"
+       ],
+       "role": "trägt Bericht und Lob"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.18.1-EXO.18.7",
+   "text_de": "Jitro hört, was Gott für Israel getan hat, und kommt mit Zippora und ihren Söhnen Gerschom und Eliëser zu Mose an den Berg Gottes; Mose geht ihm entgegen und küsst ihn.",
+   "reason_de": "Anfang (Kriterium 3): Anlass und Begegnung.",
+   "keywords": [
+    "der Schwiegervater Moses",
+    "Gerschom",
+    "Eliëser",
+    "verneigte sich und küsste ihn"
+   ]
+  },
+  {
+   "reference": "EXO.18.8-EXO.18.11",
+   "text_de": "Mose erzählt von der Mühsal und von der Rettung; Jitro freut sich, preist JHWH und sagt, jetzt wisse er, dass JHWH grösser ist als alle Götter.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1) und ist der Höhepunkt in wörtlicher Rede (Kriterium 2).",
+   "keywords": [
+    "Gepriesen sei JHWH",
+    "Jetzt weiss ich",
+    "grösser ist als alle Götter"
+   ]
+  },
+  {
+   "reference": "EXO.18.12",
+   "text_de": "Jitro nimmt ein Brandopfer und Schlachtopfer für Gott, und Aaron und die Ältesten essen mit ihm vor Gott Brot.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "ein Brandopfer und Schlachtopfer für Gott",
+    "vor Gott Brot zu essen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Mehrfache Verwandtschaftsangaben ([[EXO.18.1-EXO.18.6]]) – Wiederholung",
+  "Jitros Botschaft vor der Ankunft ([[EXO.18.6]]) – Übergang"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GOTT",
+  "FIG-AARON",
+  "FIG-GRUPPE-AELTESTE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE",
+  "FIG-ORT-BERG"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.18.1-EXO.18.12",
+   "fingerprint": "08e80669fa74e9bc"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Hören, Kommen, Begrüssung, Bericht, Bekenntnis und Mahl vollständig; Namen der Söhne mit ihrer Erklärung richtig zugeordnet; offen bleibt wie im Text, ob Jitro selbst opferte.",
+  "changes_de": []
+ }
+}

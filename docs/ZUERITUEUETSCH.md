@@ -185,6 +185,15 @@ Eigenname ist (z. B. Buchtitel); im Bibeltext nicht.
   k wie `Umkehr` (`Heimkehr`, `Rückkehr`); Adjektiv zu Chile `chirchlich`. Nachgestellte betonte Partikel lang (`vo dört
   uus`). Kein Gleit-n nach Verben ausser `cha` vor er/es/em/en.
 
+**Festlegungen aus 2. Mose (2026-12-28, nach dem überwiegenden Gebrauch im Bestand; muttersprachlich nicht geprüft):**
+- **Richtungswörter vor dem Verb:** `ine` (hinein) getrennt (`ine gaa`, `ine stelle`, `ine schütte`); `use-`, `ufe-`, `abe-`, `häre-`,
+  `zrugg-` zusammen (`usegaa`, `ufestiige`, `häretrete`, `zruggchoo`).
+- **Sächliches Adjektiv nach `s` ohne -e:** `s heilig Salböl`, `s bitter Wasser`, `s ganz Volk`, `s gosse Chalb` (nicht «s heilige
+  Salböl»).
+- **`wo s` und `won es`:** `wo s` beim Fürwort (`wo s gseh hät`), `won es` nur vor dem unbestimmten Artikel (`won es Chind`).
+- Einheitlich: `schwär`, `stärcher`/`Sterchi`, `Fehler`, `Befehl`, `Biispil`, `Läsart`, `rächne`, `Wiirauch`, `Bärg`.
+- צִוָּה mit Infinitiv: `wo JHWH befohle hät z mache` (nicht «zum Mache befohle hät»).
+
 **Name (Andi, 2026-11-21):** `Züritüütsch`, `tüütsch`, `Hochtüütsch` mit t (Gallmann; so heissen auch die Zürcher
 Bibelausgaben von Weber und Boesch und Schobingers Grammatik). Fester Name, geht der Regel 1.9 vor.
 

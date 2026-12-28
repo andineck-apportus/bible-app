@@ -1,0 +1,184 @@
+{
+ "id": "CORE-EXO-014-026-031",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EXO.14.26-EXO.14.31",
+ "target": "TU-EXO-014-026-031",
+ "core_de": "Auf JHWHs Befehl streckt Mose die Hand aus, und das Wasser kommt zurück und bedeckt das ganze Heer des Pharaos; so rettet JHWH Israel, und das Volk fürchtet JHWH und glaubt an ihn und an seinen Knecht Mose.",
+ "gist_de": "Das Wasser kommt zurück und bedeckt das Heer des Pharaos; JHWH rettet Israel, und das Volk glaubt an ihn und an seinen Knecht Mose.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Rückkehr des Wassers – Rettung – Glaube",
+    "range": "EXO.14.26-EXO.14.31",
+    "elements": [
+     {
+      "label": "Auf JHWHs Befehl streckt Mose seine Hand über das Meer aus",
+      "ref": "EXO.14.26-EXO.14.27",
+      "role": "Befehl und Ausführung"
+     },
+     {
+      "label": "Ägypter und Israeliten im Meer",
+      "ref": "EXO.14.27-EXO.14.29",
+      "role": "Ausgang",
+      "child": "s2"
+     },
+     {
+      "label": "JHWH rettet Israel aus der Hand der Ägypter",
+      "ref": "EXO.14.30",
+      "role": "Rettung"
+     },
+     {
+      "label": "Was Israel sieht und wie es antwortet",
+      "ref": "EXO.14.30-EXO.14.31",
+      "role": "Wirkung",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "EXO.14.26"
+       ]
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "EXO.14.27-EXO.14.31"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "sehen",
+       "refs": [
+        "EXO.14.13",
+        "EXO.14.30",
+        "EXO.14.31"
+       ],
+       "role": "Mose hat gesagt: seht die Rettung JHWHs; jetzt sieht Israel die toten Ägypter und JHWHs grosse Hand"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "EXO.4.31",
+       "note": "Schon dort glaubt das Volk; hier glaubt es an JHWH und an Mose."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Ägypter ↔ Israeliten",
+    "range": "EXO.14.27-EXO.14.29",
+    "elements": [
+     {
+      "label": "Ägypter: Das Wasser bedeckt Streitwagen und Reiter; nicht ein einziger bleibt übrig",
+      "ref": "EXO.14.27-EXO.14.28",
+      "role": "Ägypter"
+     },
+     {
+      "label": "Israeliten: Sie gehen auf dem Trockenen mitten durch das Meer",
+      "ref": "EXO.14.29",
+      "role": "Israeliten"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "cause",
+    "subtype": "sehen → fürchten → glauben",
+    "range": "EXO.14.30-EXO.14.31",
+    "elements": [
+     {
+      "label": "Israel sieht die toten Ägypter und die grosse Hand JHWHs",
+      "ref": "EXO.14.30-EXO.14.31",
+      "role": "sehen"
+     },
+     {
+      "label": "Das Volk fürchtet JHWH",
+      "ref": "EXO.14.31",
+      "role": "fürchten"
+     },
+     {
+      "label": "Sie glauben an JHWH und an seinen Knecht Mose",
+      "ref": "EXO.14.31",
+      "role": "glauben"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EXO.14.26-EXO.14.28",
+   "text_de": "Mose streckt die Hand aus, das Meer kehrt zurück, und JHWH schüttelt die Ägypter mitten ins Meer; nicht ein einziger von ihnen bleibt übrig.",
+   "reason_de": "Ausgang für die Ägypter (Kriterien 1 und 3).",
+   "keywords": [
+    "das Wasser kam zurück und bedeckte die Streitwagen",
+    "schüttelte die Ägypter mitten ins Meer",
+    "Nicht ein einziger von ihnen"
+   ]
+  },
+  {
+   "reference": "EXO.14.29-EXO.14.31",
+   "text_de": "Israel geht auf dem Trockenen hindurch; JHWH rettet es, und das Volk sieht seine grosse Hand, fürchtet JHWH und glaubt an ihn und an Mose.",
+   "reason_de": "Trägt die Kernaussage (Kriterien 1 und 2): Schluss der Erzählung.",
+   "keywords": [
+    "rettete JHWH an jenem Tag Israel",
+    "die grosse Hand",
+    "glaubten an JHWH und an seinen Knecht Mose"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass das Wasser für die Israeliten eine Mauer ist (14,29) – Wiederholung aus 14,22"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-ROLLE-KOENIG"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EXO.14.26-EXO.14.31",
+   "fingerprint": "5d6124e01735099a"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Befehl, Rückkehr des Wassers, Gegensatz Ägypter und Israeliten, Rettung und Glaube vollständig; «sehen» an den drei Stellen und [[EXO.4.31]] nachgelesen. Hochdeutsch und Züritüütsch ohne Befund.",
+  "changes_de": []
+ }
+}
