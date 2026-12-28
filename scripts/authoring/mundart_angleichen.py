@@ -23,7 +23,8 @@ VERSCHMELZUNG = {("a", "s"): "as", ("i", "s"): "is", ("vo", "eme"): "vomene", ("
 WILL = re.compile(r"\b([Ww])ill\b")
 # Partizip ohne eindeutiges Hilfsverb davor («und bi füfzäh Täg bi ihm bliibe»)
 EINZELN = [("und bi füfzäh Täg bi ihm bliibe", "und bi füfzäh Täg bi ihm blibe")]
-MARKE = re.compile(r"(\[[^\]]*\]\{[\d,-]+\}|~[\d,-]+\([^)]*\))")
+# Teile eines zusammengeschriebenen Worts («vorus{3}[gschickt]{4}») sind keine eigenen Wörter und bleiben, wie sie sind.
+MARKE = re.compile(r"(\w+\{[\d,-]+\}(?=[\[\w])|\[[^\]]*\]\{[\d,-]+\}|~[\d,-]+\([^)]*\))")
 
 
 def text(t, bindewort=False):
@@ -46,7 +47,7 @@ def auszeichnung(t):
     teile = MARKE.split(t)
     for i, s in enumerate(teile):
         if i % 2:
-            teile[i] = s if s.startswith("~") else text(s)
+            teile[i] = s if s[0] not in "[" else text(s)
         else:
             teile[i] = re.sub(r"\b([Ii]ne (?:z )?[a-zäöü]+)(\{[\d,-]+\})", r"[\1]\2", text(s))
     # «bin ich», «chan ich» auch über die Wortnummern hinweg («Bi{2} ich{2}»)
