@@ -1,0 +1,175 @@
+{
+ "id": "CORE-2SA-015-001-006",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.15.1-2SA.15.6",
+ "target": "TU-2SA-015-001-006",
+ "core_de": "Absalom ruft am Weg zum Tor die Leute zu sich, die mit einem Rechtsstreit zum König kommen, sagt ihnen, beim König höre sie niemand an, und stiehlt so das Herz der Männer Israels.",
+ "gist_de": "Absalom redet mit allen, die mit einem Rechtsstreit zum König kommen, und küsst sie; so stiehlt er das Herz der Männer Israels.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftreten – Gespräch am Tor – Wirkung",
+    "range": "2SA.15.1-2SA.15.6",
+    "elements": [
+     {
+      "label": "Absalom beschafft sich einen Wagen, Pferde und fünfzig Mann, die vor ihm herlaufen",
+      "ref": "2SA.15.1",
+      "role": "Auftreten"
+     },
+     {
+      "label": "Absalom stellt sich früh an den Weg zum Tor und redet mit allen, die einen Rechtsstreit haben",
+      "ref": "2SA.15.2-2SA.15.4",
+      "role": "Gespräch",
+      "child": "s2"
+     },
+     {
+      "label": "Wer sich vor ihm verneigen will, den hält er fest und küsst ihn",
+      "ref": "2SA.15.5",
+      "role": "Kuss"
+     },
+     {
+      "label": "So macht er es mit ganz Israel und stiehlt das Herz der Männer Israels",
+      "ref": "2SA.15.6",
+      "role": "Wirkung"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.15.6",
+        "2SA.15.13"
+       ],
+       "word": "das Herz der Männer Israels",
+       "role": "beim Erzähler am Schluss des Abschnitts und in der Meldung an David"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.14.33"
+       ],
+       "note": "Unmittelbar davor küsst der König Absalom."
+      },
+      {
+       "refs": [
+        "1KI.1.5"
+       ],
+       "note": "Auch Adonija, ein anderer Sohn Davids, beschafft sich Wagen und fünfzig Mann, die vor ihm herlaufen."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Was sich jedes Mal wiederholt",
+    "range": "2SA.15.2-2SA.15.4",
+    "elements": [
+     {
+      "label": "Absalom: Aus welcher Stadt bist du?",
+      "ref": "2SA.15.2",
+      "role": "Frage"
+     },
+     {
+      "label": "Der Mann: Dein Knecht ist aus einem der Stämme Israels",
+      "ref": "2SA.15.2",
+      "role": "Antwort"
+     },
+     {
+      "label": "Absalom: Deine Worte sind gut und richtig, aber beim König hört dich niemand an",
+      "ref": "2SA.15.3",
+      "role": "Behauptung"
+     },
+     {
+      "label": "Absalom: Wenn mich doch jemand als Richter einsetzte! Ich würde jedem Recht verschaffen",
+      "ref": "2SA.15.4",
+      "role": "Wunsch"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.15.2-2SA.15.4"
+       ],
+       "who": "FIG-ABSALOM",
+       "to": "jeder, der mit einem Rechtsstreit zum König kommt"
+      }
+     ],
+     "stance": [
+      {
+       "ref": "2SA.15.3",
+       "note": "Behauptung Absaloms; der Erzähler bestätigt sie nicht."
+      }
+     ],
+     "modality": [
+      {
+       "ref": "2SA.15.4",
+       "kind": "Wunsch",
+       "note": "Absalom ist nicht Richter; er sagt, was er tun würde."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.15.1-2SA.15.4",
+   "text_de": "Absalom stellt sich früh an den Weg zum Tor, sagt den Leuten, beim König höre sie niemand an, und wünscht sich, Richter im Land zu sein.",
+   "reason_de": "Absaloms Worte zeigen, worauf er hinauswill (Kriterien 1 und 2).",
+   "keywords": [
+    "an den Weg zum Tor",
+    "beim König hört dich niemand an",
+    "als Richter im Land einsetzte"
+   ]
+  },
+  {
+   "reference": "2SA.15.5-2SA.15.6",
+   "text_de": "Absalom küsst jeden, der sich vor ihm verneigen will, und stiehlt das Herz der Männer Israels.",
+   "reason_de": "Der Erzähler fasst das Ergebnis zusammen (Kriterien 1 und 2).",
+   "keywords": [
+    "hielt ihn fest und küsste ihn",
+    "Absalom stahl das Herz der Männer Israels"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob beim König wirklich niemand die Leute anhört (15,3) – das sagt nur Absalom, nicht der Erzähler"
+ ],
+ "persons": [
+  "FIG-ABSALOM",
+  "FIG-DAVID",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-STADTTOR"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.15.1-2SA.15.6",
+   "fingerprint": "68615322f179f636"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

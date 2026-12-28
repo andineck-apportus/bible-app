@@ -1,0 +1,182 @@
+{
+ "id": "CORE-2SA-013-008-014",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.13.8-2SA.13.14",
+ "target": "TU-2SA-013-008-014",
+ "core_de": "Tamar geht zu Amnon und bereitet ihm das Essen zu; er packt sie, und obwohl sie Nein sagt und ihn bittet, mit dem König zu reden, tut er ihr Gewalt an und schläft mit ihr.",
+ "gist_de": "Tamar bringt Amnon das Essen in die Kammer; sie sagt Nein zu ihm, aber er will nicht auf sie hören und tut ihr Gewalt an.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Essen – Kammer – Widerspruch – Gewalt",
+    "range": "2SA.13.8-2SA.13.14",
+    "elements": [
+     {
+      "label": "Tamar geht in Amnons Haus und macht vor seinen Augen Kuchen; er weigert sich zu essen",
+      "ref": "2SA.13.8-2SA.13.9",
+      "role": "Essen"
+     },
+     {
+      "label": "Amnon lässt alle hinausgehen und das Essen in die Kammer bringen",
+      "ref": "2SA.13.9-2SA.13.10",
+      "role": "allein"
+     },
+     {
+      "label": "Amnon packt Tamar: «Komm, schlaf mit mir, meine Schwester!»",
+      "ref": "2SA.13.11",
+      "role": "Forderung"
+     },
+     {
+      "label": "Tamar sagt Nein",
+      "ref": "2SA.13.12-2SA.13.13",
+      "role": "Widerspruch",
+      "child": "s2"
+     },
+     {
+      "label": "Amnon will nicht auf sie hören; er ist stärker als sie, tut ihr Gewalt an und schläft mit ihr",
+      "ref": "2SA.13.14",
+      "role": "Gewalt"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.13.9-2SA.13.11"
+       ],
+       "who": "FIG-AMNON",
+       "to": "die Leute im Haus und Tamar"
+      },
+      {
+       "refs": [
+        "2SA.13.12-2SA.13.13"
+       ],
+       "who": "Tamar",
+       "to": "FIG-AMNON"
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.13.12",
+        "2SA.13.14",
+        "2SA.13.22",
+        "2SA.13.32"
+       ],
+       "word": "Gewalt antun",
+       "role": "in Tamars Bitte, bei der Tat und später zweimal im Rückblick"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Was Tamar sagt",
+    "range": "2SA.13.12-2SA.13.13",
+    "elements": [
+     {
+      "label": "Nein, mein Bruder! Tu mir keine Gewalt an!",
+      "ref": "2SA.13.12",
+      "role": "Bitte"
+     },
+     {
+      "label": "So etwas tut man nicht in Israel; begeh diese Schandtat nicht!",
+      "ref": "2SA.13.12",
+      "role": "Sitte"
+     },
+     {
+      "label": "Wohin soll ich meine Schande tragen?",
+      "ref": "2SA.13.13",
+      "role": "Folge für Tamar"
+     },
+     {
+      "label": "Du wärst wie einer der Törichten in Israel",
+      "ref": "2SA.13.13",
+      "role": "Folge für Amnon"
+     },
+     {
+      "label": "Rede doch mit dem König! Denn er wird mich dir nicht vorenthalten",
+      "ref": "2SA.13.13",
+      "role": "Ausweg"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "GEN.34.7"
+       ],
+       "note": "Auch dort steht über Dina: eine Schandtat in Israel, so etwas tut man nicht."
+      }
+     ],
+     "modality": [
+      {
+       "ref": "2SA.13.12-2SA.13.13",
+       "kind": "Bitte",
+       "note": "Bitten, Fragen und Begründungen; nichts davon hält Amnon auf."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.13.8-2SA.13.11",
+   "text_de": "Tamar macht Amnon Kuchen; er schickt alle hinaus, lässt sich das Essen in die Kammer bringen und packt sie.",
+   "reason_de": "Amnon sorgt dafür, dass er mit Tamar allein ist (Kriterium 3).",
+   "keywords": [
+    "Schickt alle von mir hinaus",
+    "Bring das Essen in die Kammer",
+    "Da packte er sie"
+   ]
+  },
+  {
+   "reference": "2SA.13.12-2SA.13.14",
+   "text_de": "Tamar sagt Nein: So etwas tut man nicht in Israel, und er solle mit dem König reden; Amnon hört nicht auf sie und tut ihr Gewalt an.",
+   "reason_de": "Tamars Widerspruch in wörtlicher Rede und Amnons Tat: der Höhepunkt (Kriterien 1 und 2).",
+   "keywords": [
+    "Tu mir keine Gewalt an",
+    "so etwas tut man nicht in Israel",
+    "Rede doch mit dem König",
+    "er tat ihr Gewalt an"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wie Tamar den Teig zubereitet (13,8) – Ablauf",
+  "Ob der König Tamar wirklich Amnon gegeben hätte (13,13) – der Text sagt es nicht"
+ ],
+ "persons": [
+  "FIG-AMNON",
+  "FIG-DAVID"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.13.8-2SA.13.14",
+   "fingerprint": "cd529466ba96bea5"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

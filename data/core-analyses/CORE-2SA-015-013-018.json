@@ -1,0 +1,302 @@
+{
+ "id": "CORE-2SA-015-013-018",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.15.13-2SA.15.18",
+ "target": "TU-2SA-015-013-018",
+ "core_de": "David erfährt, dass das Herz der Männer Israels Absalom folgt, und flieht mit seinem ganzen Haus und dem ganzen Volk aus Jerusalem; zehn Nebenfrauen lässt er zurück.",
+ "gist_de": "David hört, dass das Herz der Männer Israels Absalom folgt, und flieht mit seinem ganzen Haus und seinen Knechten aus Jerusalem.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Meldung – Entschluss – Auszug – Vorbeizug",
+    "range": "2SA.15.13-2SA.15.18",
+    "elements": [
+     {
+      "label": "Ein Bote zu David: «Das Herz der Männer Israels folgt Absalom.»",
+      "ref": "2SA.15.13",
+      "role": "Meldung"
+     },
+     {
+      "label": "David sagt seinen Knechten, dass sie fliehen wollen",
+      "ref": "2SA.15.14",
+      "role": "Entschluss",
+      "child": "s2"
+     },
+     {
+      "label": "Die Knechte sind bereit zu allem, was der König entscheidet",
+      "ref": "2SA.15.15",
+      "role": "Zustimmung"
+     },
+     {
+      "label": "Der König zieht mit seinem ganzen Haus hinaus; zehn Nebenfrauen sollen das Haus bewachen",
+      "ref": "2SA.15.16",
+      "role": "Auszug"
+     },
+     {
+      "label": "Sie bleiben beim letzten Haus stehen",
+      "ref": "2SA.15.17",
+      "role": "Halt"
+     },
+     {
+      "label": "Am König ziehen vorbei: alle seine Knechte, die Keretiter, die Peletiter und sechshundert Gatiter",
+      "ref": "2SA.15.18",
+      "role": "Vorbeizug"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.15.13"
+       ],
+       "who": "ein Bote",
+       "to": "FIG-DAVID"
+      },
+      {
+       "refs": [
+        "2SA.15.14"
+       ],
+       "who": "FIG-DAVID",
+       "to": "seine Knechte in Jerusalem"
+      },
+      {
+       "refs": [
+        "2SA.15.15"
+       ],
+       "who": "die Knechte des Königs",
+       "to": "FIG-DAVID"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.16.21-2SA.16.22",
+        "2SA.20.3"
+       ],
+       "note": "Was mit den zehn Nebenfrauen geschieht, erzählt das Buch später."
+      },
+      {
+       "refs": [
+        "2SA.8.18"
+       ],
+       "note": "Dort werden die Keretiter und Peletiter neben Benaja genannt."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Aufforderung – Begründung",
+    "range": "2SA.15.14",
+    "elements": [
+     {
+      "label": "Für uns gibt es kein Entrinnen vor Absalom → Steht auf, wir wollen fliehen!",
+      "ref": "2SA.15.14",
+      "role": "Begründung"
+     },
+     {
+      "label": "Sonst holt Absalom uns ein, bringt das Unheil über uns und schlägt die Stadt mit dem Schwert → Beeilt euch und geht!",
+      "ref": "2SA.15.14",
+      "role": "sonst"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "2SA.15.14",
+       "kind": "Befürchtung",
+       "note": "David sagt, was sonst geschehen würde."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.15.13-2SA.15.15",
+   "text_de": "Ein Bote meldet, dass das Herz der Männer Israels Absalom folgt; David will sofort fliehen, und seine Knechte sind bereit.",
+   "reason_de": "Wendepunkt: Der König verlässt seine Stadt (Kriterien 1 und 2).",
+   "keywords": [
+    "Das Herz der Männer Israels folgt Absalom",
+    "wir wollen fliehen",
+    "hier sind deine Knechte"
+   ]
+  },
+  {
+   "reference": "2SA.15.16-2SA.15.18",
+   "text_de": "Der König zieht mit seinem ganzen Haus hinaus und lässt zehn Nebenfrauen zurück; beim letzten Haus ziehen alle seine Knechte an ihm vorbei.",
+   "reason_de": "Der Auszug und wer mitgeht (Kriterium 3).",
+   "keywords": [
+    "liess zehn Nebenfrauen zurück",
+    "beim letzten Haus",
+    "alle Gatiter"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob mit «beim letzten Haus» (15,17) ein Ortsname gemeint ist – unsicher; Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-ABSALOM",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.15.13-2SA.15.18",
+   "fingerprint": "bf4fbbf0361ed25c"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "omitted_de": [
+     "Ob «das letzte Haus» (15,17) ein Ortsname ist – unsicher; Entscheid beim Vers"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Meldung – Entschluss – Auszug – Vorbeizug",
+       "range": "2SA.15.13-2SA.15.18",
+       "elements": [
+        {
+         "label": "Ein Bote zu David: «Das Herz der Männer Israels folgt Absalom.»",
+         "ref": "2SA.15.13",
+         "role": "Meldung"
+        },
+        {
+         "label": "David sagt seinen Knechten, dass sie fliehen wollen",
+         "ref": "2SA.15.14",
+         "role": "Entschluss",
+         "child": "s2"
+        },
+        {
+         "label": "Die Knechte sind bereit zu allem, was der König entscheidet",
+         "ref": "2SA.15.15",
+         "role": "Zustimmung"
+        },
+        {
+         "label": "Der König zieht mit seinem ganzen Haus hinaus; zehn Nebenfrauen sollen das Haus bewachen",
+         "ref": "2SA.15.16",
+         "role": "Auszug"
+        },
+        {
+         "label": "Sie bleiben beim letzten Haus stehen",
+         "ref": "2SA.15.17",
+         "role": "Halt"
+        },
+        {
+         "label": "Am König ziehen vorbei: alle seine Knechte, die Keretiter, die Peletiter und sechshundert Gatiter",
+         "ref": "2SA.15.18",
+         "role": "Vorbeizug"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "refs": [
+           "2SA.15.13"
+          ],
+          "who": "ein Bote",
+          "to": "FIG-DAVID"
+         },
+         {
+          "refs": [
+           "2SA.15.14"
+          ],
+          "who": "FIG-DAVID",
+          "to": "seine Knechte in Jerusalem"
+         },
+         {
+          "refs": [
+           "2SA.15.15"
+          ],
+          "who": "die Knechte des Königs",
+          "to": "FIG-DAVID"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "2SA.16.21-2SA.16.22",
+           "2SA.20.3"
+          ],
+          "note": "Was mit den zehn Nebenfrauen geschieht, erzählt das Buch später."
+         },
+         {
+          "refs": [
+           "2SA.8.18"
+          ],
+          "note": "Dort sind die Keretiter und Peletiter zum ersten Mal genannt."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "Aufforderung – Begründung",
+       "range": "2SA.15.14",
+       "elements": [
+        {
+         "label": "Für uns gibt es kein Entrinnen vor Absalom → Steht auf, wir wollen fliehen!",
+         "ref": "2SA.15.14",
+         "role": "Begründung"
+        },
+        {
+         "label": "Sonst holt Absalom uns ein, bringt das Unheil über uns und schlägt die Stadt mit dem Schwert → Beeilt euch und geht!",
+         "ref": "2SA.15.14",
+         "role": "sonst"
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "ref": "2SA.15.14",
+          "kind": "Befürchtung",
+          "note": "David sagt, was sonst geschehen würde."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

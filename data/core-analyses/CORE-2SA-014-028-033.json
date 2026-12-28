@@ -1,0 +1,181 @@
+{
+ "id": "CORE-2SA-014-028-033",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.14.28-2SA.14.33",
+ "target": "TU-2SA-014-028-033",
+ "core_de": "Absalom wohnt zwei volle Jahre in Jerusalem, ohne das Gesicht des Königs zu sehen; weil Joab nicht zu ihm kommt, lässt er dessen Feld anzünden und verlangt, zum König zu kommen, und der König küsst ihn.",
+ "gist_de": "Nach zwei Jahren in Jerusalem lässt Absalom das Feld Joabs anzünden, damit Joab ihn zum König bringt; der König ruft Absalom und küsst ihn.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Warten – Brand – Forderung – Kuss",
+    "range": "2SA.14.28-2SA.14.33",
+    "elements": [
+     {
+      "label": "Absalom wohnt zwei volle Jahre in Jerusalem und sieht das Gesicht des Königs nicht",
+      "ref": "2SA.14.28",
+      "role": "Warten"
+     },
+     {
+      "label": "Absalom schickt zweimal zu Joab, aber Joab will nicht kommen",
+      "ref": "2SA.14.29",
+      "role": "vergeblich"
+     },
+     {
+      "label": "Absaloms Knechte zünden auf seinen Befehl das Stück Feld Joabs mit der Gerste an",
+      "ref": "2SA.14.30",
+      "role": "Brand"
+     },
+     {
+      "label": "Joab kommt und fragt, und Absalom antwortet",
+      "ref": "2SA.14.31-2SA.14.32",
+      "role": "Gespräch",
+      "child": "s2"
+     },
+     {
+      "label": "Joab geht zum König und berichtet es ihm; der König ruft Absalom",
+      "ref": "2SA.14.33",
+      "role": "Vermittlung"
+     },
+     {
+      "label": "Absalom verneigt sich vor dem König, und der König küsst ihn",
+      "ref": "2SA.14.33",
+      "role": "Begegnung"
+     }
+    ],
+    "features": {
+     "chronology": [
+      {
+       "ref": "2SA.14.28",
+       "note": "Zwei volle Jahre nach der Rückkehr aus Geschur."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.14.24"
+       ],
+       "note": "Dort hat der König gesagt, Absalom solle sein Gesicht nicht sehen."
+      },
+      {
+       "refs": [
+        "2SA.15.5"
+       ],
+       "note": "Dort küsst Absalom die Leute, die zum König kommen."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "2SA.14.30",
+       "note": "Septuaginta und Vulgata erzählen dazu, dass Joabs Knechte ihm den Brand meldeten."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Joabs Frage – Absaloms Forderung",
+    "range": "2SA.14.31-2SA.14.32",
+    "elements": [
+     {
+      "label": "Joab: Warum haben deine Knechte mein Stück Feld angezündet?",
+      "ref": "2SA.14.31",
+      "role": "Frage"
+     },
+     {
+      "label": "Absalom: Ich habe dich rufen lassen, um dich zum König zu schicken; ich lasse ihn fragen, warum ich von Geschur gekommen bin",
+      "ref": "2SA.14.32",
+      "role": "Antwort"
+     },
+     {
+      "label": "Absalom: Jetzt will ich das Gesicht des Königs sehen",
+      "ref": "2SA.14.32",
+      "role": "Forderung"
+     },
+     {
+      "label": "Absalom: Und wenn Schuld an mir ist, soll er mich töten!",
+      "ref": "2SA.14.32",
+      "role": "Bedingung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.14.31"
+       ],
+       "who": "Joab",
+       "to": "FIG-ABSALOM"
+      },
+      {
+       "refs": [
+        "2SA.14.32"
+       ],
+       "who": "FIG-ABSALOM",
+       "to": "Joab"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.14.28-2SA.14.31",
+   "text_de": "Zwei volle Jahre sieht Absalom das Gesicht des Königs nicht; als Joab zweimal nicht kommen will, lässt er dessen Feld anzünden.",
+   "reason_de": "Absaloms Mittel, um Joab zum Kommen zu bringen (Kriterien 1 und 3).",
+   "keywords": [
+    "zwei volle Jahre",
+    "Aber Joab wollte nicht zu ihm kommen",
+    "zündeten das Stück Feld an"
+   ]
+  },
+  {
+   "reference": "2SA.14.32-2SA.14.33",
+   "text_de": "Absalom will das Gesicht des Königs sehen; Joab berichtet es dem König, und der König küsst Absalom.",
+   "reason_de": "Ziel des Abschnitts und Ausgang des Kapitels (Kriterien 1, 2 und 3).",
+   "keywords": [
+    "jetzt will ich das Gesicht des Königs sehen",
+    "der König küsste Absalom"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Warum Joab nicht zu Absalom kommen will (14,29) – der Text sagt es nicht",
+  "Ob der Kuss des Königs eine Aussöhnung bedeutet (14,33) – der Text deutet ihn nicht"
+ ],
+ "persons": [
+  "FIG-ABSALOM",
+  "FIG-DAVID"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.14.28-2SA.14.33",
+   "fingerprint": "f8eccafef620034d"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

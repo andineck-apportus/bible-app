@@ -1,0 +1,437 @@
+{
+ "id": "CORE-2SA-014-012-020",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.14.12-2SA.14.20",
+ "target": "TU-2SA-014-012-020",
+ "core_de": "Die Frau aus Tekoa wendet das Wort des Königs auf ihn selbst an: Er holt seinen Verstossenen nicht zurück, Gott aber plant, damit ein Verstossener nicht von ihm verstossen bleibt; der König fragt, ob Joab dahintersteht, und die Frau bestätigt es.",
+ "gist_de": "Die Frau aus Tekoa hält dem König vor, dass er seinen Verstossenen nicht zurückholt; der König fragt nach Joab, und sie sagt, dass Joab ihr die Worte in den Mund gelegt hat.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Vorwurf – Begründung – Frage – Geständnis",
+    "range": "2SA.14.12-2SA.14.20",
+    "elements": [
+     {
+      "label": "Die Frau bittet, noch ein Wort reden zu dürfen, und der König sagt: «Rede!»",
+      "ref": "2SA.14.12",
+      "role": "Bitte"
+     },
+     {
+      "label": "Die Frau zum König: Vorwurf wegen seines Verstossenen",
+      "ref": "2SA.14.13-2SA.14.14",
+      "role": "Vorwurf",
+      "child": "s2"
+     },
+     {
+      "label": "Die Frau zum König: warum sie gekommen ist",
+      "ref": "2SA.14.15-2SA.14.17",
+      "role": "Begründung",
+      "child": "s3"
+     },
+     {
+      "label": "Der König: «Ist die Hand Joabs bei alldem mit dir?»",
+      "ref": "2SA.14.18-2SA.14.19",
+      "role": "Frage"
+     },
+     {
+      "label": "Die Frau: Joab hat es mir befohlen und mir all diese Worte in den Mund gelegt, um der Sache ein anderes Gesicht zu geben",
+      "ref": "2SA.14.19-2SA.14.20",
+      "role": "Geständnis"
+     },
+     {
+      "label": "Die Frau: Mein Herr ist weise wie der Engel Gottes und weiss alles, was im Land ist",
+      "ref": "2SA.14.20",
+      "role": "Lob"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.14.12-2SA.14.17",
+        "2SA.14.19-2SA.14.20"
+       ],
+       "who": "die Frau aus Tekoa",
+       "to": "FIG-DAVID"
+      },
+      {
+       "refs": [
+        "2SA.14.12",
+        "2SA.14.18-2SA.14.19"
+       ],
+       "who": "FIG-DAVID",
+       "to": "die Frau aus Tekoa"
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.14.17",
+        "2SA.14.20"
+       ],
+       "word": "der Engel Gottes",
+       "role": "zweimal vergleicht die Frau den König mit ihm"
+      },
+      {
+       "refs": [
+        "2SA.14.3",
+        "2SA.14.19"
+       ],
+       "word": "die Worte in den Mund legen",
+       "role": "am Anfang beim Erzähler, am Schluss im Geständnis der Frau"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "argument",
+    "subtype": "Vom Wort des Königs zu seinem Verstossenen",
+    "range": "2SA.14.13-2SA.14.14",
+    "elements": [
+     {
+      "label": "Warum planst du so etwas gegen das Volk Gottes?",
+      "ref": "2SA.14.13",
+      "role": "Frage"
+     },
+     {
+      "label": "Weil der König dieses Wort gesprochen hat, ist er wie ein Schuldiger; denn er holt seinen Verstossenen nicht zurück",
+      "ref": "2SA.14.13",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Wir müssen sterben und sind wie das Wasser, das auf die Erde ausgegossen ist und das man nicht mehr einsammeln kann",
+      "ref": "2SA.14.14",
+      "role": "Vergleich"
+     },
+     {
+      "label": "Gott nimmt das Leben nicht weg, sondern plant, damit ein Verstossener nicht von ihm verstossen bleibt",
+      "ref": "2SA.14.14",
+      "role": "Gott"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.14.13",
+        "2SA.14.14"
+       ],
+       "word": "Verstossener",
+       "role": "beim König: er holt ihn nicht zurück; bei Gott: er plant, damit er nicht verstossen bleibt"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "2SA.14.13",
+       "note": "Die Frau nennt Absalom nicht; gemeint ist der Sohn, der nach Geschur geflohen ist."
+      },
+      {
+       "ref": "2SA.14.14",
+       "note": "Der Vers ist schwierig; möglich ist auch, dass der König planen soll."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "Vier Aussagen der Frau",
+    "range": "2SA.14.15-2SA.14.17",
+    "elements": [
+     {
+      "label": "Die Frau ist gekommen, um dem König dieses Wort zu sagen, weil das Volk ihr Angst gemacht hat",
+      "ref": "2SA.14.15",
+      "role": "Anlass"
+     },
+     {
+      "label": "Vielleicht tut der König, was seine Dienerin sagt",
+      "ref": "2SA.14.15",
+      "role": "Hoffnung"
+     },
+     {
+      "label": "Der König wird hören und sie aus der Hand des Mannes retten, der sie und ihren Sohn vernichten will",
+      "ref": "2SA.14.16",
+      "role": "Erwartung"
+     },
+     {
+      "label": "Der König ist wie der Engel Gottes, wenn er das Gute und das Böse anhört; JHWH, sein Gott, sei mit ihm!",
+      "ref": "2SA.14.17",
+      "role": "Vergleich und Wunsch"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "2SA.14.15",
+       "kind": "Vermutung",
+       "note": "«Vielleicht»"
+      },
+      {
+       "ref": "2SA.14.17",
+       "kind": "Wunsch",
+       "note": "«JHWH, dein Gott, sei mit dir!»"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.14.12-2SA.14.14",
+   "text_de": "Die Frau sagt, durch sein eigenes Wort sei der König wie ein Schuldiger, denn er hole seinen Verstossenen nicht zurück; Gott nehme das Leben nicht weg, sondern plane für den Verstossenen.",
+   "reason_de": "Hier zeigt sich, worauf der erzählte Fall zielt (Kriterien 1 und 2).",
+   "keywords": [
+    "der König holt seinen Verstossenen nicht zurück",
+    "wir sind wie das Wasser",
+    "ein Verstossener nicht von ihm verstossen bleibt"
+   ]
+  },
+  {
+   "reference": "2SA.14.15-2SA.14.17",
+   "text_de": "Die Frau sagt, warum sie gekommen ist, und vergleicht den König mit dem Engel Gottes.",
+   "reason_de": "Sie kehrt zu ihrem eigenen Fall zurück und wirbt um den König (Kriterium 2).",
+   "keywords": [
+    "weil das Volk mir Angst gemacht hat",
+    "wie der Engel Gottes"
+   ]
+  },
+  {
+   "reference": "2SA.14.18-2SA.14.20",
+   "text_de": "Der König fragt, ob die Hand Joabs dabei ist, und die Frau sagt, dass Joab es ihr befohlen hat.",
+   "reason_de": "Der Plan wird aufgedeckt; das führt zum nächsten Abschnitt (Kriterien 2 und 3).",
+   "keywords": [
+    "Ist die Hand Joabs bei alldem mit dir",
+    "er hat es mir befohlen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob in 14,14 Gott oder der König plant – umstritten; Entscheid beim Vers",
+  "Wen die Frau mit dem Mann meint, der sie und ihren Sohn vernichten will (14,16) – sie nennt ihn nicht"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.14.12-2SA.14.20",
+   "fingerprint": "a24602478e2fffb5"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "dialogue",
+       "subtype": "Vorwurf – Begründung – Frage – Geständnis",
+       "range": "2SA.14.12-2SA.14.20",
+       "elements": [
+        {
+         "label": "Die Frau bittet, noch ein Wort reden zu dürfen, und der König sagt: «Rede!»",
+         "ref": "2SA.14.12",
+         "role": "Bitte"
+        },
+        {
+         "label": "Die Frau zum König: Vorwurf wegen seines Verstossenen",
+         "ref": "2SA.14.13-2SA.14.14",
+         "role": "Vorwurf",
+         "child": "s2"
+        },
+        {
+         "label": "Die Frau zum König: warum sie gekommen ist",
+         "ref": "2SA.14.15-2SA.14.17",
+         "role": "Begründung",
+         "child": "s3"
+        },
+        {
+         "label": "Der König: «Ist die Hand Joabs bei alldem mit dir?»",
+         "ref": "2SA.14.18-2SA.14.19",
+         "role": "Frage"
+        },
+        {
+         "label": "Die Frau: Joab hat es mir befohlen und mir all diese Worte in den Mund gelegt, um der Sache ein anderes Gesicht zu geben",
+         "ref": "2SA.14.19-2SA.14.20",
+         "role": "Geständnis"
+        },
+        {
+         "label": "Die Frau: Mein Herr ist weise wie der Engel Gottes und weiss alles, was im Land ist",
+         "ref": "2SA.14.20",
+         "role": "Lob"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "refs": [
+           "2SA.14.12-2SA.14.17",
+           "2SA.14.19-2SA.14.20"
+          ],
+          "who": "die Frau aus Tekoa",
+          "to": "FIG-DAVID"
+         },
+         {
+          "refs": [
+           "2SA.14.12",
+           "2SA.14.18-2SA.14.19"
+          ],
+          "who": "FIG-DAVID",
+          "to": "die Frau aus Tekoa"
+         }
+        ],
+        "leitwort": [
+         {
+          "refs": [
+           "2SA.14.17",
+           "2SA.14.20"
+          ],
+          "word": "der Engel Gottes",
+          "role": "zweimal vergleicht die Frau den König mit ihm"
+         },
+         {
+          "refs": [
+           "2SA.14.3",
+           "2SA.14.19"
+          ],
+          "word": "die Worte in den Mund legen",
+          "role": "am Anfang beim Erzähler, am Schluss im Geständnis der Frau"
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "argument",
+       "subtype": "Vom Wort des Königs zu seinem Verstossenen",
+       "range": "2SA.14.13-2SA.14.14",
+       "elements": [
+        {
+         "label": "Warum planst du so etwas gegen das Volk Gottes?",
+         "ref": "2SA.14.13",
+         "role": "Frage"
+        },
+        {
+         "label": "Weil der König dieses Wort gesprochen hat, ist er wie ein Schuldiger; denn er holt seinen Verstossenen nicht zurück",
+         "ref": "2SA.14.13",
+         "role": "Vorwurf"
+        },
+        {
+         "label": "Wir müssen sterben und sind wie das Wasser, das auf die Erde ausgegossen ist und das man nicht mehr einsammeln kann",
+         "ref": "2SA.14.14",
+         "role": "Vergleich"
+        },
+        {
+         "label": "Gott nimmt das Leben nicht weg, sondern plant, damit ein Verstossener nicht von ihm verstossen bleibt",
+         "ref": "2SA.14.14",
+         "role": "Gott"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "refs": [
+           "2SA.14.13",
+           "2SA.14.14"
+          ],
+          "word": "Verstossener",
+          "role": "beim König: er holt ihn nicht zurück; bei Gott: er plant, damit er nicht verstossen bleibt"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "2SA.14.13",
+          "note": "Die Frau nennt Absalom nicht; gemeint ist der Sohn, der nach Geschur geflohen ist."
+         },
+         {
+          "ref": "2SA.14.14",
+          "note": "Der Vers ist schwierig; möglich ist auch, dass der König planen soll."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "series",
+       "subtype": "Vier Aussagen über den König",
+       "range": "2SA.14.15-2SA.14.17",
+       "elements": [
+        {
+         "label": "Die Frau ist gekommen, um dem König dieses Wort zu sagen, weil das Volk ihr Angst gemacht hat",
+         "ref": "2SA.14.15",
+         "role": "Anlass"
+        },
+        {
+         "label": "Vielleicht tut der König, was seine Dienerin sagt",
+         "ref": "2SA.14.15",
+         "role": "Hoffnung"
+        },
+        {
+         "label": "Der König wird hören und sie aus der Hand des Mannes retten, der sie und ihren Sohn vernichten will",
+         "ref": "2SA.14.16",
+         "role": "Erwartung"
+        },
+        {
+         "label": "Der König ist wie der Engel Gottes, wenn er das Gute und das Böse anhört; JHWH, sein Gott, sei mit ihm!",
+         "ref": "2SA.14.17",
+         "role": "Vergleich und Wunsch"
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "ref": "2SA.14.15",
+          "kind": "Vermutung",
+          "note": "«Vielleicht»"
+         },
+         {
+          "ref": "2SA.14.17",
+          "kind": "Wunsch",
+          "note": "«JHWH, dein Gott, sei mit dir!»"
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

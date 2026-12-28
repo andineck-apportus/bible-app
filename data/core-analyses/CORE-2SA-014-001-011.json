@@ -1,0 +1,408 @@
+{
+ "id": "CORE-2SA-014-001-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.14.1-2SA.14.11",
+ "target": "TU-2SA-014-001-011",
+ "core_de": "Joab schickt eine kluge Frau aus Tekoa zu David und legt ihr die Worte in den Mund; sie erzählt, dass die Sippe ihren einzigen verbliebenen Sohn töten will, weil er seinen Bruder erschlagen hat, und der König schwört, dass kein einziges Haar ihres Sohnes zur Erde fallen soll.",
+ "gist_de": "Im Auftrag Joabs bittet eine Frau aus Tekoa den König um Hilfe für ihren Sohn, der seinen Bruder erschlagen hat; der König schwört ihr, dass ihrem Sohn nichts geschieht.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftrag – Fall – Zusagen",
+    "range": "2SA.14.1-2SA.14.11",
+    "elements": [
+     {
+      "label": "Joab, der Sohn Zerujas, merkt, dass das Herz des Königs bei Absalom ist",
+      "ref": "2SA.14.1",
+      "role": "Anlass"
+     },
+     {
+      "label": "Joab lässt eine kluge Frau aus Tekoa holen; sie soll tun, als würde sie trauern, und er legt ihr die Worte in den Mund",
+      "ref": "2SA.14.2-2SA.14.3",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Die Frau erzählt dem König ihren Fall",
+      "ref": "2SA.14.4-2SA.14.7",
+      "role": "Fall",
+      "child": "s2"
+     },
+     {
+      "label": "Der König sagt der Frau Schritt für Schritt Schutz zu",
+      "ref": "2SA.14.8-2SA.14.11",
+      "role": "Zusagen",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.14.2-2SA.14.3"
+       ],
+       "who": "Joab",
+       "to": "die Frau aus Tekoa"
+      }
+     ],
+     "stance": [
+      {
+       "ref": "2SA.14.2-2SA.14.7",
+       "note": "Die Frau spielt eine Rolle: Joab hat ihr die Trauer und die Worte aufgetragen."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.12.1-2SA.12.7"
+       ],
+       "note": "Auch Natan erzählt David einen Fall, und David urteilt, bevor er weiss, dass es um ihn geht."
+      },
+      {
+       "refs": [
+        "2SA.13.38"
+       ],
+       "note": "Absalom ist zu dieser Zeit in Geschur."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parable",
+    "subtype": "Erzählter Rechtsfall; worauf er zielt, sagt erst 14,13",
+    "range": "2SA.14.5-2SA.14.7",
+    "elements": [
+     {
+      "label": "Eine Witwe hat zwei Söhne; sie streiten auf dem Feld, und der eine tötet den anderen",
+      "ref": "2SA.14.5-2SA.14.6",
+      "role": "Vorgeschichte"
+     },
+     {
+      "label": "Die ganze Sippe fordert: Gib den heraus, der seinen Bruder erschlagen hat! Wir wollen ihn töten und auch den Erben vernichten!",
+      "ref": "2SA.14.7",
+      "role": "Forderung"
+     },
+     {
+      "label": "So werden sie ihre glühende Kohle auslöschen, und ihrem Mann bleibt weder Name noch Nachkomme",
+      "ref": "2SA.14.7",
+      "role": "Folge"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.14.5-2SA.14.7"
+       ],
+       "who": "die Frau aus Tekoa",
+       "to": "FIG-DAVID"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "2SA.14.7",
+       "note": "Bild: Der letzte Sohn ist wie das letzte Stück Glut, das übrig ist."
+      }
+     ]
+    },
+    "visual": "levels",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "dialogue",
+    "subtype": "Drei Zusagen des Königs",
+    "range": "2SA.14.8-2SA.14.11",
+    "elements": [
+     {
+      "label": "Der König: Geh in dein Haus, ich werde deinetwegen Befehl geben",
+      "ref": "2SA.14.8",
+      "role": "erste Zusage"
+     },
+     {
+      "label": "Die Frau: Auf mir und dem Haus meines Vaters liegt die Schuld; der König und sein Thron sind unschuldig",
+      "ref": "2SA.14.9",
+      "role": "Antwort"
+     },
+     {
+      "label": "Der König: Wer etwas zu dir sagt, den bring zu mir, und er wird dich nicht mehr anrühren",
+      "ref": "2SA.14.10",
+      "role": "zweite Zusage"
+     },
+     {
+      "label": "Die Frau: Der König denke an JHWH, damit der Bluträcher nicht noch mehr Verderben bringt",
+      "ref": "2SA.14.11",
+      "role": "Bitte"
+     },
+     {
+      "label": "Der König: So wahr JHWH lebt: Kein einziges Haar deines Sohnes soll zur Erde fallen!",
+      "ref": "2SA.14.11",
+      "role": "Schwur"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.14.8",
+        "2SA.14.10",
+        "2SA.14.11"
+       ],
+       "who": "FIG-DAVID",
+       "to": "die Frau aus Tekoa"
+      },
+      {
+       "refs": [
+        "2SA.14.9",
+        "2SA.14.11"
+       ],
+       "who": "die Frau aus Tekoa",
+       "to": "FIG-DAVID"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.14.1-2SA.14.3",
+   "text_de": "Joab merkt, dass das Herz des Königs bei Absalom ist; er holt eine kluge Frau aus Tekoa und legt ihr die Worte in den Mund.",
+   "reason_de": "Joabs Plan erklärt, warum die Frau kommt (Kriterien 1 und 3).",
+   "keywords": [
+    "das Herz des Königs bei Absalom",
+    "eine kluge Frau",
+    "legte ihr die Worte in den Mund"
+   ]
+  },
+  {
+   "reference": "2SA.14.4-2SA.14.7",
+   "text_de": "Die Frau erzählt, dass einer ihrer zwei Söhne den anderen getötet hat und dass die ganze Sippe nun auch ihn töten will.",
+   "reason_de": "Der Fall, über den der König entscheiden soll (Kriterien 1 und 2).",
+   "keywords": [
+    "deine Magd hatte zwei Söhne",
+    "meine glühende Kohle auslöschen"
+   ]
+  },
+  {
+   "reference": "2SA.14.8-2SA.14.11",
+   "text_de": "Der König sagt der Frau Schutz zu und schwört, dass kein Haar ihres Sohnes zur Erde fallen soll.",
+   "reason_de": "Der Schwur ist das Ziel des Gesprächs und Voraussetzung für den nächsten Abschnitt (Kriterien 1 und 3).",
+   "keywords": [
+    "ich werde deinetwegen Befehl geben",
+    "Kein einziges Haar deines Sohnes"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "In welchem Sinn das Herz des Königs «bei Absalom» ist (14,1) – das Hebräische lässt es offen; Entscheid beim Vers",
+  "Welche Schuld die Frau in 14,9 meint – der Text führt es nicht aus"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-ABSALOM",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.14.1-2SA.14.11",
+   "fingerprint": "a9480ba14a5e71f5"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Auftrag – Fall – Zusagen",
+       "range": "2SA.14.1-2SA.14.11",
+       "elements": [
+        {
+         "label": "Joab, der Sohn Zerujas, merkt, dass das Herz des Königs bei Absalom ist",
+         "ref": "2SA.14.1",
+         "role": "Anlass"
+        },
+        {
+         "label": "Joab lässt eine kluge Frau aus Tekoa holen; sie soll tun, als würde sie trauern, und er legt ihr die Worte in den Mund",
+         "ref": "2SA.14.2-2SA.14.3",
+         "role": "Auftrag"
+        },
+        {
+         "label": "Die Frau erzählt dem König ihren Fall",
+         "ref": "2SA.14.4-2SA.14.7",
+         "role": "Fall",
+         "child": "s2"
+        },
+        {
+         "label": "Der König sagt der Frau Schritt für Schritt Schutz zu",
+         "ref": "2SA.14.8-2SA.14.11",
+         "role": "Zusagen",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "refs": [
+           "2SA.14.2-2SA.14.3"
+          ],
+          "who": "Joab",
+          "to": "die Frau aus Tekoa"
+         }
+        ],
+        "stance": [
+         {
+          "ref": "2SA.14.2-2SA.14.7",
+          "note": "Die Frau spielt eine Rolle: Joab hat ihr die Trauer und die Worte aufgetragen."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "2SA.12.1-2SA.12.7"
+          ],
+          "note": "Auch Natan erzählt David einen Fall, und David urteilt, bevor er weiss, dass es um ihn geht."
+         },
+         {
+          "refs": [
+           "2SA.13.38"
+          ],
+          "note": "Absalom ist zu dieser Zeit in Geschur."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "parable",
+       "subtype": "Erzählter Rechtsfall; worauf er zielt, sagt erst 14,13",
+       "range": "2SA.14.5-2SA.14.7",
+       "elements": [
+        {
+         "label": "Eine Witwe hat zwei Söhne; sie streiten auf dem Feld, und der eine tötet den anderen",
+         "ref": "2SA.14.5-2SA.14.6",
+         "role": "Vorgeschichte"
+        },
+        {
+         "label": "Die ganze Sippe fordert: Gib den heraus, der seinen Bruder erschlagen hat! Wir wollen ihn töten und auch den Erben vernichten!",
+         "ref": "2SA.14.7",
+         "role": "Forderung"
+        },
+        {
+         "label": "So werden sie ihre glühende Kohle auslöschen, und ihrem Mann bleibt weder Name noch Nachkomme",
+         "ref": "2SA.14.7",
+         "role": "Folge"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "refs": [
+           "2SA.14.5-2SA.14.7"
+          ],
+          "who": "die Frau aus Tekoa",
+          "to": "FIG-DAVID"
+         }
+        ],
+        "wordplay": [
+         {
+          "ref": "2SA.14.7",
+          "note": "Bild: Der letzte Sohn ist wie das letzte Stück Glut, das übrig ist."
+         }
+        ]
+       },
+       "visual": "levels",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "dialogue",
+       "subtype": "Drei Zusagen des Königs",
+       "range": "2SA.14.8-2SA.14.11",
+       "elements": [
+        {
+         "label": "Der König: Geh in dein Haus, ich werde deinetwegen Befehl geben",
+         "ref": "2SA.14.8",
+         "role": "erste Zusage"
+        },
+        {
+         "label": "Die Frau: Auf mir und dem Haus meines Vaters liegt die Schuld; der König und sein Thron sind unschuldig",
+         "ref": "2SA.14.9",
+         "role": "Antwort"
+        },
+        {
+         "label": "Der König: Wer etwas zu dir sagt, den bring zu mir, und er wird dich nicht mehr anrühren",
+         "ref": "2SA.14.10",
+         "role": "zweite Zusage"
+        },
+        {
+         "label": "Die Frau: Der König denke an JHWH, damit der Bluträcher nicht noch mehr Verderben bringt",
+         "ref": "2SA.14.11",
+         "role": "Bitte"
+        },
+        {
+         "label": "Der König: So wahr JHWH lebt: Kein einziges Haar deines Sohnes soll zur Erde fallen!",
+         "ref": "2SA.14.11",
+         "role": "Schwur"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "refs": [
+           "2SA.14.8",
+           "2SA.14.10",
+           "2SA.14.11"
+          ],
+          "who": "FIG-DAVID",
+          "to": "die Frau aus Tekoa"
+         },
+         {
+          "refs": [
+           "2SA.14.9",
+           "2SA.14.11"
+          ],
+          "who": "die Frau aus Tekoa",
+          "to": "FIG-DAVID"
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
