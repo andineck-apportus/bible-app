@@ -487,7 +487,7 @@ DEC_GSW = [
  ("MAT.23.17", "Ir Narre", "literal", "μωροὶ", None, ["Ir Dummchöpf"],
   "I [[MAT.5.22]] verbütet Jesus, öpperem μωρέ z säge; d Übersetzig milderet nöd."),
  ("MAT.23.23", "d Tröii", "interpretive", "τὴν πίστιν", None, ["de Glaube"],
-  "πίστις isch im Matthäusevangelium susch «Glaube». Da staat s Wort näbe Rächt und Erbarme (vgl. [[MIC.6.8]]) und meint d Tröii, d Verlässlichkeit. Bewussti Usnahm; redaktionelle Entscheid."),
+  "πίστις isch im Matthäusevangelium susch «Glaube». Da staat s Wort näbed Rächt und Erbarme (vgl. [[MIC.6.8]]) und meint d Tröii, d Verlässlichkeit. Bewussti Usnahm; redaktionelle Entscheid."),
  ("MAT.23.23", "s Rächt", "interpretive", "τὴν κρίσιν", "s Gricht", ["d Grächtigkeit"],
   "κρίσις heisst «Gricht, Urteil, Rächt»; i [[MAT.23.33]] «Gricht»."),
  ("MAT.23.23", "s Erbarme", "literal", "τὸ ἔλεος", None, ["d Barmherzigkeit"], "Begriff nach docs/ZUERITUEUETSCH.md."),

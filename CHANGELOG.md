@@ -2,6 +2,31 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.44 — 2026-12-29 — 2. Samuel übersetzt
+
+- **2. Samuel ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 695 Verse in 96 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das achtunddreissigste ganze Buch in der App.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 99 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, 68 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten. Beispiele: «Aramäer» oder «Edom» ([[2SA.8.13]]), «vierzig Jahre» oder «vier Jahre» ([[2SA.15.7]]), Michal oder Merab ([[2SA.21.8]]).
+- **Offenes bleibt offen:** Was der Text verschieden erzählt, ist nicht ausgeglichen, sondern beim Vers vermerkt, zum Beispiel wer Goliat erschlägt ([[2SA.21.19]]) und ob Ziba oder Mefi-Boschet die Wahrheit sagt ([[2SA.16.3]], [[2SA.19.27]]).
+- **Menschen, Gruppen und Orte:** 84 neue Einträge (46 Menschen, 17 Gruppen, 21 Orte), mit den Kernanalysen verknüpft, zum Beispiel Joab, Mefi-Boschet, Batseba, Urija, Davids Tochter Tamar, Ahitofel, Rizpa und die zwei klugen Frauen aus Tekoa und Abel.
+- **Zitate angeglichen:** Der Hintergrund zu [[MAT.21.14]] und eine Anmerkung zu [[2CO.6.18]] führen 2. Samuel jetzt im Wortlaut der eigenen Übersetzung an.
+- **Stammbaum:** Kinder von Davids Kindern, die nicht in der Linie zu Jesus stehen, bekommen ihren Zweig jetzt unter der Reihe der Geschwister (zum Beispiel Absaloms Tochter Tamar); vorher brach die Anzeige ab. Der Test zur Suche prüft, ob Menschen dazukommen, statt die Treffer zu zählen.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesem Buch fehlen noch.
+
+## v1.43 — 2026-12-28 — Josua und Richter übersetzt
+
+- **Josua und Richter ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1276 Verse in 213 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für jedes der zwei Bücher. Damit sind siebenunddreissig ganze Bücher in der App lesbar.
+- **Gleicher Bericht, gleicher Wortlaut:** Was beide Bücher erzählen, ist gleich übersetzt, wo der Urtext dasselbe sagt (Hebron und Debir, die nicht vertriebenen Kanaaniter, Josuas Tod). Unterschiede bleiben sichtbar, zum Beispiel Juda oder Benjamin bei den Jebusitern ([[JOS.15.63]], [[JDG.1.21]]).
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 137 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, 113 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Jos 21,36–37** fehlt in fast allen hebräischen Handschriften der masoretischen Überlieferung. Die Verse stehen im Lesetext, gekennzeichnet und mit eigenem Hinweis in der App; Prüfung und Test gibt es dafür jetzt auch im Alten Testament.
+- **Menschen, Gruppen, Wesen und Orte:** 122 neue Einträge (48 Menschen, 27 Gruppen, 7 Wesen, 40 Orte), mit den Kernanalysen verknüpft, zum Beispiel Rahab, die Leute von Gibeon, Ehud, Debora, Jaël, Gideon, Jiftachs Tochter, Simson, Delila und die Nebenfrau des Leviten. Die Seite «Frauen» hat dafür ein neues Thema «Weitere Frauen».
+- **Botenformel überall gleich:** Nach «So spricht …» stehen keine eigenen Anführungszeichen mehr; betroffen waren fünf Stellen in 2. und 4. Mose ([[EXO.32.27]], [[NUM.20.14]], [[NUM.22.16]]).
+- **Zusammenfassungen:** sieben neue Regeln in [docs/VERDICHTUNG.md](docs/VERDICHTUNG.md) (21–27), unter anderem: eine Bedingung auch im Kurzsatz nennen, Gefühle und Gründe nur aus dem Text, Gewalt mit den Worten des Lesetexts.
+- **Züritüütsch** über alle Bücher an das Regelwerk angeglichen, zum Beispiel «müese», «nachejage», «treit», «Fäscht», «zmitzt»; `scripts/mundart.py` prüft die Formen.
+- **Warnung beim Beiziehen der Septuaginta:** Bei drei Versen steht in der digitalen Ausgabe von Swete der Apparat im Lauftext ([[JDG.18.8]], [[1SA.11.11]], [[2KI.23.31]]); `scripts/zeugen.py` weist darauf hin.
+- **Kernanalysen bestätigt:** 70 Kernanalysen galten seit v1.42 als veraltet. Der Vergleich mit dem Wortlaut zur Zeit ihrer Prüfung zeigt, dass sich nur Anführungszeichen geändert haben; die Meldungen sind damit erledigt.
+- **Aufträge:** Die zwei Bücher der Chronik warten, bis Samuel und Könige auf `main` sind, damit Gleiches gleich übersetzt wird.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Büchern fehlen noch.
+
 ## v1.42 — 2026-12-28 — Wörtliche Rede überall gleich gekennzeichnet
 
 - **Jede wörtliche Rede hat Anführungszeichen am Anfang und am Ende**, in Hochdeutsch und Züritüütsch. Neu haben sie die grossen Reden bei Matthäus (Bergpredigt, Kapitel 10, 13, 18, 23 und 24–25) und die Abschiedsrede bei Johannes (Kapitel 13–16), dazu einzelne Worte in Lukas 11, Obadja und 2. Thessalonicher 3. Die grossen Reden standen bisher ohne Zeichen, anders als bei Markus und Lukas.

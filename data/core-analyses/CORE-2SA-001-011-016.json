@@ -1,0 +1,187 @@
+{
+ "id": "CORE-2SA-001-011-016",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.1.11-2SA.1.16",
+ "target": "TU-2SA-001-011-016",
+ "core_de": "David und seine Männer trauern bis zum Abend um Saul, um Jonatan und um das Volk; David lässt den Amalekiter erschlagen und sagt, dessen eigener Mund habe gegen ihn ausgesagt, er habe den Gesalbten JHWHs getötet.",
+ "gist_de": "David und seine Männer trauern um Saul, um Jonatan und um das Volk JHWHs, und David lässt den Amalekiter erschlagen, der nach eigener Aussage Saul, den Gesalbten JHWHs, getötet hat.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Trauer – Befragung – Tötung – Urteil",
+    "range": "2SA.1.11-2SA.1.16",
+    "elements": [
+     {
+      "label": "David und alle seine Männer zerreissen ihre Kleider, klagen, weinen und fasten bis zum Abend",
+      "ref": "2SA.1.11-2SA.1.12",
+      "role": "Trauer"
+     },
+     {
+      "label": "David fragt den jungen Mann nach seiner Herkunft: Er ist der Sohn eines Fremden, eines Amalekiters",
+      "ref": "2SA.1.13",
+      "role": "Befragung"
+     },
+     {
+      "label": "David fragt, wie es komme, dass er sich nicht gefürchtet habe, den Gesalbten JHWHs umzubringen",
+      "ref": "2SA.1.14",
+      "role": "Vorwurf als Frage"
+     },
+     {
+      "label": "Auf Davids Befehl schlägt einer der jungen Männer den Amalekiter nieder, und er stirbt",
+      "ref": "2SA.1.15",
+      "role": "Tötung"
+     },
+     {
+      "label": "David spricht das Urteil aus",
+      "ref": "2SA.1.16",
+      "role": "Urteil",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.1.13",
+        "2SA.1.14",
+        "2SA.1.16"
+       ],
+       "who": "FIG-DAVID",
+       "to": "FIG-AMALEKITER-BOTE"
+      },
+      {
+       "refs": [
+        "2SA.1.13"
+       ],
+       "who": "FIG-AMALEKITER-BOTE",
+       "to": "FIG-DAVID"
+      },
+      {
+       "refs": [
+        "2SA.1.15"
+       ],
+       "who": "FIG-DAVID",
+       "to": "einer von den jungen Männern"
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.1.14",
+        "2SA.1.16"
+       ],
+       "word": "der Gesalbte JHWHs",
+       "role": "in Davids Frage und in dem Satz, den er als Aussage des Amalekiters anführt; beide Male ist Saul gemeint"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.24.6",
+        "1SA.26.9"
+       ],
+       "note": "Zweimal hat David selbst sich geweigert, seine Hand gegen Saul, den Gesalbten JHWHs, auszustrecken."
+      },
+      {
+       "refs": [
+        "2SA.4.10"
+       ],
+       "note": "Vor den Mördern Isch-Boschets erinnert David an diese Tötung."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Urteil – Begründung «denn»",
+    "range": "2SA.1.16",
+    "elements": [
+     {
+      "label": "Dein Blut komme auf deinen Kopf!",
+      "ref": "2SA.1.16",
+      "role": "Urteil"
+     },
+     {
+      "label": "Denn dein eigener Mund hat gegen dich ausgesagt: ‹Ich habe den Gesalbten JHWHs getötet›",
+      "ref": "2SA.1.16",
+      "role": "Begründung"
+     }
+    ],
+    "features": {
+     "stance": [
+      {
+       "ref": "2SA.1.16",
+       "note": "David gibt die Aussage des Mannes mit eigenen Worten wieder; in [[2SA.1.10]] sagt dieser «tötete ihn», ohne den Ausdruck «der Gesalbte JHWHs»."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.1.11-2SA.1.12",
+   "text_de": "David zerreisst seine Kleider, ebenso alle seine Männer; sie klagen, weinen und fasten bis zum Abend um Saul, um Jonatan, um das Volk JHWHs und um das Haus Israel, denn sie sind durch das Schwert gefallen.",
+   "reason_de": "Die erste Antwort auf die Nachricht ist Trauer (Kriterien 1 und 2).",
+   "keywords": [
+    "klagten und weinten und fasteten bis zum Abend"
+   ]
+  },
+  {
+   "reference": "2SA.1.13-2SA.1.16",
+   "text_de": "David fragt den Amalekiter, wie es komme, dass er sich nicht gefürchtet habe, den Gesalbten JHWHs umzubringen, und lässt ihn niederschlagen; er sagt, dessen eigener Mund habe gegen ihn ausgesagt.",
+   "reason_de": "Davids Urteil mit Begründung, zweimal mit dem Ausdruck «der Gesalbte JHWHs» (Kriterien 1 und 2).",
+   "keywords": [
+    "den Gesalbten JHWHs umzubringen",
+    "dein eigener Mund hat gegen dich ausgesagt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Gesten der Trauer im Einzelnen («fasste seine Kleider») – Ausschmückung"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-SAUL",
+  "FIG-AMALEKITER-BOTE"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.1.11-2SA.1.16",
+   "fingerprint": "745dde0e285d1768"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Trauer, Verhör, Befehl und Davids Wort stimmen mit 1,11–16 überein; «nach eigener Aussage» hält offen, was wirklich geschah. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernsatz: Davids Begründung steht als sein Wort, nicht mehr als Begründung des Erzählers («denn»)",
+   "Kernaussage: Saul als der Gesalbte JHWHs genannt, in beiden Sprachen",
+   "Zusammenfassung: «sagt zu ihm» → «Zum Amalekiter sagt David», in beiden Sprachen"
+  ]
+ }
+}

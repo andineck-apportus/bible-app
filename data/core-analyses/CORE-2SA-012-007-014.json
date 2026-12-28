@@ -1,0 +1,394 @@
+{
+ "id": "CORE-2SA-012-007-014",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.12.7-2SA.12.14",
+ "target": "TU-2SA-012-007-014",
+ "core_de": "Natan sagt David, dass er selbst der Mann ist, und richtet ihm aus, was JHWH ihm ankündigt: Weil David ihn verachtet und die Frau Urijas genommen hat, wird das Schwert niemals von Davids Haus weichen; David bekennt seine Sünde, er wird nicht sterben, aber der Sohn, der ihm geboren ist, wird sterben.",
+ "gist_de": "Natan sagt zu David: «Du bist der Mann!», und kündigt im Namen JHWHs Unheil aus Davids Haus an; David bekennt seine Sünde und wird nicht sterben, aber sein Sohn wird sterben.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Wort – Bekenntnis – Antwort",
+    "range": "2SA.12.7-2SA.12.14",
+    "elements": [
+     {
+      "label": "Natan zu David: «Du bist der Mann!»",
+      "ref": "2SA.12.7",
+      "role": "Anwendung"
+     },
+     {
+      "label": "Wort JHWHs durch Natan: was JHWH gegeben hat, was David getan hat, was kommen wird",
+      "ref": "2SA.12.7-2SA.12.12",
+      "role": "Wort JHWHs",
+      "child": "s2"
+     },
+     {
+      "label": "David zu Natan: «Ich habe gegen JHWH gesündigt.»",
+      "ref": "2SA.12.13",
+      "role": "Bekenntnis"
+     },
+     {
+      "label": "Natan zu David: David wird nicht sterben, der Sohn aber wird sterben",
+      "ref": "2SA.12.13-2SA.12.14",
+      "role": "Antwort",
+      "child": "s6"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.12.7",
+        "2SA.12.13-2SA.12.14"
+       ],
+       "who": "FIG-NATAN",
+       "to": "FIG-DAVID"
+      },
+      {
+       "refs": [
+        "2SA.12.7-2SA.12.12"
+       ],
+       "who": "FIG-GOTT",
+       "to": "FIG-DAVID"
+      },
+      {
+       "refs": [
+        "2SA.12.13"
+       ],
+       "who": "FIG-DAVID",
+       "to": "FIG-NATAN"
+      }
+     ],
+     "authority": [
+      {
+       "ref": "2SA.12.7",
+       "note": "«So spricht JHWH, der Gott Israels»: Natan gibt JHWHs Wort weiter."
+      },
+      {
+       "ref": "2SA.12.11",
+       "note": "«So spricht JHWH» steht ein zweites Mal vor der Ankündigung."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "sequence",
+    "subtype": "Aufbau des Wortes JHWHs",
+    "range": "2SA.12.7-2SA.12.12",
+    "elements": [
+     {
+      "label": "Was JHWH David gegeben hat",
+      "ref": "2SA.12.7-2SA.12.8",
+      "role": "Gaben",
+      "child": "s3"
+     },
+     {
+      "label": "Was David getan hat",
+      "ref": "2SA.12.9",
+      "role": "Vorwurf",
+      "child": "s4"
+     },
+     {
+      "label": "Was JHWH ankündigt",
+      "ref": "2SA.12.10-2SA.12.12",
+      "role": "Ankündigung",
+      "child": "s5"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.12.9",
+        "2SA.12.10"
+       ],
+       "word": "Schwert",
+       "role": "zweimal im Vorwurf (12,9), dann in der Ankündigung (12,10)"
+      },
+      {
+       "refs": [
+        "2SA.12.9",
+        "2SA.12.10"
+       ],
+       "word": "verachten",
+       "role": "im Vorwurf als Frage, in der Ankündigung als Begründung"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "Fünf Aussagen in der Ich-Form",
+    "range": "2SA.12.7-2SA.12.8",
+    "elements": [
+     {
+      "label": "Ich habe dich zum König über Israel gesalbt",
+      "ref": "2SA.12.7"
+     },
+     {
+      "label": "Ich habe dich aus der Hand Sauls gerettet",
+      "ref": "2SA.12.7"
+     },
+     {
+      "label": "Ich habe dir das Haus deines Herrn gegeben und die Frauen deines Herrn an deine Brust",
+      "ref": "2SA.12.8"
+     },
+     {
+      "label": "Ich habe dir das Haus Israels und Judas gegeben",
+      "ref": "2SA.12.8"
+     },
+     {
+      "label": "Wenn das zu wenig war, hätte ich dir noch mehr dazugegeben",
+      "ref": "2SA.12.8"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "1SA.16.13",
+        "2SA.2.4",
+        "2SA.5.3"
+       ],
+       "note": "Dort wird erzählt, wie David gesalbt wird."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "series",
+    "subtype": "Eine Frage und drei Taten",
+    "range": "2SA.12.9",
+    "elements": [
+     {
+      "label": "Warum hast du das Wort JHWHs verachtet und getan, was böse ist in meinen Augen?",
+      "ref": "2SA.12.9",
+      "role": "Frage"
+     },
+     {
+      "label": "Urija, den Hetiter, hast du mit dem Schwert erschlagen",
+      "ref": "2SA.12.9",
+      "role": "Tat"
+     },
+     {
+      "label": "Seine Frau hast du dir zur Frau genommen",
+      "ref": "2SA.12.9",
+      "role": "Tat"
+     },
+     {
+      "label": "Ihn hast du durch das Schwert der Ammoniter umgebracht",
+      "ref": "2SA.12.9",
+      "role": "Tat"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "2SA.11.2-2SA.11.27"
+       ],
+       "note": "Dort wird erzählt, was David mit Batseba und mit Urija getan hat."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "2SA.12.9",
+       "note": "Der Bericht der United Bible Societies zieht «JHWH» ohne «das Wort» vor."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s5",
+    "pattern": "cause",
+    "subtype": "Weil David JHWH verachtet und Urijas Frau genommen hat",
+    "range": "2SA.12.10-2SA.12.12",
+    "elements": [
+     {
+      "label": "David hat JHWH verachtet und die Frau Urijas genommen → Das Schwert wird niemals von seinem Haus weichen",
+      "ref": "2SA.12.10",
+      "role": "Begründung und Folge"
+     },
+     {
+      "label": "JHWH lässt aus Davids Haus Unheil über ihn kommen",
+      "ref": "2SA.12.11",
+      "role": "Ankündigung"
+     },
+     {
+      "label": "JHWH nimmt Davids Frauen und gibt sie seinem Nächsten; der wird vor den Augen dieser Sonne mit ihnen schlafen",
+      "ref": "2SA.12.11",
+      "role": "Ankündigung"
+     },
+     {
+      "label": "David hat es im Verborgenen getan ↔ JHWH tut das vor ganz Israel und vor der Sonne",
+      "ref": "2SA.12.12",
+      "role": "Gegensatz"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "2SA.12.10-2SA.12.12",
+       "kind": "Ankündigung",
+       "note": "Alles steht noch bevor."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.13.28-2SA.13.29",
+        "2SA.18.14-2SA.18.15"
+       ],
+       "note": "Dort werden Davids Söhne Amnon und Absalom getötet."
+      },
+      {
+       "refs": [
+        "2SA.16.21-2SA.16.22"
+       ],
+       "note": "Dort geht Absalom vor den Augen ganz Israels zu den Nebenfrauen Davids."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "2SA.12.10-2SA.12.12",
+       "note": "Der Text stellt an diesen späteren Stellen nicht selbst fest, dass sich die Ankündigung erfüllt."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s6",
+    "pattern": "cause",
+    "subtype": "Zwei Folgen",
+    "range": "2SA.12.13-2SA.12.14",
+    "elements": [
+     {
+      "label": "David sagt, er habe gegen JHWH gesündigt → JHWH hat seine Sünde vorübergehen lassen, David wird nicht sterben",
+      "ref": "2SA.12.13",
+      "role": "David"
+     },
+     {
+      "label": "David hat mit dieser Sache die Feinde JHWHs dazu gebracht, JHWH zu verachten → Der Sohn, der ihm geboren ist, wird ganz gewiss sterben",
+      "ref": "2SA.12.14",
+      "role": "der Sohn"
+     }
+    ],
+    "features": {
+     "text_forms": [
+      {
+       "ref": "2SA.12.14",
+       "note": "Der Bericht der United Bible Societies zieht «JHWH» ohne «die Feinde» vor; dann hat David selbst JHWH verachtet."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.12.5"
+       ],
+       "note": "Dort hat David gesagt, der Mann habe den Tod verdient."
+      },
+      {
+       "refs": [
+        "2SA.12.18"
+       ],
+       "note": "Dort stirbt das Kind."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.12.7-2SA.12.9",
+   "text_de": "Natan sagt David, dass er der Mann ist: JHWH hat ihn zum König gesalbt und ihm viel gegeben, David aber hat Urija umgebracht und dessen Frau genommen.",
+   "reason_de": "Wendepunkt des Kapitels: Davids Urteil trifft ihn selbst (Kriterien 1 und 2).",
+   "keywords": [
+    "Du bist der Mann",
+    "Warum hast du das Wort JHWHs verachtet",
+    "seine Frau hast du dir zur Frau genommen"
+   ]
+  },
+  {
+   "reference": "2SA.12.10-2SA.12.12",
+   "text_de": "JHWH kündigt an, dass das Schwert niemals von Davids Haus weichen wird und dass er aus Davids Haus Unheil über ihn kommen lässt, vor ganz Israel.",
+   "reason_de": "Die Ankündigung reicht über das Kapitel hinaus (Kriterien 1 und 3).",
+   "keywords": [
+    "Das Schwert wird niemals von deinem Haus weichen",
+    "aus deinem Haus Unheil",
+    "vor ganz Israel und vor der Sonne"
+   ]
+  },
+  {
+   "reference": "2SA.12.13-2SA.12.14",
+   "text_de": "David sagt, er habe gegen JHWH gesündigt; Natan antwortet, dass David nicht sterben wird, der Sohn aber, der ihm geboren ist, sterben wird.",
+   "reason_de": "Bekenntnis und Antwort als Ausgang des Gesprächs (Kriterien 2 und 3).",
+   "keywords": [
+    "Ich habe gegen JHWH gesündigt",
+    "Du wirst nicht sterben",
+    "der Sohn, der dir geboren ist"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wer mit «deinem Nächsten» (12,11) gemeint ist – der Text sagt es hier nicht",
+  "Andere Lesarten in 12,9 und 12,14 – Entscheide bei den Versen"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-NATAN",
+  "FIG-GOTT",
+  "FIG-AMMONITER",
+  "FIG-URIJA",
+  "FIG-BATSEBA"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.12.7-2SA.12.14",
+   "fingerprint": "1ba65e0526186df8"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Anwendung auf David, Gaben, Vorwurf, Ankündigung, Bekenntnis und Antwort stimmen mit 12,7–14 überein; die Ankündigung bleibt Ankündigung. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage und Kernsatz: «seinem Haus», «aus dem eigenen Haus» → «Davids Haus», eindeutiger Bezug, in beiden Sprachen",
+   "Zusammenfassung: «Davids Frauen seinem Nächsten geben» → «David die Frauen nehmen und sie Davids Nächstem geben», weil «seinem» auch JHWH meinen konnte (12,11), in beiden Sprachen",
+   "Personen und Orte aus dem Bildlexikon ergänzt: Urija, Batseba"
+  ]
+ }
+}

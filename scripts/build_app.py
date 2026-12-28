@@ -162,9 +162,7 @@ def teilen():
         B, Z, W, N = hol(f"b/{b}"), hol(f"z/{b}"), hol(f"w/{b}"), {} if os.environ.get("BIBLE_APP_NO_NC") else hol(f"n/{b}")
         L = {lg: x for lg in sprachen if (x := hol(f"l/{lg}/{b}")).get("layer", {}).get("text")}
         P[f"k/{b}.0"] = {"p": W["p"], "b": W["b"]}
-        aufgenommen = [r for r, f in versbestand.bestand(b).items() if f == "aufgenommen"] if b in versbestand.buecher() else []
-        # Die Beschriftung «Fehlt in den ältesten Handschriften» ist für das Neue Testament formuliert
-        assert b in versbestand.buecher() or not any("⟦" in t for x in L.values() for t in x["layer"]["text"].values()), f"{b}: Kennzeichnung ⟦ ⟧ im Alten Testament braucht eine eigene Beschriftung"
+        aufgenommen = [r for r, f in versbestand.bestand(b).items() if f == "aufgenommen"]
         for lg, x in L.items():
             T = x["layer"]
             hat[lg] |= {s["id"] for s in S if s["b"] == b and any(T["text"].get(r) for r in s["verse"])}

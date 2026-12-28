@@ -94,6 +94,10 @@ def zeugen(ref):
     return out
 
 
+# Spuren des Apparats im Lauftext der digitalen Ausgabe von Swete, z. B. «κύριος ἐμοὶ] με κς Α | …» (JDG 18,8; 1SA 11,11; 2KI 23,31)
+APPARAT = re.compile(r"\bTt \d|\b[A-Z]{2,} [^ ]+ Α\b|\] (?:om|\+|[^|\]]{1,40} Α\b)")
+
+
 def zeige(ref):
     print(f"\n{ref}")
     for e in bericht(ref):
@@ -110,6 +114,9 @@ def zeige(ref):
                 print(f"    {name}: {e[k]}")
     for name, v, x, u in zeugen(ref):
         print(f"  {name} {v}{' ~' if u else ''}: {x}")
+        if name.startswith("Septuaginta") and APPARAT.search(x):
+            print("    Achtung: In diesem Vers steht Apparat der Ausgabe im Lauftext (Fehler der digitalen Vorlage). Ab «"
+                  + x[max(0, APPARAT.search(x).start() - 12):][:24] + "» ist es kein Text; daraus keine Lesart ableiten.")
 
 
 def main(args):

@@ -411,7 +411,7 @@ GSW = {
  "LUK.17.9": "[Dankt er]{2,3} [öppe]{1} [em]{4} [Chnächt]{5}, [wil]{6} [er]{7} [gmacht hät]{7}, [was]{8} [me ihm gheisse hät]{9}?",
  "LUK.17.10": "[Eso]{1} [au]{2} [ir]{3}: [Wänn]{4} [ir]{5} [alles]{6} [gmacht händ]{5}, [was]{7} [me öi]{9} [gheisse hät]{8}, [säged]{10}: ‹[Mir sind]{14} [unnützi]{13} [Chnächt]{12}; [mir händ gmacht]{18}, [was]{15} [mir]{16} [z mache]{17} [schuldig gsii sind]{16}.›» ~11(" + RIGHT_G + ")",
  "LUK.17.11": "Und{1} [es isch gsii]{2} [uf]{3,4} [em Wäg]{5} [uf]{6} [Jerusalem]{7}, [da]{8} [isch]{10} [er]{9} [mitte]{12} [dur]{11} [Samarie]{13} und{14} [Galiläa]{15} [zoge]{10}.",
- "LUK.17.12": "Und{1} [won er]{3} [in]{4} [es]{5} [Dorf]{6} [ine gange isch]{2}, [sind ihm]{7} [zäh]{8} [ussätzigi]{9} [Manne]{10} [entgäge choo]{7}; [die]{11} [sind]{12} [vo wiitem]{13} [blibe staa]{12}.",
+ "LUK.17.12": "Und{1} [won er]{3} [in]{4} [es]{5} [Dorf]{6} [ine gange isch]{2}, [sind ihm]{7} [zäh]{8} [ussätzigi]{9} [Manne]{10} [entgägechoo]{7}; [die]{11} [sind]{12} [vo wiitem]{13} [blibe staa]{12}.",
  "LUK.17.13": "Und{1} [si]{2} [händ]{3} [d Stimm]{4} [erhobe]{3} [und grüeft]{5}: «[Jesus]{6}, [Meischter]{7}, [häb Erbarme mit]{8} [öis]{9}!»",
  "LUK.17.14": "Und{1} [won er si gseh hät]{2}, [hät er]{3} [zu ine]{4} [gseit]{3}: «[Gönd]{5} [und zeiged]{6} [öi]{7} [de Prieschter]{8,9}!» Und{10} [während]{12,13} [si]{15} [gange sind]{14}, [sind si rein worde]{16}. ~11(ἐγένετο «es isch gsii»: Erzählformle innerhalb vom Abschnitt; nöd eigens widergää)",
  "LUK.17.15": "[Eine]{1} [vo]{3} [ine]{4} [isch]{8} [aber]{2} [umgchehrt]{8}, [won er gseh hät]{5}, [dass]{6} [er gheilt isch]{7}, [und hät]{12} [Gott]{13,14} [mit]{9} [luuter]{11} [Stimm]{10} [globt]{12},",

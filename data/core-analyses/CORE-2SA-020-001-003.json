@@ -1,0 +1,171 @@
+{
+ "id": "CORE-2SA-020-001-003",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.20.1-2SA.20.3",
+ "target": "TU-2SA-020-001-003",
+ "core_de": "Scheba, ein Benjaminiter, stösst ins Horn und sagt: «Wir haben keinen Anteil an David», und alle Männer Israels ziehen hinter ihm her; die Männer Judas aber bleiben fest bei ihrem König. David kommt nach Jerusalem und bringt die zehn Nebenfrauen in ein bewachtes Haus, wo sie bis zum Tag ihres Todes eingeschlossen sind.",
+ "gist_de": "Scheba ruft Israel von David weg, und alle Männer Israels ziehen hinter ihm her, die Männer Judas aber bleiben bei ihrem König; in Jerusalem bringt David die zehn Nebenfrauen in ein bewachtes Haus.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Schebas Ruf – Trennung – Davids Ankunft – die zehn Nebenfrauen",
+    "range": "2SA.20.1-2SA.20.3",
+    "elements": [
+     {
+      "label": "Scheba, ein Benjaminiter, stösst ins Horn: «Wir haben keinen Anteil an David»",
+      "ref": "2SA.20.1",
+      "role": "Auslöser"
+     },
+     {
+      "label": "Israel und Juda trennen sich",
+      "ref": "2SA.20.2",
+      "role": "Folge",
+      "child": "s2"
+     },
+     {
+      "label": "David kommt zu seinem Haus nach Jerusalem",
+      "ref": "2SA.20.3",
+      "role": "Ankunft"
+     },
+     {
+      "label": "David bringt die zehn Nebenfrauen in ein bewachtes Haus; er versorgt sie, geht aber nicht zu ihnen, und sie sind bis zum Tag ihres Todes eingeschlossen",
+      "ref": "2SA.20.3",
+      "role": "Schicksal der Frauen"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SCHEBA",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "2SA.20.1"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.20.1",
+        "2SA.20.22"
+       ],
+       "word": "stiess ins Horn … jeder zu seinem Zelt",
+       "role": "am Anfang ruft Scheba damit Israel von David weg, am Schluss beendet Joab damit die Belagerung"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.19.43"
+       ],
+       "note": "Kurz davor sagen die Männer Israels im Streit mit den Männern Judas, sie hätten zehn Anteile am König."
+      },
+      {
+       "refs": [
+        "1KI.12.16"
+       ],
+       "note": "Fast mit denselben Worten sagt sich Israel später vom Haus Davids los."
+      },
+      {
+       "refs": [
+        "2SA.15.16",
+        "2SA.16.21-2SA.16.22"
+       ],
+       "note": "David lässt die zehn Nebenfrauen auf der Flucht zurück; Absalom geht vor den Augen ganz Israels zu ihnen."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Israel ↔ Juda",
+    "range": "2SA.20.2",
+    "elements": [
+     {
+      "label": "Alle Männer Israels → ziehen hinauf, weg von David und hinter Scheba her",
+      "ref": "2SA.20.2",
+      "role": "Israel"
+     },
+     {
+      "label": "Die Männer Judas → bleiben fest bei ihrem König, vom Jordan bis nach Jerusalem",
+      "ref": "2SA.20.2",
+      "role": "Juda"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.20.1-2SA.20.2",
+   "text_de": "Scheba stösst ins Horn und sagt: «Wir haben keinen Anteil an David»; alle Männer Israels ziehen hinter ihm her, die Männer Judas bleiben fest bei ihrem König.",
+   "reason_de": "Auslöser des Kapitels und Trennung von Israel und Juda (Kriterien 1 und 3).",
+   "keywords": [
+    "keinen Anteil an David",
+    "Jeder zu seinem Zelt",
+    "blieben fest bei ihrem König"
+   ]
+  },
+  {
+   "reference": "2SA.20.3",
+   "text_de": "David bringt in Jerusalem die zehn Nebenfrauen in ein bewachtes Haus; sie sind bis zum Tag ihres Todes eingeschlossen.",
+   "reason_de": "Was mit den Frauen geschieht, die David zurückgelassen hatte (Kriterium 3).",
+   "keywords": [
+    "die zehn Frauen",
+    "in ein bewachtes Haus",
+    "eingeschlossen bis zum Tag ihres Todes"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Was «Witwen bei Lebzeiten» (20,3) genau meint – einmalige Wendung; Entscheid beim Vers",
+  "Warum David die zehn Frauen in ein bewachtes Haus bringt (20,3) – der Text nennt keinen Grund"
+ ],
+ "persons": [
+  "FIG-SCHEBA",
+  "FIG-DAVID",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-MAENNER-JUDAS",
+  "FIG-ZEHN-NEBENFRAUEN"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.20.1-2SA.20.3",
+   "fingerprint": "22bb2e47b34ac9b6"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Schebas Ruf, die Trennung von Israel und Juda und das Schicksal der zehn Nebenfrauen stimmen mit 20,1–3 überein; warum David sie einschliesst, bleibt offen. «stiess ins Horn» und «jeder zu seinem Zelt» sind in 20,1 und 20,22 im Hebräischen dieselben Wörter. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage: «sie hätten keinen Anteil» war ohne Bezug → Schebas Satz wörtlich",
+   "Zusammenfassung, Züritüütsch: «ufpasse» → «hüete» und «zrugglaa», wie im Lesetext (20,3)"
+  ]
+ }
+}

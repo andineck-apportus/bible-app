@@ -521,7 +521,7 @@ INTERPRETATIONS_2JN = [
   "«De Ältischt» ([[2JN.1.1]]; [[3JN.1.1]]) isch am eheschte en bekannte, älter Leiter mit Aaseh über mehreri Gmeinde ewäg, wo sich als Träger vo de Überliferig «vo Aafang aa» verstaat; de Titel länget, ohni Name, wil d Empfänger en känned. Wär er gsii isch, cha me nöd sicher säge.",
   "D Bezeichnig cha s Alter, es Amt oder d Rolle als Träger vo de Tradition meine; de Brief erklärt si nöd (lueg BG-2JN-BOOK-0001).",
   ["Di chirchlich Überliferig gseht i im de Apostel Johannes; defür spricht d Nöchi zum 1. Brief und zum Evangelium, dergäge, dass sich en Apostel chuum nu «de Ältischt» nänne würd (vgl. aber [[1PE.5.1]], wo sich de Petrus «Mitältischte» nännt).",
-   "Vili dänked a de «Presbyter Johannes», wo de Papias nach em Eusebius näbe em Apostel nännt; de Eusebius erwähnt au, dass me z Ephesus zwei Gräber zeigt hät, wo beidi em Johannes zuegschribe worde sind (Chilegschicht, Buech 3, Kapitel 39, Abschnitt 4–6).",
+   "Vili dänked a de «Presbyter Johannes», wo de Papias nach em Eusebius näbed em Apostel nännt; de Eusebius erwähnt au, dass me z Ephesus zwei Gräber zeigt hät, wo beidi em Johannes zuegschribe worde sind (Chilegschicht, Buech 3, Kapitel 39, Abschnitt 4–6).",
    "Anderi haltet de Ältischt für en süscht unbekannte Leiter; öb er au de 1. Brief gschribe hät, isch dänn offe."],
   ["de Älter, de Ältischt; Ältischte als Leitigsamt"]),
 ]
@@ -574,7 +574,7 @@ BACKGROUND_2JN = [
   ["2JN.1.12", "3JN.1.13-3JN.1.14"], [],
   [("grc", "χάρτης", "Papyrusblatt"), ("grc", "μέλαν", "Tinte (wörtlich «das Schwarze»)"), ("grc", "κάλαμος", "Schilfrohr, Schreibrohr")],
   "Papier, Tinte und Schriibrohr",
-  "De Ältischt redt vo «Papier und Tinte» ([[2JN.1.12]]) und vo «Tinte und Schriibrohr» ([[3JN.1.13]]). χάρτης meint es Blatt Papyrus: Us em Mark vo de Papyrusplanze hät me Streife chrüüzwiis ufenand gleit, presst und glättet. D Tinte (μέλαν, «s Schwarz») isch meischtens us Russ und eme Bindmittel wie Gummi gsii; gschribe hät me mit eme zuegspitzte Schilfrohr (κάλαμος). Privati Brief uf Papyrus sind us Ägypte z Tuusige erhalte; vili sind öppe so lang wie de 2. und de 3. Johannesbrief. Wil s kei allgemeini Poscht gää hät, hät me Brief Reisende mitgää; oft hät de Überbringer zuesätzlich müesse verzelle. Dass me lieber «vo Mund zu Mund» redt, isch en verbreitete Briefschluss.",
+  "De Ältischt redt vo «Papier und Tinte» ([[2JN.1.12]]) und vo «Tinte und Schriibrohr» ([[3JN.1.13]]). χάρτης meint es Blatt Papyrus: Us em Mark vo de Papyrusplanze hät me Streife chrüüzwiis ufenand gleit, presst und glättet. D Tinte (μέλαν, «s Schwarz») isch meischtens us Russ und eme Bindmittel wie Gummi gsii; gschribe hät me mit eme zuegspitzte Schilfrohr (κάλαμος). Privati Brief uf Papyrus sind us Ägypte z Tuusige erhalte; vili sind öppe so lang wie de 2. und de 3. Johannesbrief. Wil s kei allgemeini Poscht gää hät, hät me Brief Reisende mitgää; oft hät de Überbringer zuesätzlich müese verzelle. Dass me lieber «vo Mund zu Mund» redt, isch en verbreitete Briefschluss.",
   "Dass beidi Brief uf je eis Papyrusblatt passt händ, wird us irere Längi erschlosse (vgl. BG-2JN-BOOK-0001); d Original sind nöd erhalte.",
   ["Papyrusblatt", "Tinte (wörtlich «s Schwarz»)", "Schilfrohr, Schriibrohr"]),
 ]

@@ -1,0 +1,286 @@
+{
+ "id": "CORE-2SA-003-012-021",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.3.12-2SA.3.21",
+ "target": "TU-2SA-003-012-021",
+ "core_de": "Abner bietet David an, ganz Israel zu ihm herüberzubringen; David verlangt zuvor Michal, seine Frau, und Isch-Boschet lässt sie ihrem Mann Paltiël wegholen. Abner redet mit den Ältesten Israels für David und kommt nach Hebron, und David lässt ihn in Frieden ziehen.",
+ "gist_de": "Abner will ganz Israel zu David herüberbringen; David verlangt zuvor seine Frau Michal, sie wird ihrem Mann Paltiël weggeholt, und nach einem Festmahl lässt David Abner in Frieden ziehen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Angebot – Bedingung – Werbung – Festmahl",
+    "range": "2SA.3.12-2SA.3.21",
+    "elements": [
+     {
+      "label": "Abner lässt David fragen: Wem gehört das Land? Schliess deinen Bund mit mir!",
+      "ref": "2SA.3.12",
+      "role": "Angebot"
+     },
+     {
+      "label": "David ist einverstanden und stellt eine Bedingung",
+      "ref": "2SA.3.13",
+      "role": "Bedingung",
+      "child": "s2"
+     },
+     {
+      "label": "David fordert Michal von Isch-Boschet; der lässt sie ihrem Mann Paltiël wegholen",
+      "ref": "2SA.3.14-2SA.3.15",
+      "role": "Michal"
+     },
+     {
+      "label": "Paltiël geht weinend hinter ihr her, bis Abner ihn in Bahurim zurückschickt",
+      "ref": "2SA.3.16",
+      "role": "Paltiël"
+     },
+     {
+      "label": "Abner hat mit den Ältesten Israels für David geredet und redet auch mit Benjamin; dann geht er hin, um David alles zu sagen, was Israel und Benjamin gut scheint",
+      "ref": "2SA.3.17-2SA.3.19",
+      "role": "Werbung",
+      "child": "s3"
+     },
+     {
+      "label": "David gibt für Abner und seine zwanzig Männer in Hebron ein Festmahl",
+      "ref": "2SA.3.20",
+      "role": "Festmahl"
+     },
+     {
+      "label": "Abner will ganz Israel bei David versammeln, und David werde über alles regieren, was er begehrt; David lässt ihn ziehen, und er geht in Frieden",
+      "ref": "2SA.3.21",
+      "role": "Abschied"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.3.12",
+        "2SA.3.21"
+       ],
+       "who": "FIG-ABNER",
+       "to": "FIG-DAVID"
+      },
+      {
+       "refs": [
+        "2SA.3.13"
+       ],
+       "who": "FIG-DAVID",
+       "to": "FIG-ABNER"
+      },
+      {
+       "refs": [
+        "2SA.3.14"
+       ],
+       "who": "FIG-DAVID",
+       "to": "FIG-ISCH-BOSCHET"
+      },
+      {
+       "refs": [
+        "2SA.3.16"
+       ],
+       "who": "FIG-ABNER",
+       "to": "FIG-PALTI"
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.3.21",
+        "2SA.3.22",
+        "2SA.3.23"
+       ],
+       "word": "in Frieden",
+       "role": "dreimal steht, dass Abner in Frieden gegangen ist: beim Abschied, beim Eintreffen Joabs und in der Meldung an ihn"
+      },
+      {
+       "refs": [
+        "2SA.3.12",
+        "2SA.3.13",
+        "2SA.3.21"
+       ],
+       "word": "Bund",
+       "role": "Abner bietet David einen Bund an, David willigt ein, und am Schluss soll ganz Israel einen Bund mit David schliessen"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.18.25-1SA.18.27"
+       ],
+       "note": "Der Brautpreis, den Saul für Michal verlangt hatte."
+      },
+      {
+       "refs": [
+        "1SA.25.44"
+       ],
+       "note": "Dort gibt Saul Michal, die Frau Davids, dem Palti."
+      },
+      {
+       "refs": [
+        "2SA.5.3"
+       ],
+       "note": "Dort schliesst David den Bund mit den Ältesten Israels."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Zwei Zweige",
+    "range": "2SA.3.13",
+    "elements": [
+     {
+      "label": "Wenn Abner Michal mitbringt → dann darf er Davids Gesicht sehen",
+      "ref": "2SA.3.13",
+      "role": "Ja"
+     },
+     {
+      "label": "Wenn Abner sie nicht mitbringt → dann darf er Davids Gesicht nicht sehen",
+      "ref": "2SA.3.13",
+      "role": "Nein"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "cause",
+    "subtype": "Aufforderung – Begründung «denn»",
+    "range": "2SA.3.17-2SA.3.18",
+    "elements": [
+     {
+      "label": "Schon früher habt ihr David zum König über euch haben wollen",
+      "ref": "2SA.3.17",
+      "role": "Rückblick"
+     },
+     {
+      "label": "Jetzt handelt!",
+      "ref": "2SA.3.18",
+      "role": "Aufforderung"
+     },
+     {
+      "label": "Denn JHWH hat gesagt: Durch die Hand meines Knechtes David will ich mein Volk Israel aus der Hand der Philister und aus der Hand aller seiner Feinde retten",
+      "ref": "2SA.3.18",
+      "role": "Begründung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.3.17-2SA.3.18"
+       ],
+       "who": "FIG-ABNER",
+       "to": "die Ältesten Israels"
+      }
+     ],
+     "stance": [
+      {
+       "ref": "2SA.3.18",
+       "note": "Das Wort JHWHs über David steht hier im Mund Abners."
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "2SA.3.17-2SA.3.18",
+       "note": "Vorvergangenheit: Das Gespräch mit den Ältesten liegt vor der Reise nach Hebron und wird hier nachgeholt."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.9.16"
+       ],
+       "note": "Ein ähnlicher Satz über Saul: Er soll das Volk aus der Hand der Philister retten."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.3.12-2SA.3.16",
+   "text_de": "Abner bietet David einen Bund an; David verlangt Michal, die Tochter Sauls, zurück, und Isch-Boschet lässt sie ihrem Mann Paltiël wegholen, der weinend hinter ihr hergeht.",
+   "reason_de": "Angebot und Bedingung mit ihren Folgen (Kriterien 1 und 2).",
+   "keywords": [
+    "Schliess deinen Bund mit mir",
+    "meine Frau Michal",
+    "weinend ging er hinter ihr her"
+   ]
+  },
+  {
+   "reference": "2SA.3.17-2SA.3.19",
+   "text_de": "Abner sagt zu den Ältesten Israels, sie hätten David schon früher zum König haben wollen und sollten jetzt handeln, denn JHWH habe gesagt, er wolle Israel durch David aus der Hand seiner Feinde retten.",
+   "reason_de": "Die Begründung des Übergangs zu David, mit einem Wort JHWHs (Kriterien 1 und 2).",
+   "keywords": [
+    "Jetzt handelt",
+    "Durch die Hand meines Knechtes David"
+   ]
+  },
+  {
+   "reference": "2SA.3.20-2SA.3.21",
+   "text_de": "Abner kommt zu David nach Hebron, David gibt ein Festmahl, Abner will ganz Israel bei ihm versammeln, und David lässt ihn in Frieden ziehen.",
+   "reason_de": "Ausgang der Verhandlung und Voraussetzung für die Tat Joabs (Kriterium 3).",
+   "keywords": [
+    "ein Festmahl",
+    "er ging in Frieden"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Was Michal dazu sagt oder empfindet – der Text sagt es nicht",
+  "Der Brautpreis von hundert Vorhäuten (3,14) – Rückverweis auf [[1SA.18.25-1SA.18.27]], steht in structure",
+  "Abners Frage «Wem gehört das Land?» (3,12) – der Text erklärt sie gleich danach mit dem Angebot; steht in structure"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-MICHAL",
+  "FIG-SAUL",
+  "FIG-ABNER",
+  "FIG-ISCH-BOSCHET",
+  "FIG-PALTI"
+ ],
+ "places": [
+  "FIG-ORT-HEBRON",
+  "FIG-ORT-BAHURIM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.3.12-2SA.3.21",
+   "fingerprint": "89dfa1bd50e9ebfb"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Angebot, Bedingung, Michals Rückholung, Werbung und Festmahl stimmen mit 3,12–21 überein; das Wort JHWHs steht im Mund Abners. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur: Philister (3,18), Zweck von Abners Gang nach Hebron (3,19) und «über alles regieren, was du begehrst» (3,21) ergänzt",
+   "Zusammenfassung: Zweck von Abners Kommen (3,19) ergänzt, in beiden Sprachen",
+   "Weggelassenes: Frage «Wem gehört das Land?» eingetragen"
+  ]
+ }
+}

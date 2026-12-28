@@ -1,0 +1,181 @@
+{
+ "id": "CORE-2SA-015-019-023",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.15.19-2SA.15.23",
+ "target": "TU-2SA-015-019-023",
+ "core_de": "David will Ittai, den Gatiter, umkehren lassen, weil er ein Fremder ist; Ittai aber schwört, beim König zu bleiben, ob zum Tod oder zum Leben; das ganze Land weint, und das Volk zieht auf dem Weg zur Wüste weiter.",
+ "gist_de": "David sagt zu Ittai, dem Gatiter, er solle umkehren; aber Ittai schwört, dort zu sein, wo der König sein wird, ob zum Tod oder zum Leben.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Gespräch – Vorbeizug – Kidron",
+    "range": "2SA.15.19-2SA.15.23",
+    "elements": [
+     {
+      "label": "Der König will Ittai umkehren lassen, aber Ittai bleibt",
+      "ref": "2SA.15.19-2SA.15.22",
+      "role": "Gespräch",
+      "child": "s2"
+     },
+     {
+      "label": "Ittai zieht mit allen seinen Männern und allen kleinen Kindern vorbei",
+      "ref": "2SA.15.22",
+      "role": "Vorbeizug"
+     },
+     {
+      "label": "Das ganze Land weint mit lauter Stimme",
+      "ref": "2SA.15.23",
+      "role": "Weinen"
+     },
+     {
+      "label": "Der König zieht durch das Tal Kidron, und das ganze Volk zieht auf dem Weg zur Wüste weiter",
+      "ref": "2SA.15.23",
+      "role": "Weg"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "2SA.18.2"
+       ],
+       "note": "Dort führt Ittai ein Drittel von Davids Volk in den Kampf."
+      },
+      {
+       "refs": [
+        "RUT.1.16-RUT.1.17"
+       ],
+       "note": "Auch Rut, eine Fremde, sagt, dass sie mitgeht und sich nur durch den Tod trennen lässt."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Rat – Schwur – Zustimmung",
+    "range": "2SA.15.19-2SA.15.22",
+    "elements": [
+     {
+      "label": "David: Kehr um! Du bist ein Fremder und aus deiner Heimat verbannt; gestern bist du gekommen, und ich gehe, wohin ich eben gehe",
+      "ref": "2SA.15.19-2SA.15.20",
+      "role": "Rat"
+     },
+     {
+      "label": "David: Bring deine Brüder zurück! Treue und Verlässlichkeit seien mit dir!",
+      "ref": "2SA.15.20",
+      "role": "Wunsch"
+     },
+     {
+      "label": "Ittai: Wo mein Herr, der König, sein wird, ob zum Tod oder zum Leben, dort wird dein Knecht sein!",
+      "ref": "2SA.15.21",
+      "role": "Schwur"
+     },
+     {
+      "label": "David: Geh und zieh vorbei!",
+      "ref": "2SA.15.22",
+      "role": "Zustimmung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.15.19-2SA.15.20",
+        "2SA.15.22"
+       ],
+       "who": "FIG-DAVID",
+       "to": "FIG-ITTAI"
+      },
+      {
+       "refs": [
+        "2SA.15.21"
+       ],
+       "who": "FIG-ITTAI",
+       "to": "FIG-DAVID"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "2SA.15.20",
+       "note": "Eine längere Textfassung sagt: «JHWH erweise dir Treue und Verlässlichkeit»; der Bericht der United Bible Societies zieht sie vor."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.15.19-2SA.15.22",
+   "text_de": "David sagt Ittai, er solle umkehren, denn er sei ein Fremder; Ittai schwört, beim König zu bleiben, und zieht vorbei.",
+   "reason_de": "Rede und Gegenrede mit Ittais Schwur (Kriterien 1 und 2).",
+   "keywords": [
+    "du bist ein Fremder",
+    "ob zum Tod oder zum Leben",
+    "dort wird dein Knecht sein"
+   ]
+  },
+  {
+   "reference": "2SA.15.23",
+   "text_de": "Das ganze Land weint; der König zieht durch das Tal Kidron, und das Volk geht weiter auf dem Weg zur Wüste.",
+   "reason_de": "Der Auszug aus der Stadt (Kriterien 3 und 4).",
+   "keywords": [
+    "weinte mit lauter Stimme",
+    "das Tal Kidron",
+    "auf dem Weg zur Wüste"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wen David mit «bleib beim König» (15,19) meint – der Text sagt es nicht; wohl Absalom",
+  "Eine längere Fassung von Davids Wunsch (15,20) – Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-GOTT",
+  "FIG-ITTAI"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE",
+  "FIG-ORT-KIDRON"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.15.19-2SA.15.23",
+   "fingerprint": "71337cfb35cd96cc"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Davids Rat, Ittais Schwur, Zustimmung, Weinen und Weg stimmen mit 15,19–23 überein; wen David mit «beim König» meint, bleibt offen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung: «erst gestern» → «gestern» (15,20), in beiden Sprachen",
+   "Moment 1: «zieht mit» → «zieht vorbei» (15,22)",
+   "Mundart: «gäng» → «göng» wie im Bestand",
+   "Personen und Orte aus dem Bildlexikon ergänzt: Ittai, das Tal Kidron"
+  ]
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "id": "CORE-2SA-003-022-030",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.3.22-2SA.3.30",
+ "target": "TU-2SA-003-022-030",
+ "core_de": "Joab hält David vor, dass er Abner hat ziehen lassen, lässt Abner ohne Davids Wissen zurückholen und tötet ihn im Tor von Hebron wegen des Blutes seines Bruders Asaël; David sagt, er und sein Königtum seien unschuldig, das Blut soll auf Joab und das ganze Haus seines Vaters stürzen.",
+ "gist_de": "Joab lässt Abner ohne Davids Wissen zurückholen und tötet ihn im Tor von Hebron wegen des Blutes seines Bruders Asaël; David sagt, er und sein Königtum seien an Abners Blut unschuldig.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Vorwurf – Tat – Urteil – Grund",
+    "range": "2SA.3.22-2SA.3.30",
+    "elements": [
+     {
+      "label": "Joab kommt von einem Streifzug und hört, dass David Abner in Frieden hat ziehen lassen",
+      "ref": "2SA.3.22-2SA.3.23",
+      "role": "Nachricht"
+     },
+     {
+      "label": "Joab zum König: Was hast du getan? Abner ist gekommen, um dich zu täuschen",
+      "ref": "2SA.3.24-2SA.3.25",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Joab lässt Abner zurückholen; David weiss nichts davon",
+      "ref": "2SA.3.26",
+      "role": "Rückruf"
+     },
+     {
+      "label": "Joab führt Abner im Tor von Hebron beiseite und sticht ihn in den Bauch, wegen des Blutes Asaëls",
+      "ref": "2SA.3.27",
+      "role": "Tat"
+     },
+     {
+      "label": "David hört davon und spricht sein Urteil",
+      "ref": "2SA.3.28-2SA.3.29",
+      "role": "Urteil",
+      "child": "s2"
+     },
+     {
+      "label": "Der Erzähler nennt den Grund: Joab und sein Bruder Abischai haben Abner umgebracht, weil er ihren Bruder Asaël in Gibeon im Kampf getötet hatte",
+      "ref": "2SA.3.30",
+      "role": "Grund"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.3.24-2SA.3.25"
+       ],
+       "who": "FIG-JOAB",
+       "to": "FIG-DAVID"
+      },
+      {
+       "refs": [
+        "2SA.3.28-2SA.3.29"
+       ],
+       "who": "FIG-DAVID",
+       "to": "nicht genannt"
+      }
+     ],
+     "stance": [
+      {
+       "ref": "2SA.3.25",
+       "note": "Dass Abner David täuschen wollte, sagt Joab, nicht der Erzähler; dieser sagt, Abner sei in Frieden gegangen ([[2SA.3.21]] und [[2SA.3.22]])."
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.3.21",
+        "2SA.3.22",
+        "2SA.3.23"
+       ],
+       "word": "in Frieden",
+       "role": "dreimal steht, dass Abner in Frieden gegangen ist; in Joabs Vorwurf (3,24) fehlen die Worte"
+      },
+      {
+       "refs": [
+        "2SA.3.27",
+        "2SA.3.28"
+       ],
+       "word": "Blut",
+       "role": "wegen des Blutes Asaëls tötet Joab; am Blut Abners erklärt sich David für unschuldig"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.2.23"
+       ],
+       "note": "Dort tötet Abner Asaël."
+      },
+      {
+       "refs": [
+        "1KI.2.5",
+        "1KI.2.32"
+       ],
+       "note": "Vor seinem Tod kommt David auf diese Tat Joabs zurück, nach Davids Tod auch Salomo."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "David ↔ Joab",
+    "range": "2SA.3.28-2SA.3.29",
+    "elements": [
+     {
+      "label": "David und sein Königtum: vor JHWH für immer unschuldig am Blut Abners",
+      "ref": "2SA.3.28",
+      "role": "David"
+     },
+     {
+      "label": "Joab und das ganze Haus seines Vaters: Auf sie soll das Blut stürzen",
+      "ref": "2SA.3.29",
+      "role": "Joab"
+     },
+     {
+      "label": "In Joabs Haus soll es nie an einem fehlen, der Ausfluss hat, aussätzig ist, sich an der Spindel festhält, durch das Schwert fällt oder kein Brot hat",
+      "ref": "2SA.3.29",
+      "role": "Joabs Haus"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "2SA.3.29",
+       "kind": "Wunsch",
+       "note": "David wünscht es Joabs Haus; der Text berichtet nicht, dass es eintrifft."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.3.22-2SA.3.25",
+   "text_de": "Joab kommt von einem Streifzug zurück, hört, dass Abner in Frieden gegangen ist, und sagt zum König, Abner sei gekommen, um ihn zu täuschen.",
+   "reason_de": "Der Vorwurf Joabs geht der Tat voraus (Kriterien 1 und 3).",
+   "keywords": [
+    "Was hast du getan",
+    "Er ist gekommen, um dich zu täuschen"
+   ]
+  },
+  {
+   "reference": "2SA.3.26-2SA.3.27",
+   "text_de": "Joab lässt Abner zurückholen, ohne dass David davon weiss, und sticht ihn im Tor von Hebron in den Bauch, wegen des Blutes Asaëls.",
+   "reason_de": "Die Tat, Höhepunkt des Kapitels (Kriterien 1 und 2).",
+   "keywords": [
+    "David aber wusste nichts davon",
+    "Dort stach er ihn in den Bauch",
+    "wegen des Blutes Asaëls"
+   ]
+  },
+  {
+   "reference": "2SA.3.28-2SA.3.30",
+   "text_de": "David sagt, er und sein Königtum seien vor JHWH für immer unschuldig an Abners Blut; es soll auf Joab und das ganze Haus seines Vaters stürzen.",
+   "reason_de": "Davids Urteil und der Grund, den der Erzähler nennt (Kriterien 1 und 2).",
+   "keywords": [
+    "für immer unschuldig am Blut Abners",
+    "Es soll auf den Kopf Joabs stürzen",
+    "weil er ihren Bruder Asaël"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Raubgut und Zisterne von Sira (3,22.26) – Einzelheiten",
+  "Was «sich an der Spindel festhält» (3,29) genau meint – unsicher; Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-GOTT",
+  "FIG-ABNER",
+  "FIG-JOAB",
+  "FIG-ABISCHAI"
+ ],
+ "places": [
+  "FIG-ORT-HEBRON",
+  "FIG-ORT-STADTTOR"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.3.22-2SA.3.30",
+   "fingerprint": "4412d97fa0f80d94"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Vorwurf, Rückholung, Tat, Urteil und Grund stimmen mit 3,22–30 überein; die Täuschung bleibt Joabs Behauptung, das Wort über Joabs Haus Davids Wunsch. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernsatz: «auf Joab und dessen Haus kommen» → «auf Joab und das ganze Haus seines Vaters stürzen»",
+   "Verweis auf [[1KI.2.5]] und [[1KI.2.32]]: Salomo spricht erst nach Davids Tod",
+   "Zusammenfassung: «mitten im Tor beiseite» → «beiseite, mitten ins Tor»; «in aller Ruhe» ergänzt, in beiden Sprachen"
+  ]
+ }
+}

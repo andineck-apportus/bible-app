@@ -1,0 +1,201 @@
+{
+ "id": "CORE-2SA-005-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.5.1-2SA.5.5",
+ "target": "TU-2SA-005-001-005",
+ "core_de": "Alle Stämme Israels kommen zu David nach Hebron und berufen sich auf JHWHs Wort, er solle JHWHs Volk Israel weiden und Fürst über Israel werden; David schliesst mit den Ältesten einen Bund vor JHWH, und sie salben ihn zum König über Israel.",
+ "gist_de": "Alle Stämme Israels kommen zu David nach Hebron; er schliesst mit den Ältesten Israels einen Bund vor JHWH, und sie salben ihn zum König über Israel.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Rede der Stämme – Bund – Salbung – Regierungszeit",
+    "range": "2SA.5.1-2SA.5.5",
+    "elements": [
+     {
+      "label": "Alle Stämme Israels kommen zu David nach Hebron und reden zu ihm",
+      "ref": "2SA.5.1-2SA.5.2",
+      "role": "Rede",
+      "child": "s2"
+     },
+     {
+      "label": "König David schliesst mit den Ältesten Israels einen Bund vor JHWH",
+      "ref": "2SA.5.3",
+      "role": "Bund"
+     },
+     {
+      "label": "Die Ältesten salben David zum König über Israel",
+      "ref": "2SA.5.3",
+      "role": "Salbung"
+     },
+     {
+      "label": "Alter und Regierungszeit",
+      "ref": "2SA.5.4-2SA.5.5",
+      "role": "Überblick",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "2SA.3.21"
+       ],
+       "note": "Dort will Abner ganz Israel bei David versammeln, damit sie einen Bund mit ihm schliessen."
+      },
+      {
+       "refs": [
+        "1SA.16.13",
+        "2SA.2.4"
+       ],
+       "note": "Dort salbt ihn zuerst Samuel, dann salben ihn die Männer Judas."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Was die Stämme sagen",
+    "range": "2SA.5.1-2SA.5.2",
+    "elements": [
+     {
+      "label": "Wir sind dein Knochen und dein Fleisch",
+      "ref": "2SA.5.1",
+      "role": "Verwandtschaft"
+     },
+     {
+      "label": "Schon als Saul König war, hast du Israel hinausgeführt und wieder heimgebracht",
+      "ref": "2SA.5.2",
+      "role": "frühere Führung"
+     },
+     {
+      "label": "JHWH hat zu dir gesagt: Du sollst mein Volk Israel weiden und Fürst über Israel werden",
+      "ref": "2SA.5.2",
+      "role": "Wort JHWHs"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.5.1-2SA.5.2"
+       ],
+       "who": "FIG-STAEMME-ISRAELS",
+       "to": "FIG-DAVID"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "2SA.5.2",
+       "kind": "Auftrag",
+       "note": "JHWHs Wort an David, von den Stämmen angeführt."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "Wo, wie lange und über wen David regiert",
+    "range": "2SA.5.4-2SA.5.5",
+    "elements": [
+     {
+      "label": "Hebron: sieben Jahre und sechs Monate über Juda",
+      "ref": "2SA.5.5",
+      "role": "erste Zeit"
+     },
+     {
+      "label": "Jerusalem: dreiunddreissig Jahre über ganz Israel und Juda",
+      "ref": "2SA.5.5",
+      "role": "zweite Zeit"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "ref": "2SA.5.4-2SA.5.5",
+       "note": "Vers 4 nennt vierzig Jahre; die beiden Zeiten in Vers 5 ergeben zusammen vierzig Jahre und sechs Monate."
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "2SA.5.5",
+       "note": "Der Überblick greift vor: Von der Einnahme Jerusalems erzählt erst [[2SA.5.6-2SA.5.9]]."
+      }
+     ]
+    },
+    "visual": "timeline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.5.1-2SA.5.3",
+   "text_de": "Die Stämme Israels sagen zu David, sie seien sein Knochen und sein Fleisch, und JHWH habe ihm gesagt, er solle Israel weiden; David schliesst mit den Ältesten einen Bund vor JHWH, und sie salben ihn zum König über Israel.",
+   "reason_de": "Das Ziel der Kapitel 1 bis 4: David wird König über Israel (Kriterien 1 und 2).",
+   "keywords": [
+    "wir sind dein Knochen und dein Fleisch",
+    "Du sollst mein Volk Israel weiden",
+    "sie salbten David zum König über Israel"
+   ]
+  },
+  {
+   "reference": "2SA.5.4-2SA.5.5",
+   "text_de": "David ist dreissig Jahre alt, als er König wird, und regiert vierzig Jahre, zuerst in Hebron, dann in Jerusalem.",
+   "reason_de": "Überblick über die ganze Regierungszeit (Kriterium 3).",
+   "keywords": [
+    "Dreissig Jahre alt war David",
+    "vierzig Jahre regierte er"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Was «Knochen und Fleisch» (5,1) meint – Redensart für Verwandtschaft, Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-STAEMME-ISRAELS",
+  "FIG-GOTT",
+  "FIG-SAUL"
+ ],
+ "places": [
+  "FIG-ORT-HEBRON",
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.5.1-2SA.5.5",
+   "fingerprint": "a428cd2d85e6ace5"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Berufung auf Verwandtschaft, Führung und Wort JHWHs, Bund, Salbung und Regierungszeiten stimmen mit 5,1–5 überein. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Weggelassenes: Wortlaut angepasst, das Bild selbst steht in der Zusammenfassung"
+  ]
+ }
+}

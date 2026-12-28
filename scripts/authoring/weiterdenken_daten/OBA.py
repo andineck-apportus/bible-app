@@ -101,7 +101,7 @@ RECEPTIONS = [
      "sources_de": ["Haftara zum Wochenabschnitt Wajischlach (1. Mose 32–36)"],
      "confidence": "high",
      "gsw": {"period_de": "bis hüt",
-             "text_de": "I de meischte Synagogegmeinde list me s ganz Buech Obadja als Prophetelesig (Haftara) zum Wuche-Abschnitt «Wajischlach», wo de Jakob sim Brüeder Esau wider begägnet ([[GEN.32.3-GEN.36.43]]). So staat em Obadja sis Wort über Edom näbe de Gschicht vo de zwei Brüeder."}},
+             "text_de": "I de meischte Synagogegmeinde list me s ganz Buech Obadja als Prophetelesig (Haftara) zum Wuche-Abschnitt «Wajischlach», wo de Jakob sim Brüeder Esau wider begägnet ([[GEN.32.3-GEN.36.43]]). So staat em Obadja sis Wort über Edom näbed de Gschicht vo de zwei Brüeder."}},
     {"id": "RCPT-OBA-0002", "subject": "SUM-BOOK-OBA", "tradition": "jewish", "period_de": "Babylonischer Talmud, etwa 3.–6. Jahrhundert",
      "text_de": "Der Talmud setzt den Propheten mit Obadja gleich, der am Hof Ahabs lebte und Propheten vor Isebel versteckte ([[1KI.18.3-1KI.18.4]]), und erzählt, er sei ein Edomiter gewesen, der zum Judentum übertrat. Dazu passt das Sprichwort: Aus dem Wald selbst kommt der Stiel der Axt. Das Buch selbst sagt über seinen Verfasser nur den Namen ([[OBA.1.1]]).",
      "sources_de": ["Babylonischer Talmud, Sanhedrin 39b"],

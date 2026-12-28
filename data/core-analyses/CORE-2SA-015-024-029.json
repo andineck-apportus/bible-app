@@ -1,0 +1,166 @@
+{
+ "id": "CORE-2SA-015-024-029",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.15.24-2SA.15.29",
+ "target": "TU-2SA-015-024-029",
+ "core_de": "David lässt Zadok die Lade Gottes in die Stadt zurückbringen: Ob er zurückkommt, soll JHWH entscheiden; Zadok, Abjatar und ihre Söhne sollen ihm Nachricht geben, und David will in den Steppen der Wüste warten.",
+ "gist_de": "David schickt die Lade Gottes nach Jerusalem zurück und überlässt es JHWH, ob er selbst zurückkommt; auf eine Nachricht der Priester will er in der Wüste warten.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Lade – Auftrag – Nachricht – Rückkehr",
+    "range": "2SA.15.24-2SA.15.29",
+    "elements": [
+     {
+      "label": "Zadok und alle Leviten tragen die Lade des Bundes Gottes und stellen sie ab; Abjatar steigt hinauf, bis das ganze Volk hinausgezogen ist",
+      "ref": "2SA.15.24",
+      "role": "Lade"
+     },
+     {
+      "label": "Der König: Bring die Lade Gottes in die Stadt zurück! JHWH soll entscheiden",
+      "ref": "2SA.15.25-2SA.15.26",
+      "role": "Auftrag",
+      "child": "s2"
+     },
+     {
+      "label": "Der König: Zadok soll mit Ahimaaz und Jonatan umkehren; David wartet in den Steppen der Wüste auf ein Wort von ihnen",
+      "ref": "2SA.15.27-2SA.15.28",
+      "role": "Nachricht"
+     },
+     {
+      "label": "Zadok und Abjatar bringen die Lade nach Jerusalem zurück und bleiben dort",
+      "ref": "2SA.15.29",
+      "role": "Rückkehr"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.15.25-2SA.15.28"
+       ],
+       "who": "FIG-DAVID",
+       "to": "FIG-ZADOK"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.6.12-2SA.6.17"
+       ],
+       "note": "Dort bringt David die Lade nach Jerusalem."
+      },
+      {
+       "refs": [
+        "2SA.17.15-2SA.17.21"
+       ],
+       "note": "Dort bringen Ahimaaz und Jonatan David die Nachricht."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Zwei Zweige",
+    "range": "2SA.15.25-2SA.15.26",
+    "elements": [
+     {
+      "label": "Wenn David Gunst findet in den Augen JHWHs → dann bringt JHWH ihn zurück und lässt ihn die Lade und JHWHs Wohnstätte sehen",
+      "ref": "2SA.15.25",
+      "role": "Gunst"
+     },
+     {
+      "label": "Wenn JHWH sagt: «Ich habe kein Gefallen an dir» → dann soll er mit David tun, was gut ist in seinen Augen",
+      "ref": "2SA.15.26",
+      "role": "kein Gefallen"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "2SA.15.25-2SA.15.26",
+       "kind": "Bedingung",
+       "note": "David weiss nicht, wie JHWH entscheidet."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.15.24-2SA.15.26",
+   "text_de": "David lässt Zadok die Lade in die Stadt zurückbringen; findet er Gunst in den Augen JHWHs, bringt JHWH ihn zurück, hat JHWH kein Gefallen an ihm, soll JHWH mit ihm tun, was gut ist in seinen Augen.",
+   "reason_de": "Davids Haltung gegenüber JHWH in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "Bring die Lade Gottes in die Stadt zurück",
+    "Gunst finde in den Augen JHWHs",
+    "was gut ist in seinen Augen"
+   ]
+  },
+  {
+   "reference": "2SA.15.27-2SA.15.29",
+   "text_de": "Zadok und Abjatar kehren um und bleiben in Jerusalem; David will in den Steppen der Wüste auf Nachricht von ihnen warten.",
+   "reason_de": "Der Weg für Nachrichten aus der Stadt entsteht (Kriterium 3).",
+   "keywords": [
+    "ich warte in den Steppen der Wüste",
+    "sie blieben dort"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wohin und wozu Abjatar hinaufsteigt (15,24) – der Text führt es nicht aus; Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-GOTT",
+  "FIG-LEVITEN",
+  "FIG-OBJ-BUNDESLADE",
+  "FIG-ZADOK",
+  "FIG-ABJATAR",
+  "FIG-AHIMAAZ-JONATAN"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM",
+  "FIG-ORT-WUESTE"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.15.24-2SA.15.29",
+   "fingerprint": "549a35fa9e06a990"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Lade, Auftrag, beide Zweige, Nachrichtenweg und Rückkehr stimmen mit 15,24–29 überein; wozu Abjatar hinaufsteigt, bleibt offen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung: Die beiden Zweige (15,25–26) stehen als Davids Worte, nicht als Aussage des Erzählers; «er», «seinen» eindeutig gemacht, in beiden Sprachen",
+   "Moment 1: Auch der erste Zweig (Gunst in den Augen JHWHs) genannt",
+   "Kernaussage, Moment 2 und Zusammenfassung: «David wartet» → «David will … warten» (15,28, Ankündigung), in beiden Sprachen",
+   "Personen und Orte aus dem Bildlexikon ergänzt: Zadok, Abjatar, Ahimaaz und Jonatan"
+  ]
+ }
+}
