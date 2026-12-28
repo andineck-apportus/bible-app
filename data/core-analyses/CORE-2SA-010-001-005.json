@@ -1,0 +1,191 @@
+{
+ "id": "CORE-2SA-010-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.10.1-2SA.10.5",
+ "target": "TU-2SA-010-001-005",
+ "core_de": "David will Hanun, dem neuen König der Ammoniter, Treue erweisen und ihn trösten lassen; die Fürsten der Ammoniter verdächtigen David, er wolle die Stadt auskundschaften, und Hanun schert Davids Knechten den halben Bart ab, schneidet ihre Gewänder ab und schickt sie weg.",
+ "gist_de": "David will Hanun, dem König der Ammoniter, Treue erweisen und ihn trösten; Hanun schert Davids Knechten den halben Bart ab, schneidet ihre Gewänder ab und schickt sie weg.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Absicht – Verdacht – Demütigung – Botschaft",
+    "range": "2SA.10.1-2SA.10.5",
+    "elements": [
+     {
+      "label": "Der König der Ammoniter stirbt, und sein Sohn Hanun wird König",
+      "ref": "2SA.10.1",
+      "role": "Lage"
+     },
+     {
+      "label": "David will Hanun Treue erweisen, wie sein Vater Nahasch sie ihm erwiesen hat, und schickt seine Knechte, um ihn zu trösten",
+      "ref": "2SA.10.2",
+      "role": "Absicht"
+     },
+     {
+      "label": "Die Fürsten der Ammoniter verdächtigen David vor Hanun",
+      "ref": "2SA.10.3",
+      "role": "Verdacht",
+      "child": "s2"
+     },
+     {
+      "label": "Hanun schert den Knechten Davids den halben Bart ab, schneidet ihre Gewänder bis zum Gesäss ab und schickt sie weg",
+      "ref": "2SA.10.4",
+      "role": "Demütigung"
+     },
+     {
+      "label": "David schickt den tief beschämten Männern jemanden entgegen: Sie sollen in Jericho bleiben, bis ihr Bart wieder gewachsen ist, und dann zurückkommen",
+      "ref": "2SA.10.5",
+      "role": "Davids Botschaft"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.9.1",
+        "2SA.10.2"
+       ],
+       "word": "Treue erweisen",
+       "role": "nach dem Haus Sauls nun gegenüber dem König der Ammoniter"
+      }
+     ],
+     "speakers": [
+      {
+       "refs": [
+        "2SA.10.2"
+       ],
+       "who": "FIG-DAVID",
+       "to": "nicht genannt"
+      },
+      {
+       "refs": [
+        "2SA.10.5"
+       ],
+       "who": "FIG-DAVID",
+       "to": "seine Knechte, durch Boten"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.11.1"
+       ],
+       "note": "Dort belagert ein Ammoniter namens Nahasch die Stadt Jabesch in Gilead."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Trösten oder auskundschaften",
+    "range": "2SA.10.2-2SA.10.3",
+    "elements": [
+     {
+      "label": "David: um Hanun durch seine Knechte wegen seines Vaters zu trösten ↔ die Fürsten: um die Stadt zu erforschen, auszukundschaften und zu zerstören",
+      "ref": "2SA.10.2-2SA.10.3",
+      "role": "Zweck der Sendung"
+     },
+     {
+      "label": "David: Treue erweisen ↔ die Fürsten: Meinst du, David wolle deinen Vater ehren?",
+      "ref": "2SA.10.2-2SA.10.3",
+      "role": "Absicht"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.10.3"
+       ],
+       "who": "die Fürsten der Ammoniter",
+       "to": "Hanun"
+      }
+     ],
+     "stance": [
+      {
+       "ref": "2SA.10.3",
+       "who": "die Fürsten der Ammoniter",
+       "note": "Ein Verdacht in Form von Fragen; der Erzähler hat Davids Absicht vorher anders angegeben."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.10.1-2SA.10.2",
+   "text_de": "Der König der Ammoniter stirbt; David will dessen Sohn Hanun Treue erweisen, wie Nahasch sie ihm erwiesen hat, und schickt seine Knechte, um ihn zu trösten.",
+   "reason_de": "Anfang mit dem Leitwort «Treue» (Kriterien 1 und 2).",
+   "keywords": [
+    "dem Sohn Nahaschs, Treue erweisen",
+    "wegen seines Vaters zu trösten"
+   ]
+  },
+  {
+   "reference": "2SA.10.3-2SA.10.4",
+   "text_de": "Die Fürsten der Ammoniter fragen Hanun, ob David seine Knechte nicht geschickt habe, um die Stadt auszukundschaften; Hanun schert ihnen den halben Bart ab, schneidet ihre Gewänder ab und schickt sie weg.",
+   "reason_de": "Wendepunkt: Aus dem Trost wird ein Streit (Kriterien 1 und 3).",
+   "keywords": [
+    "sie auszukundschaften",
+    "schor ihnen den halben Bart ab",
+    "schickte sie weg"
+   ]
+  },
+  {
+   "reference": "2SA.10.5",
+   "text_de": "David lässt den beschämten Männern sagen, sie sollten in Jericho bleiben, bis ihr Bart wieder gewachsen ist.",
+   "reason_de": "Davids Antwort (Kriterium 3).",
+   "keywords": [
+    "Bleibt in Jericho"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Was Nahasch für David getan hat (10,2) – der Text erzählt es nicht"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-AMMONITER"
+ ],
+ "places": [
+  "FIG-ORT-JERICHO"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.10.1-2SA.10.5",
+   "fingerprint": "33c6671845c2af16"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "places": []
+   }
+  }
+ ]
+}

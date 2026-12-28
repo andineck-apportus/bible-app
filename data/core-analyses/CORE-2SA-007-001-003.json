@@ -1,0 +1,143 @@
+{
+ "id": "CORE-2SA-007-001-003",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.7.1-2SA.7.3",
+ "target": "TU-2SA-007-001-003",
+ "core_de": "König David sagt zum Propheten Natan, er wohne in einem Haus aus Zedernholz, die Lade Gottes aber zwischen Zeltbahnen; Natan sagt, er solle tun, was in seinem Herzen ist, denn JHWH sei mit ihm.",
+ "gist_de": "König David sagt zu Natan, er wohne in einem Haus aus Zedernholz, die Lade Gottes aber zwischen Zeltbahnen; Natan sagt, David solle tun, was in seinem Herzen ist.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Lage – Wort des Königs – Antwort Natans",
+    "range": "2SA.7.1-2SA.7.3",
+    "elements": [
+     {
+      "label": "Der König wohnt in seinem Haus, und JHWH hat ihm ringsum vor allen seinen Feinden Ruhe verschafft",
+      "ref": "2SA.7.1",
+      "role": "Lage"
+     },
+     {
+      "label": "Der König: Ich wohne in einem Haus, die Lade Gottes wohnt zwischen Zeltbahnen",
+      "ref": "2SA.7.2",
+      "role": "Wort des Königs",
+      "child": "s2"
+     },
+     {
+      "label": "Natan: Alles, was in deinem Herzen ist, geh, tu es! Denn JHWH ist mit dir",
+      "ref": "2SA.7.3",
+      "role": "Antwort mit Grund"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.7.2"
+       ],
+       "who": "FIG-DAVID",
+       "to": "FIG-NATAN"
+      },
+      {
+       "refs": [
+        "2SA.7.3"
+       ],
+       "who": "FIG-NATAN",
+       "to": "FIG-DAVID"
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.7.1",
+        "2SA.7.11"
+       ],
+       "word": "Ruhe verschaffen vor allen Feinden",
+       "role": "am Anfang als Bericht, im Wort JHWHs als Zusage"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.6.17"
+       ],
+       "note": "Dort kommt die Lade in das Zelt, das David für sie aufgeschlagen hat."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "David ↔ die Lade Gottes",
+    "range": "2SA.7.2",
+    "elements": [
+     {
+      "label": "der König ↔ die Lade Gottes",
+      "ref": "2SA.7.2",
+      "role": "wer"
+     },
+     {
+      "label": "wohnt in einem Haus aus Zedernholz ↔ wohnt zwischen Zeltbahnen",
+      "ref": "2SA.7.2",
+      "role": "wo"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.7.1-2SA.7.2",
+   "text_de": "Der König hat Ruhe vor seinen Feinden und sagt zu Natan, er wohne in einem Haus aus Zedernholz, die Lade Gottes aber zwischen Zeltbahnen.",
+   "reason_de": "Ausgangslage und Anstoss für das ganze Kapitel (Kriterien 1 und 3).",
+   "keywords": [
+    "ich wohne in einem Haus aus Zedernholz",
+    "die Lade Gottes aber wohnt zwischen Zeltbahnen"
+   ]
+  },
+  {
+   "reference": "2SA.7.3",
+   "text_de": "Natan sagt, der König solle alles tun, was in seinem Herzen ist, denn JHWH sei mit ihm.",
+   "reason_de": "Antwort, auf die in der Nacht das Wort JHWHs folgt (Kriterien 1 und 2).",
+   "keywords": [
+    "Alles, was in deinem Herzen ist",
+    "JHWH ist mit dir"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass David einen Tempel bauen will, sagt er hier nicht ausdrücklich; erst das Wort JHWHs spricht es aus (7,5)"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-NATAN",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.7.1-2SA.7.3",
+   "fingerprint": "1859974a1908d2a9"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

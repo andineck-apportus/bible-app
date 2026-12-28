@@ -1,0 +1,180 @@
+{
+ "id": "CORE-2SA-011-006-013",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.11.6-2SA.11.13",
+ "target": "TU-2SA-011-006-013",
+ "core_de": "David lässt Urija vom Heer kommen und schickt ihn in sein Haus; Urija geht nicht hinunter, weder am ersten Abend noch, als David ihn betrunken macht; er sagt, die Lade, Israel und Juda wohnten in Hütten, und er tue das nicht.",
+ "gist_de": "David schickt Urija in dessen Haus, aber Urija geht nicht hinunter, auch nicht, als David ihn betrunken macht.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Holen – erster Abend – Urijas Wort – Aufschub – zweiter Abend",
+    "range": "2SA.11.6-2SA.11.13",
+    "elements": [
+     {
+      "label": "David lässt Joab sagen: Schick mir Urija! Er fragt Urija nach Joab, nach dem Volk und nach dem Krieg",
+      "ref": "2SA.11.6-2SA.11.7",
+      "role": "Holen"
+     },
+     {
+      "label": "David sagt zu Urija, er solle in sein Haus hinuntergehen, und schickt ihm ein Geschenk nach; Urija schläft am Eingang vom Haus des Königs und geht nicht hinunter",
+      "ref": "2SA.11.8-2SA.11.9",
+      "role": "erster Abend"
+     },
+     {
+      "label": "David fragt, warum Urija nicht hinuntergegangen ist, und Urija antwortet mit einer Frage und einem Schwur",
+      "ref": "2SA.11.10-2SA.11.11",
+      "role": "Urijas Wort",
+      "child": "s2"
+     },
+     {
+      "label": "David behält Urija noch in Jerusalem und sagt, morgen schicke er ihn los",
+      "ref": "2SA.11.12",
+      "role": "Aufschub"
+     },
+     {
+      "label": "David lässt Urija essen und trinken und macht ihn betrunken; Urija schläft bei den Knechten seines Herrn und geht wieder nicht hinunter",
+      "ref": "2SA.11.13",
+      "role": "zweiter Abend"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.11.8",
+        "2SA.11.9",
+        "2SA.11.10",
+        "2SA.11.13"
+       ],
+       "word": "in sein Haus hinuntergehen",
+       "role": "fünfmal: einmal als Davids Aufforderung, danach immer verneint"
+      },
+      {
+       "refs": [
+        "2SA.11.6",
+        "2SA.11.12"
+       ],
+       "word": "schicken",
+       "role": "David lässt sich Urija schicken und will ihn wieder losschicken"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Die anderen ↔ ich",
+    "range": "2SA.11.11",
+    "elements": [
+     {
+      "label": "die Lade, Israel und Juda wohnen in Hütten ↔ ich sollte in mein Haus gehen?",
+      "ref": "2SA.11.11",
+      "role": "Wohnen"
+     },
+     {
+      "label": "mein Herr Joab und die Knechte meines Herrn lagern auf dem offenen Feld ↔ ich sollte essen, trinken und mit meiner Frau schlafen?",
+      "ref": "2SA.11.11",
+      "role": "Lagern"
+     },
+     {
+      "label": "So wahr du lebst: Das tue ich nicht!",
+      "ref": "2SA.11.11",
+      "role": "Schwur"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.11.10"
+       ],
+       "who": "FIG-DAVID",
+       "to": "Urija"
+      },
+      {
+       "refs": [
+        "2SA.11.11"
+       ],
+       "who": "Urija",
+       "to": "FIG-DAVID"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "2SA.11.11",
+       "kind": "Frage und Schwur",
+       "note": "Urija stellt eine Frage und beantwortet sie mit einem Schwur."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.11.6-2SA.11.9",
+   "text_de": "David lässt Urija kommen und sagt ihm, er solle in sein Haus hinuntergehen; Urija schläft am Eingang vom Haus des Königs.",
+   "reason_de": "Erster Abend (Kriterien 1 und 3).",
+   "keywords": [
+    "Geh in dein Haus hinunter",
+    "ging nicht in sein Haus hinunter"
+   ]
+  },
+  {
+   "reference": "2SA.11.10-2SA.11.11",
+   "text_de": "Urija sagt, die Lade, Israel und Juda wohnten in Hütten und Joab und die Knechte lagerten auf dem Feld; er tue es nicht.",
+   "reason_de": "Urijas Rede in der Mitte des Abschnitts (Kriterien 1 und 2).",
+   "keywords": [
+    "Die Lade und Israel und Juda wohnen in Hütten",
+    "Das tue ich nicht"
+   ]
+  },
+  {
+   "reference": "2SA.11.12-2SA.11.13",
+   "text_de": "David behält Urija da und macht ihn betrunken, aber Urija geht nicht in sein Haus hinunter.",
+   "reason_de": "Zweiter Abend (Kriterien 1 und 3).",
+   "keywords": [
+    "David machte ihn betrunken",
+    "in sein Haus ging er nicht hinunter"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Warum David Urija nach Hause schickt – der Text nennt seine Absicht nicht",
+  "Ob Urija von Batseba und David weiss – der Text sagt es nicht",
+  "Was für ein Geschenk der König schickt (11,8) – der Text sagt es nicht"
+ ],
+ "persons": [
+  "FIG-DAVID"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.11.6-2SA.11.13",
+   "fingerprint": "46820c8c1957bddc"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
