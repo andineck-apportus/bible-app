@@ -92,7 +92,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    und Zusammenfassung nennen die Handelnden und die Angesprochenen beim ersten Mal («Die Epheser …», «Die Brüder und
    Schwestern …»), nicht «er», «sie» oder «die beiden» ohne Bezug, und wieder, sobald die handelnde Person wechselt. Aus
    «wenn ihr …» wird nicht «wer …»; eine Frage bleibt eine Frage. Nach «wünscht» steht «Frieden», nicht «Friede». Ein «sie selbst»,
-   das man auf die Leser statt auf die Genannten beziehen kann, entfällt; der Wortlaut steht beim Vers ([[HEB.12.3]]).
+   das man auf die Leser statt auf die Genannten beziehen kann, entfällt; der Wortlaut steht beim Vers ([[HEB.12.3]]). Ein Bezugssatz steht nur, wenn
+   klar ist, wer handelt: «die die Gemeinde bedrängen», nicht «die sie bedrängen» ([[2TH.1.6]]).
 12. **Ein angeführtes Schriftwort behält seinen Sprecher** (2026-12-28, aus der Prüfung des Hebräerbriefs). Führt der Text ein
    Wort aus der Schrift an, sagt die Zusammenfassung, wer es sagt («Zum Sohn sagt Gott: …»), statt es als eigene Aussage oder
    als Tatsache zu erzählen. Was der Verfasser daraus schliesst, steht in einem eigenen Satz.
@@ -101,7 +102,7 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Text offen, wer ausser Paulus gemeint ist, steht nur «Paulus», und die Kernanalyse vermerkt die offene Frage. «Wir» für alle
    Glaubenden bleibt «wir», ebenso ein «wir», das die Absender oder alle Glaubenden meinen kann ([[1TI.4.10]]); auch das
    vermerkt die Kernanalyse. Aus «unser Bruder Timotheus» wird «der Bruder Timotheus», nicht «sein Bruder»: Das klänge nach
-   leiblichem Bruder.
+   leiblichem Bruder. Ebenso wird aus der Anrede «Brüder und Schwestern» nicht «ihre Brüder und Schwestern».
 14. **Ein Zweck bleibt bei seinem Verb** (2026-12-28, aus 1. Thessalonicher). Wird ein Satz gekürzt, bleibt ein «damit»- oder
    «denn»-Satz bei der Aussage, zu der er im Text gehört ([[1TH.5.9-1TH.5.10]]: Christus ist gestorben, damit wir mit ihm leben).
 
