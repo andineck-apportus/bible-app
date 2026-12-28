@@ -1,0 +1,212 @@
+{
+ "id": "CORE-1SA-028-003-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.28.3-1SA.28.7",
+ "target": "TU-1SA-028-003-007",
+ "core_de": "Samuel ist gestorben, und Saul hat die Totengeister und die Wahrsagegeister aus dem Land weggeschafft. Saul sieht das Heer der Philister und fürchtet sich. Er befragt JHWH, aber JHWH antwortet ihm nicht. Da lässt er eine Frau suchen, die über einen Totengeist verfügt, und seine Knechte nennen ihm eine in En-Dor.",
+ "gist_de": "Saul hat die Totengeister aus dem Land weggeschafft. Er fürchtet sich vor dem Heer der Philister und befragt JHWH, aber JHWH antwortet ihm nicht. Da lässt er eine Frau suchen, die über einen Totengeist verfügt.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Vorgeschichte – Lager – Furcht – keine Antwort – Suche nach einer Frau",
+    "range": "1SA.28.3-1SA.28.7",
+    "elements": [
+     {
+      "label": "Samuel ist gestorben; ganz Israel hat ihn betrauert, und sie haben ihn in Rama begraben, in seiner Stadt",
+      "ref": "1SA.28.3",
+      "role": "Vorgeschichte: Samuel"
+     },
+     {
+      "label": "Saul hat die Totengeister und die Wahrsagegeister aus dem Land weggeschafft",
+      "ref": "1SA.28.3",
+      "role": "Vorgeschichte: Totengeister"
+     },
+     {
+      "label": "Die Philister schlagen ihr Lager in Schunem auf, Saul und ganz Israel auf dem Gilboa",
+      "ref": "1SA.28.4",
+      "role": "Lager"
+     },
+     {
+      "label": "Saul sieht das Heer der Philister und fürchtet sich, und sein Herz zittert sehr",
+      "ref": "1SA.28.5",
+      "role": "Furcht"
+     },
+     {
+      "label": "Saul befragt JHWH, aber JHWH antwortet ihm nicht",
+      "ref": "1SA.28.6",
+      "role": "Keine Antwort",
+      "child": "s2"
+     },
+     {
+      "label": "Saul lässt seine Knechte eine Frau suchen, die über einen Totengeist verfügt, um bei ihr Rat zu suchen; sie sagen, dass es in En-Dor eine gibt",
+      "ref": "1SA.28.7",
+      "role": "Suche nach einer Frau"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SAUL",
+       "to": "FIG-KNECHTE-SAULS",
+       "ref": "1SA.28.7"
+      },
+      {
+       "who": "FIG-KNECHTE-SAULS",
+       "to": "FIG-SAUL",
+       "ref": "1SA.28.7"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Totengeist",
+       "refs": [
+        "1SA.28.3",
+        "1SA.28.7"
+       ],
+       "role": "Saul hat die Totengeister aus dem Land weggeschafft; jetzt sucht er eine Frau, die über einen verfügt"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.25.1"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort stirbt Samuel und wird in Rama begraben."
+      },
+      {
+       "refs": [
+        "LEV.19.31",
+        "DEU.18.11"
+       ],
+       "kind": "Zusammenhang",
+       "note": "Dort wird Israel verboten, Totengeister und Wahrsagegeister zu befragen."
+      },
+      {
+       "refs": [
+        "1SA.23.6"
+       ],
+       "kind": "Zusammenhang",
+       "note": "Der Priester Abjatar und der Efod sind bei David."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Wodurch JHWH nicht antwortet",
+    "range": "1SA.28.6",
+    "elements": [
+     {
+      "label": "nicht durch Träume",
+      "ref": "1SA.28.6",
+      "role": "Träume"
+     },
+     {
+      "label": "nicht durch die Urim",
+      "ref": "1SA.28.6",
+      "role": "Urim"
+     },
+     {
+      "label": "nicht durch die Propheten",
+      "ref": "1SA.28.6",
+      "role": "Propheten"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "1SA.14.37"
+       ],
+       "kind": "Rückbezug",
+       "note": "Schon dort befragt Saul Gott wegen der Philister und bekommt keine Antwort."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.28.3",
+   "text_de": "Samuel ist gestorben, und Saul hat die Totengeister und die Wahrsagegeister aus dem Land weggeschafft.",
+   "reason_de": "Voraussetzung für alles Weitere (Kriterien 3 und 4).",
+   "keywords": [
+    "Samuel aber war gestorben",
+    "Saul hatte die Totengeister und die Wahrsagegeister aus dem Land weggeschafft"
+   ]
+  },
+  {
+   "reference": "1SA.28.5-1SA.28.6",
+   "text_de": "Saul sieht das Heer der Philister und fürchtet sich; er befragt JHWH, aber JHWH antwortet ihm nicht.",
+   "reason_de": "Auslöser (Kriterien 1 und 3).",
+   "keywords": [
+    "Da fürchtete er sich",
+    "JHWH antwortete ihm nicht"
+   ]
+  },
+  {
+   "reference": "1SA.28.7",
+   "text_de": "Saul lässt eine Frau suchen, die über einen Totengeist verfügt; in En-Dor gibt es eine.",
+   "reason_de": "Wendepunkt in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "Sucht mir eine Frau",
+    "in En-Dor gibt es eine Frau"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-SAUL",
+  "FIG-GOTT",
+  "FIG-SAMUEL",
+  "FIG-PHILISTER",
+  "FIG-KNECHTE-SAULS",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-GILBOA",
+  "FIG-ORT-RAMA-SAMUEL",
+  "FIG-ORT-EN-DOR"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.28.3-1SA.28.7",
+   "fingerprint": "eb139860df0338b7"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "Saul fürchtet sich vor dem Heer der Philister und befragt JHWH, aber JHWH antwortet ihm nicht. Da lässt er eine Frau suchen, die über einen Totengeist verfügt; dabei hat er selbst die Totengeister aus dem Land weggeschafft."
+   }
+  }
+ ]
+}

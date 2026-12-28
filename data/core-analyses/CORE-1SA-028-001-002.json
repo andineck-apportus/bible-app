@@ -1,0 +1,155 @@
+{
+ "id": "CORE-1SA-028-001-002",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.28.1-1SA.28.2",
+ "target": "TU-1SA-028-001-002",
+ "core_de": "Die Philister versammeln ihre Heere zum Krieg gegen Israel. Achisch sagt zu David, dass David mit ihm im Heer auszieht; David antwortet: «So wirst du selbst wissen, was dein Knecht tun wird.» Achisch macht ihn für alle Zeit zu seinem Leibwächter.",
+ "gist_de": "Die Philister versammeln ihre Heere zum Krieg gegen Israel. Achisch sagt zu David, dass David mit ihm im Heer auszieht, und macht ihn für alle Zeit zu seinem Leibwächter.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Krieg – Gespräch",
+    "range": "1SA.28.1-1SA.28.2",
+    "elements": [
+     {
+      "label": "Die Philister versammeln ihre Heere zum Krieg, um gegen Israel zu kämpfen",
+      "ref": "1SA.28.1",
+      "role": "Krieg"
+     },
+     {
+      "label": "Achisch und David reden darüber, dass David mit auszieht",
+      "ref": "1SA.28.1-1SA.28.2",
+      "role": "Gespräch",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "1SA.29.1-1SA.29.11"
+       ],
+       "kind": "Vorausblick",
+       "note": "Dort wollen die Heerführer der Philister David nicht dabeihaben, und Achisch schickt ihn weg."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Achisch und David",
+    "range": "1SA.28.1-1SA.28.2",
+    "elements": [
+     {
+      "label": "sagt, dass David ganz gewiss wissen soll: Er zieht mit ihm im Heer aus, er und seine Männer",
+      "ref": "1SA.28.1",
+      "role": "Achisch"
+     },
+     {
+      "label": "sagt: «So wirst du selbst wissen, was dein Knecht tun wird.»",
+      "ref": "1SA.28.2",
+      "role": "David"
+     },
+     {
+      "label": "sagt, dass er David für alle Zeit zu seinem Leibwächter macht",
+      "ref": "1SA.28.2",
+      "role": "Achisch"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ACHISCH",
+       "to": "FIG-DAVID",
+       "ref": "1SA.28.1-1SA.28.2"
+      },
+      {
+       "who": "FIG-DAVID",
+       "to": "FIG-ACHISCH",
+       "ref": "1SA.28.2"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "wissen",
+       "refs": [
+        "1SA.28.1",
+        "1SA.28.2"
+       ],
+       "role": "Achisch sagt, was David wissen soll; David antwortet, was Achisch wissen wird"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "1SA.28.2",
+       "note": "Was David tun wird, lässt seine Antwort offen (Entscheid beim Vers)."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "1SA.28.2",
+       "note": "Septuaginta und Vulgata haben «jetzt» statt «du» (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.28.1",
+   "text_de": "Die Philister versammeln ihre Heere, um gegen Israel zu kämpfen; Achisch sagt zu David, dass er und seine Männer mit ihm im Heer ausziehen.",
+   "reason_de": "Auslöser in wörtlicher Rede (Kriterien 1 und 3).",
+   "keywords": [
+    "Die Philister versammelten ihre Heere zum Krieg",
+    "Du ziehst mit mir im Heer aus"
+   ]
+  },
+  {
+   "reference": "1SA.28.2",
+   "text_de": "David sagt, dass Achisch selbst wissen wird, was sein Knecht tun wird; Achisch macht ihn für alle Zeit zu seinem Leibwächter.",
+   "reason_de": "Antwort und Folge in wörtlicher Rede (Kriterien 2 und 3).",
+   "keywords": [
+    "was dein Knecht tun wird",
+    "zu meinem Leibwächter"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-ACHISCH",
+  "FIG-DAVID",
+  "FIG-PHILISTER",
+  "FIG-MAENNER-DAVIDS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.28.1-1SA.28.2",
+   "fingerprint": "9b27533702d0ea6f"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "supersedes": null
+ }
+}

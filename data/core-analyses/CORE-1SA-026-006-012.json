@@ -1,0 +1,241 @@
+{
+ "id": "CORE-1SA-026-006-012",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.26.6-1SA.26.12",
+ "target": "TU-1SA-026-006-012",
+ "core_de": "David und Abischai kommen in der Nacht zum Volk; Saul schläft innerhalb des Lagerwalls, und sein Speer steckt bei seinem Kopf in der Erde. Abischai will Saul mit dem Speer an die Erde spiessen, aber David sagt: «Bring ihn nicht um!», denn er will seine Hand nicht gegen den Gesalbten JHWHs ausstrecken. Sie nehmen Speer und Wasserkrug mit, und niemand wacht auf; ein tiefer Schlaf von JHWH ist auf sie gefallen.",
+ "gist_de": "David und Abischai kommen in der Nacht ins Lager, und Saul schläft. Abischai will ihn mit dem Speer an die Erde spiessen, aber David sagt: «Bring ihn nicht um!» Sie nehmen Speer und Wasserkrug mit, und niemand wacht auf.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Weg ins Lager – Gespräch vor dem schlafenden Saul – Speer und Wasserkrug",
+    "range": "1SA.26.6-1SA.26.12",
+    "elements": [
+     {
+      "label": "David fragt Ahimelech, den Hetiter, und Abischai, wer mit ihm zu Saul ins Lager hinabgeht; Abischai geht mit",
+      "ref": "1SA.26.6",
+      "role": "Weg ins Lager"
+     },
+     {
+      "label": "In der Nacht kommen David und Abischai zum Volk: Saul schläft innerhalb des Lagerwalls, sein Speer steckt bei seinem Kopf in der Erde, Abner und das Volk liegen rings um ihn her",
+      "ref": "1SA.26.7",
+      "role": "Saul schläft"
+     },
+     {
+      "label": "Abischai will Saul mit dem Speer an die Erde spiessen, und David lässt es nicht zu",
+      "ref": "1SA.26.8-1SA.26.11",
+      "role": "Gespräch",
+      "child": "s2"
+     },
+     {
+      "label": "David nimmt den Speer und den Wasserkrug neben Sauls Kopf weg, und sie gehen weg; niemand sieht es, niemand merkt es, niemand wacht auf, denn ein tiefer Schlaf von JHWH ist auf sie gefallen",
+      "ref": "1SA.26.12",
+      "role": "Speer und Wasserkrug"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Speer",
+       "refs": [
+        "1SA.26.7",
+        "1SA.26.8",
+        "1SA.26.11",
+        "1SA.26.12"
+       ],
+       "role": "steckt bei Sauls Kopf; Abischai will damit zustossen; David nimmt ihn mit"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "1SA.26.11-1SA.26.12",
+       "note": "In 26,11 soll Abischai Speer und Wasserkrug nehmen; in 26,12 nimmt David sie weg."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "1SA.26.12",
+       "note": "«Ein tiefer Schlaf von JHWH» kann heissen, dass JHWH den Schlaf schickt; man kann den Namen auch als Steigerung verstehen (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Abischai und David",
+    "range": "1SA.26.8-1SA.26.11",
+    "elements": [
+     {
+      "label": "sagt, dass Gott heute Davids Feind in seine Hand ausgeliefert hat, und will Saul mit dem Speer an die Erde spiessen, mit einem einzigen Stoss",
+      "ref": "1SA.26.8",
+      "role": "Abischai"
+     },
+     {
+      "label": "sagt: «Bring ihn nicht um!», und fragt, wer seine Hand gegen den Gesalbten JHWHs ausstreckt und straflos bleibt",
+      "ref": "1SA.26.9",
+      "role": "David"
+     },
+     {
+      "label": "schwört, dass JHWH selbst Saul schlagen wird, oder dass sein Tag kommt, oder dass er im Kampf umkommt",
+      "ref": "1SA.26.10",
+      "role": "David",
+      "child": "s3"
+     },
+     {
+      "label": "sagt, dass es für ihn vor JHWH undenkbar ist, seine Hand gegen den Gesalbten JHWHs auszustrecken; Abischai soll den Speer und den Wasserkrug nehmen",
+      "ref": "1SA.26.11",
+      "role": "David"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ABISCHAI",
+       "to": "FIG-DAVID",
+       "ref": "1SA.26.8"
+      },
+      {
+       "who": "FIG-DAVID",
+       "to": "FIG-ABISCHAI",
+       "ref": "1SA.26.9-1SA.26.11"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Gesalbter JHWHs",
+       "refs": [
+        "1SA.26.9",
+        "1SA.26.11"
+       ],
+       "role": "am Anfang und am Schluss von Davids Antwort: gegen ihn streckt David seine Hand nicht aus"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.24.4-1SA.24.6"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort sagen Davids Männer, dass JHWH ihm den Feind in die Hand gibt, und David antwortet mit fast denselben Worten: Es ist für ihn undenkbar."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "Drei Weisen, wie Saul sterben kann",
+    "range": "1SA.26.10",
+    "elements": [
+     {
+      "label": "JHWH selbst schlägt ihn",
+      "ref": "1SA.26.10",
+      "role": "erste"
+     },
+     {
+      "label": "Sein Tag kommt, und er stirbt",
+      "ref": "1SA.26.10",
+      "role": "zweite"
+     },
+     {
+      "label": "Er zieht in den Kampf hinab und kommt um",
+      "ref": "1SA.26.10",
+      "role": "dritte"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "1SA.26.10",
+       "kind": "Erwartung in einem Schwur, kein Bericht"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.31.1-1SA.31.6"
+       ],
+       "kind": "Vorausblick",
+       "note": "Dort stirbt Saul im Kampf gegen die Philister."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.26.6-1SA.26.7",
+   "text_de": "Abischai geht mit David hinab; in der Nacht kommen sie zum Volk, und Saul schläft, sein Speer bei seinem Kopf in der Erde.",
+   "reason_de": "Anfang: David steht vor dem schlafenden Saul (Kriterien 1 und 3).",
+   "keywords": [
+    "Ich gehe mit dir hinab",
+    "kamen in der Nacht zum Volk",
+    "sein Speer steckte bei seinem Kopf in der Erde"
+   ]
+  },
+  {
+   "reference": "1SA.26.8-1SA.26.11",
+   "text_de": "Abischai will Saul mit dem Speer an die Erde spiessen; David sagt: «Bring ihn nicht um!», denn wer streckt seine Hand gegen den Gesalbten JHWHs aus und bleibt straflos?",
+   "reason_de": "Wendepunkt in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "mit dem Speer an die Erde spiessen",
+    "Bring ihn nicht um",
+    "den Gesalbten JHWHs"
+   ]
+  },
+  {
+   "reference": "1SA.26.12",
+   "text_de": "David nimmt den Speer und den Wasserkrug weg, und niemand wacht auf; ein tiefer Schlaf von JHWH ist auf sie gefallen.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "David nahm den Speer und den Wasserkrug",
+    "niemand wachte auf",
+    "ein tiefer Schlaf von JHWH"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-ABISCHAI",
+  "FIG-SAUL",
+  "FIG-ABNER",
+  "FIG-GOTT",
+  "FIG-AHIMELECH-HETITER"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE-SIF"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.26.6-1SA.26.12",
+   "fingerprint": "b53cbea3d1064a47"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "supersedes": null
+ }
+}

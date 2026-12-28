@@ -1,0 +1,163 @@
+{
+ "id": "CORE-1SA-031",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "1SA.31.1-1SA.31.13",
+ "target": "SUM-CH-1SA-031",
+ "children": [
+  "CORE-1SA-031-001-007",
+  "CORE-1SA-031-008-013"
+ ],
+ "core_de": "Israel flieht vor den Philistern, und auf dem Gilboa sterben Saul, seine drei Söhne und sein Waffenträger. Die Philister heften Sauls Leiche an die Mauer von Bet-Schean. Die tüchtigen Männer von Jabesch holen die Leichen Sauls und seiner Söhne, verbrennen sie, begraben die Gebeine und fasten sieben Tage.",
+ "gist_de": "Israel flieht vor den Philistern, und auf dem Gilboa sterben Saul und seine drei Söhne. Die Philister heften Sauls Leiche an die Mauer von Bet-Schean; Männer von Jabesch holen die Leichen, verbrennen sie und begraben die Gebeine.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Flucht – Tod Sauls – die Philister und Sauls Leiche – die Männer von Jabesch",
+    "range": "1SA.31.1-1SA.31.13",
+    "elements": [
+     {
+      "label": "Israel flieht vor den Philistern, und die Philister erschlagen Jonatan, Abinadab und Malkischua, die Söhne Sauls",
+      "ref": "1SA.31.1-1SA.31.2",
+      "role": "Flucht"
+     },
+     {
+      "label": "Saul stürzt sich in das Schwert, danach auch sein Waffenträger; Israeliten verlassen ihre Städte, und die Philister lassen sich darin nieder",
+      "ref": "1SA.31.3-1SA.31.7",
+      "role": "Tod Sauls"
+     },
+     {
+      "label": "Was mit Sauls Leiche geschieht",
+      "ref": "1SA.31.8-1SA.31.13",
+      "role": "Sauls Leiche",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "1SA.28.19"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort hat Samuel die Niederlage und den Tod Sauls und seiner Söhne angekündigt."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Die Philister ↔ die Männer von Jabesch",
+    "range": "1SA.31.8-1SA.31.13",
+    "elements": [
+     {
+      "label": "schneiden Saul den Kopf ab, ziehen ihm die Rüstung aus und heften seine Leiche an die Mauer von Bet-Schean",
+      "ref": "1SA.31.8-1SA.31.10",
+      "role": "Die Philister"
+     },
+     {
+      "label": "nehmen die Leichen Sauls und seiner Söhne von der Mauer, verbrennen sie in Jabesch, begraben die Gebeine und fasten sieben Tage",
+      "ref": "1SA.31.11-1SA.31.13",
+      "role": "Die Männer von Jabesch"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "1SA.11.1-1SA.11.11"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort rettet Saul die Stadt Jabesch."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.31.1-1SA.31.2",
+   "text_de": "Die Männer Israels fliehen vor den Philistern, und die Philister erschlagen drei Söhne Sauls.",
+   "reason_de": "Auslöser (Kriterien 1 und 3).",
+   "keywords": [
+    "die Männer Israels flohen vor den Philistern",
+    "die Söhne Sauls"
+   ]
+  },
+  {
+   "reference": "1SA.31.4-1SA.31.6",
+   "text_de": "Saul stürzt sich in das Schwert; so sterben er, seine drei Söhne und sein Waffenträger an jenem Tag.",
+   "reason_de": "Wendepunkt (Kriterien 1 und 2).",
+   "keywords": [
+    "Da nahm Saul das Schwert und stürzte sich hinein",
+    "So starben Saul und seine drei Söhne"
+   ]
+  },
+  {
+   "reference": "1SA.31.8-1SA.31.10",
+   "text_de": "Die Philister schneiden Saul den Kopf ab und heften seine Leiche an die Mauer von Bet-Schean.",
+   "reason_de": "Folge (Kriterium 3).",
+   "keywords": [
+    "sie schnitten ihm den Kopf ab",
+    "an die Mauer von Bet-Schean"
+   ]
+  },
+  {
+   "reference": "1SA.31.11-1SA.31.13",
+   "text_de": "Die tüchtigen Männer von Jabesch holen die Leichen, verbrennen sie, begraben die Gebeine und fasten sieben Tage.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "gingen die ganze Nacht",
+    "unter der Tamariske in Jabesch",
+    "sie fasteten sieben Tage"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Sauls Bitte an den Waffenträger im Wortlaut (31,4) und die Siegesbotschaft der Philister (31,9) stehen in den Abschnitten"
+ ],
+ "persons": [
+  "FIG-SAUL",
+  "FIG-PHILISTER",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-JONATAN",
+  "FIG-WAFFENTRAEGER-SAULS",
+  "FIG-LEUTE-JABESCH",
+  "FIG-FAMILIE-SAULS"
+ ],
+ "places": [
+  "FIG-ORT-GILBOA",
+  "FIG-ORT-BET-SCHEAN",
+  "FIG-ORT-JABESCH-GILEAD"
+ ],
+ "basis": [
+  {
+   "record": "CORE-1SA-031-001-007",
+   "fingerprint": "0244012536efca55"
+  },
+  {
+   "record": "CORE-1SA-031-008-013",
+   "fingerprint": "4bf0574afc0770a2"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "supersedes": null
+ }
+}
