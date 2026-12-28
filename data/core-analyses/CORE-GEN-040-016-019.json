@@ -1,0 +1,180 @@
+{
+ "id": "CORE-GEN-040-016-019",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.40.16-GEN.40.19",
+ "target": "TU-GEN-040-016-019",
+ "core_de": "Der Oberbäcker träumt von drei Körben auf seinem Kopf, und die Vögel fressen daraus; Josef deutet, der Pharao werde ihn in drei Tagen an ein Holz hängen, und die Vögel würden sein Fleisch fressen.",
+ "gist_de": "Josef deutet den Traum von den drei Körben: In drei Tagen wird der Pharao den Oberbäcker an ein Holz hängen, und die Vögel werden sein Fleisch wegfressen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Traum – Deutung",
+    "range": "GEN.40.16-GEN.40.19",
+    "elements": [
+     {
+      "label": "Der Oberbäcker sieht, dass Josef eine gute Deutung gegeben hat, und erzählt auch seinen Traum",
+      "ref": "GEN.40.16",
+      "role": "Anlass"
+     },
+     {
+      "label": "Traum des Oberbäckers und Josefs Deutung",
+      "ref": "GEN.40.16-GEN.40.19",
+      "role": "Traum und Deutung",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "der Oberbäcker",
+       "to": "FIG-JOSEF",
+       "refs": [
+        "GEN.40.16-GEN.40.17"
+       ]
+      },
+      {
+       "who": "FIG-JOSEF",
+       "to": "der Oberbäcker",
+       "refs": [
+        "GEN.40.18-GEN.40.19"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "das Haupt erheben",
+       "refs": [
+        "GEN.40.13",
+        "GEN.40.19",
+        "GEN.40.20"
+       ],
+       "role": "dreimal, mit zwei Bedeutungen: beim Obermundschenk annehmen, beim Oberbäcker töten; 40,20 sagt es von beiden zugleich"
+      },
+      {
+       "word": "deuten, Deutung",
+       "refs": [
+        "GEN.40.5",
+        "GEN.40.8",
+        "GEN.40.12",
+        "GEN.40.16",
+        "GEN.40.18",
+        "GEN.40.22"
+       ],
+       "role": "siebenmal, zweimal davon in 40,8: Niemand deutet, Josef deutet, und es kommt, wie er gedeutet hat"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "Bild ↔ Deutung",
+    "range": "GEN.40.16-GEN.40.19",
+    "elements": [
+     {
+      "label": "Drei Körbe Weissbrot auf dem Kopf ↔ drei Tage",
+      "ref": "GEN.40.16",
+      "role": "Zahl",
+      "links": [
+       "GEN.40.18"
+      ]
+     },
+     {
+      "label": "Die Körbe sind auf seinem Kopf ↔ Der Pharao wird sein Haupt erheben, von ihm weg, und ihn an ein Holz hängen",
+      "ref": "GEN.40.16-GEN.40.17",
+      "role": "Haupt",
+      "links": [
+       "GEN.40.19"
+      ]
+     },
+     {
+      "label": "Die Vögel fressen das Backwerk für den Pharao aus dem obersten Korb ↔ Die Vögel werden sein Fleisch von ihm wegfressen",
+      "ref": "GEN.40.17",
+      "role": "Vögel",
+      "links": [
+       "GEN.40.19"
+      ]
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "GEN.40.19",
+       "kind": "Ankündigung",
+       "note": "Die Deutung spricht von der Zukunft; dass es so kommt, erzählt erst 40,20–22."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "GEN.40.19",
+       "note": "«von dir weg» fehlt in der Vulgata; siehe Entscheid beim Vers."
+      }
+     ],
+     "wordplay": [
+      {
+       "ref": "GEN.40.19",
+       "word": "das Haupt erheben",
+       "note": "Dieselben Worte wie in 40,13, hier mit dem Zusatz «von dir weg» und dem entgegengesetzten Sinn."
+      }
+     ]
+    },
+    "visual": "levels",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.40.16-GEN.40.17",
+   "text_de": "Der Oberbäcker sieht im Traum drei Körbe Weissbrot auf seinem Kopf; die Vögel fressen das Backwerk für den Pharao aus dem obersten Korb.",
+   "reason_de": "Das Bild, das gedeutet wird (Kriterium 4).",
+   "keywords": [
+    "drei Körbe Weissbrot auf meinem Kopf",
+    "die Vögel frassen es aus dem Korb"
+   ]
+  },
+  {
+   "reference": "GEN.40.18-GEN.40.19",
+   "text_de": "Josef deutet: Die drei Körbe sind drei Tage; in drei Tagen wird der Pharao das Haupt des Oberbäckers von ihm weg erheben und ihn an ein Holz hängen.",
+   "reason_de": "Trägt die Kernaussage; Gegenstück zu 40,12–13 (Kriterien 1 und 2).",
+   "keywords": [
+    "Die drei Körbe, das sind drei Tage",
+    "dein Haupt erheben, von dir weg",
+    "an ein Holz hängen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Nichts Wesentliches; der Abschnitt ist kurz"
+ ],
+ "persons": [
+  "FIG-JOSEF"
+ ],
+ "places": [
+  "FIG-ORT-GEFAENGNIS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.40.16-GEN.40.19",
+   "fingerprint": "20f8e26a2fdaed89"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

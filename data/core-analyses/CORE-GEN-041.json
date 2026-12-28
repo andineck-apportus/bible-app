@@ -1,0 +1,401 @@
+{
+ "id": "CORE-GEN-041",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "GEN.41.1-GEN.41.57",
+ "target": "SUM-CH-GEN-041",
+ "children": [
+  "CORE-GEN-041-001-008",
+  "CORE-GEN-041-009-016",
+  "CORE-GEN-041-017-024",
+  "CORE-GEN-041-025-036",
+  "CORE-GEN-041-037-046",
+  "CORE-GEN-041-047-057"
+ ],
+ "core_de": "Josef deutet dem Pharao seine beiden Träume: Gott hat ihm mitgeteilt, dass sieben Jahre mit grossem Überfluss und nach ihnen sieben Jahre der Hungersnot kommen werden; der Pharao setzt Josef über das ganze Land Ägypten, und Josef sammelt in den guten Jahren Korn und verkauft es in der Hungersnot.",
+ "gist_de": "Josef deutet die Träume des Pharaos: Auf sieben Jahre Überfluss werden sieben Jahre Hungersnot folgen. Der Pharao setzt ihn über das ganze Land Ägypten, und Josef sammelt Korn und verkauft es in der Hungersnot.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Träume – Josef – Deutung – Einsetzung – Hungersnot",
+    "range": "GEN.41.1-GEN.41.57",
+    "elements": [
+     {
+      "label": "Der Pharao hat zwei Träume, und niemand deutet sie ihm",
+      "ref": "GEN.41.1-GEN.41.8",
+      "role": "Abschnitt: Träume"
+     },
+     {
+      "label": "Der Obermundschenk erzählt von Josef, und dieser wird aus dem Loch geholt",
+      "ref": "GEN.41.9-GEN.41.16",
+      "role": "Abschnitt: Josef wird geholt"
+     },
+     {
+      "label": "Der Pharao erzählt Josef seine Träume",
+      "ref": "GEN.41.17-GEN.41.24",
+      "role": "Abschnitt: Erzählung"
+     },
+     {
+      "label": "Josef deutet die Träume und gibt einen Rat",
+      "ref": "GEN.41.25-GEN.41.36",
+      "role": "Abschnitt: Deutung und Rat"
+     },
+     {
+      "label": "Der Pharao setzt Josef über das ganze Land Ägypten",
+      "ref": "GEN.41.37-GEN.41.46",
+      "role": "Abschnitt: Einsetzung"
+     },
+     {
+      "label": "Josef sammelt Korn im Überfluss und verkauft Getreide in der Hungersnot",
+      "ref": "GEN.41.47-GEN.41.57",
+      "role": "Abschnitt: Überfluss und Hungersnot"
+     },
+     {
+      "label": "Querstruktur: Ankündigung, Rat und Eintreffen",
+      "ref": "GEN.41.29-GEN.41.57",
+      "role": "Erfüllung",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "deuten, Deutung",
+       "refs": [
+        "GEN.41.8",
+        "GEN.41.11",
+        "GEN.41.12",
+        "GEN.41.13",
+        "GEN.41.15"
+       ],
+       "role": "siebenmal, je zweimal davon in 41,12 und 41,15: Niemand deutet dem Pharao die Träume, Josef hat gedeutet und kann deuten"
+      },
+      {
+       "word": "das ganze Land Ägypten",
+       "refs": [
+        "GEN.41.19",
+        "GEN.41.29",
+        "GEN.41.41",
+        "GEN.41.43",
+        "GEN.41.44",
+        "GEN.41.46",
+        "GEN.41.54",
+        "GEN.41.55"
+       ],
+       "role": "achtmal: in Traum und Deutung, bei Josefs Einsetzung viermal, dann in der Hungersnot"
+      },
+      {
+       "word": "verständig und weise",
+       "refs": [
+        "GEN.41.33",
+        "GEN.41.39"
+       ],
+       "role": "zweimal: Josef rät zu einem solchen Mann, der Pharao nennt Josef so"
+      }
+     ],
+     "numbers": [
+      {
+       "ref": "GEN.41.2-GEN.41.54",
+       "note": "Sieben Kühe und sieben Ähren stehen für je sieben Jahre; am Ende des Kapitels hat die Hungersnot erst begonnen."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "fulfilment",
+    "subtype": "Ankündigung und Rat → Eintreffen",
+    "range": "GEN.41.29-GEN.41.57",
+    "elements": [
+     {
+      "label": "Es kommen sieben Jahre mit grossem Überfluss → das Land trägt in den sieben Jahren mit vollen Händen",
+      "ref": "GEN.41.29",
+      "role": "Ankündigung",
+      "links": [
+       "GEN.41.47"
+      ]
+     },
+     {
+      "label": "Ein verständiger und weiser Mann soll über das Land gesetzt werden → der Pharao setzt Josef ein",
+      "ref": "GEN.41.33",
+      "role": "Rat",
+      "links": [
+       "GEN.41.41"
+      ]
+     },
+     {
+      "label": "Die Nahrung der guten Jahre soll in den Städten aufbewahrt werden → Josef sammelt sie dort",
+      "ref": "GEN.41.35",
+      "role": "Rat",
+      "links": [
+       "GEN.41.48-GEN.41.49"
+      ]
+     },
+     {
+      "label": "Nach ihnen kommen sieben Jahre der Hungersnot → sie beginnen, wie Josef gesagt hat",
+      "ref": "GEN.41.30",
+      "role": "Ankündigung",
+      "links": [
+       "GEN.41.54"
+      ]
+     },
+     {
+      "label": "Der Vorrat soll für die Hungersnot dienen → Josef öffnet die Vorräte und verkauft Getreide",
+      "ref": "GEN.41.36",
+      "role": "Rat",
+      "links": [
+       "GEN.41.56"
+      ]
+     }
+    ],
+    "visual": "timeline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.41.1-GEN.41.16",
+   "text_de": "Der Pharao hat zwei Träume, die ihm niemand deutet; auf das Wort des Obermundschenks hin wird Josef aus dem Loch geholt und sagt, Gott werde antworten.",
+   "reason_de": "Ausgangslage und Wendepunkt (Kriterien 1 und 3).",
+   "keywords": [
+    "man brachte ihn eilig aus dem Loch",
+    "Gott wird dem Pharao Gutes antworten"
+   ]
+  },
+  {
+   "reference": "GEN.41.17-GEN.41.36",
+   "text_de": "Der Pharao erzählt Josef seine Träume, und Josef deutet sie: Es kommen sieben Jahre Überfluss und nach ihnen sieben Jahre Hungersnot; er rät, Vorrat zu sammeln.",
+   "reason_de": "Trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "Was Gott tun wird, hat er dem Pharao mitgeteilt",
+    "sieben Jahre mit grossem Überfluss"
+   ]
+  },
+  {
+   "reference": "GEN.41.37-GEN.41.46",
+   "text_de": "Der Pharao setzt Josef über das ganze Land Ägypten.",
+   "reason_de": "Josefs Aufstieg (Kriterien 1 und 4).",
+   "keywords": [
+    "ich setze dich über das ganze Land Ägypten"
+   ]
+  },
+  {
+   "reference": "GEN.41.47-GEN.41.57",
+   "text_de": "Josef sammelt in den Jahren des Überflusses Korn und verkauft in der Hungersnot Getreide.",
+   "reason_de": "Die Ankündigung trifft ein (Kriterien 1 und 3).",
+   "keywords": [
+    "wie den Sand am Meer",
+    "wie Josef gesagt hatte"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Traumbilder im Einzelnen (41,1–7.17–24) – in den Abschnitten und in structure",
+  "Die Zeichen von Josefs Amt (41,42–45) – im Abschnitt",
+  "Was die Namen Manasse und Efraim sagen (41,51–52) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-JOSEF",
+  "FIG-GOTT"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN",
+  "FIG-ORT-GEFAENGNIS"
+ ],
+ "basis": [
+  {
+   "record": "CORE-GEN-041-001-008",
+   "fingerprint": "680bc7bb93798d21"
+  },
+  {
+   "record": "CORE-GEN-041-009-016",
+   "fingerprint": "ada234758e911a3c"
+  },
+  {
+   "record": "CORE-GEN-041-017-024",
+   "fingerprint": "b8ec8f93a92972fd"
+  },
+  {
+   "record": "CORE-GEN-041-025-036",
+   "fingerprint": "c91d2e8da6a27413"
+  },
+  {
+   "record": "CORE-GEN-041-037-046",
+   "fingerprint": "617ab8564216fc81"
+  },
+  {
+   "record": "CORE-GEN-041-047-057",
+   "fingerprint": "03f811cab812bfe4"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Träume – Josef – Deutung – Einsetzung – Hungersnot",
+       "range": "GEN.41.1-GEN.41.57",
+       "elements": [
+        {
+         "label": "Der Pharao hat zwei Träume, und niemand deutet sie ihm",
+         "ref": "GEN.41.1-GEN.41.8",
+         "role": "Abschnitt: Träume"
+        },
+        {
+         "label": "Der Obermundschenk erzählt von Josef, und dieser wird aus dem Loch geholt",
+         "ref": "GEN.41.9-GEN.41.16",
+         "role": "Abschnitt: Josef wird geholt"
+        },
+        {
+         "label": "Der Pharao erzählt Josef seine Träume",
+         "ref": "GEN.41.17-GEN.41.24",
+         "role": "Abschnitt: Erzählung"
+        },
+        {
+         "label": "Josef deutet die Träume und gibt einen Rat",
+         "ref": "GEN.41.25-GEN.41.36",
+         "role": "Abschnitt: Deutung und Rat"
+        },
+        {
+         "label": "Der Pharao setzt Josef über das ganze Land Ägypten",
+         "ref": "GEN.41.37-GEN.41.46",
+         "role": "Abschnitt: Einsetzung"
+        },
+        {
+         "label": "Josef sammelt Korn im Überfluss und verkauft Getreide in der Hungersnot",
+         "ref": "GEN.41.47-GEN.41.57",
+         "role": "Abschnitt: Vierzehn Jahre"
+        },
+        {
+         "label": "Querstruktur: Ankündigung, Rat und Eintreffen",
+         "ref": "GEN.41.29-GEN.41.57",
+         "role": "Erfüllung",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "deuten, Deutung",
+          "refs": [
+           "GEN.41.8",
+           "GEN.41.11",
+           "GEN.41.12",
+           "GEN.41.13",
+           "GEN.41.15"
+          ],
+          "role": "siebenmal, je zweimal davon in 41,12 und 41,15: Niemand deutet dem Pharao die Träume, Josef hat gedeutet und kann deuten"
+         },
+         {
+          "word": "das ganze Land Ägypten",
+          "refs": [
+           "GEN.41.19",
+           "GEN.41.29",
+           "GEN.41.41",
+           "GEN.41.43",
+           "GEN.41.44",
+           "GEN.41.46",
+           "GEN.41.54",
+           "GEN.41.55"
+          ],
+          "role": "achtmal: in Traum und Deutung, bei Josefs Einsetzung viermal, dann in der Hungersnot"
+         },
+         {
+          "word": "verständig und weise",
+          "refs": [
+           "GEN.41.33",
+           "GEN.41.39"
+          ],
+          "role": "zweimal: Josef rät zu einem solchen Mann, der Pharao nennt Josef so"
+         }
+        ],
+        "numbers": [
+         {
+          "ref": "GEN.41.2-GEN.41.54",
+          "note": "Sieben Kühe und sieben Ähren stehen für je sieben Jahre; am Ende des Kapitels hat die Hungersnot erst begonnen."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "fulfilment",
+       "subtype": "Ankündigung und Rat → Eintreffen",
+       "range": "GEN.41.29-GEN.41.57",
+       "elements": [
+        {
+         "label": "Es kommen sieben Jahre mit grossem Überfluss → das Land trägt in den sieben Jahren mit vollen Händen",
+         "ref": "GEN.41.29",
+         "role": "Ankündigung",
+         "links": [
+          "GEN.41.47"
+         ]
+        },
+        {
+         "label": "Ein verständiger und weiser Mann soll über das Land gesetzt werden → der Pharao setzt Josef ein",
+         "ref": "GEN.41.33",
+         "role": "Rat",
+         "links": [
+          "GEN.41.41"
+         ]
+        },
+        {
+         "label": "Die Nahrung der guten Jahre soll in den Städten aufbewahrt werden → Josef sammelt sie dort",
+         "ref": "GEN.41.35",
+         "role": "Rat",
+         "links": [
+          "GEN.41.48-GEN.41.49"
+         ]
+        },
+        {
+         "label": "Nach ihnen kommen sieben Jahre der Hungersnot → sie beginnen, wie Josef gesagt hat",
+         "ref": "GEN.41.30",
+         "role": "Ankündigung",
+         "links": [
+          "GEN.41.54"
+         ]
+        },
+        {
+         "label": "Der Vorrat soll für die Hungersnot dienen → Josef öffnet die Vorräte und verkauft Getreide",
+         "ref": "GEN.41.36",
+         "role": "Rat",
+         "links": [
+          "GEN.41.56"
+         ]
+        }
+       ],
+       "visual": "timeline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

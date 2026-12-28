@@ -1,0 +1,139 @@
+{
+ "id": "CORE-GEN-040-020-023",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.40.20-GEN.40.23",
+ "target": "TU-GEN-040-020-023",
+ "core_de": "Am dritten Tag, dem Geburtstag des Pharaos, wird der Obermundschenk wieder eingesetzt und der Oberbäcker gehängt, wie Josef es gedeutet hat; aber der Obermundschenk vergisst Josef.",
+ "gist_de": "Am dritten Tag setzt der Pharao den Obermundschenk wieder ein und lässt den Oberbäcker hängen, wie Josef es gedeutet hat; aber der Obermundschenk vergisst Josef.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Geburtstag – zwei Urteile – Vergessen",
+    "range": "GEN.40.20-GEN.40.23",
+    "elements": [
+     {
+      "label": "Der Pharao gibt an seinem Geburtstag ein Festmahl für alle seine Knechte und erhebt das Haupt der beiden",
+      "ref": "GEN.40.20",
+      "role": "Dritter Tag"
+     },
+     {
+      "label": "Die beiden Hofbeamten",
+      "ref": "GEN.40.21-GEN.40.22",
+      "role": "Zwei Urteile",
+      "child": "s2"
+     },
+     {
+      "label": "Der Obermundschenk behält Josef nicht in Erinnerung, sondern vergisst ihn",
+      "ref": "GEN.40.23",
+      "role": "Vergessen"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "das Haupt erheben",
+       "refs": [
+        "GEN.40.13",
+        "GEN.40.19",
+        "GEN.40.20"
+       ],
+       "role": "dreimal, mit zwei Bedeutungen: beim Obermundschenk annehmen, beim Oberbäcker töten; 40,20 sagt es von beiden zugleich"
+      },
+      {
+       "word": "in Erinnerung behalten, erwähnen",
+       "refs": [
+        "GEN.40.14",
+        "GEN.40.23",
+        "GEN.41.9"
+       ],
+       "role": "Josefs Bitte, zweimal in 40,14; der Obermundschenk behält ihn nicht in Erinnerung; erst in 41,9 bringt er etwas in Erinnerung. Im Hebräischen dasselbe Verb"
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "GEN.40.23",
+       "note": "Josef bleibt im Gefängnis; erst zwei volle Jahre später geht es weiter ([[GEN.41.1]])."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Obermundschenk ↔ Oberbäcker",
+    "range": "GEN.40.21-GEN.40.22",
+    "elements": [
+     {
+      "label": "Der Obermundschenk wird wieder in sein Amt eingesetzt ↔ den Oberbäcker lässt der Pharao hängen",
+      "ref": "GEN.40.21",
+      "role": "Urteil",
+      "links": [
+       "GEN.40.22"
+      ]
+     },
+     {
+      "label": "Er gibt den Becher dem Pharao in die Hand ↔ wie Josef es ihnen gedeutet hatte",
+      "ref": "GEN.40.21",
+      "role": "Eintreffen",
+      "links": [
+       "GEN.40.22"
+      ]
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.40.20-GEN.40.22",
+   "text_de": "An seinem Geburtstag erhebt der Pharao das Haupt der beiden: Den Obermundschenk setzt er wieder ein, den Oberbäcker lässt er hängen, wie Josef es gedeutet hat.",
+   "reason_de": "Die Deutungen treffen ein (Kriterien 1 und 2).",
+   "keywords": [
+    "am dritten Tag, dem Geburtstag des Pharaos",
+    "wie Josef es ihnen gedeutet hatte"
+   ]
+  },
+  {
+   "reference": "GEN.40.23",
+   "text_de": "Der Obermundschenk behält Josef nicht in Erinnerung, sondern vergisst ihn.",
+   "reason_de": "Offener Schluss (Kriterien 2 und 3).",
+   "keywords": [
+    "behielt Josef nicht in Erinnerung",
+    "sondern vergass ihn"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Das Festmahl im Einzelnen (40,20) – trägt die Kernaussage nicht"
+ ],
+ "persons": [
+  "FIG-JOSEF"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.40.20-GEN.40.23",
+   "fingerprint": "0b7ccf983c51bb53"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

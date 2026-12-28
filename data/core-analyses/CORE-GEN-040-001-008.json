@@ -1,0 +1,177 @@
+{
+ "id": "CORE-GEN-040-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.40.1-GEN.40.8",
+ "target": "TU-GEN-040-001-008",
+ "core_de": "Der Obermundschenk und der Oberbäcker des Pharaos sind mit Josef im Gefängnis und haben in derselben Nacht je einen Traum; es gibt niemanden, der ihn deutet, und Josef sagt, das Deuten sei die Sache Gottes, und lässt sich die Träume erzählen.",
+ "gist_de": "Der Obermundschenk und der Oberbäcker des Pharaos haben im Gefängnis je einen Traum, den niemand deutet; Josef sagt zu ihnen: «Ist das Deuten nicht die Sache Gottes? Erzählt es mir doch!»",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Gewahrsam – Träume – Frage",
+    "range": "GEN.40.1-GEN.40.8",
+    "elements": [
+     {
+      "label": "Der Mundschenk und der Bäcker vergehen sich gegen den König von Ägypten, und der Pharao wird zornig",
+      "ref": "GEN.40.1-GEN.40.2",
+      "role": "Anlass"
+     },
+     {
+      "label": "Sie kommen in Gewahrsam, an den Ort, wo Josef gefangen ist",
+      "ref": "GEN.40.3",
+      "role": "Gewahrsam"
+     },
+     {
+      "label": "Der Befehlshaber der Leibwache setzt Josef bei ihnen ein, und er dient ihnen",
+      "ref": "GEN.40.4",
+      "role": "Josefs Dienst"
+     },
+     {
+      "label": "Beide haben in derselben Nacht einen Traum, jeder mit eigener Deutung",
+      "ref": "GEN.40.5",
+      "role": "Träume"
+     },
+     {
+      "label": "Am Morgen sieht Josef, dass sie niedergeschlagen sind",
+      "ref": "GEN.40.6",
+      "role": "Morgen"
+     },
+     {
+      "label": "Josef und die beiden Hofbeamten reden miteinander",
+      "ref": "GEN.40.7-GEN.40.8",
+      "role": "Gespräch",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "deuten, Deutung",
+       "refs": [
+        "GEN.40.5",
+        "GEN.40.8",
+        "GEN.40.12",
+        "GEN.40.16",
+        "GEN.40.18",
+        "GEN.40.22"
+       ],
+       "role": "siebenmal, zweimal davon in 40,8: Niemand deutet, Josef deutet, und es kommt, wie er gedeutet hat"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GEN.40.4",
+       "note": "Ob der Befehlshaber der Leibwache noch Potifar ist ([[GEN.39.1]]), sagt der Text hier nicht."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Josef ↔ die Hofbeamten",
+    "range": "GEN.40.7-GEN.40.8",
+    "elements": [
+     {
+      "label": "Josef: «Warum sind eure Gesichter heute so bedrückt?»",
+      "ref": "GEN.40.7",
+      "role": "Frage"
+     },
+     {
+      "label": "Die beiden: Sie hatten einen Traum, aber niemand deutet ihn",
+      "ref": "GEN.40.8",
+      "role": "Antwort"
+     },
+     {
+      "label": "Josef: «Ist das Deuten nicht die Sache Gottes? Erzählt es mir doch!»",
+      "ref": "GEN.40.8",
+      "role": "Aufforderung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-JOSEF",
+       "to": "der Obermundschenk und der Oberbäcker",
+       "refs": [
+        "GEN.40.7-GEN.40.8"
+       ]
+      },
+      {
+       "who": "der Obermundschenk und der Oberbäcker",
+       "to": "FIG-JOSEF",
+       "refs": [
+        "GEN.40.8"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.41.16"
+       ],
+       "note": "Ähnlich sagt Josef es zum Pharao."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.40.1-GEN.40.4",
+   "text_de": "Der Pharao wird zornig über den Obermundschenk und den Oberbäcker und gibt sie ins Gefängnis, wo Josef gefangen ist; Josef dient ihnen.",
+   "reason_de": "Führt die Handelnden zusammen (Kriterium 3).",
+   "keywords": [
+    "über den Obermundschenk und über den Oberbäcker",
+    "an den Ort, wo Josef gefangen war"
+   ]
+  },
+  {
+   "reference": "GEN.40.5-GEN.40.8",
+   "text_de": "Beide haben in derselben Nacht einen Traum und sind niedergeschlagen, weil niemand ihn deutet; Josef fragt, ob das Deuten nicht die Sache Gottes sei.",
+   "reason_de": "Trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "jeder seinen eigenen Traum in derselben Nacht",
+    "Ist das Deuten nicht die Sache Gottes"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Was die beiden Hofbeamten getan haben (40,1) – der Text sagt es nicht",
+  "Wie lange sie in Gewahrsam sind (40,4) – der Text sagt nur «eine Zeit lang»"
+ ],
+ "persons": [
+  "FIG-JOSEF",
+  "FIG-GOTT"
+ ],
+ "places": [
+  "FIG-ORT-GEFAENGNIS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.40.1-GEN.40.8",
+   "fingerprint": "62c0af98561e1bc2"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

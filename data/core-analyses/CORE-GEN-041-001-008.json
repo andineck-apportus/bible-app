@@ -1,0 +1,168 @@
+{
+ "id": "CORE-GEN-041-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.41.1-GEN.41.8",
+ "target": "TU-GEN-041-001-008",
+ "core_de": "Der Pharao hat zwei Träume: Sieben hässliche, magere Kühe fressen sieben schöne, fette, und sieben dünne Ähren verschlingen sieben volle; am Morgen ist sein Geist unruhig, aber es gibt niemanden, der ihm beides deutet.",
+ "gist_de": "Der Pharao träumt, dass sieben magere Kühe sieben fette fressen und sieben dünne Ähren sieben volle verschlingen; es gibt niemanden, der ihm beides deutet.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Zwei Träume – Morgen",
+    "range": "GEN.41.1-GEN.41.8",
+    "elements": [
+     {
+      "label": "Zwei volle Jahre später hat der Pharao zwei Träume",
+      "ref": "GEN.41.1-GEN.41.7",
+      "role": "Nacht",
+      "child": "s2"
+     },
+     {
+      "label": "Am Morgen ist sein Geist unruhig",
+      "ref": "GEN.41.8",
+      "role": "Morgen"
+     },
+     {
+      "label": "Er ruft alle Wahrsagepriester Ägyptens und alle Weisen des Landes und erzählt ihnen seinen Traum",
+      "ref": "GEN.41.8",
+      "role": "Suche"
+     },
+     {
+      "label": "Es gibt niemanden, der ihm beides deutet",
+      "ref": "GEN.41.8",
+      "role": "Ergebnis"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "deuten, Deutung",
+       "refs": [
+        "GEN.41.8",
+        "GEN.41.11",
+        "GEN.41.12",
+        "GEN.41.13",
+        "GEN.41.15"
+       ],
+       "role": "siebenmal, je zweimal davon in 41,12 und 41,15: Niemand deutet dem Pharao die Träume, Josef hat gedeutet und kann deuten"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "GEN.41.8",
+       "note": "Ob von einem Traum oder von Träumen die Rede ist, ist verschieden überliefert; siehe Entscheid beim Vers."
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "GEN.41.1",
+       "note": "Zwei volle Jahre, gezählt wohl ab [[GEN.40.23]]."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "Kühe | Ähren",
+    "range": "GEN.41.1-GEN.41.7",
+    "elements": [
+     {
+      "label": "Sieben Kühe steigen aus dem Nil, schön und fett, und weiden im Riedgras | sieben Ähren wachsen an einem einzigen Halm, dick und gut",
+      "ref": "GEN.41.1-GEN.41.2",
+      "role": "Die guten",
+      "links": [
+       "GEN.41.5"
+      ]
+     },
+     {
+      "label": "Nach ihnen sieben andere Kühe, hässlich und mager | nach ihnen sieben Ähren, dünn und vom Ostwind versengt",
+      "ref": "GEN.41.3",
+      "role": "Die schlechten",
+      "links": [
+       "GEN.41.6"
+      ]
+     },
+     {
+      "label": "Die hässlichen, mageren fressen die schönen, fetten | die dünnen verschlingen die dicken und vollen",
+      "ref": "GEN.41.4",
+      "role": "Fressen",
+      "links": [
+       "GEN.41.7"
+      ]
+     },
+     {
+      "label": "Der Pharao erwacht | der Pharao erwacht, und es war ein Traum",
+      "ref": "GEN.41.4",
+      "role": "Erwachen",
+      "links": [
+       "GEN.41.7"
+      ]
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.41.1-GEN.41.4",
+   "text_de": "Der Pharao steht im Traum am Nil; sieben schöne, fette Kühe steigen herauf, nach ihnen sieben hässliche, magere, und diese fressen die fetten.",
+   "reason_de": "Erstes Traumbild (Kriterien 1 und 4).",
+   "keywords": [
+    "aus dem Nil stiegen sieben Kühe herauf",
+    "frassen die sieben Kühe"
+   ]
+  },
+  {
+   "reference": "GEN.41.5-GEN.41.7",
+   "text_de": "Im zweiten Traum wachsen sieben dicke, gute Ähren an einem einzigen Halm, und sieben dünne, vom Ostwind versengte verschlingen sie.",
+   "reason_de": "Zweites Traumbild, gleich gebaut (Kriterien 1 und 2).",
+   "keywords": [
+    "Sieben Ähren wuchsen an einem einzigen Halm",
+    "dünn und vom Ostwind versengt"
+   ]
+  },
+  {
+   "reference": "GEN.41.8",
+   "text_de": "Am Morgen ruft der Pharao alle Wahrsagepriester Ägyptens und alle Weisen des Landes, aber niemand deutet ihm beides.",
+   "reason_de": "Die offene Frage, die zu Josef führt (Kriterium 3).",
+   "keywords": [
+    "Sein Geist wurde unruhig",
+    "alle Wahrsagepriester Ägyptens"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass die Kühe im Riedgras weiden (41,2) – in structure"
+ ],
+ "persons": [],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.41.1-GEN.41.8",
+   "fingerprint": "2ba12bb28b003786"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

@@ -1,0 +1,245 @@
+{
+ "id": "CORE-GEN-042",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "GEN.42.1-GEN.42.38",
+ "target": "SUM-CH-GEN-042",
+ "children": [
+  "CORE-GEN-042-001-005",
+  "CORE-GEN-042-006-017",
+  "CORE-GEN-042-018-026",
+  "CORE-GEN-042-027-038"
+ ],
+ "core_de": "Josefs Brüder kommen nach Ägypten, um Getreide zu kaufen, und verneigen sich vor ihm, ohne ihn zu erkennen; Josef nennt sie Kundschafter, behält Simeon und verlangt ihren jüngsten Bruder; Jakob aber will Benjamin nicht mit ihnen ziehen lassen.",
+ "gist_de": "Josefs Brüder kommen nach Ägypten, um Getreide zu kaufen, und erkennen ihn nicht; Josef behält Simeon und verlangt ihren jüngsten Bruder, aber Jakob will Benjamin nicht mit ihnen ziehen lassen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Reise – Verhör – Simeon – Heimkehr",
+    "range": "GEN.42.1-GEN.42.38",
+    "elements": [
+     {
+      "label": "Jakob schickt zehn Söhne nach Ägypten, um Getreide zu kaufen",
+      "ref": "GEN.42.1-GEN.42.5",
+      "role": "Abschnitt: Reise"
+     },
+     {
+      "label": "Josef erkennt seine Brüder, stellt sich fremd und nennt sie Kundschafter",
+      "ref": "GEN.42.6-GEN.42.17",
+      "role": "Abschnitt: Verhör"
+     },
+     {
+      "label": "Josef behält Simeon und lässt die anderen mit Getreide gehen",
+      "ref": "GEN.42.18-GEN.42.26",
+      "role": "Abschnitt: Simeon"
+     },
+     {
+      "label": "Die Brüder finden ihr Silber; Jakob gibt Benjamin nicht mit",
+      "ref": "GEN.42.27-GEN.42.38",
+      "role": "Abschnitt: Heimkehr"
+     },
+     {
+      "label": "Querstruktur: was Josef weiss und was die Brüder wissen",
+      "ref": "GEN.42.7-GEN.42.28",
+      "role": "Vergleich",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "erkennen, sich fremd stellen",
+       "refs": [
+        "GEN.42.7",
+        "GEN.42.8",
+        "GEN.37.32",
+        "GEN.37.33"
+       ],
+       "role": "viermal in 42,7–8, im Hebräischen mit denselben Stammlauten: Josef erkennt, stellt sich fremd, erkennt; die Brüder erkennen nicht. Dasselbe Verb steht beim Gewand Josefs"
+      },
+      {
+       "word": "Kundschafter, auskundschaften",
+       "refs": [
+        "GEN.42.9",
+        "GEN.42.11",
+        "GEN.42.14",
+        "GEN.42.16",
+        "GEN.42.30",
+        "GEN.42.31",
+        "GEN.42.34"
+       ],
+       "role": "siebenmal: Josefs Vorwurf, die Antwort der Brüder und ihr Bericht vor Jakob"
+      },
+      {
+       "word": "ehrlich",
+       "refs": [
+        "GEN.42.11",
+        "GEN.42.19",
+        "GEN.42.31",
+        "GEN.42.33",
+        "GEN.42.34"
+       ],
+       "role": "fünfmal: So nennen sich die Brüder, und daran prüft sie Josef"
+      },
+      {
+       "word": "nicht mehr da",
+       "refs": [
+        "GEN.42.13",
+        "GEN.42.32",
+        "GEN.42.36"
+       ],
+       "role": "viermal, zweimal davon in 42,36: zuerst von Josef, am Schluss auch von Simeon"
+      },
+      {
+       "word": "Silber",
+       "refs": [
+        "GEN.42.25",
+        "GEN.42.27",
+        "GEN.42.28",
+        "GEN.42.35"
+       ],
+       "role": "fünfmal, zweimal davon in 42,35: von Josef zurückgelegt, von den Brüdern mit Angst gefunden"
+      },
+      {
+       "word": "ein Unglück zustossen",
+       "refs": [
+        "GEN.42.4",
+        "GEN.42.38",
+        "GEN.44.29"
+       ],
+       "role": "Jakobs Sorge um Benjamin steht am Anfang und am Schluss des Kapitels"
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "GEN.42.38",
+       "note": "Simeon bleibt gefangen, und Jakob lässt Benjamin nicht gehen."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Josef ↔ die Brüder",
+    "range": "GEN.42.7-GEN.42.28",
+    "elements": [
+     {
+      "label": "Josef erkennt seine Brüder ↔ sie erkennen ihn nicht",
+      "ref": "GEN.42.8",
+      "role": "Erkennen"
+     },
+     {
+      "label": "Josef denkt an seine Träume von ihnen ↔ sie sagen: «einer ist nicht mehr da»",
+      "ref": "GEN.42.9",
+      "role": "Der fehlende Bruder",
+      "links": [
+       "GEN.42.13"
+      ]
+     },
+     {
+      "label": "Josef versteht, was sie reden ↔ sie wissen es nicht",
+      "ref": "GEN.42.23",
+      "role": "Verstehen"
+     },
+     {
+      "label": "Josef lässt das Silber zurücklegen ↔ sie fragen: «Was hat Gott uns da getan?»",
+      "ref": "GEN.42.25",
+      "role": "Silber",
+      "links": [
+       "GEN.42.28"
+      ]
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.42.1-GEN.42.5",
+   "text_de": "Jakob schickt zehn Söhne nach Ägypten, um Getreide zu kaufen; Benjamin schickt er nicht mit.",
+   "reason_de": "Ausgangslage (Kriterium 3).",
+   "keywords": [
+    "zehn der Brüder Josefs",
+    "Aber Benjamin, den Bruder Josefs"
+   ]
+  },
+  {
+   "reference": "GEN.42.6-GEN.42.17",
+   "text_de": "Josefs Brüder verneigen sich vor ihm und erkennen ihn nicht; er sagt, sie seien Kundschafter, und verlangt ihren jüngsten Bruder.",
+   "reason_de": "Trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "aber sie erkannten ihn nicht",
+    "Ihr seid Kundschafter"
+   ]
+  },
+  {
+   "reference": "GEN.42.18-GEN.42.26",
+   "text_de": "Josef behält Simeon; die Brüder sagen, sie seien schuldig an ihrem Bruder, und Josef weint.",
+   "reason_de": "Höhepunkt (Kriterien 1 und 2).",
+   "keywords": [
+    "wir sind schuldig an unserem Bruder",
+    "fesselte ihn vor ihren Augen"
+   ]
+  },
+  {
+   "reference": "GEN.42.27-GEN.42.38",
+   "text_de": "Die Brüder finden ihr Silber in den Säcken; Jakob will Benjamin nicht mit ihnen hinunterziehen lassen.",
+   "reason_de": "Offener Schluss (Kriterium 3).",
+   "keywords": [
+    "Mein Silber ist zurückgekommen",
+    "Mein Sohn zieht nicht mit euch hinunter"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Das Verhör im Einzelnen (42,7–16) – im Abschnitt und in structure",
+  "Der Bericht der Brüder (42,29–34) – im Abschnitt",
+  "Rubens Angebot (42,37) – im Abschnitt und in structure"
+ ],
+ "persons": [
+  "FIG-JOSEF",
+  "FIG-JAKOB",
+  "FIG-GOTT"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN",
+  "FIG-ORT-GEFAENGNIS"
+ ],
+ "basis": [
+  {
+   "record": "CORE-GEN-042-001-005",
+   "fingerprint": "8cde9cb3bd1df5c6"
+  },
+  {
+   "record": "CORE-GEN-042-006-017",
+   "fingerprint": "846fa3ef38acefc2"
+  },
+  {
+   "record": "CORE-GEN-042-018-026",
+   "fingerprint": "709404c730859a4e"
+  },
+  {
+   "record": "CORE-GEN-042-027-038",
+   "fingerprint": "82dd8cfded661a63"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

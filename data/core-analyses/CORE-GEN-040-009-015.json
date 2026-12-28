@@ -1,0 +1,239 @@
+{
+ "id": "CORE-GEN-040-009-015",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.40.9-GEN.40.15",
+ "target": "TU-GEN-040-009-015",
+ "core_de": "Der Obermundschenk träumt von einem Weinstock mit drei Ranken; Josef deutet, der Pharao werde ihn in drei Tagen wieder in sein Amt einsetzen, und bittet ihn, beim Pharao an ihn zu erinnern.",
+ "gist_de": "Josef deutet den Traum vom Weinstock mit drei Ranken: In drei Tagen wird der Pharao den Obermundschenk wieder in sein Amt einsetzen. Josef bittet diesen, ihn beim Pharao zu erwähnen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Traum – Deutung – Bitte",
+    "range": "GEN.40.9-GEN.40.15",
+    "elements": [
+     {
+      "label": "Der Obermundschenk erzählt seinen Traum, und Josef deutet ihn",
+      "ref": "GEN.40.9-GEN.40.13",
+      "role": "Traum und Deutung",
+      "child": "s2"
+     },
+     {
+      "label": "Josef bittet den Obermundschenk um Hilfe",
+      "ref": "GEN.40.14-GEN.40.15",
+      "role": "Bitte",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "der Obermundschenk",
+       "to": "FIG-JOSEF",
+       "refs": [
+        "GEN.40.9-GEN.40.11"
+       ]
+      },
+      {
+       "who": "FIG-JOSEF",
+       "to": "der Obermundschenk",
+       "refs": [
+        "GEN.40.12-GEN.40.15"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "das Haupt erheben",
+       "refs": [
+        "GEN.40.13",
+        "GEN.40.19",
+        "GEN.40.20"
+       ],
+       "role": "dreimal, mit zwei Bedeutungen: beim Obermundschenk annehmen, beim Oberbäcker töten; 40,20 sagt es von beiden zugleich"
+      },
+      {
+       "word": "in Erinnerung behalten, erwähnen",
+       "refs": [
+        "GEN.40.14",
+        "GEN.40.23",
+        "GEN.41.9"
+       ],
+       "role": "Josefs Bitte, zweimal in 40,14; der Obermundschenk behält ihn nicht in Erinnerung; erst in 41,9 bringt er etwas in Erinnerung. Im Hebräischen dasselbe Verb"
+      },
+      {
+       "word": "deuten, Deutung",
+       "refs": [
+        "GEN.40.5",
+        "GEN.40.8",
+        "GEN.40.12",
+        "GEN.40.16",
+        "GEN.40.18",
+        "GEN.40.22"
+       ],
+       "role": "siebenmal, zweimal davon in 40,8: Niemand deutet, Josef deutet, und es kommt, wie er gedeutet hat"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "Bild ↔ Deutung",
+    "range": "GEN.40.9-GEN.40.13",
+    "elements": [
+     {
+      "label": "Ein Weinstock mit drei Ranken ↔ drei Tage",
+      "ref": "GEN.40.9-GEN.40.10",
+      "role": "Zahl",
+      "links": [
+       "GEN.40.12"
+      ]
+     },
+     {
+      "label": "Er treibt aus, blüht und trägt reife Beeren ↔ (nicht eigens gedeutet)",
+      "ref": "GEN.40.10",
+      "role": "Wachsen"
+     },
+     {
+      "label": "Der Obermundschenk presst die Beeren in den Becher des Pharaos aus ↔ Der Pharao wird sein Haupt erheben und ihn wieder in sein Amt einsetzen",
+      "ref": "GEN.40.11",
+      "role": "Amt",
+      "links": [
+       "GEN.40.13"
+      ]
+     },
+     {
+      "label": "Er gibt den Becher dem Pharao in die Hand ↔ Er wird dem Pharao den Becher in die Hand geben wie früher",
+      "ref": "GEN.40.11",
+      "role": "Becher",
+      "links": [
+       "GEN.40.13"
+      ]
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "GEN.40.13",
+       "kind": "Ankündigung",
+       "note": "Die Deutung spricht von der Zukunft; dass es so kommt, erzählt erst 40,20–21."
+      }
+     ]
+    },
+    "visual": "levels",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "cause",
+    "subtype": "Bitte und Begründung",
+    "range": "GEN.40.14-GEN.40.15",
+    "elements": [
+     {
+      "label": "Behalte mich in Erinnerung und erweise mir Treue, wenn es dir gut geht",
+      "ref": "GEN.40.14",
+      "role": "Bitte"
+     },
+     {
+      "label": "Erwähne mich beim Pharao und bring mich aus diesem Haus heraus",
+      "ref": "GEN.40.14",
+      "role": "Bitte"
+     },
+     {
+      "label": "Denn man hat mich aus dem Land der Hebräer gestohlen",
+      "ref": "GEN.40.15",
+      "role": "Begründung"
+     },
+     {
+      "label": "Und auch hier habe ich nichts getan, wofür man mich ins Loch hätte stecken dürfen",
+      "ref": "GEN.40.15",
+      "role": "Begründung"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "GEN.37.24"
+       ],
+       "note": "«Loch» ist im Hebräischen dasselbe Wort wie «Zisterne»."
+      },
+      {
+       "refs": [
+        "GEN.37.28"
+       ],
+       "note": "Dass seine Brüder ihn verkauft haben, sagt Josef nicht."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.40.9-GEN.40.11",
+   "text_de": "Im Traum des Obermundschenks trägt ein Weinstock mit drei Ranken reife Beeren; er presst sie in den Becher des Pharaos aus und gibt ihm den Becher in die Hand.",
+   "reason_de": "Das Bild, das gedeutet wird (Kriterium 4).",
+   "keywords": [
+    "da war ein Weinstock vor mir",
+    "drei Ranken",
+    "gab den Becher dem Pharao in die Hand"
+   ]
+  },
+  {
+   "reference": "GEN.40.12-GEN.40.13",
+   "text_de": "Josef deutet: Die drei Ranken sind drei Tage; in drei Tagen wird der Pharao das Haupt des Obermundschenks erheben und ihn wieder in sein Amt einsetzen.",
+   "reason_de": "Trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "Die drei Ranken, das sind drei Tage",
+    "dein Haupt erheben",
+    "wieder in dein Amt einsetzen"
+   ]
+  },
+  {
+   "reference": "GEN.40.14-GEN.40.15",
+   "text_de": "Josef bittet den Obermundschenk, ihn in Erinnerung zu behalten und beim Pharao zu erwähnen; er habe nichts getan, wofür man ihn ins Loch hätte stecken dürfen.",
+   "reason_de": "Josefs Bitte entscheidet, wie es weitergeht (Kriterien 2 und 3).",
+   "keywords": [
+    "behalte mich bei dir in Erinnerung",
+    "Erwähne mich beim Pharao",
+    "aus dem Land der Hebräer gestohlen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wie der Weinstock austreibt und blüht (40,10) – in structure"
+ ],
+ "persons": [
+  "FIG-JOSEF"
+ ],
+ "places": [
+  "FIG-ORT-GEFAENGNIS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.40.9-GEN.40.15",
+   "fingerprint": "1b33488b7d78cc61"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

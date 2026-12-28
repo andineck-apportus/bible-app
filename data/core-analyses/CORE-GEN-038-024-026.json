@@ -1,0 +1,174 @@
+{
+ "id": "CORE-GEN-038-024-026",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.38.24-GEN.38.26",
+ "target": "TU-GEN-038-024-026",
+ "core_de": "Juda will seine schwangere Schwiegertochter Tamar wegen Hurerei verbrennen lassen; sie lässt ihn Siegel, Schnüre und Stab erkennen, und er sagt, sie sei gerechter als er, denn er habe sie Schela nicht gegeben.",
+ "gist_de": "Juda will die schwangere Tamar verbrennen lassen; da lässt sie ihn sein Pfand erkennen, und er sagt: «Sie ist gerechter als ich, denn ich habe sie meinem Sohn Schela nicht gegeben.»",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Anzeige – Urteil – Beweis – Geständnis",
+    "range": "GEN.38.24-GEN.38.26",
+    "elements": [
+     {
+      "label": "Man berichtet Juda etwa drei Monate später: Tamar hat gehurt und ist schwanger",
+      "ref": "GEN.38.24",
+      "role": "Anzeige"
+     },
+     {
+      "label": "Juda: «Führt sie hinaus, sie soll verbrannt werden!»",
+      "ref": "GEN.38.24",
+      "role": "Urteil"
+     },
+     {
+      "label": "Tamar lässt ihm sagen: «Von dem Mann, dem diese Dinge gehören, bin ich schwanger.»",
+      "ref": "GEN.38.25",
+      "role": "Botschaft"
+     },
+     {
+      "label": "Tamar: «Erkenne doch: Wem gehören dieses Siegel, diese Schnüre und dieser Stab?»",
+      "ref": "GEN.38.25",
+      "role": "Beweis"
+     },
+     {
+      "label": "Juda erkennt die Dinge",
+      "ref": "GEN.38.26",
+      "role": "Erkennen"
+     },
+     {
+      "label": "Wie sich Judas Wort über Tamar umkehrt",
+      "ref": "GEN.38.24-GEN.38.26",
+      "role": "Umkehrung",
+      "child": "s2"
+     },
+     {
+      "label": "Juda schläft nicht mehr mit ihr",
+      "ref": "GEN.38.26",
+      "role": "Schluss"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Juda",
+       "to": "die Leute, die ihm berichten",
+       "refs": [
+        "GEN.38.24"
+       ]
+      },
+      {
+       "who": "Tamar",
+       "to": "Juda",
+       "refs": [
+        "GEN.38.25"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "erkennen",
+       "refs": [
+        "GEN.37.32",
+        "GEN.37.33",
+        "GEN.38.25",
+        "GEN.38.26"
+       ],
+       "role": "«Erkenne doch» und «er erkannte» stehen beim Gewand Josefs und beim Pfand Judas; das «Erkennen» für den Beischlaf in 38,26 ist im Hebräischen ein anderes Verb"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GEN.38.24",
+       "note": "Tamar galt wohl noch als Schela versprochen; der Text sagt es hier nicht ausdrücklich."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "reversal",
+    "subtype": "Verurteilt ↔ gerechter",
+    "range": "GEN.38.24-GEN.38.26",
+    "elements": [
+     {
+      "label": "«sie soll verbrannt werden» ↔ «Sie ist gerechter als ich»",
+      "ref": "GEN.38.24",
+      "role": "Judas Wort über Tamar",
+      "links": [
+       "GEN.38.26"
+      ]
+     },
+     {
+      "label": "Vorwurf an Tamar: Sie hat gehurt ↔ Eingeständnis Judas: Er hat sie Schela nicht gegeben",
+      "ref": "GEN.38.24",
+      "role": "Schuld",
+      "links": [
+       "GEN.38.26"
+      ]
+     }
+    ],
+    "visual": "mirror",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.38.24",
+   "text_de": "Man berichtet Juda, Tamar habe gehurt und sei schwanger; er sagt, sie solle hinausgeführt und verbrannt werden.",
+   "reason_de": "Judas Urteil (Kriterien 2 und 3).",
+   "keywords": [
+    "sie ist auch schwanger von ihrer Hurerei",
+    "sie soll verbrannt werden"
+   ]
+  },
+  {
+   "reference": "GEN.38.25",
+   "text_de": "Tamar lässt ihrem Schwiegervater sagen, sie sei von dem Mann schwanger, dem Siegel, Schnüre und Stab gehören, und er solle sie erkennen.",
+   "reason_de": "Höhepunkt; daran erkennt man die Stelle (Kriterien 2 und 4).",
+   "keywords": [
+    "Von dem Mann, dem diese Dinge gehören, bin ich schwanger",
+    "Erkenne doch"
+   ]
+  },
+  {
+   "reference": "GEN.38.26",
+   "text_de": "Juda erkennt die Dinge und sagt, Tamar sei gerechter als er, denn er habe sie Schela nicht gegeben.",
+   "reason_de": "Trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "Sie ist gerechter als ich",
+    "ich habe sie meinem Sohn Schela nicht gegeben"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wer Juda die Nachricht bringt (38,24) – der Text nennt niemanden"
+ ],
+ "persons": [],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.38.24-GEN.38.26",
+   "fingerprint": "7c6df8d0dbffb70b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
