@@ -1,11 +1,11 @@
 # Status und nächste Schritte · 2026-12-28
 
 **Seit 2026-12-26 ist «Lesefluss» die App** ([LESEFLUSS.md](LESEFLUSS.md)); eigene Bilder und frühere App sind [archiviert](../archive/bilder-2026-12/README.md).
-Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 46 Bücher; fachliche und muttersprachliche Prüfung; ob englische
+Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 43 Bücher; fachliche und muttersprachliche Prüfung; ob englische
 Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu Bildern und zu `app/bible/` beschreiben den früheren Stand.
 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
-Übersetzt sind 9936 von 31 102 Versen in Hochdeutsch und Züritüütsch: zwanzig ganze Bücher (9162 Verse, 865 Abschnitte; neu 3. Mose, v1.25, 4. Mose, v1.26, Apostelgeschichte, v1.27, und 2. Mose, v1.28; dazu 1. und 2. Petrus, Judas und Offenbarung, v1.29) und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
+Übersetzt sind 11 063 von 31 102 Versen in Hochdeutsch und Züritüütsch: dreiundzwanzig ganze Bücher (10 289 Verse, 1014 Abschnitte; neu 3. Mose, v1.25, 4. Mose, v1.26, Apostelgeschichte, v1.27, und 2. Mose, v1.28; dazu 1. und 2. Petrus, Judas und Offenbarung, v1.29; Römer, 1. und 2. Korinther, v1.30) und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
 
 **Bereit:** Urtext und Grammatik für alle 66 Bücher (v1.16); Lesarten für alle 66 Bücher (v1.17, v1.18); Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
 
@@ -16,7 +16,7 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 **Schon übersetzte Bücher nachgeführt (v1.18):** 67 weitere Abschriften früher Handschriften und Einzeltexte (u. a. 𝔓1, 𝔓4, 𝔓64, 𝔓69) und 11 weitere Einträge des Apparats sind importiert, die Zuordnung zu den Lesarten ist nachgerechnet. Eine Durchsicht der Anmerkungen ergab zwei überholte Sätze (1 Joh 5,18; Hinweise zu Lk 24), beide sind nachgeführt; sechs Lesarten stehen neu beim Vers. Der Lesetext bleibt gleich. Noch nicht zuordenbar sind 12 Einträge des Apparats (Mt 16,2; Lk 13,9; 22,19–20; 22,43–44; Joh 7,52; 13,2; 18,21; Phil 1,16–17), siehe `reports/sblgntapp-*-nicht-zugeordnet.json`; Mt 16,2 ist von Hand erfasst. Die Anmerkungen nennen weiterhin die sechs grossen Handschriften und einzelne Papyri; die neu importierten Zeugen sind dort noch nicht einzeln erwähnt.
 
 **Welche Verse im Lesetext stehen, ist geregelt (v1.19):** [VERSBESTAND.md](VERSBESTAND.md), `PROC-UEBERSETZUNG@1.5`. Der Validator prüft es für das Neue Testament. Noch zu tun, bevor die betroffenen Bücher übersetzt werden:
-- **Römerbrief:** Für Röm 16,25–27 fehlen die Wörter des Urtexts, weil der SBLGNT die Verse nicht hat. Sie sind aus einer freien Ausgabe mit Quellenangabe anzulegen, damit die Wortzuordnung möglich ist. Der Hinweis in der App ist vorbereitet.
+- **Römerbrief:** erledigt (v1.30); die Wörter von Röm 16,25–27 liegen in einer eigenen Wortliste nach STEPBible TAGNT, Röm 16,24 steht in ⟦ ⟧.
 - **Apostelgeschichte:** erledigt (v1.27); der Wortlaut der vier Verse steht in `app/lesefluss/welt/zusatzverse.txt`.
 - **Josua und Nehemia:** Die Hinweise der App sind für das Neue Testament formuliert. Für Jos 21,36–37 und Neh 7,68 braucht es eine eigene Beschriftung; für Jos 21,36–37 bricht der App-Bau sonst ab.
 
@@ -54,6 +54,13 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: die Geister im Gefängnis ([[1PE.3.19]]), ob die Taufe «Bitte» oder «Zusage» an Gott ist ([[1PE.3.21]]), «Jesus» rettet das Volk aus Ägypten ([[JUD.1.5]]), die Zahl der Gruppen ([[JUD.1.22]]), «werden aufgedeckt werden» ([[2PE.3.10]]), «der Anfang der Schöpfung Gottes» ([[REV.3.14]]) und weitere Stellen.
 - **Menschen und Orte:** In `data/figures/` fehlen unter anderem Judas (Bruder des Jakobus), Korach, Michael, die vier Lebewesen, die 24 Ältesten, das Tier, die zwei Zeugen, Patmos, Babylon und die sieben Städte der Gemeinden.
 - **Mundart festlegen:** «nu» oder «nume» (Matthäus und 1. Mose haben «nu», Lukas «nume»), «ufem» oder «uf em», «Brueder» oder «Brüeder»; danach als Prüfung in `scripts/mundart.py`.
+
+**Römer, 1. und 2. Korinther sind übersetzt (v1.30):** Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+- **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
+- **Fachlich zu klären,** im Entscheid beim Vers vermerkt: unter anderem [[ROM.5.12]], [[ROM.8.28]], [[ROM.9.5]], [[ROM.10.4]], [[ROM.11.26]], [[ROM.13.1]], [[ROM.16.1]], [[ROM.16.7]], [[1CO.6.9]], [[1CO.7.21]], [[1CO.7.36-1CO.7.38]], [[1CO.11.3]], [[1CO.11.10]], [[1CO.13.3]], [[1CO.14.34-1CO.14.35]], [[1CO.15.29]], [[2CO.3.14-2CO.3.18]], [[2CO.5.3]], [[2CO.5.19]], [[2CO.5.21]], [[2CO.6.14-2CO.7.1]] und [[2CO.12.7]]. In den Hinweisen zu [[1CO.9.24]], [[1CO.9.25]], [[1CO.10.4]], [[1CO.10.16]], [[1CO.10.25]] und [[1CO.11.20]] stehen Sachangaben, für die noch keine Quelle im Projekt erfasst ist.
+- **Lesarten:** Einige Lesarten einzelner Handschriften fehlen im Apparat des SBLGNT, zum Beispiel in [[1CO.15.51]], [[2CO.3.2]], [[2CO.5.12]] und [[2CO.6.11]]; sie stehen im Hinweis beim Vers. Eine Regel, wo solche Lesarten erfasst werden, fehlt noch.
+- **Menschen und Orte:** In `data/figures/` fehlen unter anderem Phöbe, Priska, Aquila, Junia, Stephanas, Chloe, Krispus, Sosthenes und Rebekka, dazu Korinth, Rom, Ephesus, Makedonien und Achaja.
+- **Mundart festlegen:** «Gebätt» oder «Gebät», «Reihefolg» oder «Reiefolg», «eher» oder «ehner» und der Artikel vor hauptwörtlichen Adjektiven («d Gläubige», aber «di Heilige»); danach als Prüfung in `scripts/mundart.py`.
 
 **Danach Englisch, amerikanisch und britisch (vorgemerkt, 2026-12-27):** offene Entscheide, Regeln, Werkzeuge und App in [ENGLISCH.md](ENGLISCH.md).
 

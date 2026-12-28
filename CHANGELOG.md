@@ -2,6 +2,16 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.30 — 2026-12-28 — Römer, 1. und 2. Korinther übersetzt
+
+- **Römer, 1. Korinther und 2. Korinther ganz aus dem Griechischen übersetzt**, in Hochdeutsch und Züritüütsch: 1127 Verse in 149 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Damit sind dreiundzwanzig ganze Bücher in der App lesbar.
+- **Schluss des Römerbriefs nach [VERSBESTAND.md](docs/VERSBESTAND.md):** Röm 16,25–27 steht im Lesetext, weil die ältesten Handschriften die Verse haben; die griechischen Wörter dazu kommen aus einer eigenen Wortliste (STEPBible TAGNT). Röm 16,24 fehlt den ältesten Handschriften und steht in ⟦ ⟧.
+- **Lesarten beim Vers:** An 249 Stellen steht, was sich mit einer anderen Lesart ändert und was in den Abschriften der frühen Handschriften steht, z. B. «wir haben Frieden» oder «lasst uns Frieden haben» (Röm 5,1).
+- **Strittige Auslegungen offen benannt,** im Entscheid beim Vers, unter anderem Röm 9,5; 16,7 (Junia), 1 Kor 7,36–38; 11,10; 14,34–35 und 2 Kor 5,21.
+- **Zusammenfassungen darüber geprüft:** «Briefe des Paulus» nennt jetzt Tod und Auferweckung Christi, Gottes Gnade und den Dienst des Paulus, «Neues Testament» auch Tod und Auferstehung Jesu. Die früheren Fassungen bleiben erhalten.
+- **Regeln ergänzt** ([VERDICHTUNG.md](docs/VERDICHTUNG.md)): Fragen, Verknüpfungen, Satzabbrüche, Ironie sowie «ich» und «wir» in Briefen.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Büchern fehlen noch.
+
 ## v1.29 — 2026-12-28 — 1. und 2. Petrus, Judas und Offenbarung übersetzt
 
 - **1. Petrus, 2. Petrus, Judas und die Offenbarung ganz aus dem Griechischen übersetzt**, in Hochdeutsch und Züritüütsch: 595 Verse in 93 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Damit sind zwanzig ganze Bücher in der App lesbar.
