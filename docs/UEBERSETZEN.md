@@ -97,7 +97,7 @@ Sie fassen zusammen, wie die zwölf ersten Bücher übersetzt sind. Abweichen da
 - Die Erzählform (wajjiqtol) steht im Präteritum. Das einleitende «und» wird in der Regel wiedergegeben («und», «da», «so», «aber»); Weglassen ist die Ausnahme, mit Vermerk in der Wortzuordnung.
 - Das Objektzeichen אֵת und einleitendes לֵאמֹר werden nicht übersetzt; das Werkzeug vermerkt es.
 - Gelesene Form (Qere) im Text, geschriebene Form (Ketiv) im Entscheid, wenn sie den Sinn ändert.
-- הִנֵּה ist in der Erzählung «siehe» / «lueg», in der direkten Rede nach der Zahl der Angesprochenen «sieh» / «seht», Mundart «lueg» / «lueged», wie ἰδού bei Lukas und in der Apostelgeschichte. Wo es nur einen Befund einführt, passt auch «zeigt sich» (so 3. Mose 13–14). 1. und 2. Mose folgen dieser Regel meist, 4. Mose hat noch überall «siehe».
+- הִנֵּה ist in der Erzählung «siehe» / «lueg», in der direkten Rede nach der Zahl der Angesprochenen «sieh» / «seht», Mundart «lueg» / «lueged», wie ἰδού bei Lukas und in der Apostelgeschichte. Wo es nur einen Befund einführt, passt auch «zeigt sich» (so 3. Mose 13–14). Ist niemand Bestimmtes angesprochen, bleibt «siehe» / «lueg» (4. Mose 23,9; 25,12).
 
 **Neues Testament**
 - καί und δέ werden in der Regel wiedergegeben («und», «aber», «da»); Weglassen ist die Ausnahme, mit Vermerk in der Wortzuordnung. ὅτι vor direkter Rede bleibt unübersetzt (Doppelpunkt), mit Vermerk.

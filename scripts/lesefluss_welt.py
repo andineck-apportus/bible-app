@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Menschen, Orte und Zeit für die App: baut w/welt.json.gz und w/<BUCH>.json.gz nach build/bible (aufgerufen von
 scripts/build_app.py). Quellen: app/lesefluss/welt/ (Personen, Familien, Orte, Epochentexte: Entwurf, fachlich ungeprüft),
-data/figures (Beschreibungen), epochen.json, ortsdaten.json (OpenBible.info CC BY 4.0,
-Karte: Natural Earth), Pakete b/… und l/de/… (Eigennamen im Urtext, Hintergrund, Parallelstellen).
+data/figures (Beschreibungen; Gruppen, Wesen und Orte), epochen.json, ortsdaten.json (OpenBible.info CC BY 4.0,
+Karte: Natural Earth), Pakete b/… und l/de/… (Hintergrund, Parallelstellen). Wer in welchem Vers vorkommt, sagen die
+Eigennamen des Urtexts (scripts/eigennamen.py), im Alten wie im Neuen Testament.
 Der Stammbaum wird gegen den eigenen Bibeltext geprüft: Mt 1,2–16, Lk 3,23–38 und Rut 4,18–22 müssen Namen für Namen aufgehen.
 """
 import collections
@@ -12,13 +13,10 @@ import math
 import pathlib
 import re
 
+import eigennamen
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 BAU = ROOT / "build/bible"
-# In einzelnen Büchern (Johannes) haben Eigennamen im Paket keine STEP-Kennung; dort gilt die griechische Grundform.
-LEMMA = {"Ναθαναήλ": "natanael", "Νικόδημος": "nikodemus", "Μάλχος": "malchus", "Κηφᾶς": "petrus", "Δίδυμος": "thomas"}
-# Hebräische Bücher: Namen im übersetzten Text. Nur eindeutige Personennamen (Juda ist in Rut meist das Land).
-AT_NAMEN = {"RUT": "rut noomi orpa boas elimelech machlon kiljon obed isai david perez tamar rahel lea hezron ram amminadab nachschon salmon",
-            "JON": "jona", "OBA": "obadja"}
 # Abweichende Namensformen im Text der Geschlechtsregister
 FORM = {"asa": "Asaf", "amon": "Amos", "jojachin": "Jechonja", "obed": "Jobel|Obed", "salmon": "Salmon|Salma|Sala"}
 
@@ -35,12 +33,15 @@ def schreib(name, d):
 
 
 def personen(lexikon, ortnr, epochen):
-    P, kennung = {}, collections.defaultdict(list)
+    """Menschen aus personen.txt (mit Familie) und aus data/figures (mit world: Einzelne, Gruppen, Wesen) und ihr Vorkommen im Urtext."""
+    P, Z = {}, eigennamen.Zuordnung()
 
-    def merke(pid, feld):
-        for k in filter(None, feld.split(",")):
-            code, _, ref = k.partition("@")
-            kennung[code].append((ref, pid))
+    def merke(pid, feld, fig=None):
+        k = [x for x in feld.split(",") if x]
+        codes = [x for x in k if eigennamen.CODE.fullmatch(x)]
+        m = (fig or {}).get("mentions") or {}
+        Z.merke(pid, codes + m.get("strong", []), [x for x in k if x not in codes] + m.get("refs", []))
+    art = lambda f: {"group": "g", "being": "w"}.get(f["kind"], "")   # Gruppe, Wesen; sonst ein einzelner Mensch
     zeilen = (ROOT / "app/lesefluss/welt/personen.txt").read_text(encoding="utf-8").splitlines()
     for z in zeilen:
         if not z or z[0] in "#@":
@@ -49,13 +50,16 @@ def personen(lexikon, ortnr, epochen):
         assert pid not in P, f"doppelt: {pid}"
         assert not ep or ep in epochen, f"{pid}: Epoche {ep}"
         assert not ort or ort in ortnr, f"{pid}: Ort {ort}"
-        assert not fig or fig in lexikon, f"{pid}: Bildlexikon {fig}"
+        assert not fig or fig in lexikon, f"{pid}: Datensatz FIG-{fig} fehlt"
+        assert not text or not fig or "mentions" not in lexikon[fig], f"{pid}: Text steht im Datensatz FIG-{fig}"
         assert text or fig, f"{pid}: ohne Beschreibung"
         q = partner.split(",") if partner else []
         P[pid] = {"n": name, "g": g, "v": [x.partition(":")[::2] for x in vater.split(";") if x], "m": mutter, "e": ep,
-                  "o": ortnr.get(ort, -1), "r": ref, "t": text or lexikon[fig],
+                  "o": ortnr.get(ort, -1), "r": ref, "t": text or lexikon[fig]["identity_de"],
                   "p": [x for x in q if x[0] != "~"], "s": [x[1:] for x in q if x[0] == "~"]}
-        merke(pid, step)
+        if fig and (a := art(lexikon[fig])):
+            P[pid]["a"] = a
+        merke(pid, step, lexikon.get(fig))
     for z in zeilen:
         if not z.startswith("@Lk "):
             continue
@@ -68,6 +72,19 @@ def personen(lexikon, ortnr, epochen):
                           "t": "Nur im Stammbaum bei Lukas genannt.", "p": [], "s": []}
                 merke(pid, step[0])
             davor = pid
+    for k, f in lexikon.items():
+        w = f.get("world") or {}
+        pid = w.get("person")
+        if not pid or "reference" not in w:   # ohne world: früheres Bildlexikon; nur person: steht mit Familie in personen.txt
+            assert not pid or pid in P, f"FIG-{k}: {pid} fehlt in personen.txt"
+            continue
+        assert pid not in P, f"FIG-{k}: {pid} steht schon in personen.txt"
+        assert (w["epoch"] in epochen or not w["epoch"]) and (not w.get("place") or w["place"] in ortnr), f"FIG-{k}: {w}"
+        P[pid] = {"n": f["names"]["de"], "g": w["gender"], "v": [(w["father"], "")] if w.get("father") else [], "m": w.get("mother", ""), "e": w["epoch"],
+                  "o": ortnr.get(w.get("place"), -1), "r": w["reference"], "t": f["identity_de"], "p": w.get("partner", []), "s": []}
+        if a := art(f):
+            P[pid]["a"] = a
+        merke(pid, "", f)
     for pid, p in P.items():
         p["v"] = [list(x) for x in p["v"]]
         for x in [v[0] for v in p["v"]] + [p["m"]] * bool(p["m"]) + p["p"] + p["s"]:
@@ -88,7 +105,7 @@ def personen(lexikon, ortnr, epochen):
         return {pid}.union(*(ahnen(v, (*weg, pid)) for v, _ in P[pid]["v"]), *([ahnen(P[pid]["m"], (*weg, pid))] if P[pid]["m"] else []))
     for pid in P:
         ahnen(pid)
-    return P, kennung
+    return P, Z
 
 
 def pruefe_linien(P, text):
@@ -122,9 +139,10 @@ HG_ORT = {"Betanien jenseits des Jordan": [("Betanien", 1)], "Syrien und die Dek
           "Josef von Arimatäa und die Bestattung am Rüsttag": [("Arimatäa", 0)], "Beten im Judentum damals": [], "Heuchler, Kammer, Heiden": []}
 
 
-def ortstexte(O, bg):
-    """Eigene Texte zu den Orten (app/lesefluss/welt/orte.txt) und Hintergrund, dessen Titel den Ort nennt. Jede genannte Stelle muss den
-    Ort nach OpenBible.info enthalten, ausser sie trägt «~»."""
+def ortstexte(O, bg, figuren):
+    """Eigene Texte zu den Orten (app/lesefluss/welt/orte.txt, sonst der Datensatz in data/figures) und Hintergrund, dessen Titel den Ort nennt.
+    Jede genannte Stelle muss den Ort nach OpenBible.info enthalten, ausser sie trägt «~». Dazu Schauplätze: Verse, in denen etwas an einem Ort
+    geschieht, ohne dass sein Name fällt, und Orte ohne bekannte Lage (Eden, die Wohnung in der Wüste)."""
     nach, stellen, T = collections.defaultdict(list), collections.defaultdict(set), {}
     for i, o in enumerate(O["orte"]):
         nach[o[0]].append(i)
@@ -146,6 +164,18 @@ def ortstexte(O, bg):
         for i in ids:
             assert i not in T, f"doppelt: {k}"
             T[i] = {"h": heute, "t": text, "e": e}
+    ohne, schau = [], collections.defaultdict(list)
+    for f in figuren:
+        ids = [nach[n][int(nr or 0)] for n, _, nr in (x.partition("#") for x in f.get("geo", []))]
+        for i in ids:
+            T.setdefault(i, {"h": "", "t": f["identity_de"], "e": []})
+        if not ids:
+            ids = [len(O["orte"]) + len(ohne)]
+            ohne.append({"n": f["names"]["de"], "t": f["identity_de"]})
+        for ref in f.get("mentions", {}).get("refs", []):
+            for v in eigennamen.bereich(ref):
+                kap, _, vers = v.rpartition(".")
+                schau[kap] += [[int(vers), i] for i in ids[:1] if i not in {x[1] for x in schau[kap] if x[0] == int(vers)} and [int(vers), i] not in O["verse"].get(kap, [])]
     H = {}
     for topic, x in bg.items():
         if topic in HG_ORT:
@@ -154,7 +184,7 @@ def ortstexte(O, bg):
             ids = [i for n, L in nach.items() if re.search(rf"\b{re.escape(n)}\b", topic) for i in L if i in T or len(L) == 1]
         for i in ids:
             H.setdefault(i, []).append(topic)
-    return T, H
+    return T, H, ohne, schau
 
 
 RAHMEN = (-14.0, -14.0, 82.0, 66.0)   # lon/lat der Karte: weit mehr als die Orte der Bibel, damit beim Herauszoomen nichts abgeschnitten ist
@@ -457,11 +487,13 @@ def heutige(orte, karte):
 
 
 def baue(d):
-    lex = {}
-    for p in (ROOT / "data/figures").glob("FIG-*.json"):
+    lex, figorte = {}, []
+    for p in sorted((ROOT / "data/figures").glob("FIG-*.json")):
         x = json.loads(p.read_text(encoding="utf-8"))
-        if x.get("kind") in ("person", "divine"):
-            lex[p.stem[4:]] = x.get("identity_de") or ""
+        if x.get("kind") in ("person", "divine", "group", "being"):
+            lex[p.stem[4:]] = x
+        elif x["kind"] == "place" and ("geo" in x or "mentions" in x):
+            figorte.append(x)
     O = d["orte"]
     ortnr = {}
     for i, o in enumerate(O["orte"]):
@@ -470,27 +502,12 @@ def baue(d):
     texte = json.loads((ROOT / "app/lesefluss/welt/zeit.json").read_text(encoding="utf-8"))
     zeit = [{"id": e["id"], "n": e["de"], "von": e.get("von"), "bis": e.get("bis"), "b": e["b"], **texte[e["id"]],
              "ev": [[x["jahr"], x["de"]] for x in zug["ereignisse"] if x["nach"] == e["id"]]} for e in zug["folge"] + zug["epochen"]]
-    P, kennung = personen(lex, ortnr, {e["id"] for e in zeit})
+    P, wo = personen(lex, ortnr, {e["id"] for e in zeit})
     buecher = sorted({u["range"][:3] for u in d["sections"]})
     pak = {b: {"relations": [], "bg": []} | lies(BAU / f"b/{b}.json.gz") for b in buecher}   # frisch übersetzte Bücher haben beides noch nicht
     text = {b: lies(BAU / f"l/de/{b}.json.gz")["layer"]["text"] for b in buecher}
     mt, lk = pruefe_linien(P, text)
-    vers = {b: collections.defaultdict(list) for b in buecher}
-    for b in buecher:
-        if b in AT_NAMEN:
-            for ref, t in text[b].items():
-                for pid in AT_NAMEN[b].split():
-                    if any(re.search(rf"\b{n}s?\b", t) for n in FORM.get(pid, P[pid]["n"]).split("|")):
-                        vers[b][ref].append(pid)
-            continue
-        for w in pak[b]["words"]:
-            code = ((w.get("lx") or {}).get("t") or "").removeprefix("TG")
-            treffer = [pid for r, pid in kennung.get(code, []) if not r or r == w["ref"]]
-            if not treffer and (w.get("mac") or {}).get("lemma") in LEMMA and (w["mac"].get("subtype") == "proper"):
-                treffer = [LEMMA[w["mac"]["lemma"]]]
-            for pid in treffer:
-                if pid not in vers[b][w["ref"]]:
-                    vers[b][w["ref"]].append(pid)
+    vers = {b: wo.je_vers(b, sorted(text[b], key=lambda r: tuple(map(int, r.split(".")[1:])))) for b in buecher}
     for b in buecher:
         for ref, ids in vers[b].items():
             for pid in ids:
@@ -539,7 +556,7 @@ def baue(d):
         zg = zeugen(b)
         groesse[b] = schreib(b, {"p": vers[b], "q": zg, "e": {r: t for r, t in zusatz.items() if r[:3] == b}, "x": fremd, "b": [kurz(x) for x in ueber if x.get("book") == b or x["scope"] == "testament" and x["testament"] == nt]})
     hg = {x["topic"]: kurz(x) for b in buecher for x in pak[b]["bg"]} | {x["topic"]: kurz(x) for x in ueber}
-    ot, oh = ortstexte(O, hg)
+    ot, oh, ohne, schau = ortstexte(O, hg, figorte)
     karte, R, G = grundkarte(O), reisen(O, P, {e["id"] for e in zeit}), gebiete(O, {e["id"] for e in zeit}, P)
     # Buch-Hintergrund für alle 66 Bücher auf der Seite des Buchs
     alle = {}
@@ -548,6 +565,7 @@ def baue(d):
             alle.setdefault(x["book"], []).append(kurz(x))
     schreib("buecher", alle)
     g = schreib("welt", {"p": P, "z": zeit, "r": R, "g": G, "fr": frauen(P), "sp": sprachen(O, {e["id"] for e in zeit}), "bz": bauzeit(O), "o": {k: O[k] for k in ("orte", "verse", "namen")} | karte
-                         | {"heute": heutige(O["orte"], karte), "t": ot, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
-    print(f"PASS: Welt: {len(P)} Menschen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte ({len(ot)} mit Text, {len(oh)} mit Hintergrund), {len(zeit)} Epochen, {len(R)} Reisen mit {sum(len(r['s']) for r in R)} Stationen, {g // 1000} kB; "
+                         | {"heute": heutige(O["orte"], karte), "t": ot, "ol": ohne, "sv": schau, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
+    art = collections.Counter(p.get("a", "") for p in P.values())
+    print(f"PASS: Welt: {art['']} Menschen, {art['g']} Gruppen, {art['w']} Wesen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte ({len(ot)} mit Text, {len(oh)} mit Hintergrund) und {len(ohne)} ohne bekannte Lage, {len(zeit)} Epochen, {len(R)} Reisen mit {sum(len(r['s']) for r in R)} Stationen, {g // 1000} kB; "
           f"Hintergrund aus Parallelstellen: {sum(1 for s in teile if nach[s])} Abschnitte verknüpft")
