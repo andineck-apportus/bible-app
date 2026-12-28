@@ -2,6 +2,11 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.39 — 2026-12-28 — Berichtigt: handelnde Menschen ohne Namen erscheinen jetzt wirklich
+
+- **In v1.38 angekündigt, aber in der App nicht zu sehen:** Die Angabe, wer im Abschnitt ohne Namen handelt, ging beim Aufteilen in Kapitelpakete verloren, und der Test dazu war zu weit gefasst. Jetzt steht zum Beispiel Paulus bei Apostelgeschichte 9,27 unter «Im selben Abschnitt»; der Test prüft genau diese Liste.
+- **Offline-Test** wartet auf den Inhalt statt auf eine feste Zeit; auf GitHub schlug er deshalb zweimal fehl.
+
 ## v1.38 — 2026-12-28 — Handelnde Menschen auch ohne Namen beim Abschnitt
 
 - **Wer im Abschnitt handelt oder spricht, steht jetzt da,** auch wenn der Text nur «er» oder «sie» sagt, zum Beispiel Paulus in Apostelgeschichte 9,26–31 oder Jesus in Markus 8,31–38. Quelle sind die Kernanalysen. Ausgenommen sind Briefe (dort wären es bei jedem Abschnitt Absender und Empfänger); Gott und der Heilige Geist stehen nur, wo der Text sie nennt.

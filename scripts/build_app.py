@@ -178,7 +178,7 @@ def teilen():
             hier = [s for s in S if s["b"] == b and s["a"][0] == c]
             ids, verse = {x for s in hier for x in (s["id"], s["unit"])}, {r for s in hier for r in s["verse"]}
             mein = lambda x: x["subject"] in ids or ids & set(x.get("subjects") or [])
-            K = {"z": {s["range"]: Z[s["range"]] for s in hier if s["range"] in Z}, "x": {s["id"]: W["x"][s["id"]] for s in hier if s["id"] in W["x"]},
+            K = {"z": {s["range"]: Z[s["range"]] for s in hier if s["range"] in Z}, "x": {s["id"]: W["x"][s["id"]] for s in hier if s["id"] in W["x"]}, "pa": {s["id"]: W["pa"][s["id"]] for s in hier if s["id"] in W["pa"]},
                  "xref": {r: [q[:2] for q in B["xref"][r]] for s in hier for r in s["verse"] if r in B.get("xref", {})},
                  "relations": [nur(x, "from", "to", "kind") for x in B.get("relations", []) if x["from"] in ids],
                  "core": {x["ref"]: nur(x, "id", "core", "gist", "mode", "moments", "proc") for x in B.get("core", []) if x["level"] == "section" and x["ref"] in {s["range"] for s in hier}},
