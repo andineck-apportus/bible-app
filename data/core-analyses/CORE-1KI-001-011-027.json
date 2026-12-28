@@ -94,7 +94,7 @@
         "1KI.1.46",
         "1KI.1.48"
        ],
-       "role": "steht in den Reden von Natan, Batseba, David und Jonatan, von Natans Rat bis zu Davids Lob; sagt, worum es geht"
+       "role": "steht in den Reden von Natan, Batseba, David und Jonatan, von Natans Rat bis zu Davids Lob"
       }
      ],
      "interpretation": [
@@ -181,10 +181,8 @@
     "features": {
      "text_forms": [
       {
-       "refs": [
-        "1KI.1.18"
-       ],
-       "note": "In 1,18 lesen die Septuaginta und der UBS-Bericht «und du» statt «und jetzt»."
+       "ref": "1KI.1.18",
+       "note": "Die Septuaginta liest «und du» statt «und jetzt»; der UBS-Bericht zieht diese Lesart vor."
       }
      ]
     },
@@ -263,7 +261,7 @@
       ]
      },
      {
-      "label": "Batseba: Israel wartet auf Davids Wort ↔ Natan: David hat ihm nichts mitgeteilt",
+      "label": "Batseba: Israel wartet auf Davids Wort ↔ Natan fragt, ob David es ihm nicht mitgeteilt hat",
       "ref": "1KI.1.20",
       "role": "Thronfolge",
       "links": [
@@ -325,9 +323,292 @@
    "fingerprint": "7516ebdbb4729100"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Natans Rat, Batsebas Rede und Natans Rede sind getrennt; was nur gefragt wird, steht als Frage. Dass von Davids Schwur vorher nicht erzählt wird, ist als Deutung gekennzeichnet. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur, Vergleich der Reden: Natans Satz in 1,27 steht wieder als Frage",
+   "Leitwort: «sagt, worum es geht» gestrichen, weil es eine Deutung ist",
+   "Textform zu 1,18: Die Septuaginta liest «und du», der UBS-Bericht zieht diese Lesart vor; vorher stand, auch der Bericht lese so"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Natans Rat – Batseba vor David – Natan vor David",
+       "range": "1KI.1.11-1KI.1.27",
+       "elements": [
+        {
+         "label": "Natan rät Batseba, zum König zu gehen",
+         "ref": "1KI.1.11-1KI.1.14",
+         "role": "Rat",
+         "child": "s2"
+        },
+        {
+         "label": "Batseba geht zu David in die Kammer, verneigt sich, und er fragt: «Was hast du?»",
+         "ref": "1KI.1.15-1KI.1.16",
+         "role": "Zugang"
+        },
+        {
+         "label": "Batsebas Rede",
+         "ref": "1KI.1.17-1KI.1.21",
+         "role": "erste Stimme",
+         "child": "s3"
+        },
+        {
+         "label": "Sie redet noch, da kommt der Prophet Natan und verneigt sich vor dem König",
+         "ref": "1KI.1.22-1KI.1.23",
+         "role": "Übergang"
+        },
+        {
+         "label": "Natans Rede",
+         "ref": "1KI.1.24-1KI.1.27",
+         "role": "zweite Stimme",
+         "child": "s4"
+        },
+        {
+         "label": "Querstruktur: was Batseba und was Natan sagt",
+         "ref": "1KI.1.17-1KI.1.27",
+         "role": "Vergleich der Reden",
+         "child": "s5"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-NATAN",
+          "to": "Batseba",
+          "refs": [
+           "1KI.1.11-1KI.1.14"
+          ]
+         },
+         {
+          "who": "Batseba",
+          "to": "FIG-DAVID",
+          "refs": [
+           "1KI.1.17-1KI.1.21"
+          ]
+         },
+         {
+          "who": "FIG-NATAN",
+          "to": "FIG-DAVID",
+          "refs": [
+           "1KI.1.24-1KI.1.27"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "auf dem Thron sitzen",
+          "refs": [
+           "1KI.1.13",
+           "1KI.1.17",
+           "1KI.1.20",
+           "1KI.1.24",
+           "1KI.1.27",
+           "1KI.1.30",
+           "1KI.1.35",
+           "1KI.1.46",
+           "1KI.1.48"
+          ],
+          "role": "steht in den Reden von Natan, Batseba, David und Jonatan, von Natans Rat bis zu Davids Lob; sagt, worum es geht"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "1KI.1.13",
+          "note": "Von einem solchen Schwur Davids wird vorher nicht erzählt; David bestätigt ihn in [[1KI.1.30]]."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "Lage – Rat – Absicht",
+       "range": "1KI.1.11-1KI.1.14",
+       "elements": [
+        {
+         "label": "Adonija ist König geworden, und David weiss es nicht",
+         "ref": "1KI.1.11",
+         "role": "Lage"
+        },
+        {
+         "label": "→ Batseba soll ihr Leben und das Leben ihres Sohnes Salomo retten",
+         "ref": "1KI.1.12",
+         "role": "Zweck"
+        },
+        {
+         "label": "→ sie soll David fragen: Hat er nicht geschworen, dass Salomo nach ihm König wird?",
+         "ref": "1KI.1.13",
+         "role": "Auftrag"
+        },
+        {
+         "label": "→ Natan will nach ihr hineinkommen und ihre Worte bestätigen",
+         "ref": "1KI.1.14",
+         "role": "Zusage"
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "ref": "1KI.1.14",
+          "kind": "Ankündigung",
+          "note": "Natan kündigt an, was er in 1,22–27 tut."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "argument",
+       "subtype": "Schwur – Bruch – Erwartung – Gefahr",
+       "range": "1KI.1.17-1KI.1.21",
+       "elements": [
+        {
+         "label": "David hat bei JHWH geschworen: «Dein Sohn Salomo wird nach mir König werden»",
+         "ref": "1KI.1.17",
+         "role": "Schwur"
+        },
+        {
+         "label": "Adonija ist König geworden, und David weiss es nicht",
+         "ref": "1KI.1.18",
+         "role": "Widerspruch"
+        },
+        {
+         "label": "Adonija hat Tiere geschlachtet und die Söhne des Königs, Abjatar und Joab eingeladen, Salomo nicht",
+         "ref": "1KI.1.19",
+         "role": "Beleg"
+        },
+        {
+         "label": "Ganz Israel wartet darauf, dass David mitteilt, wer nach ihm auf dem Thron sitzen wird",
+         "ref": "1KI.1.20",
+         "role": "Erwartung"
+        },
+        {
+         "label": "Wenn David gestorben ist, werden Batseba und Salomo als Schuldige dastehen",
+         "ref": "1KI.1.21",
+         "role": "Gefahr"
+        }
+       ],
+       "features": {
+        "text_forms": [
+         {
+          "refs": [
+           "1KI.1.18"
+          ],
+          "note": "In 1,18 lesen die Septuaginta und der UBS-Bericht «und du» statt «und jetzt»."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s4",
+       "pattern": "dialogue",
+       "subtype": "Fragen und Bericht",
+       "range": "1KI.1.24-1KI.1.27",
+       "elements": [
+        {
+         "label": "Frage: Hat David gesagt, Adonija werde nach ihm König?",
+         "ref": "1KI.1.24",
+         "role": "Frage"
+        },
+        {
+         "label": "Bericht: Adonija hat geschlachtet und eingeladen; die Gäste sagen: «Es lebe König Adonija!»",
+         "ref": "1KI.1.25",
+         "role": "Bericht"
+        },
+        {
+         "label": "Nicht eingeladen: Natan selbst, Zadok, Benaja und Salomo",
+         "ref": "1KI.1.26",
+         "role": "Bericht"
+        },
+        {
+         "label": "Frage: Ist das vom König ausgegangen, ohne dass er es seinem Knecht mitgeteilt hat?",
+         "ref": "1KI.1.27",
+         "role": "Frage"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-NATAN",
+          "to": "FIG-DAVID",
+          "refs": [
+           "1KI.1.24-1KI.1.27"
+          ]
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      },
+      {
+       "id": "s5",
+       "pattern": "parallel",
+       "subtype": "Batseba ↔ Natan",
+       "range": "1KI.1.17-1KI.1.27",
+       "elements": [
+        {
+         "label": "Batseba: David hat geschworen, dass Salomo König wird ↔ Natan: Hat David gesagt, dass Adonija König wird?",
+         "ref": "1KI.1.17",
+         "role": "Nachfolge",
+         "links": [
+          "1KI.1.24"
+         ]
+        },
+        {
+         "label": "Batseba: eingeladen sind die Söhne des Königs, Abjatar und Joab ↔ Natan: die Söhne des Königs, die Heerführer und Abjatar",
+         "ref": "1KI.1.19",
+         "role": "Gäste",
+         "links": [
+          "1KI.1.25"
+         ]
+        },
+        {
+         "label": "Batseba: nicht eingeladen ist Salomo ↔ Natan: er selbst, Zadok, Benaja und Salomo",
+         "ref": "1KI.1.19",
+         "role": "Übergangene",
+         "links": [
+          "1KI.1.26"
+         ]
+        },
+        {
+         "label": "Batseba: Israel wartet auf Davids Wort ↔ Natan: David hat ihm nichts mitgeteilt",
+         "ref": "1KI.1.20",
+         "role": "Thronfolge",
+         "links": [
+          "1KI.1.27"
+         ]
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

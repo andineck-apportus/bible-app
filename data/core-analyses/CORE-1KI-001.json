@@ -14,7 +14,7 @@
   "CORE-1KI-001-041-053"
  ],
  "core_de": "König David ist alt, und Adonija will König werden; Batseba und Natan reden mit David, und David lässt noch am selben Tag Salomo zum König salben. Adonija hält sich am Altar fest, und Salomo schickt ihn unter einer Bedingung nach Hause.",
- "gist_de": "Adonija will König werden, aber Batseba und Natan reden mit David, und der alte König lässt Salomo zum König salben; Adonija sucht Schutz am Altar.",
+ "gist_de": "Adonija will König werden; Batseba und Natan reden mit David, und der alte König lässt Salomo zum König salben; Adonija sucht Schutz am Altar.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -75,7 +75,7 @@
         "1KI.1.46",
         "1KI.1.48"
        ],
-       "role": "steht in den Reden von Natan, Batseba, David und Jonatan, von Natans Rat bis zu Davids Lob; sagt, worum es geht"
+       "role": "steht in den Reden von Natan, Batseba, David und Jonatan, von Natans Rat bis zu Davids Lob"
       }
      ]
     },
@@ -185,11 +185,11 @@
   },
   {
    "record": "CORE-1KI-001-005-010",
-   "fingerprint": "e90defae9cacbaf6"
+   "fingerprint": "6f43540b12d602ea"
   },
   {
    "record": "CORE-1KI-001-011-027",
-   "fingerprint": "a679c61ff815ff77"
+   "fingerprint": "0d0c1890f9024ed2"
   },
   {
    "record": "CORE-1KI-001-028-040",
@@ -200,9 +200,135 @@
    "fingerprint": "11bcc24c742ab739"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle fünf Abschnitte und die Hauptaussage sind in der Zusammenfassung enthalten; der Gegensatz Adonija ↔ Salomo ist am Text belegt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage für Leser: «aber» gestrichen, weil der Text diesen Zusammenhang nicht nennt; in beiden Sprachen",
+   "Leitwort: «sagt, worum es geht» gestrichen, weil es eine Deutung ist"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "Adonija will König werden, aber Batseba und Natan reden mit David, und der alte König lässt Salomo zum König salben; Adonija sucht Schutz am Altar.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "der alte König – Anspruch – zwei Reden – Salbung – Zuflucht",
+       "range": "1KI.1.1-1KI.1.53",
+       "elements": [
+        {
+         "label": "David ist alt; Abischag wird seine Pflegerin",
+         "ref": "1KI.1.1-1KI.1.4",
+         "role": "Abschnitt: Ausgangslage"
+        },
+        {
+         "label": "Adonija will König werden und lädt zum Mahl ein",
+         "ref": "1KI.1.5-1KI.1.10",
+         "role": "Abschnitt: Anspruch"
+        },
+        {
+         "label": "Batseba und Natan reden mit David",
+         "ref": "1KI.1.11-1KI.1.27",
+         "role": "Abschnitt: zwei Reden"
+        },
+        {
+         "label": "David schwört und lässt Salomo zum König salben",
+         "ref": "1KI.1.28-1KI.1.40",
+         "role": "Abschnitt: Entscheid und Salbung"
+        },
+        {
+         "label": "Adonija erfährt es und hält sich am Altar fest; Salomo nennt eine Bedingung",
+         "ref": "1KI.1.41-1KI.1.53",
+         "role": "Abschnitt: Zuflucht"
+        },
+        {
+         "label": "Querstruktur: Adonija und Salomo",
+         "ref": "1KI.1.5-1KI.1.53",
+         "role": "Gegensatz",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "auf dem Thron sitzen",
+          "refs": [
+           "1KI.1.13",
+           "1KI.1.17",
+           "1KI.1.20",
+           "1KI.1.24",
+           "1KI.1.27",
+           "1KI.1.30",
+           "1KI.1.35",
+           "1KI.1.46",
+           "1KI.1.48"
+          ],
+          "role": "steht in den Reden von Natan, Batseba, David und Jonatan, von Natans Rat bis zu Davids Lob; sagt, worum es geht"
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Adonija ↔ Salomo",
+       "range": "1KI.1.5-1KI.1.53",
+       "elements": [
+        {
+         "label": "Adonija sagt selbst: «Ich werde König!» ↔ David bestimmt Salomo mit einem Schwur",
+         "ref": "1KI.1.5",
+         "role": "Anspruch",
+         "links": [
+          "1KI.1.30"
+         ]
+        },
+        {
+         "label": "Adonijas Gäste sagen: «Es lebe König Adonija!» ↔ das ganze Volk sagt: «Es lebe König Salomo!»",
+         "ref": "1KI.1.25",
+         "role": "Ruf",
+         "links": [
+          "1KI.1.39"
+         ]
+        },
+        {
+         "label": "Joab und Abjatar für Adonija ↔ Zadok, Natan und Benaja führen Salomo zum Gihon",
+         "ref": "1KI.1.7",
+         "role": "Helfer",
+         "links": [
+          "1KI.1.38"
+         ]
+        },
+        {
+         "label": "Adonija hält sich am Altar fest ↔ Salomo sitzt auf dem Thron",
+         "ref": "1KI.1.50",
+         "role": "Ausgang",
+         "links": [
+          "1KI.1.46"
+         ]
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
