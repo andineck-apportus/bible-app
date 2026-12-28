@@ -1,0 +1,149 @@
+{
+ "id": "CORE-NUM-029-012-016",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.29.12-NUM.29.16",
+ "target": "TU-NUM-029-012-016",
+ "core_de": "Am fünfzehnten Tag des siebten Monats soll ein Fest von sieben Tagen für JHWH beginnen, mit einer heiligen Zusammenkunft, ohne Werktagsarbeit und mit eigenen Opfern, am ersten Tag 13 Stiere, zwei Widder und 14 Lämmer als Brandopfer.",
+ "gist_de": "Am fünfzehnten Tag soll ein Fest von sieben Tagen beginnen, mit 13 Stieren, zwei Widdern und 14 Lämmern als Brandopfer.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Tag – was gilt – was dargebracht werden soll",
+    "range": "NUM.29.12-NUM.29.16",
+    "elements": [
+     {
+      "label": "fünfzehnter Tag des siebten Monats: Beginn eines Festes von sieben Tagen für JHWH",
+      "ref": "NUM.29.12",
+      "role": "Tag"
+     },
+     {
+      "label": "heilige Zusammenkunft, keine Werktagsarbeit",
+      "ref": "NUM.29.12",
+      "role": "Was gilt"
+     },
+     {
+      "label": "die Opfer des ersten Tages",
+      "ref": "NUM.29.13-NUM.29.16",
+      "role": "Opfer",
+      "child": "s2"
+     },
+     {
+      "label": "zusätzlich zum ständigen Brandopfer, seinem Speiseopfer und seinem Trankopfer",
+      "ref": "NUM.29.16",
+      "role": "Zusätzlich"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "NUM.29.12-NUM.29.16"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Gebot",
+       "ref": "NUM.29.12-NUM.29.16"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "NUM.29.12",
+       "kind": "gleiches Fest",
+       "note": "In [[LEV.23.34]] heisst es Laubhüttenfest."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "register",
+    "subtype": "Opfer des ersten Tages",
+    "range": "NUM.29.13-NUM.29.16",
+    "elements": [
+     {
+      "label": "13 junge Stiere, zwei Widder, 14 einjährige Lämmer ohne Fehler",
+      "ref": "NUM.29.13",
+      "role": "Brandopfer"
+     },
+     {
+      "label": "Feinmehl mit Öl: drei Zehntel Efa für jeden Stier, zwei Zehntel für jeden Widder, ein Zehntel für jedes Lamm",
+      "ref": "NUM.29.14-NUM.29.15",
+      "role": "Speiseopfer"
+     },
+     {
+      "label": "ein Ziegenbock",
+      "ref": "NUM.29.16",
+      "role": "Sündopfer"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.29.12",
+   "text_de": "Ab dem fünfzehnten Tag sollen die Israeliten für JHWH sieben Tage lang ein Fest feiern.",
+   "reason_de": "Eröffnet das Fest (Kriterien 1 und 3).",
+   "keywords": [
+    "sieben Tage lang ein Fest feiern"
+   ]
+  },
+  {
+   "reference": "NUM.29.13-NUM.29.16",
+   "text_de": "Am ersten Tag des Festes sollen 13 Stiere, zwei Widder und 14 Lämmer dargebracht werden, dazu Speiseopfer und ein Ziegenbock als Sündopfer.",
+   "reason_de": "Die Opfer des Tages zählen als ein Moment (Kriterium 1).",
+   "keywords": [
+    "dreizehn junge Stiere, zwei Widder und vierzehn einjährige Lämmer",
+    "einen Ziegenbock als Sündopfer"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Den Namen des Festes nennt der Text nicht – als Querverweis in der Struktur"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.29.12-NUM.29.16",
+   "fingerprint": "e5b06998e99ceeca"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Fest von sieben Tagen und Opfer des ersten Tages stimmen; der Name des Festes steht nur als Querverweis. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "core_de: «mit den grössten Opfern» ersetzt, weil der Text keinen Vergleich zieht; die Zahlen gelten für den ersten Tag des Festes."
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "id": "CORE-NUM-030-009-016",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.30.9-NUM.30.16",
+ "target": "TU-NUM-030-009-016",
+ "core_de": "Gelübde von Witwen und Verstossenen gelten; Gelübde einer verheirateten Frau kann ihr Mann gelten lassen oder aufheben, aber nur an dem Tag, an dem er davon hört. Hebt er sie später auf, trägt er ihre Schuld.",
+ "gist_de": "Eine Witwe oder Verstossene ist an ihr Gelübde gebunden; das einer verheirateten Frau kann ihr Mann aufheben, aber nur an dem Tag, an dem er davon hört.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "Fälle, Grundsatz, Unterschrift",
+    "range": "NUM.30.9-NUM.30.16",
+    "elements": [
+     {
+      "label": "Witwe oder Verstossene: Alles, was sie sich auferlegt hat, gilt",
+      "ref": "NUM.30.9",
+      "role": "Fall"
+     },
+     {
+      "label": "Frau im Haus ihres Mannes",
+      "ref": "NUM.30.10-NUM.30.12",
+      "role": "Fall",
+      "child": "s2"
+     },
+     {
+      "label": "Gelübde und Schwur, die dazu verpflichten, sich selbst zu demütigen: Ihr Mann kann sie gelten lassen oder aufheben",
+      "ref": "NUM.30.13",
+      "role": "Grundsatz"
+     },
+     {
+      "label": "Wie lange der Mann entscheiden kann",
+      "ref": "NUM.30.14-NUM.30.15",
+      "role": "Frist",
+      "child": "s3"
+     },
+     {
+      "label": "Ordnungen JHWHs zwischen Mann und Frau und zwischen Vater und Tochter",
+      "ref": "NUM.30.16",
+      "role": "Unterschrift"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "Oberhäupter der Stämme der Israeliten",
+       "refs": [
+        "NUM.30.9-NUM.30.15"
+       ]
+      },
+      {
+       "who": "Erzähler",
+       "refs": [
+        "NUM.30.16"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Rechtssatz",
+       "ref": "NUM.30.9-NUM.30.15"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "zwei Zweige",
+    "range": "NUM.30.10-NUM.30.12",
+    "elements": [
+     {
+      "label": "Der Mann hört davon, schweigt und untersagt es nicht → alle Gelübde und Verpflichtungen gelten",
+      "ref": "NUM.30.10-NUM.30.11",
+      "role": "schweigt"
+     },
+     {
+      "label": "Der Mann hebt sie an dem Tag, an dem er es hört, ausdrücklich auf → nichts davon gilt; JHWH wird ihr vergeben",
+      "ref": "NUM.30.12",
+      "role": "hebt auf"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "zwei Zweige",
+    "range": "NUM.30.14-NUM.30.15",
+    "elements": [
+     {
+      "label": "Er schweigt beharrlich → er lässt alle ihre Gelübde oder Verpflichtungen gelten",
+      "ref": "NUM.30.14",
+      "role": "schweigt weiter"
+     },
+     {
+      "label": "Er hebt sie auf, nachdem er es gehört hat → er trägt ihre Schuld",
+      "ref": "NUM.30.15",
+      "role": "hebt später auf"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.30.9",
+   "text_de": "Was eine Witwe oder eine Verstossene sich auferlegt hat, gilt für sie.",
+   "reason_de": "Fall ohne Vater und Ehemann (Kriterium 1).",
+   "keywords": [
+    "einer Witwe und einer Verstossenen",
+    "gilt für sie"
+   ]
+  },
+  {
+   "reference": "NUM.30.10-NUM.30.13",
+   "text_de": "Hört der Mann von den Gelübden seiner Frau und schweigt, gelten sie; hebt er sie an dem Tag auf, gelten sie nicht, und JHWH wird ihr vergeben.",
+   "reason_de": "Beide Zweige und der Grundsatz (Kriterien 1 und 2).",
+   "keywords": [
+    "im Haus ihres Mannes",
+    "ausdrücklich aufhebt",
+    "ihr Mann kann es aufheben"
+   ]
+  },
+  {
+   "reference": "NUM.30.14-NUM.30.15",
+   "text_de": "Sein Schweigen lässt die Gelübde gelten; hebt er sie erst nachher auf, trägt er ihre Schuld.",
+   "reason_de": "Folge für den Mann (Kriterien 1 und 3).",
+   "keywords": [
+    "von einem Tag zum anderen beharrlich schweigt",
+    "dann trägt er ihre Schuld"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der zweimal gesagte Satz über das Schweigen (30,11.14) – in der Struktur als eigene Glieder erhalten"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.30.9-NUM.30.16",
+   "fingerprint": "4034b6cd3df1ab52"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle Fälle, der Grundsatz, die Frist und die Unterschrift stehen in der Struktur; Schuld beim Mann richtig zugeordnet. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "gist_de (beide Sprachen): «am selben Tag» → «an dem Tag, an dem er davon hört», weil offen blieb, welcher Tag gemeint ist."
+  ]
+ }
+}
