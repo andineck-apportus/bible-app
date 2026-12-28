@@ -9,7 +9,7 @@
 - **Offene Fragen bleiben sichtbar:** Wo der griechische Text mehrere Deutungen zulässt (z. B. «Glaube an Christus» oder «Treue Christi» im Galaterbrief, die Weisungen an Frauen in 1. Timotheus 2, die Mächte und Gewalten in Kolosser 2), nennt der Entscheid beim Vers die anderen Möglichkeiten.
 - **Regeln für Briefe** ([VERDICHTUNG.md](docs/VERDICHTUNG.md), Regeln 17–20): Jede Kurzfassung nennt die Handelnden und die Angesprochenen, ein angeführtes Schriftwort behält seinen Sprecher, das «wir» der Absender wird einheitlich wiedergegeben, und beim Kürzen kommt keine Begründung dazu, die der Text nicht hat. In der Mundart ist der Dativ «eme» festgelegt («mit eme reine Gwüsse»).
 - **Zusammenfassungen darüber geprüft:** «Briefe des Paulus» stützt sich jetzt auf alle dreizehn Briefe, «Hebräer bis Judas» und «Bibel» sind am Text nachgeführt; die früheren Fassungen bleiben erhalten.
-- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Büchern fehlen noch.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund gibt es erst zu den Büchern als Ganzes; Hintergrund zu den Abschnitten, Deutungen und Weiterdenken fehlen noch.
 
 ## v1.30 — 2026-12-28 — Römer, 1. und 2. Korinther übersetzt
 
@@ -19,7 +19,7 @@
 - **Strittige Auslegungen offen benannt,** im Entscheid beim Vers, unter anderem Röm 9,5; 16,7 (Junia), 1 Kor 7,36–38; 11,10; 14,34–35 und 2 Kor 5,21.
 - **Zusammenfassungen darüber geprüft:** «Briefe des Paulus» nennt jetzt Tod und Auferweckung Christi, Gottes Gnade für Juden und Heiden und den Dienst des Paulus; «Neues Testament» nennt neu Jesus als den Christus, seinen Tod und seine Auferstehung, das Reich Gottes und die Zeugen. Die früheren Fassungen bleiben erhalten.
 - **Regeln ergänzt** ([VERDICHTUNG.md](docs/VERDICHTUNG.md)): Fragen, Verknüpfungen, Satzabbrüche, Ironie sowie «ich» und «wir» in Briefen.
-- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Büchern fehlen noch.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund gibt es erst zu den Büchern als Ganzes; Hintergrund zu den Abschnitten, Deutungen und Weiterdenken fehlen noch.
 
 ## v1.29 — 2026-12-28 — 1. und 2. Petrus, Judas und Offenbarung übersetzt
 
