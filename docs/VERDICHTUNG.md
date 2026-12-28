@@ -127,6 +127,7 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
 - Verknüpfungen (aus 1. Korinther, 2026-12-28) stehen nur, wo der Text sie hat, in Zusammenfassung, `core_de`, `gist_de` und in den Rollen der
   Struktur: Ein Zweck («damit») wird nicht zur Folge («so dass», «so kann»), eine blosse Abfolge nicht zu Begründung oder Gegensatz («denn»,
   «darum», «aber»). «Nicht …, sondern …» stellt nur gegenüber, was der Text gegenüberstellt.
+- Ein Auftrag steht nicht als Tatsache und eine Ankündigung bleibt Zukunft, auch in den Beschriftungen des Aufbaus (`structure`, `label`).
 - Bricht ein Satz im Text ab ([[1CO.9.15]]), sagt die Zusammenfassung das und ergänzt ihn nicht. «Nicht …, damit» nur, wo eindeutig ist, dass
   der Zweck zum verneinten Verb gehört; sonst umstellen («Er verzichtet darauf, damit …»).
 - Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung. Grusslisten nennen im Abschnitt alle Namen in Gruppen,
