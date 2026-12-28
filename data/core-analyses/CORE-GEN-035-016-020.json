@@ -43,7 +43,7 @@
       "role": "Tod"
      },
      {
-      "label": "Jakob stellt auf ihrem Grab ein Steinmal auf, das bis heute so heisst",
+      "label": "Jakob stellt auf ihrem Grab ein Steinmal auf; es ist bis heute das Steinmal vom Grab Rahels",
       "ref": "GEN.35.20",
       "role": "Steinmal"
      }
@@ -154,11 +154,114 @@
   "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geburt, beide Namen, Tod und Grab am Text geprüft; Verknüpfungen stimmen.",
+  "changes_de": [
+   "Struktur 35,20: «das bis heute so heisst» stand nicht im Text; jetzt «es ist bis heute das Steinmal vom Grab Rahels»."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-28",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Geburt – Namen – Tod und Grab",
+       "range": "GEN.35.16-GEN.35.20",
+       "elements": [
+        {
+         "label": "Unterwegs, noch eine Strecke vor Efrata, kommt Rahel in die Wehen und hat eine schwere Geburt",
+         "ref": "GEN.35.16",
+         "role": "Geburt"
+        },
+        {
+         "label": "Die Hebamme sagt: «Fürchte dich nicht! Denn auch diesmal hast du einen Sohn.»",
+         "ref": "GEN.35.17",
+         "role": "Zuspruch"
+        },
+        {
+         "label": "Der Sohn bekommt zwei Namen",
+         "ref": "GEN.35.18",
+         "role": "Namen",
+         "child": "s2"
+        },
+        {
+         "label": "Rahel stirbt und wird am Weg nach Efrata begraben, das ist Betlehem",
+         "ref": "GEN.35.19",
+         "role": "Tod"
+        },
+        {
+         "label": "Jakob stellt auf ihrem Grab ein Steinmal auf, das bis heute so heisst",
+         "ref": "GEN.35.20",
+         "role": "Steinmal"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "die Hebamme",
+          "to": "FIG-RAHEL",
+          "refs": [
+           "GEN.35.17"
+          ]
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.30.24"
+          ],
+          "note": "Bei Josefs Geburt wünschte sich Rahel einen weiteren Sohn."
+         },
+         {
+          "refs": [
+           "GEN.48.7"
+          ],
+          "note": "Jakob erinnert sich an Rahels Tod und ihr Grab."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Zwei Namen",
+       "range": "GEN.35.18",
+       "elements": [
+        {
+         "label": "Rahel nennt ihn sterbend Ben-Oni",
+         "ref": "GEN.35.18",
+         "role": "Mutter"
+        },
+        {
+         "label": "Sein Vater nennt ihn Benjamin",
+         "ref": "GEN.35.18",
+         "role": "Vater"
+        }
+       ],
+       "features": {
+        "wordplay": [
+         {
+          "ref": "GEN.35.18",
+          "word": "Ben-Oni, Benjamin",
+          "note": "«Sohn meines Kummers» (möglich auch «Sohn meiner Kraft») und wohl «Sohn der rechten Seite» oder «Sohn des Südens»."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    },
     "persons": [
      "FIG-RAHEL",
      "FIG-JAKOB"

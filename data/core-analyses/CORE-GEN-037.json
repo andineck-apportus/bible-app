@@ -113,7 +113,7 @@
         "GEN.45.4-GEN.45.8",
         "GEN.50.20"
        ],
-       "note": "Später sagt Josef seinen Brüdern, Gott habe ihn vor ihnen hergeschickt."
+       "note": "Später sagt Josef seinen Brüdern, Gott habe ihn vor ihnen hergeschickt und das Böse, das sie planten, zum Guten geplant."
       }
      ]
     },
@@ -215,19 +215,19 @@
  "basis": [
   {
    "record": "CORE-GEN-037-001-011",
-   "fingerprint": "4e0f6b1510bed82d"
+   "fingerprint": "e851569cfc86a9ee"
   },
   {
    "record": "CORE-GEN-037-012-024",
-   "fingerprint": "d9601aab26e03401"
+   "fingerprint": "517931fe594a2711"
   },
   {
    "record": "CORE-GEN-037-025-030",
-   "fingerprint": "17c2f5411ecd1cc6"
+   "fingerprint": "902737da78b30c02"
   },
   {
    "record": "CORE-GEN-037-031-036",
-   "fingerprint": "75fe2ef553bee76e"
+   "fingerprint": "ccd3b5947640c82d"
   }
  ],
  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
@@ -236,11 +236,157 @@
   "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle vier Abschnitte sind mit ihrer Kernaussage enthalten; Vergleich von Ruben und Juda am Text geprüft; Verknüpfungen stimmen.",
+  "changes_de": [
+   "Querverweis 45,4–8 und 50,20: Der Hinweis gab nur die erste Stelle wieder; ergänzt, was in 50,20 steht."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-28",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Träume – Zisterne – Verkauf – Trauer",
+       "range": "GEN.37.1-GEN.37.36",
+       "elements": [
+        {
+         "label": "Jakob liebt Josef am meisten, Josef erzählt seine Träume, und seine Brüder hassen ihn",
+         "ref": "GEN.37.1-GEN.37.11",
+         "role": "Abschnitt: Träume"
+        },
+        {
+         "label": "Die Brüder wollen ihn töten; Ruben will ihn retten, und sie werfen ihn in die Zisterne",
+         "ref": "GEN.37.12-GEN.37.24",
+         "role": "Abschnitt: Zisterne"
+        },
+        {
+         "label": "Josef wird für zwanzig Silberstücke verkauft und nach Ägypten gebracht",
+         "ref": "GEN.37.25-GEN.37.30",
+         "role": "Abschnitt: Verkauf"
+        },
+        {
+         "label": "Jakob erkennt das Gewand und trauert; Josef wird an Potifar verkauft",
+         "ref": "GEN.37.31-GEN.37.36",
+         "role": "Abschnitt: Trauer"
+        },
+        {
+         "label": "Querstruktur: Ruben und Juda verhindern, dass Josef getötet wird",
+         "ref": "GEN.37.21-GEN.37.27",
+         "role": "Vergleich",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "hassen",
+          "refs": [
+           "GEN.37.4",
+           "GEN.37.5",
+           "GEN.37.8"
+          ],
+          "role": "dreimal, zweimal davon mit «noch mehr»: nach der Bevorzugung durch den Vater, nach der Ankündigung des ersten Traums und nach dem Traum"
+         },
+         {
+          "word": "Traum, Träumer",
+          "refs": [
+           "GEN.37.5",
+           "GEN.37.6",
+           "GEN.37.8",
+           "GEN.37.9",
+           "GEN.37.10",
+           "GEN.37.19",
+           "GEN.37.20"
+          ],
+          "role": "zuerst Josefs Erzählung, dann im Spott der Brüder, als sie ihn töten wollen"
+         },
+         {
+          "word": "Gewand",
+          "refs": [
+           "GEN.37.3",
+           "GEN.37.23",
+           "GEN.37.31",
+           "GEN.37.32",
+           "GEN.37.33"
+          ],
+          "role": "achtmal: Zeichen der Liebe des Vaters, dann den Brüdern in der Hand, in Blut getaucht und vom Vater erkannt"
+         },
+         {
+          "word": "Zisterne",
+          "refs": [
+           "GEN.37.20",
+           "GEN.37.22",
+           "GEN.37.24",
+           "GEN.37.28",
+           "GEN.37.29"
+          ],
+          "role": "siebenmal: im Plan der Brüder, in Rubens Vorschlag, als Ort Josefs und leer bei Rubens Rückkehr"
+         }
+        ],
+        "open_end": [
+         {
+          "ref": "GEN.37.36",
+          "note": "Josef lebt und ist bei Potifar; der Vater weiss es nicht. Die Erzählung geht in 39,1 weiter."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.45.4-GEN.45.8",
+           "GEN.50.20"
+          ],
+          "note": "Später sagt Josef seinen Brüdern, Gott habe ihn vor ihnen hergeschickt."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "parallel",
+       "subtype": "Ruben und Juda",
+       "range": "GEN.37.21-GEN.37.27",
+       "elements": [
+        {
+         "label": "Ruben: «Vergiesst kein Blut!» ↔ Juda: Was haben wir davon, wenn wir unseren Bruder töten und sein Blut zudecken?",
+         "ref": "GEN.37.22",
+         "role": "Blut",
+         "links": [
+          "GEN.37.26"
+         ]
+        },
+        {
+         "label": "Beide: nicht Hand an ihn legen",
+         "ref": "GEN.37.22",
+         "role": "Hand",
+         "links": [
+          "GEN.37.27"
+         ]
+        },
+        {
+         "label": "Ruben: in die Zisterne werfen, um ihn zum Vater zurückzubringen ↔ Juda: ihn den Ismaelitern verkaufen, denn er ist unser Bruder",
+         "ref": "GEN.37.22",
+         "role": "Vorschlag",
+         "links": [
+          "GEN.37.27"
+         ]
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    },
     "persons": [
      "FIG-JOSEF",
      "FIG-JAKOB"

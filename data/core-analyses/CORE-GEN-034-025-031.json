@@ -37,7 +37,7 @@
       "role": "Plünderung"
      },
      {
-      "label": "Jakob: Ihr habt mich ins Unglück gestürzt; wenn die Bewohner des Landes mich schlagen, werde ich mit meinem Haus ausgelöscht",
+      "label": "Jakob: Ihr habt mich ins Unglück gestürzt; wenn die Bewohner des Landes, die Kanaaniter und Perisiter, mich schlagen, werde ich mit meinem Haus ausgelöscht",
       "ref": "GEN.34.30",
       "role": "Vorwurf"
      },
@@ -157,7 +157,8 @@
   "FIG-MAENNER-SICHEM",
   "FIG-HAMOR",
   "FIG-SICHEM-SOHN-HAMORS",
-  "FIG-SOEHNE-JAKOBS"
+  "FIG-SOEHNE-JAKOBS",
+  "FIG-VOELKER-KANAANS"
  ],
  "places": [
   "FIG-ORT-SICHEM"
@@ -175,6 +176,15 @@
   "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Tötung, Plünderung, Vorwurf und offene Schlussfrage am Text geprüft; dass offen bleibt, wer «die Söhne Jakobs» in 34,27 sind, ist festgehalten.",
+  "changes_de": [
+   "Struktur 34,30: Kanaaniter und Perisiter genannt; Verknüpfung Völker Kanaans ergänzt.",
+   "Zusammenfassung (Züritüütsch): indirekte Rede «wärd er … usglöscht»."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-28",
@@ -183,6 +193,111 @@
     "persons": [
      "FIG-JAKOB"
     ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Tötung – Plünderung – Vorwurf und Frage",
+       "range": "GEN.34.25-GEN.34.31",
+       "elements": [
+        {
+         "label": "Am dritten Tag dringen Simeon und Levi in die Stadt ein und töten alles Männliche",
+         "ref": "GEN.34.25",
+         "role": "Tötung"
+        },
+        {
+         "label": "Sie töten auch Hamor und Sichem, holen Dina aus Sichems Haus und gehen weg",
+         "ref": "GEN.34.26",
+         "role": "Dina geholt"
+        },
+        {
+         "label": "Die Söhne Jakobs plündern die Stadt, weil man ihre Schwester geschändet hat, und nehmen Vieh, Reichtum, Kinder und Frauen mit",
+         "ref": "GEN.34.27-GEN.34.29",
+         "role": "Plünderung"
+        },
+        {
+         "label": "Jakob: Ihr habt mich ins Unglück gestürzt; wenn die Bewohner des Landes mich schlagen, werde ich mit meinem Haus ausgelöscht",
+         "ref": "GEN.34.30",
+         "role": "Vorwurf"
+        },
+        {
+         "label": "Simeon und Levi: «Darf er denn unsere Schwester wie eine Prostituierte behandeln?»",
+         "ref": "GEN.34.31",
+         "role": "Gegenfrage"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-JAKOB",
+          "to": "Simeon und Levi",
+          "refs": [
+           "GEN.34.30"
+          ]
+         },
+         {
+          "who": "Simeon und Levi",
+          "to": "FIG-JAKOB",
+          "refs": [
+           "GEN.34.31"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "schänden",
+          "refs": [
+           "GEN.34.5",
+           "GEN.34.13",
+           "GEN.34.27"
+          ],
+          "role": "dreimal im Bericht des Erzählers: was Jakob hört, warum die Brüder mit Betrug antworten und warum sie die Stadt plündern"
+         },
+         {
+          "word": "Schwester",
+          "refs": [
+           "GEN.34.13",
+           "GEN.34.14",
+           "GEN.34.27",
+           "GEN.34.31"
+          ],
+          "role": "viermal, immer im Zusammenhang mit dem, was die Brüder tun oder sagen, zuletzt in ihrer Frage an Jakob"
+         }
+        ],
+        "open_end": [
+         {
+          "ref": "GEN.34.31",
+          "note": "Die Erzählung endet mit der Frage; eine Antwort Jakobs steht nicht da."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "GEN.34.25-GEN.34.31",
+          "note": "Der Erzähler beurteilt die Tötung und die Plünderung hier nicht mit eigenen Worten; Jakobs Vorwurf und die Frage der Brüder stehen nebeneinander."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.49.5-GEN.49.7"
+          ],
+          "note": "Vor seinem Tod verflucht Jakob den Zorn Simeons und Levis."
+         },
+         {
+          "refs": [
+           "GEN.35.5"
+          ],
+          "note": "Die Städte ringsum verfolgen Jakobs Söhne nicht, weil ein Schrecken Gottes über sie kommt."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      }
+     ]
+    },
     "places": []
    }
   }

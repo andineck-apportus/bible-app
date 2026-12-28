@@ -27,7 +27,7 @@
       "role": "Überschrift"
      },
      {
-      "label": "Esaus Frauen und ihre Söhne",
+      "label": "Esaus Frauen, unter den Töchtern Kanaans genommen, und ihre Söhne",
       "ref": "GEN.36.2-GEN.36.5",
       "role": "Familie",
       "child": "s2"
@@ -152,7 +152,8 @@
   "FIG-ESAU",
   "FIG-ADA-OHOLIBAMA-BASEMAT",
   "FIG-ISMAEL",
-  "FIG-NACHKOMMEN-ESAUS"
+  "FIG-NACHKOMMEN-ESAUS",
+  "FIG-VOELKER-KANAANS"
  ],
  "places": [
   "FIG-ORT-KANAAN",
@@ -171,6 +172,15 @@
   "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Frauen, Söhne, Umzug und Grund am Text geprüft (Namen und Zuordnung); Querverweise nachgeschlagen.",
+  "changes_de": [
+   "Struktur und Zusammenfassung (beide Sprachen): Dass Esau seine Frauen unter den Töchtern Kanaans genommen hat (36,2), fehlte und ist ergänzt.",
+   "Verknüpfung: Völker Kanaans ergänzt (36,2)."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-28",
@@ -180,6 +190,115 @@
      "FIG-JAKOB",
      "FIG-GRUPPE-EDOM"
     ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Überschrift – Familie – Umzug – Wohnort",
+       "range": "GEN.36.1-GEN.36.8",
+       "elements": [
+        {
+         "label": "Das ist die Geschichte von Esau, das ist Edom",
+         "ref": "GEN.36.1",
+         "role": "Überschrift"
+        },
+        {
+         "label": "Esaus Frauen und ihre Söhne",
+         "ref": "GEN.36.2-GEN.36.5",
+         "role": "Familie",
+         "child": "s2"
+        },
+        {
+         "label": "Esau zieht mit allen Leuten und seinem ganzen Besitz weg von seinem Bruder Jakob",
+         "ref": "GEN.36.6",
+         "role": "Umzug"
+        },
+        {
+         "label": "Denn ihre Habe ist zu gross, um beieinander zu wohnen, und das Land kann sie nicht tragen",
+         "ref": "GEN.36.7",
+         "role": "Grund"
+        },
+        {
+         "label": "Esau wohnt im Gebirge Seir",
+         "ref": "GEN.36.8",
+         "role": "Wohnort"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Esau, das ist Edom",
+          "refs": [
+           "GEN.36.1",
+           "GEN.36.8",
+           "GEN.36.9",
+           "GEN.36.19",
+           "GEN.36.43"
+          ],
+          "role": "gliedert das Kapitel: am Anfang, vor der zweiten Überschrift, nach den Oberhäuptern der Söhne Esaus und als letzter Satz; in 36,9 und 36,43 heisst Esau der Stammvater Edoms"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.26.34",
+           "GEN.28.9"
+          ],
+          "note": "Dort heissen Esaus Frauen Judit, Basemat und Mahalat; der Lesetext gleicht das nicht aus."
+         },
+         {
+          "refs": [
+           "GEN.13.6"
+          ],
+          "note": "Aus dem gleichen Grund trennen sich Abram und Lot."
+         },
+         {
+          "refs": [
+           "GEN.32.3",
+           "GEN.33.16"
+          ],
+          "note": "Schon vor der Begegnung mit Jakob ist Esau in Seir; wie das zum Umzug hier passt, sagt der Text nicht."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "tree",
+       "subtype": "Esaus Frauen und Söhne",
+       "range": "GEN.36.2-GEN.36.5",
+       "elements": [
+        {
+         "label": "Ada, die Tochter des Hetiters Elon: Elifas",
+         "ref": "GEN.36.2",
+         "links": [
+          "GEN.36.4"
+         ]
+        },
+        {
+         "label": "Oholibama, die Tochter Anas, die Enkelin des Hiwiters Zibon: Jeusch, Jalam und Korach",
+         "ref": "GEN.36.2",
+         "links": [
+          "GEN.36.5"
+         ]
+        },
+        {
+         "label": "Basemat, die Tochter Ismaels, die Schwester Nebajots: Reguël",
+         "ref": "GEN.36.3",
+         "links": [
+          "GEN.36.4"
+         ]
+        }
+       ],
+       "visual": "tree",
+       "basis": "text"
+      }
+     ]
+    },
     "places": [
      "FIG-ORT-EDOM-GEBIRGE"
     ]
