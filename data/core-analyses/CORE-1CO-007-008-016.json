@@ -1,0 +1,245 @@
+{
+ "id": "CORE-1CO-007-008-016",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1CO.7.8-1CO.7.16",
+ "target": "TU-1CO-007-008-016",
+ "core_de": "Für Unverheiratete und Witwen ist es gut, so zu bleiben wie Paulus, und wenn sie sich nicht beherrschen, sollen sie heiraten; Verheiratete sollen sich nicht trennen, und einen ungläubigen Mann oder eine ungläubige Frau soll niemand entlassen, wenn dieser Teil einverstanden ist, zusammenzuleben.",
+ "gist_de": "Verheiratete sollen sich nicht trennen, und einen ungläubigen Mann oder eine ungläubige Frau soll niemand entlassen, wenn dieser Teil einverstanden ist, zusammenzuleben. Zum Frieden hat uns Gott berufen.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GEMEINDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "drei Gruppen, je mit Weisung und deren Herkunft",
+    "range": "1CO.7.8-1CO.7.16",
+    "elements": [
+     {
+      "label": "Unverheiratete und Witwen: gut, so zu bleiben wie Paulus; wenn sie sich nicht beherrschen, sollen sie heiraten",
+      "ref": "1CO.7.8-1CO.7.9",
+      "role": "1 – Paulus sagt"
+     },
+     {
+      "label": "Verheiratete: sich nicht trennen, die Frau nicht entlassen",
+      "ref": "1CO.7.10-1CO.7.11",
+      "role": "2 – der Herr gebietet",
+      "child": "s2"
+     },
+     {
+      "label": "Die Übrigen: Ehe mit einem ungläubigen Mann oder einer ungläubigen Frau",
+      "ref": "1CO.7.12-1CO.7.16",
+      "role": "3 – Paulus sagt, nicht der Herr",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GEMEINDE"
+      }
+     ],
+     "authority": [
+      {
+       "ref": "1CO.7.8",
+       "kind": "Paulus",
+       "note": "«sage ich»"
+      },
+      {
+       "ref": "1CO.7.10",
+       "kind": "der Herr",
+       "note": "«nicht ich, sondern der Herr»"
+      },
+      {
+       "ref": "1CO.7.12",
+       "kind": "Paulus",
+       "note": "«sage ich, nicht der Herr»"
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Gebot und Fall der Trennung",
+    "range": "1CO.7.10-1CO.7.11",
+    "elements": [
+     {
+      "label": "Eine Frau soll sich nicht von ihrem Mann trennen",
+      "ref": "1CO.7.10",
+      "role": "Gebot"
+     },
+     {
+      "label": "Trennt sie sich doch: unverheiratet bleiben oder sich mit ihrem Mann versöhnen",
+      "ref": "1CO.7.11",
+      "role": "wenn doch"
+     },
+     {
+      "label": "Ein Mann soll seine Frau nicht entlassen",
+      "ref": "1CO.7.11",
+      "role": "Gebot"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "einverstanden ↔ trennt sich",
+    "range": "1CO.7.12-1CO.7.16",
+    "elements": [
+     {
+      "label": "Der ungläubige Teil ist einverstanden, zusammenzuleben: nicht entlassen – für Bruder und Frau gleich gesagt",
+      "ref": "1CO.7.12-1CO.7.13",
+      "role": "Fall 1"
+     },
+     {
+      "label": "Denn der ungläubige Mann ist durch die Frau geheiligt, die ungläubige Frau durch den Bruder; sonst wären die Kinder unrein, nun aber sind sie heilig",
+      "ref": "1CO.7.14",
+      "role": "Grund"
+     },
+     {
+      "label": "Der Ungläubige trennt sich: Er soll sich trennen; der Bruder oder die Schwester ist nicht wie in Sklaverei gebunden",
+      "ref": "1CO.7.15",
+      "role": "Fall 2"
+     },
+     {
+      "label": "Zum Frieden aber hat uns Gott berufen",
+      "ref": "1CO.7.15",
+      "role": "Leitsatz"
+     },
+     {
+      "label": "Woher weisst du, Frau, woher weisst du, Mann, ob du den anderen retten wirst?",
+      "ref": "1CO.7.16",
+      "role": "Fragen ohne Antwort"
+     }
+    ],
+    "features": {
+     "open_end": [
+      {
+       "ref": "1CO.7.16",
+       "note": "Die beiden Fragen bleiben ohne Antwort."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1CO.7.8-1CO.7.9",
+   "text_de": "Den Unverheirateten und den Witwen sagt Paulus, es sei gut, so zu bleiben wie er; wenn sie sich aber nicht beherrschen, sollen sie heiraten.",
+   "reason_de": "Erste Gruppe, Anfang (Kriterium 3).",
+   "keywords": [
+    "Den Unverheirateten aber und den Witwen",
+    "sollen sie heiraten"
+   ]
+  },
+  {
+   "reference": "1CO.7.10-1CO.7.11",
+   "text_de": "Den Verheirateten gebietet der Herr: Eine Frau soll sich nicht von ihrem Mann trennen, und wenn sie sich doch trennt, soll sie unverheiratet bleiben oder sich mit ihm versöhnen; ein Mann soll seine Frau nicht entlassen.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); Gebot des Herrn (Kriterium 2).",
+   "keywords": [
+    "nicht ich, sondern der Herr",
+    "Eine Frau soll sich nicht von ihrem Mann trennen"
+   ]
+  },
+  {
+   "reference": "1CO.7.12-1CO.7.16",
+   "text_de": "Den Übrigen sagt Paulus, nicht der Herr: Einen ungläubigen Mann oder eine ungläubige Frau sollen sie nicht entlassen, wenn dieser Teil einverstanden ist, zusammenzuleben; trennt sich aber der Ungläubige, ist der Bruder oder die Schwester nicht wie in Sklaverei gebunden.",
+   "reason_de": "Dritte Gruppe mit beiden Fällen (Kriterien 1 und 3).",
+   "keywords": [
+    "sage ich, nicht der Herr",
+    "Wenn sich aber der Ungläubige trennt",
+    "Zum Frieden aber hat uns Gott berufen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Was «geheiligt» und «unrein» in 7,14 genau bedeuten – im Entscheid beim Vers",
+  "Ob die Fragen in 7,16 hoffen lassen oder warnen – im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GEMEINDE",
+  "FIG-GOTT",
+  "FIG-JESUS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1CO.7.8-1CO.7.16",
+   "fingerprint": "8dee1a240598fc2b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Die drei Gruppen, die Herkunft jeder Weisung (Paulus, der Herr, Paulus) und beide Fälle der Ehe mit einem ungläubigen Teil gegen 7,8–16 geprüft; die Fragen in 7,16 bleiben Fragen.",
+  "changes_de": [
+   "Kernaussage: Für Unverheiratete und Witwen «ist es gut», so zu bleiben (Text), nicht «sollen»; «entlassen» statt «trennen» beim ungläubigen Teil (7,12–13); «wenn» statt «solange»",
+   "Kurzfassung in beiden Sprachen ebenso berichtigt",
+   "Moment 2: der Fall der Trennung (7,11) ergänzt; Moment 3: «nicht der Herr» und «wie in Sklaverei» ergänzt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Unverheiratete und Witwen sollen so bleiben oder heiraten, wenn sie sich nicht beherrschen; Verheiratete sollen sich nicht trennen, auch nicht von einem ungläubigen Mann oder einer ungläubigen Frau, solange diese einverstanden sind, mit ihnen zusammenzuleben.",
+    "gist_de": "Verheiratete sollen sich nicht trennen, auch nicht von einem ungläubigen Mann oder einer ungläubigen Frau, die mit ihnen zusammenleben wollen. Zum Frieden hat uns Gott berufen.",
+    "moments": [
+     {
+      "reference": "1CO.7.8-1CO.7.9",
+      "text_de": "Den Unverheirateten und den Witwen sagt Paulus, es sei gut, so zu bleiben wie er; wenn sie sich aber nicht beherrschen, sollen sie heiraten.",
+      "reason_de": "Erste Gruppe, Anfang (Kriterium 3).",
+      "keywords": [
+       "Den Unverheirateten aber und den Witwen",
+       "sollen sie heiraten"
+      ]
+     },
+     {
+      "reference": "1CO.7.10-1CO.7.11",
+      "text_de": "Den Verheirateten gebietet der Herr: Eine Frau soll sich nicht von ihrem Mann trennen, und ein Mann soll seine Frau nicht entlassen.",
+      "reason_de": "Trägt die Kernaussage (Kriterium 1); Gebot des Herrn (Kriterium 2).",
+      "keywords": [
+       "nicht ich, sondern der Herr",
+       "Eine Frau soll sich nicht von ihrem Mann trennen"
+      ]
+     },
+     {
+      "reference": "1CO.7.12-1CO.7.16",
+      "text_de": "Den Übrigen sagt Paulus: Wer einen ungläubigen Mann oder eine ungläubige Frau hat und dieser Teil einverstanden ist, zusammenzuleben, soll ihn nicht entlassen; trennt sich aber der Ungläubige, ist der Bruder oder die Schwester nicht gebunden.",
+      "reason_de": "Dritte Gruppe mit beiden Fällen (Kriterien 1 und 3).",
+      "keywords": [
+       "sage ich, nicht der Herr",
+       "Wenn sich aber der Ungläubige trennt",
+       "Zum Frieden aber hat uns Gott berufen"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

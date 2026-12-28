@@ -1,0 +1,195 @@
+{
+ "id": "CORE-1CO-007-001-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1CO.7.1-1CO.7.7",
+ "target": "TU-1CO-007-001-007",
+ "core_de": "In der Ehe sollen Mann und Frau einander geben, was sie einander schulden, und sich einander nicht entziehen, ausser im gegenseitigen Einverständnis für eine Zeit; Paulus möchte, dass alle so sind wie er, aber jeder hat seine eigene Gnadengabe von Gott.",
+ "gist_de": "Mann und Frau sollen sich einander nicht entziehen, ausser im gegenseitigen Einverständnis für eine Zeit. Jeder hat seine eigene Gnadengabe von Gott.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GEMEINDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "argument",
+    "subtype": "Satz – Regel – Pflicht – Ausnahme – Wunsch",
+    "range": "1CO.7.1-1CO.7.7",
+    "elements": [
+     {
+      "label": "Es ist gut für einen Mann, eine Frau nicht zu berühren",
+      "ref": "1CO.7.1",
+      "role": "Ausgangspunkt"
+     },
+     {
+      "label": "Wegen der Fälle von Unzucht: jeder seine eigene Frau, jede ihren eigenen Mann",
+      "ref": "1CO.7.2",
+      "role": "Regel"
+     },
+     {
+      "label": "Was Mann und Frau einander schulden",
+      "ref": "1CO.7.3-1CO.7.4",
+      "role": "Pflicht auf beiden Seiten",
+      "child": "s2"
+     },
+     {
+      "label": "Sich einander nicht entziehen, ausser …",
+      "ref": "1CO.7.5",
+      "role": "Verbot mit Ausnahme",
+      "child": "s3"
+     },
+     {
+      "label": "Gesagt als Zugeständnis, nicht als Befehl",
+      "ref": "1CO.7.6",
+      "role": "Gewicht des Gesagten"
+     },
+     {
+      "label": "Paulus möchte, dass alle so sind wie er; aber jeder hat seine eigene Gnadengabe von Gott, der eine so, der andere so",
+      "ref": "1CO.7.7",
+      "role": "Wunsch und Grenze"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GEMEINDE"
+      }
+     ],
+     "authority": [
+      {
+       "ref": "1CO.7.6",
+       "kind": "Zugeständnis",
+       "note": "ausdrücklich nicht als Befehl"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "1CO.7.1",
+       "note": "Möglicherweise ein Satz aus dem Brief der Gemeinde; der Text kennzeichnet ihn nicht."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "gleiche Aussage für Mann und Frau",
+    "range": "1CO.7.3-1CO.7.4",
+    "elements": [
+     {
+      "label": "Der Mann soll der Frau geben, was er ihr schuldet ↔ ebenso die Frau dem Mann",
+      "ref": "1CO.7.3",
+      "role": "Pflicht"
+     },
+     {
+      "label": "Die Frau verfügt nicht über ihren eigenen Leib, sondern der Mann ↔ ebenso der Mann nicht über seinen, sondern die Frau",
+      "ref": "1CO.7.4",
+      "role": "Verfügung über den Leib"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Ausnahme mit drei Bestimmungen, dann «sonst»",
+    "range": "1CO.7.5",
+    "elements": [
+     {
+      "label": "Ausnahme: im gegenseitigen Einverständnis, für eine Zeit, damit sie für das Gebet frei sind und danach wieder zusammen sind",
+      "ref": "1CO.7.5",
+      "role": "Ausnahme"
+     },
+     {
+      "label": "Sonst könnte der Satan sie versuchen, weil ihnen die Selbstbeherrschung fehlt",
+      "ref": "1CO.7.5",
+      "role": "sonst"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1CO.7.1-1CO.7.2",
+   "text_de": "Es ist gut für einen Mann, eine Frau nicht zu berühren; aber wegen der Fälle von Unzucht soll jeder seine eigene Frau haben und jede ihren eigenen Mann.",
+   "reason_de": "Anfang und Anlass (Kriterium 3).",
+   "keywords": [
+    "Es ist gut für einen Mann, eine Frau nicht zu berühren",
+    "soll jeder seine eigene Frau haben"
+   ]
+  },
+  {
+   "reference": "1CO.7.3-1CO.7.5",
+   "text_de": "Mann und Frau sollen einander geben, was sie einander schulden, und sich einander nicht entziehen, ausser vielleicht im gegenseitigen Einverständnis für eine Zeit.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); für beide gleich gesagt (Kriterium 2).",
+   "keywords": [
+    "was er ihr schuldet",
+    "Entzieht euch einander nicht",
+    "im gegenseitigen Einverständnis"
+   ]
+  },
+  {
+   "reference": "1CO.7.6-1CO.7.7",
+   "text_de": "Paulus sagt es als Zugeständnis, nicht als Befehl; er möchte, dass alle so sind wie er, aber jeder hat seine eigene Gnadengabe von Gott.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "als Zugeständnis, nicht als Befehl",
+    "seine eigene Gnadengabe von Gott"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob 7,1 einen Satz aus dem Brief der Gemeinde aufnimmt – der Text kennzeichnet es nicht; im Entscheid beim Vers",
+  "Worauf sich «das» in 7,6 bezieht – im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GEMEINDE",
+  "FIG-GOTT",
+  "FIG-SATAN"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1CO.7.1-1CO.7.7",
+   "fingerprint": "ab371c9e501628d0"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ausgangssatz, Regel, Pflicht auf beiden Seiten, Ausnahme mit ihren Bestimmungen, Zugeständnis und Wunsch gegen 7,1–7 geprüft; die Aussagen für Mann und Frau sind gleich gewichtet, 7,1 ist nicht als Zitat ausgegeben.",
+  "changes_de": [
+   "Kernaussage: «aber» steht jetzt wie im Text zwischen dem Wunsch des Paulus und der eigenen Gnadengabe, nicht nach der Weisung für die Ehe"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "In der Ehe sollen Mann und Frau einander geben, was sie einander schulden, und sich einander nicht entziehen, ausser im gegenseitigen Einverständnis für eine Zeit; jeder aber hat seine eigene Gnadengabe von Gott."
+   }
+  }
+ ]
+}
