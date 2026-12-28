@@ -1,0 +1,790 @@
+[
+ {
+  "suffix": "ROM-001-001-007",
+  "level": "section",
+  "target": "TU-ROM-001-001-007",
+  "reference": "ROM.1.1-ROM.1.7",
+  "core_de": "Paulus, berufener Apostel, grüsst die Heiligen in Rom und nennt gleich zu Beginn sein Evangelium: Es handelt von Gottes Sohn Jesus Christus, und ihm gilt der Auftrag unter allen Völkern.",
+  "gist_de": "Paulus grüsst die Heiligen in Rom als Apostel für das Evangelium von Gottes Sohn Jesus Christus.",
+  "gsw": {
+   "gist_de": "De Paulus grüesst di Heilige z Rom als Apostel für s Evangelium vom Sohn vo Gott, vo Jesus Christus."
+  },
+  "mode": "letter",
+  "voice": {
+   "speaker": "FIG-PAULUS",
+   "addressee": "FIG-GRUPPE-GLAUBENDE"
+  },
+  "moments": [
+   {
+    "reference": "ROM.1.1",
+    "text_de": "Absender ist Paulus, Knecht Christi Jesu und berufener Apostel, ausgesondert für das Evangelium Gottes.",
+    "reason_de": "Anfang (Kriterium 3): wer schreibt und mit welchem Auftrag.",
+    "keywords": [
+     "Knecht Christi Jesu",
+     "berufener Apostel",
+     "ausgesondert für das Evangelium Gottes"
+    ]
+   },
+   {
+    "reference": "ROM.1.2-ROM.1.4",
+    "text_de": "Gott hat das Evangelium durch seine Propheten im Voraus verheissen; es handelt von seinem Sohn, nach dem Fleisch aus den Nachkommen Davids, nach dem Geist der Heiligkeit eingesetzt als Sohn Gottes in Kraft.",
+    "reason_de": "Trägt die Kernaussage (Kriterium 1): der Einschub in den Briefkopf sagt, wovon das Evangelium handelt.",
+    "keywords": [
+     "im Voraus verheissen",
+     "aus den Nachkommen Davids",
+     "Sohn Gottes in Kraft"
+    ]
+   },
+   {
+    "reference": "ROM.1.5-ROM.1.7",
+    "text_de": "Durch Jesus Christus hat Paulus Gnade und den Auftrag als Apostel empfangen für den Gehorsam des Glaubens unter allen Völkern; den Berufenen in Rom wünscht er Gnade und Frieden.",
+    "reason_de": "Ausgang (Kriterium 3): Auftrag, Empfänger und Gruss, die übrigen Glieder des Briefkopfs.",
+    "keywords": [
+     "Gehorsam des Glaubens unter allen Völkern",
+     "An alle, die in Rom sind",
+     "Gnade sei mit euch und Friede"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "«in heiligen Schriften» (1,2) wird nicht aufgeschlüsselt – der Text nennt keine einzelne Stelle",
+   "Offene Bedeutung von «Gehorsam des Glaubens» (1,5) und «Geist der Heiligkeit» (1,4) – steht im Entscheid beim Vers"
+  ],
+  "persons": [
+   "FIG-PAULUS",
+   "FIG-GRUPPE-GLAUBENDE",
+   "FIG-JESUS",
+   "FIG-GOTT",
+   "FIG-DAVID"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "form",
+     "form_type": "letter",
+     "subtype": "Briefkopf (Präskript), erweitert um das Evangelium",
+     "range": "ROM.1.1-ROM.1.7",
+     "elements": [
+      {
+       "label": "Absender: Paulus, Knecht Christi Jesu, berufener Apostel, ausgesondert für das Evangelium Gottes",
+       "ref": "ROM.1.1",
+       "role": "Absender"
+      },
+      {
+       "label": "Das Evangelium: im Voraus verheissen, vom Sohn Gottes",
+       "ref": "ROM.1.2-ROM.1.4",
+       "role": "Inhalt des Evangeliums",
+       "child": "s2"
+      },
+      {
+       "label": "Auftrag: Gnade und Auftrag als Apostel für den Gehorsam des Glaubens unter allen Völkern",
+       "ref": "ROM.1.5-ROM.1.6",
+       "role": "Auftrag"
+      },
+      {
+       "label": "Empfänger: alle in Rom, Geliebte Gottes, berufene Heilige",
+       "ref": "ROM.1.7",
+       "role": "Empfänger"
+      },
+      {
+       "label": "Gruss: Gnade und Friede von Gott, unserem Vater, und dem Herrn Jesus Christus",
+       "ref": "ROM.1.7",
+       "role": "Gruss"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-PAULUS",
+        "to": "FIG-GRUPPE-GLAUBENDE"
+       }
+      ],
+      "genre": [
+       {
+        "note": "Briefformular (Forschungsbegriff); hier nur der Briefkopf."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "berufen",
+        "refs": [
+         "ROM.1.1",
+         "ROM.1.6",
+         "ROM.1.7"
+        ],
+        "role": "verbindet Apostel und Empfänger"
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "subtype": "nach dem Fleisch ↔ nach dem Geist der Heiligkeit: zwei Aussagen über denselben Sohn",
+     "range": "ROM.1.3-ROM.1.4",
+     "elements": [
+      {
+       "label": "nach dem Fleisch: aus den Nachkommen Davids",
+       "ref": "ROM.1.3",
+       "role": "nach dem Fleisch"
+      },
+      {
+       "label": "nach dem Geist der Heiligkeit: aufgrund der Auferstehung der Toten eingesetzt als Sohn Gottes in Kraft",
+       "ref": "ROM.1.4",
+       "role": "nach dem Geist der Heiligkeit"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Briefkopf vollständig: Absender, Evangelium, Auftrag, Empfänger, Gruss; Gegenüberstellung «nach dem Fleisch» ↔ «nach dem Geist der Heiligkeit» richtig zugeordnet, «eingesetzt» nicht umgedeutet. Textart und Sprecher stimmen.",
+   "changes_de": [
+    "Zusammenfassung: «um seines Namens willen» (1,5) ergänzt; die Kernaussage stützt sich darauf."
+   ]
+  }
+ },
+ {
+  "suffix": "ROM-001-008-015",
+  "level": "section",
+  "target": "TU-ROM-001-008-015",
+  "reference": "ROM.1.8-ROM.1.15",
+  "core_de": "Paulus dankt Gott für den Glauben der Gemeinde in Rom und möchte sie endlich besuchen, damit sie einander ermutigen und er auch dort das Evangelium verkünden kann.",
+  "gist_de": "Paulus dankt für den Glauben in Rom und ist bereit, auch dort das Evangelium zu verkünden.",
+  "gsw": {
+   "gist_de": "De Paulus dankt für de Glaube z Rom und isch bereit, au dört s Evangelium z verchünde."
+  },
+  "mode": "letter",
+  "voice": {
+   "speaker": "FIG-PAULUS",
+   "addressee": "FIG-GRUPPE-GLAUBENDE"
+  },
+  "moments": [
+   {
+    "reference": "ROM.1.8-ROM.1.10",
+    "text_de": "Paulus dankt Gott für alle in Rom, weil ihr Glaube in der ganzen Welt verkündet wird, denkt unablässig an sie und bittet darum, endlich einmal zu ihnen zu kommen.",
+    "reason_de": "Anfang (Kriterium 3): Dank und Bitte, der übliche zweite Teil des Briefanfangs.",
+    "keywords": [
+     "euer Glaube in der ganzen Welt verkündet wird",
+     "wie unablässig ich an euch denke"
+    ]
+   },
+   {
+    "reference": "ROM.1.11-ROM.1.13",
+    "text_de": "Er will ihnen eine geistliche Gnadengabe weitergeben und mit ihnen zusammen ermutigt werden; oft hat er sich den Besuch vorgenommen und wurde bis jetzt daran gehindert.",
+    "reason_de": "Trägt die Kernaussage (Kriterium 1): der Zweck des Besuchs und die eigene Verbesserung «das heisst aber» (Kriterium 2).",
+    "keywords": [
+     "eine geistliche Gnadengabe weitergebe",
+     "mit euch zusammen ermutigt werde",
+     "wurde bis jetzt daran gehindert"
+    ]
+   },
+   {
+    "reference": "ROM.1.14-ROM.1.15",
+    "text_de": "Griechen und Nichtgriechen, Weisen und Unverständigen ist Paulus verpflichtet; so ist er bereit, auch in Rom das Evangelium zu verkünden.",
+    "reason_de": "Ausgang (Kriterium 3) und Übergang zum Thema des Briefes.",
+    "keywords": [
+     "Griechen und Nichtgriechen",
+     "auch euch in Rom das Evangelium zu verkünden"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Gott als Zeuge (1,9) – bekräftigt nur, wie unablässig Paulus an sie denkt",
+   "Was ihn gehindert hat (1,13) – der Text sagt es nicht"
+  ],
+  "persons": [
+   "FIG-PAULUS",
+   "FIG-GRUPPE-GLAUBENDE",
+   "FIG-GOTT"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "form",
+     "form_type": "letter",
+     "subtype": "Dank und Reisewunsch am Briefanfang (Proömium)",
+     "range": "ROM.1.8-ROM.1.15",
+     "elements": [
+      {
+       "label": "Dank für alle in Rom, weil ihr Glaube in der ganzen Welt verkündet wird",
+       "ref": "ROM.1.8",
+       "role": "Dank"
+      },
+      {
+       "label": "Gebet: unablässig an sie denken; bitten, endlich zu ihnen zu kommen",
+       "ref": "ROM.1.9-ROM.1.10",
+       "role": "Gebet"
+      },
+      {
+       "label": "Wunsch, sie zu sehen: Zweck und Hindernis",
+       "ref": "ROM.1.11-ROM.1.13",
+       "role": "Reisewunsch",
+       "child": "s2"
+      },
+      {
+       "label": "Verpflichtet gegenüber Griechen und Nichtgriechen, Weisen und Unverständigen → bereit, auch in Rom das Evangelium zu verkünden",
+       "ref": "ROM.1.14-ROM.1.15",
+       "role": "Bereitschaft"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-PAULUS",
+        "to": "FIG-GRUPPE-GLAUBENDE"
+       }
+      ],
+      "genre": [
+       {
+        "note": "Briefformular (Forschungsbegriff): Dank nach dem Briefkopf."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "cause",
+     "subtype": "Wunsch und Zweck («damit»)",
+     "range": "ROM.1.11-ROM.1.13",
+     "elements": [
+      {
+       "label": "Sehnsucht, sie zu sehen",
+       "ref": "ROM.1.11",
+       "role": "Wunsch"
+      },
+      {
+       "label": "damit er ihnen zur Stärkung eine geistliche Gnadengabe weitergibt",
+       "ref": "ROM.1.11",
+       "role": "Zweck"
+      },
+      {
+       "label": "das heisst: damit beide durch den gemeinsamen Glauben ermutigt werden",
+       "ref": "ROM.1.12",
+       "role": "Zweck, von Paulus neu gefasst"
+      },
+      {
+       "label": "damit er auch unter ihnen etwas Frucht hat; bis jetzt gehindert",
+       "ref": "ROM.1.13",
+       "role": "Zweck und Hindernis"
+      }
+     ],
+     "visual": "arrows",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Dank, Gebet, Reisewunsch und Bereitschaft in der Reihenfolge des Textes; die drei «damit» (1,11–13) sind erhalten, das Hindernis bleibt offen wie im Text.",
+   "changes_de": [
+    "Zusammenfassung: «durch den Willen Gottes» (1,10) ergänzt; Wunsch (sie zu sehen) und Zweck (eine Gabe weitergeben) wieder getrennt wie in 1,11."
+   ]
+  }
+ },
+ {
+  "suffix": "ROM-001-016-017",
+  "level": "section",
+  "target": "TU-ROM-001-016-017",
+  "reference": "ROM.1.16-ROM.1.17",
+  "core_de": "Das Evangelium ist Gottes Kraft zur Rettung für jeden, der glaubt, denn darin wird die Gerechtigkeit Gottes offenbart aus Glauben zu Glauben.",
+  "gist_de": "Das Evangelium ist Gottes Kraft zur Rettung für jeden, der glaubt.",
+  "gsw": {
+   "gist_de": "S Evangelium isch d Chraft vo Gott zur Rettig für jede, wo glaubt."
+  },
+  "mode": "letter",
+  "voice": {
+   "speaker": "FIG-PAULUS",
+   "addressee": "FIG-GRUPPE-GLAUBENDE"
+  },
+  "moments": [
+   {
+    "reference": "ROM.1.16-ROM.1.17",
+    "text_de": "Paulus schämt sich nicht für das Evangelium, denn es ist Gottes Kraft zur Rettung für jeden, der glaubt, zuerst für den Juden und auch für den Griechen; darin wird die Gerechtigkeit Gottes offenbart, wie es bei Habakuk geschrieben steht.",
+    "reason_de": "Der ganze Abschnitt ist eine einzige Begründungskette mit Schriftwort (Kriterien 1 und 2); er nennt die Leitwörter des Briefes: Rettung, Glaube, Gerechtigkeit.",
+    "keywords": [
+     "Gottes Kraft zur Rettung für jeden, der glaubt",
+     "die Gerechtigkeit Gottes offenbart aus Glauben zu Glauben",
+     "Der Gerechte aber wird aus Glauben leben"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Deutungen von «Gerechtigkeit Gottes» und «aus Glauben zu Glauben» (1,17) – stehen im Entscheid beim Vers"
+  ],
+  "persons": [
+   "FIG-PAULUS",
+   "FIG-GOTT",
+   "FIG-GRUPPE-GLAUBENDE"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "cause",
+     "subtype": "Begründungskette mit Schriftwort",
+     "range": "ROM.1.16-ROM.1.17",
+     "elements": [
+      {
+       "label": "Paulus schämt sich nicht für das Evangelium",
+       "ref": "ROM.1.16",
+       "role": "Aussage"
+      },
+      {
+       "label": "denn es ist Gottes Kraft zur Rettung für jeden, der glaubt, zuerst für den Juden und auch für den Griechen",
+       "ref": "ROM.1.16",
+       "role": "Begründung"
+      },
+      {
+       "label": "denn darin wird die Gerechtigkeit Gottes offenbart aus Glauben zu Glauben",
+       "ref": "ROM.1.17",
+       "role": "Begründung der Begründung"
+      },
+      {
+       "label": "wie geschrieben steht: «Der Gerechte aber wird aus Glauben leben.»",
+       "ref": "ROM.1.17",
+       "role": "Schriftwort"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-PAULUS",
+        "to": "FIG-GRUPPE-GLAUBENDE"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "HAB.2.4",
+        "kind": "Zitat"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Glaube / glauben",
+        "refs": [
+         "ROM.1.16",
+         "ROM.1.17"
+        ],
+        "role": "viermal in zwei Versen"
+       }
+      ],
+      "interpretation": [
+       {
+        "note": "Die beiden Verse gelten in der Auslegung verbreitet als These des Briefes; der Text selbst kennzeichnet sie nicht so."
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Begründungskette mit zweimal «denn» und Schriftwort richtig; «Glaube / glauben» viermal in zwei Versen nachgezählt; dass die Verse als These des Briefes gelten, ist als Auslegung gekennzeichnet.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "ROM-001-018-032",
+  "level": "section",
+  "target": "TU-ROM-001-018-032",
+  "reference": "ROM.1.18-ROM.1.32",
+  "core_de": "Gottes Zorn gilt aller Gottlosigkeit und Ungerechtigkeit der Menschen: Sie kannten Gott und verherrlichten ihn doch nicht, sondern tauschten seine Herrlichkeit und Wahrheit gegen ein Bild und die Lüge ein; darum lieferte Gott sie aus.",
+  "gist_de": "Die Menschen kannten Gott, tauschten aber seine Herrlichkeit gegen ein Bild ein; darum lieferte Gott sie aus.",
+  "gsw": {
+   "gist_de": "D Mänsche händ Gott kännt, aber sini Herrlichkeit gäge es Bild iituuscht; drum hät Gott si usgliferet."
+  },
+  "mode": "letter",
+  "voice": {
+   "speaker": "FIG-PAULUS",
+   "addressee": "FIG-GRUPPE-GLAUBENDE"
+  },
+  "moments": [
+   {
+    "reference": "ROM.1.18-ROM.1.22",
+    "text_de": "Der Zorn Gottes wird offenbart über die Menschen, die die Wahrheit niederhalten; sie haben keine Entschuldigung, denn Gott ist an seinen Werken erkennbar, und doch verherrlichten sie ihn nicht und dankten ihm nicht.",
+    "reason_de": "Anfang (Kriterium 3) und Begründung des Ganzen (Kriterium 1).",
+    "keywords": [
+     "der Zorn Gottes wird vom Himmel her offenbart",
+     "keine Entschuldigung",
+     "verherrlichten sie ihn nicht als Gott"
+    ]
+   },
+   {
+    "reference": "ROM.1.23-ROM.1.28",
+    "text_de": "Dreimal steht einander gegenüber, was die Menschen mit Gott tun und dass Gott sie ausliefert: der Unreinheit, entehrenden Leidenschaften, einem wertlosen Verstand.",
+    "reason_de": "Der Text wiederholt «lieferte Gott sie … aus» dreimal (Kriterium 2); die Reihe trägt die Kernaussage (Kriterium 1).",
+    "keywords": [
+     "Darum lieferte Gott sie",
+     "Sie vertauschten die Wahrheit Gottes mit der Lüge",
+     "wertlosen Verstand"
+    ]
+   },
+   {
+    "reference": "ROM.1.29-ROM.1.32",
+    "text_de": "Eine lange Reihe von Ungerechtigkeit und Habgier bis zu Erbarmungslosigkeit zeigt, was sich nicht gehört; obwohl sie Gottes Rechtsordnung kennen, tun sie es und geben Beifall.",
+    "reason_de": "Ausgang (Kriterium 3): die Steigerung am Schluss, nicht nur tun, sondern Beifall geben (Kriterium 2).",
+    "keywords": [
+     "erfüllt von aller Ungerechtigkeit",
+     "die Rechtsordnung Gottes",
+     "geben auch denen Beifall"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Lobspruch auf den Schöpfer (1,25) – Zwischenruf, trägt die Kernaussage nicht",
+   "Nichtige Gedanken und verfinstertes Herz (1,21) – führt «verherrlichten ihn nicht» aus; steht im Vers",
+   "Aufzählung der Tiere (1,23) – im Bild «Mensch und Tiere» enthalten",
+   "«den Lohn, der ihnen für ihre Verirrung zukam» (1,27) – der Text sagt nicht, worin er besteht"
+  ],
+  "persons": [
+   "FIG-PAULUS",
+   "FIG-GOTT",
+   "FIG-ROLLE-MENSCH"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "cause",
+     "subtype": "Begründung und Folge",
+     "range": "ROM.1.18-ROM.1.32",
+     "elements": [
+      {
+       "label": "Gottes Zorn wird offenbart über alle Gottlosigkeit und Ungerechtigkeit der Menschen, die die Wahrheit niederhalten",
+       "ref": "ROM.1.18",
+       "role": "Aussage"
+      },
+      {
+       "label": "denn Gott ist an seinen Werken erkennbar, so dass sie keine Entschuldigung haben",
+       "ref": "ROM.1.19-ROM.1.20",
+       "role": "Begründung"
+      },
+      {
+       "label": "obwohl sie Gott kannten, verherrlichten sie ihn nicht und dankten ihm nicht; sie behaupteten, weise zu sein, und wurden zu Toren",
+       "ref": "ROM.1.21-ROM.1.22",
+       "role": "Schuld"
+      },
+      {
+       "label": "Dreimal: was sie mit Gott tun → Gott lieferte sie aus",
+       "ref": "ROM.1.23-ROM.1.28",
+       "role": "Folge",
+       "child": "s2"
+      },
+      {
+       "label": "Was sich nicht gehört: die Reihe der Verfehlungen",
+       "ref": "ROM.1.29-ROM.1.31",
+       "role": "Aufzählung",
+       "child": "s3"
+      },
+      {
+       "label": "Sie kennen Gottes Rechtsordnung, tun es trotzdem und geben denen Beifall, die so handeln",
+       "ref": "ROM.1.32",
+       "role": "Schluss"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-PAULUS",
+        "to": "FIG-GRUPPE-GLAUBENDE"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "PSA.106.20",
+        "kind": "Anklang",
+        "note": "Die Wortwahl von [[ROM.1.23]] erinnert an den Psalm."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "lieferte Gott sie aus",
+        "refs": [
+         "ROM.1.24",
+         "ROM.1.26",
+         "ROM.1.28"
+        ],
+        "role": "gliedert die drei Glieder der Reihe"
+       },
+       {
+        "word": "eintauschen, vertauschen",
+        "refs": [
+         "ROM.1.23",
+         "ROM.1.25",
+         "ROM.1.26"
+        ],
+        "role": "nennt die Tat der Menschen"
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "series",
+     "subtype": "Tat der Menschen → Gott lieferte sie aus",
+     "range": "ROM.1.23-ROM.1.28",
+     "elements": [
+      {
+       "label": "Herrlichkeit Gottes gegen ein Bild eingetauscht → der Unreinheit ausgeliefert",
+       "ref": "ROM.1.23-ROM.1.24",
+       "role": "erstes Mal"
+      },
+      {
+       "label": "Wahrheit Gottes mit der Lüge vertauscht, die Schöpfung statt den Schöpfer verehrt → entehrenden Leidenschaften ausgeliefert: Frauen und Männer geben den natürlichen Verkehr auf",
+       "ref": "ROM.1.25-ROM.1.27",
+       "role": "zweites Mal"
+      },
+      {
+       "label": "Gott nicht für wert gehalten, ihn in der Erkenntnis zu behalten → einem wertlosen Verstand ausgeliefert",
+       "ref": "ROM.1.28",
+       "role": "drittes Mal"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "series",
+     "subtype": "Aufzählung («Lasterkatalog», Forschungsbegriff)",
+     "range": "ROM.1.29-ROM.1.31",
+     "elements": [
+      {
+       "label": "erfüllt von Ungerechtigkeit, Schlechtigkeit, Habgier, Bosheit",
+       "ref": "ROM.1.29",
+       "role": "erfüllt von"
+      },
+      {
+       "label": "voll Neid, Mord, Streit, List, Heimtücke",
+       "ref": "ROM.1.29",
+       "role": "voll"
+      },
+      {
+       "label": "sie tuscheln, verleumden, hassen Gott, sind gewalttätig, hochmütig, prahlerisch, erfinden Böses, gehorchen den Eltern nicht",
+       "ref": "ROM.1.29-ROM.1.30",
+       "role": "Verhalten"
+      },
+      {
+       "label": "unverständig, unzuverlässig, lieblos, erbarmungslos",
+       "ref": "ROM.1.31",
+       "role": "viermal «un-» oder «-los»"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Dreimal Tat der Menschen → «lieferte Gott sie … aus» richtig zugeordnet (1,23–24; 1,25–27; 1,28); Aufzählung 1,29–31 vollständig; der Schluss 1,32 trennt Tun und Beifall.",
+   "changes_de": [
+    "Zusammenfassung: «Obwohl sie Gott kannten» (1,21) ergänzt; es trägt die Kernaussage und fehlte."
+   ]
+  }
+ },
+ {
+  "suffix": "ROM-001",
+  "level": "chapter",
+  "target": "SUM-CH-ROM-001",
+  "reference": "ROM.1.1-ROM.1.32",
+  "children": [
+   "ROM-001-001-007",
+   "ROM-001-008-015",
+   "ROM-001-016-017",
+   "ROM-001-018-032"
+  ],
+  "core_de": "Paulus grüsst die Heiligen in Rom und möchte ihnen das Evangelium verkünden: Es ist Gottes Kraft zur Rettung für jeden, der glaubt, denn über alle Gottlosigkeit und Ungerechtigkeit der Menschen wird Gottes Zorn offenbart.",
+  "gist_de": "Paulus will auch in Rom das Evangelium verkünden, Gottes Kraft zur Rettung für jeden, der glaubt; über die Ungerechtigkeit der Menschen wird Gottes Zorn offenbart.",
+  "gsw": {
+   "gist_de": "De Paulus wott au z Rom s Evangelium verchünde, d Chraft vo Gott zur Rettig für jede, wo glaubt; über d Ungrächtigkeit vo de Mänsche wird de Zorn vo Gott offebaret."
+  },
+  "mode": "letter",
+  "voice": {
+   "speaker": "FIG-PAULUS",
+   "addressee": "FIG-GRUPPE-GLAUBENDE"
+  },
+  "moments": [
+   {
+    "reference": "ROM.1.1-ROM.1.7",
+    "text_de": "Paulus, berufener Apostel, grüsst die Heiligen in Rom; sein Evangelium handelt von Gottes Sohn Jesus Christus.",
+    "reason_de": "Anfang (Kriterium 3): Absender, Empfänger und Inhalt des Evangeliums.",
+    "keywords": [
+     "berufener Apostel",
+     "Sohn Gottes in Kraft"
+    ]
+   },
+   {
+    "reference": "ROM.1.8-ROM.1.15",
+    "text_de": "Er dankt für ihren Glauben und ist bereit, auch in Rom das Evangelium zu verkünden.",
+    "reason_de": "Anlass des Briefes (Kriterium 3).",
+    "keywords": [
+     "zu euch zu kommen",
+     "auch euch in Rom das Evangelium zu verkünden"
+    ]
+   },
+   {
+    "reference": "ROM.1.16-ROM.1.17",
+    "text_de": "Das Evangelium ist Gottes Kraft zur Rettung für jeden, der glaubt; darin wird die Gerechtigkeit Gottes offenbart.",
+    "reason_de": "Trägt die Kernaussage (Kriterium 1); bekanntester Satz des Kapitels (Kriterium 4).",
+    "keywords": [
+     "Gottes Kraft zur Rettung für jeden, der glaubt",
+     "die Gerechtigkeit Gottes offenbart"
+    ]
+   },
+   {
+    "reference": "ROM.1.18-ROM.1.28",
+    "text_de": "Gottes Zorn wird offenbart über die Menschen, die Gott kannten und doch seine Herrlichkeit und Wahrheit eintauschten; darum lieferte er sie aus.",
+    "reason_de": "Beginn des Lehrteils (Kriterium 3); dreifache Wiederholung (Kriterium 2).",
+    "keywords": [
+     "der Zorn Gottes",
+     "Darum lieferte Gott sie"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Einzelne Verfehlungen (1,26–31) – im Abschnitt vollständig",
+   "Reisepläne im Einzelnen (1,10–13) – im Abschnitt"
+  ],
+  "persons": [
+   "FIG-PAULUS",
+   "FIG-GRUPPE-GLAUBENDE",
+   "FIG-JESUS",
+   "FIG-GOTT",
+   "FIG-ROLLE-MENSCH"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "form",
+     "form_type": "letter",
+     "subtype": "Briefanfang: Briefkopf – Dank – Thema – Beginn des Lehrteils",
+     "range": "ROM.1.1-ROM.1.32",
+     "elements": [
+      {
+       "label": "Briefkopf: Paulus an die Heiligen in Rom; das Evangelium von Gottes Sohn",
+       "ref": "ROM.1.1-ROM.1.7",
+       "role": "Abschnitt: Briefkopf"
+      },
+      {
+       "label": "Dank für ihren Glauben; Wunsch, nach Rom zu kommen",
+       "ref": "ROM.1.8-ROM.1.15",
+       "role": "Abschnitt: Dank und Reisewunsch"
+      },
+      {
+       "label": "Das Evangelium: Gottes Kraft zur Rettung für jeden, der glaubt; darin wird Gottes Gerechtigkeit offenbart",
+       "ref": "ROM.1.16-ROM.1.17",
+       "role": "Abschnitt: Kraft zur Rettung"
+      },
+      {
+       "label": "Gottes Zorn über Gottlosigkeit und Ungerechtigkeit; dreimal lieferte Gott sie aus",
+       "ref": "ROM.1.18-ROM.1.32",
+       "role": "Abschnitt: Gottes Zorn",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-PAULUS",
+        "to": "FIG-GRUPPE-GLAUBENDE"
+       }
+      ],
+      "genre": [
+       {
+        "note": "Briefformular (Forschungsbegriff)."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Evangelium",
+        "refs": [
+         "ROM.1.1",
+         "ROM.1.9",
+         "ROM.1.15",
+         "ROM.1.16"
+        ],
+        "role": "verbindet Briefkopf, Dank und Thema"
+       },
+       {
+        "word": "wird offenbart",
+        "refs": [
+         "ROM.1.17",
+         "ROM.1.18"
+        ],
+        "role": "stellt Gottes Gerechtigkeit und Gottes Zorn nebeneinander"
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "series",
+     "subtype": "Tat der Menschen → Gott lieferte sie aus",
+     "range": "ROM.1.23-ROM.1.28",
+     "elements": [
+      {
+       "label": "Herrlichkeit gegen ein Bild → Unreinheit",
+       "ref": "ROM.1.23-ROM.1.24",
+       "role": "erstes Mal"
+      },
+      {
+       "label": "Wahrheit mit der Lüge → entehrende Leidenschaften",
+       "ref": "ROM.1.25-ROM.1.27",
+       "role": "zweites Mal"
+      },
+      {
+       "label": "Gott nicht für wert gehalten → wertloser Verstand",
+       "ref": "ROM.1.28",
+       "role": "drittes Mal"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-27",
+  "review": {
+   "date": "2026-12-27",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Alle vier Abschnitte in Struktur, Momenten und Zusammenfassung mit ihrer Kernaussage; die Verbindung «Kraft zur Rettung … denn … Gottes Zorn» folgt 1,16–18.",
+   "changes_de": []
+  }
+ }
+]

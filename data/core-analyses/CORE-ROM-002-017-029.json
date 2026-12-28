@@ -1,0 +1,268 @@
+{
+ "id": "CORE-ROM-002-017-029",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.2.17-ROM.2.29",
+ "target": "TU-ROM-002-017-029",
+ "core_de": "Wer sich Jude nennt, das Gesetz lehrt und es übertritt, entehrt Gott; Jude ist, wer es im Verborgenen ist, und Beschneidung ist die des Herzens.",
+ "gist_de": "Wer sich Jude nennt und das Gesetz übertritt, entehrt Gott; Beschneidung ist die des Herzens.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "argument",
+    "subtype": "Anrede – Fragen – Schriftwort – Bedingung – Folgerung",
+    "range": "ROM.2.17-ROM.2.29",
+    "elements": [
+     {
+      "label": "Du nennst dich Jude: was du hast und kannst",
+      "ref": "ROM.2.17-ROM.2.20",
+      "role": "Anrede",
+      "child": "s2"
+     },
+     {
+      "label": "Du lehrst andere und dich selbst nicht?",
+      "ref": "ROM.2.21-ROM.2.23",
+      "role": "Fragen",
+      "child": "s3"
+     },
+     {
+      "label": "Denn «der Name Gottes wird euretwegen unter den Völkern gelästert»",
+      "ref": "ROM.2.24",
+      "role": "Schriftwort"
+     },
+     {
+      "label": "Beschneidung und Befolgen des Gesetzes",
+      "ref": "ROM.2.25-ROM.2.27",
+      "role": "Bedingung",
+      "child": "s4"
+     },
+     {
+      "label": "Nicht aussen, sondern im Verborgenen",
+      "ref": "ROM.2.28-ROM.2.29",
+      "role": "Folgerung",
+      "child": "s5"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "ein gedachtes Gegenüber, das sich Jude nennt («du»)",
+       "note": "Der Brief gilt weiter der Gemeinde in Rom; angesprochen ist ein gedachter Einzelner, nicht das jüdische Volk."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "ISA.52.5",
+       "kind": "Zitat"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "ROM.2.17-ROM.2.21",
+       "note": "Der Wenn-Satz bricht nach [[ROM.2.20]] ab; [[ROM.2.21]] setzt neu ein."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Aufzählung der Vorzüge",
+    "range": "ROM.2.17-ROM.2.20",
+    "elements": [
+     {
+      "label": "verlässt sich auf das Gesetz, rühmt sich Gottes",
+      "ref": "ROM.2.17",
+      "role": "Vorzug"
+     },
+     {
+      "label": "kennt Gottes Willen, weiss zu beurteilen, worauf es ankommt",
+      "ref": "ROM.2.18",
+      "role": "Vorzug"
+     },
+     {
+      "label": "Führer für Blinde, Licht für die in der Finsternis",
+      "ref": "ROM.2.19",
+      "role": "Aufgabe an anderen"
+     },
+     {
+      "label": "Erzieher für Unverständige, Lehrer für Unmündige; hat im Gesetz die Gestalt der Erkenntnis und der Wahrheit",
+      "ref": "ROM.2.20",
+      "role": "Aufgabe an anderen"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "contrast",
+    "subtype": "fünf Fragen: Lehre ↔ Tun",
+    "range": "ROM.2.21-ROM.2.23",
+    "elements": [
+     {
+      "label": "lehrt andere ↔ lehrt sich selbst nicht?",
+      "ref": "ROM.2.21",
+      "role": "Lehre ↔ Tun"
+     },
+     {
+      "label": "verkündigt, man solle nicht stehlen ↔ stiehlt?",
+      "ref": "ROM.2.21",
+      "role": "Lehre ↔ Tun"
+     },
+     {
+      "label": "sagt, man solle nicht die Ehe brechen ↔ bricht die Ehe?",
+      "ref": "ROM.2.22",
+      "role": "Lehre ↔ Tun"
+     },
+     {
+      "label": "verabscheut die Götzen ↔ raubt Tempel aus?",
+      "ref": "ROM.2.22",
+      "role": "Lehre ↔ Tun"
+     },
+     {
+      "label": "rühmt sich des Gesetzes ↔ entehrt Gott durch dessen Übertretung?",
+      "ref": "ROM.2.23",
+      "role": "Lehre ↔ Tun"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Frage",
+       "ref": "ROM.2.21-ROM.2.23",
+       "note": "Fragen, keine Feststellungen über alle Juden."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "condition",
+    "subtype": "beschnitten oder nicht × Gesetz gehalten oder nicht",
+    "range": "ROM.2.25-ROM.2.27",
+    "elements": [
+     {
+      "label": "wenn du das Gesetz befolgst → die Beschneidung nützt",
+      "ref": "ROM.2.25",
+      "role": "beschnitten, befolgt"
+     },
+     {
+      "label": "wenn du das Gesetz übertrittst → deine Beschneidung ist zum Unbeschnittensein geworden",
+      "ref": "ROM.2.25",
+      "role": "beschnitten, übertritt"
+     },
+     {
+      "label": "wenn ein Unbeschnittener die Rechtsforderungen hält → sein Unbeschnittensein wird als Beschneidung angerechnet, und er wird den Übertreter richten",
+      "ref": "ROM.2.26-ROM.2.27",
+      "role": "unbeschnitten, hält"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s5",
+    "pattern": "contrast",
+    "subtype": "nicht … sondern",
+    "range": "ROM.2.28-ROM.2.29",
+    "elements": [
+     {
+      "label": "Jude: nicht, wer es nach aussen ist ↔ wer es im Verborgenen ist",
+      "ref": "ROM.2.28-ROM.2.29",
+      "role": "Jude"
+     },
+     {
+      "label": "Beschneidung: nicht, was nach aussen am Fleisch geschieht ↔ die des Herzens, im Geist, nicht im Buchstaben",
+      "ref": "ROM.2.28-ROM.2.29",
+      "role": "Beschneidung"
+     },
+     {
+      "label": "Lob: nicht von Menschen ↔ von Gott",
+      "ref": "ROM.2.29",
+      "role": "Lob"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.2.17-ROM.2.24",
+   "text_de": "Paulus fragt einen, der sich Jude nennt, sich auf das Gesetz verlässt und andere lehrt, ob er selbst stiehlt, die Ehe bricht, Tempel ausraubt und Gott durch die Übertretung des Gesetzes entehrt; Gottes Name wird so unter den Völkern gelästert.",
+   "reason_de": "Anfang (Kriterium 3) und Anklage mit Schriftwort: Lehre gegen Tun (Kriterium 2).",
+   "keywords": [
+    "du lehrst also andere und lehrst dich selbst nicht",
+    "entehrst Gott durch die Übertretung des Gesetzes",
+    "der Name Gottes wird euretwegen unter den Völkern gelästert"
+   ]
+  },
+  {
+   "reference": "ROM.2.25-ROM.2.27",
+   "text_de": "Die Beschneidung nützt dem, der das Gesetz befolgt; dem Übertreter wird sie zum Unbeschnittensein, und der Unbeschnittene, der das Gesetz hält, wird ihn richten.",
+   "reason_de": "Beide Zweige von «wenn … dann» tragen die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "wenn du das Gesetz befolgst",
+    "zum Unbeschnittensein geworden",
+    "als Beschneidung angerechnet"
+   ]
+  },
+  {
+   "reference": "ROM.2.28-ROM.2.29",
+   "text_de": "Nicht der ist Jude, der es nach aussen ist, sondern der es im Verborgenen ist; Beschneidung ist die des Herzens, im Geist, nicht im Buchstaben.",
+   "reason_de": "Ausgang und Höhepunkt (Kriterien 2 und 3).",
+   "keywords": [
+    "der es im Verborgenen ist",
+    "Beschneidung ist die des Herzens"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Einzelne Ehrentitel (2,19–20: Führer, Licht, Erzieher, Lehrer) – in der Struktur vollständig, in der Zusammenfassung als «Lehrer der anderen» gebündelt",
+  "Woran beim Tempelraub (2,22) gedacht ist – unsicher, steht im Entscheid"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GOTT",
+  "FIG-GRUPPE-VOELKER"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.2.17-ROM.2.29",
+   "fingerprint": "eb53b61ec51be0f9"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Vorzüge, fünf Fragen, die Zweige der Bedingung und die drei Gegensätze am Schluss vollständig; Fragen nicht als Feststellung über alle Juden wiedergegeben.",
+  "changes_de": [
+   "Struktur s4 und Zusammenfassung: angerechnet wird «sein Unbeschnittensein» (2,26), nicht das Halten der Forderungen.",
+   "Zusammenfassung: «aus dem Gesetz seinen Willen kennt» (2,18) ergänzt; das Glied fehlte."
+  ]
+ }
+}

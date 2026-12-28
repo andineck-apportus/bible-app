@@ -52,8 +52,8 @@ QUESTION_END = re.compile(r"\?[»›“”\"']*$")
 ID_FIELDS = ["witness", "target_context", "control_translation", "work", "primary_unit", "subject", "principle", "context", "from", "edition",
              "base_edition", "apparatus", "same_variation_unit_as", "incorporates", "based_on_edition",
              "based_on_tokens", "source_tokens_set", "target_translation", "bibliographic_source",
-             "annotates", "localizes", "method", "superseded_by", "annotation_moved_to", "based_on_annotation"]
-ID_LIST_FIELDS = ["based_on", "derived_from", "outputs", "evidence_objects", "related", "imported_records", "parts",
+             "annotates", "supplements", "localizes", "method", "superseded_by", "annotation_moved_to", "based_on_annotation"]
+ID_LIST_FIELDS = ["supplementary_tokens", "based_on", "derived_from", "outputs", "evidence_objects", "related", "imported_records", "parts",
                   "based_on_annotations"]
 LAYERS = {"data": "core", "data-nc": "nc"}
 READING_FIELDS = ["preferred_reading", "alternative", "based_on_variant"]
@@ -199,7 +199,7 @@ def main():
     def check_alignment_coverage(rel, r):
         """coverage = complete: jedes Token des token_set im Bereich genau einmal; Zieltexte im Übersetzungstext."""
         start, end = refs.parse(r["reference"])
-        in_scope = [t for t in token_sets.get(r.get("source_tokens_set"), [])
+        in_scope = [t for s in [r.get("source_tokens_set"), *r.get("supplementary_tokens", [])] for t in token_sets.get(s, [])
                     if (start[1], start[2]) <= tuple(int(x) for x in t.rsplit("-", 3)[1:3]) <= (end[1], end[2])]
         used = [t for a in r.get("alignments", []) for t in a.get("source_tokens", [])]
         dupes = sorted({t for t in used if used.count(t) > 1})
@@ -234,7 +234,7 @@ def main():
                 if dcs.get("kind") not in ("literal", "adapted", "interpretive", "traditional"):
                     errors.append(f"{rel}: decisions[{i}] unbekannte Art {dcs.get('kind')!r}")
                 if dcs.get("grc") and r.get("based_on_tokens") in token_sets:
-                    vw = {strip_marks(t["word"]) for t in tokens_by_set.get(r["based_on_tokens"], []) if t["reference"] == dcs.get("reference")}
+                    vw = {strip_marks(t["word"]) for s in [r["based_on_tokens"], *r.get("supplementary_tokens", [])] for t in tokens_by_set.get(s, []) if t["reference"] == dcs.get("reference")}
                     missing = [x for x in dcs["grc"].split() if strip_marks(x) not in vw]
                     if missing:
                         errors.append(f"{rel}: decisions[{i}] griechische Wörter {missing} nicht im Vers {dcs.get('reference')}")

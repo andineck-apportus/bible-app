@@ -1,11 +1,11 @@
 # Status und nächste Schritte · 2026-12-28
 
 **Seit 2026-12-26 ist «Lesefluss» die App** ([LESEFLUSS.md](LESEFLUSS.md)); eigene Bilder und frühere App sind [archiviert](../archive/bilder-2026-12/README.md).
-Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 36 Bücher; fachliche und muttersprachliche Prüfung; ob englische
+Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 33 Bücher; fachliche und muttersprachliche Prüfung; ob englische
 Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu Bildern und zu `app/bible/` beschreiben den früheren Stand.
 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
-Übersetzt sind 11 103 von 31 102 Versen in Hochdeutsch und Züritüütsch: dreissig ganze Bücher (10 329 Verse, 1030 Abschnitte; neu 3. Mose, v1.25, 4. Mose, v1.26, Apostelgeschichte, v1.27, und 2. Mose, v1.28; dazu 1. und 2. Petrus, Judas und Offenbarung, v1.29; Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus, v1.30) und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
+Übersetzt sind 12 230 von 31 102 Versen in Hochdeutsch und Züritüütsch: dreiunddreissig ganze Bücher, darunter das ganze Neue Testament (11 456 Verse, 1179 Abschnitte; neu 3. Mose, v1.25, 4. Mose, v1.26, Apostelgeschichte, v1.27, und 2. Mose, v1.28; dazu 1. und 2. Petrus, Judas und Offenbarung, v1.29; Römer, 1. und 2. Korinther, v1.30; Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus, v1.31) und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
 
 **Bereit:** Urtext und Grammatik für alle 66 Bücher (v1.16); Lesarten für alle 66 Bücher (v1.17, v1.18); Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
 
@@ -16,7 +16,7 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 **Schon übersetzte Bücher nachgeführt (v1.18):** 67 weitere Abschriften früher Handschriften und Einzeltexte (u. a. 𝔓1, 𝔓4, 𝔓64, 𝔓69) und 11 weitere Einträge des Apparats sind importiert, die Zuordnung zu den Lesarten ist nachgerechnet. Eine Durchsicht der Anmerkungen ergab zwei überholte Sätze (1 Joh 5,18; Hinweise zu Lk 24), beide sind nachgeführt; sechs Lesarten stehen neu beim Vers. Der Lesetext bleibt gleich. Noch nicht zuordenbar sind 12 Einträge des Apparats (Mt 16,2; Lk 13,9; 22,19–20; 22,43–44; Joh 7,52; 13,2; 18,21; Phil 1,16–17), siehe `reports/sblgntapp-*-nicht-zugeordnet.json`; Mt 16,2 ist von Hand erfasst. Die Anmerkungen nennen weiterhin die sechs grossen Handschriften und einzelne Papyri; die neu importierten Zeugen sind dort noch nicht einzeln erwähnt.
 
 **Welche Verse im Lesetext stehen, ist geregelt (v1.19):** [VERSBESTAND.md](VERSBESTAND.md), `PROC-UEBERSETZUNG@1.5`. Der Validator prüft es für das Neue Testament. Noch zu tun, bevor die betroffenen Bücher übersetzt werden:
-- **Römerbrief:** Für Röm 16,25–27 fehlen die Wörter des Urtexts, weil der SBLGNT die Verse nicht hat. Sie sind aus einer freien Ausgabe mit Quellenangabe anzulegen, damit die Wortzuordnung möglich ist. Der Hinweis in der App ist vorbereitet.
+- **Römerbrief:** erledigt (v1.30); die Wörter von Röm 16,25–27 liegen in einer eigenen Wortliste nach STEPBible TAGNT, Röm 16,24 steht in ⟦ ⟧.
 - **Apostelgeschichte:** erledigt (v1.27); der Wortlaut der vier Verse steht in `app/lesefluss/welt/zusatzverse.txt`.
 - **Josua und Nehemia:** Die Hinweise der App sind für das Neue Testament formuliert. Für Jos 21,36–37 und Neh 7,68 braucht es eine eigene Beschriftung; für Jos 21,36–37 bricht der App-Bau sonst ab.
 
@@ -55,7 +55,15 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 - **Menschen und Orte:** In `data/figures/` fehlen unter anderem Judas (Bruder des Jakobus), Korach, Michael, die vier Lebewesen, die 24 Ältesten, das Tier, die zwei Zeugen, Patmos, Babylon und die sieben Städte der Gemeinden.
 - **Mundart festlegen:** «nu» oder «nume» (Matthäus und 1. Mose haben «nu», Lukas «nume»), «ufem» oder «uf em», «Brueder» oder «Brüeder»; danach als Prüfung in `scripts/mundart.py`.
 
-**Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus sind übersetzt (v1.30):** Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+**Römer, 1. und 2. Korinther sind übersetzt (v1.30):** Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+- **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
+- **Fachlich zu klären,** im Entscheid beim Vers vermerkt: unter anderem [[ROM.5.12]], [[ROM.8.28]], [[ROM.9.5]], [[ROM.10.4]], [[ROM.11.26]], [[ROM.13.1]], [[ROM.16.1]], [[ROM.16.7]], [[1CO.6.9]], [[1CO.7.21]], [[1CO.7.36-1CO.7.38]], [[1CO.11.3]], [[1CO.11.10]], [[1CO.13.3]], [[1CO.14.34-1CO.14.35]], [[1CO.15.29]], [[2CO.3.14-2CO.3.18]], [[2CO.5.3]], [[2CO.5.19]], [[2CO.5.21]], [[2CO.6.14-2CO.7.1]] und [[2CO.12.7]]. In den Hinweisen zu [[1CO.9.24]], [[1CO.9.25]], [[1CO.10.4]], [[1CO.10.16]], [[1CO.10.25]] und [[1CO.11.20]] stehen Sachangaben, für die noch keine Quelle im Projekt erfasst ist.
+- **Lesarten:** Einige Lesarten einzelner Handschriften fehlen im Apparat des SBLGNT, zum Beispiel in [[1CO.15.51]], [[2CO.3.2]], [[2CO.5.12]] und [[2CO.6.11]]; sie stehen im Hinweis beim Vers. Eine Regel, wo solche Lesarten erfasst werden, fehlt noch.
+- **Menschen und Orte:** In `data/figures/` fehlen unter anderem Phöbe, Priska, Aquila, Junia, Stephanas, Chloe, Krispus, Sosthenes und Rebekka, dazu Korinth, Rom, Ephesus, Makedonien und Achaja.
+- **Zusammenfassungen darüber:** «Evangelien» nennt noch nicht das Reich Gottes, das Heilen und Jesus als den Christus; das steht in den Zusammenfassungen der Bücher.
+- **Mundart festlegen:** «Gebätt» oder «Gebät», «Reihefolg» oder «Reiefolg», «eher» oder «ehner» und der Artikel vor hauptwörtlichen Adjektiven («d Gläubige», aber «di Heilige»); danach als Prüfung in `scripts/mundart.py`.
+
+**Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus sind übersetzt (v1.31):** Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: «Glaube an Christus» oder «Treue Christi» ([[GAL.2.16]]), die «Elemente der Welt» ([[GAL.4.3]]; [[COL.2.8]]), «alles in Christus zusammenzufassen» ([[EPH.1.10]]), der Satz über die Juden ([[1TH.2.14-1TH.2.16]]), «mit seinem eigenen Leib» ([[1TH.4.4]]), der Mensch der Gesetzlosigkeit und was ihn aufhält ([[2TH.2.3-2TH.2.7]]), die Weisungen an Frauen ([[1TI.2.11-1TI.2.15]]), der Abfall ([[HEB.6.4-HEB.6.6]]), Sara oder Abraham ([[HEB.11.11]]), der Geist, der begehrt ([[JAS.4.5]]) und weitere Stellen.
 - **Menschen und Orte:** In `data/figures/` fehlen unter anderem Tychikus, Epaphras, Aristarch, Markus, Barnabas, Lukas, Demas, Nympha, Archippus, Apphia, Silvanus, Jakobus (Bruder des Herrn) und Esau, dazu Ephesus, Antiochien, Damaskus und Makedonien.

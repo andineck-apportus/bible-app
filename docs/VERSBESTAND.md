@@ -31,4 +31,6 @@ Beginnt oder endet eine solche Stelle mitten in einem Nachbarvers ([[MAT.16.2]]b
 
 `python3 scripts/versbestand.py` rechnet die Fälle für alle Verse des Neuen Testaments aus Grundtext und Abschriften (CNTR) aus. Der Validator prüft daran jede Übersetzung aus dem SBLGNT: In ⟦ ⟧ steht genau, was beiden Handschriften fehlt; aufgenommene Verse sind da; die übrigen stehen nicht im Lesetext. `scripts/test_versification.py` hält die Liste der betroffenen Verse fest.
 
+Die griechischen Wörter eines aufgenommenen Verses liegen in einer eigenen Wortliste, getrennt vom SBLGNT: `python3 scripts/aufgenommen.py <BUCH>` legt sie nach STEPBible TAGNT an und vergleicht sie Wort für Wort mit der Ausgabe von Westcott und Hort.
+
 Zwei Grenzen: Bei keinem abweichenden Vers ist eine der beiden Handschriften verloren. Käme das nach neuen Daten vor, bricht das Werkzeug ab, denn die Regel sagt dazu nichts. Im Alten Testament gibt es keine solche Rechnung; dort entscheidet die Beurteilung des UBS-Berichts beim Übersetzen (`disputed`, [DATENMODELL.md](DATENMODELL.md)).

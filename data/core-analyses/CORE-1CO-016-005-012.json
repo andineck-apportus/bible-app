@@ -1,0 +1,150 @@
+{
+ "id": "CORE-1CO-016-005-012",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1CO.16.5-1CO.16.12",
+ "target": "TU-1CO-016-005-012",
+ "core_de": "Paulus wird durch Makedonien zur Gemeinde kommen und hofft, einige Zeit zu bleiben; Timotheus soll ohne Furcht bei ihr sein können, und Apollos wird kommen, wenn er Gelegenheit hat.",
+ "gist_de": "Paulus hofft, einige Zeit bei der Gemeinde zu bleiben, wenn der Herr es erlaubt. Wenn Timotheus kommt, soll er ohne Furcht bei ihr sein können.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GEMEINDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "drei Reisende",
+    "range": "1CO.16.5-1CO.16.12",
+    "elements": [
+     {
+      "label": "Paulus: wird durch Makedonien zur Gemeinde kommen",
+      "ref": "1CO.16.5-1CO.16.9",
+      "role": "Paulus",
+      "child": "s2"
+     },
+     {
+      "label": "Timotheus: soll ohne Furcht bei der Gemeinde sein können; er tut das Werk des Herrn wie auch Paulus; niemand soll ihn verachten, sie sollen ihn in Frieden ausrüsten",
+      "ref": "1CO.16.10-1CO.16.11",
+      "role": "Timotheus"
+     },
+     {
+      "label": "Apollos: Paulus hat ihn sehr gebeten; es war kein Wille da, jetzt zu kommen; er wird kommen, wenn er Gelegenheit hat",
+      "ref": "1CO.16.12",
+      "role": "Apollos"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GEMEINDE"
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "1CO.16.5",
+       "note": "«Ich werde aber zu euch kommen»"
+      },
+      {
+       "kind": "Vorbehalt",
+       "ref": "1CO.16.6-1CO.16.7",
+       "note": "«vielleicht», «ich hoffe», «wenn der Herr es erlaubt»"
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "route",
+    "subtype": "Reiseplan",
+    "range": "1CO.16.5-1CO.16.9",
+    "elements": [
+     {
+      "label": "Ephesus: bis Pfingsten; eine grosse Tür offen, viele Gegner",
+      "ref": "1CO.16.8-1CO.16.9",
+      "role": "1"
+     },
+     {
+      "label": "Makedonien: Durchreise",
+      "ref": "1CO.16.5",
+      "role": "2"
+     },
+     {
+      "label": "Bei der Gemeinde: vielleicht bleiben, sogar den Winter verbringen",
+      "ref": "1CO.16.6-1CO.16.7",
+      "role": "3"
+     },
+     {
+      "label": "Weiterreise, wohin auch immer, von der Gemeinde ausgerüstet",
+      "ref": "1CO.16.6",
+      "role": "4"
+     }
+    ],
+    "visual": "map",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1CO.16.5-1CO.16.9",
+   "text_de": "Paulus wird durch Makedonien zur Gemeinde kommen und hofft, einige Zeit zu bleiben; bis Pfingsten bleibt er in Ephesus, denn eine grosse Tür hat sich ihm geöffnet.",
+   "reason_de": "Trägt die Kernaussage; Reiseplan (Kriterien 1 und 3).",
+   "keywords": [
+    "wenn ich durch Makedonien gezogen bin",
+    "wenn der Herr es erlaubt",
+    "eine grosse und wirkungsvolle Tür"
+   ]
+  },
+  {
+   "reference": "1CO.16.10-1CO.16.12",
+   "text_de": "Timotheus soll ohne Furcht bei der Gemeinde sein können; Apollos wird kommen, wenn er Gelegenheit hat.",
+   "reason_de": "Die beiden anderen Mitarbeiter (Kriterium 2).",
+   "keywords": [
+    "ohne Furcht bei euch sein kann",
+    "wenn er Gelegenheit hat"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob die Brüder in 16,11 mit Timotheus kommen oder mit Paulus warten – offen; im Entscheid beim Vers",
+  "Wessen Wille in 16,12 gemeint ist – der Text nennt niemanden"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GEMEINDE",
+  "FIG-TIMOTHEUS",
+  "FIG-APOLLOS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1CO.16.5-1CO.16.12",
+   "fingerprint": "e3fdb88ad1402dba"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Reiseplan mit Vorbehalten, Timotheus und Apollos gegen 16,5–12 geprüft; Zusammenfassung in beiden Sprachen in Ordnung.",
+  "changes_de": [
+   "Aufbau: Kommen des Paulus als Ankündigung (16,5)"
+  ]
+ }
+}

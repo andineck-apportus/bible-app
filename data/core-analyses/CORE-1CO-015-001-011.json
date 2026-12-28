@@ -1,0 +1,215 @@
+{
+ "id": "CORE-1CO-015-001-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1CO.15.1-1CO.15.11",
+ "target": "TU-1CO-015-001-011",
+ "core_de": "Paulus hat überliefert, was er empfangen hat: Christus ist für unsere Sünden gestorben, begraben und am dritten Tag auferweckt worden, und er ist vielen erschienen, zuletzt auch Paulus.",
+ "gist_de": "Christus ist für unsere Sünden gestorben, er ist begraben und am dritten Tag auferweckt worden. Er ist dem Kephas erschienen, dann den Zwölf und vielen anderen, zuletzt auch Paulus.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GEMEINDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "argument",
+    "subtype": "Erinnerung – Überlieferung – Paulus – Schluss",
+    "range": "1CO.15.1-1CO.15.11",
+    "elements": [
+     {
+      "label": "Das Evangelium: verkündet, angenommen; darin steht die Gemeinde, dadurch wird sie gerettet, wenn sie am Wort festhält",
+      "ref": "1CO.15.1-1CO.15.2",
+      "role": "Erinnerung"
+     },
+     {
+      "label": "Überliefert, was Paulus auch empfangen hat",
+      "ref": "1CO.15.3-1CO.15.5",
+      "role": "Überlieferung",
+      "child": "s2"
+     },
+     {
+      "label": "Wem Christus erschienen ist",
+      "ref": "1CO.15.5-1CO.15.8",
+      "role": "Erscheinungen",
+      "child": "s3"
+     },
+     {
+      "label": "Der geringste der Apostel, weil er die Gemeinde verfolgt hat ↔ durch Gottes Gnade, was er ist; mehr abgemüht als alle, aber nicht er, sondern die Gnade",
+      "ref": "1CO.15.9-1CO.15.10",
+      "role": "Paulus"
+     },
+     {
+      "label": "Ob er oder jene: So verkündigen sie, und so ist die Gemeinde zum Glauben gekommen",
+      "ref": "1CO.15.11",
+      "role": "Schluss"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GEMEINDE"
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Bedingung",
+       "ref": "1CO.15.2",
+       "note": "«wenn ihr am Wort festhaltet … es sei denn, ihr seid umsonst zum Glauben gekommen»"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "sequence",
+    "subtype": "vier Sätze mit «dass»",
+    "range": "1CO.15.3-1CO.15.5",
+    "elements": [
+     {
+      "label": "Für unsere Sünden gestorben, nach den Schriften",
+      "ref": "1CO.15.3",
+      "role": "1"
+     },
+     {
+      "label": "Begraben",
+      "ref": "1CO.15.4",
+      "role": "2"
+     },
+     {
+      "label": "Am dritten Tag auferweckt, nach den Schriften",
+      "ref": "1CO.15.4",
+      "role": "3"
+     },
+     {
+      "label": "Erschienen",
+      "ref": "1CO.15.5",
+      "role": "4"
+     }
+    ],
+    "visual": "timeline",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "sequence",
+    "subtype": "dann – danach – zuletzt",
+    "range": "1CO.15.5-1CO.15.8",
+    "elements": [
+     {
+      "label": "Kephas",
+      "ref": "1CO.15.5",
+      "role": "1"
+     },
+     {
+      "label": "Die Zwölf",
+      "ref": "1CO.15.5",
+      "role": "2"
+     },
+     {
+      "label": "Mehr als fünfhundert Brüder und Schwestern auf einmal; die meisten leben jetzt noch",
+      "ref": "1CO.15.6",
+      "role": "3"
+     },
+     {
+      "label": "Jakobus",
+      "ref": "1CO.15.7",
+      "role": "4"
+     },
+     {
+      "label": "Alle Apostel",
+      "ref": "1CO.15.7",
+      "role": "5"
+     },
+     {
+      "label": "Zuletzt Paulus",
+      "ref": "1CO.15.8",
+      "role": "6"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "ref": "1CO.15.6",
+       "note": "mehr als fünfhundert, wie im Text"
+      }
+     ]
+    },
+    "visual": "timeline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1CO.15.1-1CO.15.2",
+   "text_de": "Durch das Evangelium wird die Gemeinde gerettet, wenn sie am Wort festhält.",
+   "reason_de": "Anfang mit Zusage und Bedingung (Kriterien 2 und 3).",
+   "keywords": [
+    "das Evangelium",
+    "wenn ihr am Wort festhaltet"
+   ]
+  },
+  {
+   "reference": "1CO.15.3-1CO.15.8",
+   "text_de": "Christus ist gestorben, begraben und am dritten Tag auferweckt worden und dem Kephas, den Zwölf, mehr als fünfhundert, Jakobus, allen Aposteln und zuletzt Paulus erschienen.",
+   "reason_de": "Trägt die Kernaussage; Reihe der überlieferten Sätze (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "für unsere Sünden gestorben",
+    "am dritten Tag auferweckt worden",
+    "dem Kephas erschienen",
+    "auch mir erschienen"
+   ]
+  },
+  {
+   "reference": "1CO.15.9-1CO.15.11",
+   "text_de": "Paulus, der geringste der Apostel, ist durch Gottes Gnade, was er ist; er und die anderen verkündigen dasselbe.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "der geringste der Apostel",
+    "Durch Gottes Gnade aber bin ich, was ich bin",
+    "So verkündigen wir"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wo die alte Überlieferung in 15,3–7 endet – umstritten; im Entscheid beim Vers",
+  "Welche Stellen mit «nach den Schriften» gemeint sind – sagt der Text nicht",
+  "Was «Fehlgeburt» genau meint (15,8) – offen; im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GEMEINDE",
+  "FIG-JESUS",
+  "FIG-GOTT",
+  "FIG-PETRUS",
+  "FIG-GRUPPE-ZWOELF"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1CO.15.1-1CO.15.11",
+   "fingerprint": "138550e4d125eba8"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Erinnerung mit Bedingung, die vier überlieferten Sätze, alle Erscheinungen in der Reihenfolge und das Wort über Paulus gegen 15,1–11 geprüft, danach die Sprache in beiden Fassungen: in Ordnung.",
+  "changes_de": []
+ }
+}

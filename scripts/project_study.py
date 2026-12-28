@@ -15,6 +15,7 @@ import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import aufgenommen  # noqa: E402
 import refs  # noqa: E402
 import localizations  # noqa: E402
 import hebrew_translit  # noqa: E402
@@ -198,11 +199,13 @@ def project(section_ids=None):
         mg = {}
         for p in (D / "annotations").glob(f"MORPHGNT-SBLGNT-{b}-{c:03d}*.json"):
             mg.update(json.loads(p.read_text(encoding="utf-8"))["entries"])
+        for zt, za in aufgenommen.woerter(b, c):   # Verse, die der SBLGNT nicht hat (docs/VERSBESTAND.md)
+            toks, mac = toks + zt["tokens"], {**mac, **za["entries"]}
         for t in toks:
             if int(t["reference"].split(".")[2]) not in vs:
                 continue
             a = mac.get(t["id"], {})
-            wd = {"id": t["id"], "ref": t["reference"], "n": t["position"], "text": t["text"], "word": t["word"],
+            wd = {**({"ed": {"eds": t["editions"]}} if "editions" in t else {}), "id": t["id"], "ref": t["reference"], "n": t["position"], "text": t["text"], "word": t["word"],
                   "mac": {k: a[k] for k in KEEP if k in a}, "freq": counts.get(a.get("lemma"), 0), "_strong": a.get("strong")}
             if t["id"] in mg:
                 m = mg[t["id"]]

@@ -1,0 +1,243 @@
+{
+ "id": "CORE-ROM-008-001-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.8.1-ROM.8.11",
+ "target": "TU-ROM-008-001-011",
+ "core_de": "Für die, die in Christus Jesus sind, gibt es keine Verurteilung, denn Gott hat durch seinen Sohn getan, was dem Gesetz unmöglich war; was der Geist im Sinn hat, ist Leben und Friede, und Gott wird auch die sterblichen Leiber derer lebendig machen, in denen sein Geist wohnt.",
+ "gist_de": "Für die, die in Christus Jesus sind, gibt es keine Verurteilung; was der Geist im Sinn hat, ist Leben und Friede.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "argument",
+    "subtype": "These – Begründung – Gegenüberstellung – Zuspruch",
+    "range": "ROM.8.1-ROM.8.11",
+    "elements": [
+     {
+      "label": "So gibt es jetzt keine Verurteilung für die, die in Christus Jesus sind",
+      "ref": "ROM.8.1",
+      "role": "These"
+     },
+     {
+      "label": "Denn das Gesetz des Geistes hat befreit, und Gott hat getan, was dem Gesetz unmöglich war",
+      "ref": "ROM.8.2-ROM.8.4",
+      "role": "Begründung",
+      "child": "s2"
+     },
+     {
+      "label": "Was das Fleisch im Sinn hat ↔ was der Geist im Sinn hat",
+      "ref": "ROM.8.5-ROM.8.8",
+      "role": "Gegenüberstellung",
+      "child": "s3"
+     },
+     {
+      "label": "Ihr aber seid im Geist, wenn wirklich der Geist Gottes in euch wohnt",
+      "ref": "ROM.8.9-ROM.8.11",
+      "role": "Zuspruch mit Bedingungen",
+      "child": "s4"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Geist ↔ Fleisch",
+       "refs": [
+        "ROM.8.4",
+        "ROM.8.5",
+        "ROM.8.6",
+        "ROM.8.9"
+       ],
+       "role": "trägt die Gegenüberstellung"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "ROM.8.1",
+       "note": "Andere Handschriften fügen hinzu, wie die in Christus Jesus leben; verdichtet ist der Lesetext."
+      },
+      {
+       "ref": "ROM.8.11",
+       "note": "Andere Handschriften lesen «durch seinen Geist»; verdichtet ist der Lesetext («wegen seines Geistes»)."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Befreiung – Tat Gottes – Zweck",
+    "range": "ROM.8.2-ROM.8.4",
+    "elements": [
+     {
+      "label": "Das Gesetz des Geistes, der Leben gibt, hat dich in Christus Jesus befreit vom Gesetz der Sünde und des Todes",
+      "ref": "ROM.8.2",
+      "role": "Grund 1"
+     },
+     {
+      "label": "Dem Gesetz war es unmöglich, weil es durch das Fleisch geschwächt war",
+      "ref": "ROM.8.3",
+      "role": "Hindernis"
+     },
+     {
+      "label": "Gott sandte seinen eigenen Sohn in der Gestalt des sündigen Fleisches und wegen der Sünde und verurteilte die Sünde im Fleisch",
+      "ref": "ROM.8.3",
+      "role": "Grund 2: Tat Gottes"
+     },
+     {
+      "label": "So soll die Rechtsforderung des Gesetzes erfüllt werden in uns, die wir nicht nach dem Fleisch leben, sondern nach dem Geist",
+      "ref": "ROM.8.4",
+      "role": "Zweck"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "contrast",
+    "subtype": "Fleisch ↔ Geist",
+    "range": "ROM.8.5-ROM.8.8",
+    "elements": [
+     {
+      "label": "nach dem Fleisch leben: im Sinn haben, was zum Fleisch gehört ↔ nach dem Geist leben: im Sinn haben, was zum Geist gehört",
+      "ref": "ROM.8.5",
+      "role": "Lebensweise"
+     },
+     {
+      "label": "der Tod ↔ Leben und Friede",
+      "ref": "ROM.8.6",
+      "role": "was sie im Sinn haben"
+     },
+     {
+      "label": "nur Fleisch: Feindschaft gegen Gott; es ordnet sich dem Gesetz Gottes nicht unter und kann es nicht; wer im Fleisch ist, kann Gott nicht gefallen",
+      "ref": "ROM.8.7-ROM.8.8",
+      "role": "Begründung"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "condition",
+    "subtype": "wenn … dann",
+    "range": "ROM.8.9-ROM.8.11",
+    "elements": [
+     {
+      "label": "wenn wirklich der Geist Gottes in euch wohnt → nicht im Fleisch, sondern im Geist",
+      "ref": "ROM.8.9",
+      "role": "Bedingung 1"
+     },
+     {
+      "label": "wenn jemand den Geist Christi nicht hat → er gehört nicht zu ihm",
+      "ref": "ROM.8.9",
+      "role": "Gegenfall"
+     },
+     {
+      "label": "wenn Christus in euch ist → der Leib zwar tot wegen der Sünde, der Geist aber Leben wegen der Gerechtigkeit",
+      "ref": "ROM.8.10",
+      "role": "Bedingung 2"
+     },
+     {
+      "label": "wenn der Geist dessen, der Jesus auferweckt hat, in euch wohnt → er wird auch eure sterblichen Leiber lebendig machen wegen seines Geistes",
+      "ref": "ROM.8.11",
+      "role": "Bedingung 3"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "ROM.8.11",
+       "note": "«wird … lebendig machen»: Zukunft"
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.8.1-ROM.8.4",
+   "text_de": "Für die, die in Christus Jesus sind, gibt es keine Verurteilung: Gott hat getan, was dem Gesetz unmöglich war; er sandte seinen Sohn und verurteilte die Sünde im Fleisch.",
+   "reason_de": "Anfang (Kriterium 3); trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "keine Verurteilung für die, die in Christus Jesus sind",
+    "was dem Gesetz unmöglich war",
+    "er verurteilte die Sünde im Fleisch"
+   ]
+  },
+  {
+   "reference": "ROM.8.5-ROM.8.8",
+   "text_de": "Was das Fleisch im Sinn hat, ist der Tod und Feindschaft gegen Gott; was der Geist im Sinn hat, ist Leben und Friede.",
+   "reason_de": "Gegenüberstellung, die der Text selbst betont (Kriterium 2).",
+   "keywords": [
+    "was das Fleisch im Sinn hat, ist der Tod",
+    "ist Leben und Friede",
+    "Feindschaft gegen Gott"
+   ]
+  },
+  {
+   "reference": "ROM.8.9-ROM.8.11",
+   "text_de": "Wenn der Geist Gottes in den Glaubenden wohnt, wird der, der Christus Jesus auferweckt hat, auch ihre sterblichen Leiber lebendig machen.",
+   "reason_de": "Ausgang (Kriterium 3): Zuspruch und Ankündigung.",
+   "keywords": [
+    "wenn wirklich der Geist Gottes in euch wohnt",
+    "eure sterblichen Leiber lebendig machen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Lesarten zu 8,1, 8,2 und 8,11 – beim Vers als Lesart",
+  "Ob «wegen der Sünde» das Sündopfer meint (8,3) und ob «Geist» in 8,10 der Geist des Menschen ist – im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GLAUBENDE",
+  "FIG-JESUS",
+  "FIG-GOTT",
+  "FIG-HEILIGER-GEIST"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.8.1-ROM.8.11",
+   "fingerprint": "00612493d7976efc"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "These, Begründung, Gegensatz Fleisch ↔ Geist und alle vier Wenn-Sätze (8,9–11) vollständig; «lebendig machen» bleibt Ankündigung; Lesarten vermerkt.",
+  "changes_de": [
+   "core_de: Bedingung aus 8,11 ergänzt («in denen sein Geist wohnt»); ohne sie galt die Zusage allen.",
+   "Zusammenfassung: erstes Glied der Gegenüberstellung (8,5) ergänzt."
+  ]
+ }
+}

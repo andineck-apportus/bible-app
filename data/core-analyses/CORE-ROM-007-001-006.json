@@ -1,0 +1,181 @@
+{
+ "id": "CORE-ROM-007-001-006",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.7.1-ROM.7.6",
+ "target": "TU-ROM-007-001-006",
+ "core_de": "Das Gesetz ist Herr über den Menschen, solange er lebt; durch den Leib Christi sind die Glaubenden dem Gesetz gestorben, damit sie dem Auferweckten gehören, und so dienen sie auf neue Weise, im Geist.",
+ "gist_de": "Durch den Leib Christi sind wir dem Gesetz gestorben, damit wir dem Auferweckten gehören; so dienen wir auf neue Weise, im Geist.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "argument",
+    "subtype": "Grundsatz – Beispiel – Anwendung – einst und jetzt",
+    "range": "ROM.7.1-ROM.7.6",
+    "elements": [
+     {
+      "label": "Das Gesetz ist Herr über den Menschen, solange er lebt",
+      "ref": "ROM.7.1",
+      "role": "Grundsatz"
+     },
+     {
+      "label": "Die verheiratete Frau: gebunden, solange der Mann lebt; frei, wenn er stirbt",
+      "ref": "ROM.7.2-ROM.7.3",
+      "role": "Beispiel",
+      "child": "s2"
+     },
+     {
+      "label": "Also seid auch ihr dem Gesetz gestorben durch den Leib Christi, damit ihr dem gehört, der von den Toten auferweckt worden ist, und wir für Gott Frucht bringen",
+      "ref": "ROM.7.4",
+      "role": "Anwendung und Zweck"
+     },
+     {
+      "label": "Als wir im Fleisch waren ↔ jetzt aber",
+      "ref": "ROM.7.5-ROM.7.6",
+      "role": "Begründung: einst und jetzt",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ROM.7.2-ROM.7.4",
+       "note": "Beispiel und Anwendung decken sich nicht Glied für Glied: Im Beispiel stirbt der Mann, in der Anwendung sterben die Angeredeten. Gemeinsam ist, dass der Tod die Bindung löst."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Frucht bringen",
+       "refs": [
+        "ROM.7.4",
+        "ROM.7.5"
+       ],
+       "role": "für Gott ↔ für den Tod"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "solange – wenn aber",
+    "range": "ROM.7.2-ROM.7.3",
+    "elements": [
+     {
+      "label": "solange der Mann lebt → durch das Gesetz an ihn gebunden; gehört sie einem anderen, wird sie Ehebrecherin genannt",
+      "ref": "ROM.7.2-ROM.7.3",
+      "role": "solange er lebt"
+     },
+     {
+      "label": "wenn der Mann stirbt → vom Gesetz gelöst und frei; gehört sie einem anderen, ist sie keine Ehebrecherin",
+      "ref": "ROM.7.2-ROM.7.3",
+      "role": "wenn er stirbt"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "contrast",
+    "subtype": "einst ↔ jetzt",
+    "range": "ROM.7.5-ROM.7.6",
+    "elements": [
+     {
+      "label": "im Fleisch: sündige Leidenschaften, durch das Gesetz geweckt, wirkten in unseren Gliedern → Frucht für den Tod",
+      "ref": "ROM.7.5",
+      "role": "einst"
+     },
+     {
+      "label": "vom Gesetz gelöst, weil dem gestorben, was uns festhielt → auf neue Weise dienen, im Geist, nicht auf alte Weise, im Buchstaben",
+      "ref": "ROM.7.6",
+      "role": "jetzt"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.7.1-ROM.7.3",
+   "text_de": "Das Gesetz ist Herr über den Menschen, solange er lebt: Eine verheiratete Frau ist an ihren Mann gebunden, solange er lebt; stirbt er, ist sie frei.",
+   "reason_de": "Anfang (Kriterium 3): Grundsatz und Beispiel, auf denen die Anwendung ruht.",
+   "keywords": [
+    "Herr über den Menschen ist, solange er lebt",
+    "an den Mann gebunden",
+    "ist sie frei von dem Gesetz"
+   ]
+  },
+  {
+   "reference": "ROM.7.4",
+   "text_de": "Die Glaubenden sind dem Gesetz gestorben durch den Leib Christi, damit sie dem gehören, der von den Toten auferweckt worden ist, und für Gott Frucht bringen.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "dem Gesetz gestorben durch den Leib Christi",
+    "damit ihr einem anderen gehört",
+    "für Gott Frucht bringen"
+   ]
+  },
+  {
+   "reference": "ROM.7.5-ROM.7.6",
+   "text_de": "Einst brachten wir für den Tod Frucht; jetzt sind wir vom Gesetz gelöst und dienen auf neue Weise, im Geist, und nicht auf alte Weise, im Buchstaben.",
+   "reason_de": "Gegenüberstellung einst – jetzt (Kriterium 2) und Ausgang (Kriterium 3).",
+   "keywords": [
+    "für den Tod Frucht brachten",
+    "vom Gesetz gelöst",
+    "auf neue Weise dienen, im Geist"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Welches Gesetz mit «die das Gesetz kennen» gemeint ist (7,1) – im Entscheid beim Vers",
+  "Ob «Leib Christi» auch die Gemeinde meint (7,4) – im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GLAUBENDE",
+  "FIG-JESUS",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.7.1-ROM.7.6",
+   "fingerprint": "d6b9e9f337980dc8"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Grundsatz, Beispiel mit beiden Fällen (7,2–3), Anwendung und einst ↔ jetzt vollständig; dass sich Beispiel und Anwendung nicht Glied für Glied decken, ist als Deutung gekennzeichnet.",
+  "changes_de": [
+   "gist_de: «damit wir … auf neue Weise dienen» → «so dienen wir …»; das Dienen ist im Text Ergebnis (7,6 «so dass»), nicht Zweck."
+  ]
+ }
+}

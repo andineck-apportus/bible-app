@@ -1,0 +1,155 @@
+{
+ "id": "CORE-ROM-013",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "ROM.13",
+ "target": "SUM-CH-ROM-013",
+ "children": [
+  "CORE-ROM-013-001-007",
+  "CORE-ROM-013-008-014"
+ ],
+ "core_de": "Jeder soll sich den Mächten unterordnen, die von Gott eingesetzt sind, und allen geben, was er ihnen schuldet; schuldig bleibt man einander nur die Liebe, die das Gesetz erfüllt, und weil der Tag nahe ist, soll man die Werke der Finsternis abwerfen.",
+ "gist_de": "Jeder soll sich den Mächten unterordnen, die über ihm stehen; die Glaubenden sollen einander lieben, denn die Liebe erfüllt das Gesetz, und leben wie am Tag.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "argument",
+    "subtype": "drei Schritte: Mächte – Liebe – Zeit",
+    "range": "ROM.13.1-ROM.13.14",
+    "elements": [
+     {
+      "label": "Sich den Mächten unterordnen und allen geben, was man ihnen schuldet",
+      "ref": "ROM.13.1-ROM.13.7",
+      "role": "Schritt 1"
+     },
+     {
+      "label": "Niemandem etwas schuldig bleiben ausser der Liebe: Sie erfüllt das Gesetz",
+      "ref": "ROM.13.8-ROM.13.10",
+      "role": "Schritt 2"
+     },
+     {
+      "label": "Weil ihr die Zeit kennt: Nacht und Tag",
+      "ref": "ROM.13.11-ROM.13.14",
+      "role": "Schritt 3",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "schulden, schuldig",
+       "refs": [
+        "ROM.13.7",
+        "ROM.13.8"
+       ],
+       "role": "verbindet die beiden Abschnitte"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Nacht ↔ Tag",
+    "range": "ROM.13.11-ROM.13.14",
+    "elements": [
+     {
+      "label": "Nacht: vorgerückt; die Werke der Finsternis abwerfen",
+      "ref": "ROM.13.12-ROM.13.13",
+      "role": "Nacht"
+     },
+     {
+      "label": "Tag: nahe; die Waffen des Lichts und den Herrn Jesus Christus anziehen",
+      "ref": "ROM.13.12-ROM.13.14",
+      "role": "Tag"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.13.1-ROM.13.7",
+   "text_de": "Jeder Mensch soll sich den Mächten unterordnen, denn sie sind von Gott eingesetzt, und allen geben, was er ihnen schuldet.",
+   "reason_de": "Anfang (Kriterium 3); erste Hälfte der Kernaussage (Kriterium 1).",
+   "keywords": [
+    "sich den Mächten unterordnen",
+    "von Gott eingesetzt",
+    "Gebt allen, was ihr ihnen schuldet"
+   ]
+  },
+  {
+   "reference": "ROM.13.8-ROM.13.10",
+   "text_de": "Wer den anderen liebt, hat das Gesetz erfüllt.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "hat das Gesetz erfüllt",
+    "deinen Nächsten lieben wie dich selbst"
+   ]
+  },
+  {
+   "reference": "ROM.13.11-ROM.13.14",
+   "text_de": "Der Tag ist nahe: die Werke der Finsternis abwerfen und den Herrn Jesus Christus anziehen.",
+   "reason_de": "Ausgang (Kriterium 3) und Erkennungsbild (Kriterium 4).",
+   "keywords": [
+    "der Tag aber ist nahe",
+    "die Werke der Finsternis abwerfen",
+    "den Herrn Jesus Christus an"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Lob und Schwert der Macht (13,3–4) – im Abschnitt",
+  "Die einzelnen Gebote (13,9) und die drei Paare von 13,13 – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GLAUBENDE",
+  "FIG-GOTT",
+  "FIG-JESUS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "record": "CORE-ROM-013-001-007",
+   "fingerprint": "709f8920126109c3"
+  },
+  {
+   "record": "CORE-ROM-013-008-014",
+   "fingerprint": "27f73dbf24f4defc"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Drei Schritte (Mächte, Liebe, Zeit) mit ihrer Kernaussage; «schulden» verbindet die Abschnitte wie im Text.",
+  "changes_de": [
+   "gist_de: Befehlsform mit «euch» → «jeder soll», «die Glaubenden sollen» (13,1; Anrede in Briefen)."
+  ]
+ }
+}

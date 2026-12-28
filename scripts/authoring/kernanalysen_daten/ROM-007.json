@@ -1,0 +1,762 @@
+[
+ {
+  "suffix": "ROM-007-001-006",
+  "level": "section",
+  "target": "TU-ROM-007-001-006",
+  "reference": "ROM.7.1-ROM.7.6",
+  "core_de": "Das Gesetz ist Herr über den Menschen, solange er lebt; durch den Leib Christi sind die Glaubenden dem Gesetz gestorben, damit sie dem Auferweckten gehören, und so dienen sie auf neue Weise, im Geist.",
+  "gist_de": "Durch den Leib Christi sind wir dem Gesetz gestorben, damit wir dem Auferweckten gehören; so dienen wir auf neue Weise, im Geist.",
+  "gsw": {
+   "gist_de": "Dur de Liib vo Christus sind mir em Gsetz gstorbe, damit mir em Uferweckte ghöred; so diened mir uf nöii Art, im Geischt."
+  },
+  "mode": "letter",
+  "voice": {
+   "speaker": "FIG-PAULUS",
+   "addressee": "FIG-GRUPPE-GLAUBENDE"
+  },
+  "moments": [
+   {
+    "reference": "ROM.7.1-ROM.7.3",
+    "text_de": "Das Gesetz ist Herr über den Menschen, solange er lebt: Eine verheiratete Frau ist an ihren Mann gebunden, solange er lebt; stirbt er, ist sie frei.",
+    "reason_de": "Anfang (Kriterium 3): Grundsatz und Beispiel, auf denen die Anwendung ruht.",
+    "keywords": [
+     "Herr über den Menschen ist, solange er lebt",
+     "an den Mann gebunden",
+     "ist sie frei von dem Gesetz"
+    ]
+   },
+   {
+    "reference": "ROM.7.4",
+    "text_de": "Die Glaubenden sind dem Gesetz gestorben durch den Leib Christi, damit sie dem gehören, der von den Toten auferweckt worden ist, und für Gott Frucht bringen.",
+    "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+    "keywords": [
+     "dem Gesetz gestorben durch den Leib Christi",
+     "damit ihr einem anderen gehört",
+     "für Gott Frucht bringen"
+    ]
+   },
+   {
+    "reference": "ROM.7.5-ROM.7.6",
+    "text_de": "Einst brachten wir für den Tod Frucht; jetzt sind wir vom Gesetz gelöst und dienen auf neue Weise, im Geist, und nicht auf alte Weise, im Buchstaben.",
+    "reason_de": "Gegenüberstellung einst – jetzt (Kriterium 2) und Ausgang (Kriterium 3).",
+    "keywords": [
+     "für den Tod Frucht brachten",
+     "vom Gesetz gelöst",
+     "auf neue Weise dienen, im Geist"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Welches Gesetz mit «die das Gesetz kennen» gemeint ist (7,1) – im Entscheid beim Vers",
+   "Ob «Leib Christi» auch die Gemeinde meint (7,4) – im Entscheid beim Vers"
+  ],
+  "persons": [
+   "FIG-PAULUS",
+   "FIG-GRUPPE-GLAUBENDE",
+   "FIG-JESUS",
+   "FIG-GOTT"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "argument",
+     "subtype": "Grundsatz – Beispiel – Anwendung – einst und jetzt",
+     "range": "ROM.7.1-ROM.7.6",
+     "elements": [
+      {
+       "label": "Das Gesetz ist Herr über den Menschen, solange er lebt",
+       "ref": "ROM.7.1",
+       "role": "Grundsatz"
+      },
+      {
+       "label": "Die verheiratete Frau: gebunden, solange der Mann lebt; frei, wenn er stirbt",
+       "ref": "ROM.7.2-ROM.7.3",
+       "role": "Beispiel",
+       "child": "s2"
+      },
+      {
+       "label": "Also seid auch ihr dem Gesetz gestorben durch den Leib Christi, damit ihr dem gehört, der von den Toten auferweckt worden ist, und wir für Gott Frucht bringen",
+       "ref": "ROM.7.4",
+       "role": "Anwendung und Zweck"
+      },
+      {
+       "label": "Als wir im Fleisch waren ↔ jetzt aber",
+       "ref": "ROM.7.5-ROM.7.6",
+       "role": "Begründung: einst und jetzt",
+       "child": "s3"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-PAULUS",
+        "to": "FIG-GRUPPE-GLAUBENDE"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "ROM.7.2-ROM.7.4",
+        "note": "Beispiel und Anwendung decken sich nicht Glied für Glied: Im Beispiel stirbt der Mann, in der Anwendung sterben die Angeredeten. Gemeinsam ist, dass der Tod die Bindung löst."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Frucht bringen",
+        "refs": [
+         "ROM.7.4",
+         "ROM.7.5"
+        ],
+        "role": "für Gott ↔ für den Tod"
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "condition",
+     "subtype": "solange – wenn aber",
+     "range": "ROM.7.2-ROM.7.3",
+     "elements": [
+      {
+       "label": "solange der Mann lebt → durch das Gesetz an ihn gebunden; gehört sie einem anderen, wird sie Ehebrecherin genannt",
+       "ref": "ROM.7.2-ROM.7.3",
+       "role": "solange er lebt"
+      },
+      {
+       "label": "wenn der Mann stirbt → vom Gesetz gelöst und frei; gehört sie einem anderen, ist sie keine Ehebrecherin",
+       "ref": "ROM.7.2-ROM.7.3",
+       "role": "wenn er stirbt"
+      }
+     ],
+     "visual": "switch",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "contrast",
+     "subtype": "einst ↔ jetzt",
+     "range": "ROM.7.5-ROM.7.6",
+     "elements": [
+      {
+       "label": "im Fleisch: sündige Leidenschaften, durch das Gesetz geweckt, wirkten in unseren Gliedern → Frucht für den Tod",
+       "ref": "ROM.7.5",
+       "role": "einst"
+      },
+      {
+       "label": "vom Gesetz gelöst, weil dem gestorben, was uns festhielt → auf neue Weise dienen, im Geist, nicht auf alte Weise, im Buchstaben",
+       "ref": "ROM.7.6",
+       "role": "jetzt"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Grundsatz, Beispiel mit beiden Fällen (7,2–3), Anwendung und einst ↔ jetzt vollständig; dass sich Beispiel und Anwendung nicht Glied für Glied decken, ist als Deutung gekennzeichnet.",
+   "changes_de": [
+    "gist_de: «damit wir … auf neue Weise dienen» → «so dienen wir …»; das Dienen ist im Text Ergebnis (7,6 «so dass»), nicht Zweck."
+   ]
+  }
+ },
+ {
+  "suffix": "ROM-007-007-013",
+  "level": "section",
+  "target": "TU-ROM-007-007-013",
+  "reference": "ROM.7.7-ROM.7.13",
+  "core_de": "Das Gesetz ist nicht Sünde, sondern heilig; die Sünde aber hat durch das gute Gebot die Begierde bewirkt und den Tod gebracht, damit sie als Sünde sichtbar wird.",
+  "gist_de": "Das Gesetz ist nicht Sünde, sondern heilig; die Sünde aber hat durch das gute Gebot den Tod gebracht.",
+  "gsw": {
+   "gist_de": "S Gsetz isch nöd Sünd, sondern heilig; d Sünd aber hät dur s guet Gebot de Tod bracht."
+  },
+  "mode": "letter",
+  "voice": {
+   "speaker": "FIG-PAULUS",
+   "addressee": "FIG-GRUPPE-GLAUBENDE"
+  },
+  "moments": [
+   {
+    "reference": "ROM.7.7-ROM.7.8",
+    "text_de": "Ist das Gesetz Sünde? Auf keinen Fall: Nur durch das Gesetz habe ich die Sünde erkannt; die Sünde aber ergriff die Gelegenheit und bewirkte durch das Gebot jede Art von Begierde.",
+    "reason_de": "Anfang (Kriterium 3): Einwand und Antwort.",
+    "keywords": [
+     "Ist das Gesetz Sünde",
+     "nur durch das Gesetz erkannt",
+     "ergriff die Gelegenheit"
+    ]
+   },
+   {
+    "reference": "ROM.7.9-ROM.7.11",
+    "text_de": "Als das Gebot kam, lebte die Sünde auf, und ich starb: Das Gebot, das zum Leben führen sollte, führte zum Tod.",
+    "reason_de": "Umschlag vom Leben zum Tod, den der Text betont (Kriterium 2); Erkennungsmoment (Kriterium 4).",
+    "keywords": [
+     "lebte die Sünde auf",
+     "das zum Leben führen sollte, führte zum Tod",
+     "täuschte mich durch das Gebot"
+    ]
+   },
+   {
+    "reference": "ROM.7.12-ROM.7.13",
+    "text_de": "Das Gesetz ist heilig, das Gebot heilig, gerecht und gut; durch das Gute brachte mir die Sünde den Tod, damit sie als Sünde sichtbar wird.",
+    "reason_de": "Trägt die Kernaussage (Kriterium 1); Ausgang (Kriterium 3).",
+    "keywords": [
+     "heilig, gerecht und gut",
+     "als Sünde sichtbar werden",
+     "durch das Gute den Tod brachte"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Wer «ich» sagt (7,7–25) – umstritten; in der Struktur und im Entscheid beim Vers",
+   "Anklang an die Schlange im Garten Eden bei «täuschte mich» (7,11) – im Entscheid beim Vers"
+  ],
+  "persons": [
+   "FIG-PAULUS"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "objection",
+     "subtype": "zwei Fragen und ihre Antworten",
+     "range": "ROM.7.7-ROM.7.13",
+     "elements": [
+      {
+       "label": "Ist das Gesetz Sünde?",
+       "ref": "ROM.7.7-ROM.7.12",
+       "role": "Frage 1",
+       "child": "s2"
+      },
+      {
+       "label": "Ist das Gute für mich zum Tod geworden?",
+       "ref": "ROM.7.13",
+       "role": "Frage 2",
+       "child": "s4"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "ein gedachtes Gegenüber",
+        "to": "FIG-PAULUS",
+        "note": "Die Fragen nehmen mögliche Einwände auf; der Text kennzeichnet nicht, wer spricht."
+       },
+       {
+        "who": "FIG-PAULUS",
+        "to": "FIG-GRUPPE-GLAUBENDE",
+        "note": "in der Ich-Form"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "ROM.7.7-ROM.7.13",
+        "note": "Wer «ich» sagt, ist seit der alten Kirche umstritten: Paulus selbst, Adam, Israel vor und nach dem Sinai oder der Mensch überhaupt; verdichtet ist die Ich-Form."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Gebot",
+        "refs": [
+         "ROM.7.8",
+         "ROM.7.9",
+         "ROM.7.10",
+         "ROM.7.11",
+         "ROM.7.12",
+         "ROM.7.13"
+        ],
+        "role": "Werkzeug der Sünde und doch heilig, gerecht und gut"
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "objection",
+     "range": "ROM.7.7-ROM.7.12",
+     "elements": [
+      {
+       "label": "Ist das Gesetz Sünde?",
+       "ref": "ROM.7.7",
+       "role": "Einwand"
+      },
+      {
+       "label": "Auf keinen Fall! Aber nur durch das Gesetz habe ich die Sünde erkannt; von der Begierde wüsste ich nichts ohne «Du sollst nicht begehren»",
+       "ref": "ROM.7.7",
+       "role": "Antwort"
+      },
+      {
+       "label": "was die Sünde durch das Gebot bewirkte",
+       "ref": "ROM.7.8-ROM.7.11",
+       "role": "Begründung",
+       "child": "s3"
+      },
+      {
+       "label": "Also ist das Gesetz heilig, und das Gebot ist heilig, gerecht und gut",
+       "ref": "ROM.7.12",
+       "role": "Folgerung"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "ref": "EXO.20.17",
+        "kind": "Zitat"
+       },
+       {
+        "ref": "DEU.5.21",
+        "kind": "Zitat"
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "sequence",
+     "subtype": "vom Leben zum Tod",
+     "range": "ROM.7.8-ROM.7.11",
+     "elements": [
+      {
+       "label": "Ohne Gesetz ist die Sünde tot; ich lebte einst ohne Gesetz",
+       "ref": "ROM.7.8-ROM.7.9",
+       "role": "vorher"
+      },
+      {
+       "label": "Das Gebot kam: Die Sünde ergriff die Gelegenheit, bewirkte jede Art von Begierde und lebte auf",
+       "ref": "ROM.7.8-ROM.7.9",
+       "role": "das Gebot kommt"
+      },
+      {
+       "label": "Ich aber starb: Das Gebot, das zum Leben führen sollte, führte zum Tod",
+       "ref": "ROM.7.10",
+       "role": "Folge"
+      },
+      {
+       "label": "Denn die Sünde täuschte mich durch das Gebot und tötete mich dadurch",
+       "ref": "ROM.7.11",
+       "role": "Grund"
+      }
+     ],
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s4",
+     "pattern": "objection",
+     "range": "ROM.7.13",
+     "elements": [
+      {
+       "label": "Ist also das Gute für mich zum Tod geworden?",
+       "ref": "ROM.7.13",
+       "role": "Einwand"
+      },
+      {
+       "label": "Auf keinen Fall! Die Sünde brachte mir durch das Gute den Tod; so sollte sie als Sünde sichtbar und durch das Gebot über alle Massen sündig werden",
+       "ref": "ROM.7.13",
+       "role": "Antwort und Zweck"
+      }
+     ],
+     "visual": "dialogue",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Beide Fragen mit Antwort, Ablauf vom Leben zum Tod (7,8–11) und Zweck (7,13) in der Richtung des Textes; wer «ich» sagt, ist offen gelassen. Keine Änderung nötig.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "ROM-007-014-025",
+  "level": "section",
+  "target": "TU-ROM-007-014-025",
+  "reference": "ROM.7.14-ROM.7.25",
+  "core_de": "Paulus sagt in der Ich-Form: Ich will das Gute und tue das Böse, denn die Sünde wohnt in mir und ein anderes Gesetz hält mich gefangen; auf den Ruf nach Rettung folgt der Dank an Gott durch Jesus Christus.",
+  "gist_de": "Paulus sagt in der Ich-Form: Ich tue nicht das Gute, das ich will, sondern das Böse; auf die Frage, wer mich retten wird, folgt der Dank an Gott durch Jesus Christus.",
+  "gsw": {
+   "gist_de": "De Paulus seit i de Ich-Form: Ich tue nöd s Guete, wo ich wott, sondern s Böse; uf d Frag, wär mich rettet, chunnt de Dank a Gott dur Jesus Christus."
+  },
+  "mode": "letter",
+  "voice": {
+   "speaker": "FIG-PAULUS",
+   "addressee": "FIG-GRUPPE-GLAUBENDE"
+  },
+  "moments": [
+   {
+    "reference": "ROM.7.14-ROM.7.17",
+    "text_de": "Das Gesetz ist geistlich, ich aber bin fleischlich, verkauft unter die Sünde; ich tue, was ich hasse, und nicht mehr ich vollbringe es, sondern die Sünde, die in mir wohnt.",
+    "reason_de": "Anfang (Kriterium 3); nennt den Grund, der die Kernaussage trägt (Kriterium 1).",
+    "keywords": [
+     "verkauft unter die Sünde",
+     "was ich hasse, das tue ich",
+     "die Sünde, die in mir wohnt"
+    ]
+   },
+   {
+    "reference": "ROM.7.18-ROM.7.23",
+    "text_de": "Das Wollen ist da, das Vollbringen des Guten nicht; mit dem inneren Menschen freue ich mich am Gesetz Gottes, aber ein anderes Gesetz in meinen Gliedern hält mich gefangen.",
+    "reason_de": "Gegensatz von Wollen und Tun, den der Text wiederholt (Kriterien 1 und 2).",
+    "keywords": [
+     "Das Wollen ist nämlich bei mir vorhanden",
+     "nicht das Gute, das ich will",
+     "ein anderes Gesetz in meinen Gliedern"
+    ]
+   },
+   {
+    "reference": "ROM.7.24-ROM.7.25",
+    "text_de": "Auf den Ruf «Wer wird mich retten aus diesem Leib des Todes?» folgt der Dank an Gott durch Jesus Christus; mit dem Verstand diene ich dem Gesetz Gottes, mit dem Fleisch dem Gesetz der Sünde.",
+    "reason_de": "Höhepunkt und Ausgang (Kriterien 2 und 3); Erkennungsmoment (Kriterium 4).",
+    "keywords": [
+     "Wer wird mich retten",
+     "Dank sei Gott durch Jesus Christus",
+     "mit dem Verstand dem Gesetz Gottes"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Wer «ich» sagt – umstritten; in der Struktur und im Entscheid bei 7,9",
+   "Warum nach dem Dank noch einmal der Zwiespalt folgt (7,25) – im Entscheid beim Vers"
+  ],
+  "persons": [
+   "FIG-PAULUS",
+   "FIG-GOTT",
+   "FIG-JESUS"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "argument",
+     "subtype": "Ausgangspunkt – Zwiespalt – Befund – Ruf und Dank – Schluss",
+     "range": "ROM.7.14-ROM.7.25",
+     "elements": [
+      {
+       "label": "Das Gesetz ist geistlich, ich aber bin fleischlich, verkauft unter die Sünde",
+       "ref": "ROM.7.14",
+       "role": "Ausgangspunkt"
+      },
+      {
+       "label": "Wollen und Tun gehen auseinander, zweimal ausgeführt",
+       "ref": "ROM.7.15-ROM.7.20",
+       "role": "Zwiespalt",
+       "child": "s2"
+      },
+      {
+       "label": "Zwei Gesetze stehen gegeneinander",
+       "ref": "ROM.7.21-ROM.7.23",
+       "role": "Befund",
+       "child": "s3"
+      },
+      {
+       "label": "Ich elender Mensch! Wer wird mich retten aus diesem Leib des Todes?",
+       "ref": "ROM.7.24",
+       "role": "Ruf"
+      },
+      {
+       "label": "Dank sei Gott durch Jesus Christus, unseren Herrn",
+       "ref": "ROM.7.25",
+       "role": "Dank"
+      },
+      {
+       "label": "So diene ich selbst mit dem Verstand dem Gesetz Gottes, mit dem Fleisch aber dem Gesetz der Sünde",
+       "ref": "ROM.7.25",
+       "role": "Schluss"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-PAULUS",
+        "to": "FIG-GRUPPE-GLAUBENDE",
+        "note": "in der Ich-Form"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "ROM.7.14-ROM.7.25",
+        "note": "Wer «ich» sagt, ist seit der alten Kirche umstritten: Paulus selbst, Adam, Israel vor und nach dem Sinai oder der Mensch überhaupt; verdichtet ist die Ich-Form."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "die Sünde, die in mir wohnt",
+        "refs": [
+         "ROM.7.17",
+         "ROM.7.20"
+        ],
+        "role": "schliesst beide Durchgänge ab"
+       },
+       {
+        "word": "Gesetz",
+        "refs": [
+         "ROM.7.14",
+         "ROM.7.16",
+         "ROM.7.21",
+         "ROM.7.22",
+         "ROM.7.23",
+         "ROM.7.25"
+        ],
+        "role": "Gesetz Gottes ↔ Gesetz der Sünde"
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "subtype": "Wollen ↔ Tun",
+     "range": "ROM.7.15-ROM.7.20",
+     "elements": [
+      {
+       "label": "Ich tue nicht, was ich will, sondern was ich hasse; damit stimme ich dem Gesetz zu, dass es gut ist",
+       "ref": "ROM.7.15-ROM.7.16",
+       "role": "erster Durchgang"
+      },
+      {
+       "label": "Nicht mehr ich vollbringe es, sondern die Sünde, die in mir wohnt",
+       "ref": "ROM.7.17",
+       "role": "Folgerung"
+      },
+      {
+       "label": "In meinem Fleisch wohnt nichts Gutes: Das Wollen ist da, das Vollbringen des Guten nicht; nicht das Gute, das ich will, tue ich, sondern das Böse, das ich nicht will",
+       "ref": "ROM.7.18-ROM.7.19",
+       "role": "zweiter Durchgang"
+      },
+      {
+       "label": "Nicht mehr ich vollbringe es, sondern die Sünde, die in mir wohnt",
+       "ref": "ROM.7.20",
+       "role": "Folgerung"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "contrast",
+     "subtype": "Gesetz Gottes ↔ Gesetz der Sünde",
+     "range": "ROM.7.21-ROM.7.23",
+     "elements": [
+      {
+       "label": "Wenn ich das Gute tun will, ist bei mir das Böse vorhanden",
+       "ref": "ROM.7.21",
+       "role": "Befund"
+      },
+      {
+       "label": "nach dem inneren Menschen: Freude am Gesetz Gottes",
+       "ref": "ROM.7.22",
+       "role": "innerer Mensch, Verstand"
+      },
+      {
+       "label": "in den Gliedern: ein anderes Gesetz, das gegen das Gesetz meines Verstandes kämpft und mich gefangen hält im Gesetz der Sünde",
+       "ref": "ROM.7.23",
+       "role": "Glieder"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Beide Durchgänge Wollen ↔ Tun, Befund, Ruf, Dank und Schluss vollständig; die Deutung des «Ich» ist gekennzeichnet.",
+   "changes_de": [
+    "core_de und gist_de: «in der Ich-Form» ergänzt (Regel zur Anrede); «rettet» → «retten wird» (7,24, Zukunft).",
+    "Zusammenfassung: Befund aus 7,21 ergänzt; er ist ein Glied der Struktur."
+   ]
+  }
+ },
+ {
+  "suffix": "ROM-007",
+  "level": "chapter",
+  "target": "SUM-CH-ROM-007",
+  "reference": "ROM.7.1-ROM.7.25",
+  "children": [
+   "ROM-007-001-006",
+   "ROM-007-007-013",
+   "ROM-007-014-025"
+  ],
+  "core_de": "Durch den Leib Christi sind wir vom Gesetz gelöst; das Gesetz ist heilig, die Sünde aber hat durch das gute Gebot den Tod gebracht; Paulus sagt in der Ich-Form: Ich tue das Böse, das ich nicht will, und auf den Ruf nach Rettung folgt der Dank an Gott durch Jesus Christus.",
+  "gist_de": "Wir sind vom Gesetz gelöst; das Gesetz ist heilig, aber die Sünde hat durch das gute Gebot den Tod gebracht, und auf den Ruf nach Rettung folgt der Dank an Gott durch Jesus Christus.",
+  "gsw": {
+   "gist_de": "Mir sind vom Gsetz glöst; s Gsetz isch heilig, aber d Sünd hät dur s guet Gebot de Tod bracht, und uf de Ruef nach Rettig chunnt de Dank a Gott dur Jesus Christus."
+  },
+  "mode": "letter",
+  "voice": {
+   "speaker": "FIG-PAULUS",
+   "addressee": "FIG-GRUPPE-GLAUBENDE"
+  },
+  "moments": [
+   {
+    "reference": "ROM.7.1-ROM.7.6",
+    "text_de": "Das Gesetz ist Herr über den Menschen, solange er lebt; durch den Leib Christi sind wir dem Gesetz gestorben und dienen auf neue Weise, im Geist.",
+    "reason_de": "Anfang (Kriterium 3); trägt die erste Hälfte der Kernaussage (Kriterium 1).",
+    "keywords": [
+     "solange er lebt",
+     "dem Gesetz gestorben durch den Leib Christi",
+     "auf neue Weise dienen, im Geist"
+    ]
+   },
+   {
+    "reference": "ROM.7.7-ROM.7.13",
+    "text_de": "Das Gesetz ist nicht Sünde, sondern heilig; die Sünde aber ergriff die Gelegenheit und brachte durch das gute Gebot den Tod.",
+    "reason_de": "Einwand und Antwort, die der Text scharf formuliert (Kriterium 2).",
+    "keywords": [
+     "Ist das Gesetz Sünde",
+     "ergriff die Gelegenheit",
+     "heilig, gerecht und gut"
+    ]
+   },
+   {
+    "reference": "ROM.7.14-ROM.7.23",
+    "text_de": "Ich tue nicht das Gute, das ich will, sondern das Böse, das ich nicht will, denn die Sünde wohnt in mir.",
+    "reason_de": "Trägt die zweite Hälfte der Kernaussage (Kriterium 1); Erkennungsmoment (Kriterium 4).",
+    "keywords": [
+     "nicht das Gute, das ich will",
+     "die Sünde, die in mir wohnt"
+    ]
+   },
+   {
+    "reference": "ROM.7.24-ROM.7.25",
+    "text_de": "Auf den Ruf nach Rettung aus dem Leib des Todes folgt der Dank an Gott durch Jesus Christus.",
+    "reason_de": "Ausgang (Kriterium 3).",
+    "keywords": [
+     "Wer wird mich retten",
+     "Dank sei Gott durch Jesus Christus"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Das Beispiel der verheirateten Frau (7,2–3) – im Abschnitt vollständig",
+   "Wer «ich» sagt (7,7–25) – umstritten; in der Struktur und im Entscheid bei 7,9"
+  ],
+  "persons": [
+   "FIG-PAULUS",
+   "FIG-GRUPPE-GLAUBENDE",
+   "FIG-JESUS",
+   "FIG-GOTT"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "argument",
+     "subtype": "vom Gesetz gelöst – das Gesetz ist nicht Sünde – der Zwiespalt",
+     "range": "ROM.7.1-ROM.7.25",
+     "elements": [
+      {
+       "label": "Durch den Leib Christi dem Gesetz gestorben, so dass wir auf neue Weise dienen, im Geist",
+       "ref": "ROM.7.1-ROM.7.6",
+       "role": "Abschnitt: vom Gesetz gelöst"
+      },
+      {
+       "label": "Ist das Gesetz Sünde? Auf keinen Fall: Es ist heilig, aber die Sünde brachte durch das Gebot den Tod",
+       "ref": "ROM.7.7-ROM.7.13",
+       "role": "Abschnitt: Einwand und Antwort"
+      },
+      {
+       "label": "Ich will das Gute und tue das Böse; Ruf nach Rettung und Dank",
+       "ref": "ROM.7.14-ROM.7.25",
+       "role": "Abschnitt: Zwiespalt",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-PAULUS",
+        "to": "FIG-GRUPPE-GLAUBENDE",
+        "note": "ab 7,7 in der Ich-Form"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "ROM.7.7-ROM.7.25",
+        "note": "Wer «ich» sagt, ist seit der alten Kirche umstritten: Paulus selbst, Adam, Israel vor und nach dem Sinai oder der Mensch überhaupt; verdichtet ist die Ich-Form."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Gesetz",
+        "refs": [
+         "ROM.7.1",
+         "ROM.7.4",
+         "ROM.7.6",
+         "ROM.7.7",
+         "ROM.7.12",
+         "ROM.7.14",
+         "ROM.7.22",
+         "ROM.7.25"
+        ],
+        "role": "verbindet die drei Abschnitte"
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "subtype": "Wollen ↔ Tun",
+     "range": "ROM.7.14-ROM.7.25",
+     "elements": [
+      {
+       "label": "Wollen, innerer Mensch, Verstand: das Gute, das Gesetz Gottes",
+       "ref": "ROM.7.18-ROM.7.25",
+       "role": "was ich will"
+      },
+      {
+       "label": "Tun, Fleisch, Glieder: das Böse, das Gesetz der Sünde",
+       "ref": "ROM.7.18-ROM.7.25",
+       "role": "was ich tue"
+      },
+      {
+       "label": "Wer wird mich retten? – Dank sei Gott durch Jesus Christus",
+       "ref": "ROM.7.24-ROM.7.25",
+       "role": "Ruf und Dank"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Alle drei Abschnitte mit ihrer Kernaussage; Ruf und Dank (7,24–25) als Ausgang belegt.",
+   "changes_de": [
+    "Struktur s1 und Zusammenfassung: Das Dienen auf neue Weise ist Ergebnis, nicht Zweck (7,6).",
+    "core_de und gist_de: «bringt» → «hat … gebracht» (7,10–13); «bis zum Ruf» war kein Glied des Textes; Ich-Form gekennzeichnet; im gist_de fehlte der dritte Abschnitt."
+   ]
+  }
+ }
+]

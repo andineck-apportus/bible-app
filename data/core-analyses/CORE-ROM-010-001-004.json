@@ -1,0 +1,138 @@
+{
+ "id": "CORE-ROM-010-001-004",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.10.1-ROM.10.4",
+ "target": "TU-ROM-010-001-004",
+ "core_de": "Paulus betet, dass die Israeliten gerettet werden: Sie haben Eifer für Gott, aber nicht mit Erkenntnis, und haben sich der Gerechtigkeit Gottes nicht untergeordnet; denn Christus ist das Ende des Gesetzes, zur Gerechtigkeit für jeden, der glaubt.",
+ "gist_de": "Israel hat Eifer für Gott, aber nicht mit Erkenntnis; Christus ist das Ende des Gesetzes, zur Gerechtigkeit für jeden, der glaubt.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "cause",
+    "subtype": "Begründungskette rückwärts: denn … nämlich … denn",
+    "range": "ROM.10.1-ROM.10.4",
+    "elements": [
+     {
+      "label": "Wunsch und Gebet: dass sie gerettet werden",
+      "ref": "ROM.10.1",
+      "role": "Ausgangspunkt"
+     },
+     {
+      "label": "denn sie haben Eifer für Gott, aber nicht mit Erkenntnis",
+      "ref": "ROM.10.2",
+      "role": "Begründung 1"
+     },
+     {
+      "label": "sie kannten nämlich die Gerechtigkeit Gottes nicht",
+      "ref": "ROM.10.3",
+      "role": "Begründung 2",
+      "child": "s2"
+     },
+     {
+      "label": "denn Christus ist das Ende des Gesetzes, zur Gerechtigkeit für jeden, der glaubt",
+      "ref": "ROM.10.4",
+      "role": "Begründung 3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ROM.10.4",
+       "note": "Das griechische Wort heisst «Ende» und «Ziel»; verdichtet ist der Lesetext."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "eigene Gerechtigkeit ↔ Gerechtigkeit Gottes",
+    "range": "ROM.10.3",
+    "elements": [
+     {
+      "label": "ihre eigene Gerechtigkeit suchten sie aufzurichten",
+      "ref": "ROM.10.3",
+      "role": "die eigene"
+     },
+     {
+      "label": "die Gerechtigkeit Gottes kannten sie nicht und haben sich ihr nicht untergeordnet",
+      "ref": "ROM.10.3",
+      "role": "die Gottes"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.10.1-ROM.10.2",
+   "text_de": "Paulus wünscht von Herzen und betet zu Gott, dass die Israeliten gerettet werden; er bezeugt ihnen Eifer für Gott, aber nicht mit Erkenntnis.",
+   "reason_de": "Anfang (Kriterium 3): Wunsch und Zeugnis.",
+   "keywords": [
+    "mein Gebet zu Gott für sie ist, dass sie gerettet werden",
+    "Eifer für Gott haben, aber nicht mit Erkenntnis"
+   ]
+  },
+  {
+   "reference": "ROM.10.3-ROM.10.4",
+   "text_de": "Sie kannten die Gerechtigkeit Gottes nicht und suchten ihre eigene aufzurichten; denn Christus ist das Ende des Gesetzes, zur Gerechtigkeit für jeden, der glaubt.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); Ausgang und Erkennungsmoment (Kriterien 3 und 4).",
+   "keywords": [
+    "suchten ihre eigene aufzurichten",
+    "Christus ist das Ende des Gesetzes",
+    "für jeden, der glaubt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob das griechische Wort in 10,4 «Ende» oder «Ziel» des Gesetzes meint – im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GOTT",
+  "FIG-JESUS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.10.1-ROM.10.4",
+   "fingerprint": "e31d973279153cee"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Begründungskette (10,2–4) und eigene ↔ Gottes Gerechtigkeit vollständig; «Ende» oder «Ziel» (10,4) als offen vermerkt.",
+  "changes_de": [
+   "Moment 2: «Christus aber» → «denn Christus» (10,4 begründet, kein Gegensatz)."
+  ]
+ }
+}

@@ -1,0 +1,196 @@
+{
+ "id": "CORE-ROM-001",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "ROM.1.1-ROM.1.32",
+ "target": "SUM-CH-ROM-001",
+ "children": [
+  "CORE-ROM-001-001-007",
+  "CORE-ROM-001-008-015",
+  "CORE-ROM-001-016-017",
+  "CORE-ROM-001-018-032"
+ ],
+ "core_de": "Paulus grüsst die Heiligen in Rom und möchte ihnen das Evangelium verkünden: Es ist Gottes Kraft zur Rettung für jeden, der glaubt, denn über alle Gottlosigkeit und Ungerechtigkeit der Menschen wird Gottes Zorn offenbart.",
+ "gist_de": "Paulus will auch in Rom das Evangelium verkünden, Gottes Kraft zur Rettung für jeden, der glaubt; über die Ungerechtigkeit der Menschen wird Gottes Zorn offenbart.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "form",
+    "form_type": "letter",
+    "subtype": "Briefanfang: Briefkopf – Dank – Thema – Beginn des Lehrteils",
+    "range": "ROM.1.1-ROM.1.32",
+    "elements": [
+     {
+      "label": "Briefkopf: Paulus an die Heiligen in Rom; das Evangelium von Gottes Sohn",
+      "ref": "ROM.1.1-ROM.1.7",
+      "role": "Abschnitt: Briefkopf"
+     },
+     {
+      "label": "Dank für ihren Glauben; Wunsch, nach Rom zu kommen",
+      "ref": "ROM.1.8-ROM.1.15",
+      "role": "Abschnitt: Dank und Reisewunsch"
+     },
+     {
+      "label": "Das Evangelium: Gottes Kraft zur Rettung für jeden, der glaubt; darin wird Gottes Gerechtigkeit offenbart",
+      "ref": "ROM.1.16-ROM.1.17",
+      "role": "Abschnitt: Kraft zur Rettung"
+     },
+     {
+      "label": "Gottes Zorn über Gottlosigkeit und Ungerechtigkeit; dreimal lieferte Gott sie aus",
+      "ref": "ROM.1.18-ROM.1.32",
+      "role": "Abschnitt: Gottes Zorn",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ],
+     "genre": [
+      {
+       "note": "Briefformular (Forschungsbegriff)."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Evangelium",
+       "refs": [
+        "ROM.1.1",
+        "ROM.1.9",
+        "ROM.1.15",
+        "ROM.1.16"
+       ],
+       "role": "verbindet Briefkopf, Dank und Thema"
+      },
+      {
+       "word": "wird offenbart",
+       "refs": [
+        "ROM.1.17",
+        "ROM.1.18"
+       ],
+       "role": "stellt Gottes Gerechtigkeit und Gottes Zorn nebeneinander"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Tat der Menschen → Gott lieferte sie aus",
+    "range": "ROM.1.23-ROM.1.28",
+    "elements": [
+     {
+      "label": "Herrlichkeit gegen ein Bild → Unreinheit",
+      "ref": "ROM.1.23-ROM.1.24",
+      "role": "erstes Mal"
+     },
+     {
+      "label": "Wahrheit mit der Lüge → entehrende Leidenschaften",
+      "ref": "ROM.1.25-ROM.1.27",
+      "role": "zweites Mal"
+     },
+     {
+      "label": "Gott nicht für wert gehalten → wertloser Verstand",
+      "ref": "ROM.1.28",
+      "role": "drittes Mal"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.1.1-ROM.1.7",
+   "text_de": "Paulus, berufener Apostel, grüsst die Heiligen in Rom; sein Evangelium handelt von Gottes Sohn Jesus Christus.",
+   "reason_de": "Anfang (Kriterium 3): Absender, Empfänger und Inhalt des Evangeliums.",
+   "keywords": [
+    "berufener Apostel",
+    "Sohn Gottes in Kraft"
+   ]
+  },
+  {
+   "reference": "ROM.1.8-ROM.1.15",
+   "text_de": "Er dankt für ihren Glauben und ist bereit, auch in Rom das Evangelium zu verkünden.",
+   "reason_de": "Anlass des Briefes (Kriterium 3).",
+   "keywords": [
+    "zu euch zu kommen",
+    "auch euch in Rom das Evangelium zu verkünden"
+   ]
+  },
+  {
+   "reference": "ROM.1.16-ROM.1.17",
+   "text_de": "Das Evangelium ist Gottes Kraft zur Rettung für jeden, der glaubt; darin wird die Gerechtigkeit Gottes offenbart.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); bekanntester Satz des Kapitels (Kriterium 4).",
+   "keywords": [
+    "Gottes Kraft zur Rettung für jeden, der glaubt",
+    "die Gerechtigkeit Gottes offenbart"
+   ]
+  },
+  {
+   "reference": "ROM.1.18-ROM.1.28",
+   "text_de": "Gottes Zorn wird offenbart über die Menschen, die Gott kannten und doch seine Herrlichkeit und Wahrheit eintauschten; darum lieferte er sie aus.",
+   "reason_de": "Beginn des Lehrteils (Kriterium 3); dreifache Wiederholung (Kriterium 2).",
+   "keywords": [
+    "der Zorn Gottes",
+    "Darum lieferte Gott sie"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Einzelne Verfehlungen (1,26–31) – im Abschnitt vollständig",
+  "Reisepläne im Einzelnen (1,10–13) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GLAUBENDE",
+  "FIG-JESUS",
+  "FIG-GOTT",
+  "FIG-ROLLE-MENSCH"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "record": "CORE-ROM-001-001-007",
+   "fingerprint": "15d833a778d17015"
+  },
+  {
+   "record": "CORE-ROM-001-008-015",
+   "fingerprint": "13d04003f954a69a"
+  },
+  {
+   "record": "CORE-ROM-001-016-017",
+   "fingerprint": "6a42a526ebf64851"
+  },
+  {
+   "record": "CORE-ROM-001-018-032",
+   "fingerprint": "51b3683bcc61b409"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle vier Abschnitte in Struktur, Momenten und Zusammenfassung mit ihrer Kernaussage; die Verbindung «Kraft zur Rettung … denn … Gottes Zorn» folgt 1,16–18.",
+  "changes_de": []
+ }
+}

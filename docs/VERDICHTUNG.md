@@ -105,6 +105,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    (`speakers`: «Erzähler, der sich mit «wir» zu den Reisenden zählt»), nicht in der Zusammenfassung. Wer gemeint ist, bleibt offen, wenn der Text es nicht sagt.
 13. **Jede Zusammenfassung ist für sich verständlich** (2026-12-28). Sie nennt die Handelnden am Anfang mit Namen, nicht mit
    «sie» oder «dieses Wort» im Rückgriff auf den Abschnitt davor; sagt der Text selbst nicht, wer gemeint ist, bleibt das so.
+   Ein Ausdruck, der ohne sein Kapitel nicht verständlich ist («Gnadenwerk», [[2CO.8.6]]), bekommt auf Buchebene eine Beifügung
+   aus dem Text («ihre Gabe für die Heiligen», [[2CO.8.20]]).
    Titel und Kurzsätze geben Ankündigungen als Ankündigung wieder wie die Zusammenfassung («Der Herr will Paulus zu den
    Heiden senden», [[ACT.22.21]]).
 14. **Heilungen und Auferweckungen durch Apostel** (2026-12-28). Es steht, was sie tun und sagen und was geschieht («Petrus
@@ -175,6 +177,35 @@ Ein Moment wird gewählt, wenn er möglichst viele dieser Fragen bejaht, in dies
 Weggelassen werden, wenn sie die Kernaussage nicht tragen: Nebenfiguren, Zahlen, Ortsangaben, Wiederholungen, Übergänge.
 Erklärungen gehören in «Hintergrund damals», nicht in Zusammenfassung oder Bild. Nichts wird hinzugefügt, was der Text nicht
 sagt; eine Deutung wird als Deutung gekennzeichnet.
+
+**Wortlaut von Kernaussage und Zusammenfassung** (aus der Prüfung von Römer 1–5, 2026-12-27):
+
+- Ankündigungen bleiben in der Zukunft, auch in der Kernaussage und in der Kurzfassung («Gott wird jedem vergelten»).
+- Kein vorangestelltes Partizip vor «haben»: «Gerecht gesprochen haben wir Frieden» liest sich als Vergangenheit; besser ein
+  ganzer Satz («Da wir gerecht gesprochen sind, haben wir Frieden»).
+- Kein Fürwort und kein «das geschah», wenn dazwischen eine andere Person genannt ist; die Handelnden beim Namen nennen.
+- Fragen (aus Römer und 1. Korinther, 2026-12-28): Eine Frage, die den Abschnitt eröffnet und gleich beantwortet wird, bleibt eine Frage
+  mit Antwort («Sollen wir sündigen …? Auf keinen Fall»). Eine echte oder offen gelassene Frage heisst «Paulus fragt, ob …». Eine Frage,
+  deren Antwort der Text selbst voraussetzt («Wisst ihr nicht, dass …»), darf als Aussage stehen; auf Kapitelebene ist das die Regel.
+- Anrede in Briefen: «ihr» wird zu den Empfängern («die Glaubenden in Rom», «die Gemeinde»); «wir» bleibt «wir», wo der Text offenlässt,
+  wer gemeint ist; «ich» wird zum Namen, ausser der Abschnitt lebt von der Ich-Form ([[ROM.7.7-ROM.7.25]]), dann steht «in der Ich-Form» dabei.
+  Das gilt auch für `gist_de` und die Momente: «die Glaubenden sollen …», keine Befehlsform mit «ihr».
+- Wechselt ein Brief zwischen «ich» und «wir» (2. Korinther, 2026-12-28) und spricht Paulus dabei von sich und seinem Dienst, steht «Paulus»;
+  dass der Text «wir» sagt, steht in `omitted_de`. Schliesst «wir» erkennbar genannte Personen ein ([[2CO.12.18]]), werden sie genannt;
+  Mitarbeiter nur, wenn der Text sie nennt ([[2CO.6.1]] lässt es offen). Das gilt auch für Titel.
+  Schliesst es die Glaubenden ein ([[2CO.3.18]]; [[2CO.5.10]]) oder ist das offen ([[2CO.5.18]]), bleibt «wir».
+- Ironie und Rede in einer angenommenen Rolle (die Narrenrede, [[2CO.11.1-2CO.12.13]]) werden als `stance` erfasst; ein ironischer Satz steht wörtlich in
+  Anführungszeichen ([[2CO.11.4]]) und nicht als Aussage des Paulus.
+- Der Lesetext gilt: Kernaussage und Zusammenfassung enthalten keinen Wortlaut einer nicht gewählten Lesart (gegen `lesarten[].to_text`
+  prüfen). Eine offene oder unvollständige Frage des Textes ([[ROM.9.22]]) bleibt auch in Kernaussage und Momenten eine Frage.
+- Verknüpfungen (aus 1. Korinther, 2026-12-28) stehen nur, wo der Text sie hat, in Zusammenfassung, `core_de`, `gist_de` und in den Rollen der
+  Struktur: Ein Zweck («damit») wird nicht zur Folge («so dass», «so kann»), eine blosse Abfolge nicht zu Begründung oder Gegensatz («denn»,
+  «darum», «aber»). «Nicht …, sondern …» stellt nur gegenüber, was der Text gegenüberstellt.
+- Ein Auftrag steht nicht als Tatsache und eine Ankündigung bleibt Zukunft, auch in den Beschriftungen des Aufbaus (`structure`, `label`).
+- Bricht ein Satz im Text ab ([[1CO.9.15]]), sagt die Zusammenfassung das und ergänzt ihn nicht. «Nicht …, damit» nur, wo eindeutig ist, dass
+  der Zweck zum verneinten Verb gehört; sonst umstellen («Er verzichtet darauf, damit …»).
+- Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung. Grusslisten nennen im Abschnitt alle Namen in Gruppen,
+  im Kapitel nur die ersten.
 
 ## Umfang je Ebene
 

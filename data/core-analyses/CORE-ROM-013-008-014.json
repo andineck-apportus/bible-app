@@ -1,0 +1,253 @@
+{
+ "id": "CORE-ROM-013-008-014",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.13.8-ROM.13.14",
+ "target": "TU-ROM-013-008-014",
+ "core_de": "Wer den anderen liebt, hat das Gesetz erfüllt; und weil der Tag nahe ist, sollen die Glaubenden die Werke der Finsternis abwerfen und den Herrn Jesus Christus anziehen.",
+ "gist_de": "Die Liebe erfüllt das Gesetz; und weil der Tag nahe ist, sollen wir die Werke der Finsternis abwerfen.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "cause",
+    "subtype": "Aufforderung – Grund – Folgerung",
+    "range": "ROM.13.8-ROM.13.14",
+    "elements": [
+     {
+      "label": "Bleibt niemandem etwas schuldig, ausser dass ihr einander liebt",
+      "ref": "ROM.13.8-ROM.13.10",
+      "role": "Aufforderung",
+      "child": "s2"
+     },
+     {
+      "label": "Und das tut, weil ihr die Zeit kennt",
+      "ref": "ROM.13.11-ROM.13.12",
+      "role": "Grund",
+      "child": "s4"
+     },
+     {
+      "label": "Lasst uns also abwerfen und anziehen",
+      "ref": "ROM.13.12-ROM.13.14",
+      "role": "Folgerung",
+      "child": "s5"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "argument",
+    "subtype": "These – Gebote – Folgerung",
+    "range": "ROM.13.8-ROM.13.10",
+    "elements": [
+     {
+      "label": "Wer den anderen liebt, hat das Gesetz erfüllt",
+      "ref": "ROM.13.8",
+      "role": "These"
+     },
+     {
+      "label": "Die Gebote sind in einem Wort zusammengefasst",
+      "ref": "ROM.13.9",
+      "role": "Beleg",
+      "child": "s3"
+     },
+     {
+      "label": "Die Liebe tut dem Nächsten nichts Böses; also ist sie die Erfüllung des Gesetzes",
+      "ref": "ROM.13.10",
+      "role": "Folgerung"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "Gebote und ihre Zusammenfassung",
+    "range": "ROM.13.9",
+    "elements": [
+     {
+      "label": "nicht ehebrechen",
+      "ref": "ROM.13.9",
+      "role": "Gebot"
+     },
+     {
+      "label": "nicht töten",
+      "ref": "ROM.13.9",
+      "role": "Gebot"
+     },
+     {
+      "label": "nicht stehlen",
+      "ref": "ROM.13.9",
+      "role": "Gebot"
+     },
+     {
+      "label": "nicht begehren",
+      "ref": "ROM.13.9",
+      "role": "Gebot"
+     },
+     {
+      "label": "und was es sonst noch an Geboten gibt",
+      "ref": "ROM.13.9",
+      "role": "Gebote"
+     },
+     {
+      "label": "«Du sollst deinen Nächsten lieben wie dich selbst.»",
+      "ref": "ROM.13.9",
+      "role": "Zusammenfassung"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "EXO.20.13-EXO.20.17",
+       "kind": "Zitat",
+       "note": "auch [[DEU.5.17-DEU.5.21]]; Auswahl"
+      },
+      {
+       "ref": "LEV.19.18",
+       "kind": "Zitat"
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "sequence",
+    "subtype": "Nacht – Tag",
+    "range": "ROM.13.11-ROM.13.12",
+    "elements": [
+     {
+      "label": "Damals kamen wir zum Glauben",
+      "ref": "ROM.13.11",
+      "role": "früher"
+     },
+     {
+      "label": "Jetzt: Die Stunde ist da, vom Schlaf aufzuwachen; die Rettung ist näher; die Nacht ist vorgerückt",
+      "ref": "ROM.13.11-ROM.13.12",
+      "role": "jetzt"
+     },
+     {
+      "label": "Der Tag ist nahe",
+      "ref": "ROM.13.12",
+      "role": "bald"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "ROM.13.11-ROM.13.12",
+       "note": "Rettung und Tag sind nahe, noch nicht da."
+      }
+     ]
+    },
+    "visual": "timeline",
+    "basis": "text"
+   },
+   {
+    "id": "s5",
+    "pattern": "contrast",
+    "subtype": "abwerfen ↔ anziehen",
+    "range": "ROM.13.12-ROM.13.14",
+    "elements": [
+     {
+      "label": "Abwerfen: die Werke der Finsternis – Gelage und Trinkereien, sexuelle Zügellosigkeit und Ausschweifung, Streit und Eifersucht; nicht so für das Fleisch sorgen, dass Begierden geweckt werden",
+      "ref": "ROM.13.12-ROM.13.14",
+      "role": "nicht"
+     },
+     {
+      "label": "Anziehen: die Waffen des Lichts, den Herrn Jesus Christus; anständig leben wie am Tag",
+      "ref": "ROM.13.12-ROM.13.14",
+      "role": "sondern"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.13.8-ROM.13.10",
+   "text_de": "Niemandem etwas schuldig bleiben ausser der Liebe, denn alle Gebote sind im Gebot der Nächstenliebe zusammengefasst.",
+   "reason_de": "Anfang (Kriterium 3); trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "wer den anderen liebt, hat das Gesetz erfüllt",
+    "Du sollst deinen Nächsten lieben wie dich selbst",
+    "die Liebe die Erfüllung des Gesetzes"
+   ]
+  },
+  {
+   "reference": "ROM.13.11-ROM.13.12",
+   "text_de": "Die Stunde ist da, aufzuwachen: Die Rettung ist näher, die Nacht ist vorgerückt, der Tag aber ist nahe.",
+   "reason_de": "Zeitangabe, die alles begründet (Kriterium 2); Erkennungsbild (Kriterium 4).",
+   "keywords": [
+    "vom Schlaf aufwachen",
+    "der Tag aber ist nahe",
+    "die Waffen des Lichts anziehen"
+   ]
+  },
+  {
+   "reference": "ROM.13.13-ROM.13.14",
+   "text_de": "Anständig leben wie am Tag und den Herrn Jesus Christus anziehen.",
+   "reason_de": "Folgerung und Ausgang (Kriterium 3).",
+   "keywords": [
+    "anständig leben wie am Tag",
+    "Zieht vielmehr den Herrn Jesus Christus an"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Lesart zu 13,11 («in der wir vom Schlaf aufwachen sollen») – beim Vers",
+  "Reihenfolge und Zahl der angeführten Gebote (13,9) – im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GLAUBENDE",
+  "FIG-JESUS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.13.8-ROM.13.14",
+   "fingerprint": "2f441999d340e982"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "These, Gebote, Zusammenfassung im Liebesgebot, Zeitangabe und beide Aufforderungen (abwerfen, anziehen) vollständig.",
+  "changes_de": [
+   "core_de: «weil die Rettung nahe ist» → «weil der Tag nahe ist» (13,12; von der Rettung sagt der Text «näher als damals»).",
+   "Zusammenfassung: «als sie zum Glauben kamen» → «als wir zum Glauben kamen» (13,11; «wir» bleibt «wir»)."
+  ]
+ }
+}

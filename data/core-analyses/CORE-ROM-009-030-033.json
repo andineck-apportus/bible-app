@@ -1,0 +1,153 @@
+{
+ "id": "CORE-ROM-009-030-033",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.9.30-ROM.9.33",
+ "target": "TU-ROM-009-030-033",
+ "core_de": "Heiden, die der Gerechtigkeit nicht nachjagten, haben die Gerechtigkeit aus Glauben erlangt; Israel, das dem Gesetz der Gerechtigkeit nachjagte, hat das Gesetz nicht erreicht und ist über den Stein in Zion gestolpert.",
+ "gist_de": "Heiden haben die Gerechtigkeit aus Glauben erlangt; Israel jagte dem Gesetz der Gerechtigkeit nach, hat das Gesetz aber nicht erreicht und ist über den Stein gestolpert.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "contrast",
+    "subtype": "Heiden ↔ Israel",
+    "range": "ROM.9.30-ROM.9.33",
+    "elements": [
+     {
+      "label": "Heiden: der Gerechtigkeit nicht nachgejagt → Gerechtigkeit erlangt, und zwar die aus Glauben",
+      "ref": "ROM.9.30",
+      "role": "Heiden"
+     },
+     {
+      "label": "Israel: dem Gesetz der Gerechtigkeit nachgejagt → das Gesetz nicht erreicht",
+      "ref": "ROM.9.31",
+      "role": "Israel"
+     },
+     {
+      "label": "Warum? Nicht aus Glauben, sondern so, als käme es aus Werken; über den Stein gestolpert",
+      "ref": "ROM.9.32",
+      "role": "Grund"
+     },
+     {
+      "label": "Schriftwort vom Stein in Zion",
+      "ref": "ROM.9.33",
+      "role": "Beleg",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "derselbe Stein: stolpern ↔ glauben",
+    "range": "ROM.9.33",
+    "elements": [
+     {
+      "label": "ein Stein, über den man stolpert, und ein Felsen, an dem man Anstoss nimmt",
+      "ref": "ROM.9.33",
+      "role": "stolpern"
+     },
+     {
+      "label": "wer an ihn glaubt, wird nicht beschämt dastehen",
+      "ref": "ROM.9.33",
+      "role": "glauben"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "ISA.28.16",
+       "kind": "Zitat"
+      },
+      {
+       "ref": "ISA.8.14",
+       "kind": "Zitat"
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Zusage",
+       "ref": "ROM.9.33",
+       "note": "«wird nicht beschämt dastehen»: Zukunft"
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.9.30-ROM.9.31",
+   "text_de": "Heiden, die der Gerechtigkeit nicht nachjagten, haben Gerechtigkeit aus Glauben erlangt; Israel, das dem Gesetz der Gerechtigkeit nachjagte, hat das Gesetz nicht erreicht.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); Anfang (Kriterium 3).",
+   "keywords": [
+    "die der Gerechtigkeit nicht nachjagten",
+    "die Gerechtigkeit aus Glauben",
+    "hat das Gesetz nicht erreicht"
+   ]
+  },
+  {
+   "reference": "ROM.9.32-ROM.9.33",
+   "text_de": "Es geschah nicht aus Glauben, sondern so, als käme es aus Werken; Israel ist über den Stein gestolpert, und wer an ihn glaubt, wird nicht beschämt dastehen.",
+   "reason_de": "Begründung und Ausgang (Kriterium 3); Erkennungsmoment (Kriterium 4).",
+   "keywords": [
+    "als käme es aus Werken",
+    "über den Stein gestolpert",
+    "wird nicht beschämt dastehen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass Paulus zwei Jesajastellen verbindet (9,33) – in der Struktur als Verweis und im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GRUPPE-VOELKER",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.9.30-ROM.9.33",
+   "fingerprint": "95740435b4cd1dc4"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Gegensatz Heiden ↔ Israel mit Grund und Schriftwort vollständig und richtig zugeordnet.",
+  "changes_de": [
+   "gist_de: «hat das Gesetz der Gerechtigkeit nicht erreicht» ist die andere Lesart zu 9,31; jetzt nach dem Lesetext.",
+   "Moment 2 und Zusammenfassung: «sie sind» → «Israel ist» (9,32); das Fürwort liess sich auf die Heiden beziehen."
+  ]
+ }
+}

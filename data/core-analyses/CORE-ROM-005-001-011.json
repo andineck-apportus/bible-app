@@ -1,0 +1,236 @@
+{
+ "id": "CORE-ROM-005-001-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.5.1-ROM.5.11",
+ "target": "TU-ROM-005-001-011",
+ "core_de": "Wer aus Glauben gerecht gesprochen ist, hat Frieden mit Gott und eine Hoffnung, die ihn nicht beschämt dastehen lässt, denn Gott beweist seine Liebe im Tod Christi und hat uns mit sich versöhnt.",
+ "gist_de": "Wir sind gerecht gesprochen und haben Frieden mit Gott; seine Liebe zeigt sich darin, dass Christus für uns gestorben ist.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "cause",
+    "subtype": "Folgen und Begründung",
+    "range": "ROM.5.1-ROM.5.11",
+    "elements": [
+     {
+      "label": "aus Glauben gerecht gesprochen → Frieden mit Gott, Zugang zur Gnade, Hoffnung auf die Herrlichkeit Gottes",
+      "ref": "ROM.5.1-ROM.5.2",
+      "role": "Folge"
+     },
+     {
+      "label": "auch in den Bedrängnissen: Stufen zur Hoffnung",
+      "ref": "ROM.5.3-ROM.5.5",
+      "role": "Folge",
+      "child": "s2"
+     },
+     {
+      "label": "denn Christus ist für Gottlose gestorben: Beweis der Liebe Gottes",
+      "ref": "ROM.5.6-ROM.5.8",
+      "role": "Begründung",
+      "child": "s3"
+     },
+     {
+      "label": "umso mehr: Rettung durch sein Leben",
+      "ref": "ROM.5.9-ROM.5.10",
+      "role": "Folgerung",
+      "child": "s4"
+     },
+     {
+      "label": "wir rühmen uns auch Gottes durch Jesus Christus, durch den wir die Versöhnung empfangen haben",
+      "ref": "ROM.5.11",
+      "role": "Schluss"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "wir rühmen uns",
+       "refs": [
+        "ROM.5.2",
+        "ROM.5.3",
+        "ROM.5.11"
+       ],
+       "role": "dreimal gesteigert: der Hoffnung, in den Bedrängnissen, Gottes"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "ROM.5.1",
+       "note": "Andere alte Handschriften lesen «lasst uns Frieden haben»; verdichtet ist der Lesetext."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "climax",
+    "subtype": "Steigerung: eines bewirkt das nächste",
+    "range": "ROM.5.3-ROM.5.5",
+    "elements": [
+     {
+      "label": "Bedrängnis",
+      "ref": "ROM.5.3",
+      "role": "Stufe 1"
+     },
+     {
+      "label": "Ausdauer",
+      "ref": "ROM.5.3",
+      "role": "Stufe 2"
+     },
+     {
+      "label": "Bewährung",
+      "ref": "ROM.5.4",
+      "role": "Stufe 3"
+     },
+     {
+      "label": "Hoffnung",
+      "ref": "ROM.5.4",
+      "role": "Stufe 4"
+     },
+     {
+      "label": "Die Hoffnung lässt nicht beschämt dastehen, denn die Liebe Gottes ist in unsere Herzen ausgegossen durch heiligen Geist",
+      "ref": "ROM.5.5",
+      "role": "Begründung am Ende"
+     }
+    ],
+    "visual": "stairs",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "contrast",
+    "subtype": "Menschen ↔ Gott",
+    "range": "ROM.5.6-ROM.5.8",
+    "elements": [
+     {
+      "label": "Menschen: Kaum jemand stirbt für einen Gerechten, für den Guten vielleicht",
+      "ref": "ROM.5.7",
+      "role": "Menschen"
+     },
+     {
+      "label": "Gott: Christus ist für uns gestorben, als wir schwach, gottlos und Sünder waren",
+      "ref": "ROM.5.6-ROM.5.8",
+      "role": "Gott"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "balance",
+    "subtype": "Schluss mit «umso mehr»",
+    "range": "ROM.5.9-ROM.5.10",
+    "elements": [
+     {
+      "label": "jetzt durch sein Blut gerecht gesprochen → umso mehr durch ihn vor dem Zorn gerettet werden",
+      "ref": "ROM.5.9",
+      "role": "umso mehr 1"
+     },
+     {
+      "label": "als Feinde durch den Tod seines Sohnes mit Gott versöhnt → umso mehr als Versöhnte durch sein Leben gerettet werden",
+      "ref": "ROM.5.10",
+      "role": "umso mehr 2"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Zusage",
+       "ref": "ROM.5.9-ROM.5.10",
+       "note": "Versöhnt und gerecht gesprochen: schon geschehen; gerettet werden: Zukunft."
+      }
+     ]
+    },
+    "visual": "balance",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.5.1-ROM.5.5",
+   "text_de": "Weil wir aus Glauben gerecht gesprochen sind, haben wir Frieden mit Gott und Zugang zur Gnade; wir rühmen uns der Hoffnung und auch in den Bedrängnissen, denn Bedrängnis führt über Ausdauer und Bewährung zur Hoffnung, und Gottes Liebe ist in unsere Herzen ausgegossen.",
+   "reason_de": "Anfang (Kriterium 3) und Stufenreihe, die der Text selbst betont (Kriterium 2).",
+   "keywords": [
+    "haben wir Frieden mit Gott",
+    "die Bedrängnis Ausdauer bewirkt",
+    "die Liebe Gottes ist in unsere Herzen ausgegossen"
+   ]
+  },
+  {
+   "reference": "ROM.5.6-ROM.5.8",
+   "text_de": "Kaum jemand stirbt für einen Gerechten; Gott aber beweist seine Liebe dadurch, dass Christus für uns gestorben ist, als wir noch Sünder waren.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); Erkennungsmoment (Kriterium 4).",
+   "keywords": [
+    "beweist seine Liebe zu uns dadurch",
+    "als wir noch Sünder waren"
+   ]
+  },
+  {
+   "reference": "ROM.5.9-ROM.5.11",
+   "text_de": "Durch das Blut Christi gerecht gesprochen und durch seinen Tod mit Gott versöhnt, werden wir umso mehr gerettet werden durch sein Leben; auch Gottes rühmen wir uns.",
+   "reason_de": "Schluss vom einen aufs andere mit «umso mehr» (Kriterium 2) und Ausgang (Kriterium 3).",
+   "keywords": [
+    "vor dem Zorn gerettet werden",
+    "mit Gott versöhnt wurden",
+    "durch sein Leben",
+    "die Versöhnung empfangen haben"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Lesart «lasst uns Frieden haben» (5,1) – beim Vers als Lesart",
+  "Wer «der Gute» ist (5,7) – im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GOTT",
+  "FIG-JESUS",
+  "FIG-HEILIGER-GEIST",
+  "FIG-GRUPPE-GLAUBENDE"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.5.1-ROM.5.11",
+   "fingerprint": "178ce0359ae71ebc"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-27: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "first_asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Stufenreihe 5,3–5 mit Schlussbegründung, Gegensatz Menschen ↔ Gott und beide «umso mehr» vollständig; Versöhnung geschehen, Rettung angekündigt; Lesart zu 5,1 vermerkt.",
+  "changes_de": [
+   "core_de: «hat … bewiesen» → «beweist» (5,8), «eine Hoffnung, die trägt» näher am Text (5,5).",
+   "gist_de und Moment 1: «Gerecht gesprochen haben wir» war als Perfekt missverständlich; ganzer Satz.",
+   "Moment 3 und Zusammenfassung: «so rühmen wir uns» – keine Folgerung im Text; «durch den Tod seines Sohnes» hing am Blut Christi, Bezug berichtigt.",
+   "Zusammenfassung: «für den Guten vielleicht» (5,7) und «der uns gegeben worden ist» (5,5) ergänzt."
+  ]
+ }
+}

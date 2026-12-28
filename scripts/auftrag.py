@@ -237,6 +237,7 @@ GEMEINSAM = """## Für alle gilt
 - Stellen in `[[…]]` folgen der Zählung der Navigation (KJV), nicht der hebräischen; das Arbeitsblatt zeigt die richtige Nummer. Prüfe jede Stelle, die du nennst, am Text.
 - Eigene Hilfsskripte und Zwischendateien nur in einem eigenen Unterordner ausserhalb des Projekts (Name mit deinem Paket): Andere Bearbeiter arbeiten gleichzeitig, gleichnamige Dateien überschreiben sich.
 - Lange Befehlsausgaben werden abgeschnitten. Das Arbeitsblatt schreibt sich dann in eine Datei und nennt den Pfad: Lies sie ganz, in Teilen.
+- Eigene Hilfsskripte und Zwischendateien nur in einem eigenen Unterordner der Ablage, benannt nach Paket und Rolle: Andere Bearbeiter nutzen dieselbe Ablage zur gleichen Zeit.
 - Wer den Text nach der Textprüfung noch ändert, trägt es unter `gegengelesen.aenderungen` ein und meldet es; eine Kernanalyse darüber muss erneut geprüft werden.
 - Erfinde nichts: keine Belege, Zeugen, Quellen, Wortbedeutungen oder Prüfungen. Was unklar bleibt, steht als unklar im Entscheid.
 - Eigene Formulierung aus dem Urtext, nie aus einer veröffentlichten Bibel. Keine Hinweise auf KI oder Modelle in Texten für Leser.

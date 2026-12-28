@@ -1,0 +1,139 @@
+{
+ "id": "CORE-ROM-012-001-002",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ROM.12.1-ROM.12.2",
+ "target": "TU-ROM-012-001-002",
+ "core_de": "Paulus ermahnt bei der Barmherzigkeit Gottes, die Leiber als lebendiges und heiliges Opfer zur Verfügung zu stellen und sich nicht dieser Weltzeit anzupassen, sondern sich verwandeln zu lassen, damit die Glaubenden prüfen können, was der Wille Gottes ist.",
+ "gist_de": "Die Glaubenden sollen ihre Leiber als lebendiges Opfer zur Verfügung stellen und sich durch die Erneuerung des Verstandes verwandeln lassen.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "cause",
+    "subtype": "Grundlage – Aufforderung – Zweck",
+    "range": "ROM.12.1-ROM.12.2",
+    "elements": [
+     {
+      "label": "bei der Barmherzigkeit Gottes",
+      "ref": "ROM.12.1",
+      "role": "Grundlage"
+     },
+     {
+      "label": "Stellt eure Leiber zur Verfügung als ein Opfer: lebendig, heilig und so, dass es Gott gefällt; das ist euer vernünftiger Gottesdienst",
+      "ref": "ROM.12.1",
+      "role": "Aufforderung 1"
+     },
+     {
+      "label": "Nicht anpassen, sondern verwandeln lassen",
+      "ref": "ROM.12.2",
+      "role": "Aufforderung 2",
+      "child": "s2"
+     },
+     {
+      "label": "damit ihr prüfen könnt, was der Wille Gottes ist: gut, ihm gefällig und vollkommen",
+      "ref": "ROM.12.2",
+      "role": "Zweck"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ROM.12.1",
+       "note": "Mit «nun» beginnt der ermahnende Teil des Briefs; worauf sich «nun» genau bezieht, sagt der Text nicht."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "nicht … sondern",
+    "range": "ROM.12.2",
+    "elements": [
+     {
+      "label": "nicht: sich dieser Weltzeit anpassen",
+      "ref": "ROM.12.2",
+      "role": "nicht"
+     },
+     {
+      "label": "sondern: sich verwandeln lassen durch die Erneuerung des Verstandes",
+      "ref": "ROM.12.2",
+      "role": "sondern"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ROM.12.1",
+   "text_de": "Paulus ermahnt bei der Barmherzigkeit Gottes, die Leiber als ein Opfer zur Verfügung zu stellen, das lebendig und heilig ist und Gott gefällt.",
+   "reason_de": "Anfang der Ermahnungen (Kriterium 3); trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "bei der Barmherzigkeit Gottes",
+    "Stellt eure Leiber zur Verfügung als ein Opfer",
+    "euer vernünftiger Gottesdienst"
+   ]
+  },
+  {
+   "reference": "ROM.12.2",
+   "text_de": "Nicht dieser Weltzeit anpassen, sondern sich verwandeln lassen, um prüfen zu können, was der Wille Gottes ist.",
+   "reason_de": "Gegensatz «nicht … sondern» mit Zweck (Kriterium 2).",
+   "keywords": [
+    "passt euch nicht dieser Weltzeit an",
+    "lasst euch verwandeln durch die Erneuerung des Verstandes",
+    "was der Wille Gottes ist"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Lesart «eures Verstandes» (12,2) – beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GLAUBENDE",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ROM.12.1-ROM.12.2",
+   "fingerprint": "95bf113d039a2e81"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Grundlage, zwei Aufforderungen und Zweck geprüft.",
+  "changes_de": [
+   "core_de und Zusammenfassung: «so kann man prüfen» → «damit sie prüfen können» (12,2: Zweck, nicht Folge).",
+   "gist_de: Befehlsform mit «euch» → «die Glaubenden sollen» (Anrede in Briefen)."
+  ]
+ }
+}

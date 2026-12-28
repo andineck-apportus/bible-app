@@ -1,0 +1,256 @@
+{
+ "id": "CORE-1CO-007-025-035",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1CO.7.25-1CO.7.35",
+ "target": "TU-1CO-007-025-035",
+ "core_de": "Zu den Jungfrauen sagt Paulus seine Meinung, kein Gebot des Herrn: Wer an eine Frau gebunden ist, soll nicht versuchen, sich zu lösen, und wer gelöst ist, soll keine Frau suchen, wer aber doch heiratet, hat nicht gesündigt; die Zeit ist kurz bemessen, und die Glaubenden sollen ohne Ablenkung beim Herrn bleiben.",
+ "gist_de": "Paulus sagt seine Meinung, kein Gebot des Herrn: Wer heiratet, hat nicht gesündigt. Aber die Zeit ist kurz bemessen, und die Glaubenden sollen ohne Ablenkung beim Herrn bleiben.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GEMEINDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "argument",
+    "subtype": "Meinung – Rat – Blick auf die Zeit – Wunsch – Zweck",
+    "range": "1CO.7.25-1CO.7.35",
+    "elements": [
+     {
+      "label": "Zu den Jungfrauen kein Gebot des Herrn, sondern die Meinung dessen, dem vom Herrn das Erbarmen geschenkt ist, vertrauenswürdig zu sein",
+      "ref": "1CO.7.25",
+      "role": "Herkunft"
+     },
+     {
+      "label": "Wegen der gegenwärtigen Not ist es gut für einen Menschen, so zu sein",
+      "ref": "1CO.7.26",
+      "role": "Meinung"
+     },
+     {
+      "label": "Gebunden, gelöst, heiraten",
+      "ref": "1CO.7.27-1CO.7.28",
+      "role": "Rat",
+      "child": "s2"
+     },
+     {
+      "label": "Die Zeit ist kurz bemessen",
+      "ref": "1CO.7.29-1CO.7.31",
+      "role": "Blick auf die Zeit",
+      "child": "s3"
+     },
+     {
+      "label": "Paulus möchte, dass sie ohne Sorgen sind",
+      "ref": "1CO.7.32-1CO.7.34",
+      "role": "Wunsch",
+      "child": "s4"
+     },
+     {
+      "label": "Zu ihrem eigenen Nutzen: keine Schlinge, sondern anständig leben und ohne Ablenkung beim Herrn bleiben",
+      "ref": "1CO.7.35",
+      "role": "Zweck"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GEMEINDE"
+      }
+     ],
+     "authority": [
+      {
+       "ref": "1CO.7.25",
+       "kind": "Meinung",
+       "note": "ausdrücklich kein Gebot des Herrn"
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "1CO.7.28",
+       "note": "«werden Bedrängnis für das Fleisch haben»"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Fälle",
+    "range": "1CO.7.27-1CO.7.28",
+    "elements": [
+     {
+      "label": "An eine Frau gebunden: nicht versuchen, sich zu lösen",
+      "ref": "1CO.7.27",
+      "role": "Fall 1"
+     },
+     {
+      "label": "Von einer Frau gelöst: keine Frau suchen",
+      "ref": "1CO.7.27",
+      "role": "Fall 2"
+     },
+     {
+      "label": "Wer doch heiratet, hat nicht gesündigt, auch die Jungfrau nicht; solche Menschen werden aber Bedrängnis für das Fleisch haben, und Paulus möchte die Gemeinde schonen",
+      "ref": "1CO.7.28",
+      "role": "Fall 3"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "«als …»: fünf Glieder, dann der Grund",
+    "range": "1CO.7.29-1CO.7.31",
+    "elements": [
+     {
+      "label": "Die eine Frau haben → als hätten sie keine",
+      "ref": "1CO.7.29",
+      "role": "1"
+     },
+     {
+      "label": "Die weinen → als weinten sie nicht",
+      "ref": "1CO.7.30",
+      "role": "2"
+     },
+     {
+      "label": "Die sich freuen → als freuten sie sich nicht",
+      "ref": "1CO.7.30",
+      "role": "3"
+     },
+     {
+      "label": "Die kaufen → als besässen sie es nicht",
+      "ref": "1CO.7.30",
+      "role": "4"
+     },
+     {
+      "label": "Die die Welt nutzen → als nutzten sie sie nicht aus",
+      "ref": "1CO.7.31",
+      "role": "5"
+     },
+     {
+      "label": "Denn die Gestalt dieser Welt vergeht",
+      "ref": "1CO.7.31",
+      "role": "Grund"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "contrast",
+    "subtype": "Dinge des Herrn ↔ Dinge der Welt",
+    "range": "1CO.7.32-1CO.7.34",
+    "elements": [
+     {
+      "label": "Der Unverheiratete: um die Dinge des Herrn, wie er dem Herrn gefallen kann",
+      "ref": "1CO.7.32",
+      "role": "Herr"
+     },
+     {
+      "label": "Der Verheiratete: um die Dinge der Welt, wie er seiner Frau gefallen kann; er ist geteilt",
+      "ref": "1CO.7.33-1CO.7.34",
+      "role": "Welt"
+     },
+     {
+      "label": "Die unverheiratete Frau und die Jungfrau: um die Dinge des Herrn, damit sie heilig sind an Leib und Geist",
+      "ref": "1CO.7.34",
+      "role": "Herr"
+     },
+     {
+      "label": "Die Verheiratete: um die Dinge der Welt, wie sie ihrem Mann gefallen kann",
+      "ref": "1CO.7.34",
+      "role": "Welt"
+     }
+    ],
+    "features": {
+     "text_forms": [
+      {
+       "ref": "1CO.7.34",
+       "note": "Die Handschriften gliedern den Anfang von 7,34 verschieden; siehe Lesarten beim Vers."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1CO.7.25-1CO.7.28",
+   "text_de": "Paulus hat kein Gebot des Herrn, sondern sagt seine Meinung: Wegen der gegenwärtigen Not ist es gut für einen Menschen, so zu sein; wer aber heiratet, hat nicht gesündigt.",
+   "reason_de": "Anfang; trägt die Kernaussage (Kriterien 1 und 3).",
+   "keywords": [
+    "kein Gebot des Herrn",
+    "wegen der gegenwärtigen Not",
+    "hast du nicht gesündigt"
+   ]
+  },
+  {
+   "reference": "1CO.7.29-1CO.7.31",
+   "text_de": "Die Zeit ist kurz bemessen, und die Gestalt dieser Welt vergeht: Wer eine Frau hat, weint, sich freut, kauft oder die Welt nutzt, soll so sein, als wäre es nicht so.",
+   "reason_de": "Reihe in der Mitte (Kriterien 2 und 4).",
+   "keywords": [
+    "Die Zeit ist kurz bemessen",
+    "als hätten sie keine",
+    "die Gestalt dieser Welt vergeht"
+   ]
+  },
+  {
+   "reference": "1CO.7.32-1CO.7.35",
+   "text_de": "Unverheiratete sorgen sich um die Dinge des Herrn, Verheiratete um die Dinge der Welt; Paulus sagt es, damit die Glaubenden ohne Ablenkung beim Herrn bleiben.",
+   "reason_de": "Gegensatz und Zweck (Kriterien 1 und 3).",
+   "keywords": [
+    "um die Dinge des Herrn",
+    "um die Dinge der Welt",
+    "ohne Ablenkung beim Herrn bleibt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Was mit der «gegenwärtigen Not» (7,26) gemeint ist – offen; im Entscheid beim Vers",
+  "Was «so zu sein» (7,26) genau meint – offen; im Entscheid beim Vers",
+  "Andere Lesarten in 7,33–34 – beim Vers"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-GRUPPE-GEMEINDE",
+  "FIG-JESUS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1CO.7.25-1CO.7.35",
+   "fingerprint": "90176e2239f150e7"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Herkunft der Meinung, die Fälle in 7,27–28, alle fünf Glieder der Reihe in 7,29–31 und die vier Glieder des Gegensatzes in 7,32–34 gegen 7,25–35 geprüft; die «gegenwärtige Not» bleibt offen.",
+  "changes_de": [
+   "Kernaussage: der Fall «an eine Frau gebunden» (7,27) ergänzt; «hat nicht gesündigt» statt «sündigt nicht» (Zeitform)",
+   "Kurzfassung in beiden Sprachen: Reihenfolge und Zeitform des Textes",
+   "Struktur: 7,29–31 ist im Text kein Grund für den Rat, sondern ein neuer Gedanke",
+   "Zusammenfassung in beiden Sprachen: «Zu den Jungfrauen» statt «Für die Jungfrauen»; «die Glaubenden» statt «sie» nach der Reihe"
+  ]
+ }
+}
