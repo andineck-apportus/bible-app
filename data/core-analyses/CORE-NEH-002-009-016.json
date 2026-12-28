@@ -7,7 +7,7 @@
  "reference": "NEH.2.9-NEH.2.16",
  "target": "TU-NEH-002-009-016",
  "core_de": "Nehemia kommt nach Jerusalem und untersucht nachts mit wenigen Männern die eingerissene Mauer; er hat niemandem gesagt, was Gott ihm ins Herz gegeben hat. Für Sanballat und Tobija ist es ein grosses Übel, dass jemand für die Israeliten Gutes sucht.",
- "gist_de": "In Jerusalem untersucht Nehemia in der Nacht mit wenigen Männern die eingerissene Mauer; er hat niemandem gesagt, was Gott ihm ins Herz gegeben hat. Für Sanballat und Tobija ist sein Kommen ein grosses Übel.",
+ "gist_de": "In Jerusalem untersucht Nehemia in der Nacht mit wenigen Männern die eingerissene Mauer; er hat niemandem gesagt, was Gott ihm ins Herz gegeben hat. Für Sanballat und Tobija ist es ein grosses Übel, dass jemand für die Israeliten Gutes sucht.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -43,7 +43,7 @@
       "child": "s2"
      },
      {
-      "label": "Beamte, Juden, Priester, Vornehme und die Übrigen wissen bis dahin nichts",
+      "label": "Die Beamten wissen nicht, wohin Nehemia gegangen ist; auch den Juden, den Priestern, den Vornehmen und den Übrigen hat er bis dahin nichts gesagt",
       "ref": "NEH.2.16",
       "role": "Schweigen"
      }
@@ -68,7 +68,7 @@
         "NEH.4.7",
         "NEH.6.1"
        ],
-       "role": "Sanballat und seine Verbündeten hören von jedem Schritt; in 4,1 ist nur Sanballat genannt"
+       "role": "leitet ein, was die Gegner vom Kommen Nehemias und vom Bau erfahren; in 4,1 ist nur Sanballat genannt"
       }
      ],
      "wordplay": [
@@ -86,7 +86,7 @@
    {
     "id": "s2",
     "pattern": "route",
-    "subtype": "Rundweg mit Umkehr",
+    "subtype": "Weg in der Nacht mit Umkehr",
     "range": "NEH.2.13-NEH.2.15",
     "elements": [
      {
@@ -169,9 +169,149 @@
    "fingerprint": "e8b12a13965524ba"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Anreise, Gegner, nächtlicher Weg und Schweigen an 2,9–16 geprüft: Stationen, Umkehr und die Gruppen in 2,16 stimmen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage und Kurzfassung: Das Übel ist, dass jemand für die Israeliten Gutes sucht, nicht Nehemias Kommen allein (2,10)",
+   "Struktur zu 2,16: Die Beamten wissen nicht, wohin er gegangen ist; den übrigen Gruppen hat er nichts gesagt",
+   "Struktur: «Weg in der Nacht mit Umkehr» statt «Rundweg», weil der Text keine Umrundung nennt",
+   "Leitwort «hören»: «von jedem Schritt» gestrichen",
+   "Zusammenfassung: «die Tore der Stadt» statt «seine Tore»; «ins Herz gegeben hat» statt «gibt»"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "In Jerusalem untersucht Nehemia in der Nacht mit wenigen Männern die eingerissene Mauer; er hat niemandem gesagt, was Gott ihm ins Herz gegeben hat. Für Sanballat und Tobija ist sein Kommen ein grosses Übel.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Anreise – Gegner – nächtlicher Ritt – Schweigen",
+       "range": "NEH.2.9-NEH.2.16",
+       "elements": [
+        {
+         "label": "Nehemia gibt den Statthaltern die Briefe; Heerführer und Reiter des Königs sind mit ihm",
+         "ref": "NEH.2.9",
+         "role": "Anreise"
+        },
+        {
+         "label": "Für Sanballat und Tobija ist es ein grosses Übel, dass jemand für die Israeliten Gutes sucht",
+         "ref": "NEH.2.10",
+         "role": "Gegner"
+        },
+        {
+         "label": "Nehemia ist drei Tage in Jerusalem; er steht in der Nacht auf, mit wenigen Männern, und hat niemandem gesagt, was Gott ihm ins Herz gab",
+         "ref": "NEH.2.11-NEH.2.12",
+         "role": "Aufbruch in der Nacht"
+        },
+        {
+         "label": "Er untersucht die Mauer",
+         "ref": "NEH.2.13-NEH.2.15",
+         "role": "Weg in der Nacht",
+         "child": "s2"
+        },
+        {
+         "label": "Beamte, Juden, Priester, Vornehme und die Übrigen wissen bis dahin nichts",
+         "ref": "NEH.2.16",
+         "role": "Schweigen"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-NEHEMIA",
+          "note": "Nehemia erzählt selbst in der Ich-Form; in Kernaussage und Zusammenfassung steht sein Name.",
+          "refs": [
+           "NEH.2.9-NEH.2.16"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "hören",
+          "refs": [
+           "NEH.2.10",
+           "NEH.2.19",
+           "NEH.4.1",
+           "NEH.4.7",
+           "NEH.6.1"
+          ],
+          "role": "Sanballat und seine Verbündeten hören von jedem Schritt; in 4,1 ist nur Sanballat genannt"
+         }
+        ],
+        "wordplay": [
+         {
+          "refs": [
+           "NEH.2.10"
+          ],
+          "note": "Der Text stellt gegenüber: Was für die Israeliten «Gutes» ist, ist für die Gegner «ein grosses Übel»."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "route",
+       "subtype": "Rundweg mit Umkehr",
+       "range": "NEH.2.13-NEH.2.15",
+       "elements": [
+        {
+         "label": "Durch das Taltor hinaus",
+         "ref": "NEH.2.13",
+         "role": "Ausgang"
+        },
+        {
+         "label": "Auf die Drachenquelle zu und zum Misttor",
+         "ref": "NEH.2.13",
+         "role": "Station"
+        },
+        {
+         "label": "Zum Quelltor und zum Teich des Königs; für das Tier ist dort kein Platz",
+         "ref": "NEH.2.14",
+         "role": "Station"
+        },
+        {
+         "label": "Im Bachtal hinauf",
+         "ref": "NEH.2.15",
+         "role": "Station"
+        },
+        {
+         "label": "Umkehr, durch das Taltor wieder hinein",
+         "ref": "NEH.2.15",
+         "role": "Rückkehr"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "refs": [
+           "NEH.2.13-NEH.2.15"
+          ],
+          "note": "Der Text nennt die Stationen, nicht ihre genaue Lage. Ob Nehemia die ganze Stadt umrundet oder denselben Weg zurückgeht, sagt er nicht ausdrücklich."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
