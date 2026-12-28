@@ -1,0 +1,173 @@
+{
+ "id": "CORE-1SA-002-022-026",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.2.22-1SA.2.26",
+ "target": "TU-1SA-002-022-026",
+ "core_de": "Eli hört, was seine Söhne ganz Israel antun, und fragt sie, warum sie solche Dinge tun; aber sie hören nicht auf ihren Vater, denn JHWH will sie töten. Samuel nimmt zu an Gunst bei JHWH und bei den Menschen.",
+ "gist_de": "Eli hört, was seine Söhne ganz Israel antun, und stellt sie zur Rede. Sie hören nicht auf die Stimme ihres Vaters, denn JHWH will sie töten. Samuel nimmt immer mehr zu an Gunst bei JHWH und bei den Menschen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Nachricht – Rede – keine Umkehr – Samuel",
+    "range": "1SA.2.22-1SA.2.26",
+    "elements": [
+     {
+      "label": "Eli ist sehr alt; er hört alles, was seine Söhne ganz Israel antun, und dass sie mit den Frauen schlafen, die am Eingang des Zeltes der Begegnung Dienst tun",
+      "ref": "1SA.2.22",
+      "role": "Was Eli hört"
+     },
+     {
+      "label": "Eli fragt seine Söhne, warum sie solche Dinge tun; es ist keine gute Nachricht, die das Volk JHWHs verbreitet",
+      "ref": "1SA.2.23-1SA.2.24",
+      "role": "Elis Rede"
+     },
+     {
+      "label": "Eli nennt zwei Fälle",
+      "ref": "1SA.2.25",
+      "role": "Zwei Fälle",
+      "child": "s2"
+     },
+     {
+      "label": "Die Söhne hören nicht auf die Stimme ihres Vaters, denn JHWH will sie töten",
+      "ref": "1SA.2.25",
+      "role": "Ausgang"
+     },
+     {
+      "label": "Samuel nimmt immer mehr zu an Grösse und an Gunst, bei JHWH und bei den Menschen",
+      "ref": "1SA.2.26",
+      "role": "Samuel"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ELI",
+       "to": "FIG-HOFNI-PINHAS",
+       "ref": "1SA.2.23-1SA.2.25"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "hören",
+       "refs": [
+        "1SA.2.22",
+        "1SA.2.23",
+        "1SA.2.24",
+        "1SA.2.25"
+       ],
+       "role": "Eli hört, was seine Söhne tun; am Schluss hören sie nicht auf ihn"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "1SA.2.22",
+       "note": "Der Satz von den Frauen am Zelt der Begegnung fehlt in der Septuaginta und in einer Handschrift aus Qumran (4Q51). Der UBS-Bericht zieht den Text ohne ihn vor (B)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "LUK.2.52"
+       ],
+       "kind": "Anklang",
+       "note": "Ähnlich heisst es dort von Jesus."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "zwei Fälle",
+    "range": "1SA.2.25",
+    "elements": [
+     {
+      "label": "Wenn ein Mensch gegen einen Menschen sündigt → dann tritt Gott für ihn ein",
+      "ref": "1SA.2.25",
+      "role": "Gegen einen Menschen"
+     },
+     {
+      "label": "Wenn aber ein Mensch gegen JHWH sündigt → wer tritt dann für ihn ein?",
+      "ref": "1SA.2.25",
+      "role": "Gegen JHWH"
+     }
+    ],
+    "features": {
+     "open_end": [
+      {
+       "ref": "1SA.2.25",
+       "note": "Die Frage bleibt ohne Antwort."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.2.22",
+   "text_de": "Eli hört, was seine Söhne ganz Israel antun und dass sie mit den Frauen schlafen, die am Eingang des Zeltes der Begegnung Dienst tun.",
+   "reason_de": "Anlass (Kriterien 1 und 4).",
+   "keywords": [
+    "er hörte alles, was seine Söhne ganz Israel antaten",
+    "mit den Frauen schliefen"
+   ]
+  },
+  {
+   "reference": "1SA.2.25",
+   "text_de": "Eli fragt, wer für einen Menschen eintritt, der gegen JHWH sündigt; seine Söhne hören nicht auf ihn, denn JHWH will sie töten.",
+   "reason_de": "Frage und Ausgang (Kriterien 1 und 2).",
+   "keywords": [
+    "wer tritt dann für ihn ein",
+    "sie hörten nicht auf die Stimme ihres Vaters, denn JHWH wollte sie töten"
+   ]
+  },
+  {
+   "reference": "1SA.2.26",
+   "text_de": "Samuel nimmt zu an Grösse und an Gunst bei JHWH und bei den Menschen.",
+   "reason_de": "Gegenbild am Schluss (Kriterium 3).",
+   "keywords": [
+    "der Junge Samuel nahm immer mehr zu"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-ELI",
+  "FIG-HOFNI-PINHAS",
+  "FIG-SAMUEL",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-SCHILO"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.2.22-1SA.2.26",
+   "fingerprint": "137b39d7ec36b01d"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "id": "CORE-1SA-012-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.12.1-1SA.12.5",
+ "target": "TU-1SA-012-001-005",
+ "core_de": "Samuel sagt zu ganz Israel, dass er auf ihre Stimme gehört und einen König über sie eingesetzt hat, und fordert sie auf, vor JHWH und vor seinem Gesalbten gegen ihn auszusagen. Das Volk sagt, dass Samuel sie nicht ausgebeutet und niemandem etwas genommen hat; JHWH und sein Gesalbter sind Zeugen dafür.",
+ "gist_de": "Samuel fordert ganz Israel auf, vor JHWH und vor seinem Gesalbten gegen ihn auszusagen: Wem hat er etwas genommen, wen hat er ausgebeutet? Das Volk sagt, dass er niemandem etwas genommen hat; JHWH und sein Gesalbter sind Zeugen.",
+ "mode": "speech",
+ "voice": {
+  "speaker": "FIG-SAMUEL",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Rückblick – Frage – Antwort – Zeugen",
+    "range": "1SA.12.1-1SA.12.5",
+    "elements": [
+     {
+      "label": "hat auf Israels Stimme gehört und einen König eingesetzt, der vor ihnen hergeht; er selbst ist alt und grau, seine Söhne sind bei ihnen, und er ist von Jugend an vor ihnen hergegangen",
+      "ref": "1SA.12.1-1SA.12.2",
+      "role": "Samuel: Rückblick"
+     },
+     {
+      "label": "sie sollen vor JHWH und vor seinem Gesalbten gegen ihn aussagen; was er jemandem genommen hat, gibt er zurück",
+      "ref": "1SA.12.3",
+      "role": "Samuel: Aufforderung",
+      "child": "s2"
+     },
+     {
+      "label": "Samuel hat sie nicht ausgebeutet und nicht geschunden und niemandem etwas aus der Hand genommen",
+      "ref": "1SA.12.4",
+      "role": "Volk: Antwort"
+     },
+     {
+      "label": "JHWH und sein Gesalbter sind Zeugen, dass sie nichts bei ihm gefunden haben; das Volk sagt: «Er ist Zeuge!»",
+      "ref": "1SA.12.5",
+      "role": "Samuel und Volk: Zeugen"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SAMUEL",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "1SA.12.1-1SA.12.3",
+        "1SA.12.5"
+       ]
+      },
+      {
+       "who": "FIG-GRUPPE-ISRAEL",
+       "to": "FIG-SAMUEL",
+       "refs": [
+        "1SA.12.4",
+        "1SA.12.5"
+       ]
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "1SA.12.3",
+       "note": "«Sein Gesalbter» ist der König, den Samuel eingesetzt hat; der Name Saul steht im ganzen Kapitel nicht."
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "1SA.12.1",
+       "note": "Wo Samuel redet, sagt der Text nicht; zuletzt war das Volk in Gilgal ([[1SA.11.15]])."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.8.22"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort sagt JHWH zu Samuel, dass er auf ihre Stimme hören und einen König einsetzen soll."
+      },
+      {
+       "refs": [
+        "1SA.8.3",
+        "1SA.8.5"
+       ],
+       "kind": "Gegenstück",
+       "note": "Samuels Söhne nahmen Bestechungsgeld an; hier erwähnt Samuel sie nur mit dem Satz, dass sie bei ihnen sind."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Fragen Samuels",
+    "range": "1SA.12.3",
+    "elements": [
+     {
+      "label": "Wessen Rind hat er genommen?",
+      "ref": "1SA.12.3",
+      "role": "Rind"
+     },
+     {
+      "label": "Wessen Esel hat er genommen?",
+      "ref": "1SA.12.3",
+      "role": "Esel"
+     },
+     {
+      "label": "Wen hat er ausgebeutet?",
+      "ref": "1SA.12.3",
+      "role": "Ausbeutung"
+     },
+     {
+      "label": "Wen hat er geschunden?",
+      "ref": "1SA.12.3",
+      "role": "Misshandlung"
+     },
+     {
+      "label": "Aus wessen Hand hat er ein Lösegeld genommen, um damit seine Augen zu verschliessen?",
+      "ref": "1SA.12.3",
+      "role": "Lösegeld"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "nehmen",
+       "refs": [
+        "1SA.8.11",
+        "1SA.8.13",
+        "1SA.8.14",
+        "1SA.8.16",
+        "1SA.12.3",
+        "1SA.12.4"
+       ],
+       "role": "in Kapitel 8 das, was der König tun wird; hier das, was Samuel nicht getan hat"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "1SA.12.3",
+       "kind": "Fragen, auf die das Volk antwortet"
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.12.1-1SA.12.2",
+   "text_de": "Samuel sagt, dass er auf die Stimme Israels gehört und einen König eingesetzt hat; der König geht vor ihnen her, Samuel ist alt und grau geworden.",
+   "reason_de": "Anfang der Rede (Kriterium 3).",
+   "keywords": [
+    "ich habe auf eure Stimme gehört",
+    "Der König geht vor euch her",
+    "alt und grau geworden"
+   ]
+  },
+  {
+   "reference": "1SA.12.3-1SA.12.5",
+   "text_de": "Samuel fragt, wem er etwas genommen und wen er ausgebeutet hat; das Volk sagt, dass er niemandem etwas genommen hat, und JHWH und sein Gesalbter sind Zeugen.",
+   "reason_de": "Frage und Antwort in wörtlicher Rede (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "Sagt gegen mich aus",
+    "wen habe ich ausgebeutet",
+    "du hast niemandem etwas aus der Hand genommen",
+    "Er ist Zeuge"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-SAMUEL",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.12.1-1SA.12.5",
+   "fingerprint": "c61253730e611538"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

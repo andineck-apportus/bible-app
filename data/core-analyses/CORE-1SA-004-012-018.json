@@ -1,0 +1,194 @@
+{
+ "id": "CORE-1SA-004-012-018",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.4.12-1SA.4.18",
+ "target": "TU-1SA-004-012-018",
+ "core_de": "Ein Mann aus Benjamin berichtet Eli in Schilo, dass Israel geflohen ist, dass Hofni und Pinhas tot sind und dass die Lade Gottes weggenommen worden ist. Als er die Lade erwähnt, fällt Eli vom Stuhl und stirbt.",
+ "gist_de": "Ein Mann aus Benjamin berichtet Eli in Schilo, dass Israel geflohen ist, dass seine beiden Söhne tot sind und dass die Lade Gottes weggenommen worden ist. Als der Bote die Lade erwähnt, fällt Eli vom Stuhl und stirbt.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Bote – Warten – Nachricht – Tod Elis",
+    "range": "1SA.4.12-1SA.4.18",
+    "elements": [
+     {
+      "label": "Ein Mann aus Benjamin läuft aus der Schlachtreihe weg und kommt an jenem Tag nach Schilo, mit zerrissenen Kleidern und Erde auf dem Kopf",
+      "ref": "1SA.4.12",
+      "role": "Der Bote"
+     },
+     {
+      "label": "Eli sitzt am Weg und hält Ausschau, denn sein Herz zittert um die Lade Gottes; die ganze Stadt schreit auf, und Eli fragt nach dem Tumult",
+      "ref": "1SA.4.13-1SA.4.14",
+      "role": "Eli wartet"
+     },
+     {
+      "label": "Eli ist achtundneunzig Jahre alt und kann nicht mehr sehen",
+      "ref": "1SA.4.15",
+      "role": "Alter"
+     },
+     {
+      "label": "Der Bote berichtet",
+      "ref": "1SA.4.16-1SA.4.17",
+      "role": "Nachricht",
+      "child": "s2"
+     },
+     {
+      "label": "Als er die Lade Gottes erwähnt, fällt Eli rückwärts vom Stuhl; sein Genick bricht, und er stirbt, denn er ist alt und schwer; er hat Israel vierzig Jahre lang gerichtet",
+      "ref": "1SA.4.18",
+      "role": "Tod Elis"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ELI",
+       "to": "FIG-BOTE-AUS-BENJAMIN",
+       "ref": "1SA.4.14-1SA.4.16"
+      },
+      {
+       "who": "FIG-BOTE-AUS-BENJAMIN",
+       "to": "FIG-ELI",
+       "ref": "1SA.4.16-1SA.4.17"
+      }
+     ],
+     "numbers": [
+      {
+       "ref": "1SA.4.15",
+       "note": "Achtundneunzig Jahre alt; die Septuaginta hat neunzig."
+      },
+      {
+       "ref": "1SA.4.18",
+       "note": "Vierzig Jahre lang gerichtet."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "nehmen",
+       "refs": [
+        "1SA.4.3",
+        "1SA.4.11",
+        "1SA.4.17",
+        "1SA.4.19",
+        "1SA.4.21",
+        "1SA.4.22"
+       ],
+       "role": "in 4,3 «holen» die Ältesten die Lade; danach wird sie «weggenommen», im Hebräischen dasselbe Verb"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.3.2"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort fingen Elis Augen an, schwach zu werden."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "climax",
+    "subtype": "vier Nachrichten",
+    "range": "1SA.4.17",
+    "elements": [
+     {
+      "label": "Israel ist vor den Philistern geflohen",
+      "ref": "1SA.4.17",
+      "role": "Flucht"
+     },
+     {
+      "label": "Im Volk hat es eine grosse Niederlage gegeben",
+      "ref": "1SA.4.17",
+      "role": "Niederlage"
+     },
+     {
+      "label": "Elis beide Söhne, Hofni und Pinhas, sind tot",
+      "ref": "1SA.4.17",
+      "role": "Söhne"
+     },
+     {
+      "label": "Die Lade Gottes ist weggenommen worden",
+      "ref": "1SA.4.17",
+      "role": "Lade"
+     }
+    ],
+    "features": {
+     "weight": [
+      {
+       "ref": "1SA.4.18",
+       "note": "Der Text sagt, bei welcher Nachricht Eli fällt: als der Bote die Lade Gottes erwähnt."
+      }
+     ]
+    },
+    "visual": "stairs",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.4.13",
+   "text_de": "Eli hält am Weg Ausschau, denn sein Herz zittert um die Lade Gottes.",
+   "reason_de": "Spannung (Kriterien 3 und 4).",
+   "keywords": [
+    "sein Herz zitterte um die Lade Gottes"
+   ]
+  },
+  {
+   "reference": "1SA.4.17",
+   "text_de": "Der Bote berichtet: Israel ist geflohen, es gab eine grosse Niederlage, Hofni und Pinhas sind tot, und die Lade Gottes ist weggenommen worden.",
+   "reason_de": "Nachricht in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "Israel ist vor den Philistern geflohen",
+    "deine beiden Söhne sind tot",
+    "die Lade Gottes ist weggenommen worden"
+   ]
+  },
+  {
+   "reference": "1SA.4.18",
+   "text_de": "Als er die Lade Gottes erwähnt, fällt Eli rückwärts vom Stuhl und stirbt.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "als er die Lade Gottes erwähnte",
+    "fiel Eli rückwärts vom Stuhl"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-BOTE-AUS-BENJAMIN",
+  "FIG-ELI",
+  "FIG-HOFNI-PINHAS",
+  "FIG-OBJ-BUNDESLADE"
+ ],
+ "places": [
+  "FIG-ORT-SCHILO"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.4.12-1SA.4.18",
+   "fingerprint": "1f4393b3932e91c9"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
