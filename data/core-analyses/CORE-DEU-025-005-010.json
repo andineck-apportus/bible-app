@@ -1,0 +1,264 @@
+{
+ "id": "CORE-DEU-025-005-010",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "DEU.25.5-DEU.25.10",
+ "target": "TU-DEU-025-005-010",
+ "core_de": "Wohnen Brüder zusammen und stirbt einer ohne Sohn, soll der Schwager die Frau des Toten zur Frau nehmen, damit dessen Name nicht aus Israel ausgelöscht wird. Weigert er sich, soll sie ihm vor den Ältesten die Sandale vom Fuss ziehen und ihm ins Gesicht spucken.",
+ "gist_de": "Wohnen Brüder zusammen und stirbt einer ohne Sohn, soll der Schwager die Frau des Toten heiraten, damit dessen Name nicht aus Israel ausgelöscht wird. Weigert er sich, soll sie ihm vor den Ältesten die Sandale vom Fuss ziehen und ins Gesicht spucken.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-MOSE",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "condition",
+    "subtype": "Fall → Pflicht; erfüllt ↔ verweigert",
+    "range": "DEU.25.5-DEU.25.10",
+    "elements": [
+     {
+      "label": "Brüder wohnen zusammen, einer stirbt und hat keinen Sohn",
+      "ref": "DEU.25.5",
+      "role": "Wenn"
+     },
+     {
+      "label": "soll die Frau keinen fremden Mann ausserhalb der Familie heiraten; ihr Schwager soll sie zur Frau nehmen",
+      "ref": "DEU.25.5",
+      "role": "Dann"
+     },
+     {
+      "label": "Der Erstgeborene soll den Namen des Verstorbenen weiterführen, damit er nicht aus Israel ausgelöscht wird",
+      "ref": "DEU.25.6",
+      "role": "Zweck"
+     },
+     {
+      "label": "vor die Ältesten",
+      "ref": "DEU.25.7-DEU.25.10",
+      "role": "Will der Mann nicht",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "DEU.25.5-DEU.25.10"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Gebot und Zweck",
+       "ref": "DEU.25.5-DEU.25.6"
+      },
+      {
+       "kind": "Vorgehen bei Weigerung",
+       "ref": "DEU.25.7-DEU.25.10"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Name",
+       "refs": [
+        "DEU.25.6",
+        "DEU.25.7",
+        "DEU.25.10"
+       ],
+       "role": "verbindet die beiden Zweige: der Name des Toten und der Name dessen, der sich weigert"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.38.8"
+       ],
+       "kind": "Bezug",
+       "note": "Juda fordert von Onan dieselbe Pflicht."
+      },
+      {
+       "refs": [
+        "MRK.12.19"
+       ],
+       "kind": "Bezug",
+       "note": "Dort wird die Vorschrift angeführt."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "sequence",
+    "subtype": "von der Klage am Tor bis zum neuen Namen",
+    "range": "DEU.25.7-DEU.25.10",
+    "elements": [
+     {
+      "label": "soll zu den Ältesten ans Tor gehen und sagen, dass der Schwager sich weigert",
+      "ref": "DEU.25.7",
+      "role": "Die Schwägerin"
+     },
+     {
+      "label": "sollen ihn rufen und mit ihm reden",
+      "ref": "DEU.25.8",
+      "role": "Die Ältesten"
+     },
+     {
+      "label": "bleibt dabei: ‹Ich will sie nicht nehmen›",
+      "ref": "DEU.25.8",
+      "role": "Der Mann"
+     },
+     {
+      "label": "soll sie ihm die Sandale vom Fuss ziehen, ihm ins Gesicht spucken und das Wort ergreifen",
+      "ref": "DEU.25.9",
+      "role": "Vor den Ältesten"
+     },
+     {
+      "label": "soll sein Name lauten: ‹Haus dessen, dem man die Sandale ausgezogen hat›",
+      "ref": "DEU.25.10",
+      "role": "In Israel"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die Schwägerin",
+       "to": "die Ältesten",
+       "refs": [
+        "DEU.25.7"
+       ]
+      },
+      {
+       "who": "der Schwager",
+       "to": "die Ältesten",
+       "refs": [
+        "DEU.25.8"
+       ]
+      },
+      {
+       "who": "die Schwägerin",
+       "to": "die Ältesten und der Schwager",
+       "refs": [
+        "DEU.25.9"
+       ]
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "DEU.25.9",
+       "note": "Was das Ausziehen der Sandale bedeutet, erklärt der Text nicht."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "RUT.4.7"
+       ],
+       "kind": "Bezug",
+       "note": "Dort bestätigt das Ausziehen der Sandale einen Loskauf oder einen Tausch."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "DEU.25.5-DEU.25.6",
+   "text_de": "Wohnen Brüder zusammen und stirbt einer ohne Sohn, soll der Schwager die Frau des Toten zur Frau nehmen, damit dessen Name nicht aus Israel ausgelöscht wird.",
+   "reason_de": "Trägt die Kernaussage: Pflicht und Zweck (Kriterien 1 und 2).",
+   "keywords": [
+    "die Schwagerpflicht an ihr erfüllen",
+    "nicht aus Israel ausgelöscht"
+   ]
+  },
+  {
+   "reference": "DEU.25.7-DEU.25.10",
+   "text_de": "Will der Mann nicht, soll die Schwägerin ihm vor den Ältesten die Sandale vom Fuss ziehen, ihm ins Gesicht spucken und sagen: «So soll man es mit dem Mann machen, der das Haus seines Bruders nicht baut.»",
+   "reason_de": "Der andere Zweig, mit wörtlicher Rede (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "Ich will sie nicht nehmen",
+    "die Sandale vom Fuss ziehen",
+    "ihm ins Gesicht spucken"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GRUPPE-AELTESTE"
+ ],
+ "places": [
+  "FIG-ORT-STADTTOR"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "DEU.25.5-DEU.25.10",
+   "fingerprint": "85d4d1c81057f67a"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bedingung, Auftrag, Zweck und der Ablauf bei einer Weigerung stimmen mit dem Text überein. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Moment 25,5: Schwager und Frau des Toten eindeutig genannt, zusammen wohnende Brüder als Bedingung",
+   "Personen: FIG-GOTT gestrichen, JHWH kommt im Abschnitt nicht vor"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "DEU.25.5-DEU.25.6",
+      "text_de": "Stirbt einer von Brüdern, die zusammen wohnen, ohne Sohn, soll sein Bruder die Frau zur Frau nehmen, damit der Name des Toten nicht aus Israel ausgelöscht wird.",
+      "reason_de": "Trägt die Kernaussage: Pflicht und Zweck (Kriterien 1 und 2).",
+      "keywords": [
+       "die Schwagerpflicht an ihr erfüllen",
+       "nicht aus Israel ausgelöscht"
+      ]
+     },
+     {
+      "reference": "DEU.25.7-DEU.25.10",
+      "text_de": "Will der Mann nicht, soll die Schwägerin ihm vor den Ältesten die Sandale vom Fuss ziehen, ihm ins Gesicht spucken und sagen: «So soll man es mit dem Mann machen, der das Haus seines Bruders nicht baut.»",
+      "reason_de": "Der andere Zweig, mit wörtlicher Rede (Kriterien 1, 2 und 4).",
+      "keywords": [
+       "Ich will sie nicht nehmen",
+       "die Sandale vom Fuss ziehen",
+       "ihm ins Gesicht spucken"
+      ]
+     }
+    ],
+    "persons": [
+     "FIG-MOSE",
+     "FIG-GOTT",
+     "FIG-GRUPPE-ISRAEL",
+     "FIG-AELTESTE-ISRAELS"
+    ]
+   }
+  }
+ ]
+}

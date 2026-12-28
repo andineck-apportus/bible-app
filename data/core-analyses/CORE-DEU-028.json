@@ -1,0 +1,389 @@
+{
+ "id": "CORE-DEU-028",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "DEU.28.1-DEU.28.68",
+ "target": "SUM-CH-DEU-028",
+ "children": [
+  "CORE-DEU-028-001-014",
+  "CORE-DEU-028-015-026",
+  "CORE-DEU-028-027-046",
+  "CORE-DEU-028-047-057",
+  "CORE-DEU-028-058-068"
+ ],
+ "core_de": "Wenn Israel auf JHWHs Stimme hört, kommt der Segen über es, in der Stadt und auf dem Feld, und JHWH wird es zu einem heiligen Volk machen. Wenn es nicht hört, kommen die Flüche: Krankheit, Niederlage, Raub, Verschleppung, Belagerung und Zerstreuung unter alle Völker, und JHWH wird es nach Ägypten zurückbringen.",
+ "gist_de": "Hört Israel auf JHWHs Stimme, kommt der Segen über es, und JHWH wird es zu einem heiligen Volk machen. Hört es nicht, kommen die Flüche: Krankheit, Niederlage, Belagerung und die Zerstreuung unter alle Völker.",
+ "mode": "speech",
+ "voice": {
+  "speaker": "FIG-MOSE",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "condition",
+    "subtype": "hören → Segen; nicht hören → Fluch",
+    "range": "DEU.28.1-DEU.28.68",
+    "elements": [
+     {
+      "label": "→ gesegnet in Stadt und Feld; Feinde ausgeliefert, Regen, heiliges Volk, Kopf und nicht Schwanz",
+      "ref": "DEU.28.1-DEU.28.14",
+      "role": "Wenn Israel hört"
+     },
+     {
+      "label": "→ Flüche, in vier Abschnitten",
+      "ref": "DEU.28.15-DEU.28.68",
+      "role": "Wenn Israel nicht hört",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "DEU.28.1-DEU.28.68"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Zusage unter der Bedingung",
+       "ref": "DEU.28.1-DEU.28.14"
+      },
+      {
+       "kind": "Ankündigung unter der Bedingung",
+       "ref": "DEU.28.15-DEU.28.68"
+      }
+     ],
+     "weight": [
+      {
+       "ref": "DEU.28.15-DEU.28.68",
+       "note": "Der Fluchteil ist mit 54 Versen fast viermal so lang wie der Segen mit 14 Versen."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "auf die Stimme JHWHs hören",
+       "refs": [
+        "DEU.28.1",
+        "DEU.28.2",
+        "DEU.28.15",
+        "DEU.28.45",
+        "DEU.28.62"
+       ],
+       "role": "gliedernd: eröffnet beide Zweige und steht bei der Begründung"
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "DEU.28.68",
+       "note": "Kein Ausblick auf eine Rückkehr; er folgt in [[DEU.30.1-DEU.30.10]]."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "LEV.26.3-LEV.26.39"
+       ],
+       "kind": "Bezug",
+       "note": "Auch dort Segen und Strafen, je nachdem, ob Israel hört"
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "vier Abschnitte des Fluchs",
+    "range": "DEU.28.15-DEU.28.68",
+    "elements": [
+     {
+      "label": "verflucht in Stadt und Feld; Pest, Krankheit, Staub statt Regen, Niederlage",
+      "ref": "DEU.28.15-DEU.28.26",
+      "role": "Abschnitt: Umkehrung des Segens"
+     },
+     {
+      "label": "Andere bekommen, was Israel erarbeitet hat; der Fremde wird zum Kopf, Israel zum Schwanz",
+      "ref": "DEU.28.27-DEU.28.46",
+      "role": "Abschnitt: Krankheit, Raub und Verschleppung"
+     },
+     {
+      "label": "Eine Nation von weit her; in der Not essen sie ihre eigenen Kinder",
+      "ref": "DEU.28.47-DEU.28.57",
+      "role": "Abschnitt: Belagerung"
+     },
+     {
+      "label": "nur wenige bleiben; unter alle Völker zerstreut, ohne Ruhe; zurück nach Ägypten",
+      "ref": "DEU.28.58-DEU.28.68",
+      "role": "Abschnitt: Seuchen und Zerstreuung"
+     }
+    ],
+    "visual": "outline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "DEU.28.1-DEU.28.14",
+   "text_de": "Wenn Israel auf JHWHs Stimme hört und seine Gebote tut, kommen alle Segnungen über es; JHWH wird es zu einem heiligen Volk und zum Kopf machen, nicht zum Schwanz.",
+   "reason_de": "Erster Zweig der Bedingung (Kriterien 1 und 2).",
+   "keywords": [
+    "Gesegnet bist du in der Stadt",
+    "zu einem heiligen Volk",
+    "zum Kopf machen und nicht zum Schwanz"
+   ]
+  },
+  {
+   "reference": "DEU.28.15-DEU.28.46",
+   "text_de": "Wenn Israel nicht hört, kommen alle Flüche über es: Krankheit, Niederlage, Raub und Verschleppung; der Fremde wird zum Kopf, Israel zum Schwanz.",
+   "reason_de": "Zweiter Zweig, mit umgekehrten Segensworten (Kriterien 1 und 2).",
+   "keywords": [
+    "kommen alle diese Flüche über dich",
+    "Verflucht bist du in der Stadt",
+    "du wirst zum Schwanz werden"
+   ]
+  },
+  {
+   "reference": "DEU.28.47-DEU.28.57",
+   "text_de": "Weil Israel JHWH nicht mit Freude gedient hat, wird eine Nation von weit her es bedrängen, bis es in der Not seine eigenen Kinder isst.",
+   "reason_de": "Äusserster Punkt der Not (Kriterien 1 und 2).",
+   "keywords": [
+    "nicht mit Freude",
+    "eine Nation von weit her",
+    "in der Belagerung und in der Not"
+   ]
+  },
+  {
+   "reference": "DEU.28.58-DEU.28.68",
+   "text_de": "JHWH wird Israel unter alle Völker zerstreuen und nach Ägypten zurückbringen, wo niemand es kauft.",
+   "reason_de": "Schluss der Rede (Kriterien 1 und 3).",
+   "keywords": [
+    "unter alle Völker zerstreuen",
+    "aber niemand kauft euch"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die einzelnen Krankheiten, Verluste und Missernten ([[DEU.28.20-DEU.28.42]]) und das Leben unter den Völkern ([[DEU.28.65-DEU.28.67]]) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-ROLLE-FEIND",
+  "FIG-GRUPPE-VOELKER"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN",
+  "FIG-ORT-STADT",
+  "FIG-ORT-FELD"
+ ],
+ "basis": [
+  {
+   "record": "CORE-DEU-028-001-014",
+   "fingerprint": "2a61aa19cd9396cd"
+  },
+  {
+   "record": "CORE-DEU-028-015-026",
+   "fingerprint": "667b6eb9652ca06a"
+  },
+  {
+   "record": "CORE-DEU-028-027-046",
+   "fingerprint": "da0fc70cb52325fe"
+  },
+  {
+   "record": "CORE-DEU-028-047-057",
+   "fingerprint": "37148c0c7855b502"
+  },
+  {
+   "record": "CORE-DEU-028-058-068",
+   "fingerprint": "f99aaaf5aef61ed3"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Beide Zweige der Bedingung und alle fünf Abschnitte sind vertreten; Umfang der beiden Teile nachgezählt. Zusammenfassung inhaltlich ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage und Struktur: Gesegnet ist Israel in der Stadt und auf dem Feld (28,3)",
+   "Kernaussage: JHWH bringt Israel nach Ägypten zurück; «Rückkehr» nannte den Handelnden nicht (28,68)"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Wenn Israel auf JHWHs Stimme hört, kommt Segen über Stadt und Feld, und JHWH macht es zu einem heiligen Volk; wenn es nicht hört, kommen die Flüche: Krankheit, Niederlage, Raub, Verschleppung, Belagerung und Zerstreuung unter alle Völker, bis zur Rückkehr nach Ägypten.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "condition",
+       "subtype": "hören → Segen; nicht hören → Fluch",
+       "range": "DEU.28.1-DEU.28.68",
+       "elements": [
+        {
+         "label": "→ Segen über Stadt und Feld; Feinde ausgeliefert, Regen, heiliges Volk, Kopf und nicht Schwanz",
+         "ref": "DEU.28.1-DEU.28.14",
+         "role": "Wenn Israel hört"
+        },
+        {
+         "label": "→ Flüche, in vier Abschnitten",
+         "ref": "DEU.28.15-DEU.28.68",
+         "role": "Wenn Israel nicht hört",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "DEU.28.1-DEU.28.68"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Zusage unter der Bedingung",
+          "ref": "DEU.28.1-DEU.28.14"
+         },
+         {
+          "kind": "Ankündigung unter der Bedingung",
+          "ref": "DEU.28.15-DEU.28.68"
+         }
+        ],
+        "weight": [
+         {
+          "ref": "DEU.28.15-DEU.28.68",
+          "note": "Der Fluchteil ist mit 54 Versen fast viermal so lang wie der Segen mit 14 Versen."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "auf die Stimme JHWHs hören",
+          "refs": [
+           "DEU.28.1",
+           "DEU.28.2",
+           "DEU.28.15",
+           "DEU.28.45",
+           "DEU.28.62"
+          ],
+          "role": "gliedernd: eröffnet beide Zweige und steht bei der Begründung"
+         }
+        ],
+        "open_end": [
+         {
+          "ref": "DEU.28.68",
+          "note": "Kein Ausblick auf eine Rückkehr; er folgt in [[DEU.30.1-DEU.30.10]]."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "LEV.26.3-LEV.26.39"
+          ],
+          "kind": "Bezug",
+          "note": "Auch dort Segen und Strafen, je nachdem, ob Israel hört"
+         }
+        ]
+       },
+       "visual": "switch",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "vier Abschnitte des Fluchs",
+       "range": "DEU.28.15-DEU.28.68",
+       "elements": [
+        {
+         "label": "verflucht in Stadt und Feld; Pest, Krankheit, Staub statt Regen, Niederlage",
+         "ref": "DEU.28.15-DEU.28.26",
+         "role": "Abschnitt: Umkehrung des Segens"
+        },
+        {
+         "label": "Andere bekommen, was Israel erarbeitet hat; der Fremde wird zum Kopf, Israel zum Schwanz",
+         "ref": "DEU.28.27-DEU.28.46",
+         "role": "Abschnitt: Krankheit, Raub und Verschleppung"
+        },
+        {
+         "label": "Eine Nation von weit her; in der Not essen sie ihre eigenen Kinder",
+         "ref": "DEU.28.47-DEU.28.57",
+         "role": "Abschnitt: Belagerung"
+        },
+        {
+         "label": "nur wenige bleiben; unter alle Völker zerstreut, ohne Ruhe; zurück nach Ägypten",
+         "ref": "DEU.28.58-DEU.28.68",
+         "role": "Abschnitt: Seuchen und Zerstreuung"
+        }
+       ],
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    },
+    "gist_de": "Hört Israel auf JHWHs Stimme, kommt der Segen über es, und JHWH macht es zu einem heiligen Volk. Hört es nicht, kommen die Flüche: Krankheit, Niederlage, Belagerung und die Zerstreuung unter alle Völker.",
+    "moments": [
+     {
+      "reference": "DEU.28.1-DEU.28.14",
+      "text_de": "Wenn Israel auf JHWHs Stimme hört und seine Gebote tut, kommen alle Segnungen über es; JHWH macht es zu einem heiligen Volk und zum Kopf, nicht zum Schwanz.",
+      "reason_de": "Erster Zweig der Bedingung (Kriterien 1 und 2).",
+      "keywords": [
+       "Gesegnet bist du in der Stadt",
+       "zu einem heiligen Volk",
+       "zum Kopf machen und nicht zum Schwanz"
+      ]
+     },
+     {
+      "reference": "DEU.28.15-DEU.28.46",
+      "text_de": "Wenn Israel nicht hört, kommen alle Flüche über es: Krankheit, Niederlage, Raub und Verschleppung; der Fremde wird zum Kopf, Israel zum Schwanz.",
+      "reason_de": "Zweiter Zweig, mit umgekehrten Segensworten (Kriterien 1 und 2).",
+      "keywords": [
+       "kommen alle diese Flüche über dich",
+       "Verflucht bist du in der Stadt",
+       "du wirst zum Schwanz werden"
+      ]
+     },
+     {
+      "reference": "DEU.28.47-DEU.28.57",
+      "text_de": "Weil Israel JHWH nicht mit Freude gedient hat, wird eine Nation von weit her es bedrängen, bis es in der Not seine eigenen Kinder isst.",
+      "reason_de": "Äusserster Punkt der Not (Kriterien 1 und 2).",
+      "keywords": [
+       "nicht mit Freude",
+       "eine Nation von weit her",
+       "in der Belagerung und in der Not"
+      ]
+     },
+     {
+      "reference": "DEU.28.58-DEU.28.68",
+      "text_de": "JHWH wird Israel unter alle Völker zerstreuen und nach Ägypten zurückbringen, wo niemand es kauft.",
+      "reason_de": "Schluss der Rede (Kriterien 1 und 3).",
+      "keywords": [
+       "unter alle Völker zerstreuen",
+       "aber niemand kauft euch"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,310 @@
+{
+ "id": "CORE-DEU-025-001-004",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "DEU.25.1-DEU.25.4",
+ "target": "TU-DEU-025-001-004",
+ "core_de": "Wer vor Gericht im Recht ist, soll freigesprochen werden, wer im Unrecht ist, verurteilt. Hat der Schuldige Schläge verdient, darf der Richter ihm höchstens vierzig geben lassen; sonst würde der Schuldige, ein Bruder, entehrt. Einem Rind soll man nicht das Maul verbinden, wenn es drischt.",
+ "gist_de": "Man soll den freisprechen, der im Recht ist, und den Schuldigen verurteilen. Hat er Schläge verdient, dürfen es höchstens vierzig sein; sonst würde er, ein Bruder, entehrt. Einem Rind soll man nicht das Maul verbinden, wenn es drischt.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-MOSE",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "zwei Weisungen",
+    "range": "DEU.25.1-DEU.25.4",
+    "elements": [
+     {
+      "label": "richten, freisprechen und verurteilen; höchstens vierzig Schläge",
+      "ref": "DEU.25.1-DEU.25.3",
+      "role": "Rechtsstreit und Strafe",
+      "child": "s2"
+     },
+     {
+      "label": "ihm nicht das Maul verbinden, wenn es drischt",
+      "ref": "DEU.25.4",
+      "role": "Rind"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "DEU.25.1-DEU.25.4"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Fall und Gebot",
+       "ref": "DEU.25.1-DEU.25.3"
+      },
+      {
+       "kind": "Verbot",
+       "ref": "DEU.25.4"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1CO.9.9",
+        "1TI.5.18"
+       ],
+       "kind": "Bezug",
+       "note": "Beide Stellen führen das Gebot über das dreschende Rind an."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Wenn … dann … höchstens … sonst",
+    "range": "DEU.25.1-DEU.25.3",
+    "elements": [
+     {
+      "label": "→ soll man den freisprechen, der im Recht ist, und den verurteilen, der im Unrecht ist",
+      "ref": "DEU.25.1",
+      "role": "Wenn Männer vor Gericht gehen"
+     },
+     {
+      "label": "→ soll der Richter ihn hinlegen und vor seinen Augen schlagen lassen, abgezählt, entsprechend seinem Unrecht",
+      "ref": "DEU.25.2",
+      "role": "Wenn der Schuldige Schläge verdient hat"
+     },
+     {
+      "label": "höchstens vierzig Schläge",
+      "ref": "DEU.25.3",
+      "role": "Grenze"
+     },
+     {
+      "label": "könnte man ihm noch viele Schläge geben, und der Schuldige, ein Bruder, würde entehrt",
+      "ref": "DEU.25.3",
+      "role": "Sonst"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "ref": "DEU.25.3",
+       "note": "Vierzig ist eine Obergrenze."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2CO.11.24"
+       ],
+       "kind": "Bezug",
+       "note": "Paulus schreibt von vierzig Schlägen weniger einen."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "DEU.25.1-DEU.25.3",
+   "text_de": "Den, der im Recht ist, soll man freisprechen und den Schuldigen verurteilen; hat er Schläge verdient, dürfen es höchstens vierzig sein; sonst würde er, ein Bruder, entehrt.",
+   "reason_de": "Trägt die Kernaussage; der Text begründet die Grenze (Kriterien 1 und 2).",
+   "keywords": [
+    "den freisprechen, der im Recht ist",
+    "Vierzig Schläge",
+    "vor deinen Augen entehrt"
+   ]
+  },
+  {
+   "reference": "DEU.25.4",
+   "text_de": "Einem Rind soll man nicht das Maul verbinden, wenn es drischt.",
+   "reason_de": "Eigene kurze Weisung (Kriterien 1 und 4).",
+   "keywords": [
+    "das Maul verbinden"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "DEU.25.1-DEU.25.4",
+   "fingerprint": "daa091747697d66c"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Freispruch, Strafe, Grenze und Grund stimmen; die Weisung zum Rind steht für sich. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Alle Fassungen: «der Bruder» hatte keinen Bezug; es ist der Schuldige (25,3)",
+   "Kurzsatz in beiden Sprachen: Satzbau geglättet",
+   "Personen: FIG-GOTT gestrichen, JHWH kommt im Abschnitt nicht vor"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Wer vor Gericht im Recht ist, soll freigesprochen werden, wer im Unrecht ist, verurteilt. Hat der Schuldige Schläge verdient, darf der Richter ihm höchstens vierzig geben lassen, sonst würde der Bruder entehrt. Einem Rind soll man nicht das Maul verbinden, wenn es drischt.",
+    "gist_de": "Man soll freisprechen, wer im Recht ist, und verurteilen, wer im Unrecht ist. Hat der Schuldige Schläge verdient, dürfen es höchstens vierzig sein, sonst würde der Bruder entehrt. Einem Rind soll man nicht das Maul verbinden, wenn es drischt.",
+    "moments": [
+     {
+      "reference": "DEU.25.1-DEU.25.3",
+      "text_de": "Den, der im Recht ist, soll man freisprechen und den Schuldigen verurteilen; hat er Schläge verdient, dürfen es höchstens vierzig sein, sonst würde der Bruder entehrt.",
+      "reason_de": "Trägt die Kernaussage; der Text begründet die Grenze (Kriterien 1 und 2).",
+      "keywords": [
+       "den freisprechen, der im Recht ist",
+       "Vierzig Schläge",
+       "vor deinen Augen entehrt"
+      ]
+     },
+     {
+      "reference": "DEU.25.4",
+      "text_de": "Einem Rind soll man nicht das Maul verbinden, wenn es drischt.",
+      "reason_de": "Eigene kurze Weisung (Kriterien 1 und 4).",
+      "keywords": [
+       "das Maul verbinden"
+      ]
+     }
+    ],
+    "persons": [
+     "FIG-MOSE",
+     "FIG-GOTT",
+     "FIG-GRUPPE-ISRAEL"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "series",
+       "subtype": "zwei Weisungen",
+       "range": "DEU.25.1-DEU.25.4",
+       "elements": [
+        {
+         "label": "richten, freisprechen und verurteilen; höchstens vierzig Schläge",
+         "ref": "DEU.25.1-DEU.25.3",
+         "role": "Rechtsstreit und Strafe",
+         "child": "s2"
+        },
+        {
+         "label": "ihm nicht das Maul verbinden, wenn es drischt",
+         "ref": "DEU.25.4",
+         "role": "Rind"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "DEU.25.1-DEU.25.4"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Fall und Gebot",
+          "ref": "DEU.25.1-DEU.25.3"
+         },
+         {
+          "kind": "Verbot",
+          "ref": "DEU.25.4"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "1CO.9.9",
+           "1TI.5.18"
+          ],
+          "kind": "Bezug",
+          "note": "Beide Stellen führen das Gebot über das dreschende Rind an."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "condition",
+       "subtype": "Wenn … dann … höchstens … sonst",
+       "range": "DEU.25.1-DEU.25.3",
+       "elements": [
+        {
+         "label": "→ soll man den freisprechen, der im Recht ist, und den verurteilen, der im Unrecht ist",
+         "ref": "DEU.25.1",
+         "role": "Wenn Männer vor Gericht gehen"
+        },
+        {
+         "label": "→ soll der Richter ihn hinlegen und vor seinen Augen schlagen lassen, abgezählt, entsprechend seinem Unrecht",
+         "ref": "DEU.25.2",
+         "role": "Wenn der Schuldige Schläge verdient hat"
+        },
+        {
+         "label": "höchstens vierzig Schläge",
+         "ref": "DEU.25.3",
+         "role": "Grenze"
+        },
+        {
+         "label": "könnte man ihm noch viele Schläge geben, und der Bruder würde entehrt",
+         "ref": "DEU.25.3",
+         "role": "Sonst"
+        }
+       ],
+       "features": {
+        "numbers": [
+         {
+          "ref": "DEU.25.3",
+          "note": "Vierzig ist eine Obergrenze."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "2CO.11.24"
+          ],
+          "kind": "Bezug",
+          "note": "Paulus schreibt von vierzig Schlägen weniger einen."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
