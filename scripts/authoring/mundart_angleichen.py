@@ -49,7 +49,13 @@ def auszeichnung(t):
             teile[i] = s if s.startswith("~") else text(s)
         else:
             teile[i] = re.sub(r"\b([Ii]ne (?:z )?[a-zäöü]+)(\{[\d,-]+\})", r"[\1]\2", text(s))
-    return "".join(teile)
+    # «bin ich», «chan ich» auch über die Wortnummern hinweg («Bi{2} ich{2}»)
+    return re.sub(r"\b(?:([Bb])i|([Cc]h)a)(\]?\{[\d,-]+\} \[?ich\b)", lambda m: (m.group(1) + "in" if m.group(1) else m.group(2) + "an") + m.group(3), "".join(teile))
+
+
+def im_vers(ziel, vers):
+    """Steht dieses Stück der Zuordnung als ganzes Wort im Vers?"""
+    return re.search(rf"(?<!\w){re.escape(ziel)}(?!\w)", vers)
 
 
 def felder(o, f, alles=False):
@@ -74,6 +80,10 @@ def zuordnung(alt, neu, rec):
         e["target"] = re.sub(r"\b([AaIi]) s$", r"\1s", text(e["target"]))
         if "bliibe" in e["target"] and "bliibe" not in neu[v]:
             e["target"] = e["target"].replace("bliibe", "blibe")
+        for kurz, lang in (("bi", "bin"), ("Bi", "Bin"), ("cha", "chan"), ("Cha", "Chan")):   # «bin ich», «chan ich»
+            teile = [t.strip() for t in e["target"].split("…")]
+            if kurz in " ".join(teile).split() and any(not im_vers(t, neu[v]) for t in teile):
+                e["target"] = re.sub(rf"\b{kurz}\b", lang, e["target"])
         n = E[i + 1:i + 6]
         for (p, a), w in VERSCHMELZUNG.items():
             if e["target"].lower() == p and re.search(rf"\b{w}\b", neu[v], re.I) and re.search(rf"\b{p} {a}\b", alt[v], re.I):
@@ -84,7 +94,7 @@ def zuordnung(alt, neu, rec):
                         break
     for e in E:
         v = e["reference"]
-        if alt.get(v) != neu.get(v) and e.get("target") and any(s.strip() and s.strip() not in neu[v] for s in e["target"].split("…")):
+        if alt.get(v) != neu.get(v) and e.get("target") and any(t not in neu[v] or im_vers(t, alt[v]) and not im_vers(t, neu[v]) for t in map(str.strip, e["target"].split("…")) if t):
             fehlt.append((v, e["target"]))
     return fehlt
 

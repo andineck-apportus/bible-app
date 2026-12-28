@@ -83,7 +83,7 @@ _ZIEL_R3 = {"läär": "leer", "lääre": "leere", "lääri": "leeri", "lääres"
 _ERGAENZT["Runde 4"] = ("zügnis zügnisse ellei det gförchtet förchte förcht förchted verriisse umchert umchere umchered "
                        "umgchert chräie erniedriget erniedrige aagchündt stärn stärne eues voruusgseit voruussag "
                        "voruussetze voruusgsetzt chilelich chilchlich straaf düütsch düütschi düütsche züridüütsch")
-_ZIEL_R4 = {"zügnis": "züügnis", "zügnisse": "züügnisse", "ellei": "elei", "det": "dört", "gförchtet": "gfürchtet",
+_ZIEL_R4 = {"zügnis": "züügnis", "zügnisse": "züügnisse", "ellei": "elei", "det": "deet", "gförchtet": "gfürchtet",
             "förchte": "fürchte", "förcht": "fürcht", "förchted": "fürchted", "verriisse": "verrisse",
             "umchert": "umchehrt", "umchere": "umchehre", "umchered": "umchehred", "umgchert": "umgchehrt",
             "chräie": "chrähe", "erniedriget": "ernidriget", "erniedrige": "ernidrige", "aagchündt": "aagchündet",
@@ -91,13 +91,13 @@ _ZIEL_R4 = {"zügnis": "züügnis", "zügnisse": "züügnisse", "ellei": "elei",
             "voruussag": "vorussag", "voruussetze": "vorussetze", "voruusgsetzt": "vorusgsetzt",
             "chilelich": "chirchlich", "chilchlich": "chirchlich", "straaf": "straf",
             "düütsch": "tüütsch", "düütschi": "tüütschi", "düütsche": "tüütsche", "züridüütsch": "züritüütsch"}
-_ERGAENZT["2 (2026-12-28)"] = "deet böim abzele uusrächne zuekumft"   # aus der Prüfung von 3. Mose
+_ERGAENZT["2 (2026-12-28)"] = "böim abzele uusrächne zuekumft"   # aus der Prüfung von 3. Mose
 # Abgleich über alle Bücher nach der ersten Übersetzungsrunde: Formen, die das Regelwerk schon entscheidet
 _ERGAENZT["2 (2026-12-28, Abgleich)"] = ("brueder berg berge greber prophetegreber gescht reie reiefolg chünig ehner forcht schwer "
-                                         "mazedonie stah will bin")
+                                         "mazedonie stah will")
 _ZIEL_ABGLEICH = {"brueder": "brüeder", "berg": "bärg", "berge": "bärge", "greber": "gräber", "prophetegreber": "prophetegräber",
                   "gescht": "gäscht", "reie": "reihe", "reiefolg": "reihefolg", "chünig": "chönig", "ehner": "eher",
-                  "forcht": "furcht", "schwer": "schwär", "mazedonie": "makedonie", "stah": "staa", "will": "wott / wil", "bin": "bi"}
+                  "forcht": "furcht", "schwer": "schwär", "mazedonie": "makedonie", "stah": "staa", "will": "wott / wil"}
 # Vergleich mit echten Züritüütsch-Texten (2026-12-28, docs/ZUERITUEUETSCH.md «Festlegungen aus dem Vergleich»): eine Form je Wort.
 # Ganze Wortfamilien stehen in STAEMME.
 _ZIEL_VERGLEICH = {
@@ -108,14 +108,15 @@ _ZIEL_VERGLEICH = {
     "lengi": "längi", "lenger": "länger", "wem": "wäm", "zähnte": "zehnte", "stäle": "stähle", "narig": "nahrig", "blaase": "blase",
     "blaast": "blast", "ufblaase": "ufblase", "ufblaast": "ufblast", "schooss": "schoss", "rach": "raach", "plaant": "plant", "ruehm": "ruem",
     "rueh": "rue", "unrueh": "unrue", "unruehe": "unrue", "muetter": "mueter", "muetterliib": "mueterliib", "vilicht": "villicht",
-    "befil": "befihl", "bätet": "bättet", "versiglet": "versieglet", "nümme": "nüme", "morn": "moorn", "devoo": "devo", "hüttige": "hütige",
+    "befil": "befihl", "bätet": "bättet", "versiglet": "versieglet", "nümme": "nüme", "devoo": "devo", "hüttige": "hütige",
     "hüttigi": "hütigi", "chömmende": "chömende", "chönted": "chönnted", "vorus": "voruus", "voruusgange": "vorusgange", "daastaa": "dastaa",
     "zruggää": "zrugggää", "allei": "elei", "denn": "dänn", "friede": "fride", "emene": "eme", "irer": "irere", "ärn": "ernte",
     "hüchelei": "hüüchelei", "glichnis": "gliichnis", "opfergaab": "opfergab", "muess": "mues", "chönne": "chöne", "usggange": "usgange",
     "schwigervatter": "schwiegervatter", "änet": "ännet", "toterich": "toteriich", "füfzä": "füfzäh", "verfälig": "verfehlig",
-    "passamaal": "passamahl", "menschesohn": "mänschesohn", "chum": "chume", "gschieht": "gschiet", "gstärkt": "gstärcht"}
+    "passamaal": "passamahl", "menschesohn": "mänschesohn", "chum": "chume", "gschieht": "gschiet", "gstärkt": "gstärcht",
+    "dört": "deet", "dörthi": "deethii", "dörthii": "deethii", "moorn": "morn"}
 _ERGAENZT["Vergleich 2026-12-28"] = " ".join(_ZIEL_VERGLEICH)
-_ZIEL_LEV = {"deet": "dört", "böim": "bäum", "abzele": "abzelle", "uusrächne": "usrächne", "zuekumft": "zuekunft"}
+_ZIEL_LEV = {"böim": "bäum", "abzele": "abzelle", "uusrächne": "usrächne", "zuekumft": "zuekunft"}
 _ZIEL = {
     "broot": "brot", "taag": "tag", "aabig": "abig", "raat": "rat", "schlaaf": "schlaf",
     "schlaafe": "schlafe", "lüüg": "lüg", "ee": "ehe", "vee": "veh", "befeel": "befehl", "befole": "befohle",
@@ -205,6 +206,9 @@ STAEMME = [
 ]
 ABGLEICH = [
     *((re.compile(rx), neu, "Vergleich 2026-12-28", hinweis) for rx, neu, hinweis in STAEMME),
+    (re.compile(r"\b([Bb])i(?= ich\b)"), r"\1in", "Vergleich 2026-12-28", "bin ich (sonst bi)"),
+    (re.compile(r"\b([Bb])in\b(?! ich\b)"), r"\1i", "Vergleich 2026-12-28", "bi (nur vor ich: bin ich)"),
+    (re.compile(r"\b([Cc]h)a(?= ich\b)"), r"\1an", "Vergleich 2026-12-28", "chan ich"),
     (re.compile(r"\b(?<![Ii]m )([Nn])u\b"), r"\1ur", "Vergleich 2026-12-28", "nur («im Nu» bleibt)"),
     (re.compile(r"\b([Ii])nez(?=(?:gaa|choo|bringe|fahre|luege)\b)"), r"\1ne z ", "2 Richtungswörter", "ine z gaa"),
     (re.compile(r"\b([Ii])ne(?!nand|rlich|z(?:gaa|choo|bringe|fahre|luege)\b)(?=[a-zäöü]{3,})"), r"\1ne ", "2 Richtungswörter", "ine gaa, ine choo (getrennt)"),

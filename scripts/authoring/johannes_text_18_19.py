@@ -119,9 +119,9 @@ DE = {
 
 GSW = {
  # ------------------------------------------------------------ Kapitel 18
- "JHN.18.1": "[Wo]{2} [Jesus]{3} [das]{1} [gseit hät]{2}, [isch er]{4} [mit]{5} [sine]{6,8} [Jünger]{7} [usegange]{4}, [übere ännet]{9} [em Bach]{10,11} [Kidron]{12,13}; [dört]{14} [isch]{15} [en Garte]{16} [gsii]{15}, [won]{18} [er]{20} und{21} [sini]{22,24} [Jünger]{23} [ine]{17} [gange sind]{19}.",
- "JHN.18.2": "[De Judas]{4}, [won]{5} [en]{7} [usliferet]{6}, [hät]{1} [de]{8} [Ort]{9} [aber]{2} [au]{3} [kännt]{1}, [wil]{10} [Jesus]{13} [oft]{11} [mit]{15} [sine]{16,18} [Jünger]{17} [dört]{14} [zämechoo isch]{12}.",
- "JHN.18.3": "[De Judas]{1,3} [hät]{4} [also]{2} [d]{5} [Kohorte]{6} [mitgnoo]{4} und{7} [Diener]{15} [vo]{8} [de Hoheprieschter]{9,10} und{11} [vo]{12} [de Pharisäer]{13,14}, und [chunnt]{16} [mit]{18} [Latärne]{19} und{20} [Fackle]{21} und{22} [Waffe]{23} [dört ane]{17}.",
+ "JHN.18.1": "[Wo]{2} [Jesus]{3} [das]{1} [gseit hät]{2}, [isch er]{4} [mit]{5} [sine]{6,8} [Jünger]{7} [usegange]{4}, [übere ännet]{9} [em Bach]{10,11} [Kidron]{12,13}; [deet]{14} [isch]{15} [en Garte]{16} [gsii]{15}, [won]{18} [er]{20} und{21} [sini]{22,24} [Jünger]{23} [ine]{17} [gange sind]{19}.",
+ "JHN.18.2": "[De Judas]{4}, [won]{5} [en]{7} [usliferet]{6}, [hät]{1} [de]{8} [Ort]{9} [aber]{2} [au]{3} [kännt]{1}, [wil]{10} [Jesus]{13} [oft]{11} [mit]{15} [sine]{16,18} [Jünger]{17} [deet]{14} [zämechoo isch]{12}.",
+ "JHN.18.3": "[De Judas]{1,3} [hät]{4} [also]{2} [d]{5} [Kohorte]{6} [mitgnoo]{4} und{7} [Diener]{15} [vo]{8} [de Hoheprieschter]{9,10} und{11} [vo]{12} [de Pharisäer]{13,14}, und [chunnt]{16} [mit]{18} [Latärne]{19} und{20} [Fackle]{21} und{22} [Waffe]{23} [deet ane]{17}.",
  "JHN.18.4": "[Jesus]{1} [hät]{3} [also]{2} [alles]{4} [gwüsst]{3}, [was]{5} [uf]{7} [ihn]{8} [zuechunnt]{6}; [er isch usegange]{9} und{10} [seit]{11} [zu ine]{12}: «[Wän]{13} [sueched ir]{14}?»",
  "JHN.18.5": "[Si händ]{1} [em]{2} [gantwortet]{1}: «[Jesus]{3}, [de Nazoräer]{4,5}.» [Er seit]{6} [zu ine]{7}: «[Ich]{8} [bi s]{9}.» [Bi]{17} [ine]{18} [isch]{10} [aber]{11} [au]{12} [de Judas]{13} [gstande]{10}, [won]{14} [en]{16} [usliferet]{15}.",
  "JHN.18.6": "[Won]{1} [er]{3} [also]{2} [zu ine]{4} [gseit hät]{3}: «[Ich]{5} [bi s]{6}», [sind si]{7} [zrugg]{8-10} [gwiche]{7} und{11} [sind]{12} [a Bode]{13} [gheit]{12}.",
@@ -153,7 +153,7 @@ GSW = {
  "JHN.18.32": "Das isch gscheh, [damit]{1} [s]{2} [Wort]{3} [vo Jesus]{4,5} [erfüllt wird]{6}, [won]{7} [er gseit hät]{8} [und so aazeigt]{9}, [was für en]{10} [Tod]{11} [er]{12} [würd]{12} [sterbe]{13}.",
  "JHN.18.33": "[Da]{2} [isch]{1} [de Pilatus]{7,8} [wider]{3} [is]{4,5} [Prätorium]{6} [ine gange]{1} und{9} [hät]{10} [Jesus]{11,12} [grüeft]{10} und{13} [zu ihm]{15} [gseit]{14}: «[Bisch]{17} [du]{16} [de Chönig]{18,19} [vo de Jude]{20,21}?»",
  "JHN.18.34": "[Jesus]{2} [hät gantwortet]{1}: «[Seisch]{7} [du]{5} [das]{6} [vo dir uus]{3,4}, [oder]{8} [händ]{10} [dir]{11} [anderi]{9} [vo]{12} [mir]{13} [verzellt]{10}?»",
- "JHN.18.35": "[De Pilatus]{2,3} [hät gantwortet]{1}: «[Bi]{7} [ich]{5} [öppe]{4} [en Jud]{6}? [Dis]{10,11} [Volk]{8,9} und{12} [d Hoheprieschter]{13,14} [händ]{15} [dich]{16} [mir]{17} [usgliferet]{15}. [Was]{18} [häsch gmacht]{19}?»",
+ "JHN.18.35": "[De Pilatus]{2,3} [hät gantwortet]{1}: «[Bin]{7} [ich]{5} [öppe]{4} [en Jud]{6}? [Dis]{10,11} [Volk]{8,9} und{12} [d Hoheprieschter]{13,14} [händ]{15} [dich]{16} [mir]{17} [usgliferet]{15}. [Was]{18} [häsch gmacht]{19}?»",
  "JHN.18.36": "[Jesus]{2} [hät gantwortet]{1}: «[Mis]{5,6} [Riich]{3,4} [isch]{8} [nöd]{7} [us]{9} [dere]{10,12} [Wält]{11}. [Wänn]{13} [mis]{21,22} [Riich]{19,20} [us]{14} [dere]{15,17} [Wält]{16} [wär]{18}, [dänn]{28} [würded]{27} [mini]{25,26} [Diener]{23,24} [kämpfe]{27}, [damit]{29} [ich]{31} [de Jude]{32,33} [nöd]{30} [usgliferet wirde]{31}. [Aber]{35} [jetzt]{34} [isch]{41} [mis]{38,39} [Riich]{36,37} [nöd]{40} [vo da]{42}.»",
  "JHN.18.37": "[Da]{2} [hät]{1} [de Pilatus]{4,5} [zu ihm]{3} [gseit]{1}: «[Also]{6} [bisch]{8} [du]{9} [doch]{6} [en Chönig]{7}?» [Jesus]{11,12} [hät gantwortet]{10}: «[Du]{13} [seisch]{14}, [dass]{15} [ich]{17} [en Chönig]{16} [bi]{17}. [Ich]{18} [bi]{21} [defür]{19,20} [gebore]{21} und{22} [defür]{23,24} [i]{26} [d]{27} [Wält]{28} [choo]{25}, [damit]{29} ich [für]{31} [d Wahrheit]{32} [Züügnis gib]{30}. [Jede]{33}, [wo]{34} [us]{36} [de]{37} [Wahrheit]{38} [isch]{35}, [lost]{39} [uf mini]{40,41} [Stimm]{42}.»",
  "JHN.18.38": "[De Pilatus]{3,4} [seit]{1} [zu ihm]{2}: «[Was]{5} [isch]{6} [Wahrheit]{7}?» Und{8} [won er]{10} [das]{9} [gseit hät]{10}, [isch er]{12} [wider]{11} [use]{12} [zu]{13} [de Jude]{14,15} [gange]{12} und{16} [seit]{17} [zu ine]{18}: «[Ich]{19} [finde]{21} [kei]{20} [Schuld]{24} [a]{22} [ihm]{23}.",
@@ -177,7 +177,7 @@ GSW = {
  "JHN.19.15": "[Da]{2} [händ]{1} [die]{3} [brüelet]{1}: «[Wäg]{4}, [wäg]{5} mit em, [chrüüzig]{6} [en]{7}!» [De Pilatus]{10,11} [seit]{8} [zu ine]{9}: «[Öie]{12,14} [Chönig]{13} [söll ich chrüüzige]{15}?» [D Hoheprieschter]{17,18} [händ gantwortet]{16}: «[Mir händ]{20} [kei]{19} [Chönig]{21} [usser]{22,23} [em Kaiser]{24}.»",
  "JHN.19.16": "[Da]{1} [hät er]{3} [en]{4} [ine]{5} [also]{2} [usgliferet]{3}, [damit]{6} [me en chrüüziget]{7}. [Si händ]{8} [Jesus]{10,11} [also]{9} [übernoo]{8}.",
  "JHN.19.17": "Und{1} [er hät]{2} [s]{4} [Chrüüz]{5} [sälber]{3} [treit]{2} und [isch use]{6} [zum]{7,8} [Ort, wo me]{9} «[Schädelplatz]{10,11}» [seit]{9}; [uf Hebräisch]{14} [heisst er]{12,13} «[Golgota]{15}».",
- "JHN.19.18": "[Dört]{1} [händ si]{3} [en]{2} [gchrüüziget]{3}, und{4} [mit]{5} [ihm]{6} [zwei]{8} [anderi]{7}, [eine uf jeder Siite]{9-11}, [i de Mitti]{12} [aber]{13} [Jesus]{14,15}.",
+ "JHN.19.18": "[Deet]{1} [händ si]{3} [en]{2} [gchrüüziget]{3}, und{4} [mit]{5} [ihm]{6} [zwei]{8} [anderi]{7}, [eine uf jeder Siite]{9-11}, [i de Mitti]{12} [aber]{13} [Jesus]{14,15}.",
  "JHN.19.19": "[De Pilatus]{5,6} [hät]{1} [aber]{2} [au]{3} [e Tafele]{4} [gschribe]{1} und{7} [hät si]{8} [am]{9,10} [Chrüüz]{11} [aagmacht]{8}. [Druf isch]{12} [aber]{13} [gstande]{14}: «[Jesus]{15}, [de Nazoräer]{16,17}, [de Chönig]{18,19} [vo de Jude]{20,21}.»",
  "JHN.19.20": "[Die]{1,3} [Tafele]{4} [händ]{6} [also]{2} [vili]{5} [vo de Jude]{7,8} [gläse]{6}, [wil]{9} [de Ort]{12,13}, [wo]{16} [me]{17} [Jesus]{18,19} [gchrüüziget hät]{17}, [nöch]{10} [bi de]{14} [Stadt]{15} [gsii isch]{11}; und{20} [si isch]{21} [uf Hebräisch]{23}, [Latiinisch]{24} und [Griechisch]{25} [gschribe gsii]{22}.",
  "JHN.19.21": "[Da]{2} [händ]{1} [d Hoheprieschter]{5,6} [vo de Jude]{7,8} [zum Pilatus]{3,4} [gseit]{1}: «[Schriib]{10} [nöd]{9}: ‹[De Chönig]{11,12} [vo de Jude]{13,14}›, [sondern]{15}: ‹[Dä]{17} [hät gseit]{18}: [Ich bi]{22} [Chönig]{19} [vo de Jude]{20,21}.›» ~16(ὅτι leitet d wörtlich Widergab ii)",
@@ -201,7 +201,7 @@ GSW = {
  "JHN.19.39": "[Es isch]{1} [aber]{2} [au]{3} [de Nikodemus]{4} [choo]{1}, [wo]{5} [s erscht Mal]{10,11} [znacht]{9} [zu]{7} [ihm]{8} [choo isch]{6}; [er hät]{12} [e Mischig]{13} [us Myrrhe]{14} und{15} [Aloe]{16} [mitbracht]{12}, [öppe]{17} [hundert]{19} [Pfund]{18}.",
  "JHN.19.40": "[Si händ]{1} [also]{2} [de Liib]{3,4} [vo Jesus]{5,6} [gnoo]{1} und{7} [händ]{8} [en]{9} [mit]{11} [de Duftstoff]{12,13} [i Liinebinde]{10} [iigwicklet]{8}, [wie]{14} s [bi de Jude]{17,18} [bim Begrabe]{19} [de Bruuch]{15} [isch]{16}.",
  "JHN.19.41": "[Es isch]{1} [aber]{2} [a]{3} [däm]{4} [Ort]{5}, [wo]{6} [me en gchrüüziget hät]{7}, [en Garte]{8} [gsii]{1}, und{9} [i]{10} [däm]{11} [Garte]{12} [es nöis]{14} [Grab]{13}, [wo]{15,16} [no nie]{17} [öpper]{18} [drin gläge isch]{19,20}.",
- "JHN.19.42": "[Dört]{1} [händ si]{13} [also]{2} [Jesus]{14,15} [anegleit]{13}, [wäge]{3} [em]{4} [Rüschttag]{5} [vo de Jude]{6,7}, [wil]{8} [s]{11} [Grab]{12} [nöch]{9} [gsii isch]{10}.",
+ "JHN.19.42": "[Deet]{1} [händ si]{13} [also]{2} [Jesus]{14,15} [anegleit]{13}, [wäge]{3} [em]{4} [Rüschttag]{5} [vo de Jude]{6,7}, [wil]{8} [s]{11} [Grab]{12} [nöch]{9} [gsii isch]{10}.",
 }
 
 # (Stelle, Zieltext, Art, griechisch, wörtlicher, weitere Möglichkeiten, Begründung)
@@ -336,7 +336,7 @@ ALTS = [
   {"R1": [("ἀποθανεῖν", "sterbe", None)], "R2": [("ἀπολέσθαι", "umchoo", None)]},
   ["In [[JHN.11.50]], auf das der Vers zurückverweist, steht ἀπόληται «umkommen» für das ganze Volk; ein Abschreiber kann das Wort von dort übernommen haben.",
    "Laut der automatischen Zuordnung lesen 01, 03, 032, 04 und 𝔓66 ἀποθανεῖν, 02 ἀπολέσθαι; 05 hat hier keinen erfassten Text."],
-  ["I [[JHN.11.50]] staat ἀπόληται «umchoo» fürs ganz Volk; en Abschriiber cha s Wort vo dört übernoo haa.",
+  ["I [[JHN.11.50]] staat ἀπόληται «umchoo» fürs ganz Volk; en Abschriiber cha s Wort vo deet übernoo haa.",
    "Nach de automatische Zueornig läsed 01, 03, 032, 04 und 𝔓66 ἀποθανεῖν, 02 ἀπολέσθαι."]),
  ("VAR-SBLGNTAPP-JHN-018-020-03:R2", "JHN.18.20", "wo alle Juden zusammenkommen", "wo die Juden immer zusammenkommen", "wo alli Jude zämechömed", "wo d Jude immer zämechömed", "gering",
   "πάντοτε «immer» statt πάντες «alle».", "πάντοτε «immer» statt πάντες «alli».",
@@ -499,7 +499,7 @@ UNITS_GSW = {
  "TU-JHN-019-004-007": ("«Lueged, de Mänsch!»", "De Pilatus gaat use und seit, er bringi Jesus use, damit si erchänned, dass er kei Schuld a ihm findt. Jesus chunnt mit Dornechranz und Purpurmantel use, und es heisst: «Lueged, de Mänsch!» D Hoheprieschter und d Diener brüeled «Chrüüzig!»; de Pilatus seit, si söled en sälber chrüüzige, er find kei Schuld a ihm. D Jude antworted, nach em Gsetz mües er sterbe, wil er sich zum Sohn vo Gott gmacht heb."),
  "TU-JHN-019-008-012": ("Vollmacht vo obe", "De Pilatus überchunnt no meh Angscht und fröget Jesus im Prätorium, vo won er seig; Jesus git kei Antwort. Wo de Pilatus uf sini Vollmacht hiiwiist, antwortet Jesus, er hett kei Vollmacht über ihn, wänn s em nöd vo obe gää worde wär; wär en usgliferet heb, heb di grösser Sünd. De Pilatus probiert, en freizlaa, aber d Jude brüeled, dänn seig er nöd de Fründ vom Kaiser."),
  "TU-JHN-019-013-016": ("D Verurteilig", "De Pilatus füert Jesus use und setzt sich uf de Richterstuel a däm Ort, wo Steipflaschter, uf Hebräisch Gabbata, heisst. Es isch de Rüschttag vom Passa, öppe di sächst Stund. Er seit zu de Jude: «Lueged, öie Chönig!» Si brüeled: «Wäg mit em, chrüüzig en!», und d Hoheprieschter säged: «Mir händ kei Chönig usser em Kaiser.» Da liferet de Pilatus en zur Chrüüzigig uus, und si übernämed Jesus."),
- "TU-JHN-019-017-022": ("Chrüüzigig und Ufschrift", "Jesus treit sis Chrüüz sälber zum Schädelplatz, Golgota, und wird dört zwüsche zwei andere gchrüüziget. De Pilatus schriibt e Tafele und macht si am Chrüüz aa: «Jesus, de Nazoräer, de Chönig vo de Jude», uf Hebräisch, Latiinisch und Griechisch; vili Jude läsed si. D Hoheprieschter verlanged, er söll statt däm schriibe, Jesus heb gseit: «Ich bi Chönig vo de Jude»; de Pilatus antwortet: «Was ich gschribe han, han ich gschribe.»"),
+ "TU-JHN-019-017-022": ("Chrüüzigig und Ufschrift", "Jesus treit sis Chrüüz sälber zum Schädelplatz, Golgota, und wird deet zwüsche zwei andere gchrüüziget. De Pilatus schriibt e Tafele und macht si am Chrüüz aa: «Jesus, de Nazoräer, de Chönig vo de Jude», uf Hebräisch, Latiinisch und Griechisch; vili Jude läsed si. D Hoheprieschter verlanged, er söll statt däm schriibe, Jesus heb gseit: «Ich bi Chönig vo de Jude»; de Pilatus antwortet: «Was ich gschribe han, han ich gschribe.»"),
  "TU-JHN-019-023-024": ("D Chleider vo Jesus", "D Soldate teiled sini Chleider i vier Teil und losed ums Undergwand, wo ohni Naht i eim Stuck gwobe isch. De Erzäler gseht drin [[PSA.22.18]] erfüllt."),
  "TU-JHN-019-025-027": ("D Mueter vo Jesus und de Jünger", "Bim Chrüüz stönd d Mueter vo Jesus, d Schwöschter vo sinere Mueter, d Maria, d (Frau) vom Klopas, und d Maria vo Magdala. Jesus seit zu sinere Mueter, de Jünger, won er gliebt hät, seig ire Sohn, und zum Jünger, si seig sini Mueter. Vo da aa nimmt de Jünger si zu sich."),
  "TU-JHN-019-028-030": ("De Tod vo Jesus", "Jesus weiss, dass scho alles vollbracht isch, und seit «Ich han Durscht», damit d Schrift volländet wird. Me hebt em en Schwamm mit Essig uf eme Ysopzwiig a de Mund. Won er de Essig gnoo hät, seit er «Es isch vollbracht», neigt de Chopf und übergit de Geischt."),
@@ -544,7 +544,7 @@ NOTES_GSW = [
  ("οἱ Ἰουδαῖοι isch überall wörtlich «d Jude». I Johannes 18–19 sind meischtens di jüdische Behörde z Jerusalem gmeint, "
   "nöd s ganz jüdisch Volk; das isch e Düütigsentscheid (lueg bi [[JHN.18.12]])."),
  ("De Text vo 𝔓52 i de CNTR-Transkription ghört zu [[JHN.18.31]]–[[JHN.18.33]] und [[JHN.18.37]]–[[JHN.18.38]]; vil "
-  "devo isch dört als beschädigt oder ergänzt markiert."),
+  "devo isch deet als beschädigt oder ergänzt markiert."),
 ]
 
 

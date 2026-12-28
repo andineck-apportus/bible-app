@@ -123,7 +123,7 @@ GSW = {
  "MAT.4.18": "[Won er]{1} [aber]{2} [am]{3,4} [See]{5} [vo Galiläa]{6,7} [entlang gloffe isch]{1}, [hät er]{8} [zwei]{9} [Brüeder]{10} [gseh]{8}: [de Simon]{11}, [wo]{12} [men em]{13} [Petrus]{14} [seit]{13}, und{15} [sin]{19} [Brüeder]{17,18} [Andreas]{16}. [Si händ]{20} [es Wurfnetz]{21} [in]{22,23} [See]{24} [usgworfe]{20}; [si sind]{25} [nämli]{26} Fischer{27} [gsii]{25}.",
  "MAT.4.19": "Und{1} [er seit]{2} [zu ine]{3}: «[Chömed]{4} [mir]{6} [nache]{5}, und{7} [ich mache]{8} [öi]{9} [zu Mänschefischer]{10,11}!»",
  "MAT.4.20": "[Si]{1} [aber]{2} [händ]{4} [grad]{3} [d Netz]{5,6} [la ligge]{4} [und sind]{7} [ihm]{8} [nachegange]{7}.",
- "MAT.4.21": "Und{1} [won er]{2} [vo dört]{3} [wiitergange isch]{2}, [hät er]{4} [zwei]{6} [anderi]{5} [Brüeder]{7} [gseh]{4}: [de Jakobus]{8}, [de Sohn]{9} [vom Zebedäus]{10,11}, und{12} [sin]{16} [Brüeder]{14,15} [Johannes]{13}. Si sind [mit]{20} [irem]{24} [Vatter]{22,23} [Zebedäus]{21} [im]{17,18} [Boot]{19} gsii und [händ]{25} [iri]{28} [Netz]{26,27} [gflickt]{25}; und{29} [er hät]{30} [si]{31} [grüeft]{30}.",
+ "MAT.4.21": "Und{1} [won er]{2} [vo deet]{3} [wiitergange isch]{2}, [hät er]{4} [zwei]{6} [anderi]{5} [Brüeder]{7} [gseh]{4}: [de Jakobus]{8}, [de Sohn]{9} [vom Zebedäus]{10,11}, und{12} [sin]{16} [Brüeder]{14,15} [Johannes]{13}. Si sind [mit]{20} [irem]{24} [Vatter]{22,23} [Zebedäus]{21} [im]{17,18} [Boot]{19} gsii und [händ]{25} [iri]{28} [Netz]{26,27} [gflickt]{25}; und{29} [er hät]{30} [si]{31} [grüeft]{30}.",
  "MAT.4.22": "[Si]{1} [aber]{2} [händ]{4} [grad]{3} [s Boot]{5,6} und{7} [ire]{10} [Vatter]{8,9} [zrugglaa]{4} [und sind]{11} [ihm]{12} [nachegange]{11}.",
  "MAT.4.23": "Und{1} [er isch]{2} [i]{3} [ganz]{4} [Galiläa]{5,6} [umezoge]{2}, [hät]{7} [i]{8} [ire]{11} [Synagoge]{9,10} [glehrt]{7} und{12} [s Evangelium]{14,15} [vom Riich]{16,17} [verchündet]{13} und{18} [jedi]{20} [Chrankheit]{21} und{22} [jedes]{23} [Liide]{24} [im]{25,26} [Volk]{27} [gheilt]{19}.",
  "MAT.4.24": "Und{1} [s Grücht]{3,4} [über ihn]{5} [hät sich]{2} [i]{6} [ganz]{7} [Syrie]{8,9} [verbreitet]{2}. Und{10} [me hät]{11} [ihm]{12} [alli]{13} [Chranke]{14,15,16} [bracht]{11}, wo [vo allerlei]{17} [Chrankheite]{18} und{19} [Schmerze]{20} [plaget gsii sind]{21}: [Bsässni]{22} und{23} [Mondsüchtigi]{24} und{25} [Glähmti]{26}; und{27} [er hät]{28} [si]{29} [gheilt]{28}.",
@@ -604,7 +604,7 @@ NOTES_GSW = [
  "KI-Entwurf ohni fachlichi Prüefig.",
  ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
- ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) und em dört erfasste "
+ ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) und em deet erfasste "
   "Wortluut vo de CNTR-Transkriptione, nöd uf eigeter Prüefig vo de Handschrifte."),
  ("Einheitlichi Begriff im Matthäus: «s Riich vo de Himmel», «s Riich vo Gott», «de Mänschesohn», «Amen, ich säge öi», «Vatter i "
   "de Himmel», ἰδού «lueg», εὐθέως/εὐθύς «grad», τότε «dänn», «Chehred um», «Umkehr», «Dämon», «Bsässne», «de Heilig Geischt» (mit Artikel wie im Griechische, ohni Artikel «Heilige Geischt»), "

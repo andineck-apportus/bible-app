@@ -2,6 +2,10 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.35 — 2026-12-28 — Züritüütsch: «deet», «bin ich», «morn»
+
+- **Drei Formen nach dem Vergleich mit echten Texten umgestellt** (Entscheid Andi Neck): «deet» statt «dört», «bin ich» statt «bi ich», «morn» statt «moorn», an rund 940 Stellen in allen Büchern, samt Wortzuordnung. Ebenso einheitlich «chan ich». Belege und Zählung stehen in [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), «Festlegungen aus dem Vergleich». Muttersprachlich nicht geprüft.
+
 ## v1.34 — 2026-12-28 — Züritüütsch an echten Texten verglichen und vereinheitlicht
 
 - **Verglichen mit dem, was Leute heute schreiben:** 327 Züritüütsch-Artikel der Alemannischen Wikipedia, dazu Blogs, eine Predigt, Geschichten und eine Leseprobe. Gezählt wurde nur die Schreibweise, übernommen ist nichts. Quellen, Zählweise und Grenzen stehen in [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), «Festlegungen aus dem Vergleich».

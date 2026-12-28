@@ -45,7 +45,7 @@ FINDINGS = [
  ("FIND-OBA-0006", "TU-OBA-001-001-004", "argument_structure",
   "Edoms Selbstgespräch «Wer stürzt mich zu Boden?» ([[OBA.1.3]]) beantwortet Gott im nächsten Vers: «von dort stürze ich dich hinab» ([[OBA.1.4]]). Beide Male steht dasselbe hebräische Verb «hinabbringen».",
   ["OBA.1.3-OBA.1.4"], "high", "Beobachtung am Wortlaut (Verb ירד im Kausativstamm).",
-  "Edom fröget sich sälber «Wär stürzt mich uf de Bode?» ([[OBA.1.3]]), und Gott antwortet im nöchschte Värs: «vo dört stürze ich dich abe» ([[OBA.1.4]]). Beidi Mal staat s gliich hebräisch Verb «abebringe».",
+  "Edom fröget sich sälber «Wär stürzt mich uf de Bode?» ([[OBA.1.3]]), und Gott antwortet im nöchschte Värs: «vo deet stürze ich dich abe» ([[OBA.1.4]]). Beidi Mal staat s gliich hebräisch Verb «abebringe».",
   "Beobachtig am Wortluut (Verb ירד im Kausativstamm)."),
 ]
 
