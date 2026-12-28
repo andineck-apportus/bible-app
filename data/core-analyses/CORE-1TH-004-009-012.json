@@ -63,7 +63,7 @@
    {
     "id": "s2",
     "pattern": "series",
-    "subtype": "vier Aufrufe",
+    "subtype": "zwei Aufrufe",
     "range": "1TH.4.10-1TH.4.11",
     "elements": [
      {
@@ -72,19 +72,35 @@
       "role": "1"
      },
      {
-      "label": "es als Ehrensache ansehen, ruhig zu leben",
+      "label": "es als Ehrensache ansehen",
       "ref": "1TH.4.11",
-      "role": "2"
+      "role": "2",
+      "child": "s3"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "was Ehrensache ist",
+    "range": "1TH.4.11",
+    "elements": [
+     {
+      "label": "ruhig leben",
+      "ref": "1TH.4.11",
+      "role": "1"
      },
      {
       "label": "sich um die eigenen Angelegenheiten kümmern",
       "ref": "1TH.4.11",
-      "role": "3"
+      "role": "2"
      },
      {
-      "label": "mit den eigenen Händen arbeiten, wie wir euch angewiesen haben",
+      "label": "mit den Händen arbeiten, wie wir euch angewiesen haben",
       "ref": "1TH.4.11",
-      "role": "4"
+      "role": "3"
      }
     ],
     "visual": "grid",
@@ -130,9 +146,105 @@
    "fingerprint": "0f19dc402afa6e10"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bestätigt: Lob, Aufruf und Zweck; alle Aufrufe vollständig, warum Paulus zur Arbeit ermahnt, bleibt offen.",
+  "changes_de": [
+   "4,11: Struktur: «als Ehrensache ansehen» gilt für alle drei Glieder (ruhig leben, eigene Angelegenheiten, Arbeit), nicht nur für das erste; eigene Reihe s3"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "argument",
+       "subtype": "Lob → Aufruf → Zweck",
+       "range": "1TH.4.9-1TH.4.12",
+       "elements": [
+        {
+         "label": "Über die Liebe unter Brüdern und Schwestern habt ihr es nicht nötig, dass man euch schreibt",
+         "ref": "1TH.4.9",
+         "role": "Thema"
+        },
+        {
+         "label": "denn ihr seid selbst von Gott gelehrt, einander zu lieben",
+         "ref": "1TH.4.9",
+         "role": "Grund"
+        },
+        {
+         "label": "Ihr tut das ja auch gegenüber allen Brüdern und Schwestern in ganz Makedonien",
+         "ref": "1TH.4.10",
+         "role": "Bestätigung"
+        },
+        {
+         "label": "Wir ermutigen euch aber",
+         "ref": "1TH.4.10-1TH.4.11",
+         "role": "Aufruf",
+         "child": "s2"
+        },
+        {
+         "label": "damit ihr gegenüber denen, die draussen sind, anständig lebt und auf niemanden angewiesen seid",
+         "ref": "1TH.4.12",
+         "role": "Zweck"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-PAULUS",
+          "to": "FIG-GRUPPE-GLAUBENDE"
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "vier Aufrufe",
+       "range": "1TH.4.10-1TH.4.11",
+       "elements": [
+        {
+         "label": "darin noch mehr wachsen",
+         "ref": "1TH.4.10",
+         "role": "1"
+        },
+        {
+         "label": "es als Ehrensache ansehen, ruhig zu leben",
+         "ref": "1TH.4.11",
+         "role": "2"
+        },
+        {
+         "label": "sich um die eigenen Angelegenheiten kümmern",
+         "ref": "1TH.4.11",
+         "role": "3"
+        },
+        {
+         "label": "mit den eigenen Händen arbeiten, wie wir euch angewiesen haben",
+         "ref": "1TH.4.11",
+         "role": "4"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
