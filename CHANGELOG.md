@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.33 — 2026-12-28 — Negativtests der Datenprüfung in Sekunden statt Minuten
+
+- **`scripts/test_validate.py` braucht rund 11 statt 378 Sekunden**, und die Laufzeit wächst nicht mehr mit der Zahl der übersetzten Bücher. Die Fehler werden in einen Ausschnitt der Daten eingebaut statt in den ganzen Bestand: die Dateien, welche die Fälle berühren, und alles, worauf sie verweisen (rund 880 von 30 000 Dateien). Das Werkzeug stellt ihn bei jedem Lauf neu aus den aktuellen Daten zusammen.
+- **Gleich viel geprüft:** Alle 38 Fälle sind in Name und erwarteter Meldung unverändert. Neu zeigt ein eigener Lauf ohne eingebauten Fehler, dass der Ausschnitt fehlerfrei ist und keine der erwarteten Meldungen schon von selbst kommt. Der Fall «Zitat aus einem unübersetzten Buch» bleibt auch dann geprüft, wenn alle Bücher übersetzt sind. Den ganzen Bestand prüft weiterhin `scripts/validate.py`, lokal und auf GitHub vor den Negativtests.
+- **Behoben:** `scripts/mundart.py` las bei der Prüfung einer Datenkopie den echten Bestand statt der Kopie.
+
 ## v1.32 — 2026-12-28 — Mundartformen über alle Bücher angeglichen, fehlende Leerzeichen ergänzt
 
 - **Züritüütsch einheitlich geschrieben:** Rund 700 Stellen in Bibeltext, Zusammenfassungen und Hintergrund folgen jetzt denselben Formen, z. B. «Brüeder», «er isch blibe» (geblieben) neben «bliibe» (bleiben), «ine choo» getrennt, «vomene», «i ere», «as Land». Die Regeln standen meist schon im Regelwerk oder folgen daraus ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md)); der Wortlaut bleibt gleich. Muttersprachlich nicht geprüft.
