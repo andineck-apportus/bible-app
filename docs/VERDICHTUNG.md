@@ -107,6 +107,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    leiblichem Bruder. Ebenso wird aus der Anrede «Brüder und Schwestern» nicht «ihre Brüder und Schwestern».
 14. **Ein Zweck bleibt bei seinem Verb** (2026-12-28, aus 1. Thessalonicher). Wird ein Satz gekürzt, bleibt ein «damit»- oder
    «denn»-Satz bei der Aussage, zu der er im Text gehört ([[1TH.5.9-1TH.5.10]]: Christus ist gestorben, damit wir mit ihm leben).
+   Umgekehrt stellt die Kurzfassung keinen Zusammenhang her, den der Text nicht nennt: Stehen Mahnungen nebeneinander, wird die
+   erste nicht mit einem Doppelpunkt zur Überschrift der übrigen ([[HEB.13.1-HEB.13.6]]).
 
 ## Die Kernanalyse
 
