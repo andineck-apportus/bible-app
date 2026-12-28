@@ -1,11 +1,11 @@
 # Status und nächste Schritte · 2026-12-28
 
 **Seit 2026-12-26 ist «Lesefluss» die App** ([LESEFLUSS.md](LESEFLUSS.md)); eigene Bilder und frühere App sind [archiviert](../archive/bilder-2026-12/README.md).
-Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 52 Bücher; fachliche und muttersprachliche Prüfung; ob englische
+Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 48 Bücher; fachliche und muttersprachliche Prüfung; ob englische
 Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu Bildern und zu `app/bible/` beschreiben den früheren Stand.
 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
-Übersetzt sind 7125 von 31 102 Versen in Hochdeutsch und Züritüütsch: vierzehn ganze Bücher (6351 Verse, 508 Abschnitte; neu 3. Mose, v1.25, und 4. Mose, v1.26) und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
+Übersetzt sind 7720 von 31 102 Versen in Hochdeutsch und Züritüütsch: achtzehn ganze Bücher (6946 Verse, 601 Abschnitte; neu 3. Mose, v1.25, 4. Mose, v1.26, sowie 1. und 2. Petrus, Judas und Offenbarung, v1.27) und 1. Mose 1–27 (774 Verse, 94 Abschnitte, v1.23).
 
 **Bereit:** Urtext und Grammatik für alle 66 Bücher (v1.16); Lesarten für alle 66 Bücher (v1.17, v1.18); Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
 
@@ -36,6 +36,12 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 **4. Mose ist übersetzt (v1.26):** Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund zu den Kapiteln, Deutungen, Weiterdenken) als eigener Auftrag.
 - **Menschen und Orte:** In `data/figures/` fehlen unter anderem Eleasar, Itamar, die Leviten, Mirjam, Hobab, Eldad, Medad, Sihon, Og, die Töchter Zelofhads und das Zelt der Begegnung. In `scripts/lesefluss_welt.py` fehlt 4. Mose noch in `AT_NAMEN`; darum zeigt die App bei seinen Versen keine Menschen an.
+
+**1. und 2. Petrus, Judas und Offenbarung sind übersetzt (v1.27):** Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+- **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
+- **Fachlich zu klären,** im Entscheid beim Vers vermerkt: die Geister im Gefängnis ([[1PE.3.19]]), ob die Taufe «Bitte» oder «Zusage» an Gott ist ([[1PE.3.21]]), «Jesus» rettet das Volk aus Ägypten ([[JUD.1.5]]), die Zahl der Gruppen ([[JUD.1.22]]), «werden aufgedeckt werden» ([[2PE.3.10]]), «der Anfang der Schöpfung Gottes» ([[REV.3.14]]) und weitere Stellen.
+- **Menschen und Orte:** In `data/figures/` fehlen unter anderem Judas (Bruder des Jakobus), Korach, Michael, die vier Lebewesen, die 24 Ältesten, das Tier, die zwei Zeugen, Patmos, Babylon und die sieben Städte der Gemeinden.
+- **Mundart festlegen:** «nu» oder «nume» (Matthäus und 1. Mose haben «nu», Lukas «nume»), «ufem» oder «uf em», «Brueder» oder «Brüeder»; danach als Prüfung in `scripts/mundart.py`.
 
 **Danach Englisch, amerikanisch und britisch (vorgemerkt, 2026-12-27):** offene Entscheide, Regeln, Werkzeuge und App in [ENGLISCH.md](ENGLISCH.md).
 
