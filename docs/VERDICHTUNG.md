@@ -93,7 +93,9 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Schwestern …»), nicht «er», «sie» oder «die beiden» ohne Bezug, und wieder, sobald die handelnde Person wechselt. Aus
    «wenn ihr …» wird nicht «wer …»; eine Frage bleibt eine Frage. Nach «wünscht» steht «Frieden», nicht «Friede». Ein «sie selbst»,
    das man auf die Leser statt auf die Genannten beziehen kann, entfällt; der Wortlaut steht beim Vers ([[HEB.12.3]]). Ein Bezugssatz steht nur, wenn
-   klar ist, wer handelt: «die die Gemeinde bedrängen», nicht «die sie bedrängen» ([[2TH.1.6]]).
+   klar ist, wer handelt: «die die Gemeinde bedrängen», nicht «die sie bedrängen» ([[2TH.1.6]]). Hat ein «sie» im Text keinen Bezug,
+   steht «die Leute» ([[2TI.2.14]]), und die Kernanalyse vermerkt die offene Frage; ebenso bleibt ein anderer offener Bezug
+   offen («diese alle», [[HEB.11.13]]), genannt wird nur, wer sicher gemeint ist.
 12. **Ein angeführtes Schriftwort behält seinen Sprecher** (2026-12-28, aus der Prüfung des Hebräerbriefs). Führt der Text ein
    Wort aus der Schrift an, sagt die Zusammenfassung, wer es sagt («Zum Sohn sagt Gott: …»), statt es als eigene Aussage oder
    als Tatsache zu erzählen. Was der Verfasser daraus schliesst, steht in einem eigenen Satz.
