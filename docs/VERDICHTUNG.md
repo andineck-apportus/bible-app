@@ -160,6 +160,12 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Deutschen gleich, gehört es nicht dorthin.
 25. **Orte und Menschen der Einheit** (2026-12-28). `persons` und `places` nennen, wer im Abschnitt handelt oder spricht und wo er
    spielt. Ist der Ort dort nicht genannt, aber aus dem Kapitel klar, vermerkt die Struktur, woraus er erschlossen ist.
+26. **Zweimal erzählt, einmal gezählt** (2026-12-28, aus Richter 20). Erzählt der Text dasselbe Ereignis zweimal, zuerst kurz und
+   dann genauer, sagt die Zusammenfassung das ausdrücklich ([[JDG.20.29-JDG.20.48]]). Zahlen und Taten stehen nur einmal;
+   abweichende Zahlen bleiben beide stehen und werden nicht ausgeglichen. Was doppelt vorkommt, steht in `omitted_de`.
+27. **Gewalt mit den Worten des Lesetexts** (2026-12-28, aus Richter 19–21). Töten, Misshandeln und Rauben werden weder gemildert
+   noch verschärft: Die Zusammenfassung nimmt das Verb des Lesetexts und nennt, wer es tut. Ein Befehl zum Töten ist kein Bericht
+   davon, dass er ausgeführt wurde ([[JDG.21.10-JDG.21.12]]).
 
 ## Die Kernanalyse
 

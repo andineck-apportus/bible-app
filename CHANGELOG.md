@@ -10,7 +10,7 @@
 - **Jos 21,36–37** fehlt in fast allen hebräischen Handschriften der masoretischen Überlieferung. Die Verse stehen im Lesetext, gekennzeichnet und mit eigenem Hinweis in der App; Prüfung und Test gibt es dafür jetzt auch im Alten Testament.
 - **Menschen, Gruppen und Orte** beider Bücher sind erfasst und mit den Kernanalysen verknüpft, zum Beispiel Rahab, die Leute von Gibeon, Ehud, Debora, Jaël, Gideon, Jiftachs Tochter, Simson, Delila und die Nebenfrau des Leviten.
 - **Botenformel überall gleich:** Nach «So spricht …» stehen keine eigenen Anführungszeichen mehr; betroffen waren fünf Stellen in 2. und 4. Mose ([[EXO.32.27]], [[NUM.20.14]], [[NUM.22.16]]).
-- **Zusammenfassungen:** fünf neue Regeln in [docs/VERDICHTUNG.md](docs/VERDICHTUNG.md), unter anderem: eine Bedingung auch im Kurzsatz nennen, Gefühle und Gründe nur aus dem Text.
+- **Zusammenfassungen:** sieben neue Regeln in [docs/VERDICHTUNG.md](docs/VERDICHTUNG.md) (21–27), unter anderem: eine Bedingung auch im Kurzsatz nennen, Gefühle und Gründe nur aus dem Text, Gewalt mit den Worten des Lesetexts.
 - **Züritüütsch** über alle Bücher an das Regelwerk angeglichen, zum Beispiel «müese», «nachejage», «treit», «Fäscht», «zmitzt»; `scripts/mundart.py` prüft die Formen.
 - **Warnung beim Beiziehen der Septuaginta:** Bei drei Versen steht in der digitalen Ausgabe von Swete der Apparat im Lauftext ([[JDG.18.8]], [[1SA.11.11]], [[2KI.23.31]]); `scripts/zeugen.py` weist darauf hin.
 - **Kernanalysen bestätigt:** 70 Kernanalysen galten seit v1.42 als veraltet. Der Vergleich mit dem Wortlaut zur Zeit ihrer Prüfung zeigt, dass sich nur Anführungszeichen geändert haben; die Meldungen sind damit erledigt.
