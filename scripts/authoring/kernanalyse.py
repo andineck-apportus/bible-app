@@ -253,6 +253,8 @@ def check_structure(u, errs):
         for i, e in enumerate(els, 1):
             if not e.get("label"):
                 errs.append(f"{xid}: Glied {i} ohne label")
+            elif not _pfeile_ok(e["label"]):
+                errs.append(f"{xid}: Glied {i}: «→» und «↔» gemischt; auf jeder Seite von «↔» genau ein «→» oder keines: {e['label']}")
             if e.get("ref"):
                 ev = set(verses(e["ref"]))
                 if not ev or not ev <= unit_vs:
@@ -347,6 +349,13 @@ def run(books):
     for x in veraltet:
         print(f"HINWEIS: {x}: Text oder Kernanalyse darunter hat sich seit der Prüfung geändert – erneut prüfen und review erneuern")
     print(f"PASS: {len(sel)} Kernanalysen geprüft; {n} Dateien geschrieben" + (" (Grundlage bestätigt)" if wie == "1" else ""))
+
+
+def _pfeile_ok(label):
+    """Die App setzt «→» und «↔» als Spalten (seite.js, glied): beides zusammen geht nur, wenn jede Seite von «↔» genau ein «→» hat."""
+    t = re.sub(r"[«‹(\[][^»›)\]]*[»›)\]]", "", label)
+    ok = lambda x: not (" ↔ " in x and " → " in x) or all(y.count(" → ") == 1 for y in x.split(" ↔ "))
+    return ok(t) or any(all(re.search(" (→|↔) ", x) and ok(x) for x in t.split(tr)) for tr in ("; ", ", "))
 
 
 def grundlage(level, reference, children, units=None):

@@ -1,0 +1,209 @@
+{
+ "id": "CORE-GEN-039-013-020",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.39.13-GEN.39.20",
+ "target": "TU-GEN-039-013-020",
+ "core_de": "Potifars Frau beschuldigt Josef vor den Leuten ihres Hauses, lässt sein Gewand neben sich liegen, bis ihr Mann kommt, und beschuldigt Josef auch vor ihm; dieser wird zornig und bringt Josef ins Gefängnis.",
+ "gist_de": "Potifars Frau beschuldigt Josef vor den Leuten ihres Hauses und vor ihrem Mann; dieser wird zornig und bringt Josef ins Gefängnis.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Gewand – Beschuldigung – Gefängnis",
+    "range": "GEN.39.13-GEN.39.20",
+    "elements": [
+     {
+      "label": "Potifars Frau sieht, dass Josef sein Gewand in ihrer Hand gelassen hat und geflohen ist",
+      "ref": "GEN.39.13",
+      "role": "Anlass"
+     },
+     {
+      "label": "Zwei Reden mit derselben Beschuldigung",
+      "ref": "GEN.39.14-GEN.39.18",
+      "role": "Beschuldigung",
+      "child": "s2"
+     },
+     {
+      "label": "Sein Herr hört die Worte seiner Frau und wird zornig",
+      "ref": "GEN.39.19",
+      "role": "Zorn"
+     },
+     {
+      "label": "Josef kommt ins Gefängnis, wo die Gefangenen des Königs gefangen sind, und bleibt dort",
+      "ref": "GEN.39.20",
+      "role": "Folge"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Gewand",
+       "refs": [
+        "GEN.39.12",
+        "GEN.39.13",
+        "GEN.39.15",
+        "GEN.39.16",
+        "GEN.39.18"
+       ],
+       "role": "sechsmal, zweimal davon in 39,12: Es bleibt in der Hand der Frau zurück, und sie lässt es neben sich liegen, bis ihr Mann kommt"
+      }
+     ],
+     "stance": [
+      {
+       "ref": "GEN.39.14-GEN.39.18",
+       "note": "Die Frau sagt, sie habe gerufen und Josef sei darauf geflohen; der Erzähler berichtet in 39,12, dass sie ihn gepackt hat. Sie sagt, das Gewand sei «neben» ihr liegen geblieben; der Erzähler sagt «in ihrer Hand»."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GEN.39.19",
+       "note": "Gegen wen sich der Zorn richtet, sagt der Text nicht."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.37.31-GEN.37.33"
+       ],
+       "note": "Auch dort spielt ein Gewand Josefs eine Rolle, und der Vater schliesst daraus etwas Falsches; im Hebräischen steht ein anderes Wort."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "Vor den Leuten des Hauses | vor ihrem Mann",
+    "range": "GEN.39.14-GEN.39.18",
+    "elements": [
+     {
+      "label": "«er hat uns einen Hebräer hergebracht» | «Der hebräische Knecht, den du uns hergebracht hast»",
+      "ref": "GEN.39.14",
+      "role": "Wer",
+      "links": [
+       "GEN.39.17"
+      ]
+     },
+     {
+      "label": "«Er kam zu mir, um mit mir zu schlafen» | «kam zu mir, um seinen Mutwillen mit mir zu treiben»",
+      "ref": "GEN.39.14",
+      "role": "Vorwurf",
+      "links": [
+       "GEN.39.17"
+      ]
+     },
+     {
+      "label": "Sie sagt, sie habe laut gerufen | Sie sagt, sie habe die Stimme erhoben und gerufen",
+      "ref": "GEN.39.14-GEN.39.15",
+      "role": "Rufen",
+      "links": [
+       "GEN.39.18"
+      ]
+     },
+     {
+      "label": "Sein Gewand sei neben ihr geblieben, und er sei geflohen | ebenso",
+      "ref": "GEN.39.15",
+      "role": "Gewand",
+      "links": [
+       "GEN.39.18"
+      ]
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-FRAU-POTIFARS",
+       "to": "die Leute ihres Hauses",
+       "refs": [
+        "GEN.39.14-GEN.39.15"
+       ]
+      },
+      {
+       "who": "FIG-FRAU-POTIFARS",
+       "to": "FIG-POTIFAR",
+       "refs": [
+        "GEN.39.17-GEN.39.18"
+       ]
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.39.13-GEN.39.15",
+   "text_de": "Potifars Frau ruft die Leute ihres Hauses und sagt, der Hebräer sei gekommen, um mit ihr zu schlafen; als sie gerufen habe, habe er sein Gewand neben ihr liegen lassen und sei geflohen.",
+   "reason_de": "Erste Beschuldigung in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "um mit mir zu schlafen",
+    "ich rief mit lauter Stimme"
+   ]
+  },
+  {
+   "reference": "GEN.39.16-GEN.39.18",
+   "text_de": "Sie lässt das Gewand neben sich liegen, bis Josefs Herr nach Hause kommt, und sagt ihm, der hebräische Knecht habe seinen Mutwillen mit ihr treiben wollen.",
+   "reason_de": "Zweite Beschuldigung, vor dem, der entscheidet (Kriterium 2).",
+   "keywords": [
+    "Der hebräische Knecht, den du uns hergebracht hast",
+    "um seinen Mutwillen mit mir zu treiben"
+   ]
+  },
+  {
+   "reference": "GEN.39.19-GEN.39.20",
+   "text_de": "Josefs Herr wird zornig und bringt Josef ins Gefängnis, wo die Gefangenen des Königs sind.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "da wurde er zornig",
+    "brachte ihn ins Gefängnis"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Wiederholungen zwischen den beiden Reden (39,14–15.17–18) – in structure"
+ ],
+ "persons": [
+  "FIG-JOSEF",
+  "FIG-FRAU-POTIFARS",
+  "FIG-POTIFAR"
+ ],
+ "places": [
+  "FIG-ORT-GEFAENGNIS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.39.13-GEN.39.20",
+   "fingerprint": "9945d24c88aa864b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Beide Reden der Frau miteinander und mit 39,12–18 verglichen; gegen wen sich der Zorn richtet, bleibt offen wie im Text.",
+  "changes_de": [
+   "core_de: Dass die Frau auf das Gewand zeigt, steht nicht im Text; jetzt lässt sie es neben sich liegen, bis ihr Mann kommt (39,16).",
+   "Leitwort «Gewand»: Dass die Frau es vorzeigt, steht nicht im Text; sie lässt es neben sich liegen, bis ihr Mann kommt (39,16).",
+   "Querverweis auf 37,31–33: gleiche Berichtigung.",
+   "Zusammenfassung, de und gsw: «er» beim Wechsel der Person durch «Josefs Herr» ersetzt."
+  ]
+ }
+}

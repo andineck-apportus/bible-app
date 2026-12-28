@@ -1,0 +1,249 @@
+{
+ "id": "CORE-GEN-048-001-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.48.1-GEN.48.7",
+ "target": "TU-GEN-048-001-007",
+ "core_de": "Jakob erzählt Josef, was Gott ihm in Lus zugesagt hat, und nimmt dessen Söhne Efraim und Manasse als seine eigenen an: Sie sollen ihm gehören wie Ruben und Simeon.",
+ "gist_de": "Jakob erzählt Josef, was Gott ihm in Lus zugesagt hat, und nimmt Josefs Söhne Efraim und Manasse als seine eigenen an: Sie sollen ihm gehören wie Ruben und Simeon.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Krankheit – Zusage – Annahme – Rahel",
+    "range": "GEN.48.1-GEN.48.7",
+    "elements": [
+     {
+      "label": "Josef hört, dass sein Vater krank ist, und nimmt Manasse und Efraim mit",
+      "ref": "GEN.48.1",
+      "role": "Anlass"
+     },
+     {
+      "label": "Jakob hört, dass Josef gekommen ist, nimmt seine Kraft zusammen und setzt sich im Bett auf",
+      "ref": "GEN.48.2",
+      "role": "Ankunft"
+     },
+     {
+      "label": "Jakob erzählt, was Gott ihm in Lus zugesagt hat",
+      "ref": "GEN.48.3-GEN.48.4",
+      "role": "Rückblick",
+      "child": "s2"
+     },
+     {
+      "label": "Jakob sagt, wem Josefs Söhne gehören sollen",
+      "ref": "GEN.48.5-GEN.48.6",
+      "role": "Annahme",
+      "child": "s3"
+     },
+     {
+      "label": "Jakob spricht von Rahel, die ihm unterwegs starb und die er am Weg nach Efrata begrub",
+      "ref": "GEN.48.7",
+      "role": "Erinnerung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "GEN.48.1",
+        "GEN.48.2"
+       ],
+       "note": "Wer Josef und Jakob die Nachricht bringt, sagt der Text nicht."
+      },
+      {
+       "who": "FIG-JAKOB",
+       "to": "FIG-JOSEF",
+       "refs": [
+        "GEN.48.3-GEN.48.7"
+       ]
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "GEN.48.5",
+       "note": "Jakob nennt Efraim vor Manasse; der Erzähler nennt in 48,1 Manasse, den Älteren, zuerst."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.35.6",
+        "GEN.35.9-GEN.35.12"
+       ],
+       "note": "Gott erscheint Jakob nach der Rückkehr aus Paddan-Aram in Lus, das ist Beth-El, und sagt ihm Nachkommen und Land zu."
+      },
+      {
+       "refs": [
+        "GEN.35.16-GEN.35.20"
+       ],
+       "note": "Bericht von Rahels Tod und Grab."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GEN.48.7",
+       "note": "Warum Jakob gerade hier von Rahel spricht, sagt der Text nicht."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "GEN.48.7",
+       "note": "Septuaginta und Samaritanus fügen bei Rahel «deine Mutter» hinzu; mit der Peschitta haben sie auch den längeren Namen des Gebiets. Siehe Entscheid beim Vers."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Gottes Zusage in Lus",
+    "range": "GEN.48.3-GEN.48.4",
+    "elements": [
+     {
+      "label": "Gott wird Jakob fruchtbar und zahlreich machen",
+      "ref": "GEN.48.4",
+      "role": "Nachkommen"
+     },
+     {
+      "label": "Gott wird ihn zu einer Versammlung von Völkern werden lassen",
+      "ref": "GEN.48.4",
+      "role": "Völker"
+     },
+     {
+      "label": "Gott wird dieses Land seinen Nachkommen zum ewigen Besitz geben",
+      "ref": "GEN.48.4",
+      "role": "Land"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "GEN.48.4",
+       "kind": "Zusage",
+       "note": "Jakob gibt Gottes Worte wieder; die Erfüllung steht noch aus."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "contrast",
+    "subtype": "Wem die Söhne gehören",
+    "range": "GEN.48.5-GEN.48.6",
+    "elements": [
+     {
+      "label": "Efraim und Manasse, in Ägypten geboren, bevor Jakob kam → sie gehören Jakob wie Ruben und Simeon",
+      "ref": "GEN.48.5",
+      "role": "Die beiden Söhne"
+     },
+     {
+      "label": "Nachkommen, die Josef nach ihnen zeugt → sie gehören Josef und werden in ihrem Erbteil nach dem Namen ihrer Brüder genannt",
+      "ref": "GEN.48.6",
+      "role": "Spätere Nachkommen"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "GEN.48.5-GEN.48.6",
+       "kind": "Bestimmung",
+       "note": "Jakob ordnet das Erbe; vom Land ist noch nichts verteilt."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GEN.48.6",
+       "note": "Gemeint ist wahrscheinlich, dass weitere Söhne kein eigenes Erbteil bekommen. Ob Josef später noch Söhne hatte, erzählt das Buch nicht."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.48.1-GEN.48.2",
+   "text_de": "Josef hört, dass sein Vater krank ist, und kommt mit Manasse und Efraim; Jakob nimmt seine Kraft zusammen und setzt sich im Bett auf.",
+   "reason_de": "Anlass und Lage für das ganze Kapitel (Kriterium 3).",
+   "keywords": [
+    "dein Vater ist krank",
+    "seine Kraft zusammen"
+   ]
+  },
+  {
+   "reference": "GEN.48.3-GEN.48.4",
+   "text_de": "Jakob erzählt, dass Gott, der Allmächtige, ihm in Lus erschienen ist, ihn gesegnet und ihm Nachkommen und das Land zugesagt hat.",
+   "reason_de": "Von dieser Zusage geht Jakob aus (Kriterien 1 und 2).",
+   "keywords": [
+    "ist mir in Lus im Land Kanaan erschienen",
+    "zum ewigen Besitz"
+   ]
+  },
+  {
+   "reference": "GEN.48.5-GEN.48.6",
+   "text_de": "Efraim und Manasse sollen Jakob gehören wie Ruben und Simeon; spätere Nachkommen sollen Josef gehören.",
+   "reason_de": "Trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "sie gehören mir",
+    "Efraim und Manasse sollen mir gehören wie Ruben und Simeon"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Rahels Tod und Grab (48,7) – kein eigener Moment, aber in der Zusammenfassung und in structure",
+  "Dass der Text den Vater in 48,2–3 Jakob und in 48,2 auch Israel nennt – hier steht durchgehend Jakob"
+ ],
+ "persons": [
+  "FIG-JAKOB",
+  "FIG-JOSEF",
+  "FIG-EFRAIM",
+  "FIG-MANASSE-SOHN-JOSEFS",
+  "FIG-GOTT",
+  "FIG-RAHEL",
+  "FIG-RUBEN",
+  "FIG-SIMEON-SOHN-JAKOBS"
+ ],
+ "places": [
+  "FIG-ORT-KANAAN",
+  "FIG-ORT-GRAB-RAHELS",
+  "FIG-ORT-AEGYPTEN",
+  "FIG-ORT-BETH-EL",
+  "FIG-ORT-PADDAN-ARAM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.48.1-GEN.48.7",
+   "fingerprint": "a356037811e7b0fb"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Anlass, Zusage in Lus, Annahme der beiden Söhne und Rahels Grab mit 48,1–7 verglichen; Zusage und Bestimmung stehen als Jakobs Rede. Verknüpfte Menschen und Orte nachgezählt.",
+  "changes_de": [
+   "Struktur, 48,2: Dass Jakob von Josefs Ankunft hört, fehlte.",
+   "Weggelassenes: 48,2 nennt den Vater Jakob und Israel.",
+   "Orte: Ägypten (48,5) und Beth-El (Lus, 48,3; [[GEN.28.19]], [[GEN.35.6]]) ergänzt."
+  ]
+ }
+}

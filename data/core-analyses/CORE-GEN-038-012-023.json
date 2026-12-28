@@ -1,0 +1,291 @@
+{
+ "id": "CORE-GEN-038-012-023",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.38.12-GEN.38.23",
+ "target": "TU-GEN-038-012-023",
+ "core_de": "Tamar ist Schela nicht zur Frau gegeben worden; sie setzt sich verhüllt an den Weg, Juda hält sie für eine Prostituierte und gibt ihr Siegel, Schnur und Stab als Pfand, und sie wird von ihm schwanger; als er das Pfand zurückholen lässt, ist sie nicht zu finden.",
+ "gist_de": "Tamar setzt sich verhüllt an den Weg; Juda hält sie für eine Prostituierte, gibt ihr Siegel, Schnur und Stab als Pfand, und sie wird von ihm schwanger.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Schleier – Pfand – Suche",
+    "range": "GEN.38.12-GEN.38.23",
+    "elements": [
+     {
+      "label": "Judas Frau stirbt; er tröstet sich und geht mit seinem Freund Hira zu den Scherern seiner Schafe nach Timna hinauf",
+      "ref": "GEN.38.12",
+      "role": "Lage"
+     },
+     {
+      "label": "Man berichtet Tamar, dass ihr Schwiegervater nach Timna hinaufgeht",
+      "ref": "GEN.38.13",
+      "role": "Nachricht"
+     },
+     {
+      "label": "Tamar legt die Witwenkleider ab, verhüllt sich und setzt sich an den Eingang von Enajim; sie hat gesehen, dass sie Schela nicht zur Frau gegeben worden ist",
+      "ref": "GEN.38.14",
+      "role": "Tamars Schritt"
+     },
+     {
+      "label": "Juda hält sie für eine Prostituierte",
+      "ref": "GEN.38.15",
+      "role": "Verwechslung"
+     },
+     {
+      "label": "Juda und Tamar verhandeln",
+      "ref": "GEN.38.16-GEN.38.18",
+      "role": "Gespräch",
+      "child": "s2"
+     },
+     {
+      "label": "Tamar geht weg und zieht ihre Witwenkleider wieder an",
+      "ref": "GEN.38.19",
+      "role": "Rückkehr"
+     },
+     {
+      "label": "Judas Freund sucht die Frau",
+      "ref": "GEN.38.20-GEN.38.23",
+      "role": "Suche",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Pfand",
+       "refs": [
+        "GEN.38.17",
+        "GEN.38.18",
+        "GEN.38.20"
+       ],
+       "role": "dreimal: verlangt, bestimmt, nicht zurückgeholt"
+      },
+      {
+       "word": "Zicklein",
+       "refs": [
+        "GEN.38.17",
+        "GEN.38.20",
+        "GEN.38.23"
+       ],
+       "role": "dreimal: versprochen, geschickt, nicht angenommen"
+      },
+      {
+       "word": "Witwenkleider",
+       "refs": [
+        "GEN.38.14",
+        "GEN.38.19"
+       ],
+       "role": "zweimal: Tamar legt sie ab und zieht sie wieder an"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GEN.38.14",
+       "note": "Was für ein Ort Enajim ist, ist unsicher; siehe Entscheid beim Vers."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Juda ↔ Tamar",
+    "range": "GEN.38.16-GEN.38.18",
+    "elements": [
+     {
+      "label": "Juda: «Komm, lass mich doch zu dir kommen!» Er weiss nicht, dass sie seine Schwiegertochter ist",
+      "ref": "GEN.38.16",
+      "role": "Forderung"
+     },
+     {
+      "label": "Tamar: «Was gibst du mir, wenn du zu mir kommst?»",
+      "ref": "GEN.38.16",
+      "role": "Frage"
+     },
+     {
+      "label": "Juda: ein Zicklein aus der Herde",
+      "ref": "GEN.38.17",
+      "role": "Angebot"
+     },
+     {
+      "label": "Tamar: nur mit einem Pfand, bis er es schickt",
+      "ref": "GEN.38.17",
+      "role": "Bedingung"
+     },
+     {
+      "label": "Juda: «Was ist das Pfand, das ich dir geben soll?»",
+      "ref": "GEN.38.18",
+      "role": "Rückfrage"
+     },
+     {
+      "label": "Tamar: Siegel, Schnur und Stab → Juda gibt es ihr und geht zu ihr, und sie wird schwanger",
+      "ref": "GEN.38.18",
+      "role": "Pfand und Folge"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-JUDA",
+       "to": "FIG-TAMAR",
+       "refs": [
+        "GEN.38.16-GEN.38.18"
+       ]
+      },
+      {
+       "who": "FIG-TAMAR",
+       "to": "FIG-JUDA",
+       "refs": [
+        "GEN.38.16-GEN.38.18"
+       ]
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "dialogue",
+    "subtype": "Freund – Leute – Juda",
+    "range": "GEN.38.20-GEN.38.23",
+    "elements": [
+     {
+      "label": "Juda schickt das Zicklein durch seinen Freund, um das Pfand zurückzuholen; dieser findet die Frau nicht",
+      "ref": "GEN.38.20",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Freund: «Wo ist die Geweihte, die in Enajim am Weg sass?»",
+      "ref": "GEN.38.21",
+      "role": "Frage"
+     },
+     {
+      "label": "Leute des Ortes: «Hier war keine Geweihte.»",
+      "ref": "GEN.38.21",
+      "role": "Antwort"
+     },
+     {
+      "label": "Freund zu Juda: Er hat sie nicht gefunden",
+      "ref": "GEN.38.22",
+      "role": "Bericht"
+     },
+     {
+      "label": "Juda: «Sie soll es für sich behalten, sonst werden wir zum Gespött.»",
+      "ref": "GEN.38.23",
+      "role": "Schluss"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-HIRA",
+       "to": "FIG-LEUTE-ENAJIM",
+       "refs": [
+        "GEN.38.21"
+       ]
+      },
+      {
+       "who": "FIG-JUDA",
+       "to": "FIG-HIRA",
+       "refs": [
+        "GEN.38.23"
+       ]
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GEN.38.21",
+       "note": "«Geweihte» ist ein anderes Wort als «Prostituierte» in 38,15; was es genau meint, ist offen. Siehe Entscheid beim Vers."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "GEN.38.21",
+       "note": "«ihres Ortes» oder «des Ortes» ist verschieden überliefert; siehe Entscheid beim Vers."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.38.12-GEN.38.14",
+   "text_de": "Judas Frau stirbt, und er geht nach Timna hinauf; Tamar legt ihre Witwenkleider ab, hüllt sich ein und setzt sich an den Eingang von Enajim, denn sie ist Schela nicht zur Frau gegeben worden.",
+   "reason_de": "Tamars Entschluss mit dem Grund, den der Text nennt (Kriterien 1 und 2).",
+   "keywords": [
+    "legte sie ihre Witwenkleider ab",
+    "an den Eingang von Enajim",
+    "sie ihm nicht zur Frau gegeben worden war"
+   ]
+  },
+  {
+   "reference": "GEN.38.15-GEN.38.19",
+   "text_de": "Juda hält Tamar für eine Prostituierte und verspricht ihr ein Zicklein; als Pfand verlangt sie sein Siegel, seine Schnur und seinen Stab, und sie wird von ihm schwanger.",
+   "reason_de": "Wendepunkt; das Pfand entscheidet in 38,25 (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "hielt sie für eine Prostituierte",
+    "Dein Siegel, deine Schnur und deinen Stab",
+    "sie wurde von ihm schwanger"
+   ]
+  },
+  {
+   "reference": "GEN.38.20-GEN.38.23",
+   "text_de": "Judas Freund bringt das Zicklein, findet die Frau aber nicht; Juda will, dass sie das Pfand behält.",
+   "reason_de": "Das Pfand bleibt bei Tamar (Kriterium 3).",
+   "keywords": [
+    "um das Pfand von der Frau zurückzuholen",
+    "Sie soll es für sich behalten"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Das Hin und Her um den Preis im Wortlaut (38,16–18) – in structure",
+  "Dass der Freund Juda die Worte der Leute wiederholt (38,22) – Wiederholung von 38,21"
+ ],
+ "persons": [
+  "FIG-JUDA",
+  "FIG-HIRA",
+  "FIG-TAMAR",
+  "FIG-SOEHNE-JUDAS",
+  "FIG-LEUTE-ENAJIM"
+ ],
+ "places": [
+  "FIG-ORT-ENAJIM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.38.12-GEN.38.23",
+   "fingerprint": "eb6ed7ee82bb1891"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ablauf, Gespräch und Suche mit 38,12–23 verglichen; Pfand und Zicklein je dreimal gezählt. Tamar bleibt für Juda unerkannt, wie im Text.",
+  "changes_de": [
+   "gist (Züritüütsch): «sitzt … am Wäg» an das Hochdeutsche angeglichen («setzt sich … an Wäg»)."
+  ]
+ }
+}

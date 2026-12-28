@@ -1,0 +1,286 @@
+{
+ "id": "CORE-GEN-042-018-026",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.42.18-GEN.42.26",
+ "target": "TU-GEN-042-018-026",
+ "core_de": "Josef lässt die Brüder mit Getreide heimgehen, einer aber soll gefangen bleiben, und sie sollen ihm den jüngsten Bruder bringen; sie sagen, sie seien schuldig an ihrem Bruder, Josef versteht es und weint, und er fesselt Simeon vor ihren Augen.",
+ "gist_de": "Josef lässt die Brüder mit Getreide heimgehen, behält aber Simeon und verlangt den jüngsten Bruder; sie sagen zueinander, sie seien schuldig an ihrem Bruder, und Josef weint.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Bedingung – Schuld – Simeon – Silber",
+    "range": "GEN.42.18-GEN.42.26",
+    "elements": [
+     {
+      "label": "Am dritten Tag gibt Josef den Brüdern eine Anweisung",
+      "ref": "GEN.42.18-GEN.42.20",
+      "role": "Bedingung",
+      "child": "s2"
+     },
+     {
+      "label": "Die Brüder reden über ihre Schuld",
+      "ref": "GEN.42.21-GEN.42.23",
+      "role": "Schuld",
+      "child": "s3"
+     },
+     {
+      "label": "Josef wendet sich ab und weint, kehrt zurück und redet mit ihnen",
+      "ref": "GEN.42.24",
+      "role": "Weinen"
+     },
+     {
+      "label": "Er nimmt Simeon aus ihrer Mitte und fesselt ihn vor ihren Augen",
+      "ref": "GEN.42.24",
+      "role": "Simeon"
+     },
+     {
+      "label": "Auf Josefs Befehl füllt man ihre Gefässe mit Korn, legt jedem sein Silber in seinen Sack zurück und gibt ihnen Proviant",
+      "ref": "GEN.42.25",
+      "role": "Silber"
+     },
+     {
+      "label": "Sie laden das Getreide auf ihre Esel und gehen weg",
+      "ref": "GEN.42.26",
+      "role": "Aufbruch"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Silber",
+       "refs": [
+        "GEN.42.25",
+        "GEN.42.27",
+        "GEN.42.28",
+        "GEN.42.35"
+       ],
+       "role": "fünfmal, zweimal davon in 42,35: von Josef zurückgelegt, von den Brüdern mit Angst gefunden"
+      },
+      {
+       "word": "ehrlich",
+       "refs": [
+        "GEN.42.11",
+        "GEN.42.19",
+        "GEN.42.31",
+        "GEN.42.33",
+        "GEN.42.34"
+       ],
+       "role": "fünfmal: So nennen sich die Brüder, und daran prüft sie Josef"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Wenn ihr ehrlich seid",
+    "range": "GEN.42.18-GEN.42.20",
+    "elements": [
+     {
+      "label": "«Tut das, dann bleibt ihr am Leben! Ich fürchte Gott.»",
+      "ref": "GEN.42.18",
+      "role": "Grundlage"
+     },
+     {
+      "label": "Wenn sie ehrlich sind → bleibt einer gefangen",
+      "ref": "GEN.42.19",
+      "role": "Einer"
+     },
+     {
+      "label": "Die anderen sollen ihren Familien Getreide gegen den Hunger bringen",
+      "ref": "GEN.42.19",
+      "role": "Die anderen"
+     },
+     {
+      "label": "Wenn sie den jüngsten Bruder bringen → bestätigen sich ihre Worte, und sie sterben nicht",
+      "ref": "GEN.42.20",
+      "role": "Folge"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-JOSEF",
+       "to": "FIG-SOEHNE-JAKOBS",
+       "refs": [
+        "GEN.42.18-GEN.42.20"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.42.16"
+       ],
+       "note": "Zuerst sollte nur einer gehen und die anderen gefangen bleiben; jetzt bleibt nur einer."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "dialogue",
+    "subtype": "Die Brüder untereinander",
+    "range": "GEN.42.21-GEN.42.23",
+    "elements": [
+     {
+      "label": "Brüder: «Ja, wir sind schuldig an unserem Bruder!»",
+      "ref": "GEN.42.21",
+      "role": "Eingeständnis"
+     },
+     {
+      "label": "Seine Not haben sie gesehen, als er sie anflehte, und nicht gehört → darum ist diese Not über sie gekommen",
+      "ref": "GEN.42.21",
+      "role": "Schuld und Folge"
+     },
+     {
+      "label": "Ruben: Er hat sie gewarnt, sich nicht an dem Jungen zu versündigen, und sie haben nicht gehört",
+      "ref": "GEN.42.22",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Ruben: Auch sein Blut wird eingefordert",
+      "ref": "GEN.42.22",
+      "role": "Folge"
+     },
+     {
+      "label": "Die Brüder wissen nicht, dass Josef sie versteht; der Dolmetscher ist zwischen ihnen",
+      "ref": "GEN.42.23",
+      "role": "Erzähler"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SOEHNE-JAKOBS",
+       "to": "einander",
+       "refs": [
+        "GEN.42.21"
+       ]
+      },
+      {
+       "who": "FIG-RUBEN",
+       "to": "FIG-SOEHNE-JAKOBS",
+       "refs": [
+        "GEN.42.22"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "hören, verstehen",
+       "refs": [
+        "GEN.42.21",
+        "GEN.42.22",
+        "GEN.42.23"
+       ],
+       "role": "dreimal, im Hebräischen dasselbe Verb: Die Brüder haben nicht gehört, jetzt hört Josef sie"
+      },
+      {
+       "word": "Not",
+       "refs": [
+        "GEN.42.21"
+       ],
+       "role": "zweimal: die Not Josefs und die Not, die über die Brüder kommt"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.37.21-GEN.37.22"
+       ],
+       "note": "Dort warnt Ruben seine Brüder; den genauen Satz, den er hier anführt, erzählt der Text dort nicht. Auch vom Flehen Josefs erfährt man erst hier."
+      },
+      {
+       "refs": [
+        "GEN.9.5"
+       ],
+       "note": "Gott fordert das Blut des Menschen ein."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.42.18-GEN.42.20",
+   "text_de": "Am dritten Tag sagt Josef, er fürchte Gott; einer soll gefangen bleiben, die anderen sollen ihren Familien Getreide bringen und mit dem jüngsten Bruder wiederkommen.",
+   "reason_de": "Die neue Bedingung (Kriterien 1 und 3).",
+   "keywords": [
+    "Ich fürchte Gott",
+    "euren jüngsten Bruder bringt zu mir"
+   ]
+  },
+  {
+   "reference": "GEN.42.21-GEN.42.24",
+   "text_de": "Die Brüder sagen, sie seien schuldig an ihrem Bruder; Josef versteht sie, wendet sich ab und weint, und er fesselt Simeon vor ihren Augen.",
+   "reason_de": "Höhepunkt des Kapitels (Kriterien 1 und 2).",
+   "keywords": [
+    "wir sind schuldig an unserem Bruder",
+    "wandte er sich von ihnen ab und weinte",
+    "fesselte ihn vor ihren Augen"
+   ]
+  },
+  {
+   "reference": "GEN.42.25-GEN.42.26",
+   "text_de": "Josef lässt ihre Gefässe mit Korn füllen und jedem sein Silber in seinen Sack zurücklegen; sie gehen mit dem Getreide weg.",
+   "reason_de": "Bereitet den nächsten Abschnitt vor (Kriterium 3).",
+   "keywords": [
+    "jedem sein Silber in seinen Sack zurückzulegen",
+    "luden ihr Getreide auf ihre Esel"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass Josef die Brüder nach dem Weinen noch einmal anredet (42,24) – der Text sagt nicht, was er sagt"
+ ],
+ "persons": [
+  "FIG-JOSEF",
+  "FIG-GOTT",
+  "FIG-SOEHNE-JAKOBS",
+  "FIG-RUBEN",
+  "FIG-SIMEON-SOHN-JAKOBS"
+ ],
+ "places": [
+  "FIG-ORT-GEFAENGNIS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.42.18-GEN.42.26",
+   "fingerprint": "96b7abd1d8518567"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bedingung, Eingeständnis, Rubens Wort und Simeons Fesselung mit 42,18–26 verglichen; was Josef mit den Brüdern redet (42,24), bleibt offen wie im Text.",
+  "changes_de": [
+   "Erster Moment und Zusammenfassung, de und gsw: Der Doppelpunkt machte «er fürchte Gott» zur Überschrift der Anweisung.",
+   "Zusammenfassung, de und gsw: Josefs Zusage, dass sie nicht sterben, steht jetzt als seine Rede; «dann» gestrichen, wo es im Text nicht steht.",
+   "Struktur und Zusammenfassung: «Sie» nach Rubens Worten durch «Die Brüder» ersetzt."
+  ]
+ }
+}

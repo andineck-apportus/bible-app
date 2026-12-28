@@ -92,7 +92,7 @@
     "range": "GEN.6.5-GEN.6.22",
     "elements": [
      {
-      "label": "Der Mensch: jeder Gedanke nur böse → auslöschen ↔ Noah: findet Gunst",
+      "label": "Der Mensch: jeder Gedanke nur böse; JHWH will ihn auslöschen ↔ Noah: findet Gunst",
       "ref": "GEN.6.5-GEN.6.8",
       "role": "Paar"
      },
@@ -180,7 +180,7 @@
    "fingerprint": "e3a60b54348fa768"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Menschen, Gruppen und Orte mit den neuen Einträgen in data/figures verknüpft; Platzhalter durch die im Text bestimmte Person oder den Ort ersetzt.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Strukturzeichen: «→» und «↔» stehen nicht mehr gemischt in einem Glied.",
  "knowledge": {
   "asserted_at": "2026-12-28",
   "first_asserted_at": "2026-12-27",
@@ -190,7 +190,9 @@
   "date": "2026-12-27",
   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
   "summary_de": "Die Kernaussagen der vier Abschnitte sind enthalten; die Frage nach zwei verbundenen Erzählungen ist als Deutung gekennzeichnet.",
-  "changes_de": []
+  "changes_de": [
+   "Struktur, 6,5–8: «→» neben «↔» durch Worte ersetzt; der Inhalt ist gleich."
+  ]
  },
  "revision_log": [
   {
@@ -201,6 +203,106 @@
      "FIG-GOTT",
      "FIG-NOAH"
     ]
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "change_de": "Strukturzeichen: «→» und «↔» stehen nicht mehr gemischt in einem Glied",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Vorspiel – Beschluss – Noah und die Erde – Auftrag",
+       "range": "GEN.6.1-GEN.6.22",
+       "elements": [
+        {
+         "label": "Die Söhne Gottes und die Töchter der Menschen; hundertzwanzig Jahre; die Nefilim",
+         "ref": "GEN.6.1-GEN.6.4",
+         "role": "Abschnitt: Vorspiel"
+        },
+        {
+         "label": "Bosheit, Reue, Beschluss; Noah aber findet Gunst",
+         "ref": "GEN.6.5-GEN.6.8",
+         "role": "Abschnitt: Beschluss"
+        },
+        {
+         "label": "Noah gerecht ↔ die Erde verdorben",
+         "ref": "GEN.6.9-GEN.6.12",
+         "role": "Abschnitt: Gegensatz"
+        },
+        {
+         "label": "Ankündigung der Flut, Bauplan der Arche, Bund; Noah gehorcht",
+         "ref": "GEN.6.13-GEN.6.22",
+         "role": "Abschnitt: Auftrag"
+        },
+        {
+         "label": "Querstruktur: Verderben ↔ Rettung",
+         "ref": "GEN.6.5-GEN.6.22",
+         "role": "Gegensatz",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "reuen",
+          "refs": [
+           "GEN.6.6",
+           "GEN.6.7"
+          ],
+          "role": "zweimal von JHWH gesagt; derselbe Stamm wie «trösten» in [[GEN.5.29]]"
+         },
+         {
+          "word": "verdorben / verderben",
+          "refs": [
+           "GEN.6.11",
+           "GEN.6.12",
+           "GEN.6.13",
+           "GEN.6.17"
+          ],
+          "role": "Die Erde ist verdorben, alles Fleisch hat seinen Weg verdorben, Gott verdirbt sie: im Hebräischen immer derselbe Wortstamm"
+         }
+        ],
+        "pattern_break": [
+         {
+          "ref": "GEN.6.5-GEN.6.22",
+          "note": "Der Beschluss wird zweimal erzählt, mit «JHWH» (6,5–8) und mit «Gott» (6,9–22). Die Auslegung schliesst daraus oft auf zwei verbundene Erzählungen; das ist Deutung."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Menschen und Erde ↔ Noah",
+       "range": "GEN.6.5-GEN.6.22",
+       "elements": [
+        {
+         "label": "Der Mensch: jeder Gedanke nur böse → auslöschen ↔ Noah: findet Gunst",
+         "ref": "GEN.6.5-GEN.6.8",
+         "role": "Paar"
+        },
+        {
+         "label": "Die Erde: verdorben, voll von Gewalttat ↔ Noah: gerecht, untadelig, mit Gott",
+         "ref": "GEN.6.9-GEN.6.12",
+         "role": "Paar"
+        },
+        {
+         "label": "Alles Fleisch: das Ende, die Flut ↔ Noah: Arche und Bund",
+         "ref": "GEN.6.13-GEN.6.18",
+         "role": "Paar"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
    }
   }
  ]

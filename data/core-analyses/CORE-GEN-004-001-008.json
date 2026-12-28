@@ -91,7 +91,7 @@
       "role": "Gabe"
      },
      {
-      "label": "Abel und seine Gabe: JHWH achtet darauf ↔ Kain und seine Gabe: JHWH achtet nicht darauf → Zorn, der Kopf hängt",
+      "label": "Abel und seine Gabe: JHWH achtet darauf ↔ Kain und seine Gabe: JHWH achtet nicht darauf; Zorn, der Kopf hängt",
       "ref": "GEN.4.4-GEN.4.5",
       "role": "Folge"
      }
@@ -199,7 +199,7 @@
    "fingerprint": "99d3f2861228f655"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Menschen, Gruppen und Orte mit den neuen Einträgen in data/figures verknüpft; Platzhalter durch die im Text bestimmte Person oder den Ort ersetzt.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Strukturzeichen: «→» und «↔» stehen nicht mehr gemischt in einem Glied.",
  "knowledge": {
   "asserted_at": "2026-12-28",
   "first_asserted_at": "2026-12-27",
@@ -209,7 +209,9 @@
   "date": "2026-12-27",
   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
   "summary_de": "Gaben, Mahnung mit beiden Zweigen und Tat vollständig; «Bruder» siebenmal nachgezählt. Warum JHWH auf Kains Gabe nicht achtet, bleibt offen wie im Text.",
-  "changes_de": []
+  "changes_de": [
+   "Struktur, 4,4–5: «→» neben «↔» durch Worte ersetzt; der Inhalt ist gleich."
+  ]
  },
  "revision_log": [
   {
@@ -222,6 +224,149 @@
      "FIG-KAIN",
      "FIG-ABEL"
     ]
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "change_de": "Strukturzeichen: «→» und «↔» stehen nicht mehr gemischt in einem Glied",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Geburt – Gaben – Mahnung – Tat",
+       "range": "GEN.4.1-GEN.4.8",
+       "elements": [
+        {
+         "label": "Eva gebiert Kain («Ich habe einen Mann gewonnen mit der Hilfe JHWHs») und Abel",
+         "ref": "GEN.4.1-GEN.4.2",
+         "role": "Geburt"
+        },
+        {
+         "label": "Zwei Brüder, zwei Gaben",
+         "ref": "GEN.4.2-GEN.4.5",
+         "role": "Gaben",
+         "child": "s2"
+        },
+        {
+         "label": "JHWH mahnt Kain",
+         "ref": "GEN.4.6-GEN.4.7",
+         "role": "Mahnung",
+         "child": "s3"
+        },
+        {
+         "label": "Kain redet mit Abel, erhebt sich auf dem Feld gegen ihn und tötet ihn",
+         "ref": "GEN.4.8",
+         "role": "Tat"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Bruder",
+          "refs": [
+           "GEN.4.2",
+           "GEN.4.8",
+           "GEN.4.9",
+           "GEN.4.10",
+           "GEN.4.11"
+          ],
+          "role": "siebenmal in 4,2–11, immer für Abel als Bruder Kains"
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "GEN.4.8",
+          "note": "Der hebräische Text nennt nicht, was Kain zu Abel sagte; mehrere alte Übersetzungen ergänzen eine Aufforderung hinauszugehen. Siehe Entscheid beim Vers."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "GEN.4.4-GEN.4.5",
+          "note": "Warum JHWH auf Abels Gabe achtet und auf Kains nicht, sagt der Text nicht; Erklärungen (Erstgeborene ↔ blosse Früchte, Haltung der Brüder) sind Deutung. [[HEB.11.4]] nennt Abels Glauben."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Abel ↔ Kain",
+       "range": "GEN.4.2-GEN.4.5",
+       "elements": [
+        {
+         "label": "Abel: Hirt von Schafen und Ziegen ↔ Kain: bebaut den Erdboden",
+         "ref": "GEN.4.2",
+         "role": "Beruf"
+        },
+        {
+         "label": "Abel: von den Erstgeborenen seiner Schafe und Ziegen und ihrem Fett ↔ Kain: von den Früchten des Erdbodens",
+         "ref": "GEN.4.3-GEN.4.4",
+         "role": "Gabe"
+        },
+        {
+         "label": "Abel und seine Gabe: JHWH achtet darauf ↔ Kain und seine Gabe: JHWH achtet nicht darauf → Zorn, der Kopf hängt",
+         "ref": "GEN.4.4-GEN.4.5",
+         "role": "Folge"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "condition",
+       "subtype": "Wenn – wenn nicht",
+       "range": "GEN.4.6-GEN.4.7",
+       "elements": [
+        {
+         "label": "Warum bist du zornig, und warum lässt du deinen Kopf hängen?",
+         "ref": "GEN.4.6",
+         "role": "Frage"
+        },
+        {
+         "label": "Wenn du Gutes tust → kannst du den Kopf heben",
+         "ref": "GEN.4.7",
+         "role": "Zweig 1"
+        },
+        {
+         "label": "Wenn du nicht Gutes tust → lauert die Sünde an der Tür und verlangt nach dir",
+         "ref": "GEN.4.7",
+         "role": "Zweig 2"
+        },
+        {
+         "label": "Du aber sollst über sie herrschen",
+         "ref": "GEN.4.7",
+         "role": "Auftrag"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-KAIN",
+          "refs": [
+           "GEN.4.6-GEN.4.7"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "ref": "GEN.4.7",
+          "kind": "Auftrag",
+          "note": "«Du aber sollst über sie herrschen» ist Aufforderung, nicht Bericht; auch «kannst» oder «wirst» ist möglich, siehe Entscheid beim Vers."
+         }
+        ]
+       },
+       "visual": "switch",
+       "basis": "text"
+      }
+     ]
+    }
    }
   }
  ]

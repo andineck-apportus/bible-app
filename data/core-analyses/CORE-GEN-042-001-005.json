@@ -1,0 +1,146 @@
+{
+ "id": "CORE-GEN-042-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.42.1-GEN.42.5",
+ "target": "TU-GEN-042-001-005",
+ "core_de": "Jakob schickt zehn seiner Söhne nach Ägypten, um Getreide zu kaufen, denn in Kanaan ist Hungersnot; Benjamin schickt er nicht mit, damit ihm kein Unglück zustösst.",
+ "gist_de": "Jakob schickt zehn Söhne nach Ägypten, um Getreide zu kaufen; Benjamin schickt er nicht mit, denn er sagt: «Nicht dass ihm ein Unglück zustösst!»",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Hunger – Auftrag – Reise",
+    "range": "GEN.42.1-GEN.42.5",
+    "elements": [
+     {
+      "label": "Jakob sieht, dass es in Ägypten Getreide gibt, und fragt seine Söhne: «Warum seht ihr einander an?»",
+      "ref": "GEN.42.1",
+      "role": "Anlass"
+     },
+     {
+      "label": "Jakob: «Zieht dorthin hinunter und kauft uns dort Getreide, damit wir leben und nicht sterben!»",
+      "ref": "GEN.42.2",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Wer geht und wer bleibt",
+      "ref": "GEN.42.3-GEN.42.4",
+      "role": "Trennung",
+      "child": "s2"
+     },
+     {
+      "label": "Die Söhne Israels kommen mitten unter anderen, die Getreide kaufen wollen; die Hungersnot ist im Land Kanaan",
+      "ref": "GEN.42.5",
+      "role": "Ankunft"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-JAKOB",
+       "to": "FIG-SOEHNE-JAKOBS",
+       "refs": [
+        "GEN.42.1-GEN.42.2"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "ein Unglück zustossen",
+       "refs": [
+        "GEN.42.4",
+        "GEN.42.38",
+        "GEN.44.29"
+       ],
+       "role": "Jakobs Sorge um Benjamin steht am Anfang und am Schluss des Kapitels"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Zehn ziehen ↔ einer bleibt",
+    "range": "GEN.42.3-GEN.42.4",
+    "elements": [
+     {
+      "label": "Zehn der Brüder Josefs ziehen hinunter, um Korn zu kaufen",
+      "ref": "GEN.42.3",
+      "role": "Gehen"
+     },
+     {
+      "label": "Benjamin, den Bruder Josefs, schickt Jakob nicht mit: «Nicht dass ihm ein Unglück zustösst!»",
+      "ref": "GEN.42.4",
+      "role": "Bleiben"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.42.1-GEN.42.3",
+   "text_de": "Jakob sagt seinen Söhnen, sie sollten in Ägypten Getreide kaufen, damit sie leben und nicht sterben; zehn der Brüder Josefs ziehen hinunter.",
+   "reason_de": "Anlass der Reise (Kriterien 1 und 3).",
+   "keywords": [
+    "damit wir leben und nicht sterben",
+    "zehn der Brüder Josefs"
+   ]
+  },
+  {
+   "reference": "GEN.42.4-GEN.42.5",
+   "text_de": "Benjamin, den Bruder Josefs, schickt Jakob nicht mit; die Söhne Israels kommen mitten unter anderen, denn in Kanaan ist Hungersnot.",
+   "reason_de": "Benjamins Fehlen bestimmt das ganze Kapitel (Kriterien 1 und 2).",
+   "keywords": [
+    "Aber Benjamin, den Bruder Josefs",
+    "Nicht dass ihm ein Unglück zustösst"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Jakobs Frage «Warum seht ihr einander an?» (42,1) – in structure"
+ ],
+ "persons": [
+  "FIG-JAKOB",
+  "FIG-SOEHNE-JAKOBS",
+  "FIG-JOSEF",
+  "FIG-BENJAMIN"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN",
+  "FIG-ORT-KANAAN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.42.1-GEN.42.5",
+   "fingerprint": "42a88e8044d84cbb"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Auftrag, Reise und Benjamins Fehlen mit 42,1–5 verglichen; Jakobs Sorge steht im Wortlaut.",
+  "changes_de": [
+   "Zusammenfassung, de und gsw: «auch» bei den anderen, die Getreide kaufen, steht nicht im Text (42,5)."
+  ]
+ }
+}

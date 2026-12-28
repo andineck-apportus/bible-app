@@ -2,6 +2,20 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.40 — 2026-12-28 — 1. Mose ganz übersetzt
+
+- **1. Mose 28–50 aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 759 Verse in 95 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Damit ist 1. Mose vollständig (1533 Verse) und neu in der App lesbar, als vierunddreissigstes ganzes Buch.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 71 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, 23 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Offenes bleibt offen:** Wer Josef verkauft (37,28), wer am Jabbok mit Jakob ringt oder was «Schilo» in 49,10 heisst, sagt der Text nicht eindeutig; die Entscheide beim Vers nennen die Möglichkeiten.
+- **Menschen, Gruppen und Orte:** 55 neue Einträge für diese Kapitel, zum Beispiel Lea, Dina, Tamar, Juda, Benjamin, Potifars Frau, Mahanaim und Dotan, dazu Ergänzungen bei bestehenden wie Esau, Laban und Beth-El; mit den Kernanalysen verknüpft.
+- **Gleich behandelt in der ganzen Bibel:** Mischt ein Schritt im Aufbau eines Abschnitts «daraus folgt» und «dagegen», meldet das Werkzeug es jetzt schon beim Schreiben. Zwei Stellen in 1. Mose 4 und 6 sind umformuliert.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesem Buch fehlen noch.
+
+## v1.39 — 2026-12-28 — Berichtigt: handelnde Menschen ohne Namen erscheinen jetzt wirklich
+
+- **In v1.38 angekündigt, aber in der App nicht zu sehen:** Die Angabe, wer im Abschnitt ohne Namen handelt, ging beim Aufteilen in Kapitelpakete verloren, und der Test dazu war zu weit gefasst. Jetzt steht zum Beispiel Paulus bei Apostelgeschichte 9,27 unter «Im selben Abschnitt»; der Test prüft genau diese Liste.
+- **Offline-Test** wartet auf den Inhalt statt auf eine feste Zeit; auf GitHub schlug er deshalb zweimal fehl.
+
 ## v1.38 — 2026-12-28 — Handelnde Menschen auch ohne Namen beim Abschnitt
 
 - **Wer im Abschnitt handelt oder spricht, steht jetzt da,** auch wenn der Text nur «er» oder «sie» sagt, zum Beispiel Paulus in Apostelgeschichte 9,26–31 oder Jesus in Markus 8,31–38. Quelle sind die Kernanalysen. Ausgenommen sind Briefe (dort wären es bei jedem Abschnitt Absender und Empfänger); Gott und der Heilige Geist stehen nur, wo der Text sie nennt.

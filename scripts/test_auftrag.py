@@ -102,6 +102,7 @@ with tempfile.TemporaryDirectory() as t:
     import mundart_angleichen
     assert mundart_angleichen.auszeichnung("Bi{2} ich{2} dört{3}, wän{1} [cha]{4} ich{4}? Im Nu{5}, nu{6} moorn{7} [ich bi]{8}.") == \
         "Bin{2} ich{2} deet{3}, wän{1} [chan]{4} ich{4}? Im Nu{5}, nur{6} morn{7} [ich bi]{8}."
+    assert mundart_angleichen.auszeichnung("vorus{22,23}[gschickt]{19}, damit{17} er{3} vorus{4} gaat{5}") == "vorus{22,23}[gschickt]{19}, damit{17} er{3} voruus{4} gaat{5}"
     assert _lib.parse("er{1}: «~2(x) [Willst du]{3}?»")[0] == "er: «Willst du?»"
     assert _lib.parse("Volk{1}: ~2,3(leitet die Rede ein) «Wer{4}») ~5-6")[::2] == ("Volk: «Wer»)", {2: "leitet die Rede ein", 3: "leitet die Rede ein", 5: None, 6: None})
     del os.environ["BIBLE_KAPITEL"]

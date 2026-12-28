@@ -1,0 +1,299 @@
+{
+ "id": "CORE-GEN-047-013-026",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.47.13-GEN.47.26",
+ "target": "TU-GEN-047-013-026",
+ "core_de": "In der Hungersnot geben die Ägypter für Brot ihr Silber, dann ihr Vieh und zuletzt sich selbst und ihren Boden; das Land gehört nun dem Pharao, ausser dem Boden der Priester, und Josef macht es zur Ordnung, dass ein Fünftel dem Pharao gehört.",
+ "gist_de": "In der Hungersnot geben die Ägypter für Brot ihr Silber, ihr Vieh und zuletzt sich selbst und ihren Boden; das Land gehört nun dem Pharao, und ein Fünftel der Ernten sollen sie ihm geben.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Hungersnot – drei Stufen – neue Ordnung",
+    "range": "GEN.47.13-GEN.47.26",
+    "elements": [
+     {
+      "label": "Es gibt kein Brot; Ägypten und Kanaan verschmachten wegen der Hungersnot",
+      "ref": "GEN.47.13",
+      "role": "Lage"
+     },
+     {
+      "label": "Was die Ägypter für Brot geben",
+      "ref": "GEN.47.14-GEN.47.20",
+      "role": "Stufen",
+      "child": "s2"
+     },
+     {
+      "label": "Josef lässt das Volk in die Städte ziehen, von einem Ende des Gebiets bis zum anderen",
+      "ref": "GEN.47.21",
+      "role": "Umzug"
+     },
+     {
+      "label": "Den Boden der Priester kauft er nicht, denn sie haben vom Pharao einen festen Anteil und leben davon",
+      "ref": "GEN.47.22",
+      "role": "Ausnahme"
+     },
+     {
+      "label": "Josef gibt dem Volk Saatgut und bestimmt die Abgabe",
+      "ref": "GEN.47.23-GEN.47.26",
+      "role": "Neue Ordnung",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Boden",
+       "refs": [
+        "GEN.47.18",
+        "GEN.47.19",
+        "GEN.47.20",
+        "GEN.47.22",
+        "GEN.47.23",
+        "GEN.47.26"
+       ],
+       "role": "zwölfmal ab 47,18: im Angebot der Ägypter, beim Kauf, bei den Priestern und in der Ordnung am Schluss"
+      },
+      {
+       "word": "sterben ↔ leben",
+       "refs": [
+        "GEN.47.15",
+        "GEN.47.19",
+        "GEN.47.25"
+       ],
+       "role": "in den beiden Bitten um Brot und in der Antwort des Volks"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "GEN.47.22",
+       "note": "Die Priester sind ausgenommen; 47,26 wiederholt es."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "GEN.47.21",
+       "note": "Septuaginta und samaritanischer Text haben eine andere Aussage über das Volk; siehe Entscheid beim Vers."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GEN.47.13-GEN.47.26",
+       "note": "Der Erzähler bewertet nicht, was Josef hier tut; er gibt die Worte der Ägypter wieder."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.41.48"
+       ],
+       "note": "In den guten Jahren liess Josef Nahrung in die Städte bringen."
+      },
+      {
+       "refs": [
+        "GEN.41.55"
+       ],
+       "note": "In der Hungersnot schrien die Ägypter zum Pharao um Brot, und er schickte sie zu Josef."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "climax",
+    "subtype": "Silber → Vieh → Leib und Boden",
+    "range": "GEN.47.14-GEN.47.20",
+    "elements": [
+     {
+      "label": "Silber: Josef sammelt das ganze Silber für das Getreide ein und bringt es ins Haus des Pharaos",
+      "ref": "GEN.47.14",
+      "role": "Erste Stufe"
+     },
+     {
+      "label": "Vieh: Das Silber ist zu Ende → Brot für Pferde, Schafe und Ziegen, Rinder und Esel",
+      "ref": "GEN.47.15-GEN.47.17",
+      "role": "Zweite Stufe"
+     },
+     {
+      "label": "Leib und Boden: Im zweiten Jahr ist nichts mehr übrig → «Kauf uns und unseren Boden für Brot!»",
+      "ref": "GEN.47.18-GEN.47.19",
+      "role": "Dritte Stufe"
+     },
+     {
+      "label": "Josef kauft den ganzen Boden Ägyptens für den Pharao; das Land gehört nun dem Pharao",
+      "ref": "GEN.47.20",
+      "role": "Ergebnis"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-AEGYPTER",
+       "to": "FIG-JOSEF",
+       "refs": [
+        "GEN.47.15",
+        "GEN.47.18-GEN.47.19"
+       ]
+      },
+      {
+       "who": "FIG-JOSEF",
+       "to": "FIG-AEGYPTER",
+       "refs": [
+        "GEN.47.16"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Angebot",
+       "ref": "GEN.47.19",
+       "note": "Die Ägypter bieten an, Sklaven des Pharaos zu sein; ebenso in 47,25."
+      }
+     ]
+    },
+    "visual": "stairs",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "argument",
+    "subtype": "Kauf – Saatgut – Fünftel – Antwort – Ordnung",
+    "range": "GEN.47.23-GEN.47.26",
+    "elements": [
+     {
+      "label": "Josef: Ich habe heute euch und euren Boden für den Pharao gekauft",
+      "ref": "GEN.47.23",
+      "role": "Kauf"
+     },
+     {
+      "label": "Josef: Hier habt ihr Saatgut; besät den Boden",
+      "ref": "GEN.47.23",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Josef: Ein Fünftel der Ernten dem Pharao ↔ vier Teile euch, als Saatgut und Nahrung für euch, eure Häuser und eure kleinen Kinder",
+      "ref": "GEN.47.24",
+      "role": "Abgabe"
+     },
+     {
+      "label": "Das Volk: «Du hast uns am Leben erhalten»; lass uns Gunst finden, und wir wollen Sklaven des Pharaos sein",
+      "ref": "GEN.47.25",
+      "role": "Antwort"
+     },
+     {
+      "label": "Josef macht es zur Ordnung, und so ist es bis heute: Ein Fünftel gehört dem Pharao; der Boden der Priester allein nicht",
+      "ref": "GEN.47.26",
+      "role": "Ordnung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-JOSEF",
+       "to": "FIG-AEGYPTER",
+       "refs": [
+        "GEN.47.23-GEN.47.24"
+       ]
+      },
+      {
+       "who": "FIG-AEGYPTER",
+       "to": "FIG-JOSEF",
+       "refs": [
+        "GEN.47.25"
+       ]
+      }
+     ],
+     "numbers": [
+      {
+       "ref": "GEN.47.24",
+       "note": "Ein Fünftel für den Pharao, vier Teile für das Volk; ein Fünftel hat Josef schon für die guten Jahre geraten ([[GEN.41.34]])."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "GEN.47.26",
+       "note": "«Bis heute» meint die Zeit des Erzählers."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.47.13-GEN.47.17",
+   "text_de": "Die Hungersnot ist sehr schwer; als das Silber zu Ende ist, geben die Ägypter Josef für Brot ihr Vieh.",
+   "reason_de": "Lage und erste Stufen (Kriterien 1 und 3).",
+   "keywords": [
+    "Gib uns Brot",
+    "Gebt euer Vieh her"
+   ]
+  },
+  {
+   "reference": "GEN.47.18-GEN.47.22",
+   "text_de": "Im zweiten Jahr geben die Ägypter für Brot sich selbst und ihren Boden; Josef kauft den ganzen Boden für den Pharao, den der Priester kauft er nicht.",
+   "reason_de": "Letzte Stufe (Kriterien 1 und 2).",
+   "keywords": [
+    "Kauf uns und unseren Boden für Brot",
+    "das Land gehörte nun dem Pharao",
+    "den Boden der Priester kaufte er nicht"
+   ]
+  },
+  {
+   "reference": "GEN.47.23-GEN.47.26",
+   "text_de": "Josef gibt dem Volk Saatgut; ein Fünftel der Ernten sollen sie dem Pharao geben, vier Teile gehören ihnen. Sie sagen: «Du hast uns am Leben erhalten.»",
+   "reason_de": "Ausgang; der Text sagt, die Ordnung gelte bis heute (Kriterien 1 und 3).",
+   "keywords": [
+    "gebt ihr dem Pharao ein Fünftel",
+    "Du hast uns am Leben erhalten",
+    "so ist es bis heute"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Tiere im Einzelnen (47,17) – in structure",
+  "Dass die Priester von einem festen Anteil leben (47,22) – in structure und in der Zusammenfassung"
+ ],
+ "persons": [
+  "FIG-JOSEF",
+  "FIG-PHARAO-JOSEF",
+  "FIG-AEGYPTER"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN",
+  "FIG-ORT-KANAAN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.47.13-GEN.47.26",
+   "fingerprint": "c71c576ad706dac2"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Die drei Stufen, die Ausnahme der Priester und das Fünftel mit 47,13–26 verglichen; «Boden» am hebräischen Text zwölfmal nachgezählt. Der Text wertet Josefs Handeln nicht, die Zusammenfassung auch nicht.",
+  "changes_de": [
+   "Kernaussage, de und gsw: Die Ägypter geben auch sich selbst (47,19.23); das fehlte."
+  ]
+ }
+}

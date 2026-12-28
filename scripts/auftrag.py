@@ -120,6 +120,12 @@ def lesbar(kapitel):
     return ", ".join(f"{B.buch(b)['name']} {cs[0]}" + (f"–{cs[-1]}" if len(cs) > 1 else "") for b, cs in je_buch(kapitel).items())
 
 
+def _ganz(b):
+    """Sind alle Kapitel des Buchs in beiden Sprachen übersetzt?"""
+    da = _aus_namen((D / "translations").glob(f"TRANS-{b}-*-WORKING.json"))
+    return all((b, c) in da for c in range(1, KAPITEL[b] + 1))
+
+
 def _aus_namen(namen):
     je = collections.defaultdict(set)
     for n in namen:
@@ -348,7 +354,7 @@ def zeige(kennung):
 ''' if ganz else '''   - Das Buch ist nach diesem Auftrag noch nicht ganz übersetzt: keine Buchebene; die App zeigt es erst, wenn alle Kapitel da sind.
 '''}   - Neue Warnungen des Validators beheben, vor allem Zitate aus diesen Kapiteln in anderen Inhalten: wörtlich angleichen, in beiden Sprachen. Ändert sich dabei eine schon veröffentlichte Übersetzung, nur über ihr Autorenwerkzeug mit `BIBLE_PROCESS`, `BIBLE_SOURCES` und `BIBLE_REVISION_REASON` (docs/VERSIONIERUNG.md).
    - `python3 scripts/auftrag.py fertig {name(kapitel)} --bereinigen`
-   - Menschen, Gruppen, Wesen und Orte: Erst `origin/main` zusammenführen und in data/figures/ nachsehen, was es schon gibt (andere Sitzungen können dieselbe Person angelegt haben). Fehlende nach den Aufnahmeregeln in docs/DATENMODELL.md (Abschnitt `figure`) in scripts/authoring/figuren_daten/<BUCH>.txt erfassen, Eingabeformat am Anfang von scripts/authoring/figuren.py; Menschen mit Familie in app/lesefluss/welt/personen.txt, Frauen mit Thema in frauen.txt. Bestehende Einträge nur ergänzen, wo das Buch ihnen Neues gibt. Danach in den Kernanalysen Platzhalter durch die Einträge ersetzen (`persons`, `places`), `python3 scripts/authoring/figuren.py` und kernanalyse.py <BUCH>. Eine weitere Instanz liest die Einträge gegen, zuerst inhaltlich, dann sprachlich.
+   - Menschen, Gruppen, Wesen und Orte: Erst `origin/main` zusammenführen und in data/figures/ nachsehen, was es schon gibt (andere Sitzungen können dieselbe Person angelegt haben). Fehlende nach den Aufnahmeregeln in docs/DATENMODELL.md (Abschnitt `figure`) in scripts/authoring/figuren_daten/<BUCH>.txt erfassen, Eingabeformat am Anfang von scripts/authoring/figuren.py; Menschen mit Familie in app/lesefluss/welt/personen.txt, jede Frau mit mindestens einem Thema in app/lesefluss/welt/frauen.txt (sonst bricht der App-Bau ab: schon jetzt `python3 scripts/build_app.py` ausführen, nicht erst am Schluss). Bestehende Einträge nur ergänzen, wo das Buch ihnen Neues gibt. Danach in den Kernanalysen Platzhalter durch die Einträge ersetzen (`persons`, `places`), `python3 scripts/authoring/figuren.py` und kernanalyse.py <BUCH>. Eine weitere Instanz liest die Einträge gegen, zuerst inhaltlich, dann sprachlich.
    - `origin/main` holen und zusammenführen (fremde Änderungen nie verwerfen), dann CHANGELOG.md, docs/STATUS-UND-ROADMAP.md und in docs/UEBERSETZEN.md die Tabelle «Erfahrungswerte» nachführen: Dauer, Pakete, was die Prüfungen gefunden haben; im Changelog die nächste freie Versionsnummer (erst jetzt, sonst gibt es Konflikte mit den anderen Sitzungen). Grenzen anpassen, wenn sie nicht passen.
    - `python3 scripts/fassungen.py veroeffentlichen` (datiert die Fassungen auf heute), dann alle Prüfungen: `python3 scripts/auftrag.py pruefungen` (im Hintergrund starten; prüft gerade eine andere Sitzung, wartet der Befehl).
    - `git push origin HEAD:main`. Lehnt GitHub ab, weil eine andere Sitzung schneller war: `main` erneut zusammenführen, validate.py, test_fassungen.py und build_app.py wiederholen, `python3 scripts/fassungen.py pruefe --gegen origin/main --datiert`, wieder pushen.
@@ -392,7 +398,8 @@ def schreibe(kennung):
         if zus:
             lauf(*text, **eigene)   # legt die Kapitel-Zusammenfassungen neuer Bücher an
             lauf("scripts/authoring/zusammenfassungen.py", *zus, **eigene)
-        if (A / f"kernanalysen_daten/{b}.json").exists() and len(cs) > 1:   # Buchebene, von der leitenden Sitzung am Schluss
+        # Buchebene, von der leitenden Sitzung am Schluss: erst, wenn alle Kapitel des Buchs übersetzt sind
+        if (A / f"kernanalysen_daten/{b}.json").exists() and len(cs) > 1 and _ganz(b):
             lauf("scripts/authoring/kernanalyse.py", b, BIBLE_CORE_CONFIRM="neu")
             if (A / f"zusammenfassungen_daten/{b}.json").exists():
                 lauf("scripts/authoring/zusammenfassungen.py", b)
@@ -433,9 +440,8 @@ def fertig(kennung, bereinigen):
         for cid in [f"CORE-{b}-{c:03d}"] + [x.replace("TU-", "CORE-", 1) for x in einheiten if x != ganz or len(einheiten) == 1]:
             if kern_ok(cid) and cid != f"CORE-{b}-{c:03d}" and cid not in k.get("children", []):
                 fehlt.append(f"{cid}: fehlt unter children des Kapitels")
-    B_da = _aus_namen((D / "translations").glob("TRANS-*-WORKING.json"))
     for b in je_buch(kapitel):
-        if all((b, c) in B_da for c in range(1, KAPITEL[b] + 1)):
+        if _ganz(b):
             kern_ok(f"CORE-{b}")
             if not (da(D / f"summaries/SUM-BOOK-{b}.json") or {}).get("core_basis"):
                 fehlt.append(f"SUM-BOOK-{b}: Zusammenfassung aus der Kernanalyse des Buchs fehlt")
@@ -444,13 +450,19 @@ def fertig(kennung, bereinigen):
         raise SystemExit(1)
     n = 0
     if bereinigen:   # Zwischenstände von Datensätzen, die es auf main noch nie gab, sind keine früheren Fassungen
-        alt = set(git("ls-tree", "-r", "--name-only", "origin/main", "data/text-units/", "data/summaries/", "data/core-analyses/", "data/localizations/").splitlines())
-        for b, c in kapitel:
-            for p in [*D.glob(f"text-units/TU-{b}-{c:03d}-*.json"), *D.glob(f"summaries/SUM-CH-{b}-{c:03d}.json"), *D.glob(f"core-analyses/CORE-{b}-{c:03d}*.json"),
-                      *D.glob(f"localizations/gsw-u-sd-chzh/*{b}-{c:03d}*.json")]:
+        alt = set(git("ls-tree", "-r", "--name-only", "origin/main", "data/text-units/", "data/summaries/", "data/core-analyses/", "data/figures/", "data/localizations/").splitlines())
+        # je Kapitel, dann die Buchebene und die neuen Einträge zu Menschen, Gruppen, Wesen und Orten
+        muster = [m for b, c in kapitel for m in (f"text-units/TU-{b}-{c:03d}-*", f"summaries/SUM-CH-{b}-{c:03d}", f"core-analyses/CORE-{b}-{c:03d}*", f"localizations/gsw-u-sd-chzh/*{b}-{c:03d}*")]
+        muster += [m for b in je_buch(kapitel) for m in (f"core-analyses/CORE-{b}", f"summaries/SUM-BOOK-{b}", f"localizations/gsw-u-sd-chzh/*CORE-{b}", f"localizations/gsw-u-sd-chzh/*SUM-BOOK-{b}")]
+        muster += ["figures/FIG-*", "localizations/gsw-u-sd-chzh/FIG-*"]
+        for m in muster:
+            for p in D.glob(m + ".json"):
                 rec = lies(p)
                 if rec.get("revision_log") and str(p.relative_to(ROOT)) not in alt:
                     del rec["revision_log"]
+                    for k in ("authorship_de", "summary_authorship_de"):   # der Vermerk dazu gehört zur entfernten Fassung
+                        if k in rec:
+                            rec[k] = re.sub(r" Zuletzt überarbeitet am \d{4}-\d\d-\d\d: .*$", "", rec[k], flags=re.S)
                     p.write_text(json.dumps(rec, ensure_ascii=False, indent=1 if rec["type"] == "core_analysis" else 2) + "\n", encoding="utf-8")
                     n += 1
     print(f"PASS: {name(kapitel)} – {len(kapitel)} Kapitel vollständig und gegengelesen" + (f"; {n} unveröffentlichte Zwischenstände entfernt" if bereinigen else ""))

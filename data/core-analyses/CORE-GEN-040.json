@@ -1,0 +1,226 @@
+{
+ "id": "CORE-GEN-040",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "GEN.40.1-GEN.40.23",
+ "target": "SUM-CH-GEN-040",
+ "children": [
+  "CORE-GEN-040-001-008",
+  "CORE-GEN-040-009-015",
+  "CORE-GEN-040-016-019",
+  "CORE-GEN-040-020-023"
+ ],
+ "core_de": "Josef deutet im Gefängnis die Träume des Obermundschenks und des Oberbäckers, und es kommt, wie er gesagt hat: Der eine wird wieder in sein Amt eingesetzt, der andere gehängt; aber der Obermundschenk vergisst Josef.",
+ "gist_de": "Josef deutet im Gefängnis zwei Träume, und es kommt, wie er gesagt hat: Der Obermundschenk wird wieder eingesetzt, der Oberbäcker gehängt; aber der Obermundschenk vergisst Josef.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Zwei Träume – zwei Deutungen – ein Tag",
+    "range": "GEN.40.1-GEN.40.23",
+    "elements": [
+     {
+      "label": "Zwei Hofbeamte des Pharaos haben im Gefängnis je einen Traum; Josef lässt sie sich erzählen",
+      "ref": "GEN.40.1-GEN.40.8",
+      "role": "Abschnitt: Träume"
+     },
+     {
+      "label": "Josef deutet den Traum des Obermundschenks und bittet ihn, ihn beim Pharao zu erwähnen",
+      "ref": "GEN.40.9-GEN.40.15",
+      "role": "Abschnitt: Obermundschenk"
+     },
+     {
+      "label": "Josef deutet den Traum des Oberbäckers",
+      "ref": "GEN.40.16-GEN.40.19",
+      "role": "Abschnitt: Oberbäcker"
+     },
+     {
+      "label": "Es kommt, wie Josef gedeutet hat, aber der Obermundschenk vergisst ihn",
+      "ref": "GEN.40.20-GEN.40.23",
+      "role": "Abschnitt: Dritter Tag"
+     },
+     {
+      "label": "Querstruktur: die beiden Hofbeamten",
+      "ref": "GEN.40.9-GEN.40.22",
+      "role": "Vergleich",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "deuten, Deutung",
+       "refs": [
+        "GEN.40.5",
+        "GEN.40.8",
+        "GEN.40.12",
+        "GEN.40.16",
+        "GEN.40.18",
+        "GEN.40.22"
+       ],
+       "role": "siebenmal, zweimal davon in 40,8: Niemand deutet, Josef deutet, und es kommt, wie er gedeutet hat"
+      },
+      {
+       "word": "das Haupt erheben",
+       "refs": [
+        "GEN.40.13",
+        "GEN.40.19",
+        "GEN.40.20"
+       ],
+       "role": "dreimal, mit zwei Bedeutungen: beim Obermundschenk annehmen, beim Oberbäcker töten; 40,20 sagt es von beiden zugleich"
+      },
+      {
+       "word": "in Erinnerung behalten, erwähnen",
+       "refs": [
+        "GEN.40.14",
+        "GEN.40.23",
+        "GEN.41.9"
+       ],
+       "role": "Josefs Bitte, zweimal in 40,14; der Obermundschenk behält ihn nicht in Erinnerung; erst in 41,9 bringt er etwas in Erinnerung. Im Hebräischen dasselbe Verb"
+      }
+     ],
+     "numbers": [
+      {
+       "ref": "GEN.40.10-GEN.40.20",
+       "note": "Drei Ranken und drei Körbe bedeuten drei Tage; am dritten Tag trifft beides ein."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Obermundschenk ↔ Oberbäcker",
+    "range": "GEN.40.9-GEN.40.22",
+    "elements": [
+     {
+      "label": "Weinstock mit drei Ranken ↔ drei Körbe Weissbrot auf dem Kopf",
+      "ref": "GEN.40.9-GEN.40.10",
+      "role": "Traumbild",
+      "links": [
+       "GEN.40.16"
+      ]
+     },
+     {
+      "label": "Er gibt den Becher dem Pharao in die Hand ↔ die Vögel fressen, was für den Pharao ist",
+      "ref": "GEN.40.11",
+      "role": "Handlung",
+      "links": [
+       "GEN.40.17"
+      ]
+     },
+     {
+      "label": "In drei Tagen wird der Pharao sein Haupt erheben und ihn einsetzen ↔ in drei Tagen wird der Pharao sein Haupt erheben, von ihm weg, und ihn hängen",
+      "ref": "GEN.40.13",
+      "role": "Deutung",
+      "links": [
+       "GEN.40.19"
+      ]
+     },
+     {
+      "label": "Wieder eingesetzt ↔ gehängt",
+      "ref": "GEN.40.21",
+      "role": "Eintreffen",
+      "links": [
+       "GEN.40.22"
+      ]
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.40.1-GEN.40.8",
+   "text_de": "Der Obermundschenk und der Oberbäcker haben im Gefängnis je einen Traum; Josef sagt, das Deuten sei die Sache Gottes.",
+   "reason_de": "Ausgangslage und Grundsatz (Kriterien 1 und 3).",
+   "keywords": [
+    "Ist das Deuten nicht die Sache Gottes"
+   ]
+  },
+  {
+   "reference": "GEN.40.9-GEN.40.15",
+   "text_de": "Josef deutet den Traum des Obermundschenks: In drei Tagen wird der Pharao ihn wieder einsetzen; Josef bittet ihn, ihn beim Pharao zu erwähnen.",
+   "reason_de": "Erste Deutung und Bitte (Kriterien 1 und 2).",
+   "keywords": [
+    "Die drei Ranken, das sind drei Tage",
+    "Erwähne mich beim Pharao"
+   ]
+  },
+  {
+   "reference": "GEN.40.16-GEN.40.19",
+   "text_de": "Josef deutet den Traum des Oberbäckers: In drei Tagen wird der Pharao ihn an ein Holz hängen.",
+   "reason_de": "Gegenstück (Kriterium 2).",
+   "keywords": [
+    "Die drei Körbe, das sind drei Tage",
+    "an ein Holz hängen"
+   ]
+  },
+  {
+   "reference": "GEN.40.20-GEN.40.23",
+   "text_de": "Am dritten Tag kommt es, wie Josef es gedeutet hat, aber der Obermundschenk vergisst ihn.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "wie Josef es ihnen gedeutet hatte",
+    "sondern vergass ihn"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Traumbilder im Einzelnen (40,9–11.16–17) – im Abschnitt und in structure",
+  "Josefs Begründung seiner Bitte (40,15) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-JOSEF",
+  "FIG-GOTT",
+  "FIG-MUNDSCHENK",
+  "FIG-OBERBAECKER",
+  "FIG-PHARAO-JOSEF"
+ ],
+ "places": [
+  "FIG-ORT-GEFAENGNIS"
+ ],
+ "basis": [
+  {
+   "record": "CORE-GEN-040-001-008",
+   "fingerprint": "1fca160f0e0c5492"
+  },
+  {
+   "record": "CORE-GEN-040-009-015",
+   "fingerprint": "3c03386959030aea"
+  },
+  {
+   "record": "CORE-GEN-040-016-019",
+   "fingerprint": "8db9e8e0c2c3ad6e"
+  },
+  {
+   "record": "CORE-GEN-040-020-023",
+   "fingerprint": "f516fb71f2887df8"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle vier Abschnitte sind enthalten; die Gegenüberstellung der beiden Hofbeamten am Text geprüft.",
+  "changes_de": [
+   "Zusammenfassung, de und gsw: Die Vögel fressen nur aus dem obersten Korb (40,17), nicht aus allen dreien."
+  ]
+ }
+}

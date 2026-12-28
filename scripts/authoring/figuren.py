@@ -14,7 +14,7 @@ unberührt. Je Eintrag drei Zeilen:
 Völker), place, object. Merkmale «schlüssel=wert», mit «;» getrennt:
 
     p=   Kennung in app/lesefluss/welt/personen.txt (dort stehen Familie, Zeit und Ort); fehlt sie, gelten g, e, r, o, v, m, pa
-    g=   m oder w; bei Gruppen und Wesen leer          e=  Epoche (app/lesefluss/welt/epochen.json), leer: an keine Zeit gebunden
+    g=   m oder w; Gruppen nur aus Frauen w, sonst leer          e=  Epoche (app/lesefluss/welt/epochen.json), leer: an keine Zeit gebunden
     r=   erste Stelle        o=  Ort nach OpenBible.info        v= Vater   m= Mutter   pa= Partner (Kennungen aus personen.txt)
     k=   wo er vorkommt: Kennungen nach STEPBible (H2332, G1216@ACT.19.24) oder Verse (GEN.3.1-GEN.3.5), siehe scripts/eigennamen.py
     ort= Orte nach OpenBible.info (app/lesefluss/welt/ortsdaten.json), bei Gleichnamigen mit #n; daraus kommen Lage und Stellen
@@ -158,6 +158,8 @@ def main(argv):
         elif "p" in m and m["p"] in personen:
             welt = {"person": m["p"]}
         else:
+            if e["kind"] != "person" and m.get("g") == "m":
+                fehler.append(f"{wo}: g=m gilt nur für einzelne Menschen; Gruppen haben kein g, Gruppen nur aus Frauen g=w")
             if m.get("e") and m["e"] not in epochen or m.get("g", "") not in ("", "m", "w") or "r" not in m or m.get("o") and m["o"] not in nach:
                 fehler.append(f"{wo}: Merkmale {m}")
             welt = {"person": m.get("p") or e["id"].lower(), "gender": m.get("g", ""), "epoch": m.get("e", ""), "reference": m.get("r", "")}
