@@ -21,7 +21,7 @@ Völker), place, object. Merkmale «schlüssel=wert», mit «;» getrennt:
     b=   weitere Verse, in denen der Ort Schauplatz ist             x=  nicht zu verwechseln mit (Kennungen anderer Einträge)
 
 Wer einen Eintrag bekommt, steht in docs/DATENMODELL.md (Abschnitt figure). Geprüft werden Marken, Mundart (scripts/mundart.py und
-lukas_einheitlich.pruefe_mundart), Kennungen und dass jeder Eintrag im übersetzten Text vorkommt.
+lukas_einheitlich.pruefe_mundart), Zitate wörtlich (scripts/zitate.py), Kennungen und dass jeder Eintrag im übersetzten Text vorkommt.
 """
 import collections
 import json
@@ -36,6 +36,7 @@ import _lib  # noqa: E402
 import eigennamen  # noqa: E402
 import lukas_einheitlich  # noqa: E402
 import refs  # noqa: E402
+import zitate  # noqa: E402
 
 D, SRC = ROOT / "data", ROOT / "scripts/authoring/figuren_daten"
 DATUM = "2026-12-28"
@@ -107,6 +108,7 @@ def main(argv):
             if ref in text:
                 for i in ids:
                     vorkommen[i].append(ref)
+    schichten = zitate.Layers({p.name: json.loads(p.read_text(encoding="utf-8")) for p in (D / "translations").glob("TRANS-*-WORKING.json")})
     benutzt = {k.split("@")[0] for b in TAG for L in eigennamen.woerter(b).values() for k in L}
     neu = 0
     for e in E:
@@ -130,6 +132,8 @@ def main(argv):
             lukas_einheitlich.pruefe_mundart([e["z"], e["gsw"]], wo)
         except SystemExit as x:
             fehler.append(str(x).removesuffix(" (scripts/mundart.py, scripts/authoring/lukas_einheitlich.py)"))
+        for t, sprache in (("d", "de"), ("z", "gsw")):   # Zitate stehen so in der Übersetzung (innere Anführung für Ausdrücke wie ‹Israel›)
+            fehler += [f"{wo}: Zitat «{q}» ({sprache}) {art}" for _, q, art in zitate.check({t: e[t]}, sprache, schichten)]
         for x in liste(m, "x"):
             if x not in eigen | fremd:
                 fehler.append(f"{wo}: x={x} gibt es nicht")
