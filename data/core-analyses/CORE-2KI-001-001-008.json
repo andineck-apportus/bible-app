@@ -1,0 +1,190 @@
+{
+ "id": "CORE-2KI-001-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2KI.1.1-2KI.1.8",
+ "target": "TU-2KI-001-001-008",
+ "core_de": "Ahasja will nach einem Sturz Baal-Sebub befragen lassen; JHWH lässt ihm durch Elija und die zurückgekehrten Boten sagen, dass er darum sterben wird.",
+ "gist_de": "Ahasja will Baal-Sebub befragen lassen; darum lässt JHWH ihm durch Elija sagen, dass er sterben wird.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Abfall Moabs – Sturz und Boten – Wort JHWHs – Rückkehr – Elija erkannt",
+    "range": "2KI.1.1-2KI.1.8",
+    "elements": [
+     {
+      "label": "Nach dem Tod Ahabs fällt Moab von Israel ab",
+      "ref": "2KI.1.1",
+      "role": "Vorspann"
+     },
+     {
+      "label": "Ahasja stürzt, wird krank und schickt Boten zu Baal-Sebub: Überlebe ich?",
+      "ref": "2KI.1.2",
+      "role": "Anlass"
+     },
+     {
+      "label": "Der Engel JHWHs schickt Elija mit einem Wort den Boten entgegen",
+      "ref": "2KI.1.3-2KI.1.4",
+      "role": "Wort JHWHs",
+      "child": "s2"
+     },
+     {
+      "label": "Die Boten kommen zu Ahasja zurück und richten das Wort aus",
+      "ref": "2KI.1.5-2KI.1.6",
+      "role": "Rückkehr"
+     },
+     {
+      "label": "Viel Haar und ein lederner Gurt: Ahasja erkennt Elija",
+      "ref": "2KI.1.7-2KI.1.8",
+      "role": "Erkennen"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Ahasja",
+       "to": "Boten",
+       "refs": [
+        "2KI.1.2",
+        "2KI.1.5",
+        "2KI.1.7"
+       ]
+      },
+      {
+       "who": "FIG-ENGEL-JHWH",
+       "to": "FIG-ELIJA",
+       "ref": "2KI.1.3-2KI.1.4"
+      },
+      {
+       "who": "Boten",
+       "to": "Ahasja",
+       "refs": [
+        "2KI.1.6",
+        "2KI.1.8"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "hinaufsteigen, herabkommen",
+       "refs": [
+        "2KI.1.3",
+        "2KI.1.4",
+        "2KI.1.6",
+        "2KI.1.7"
+       ],
+       "role": "Elija geht den Boten entgegen hinauf; der König kommt vom Bett nicht mehr herab"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "2KI.1.1",
+       "kind": "Vorausgriff",
+       "note": "Der Abfall Moabs wird erst in [[2KI.3.4-2KI.3.5]] erzählt."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "2KI.1.8",
+       "note": "«Ein Mann mit viel Haar» kann das eigene Haar oder ein Kleid aus Haar meinen."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Frage → darum",
+    "range": "2KI.1.3-2KI.1.4",
+    "elements": [
+     {
+      "label": "Gibt es denn in Israel keinen Gott, dass ihr Baal-Sebub befragt?",
+      "ref": "2KI.1.3",
+      "role": "Vorwurf als Frage"
+     },
+     {
+      "label": "Darum: Du wirst von dem Bett nicht mehr herabkommen, sondern ganz gewiss sterben",
+      "ref": "2KI.1.4",
+      "role": "Ankündigung",
+      "links": [
+       "2KI.1.17"
+      ]
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "2KI.1.4",
+       "kind": "Ankündigung",
+       "note": "Der Tod wird angekündigt; er tritt in 1,17 ein."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2KI.1.2",
+   "text_de": "Ahasja fällt durch das Gitter seines Obergemachs, wird krank und schickt Boten zu Baal-Sebub, dem Gott von Ekron.",
+   "reason_de": "Auslöser des ganzen Kapitels (Kriterium 3).",
+   "keywords": [
+    "fiel durch das Gitter",
+    "befragt Baal-Sebub, den Gott von Ekron"
+   ]
+  },
+  {
+   "reference": "2KI.1.3-2KI.1.4",
+   "text_de": "Der Engel JHWHs schickt Elija den Boten entgegen: Der König wird von seinem Bett nicht mehr herabkommen, sondern sterben.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "Gibt es denn in Israel keinen Gott",
+    "ganz gewiss sterben"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "2KI.1.5-2KI.1.8",
+   "text_de": "Die Boten richten das Wort aus, und Ahasja erkennt an ihrer Beschreibung Elija.",
+   "reason_de": "Ausgang; führt zu den Hauptleuten im nächsten Abschnitt (Kriterium 3).",
+   "keywords": [
+    "ein Mann mit viel Haar",
+    "Das ist Elija, der Tischbiter"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der Wortlaut der Botschaft beim Ausrichten (1,6) – wiederholt 1,3–4"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-ENGEL-JHWH",
+  "FIG-ELIJA"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2KI.1.1-2KI.1.8",
+   "fingerprint": "18adf2bdb463f476"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

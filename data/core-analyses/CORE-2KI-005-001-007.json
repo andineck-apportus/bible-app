@@ -1,0 +1,183 @@
+{
+ "id": "CORE-2KI-005-001-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2KI.5.1-2KI.5.7",
+ "target": "TU-2KI-005-001-007",
+ "core_de": "Naaman, der Heerführer des Königs von Aram, ist aussätzig; ein gefangenes Mädchen aus Israel sagt, der Prophet in Samaria würde ihn befreien, und Naaman kommt mit einem Brief zum König von Israel, der darin einen Anlass gegen sich sieht.",
+ "gist_de": "Naaman ist aussätzig; ein Mädchen aus Israel weiss von einem Propheten, der ihn befreien würde, aber der Brief geht an den König von Israel.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Naaman – Mädchen – Aufbruch – Brief – König von Israel",
+    "range": "2KI.5.1-2KI.5.7",
+    "elements": [
+     {
+      "label": "Naaman, der Heerführer Arams",
+      "ref": "2KI.5.1",
+      "role": "Lage",
+      "child": "s2"
+     },
+     {
+      "label": "Ein gefangenes Mädchen aus Israel: Der Prophet in Samaria würde ihn befreien",
+      "ref": "2KI.5.2-2KI.5.3",
+      "role": "Hinweis"
+     },
+     {
+      "label": "Naaman berichtet es dem König von Aram und bricht mit Silber, Gold und Kleidern auf",
+      "ref": "2KI.5.4-2KI.5.5",
+      "role": "Aufbruch"
+     },
+     {
+      "label": "Der Brief: Ich habe Naaman zu dir geschickt, damit du ihn befreist",
+      "ref": "2KI.5.6",
+      "role": "Brief"
+     },
+     {
+      "label": "Der König von Israel zerreisst seine Kleider: Bin ich Gott?",
+      "ref": "2KI.5.7",
+      "role": "Entsetzen",
+      "links": [
+       "2KI.5.8"
+      ]
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "das Mädchen",
+       "to": "die Frau Naamans",
+       "ref": "2KI.5.3"
+      },
+      {
+       "who": "FIG-NAAMAN",
+       "to": "König von Aram",
+       "ref": "2KI.5.4"
+      },
+      {
+       "who": "König von Aram",
+       "to": "FIG-NAAMAN",
+       "ref": "2KI.5.5"
+      },
+      {
+       "who": "König von Aram (Brief)",
+       "to": "König von Israel",
+       "ref": "2KI.5.6"
+      },
+      {
+       "who": "König von Israel",
+       "to": "die Anwesenden (nicht genannt)",
+       "ref": "2KI.5.7"
+      }
+     ],
+     "stance": [
+      {
+       "ref": "2KI.5.7",
+       "note": "Dass der König von Aram einen Anlass gegen ihn suche, vermutet der König von Israel; der Brief sagt es nicht."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "vom Aussatz befreien",
+       "refs": [
+        "2KI.5.3",
+        "2KI.5.6",
+        "2KI.5.7"
+       ],
+       "role": "was das Mädchen vom Propheten sagt, verlangt der Brief vom König"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "hoch geachtet ↔ aussätzig",
+    "range": "2KI.5.1",
+    "elements": [
+     {
+      "label": "Bedeutend bei seinem Herrn und hoch geachtet, denn durch ihn hat JHWH Aram den Sieg gegeben; ein tüchtiger Krieger",
+      "ref": "2KI.5.1",
+      "role": "Ansehen"
+     },
+     {
+      "label": "Aber aussätzig",
+      "ref": "2KI.5.1",
+      "role": "aber"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "2KI.5.1",
+       "note": "«Aussatz» meint verschiedene Veränderungen der Haut und ist nicht mit der heutigen Lepra gleichzusetzen."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2KI.5.1",
+   "text_de": "Naaman ist Heerführer von Aram, hoch geachtet, denn durch ihn hat JHWH Aram den Sieg gegeben, aber er ist aussätzig.",
+   "reason_de": "Ausgangslage (Kriterium 3).",
+   "keywords": [
+    "hoch geachtet",
+    "aber aussätzig"
+   ]
+  },
+  {
+   "reference": "2KI.5.2-2KI.5.3",
+   "text_de": "Ein kleines Mädchen, aus Israel gefangen weggeführt, sagt, der Prophet in Samaria würde Naaman vom Aussatz befreien.",
+   "reason_de": "Bringt die Erzählung in Gang (Kriterien 1 und 3).",
+   "keywords": [
+    "ein kleines Mädchen",
+    "bei dem Propheten, der in Samaria ist"
+   ]
+  },
+  {
+   "reference": "2KI.5.5-2KI.5.7",
+   "text_de": "Der König von Aram schreibt dem König von Israel, er solle Naaman befreien; dieser zerreisst seine Kleider und meint, man suche einen Anlass gegen ihn.",
+   "reason_de": "Der Brief geht am Propheten vorbei; führt zu 5,8 (Kriterium 3).",
+   "keywords": [
+    "damit du ihn von seinem Aussatz befreist",
+    "Bin ich Gott",
+    "einen Anlass gegen mich"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Silber, Gold und Kleider im Einzelnen (5,5) – in der Struktur"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-NAAMAN"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2KI.5.1-2KI.5.7",
+   "fingerprint": "fe8aac2ada43d25d"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
