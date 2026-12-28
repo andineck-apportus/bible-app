@@ -63,8 +63,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Die Seiten «damals» und «jetzt» werden nicht vertauscht. Ein Auftrag wird nicht als Tatsache dargestellt.
    Das gilt auch für den Kurzsatz (`gist_de`): Zusage («ihr werdet Zeugen sein»), Auftrag («seid Zeugen») und Bericht
    («sie waren Zeugen») bleiben auseinander ([[ACT.1.8]]).
-   **Die Satzart bleibt** (ergänzt 2026-12-27, aus der Prüfung des Galaterbriefs): Frage, Bedingung, Wunsch, Absicht und
-   Aufruf bleiben auch in Kernaussage, Momenten und Zusammenfassung, was sie sind. Sagt der Text «ihr alle» oder «wir», nennt
+   **Die Satzart bleibt** (ergänzt 2026-12-27, aus der Prüfung des Galaterbriefs): Frage, Bedingung, Wunsch, Absicht,
+   Vermutung («vielleicht», [[PHM.1.15]]) und Aufruf bleiben auch in Kernaussage, Momenten und Zusammenfassung, was sie sind. Sagt der Text «ihr alle» oder «wir», nennt
    die Zusammenfassung die Angesprochenen («die Galater alle»), statt eine Aussage über alle Menschen daraus zu machen.
 3. **Die Darstellung folgt der Struktur.** Die Zusammenfassung darf strukturiert sein (Liste, «→», Gegenüberstellung), wo der
    Text so gebaut ist. Das Bild wählt die Darstellung aus der Tabelle; Szenen bleiben für Abläufe.
