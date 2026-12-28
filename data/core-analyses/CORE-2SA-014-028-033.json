@@ -6,8 +6,8 @@
  "level": "section",
  "reference": "2SA.14.28-2SA.14.33",
  "target": "TU-2SA-014-028-033",
- "core_de": "Absalom wohnt zwei volle Jahre in Jerusalem, ohne das Gesicht des Königs zu sehen; weil Joab nicht zu ihm kommt, lässt er dessen Feld anzünden und verlangt, zum König zu kommen, und der König küsst ihn.",
- "gist_de": "Nach zwei Jahren in Jerusalem lässt Absalom das Feld Joabs anzünden, damit Joab ihn zum König bringt; der König ruft Absalom und küsst ihn.",
+ "core_de": "Absalom wohnt zwei volle Jahre in Jerusalem und sieht das Gesicht König Davids nicht; als Joab nicht zu ihm kommen will, lässt er dessen Feld anzünden und verlangt, das Gesicht des Königs zu sehen, und der König küsst ihn.",
+ "gist_de": "Zwei Jahre lang sieht Absalom in Jerusalem König David nicht; als Joab nicht zu ihm kommen will, lässt er dessen Feld anzünden und verlangt, den König zu sehen, und der König küsst ihn.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -117,7 +117,7 @@
        "refs": [
         "2SA.14.31"
        ],
-       "who": "Joab",
+       "who": "FIG-JOAB",
        "to": "FIG-ABSALOM"
       },
       {
@@ -125,7 +125,7 @@
         "2SA.14.32"
        ],
        "who": "FIG-ABSALOM",
-       "to": "Joab"
+       "to": "FIG-JOAB"
       }
      ]
     },
@@ -161,7 +161,8 @@
  ],
  "persons": [
   "FIG-ABSALOM",
-  "FIG-DAVID"
+  "FIG-DAVID",
+  "FIG-JOAB"
  ],
  "places": [
   "FIG-ORT-JERUSALEM"
@@ -173,9 +174,157 @@
    "fingerprint": "f8eccafef620034d"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Warten, Joabs Weigerung, Brand, Forderung und Kuss stimmen mit 14,28–33 überein; ob der Kuss eine Aussöhnung bedeutet, bleibt offen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage: «weil Joab nicht zu ihm kommt» → «als Joab nicht zu ihm kommen will»; die Begründung steht nicht im Text",
+   "Kernsatz: «damit Joab ihn zum König bringt» gestrichen, stattdessen die Folge der Ereignisse und was Absalom verlangt, in beiden Sprachen",
+   "König David beim ersten Mal mit Namen, in beiden Sprachen; Mundart: «brichtet em s» → «brichtet s em»",
+   "Personen und Orte aus dem Bildlexikon ergänzt: Joab"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Absalom wohnt zwei volle Jahre in Jerusalem, ohne das Gesicht des Königs zu sehen; weil Joab nicht zu ihm kommt, lässt er dessen Feld anzünden und verlangt, zum König zu kommen, und der König küsst ihn.",
+    "gist_de": "Nach zwei Jahren in Jerusalem lässt Absalom das Feld Joabs anzünden, damit Joab ihn zum König bringt; der König ruft Absalom und küsst ihn.",
+    "persons": [
+     "FIG-ABSALOM",
+     "FIG-DAVID"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Warten – Brand – Forderung – Kuss",
+       "range": "2SA.14.28-2SA.14.33",
+       "elements": [
+        {
+         "label": "Absalom wohnt zwei volle Jahre in Jerusalem und sieht das Gesicht des Königs nicht",
+         "ref": "2SA.14.28",
+         "role": "Warten"
+        },
+        {
+         "label": "Absalom schickt zweimal zu Joab, aber Joab will nicht kommen",
+         "ref": "2SA.14.29",
+         "role": "vergeblich"
+        },
+        {
+         "label": "Absaloms Knechte zünden auf seinen Befehl das Stück Feld Joabs mit der Gerste an",
+         "ref": "2SA.14.30",
+         "role": "Brand"
+        },
+        {
+         "label": "Joab kommt und fragt, und Absalom antwortet",
+         "ref": "2SA.14.31-2SA.14.32",
+         "role": "Gespräch",
+         "child": "s2"
+        },
+        {
+         "label": "Joab geht zum König und berichtet es ihm; der König ruft Absalom",
+         "ref": "2SA.14.33",
+         "role": "Vermittlung"
+        },
+        {
+         "label": "Absalom verneigt sich vor dem König, und der König küsst ihn",
+         "ref": "2SA.14.33",
+         "role": "Begegnung"
+        }
+       ],
+       "features": {
+        "chronology": [
+         {
+          "ref": "2SA.14.28",
+          "note": "Zwei volle Jahre nach der Rückkehr aus Geschur."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "2SA.14.24"
+          ],
+          "note": "Dort hat der König gesagt, Absalom solle sein Gesicht nicht sehen."
+         },
+         {
+          "refs": [
+           "2SA.15.5"
+          ],
+          "note": "Dort küsst Absalom die Leute, die zum König kommen."
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "2SA.14.30",
+          "note": "Septuaginta und Vulgata erzählen dazu, dass Joabs Knechte ihm den Brand meldeten."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "dialogue",
+       "subtype": "Joabs Frage – Absaloms Forderung",
+       "range": "2SA.14.31-2SA.14.32",
+       "elements": [
+        {
+         "label": "Joab: Warum haben deine Knechte mein Stück Feld angezündet?",
+         "ref": "2SA.14.31",
+         "role": "Frage"
+        },
+        {
+         "label": "Absalom: Ich habe dich rufen lassen, um dich zum König zu schicken; ich lasse ihn fragen, warum ich von Geschur gekommen bin",
+         "ref": "2SA.14.32",
+         "role": "Antwort"
+        },
+        {
+         "label": "Absalom: Jetzt will ich das Gesicht des Königs sehen",
+         "ref": "2SA.14.32",
+         "role": "Forderung"
+        },
+        {
+         "label": "Absalom: Und wenn Schuld an mir ist, soll er mich töten!",
+         "ref": "2SA.14.32",
+         "role": "Bedingung"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "refs": [
+           "2SA.14.31"
+          ],
+          "who": "Joab",
+          "to": "FIG-ABSALOM"
+         },
+         {
+          "refs": [
+           "2SA.14.32"
+          ],
+          "who": "FIG-ABSALOM",
+          "to": "Joab"
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

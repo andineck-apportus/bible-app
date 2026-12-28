@@ -6,8 +6,8 @@
  "level": "section",
  "reference": "2SA.13.8-2SA.13.14",
  "target": "TU-2SA-013-008-014",
- "core_de": "Tamar geht zu Amnon und bereitet ihm das Essen zu; er packt sie, und obwohl sie Nein sagt und ihn bittet, mit dem König zu reden, tut er ihr Gewalt an und schläft mit ihr.",
- "gist_de": "Tamar bringt Amnon das Essen in die Kammer; sie sagt Nein zu ihm, aber er will nicht auf sie hören und tut ihr Gewalt an.",
+ "core_de": "Tamar geht zu Amnon und bereitet ihm das Essen zu; er packt sie; sie sagt Nein und bittet ihn, mit dem König zu reden, aber er will nicht auf sie hören, tut ihr Gewalt an und schläft mit ihr.",
+ "gist_de": "Tamar bringt Amnon das Essen in die Kammer, und er packt sie; sie sagt Nein, aber er will nicht auf sie hören und tut ihr Gewalt an.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -61,7 +61,7 @@
        "refs": [
         "2SA.13.12-2SA.13.13"
        ],
-       "who": "Tamar",
+       "who": "FIG-TAMAR-DAVIDS-TOCHTER",
        "to": "FIG-AMNON"
       }
      ],
@@ -164,7 +164,8 @@
  ],
  "persons": [
   "FIG-AMNON",
-  "FIG-DAVID"
+  "FIG-DAVID",
+  "FIG-TAMAR-DAVIDS-TOCHTER"
  ],
  "places": [],
  "basis": [
@@ -174,9 +175,157 @@
    "fingerprint": "cd529466ba96bea5"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Essen, Kammer, Forderung, Tamars Widerspruch und Amnons Tat stimmen mit 13,8–14 überein; das Verb für die Gewalt ist das des Lesetexts. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage: «obwohl sie Nein sagt» → «sie sagt Nein …, aber er will nicht auf sie hören» (13,14)",
+   "Kernsatz: dass Amnon Tamar packt, ergänzt; vorher stand ihr Nein ohne Anlass; in beiden Sprachen",
+   "Personen und Orte aus dem Bildlexikon ergänzt: Tamar"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Tamar geht zu Amnon und bereitet ihm das Essen zu; er packt sie, und obwohl sie Nein sagt und ihn bittet, mit dem König zu reden, tut er ihr Gewalt an und schläft mit ihr.",
+    "gist_de": "Tamar bringt Amnon das Essen in die Kammer; sie sagt Nein zu ihm, aber er will nicht auf sie hören und tut ihr Gewalt an.",
+    "persons": [
+     "FIG-AMNON",
+     "FIG-DAVID"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Essen – Kammer – Widerspruch – Gewalt",
+       "range": "2SA.13.8-2SA.13.14",
+       "elements": [
+        {
+         "label": "Tamar geht in Amnons Haus und macht vor seinen Augen Kuchen; er weigert sich zu essen",
+         "ref": "2SA.13.8-2SA.13.9",
+         "role": "Essen"
+        },
+        {
+         "label": "Amnon lässt alle hinausgehen und das Essen in die Kammer bringen",
+         "ref": "2SA.13.9-2SA.13.10",
+         "role": "allein"
+        },
+        {
+         "label": "Amnon packt Tamar: «Komm, schlaf mit mir, meine Schwester!»",
+         "ref": "2SA.13.11",
+         "role": "Forderung"
+        },
+        {
+         "label": "Tamar sagt Nein",
+         "ref": "2SA.13.12-2SA.13.13",
+         "role": "Widerspruch",
+         "child": "s2"
+        },
+        {
+         "label": "Amnon will nicht auf sie hören; er ist stärker als sie, tut ihr Gewalt an und schläft mit ihr",
+         "ref": "2SA.13.14",
+         "role": "Gewalt"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "refs": [
+           "2SA.13.9-2SA.13.11"
+          ],
+          "who": "FIG-AMNON",
+          "to": "die Leute im Haus und Tamar"
+         },
+         {
+          "refs": [
+           "2SA.13.12-2SA.13.13"
+          ],
+          "who": "Tamar",
+          "to": "FIG-AMNON"
+         }
+        ],
+        "leitwort": [
+         {
+          "refs": [
+           "2SA.13.12",
+           "2SA.13.14",
+           "2SA.13.22",
+           "2SA.13.32"
+          ],
+          "word": "Gewalt antun",
+          "role": "in Tamars Bitte, bei der Tat und später zweimal im Rückblick"
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Was Tamar sagt",
+       "range": "2SA.13.12-2SA.13.13",
+       "elements": [
+        {
+         "label": "Nein, mein Bruder! Tu mir keine Gewalt an!",
+         "ref": "2SA.13.12",
+         "role": "Bitte"
+        },
+        {
+         "label": "So etwas tut man nicht in Israel; begeh diese Schandtat nicht!",
+         "ref": "2SA.13.12",
+         "role": "Sitte"
+        },
+        {
+         "label": "Wohin soll ich meine Schande tragen?",
+         "ref": "2SA.13.13",
+         "role": "Folge für Tamar"
+        },
+        {
+         "label": "Du wärst wie einer der Törichten in Israel",
+         "ref": "2SA.13.13",
+         "role": "Folge für Amnon"
+        },
+        {
+         "label": "Rede doch mit dem König! Denn er wird mich dir nicht vorenthalten",
+         "ref": "2SA.13.13",
+         "role": "Ausweg"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "refs": [
+           "GEN.34.7"
+          ],
+          "note": "Auch dort steht über Dina: eine Schandtat in Israel, so etwas tut man nicht."
+         }
+        ],
+        "modality": [
+         {
+          "ref": "2SA.13.12-2SA.13.13",
+          "kind": "Bitte",
+          "note": "Bitten, Fragen und Begründungen; nichts davon hält Amnon auf."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
