@@ -94,10 +94,11 @@ _ZIEL_R4 = {"zügnis": "züügnis", "zügnisse": "züügnisse", "ellei": "elei",
 _ERGAENZT["2 (2026-12-28)"] = "böim abzele uusrächne zuekumft"   # aus der Prüfung von 3. Mose
 # Abgleich über alle Bücher nach der ersten Übersetzungsrunde: Formen, die das Regelwerk schon entscheidet
 _ERGAENZT["2 (2026-12-28, Abgleich)"] = ("brueder berg berge greber prophetegreber gescht reie reiefolg chünig ehner forcht schwer "
-                                         "mazedonie stah will")
+                                         "mazedonie stah will müesse naagjagt naajage")
 _ZIEL_ABGLEICH = {"brueder": "brüeder", "berg": "bärg", "berge": "bärge", "greber": "gräber", "prophetegreber": "prophetegräber",
                   "gescht": "gäscht", "reie": "reihe", "reiefolg": "reihefolg", "chünig": "chönig", "ehner": "eher",
-                  "forcht": "furcht", "schwer": "schwär", "mazedonie": "makedonie", "stah": "staa", "will": "wott / wil"}
+                  "forcht": "furcht", "schwer": "schwär", "mazedonie": "makedonie", "stah": "staa", "will": "wott / wil", "müesse": "müese",
+                  "naagjagt": "nachegjagt", "naajage": "nachejage"}
 # Vergleich mit echten Züritüütsch-Texten (2026-12-28, docs/ZUERITUEUETSCH.md «Festlegungen aus dem Vergleich»): eine Form je Wort.
 # Ganze Wortfamilien stehen in STAEMME.
 _ZIEL_VERGLEICH = {

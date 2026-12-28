@@ -125,7 +125,7 @@ Ordnungszahl `erscht`, `zweit`, `dritt`. Nach Zahl Einzahl bei Massen: `zwei Gla
 - Häufige Verben: `gaa` (gaat, gönd, gange), `staa` (staat, stönd, gstande), `choo` (chunnt, chömed, choo), `haa` (hät,
   händ, ghaa), `sii` (isch, sind, gsii), `tue` (tuet, tüend, taa), `gää` (git, gänd, gää), `näh` (nimmt, nämed, gnoo),
   `laa` (laat, lönd, glaa), `säge` (seit, säged, gseit), `gseh` (gseht, gsehnd, gseh), `wärde` (wird, wärded, worde),
-  `chöne` (cha, chönd), `wele` (wott, wänd), `müese` (mues, müend), `söle` (söll, söled), `dörfe` (darf, dörfed),
+  `chöne` (cha, chönd), `wele` (wott, wänd), `müese` (mues, müend; nicht «müesse»), `söle` (söll, söled), `dörfe` (darf, dörfed),
   `wüsse` (weiss, wüssed, gwüsst).
 - `trete`, `uftrete`, `füretrete`: Grundform und Gegenwart mit `e` (`si treted uuf`, `si lönd Züüge la uftrete`), nur das
   Mittelwort mit `ä` (`er isch ufträtte`). Nach `la` und `z` steht die Grundform.
