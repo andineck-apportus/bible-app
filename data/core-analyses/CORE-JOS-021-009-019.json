@@ -1,0 +1,163 @@
+{
+ "id": "CORE-JOS-021-009-019",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JOS.21.9-JOS.21.19",
+ "target": "TU-JOS-021-009-019",
+ "core_de": "Den Nachkommen des Priesters Aaron fällt das Los zuerst zu; sie bekommen 13 Städte von Juda, Simeon und Benjamin, darunter Hebron, dessen Feld und Dörfer aber Kaleb gehören.",
+ "gist_de": "Den Nachkommen des Priesters Aaron fällt das Los zuerst zu. Sie bekommen 13 Städte von Juda, Simeon und Benjamin, darunter die Zufluchtsstadt Hebron.",
+ "mode": "list",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Los, Hebron, Städte, Summe",
+    "range": "JOS.21.9-JOS.21.19",
+    "elements": [
+     {
+      "label": "fällt den Nachkommen Aarons aus den Sippen der Kehatiter zuerst zu",
+      "ref": "JOS.21.9-JOS.21.10",
+      "role": "Das Los"
+     },
+     {
+      "label": "wem was gehört",
+      "ref": "JOS.21.11-JOS.21.12",
+      "role": "Kirjat-Arba, das ist Hebron",
+      "child": "s2"
+     },
+     {
+      "label": "von welchem Stamm sie kommen",
+      "ref": "JOS.21.13-JOS.21.18",
+      "role": "Die Städte",
+      "child": "s3"
+     },
+     {
+      "label": "dreizehn Städte mit ihrem Weideland für die Nachkommen Aarons, die Priester",
+      "ref": "JOS.21.19",
+      "role": "Summe"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "JOS.14.13-JOS.14.14",
+       "kind": "Vorgeschichte",
+       "note": "Josua gibt Kaleb Hebron als Erbteil."
+      },
+      {
+       "ref": "JOS.20.7",
+       "kind": "gleiche Stadt",
+       "note": "Hebron ist dort als Zufluchtsstadt genannt."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Stadt ↔ Feld und Dörfer",
+    "range": "JOS.21.11-JOS.21.12",
+    "elements": [
+     {
+      "label": "die Stadt und das Weideland ringsum",
+      "ref": "JOS.21.11",
+      "role": "Nachkommen Aarons"
+     },
+     {
+      "label": "das Feld der Stadt und ihre Dörfer, als sein Besitz",
+      "ref": "JOS.21.12",
+      "role": "Kaleb"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "register",
+    "subtype": "Stämme und Städte",
+    "range": "JOS.21.13-JOS.21.18",
+    "elements": [
+     {
+      "label": "Hebron (Zufluchtsstadt), Libna, Jattir, Eschtemoa, Holon, Debir, Ajin, Jutta, Bet-Schemesch: neun Städte",
+      "ref": "JOS.21.13-JOS.21.16",
+      "role": "Juda und Simeon"
+     },
+     {
+      "label": "Gibeon, Geba, Anatot, Almon: vier Städte",
+      "ref": "JOS.21.17-JOS.21.18",
+      "role": "Benjamin"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JOS.21.9-JOS.21.12",
+   "text_de": "Den Nachkommen Aarons fällt das Los zuerst zu; sie bekommen Hebron mit seinem Weideland, Kaleb bekommt das Feld und die Dörfer der Stadt.",
+   "reason_de": "Wer zuerst bekommt, und wie Hebron geteilt wird (Kriterien 1 und 2).",
+   "keywords": [
+    "ihnen fiel das Los zuerst zu",
+    "das ist Hebron",
+    "gaben sie Kaleb"
+   ]
+  },
+  {
+   "reference": "JOS.21.13-JOS.21.19",
+   "text_de": "Neun Städte von Juda und Simeon, vier von Benjamin, zusammen 13 mit ihrem Weideland.",
+   "reason_de": "Die Liste ist der Hauptteil und zählt als ein Moment (Kriterium 1).",
+   "keywords": [
+    "die Zufluchtsstadt für den Totschläger, Hebron",
+    "neun Städte von diesen zwei Stämmen",
+    "vier Städte",
+    "dreizehn Städte und ihr Weideland"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass bei jeder Stadt «und sein Weideland» steht – einmal für alle genannt",
+  "Dass Kirjat-Arba «die Stadt des Vaters von Anak» heisst (21,11) – Zusatz zum Namen, steht im Text"
+ ],
+ "persons": [
+  "FIG-PRIESTER-ISRAEL",
+  "FIG-AARON",
+  "FIG-KALEB",
+  "FIG-LEVITEN"
+ ],
+ "places": [
+  "FIG-ORT-HEBRON"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JOS.21.9-JOS.21.19",
+   "fingerprint": "8ffc9d813bed98ba"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Neun und vier Städte gezählt; die Teilung von Hebron zwischen den Nachkommen Aarons und Kaleb stimmt. Verweise auf [[JOS.14.13-JOS.14.14]] und [[JOS.20.7]] am Text geprüft. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Weggelassenes ergänzt: «die Stadt des Vaters von Anak» (21,11)"
+  ]
+ }
+}

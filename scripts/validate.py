@@ -525,6 +525,8 @@ def main():
     def walk(v, path, rel):
         nonlocal mark_count
         if isinstance(v, str):
+            if v.startswith("TOK-"):   # Kennung eines Worts (rund 2 Millionen), nie eine Bibelstelle in Schreibweise
+                return
             for m in prose_refs.marks(v):
                 mark_count += 1
                 if not refs.is_canonical(m):
@@ -557,7 +559,7 @@ def main():
     # Bestand der Verse (docs/VERSBESTAND.md, PROC-UEBERSETZUNG ab 1.5): in ⟦ ⟧ steht genau, was den ältesten Handschriften fehlt
     lesetexte = {}
     for rel, r in records.values():
-        if r.get("type") == "translation" and r.get("translation_kind") == "literal_original_working" and r.get("status") != "deprecated" and r.get("based_on_edition") == "ED-SBLGNT":
+        if r.get("type") == "translation" and r.get("translation_kind") == "literal_original_working" and r.get("status") != "deprecated" and r.get("based_on_edition") in ("ED-SBLGNT", "ED-WLC"):
             for ref, t in (r.get("text_by_reference") or {}).items():
                 lesetexte.setdefault((ref[:3], r["language"]), {})[ref] = t
     for (buch, sprache), text_ in sorted(lesetexte.items()):

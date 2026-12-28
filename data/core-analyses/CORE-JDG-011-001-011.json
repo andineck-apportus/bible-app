@@ -1,0 +1,231 @@
+{
+ "id": "CORE-JDG-011-001-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JDG.11.1-JDG.11.11",
+ "target": "TU-JDG-011-001-011",
+ "core_de": "Jiftach, der Sohn einer Prostituierten, ist von den Söhnen seines Vaters vertrieben worden; in der Not mit den Ammonitern wollen ihn die Ältesten von Gilead zurückholen. Jiftach sagt: Wenn sie ihn zurückholen, um gegen die Ammoniter zu kämpfen, und JHWH ihm die Ammoniter ausliefert, wird er ihr Oberhaupt sein; das Volk macht ihn zum Oberhaupt und zum Anführer.",
+ "gist_de": "Die Ältesten von Gilead holen den vertriebenen Jiftach zurück. Er sagt: Wenn sie ihn zurückholen, um gegen die Ammoniter zu kämpfen, und JHWH ihm die Ammoniter ausliefert, wird er ihr Oberhaupt sein; das Volk macht ihn zum Oberhaupt und zum Anführer.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Vertrieben – geholt – Oberhaupt",
+    "range": "JDG.11.1-JDG.11.11",
+    "elements": [
+     {
+      "label": "Jiftach, der Gileaditer, ist ein tüchtiger Krieger und der Sohn einer Prostituierten; sein Vater ist Gilead",
+      "ref": "JDG.11.1",
+      "role": "Herkunft"
+     },
+     {
+      "label": "Die Söhne der Frau Gileads vertreiben Jiftach: Er soll kein Erbteil bekommen, denn er ist der Sohn einer anderen Frau",
+      "ref": "JDG.11.2",
+      "role": "Vertreibung"
+     },
+     {
+      "label": "Jiftach flieht vor seinen Brüdern und wohnt im Land Tob; haltlose Männer sammeln sich bei ihm und ziehen mit ihm aus",
+      "ref": "JDG.11.3",
+      "role": "Im Land Tob"
+     },
+     {
+      "label": "Die Ammoniter kämpfen gegen Israel, und die Ältesten von Gilead gehen hin, um Jiftach zu holen",
+      "ref": "JDG.11.4-JDG.11.5",
+      "role": "Anlass"
+     },
+     {
+      "label": "Die Ältesten und Jiftach verhandeln",
+      "ref": "JDG.11.6-JDG.11.10",
+      "role": "Verhandlung",
+      "child": "s2"
+     },
+     {
+      "label": "Jiftach geht mit; das Volk macht ihn zum Oberhaupt und zum Anführer, und er spricht alle seine Worte vor JHWH in Mizpa aus",
+      "ref": "JDG.11.11",
+      "role": "Ausgang"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "JDG.10.18"
+       ],
+       "kind": "Fortsetzung",
+       "note": "Dort suchen die Fürsten Gileads den Mann, der anfängt zu kämpfen und Oberhaupt werden soll."
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "JDG.11.11",
+       "note": "Welche Worte Jiftach vor JHWH ausspricht, sagt der Text nicht."
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "JDG.11.11",
+       "note": "In 11,9 nennt Jiftach auch, dass JHWH ihm die Ammoniter ausliefert; das Volk macht ihn schon vor dem Kampf zum Oberhaupt."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Angebot – Vorwurf – Angebot – Bedingung – Schwur",
+    "range": "JDG.11.6-JDG.11.10",
+    "elements": [
+     {
+      "label": "Jiftach soll ihr Anführer werden, und sie wollen gegen die Ammoniter kämpfen",
+      "ref": "JDG.11.6",
+      "role": "Älteste: erstes Angebot"
+     },
+     {
+      "label": "hält ihnen vor, dass sie ihn gehasst und vertrieben haben, und fragt, warum sie jetzt in der Not kommen",
+      "ref": "JDG.11.7",
+      "role": "Jiftach: Vorwurf und Frage"
+     },
+     {
+      "label": "Darum sind sie zurückgekommen; Jiftach soll mitgehen, kämpfen und das Oberhaupt aller Bewohner Gileads werden",
+      "ref": "JDG.11.8",
+      "role": "Älteste: zweites Angebot"
+     },
+     {
+      "label": "Wenn sie ihn zurückholen, um gegen die Ammoniter zu kämpfen, und JHWH sie ihm ausliefert, dann wird er ihr Oberhaupt sein",
+      "ref": "JDG.11.9",
+      "role": "Jiftach: Bedingung"
+     },
+     {
+      "label": "JHWH soll Zeuge sein: Sie werden ganz gewiss so handeln, wie Jiftach gesagt hat",
+      "ref": "JDG.11.10",
+      "role": "Älteste: Schwur"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die Ältesten von Gilead",
+       "to": "FIG-JIFTACH",
+       "refs": [
+        "JDG.11.6",
+        "JDG.11.8",
+        "JDG.11.10"
+       ]
+      },
+      {
+       "who": "FIG-JIFTACH",
+       "to": "die Ältesten von Gilead",
+       "refs": [
+        "JDG.11.7",
+        "JDG.11.9"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "ref": "JDG.11.6",
+       "kind": "Angebot"
+      },
+      {
+       "ref": "JDG.11.9",
+       "kind": "Bedingung",
+       "note": "Der Satz kann auch als Frage verstanden werden (Entscheid beim Vers)."
+      },
+      {
+       "ref": "JDG.11.10",
+       "kind": "Schwur"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Anführer / Oberhaupt",
+       "refs": [
+        "JDG.11.6",
+        "JDG.11.8",
+        "JDG.11.9",
+        "JDG.11.11"
+       ],
+       "role": "zuerst bieten die Ältesten «Anführer» an, dann «Oberhaupt»; in 11,11 wird Jiftach beides"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JDG.11.1-JDG.11.3",
+   "text_de": "Jiftach, ein tüchtiger Krieger und Sohn einer Prostituierten, wird von den Söhnen seines Vaters vertrieben und wohnt im Land Tob.",
+   "reason_de": "Ausgangslage (Kriterium 3).",
+   "keywords": [
+    "ein tüchtiger Krieger",
+    "sie vertrieben Jiftach",
+    "wohnte im Land Tob"
+   ]
+  },
+  {
+   "reference": "JDG.11.5-JDG.11.10",
+   "text_de": "Die Ältesten von Gilead wollen Jiftach holen; er sagt, dass er ihr Oberhaupt sein wird, wenn sie ihn zurückholen, um zu kämpfen, und JHWH ihm die Ammoniter ausliefert.",
+   "reason_de": "Verhandlung in wörtlicher Rede, mit beiden Bedingungen (Kriterien 1 und 2).",
+   "keywords": [
+    "Wenn ihr mich zurückholt",
+    "dann werde ich euer Oberhaupt sein",
+    "JHWH soll Zeuge zwischen uns sein"
+   ]
+  },
+  {
+   "reference": "JDG.11.11",
+   "text_de": "Das Volk macht Jiftach zum Oberhaupt und zum Anführer, und Jiftach spricht alle seine Worte vor JHWH in Mizpa aus.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "zum Oberhaupt und zum Anführer",
+    "vor JHWH in Mizpa"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-JIFTACH",
+  "FIG-AMMONITER",
+  "FIG-GOTT",
+  "FIG-AELTESTE-GILEAD",
+  "FIG-BRUEDER-JIFTACHS"
+ ],
+ "places": [
+  "FIG-ORT-GILEAD",
+  "FIG-ORT-MIZPA-GILEAD",
+  "FIG-ORT-TOB"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JDG.11.1-JDG.11.11",
+   "fingerprint": "717d95da57c869e9"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Struktur, Sprecher und Satzart an 11,1–11 geprüft: Vertreibung, zwei Angebote, Jiftachs Bedingung mit beiden Teilen und der Schwur stimmen; dass 11,9 auch eine Frage sein kann, ist vermerkt. Verweis auf [[JDG.10.18]] nachgelesen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": []
+ }
+}

@@ -81,6 +81,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
 8. **Eine Textfassung je Verdichtung.** Verdichtet wird die Grundlage der Arbeitsübersetzung. Abweichende Fassungen (Ester
    hebräisch ↔ griechisch, Jeremia MT ↔ LXX, Zusätze zu Daniel, Markus-Schluss) werden in Zusammenfassung und Kernanalyse als
    Hinweis genannt, im Bild nicht gezeigt: Varianten gehören ins vertiefte Studium auf Versebene.
+   Für Verse in ⟦ ⟧ gilt: Einzelne Verse innerhalb eines Abschnitts ([[ROM.16.24]], [[JOS.21.36]]–[[JOS.21.37]]) stehen nur in `text_forms` und
+   `omitted_de`; bildet die Stelle einen eigenen Abschnitt ([[MRK.16.9]]–[[MRK.16.20]]), wird sie zusammengefasst und der Hinweis steht dabei.
 9. **Kapitel enthalten die Kernaussage jedes Abschnitts** (Hinweis Andi Neck 2026-10-24). Die Kapitel-Zusammenfassung
    nennt jeden Abschnitt mit seiner Kernaussage (ein Satz oder ein Listenpunkt; gleich gebaute Abschnitte dürfen in einem
    Punkt stehen, wenn jeder darin erkennbar bleibt). Die Struktur des Kapitels hat für jeden Abschnitt ein Glied, und das
@@ -145,6 +147,25 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Umgekehrt stellt die Kurzfassung keinen Zusammenhang her, den der Text nicht nennt: Beim Kürzen kommt kein «denn», «weil»,
    «also», «darum» oder «dann» dazu, das der Text nicht hat; stehen Mahnungen nebeneinander, wird die
    erste nicht mit einem Doppelpunkt zur Überschrift der übrigen ([[HEB.13.1-HEB.13.6]]).
+21. **Bedingung, Wahl und Angebot bleiben auch im Kurzsatz** (2026-12-28, aus Josua und Richter). Ein Gelübde, eine Drohung, ein
+   Angebot oder eine Wahl steht mit allen Bedingungen und beiden Seiten, auch in Kurzsatz, Moment und Struktur: «Wenn JHWH die
+   Ammoniter in seine Hand gibt …» ([[JDG.11.30-JDG.11.31]]), «wenn sie verlässlich gehandelt haben …, wenn aber nicht …»
+   ([[JDG.9.16-JDG.9.20]]), die Aufforderung vor der Wahl ([[JOS.24.14-JOS.24.15]]). Reicht der Platz nicht, fällt etwas anderes weg.
+22. **Gefühle und Gründe nur aus dem Text** (2026-12-28, aus Richter 13). Dass jemand Angst hat, beruhigt oder zweifelt, steht nur,
+   wenn der Text es sagt; sonst steht, was er sagt oder tut ([[JDG.13.22-JDG.13.23]]). Das gilt auch für die Einträge zu Menschen.
+23. **Zahlen mit ihrer Angabe** (2026-12-28). Hat eine Zahl eine eigene Zeit- oder Ortsangabe («in jener Zeit», [[JDG.12.6]]), steht sie
+   mit. Zeitspannen und Zahlen bis zwölf stehen als Wort («achtzehn Jahre»), andere ab dreizehn als Ziffer («300 Mann»).
+24. **Ein Leitwort ist ein Wort des Urtexts** (2026-12-28). Vor dem Eintrag unter `leitwort` am hebräischen oder griechischen Wort
+   prüfen, ob es überall dasselbe ist: «retten» übersetzt in Richter 6 zwei Verben ([[JDG.6.9]], [[JDG.6.14]]). Ist es nur im
+   Deutschen gleich, gehört es nicht dorthin.
+25. **Orte und Menschen der Einheit** (2026-12-28). `persons` und `places` nennen, wer im Abschnitt handelt oder spricht und wo er
+   spielt. Ist der Ort dort nicht genannt, aber aus dem Kapitel klar, vermerkt die Struktur, woraus er erschlossen ist.
+26. **Zweimal erzählt, einmal gezählt** (2026-12-28, aus Richter 20). Erzählt der Text dasselbe Ereignis zweimal, zuerst kurz und
+   dann genauer, sagt die Zusammenfassung das ausdrücklich ([[JDG.20.29-JDG.20.48]]). Zahlen und Taten stehen nur einmal;
+   abweichende Zahlen bleiben beide stehen und werden nicht ausgeglichen. Was doppelt vorkommt, steht in `omitted_de`.
+27. **Gewalt mit den Worten des Lesetexts** (2026-12-28, aus Richter 19–21). Töten, Misshandeln und Rauben werden weder gemildert
+   noch verschärft: Die Zusammenfassung nimmt das Verb des Lesetexts und nennt, wer es tut. Ein Befehl zum Töten ist kein Bericht
+   davon, dass er ausgeführt wurde ([[JDG.21.10-JDG.21.12]]).
 
 ## Die Kernanalyse
 
@@ -204,7 +225,13 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
 - Ein Auftrag steht nicht als Tatsache und eine Ankündigung bleibt Zukunft, auch in den Beschriftungen des Aufbaus (`structure`, `label`).
 - Bricht ein Satz im Text ab ([[1CO.9.15]]), sagt die Zusammenfassung das und ergänzt ihn nicht. «Nicht …, damit» nur, wo eindeutig ist, dass
   der Zweck zum verneinten Verb gehört; sonst umstellen («Er verzichtet darauf, damit …»).
-- Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung. Grusslisten nennen im Abschnitt alle Namen in Gruppen,
+- Aus Josua (2026-12-28): Regel 17 (Name statt Fürwort) gilt auch für Momente und Struktur; nach «X sagt zu Y, dass er …» steht der Name, sobald
+  beide gemeint sein können. Eine Zusage steht auch in Kernaussage und Momenten als Rede («JHWH sagt zu …»), nicht als Tatsache. Was `omitted_de` als
+  «nur in der Struktur» nennt, muss dort stehen. Heisst es im Text «dem Bann weihen» und werden Menschen getötet, nennt mindestens die
+  Kapitelebene das Töten ausdrücklich.
+- Weicht bei Listen die Zahl im Text von den aufgezählten Namen ab ([[JOS.19.6]]), gilt in der Zusammenfassung die Zahl des Textes; der Unterschied steht
+  immer in `numbers`. Lange Ortslisten: je Gruppe die erste und die letzte Stadt und die Summe des Textes.
+- Einzelne Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung (Regel 8). Grusslisten nennen im Abschnitt alle Namen in Gruppen,
   im Kapitel nur die ersten.
 
 ## Umfang je Ebene

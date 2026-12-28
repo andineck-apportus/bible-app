@@ -92,7 +92,7 @@ const saetzeVon=L=>L.flatMap(x=>x.t.split(/(?<=[.!?][»›]*)\s+(?=[«‹]*[A-Z�
 function stuecke(L){const out=[];for(const x of L){let a=0,akt='';const flush=()=>{const q=akt.trimEnd();if(q){out.push({r:x.r,a,b:a+q.length,q});}a+=akt.length;akt='';};   // Satzstücke zum Antippen: an Satzzeichen getrennt, nie sehr kurz
   for(const t of x.t.split(/(?<=[,;:.!?–][»›]*\s)/)){akt+=t;if(akt.trim().length>=14)flush();}
   if(akt.trim()&&out.length&&out[out.length-1].r===x.r&&akt.trim().length<14){const l=out[out.length-1];l.b=a+akt.trimEnd().length;l.q=x.t.slice(l.a,l.b);}else flush();}return out;}
-const spaeter=L=>L.some(x=>ZU[x.r]!==undefined)?'<p class="leise">Ein Teil dieser Stelle fehlt in den ältesten Handschriften.</p>':'';
+const spaeter=L=>L.some(x=>ZU[x.r]!==undefined)?`<p class="leise">Ein Teil dieser Stelle fehlt in ${BOOK[L[0].r.slice(0,3)].i<39?'fast allen hebräischen':'den ältesten'} Handschriften.</p>`:'';
 const textHtml=(L,nr)=>`<div class="wgt">${L.map((x,i)=>`${i&&L[i-1].c!==x.c?'<br>':''}<span data-s="${i}">${nr?`<sup>${x.v}</sup>`:''}${esc(x.t)}</span>`).join(' ')}</div>${spaeter(L)}`;
 const hoerKnopf=()=>canSay?`<button class="kn2 hoer" data-wg="hoeren">${IC.ton}<span>Vorlesen</span></button>`:'';
 const datenVon=(s,k)=>(KON(s)[k]||[]).filter(x=>[s.id,s.unit].includes(x.subject)||(x.subjects||[]).includes(s.id));

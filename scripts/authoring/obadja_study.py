@@ -58,7 +58,7 @@ INTERPRETATIONS = [
   [],
   "D Värs 11–14 meined d Eroberig vo Jerusalem dur d Babylonier 587/586 v. Chr., wo Edomiter nach andere Stelle gäge Juda Partei gnoo händ ([[PSA.137.7]]; [[LAM.4.21-LAM.4.22]]; [[EZK.25.12-EZK.25.14]]).",
   "Babylon wird im Buech nöd gnännt.",
-  ["Wär früe datiert, dänkt a d Ziit vom Joram: Edom isch dänn vo Juda abgfalle ([[2KI.8.20-2KI.8.22]]), und Jerusalem isch vo Philischter und Araber überfalle worde ([[2CH.21.16-2CH.21.17]]).",
+  ["Wär früe datiert, dänkt a d Ziit vom Joram: Edom isch dänn vo Juda abgfalle ([[2KI.8.20-2KI.8.22]]), und Jerusalem isch vo Philister und Araber überfalle worde ([[2CH.21.16-2CH.21.17]]).",
    "Di jüdisch Überliferig im Talmud setzt de Obadja em Hofbeamte Obadja us de Ziit vom Ahab gliich ([[1KI.18.3-1KI.18.4]]) und datiert s Buech dermit vil früener."],
   []),
  ("INT-OBA-0002", "TU-OBA-001-010-014", ["FIND-OBA-0003"],

@@ -3,6 +3,7 @@ und deren Quellen in scripts/authoring/. Regelwerk: docs/ZUERITUEUETSCH.md.
 
 Aufruf: python3 scripts/authoring/mundart_angleichen.py --probe   (zeigt, was sich ändern würde)
         BIBLE_REVISION_DATE=… BIBLE_REVISION_REASON="…" python3 scripts/authoring/mundart_angleichen.py
+Mit --ohne JDG bleiben die Dateien eines Buchs unberührt, an dem gerade jemand arbeitet; danach nochmals ohne diese Angabe laufen lassen.
 Ein erneuter Lauf ändert nichts. Geändert wird nur die Schreibung; Formen, die vom Zusammenhang abhängen, stehen in EINZELN.
 """
 import json
@@ -100,6 +101,14 @@ def zuordnung(alt, neu, rec):
     return fehlt
 
 
+OHNE_BUCH = sys.argv[sys.argv.index("--ohne") + 1] if "--ohne" in sys.argv else None
+
+
+def frei(dateien):
+    """Dateien ohne die des Buchs, das ausgenommen ist."""
+    return sorted(f for f in dateien if not OHNE_BUCH or not re.search(rf"\b{OHNE_BUCH}\b", f"{f.parent.name} {f.name}"))
+
+
 def quellen():
     """Quelldateien: JSON mit gsw-Feldern und die älteren Python-Dateien (nur Zeilen in Mundart)."""
     A = ROOT / "scripts/authoring"
@@ -111,7 +120,7 @@ def quellen():
         if isinstance(o, dict):
             return {k: v if k in OHNE else gsw(v, drin or k == "gsw" or k.endswith("_gsw")) for k, v in o.items()}
         return o
-    for f in sorted([*A.glob("kernanalysen_daten/*.json"), *A.glob("zusammenfassungen_daten/*.json"), *A.glob("texte_daten/*/*.json")]):
+    for f in frei([*A.glob("kernanalysen_daten/*.json"), *A.glob("zusammenfassungen_daten/*.json"), *A.glob("texte_daten/*/*.json")]):
         if f.name.endswith(".de.json"):
             continue
         roh = f.read_text(encoding="utf-8")
@@ -124,7 +133,7 @@ def quellen():
             else:
                 einzug = 1
             yield f, json.dumps(neu, ensure_ascii=False, indent=einzug) + ("\n" if roh.endswith("\n") else "")
-    for f in sorted(A.glob("figuren_daten/*.txt")):   # Zeile «z» und der Name auf Züritüütsch im Kopf
+    for f in frei(A.glob("figuren_daten/*.txt")):   # Zeile «z» und der Name auf Züritüütsch im Kopf
         def eintrag(z):
             if z[:2] == "z ":
                 return "z " + text(z[2:])
@@ -156,7 +165,7 @@ def main(probe):
         if not probe:
             f.write_text(neu, encoding="utf-8")
     fehlt, verse = [], {}
-    for f in sorted((ROOT / "data/translations").glob("*GSW*.json")):
+    for f in frei((ROOT / "data/translations").glob("*GSW*.json")):
         rec = json.loads(f.read_text(encoding="utf-8"))
         neu = felder(rec, text)
         for e in neu.get("decisions", []):   # Zitat im Entscheid wie der Vers
@@ -167,7 +176,7 @@ def main(probe):
             n["Übersetzungen"] += 1
             if not probe:
                 _lib.write(f, neu)
-    for f in sorted((ROOT / "data/alignments").glob("*GSW*.json")):
+    for f in frei((ROOT / "data/alignments").glob("*GSW*.json")):
         rec = json.loads(f.read_text(encoding="utf-8"))
         neu = json.loads(json.dumps(rec))
         if rec["target_translation"] in verse:
@@ -176,7 +185,7 @@ def main(probe):
             n["Wortzuordnungen"] += 1
             if not probe:
                 _lib.write(f, neu)
-    for f in sorted((ROOT / "data/localizations/gsw-u-sd-chzh").glob("*.json")):
+    for f in frei((ROOT / "data/localizations/gsw-u-sd-chzh").glob("*.json")):
         rec = json.loads(f.read_text(encoding="utf-8"))
         wil = bool(re.match(r"(?:L10N-GSW-ZH-)?(?:BG|INT)-", f.name))
         neu = {**rec, "fields": felder(rec["fields"], lambda t: text(t, wil), alles=True)}

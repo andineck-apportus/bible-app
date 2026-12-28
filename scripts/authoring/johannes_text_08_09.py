@@ -621,7 +621,7 @@ UNITS_GSW = {
   "als Teil vo de Heilige Schrift."),
  "TU-JHN-008-012-020": ("S Liecht vo de Wält und s Züügnis vom Vatter",
   "Jesus seit: «Ich bi s Liecht vo de Wält.» D Pharisäer händ em vor, sis Züügnis über sich sälber seig nöd wahr. Jesus antwortet, er wüssi, vo won er chömi und wohi er "
-  "gang; nach irem Gsetz gälti s Züügnis vo zwei, und näbe ihm legi de Vatter, won en gschickt hät, Züügnis ab. Er wirft ine vor, si känned weder ihn no sin Vatter. Das seit er bi de "
+  "gang; nach irem Gsetz gälti s Züügnis vo zwei, und näbed ihm legi de Vatter, won en gschickt hät, Züügnis ab. Er wirft ine vor, si känned weder ihn no sin Vatter. Das seit er bi de "
   "Schatzchammer im Tempel, und niemer nimmt en gfange, wil sini Stund no nöd choo isch."),
  "TU-JHN-008-021-030": ("«Wo ich ane gaa, chönd ir nöd häre choo»",
   "Jesus seit, er gang wäg, si wärded en sueche und i irere Sünd sterbe. D Jude fröged sich, öb er sich sälber well umbringe. Er seit, si seiged vo unde, er vo obe; wänn si nöd glaubed, "
