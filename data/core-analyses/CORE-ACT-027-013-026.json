@@ -9,7 +9,7 @@
  "reference": "ACT.27.13-ACT.27.26",
  "target": "TU-ACT-027-013-026",
  "core_de": "Ein Sturm treibt das Schiff ab, bis jede Hoffnung auf Rettung schwindet; da macht Paulus allen Mut: Ein Engel Gottes hat ihm gesagt, dass er vor den Kaiser treten muss und dass Gott ihm alle geschenkt hat, die mit ihm fahren.",
- "gist_de": "Im Sturm schwindet jede Hoffnung; Paulus macht allen Mut, weil ein Engel Gottes ihm gesagt hat, dass niemand sein Leben verliert.",
+ "gist_de": "Im Sturm schwindet jede Hoffnung; Paulus macht allen Mut, weil ein Engel Gottes ihm gesagt hat, dass Gott ihm alle geschenkt hat, die mit ihm fahren.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -51,6 +51,12 @@
      }
     ],
     "features": {
+     "speakers": [
+      {
+       "who": "Erzähler, der sich mit «wir» zu den Reisenden zählt",
+       "ref": "ACT.27.15-ACT.27.20"
+      }
+     ],
      "leitwort": [
       {
        "word": "retten, Rettung",
@@ -190,9 +196,154 @@
    "fingerprint": "cc3158d3a4b67b7b"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Sturm, Preisgabe der Ladung, schwindende Hoffnung und Zusage sind vollständig; das unklare «Gerät» ([[ACT.27.17]]) ist als unklar vermerkt.",
+  "changes_de": [
+   "Kurzsatz (beide Sprachen): Dass niemand sein Leben verliert, sagt Paulus ([[ACT.27.22]]); der Engel sagt, Gott habe ihm alle geschenkt ([[ACT.27.24]]).",
+   "Struktur: Wir-Form bei den Sprechern ergänzt.",
+   "Zusammenfassung (beide Sprachen): «sie» am Anfang ohne Bezug → «das Schiff mit Paulus», «die Leute an Bord»."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "Im Sturm schwindet jede Hoffnung; Paulus macht allen Mut, weil ein Engel Gottes ihm gesagt hat, dass niemand sein Leben verliert.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Aufbruch – Sturm – Tiefpunkt – Zusage",
+       "range": "ACT.27.13-ACT.27.26",
+       "elements": [
+        {
+         "label": "Leichter Südwind: Sie meinen, ihr Vorhaben ausführen zu können, und fahren an Kreta entlang",
+         "ref": "ACT.27.13",
+         "role": "Aufbruch"
+        },
+        {
+         "label": "Der Sturmwind Eurakylon reisst das Schiff mit; sie lassen sich treiben",
+         "ref": "ACT.27.14-ACT.27.15",
+         "role": "Umschlag"
+        },
+        {
+         "label": "Sie sichern Beiboot und Schiff, werfen Ladung und Ausrüstung über Bord",
+         "ref": "ACT.27.16-ACT.27.19",
+         "role": "Kampf gegen den Sturm"
+        },
+        {
+         "label": "Viele Tage weder Sonne noch Sterne; jede Hoffnung auf Rettung schwindet",
+         "ref": "ACT.27.20",
+         "role": "Tiefpunkt"
+        },
+        {
+         "label": "Paulus macht allen Mut",
+         "ref": "ACT.27.21-ACT.27.26",
+         "role": "Zusage",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "retten, Rettung",
+          "refs": [
+           "ACT.27.20",
+           "ACT.27.31",
+           "ACT.27.34",
+           "ACT.27.43",
+           "ACT.27.44",
+           "ACT.28.1"
+          ],
+          "role": "verklammernd"
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "argument",
+       "subtype": "Rückblick – Ermahnung – Grund – Folgerung",
+       "range": "ACT.27.21-ACT.27.26",
+       "elements": [
+        {
+         "label": "Ihr hättet auf mich hören und nicht von Kreta abfahren sollen",
+         "ref": "ACT.27.21",
+         "role": "Rückblick"
+        },
+        {
+         "label": "Seid guten Mutes: Niemand verliert sein Leben, nur das Schiff geht verloren",
+         "ref": "ACT.27.22",
+         "role": "Ermahnung und Zusage"
+        },
+        {
+         "label": "Denn ein Engel Gottes sagte: «Fürchte dich nicht, Paulus! Vor den Kaiser musst du treten, und sieh, Gott hat dir alle geschenkt, die mit dir fahren»",
+         "ref": "ACT.27.23-ACT.27.24",
+         "role": "Grund"
+        },
+        {
+         "label": "Darum seid guten Mutes; Paulus glaubt Gott, dass es so sein wird",
+         "ref": "ACT.27.25",
+         "role": "Folgerung"
+        },
+        {
+         "label": "Auf irgendeine Insel müssen sie aber auflaufen",
+         "ref": "ACT.27.26",
+         "role": "Ankündigung"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-PAULUS",
+          "to": "alle auf dem Schiff",
+          "ref": "ACT.27.21-ACT.27.26"
+         },
+         {
+          "who": "FIG-ROLLE-ENGEL",
+          "to": "FIG-PAULUS",
+          "ref": "ACT.27.24"
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Zusage",
+          "ref": "ACT.27.22-ACT.27.24",
+          "note": "Sie erfüllt sich in [[ACT.27.44]]."
+         },
+         {
+          "kind": "Ankündigung",
+          "ref": "ACT.27.26",
+          "note": "Das Auflaufen folgt in [[ACT.27.41]], die Insel wird in [[ACT.28.1]] genannt."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "ACT.23.11",
+          "kind": "Rückbezug",
+          "note": "Dort sagt der Herr zu Paulus, er müsse auch in Rom Zeugnis ablegen."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
