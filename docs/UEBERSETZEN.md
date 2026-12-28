@@ -149,6 +149,8 @@ Die Urtexte haben keine Anführungszeichen; sie sind eine Entscheidung der Über
 | שְׁאוֹל · בָּמוֹת · חֵרֶם | Totenreich / Toteriich · Kulthöhen (Mundartform im ersten Buch festlegen, das sie braucht) · dem Bann weihen |
 | גּוֹיִם · עַם | Völker · Volk |
 | פֶּסַח · שַׁבָּת | Passa · Sabbat |
+| כֹּה אָמַר יהוה | So spricht JHWH / So seit JHWH |
+| הַמֶּלֶךְ דָּוִד (Titel mit Name) · … הַחִתִּי (Herkunft nach dem Namen) | König David, nach «mein Herr» und mit Beifügung mit Artikel («mein Herr, der König David») / de Chönig David · Urija, der Hetiter / de Urija, de Hetiter |
 
 | Griechisch | Wiedergabe |
 |---|---|

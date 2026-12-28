@@ -216,6 +216,7 @@ STAEMME = [
 ABGLEICH = [
     *((re.compile(rx), neu, "Vergleich 2026-12-28", hinweis) for rx, neu, hinweis in STAEMME),
     (re.compile(r"\b([Bb])i(?= ich\b)"), r"\1in", "Vergleich 2026-12-28", "bin ich (sonst bi)"),
+    (re.compile(r"\b([Ss]o) spricht(?= (?:JHWH|de)\b)"), r"\1 seit", "Leitbegriffe", "So seit JHWH (Botenformel)"),
     (re.compile(r"\b([Bb])in\b(?! ich\b)"), r"\1i", "Vergleich 2026-12-28", "bi (nur vor ich: bin ich)"),
     (re.compile(r"\b([Cc]h)a(?= ich\b)"), r"\1an", "Vergleich 2026-12-28", "chan ich"),
     (re.compile(r"\b(?<![Ii]m )([Nn])u\b"), r"\1ur", "Vergleich 2026-12-28", "nur («im Nu» bleibt)"),
