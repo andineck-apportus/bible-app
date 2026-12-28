@@ -48,6 +48,8 @@ Jedes Paket durchläuft vier Stufen, ohne auf andere Pakete zu warten:
 | Verdichtung | A | Kernanalyse und Zusammenfassung je Abschnitt und Kapitel |
 | Prüfung der Verdichtung | B | gegen den übersetzten Text, dann sprachlich |
 
+**Menschen, Gruppen, Wesen und Orte** des Auftrags erfasst die leitende Sitzung beim Abschliessen, nachdem sie `main` geholt hat (Regel vom 2026-12-28): Aufnahmeregeln in [DATENMODELL.md](DATENMODELL.md), Werkzeug `scripts/authoring/figuren.py`. So entsteht eine Person, die in mehreren Büchern vorkommt, nur einmal.
+
 Wer prüft, hat das Geprüfte nie selbst geschrieben. Fachliche und muttersprachliche Prüfungen sind nicht Teil davon und werden nicht behauptet.
 
 **Damit nebeneinander gearbeitet werden kann:**

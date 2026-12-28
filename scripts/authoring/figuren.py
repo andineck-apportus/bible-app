@@ -24,6 +24,7 @@ Wer einen Eintrag bekommt, steht in docs/DATENMODELL.md (Abschnitt figure). Gepr
 lukas_einheitlich.pruefe_mundart), Zitate wörtlich (scripts/zitate.py), Kennungen und dass jeder Eintrag im übersetzten Text vorkommt.
 """
 import collections
+import datetime
 import json
 import os
 import pathlib
@@ -35,14 +36,15 @@ sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts/authoring")]
 import _lib  # noqa: E402
 import eigennamen  # noqa: E402
 import lukas_einheitlich  # noqa: E402
+import ot_books  # noqa: E402
 import refs  # noqa: E402
 import zitate  # noqa: E402
 
 D, SRC = ROOT / "data", ROOT / "scripts/authoring/figuren_daten"
-DATUM = "2026-12-28"
+HEUTE = os.environ.get("BIBLE_REVISION_DATE") or datetime.date.today().isoformat()
 ARTEN = {"person": "people", "group": "people", "being": "people", "place": "place", "object": "thing"}
-TAG = dict(zip("GEN EXO LEV NUM RUT OBA JON MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE JUD REV".split(),
-               "GENESIS EXODUS LEVITICUS NUMBERS RUTH OBADIAH JONAH MATTHEW MARK LUKE JOHN ACTS ROMANS 1-CORINTHIANS 2-CORINTHIANS GALATIANS EPHESIANS PHILIPPIANS "
+TAG = {b: t[4:] for b, t in ot_books.TAGS.items()} | dict(zip("MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE JUD REV".split(),
+               "MATTHEW MARK LUKE JOHN ACTS ROMANS 1-CORINTHIANS 2-CORINTHIANS GALATIANS EPHESIANS PHILIPPIANS "
                "COLOSSIANS 1-THESSALONIANS 2-THESSALONIANS 1-TIMOTHY 2-TIMOTHY TITUS PHILEMON HEBREWS JAMES 1-PETER 2-PETER JUDE REVELATION".split()))
 MARKE = re.compile(r"\[\[([^\]]+)\]\]")
 
@@ -69,6 +71,11 @@ def eintraege():
 
 def liste(m, k):
     return [x for x in m.get(k, "").split(",") if x]
+
+
+def angelegt(pfad):
+    """Tag, an dem der Eintrag entstanden ist; ein neuer entsteht heute."""
+    return json.loads(pfad.read_text(encoding="utf-8"))["knowledge"]["asserted_at"] if pfad.exists() else HEUTE
 
 
 def uebersetzt():
@@ -109,6 +116,7 @@ def main(argv):
                 for i in ids:
                     vorkommen[i].append(ref)
     schichten = zitate.Layers({p.name: json.loads(p.read_text(encoding="utf-8")) for p in (D / "translations").glob("TRANS-*-WORKING.json")})
+    da = {r.rsplit(".", 1)[0] for r in text}
     benutzt = {k.split("@")[0] for b in TAG for L in eigennamen.woerter(b).values() for k in L}
     neu = 0
     for e in E:
@@ -123,7 +131,7 @@ def main(argv):
                 refs.parse(r)
             except ValueError as x:
                 fehler.append(f"{wo}: {x}")
-            if r.split(".")[0] in TAG and (a := {x for x in r.split("-")} - text) and r[:3] != "GEN":
+            if (a := {x for x in r.split("-") if x.rsplit(".", 1)[0] in da} - text):   # Kapitel, die noch nicht übersetzt sind, zählen nicht
                 fehler.append(f"{wo}: {sorted(a)} ist nicht übersetzt")
         for k in e["codes"]:
             if k.split("@")[0] not in benutzt:
@@ -162,9 +170,10 @@ def main(argv):
         for r in L:
             kapitel[r.rsplit(".", 1)[0]].append(r)
         oft = sorted(kapitel, key=lambda c: -len(kapitel[c]))[:10]
+        datum = angelegt(D / f"figures/{fid}.json")
         rec = {"id": fid, "type": "figure", "status": "draft", "tags": sorted({f"TAG-{TAG[c.split('.')[0]]}" for c in kapitel if c.split(".")[0] in TAG}),
                "kind": e["kind"], "names": {"de": e["de"], "en": e["en"]}, "identity_de": e["d"],
-               "era": None if e["kind"] in ("place", "object") else "nt" if L[0].split(".")[0] in list(TAG)[7:] else "ot", "display_group": ARTEN[e["kind"]],
+               "era": None if e["kind"] in ("place", "object") else "nt" if L[0].split(".")[0] not in ot_books.TAGS else "ot", "display_group": ARTEN[e["kind"]],
                "distinct_from": [f"FIG-{x}" for x in liste(m, "x")]}
         if welt:
             rec["world"] = welt
@@ -175,8 +184,8 @@ def main(argv):
         rec |= {"appears_in": [f"[[{v[0]}-{v[-1]}]]" if len(v) > 1 else f"[[{v[0]}]]" for c, v in kapitel.items() if c in oft],
                 "appears_in_note_de": "Aus den Eigennamen des Urtexts (STEPBible-Kennung), den Ortsdaten von OpenBible.info und den in mentions genannten Versen ermittelt "
                 f"(scripts/authoring/figuren.py); je Kapitel von der ersten bis zur letzten Fundstelle, höchstens 10 Kapitel. Fundstellen in den übersetzten Büchern: {len(L)} Verse in {len(kapitel)} Kapiteln.",
-                "authorship_de": f"KI-Entwurf (Claude) vom {DATUM} im Auftrag von Andi Neck; keine fachliche Prüfung.",
-                "knowledge": {"asserted_at": DATUM, "supersedes": None}}
+                "authorship_de": f"KI-Entwurf (Claude) vom {datum} im Auftrag von Andi Neck; keine fachliche Prüfung.",
+                "knowledge": {"asserted_at": datum, "supersedes": None}}
         e["rec"] = rec
     if fehler:
         print(*fehler, sep="\n")
@@ -194,7 +203,7 @@ def main(argv):
             neu += bool(_lib.write(D / f"figures/{rec['id']}.json", rec))
             felder = {"names": {"gsw": e["gsw"]}, "identity_de": e["z"]}
             neu += bool(_lib.localize(rec["id"], rec, felder, "gsw-u-sd-chzh", "GSW-ZH", "CTX-CH-ZH-GSW-2026",
-                                      f"KI-Entwurf (Claude) vom {DATUM}; Züritüütsch nach docs/ZUERITUEUETSCH.md; Mundart noch nicht muttersprachlich geprüft.", DATUM))
+                                      f"KI-Entwurf (Claude) vom {rec['knowledge']['asserted_at']}; Züritüütsch nach docs/ZUERITUEUETSCH.md; Mundart noch nicht muttersprachlich geprüft.", rec["knowledge"]["asserted_at"]))
         alle = {f"FIG-{e['id']}" for e in E}
         weg = [p.stem for p in (D / "figures").glob("FIG-*.json") if p.stem not in alle and p.stem[4:] not in fremd]
         if weg:

@@ -41,7 +41,7 @@ NEU = {
                 "Laut der automatischen Zuordnung lesen Vaticanus und die Erstschrift des Alexandrinus «ihn», Sinaiticus und die Korrektur im "
                 "Alexandrinus «sich selbst»."]),
         "GSW-ZH": ("sondern dä, wo us Gott gebore isch, bewahrt en", "sondern wär us Gott gebore isch, bewahrt sich sälber",
-                   "Mit «sich sälber» isch de Gläubig gmeint, wo sich bewahrt. Mit «en» tänked vili a Christus, wo de Gläubig bewahrt.",
+                   "Mit «sich sälber» isch de Gläubig gmeint, wo sich bewahrt. Mit «en» dänked vili a Christus, wo de Gläubig bewahrt.",
                    "en", "sich sälber",
                    ["D Forme underscheided sich nu i eim Buechstabe. Ohni Akzänt gschribe cha αυτον au «sich sälber» heisse (αὑτόν).",
                     "Nach de automatische Zueornig läsed de Vaticanus und di erscht Schrift vom Alexandrinus «en», de Sinaiticus und d Korrektur "

@@ -358,7 +358,7 @@ ALTS = [
   {"R1": [("ἑορτή", "es Fäscht", None)], "R2": [("ἡ ἑορτή", "s Fäscht", "mit Artikel")]},
   ["Mit Artikel dachten Ausleger meist an das Laubhüttenfest oder das Passa; der Artikel kann ergänzt worden sein, um das Fest näher zu bestimmen, oder ausgefallen sein.",
    "Laut der automatischen Zuordnung lesen 01 und 04 mit Artikel, 02, 03, 05, 029, 032, 𝔓45, 𝔓66 und 𝔓75 ohne."],
-  ["Mit Artikel händ Usleger meischt as Laubhüttefäscht oder as Passa tänkt.",
+  ["Mit Artikel händ Usleger meischt as Laubhüttefäscht oder as Passa dänkt.",
    "Nach de automatische Zueornig läsed 01 und 04 mit Artikel, 02, 03, 05, 029, 032, 𝔓45, 𝔓66 und 𝔓75 ohni."]),
  ("VAR-SBLGNTAPP-JHN-005-002-01:R2", "JHN.5.2", "Betesda", "Betzata", "Betesda", "Betzata", "gering",
   "Anderer Name des Teiches. Der SBLGNT-Text folgt hier Treg, NIV und RP; WH und NA28 lesen Βηθζαθά.", "En andere Name vom Teich. De SBLGNT folgt da Treg, NIV und RP; WH und NA28 läsed Βηθζαθά.",
