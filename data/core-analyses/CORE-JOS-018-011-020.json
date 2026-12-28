@@ -1,0 +1,136 @@
+{
+ "id": "CORE-JOS-018-011-020",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JOS.18.11-JOS.18.20",
+ "target": "TU-JOS-018-011-020",
+ "core_de": "Das Los kommt heraus für den Stamm der Nachkommen Benjamins; ihr Gebiet liegt zwischen den Nachkommen Judas und den Nachkommen Josefs, und der Text beschreibt seine Grenze auf allen vier Seiten.",
+ "gist_de": "Das Los kommt heraus für die Nachkommen Benjamins. Ihr Gebiet liegt zwischen den Nachkommen Judas und den Nachkommen Josefs, mit dem Jordan als Grenze im Osten.",
+ "mode": "list",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "territory",
+    "subtype": "Los, Lage, Grenzen",
+    "range": "JOS.18.11-JOS.18.20",
+    "elements": [
+     {
+      "label": "kommt heraus für den Stamm der Nachkommen Benjamins",
+      "ref": "JOS.18.11",
+      "role": "Das Los"
+     },
+     {
+      "label": "zwischen den Nachkommen Judas und den Nachkommen Josefs",
+      "ref": "JOS.18.11",
+      "role": "Lage"
+     },
+     {
+      "label": "Norden, Westen, Süden, Osten",
+      "ref": "JOS.18.12-JOS.18.20",
+      "role": "Grenzen",
+      "child": "s2"
+     }
+    ],
+    "visual": "map",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "territory",
+    "subtype": "vier Seiten",
+    "range": "JOS.18.12-JOS.18.20",
+    "elements": [
+     {
+      "label": "Jordan → Bergrücken nördlich von Jericho → Gebirge → Wüste von Bet-Awen → Bergrücken von Lus (Beth-El) → Atrot-Addar",
+      "ref": "JOS.18.12-JOS.18.13",
+      "role": "Norden"
+     },
+     {
+      "label": "Berg gegenüber von Bet-Horon → Kirjat-Baal (Kirjat-Jearim), eine Stadt der Nachkommen Judas",
+      "ref": "JOS.18.14",
+      "role": "Westen"
+     },
+     {
+      "label": "Kirjat-Jearim → Quelle des Wassers von Neftoach → Tal Hinnom → Bergrücken der Jebusiter → En-Rogel → En-Schemesch → Gelilot → Stein Bohans → Araba → Bergrücken von Bet-Hogla → nördliche Bucht des Salzmeers",
+      "ref": "JOS.18.15-JOS.18.19",
+      "role": "Süden"
+     },
+     {
+      "label": "der Jordan",
+      "ref": "JOS.18.20",
+      "role": "Osten"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "JOS.15.5-JOS.15.9",
+       "kind": "gleiche Grenze",
+       "note": "Die Südgrenze Benjamins ist die Nordgrenze Judas, dort vom Jordan her in der Gegenrichtung beschrieben."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "JOS.18.15",
+       "note": "Der Text sagt «nach Westen», obwohl er die Grenze von Kirjat-Jearim nach Osten hin beschreibt; mehr dazu im Entscheid beim Vers."
+      }
+     ]
+    },
+    "visual": "map",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JOS.18.11",
+   "text_de": "Das Los kommt heraus für die Nachkommen Benjamins; ihr Gebiet liegt zwischen den Nachkommen Judas und den Nachkommen Josefs.",
+   "reason_de": "Trägt die Kernaussage: wer das Gebiet bekommt und wo es liegt (Kriterium 1).",
+   "keywords": [
+    "für den Stamm der Nachkommen Benjamins",
+    "zwischen den Nachkommen Judas und den Nachkommen Josefs"
+   ]
+  },
+  {
+   "reference": "JOS.18.12-JOS.18.20",
+   "text_de": "Die Grenze im Norden vom Jordan bis Atrot-Addar, im Westen bis Kirjat-Jearim, im Süden bis zum Salzmeer, im Osten der Jordan.",
+   "reason_de": "Die vier Seiten sind der Hauptteil und zählen als ein Moment (Kriterien 1 und 2).",
+   "keywords": [
+    "auf der Nordseite",
+    "Das war die Westseite",
+    "Das war die Südgrenze",
+    "bildete der Jordan die Grenze"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wo einzelne Grenzpunkte lagen, sagt der Text nicht; abweichende Lesarten stehen in den Entscheiden beim Vers"
+ ],
+ "persons": [
+  "FIG-STAEMME-ISRAELS"
+ ],
+ "places": [
+  "FIG-ORT-JORDAN",
+  "FIG-ORT-BETH-EL",
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JOS.18.11-JOS.18.20",
+   "fingerprint": "ec3645c4c26509eb"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

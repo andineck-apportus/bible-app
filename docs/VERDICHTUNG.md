@@ -207,7 +207,7 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
 - Bricht ein Satz im Text ab ([[1CO.9.15]]), sagt die Zusammenfassung das und ergänzt ihn nicht. «Nicht …, damit» nur, wo eindeutig ist, dass
   der Zweck zum verneinten Verb gehört; sonst umstellen («Er verzichtet darauf, damit …»).
 - Weicht bei Listen die Zahl im Text von den aufgezählten Namen ab ([[JOS.19.6]]), gilt in der Zusammenfassung die Zahl des Textes; der Unterschied steht
-  immer in `numbers`.
+  immer in `numbers`. Lange Ortslisten: je Gruppe die erste und die letzte Stadt und die Summe des Textes.
 - Einzelne Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung (Regel 8). Grusslisten nennen im Abschnitt alle Namen in Gruppen,
   im Kapitel nur die ersten.
 
