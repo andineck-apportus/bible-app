@@ -93,6 +93,10 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
 12. **Ein angeführtes Schriftwort behält seinen Sprecher** (2026-12-28, aus der Prüfung des Hebräerbriefs). Führt der Text ein
    Wort aus der Schrift an, sagt die Zusammenfassung, wer es sagt («Zum Sohn sagt Gott: …»), statt es als eigene Aussage oder
    als Tatsache zu erzählen. Was der Verfasser daraus schliesst, steht in einem eigenen Satz.
+13. **Das «wir» der Briefabsender** (2026-12-28, aus Kolosser und 1. Thessalonicher). Nennt der Brief mehrere Absender, stehen sie
+   bei der ersten Nennung mit Namen («Paulus und Timotheus»), bei drei und mehr danach «Paulus und seine Begleiter». Lässt der
+   Text offen, wer ausser Paulus gemeint ist, steht nur «Paulus», und die Kernanalyse vermerkt die offene Frage. «Wir» für alle
+   Glaubenden bleibt «wir».
 
 ## Die Kernanalyse
 

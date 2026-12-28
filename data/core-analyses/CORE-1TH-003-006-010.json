@@ -1,0 +1,154 @@
+{
+ "id": "CORE-1TH-003-006-010",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1TH.3.6-1TH.3.10",
+ "target": "TU-1TH-003-006-010",
+ "core_de": "Timotheus ist von den Thessalonichern zu Paulus gekommen und hat gute Nachricht von ihrem Glauben und ihrer Liebe gebracht. Ihr Glaube hat Paulus in all seiner Not und Bedrängnis getröstet, und er bittet Nacht und Tag darum, sie zu sehen und zu ergänzen, was ihrem Glauben noch fehlt.",
+ "gist_de": "Timotheus bringt gute Nachricht vom Glauben und von der Liebe der Thessalonicher; das tröstet Paulus, und er bittet darum, sie zu sehen.",
+ "mode": "letter",
+ "voice": {
+  "speaker": "FIG-PAULUS",
+  "addressee": "FIG-GRUPPE-GLAUBENDE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "cause",
+    "subtype": "Nachricht → Trost → Dank → Bitte",
+    "range": "1TH.3.6-1TH.3.10",
+    "elements": [
+     {
+      "label": "Timotheus ist von euch zu uns gekommen und hat gute Nachricht gebracht",
+      "ref": "1TH.3.6",
+      "role": "Nachricht",
+      "child": "s2"
+     },
+     {
+      "label": "Darum sind wir in all unserer Not und Bedrängnis getröstet worden, durch euren Glauben",
+      "ref": "1TH.3.7",
+      "role": "Wirkung: Trost"
+     },
+     {
+      "label": "Denn jetzt leben wir, wenn ihr im Herrn feststeht",
+      "ref": "1TH.3.8",
+      "role": "Grund, mit Bedingung"
+     },
+     {
+      "label": "Welchen Dank können wir Gott abstatten für all die Freude?",
+      "ref": "1TH.3.9",
+      "role": "Frage: Dank"
+     },
+     {
+      "label": "Nacht und Tag bitten wir darum, euch von Angesicht zu Angesicht zu sehen und zu ergänzen, was eurem Glauben noch fehlt",
+      "ref": "1TH.3.10",
+      "role": "Bitte"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PAULUS",
+       "to": "FIG-GRUPPE-GLAUBENDE"
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Bedingung",
+       "ref": "1TH.3.8",
+       "note": "«wenn ihr im Herrn feststeht»"
+      },
+      {
+       "kind": "Frage",
+       "ref": "1TH.3.9",
+       "note": "Der Dank steht als Frage da."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Inhalt der guten Nachricht",
+    "range": "1TH.3.6",
+    "elements": [
+     {
+      "label": "euer Glaube und eure Liebe",
+      "ref": "1TH.3.6",
+      "role": "1"
+     },
+     {
+      "label": "dass ihr uns immer in guter Erinnerung habt",
+      "ref": "1TH.3.6",
+      "role": "2"
+     },
+     {
+      "label": "dass ihr euch danach sehnt, uns zu sehen, so wie auch wir euch",
+      "ref": "1TH.3.6",
+      "role": "3; gegenseitig"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1TH.3.6",
+   "text_de": "Timotheus ist von den Thessalonichern gekommen und hat gute Nachricht gebracht: von ihrem Glauben und ihrer Liebe und von ihrer Sehnsucht, Paulus zu sehen.",
+   "reason_de": "Wendepunkt nach der Sorge (Kriterium 1 und 3, structure s2).",
+   "keywords": [
+    "gute Nachricht gebracht",
+    "von eurem Glauben und eurer Liebe"
+   ]
+  },
+  {
+   "reference": "1TH.3.7-1TH.3.8",
+   "text_de": "Durch ihren Glauben ist Paulus in all seiner Not und Bedrängnis getröstet worden; denn jetzt lebt er, wenn sie im Herrn feststehen.",
+   "reason_de": "Wirkung der Nachricht (Kriterium 1 und 2).",
+   "keywords": [
+    "in all unserer Not und Bedrängnis",
+    "jetzt leben wir, wenn ihr im Herrn feststeht"
+   ]
+  },
+  {
+   "reference": "1TH.3.9-1TH.3.10",
+   "text_de": "Er fragt, welchen Dank er Gott für all die Freude abstatten kann, und bittet Nacht und Tag darum, sie zu sehen und zu ergänzen, was ihrem Glauben noch fehlt.",
+   "reason_de": "Ausgang: Dank und Bitte (Kriterium 3).",
+   "keywords": [
+    "welchen Dank können wir Gott",
+    "Nacht und Tag bitten wir",
+    "was eurem Glauben noch fehlt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Was dem Glauben der Thessalonicher noch fehlt ([[1TH.3.10]]) – der Text sagt es hier nicht"
+ ],
+ "persons": [
+  "FIG-PAULUS",
+  "FIG-TIMOTHEUS",
+  "FIG-GRUPPE-GLAUBENDE",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1TH.3.6-1TH.3.10",
+   "fingerprint": "e39938400fb5ab0f"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
