@@ -55,10 +55,11 @@
        ]
       },
       {
-       "who": "alle Nationen",
+       "who": "die kommende Generation, der Ausländer und alle Nationen",
        "refs": [
         "DEU.29.24"
-       ]
+       ],
+       "note": "Vers 22 kündigt an, dass sie reden werden; was sie sagen, steht erst in Vers 24 (Entscheid beim Vers)."
       },
       {
        "who": "«man»",
@@ -202,9 +203,166 @@
    "fingerprint": "61ee54a3fa411fd4"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Anblick, Frage, Antwort und Schlusssatz stimmen und bleiben Ankündigung; was mit dem Verborgenen gemeint ist, bleibt offen. Verweis auf [[GEN.19.24-GEN.19.25]] am Text geprüft. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur: Auch die kommende Generation und der Ausländer reden; 29,22 kündigt es an, die Worte stehen in 29,24",
+   "Zusammenfassung Hochdeutsch: gleiche Zeitform im selben Satz («verlassen und … gedient haben»)"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "series",
+       "subtype": "Anblick, Frage, Antwort und Schlusssatz",
+       "range": "DEU.29.22-DEU.29.29",
+       "elements": [
+        {
+         "label": "Plagen und Krankheiten; Schwefel und Salz, nichts wächst, wie bei Sodom und Gomorra, Adma und Zebojim",
+         "ref": "DEU.29.22-DEU.29.23",
+         "role": "Was man sehen wird"
+        },
+        {
+         "label": "Warum hat JHWH so an diesem Land gehandelt? Was bedeutet dieser Zorn?",
+         "ref": "DEU.29.24",
+         "role": "Was alle Nationen fragen werden"
+        },
+        {
+         "label": "weil sie den Bund verlassen haben",
+         "ref": "DEU.29.25-DEU.29.28",
+         "role": "Was man antworten wird",
+         "child": "s2"
+        },
+        {
+         "label": "was JHWH gehört und was Israel gehört",
+         "ref": "DEU.29.29",
+         "role": "Schlusssatz",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "DEU.29.22-DEU.29.29"
+          ]
+         },
+         {
+          "who": "alle Nationen",
+          "refs": [
+           "DEU.29.24"
+          ]
+         },
+         {
+          "who": "«man»",
+          "refs": [
+           "DEU.29.25-DEU.29.28"
+          ],
+          "note": "Wer antwortet, sagt der Text nicht."
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Ankündigung",
+          "ref": "DEU.29.22-DEU.29.28",
+          "note": "Verwüstung, Frage und Antwort sind angekündigt, nicht erzählt; auch «wie es heute ist» gehört zur künftigen Antwort."
+         },
+         {
+          "kind": "Zweck",
+          "ref": "DEU.29.29"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.19.24-GEN.19.25"
+          ],
+          "kind": "Bezug",
+          "note": "Die Vernichtung von Sodom und Gomorra"
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "die Antwort: Grund → Folge",
+       "range": "DEU.29.25-DEU.29.28",
+       "elements": [
+        {
+         "label": "sie den Bund JHWHs verlassen haben, des Gottes ihrer Vorfahren",
+         "ref": "DEU.29.25",
+         "role": "Weil"
+        },
+        {
+         "label": "sie dienten anderen Göttern, die sie nicht kannten und die er ihnen nicht zugeteilt hatte",
+         "ref": "DEU.29.26",
+         "role": "Und"
+        },
+        {
+         "label": "entbrannte der Zorn JHWHs gegen das Land, und er brachte den ganzen Fluch über es",
+         "ref": "DEU.29.27",
+         "role": "Da"
+        },
+        {
+         "label": "JHWH riss sie aus ihrem Erdboden heraus und warf sie in ein anderes Land",
+         "ref": "DEU.29.28",
+         "role": "Und"
+        }
+       ],
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "contrast",
+       "subtype": "verborgen ↔ offenbart",
+       "range": "DEU.29.29-DEU.29.29",
+       "elements": [
+        {
+         "label": "gehört JHWH, unserem Gott",
+         "ref": "DEU.29.29",
+         "role": "Das Verborgene"
+        },
+        {
+         "label": "gehört uns und unseren Kindern für immer, damit wir alle Worte dieser Weisung tun",
+         "ref": "DEU.29.29",
+         "role": "Das Offenbarte"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "DEU.29.29",
+          "note": "Was mit dem Verborgenen gemeint ist, sagt der Vers nicht."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
