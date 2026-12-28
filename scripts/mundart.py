@@ -94,11 +94,13 @@ _ZIEL_R4 = {"zügnis": "züügnis", "zügnisse": "züügnisse", "ellei": "elei",
 _ERGAENZT["2 (2026-12-28)"] = "böim abzele uusrächne zuekumft"   # aus der Prüfung von 3. Mose
 # Abgleich über alle Bücher nach der ersten Übersetzungsrunde: Formen, die das Regelwerk schon entscheidet
 _ERGAENZT["2 (2026-12-28, Abgleich)"] = ("brueder berg berge greber prophetegreber gescht reie reiefolg chünig ehner forcht schwer "
-                                         "mazedonie stah will müesse naagjagt naajage")
+                                         "mazedonie stah will müesse naagjagt naajage "
+                                         "näbe beziet erliichterig erliichterige zmitts naahuet philischter zeerscht versteckted iren")
 _ZIEL_ABGLEICH = {"brueder": "brüeder", "berg": "bärg", "berge": "bärge", "greber": "gräber", "prophetegreber": "prophetegräber",
                   "gescht": "gäscht", "reie": "reihe", "reiefolg": "reihefolg", "chünig": "chönig", "ehner": "eher",
                   "forcht": "furcht", "schwer": "schwär", "mazedonie": "makedonie", "stah": "staa", "will": "wott / wil", "müesse": "müese",
-                  "naagjagt": "nachegjagt", "naajage": "nachejage"}
+                  "naagjagt": "nachegjagt", "naajage": "nachejage",
+                  "näbe": "näbed", "beziet": "bezieht", "erliichterig": "erliechterig", "erliichterige": "erliechterige", "zmitts": "zmitzt", "naahuet": "nachhuet", "philischter": "philister", "zeerscht": "zerscht", "versteckted": "verstecked", "iren": "ire"}
 # Vergleich mit echten Züritüütsch-Texten (2026-12-28, docs/ZUERITUEUETSCH.md «Festlegungen aus dem Vergleich»): eine Form je Wort.
 # Ganze Wortfamilien stehen in STAEMME.
 _ZIEL_VERGLEICH = {
@@ -206,6 +208,8 @@ STAEMME = [
     (r"([Ss])chwüür", r"\1chwür", "Gschwür, Schwür"),
     (r"([Rr])u(?:hig|eig)", r"\1uehig", "ruehig, beruehige"),
     (r"([Tt])rett(?=ig|ne\b)", r"\1rätt", "überträttig"),
+    (r"([Tt])räit\b", r"\1reit", "treit, überträit → übertreit"),
+    (r"\b([Ss])chwiger(?=sohn|söhn|tocht|töcht|mueter|muetter|vat|elt)", r"\1chwieger", "Schwieger-"),
     (r"(\b|Öl|öl|Tempel|Wii)([Bb])erg(?=predig|land|e?\b)", r"\1\2ärg", "Bärg, Ölbärg"),
 ]
 ABGLEICH = [
@@ -219,6 +223,12 @@ ABGLEICH = [
     (re.compile(r"\b([Vv]o|[Zz]u|[Aa]|[Ii]) eme\b"), lambda m: {"vo": "vomene", "zu": "zumene", "a": "amene", "i": "imene"}[m.group(1).lower()] if m.group(1).islower()
         else {"vo": "Vomene", "zu": "Zumene", "a": "Amene", "i": "Imene"}[m.group(1).lower()], "2 Artikel", "vomene, zumene, amene, imene"),
     (re.compile(r"\bnere\b"), "ere", "2 Artikel", "vo ere, i ere, zu ere"),
+    (re.compile(r"\b([Ii])n (?=\[\[)"), r"\1 ", "2 Artikel", "i [[Stelle]]"),
+    (re.compile(r"\b([Ww])äg em\b"), r"\1äge em", "3 Wortschatz", "wäge em"),
+    (re.compile(r"\b([Ss]) (hebräisch|griechisch|aramäisch)e (?=[A-ZÄÖÜ])"), r"\1 \2 ", "2 Adjektiv", "s hebräisch Wort"),
+    (re.compile(r"\b([Ee])ntgäge choo\b"), r"\1ntgägechoo", "2 Richtungswörter", "entgägechoo"),
+    (re.compile(r"\b([Gg])ang ich\b"), r"\1aan ich", "2 Verb", "gaan ich"),
+    (re.compile(r"\b([Ii])ch gang\b"), r"\1ch gaa", "2 Verb", "ich gaa"),
     (re.compile(r"\b([Ii])n ere (?=(?:[a-zäöü]+ )?[A-ZÄÖÜ])"), r"\1 ere ", "2 Artikel", "i ere"),
     (re.compile(r"\b([Aa]) s(?= [A-Za-zÄÖÜäöü«‹])"), r"\1s", "2 Artikel", "as (an das), is (in das)"),
     (re.compile(r"\b([Ii]) s(?= [A-ZÄÖÜ])"), r"\1s", "2 Artikel", "as (an das), is (in das)"),
