@@ -1,0 +1,126 @@
+{
+ "id": "CORE-2SA-002-008-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.2.8-2SA.2.11",
+ "target": "TU-2SA-002-008-011",
+ "core_de": "Abner, der Heerführer Sauls, bringt Sauls Sohn Isch-Boschet nach Mahanaim und macht ihn zum König über ganz Israel; nur das Haus Juda steht hinter David, der in Hebron König ist.",
+ "gist_de": "Abner, der Heerführer Sauls, macht Sauls Sohn Isch-Boschet zum König über Israel; nur das Haus Juda steht hinter David.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Ein zweiter König",
+    "range": "2SA.2.8-2SA.2.11",
+    "elements": [
+     {
+      "label": "Abner, der Heerführer Sauls, bringt Isch-Boschet nach Mahanaim hinüber",
+      "ref": "2SA.2.8",
+      "role": "Vorgeschichte"
+     },
+     {
+      "label": "Er macht ihn zum König über Gilead, die Aschuriter, Jesreel, Efraim, Benjamin und ganz Israel",
+      "ref": "2SA.2.9",
+      "role": "Einsetzung"
+     },
+     {
+      "label": "Zwei Könige nebeneinander",
+      "ref": "2SA.2.10-2SA.2.11",
+      "role": "Ergebnis",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "text_forms": [
+      {
+       "ref": "2SA.2.8",
+       "note": "Der Bericht der United Bible Societies hält «Ischbaal» für die ursprüngliche Form des Namens; der Lesetext folgt dem hebräischen Text."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Isch-Boschet ↔ David",
+    "range": "2SA.2.10-2SA.2.11",
+    "elements": [
+     {
+      "label": "Isch-Boschet, der Sohn Sauls: König über Israel ↔ David: König über das Haus Juda, das als einziges hinter ihm steht",
+      "ref": "2SA.2.10-2SA.2.11",
+      "role": "Gebiet"
+     },
+     {
+      "label": "regiert zwei Jahre ↔ sieben Jahre und sechs Monate König in Hebron",
+      "ref": "2SA.2.10-2SA.2.11",
+      "role": "Dauer"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "ref": "2SA.2.10-2SA.2.11",
+       "note": "Der Text nennt für Isch-Boschet zwei Jahre, für David in Hebron sieben Jahre und sechs Monate; wie sich die beiden Zeiten zueinander verhalten, sagt er nicht."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.2.8-2SA.2.9",
+   "text_de": "Abner, der Heerführer Sauls, bringt Isch-Boschet, den Sohn Sauls, nach Mahanaim und macht ihn zum König über ganz Israel.",
+   "reason_de": "Das zweite Königtum entsteht (Kriterien 1 und 3).",
+   "keywords": [
+    "machte ihn zum König",
+    "über ganz Israel"
+   ]
+  },
+  {
+   "reference": "2SA.2.10-2SA.2.11",
+   "text_de": "Isch-Boschet regiert zwei Jahre über Israel; das Haus Juda steht hinter David, der in Hebron sieben Jahre und sechs Monate König ist.",
+   "reason_de": "Die beiden Könige nebeneinander (Kriterien 1 und 2).",
+   "keywords": [
+    "Nur das Haus Juda stand hinter David",
+    "sieben Jahre und sechs Monate"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wer die Aschuriter (2,9) sind – unsicher; Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-SAUL"
+ ],
+ "places": [
+  "FIG-ORT-MAHANAIM",
+  "FIG-ORT-HEBRON",
+  "FIG-ORT-GILEAD"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.2.8-2SA.2.11",
+   "fingerprint": "2cab72f97644b202"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

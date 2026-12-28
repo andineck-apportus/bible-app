@@ -1,0 +1,182 @@
+{
+ "id": "CORE-2SA-002-024-032",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.2.24-2SA.2.32",
+ "target": "TU-2SA-002-024-032",
+ "core_de": "Abner fragt Joab, ob das Schwert ewig fressen soll; Joab stösst ins Horn, und das Volk jagt Israel nicht mehr nach. Abner kommt nach Mahanaim, Asaël wird in Betlehem begraben, und Joab kommt nach Hebron.",
+ "gist_de": "Abner fragt Joab, ob das Schwert ewig fressen soll; Joab stösst ins Horn, und das Volk jagt Israel nicht mehr nach.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Verfolgung – Ruf – Horn – Heimweg",
+    "range": "2SA.2.24-2SA.2.32",
+    "elements": [
+     {
+      "label": "Joab und Abischai jagen Abner nach, bis zum Hügel Amma, als die Sonne untergegangen ist",
+      "ref": "2SA.2.24",
+      "role": "Verfolgung"
+     },
+     {
+      "label": "Die Nachkommen Benjamins sammeln sich hinter Abner auf einem Hügel",
+      "ref": "2SA.2.25",
+      "role": "Aufstellung"
+     },
+     {
+      "label": "Abner ruft Joab zu, und Joab antwortet",
+      "ref": "2SA.2.26-2SA.2.27",
+      "role": "Wortwechsel",
+      "child": "s2"
+     },
+     {
+      "label": "Joab stösst ins Horn; das ganze Volk bleibt stehen und kämpft nicht mehr",
+      "ref": "2SA.2.28",
+      "role": "Ende der Verfolgung"
+     },
+     {
+      "label": "Heimweg und Tote beider Seiten",
+      "ref": "2SA.2.29-2SA.2.32",
+      "role": "Ausgang",
+      "child": "s3"
+     }
+    ],
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Frage → Schwur",
+    "range": "2SA.2.26-2SA.2.27",
+    "elements": [
+     {
+      "label": "Abner: Soll das Schwert ewig fressen? Wie lange noch sagst du dem Volk nicht, dass es von seinen Brüdern ablassen soll?",
+      "ref": "2SA.2.26",
+      "role": "Fragen"
+     },
+     {
+      "label": "Joab: So wahr Gott lebt, wenn du nichts gesagt hättest, dann hätte das Volk erst am Morgen abgelassen",
+      "ref": "2SA.2.27",
+      "role": "Antwort"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.2.26"
+       ],
+       "who": "Abner",
+       "to": "Joab"
+      },
+      {
+       "refs": [
+        "2SA.2.27"
+       ],
+       "who": "Joab",
+       "to": "Abner"
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.2.22",
+        "2SA.2.26",
+        "2SA.2.27"
+       ],
+       "word": "Bruder, Brüder",
+       "role": "Abner nennt Joab Asaëls Bruder; danach nennen Abner und Joab die Kämpfenden der beiden Seiten Brüder"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "2SA.2.27",
+       "note": "Der Satz lässt sich auch so verstehen: Ohne Abners Vorschlag in [[2SA.2.14]] hätte das Volk schon am Morgen abgelassen."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "contrast",
+    "subtype": "Abner ↔ Joab",
+    "range": "2SA.2.29-2SA.2.32",
+    "elements": [
+     {
+      "label": "Abner geht mit seinen Männern die ganze Nacht durch die Araba und über den Jordan nach Mahanaim ↔ Joab geht mit seinen Männern die ganze Nacht hindurch nach Hebron",
+      "ref": "2SA.2.29-2SA.2.32",
+      "role": "Weg"
+     },
+     {
+      "label": "aus Benjamin und von Abners Männern dreihundertsechzig Mann erschlagen ↔ von den Knechten Davids fehlen neunzehn Mann und Asaël",
+      "ref": "2SA.2.30-2SA.2.31",
+      "role": "Tote"
+     },
+     {
+      "label": "Asaël wird im Grab seines Vaters in Betlehem begraben",
+      "ref": "2SA.2.32",
+      "role": "Begräbnis"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.2.24-2SA.2.28",
+   "text_de": "Bei Sonnenuntergang fragt Abner Joab, ob das Schwert ewig fressen soll; Joab stösst ins Horn, und das ganze Volk bleibt stehen und kämpft nicht mehr.",
+   "reason_de": "Wendepunkt: Die Verfolgung hört auf (Kriterien 1 und 2).",
+   "keywords": [
+    "Soll das Schwert ewig fressen",
+    "Joab stiess ins Horn",
+    "kämpften nicht mehr"
+   ]
+  },
+  {
+   "reference": "2SA.2.29-2SA.2.32",
+   "text_de": "Abner geht nach Mahanaim und Joab nach Hebron; von den Knechten Davids fehlen 19 Mann und Asaël, der in Betlehem begraben wird, von der anderen Seite sind 360 Mann erschlagen.",
+   "reason_de": "Ausgang des Tages mit den Toten beider Seiten (Kriterium 3).",
+   "keywords": [
+    "neunzehn Mann und Asaël",
+    "dreihundertsechzig Mann",
+    "im Grab seines Vaters"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Lage des Hügels Amma und des Bitron (2,24.29) – Ortsangaben",
+  "Ob Joab in 2,27 Abners Ruf oder den Vorschlag aus 2,14 meint – offen; Entscheid beim Vers"
+ ],
+ "persons": [],
+ "places": [
+  "FIG-ORT-MAHANAIM",
+  "FIG-ORT-JORDAN",
+  "FIG-ORT-BETLEHEM",
+  "FIG-ORT-HEBRON"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.2.24-2SA.2.32",
+   "fingerprint": "c1bdcb721b4947a6"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "id": "CORE-2SA-001-001-010",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.1.1-2SA.1.10",
+ "target": "TU-2SA-001-001-010",
+ "core_de": "Nach dem Tod Sauls kommt ein Mann aus dem Lager Israels zu David nach Ziklag und meldet ihm, dass Saul und Jonatan tot sind; er sagt, er habe Saul auf dessen eigenes Wort hin getötet, und bringt David Sauls Diadem und Armspange.",
+ "gist_de": "Ein Mann aus dem Lager Israels meldet David, dass Saul und Jonatan tot sind; er sagt, Saul habe ihn gebeten, ihn zu töten, und er habe es getan.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Drei Fragen Davids, drei Antworten",
+    "range": "2SA.1.1-2SA.1.10",
+    "elements": [
+     {
+      "label": "Ein Mann aus dem Lager kommt nach Ziklag, die Kleider zerrissen und Erde auf dem Kopf, und verneigt sich vor David",
+      "ref": "2SA.1.1-2SA.1.2",
+      "role": "Ankunft"
+     },
+     {
+      "label": "Woher kommst du? → Aus dem Lager Israels bin ich entkommen",
+      "ref": "2SA.1.3",
+      "role": "erste Frage"
+     },
+     {
+      "label": "Was ist geschehen? → Das Volk ist geflohen, viele sind gefallen, auch Saul und sein Sohn Jonatan sind tot",
+      "ref": "2SA.1.4",
+      "role": "zweite Frage"
+     },
+     {
+      "label": "Woher weisst du das? → Der Mann erzählt, was er auf dem Berg Gilboa getan habe",
+      "ref": "2SA.1.5-2SA.1.10",
+      "role": "dritte Frage",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.1.3",
+        "2SA.1.4",
+        "2SA.1.5"
+       ],
+       "who": "FIG-DAVID",
+       "to": "ein Mann aus dem Lager, ein Amalekiter"
+      },
+      {
+       "refs": [
+        "2SA.1.3",
+        "2SA.1.4",
+        "2SA.1.6-2SA.1.10"
+       ],
+       "who": "der Amalekiter",
+       "to": "FIG-DAVID"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.31.1-1SA.31.6"
+       ],
+       "note": "Dort erzählt der Erzähler selbst von Sauls Tod."
+      },
+      {
+       "refs": [
+        "1SA.30.17"
+       ],
+       "note": "Davids Sieg über Amalek, von dem er zurückgekehrt ist; auch der Bote ist ein Amalekiter."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "sequence",
+    "subtype": "Was der Amalekiter erzählt",
+    "range": "2SA.1.6-2SA.1.10",
+    "elements": [
+     {
+      "label": "Saul stützt sich auf seinen Speer; Streitwagen und Reiter sind dicht hinter ihm",
+      "ref": "2SA.1.6",
+      "role": "Lage"
+     },
+     {
+      "label": "Saul ruft den Mann und fragt, wer er sei; er ist ein Amalekiter",
+      "ref": "2SA.1.7-2SA.1.8",
+      "role": "Begegnung"
+     },
+     {
+      "label": "Saul sagt: «Tritt doch zu mir heran und töte mich!»",
+      "ref": "2SA.1.9",
+      "role": "Bitte"
+     },
+     {
+      "label": "Der Mann tötet ihn; er habe gewusst, dass Saul nach seinem Fall nicht am Leben bleiben würde",
+      "ref": "2SA.1.10",
+      "role": "Tat nach eigener Aussage"
+     },
+     {
+      "label": "Er nimmt Diadem und Armspange und bringt sie David",
+      "ref": "2SA.1.10",
+      "role": "Beleg"
+     }
+    ],
+    "features": {
+     "stance": [
+      {
+       "ref": "2SA.1.6-2SA.1.10",
+       "note": "Bericht des Amalekiters, nicht des Erzählers. In [[1SA.31.4]] stürzt sich Saul in sein eigenes Schwert. Der Text sagt hier nicht, ob der Mann die Wahrheit sagt."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.1.1-2SA.1.4",
+   "text_de": "Am dritten Tag kommt ein Mann mit zerrissenen Kleidern und Erde auf dem Kopf aus dem Lager zu David nach Ziklag und meldet: Das Volk ist aus der Schlacht geflohen, viele sind gefallen, auch Saul und Jonatan sind tot.",
+   "reason_de": "Die Nachricht, von der das Kapitel ausgeht (Kriterien 1 und 3).",
+   "keywords": [
+    "Aus dem Lager Israels bin ich entkommen",
+    "Saul und sein Sohn Jonatan sind tot"
+   ]
+  },
+  {
+   "reference": "2SA.1.5-2SA.1.10",
+   "text_de": "Auf Davids Frage, woher er das wisse, erzählt der Mann, ein Amalekiter, Saul habe ihm auf dem Berg Gilboa gesagt, er solle ihn töten, und er habe es getan; Sauls Diadem und Armspange hat er David gebracht.",
+   "reason_de": "Die Aussage, nach der David über den Mann urteilt (Kriterien 1 und 2).",
+   "keywords": [
+    "Tritt doch zu mir heran und töte mich",
+    "Da trat ich zu ihm heran und tötete ihn",
+    "das Diadem"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass [[1SA.31.4]] Sauls Tod anders erzählt – steht in structure, nicht in der Zusammenfassung",
+  "Der Krampf, der Saul gepackt hat (1,9) – Einzelheit; die Bedeutung des Wortes ist unsicher, Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-SAUL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.1.1-2SA.1.10",
+   "fingerprint": "57076f2a70fbfb7d"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

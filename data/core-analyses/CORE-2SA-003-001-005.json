@@ -1,0 +1,166 @@
+{
+ "id": "CORE-2SA-003-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.3.1-2SA.3.5",
+ "target": "TU-2SA-003-001-005",
+ "core_de": "Im langen Krieg zwischen dem Haus Sauls und dem Haus Davids wird David immer stärker und das Haus Sauls immer schwächer; in Hebron werden David sechs Söhne geboren.",
+ "gist_de": "Der Krieg zwischen dem Haus Sauls und dem Haus Davids dauert lange; David wird immer stärker, und in Hebron werden ihm sechs Söhne geboren.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Krieg – Söhne",
+    "range": "2SA.3.1-2SA.3.5",
+    "elements": [
+     {
+      "label": "Der Krieg zwischen dem Haus Sauls und dem Haus Davids dauert lange",
+      "ref": "2SA.3.1",
+      "role": "Krieg",
+      "child": "s2"
+     },
+     {
+      "label": "In Hebron werden David Söhne geboren",
+      "ref": "2SA.3.2-2SA.3.5",
+      "role": "Söhne",
+      "child": "s3"
+     }
+    ],
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Haus Davids ↔ Haus Sauls",
+    "range": "2SA.3.1",
+    "elements": [
+     {
+      "label": "David wird immer stärker",
+      "ref": "2SA.3.1",
+      "role": "Haus Davids"
+     },
+     {
+      "label": "Das Haus Sauls wird immer schwächer",
+      "ref": "2SA.3.1",
+      "role": "Haus Sauls"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "numbered",
+    "subtype": "Der Erste bis der Sechste, je mit der Mutter",
+    "range": "2SA.3.2-2SA.3.5",
+    "elements": [
+     {
+      "label": "Der Erstgeborene: Amnon, von Ahinoam aus Jesreel",
+      "ref": "2SA.3.2",
+      "role": "eins"
+     },
+     {
+      "label": "Der Zweite: Kilab, von Abigajil, der Frau Nabals aus Karmel",
+      "ref": "2SA.3.3",
+      "role": "zwei"
+     },
+     {
+      "label": "Der Dritte: Absalom, der Sohn Maachas, der Tochter des Königs Talmai von Geschur",
+      "ref": "2SA.3.3",
+      "role": "drei"
+     },
+     {
+      "label": "Der Vierte: Adonija, der Sohn Haggits",
+      "ref": "2SA.3.4",
+      "role": "vier"
+     },
+     {
+      "label": "Der Fünfte: Schefatja, der Sohn Abitals",
+      "ref": "2SA.3.4",
+      "role": "fünf"
+     },
+     {
+      "label": "Der Sechste: Jitream, von Egla, der Frau Davids",
+      "ref": "2SA.3.5",
+      "role": "sechs"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "1CH.3.1-1CH.3.4"
+       ],
+       "note": "Parallelfassung der Liste; der zweite Sohn heisst dort Daniel."
+      },
+      {
+       "refs": [
+        "2SA.13.1",
+        "2SA.15.10",
+        "1KI.1.5"
+       ],
+       "note": "Von Amnon, Absalom und Adonija wird später weiter erzählt."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.3.1",
+   "text_de": "Der Krieg zwischen dem Haus Sauls und dem Haus Davids dauert lange; David wird immer stärker, das Haus Sauls immer schwächer.",
+   "reason_de": "Überschrift über das, was folgt (Kriterien 1 und 2).",
+   "keywords": [
+    "David wurde immer stärker",
+    "immer schwächer"
+   ]
+  },
+  {
+   "reference": "2SA.3.2-2SA.3.5",
+   "text_de": "In Hebron werden David sechs Söhne geboren: Amnon, Kilab, Absalom, Adonija, Schefatja und Jitream.",
+   "reason_de": "Die Reihe mit allen Gliedern, jeder Sohn mit seiner Mutter (Kriterien 1 und 2).",
+   "keywords": [
+    "Amnon",
+    "Absalom",
+    "Adonija",
+    "Diese wurden David in Hebron geboren"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Nabal (3,3) und der Name des Königs von Geschur (3,3) – Nebenangaben"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-SAUL",
+  "FIG-AMNON",
+  "FIG-ABSALOM"
+ ],
+ "places": [
+  "FIG-ORT-HEBRON"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.3.1-2SA.3.5",
+   "fingerprint": "a5f8dee272bf23e2"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

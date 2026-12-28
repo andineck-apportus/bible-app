@@ -1,0 +1,187 @@
+{
+ "id": "CORE-2SA-005-011-016",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.5.11-2SA.5.16",
+ "target": "TU-2SA-005-011-016",
+ "core_de": "Hiram, der König von Tyrus, schickt Zedernholz und Handwerker, die für David ein Haus bauen; David erkennt, dass JHWH ihn zum König über Israel bestimmt und sein Königtum um Israels willen erhöht hat, und in Jerusalem werden ihm noch weitere Söhne und Töchter geboren.",
+ "gist_de": "Handwerker des Königs Hiram von Tyrus bauen für David ein Haus, und David erkennt, dass JHWH ihn zum König bestimmt und sein Königtum um Israels willen erhöht hat.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Haus – Erkenntnis – Familie",
+    "range": "2SA.5.11-2SA.5.16",
+    "elements": [
+     {
+      "label": "Hiram schickt Boten, Zedernholz, Zimmerleute und Steinmetze; sie bauen für David ein Haus",
+      "ref": "2SA.5.11",
+      "role": "Haus"
+     },
+     {
+      "label": "David erkennt: JHWH hat ihn zum König bestimmt und sein Königtum um seines Volkes Israel willen erhöht",
+      "ref": "2SA.5.12",
+      "role": "Erkenntnis"
+     },
+     {
+      "label": "David nimmt sich noch weitere Nebenfrauen und Frauen aus Jerusalem; ihm werden Söhne und Töchter geboren",
+      "ref": "2SA.5.13",
+      "role": "Familie"
+     },
+     {
+      "label": "Die Namen der in Jerusalem Geborenen",
+      "ref": "2SA.5.14-2SA.5.16",
+      "role": "Liste",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "2SA.7.1-2SA.7.2"
+       ],
+       "note": "Dort wohnt David in einem Haus aus Zedernholz."
+      },
+      {
+       "refs": [
+        "1CH.14.1-1CH.14.7"
+       ],
+       "note": "Parallelfassung mit weiteren Namen."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Elf Namen",
+    "range": "2SA.5.14-2SA.5.16",
+    "elements": [
+     {
+      "label": "Schammua",
+      "ref": "2SA.5.14"
+     },
+     {
+      "label": "Schobab",
+      "ref": "2SA.5.14"
+     },
+     {
+      "label": "Natan",
+      "ref": "2SA.5.14"
+     },
+     {
+      "label": "Salomo",
+      "ref": "2SA.5.14"
+     },
+     {
+      "label": "Jibhar",
+      "ref": "2SA.5.15"
+     },
+     {
+      "label": "Elischua",
+      "ref": "2SA.5.15"
+     },
+     {
+      "label": "Nefeg",
+      "ref": "2SA.5.15"
+     },
+     {
+      "label": "Jafia",
+      "ref": "2SA.5.15"
+     },
+     {
+      "label": "Elischama",
+      "ref": "2SA.5.16"
+     },
+     {
+      "label": "Eljada",
+      "ref": "2SA.5.16"
+     },
+     {
+      "label": "Elifelet",
+      "ref": "2SA.5.16"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "2SA.3.2-2SA.3.5"
+       ],
+       "note": "Die Liste der Söhne, die in Hebron geboren wurden; dort sind die Mütter genannt, hier nicht."
+      },
+      {
+       "refs": [
+        "1CH.3.5-1CH.3.8"
+       ],
+       "note": "Weitere Fassung der Liste."
+      },
+      {
+       "refs": [
+        "2SA.12.24"
+       ],
+       "note": "Von Salomos Geburt erzählt das Buch später."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.5.11-2SA.5.12",
+   "text_de": "Hiram schickt Boten, Zedernholz und Handwerker, und sie bauen für David ein Haus; David erkennt, dass JHWH sein Königtum um seines Volkes Israel willen erhöht hat.",
+   "reason_de": "Davids Einsicht trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "Zedernholz",
+    "um seines Volkes Israel willen erhöht"
+   ]
+  },
+  {
+   "reference": "2SA.5.13-2SA.5.16",
+   "text_de": "David nimmt sich noch weitere Nebenfrauen und Frauen aus Jerusalem, und ihm werden noch weitere Söhne und Töchter geboren; elf Namen aus Jerusalem werden genannt.",
+   "reason_de": "Die Liste als Gegenstück zu den Söhnen in Hebron (Kriterium 3).",
+   "keywords": [
+    "noch weitere Söhne und Töchter",
+    "Natan und Salomo"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die elf Namen im Einzelnen – in der Zusammenfassung nur Natan und Salomo, alle in structure"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-GOTT",
+  "FIG-SALOMO"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM",
+  "FIG-ORT-TYRUS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.5.11-2SA.5.16",
+   "fingerprint": "0d8632b1959dba3b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
