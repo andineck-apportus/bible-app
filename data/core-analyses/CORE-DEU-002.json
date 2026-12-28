@@ -30,7 +30,7 @@
     "range": "DEU.2.1-DEU.2.37",
     "elements": [
      {
-      "label": "Seir, Moab und Ammon: JHWH hat es den Nachkommen Esaus und Lots als Besitz gegeben",
+      "label": "Seir, Moab und Ammon: JHWH hat das Land den Nachkommen Esaus und Lots als Besitz gegeben",
       "ref": "DEU.2.1-DEU.2.23",
       "role": "Kein Land davon für Israel",
       "child": "s2"
@@ -121,7 +121,7 @@
     "range": "DEU.2.24-DEU.2.37",
     "elements": [
      {
-      "label": "JHWH hat Sihon in Israels Hand gegeben",
+      "label": "JHWH hat Sihon in Israels Hand gegeben; Israel soll mit ihm kämpfen und das Land in Besitz nehmen",
       "ref": "DEU.2.24-DEU.2.25",
       "role": "Befehl"
      },
@@ -197,28 +197,168 @@
  "basis": [
   {
    "record": "CORE-DEU-002-001-008",
-   "fingerprint": "a649cdf2dfb0ae0f"
+   "fingerprint": "20bce6e8e8eac81c"
   },
   {
    "record": "CORE-DEU-002-009-015",
-   "fingerprint": "5f66dd7f419e7334"
+   "fingerprint": "1c0be47b715324ad"
   },
   {
    "record": "CORE-DEU-002-016-023",
-   "fingerprint": "fe6f658b54c7a8c7"
+   "fingerprint": "c45524bb4e52da06"
   },
   {
    "record": "CORE-DEU-002-024-031",
-   "fingerprint": "d897b99946760733"
+   "fingerprint": "8d420c0db57048c3"
   },
   {
    "record": "CORE-DEU-002-032-037",
    "fingerprint": "5bd8f83842cf6404"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle fünf Abschnitte haben ein Glied in der Struktur und stehen in der Zusammenfassung; der Gegensatz zwischen den drei Ländern und Sihon ist im Text belegt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur: Das Glied «Befehl» (2,24–25) enthielt keinen Befehl; ergänzt, dass Israel kämpfen und das Land in Besitz nehmen soll",
+   "Struktur: «es» ohne Bezug → «das Land»",
+   "Zusammenfassung in beiden Sprachen: «Dann gab er» → «JHWH gab», der Text hat hier kein «dann»"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "contrast",
+       "subtype": "nicht gegeben ↔ ausgeliefert",
+       "range": "DEU.2.1-DEU.2.37",
+       "elements": [
+        {
+         "label": "Seir, Moab und Ammon: JHWH hat es den Nachkommen Esaus und Lots als Besitz gegeben",
+         "ref": "DEU.2.1-DEU.2.23",
+         "role": "Kein Land davon für Israel",
+         "child": "s2"
+        },
+        {
+         "label": "Sihon und sein Land",
+         "ref": "DEU.2.24-DEU.2.37",
+         "role": "In Israels Hand",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "DEU.2.1-DEU.2.37"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "als Besitz gegeben",
+          "refs": [
+           "DEU.2.5",
+           "DEU.2.9",
+           "DEU.2.19"
+          ],
+          "role": "begründet die drei Verbote"
+         },
+         {
+          "word": "in Besitz nehmen",
+          "refs": [
+           "DEU.2.24",
+           "DEU.2.31"
+          ],
+          "role": "Auftrag erst gegenüber Sihon"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "NUM.21.4-NUM.21.31"
+          ],
+          "kind": "Parallelfassung",
+          "note": "Den Weg um Edom und den Sieg über Sihon erzählt auch [[NUM.21.4-NUM.21.31]]."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "sequence",
+       "subtype": "an Seir, Moab und Ammon vorbei",
+       "range": "DEU.2.1-DEU.2.23",
+       "elements": [
+        {
+         "label": "kein Streit mit den Nachkommen Esaus; Nahrung und Wasser kaufen",
+         "ref": "DEU.2.1-DEU.2.8",
+         "role": "Seir"
+        },
+        {
+         "label": "nicht bedrängen, kein Kampf; dann durch das Tal Sered",
+         "ref": "DEU.2.9-DEU.2.13",
+         "role": "Moab"
+        },
+        {
+         "label": "Nach achtunddreissig Jahren ist die ganze Generation der Kriegsleute gestorben",
+         "ref": "DEU.2.14-DEU.2.16",
+         "role": "Einschnitt"
+        },
+        {
+         "label": "nicht bedrängen, kein Streit",
+         "ref": "DEU.2.17-DEU.2.23",
+         "role": "Ammon"
+        }
+       ],
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "sequence",
+       "subtype": "der Krieg gegen Sihon",
+       "range": "DEU.2.24-DEU.2.37",
+       "elements": [
+        {
+         "label": "JHWH hat Sihon in Israels Hand gegeben",
+         "ref": "DEU.2.24-DEU.2.25",
+         "role": "Befehl"
+        },
+        {
+         "label": "Mose lässt Worte des Friedens sagen; Sihon will Israel nicht durchziehen lassen",
+         "ref": "DEU.2.26-DEU.2.31",
+         "role": "Angebot und Weigerung"
+        },
+        {
+         "label": "Israel schlägt Sihon und weiht seine Städte dem Bann; dem Land der Ammoniter nähert es sich nicht",
+         "ref": "DEU.2.32-DEU.2.37",
+         "role": "Sieg"
+        }
+       ],
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

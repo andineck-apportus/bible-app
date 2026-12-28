@@ -28,7 +28,7 @@
       "role": "Mose"
      },
      {
-      "label": "Die Stämme sollen weise, verständige und erfahrene Männer bringen",
+      "label": "Die Israeliten sollen für ihre Stämme weise, verständige und erfahrene Männer bringen",
       "ref": "DEU.1.13",
       "role": "Moses Vorschlag"
      },
@@ -218,9 +218,185 @@
    "fingerprint": "8becf5586401f506"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Last, Vorschlag, Zustimmung, Einsetzung und Befehle stimmen in Reihenfolge und Zuordnung; der Wunsch in 1,11 steht als Wunsch. Zitate und Verweise auf [[EXO.18.17-EXO.18.26]] und [[NUM.11.14]] am Text geprüft. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur, 1,13: Die Israeliten bringen Männer für ihre Stämme, nicht «die Stämme» bringen sie"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Last – Vorschlag – Zustimmung – Einsetzung – Befehle",
+       "range": "DEU.1.9-DEU.1.18",
+       "elements": [
+        {
+         "label": "Er kann das Volk nicht allein tragen, das JHWH so zahlreich gemacht hat wie die Sterne des Himmels",
+         "ref": "DEU.1.9-DEU.1.12",
+         "role": "Mose"
+        },
+        {
+         "label": "Die Stämme sollen weise, verständige und erfahrene Männer bringen",
+         "ref": "DEU.1.13",
+         "role": "Moses Vorschlag"
+        },
+        {
+         "label": "Sie finden den Vorschlag gut",
+         "ref": "DEU.1.14",
+         "role": "Die Israeliten"
+        },
+        {
+         "label": "Er setzt Oberhäupter, Vorsteher und Aufseher ein",
+         "ref": "DEU.1.15",
+         "role": "Mose",
+         "child": "s2"
+        },
+        {
+         "label": "Er befiehlt ihnen, gerecht zu richten",
+         "ref": "DEU.1.16-DEU.1.17",
+         "role": "Mose zu den Richtern",
+         "child": "s3"
+        },
+        {
+         "label": "Er befiehlt alles, was sie tun sollen",
+         "ref": "DEU.1.18",
+         "role": "Mose zum Volk"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-MOSE",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "DEU.1.9-DEU.1.13",
+           "DEU.1.18"
+          ]
+         },
+         {
+          "who": "FIG-GRUPPE-ISRAEL",
+          "to": "FIG-MOSE",
+          "refs": [
+           "DEU.1.14"
+          ]
+         },
+         {
+          "who": "FIG-MOSE",
+          "to": "die Richter",
+          "refs": [
+           "DEU.1.16-DEU.1.17"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Wunsch",
+          "ref": "DEU.1.11",
+          "note": "JHWH möge noch tausendmal so viele hinzufügen und sie segnen: ein Wunsch, den Mose auf die Zusage JHWHs stützt."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "EXO.18.17-EXO.18.26"
+          ],
+          "kind": "Parallelfassung",
+          "note": "In [[EXO.18.17-EXO.18.26]] gibt Moses Schwiegervater den Rat, Vorsteher einzusetzen; hier erzählt Mose nur von seinem eigenen Vorschlag."
+         },
+         {
+          "refs": [
+           "NUM.11.14"
+          ],
+          "kind": "Bezug",
+          "note": "«Ich kann dieses ganze Volk nicht allein tragen» sagt Mose in [[NUM.11.14]] zu JHWH."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "tree",
+       "subtype": "wen Mose einsetzt",
+       "range": "DEU.1.15",
+       "elements": [
+        {
+         "label": "weise und erfahrene Männer aus den Stämmen",
+         "ref": "DEU.1.15",
+         "role": "Oberhäupter"
+        },
+        {
+         "label": "über tausend, über hundert, über fünfzig und über zehn",
+         "ref": "DEU.1.15",
+         "role": "Vorsteher"
+        },
+        {
+         "label": "für die Stämme",
+         "ref": "DEU.1.15",
+         "role": "Aufseher"
+        }
+       ],
+       "features": {
+        "numbers": [
+         {
+          "ref": "DEU.1.15",
+          "note": "Tausend, hundert, fünfzig und zehn stehen so im Text, von oben nach unten."
+         }
+        ]
+       },
+       "visual": "tree",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "series",
+       "subtype": "was die Richter sollen",
+       "range": "DEU.1.16-DEU.1.17",
+       "elements": [
+        {
+         "label": "Streitfälle anhören und gerecht richten, zwischen Brüdern und beim Fremden",
+         "ref": "DEU.1.16",
+         "role": "Gerecht"
+        },
+        {
+         "label": "nicht auf die Person schauen, den Kleinen wie den Grossen anhören",
+         "ref": "DEU.1.17",
+         "role": "Ohne Ansehen"
+        },
+        {
+         "label": "sich vor niemandem scheuen → das Urteil ist Gottes Sache",
+         "ref": "DEU.1.17",
+         "role": "Ohne Scheu"
+        },
+        {
+         "label": "zu Mose bringen, er hört sie sich an",
+         "ref": "DEU.1.17",
+         "role": "Zu schwere Fälle"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
