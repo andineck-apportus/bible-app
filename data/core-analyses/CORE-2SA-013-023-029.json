@@ -1,0 +1,229 @@
+{
+ "id": "CORE-2SA-013-023-029",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.13.23-2SA.13.29",
+ "target": "TU-2SA-013-023-029",
+ "core_de": "Zwei volle Jahre später lädt Absalom alle Söhne des Königs zur Schafschur ein, bringt den König dazu, auch Amnon mitgehen zu lassen, und lässt ihn von seinen jungen Männern töten; die anderen Söhne des Königs fliehen.",
+ "gist_de": "Nach zwei Jahren lädt Absalom alle Söhne des Königs zur Schafschur ein und lässt dort seinen Bruder Amnon töten; die anderen Söhne des Königs fliehen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Einladung – Befehl – Tat – Flucht",
+    "range": "2SA.13.23-2SA.13.29",
+    "elements": [
+     {
+      "label": "Nach zwei vollen Jahren hat Absalom in Baal-Hazor Schafscherer und lädt alle Söhne des Königs ein",
+      "ref": "2SA.13.23",
+      "role": "Einladung"
+     },
+     {
+      "label": "Absalom redet mit dem König",
+      "ref": "2SA.13.24-2SA.13.27",
+      "role": "Gespräch",
+      "child": "s2"
+     },
+     {
+      "label": "Absalom befiehlt seinen jungen Männern, Amnon zu töten, sobald er es sagt",
+      "ref": "2SA.13.28",
+      "role": "Befehl",
+      "child": "s3"
+     },
+     {
+      "label": "Die jungen Männer tun mit Amnon, was Absalom befohlen hat",
+      "ref": "2SA.13.29",
+      "role": "Tat"
+     },
+     {
+      "label": "Alle Söhne des Königs steigen auf ihre Maultiere und fliehen",
+      "ref": "2SA.13.29",
+      "role": "Flucht"
+     }
+    ],
+    "features": {
+     "chronology": [
+      {
+       "ref": "2SA.13.23",
+       "note": "Zwei volle Jahre nach dem vorigen Abschnitt."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.13.22",
+        "2SA.13.32"
+       ],
+       "note": "Der Erzähler nennt Absaloms Hass, Jonadab nennt die Gewalt an Tamar als Anfang des Beschlusses."
+      },
+      {
+       "refs": [
+        "2SA.12.10"
+       ],
+       "note": "Dort sagt JHWH David an, dass das Schwert niemals von seinem Haus weichen wird."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Bitte – Nein – neue Bitte – Zusage",
+    "range": "2SA.13.24-2SA.13.27",
+    "elements": [
+     {
+      "label": "Absalom: Der König und seine Knechte sollen doch mit mir kommen",
+      "ref": "2SA.13.24",
+      "role": "erste Bitte"
+     },
+     {
+      "label": "Der König: Nein, wir wollen dir nicht zur Last fallen; er segnet Absalom",
+      "ref": "2SA.13.25",
+      "role": "Nein"
+     },
+     {
+      "label": "Absalom: Dann soll doch mein Bruder Amnon mit uns gehen",
+      "ref": "2SA.13.26",
+      "role": "zweite Bitte"
+     },
+     {
+      "label": "Der König: Warum soll er mit dir gehen?",
+      "ref": "2SA.13.26",
+      "role": "Rückfrage"
+     },
+     {
+      "label": "Absalom drängt ihn, und der König lässt Amnon und alle Söhne des Königs mit ihm gehen",
+      "ref": "2SA.13.27",
+      "role": "Zusage"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.13.24",
+        "2SA.13.26"
+       ],
+       "who": "FIG-ABSALOM",
+       "to": "FIG-DAVID"
+      },
+      {
+       "refs": [
+        "2SA.13.25",
+        "2SA.13.26"
+       ],
+       "who": "FIG-DAVID",
+       "to": "FIG-ABSALOM"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "2SA.13.27",
+       "note": "Eine längere Textfassung erzählt hier, dass Absalom ein Festmahl wie ein König machte; der Bericht der United Bible Societies zieht sie vor."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Wenn – dann",
+    "range": "2SA.13.28",
+    "elements": [
+     {
+      "label": "Wenn das Herz Amnons vom Wein froh ist und Absalom sagt: «Erschlagt Amnon!» → dann sollen die jungen Männer ihn töten",
+      "ref": "2SA.13.28",
+      "role": "Befehl"
+     },
+     {
+      "label": "Fürchtet euch nicht! Absalom hat es euch befohlen; seid stark und seid tapfere Männer!",
+      "ref": "2SA.13.28",
+      "role": "Zuspruch"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.13.28"
+       ],
+       "who": "FIG-ABSALOM",
+       "to": "seine jungen Männer"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.13.23-2SA.13.27",
+   "text_de": "Absalom hat Schafscherer und lädt die Söhne des Königs ein; er drängt den König, bis dieser auch Amnon mitgehen lässt.",
+   "reason_de": "Vorbereitung der Tat, zwei Jahre nach der Gewalt an Tamar (Kriterium 3).",
+   "keywords": [
+    "nach zwei vollen Jahren",
+    "dann soll doch mein Bruder Amnon mit uns gehen",
+    "Aber Absalom drängte ihn"
+   ]
+  },
+  {
+   "reference": "2SA.13.28-2SA.13.29",
+   "text_de": "Absalom befiehlt seinen jungen Männern, Amnon zu töten, wenn er vom Wein froh ist; sie tun es, und alle Söhne des Königs fliehen.",
+   "reason_de": "Höhepunkt und Ausgang (Kriterien 1 und 2).",
+   "keywords": [
+    "Erschlagt Amnon",
+    "wie es Absalom befohlen hatte",
+    "sie flohen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wo Baal-Hazor bei Efraim (13,23) genau liegt – Ortsangabe",
+  "Was hinter der Frage des Königs steht, warum Amnon mitgehen soll (13,26) – der Text sagt es nicht"
+ ],
+ "persons": [
+  "FIG-ABSALOM",
+  "FIG-AMNON",
+  "FIG-DAVID",
+  "FIG-SOEHNE-DAVIDS"
+ ],
+ "places": [
+  "FIG-ORT-BAAL-HAZOR"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.13.23-2SA.13.29",
+   "fingerprint": "74cf42b02f8512c5"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Einladung, Gespräch mit dem König, Befehl, Tat und Flucht stimmen mit 13,23–29 überein. Kernaussage, Momente und Struktur ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Mundart: «kei Angscht ha» → «kei Angscht haa», «ine s seit» → «s ine seit»",
+   "Personen und Orte aus dem Bildlexikon ergänzt: die Söhne Davids, Baal-Hazor"
+  ]
+ }
+}

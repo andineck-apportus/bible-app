@@ -1,0 +1,190 @@
+{
+ "id": "CORE-2SA-009-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.9.1-2SA.9.5",
+ "target": "TU-2SA-009-001-005",
+ "core_de": "David fragt, ob noch jemand vom Haus Sauls übrig ist, dem er um Jonatans willen Treue erweisen kann; Ziba, ein Knecht des Hauses Sauls, nennt einen Sohn Jonatans, der an den Füssen gelähmt ist, und David lässt ihn holen.",
+ "gist_de": "David sucht jemanden vom Haus Sauls, um ihm um Jonatans willen Treue zu erweisen; Ziba nennt ihm einen gelähmten Sohn Jonatans, und David lässt ihn holen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Frage – Gespräch mit Ziba – Sendung",
+    "range": "2SA.9.1-2SA.9.5",
+    "elements": [
+     {
+      "label": "David fragt, ob noch jemand vom Haus Sauls übrig geblieben ist, dem er um Jonatans willen Treue erweisen kann",
+      "ref": "2SA.9.1",
+      "role": "Frage"
+     },
+     {
+      "label": "Man ruft Ziba, einen Knecht des Hauses Sauls, zu David, und der König fragt ihn",
+      "ref": "2SA.9.2-2SA.9.4",
+      "role": "Gespräch",
+      "child": "s2"
+     },
+     {
+      "label": "König David lässt den Sohn Jonatans aus dem Haus Machirs in Lo-Dabar holen",
+      "ref": "2SA.9.5",
+      "role": "Sendung"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.9.1",
+        "2SA.9.3",
+        "2SA.9.7"
+       ],
+       "word": "Treue erweisen",
+       "role": "zweimal als Absicht gegenüber jemandem vom Haus Sauls, dann als Zusage an Mefi-Boschet"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.20.14-1SA.20.15"
+       ],
+       "note": "Dort bittet Jonatan David, seinem Haus diese Treue nie zu entziehen."
+      },
+      {
+       "refs": [
+        "2SA.4.4"
+       ],
+       "note": "Dort steht, wie Jonatans Sohn Mefi-Boschet lahm wurde."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Drei Fragen, drei Antworten",
+    "range": "2SA.9.2-2SA.9.4",
+    "elements": [
+     {
+      "label": "Bist du Ziba? → Dein Knecht ist es",
+      "ref": "2SA.9.2",
+      "role": "wer"
+     },
+     {
+      "label": "Ist niemand mehr vom Haus Sauls da? → Noch ein Sohn Jonatans ist da, an den Füssen gelähmt",
+      "ref": "2SA.9.3",
+      "role": "ob jemand"
+     },
+     {
+      "label": "Wo ist er? → Im Haus Machirs, des Sohnes Ammiëls, in Lo-Dabar",
+      "ref": "2SA.9.4",
+      "role": "wo"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.9.2",
+        "2SA.9.3",
+        "2SA.9.4"
+       ],
+       "who": "FIG-DAVID",
+       "to": "FIG-ZIBA"
+      },
+      {
+       "refs": [
+        "2SA.9.2",
+        "2SA.9.3",
+        "2SA.9.4"
+       ],
+       "who": "FIG-ZIBA",
+       "to": "FIG-DAVID"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.9.1",
+   "text_de": "David fragt, ob noch jemand vom Haus Sauls übrig ist; ihm will er um Jonatans willen Treue erweisen.",
+   "reason_de": "Anfang des Kapitels mit dem Leitwort «Treue» (Kriterien 1 und 2).",
+   "keywords": [
+    "vom Haus Sauls übrig geblieben",
+    "um Jonatans willen Treue erweisen"
+   ]
+  },
+  {
+   "reference": "2SA.9.2-2SA.9.5",
+   "text_de": "Ziba sagt dem König, dass noch ein Sohn Jonatans da ist, an den Füssen gelähmt, und der König lässt ihn aus Lo-Dabar holen.",
+   "reason_de": "Antwort und Folge (Kriterien 1 und 3).",
+   "keywords": [
+    "Noch ein Sohn Jonatans ist da",
+    "liess ihn holen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wie «die Treue Gottes» (9,3) zu verstehen ist – der Text sagt es nicht; Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-SAUL",
+  "FIG-ZIBA",
+  "FIG-MEFI-BOSCHET",
+  "FIG-MACHIR-LO-DABAR",
+  "FIG-JONATAN"
+ ],
+ "places": [
+  "FIG-ORT-LO-DABAR"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.9.1-2SA.9.5",
+   "fingerprint": "85d1c59042d6f48a"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Verknüpfungen mit Menschen und Orten aus 1. Samuel ergänzt.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Fragen und Antworten stimmen mit 9,1–5 in Sprecher und Folge überein; Verweise [[1SA.20.14-1SA.20.15]] und [[2SA.4.4]] geprüft. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung: Bezug in 9,3 eindeutig («niemand mehr …, dem er …»), in beiden Sprachen"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Verknüpfungen mit Menschen und Orten aus 1. Samuel ergänzt",
+   "previous": {
+    "persons": [
+     "FIG-DAVID",
+     "FIG-SAUL",
+     "FIG-ZIBA",
+     "FIG-MEFI-BOSCHET",
+     "FIG-MACHIR-LO-DABAR"
+    ]
+   }
+  }
+ ]
+}
