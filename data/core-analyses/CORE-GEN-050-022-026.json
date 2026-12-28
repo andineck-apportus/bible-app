@@ -47,7 +47,7 @@
      "speakers": [
       {
        "who": "FIG-JOSEF",
-       "to": "seine Brüder",
+       "to": "FIG-SOEHNE-JAKOBS",
        "refs": [
         "GEN.50.24"
        ]
@@ -133,14 +133,14 @@
     "range": "GEN.50.24-GEN.50.25",
     "elements": [
      {
-      "label": "Josef stirbt, aber Gott wird sich ihrer annehmen",
+      "label": "Josef stirbt, aber Gott wird sich seiner Brüder annehmen",
       "ref": "GEN.50.24",
       "role": "Zusage"
      },
      {
       "label": "Gott wird sie aus diesem Land hinaufführen in das Land, das er Abraham, Isaak und Jakob geschworen hat",
       "ref": "GEN.50.24",
-      "role": "Folge"
+      "role": "Zusage"
      },
      {
       "label": "Dann sollen die Söhne Israels Josefs Gebeine hinaufbringen",
@@ -190,7 +190,7 @@
   },
   {
    "reference": "GEN.50.24-GEN.50.25",
-   "text_de": "Josef sagt, dass Gott sich ihrer annehmen und sie hinaufführen wird; dann sollen sie seine Gebeine von dort hinaufbringen.",
+   "text_de": "Josef sagt seinen Brüdern, dass Gott sich ihrer annehmen und sie hinaufführen wird; er lässt die Söhne Israels schwören, dann seine Gebeine hinaufzubringen.",
    "reason_de": "Trägt die Kernaussage und weist über das Buch hinaus (Kriterien 1 und 2).",
    "keywords": [
     "Gott wird sich wirklich eurer annehmen",
@@ -208,7 +208,7 @@
   }
  ],
  "omitted_de": [
-  "Dass Josefs Alter zweimal steht (50,22.26) – hier und in structure"
+  "Dass die Söhne Machirs auf Josefs Knien geboren werden (50,23) – kein eigener Moment, aber in der Zusammenfassung und in structure"
  ],
  "persons": [
   "FIG-JOSEF",
@@ -218,7 +218,8 @@
   "FIG-GOTT",
   "FIG-ABRAHAM",
   "FIG-ISAAK",
-  "FIG-JAKOB"
+  "FIG-JAKOB",
+  "FIG-MACHIR-JAIR-NOBACH"
  ],
  "places": [
   "FIG-ORT-AEGYPTEN"
@@ -236,18 +237,228 @@
   "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Josefs Alter, Nachkommen, Zusage, Schwur und Tod mit 50,22–26 verglichen; ob die «Söhne Israels» seine Brüder oder schon das Volk sind, bleibt offen.",
+  "changes_de": [
+   "Zweiter Moment und Struktur: «ihrer» hatte keinen Bezug; Zusage an die Brüder und Schwur der Söhne Israels sind getrennt.",
+   "Struktur: Die Rolle «Folge» heisst jetzt «Zusage»; der Text verbindet die beiden Sätze mit «und».",
+   "Titel, de und gsw: Der Text lässt die Söhne Israels schwören, nicht «seine Brüder».",
+   "Weggelassenes berichtigt: Das Alter steht in der Zusammenfassung zweimal.",
+   "Machir (50,23) verknüpft; Brüder als Angeredete verknüpft."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-28",
    "change_de": "Überarbeitet",
    "previous": {
+    "moments": [
+     {
+      "reference": "GEN.50.22-GEN.50.23",
+      "text_de": "Josef lebt in Ägypten und sieht Nachkommen Efraims und Manasses.",
+      "reason_de": "Ausgangslage (Kriterium 3).",
+      "keywords": [
+       "Josef lebte hundertzehn Jahre",
+       "der dritten Generation"
+      ]
+     },
+     {
+      "reference": "GEN.50.24-GEN.50.25",
+      "text_de": "Josef sagt, dass Gott sich ihrer annehmen und sie hinaufführen wird; dann sollen sie seine Gebeine von dort hinaufbringen.",
+      "reason_de": "Trägt die Kernaussage und weist über das Buch hinaus (Kriterien 1 und 2).",
+      "keywords": [
+       "Gott wird sich wirklich eurer annehmen",
+       "in das Land, das er Abraham, Isaak und Jakob geschworen hat",
+       "meine Gebeine von hier hinaufbringen"
+      ]
+     },
+     {
+      "reference": "GEN.50.26",
+      "text_de": "Josef stirbt mit hundertzehn Jahren und wird in Ägypten in einen Sarg gelegt.",
+      "reason_de": "Schluss des Buches (Kriterium 3).",
+      "keywords": [
+       "in einen Sarg gelegt"
+      ]
+     }
+    ],
+    "omitted_de": [
+     "Dass Josefs Alter zweimal steht (50,22.26) – hier und in structure"
+    ],
     "persons": [
      "FIG-JOSEF",
      "FIG-SOEHNE-JAKOBS",
      "FIG-EFRAIM",
      "FIG-MANASSE-SOHN-JOSEFS",
      "FIG-GOTT"
-    ]
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Leben – letzte Worte – Tod",
+       "range": "GEN.50.22-GEN.50.26",
+       "elements": [
+        {
+         "label": "Josef wohnt mit der Familie seines Vaters in Ägypten und lebt hundertzehn Jahre",
+         "ref": "GEN.50.22",
+         "role": "Leben"
+        },
+        {
+         "label": "Josef sieht Efraims Söhne der dritten Generation; auch die Söhne Machirs werden auf seinen Knien geboren",
+         "ref": "GEN.50.23",
+         "role": "Nachkommen"
+        },
+        {
+         "label": "Josef redet mit seinen Brüdern und lässt die Söhne Israels schwören",
+         "ref": "GEN.50.24-GEN.50.25",
+         "role": "Letzte Worte",
+         "child": "s2"
+        },
+        {
+         "label": "Josef stirbt mit hundertzehn Jahren, wird einbalsamiert und in Ägypten in einen Sarg gelegt",
+         "ref": "GEN.50.26",
+         "role": "Tod"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-JOSEF",
+          "to": "seine Brüder",
+          "refs": [
+           "GEN.50.24"
+          ]
+         },
+         {
+          "who": "FIG-JOSEF",
+          "to": "die Söhne Israels",
+          "refs": [
+           "GEN.50.25"
+          ],
+          "note": "Ob damit seine Brüder gemeint sind oder schon das Volk, sagt der Text nicht."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "hinaufziehen, hinaufführen, hinaufbringen",
+          "refs": [
+           "GEN.50.5",
+           "GEN.50.6",
+           "GEN.50.7",
+           "GEN.50.9",
+           "GEN.50.14",
+           "GEN.50.24",
+           "GEN.50.25"
+          ],
+          "role": "achtmal dasselbe hebräische Verb: zuerst für den Zug zum Begräbnis Jakobs, am Schluss für die Rückkehr, die noch aussteht"
+         },
+         {
+          "word": "schwören",
+          "refs": [
+           "GEN.50.5",
+           "GEN.50.6",
+           "GEN.50.24",
+           "GEN.50.25"
+          ],
+          "role": "viermal: Jakob hat Josef schwören lassen, Gott hat das Land geschworen, und Josef lässt die Söhne Israels schwören"
+         }
+        ],
+        "numbers": [
+         {
+          "refs": [
+           "GEN.50.22",
+           "GEN.50.26"
+          ],
+          "note": "«Hundertzehn Jahre» steht am Anfang und am Schluss des Abschnitts."
+         }
+        ],
+        "open_end": [
+         {
+          "ref": "GEN.50.26",
+          "note": "Das Buch endet in Ägypten; die Rückkehr steht noch aus, und Josefs Gebeine sind noch nicht hinaufgebracht."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "GEN.50.23",
+          "note": "«Auf den Knien Josefs geboren» heisst wahrscheinlich, dass er sie als seine eigenen annahm."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "EXO.13.19",
+           "JOS.24.32"
+          ],
+          "note": "Mose nimmt Josefs Gebeine mit; begraben werden sie in Sichem."
+         },
+         {
+          "refs": [
+           "GEN.48.21"
+          ],
+          "note": "Dieselbe Zusage hat Jakob Josef gegeben."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "Zusage → Auftrag",
+       "range": "GEN.50.24-GEN.50.25",
+       "elements": [
+        {
+         "label": "Josef stirbt, aber Gott wird sich ihrer annehmen",
+         "ref": "GEN.50.24",
+         "role": "Zusage"
+        },
+        {
+         "label": "Gott wird sie aus diesem Land hinaufführen in das Land, das er Abraham, Isaak und Jakob geschworen hat",
+         "ref": "GEN.50.24",
+         "role": "Folge"
+        },
+        {
+         "label": "Dann sollen die Söhne Israels Josefs Gebeine hinaufbringen",
+         "ref": "GEN.50.25",
+         "role": "Auftrag"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "sich annehmen",
+          "refs": [
+           "GEN.50.24",
+           "GEN.50.25"
+          ],
+          "role": "je verdoppelt («wirklich»): Josef sagt es den Brüdern und wiederholt es beim Schwur"
+         }
+        ],
+        "modality": [
+         {
+          "ref": "GEN.50.24-GEN.50.25",
+          "kind": "Zusage und Auftrag",
+          "note": "Beides steht noch aus."
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "GEN.50.25",
+          "note": "Septuaginta, Vulgata, Peschitta und Samaritanus fügen «mit euch» hinzu."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
    }
   }
  ]
