@@ -1,0 +1,241 @@
+{
+ "id": "CORE-1KI-002-001-012",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1KI.2.1-1KI.2.12",
+ "target": "TU-1KI-002-001-012",
+ "core_de": "Vor seinem Tod gibt David seinem Sohn Salomo Anweisungen: Er soll sich an die Anordnung JHWHs halten, Joab nicht in Frieden sterben lassen, den Söhnen Barsillais Treue erweisen und Schimi nicht ungestraft lassen; David stirbt, und Salomo setzt sich auf den Thron seines Vaters.",
+ "gist_de": "Vor seinem Tod sagt David Salomo, er solle sich an die Anordnung JHWHs halten, Joab nicht in Frieden sterben und Schimi nicht ungestraft lassen und den Söhnen Barsillais Treue erweisen; David stirbt, und Salomo setzt sich auf seinen Thron.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Anweisungen – Tod – Thron",
+    "range": "1KI.2.1-1KI.2.12",
+    "elements": [
+     {
+      "label": "Die Zeit rückt näher, in der David sterben soll; er gibt seinem Sohn Salomo Anweisungen",
+      "ref": "1KI.2.1",
+      "role": "Anlass"
+     },
+     {
+      "label": "Auftrag für den König: die Anordnung JHWHs",
+      "ref": "1KI.2.2-1KI.2.4",
+      "role": "Anweisung",
+      "child": "s2"
+     },
+     {
+      "label": "Aufträge zu drei Fällen",
+      "ref": "1KI.2.5-1KI.2.9",
+      "role": "Anweisung",
+      "child": "s4"
+     },
+     {
+      "label": "David legt sich zu seinen Vorfahren und wird in der Davidsstadt begraben; vierzig Jahre König, sieben in Hebron und dreiunddreissig in Jerusalem",
+      "ref": "1KI.2.10-1KI.2.11",
+      "role": "Tod"
+     },
+     {
+      "label": "Salomo setzt sich auf den Thron seines Vaters David, und seine Königsherrschaft wird sehr gefestigt",
+      "ref": "1KI.2.12",
+      "role": "Thron"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-DAVID",
+       "to": "FIG-SALOMO",
+       "refs": [
+        "1KI.2.2-1KI.2.9"
+       ]
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Auftrag und Zweck",
+    "range": "1KI.2.2-1KI.2.4",
+    "elements": [
+     {
+      "label": "David geht den Weg, den die ganze Erde geht; Salomo soll stark sein und ein Mann sein",
+      "ref": "1KI.2.2",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Salomo soll auf den Wegen JHWHs gehen und seine Ordnungen, Gebote, Rechtsvorschriften und Zeugnisse halten, wie es in der Weisung Moses steht",
+      "ref": "1KI.2.3",
+      "role": "Auftrag"
+     },
+     {
+      "label": "→ damit ihm alles gelingt, was er tut",
+      "ref": "1KI.2.3",
+      "role": "Zweck"
+     },
+     {
+      "label": "→ damit JHWH sein Wort über David wahr macht",
+      "ref": "1KI.2.4",
+      "role": "Zweck",
+      "child": "s3"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "das Wort JHWHs über David",
+    "range": "1KI.2.4",
+    "elements": [
+     {
+      "label": "Wenn Davids Söhne auf ihren Weg achten und verlässlich vor JHWH gehen, mit ganzem Herzen und ganzer Seele",
+      "ref": "1KI.2.4",
+      "role": "Bedingung"
+     },
+     {
+      "label": "→ soll es David nie an einem Mann auf dem Thron Israels fehlen",
+      "ref": "1KI.2.4",
+      "role": "Zusage"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "2SA.7.16",
+       "kind": "frühere Zusage",
+       "note": "Dort spricht Gott David zu, dass sein Haus, seine Königsherrschaft und sein Thron Bestand haben; die Bedingung steht hier in Davids Rede."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "series",
+    "subtype": "Joab – Söhne Barsillais – Schimi",
+    "range": "1KI.2.5-1KI.2.9",
+    "elements": [
+     {
+      "label": "Joab hat Abner und Amasa umgebracht und Kriegsblut im Frieden vergossen → Salomo soll nach seiner Weisheit handeln und seine grauen Haare nicht in Frieden ins Totenreich hinuntergehen lassen",
+      "ref": "1KI.2.5-1KI.2.6",
+      "role": "Joab"
+     },
+     {
+      "label": "Die Söhne Barsillais sind David entgegengekommen, als er vor Absalom floh → Salomo soll ihnen Treue erweisen; sie sollen an seinem Tisch essen",
+      "ref": "1KI.2.7",
+      "role": "Söhne Barsillais"
+     },
+     {
+      "label": "Schimi hat David verflucht, und David hat ihm geschworen, ihn nicht mit dem Schwert zu töten → Salomo soll ihn nicht ungestraft lassen und seine grauen Haare mit Blut ins Totenreich bringen",
+      "ref": "1KI.2.8-1KI.2.9",
+      "role": "Schimi"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "graue Haare … ins Totenreich",
+       "refs": [
+        "1KI.2.6",
+        "1KI.2.9"
+       ],
+       "role": "im ersten und im dritten Auftrag: «nicht in Frieden» bei Joab, «mit Blut» bei Schimi"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "2SA.3.27",
+       "kind": "Vorgeschichte",
+       "note": "Joab tötet Abner; vom Tod Amasas erzählt [[2SA.20.10]]."
+      },
+      {
+       "ref": "2SA.17.27",
+       "kind": "Vorgeschichte",
+       "note": "Barsillai gehört zu denen, die David in Mahanaim versorgen."
+      },
+      {
+       "ref": "2SA.16.13",
+       "kind": "Vorgeschichte",
+       "note": "Schimi verflucht David auf der Flucht; Davids Schwur steht in [[2SA.19.23]]."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "1KI.2.5",
+       "note": "Eine einzelne Überlieferung liest «gerächt» statt «vergossen»: im Frieden Blut gerächt, das im Krieg vergossen worden war."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1KI.2.1-1KI.2.4",
+   "text_de": "David sagt Salomo, er solle stark sein und sich an die Anordnung JHWHs halten, damit ihm alles gelingt und JHWH sein Wort über den Thron Israels wahr macht.",
+   "reason_de": "Erster Auftrag mit Zweck und Bedingung (Kriterien 1 und 2).",
+   "keywords": [
+    "Sei nun stark und sei ein Mann",
+    "halte dich an die Anordnung JHWHs",
+    "an einem Mann auf dem Thron Israels fehlen"
+   ]
+  },
+  {
+   "reference": "1KI.2.5-1KI.2.9",
+   "text_de": "David trägt Salomo auf, Joabs graue Haare nicht in Frieden ins Totenreich hinuntergehen zu lassen, den Söhnen Barsillais Treue zu erweisen und Schimi nicht ungestraft zu lassen.",
+   "reason_de": "Drei Aufträge, von denen zwei den Rest des Kapitels bestimmen (Kriterien 1 und 3).",
+   "keywords": [
+    "nicht in Frieden ins Totenreich",
+    "Treue erweisen",
+    "Lass ihn nicht ungestraft"
+   ]
+  },
+  {
+   "reference": "1KI.2.10-1KI.2.12",
+   "text_de": "David stirbt und wird in der Davidsstadt begraben; Salomo setzt sich auf den Thron seines Vaters, und seine Königsherrschaft wird sehr gefestigt.",
+   "reason_de": "Ausgang und Wechsel der Herrschaft (Kriterium 3); das Wort «gefestigt» kehrt in 2,46 wieder.",
+   "keywords": [
+    "legte sich zu seinen Vorfahren",
+    "vierzig Jahre",
+    "wurde sehr gefestigt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Regierungsjahre in Hebron und in Jerusalem (2,11) – Einzelheit; in structure",
+  "Das Bild vom Blut an Joabs Gürtel und Sandalen (2,5) – Ausmalung des Vorwurfs"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-SALOMO"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1KI.2.1-1KI.2.12",
+   "fingerprint": "d72ac2db63b2a69f"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}

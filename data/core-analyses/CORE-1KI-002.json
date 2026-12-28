@@ -1,0 +1,288 @@
+{
+ "id": "CORE-1KI-002",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "1KI.2.1-1KI.2.46",
+ "target": "SUM-CH-1KI-002",
+ "children": [
+  "CORE-1KI-002-001-012",
+  "CORE-1KI-002-013-025",
+  "CORE-1KI-002-026-035",
+  "CORE-1KI-002-036-046"
+ ],
+ "core_de": "David gibt Salomo letzte Anweisungen und stirbt. Salomo lässt Adonija, Joab und Schimi durch Benaja töten und vertreibt den Priester Abjatar, und das Königreich ist in seiner Hand gefestigt.",
+ "gist_de": "David gibt Salomo letzte Anweisungen und stirbt; Salomo lässt Adonija, Joab und Schimi töten und vertreibt den Priester Abjatar, und das Königreich ist in seiner Hand gefestigt.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Davids Tod – drei Tote und eine Vertreibung",
+    "range": "1KI.2.1-1KI.2.46",
+    "elements": [
+     {
+      "label": "David gibt Salomo Anweisungen und stirbt; Salomo sitzt auf dem Thron",
+      "ref": "1KI.2.1-1KI.2.12",
+      "role": "Abschnitt: Aufträge und Tod Davids"
+     },
+     {
+      "label": "Adonija bittet durch Batseba um Abischag und wird getötet",
+      "ref": "1KI.2.13-1KI.2.25",
+      "role": "Abschnitt: Adonija"
+     },
+     {
+      "label": "Abjatar wird vertrieben, Joab am Altar getötet; Benaja und Zadok kommen an ihre Stelle",
+      "ref": "1KI.2.26-1KI.2.35",
+      "role": "Abschnitt: Abjatar und Joab"
+     },
+     {
+      "label": "Schimi verlässt Jerusalem und wird getötet; das Königreich ist gefestigt",
+      "ref": "1KI.2.36-1KI.2.46",
+      "role": "Abschnitt: Schimi"
+     },
+     {
+      "label": "Querstruktur: Davids Aufträge und was Salomo tut",
+      "ref": "1KI.2.5-1KI.2.46",
+      "role": "Auftrag und Ausführung",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "gefestigt",
+       "refs": [
+        "1KI.2.12",
+        "1KI.2.46"
+       ],
+       "role": "steht nach Davids Tod und als Schlusssatz und rahmt die Urteile dazwischen"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "Auftrag ↔ Ausführung",
+    "range": "1KI.2.5-1KI.2.46",
+    "elements": [
+     {
+      "label": "Joab nicht in Frieden sterben lassen ↔ Benaja stösst ihn auf Salomos Befehl nieder",
+      "ref": "1KI.2.6",
+      "role": "Joab",
+      "links": [
+       "1KI.2.34"
+      ]
+     },
+     {
+      "label": "Den Söhnen Barsillais Treue erweisen ↔ wird in diesem Kapitel nicht erzählt",
+      "ref": "1KI.2.7",
+      "role": "Söhne Barsillais"
+     },
+     {
+      "label": "Schimi nicht ungestraft lassen ↔ Salomo stellt eine Bedingung; als Schimi sie bricht, stösst Benaja ihn nieder",
+      "ref": "1KI.2.9",
+      "role": "Schimi",
+      "links": [
+       "1KI.2.37",
+       "1KI.2.46"
+      ]
+     }
+    ],
+    "features": {
+     "pattern_break": [
+      {
+       "ref": "1KI.2.25",
+       "note": "Zu Adonija und Abjatar hat David in 2,5–9 nichts aufgetragen."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1KI.2.1-1KI.2.12",
+   "text_de": "David trägt Salomo auf, sich an die Anordnung JHWHs zu halten, und gibt Aufträge zu Joab, den Söhnen Barsillais und Schimi; er stirbt, und Salomo sitzt auf dem Thron.",
+   "reason_de": "Ausgangslage und Aufträge, die das Kapitel bestimmen (Kriterien 1 und 3).",
+   "keywords": [
+    "halte dich an die Anordnung JHWHs",
+    "Treue erweisen",
+    "setzte sich auf den Thron seines Vaters David"
+   ]
+  },
+  {
+   "reference": "1KI.2.13-1KI.2.25",
+   "text_de": "Adonija lässt durch Batseba um Abischag bitten; Salomo schwört, dass er sterben muss, und Benaja stösst ihn nieder.",
+   "reason_de": "Erster Toter (Kriterien 2 und 3).",
+   "keywords": [
+    "Bitte doch für ihn um das Königtum",
+    "stiess Adonija nieder"
+   ]
+  },
+  {
+   "reference": "1KI.2.26-1KI.2.35",
+   "text_de": "Salomo vertreibt Abjatar, und Benaja tötet Joab, der zum Altar geflohen ist; Benaja und Zadok kommen an ihre Stelle.",
+   "reason_de": "Zwei Urteile und die Neubesetzung der Ämter (Kriterien 1 und 3).",
+   "keywords": [
+    "Salomo vertrieb Abjatar",
+    "Hier will ich sterben",
+    "an Joabs Stelle über das Heer"
+   ]
+  },
+  {
+   "reference": "1KI.2.36-1KI.2.46",
+   "text_de": "Schimi verlässt Jerusalem trotz Verbot und wird getötet; das Königreich ist in der Hand Salomos gefestigt.",
+   "reason_de": "Letztes Urteil und Schlusssatz des Kapitels (Kriterien 1 und 3).",
+   "keywords": [
+    "Das Wort ist gut",
+    "in der Hand Salomos gefestigt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der genaue Wortlaut des Worts über Davids Söhne (2,4) – im Abschnitt",
+  "Empfang Batsebas bei Salomo (2,19) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-SALOMO"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "record": "CORE-1KI-002-001-012",
+   "fingerprint": "583ef54e118055f1"
+  },
+  {
+   "record": "CORE-1KI-002-013-025",
+   "fingerprint": "0e17c6caf01d02fd"
+  },
+  {
+   "record": "CORE-1KI-002-026-035",
+   "fingerprint": "f0a5aed9768ae93a"
+  },
+  {
+   "record": "CORE-1KI-002-036-046",
+   "fingerprint": "58be67df2095ba37"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Davids Tod – drei Tote und eine Vertreibung",
+       "range": "1KI.2.1-1KI.2.46",
+       "elements": [
+        {
+         "label": "David gibt Salomo Anweisungen und stirbt; Salomo sitzt auf dem Thron",
+         "ref": "1KI.2.1-1KI.2.12",
+         "role": "Abschnitt: Aufträge und Tod Davids"
+        },
+        {
+         "label": "Adonija bittet durch Batseba um Abischag und wird getötet",
+         "ref": "1KI.2.13-1KI.2.25",
+         "role": "Abschnitt: Adonija"
+        },
+        {
+         "label": "Abjatar wird vertrieben, Joab am Altar getötet; Benaja und Zadok kommen an ihre Stelle",
+         "ref": "1KI.2.26-1KI.2.35",
+         "role": "Abschnitt: Abjatar und Joab"
+        },
+        {
+         "label": "Schimi verlässt Jerusalem und wird getötet; das Königreich ist gefestigt",
+         "ref": "1KI.2.36-1KI.2.46",
+         "role": "Abschnitt: Schimi"
+        },
+        {
+         "label": "Querstruktur: Davids Aufträge und was Salomo tut",
+         "ref": "1KI.2.5-1KI.2.46",
+         "role": "Auftrag und Ausführung",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "gefestigt",
+          "refs": [
+           "1KI.2.12",
+           "1KI.2.46"
+          ],
+          "role": "steht nach Davids Tod und als Schlusssatz und rahmt die Urteile dazwischen"
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "parallel",
+       "subtype": "Auftrag ↔ Ausführung",
+       "range": "1KI.2.5-1KI.2.46",
+       "elements": [
+        {
+         "label": "Joab nicht in Frieden sterben lassen ↔ Benaja stösst ihn auf Salomos Befehl nieder",
+         "ref": "1KI.2.6",
+         "role": "Joab",
+         "links": [
+          "1KI.2.34"
+         ]
+        },
+        {
+         "label": "Den Söhnen Barsillais Treue erweisen ↔ wird in diesem Kapitel nicht erzählt",
+         "ref": "1KI.2.7",
+         "role": "Söhne Barsillais"
+        },
+        {
+         "label": "Schimi nicht ungestraft lassen ↔ Salomo stellt eine Bedingung; als Schimi sie bricht, stösst Benaja ihn nieder",
+         "ref": "1KI.2.9",
+         "role": "Schimi",
+         "links": [
+          "1KI.2.37",
+          "1KI.2.46"
+         ]
+        }
+       ],
+       "features": {
+        "pattern_break": [
+         {
+          "ref": "1KI.2.25",
+          "note": "Zu Adonija und Abjatar hat David in 2,5–9 nichts aufgetragen; über sie urteilt Salomo aus eigenem Entschluss."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
