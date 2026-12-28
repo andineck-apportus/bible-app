@@ -2,6 +2,15 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.41 — 2026-12-28 — 5. Mose übersetzt, die Tora ist vollständig
+
+- **5. Mose ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 959 Verse in 120 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das fünfunddreissigste ganze Buch in der App; damit sind alle fünf Bücher der Tora lesbar.
+- **Gleicher Wortlaut, wo der Urtext dasselbe sagt:** Die zehn Worte (5,6–21), die Tierliste, die Feste und die Berichte aus der Wüste sind mit 2. bis 4. Mose abgeglichen. Unterschiede des Urtexts bleiben sichtbar, zum Beispiel die andere Begründung des Sabbats.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 58 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, 52 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten. Beispiele: «Söhne Israels» oder «Söhne Gottes» (32,8), «Ebal» oder «Garizim» (27,4).
+- **Menschen, Gruppen und Orte:** 22 neue Einträge, zum Beispiel die Refaiter, der Prophet wie Mose, Ebal, Garizim und Nebo, dazu Ergänzungen bei bestehenden wie Mose, Josua, Sihon und Og; mit den Kernanalysen verknüpft.
+- **Zusammenfassung der Tora** am übersetzten Text aller fünf Bücher nachgeführt: Vorfahren, Auszug, Bund am Sinai, Wüste und die Worte des Mose in Moab waren nicht genannt.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesem Buch fehlen noch.
+
 ## v1.40 — 2026-12-28 — 1. Mose ganz übersetzt
 
 - **1. Mose 28–50 aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 759 Verse in 95 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Damit ist 1. Mose vollständig (1533 Verse) und neu in der App lesbar, als vierunddreissigstes ganzes Buch.
