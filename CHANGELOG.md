@@ -2,6 +2,24 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.46 — 2026-12-29 — 1. Könige übersetzt
+
+- **1. Könige ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 816 Verse in 89 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das vierzigste ganze Buch in der App.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 49 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, 38 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten. Beispiele: Jerobeam «blieb in Ägypten» oder «kehrte aus Ägypten zurück» ([[1KI.12.2]]), «vierzigtausend» oder «viertausend Stallplätze» ([[1KI.4.26]]), Elija «sah es» oder «fürchtete sich» ([[1KI.19.3]]).
+- **Offenes bleibt offen:** Was unklar oder verschieden erzählt ist, ist nicht ausgeglichen, sondern beim Vers vermerkt, zum Beispiel wo die Hunde Ahabs Blut auflecken sollen und wo es geschieht ([[1KI.21.19]], [[1KI.22.38]]) und wer in [[1KI.13.23]] den Esel sattelt.
+- **Gleicher Satz, gleicher Wortlaut:** Die wiederkehrenden Sätze zu den Königen (Regierungszeit, Urteil, Tod, Nachfolger) sind im ganzen Buch gleich übersetzt; die Vorlage dafür ist mit 2. Könige abgesprochen.
+- **Menschen, Gruppen, Wesen und Orte:** 82 neue Einträge (45 Menschen, 14 Gruppen, 3 Wesen, 19 Orte, 1 Sache), mit den Kernanalysen verknüpft, zum Beispiel Adonija, Rehabeam, Ahab, Isebel, Nabot, die Witwe von Sarepta, Micha, der Karmel und Samaria. 44 bestehende Einträge sind um 1. Könige ergänzt, zum Beispiel Joab, Batseba, Hiram, Beth-El und der Horeb.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesem Buch fehlen noch.
+
+## v1.45 — 2026-12-29 — 1. Samuel übersetzt
+
+- **1. Samuel ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 810 Verse in 108 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das neununddreissigste ganze Buch in der App.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 103 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, zum Beispiel, was Saul beim Los sagt ([[1SA.14.41]]) und ob er schweigt oder ob ein Monat vergeht ([[1SA.10.27]]); 23 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten. In [[1SA.13.1]] fehlt im hebräischen Text eine Zahl; der Lesetext lässt die Lücke offen.
+- **Gleicher Wortlaut, wo der Urtext dasselbe sagt:** Samuels Rückblick auf die Zeit der Richter (Kapitel 12) und die Auswahl durch das Los (Kapitel 10) sind mit Josua und Richter abgeglichen. Namen, Titel und Leitwörter sind mit 2. Samuel und den Büchern der Könige abgesprochen.
+- **Menschen, Gruppen und Orte:** 69 neue Einträge (30 Menschen, 15 Gruppen, 24 Orte), mit den Kernanalysen verknüpft, zum Beispiel Hanna, Jonatan, Abigajil, Doëg und die Frau in En-Dor. Weitere Einträge sind um 1. Samuel ergänzt: fünf aus 2. Samuel (Abner, Abischai, Abjatar, Gad, Palti) und zehn ältere, darunter die Philister, Amalek, Schilo und Gibea. Im Stammbaum steht Sauls Familie neu mit Frau, Onkel und den Söhnen aus [[1SA.14.49]] und [[1SA.31.2]].
+- **Zusammenfassungen:** Regel 28 und Ergänzungen zu den Regeln 11, 20, 25 und 27 in [docs/VERDICHTUNG.md](docs/VERDICHTUNG.md): offen lassen, wer gemeint ist oder wer tötet, wenn der Text es offen lässt; Gezähltes heisst wie im Text.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesem Buch fehlen noch.
+
 ## v1.44 — 2026-12-29 — 2. Samuel übersetzt
 
 - **2. Samuel ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 695 Verse in 96 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das achtunddreissigste ganze Buch in der App.

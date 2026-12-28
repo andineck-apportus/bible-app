@@ -1,0 +1,211 @@
+{
+ "id": "CORE-1SA-006-001-009",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.6.1-1SA.6.9",
+ "target": "TU-1SA-006-001-009",
+ "core_de": "Die Priester und Wahrsager der Philister raten, die Lade nicht leer wegzuschicken, sondern dem Gott Israels ein Schuldopfer aus goldenen Beulen und Mäusen zu erstatten. Am Weg der Lade sollen die Philister sehen, ob seine Hand sie getroffen hat.",
+ "gist_de": "Die Philister fragen, wie sie die Lade JHWHs zurückschicken sollen. Ihre Priester und Wahrsager raten zu einem Schuldopfer aus goldenen Beulen und Mäusen; am Weg, den die Lade nimmt, sollen sie sehen, ob die Hand des Gottes Israels sie getroffen hat.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Frage – Schuldopfer – Mahnung – Wagen – Probe",
+    "range": "1SA.6.1-1SA.6.9",
+    "elements": [
+     {
+      "label": "Die Lade JHWHs ist sieben Monate lang im Gebiet der Philister; sie fragen die Priester und die Wahrsager, wie sie die Lade an ihren Ort schicken sollen",
+      "ref": "1SA.6.1-1SA.6.2",
+      "role": "Frage"
+     },
+     {
+      "label": "Sie sollen die Lade nicht leer wegschicken, sondern dem Gott Israels ein Schuldopfer erstatten: nach der Zahl der Fürsten fünf goldene Beulen und fünf goldene Mäuse; dann werden sie geheilt und erkennen, warum seine Hand nicht von ihnen weicht",
+      "ref": "1SA.6.3-1SA.6.4",
+      "role": "Schuldopfer"
+     },
+     {
+      "label": "Sie sollen dem Gott Israels die Ehre geben; vielleicht macht er seine Hand leicht und nimmt sie von ihnen, von ihren Göttern und von ihrem Land",
+      "ref": "1SA.6.5",
+      "role": "Ehre"
+     },
+     {
+      "label": "Warum wollen sie ihr Herz verstocken, wie die Ägypter und der Pharao ihr Herz verstockt haben?",
+      "ref": "1SA.6.6",
+      "role": "Mahnung"
+     },
+     {
+      "label": "Zwei säugende Kühe, auf die noch nie ein Joch gekommen ist, sollen einen neuen Wagen mit der Lade und der Kiste mit den goldenen Gegenständen ziehen; ihre Kälber sollen nach Hause zurück",
+      "ref": "1SA.6.7-1SA.6.8",
+      "role": "Wagen"
+     },
+     {
+      "label": "Sie sollen zusehen, welchen Weg die Lade nimmt",
+      "ref": "1SA.6.9",
+      "role": "Probe",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-PHILISTER",
+       "to": "FIG-PRIESTER-PHILISTER",
+       "ref": "1SA.6.2"
+      },
+      {
+       "who": "FIG-PRIESTER-PHILISTER",
+       "to": "FIG-PHILISTER",
+       "ref": "1SA.6.3"
+      },
+      {
+       "who": "FIG-PHILISTER",
+       "to": "FIG-PRIESTER-PHILISTER",
+       "ref": "1SA.6.4"
+      },
+      {
+       "who": "FIG-PRIESTER-PHILISTER",
+       "to": "FIG-PHILISTER",
+       "ref": "1SA.6.4-1SA.6.9"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "1SA.6.3",
+       "kind": "Zusage",
+       "note": "Die Priester und Wahrsager sagen den Philistern, dass sie geheilt werden und erkennen, warum seine Hand nicht von ihnen weicht."
+      },
+      {
+       "ref": "1SA.6.5",
+       "kind": "Vermutung",
+       "note": "«Vielleicht»: Eine Zusage ist das nicht."
+      }
+     ],
+     "numbers": [
+      {
+       "ref": "1SA.6.1",
+       "note": "Sieben Monate."
+      },
+      {
+       "ref": "1SA.6.4",
+       "note": "Fünf Beulen und fünf Mäuse, nach der Zahl der Fürsten der Philister."
+      }
+     ],
+     "wordplay": [
+      {
+       "ref": "1SA.6.5-1SA.6.6",
+       "note": "«Ehre», «verstocken» und das schwere Lasten der Hand in 5,6 gehören im Hebräischen zum selben Wortstamm."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "1SA.6.3",
+       "note": "Statt «ihr werdet erkennen» liest die Septuaginta «es wird für euch Sühne geschaffen» und versteht den Schluss als Frage."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "EXO.9.34",
+        "EXO.10.2"
+       ],
+       "kind": "Bezug",
+       "note": "Der Pharao verstockt sein Herz; JHWH spricht von dem, was er den Ägyptern angetan hat."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Probe mit zwei Möglichkeiten",
+    "range": "1SA.6.9",
+    "elements": [
+     {
+      "label": "Wenn die Lade den Weg in ihr Gebiet nach Bet-Schemesch hinaufzieht → dann hat er ihnen dieses grosse Unheil angetan",
+      "ref": "1SA.6.9",
+      "role": "Nach Bet-Schemesch"
+     },
+     {
+      "label": "Wenn nicht → dann hat nicht seine Hand sie getroffen, und es war ein Zufall",
+      "ref": "1SA.6.9",
+      "role": "Nicht nach Bet-Schemesch"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.6.2-1SA.6.4",
+   "text_de": "Die Philister fragen, wie sie die Lade zurückschicken sollen; sie sollen ein Schuldopfer erstatten, fünf goldene Beulen und fünf goldene Mäuse.",
+   "reason_de": "Frage und Rat in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "Was sollen wir mit der Lade JHWHs tun",
+    "fünf goldene Beulen und fünf goldene Mäuse"
+   ]
+  },
+  {
+   "reference": "1SA.6.5-1SA.6.6",
+   "text_de": "Sie sollen dem Gott Israels die Ehre geben; vielleicht macht er seine Hand leicht. Warum wollen sie ihr Herz verstocken wie die Ägypter und der Pharao?",
+   "reason_de": "Mahnung und Rückblick auf Ägypten (Kriterien 1 und 2).",
+   "keywords": [
+    "gebt dem Gott Israels die Ehre",
+    "warum wollt ihr euer Herz verstocken"
+   ]
+  },
+  {
+   "reference": "1SA.6.8-1SA.6.9",
+   "text_de": "Sie sollen die Lade wegschicken und zusehen: Zieht sie nach Bet-Schemesch hinauf, dann hat der Gott Israels ihnen das grosse Unheil angetan; wenn nicht, war es ein Zufall.",
+   "reason_de": "Probe, die in die nächste Szene führt (Kriterien 3 und 4).",
+   "keywords": [
+    "Wenn sie den Weg in ihr Gebiet nach Bet-Schemesch hinaufzieht",
+    "Dann war es ein Zufall"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-PHILISTER",
+  "FIG-PRIESTER-PHILISTER",
+  "FIG-OBJ-BUNDESLADE"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.6.1-1SA.6.9",
+   "fingerprint": "4987d4f60ad32d99"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Struktur und Sprecher an 6,1–9 geprüft: Frage, Schuldopfer, Mahnung, Wagen und die Probe mit beiden Möglichkeiten stimmen; «vielleicht» (6,5) bleibt Vermutung. Verweise auf [[EXO.9.34]] und [[EXO.10.2]] nachgelesen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur und Zusammenfassung in beiden Sprachen ergänzt: Heilung und Erkennen als Folge des Schuldopfers (6,3)",
+   "Moment 6,8–9: beide Möglichkeiten der Probe genannt",
+   "Kernaussage: der Weg der Lade statt «der Kühe» (6,9); klar, wer es sehen soll",
+   "Zusammenfassung in beiden Sprachen: «die Philister» statt des doppeldeutigen «sie»"
+  ]
+ }
+}

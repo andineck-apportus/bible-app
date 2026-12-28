@@ -1,0 +1,275 @@
+{
+ "id": "CORE-1SA-014-036-046",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.14.36-1SA.14.46",
+ "target": "TU-1SA-014-036-046",
+ "core_de": "Gott antwortet Saul an jenem Tag nicht, und Saul will herausfinden, wodurch die Sünde geschehen ist. Jonatan wird herausgegriffen, und Saul sagt, dass er ganz gewiss sterben muss. Aber das Volk schwört, dass kein Haar von Jonatans Kopf auf die Erde fallen soll, und kauft ihn los.",
+ "gist_de": "Gott antwortet Saul nicht, und Saul lässt das Los werfen, um die Sünde zu finden. Es trifft Jonatan, und Saul sagt, dass Jonatan sterben muss; aber das Volk kauft ihn los.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Befragung – Suche nach der Sünde – Los – Todesurteil – Loskauf",
+    "range": "1SA.14.36-1SA.14.46",
+    "elements": [
+     {
+      "label": "Saul will in der Nacht hinter den Philistern her hinabziehen; der Priester will, dass sie vor Gott treten, und Saul befragt Gott, aber Gott antwortet ihm an jenem Tag nicht",
+      "ref": "1SA.14.36-1SA.14.37",
+      "role": "Befragung"
+     },
+     {
+      "label": "Die Anführer sollen herausfinden, wodurch die Sünde geschehen ist; selbst wenn sie bei Jonatan liegt, muss er sterben, sagt Saul, und niemand antwortet ihm",
+      "ref": "1SA.14.38-1SA.14.39",
+      "role": "Sauls Schwur"
+     },
+     {
+      "label": "Einer wird herausgegriffen",
+      "ref": "1SA.14.40-1SA.14.42",
+      "role": "Los",
+      "child": "s2"
+     },
+     {
+      "label": "Jonatan sagt, was er getan hat; Saul und das Volk reden über sein Leben",
+      "ref": "1SA.14.43-1SA.14.45",
+      "role": "Jonatan, Saul und das Volk",
+      "child": "s3"
+     },
+     {
+      "label": "Saul lässt von den Philistern ab, und die Philister gehen an ihren Ort",
+      "ref": "1SA.14.46",
+      "role": "Ende des Kampfes"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SAUL",
+       "to": "FIG-GOTT",
+       "refs": [
+        "1SA.14.37",
+        "1SA.14.41"
+       ]
+      },
+      {
+       "who": "FIG-SAUL",
+       "to": "die Anführer des Volkes",
+       "ref": "1SA.14.38-1SA.14.39"
+      },
+      {
+       "who": "der Priester",
+       "ref": "1SA.14.36"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "1SA.14.37",
+       "kind": "Frage",
+       "note": "Zwei Fragen an Gott; sie bleiben ohne Antwort."
+      },
+      {
+       "ref": "1SA.14.39",
+       "kind": "Schwur"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.28.6"
+       ],
+       "kind": "Vorausblick",
+       "note": "Auch dort befragt Saul JHWH und bekommt keine Antwort."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "tree",
+    "subtype": "Wer herausgegriffen wird",
+    "range": "1SA.14.40-1SA.14.42",
+    "elements": [
+     {
+      "label": "Ganz Israel auf der einen Seite, Saul und Jonatan auf der anderen: Jonatan und Saul werden herausgegriffen, das Volk geht frei aus",
+      "ref": "1SA.14.40-1SA.14.41",
+      "role": "Erster Schritt"
+     },
+     {
+      "label": "Los zwischen Saul und Jonatan: Jonatan wird herausgegriffen",
+      "ref": "1SA.14.42",
+      "role": "Zweiter Schritt"
+     }
+    ],
+    "features": {
+     "text_forms": [
+      {
+       "ref": "1SA.14.41",
+       "note": "Die Septuaginta hat einen längeren Text mit Urim und Tummim, den der UBS-Bericht vorzieht; der Lesetext folgt dem hebräischen Text (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "JOS.7.16-JOS.7.18"
+       ],
+       "kind": "Parallele",
+       "note": "Dort wird Achan auf ähnliche Weise herausgegriffen; das Verb ist dasselbe."
+      }
+     ]
+    },
+    "visual": "tree",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "dialogue",
+    "subtype": "Jonatan, Saul und das Volk",
+    "range": "1SA.14.43-1SA.14.45",
+    "elements": [
+     {
+      "label": "fordert Jonatan auf zu berichten, was er getan hat",
+      "ref": "1SA.14.43",
+      "role": "Saul"
+     },
+     {
+      "label": "sagt, dass er mit der Spitze seines Stabes ein wenig Honig gekostet hat und dass er sterben muss",
+      "ref": "1SA.14.43",
+      "role": "Jonatan"
+     },
+     {
+      "label": "schwört, dass Jonatan ganz gewiss sterben muss",
+      "ref": "1SA.14.44",
+      "role": "Saul"
+     },
+     {
+      "label": "fragt, ob Jonatan sterben soll, der diese grosse Rettung vollbracht hat, und sagt, dass das undenkbar ist; es schwört, dass kein Haar von seinem Kopf auf die Erde fallen soll, denn er hat mit Gott gehandelt; es kauft Jonatan los, und er stirbt nicht",
+      "ref": "1SA.14.45",
+      "role": "Das Volk"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SAUL",
+       "to": "FIG-JONATAN",
+       "refs": [
+        "1SA.14.43",
+        "1SA.14.44"
+       ]
+      },
+      {
+       "who": "FIG-JONATAN",
+       "to": "FIG-SAUL",
+       "ref": "1SA.14.43"
+      },
+      {
+       "who": "das Volk",
+       "to": "FIG-SAUL",
+       "ref": "1SA.14.45"
+      }
+     ],
+     "modality": [
+      {
+       "refs": [
+        "1SA.14.44",
+        "1SA.14.45"
+       ],
+       "kind": "Schwur gegen Schwur"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "1SA.14.43",
+       "note": "Ob Jonatan sich fügt oder sich wehrt, lässt der Satz offen (Entscheid beim Vers)."
+      },
+      {
+       "ref": "1SA.14.45",
+       "note": "Womit das Volk Jonatan loskauft, sagt der Text nicht."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "JDG.11.35"
+       ],
+       "kind": "Parallele",
+       "note": "Auch Jiftach bringt mit einem Gelübde sein eigenes Kind in Gefahr."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.14.36-1SA.14.39",
+   "text_de": "Saul befragt Gott, aber Gott antwortet ihm nicht; Saul schwört: Selbst wenn die Sünde bei seinem Sohn Jonatan liegt, muss dieser sterben.",
+   "reason_de": "Auslöser (Kriterien 1 und 3).",
+   "keywords": [
+    "er antwortete ihm an jenem Tag nicht",
+    "Selbst wenn sie bei meinem Sohn Jonatan liegt"
+   ]
+  },
+  {
+   "reference": "1SA.14.41-1SA.14.44",
+   "text_de": "Jonatan wird herausgegriffen und berichtet, dass er ein wenig Honig gekostet hat; Saul sagt, dass Jonatan ganz gewiss sterben muss.",
+   "reason_de": "Höhepunkt in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "Jonatan wurde herausgegriffen",
+    "ein wenig Honig gekostet",
+    "du musst ganz gewiss sterben Jonatan"
+   ]
+  },
+  {
+   "reference": "1SA.14.45",
+   "text_de": "Das Volk sagt, dass Jonatan diese grosse Rettung vollbracht und mit Gott gehandelt hat; es kauft ihn los, und er stirbt nicht.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "mit Gott hat er an diesem Tag gehandelt",
+    "das Volk kaufte Jonatan los"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-SAUL",
+  "FIG-JONATAN",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-PHILISTER"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.14.36-1SA.14.46",
+   "fingerprint": "09a3f801ba8b6269"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, die beiden Schritte der Auswahl und das Gespräch an 14,36–46 geprüft: Fragen ohne Antwort, Schwur gegen Schwur und Loskauf stimmen; der längere Text der Septuaginta zu 14,41 ist als solcher gekennzeichnet. Verweise auf [[1SA.28.6]], [[JOS.7.16-JOS.7.18]] und [[JDG.11.35]] nachgelesen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": []
+ }
+}

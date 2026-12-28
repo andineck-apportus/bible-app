@@ -1,0 +1,275 @@
+{
+ "id": "CORE-1SA-030-007-015",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.30.7-1SA.30.15",
+ "target": "TU-1SA-030-007-015",
+ "core_de": "David befragt JHWH, ob er den Trupp verfolgen soll, und JHWH sagt ihm, dass er ihn ganz gewiss einholen und Rettung bringen wird. David zieht mit 600 Mann los; 200 bleiben erschöpft am Bach Besor zurück. Sie finden einen Ägypter, den Sklaven eines Amalekiters, und geben ihm zu essen. Er will David zu dem Trupp führen, wenn David ihm schwört, ihn nicht zu töten und nicht auszuliefern.",
+ "gist_de": "JHWH sagt David zu, dass er den Trupp einholen und Rettung bringen wird. David verfolgt ihn mit 400 Mann; 200 bleiben erschöpft zurück. Ein Ägypter, den sein Herr krank zurückgelassen hat, will David zu dem Trupp führen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Befragung – Verfolgung – der Ägypter",
+    "range": "1SA.30.7-1SA.30.15",
+    "elements": [
+     {
+      "label": "Der Priester Abjatar bringt David den Efod, und David befragt JHWH",
+      "ref": "1SA.30.7-1SA.30.8",
+      "role": "Befragung",
+      "child": "s2"
+     },
+     {
+      "label": "David zieht mit 600 Mann los und kommt bis zum Bach Besor",
+      "ref": "1SA.30.9",
+      "role": "Verfolgung"
+     },
+     {
+      "label": "David verfolgt den Trupp mit 400 Mann weiter; 200 Mann sind zu erschöpft, um den Bach Besor zu überqueren, und bleiben zurück",
+      "ref": "1SA.30.10",
+      "role": "Die Zurückbleibenden"
+     },
+     {
+      "label": "Sie finden einen Ägypter auf dem Feld und geben ihm Brot, Wasser, Feigenkuchen und Rosinenkuchen; sein Geist kehrt zu ihm zurück, denn er hat drei Tage und drei Nächte kein Brot gegessen und kein Wasser getrunken",
+      "ref": "1SA.30.11-1SA.30.12",
+      "role": "Der Ägypter"
+     },
+     {
+      "label": "David fragt den Ägypter aus",
+      "ref": "1SA.30.13-1SA.30.15",
+      "role": "Gespräch",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "refs": [
+        "1SA.30.9",
+        "1SA.30.10"
+       ],
+       "note": "Sechshundert ziehen los, vierhundert gehen weiter, zweihundert bleiben am Bach Besor."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Trupp",
+       "refs": [
+        "1SA.30.8",
+        "1SA.30.15",
+        "1SA.30.23"
+       ],
+       "role": "so heissen die Amalekiter: in Davids Frage an JHWH, in der Bitte an den Ägypter und in Davids Rede über JHWHs Hilfe"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "1SA.30.9",
+       "note": "Die Septuaginta spricht schon hier von vierhundert Mann, die mit David gehen (Entscheid beim Vers)."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "David und JHWH",
+    "range": "1SA.30.8",
+    "elements": [
+     {
+      "label": "fragt, ob er den Trupp verfolgen soll und ob er ihn einholen wird",
+      "ref": "1SA.30.8",
+      "role": "David"
+     },
+     {
+      "label": "sagt, dass David ihn verfolgen soll; er wird ihn ganz gewiss einholen und ganz gewiss Rettung bringen",
+      "ref": "1SA.30.8",
+      "role": "JHWH"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-DAVID",
+       "to": "FIG-GOTT",
+       "ref": "1SA.30.8"
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-DAVID",
+       "ref": "1SA.30.8"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "1SA.30.8",
+       "kind": "Auftrag und Zusage"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.23.9-1SA.23.12"
+       ],
+       "kind": "Rückbezug",
+       "note": "Schon dort lässt sich David von Abjatar den Efod bringen und befragt JHWH."
+      },
+      {
+       "refs": [
+        "1SA.28.6"
+       ],
+       "kind": "Gegenüber",
+       "note": "Dort befragt Saul JHWH und bekommt keine Antwort; hier bekommt David eine."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "dialogue",
+    "subtype": "David und der Ägypter",
+    "range": "1SA.30.13-1SA.30.15",
+    "elements": [
+     {
+      "label": "fragt, wem er gehört und woher er ist",
+      "ref": "1SA.30.13",
+      "role": "David"
+     },
+     {
+      "label": "sagt, dass er ein junger Ägypter ist, der Sklave eines Amalekiters; sein Herr hat ihn zurückgelassen, weil er vor drei Tagen krank geworden ist",
+      "ref": "1SA.30.13",
+      "role": "Ägypter"
+     },
+     {
+      "label": "sagt, dass sie in den Negev der Keretiter, in das Gebiet Judas und in den Negev Kalebs eingefallen sind und Ziklag mit Feuer verbrannt haben",
+      "ref": "1SA.30.14",
+      "role": "Ägypter"
+     },
+     {
+      "label": "fragt, ob er ihn zu diesem Trupp hinabführen will",
+      "ref": "1SA.30.15",
+      "role": "David"
+     },
+     {
+      "label": "verlangt, dass David ihm bei Gott schwört, ihn nicht zu töten und ihn nicht in die Hand seines Herrn auszuliefern; dann will er ihn zu dem Trupp hinabführen",
+      "ref": "1SA.30.15",
+      "role": "Ägypter"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-DAVID",
+       "to": "FIG-AEGYPTER-ZIKLAG",
+       "refs": [
+        "1SA.30.13",
+        "1SA.30.15"
+       ]
+      },
+      {
+       "who": "FIG-AEGYPTER-ZIKLAG",
+       "to": "FIG-DAVID",
+       "refs": [
+        "1SA.30.13-1SA.30.14",
+        "1SA.30.15"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "ref": "1SA.30.15",
+       "kind": "Bedingung und Zusage"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.30.7-1SA.30.8",
+   "text_de": "David befragt JHWH, ob er den Trupp verfolgen soll; JHWH sagt ihm, dass er ihn ganz gewiss einholen und Rettung bringen wird.",
+   "reason_de": "Wendepunkt in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "David befragte JHWH",
+    "du wirst ihn ganz gewiss einholen",
+    "ganz gewiss Rettung bringen"
+   ]
+  },
+  {
+   "reference": "1SA.30.9-1SA.30.10",
+   "text_de": "David zieht mit 600 Mann los; 200 sind zu erschöpft und bleiben am Bach Besor zurück, 400 verfolgen den Trupp weiter.",
+   "reason_de": "Voraussetzung für 30,21–25 (Kriterien 1 und 3).",
+   "keywords": [
+    "sechshundert Mann",
+    "zweihundert Mann blieben zurück",
+    "den Bach Besor zu überqueren"
+   ]
+  },
+  {
+   "reference": "1SA.30.11-1SA.30.15",
+   "text_de": "Sie finden einen Ägypter und geben ihm Brot und Wasser; er verlangt einen Schwur und will David zu dem Trupp hinabführen.",
+   "reason_de": "Der Weg zum Trupp in wörtlicher Rede (Kriterien 1 und 3).",
+   "keywords": [
+    "sie fanden einen Ägypter auf dem Feld",
+    "mein Herr hat mich zurückgelassen",
+    "Dann führe ich dich zu diesem Trupp hinab"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-GOTT",
+  "FIG-ABJATAR",
+  "FIG-MAENNER-DAVIDS",
+  "FIG-AEGYPTER-ZIKLAG",
+  "FIG-AMALEK"
+ ],
+ "places": [
+  "FIG-ORT-BESOR",
+  "FIG-ORT-NEGEV",
+  "FIG-ORT-ZIKLAG"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.30.7-1SA.30.15",
+   "fingerprint": "e56058e1732e486f"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Struktur und Zusammenfassung an 30,7–15 geprüft: Auftrag und Zusage JHWHs, die Zahlen 600, 400 und 200 und die Bedingung des Ägypters stimmen. Verweise auf 23,9–12 und 28,6 nachgesehen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung in beiden Sprachen: JHWHs Auftrag, den Trupp zu verfolgen, ergänzt (30,8)",
+   "Struktur und Zusammenfassung in beiden Sprachen: «kein Brot gegessen und kein Wasser getrunken» statt «nichts» (30,12)",
+   "Struktur und Zusammenfassung in beiden Sprachen: «vor drei Tagen» steht wie im Lesetext beim Krankwerden, und die Krankheit ist der Grund (30,13)",
+   "Struktur und Zusammenfassung in beiden Sprachen: Das Hinabführen ist hier eine Zusage («dann will er …»), kein Bericht (30,15)",
+   "Kurzsatz Züritüütsch: Wortstellung «won en sin Herr chrank zruggglaa hät»"
+  ]
+ }
+}
