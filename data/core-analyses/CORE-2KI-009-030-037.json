@@ -32,7 +32,7 @@
       "role": "Frage"
      },
      {
-      "label": "Jehu: Wer hält zu mir? Hofbeamte werfen Isebel hinunter, und er zertritt sie",
+      "label": "Jehu: Wer hält zu mir? Werft sie hinunter! Hofbeamte werfen Isebel hinunter, und er zertritt sie",
       "ref": "2KI.9.32-2KI.9.33",
       "role": "Tod"
      },
@@ -92,23 +92,23 @@
    {
     "id": "s2",
     "pattern": "fulfilment",
-    "subtype": "angekündigt → eingetroffen",
+    "subtype": "angekündigt → eingetroffen, wie Jehu es sagt",
     "range": "2KI.9.34-2KI.9.37",
     "elements": [
-     {
-      "label": "Jehu will die Tochter eines Königs begraben lassen → Man findet nur Schädel, Füsse und Handflächen",
-      "ref": "2KI.9.34-2KI.9.35",
-      "role": "Befund",
-      "links": [
-       "2KI.9.10"
-      ]
-     },
      {
       "label": "Das Wort JHWHs durch Elija: Hunde werden Isebels Fleisch fressen, und ihre Leiche wird wie Mist auf dem Feld sein",
       "ref": "2KI.9.36-2KI.9.37",
       "role": "Ankündigung",
       "links": [
        "1KI.21.23"
+      ]
+     },
+     {
+      "label": "Als man Isebel begraben will, findet man nur Schädel, Füsse und Handflächen",
+      "ref": "2KI.9.34-2KI.9.35",
+      "role": "Befund",
+      "links": [
+       "2KI.9.10"
       ]
      }
     ],
@@ -177,9 +177,149 @@
    "fingerprint": "745fee175a834c86"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Isebel am Fenster, ihre Frage, der Befehl und das Wort durch Elija am Text 9,30–37 geprüft; 1. Könige 21,23 nachgeschlagen; dass sich das Wort erfüllt, sagt Jehu, nicht der Erzähler.",
+  "changes_de": [
+   "Struktur: Jehus Befehl «Werft sie hinunter!» ergänzt (9,33).",
+   "Struktur s2: Ankündigung vor den Befund gestellt und als Jehus Aussage bezeichnet."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "am Fenster – hinuntergeworfen – nicht mehr zu begraben – das Wort JHWHs",
+       "range": "2KI.9.30-2KI.9.37",
+       "elements": [
+        {
+         "label": "Isebel hört, dass Jehu kommt, schminkt und schmückt sich und schaut durch das Fenster hinab",
+         "ref": "2KI.9.30",
+         "role": "Fenster"
+        },
+        {
+         "label": "Ist es Friede, Simri, der seinen Herrn getötet hat?",
+         "ref": "2KI.9.31",
+         "role": "Frage"
+        },
+        {
+         "label": "Jehu: Wer hält zu mir? Hofbeamte werfen Isebel hinunter, und er zertritt sie",
+         "ref": "2KI.9.32-2KI.9.33",
+         "role": "Tod"
+        },
+        {
+         "label": "Jehu isst und trinkt und befiehlt, sie zu begraben; man findet kaum etwas von ihr, und er führt das Wort JHWHs durch Elija an",
+         "ref": "2KI.9.34-2KI.9.37",
+         "role": "Begräbnis",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Isebel",
+          "to": "Jehu",
+          "ref": "2KI.9.31"
+         },
+         {
+          "who": "Jehu",
+          "to": "die Leute am Fenster",
+          "refs": [
+           "2KI.9.32",
+           "2KI.9.33"
+          ]
+         },
+         {
+          "who": "Jehu",
+          "to": "die Seinen (nicht genannt)",
+          "refs": [
+           "2KI.9.34",
+           "2KI.9.36-2KI.9.37"
+          ]
+         }
+        ],
+        "stance": [
+         {
+          "ref": "2KI.9.31",
+          "note": "«Simri» nennt Isebel Jehu; Simri brachte nach [[1KI.16.10]] seinen König um."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "2KI.9.33",
+          "note": "«Er zertrat sie» meint wohl Jehu mit Wagen und Pferden."
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "2KI.9.33",
+          "note": "Die Septuaginta hat die Mehrzahl: «sie zertraten sie»."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "fulfilment",
+       "subtype": "angekündigt → eingetroffen",
+       "range": "2KI.9.34-2KI.9.37",
+       "elements": [
+        {
+         "label": "Jehu will die Tochter eines Königs begraben lassen → Man findet nur Schädel, Füsse und Handflächen",
+         "ref": "2KI.9.34-2KI.9.35",
+         "role": "Befund",
+         "links": [
+          "2KI.9.10"
+         ]
+        },
+        {
+         "label": "Das Wort JHWHs durch Elija: Hunde werden Isebels Fleisch fressen, und ihre Leiche wird wie Mist auf dem Feld sein",
+         "ref": "2KI.9.36-2KI.9.37",
+         "role": "Ankündigung",
+         "links": [
+          "1KI.21.23"
+         ]
+        }
+       ],
+       "features": {
+        "stance": [
+         {
+          "ref": "2KI.9.36",
+          "note": "Dass sich damit Elijas Wort erfüllt, sagt Jehu; der Erzähler berichtet nicht, dass Hunde Isebel gefressen haben."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "2KI.9.37",
+          "refs": [
+           "1KI.21.23"
+          ],
+          "note": "Dort steht das Wort über die Hunde; die Worte in 9,37 stehen dort nicht."
+         }
+        ]
+       },
+       "visual": "timeline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

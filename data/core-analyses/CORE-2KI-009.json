@@ -12,8 +12,8 @@
   "CORE-2KI-009-027-029",
   "CORE-2KI-009-030-037"
  ],
- "core_de": "Ein Prophetenjünger salbt Jehu im Auftrag Elischas zum König über Israel, der das Haus Ahabs erschlagen soll; Jehu trifft Joram mit dem Bogen, Ahasja von Juda stirbt auf der Flucht, und Isebel wird auf Jehus Befehl aus dem Fenster geworfen.",
- "gist_de": "Jehu wird zum König über Israel gesalbt und soll das Haus Ahabs erschlagen; er erschiesst Joram, Ahasja von Juda stirbt auf der Flucht, und Isebel wird auf seinen Befehl aus dem Fenster geworfen.",
+ "core_de": "Ein Prophetenjünger salbt Jehu im Auftrag Elischas zum König über Israel, und Jehu soll das Haus Ahabs erschlagen; er trifft Joram von Israel mit dem Bogen, Ahasja von Juda flieht und stirbt in Megiddo, und Isebel wird auf Jehus Befehl aus dem Fenster geworfen.",
+ "gist_de": "Jehu wird zum König über Israel gesalbt und soll das Haus Ahabs erschlagen; er trifft Joram von Israel mit dem Bogen, Ahasja von Juda flieht und stirbt, und Isebel wird auf Jehus Befehl aus dem Fenster geworfen.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -85,7 +85,7 @@
    {
     "id": "s2",
     "pattern": "series",
-    "subtype": "«Ist es Friede?» – vier Fragende",
+    "subtype": "«Ist es Friede?» – wer Jehu fragt",
     "range": "2KI.9.11-2KI.9.31",
     "elements": [
      {
@@ -188,11 +188,11 @@
  "basis": [
   {
    "record": "CORE-2KI-009-001-013",
-   "fingerprint": "bcd0d272cd35fc61"
+   "fingerprint": "3073e55e6e45c469"
   },
   {
    "record": "CORE-2KI-009-014-026",
-   "fingerprint": "33790770caff2a41"
+   "fingerprint": "e53b764075541cd2"
   },
   {
    "record": "CORE-2KI-009-027-029",
@@ -200,12 +200,152 @@
   },
   {
    "record": "CORE-2KI-009-030-037",
-   "fingerprint": "2aa8299454b5c330"
+   "fingerprint": "84bd6f97c22bbb1a"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle vier Abschnitte enthalten; Leitwörter «Friede» und «Feldstück, Stück Land» am hebräischen Wort nachgeschlagen; der Auftrag nennt Ahasja nicht, und das ist vermerkt.",
+  "changes_de": [
+   "Kernaussage: «König über Israel, der …» → eindeutig auf Jehu bezogen; Joram als König von Israel bezeichnet.",
+   "Kurzsatz: «erschiesst» → «trifft … mit dem Bogen» wie im Lesetext; «auf seinen Befehl» → «auf Jehus Befehl».",
+   "Struktur: «vier Fragende» → «wer Jehu fragt»; es sind die Offiziere, zwei Reiter, Joram und Isebel.",
+   "Zusammenfassung: Handlung und Wort JHWHs getrennt."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Ein Prophetenjünger salbt Jehu im Auftrag Elischas zum König über Israel, der das Haus Ahabs erschlagen soll; Jehu trifft Joram mit dem Bogen, Ahasja von Juda stirbt auf der Flucht, und Isebel wird auf Jehus Befehl aus dem Fenster geworfen.",
+    "gist_de": "Jehu wird zum König über Israel gesalbt und soll das Haus Ahabs erschlagen; er erschiesst Joram, Ahasja von Juda stirbt auf der Flucht, und Isebel wird auf seinen Befehl aus dem Fenster geworfen.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Salbung – Joram – Ahasja – Isebel",
+       "range": "2KI.9.1-2KI.9.37",
+       "elements": [
+        {
+         "label": "Ein Prophetenjünger salbt Jehu zum König über Israel; er soll das Haus Ahabs erschlagen",
+         "ref": "2KI.9.1-2KI.9.13",
+         "role": "Salbung",
+         "links": [
+          "2KI.9.24",
+          "2KI.9.33"
+         ]
+        },
+        {
+         "label": "Jehu trifft Joram, den König von Israel, beim Stück Land Nabots",
+         "ref": "2KI.9.14-2KI.9.26",
+         "role": "Joram"
+        },
+        {
+         "label": "Ahasja, der König von Juda, flieht und stirbt in Megiddo",
+         "ref": "2KI.9.27-2KI.9.29",
+         "role": "Ahasja"
+        },
+        {
+         "label": "Isebel wird in Jesreel aus dem Fenster geworfen",
+         "ref": "2KI.9.30-2KI.9.37",
+         "role": "Isebel",
+         "links": [
+          "2KI.9.10"
+         ],
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "ref": "2KI.9.7",
+          "kind": "Auftrag",
+          "note": "Der Auftrag nennt das Haus Ahabs; Ahasja von Juda nennt er nicht."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Feldstück, Stück Land",
+          "refs": [
+           "2KI.9.10",
+           "2KI.9.21",
+           "2KI.9.25",
+           "2KI.9.26",
+           "2KI.9.36",
+           "2KI.9.37"
+          ],
+          "role": "im Hebräischen zwei eng verwandte Wörter: Isebel auf dem Feldstück von Jesreel, Joram auf dem Stück Land Nabots"
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "«Ist es Friede?» – vier Fragende",
+       "range": "2KI.9.11-2KI.9.31",
+       "elements": [
+        {
+         "label": "Die Offiziere, als der junge Mann geflohen ist",
+         "ref": "2KI.9.11",
+         "role": "Offiziere"
+        },
+        {
+         "label": "Zwei Reiter im Auftrag des Königs",
+         "ref": "2KI.9.17-2KI.9.19",
+         "role": "Reiter"
+        },
+        {
+         "label": "Joram beim Stück Land Nabots",
+         "ref": "2KI.9.22",
+         "role": "Joram"
+        },
+        {
+         "label": "Isebel am Fenster: Ist es Friede, Simri?",
+         "ref": "2KI.9.31",
+         "role": "Isebel"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Friede",
+          "refs": [
+           "2KI.9.11",
+           "2KI.9.17",
+           "2KI.9.18",
+           "2KI.9.19",
+           "2KI.9.22",
+           "2KI.9.31"
+          ],
+          "role": "Frage an Jehu, von den Offizieren bis zu Isebel; zu den Reitern und zu Joram nimmt er das Wort auf"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "2KI.9.11",
+          "note": "Das hebräische Wort meint Frieden und Wohlergehen; die Offiziere fragen wohl nur, ob alles in Ordnung ist."
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
