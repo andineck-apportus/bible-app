@@ -1,0 +1,153 @@
+{
+ "id": "CORE-1SA-023-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.23.1-1SA.23.5",
+ "target": "TU-1SA-023-001-005",
+ "core_de": "Die Philister kämpfen gegen Keïla und plündern die Tennen. David befragt JHWH, und JHWH sagt, dass David die Philister schlagen und Keïla retten soll; als Davids Männer Angst haben, befragt David JHWH noch einmal, und JHWH sagt, dass er die Philister in Davids Hand gibt. David rettet die Bewohner von Keïla.",
+ "gist_de": "Die Philister kämpfen gegen Keïla. David befragt JHWH, und JHWH sagt, dass David Keïla retten soll und dass er die Philister in Davids Hand gibt; David rettet die Bewohner von Keïla.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Nachricht – Befragung – Einwand – Befragung – Rettung",
+    "range": "1SA.23.1-1SA.23.5",
+    "elements": [
+     {
+      "label": "Man berichtet David, dass die Philister gegen Keïla kämpfen und die Tennen plündern",
+      "ref": "1SA.23.1",
+      "role": "Nachricht"
+     },
+     {
+      "label": "David fragt JHWH, ob er hingehen und diese Philister schlagen soll; JHWH sagt, dass er die Philister schlagen und Keïla retten soll",
+      "ref": "1SA.23.2",
+      "role": "Erste Befragung"
+     },
+     {
+      "label": "Davids Männer sagen, dass sie schon in Juda Angst haben, um wie viel mehr, wenn sie nach Keïla gehen, gegen die Schlachtreihen der Philister",
+      "ref": "1SA.23.3",
+      "role": "Einwand der Männer"
+     },
+     {
+      "label": "David befragt JHWH noch einmal; JHWH sagt, dass David nach Keïla hinabziehen soll, denn er gibt die Philister in Davids Hand",
+      "ref": "1SA.23.4",
+      "role": "Zweite Befragung"
+     },
+     {
+      "label": "David und seine Männer gehen nach Keïla; David kämpft gegen die Philister, treibt ihr Vieh weg, bringt ihnen eine grosse Niederlage bei und rettet die Bewohner von Keïla",
+      "ref": "1SA.23.5",
+      "role": "Rettung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-DAVID",
+       "to": "FIG-GOTT",
+       "refs": [
+        "1SA.23.2",
+        "1SA.23.4"
+       ]
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-DAVID",
+       "refs": [
+        "1SA.23.2",
+        "1SA.23.4"
+       ]
+      },
+      {
+       "who": "FIG-MAENNER-DAVIDS",
+       "to": "FIG-DAVID",
+       "ref": "1SA.23.3"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "retten",
+       "refs": [
+        "1SA.23.2",
+        "1SA.23.5"
+       ],
+       "role": "zuerst im Auftrag JHWHs, dann im Satz des Erzählers über David"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.14.37",
+        "1SA.28.6"
+       ],
+       "kind": "Vergleich",
+       "note": "Dort befragt Saul Gott und bekommt keine Antwort."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.23.1-1SA.23.2",
+   "text_de": "Man berichtet David, dass die Philister gegen Keïla kämpfen; David befragt JHWH, und JHWH sagt, dass David die Philister schlagen und Keïla retten soll.",
+   "reason_de": "Auslöser in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "die Philister kämpfen gegen Keïla",
+    "rette Keïla"
+   ]
+  },
+  {
+   "reference": "1SA.23.3-1SA.23.4",
+   "text_de": "Davids Männer haben Angst; David befragt JHWH noch einmal, und JHWH sagt, dass er die Philister in Davids Hand gibt.",
+   "reason_de": "Wendepunkt (Kriterien 1 und 3).",
+   "keywords": [
+    "wir haben schon hier in Juda Angst",
+    "ich gebe die Philister in deine Hand"
+   ]
+  },
+  {
+   "reference": "1SA.23.5",
+   "text_de": "David kämpft gegen die Philister, bringt ihnen eine grosse Niederlage bei und rettet die Bewohner von Keïla.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "eine grosse Niederlage",
+    "So rettete David die Bewohner von Keïla"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-MAENNER-DAVIDS",
+  "FIG-GOTT",
+  "FIG-PHILISTER"
+ ],
+ "places": [
+  "FIG-ORT-KEILA"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.23.1-1SA.23.5",
+   "fingerprint": "ec8fa8cf27b93411"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "supersedes": null
+ }
+}

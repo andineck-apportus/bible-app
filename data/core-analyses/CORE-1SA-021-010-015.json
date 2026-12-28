@@ -1,0 +1,162 @@
+{
+ "id": "CORE-1SA-021-010-015",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.21.10-1SA.21.15",
+ "target": "TU-1SA-021-010-015",
+ "core_de": "David flieht an jenem Tag vor Saul und kommt zu Achisch, dem König von Gat. Die Knechte des Achisch fragen, ob das nicht David ist, der König des Landes; David fürchtet sich sehr vor Achisch und benimmt sich wie ein Wahnsinniger. Achisch fragt, warum seine Knechte diesen Mann zu ihm gebracht haben.",
+ "gist_de": "David flieht vor Saul zu Achisch, dem König von Gat. David fürchtet sich sehr vor Achisch und benimmt sich wie ein Wahnsinniger; Achisch fragt seine Knechte, warum sie diesen Mann zu ihm bringen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Flucht – Erkennungsfrage – Verstellung – Antwort des Königs",
+    "range": "1SA.21.10-1SA.21.15",
+    "elements": [
+     {
+      "label": "David flieht an jenem Tag vor Saul und kommt zu Achisch, dem König von Gat",
+      "ref": "1SA.21.10",
+      "role": "Flucht"
+     },
+     {
+      "label": "Die Knechte des Achisch fragen, ob das nicht David ist, der König des Landes, und erinnern an das Lied vom Reigentanz: Saul hat seine Tausende erschlagen und David seine Zehntausende",
+      "ref": "1SA.21.11",
+      "role": "Frage der Knechte"
+     },
+     {
+      "label": "David nimmt sich diese Worte zu Herzen und fürchtet sich sehr vor Achisch; er benimmt sich wie ein Wahnsinniger, kritzelt auf die Türen des Tores und lässt seinen Speichel in seinen Bart fliessen",
+      "ref": "1SA.21.12-1SA.21.13",
+      "role": "Furcht und Verstellung"
+     },
+     {
+      "label": "Achisch fragt seine Knechte, warum sie diesen Mann zu ihm bringen, ob es ihm an Verrückten fehlt und ob dieser in sein Haus hereinkommen soll",
+      "ref": "1SA.21.14-1SA.21.15",
+      "role": "Antwort des Achisch"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die Knechte des Achisch",
+       "to": "FIG-ACHISCH",
+       "ref": "1SA.21.11"
+      },
+      {
+       "who": "FIG-ACHISCH",
+       "to": "seine Knechte",
+       "ref": "1SA.21.14-1SA.21.15"
+      }
+     ],
+     "stance": [
+      {
+       "ref": "1SA.21.11",
+       "who": "die Knechte des Achisch",
+       "note": "«König des Landes» sagen die Leute von Gat; König in Israel ist zu dieser Zeit noch Saul."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "verrückt",
+       "refs": [
+        "1SA.21.14",
+        "1SA.21.15"
+       ],
+       "role": "dreimal in der Rede des Achisch"
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "1SA.21.15",
+       "note": "Der Abschnitt schliesst mit der Frage des Achisch; dass David weggeht, steht erst in 22,1."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.18.7"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort singen die Frauen dieses Lied."
+      },
+      {
+       "refs": [
+        "1SA.27.2-1SA.27.3"
+       ],
+       "kind": "Vorausblick",
+       "note": "Später geht David mit sechshundert Mann wieder zu Achisch und wohnt bei ihm."
+      },
+      {
+       "refs": [
+        "PSA.34.1"
+       ],
+       "kind": "Überschrift",
+       "note": "Sie nennt dieselbe Verstellung, aber den Namen Abimelech."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.21.10-1SA.21.11",
+   "text_de": "David flieht vor Saul und kommt zu Achisch, dem König von Gat; dessen Knechte fragen, ob das nicht David ist, von dem man beim Reigentanz gesungen hat.",
+   "reason_de": "Auslöser (Kriterien 2 und 3).",
+   "keywords": [
+    "floh an jenem Tag vor Saul",
+    "Saul hat seine Tausende erschlagen"
+   ]
+  },
+  {
+   "reference": "1SA.21.12-1SA.21.13",
+   "text_de": "David fürchtet sich sehr vor Achisch, verstellt sich und benimmt sich wie ein Wahnsinniger; er kritzelt auf die Türen des Tores und lässt seinen Speichel in seinen Bart fliessen.",
+   "reason_de": "Wendepunkt und Erkennungsmoment (Kriterien 1, 3 und 4).",
+   "keywords": [
+    "er fürchtete sich sehr vor Achisch",
+    "wie ein Wahnsinniger",
+    "kritzelte auf die Türen des Tores"
+   ]
+  },
+  {
+   "reference": "1SA.21.14-1SA.21.15",
+   "text_de": "Achisch fragt seine Knechte, warum sie diesen Mann zu ihm bringen und ob es ihm an Verrückten fehlt.",
+   "reason_de": "Ausgang in wörtlicher Rede (Kriterien 2 und 3).",
+   "keywords": [
+    "Warum bringt ihr ihn zu mir",
+    "Fehlt es mir an Verrückten"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-ACHISCH"
+ ],
+ "places": [
+  "FIG-ORT-GAT"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.21.10-1SA.21.15",
+   "fingerprint": "5b4d55368e2939e4"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "supersedes": null
+ }
+}
