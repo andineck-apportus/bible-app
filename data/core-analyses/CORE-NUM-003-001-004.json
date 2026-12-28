@@ -1,0 +1,133 @@
+{
+ "id": "CORE-NUM-003-001-004",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.3.1-NUM.3.4",
+ "target": "TU-NUM-003-001-004",
+ "core_de": "Von den vier gesalbten und eingesetzten Söhnen Aarons sterben Nadab und Abihu vor JHWH, als sie fremdes Feuer darbringen, und haben keine Söhne; so dienen Eleasar und Itamar als Priester.",
+ "gist_de": "Von Aarons vier Söhnen sterben Nadab und Abihu vor JHWH; Eleasar und Itamar dienen als Priester.",
+ "mode": "genealogy",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "tree",
+    "subtype": "Aaron und seine vier Söhne",
+    "range": "NUM.3.1-NUM.3.4",
+    "elements": [
+     {
+      "label": "Aaron",
+      "ref": "NUM.3.1",
+      "role": "Vater"
+     },
+     {
+      "label": "Nadab, Abihu, Eleasar, Itamar: gesalbt, als Priester eingesetzt",
+      "ref": "NUM.3.2-NUM.3.3",
+      "role": "Söhne"
+     },
+     {
+      "label": "zwei sterben ↔ zwei dienen",
+      "ref": "NUM.3.4",
+      "role": "Fortgang",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "pattern_break": [
+      {
+       "ref": "NUM.3.1",
+       "note": "Die Überschrift nennt Aaron und Mose; aufgezählt werden nur die Söhne Aarons."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "LEV.10.1-LEV.10.2"
+       ],
+       "kind": "Rückverweis",
+       "note": "Der Tod Nadabs und Abihus wird in [[LEV.10.1-LEV.10.2]] erzählt."
+      }
+     ]
+    },
+    "visual": "tree",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "zwei Söhne ↔ zwei Söhne",
+    "range": "NUM.3.4",
+    "elements": [
+     {
+      "label": "bringen fremdes Feuer dar, sterben vor JHWH, ohne Söhne",
+      "ref": "NUM.3.4",
+      "role": "Nadab und Abihu"
+     },
+     {
+      "label": "dienen als Priester vor den Augen ihres Vaters",
+      "ref": "NUM.3.4",
+      "role": "Eleasar und Itamar"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.3.1-NUM.3.3",
+   "text_de": "Aarons Söhne heissen Nadab, Abihu, Eleasar und Itamar; sie sind gesalbt und als Priester eingesetzt.",
+   "reason_de": "Überschrift und vier Namen eröffnen das Kapitel (Kriterium 3); eine Reihe zählt als ein Moment.",
+   "keywords": [
+    "die Geschichte von Aaron und Mose",
+    "der gesalbten Priester"
+   ]
+  },
+  {
+   "reference": "NUM.3.4",
+   "text_de": "Nadab und Abihu sterben vor JHWH, als sie fremdes Feuer darbringen, und haben keine Söhne; so dienen Eleasar und Itamar als Priester.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1) und erklärt, warum später nur Eleasar und Itamar handeln ([[NUM.3.32]], [[NUM.4.28]]).",
+   "keywords": [
+    "fremdes Feuer",
+    "dienten Eleasar und Itamar als Priester"
+   ],
+   "mode": "narrative"
+  }
+ ],
+ "omitted_de": [
+  "Keine Glieder weggelassen; was am Feuer falsch war, sagt der Text nicht"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-AARON"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.3.1-NUM.3.4",
+   "fingerprint": "6b56974af252320c"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-27",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Vier Söhne, Tod von Nadab und Abihu und Dienst von Eleasar und Itamar stimmen; dass der Text den Fehler am Feuer nicht erklärt, ist richtig vermerkt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": []
+ }
+}

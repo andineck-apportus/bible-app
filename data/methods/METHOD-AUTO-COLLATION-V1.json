@@ -8,10 +8,10 @@
   ],
   "kind": "automatic_collation",
   "name_de": "Automatische Zuordnung von Handschriften zu Lesarten",
-  "version": "1.2",
+  "version": "1.3",
   "applies_to": "variant mit base_tokens; witness_transcription im Format MES",
   "question_de": "Welche der erfassten Lesarten steht in einer bestimmten Handschrift oder Ausgabe?",
-  "procedure_de": "Siehe scripts/collate_witnesses.py: Lesart in den SBLGNT-Vers einsetzen, mit der Transkription vereinfacht vergleichen (ohne Akzente; gleich klingende Laute vereinheitlicht; abgekürzte heilige Namen wie θν für θεόν und Zahlzeichen wie ιβʹ für δώδεκα aufgelöst), Fenster mit drei Wörtern Kontext, Lesartwörter müssen vorkommen, Korrekturschichten getrennt. Fehlt in einem Zeugen der ganze Vers, gilt die Lesart, die ihn auslässt; gibt es keine solche, heisst das Ergebnis «der ganze Vers fehlt». Zieht die Quelle eine Versgrenze anders, werden beide Verse zusammen verglichen. Kommt derselbe Wortlaut im Vers zweimal vor, zählt die am besten passende Umgebung. Lässt sich ein Zeichen nicht eindeutig auflösen und könnte es für ein Wort einer sonst fehlenden Lesart stehen, heisst das Ergebnis «unklar». Ergebnis Lesart, «andere Form», «unklar», «der ganze Vers fehlt» oder «nicht erhalten».",
+  "procedure_de": "Siehe scripts/collate_witnesses.py: Lesart in den SBLGNT-Vers einsetzen, mit der Transkription vereinfacht vergleichen (ohne Akzente; gleich klingende Laute vereinheitlicht; abgekürzte heilige Namen wie θν für θεόν und Zahlzeichen wie ιβʹ für δώδεκα aufgelöst), Fenster mit drei Wörtern Kontext, Lesartwörter müssen vorkommen, Korrekturschichten getrennt. Fehlt in einem Zeugen der ganze Vers, gilt die Lesart, die ihn auslässt; gibt es keine solche, heisst das Ergebnis «der ganze Vers fehlt». Zieht die Quelle eine Versgrenze anders, werden beide Verse zusammen verglichen. Kommt derselbe Wortlaut im Vers zweimal vor, zählt die am besten passende Umgebung. Bringt eine Lesart einen eigenen Vers mit (z. B. Mt 17,21), wird dieser Vers der Handschrift mitverglichen, auch wenn sie ihn an anderer Stelle hat (z. B. Mt 23,14 vor 23,13); reicht eine Lesart in den nächsten Vers, werden beide Verse ganz verglichen. Stehen neben der passenden Lesart die Wörter, die nur eine andere Lesart hat, heisst das Ergebnis «andere Form». Die eigenen Wörter einer Lesart müssen bei der Stelle stehen, nicht nur sonst im Vers; «wir» und «ihr» (ἡμ-/ὑμ-) gelten trotz gleichem Klang als verschiedene Wörter. Klingen zwei Lesarten fast gleich (εἰδώς/ἰδών), entscheidet das buchstäblich vorhandene Wort. Ist der entscheidende Wortlaut in der Abschrift nur ergänzt oder passen die erhaltenen Buchstaben auch zu einer anderen Lesart, heisst das Ergebnis «unklar» mit Hinweis. Lässt sich ein Zeichen nicht eindeutig auflösen und könnte es für ein Wort einer sonst fehlenden Lesart stehen, heisst das Ergebnis «unklar». Ergebnis Lesart, «andere Form», «unklar», «der ganze Vers fehlt» oder «nicht erhalten».",
   "assumptions_and_limits_de": [
     "Grundlage sind Sekundärtranskriptionen des CNTR, keine eigene Lesung am Faksimile.",
     "Die Zuordnung ist maschinell; bei Umstellungen, Auslassungen in der Nähe und abweichender Schreibung kann sie danebenliegen. Der Rohtext der Handschrift wird deshalb immer mit angezeigt.",
@@ -19,7 +19,8 @@
     "Nur die importierten Handschriften werden berücksichtigt: die grossen alten Majuskeln, frühe Papyri und kleinere Einzeltexte, soweit das CNTR sie abgeschrieben hat; späte Handschriften, alte Übersetzungen und Kirchenväter fehlen.",
     "Abgleich mit dem SBLGNT-Apparat für Mk 3,20–35: 50 von 52 Zuordnungen der Ausgaben WH und RP stimmen; eine Abweichung (3,20 RP) ist ein echter Unterschied zwischen den Quellen, eine (3,27 RP) bleibt «andere Form».",
     "Zahlzeichen verraten weder Fallendung noch Ordnungszahl, einzelne Abkürzungen sind mehrdeutig; solche Stellen können «unklar» bleiben.",
-    "Abgleich mit dem SBLGNT-Apparat für die Ausgaben WH und RP in den übersetzten Büchern des Neuen Testaments (27.12.2026): 7524 von 7634 Zuordnungen stimmen."
+    "Abgleich mit dem SBLGNT-Apparat für die Ausgaben WH und RP in den übersetzten Büchern des Neuen Testaments (28.12.2026): 7559 von 7634 Zuordnungen stimmen.",
+    "An welchem Wort eine Lesart hängt, geben die Zeichen im SBLGNT-Text vor. Steht dasselbe Wort zweimal im Vers, passt die Angabe an einzelnen Stellen besser zum anderen Vorkommen (Mt 28,3; Lk 21,33; Joh 6,35; Apg 20,13; Offb 7,16; 8,9); dort sind die Zuordnungen unsicher."
   ],
   "authorship_de": "Methode entworfen 2026-10-12 (KI-Entwurf, Claude); Ergebnisse maschinell berechnet.",
   "revision_log": [
@@ -50,6 +51,24 @@
           "Schreibvarianten (z. B. ει statt ι) werden bewusst nicht als eigene Lesart gewertet.",
           "Nur die importierten Handschriften werden berücksichtigt: die grossen alten Majuskeln, frühe Papyri und kleinere Einzeltexte, soweit das CNTR sie abgeschrieben hat; späte Handschriften, alte Übersetzungen und Kirchenväter fehlen.",
           "Abgleich mit dem SBLGNT-Apparat für Mk 3,20–35: 50 von 52 Zuordnungen der Ausgaben WH und RP stimmen; eine Abweichung (3,20 RP) ist ein echter Unterschied zwischen den Quellen, eine (3,27 RP) bleibt «andere Form»."
+        ]
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "change_de": "Zusätzliche Verse einer Lesart werden mitverglichen (bisher galten alle Handschriften als «ohne»); Mischformen, wiederkehrender Wortlaut, ähnlich klingende Lesarten und «wir»/«ihr» werden unterschieden; in der Abschrift nur ergänzter Wortlaut zählt nicht mehr als Zeugnis (1129 Zuordnungen an 766 Stellen geändert).",
+      "previous": {
+        "version": "1.2",
+        "procedure_de": "Siehe scripts/collate_witnesses.py: Lesart in den SBLGNT-Vers einsetzen, mit der Transkription vereinfacht vergleichen (ohne Akzente; gleich klingende Laute vereinheitlicht; abgekürzte heilige Namen wie θν für θεόν und Zahlzeichen wie ιβʹ für δώδεκα aufgelöst), Fenster mit drei Wörtern Kontext, Lesartwörter müssen vorkommen, Korrekturschichten getrennt. Fehlt in einem Zeugen der ganze Vers, gilt die Lesart, die ihn auslässt; gibt es keine solche, heisst das Ergebnis «der ganze Vers fehlt». Zieht die Quelle eine Versgrenze anders, werden beide Verse zusammen verglichen. Kommt derselbe Wortlaut im Vers zweimal vor, zählt die am besten passende Umgebung. Lässt sich ein Zeichen nicht eindeutig auflösen und könnte es für ein Wort einer sonst fehlenden Lesart stehen, heisst das Ergebnis «unklar». Ergebnis Lesart, «andere Form», «unklar», «der ganze Vers fehlt» oder «nicht erhalten».",
+        "assumptions_and_limits_de": [
+          "Grundlage sind Sekundärtranskriptionen des CNTR, keine eigene Lesung am Faksimile.",
+          "Die Zuordnung ist maschinell; bei Umstellungen, Auslassungen in der Nähe und abweichender Schreibung kann sie danebenliegen. Der Rohtext der Handschrift wird deshalb immer mit angezeigt.",
+          "Schreibvarianten (z. B. ει statt ι) werden bewusst nicht als eigene Lesart gewertet.",
+          "Nur die importierten Handschriften werden berücksichtigt: die grossen alten Majuskeln, frühe Papyri und kleinere Einzeltexte, soweit das CNTR sie abgeschrieben hat; späte Handschriften, alte Übersetzungen und Kirchenväter fehlen.",
+          "Abgleich mit dem SBLGNT-Apparat für Mk 3,20–35: 50 von 52 Zuordnungen der Ausgaben WH und RP stimmen; eine Abweichung (3,20 RP) ist ein echter Unterschied zwischen den Quellen, eine (3,27 RP) bleibt «andere Form».",
+          "Zahlzeichen verraten weder Fallendung noch Ordnungszahl, einzelne Abkürzungen sind mehrdeutig; solche Stellen können «unklar» bleiben.",
+          "Abgleich mit dem SBLGNT-Apparat für die Ausgaben WH und RP in den übersetzten Büchern des Neuen Testaments (27.12.2026): 7533 von 7634 Zuordnungen stimmen.",
+          "An welchem Wort eine Lesart hängt, geben die Zeichen im SBLGNT-Text vor. Steht dasselbe Wort zweimal im Vers, passt die Angabe an einzelnen Stellen besser zum anderen Vorkommen (Mt 28,3; Lk 21,33; Joh 6,35; Apg 20,13; Offb 7,16; 8,9); dort sind die Zuordnungen unsicher."
         ]
       }
     }

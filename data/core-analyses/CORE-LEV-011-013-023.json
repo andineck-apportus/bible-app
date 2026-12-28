@@ -1,0 +1,205 @@
+{
+ "id": "CORE-LEV-011-013-023",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "LEV.11.13-LEV.11.23",
+ "target": "TU-LEV-011-013-023",
+ "core_de": "Die aufgezählten Vögel und das geflügelte Kleingetier, das auf vier Füssen geht, sind für die Israeliten etwas Abscheuliches; vom Kleingetier dürfen sie nur essen, was Sprungbeine hat: Heuschrecken und Grashüpfer.",
+ "gist_de": "Eine Reihe von Vögeln dürfen die Israeliten nicht essen. Vom geflügelten Kleingetier dürfen sie nur Heuschrecken und Grashüpfer essen.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "Vögel, geflügeltes Kleingetier",
+    "range": "LEV.11.13-LEV.11.23",
+    "elements": [
+     {
+      "label": "verabscheuen, nicht essen",
+      "ref": "LEV.11.13-LEV.11.19",
+      "role": "Vögel",
+      "child": "s2"
+     },
+     {
+      "label": "etwas Abscheuliches, mit einer Ausnahme",
+      "ref": "LEV.11.20-LEV.11.23",
+      "role": "geflügeltes Kleingetier",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-GRUPPE-ISRAEL (durch Mose und Aaron)",
+       "refs": [
+        "LEV.11.13-LEV.11.23"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Verbot",
+       "ref": "LEV.11.13-LEV.11.20"
+      },
+      {
+       "kind": "Erlaubnis",
+       "ref": "LEV.11.21-LEV.11.22"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "etwas Abscheuliches",
+       "refs": [
+        "LEV.11.10",
+        "LEV.11.11",
+        "LEV.11.12",
+        "LEV.11.13",
+        "LEV.11.20",
+        "LEV.11.23",
+        "LEV.11.41",
+        "LEV.11.42"
+       ],
+       "role": "verklammernd: Urteil über Wassertiere ohne Flossen, Vögel und Kleingetier"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "LEV.11.13-LEV.11.19",
+       "note": "Bei den Vögeln nennt der Text kein Merkmal, nur Namen."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "LEV.11.13-LEV.11.19",
+       "note": "Welche Vögel gemeint sind, ist bei vielen Namen unsicher."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "zwanzig Namen",
+    "range": "LEV.11.13-LEV.11.19",
+    "elements": [
+     {
+      "label": "Adler, Bartgeier, Mönchsgeier",
+      "ref": "LEV.11.13"
+     },
+     {
+      "label": "Milan, alle Arten von Weihen",
+      "ref": "LEV.11.14"
+     },
+     {
+      "label": "alle Arten von Raben",
+      "ref": "LEV.11.15"
+     },
+     {
+      "label": "Strauss, Ohreule, Möwe, alle Arten von Habichten",
+      "ref": "LEV.11.16"
+     },
+     {
+      "label": "Steinkauz, Kormoran, Uhu",
+      "ref": "LEV.11.17"
+     },
+     {
+      "label": "Schleiereule, Pelikan, Schmutzgeier",
+      "ref": "LEV.11.18"
+     },
+     {
+      "label": "Storch, alle Arten von Reihern, Wiedehopf, Fledermaus",
+      "ref": "LEV.11.19"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "mit ↔ ohne Sprungbeine",
+    "range": "LEV.11.20-LEV.11.23",
+    "elements": [
+     {
+      "label": "das dürft ihr essen: Wanderheuschrecken, Solam-Heuschrecken, Chargol-Heuschrecken, Grashüpfer, alle Arten",
+      "ref": "LEV.11.21-LEV.11.22",
+      "role": "mit Sprungbeinen, um auf der Erde zu hüpfen"
+     },
+     {
+      "label": "etwas Abscheuliches",
+      "ref": "LEV.11.20",
+      "role": "alles andere auf vier Füssen",
+      "links": [
+       "LEV.11.23"
+      ]
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "LEV.11.13-LEV.11.19",
+   "text_de": "Zwanzig Namen von Vögeln, vom Adler bis zur Fledermaus: Die Israeliten sollen sie verabscheuen und dürfen sie nicht essen.",
+   "reason_de": "Die Reihe zählt als Ganzes; ein Merkmal nennt der Text hier nicht (Kriterium 1).",
+   "keywords": [
+    "diese unter den Vögeln sollt ihr verabscheuen",
+    "den Adler",
+    "die Fledermaus"
+   ]
+  },
+  {
+   "reference": "LEV.11.20-LEV.11.23",
+   "text_de": "Geflügeltes Kleingetier auf vier Füssen ist etwas Abscheuliches; essen dürfen sie nur, was Sprungbeine hat: alle Arten von Heuschrecken und Grashüpfern, die der Text mit vier Namen nennt.",
+   "reason_de": "Regel mit Ausnahme (Kriterien 1 und 2).",
+   "keywords": [
+    "Alles geflügelte Kleingetier, das auf vier Füssen geht",
+    "Sprungbeine",
+    "alle Arten von Wanderheuschrecken"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Zweite Fassung der Regel (11,23) – Wiederholung von 11,20"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "LEV.11.13-LEV.11.23",
+   "fingerprint": "61fb8d08c871691c"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle zwanzig Vogelnamen und die vier Namen der Heuschrecken und Grashüpfer vorhanden; dass der Text bei den Vögeln kein Merkmal nennt und viele Namen unsicher sind, ist vermerkt.",
+  "changes_de": [
+   "Kernaussage: «davon» bezog sich auch auf die Vögel; jetzt «vom Kleingetier».",
+   "Kernaussage und Moment 11,20–23: «vier Arten» → vier Namen, weil der Text bei jedem Namen «alle Arten von» sagt.",
+   "Zusammenfassung (Hochdeutsch und Züritüütsch), erster Satz: umgestellt, weil «Diese Vögel sollen die Israeliten verabscheuen» auch umgekehrt gelesen werden konnte."
+  ]
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "id": "CORE-NUM-032-028-032",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.32.28-NUM.32.32",
+ "target": "TU-NUM-032-028-032",
+ "core_de": "Mose befiehlt Eleasar, Josua und den Oberhäuptern: Ziehen die Gaditer und die Rubeniter gerüstet mit, sollen sie Gilead bekommen, sonst Besitz im Land Kanaan; sie sagen noch einmal zu.",
+ "gist_de": "Mose übergibt Eleasar, Josua und den Oberhäuptern die Bedingung, unter der Gad und Ruben Gilead bekommen sollen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Anordnung – Antwort",
+    "range": "NUM.32.28-NUM.32.32",
+    "elements": [
+     {
+      "label": "an den Priester Eleasar, Josua und die Oberhäupter der Grossfamilien",
+      "ref": "NUM.32.28",
+      "role": "Empfänger"
+     },
+     {
+      "label": "Was sie den Gaditern und den Rubenitern geben sollen",
+      "ref": "NUM.32.29-NUM.32.30",
+      "role": "Anordnung",
+      "child": "s2"
+     },
+     {
+      "label": "Wir werden tun, was JHWH gesagt hat, und gerüstet vor JHWH hinüberziehen; der Besitz auf der anderen Seite des Jordan gehört uns",
+      "ref": "NUM.32.31-NUM.32.32",
+      "role": "Antwort"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "Eleasar, Josua und die Oberhäupter der Grossfamilien",
+       "refs": [
+        "NUM.32.28-NUM.32.30"
+       ]
+      },
+      {
+       "who": "Gaditer und Rubeniter",
+       "refs": [
+        "NUM.32.31-NUM.32.32"
+       ]
+      }
+     ],
+     "authority": [
+      {
+       "ref": "NUM.32.31",
+       "note": "Was Mose gesagt hat, nehmen sie als Wort JHWHs auf."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "NUM.32.28",
+       "kind": "Bezug",
+       "note": "Mose selbst soll nicht über den Jordan kommen; Josua ist sein Nachfolger ([[NUM.27.12-NUM.27.23]])."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "beide Zweige",
+    "range": "NUM.32.29-NUM.32.30",
+    "elements": [
+     {
+      "label": "Ziehen sie gerüstet mit über den Jordan, und ist das Land unterworfen → ihnen soll Gilead als Besitz gegeben werden",
+      "ref": "NUM.32.29",
+      "role": "wenn ja"
+     },
+     {
+      "label": "Ziehen sie nicht gerüstet mit → sie sollen mitten unter den anderen Besitz im Land Kanaan erhalten",
+      "ref": "NUM.32.30",
+      "role": "wenn nein"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.32.28-NUM.32.30",
+   "text_de": "Ziehen die Gaditer und die Rubeniter gerüstet mit über den Jordan, soll man ihnen Gilead geben; wenn nicht, sollen sie Besitz im Land Kanaan erhalten.",
+   "reason_de": "Beide Zweige der Anordnung (Kriterien 1 und 2).",
+   "keywords": [
+    "dem Priester Eleasar, Josua, dem Sohn Nuns",
+    "das Land Gilead als Besitz geben",
+    "in eurer Mitte Besitz erhalten"
+   ],
+   "mode": "instruction"
+  },
+  {
+   "reference": "NUM.32.31-NUM.32.32",
+   "text_de": "Sie versprechen, zu tun, was JHWH gesagt hat, und gerüstet ins Land Kanaan zu ziehen.",
+   "reason_de": "Bekräftigung (Kriterium 3).",
+   "keywords": [
+    "Was JHWH zu deinen Knechten gesagt hat",
+    "ziehen gerüstet vor JHWH"
+   ],
+   "mode": "speech"
+  }
+ ],
+ "omitted_de": [
+  "Warum Mose den Befehl weitergibt, sagt der Text nicht – als Querverweis in der Struktur"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-JOSUA",
+  "FIG-GOTT"
+ ],
+ "places": [
+  "FIG-ORT-JORDAN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.32.28-NUM.32.32",
+   "fingerprint": "4f2a3593e642bf23"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Empfänger, beide Zweige der Anordnung und die Antwort stimmen mit 32,28–32 überein. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": []
+ }
+}

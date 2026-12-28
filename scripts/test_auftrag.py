@@ -82,6 +82,9 @@ fremd = {"v": 3, "target": B.parse(gut["3"])[0][:12], "kind": "literal", "heb": 
 m = meldungen(k, {"verse": gut, "strittig_ohne_wirkung": ohne, "entscheide": [fremd]})
 assert "… בְּרֵאשִׁית steht so nicht im Urtext" in m, m[:600]
 assert "«ß»" in meldungen(k, {"verse": {**gut, "10": gut["10"] + " Groß"}, "strittig_ohne_wirkung": ohne})
+for heb, passt in (("וַיְהִי", True), ("יְהִי", True), ("דְבַר־יְהוָה", True), ("הַדָּבָר", False)):   # mit und ohne Vorsilbe, mit Maqqef; andere Form als im Vers
+    m = meldungen(k, {"verse": gut, "strittig_ohne_wirkung": ohne, "entscheide": [{"v": 1, "target": "JHWH", "kind": "literal", "heb": heb, "note": "a"}]})
+    assert ("steht so nicht im Urtext" not in m) == passt, (heb, m[:300])
 assert "art 'erzaehlung' unbekannt" in meldungen({**k, "abschnitte": [{**k["abschnitte"][0], "art": "erzaehlung"}]}, {"verse": gut, "strittig_ohne_wirkung": ohne})
 
 # 6. Eine halb geschriebene Datei eines anderen Bearbeiters stört nicht; ohne Einschränkung wird sie mit Namen gemeldet
@@ -104,5 +107,15 @@ with tempfile.TemporaryDirectory() as t:
 import kernanalyse  # noqa: E402
 k1 = json.loads((B.D / "core-analyses/CORE-JON-001.json").read_text(encoding="utf-8"))
 assert k1["basis"] == kernanalyse.grundlage("chapter", k1["reference"], [x.removeprefix("CORE-") for x in k1["children"]])
+
+# 8. Gleich lautende Glieder einer Szenenfolge fallen auf (die App lässt sie ordnen); an der Fassung im Bestand geprüft
+e8 = next(u for u in json.loads((kernanalyse.SRC / "LEV-016.json").read_text(encoding="utf-8")) if u["suffix"] == "LEV-016-020-028")
+f8 = []
+kernanalyse.check_structure(e8, f8)
+assert not f8, f8
+els8 = e8["structure"]["units"][0]["elements"]
+els8[7]["label"] = els8[5]["label"]
+kernanalyse.check_structure(e8, f8)
+assert len(f8) == 1 and "heissen gleich" in f8[0], f8
 
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")

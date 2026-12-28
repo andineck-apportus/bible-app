@@ -1,0 +1,1109 @@
+[
+ {
+  "suffix": "NUM-035-001-008",
+  "level": "section",
+  "target": "TU-NUM-035-001-008",
+  "reference": "NUM.35.1-NUM.35.8",
+  "date": "2026-12-28",
+  "core_de": "Die Israeliten sollen von ihrem Erbteil den Leviten 48 Städte zum Wohnen mit Weideland ringsum geben, sechs davon als Zufluchtsstädte, und jeder soll nach der Grösse seines Erbteils geben.",
+  "gist_de": "Die Israeliten sollen den Leviten 48 Städte mit Weideland geben, jeder nach der Grösse seines Erbteils.",
+  "gsw": {
+   "gist_de": "D Israelite söled de Levite 48 Städt mit Weidland gää, jede nach de Grössi vo sim Erbteil."
+  },
+  "mode": "instruction",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "NUM.35.1-NUM.35.5",
+    "text_de": "Die Israeliten sollen den Leviten Städte zum Wohnen geben und ringsum, 1000 Ellen weit von der Stadtmauer nach aussen, Weideland für das Vieh, den Besitz und alle Tiere der Leviten.",
+    "reason_de": "Trägt die Kernaussage; die Masse gehören dazu (Kriterium 1).",
+    "keywords": [
+     "Städte zum Wohnen",
+     "Weideland rings um die Städte",
+     "tausend Ellen",
+     "zweitausend Ellen"
+    ]
+   },
+   {
+    "reference": "NUM.35.6-NUM.35.7",
+    "text_de": "Es sollen zusammen 48 Städte sein: sechs Zufluchtsstädte und 42 weitere.",
+    "reason_de": "Zahl und Aufteilung; bereitet das Thema der Zufluchtsstädte vor (Kriterien 1 und 3).",
+    "keywords": [
+     "die sechs Zufluchtsstädte",
+     "zweiundvierzig Städte",
+     "achtundvierzig Städte"
+    ]
+   },
+   {
+    "reference": "NUM.35.8",
+    "text_de": "Wer viel hat, soll viele Städte geben, wer wenig hat, wenige.",
+    "reason_de": "Mass, nach dem gegeben werden soll (Kriterium 1).",
+    "keywords": [
+     "der viel hat",
+     "der wenig hat",
+     "entsprechend dem Erbteil"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Der Ort der Rede in den Steppen Moabs (35,1) – in der Zusammenfassung genannt",
+   "Die vier gleich langen Seiten einzeln (35,5) – in der Struktur zusammengefasst"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-MOSE",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "places": [
+   "FIG-ORT-MOAB"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "wozu, wie gross, wie viele, von wem",
+     "range": "NUM.35.1-NUM.35.8",
+     "elements": [
+      {
+       "label": "Städte zum Wohnen, Weideland für Vieh, Besitz und alle Tiere",
+       "ref": "NUM.35.2-NUM.35.3",
+       "role": "Wozu"
+      },
+      {
+       "label": "Weideland rings um jede Stadt",
+       "ref": "NUM.35.4-NUM.35.5",
+       "role": "Wie gross",
+       "child": "s2"
+      },
+      {
+       "label": "Zusammen 48 Städte",
+       "ref": "NUM.35.6-NUM.35.7",
+       "role": "Wie viele",
+       "child": "s3"
+      },
+      {
+       "label": "Jeder soll entsprechend seinem Erbteil geben",
+       "ref": "NUM.35.8",
+       "role": "Von wem",
+       "child": "s4"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-MOSE",
+        "refs": [
+         "NUM.35.2-NUM.35.8"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Auftrag",
+        "ref": "NUM.35.2-NUM.35.8",
+        "note": "Ausgeführt wird er erst im Buch Josua ([[JOS.21.1-JOS.21.42]])."
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "NUM.35.2",
+        "kind": "Bezug",
+        "note": "Ein eigenes Erbteil im Land bekommen die Leviten nicht ([[NUM.18.23-NUM.18.24]])."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "space",
+     "subtype": "Stadt in der Mitte, Weideland ringsum",
+     "range": "NUM.35.4-NUM.35.5",
+     "elements": [
+      {
+       "label": "Stadt mit Mauer",
+       "ref": "NUM.35.4-NUM.35.5",
+       "role": "Mitte"
+      },
+      {
+       "label": "ringsum 1000 Ellen weit von der Stadtmauer nach aussen",
+       "ref": "NUM.35.4",
+       "role": "Weideland"
+      },
+      {
+       "label": "auf der Ostseite, der Südseite, der Westseite und der Nordseite je 2000 Ellen",
+       "ref": "NUM.35.5",
+       "role": "Messung ausserhalb"
+      }
+     ],
+     "features": {
+      "numbers": [
+       {
+        "ref": "NUM.35.4-NUM.35.5",
+        "note": "Wie die 1000 und die 2000 Ellen zusammenpassen, sagt der Text nicht."
+       }
+      ]
+     },
+     "visual": "model",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "numbered",
+     "subtype": "6 + 42 = 48",
+     "range": "NUM.35.6-NUM.35.7",
+     "elements": [
+      {
+       "label": "sechs Zufluchtsstädte, damit der Totschläger dorthin fliehen kann",
+       "ref": "NUM.35.6",
+       "role": "6"
+      },
+      {
+       "label": "dazu 42 weitere Städte",
+       "ref": "NUM.35.6",
+       "role": "42"
+      },
+      {
+       "label": "zusammen 48 Städte mit ihrem Weideland",
+       "ref": "NUM.35.7",
+       "role": "48"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    },
+    {
+     "id": "s4",
+     "pattern": "contrast",
+     "subtype": "viel ↔ wenig",
+     "range": "NUM.35.8",
+     "elements": [
+      {
+       "label": "Wer viel hat: von ihm viele Städte nehmen",
+       "ref": "NUM.35.8",
+       "role": "viel"
+      },
+      {
+       "label": "Wer wenig hat: von ihm wenige Städte nehmen",
+       "ref": "NUM.35.8",
+       "role": "wenig"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Zweck, Masse, Zahl (6 + 42 = 48) und der Grundsatz «wer viel hat, wer wenig hat» stimmen mit dem Text überein; alles steht als Auftrag, die Textart (einmaliger Auftrag) passt. Unklar war, wessen Erbteil und wessen Vieh gemeint ist. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Kernaussage, Moment 35,1–5 und Zusammenfassung in beiden Sprachen: eindeutig, dass das Erbteil den Israeliten und das Vieh den Leviten gehört",
+    "Moment 35,1–5: Mass des Weidelands genannt, weil die Begründung es zum Moment zählt",
+    "Moment 35,6–7: gezählte Mengen ab 13 als Ziffern"
+   ]
+  }
+ },
+ {
+  "suffix": "NUM-035-009-015",
+  "level": "section",
+  "target": "TU-NUM-035-009-015",
+  "reference": "NUM.35.9-NUM.35.15",
+  "date": "2026-12-28",
+  "core_de": "Die Israeliten sollen sechs Städte als Zufluchtsstädte auswählen, damit jeder, der einen Menschen aus Versehen erschlagen hat, dorthin fliehen kann und nicht stirbt, bevor er zum Gericht vor die Gemeinschaft getreten ist.",
+  "gist_de": "In sechs Zufluchtsstädte soll fliehen können, wer einen Menschen aus Versehen erschlagen hat.",
+  "gsw": {
+   "gist_de": "I sächs Zuefluchtsstädt söll chöne flüchte, wär en Mänsch us Versehe erschlage hät."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "NUM.35.9-NUM.35.12",
+    "text_de": "Wenn die Israeliten über den Jordan in das Land Kanaan ziehen, sollen sie Zufluchtsstädte auswählen, damit ein Totschläger Zuflucht vor dem Bluträcher hat und nicht stirbt, bevor er zum Gericht vor die Gemeinschaft getreten ist.",
+    "reason_de": "Trägt die Kernaussage mit ihrem Zweck (Kriterium 1).",
+    "keywords": [
+     "Zufluchtsstädte sollen es für euch sein",
+     "als Zuflucht vor dem Bluträcher",
+     "zum Gericht vor die Gemeinschaft"
+    ]
+   },
+   {
+    "reference": "NUM.35.13-NUM.35.15",
+    "text_de": "Es sollen sechs Städte sein, drei auf jeder Seite des Jordan, für Israeliten, Fremde und Zugezogene.",
+    "reason_de": "Zahl, Lage und Geltung (Kriterium 1).",
+    "keywords": [
+     "sechs Zufluchtsstädte",
+     "auf der anderen Seite des Jordan",
+     "Für die Israeliten und für den Fremden und für den Zugezogenen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Namen der sechs Städte – der Text nennt sie hier nicht"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-MOSE",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "places": [
+   "FIG-ORT-JORDAN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "wann, wozu, wie viele und wo, für wen",
+     "range": "NUM.35.9-NUM.35.15",
+     "elements": [
+      {
+       "label": "Wenn die Israeliten über den Jordan in das Land Kanaan ziehen, sollen sie Städte auswählen",
+       "ref": "NUM.35.10-NUM.35.11",
+       "role": "Wann"
+      },
+      {
+       "label": "Wer einen Menschen aus Versehen erschlagen hat, soll dorthin fliehen können; Zuflucht vor dem Bluträcher bis zum Gericht vor der Gemeinschaft",
+       "ref": "NUM.35.11-NUM.35.12",
+       "role": "Wozu"
+      },
+      {
+       "label": "sechs Städte",
+       "ref": "NUM.35.13-NUM.35.14",
+       "role": "Wie viele und wo",
+       "child": "s2"
+      },
+      {
+       "label": "Für die Israeliten, für den Fremden und für den Zugezogenen in ihrer Mitte",
+       "ref": "NUM.35.15",
+       "role": "Für wen"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-MOSE",
+        "refs": [
+         "NUM.35.9-NUM.35.15"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Gebot",
+        "ref": "NUM.35.10-NUM.35.15",
+        "note": "Gilt für die Zeit nach dem Einzug in das Land."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Zuflucht",
+        "refs": [
+         "NUM.35.6",
+         "NUM.35.11",
+         "NUM.35.12",
+         "NUM.35.13",
+         "NUM.35.14",
+         "NUM.35.15",
+         "NUM.35.25",
+         "NUM.35.26",
+         "NUM.35.27",
+         "NUM.35.28",
+         "NUM.35.32"
+        ],
+        "role": "durchzieht das Kapitel"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "NUM.35.11",
+        "kind": "gleiches Thema",
+        "note": "Von einem Ort, an den man fliehen kann, spricht schon [[EXO.21.13]]; die Städte nennen [[DEU.4.41-DEU.4.43]] und [[JOS.20.7-JOS.20.8]]."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "territory",
+     "subtype": "drei und drei",
+     "range": "NUM.35.14",
+     "elements": [
+      {
+       "label": "drei Städte",
+       "ref": "NUM.35.14",
+       "role": "auf der anderen Seite des Jordan"
+      },
+      {
+       "label": "drei Städte",
+       "ref": "NUM.35.14",
+       "role": "im Land Kanaan"
+      }
+     ],
+     "visual": "map",
+     "basis": "text"
+    }
+   ]
+  },
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Zeitpunkt, Zweck, Zahl, Lage auf beiden Seiten des Jordan und Geltung für Israeliten, Fremde und Zugezogene stimmen; Soll-Form und Textart passen. Ein Moment legte alle Städte in das Land Kanaan. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Moment 35,9–12: Der Einzug in das Land Kanaan ist der Zeitpunkt der Auswahl, nicht der Ort aller sechs Städte (35,14); Schluss nach dem Wortlaut von 35,12",
+    "Leitwort «Zuflucht»: «durchzieht das Kapitel» statt «Hauptwort», das auch die Wortart meinen kann"
+   ]
+  }
+ },
+ {
+  "suffix": "NUM-035-016-021",
+  "level": "section",
+  "target": "TU-NUM-035-016-021",
+  "reference": "NUM.35.16-NUM.35.21",
+  "date": "2026-12-28",
+  "core_de": "Wer einen anderen mit Eisen, Stein oder Holz erschlagen oder ihn aus Hass, aus dem Hinterhalt oder aus Feindschaft getötet hat, ist ein Mörder und muss mit dem Tod bestraft werden; der Bluträcher soll ihn töten.",
+  "gist_de": "Wer einen anderen mit Eisen, Stein oder Holz erschlagen oder aus Hass getötet hat, ist ein Mörder und muss sterben.",
+  "gsw": {
+   "gist_de": "Wär en andere mit Iise, Stei oder Holz erschlage oder us Hass tötet hät, isch en Mörder und mues sterbe."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "NUM.35.16-NUM.35.18",
+    "text_de": "Wer einen anderen mit einem Gegenstand aus Eisen, mit einem Stein oder mit einem Gegenstand aus Holz geschlagen hat, sodass dieser gestorben ist, ist ein Mörder.",
+    "reason_de": "Drei Fälle nach dem Gegenstand, gleich gebaut (Kriterien 1 und 2).",
+    "keywords": [
+     "mit einem Gegenstand aus Eisen",
+     "mit einem Stein in der Hand",
+     "mit einem Gegenstand aus Holz",
+     "dann ist er ein Mörder"
+    ]
+   },
+   {
+    "reference": "NUM.35.19-NUM.35.21",
+    "text_de": "Auch wer aus Hass, aus dem Hinterhalt oder aus Feindschaft getötet hat, ist ein Mörder; der Bluträcher soll ihn töten, wenn er auf ihn trifft.",
+    "reason_de": "Fälle nach der Absicht und wer die Strafe vollziehen soll (Kriterien 1 und 3).",
+    "keywords": [
+     "aus Hass gestossen",
+     "ihm aufgelauert",
+     "aus Feindschaft mit der Hand geschlagen",
+     "Der Bluträcher selbst soll den Mörder töten"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Dass der Satz über die Todesstrafe viermal steht (35,16.17.18.21) – Wiederholung, in der Struktur festgehalten"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-MOSE",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "condition",
+     "subtype": "wenn – dann – durch wen",
+     "range": "NUM.35.16-NUM.35.21",
+     "elements": [
+      {
+       "label": "Wenn jemand einen anderen auf eine dieser Arten getötet hat",
+       "ref": "NUM.35.16-NUM.35.21",
+       "role": "Wenn",
+       "child": "s2"
+      },
+      {
+       "label": "dann ist er ein Mörder und muss mit dem Tod bestraft werden",
+       "ref": "NUM.35.16-NUM.35.21",
+       "role": "Dann"
+      },
+      {
+       "label": "Der Bluträcher selbst soll ihn töten, wenn er auf ihn trifft",
+       "ref": "NUM.35.19-NUM.35.21",
+       "role": "Durch wen"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-MOSE",
+        "refs": [
+         "NUM.35.16-NUM.35.21"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Rechtssatz",
+        "ref": "NUM.35.16-NUM.35.21"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Mörder",
+        "refs": [
+         "NUM.35.16",
+         "NUM.35.17",
+         "NUM.35.18",
+         "NUM.35.19",
+         "NUM.35.21"
+        ],
+        "role": "Urteil am Schluss jedes Falls; im Hebräischen dasselbe Wort wie «Totschläger»"
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "series",
+     "subtype": "sechs Fälle: drei nach dem Gegenstand, drei nach der Absicht",
+     "range": "NUM.35.16-NUM.35.21",
+     "elements": [
+      {
+       "label": "mit einem Gegenstand aus Eisen geschlagen",
+       "ref": "NUM.35.16",
+       "role": "Eisen"
+      },
+      {
+       "label": "mit einem Stein in der Hand geschlagen, durch den man sterben kann",
+       "ref": "NUM.35.17",
+       "role": "Stein"
+      },
+      {
+       "label": "mit einem Gegenstand aus Holz in der Hand geschlagen, durch den man sterben kann",
+       "ref": "NUM.35.18",
+       "role": "Holz"
+      },
+      {
+       "label": "aus Hass gestossen",
+       "ref": "NUM.35.20",
+       "role": "Hass"
+      },
+      {
+       "label": "ihm aufgelauert und etwas auf ihn geworfen",
+       "ref": "NUM.35.20",
+       "role": "Hinterhalt"
+      },
+      {
+       "label": "aus Feindschaft mit der Hand geschlagen",
+       "ref": "NUM.35.21",
+       "role": "Feindschaft"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Alle sechs Fälle stehen da und sind richtig zugeordnet (Eisen, Stein, Holz; Hass, Hinterhalt, Feindschaft), ebenso Urteil, Strafe und der Bluträcher, der sie vollziehen soll. Textart passt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "NUM-035-022-029",
+  "level": "section",
+  "target": "TU-NUM-035-022-029",
+  "reference": "NUM.35.22-NUM.35.29",
+  "date": "2026-12-28",
+  "core_de": "Wer einen anderen ohne Feindschaft getötet hat, den soll die Gemeinschaft vor dem Bluträcher retten; er soll in seiner Zufluchtsstadt bleiben, bis der Hohepriester stirbt, und darf dann zu dem Land zurückkehren, das ihm gehört.",
+  "gist_de": "Wer ohne Feindschaft getötet hat, soll in seiner Zufluchtsstadt sicher sein, bis der Hohepriester stirbt.",
+  "gsw": {
+   "gist_de": "Wär ohni Fiindschaft tötet hät, söll i sinere Zuefluchtsstadt sicher sii, bis de Hoheprieschter stirbt."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "NUM.35.22-NUM.35.24",
+    "text_de": "Hat jemand einen anderen ohne Feindschaft getötet, durch einen Stoss, einen Wurf oder einen fallenden Stein, soll die Gemeinschaft nach diesen Rechtsvorschriften zwischen ihm und dem Bluträcher richten.",
+    "reason_de": "Gegenfall zum Mörder und wer entscheiden soll (Kriterien 1 und 3).",
+    "keywords": [
+     "plötzlich und ohne Feindschaft",
+     "ohne ihn zu sehen",
+     "nicht sein Feind war",
+     "dann soll die Gemeinschaft"
+    ]
+   },
+   {
+    "reference": "NUM.35.25-NUM.35.27",
+    "text_de": "Die Gemeinschaft soll den Totschläger retten und in seine Zufluchtsstadt zurückbringen; verlässt er sie und tötet ihn der Bluträcher, hat dieser keine Blutschuld.",
+    "reason_de": "Schutz und seine Grenze (Kriterien 1 und 3).",
+    "keywords": [
+     "aus der Hand des Bluträchers retten",
+     "in seine Zufluchtsstadt zurückbringen",
+     "dann hat er keine Blutschuld"
+    ]
+   },
+   {
+    "reference": "NUM.35.28-NUM.35.29",
+    "text_de": "Nach dem Tod des Hohepriesters darf der Totschläger zu seinem Land zurückkehren; das soll eine Rechtsordnung für alle Generationen sein.",
+    "reason_de": "Ausgang und Geltung (Kriterien 1 und 3).",
+    "keywords": [
+     "nach dem Tod des Hohepriesters",
+     "zu dem Land zurückkehren",
+     "eine Rechtsordnung"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Warum gerade der Tod des Hohepriesters die Zeit beendet – der Text sagt es nicht"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-MOSE",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "condition",
+     "subtype": "wenn – dann – solange – danach – Geltung",
+     "range": "NUM.35.22-NUM.35.29",
+     "elements": [
+      {
+       "label": "Wenn jemand ohne Feindschaft getötet hat",
+       "ref": "NUM.35.22-NUM.35.23",
+       "role": "Wenn",
+       "child": "s2"
+      },
+      {
+       "label": "dann soll die Gemeinschaft zwischen ihm und dem Bluträcher richten, ihn retten und in seine Zufluchtsstadt zurückbringen",
+       "ref": "NUM.35.24-NUM.35.25",
+       "role": "Dann"
+      },
+      {
+       "label": "Bis zum Tod des Hohepriesters",
+       "ref": "NUM.35.25-NUM.35.28",
+       "role": "Solange",
+       "child": "s3"
+      },
+      {
+       "label": "Nach dem Tod des Hohepriesters darf er zu dem Land zurückkehren, das ihm gehört",
+       "ref": "NUM.35.28",
+       "role": "Danach"
+      },
+      {
+       "label": "Rechtsordnung von Generation zu Generation, überall, wo die Israeliten wohnen",
+       "ref": "NUM.35.29",
+       "role": "Geltung"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-MOSE",
+        "refs": [
+         "NUM.35.22-NUM.35.29"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Rechtssatz",
+        "ref": "NUM.35.22-NUM.35.29"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Bluträcher",
+        "refs": [
+         "NUM.35.12",
+         "NUM.35.19",
+         "NUM.35.21",
+         "NUM.35.24",
+         "NUM.35.25",
+         "NUM.35.27"
+        ],
+        "role": "soll den Mörder töten, vor ihm soll der Totschläger geschützt sein"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "NUM.35.23",
+        "kind": "Beispiel für ein Versehen",
+        "note": "[[DEU.19.4-DEU.19.5]] nennt die Axt, die sich beim Holzfällen vom Stiel löst."
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "series",
+     "subtype": "drei Fälle, ein Kennzeichen",
+     "range": "NUM.35.22-NUM.35.23",
+     "elements": [
+      {
+       "label": "plötzlich und ohne Feindschaft gestossen",
+       "ref": "NUM.35.22",
+       "role": "Stoss"
+      },
+      {
+       "label": "irgendeinen Gegenstand auf ihn geworfen, ohne ihm aufzulauern",
+       "ref": "NUM.35.22",
+       "role": "Wurf"
+      },
+      {
+       "label": "einen Stein auf ihn fallen lassen, ohne ihn zu sehen",
+       "ref": "NUM.35.23",
+       "role": "Stein"
+      },
+      {
+       "label": "war nicht sein Feind und wollte ihm nichts Böses",
+       "ref": "NUM.35.23",
+       "role": "Kennzeichen"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "contrast",
+     "subtype": "bleiben ↔ hinausgehen",
+     "range": "NUM.35.25-NUM.35.28",
+     "elements": [
+      {
+       "label": "Er soll in seiner Zufluchtsstadt bleiben",
+       "ref": "NUM.35.25-NUM.35.28",
+       "role": "in der Stadt"
+      },
+      {
+       "label": "Geht er über ihre Grenze hinaus und tötet ihn der Bluträcher dort, hat dieser keine Blutschuld",
+       "ref": "NUM.35.26-NUM.35.27",
+       "role": "ausserhalb"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Die drei Fälle mit ihrem Kennzeichen, das Richten und Retten durch die Gemeinschaft, beide Zweige (bleiben, hinausgehen), die Rückkehr nach dem Tod des Hohepriesters und die Geltung stimmen mit dem Text überein. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Moment 35,22–24: Es fehlte, dass der andere gestorben ist; ergänzt, dazu «nach diesen Rechtsvorschriften»",
+    "Leitwort «Bluträcher»: Stelle 35,12 ergänzt"
+   ]
+  }
+ },
+ {
+  "suffix": "NUM-035-030-034",
+  "level": "section",
+  "target": "TU-NUM-035-030-034",
+  "reference": "NUM.35.30-NUM.35.34",
+  "date": "2026-12-28",
+  "core_de": "Ein Mörder muss mit dem Tod bestraft werden, aber nur, wenn mehr als ein Zeuge aussagt, und ohne dass Lösegeld angenommen wird; denn vergossenes Blut schändet das Land, in dessen Mitte JHWH wohnt.",
+  "gist_de": "Kein Todesurteil auf einen einzigen Zeugen hin, kein Lösegeld: Vergossenes Blut schändet das Land, in dem JHWH wohnt.",
+  "gsw": {
+   "gist_de": "Keis Todesurteil uf en einzige Züüge hii, keis Lösegäld: Vergosses Bluet schändet s Land, wo JHWH drin wohnt."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "NUM.35.30",
+    "text_de": "Den Mörder soll man auf die Aussage von Zeugen hin töten; auf die Aussage eines einzigen Zeugen hin soll kein Mensch sterben.",
+    "reason_de": "Regel für den Beweis: mehr als ein Zeuge (Kriterium 1).",
+    "keywords": [
+     "auf die Aussage von Zeugen hin",
+     "eines einzigen Zeugen"
+    ]
+   },
+   {
+    "reference": "NUM.35.31-NUM.35.32",
+    "text_de": "Lösegeld soll weder für das Leben eines Mörders noch für die Flucht in die Zufluchtsstadt und die frühere Rückkehr angenommen werden.",
+    "reason_de": "Zweimal gleich gebaut: Geld ersetzt die Strafe nicht (Kriterien 1 und 2).",
+    "keywords": [
+     "kein Lösegeld für das Leben eines Mörders",
+     "auch kein Lösegeld",
+     "vor dem Tod des Priesters"
+    ]
+   },
+   {
+    "reference": "NUM.35.33-NUM.35.34",
+    "text_de": "Vergossenes Blut schändet das Land, und Sühne dafür gibt es nur durch das Blut dessen, der es vergossen hat; die Israeliten sollen das Land nicht unrein machen, denn JHWH wohnt in ihrer Mitte.",
+    "reason_de": "Begründet die Regeln über Mörder und Lösegeld und schliesst das Kapitel (Kriterien 1 und 3).",
+    "keywords": [
+     "das Land nicht schänden",
+     "kann keine Sühne geschaffen werden",
+     "wohne in der Mitte der Israeliten"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Dass mit «Priester» in 35,32 der Hohepriester gemeint ist – steht im Entscheid beim Vers"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-MOSE",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "drei Regeln und ihr Grund",
+     "range": "NUM.35.30-NUM.35.34",
+     "elements": [
+      {
+       "label": "Zeugen",
+       "ref": "NUM.35.30",
+       "role": "Beweis",
+       "child": "s2"
+      },
+      {
+       "label": "Kein Lösegeld",
+       "ref": "NUM.35.31-NUM.35.32",
+       "role": "Geld",
+       "child": "s3"
+      },
+      {
+       "label": "Das Land nicht schänden und nicht unrein machen",
+       "ref": "NUM.35.33-NUM.35.34",
+       "role": "Land",
+       "child": "s4"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-MOSE",
+        "refs": [
+         "NUM.35.30-NUM.35.34"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Rechtssatz und Verbot",
+        "ref": "NUM.35.30-NUM.35.34"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "NUM.35.30",
+        "kind": "gleiche Regel",
+        "note": "Mehr als einen Zeugen verlangen auch [[DEU.17.6]] und [[DEU.19.15]]."
+       },
+       {
+        "ref": "NUM.35.33",
+        "kind": "gleicher Gedanke",
+        "note": "Wer Blut vergiesst: [[GEN.9.6]]."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "subtype": "Zeugen ↔ ein einziger Zeuge",
+     "range": "NUM.35.30",
+     "elements": [
+      {
+       "label": "Auf die Aussage von Zeugen hin soll man den Mörder töten",
+       "ref": "NUM.35.30",
+       "role": "mehrere"
+      },
+      {
+       "label": "Auf die Aussage eines einzigen Zeugen hin soll kein Mensch sterben",
+       "ref": "NUM.35.30",
+       "role": "einer"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "parallel",
+     "subtype": "zweimal kein Lösegeld",
+     "range": "NUM.35.31-NUM.35.32",
+     "elements": [
+      {
+       "label": "nicht für das Leben eines Mörders, der des Todes schuldig ist: Er muss mit dem Tod bestraft werden",
+       "ref": "NUM.35.31",
+       "role": "Mörder"
+      },
+      {
+       "label": "nicht dafür, dass jemand in seine Zufluchtsstadt flieht und vor dem Tod des Priesters zurückkehrt, um im Land zu wohnen",
+       "ref": "NUM.35.32",
+       "role": "Flucht und Rückkehr"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    },
+    {
+     "id": "s4",
+     "pattern": "cause",
+     "subtype": "Blut – Sühne – Gebot – Grund",
+     "range": "NUM.35.33-NUM.35.34",
+     "elements": [
+      {
+       "label": "Vergossenes Blut schändet das Land",
+       "ref": "NUM.35.33",
+       "role": "Ursache"
+      },
+      {
+       "label": "Sühne dafür gibt es nur durch das Blut dessen, der es vergossen hat",
+       "ref": "NUM.35.33",
+       "role": "Folge"
+      },
+      {
+       "label": "Darum sollen die Israeliten das Land nicht schänden und nicht unrein machen",
+       "ref": "NUM.35.33-NUM.35.34",
+       "role": "Gebot"
+      },
+      {
+       "label": "Denn JHWH wohnt in der Mitte des Landes und der Israeliten",
+       "ref": "NUM.35.34",
+       "role": "Grund"
+      }
+     ],
+     "visual": "arrows",
+     "basis": "text"
+    }
+   ]
+  },
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Zeugenregel, beide Verbote von Lösegeld und der Schluss über das Land stimmen mit dem Text überein. Im letzten Moment begründete das Wohnen JHWHs die Sühne; im Text begründet es das Gebot, das Land nicht unrein zu machen (35,34). Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Moment 35,33–34: Begründung «denn JHWH wohnt …» dem Gebot zugeordnet, nicht der Sühne",
+    "Struktur 35,33–34: Das Gebot fehlte in der Begründungskette; als Glied ergänzt",
+    "Begründungen der Momente 35,30 und 35,33–34 enger gefasst; der Schluss begründet nicht auch die Levitenstädte",
+    "Zusammenfassung, beide Sprachen: Satz über Blut und Sühne ohne Wiederholung"
+   ]
+  }
+ },
+ {
+  "suffix": "NUM-035",
+  "level": "chapter",
+  "target": "SUM-CH-NUM-035",
+  "reference": "NUM.35.1-NUM.35.34",
+  "date": "2026-12-28",
+  "children": [
+   "NUM-035-001-008",
+   "NUM-035-009-015",
+   "NUM-035-016-021",
+   "NUM-035-022-029",
+   "NUM-035-030-034"
+  ],
+  "core_de": "Die Leviten sollen Städte bekommen, sechs davon als Zufluchtsstädte: Wer aus Versehen getötet hat, soll dort sicher sein; ein Mörder aber muss sterben, denn Blut schändet das Land, in dem JHWH wohnt.",
+  "gist_de": "Zufluchtsstädte sollen den schützen, der aus Versehen getötet hat; ein Mörder muss mit dem Tod bestraft werden.",
+  "gsw": {
+   "gist_de": "Zuefluchtsstädt söled dä schütze, wo us Versehe tötet hät; en Mörder mues mit em Tod bestraft wärde."
+  },
+  "mode": "law",
+  "voice": {
+   "speaker": "FIG-GOTT",
+   "addressee": "FIG-MOSE"
+  },
+  "moments": [
+   {
+    "reference": "NUM.35.1-NUM.35.8",
+    "text_de": "Die Israeliten sollen den Leviten 48 Städte mit Weideland geben, sechs davon als Zufluchtsstädte.",
+    "reason_de": "Ausgangspunkt, aus dem das Hauptthema entsteht (Kriterien 1 und 3).",
+    "keywords": [
+     "Städte zum Wohnen",
+     "achtundvierzig Städte"
+    ]
+   },
+   {
+    "reference": "NUM.35.9-NUM.35.15",
+    "text_de": "In die sechs Zufluchtsstädte soll jeder fliehen können, der einen Menschen aus Versehen erschlagen hat, auch Fremde und Zugezogene.",
+    "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+    "keywords": [
+     "aus Versehen erschlagen",
+     "sechs Zufluchtsstädte"
+    ]
+   },
+   {
+    "reference": "NUM.35.16-NUM.35.29",
+    "text_de": "Wer einen anderen mit Eisen, Stein oder Holz erschlagen oder aus Hass getötet hat, ist ein Mörder und muss sterben; wer es ohne Feindschaft getan hat, soll bis zum Tod des Hohepriesters in der Zufluchtsstadt bleiben.",
+    "reason_de": "Der Gegensatz, an dem alles hängt; zwei Abschnitte in einem Moment (Kriterien 1 und 2).",
+    "keywords": [
+     "dann ist er ein Mörder",
+     "ohne Feindschaft",
+     "bis zum Tod des Hohepriesters"
+    ]
+   },
+   {
+    "reference": "NUM.35.30-NUM.35.34",
+    "text_de": "Kein Mensch soll auf die Aussage eines einzigen Zeugen hin sterben, Lösegeld soll nicht angenommen werden, denn Blut schändet das Land, in dem JHWH wohnt.",
+    "reason_de": "Schluss und Begründung (Kriterien 1 und 3).",
+    "keywords": [
+     "eines einzigen Zeugen",
+     "kein Lösegeld",
+     "das Land nicht schänden"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Masse des Weidelands (35,4–5) – im Abschnitt",
+   "Die sechs einzelnen Fälle von Mord (35,16–21) – im Abschnitt"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-MOSE",
+   "FIG-GRUPPE-ISRAEL"
+  ],
+  "places": [
+   "FIG-ORT-MOAB",
+   "FIG-ORT-JORDAN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "Städte – Zuflucht – Unterscheidung – Grundsätze",
+     "range": "NUM.35.1-NUM.35.34",
+     "elements": [
+      {
+       "label": "Die Leviten sollen 48 Städte mit Weideland bekommen",
+       "ref": "NUM.35.1-NUM.35.8",
+       "role": "Städte"
+      },
+      {
+       "label": "Sechs davon sollen Zuflucht bieten, drei auf jeder Seite des Jordan",
+       "ref": "NUM.35.9-NUM.35.15",
+       "role": "Zuflucht"
+      },
+      {
+       "label": "Mörder oder Totschläger?",
+       "ref": "NUM.35.16-NUM.35.29",
+       "role": "Unterscheidung",
+       "child": "s2"
+      },
+      {
+       "label": "Mehr als ein Zeuge, kein Lösegeld, das Land nicht mit Blut schänden",
+       "ref": "NUM.35.30-NUM.35.34",
+       "role": "Grundsätze"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "FIG-MOSE",
+        "refs": [
+         "NUM.35.1-NUM.35.34"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Auftrag und Rechtssätze",
+        "ref": "NUM.35.2-NUM.35.34",
+        "note": "Das ganze Kapitel ist Rede JHWHs; eine Ausführung wird nicht erzählt."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Zuflucht",
+        "refs": [
+         "NUM.35.6",
+         "NUM.35.11",
+         "NUM.35.12",
+         "NUM.35.13",
+         "NUM.35.14",
+         "NUM.35.15",
+         "NUM.35.25",
+         "NUM.35.26",
+         "NUM.35.27",
+         "NUM.35.28",
+         "NUM.35.32"
+        ],
+        "role": "verbindet alle Teile des Kapitels"
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "subtype": "Mörder ↔ Totschläger",
+     "range": "NUM.35.16-NUM.35.29",
+     "elements": [
+      {
+       "label": "mit Eisen, Stein oder Holz, aus Hass, Hinterhalt oder Feindschaft getötet: Der Bluträcher soll ihn töten",
+       "ref": "NUM.35.16-NUM.35.21",
+       "role": "Mörder"
+      },
+      {
+       "label": "ohne Feindschaft getötet: Die Gemeinschaft soll ihn retten; er soll bis zum Tod des Hohepriesters in seiner Zufluchtsstadt bleiben",
+       "ref": "NUM.35.22-NUM.35.29",
+       "role": "Totschläger"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Alle fünf Abschnitte sind enthalten; der Gegensatz Mörder und Totschläger ist richtig zugeordnet, Auftrag und Rechtssatz stehen nicht als Bericht. In der Zusammenfassung fehlte vom vierten Abschnitt die Rückkehr. Hochdeutsch und Züritüütsch sprachlich gelesen. Nach der letzten Änderung am Abschnitt 35,30–34 (Begründung eines Moments) erneut geprüft: Die Kapitelebene bleibt gültig.",
+   "changes_de": [
+    "Moment 35,16–29: «muss sterben» statt «soll sterben», wie im Text",
+    "Struktur: Levitenstädte in der Soll-Form",
+    "Zusammenfassung, beide Sprachen: Rückkehr nach dem Tod des Hohepriesters (35,28) ergänzt"
+   ]
+  }
+ }
+]

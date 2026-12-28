@@ -1,0 +1,161 @@
+{
+ "id": "CORE-NUM-020",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "NUM.20.1-NUM.20.29",
+ "target": "SUM-CH-NUM-020",
+ "children": [
+  "CORE-NUM-020-001-013",
+  "CORE-NUM-020-014-021",
+  "CORE-NUM-020-022-029"
+ ],
+ "core_de": "In Kades stirbt Mirjam, und das Volk bekommt Wasser aus dem Felsen; Mose und Aaron sollen es nicht in das Land bringen, Edom lässt es nicht durchziehen, und auf dem Berg Hor stirbt Aaron.",
+ "gist_de": "Mirjam und Aaron sterben, Mose und Aaron sollen das Volk nicht in das Land bringen, und Edom versperrt den Weg.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "von Kades zum Berg Hor, zwischen zwei Todesfällen",
+    "range": "NUM.20.1-NUM.20.29",
+    "elements": [
+     {
+      "label": "Mirjam stirbt in Kades",
+      "ref": "NUM.20.1",
+      "role": "Tod"
+     },
+     {
+      "label": "Wasser aus dem Felsen; Mose und Aaron sollen das Volk nicht in das Land bringen",
+      "ref": "NUM.20.2-NUM.20.13",
+      "role": "Meriba"
+     },
+     {
+      "label": "Edom lässt Israel nicht durchziehen",
+      "ref": "NUM.20.14-NUM.20.21",
+      "role": "Edom"
+     },
+     {
+      "label": "Aaron stirbt auf dem Berg Hor, Eleasar trägt seine Kleider",
+      "ref": "NUM.20.22-NUM.20.29",
+      "role": "Tod"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Meriba",
+       "refs": [
+        "NUM.20.13",
+        "NUM.20.24"
+       ],
+       "role": "verbindet die Folge für Mose und Aaron mit Aarons Tod"
+      },
+      {
+       "word": "sich auflehnen, widerspenstig",
+       "refs": [
+        "NUM.20.10",
+        "NUM.20.24"
+       ],
+       "role": "im Hebräischen dasselbe Wort: Mose nennt das Volk so, [[NUM.20.24]] sagt es von Mose und Aaron"
+      },
+      {
+       "word": "in das Land",
+       "refs": [
+        "NUM.20.12",
+        "NUM.20.24"
+       ],
+       "role": "was Mose und Aaron verwehrt ist"
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "NUM.20.1",
+       "note": "Genannt ist nur der erste Monat, kein Jahr. Aarons Tod setzt [[NUM.33.38]] ins vierzigste Jahr nach dem Auszug."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.20.1-NUM.20.13",
+   "text_de": "Das Volk streitet um Wasser; Mose schlägt den Felsen, und JHWH sagt, dass Mose und Aaron das Volk nicht in das Land bringen werden.",
+   "reason_de": "Trägt die Kernaussage (Kriterien 1 und 3).",
+   "keywords": [
+    "schlug den Felsen zweimal",
+    "Weil ihr mir nicht vertraut",
+    "nicht in das Land bringen"
+   ]
+  },
+  {
+   "reference": "NUM.20.14-NUM.20.21",
+   "text_de": "Edom lässt Israel nicht durch sein Gebiet ziehen.",
+   "reason_de": "Bestimmt den weiteren Weg (Kriterium 3).",
+   "keywords": [
+    "Du darfst nicht durchziehen",
+    "Da bog Israel ab"
+   ]
+  },
+  {
+   "reference": "NUM.20.22-NUM.20.29",
+   "text_de": "Aaron stirbt auf dem Berg Hor, und Eleasar bekommt seine Kleider.",
+   "reason_de": "Was angekündigt ist, beginnt sich zu erfüllen (Kriterien 1 und 3).",
+   "keywords": [
+    "zog sie seinem Sohn Eleasar an",
+    "Aaron starb dort auf dem Gipfel"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Klage im Einzelnen (20,3–5) – im Abschnitt",
+  "Der Rückblick auf Ägypten (20,15–16) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-AARON",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GRUPPE-EDOM"
+ ],
+ "places": [
+  "FIG-ORT-WUESTE",
+  "FIG-ORT-BERG"
+ ],
+ "basis": [
+  {
+   "record": "CORE-NUM-020-001-013",
+   "fingerprint": "33e049e42815a806"
+  },
+  {
+   "record": "CORE-NUM-020-014-021",
+   "fingerprint": "505fd5cde39fb2d4"
+  },
+  {
+   "record": "CORE-NUM-020-022-029",
+   "fingerprint": "004b1216c7ad45c5"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle drei Abschnitte in Struktur und Zusammenfassung; der Rückbezug auf Meriba stimmt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung, core_de, gist_de, structure: was JHWH für Mose und Aaron ankündigt (20,12), steht nicht mehr als Tatsache da."
+  ]
+ }
+}

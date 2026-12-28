@@ -1,0 +1,176 @@
+{
+ "id": "CORE-LEV-011-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "LEV.11.1-LEV.11.8",
+ "target": "TU-LEV-011-001-008",
+ "core_de": "Von den Tieren auf dem Land dürfen die Israeliten essen, was ganz gespaltene Hufe hat und ausserdem wiederkäut; Kamel, Klippdachs, Hase und Schwein haben nur eines von beidem und sind für sie unrein.",
+ "gist_de": "Von den Landtieren dürfen die Israeliten essen, was ganz gespaltene Hufe hat und wiederkäut. Fehlt eines von beidem, ist das Tier für sie unrein.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-GRUPPE-ISRAEL"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "condition",
+    "subtype": "beide Merkmale → essen; nur eines → unrein",
+    "range": "LEV.11.1-LEV.11.8",
+    "elements": [
+     {
+      "label": "ganz gespaltene Hufe und Wiederkäuen → das dürft ihr essen",
+      "ref": "LEV.11.2-LEV.11.3",
+      "role": "beide Merkmale"
+     },
+     {
+      "label": "für euch unrein: Fleisch nicht essen, Kadaver nicht berühren",
+      "ref": "LEV.11.4-LEV.11.8",
+      "role": "nur eines",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "Mose und Aaron",
+       "refs": [
+        "LEV.11.1-LEV.11.2"
+       ]
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-GRUPPE-ISRAEL (durch Mose und Aaron)",
+       "refs": [
+        "LEV.11.2-LEV.11.8"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Erlaubnis",
+       "ref": "LEV.11.2-LEV.11.3"
+      },
+      {
+       "kind": "Verbot",
+       "ref": "LEV.11.4-LEV.11.8"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "für euch unrein",
+       "refs": [
+        "LEV.11.4",
+        "LEV.11.5",
+        "LEV.11.6",
+        "LEV.11.7",
+        "LEV.11.8"
+       ],
+       "role": "gliedernd: Schluss jedes Beispiels und der ganzen Reihe"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "DEU.14.3-DEU.14.21"
+       ],
+       "note": "Eine ähnliche Liste mit denselben Merkmalen; dort stehen auch Beispiele für Tiere, die gegessen werden dürfen."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "matrix",
+    "subtype": "vier Tiere × zwei Merkmale",
+    "range": "LEV.11.4-LEV.11.7",
+    "elements": [
+     {
+      "label": "käut wieder, hat keine Hufe",
+      "ref": "LEV.11.4",
+      "role": "Kamel"
+     },
+     {
+      "label": "käut wieder, hat keine Hufe",
+      "ref": "LEV.11.5",
+      "role": "Klippdachs"
+     },
+     {
+      "label": "käut wieder, hat keine Hufe",
+      "ref": "LEV.11.6",
+      "role": "Hase"
+     },
+     {
+      "label": "hat ganz gespaltene Hufe, käut nicht wieder",
+      "ref": "LEV.11.7",
+      "role": "Schwein"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "LEV.11.1-LEV.11.3",
+   "text_de": "JHWH lässt den Israeliten sagen, welche Landtiere sie essen dürfen: alles, was ganz gespaltene Hufe hat und ausserdem wiederkäut.",
+   "reason_de": "Die Regel mit zwei Merkmalen, die beide zutreffen müssen (Kriterien 1 und 2).",
+   "keywords": [
+    "Das sind die Lebewesen, die ihr essen dürft",
+    "ganz gespaltene Hufe",
+    "ausserdem wiederkäut"
+   ]
+  },
+  {
+   "reference": "LEV.11.4-LEV.11.8",
+   "text_de": "Kamel, Klippdachs, Hase und Schwein haben nur eines der beiden Merkmale; sie sind unrein, ihr Fleisch dürfen die Israeliten nicht essen und ihre Kadaver nicht berühren.",
+   "reason_de": "Vier Gegenbeispiele, jedes mit «für euch unrein» (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "das Kamel",
+    "den Klippdachs",
+    "den Hasen",
+    "das Schwein",
+    "ihre Kadaver dürft ihr nicht berühren"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Doppelte Redeeinleitung (11,1–2) – Übergang"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-AARON",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "LEV.11.1-LEV.11.8",
+   "fingerprint": "5394d3df34685d2d"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Beide Merkmale müssen zutreffen; jedes der vier Tiere hat das richtige Merkmal. Zusammenfassung in beiden Sprachen ohne Befund.",
+  "changes_de": [
+   "Moment 11,4–8, Begründung: Die Wendung «für euch unrein» steht nicht vier-, sondern fünfmal (auch 11,8); jetzt «jedes mit …».",
+   "Kurzfassung (Züritüütsch): «Fählt» → «Fehlt», Schreibung wie im übrigen Buch."
+  ]
+ }
+}
