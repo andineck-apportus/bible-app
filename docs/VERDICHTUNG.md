@@ -206,6 +206,10 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
 - Ein Auftrag steht nicht als Tatsache und eine Ankündigung bleibt Zukunft, auch in den Beschriftungen des Aufbaus (`structure`, `label`).
 - Bricht ein Satz im Text ab ([[1CO.9.15]]), sagt die Zusammenfassung das und ergänzt ihn nicht. «Nicht …, damit» nur, wo eindeutig ist, dass
   der Zweck zum verneinten Verb gehört; sonst umstellen («Er verzichtet darauf, damit …»).
+- Aus Josua (2026-12-28): Regel 17 (Name statt Fürwort) gilt auch für Momente und Struktur; nach «X sagt zu Y, dass er …» steht der Name, sobald
+  beide gemeint sein können. Eine Zusage steht auch in Kernaussage und Momenten als Rede («JHWH sagt zu …»), nicht als Tatsache. Was `omitted_de` als
+  «nur in der Struktur» nennt, muss dort stehen. Heisst es im Text «dem Bann weihen» und werden Menschen getötet, nennt mindestens die
+  Kapitelebene das Töten ausdrücklich.
 - Weicht bei Listen die Zahl im Text von den aufgezählten Namen ab ([[JOS.19.6]]), gilt in der Zusammenfassung die Zahl des Textes; der Unterschied steht
   immer in `numbers`. Lange Ortslisten: je Gruppe die erste und die letzte Stadt und die Summe des Textes.
 - Einzelne Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung (Regel 8). Grusslisten nennen im Abschnitt alle Namen in Gruppen,
