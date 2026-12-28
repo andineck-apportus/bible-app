@@ -8,7 +8,7 @@
  "level": "section",
  "reference": "ACT.27.1-ACT.27.12",
  "target": "TU-ACT-027-001-012",
- "core_de": "Paulus wird als Gefangener dem Hauptmann Julius übergeben und nach Italien gebracht; die Fahrt geht nur mühsam voran, und auf Kreta warnt Paulus vor der Weiterfahrt, aber der Hauptmann glaubt dem Steuermann und dem Schiffseigner mehr.",
+ "core_de": "Paulus wird als Gefangener dem Hauptmann Julius übergeben und soll nach Italien gebracht werden; die Fahrt geht nur mühsam voran, und auf Kreta warnt Paulus vor der Weiterfahrt, aber der Hauptmann glaubt dem Steuermann und dem Schiffseigner mehr.",
  "gist_de": "Paulus fährt als Gefangener nach Italien; auf Kreta warnt er vor der Weiterfahrt, aber der Hauptmann glaubt dem Steuermann mehr.",
  "mode": "narrative",
  "voice": {
@@ -51,6 +51,12 @@
      }
     ],
     "features": {
+     "speakers": [
+      {
+       "who": "Erzähler, der sich mit «wir» zu den Reisenden zählt",
+       "ref": "ACT.27.1-ACT.27.8"
+      }
+     ],
      "chronology": [
       {
        "ref": "ACT.27.9",
@@ -131,7 +137,7 @@
  ],
  "omitted_de": [
   "Die Orte der Fahrt im Einzelnen, das Umsteigen in Myra und der Begleiter Aristarch ([[ACT.27.2]]–[[ACT.27.7]]) – stehen in der Struktur und in der Zusammenfassung",
-  "Wer in der Wir-Form erzählt ([[ACT.27.1]]), sagt der Text nicht – nicht ergänzt"
+  "Dass die Erzählung hier wieder in der Wir-Form steht ([[ACT.27.1]]) – steht in der Struktur; wer erzählt, sagt der Text nicht"
  ],
  "persons": [
   "FIG-PAULUS",
@@ -148,9 +154,118 @@
    "fingerprint": "cf3276dd6e964f97"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Übergabe, Stationen, mühsame Fahrt, Warnung und Beschluss sind vollständig; Warnung und Entscheid sind richtig zugeordnet.",
+  "changes_de": [
+   "Struktur: Wir-Form ([[ACT.27.1]]–[[ACT.27.8]]) bei den Sprechern ergänzt; dafür in der Zusammenfassung (beide Sprachen) «der Erzähler ist dabei» entfernt.",
+   "Kernaussage: «nach Italien gebracht» → «soll nach Italien gebracht werden»; der Abschnitt endet auf Kreta.",
+   "Zusammenfassung (beide Sprachen): verschachtelter Satz über Julius und Sidon geglättet."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Paulus wird als Gefangener dem Hauptmann Julius übergeben und nach Italien gebracht; die Fahrt geht nur mühsam voran, und auf Kreta warnt Paulus vor der Weiterfahrt, aber der Hauptmann glaubt dem Steuermann und dem Schiffseigner mehr.",
+    "omitted_de": [
+     "Die Orte der Fahrt im Einzelnen, das Umsteigen in Myra und der Begleiter Aristarch ([[ACT.27.2]]–[[ACT.27.7]]) – stehen in der Struktur und in der Zusammenfassung",
+     "Wer in der Wir-Form erzählt ([[ACT.27.1]]), sagt der Text nicht – nicht ergänzt"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "route",
+       "subtype": "vom Aufbruch bis Kreta",
+       "range": "ACT.27.1-ACT.27.12",
+       "elements": [
+        {
+         "label": "Aufbruch nach Italien: Paulus und andere Gefangene unter dem Hauptmann Julius, dazu Aristarch",
+         "ref": "ACT.27.1-ACT.27.2",
+         "role": "Aufbruch"
+        },
+        {
+         "label": "Sidon: Julius erlaubt Paulus, zu den Freunden zu gehen",
+         "ref": "ACT.27.3",
+         "role": "Halt"
+        },
+        {
+         "label": "Im Windschatten von Zypern nach Myra in Lykien; dort auf ein Schiff aus Alexandria",
+         "ref": "ACT.27.4-ACT.27.6",
+         "role": "Umsteigen"
+        },
+        {
+         "label": "Langsam und mit Mühe über die Höhe von Knidus nach Kreta, zum Ort «Gute Häfen»",
+         "ref": "ACT.27.7-ACT.27.8",
+         "role": "mühsame Fahrt"
+        },
+        {
+         "label": "Paulus warnt, der Hauptmann glaubt anderen mehr, die meisten wollen weiter nach Phönix",
+         "ref": "ACT.27.9-ACT.27.12",
+         "role": "Entscheid",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "chronology": [
+         {
+          "ref": "ACT.27.9",
+          "note": "Das Fasten ist schon vorbei; gemeint ist wohl der Versöhnungstag im Herbst. Der Text nennt kein Datum."
+         }
+        ]
+       },
+       "visual": "map",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Warnung ↔ Beschluss",
+       "range": "ACT.27.9-ACT.27.12",
+       "elements": [
+        {
+         "label": "Paulus: Die Fahrt wird Unheil und grossen Verlust bringen, für Ladung, Schiff und Leben",
+         "ref": "ACT.27.9-ACT.27.10",
+         "role": "Warnung"
+        },
+        {
+         "label": "Der Hauptmann glaubt dem Steuermann und dem Schiffseigner mehr; die meisten beschliessen, abzufahren und wenn möglich in Phönix zu überwintern",
+         "ref": "ACT.27.11-ACT.27.12",
+         "role": "Beschluss dagegen"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-PAULUS",
+          "to": "die Leute auf dem Schiff",
+          "ref": "ACT.27.10"
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Warnung",
+          "ref": "ACT.27.10",
+          "note": "Unheil und Verlust treffen ein ([[ACT.27.18]]–[[ACT.27.19]], [[ACT.27.41]]); das Leben verliert niemand ([[ACT.27.44]])."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
