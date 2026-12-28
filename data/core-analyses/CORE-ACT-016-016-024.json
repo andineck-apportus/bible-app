@@ -53,6 +53,10 @@
     "features": {
      "speakers": [
       {
+       "who": "Erzähler, der sich mit «wir» zu den Reisenden zählt",
+       "ref": "ACT.16.16-ACT.16.17"
+      },
+      {
        "who": "die Sklavin",
        "ref": "ACT.16.17",
        "note": "Sie ruft es hinter Paulus und den anderen her, «viele Tage lang»."
@@ -164,17 +168,126 @@
    "fingerprint": "f137e38b03a57c75"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
  "review": {
   "date": "2026-12-28",
   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
-  "summary_de": "Befehl, Verlust der Hoffnung auf Gewinn, Anklage und Strafe stehen in der richtigen Folge; Grund des Erzählers und Anklage der Herren sind getrennt, die Anklage bleibt Vorwurf. Nach der Änderung von [[ACT.16.18]] («ärgerlich» ohne «darüber») erneut gegen den Text gelesen, nichts geändert.",
+  "summary_de": "Befehl, Verlust der Hoffnung auf Gewinn, Anklage und Strafe stehen in der richtigen Folge; Grund des Erzählers und Anklage der Herren sind getrennt, die Anklage bleibt Vorwurf. Nach der Änderung von [[ACT.16.18]] («ärgerlich» ohne «darüber») erneut gegen den Text gelesen, nichts geändert. Wir-Form des Erzählers in der Struktur einheitlich benannt (Regel «Berichte in der Wir-Form»), sonst nichts geändert.",
   "changes_de": [
    "Kurzsatz und Zusammenfassung (Mundart): «schleipfed» → «schlepped», wie im Bibeltext [[ACT.16.19]]."
   ]
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Geist – Gewinn – Anklage – Strafe",
+       "range": "ACT.16.16-ACT.16.24",
+       "elements": [
+        {
+         "label": "Eine Sklavin mit einem Wahrsagegeist, die ihren Herren viel Gewinn einbringt, läuft ihnen nach und schreit: «Diese Menschen sind Knechte des höchsten Gottes …»",
+         "ref": "ACT.16.16-ACT.16.17",
+         "role": "Sklavin"
+        },
+        {
+         "label": "Nach vielen Tagen befiehlt Paulus dem Geist im Namen Jesu Christi, auszufahren; er fährt noch in derselben Stunde aus",
+         "ref": "ACT.16.18",
+         "role": "Befehl"
+        },
+        {
+         "label": "Die Herren bringen Paulus und Silas vor die Beamten",
+         "ref": "ACT.16.19-ACT.16.21",
+         "role": "Anklage",
+         "child": "s2"
+        },
+        {
+         "label": "Auch die Menge stellt sich gegen sie; Kleider vom Leib gerissen, viele Schläge mit Ruten",
+         "ref": "ACT.16.22-ACT.16.23",
+         "role": "Schläge"
+        },
+        {
+         "label": "Innerstes Gefängnis, die Füsse im Block; der Gefängniswärter soll sie sicher bewachen",
+         "ref": "ACT.16.23-ACT.16.24",
+         "role": "Gefängnis"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "die Sklavin",
+          "ref": "ACT.16.17",
+          "note": "Sie ruft es hinter Paulus und den anderen her, «viele Tage lang»."
+         },
+         {
+          "who": "FIG-PAULUS",
+          "to": "der Wahrsagegeist",
+          "ref": "ACT.16.18"
+         }
+        ],
+        "wordplay": [
+         {
+          "refs": [
+           "ACT.16.18",
+           "ACT.16.19"
+          ],
+          "note": "«Er fuhr aus» und die Hoffnung auf Gewinn «war dahin»: im Griechischen dasselbe Verb in derselben Form."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Grund ↔ Anklage",
+       "range": "ACT.16.19-ACT.16.21",
+       "elements": [
+        {
+         "label": "Der Erzähler nennt: Die Hoffnung auf ihren Gewinn ist dahin",
+         "ref": "ACT.16.19",
+         "role": "Grund"
+        },
+        {
+         "label": "Vor den Beamten sagen sie: Diese Juden bringen unsere Stadt in Aufruhr und verkünden Bräuche, die wir als Römer nicht annehmen dürfen",
+         "ref": "ACT.16.20-ACT.16.21",
+         "role": "Anklage"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "die Herren der Sklavin",
+          "to": "die obersten Beamten",
+          "ref": "ACT.16.20-ACT.16.21"
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Vorwurf",
+          "ref": "ACT.16.20-ACT.16.21",
+          "note": "Aussage der Ankläger, nicht des Erzählers."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

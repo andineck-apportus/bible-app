@@ -89,14 +89,14 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    «ihr» die angeredete Gruppe («die Zuhörer», «sie»), nicht ein ganzes Volk; «wir» und «unser» der redenden Person werden
    in der indirekten Rede umgesetzt. Ist offen, wen «wir» einschliesst, wird das nicht enger gefasst als im Text;
    am sichersten steht die Stelle wörtlich ([[ACT.10.47]]). «Sie» und «ihnen» nur, wenn eine einzige Gruppe gemeint sein kann.
-   Vorwürfe, Urteile und Deutungen einer redenden Person bleiben als ihre Rede erkennbar, auch in Kernaussage und Kurzsatz
+   Vorwürfe, Urteile und Deutungen einer redenden Person bleiben als ihre Rede erkennbar, auch in Kernaussage, Momenten und Kurzsatz
    («Stephanus sagt: …», «er wirft ihnen vor, …»), nicht als Feststellung des Erzählers. Vor einem Vorwurf
    in direkter Rede stehen die Sprechenden («mit dem Vorwurf der Herren: …»). Stellt eine Figur ein Ereignis anders
    dar als der Erzähler (Brief des Lysias [[ACT.23.27]]), wird das der Figur zugeschrieben und in der Struktur vermerkt
    (`stance`, `crossref` «Parallelfassung»).
 12. **Berichte in der Wir-Form** (2026-12-28, Apostelgeschichte 16; 20–21; 27–28). Sagt der Erzähler «wir», steht in der
    Zusammenfassung «Paulus und seine Begleiter» oder «sie»; dass der Erzähler hier «wir» sagt, steht in der Struktur
-   (`speakers`), nicht in der Zusammenfassung. Wer gemeint ist, bleibt offen, wenn der Text es nicht sagt.
+   (`speakers`: «Erzähler, der sich mit «wir» zu den Reisenden zählt»), nicht in der Zusammenfassung. Wer gemeint ist, bleibt offen, wenn der Text es nicht sagt.
 13. **Jede Zusammenfassung ist für sich verständlich** (2026-12-28). Sie nennt die Handelnden am Anfang mit Namen, nicht mit
    «sie» oder «dieses Wort» im Rückgriff auf den Abschnitt davor; sagt der Text selbst nicht, wer gemeint ist, bleibt das so.
    Titel und Kurzsätze geben Ankündigungen als Ankündigung wieder wie die Zusammenfassung («Der Herr will Paulus zu den

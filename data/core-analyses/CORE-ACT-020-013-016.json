@@ -49,8 +49,7 @@
      "speakers": [
       {
        "ref": "ACT.20.13-ACT.20.15",
-       "who": "der Erzähler",
-       "note": "Er zählt sich mit «wir» zu den Reisenden auf dem Schiff."
+       "who": "Erzähler, der sich mit «wir» zu den Reisenden zählt"
       }
      ],
      "text_forms": [
@@ -123,15 +122,95 @@
    "fingerprint": "7386cc10b7101eaf"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
  "review": {
   "date": "2026-12-28",
   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
-  "summary_de": "Getrennte Wege bis Assos, Etappen, Entschluss und Grund stimmen; weshalb Paulus zu Fuss geht, bleibt offen. Zusammenfassung in beiden Sprachen geprüft.",
+  "summary_de": "Getrennte Wege bis Assos, Etappen, Entschluss und Grund stimmen; weshalb Paulus zu Fuss geht, bleibt offen. Zusammenfassung in beiden Sprachen geprüft. Wir-Form des Erzählers in der Struktur einheitlich benannt (Regel «Berichte in der Wir-Form»), sonst nichts geändert.",
   "changes_de": []
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "route",
+       "subtype": "Fahrt der Küste entlang",
+       "range": "ACT.20.13-ACT.20.16",
+       "elements": [
+        {
+         "label": "Troas – Assos: die anderen mit dem Schiff, Paulus zu Fuss",
+         "ref": "ACT.20.13",
+         "role": "Getrennt"
+        },
+        {
+         "label": "Assos – Mitylene",
+         "ref": "ACT.20.14",
+         "role": "Gemeinsam"
+        },
+        {
+         "label": "Höhe von Chios – Samos – Milet",
+         "ref": "ACT.20.15",
+         "role": "Etappen"
+        },
+        {
+         "label": "An Ephesus vorbei",
+         "ref": "ACT.20.16",
+         "role": "Entschluss",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "ref": "ACT.20.13-ACT.20.15",
+          "who": "der Erzähler",
+          "note": "Er zählt sich mit «wir» zu den Reisenden auf dem Schiff."
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "ACT.20.15",
+          "note": "Ein Teil der Handschriften nennt zusätzlich einen Aufenthalt in Trogyllion."
+         }
+        ]
+       },
+       "visual": "map",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "Entschluss und Grund",
+       "range": "ACT.20.16",
+       "elements": [
+        {
+         "label": "Paulus will an Ephesus vorbeifahren und in der Provinz Asia keine Zeit verlieren",
+         "ref": "ACT.20.16",
+         "role": "Entschluss"
+        },
+        {
+         "label": "denn er beeilt sich, wenn möglich am Pfingsttag in Jerusalem zu sein",
+         "ref": "ACT.20.16",
+         "role": "Grund"
+        }
+       ],
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
