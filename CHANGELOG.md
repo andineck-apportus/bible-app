@@ -2,6 +2,13 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.27 — 2026-12-28 — 2. Mose übersetzt
+
+- **2. Mose ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1213 Verse in 151 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und für das ganze Buch. Es ist das fünfzehnte ganze Buch und in der App lesbar.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 75 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, 83 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Regeln ergänzt:** Was der Text offen lässt, bleibt auch in der Zusammenfassung offen ([VERDICHTUNG.md](docs/VERDICHTUNG.md), Regel 11). Für die Mundart sind Richtungswörter und das sächliche Eigenschaftswort ohne Endung geregelt ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md)).
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Deutungen und Weiterdenken zu 2. Mose fehlen noch.
+
 ## v1.26 — 2026-12-28 — 4. Mose übersetzt
 
 - **4. Mose ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1288 Verse in 157 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und für das ganze Buch. Es ist das vierzehnte ganze Buch und in der App lesbar.
