@@ -117,7 +117,7 @@
      {
       "label": "Drei Männer aus jedem Stamm sollen das Land in sieben Teilen aufzeichnen; dann will Josua das Los werfen",
       "ref": "JOS.18.4-JOS.18.6",
-      "role": "Die sieben Stämme"
+      "role": "Für die sieben Stämme"
      },
      {
       "label": "soll auf seinem Gebiet im Süden bleiben",
@@ -198,9 +198,159 @@
    "fingerprint": "81c3e1a57faf0081"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Lage, Josuas Frage, Auftrag, Ausführung und Los stimmen; Auftrag und Bericht bleiben unterschieden. Ob «aus jedem Stamm» (18,4) alle Stämme meint, lässt der Text offen. Verweis auf [[JOS.14.1-JOS.14.5]] am Text geprüft. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur, Wer etwas bekommen soll: «Für die sieben Stämme» statt «Die sieben Stämme», weil die Männer nach 18,4 aus jedem Stamm kommen und nicht nur aus den sieben"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Lage – Auftrag – Ausführung – Los",
+       "range": "JOS.18.1-JOS.18.10",
+       "elements": [
+        {
+         "label": "Die ganze Gemeinschaft versammelt sich und stellt das Zelt der Begegnung auf; das Land ist unterworfen",
+         "ref": "JOS.18.1",
+         "role": "In Schilo"
+        },
+        {
+         "label": "Sieben Stämme haben ihr Erbteil noch nicht bekommen",
+         "ref": "JOS.18.2",
+         "role": "Was noch fehlt"
+        },
+        {
+         "label": "Wie lange seid ihr noch zu träge, das Land in Besitz zu nehmen?",
+         "ref": "JOS.18.3",
+         "role": "Josuas Frage"
+        },
+        {
+         "label": "wer das Land aufzeichnen soll und für wen das Los geworfen werden soll",
+         "ref": "JOS.18.4-JOS.18.7",
+         "role": "Josuas Auftrag",
+         "child": "s2"
+        },
+        {
+         "label": "ziehen durch das Land, zeichnen es Stadt für Stadt in sieben Teilen auf und kommen nach Schilo zurück",
+         "ref": "JOS.18.8-JOS.18.9",
+         "role": "Die Männer"
+        },
+        {
+         "label": "Josua wirft es vor JHWH und verteilt das Land an die Israeliten",
+         "ref": "JOS.18.10",
+         "role": "Das Los"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-JOSUA",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "JOS.18.3-JOS.18.7"
+          ]
+         },
+         {
+          "who": "FIG-JOSUA",
+          "to": "die Männer, die das Land aufzeichnen",
+          "refs": [
+           "JOS.18.8"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Frage als Vorwurf",
+          "ref": "JOS.18.3"
+         },
+         {
+          "kind": "Auftrag",
+          "ref": "JOS.18.4-JOS.18.6"
+         },
+         {
+          "kind": "Ankündigung",
+          "ref": "JOS.18.6",
+          "note": "Das Los will Josua erst werfen, wenn die Aufzeichnung da ist."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "aufzeichnen",
+          "refs": [
+           "JOS.18.4",
+           "JOS.18.6",
+           "JOS.18.8",
+           "JOS.18.9"
+          ],
+          "role": "steht im Auftrag und bei der Ausführung"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "JOS.14.1-JOS.14.5",
+          "kind": "Vorgeschichte",
+          "note": "Dort beginnt die Verteilung durch das Los."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "register",
+       "subtype": "Wer bei diesem Los etwas bekommen soll und wer nicht",
+       "range": "JOS.18.4-JOS.18.7",
+       "elements": [
+        {
+         "label": "Drei Männer aus jedem Stamm sollen das Land in sieben Teilen aufzeichnen; dann will Josua das Los werfen",
+         "ref": "JOS.18.4-JOS.18.6",
+         "role": "Die sieben Stämme"
+        },
+        {
+         "label": "soll auf seinem Gebiet im Süden bleiben",
+         "ref": "JOS.18.5",
+         "role": "Juda"
+        },
+        {
+         "label": "soll auf seinem Gebiet im Norden bleiben",
+         "ref": "JOS.18.5",
+         "role": "Das Haus Josef"
+        },
+        {
+         "label": "haben keinen Anteil, weil das Priesteramt JHWHs ihr Erbteil ist",
+         "ref": "JOS.18.7",
+         "role": "Die Leviten"
+        },
+        {
+         "label": "haben ihr Erbteil auf der anderen Seite des Jordan, im Osten, von Mose bekommen",
+         "ref": "JOS.18.7",
+         "role": "Gad, Ruben und der halbe Stamm Manasse"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
