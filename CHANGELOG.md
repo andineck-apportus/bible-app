@@ -2,6 +2,15 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.44 — 2026-12-29 — 2. Samuel übersetzt
+
+- **2. Samuel ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 695 Verse in 96 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das achtunddreissigste ganze Buch in der App.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 99 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, 68 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten. Beispiele: «Aramäer» oder «Edom» ([[2SA.8.13]]), «vierzig Jahre» oder «vier Jahre» ([[2SA.15.7]]), Michal oder Merab ([[2SA.21.8]]).
+- **Offenes bleibt offen:** Was der Text verschieden erzählt, ist nicht ausgeglichen, sondern beim Vers vermerkt, zum Beispiel wer Goliat erschlägt ([[2SA.21.19]]) und ob Ziba oder Mefi-Boschet die Wahrheit sagt ([[2SA.16.3]], [[2SA.19.27]]).
+- **Menschen, Gruppen und Orte:** 84 neue Einträge (46 Menschen, 17 Gruppen, 21 Orte), mit den Kernanalysen verknüpft, zum Beispiel Joab, Mefi-Boschet, Batseba, Urija, Davids Tochter Tamar, Ahitofel, Rizpa und die zwei klugen Frauen aus Tekoa und Abel.
+- **Zitate angeglichen:** Der Hintergrund zu [[MAT.21.14]] und eine Anmerkung zu [[2CO.6.18]] führen 2. Samuel jetzt im Wortlaut der eigenen Übersetzung an.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesem Buch fehlen noch.
+
 ## v1.43 — 2026-12-28 — Josua und Richter übersetzt
 
 - **Josua und Richter ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1276 Verse in 213 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für jedes der zwei Bücher. Damit sind siebenunddreissig ganze Bücher in der App lesbar.
