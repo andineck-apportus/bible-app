@@ -1,0 +1,196 @@
+{
+ "id": "CORE-JOS-006-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JOS.6.1-JOS.6.5",
+ "target": "TU-JOS-006-001-005",
+ "core_de": "JHWH sagt zu Josua, dass er Jericho in Josuas Hand gegeben hat: Sechs Tage lang sollen die Kriegsleute einmal am Tag um die Stadt ziehen, am siebten Tag siebenmal; dann soll das Volk das Kriegsgeschrei erheben, und die Mauer wird fallen.",
+ "gist_de": "JHWH sagt zu Josua, dass er Jericho in Josuas Hand gegeben hat. Sechs Tage lang sollen die Kriegsleute einmal am Tag um die Stadt ziehen, am siebten Tag siebenmal; beim Kriegsgeschrei des Volkes wird die Mauer in sich zusammenfallen.",
+ "mode": "speech",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-JOSUA"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Lage, Zusage und Anweisung",
+    "range": "JOS.6.1-JOS.6.5",
+    "elements": [
+     {
+      "label": "ist wegen der Israeliten verriegelt; niemand geht hinaus, und niemand kommt herein",
+      "ref": "JOS.6.1",
+      "role": "Jericho"
+     },
+     {
+      "label": "JHWH hat Jericho, seinen König und die tüchtigen Krieger in Josuas Hand gegeben",
+      "ref": "JOS.6.2",
+      "role": "Zusage"
+     },
+     {
+      "label": "was sie sieben Tage lang tun sollen und was dann geschehen wird",
+      "ref": "JOS.6.3-JOS.6.5",
+      "role": "Anweisung",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-JOSUA",
+       "refs": [
+        "JOS.6.2-JOS.6.5"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Zusage",
+       "ref": "JOS.6.2"
+      },
+      {
+       "kind": "Auftrag",
+       "ref": "JOS.6.3-JOS.6.5"
+      },
+      {
+       "kind": "Ankündigung",
+       "ref": "JOS.6.5"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "numbered",
+    "subtype": "Sechs Tage und der siebte Tag",
+    "range": "JOS.6.3-JOS.6.5",
+    "elements": [
+     {
+      "label": "Die Kriegsleute sollen einmal um die Stadt ziehen, sieben Priester sieben Widderhörner vor der Lade hertragen",
+      "ref": "JOS.6.3-JOS.6.4",
+      "role": "Sechs Tage"
+     },
+     {
+      "label": "Sie sollen siebenmal um die Stadt ziehen, und die Priester sollen in die Hörner blasen",
+      "ref": "JOS.6.4",
+      "role": "Am siebten Tag"
+     },
+     {
+      "label": "Das ganze Volk soll ein lautes Kriegsgeschrei erheben",
+      "ref": "JOS.6.5",
+      "role": "Wenn das Widderhorn lang ertönt"
+     },
+     {
+      "label": "Die Mauer wird in sich zusammenfallen, und das Volk wird hinaufsteigen, jeder geradeaus vor sich hin",
+      "ref": "JOS.6.5",
+      "role": "Dann"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "ref": "JOS.6.4",
+       "note": "Sieben Priester, sieben Widderhörner, der siebte Tag, siebenmal."
+      }
+     ]
+    },
+    "visual": "timeline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JOS.6.1-JOS.6.2",
+   "text_de": "Jericho ist verriegelt; JHWH sagt zu Josua, dass er die Stadt, ihren König und die tüchtigen Krieger in Josuas Hand gegeben hat.",
+   "reason_de": "Lage und Zusage am Anfang (Kriterien 1 und 3).",
+   "keywords": [
+    "blieb verriegelt",
+    "in deine Hand gegeben"
+   ]
+  },
+  {
+   "reference": "JOS.6.3-JOS.6.5",
+   "text_de": "Sechs Tage lang sollen sie einmal am Tag um die Stadt ziehen, am siebten Tag siebenmal; wenn das Volk beim Klang des Horns das Kriegsgeschrei erhebt, wird die Mauer fallen.",
+   "reason_de": "Die Anweisung trägt das ganze Kapitel (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "siebenmal um die Stadt",
+    "ein lautes Kriegsgeschrei",
+    "in sich zusammenfallen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-JOSUA",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-PRIESTER-ISRAEL",
+  "FIG-OBJ-BUNDESLADE"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JOS.6.1-JOS.6.5",
+   "fingerprint": "372e3410c7031917"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Lage, Zusage, Anweisung und Ankündigung stimmen und bleiben unterschieden. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage, Kurzsatz in beiden Sprachen und Moment 1: «in Josuas Hand» statt «in seine Hand», das auch JHWHs Hand meinen konnte",
+   "Kernaussage, Kurzsatz, Moment 2 und Zusammenfassung in beiden Sprachen: «sechs Tage lang einmal am Tag» (6,3), weil «sechs Tage einmal» missverständlich war",
+   "Zusammenfassung in beiden Sprachen: Kriegsleute und Priester getrennt, weil «sie» auf die Priester bezogen werden konnte"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "JHWH sagt Josua, dass er Jericho in seine Hand gegeben hat: Sechs Tage sollen die Kriegsleute einmal um die Stadt ziehen, am siebten Tag siebenmal; dann soll das Volk das Kriegsgeschrei erheben, und die Mauer wird fallen.",
+    "gist_de": "JHWH sagt Josua, dass er Jericho in seine Hand gegeben hat. Sechs Tage sollen die Kriegsleute einmal um die Stadt ziehen, am siebten Tag siebenmal; beim Kriegsgeschrei des Volkes wird die Mauer in sich zusammenfallen.",
+    "moments": [
+     {
+      "reference": "JOS.6.1-JOS.6.2",
+      "text_de": "Jericho ist verriegelt; JHWH sagt zu Josua, dass er die Stadt, ihren König und die tüchtigen Krieger in seine Hand gegeben hat.",
+      "reason_de": "Lage und Zusage am Anfang (Kriterien 1 und 3).",
+      "keywords": [
+       "blieb verriegelt",
+       "in deine Hand gegeben"
+      ]
+     },
+     {
+      "reference": "JOS.6.3-JOS.6.5",
+      "text_de": "Sechs Tage sollen sie einmal um die Stadt ziehen, am siebten Tag siebenmal; wenn das Volk beim Klang des Horns das Kriegsgeschrei erhebt, wird die Mauer fallen.",
+      "reason_de": "Die Anweisung trägt das ganze Kapitel (Kriterien 1, 2 und 4).",
+      "keywords": [
+       "siebenmal um die Stadt",
+       "ein lautes Kriegsgeschrei",
+       "in sich zusammenfallen"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}
