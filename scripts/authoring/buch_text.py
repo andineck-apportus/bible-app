@@ -45,6 +45,7 @@ import pathlib
 import re
 import subprocess
 import sys
+import unicodedata
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from _lib import D, ROOT, alignment_entries, load_summary_overrides, load_tokens, localize, parse, write  # noqa: E402
@@ -355,14 +356,14 @@ def schreibe(code, kap, B, G, k, je):
 
 def begriffe(code, G):
     """Für jeden Begriff aus buch.json: Stellen, deren Wiedergabe den festgelegten Wortlaut nicht enthält (von Hand beurteilen)."""
-    B = buch(code)
+    B, nfc = buch(code), lambda w: unicodedata.normalize("NFC", w or "")   # Punkte und Vokalzeichen stehen je nach Quelle in anderer Reihenfolge
     for g in G.get("begriffe", []):
         for lang, (_, kurz) in LANG.items():
             soll, ab, n = [x.strip().lower() for x in g[lang].split("/")], collections.defaultdict(list), 0
             for p in sorted((D / "alignments").glob(f"ALIGN-{code}-*-{kurz}-001.json")):
                 A = grammatik(code, int(p.name.split("-")[2]))
                 for z in lies(p)["alignments"]:
-                    if any(A.get(t, {}).get("lemma") == g["wort"] for t in z["source_tokens"]):
+                    if any(nfc(A.get(t, {}).get("lemma")) == nfc(g["wort"]) for t in z["source_tokens"]):
                         n += 1
                         if not any(x[:max(4, len(x) - 2)] in (z["target"] or "").lower() for x in soll):
                             ab[z["target"] or "(nicht wiedergegeben)"].append(z["reference"].split(".", 1)[1])
