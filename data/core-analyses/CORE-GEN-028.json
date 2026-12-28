@@ -1,0 +1,263 @@
+{
+ "id": "CORE-GEN-028",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "GEN.28.1-GEN.28.22",
+ "target": "SUM-CH-GEN-028",
+ "children": [
+  "CORE-GEN-028-001-005",
+  "CORE-GEN-028-006-009",
+  "CORE-GEN-028-010-015",
+  "CORE-GEN-028-016-022"
+ ],
+ "core_de": "Isaak schickt Jakob mit seinem Segen zu Laban, wo er eine Frau nehmen soll; Esau heiratet eine Tochter Ismaels; unterwegs sagt JHWH Jakob im Traum Land, Nachkommen, Beistand und Rückkehr zu, und Jakob nennt den Ort Beth-El und legt ein Gelübde ab.",
+ "gist_de": "Auf dem Weg nach Haran träumt Jakob von einer Treppe zum Himmel; JHWH sagt, dass er mit ihm ist und ihn zurückbringt, und Jakob legt in Beth-El ein Gelübde ab.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftrag – Esaus Heirat – Traum – Gelübde",
+    "range": "GEN.28.1-GEN.28.22",
+    "elements": [
+     {
+      "label": "Isaak segnet Jakob und schickt ihn nach Paddan-Aram, wo er eine Tochter Labans zur Frau nehmen soll",
+      "ref": "GEN.28.1-GEN.28.5",
+      "role": "Abschnitt: Auftrag"
+     },
+     {
+      "label": "Esau nimmt zu seinen Frauen hinzu eine Tochter Ismaels zur Frau",
+      "ref": "GEN.28.6-GEN.28.9",
+      "role": "Abschnitt: Esaus Heirat"
+     },
+     {
+      "label": "Jakob träumt von der Treppe, und JHWH sagt ihm Land, Nachkommen, Beistand und Rückkehr zu",
+      "ref": "GEN.28.10-GEN.28.15",
+      "role": "Abschnitt: Traum"
+     },
+     {
+      "label": "Jakob stellt das Steinmal auf, nennt den Ort Beth-El und legt ein Gelübde ab",
+      "ref": "GEN.28.16-GEN.28.22",
+      "role": "Abschnitt: Gelübde"
+     },
+     {
+      "label": "Querstruktur: Isaaks Wunsch und JHWHs Zusage",
+      "ref": "GEN.28.3-GEN.28.15",
+      "role": "Vergleich",
+      "child": "s2"
+     },
+     {
+      "label": "Querstruktur: JHWHs Zusage und Jakobs Gelübde",
+      "ref": "GEN.28.13-GEN.28.22",
+      "role": "Vergleich",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "segnen, Segen",
+       "refs": [
+        "GEN.28.1",
+        "GEN.28.3",
+        "GEN.28.4",
+        "GEN.28.6",
+        "GEN.28.14"
+       ],
+       "role": "sechsmal in 28,1–14: Isaak segnet Jakob, wünscht ihm Gottes Segen und den Segen Abrahams; Esau sieht es; JHWH spricht vom Segen für alle Sippen"
+      },
+      {
+       "word": "Ort",
+       "refs": [
+        "GEN.28.11",
+        "GEN.28.16",
+        "GEN.28.17",
+        "GEN.28.19"
+       ],
+       "role": "sechsmal, dreimal davon in 28,11: erst ein Ort ohne Namen, am Ende Beth-El"
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "GEN.28.20-GEN.28.22",
+       "note": "Das Kapitel endet mit dem Gelübde; ob die Bedingungen eintreten, ist noch offen."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "Isaak wünscht ↔ JHWH sagt zu",
+    "range": "GEN.28.3-GEN.28.15",
+    "elements": [
+     {
+      "label": "Gott möge dich fruchtbar und zahlreich machen ↔ Deine Nachkommen werden wie der Staub der Erde sein",
+      "ref": "GEN.28.3",
+      "role": "Nachkommen",
+      "links": [
+       "GEN.28.14"
+      ]
+     },
+     {
+      "label": "Du sollst zu einer Versammlung von Völkern werden ↔ In dir und in deinen Nachkommen werden alle Sippen des Erdbodens gesegnet",
+      "ref": "GEN.28.3",
+      "role": "Völker und Sippen",
+      "links": [
+       "GEN.28.14"
+      ]
+     },
+     {
+      "label": "Den Segen Abrahams, damit du das Land in Besitz nimmst ↔ Das Land, auf dem du liegst, gebe ich dir und deinen Nachkommen",
+      "ref": "GEN.28.4",
+      "role": "Land",
+      "links": [
+       "GEN.28.13"
+      ]
+     },
+     {
+      "label": "Nur bei JHWH: Ich bin mit dir, behüte dich, bringe dich zurück und verlasse dich nicht",
+      "ref": "GEN.28.15",
+      "role": "Ohne Gegenstück"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "parallel",
+    "subtype": "JHWH sagt zu ↔ Jakob gelobt",
+    "range": "GEN.28.13-GEN.28.22",
+    "elements": [
+     {
+      "label": "«ich bin mit dir» ↔ «Wenn Gott mit mir ist»",
+      "ref": "GEN.28.15",
+      "role": "Beistand",
+      "links": [
+       "GEN.28.20"
+      ]
+     },
+     {
+      "label": "«ich behüte dich überall, wohin du gehst» ↔ «und mich auf diesem Weg behütet, den ich gehe»",
+      "ref": "GEN.28.15",
+      "role": "Schutz",
+      "links": [
+       "GEN.28.20"
+      ]
+     },
+     {
+      "label": "«ich bringe dich in dieses Land zurück» ↔ «und ich in Frieden in das Haus meines Vaters zurückkehre»",
+      "ref": "GEN.28.15",
+      "role": "Rückkehr",
+      "links": [
+       "GEN.28.21"
+      ]
+     },
+     {
+      "label": "«der Gott deines Vaters Abraham und der Gott Isaaks» ↔ «dann soll JHWH mir Gott sein»",
+      "ref": "GEN.28.13",
+      "role": "Gott",
+      "links": [
+       "GEN.28.21"
+      ]
+     },
+     {
+      "label": "Nur bei JHWH: Land, Nachkommen, Ausbreitung und Segen für alle Sippen",
+      "ref": "GEN.28.13-GEN.28.14",
+      "role": "Ohne Gegenstück"
+     },
+     {
+      "label": "Nur bei Jakob: Brot zu essen und Kleider zum Anziehen; der Stein als Haus Gottes; der Zehnte",
+      "ref": "GEN.28.20-GEN.28.22",
+      "role": "Ohne Gegenstück"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.28.1-GEN.28.5",
+   "text_de": "Isaak segnet Jakob, wünscht ihm den Segen Abrahams und schickt ihn nach Paddan-Aram: Er soll keine Frau von den Töchtern Kanaans nehmen, sondern eine Tochter Labans.",
+   "reason_de": "Auslöser der Reise (Kriterien 1 und 3).",
+   "keywords": [
+    "Nimm keine Frau von den Töchtern Kanaans",
+    "den Segen Abrahams"
+   ]
+  },
+  {
+   "reference": "GEN.28.6-GEN.28.9",
+   "text_de": "Esau sieht, dass die Töchter Kanaans in den Augen seines Vaters schlecht sind, und nimmt eine Tochter Ismaels zu seinen Frauen hinzu.",
+   "reason_de": "Gegenstück zu Jakobs Auftrag (Kriterium 3).",
+   "keywords": [
+    "in den Augen seines Vaters Isaak schlecht"
+   ]
+  },
+  {
+   "reference": "GEN.28.10-GEN.28.15",
+   "text_de": "Jakob träumt von einer Treppe, die bis an den Himmel reicht; JHWH sagt ihm Land, Nachkommen und Segen für alle Sippen zu, ist mit ihm, behütet ihn und bringt ihn zurück.",
+   "reason_de": "Höhepunkt (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "Eine Treppe stand auf der Erde",
+    "ich bin mit dir, und ich behüte dich",
+    "ich bringe dich in dieses Land zurück"
+   ]
+  },
+  {
+   "reference": "GEN.28.16-GEN.28.22",
+   "text_de": "Jakob fürchtet sich, stellt den Stein als Steinmal auf, nennt den Ort Beth-El und gelobt: Wenn Gott mit ihm ist, ihn behütet und versorgt und er in Frieden zurückkehrt, soll JHWH ihm Gott sein.",
+   "reason_de": "Antwort Jakobs und Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "das Haus Gottes",
+    "Wenn Gott mit mir ist",
+    "dann soll JHWH mir Gott sein"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der Wortlaut von Isaaks Segenswunsch (28,3–4) – im Abschnitt und in structure",
+  "Dass die Stadt früher Lus hiess (28,19) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-ISAAK",
+  "FIG-JAKOB",
+  "FIG-GOTT",
+  "FIG-GRUPPE-ENGEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "record": "CORE-GEN-028-001-005",
+   "fingerprint": "c00bff28f08e4705"
+  },
+  {
+   "record": "CORE-GEN-028-006-009",
+   "fingerprint": "a09539b525f61e3c"
+  },
+  {
+   "record": "CORE-GEN-028-010-015",
+   "fingerprint": "96df92e344dba9a1"
+  },
+  {
+   "record": "CORE-GEN-028-016-022",
+   "fingerprint": "65338bec4b3befd0"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
