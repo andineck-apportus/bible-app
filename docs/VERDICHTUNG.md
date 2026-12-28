@@ -55,7 +55,9 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
 
 1. **Kein Glied der Logik fällt weg.** Wenn die Glieder einer Reihe, eines Gegensatzes, einer Bedingung oder eines
    Baums die Aussage tragen, bleiben sie alle erhalten, nur knapp. Weglassen darf man Ausschmückung, Wiederholung,
-   Übergänge und Nebenhandlung, nicht aber einen Zweig von «wenn → dann» oder eine Verheissung einer Reihe.
+   Übergänge und Nebenhandlung, nicht aber einen Zweig von «wenn → dann» oder eine Verheissung einer Reihe. Das gilt
+   auch für den Kurzsatz (`gist_de`): Ein Verbot oder eine Bedingung verliert dort kein Glied, wenn sich dadurch der Sinn
+   verschiebt (ergänzt 2026-12-28; Anlass [[1TI.2.12]]).
 2. **Richtung und Zuordnung stimmen.** Was Bedingung ist, wird nicht zur Folge; was Begründung ist, wird nicht zur Bedingung.
    Die Seiten «damals» und «jetzt» werden nicht vertauscht. Ein Auftrag wird nicht als Tatsache dargestellt.
    **Die Satzart bleibt** (ergänzt 2026-12-27, aus der Prüfung des Galaterbriefs): Frage, Bedingung, Wunsch, Absicht und
@@ -97,8 +99,9 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
 13. **Das «wir» der Briefabsender** (2026-12-28, aus Kolosser und 1. Thessalonicher). Nennt der Brief mehrere Absender, stehen sie
    bei der ersten Nennung mit Namen («Paulus und Timotheus»), bei drei und mehr danach «Paulus und seine Begleiter». Lässt der
    Text offen, wer ausser Paulus gemeint ist, steht nur «Paulus», und die Kernanalyse vermerkt die offene Frage. «Wir» für alle
-   Glaubenden bleibt «wir». Aus «unser Bruder Timotheus» wird «der Bruder Timotheus», nicht
-   «sein Bruder»: Das klänge nach leiblichem Bruder.
+   Glaubenden bleibt «wir», ebenso ein «wir», das die Absender oder alle Glaubenden meinen kann ([[1TI.4.10]]); auch das
+   vermerkt die Kernanalyse. Aus «unser Bruder Timotheus» wird «der Bruder Timotheus», nicht «sein Bruder»: Das klänge nach
+   leiblichem Bruder.
 14. **Ein Zweck bleibt bei seinem Verb** (2026-12-28, aus 1. Thessalonicher). Wird ein Satz gekürzt, bleibt ein «damit»- oder
    «denn»-Satz bei der Aussage, zu der er im Text gehört ([[1TH.5.9-1TH.5.10]]: Christus ist gestorben, damit wir mit ihm leben).
 
