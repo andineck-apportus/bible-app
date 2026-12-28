@@ -111,7 +111,7 @@
         "2SA.10.3"
        ],
        "who": "die Fürsten der Ammoniter",
-       "to": "Hanun"
+       "to": "FIG-HANUN"
       }
      ],
      "stance": [
@@ -161,7 +161,9 @@
  ],
  "persons": [
   "FIG-DAVID",
-  "FIG-AMMONITER"
+  "FIG-AMMONITER",
+  "FIG-HANUN",
+  "FIG-BOTEN-DAVIDS-AMMON"
  ],
  "places": [
   "FIG-ORT-JERICHO"
@@ -179,11 +181,138 @@
   "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Davids Absicht, der Verdacht der Fürsten in Frageform, Hanuns Tat und Davids Botschaft stimmen mit 10,1–5 überein. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung: «seinen Vater» → «Hanuns Vater», eindeutiger Bezug, in beiden Sprachen"
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-28",
    "change_de": "Überarbeitet",
    "previous": {
+    "persons": [
+     "FIG-DAVID",
+     "FIG-AMMONITER"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Absicht – Verdacht – Demütigung – Botschaft",
+       "range": "2SA.10.1-2SA.10.5",
+       "elements": [
+        {
+         "label": "Der König der Ammoniter stirbt, und sein Sohn Hanun wird König",
+         "ref": "2SA.10.1",
+         "role": "Lage"
+        },
+        {
+         "label": "David will Hanun Treue erweisen, wie sein Vater Nahasch sie ihm erwiesen hat, und schickt seine Knechte, um ihn zu trösten",
+         "ref": "2SA.10.2",
+         "role": "Absicht"
+        },
+        {
+         "label": "Die Fürsten der Ammoniter verdächtigen David vor Hanun",
+         "ref": "2SA.10.3",
+         "role": "Verdacht",
+         "child": "s2"
+        },
+        {
+         "label": "Hanun schert den Knechten Davids den halben Bart ab, schneidet ihre Gewänder bis zum Gesäss ab und schickt sie weg",
+         "ref": "2SA.10.4",
+         "role": "Demütigung"
+        },
+        {
+         "label": "David schickt den tief beschämten Männern jemanden entgegen: Sie sollen in Jericho bleiben, bis ihr Bart wieder gewachsen ist, und dann zurückkommen",
+         "ref": "2SA.10.5",
+         "role": "Davids Botschaft"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "refs": [
+           "2SA.9.1",
+           "2SA.10.2"
+          ],
+          "word": "Treue erweisen",
+          "role": "nach dem Haus Sauls nun gegenüber dem König der Ammoniter"
+         }
+        ],
+        "speakers": [
+         {
+          "refs": [
+           "2SA.10.2"
+          ],
+          "who": "FIG-DAVID",
+          "to": "nicht genannt"
+         },
+         {
+          "refs": [
+           "2SA.10.5"
+          ],
+          "who": "FIG-DAVID",
+          "to": "seine Knechte, durch Boten"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "1SA.11.1"
+          ],
+          "note": "Dort belagert ein Ammoniter namens Nahasch die Stadt Jabesch in Gilead."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Trösten oder auskundschaften",
+       "range": "2SA.10.2-2SA.10.3",
+       "elements": [
+        {
+         "label": "David: um Hanun durch seine Knechte wegen seines Vaters zu trösten ↔ die Fürsten: um die Stadt zu erforschen, auszukundschaften und zu zerstören",
+         "ref": "2SA.10.2-2SA.10.3",
+         "role": "Zweck der Sendung"
+        },
+        {
+         "label": "David: Treue erweisen ↔ die Fürsten: Meinst du, David wolle deinen Vater ehren?",
+         "ref": "2SA.10.2-2SA.10.3",
+         "role": "Absicht"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "refs": [
+           "2SA.10.3"
+          ],
+          "who": "die Fürsten der Ammoniter",
+          "to": "Hanun"
+         }
+        ],
+        "stance": [
+         {
+          "ref": "2SA.10.3",
+          "who": "die Fürsten der Ammoniter",
+          "note": "Ein Verdacht in Form von Fragen; der Erzähler hat Davids Absicht vorher anders angegeben."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    },
     "places": []
    }
   }
