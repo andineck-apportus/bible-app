@@ -83,6 +83,12 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Buch dieselbe Handlung mehrmals vor (Handauflegen, Blut, Fett), nennt jeder Abschnitt sie vollständig, das Kapitel nur
    einmal, dazu die Abweichungen. Sind mehrere Personen beteiligt, steht statt «er» die Person («der Priester», «wer es geheiligt
    hat»), sobald «er» auch die zuletzt genannte meinen könnte.
+11. **Offenes bleibt offen, Unterschiedenes unterschieden** (2026-12-28, aus 2. Mose). Lässt der Entscheid beim Vers offen, wer
+   gemeint ist oder worauf sich etwas bezieht (z. B. wer in [[EXO.34.28]] schreibt), legt sich die Zusammenfassung nicht fest.
+   Unterscheidet der Text ähnliche Aussagen, unterscheidet sie auch die Verdichtung: Das Herz des Pharaos «ist hart», er
+   «verstockt» es selbst, oder JHWH «verhärtet» es. Zusagen und Ankündigungen stehen mit «wird» oder «will», nicht als Bericht.
+   Wertende Beiwörter, die der Text nicht hat, fallen weg. Beim Merkmal `leitwort` nennt `role`, wo das Wort steht und wie es
+   den Text gliedert; was es bedeutet, steht unter `interpretation`.
 
 ## Die Kernanalyse
 
