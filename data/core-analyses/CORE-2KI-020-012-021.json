@@ -1,0 +1,259 @@
+{
+ "id": "CORE-2KI-020-012-021",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2KI.20.12-2KI.20.21",
+ "target": "TU-2KI-020-012-021",
+ "core_de": "Hiskija zeigt den Boten des Königs von Babylon alles, was in seinem Haus ist; Jesaja kündigt als Wort JHWHs an, dass alles nach Babylon weggetragen wird und dass einige von Hiskijas Söhnen Hofbeamte im Palast des Königs von Babylon sein werden; Hiskija nennt das Wort gut.",
+ "gist_de": "Hiskija von Juda zeigt den Boten aus Babylon alle seine Schätze; Jesaja sagt ihm als Wort JHWHs, es würden Tage kommen, da werde alles nach Babylon weggetragen, und einige seiner Söhne würden Hofbeamte des Königs von Babylon sein.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Boten – Schätze – Verhör – Ankündigung – Antwort – Schlussformel",
+    "range": "2KI.20.12-2KI.20.21",
+    "elements": [
+     {
+      "label": "Berodach-Baladan, der König von Babylon, schickt einen Brief und eine Gabe, denn er hat gehört, dass Hiskija krank gewesen ist",
+      "ref": "2KI.20.12",
+      "role": "Boten"
+     },
+     {
+      "label": "Hiskija zeigt ihnen alles: Silber, Gold, Duftstoffe, kostbares Öl, sein Zeughaus und seine Schatzkammern",
+      "ref": "2KI.20.13",
+      "role": "Schätze"
+     },
+     {
+      "label": "Jesaja fragt Hiskija nach den Männern",
+      "ref": "2KI.20.14-2KI.20.15",
+      "role": "Fragen",
+      "child": "s2"
+     },
+     {
+      "label": "Jesaja kündigt als Wort JHWHs an, was kommen wird",
+      "ref": "2KI.20.16-2KI.20.18",
+      "role": "Ankündigung",
+      "child": "s3"
+     },
+     {
+      "label": "Hiskija sagt, das Wort JHWHs sei gut, und fragt: Ist es nicht gut, wenn in meinen Tagen Friede und Verlässlichkeit herrschen?",
+      "ref": "2KI.20.19",
+      "role": "Antwort",
+      "links": [
+       "2KI.20.3"
+      ]
+     },
+     {
+      "label": "Das Übrige, seine Stärke, der Teich und die Wasserleitung: Steht es nicht im Buch der Chronik der Könige von Juda?",
+      "ref": "2KI.20.20",
+      "role": "Quelle"
+     },
+     {
+      "label": "Hiskija legt sich zu seinen Vorfahren; sein Sohn Manasse wird König",
+      "ref": "2KI.20.21",
+      "role": "Tod und Nachfolger",
+      "links": [
+       "2KI.21.1"
+      ]
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "nichts",
+       "refs": [
+        "2KI.20.13",
+        "2KI.20.15",
+        "2KI.20.17"
+       ],
+       "role": "zweimal für das, was Hiskija nicht gezeigt hätte, dann für das, was übrig bleibt"
+      }
+     ],
+     "stance": [
+      {
+       "ref": "2KI.20.13",
+       "note": "Der Erzähler sagt nicht, ob es falsch war, alles zu zeigen."
+      },
+      {
+       "ref": "2KI.20.19",
+       "note": "Ob Hiskija sich ergibt oder erleichtert ist, sagt der Text nicht."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "ISA.39.1-ISA.39.8"
+       ],
+       "note": "Dieselbe Erzählung steht im Buch Jesaja."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Fragen und Antworten",
+    "range": "2KI.20.14-2KI.20.15",
+    "elements": [
+     {
+      "label": "Jesaja: Was haben diese Männer gesagt, und woher sind sie gekommen?",
+      "ref": "2KI.20.14",
+      "role": "Frage"
+     },
+     {
+      "label": "Hiskija: Aus einem fernen Land, aus Babylon",
+      "ref": "2KI.20.14",
+      "role": "Antwort"
+     },
+     {
+      "label": "Jesaja: Was haben sie in deinem Haus gesehen?",
+      "ref": "2KI.20.15",
+      "role": "Frage"
+     },
+     {
+      "label": "Hiskija: Alles, was in meinem Haus ist",
+      "ref": "2KI.20.15",
+      "role": "Antwort"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-JESAJA",
+       "to": "FIG-HISKIJA",
+       "ref": "2KI.20.14-2KI.20.15"
+      },
+      {
+       "who": "FIG-HISKIJA",
+       "to": "FIG-JESAJA",
+       "ref": "2KI.20.14-2KI.20.15"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "2KI.20.14",
+       "note": "Was die Männer gesagt haben, beantwortet Hiskija nicht."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "was JHWH ankündigt",
+    "range": "2KI.20.17-2KI.20.18",
+    "elements": [
+     {
+      "label": "Alles, was in Hiskijas Haus ist und was seine Vorfahren angesammelt haben, wird nach Babylon weggetragen; nichts bleibt übrig",
+      "ref": "2KI.20.17",
+      "role": "Schätze",
+      "links": [
+       "2KI.24.13"
+      ]
+     },
+     {
+      "label": "Von Hiskijas Söhnen wird man einige nehmen, und sie werden Hofbeamte im Palast des Königs von Babylon sein",
+      "ref": "2KI.20.18",
+      "role": "Söhne",
+      "links": [
+       "2KI.24.15"
+      ]
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "2KI.20.17-2KI.20.18",
+       "note": "Von den Schätzen, die nach Babylon kommen, erzählt [[2KI.24.13]]."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2KI.20.12-2KI.20.13",
+   "text_de": "Berodach-Baladan, der König von Babylon, schickt Hiskija einen Brief und eine Gabe; Hiskija zeigt den Boten alles, was in seinen Schatzkammern ist.",
+   "reason_de": "Anlass (Kriterium 3).",
+   "keywords": [
+    "er zeigte ihnen sein ganzes Schatzhaus",
+    "Es gab nichts, was Hiskija ihnen nicht gezeigt hätte"
+   ]
+  },
+  {
+   "reference": "2KI.20.14-2KI.20.18",
+   "text_de": "Jesaja fragt nach den Männern und kündigt an, dass alles nach Babylon weggetragen wird und einige der Söhne Hiskijas Hofbeamte in Babylon sein werden.",
+   "reason_de": "Trägt die Kernaussage; Ankündigung, auf die das Ende des Buches zurückkommt (Kriterien 1 und 2).",
+   "keywords": [
+    "nach Babylon weggetragen",
+    "Nichts bleibt übrig",
+    "Hofbeamte im Palast des Königs von Babylon"
+   ]
+  },
+  {
+   "reference": "2KI.20.19-2KI.20.21",
+   "text_de": "Hiskija nennt das Wort JHWHs gut und fragt, ob es nicht gut sei, wenn in seinen Tagen Friede und Verlässlichkeit herrschen; er stirbt, und Manasse wird König.",
+   "reason_de": "Antwort und Ausgang (Kriterien 2 und 3).",
+   "keywords": [
+    "ist gut",
+    "in meinen Tagen Friede und Verlässlichkeit",
+    "sein Sohn Manasse wurde an seiner Stelle König"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die einzelnen Schätze (20,13) – Aufzählung; in der Struktur",
+  "Der Verweis auf das Buch der Chronik der Könige von Juda (20,20) – Formel, kein tragender Moment; in der Struktur und in der Zusammenfassung"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-HISKIJA",
+  "FIG-JESAJA",
+  "FIG-MERODACH-BALADAN",
+  "FIG-MANASSE"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2KI.20.12-2KI.20.21",
+   "fingerprint": "7ef7a9cc6dbcb914"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-GOTT",
+     "FIG-HISKIJA",
+     "FIG-JESAJA",
+     "FIG-MANASSE"
+    ]
+   }
+  }
+ ]
+}
