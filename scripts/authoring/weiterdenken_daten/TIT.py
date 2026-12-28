@@ -22,7 +22,7 @@ REFLECTIONS = [
      "question_de": "Warum kommt dieser Brief immer wieder auf «gute Werke» zurück?",
      "note_de": "Die Wendung zieht sich durch alle drei Kapitel ([[TIT.1.16]]; [[TIT.2.7]]; [[TIT.2.14]]; [[TIT.3.8]]; [[TIT.3.14]]) – neben dem Satz, dass Gott nicht aufgrund von Werken rettet ([[TIT.3.5]]).",
      "gsw": {"question_de": "Wieso chunnt dä Brief immer wider uf «gueti Wärch» zrugg?",
-             "note_de": "D Wändig zieht sich dur alli drü Kapitel ([[TIT.1.16]]; [[TIT.2.7]]; [[TIT.2.14]]; [[TIT.3.8]]; [[TIT.3.14]]) – näbe em Satz, dass Gott nöd wäge Wärch rettet ([[TIT.3.5]])."}},
+             "note_de": "D Wändig zieht sich dur alli drü Kapitel ([[TIT.1.16]]; [[TIT.2.7]]; [[TIT.2.14]]; [[TIT.3.8]]; [[TIT.3.14]]) – näbed em Satz, dass Gott nöd wäge Wärch rettet ([[TIT.3.5]])."}},
     {"id": "REFL-TIT-0002", "subject": "SUM-BOOK-TIT", "order": 2,
      "question_de": "Was gilt in diesem Brief für damals auf Kreta, und was darüber hinaus?",
      "note_de": "Der Brief richtet sich an Titus auf Kreta ([[TIT.1.5]]), spricht aber auch von der Gnade, die «für alle Menschen» erschienen ist ([[TIT.2.11]]).",

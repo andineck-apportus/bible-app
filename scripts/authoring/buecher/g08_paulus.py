@@ -240,7 +240,7 @@ NOTES = [
   "gsw": {"topic": "Ephesus: Metropole vo de Provinz Asia",
           "text": "Ephesus isch eini vo de gröschte Städt im Oschte vom Riich gsii, e Hafe- und Handelsstadt und de wichtigscht "
                   "Ort vo de Provinz Asia, wo de römisch Statthalter oft residiert hät. Berüemt isch de Tempel vo de "
-                  "Artemis gsii, eis vo de sibe Wältwunder; um iren Kult umme hät es Gwärb blüet, wo sich dur d Predig vom "
+                  "Artemis gsii, eis vo de sibe Wältwunder; um ire Kult umme hät es Gwärb blüet, wo sich dur d Predig vom "
                   "Paulus bedroht gfüült hät ([[ACT.19.23-ACT.19.41]]). Au e jüdischi Gmeind hät i de Stadt gläbt "
                   "([[ACT.19.8]]). De Paulus hät nach de Apostelgschicht zwei bis drü Jahr deet gwürkt ([[ACT.19.10]]; "
                   "[[ACT.20.31]]), wahrschiinli um 52–55 n. Chr.; vo da us sind i de ganze Region Gmeinde entstande. "

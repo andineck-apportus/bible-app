@@ -1,0 +1,145 @@
+{
+ "id": "CORE-JOS-005-013-015",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JOS.5.13-JOS.5.15",
+ "target": "TU-JOS-005-013-015",
+ "core_de": "Bei Jericho steht Josua ein Mann mit gezogenem Schwert gegenüber, der sagt, er sei der Anführer des Heeres JHWHs; Josua wirft sich nieder und soll die Sandale ausziehen, denn der Ort ist heilig.",
+ "gist_de": "Bei Jericho steht Josua ein Mann mit gezogenem Schwert gegenüber und sagt, er sei der Anführer des Heeres JHWHs. Josua wirft sich nieder und zieht auf dessen Befehl die Sandale aus, denn der Ort ist heilig.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Josua und der Mann mit dem Schwert",
+    "range": "JOS.5.13-JOS.5.15",
+    "elements": [
+     {
+      "label": "«Gehörst du zu uns oder zu unseren Feinden?»",
+      "ref": "JOS.5.13",
+      "role": "Josua"
+     },
+     {
+      "label": "Nein; er ist der Anführer des Heeres JHWHs, und jetzt ist er gekommen",
+      "ref": "JOS.5.14",
+      "role": "Der Mann"
+     },
+     {
+      "label": "wirft sich nieder: «Was will mein Herr zu seinem Knecht sagen?»",
+      "ref": "JOS.5.14",
+      "role": "Josua"
+     },
+     {
+      "label": "Josua soll die Sandale ausziehen; denn der Ort, auf dem er steht, ist heilig",
+      "ref": "JOS.5.15",
+      "role": "Der Mann"
+     },
+     {
+      "label": "macht es so",
+      "ref": "JOS.5.15",
+      "role": "Josua"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-JOSUA",
+       "to": "der Anführer des Heeres JHWHs",
+       "refs": [
+        "JOS.5.13",
+        "JOS.5.14"
+       ]
+      },
+      {
+       "who": "der Anführer des Heeres JHWHs",
+       "to": "FIG-JOSUA",
+       "refs": [
+        "JOS.5.14",
+        "JOS.5.15"
+       ]
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "JOS.5.14-JOS.5.15",
+       "note": "Josua fragt, was er ihm sagen will; ausser dem Wort über die Sandale steht hier kein Auftrag. Wer der Mann ist, sagt der Text nur mit seinem Titel."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "JOS.5.14",
+       "note": "Statt «nein» lesen die Septuaginta und die Peschitta «zu ihm»; der Lesetext folgt dem hebräischen Text."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "EXO.3.5"
+       ],
+       "kind": "Bezug",
+       "note": "Fast mit den gleichen Worten spricht Gott am Dornbusch zu Mose."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JOS.5.13-JOS.5.14",
+   "text_de": "Josua fragt den Mann, ob er zu ihnen oder zu ihren Feinden gehört; der Mann sagt nein, er sei der Anführer des Heeres JHWHs.",
+   "reason_de": "Frage und Antwort tragen den Abschnitt (Kriterien 1 und 2).",
+   "keywords": [
+    "Gehörst du zu uns oder zu unseren Feinden",
+    "der Anführer des Heeres JHWHs"
+   ]
+  },
+  {
+   "reference": "JOS.5.14-JOS.5.15",
+   "text_de": "Josua wirft sich nieder und zieht die Sandale aus, denn der Ort ist heilig.",
+   "reason_de": "Ausgang und Erkennungsmoment (Kriterien 3 und 4).",
+   "keywords": [
+    "warf sich nieder",
+    "Zieh deine Sandale von deinem Fuss"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-JOSUA",
+  "FIG-ANFUEHRER-HEER-JHWHS"
+ ],
+ "places": [
+  "FIG-ORT-JERICHO"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JOS.5.13-JOS.5.15",
+   "fingerprint": "2bccaa896d10fb95"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Frage, Antwort und Handlung sind richtig zugeordnet; wer der Mann ist, bleibt bei seinem Titel, und das offene Ende ist vermerkt. Verweis auf [[EXO.3.5]] am Text geprüft. Kernanalyse und Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": []
+ }
+}

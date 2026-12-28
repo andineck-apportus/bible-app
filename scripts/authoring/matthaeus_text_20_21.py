@@ -362,7 +362,7 @@ DEC_GSW = [
   "Fründlichi, aber distanzierti Aared a öpper, wo im Unrächt isch; wie i [[MAT.22.12]] und [[MAT.26.50]]."),
  ("MAT.20.14", "gliich vil gää wie au dir", "adapted", "δοῦναι ὡς καὶ σοί", "gää wie au dir", None, "«Gliich vil» macht klar, dass es um de Lohn gaat."),
  ("MAT.20.15", "isch dis Aug bös", "literal", "ὁ ὀφθαλμός σου πονηρός ἐστιν", None, ["bisch nidisch"],
-  "S «bös Aug» isch e biblischi Wändig für Niid ([[DEU.15.9]], [[MAT.6.23]]); wörtlich bhalte wäg em Gägesatz zu «guet»."),
+  "S «bös Aug» isch e biblischi Wändig für Niid ([[DEU.15.9]], [[MAT.6.23]]); wörtlich bhalte wäge em Gägesatz zu «guet»."),
  ("MAT.20.15", "guet", "literal", "ἀγαθός", None, ["grosszügig"], "Im Gägesatz zum bös Aug: d Güeti als Grosszügigkeit."),
  ("MAT.20.17", "uf d Siite gnoo", "adapted", "παρέλαβεν κατʼ ἰδίαν", "zu sich gnoo, elei", None, "κατʼ ἰδίαν «für sich, abgsunderet»; d Mundart seit «uf d Siite näh»."),
  ("MAT.20.18", "si verurteiled en zum Tod", "adapted", "κατακρινοῦσιν αὐτὸν θανάτῳ", "si wärded en zum Tod verurteile", None,

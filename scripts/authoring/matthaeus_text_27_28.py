@@ -452,7 +452,7 @@ DEC_GSW = [
  ("MAT.27.9", "de Prophet Jeremia", "literal", "Ἰερεμίου τοῦ προφήτου", None, None,
   "De Wortluut staat [[ZEC.11.12]]–[[ZEC.11.13]] am nöchschte; mit em Jeremia verbinded sich de Töpfer ([[JER.18.2]]–[[JER.18.3]]) und de Ackerchauf ([[JER.32.6]]–[[JER.32.9]]). D Erklärige sind verschide."),
  ("MAT.27.9", "si händ", "interpretive", "ἔλαβον", None, ["ich han"],
-  "ἔλαβον cha «ich han gnoo» oder «si händ gnoo» heisse; wäg em ἔδωκαν i [[MAT.27.10]] «si»."),
+  "ἔλαβον cha «ich han gnoo» oder «si händ gnoo» heisse; wäge em ἔδωκαν i [[MAT.27.10]] «si»."),
  ("MAT.27.11", "vor em Statthalter gstande", "adapted", "ἐστάθη ἔμπροσθεν τοῦ ἡγεμόνος", "isch vor de Statthalter gstellt worde", None, "S Passiv isch als «staa» widergää."),
  ("MAT.27.12", "d Hoheprieschter und Ältischte en aaklagt händ", "adapted", "τῷ κατηγορεῖσθαι αὐτὸν ὑπὸ τῶν ἀρχιερέων καὶ πρεσβυτέρων", "er vo de Hoheprieschter und Ältischte aaklagt worde isch", None, "S Passiv mit Täter isch als Aktiv widergää."),
  ("MAT.27.16", "Jesus", "literal", "Ἰησοῦν", None, ["–"],
