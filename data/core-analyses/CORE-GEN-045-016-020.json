@@ -1,0 +1,165 @@
+{
+ "id": "CORE-GEN-045-016-020",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "GEN.45.16-GEN.45.20",
+ "target": "TU-GEN-045-016-020",
+ "core_de": "Der Pharao hört, dass Josefs Brüder gekommen sind, und lässt ihnen durch Josef sagen, sie sollten ihren Vater und ihre Familien mit Wagen aus Ägypten holen; er will ihnen das Beste des Landes geben.",
+ "gist_de": "Der Pharao lässt Josefs Brüdern sagen, sie sollten ihren Vater und ihre Familien nach Ägypten holen und dafür Wagen mitnehmen; er will ihnen das Beste des Landes geben.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Nachricht – Auftrag",
+    "range": "GEN.45.16-GEN.45.20",
+    "elements": [
+     {
+      "label": "Im Haus des Pharaos hört man: «Die Brüder Josefs sind gekommen!»; das ist gut in den Augen des Pharaos und seiner Knechte",
+      "ref": "GEN.45.16",
+      "role": "Nachricht"
+     },
+     {
+      "label": "Der Pharao sagt Josef, was er seinen Brüdern ausrichten soll",
+      "ref": "GEN.45.17-GEN.45.20",
+      "role": "Auftrag",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "der Pharao",
+       "to": "FIG-JOSEF",
+       "refs": [
+        "GEN.45.17-GEN.45.20"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.45.9-GEN.45.10"
+       ],
+       "note": "Josef hat seinen Vater schon selbst eingeladen, vor der Einladung des Pharaos."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "zweimal «Tut das»",
+    "range": "GEN.45.17-GEN.45.20",
+    "elements": [
+     {
+      "label": "Beladet eure Tiere und zieht ins Land Kanaan ↔ Nehmt aus Ägypten Wagen für eure kleinen Kinder und eure Frauen",
+      "ref": "GEN.45.17",
+      "role": "Aufbruch",
+      "links": [
+       "GEN.45.19"
+      ]
+     },
+     {
+      "label": "Holt euren Vater und eure Familien und kommt zu mir ↔ Holt euren Vater ab und kommt",
+      "ref": "GEN.45.18",
+      "role": "Holen",
+      "links": [
+       "GEN.45.19"
+      ]
+     },
+     {
+      "label": "Ich will euch das Beste des Landes geben, und ihr sollt das Fett des Landes essen ↔ Das Beste des ganzen Landes soll euch gehören",
+      "ref": "GEN.45.18",
+      "role": "Zusage",
+      "links": [
+       "GEN.45.20"
+      ]
+     },
+     {
+      "label": "Nur beim zweiten Mal: Schaut nicht mit Bedauern auf euren Hausrat",
+      "ref": "GEN.45.20",
+      "role": "Zurücklassen"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Zusage",
+       "ref": "GEN.45.18",
+       "note": "Der Pharao sagt, was er geben will."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "GEN.45.19",
+       "note": "Septuaginta und Vulgata haben hier einen Befehl an Josef; siehe Entscheid beim Vers."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "GEN.45.16",
+   "text_de": "Im Haus des Pharaos hört man, dass Josefs Brüder gekommen sind; das ist gut in den Augen des Pharaos und seiner Knechte.",
+   "reason_de": "Anlass der Einladung (Kriterium 3).",
+   "keywords": [
+    "Die Brüder Josefs sind gekommen",
+    "gut in den Augen des Pharaos"
+   ]
+  },
+  {
+   "reference": "GEN.45.17-GEN.45.18",
+   "text_de": "Der Pharao lässt den Brüdern sagen, sie sollten ihren Vater und ihre Familien holen; er will ihnen das Beste des Landes Ägypten geben.",
+   "reason_de": "Einladung in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "holt euren Vater und eure Familien und kommt zu mir",
+    "das Beste des Landes Ägypten geben"
+   ]
+  },
+  {
+   "reference": "GEN.45.19-GEN.45.20",
+   "text_de": "Sie sollen Wagen für ihre kleinen Kinder und ihre Frauen mitnehmen und nicht mit Bedauern auf ihren Hausrat schauen.",
+   "reason_de": "Die Wagen sind in 45,27 entscheidend (Kriterium 3).",
+   "keywords": [
+    "Nehmt euch aus dem Land Ägypten Wagen",
+    "schaut nicht mit Bedauern auf euren Hausrat"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Das «Fett des Landes» (45,18) – in structure"
+ ],
+ "persons": [
+  "FIG-JOSEF",
+  "FIG-JAKOB"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "GEN.45.16-GEN.45.20",
+   "fingerprint": "2764abf973e1006b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ }
+}
