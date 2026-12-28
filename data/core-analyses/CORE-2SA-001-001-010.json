@@ -7,7 +7,7 @@
  "reference": "2SA.1.1-2SA.1.10",
  "target": "TU-2SA-001-001-010",
  "core_de": "Nach dem Tod Sauls kommt ein Mann aus dem Lager Israels zu David nach Ziklag und meldet ihm, dass Saul und Jonatan tot sind; er sagt, er habe Saul auf dessen eigenes Wort hin getötet, und bringt David Sauls Diadem und Armspange.",
- "gist_de": "Ein Mann aus dem Lager Israels meldet David, dass Saul und Jonatan tot sind; er sagt, Saul habe ihn gebeten, ihn zu töten, und er habe es getan.",
+ "gist_de": "Ein Mann aus dem Lager Israels meldet David, dass Saul und Jonatan tot sind; er sagt, er habe Saul auf dessen Bitte hin getötet.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -111,7 +111,7 @@
      {
       "label": "Er nimmt Diadem und Armspange und bringt sie David",
       "ref": "2SA.1.10",
-      "role": "Beleg"
+      "role": "Übergabe"
      }
     ],
     "features": {
@@ -164,9 +164,144 @@
    "fingerprint": "57076f2a70fbfb7d"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Handelnde, Zeit, Ort und die Folge von Meldung, Rückfrage und Bericht stimmen mit 1,1–10 überein; dass der Amalekiter Saul getötet hat, bleibt seine Aussage. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage: «Saul habe ihn gebeten, ihn zu töten» → «er habe Saul auf dessen Bitte hin getötet», eindeutiger Bezug",
+   "Struktur: Rolle «Beleg» für Diadem und Armspange → «Übergabe», der Text nennt sie nicht Beleg",
+   "Zusammenfassung: Satz über Streitwagen und Reiter vervollständigt, Saul als Sprecher genannt, in beiden Sprachen"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "Ein Mann aus dem Lager Israels meldet David, dass Saul und Jonatan tot sind; er sagt, Saul habe ihn gebeten, ihn zu töten, und er habe es getan.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "dialogue",
+       "subtype": "Drei Fragen Davids, drei Antworten",
+       "range": "2SA.1.1-2SA.1.10",
+       "elements": [
+        {
+         "label": "Ein Mann aus dem Lager kommt nach Ziklag, die Kleider zerrissen und Erde auf dem Kopf, und verneigt sich vor David",
+         "ref": "2SA.1.1-2SA.1.2",
+         "role": "Ankunft"
+        },
+        {
+         "label": "Woher kommst du? → Aus dem Lager Israels bin ich entkommen",
+         "ref": "2SA.1.3",
+         "role": "erste Frage"
+        },
+        {
+         "label": "Was ist geschehen? → Das Volk ist geflohen, viele sind gefallen, auch Saul und sein Sohn Jonatan sind tot",
+         "ref": "2SA.1.4",
+         "role": "zweite Frage"
+        },
+        {
+         "label": "Woher weisst du das? → Der Mann erzählt, was er auf dem Berg Gilboa getan habe",
+         "ref": "2SA.1.5-2SA.1.10",
+         "role": "dritte Frage",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "refs": [
+           "2SA.1.3",
+           "2SA.1.4",
+           "2SA.1.5"
+          ],
+          "who": "FIG-DAVID",
+          "to": "ein Mann aus dem Lager, ein Amalekiter"
+         },
+         {
+          "refs": [
+           "2SA.1.3",
+           "2SA.1.4",
+           "2SA.1.6-2SA.1.10"
+          ],
+          "who": "der Amalekiter",
+          "to": "FIG-DAVID"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "1SA.31.1-1SA.31.6"
+          ],
+          "note": "Dort erzählt der Erzähler selbst von Sauls Tod."
+         },
+         {
+          "refs": [
+           "1SA.30.17"
+          ],
+          "note": "Davids Sieg über Amalek, von dem er zurückgekehrt ist; auch der Bote ist ein Amalekiter."
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "sequence",
+       "subtype": "Was der Amalekiter erzählt",
+       "range": "2SA.1.6-2SA.1.10",
+       "elements": [
+        {
+         "label": "Saul stützt sich auf seinen Speer; Streitwagen und Reiter sind dicht hinter ihm",
+         "ref": "2SA.1.6",
+         "role": "Lage"
+        },
+        {
+         "label": "Saul ruft den Mann und fragt, wer er sei; er ist ein Amalekiter",
+         "ref": "2SA.1.7-2SA.1.8",
+         "role": "Begegnung"
+        },
+        {
+         "label": "Saul sagt: «Tritt doch zu mir heran und töte mich!»",
+         "ref": "2SA.1.9",
+         "role": "Bitte"
+        },
+        {
+         "label": "Der Mann tötet ihn; er habe gewusst, dass Saul nach seinem Fall nicht am Leben bleiben würde",
+         "ref": "2SA.1.10",
+         "role": "Tat nach eigener Aussage"
+        },
+        {
+         "label": "Er nimmt Diadem und Armspange und bringt sie David",
+         "ref": "2SA.1.10",
+         "role": "Beleg"
+        }
+       ],
+       "features": {
+        "stance": [
+         {
+          "ref": "2SA.1.6-2SA.1.10",
+          "note": "Bericht des Amalekiters, nicht des Erzählers. In [[1SA.31.4]] stürzt sich Saul in sein eigenes Schwert. Der Text sagt hier nicht, ob der Mann die Wahrheit sagt."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

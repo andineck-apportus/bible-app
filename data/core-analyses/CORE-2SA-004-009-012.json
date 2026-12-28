@@ -6,7 +6,7 @@
  "level": "section",
  "reference": "2SA.4.9-2SA.4.12",
  "target": "TU-2SA-004-009-012",
- "core_de": "David sagt zu Rechab und Baana, er habe schon den Mann umgebracht, der ihm Sauls Tod meldete, und wie viel mehr müsse er von ihnen das Blut eines gerechten Mannes fordern; er lässt sie töten, und Isch-Boschets Kopf wird im Grab Abners begraben.",
+ "core_de": "David sagt zu Rechab und Baana, er habe schon den Mann umgebracht, der ihm Sauls Tod meldete, und fordert erst recht von ihnen das Blut eines gerechten Mannes; er lässt sie töten, und Isch-Boschets Kopf wird im Grab Abners begraben.",
  "gist_de": "David sagt, Rechab und Baana hätten einen gerechten Mann in seinem Haus umgebracht, und lässt sie töten; Isch-Boschets Kopf wird im Grab Abners begraben.",
  "mode": "narrative",
  "voice": {
@@ -72,7 +72,7 @@
       "role": "Schwur"
      },
      {
-      "label": "Den Mann, der mir Sauls Tod meldete und sich für einen Freudenboten hielt, brachte ich in Ziklag um",
+      "label": "Den Mann, der mir Sauls Tod meldete und sich für einen Freudenboten hielt, brachte ich in Ziklag um; so gab ich ihm den Botenlohn",
       "ref": "2SA.4.10",
       "role": "erster Fall"
      },
@@ -141,9 +141,119 @@
    "fingerprint": "f9f3221384b84ce0"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Schwur, Vergleich mit dem Boten in Ziklag, Frage, Strafe und Begräbnis stimmen mit 4,9–12 überein. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernsatz: Schluss vom Boten auf die beiden sprachlich geglättet",
+   "Struktur: «So gab ich ihm den Botenlohn» (4,10) ergänzt",
+   "Zusammenfassung: Schwur wörtlich angeführt und der Satz über den Boten als Davids Aussage gefasst, in beiden Sprachen"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "David sagt zu Rechab und Baana, er habe schon den Mann umgebracht, der ihm Sauls Tod meldete, und wie viel mehr müsse er von ihnen das Blut eines gerechten Mannes fordern; er lässt sie töten, und Isch-Boschets Kopf wird im Grab Abners begraben.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Antwort – Tötung – Begräbnis",
+       "range": "2SA.4.9-2SA.4.12",
+       "elements": [
+        {
+         "label": "David antwortet mit einem Schwur und schliesst vom Boten in Ziklag auf die beiden",
+         "ref": "2SA.4.9-2SA.4.11",
+         "role": "Antwort",
+         "child": "s2"
+        },
+        {
+         "label": "Die jungen Männer töten die beiden, hauen ihnen Hände und Füsse ab und hängen sie am Teich in Hebron auf",
+         "ref": "2SA.4.12",
+         "role": "Tötung"
+        },
+        {
+         "label": "Isch-Boschets Kopf wird im Grab Abners in Hebron begraben",
+         "ref": "2SA.4.12",
+         "role": "Begräbnis"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "refs": [
+           "2SA.4.9-2SA.4.11"
+          ],
+          "who": "FIG-DAVID",
+          "to": "Rechab und Baana"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "2SA.3.32"
+          ],
+          "note": "Dort wird Abner in Hebron begraben."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "argument",
+       "subtype": "Wie viel mehr",
+       "range": "2SA.4.9-2SA.4.11",
+       "elements": [
+        {
+         "label": "So wahr JHWH lebt, der mein Leben aus aller Not befreit hat",
+         "ref": "2SA.4.9",
+         "role": "Schwur"
+        },
+        {
+         "label": "Den Mann, der mir Sauls Tod meldete und sich für einen Freudenboten hielt, brachte ich in Ziklag um",
+         "ref": "2SA.4.10",
+         "role": "erster Fall"
+        },
+        {
+         "label": "Wie viel mehr, wenn gottlose Männer einen gerechten Mann in seinem Haus auf seinem Bett umgebracht haben",
+         "ref": "2SA.4.11",
+         "role": "zweiter Fall"
+        },
+        {
+         "label": "Soll ich nicht sein Blut aus eurer Hand fordern und euch von der Erde wegschaffen?",
+         "ref": "2SA.4.11",
+         "role": "Folgerung als Frage"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "refs": [
+           "2SA.1.13-2SA.1.16"
+          ],
+          "note": "Der erste Fall: Dort schlägt einer von den jungen Männern den Boten auf Davids Befehl nieder; hier sagt David, er habe ihn umgebracht."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
