@@ -1,0 +1,157 @@
+{
+ "id": "CORE-NUM-005-001-004",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.5.1-NUM.5.4",
+ "target": "TU-NUM-005-001-004",
+ "core_de": "Wer aussätzig ist, einen Ausfluss hat oder wegen einer Leiche unrein ist, soll das Lager verlassen, denn JHWH wohnt in dessen Mitte; die Israeliten tun es.",
+ "gist_de": "Unreine sollen das Lager verlassen, denn JHWH wohnt in seiner Mitte.",
+ "mode": "instruction",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftrag – Grund – Ausführung",
+    "range": "NUM.5.1-NUM.5.4",
+    "elements": [
+     {
+      "label": "Unreine sollen das Lager verlassen, Mann oder Frau",
+      "ref": "NUM.5.2-NUM.5.3",
+      "role": "Auftrag",
+      "child": "s2"
+     },
+     {
+      "label": "Die Lager sollen nicht unrein werden, denn JHWH wohnt in ihrer Mitte",
+      "ref": "NUM.5.3",
+      "role": "Grund"
+     },
+     {
+      "label": "Die Israeliten schicken sie hinaus",
+      "ref": "NUM.5.4",
+      "role": "Ausführung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-MOSE",
+       "refs": [
+        "NUM.5.2-NUM.5.3"
+       ]
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "refs": [
+        "NUM.5.4"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Auftrag",
+       "ref": "NUM.5.2-NUM.5.3",
+       "note": "Befohlen in 5,2–3, erzählt wird die Ausführung in 5,4."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "LEV.15.2",
+        "NUM.19.11"
+       ],
+       "kind": "Bezug",
+       "note": "Zum Ausfluss siehe [[LEV.15.2]], zur Unreinheit durch eine Leiche [[NUM.19.11]]."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "drei Gruppen",
+    "range": "NUM.5.2-NUM.5.3",
+    "elements": [
+     {
+      "label": "wer aussätzig ist",
+      "ref": "NUM.5.2",
+      "role": "Haut"
+     },
+     {
+      "label": "wer einen Ausfluss hat",
+      "ref": "NUM.5.2",
+      "role": "Körper"
+     },
+     {
+      "label": "wer wegen einer Leiche unrein ist",
+      "ref": "NUM.5.2",
+      "role": "Tod"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.5.1-NUM.5.3",
+   "text_de": "Die Israeliten sollen jeden aus dem Lager wegschicken, der aussätzig ist, einen Ausfluss hat oder wegen einer Leiche unrein ist, damit ihre Lager nicht unrein werden; denn JHWH wohnt in deren Mitte.",
+   "reason_de": "Trägt die Kernaussage: Auftrag und Grund (Kriterium 1); die Reihe der drei Gruppen zählt als ein Moment.",
+   "keywords": [
+    "der aussätzig ist",
+    "wegen einer Leiche unrein ist",
+    "in deren Mitte ich wohne"
+   ]
+  },
+  {
+   "reference": "NUM.5.4",
+   "text_de": "Die Israeliten tun es und schicken sie hinaus vor das Lager.",
+   "reason_de": "Ausgang: Der Auftrag wird ausgeführt; der Vers sagt es zweimal (Kriterien 2 und 3).",
+   "keywords": [
+    "schickten sie hinaus vor das Lager"
+   ],
+   "mode": "narrative"
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen; wie lange die Unreinen draussen bleiben, sagt der Text hier nicht"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.5.1-NUM.5.4",
+   "fingerprint": "d00206092f5fe7ab"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Drei Gruppen, Mann oder Frau, Grund und Ausführung (5,4) stimmen; Auftrag und Erzählung sind getrennt. Zusammenfassung vollständig. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Moment 1, structure: Das Ziel «damit sie ihre Lager nicht unrein machen» (5,3) fehlte; ergänzt."
+  ]
+ }
+}

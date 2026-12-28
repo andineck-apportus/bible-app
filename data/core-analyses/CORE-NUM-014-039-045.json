@@ -1,0 +1,175 @@
+{
+ "id": "CORE-NUM-014-039-045",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.14.39-NUM.14.45",
+ "target": "TU-NUM-014-039-045",
+ "core_de": "Das Volk trauert und will nun doch hinaufziehen; Mose warnt, dass JHWH nicht in seiner Mitte ist, aber es steigt trotzdem hinauf und wird von den Amalekitern und den Kanaanitern geschlagen.",
+ "gist_de": "Das Volk will nun doch hinaufziehen; Mose warnt es, es geht trotzdem und wird geschlagen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Trauer – Entschluss – Warnung – Niederlage",
+    "range": "NUM.14.39-NUM.14.45",
+    "elements": [
+     {
+      "label": "Mose sagt JHWHs Worte, das Volk trauert",
+      "ref": "NUM.14.39",
+      "role": "Trauer"
+     },
+     {
+      "label": "an den Ort hinaufziehen, von dem JHWH gesprochen hat",
+      "ref": "NUM.14.40",
+      "role": "Entschluss"
+     },
+     {
+      "label": "Zieht nicht hinauf!",
+      "ref": "NUM.14.41-NUM.14.43",
+      "role": "Warnung",
+      "child": "s2"
+     },
+     {
+      "label": "Sie gehen trotzdem; die Lade und Mose bleiben im Lager",
+      "ref": "NUM.14.44",
+      "role": "Aufstieg"
+     },
+     {
+      "label": "geschlagen und zersprengt bis nach Horma",
+      "ref": "NUM.14.45",
+      "role": "Niederlage"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GRUPPE-ISRAEL",
+       "to": "FIG-MOSE",
+       "refs": [
+        "NUM.14.40"
+       ]
+      },
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "NUM.14.41-NUM.14.43"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "DEU.1.41-DEU.1.45"
+       ],
+       "kind": "Parallelbericht",
+       "note": "Mose erzählt dasselbe später in [[DEU.1.41-DEU.1.45]]."
+      },
+      {
+       "refs": [
+        "NUM.14.9"
+       ],
+       "kind": "Gegensatz",
+       "note": "Josua und Kaleb sagten in [[NUM.14.9]]: «JHWH ist mit uns.»"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "warum es nicht gelingen wird",
+    "range": "NUM.14.41-NUM.14.43",
+    "elements": [
+     {
+      "label": "Ihr übertretet den Befehl JHWHs und habt euch von ihm abgewandt",
+      "ref": "NUM.14.41-NUM.14.43",
+      "role": "Grund"
+     },
+     {
+      "label": "JHWH ist nicht in eurer Mitte und wird nicht mit euch sein",
+      "ref": "NUM.14.42-NUM.14.43",
+      "role": "Folge"
+     },
+     {
+      "label": "Die Amalekiter und die Kanaaniter werden euch schlagen",
+      "ref": "NUM.14.42-NUM.14.43",
+      "role": "Weitere Folge"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.14.39-NUM.14.40",
+   "text_de": "Das Volk trauert sehr; am Morgen wollen sie an den Ort hinaufziehen, von dem JHWH gesprochen hat, weil sie gesündigt haben.",
+   "reason_de": "Auslöser (Kriterium 3).",
+   "keywords": [
+    "Da trauerte das Volk sehr",
+    "Denn wir haben gesündigt"
+   ]
+  },
+  {
+   "reference": "NUM.14.41-NUM.14.43",
+   "text_de": "Mose warnt: Sie übertreten den Befehl JHWHs, und JHWH ist nicht in ihrer Mitte.",
+   "reason_de": "Trägt die Kernaussage: der Grund, warum es nicht gelingt (Kriterium 1).",
+   "keywords": [
+    "Zieht nicht hinauf",
+    "JHWH ist nicht in eurer Mitte"
+   ],
+   "mode": "speech"
+  },
+  {
+   "reference": "NUM.14.44-NUM.14.45",
+   "text_de": "Sie steigen trotzdem hinauf, ohne die Lade und ohne Mose; die Amalekiter und die Kanaaniter schlagen sie bis nach Horma.",
+   "reason_de": "Ausgang des Kapitels (Kriterium 3).",
+   "keywords": [
+    "sie waren so vermessen",
+    "schlugen sie und zersprengten sie"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen; was der Name Horma bedeutet, steht im Entscheid zu 14,45"
+ ],
+ "persons": [
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-BERG"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.14.39-NUM.14.45",
+   "fingerprint": "a73ff6f615e1617c"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Trauer, Entschluss, Warnung und Niederlage stimmen; die Warnung ist als Rede Moses gefasst. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Züritüütsch: «will» → «wott», Form nach Regelwerk."
+  ]
+ }
+}

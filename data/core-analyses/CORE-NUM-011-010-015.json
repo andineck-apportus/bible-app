@@ -1,0 +1,159 @@
+{
+ "id": "CORE-NUM-011-010-015",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.11.10-NUM.11.15",
+ "target": "TU-NUM-011-010-015",
+ "core_de": "Mose klagt JHWH, dass er die Last des ganzen Volkes nicht allein tragen kann; lieber will er sterben, als sein Unglück zu sehen.",
+ "gist_de": "Mose klagt vor JHWH: Er kann das Volk nicht allein tragen und will lieber sterben.",
+ "mode": "prayer",
+ "voice": {
+  "speaker": "FIG-MOSE",
+  "addressee": "FIG-GOTT"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Anlass – Klage",
+    "range": "NUM.11.10-NUM.11.15",
+    "elements": [
+     {
+      "label": "Das Volk weint, JHWHs Zorn entbrennt, für Mose ist es schlimm",
+      "ref": "NUM.11.10",
+      "role": "Anlass"
+     },
+     {
+      "label": "Mose redet zu JHWH",
+      "ref": "NUM.11.11-NUM.11.15",
+      "role": "Klage",
+      "child": "s2"
+     }
+    ],
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Fragen und Bitte Moses",
+    "range": "NUM.11.11-NUM.11.15",
+    "elements": [
+     {
+      "label": "Warum legst du die Last auf mich?",
+      "ref": "NUM.11.11",
+      "role": "Warum?"
+     },
+     {
+      "label": "Habe ich das Volk geboren, dass ich es wie einen Säugling tragen soll?",
+      "ref": "NUM.11.12",
+      "role": "Bild vom Säugling"
+     },
+     {
+      "label": "Woher habe ich Fleisch für alle?",
+      "ref": "NUM.11.13",
+      "role": "Woher?"
+     },
+     {
+      "label": "Ich kann es nicht allein tragen",
+      "ref": "NUM.11.14",
+      "role": "Zu schwer"
+     },
+     {
+      "label": "Dann töte mich gleich",
+      "ref": "NUM.11.15",
+      "role": "Bitte"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-MOSE",
+       "to": "FIG-GOTT",
+       "refs": [
+        "NUM.11.11-NUM.11.15"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "tragen, Last",
+       "refs": [
+        "NUM.11.11-NUM.11.12",
+        "NUM.11.14",
+        "NUM.11.17"
+       ],
+       "role": "JHWH nimmt die Wörter in seiner Antwort auf"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.11.10-NUM.11.11",
+   "text_de": "Mose hört das Volk weinen; er fragt JHWH, warum er ihm die Last dieses ganzen Volkes auflegt.",
+   "reason_de": "Anlass und erste Frage der Klage (Kriterien 1 und 3).",
+   "keywords": [
+    "Mose hörte das Volk weinen",
+    "die Last dieses ganzen Volkes"
+   ]
+  },
+  {
+   "reference": "NUM.11.12-NUM.11.13",
+   "text_de": "Mose fragt, ob er das Volk geboren hat, dass er es wie ein Ziehvater tragen soll, und woher er Fleisch für alle nehmen soll.",
+   "reason_de": "Das Bild vom getragenen Säugling und die Frage nach dem Fleisch begründen die Klage (Kriterium 2).",
+   "keywords": [
+    "wie ein Ziehvater den Säugling trägt",
+    "Woher habe ich Fleisch"
+   ]
+  },
+  {
+   "reference": "NUM.11.14-NUM.11.15",
+   "text_de": "Mose kann das Volk nicht allein tragen und bittet JHWH, ihn lieber gleich zu töten.",
+   "reason_de": "Höhepunkt der Klage; trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "nicht allein tragen",
+    "töte mich doch gleich"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die zweimalige Wendung, ob Mose Gunst gefunden hat (11,11.15)"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-MOSE",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.11.10-NUM.11.15",
+   "fingerprint": "bd881234aef5abc8"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-27",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Fragen und Bitte Moses vollständig und in der richtigen Reihenfolge. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Moment 1: «das ganze Volk weinen» → «das Volk weinen», wie der Text.",
+   "structure 11,12: Beschriftung «Bin ich die Mutter?» stand wie ein Zitat da, das der Text nicht hat; jetzt «Bild vom Säugling».",
+   "Abschnittstitel: «nicht mehr allein» → «nicht allein», wie 11,14."
+  ]
+ }
+}
