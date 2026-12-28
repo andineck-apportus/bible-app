@@ -1,0 +1,155 @@
+{
+ "id": "CORE-NUM-019-011-016",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NUM.19.11-NUM.19.16",
+ "target": "TU-NUM-019-011-016",
+ "core_de": "Wer einen Toten berührt oder in seinem Zelt ist, ist sieben Tage unrein und soll sich am dritten Tag entsündigen; wer es nicht tut, macht die Wohnung JHWHs unrein und soll aus Israel abgeschnitten werden.",
+ "gist_de": "Wer einen Toten berührt, ist sieben Tage unrein und soll sich entsündigen, sonst soll er aus Israel abgeschnitten werden.",
+ "mode": "law",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-MOSE"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "condition",
+    "subtype": "Fall – Dauer – Weg – sonst",
+    "range": "NUM.19.11-NUM.19.16",
+    "elements": [
+     {
+      "label": "Jemand kommt mit dem Tod in Berührung",
+      "ref": "NUM.19.11-NUM.19.16",
+      "role": "Wenn",
+      "child": "s2"
+     },
+     {
+      "label": "sieben Tage unrein",
+      "ref": "NUM.19.11",
+      "role": "Dauer"
+     },
+     {
+      "label": "entsündigt er sich am dritten Tag, ist er am siebten Tag rein",
+      "ref": "NUM.19.12",
+      "role": "Weg"
+     },
+     {
+      "label": "entsündigt er sich nicht, ist er nicht rein, hat die Wohnung JHWHs unrein gemacht und soll aus Israel abgeschnitten werden",
+      "ref": "NUM.19.12-NUM.19.13",
+      "role": "Sonst"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Regel für Fälle",
+       "ref": "NUM.19.11-NUM.19.16",
+       "note": "Rechtssätze mit «wer» und «wenn», keine Erzählung."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "NUM.19.13",
+       "kind": "gleiche Wendung",
+       "note": "Dieselbe Begründung steht noch einmal in [[NUM.19.20]]."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "collection",
+    "subtype": "wodurch jemand oder etwas unrein wird",
+    "range": "NUM.19.11-NUM.19.16",
+    "elements": [
+     {
+      "label": "die Leiche irgendeines Menschen berühren",
+      "ref": "NUM.19.11",
+      "role": "Berühren"
+     },
+     {
+      "label": "in das Zelt eines Toten hineingehen oder darin sein",
+      "ref": "NUM.19.14",
+      "role": "Im Zelt"
+     },
+     {
+      "label": "jedes offene Gefäss ohne festgebundenen Deckel ist unrein",
+      "ref": "NUM.19.15",
+      "role": "Gefäss"
+     },
+     {
+      "label": "auf offenem Feld einen Erschlagenen, einen Toten, einen Menschenknochen oder ein Grab berühren",
+      "ref": "NUM.19.16",
+      "role": "Auf dem Feld"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NUM.19.11-NUM.19.12",
+   "text_de": "Wer einen Toten berührt, ist sieben Tage unrein; entsündigt er sich am dritten Tag, ist er am siebten rein, sonst nicht.",
+   "reason_de": "Grundregel mit beiden Fällen (Kriterium 1).",
+   "keywords": [
+    "ist sieben Tage unrein",
+    "am dritten Tag entsündigen",
+    "am siebten Tag nicht rein"
+   ]
+  },
+  {
+   "reference": "NUM.19.13",
+   "text_de": "Wer sich nicht entsündigt, hat die Wohnung JHWHs unrein gemacht und soll aus Israel abgeschnitten werden.",
+   "reason_de": "Grund und Folge (Kriterien 1 und 3).",
+   "keywords": [
+    "die Wohnung JHWHs unrein gemacht",
+    "aus Israel abgeschnitten"
+   ]
+  },
+  {
+   "reference": "NUM.19.14-NUM.19.16",
+   "text_de": "Dasselbe gilt für alle im Zelt eines Toten und auf offenem Feld für jeden, der einen Erschlagenen, einen Toten, einen Menschenknochen oder ein Grab berührt; auch offene Gefässe sind unrein.",
+   "reason_de": "Wendet die Regel auf weitere Fälle an (Kriterium 1).",
+   "keywords": [
+    "in einem Zelt stirbt",
+    "jedes offene Gefäss",
+    "ein Grab berührt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Wiederholung «ihre Unreinheit ist noch an ihr» (19,13) – Nachdruck"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NUM.19.11-NUM.19.16",
+   "fingerprint": "2f27cdec56d07890"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle Fälle, Dauer und beide Zweige der Bedingung sind da. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": []
+ }
+}
