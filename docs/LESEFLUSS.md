@@ -52,7 +52,8 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     Zeit (was geschah, wie man lebte, was unsicher ist), Menschen, Orte mit Karte, Hintergrund zum Buch. Nennt der Abschnitt niemanden
     beim Namen, stehen Menschen und Orte des Kapitels da, so bezeichnet. **Wer in einem Vers vorkommt,** entscheiden die Eigennamen des
     Urtexts (Kennung nach STEPBible), in beiden Testamenten; dazu kommen Verse, in denen jemand ohne Namen handelt oder ein Ort
-    Schauplatz ist ([DATENMODELL.md](DATENMODELL.md)). Gruppen, Völker, Engel und Gestalten einer Vision stehen in derselben Liste. Orte ohne
+    Schauplatz ist ([DATENMODELL.md](DATENMODELL.md)). Beim Abschnitt kommt dazu, wer nach der Kernanalyse darin handelt oder spricht,
+    auch wenn nur «er» oder «sie» dasteht (nicht in Briefen; Gott und der Heilige Geist nur, wo der Text sie nennt). Gruppen, Völker, Engel und Gestalten einer Vision stehen in derselben Liste. Orte ohne
     bekannte Lage (Eden, Refidim, die Wohnung) stehen unter der Karte mit dem Vermerk «nicht auf der Karte».
 11. **Verweise:** Parallelen und Zitate, dann Querverweise nach Stimmen, mit Text zum Mitlesen. Die eigene Stelle und Überschneidungen
     fallen weg. Stellen ohne Bibeltext in der App stehen separat und sind nicht verlinkt.

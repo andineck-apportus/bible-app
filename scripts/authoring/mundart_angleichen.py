@@ -123,6 +123,16 @@ def quellen():
             else:
                 einzug = 1
             yield f, json.dumps(neu, ensure_ascii=False, indent=einzug) + ("\n" if roh.endswith("\n") else "")
+    for f in sorted(A.glob("figuren_daten/*.txt")):   # Zeile «z» und der Name auf Züritüütsch im Kopf
+        def eintrag(z):
+            if z[:2] == "z ":
+                return "z " + text(z[2:])
+            k = z.split("|")
+            return "|".join([*k[:4], text(k[4]), *k[5:]]) if z[:1] == "@" else z
+        roh = f.read_text(encoding="utf-8")
+        neu = "\n".join(eintrag(z) for z in roh.split("\n"))
+        if neu != roh:
+            yield f, neu
     mda = re.compile(r"\b(?:isch|hät|händ|nöd|gseit|öi|öis|vo|wänn|mir händ|söll)\b")
     for f in sorted([*A.glob("*.py"), *A.glob("weiterdenken_daten/*.py"), *A.glob("buecher/*.py")]):
         if f.name in ("mundart_angleichen.py", "nachtrag_handschriften_2026_12.py", "prozesse.py"):

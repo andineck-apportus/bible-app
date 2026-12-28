@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.38 — 2026-12-28 — Handelnde Menschen auch ohne Namen beim Abschnitt
+
+- **Wer im Abschnitt handelt oder spricht, steht jetzt da,** auch wenn der Text nur «er» oder «sie» sagt, zum Beispiel Paulus in Apostelgeschichte 9,26–31 oder Jesus in Markus 8,31–38. Quelle sind die Kernanalysen. Ausgenommen sind Briefe (dort wären es bei jedem Abschnitt Absender und Empfänger); Gott und der Heilige Geist stehen nur, wo der Text sie nennt.
+- **Übersetzungsaufträge erfassen Menschen, Gruppen und Orte gleich mit,** am Schluss und nach dem Stand auf `main`, damit niemand doppelt angelegt wird ([UEBERSETZEN.md](docs/UEBERSETZEN.md)). `scripts/authoring/figuren.py` nimmt dafür alle Bücher und auch halb übersetzte an.
+- **Züritüütsch:** letzte Reste angeglichen («deethii», «dänke», «düüte», «düütlich»), nur in Erklärtexten; der Bibeltext ist unverändert. `mundart_angleichen.py` erfasst neu auch die Quelltexte zu Menschen und Orten.
+
 ## v1.37 — 2026-12-28 — 4. Mose: «sieh» und «seht» in der direkten Rede
 
 - **Wie in den übrigen Büchern:** Spricht jemand einen Menschen an, steht «sieh», spricht er mehrere an, «seht» (Mundart «lueg» / «lueged»); beim Erzählen bleibt «siehe». 19 Verse in 4. Mose sind angepasst, samt Wortzuordnung und der Zusammenfassung zu 4. Mose 17,8–13. Ist niemand Bestimmtes angesprochen, bleibt «siehe» (4. Mose 23,9; 25,12); so steht es neu auch in der Regel ([UEBERSETZEN.md](docs/UEBERSETZEN.md)).

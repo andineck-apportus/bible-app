@@ -486,6 +486,33 @@ def heutige(orte, karte):
     return {"l": L, "s": S, "g": [pfad(g["grenzen"]), pfad(g["umstritten"])]}
 
 
+def ohne_namen(P, lexikon, teile, vers):
+    """{Abschnitt: [Mensch, …]}: wer nach der Kernanalyse im Abschnitt handelt oder spricht, aber in keinem seiner Verse beim Namen
+    steht («er kam nach Jerusalem»). Nicht in Briefen (dort wären es bei jedem Abschnitt Absender und Empfänger); Gott und der
+    Heilige Geist nur, wo der Text sie nennt."""
+    kern = {}
+    for p in (ROOT / "data/core-analyses").glob("CORE-*.json"):
+        x = json.loads(p.read_text(encoding="utf-8"))
+        if x["level"] == "section" and x.get("mode") != "letter":
+            kern[x["reference"]] = x.get("persons") or []
+    pid = {}
+    for z in (ROOT / "app/lesefluss/welt/personen.txt").read_text(encoding="utf-8").splitlines():
+        if z and z[0] not in "#@" and (fig := z.split("|")[8]):
+            pid.setdefault(fig, z.split("|")[0])
+    for k, f in lexikon.items():
+        if (w := (f.get("world") or {}).get("person")) in P:
+            pid.setdefault(k, w)
+    zahl = lambda r: tuple(map(int, r.split(".")[1:]))
+    aus = {}
+    for s, t in teile.items():
+        a, z = (t["range"].split("-") * 2)[:2]
+        da = {i for r, ids in vers[a[:3]].items() if zahl(a) <= zahl(r) <= zahl(z) for i in ids}
+        L = [pid[k] for q in kern.get(t["range"], []) if (k := q[4:]) in pid and k not in ("GOTT", "HEILIGER-GEIST") and pid[k] not in da]
+        if L:
+            aus[s] = list(dict.fromkeys(L))
+    return aus
+
+
 def baue(d):
     lex, figorte = {}, []
     for p in sorted((ROOT / "data/figures").glob("FIG-*.json")):
@@ -517,6 +544,7 @@ def baue(d):
                     k[1].append(ref)
     # Hintergrund aus der Parallelstelle: steht dort mehr als hier, zeigt ihn der Kontext mit Herkunft
     teile = {p["id"]: p for u in d["sections"] for p in (u["parts"] or [u])}
+    still = ohne_namen(P, lex, teile, vers)
     nach = collections.defaultdict(set)
     ids = {}
     for u in d["sections"]:
@@ -554,7 +582,7 @@ def baue(d):
                 fremd[s] = q[:8]
         nt = next(g["testament"] for g in d["nav"]["groups"] if b in g["books"])
         zg = zeugen(b)
-        groesse[b] = schreib(b, {"p": vers[b], "q": zg, "e": {r: t for r, t in zusatz.items() if r[:3] == b}, "x": fremd, "b": [kurz(x) for x in ueber if x.get("book") == b or x["scope"] == "testament" and x["testament"] == nt]})
+        groesse[b] = schreib(b, {"p": vers[b], "pa": {s: L for s, L in still.items() if teile[s]["range"][:3] == b}, "q": zg, "e": {r: t for r, t in zusatz.items() if r[:3] == b}, "x": fremd, "b": [kurz(x) for x in ueber if x.get("book") == b or x["scope"] == "testament" and x["testament"] == nt]})
     hg = {x["topic"]: kurz(x) for b in buecher for x in pak[b]["bg"]} | {x["topic"]: kurz(x) for x in ueber}
     ot, oh, ohne, schau = ortstexte(O, hg, figorte)
     karte, R, G = grundkarte(O), reisen(O, P, {e["id"] for e in zeit}), gebiete(O, {e["id"] for e in zeit}, P)

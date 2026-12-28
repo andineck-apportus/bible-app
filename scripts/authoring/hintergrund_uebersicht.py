@@ -108,7 +108,7 @@ NOTES = [
   [T("grc", "εὐαγγέλιον", "gute Nachricht")],
   "Zerscht Brief, dänn Evangelie",
   "Di ältischte Schrifte vom Nöie Teschtamänt sind Brief vom Paulus us de Jahr um 50 bis 60 n. Chr., als erschte wahrschiinli de 1. Thessalonicherbrief. D Evangelie sind nach verbreiteter Aasicht zwüsche öppe 65 und 100 n. Chr. gschribe worde, s Markusevangelium meischtens als s ältischt. Vorher hät me vo Jesus mündlich verzellt; de Paulus git sonigi Überliferig sälber wiiter ([[1CO.15.3-1CO.15.8]]). S Wort Evangelium heisst «gueti Nachricht».",
-  "D Datierige sind umstritte: Es paar setzed d Evangelie früener aa (vor 70 n. Chr.), anderi einzelni Brief tüütli spöter. Bi mehreri Brief isch umstritte, wär si gschribe hät.",
+  "D Datierige sind umstritte: Es paar setzed d Evangelie früener aa (vor 70 n. Chr.), anderi einzelni Brief düütli spöter. Bi mehreri Brief isch umstritte, wär si gschribe hät.",
   ["gueti Nachricht"]),
  ("BG-GROUP-01-0001", "book_group", "GROUP-01", "CTX-HIST-ISRAEL-IRON-PERSIAN", "possible",
   "Tora: Weisung für ein Volk",

@@ -232,6 +232,7 @@ steht, nicht wie oft. Aus den Texten wird nichts übernommen. Muttersprachlich g
 | legen | `legge`, `er leit`, `gleit` | einheitlich in den Vergleichstexten (`ablegge`, `feschtlegge` ebenso); `belege`, `pflege` bleiben |
 | dreissig | `driissg` | langes i, wie `drii` |
 | nicht mehr | `nüme` | häufiger als `nümme` |
+| denken, deuten, deutlich | `dänke`, `düüte`, `düütlich` | mit d, so schon neun von zehn Stellen im Bestand |
 
 **Vokal e oder ä** (aus der Mehrheit im Bestand und den Vergleichstexten): ä in `bräche`, `tränne`, `känne`, `rächne`, `sträng`, `eländ`, `volländet`, `befläckt`, `Schwärt`, `Talänt`;
 e in `werfe`, `Schmerz`, `schnell`, `Quelle`, `Felse`, `sterbe`, `Befehl`, `Fundament`.

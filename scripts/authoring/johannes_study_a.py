@@ -454,7 +454,7 @@ BACKGROUND = [
   ["JHN.1.28", "JHN.10.40", "JHN.11.1", "JHN.11.18"], ["Origenes, Kommentar zum Johannesevangelium 6,40", "Mosaikkarte von Madaba"],
   [("grc", "πέραν τοῦ Ἰορδάνου", "jenseits des Jordan")],
   "Betanie ännet em Jordan",
-  "De Ort, wo de Johannes tauft, isch nöd s Betanie bi Jerusalem, wo de Lazarus wohnt ([[JHN.11.1]]; [[JHN.11.18]]), sondern es Betanie «ännet em Jordan», also östlich vom Fluss ([[JHN.1.28]]); Jesus chunnt spöter dethi zrugg ([[JHN.10.40]]). De Origenes hät im 3. Jahrhundert gschribe, er heb deet kei Betanie gfunde, aber en Ort Betabara, wo me als Toufstell zeigi; eso läsed au es paar Handschrifte, nach de CNTR-Transkription öppe 029 (βηθαβαρα). D Mosaikcharte vo Madaba (6. Jahrhundert) zeigt Betabara als Toufort vom Johannes. Hüt wird d Stell im Wadi al-Charrar uf de jordanische Siite zeigt.",
+  "De Ort, wo de Johannes tauft, isch nöd s Betanie bi Jerusalem, wo de Lazarus wohnt ([[JHN.11.1]]; [[JHN.11.18]]), sondern es Betanie «ännet em Jordan», also östlich vom Fluss ([[JHN.1.28]]); Jesus chunnt spöter deethii zrugg ([[JHN.10.40]]). De Origenes hät im 3. Jahrhundert gschribe, er heb deet kei Betanie gfunde, aber en Ort Betabara, wo me als Toufstell zeigi; eso läsed au es paar Handschrifte, nach de CNTR-Transkription öppe 029 (βηθαβαρα). D Mosaikcharte vo Madaba (6. Jahrhundert) zeigt Betabara als Toufort vom Johannes. Hüt wird d Stell im Wadi al-Charrar uf de jordanische Siite zeigt.",
   "Wo s gläge isch, isch nöd gsicheret. Mängi dänked nöd a en Ort am undere Jordan, sondern a d Landschaft Batanäa (Baschan) im Nordoschte; dänn wär «Betanie» e Gäged, nöd es Dorf.",
   ["ännet em Jordan"]),
  ("BG-JHN-1002", U(1, 35, 42), "JHN.1.39", CTX_JESUS, "probable", "Die Stunden des Tages",

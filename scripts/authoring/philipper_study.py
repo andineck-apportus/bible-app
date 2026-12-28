@@ -291,7 +291,7 @@ QUESTIONS = [
   "Was meint Paulus mit «ob ich irgendwie zur Auferstehung aus den Toten gelange» ([[PHP.3.11]])? Ist er seiner eigenen Auferstehung nicht gewiss?",
   "Die vorsichtige Formulierung wird als Demut gelesen, als Unsicherheit über den Weg dorthin (Hinrichtung oder Weiterleben) oder als Abgrenzung von Leuten, die sich schon am Ziel glaubten ([[PHP.3.12]]).",
   "Was meint de Paulus mit «öb i irgendwie zur Uferstehig us de Tote chume» ([[PHP.3.11]])? Isch er sich sinere eigete Uferstehig nöd sicher?",
-  "Di vorsichtig Formulierig wird als Demuet gläse, als Unsicherheit über de Wäg dethi (Hiirichtig oder Wiiterläbe) oder als Abgränzig vo Lüüt, wo glaubt händ, si seged scho am Ziil ([[PHP.3.12]])."),
+  "Di vorsichtig Formulierig wird als Demuet gläse, als Unsicherheit über de Wäg deethii (Hiirichtig oder Wiiterläbe) oder als Abgränzig vo Lüüt, wo glaubt händ, si seged scho am Ziil ([[PHP.3.12]])."),
  ("QUESTION-PHP-0004", U(1, 12, 18),
   "Wer sind die Leute, die «aus Neid und Streit» Christus verkündigen ([[PHP.1.15-PHP.1.17]]), und warum kann Paulus sich trotzdem freuen?",
   "Es sind wohl Verkündiger am Ort der Haft. Anders als in Kapitel 3 kritisiert Paulus ihre Beweggründe, nicht ihre Botschaft. Wer sie genau waren, ist unbekannt.",
