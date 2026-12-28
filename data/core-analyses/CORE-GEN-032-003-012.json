@@ -52,13 +52,13 @@
      "speakers": [
       {
        "who": "FIG-JAKOB",
-       "to": "Boten",
+       "to": "FIG-KNECHTE-JAKOBS",
        "refs": [
         "GEN.32.4-GEN.32.5"
        ]
       },
       {
-       "who": "Boten",
+       "who": "FIG-KNECHTE-JAKOBS",
        "to": "FIG-JAKOB",
        "refs": [
         "GEN.32.6"
@@ -237,7 +237,8 @@
   "FIG-ESAU",
   "FIG-LABAN",
   "FIG-ABRAHAM",
-  "FIG-ISAAK"
+  "FIG-ISAAK",
+  "FIG-KNECHTE-JAKOBS"
  ],
  "places": [
   "FIG-ORT-MAHANAIM",
@@ -269,6 +270,194 @@
    "date": "2026-12-28",
    "change_de": "Überarbeitet",
    "previous": {
+    "persons": [
+     "FIG-JAKOB",
+     "FIG-GOTT"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Botschaft – Antwort – Furcht – Gebet",
+       "range": "GEN.32.3-GEN.32.12",
+       "elements": [
+        {
+         "label": "Jakob schickt Boten vor sich her zu Esau ins Land Seir",
+         "ref": "GEN.32.3",
+         "role": "Boten"
+        },
+        {
+         "label": "Sie sollen zu Esau sagen: Sein Knecht Jakob hat bis jetzt bei Laban gelebt, hat Vieh, Knechte und Mägde und will Gunst in seinen Augen finden",
+         "ref": "GEN.32.4-GEN.32.5",
+         "role": "Botschaft"
+        },
+        {
+         "label": "Die Boten kommen zurück: Esau kommt ihm entgegen und vierhundert Mann mit ihm",
+         "ref": "GEN.32.6",
+         "role": "Antwort"
+        },
+        {
+         "label": "Jakob fürchtet sich sehr und teilt Leute und Tiere in zwei Lager auf, damit eines entkommt, wenn Esau das andere schlägt",
+         "ref": "GEN.32.7-GEN.32.8",
+         "role": "Furcht und Plan"
+        },
+        {
+         "label": "Jakob betet zu JHWH",
+         "ref": "GEN.32.9-GEN.32.12",
+         "role": "Gebet",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-JAKOB",
+          "to": "Boten",
+          "refs": [
+           "GEN.32.4-GEN.32.5"
+          ]
+         },
+         {
+          "who": "Boten",
+          "to": "FIG-JAKOB",
+          "refs": [
+           "GEN.32.6"
+          ]
+         },
+         {
+          "who": "FIG-JAKOB",
+          "refs": [
+           "GEN.32.8"
+          ],
+          "note": "Gedanke"
+         },
+         {
+          "who": "FIG-JAKOB",
+          "to": "FIG-GOTT",
+          "refs": [
+           "GEN.32.9-GEN.32.12"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Lager",
+          "refs": [
+           "GEN.32.2",
+           "GEN.32.7",
+           "GEN.32.8",
+           "GEN.32.10",
+           "GEN.32.21",
+           "GEN.33.8"
+          ],
+          "role": "siebenmal, zweimal davon in 32,8: Gottes Lager, Jakobs zwei Lager, sein Nachtlager und das Lager, dem Esau begegnet; das Wort steckt auch im Namen Mahanaim"
+         },
+         {
+          "word": "Herr, Knecht",
+          "refs": [
+           "GEN.32.4",
+           "GEN.32.5",
+           "GEN.32.18",
+           "GEN.32.20",
+           "GEN.33.5",
+           "GEN.33.8",
+           "GEN.33.13",
+           "GEN.33.14",
+           "GEN.33.15"
+          ],
+          "role": "Jakob nennt Esau «mein Herr» und sich selbst «dein Knecht»; Esau nennt ihn in 33,9 «mein Bruder»"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.27.41-GEN.27.45"
+          ],
+          "note": "Esau wollte Jakob töten; deshalb floh Jakob zu Laban."
+         },
+         {
+          "refs": [
+           "GEN.27.29"
+          ],
+          "note": "Im Segen Isaaks heisst es, Jakob solle Herr über seine Brüder sein; hier nennt er Esau seinen Herrn."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "GEN.32.6",
+          "note": "Warum Esau mit vierhundert Mann kommt, sagen die Boten nicht."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "frame",
+       "subtype": "Gebet zwischen zwei Zusagen",
+       "range": "GEN.32.9-GEN.32.12",
+       "elements": [
+        {
+         "label": "JHWH hat gesagt: «Kehr zurück in dein Land und zu deiner Verwandtschaft, und ich will dir Gutes tun!»",
+         "ref": "GEN.32.9",
+         "role": "Zusage"
+        },
+        {
+         "label": "Jakob ist zu gering für all die Treue: mit dem Stab über den Jordan, jetzt zwei Lager",
+         "ref": "GEN.32.10",
+         "role": "Rückblick"
+        },
+        {
+         "label": "«Rette mich doch aus der Hand meines Bruders»; Jakob hat Angst um sich, die Mutter und die Kinder",
+         "ref": "GEN.32.11",
+         "role": "Bitte (Mitte)"
+        },
+        {
+         "label": "JHWH hat gesagt: «Ganz gewiss will ich dir Gutes tun», und die Nachkommen macht er wie den Sand am Meer",
+         "ref": "GEN.32.12",
+         "role": "Zusage"
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "kind": "Zusage",
+          "ref": "GEN.32.9",
+          "note": "Jakob gibt wieder, was JHWH ihm gesagt hat."
+         },
+         {
+          "kind": "Bitte",
+          "ref": "GEN.32.11"
+         },
+         {
+          "kind": "Zusage",
+          "ref": "GEN.32.12"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.31.3"
+          ],
+          "note": "Dort sagt JHWH zu Jakob: «ich werde mit dir sein»; hier gibt Jakob es mit «ich will dir Gutes tun» wieder."
+         },
+         {
+          "refs": [
+           "GEN.22.17",
+           "GEN.28.14"
+          ],
+          "note": "«Wie der Sand» steht in der Zusage an Abraham; Jakob selbst wurde in Beth-El «wie der Staub der Erde» zugesagt."
+         }
+        ]
+       },
+       "visual": "rings",
+       "basis": "text"
+      }
+     ]
+    },
     "moments": [
      {
       "reference": "GEN.32.3-GEN.32.6",
@@ -299,10 +488,6 @@
       ],
       "mode": "prayer"
      }
-    ],
-    "persons": [
-     "FIG-JAKOB",
-     "FIG-GOTT"
     ],
     "places": []
    }
