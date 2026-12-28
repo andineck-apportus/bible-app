@@ -102,6 +102,9 @@ Maa`), nach unbestimmtem stark (`en guete Maa`, `e gueti Frau`, `es chliises Chi
 - Fragend: `wär`, `wäm`, `was`, `wele`, `weli`, `weles`.
 - **Bezugswort immer `wo`:** `de Maa, wo chunnt`; `d Frau, wo mer gseh händ`; mit Fall: `de Maa, won em s Huus
   ghört` bzw. `de Maa, wo s Huus vo ihm isch`. Nie «der», «die», «welcher» als Relativpronomen.
+- **Bezugssatz nur, wenn klar ist, wer handelt** (2026-12-28, aus 2. Thessalonicher): `wo` zeigt keinen Fall an. Kann der Satz
+  auf zwei Arten verstanden werden («de Gsetzlos, wo de Herr Jesus töte wird»: Wer tötet wen?), steht ein Hauptsatz:
+  `de Herr Jesus wird en töte`.
 - Unbestimmt: `öpper` (jemand), `öppis` (etwas), `niemer` (niemand), `nüüt` (nichts), `mänge`, `jede`, `alli`,
   `es paar`, `me` (man), `kei`, `keini` (kein).
 
