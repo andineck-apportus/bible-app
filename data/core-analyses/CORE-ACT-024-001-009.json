@@ -12,8 +12,8 @@
  "gist_de": "Tertullus klagt Paulus vor Felix an: Er stifte Aufruhr, führe die Partei der Nazoräer an und habe versucht, den Tempel zu entweihen.",
  "mode": "speech",
  "voice": {
-  "speaker": "Tertullus",
-  "addressee": "Felix"
+  "speaker": "FIG-TERTULLUS",
+  "addressee": "FIG-FELIX"
  },
  "structure": {
   "root": "s1",
@@ -167,9 +167,13 @@
  ],
  "persons": [
   "FIG-PAULUS",
-  "FIG-ROLLE-HOHEPRIESTER"
+  "FIG-HANANIAS-HOHERPRIESTER",
+  "FIG-TERTULLUS",
+  "FIG-FELIX"
  ],
- "places": [],
+ "places": [
+  "FIG-ORT-CAESAREA"
+ ],
  "basis": [
   {
    "field": "text_de",
@@ -177,9 +181,10 @@
    "fingerprint": "8d9bf6a4acb80391"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Menschen, Gruppen und Orte mit den neuen Einträgen in data/figures verknüpft; Platzhalter durch die im Text bestimmte Person oder den Ort ersetzt.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
  "review": {
@@ -190,5 +195,22 @@
    "Weggelassenes: Die Bitte um kurzes Gehör steht in der Zusammenfassung; Begründung berichtigt.",
    "Zusammenfassung (beide Sprachen): «und da hätten sie ihn ergriffen» → «und sie hätten ihn ergriffen», ohne zusätzliche zeitliche Verbindung."
   ]
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Menschen, Gruppen und Orte mit den neuen Einträgen in data/figures verknüpft; Platzhalter durch die im Text bestimmte Person oder den Ort ersetzt",
+   "previous": {
+    "persons": [
+     "FIG-PAULUS",
+     "FIG-ROLLE-HOHEPRIESTER"
+    ],
+    "places": [],
+    "voice": {
+     "speaker": "Tertullus",
+     "addressee": "Felix"
+    }
+   }
+  }
+ ]
 }

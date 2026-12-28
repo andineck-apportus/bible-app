@@ -12,7 +12,7 @@
  "gist_de": "Gott erscheint Abraham in Mesopotamien, gibt ihm im Land kein Erbe, verspricht es aber ihm und seinen Nachkommen.",
  "mode": "speech",
  "voice": {
-  "speaker": "Stephanus",
+  "speaker": "FIG-STEPHANUS",
   "addressee": "FIG-GRUPPE-HOHER-RAT"
  },
  "structure": {
@@ -248,9 +248,12 @@
   "FIG-GOTT",
   "FIG-ABRAHAM",
   "FIG-ISAAK",
-  "FIG-JAKOB"
+  "FIG-JAKOB",
+  "FIG-STEPHANUS"
  ],
- "places": [],
+ "places": [
+  "FIG-ORT-HARAN"
+ ],
  "basis": [
   {
    "field": "text_de",
@@ -258,9 +261,10 @@
    "fingerprint": "5e1b99af7f547e75"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Menschen, Gruppen und Orte mit den neuen Einträgen in data/figures verknüpft; Platzhalter durch die im Text bestimmte Person oder den Ort ersetzt.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
  "review": {
@@ -271,5 +275,25 @@
    "Struktur: Sprecher ergänzt (die Frage des Hohepriesters, Gottes Ankündigung über die Nachkommen).",
    "Zusammenfassung (beide Sprachen): Abraham ist wieder der Handelnde bei der Beschneidung Isaaks, nach [[ACT.7.8]]; vorher stand sie ohne Handelnden im Einschub."
   ]
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Menschen, Gruppen und Orte mit den neuen Einträgen in data/figures verknüpft; Platzhalter durch die im Text bestimmte Person oder den Ort ersetzt",
+   "previous": {
+    "persons": [
+     "FIG-GRUPPE-HOHER-RAT",
+     "FIG-GOTT",
+     "FIG-ABRAHAM",
+     "FIG-ISAAK",
+     "FIG-JAKOB"
+    ],
+    "places": [],
+    "voice": {
+     "speaker": "Stephanus",
+     "addressee": "FIG-GRUPPE-HOHER-RAT"
+    }
+   }
+  }
+ ]
 }
