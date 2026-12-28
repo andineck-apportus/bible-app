@@ -15,7 +15,7 @@ Sagt Andi «weiter übersetzen», macht die angesprochene Sitzung Folgendes, ohn
 
 **Folgearbeiten laufen bei der leitenden Sitzung zusammen** (Regel vom 2026-12-28, nach einer Rückfrage von Andi): Andi muss nicht in den einzelnen Sitzungen nachsehen, was noch zu tun ist. Eine Übersetzungssitzung schlägt keine eigenen Folgeaufgaben als Karte vor, sondern hält sie in `docs/STATUS-UND-ROADMAP.md` fest und nennt sie im Schlussbericht. Die leitende Sitzung liest jeden Bericht, sammelt die Punkte über alle Bücher, erledigt, was zu ihrem Auftrag gehört, und legt Andi den Rest gebündelt vor, jede Sache nur einmal.
 
-Varianten: Andi kann mehr Sitzungen verlangen («starte weitere»): `naechste --at 3 --nt 3 --reservieren`, zusammen höchstens acht. Der zweite Teil eines geteilten Buchs folgt erst, wenn der erste auf `main` ist; das Werkzeug lässt ihn so lange aus. Ferner «weiter übersetzen mit Römer» (`start ROM.1-ROM.16`, vorher den Zweig reservieren).
+Varianten: Andi kann mehr Sitzungen verlangen («starte weitere»): `naechste --at 3 --nt 3 --reservieren`, zusammen höchstens acht. Der zweite Teil eines geteilten Buchs folgt erst, wenn der erste auf `main` ist; das Werkzeug lässt ihn so lange aus. Ebenso warten Bücher, die über weite Strecken den Wortlaut eines anderen Buchs haben (1. Chronik auf 1. und 2. Samuel, 2. Chronik auf 1. und 2. Könige), damit Gleiches gleich übersetzt wird. Ferner «weiter übersetzen mit Römer» (`start ROM.1-ROM.16`, vorher den Zweig reservieren).
 
 ## Grenzen
 

@@ -163,6 +163,16 @@ def zweige():
     return out
 
 
+# Bücher, die über weite Strecken den Wortlaut eines anderen Buchs haben: erst, wenn dieses auf main ist, damit Gleiches gleich übersetzt wird.
+NACH = {"1CH": ("1SA", "2SA"), "2CH": ("1KI", "2KI")}
+
+
+def wartet(kapitel):
+    """Bücher, auf die ein Auftrag noch wartet (NACH)."""
+    da = uebersetzt()
+    return [v for b in dict.fromkeys(b for b, _ in kapitel) for v in NACH.get(b, ()) if any((v, c) not in da for c in range(1, KAPITEL[v] + 1))]
+
+
 def auftraege(testament, belegt):
     """Offene Kapitel in Bibelreihenfolge zu Aufträgen bis SITZUNG Wörter: grosse Bücher teilen, kleine bündeln."""
     out, sammel, summe = [], [], 0
@@ -556,12 +566,12 @@ def main():
             print(f"Reserviert: {k} – {len(fertige)} von {len(bereich(k))} Kapiteln auf dem Zweig {ZWEIG}{k}, letzter Stand {wann}")
         for t in ("at", "nt"):
             L = auftraege(t, belegt)
-            print(f"Offen {t.upper()}: {len(L)} Aufträge, {zahl(sum(woerter(x) for x in L))} Wörter: " + ", ".join(name(x) for x in L))
+            print(f"Offen {t.upper()}: {len(L)} Aufträge, {zahl(sum(woerter(x) for x in L))} Wörter: " + ", ".join(name(x) + (f" (wartet auf {', '.join(wartet(x))})" if wartet(x) else "") for x in L))
         return
     for t, n in (("at", a.at), ("nt", a.nt)):
         wahl, buecher = [], set()
         for kap in auftraege(t, belegt):   # von einem geteilten Buch nur den ersten Teil
-            if len(wahl) < n and not buecher & set(je_buch(kap)):
+            if len(wahl) < n and not buecher & set(je_buch(kap)) and not wartet(kap):
                 wahl.append(kap)
             buecher |= set(je_buch(kap))
         for kap in wahl:
