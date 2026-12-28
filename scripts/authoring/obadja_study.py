@@ -26,7 +26,7 @@ FINDINGS = [
   "Die Verse 1–5 stimmen teilweise wörtlich mit [[JER.49.14-JER.49.16]] und [[JER.49.9]] überein, dort ebenfalls in einem Wort gegen Edom.",
   ["OBA.1.1-OBA.1.5", "JER.49.9", "JER.49.14-JER.49.16"], "high", "Vergleich der hebräischen Texte; Reihenfolge und Einzelheiten weichen ab.",
   "D Värs 1–5 stimmed teilwiis wörtlich mit [[JER.49.14-JER.49.16]] und [[JER.49.9]] überii, dört au i me Wort gäge Edom.",
-  "Vergliich vo de hebräische Text; Reiefolg und Einzelheite wiiched ab."),
+  "Vergliich vo de hebräische Text; Reihefolg und Einzelheite wiiched ab."),
  ("FIND-OBA-0003", "TU-OBA-001-010-014", "repetition",
   "In den Versen 11–14 steht «Tag» zehnmal, meist als «am Tag …» mit einem Wort für Unheil (Unglück, Untergang, Not, Verderben). Dazwischen stehen acht Verbote «nicht …»: nicht zuschauen (zweimal), sich nicht freuen, nicht prahlen, nicht eindringen, nicht plündern, nicht auflauern, nicht ausliefern.",
   ["OBA.1.11-OBA.1.14"], "high", "Zählung nach den MACULA-Lemmata (Lemma «Tag» 10-mal in V. 11–14).",
@@ -40,7 +40,7 @@ FINDINGS = [
  ("FIND-OBA-0005", "TU-OBA-001-001-021", "names",
   "Edom heisst auch «Esau» (siebenmal) und wird «dein Bruder Jakob» gegenübergestellt ([[OBA.1.10]]; vgl. «dein Bruder» in [[OBA.1.12]]). Das erinnert an die Zwillingsbrüder Jakob und Esau ([[GEN.25.23-GEN.25.26]]); Esau gilt als Stammvater Edoms ([[GEN.36.1]]).",
   ["OBA.1.10", "OBA.1.12", "GEN.25.23-GEN.25.26", "GEN.36.1"], "high", "Beobachtung am Wortlaut.",
-  "Edom heisst au «Esau» (sibe Mal) und wird «dim Brueder Jakob» gägenüberstellt ([[OBA.1.10]]; vgl. «din Brueder» i [[OBA.1.12]]). Das erinneret a d Zwillingsbrüeder Jakob und Esau ([[GEN.25.23-GEN.25.26]]); de Esau gilt als Stammvatter vo Edom ([[GEN.36.1]]).",
+  "Edom heisst au «Esau» (sibe Mal) und wird «dim Brüeder Jakob» gägenüberstellt ([[OBA.1.10]]; vgl. «din Brüeder» i [[OBA.1.12]]). Das erinneret a d Zwillingsbrüeder Jakob und Esau ([[GEN.25.23-GEN.25.26]]); de Esau gilt als Stammvatter vo Edom ([[GEN.36.1]]).",
   "Beobachtig am Wortluut."),
  ("FIND-OBA-0006", "TU-OBA-001-001-004", "argument_structure",
   "Edoms Selbstgespräch «Wer stürzt mich zu Boden?» ([[OBA.1.3]]) beantwortet Gott im nächsten Vers: «von dort stürze ich dich hinab» ([[OBA.1.4]]). Beide Male steht dasselbe hebräische Verb «hinabbringen».",
@@ -169,7 +169,7 @@ BACKGROUND = [
   "Die Datierung ist umstritten (siehe die offene Frage zum Buch).",
   ["AMO.9.12"], [], [("heb", "עֹבַדְיָה", "Obadja: «Diener JHWHs»", "owadja")],
   "Obadja: Name, Ziit und Platz im Buech vo de Zwölf",
-  "De Name Obadja heisst «Diener vo JHWH»; über de Prophet sälber weiss me nüüt. Meischtens wird s Buech bald nach de Zerstörig vo Jerusalem 587/586 v. Chr. aagsetzt. Im hebräische Buech vo de Zwölf staat s nach em Amos, wo am Schluss Edom nännt ([[AMO.9.12]]); i de griechische Bible isch d Reiefolg vo de erschte sächs Büecher anders.",
+  "De Name Obadja heisst «Diener vo JHWH»; über de Prophet sälber weiss me nüüt. Meischtens wird s Buech bald nach de Zerstörig vo Jerusalem 587/586 v. Chr. aagsetzt. Im hebräische Buech vo de Zwölf staat s nach em Amos, wo am Schluss Edom nännt ([[AMO.9.12]]); i de griechische Bible isch d Reihefolg vo de erschte sächs Büecher anders.",
   "D Datierig isch umstritte (lueg di offe Frag zum Buech).", ["Obadja: «Diener vo JHWH»"]),
  ("BG-OBA-BOOK-0002", None, "OBA", "CTX-OBA-AFTER-587", "probable", "Was aus Edom wurde",
   "Im 4. Jahrhundert v. Chr. übernahmen die Nabatäer das alte Kerngebiet Edoms. Die Edomiter im Süden Judas, nun Idumäer genannt, wurden zwischen etwa 128 und 111 v. Chr. (die Datierung ist umstritten) vom hasmonäischen Herrscher Johannes Hyrkan unterworfen und zur Beschneidung gezwungen. Herodes der Grosse stammte aus einer idumäischen Familie. In der rabbinischen Literatur steht «Edom» später für Rom.",
@@ -181,7 +181,7 @@ BACKGROUND = [
 
 SUMMARIES = [
  ("SUM-CH-OBA-001", "Ein Wort gegen Edom: Das Volk, das sich in seinen Felsen sicher fühlte und am Tag des Untergangs Jerusalems gegen seinen Bruder Jakob stand, wird selbst gerichtet. Am Ende steht die Hoffnung auf Heimkehr und darauf, dass die Königsherrschaft JHWH gehört.",
-  "Es Wort gäge Edom: S Volk, wo sich i sine Felse sicher gfüült hät und am Tag vom Undergang vo Jerusalem gäge sin Brueder Jakob gstande isch, wird sälber grichtet. Am Änd staat d Hoffnig uf d Heimkehr und druf, dass d Chönigsherrschaft em JHWH ghört."),
+  "Es Wort gäge Edom: S Volk, wo sich i sine Felse sicher gfüült hät und am Tag vom Undergang vo Jerusalem gäge sin Brüeder Jakob gstande isch, wird sälber grichtet. Am Änd staat d Hoffnig uf d Heimkehr und druf, dass d Chönigsherrschaft em JHWH ghört."),
 ]
 
 

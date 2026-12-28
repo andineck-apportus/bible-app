@@ -253,6 +253,9 @@ def main():
             # Strittige Stellen des AT (docs/PROZESSE.md, PROC-UEBERSETZUNG ab 1.4): jeder Eintrag des UBS-Berichts ist beurteilt,
             # als Entscheid beim Vers (decisions[].disputed) oder ohne Wirkung im Text (disputed_unchanged)
             verse_ = r.get("text_by_reference") or {}
+            for ref_, t_ in verse_.items() if r["id"].endswith("-WORKING") else ():   # eigene Übersetzungen: zusammengeklebte Wörter («Undwenn» meldet der Vergleich mit der Quelle, scripts/test_auftrag.py)
+                if m_ := re.search(r"[\wäöüÄÖÜ»›“][,;:!?.](?=[A-Za-zÄÖÜäöü«‹„])|\s{2}|\s[,;.!?](?!\.)|[«‹„]\s", t_):
+                    errors.append(f"{rel}: {ref_} Leerzeichen fehlt oder ist zu viel bei «{t_[max(0, m_.start() - 10):m_.end() + 10]}»")
             bericht_ = {}
             if r.get("based_on_edition") == "ED-WLC" and verse_:
                 hid_ = "HOTTP-" + next(iter(verse_)).split(".")[0]

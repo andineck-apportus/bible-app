@@ -48,7 +48,9 @@ def parse(markup):
     body = markup
     for m in list(SKIP.finditer(markup)):
         skips[int(m.group(1))] = m.group(2) or None
-    body = SKIP.sub("", markup).strip()
+    # Steht nach der Anmerkung direkt ein Wort, fehlt in der Quelle der Abstand: ergänzen, sonst kleben zwei Wörter zusammen
+    body = SKIP.sub(lambda m: "" if re.match(r"[\s,.;:!?»›“”)]|$", markup[m.end():]) or re.search(r"(?:^|[«‹„(])$", markup[:m.start()]) else " ", markup).strip()
+    body = re.sub(r"([«‹„(])\s+", r"\1", body)
     links, order = {}, []
 
     def repl(m):

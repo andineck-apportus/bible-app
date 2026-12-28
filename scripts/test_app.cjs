@@ -4,7 +4,7 @@
 // Grenzen: Chromium; echte Geräte, Bildschirmleser und der Klang des Vorlesens sind damit nicht geprüft.
 // Voraussetzung: python3 scripts/build_app.py; Playwright (PLAYWRIGHT_MODULE, PLAYWRIGHT_EXE optional). LESEN_ROOT: anderer Ordner. LESEN_WARTE: Millisekunden je Datei (langsames Netz).
 const http = require('http'), fs = require('fs'), path = require('path');
-let chromium; try { ({chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright')); } catch { console.log('SKIP: Playwright nicht verfügbar'); process.exit(0); }
+let chromium; try { ({chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright')); } catch { console.error('FEHLER: Playwright nicht gefunden, nichts geprüft. PLAYWRIGHT_MODULE setzen (scripts/auftrag.py pruefungen sucht es selbst).'); process.exit(1); }
 const ROOT = process.env.LESEN_ROOT || path.join(__dirname, '..', 'build', 'bible');
 // L: aus = Verbindung bricht ab (kein Netz), warte = Millisekunden je Datei, neu = {Datei: Inhalt → Inhalt} (eine neue Fassung liegt bereit), log = geholte Dateien
 const ART = {html: 'text/html; charset=utf-8', js: 'text/javascript', webmanifest: 'application/manifest+json', svg: 'image/svg+xml'};

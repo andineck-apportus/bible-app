@@ -193,11 +193,22 @@ Eigenname ist (z. B. Buchtitel); im Bibeltext nicht.
 **Festlegungen aus 2. Mose (2026-12-28, nach dem überwiegenden Gebrauch im Bestand; muttersprachlich nicht geprüft):**
 - **Richtungswörter vor dem Verb:** `ine` (hinein) getrennt (`ine gaa`, `ine stelle`, `ine schütte`); `use-`, `ufe-`, `abe-`, `häre-`,
   `zrugg-` zusammen (`usegaa`, `ufestiige`, `häretrete`, `zruggchoo`).
+  Gilt für jedes Verb (`ine choo`, `ine gange`, `ine z gaa`), nicht für `inenand` (Abgleich 2026-12-28).
 - **Sächliches Adjektiv nach `s` ohne -e:** `s heilig Salböl`, `s bitter Wasser`, `s ganz Volk`, `s gosse Chalb` (nicht «s heilige
   Salböl»).
 - **`wo s` und `won es`:** `wo s` beim Fürwort (`wo s gseh hät`), `won es` nur vor dem unbestimmten Artikel (`won es Chind`).
 - Einheitlich: `schwär`, `stärcher`/`Sterchi`, `Fehler`, `Befehl`, `Biispil`, `Läsart`, `rächne`, `Wiirauch`, `Bärg`.
 - צִוָּה mit Infinitiv: `wo JHWH befohle hät z mache` (nicht «zum Mache befohle hät»).
+
+**Abgleich über alle Bücher (2026-12-28, aus den Regeln oben abgeleitet; muttersprachlich nicht geprüft):**
+- **`bliibe` und `blibe`:** Grundform mit langem i (`er wott bliibe`), Partizip mit kurzem (`er isch blibe`), wie `schriibe` und `gschribe`.
+- **Zusammengezogen auch** `as` (an das) und `is` (in das): `as Land`, `is Huus` (nicht «a s», «i s»).
+- **`will`** gibt es nicht: Verb `wott` (`er wott`), Bindewort `wil` (weil). **`bi`** immer ohne n (`bi ich`, `wär ich bi`).
+- **Mehrzahl mit ä wie im Hochdeutschen:** `Gäscht`, `Gräber`. `Brüeder` für Ein- und Mehrzahl.
+- Weitere Einzelformen: `Reihe`, `Reihefolg`, `Chönig`, `eher`, `Furcht`, `Makedonie`, `staa`.
+
+Diese Formen meldet und ersetzt `scripts/mundart.py`; `scripts/authoring/mundart_angleichen.py` wendet sie auf den ganzen Bestand samt
+Wortzuordnung und Quellen an.
 
 **Name (Andi, 2026-11-21):** `Züritüütsch`, `tüütsch`, `Hochtüütsch` mit t (Gallmann; so heissen auch die Zürcher
 Bibelausgaben von Weber und Boesch und Schobingers Grammatik). Fester Name, geht der Regel 1.9 vor.

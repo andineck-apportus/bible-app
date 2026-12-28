@@ -80,21 +80,21 @@ def alt(var, rid, ref, frm, to, effect, note):
 
 # ---------------------------------------------------------------- Matthäus 6,5–15
 MT = {
-    5: "Und wänn ir bätted, söled ir nöd sii wie d Hüüchler; die stönd nämli gärn i de Synagoge und a de Egge vo de breite Straasse zum bätte, dass d Lüüt si gseend. Amen, ich säg s eu: Si händ ire Loon scho übercho.",
+    5: "Und wänn ir bätted, söled ir nöd sii wie d Hüüchler; die stönd nämli gern i de Synagoge und a de Egge vo de breite Straasse zum bätte, dass d Lüüt si gseend. Amen, ich säg s öi: Si händ ire Lohn scho überchoo.",
     6: "Du aber, wänn du bätisch, gang i dini Chammer, mach d Tür zue und bätt zu diim Vatter, wo im Verborgne isch; und diin Vatter, wo is Verborgne gseet, wird s dir vergälte.",
     7: "Wänn ir bätted, söled ir nöd plappere wie d Heide; die meined nämli, si wärded erhört, wänn si vil Wort mached.",
-    8: "Mached s also nöd wie sii; eue Vatter weiss nämli, was ir bruuched, bevor ir en drum bitted.",
-    9: "Eso söled ir also bätte: Öise Vatter i de Himel, diin Name söll gheiliget wärde,",
-    10: "diis Riich söll choo, diin Wile söll gschee, wie im Himel, eso au uf de Ärde.",
+    8: "Mached s also nöd wie sii; öie Vatter weiss nämli, was ir bruuched, bevor ir en drum bitted.",
+    9: "Eso söled ir also bätte: Öise Vatter i de Himmel, diin Name söll gheiliget wärde,",
+    10: "diis Riich söll choo, diin Wile söll gscheh, wie im Himmel, eso au uf de Erde.",
     11: "Öises täglich Broot gib üs hüt.",
-    12: "Und vergib üs öisi Schulde, wie au mir öisne Schuldner vergää händ.",
-    13: "Und füer üs nöd i d Versuechig, sondern rett üs vor em Bööse.",
+    12: "Und vergib öis öisi Schulde, wie au mir öise Schuldner vergää händ.",
+    13: "Und füer öis nöd i d Versuechig, sondern rett öis vor em Bööse.",
     14: "Wänn ir nämli de Lüüt iri Fääler vergänd, wird eu eue himmlisch Vatter au vergää;",
-    15: "wänn ir aber de Lüüt nöd vergänd, wird au eue Vatter eui Fääler nöd vergää.",
+    15: "wänn ir aber de Lüüt nöd vergänd, wird au öie Vatter öii Fääler nöd vergää.",
 }
 MT_DEC = [
     dec("Mt 6,5", "Hüüchler", "literal", "ὑποκριταί", note="ὑποκριτής hiess ursprünglich «Schauspieler»."),
-    dec("Mt 6,5", "Si händ ire Loon scho übercho", "literal", "ἀπέχουσι τὸν μισθὸν αὐτῶν", note="ἀπέχω ist das Wort der Quittung: «vollständig erhalten haben»."),
+    dec("Mt 6,5", "Si händ ire Lohn scho überchoo", "literal", "ἀπέχουσι τὸν μισθὸν αὐτῶν", note="ἀπέχω ist das Wort der Quittung: «vollständig erhalten haben»."),
     dec("Mt 6,6", "Chammer", "literal", "ταμεῖόν", note="Vorrats- oder Innenraum; in Mundart ist «Chammer» das vertraute Wort."),
     dec("Mt 6,7", "plappere", "interpretive", "βατταλογήσητε", others=["schnädere", "vil läär Wort mache"], note="βατταλογέω ist sonst kaum belegt; «plappere» ist die übliche Deutung."),
     dec("Mt 6,8", "Mached s also nöd wie sii", "adapted", "μὴ οὖν ὁμοιωθῆτε αὐτοῖς", literal="Wärded ine also nöd gliich", note="«sich gleich machen» ist in Mundart unüblich; umschrieben."),
@@ -104,7 +104,7 @@ MT_DEC = [
     dec("Mt 6,11", "täglich", "traditional", "τὸν ἐπιούσιον", literal="für de nööchscht Taag", others=["für de nööchscht Taag", "wo mer zum Läbe bruuched"], note="Das Wort ist unsicher; «täglich» folgt der vertrauten Tradition. Siehe Deutungen bei der hochdeutschen Fassung."),
     dec("Mt 6,12", "Schulde", "literal", "τὰ ὀφειλήματα", note="Wörtlich Geldschulden; aramäisch zugleich Sünde."),
     dec("Mt 6,12", "vergää händ", "literal", "ἀφήκαμεν", note="Aorist; Mundart hat nur Perfekt."),
-    dec("Mt 6,13", "füer üs nöd i d Versuechig", "traditional", "μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν", literal="bring üs nöd ine i d Versuechig", others=["lass üs nöd i d Versuechig ine choo (Deutung nach aramäischem Hintergrund)"], note="Wörtlich nah und zugleich die vertraute Formel."),
+    dec("Mt 6,13", "füer öis nöd i d Versuechig", "traditional", "μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν", literal="bring öis nöd ine i d Versuechig", others=["lass öis nöd i d Versuechig ine choo (Deutung nach aramäischem Hintergrund)"], note="Wörtlich nah und zugleich die vertraute Formel."),
     dec("Mt 6,13", "Versuechig", "interpretive", "πειρασμόν", others=["Prüefig"], note="πειρασμός heisst «Versuchung» und «Prüfung»."),
     dec("Mt 6,13", "rett", "literal", "ῥῦσαι", others=["erlös", "bewaar"], note="ῥῦσαι «rette, entreisse»."),
     dec("Mt 6,13", "vor em Bööse", "interpretive", "ἀπὸ τοῦ πονηροῦ", others=["vor em Bööse (Person)", "vor em Übel"], note="Neutrum oder Maskulinum möglich."),
@@ -114,8 +114,8 @@ MT_ALTS = [
     alt("VAR-SBLGNTAPP-MAT-006-005-01", "R2", "Mt 6,5", "wänn ir bätted, söled ir nöd sii wie", "wänn du bätisch, sollsch du nöd sii wie", "gering", "Einzahl statt Mehrzahl, wie in 6,6."),
     alt("VAR-SBLGNTAPP-MAT-006-006-01", "R2", "Mt 6,6", "wird s dir vergälte", "wird s dir öffentlich vergälte", "bedeutsam", "Mit dem Zusatz steht dem verborgenen Beten ein öffentlicher Lohn gegenüber."),
     alt("VAR-SBLGNTAPP-MAT-006-008-01", "R2", "Mt 6,8", "eue Vatter weiss nämli", "Gott, eue Vatter, weiss nämli", "gering", "Westcott-Hort folgen einer Lesart mit «Gott»."),
-    alt("VAR-SBLGNTAPP-MAT-006-012-01", "R2", "Mt 6,12", "wie au mir öisne Schuldner vergää händ", "wie au mir öisne Schuldner vergänd", "bedeutsam", "Vergangenheit oder Gegenwart."),
-    alt("VAR-SBLGNTAPP-MAT-006-013-01", "R2", "Mt 6,13", "rett üs vor em Bööse", "rett üs vor em Bööse. Dänn diin isch s Riich und d Chraft und d Herrlichkeit i Ewigkeit. Amen", "bedeutsam", "Der vertraute Lobpreis fehlt in den ältesten Handschriften."),
+    alt("VAR-SBLGNTAPP-MAT-006-012-01", "R2", "Mt 6,12", "wie au mir öise Schuldner vergää händ", "wie au mir öisne Schuldner vergänd", "bedeutsam", "Vergangenheit oder Gegenwart."),
+    alt("VAR-SBLGNTAPP-MAT-006-013-01", "R2", "Mt 6,13", "rett üs vor em Bööse", "rett öis vor em Bööse. Dänn diin isch s Riich und d Chraft und d Herrlichkeit i Ewigkeit. Amen", "bedeutsam", "Der vertraute Lobpreis fehlt in den ältesten Handschriften."),
     alt("VAR-SBLGNTAPP-MAT-006-015-01", "R2", "Mt 6,15", "de Lüüt nöd vergänd", "de Lüüt iri Fääler nöd vergänd", "gering", "Der Zusatz wiederholt 6,14."),
 ]
 w("translations", {"id": "TRANS-MAT-006-005-015-GSW-ZH-WORKING", **COMMON, "tags": ["TAG-MATTHEW", "TAG-LORDS-PRAYER"],
@@ -125,30 +125,30 @@ w("translations", {"id": "TRANS-MAT-006-005-015-GSW-ZH-WORKING", **COMMON, "tags
                    "translation_notes": [
                        "6,5: «die stönd … gärn … zum bätte» für φιλοῦσιν … ἑστῶτες προσεύχεσθαι (sie lieben es, stehend zu beten).",
                        "6,5: «ich säg s eu» für ἀμὴν λέγω ὑμῖν; «Amen» bleibt stehen.",
-                       "6,9: Mundart kennt keinen Imperativ der 3. Person; darum «söll … wärde», «söll choo», «söll gschee».",
-                       "6,12: «vergää händ» gibt den Aorist wieder; Mundart hat kein Präteritum.",
+                       "6,9: Mundart kennt keinen Imperativ der 3. Person; darum «söll … wärde», «söll choo», «söll gscheh».",
+                       "6,12: «vergää händ» gibt den Aorist wider; Mundart hat kei Präteritum.",
                    ],
                    "decisions": MT_DEC, "decisions_note_de": DEC_NOTE, "alternatives": MT_ALTS, "alternatives_note_de": ALT_NOTE})
 
 # ---------------------------------------------------------------- Lukas 11,1–4
 LK = {
-    1: "Und es isch gsii, won er amene Ort am Bätte gsii isch: Won er ufghört hät, hät eine vo sine Jünger zu ihm gseit: Herr, leer üs bätte, wie au de Johannes sini Jünger gleert hät.",
+    1: "Und es isch gsii, won er amene Ort am Bätte gsii isch: Won er ufghört hät, hät eine vo sine Jünger zu ihm gseit: Herr, leer öis bätte, wie au de Johannes sini Jünger glehrt hät.",
     2: "Er hät zu ine gseit: Wänn ir bätted, säged: Vatter, diin Name söll gheiliget wärde, diis Riich söll choo.",
     3: "Öises täglich Broot gib üs Taag für Taag.",
-    4: "Und vergib üs öisi Sünde, dänn au mir sälber vergänd jedem, wo üs öppis schuldig isch; und füer üs nöd i d Versuechig.",
+    4: "Und vergib öis öisi Sünde, dänn au mir sälber vergänd jedem, wo öis öppis schuldig isch; und füer öis nöd i d Versuechig.",
 }
 LK_DEC = [
     dec("Lk 11,1", "Und es isch gsii", "literal", "Καὶ ἐγένετο", note="Lukanische Erzählformel; in Mundart ungewohnt, aber möglich."),
     dec("Lk 11,2", "Vatter", "literal", "Πάτερ", note="Kurze Anrede ohne «öise», wie in den ältesten Handschriften."),
     dec("Lk 11,3", "täglich", "traditional", "τὸν ἐπιούσιον", literal="für de nööchscht Taag", others=["für de nööchscht Taag", "wo mer zum Läbe bruuched"], note="Wie Mt 6,11."),
     dec("Lk 11,3", "Taag für Taag", "literal", "τὸ καθʼ ἡμέραν"),
-    dec("Lk 11,4", "wo üs öppis schuldig isch", "adapted", "ὀφείλοντι ἡμῖν", literal="wo üs schuldet", note="«öppis» ist ergänzt."),
-    dec("Lk 11,4", "füer üs nöd i d Versuechig", "traditional", "μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν", literal="bring üs nöd ine i d Versuechig", note="Wie Mt 6,13."),
+    dec("Lk 11,4", "wo öis öppis schuldig isch", "adapted", "ὀφείλοντι ἡμῖν", literal="wo üs schuldet", note="«öppis» ist ergänzt."),
+    dec("Lk 11,4", "füer öis nöd i d Versuechig", "traditional", "μὴ εἰσενέγκῃς ἡμᾶς εἰς πειρασμόν", literal="bring öis nöd ine i d Versuechig", note="Wie Mt 6,13."),
 ]
 LK_ALTS = [
     alt("VAR-SBLGNTAPP-LUK-011-002-01", "R2", "Lk 11,2", "Vatter, diin Name", "Öise Vatter im Himel, diin Name", "bedeutsam", "Die längere Anrede entspricht Matthäus."),
-    alt("VAR-SBLGNTAPP-LUK-011-002-02", "R2", "Lk 11,2", "diis Riich söll choo", "diis Riich söll choo; diin Wile söll gschee, wie im Himel, eso uf de Ärde", "bedeutsam", "Die Bitte um Gottes Willen steht in vielen Handschriften auch bei Lukas."),
-    alt("VAR-SBLGNTAPP-LUK-011-004-01", "R2", "Lk 11,4", "füer üs nöd i d Versuechig", "füer üs nöd i d Versuechig, sondern rett üs vor em Bööse", "bedeutsam", "Die letzte Bitte der Matthäusfassung."),
+    alt("VAR-SBLGNTAPP-LUK-011-002-02", "R2", "Lk 11,2", "diis Riich söll choo", "diis Riich söll choo; diin Wile söll gscheh, wie im Himmel, eso uf de Erde", "bedeutsam", "Die Bitte um Gottes Willen steht in vielen Handschriften auch bei Lukas."),
+    alt("VAR-SBLGNTAPP-LUK-011-004-01", "R2", "Lk 11,4", "füer öis nöd i d Versuechig", "füer öis nöd i d Versuechig, sondern rett öis vor em Bööse", "bedeutsam", "Die letzte Bitte der Matthäusfassung."),
 ]
 w("translations", {"id": "TRANS-LUK-011-001-004-GSW-ZH-WORKING", **COMMON, "tags": ["TAG-LUKE", "TAG-LORDS-PRAYER"],
                    "reference": R("Lk 11,1–4"), "based_on_tokens": "TOKSET-SBLGNT-LUK-011", "follows_readings": follows("LUK", 11, 1, 4),
@@ -159,22 +159,22 @@ w("translations", {"id": "TRANS-LUK-011-001-004-GSW-ZH-WORKING", **COMMON, "tags
 
 # ---------------------------------------------------------------- Markus 3,20–35
 MK = {
-    20: "Und er chunnt i es Huus; und wider chunnt d Mängi zäme, so dass si nöd emal händ chöne Broot ässe.",
+    20: "Und er chunnt i es Huus; und wider chunnt d Mängi zäme, so dass si nöd emal händ chöne Brot ässe.",
     21: "Und wo das sini Lüüt ghört händ, sind si usegange, zum en feschthebe; si händ nämli gseit: «Er isch nüme bi Troscht.»",
-    22: "Und d Schriftgleerte, wo vo Jerusalem abe choo sind, händ gseit: «Er hät de Beelzebul», und: «Dur de Herrscher vo de Dämone tribt er d Dämone us.»",
+    22: "Und d Schriftglehrte, wo vo Jerusalem abe choo sind, händ gseit: «Er hät de Beelzebul», und: «Dur de Herrscher vo de Dämone tribt er d Dämone us.»",
     23: "Und er hät si zu sich grüeft und i Gliichnis zu ine gseit: «Wie cha de Satan de Satan ustriibe?",
     24: "Und wänn es Riich gäge sich sälber gspalte isch, cha das Riich nöd bestaa.",
     25: "Und wänn es Huus gäge sich sälber gspalte isch, wird das Huus nöd chöne bestaa.",
-    26: "Und wänn de Satan gäge sich sälber ufgstande isch und gspalte worde isch, cha er nöd bestaa, sondern hät es Änd.",
-    27: "Aber niemert cha is Huus vom Starche ine gaa und sin Huusraat plündere, wänn er nöd zerscht de Starch bindt; und dänn wird er sis Huus plündere.",
-    28: "Amen, ich säg s eu: Alles wird de Söhn vo de Mänsche vergää, d Sünde und d Läschterige, so vil si au läschtered.",
-    29: "Wär aber gäge de Heilig Geischt läschteret, hät i Ewigkeit kei Vergäbig, sondern isch schuldig a nere ewige Sünd.»",
+    26: "Und wänn de Satan gäge sich sälber ufgstande isch und gspalte worde isch, chan er nöd bestaa, sondern hät es Änd.",
+    27: "Aber niemer cha is Huus vom Starche ine gaa und sin Huusraat plündere, wänn er nöd zerscht de Starch bindt; und dänn wird er sis Huus plündere.",
+    28: "Amen, ich säg s öi: Alles wird de Söhn vo de Mänsche vergää, d Sünde und d Läschterige, so vil si au läschtered.",
+    29: "Wär aber gäge de Heilig Geischt läschteret, hät i Ewigkeit kei Vergäbig, sondern isch schuldig a ere ewige Sünd.»",
     30: "Si händ nämli gseit: «Er hät en unreine Geischt.»",
     31: "Und sini Mueter und sini Brüeder chömed, und wo si dusse gstande sind, händ si zu ihm gschickt und en la rüefe.",
     32: "Und e Mängi isch um en ume gsässe, und si säged zu ihm: «Lueg, dini Mueter und dini Brüeder sind dusse und sueched dich.»",
     33: "Und er git ine zur Antwort: «Wär isch mini Mueter, und wär sind mini Brüeder?»",
     34: "Und er luegt die aa, wo im Chreis um en ume sitzed, und seit: «Lueg, mini Mueter und mini Brüeder!",
-    35: "Dänn wär de Wile vo Gott tuet, dä isch min Brueder und mini Schwöschter und mini Mueter.»",
+    35: "Dänn wär de Wile vo Gott tuet, dä isch min Brüeder und mini Schwöschter und mini Mueter.»",
 }
 MK_DEC = [
     dec("Mk 3,20", "d Mängi", "literal", "ὄχλος", others=["d Lüüt"], note="ὄχλος «Volksmenge»."),
@@ -187,7 +187,7 @@ MK_DEC = [
     dec("Mk 3,26", "gspalte worde isch", "literal", "ἐμερίσθη", note="Aorist als Ereignis."),
     dec("Mk 3,28", "de Söhn vo de Mänsche", "literal", "τοῖς υἱοῖς τῶν ἀνθρώπων", others=["de Mänsche"], note="Hebraisierende Wendung für «die Menschen»; wörtlich belassen."),
     dec("Mk 3,29", "hät i Ewigkeit kei Vergäbig", "literal", "οὐκ ἔχει ἄφεσιν εἰς τὸν αἰῶνα", others=["hät nie Vergäbig"]),
-    dec("Mk 3,29", "isch schuldig a nere ewige Sünd", "literal", "ἔνοχός ἐστιν αἰωνίου ἁμαρτήματος", note="ἁμάρτημα «Verfehlung, Sünde»; RP liest κρίσεως «Gericht»."),
+    dec("Mk 3,29", "isch schuldig a ere ewige Sünd", "literal", "ἔνοχός ἐστιν αἰωνίου ἁμαρτήματος", note="ἁμάρτημα «Verfehlung, Sünde»; RP liest κρίσεως «Gericht»."),
     dec("Mk 3,31", "en la rüefe", "literal", "καλοῦντες αὐτόν", note="Partizip «ihn rufend» als «ihn rufen lassen»."),
     dec("Mk 3,33", "git ine zur Antwort", "adapted", "ἀποκριθεὶς αὐτοῖς λέγει", literal="antwortet ine und seit", note="Partizip und Verb zusammengezogen."),
     dec("Mk 3,35", "de Wile vo Gott", "literal", "τὸ θέλημα τοῦ θεοῦ", note="Mundart hat keinen Genitiv: «vo Gott»."),
@@ -197,7 +197,7 @@ MK_ALTS = [
     alt("VAR-SBLGNTAPP-MRK-003-025-01", "R2", "Mk 3,25", "wird das Huus nöd chöne bestaa", "cha das Huus nöd bestaa", "gering", "Nur die Zeitform ändert sich."),
     alt("VAR-SBLGNTAPP-MRK-003-026-01", "R2", "Mk 3,26", "gspalte worde isch", "gspalte isch", "gering", "Ereignis oder Zustand."),
     alt("VAR-SBLGNTAPP-MRK-003-029-01", "R2", "Mk 3,29", "schuldig a nere ewige Sünd", "em ewige Gricht verfalle", "bedeutsam", "Bleibende Schuld oder Urteil Gottes."),
-    alt("VAR-MRK-003-029-002", "R2", "Mk 3,29", "isch schuldig a nere ewige Sünd", "wird schuldig sii a nere ewige Sünd", "gering", "Gegenwart oder Zukunft; berichtete Handschriften, ungeprüft."),
+    alt("VAR-MRK-003-029-002", "R2", "Mk 3,29", "isch schuldig a ere ewige Sünd", "wird schuldig sii a nere ewige Sünd", "gering", "Gegenwart oder Zukunft; berichtete Handschriften, ungeprüft."),
     alt("VAR-SBLGNTAPP-MRK-003-032-03", "R2", "Mk 3,32", "dini Mueter und dini Brüeder sind dusse", "dini Mueter und dini Brüeder und dini Schwöschtere sind dusse", "bedeutsam", "Einige Ausgaben nennen auch die Schwestern."),
 ]
 w("translations", {"id": "TRANS-MRK-003-020-035-GSW-ZH-WORKING", **COMMON, "tags": ["TAG-MARK"],
@@ -215,7 +215,7 @@ ALIGN_MT = [
     (9, [1], "Eso", None), (9, [2], "also", None), (9, [3], "söled … bätte", "Imperativ Präsens"), (9, [4], "ir", "betont"),
     (9, [5], "Vatter", "Anrede"), (9, [6], "Öise", None), (9, [7, 8, 9, 10], "i de Himel", "wörtlich «der in den Himmeln»"),
     (9, [11], "söll gheiliget wärde", "Imperativ Aorist Passiv"), (9, [12, 13], "Name", None), (9, [14], "diin", None),
-    (10, [1], "söll choo", None), (10, [2, 3], "Riich", None), (10, [4], "diis", None), (10, [5], "söll gschee", None),
+    (10, [1], "söll choo", None), (10, [2, 3], "Riich", None), (10, [4], "diis", None), (10, [5], "söll gscheh", None),
     (10, [6, 7], "Wile", None), (10, [8], "diin", None), (10, [9], "wie", None), (10, [10, 11], "im Himel", None),
     (10, [12], "eso au", "καί «auch»; «eso» ergänzt"), (10, [13, 14], "uf de Ärde", None),
     (11, [1, 2], "Broot", None), (11, [3], "Öises", None), (11, [4, 5], "täglich", "ἐπιούσιος: Bedeutung unsicher"),
@@ -280,7 +280,7 @@ TU_GSW = {
     "TU-MRK-003-020-035": ("Aaghörigi und Schriftgleerti urteiled über Jesus", "Zwei Gruppe urteiled über Jesus: sini eigeni Familie und Gleerti us Jerusalem. De Markus verzellt beidi Gschichte inenand."),
     "TU-MRK-003-020-021": ("D Aaghörige vo Jesus mached sich uf, zum en hole", "Jesus isch vo so vil Lüüt umringt, dass er nöd emal zum Ässe chunnt. Sini Aaghörige wänd en zrugghole, wil si meined, er seig nüme bi Troscht."),
     "TU-MRK-003-022-030": ("De Striit um de Beelzebul", "Gleerti us Jerusalem behaupted, Jesus triibi d Dämone mit Hilf vom Tüüfel us. Jesus zeigt mit Bilder, warum das nöd ufgaat, und warnt ärnschthaft dervor, s Wirke vo Gott em Bööse zuezschriibe."),
-    "TU-MRK-003-031-035": ("D Mueter und d Brüeder vo Jesus; wär zu siner Familie ghört", "D Mueter und d Brüeder vo Jesus stönd dusse und lönd en rüefe. Jesus seit: Wär tuet, was Gott will, ghört zu minere Familie."),
+    "TU-MRK-003-031-035": ("D Mueter und d Brüeder vo Jesus; wär zu siner Familie ghört", "D Mueter und d Brüeder vo Jesus stönd dusse und lönd en rüefe. Jesus seit: Wär tuet, was Gott wott, ghört zu minere Familie."),
 }
 for tid, (title, summary) in TU_GSW.items():
     p = D / "text-units" / f"{tid}.json"

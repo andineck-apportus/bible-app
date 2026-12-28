@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.32 — 2026-12-28 — Mundartformen über alle Bücher angeglichen, fehlende Leerzeichen ergänzt
+
+- **Züritüütsch einheitlich geschrieben:** Rund 700 Stellen in Bibeltext, Zusammenfassungen und Hintergrund folgen jetzt denselben Formen, z. B. «Brüeder», «er isch blibe» (geblieben) neben «bliibe» (bleiben), «ine choo» getrennt, «vomene», «i ere», «as Land». Die Regeln standen meist schon im Regelwerk oder folgen daraus ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md)); der Wortlaut bleibt gleich. Muttersprachlich nicht geprüft.
+- **Fehlende Leerzeichen** in 2. und 4. Mose ergänzt (z. B. 2. Mose 33,8 «Undwenn»), dazu ein überzähliges in 1. Mose 24,58, in beiden Sprachen. Das Autorenwerkzeug klebte zwei Wörter zusammen, wenn nach einer Anmerkung der Abstand fehlte; das ist behoben, und die Datenprüfung meldet solche Stellen.
+- **Werkzeuge:** `scripts/mundart.py` meldet die neuen Formen, `scripts/authoring/mundart_angleichen.py` wendet eindeutige Mundartregeln auf den ganzen Bestand samt Wortzuordnung und Quellen an. Der Bedienungstest endet ohne Testbrowser jetzt mit einem Fehler, statt als bestanden zu gelten.
+
 ## v1.31 — 2026-12-28 — Galater bis Jakobus übersetzt, Neues Testament vollständig
 
 - **Zehn Briefe ganz aus dem Griechischen übersetzt**, in Hochdeutsch und Züritüütsch: Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus, 1167 Verse in 165 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Damit ist das ganze Neue Testament übersetzt; dreiunddreissig ganze Bücher sind in der App lesbar.

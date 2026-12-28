@@ -194,7 +194,7 @@ RECEPTIONS = [
      "sources_de": ["Jona-Szenen in den römischen Katakomben (z. B. Katakombe der Heiligen Marcellinus und Petrus)", "Michelangelo, Prophet Jona, Deckenfresko der Sixtinischen Kapelle, Vatikan"],
      "confidence": "high",
      "gsw": {"period_de": "3.–4. Jahrhundert; 1508–1512",
-             "text_de": "I de früechrischtliche Kunscht, i Katakombe und uf Sarkophag, gseht me de Jona oft i nere Bilderfolg: is Meer grüert, vom Seeungheuer verschluckt und usgspöit, under de Laube am Usrue – gläse als Bild für Tod und Uferstehig (vgl. [[MAT.12.40]]). De Michelangelo malt de Jona mit em grosse Fisch a d Decki vo de Sixtinische Kapelle, über de Altar."}},
+             "text_de": "I de früechrischtliche Kunscht, i Katakombe und uf Sarkophag, gseht me de Jona oft i ere Bilderfolg: is Meer grüert, vom Seeungheuer verschluckt und usgspöit, under de Laube am Usrue – gläse als Bild für Tod und Uferstehig (vgl. [[MAT.12.40]]). De Michelangelo malt de Jona mit em grosse Fisch a d Decki vo de Sixtinische Kapelle, über de Altar."}},
     {"id": "RCPT-JON-0005", "subject": "SUM-CH-JON-001", "tradition": "literature", "period_de": "1851",
      "text_de": "In Herman Melvilles Roman «Moby-Dick» hält Pater Mapple in der Walfängerkapelle eine Predigt über Jona: über einen Menschen, der vor Gottes Auftrag flieht. Er folgert: Wer Gott gehorchen will, muss sich selbst ungehorsam sein.",
      "sources_de": ["Herman Melville, Moby-Dick, Kapitel 9 «The Sermon»"],

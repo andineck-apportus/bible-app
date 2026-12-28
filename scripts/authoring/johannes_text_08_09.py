@@ -201,20 +201,20 @@ GSW = {
  "JHN.8.55": "und{1} [ir händ]{3} [en]{4} [nöd]{2} [erchännt]{3}; [aber]{6} [ich]{5} [känne]{7} [en]{8}. [Und wänn]{9} [ich würd säge]{10}: ‹[Ich känne]{13} [en]{14} [nöd]{12}›, [dänn wär ich]{15} [en Lügner]{18} [gliich wie]{16} [ir]{17}. [Aber]{19} [ich känne]{20} [en]{21} und{22} [bhalte]{26} [sis]{25} [Wort]{23,24}. ~11(ὅτι leitet d direkt Red ii)",
  "JHN.8.56": "[De Abraham]{1}, [öie]{4} [Vatter]{2,3}, [hät gjublet]{5}, [dass]{6} [er]{7} [min]{10,11} [Tag]{8,9} [söll gseh]{7}, und{12} [er hät en gseh]{13} und{14} [hät sich gfröit]{15}.»",
  "JHN.8.57": "[Dänn]{2} [händ]{1} [d Jude]{3,4} [zu]{5} [ihm]{6} [gseit]{1}: «[Du bisch]{10} [no nöd]{9} [füfzg]{7} [Jahr]{8} [alt]{10} und{11} [häsch]{13} [de Abraham]{12} [gseh]{13}?»",
- "JHN.8.58": "[Jesus]{3} [hät]{1} [zu ine]{2} [gseit]{1}: «[Amen]{4}, [amen]{5}, [ich säge]{6} [öi]{7}: [Bevor]{8} [de Abraham]{9} [worde isch]{10}, [bin]{12} [ich]{11}.»",
+ "JHN.8.58": "[Jesus]{3} [hät]{1} [zu ine]{2} [gseit]{1}: «[Amen]{4}, [amen]{5}, [ich säge]{6} [öi]{7}: [Bevor]{8} [de Abraham]{9} [worde isch]{10}, [bi]{12} [ich]{11}.»",
  "JHN.8.59": "[Da]{2} [händ si]{1} [Stei]{3} [ufghebt]{1}, [damit]{4} si [uf]{6} [ihn]{7} [chönd rüere]{5}. [Jesus]{8} [hät sich]{10} [aber]{9} [versteckt]{10} und{11} [isch]{12} [us]{13} [em]{14} [Tempel]{15} [usegange]{12}.",
  # ------------------------------------------------------------ Kapitel 9
  "JHN.9.1": "Und{1} [im Verbiigaa]{2} [hät er]{3} [en Mänsch]{4} [gseh]{3}, wo [vo]{6} [Geburt aa]{7} [blind]{5} gsii isch.",
  "JHN.9.2": "Und{1} [sini]{6} [Jünger]{4,5} [händ]{2} [en]{3} [gfröget]{2}: ~7(λέγοντες «sägend» leitet d direkt Red ii) «[Rabbi]{8}, [wär]{9} [hät gsündiget]{10}, [dä]{11} [oder]{12} [sini]{15} [Eltere]{13,14}, [dass]{16} [er]{18} [blind]{17} [gebore worde isch]{18}?»",
  "JHN.9.3": "[Jesus]{2} [hät gantwortet]{1}: «[Weder]{3} [dä]{4} [hät gsündiget]{5} [no]{6} [sini]{9} [Eltere]{7,8}, [sondern]{10} es isch gscheh, [damit]{11} [d Wärch]{13,14} [vo Gott]{15,16} [a]{17} [ihm]{18} [offebar wärded]{12}.",
  "JHN.9.4": "[Mir]{1} [müend]{2} [d Wärch]{4,5} [vo däm]{6} [tue]{3}, [wo]{7} [mich]{8} [gschickt hät]{7}, [solang]{9} [es Tag]{10} [isch]{11}; [es chunnt]{12} [d Nacht]{13}, [wo]{14} [niemer]{15} [cha]{16} [schaffe]{17}.",
- "JHN.9.5": "[Solang]{1} [ich]{5} [i]{2} [de Wält]{3,4} [bi]{5}, [bin ich]{7} [s Liecht]{6} [vo de Wält]{8,9}.»",
+ "JHN.9.5": "[Solang]{1} [ich]{5} [i]{2} [de Wält]{3,4} [bi]{5}, [bi ich]{7} [s Liecht]{6} [vo de Wält]{8,9}.»",
  "JHN.9.6": "[Won er]{2} [das]{1} [gseit hät]{2}, [hät er]{3} [uf de Bode]{4} [gspöit]{3} und{5} [hät]{6} [us]{8} [em]{9} [Spöiz]{10} [en Brei]{7} [gmacht]{6} und{11} [hät]{12} [em]{13} [de]{14} [Brei]{15} [uf]{16} [d]{17} [Auge]{18} [gstriche]{12}",
  "JHN.9.7": "und{1} [hät]{2} [zu ihm]{3} [gseit]{2}: «[Gang]{4}, [wäsch di]{5} [im]{6,7} [Teich]{8} [Siloam]{9,10}» ([das]{11} [heisst übersetzt]{12}: «[Gschickt]{13}»). [Dänn]{15} [isch er gange]{14} und{16} [hät sich gwäsche]{17} und{18} [isch]{19} [zruggchoo]{19} [und hät chöne gseh]{20}.",
  "JHN.9.8": "[D Nachbere]{1,3} und{4} [die]{5}, [won]{6} [en]{7} [früener]{8,9} [als]{10} [Bettler]{11,12} [gseh händ]{6}, [händ]{13} [dänn]{2} [gseit]{13}: «[Isch]{16} [das]{15} [nöd]{14} [dä]{17}, wo [dört gsässe isch]{18} und{19} [bettlet hät]{20}?»",
  "JHN.9.9": "[Anderi]{1} [händ gseit]{2}: «[Er]{4} [isch es]{5}.» [Anderi]{6} [händ gseit]{7}: «[Nei]{8}, [aber]{9} [er gseht]{12} [em]{11} [ähnlich]{10}.» [Er sälber]{13} [hät gseit]{14}: «[Ich]{16} [bi s]{17}.» ~3(ὅτι leitet d direkt Red ii) ~15(ὅτι leitet d direkt Red ii)",
  "JHN.9.10": "[Dänn]{2} [händ si]{1} [zu ihm]{3} [gseit]{1}: «[Wie]{4} [sind]{5} [dir]{6} [d Auge]{7,8} [ufgange]{5}?»",
- "JHN.9.11": "[Er]{2} [hät gantwortet]{1}: «[De Mänsch]{3,4}, [wo]{5} [Jesus]{7} [heisst]{6}, [hät]{9} [en Brei]{8} [gmacht]{9} und{10} [hät]{11} [mer]{12} [d Auge]{13,14} [iigstriche]{11} und{15} [hät]{16} [zu mir]{17} [gseit]{16}: ‹[Gang]{19} [zum]{20,21} [Siloam]{22} und{23} [wäsch di]{24}!› [Dänn]{26} [bin ich gange]{25}, und{27} [wo ich mich gwäsche han]{28}, [bin ich sehend worde]{29}.» ~18(ὅτι leitet d direkt Red ii)",
+ "JHN.9.11": "[Er]{2} [hät gantwortet]{1}: «[De Mänsch]{3,4}, [wo]{5} [Jesus]{7} [heisst]{6}, [hät]{9} [en Brei]{8} [gmacht]{9} und{10} [hät]{11} [mer]{12} [d Auge]{13,14} [iigstriche]{11} und{15} [hät]{16} [zu mir]{17} [gseit]{16}: ‹[Gang]{19} [zum]{20,21} [Siloam]{22} und{23} [wäsch di]{24}!› [Dänn]{26} [bi ich gange]{25}, und{27} [wo ich mich gwäsche han]{28}, [bi ich sehend worde]{29}.» ~18(ὅτι leitet d direkt Red ii)",
  "JHN.9.12": "Und{1} [si händ]{2} [zu ihm]{3} [gseit]{2}: «[Wo]{4} [isch]{5} [dä]{6}?» [Er seit]{7}: «[Ich weiss]{9} [es nöd]{8}.»",
  "JHN.9.13": "[Si bringed]{1} [dä]{2,6}, [wo früener]{7} [blind gsii isch]{8}, [zu]{3} [de Pharisäer]{4,5}.",
  "JHN.9.14": "[Es isch]{1} [aber]{2} [Sabbat]{3} [gsii]{1} [a däm Tag, wo]{4-6} [Jesus]{10,11} [de]{7} [Brei]{8} [gmacht]{9} und{12} [em]{14} [d Auge]{15,16} [ufgmacht hät]{13}.",
@@ -242,7 +242,7 @@ GSW = {
  "JHN.9.36": "[Dä]{2} [hät gantwortet]{1} und{3} [gseit]{4}: «[Und]{5} [wär]{6} [isch]{7} es, [Herr]{8}, [damit]{9} [ich]{10} [a]{11} [ihn]{12} [chan glaube]{10}?»",
  "JHN.9.37": "[Jesus]{3,4} [hät]{1} [zu ihm]{2} [gseit]{1}: «[Du häsch]{6} [en]{7} [ja]{5} [gseh]{6}, und{8} [dä]{9}, [wo]{10} [mit]{11} [dir]{12} [redt]{10}, [dä]{13} [isch es]{14}.»",
  "JHN.9.38": "[Da]{2} [hät er]{1} [gseit]{3}: «[Ich glaube]{4}, [Herr]{5}!» Und{6} [er isch]{7} [vor ihm]{8} [uf d Chnü gfalle]{7}.",
- "JHN.9.39": "Und{1} [Jesus]{3,4} [hät gseit]{2}: «[Zum]{5} [Gricht]{6} [bin]{12} [ich]{7} [i]{8} [die]{11} [Wält]{9,10} [choo]{12}, [damit]{13} [die]{14}, [wo nöd]{15} [gsehnd]{16}, [gsehnd]{17} und{18} [die]{19}, [wo gsehnd]{20}, [blind]{21} [wärded]{22}.»",
+ "JHN.9.39": "Und{1} [Jesus]{3,4} [hät gseit]{2}: «[Zum]{5} [Gricht]{6} [bi]{12} [ich]{7} [i]{8} [die]{11} [Wält]{9,10} [choo]{12}, [damit]{13} [die]{14}, [wo nöd]{15} [gsehnd]{16}, [gsehnd]{17} und{18} [die]{19}, [wo gsehnd]{20}, [blind]{21} [wärded]{22}.»",
  "JHN.9.40": "[Pharisäer]{2,3,4}, [wo]{9} [bi]{7} [ihm]{8} [gsii sind]{9}, [händ]{1} [das]{5} [ghört]{1} und{10} [händ]{11} [zu ihm]{12} [gseit]{11}: «[Sind]{17} [öppe]{13} [au]{14} [mir]{15} [blind]{16}?» ~6(οἱ «die»: nöd eigens widergää)",
  "JHN.9.41": "[Jesus]{3,4} [hät]{1} [zu ine]{2} [gseit]{1}: «[Wänn]{5} [ir]{7} [blind]{6} [wäred]{7}, [hetted ir]{9,10} [kei]{8} [Sünd]{11}; [aber]{13} [jetzt]{12} [säged ir]{14}: ‹[Mir gsehnd]{16}.› [Öii]{19} [Sünd]{17,18} [bliibt]{20}.» ~15(ὅτι leitet d direkt Red ii)",
 }
@@ -611,7 +611,7 @@ UNITS_GSW = {
   "im SBLGNT i Doppelklammere ⟦ ⟧). Dänn nännt sich Jesus s Liecht vo de Wält und berüeft sich gägenüber de Pharisäer uf s Züügnis vom Vatter. Er seit, dass er wäggaat und "
   "dass si i irer Sünd sterbed, wänn si nöd glaubed, «dass ich bi»; wänn si de Mänschesohn erhöcht händ, wärded si s erchänne. Zu Jude, wo ihm glaubt händ, seit er, wänn si i sim Wort bliibed, wärd d Wahrheit "
   "si frei mache; im Striit, wär ire Vatter seig – de Abraham, Gott oder de Tüüfel –, wirft er ine vor, si welled en töte. Si heissed en en Samaritaner mit eme Dämon. Uf sis "
-  "Wort «Bevor de Abraham worde isch, bin ich» nämed si Stei uuf; Jesus versteckt sich und gaat us em Tempel use."),
+  "Wort «Bevor de Abraham worde isch, bi ich» nämed si Stei uuf; Jesus versteckt sich und gaat us em Tempel use."),
  "TU-JHN-008-001-011": ("Jesus und d Frau, wo bim Ehebruch verwütscht worde isch",
   "Jesus gaat uf de Ölberg und lehrt am Morge früe im Tempel. D Schriftglehrte und d Pharisäer bringed e Frau, wo bim Ehebruch verwütscht worde isch, stelled si i d Mitti "
   "und fröged en, zum en uf d Prob z stelle, was er zum Gebot vom Mose säg, settigi z steinige. Jesus bückt sich und schriibt uf de Bode; dänn seit er, wär vo ine ohni Sünd "
@@ -632,10 +632,10 @@ UNITS_GSW = {
   "Nachkomme vom Abraham seiged und niemerem je als Sklave dient hebed. Jesus antwortet, wär d Sünd tuet, seig en Sklav vo de Sünd; wänn de Sohn si frei machi, seiged si würkli frei. Dass si en "
   "welled töte, zeigi, dass si nöd d Wärch vom Abraham tüend; si säged, si hebed nu ein Vatter: Gott. Jesus seit, wänn Gott ire Vatter wär, würded si en liebe; si stammed vom Vatter, em Tüüfel, "
   "em Lügner und Mänschemörder vo Aafang aa, und ghöred nöd, wil si nöd us Gott seiged."),
- "TU-JHN-008-048-059": ("«Bevor de Abraham worde isch, bin ich»",
+ "TU-JHN-008-048-059": ("«Bevor de Abraham worde isch, bi ich»",
   "D Jude säged Jesus, er seig en Samaritaner und heb en Dämon. Jesus seit, er ehri sin Vatter, und wär sis Wort bhalti, wärd de Tod i Ewigkeit nöd gseh. Si händ em "
   "entgäge, de Abraham und d Prophete seiged gstorbe, und fröged, öb er grösser seig als de Abraham. Jesus seit, sin Vatter verherrlichi en; de Abraham heb drüber gjublet, dass er "
-  "sin Tag söll gseh. Uf de Iiwand, er seig no nöd füfzg Jahr alt, antwortet er: «Bevor de Abraham worde isch, bin ich.» Si nämed Stei uuf, zum uf en z rüere; Jesus versteckt "
+  "sin Tag söll gseh. Uf de Iiwand, er seig no nöd füfzg Jahr alt, antwortet er: «Bevor de Abraham worde isch, bi ich.» Si nämed Stei uuf, zum uf en z rüere; Jesus versteckt "
   "sich und gaat us em Tempel use."),
  "TU-JHN-009-001-041": ("En Blindgeborne wird sehend",
   "Jesus gseht en Mänsch, wo vo Geburt aa blind isch. Uf d Frag vo de Jünger, wär gsündiget heb, antwortet er: weder er no sini Eltere; a ihm söled d Wärch vo Gott offebar wärde. Er striicht em en Brei uf d Auge und schickt en zum Teich Siloam; de Maa chunnt sehend zrugg. D Heilig isch amene Sabbat gscheh; d Pharisäer fröged en uus, d Jude sini Eltere, und die wiiched uus, wil si Angscht händ, us de Synagoge usgschlosse z wärde. Bim zweite Verhör bliibt de Gheilt debii, dass Jesus vo Gott sii müesi, und wird usegworfe. Jesus findet en; de Maa glaubt a de Mänschesohn. Jesus seit, er seig zum Gricht choo, damit die, wo nöd gsehnd, gsehnd und die, wo gsehnd, blind wärded; de Pharisäer, wo fröged, öb au si blind seiged, seit er, iri Sünd bliibi."),

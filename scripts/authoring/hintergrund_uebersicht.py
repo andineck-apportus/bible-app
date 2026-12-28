@@ -87,7 +87,7 @@ NOTES = [
   [T("heb", "תַּנַ״ךְ", "Tanach (Abkürzung der drei Teile)", "tanach"), T("heb", "תּוֹרָה", "Weisung", "tora"),
    T("heb", "נְבִיאִים", "Propheten", "nevi'im"), T("heb", "כְּתוּבִים", "Schriften", "ketuvim")],
   "Tanach: di jüdisch Ornig",
-  "Im Judetum heisst d Bible Tanach, nach de Aafangsbuechstabe vo ire drü Teil: Tora (Wiisig), Nevi'im (Prophete) und Ketuvim (Schrifte). Es sind di gliiche Büecher wie im evangelische Alte Teschtamänt, aber in ere andere Reihefolg: D Chronik staat am Schluss, de Daniel, d Rut, d Ester und d Chlaglieder ghöred zu de Schrifte. Christlichi Bible folged de Ornig vo de griechische Übersetzig (Septuaginta, ab em 3. Jh. v. Chr. z Alexandria entstande), wo d Prophete as Änd stellt, wien en Überggang zum Nöie Teschtamänt.",
+  "Im Judetum heisst d Bible Tanach, nach de Aafangsbuechstabe vo ire drü Teil: Tora (Wiisig), Nevi'im (Prophete) und Ketuvim (Schrifte). Es sind di gliiche Büecher wie im evangelische Alte Teschtamänt, aber i ere andere Reihefolg: D Chronik staat am Schluss, de Daniel, d Rut, d Ester und d Chlaglieder ghöred zu de Schrifte. Christlichi Bible folged de Ornig vo de griechische Übersetzig (Septuaginta, ab em 3. Jh. v. Chr. z Alexandria entstande), wo d Prophete as Änd stellt, wien en Überggang zum Nöie Teschtamänt.",
   "D Reihefolg innerhalb vo de Schrifte schwankt i alte Lischte; d Septuaginta isch über e längeri Ziit entstande (d Tora zerscht) und isch kei einheitlichi Übersetzig.",
   ["Tanach (Abchürzig vo de drü Teil)", "Wiisig", "Prophete", "Schrifte"]),
  ("BG-NT-0001", "testament", "NT", "CTX-HIST-EARLY-CHRISTIANITY", "probable",

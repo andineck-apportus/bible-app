@@ -83,7 +83,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0017", "subject": "SUM-CH-JHN-002", "order": 1,
      "question_de": "Was haben Wein bei einer Hochzeit und ein geräumter Tempel miteinander zu tun?",
      "note_de": "Beide Szenen enden damit, dass die Jünger glauben ([[JHN.2.11]], [[JHN.2.22]]).",
-     "gsw": {"question_de": "Was händ Wii a nere Hochziit und en usgrüümte Tempel mitenand z tue?", "note_de": "Beid Szene höred dermit uuf, dass d Jünger glaubed ([[JHN.2.11]], [[JHN.2.22]])."}},
+     "gsw": {"question_de": "Was händ Wii a ere Hochziit und en usgrüümte Tempel mitenand z tue?", "note_de": "Beid Szene höred dermit uuf, dass d Jünger glaubed ([[JHN.2.11]], [[JHN.2.22]])."}},
     # TU-JHN-002-001-012
     {"id": "REFL-JHN-0018", "subject": "TU-JHN-002-001-012", "order": 1,
      "question_de": "Jesus sagt «Meine Stunde ist noch nicht gekommen» – und handelt dann doch: Was hat seine Mutter verstanden?",
@@ -420,7 +420,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0101", "subject": "TU-JHN-008-048-059", "order": 1,
      "question_de": "«Bevor Abraham wurde, bin ich» – warum heben sie gerade bei diesem Satz Steine auf?",
      "note_de": "Vorher hatten sie gefragt: «Bist du etwa grösser als unser Vater Abraham?» ([[JHN.8.53]], [[JHN.8.58-JHN.8.59]])",
-     "gsw": {"question_de": "«Bevor de Abraham worde isch, bin ich» – wieso läsed si grad bi däm Satz Stei uuf?", "note_de": "Vorher händ si gfröget: «Bisch du öppe grösser als öise Vatter Abraham, wo gstorbe isch?» ([[JHN.8.53]], [[JHN.8.58-JHN.8.59]])"}},
+     "gsw": {"question_de": "«Bevor de Abraham worde isch, bi ich» – wieso läsed si grad bi däm Satz Stei uuf?", "note_de": "Vorher händ si gfröget: «Bisch du öppe grösser als öise Vatter Abraham, wo gstorbe isch?» ([[JHN.8.53]], [[JHN.8.58-JHN.8.59]])"}},
     {"id": "REFL-JHN-0102", "subject": "TU-JHN-008-048-059", "order": 2,
      "question_de": "Jesus verbirgt sich und geht hinaus: Warum weicht er hier aus?",
      "gsw": {"question_de": "Jesus versteckt sich und gaat use: Wieso wiicht er da uus?"}},
@@ -449,7 +449,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0108", "subject": "TU-JHN-009-024-034", "order": 1,
      "question_de": "«Eines weiss ich»: Was ist die Stärke einer Antwort, die nicht mehr behauptet, als sie weiss?",
      "note_de": "«Ob er ein Sünder ist, weiss ich nicht; eines weiss ich: dass ich blind war und jetzt sehe» ([[JHN.9.25]]).",
-     "gsw": {"question_de": "«Eis weiss ich»: Was isch d Stärchi vo nere Antwort, wo nöd meh bhauptet, als si weiss?", "note_de": "«Öb er en Sünder isch, weiss ich nöd; eis weiss ich: dass ich blind gsii bi und jetzt gseh» ([[JHN.9.25]])."}},
+     "gsw": {"question_de": "«Eis weiss ich»: Was isch d Stärchi vo ere Antwort, wo nöd meh bhauptet, als si weiss?", "note_de": "«Öb er en Sünder isch, weiss ich nöd; eis weiss ich: dass ich blind gsii bi und jetzt gseh» ([[JHN.9.25]])."}},
     {"id": "REFL-JHN-0109", "subject": "TU-JHN-009-024-034", "order": 2,
      "question_de": "Der Mann wird mutiger, je mehr man ihn bedrängt: Woher kommt dieser Mut?",
      "gsw": {"question_de": "De Maa wird muetiger, je meh dass me en bedrängt: Wohär chunnt dä Muet?"}},
@@ -465,7 +465,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0112", "subject": "SUM-CH-JHN-010", "order": 1,
      "question_de": "Wie unterscheiden die Schafe die Stimme des Hirten von einer fremden?",
      "note_de": "Sie folgen ihm, weil sie seine Stimme kennen, einem Fremden aber nicht ([[JHN.10.4-JHN.10.5]]).",
-     "gsw": {"question_de": "Wie unterscheided d Schaf d Stimm vom Hirt vo nere frömde?", "note_de": "Si folged ihm, wil si sini Stimm känned, eme Frömde aber nöd ([[JHN.10.4-JHN.10.5]])."}},
+     "gsw": {"question_de": "Wie unterscheided d Schaf d Stimm vom Hirt vo ere frömde?", "note_de": "Si folged ihm, wil si sini Stimm känned, eme Frömde aber nöd ([[JHN.10.4-JHN.10.5]])."}},
     # TU-JHN-010-001-006
     {"id": "REFL-JHN-0113", "subject": "TU-JHN-010-001-006", "order": 1,
      "question_de": "Er ruft die Schafe «mit Namen»: Was ändert es, beim Namen gerufen zu werden?",
@@ -575,7 +575,7 @@ REFLECTIONS = [
      "gsw": {"question_de": "D Maria schänkt öppis sehr Choschtbars, de Judas rächnet nach: Wie misst me, was e Geschte wärt isch?", "note_de": "De Judas nännt drühundert Denar ([[JHN.12.5]])."}},
     {"id": "REFL-JHN-0139", "subject": "TU-JHN-012-001-011", "order": 2,
      "question_de": "Das ganze Haus wird vom Duft erfüllt: Was bleibt von einer solchen Tat?",
-     "gsw": {"question_de": "S ganz Huus wird vom Duft erfüllt: Was bliibt vo nere söttige Tat?"}},
+     "gsw": {"question_de": "S ganz Huus wird vom Duft erfüllt: Was bliibt vo ere söttige Tat?"}},
     # TU-JHN-012-012-019
     {"id": "REFL-JHN-0140", "subject": "TU-JHN-012-012-019", "order": 1,
      "question_de": "Die Menge ruft «König Israels», und Jesus setzt sich auf einen jungen Esel: Was für ein König ist das?",
@@ -688,7 +688,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0167", "subject": "SUM-CH-JHN-015", "order": 1,
      "question_de": "Bleiben ist das Leitwort dieses Kapitels: Was heisst es, in einer Beziehung zu bleiben?",
      "note_de": "«Bleibt in mir» – «Bleibt in meiner Liebe!» ([[JHN.15.4]], [[JHN.15.9]])",
-     "gsw": {"question_de": "Bliibe isch s Leitwort vo däm Kapitel: Was heisst s, i nere Beziehig z bliibe?", "note_de": "«Bliibed in mir» – «Bliibed i minere Liebi!» ([[JHN.15.4]], [[JHN.15.9]])"}},
+     "gsw": {"question_de": "Bliibe isch s Leitwort vo däm Kapitel: Was heisst s, i ere Beziehig z bliibe?", "note_de": "«Bliibed in mir» – «Bliibed i minere Liebi!» ([[JHN.15.4]], [[JHN.15.9]])"}},
     # TU-JHN-015-001-008
     {"id": "REFL-JHN-0168", "subject": "TU-JHN-015-001-008", "order": 1,
      "question_de": "Was erfährt die Rebe vom Weinstock, was sie allein nicht hätte?",
@@ -739,7 +739,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0179", "subject": "TU-JHN-016-016-024", "order": 1,
      "question_de": "Warum wählt Jesus das Bild einer Frau, die gebiert?",
      "note_de": "Ihr Schmerz geht in Freude über, weil ein Mensch zur Welt gekommen ist ([[JHN.16.21]]).",
-     "gsw": {"question_de": "Wieso wählt Jesus s Bild vo nere Frau, won es Chind überchunnt?", "note_de": "Ire Schmärz gaat i Fröid über, wil en Mänsch uf d Wält choo isch ([[JHN.16.21]])."}},
+     "gsw": {"question_de": "Wieso wählt Jesus s Bild vo ere Frau, won es Chind überchunnt?", "note_de": "Ire Schmärz gaat i Fröid über, wil en Mänsch uf d Wält choo isch ([[JHN.16.21]])."}},
     {"id": "REFL-JHN-0180", "subject": "TU-JHN-016-016-024", "order": 2,
      "question_de": "«Eure Freude nimmt niemand von euch»: Gibt es so etwas?",
      "gsw": {"question_de": "«öii Fröid nimmt niemer vo öi wäg»: Git s öppis Söttigs?"}},
@@ -1024,7 +1024,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0249", "subject": "TU-JHN-021-024-025", "order": 1,
      "question_de": "«Wir wissen, dass sein Zeugnis wahr ist» – wer ist dieses «wir»?",
      "note_de": "Der Text unterscheidet den Jünger, der geschrieben hat, von einer Gruppe, die für ihn bürgt ([[JHN.21.24]]).",
-     "gsw": {"question_de": "«mir wüssed, dass sis Züügnis wahr isch» – wär isch das «mir»?", "note_de": "De Text unterscheidet de Jünger, wo gschribe hät, vo nere Gruppe, wo für ihn bürgt ([[JHN.21.24]])."}},
+     "gsw": {"question_de": "«mir wüssed, dass sis Züügnis wahr isch» – wär isch das «mir»?", "note_de": "De Text unterscheidet de Jünger, wo gschribe hät, vo ere Gruppe, wo für ihn bürgt ([[JHN.21.24]])."}},
     {"id": "REFL-JHN-0250", "subject": "TU-JHN-021-024-025", "order": 2,
      "question_de": "Die Welt könnte die Bücher nicht fassen: Was ist mit allem, was nicht aufgeschrieben ist?",
      "gsw": {"question_de": "D Wält chönnt d Büecher nöd fasse: Was isch mit allem, wo nöd ufgschribe isch?"}},
@@ -1405,7 +1405,7 @@ RECEPTIONS = [
      },
      "gsw": {
       "period_de": "um 1440",
-      "text_de": "De Fra Angelico malt im Chloschter San Marco z Florenz s «Noli me tangere» («Heb mich nöd fescht», [[JHN.20.17]]) a d Wand vo nere Mönchszälle: D Maria vo Magdala chniet vor em Grab im Garte, de Uferstande wändt sich ere zue und gaat glichziitig wäg."
+      "text_de": "De Fra Angelico malt im Chloschter San Marco z Florenz s «Noli me tangere» («Heb mich nöd fescht», [[JHN.20.17]]) a d Wand vo ere Mönchszälle: D Maria vo Magdala chniet vor em Grab im Garte, de Uferstande wändt sich ere zue und gaat glichziitig wäg."
      }
     },
     {

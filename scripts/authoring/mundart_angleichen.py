@@ -1,0 +1,173 @@
+"""Wendet die eindeutigen Mundartregeln (scripts/mundart.py, ersetze) auf den ganzen Bestand an: Bibeltext, Wortzuordnung, Lokalisierungen
+und deren Quellen in scripts/authoring/. Regelwerk: docs/ZUERITUEUETSCH.md.
+
+Aufruf: python3 scripts/authoring/mundart_angleichen.py --probe   (zeigt, was sich ändern würde)
+        BIBLE_REVISION_DATE=… BIBLE_REVISION_REASON="…" python3 scripts/authoring/mundart_angleichen.py
+Ein erneuter Lauf ändert nichts. Geändert wird nur die Schreibung; Formen, die vom Zusammenhang abhängen, stehen in EINZELN.
+"""
+import json
+import pathlib
+import re
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
+import _lib  # noqa: E402
+import mundart  # noqa: E402
+
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+OHNE = {"id", "type", "status", "tags", "reference", "language", "kind", "grc", "heb", "reading", "source", "source_tokens", "version",
+        "revision_log", "knowledge", "terms_source", "gegengelesen"}
+VERSCHMELZUNG = {("a", "s"): "as", ("i", "s"): "is", ("vo", "eme"): "vomene", ("zu", "eme"): "zumene", ("a", "eme"): "amene", ("i", "eme"): "imene"}
+# «will» heisst als Verb «wott», als Bindewort «wil»: In Hintergrund und Deutungen steht überall das Bindewort, sonst das Verb.
+WILL = re.compile(r"\b([Ww])ill\b")
+# Partizip ohne eindeutiges Hilfsverb davor («und bi füfzäh Täg bi ihm bliibe»)
+EINZELN = [("und bi füfzäh Täg bi ihm bliibe", "und bi füfzäh Täg bi ihm blibe")]
+MARKE = re.compile(r"(\[[^\]]*\]\{[\d,-]+\}|~[\d,-]+\([^)]*\))")
+
+
+def text(t, bindewort=False):
+    t = WILL.sub(lambda m: m.group(1) + ("il" if bindewort else "ott"), mundart.ersetze(t))
+    for alt, neu in EINZELN:
+        t = t.replace(alt, neu)
+    return t
+
+
+def auszeichnung(t):
+    """Vers mit Wortzuordnung («Wort{3} [zwei Wörter]{4,5}»): Aus einem Wort können zwei werden, aus zweien eines."""
+    if "{" not in t:
+        return text(t)
+    def verschmilz(m):
+        p, w = m.group(1), VERSCHMELZUNG.get((m.group(1).lower(), m.group(3)))
+        w = w[:1].upper() + w[1:] if p[:1].isupper() else w
+        return f"{w}{{{m.group(2)}}} [{m.group(4)}]{{{m.group(5)}}}" if m.group(4) else f"{w}{{{m.group(2)},{m.group(5)}}}"
+    t = re.sub(r"\b([Aa]|[Ii]|[Vv]o|[Zz]u)\{([\d,-]+)\} \[(s|eme) ([^\]]+)\]\{([\d,-]+)\}",
+               lambda m: verschmilz(m) if (m.group(1).lower(), m.group(3)) in VERSCHMELZUNG else m.group(0), t)
+    teile = MARKE.split(t)
+    for i, s in enumerate(teile):
+        if i % 2:
+            teile[i] = s if s.startswith("~") else text(s)
+        else:
+            teile[i] = re.sub(r"\b([Ii]ne (?:z )?[a-zäöü]+)(\{[\d,-]+\})", r"[\1]\2", text(s))
+    return "".join(teile)
+
+
+def felder(o, f, alles=False):
+    """Alle Mundart-Zeichenketten eines Datensatzes; in Übersetzungen sind Felder auf _de hochdeutsch."""
+    if isinstance(o, str):
+        return f(o)
+    if isinstance(o, list):
+        return [felder(v, f, alles) for v in o]
+    if isinstance(o, dict):
+        return {k: v if k in OHNE or (k.endswith("_de") and not alles) else felder(v, f, alles) for k, v in o.items()}
+    return o
+
+
+def zuordnung(alt, neu, rec):
+    """Zuordnung nachführen: gleiche Regeln; verschmilzt ein Verhältniswort mit dem Artikel, geht der Artikel ans Verhältniswort."""
+    E = rec["alignments"]
+    fehlt = []
+    for i, e in enumerate(E):
+        v = e["reference"]
+        if alt.get(v) == neu.get(v) or not e.get("target"):
+            continue
+        e["target"] = re.sub(r"\b([AaIi]) s$", r"\1s", text(e["target"]))
+        if "bliibe" in e["target"] and "bliibe" not in neu[v]:
+            e["target"] = e["target"].replace("bliibe", "blibe")
+        n = E[i + 1:i + 6]
+        for (p, a), w in VERSCHMELZUNG.items():
+            if e["target"].lower() == p and re.search(rf"\b{w}\b", neu[v], re.I) and re.search(rf"\b{p} {a}\b", alt[v], re.I):
+                for x in n:
+                    if x["reference"] == v and x.get("target") and (x["target"] == a or x["target"].startswith(a + " ")):
+                        x["target"] = w if x["target"] == a else x["target"][len(a) + 1:]
+                        e["target"] = w[:1].upper() + w[1:] if e["target"][:1].isupper() else w
+                        break
+    for e in E:
+        v = e["reference"]
+        if alt.get(v) != neu.get(v) and e.get("target") and any(s.strip() and s.strip() not in neu[v] for s in e["target"].split("…")):
+            fehlt.append((v, e["target"]))
+    return fehlt
+
+
+def quellen():
+    """Quelldateien: JSON mit gsw-Feldern und die älteren Python-Dateien (nur Zeilen in Mundart)."""
+    A = ROOT / "scripts/authoring"
+    def gsw(o, drin=False):
+        if isinstance(o, str):
+            return auszeichnung(o) if drin else o
+        if isinstance(o, list):
+            return [gsw(v, drin) for v in o]
+        if isinstance(o, dict):
+            return {k: v if k in OHNE else gsw(v, drin or k == "gsw" or k.endswith("_gsw")) for k, v in o.items()}
+        return o
+    for f in sorted([*A.glob("kernanalysen_daten/*.json"), *A.glob("zusammenfassungen_daten/*.json"), *A.glob("texte_daten/*/*.json")]):
+        if f.name.endswith(".de.json"):
+            continue
+        roh = f.read_text(encoding="utf-8")
+        alt = json.loads(roh)
+        neu = gsw(alt, f.name.endswith(".gsw.json"))
+        if neu != alt:
+            for einzug in (1, 2, None):   # Einzug der Datei beibehalten
+                if json.dumps(alt, ensure_ascii=False, indent=einzug).strip() == roh.strip():
+                    break
+            else:
+                einzug = 1
+            yield f, json.dumps(neu, ensure_ascii=False, indent=einzug) + ("\n" if roh.endswith("\n") else "")
+    mda = re.compile(r"\b(?:isch|hät|händ|nöd|gseit|öi|öis|vo|wänn|mir händ|söll)\b")
+    for f in sorted([*A.glob("*.py"), *A.glob("weiterdenken_daten/*.py"), *A.glob("buecher/*.py")]):
+        if f.name in ("mundart_angleichen.py", "nachtrag_handschriften_2026_12.py", "prozesse.py"):
+            continue
+        roh = f.read_text(encoding="utf-8")
+        def zeile(z):
+            if not mda.search(z):
+                return z
+            # nur Zeichenketten mit Mundart, damit hochdeutscher Text in derselben Zeile unberührt bleibt
+            return re.sub(r'"(?:[^"\\]|\\.)*"', lambda m: auszeichnung(m.group(0)) if mda.search(m.group(0)) else m.group(0), z)
+        neu = "\n".join(zeile(z) for z in roh.split("\n"))
+        if neu != roh:
+            yield f, neu
+
+
+def main(probe):
+    n = {"Quellen": 0, "Übersetzungen": 0, "Wortzuordnungen": 0, "Lokalisierungen": 0}
+    for f, neu in quellen():
+        n["Quellen"] += 1
+        if not probe:
+            f.write_text(neu, encoding="utf-8")
+    fehlt, verse = [], {}
+    for f in sorted((ROOT / "data/translations").glob("*GSW*.json")):
+        rec = json.loads(f.read_text(encoding="utf-8"))
+        neu = felder(rec, text)
+        for e in neu.get("decisions", []):   # Zitat im Entscheid wie der Vers
+            if "bliibe" in e.get("target", "") and "bliibe" not in neu["text_by_reference"].get(e.get("reference"), "bliibe"):
+                e["target"] = e["target"].replace("bliibe", "blibe")
+        verse[rec["id"]] = (rec["text_by_reference"], neu["text_by_reference"])
+        if neu != rec:
+            n["Übersetzungen"] += 1
+            if not probe:
+                _lib.write(f, neu)
+    for f in sorted((ROOT / "data/alignments").glob("*GSW*.json")):
+        rec = json.loads(f.read_text(encoding="utf-8"))
+        neu = json.loads(json.dumps(rec))
+        if rec["target_translation"] in verse:
+            fehlt += zuordnung(*verse[rec["target_translation"]], neu)
+        if neu != rec:
+            n["Wortzuordnungen"] += 1
+            if not probe:
+                _lib.write(f, neu)
+    for f in sorted((ROOT / "data/localizations/gsw-u-sd-chzh").glob("*.json")):
+        rec = json.loads(f.read_text(encoding="utf-8"))
+        wil = bool(re.match(r"(?:L10N-GSW-ZH-)?(?:BG|INT)-", f.name))
+        neu = {**rec, "fields": felder(rec["fields"], lambda t: text(t, wil), alles=True)}
+        if neu != rec:
+            n["Lokalisierungen"] += 1
+            if not probe:
+                _lib.write(f, neu)
+    print(", ".join(f"{k}: {v}" for k, v in n.items()))
+    print(f"Zuordnungen ohne Entsprechung im Vers: {len(fehlt)}")
+    for v, t in fehlt:
+        print("  ", v, t)
+
+
+if __name__ == "__main__":
+    main("--probe" in sys.argv)

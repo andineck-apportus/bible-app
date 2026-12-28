@@ -112,7 +112,7 @@ NOTES = [
                      "gwürkt ([[JER.1.1-JER.1.3]]). I die Ziit fallet de Zämebruch vo Assyrie, de Sieg vo "
                      "Babylon über Ägypte bi Karkemisch 605 v. Chr. ([[JER.46.2]]), di erscht Verschleppig 597 "
                      "v. Chr. und d Zerstörig vo de Stadt. Brief uf Tonscherbe us Lachisch stammed us de letschte "
-                     "Mönet vor em Fall; i eim heisst s, me passi uf d Füürzeiche vo Lachisch uuf, will me Aseka nöd "
+                     "Mönet vor em Fall; i eim heisst s, me passi uf d Füürzeiche vo Lachisch uuf, wott me Aseka nöd "
                      "gsäch – nach [[JER.34.7]] sind Lachisch und Aseka di letschte feschte Städt gsii. S Buech "
                      "verzellt sälber, wie de Jeremia sim Schriiber Baruch diktiert und d Rolle nach irer "
                      "Verbrännig erwiiteret nöi hät lah schriibe ([[JER.36.4]]; [[JER.36.32]]). Am Schluss "
@@ -439,7 +439,7 @@ NOTES = [
              "uncertain": "Traditionell wird s Buech als Bricht über Ereigniss vom 8. Jahrhundert v. Chr. gläse; "
                           "defür wird oft uf d Wort vo Jesus verwise. Vili Forscher läsed s als Lehrverzellig us "
                           "persischer oder hellenistischer Ziit, wäge späte Sprachforme, em Titel «Chönig vo "
-                          "Ninive» ([[JON.3.6]]), de Grössi vo de Stadt ([[JON.3.3]]) und will assyrischi Quälle "
+                          "Ninive» ([[JON.3.6]]), de Grössi vo de Stadt ([[JON.3.3]]) und wott assyrischi Quälle "
                           "kei Umkehr vo Ninive känned. Öb de Psalm [[JON.2.2-JON.2.9]] vo Aafang aa zum Buech "
                           "ghört hät, isch umstritte.",
              "terms": ["Jona: «Tuube»"]}},
@@ -677,7 +677,7 @@ NOTES = [
      "terms": [T("heb", "מַלְאָכִי", "Maleachi: «mein Bote»", "mal'achi"),
                T("heb", "פֶּחָה", "Statthalter", "pecha")],
      "gsw": {"topic": "De Maleachi: Strittgspröch i persischer Ziit",
-             "text": "Maleachi heisst «mi Bott»; öb das en Personename isch, isch unsicher, will s gliich Wort i "
+             "text": "Maleachi heisst «mi Bott»; öb das en Personename isch, isch unsicher, wott s gliich Wort i "
                      "[[MAL.3.1]] staat, und di griechisch Übersetzig git [[MAL.1.1]] mit «dur sin Bott» wider. S "
                      "Buech setzt en wider ufbaute Tempel mit Opferbetriib voruus ([[MAL.1.6-MAL.1.14]]) und en "
                      "Statthalter, hebräisch «pecha» ([[MAL.1.8]]), wie au de Haggai eine für Juda under persischer "

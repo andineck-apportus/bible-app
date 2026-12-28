@@ -91,7 +91,13 @@ _ZIEL_R4 = {"zügnis": "züügnis", "zügnisse": "züügnisse", "ellei": "elei",
             "voruussag": "vorussag", "voruussetze": "vorussetze", "voruusgsetzt": "vorusgsetzt",
             "chilelich": "chirchlich", "chilchlich": "chirchlich", "straaf": "straf",
             "düütsch": "tüütsch", "düütschi": "tüütschi", "düütsche": "tüütsche", "züridüütsch": "züritüütsch"}
-_ERGAENZT["2 (2026-12-28)"] = "deet böim abzele uusrächne zuekumft"   # aus der Prüfung von 3. Mose; «Berg» → «Bärg» (Regel 1.6) erst aufnehmen, wenn [[GEN.22.14]] angeglichen ist
+_ERGAENZT["2 (2026-12-28)"] = "deet böim abzele uusrächne zuekumft"   # aus der Prüfung von 3. Mose
+# Abgleich über alle Bücher nach der ersten Übersetzungsrunde: Formen, die das Regelwerk schon entscheidet
+_ERGAENZT["2 (2026-12-28, Abgleich)"] = ("brueder berg berge greber prophetegreber gescht reie reiefolg chünig ehner forcht schwer "
+                                         "mazedonie stah will bin")
+_ZIEL_ABGLEICH = {"brueder": "brüeder", "berg": "bärg", "berge": "bärge", "greber": "gräber", "prophetegreber": "prophetegräber",
+                  "gescht": "gäscht", "reie": "reihe", "reiefolg": "reihefolg", "chünig": "chönig", "ehner": "eher",
+                  "forcht": "furcht", "schwer": "schwär", "mazedonie": "makedonie", "stah": "staa", "will": "wott / wil", "bin": "bi"}
 _ZIEL_LEV = {"deet": "dört", "böim": "bäum", "abzele": "abzelle", "uusrächne": "usrächne", "zuekumft": "zuekunft"}
 _ZIEL = {
     "broot": "brot", "taag": "tag", "aabig": "abig", "raat": "rat", "schlaaf": "schlaf",
@@ -114,6 +120,7 @@ _ZIEL = {
 _ZIEL.update(_ZIEL_R3)
 _ZIEL.update(_ZIEL_R4)
 _ZIEL.update(_ZIEL_LEV)
+_ZIEL.update(_ZIEL_ABGLEICH)
 for _regel, _woerter in _ERGAENZT.items():
     for _w in _woerter.split():
         WORTLISTE.setdefault(_w, (_ZIEL[_w], _regel))
@@ -148,6 +155,23 @@ MUSTER = [
     (re.compile(r"\b(?:sinds|solls|isch's|hät's|gits)\b"), "Kleinwort angehängt", "1.11", "sind s, soll s"),
 ]
 
+# Abgleich 2026-12-28 (docs/ZUERITUEUETSCH.md): eindeutige Wortgrenzen, Zusammenziehungen und das Partizip «blibe».
+# (Muster, Ersatz, Regel, Vorschlag); gemeldet von pruefe() und angewendet von ersetze()
+_PERFEKT = r"(?:isch|sind|seig|seiged|bisch|(?<=\bich )bi(?! (?:öi|öine|ihm|ine|dir|ire)\b)|wäred|wär)"   # «bi» allein ist meist das Verhältniswort
+_INFINITIV = r"(?:söll\w*|söled|sölid|wird|wirsch|wärded|wott|wele|wänd|cha|chan|chasch|chönd|chöne|chönnt\w*|mues|muesch|müend|müese|la|laa|laat|lönd|z|möcht\w*|darf|dörf\w*|sött\w*|würd\w*|zum|am)"
+ABGLEICH = [
+    (re.compile(r"\b([Ii])nez(?=(?:gaa|choo|bringe|fahre|luege)\b)"), r"\1ne z ", "2 Richtungswörter", "ine z gaa"),
+    (re.compile(r"\b([Ii])ne(?!nand|rlich|z(?:gaa|choo|bringe|fahre|luege)\b)(?=[a-zäöü]{3,})"), r"\1ne ", "2 Richtungswörter", "ine gaa, ine choo (getrennt)"),
+    (re.compile(r"\b([Vv]o|[Zz]u|[Aa]|[Ii]) eme\b"), lambda m: {"vo": "vomene", "zu": "zumene", "a": "amene", "i": "imene"}[m.group(1).lower()] if m.group(1).islower()
+        else {"vo": "Vomene", "zu": "Zumene", "a": "Amene", "i": "Imene"}[m.group(1).lower()], "2 Artikel", "vomene, zumene, amene, imene"),
+    (re.compile(r"\bnere\b"), "ere", "2 Artikel", "vo ere, i ere, zu ere"),
+    (re.compile(r"\b([Ii])n ere (?=(?:[a-zäöü]+ )?[A-ZÄÖÜ])"), r"\1 ere ", "2 Artikel", "i ere"),
+    (re.compile(r"\b([Aa]) s(?= [A-Za-zÄÖÜäöü«‹])"), r"\1s", "2 Artikel", "as (an das), is (in das)"),
+    (re.compile(r"\b([Ii]) s(?= [A-ZÄÖÜ])"), r"\1s", "2 Artikel", "as (an das), is (in das)"),
+    (re.compile(r"\bbliibe(?= " + _PERFEKT + r"\b)"), "blibe", "2 Partizip", "blibe (geblieben), bliibe (bleiben)"),
+    (re.compile(r"\b(" + _PERFEKT + r"\b(?:(?!\b" + _INFINITIV + r"\b)[^.,;:!?«»‹›–]){1,80}?\b)bliibe\b"), r"\1blibe", "2 Partizip", "blibe (geblieben), bliibe (bleiben)"),
+]
+
 _GLEIT = re.compile(r"\b([Ww]o|[Ww]ie|[Zz]ue|[Cc]ha) (er|es|em|en)\b")
 _GLEIT_ZUVIEL = re.compile(r"\b([Ww]o|[Ww]ie)n (ich|si|me|mer|ir)\b")
 
@@ -167,6 +191,8 @@ def ersetze(text):
     text = _WORT.sub(wort, text)
     text = _GLEIT.sub(lambda m: m.group(1) + "n " + m.group(2), text)
     text = _GLEIT_ZUVIEL.sub(lambda m: m.group(1) + " " + m.group(2), text)
+    for rx, neu, _, _ in ABGLEICH:
+        text = rx.sub(neu, text)
     return text
 
 _WORT = re.compile(r"[A-Za-zÄÖÜäöüÀ-ÿ]+")
@@ -194,6 +220,9 @@ def pruefe(text):
                 continue  # «Sprach», «War» als Nomen; Präteritum am Satzanfang fängt die getrennte Prüfung
             funde.append((w, regel, neu))
     for rx, was, regel, neu in MUSTER:
+        for m in rx.finditer(text or ""):
+            funde.append((m.group(0), regel, neu))
+    for rx, _, regel, neu in ABGLEICH:
         for m in rx.finditer(text or ""):
             funde.append((m.group(0), regel, neu))
     return funde

@@ -96,6 +96,10 @@ with tempfile.TemporaryDirectory() as t:
     (o / "ACT-002.json").write_text('[{"suffix')
     os.environ["BIBLE_KAPITEL"] = "ACT-001"
     assert [f.name for f, _ in _lib.eigene_dateien(o)] == ["ACT-001.json"]
+    # Nach einer Anmerkung ohne Abstand kleben keine Wörter zusammen; nach dem öffnenden Anführungszeichen kommt keiner dazu
+    assert _lib.parse("Und{1} ~2(Grund)[wenn]{3} er{4} kam{5}, ~6(x)ging{7} er{4}.")[0] == "Und wenn er kam, ging er."
+    assert _lib.parse("«~1(x)[Du]{2}, ~3(x), sagte{4} er{5}~6(y).»")[0] == "«Du,, sagte er.»"
+    assert _lib.parse("er{1}: «~2(x) [Willst du]{3}?»")[0] == "er: «Willst du?»"
     del os.environ["BIBLE_KAPITEL"]
     try:
         list(_lib.eigene_dateien(o))

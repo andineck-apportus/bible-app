@@ -96,7 +96,7 @@ REFLECTIONS = [
      "question_de": "Wie wirken Bilder von Untergang und neuer Welt auf Menschen, die bedrängt sind?",
      "note_de": "Die Offenbarung richtet sich an sieben Gemeinden in Kleinasien ([[REV.1.4]]) und endet mit dem Bild einer neuen Stadt ([[REV.21.1-REV.21.4]]).",
      "gsw": {"question_de": "Wie würked Bilder vo Undergang und nöier Wält uf Mänsche, wo bedrängt sind?",
-             "note_de": "D Offebarig richtet sich a sibe Gmeinde z Chliiasie ([[REV.1.4]]) und hört mit em Bild vo nere nöie Stadt uf ([[REV.21.1-REV.21.4]])."}},
+             "note_de": "D Offebarig richtet sich a sibe Gmeinde z Chliiasie ([[REV.1.4]]) und hört mit em Bild vo ere nöie Stadt uf ([[REV.21.1-REV.21.4]])."}},
 ]
 
 RECEPTIONS = [
@@ -165,7 +165,7 @@ RECEPTIONS = [
      "sources_de": ["Irenäus, Gegen die Häresien 3,11,8", "Tatian, Diatessaron"],
      "confidence": "high",
      "gsw": {"period_de": "2. Jahrhundert",
-             "text_de": "De Tatian hät di vier Evangelie zu nere einzige fortlaufende Gschicht verbunde (Diatessaron), wo i de syrischsprachige Chile bis is 5. Jahrhundert de gebrüüchlich Evangelietext gsii isch. De Irenäus vo Lyon dagäge hät begründet, wieso s gnau vier Evangelie müend sii, und si mit de vier Läbewäse vor em Thron vo Gott vergliche ([[REV.4.7]]); drus sind d Sinnbilder vo de Evangelischte entstande (Mänsch, Löi, Stier, Adler), wo mer spöter andersch zueordnet hät als de Irenäus."}},
+             "text_de": "De Tatian hät di vier Evangelie zu ere einzige fortlaufende Gschicht verbunde (Diatessaron), wo i de syrischsprachige Chile bis is 5. Jahrhundert de gebrüüchlich Evangelietext gsii isch. De Irenäus vo Lyon dagäge hät begründet, wieso s gnau vier Evangelie müend sii, und si mit de vier Läbewäse vor em Thron vo Gott vergliche ([[REV.4.7]]); drus sind d Sinnbilder vo de Evangelischte entstande (Mänsch, Löi, Stier, Adler), wo mer spöter andersch zueordnet hät als de Irenäus."}},
     {"id": "RCPT-ALL-0012", "subject": "SUM-GROUP-07", "tradition": "liturgy", "period_de": "seit der Alten Kirche, bis heute",
      "text_de": "In vielen Kirchen wird die Apostelgeschichte in der Osterzeit gelesen; in der römisch-katholischen Leseordnung bildet sie von Ostern bis Pfingsten die erste Lesung der Sonntage und Werktage.",
      "sources_de": ["Römisches Messlektionar, Osterzeit"],
@@ -189,7 +189,7 @@ RECEPTIONS = [
      "sources_de": ["Eusebius, Kirchengeschichte 7,25", "Martin Luther, Vorrede auf die Offenbarung (1522)"],
      "confidence": "high",
      "gsw": {"period_de": "3. Jahrhundert; 1522",
-             "text_de": "De Dionysius vo Alexandria hät Sprach und Stil vo de Offebarig mit em Johannesevangelium vergliche und gfolgeret, si stammi vo me andere Johannes. I de öschtliche Chile isch d Offebarig lang umstritte bliibe; de Martin Luther hät 1522 i sinere Vorred au Zwiifel a ire gäussert."}},
+             "text_de": "De Dionysius vo Alexandria hät Sprach und Stil vo de Offebarig mit em Johannesevangelium vergliche und gfolgeret, si stammi vo me andere Johannes. I de öschtliche Chile isch d Offebarig lang umstritte blibe; de Martin Luther hät 1522 i sinere Vorred au Zwiifel a ire gäussert."}},
 ]
 
 # Quellenprüfung (docs/QUELLENPRUEFUNG.md)

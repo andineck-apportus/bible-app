@@ -411,12 +411,12 @@ DEC_GSW = [
  ("RUT.1.6", "Brot", "literal", "לָחֶם", None, ["Ässe"],
   "Wortspiil: D Hungersnot isch usgrächnet z Betlehem gsii, hebräisch «Huus vom Brot» (בֵּית לֶחֶם)."),
  ("RUT.1.8", "Tröii", "interpretive", "חֶסֶד", None, ["Güeti", "Liebi"],
-  "חֶסֶד isch es Leitwort vom Buech ([[RUT.2.20]], [[RUT.3.10]]): verlässlichi Zuewändig i nere Beziehig, wo über das usegaat, wo me "
+  "חֶסֶד isch es Leitwort vom Buech ([[RUT.2.20]], [[RUT.3.10]]): verlässlichi Zuewändig i ere Beziehig, wo über das usegaat, wo me "
   "schuldig isch. Kei Wort deckt das ganz ab; da staat überall «Tröii», damit me d Widerholig gseht."),
  ("RUT.1.8", "erwiise", "literal", "יַעַשׂ", "mache", None,
   "D Tokens folged da em Qere (i MACULA als Qere markiert). Gschribe isch nach de masoretische Randaagab e lengeri Form; d Bedüütig "
   "änderet nöd. S Ketiv sälber isch i de Date nöd enthalte."),
- ("RUT.1.9", "Rue", "literal", "מְנוּחָה", None, ["es Daheim"], "Gmeint isch es gsicherets Läbe i nere nöie Ehe; vgl. [[RUT.3.1]]."),
+ ("RUT.1.9", "Rue", "literal", "מְנוּחָה", None, ["es Daheim"], "Gmeint isch es gsicherets Läbe i ere nöie Ehe; vgl. [[RUT.3.1]]."),
  ("RUT.1.12", "z alt für en Maa", "adapted", "מִהְיוֹת לְאִישׁ", "z alt, zum für en Maa z sii", ["z alt zum Hürate"],
   "הָיָה לְאִישׁ isch e Wändig für s Ghürate-Sii; gliich i [[RUT.1.13]]."),
  ("RUT.1.13", "zruggbhalte", "interpretive", "תֵּעָגֵנָה", None, ["abschliesse", "elei bliibe"],
@@ -424,7 +424,7 @@ DEC_GSW = [
   "hürate, עֲגוּנָה."),
  ("RUT.1.13", "bitterer als für öi", "interpretive", "מַר מְאֹד מִכֶּם", None, ["es isch mir wäge öi sehr bitter"],
   "מִן cha vergliiche («meh als öi») oder de Grund aagää («wäge öi»). Beides isch grammatisch möglich."),
- ("RUT.1.14", "feschtghebt", "literal", "דָּבְקָה", None, ["isch bi ire bliibe"],
+ ("RUT.1.14", "feschtghebt", "literal", "דָּבְקָה", None, ["isch bi ire blibe"],
   "S gliich Verb staat i [[GEN.2.24]] für s Aahange vom Maa a sini Frau; vgl. au [[RUT.2.8]] und [[RUT.2.23]]."),
  ("RUT.1.15", "ire Götter", "interpretive", "אֱלֹהֶיהָ", None, ["irem Gott"],
   "אֱלֹהִים isch e Mehrzahlform und cha ein Gott oder mehreri Götter meine. Im Muul vo de Noomi über Moab liit «Götter» nöch; di gliich "
@@ -614,7 +614,7 @@ UNITS = [
   "Ein Stammbaum in zehn Gliedern verbindet Perez, den Sohn Judas und Tamars, über Boas und Obed mit David."),
 ]
 UNITS_GSW = {
- "TU-RUT-001-001-022": ("Leer zrugg us Moab", "I nere Hungersnot zieht e Familie vo Betlehem uf Moab. D Noomi verliert Maa und Söhn und chunnt zrugg. Iri moabitischi Schwigertochter Rut laat sich nöd abwiise und gaat mit ere; z Betlehem bittet d Noomi d Fraue, ere nüme Noomi, sondern «Mara», di Bitter, z säge."),
+ "TU-RUT-001-001-022": ("Leer zrugg us Moab", "I ere Hungersnot zieht e Familie vo Betlehem uf Moab. D Noomi verliert Maa und Söhn und chunnt zrugg. Iri moabitischi Schwigertochter Rut laat sich nöd abwiise und gaat mit ere; z Betlehem bittet d Noomi d Fraue, ere nüme Noomi, sondern «Mara», di Bitter, z säge."),
  "TU-RUT-001-001-005": ("Hungersnot und Tod z Moab", "Wäg ere Hungersnot zieht de Elimelech mit de Noomi und de Söhn uf Moab. De Elimelech stirbt; d Söhn hürated Moabiterinne und sterbed öppe zäh Jahr spöter au. D Noomi bliibt ohni Maa und Chind zrugg."),
  "TU-RUT-001-006-018": ("Wo du anegaasch", "D Noomi wott iri Schwigertöchtere heischicke. D Orpa chehrt um, d Rut aber bindet sich mit eme Schwuer a d Noomi, ires Volk und ire Gott."),
  "TU-RUT-001-019-022": ("Säged mir Mara", "Z Betlehem chlagt d Noomi, JHWH heb si leer zruggbracht. Si chömed am Aafang vo de Gerschteernte aa."),

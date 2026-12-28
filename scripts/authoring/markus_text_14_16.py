@@ -533,7 +533,7 @@ ALTS = [
   {"R1": [("λεμὰ", "lema", "aramäischi Form")], "R2": [("λαμὰ", "lama", None)], "R3": [("λιμὰ", "lima", None)]},
   ["λεμά entspricht dem Aramäischen, λαμά eher dem Hebräischen von [[PSA.22.1]]; die Abschreiber haben die fremden Wörter unterschiedlich umschrieben und teils an [[MAT.27.46]] angeglichen.",
    "Laut der automatischen Zuordnung lesen 01 und 04 λεμα, 03, 05 und 059 λαμα (059 teils beschädigt), 02 λιμα; 032 ist hier nicht erhalten. Im erfassten Wortlaut von 05 und 059 steht ausserdem ηλει statt ελωι (wie in Matthäus)."],
-  ["λεμά entspricht em Aramäische, λαμά ehner em Hebräische vo [[PSA.22.1]].",
+  ["λεμά entspricht em Aramäische, λαμά eher em Hebräische vo [[PSA.22.1]].",
    "Nach de automatische Zueornig läsed 01 und 04 λεμα, 03, 05 und 059 λαμα, 02 λιμα. Im erfasste Wortluut vo 05 und 059 staat ussertem ηλει statt ελωι."]),
  ("VAR-SBLGNTAPP-MRK-015-039-01:R2", "MRK.15.39", "dass er so verschied", "dass er so schrie und verschied", "dass er eso gstorbe isch", "dass er eso gschroue hät und gstorbe isch", "gering",
   "Der Zusatz κράξας («schreiend») verbindet die Beobachtung des Hauptmanns mit dem Schrei in [[MRK.15.37]].", "De Zuesatz κράξας («schreiend») verbindet das, was de Hauptmaa gseht, mit em Schrei i [[MRK.15.37]].",

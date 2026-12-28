@@ -484,7 +484,7 @@ DEC_GSW = [
  ("MAT.27.50", "de Geischt", "traditional", "ἀφῆκεν τὸ πνεῦμα", "de Geischt loslaa", ["isch gstorbe"],
   "Umschriibig vom Sterbe: «de Geischt ufgää»."),
  ("MAT.27.53", "nach sinere Uferweckig", "interpretive", "μετὰ τὴν ἔγερσιν αὐτοῦ", None, None,
-  "Cha zu «usechoo» oder zu «inegange» ghöre; s Erschiine i de Stadt chunnt so nach de Uferweckig vo Jesus."),
+  "Cha zu «usechoo» oder zu «ine gange» ghöre; s Erschiine i de Stadt chunnt so nach de Uferweckig vo Jesus."),
  ("MAT.27.54", "de Sohn vo Gott", "interpretive", "θεοῦ υἱὸς", None, ["Gottes Sohn", "en Sohn vo Gott"],
   "Ohni Artikel: beides möglich. Antwort uf de Spott i [[MAT.27.40]] und [[MAT.27.43]]; redaktionelle Entscheid."),
  ("MAT.27.58", "isch zum Pilatus härechoo", "literal", "προσελθὼν τῷ Πιλάτῳ", None, ["isch zum Pilatus gange"],

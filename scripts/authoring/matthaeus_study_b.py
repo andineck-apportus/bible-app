@@ -627,7 +627,7 @@ BACKGROUND = [
   ["MAT.3.11", "MAT.11.3-MAT.11.6", "PSA.118.26", "ISA.35.5-ISA.35.6", "ISA.26.19", "ISA.61.1"], ["Qumran, 4Q521 Fragment 2, Kolumne 2"],
   [("grc", "ὁ ἐρχόμενος", "der Kommende")],
   "De «Kommendi» und d Zeiche vo de Heilsziit",
-  "De Johannes hät en «Kommende» aagchündet, wo stercher isch als er ([[MAT.3.11]]); «wo chunnt im Name vom Herr» staat i [[PSA.118.26]] und wird bim Iizug in Jerusalem grüeft ([[MAT.21.9]]). D Antwort vo Jesus nimmt Verheissige us em Jesaja uf ([[ISA.35.5-ISA.35.6]]; [[ISA.26.19]]; [[ISA.61.1]]). En Text us Qumran (4Q521) verbindet ähnlichi Zeiche mit em Messias: Himmel und Erde wärded uf «sin Gsalbte» lose, und de Herr werdi Verwundeti heile, Toti läbig mache und de Arme e gueti Botschaft bringe. D Antwort a de Johannes bewegt sich dämit in ere bekannte Erwartig.",
+  "De Johannes hät en «Kommende» aagchündet, wo stercher isch als er ([[MAT.3.11]]); «wo chunnt im Name vom Herr» staat i [[PSA.118.26]] und wird bim Iizug in Jerusalem grüeft ([[MAT.21.9]]). D Antwort vo Jesus nimmt Verheissige us em Jesaja uf ([[ISA.35.5-ISA.35.6]]; [[ISA.26.19]]; [[ISA.61.1]]). En Text us Qumran (4Q521) verbindet ähnlichi Zeiche mit em Messias: Himmel und Erde wärded uf «sin Gsalbte» lose, und de Herr werdi Verwundeti heile, Toti läbig mache und de Arme e gueti Botschaft bringe. D Antwort a de Johannes bewegt sich dämit i ere bekannte Erwartig.",
   "4Q521 isch nu stuckwiis erhalte; wär dört heilt und Toti uferweckt (Gott sälber oder sin Gsalbte), isch umstritte.",
   ["de Kommendi"]),
  ("BG-MAT-2016", U(11, 7, 15), "MAT.11.14", READERS, "probable", "Die Erwartung des Elija",

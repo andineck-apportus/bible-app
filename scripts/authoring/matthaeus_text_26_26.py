@@ -159,7 +159,7 @@ GSW = {
  "MAT.26.40": "Und{1} [er chunnt]{2} [zu]{3} [de Jünger]{4,5} und{6} [findt]{7} [si]{8} [am Schlafe]{9}, und{10} [er seit]{11} [zum]{12} [Petrus]{13}: «[So]{14} [händ ir]{16} s [nöd]{15} [gschafft]{16}, [e einzigi]{17} [Stund]{18} [mit]{20} [mir]{21} [wach z bliibe]{19}?",
  "MAT.26.41": "[Wached]{1} und{2} [bätted]{3}, [damit]{4} [ir]{6} [nöd]{5} [i]{7} [Versuechig]{8} [chömed]{6}! [De Geischt]{9,11} isch [zwar]{10} [willig]{12}, [aber]{14} [s Fleisch]{13,15} [isch schwach]{16}.»",
  "MAT.26.42": "[Wider]{1} [isch er]{4} [zum zweite Mal]{2,3} [gange]{4}, [hät bätet]{5} und [gseit]{6}: «[Min]{8} [Vatter]{7}, [wänn]{9} [das]{12} [nöd]{10} [cha]{11} [verbiigaa]{13}, [ohni dass]{14,15} [ich]{17} [s]{16} [trinke]{17}, dänn [söll]{18} [din]{21} [Wille]{19,20} [gscheh]{18}.»",
- "MAT.26.43": "Und{1} [won er]{2} [wider]{3} [choo isch]{2}, [hät er]{4} [si]{5} [schlafend]{6} [aatroffe]{4}; [iri]{9} [Auge]{10,11} [sind]{7} [nämli]{8} [schwer]{12} [gsii]{7}.",
+ "MAT.26.43": "Und{1} [won er]{2} [wider]{3} [choo isch]{2}, [hät er]{4} [si]{5} [schlafend]{6} [aatroffe]{4}; [iri]{9} [Auge]{10,11} [sind]{7} [nämli]{8} [schwär]{12} [gsii]{7}.",
  "MAT.26.44": "Und{1} [er hät]{2} [si]{3} [la sii]{2}, [isch]{5} [wider]{4} [gange]{5} und [hät]{6} [zum dritte Mal]{7,8} [bätet]{6} und [nomal]{13} [di gliiche]{9,10} [Wort]{11} [gseit]{12}.",
  "MAT.26.45": "[Dänn]{1} [chunnt er]{2} [zu]{3} [de Jünger]{4,5} und{6} [seit]{7} [zu ine]{8}: «[Schlafed ir]{9} [immer no]{10,11} und{12} [ruehed öi uus]{13}? [Lueg]{14}, [d Stund]{16,17} [isch nöch]{15}, und{18} [de Mänschesohn]{19-22} [wird]{23} [i]{24} [d Händ]{25} [vo Sünder]{26} [usgliferet]{23}.",
  "MAT.26.46": "[Stönd uuf]{1}, [mir gönd]{2}! [Lueg]{3}, [dä, wo]{5} [mich]{7} [usliferet]{6}, [isch nöch]{4}.»",
@@ -670,7 +670,7 @@ NOTES_DE = [
   "ein Hahnenschrei statt zwei ([[MAT.26.34]], [[MAT.26.75]]), «Nazoräer» ([[MAT.26.71]]) statt «Nazarener»."),
  ("Bezug zum Vaterunser: Das zweite Gebet in Getsemani ([[MAT.26.42]]) hat wörtlich dieselbe Bitte wie [[MAT.6.10]] "
   "(γενηθήτω τὸ θέλημά σου); die Wiedergabe ist auf die bestehende Übersetzung von [[MAT.6.5]]–[[MAT.6.15]] abgestimmt "
-  "(«dein Wille geschehe» bzw. Mundart «diin Wile söll gschee», hier «söll diin Wile gschee»), ebenso «Versuchung» in [[MAT.26.41]] (vgl. [[MAT.6.13]])."),
+  "(«dein Wille geschehe» bzw. Mundart «diin Wile söll gscheh», hier «söll diin Wile gscheh»), ebenso «Versuchung» in [[MAT.26.41]] (vgl. [[MAT.6.13]])."),
  ("Erzählweise und Redegrenzen: Das erzählende Präsens (λέγει «sagt») ist beibehalten. ὅτι vor direkter Rede ist nicht eigens "
   "übersetzt. Anführungszeichen sind eine Entscheidung der Übersetzung; in [[MAT.26.56]] lässt sie die Rede Jesu bis "
   "«erfüllt würden» laufen (die andere Möglichkeit steht in decisions)."),

@@ -128,7 +128,7 @@ GSW = {
  "JON.3.10": "Und{1} [Gott]{3,4} [hät gseh]{2}, [was si gmacht händ]{6,7}: [dass]{8} [si umgchehrt sind]{9} [vo]{10} [irem]{12} [böse]{13,14} [Wäg]{11}. Da{15} [hät s]{16} [Gott]{17,18} [gröit]{16} [wäge]{19,20} [em Unheil]{21}, [won]{22} [er gseit hät]{23}, [er well s]{24,25} [ine]{26,27} [aatue]{24,25}, und{28} [er hät s]{30} [nöd]{29} [gmacht]{30}. ~5(" + OBJ_G + ")",
  # ------------------------------------------------------------ Kapitel 4
  "JON.4.1": "Das aber{1} [isch]{2} [em Jona]{3,4} [bös]{2} [vorchoo]{2}, [en grosse]{6} [Ärger]{5}, und{7} [er isch wüetend worde]{8-10:idiom}.",
- "JON.4.2": "Und{1} [er hät]{2} [zu]{3} [JHWH]{4} [bättet]{2} und{5} [gseit]{6}: «[Ach]{7}, [JHWH]{8}, han ich [das]{11} [nöd]{10} [gseit]{12,13}, [wo]{14} [ich no]{16} [i]{17} [mim]{19} [Land]{18} [gsii bin]{15}? [Drum]{20,21} [bi ich]{22} [zerscht]{22} [uf]{26} [Tarschisch]{25} [gflüchtet]{23,24}; [dänn]{27} [ich han gwüsst]{28}, [dass]{29} [du]{30} [en gnädige]{32} und{33} [barmherzige]{34} [Gott]{31} bisch, [langsam]{35} [zum Zorn]{36} und{37} [riich]{38} [a Tröii]{39}, und{40} [dass dich]{41} [s]{42,43} [Unheil]{44} [röit]{41}. ~9(" + Q_G + ")",
+ "JON.4.2": "Und{1} [er hät]{2} [zu]{3} [JHWH]{4} [bättet]{2} und{5} [gseit]{6}: «[Ach]{7}, [JHWH]{8}, han ich [das]{11} [nöd]{10} [gseit]{12,13}, [wo]{14} [ich no]{16} [i]{17} [mim]{19} [Land]{18} [gsii bi]{15}? [Drum]{20,21} [bi ich]{22} [zerscht]{22} [uf]{26} [Tarschisch]{25} [gflüchtet]{23,24}; [dänn]{27} [ich han gwüsst]{28}, [dass]{29} [du]{30} [en gnädige]{32} und{33} [barmherzige]{34} [Gott]{31} bisch, [langsam]{35} [zum Zorn]{36} und{37} [riich]{38} [a Tröii]{39}, und{40} [dass dich]{41} [s]{42,43} [Unheil]{44} [röit]{41}. ~9(" + Q_G + ")",
  "JON.4.3": "[Und jetzt]{1,2}, [JHWH]{3}, [nimm]{4} [doch]{5} [mis]{8} [Läbe]{7} [vo]{9} [mir]{10}; [dänn]{11} [min]{14} [Tod]{13} [isch]{12} [besser]{12} [als]{15} [mis]{17} [Läbe]{16}.» ~6(" + OBJ_G + ")",
  "JON.4.4": "Und{1} [JHWH]{3} [hät gseit]{2}: «[Isch es rächt]{4,5}, dass [du]{7,8} [wüetend bisch]{6}?»",
  "JON.4.5": "Und{1} [de Jona]{3} [isch]{2} [us]{4} [de]{5} [Stadt]{6} [usegange]{2} und{7} [hät sich]{8} [östlich]{9,10} [vo de Stadt]{11,12} [anegsetzt]{8}. Und{13} [er hät]{14} [sich]{15,16} [dört]{17} [e Hütte]{18} [baut]{14} und{19} [isch]{20} [drunder]{21,22} [im]{23} [Schatte]{24} [gsässe]{20}, [bis]{25,26} [er gseht]{27}, [was]{28} [i]{30} [de Stadt]{31} [passiert]{29}.",
@@ -506,7 +506,7 @@ DEC_GSW = [
  ("JON.4.8", "heisse", "interpretive", "חֲרִישִׁית", None, ["schwüele"], "S Wort isch suscht nöd belegt; d Bedüütig «heiss, sängig» isch erschlosse."),
  ("JON.4.10", "häsch Mitleid", "interpretive", "חַסְתָּ", None, ["es tuet dir leid um", "du schonsch"],
   "חוּס heisst «Mitleid ha, verschone»; s gliich Verb staat i de Gägefraag vo Gott [[JON.4.11]]."),
- ("JON.4.10", "i ere Nacht", "adapted", "בִּן לַיְלָה", "Sohn vo nere Nacht", None, "S Hebräisch drückt Herkunft und Alter mit «Sohn» uus."),
+ ("JON.4.10", "i ere Nacht", "adapted", "בִּן לַיְלָה", "Sohn vo ere Nacht", None, "S Hebräisch drückt Herkunft und Alter mit «Sohn» uus."),
  ("JON.4.10", "zgrund gange isch", "literal", "אָבָד", None, None, "S gliich Verb wie «zgrund gaa» i [[JON.1.6]], [[JON.1.14]] und [[JON.3.9]]."),
  ("JON.4.11", "Mitleid haa", "interpretive", "אָחוּס", None, None,
   "De Satz hät keis Fragewort; dass er e Fraag isch, ergit sich us em Zämehang. S Buech hört mit dere Fraag uuf; e Antwort vom Jona wird nöd "

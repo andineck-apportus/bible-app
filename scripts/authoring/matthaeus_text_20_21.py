@@ -153,7 +153,7 @@ GSW = {
  "MAT.20.29": "Und{1} [wo]{2} [si]{3} [vo]{4} [Jericho]{5} [furtgange sind]{2}, [isch]{6} [ihm]{7} [e grossi]{9} [Mängi]{8} [nachegange]{6}.",
  "MAT.20.30": "Und{1} [lueg]{2}: [Zwei]{3} [Blindi]{4} [sind]{5} [am]{6,7} [Wäg]{8} [gsässe]{5}; [wo si ghört händ]{9}, [dass]{10} [Jesus]{11} [verbiichunnt]{12}, [händ si gschroue]{13}: «[Herr]{15}, [häb Erbarme]{16} [mit öis]{17}, [du Sohn]{18} [vom David]{19}!» ~14(λέγοντες «sägend» leitet d direkt Red ii)",
  "MAT.20.31": "[D Mängi]{1,3} [hät]{4} [si]{5} [aber]{2} [aagfahre]{4}, [si söled]{6} [still sii]{7}; [si]{8} [händ]{11} [aber]{9} [no lüüter]{10} [gschroue]{11}: «[Herr]{13}, [häb Erbarme]{14} [mit öis]{15}, [du Sohn]{16} [vom David]{17}!» ~12(λέγοντες «sägend» leitet d direkt Red ii)",
- "MAT.20.32": "Und{1} [Jesus]{3,4} [isch staa bliibe]{2}, [hät]{5} [si]{6} [grüeft]{5} und{7} [gseit]{8}: «[Was]{9} [wänd ir]{10}, [dass ich]{11} [für öi]{12} [mache]{11}?»",
+ "MAT.20.32": "Und{1} [Jesus]{3,4} [isch staa blibe]{2}, [hät]{5} [si]{6} [grüeft]{5} und{7} [gseit]{8}: «[Was]{9} [wänd ir]{10}, [dass ich]{11} [für öi]{12} [mache]{11}?»",
  "MAT.20.33": "[Si säged]{1} [zu ihm]{2}: «[Herr]{3}, [dass]{4} [öisi]{8} [Auge]{6,7} [ufgönd]{5}!»",
  "MAT.20.34": "[Da]{2} [hät]{1} [Jesus]{3,4} [Erbarme ghaa]{1} und [hät]{5} [iri]{8} [Auge]{6,7} [aaglanget]{5}, und{9} [grad]{10} [händ si wider gseh]{11}, und{12} [si sind]{13} [ihm]{14} [nachegange]{13}.",
  # ------------------------------------------------------------ Kapitel 21
@@ -414,7 +414,7 @@ DEC_GSW = [
  ("MAT.21.42", "zum Eckstei", "interpretive", "εἰς κεφαλὴν γωνίας", "zum Chopf vo de Egge", ["zum Schlussstei"], "Zitat us [[PSA.118.22]]–[[PSA.118.23]]."),
  ("MAT.21.43", "eme Volk", "interpretive", "ἔθνει", None, ["ere Nation"],
   "Wär das Volk isch, seit de Text nöd; d Düütige gönd usenand (d Gmeind us Jude und Nichtjude, e neui Füerig für Israel, alli, wo Frücht bringed). E Verwerfig vom jüdische Volk als ganzem staat nöd im Text."),
- ("MAT.21.44", "verschmätteret", "adapted", "συνθλασθήσεται", "zerschlage", None, "Aaklang a [[ISA.8.14]]–[[ISA.8.15]] und [[DAN.2.34]]–[[DAN.2.35]]. De Vers fehlt i eme Teil vo de Überliferig (lueg d Alternative)."),
+ ("MAT.21.44", "verschmätteret", "adapted", "συνθλασθήσεται", "zerschlage", None, "Aaklang a [[ISA.8.14]]–[[ISA.8.15]] und [[DAN.2.34]]–[[DAN.2.35]]. De Vers fehlt imene Teil vo de Überliferig (lueg d Alternative)."),
 ]
 
 AUTO = "Laut der automatischen Zuordnung"
@@ -607,8 +607,8 @@ NOTES_DE = [
   "Handschriften werden mit ihren Gregory-Aland-Nummern genannt (01 Sinaiticus, 03 Vaticanus, 04 Ephraemi, 05 Bezae, "
   "032 Washingtonianus, 𝔓45). Wo die automatische Zuordnung einer Handschrift «andere Lesart» oder «nicht erhalten» "
   "zuweist, ist der Wortlaut der Transkription genannt oder die Unsicherheit benannt."),
- ("Einheitliche Begriffe für das ganze Matthäusevangelium: «das Reich der Himmel» (Mundart «s Riich vo de Himel»), "
-  "«das Reich Gottes» («s Riich vo Gott»), «der Menschensohn» («de Mänschesohn»), «Amen, ich sage euch» («Amen, ich säg eu»), "
+ ("Einheitliche Begriffe für das ganze Matthäusevangelium: «das Reich der Himmel» (Mundart «s Riich vo de Himmel»), "
+  "«das Reich Gottes» («s Riich vo Gott»), «der Menschensohn» («de Mänschesohn»), «Amen, ich sage öi» («Amen, ich säg öi»), "
   "ἰδού «siehe» («lueg»), εὐθέως/εὐθύς «sogleich» («grad»), τότε «da» («dänn»), Hohepriester, Schriftgelehrte, Älteste, "
   "Pharisäer, die Erfüllungsformel «damit erfüllt würde, was … durch den Propheten gesagt ist» («damit erfüllt wird, was … "
   "dur de Prophet gseit worden isch»). Gleiche griechische Wendungen sind möglichst wie in der Markus-Übersetzung "
