@@ -24,7 +24,7 @@ function damalsHtml(s,k){
   const b=s.book,B=KON(s),ks=versesOf(s),e=epocheVon(b),im=(x,c,v)=>x.chapter===`${b}.${c}`&&x.from<=v&&x.to>=v;
   const alle=(B.bg||[]).filter(x=>ks.some(q=>im(x,q.c,q.v))),hier=k?alle.filter(x=>im(x,k.c,k.v)&&!x.wide):[],rest=alle.filter(x=>!hier.includes(x)),fremd=(B.x||{})[s.id]||[];
   const kap=Array.from({length:BOOK[b].verses_per_chapter[s.c0-1]},(_,i)=>({c:s.c0,v:i+1}));   // nennt der Abschnitt niemanden beim Namen, hilft das Kapitel
-  let ps=[...new Set([...menschenIn(b,ks),...(((PACK[KB(b)]||{}).pa||{})[s.id]||[])])],os=orteIn(b,ks),oz=orteOhne(b,ks),pk=!ps.length,ok=!os.length&&!oz.length;if(pk)ps=menschenIn(b,kap);if(ok){os=orteIn(b,kap);oz=orteOhne(b,kap);}
+  let ps=[...new Set([...menschenIn(b,ks),...((B.pa||{})[s.id]||[])])],os=orteIn(b,ks),oz=orteOhne(b,ks),pk=!ps.length,ok=!os.length&&!oz.length;if(pk)ps=menschenIn(b,kap);if(ok){os=orteIn(b,kap);oz=orteOhne(b,kap);}
   const pv=k?menschenIn(b,[k]):[],ov=k?orteIn(b,[k]):[],n=hier.length+rest.length+fremd.length;
   return `<div class="st">${e?`<a class="zz" href="#/zeit/${e.id}"><span class="zb">${welt().z.map(x=>`<i${x===e?' class="on"':''}></i>`).join('')}</span><b>${esc(e.kurz)}</b><span>${jahre(e)}</span></a>`:''}`+
     teil(k?'Zu diesem Vers':'Zu diesem Abschnitt',(k?hier:rest).map((x,i)=>hgHtml(x,!i)).join(''))+teil('Zum Abschnitt',k?rest.map((x,i)=>hgHtml(x,!i&&!hier.length)).join(''):'')+teil('Aus der Parallelstelle',fremd.map((x,i)=>hgHtml(x,!i&&!alle.length,x.aus)).join(''))+
