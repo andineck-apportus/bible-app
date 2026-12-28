@@ -227,7 +227,7 @@ Prüfung: Sätze mit vorangestelltem, durch Kommas abgetrenntem Satzglied oder m
   hochdeutschem Satzbau: Perfekt statt Präteritum, `wo` statt Relativpronomen, Nebensätze nicht verschachteln,
   lieber zwei Sätze.
 - Gleich bleibt: Bedeutung, Personen, Zeitstufe (Vergangenheit bleibt Vergangenheit), Satzart, Wortzuordnung.
-- Erzählt wird im Perfekt. Das erzählende Präsens des Griechischen («er säit zu ine») bleibt in der Regel Präsens; Perfekt, wo das
+- Erzählt wird im Perfekt. Das erzählende Präsens des Griechischen («er seit zu ine») bleibt in der Regel Präsens; Perfekt, wo das
   Präsens den Lesefluss stört. Direkte Rede wie gesprochen.
 
 ## 5 Prüfung

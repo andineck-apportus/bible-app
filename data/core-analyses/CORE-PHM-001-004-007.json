@@ -6,7 +6,7 @@
  "level": "section",
  "reference": "PHM.1.4-PHM.1.7",
  "target": "TU-PHM-001-004-007",
- "core_de": "Paulus dankt Gott, wenn er Philemon in seinen Gebeten erwähnt, denn er hört von dessen Liebe und Glauben; er betet darum, dass Philemons Gemeinschaft im Glauben wirksam wird, und hat grosse Freude gefunden, weil durch Philemon die Herzen der Heiligen zur Ruhe gekommen sind.",
+ "core_de": "Paulus dankt Gott, wenn er Philemon in seinen Gebeten erwähnt, denn er hört von dessen Liebe und Glauben; er betet darum, dass Philemons Gemeinschaft im Glauben wirksam wird, und hat in Philemons Liebe grosse Freude und Trost gefunden, weil durch ihn die Herzen der Heiligen zur Ruhe gekommen sind.",
  "gist_de": "Paulus dankt Gott für Philemons Liebe und Glauben und freut sich, weil durch Philemon die Herzen der Heiligen zur Ruhe gekommen sind.",
  "mode": "letter",
  "voice": {
@@ -19,7 +19,7 @@
    {
     "id": "s1",
     "pattern": "cause",
-    "subtype": "Dank ← Grund; Bitte; Freude ← Grund",
+    "subtype": "Dank ← Grund; Bitte; weiterer Grund des Danks: Freude ← Grund",
     "range": "PHM.1.4-PHM.1.7",
     "elements": [
      {
@@ -40,7 +40,7 @@
      {
       "label": "Denn ich habe grosse Freude und Trost in deiner Liebe gefunden",
       "ref": "PHM.1.7",
-      "role": "Freude"
+      "role": "Freude, mit «denn» als weiterer Grund des Danks"
      },
      {
       "label": "weil durch dich die Herzen der Heiligen zur Ruhe gekommen sind",
@@ -91,6 +91,14 @@
       {
        "ref": "PHM.1.5",
        "note": "Ob Liebe und Glaube beide dem Herrn und den Heiligen gelten oder der Glaube dem Herrn und die Liebe den Heiligen, lässt der Satzbau offen."
+      },
+      {
+       "ref": "PHM.1.6",
+       "note": "Wie Gemeinschaft und Glaube zusammenhängen, lässt der Urtext offen; das Wort heisst auch Anteilhaben und Anteilgeben."
+      },
+      {
+       "ref": "PHM.1.6",
+       "note": "Wer mit «uns» gemeint ist, sagt der Vers nicht: Paulus und Philemon oder alle Glaubenden. Moment und Zusammenfassung behalten darum «uns»."
       }
      ]
     },
@@ -152,12 +160,108 @@
   "first_asserted_at": "2026-12-28",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bestätigt: Dank mit Grund, Bitte an Gott, Freude mit Grund; ob Liebe und Glaube über Kreuz zu verteilen sind, bleibt offen.",
+  "changes_de": [
+   "1,7: «hat grosse Freude gefunden» sagte nicht, worin → «in Philemons Liebe grosse Freude und Trost»",
+   "1,7: Struktur: die Verknüpfung «denn» fehlte → Freude als weiterer Grund des Danks",
+   "1,6: offene Fragen vermerkt: wer mit «uns» gemeint ist und wie Gemeinschaft und Glaube zusammenhängen"
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-28",
    "change_de": "Überarbeitet",
    "previous": {
     "core_de": "Paulus dankt Gott, wenn er Philemon in seinen Gebeten erwähnt, denn er hört von dessen Liebe und Glauben; er bittet darum, dass Philemons Gemeinschaft im Glauben wirksam wird, und hat grosse Freude gefunden, weil durch Philemon die Herzen der Heiligen zur Ruhe gekommen sind.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "cause",
+       "subtype": "Dank ← Grund; Bitte; Freude ← Grund",
+       "range": "PHM.1.4-PHM.1.7",
+       "elements": [
+        {
+         "label": "Ich danke meinem Gott allezeit, wenn ich dich in meinen Gebeten erwähne",
+         "ref": "PHM.1.4",
+         "role": "Dank"
+        },
+        {
+         "label": "Denn ich höre von deiner Liebe und deinem Glauben",
+         "ref": "PHM.1.5",
+         "role": "Grund des Danks"
+        },
+        {
+         "label": "Dass deine Gemeinschaft im Glauben wirksam wird in der Erkenntnis all des Guten, das in uns ist, auf Christus hin",
+         "ref": "PHM.1.6",
+         "role": "Bitte an Gott"
+        },
+        {
+         "label": "Denn ich habe grosse Freude und Trost in deiner Liebe gefunden",
+         "ref": "PHM.1.7",
+         "role": "Freude"
+        },
+        {
+         "label": "weil durch dich die Herzen der Heiligen zur Ruhe gekommen sind",
+         "ref": "PHM.1.7",
+         "role": "Grund der Freude"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-PAULUS",
+          "to": "FIG-PHILEMON"
+         }
+        ],
+        "genre": [
+         {
+          "note": "Dank und Bitte am Anfang eines Briefs"
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Bitte",
+          "ref": "PHM.1.6",
+          "note": "Worum Paulus Gott bittet, ist noch nicht als geschehen erzählt."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Herz, zur Ruhe kommen",
+          "refs": [
+           "PHM.1.7",
+           "PHM.1.12",
+           "PHM.1.20"
+          ],
+          "role": "hier die Herzen der Heiligen, später das Herz des Paulus"
+         },
+         {
+          "word": "Liebe",
+          "refs": [
+           "PHM.1.5",
+           "PHM.1.7",
+           "PHM.1.9"
+          ],
+          "role": "Philemons Liebe im Dank; um der Liebe willen die Bitte"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "PHM.1.5",
+          "note": "Ob Liebe und Glaube beide dem Herrn und den Heiligen gelten oder der Glaube dem Herrn und die Liebe den Heiligen, lässt der Satzbau offen."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    },
     "moments": [
      {
       "reference": "PHM.1.4-PHM.1.5",
