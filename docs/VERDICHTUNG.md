@@ -147,6 +147,19 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Umgekehrt stellt die Kurzfassung keinen Zusammenhang her, den der Text nicht nennt: Beim Kürzen kommt kein «denn», «weil»,
    «also», «darum» oder «dann» dazu, das der Text nicht hat; stehen Mahnungen nebeneinander, wird die
    erste nicht mit einem Doppelpunkt zur Überschrift der übrigen ([[HEB.13.1-HEB.13.6]]).
+21. **Bedingung, Wahl und Angebot bleiben auch im Kurzsatz** (2026-12-28, aus Josua und Richter). Ein Gelübde, eine Drohung, ein
+   Angebot oder eine Wahl steht mit allen Bedingungen und beiden Seiten, auch in Kurzsatz, Moment und Struktur: «Wenn JHWH die
+   Ammoniter in seine Hand gibt …» ([[JDG.11.30-JDG.11.31]]), «wenn sie verlässlich gehandelt haben …, wenn aber nicht …»
+   ([[JDG.9.16-JDG.9.20]]), die Aufforderung vor der Wahl ([[JOS.24.14-JOS.24.15]]). Reicht der Platz nicht, fällt etwas anderes weg.
+22. **Gefühle und Gründe nur aus dem Text** (2026-12-28, aus Richter 13). Dass jemand Angst hat, beruhigt oder zweifelt, steht nur,
+   wenn der Text es sagt; sonst steht, was er sagt oder tut ([[JDG.13.22-JDG.13.23]]). Das gilt auch für die Einträge zu Menschen.
+23. **Zahlen mit ihrer Angabe** (2026-12-28). Hat eine Zahl eine eigene Zeit- oder Ortsangabe («in jener Zeit», [[JDG.12.6]]), steht sie
+   mit. Zeitspannen und Zahlen bis zwölf stehen als Wort («achtzehn Jahre»), andere ab dreizehn als Ziffer («300 Mann»).
+24. **Ein Leitwort ist ein Wort des Urtexts** (2026-12-28). Vor dem Eintrag unter `leitwort` am hebräischen oder griechischen Wort
+   prüfen, ob es überall dasselbe ist: «retten» übersetzt in Richter 6 zwei Verben ([[JDG.6.9]], [[JDG.6.14]]). Ist es nur im
+   Deutschen gleich, gehört es nicht dorthin.
+25. **Orte und Menschen der Einheit** (2026-12-28). `persons` und `places` nennen, wer im Abschnitt handelt oder spricht und wo er
+   spielt. Ist der Ort dort nicht genannt, aber aus dem Kapitel klar, vermerkt die Struktur, woraus er erschlossen ist.
 
 ## Die Kernanalyse
 

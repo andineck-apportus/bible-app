@@ -22,7 +22,7 @@ import rede  # noqa: E402
 
 ALLE = rede.AUF + rede.ZU
 # Stelle | was | Wortlaut hochdeutsch | Wortlaut Züritüütsch. auf: vor diesem Wortlaut beginnt eine Rede («^» Versanfang); zu: nach ihm
-# endet sie («$» Versende); weg: das Zeichen an dieser Stelle entfällt. «-»: in dieser Sprache nichts zu tun.
+# endet sie («$» Versende); weg: das Zeichen an dieser Stelle (bei einem Wortlaut: das davor) entfällt. «-»: in dieser Sprache nichts zu tun.
 STELLEN = """
 MAT.5.3 | auf | ^ | ^
 MAT.6.9 | auf | Unser Vater | Öise Vatter
@@ -111,6 +111,12 @@ OBA.1.1 | auf | Steht auf | Stönd uuf
 OBA.1.1 | zu | $ | $
 OBA.1.3 | auf | Wer stürzt | Wär holt
 OBA.1.3 | zu | $ | $
+EXO.32.27 | weg | Legt euch das | Legged öi s
+EXO.32.27 | weg | $ | $
+NUM.20.14 | weg | Du kennst | Du kännsch
+NUM.20.17 | weg | $ | $
+NUM.22.16 | weg | Lass dich doch | Laa dich doch
+NUM.22.17 | weg | $ | $
 """
 
 
@@ -153,7 +159,7 @@ def hinweise(o, treffer):
 def setze(t, was, wo):
     """Ein Zeichen setzen oder wegnehmen; die Ebene stimmt erst nach ebnen."""
     if was == "weg":
-        return re.sub(rf"^[{rede.AUF}]" if wo == "^" else rf"[{rede.ZU}]$", "", t)
+        return re.sub(rf"^[{rede.AUF}]" if wo == "^" else rf"[{rede.ZU}]$" if wo == "$" else rf"[{rede.AUF}](?={re.escape(wo)})", "", t)
     if was == "auf":
         i = 0 if wo == "^" else t.index(wo)
         return t[:i] + "«" + t[i:]
@@ -315,6 +321,8 @@ def fertig(V, stellen):
         if was == "auf" and wo != "-":
             i = 0 if wo == "^" else V[r].index(wo)
             return V[r][i if wo == "^" else i - 1] in rede.AUF
+        if was == "weg" and wo not in "-^$":
+            return V[r][V[r].index(wo) - 1] not in rede.AUF
     return rede.ebenen(V) is None
 
 

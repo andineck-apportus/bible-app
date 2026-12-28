@@ -499,7 +499,7 @@ DEC_GSW = [
  ("RUT.3.4", "sini Füess", "interpretive", "מַרְגְּלֹתָיו", "d Stell bi sine Füess", ["leg dich zu sine Füess"],
   "מַרְגְּלוֹת isch es sälts Wort für d Gägend vo de Füess. «Füess» cha i de Bible au verhüllend für d Scham staa; öb d Szene e sexuelli "
   "Nebebedüütig hät, isch umstritte. D Erzälig laat das offe."),
- ("RUT.3.4", "leg dich ane", "literal", "וְשָׁכָבְתְּ", None, None,
+ ("RUT.3.4", "legg dich ane", "literal", "וְשָׁכָבְתְּ", None, None,
   "Qere wie i [[RUT.3.3]] (i MACULA markiert); s Ketiv gseht uus wie di 1. Person (Erklärige lueg deet), und es isch i de Date nöd enthalte."),
  ("RUT.3.8", "hät sich umdräht", "interpretive", "וַיִּלָּפֵת", None, ["hät sich vüregeboge", "hät umetaschtet"],
   "S Verb isch sälte; gmeint isch e Bewegig vo öpperem, wo verschrickt."),
