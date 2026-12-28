@@ -86,6 +86,10 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    Buch dieselbe Handlung mehrmals vor (Handauflegen, Blut, Fett), nennt jeder Abschnitt sie vollständig, das Kapitel nur
    einmal, dazu die Abweichungen. Sind mehrere Personen beteiligt, steht statt «er» die Person («der Priester», «wer es geheiligt
    hat»), sobald «er» auch die zuletzt genannte meinen könnte.
+11. **Jede Kurzfassung steht für sich** (2026-12-28, aus der Prüfung von Epheser und Jakobus). Kurzsatz (`gist_de`), Kernaussage
+   und Zusammenfassung nennen die Handelnden und die Angesprochenen beim ersten Mal («Die Epheser …», «Die Brüder und
+   Schwestern …»), nicht «er», «sie» oder «die beiden» ohne Bezug, und wieder, sobald die handelnde Person wechselt. Aus
+   «wenn ihr …» wird nicht «wer …»; eine Frage bleibt eine Frage. Nach «wünscht» steht «Frieden», nicht «Friede».
 
 ## Die Kernanalyse
 
