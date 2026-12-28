@@ -256,6 +256,8 @@ def main():
             for ref_, t_ in verse_.items() if r["id"].endswith("-WORKING") else ():   # eigene Übersetzungen: zusammengeklebte Wörter («Undwenn» meldet der Vergleich mit der Quelle, scripts/test_auftrag.py)
                 if m_ := re.search(r"[\wäöüÄÖÜ»›“][,;:!?.](?=[A-Za-zÄÖÜäöü«‹„])|\s{2}|\s[,;.!?](?!\.)|[«‹„]\s", t_):
                     errors.append(f"{rel}: {ref_} Leerzeichen fehlt oder ist zu viel bei «{t_[max(0, m_.start() - 10):m_.end() + 10]}»")
+                if m_ := re.search(r"[~{}\[\]|\d]|[\u0370-\u03FF\u0590-\u05FF]", t_):   # Rest einer Markierung oder Anmerkung des Autorenwerkzeugs
+                    errors.append(f"{rel}: {ref_} Zeichen aus dem Arbeitstext im Lesetext bei «{t_[max(0, m_.start() - 10):m_.end() + 10]}»")
             bericht_ = {}
             if r.get("based_on_edition") == "ED-WLC" and verse_:
                 hid_ = "HOTTP-" + next(iter(verse_)).split(".")[0]

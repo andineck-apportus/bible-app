@@ -100,6 +100,7 @@ with tempfile.TemporaryDirectory() as t:
     assert _lib.parse("Und{1} ~2(Grund)[wenn]{3} er{4} kam{5}, ~6(x)ging{7} er{4}.")[0] == "Und wenn er kam, ging er."
     assert _lib.parse("«~1(x)[Du]{2}, ~3(x), sagte{4} er{5}~6(y).»")[0] == "«Du,, sagte er.»"
     assert _lib.parse("er{1}: «~2(x) [Willst du]{3}?»")[0] == "er: «Willst du?»"
+    assert _lib.parse("Volk{1}: ~2,3(leitet die Rede ein) «Wer{4}») ~5-6")[::2] == ("Volk: «Wer»)", {2: "leitet die Rede ein", 3: "leitet die Rede ein", 5: None, 6: None})
     del os.environ["BIBLE_KAPITEL"]
     try:
         list(_lib.eigene_dateien(o))

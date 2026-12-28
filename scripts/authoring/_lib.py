@@ -7,7 +7,7 @@ Auszeichnung je Vers (Zielsprache in der Reihenfolge des Übersetzungstexts):
   ``{3,4}`` oder ``{3-5}``.
 - Erscheint dieselbe Tokengruppe an mehreren Stellen («hat … gesagt»), wird sie zu einer Zuordnung «hat … gesagt».
 - Text ohne Klammern sind Ergänzungen der Zielsprache (z. B. Artikel); sie gehören zum Übersetzungstext.
-- ``~n`` (am Ende) bzw. ``~n(Hinweis)``: Token n ist nicht eigens wiedergegeben.
+- ``~n`` (am Ende) bzw. ``~n(Hinweis)``: Token n ist nicht eigens wiedergegeben; mehrere mit ``~8,9(Hinweis)`` oder ``~8-10``.
 - ``{n:idiom}``: Zuordnung als Redewendung (kind idiom).
 Der Übersetzungstext entsteht aus der Auszeichnung; so stimmen Text und Wortzuordnung immer überein.
 """
@@ -25,7 +25,7 @@ import fassungen  # noqa: E402
 import localizations  # noqa: E402
 
 GROUP = re.compile(r"\[([^\]]+)\]\{([^}]+)\}|([^\s\[\]{}~]+?)\{([^}]+)\}")
-SKIP = re.compile(r"\s*~(\d+)(?:\(([^)]*)\))?")
+SKIP = re.compile(r"\s*~(\d+(?:[,-]\d+)*)(?:\(([^)]*)\))?")
 
 
 def _positions(spec):
@@ -47,7 +47,8 @@ def parse(markup):
     skips = {}
     body = markup
     for m in list(SKIP.finditer(markup)):
-        skips[int(m.group(1))] = m.group(2) or None
+        for n in _positions(m.group(1))[0]:
+            skips[n] = m.group(2) or None
     # Steht nach der Anmerkung direkt ein Wort, fehlt in der Quelle der Abstand: ergänzen, sonst kleben zwei Wörter zusammen
     body = SKIP.sub(lambda m: "" if re.match(r"[\s,.;:!?»›“”)]|$", markup[m.end():]) or re.search(r"(?:^|[«‹„(])$", markup[:m.start()]) else " ", markup).strip()
     body = re.sub(r"([«‹„(])\s+", r"\1", body)
