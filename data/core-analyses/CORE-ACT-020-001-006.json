@@ -8,8 +8,8 @@
  "level": "section",
  "reference": "ACT.20.1-ACT.20.6",
  "target": "TU-ACT-020-001-006",
- "core_de": "Paulus nimmt nach dem Tumult in Ephesus Abschied, ermutigt die Leute in Makedonien, bleibt drei Monate in Griechenland und kehrt wegen eines Anschlags durch Makedonien zurück; in Troas treffen die Reisenden zusammen.",
- "gist_de": "Paulus reist durch Makedonien nach Griechenland, kehrt wegen eines Anschlags durch Makedonien zurück und trifft in Troas mit seinen Begleitern zusammen.",
+ "core_de": "Paulus nimmt nach dem Tumult in Ephesus Abschied, ermutigt die Leute in Makedonien, bleibt drei Monate in Griechenland und kehrt wegen eines geplanten Anschlags durch Makedonien zurück; in Troas treffen die Reisenden zusammen.",
+ "gist_de": "Paulus reist durch Makedonien nach Griechenland, kehrt wegen eines geplanten Anschlags durch Makedonien zurück und trifft in Troas mit seinen Begleitern zusammen.",
  "mode": "narrative",
  "voice": {
   "speaker": "narrator"
@@ -34,7 +34,7 @@
       "role": "Station"
      },
      {
-      "label": "Griechenland: drei Monate; Anschlag gegen ihn",
+      "label": "Griechenland: drei Monate; geplanter Anschlag gegen ihn",
       "ref": "ACT.20.2-ACT.20.3",
       "role": "Weiche"
      },
@@ -129,9 +129,94 @@
    "fingerprint": "bcae6b94c3c9df53"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), beim Übersetzen der Apostelgeschichte; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-28: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Weg, Umkehr und die sieben Begleiter mit ihrer Herkunft stimmen; wer in Troas wartet und wer mit «wir» gemeint ist, bleibt offen. Der Anschlag ist im Text nur geplant.",
+  "changes_de": [
+   "Kernaussage, Kurzsatz (beide Sprachen) und Struktur: «Anschlag» → «geplanter Anschlag» ([[ACT.20.3]]).",
+   "Zusammenfassung (beide Sprachen): Der Hinweis auf den Erzähler, der «wir» sagt, steht nur in der Struktur (Regel 11 in docs/VERDICHTUNG.md); Ort des Tumults ergänzt; Züritüütsch: «i dere Gägend» → «i dene Gägede», Mehrzahl wie im Text."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-28",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Paulus nimmt nach dem Tumult in Ephesus Abschied, ermutigt die Leute in Makedonien, bleibt drei Monate in Griechenland und kehrt wegen eines Anschlags durch Makedonien zurück; in Troas treffen die Reisenden zusammen.",
+    "gist_de": "Paulus reist durch Makedonien nach Griechenland, kehrt wegen eines Anschlags durch Makedonien zurück und trifft in Troas mit seinen Begleitern zusammen.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "route",
+       "subtype": "Reise mit Umkehr",
+       "range": "ACT.20.1-ACT.20.6",
+       "elements": [
+        {
+         "label": "Ephesus: Paulus ermutigt die Jünger und nimmt Abschied",
+         "ref": "ACT.20.1",
+         "role": "Aufbruch"
+        },
+        {
+         "label": "Makedonien: Er ermutigt die Leute mit vielen Worten",
+         "ref": "ACT.20.1-ACT.20.2",
+         "role": "Station"
+        },
+        {
+         "label": "Griechenland: drei Monate; Anschlag gegen ihn",
+         "ref": "ACT.20.2-ACT.20.3",
+         "role": "Weiche"
+        },
+        {
+         "label": "Durch Makedonien zurück, mit sieben Begleitern",
+         "ref": "ACT.20.3-ACT.20.4",
+         "role": "Rückweg"
+        },
+        {
+         "label": "Philippi – Troas in fünf Tagen; sieben Tage Aufenthalt",
+         "ref": "ACT.20.5-ACT.20.6",
+         "role": "Treffpunkt"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "ref": "ACT.20.5-ACT.20.6",
+          "who": "der Erzähler",
+          "note": "Er zählt sich von V. 5 an mit «wir» zu den Reisenden; wer gemeint ist, sagt der Text nicht."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ACT.20.5",
+          "note": "«Diese» können alle sieben Genannten sein oder nur Tychikus und Trophimus."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "ACT.19.21",
+          "note": "Der Reiseplan des Paulus"
+         },
+         {
+          "ref": "ACT.16.10-ACT.16.17",
+          "note": "Früherer Abschnitt in der Wir-Form"
+         }
+        ]
+       },
+       "visual": "map",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
