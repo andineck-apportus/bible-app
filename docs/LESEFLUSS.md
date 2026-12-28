@@ -104,6 +104,7 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 29. **Keine Personen hinter einer Zahl.** Geschwister und Frauen werden alle mit Namen gezeigt, die Kinder anderer Mütter mit «von …».
 30. **Was einen Ton startet, hält ihn auch an,** am selben Knopf. Ist der Knopf nicht mehr zu sehen, hört der Ton auf.
 31. **Keine Fachzeichen ohne Erklärung.** ⟦ ⟧ bleibt in den Daten; gezeigt wird ein Strich am Rand mit «Fehlt in den ältesten Handschriften»,
+    im Alten Testament «Fehlt in fast allen hebräischen Handschriften» ([[JOS.21.36]]–[[JOS.21.37]]),
     einmal am Anfang der Stelle, auch wenn sie mitten im Vers beginnt ([[MAT.16.2]]; Regel in [VERSBESTAND.md](VERSBESTAND.md)).
     ‹ › und „ “ bleiben als übliche Zeichen für ein Zitat im Zitat und sind unter «Einstellungen» (Zeichen im Text) erklärt,
     ebenso dass eine lange Rede nur am Anfang und am Ende Zeichen hat (Regel in [UEBERSETZEN.md](UEBERSETZEN.md), «Wörtliche Rede»).

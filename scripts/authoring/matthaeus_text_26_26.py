@@ -670,7 +670,7 @@ NOTES_DE = [
   "ein Hahnenschrei statt zwei ([[MAT.26.34]], [[MAT.26.75]]), «Nazoräer» ([[MAT.26.71]]) statt «Nazarener»."),
  ("Bezug zum Vaterunser: Das zweite Gebet in Getsemani ([[MAT.26.42]]) hat wörtlich dieselbe Bitte wie [[MAT.6.10]] "
   "(γενηθήτω τὸ θέλημά σου); die Wiedergabe ist auf die bestehende Übersetzung von [[MAT.6.5]]–[[MAT.6.15]] abgestimmt "
-  "(«dein Wille geschehe» bzw. Mundart «diin Wile söll gscheh», hier «söll diin Wile gscheh»), ebenso «Versuchung» in [[MAT.26.41]] (vgl. [[MAT.6.13]])."),
+  "(«dein Wille geschehe» bzw. Mundart «diin Wile söll gscheh», hier «söll diin Wile gscheh»), ebenso «Versuchung» i [[MAT.26.41]] (vgl. [[MAT.6.13]])."),
  ("Erzählweise und Redegrenzen: Das erzählende Präsens (λέγει «sagt») ist beibehalten. ὅτι vor direkter Rede ist nicht eigens "
   "übersetzt. Anführungszeichen sind eine Entscheidung der Übersetzung; in [[MAT.26.56]] lässt sie die Rede Jesu bis "
   "«erfüllt würden» laufen (die andere Möglichkeit steht in decisions)."),

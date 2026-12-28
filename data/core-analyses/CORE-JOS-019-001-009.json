@@ -1,0 +1,148 @@
+{
+ "id": "CORE-JOS-019-001-009",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JOS.19.1-JOS.19.9",
+ "target": "TU-JOS-019-001-009",
+ "core_de": "Das zweite Los kommt heraus für Simeon; das Erbteil der Nachkommen Simeons liegt mitten im Erbteil der Nachkommen Judas, denn deren Anteil war zu gross.",
+ "gist_de": "Das zweite Los kommt heraus für Simeon. Die Nachkommen Simeons bekommen Städte mitten im Erbteil der Nachkommen Judas, denn deren Anteil ist zu gross.",
+ "mode": "list",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "territory",
+    "subtype": "Los, Städte, Grund",
+    "range": "JOS.19.1-JOS.19.9",
+    "elements": [
+     {
+      "label": "kommt heraus für Simeon; das Erbteil liegt mitten im Erbteil der Nachkommen Judas",
+      "ref": "JOS.19.1",
+      "role": "Zweites Los"
+     },
+     {
+      "label": "Städte und Dörfer",
+      "ref": "JOS.19.2-JOS.19.8",
+      "role": "Das Erbteil",
+      "child": "s2"
+     },
+     {
+      "label": "Der Anteil der Nachkommen Judas war zu gross für sie",
+      "ref": "JOS.19.9",
+      "role": "Grund"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "JOS.15.26-JOS.15.32",
+       "kind": "gleiche Orte",
+       "note": "Molada, Hazar-Schual, Beer-Seba, Ezem, Eltolad, Horma, Ziklag, Ajin und Rimmon stehen dort in der Liste der Städte Judas."
+      }
+     ]
+    },
+    "visual": "map",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "register",
+    "subtype": "Städte Simeons",
+    "range": "JOS.19.2-JOS.19.8",
+    "elements": [
+     {
+      "label": "Beer-Seba, Scheba, Molada, Hazar-Schual, Bala, Ezem, Eltolad, Betul, Horma, Ziklag, Bet-Markabot, Hazar-Susa, Bet-Lebaot, Scharuhen",
+      "ref": "JOS.19.2-JOS.19.6",
+      "role": "Dreizehn Städte"
+     },
+     {
+      "label": "Ajin, Rimmon, Eter, Aschan",
+      "ref": "JOS.19.7",
+      "role": "Vier Städte"
+     },
+     {
+      "label": "alle rings um diese Städte, bis Baalat-Beer, Ramat-Negev",
+      "ref": "JOS.19.8",
+      "role": "Dörfer"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "ref": "JOS.19.2-JOS.19.6",
+       "note": "Der Text sagt dreizehn, aufgezählt sind vierzehn Namen."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JOS.19.1",
+   "text_de": "Das zweite Los kommt heraus für Simeon; sein Erbteil liegt mitten im Erbteil der Nachkommen Judas.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "das zweite Los",
+    "mitten im Erbteil der Nachkommen Judas"
+   ]
+  },
+  {
+   "reference": "JOS.19.2-JOS.19.8",
+   "text_de": "Dreizehn und vier Städte, darunter Beer-Seba, Horma und Ziklag, und die Dörfer ringsum.",
+   "reason_de": "Die Liste ist der Hauptteil (Kriterien 1 und 4).",
+   "keywords": [
+    "Beer-Seba und Scheba",
+    "dreizehn Städte und ihre Dörfer",
+    "vier Städte und ihre Dörfer"
+   ]
+  },
+  {
+   "reference": "JOS.19.9",
+   "text_de": "Das Erbteil kommt aus dem Anteil der Nachkommen Judas, denn dieser war zu gross.",
+   "reason_de": "Der Text nennt den Grund (Kriterien 1 und 2).",
+   "keywords": [
+    "der Anteil der Nachkommen Judas war zu gross für sie"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die übrigen Städtenamen – in der Struktur vollständig",
+  "Abweichende Namensformen – in den Entscheiden beim Vers"
+ ],
+ "persons": [
+  "FIG-STAEMME-ISRAELS"
+ ],
+ "places": [
+  "FIG-ORT-BEER-SEBA",
+  "FIG-ORT-HORMA"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JOS.19.1-JOS.19.9",
+   "fingerprint": "de3015654f77c1d9"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Los, Lage in Juda und Begründung stimmen. Städte gezählt: Der Text sagt dreizehn und nennt 14 Namen; das steht in der Struktur. Verweis auf [[JOS.15.26-JOS.15.32]] am Text geprüft. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kurzsatz Züritüütsch: «dene ire Aateil» statt «dene iren Aateil», Form des Besitzworts wie im ganzen Bestand"
+  ]
+ }
+}

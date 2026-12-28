@@ -1,0 +1,187 @@
+{
+ "id": "CORE-JOS-005-001-009",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JOS.5.1-JOS.5.9",
+ "target": "TU-JOS-005-001-009",
+ "core_de": "Die Könige des Landes verlieren den Mut; auf JHWHs Befehl beschneidet Josua die Israeliten, die in der Wüste geboren wurden, und JHWH sagt, dass er die Schande Ägyptens von ihnen abgewälzt hat.",
+ "gist_de": "Auf JHWHs Befehl beschneidet Josua die Israeliten, die in der Wüste geboren wurden und noch nicht beschnitten sind. JHWH sagt, dass er die Schande Ägyptens von ihnen abgewälzt hat, und der Ort erhält den Namen Gilgal.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Beschneidung in Gilgal",
+    "range": "JOS.5.1-JOS.5.9",
+    "elements": [
+     {
+      "label": "der Amoriter und der Kanaaniter hören vom Jordan und verlieren den Mut",
+      "ref": "JOS.5.1",
+      "role": "Die Könige"
+     },
+     {
+      "label": "Er soll die Israeliten mit Messern aus Feuerstein beschneiden; Josua tut es",
+      "ref": "JOS.5.2-JOS.5.3",
+      "role": "JHWH an Josua"
+     },
+     {
+      "label": "wer beschnitten war und wer nicht",
+      "ref": "JOS.5.4-JOS.5.7",
+      "role": "Der Grund",
+      "child": "s2"
+     },
+     {
+      "label": "Die Israeliten bleiben an ihrem Ort, bis sie geheilt sind",
+      "ref": "JOS.5.8",
+      "role": "Im Lager"
+     },
+     {
+      "label": "Er hat die Schande Ägyptens von ihnen abgewälzt; der Ort erhält den Namen Gilgal",
+      "ref": "JOS.5.9",
+      "role": "JHWH an Josua"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-JOSUA",
+       "refs": [
+        "JOS.5.2",
+        "JOS.5.9"
+       ]
+      }
+     ],
+     "wordplay": [
+      {
+       "ref": "JOS.5.9",
+       "note": "Der Name Gilgal klingt an das hebräische Verb für «wälzen» an."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "JOS.5.9",
+       "note": "Was mit der «Schande Ägyptens» gemeint ist, sagt der Text nicht."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "JOS.2.9-JOS.2.11"
+       ],
+       "kind": "Bezug",
+       "note": "Rahab hat fast mit den gleichen Worten gesagt, dass die Bewohner den Mut verloren haben."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Die Väter und ihre Söhne",
+    "range": "JOS.5.4-JOS.5.7",
+    "elements": [
+     {
+      "label": "war beschnitten; die Kriegsleute hörten nicht auf die Stimme JHWHs, sollten das Land nicht sehen und starben in den vierzig Jahren in der Wüste",
+      "ref": "JOS.5.4-JOS.5.6",
+      "role": "Das Volk, das aus Ägypten auszog"
+     },
+     {
+      "label": "in der Wüste geboren; JHWH liess sie an die Stelle der Väter treten, und Josua beschneidet sie, denn auf dem Weg waren sie nicht beschnitten worden",
+      "ref": "JOS.5.5-JOS.5.7",
+      "role": "Ihre Söhne"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "NUM.14.22-NUM.14.33",
+        "DEU.2.14-DEU.2.16"
+       ],
+       "kind": "Bezug",
+       "note": "Der Schwur JHWHs und das Ende der Kriegsleute in der Wüste."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JOS.5.1",
+   "text_de": "Die Könige der Amoriter und der Kanaaniter hören, dass JHWH den Jordan hat austrocknen lassen, und ihr Herz verliert den Mut.",
+   "reason_de": "Wirkung des Zugs durch den Jordan (Kriterien 2 und 3).",
+   "keywords": [
+    "verlor ihr Herz den Mut"
+   ]
+  },
+  {
+   "reference": "JOS.5.2-JOS.5.7",
+   "text_de": "Auf JHWHs Befehl beschneidet Josua die Israeliten; denn die Kriegsleute, die aus Ägypten auszogen, sind in der Wüste gestorben, und ihre Söhne sind noch unbeschnitten.",
+   "reason_de": "Handlung und Begründung des Abschnitts (Kriterien 1 und 2).",
+   "keywords": [
+    "Messer aus Feuerstein",
+    "in der Wüste gestorben",
+    "sie waren unbeschnitten"
+   ]
+  },
+  {
+   "reference": "JOS.5.8-JOS.5.9",
+   "text_de": "JHWH sagt, dass er die Schande Ägyptens von ihnen abgewälzt hat; der Ort erhält den Namen Gilgal.",
+   "reason_de": "Wort JHWHs am Schluss (Kriterien 1 und 2).",
+   "keywords": [
+    "die Schande Ägyptens von euch abgewälzt",
+    "den Namen Gilgal"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-JOSUA",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-VOELKER-KANAANS"
+ ],
+ "places": [
+  "FIG-ORT-JORDAN",
+  "FIG-ORT-AEGYPTEN",
+  "FIG-ORT-WUESTE",
+  "FIG-ORT-LAGER",
+  "FIG-ORT-GILGAL"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JOS.5.1-JOS.5.9",
+   "fingerprint": "713083290f63fd69"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Befehl, Begründung und Wort JHWHs stimmen; der Gegensatz zwischen den Kriegsleuten und ihren Söhnen ist richtig zugeordnet, und was die «Schande Ägyptens» ist, bleibt offen. Verweise auf [[NUM.14.22-NUM.14.33]], [[DEU.2.14-DEU.2.16]] und [[JOS.2.9-JOS.2.11]] am Text geprüft. Kernanalyse ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung in beiden Sprachen: «Josua beschneidet sie», wie jetzt im Lesetext von 5,7, weil sonst besonders in der Mundart unklar ist, wer handelt"
+  ]
+ }
+}

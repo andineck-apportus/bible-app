@@ -31,7 +31,7 @@ REFLECTIONS = [
      "question_de": "Wie kann ein Brief so von Liebe sprechen und zugleich so scharf trennen?",
      "note_de": "Neben «Gott ist Liebe» ([[1JN.4.8]]) stehen «Antichristen» und «Kinder des Teufels» ([[1JN.2.18]]; [[1JN.3.10]]).",
      "gsw": {"question_de": "Wie chan en Brief so vo Liebi rede und zgliich so scharf tränne?",
-             "note_de": "Näbe «Gott isch Liebi» ([[1JN.4.8]]) stönd «Antichrischte» und «Chind vom Tüüfel» ([[1JN.2.18]]; [[1JN.3.10]])."}},
+             "note_de": "Näbed «Gott isch Liebi» ([[1JN.4.8]]) stönd «Antichrischte» und «Chind vom Tüüfel» ([[1JN.2.18]]; [[1JN.3.10]])."}},
     # Kapitel
     {"id": "REFL-1JN-0004", "subject": "SUM-CH-1JN-001", "order": 1,
      "question_de": "Warum ist es so wichtig, dass man gehört, gesehen und betastet hat?",
