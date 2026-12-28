@@ -9,6 +9,7 @@
 - **Offenes bleibt offen:** Was der Text verschieden erzählt, ist nicht ausgeglichen, sondern beim Vers vermerkt, zum Beispiel wer Goliat erschlägt ([[2SA.21.19]]) und ob Ziba oder Mefi-Boschet die Wahrheit sagt ([[2SA.16.3]], [[2SA.19.27]]).
 - **Menschen, Gruppen und Orte:** 84 neue Einträge (46 Menschen, 17 Gruppen, 21 Orte), mit den Kernanalysen verknüpft, zum Beispiel Joab, Mefi-Boschet, Batseba, Urija, Davids Tochter Tamar, Ahitofel, Rizpa und die zwei klugen Frauen aus Tekoa und Abel.
 - **Zitate angeglichen:** Der Hintergrund zu [[MAT.21.14]] und eine Anmerkung zu [[2CO.6.18]] führen 2. Samuel jetzt im Wortlaut der eigenen Übersetzung an.
+- **Stammbaum:** Kinder von Davids Kindern, die nicht in der Linie zu Jesus stehen, bekommen ihren Zweig jetzt unter der Reihe der Geschwister (zum Beispiel Absaloms Tochter Tamar); vorher brach die Anzeige ab. Der Test zur Suche prüft, ob Menschen dazukommen, statt die Treffer zu zählen.
 - Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesem Buch fehlen noch.
 
 ## v1.43 — 2026-12-28 — Josua und Richter übersetzt
