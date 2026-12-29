@@ -1,0 +1,157 @@
+{
+ "id": "CORE-2SA-002-012-017",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.2.12-2SA.2.17",
+ "target": "TU-2SA-002-012-017",
+ "core_de": "Am Teich von Gibeon stossen Abner mit den Knechten Isch-Boschets und Joab mit den Knechten Davids aufeinander; zwölf von jeder Seite fallen miteinander, der Kampf wird sehr hart, und Abner und die Männer Israels werden geschlagen.",
+ "gist_de": "Am Teich von Gibeon stossen die Knechte Isch-Boschets und die Knechte Davids aufeinander; zwölf von jeder Seite fallen miteinander, und in einem sehr harten Kampf werden Abner und die Männer Israels geschlagen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Begegnung – zwölf gegen zwölf – Kampf",
+    "range": "2SA.2.12-2SA.2.17",
+    "elements": [
+     {
+      "label": "Beide Seiten ziehen aus und stossen am Teich von Gibeon aufeinander",
+      "ref": "2SA.2.12-2SA.2.13",
+      "role": "Begegnung",
+      "child": "s2"
+     },
+     {
+      "label": "Abner sagt, die jungen Männer sollten vor ihnen spielen, und Joab ist einverstanden",
+      "ref": "2SA.2.14",
+      "role": "Vorschlag"
+     },
+     {
+      "label": "Jeder stösst dem anderen das Schwert in die Seite, und sie fallen miteinander",
+      "ref": "2SA.2.15-2SA.2.16",
+      "role": "zwölf gegen zwölf"
+     },
+     {
+      "label": "Man nennt den Ort Helkat-Hazzurim",
+      "ref": "2SA.2.16",
+      "role": "Ortsname"
+     },
+     {
+      "label": "Der Kampf wird sehr hart; Abner und die Männer Israels werden geschlagen",
+      "ref": "2SA.2.17",
+      "role": "Ausgang"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.2.14"
+       ],
+       "who": "FIG-ABNER",
+       "to": "FIG-JOAB"
+      },
+      {
+       "refs": [
+        "2SA.2.14"
+       ],
+       "who": "FIG-JOAB",
+       "to": "FIG-ABNER"
+      }
+     ],
+     "wordplay": [
+      {
+       "ref": "2SA.2.16",
+       "word": "Helkat-Hazzurim",
+       "note": "Der Name folgt im Text auf den Kampf der Zwölf; wie er damit zusammenhängt, sagt der Text nicht. Der erste Teil heisst «Feldstück», die Bedeutung des zweiten ist unsicher."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Die beiden Seiten",
+    "range": "2SA.2.12-2SA.2.15",
+    "elements": [
+     {
+      "label": "Abner und die Knechte Isch-Boschets ↔ Joab und die Knechte Davids",
+      "ref": "2SA.2.12-2SA.2.13",
+      "role": "wer"
+     },
+     {
+      "label": "auf der einen Seite des Teichs ↔ auf der anderen Seite",
+      "ref": "2SA.2.13",
+      "role": "wo"
+     },
+     {
+      "label": "zwölf für Benjamin und für Isch-Boschet ↔ zwölf von den Knechten Davids",
+      "ref": "2SA.2.15",
+      "role": "Kämpfer"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.2.12-2SA.2.16",
+   "text_de": "Abner schlägt Joab vor, die jungen Männer sollten vor ihnen spielen; zwölf für Benjamin und Isch-Boschet und zwölf von den Knechten Davids stossen einander das Schwert in die Seite und fallen miteinander.",
+   "reason_de": "So beginnt der Kampf zwischen den beiden Seiten (Kriterien 1 und 3).",
+   "keywords": [
+    "vor uns spielen",
+    "sie fielen miteinander"
+   ]
+  },
+  {
+   "reference": "2SA.2.17",
+   "text_de": "Der Kampf wird sehr hart, und Abner und die Männer Israels werden von den Knechten Davids geschlagen.",
+   "reason_de": "Ausgang des Abschnitts (Kriterien 1 und 3).",
+   "keywords": [
+    "wurden von den Knechten Davids geschlagen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob das «Spielen» (2,14) von Anfang an auf Leben und Tod gehen sollte – der Text sagt es nicht; Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-ABNER",
+  "FIG-JOAB"
+ ],
+ "places": [
+  "FIG-ORT-GIBEON"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.2.12-2SA.2.17",
+   "fingerprint": "03fcc502354ef6b4"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Aufstellung, Vorschlag, Kampf der Zwölf und Ausgang stimmen mit 2,12–17 überein. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage: «zwölf gegen zwölf fallen» → «zwölf von jeder Seite fallen», in beiden Sprachen",
+   "Hinweis zum Ortsnamen: Der Text nennt den Namen nach dem Kampf, erklärt ihn aber nicht"
+  ]
+ }
+}

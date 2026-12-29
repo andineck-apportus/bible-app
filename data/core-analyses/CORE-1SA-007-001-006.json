@@ -1,0 +1,214 @@
+{
+ "id": "CORE-1SA-007-001-006",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.7.1-1SA.7.6",
+ "target": "TU-1SA-007-001-006",
+ "core_de": "Samuel sagt zum ganzen Haus Israel: Wenn sie mit ihrem ganzen Herzen zu JHWH umkehren, sollen sie die fremden Götter und die Astarten wegschaffen, ihr Herz auf JHWH ausrichten und ihm allein dienen; dann rettet er sie aus der Hand der Philister. Die Israeliten schaffen die Baale und die Astarten weg und dienen JHWH allein, und in Mizpa sagen sie, dass sie gegen JHWH gesündigt haben.",
+ "gist_de": "Samuel sagt zu den Israeliten: Wenn sie mit ganzem Herzen zu JHWH umkehren, sollen sie die fremden Götter wegschaffen und ihm allein dienen; dann rettet er sie aus der Hand der Philister. Sie tun es und sagen in Mizpa, dass sie gesündigt haben.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Klage – Aufforderung – Umkehr – Versammlung",
+    "range": "1SA.7.1-1SA.7.6",
+    "elements": [
+     {
+      "label": "Die Männer von Kirjat-Jearim bringen die Lade JHWHs in das Haus Abinadabs und weihen seinen Sohn Eleasar, damit er sie hütet",
+      "ref": "1SA.7.1",
+      "role": "Lade"
+     },
+     {
+      "label": "Zwanzig Jahre vergehen; das ganze Haus Israel ruft klagend nach JHWH",
+      "ref": "1SA.7.2",
+      "role": "Klage"
+     },
+     {
+      "label": "Samuel sagt dem ganzen Haus Israel, was sie tun sollen, wenn sie zu JHWH umkehren",
+      "ref": "1SA.7.3",
+      "role": "Aufforderung",
+      "child": "s2"
+     },
+     {
+      "label": "Die Israeliten schaffen die Baale und die Astarten weg und dienen JHWH allein",
+      "ref": "1SA.7.4",
+      "role": "Umkehr"
+     },
+     {
+      "label": "Ganz Israel soll sich in Mizpa versammeln, dann will Samuel für sie zu JHWH beten; dort giessen die Israeliten Wasser vor JHWH aus, fasten und sagen: «Wir haben gegen JHWH gesündigt»; Samuel richtet sie",
+      "ref": "1SA.7.5-1SA.7.6",
+      "role": "Versammlung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SAMUEL",
+       "to": "FIG-GRUPPE-ISRAEL",
+       "refs": [
+        "1SA.7.3",
+        "1SA.7.5"
+       ]
+      },
+      {
+       "who": "FIG-GRUPPE-ISRAEL",
+       "ref": "1SA.7.6",
+       "note": "An wen sich der Satz «Wir haben gegen JHWH gesündigt» richtet, sagt der Text nicht."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "wegschaffen",
+       "refs": [
+        "1SA.7.3",
+        "1SA.7.4"
+       ],
+       "role": "zuerst in Samuels Aufforderung, dann in der Tat der Israeliten"
+      },
+      {
+       "word": "JHWH allein dienen",
+       "refs": [
+        "1SA.7.3",
+        "1SA.7.4"
+       ],
+       "role": "zuerst in Samuels Aufforderung, dann in der Tat der Israeliten"
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "1SA.7.6",
+       "note": "Was das Ausgiessen des Wassers bedeutet, sagt der Text nicht."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.6.21"
+       ],
+       "kind": "Rückbezug",
+       "note": "Die Männer von Bet-Schemesch lassen den Bewohnern von Kirjat-Jearim sagen, dass sie die Lade holen sollen."
+      },
+      {
+       "refs": [
+        "JOS.24.23",
+        "JDG.10.16"
+       ],
+       "kind": "Bezug",
+       "note": "Auch dort geht es darum, die fremden Götter wegzuschaffen: bei Josua als Aufforderung, im Richterbuch als Bericht."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Umkehr → Auftrag → Zusage",
+    "range": "1SA.7.3",
+    "elements": [
+     {
+      "label": "Wenn die Israeliten mit ihrem ganzen Herzen zu JHWH umkehren",
+      "ref": "1SA.7.3",
+      "role": "Bedingung"
+     },
+     {
+      "label": "sollen sie die fremden Götter und die Astarten wegschaffen, ihr Herz auf JHWH ausrichten und ihm allein dienen",
+      "ref": "1SA.7.3",
+      "role": "Auftrag"
+     },
+     {
+      "label": "dann rettet JHWH sie aus der Hand der Philister",
+      "ref": "1SA.7.3",
+      "role": "Zusage"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "1SA.7.3",
+       "kind": "Bedingung, Auftrag und Zusage"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.7.1-1SA.7.2",
+   "text_de": "Die Lade JHWHs kommt nach Kirjat-Jearim; es vergehen zwanzig Jahre, und das ganze Haus Israel ruft klagend nach JHWH.",
+   "reason_de": "Anfang und Ausgangslage (Kriterium 3).",
+   "keywords": [
+    "die Lade JHWHs",
+    "zwanzig Jahre",
+    "rief klagend nach JHWH"
+   ]
+  },
+  {
+   "reference": "1SA.7.3-1SA.7.4",
+   "text_de": "Samuel sagt: Wenn die Israeliten mit ihrem ganzen Herzen zu JHWH umkehren, sollen sie die fremden Götter wegschaffen und JHWH allein dienen, dann rettet er sie aus der Hand der Philister; die Israeliten schaffen die Baale und die Astarten weg.",
+   "reason_de": "Wörtliche Rede mit Bedingung und Zusage, dazu die Antwort darauf (Kriterien 1 und 2).",
+   "keywords": [
+    "Wenn ihr mit eurem ganzen Herzen zu JHWH umkehrt",
+    "dient ihm allein",
+    "schafften die Baale und die Astarten weg"
+   ]
+  },
+  {
+   "reference": "1SA.7.5-1SA.7.6",
+   "text_de": "In Mizpa giessen die Israeliten Wasser vor JHWH aus, fasten und sagen, dass sie gegen JHWH gesündigt haben.",
+   "reason_de": "Ausgang und Erkennungsmoment (Kriterien 3 und 4).",
+   "keywords": [
+    "Versammelt ganz Israel in Mizpa",
+    "gossen es vor JHWH aus",
+    "Wir haben gegen JHWH gesündigt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-SAMUEL",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GOTT",
+  "FIG-OBJ-BUNDESLADE",
+  "FIG-ELEASAR-ABINADAB"
+ ],
+ "places": [
+  "FIG-ORT-KIRJAT-JEARIM",
+  "FIG-ORT-MIZPA-BENJAMIN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.7.1-1SA.7.6",
+   "fingerprint": "d687c726602c7182"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Struktur und Sprecher an 7,1–6 geprüft: Lade, zwanzig Jahre, Samuels Bedingung mit Auftrag und Zusage und das Bekenntnis in Mizpa stimmen; was das Wasser bedeutet, bleibt offen. Verweise auf [[1SA.6.21]], [[JOS.24.23]] und [[JDG.10.16]] nachgelesen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Struktur 7,5–6: Die Versammlung in Mizpa steht als Aufforderung Samuels, nicht nur sein Gebet"
+  ]
+ }
+}

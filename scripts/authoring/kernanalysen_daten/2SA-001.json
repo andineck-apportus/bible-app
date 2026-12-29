@@ -1,0 +1,730 @@
+[
+ {
+  "suffix": "2SA-001-001-010",
+  "level": "section",
+  "target": "TU-2SA-001-001-010",
+  "reference": "2SA.1.1-2SA.1.10",
+  "core_de": "Nach dem Tod Sauls kommt ein Mann aus dem Lager Israels zu David nach Ziklag und meldet ihm, dass Saul und Jonatan tot sind; er sagt, er habe Saul auf dessen eigenes Wort hin getötet, und bringt David Sauls Diadem und Armspange.",
+  "gist_de": "Ein Mann aus dem Lager Israels meldet David, dass Saul und Jonatan tot sind; er sagt, er habe Saul auf dessen Bitte hin getötet.",
+  "gsw": {
+   "gist_de": "En Maa us em Lager vo Israel mäldet em David, dass de Saul und de Jonatan tot sind; er seit, de Saul heb en bätte, er söll en töte, und er heb s gmacht."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "2SA.1.1-2SA.1.4",
+    "text_de": "Am dritten Tag kommt ein Mann mit zerrissenen Kleidern und Erde auf dem Kopf aus dem Lager zu David nach Ziklag und meldet: Das Volk ist aus der Schlacht geflohen, viele sind gefallen, auch Saul und Jonatan sind tot.",
+    "reason_de": "Die Nachricht, von der das Kapitel ausgeht (Kriterien 1 und 3).",
+    "keywords": [
+     "Aus dem Lager Israels bin ich entkommen",
+     "Saul und sein Sohn Jonatan sind tot"
+    ]
+   },
+   {
+    "reference": "2SA.1.5-2SA.1.10",
+    "text_de": "Auf Davids Frage, woher er das wisse, erzählt der Mann, ein Amalekiter, Saul habe ihm auf dem Berg Gilboa gesagt, er solle ihn töten, und er habe es getan; Sauls Diadem und Armspange hat er David gebracht.",
+    "reason_de": "Die Aussage, nach der David über den Mann urteilt (Kriterien 1 und 2).",
+    "keywords": [
+     "Tritt doch zu mir heran und töte mich",
+     "Da trat ich zu ihm heran und tötete ihn",
+     "das Diadem"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Dass [[1SA.31.4]] Sauls Tod anders erzählt – steht in structure, nicht in der Zusammenfassung",
+   "Der Krampf, der Saul gepackt hat (1,9) – Einzelheit; die Bedeutung des Wortes ist unsicher, Entscheid beim Vers"
+  ],
+  "persons": [
+   "FIG-DAVID",
+   "FIG-SAUL",
+   "FIG-AMALEKITER-BOTE",
+   "FIG-JONATAN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "dialogue",
+     "subtype": "Drei Fragen Davids, drei Antworten",
+     "range": "2SA.1.1-2SA.1.10",
+     "elements": [
+      {
+       "label": "Ein Mann aus dem Lager kommt nach Ziklag, die Kleider zerrissen und Erde auf dem Kopf, und verneigt sich vor David",
+       "ref": "2SA.1.1-2SA.1.2",
+       "role": "Ankunft"
+      },
+      {
+       "label": "Woher kommst du? → Aus dem Lager Israels bin ich entkommen",
+       "ref": "2SA.1.3",
+       "role": "erste Frage"
+      },
+      {
+       "label": "Was ist geschehen? → Das Volk ist geflohen, viele sind gefallen, auch Saul und sein Sohn Jonatan sind tot",
+       "ref": "2SA.1.4",
+       "role": "zweite Frage"
+      },
+      {
+       "label": "Woher weisst du das? → Der Mann erzählt, was er auf dem Berg Gilboa getan habe",
+       "ref": "2SA.1.5-2SA.1.10",
+       "role": "dritte Frage",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "refs": [
+         "2SA.1.3",
+         "2SA.1.4",
+         "2SA.1.5"
+        ],
+        "who": "FIG-DAVID",
+        "to": "ein Mann aus dem Lager, ein Amalekiter"
+       },
+       {
+        "refs": [
+         "2SA.1.3",
+         "2SA.1.4",
+         "2SA.1.6-2SA.1.10"
+        ],
+        "who": "FIG-AMALEKITER-BOTE",
+        "to": "FIG-DAVID"
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "1SA.31.1-1SA.31.6"
+        ],
+        "note": "Dort erzählt der Erzähler selbst von Sauls Tod."
+       },
+       {
+        "refs": [
+         "1SA.30.17"
+        ],
+        "note": "Davids Sieg über Amalek, von dem er zurückgekehrt ist; auch der Bote ist ein Amalekiter."
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "sequence",
+     "subtype": "Was der Amalekiter erzählt",
+     "range": "2SA.1.6-2SA.1.10",
+     "elements": [
+      {
+       "label": "Saul stützt sich auf seinen Speer; Streitwagen und Reiter sind dicht hinter ihm",
+       "ref": "2SA.1.6",
+       "role": "Lage"
+      },
+      {
+       "label": "Saul ruft den Mann und fragt, wer er sei; er ist ein Amalekiter",
+       "ref": "2SA.1.7-2SA.1.8",
+       "role": "Begegnung"
+      },
+      {
+       "label": "Saul sagt: «Tritt doch zu mir heran und töte mich!»",
+       "ref": "2SA.1.9",
+       "role": "Bitte"
+      },
+      {
+       "label": "Der Mann tötet ihn; er habe gewusst, dass Saul nach seinem Fall nicht am Leben bleiben würde",
+       "ref": "2SA.1.10",
+       "role": "Tat nach eigener Aussage"
+      },
+      {
+       "label": "Er nimmt Diadem und Armspange und bringt sie David",
+       "ref": "2SA.1.10",
+       "role": "Übergabe"
+      }
+     ],
+     "features": {
+      "stance": [
+       {
+        "ref": "2SA.1.6-2SA.1.10",
+        "note": "Bericht des Amalekiters, nicht des Erzählers. In [[1SA.31.4]] stürzt sich Saul in sein eigenes Schwert. Der Text sagt hier nicht, ob der Mann die Wahrheit sagt."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Handelnde, Zeit, Ort und die Folge von Meldung, Rückfrage und Bericht stimmen mit 1,1–10 überein; dass der Amalekiter Saul getötet hat, bleibt seine Aussage. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Kernaussage: «Saul habe ihn gebeten, ihn zu töten» → «er habe Saul auf dessen Bitte hin getötet», eindeutiger Bezug",
+    "Struktur: Rolle «Beleg» für Diadem und Armspange → «Übergabe», der Text nennt sie nicht Beleg",
+    "Zusammenfassung: Satz über Streitwagen und Reiter vervollständigt, Saul als Sprecher genannt, in beiden Sprachen"
+   ]
+  },
+  "places": [
+   "FIG-ORT-ZIKLAG"
+  ]
+ },
+ {
+  "suffix": "2SA-001-011-016",
+  "level": "section",
+  "target": "TU-2SA-001-011-016",
+  "reference": "2SA.1.11-2SA.1.16",
+  "core_de": "David und seine Männer trauern bis zum Abend um Saul, um Jonatan und um das Volk; David lässt den Amalekiter erschlagen und sagt, dessen eigener Mund habe gegen ihn ausgesagt, er habe den Gesalbten JHWHs getötet.",
+  "gist_de": "David und seine Männer trauern um Saul, um Jonatan und um das Volk JHWHs, und David lässt den Amalekiter erschlagen, der nach eigener Aussage Saul, den Gesalbten JHWHs, getötet hat.",
+  "gsw": {
+   "gist_de": "De David und sini Manne truured um de Saul, um de Jonatan und um s Volk vo JHWH, und de David laat de Amalekiter erschlaa, wo sälber gseit hät, er heb de Saul, de Gsalbt vo JHWH, tötet."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "2SA.1.11-2SA.1.12",
+    "text_de": "David zerreisst seine Kleider, ebenso alle seine Männer; sie klagen, weinen und fasten bis zum Abend um Saul, um Jonatan, um das Volk JHWHs und um das Haus Israel, denn sie sind durch das Schwert gefallen.",
+    "reason_de": "Die erste Antwort auf die Nachricht ist Trauer (Kriterien 1 und 2).",
+    "keywords": [
+     "klagten und weinten und fasteten bis zum Abend"
+    ]
+   },
+   {
+    "reference": "2SA.1.13-2SA.1.16",
+    "text_de": "David fragt den Amalekiter, wie es komme, dass er sich nicht gefürchtet habe, den Gesalbten JHWHs umzubringen, und lässt ihn niederschlagen; er sagt, dessen eigener Mund habe gegen ihn ausgesagt.",
+    "reason_de": "Davids Urteil mit Begründung, zweimal mit dem Ausdruck «der Gesalbte JHWHs» (Kriterien 1 und 2).",
+    "keywords": [
+     "den Gesalbten JHWHs umzubringen",
+     "dein eigener Mund hat gegen dich ausgesagt"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Gesten der Trauer im Einzelnen («fasste seine Kleider») – Ausschmückung"
+  ],
+  "persons": [
+   "FIG-DAVID",
+   "FIG-SAUL",
+   "FIG-AMALEKITER-BOTE",
+   "FIG-JONATAN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Trauer – Befragung – Tötung – Urteil",
+     "range": "2SA.1.11-2SA.1.16",
+     "elements": [
+      {
+       "label": "David und alle seine Männer zerreissen ihre Kleider, klagen, weinen und fasten bis zum Abend",
+       "ref": "2SA.1.11-2SA.1.12",
+       "role": "Trauer"
+      },
+      {
+       "label": "David fragt den jungen Mann nach seiner Herkunft: Er ist der Sohn eines Fremden, eines Amalekiters",
+       "ref": "2SA.1.13",
+       "role": "Befragung"
+      },
+      {
+       "label": "David fragt, wie es komme, dass er sich nicht gefürchtet habe, den Gesalbten JHWHs umzubringen",
+       "ref": "2SA.1.14",
+       "role": "Vorwurf als Frage"
+      },
+      {
+       "label": "Auf Davids Befehl schlägt einer der jungen Männer den Amalekiter nieder, und er stirbt",
+       "ref": "2SA.1.15",
+       "role": "Tötung"
+      },
+      {
+       "label": "David spricht das Urteil aus",
+       "ref": "2SA.1.16",
+       "role": "Urteil",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "refs": [
+         "2SA.1.13",
+         "2SA.1.14",
+         "2SA.1.16"
+        ],
+        "who": "FIG-DAVID",
+        "to": "FIG-AMALEKITER-BOTE"
+       },
+       {
+        "refs": [
+         "2SA.1.13"
+        ],
+        "who": "FIG-AMALEKITER-BOTE",
+        "to": "FIG-DAVID"
+       },
+       {
+        "refs": [
+         "2SA.1.15"
+        ],
+        "who": "FIG-DAVID",
+        "to": "einer von den jungen Männern"
+       }
+      ],
+      "leitwort": [
+       {
+        "refs": [
+         "2SA.1.14",
+         "2SA.1.16"
+        ],
+        "word": "der Gesalbte JHWHs",
+        "role": "in Davids Frage und in dem Satz, den er als Aussage des Amalekiters anführt; beide Male ist Saul gemeint"
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "1SA.24.6",
+         "1SA.26.9"
+        ],
+        "note": "Zweimal hat David selbst sich geweigert, seine Hand gegen Saul, den Gesalbten JHWHs, auszustrecken."
+       },
+       {
+        "refs": [
+         "2SA.4.10"
+        ],
+        "note": "Vor den Mördern Isch-Boschets erinnert David an diese Tötung."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "cause",
+     "subtype": "Urteil – Begründung «denn»",
+     "range": "2SA.1.16",
+     "elements": [
+      {
+       "label": "Dein Blut komme auf deinen Kopf!",
+       "ref": "2SA.1.16",
+       "role": "Urteil"
+      },
+      {
+       "label": "Denn dein eigener Mund hat gegen dich ausgesagt: ‹Ich habe den Gesalbten JHWHs getötet›",
+       "ref": "2SA.1.16",
+       "role": "Begründung"
+      }
+     ],
+     "features": {
+      "stance": [
+       {
+        "ref": "2SA.1.16",
+        "note": "David gibt die Aussage des Mannes mit eigenen Worten wieder; in [[2SA.1.10]] sagt dieser «tötete ihn», ohne den Ausdruck «der Gesalbte JHWHs»."
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Trauer, Verhör, Befehl und Davids Wort stimmen mit 1,11–16 überein; «nach eigener Aussage» hält offen, was wirklich geschah. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Kernsatz: Davids Begründung steht als sein Wort, nicht mehr als Begründung des Erzählers («denn»)",
+    "Kernaussage: Saul als der Gesalbte JHWHs genannt, in beiden Sprachen",
+    "Zusammenfassung: «sagt zu ihm» → «Zum Amalekiter sagt David», in beiden Sprachen"
+   ]
+  }
+ },
+ {
+  "suffix": "2SA-001-017-027",
+  "level": "section",
+  "target": "TU-2SA-001-017-027",
+  "reference": "2SA.1.17-2SA.1.27",
+  "core_de": "David stimmt über Saul und Jonatan eine Totenklage an: Die Helden sind gefallen; bei den Philistern soll es niemand erzählen, auf die Berge in Gilboa soll weder Tau noch Regen fallen, die Töchter Israels sollen um Saul weinen, und David trauert um Jonatan.",
+  "gist_de": "David klagt um Saul und Jonatan: «Wie sind die Helden gefallen!» Die Töchter Israels sollen um Saul weinen, und David trauert um Jonatan, der ihm sehr lieb war.",
+  "gsw": {
+   "gist_de": "De David chlagt um de Saul und um de Jonatan: «Wie sind d Helde gfalle!» D Töchtere vo Israel söled um de Saul briegge, und de David truuret um de Jonatan, won em sehr lieb gsii isch."
+  },
+  "mode": "speech",
+  "voice": {
+   "speaker": "FIG-DAVID"
+  },
+  "moments": [
+   {
+    "reference": "2SA.1.17-2SA.1.19",
+    "text_de": "David stimmt über Saul und Jonatan eine Totenklage an und klagt: «Wie sind die Helden gefallen!»",
+    "reason_de": "Einleitung und Kehrvers, der das Lied trägt (Kriterien 1 und 2).",
+    "keywords": [
+     "diese Totenklage",
+     "Wie sind die Helden gefallen"
+    ]
+   },
+   {
+    "reference": "2SA.1.20-2SA.1.24",
+    "text_de": "In Gat und Aschkelon soll es niemand erzählen, und auf die Berge in Gilboa soll weder Tau noch Regen fallen; Saul und Jonatan wurden auch in ihrem Tod nicht getrennt, und die Töchter Israels sollen um Saul weinen.",
+    "reason_de": "Die Aufrufe des Liedes und das Lob der beiden (Kriterien 1 und 2).",
+    "keywords": [
+     "Erzählt es nicht in Gat",
+     "auch in ihrem Tod wurden sie nicht getrennt",
+     "weint um Saul"
+    ]
+   },
+   {
+    "reference": "2SA.1.25-2SA.1.27",
+    "text_de": "David klagt um Jonatan, den er seinen Bruder nennt und dessen Liebe ihm wunderbarer war als die Liebe von Frauen; das Lied schliesst mit dem Kehrvers.",
+    "reason_de": "Davids eigene Trauer und der Schluss des Liedes (Kriterien 2 und 3).",
+    "keywords": [
+     "mein Bruder Jonatan",
+     "Deine Liebe war mir wunderbarer",
+     "Wie sind die Helden gefallen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Wen «die Zier» (1,19) meint – der Satz sagt es nicht; Entscheid beim Vers",
+   "Kostbarkeiten und goldener Schmuck (1,24) – Einzelheiten zu «in Karmesin»",
+   "Dass die Waffen des Krieges verloren sind (1,27) – zweite Hälfte des Kehrverses am Schluss, steht in structure"
+  ],
+  "persons": [
+   "FIG-DAVID",
+   "FIG-SAUL",
+   "FIG-PHILISTER",
+   "FIG-JONATAN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Einleitung – Lied",
+     "range": "2SA.1.17-2SA.1.27",
+     "elements": [
+      {
+       "label": "David stimmt die Totenklage an; man soll die Nachkommen Judas das Lied vom Bogen lehren",
+       "ref": "2SA.1.17-2SA.1.18",
+       "role": "Einleitung"
+      },
+      {
+       "label": "Das Lied: «Wie sind die Helden gefallen!»",
+       "ref": "2SA.1.19-2SA.1.27",
+       "role": "Lied",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "text_forms": [
+       {
+        "ref": "2SA.1.18",
+        "note": "Im Hebräischen steht nur «Bogen», hier als Titel des Liedes verstanden; die Septuaginta hat das Wort nicht."
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "JOS.10.13"
+        ],
+        "note": "Auch dort beruft sich der Text auf das Buch des Aufrechten."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "poem",
+     "subtype": "Totenklage mit Kehrvers",
+     "range": "2SA.1.19-2SA.1.27",
+     "elements": [
+      {
+       "label": "«Die Zier, Israel, liegt auf deinen Höhen erschlagen!»; Kehrvers: «Wie sind die Helden gefallen!»",
+       "ref": "2SA.1.19",
+       "role": "Anfang"
+      },
+      {
+       "label": "Nicht in Gat erzählen, nicht in Aschkelon ausrufen, damit sich die Töchter der Philister nicht freuen",
+       "ref": "2SA.1.20",
+       "role": "Aufruf"
+      },
+      {
+       "label": "Kein Tau und kein Regen auf die Berge in Gilboa, denn dort wurde der Schild Sauls besudelt",
+       "ref": "2SA.1.21",
+       "role": "Wunsch"
+      },
+      {
+       "label": "Der Bogen Jonatans wich nicht zurück, das Schwert Sauls kehrte nicht leer heim",
+       "ref": "2SA.1.22",
+       "role": "Lob der Kämpfer"
+      },
+      {
+       "label": "Saul und Jonatan, geliebt in ihrem Leben, auch in ihrem Tod nicht getrennt, schneller als Adler, stärker als Löwen",
+       "ref": "2SA.1.23",
+       "role": "Lob der beiden"
+      },
+      {
+       "label": "Die Töchter Israels sollen um Saul weinen, der sie in Karmesin kleidete",
+       "ref": "2SA.1.24",
+       "role": "Aufruf"
+      },
+      {
+       "label": "Kehrvers: «Wie sind die Helden mitten in der Schlacht gefallen!»; «Jonatan liegt auf deinen Höhen erschlagen!», wie am Anfang",
+       "ref": "2SA.1.25",
+       "role": "Übergang zu Jonatan"
+      },
+      {
+       "label": "Klage um Jonatan: Du warst mir sehr lieb, deine Liebe war mir wunderbarer als die Liebe von Frauen",
+       "ref": "2SA.1.26",
+       "role": "Klage"
+      },
+      {
+       "label": "Kehrvers: «Wie sind die Helden gefallen, und die Waffen des Krieges sind verloren!»",
+       "ref": "2SA.1.27",
+       "role": "Schluss"
+      }
+     ],
+     "features": {
+      "genre": [
+       {
+        "ref": "2SA.1.17",
+        "note": "Totenklage; der Text nennt das Lied selbst so."
+       }
+      ],
+      "speakers": [
+       {
+        "refs": [
+         "2SA.1.19"
+        ],
+        "who": "FIG-DAVID",
+        "to": "Israel"
+       },
+       {
+        "refs": [
+         "2SA.1.20"
+        ],
+        "who": "FIG-DAVID",
+        "to": "mehrere, die der Text nicht nennt"
+       },
+       {
+        "refs": [
+         "2SA.1.21"
+        ],
+        "who": "FIG-DAVID",
+        "to": "die Berge in Gilboa"
+       },
+       {
+        "refs": [
+         "2SA.1.24"
+        ],
+        "who": "FIG-DAVID",
+        "to": "die Töchter Israels"
+       },
+       {
+        "refs": [
+         "2SA.1.26"
+        ],
+        "who": "FIG-DAVID",
+        "to": "Jonatan"
+       }
+      ],
+      "leitwort": [
+       {
+        "refs": [
+         "2SA.1.19",
+         "2SA.1.25",
+         "2SA.1.27"
+        ],
+        "word": "Wie sind die Helden gefallen",
+        "role": "Kehrvers am Anfang, vor der Klage um Jonatan und am Schluss"
+       }
+      ],
+      "modality": [
+       {
+        "ref": "2SA.1.20",
+        "kind": "Aufruf",
+        "note": "Die Nachricht soll nicht weitererzählt werden."
+       },
+       {
+        "ref": "2SA.1.21",
+        "kind": "Wunsch",
+        "note": "Weder Tau noch Regen soll fallen; kein Bericht."
+       },
+       {
+        "ref": "2SA.1.24",
+        "kind": "Aufruf",
+        "note": "Die Töchter Israels sollen weinen."
+       }
+      ],
+      "wordplay": [
+       {
+        "ref": "2SA.1.21",
+        "word": "gesalbt",
+        "note": "In «nicht mit Öl gesalbt» steht dasselbe hebräische Wort wie in «der Gesalbte JHWHs» ([[2SA.1.14]] und [[2SA.1.16]]); ob es vom Schild oder von Saul gesagt ist, lässt der Satz offen."
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "1SA.18.1"
+        ],
+        "note": "Von Jonatans Liebe zu David."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Aufbau des Liedes, Anreden, Wünsche und Kehrvers stimmen mit 1,17–27 überein; Wünsche stehen als Wünsche. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Struktur: 1,19 «Die Zier, Israel …» und 1,25 «Jonatan liegt auf deinen Höhen erschlagen!» ergänzt, sie rahmen das Lied",
+    "Sprecher: 1,20 wendet sich an mehrere, die der Text nicht nennt, nicht an Israel",
+    "Wortspiel zu 1,21: offen gelassen, ob «nicht mit Öl gesalbt» vom Schild oder von Saul gesagt ist, wie im Entscheid beim Vers"
+   ]
+  }
+ },
+ {
+  "suffix": "2SA-001",
+  "level": "chapter",
+  "target": "SUM-CH-2SA-001",
+  "reference": "2SA.1.1-2SA.1.27",
+  "children": [
+   "2SA-001-001-010",
+   "2SA-001-011-016",
+   "2SA-001-017-027"
+  ],
+  "core_de": "Ein Amalekiter meldet David den Tod Sauls und Jonatans und sagt, er habe Saul getötet; David trauert mit seinen Männern, lässt den Amalekiter erschlagen und stimmt über Saul und Jonatan eine Totenklage an.",
+  "gist_de": "David erfährt, dass Saul und Jonatan tot sind; er trauert, lässt den Amalekiter erschlagen, der sagt, er habe Saul getötet, und klagt in einem Lied um die beiden.",
+  "gsw": {
+   "gist_de": "De David ghört, dass de Saul und de Jonatan tot sind; er truuret, laat de Amalekiter erschlaa, wo seit, er heb de Saul tötet, und chlagt imene Lied um di beide."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "2SA.1.1-2SA.1.10",
+    "text_de": "Ein Amalekiter aus dem Lager Israels meldet David den Tod Sauls und Jonatans und sagt, er habe Saul auf dessen eigenes Wort hin getötet.",
+    "reason_de": "Die Nachricht, die das Kapitel auslöst (Kriterien 1 und 3).",
+    "keywords": [
+     "Saul und sein Sohn Jonatan sind tot",
+     "Tritt doch zu mir heran und töte mich"
+    ]
+   },
+   {
+    "reference": "2SA.1.11-2SA.1.16",
+    "text_de": "David und seine Männer trauern; David lässt den Amalekiter erschlagen, der nach eigener Aussage Saul, den Gesalbten JHWHs, getötet hat.",
+    "reason_de": "Davids Antwort auf Nachricht und Boten (Kriterien 1 und 2).",
+    "keywords": [
+     "klagten und weinten und fasteten bis zum Abend",
+     "den Gesalbten JHWHs umzubringen"
+    ]
+   },
+   {
+    "reference": "2SA.1.17-2SA.1.27",
+    "text_de": "David stimmt über Saul und Jonatan eine Totenklage an: «Wie sind die Helden gefallen!»",
+    "reason_de": "Höhepunkt und Schluss des Kapitels (Kriterien 1 und 2).",
+    "keywords": [
+     "diese Totenklage",
+     "Wie sind die Helden gefallen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Fragen Davids und Sauls letzte Worte im Einzelnen – im ersten Abschnitt",
+   "Die Aufrufe des Liedes an die Berge in Gilboa und zu den Städten der Philister – im dritten Abschnitt"
+  ],
+  "persons": [
+   "FIG-DAVID",
+   "FIG-SAUL",
+   "FIG-AMALEKITER-BOTE",
+   "FIG-JONATAN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Nachricht – Trauer und Urteil – Totenklage",
+     "range": "2SA.1.1-2SA.1.27",
+     "elements": [
+      {
+       "label": "Ein Amalekiter meldet David den Tod Sauls und Jonatans und sagt, er habe Saul getötet",
+       "ref": "2SA.1.1-2SA.1.10",
+       "role": "Abschnitt: Nachricht"
+      },
+      {
+       "label": "David und seine Männer trauern; der Amalekiter wird auf Davids Befehl erschlagen",
+       "ref": "2SA.1.11-2SA.1.16",
+       "role": "Abschnitt: Trauer und Urteil"
+      },
+      {
+       "label": "Davids Totenklage: «Wie sind die Helden gefallen!»",
+       "ref": "2SA.1.17-2SA.1.27",
+       "role": "Abschnitt: Lied"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "refs": [
+         "2SA.1.4",
+         "2SA.1.10",
+         "2SA.1.12",
+         "2SA.1.19",
+         "2SA.1.25",
+         "2SA.1.27"
+        ],
+        "word": "fallen, gefallen",
+        "role": "in der Meldung des Boten, in seinem Bericht über Saul, im Grund der Trauer und im Kehrvers des Liedes"
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "1SA.31.1-1SA.31.13"
+        ],
+        "note": "Der Bericht des Erzählers über die Schlacht auf dem Gilboa."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Die Kernaussage jedes Abschnitts und die Hauptaussage stehen in der Kapitelfassung; die Tötung Sauls bleibt Aussage des Amalekiters. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Moment und Zusammenfassung: Saul als der Gesalbte JHWHs genannt, in beiden Sprachen"
+   ]
+  },
+  "places": [
+   "FIG-ORT-ZIKLAG"
+  ]
+ }
+]

@@ -1,0 +1,158 @@
+{
+ "id": "CORE-2SA-001",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "2SA.1.1-2SA.1.27",
+ "target": "SUM-CH-2SA-001",
+ "children": [
+  "CORE-2SA-001-001-010",
+  "CORE-2SA-001-011-016",
+  "CORE-2SA-001-017-027"
+ ],
+ "core_de": "Ein Amalekiter meldet David den Tod Sauls und Jonatans und sagt, er habe Saul getötet; David trauert mit seinen Männern, lässt den Amalekiter erschlagen und stimmt über Saul und Jonatan eine Totenklage an.",
+ "gist_de": "David erfährt, dass Saul und Jonatan tot sind; er trauert, lässt den Amalekiter erschlagen, der sagt, er habe Saul getötet, und klagt in einem Lied um die beiden.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Nachricht – Trauer und Urteil – Totenklage",
+    "range": "2SA.1.1-2SA.1.27",
+    "elements": [
+     {
+      "label": "Ein Amalekiter meldet David den Tod Sauls und Jonatans und sagt, er habe Saul getötet",
+      "ref": "2SA.1.1-2SA.1.10",
+      "role": "Abschnitt: Nachricht"
+     },
+     {
+      "label": "David und seine Männer trauern; der Amalekiter wird auf Davids Befehl erschlagen",
+      "ref": "2SA.1.11-2SA.1.16",
+      "role": "Abschnitt: Trauer und Urteil"
+     },
+     {
+      "label": "Davids Totenklage: «Wie sind die Helden gefallen!»",
+      "ref": "2SA.1.17-2SA.1.27",
+      "role": "Abschnitt: Lied"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.1.4",
+        "2SA.1.10",
+        "2SA.1.12",
+        "2SA.1.19",
+        "2SA.1.25",
+        "2SA.1.27"
+       ],
+       "word": "fallen, gefallen",
+       "role": "in der Meldung des Boten, in seinem Bericht über Saul, im Grund der Trauer und im Kehrvers des Liedes"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.31.1-1SA.31.13"
+       ],
+       "note": "Der Bericht des Erzählers über die Schlacht auf dem Gilboa."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.1.1-2SA.1.10",
+   "text_de": "Ein Amalekiter aus dem Lager Israels meldet David den Tod Sauls und Jonatans und sagt, er habe Saul auf dessen eigenes Wort hin getötet.",
+   "reason_de": "Die Nachricht, die das Kapitel auslöst (Kriterien 1 und 3).",
+   "keywords": [
+    "Saul und sein Sohn Jonatan sind tot",
+    "Tritt doch zu mir heran und töte mich"
+   ]
+  },
+  {
+   "reference": "2SA.1.11-2SA.1.16",
+   "text_de": "David und seine Männer trauern; David lässt den Amalekiter erschlagen, der nach eigener Aussage Saul, den Gesalbten JHWHs, getötet hat.",
+   "reason_de": "Davids Antwort auf Nachricht und Boten (Kriterien 1 und 2).",
+   "keywords": [
+    "klagten und weinten und fasteten bis zum Abend",
+    "den Gesalbten JHWHs umzubringen"
+   ]
+  },
+  {
+   "reference": "2SA.1.17-2SA.1.27",
+   "text_de": "David stimmt über Saul und Jonatan eine Totenklage an: «Wie sind die Helden gefallen!»",
+   "reason_de": "Höhepunkt und Schluss des Kapitels (Kriterien 1 und 2).",
+   "keywords": [
+    "diese Totenklage",
+    "Wie sind die Helden gefallen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Fragen Davids und Sauls letzte Worte im Einzelnen – im ersten Abschnitt",
+  "Die Aufrufe des Liedes an die Berge in Gilboa und zu den Städten der Philister – im dritten Abschnitt"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-SAUL",
+  "FIG-AMALEKITER-BOTE",
+  "FIG-JONATAN"
+ ],
+ "places": [
+  "FIG-ORT-ZIKLAG"
+ ],
+ "basis": [
+  {
+   "record": "CORE-2SA-001-001-010",
+   "fingerprint": "893b25d9aedfa59f"
+  },
+  {
+   "record": "CORE-2SA-001-011-016",
+   "fingerprint": "75abf182cef14242"
+  },
+  {
+   "record": "CORE-2SA-001-017-027",
+   "fingerprint": "8d08035513c6d551"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Verknüpfungen mit Menschen und Orten aus 1. Samuel ergänzt.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Die Kernaussage jedes Abschnitts und die Hauptaussage stehen in der Kapitelfassung; die Tötung Sauls bleibt Aussage des Amalekiters. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Moment und Zusammenfassung: Saul als der Gesalbte JHWHs genannt, in beiden Sprachen"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Verknüpfungen mit Menschen und Orten aus 1. Samuel ergänzt",
+   "previous": {
+    "persons": [
+     "FIG-DAVID",
+     "FIG-SAUL",
+     "FIG-AMALEKITER-BOTE"
+    ],
+    "places": []
+   }
+  }
+ ]
+}

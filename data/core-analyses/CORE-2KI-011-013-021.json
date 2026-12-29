@@ -1,0 +1,239 @@
+{
+ "id": "CORE-2KI-011-013-021",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2KI.11.13-2KI.11.21",
+ "target": "TU-2KI-011-013-021",
+ "core_de": "Auf Jojadas Befehl wird Atalja aus dem Haus JHWHs geführt und getötet; Jojada schliesst den Bund, dass der König und das Volk das Volk JHWHs sein sollen; das Haus des Baal wird niedergerissen, und Joasch setzt sich auf den Thron.",
+ "gist_de": "Auf Jojadas Befehl wird Atalja aus dem Haus JHWHs geführt und getötet; er schliesst den Bund zwischen JHWH, dem König und dem Volk, das Haus des Baal wird niedergerissen, und Joasch setzt sich auf den Thron.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Atalja – Befehl – Tod – Bund – Haus des Baal – Thron – Ruhe",
+    "range": "2KI.11.13-2KI.11.21",
+    "elements": [
+     {
+      "label": "Atalja geht in das Haus JHWHs und sieht den König an der Säule, Beamte und Trompeten bei ihm; das Volk des Landes freut sich",
+      "ref": "2KI.11.13-2KI.11.14",
+      "role": "Atalja sieht"
+     },
+     {
+      "label": "Sie zerreisst ihre Kleider und ruft: Verschwörung! Verschwörung!",
+      "ref": "2KI.11.14",
+      "role": "Ruf"
+     },
+     {
+      "label": "Jojada: Führt sie hinaus und tötet, wer ihr folgt; sie soll nicht im Haus JHWHs getötet werden",
+      "ref": "2KI.11.15",
+      "role": "Befehl"
+     },
+     {
+      "label": "Atalja geht durch den Eingang für die Pferde zum Haus des Königs und wird dort getötet",
+      "ref": "2KI.11.16",
+      "role": "Tod",
+      "links": [
+       "2KI.11.20"
+      ]
+     },
+     {
+      "label": "Jojada schliesst den Bund",
+      "ref": "2KI.11.17",
+      "role": "Bund",
+      "child": "s2"
+     },
+     {
+      "label": "Das Volk des Landes reisst das Haus des Baal nieder, zerschlägt Altäre und Bilder und tötet Mattan, den Priester des Baal; Jojada setzt Aufseher ein",
+      "ref": "2KI.11.18",
+      "role": "Haus des Baal",
+      "links": [
+       "2KI.10.27"
+      ]
+     },
+     {
+      "label": "Der König wird vom Haus JHWHs in das Haus des Königs geführt und setzt sich auf den Thron",
+      "ref": "2KI.11.19",
+      "role": "Thron",
+      "child": "s3"
+     },
+     {
+      "label": "Das Volk des Landes freut sich, und die Stadt hat Ruhe; Joasch ist sieben Jahre alt",
+      "ref": "2KI.11.20-2KI.11.21",
+      "role": "Ruhe",
+      "links": [
+       "2KI.12.1"
+      ]
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Atalja",
+       "to": "nicht genannt",
+       "ref": "2KI.11.14"
+      },
+      {
+       "who": "Jojada",
+       "to": "die Hauptleute über hundert",
+       "ref": "2KI.11.15"
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "2KI.11.20",
+       "note": "Der Satz blickt auf die Tötung Ataljas in [[2KI.11.16]] zurück."
+      },
+      {
+       "ref": "2KI.11.21",
+       "note": "Das Alter Joaschs steht hier; die übrige Einleitungsformel folgt in [[2KI.12.1-2KI.12.3]]."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "2KI.11.14",
+       "note": "Statt «die Beamten» können die Hauptleute gemeint sein."
+      },
+      {
+       "ref": "2KI.11.16",
+       "note": "Ob sie Hand an Atalja legen oder ihr Platz machen, ist nicht ganz klar."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "2KI.11.18",
+       "refs": [
+        "2KI.10.27"
+       ],
+       "note": "Auch in Samaria wird das Haus des Baal niedergerissen, dort auf Jehus Befehl."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "zwei Bundesschlüsse",
+    "range": "2KI.11.17",
+    "elements": [
+     {
+      "label": "Zwischen JHWH und dem König und dem Volk: Sie sollen das Volk JHWHs sein",
+      "ref": "2KI.11.17",
+      "role": "mit JHWH"
+     },
+     {
+      "label": "Zwischen dem König und dem Volk",
+      "ref": "2KI.11.17",
+      "role": "König und Volk"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "2KI.11.17",
+       "note": "Was der Bund zwischen dem König und dem Volk enthält, sagt der Text nicht."
+      }
+     ]
+    },
+    "visual": "network",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "contrast",
+    "subtype": "Atalja ↔ Joasch: vom Haus JHWHs zum Haus des Königs",
+    "range": "2KI.11.16-2KI.11.19",
+    "elements": [
+     {
+      "label": "Atalja geht durch den Eingang für die Pferde ↔ Joasch kommt durch das Tor der Läufer",
+      "ref": "2KI.11.16",
+      "role": "Weg",
+      "links": [
+       "2KI.11.19"
+      ]
+     },
+     {
+      "label": "Beim Haus des Königs wird Atalja getötet ↔ Im Haus des Königs setzt sich Joasch auf den Thron",
+      "ref": "2KI.11.16",
+      "role": "Ziel",
+      "links": [
+       "2KI.11.19"
+      ]
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2KI.11.13-2KI.11.16",
+   "text_de": "Atalja sieht den König an der Säule und ruft: Verschwörung! Sie wird hinausgeführt und beim Haus des Königs getötet.",
+   "reason_de": "Wendepunkt mit wörtlicher Rede (Kriterien 2 und 3).",
+   "keywords": [
+    "Verschwörung! Verschwörung!",
+    "Und dort wurde sie getötet"
+   ]
+  },
+  {
+   "reference": "2KI.11.17-2KI.11.18",
+   "text_de": "Jojada schliesst den Bund, dass sie das Volk JHWHs sein sollen; das Haus des Baal wird niedergerissen.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "dass sie das Volk JHWHs sein sollten",
+    "in das Haus des Baal, und sie rissen es nieder"
+   ]
+  },
+  {
+   "reference": "2KI.11.19-2KI.11.21",
+   "text_de": "Joasch setzt sich auf den Thron der Könige; das Volk des Landes freut sich, und die Stadt hat Ruhe.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "setzte sich auf den Thron der Könige",
+    "die Stadt hatte Ruhe"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Trompeten und die Beamten beim König (11,14) – in der Struktur; das Blasen in der Zusammenfassung",
+  "Dass Atalja im Haus des Königs mit dem Schwert getötet worden ist (11,20) – blickt auf 11,16 zurück, zweimal erzählt, einmal gezählt"
+ ],
+ "persons": [
+  "FIG-ATALJA",
+  "FIG-JOJADA",
+  "FIG-JOASCH-JUDA"
+ ],
+ "places": [
+  "FIG-ORT-TEMPEL"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2KI.11.13-2KI.11.21",
+   "fingerprint": "6072963dfb1f229a"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Tod Ataljas, Bund, Haus des Baal und Thron am Text 11,13–21 geprüft; der Rückblick in 11,20 ist einmal gezählt.",
+  "changes_de": [
+   "Zusammenfassung: am Schluss «Joasch» statt «er»."
+  ]
+ }
+}

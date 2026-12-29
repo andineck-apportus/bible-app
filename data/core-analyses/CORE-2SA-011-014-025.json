@@ -1,0 +1,232 @@
+{
+ "id": "CORE-2SA-011-014-025",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.11.14-2SA.11.25",
+ "target": "TU-2SA-011-014-025",
+ "core_de": "David befiehlt Joab in einem Brief, den er Urija mitgibt, Urija dorthin zu stellen, wo der Kampf am heftigsten ist, damit er stirbt; Urija stirbt, und David lässt Joab sagen, diese Sache solle nicht böse sein in Joabs Augen.",
+ "gist_de": "David befiehlt Joab in einem Brief, den er Urija mitgibt, Urija so in den Kampf zu stellen, dass er stirbt; Urija fällt, und Joab lässt es David melden.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Brief – Tod – Bote – Antwort",
+    "range": "2SA.11.14-2SA.11.25",
+    "elements": [
+     {
+      "label": "David schreibt Joab: Stellt Urija nach vorn, wo der Kampf am heftigsten ist, und zieht euch hinter ihm zurück, damit er stirbt; den Brief schickt er durch die Hand Urijas",
+      "ref": "2SA.11.14-2SA.11.15",
+      "role": "Brief"
+     },
+     {
+      "label": "Joab stellt Urija an einen Ort, von dem er weiss, dass dort tapfere Männer sind; einige von den Knechten Davids fallen, und auch Urija stirbt",
+      "ref": "2SA.11.16-2SA.11.17",
+      "role": "Tod"
+     },
+     {
+      "label": "Joab schickt einen Boten und sagt ihm, was er antworten soll, wenn der Zorn des Königs aufsteigt",
+      "ref": "2SA.11.18-2SA.11.21",
+      "role": "Auftrag an den Boten",
+      "child": "s2"
+     },
+     {
+      "label": "Der Bote berichtet vom Kampf am Tor und von den Schützen auf der Mauer: Auch dein Knecht Urija, der Hetiter, ist tot",
+      "ref": "2SA.11.22-2SA.11.24",
+      "role": "Bericht"
+     },
+     {
+      "label": "David lässt Joab sagen, die Sache solle nicht böse sein in Joabs Augen; Joab soll den Kampf verstärken und die Stadt niederreissen, und der Bote soll ihm Mut machen",
+      "ref": "2SA.11.25",
+      "role": "Antwort"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.11.15"
+       ],
+       "who": "FIG-DAVID",
+       "to": "FIG-JOAB",
+       "note": "im Brief"
+      },
+      {
+       "refs": [
+        "2SA.11.19-2SA.11.21"
+       ],
+       "who": "FIG-JOAB",
+       "to": "FIG-BOTE-JOABS"
+      },
+      {
+       "refs": [
+        "2SA.11.23-2SA.11.24"
+       ],
+       "who": "FIG-BOTE-JOABS",
+       "to": "FIG-DAVID"
+      },
+      {
+       "refs": [
+        "2SA.11.25"
+       ],
+       "who": "FIG-DAVID",
+       "to": "der Bote, für Joab"
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.11.17",
+        "2SA.11.21",
+        "2SA.11.24"
+       ],
+       "word": "auch Urija, der Hetiter",
+       "role": "steht im Bericht des Erzählers, in Joabs Auftrag und in der Meldung des Boten jeweils am Schluss"
+      },
+      {
+       "refs": [
+        "2SA.11.14",
+        "2SA.11.18",
+        "2SA.11.22"
+       ],
+       "word": "schicken",
+       "role": "David schickt den Brief, Joab schickt den Boten"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "2SA.11.15-2SA.11.17",
+       "note": "Dass sich die anderen hinter Urija zurückziehen, wie der Brief verlangt, berichtet der Erzähler nicht."
+      },
+      {
+       "ref": "2SA.11.20-2SA.11.25",
+       "note": "Joab rechnet mit Davids Zorn; im hebräischen Text wird David nicht zornig."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "2SA.11.22",
+       "note": "In der Septuaginta wird David hier zornig und stellt die Fragen, die Joab vorausgesagt hat."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Wenn der König zornig wird, dann …",
+    "range": "2SA.11.19-2SA.11.21",
+    "elements": [
+     {
+      "label": "Wenn du dem König alles erzählt hast und sein Zorn aufsteigt",
+      "ref": "2SA.11.19-2SA.11.20",
+      "role": "Bedingung"
+     },
+     {
+      "label": "und er fragt: Warum seid ihr an die Stadt herangegangen? Hat nicht in Tebez eine Frau Abimelech mit einem Mühlstein von der Mauer erschlagen?",
+      "ref": "2SA.11.20-2SA.11.21",
+      "role": "vorausgesagte Fragen"
+     },
+     {
+      "label": "dann sollst du sagen: Auch dein Knecht Urija, der Hetiter, ist tot",
+      "ref": "2SA.11.21",
+      "role": "Antwort"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "JDG.9.50-JDG.9.54"
+       ],
+       "note": "Dort wird erzählt, wie Abimelech bei Tebez durch den Mühlstein getroffen wird."
+      }
+     ],
+     "modality": [
+      {
+       "ref": "2SA.11.19-2SA.11.21",
+       "kind": "Auftrag",
+       "note": "Was Joab erwartet, nicht was geschieht."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.11.14-2SA.11.17",
+   "text_de": "David schreibt Joab, er solle Urija nach vorn stellen, damit er stirbt; Joab stellt ihn dorthin, wo tapfere Männer sind, und Urija stirbt, dazu andere Knechte Davids.",
+   "reason_de": "Die Tötung Urijas auf Davids Befehl (Kriterien 1 und 2).",
+   "keywords": [
+    "Stellt Urija nach vorn",
+    "damit er getroffen wird und stirbt",
+    "auch Urija, der Hetiter, starb"
+   ]
+  },
+  {
+   "reference": "2SA.11.18-2SA.11.24",
+   "text_de": "Joab schickt David einen Boten; wenn der Zorn des Königs aufsteigt, soll der Bote sagen, dass auch Urija tot ist; der Bote meldet Urijas Tod.",
+   "reason_de": "Die Nachricht, mit dem dreimal wiederkehrenden Satz über Urijas Tod (Kriterien 2 und 3).",
+   "keywords": [
+    "Auch dein Knecht Urija, der Hetiter, ist tot",
+    "meldete David alles"
+   ]
+  },
+  {
+   "reference": "2SA.11.25",
+   "text_de": "David lässt Joab sagen, diese Sache solle nicht böse sein in Joabs Augen, denn das Schwert frisst bald diesen, bald jenen.",
+   "reason_de": "Davids Wort, dem der Schlusssatz des Kapitels gegenübersteht (Kriterien 1 und 2).",
+   "keywords": [
+    "Diese Sache soll nicht böse sein in deinen Augen",
+    "das Schwert frisst bald diesen, bald jenen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Einzelheiten zu Abimelech und dem Mühlstein (11,21) – Rückblick; in der Struktur",
+  "Ob Urija den Inhalt des Briefs kennt – der Text sagt es nicht"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-JOAB",
+  "FIG-URIJA",
+  "FIG-BOTE-JOABS"
+ ],
+ "places": [
+  "FIG-ORT-RABBA"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.11.14-2SA.11.25",
+   "fingerprint": "88faa5844759ea6e"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Brief, Tod, Auftrag an den Boten, Bericht und Davids Antwort stimmen mit 11,14–25 überein; Joabs vorausgesagte Fragen bleiben bedingt. Verweis [[JDG.9.50-JDG.9.54]] geprüft; Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage, Moment 3 und Struktur: «in seinen Augen» → «in Joabs Augen», eindeutiger Bezug",
+   "Moment 2 und Struktur: Bedingung («wenn der Zorn des Königs aufsteigt») ausgeschrieben"
+  ]
+ }
+}

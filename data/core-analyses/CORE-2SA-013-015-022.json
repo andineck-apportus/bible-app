@@ -1,0 +1,241 @@
+{
+ "id": "CORE-2SA-013-015-022",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.13.15-2SA.13.22",
+ "target": "TU-2SA-013-015-022",
+ "core_de": "Amnon hasst Tamar jetzt und lässt sie hinausbringen; sie zerreisst ihr Gewand, schreit immer weiter und bleibt einsam im Haus Absaloms; David wird sehr zornig, und Absalom hasst Amnon wegen der Gewalt an Tamar.",
+ "gist_de": "Nach der Gewalttat hasst Amnon Tamar und lässt sie hinausbringen; sie bleibt einsam im Haus ihres Bruders Absalom, und Absalom hasst Amnon.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Hass – Klage – Reaktionen",
+    "range": "2SA.13.15-2SA.13.22",
+    "elements": [
+     {
+      "label": "Amnon hasst Tamar und schickt sie weg",
+      "ref": "2SA.13.15-2SA.13.17",
+      "role": "Hass",
+      "child": "s2"
+     },
+     {
+      "label": "Der Diener bringt Tamar hinaus und verriegelt die Tür hinter ihr",
+      "ref": "2SA.13.18",
+      "role": "hinausgebracht"
+     },
+     {
+      "label": "Tamar streut Asche auf ihren Kopf, zerreisst ihr langes Gewand und schreit immer weiter",
+      "ref": "2SA.13.19",
+      "role": "Klage"
+     },
+     {
+      "label": "Absalom, Tamar und David nach der Tat",
+      "ref": "2SA.13.20-2SA.13.22",
+      "role": "Reaktionen",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "GEN.37.3"
+       ],
+       "note": "Auch das Gewand Josefs heisst dort «ein langes Gewand mit Ärmeln»."
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.13.15",
+        "2SA.13.22"
+       ],
+       "word": "hassen",
+       "role": "am Anfang hasst Amnon Tamar, am Schluss hasst Absalom Amnon"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Befehl – Widerspruch – Befehl",
+    "range": "2SA.13.15-2SA.13.17",
+    "elements": [
+     {
+      "label": "Amnon hasst Tamar, und der Hass ist grösser als vorher die Liebe: «Steh auf, geh!»",
+      "ref": "2SA.13.15",
+      "role": "Befehl"
+     },
+     {
+      "label": "Tamar: Mich wegzuschicken ist ein grosses Unrecht, schlimmer als das andere",
+      "ref": "2SA.13.16",
+      "role": "Widerspruch"
+     },
+     {
+      "label": "Amnon will nicht hören und sagt zu seinem Diener: Schickt sie hinaus, und verriegle die Tür hinter ihr!",
+      "ref": "2SA.13.16-2SA.13.17",
+      "role": "Befehl"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.13.15"
+       ],
+       "who": "FIG-AMNON",
+       "to": "FIG-TAMAR-DAVIDS-TOCHTER"
+      },
+      {
+       "refs": [
+        "2SA.13.16"
+       ],
+       "who": "FIG-TAMAR-DAVIDS-TOCHTER",
+       "to": "FIG-AMNON"
+      },
+      {
+       "refs": [
+        "2SA.13.17"
+       ],
+       "who": "FIG-AMNON",
+       "to": "sein Diener"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "2SA.13.16",
+       "note": "Der hebräische Satz ist schwierig und hier als Vergleich verstanden."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "Vier Reaktionen",
+    "range": "2SA.13.20-2SA.13.22",
+    "elements": [
+     {
+      "label": "Absalom sagt zu Tamar, sie solle schweigen, Amnon sei ihr Bruder, und sie solle sich die Sache nicht zu Herzen nehmen",
+      "ref": "2SA.13.20",
+      "role": "Absalom zu Tamar"
+     },
+     {
+      "label": "Tamar bleibt einsam im Haus ihres Bruders Absalom",
+      "ref": "2SA.13.20",
+      "role": "Tamar"
+     },
+     {
+      "label": "König David hört all diese Dinge und wird sehr zornig",
+      "ref": "2SA.13.21",
+      "role": "David"
+     },
+     {
+      "label": "Absalom redet nicht mit Amnon, weder im Bösen noch im Guten, denn er hasst ihn wegen der Gewalt an Tamar",
+      "ref": "2SA.13.22",
+      "role": "Absalom gegen Amnon"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.13.20"
+       ],
+       "who": "FIG-ABSALOM",
+       "to": "FIG-TAMAR-DAVIDS-TOCHTER"
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "2SA.13.21",
+       "note": "Eine längere Textfassung sagt weiter, David habe Amnon nicht gekränkt, weil er ihn liebte; der Bericht der United Bible Societies zieht sie vor."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.13.15-2SA.13.17",
+   "text_de": "Amnon hasst Tamar mehr, als er sie geliebt hat, und lässt sie hinausbringen; sie nennt das ein noch schlimmeres Unrecht.",
+   "reason_de": "Umschlag von Liebe in Hass und zweites Unrecht (Kriterien 1 und 2).",
+   "keywords": [
+    "grösser als die Liebe",
+    "Steh auf, geh",
+    "ist schlimmer als das andere"
+   ]
+  },
+  {
+   "reference": "2SA.13.18-2SA.13.19",
+   "text_de": "Tamar streut Asche auf ihren Kopf, zerreisst ihr langes Gewand und geht schreiend weg.",
+   "reason_de": "Tamars Klage (Kriterien 2 und 4).",
+   "keywords": [
+    "Asche auf ihren Kopf",
+    "zerriss sie",
+    "schrie immer weiter"
+   ]
+  },
+  {
+   "reference": "2SA.13.20-2SA.13.22",
+   "text_de": "Tamar bleibt einsam im Haus Absaloms; David wird sehr zornig, und Absalom redet nicht mit Amnon, denn er hasst ihn.",
+   "reason_de": "Die Folgen, aus denen der nächste Abschnitt entsteht (Kriterium 3).",
+   "keywords": [
+    "Tamar blieb einsam",
+    "er wurde sehr zornig",
+    "Absalom hasste Amnon"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Warum David nichts gegen Amnon unternimmt – der hebräische Text sagt es nicht; eine andere Textfassung nennt einen Grund, Entscheid zu 13,21",
+  "Was für ein Gewand Tamar genau trägt (13,18) – unsicher; Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-AMNON",
+  "FIG-ABSALOM",
+  "FIG-DAVID",
+  "FIG-TAMAR-DAVIDS-TOCHTER"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.13.15-2SA.13.22",
+   "fingerprint": "b5822c6f08580299"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Hass, Hinausbringen, Klage und die Reaktionen von Absalom, Tamar und David stimmen mit 13,15–22 überein; warum David nichts unternimmt, bleibt offen. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernsatz: «jagt sie hinaus» → «lässt sie hinausbringen» (13,17–18), in beiden Sprachen; Kernaussage: «aus dem Haus» → «hinaus»",
+   "Moment 2: Begründung «vor allen» gestrichen, das steht nicht im Text",
+   "Personen und Orte aus dem Bildlexikon ergänzt: Tamar"
+  ]
+ }
+}

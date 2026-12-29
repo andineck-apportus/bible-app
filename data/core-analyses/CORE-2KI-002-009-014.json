@@ -1,0 +1,203 @@
+{
+ "id": "CORE-2KI-002-009-014",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2KI.2.9-2KI.2.14",
+ "target": "TU-2KI-002-009-014",
+ "core_de": "Elischa bittet um einen doppelten Anteil von Elijas Geist; Elija steigt im Sturm zum Himmel hinauf, Elischa sieht es, hebt Elijas Mantel auf und teilt damit das Wasser des Jordans.",
+ "gist_de": "Elija steigt im Sturm zum Himmel hinauf; Elischa sieht es und kehrt mit Elijas Mantel über den Jordan zurück.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Bitte – Trennung – Ruf – Mantel – Wasser",
+    "range": "2KI.2.9-2KI.2.14",
+    "elements": [
+     {
+      "label": "Elischa bittet um einen doppelten Anteil von Elijas Geist",
+      "ref": "2KI.2.9-2KI.2.10",
+      "role": "Bitte",
+      "child": "s2"
+     },
+     {
+      "label": "Wagen und Pferde aus Feuer trennen die beiden; Elija steigt im Sturm zum Himmel hinauf",
+      "ref": "2KI.2.11",
+      "role": "Trennung",
+      "links": [
+       "2KI.2.1"
+      ]
+     },
+     {
+      "label": "Elischa sieht es, ruft «Mein Vater, mein Vater!» und zerreisst seine Kleider",
+      "ref": "2KI.2.12",
+      "role": "Ruf",
+      "links": [
+       "2KI.2.10"
+      ]
+     },
+     {
+      "label": "Er hebt den Mantel Elijas auf und kehrt an den Jordan um",
+      "ref": "2KI.2.13",
+      "role": "Mantel"
+     },
+     {
+      "label": "Er schlägt auf das Wasser, es teilt sich, und er geht hinüber",
+      "ref": "2KI.2.14",
+      "role": "Wasser",
+      "links": [
+       "2KI.2.8"
+      ]
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ELIJA",
+       "to": "FIG-ELISA",
+       "refs": [
+        "2KI.2.9",
+        "2KI.2.10"
+       ]
+      },
+      {
+       "who": "FIG-ELISA",
+       "to": "FIG-ELIJA",
+       "refs": [
+        "2KI.2.9",
+        "2KI.2.12"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "der Mantel Elijas",
+       "refs": [
+        "2KI.2.8",
+        "2KI.2.13",
+        "2KI.2.14"
+       ],
+       "role": "fällt von Elija herab, und Elischa hebt ihn auf; mit ihm teilt sich das Wasser zweimal"
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "2KI.2.11",
+       "note": "Elija steigt «im Sturm» hinauf; dass er im Wagen fährt, sagt der Text nicht."
+      },
+      {
+       "ref": "2KI.2.12",
+       "note": "«Israels Wagen und seine Reiter» kann Elija meinen oder das, was Elischa sieht."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "siehst du es ↔ siehst du es nicht",
+    "range": "2KI.2.9-2KI.2.10",
+    "elements": [
+     {
+      "label": "Ein doppelter Anteil von deinem Geist soll auf mich kommen",
+      "ref": "2KI.2.9",
+      "role": "Bitte"
+     },
+     {
+      "label": "Wenn du siehst, wie ich weggenommen werde: Dann soll es dir so geschehen",
+      "ref": "2KI.2.10",
+      "role": "Fall 1",
+      "links": [
+       "2KI.2.12"
+      ]
+     },
+     {
+      "label": "Wenn nicht: Dann geschieht es nicht",
+      "ref": "2KI.2.10",
+      "role": "Fall 2"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "2KI.2.9",
+       "note": "Mit demselben Ausdruck bekommt in [[DEU.21.17]] der erstgeborene Sohn den doppelten Anteil am Erbe; dann ginge es um die Stellung des ersten Erben."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2KI.2.9-2KI.2.10",
+   "text_de": "Elischa bittet um einen doppelten Anteil von Elijas Geist; es soll geschehen, wenn er sieht, wie Elija weggenommen wird.",
+   "reason_de": "Bitte und Bedingung (Kriterien 1 und 3).",
+   "keywords": [
+    "ein doppelter Anteil von deinem Geist",
+    "Wenn du mich siehst"
+   ]
+  },
+  {
+   "reference": "2KI.2.11-2KI.2.12",
+   "text_de": "Ein Wagen und Pferde aus Feuer trennen die beiden; Elija steigt im Sturm zum Himmel hinauf, und Elischa sieht es.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "stieg im Sturm zum Himmel hinauf",
+    "Elischa sah es"
+   ]
+  },
+  {
+   "reference": "2KI.2.13-2KI.2.14",
+   "text_de": "Elischa hebt Elijas Mantel auf und schlägt damit auf den Jordan; das Wasser teilt sich, und er geht hinüber.",
+   "reason_de": "Wiederholt 2,8 (Kriterien 2 und 3).",
+   "keywords": [
+    "hob den Mantel Elijas auf",
+    "Wo ist JHWH, der Gott Elijas?"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass Elischa seine Kleider zerreisst (2,12) – in Struktur und Zusammenfassung"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-ELIJA",
+  "FIG-ELISA"
+ ],
+ "places": [
+  "FIG-ORT-JORDAN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2KI.2.9-2KI.2.14",
+   "fingerprint": "b99abf4bcee4f32d"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bitte, Bedingung, Trennung durch Wagen und Pferde, Aufstieg im Sturm und zweite Teilung des Wassers am Text 2,9–14 geprüft; dass Elija im Wagen fährt, ist richtig ausgeschlossen; Verweis auf 5. Mose 21,17 am Text nachgeschlagen.",
+  "changes_de": [
+   "Leitwort «der Mantel Elijas»: «geht von Elija auf Elischa über» → «fällt von Elija herab, und Elischa hebt ihn auf» (2,13).",
+   "omitted_de: Begründungen angeglichen; was in Struktur und Zusammenfassung steht, ist so bezeichnet."
+  ]
+ }
+}

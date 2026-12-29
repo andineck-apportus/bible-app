@@ -1,0 +1,1142 @@
+[
+ {
+  "suffix": "2SA-019-001-008",
+  "level": "section",
+  "target": "TU-2SA-019-001-008",
+  "reference": "2SA.19.1-2SA.19.8",
+  "core_de": "Davids Trauer um Absalom macht die Rettung für das ganze Volk zur Trauer; Joab wirft ihm vor, die zu lieben, die ihn hassen, und seine Knechte zu beschämen, und David setzt sich ins Tor, wo das ganze Volk vor ihn kommt.",
+  "gist_de": "David weint um Absalom, und die Rettung wird für das ganze Volk zur Trauer; Joab wirft David vor, er habe seine Knechte beschämt, die ihm das Leben gerettet haben. Da setzt sich David ins Tor, und das ganze Volk kommt vor ihn.",
+  "gsw": {
+   "gist_de": "De David briegget um de Absalom, und d Rettig wird em ganze Volk zur Truur; de Joab wirft em vor, er heb sini Chnächt beschämt, wo ihm s Läbe grettet händ. Da setzt sich de David is Tor, und s ganz Volk chunnt vor en."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "2SA.19.1-2SA.19.4",
+    "text_de": "Der König weint mit verhülltem Gesicht um Absalom; die Rettung wird für das ganze Volk zur Trauer, und es stiehlt sich in die Stadt wie Leute, die sich schämen, weil sie in der Schlacht geflohen sind.",
+    "reason_de": "Die Lage, die Joabs Rede auslöst (Kriterium 3).",
+    "keywords": [
+     "die Rettung",
+     "stahl sich an jenem Tag in die Stadt",
+     "mein Sohn Absalom"
+    ]
+   },
+   {
+    "reference": "2SA.19.5-2SA.19.7",
+    "text_de": "Joab wirft David vor, er habe die beschämt, die ihm das Leben gerettet haben, er liebe die, die ihn hassen, und hasse die, die ihn lieben; Joab fordert ihn auf, hinauszugehen und den Knechten freundlich zuzureden, sonst bleibe in dieser Nacht keiner bei ihm.",
+    "reason_de": "Joabs Rede; danach geht David hinaus (Kriterien 1 und 2).",
+    "keywords": [
+     "Heute hast du alle deine Knechte beschämt",
+     "du liebst die, die dich hassen",
+     "rede deinen Knechten freundlich zu"
+    ]
+   },
+   {
+    "reference": "2SA.19.8",
+    "text_de": "David setzt sich ins Tor, und das ganze Volk kommt vor den König; Israel aber ist geflohen.",
+    "reason_de": "Ausgang der Szene (Kriterium 3).",
+    "keywords": [
+     "setzte sich ins Tor",
+     "kam vor den König"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Ob Joab mit den Knechten auch sich selbst meint – der Text sagt es nicht",
+   "Dass die Rettung im Hebräischen auch «Sieg» heissen kann (19,2) – beim Vers"
+  ],
+  "persons": [
+   "FIG-DAVID",
+   "FIG-ABSALOM",
+   "FIG-JOAB"
+  ],
+  "places": [
+   "FIG-ORT-STADTTOR"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Trauer – Vorwurf – Gang ins Tor",
+     "range": "2SA.19.1-2SA.19.8",
+     "elements": [
+      {
+       "label": "Man meldet Joab, dass der König um Absalom weint; die Rettung wird für das ganze Volk zur Trauer",
+       "ref": "2SA.19.1-2SA.19.2",
+       "role": "Trauer"
+      },
+      {
+       "label": "Das Volk stiehlt sich in die Stadt wie Leute, die sich schämen",
+       "ref": "2SA.19.3",
+       "role": "Wirkung auf das Volk"
+      },
+      {
+       "label": "Der König hat sein Gesicht verhüllt und schreit nach Absalom, seinem Sohn",
+       "ref": "2SA.19.4",
+       "role": "Klage"
+      },
+      {
+       "label": "Joab geht zum König ins Haus und redet mit ihm",
+       "ref": "2SA.19.5-2SA.19.7",
+       "role": "Rede",
+       "child": "s2"
+      },
+      {
+       "label": "Der König setzt sich ins Tor, und das ganze Volk kommt vor ihn; Israel ist geflohen, jeder zu seinem Zelt",
+       "ref": "2SA.19.8",
+       "role": "Ausgang"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-JOAB",
+        "to": "FIG-DAVID",
+        "refs": [
+         "2SA.19.5-2SA.19.7"
+        ]
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "2SA.18.33"
+        ],
+        "note": "Dort beginnt die Klage, die hier wiederkehrt."
+       },
+       {
+        "refs": [
+         "2SA.19.41"
+        ],
+        "note": "Dort steht dasselbe Verb: Die Männer Judas hätten den König «gestohlen»."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "argument",
+     "subtype": "Vorwurf, Beweis und Drohung",
+     "range": "2SA.19.5-2SA.19.7",
+     "elements": [
+      {
+       "label": "Heute hast du alle deine Knechte beschämt, die dein Leben und das Leben deiner Familie gerettet haben",
+       "ref": "2SA.19.5",
+       "role": "Vorwurf"
+      },
+      {
+       "label": "Du liebst die, die dich hassen ↔ und hasst die, die dich lieben",
+       "ref": "2SA.19.6",
+       "role": "Gegensatz"
+      },
+      {
+       "label": "Wenn Absalom lebte und wir alle tot wären → dann wäre es recht in deinen Augen",
+       "ref": "2SA.19.6",
+       "role": "Beweis aus einem gedachten Fall"
+      },
+      {
+       "label": "Steh auf, geh hinaus und rede deinen Knechten freundlich zu",
+       "ref": "2SA.19.7",
+       "role": "Aufforderung"
+      },
+      {
+       "label": "Wenn du nicht hinausgehst → bleibt heute Nacht kein einziger Mann bei dir, und das ist schlimmer als alles Böse seit deiner Jugend",
+       "ref": "2SA.19.7",
+       "role": "Bedingung und Folge, mit Schwur"
+      }
+     ],
+     "features": {
+      "stance": [
+       {
+        "note": "Dass David die hasse, die ihn lieben, und zeige, dass er keine Anführer und Knechte habe, ist Joabs Vorwurf; der Erzähler sagt es nicht.",
+        "ref": "2SA.19.5-2SA.19.7"
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Drohung",
+        "note": "Joab schwört bei JHWH, was geschehen werde, wenn der König nicht hinausgeht.",
+        "ref": "2SA.19.7"
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Trauer, Wirkung auf das Volk, Joabs Rede und der Gang ins Tor stimmen mit 19,1–8 überein; der Vorwurf bleibt Joabs Rede, die Drohung mit Bedingung und Folge ist vollständig. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Kernsatz: «vor allen» gestrichen, das steht nicht im Text; das «ganze» Volk; David mit Namen; in beiden Sprachen",
+    "Moment 2: «beschäme» → «habe beschämt»; die Aufforderung, freundlich zuzureden, ergänzt",
+    "Struktur: Joabs Vorwurf näher am Wortlaut von 19,6",
+    "Zusammenfassung: König David am Anfang mit Namen genannt, in beiden Sprachen"
+   ]
+  }
+ },
+ {
+  "suffix": "2SA-019-009-015",
+  "level": "section",
+  "target": "TU-2SA-019-009-015",
+  "reference": "2SA.19.9-2SA.19.15",
+  "core_de": "In allen Stämmen Israels streitet das Volk darüber, dass niemand den König zurückbringt; David lässt die Ältesten Judas fragen, warum sie die Letzten sein wollen, und Amasa das Amt des Heerführers versprechen; alle Männer Judas werden gewonnen und kommen ihm bis Gilgal entgegen.",
+  "gist_de": "In allen Stämmen Israels streitet das Volk, warum niemand den König zurückbringt; David lässt die Ältesten Judas fragen, warum sie die Letzten sein wollen, und die Männer Judas werden gewonnen und kommen ihm bis Gilgal entgegen.",
+  "gsw": {
+   "gist_de": "I allne Stämm vo Israel striitet s Volk, wieso niemer de Chönig zruggbringt; de David laat di Ältischte vo Juda la fröge, wieso si di Letschte wänd sii, und d Manne vo Juda wärded gwunne und chömed em bis uf Gilgal entgäge."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "2SA.19.9-2SA.19.10",
+    "text_de": "Das ganze Volk streitet in allen Stämmen Israels: Der König habe es gerettet und sei vor Absalom geflohen, Absalom sei tot; warum schweige man, statt den König zurückzubringen?",
+    "reason_de": "Anfang: Israel redet zuerst (Kriterium 3).",
+    "keywords": [
+     "stritt in allen Stämmen Israels",
+     "Warum schweigt ihr"
+    ]
+   },
+   {
+    "reference": "2SA.19.11-2SA.19.13",
+    "text_de": "David lässt die Ältesten Judas fragen, warum sie die Letzten sein wollen, die ihn zurückbringen: Sie seien seine Brüder; Amasa verspricht er mit einem Schwur, dass dieser anstelle Joabs Heerführer wird.",
+    "reason_de": "Davids Botschaft, die Wende (Kriterien 1 und 2).",
+    "keywords": [
+     "Warum wollt ihr die Letzten sein",
+     "mein Knochen und mein Fleisch",
+     "anstelle Joabs"
+    ]
+   },
+   {
+    "reference": "2SA.19.14-2SA.19.15",
+    "text_de": "Die Männer Judas werden gewonnen wie ein einziger Mann und rufen den König zurück; er kommt bis an den Jordan, wo Juda ihn hinüberführen will.",
+    "reason_de": "Ausgang (Kriterien 1 und 3).",
+    "keywords": [
+     "gewann er das Herz aller Männer Judas",
+     "Kehr zurück",
+     "nach Gilgal gekommen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Ob «Das Wort ganz Israels ist doch zum König gekommen» (19,11) zur Botschaft gehört oder zur Erzählung – beim Vers",
+   "Wer in 19,14 das Herz Judas gewinnt – der Text sagt nur «er»"
+  ],
+  "persons": [
+   "FIG-DAVID",
+   "FIG-STAEMME-ISRAELS",
+   "FIG-ZADOK",
+   "FIG-ABJATAR"
+  ],
+  "places": [
+   "FIG-ORT-JORDAN",
+   "FIG-ORT-GILGAL"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Streit – Botschaft – Einladung – Weg an den Jordan",
+     "range": "2SA.19.9-2SA.19.15",
+     "elements": [
+      {
+       "label": "In allen Stämmen Israels streitet das Volk: Der König hat uns gerettet, und Absalom ist tot; warum schweigt ihr, statt den König zurückzubringen?",
+       "ref": "2SA.19.9-2SA.19.10",
+       "role": "Israel"
+      },
+      {
+       "label": "David lässt die Ältesten Judas durch Zadok und Abjatar fragen, warum sie die Letzten sein wollen, die ihn zurückbringen: Sie seien seine Brüder",
+       "ref": "2SA.19.11-2SA.19.12",
+       "role": "Botschaft an Juda"
+      },
+      {
+       "label": "David schwört, dass Amasa für immer Heerführer anstelle Joabs sein soll",
+       "ref": "2SA.19.13",
+       "role": "Botschaft an Amasa"
+      },
+      {
+       "label": "Alle Männer Judas werden gewonnen und lassen den König zurückrufen",
+       "ref": "2SA.19.14",
+       "role": "Wirkung"
+      },
+      {
+       "label": "Der König kommt an den Jordan; Juda ist nach Gilgal gekommen, um ihn hinüberzuführen",
+       "ref": "2SA.19.15",
+       "role": "Weg"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "das Volk in den Stämmen Israels",
+        "to": "einander",
+        "refs": [
+         "2SA.19.9-2SA.19.10"
+        ]
+       },
+       {
+        "who": "FIG-DAVID",
+        "to": "die Ältesten Judas und Amasa, durch Zadok und Abjatar",
+        "refs": [
+         "2SA.19.11-2SA.19.13"
+        ]
+       },
+       {
+        "who": "die Männer Judas",
+        "to": "FIG-DAVID",
+        "refs": [
+         "2SA.19.14"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Schwur",
+        "note": "David verspricht Amasa das Amt mit einer Schwurformel; dass er es ihm gibt, wird hier nicht erzählt.",
+        "ref": "2SA.19.13"
+       }
+      ],
+      "text_forms": [
+       {
+        "note": "Der Satz «Das Wort ganz Israels ist doch zum König gekommen» kann auch eine Bemerkung des Erzählers sein; so versteht ihn die Vulgata.",
+        "ref": "2SA.19.11"
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "2SA.17.25"
+        ],
+        "note": "Dort setzt Absalom Amasa anstelle Joabs über das Heer."
+       },
+       {
+        "refs": [
+         "2SA.5.1"
+        ],
+        "note": "Dort sagen die Stämme Israels zu David: «dein Knochen und dein Fleisch»."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Streit, Botschaft, Wirkung und Weg an den Jordan stimmen mit 19,9–15 überein; wer das Herz Judas gewinnt (19,14) und ob der Satz über das Wort Israels zur Botschaft gehört (19,11), bleibt offen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Moment 1: «warum schweigen alle?» → «warum schweige man, statt den König zurückzubringen?»; «alle» steht nicht im Text",
+    "Struktur: «warum bringt ihn niemand zurück?» konnte Absalom meinen",
+    "Moment 2 und Zusammenfassung: Die Zusage geht mit einem Schwur an Amasa, nicht an die Ältesten; Zusammenfassung in beiden Sprachen",
+    "Personen und Orte: Stämme Israels und Gilgal ergänzt, Absalom gestrichen (nur erwähnt)"
+   ]
+  }
+ },
+ {
+  "suffix": "2SA-019-016-023",
+  "level": "section",
+  "target": "TU-2SA-019-016-023",
+  "reference": "2SA.19.16-2SA.19.23",
+  "core_de": "Schimi kommt David am Jordan entgegen, sagt, er habe gesündigt, und bittet, ihm keine Schuld anzurechnen; Abischai fragt, ob Schimi nicht getötet werden solle, aber David schwört Schimi, dass er nicht sterben werde.",
+  "gist_de": "Schimi, der David verflucht hatte, kommt ihm am Jordan entgegen, sagt, er habe gesündigt, und bittet, ihm keine Schuld anzurechnen; Abischai fragt, ob Schimi nicht getötet werden solle, aber David schwört Schimi, dass er nicht sterben werde.",
+  "gsw": {
+   "gist_de": "De Schimi, wo de David verfluecht hät, chunnt em am Jordan entgäge, seit, er heb gsündiget, und bittet, dass de David em kei Schuld aarächnet; de Abischai fröget, öb de Schimi nöd söll umbracht wärde, aber de David schwört em Schimi, dass er nöd stirbt."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "2SA.19.16-2SA.19.18",
+    "text_de": "Schimi eilt mit 1000 Männern aus Benjamin und mit Ziba, dessen Söhnen und Knechten an den Jordan und fällt vor dem König nieder.",
+    "reason_de": "Die Begegnung am Jordan (Kriterium 3).",
+    "keywords": [
+     "beeilte sich",
+     "tausend Mann aus Benjamin",
+     "fiel vor dem König nieder"
+    ]
+   },
+   {
+    "reference": "2SA.19.19-2SA.19.20",
+    "text_de": "Schimi bittet den König, ihm keine Schuld anzurechnen: Er habe gesündigt und sei als Erster vom Haus Josef gekommen.",
+    "reason_de": "Das Geständnis (Kriterien 1 und 2).",
+    "keywords": [
+     "rechne mir keine Schuld an",
+     "Ich habe gesündigt",
+     "als Erster vom ganzen Haus Josef"
+    ]
+   },
+   {
+    "reference": "2SA.19.21-2SA.19.23",
+    "text_de": "Abischai fragt, ob Schimi nicht getötet werden solle, weil er den Gesalbten JHWHs verflucht hat; David weist ihn ab und fragt, ob heute jemand in Israel getötet werden solle, und schwört Schimi, dass er nicht sterben wird.",
+    "reason_de": "Davids Entscheid (Kriterien 1 und 3).",
+    "keywords": [
+     "den Gesalbten JHWHs verflucht",
+     "Soll heute jemand in Israel getötet werden",
+     "Du wirst nicht sterben"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Ob Schimi oder der König über den Jordan geht, als Schimi niederfällt (19,18) – der Text sagt es nicht",
+   "Dass David mit Salomo später noch einmal über Schimi spricht ([[1KI.2.8]]) – im Aufbau als Verweis"
+  ],
+  "persons": [
+   "FIG-DAVID",
+   "FIG-SCHIMI",
+   "FIG-ABISCHAI",
+   "FIG-ZIBA"
+  ],
+  "places": [
+   "FIG-ORT-JORDAN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "dialogue",
+     "subtype": "Ankunft – Bitte – Forderung – Schwur",
+     "range": "2SA.19.16-2SA.19.23",
+     "elements": [
+      {
+       "label": "Schimi eilt mit tausend Mann aus Benjamin, mit Ziba und dessen fünfzehn Söhnen und zwanzig Knechten zum Jordan, vor den König",
+       "ref": "2SA.19.16-2SA.19.17",
+       "role": "Ankunft"
+      },
+      {
+       "label": "Die Fähre bringt das Haus des Königs hinüber; Schimi fällt vor dem König nieder",
+       "ref": "2SA.19.18",
+       "role": "Ort der Bitte"
+      },
+      {
+       "label": "Schimi: Rechne mir keine Schuld an; ich habe gesündigt und komme als Erster vom Haus Josef",
+       "ref": "2SA.19.19-2SA.19.20",
+       "role": "Bitte"
+      },
+      {
+       "label": "Abischai: Soll Schimi nicht getötet werden, weil er den Gesalbten JHWHs verflucht hat?",
+       "ref": "2SA.19.21",
+       "role": "Forderung als Frage"
+      },
+      {
+       "label": "David: Was habe ich mit euch zu tun, ihr Söhne Zerujas? Soll heute jemand in Israel getötet werden?",
+       "ref": "2SA.19.22",
+       "role": "Abweisung"
+      },
+      {
+       "label": "David sagt Schimi, dass er nicht sterben wird, und schwört es ihm",
+       "ref": "2SA.19.23",
+       "role": "Schwur"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-SCHIMI",
+        "to": "FIG-DAVID",
+        "refs": [
+         "2SA.19.19-2SA.19.20"
+        ]
+       },
+       {
+        "who": "FIG-ABISCHAI",
+        "to": "FIG-DAVID",
+        "refs": [
+         "2SA.19.21"
+        ]
+       },
+       {
+        "who": "FIG-DAVID",
+        "to": "FIG-ABISCHAI",
+        "refs": [
+         "2SA.19.22"
+        ]
+       },
+       {
+        "who": "FIG-DAVID",
+        "to": "FIG-SCHIMI",
+        "refs": [
+         "2SA.19.23"
+        ]
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "2SA.16.5-2SA.16.13"
+        ],
+        "note": "Dort verflucht Schimi David, und schon dort will Abischai ihn töten."
+       },
+       {
+        "refs": [
+         "1SA.11.13"
+        ],
+        "note": "Ähnlicher Satz: Auch Saul sagt nach einem Sieg, an diesem Tag solle niemand getötet werden."
+       },
+       {
+        "refs": [
+         "1KI.2.8-1KI.2.9"
+        ],
+        "note": "Dort kommt David auf diesen Schwur zurück."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Ankunft, Bitte, Abischais Einwand und Davids Schwur stimmen mit 19,16–23 überein; wer beim Niederfallen über den Jordan geht, bleibt offen. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Kernaussage, Kernsatz und Moment 3: Abischai «verlangt» → «fragt, ob»; er redet in einer Frage; ebenso Davids Antwort als Frage",
+    "Kernaussage und Kernsatz: «schwört ihm» konnte Abischai meinen → «schwört Schimi»; Kernsatz in beiden Sprachen"
+   ]
+  }
+ },
+ {
+  "suffix": "2SA-019-024-030",
+  "level": "section",
+  "target": "TU-2SA-019-024-030",
+  "reference": "2SA.19.24-2SA.19.30",
+  "core_de": "Mefi-Boschet kommt ungepflegt zum König und sagt, Ziba habe ihn betrogen und verleumdet; David entscheidet, Mefi-Boschet und Ziba sollten das Land teilen, und Mefi-Boschet sagt, Ziba solle sogar alles nehmen, nachdem der König in Frieden in sein Haus gekommen ist.",
+  "gist_de": "Mefi-Boschet, der sich seit dem Weggang des Königs nicht gepflegt hat, sagt, Ziba habe ihn betrogen und verleumdet; David lässt beide das Land teilen, und Mefi-Boschet sagt, Ziba solle sogar alles nehmen.",
+  "gsw": {
+   "gist_de": "De Mefi-Boschet, wo sich nöd pflägt hät, sit de Chönig wäggange isch, seit, de Ziba heb en betroge und schlächt gmacht; de David laat di beide s Land la teile, und de Mefi-Boschet seit, de Ziba söll sogar alles näh."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "2SA.19.24-2SA.19.28",
+    "text_de": "Mefi-Boschet kommt mit ungepflegten Füssen, ungepflegtem Schnurrbart und ungewaschenen Kleidern und sagt, sein Knecht habe ihn betrogen und beim König verleumdet; der König solle tun, was gut ist in seinen Augen.",
+    "reason_de": "Mefi-Boschets Aussehen und seine Aussage gegen Ziba (Kriterien 1 und 2).",
+    "keywords": [
+     "Füsse nicht gepflegt",
+     "mein Knecht hat mich betrogen",
+     "bei meinem Herrn, dem König, verleumdet"
+    ]
+   },
+   {
+    "reference": "2SA.19.29-2SA.19.30",
+    "text_de": "David sagt, die beiden sollten das Land teilen; Mefi-Boschet sagt, Ziba solle sogar alles nehmen, nachdem der König in Frieden in sein Haus gekommen ist.",
+    "reason_de": "Der Entscheid und Mefi-Boschets Antwort (Kriterien 1 und 3).",
+    "keywords": [
+     "ihr sollt das Land teilen",
+     "Er soll sogar alles nehmen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Ob Ziba oder Mefi-Boschet die Wahrheit sagt – der Text entscheidet es nicht",
+   "Wo die beiden sich begegnen (19,25) – unklar, beim Vers"
+  ],
+  "persons": [
+   "FIG-DAVID",
+   "FIG-MEFI-BOSCHET",
+   "FIG-ZIBA"
+  ],
+  "places": [
+   "FIG-ORT-JERUSALEM"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "dialogue",
+     "subtype": "Frage, Verteidigung, Entscheid, Antwort",
+     "range": "2SA.19.24-2SA.19.30",
+     "elements": [
+      {
+       "label": "Mefi-Boschet, der Sohn Sauls, kommt dem König entgegen: Füsse und Schnurrbart nicht gepflegt, Kleider nicht gewaschen, seit der König weggegangen ist",
+       "ref": "2SA.19.24",
+       "role": "Ankunft"
+      },
+      {
+       "label": "David: Warum bist du nicht mit mir gegangen?",
+       "ref": "2SA.19.25",
+       "role": "Frage"
+      },
+      {
+       "label": "Mefi-Boschet: Mein Knecht hat mich betrogen und verleumdet; der König ist wie der Engel Gottes und hat mich an seinen Tisch gesetzt; was habe ich noch für ein Recht, zu ihm zu schreien?",
+       "ref": "2SA.19.26-2SA.19.28",
+       "role": "Verteidigung"
+      },
+      {
+       "label": "David: Du und Ziba, ihr sollt das Land teilen",
+       "ref": "2SA.19.29",
+       "role": "Entscheid"
+      },
+      {
+       "label": "Mefi-Boschet: Er soll sogar alles nehmen, nachdem der König in Frieden in sein Haus gekommen ist",
+       "ref": "2SA.19.30",
+       "role": "Antwort"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-DAVID",
+        "to": "FIG-MEFI-BOSCHET",
+        "refs": [
+         "2SA.19.25",
+         "2SA.19.29"
+        ]
+       },
+       {
+        "who": "FIG-MEFI-BOSCHET",
+        "to": "FIG-DAVID",
+        "refs": [
+         "2SA.19.26-2SA.19.28",
+         "2SA.19.30"
+        ]
+       }
+      ],
+      "stance": [
+       {
+        "note": "Den Betrug wirft nur Mefi-Boschet Ziba vor; in [[2SA.16.3]] sagt Ziba es anders, und der Text entscheidet nicht.",
+        "ref": "2SA.19.26-2SA.19.27"
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "2SA.16.1-2SA.16.4"
+        ],
+        "note": "Dort gibt David Ziba alles, was Mefi-Boschet gehört."
+       },
+       {
+        "refs": [
+         "2SA.9.6-2SA.9.10"
+        ],
+        "note": "Dort gibt David Mefi-Boschet das Land Sauls und einen Platz an seinem Tisch."
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Aussehen, Frage, Verteidigung, Entscheid und Antwort stimmen mit 19,24–30 überein; der Betrug bleibt Mefi-Boschets Aussage, der Text entscheidet nicht. Der unklare Ort (19,25) ist vermerkt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Kernaussage: «er und Ziba» → «Mefi-Boschet und Ziba»",
+    "Moment 1: «überlasse die Entscheidung» → was der Text sagt",
+    "Struktur und Zusammenfassung: Mefi-Boschets Platz am Tisch des Königs (19,28) ergänzt; er erklärt die Frage nach dem Recht",
+    "Personen: Saul gestrichen, nur als Vorfahre genannt",
+    "Zusammenfassung: Mefi-Boschet mit Namen, «Er soll sogar alles nehmen» auf Ziba bezogen; in beiden Sprachen"
+   ]
+  }
+ },
+ {
+  "suffix": "2SA-019-031-039",
+  "level": "section",
+  "target": "TU-2SA-019-031-039",
+  "reference": "2SA.19.31-2SA.19.39",
+  "core_de": "Barsillai, der den König in Mahanaim versorgt hatte, begleitet ihn über den Jordan; der achtzig Jahre alte Mann will nicht mit nach Jerusalem, sondern bittet, umkehren zu dürfen und Kimham mitgehen zu lassen, und der König küsst Barsillai und segnet ihn.",
+  "gist_de": "Barsillai, der David in Mahanaim versorgt hatte, geht mit ihm über den Jordan; mit seinen achtzig Jahren will er nicht mit nach Jerusalem, sondern bittet, dass Kimham mitgeht, und David segnet Barsillai.",
+  "gsw": {
+   "gist_de": "De Barsillai, wo de David z Mahanaim versorgt ghaa hät, gaat mit ihm über de Jordan; mit sine achzg Jahr wott er nöd mit uf Jerusalem, sondern bittet, dass de Kimham mitgaat, und de David sägnet de Barsillai."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "2SA.19.31-2SA.19.33",
+    "text_de": "Barsillai, achtzig Jahre alt, der den König in Mahanaim versorgt hatte, geht mit ihm über den Jordan; David will ihn in Jerusalem versorgen.",
+    "reason_de": "Dank und Angebot (Kriterien 1 und 3).",
+    "keywords": [
+     "achtzig Jahre alt",
+     "den König versorgt",
+     "ich will dich bei mir in Jerusalem versorgen"
+    ]
+   },
+   {
+    "reference": "2SA.19.34-2SA.19.37",
+    "text_de": "Barsillai fragt, wie viele Jahre ihm noch bleiben, ob er noch schmecke und höre und warum er dem König zur Last fallen solle; er will in seiner Stadt sterben und bittet, dass Kimham mitgeht.",
+    "reason_de": "Barsillais Antwort trägt die Szene (Kriterien 1 und 2).",
+    "keywords": [
+     "Wie viele Lebensjahre bleiben mir noch",
+     "noch zur Last fallen",
+     "in meiner Stadt sterbe",
+     "dein Knecht Kimham"
+    ]
+   },
+   {
+    "reference": "2SA.19.38-2SA.19.39",
+    "text_de": "Der König nimmt Kimham mit und will tun, was gut ist in Barsillais Augen; er küsst Barsillai und segnet ihn, und dieser kehrt zurück.",
+    "reason_de": "Abschied (Kriterium 3).",
+    "keywords": [
+     "Kimham soll mit mir hinübergehen",
+     "küsste Barsillai und segnete ihn"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Wer Kimham ist – der Text sagt es nicht",
+   "Die Frage, wie der Satz über die Begleitung am Jordan (19,31) genau zu verstehen ist – beim Vers"
+  ],
+  "persons": [
+   "FIG-DAVID",
+   "FIG-BARSILLAI",
+   "FIG-KIMHAM"
+  ],
+  "places": [
+   "FIG-ORT-JORDAN",
+   "FIG-ORT-MAHANAIM",
+   "FIG-ORT-JERUSALEM"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "dialogue",
+     "subtype": "Vorstellung – Angebot – Ablehnung und Bitte – Zusage – Abschied",
+     "range": "2SA.19.31-2SA.19.39",
+     "elements": [
+      {
+       "label": "Barsillai, sehr alt und bedeutend, hatte den König in Mahanaim versorgt und geht mit ihm über den Jordan",
+       "ref": "2SA.19.31-2SA.19.32",
+       "role": "Vorstellung"
+      },
+      {
+       "label": "David: Komm mit mir hinüber, ich will dich in Jerusalem versorgen",
+       "ref": "2SA.19.33",
+       "role": "Angebot"
+      },
+      {
+       "label": "Barsillai lehnt ab und bittet für Kimham",
+       "ref": "2SA.19.34-2SA.19.37",
+       "role": "Antwort",
+       "child": "s2"
+      },
+      {
+       "label": "David: Kimham soll mit mir hinübergehen, und was du wünschst, will ich für dich tun",
+       "ref": "2SA.19.38",
+       "role": "Zusage"
+      },
+      {
+       "label": "Das ganze Volk und der König gehen über den Jordan; der König küsst und segnet Barsillai, und der kehrt an seinen Ort zurück",
+       "ref": "2SA.19.39",
+       "role": "Abschied"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-DAVID",
+        "to": "FIG-BARSILLAI",
+        "refs": [
+         "2SA.19.33",
+         "2SA.19.38"
+        ]
+       },
+       {
+        "who": "FIG-BARSILLAI",
+        "to": "FIG-DAVID",
+        "refs": [
+         "2SA.19.34-2SA.19.37"
+        ]
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "2SA.17.27-2SA.17.29"
+        ],
+        "note": "Dort bringt Barsillai mit anderen David und dem Volk Betten und Essen."
+       },
+       {
+        "refs": [
+         "1KI.2.7"
+        ],
+        "note": "Dort trägt David Salomo auf, den Söhnen Barsillais Treue zu erweisen."
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "argument",
+     "subtype": "Barsillais Gründe",
+     "range": "2SA.19.34-2SA.19.37",
+     "elements": [
+      {
+       "label": "Wie viele Lebensjahre bleiben mir noch, dass ich nach Jerusalem gehen soll?",
+       "ref": "2SA.19.34",
+       "role": "Frage"
+      },
+      {
+       "label": "Achtzig Jahre alt bin ich: Unterscheide ich Gutes und Schlechtes, schmecke ich Essen und Trinken, höre ich die Sänger noch? → Warum soll ich dem König noch zur Last fallen?",
+       "ref": "2SA.19.35",
+       "role": "Fragen"
+      },
+      {
+       "label": "Nur ein kleines Stück gehe ich mit → warum ein solcher Lohn?",
+       "ref": "2SA.19.36",
+       "role": "Frage"
+      },
+      {
+       "label": "Lass mich umkehren, damit ich in meiner Stadt sterbe; Kimham soll mitgehen",
+       "ref": "2SA.19.37",
+       "role": "Bitte und Vorschlag"
+      }
+     ],
+     "visual": "arrows",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Vorstellung, Angebot, Ablehnung, Bitte für Kimham und Abschied stimmen mit 19,31–39 überein; Barsillais Fragen bleiben Fragen, wer Kimham ist, bleibt offen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Kernaussage und Kernsatz: «ihn» konnte Kimham meinen → «Barsillai»; Kernsatz: «nicht mehr mit» → «nicht mit»; Kernsatz in beiden Sprachen",
+    "Struktur: «den Jordan, den er versorgt hatte» war falsch bezogen",
+    "Zusammenfassung: Barsillais erste Frage (19,34) und die Sängerinnen ergänzt, in beiden Sprachen; Züritüütsch «segnet» → «sägnet» wie im Lesetext"
+   ]
+  }
+ },
+ {
+  "suffix": "2SA-019-040-043",
+  "level": "section",
+  "target": "TU-2SA-019-040-043",
+  "reference": "2SA.19.40-2SA.19.43",
+  "core_de": "Die Männer Israels und die Männer Judas streiten darüber, dass Juda den König über den Jordan geführt hat; Juda sagt, der König stehe ihm nahe, Israel sagt, es habe zehn Anteile am König, und Judas Wort ist härter.",
+  "gist_de": "Die Männer Israels werfen den Männern Judas vor, sie hätten den König gestohlen; Juda sagt, der König stehe ihm nahe, Israel sagt, es habe zehn Anteile an ihm, und die Männer Judas reden härter.",
+  "gsw": {
+   "gist_de": "D Manne vo Israel werfed de Manne vo Juda vor, si hebed de Chönig gstohle; Juda seit, de Chönig standi ihm nöch, Israel seit, es heb zäh Aateil an ihm, und d Manne vo Juda reded herter."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "2SA.19.40-2SA.19.41",
+    "text_de": "David geht weiter nach Gilgal; das Volk Judas und die Hälfte des Volkes Israels haben ihn über den Jordan geführt. Alle Männer Israels fragen ihn, warum die Männer Judas ihn gestohlen haben.",
+    "reason_de": "Der Vorwurf Israels (Kriterien 1 und 3).",
+    "keywords": [
+     "die Hälfte des Volkes Israels",
+     "dich gestohlen"
+    ]
+   },
+   {
+    "reference": "2SA.19.42-2SA.19.43",
+    "text_de": "Juda sagt, der König stehe ihm nahe, und fragt, ob es etwas von ihm bekommen habe; Israel sagt, es habe zehn Anteile am König, und fragt, ob sein Wort nicht das erste gewesen sei; das Wort Judas ist härter.",
+    "reason_de": "Rede und Gegenrede, Ausgang (Kriterien 1 und 2).",
+    "keywords": [
+     "Weil der König mir nahesteht",
+     "Zehn Anteile habe ich am König",
+     "war härter als das Wort der Männer Israels"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Warum das Wort Judas härter ist – der Text sagt es nicht",
+   "Dass im Hebräischen beide Seiten in der Einzahl reden (19,42.43) – beim Vers"
+  ],
+  "persons": [
+   "FIG-DAVID",
+   "FIG-STAEMME-ISRAELS",
+   "FIG-KIMHAM"
+  ],
+  "places": [
+   "FIG-ORT-GILGAL",
+   "FIG-ORT-JORDAN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "contrast",
+     "subtype": "Zwei Ansprüche auf den König",
+     "range": "2SA.19.40-2SA.19.43",
+     "elements": [
+      {
+       "label": "Ausgangslage: Juda und die Hälfte Israels führen den König hinüber; Israel fragt, warum Juda ihn gestohlen hat",
+       "ref": "2SA.19.40-2SA.19.41",
+       "role": "Vorwurf"
+      },
+      {
+       "label": "Juda: Der König steht mir nahe ↔ Israel: Ich habe zehn Anteile am König und mehr an David als du",
+       "ref": "2SA.19.42-2SA.19.43",
+       "role": "Anspruch"
+      },
+      {
+       "label": "Juda: Warum bist du zornig? Haben wir etwa vom König gegessen oder etwas geschenkt bekommen? ↔ Israel: Warum hast du mich verachtet? War mein Wort nicht das erste, ihn zurückzubringen?",
+       "ref": "2SA.19.42-2SA.19.43",
+       "role": "Gegenfragen"
+      },
+      {
+       "label": "Das Wort der Männer Judas ist härter als das der Männer Israels",
+       "ref": "2SA.19.43",
+       "role": "Ausgang"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "die Männer Israels",
+        "to": "FIG-DAVID",
+        "refs": [
+         "2SA.19.41"
+        ]
+       },
+       {
+        "who": "die Männer Israels",
+        "to": "die Männer Judas",
+        "refs": [
+         "2SA.19.43"
+        ]
+       },
+       {
+        "who": "die Männer Judas",
+        "to": "die Männer Israels",
+        "refs": [
+         "2SA.19.42"
+        ]
+       }
+      ],
+      "numbers": [
+       {
+        "note": "Zehn Anteile: wohl zehn Stämme gegenüber dem einen Stamm Juda; der Text erklärt die Zahl nicht.",
+        "ref": "2SA.19.43"
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "2SA.19.9-2SA.19.10"
+        ],
+        "note": "Dort redet Israel zuerst davon, den König zurückzubringen."
+       },
+       {
+        "refs": [
+         "2SA.20.1-2SA.20.2"
+        ],
+        "note": "Dort trennt sich Israel von David, und Juda hält zu ihm."
+       }
+      ],
+      "text_forms": [
+       {
+        "note": "Die Septuaginta sagt zusätzlich: «Ich bin der Erstgeborene, eher als du.» Der Lesetext folgt dem hebräischen Text.",
+        "ref": "2SA.19.43"
+       }
+      ]
+     },
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Vorwurf, beide Ansprüche, die Gegenfragen und der Ausgang stimmen mit 19,40–43 überein; warum Judas Wort härter ist, bleibt offen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Kernaussage: «Am Jordan» gestrichen; der König ist nach Gilgal weitergegangen (19,40), und den Ort des Streits nennt der Text nicht",
+    "Moment 1: Juda und die Hälfte Israels führen den König über den Jordan, nicht nach Gilgal",
+    "Struktur: die Fragen nach Zorn und Verachtung ergänzt; Lesart der Septuaginta zu 19,43 vermerkt",
+    "Orte: Gilgal ergänzt",
+    "Zusammenfassung: Israels Frage nach der Verachtung ergänzt, in beiden Sprachen; Züritüütsch «staai» → «standi»"
+   ]
+  }
+ },
+ {
+  "suffix": "2SA-019",
+  "level": "chapter",
+  "target": "SUM-CH-2SA-019",
+  "reference": "2SA.19.1-2SA.19.43",
+  "children": [
+   "2SA-019-001-008",
+   "2SA-019-009-015",
+   "2SA-019-016-023",
+   "2SA-019-024-030",
+   "2SA-019-031-039",
+   "2SA-019-040-043"
+  ],
+  "core_de": "Nach Absaloms Tod holen die Männer Judas David über den Jordan zurück; unterwegs schwört er Schimi, dass er nicht sterben wird, lässt Mefi-Boschet und Ziba das Land teilen und segnet Barsillai, und am Schluss streiten Israel und Juda um den König.",
+  "gist_de": "David trauert um Absalom, und Joab macht ihm Vorwürfe; Juda holt David über den Jordan zurück. David lässt Schimi am Leben, lässt Mefi-Boschet und Ziba das Land teilen und segnet Barsillai; Israel und Juda streiten um den König.",
+  "gsw": {
+   "gist_de": "De David truuret um de Absalom, und de Joab macht em Vorwürf; Juda holt de David zrugg. De David laat de Schimi la läbe, laat de Mefi-Boschet und de Ziba s Land teile und sägnet de Barsillai; Israel und Juda striited um de Chönig."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "2SA.19.1-2SA.19.8",
+    "text_de": "David trauert um Absalom; Joab wirft ihm vor, seine Knechte zu beschämen, und David setzt sich vor das Volk ins Tor.",
+    "reason_de": "Anfang des Kapitels (Kriterien 1 und 3).",
+    "keywords": [
+     "mein Sohn Absalom",
+     "Heute hast du alle deine Knechte beschämt",
+     "setzte sich ins Tor"
+    ]
+   },
+   {
+    "reference": "2SA.19.9-2SA.19.15",
+    "text_de": "Israel streitet, warum niemand den König zurückbringt; David wendet sich an die Ältesten Judas, und die Männer Judas kommen ihm bis Gilgal entgegen.",
+    "reason_de": "Die Rückkehr (Kriterien 1 und 2).",
+    "keywords": [
+     "Warum wollt ihr die Letzten sein",
+     "gewann er das Herz aller Männer Judas"
+    ]
+   },
+   {
+    "reference": "2SA.19.16-2SA.19.39",
+    "text_de": "Auf dem Rückweg schwört David Schimi, dass er nicht sterben wird, lässt Mefi-Boschet und Ziba das Land teilen und segnet Barsillai, der nicht mit nach Jerusalem geht.",
+    "reason_de": "Drei Begegnungen, die denen auf der Flucht entsprechen (Kriterien 1 und 2).",
+    "keywords": [
+     "Du wirst nicht sterben",
+     "ihr sollt das Land teilen",
+     "küsste Barsillai und segnete ihn"
+    ]
+   },
+   {
+    "reference": "2SA.19.40-2SA.19.43",
+    "text_de": "Israel und Juda streiten um den König; Israel sagt, es habe zehn Anteile an ihm, und das Wort Judas ist härter.",
+    "reason_de": "Ausgang des Kapitels (Kriterium 3).",
+    "keywords": [
+     "Zehn Anteile habe ich am König",
+     "war härter als das Wort der Männer Israels"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Botschaft an Amasa (19,13) – im zweiten Abschnitt",
+   "Dass Kimham an Barsillais Stelle mitgeht (19,37–38) – im fünften Abschnitt"
+  ],
+  "persons": [
+   "FIG-DAVID",
+   "FIG-ABSALOM",
+   "FIG-STAEMME-ISRAELS",
+   "FIG-JOAB",
+   "FIG-SCHIMI",
+   "FIG-ABISCHAI",
+   "FIG-MEFI-BOSCHET",
+   "FIG-ZIBA",
+   "FIG-BARSILLAI",
+   "FIG-KIMHAM"
+  ],
+  "places": [
+   "FIG-ORT-JORDAN",
+   "FIG-ORT-GILGAL",
+   "FIG-ORT-JERUSALEM"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Trauer – Ruf nach dem König – drei Begegnungen – Streit",
+     "range": "2SA.19.1-2SA.19.43",
+     "elements": [
+      {
+       "label": "David trauert; Joab wirft ihm vor, seine Knechte zu beschämen, und David setzt sich ins Tor",
+       "ref": "2SA.19.1-2SA.19.8",
+       "role": "Abschnitt: Trauer und Vorwurf"
+      },
+      {
+       "label": "Israel streitet um den König, und Juda holt ihn am Jordan ab",
+       "ref": "2SA.19.9-2SA.19.15",
+       "role": "Abschnitt: Ruf nach dem König"
+      },
+      {
+       "label": "Schimi bittet, ihm keine Schuld anzurechnen, und David schwört, dass er nicht sterben wird",
+       "ref": "2SA.19.16-2SA.19.23",
+       "role": "Abschnitt: Schimi"
+      },
+      {
+       "label": "Mefi-Boschet und Ziba sollen das Land teilen",
+       "ref": "2SA.19.24-2SA.19.30",
+       "role": "Abschnitt: Mefi-Boschet"
+      },
+      {
+       "label": "Barsillai verabschiedet sich am Jordan, und Kimham geht mit dem König",
+       "ref": "2SA.19.31-2SA.19.39",
+       "role": "Abschnitt: Barsillai"
+      },
+      {
+       "label": "Die Männer Israels und Judas streiten um den König",
+       "ref": "2SA.19.40-2SA.19.43",
+       "role": "Abschnitt: Streit"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "refs": [
+         "2SA.16.1-2SA.16.13",
+         "2SA.17.27-2SA.17.29"
+        ],
+        "note": "Ziba, Schimi und Barsillai begegnen David schon auf der Flucht."
+       },
+       {
+        "refs": [
+         "2SA.20.1-2SA.20.2"
+        ],
+        "note": "Dort wendet sich Israel von David ab."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-12-28",
+  "review": {
+   "date": "2026-12-28",
+   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Alle sechs Abschnitte stehen mit ihrer Kernaussage in Struktur und Kapitelfassung; die drei Begegnungen entsprechen denen auf der Flucht (16,1–13; 17,27–29). Was Mefi-Boschet über Ziba sagt, bleibt seine Aussage. Nach der Berichtigung der Kernaussage zu 19,31–39 erneut geprüft, die Kapitelfassung stimmt damit überein. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+   "changes_de": [
+    "Kernsatz und Zusammenfassung: «bis Joab …» liess Davids Trauer enden, das sagt der Text nicht; in beiden Sprachen",
+    "Kernsatz: David «teilt» nicht selbst, er lässt die beiden teilen; Absalom auch im Züritüütschen genannt",
+    "Zusammenfassung: «nicht mehr mit» → «nicht mit»; Züritüütsch «segnet» → «sägnet», «staai» → «standi»",
+    "Personen und Orte: Saul gestrichen, Gilgal ergänzt"
+   ]
+  }
+ }
+]

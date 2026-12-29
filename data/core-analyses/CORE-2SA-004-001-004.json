@@ -1,0 +1,159 @@
+{
+ "id": "CORE-2SA-004-001-004",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.4.1-2SA.4.4",
+ "target": "TU-2SA-004-001-004",
+ "core_de": "Als Isch-Boschet, der Sohn Sauls, von Abners Tod hört, verliert er den Mut, und ganz Israel erschrickt; der Text nennt zwei Anführer seiner Trupps, Baana und Rechab, und Jonatans Sohn Mefi-Boschet, der seit einem Sturz auf der Flucht gelähmt ist.",
+ "gist_de": "Als Sauls Sohn Isch-Boschet von Abners Tod hört, verliert er den Mut, und ganz Israel erschrickt; Jonatans Sohn Mefi-Boschet ist seit einem Sturz auf der Flucht lahm.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Nachricht und zwei Angaben zu Personen",
+    "range": "2SA.4.1-2SA.4.4",
+    "elements": [
+     {
+      "label": "Isch-Boschet hört von Abners Tod; seine Hände werden schlaff, und ganz Israel erschrickt",
+      "ref": "2SA.4.1",
+      "role": "Wirkung der Nachricht"
+     },
+     {
+      "label": "Seine zwei Anführer von Trupps: Baana und Rechab, Söhne Rimmons aus Beerot, das zu Benjamin gerechnet wird",
+      "ref": "2SA.4.2-2SA.4.3",
+      "role": "Personen"
+     },
+     {
+      "label": "Jonatans Sohn Mefi-Boschet",
+      "ref": "2SA.4.4",
+      "role": "Rückblick",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "2SA.2.7"
+       ],
+       "note": "Dort sollen die Hände der Männer von Jabesch stark sein; hier werden die Hände von Sauls Sohn schlaff."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "sequence",
+    "subtype": "Wie Mefi-Boschet lahm wurde",
+    "range": "2SA.4.4",
+    "elements": [
+     {
+      "label": "Er ist fünf Jahre alt, als die Nachricht über Saul und Jonatan aus Jesreel kommt",
+      "ref": "2SA.4.4",
+      "role": "Nachricht"
+     },
+     {
+      "label": "Seine Kinderfrau nimmt ihn auf und flieht",
+      "ref": "2SA.4.4",
+      "role": "Flucht"
+     },
+     {
+      "label": "In der Eile fällt er hin und wird lahm",
+      "ref": "2SA.4.4",
+      "role": "Sturz"
+     }
+    ],
+    "features": {
+     "chronology": [
+      {
+       "ref": "2SA.4.4",
+       "note": "Rückblick auf die Zeit nach der Schlacht auf dem Gilboa ([[1SA.31.1-1SA.31.7]])."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "2SA.4.4",
+       "note": "Der Bericht der United Bible Societies hält «Mefi-Baal» für die ursprüngliche Form des Namens; der Lesetext folgt dem hebräischen Text."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.9.3-2SA.9.6"
+       ],
+       "note": "Dort wird von Mefi-Boschet weiter erzählt."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.4.1-2SA.4.3",
+   "text_de": "Der Sohn Sauls hört, dass Abner in Hebron gestorben ist; seine Hände werden schlaff, und ganz Israel erschrickt. Er hat zwei Anführer von Trupps, Baana und Rechab.",
+   "reason_de": "Lage nach Abners Tod und die Männer, die danach handeln (Kriterien 1 und 3).",
+   "keywords": [
+    "wurden seine Hände schlaff",
+    "ganz Israel erschrak",
+    "Anführer von Trupps"
+   ]
+  },
+  {
+   "reference": "2SA.4.4",
+   "text_de": "Jonatans Sohn Mefi-Boschet ist an den Füssen gelähmt: Als seine Kinderfrau nach der Nachricht über Saul und Jonatan mit ihm floh, fiel er hin.",
+   "reason_de": "Rückblick des Erzählers auf einen weiteren Nachkommen Sauls (Kriterium 2).",
+   "keywords": [
+    "an den Füssen gelähmt",
+    "Mefi-Boschet"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass die Beerotiter in Gittajim als Fremde leben (4,3) – Randbemerkung des Erzählers",
+  "Warum Mefi-Boschet gerade hier genannt wird – der Text sagt es nicht"
+ ],
+ "persons": [
+  "FIG-SAUL",
+  "FIG-BAANA-RECHAB",
+  "FIG-ISCH-BOSCHET",
+  "FIG-MEFI-BOSCHET",
+  "FIG-KINDERFRAU-MEFI-BOSCHETS"
+ ],
+ "places": [
+  "FIG-ORT-HEBRON"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.4.1-2SA.4.4",
+   "fingerprint": "8449f8c200eb7948"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Wirkung der Nachricht, die beiden Anführer und der Rückblick auf Mefi-Boschet stimmen mit 4,1–4 überein; warum er hier genannt wird, bleibt offen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung: Isch-Boschet statt «er» genannt; «gelähmt ist» → «gelähmt war», in beiden Sprachen"
+  ]
+ }
+}

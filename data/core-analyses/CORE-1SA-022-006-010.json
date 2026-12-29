@@ -1,0 +1,235 @@
+{
+ "id": "CORE-1SA-022-006-010",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.22.6-1SA.22.10",
+ "target": "TU-1SA-022-006-010",
+ "core_de": "Saul hört, dass David entdeckt worden ist, und wirft seinen Knechten in Gibea vor, dass sie sich alle gegen ihn verschworen haben und dass niemand ihm vom Bund seines Sohnes mit dem Sohn Isais sagt. Doëg, der Edomiter, berichtet, dass Ahimelech in Nob JHWH für David befragt und ihm Proviant und das Schwert Goliats gegeben hat.",
+ "gist_de": "Saul wirft seinen Knechten vor, dass sie sich alle gegen ihn verschworen haben. Doëg, der Edomiter, berichtet, dass Ahimelech in Nob JHWH für David befragt und ihm Proviant und das Schwert Goliats gegeben hat.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Nachricht – Sauls Rede – Doëgs Bericht",
+    "range": "1SA.22.6-1SA.22.10",
+    "elements": [
+     {
+      "label": "Saul hört, dass David und seine Männer entdeckt worden sind; er sitzt in Gibea unter der Tamariske auf der Höhe, seinen Speer in der Hand, und alle seine Knechte stehen bei ihm",
+      "ref": "1SA.22.6",
+      "role": "Saul in Gibea"
+     },
+     {
+      "label": "Saul redet zu seinen Knechten, den Benjaminitern",
+      "ref": "1SA.22.7-1SA.22.8",
+      "role": "Sauls Rede",
+      "child": "s2"
+     },
+     {
+      "label": "Doëg berichtet, was er in Nob gesehen hat",
+      "ref": "1SA.22.9-1SA.22.10",
+      "role": "Doëgs Bericht",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SAUL",
+       "to": "FIG-KNECHTE-SAULS",
+       "ref": "1SA.22.7-1SA.22.8"
+      },
+      {
+       "who": "FIG-DOEG",
+       "to": "FIG-SAUL",
+       "ref": "1SA.22.9-1SA.22.10"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Fragen und Vorwürfe Sauls",
+    "range": "1SA.22.7-1SA.22.8",
+    "elements": [
+     {
+      "label": "Wird der Sohn Isais auch euch allen Felder und Weinberge geben? Wird er euch alle zu Anführern über tausend und über hundert machen?",
+      "ref": "1SA.22.7",
+      "role": "Fragen"
+     },
+     {
+      "label": "Ihr alle habt euch gegen mich verschworen",
+      "ref": "1SA.22.8",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Niemand lässt es mich wissen, wenn mein Sohn einen Bund mit dem Sohn Isais schliesst",
+      "ref": "1SA.22.8",
+      "role": "Niemand sagt es"
+     },
+     {
+      "label": "Keiner von euch sorgt sich um mich und lässt mich wissen, dass mein Sohn meinen Knecht gegen mich aufgehetzt hat, damit er mir auflauert",
+      "ref": "1SA.22.8",
+      "role": "Niemand sorgt sich"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "1SA.22.7",
+       "kind": "Frage"
+      }
+     ],
+     "stance": [
+      {
+       "ref": "1SA.22.8",
+       "who": "FIG-SAUL",
+       "note": "Verschwörung, Aufhetzung und Auflauern sind Sauls Vorwürfe. Der Erzähler berichtet vom Bund Jonatans mit David, aber nicht, dass Jonatan David gegen Saul aufhetzt."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "wissen lassen",
+       "refs": [
+        "1SA.22.8",
+        "1SA.22.17"
+       ],
+       "role": "wörtlich «das Ohr aufdecken»; zweimal in Sauls Vorwurf an die Knechte, dann in seinem Vorwurf gegen die Priester"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.18.3"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort schliessen Jonatan und David einen Bund."
+      },
+      {
+       "refs": [
+        "1SA.8.11-1SA.8.14"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort sagt Samuel, dass der König Felder und Weinberge nehmen und seinen Knechten geben und Anführer über tausend einsetzen wird."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "Was Ahimelech nach Doëgs Bericht für David getan hat",
+    "range": "1SA.22.10",
+    "elements": [
+     {
+      "label": "Ahimelech hat JHWH für David befragt",
+      "ref": "1SA.22.10",
+      "role": "Befragung"
+     },
+     {
+      "label": "Ahimelech hat David Proviant gegeben",
+      "ref": "1SA.22.10",
+      "role": "Proviant"
+     },
+     {
+      "label": "Ahimelech hat David das Schwert Goliats, des Philisters, gegeben",
+      "ref": "1SA.22.10",
+      "role": "Schwert"
+     }
+    ],
+    "features": {
+     "stance": [
+      {
+       "ref": "1SA.22.10",
+       "who": "FIG-DOEG",
+       "note": "So berichtet es Doëg. Dass Ahimelech JHWH für David befragt, steht in 21,1–9 nicht; Ahimelech bestreitet es in 22,15 nicht (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.21.6-1SA.21.9"
+       ],
+       "kind": "Parallelfassung",
+       "note": "Dort erzählt der Text die Begegnung in Nob."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.22.6-1SA.22.7",
+   "text_de": "Saul sitzt in Gibea unter der Tamariske, seinen Speer in der Hand; er fragt die Benjaminiter, ob der Sohn Isais auch ihnen allen Felder und Weinberge geben wird.",
+   "reason_de": "Anfang (Kriterien 2 und 3).",
+   "keywords": [
+    "seinen Speer in der Hand",
+    "auch euch allen Felder und Weinberge geben"
+   ]
+  },
+  {
+   "reference": "1SA.22.8",
+   "text_de": "Saul wirft seinen Knechten vor, dass sie sich alle gegen ihn verschworen haben und dass niemand ihm sagt, wenn sein Sohn einen Bund mit dem Sohn Isais schliesst.",
+   "reason_de": "Kernsatz in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "ihr alle habt euch gegen mich verschworen",
+    "niemand lässt es mich wissen"
+   ]
+  },
+  {
+   "reference": "1SA.22.9-1SA.22.10",
+   "text_de": "Doëg berichtet, dass Ahimelech in Nob JHWH für David befragt und ihm Proviant und das Schwert Goliats gegeben hat.",
+   "reason_de": "Wendepunkt; trägt die Folge (Kriterien 1 und 3).",
+   "keywords": [
+    "er befragte JHWH für ihn",
+    "das Schwert Goliats"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-SAUL",
+  "FIG-KNECHTE-SAULS",
+  "FIG-DOEG"
+ ],
+ "places": [
+  "FIG-ORT-GIBEA"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.22.6-1SA.22.10",
+   "fingerprint": "8b4a9e4de89123c1"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Sauls Fragen und Vorwürfe und Doëgs Bericht an 22,6–10 geprüft: Vorwürfe sind als Worte Sauls, der Bericht ist als Wort Doëgs wiedergegeben. Verweise auf [[1SA.8.11-1SA.8.14]] und [[1SA.18.3]] nachgelesen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung in beiden Sprachen: Der Sohn hat Sauls Knecht David aufgehetzt; vorher liess sich «sein Sohn David» lesen (22,8)"
+  ]
+ }
+}

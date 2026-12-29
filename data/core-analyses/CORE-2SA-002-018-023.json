@@ -1,0 +1,170 @@
+{
+ "id": "CORE-2SA-002-018-023",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.2.18-2SA.2.23",
+ "target": "TU-2SA-002-018-023",
+ "core_de": "Asaël, der Bruder Joabs, jagt Abner nach und lässt nicht von ihm ab, obwohl Abner ihn zweimal dazu auffordert; da stösst Abner ihm das hintere Ende des Speers in den Bauch, und Asaël stirbt.",
+ "gist_de": "Asaël, der Bruder Joabs, jagt Abner nach und will nicht von ihm ablassen, obwohl Abner ihn warnt; da tötet Abner ihn.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Verfolgung – Warnungen – Tod",
+    "range": "2SA.2.18-2SA.2.23",
+    "elements": [
+     {
+      "label": "Die drei Söhne Zerujas sind da: Joab, Abischai und Asaël, schnell zu Fuss wie eine Gazelle",
+      "ref": "2SA.2.18",
+      "role": "Personen"
+     },
+     {
+      "label": "Asaël jagt Abner nach und biegt weder nach rechts noch nach links ab",
+      "ref": "2SA.2.19",
+      "role": "Verfolgung"
+     },
+     {
+      "label": "Abner wendet sich um und fragt, ob er Asaël sei",
+      "ref": "2SA.2.20",
+      "role": "Rückfrage"
+     },
+     {
+      "label": "Abner fordert Asaël zweimal auf, von ihm abzulassen",
+      "ref": "2SA.2.21-2SA.2.23",
+      "role": "Warnungen",
+      "child": "s2"
+     },
+     {
+      "label": "Abner stösst ihm das hintere Ende des Speers in den Bauch, und Asaël stirbt",
+      "ref": "2SA.2.23",
+      "role": "Tod"
+     },
+     {
+      "label": "Jeder, der an den Ort kommt, bleibt stehen",
+      "ref": "2SA.2.23",
+      "role": "Nachwirkung"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "2SA.3.27",
+        "2SA.3.30"
+       ],
+       "note": "Wegen Asaëls Blut tötet Joab später Abner."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Aufforderung → Weigerung",
+    "range": "2SA.2.21-2SA.2.23",
+    "elements": [
+     {
+      "label": "Abner: Bieg ab, pack dir einen von den jungen Männern und nimm dir seine Rüstung → Asaël will nicht von ihm ablassen",
+      "ref": "2SA.2.21",
+      "role": "erste Aufforderung"
+     },
+     {
+      "label": "Abner: Lass von mir ab! Warum soll ich dich zu Boden schlagen? → Asaël weigert sich",
+      "ref": "2SA.2.22-2SA.2.23",
+      "role": "zweite Aufforderung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.2.20",
+        "2SA.2.21",
+        "2SA.2.22"
+       ],
+       "who": "FIG-ABNER",
+       "to": "FIG-ASAEL"
+      },
+      {
+       "refs": [
+        "2SA.2.20"
+       ],
+       "who": "FIG-ASAEL",
+       "to": "FIG-ABNER"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "2SA.2.21-2SA.2.23",
+       "note": "Nach «Ich bin es» (2,20) antwortet Asaël nicht mehr mit Worten; der Erzähler sagt nur, dass er nicht ablassen will."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.2.18-2SA.2.22",
+   "text_de": "Der schnelle Asaël jagt Abner nach; Abner fordert ihn auf, von ihm abzulassen, und fragt, warum er ihn zu Boden schlagen solle, aber Asaël will nicht.",
+   "reason_de": "Verfolgung und Warnungen, von denen der Ausgang abhängt (Kriterien 1 und 2).",
+   "keywords": [
+    "Asaël jagte Abner nach",
+    "Aber Asaël wollte nicht von ihm ablassen",
+    "Lass von mir ab"
+   ]
+  },
+  {
+   "reference": "2SA.2.23",
+   "text_de": "Asaël weigert sich; Abner stösst ihm das hintere Ende des Speers in den Bauch, und er stirbt auf der Stelle.",
+   "reason_de": "Wendepunkt mit Folgen: Wegen Asaëls Blut tötet Joab später Abner (Kriterien 1 und 3).",
+   "keywords": [
+    "das hintere Ende des Speers",
+    "starb auf der Stelle"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Abners Rückfrage «Bist du es, Asaël?» (2,20) – Zwischenschritt"
+ ],
+ "persons": [
+  "FIG-ABISCHAI",
+  "FIG-ABNER",
+  "FIG-ASAEL",
+  "FIG-JOAB"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.2.18-2SA.2.23",
+   "fingerprint": "8963ae8f82b0eac4"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Verfolgung, zweimalige Aufforderung und Tod Asaëls stimmen mit 2,18–23 überein. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung: Asaël beim Tod genannt («er» war nach dem Wechsel des Handelnden unklar), in beiden Sprachen"
+  ]
+ }
+}

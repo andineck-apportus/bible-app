@@ -1,0 +1,214 @@
+{
+ "id": "CORE-1SA-009-001-010",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.9.1-1SA.9.10",
+ "target": "TU-1SA-009-001-010",
+ "core_de": "Kisch aus Benjamin schickt seinen Sohn Saul mit einem Diener los, um die verlorenen Eselinnen zu suchen, aber sie finden sie nicht. Im Land Zuf will Saul umkehren; der Diener schlägt vor, zu einem Mann Gottes in der Stadt zu gehen, der ihnen vielleicht Auskunft über ihren Weg gibt, und sie gehen hin.",
+ "gist_de": "Saul und ein Diener suchen die Eselinnen von Sauls Vater Kisch und finden sie nicht. Saul will umkehren, aber der Diener schlägt vor, zum Mann Gottes in der Stadt zu gehen; vielleicht gibt er ihnen Auskunft über ihren Weg.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Vorstellung – Auftrag – Suche – Gespräch – Weg zur Stadt",
+    "range": "1SA.9.1-1SA.9.10",
+    "elements": [
+     {
+      "label": "Kisch aus Benjamin, ein vermögender Mann, hat einen Sohn, Saul: Keiner in Israel ist schöner, und er ist einen Kopf grösser als alle im Volk",
+      "ref": "1SA.9.1-1SA.9.2",
+      "role": "Vorstellung"
+     },
+     {
+      "label": "Die Eselinnen des Kisch gehen verloren; Kisch schickt Saul mit einem Diener los, um sie zu suchen",
+      "ref": "1SA.9.3",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Saul und der Diener ziehen durch das Gebirge Efraim, Schalischa, Schaalim und das Land der Benjaminiter und finden die Eselinnen nicht",
+      "ref": "1SA.9.4",
+      "role": "Suche"
+     },
+     {
+      "label": "Im Land Zuf redet Saul mit seinem Diener",
+      "ref": "1SA.9.5-1SA.9.8",
+      "role": "Gespräch",
+      "child": "s2"
+     },
+     {
+      "label": "Bemerkung: Wer heute Prophet heisst, wurde früher Seher genannt",
+      "ref": "1SA.9.9",
+      "role": "Erklärung des Erzählers"
+     },
+     {
+      "label": "Saul ist einverstanden, und sie gehen in die Stadt, wo der Mann Gottes ist",
+      "ref": "1SA.9.10",
+      "role": "Weg zur Stadt"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Kisch",
+       "to": "FIG-SAUL",
+       "ref": "1SA.9.3"
+      },
+      {
+       "who": "Erzähler",
+       "to": "Leser",
+       "ref": "1SA.9.9",
+       "note": "Zwischenbemerkung mitten im Gespräch."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "die Eselinnen",
+       "refs": [
+        "1SA.9.3",
+        "1SA.9.5",
+        "1SA.9.20",
+        "1SA.10.2",
+        "1SA.10.14",
+        "1SA.10.16"
+       ],
+       "role": "steht am Anfang der Suche und wieder, als Samuel, die zwei Männer und Saul selbst sagen, dass sie gefunden sind"
+      }
+     ],
+     "open_end": [
+      {
+       "ref": "1SA.9.6",
+       "note": "Wer der Mann Gottes ist, sagen weder Saul noch der Diener; der Name Samuel steht erst in 9,14."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Vorschlag – Gegenvorschlag – Einwand – Angebot",
+    "range": "1SA.9.5-1SA.9.8",
+    "elements": [
+     {
+      "label": "will umkehren, sonst macht sich sein Vater Sorgen um sie",
+      "ref": "1SA.9.5",
+      "role": "Saul: Vorschlag"
+     },
+     {
+      "label": "schlägt vor, zum Mann Gottes in der Stadt zu gehen: Was er sagt, trifft ganz sicher ein, und vielleicht gibt er Auskunft über ihren Weg",
+      "ref": "1SA.9.6",
+      "role": "Diener: Gegenvorschlag"
+     },
+     {
+      "label": "fragt, was sie dem Mann bringen; das Brot ist aufgebraucht, und sie haben kein Geschenk",
+      "ref": "1SA.9.7",
+      "role": "Saul: Einwand"
+     },
+     {
+      "label": "hat einen Viertelschekel Silber und will ihn dem Mann Gottes geben",
+      "ref": "1SA.9.8",
+      "role": "Diener: Angebot"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SAUL",
+       "to": "der Diener",
+       "refs": [
+        "1SA.9.5",
+        "1SA.9.7"
+       ]
+      },
+      {
+       "who": "der Diener",
+       "to": "FIG-SAUL",
+       "refs": [
+        "1SA.9.6",
+        "1SA.9.8"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "ref": "1SA.9.6",
+       "kind": "Vorschlag und Vermutung («vielleicht»)"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.9.1-1SA.9.2",
+   "text_de": "Kisch aus Benjamin hat einen Sohn, Saul; er ist einen Kopf grösser als alle im Volk.",
+   "reason_de": "Saul wird eingeführt (Kriterium 3); daran erkennt man ihn auch in 10,23 (Kriterium 4).",
+   "keywords": [
+    "ein Mann aus Benjamin",
+    "sein Name war Saul",
+    "einen Kopf grösser als alle im Volk"
+   ]
+  },
+  {
+   "reference": "1SA.9.3-1SA.9.4",
+   "text_de": "Kisch schickt Saul mit einem Diener los, um die verlorenen Eselinnen zu suchen; sie finden sie nicht.",
+   "reason_de": "Auslöser des Wegs und Erkennungsmoment (Kriterien 3 und 4).",
+   "keywords": [
+    "gingen verloren",
+    "such die Eselinnen",
+    "sie fanden sie nicht"
+   ]
+  },
+  {
+   "reference": "1SA.9.5-1SA.9.10",
+   "text_de": "Saul will umkehren; der Diener schlägt vor, zum Mann Gottes in der Stadt zu gehen, und will ihm einen Viertelschekel Silber geben; sie gehen hin.",
+   "reason_de": "Wendepunkt in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "wir kehren um",
+    "in dieser Stadt ist ein Mann Gottes",
+    "einen Viertelschekel Silber"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Vorfahren des Kisch (9,1) – Herkunftsangabe, für die Kernaussage genügt «aus Benjamin»"
+ ],
+ "persons": [
+  "FIG-SAUL",
+  "FIG-KISCH",
+  "FIG-DIENER-SAULS-SUCHE"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.9.1-1SA.9.10",
+   "fingerprint": "e74d21a6416f9de8"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Struktur, Gespräch und die Bemerkung des Erzählers an 9,1–10 geprüft: Suche, Umkehrwunsch, Vorschlag mit «vielleicht», Einwand und Angebot stimmen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung in beiden Sprachen: Der Diener will den Viertelschekel dem Mann Gottes geben; «ihm» konnte auch Saul meinen (9,8)"
+  ]
+ }
+}

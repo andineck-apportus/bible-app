@@ -1,0 +1,226 @@
+{
+ "id": "CORE-1SA-015-001-009",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1SA.15.1-1SA.15.9",
+ "target": "TU-1SA-015-001-009",
+ "core_de": "Samuel gibt Saul das Wort JHWHs weiter: Saul soll Amalek schlagen, alles dem Bann weihen und nichts verschonen, sondern Menschen und Tiere töten. Saul weiht das ganze Volk Amalek mit der Schärfe des Schwerts dem Bann, aber Saul und das Volk verschonen König Agag und das Beste der Tiere.",
+ "gist_de": "Saul soll im Auftrag JHWHs Amalek dem Bann weihen und Menschen und Tiere töten. Er weiht das ganze Volk Amalek mit der Schärfe des Schwerts dem Bann, aber Saul und das Volk verschonen König Agag und das Beste der Tiere.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftrag – Musterung – Keniter – Schlag – Verschonen",
+    "range": "1SA.15.1-1SA.15.9",
+    "elements": [
+     {
+      "label": "Samuel sagt zu Saul, dass JHWH ihn geschickt hat, um Saul zum König über Israel zu salben, und dass Saul auf die Stimme der Worte JHWHs hören soll",
+      "ref": "1SA.15.1",
+      "role": "Samuels Aufforderung"
+     },
+     {
+      "label": "JHWH hat beachtet, was Amalek Israel angetan hat; Saul soll Amalek schlagen, alles dem Bann weihen, nichts verschonen und töten: Mann und Frau, Kind und Säugling, Rind und Schaf, Kamel und Esel",
+      "ref": "1SA.15.2-1SA.15.3",
+      "role": "Auftrag JHWHs"
+     },
+     {
+      "label": "Saul mustert in Telaïm zweihunderttausend Mann zu Fuss und zehntausend Männer aus Juda, kommt zur Stadt Amaleks und legt sich im Bachtal in den Hinterhalt",
+      "ref": "1SA.15.4-1SA.15.5",
+      "role": "Musterung und Hinterhalt"
+     },
+     {
+      "label": "Saul lässt die Keniter aus der Mitte Amaleks wegziehen, denn sie haben allen Israeliten Treue erwiesen, als diese aus Ägypten heraufzogen",
+      "ref": "1SA.15.6",
+      "role": "Keniter"
+     },
+     {
+      "label": "Saul schlägt Amalek von Hawila bis nach Schur, ergreift König Agag lebend und weiht das ganze Volk Amalek mit der Schärfe des Schwerts dem Bann",
+      "ref": "1SA.15.7-1SA.15.8",
+      "role": "Schlag gegen Amalek"
+     },
+     {
+      "label": "Saul und das Volk trennen, was sie verschonen und was sie dem Bann weihen",
+      "ref": "1SA.15.9",
+      "role": "Verschonen",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SAMUEL",
+       "to": "FIG-SAUL",
+       "ref": "1SA.15.1-1SA.15.3"
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-SAUL",
+       "ref": "1SA.15.2-1SA.15.3"
+      },
+      {
+       "who": "FIG-SAUL",
+       "to": "FIG-KENITER",
+       "ref": "1SA.15.6"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "1SA.15.3",
+       "kind": "Auftrag"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "verschonen",
+       "refs": [
+        "1SA.15.3",
+        "1SA.15.9",
+        "1SA.15.15"
+       ],
+       "role": "zuerst im Auftrag mit «nicht», dann im Bericht über Saul und das Volk, dann in Sauls Antwort"
+      },
+      {
+       "word": "dem Bann weihen",
+       "refs": [
+        "1SA.15.3",
+        "1SA.15.8",
+        "1SA.15.9",
+        "1SA.15.15",
+        "1SA.15.18",
+        "1SA.15.20"
+       ],
+       "role": "im Auftrag, im Bericht und in den Reden von Samuel und Saul"
+      }
+     ],
+     "numbers": [
+      {
+       "ref": "1SA.15.4",
+       "note": "Zweihunderttausend Mann zu Fuss, dazu zehntausend Männer aus Juda."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "EXO.17.8-EXO.17.16",
+        "DEU.25.17-DEU.25.19"
+       ],
+       "kind": "Rückbezug",
+       "note": "Dort steht, was Amalek Israel nach dem Auszug antat."
+      },
+      {
+       "refs": [
+        "1SA.27.8",
+        "1SA.30.1"
+       ],
+       "kind": "Vergleich",
+       "note": "Später kommen wieder Amalekiter vor; der Text gleicht das nicht aus."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Was verschont wird ↔ was dem Bann geweiht wird",
+    "range": "1SA.15.9",
+    "elements": [
+     {
+      "label": "Agag, das Beste der Schafe und Ziegen und der Rinder, die Tiere vom zweiten Wurf, die Lämmer und alles, was gut ist",
+      "ref": "1SA.15.9",
+      "role": "Verschont"
+     },
+     {
+      "label": "alles Vieh, das verachtet und wertlos ist",
+      "ref": "1SA.15.9",
+      "role": "Dem Bann geweiht"
+     }
+    ],
+    "features": {
+     "pattern_break": [
+      {
+       "ref": "1SA.15.9",
+       "note": "Der Auftrag in 15,3 nimmt nichts aus."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1SA.15.1-1SA.15.3",
+   "text_de": "Samuel sagt im Namen JHWHs, dass Saul Amalek schlagen, alles dem Bann weihen und nichts verschonen soll: Er soll Männer und Frauen, Kinder und Säuglinge und die Tiere töten.",
+   "reason_de": "Auftrag in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "du sollst Amalek schlagen",
+    "dem Bann weihen",
+    "du sollst es nicht verschonen"
+   ]
+  },
+  {
+   "reference": "1SA.15.7-1SA.15.8",
+   "text_de": "Saul schlägt Amalek, ergreift König Agag lebend und weiht das ganze Volk Amalek mit der Schärfe des Schwerts dem Bann.",
+   "reason_de": "Ausführung (Kriterium 3).",
+   "keywords": [
+    "Saul schlug Amalek",
+    "das ganze Volk weihte er mit der Schärfe des Schwerts dem Bann"
+   ]
+  },
+  {
+   "reference": "1SA.15.9",
+   "text_de": "Saul und das Volk verschonen Agag und das Beste der Tiere; das verachtete und wertlose Vieh weihen sie dem Bann.",
+   "reason_de": "Wendepunkt: die Abweichung vom Auftrag (Kriterien 1 und 2).",
+   "keywords": [
+    "Saul und das Volk verschonten Agag",
+    "alles was gut war",
+    "sie wollten sie nicht dem Bann weihen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-SAUL",
+  "FIG-SAMUEL",
+  "FIG-GOTT",
+  "FIG-AMALEK",
+  "FIG-AGAG",
+  "FIG-KENITER",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1SA.15.1-1SA.15.9",
+   "fingerprint": "cb77da050f7a5c4a"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Auftrag und Ausführung an 15,1–9 geprüft: Der Befehl zum Töten steht als Auftrag, die Ausführung mit den Worten des Lesetexts; was Saul und das Volk verschonen, stimmt. «Verschonen» und «dem Bann weihen» am hebräischen Wort geprüft; Verweise auf [[EXO.17.8]], [[DEU.25.17-DEU.25.19]], [[1SA.27.8]] und [[1SA.30.1]] nachgelesen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kurzsatz in beiden Sprachen: nennt, dass der Auftrag von JHWH kommt (15,2–3)"
+  ]
+ }
+}

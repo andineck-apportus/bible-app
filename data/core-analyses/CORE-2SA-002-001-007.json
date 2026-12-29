@@ -1,0 +1,250 @@
+{
+ "id": "CORE-2SA-002-001-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2SA.2.1-2SA.2.7",
+ "target": "TU-2SA-002-001-007",
+ "core_de": "David fragt JHWH, ob und wohin er hinaufziehen soll, und zieht nach Hebron, wo ihn die Männer Judas zum König über das Haus Juda salben; den Männern von Jabesch-Gilead wünscht er JHWHs Treue und will ihnen Gutes tun, weil sie Saul begraben haben.",
+ "gist_de": "David befragt JHWH und zieht nach Hebron; dort salben ihn die Männer Judas zum König über das Haus Juda, und er will den Männern von Jabesch Gutes tun, weil sie Saul begraben haben.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Frage – Umzug – Salbung – Botschaft",
+    "range": "2SA.2.1-2SA.2.7",
+    "elements": [
+     {
+      "label": "David befragt JHWH",
+      "ref": "2SA.2.1",
+      "role": "Frage und Antwort",
+      "child": "s2"
+     },
+     {
+      "label": "David zieht mit seinen beiden Frauen, seinen Männern und deren Familien hinauf; sie wohnen in den Städten Hebrons",
+      "ref": "2SA.2.2-2SA.2.3",
+      "role": "Umzug"
+     },
+     {
+      "label": "Die Männer Judas salben David zum König über das Haus Juda",
+      "ref": "2SA.2.4",
+      "role": "Salbung"
+     },
+     {
+      "label": "David schickt Boten zu den Männern von Jabesch-Gilead",
+      "ref": "2SA.2.4-2SA.2.7",
+      "role": "Botschaft",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "1SA.16.13"
+       ],
+       "note": "Dort salbt Samuel David; hier salben ihn die Männer Judas, in [[2SA.5.3]] die Ältesten Israels."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Zwei Fragen, zwei Antworten",
+    "range": "2SA.2.1",
+    "elements": [
+     {
+      "label": "Soll ich in eine der Städte Judas hinaufziehen? → Zieh hinauf!",
+      "ref": "2SA.2.1",
+      "role": "ob"
+     },
+     {
+      "label": "Wohin soll ich hinaufziehen? → Nach Hebron",
+      "ref": "2SA.2.1",
+      "role": "wohin"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.2.1"
+       ],
+       "who": "FIG-DAVID",
+       "to": "FIG-GOTT"
+      },
+      {
+       "refs": [
+        "2SA.2.1"
+       ],
+       "who": "FIG-GOTT",
+       "to": "FIG-DAVID"
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.2.1",
+        "2SA.5.19",
+        "2SA.5.23"
+       ],
+       "word": "JHWH befragen",
+       "role": "steht vor dem Zug nach Hebron und vor beiden Kämpfen gegen die Philister"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "Botschaft an die Männer von Jabesch",
+    "range": "2SA.2.5-2SA.2.7",
+    "elements": [
+     {
+      "label": "Gesegnet seid ihr von JHWH, weil ihr eurem Herrn Saul diese Treue erwiesen und ihn begraben habt",
+      "ref": "2SA.2.5",
+      "role": "Segen mit Grund"
+     },
+     {
+      "label": "JHWH erweise euch Treue und Verlässlichkeit",
+      "ref": "2SA.2.6",
+      "role": "Wunsch"
+     },
+     {
+      "label": "Auch ich will euch dieses Gute tun, weil ihr diese Sache getan habt",
+      "ref": "2SA.2.6",
+      "role": "Zusage mit Grund"
+     },
+     {
+      "label": "Eure Hände sollen stark sein, und seid tapfere Männer; denn Saul ist tot, und das Haus Juda hat mich zum König gesalbt",
+      "ref": "2SA.2.7",
+      "role": "Aufruf mit Grund"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "2SA.2.5-2SA.2.7"
+       ],
+       "who": "FIG-DAVID",
+       "to": "die Männer von Jabesch-Gilead, durch Boten"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "2SA.2.6",
+       "kind": "Wunsch",
+       "note": "JHWH soll Treue erweisen."
+      },
+      {
+       "ref": "2SA.2.6",
+       "kind": "Zusage",
+       "note": "David will ihnen Gutes tun."
+      },
+      {
+       "ref": "2SA.2.7",
+       "kind": "Aufruf",
+       "note": "Sie sollen stark und tapfer sein."
+      }
+     ],
+     "leitwort": [
+      {
+       "refs": [
+        "2SA.2.5",
+        "2SA.2.6"
+       ],
+       "word": "Treue",
+       "role": "zuerst für das, was die Männer von Jabesch an Saul getan haben, dann für das, was JHWH an ihnen tun soll"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1SA.31.11-1SA.31.13"
+       ],
+       "note": "Dort holen die Männer von Jabesch die Leichen Sauls und seiner Söhne und begraben die Gebeine."
+      },
+      {
+       "refs": [
+        "2SA.4.1"
+       ],
+       "note": "Das Gegenbild zu den starken Händen: Die Hände von Sauls Sohn werden schlaff."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2SA.2.1-2SA.2.4",
+   "text_de": "David fragt JHWH, ob und wohin er hinaufziehen soll, und JHWH nennt Hebron; dort salben ihn die Männer Judas zum König über das Haus Juda.",
+   "reason_de": "Der Schritt zum Königtum, eingeleitet von Frage und Antwort (Kriterien 1 und 2).",
+   "keywords": [
+    "befragte David JHWH",
+    "Nach Hebron",
+    "zum König über das Haus Juda"
+   ]
+  },
+  {
+   "reference": "2SA.2.4-2SA.2.7",
+   "text_de": "David lässt den Männern von Jabesch-Gilead sagen, sie seien von JHWH gesegnet, weil sie ihrem Herrn Saul Treue erwiesen und ihn begraben haben; JHWH soll ihnen Treue erweisen, und auch David will ihnen Gutes tun.",
+   "reason_de": "Davids erste Botschaft als König, mit dem Leitwort «Treue» (Kriterien 1 und 2).",
+   "keywords": [
+    "diese Treue erwiesen",
+    "JHWH erweise euch Treue und Verlässlichkeit"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Herkunft der beiden Frauen (2,2) – Nebenangabe",
+  "Worin «dieses Gute» (2,6) besteht – der Satz sagt es nicht; Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-GOTT",
+  "FIG-SAUL"
+ ],
+ "places": [
+  "FIG-ORT-HEBRON",
+  "FIG-ORT-GILEAD",
+  "FIG-ORT-JABESCH-GILEAD"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2SA.2.1-2SA.2.7",
+   "fingerprint": "3041d0a642e1a8b6"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Doppelte Frage und Antwort, Salbung und Botschaft an Jabesch stimmen mit 2,1–7 überein; Wunsch und Ankündigung bleiben getrennt. Zusammenfassung ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernsatz: David fragt, ob und wohin er hinaufziehen soll",
+   "Struktur: Aufforderung «seid tapfere Männer» (2,7) ergänzt"
+  ]
+ }
+}

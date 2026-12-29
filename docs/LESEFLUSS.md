@@ -75,6 +75,9 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 16. **Reise durch den Stammbaum:** `#/menschen` ist eine Bahn von Adam bis Jesus zum Scrollen. Die Tafel daneben (schmal: unten)
     erzählt ohne Klick von dem Menschen, an dem man vorbeikommt; «Fahrt» scrollt von selbst, bis man selbst eingreift. Ein Tipp auf
     einen Namen zeigt die Familie in der Tafel, von dort geht es ohne Seitenwechsel weiter. Alle Namen stehen unter `#/menschen/alle`.
+    Wer in der Zeit der zwei Reiche lebt und keine Familie auf der Bahn hat, steht beim König von Juda, zu dessen Zeit die Königsbücher
+    zuerst von ihm erzählen (seit 2026-12-29; Tabelle `KOENIGSZEIT` in `app/lesefluss/welt.js`). Von Hand eingetragen wird nur, wen
+    andere Bücher nennen oder wer erst später wirkt. Der Bedienungstest prüft, ob jeder Mensch in seiner Zeit steht.
 17. **Zwei Linien zu Jesus** laufen als zwei Spuren nebeneinander (Matthäus, Lukas), wo die Listen auseinandergehen, und treffen sich
     bei Schealtiël, Serubbabel und Josef. Könige, die Matthäus auslässt, sind gestrichelt und zählen nicht als seine Namen. Die
     Erklärungsversuche stehen als mehrere Deutungen da, mit Gegenargument, ohne Entscheid.
