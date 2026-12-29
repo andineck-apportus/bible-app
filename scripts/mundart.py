@@ -233,6 +233,11 @@ ABGLEICH = [
     (re.compile(r"\bFescht(?=mahl|ässe|tag|tääg|täg|ziit|versammlig|opfer|chleid)"), "Fäscht", "3 Wortschatz", "Fäschtmahl, Fäschttag (Fest), fescht (fest)"),
     (re.compile(r"\b([Gg])ang ich\b"), r"\1aan ich", "2 Verb", "gaan ich"),
     (re.compile(r"\b([Ii])ch gang\b"), r"\1ch gaa", "2 Verb", "ich gaa"),
+    (re.compile(r"\b([Ii])ch (gaa|staa|laa)ne\b"), r"\1ch \2", "2 Verb", "ich gaa, ich staa"),
+    (re.compile(r"(?<!Sigmund )\bFreud\b"), "Fröid", "1 Laute", "Fröid"),
+    (re.compile(r"\bggulte\b"), "gulte", "2 Verb", "gulte (von gälte)"),
+    (re.compile(r"\b([Ee]) ((?:gross[ie] |chli[ini]* )?«?)Chammere\b"), r"\1 \2Chammer", "3 Wortschatz", "e Chammer, Mehrzahl d Chammere"),
+    (re.compile(r"\b(inner[e]?|chüele|obere) Chammere\b"), r"\1 Chammer", "3 Wortschatz", "di inner Chammer, Mehrzahl d Chammere"),
     (re.compile(r"\b([Ii])n ere (?=(?:[a-zäöü]+ )?[A-ZÄÖÜ])"), r"\1 ere ", "2 Artikel", "i ere"),
     (re.compile(r"\b([Aa]) s(?= [A-Za-zÄÖÜäöü«‹])"), r"\1s", "2 Artikel", "as (an das), is (in das)"),
     (re.compile(r"\b([Ii]) s(?= [A-ZÄÖÜ])"), r"\1s", "2 Artikel", "as (an das), is (in das)"),
@@ -256,6 +261,12 @@ _GLEIT_ZUVIEL = re.compile(r"\b([Ww]o|[Ww]ie)n (ich|si|me|mer|ir)\b")
 
 
 def ersetze(text):
+    """Wendet die eindeutigen Regeln an; Namen und fremdsprachige Titel aus FREMD bleiben, wie sie sind."""
+    teile = re.split("(" + "|".join(map(re.escape, FREMD)) + ")", text)
+    return "".join(t if i % 2 else _ersetze(t) for i, t in enumerate(teile))
+
+
+def _ersetze(text):
     """Wendet die eindeutigen Regeln automatisch an (Wortliste ausser NICHT_AUTOMATISCH, Gleit-n). Gross-/Kleinschreibung
     am Wortanfang bleibt erhalten. Nur auf Mundart-Text anwenden."""
     def wort(m):
