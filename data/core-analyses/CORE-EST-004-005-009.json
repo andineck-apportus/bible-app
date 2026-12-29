@@ -1,0 +1,140 @@
+{
+ "id": "CORE-EST-004-005-009",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EST.4.5-EST.4.9",
+ "target": "TU-EST-004-005-009",
+ "core_de": "Ester schickt Hatach, einen Hofbeamten des Königs, zu Mordechai, um zu erfahren, was geschieht; Mordechai schickt ihr eine Abschrift des Erlasses und lässt ihr auftragen, zum König zu gehen und für ihr Volk zu bitten.",
+ "gist_de": "Ester schickt den Hofbeamten Hatach zu Mordechai, um zu erfahren, was geschieht. Mordechai gibt ihm eine Abschrift des Erlasses mit und lässt Ester auftragen, zum König zu gehen und bei ihm für ihr Volk zu bitten.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Frage und Antwort durch den Boten Hatach",
+    "range": "EST.4.5-EST.4.9",
+    "elements": [
+     {
+      "label": "Ester an Mordechai: Hatach soll erfahren, was da geschieht und warum",
+      "ref": "EST.4.5",
+      "role": "Frage"
+     },
+     {
+      "label": "Hatach geht zu Mordechai hinaus auf den Platz vor dem Tor des Königs",
+      "ref": "EST.4.6",
+      "role": "Weg des Boten"
+     },
+     {
+      "label": "Mordechai erzählt alles und nennt den Betrag an Silber, den Haman als Preis für die Juden versprochen hat",
+      "ref": "EST.4.7",
+      "role": "Antwort"
+     },
+     {
+      "label": "Mordechai an Ester: eine Abschrift des Erlasses und der Auftrag, zum König zu gehen und für ihr Volk zu bitten",
+      "ref": "EST.4.8",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Hatach berichtet Ester die Worte Mordechais",
+      "ref": "EST.4.9",
+      "role": "Rückweg des Boten"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ESTER",
+       "to": "FIG-MORDECHAI",
+       "refs": [
+        "EST.4.5"
+       ],
+       "note": "durch Hatach"
+      },
+      {
+       "who": "FIG-MORDECHAI",
+       "to": "FIG-ESTER",
+       "refs": [
+        "EST.4.7-EST.4.8"
+       ],
+       "note": "durch Hatach"
+      }
+     ],
+     "modality": [
+      {
+       "refs": [
+        "EST.4.8"
+       ],
+       "kind": "Auftrag",
+       "note": "Mordechai lässt Ester auftragen, zum König zu gehen; sie hat es noch nicht zugesagt."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "EST.3.9"
+       ],
+       "kind": "Rückbezug",
+       "note": "Das Silber, das Haman abwägen wollte."
+      },
+      {
+       "refs": [
+        "EST.8.3"
+       ],
+       "kind": "Aufnahme",
+       "note": "Dort fleht Ester den König für die Juden an."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EST.4.5",
+   "text_de": "Ester beauftragt den Hofbeamten Hatach zu erfahren, was geschieht und warum.",
+   "reason_de": "Eröffnet das Gespräch durch Boten (Kriterium 3).",
+   "keywords": [
+    "Er sollte erfahren, was da geschah und warum"
+   ]
+  },
+  {
+   "reference": "EST.4.7-EST.4.8",
+   "text_de": "Mordechai erzählt Hatach alles und gibt ihm eine Abschrift des Erlasses; Ester soll zum König gehen und für ihr Volk bitten.",
+   "reason_de": "Der Auftrag, um den es im Kapitel geht (Kriterien 1 und 2).",
+   "keywords": [
+    "eine Abschrift vom Wortlaut des Erlasses",
+    "bei ihm für ihr Volk zu bitten"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Höhe des Betrags wiederholt der Text hier nicht (4,7); sie steht in 3,9"
+ ],
+ "persons": [
+  "FIG-ESTER",
+  "FIG-MORDECHAI",
+  "FIG-HAMAN"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EST.4.5-EST.4.9",
+   "fingerprint": "89dec7b995ba22fa"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "supersedes": null
+ }
+}

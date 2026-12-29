@@ -1,0 +1,183 @@
+{
+ "id": "CORE-EST-008-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EST.8.1-EST.8.8",
+ "target": "TU-EST-008-001-008",
+ "core_de": "König Ahasveros gibt Mordechai den Siegelring, den er Haman abgenommen hat; Ester fleht den König für ihr Volk an, und er lässt sie und Mordechai in seinem Namen wegen der Juden schreiben, was ihnen gefällt.",
+ "gist_de": "König Ahasveros gibt Mordechai den Siegelring, den er Haman abgenommen hat. Ester fleht den König an, den Plan Hamans gegen die Juden abzuwenden, und der König lässt sie und Mordechai in seinem Namen schreiben, was ihnen gefällt.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Übergabe – Bitte – Antwort",
+    "range": "EST.8.1-EST.8.8",
+    "elements": [
+     {
+      "label": "Der König gibt Ester das Haus Hamans, und Mordechai kommt vor den König; denn Ester hat erzählt, was er für sie ist",
+      "ref": "EST.8.1",
+      "role": "Übergabe an Ester"
+     },
+     {
+      "label": "Der König gibt Mordechai den Siegelring, den er Haman abgenommen hat; Ester setzt Mordechai über das Haus Hamans",
+      "ref": "EST.8.2",
+      "role": "Übergabe an Mordechai"
+     },
+     {
+      "label": "Ester fällt dem König zu Füssen, weint und fleht ihn an, das Unheil und den Plan Hamans abzuwenden; der König streckt ihr das Zepter entgegen",
+      "ref": "EST.8.3-EST.8.4",
+      "role": "Flehen"
+     },
+     {
+      "label": "Ester: Wenn es dem König gefällt, soll geschrieben werden, dass man die Briefe Hamans widerruft",
+      "ref": "EST.8.5",
+      "role": "Bitte"
+     },
+     {
+      "label": "Ester: Wie könnte ich das Unheil meines Volkes und den Untergang meiner Verwandtschaft mit ansehen?",
+      "ref": "EST.8.6",
+      "role": "Begründung als Frage"
+     },
+     {
+      "label": "Der König: Schreibt wegen der Juden, was euch gefällt, in meinem Namen und mit meinem Siegelring; ein solches Schreiben kann niemand widerrufen",
+      "ref": "EST.8.7-EST.8.8",
+      "role": "Antwort"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ESTER",
+       "to": "FIG-AHASVEROS",
+       "refs": [
+        "EST.8.5-EST.8.6"
+       ]
+      },
+      {
+       "who": "FIG-AHASVEROS",
+       "to": "FIG-ESTER",
+       "refs": [
+        "EST.8.7-EST.8.8"
+       ],
+       "note": "und zu Mordechai"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Siegelring",
+       "refs": [
+        "EST.3.10",
+        "EST.3.12",
+        "EST.8.2",
+        "EST.8.8",
+        "EST.8.10"
+       ],
+       "role": "Der König nimmt ihn Haman ab und gibt ihn Mordechai"
+      },
+      {
+       "word": "widerrufen",
+       "refs": [
+        "EST.8.5",
+        "EST.8.8"
+       ],
+       "role": "Ester bittet darum; der König antwortet, dass niemand es kann"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "EST.3.10-EST.3.11"
+       ],
+       "kind": "Umkehrung",
+       "note": "Dort erhält Haman den Siegelring und darf mit dem Volk machen, was ihm gefällt."
+      },
+      {
+       "refs": [
+        "EST.4.11"
+       ],
+       "kind": "Bezug",
+       "note": "Das goldene Zepter."
+      },
+      {
+       "refs": [
+        "EST.1.19"
+       ],
+       "kind": "ähnlicher Satz",
+       "note": "Auch dort darf nicht aufgehoben werden, was der König schreiben lässt; das hebräische Verb ist ein anderes."
+      }
+     ],
+     "stance": [
+      {
+       "refs": [
+        "EST.8.7"
+       ],
+       "note": "Der König nennt als Grund, dass Haman Hand an die Juden gelegt hat; in 7,8–9 geht dem Befehl sein Vorwurf wegen der Königin voraus."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EST.8.1-EST.8.2",
+   "text_de": "Ester erhält das Haus Hamans; der König gibt Mordechai den Siegelring, den er Haman abgenommen hat.",
+   "reason_de": "Umkehrung von 3,10 (Kriterien 1 und 3).",
+   "keywords": [
+    "das Haus Hamans, des Feindes der Juden",
+    "seinen Siegelring ab, den er Haman abgenommen hatte"
+   ]
+  },
+  {
+   "reference": "EST.8.3-EST.8.6",
+   "text_de": "Ester fleht den König an, das Unheil abzuwenden, und bittet, dass man die Briefe Hamans widerruft.",
+   "reason_de": "Esters Bitte für ihr Volk, in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "das Unheil abzuwenden",
+    "das Unheil mit ansehen, das mein Volk trifft"
+   ]
+  },
+  {
+   "reference": "EST.8.7-EST.8.8",
+   "text_de": "Der König sagt Ester und Mordechai, sie sollen in seinem Namen wegen der Juden schreiben, was ihnen gefällt; ein Schreiben des Königs kann niemand widerrufen.",
+   "reason_de": "Antwort, die den zweiten Erlass möglich macht (Kriterien 1 und 3).",
+   "keywords": [
+    "schreibt wegen der Juden, was euch gefällt",
+    "kann niemand widerrufen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wie das Haus Hamans an den König kam, sagt der Text nicht (8,1)",
+  "Alle vier Bedingungen, mit denen Ester ihre Bitte einleitet (8,5) – im Abschnitt zusammengezogen"
+ ],
+ "persons": [
+  "FIG-AHASVEROS",
+  "FIG-ESTER",
+  "FIG-MORDECHAI",
+  "FIG-HAMAN"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EST.8.1-EST.8.8",
+   "fingerprint": "6db6608a20fbdb72"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "supersedes": null
+ }
+}

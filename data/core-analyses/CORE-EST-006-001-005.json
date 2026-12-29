@@ -1,0 +1,165 @@
+{
+ "id": "CORE-EST-006-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EST.6.1-EST.6.5",
+ "target": "TU-EST-006-001-005",
+ "core_de": "In einer schlaflosen Nacht lässt König Ahasveros sich aus der Chronik vorlesen und hört, dass Mordechai von einem Anschlag auf ihn erzählt hat und dass für Mordechai nichts getan worden ist; Haman ist in den Hof gekommen, um Mordechai hängen zu lassen.",
+ "gist_de": "König Ahasveros findet in der Nacht keinen Schlaf und hört aus der Chronik, dass Mordechai von einem Anschlag auf ihn erzählt hat und dafür nichts erhalten hat. Haman ist in den Hof gekommen, um Mordechai hängen zu lassen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Schlaflose Nacht – Chronik – Frage – Haman im Hof",
+    "range": "EST.6.1-EST.6.5",
+    "elements": [
+     {
+      "label": "König Ahasveros findet keinen Schlaf und lässt sich aus der Chronik vorlesen",
+      "ref": "EST.6.1",
+      "role": "Nacht"
+     },
+     {
+      "label": "Dort steht, dass Mordechai von Bigtana und Teresch erzählt hat, die Hand an den König legen wollten",
+      "ref": "EST.6.2",
+      "role": "Eintrag"
+     },
+     {
+      "label": "Der König fragt, welche Ehre Mordechai dafür erhalten hat; für ihn ist nichts getan worden",
+      "ref": "EST.6.3",
+      "role": "Frage und Antwort"
+     },
+     {
+      "label": "Haman ist in den äusseren Hof gekommen, um dem König zu sagen, man solle Mordechai an das Holz hängen",
+      "ref": "EST.6.4",
+      "role": "Absicht Hamans"
+     },
+     {
+      "label": "Der König lässt Haman hereinkommen",
+      "ref": "EST.6.5",
+      "role": "Zusammentreffen"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-AHASVEROS",
+       "to": "die Diener des Königs",
+       "refs": [
+        "EST.6.3",
+        "EST.6.4",
+        "EST.6.5"
+       ]
+      },
+      {
+       "who": "die Diener des Königs",
+       "to": "FIG-AHASVEROS",
+       "refs": [
+        "EST.6.3",
+        "EST.6.5"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "EST.2.21-EST.2.23"
+       ],
+       "kind": "Rückbezug",
+       "note": "Der Anschlag und der Eintrag im Buch der Chronik."
+      },
+      {
+       "refs": [
+        "EST.5.14"
+       ],
+       "kind": "Rückbezug",
+       "note": "Der Rat, am Morgen mit dem König zu sprechen, und das Holz."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Ehre, ehren",
+       "refs": [
+        "EST.1.20",
+        "EST.6.3",
+        "EST.6.6",
+        "EST.6.7",
+        "EST.6.9",
+        "EST.6.11",
+        "EST.8.16"
+       ],
+       "role": "Frage des Königs, dann im wiederholten Satz über den Mann, den der König ehren möchte; am Schluss haben die Juden Ehre"
+      }
+     ],
+     "interpretation": [
+      {
+       "refs": [
+        "EST.6.1"
+       ],
+       "note": "Von dieser Nacht an trifft Haman, was er für Mordechai geplant hat. Der Text nennt für die Schlaflosigkeit keinen Grund und deutet sie nicht."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EST.6.1-EST.6.2",
+   "text_de": "König Ahasveros findet keinen Schlaf; man liest ihm aus der Chronik vor, dass Mordechai von dem Anschlag erzählt hat.",
+   "reason_de": "Wendepunkt: Von hier an ändert sich die Lage (Kriterien 1 und 3).",
+   "keywords": [
+    "fand der König keinen Schlaf",
+    "Mordechai von Bigtana und Teresch erzählt hatte"
+   ]
+  },
+  {
+   "reference": "EST.6.3",
+   "text_de": "Der König fragt, welche Ehre Mordechai dafür erhalten hat; die Diener sagen: «Für ihn ist nichts getan worden.»",
+   "reason_de": "Frage und Antwort in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "Welche Ehre und Grösse",
+    "Für ihn ist nichts getan worden"
+   ]
+  },
+  {
+   "reference": "EST.6.4-EST.6.5",
+   "text_de": "Haman ist in den Hof gekommen, um dem König zu sagen, man solle Mordechai an das Holz hängen; der König lässt ihn hereinkommen.",
+   "reason_de": "Die beiden Absichten treffen aufeinander (Kriterien 1 und 3).",
+   "keywords": [
+    "man solle Mordechai an das Holz hängen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Warum der König keinen Schlaf findet, sagt der Text nicht (6,1)",
+  "Dass die beiden Hofbeamten die Schwelle hüteten (6,2) – steht in 2,21"
+ ],
+ "persons": [
+  "FIG-AHASVEROS",
+  "FIG-MORDECHAI",
+  "FIG-HAMAN"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EST.6.1-EST.6.5",
+   "fingerprint": "3952f27197eb4c1b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "supersedes": null
+ }
+}

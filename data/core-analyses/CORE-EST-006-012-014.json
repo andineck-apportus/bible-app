@@ -1,0 +1,171 @@
+{
+ "id": "CORE-EST-006-012-014",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EST.6.12-EST.6.14",
+ "target": "TU-EST-006-012-014",
+ "core_de": "Haman eilt trauernd nach Hause; seine Weisen und seine Frau Seresch sagen ihm, dass er ganz sicher vor Mordechai fallen wird, wenn dieser von den Juden abstammt, und man bringt ihn eilig zum Festmahl Esters.",
+ "gist_de": "Haman eilt trauernd und mit verhülltem Kopf nach Hause. Seine Weisen und seine Frau Seresch sagen zu ihm: Wenn Mordechai von den Juden abstammt, wird Haman ihn nicht besiegen, sondern ganz sicher vor ihm fallen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Heimkehr – Voraussage – Abholung",
+    "range": "EST.6.12-EST.6.14",
+    "elements": [
+     {
+      "label": "Mordechai und Haman nach der Ehrung",
+      "ref": "EST.6.12",
+      "role": "Heimkehr",
+      "child": "s2"
+     },
+     {
+      "label": "Haman erzählt Seresch und seinen Freunden, was ihm zugestossen ist",
+      "ref": "EST.6.13",
+      "role": "Bericht"
+     },
+     {
+      "label": "Die Weisen und Seresch: Wenn Mordechai von den Juden abstammt, wirst du ihn nicht besiegen, sondern ganz sicher vor ihm fallen",
+      "ref": "EST.6.13",
+      "role": "Voraussage"
+     },
+     {
+      "label": "Die Hofbeamten des Königs kommen und bringen Haman eilig zum Festmahl, das Ester vorbereitet hat",
+      "ref": "EST.6.14",
+      "role": "Abholung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die Weisen und Seresch",
+       "to": "FIG-HAMAN",
+       "refs": [
+        "EST.6.13"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "refs": [
+        "EST.6.13"
+       ],
+       "kind": "Bedingung",
+       "note": "«Wenn Mordechai … von den Juden abstammt»: eine Bedingung und eine Voraussage, kein Bericht."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "fallen",
+       "refs": [
+        "EST.6.13",
+        "EST.7.8",
+        "EST.8.17",
+        "EST.9.2",
+        "EST.9.3"
+       ],
+       "role": "dreimal in der Voraussage an Haman; dann ist er auf die Liege «gesunken» (7,8, dasselbe Verb), und später fällt der Schrecken auf die Völker"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "EST.5.14"
+       ],
+       "kind": "Unterschied",
+       "note": "Dort raten Seresch und die Freunde, Mordechai hängen zu lassen."
+      },
+      {
+       "refs": [
+        "EST.7.10"
+       ],
+       "kind": "Fortsetzung",
+       "note": "Haman wird gehängt."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Mordechai ↔ Haman",
+    "range": "EST.6.12",
+    "elements": [
+     {
+      "label": "Mordechai kehrt in das Tor des Königs zurück",
+      "ref": "EST.6.12",
+      "role": "Mordechai"
+     },
+     {
+      "label": "Haman eilt nach Hause, trauernd und mit verhülltem Kopf",
+      "ref": "EST.6.12",
+      "role": "Haman"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EST.6.12",
+   "text_de": "Mordechai kehrt in das Tor des Königs zurück; Haman eilt trauernd und mit verhülltem Kopf nach Hause.",
+   "reason_de": "Gegensatz der beiden nach der Ehrung (Kriterien 1 und 3).",
+   "keywords": [
+    "trauernd und mit verhülltem Kopf"
+   ]
+  },
+  {
+   "reference": "EST.6.13",
+   "text_de": "Die Weisen und Seresch sagen zu Haman: Wenn Mordechai von den Juden abstammt, wird Haman ihn nicht besiegen, sondern ganz sicher vor ihm fallen.",
+   "reason_de": "Voraussage in wörtlicher Rede, die Kapitel 7 vorbereitet (Kriterien 1, 2 und 3).",
+   "keywords": [
+    "von den Juden abstammt",
+    "du wirst ganz sicher vor ihm fallen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass die Ratgeber zuerst Freunde und dann Weise heissen (6,13) – im Entscheid beim Vers"
+ ],
+ "persons": [
+  "FIG-HAMAN",
+  "FIG-MORDECHAI"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EST.6.12-EST.6.14",
+   "fingerprint": "cdc9014719290a1f"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "omitted_de": [
+     "Dass die Ratgeber erst «Freunde» und dann «Weise» heissen (6,13) – im Entscheid beim Vers"
+    ]
+   }
+  }
+ ]
+}

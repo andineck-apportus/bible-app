@@ -1,0 +1,315 @@
+{
+ "id": "CORE-EST-003-001-006",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EST.3.1-EST.3.6",
+ "target": "TU-EST-003-001-006",
+ "core_de": "König Ahasveros erhöht Haman, den Agagiter, über alle Fürsten; Mordechai verneigt sich nicht vor ihm, und Haman wird voller Wut und will alle Juden im ganzen Königreich vernichten.",
+ "gist_de": "König Ahasveros erhöht Haman, den Agagiter, über alle Fürsten. Mordechai verneigt sich nicht vor ihm. Haman wird voller Wut und will alle Juden im ganzen Königreich vernichten, das Volk Mordechais.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Erhöhung – Weigerung – Anzeige – Wut",
+    "range": "EST.3.1-EST.3.6",
+    "elements": [
+     {
+      "label": "König Ahasveros macht Haman, den Agagiter, gross und stellt seinen Sitz über alle Fürsten",
+      "ref": "EST.3.1",
+      "role": "Erhöhung"
+     },
+     {
+      "label": "Alle Knechte und Mordechai",
+      "ref": "EST.3.2",
+      "role": "Gegensatz",
+      "child": "s2"
+     },
+     {
+      "label": "Die Knechte fragen Tag für Tag, warum Mordechai das Gebot des Königs übertritt; er hört nicht auf sie",
+      "ref": "EST.3.3-EST.3.4",
+      "role": "Frage"
+     },
+     {
+      "label": "Die Knechte erzählen es Haman, um zu sehen, ob die Worte Mordechais bestehen würden; denn er hat ihnen gesagt, dass er Jude ist",
+      "ref": "EST.3.4",
+      "role": "Anzeige"
+     },
+     {
+      "label": "Haman wird voller Wut; Mordechai allein ist ihm zu gering, er will alle Juden vernichten",
+      "ref": "EST.3.5-EST.3.6",
+      "role": "Wut und Absicht"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die Knechte des Königs",
+       "to": "FIG-MORDECHAI",
+       "refs": [
+        "EST.3.3"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "refs": [
+        "EST.3.6"
+       ],
+       "kind": "Absicht",
+       "note": "Haman will alle Juden vernichten; es wird eine Absicht erzählt, keine Tat."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Wut",
+       "refs": [
+        "EST.1.12",
+        "EST.2.1",
+        "EST.3.5",
+        "EST.5.9",
+        "EST.7.7",
+        "EST.7.10"
+       ],
+       "role": "Haman wird zweimal «voller Wut» auf Mordechai ([[EST.3.5]]; [[EST.5.9]]); in Kapitel 7 trifft ihn die Wut des Königs"
+      },
+      {
+       "word": "Hand legen an",
+       "refs": [
+        "EST.2.21",
+        "EST.3.6",
+        "EST.6.2",
+        "EST.8.7",
+        "EST.9.2"
+       ],
+       "role": "in 2,21 gegen den König, hier gegen Mordechai und sein Volk"
+      }
+     ],
+     "interpretation": [
+      {
+       "refs": [
+        "EST.3.1"
+       ],
+       "note": "Agag hiess ein König der Amalekiter; Haman wird darum oft für einen Amalekiter gehalten. Der Text selbst sagt es nicht (Entscheid beim Vers)."
+      },
+      {
+       "refs": [
+        "EST.3.4"
+       ],
+       "note": "Ob Mordechai sich nicht verneigt, weil er Jude ist, sagt der Text nicht ausdrücklich."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "alle ↔ einer",
+    "range": "EST.3.2",
+    "elements": [
+     {
+      "label": "Alle Knechte im Tor des Königs knien nieder und verneigen sich vor Haman, denn so hat es der König befohlen",
+      "ref": "EST.3.2",
+      "role": "alle Knechte"
+     },
+     {
+      "label": "Mordechai kniet nicht nieder und verneigt sich nicht",
+      "ref": "EST.3.2",
+      "role": "Mordechai"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EST.3.1-EST.3.2",
+   "text_de": "König Ahasveros stellt Haman über alle Fürsten; alle Knechte im Tor des Königs verneigen sich vor ihm, Mordechai aber nicht.",
+   "reason_de": "Auslöser des Konflikts, als Gegensatz erzählt (Kriterien 1, 2 und 3).",
+   "keywords": [
+    "über alle Fürsten",
+    "Mordechai aber kniete nicht nieder und verneigte sich nicht"
+   ]
+  },
+  {
+   "reference": "EST.3.3-EST.3.4",
+   "text_de": "Die Knechte fragen Mordechai, warum er das Gebot des Königs übertritt; sie erzählen es Haman, denn Mordechai hat ihnen gesagt, dass er Jude ist.",
+   "reason_de": "Bringt die Herkunft Mordechais vor Haman (Kriterien 1 und 2).",
+   "keywords": [
+    "Warum übertrittst du das Gebot des Königs?",
+    "dass er Jude sei"
+   ]
+  },
+  {
+   "reference": "EST.3.5-EST.3.6",
+   "text_de": "Haman wird voller Wut; es ist ihm zu gering, Hand an Mordechai allein zu legen, und er will alle Juden vernichten.",
+   "reason_de": "Die Absicht, die das Buch bis Kapitel 9 bestimmt (Kriterien 1 und 3).",
+   "keywords": [
+    "Und Haman wurde voller Wut",
+    "Haman wollte alle Juden vernichten"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Warum der König Haman erhöht, sagt der Text nicht (3,1)",
+  "Warum Mordechai sich nicht verneigt, sagt der Text nicht ausdrücklich; er berichtet nur, dass Mordechai den Knechten gesagt hat, er sei Jude (3,4) – in der Struktur"
+ ],
+ "persons": [
+  "FIG-HAMAN",
+  "FIG-MORDECHAI",
+  "FIG-AHASVEROS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EST.3.1-EST.3.6",
+   "fingerprint": "d20674da87cf4fa8"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Erhöhung – Weigerung – Anzeige – Wut",
+       "range": "EST.3.1-EST.3.6",
+       "elements": [
+        {
+         "label": "König Ahasveros macht Haman, den Agagiter, gross und stellt seinen Sitz über alle Fürsten",
+         "ref": "EST.3.1",
+         "role": "Erhöhung"
+        },
+        {
+         "label": "Alle Knechte und Mordechai",
+         "ref": "EST.3.2",
+         "role": "Gegensatz",
+         "child": "s2"
+        },
+        {
+         "label": "Die Knechte fragen Tag für Tag, warum Mordechai das Gebot des Königs übertritt; er hört nicht auf sie",
+         "ref": "EST.3.3-EST.3.4",
+         "role": "Frage"
+        },
+        {
+         "label": "Die Knechte erzählen es Haman, um zu sehen, ob die Worte Mordechais bestehen würden; denn er hat ihnen gesagt, dass er Jude ist",
+         "ref": "EST.3.4",
+         "role": "Anzeige"
+        },
+        {
+         "label": "Haman wird voller Wut; Mordechai allein ist ihm zu gering, er will alle Juden vernichten",
+         "ref": "EST.3.5-EST.3.6",
+         "role": "Wut und Absicht"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "die Knechte des Königs",
+          "to": "FIG-MORDECHAI",
+          "refs": [
+           "EST.3.3"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "refs": [
+           "EST.3.6"
+          ],
+          "kind": "Absicht",
+          "note": "Haman will alle Juden vernichten; es wird eine Absicht erzählt, keine Tat."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Wut",
+          "refs": [
+           "EST.1.12",
+           "EST.2.1",
+           "EST.3.5",
+           "EST.5.9",
+           "EST.7.7",
+           "EST.7.10"
+          ],
+          "role": "Haman wird zweimal «voller Wut» auf Mordechai ([[EST.3.5]]; [[EST.5.9]]); in Kapitel 7 trifft ihn die Wut des Königs"
+         },
+         {
+          "word": "Hand legen an",
+          "refs": [
+           "EST.2.21",
+           "EST.3.6",
+           "EST.6.2",
+           "EST.8.7",
+           "EST.9.2"
+          ],
+          "role": "zuerst gegen den König, hier gegen Mordechai und sein Volk"
+         }
+        ],
+        "interpretation": [
+         {
+          "refs": [
+           "EST.3.1"
+          ],
+          "note": "Agag hiess ein König der Amalekiter; Haman wird darum oft für einen Amalekiter gehalten. Der Text selbst sagt es nicht (Entscheid beim Vers)."
+         },
+         {
+          "refs": [
+           "EST.3.4"
+          ],
+          "note": "Ob Mordechai sich nicht verneigt, weil er Jude ist, sagt der Text nicht ausdrücklich."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "alle ↔ einer",
+       "range": "EST.3.2",
+       "elements": [
+        {
+         "label": "Alle Knechte im Tor des Königs knien nieder und verneigen sich vor Haman, denn so hat es der König befohlen",
+         "ref": "EST.3.2",
+         "role": "alle Knechte"
+        },
+        {
+         "label": "Mordechai kniet nicht nieder und verneigt sich nicht",
+         "ref": "EST.3.2",
+         "role": "Mordechai"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

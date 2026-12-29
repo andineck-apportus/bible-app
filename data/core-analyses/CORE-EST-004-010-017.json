@@ -1,0 +1,442 @@
+{
+ "id": "CORE-EST-004-010-017",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EST.4.10-EST.4.17",
+ "target": "TU-EST-004-010-017",
+ "core_de": "Ester lässt ausrichten, dass getötet wird, wer ungerufen zum König geht, ausser wenn er das goldene Zepter entgegenstreckt; Mordechai drängt sie, nicht zu schweigen, und Ester will nach drei Tagen Fasten ungerufen zum König gehen.",
+ "gist_de": "Ester sagt, dass man tötet, wer ungerufen zum König geht, ausser wenn dieser das goldene Zepter entgegenstreckt. Mordechai drängt sie, nicht zu schweigen. Nach drei Tagen Fasten will sie gehen: «Und wenn ich zugrunde gehe, dann gehe ich zugrunde.»",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "drei Botschaften zwischen Ester und Mordechai",
+    "range": "EST.4.10-EST.4.17",
+    "elements": [
+     {
+      "label": "Ester an Mordechai: Was für alle gilt, die ungerufen zum König gehen; sie ist seit dreissig Tagen nicht gerufen worden",
+      "ref": "EST.4.10-EST.4.12",
+      "role": "erste Botschaft",
+      "child": "s2"
+     },
+     {
+      "label": "Mordechai an Ester: Denk nicht, du würdest im Haus des Königs als Einzige von allen Juden entkommen",
+      "ref": "EST.4.13",
+      "role": "zweite Botschaft"
+     },
+     {
+      "label": "Mordechai an Ester: Was geschieht, wenn sie schweigt",
+      "ref": "EST.4.14",
+      "role": "zweite Botschaft",
+      "child": "s3"
+     },
+     {
+      "label": "Ester an Mordechai: Alle Juden in Susa sollen drei Tage lang für sie fasten; auch sie und ihre Dienerinnen fasten, und dann will sie zum König gehen, obwohl es nicht nach dem Gesetz ist",
+      "ref": "EST.4.15-EST.4.16",
+      "role": "dritte Botschaft"
+     },
+     {
+      "label": "Mordechai tut alles, was Ester ihm aufgetragen hat",
+      "ref": "EST.4.17",
+      "role": "Ausführung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ESTER",
+       "to": "FIG-MORDECHAI",
+       "refs": [
+        "EST.4.11"
+       ],
+       "note": "durch Hatach"
+      },
+      {
+       "who": "FIG-MORDECHAI",
+       "to": "FIG-ESTER",
+       "refs": [
+        "EST.4.13-EST.4.14"
+       ]
+      },
+      {
+       "who": "FIG-ESTER",
+       "to": "FIG-MORDECHAI",
+       "refs": [
+        "EST.4.16"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "refs": [
+        "EST.4.16"
+       ],
+       "kind": "Absicht",
+       "note": "«Dann will ich zum König gehen»: ein Entschluss; ausgeführt wird er in [[EST.5.1]]."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "zugrunde gehen, ausrotten",
+       "refs": [
+        "EST.3.9",
+        "EST.3.13",
+        "EST.4.7",
+        "EST.4.14",
+        "EST.4.16",
+        "EST.7.4",
+        "EST.8.5",
+        "EST.8.11"
+       ],
+       "role": "Mordechai sagt es Ester und dem Haus ihres Vaters voraus, Ester nimmt es für sich auf sich; es ist dasselbe Verb, das im Erlass das Ausrotten bezeichnet"
+      }
+     ],
+     "interpretation": [
+      {
+       "refs": [
+        "EST.4.16"
+       ],
+       "note": "Der Text nennt nur das Fasten; von einem Gebet sagt er nichts (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "EST.5.1-EST.5.2"
+       ],
+       "kind": "Fortsetzung",
+       "note": "Ester geht hinein, und der König streckt ihr das goldene Zepter entgegen."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "ungerufen zum König",
+    "range": "EST.4.11",
+    "elements": [
+     {
+      "label": "Der König streckt das goldene Zepter nicht entgegen → Man tötet Mann oder Frau",
+      "ref": "EST.4.11",
+      "role": "Gesetz"
+     },
+     {
+      "label": "Der König streckt das goldene Zepter entgegen → Sie bleiben am Leben",
+      "ref": "EST.4.11",
+      "role": "Ausnahme"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "wenn Ester schweigt",
+    "range": "EST.4.14",
+    "elements": [
+     {
+      "label": "Ester schweigt → Für die Juden kommt Erleichterung und Rettung von einem anderen Ort",
+      "ref": "EST.4.14",
+      "role": "Folge für die Juden"
+     },
+     {
+      "label": "Ester schweigt → Sie und das Haus ihres Vaters gehen zugrunde",
+      "ref": "EST.4.14",
+      "role": "Folge für Ester"
+     },
+     {
+      "label": "Und wer weiss, ob Ester nicht gerade für eine Zeit wie diese zum Königtum gelangt ist?",
+      "ref": "EST.4.14",
+      "role": "offene Frage"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "refs": [
+        "EST.4.14"
+       ],
+       "kind": "Frage",
+       "note": "«Wer weiss»: Mordechai fragt, er behauptet es nicht."
+      }
+     ],
+     "interpretation": [
+      {
+       "refs": [
+        "EST.4.14"
+       ],
+       "note": "Was oder wen Mordechai mit «einem anderen Ort» meint, sagt er nicht. Manche lesen es als Hinweis auf Gott; der Text nennt ihn nicht (Entscheid beim Vers)."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "schweigen",
+       "refs": [
+        "EST.4.14",
+        "EST.7.4"
+       ],
+       "role": "Mordechai warnt Ester davor; vor dem König sagt sie, wann sie geschwiegen hätte"
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EST.4.11",
+   "text_de": "Ester lässt ausrichten: Wer ungerufen zum König geht, wird getötet, ausser wenn der König das goldene Zepter entgegenstreckt; sie ist seit dreissig Tagen nicht gerufen worden.",
+   "reason_de": "Nennt die Gefahr, von der die Entscheidung abhängt (Kriterien 1 und 2).",
+   "keywords": [
+    "Man tötet sie, ausser wenn der König ihnen das goldene Zepter entgegenstreckt"
+   ]
+  },
+  {
+   "reference": "EST.4.13-EST.4.14",
+   "text_de": "Mordechai lässt antworten: Wenn Ester schweigt, wird für die Juden Rettung von einem anderen Ort kommen, sie aber wird zugrunde gehen; wer weiss, ob sie nicht gerade für eine Zeit wie diese zum Königtum gelangt ist?",
+   "reason_de": "Höhepunkt der Reden (Kriterien 1 und 2).",
+   "keywords": [
+    "von einem anderen Ort",
+    "für eine Zeit wie diese zum Königtum gelangt"
+   ]
+  },
+  {
+   "reference": "EST.4.16",
+   "text_de": "Ester lässt alle Juden in Susa drei Tage lang für sie fasten und will dann zum König gehen, obwohl es nicht nach dem Gesetz ist.",
+   "reason_de": "Wendepunkt: Esters Entschluss (Kriterien 1, 2 und 3).",
+   "keywords": [
+    "fastet für mich",
+    "wenn ich zugrunde gehe, dann gehe ich zugrunde"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Was mit dem «anderen Ort» gemeint ist, sagt Mordechai nicht (4,14); die Zusammenfassung lässt es offen",
+  "Dass der Text nur das Fasten nennt (4,16) – in der Struktur"
+ ],
+ "persons": [
+  "FIG-ESTER",
+  "FIG-MORDECHAI"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EST.4.10-EST.4.17",
+   "fingerprint": "9c8b591ec9514e73"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "Wer ungerufen zum König geht, den tötet man, ausser wenn der König ihm das goldene Zepter entgegenstreckt. Mordechai drängt Ester, nicht zu schweigen, und sie will nach drei Tagen Fasten gehen: «Und wenn ich zugrunde gehe, dann gehe ich zugrunde.»",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "dialogue",
+       "subtype": "drei Botschaften zwischen Ester und Mordechai",
+       "range": "EST.4.10-EST.4.17",
+       "elements": [
+        {
+         "label": "Ester an Mordechai: Was für alle gilt, die ungerufen zum König gehen; sie ist seit dreissig Tagen nicht gerufen worden",
+         "ref": "EST.4.10-EST.4.12",
+         "role": "erste Botschaft",
+         "child": "s2"
+        },
+        {
+         "label": "Mordechai an Ester: Denk nicht, du würdest im Haus des Königs als Einzige von allen Juden entkommen",
+         "ref": "EST.4.13",
+         "role": "zweite Botschaft"
+        },
+        {
+         "label": "Mordechai an Ester: Was geschieht, wenn sie schweigt",
+         "ref": "EST.4.14",
+         "role": "zweite Botschaft",
+         "child": "s3"
+        },
+        {
+         "label": "Ester an Mordechai: Alle Juden in Susa sollen drei Tage lang für sie fasten; auch sie und ihre Dienerinnen fasten, und dann will sie zum König gehen, obwohl es nicht nach dem Gesetz ist",
+         "ref": "EST.4.15-EST.4.16",
+         "role": "dritte Botschaft"
+        },
+        {
+         "label": "Mordechai tut alles, was Ester ihm aufgetragen hat",
+         "ref": "EST.4.17",
+         "role": "Ausführung"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-ESTER",
+          "to": "FIG-MORDECHAI",
+          "refs": [
+           "EST.4.11"
+          ],
+          "note": "durch Hatach"
+         },
+         {
+          "who": "FIG-MORDECHAI",
+          "to": "FIG-ESTER",
+          "refs": [
+           "EST.4.13-EST.4.14"
+          ]
+         },
+         {
+          "who": "FIG-ESTER",
+          "to": "FIG-MORDECHAI",
+          "refs": [
+           "EST.4.16"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "refs": [
+           "EST.4.16"
+          ],
+          "kind": "Absicht",
+          "note": "«Dann will ich zum König gehen»: ein Entschluss; ausgeführt wird er in [[EST.5.1]]."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "zugrunde gehen, ausrotten",
+          "refs": [
+           "EST.3.9",
+           "EST.3.13",
+           "EST.4.7",
+           "EST.4.14",
+           "EST.4.16",
+           "EST.7.4",
+           "EST.8.5",
+           "EST.8.11"
+          ],
+          "role": "Mordechai sagt es Ester und dem Haus ihres Vaters voraus, Ester nimmt es für sich auf sich; es ist dasselbe Verb wie «ausrotten» im Erlass"
+         }
+        ],
+        "interpretation": [
+         {
+          "refs": [
+           "EST.4.16"
+          ],
+          "note": "Der Text nennt nur das Fasten; von einem Gebet sagt er nichts (Entscheid beim Vers)."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "EST.5.1-EST.5.2"
+          ],
+          "kind": "Fortsetzung",
+          "note": "Ester geht hinein, und der König streckt ihr das goldene Zepter entgegen."
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "condition",
+       "subtype": "ungerufen zum König",
+       "range": "EST.4.11",
+       "elements": [
+        {
+         "label": "Der König streckt das goldene Zepter nicht entgegen → Man tötet Mann oder Frau",
+         "ref": "EST.4.11",
+         "role": "Gesetz"
+        },
+        {
+         "label": "Der König streckt das goldene Zepter entgegen → Sie bleiben am Leben",
+         "ref": "EST.4.11",
+         "role": "Ausnahme"
+        }
+       ],
+       "visual": "switch",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "condition",
+       "subtype": "wenn Ester schweigt",
+       "range": "EST.4.14",
+       "elements": [
+        {
+         "label": "Ester schweigt → Für die Juden kommt Erleichterung und Rettung von einem anderen Ort",
+         "ref": "EST.4.14",
+         "role": "Folge für die Juden"
+        },
+        {
+         "label": "Ester schweigt → Sie und das Haus ihres Vaters gehen zugrunde",
+         "ref": "EST.4.14",
+         "role": "Folge für Ester"
+        },
+        {
+         "label": "Und wer weiss, ob Ester nicht gerade für eine Zeit wie diese zum Königtum gelangt ist?",
+         "ref": "EST.4.14",
+         "role": "offene Frage"
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "refs": [
+           "EST.4.14"
+          ],
+          "kind": "Frage",
+          "note": "«Wer weiss»: Mordechai fragt, er behauptet es nicht."
+         }
+        ],
+        "interpretation": [
+         {
+          "refs": [
+           "EST.4.14"
+          ],
+          "note": "Was oder wen Mordechai mit «einem anderen Ort» meint, sagt er nicht. Manche lesen es als Hinweis auf Gott; der Text nennt ihn nicht (Entscheid beim Vers)."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "schweigen",
+          "refs": [
+           "EST.4.14",
+           "EST.7.4"
+          ],
+          "role": "Mordechai warnt Ester davor; vor dem König sagt sie, wann sie geschwiegen hätte"
+         }
+        ]
+       },
+       "visual": "switch",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

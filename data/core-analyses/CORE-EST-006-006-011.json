@@ -1,0 +1,175 @@
+{
+ "id": "CORE-EST-006-006-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "EST.6.6-EST.6.11",
+ "target": "TU-EST-006-006-011",
+ "core_de": "König Ahasveros fragt Haman, was man mit dem Mann tun soll, den der König ehren möchte; Haman meint, es gehe um ihn selbst, und schlägt eine Ehrung vor, die er dann auf Befehl des Königs an dem Juden Mordechai ausführt.",
+ "gist_de": "König Ahasveros fragt Haman, was man mit dem Mann tun soll, den der König ehren möchte. Haman denkt an sich selbst und schlägt eine Ehrung vor; der König befiehlt ihm, sie an dem Juden Mordechai auszuführen, und Haman tut es.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Frage – Vorschlag – Befehl – Ausführung",
+    "range": "EST.6.6-EST.6.11",
+    "elements": [
+     {
+      "label": "Der König: Was soll man mit dem Mann tun, den der König ehren möchte?",
+      "ref": "EST.6.6",
+      "role": "Frage"
+     },
+     {
+      "label": "Haman in seinem Herzen: Wem möchte der König mehr Ehre erweisen als mir?",
+      "ref": "EST.6.6",
+      "role": "Gedanke"
+     },
+     {
+      "label": "Haman: ein königliches Gewand, ein Pferd des Königs mit königlicher Krone, ein Ritt über den Platz der Stadt und ein Ausruf",
+      "ref": "EST.6.7-EST.6.9",
+      "role": "Vorschlag"
+     },
+     {
+      "label": "Der König: Mach es so mit dem Juden Mordechai, und lass nichts weg!",
+      "ref": "EST.6.10",
+      "role": "Befehl"
+     },
+     {
+      "label": "Was Haman erwartet und was geschieht",
+      "ref": "EST.6.6-EST.6.11",
+      "role": "Umkehrung",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-AHASVEROS",
+       "to": "FIG-HAMAN",
+       "refs": [
+        "EST.6.6",
+        "EST.6.10"
+       ]
+      },
+      {
+       "who": "FIG-HAMAN",
+       "to": "FIG-AHASVEROS",
+       "refs": [
+        "EST.6.7-EST.6.9"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "der Mann, den der König ehren möchte",
+       "refs": [
+        "EST.6.6",
+        "EST.6.7",
+        "EST.6.9",
+        "EST.6.11"
+       ],
+       "role": "steht fünfmal: in der Frage, dreimal im Vorschlag und im Ausruf bei der Ausführung"
+      }
+     ],
+     "text_forms": [
+      {
+       "refs": [
+        "EST.6.8"
+       ],
+       "note": "In der Septuaginta (Ausgabe von Swete) fehlt die Krone; in Vulgata und Peschitta wird sie dem Mann aufgesetzt (Entscheid beim Vers)."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.41.42-GEN.41.43"
+       ],
+       "kind": "ähnliche Wendungen",
+       "note": "Auch der Pharao lässt Josef ein Gewand anziehen, ihn fahren und vor ihm her rufen."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "reversal",
+    "subtype": "erwartet ↔ geschehen",
+    "range": "EST.6.6-EST.6.11",
+    "elements": [
+     {
+      "label": "Haman meint, der König wolle ihn ehren ↔ Der König meint den Juden Mordechai",
+      "ref": "EST.6.6-EST.6.10",
+      "role": "wer geehrt wird"
+     },
+     {
+      "label": "Haman schlägt vor, dass einer der Fürsten die Ehrung ausführt ↔ Haman selbst führt sie aus",
+      "ref": "EST.6.9-EST.6.11",
+      "role": "wer sie ausführt"
+     }
+    ],
+    "visual": "mirror",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "EST.6.6",
+   "text_de": "Der König fragt, was man mit dem Mann tun soll, den der König ehren möchte; Haman sagt in seinem Herzen: «Wem möchte der König mehr Ehre erweisen als mir?»",
+   "reason_de": "Missverständnis, von dem der Abschnitt lebt (Kriterien 1 und 2).",
+   "keywords": [
+    "den der König ehren möchte",
+    "mehr Ehre erweisen als mir"
+   ]
+  },
+  {
+   "reference": "EST.6.7-EST.6.9",
+   "text_de": "Haman schlägt vor, den Mann im Gewand des Königs auf einem Pferd des Königs über den Platz der Stadt reiten zu lassen und vor ihm her zu rufen.",
+   "reason_de": "Der Vorschlag wird Wort für Wort ausgeführt (Kriterien 1 und 2).",
+   "keywords": [
+    "ein königliches Gewand bringen",
+    "So geschieht es dem Mann, den der König ehren möchte"
+   ]
+  },
+  {
+   "reference": "EST.6.10-EST.6.11",
+   "text_de": "Der König befiehlt Haman, es so mit dem Juden Mordechai zu machen, und Haman tut es.",
+   "reason_de": "Umkehrung: Haman ehrt den, den er hängen lassen wollte (Kriterien 1, 2 und 3).",
+   "keywords": [
+    "mach es so mit dem Juden Mordechai",
+    "er zog Mordechai das Gewand an"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Ob die Krone auf dem Kopf des Pferdes sitzt oder dem Mann gilt, verstehen die alten Übersetzungen verschieden (6,8); die Zusammenfassung folgt dem Lesetext",
+  "Was Haman bei der Ehrung Mordechais empfindet, sagt der Text hier nicht (6,11)"
+ ],
+ "persons": [
+  "FIG-AHASVEROS",
+  "FIG-HAMAN",
+  "FIG-MORDECHAI"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "EST.6.6-EST.6.11",
+   "fingerprint": "75088267f4c205be"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "supersedes": null
+ }
+}
