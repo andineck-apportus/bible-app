@@ -1,11 +1,11 @@
 # Status und nächste Schritte · 2026-12-29
 
 **Seit 2026-12-26 ist «Lesefluss» die App** ([LESEFLUSS.md](LESEFLUSS.md)); eigene Bilder und frühere App sind [archiviert](../archive/bilder-2026-12/README.md).
-Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 25 Bücher; fachliche und muttersprachliche Prüfung; ob englische
+Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 22 Bücher; fachliche und muttersprachliche Prüfung; ob englische
 Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu Bildern und zu `app/bible/` beschreiben den früheren Stand.
 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
-Übersetzt sind 18 264 von 31 102 Versen in Hochdeutsch und Züritüütsch, 2407 Abschnitte: einundvierzig ganze Bücher, darunter die ganze Tora und das ganze Neue Testament (neu 3. Mose, v1.25, 4. Mose, v1.26, Apostelgeschichte, v1.27, und 2. Mose, v1.28; dazu 1. und 2. Petrus, Judas und Offenbarung, v1.29; Römer, 1. und 2. Korinther, v1.30; Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus, v1.31; 1. Mose, v1.23 und v1.40; 5. Mose, v1.41; Josua und Richter, v1.43; 2. Samuel, v1.44; 1. Samuel, v1.45; 2. Könige, v1.46; 1. Könige, v1.47).
+Übersetzt sind 19 906 von 31 102 Versen in Hochdeutsch und Züritüütsch, 2609 Abschnitte: vierundvierzig ganze Bücher, darunter die ganze Tora und das ganze Neue Testament (neu 3. Mose, v1.25, 4. Mose, v1.26, Apostelgeschichte, v1.27, und 2. Mose, v1.28; dazu 1. und 2. Petrus, Judas und Offenbarung, v1.29; Römer, 1. und 2. Korinther, v1.30; Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus, v1.31; 1. Mose, v1.23 und v1.40; 5. Mose, v1.41; Josua und Richter, v1.43; 2. Samuel, v1.44; 1. Samuel, v1.45; 2. Könige, v1.46; 1. Könige, v1.47; Nehemia, Ester und Hiob, v1.48).
 
 **Bereit:** Urtext und Grammatik für alle 66 Bücher (v1.16); Lesarten für alle 66 Bücher (v1.17, v1.18); Fassungen mit Datum, Regelstand und Archiv ([VERSIONIERUNG.md](VERSIONIERUNG.md)); alte Übersetzungen, Johannes-Handschriften und ausführliche Wörterbücher als Daten ([QUELLEN.md](QUELLEN.md)); Pakete je Kapitel, Sprachen und Offline ([PAKETE.md](PAKETE.md)).
 
@@ -19,7 +19,7 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 - **Römerbrief:** erledigt (v1.30); die Wörter von Röm 16,25–27 liegen in einer eigenen Wortliste nach STEPBible TAGNT, Röm 16,24 steht in ⟦ ⟧.
 - **Apostelgeschichte:** erledigt (v1.27); der Wortlaut der vier Verse steht in `app/lesefluss/welt/zusatzverse.txt`.
 - **Josua:** erledigt (v1.43); [[JOS.21.36-JOS.21.37]] steht in ⟦ ⟧, mit eigener Beschriftung in der App.
-- **Nehemia:** Neh 7,68 fehlt im hebräischen Grundtext (Fall `luecke`). Dafür braucht es noch den Eintrag in `scripts/versbestand.py` (Tabelle `AT`) und in der App eine Beschriftung für das Alte Testament (`fehltHtml`).
+- **Nehemia:** erledigt (v1.48); [[NEH.7.68]] fehlt im hebräischen Grundtext und ist als Lücke gekennzeichnet, mit eigener Beschriftung in der App.
 
 **Weiter übersetzen ist geregelt (v1.20):** [UEBERSETZEN.md](UEBERSETZEN.md). `python3 scripts/auftrag.py stand` zeigt, was übersetzt ist, was reserviert ist und was als Nächstes kommt. Die offenen 54 Bücher ergeben 25 Aufträge zu höchstens 20 000 Wörtern. Die ersten zwei sind die Apostelgeschichte und die erste Hälfte von Genesis.
 
@@ -87,6 +87,16 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 - **Mundart festlegen,** mit Belegen aus echten Texten gesammelt: «kei» oder «keis» vor sächlichen Wörtern, «go» oder «zum» nach einer Bewegung, «zeiget» oder «zeigt» als Mittelwort.
 - **Menschen und Orte:** Jerusalem und Betlehem gibt es nur als alte Einträge aus dem Bildlexikon, ihr Text steht in `app/lesefluss/welt/orte.txt`, nur auf Deutsch; vorgeschlagene Regel: alle alten Einträge in `figuren_daten/` überführen. «Nicht zu verwechseln mit» steht bei 80 Paaren nur auf einer Seite; `figuren.py` könnte beide Seiten aus einer ableiten. Eine Regel für bekannte Orte ohne Ortsdaten fehlt (Tal Jesreel, Tal Sorek). Noch ohne Eintrag: Aruma, Zalmon, Kirjat-Jearim, Zafon, Megiddo.
 - **Zusammenfassung der Geschichtsbücher** ist geprüft und stimmt weiterhin; am übersetzten Text neu schreiben, sobald alle Geschichtsbücher vorliegen.
+
+**Nehemia, Ester und Hiob sind übersetzt (v1.48)** und stehen in der App: Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, Menschen und Orte, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
+- **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.
+- **Fachlich zu klären,** im Entscheid beim Vers vermerkt: «deutlich» oder «Abschnitt für Abschnitt» oder «übersetzt» ([[NEH.8.8]]); der Schluss des Erlasses ([[EST.1.22]]); «von einem anderen Ort» ([[EST.4.14]]); in Hiob vor allem der Löser und das Schauen Gottes ([[JOB.19.25-JOB.19.27]]), wer in [[JOB.24.18-JOB.24.24]] zu Wort kommt, [[JOB.30.24]], [[JOB.34.33]], [[JOB.36.16-JOB.36.20]], [[JOB.37.20]], Ketiv oder Qere in [[JOB.41.12]] und was Hiob aufgibt und bereut ([[JOB.42.6]]). In Hiob ist die Bedeutung vieler seltener Wörter unsicher; die Hinweise beim Vers nennen andere Möglichkeiten.
+- **Parallelstellen abgleichen,** sobald sie übersetzt sind: Nehemia 7 mit Esra 2, [[NEH.11.3-NEH.11.19]] mit 1. Chronik 9; in Hiob die Anklänge an die Psalmen ([[JOB.7.17]] mit [[PSA.8.4]], [[JOB.12.21-JOB.12.24]] mit [[PSA.107.40]]) und an Jeremia 20.
+- **Zusammenfassungen der Buchgruppen** und des Alten Testaments sind weiterhin zutreffend, aber knapp; am übersetzten Text neu schreiben, sobald Chronik und Esra bzw. die Dichtung vorliegen.
+- **Kürzel und Buchname:** Die Kürzel folgen den Loccumer Richtlinien, die Buchnamen nicht immer («Ijob 2,9» beim Buch «Hiob», «Koh» bei «Prediger», «Ez» bei «Hesekiel»). Eine Regel fehlt.
+- **Regelvorschläge für die Übersetzung:** «manche», «viele», «umstritten» in Hinweisen nur mit genannter Quelle, maschinell geprüft; ergibt das Qere nur als Frage einen Sinn, als Frage übersetzen und das Ketiv im Entscheid nennen; «steht nur hier» nur nach Auszählung der Lemmas; hat der UBS-Bericht andere Vokale bei gleichen Konsonanten, bleibt der Lesetext bei den überlieferten.
+- **Regelvorschläge für [VERDICHTUNG.md](VERDICHTUNG.md):** Rhetorische Fragen in Reden bleiben auch in Kernaussage, Kurzsatz und Titel Fragen; Bedingungen nicht zu Aussagen verkürzen; Spalten «damals/jetzt» nur, wenn der Text die Zeiten nennt; ist offen, wer spricht, nennt die Zusammenfassung den Sprecher des überlieferten Textes.
+- **Mundart im Bestand angleichen:** «erkläre»/«erchläre», «befihlt»/«befiehlt»/«befilt», «gschiet»/«gscheht», «sibt»/«sibet», «zuen em»/«zu ihm».
 
 **1. Könige ist übersetzt (v1.47)** und steht in der App: Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, Menschen und Orte, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag.

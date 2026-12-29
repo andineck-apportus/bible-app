@@ -2,6 +2,19 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.48 — 2026-12-29 — Nehemia, Ester und Hiob übersetzt
+
+- **Nehemia, Ester und Hiob ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1642 Verse in 202 Abschnitten (Nehemia 405, Ester 167, Hiob 1070 Verse), mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für jedes Buch. Damit stehen vierundvierzig ganze Bücher in der App.
+- **Hiob: Wer spricht, bleibt erkennbar.** Was Elifas, Bildad, Zofar und Elihu sagen, ist in Titeln und Zusammenfassungen als ihre Rede kenntlich; die Reden der drei Freunde verweisen auf JHWHs Urteil am Schluss ([[JOB.42.7]]). «Der Satan» steht mit Artikel wie im Hebräischen. Was der Text offenlässt, bleibt offen, zum Beispiel wer der «Löser» ist ([[JOB.19.25]]) und was Hiob aufgibt und bereut ([[JOB.42.6]]).
+- **Ester:** Der Lesetext folgt dem hebräischen Text, der Gott nirgends nennt; die längere griechische Fassung ist bei den Textformen vermerkt.
+- **Nehemia 7,68** fehlt im hebräischen Grundtext; nach dem UBS-Bericht ist der Vers beim Abschreiben ausgefallen. Der Lesetext lässt die Lücke sichtbar, und die App führt zum Vers davor, wo steht, was dazu bekannt ist.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 197 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, davon 156 in Hiob; 147 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Menschen, Gruppen, Wesen und Orte:** @@NEU@@ neue Einträge, mit den Kernanalysen verknüpft, zum Beispiel Sanballat, Waschti, Hegai, die Frau und die Töchter Hiobs, Behemot, Leviatan, das Land Uz und Susa. Die Söhne Gottes aus 1. Mose 6 sind um Hiob ergänzt.
+- **Züritüütsch in allen Büchern angeglichen,** jeweils nach der häufigsten Form im Bestand: Einzahl «Chammer», «Fröid», «gulte», «ich gaa / ich staa», «chlage» und «Chlag», «zgrund», Gleit-n nur vor er, es, em, en («wie alli», aber «wien en Maa»). Regeln in [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), geprüft von `scripts/mundart.py`.
+- **Hinweise beim Vers:** «Manche» und «umstritten» stehen in den drei Büchern nur noch, wo eine Quelle im Projekt es belegt.
+- **Arbeitsblatt für Übersetzer:** Hebräische Wörter stehen immer mit Abstand; in Hiob war eine Zuordnung sonst falsch lesbar.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Büchern fehlen noch.
+
 ## v1.47 — 2026-12-29 — 1. Könige übersetzt
 
 - **1. Könige ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 816 Verse in 89 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das einundvierzigste ganze Buch in der App.
