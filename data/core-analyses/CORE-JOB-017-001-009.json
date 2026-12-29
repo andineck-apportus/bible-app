@@ -10,7 +10,8 @@
  "gist_de": "Hiob klagt, dass sein Geist zerbrochen ist und Gräber auf ihn warten. Er bittet Gott: «Gib doch ein Pfand, bürge für mich bei dir selbst!» Gott, sagt er, habe ihn zum Sprichwort der Völker gemacht.",
  "mode": "prayer",
  "voice": {
-  "speaker": "FIG-HIOB"
+  "speaker": "FIG-HIOB",
+  "addressee": "FIG-GOTT"
  },
  "structure": {
   "root": "s1",
@@ -79,7 +80,7 @@
         "JOB.19.25"
        ],
        "kind": "Vergleich",
-       "note": "Zeuge, Bürge, Löser: Dreimal redet Hiob in seinen Antworten davon, dass einer für ihn eintritt."
+       "note": "Dort redet Hiob vom Zeugen im Himmel und von seinem Löser, hier bittet er Gott, für ihn zu bürgen."
       },
       {
        "refs": [
@@ -141,9 +142,115 @@
    "fingerprint": "7bed1f310b2cc730"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "17,1–9 geprüft: Klage, Bitte an Gott, Klage über die Schande; 17,5 und 17,8–9 sind als offen vermerkt und in der Zusammenfassung nur zitiert oder weggelassen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Sprecher: Gott als Angeredeter ergänzt (17,3–4)",
+   "Verweis auf 16,19 und 19,25: nur, was dort steht"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "form",
+       "subtype": "Klage: Lage – Bitte – Schande – Satz vom Gerechten",
+       "range": "JOB.17.1-JOB.17.9",
+       "elements": [
+        {
+         "label": "Mein Geist ist zerbrochen, Gräber warten auf mich; nichts als Spott ist um mich",
+         "ref": "JOB.17.1-JOB.17.2",
+         "role": "Klage"
+        },
+        {
+         "label": "Bürge für mich bei dir selbst!",
+         "ref": "JOB.17.3",
+         "role": "Bitte an Gott"
+        },
+        {
+         "label": "Ihr Herz hast du der Einsicht verschlossen",
+         "ref": "JOB.17.4-JOB.17.5",
+         "role": "über die Freunde"
+        },
+        {
+         "label": "Er hat mich zum Sprichwort der Völker gemacht; trüb ist mein Auge",
+         "ref": "JOB.17.6-JOB.17.7",
+         "role": "Klage"
+        },
+        {
+         "label": "Aber der Gerechte hält an seinem Weg fest",
+         "ref": "JOB.17.8-JOB.17.9",
+         "role": "Satz über den Gerechten"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-HIOB",
+          "note": "Hiob setzt die Rede fort, die in [[JOB.16.2]] begonnen hat.",
+          "refs": [
+           "JOB.17.1-JOB.17.2",
+           "JOB.17.5-JOB.17.9"
+          ]
+         },
+         {
+          "who": "FIG-HIOB",
+          "to": "FIG-GOTT",
+          "note": "«Bürge für mich», «hast du»: Hiob redet Gott an, ohne ihn zu nennen.",
+          "refs": [
+           "JOB.17.3-JOB.17.4"
+          ]
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "JOB.17.5",
+          "note": "Der Lesetext hat: «Für einen Anteil verrät einer Freunde.» Es kann auch heissen, dass einer Freunde zum Teilen einlädt."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "JOB.16.19",
+           "JOB.19.25"
+          ],
+          "kind": "Vergleich",
+          "note": "Zeuge, Bürge, Löser: Dreimal redet Hiob in seinen Antworten davon, dass einer für ihn eintritt."
+         },
+         {
+          "refs": [
+           "JOB.4.7",
+           "JOB.15.34"
+          ],
+          "kind": "aufgenommen",
+          "note": "«Unschuldig», «Aufrechte» und «der Ruchlose» sind Worte aus den Reden des Elifas."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text",
+       "form_type": "lament"
+      }
+     ]
+    },
+    "voice": {
+     "speaker": "FIG-HIOB"
+    }
+   }
+  }
+ ]
 }

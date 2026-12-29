@@ -6,7 +6,7 @@
  "level": "section",
  "reference": "JOB.19.1-JOB.19.12",
  "target": "TU-JOB-019-001-012",
- "core_de": "Hiob hält den Freunden vor, dass sie ihn mit Worten zerdrücken, und sagt, dass Gott sein Recht verdreht, ihm die Ehre ausgezogen und seine Hoffnung ausgerissen hat.",
+ "core_de": "Hiob fragt die Freunde, wie lange sie ihn noch mit Worten zerdrücken, und sagt, dass Gott sein Recht verdreht, ihm die Ehre ausgezogen und seine Hoffnung ausgerissen hat.",
  "gist_de": "Hiob fragt die Freunde, wie lange sie ihn noch mit Worten zerdrücken. Er sagt ihnen, «dass Gott mein Recht verdreht hat». Gott habe ihm die Ehre ausgezogen und reisse seine Hoffnung aus wie einen Baum.",
  "mode": "wisdom",
  "voice": {
@@ -32,7 +32,7 @@
       "role": "Bedingung"
      },
      {
-      "label": "Erkennt doch, dass Gott mein Recht verdreht hat! Ich schreie und bekomme keine Antwort",
+      "label": "Wenn ihr gegen mich grosstut, erkennt doch, dass Gott mein Recht verdreht hat! Ich schreie und bekomme keine Antwort",
       "ref": "JOB.19.5-JOB.19.7",
       "role": "Behauptung"
      },
@@ -171,9 +171,143 @@
    "fingerprint": "6c413e85cc696777"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "19,1–12 geprüft: Klage über die Freunde und über Gott, alles als Hiobs Rede; 19,4 bleibt Bedingung. Leitwörter «verdrehen» und «Hoffnung» bestätigt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage: Frage «Wie lange noch» statt Feststellung",
+   "Struktur und Zusammenfassung 19,5–6: Bedingung «Wenn sie gegen ihn grosstun» ergänzt",
+   "Zusammenfassung 19,8–9: als Klage gekennzeichnet"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Hiob hält den Freunden vor, dass sie ihn mit Worten zerdrücken, und sagt, dass Gott sein Recht verdreht, ihm die Ehre ausgezogen und seine Hoffnung ausgerissen hat.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "argument",
+       "subtype": "Vorwurf – Behauptung – Klage",
+       "range": "JOB.19.1-JOB.19.12",
+       "elements": [
+        {
+         "label": "Wie lange noch zerdrückt ihr mich mit Worten?",
+         "ref": "JOB.19.1-JOB.19.3",
+         "role": "Vorwurf an die Freunde"
+        },
+        {
+         "label": "Habe ich mich geirrt, bleibt mein Irrtum bei mir",
+         "ref": "JOB.19.4",
+         "role": "Bedingung"
+        },
+        {
+         "label": "Erkennt doch, dass Gott mein Recht verdreht hat! Ich schreie und bekomme keine Antwort",
+         "ref": "JOB.19.5-JOB.19.7",
+         "role": "Behauptung"
+        },
+        {
+         "label": "Was Gott Hiob angetan hat",
+         "ref": "JOB.19.8-JOB.19.12",
+         "role": "Klage",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-HIOB",
+          "to": "die Freunde",
+          "note": "Hiob antwortet auf Bildad und redet alle an; von Gott spricht er in der dritten Person.",
+          "refs": [
+           "JOB.19.2-JOB.19.12"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "verdrehen (עָוַת)",
+          "refs": [
+           "JOB.8.3",
+           "JOB.19.6",
+           "JOB.34.12"
+          ],
+          "role": "Bildad hat gefragt, ob Gott das Recht verdreht; Hiob sagt, dass Gott es bei ihm getan hat; Elihu bestreitet es später"
+         },
+         {
+          "word": "Hoffnung (תִּקְוָה)",
+          "refs": [
+           "JOB.14.7",
+           "JOB.14.19",
+           "JOB.17.15",
+           "JOB.19.10"
+          ],
+          "role": "In [[JOB.14.7]] hat der Baum Hoffnung; hier wird Hiobs Hoffnung wie ein Baum ausgerissen"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "JOB.13.24"
+          ],
+          "kind": "Vergleich",
+          "note": "Dort hat Hiob Gott gefragt, warum er ihn für seinen Feind hält."
+         }
+        ],
+        "numbers": [
+         {
+          "ref": "JOB.19.3",
+          "note": "«Zehnmal» steht für «immer wieder»."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Bilder für Gottes Angriff",
+       "range": "JOB.19.8-JOB.19.12",
+       "elements": [
+        {
+         "label": "Weg: Er hat ihn vermauert und legt Finsternis auf die Pfade",
+         "ref": "JOB.19.8"
+        },
+        {
+         "label": "Ehre: Er hat sie ausgezogen und die Krone vom Kopf genommen",
+         "ref": "JOB.19.9"
+        },
+        {
+         "label": "Baum: Er reisst die Hoffnung aus",
+         "ref": "JOB.19.10"
+        },
+        {
+         "label": "Zorn: Er hält mich für einen seiner Gegner",
+         "ref": "JOB.19.11"
+        },
+        {
+         "label": "Belagerung: Seine Truppen lagern rings um mein Zelt",
+         "ref": "JOB.19.12"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
