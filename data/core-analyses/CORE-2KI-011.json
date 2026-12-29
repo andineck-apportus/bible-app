@@ -1,0 +1,177 @@
+{
+ "id": "CORE-2KI-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "2KI.11.1-2KI.11.21",
+ "target": "SUM-CH-2KI-011",
+ "children": [
+  "CORE-2KI-011-001-003",
+  "CORE-2KI-011-004-012",
+  "CORE-2KI-011-013-021"
+ ],
+ "core_de": "Atalja vernichtet alle königlichen Nachkommen und regiert über das Land; Joasch wird im Haus JHWHs versteckt, und im siebten Jahr lässt der Priester Jojada ihn zum König machen, Atalja wird getötet, und Jojada schliesst den Bund zwischen JHWH, dem König und dem Volk.",
+ "gist_de": "Atalja vernichtet alle königlichen Nachkommen und regiert; Joasch wird im Haus JHWHs versteckt und im siebten Jahr zum König gemacht, Atalja wird getötet, und der Priester Jojada schliesst den Bund zwischen JHWH, dem König und dem Volk.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "versteckt – zum König gemacht – auf dem Thron",
+    "range": "2KI.11.1-2KI.11.21",
+    "elements": [
+     {
+      "label": "Atalja vernichtet alle königlichen Nachkommen und regiert; Joscheba nimmt Joasch, und er wird versteckt",
+      "ref": "2KI.11.1-2KI.11.3",
+      "role": "versteckt"
+     },
+     {
+      "label": "Im siebten Jahr lässt Jojada Joasch im Haus JHWHs zum König machen",
+      "ref": "2KI.11.4-2KI.11.12",
+      "role": "zum König gemacht"
+     },
+     {
+      "label": "Atalja wird getötet; Bund mit JHWH; das Haus des Baal wird niedergerissen; Joasch setzt sich auf den Thron",
+      "ref": "2KI.11.13-2KI.11.21",
+      "role": "auf dem Thron",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "töten",
+       "refs": [
+        "2KI.11.2",
+        "2KI.11.8",
+        "2KI.11.15",
+        "2KI.11.16",
+        "2KI.11.20"
+       ],
+       "role": "zuerst von den Söhnen des Königs, am Schluss von Atalja"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "2KI.11.3",
+       "note": "Atalja regiert, aber ohne die Einleitungs- und Schlussformel, mit der die Königsbücher sonst Könige einführen und verabschieden; auch ein Urteil über sie steht hier nicht."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "reversal",
+    "subtype": "am Anfang ↔ am Schluss",
+    "range": "2KI.11.1-2KI.11.20",
+    "elements": [
+     {
+      "label": "Atalja vernichtet alle königlichen Nachkommen ↔ Atalja wird getötet",
+      "ref": "2KI.11.1",
+      "role": "Atalja",
+      "links": [
+       "2KI.11.16",
+       "2KI.11.20"
+      ]
+     },
+     {
+      "label": "Joasch wird vor Atalja versteckt ↔ Joasch setzt sich auf den Thron der Könige",
+      "ref": "2KI.11.2-2KI.11.3",
+      "role": "Joasch",
+      "links": [
+       "2KI.11.19"
+      ]
+     }
+    ],
+    "visual": "mirror",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2KI.11.1-2KI.11.3",
+   "text_de": "Atalja vernichtet alle königlichen Nachkommen und regiert; Joasch ist sechs Jahre lang im Haus JHWHs versteckt.",
+   "reason_de": "Anfang und Lage (Kriterium 3).",
+   "keywords": [
+    "vernichtete alle königlichen Nachkommen",
+    "sechs Jahre lang im Haus JHWHs versteckt"
+   ]
+  },
+  {
+   "reference": "2KI.11.4-2KI.11.12",
+   "text_de": "Jojada schliesst einen Bund mit den Hauptleuten; Joasch wird zum König gemacht und gesalbt.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "schloss mit ihnen einen Bund",
+    "Es lebe der König"
+   ]
+  },
+  {
+   "reference": "2KI.11.13-2KI.11.16",
+   "text_de": "Atalja ruft: Verschwörung!, und wird getötet.",
+   "reason_de": "Wendepunkt (Kriterium 3).",
+   "keywords": [
+    "Verschwörung! Verschwörung!",
+    "dort wurde sie getötet"
+   ]
+  },
+  {
+   "reference": "2KI.11.17-2KI.11.21",
+   "text_de": "Jojada schliesst den Bund, das Haus des Baal wird niedergerissen, und Joasch setzt sich auf den Thron.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "dass sie das Volk JHWHs sein sollten",
+    "setzte sich auf den Thron der Könige"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wer wo Wache hält (11,5–8) – im Abschnitt",
+  "Der Speer und die Schilde Davids (11,10) – im Abschnitt",
+  "Mattan, der Priester des Baal, und die Aufseher (11,18) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-ATALJA",
+  "FIG-JOJADA",
+  "FIG-JOASCH-JUDA"
+ ],
+ "places": [
+  "FIG-ORT-TEMPEL"
+ ],
+ "basis": [
+  {
+   "record": "CORE-2KI-011-001-003",
+   "fingerprint": "16f0ed47bcf300ab"
+  },
+  {
+   "record": "CORE-2KI-011-004-012",
+   "fingerprint": "1a21b05508ec0c58"
+  },
+  {
+   "record": "CORE-2KI-011-013-021",
+   "fingerprint": "9fc2911af33f1777"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle drei Abschnitte enthalten; Leitwort «töten» am hebräischen Wort nachgeschlagen.",
+  "changes_de": [
+   "Kernaussage: «aber» gestrichen, der Text stellt diesen Gegensatz nicht her (11,1–3)."
+  ]
+ }
+}

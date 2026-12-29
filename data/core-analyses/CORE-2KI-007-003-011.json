@@ -1,0 +1,197 @@
+{
+ "id": "CORE-2KI-007-003-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2KI.7.3-2KI.7.11",
+ "target": "TU-2KI-007-003-011",
+ "core_de": "Vier aussätzige Männer wollen in der Hungersnot zum Lager von Aram überlaufen und finden dort niemanden; der Herr hat die Aramäer den Lärm eines grossen Heeres hören lassen, und sie sind geflohen; die vier essen, nehmen Silber, Gold und Kleider mit und berichten es dann den Torwächtern, und man berichtet es im Haus des Königs.",
+ "gist_de": "Vier Aussätzige finden das Lager der Aramäer leer: Der Herr hat die Aramäer ein Heer hören lassen, und sie sind geflohen. Die vier berichten es den Torwächtern, und man berichtet es im Haus des Königs.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Überlegung – leeres Lager – Rückblick – Beute – Nachricht",
+    "range": "2KI.7.3-2KI.7.11",
+    "elements": [
+     {
+      "label": "Vier aussätzige Männer am Tor überlegen, was sie noch tun können",
+      "ref": "2KI.7.3-2KI.7.4",
+      "role": "Überlegung",
+      "child": "s2"
+     },
+     {
+      "label": "In der Dämmerung kommen sie an den Rand des Lagers, und niemand ist dort",
+      "ref": "2KI.7.5",
+      "role": "Entdeckung"
+     },
+     {
+      "label": "Der Herr hat die Aramäer ein Heer hören lassen; sie haben alles zurückgelassen und sind geflohen",
+      "ref": "2KI.7.6-2KI.7.7",
+      "role": "Rückblick"
+     },
+     {
+      "label": "Die Aussätzigen essen, trinken und verstecken Silber, Gold und Kleider",
+      "ref": "2KI.7.8",
+      "role": "Beute"
+     },
+     {
+      "label": "Sie sagen: Dieser Tag ist ein Tag guter Nachricht, und wir schweigen; gehen wir hin und berichten wir es!",
+      "ref": "2KI.7.9",
+      "role": "Entschluss"
+     },
+     {
+      "label": "Sie berichten es den Torwächtern, und man berichtet es im Haus des Königs",
+      "ref": "2KI.7.10-2KI.7.11",
+      "role": "Nachricht"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die vier Aussätzigen",
+       "to": "einander",
+       "refs": [
+        "2KI.7.3-2KI.7.4",
+        "2KI.7.9"
+       ]
+      },
+      {
+       "who": "die Aramäer",
+       "to": "einander",
+       "ref": "2KI.7.6"
+      },
+      {
+       "who": "die vier Aussätzigen",
+       "to": "Torwächter",
+       "ref": "2KI.7.10"
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "2KI.7.6-2KI.7.7",
+       "note": "Rückblick: Die Flucht der Aramäer liegt vor der Ankunft der Aussätzigen, ebenfalls in der Dämmerung."
+      }
+     ],
+     "stance": [
+      {
+       "ref": "2KI.7.6",
+       "note": "Dass der König von Israel die Könige der Hetiter und Ägyptens angeworben habe, meinen die Aramäer; der Erzähler nennt den Lärm, den der Herr sie hören liess."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "2KI.7.6",
+       "refs": [
+        "2KI.6.17"
+       ],
+       "note": "Dort sieht der Diener Elischas Pferde und Wagen aus Feuer, hier hören die Aramäer Wagen und Pferde."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "wenn – dann",
+    "range": "2KI.7.3-2KI.7.4",
+    "elements": [
+     {
+      "label": "Wenn wir in die Stadt gehen → Dort ist die Hungersnot, und wir sterben",
+      "ref": "2KI.7.4",
+      "role": "Stadt"
+     },
+     {
+      "label": "Wenn wir hier sitzen bleiben → Wir sterben auch",
+      "ref": "2KI.7.4",
+      "role": "Tor"
+     },
+     {
+      "label": "Wenn wir überlaufen und sie uns am Leben lassen → Wir bleiben am Leben",
+      "ref": "2KI.7.4",
+      "role": "Lager, erster Fall"
+     },
+     {
+      "label": "Wenn wir überlaufen und sie uns töten → Wir sterben",
+      "ref": "2KI.7.4",
+      "role": "Lager, zweiter Fall"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2KI.7.3-2KI.7.5",
+   "text_de": "Vier aussätzige Männer erwarten in der Stadt und am Tor den Tod und gehen zum Lager von Aram; niemand ist dort.",
+   "reason_de": "Ausgangslage und Entdeckung (Kriterium 3).",
+   "keywords": [
+    "Warum sitzen wir hier, bis wir sterben?",
+    "laufen wir zum Lager von Aram über",
+    "niemand war dort"
+   ]
+  },
+  {
+   "reference": "2KI.7.6-2KI.7.7",
+   "text_de": "Der Herr hat das Lager der Aramäer den Lärm von Wagen, Pferden und einem grossen Heer hören lassen, und sie sind geflohen.",
+   "reason_de": "Trägt die Kernaussage: Der Text nennt, wer es getan hat (Kriterien 1 und 2).",
+   "keywords": [
+    "den Lärm eines grossen Heeres",
+    "sie flohen um ihr Leben"
+   ]
+  },
+  {
+   "reference": "2KI.7.8-2KI.7.11",
+   "text_de": "Die Aussätzigen essen, trinken und verstecken Silber, Gold und Kleider; dann sagen sie, es sei nicht richtig, an einem Tag guter Nachricht zu schweigen, und berichten es den Torwächtern.",
+   "reason_de": "Wendepunkt und Ausgang (Kriterium 3).",
+   "keywords": [
+    "Wir handeln nicht richtig",
+    "ein Tag guter Nachricht",
+    "riefen die Torwächter der Stadt"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der Gang in ein zweites Zelt (7,8) – wiederholt das erste",
+  "Die angebundenen Pferde und Esel im Bericht (7,10) – wiederholt 7,7"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-AUSSAETZIGE-SAMARIA",
+  "FIG-ARAMAEER"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2KI.7.3-2KI.7.11",
+   "fingerprint": "f93a753baa8f0622"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Überlegung, leeres Lager, Rückblick, Beute und Nachricht am Text 7,3–11 geprüft; die Meinung der Aramäer (7,6) ist ihnen zugeschrieben.",
+  "changes_de": [
+   "Kernaussage und Kurzsatz: Die vier berichten es den Torwächtern, und erst danach wird es im Haus des Königs berichtet (7,10–11).",
+   "Moment 3 und Struktur: näher an 7,9 («Dieser Tag ist ein Tag guter Nachricht, und wir schweigen»).",
+   "persons: die Aussätzigen ergänzt."
+  ]
+ }
+}

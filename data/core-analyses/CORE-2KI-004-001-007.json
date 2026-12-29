@@ -1,0 +1,150 @@
+{
+ "id": "CORE-2KI-004-001-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "2KI.4.1-2KI.4.7",
+ "target": "TU-2KI-004-001-007",
+ "core_de": "Der Witwe eines Prophetenjüngers droht, dass ein Gläubiger ihre beiden Kinder als Sklaven nimmt; auf Elischas Wort füllt sie aus einem Krug Öl alle geliehenen Gefässe und soll mit dem Öl ihre Schuld bezahlen und vom Rest leben.",
+ "gist_de": "Das Öl einer Witwe füllt alle geliehenen Gefässe; sie soll es verkaufen, ihre Schuld bezahlen und mit ihren Söhnen vom Rest leben.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Not – Anweisung – Ausführung – Überschuss",
+    "range": "2KI.4.1-2KI.4.7",
+    "elements": [
+     {
+      "label": "Der Mann ist gestorben; der Gläubiger will die beiden Kinder als Sklaven nehmen",
+      "ref": "2KI.4.1",
+      "role": "Not"
+     },
+     {
+      "label": "Was hast du im Haus? Nur einen Krug Öl",
+      "ref": "2KI.4.2",
+      "role": "Frage"
+     },
+     {
+      "label": "Leih leere Gefässe aus, schliess die Tür, giess ein!",
+      "ref": "2KI.4.3-2KI.4.4",
+      "role": "Anweisung"
+     },
+     {
+      "label": "Sie giesst ein, bis alle Gefässe voll sind; dann steht das Öl still",
+      "ref": "2KI.4.5-2KI.4.6",
+      "role": "Ausführung"
+     },
+     {
+      "label": "Verkauf das Öl, bezahl deine Schuld und lebt vom Rest!",
+      "ref": "2KI.4.7",
+      "role": "Anweisung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die Witwe",
+       "to": "FIG-ELISA",
+       "refs": [
+        "2KI.4.1",
+        "2KI.4.2"
+       ]
+      },
+      {
+       "who": "FIG-ELISA",
+       "to": "die Witwe",
+       "refs": [
+        "2KI.4.2",
+        "2KI.4.3-2KI.4.4",
+        "2KI.4.7"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "ref": "2KI.4.7",
+       "kind": "Auftrag",
+       "note": "Verkauf und Bezahlung sind aufgetragen; dass die Frau es tut, erzählt der Text nicht."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2KI.4.6",
+        "1KI.17.16"
+       ],
+       "note": "Auch bei der Witwe, zu der Elija kommt, geht das Öl nicht aus."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "2KI.4.1-2KI.4.2",
+   "text_de": "Die Frau eines verstorbenen Prophetenjüngers hat nur einen Krug Öl, und der Gläubiger will ihre beiden Kinder als Sklaven nehmen.",
+   "reason_de": "Not (Kriterium 3).",
+   "keywords": [
+    "der Gläubiger ist gekommen",
+    "nur einen Krug Öl"
+   ]
+  },
+  {
+   "reference": "2KI.4.3-2KI.4.6",
+   "text_de": "Auf Elischas Wort leiht sie leere Gefässe aus und giesst ein; das Öl steht erst still, als kein Gefäss mehr da ist.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "leere Gefässe, und nicht zu wenige",
+    "das Öl stand still"
+   ]
+  },
+  {
+   "reference": "2KI.4.7",
+   "text_de": "Elischa sagt, sie solle das Öl verkaufen, ihre Schuld bezahlen und mit ihren Söhnen vom Rest leben.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "bezahl deine Schuld",
+    "vom Rest leben"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass sie die Tür hinter sich und den Söhnen schliesst (4,4–5) – in Struktur und Zusammenfassung"
+ ],
+ "persons": [
+  "FIG-ELISA",
+  "FIG-WITWE-PROPHETENJUENGER",
+  "FIG-PROPHETENJUENGER"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "2KI.4.1-2KI.4.7",
+   "fingerprint": "e9d744afc4c00699"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Not, Anweisung, Ausführung und zweiter Auftrag am Text 4,1–7 geprüft; Verkauf und Bezahlung bleiben Auftrag; Verweis auf 1. Könige 17,16 an den alten Übersetzungen nachgeschlagen.",
+  "changes_de": [
+   "omitted_de: Begründungen angeglichen; was in Struktur und Zusammenfassung steht, ist so bezeichnet."
+  ]
+ }
+}
