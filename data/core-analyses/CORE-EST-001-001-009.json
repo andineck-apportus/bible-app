@@ -86,17 +86,22 @@
         "EST.1.9",
         "EST.2.18",
         "EST.5.4",
+        "EST.5.5",
+        "EST.5.6",
         "EST.5.8",
         "EST.5.12",
         "EST.5.14",
         "EST.6.14",
+        "EST.7.2",
+        "EST.7.7",
+        "EST.7.8",
         "EST.8.17",
         "EST.9.17",
         "EST.9.18",
         "EST.9.19",
         "EST.9.22"
        ],
-       "role": "Drei Festmahle eröffnen das Buch; das Wort steht wieder bei der Krönung Esters, bei ihren Einladungen und am Schluss bei den Juden"
+       "role": "Drei Festmahle eröffnen das Buch; das Wort steht wieder bei der Krönung Esters, bei ihren Einladungen und am Schluss bei den Juden; in 5,6 und in 7,2.7.8 steht es für das Weintrinken"
       }
      ],
      "numbers": [
@@ -157,9 +162,128 @@
    "fingerprint": "644fe4a9f10d41e3"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente und Struktur an 1,1–9 geprüft: Reihenfolge und Gäste der drei Festmahle, Tage und Ort stimmen. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Leitwort «Festmahl»: am hebräischen Wort geprüft, fehlende Stellen (5,5.6; 7,2.7.8) ergänzt."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Der König und seine Festmahle",
+       "range": "EST.1.1-EST.1.9",
+       "elements": [
+        {
+         "label": "König Ahasveros regiert von Indien bis nach Kusch über hundertsiebenundzwanzig Provinzen; sein Thron steht in der Burg Susa",
+         "ref": "EST.1.1-EST.1.2",
+         "role": "Rahmen"
+        },
+        {
+         "label": "Drei Festmahle",
+         "ref": "EST.1.3-EST.1.9",
+         "role": "Hauptteil",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "chronology": [
+         {
+          "refs": [
+           "EST.1.3"
+          ],
+          "note": "Das erste Festmahl fällt in das dritte Jahr der Regierung. Ester wird im siebten Jahr zum König geholt ([[EST.2.16]])."
+         }
+        ],
+        "interpretation": [
+         {
+          "refs": [
+           "EST.1.1"
+          ],
+          "note": "Ahasveros wird meist mit dem persischen König Xerxes gleichgesetzt; der Text selbst sagt es nicht."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "drei Festmahle",
+       "range": "EST.1.3-EST.1.9",
+       "elements": [
+        {
+         "label": "Für alle Fürsten und Knechte, mit dem Heer von Persien und Medien, den Vornehmen und den Fürsten der Provinzen: Der König zeigt hundertachtzig Tage lang seinen Reichtum",
+         "ref": "EST.1.3-EST.1.4",
+         "role": "erstes Festmahl"
+        },
+        {
+         "label": "Für das ganze Volk in der Burg Susa: sieben Tage im Hof des Gartens, mit viel Wein, und niemand zwingt jemanden",
+         "ref": "EST.1.5-EST.1.8",
+         "role": "zweites Festmahl"
+        },
+        {
+         "label": "Für die Frauen: Königin Waschti gibt es im königlichen Haus",
+         "ref": "EST.1.9",
+         "role": "drittes Festmahl"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Festmahl",
+          "refs": [
+           "EST.1.3",
+           "EST.1.5",
+           "EST.1.9",
+           "EST.2.18",
+           "EST.5.4",
+           "EST.5.8",
+           "EST.5.12",
+           "EST.5.14",
+           "EST.6.14",
+           "EST.8.17",
+           "EST.9.17",
+           "EST.9.18",
+           "EST.9.19",
+           "EST.9.22"
+          ],
+          "role": "Drei Festmahle eröffnen das Buch; das Wort steht wieder bei der Krönung Esters, bei ihren Einladungen und am Schluss bei den Juden"
+         }
+        ],
+        "numbers": [
+         {
+          "refs": [
+           "EST.1.4",
+           "EST.1.5"
+          ],
+          "note": "Hundertachtzig Tage und sieben Tage stehen so im Text."
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

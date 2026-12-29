@@ -231,6 +231,9 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
   Kapitelebene das Töten ausdrücklich.
 - Weicht bei Listen die Zahl im Text von den aufgezählten Namen ab ([[JOS.19.6]]), gilt in der Zusammenfassung die Zahl des Textes; der Unterschied steht
   immer in `numbers`. Lange Ortslisten: je Gruppe die erste und die letzte Stadt und die Summe des Textes.
+- Verweise auf den Abschnitt davor («an jenem Tag», «in jener Nacht») sind aufgelöst, weil jede Zusammenfassung für sich steht. Formuliert der Text zwei
+  Stellen gleich ([[EST.3.13]] und [[EST.8.11]]), nennen die Zusammenfassungen derselben Ebene dieselben Glieder (aus Ester, 2026-12-29).
+- Selbst gezählte Zahlen stehen nur in der Zusammenfassung, wenn die Glieder eindeutig sind, sonst nur unter `numbers` (aus Nehemia, 2026-12-29).
 - Zusätze und längere Fassungen anderer Textzeugen (die griechischen Stücke zu Ester, 2026-12-29) stehen nur in `text_forms`, nie in der Zusammenfassung.
   Nennt der Text Gott nicht (Ester), ergänzt ihn auch der Kurzsatz nicht; ein vermuteter Bezug ([[EST.4.14]]) steht als Deutung mit Hinweis.
 - Einzelne Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung (Regel 8). Grusslisten nennen im Abschnitt alle Namen in Gruppen,

@@ -80,10 +80,10 @@
         "EST.5.6",
         "EST.7.2"
        ],
-       "role": "Zusage des Königs, dreimal; erst beim dritten Mal nennt Ester ihre Bitte"
+       "role": "Zusage des Königs, dreimal; beim dritten Mal bittet Ester um ihr Leben und um ihr Volk"
       },
       {
-       "word": "Gunst finden",
+       "word": "Gunst",
        "refs": [
         "EST.2.15",
         "EST.2.17",
@@ -92,7 +92,7 @@
         "EST.7.3",
         "EST.8.5"
        ],
-       "role": "hier findet Ester Gunst, danach beruft sie sich in ihren Bitten darauf"
+       "role": "hier findet Ester Gunst, danach beruft sie sich in ihren Bitten darauf; im Hebräischen dasselbe Hauptwort mit zwei verschiedenen Verben"
       },
       {
        "word": "goldenes Zepter",
@@ -149,7 +149,7 @@
   {
    "reference": "EST.5.6-EST.5.8",
    "text_de": "Beim Weintrinken fragt der König noch einmal; Ester lädt ihn und Haman zu einem weiteren Festmahl ein und will morgen tun, was der König gesagt hat.",
-   "reason_de": "Die Bitte wird aufgeschoben, die Spannung steigt (Kriterien 2 und 3).",
+   "reason_de": "Auf die zweite Frage folgt eine weitere Einladung, die Spannung steigt (Kriterien 2 und 3).",
    "keywords": [
     "Was ist deine Bitte",
     "morgen werde ich tun, was der König gesagt hat"
@@ -157,8 +157,8 @@
   }
  ],
  "omitted_de": [
-  "Wo der König sitzt und wohin er blickt (5,1) – Ortsangaben",
-  "Warum Ester ihre Bitte aufschiebt, sagt der Text nicht (5,7–8)"
+  "Wo der König sitzt (5,1) – Ortsangabe",
+  "Warum Ester noch einmal einlädt, sagt der Text nicht (5,7–8)"
  ],
  "persons": [
   "FIG-ESTER",
@@ -173,9 +173,177 @@
    "fingerprint": "793e29d4b0b865e7"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "An 5,1–8 geprüft: Zusage und beide Einladungen stimmen; der offene Satz in 5,7 ist in der Struktur vermerkt und nicht gedeutet. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Weggelassenes: «wohin er blickt» gestrichen, das sagt der Text nicht.",
+   "Leitwort «Gunst» statt «Gunst finden»: Gleich ist im Hebräischen nur das Hauptwort.",
+   "5,7–8: «Die Bitte wird aufgeschoben» legte den offenen Satz fest; Moment, Leitwort und Weggelassenes sagen jetzt nur, dass eine weitere Einladung folgt.",
+   "Zusammenfassung: «und beide kommen» (5,5) ergänzt, «für die beiden» statt des zweideutigen «für sie»; Mundart: «macht» statt «mach»."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "EST.5.1-EST.5.2",
+      "text_de": "Ester stellt sich in königlichen Kleidern in den inneren Hof; sie findet Gunst in den Augen von König Ahasveros, und er streckt ihr das goldene Zepter entgegen.",
+      "reason_de": "Die Gefahr aus 4,11 ist überstanden (Kriterien 1 und 3).",
+      "keywords": [
+       "fand sie Gunst in seinen Augen",
+       "streckte Ester das goldene Zepter entgegen"
+      ]
+     },
+     {
+      "reference": "EST.5.3-EST.5.5",
+      "text_de": "Der König sagt, ihr Wunsch solle ihr bis zur Hälfte des Königreichs gewährt werden; Ester lädt ihn und Haman zum Festmahl ein.",
+      "reason_de": "Zusage und erste Einladung in wörtlicher Rede (Kriterien 1 und 2).",
+      "keywords": [
+       "Bis zur Hälfte des Königreichs",
+       "das ich für ihn vorbereitet habe"
+      ]
+     },
+     {
+      "reference": "EST.5.6-EST.5.8",
+      "text_de": "Beim Weintrinken fragt der König noch einmal; Ester lädt ihn und Haman zu einem weiteren Festmahl ein und will morgen tun, was der König gesagt hat.",
+      "reason_de": "Die Bitte wird aufgeschoben, die Spannung steigt (Kriterien 2 und 3).",
+      "keywords": [
+       "Was ist deine Bitte",
+       "morgen werde ich tun, was der König gesagt hat"
+      ]
+     }
+    ],
+    "omitted_de": [
+     "Wo der König sitzt und wohin er blickt (5,1) – Ortsangaben",
+     "Warum Ester ihre Bitte aufschiebt, sagt der Text nicht (5,7–8)"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Empfang – erste Einladung – zweite Einladung",
+       "range": "EST.5.1-EST.5.8",
+       "elements": [
+        {
+         "label": "Am dritten Tag stellt sich Ester in königlichen Kleidern in den inneren Hof",
+         "ref": "EST.5.1",
+         "role": "Gang zum König"
+        },
+        {
+         "label": "Ester findet Gunst, und der König streckt ihr das goldene Zepter entgegen; sie berührt seine Spitze",
+         "ref": "EST.5.2",
+         "role": "Empfang"
+        },
+        {
+         "label": "Der König: Was ist dein Wunsch? Bis zur Hälfte des Königreichs soll er dir gewährt werden",
+         "ref": "EST.5.3",
+         "role": "Zusage"
+        },
+        {
+         "label": "Ester lädt den König und Haman für heute zu ihrem Festmahl ein; beide kommen",
+         "ref": "EST.5.4-EST.5.5",
+         "role": "erste Einladung"
+        },
+        {
+         "label": "Beim Weintrinken fragt der König noch einmal nach Esters Bitte und Wunsch",
+         "ref": "EST.5.6",
+         "role": "zweite Zusage"
+        },
+        {
+         "label": "Ester lädt den König und Haman zu einem weiteren Festmahl ein; morgen will sie tun, was der König gesagt hat",
+         "ref": "EST.5.7-EST.5.8",
+         "role": "zweite Einladung"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-AHASVEROS",
+          "to": "FIG-ESTER",
+          "refs": [
+           "EST.5.3",
+           "EST.5.5",
+           "EST.5.6"
+          ]
+         },
+         {
+          "who": "FIG-ESTER",
+          "to": "FIG-AHASVEROS",
+          "refs": [
+           "EST.5.4",
+           "EST.5.7-EST.5.8"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Bis zur Hälfte des Königreichs",
+          "refs": [
+           "EST.5.3",
+           "EST.5.6",
+           "EST.7.2"
+          ],
+          "role": "Zusage des Königs, dreimal; erst beim dritten Mal nennt Ester ihre Bitte"
+         },
+         {
+          "word": "Gunst finden",
+          "refs": [
+           "EST.2.15",
+           "EST.2.17",
+           "EST.5.2",
+           "EST.5.8",
+           "EST.7.3",
+           "EST.8.5"
+          ],
+          "role": "hier findet Ester Gunst, danach beruft sie sich in ihren Bitten darauf"
+         },
+         {
+          "word": "goldenes Zepter",
+          "refs": [
+           "EST.4.11",
+           "EST.5.2",
+           "EST.8.4"
+          ],
+          "role": "Zeichen, dass am Leben bleibt, wer ungerufen kommt; zweimal für Ester"
+         }
+        ],
+        "open_end": [
+         {
+          "refs": [
+           "EST.5.7-EST.5.8"
+          ],
+          "note": "Esters Satz «Meine Bitte und mein Wunsch:» bleibt im Hebräischen offen; es folgt nur die neue Einladung (Entscheid beim Vers)."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "EST.4.11"
+          ],
+          "kind": "Rückbezug",
+          "note": "Dort steht, was für alle gilt, die ungerufen kommen."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
