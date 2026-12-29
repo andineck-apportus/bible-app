@@ -1,0 +1,169 @@
+{
+ "id": "CORE-NEH-013-001-003",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "NEH.13.1-NEH.13.3",
+ "target": "TU-NEH-013-001-003",
+ "core_de": "Dem Volk wird aus dem Buch des Mose vorgelesen, dass ein Ammoniter oder ein Moabiter niemals in die Versammlung Gottes kommen soll, und die Leute sondern alles fremde Volk von Israel ab.",
+ "gist_de": "Dem Volk wird aus dem Buch des Mose vorgelesen, dass ein Ammoniter oder ein Moabiter niemals in die Versammlung Gottes kommen soll. Als die Leute diese Weisung hören, sondern sie alles fremde Volk von Israel ab.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Vorlesen – Weisung mit Grund – Handlung",
+    "range": "NEH.13.1-NEH.13.3",
+    "elements": [
+     {
+      "label": "Dem Volk wird aus dem Buch des Mose vorgelesen",
+      "ref": "NEH.13.1",
+      "role": "Vorlesen"
+     },
+     {
+      "label": "Ein Ammoniter oder ein Moabiter soll niemals in die Versammlung Gottes kommen",
+      "ref": "NEH.13.1-NEH.13.2",
+      "role": "Weisung und Grund",
+      "child": "s2"
+     },
+     {
+      "label": "Sie hören die Weisung und sondern alles fremde Volk von Israel ab",
+      "ref": "NEH.13.3",
+      "role": "Handlung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Erzähler",
+       "note": "Er sagt «unser Gott».",
+       "refs": [
+        "NEH.13.2"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "DEU.23.3-DEU.23.5"
+       ],
+       "kind": "angeführte Stelle",
+       "note": "Dort steht «in die Versammlung JHWHs»."
+      },
+      {
+       "refs": [
+        "NUM.22.4-NUM.22.6"
+       ],
+       "kind": "Vorgeschichte",
+       "note": "Balak, der König von Moab, lässt Bileam holen, damit er Israel verflucht."
+      },
+      {
+       "refs": [
+        "NEH.9.2",
+        "NEH.10.28"
+       ],
+       "kind": "ähnliche Handlung",
+       "note": "Auch dort sondern sich Leute aus Israel von anderen Völkern ab."
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "NEH.13.1",
+       "note": "Welcher Tag mit «an jenem Tag» gemeint ist, sagt der Text nicht genauer; davor steht die Einweihung der Mauer."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "NEH.13.3",
+       "note": "Wer genau zum «fremden Volk» gehört, sagt der Text nicht."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Weisung und Begründung",
+    "range": "NEH.13.1-NEH.13.2",
+    "elements": [
+     {
+      "label": "Ein Ammoniter oder ein Moabiter soll niemals in die Versammlung Gottes kommen",
+      "ref": "NEH.13.1",
+      "role": "Weisung"
+     },
+     {
+      "label": "Denn sie waren den Israeliten nicht mit Brot und mit Wasser entgegengekommen",
+      "ref": "NEH.13.2",
+      "role": "erster Grund"
+     },
+     {
+      "label": "Und man hatte Bileam angeheuert, um Israel zu verfluchen; aber Gott verwandelte den Fluch in Segen",
+      "ref": "NEH.13.2",
+      "role": "zweiter Grund und Wende"
+     }
+    ],
+    "visual": "outline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "NEH.13.1",
+   "text_de": "Im Buch des Mose steht geschrieben, dass ein Ammoniter oder ein Moabiter niemals in die Versammlung Gottes kommen soll.",
+   "reason_de": "Der Satz aus der Weisung löst alles Weitere aus (Kriterien 1 und 2).",
+   "keywords": [
+    "aus dem Buch des Mose",
+    "niemals in die Versammlung Gottes kommen soll"
+   ]
+  },
+  {
+   "reference": "NEH.13.2",
+   "text_de": "Der Text nennt den Grund: Sie waren Israel nicht mit Brot und Wasser entgegengekommen, und man hatte Bileam angeheuert, um es zu verfluchen; aber Gott verwandelte den Fluch in Segen.",
+   "reason_de": "Begründung mit einer Wende (Kriterien 1 und 2).",
+   "keywords": [
+    "Bileam gegen Israel angeheuert",
+    "verwandelte den Fluch in Segen"
+   ],
+   "mode": "statement"
+  },
+  {
+   "reference": "NEH.13.3",
+   "text_de": "Als sie die Weisung hören, sondern sie alles fremde Volk von Israel ab.",
+   "reason_de": "Handlung auf das Gehörte hin (Kriterien 1 und 3).",
+   "keywords": [
+    "als sie die Weisung hörten",
+    "sonderten sie alles fremde Volk von Israel ab"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wer Bileam anheuert, sagt der Text hier nicht; in der Struktur steht der Verweis"
+ ],
+ "persons": [
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-GOTT",
+  "FIG-BILEAM"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "NEH.13.1-NEH.13.3",
+   "fingerprint": "17404b41249b0a67"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "supersedes": null
+ }
+}
