@@ -83,7 +83,7 @@
       {
        "ref": "2KI.23.17",
        "kind": "Fortsetzung",
-       "note": "Dort fragt Joschija nach dem Grab des Mannes Gottes aus Juda."
+       "note": "Dort sieht Joschija ein Grabmal, und man sagt ihm, es sei das Grab des Mannes Gottes aus Juda."
       }
      ]
     },
@@ -199,7 +199,7 @@
    "fingerprint": "c166d6c3333527aa"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-29",
   "first_asserted_at": "2026-12-28",
@@ -214,7 +214,134 @@
    "Kurzsatz: gesagt, wer das Gebot nicht hält; in beiden Sprachen",
    "Zusammenfassung: Grund des Urteils ergänzt (Vers 21); in beiden Sprachen",
    "Personen: nur wer im Abschnitt handelt oder spricht (Joschija gestrichen)",
-   "Menschen und Orte: nach der Prüfung mit den neuen Einträgen verknüpft; eine weitere Instanz hat die Zuordnung am 2026-12-29 gegen den Text geprüft"
+   "Menschen und Orte: nach der Prüfung mit den neuen Einträgen verknüpft; eine weitere Instanz hat die Zuordnung am 2026-12-29 gegen den Text geprüft",
+   "Verweis auf [[2KI.23.17]] am übersetzten Text berichtigt: Joschija sieht ein Grabmal, und man sagt ihm, wessen Grab es ist."
   ]
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Wort – Lüge – Tod",
+       "range": "1KI.13.1-1KI.13.34",
+       "elements": [
+        {
+         "label": "Ein Mann Gottes ruft gegen den Altar",
+         "ref": "1KI.13.1-1KI.13.10",
+         "role": "Abschnitt: Wort gegen den Altar"
+        },
+        {
+         "label": "Ein alter Prophet lügt den Mann Gottes an und bringt ihn zurück",
+         "ref": "1KI.13.11-1KI.13.22",
+         "role": "Abschnitt: Lüge und Urteil"
+        },
+        {
+         "label": "Ein Löwe tötet den Mann Gottes, und Jerobeam kehrt nicht um",
+         "ref": "1KI.13.23-1KI.13.34",
+         "role": "Abschnitt: Tod und Schluss"
+        },
+        {
+         "label": "Querstruktur: angekündigt und eingetroffen",
+         "ref": "1KI.13.2-1KI.13.32",
+         "role": "Zusammenhang",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Wort JHWHs",
+          "refs": [
+           "1KI.13.1",
+           "1KI.13.2",
+           "1KI.13.5",
+           "1KI.13.9",
+           "1KI.13.17",
+           "1KI.13.18",
+           "1KI.13.20",
+           "1KI.13.26",
+           "1KI.13.32"
+          ],
+          "role": "steht in allen drei Abschnitten: beim Auftritt, im Verbot, in der Lüge, im Urteil und in der Bestätigung"
+         },
+         {
+          "word": "zurückkehren, umkehren",
+          "refs": [
+           "1KI.13.9",
+           "1KI.13.10",
+           "1KI.13.16",
+           "1KI.13.17",
+           "1KI.13.19",
+           "1KI.13.22",
+           "1KI.13.33"
+          ],
+          "role": "dasselbe Verb steht im Verbot, bei der Tat des Mannes Gottes und am Schluss bei Jerobeam, der nicht umkehrt"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "2KI.23.17",
+          "kind": "Fortsetzung",
+          "note": "Dort fragt Joschija nach dem Grab des Mannes Gottes aus Juda."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "fulfilment",
+       "subtype": "angekündigt → eingetroffen",
+       "range": "1KI.13.2-1KI.13.32",
+       "elements": [
+        {
+         "label": "Der Altar wird auseinandergerissen werden → der Altar wird auseinandergerissen",
+         "ref": "1KI.13.3",
+         "role": "Zeichen",
+         "links": [
+          "1KI.13.5"
+         ]
+        },
+        {
+         "label": "Der Mann Gottes wird nicht in das Grab seiner Vorfahren kommen → er liegt im Grab des alten Propheten",
+         "ref": "1KI.13.22",
+         "role": "Urteil",
+         "links": [
+          "1KI.13.24",
+          "1KI.13.30"
+         ]
+        },
+        {
+         "label": "Joschija wird auf dem Altar die Priester der Kulthöhen schlachten → der alte Prophet sagt, es werde ganz gewiss eintreffen",
+         "ref": "1KI.13.2",
+         "role": "noch offen",
+         "links": [
+          "1KI.13.32"
+         ]
+        }
+       ],
+       "features": {
+        "open_end": [
+         {
+          "ref": "1KI.13.32",
+          "note": "Das Wort über den Altar steht am Ende des Kapitels noch aus."
+         }
+        ]
+       },
+       "visual": "timeline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
