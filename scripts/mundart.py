@@ -211,6 +211,9 @@ STAEMME = [
     (r"([Tt])rett(?=ig|ne\b)", r"\1rätt", "überträttig"),
     (r"([Tt])räit\b", r"\1reit", "treit, überträit → übertreit"),
     (r"\b([Ss])chwiger(?=sohn|söhn|tocht|töcht|mueter|muetter|vat|elt)", r"\1chwieger", "Schwieger-"),
+    (r"\bKlag", "Chlag", "Chlag, chlage"),
+    (r"(?<![Bb]e)(?<!Zi)klag", "chlag", "Chlag, aachlage, Totechlag (aber: beklage)"),
+    (r"(?<![Ss])([Cc])hlaag(?=t?\b)", r"\1hlag", "Chlag, chlagt"),
     (r"(\b|Öl|öl|Tempel|Wii)([Bb])erg(?=predig|land|e?\b)", r"\1\2ärg", "Bärg, Ölbärg"),
 ]
 ABGLEICH = [
@@ -235,6 +238,7 @@ ABGLEICH = [
     (re.compile(r"\b([Ii])ch gang\b"), r"\1ch gaa", "2 Verb", "ich gaa"),
     (re.compile(r"\b([Ii])ch (gaa|staa|laa)ne\b"), r"\1ch \2", "2 Verb", "ich gaa, ich staa"),
     (re.compile(r"(?<!Sigmund )\bFreud\b"), "Fröid", "1 Laute", "Fröid"),
+    (re.compile(r"\bz [Gg]rund(?= (?:gaa|gang\w*|gaat|gönd|gange|richt\w*)\b)|(?<=\bsich )z [Gg]rund\b"), "zgrund", "3 Wortschatz", "zgrund gaa, zgrund richte"),
     (re.compile(r"\bggulte\b"), "gulte", "2 Verb", "gulte (von gälte)"),
     (re.compile(r"\b([Ee]) ((?:gross[ie] |chli[ini]* )?«?)Chammere\b"), r"\1 \2Chammer", "3 Wortschatz", "e Chammer, Mehrzahl d Chammere"),
     (re.compile(r"\b(inner[e]?|chüele|obere) Chammere\b"), r"\1 Chammer", "3 Wortschatz", "di inner Chammer, Mehrzahl d Chammere"),
@@ -257,7 +261,7 @@ ABGLEICH = [
 ]
 
 _GLEIT = re.compile(r"\b([Ww]o|[Ww]ie|[Zz]ue|[Cc]ha) (er|es|em|en)\b")
-_GLEIT_ZUVIEL = re.compile(r"\b([Ww]o|[Ww]ie)n (ich|si|me|mer|ir)\b")
+_GLEIT_ZUVIEL = re.compile(r"\b([Ww]o|[Ww]ie)n (ich|si|me|mer|ir|s|alli|irgend|iifrig|imene)\b")
 
 
 def ersetze(text):

@@ -62,7 +62,8 @@ def auszeichnung(t):
             teile[i] = s if s[0] not in "[" else text(s)
         else:
             teile[i] = re.sub(r"\b([Ii]ne (?!und\b)(?:z )?[a-zäöü]+)(\{[\d,-]+\})", r"[\1]\2", text(s))
-    # «bin ich», «chan ich» auch über die Wortnummern hinweg («Bi{2} ich{2}»)
+    # «wie alli», «wie s» (ohne Gleit-n), «bin ich», «chan ich» auch über die Wortnummern hinweg («Bi{2} ich{2}»)
+    teile = [re.sub(r"\b([Ww])ien(\]?\{[\d,-]+\} \[?(?:s|alli|irgend|iifrig|imene)\b)", r"\1ie\2", "".join(teile))]
     return re.sub(r"\b(?:([Bb])i|([Cc]h)a)(\]?\{[\d,-]+\} \[?ich\b)", lambda m: (m.group(1) + "in" if m.group(1) else m.group(2) + "an") + m.group(3), "".join(teile))
 
 
@@ -95,7 +96,8 @@ def zuordnung(alt, neu, rec):
             e["target"] = e["target"].replace("bliibe", "blibe")
         if "Chammere" in e["target"] and "Chammere" not in neu[v]:
             e["target"] = e["target"].replace("Chammere", "Chammer")
-        for kurz, lang in (("bi", "bin"), ("Bi", "Bin"), ("cha", "chan"), ("Cha", "Chan")):   # «bin ich», «chan ich»
+        for kurz, lang in (("bi", "bin"), ("Bi", "Bin"), ("cha", "chan"), ("Cha", "Chan"),   # «bin ich», «chan ich»
+                           ("wien", "wie"), ("Wien", "Wie")):   # «wie alli»: Gleit-n nur vor er, es, em, en
             teile = [t.strip() for t in e["target"].split("…")]
             if kurz in " ".join(teile).split() and any(not im_vers(t, neu[v]) for t in teile):
                 e["target"] = re.sub(rf"\b{kurz}\b", lang, e["target"])

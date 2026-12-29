@@ -41,7 +41,7 @@ welche Form gilt.
    `ihm`, `ihn`, `ohni`, `Jahr`, `mehr`/`meh`, `gseh`, `Lehrer`, `wahr`, `Wahrheit`, `fehlt`, `Sohn`, `Söhn`. Bei
    einsilbigen Verben mit langem Vokal ebenfalls h: `gseh`, `gscheh`, `zieh`, `näh`. Hat das Hochdeutsche denselben
    langen Vokal ohne Zeichen, einfach schreiben: `Brot`, `Tür`, `Rat`, `Tag`, `Abig`, `Schlaf`, `Lüge`, `Ehe`, `Veh`,
-   `Thron`, `schön`, `bös`, `höch`, `nöch` (nicht «Broot», «Tüür», «Raat», «Taag», «Aabig», «schöön», «nööch»).
+   `Thron`, `Chlag`, `chlage`, `schön`, `bös`, `höch`, `nöch` (nicht «Broot», «Tüür», «Raat», «Taag», «Aabig», «schöön», «nööch»).
 4. **`ei`, `au`, `öi`:** Der Zürcher ei-Laut wird `ei` geschrieben (`zwei`, `gseit`, `Geischt`, `heilig`, `kei`).
    `au` bleibt (`Frau`, `Baum`, `glaube`), `öi` bleibt (`nöi`, `Fröid`, `Höi`).
 5. **`ie`, `ue`, `üe` nur für Zwielaute:** `lieb`, `Liecht`, `Chrieg`, `guet`, `Bluet`, `Brüeder`, `früe`. Nie `ie`
@@ -66,7 +66,7 @@ welche Form gilt.
     Wält`, `hät s gseh`, `z Jerusalem`. Kein Apostroph (`s Huus`, nicht «'s Huus»). Zusammen nur, was nicht mehr zu
     trennen ist: `gömmer`, `wämmer`, `hämmer`, `simmer`; sonst getrennt: `sind s`, `soll s`, `isch s` (nicht «sinds»).
 12. **Gleit-n:** nach `wo`, `wie`, `zue`, `cha` vor `er`, `es`, `em`, `en` (Fürwort oder Artikel) ans Wort davor:
-    `won er`, `won en Maa`, `wien es Chind`, `zuen em`, `chan er`. Nicht vor `si`, `me`, `mer`, `ir`; vor `ich` nur `chan ich` (und `bin ich`).
+    `won er`, `won en Maa`, `wien es Chind`, `zuen em`, `chan er`. Nicht vor anderen Wörtern (`wie si`, `wie alli`, `wie imene`, `wie s`); vor `ich` nur `chan ich` (und `bin ich`).
 13. **Endung -ung** wird `-ig`: `Wohnig`, `Beerdigig`, `Chrüüzigig`, `Ussag`, `Überliferig` (nicht «-ung»).
 
 ## 2 Formen (nach Gallmann, Kap. 6)
@@ -229,6 +229,8 @@ steht, nicht wie oft. Aus den Texten wird nichts übernommen. Muttersprachlich g
 | dort | `deet` (`deet ane`, `deethii`) | Andi Neck 2026-12-28. Wikipedia: `deet` in 128 Artikeln, `det` in 15, `dört` in einem; ein Reiseblog immer `det`. |
 | bin ich, kann ich | `bin ich`, `chan ich` | `bin ich`: Andi Neck 2026-12-28; wenige Belege, aber alle mit n. `chan ich` ebenso, damit beides gleich geht. Sonst ohne n: `ich bi` (die Blogs schreiben auch `ich bin`), `ich cha`. |
 | morgen (Tag) | `morn` | Andi Neck 2026-12-28; Reiseblog und Slängikon, `moorn` nirgends |
+| klagen | `chlage`, `aachlage`, `verchlage`, `Chlag`, `Aachlag`, `Totechlag` | fast überall im Bestand so (29.12.2026); `beklage` bleibt |
+| zugrunde | `zgrund gaa`, `zgrund richte` | ein Wort, wie `zgrund` an 51 von 55 Stellen |
 | legen | `legge`, `er leit`, `gleit` | einheitlich in den Vergleichstexten (`ablegge`, `feschtlegge` ebenso); `belege`, `pflege` bleiben |
 | dreissig | `driissg` | langes i, wie `drii` |
 | nicht mehr | `nüme` | häufiger als `nümme` |
