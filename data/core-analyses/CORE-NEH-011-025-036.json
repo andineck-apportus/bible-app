@@ -6,7 +6,7 @@
  "level": "section",
  "reference": "NEH.11.25-NEH.11.36",
  "target": "TU-NEH-011-025-036",
- "core_de": "Das Verzeichnis nennt die Orte ausserhalb von Jerusalem: Nachkommen Judas wohnen von Beer-Seba bis zum Tal Hinnom, Nachkommen Benjamins von Geba an, unter anderem in Beth-El, Lod und Ono; Abteilungen der Leviten kommen von Juda zu Benjamin.",
+ "core_de": "Das Verzeichnis nennt die Orte ausserhalb von Jerusalem: Nachkommen Judas wohnen von Beer-Seba bis zum Tal Hinnom, Nachkommen Benjamins von Geba an, unter anderem in Beth-El, Lod und Ono; von den Leviten kommen Abteilungen Judas zu Benjamin.",
  "gist_de": "Nachkommen Judas wohnen in Dörfern von Beer-Seba bis zum Tal Hinnom, Nachkommen Benjamins von Geba an, unter anderem in Beth-El, Lod und Ono. Von den Leviten kommen Abteilungen Judas zu Benjamin.",
  "mode": "list",
  "voice": {
@@ -51,7 +51,7 @@
      "interpretation": [
       {
        "ref": "NEH.11.36",
-       "note": "Der hebräische Satz ist sehr knapp und hat kein Verb."
+       "note": "Der hebräische Satz ist sehr knapp und hat kein Verb. Gemeint ist wohl, dass Leviten, die zu Juda gehörten, nun bei Benjamin wohnen; möglich ist auch «die Leviten hatten Abteilungen in Juda und in Benjamin»."
       }
      ]
     },
@@ -147,7 +147,7 @@
   },
   {
    "reference": "NEH.11.31-NEH.11.36",
-   "text_de": "Die Nachkommen Benjamins wohnen von Geba an, zuletzt sind Lod und Ono genannt; Abteilungen der Leviten kommen von Juda zu Benjamin.",
+   "text_de": "Die Nachkommen Benjamins wohnen von Geba an, zuletzt sind Lod und Ono genannt; von den Leviten kommen Abteilungen Judas zu Benjamin.",
    "reason_de": "Zweite Ortsliste und Schluss (Kriterien 1 und 3).",
    "keywords": [
     "die Nachkommen Benjamins wohnten von Geba an",
@@ -181,13 +181,21 @@
   "first_asserted_at": "2026-12-29",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Orte an 11,25–35 nachgezählt; der knappe Satz über die Leviten (11,36) steht jetzt überall wie im Text. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage und Moment: «Abteilungen Judas zu Benjamin» statt «Abteilungen der Leviten von Juda zu Benjamin» (11,36); die Deutungen stehen in der Struktur",
+   "Zusammenfassung: gezählte Zahlen weggelassen, weil Geba nicht mitgezählt war"
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-29",
    "change_de": "Überarbeitet",
    "previous": {
     "core_de": "Das Verzeichnis nennt die Orte ausserhalb von Jerusalem: Nachkommen Judas wohnen von Beer-Seba bis zum Tal Hinnom, Nachkommen Benjamins von Geba an bis Lod und Ono; Abteilungen der Leviten kommen von Juda zu Benjamin.",
-    "gist_de": "Nachkommen Judas wohnen in Dörfern von Beer-Seba bis zum Tal Hinnom, Nachkommen Benjamins in Orten von Geba an bis Lod und Ono. Von den Leviten kommen Abteilungen Judas zu Benjamin.",
     "moments": [
      {
       "reference": "NEH.11.25-NEH.11.30",
@@ -208,7 +216,131 @@
        "Abteilungen Judas zu Benjamin"
       ]
      }
-    ]
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "register",
+       "subtype": "Orte Judas – Orte Benjamins – Leviten",
+       "range": "NEH.11.25-NEH.11.36",
+       "elements": [
+        {
+         "label": "Nachkommen Judas: siebzehn Orte; sie lagern von Beer-Seba bis zum Tal Hinnom",
+         "ref": "NEH.11.25-NEH.11.30",
+         "role": "Juda",
+         "child": "s2"
+        },
+        {
+         "label": "Nachkommen Benjamins: von Geba an vierzehn Orte",
+         "ref": "NEH.11.31-NEH.11.35",
+         "role": "Benjamin",
+         "child": "s3"
+        },
+        {
+         "label": "Von den Leviten kommen Abteilungen Judas zu Benjamin",
+         "ref": "NEH.11.36",
+         "role": "Leviten"
+        }
+       ],
+       "features": {
+        "numbers": [
+         {
+          "refs": [
+           "NEH.11.25-NEH.11.35"
+          ],
+          "note": "Die Orte sind nachgezählt, ohne Geba und ohne das Tal der Handwerker; der Text nennt keine Zahl."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "NEH.11.36",
+          "note": "Der hebräische Satz ist sehr knapp und hat kein Verb."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "register",
+       "subtype": "Orte Judas",
+       "range": "NEH.11.25-NEH.11.30",
+       "elements": [
+        {
+         "label": "Kirjat-Arba, Dibon, Jekabzeel",
+         "ref": "NEH.11.25",
+         "role": "Orte"
+        },
+        {
+         "label": "Jeschua, Molada, Bet-Pelet",
+         "ref": "NEH.11.26",
+         "role": "Orte"
+        },
+        {
+         "label": "Hazar-Schual, Beer-Seba",
+         "ref": "NEH.11.27",
+         "role": "Orte"
+        },
+        {
+         "label": "Ziklag, Mechona",
+         "ref": "NEH.11.28",
+         "role": "Orte"
+        },
+        {
+         "label": "En-Rimmon, Zora, Jarmut",
+         "ref": "NEH.11.29",
+         "role": "Orte"
+        },
+        {
+         "label": "Sanoach, Adullam, Lachisch, Aseka",
+         "ref": "NEH.11.30",
+         "role": "Orte"
+        }
+       ],
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "register",
+       "subtype": "Orte Benjamins",
+       "range": "NEH.11.31-NEH.11.35",
+       "elements": [
+        {
+         "label": "Michmas, Aja, Beth-El",
+         "ref": "NEH.11.31",
+         "role": "Orte"
+        },
+        {
+         "label": "Anatot, Nob, Ananja",
+         "ref": "NEH.11.32",
+         "role": "Orte"
+        },
+        {
+         "label": "Hazor, Rama, Gittajim",
+         "ref": "NEH.11.33",
+         "role": "Orte"
+        },
+        {
+         "label": "Hadid, Zeboim, Neballat",
+         "ref": "NEH.11.34",
+         "role": "Orte"
+        },
+        {
+         "label": "Lod und Ono, im Tal der Handwerker",
+         "ref": "NEH.11.35",
+         "role": "Orte"
+        }
+       ],
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    },
+    "gist_de": "Nachkommen Judas wohnen in Dörfern von Beer-Seba bis zum Tal Hinnom, Nachkommen Benjamins in Orten von Geba an bis Lod und Ono. Von den Leviten kommen Abteilungen Judas zu Benjamin."
    }
   }
  ]
