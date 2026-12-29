@@ -6,7 +6,7 @@
  "level": "section",
  "reference": "JOB.31.1-JOB.31.12",
  "target": "TU-JOB-031-001-012",
- "core_de": "Hiob sagt, dass er einen Bund mit seinen Augen geschlossen hat, und schwört: Wenn er betrogen hat, soll ein anderer seine Ernte essen; wenn er an der Tür seines Nächsten gelauert hat, soll seine Frau für einen anderen mahlen.",
+ "core_de": "Hiob sagt, dass er einen Bund mit seinen Augen geschlossen hat, und schwört: Wenn er mit Falschheit umgegangen ist, soll ein anderer essen, was er sät; wenn er an der Tür seines Nächsten gelauert hat, soll seine Frau für einen anderen mahlen.",
  "gist_de": "Hiob schwört: Wenn er mit Falschheit umgegangen ist, soll ein anderer essen, was er sät. Wenn er wegen einer Frau an der Tür seines Nächsten gelauert hat, soll seine Frau für einen anderen mahlen.",
  "mode": "wisdom",
  "voice": {
@@ -92,7 +92,7 @@
       "role": "Betrug"
      },
      {
-      "label": "Wenn mein Herz sich betören liess wegen einer Frau → dann soll meine Frau für einen anderen mahlen; denn das ist eine Schuld, die vor die Richter gehört",
+      "label": "Wenn mein Herz sich betören liess wegen einer Frau und ich an der Tür meines Nächsten gelauert habe → dann soll meine Frau für einen anderen mahlen; denn das ist eine Schuld, die vor die Richter gehört, ein Feuer, das bis nach Abaddon frisst",
       "ref": "JOB.31.9-JOB.31.12",
       "role": "Ehebruch"
      }
@@ -146,9 +146,118 @@
    "fingerprint": "50a9f7a6e8a33c6a"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bund mit den Augen, Fragen und die zwei Schwüre mit «wenn … dann» geprüft: Beide Seiten der Bedingung stehen da, Fragen sind Fragen geblieben. «Anteil» und «Erbteil» ([[JOB.27.13]]) sowie «Lauterkeit» sind nachgesehen.",
+  "changes_de": [
+   "Kernaussage: Folge nach [[JOB.31.8]] gefasst («soll ein anderer essen, was er sät» statt «seine Ernte»).",
+   "Struktur, [[JOB.31.9-JOB.31.12]]: Tür des Nächsten und Feuer bis nach Abaddon ergänzt; «Weggelassen» verwies schon darauf."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Hiob sagt, dass er einen Bund mit seinen Augen geschlossen hat, und schwört: Wenn er betrogen hat, soll ein anderer seine Ernte essen; wenn er an der Tür seines Nächsten gelauert hat, soll seine Frau für einen anderen mahlen.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "argument",
+       "subtype": "Bund mit den Augen – Fragen – zwei Schwüre",
+       "range": "JOB.31.1-JOB.31.12",
+       "elements": [
+        {
+         "label": "Einen Bund habe ich mit meinen Augen geschlossen; wie sollte ich da nach einer Jungfrau schauen?",
+         "ref": "JOB.31.1",
+         "role": "Einsatz"
+        },
+        {
+         "label": "Was wäre der Anteil von Gott? Ist es nicht Unglück für den Ungerechten? Zählt er nicht alle meine Schritte?",
+         "ref": "JOB.31.2-JOB.31.4",
+         "role": "Fragen"
+        },
+        {
+         "label": "Zwei Schwüre",
+         "ref": "JOB.31.5-JOB.31.12",
+         "role": "Schwüre mit «wenn … dann»",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-HIOB",
+          "note": "Die Rede reicht von [[JOB.29.2]] bis [[JOB.31.40]].",
+          "refs": [
+           "JOB.31.1-JOB.31.12"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "ref": "JOB.31.5-JOB.31.10",
+          "kind": "Schwur mit Verwünschung",
+          "note": "Hiob nennt die Fälle, um zu schwören, dass er es nicht getan hat; er gibt nichts davon zu."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "JOB.27.13"
+          ],
+          "kind": "gleiche Worte",
+          "note": "«Anteil» von Gott und «Erbteil» vom Allmächtigen nennt Hiob dort beim Frevler."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Lauterkeit (תֻּמָּה)",
+          "refs": [
+           "JOB.2.3",
+           "JOB.2.9",
+           "JOB.27.5",
+           "JOB.31.6"
+          ],
+          "role": "im Rahmen in den Worten JHWHs und in denen von Hiobs Frau, danach in Hiobs Schwüren"
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "condition",
+       "subtype": "Wenn … dann",
+       "range": "JOB.31.5-JOB.31.12",
+       "elements": [
+        {
+         "label": "Wenn ich mit Falschheit umgegangen und vom Weg abgewichen bin → dann soll ein anderer essen, was ich säe, und meine Sprösslinge sollen entwurzelt werden",
+         "ref": "JOB.31.5-JOB.31.8",
+         "role": "Betrug"
+        },
+        {
+         "label": "Wenn mein Herz sich betören liess wegen einer Frau → dann soll meine Frau für einen anderen mahlen; denn das ist eine Schuld, die vor die Richter gehört",
+         "ref": "JOB.31.9-JOB.31.12",
+         "role": "Ehebruch"
+        }
+       ],
+       "visual": "switch",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
