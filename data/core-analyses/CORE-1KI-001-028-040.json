@@ -1,0 +1,271 @@
+{
+ "id": "CORE-1KI-001-028-040",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1KI.1.28-1KI.1.40",
+ "target": "TU-1KI-001-028-040",
+ "core_de": "David schwört Batseba bei JHWH, seinen Schwur am heutigen Tag zu erfüllen, und befiehlt, Salomo am Gihon zum König zu salben; der Priester Zadok salbt ihn, und das ganze Volk sagt: «Es lebe König Salomo!»",
+ "gist_de": "David schwört, dass Salomo noch am selben Tag König wird; der Priester Zadok salbt Salomo am Gihon, und das ganze Volk sagt: «Es lebe König Salomo!»",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Schwur – Auftrag – Amen – Salbung – Jubel",
+    "range": "1KI.1.28-1KI.1.40",
+    "elements": [
+     {
+      "label": "David lässt Batseba rufen und schwört",
+      "ref": "1KI.1.28-1KI.1.30",
+      "role": "Schwur",
+      "child": "s2"
+     },
+     {
+      "label": "Batseba verneigt sich: «Es lebe mein Herr, der König David, für immer!»",
+      "ref": "1KI.1.31",
+      "role": "Antwort"
+     },
+     {
+      "label": "Auftrag an Zadok, Natan und Benaja und seine Ausführung am Gihon",
+      "ref": "1KI.1.32-1KI.1.40",
+      "role": "Auftrag",
+      "child": "s3"
+     },
+     {
+      "label": "Benaja: «Amen!» JHWH wird mit Salomo sein und dessen Thron grösser machen als den Thron Davids",
+      "ref": "1KI.1.36-1KI.1.37",
+      "role": "Zustimmung"
+     },
+     {
+      "label": "Das ganze Volk zieht hinter Salomo her hinauf, spielt auf Flöten und freut sich; die Erde spaltet sich von ihrem Lärm",
+      "ref": "1KI.1.40",
+      "role": "Jubel"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-DAVID",
+       "to": "Batseba",
+       "refs": [
+        "1KI.1.29-1KI.1.30"
+       ]
+      },
+      {
+       "who": "Batseba",
+       "to": "FIG-DAVID",
+       "refs": [
+        "1KI.1.31"
+       ]
+      },
+      {
+       "who": "FIG-DAVID",
+       "to": "Zadok, Natan und Benaja",
+       "refs": [
+        "1KI.1.33-1KI.1.35"
+       ]
+      },
+      {
+       "who": "Benaja",
+       "to": "FIG-DAVID",
+       "refs": [
+        "1KI.1.36-1KI.1.37"
+       ]
+      },
+      {
+       "who": "das ganze Volk",
+       "to": "FIG-SALOMO",
+       "refs": [
+        "1KI.1.39"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "ref": "1KI.1.37",
+       "kind": "Zuversicht",
+       "note": "Benaja sagt voraus, dass JHWH mit Salomo sein und seinen Thron grösser machen wird; es ist kein Bericht."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "1KI.1.28",
+       "note": "Der Abschnitt nennt Jerusalem nicht; der Ort ist aus [[1KI.2.11]] und [[1KI.3.1]] erschlossen."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "früherer Schwur → heutige Tat",
+    "range": "1KI.1.29-1KI.1.30",
+    "elements": [
+     {
+      "label": "«So wahr JHWH lebt, der mein Leben aus aller Not losgekauft hat»",
+      "ref": "1KI.1.29",
+      "role": "Schwurformel"
+     },
+     {
+      "label": "David hat Batseba bei JHWH geschworen: Salomo wird nach ihm König und sitzt an seiner Stelle auf seinem Thron",
+      "ref": "1KI.1.30",
+      "role": "früherer Schwur"
+     },
+     {
+      "label": "→ «so werde ich es am heutigen Tag tun»",
+      "ref": "1KI.1.30",
+      "role": "Zusage"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "parallel",
+    "subtype": "Auftrag ↔ Ausführung",
+    "range": "1KI.1.33-1KI.1.40",
+    "elements": [
+     {
+      "label": "Salomo auf Davids eigenem Maultier reiten lassen ↔ sie lassen ihn auf dem Maultier reiten",
+      "ref": "1KI.1.33",
+      "role": "Ritt",
+      "links": [
+       "1KI.1.38"
+      ]
+     },
+     {
+      "label": "ihn zum Gihon hinunterführen ↔ sie führen ihn zum Gihon, dabei die Keretiter und Peletiter",
+      "ref": "1KI.1.33",
+      "role": "Weg",
+      "links": [
+       "1KI.1.38"
+      ]
+     },
+     {
+      "label": "Zadok und Natan sollen ihn zum König salben ↔ Zadok nimmt das Ölhorn aus dem Zelt und salbt ihn",
+      "ref": "1KI.1.34",
+      "role": "Salbung",
+      "links": [
+       "1KI.1.39"
+      ]
+     },
+     {
+      "label": "ins Horn blasen und sagen: «Es lebe König Salomo!» ↔ man bläst ins Horn, und das ganze Volk sagt es",
+      "ref": "1KI.1.34",
+      "role": "Ruf",
+      "links": [
+       "1KI.1.39"
+      ]
+     },
+     {
+      "label": "hinter ihm her heraufkommen ↔ das ganze Volk zieht hinter ihm her hinauf",
+      "ref": "1KI.1.35",
+      "role": "Rückweg",
+      "links": [
+       "1KI.1.40"
+      ]
+     },
+     {
+      "label": "sich auf Davids Thron setzen, an seiner Stelle König werden, Fürst über Israel und Juda ↔ erst Jonatan berichtet vom Thron",
+      "ref": "1KI.1.35",
+      "role": "Thron",
+      "links": [
+       "1KI.1.46"
+      ]
+     }
+    ],
+    "features": {
+     "pattern_break": [
+      {
+       "ref": "1KI.1.35",
+       "note": "Dass Salomo sich auf den Thron setzt, erzählt erst Jonatan in [[1KI.1.46]]."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1KI.1.28-1KI.1.31",
+   "text_de": "David schwört Batseba bei JHWH, am heutigen Tag zu tun, was er ihr geschworen hat: Salomo wird nach ihm König und sitzt an seiner Stelle auf seinem Thron.",
+   "reason_de": "Wendepunkt des Kapitels (Kriterien 1 und 2): Der König entscheidet, mit einem Schwur.",
+   "keywords": [
+    "So wahr JHWH lebt",
+    "so werde ich es am heutigen Tag tun"
+   ]
+  },
+  {
+   "reference": "1KI.1.32-1KI.1.37",
+   "text_de": "Zadok, Natan und Benaja sollen Salomo auf Davids Maultier zum Gihon führen; dort sollen ihn Zadok und Natan zum König über Israel salben, und danach soll er sich auf Davids Thron setzen. Benaja sagt: «Amen!»",
+   "reason_de": "Der Auftrag mit allen Schritten (Kriterium 1); er wird in 1,38–40 ausgeführt.",
+   "keywords": [
+    "auf meinem eigenen Maultier",
+    "zum König über Israel salben",
+    "an meiner Stelle König werden"
+   ]
+  },
+  {
+   "reference": "1KI.1.38-1KI.1.40",
+   "text_de": "Zadok salbt Salomo mit dem Öl aus dem Zelt, man bläst ins Horn, und das ganze Volk sagt: «Es lebe König Salomo!»",
+   "reason_de": "Höhepunkt und Erkennungsmoment (Kriterien 3 und 4).",
+   "keywords": [
+    "nahm das Ölhorn aus dem Zelt und salbte Salomo",
+    "Es lebe König Salomo"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Keretiter und Peletiter (1,38) – Begleitung; in structure",
+  "Flötenspiel und Lärm (1,40) stehen im Moment nicht, aber in structure und Zusammenfassung"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-NATAN",
+  "FIG-SALOMO",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-BATSEBA",
+  "FIG-ZADOK",
+  "FIG-BENAJA",
+  "FIG-KERETITER-PELETITER"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM",
+  "FIG-ORT-GIHON"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1KI.1.28-1KI.1.40",
+   "fingerprint": "bcd2cc980b8e4bb5"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Schwur, Auftrag und Ausführung sind getrennt; wer salben soll (Zadok und Natan) und wer nach 1,39 salbt (Zadok), stimmt. Ohne Befund. Hochdeutsch und Züritüütsch sprachlich gelesen. Am 29.12.2026 erneut geprüft, nach den Regeln 21 bis 27 zur Verdichtung und den neuen Mundartformen, wie sie in den Arbeitsregeln zu 1. Könige stehen.",
+  "changes_de": [
+   "Regel 25: Ort Jerusalem ergänzt, weil David und Salomo dort regieren (2,11; 3,1)",
+   "Leitende Sitzung, 2026-12-29: Vermerk ergänzt, woraus Jerusalem als Ort erschlossen ist",
+   "Menschen und Orte: nach der Prüfung mit den neuen Einträgen verknüpft; eine weitere Instanz hat die Zuordnung am 2026-12-29 gegen den Text geprüft"
+  ]
+ }
+}

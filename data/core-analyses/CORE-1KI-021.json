@@ -1,0 +1,244 @@
+{
+ "id": "CORE-1KI-021",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "1KI.21.1-1KI.21.29",
+ "target": "SUM-CH-1KI-021",
+ "children": [
+  "CORE-1KI-021-001-007",
+  "CORE-1KI-021-008-016",
+  "CORE-1KI-021-017-029"
+ ],
+ "core_de": "Nabot gibt Ahab seinen Weinberg, das Erbteil seiner Vorfahren, nicht; Isebel lässt Nabot steinigen, und Ahab will den Weinberg in Besitz nehmen. JHWH kündigt Ahab durch Elija Unheil für ihn und sein Haus an; Ahab demütigt sich, und JHWH sagt, er bringe das Unheil nicht in Ahabs Tagen; in den Tagen von Ahabs Sohn bringe er es über Ahabs Haus.",
+ "gist_de": "Nabot gibt Ahab seinen Weinberg nicht, und Isebel lässt Nabot steinigen. JHWH kündigt Ahab durch Elija Unheil an; Ahab demütigt sich, und JHWH sagt, er bringe es erst in den Tagen von Ahabs Sohn.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Weinberg – Tod Nabots – Gerichtswort",
+    "range": "1KI.21.1-1KI.21.29",
+    "elements": [
+     {
+      "label": "Ahab will Nabots Weinberg, und Nabot gibt ihm das Erbteil seiner Vorfahren nicht",
+      "ref": "1KI.21.1-1KI.21.7",
+      "role": "Abschnitt: die Absage"
+     },
+     {
+      "label": "Isebel lässt Nabot steinigen, und Ahab geht hinab, um den Weinberg in Besitz zu nehmen",
+      "ref": "1KI.21.8-1KI.21.16",
+      "role": "Abschnitt: der Tod Nabots"
+     },
+     {
+      "label": "JHWH kündigt Ahab durch Elija Unheil an; Ahab demütigt sich, und JHWH sagt, er bringe das Unheil nicht in Ahabs Tagen, sondern in den Tagen von Ahabs Sohn",
+      "ref": "1KI.21.17-1KI.21.29",
+      "role": "Abschnitt: Elija und Ahab"
+     },
+     {
+      "label": "Querstruktur: zweimal isst Ahab nicht",
+      "ref": "1KI.21.3-1KI.21.29",
+      "role": "Zusammenhang",
+      "child": "s2"
+     },
+     {
+      "label": "Querstruktur: vom Nein Nabots zur Frage JHWHs",
+      "ref": "1KI.21.3-1KI.21.19",
+      "role": "Zusammenhang",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Fasten, fasten",
+       "refs": [
+        "1KI.21.9",
+        "1KI.21.12",
+        "1KI.21.27"
+       ],
+       "role": "zuerst rufen die Männer der Stadt vor dem Tod Nabots ein Fasten aus, am Schluss fastet Ahab"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "1KI.16.3",
+       "kind": "Rückbezug",
+       "note": "Auch dem Haus Baschas hat JHWH gesagt, er mache es wie das Haus Jerobeams."
+      },
+      {
+       "ref": "2KI.9.26",
+       "kind": "Fortsetzung",
+       "note": "Dort wird an das Blut Nabots erinnert."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "parallel",
+    "subtype": "nach Nabots Absage ↔ nach Elijas Worten",
+    "range": "1KI.21.3-1KI.21.29",
+    "elements": [
+     {
+      "label": "Nabot gibt den Weinberg nicht ↔ JHWH kündigt durch Elija Unheil an",
+      "ref": "1KI.21.3",
+      "role": "was Ahab hört",
+      "links": [
+       "1KI.21.19",
+       "1KI.21.27"
+      ]
+     },
+     {
+      "label": "Ahab legt sich auf sein Bett, wendet sein Gesicht ab und isst kein Brot ↔ Ahab zerreisst seine Kleider, trägt Sacktuch und fastet",
+      "ref": "1KI.21.4",
+      "role": "was Ahab tut",
+      "links": [
+       "1KI.21.27"
+      ]
+     },
+     {
+      "label": "Isebel sagt, sie selbst gebe ihm den Weinberg ↔ JHWH sagt, er bringe das Unheil nicht in Ahabs Tagen",
+      "ref": "1KI.21.7",
+      "role": "was darauf gesagt wird",
+      "links": [
+       "1KI.21.29"
+      ]
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "1KI.21.27",
+       "note": "Der Text stellt die beiden Szenen nicht ausdrücklich nebeneinander."
+      }
+     ]
+    },
+    "visual": "columns",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "cause",
+    "subtype": "Vom Nein zur Frage JHWHs",
+    "range": "1KI.21.3-1KI.21.19",
+    "elements": [
+     {
+      "label": "Nabot sagt Nein",
+      "ref": "1KI.21.3",
+      "role": "Absage"
+     },
+     {
+      "label": "→ Isebel sagt Ahab den Weinberg zu und lässt Nabot steinigen",
+      "ref": "1KI.21.7-1KI.21.13",
+      "role": "Tat"
+     },
+     {
+      "label": "→ Ahab geht hinab, um den Weinberg in Besitz zu nehmen",
+      "ref": "1KI.21.16",
+      "role": "Gang zum Weinberg"
+     },
+     {
+      "label": "→ JHWH fragt: «Hast du gemordet und auch in Besitz genommen?»",
+      "ref": "1KI.21.19",
+      "role": "Anklage"
+     }
+    ],
+    "features": {},
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1KI.21.2-1KI.21.3",
+   "text_de": "Ahab will Nabots Weinberg gegen einen besseren oder gegen Geld; Nabot gibt ihm das Erbteil seiner Vorfahren nicht.",
+   "reason_de": "Auslöser (Kriterien 1 und 3).",
+   "keywords": [
+    "das Erbteil meiner Vorfahren"
+   ]
+  },
+  {
+   "reference": "1KI.21.8-1KI.21.13",
+   "text_de": "Isebel schreibt im Namen Ahabs Briefe; zwei niederträchtige Männer sagen gegen Nabot aus, und er wird gesteinigt.",
+   "reason_de": "Tat, auf die das Kapitel zuläuft (Kriterien 1 und 2).",
+   "keywords": [
+    "schrieb Briefe im Namen Ahabs",
+    "steinigten ihn mit Steinen"
+   ]
+  },
+  {
+   "reference": "1KI.21.19-1KI.21.24",
+   "text_de": "JHWH fragt Ahab durch Elija: «Hast du gemordet und auch in Besitz genommen?», und kündigt Unheil über ihn, sein Haus und Isebel an.",
+   "reason_de": "Höhepunkt mit wörtlicher Rede (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "Hast du gemordet und auch in Besitz genommen",
+    "wie das Haus Jerobeams"
+   ]
+  },
+  {
+   "reference": "1KI.21.27-1KI.21.29",
+   "text_de": "Ahab demütigt sich, und JHWH sagt, er bringe das Unheil nicht in Ahabs Tagen; in den Tagen von Ahabs Sohn bringe er es über Ahabs Haus.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "Weil er sich vor mir gedemütigt hat",
+    "In den Tagen seines Sohnes"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wie Ahab Isebel von Nabots Antwort erzählt (21,5–6) – im Abschnitt",
+  "Das Urteil des Erzählers über Ahab (21,25–26) – im Abschnitt"
+ ],
+ "persons": [
+  "FIG-ELIJA",
+  "FIG-GOTT",
+  "FIG-AHAB",
+  "FIG-ISEBEL",
+  "FIG-NABOT"
+ ],
+ "places": [
+  "FIG-ORT-JESREEL-EBENE"
+ ],
+ "basis": [
+  {
+   "record": "CORE-1KI-021-001-007",
+   "fingerprint": "fd1bcf463919f1a6"
+  },
+  {
+   "record": "CORE-1KI-021-008-016",
+   "fingerprint": "114c64d816110a5e"
+  },
+  {
+   "record": "CORE-1KI-021-017-029",
+   "fingerprint": "f5834bf4ace1d035"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle drei Abschnitte und die Hauptaussage sind in der Zusammenfassung enthalten; die Gegenüberstellung der beiden Szenen, in denen Ahab nicht isst, ist als Beobachtung gekennzeichnet. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage: beide Seiten des Aufschubs genannt; Kurzsatz: «erst in den Tagen von Ahabs Sohn»; in beiden Sprachen",
+   "Zusammenfassung: gesagt, wen JHWH fragen lässt, und der Grund steht beim Aufschub statt bei «sagt»; in beiden Sprachen",
+   "Struktur: «Gang zum Weinberg» statt «Gewinn», und die Querstruktur ohne «wechselt die Hand», weil Vers 16 nur erzählt, dass Ahab hinabgeht",
+   "Menschen und Orte: nach der Prüfung mit den neuen Einträgen verknüpft; eine weitere Instanz hat die Zuordnung am 2026-12-29 gegen den Text geprüft",
+   "Leitende Sitzung, 2026-12-29: In den Abschnitten kamen seit der Prüfung nur Vermerke zu erschlossenen Orten dazu; Kernaussagen, Momente und Aufbau sind maschinell verglichen und unverändert"
+  ]
+ }
+}

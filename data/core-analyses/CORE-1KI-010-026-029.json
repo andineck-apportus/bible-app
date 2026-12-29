@@ -1,0 +1,157 @@
+{
+ "id": "CORE-1KI-010-026-029",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1KI.10.26-1KI.10.29",
+ "target": "TU-1KI-010-026-029",
+ "core_de": "Salomo sammelt Streitwagen und Reiter; seine Pferde kommen aus Ägypten und aus Kuë, und durch seine Händler werden Streitwagen und Pferde auch an die Könige der Hetiter und von Aram ausgeführt.",
+ "gist_de": "Salomo hat 1400 Streitwagen und 12 000 Reiter. Seine Pferde kommen aus Ägypten und aus Kuë, und durch seine Händler werden Streitwagen und Pferde auch an die Könige der Hetiter und von Aram ausgeführt.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "collection",
+    "subtype": "Streitwagen – Silber und Zedern – Pferde",
+    "range": "1KI.10.26-1KI.10.29",
+    "elements": [
+     {
+      "label": "1400 Streitwagen und 12 000 Reiter, in den Städten für die Streitwagen und beim König in Jerusalem",
+      "ref": "1KI.10.26",
+      "role": "Streitwagen"
+     },
+     {
+      "label": "In Jerusalem macht der König das Silber so häufig wie Steine und die Zedern so zahlreich wie die Maulbeerfeigenbäume in der Schefela",
+      "ref": "1KI.10.27",
+      "role": "Silber und Zedern"
+     },
+     {
+      "label": "Woher die Pferde kommen und wohin man sie ausführt",
+      "ref": "1KI.10.28-1KI.10.29",
+      "role": "Handel",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "text_forms": [
+      {
+       "ref": "1KI.10.26",
+       "note": "Die Septuaginta nennt statt der 1400 Streitwagen 4000 Stuten für die Wagen."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "DEU.17.16-DEU.17.17",
+       "kind": "Königsgesetz",
+       "note": "Dort soll der König nicht viele Pferde anschaffen, nicht viele Frauen nehmen und nicht Silber und Gold in übergrosser Menge anhäufen. Der Erzähler stellt diesen Bezug nicht selbst her."
+      },
+      {
+       "ref": "1KI.4.26",
+       "kind": "andere Zahl",
+       "note": "Dort hat Salomo 40 000 Stallplätze für die Pferde seiner Streitwagen und 12 000 Reiter."
+      },
+      {
+       "ref": "2CH.1.14-2CH.1.17",
+       "kind": "Parallelfassung",
+       "note": "Dort steht dasselbe schon am Anfang der Erzählung von Salomo; ähnlich noch einmal [[2CH.9.25-2CH.9.28]]."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "route",
+    "subtype": "Weg der Pferde und Streitwagen",
+    "range": "1KI.10.28-1KI.10.29",
+    "elements": [
+     {
+      "label": "Aus Ägypten und aus Kuë kommen Salomos Pferde; die Händler des Königs holen sie aus Kuë gegen Bezahlung",
+      "ref": "1KI.10.28",
+      "role": "Herkunft"
+     },
+     {
+      "label": "Ein Streitwagen aus Ägypten kostet 600 Schekel Silber, ein Pferd 150",
+      "ref": "1KI.10.29",
+      "role": "Preis"
+     },
+     {
+      "label": "Durch diese Händler führt man sie an alle Könige der Hetiter und an die Könige von Aram aus",
+      "ref": "1KI.10.29",
+      "role": "Ziel"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "1KI.10.28",
+       "note": "Kuë ist wohl ein Gebiet in Kilikien. Der UBS-Bericht erwägt auch, dass mit «Ägypten» hier ein Gebiet im Norden Mesopotamiens gemeint ist."
+      }
+     ]
+    },
+    "visual": "map",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1KI.10.26-1KI.10.27",
+   "text_de": "Salomo sammelt 1400 Streitwagen und 12 000 Reiter; in Jerusalem macht er das Silber so häufig wie Steine.",
+   "reason_de": "Umfang und Vergleich (Kriterien 1 und 2).",
+   "keywords": [
+    "tausendvierhundert Streitwagen und zwölftausend Reiter",
+    "so häufig wie Steine"
+   ]
+  },
+  {
+   "reference": "1KI.10.28-1KI.10.29",
+   "text_de": "Die Pferde kommen aus Ägypten und aus Kuë; durch die Händler des Königs führt man Streitwagen und Pferde auch an die Könige der Hetiter und von Aram aus.",
+   "reason_de": "Herkunft und Handel, Schluss des Kapitels (Kriterien 1 und 3).",
+   "keywords": [
+    "aus Ägypten und aus Kuë",
+    "die Händler des Königs",
+    "an alle Könige der Hetiter"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Kein Glied weggelassen"
+ ],
+ "persons": [
+  "FIG-SALOMO"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM",
+  "FIG-ORT-AEGYPTEN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1KI.10.26-1KI.10.29",
+   "fingerprint": "5afa1670ea405579"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Streitwagen, Silber, Herkunft und Ausfuhr der Pferde stimmen mit 10,26–29 überein; der Bezug zum Königsgesetz ist als nicht vom Erzähler hergestellt gekennzeichnet. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Titel des Abschnitts: «Streitwagen und Reiter» statt «Streitwagen und Pferde», wie in Vers 26; in beiden Sprachen",
+   "Zahlen ab dreizehn in Bezeichnungen und Anmerkungen der Struktur als Ziffer"
+  ]
+ }
+}

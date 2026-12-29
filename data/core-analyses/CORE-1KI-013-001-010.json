@@ -1,0 +1,258 @@
+{
+ "id": "CORE-1KI-013-001-010",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1KI.13.1-1KI.13.10",
+ "target": "TU-1KI-013-001-010",
+ "core_de": "Ein Mann Gottes aus Juda ruft auf das Wort JHWHs hin gegen den Altar in Beth-El, dass ein Sohn aus dem Haus Davids, Joschija, dort die Priester der Kulthöhen schlachten wird; das Zeichen dafür trifft ein, und der Mann Gottes isst und trinkt dort nichts, weil JHWH es verboten hat.",
+ "gist_de": "Ein Mann Gottes aus Juda ruft in Beth-El gegen den Altar, an dem Jerobeam steht, und das Zeichen trifft ein: Der Altar wird auseinandergerissen; der Mann Gottes isst und trinkt dort nichts, denn so hat JHWH es befohlen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Wort – Zeichen – Hand – Verbot",
+    "range": "1KI.13.1-1KI.13.10",
+    "elements": [
+     {
+      "label": "Auf das Wort JHWHs hin kommt ein Mann Gottes aus Juda nach Beth-El, als Jerobeam am Altar steht, um zu räuchern",
+      "ref": "1KI.13.1",
+      "role": "Auftritt"
+     },
+     {
+      "label": "Was der Mann Gottes gegen den Altar ruft",
+      "ref": "1KI.13.2-1KI.13.3",
+      "role": "Gotteswort",
+      "child": "s2"
+     },
+     {
+      "label": "Jerobeam streckt die Hand aus und sagt: «Packt ihn!»; seine Hand verdorrt",
+      "ref": "1KI.13.4",
+      "role": "Hand"
+     },
+     {
+      "label": "Der Altar wird auseinandergerissen und die Fettasche ausgeschüttet",
+      "ref": "1KI.13.5",
+      "role": "Zeichen trifft ein"
+     },
+     {
+      "label": "Der König bittet um Gebet; der Mann Gottes fleht JHWH an, und die Hand wird wie zuvor",
+      "ref": "1KI.13.6",
+      "role": "Bitte und Heilung"
+     },
+     {
+      "label": "Der König lädt den Mann Gottes ins Haus ein und will ihm ein Geschenk geben; der Mann Gottes geht nicht mit",
+      "ref": "1KI.13.7-1KI.13.9",
+      "role": "Einladung",
+      "child": "s3"
+     },
+     {
+      "label": "Der Mann Gottes geht auf einem anderen Weg fort",
+      "ref": "1KI.13.10",
+      "role": "Weg"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "der Mann Gottes",
+       "to": "der Altar",
+       "refs": [
+        "1KI.13.2"
+       ]
+      },
+      {
+       "who": "der Mann Gottes",
+       "refs": [
+        "1KI.13.3"
+       ]
+      },
+      {
+       "who": "FIG-JEROBEAM",
+       "refs": [
+        "1KI.13.4"
+       ]
+      },
+      {
+       "who": "FIG-JEROBEAM",
+       "to": "der Mann Gottes",
+       "refs": [
+        "1KI.13.6",
+        "1KI.13.7"
+       ]
+      },
+      {
+       "who": "der Mann Gottes",
+       "to": "FIG-JEROBEAM",
+       "refs": [
+        "1KI.13.8-1KI.13.9"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Wort JHWHs",
+       "refs": [
+        "1KI.13.1",
+        "1KI.13.2",
+        "1KI.13.5",
+        "1KI.13.9"
+       ],
+       "role": "auf dieses Wort hin kommt der Mann Gottes, ruft er und gibt er das Zeichen; durch dieses Wort ist ihm das Verbot gegeben"
+      },
+      {
+       "word": "zurück",
+       "refs": [
+        "1KI.13.4",
+        "1KI.13.6",
+        "1KI.13.9",
+        "1KI.13.10"
+       ],
+       "role": "die Hand kann nicht zurück und kommt zurück; der Mann Gottes soll nicht auf demselben Weg zurückkehren"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "fulfilment",
+    "subtype": "Ankündigung und Zeichen",
+    "range": "1KI.13.2-1KI.13.3",
+    "elements": [
+     {
+      "label": "Ein Sohn wird dem Haus Davids geboren werden, Joschija mit Namen; er wird auf diesem Altar die Priester der Kulthöhen schlachten, und Menschenknochen wird man darauf verbrennen → in diesem Kapitel nicht erzählt",
+      "ref": "1KI.13.2",
+      "role": "Ankündigung"
+     },
+     {
+      "label": "Das Zeichen: Der Altar wird auseinandergerissen und die Fettasche ausgeschüttet werden → es trifft in Vers 5 ein",
+      "ref": "1KI.13.3",
+      "role": "Zeichen"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "kind": "Ankündigung",
+       "ref": "1KI.13.2",
+       "note": "Das Wort über Joschija bleibt in diesem Kapitel offen."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "2KI.23.16",
+       "kind": "Eintreffen",
+       "note": "Dort verbrennt König Joschija Knochen auf dem Altar in Beth-El, nach dem Wort des Mannes Gottes."
+      }
+     ]
+    },
+    "visual": "timeline",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "cause",
+    "subtype": "Ablehnung mit Grund",
+    "range": "1KI.13.7-1KI.13.9",
+    "elements": [
+     {
+      "label": "Auch für die Hälfte des Hauses geht der Mann Gottes nicht mit; er isst kein Brot und trinkt kein Wasser an diesem Ort",
+      "ref": "1KI.13.8",
+      "role": "Ablehnung"
+     },
+     {
+      "label": "Denn JHWH hat ihm befohlen: kein Brot essen, kein Wasser trinken und nicht auf dem Weg zurückkehren, den er gegangen ist",
+      "ref": "1KI.13.9",
+      "role": "Grund"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "1KI.13.9",
+       "note": "Warum JHWH das befiehlt, sagt der Text nicht."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1KI.13.1-1KI.13.3",
+   "text_de": "Ein Mann Gottes aus Juda ruft gegen den Altar in Beth-El: Joschija, ein Sohn aus dem Haus Davids, wird auf ihm die Priester der Kulthöhen schlachten; als Zeichen wird der Altar auseinandergerissen.",
+   "reason_de": "Gotteswort, das über das Kapitel hinausreicht (Kriterien 1 und 3).",
+   "keywords": [
+    "ein Mann Gottes aus Juda",
+    "Joschija ist sein Name",
+    "Das ist das Zeichen, das JHWH angekündigt hat"
+   ]
+  },
+  {
+   "reference": "1KI.13.4-1KI.13.6",
+   "text_de": "Jerobeams Hand verdorrt, als er sie gegen den Mann Gottes ausstreckt, und der Altar wird auseinandergerissen; der Mann Gottes fleht JHWH an, und die Hand wird wie zuvor.",
+   "reason_de": "Das Zeichen trifft ein (Kriterien 3 und 4).",
+   "keywords": [
+    "Packt ihn",
+    "der Altar wurde auseinandergerissen",
+    "flehte JHWH an"
+   ]
+  },
+  {
+   "reference": "1KI.13.7-1KI.13.10",
+   "text_de": "Der Mann Gottes geht nicht mit dem König ins Haus, denn JHWH hat ihm befohlen, dort nicht zu essen und nicht zu trinken und nicht auf demselben Weg zurückzukehren.",
+   "reason_de": "Das Verbot, an dem sich das Weitere entscheidet (Kriterien 1 und 3).",
+   "keywords": [
+    "kein Brot essen und kein Wasser trinken",
+    "nicht auf dem Weg zurückkehren",
+    "auf einem anderen Weg"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass der König ihm ein Geschenk geben will (13,7) – Einzelheit der Einladung; in der Zusammenfassung"
+ ],
+ "persons": [
+  "FIG-JEROBEAM",
+  "FIG-GOTT",
+  "FIG-MANN-GOTTES-JUDA"
+ ],
+ "places": [
+  "FIG-ORT-BETH-EL"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1KI.13.1-1KI.13.10",
+   "fingerprint": "bf1185ba21d465f8"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-28",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Wort, Zeichen, Hand und Verbot stimmen mit 13,1–10 überein; das Wort über Joschija bleibt Ankündigung. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Sprecher in Vers 3 ergänzt",
+   "Zusammenfassung: «Der Mann Gottes ruft» statt «Er ruft», weil Jerobeam zuletzt genannt war; in beiden Sprachen",
+   "Personen: nur wer im Abschnitt handelt oder spricht (Joschija gestrichen, er ist nur angekündigt)",
+   "Menschen und Orte: nach der Prüfung mit den neuen Einträgen verknüpft; eine weitere Instanz hat die Zuordnung am 2026-12-29 gegen den Text geprüft"
+  ]
+ }
+}

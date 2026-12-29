@@ -1,0 +1,332 @@
+{
+ "id": "CORE-1KI-002-013-025",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1KI.2.13-1KI.2.25",
+ "target": "TU-1KI-002-013-025",
+ "core_de": "Adonija lässt Batseba bei Salomo darum bitten, dass er ihm Abischag zur Frau gibt; Salomo antwortet, sie solle doch für ihn um das Königtum bitten, und schwört, dass Adonija noch am selben Tag getötet werden muss. Er schickt Benaja; der stösst Adonija nieder, und Adonija stirbt.",
+ "gist_de": "Adonija lässt Batseba bei Salomo um Abischag für ihn bitten; Salomo sagt: «Bitte doch für ihn um das Königtum!», und schickt Benaja; der stösst Adonija nieder, und Adonija stirbt.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Bitte an Batseba – Bitte an den König – Schwur – Tod",
+    "range": "1KI.2.13-1KI.2.25",
+    "elements": [
+     {
+      "label": "Adonija kommt zu Batseba, der Mutter Salomos",
+      "ref": "1KI.2.13-1KI.2.18",
+      "role": "erstes Gespräch",
+      "child": "s2"
+     },
+     {
+      "label": "Batseba geht zu Salomo hinein; er verneigt sich vor ihr, lässt ihr einen Thron hinstellen, und sie setzt sich zu seiner Rechten",
+      "ref": "1KI.2.19",
+      "role": "Empfang"
+     },
+     {
+      "label": "Batseba bittet Salomo, und er antwortet",
+      "ref": "1KI.2.20-1KI.2.22",
+      "role": "zweites Gespräch",
+      "child": "s3"
+     },
+     {
+      "label": "Salomo schwört bei JHWH",
+      "ref": "1KI.2.23-1KI.2.24",
+      "role": "Schwur",
+      "child": "s4"
+     },
+     {
+      "label": "Salomo schickt Benaja; der stösst Adonija nieder, und er stirbt",
+      "ref": "1KI.2.25",
+      "role": "Ausgang"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "bitten, Bitte",
+       "refs": [
+        "1KI.2.16",
+        "1KI.2.20",
+        "1KI.2.22"
+       ],
+       "role": "Adonija bittet Batseba, und Batseba bittet Salomo; Salomo nimmt das Wort in seiner Antwort auf"
+      },
+      {
+       "word": "abweisen",
+       "refs": [
+        "1KI.2.16",
+        "1KI.2.17",
+        "1KI.2.20"
+       ],
+       "role": "Adonija und Batseba bitten, nicht abgewiesen zu werden; Salomo sagt, er werde seine Mutter nicht abweisen"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "1KI.1.52",
+       "kind": "Bedingung",
+       "note": "Dort hat Salomo gesagt, Adonija müsse sterben, wenn Böses an ihm gefunden wird."
+      },
+      {
+       "ref": "2SA.12.10",
+       "kind": "mögliche Verbindung",
+       "note": "Natan sagt dort zu David, das Schwert werde nie von seinem Haus weichen; dass Adonijas Tod dazugehört, sagt der Text hier nicht."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "1KI.2.13",
+       "note": "Der Abschnitt nennt Jerusalem nicht; der Ort ist aus [[1KI.2.11]] und [[1KI.3.1]] erschlossen."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Adonija und Batseba",
+    "range": "1KI.2.13-1KI.2.18",
+    "elements": [
+     {
+      "label": "Batseba: «Kommst du in Frieden?» – Adonija: «In Frieden.»",
+      "ref": "1KI.2.13",
+      "role": "Frage und Antwort"
+     },
+     {
+      "label": "Adonija hat ein Wort an sie; Batseba: «Rede!»",
+      "ref": "1KI.2.14",
+      "role": "Einleitung"
+     },
+     {
+      "label": "Adonija: Das Königtum gehörte ihm, und ganz Israel hatte sein Gesicht auf ihn gerichtet; aber es ist seinem Bruder zugefallen, von JHWH her",
+      "ref": "1KI.2.15",
+      "role": "Darstellung"
+     },
+     {
+      "label": "Adonija: Eine einzige Bitte – Salomo soll ihm Abischag, die Schunemiterin, zur Frau geben",
+      "ref": "1KI.2.16-1KI.2.17",
+      "role": "Bitte"
+     },
+     {
+      "label": "Batseba: Sie wird für ihn mit dem König reden",
+      "ref": "1KI.2.18",
+      "role": "Zusage"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Adonija",
+       "to": "Batseba",
+       "refs": [
+        "1KI.2.13-1KI.2.17"
+       ]
+      },
+      {
+       "who": "Batseba",
+       "to": "Adonija",
+       "refs": [
+        "1KI.2.13-1KI.2.18"
+       ]
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "1KI.2.15",
+       "note": "Dass ganz Israel Adonija als König erwartete, sagt er selbst; der Erzähler nennt in [[1KI.1.7]] und [[1KI.1.8]] Helfer und solche, die nicht auf seiner Seite waren."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "dialogue",
+    "subtype": "Batseba und Salomo",
+    "range": "1KI.2.20-1KI.2.22",
+    "elements": [
+     {
+      "label": "Batseba: Eine einzige kleine Bitte; er soll sie nicht abweisen",
+      "ref": "1KI.2.20",
+      "role": "Bitte"
+     },
+     {
+      "label": "Salomo: «Bitte darum, meine Mutter!» Er wird sie nicht abweisen",
+      "ref": "1KI.2.20",
+      "role": "Zusage"
+     },
+     {
+      "label": "Batseba: Man gebe Abischag Adonija zur Frau",
+      "ref": "1KI.2.21",
+      "role": "Inhalt der Bitte"
+     },
+     {
+      "label": "Salomo: «Bitte doch für ihn um das Königtum!» Adonija ist sein älterer Bruder; auch für ihn, für Abjatar und für Joab soll sie bitten",
+      "ref": "1KI.2.22",
+      "role": "Gegenrede"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Batseba",
+       "to": "FIG-SALOMO",
+       "refs": [
+        "1KI.2.20-1KI.2.21"
+       ]
+      },
+      {
+       "who": "FIG-SALOMO",
+       "to": "Batseba",
+       "refs": [
+        "1KI.2.20",
+        "1KI.2.22"
+       ]
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "1KI.2.22",
+       "note": "Salomo hat gesagt, er werde seine Mutter nicht abweisen, und erfüllt ihre Bitte nicht."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "1KI.2.22",
+       "note": "Warum die Bitte um Abischag für Salomo eine Bitte um das Königtum ist, erklärt der Text nicht. Oft wird auf [[2SA.16.22]] verwiesen: Absalom geht dort zu den Nebenfrauen seines Vaters."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "1KI.2.22",
+       "note": "Septuaginta und Vulgata verstehen am Schluss: Auf seiner Seite sind Abjatar und Joab."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "cause",
+    "subtype": "Schwur und Urteil",
+    "range": "1KI.2.23-1KI.2.24",
+    "elements": [
+     {
+      "label": "Gott soll Salomo strafen, wenn Adonija dieses Wort nicht um den Preis seines Lebens gesagt hat",
+      "ref": "1KI.2.23",
+      "role": "Selbstverwünschung"
+     },
+     {
+      "label": "JHWH hat Salomo eingesetzt, ihn auf den Thron Davids gesetzt und ihm ein Haus gemacht, wie er gesagt hat",
+      "ref": "1KI.2.24",
+      "role": "Berufung auf JHWH"
+     },
+     {
+      "label": "→ heute noch muss Adonija getötet werden",
+      "ref": "1KI.2.24",
+      "role": "Urteil"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-SALOMO",
+       "refs": [
+        "1KI.2.23-1KI.2.24"
+       ]
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1KI.2.13-1KI.2.18",
+   "text_de": "Adonija sagt Batseba, das Königtum habe ihm gehört und sei von JHWH seinem Bruder zugekommen; er bittet sie, bei Salomo um Abischag für ihn zu bitten, und sie sagt zu.",
+   "reason_de": "Auslöser (Kriterien 1 und 2): Adonija redet vom Königtum und bittet danach um Abischag.",
+   "keywords": [
+    "dass das Königtum mir gehörte",
+    "von JHWH ist es ihm zugekommen",
+    "zur Frau geben"
+   ]
+  },
+  {
+   "reference": "1KI.2.19-1KI.2.22",
+   "text_de": "Salomo steht auf, verneigt sich vor seiner Mutter und sagt, er werde sie nicht abweisen; auf ihre Bitte um Abischag für Adonija sagt er: «Bitte doch für ihn um das Königtum!»",
+   "reason_de": "Wendepunkt in der Rede (Kriterien 2 und 3).",
+   "keywords": [
+    "verneigte sich vor ihr",
+    "ich werde dich nicht abweisen",
+    "Bitte doch für ihn um das Königtum"
+   ]
+  },
+  {
+   "reference": "1KI.2.23-1KI.2.25",
+   "text_de": "Salomo schwört bei JHWH, dass Adonija heute noch getötet werden muss, und schickt Benaja; der stösst Adonija nieder, und Adonija stirbt.",
+   "reason_de": "Ausgang (Kriterium 3); der erste von dreien, die Benaja in diesem Kapitel auf Salomos Befehl niederstösst.",
+   "keywords": [
+    "Heute noch muss Adonija getötet werden",
+    "der stiess Adonija nieder"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass Batseba zur Rechten des Königs sitzt (2,19) – Einzelheit der Ehrung; in structure"
+ ],
+ "persons": [
+  "FIG-SALOMO",
+  "FIG-ADONIJA",
+  "FIG-BATSEBA",
+  "FIG-BENAJA"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1KI.2.13-1KI.2.25",
+   "fingerprint": "3f59fb592fb10625"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-28",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Beide Gespräche, Salomos Gegenrede und der Schwur sind richtig zugeordnet; warum die Bitte für Salomo nach dem Königtum greift, bleibt offen wie im Text. Hochdeutsch und Züritüütsch sprachlich gelesen. Am 29.12.2026 erneut geprüft, nach den Regeln 21 bis 27 zur Verdichtung und den neuen Mundartformen, wie sie in den Arbeitsregeln zu 1. Könige stehen.",
+  "changes_de": [
+   "Kernaussage: «sterben muss» → «getötet werden muss», wie 2,24",
+   "Begründung zum dritten Moment: nicht «der erste von drei Toten im Kapitel», weil auch David stirbt",
+   "Regel 27: «stösst Adonija nieder, und Adonija stirbt» in Kernaussage, Kurzsatz und Moment, wie 2,25",
+   "Regel 22: «mit Ehren» und die Verbindung von Königtum und Bitte durch das ersetzt, was dasteht",
+   "Regel 24: Leitwort «Bitte … abweisen» in zwei Wörter mit ihren Versen getrennt",
+   "Regel 25: David aus den Personen gestrichen, weil nur erwähnt",
+   "Regel 25: Ort Jerusalem ergänzt, weil David und Salomo dort regieren (2,11; 3,1)",
+   "Leitende Sitzung, 2026-12-29: Vermerk ergänzt, woraus Jerusalem als Ort erschlossen ist",
+   "Menschen und Orte: nach der Prüfung mit den neuen Einträgen verknüpft; eine weitere Instanz hat die Zuordnung am 2026-12-29 gegen den Text geprüft",
+   "Wortlaut am 29.12. an die anderen Bücher angeglichen (2,14 «ein Wort für dich»); Kernaussage, Kurzsatz und Momente gegen die geänderten Verse gelesen, sie stimmen weiterhin."
+  ]
+ }
+}
