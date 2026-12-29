@@ -153,7 +153,7 @@ def blatt(args):
                 continue
             w = sorted(toks[r].items(), key=lambda x: x[1]["position"])
             quelle = w[0][1].get("source_reference")
-            print(f"\n{r}" + (f" (hebräisch {quelle})" if quelle and quelle != r else "") + "  " + "".join(t["text"] + (" " if t.get("after", "" if H["at"] else " ") == " " else "") for _, t in w).strip())
+            print(f"\n{r}" + (f" (hebräisch {quelle})" if quelle and quelle != r else "") + "  " + "".join(t["text"] + (" " if t.get("after", None if H["at"] else " ") not in (None, "־") else "") for _, t in w).strip())
             if fall.get(r) == "aufgenommen":
                 print("   Bestand: aufgenommen (docs/VERSBESTAND.md); Wörter nach Westcott-Hort, der SBLGNT hat den Vers nicht. Abschriften ohne Akzente, / und | sind Zeilenenden:")
                 print("\n".join(handschriften(r)))
