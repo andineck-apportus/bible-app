@@ -545,7 +545,7 @@ BACKGROUND = [
   ["MAT.9.23-MAT.9.25", "JER.9.17-JER.9.18", "MRK.5.38"], ["Mischna, Ketubbot 4,4"],
   [("grc", "αὐλητής", "Flötenspieler"), ("grc", "ἄρχων", "Vorsteher, Oberster")],
   "Flötespiler und Chlag",
-  "Zur Toteklag händ Flötespiler und Chlagfraue ghört, wo gäge Lohn gchlagt händ (vgl. [[JER.9.17-JER.9.18]]). Nach eme Usspruch vom Rabbi Jehuda i de Mischna söll sogar de Ärmscht in Israel für d Beerdigig vo sinere Frau nöd weniger als zwei Flöte und ei Chlagfrau bstelle. Dass bi me Vorsteher (ἄρχων) scho Flötespiler und e lärmigi Mängi im Huus sind ([[MAT.9.23]]), zeigt, dass d Truur aagfange hät; beerdiget hät me meischtens no am gliiche Tag.",
+  "Zur Totechlag händ Flötespiler und Chlagfraue ghört, wo gäge Lohn gchlagt händ (vgl. [[JER.9.17-JER.9.18]]). Nach eme Usspruch vom Rabbi Jehuda i de Mischna söll sogar de Ärmscht in Israel für d Beerdigig vo sinere Frau nöd weniger als zwei Flöte und ei Chlagfrau bstelle. Dass bi me Vorsteher (ἄρχων) scho Flötespiler und e lärmigi Mängi im Huus sind ([[MAT.9.23]]), zeigt, dass d Truur aagfange hät; beerdiget hät me meischtens no am gliiche Tag.",
   "D Mischna isch um 200 n. Chr. gsammlet worde; de Bruuch isch aber au biblisch und usserbiblisch früener bezüüget.",
   ["Flötespiler", "Vorsteher, Oberschte"]),
  ("BG-MAT-2007", U(9, 18, 26), "MAT.9.20", READERS, "probable", "Quasten am Mantel",

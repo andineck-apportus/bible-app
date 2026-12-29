@@ -1299,7 +1299,7 @@ REFLECTIONS = [
      "question_de": "Was wirft man Jesus vor – und was davon hat er nach dem Lukasevangelium getan?",
      "note_de": "Die Anklage lautet: Aufwiegeln, Verbot der Kaisersteuer, Anspruch, König zu sein ([[LUK.23.2]]); zur Steuer hatte Jesus anders geantwortet ([[LUK.20.25]]).",
      "gsw": {"question_de": "Was wirft me Jesus vor – und was devo hät er nach em Lukasevangelium gmacht?",
-             "note_de": "D Aaklag lautet: Ufwiegle, Verbot vo de Kaiserstüür, Aaspruch, Chönig z sii ([[LUK.23.2]]); zur Stüür hät Jesus andersch gantwortet ([[LUK.20.25]])."}},
+             "note_de": "D Aachlag lautet: Ufwiegle, Verbot vo de Kaiserstüür, Aaspruch, Chönig z sii ([[LUK.23.2]]); zur Stüür hät Jesus andersch gantwortet ([[LUK.20.25]])."}},
     {"id": "REFL-LUK-0322", "subject": "TU-LUK-023-001-005", "order": 2,
      "question_de": "Warum genügt Pilatus’ «Ich finde keine Schuld» nicht?",
      "gsw": {"question_de": "Wieso längt s «Ich finde kei Schuld» vom Pilatus nöd?"}},

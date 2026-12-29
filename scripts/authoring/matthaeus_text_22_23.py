@@ -477,7 +477,7 @@ DEC_GSW = [
  ("MAT.23.12", "dä wird ernidriget", "interpretive", "ταπεινωθήσεται", None, ["dä wird chlii gmacht"],
   "S Passiv laat offe, wär handlet; vili verstönd s als Umschriibig für s Handle vo Gott. Drum bliibt s Passiv."),
  ("MAT.23.13", "wehe", "literal", "Οὐαὶ", None, None,
-  "οὐαί isch Klag und Drohig zäme, wie bi de Prophete. Sibe Weherüef im SBLGNT-Text; ὅτι isch jedesmal «dänn»."),
+  "οὐαί isch Chlag und Drohig zäme, wie bi de Prophete. Sibe Weherüef im SBLGNT-Text; ὅτι isch jedesmal «dänn»."),
  ("MAT.23.15", "Proselyt", "literal", "προσήλυτον", None, ["Übergtrettene"],
   "En Nichtjud, wo zum Judetum übertrette isch."),
  ("MAT.23.15", "vo de Höll", "interpretive", "γεέννης", "vo de Gehenna", None,

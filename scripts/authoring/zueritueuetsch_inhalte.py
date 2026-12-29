@@ -235,7 +235,7 @@ SUM_BOOKS = {
  "DAN": "De Daniel bliibt am Chünigshof tröi; Visione vo Riiche, wo vergönd, und vo Gottes Herrschaft, wo bliibt.",
  "HOS": "De Hosea zeigt mit siner eigene Ehe Gottes Liebi zu eme untröie Volk und rüeft zur Umkeer.",
  "JOL": "Nach ere Heuschreckeplag rüeft de Joel zur Umkeer und verheisst, dass Gott sin Geischt uf alli usgüsst.",
- "AMO": "De Amos klagt Unrächt und falschi Sicherheit aa: Gott wott Rächt und Grächtigkeit, nöd Opfer ohni Herz.",
+ "AMO": "De Amos chlagt Unrächt und falschi Sicherheit aa: Gott wott Rächt und Grächtigkeit, nöd Opfer ohni Herz.",
  "OBA": "De Obadja kündt s Gricht über Edom aa, wil s a Juda nöd gholfe hät.",
  "JON": "De Jona flüchtet vor em Uftrag, landet im Fisch und erläbt, dass Gott au Ninive gnädig isch.",
  "MIC": "De Micha kritisiert d Mächtige und verheisst en Herrscher us Betlehem; Gott verlangt Rächt, Güeti und Demuet.",

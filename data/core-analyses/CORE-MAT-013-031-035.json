@@ -85,7 +85,7 @@
      ],
      "speakers": [
       {
-       "who": "narrator",
+       "who": "Erzähler",
        "ref": "MAT.13.34-MAT.13.35",
        "note": "Erzählerkommentar"
       }
@@ -136,9 +136,9 @@
    "fingerprint": "58115af53ba4a7da"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mt 11–18 nach dem Pilot Mt 5–7; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-10-29: Kernaussage in einem Satz (gist_de) ergänzt, 2026-10-28; geprüft 2026-10-29.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mt 11–18 nach dem Pilot Mt 5–7; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-10-29",
+  "asserted_at": "2026-12-29",
   "first_asserted_at": "2026-10-26",
   "supersedes": null
  },
@@ -154,6 +154,95 @@
    "change_de": "Kernaussage in einem Satz (gist_de) ergänzt, 2026-10-28; geprüft 2026-10-29",
    "previous": {
     "gist_de": null
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "series",
+       "subtype": "zwei Gleichnisse vom Kleinen zum Ganzen",
+       "range": "MAT.13.31-MAT.13.33",
+       "elements": [
+        {
+         "label": "Senfkorn: kleiner als alle Samen → ein Baum, die Vögel nisten in seinen Zweigen",
+         "ref": "MAT.13.31-MAT.13.32",
+         "role": "Gleichnis 1"
+        },
+        {
+         "label": "Sauerteig: eine Frau verbirgt ihn in drei Mass Mehl → bis das Ganze durchsäuert war",
+         "ref": "MAT.13.33",
+         "role": "Gleichnis 2"
+        },
+        {
+         "label": "Erzählerkommentar mit Erfüllungszitat",
+         "ref": "MAT.13.34-MAT.13.35",
+         "role": "Kommentar",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Das Reich der Himmel gleicht …",
+          "refs": [
+           "MAT.13.24",
+           "MAT.13.31",
+           "MAT.13.33",
+           "MAT.13.44",
+           "MAT.13.45",
+           "MAT.13.47"
+          ],
+          "role": "gliedernd"
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "fulfilment",
+       "subtype": "Erfüllungszitat",
+       "range": "MAT.13.34-MAT.13.35",
+       "elements": [
+        {
+         "label": "Das alles redete Jesus in Gleichnissen zu den Menschenmengen, und ohne Gleichnis redete er nichts zu ihnen",
+         "ref": "MAT.13.34",
+         "role": "Ereignis"
+        },
+        {
+         "label": "damit erfüllt würde, was durch den Propheten gesagt ist: «Ich will meinen Mund in Gleichnissen auftun …»",
+         "ref": "MAT.13.35",
+         "role": "Erfüllungsvermerk und Zitat"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "ref": "PSA.78.2",
+          "kind": "Zitat",
+          "note": "«durch den Propheten» – Psalm Asafs"
+         }
+        ],
+        "speakers": [
+         {
+          "who": "narrator",
+          "ref": "MAT.13.34-MAT.13.35",
+          "note": "Erzählerkommentar"
+         }
+        ]
+       },
+       "visual": "levels",
+       "basis": "text"
+      }
+     ]
+    }
    }
   }
  ]

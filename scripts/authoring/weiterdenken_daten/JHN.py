@@ -1378,7 +1378,7 @@ RECEPTIONS = [
      },
      "gsw": {
       "period_de": "1965 bis hüt",
-      "text_de": "D Passionsgschicht vom Johannes, i dere oft pauschal «d Jude» handled, isch dur Jahrhundert zur Aaklag vo allne Jude bruucht worde und hät Judefiindschaft gnährt. S Zweit Vatikanisch Konzil haltet i de Erklärig «Nostra aetate» fescht: Zwar hebed jüdischi Obrigkeite mit ire Aahänger uf de Tod vo Christus drängt (mit Verwiis uf [[JHN.19.6]]); aber me dörf das Gscheh weder allne Jude, wo dänn gläbt händ, no de hütige Jude zur Lascht legge. Nöieri Uslegig fröget, wän s Evangelium mit «de Jude» jewiils meint."
+      "text_de": "D Passionsgschicht vom Johannes, i dere oft pauschal «d Jude» handled, isch dur Jahrhundert zur Aachlag vo allne Jude bruucht worde und hät Judefiindschaft gnährt. S Zweit Vatikanisch Konzil haltet i de Erklärig «Nostra aetate» fescht: Zwar hebed jüdischi Obrigkeite mit ire Aahänger uf de Tod vo Christus drängt (mit Verwiis uf [[JHN.19.6]]); aber me dörf das Gscheh weder allne Jude, wo dänn gläbt händ, no de hütige Jude zur Lascht legge. Nöieri Uslegig fröget, wän s Evangelium mit «de Jude» jewiils meint."
      }
     },
     {

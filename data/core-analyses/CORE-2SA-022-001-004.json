@@ -47,7 +47,7 @@
     "features": {
      "speakers": [
       {
-       "who": "narrator",
+       "who": "Erzähler",
        "refs": [
         "2SA.22.1"
        ]
@@ -182,7 +182,7 @@
    "fingerprint": "a3079aef9a3fa800"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-28 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-29",
   "first_asserted_at": "2026-12-28",
@@ -196,5 +196,146 @@
    "Moment 2: Das Bekenntnis steht jetzt als Rede Davids; «Retter» ergänzt",
    "Struktur: Hannas «Lied» → «Gebet»"
   ]
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "poem",
+       "subtype": "Anlass – Bekenntnis – Gewissheit",
+       "range": "2SA.22.1-2SA.22.4",
+       "elements": [
+        {
+         "label": "David trägt JHWH das Lied vor, an dem Tag, als JHWH ihn aus der Hand aller seiner Feinde und Sauls gerettet hat",
+         "ref": "2SA.22.1",
+         "role": "Anlass"
+        },
+        {
+         "label": "Wer JHWH für David ist",
+         "ref": "2SA.22.2-2SA.22.3",
+         "role": "Bekenntnis",
+         "child": "s2"
+        },
+        {
+         "label": "«Vor Gewalt rettest du mich»",
+         "ref": "2SA.22.3",
+         "role": "Anrede"
+        },
+        {
+         "label": "David ruft zu JHWH, dem Lob gebührt, und wird vor seinen Feinden gerettet",
+         "ref": "2SA.22.4",
+         "role": "Gewissheit"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "narrator",
+          "refs": [
+           "2SA.22.1"
+          ]
+         },
+         {
+          "who": "FIG-DAVID",
+          "to": "FIG-GOTT",
+          "refs": [
+           "2SA.22.2-2SA.22.4"
+          ],
+          "note": "Meist redet David von JHWH, am Ende von 22,3 redet er ihn an."
+         }
+        ],
+        "leitwort": [
+         {
+          "refs": [
+           "2SA.22.3",
+           "2SA.22.32",
+           "2SA.22.47",
+           "2SA.23.3"
+          ],
+          "word": "Fels",
+          "role": "steht am Anfang, in der Mitte und am Schluss des Liedes für Gott, dazu in den letzten Worten Davids"
+         },
+         {
+          "refs": [
+           "2SA.22.3",
+           "2SA.22.4",
+           "2SA.22.28",
+           "2SA.22.36",
+           "2SA.22.42",
+           "2SA.22.47",
+           "2SA.22.51"
+          ],
+          "word": "retten, Rettung, Retter",
+          "role": "geht durch das ganze Lied; in 22,42 fehlt den Feinden der Retter"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "PSA.18.1-PSA.18.3"
+          ],
+          "note": "Dasselbe Lied steht mit kleinen Unterschieden als Psalm 18."
+         },
+         {
+          "refs": [
+           "1SA.2.1-1SA.2.10"
+          ],
+          "note": "Auch Hannas Gebet am Anfang der Samuelbücher spricht vom Horn, vom Fels und vom Gesalbten."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Bilder für JHWH",
+       "range": "2SA.22.2-2SA.22.3",
+       "elements": [
+        {
+         "label": "Mein Felsen und meine Bergfeste",
+         "ref": "2SA.22.2",
+         "role": "Schutz im Gebirge"
+        },
+        {
+         "label": "Mein Befreier",
+         "ref": "2SA.22.2",
+         "role": "Rettung"
+        },
+        {
+         "label": "Mein Gott, mein Fels, bei dem ich Zuflucht suche",
+         "ref": "2SA.22.3",
+         "role": "Zuflucht"
+        },
+        {
+         "label": "Mein Schild und das Horn meiner Rettung",
+         "ref": "2SA.22.3",
+         "role": "Schutz und Kraft im Kampf"
+        },
+        {
+         "label": "Meine Burg und meine Zuflucht",
+         "ref": "2SA.22.3",
+         "role": "Zuflucht"
+        },
+        {
+         "label": "Mein Retter",
+         "ref": "2SA.22.3",
+         "role": "Rettung"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

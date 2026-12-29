@@ -1178,7 +1178,7 @@ REFLECTIONS = [
      "question_de": "Wie liest man heute eine so scharfe Rede gegen Schriftgelehrte und Pharisäer, ohne daraus ein Urteil über Juden zu machen?",
      "note_de": "Die Rede richtet sich an die Mengen und die Jünger und beginnt mit «Alles nun, was sie euch sagen, das tut und haltet» ([[MAT.23.1-MAT.23.3]]); sie endet mit einer Klage über Jerusalem ([[MAT.23.37]]).",
      "gsw": {"question_de": "Wie list mer hüt e so scharfi Red gäge Schriftglehrti und Pharisäer, ohni drus es Urteil über Jude z mache?",
-             "note_de": "D Red gaat a d Lüüt und d Jünger und fangt aa mit «Drum mached und halted alles, wo si öi säged» ([[MAT.23.1-MAT.23.3]]); si hört mit ere Klag über Jerusalem uf ([[MAT.23.37]])."}},
+             "note_de": "D Red gaat a d Lüüt und d Jünger und fangt aa mit «Drum mached und halted alles, wo si öi säged» ([[MAT.23.1-MAT.23.3]]); si hört mit ere Chlag über Jerusalem uf ([[MAT.23.37]])."}},
     {"id": "REFL-MAT-0292", "subject": "SUM-CH-MAT-023", "order": 2,
      "question_de": "Gegen welche Haltung richtet sich die Rede – und wo findet sie sich überall?",
      "gsw": {"question_de": "Gäge weli Haltig richtet sich d Red – und wo findt mer si überall?"}},

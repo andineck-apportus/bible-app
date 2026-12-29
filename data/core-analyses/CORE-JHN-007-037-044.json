@@ -51,7 +51,7 @@
        "ref": "JHN.7.37-JHN.7.38"
       },
       {
-       "who": "narrator",
+       "who": "Erzähler",
        "to": "Leser",
        "ref": "JHN.7.39",
        "note": "Erzählerkommentar"
@@ -143,9 +143,9 @@
    "fingerprint": "6896f5f12d45d8d8"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Joh 1–7 nach Matthäus und Markus; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-10-29: Kernaussage in einem Satz (gist_de) ergänzt, 2026-10-28; geprüft 2026-10-29.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Joh 1–7 nach Matthäus und Markus; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-10-29",
+  "asserted_at": "2026-12-29",
   "first_asserted_at": "2026-10-26",
   "supersedes": null
  },
@@ -164,6 +164,101 @@
    "change_de": "Kernaussage in einem Satz (gist_de) ergänzt, 2026-10-28; geprüft 2026-10-29",
    "previous": {
     "gist_de": null
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Ruf am letzten Festtag – Deutung durch den Erzähler – Spaltung – kein Zugriff",
+       "range": "JHN.7.37-JHN.7.44",
+       "elements": [
+        {
+         "label": "«Wenn jemand Durst hat, soll er zu mir kommen und trinken! Wer an mich glaubt – … Ströme lebendigen Wassers …»",
+         "ref": "JHN.7.37-JHN.7.38",
+         "role": "Ruf"
+        },
+        {
+         "label": "Das sagte er über den Geist, den die Glaubenden empfangen sollten; der Geist war noch nicht da, weil Jesus noch nicht verherrlicht war",
+         "ref": "JHN.7.39",
+         "role": "Deutung"
+        },
+        {
+         "label": "Drei Meinungen",
+         "ref": "JHN.7.40-JHN.7.43",
+         "role": "Spaltung",
+         "child": "s2"
+        },
+        {
+         "label": "Einige wollten ihn festnehmen, doch niemand legte die Hände an ihn",
+         "ref": "JHN.7.44",
+         "role": "Ausgang"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-JESUS",
+          "to": "alle («wenn jemand»)",
+          "ref": "JHN.7.37-JHN.7.38"
+         },
+         {
+          "who": "narrator",
+          "to": "Leser",
+          "ref": "JHN.7.39",
+          "note": "Erzählerkommentar"
+         }
+        ],
+        "chronology": [
+         {
+          "ref": "JHN.7.37",
+          "note": "letzter, grosser Tag des Laubhüttenfestes"
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "JHN.7.38",
+          "note": "Die Satzgrenze ist umstritten: ob die Ströme aus dem Inneren des Glaubenden oder Jesu fliessen, ist Auslegung."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "drei Stimmen in der Menge → Spaltung",
+       "range": "JHN.7.40-JHN.7.43",
+       "elements": [
+        {
+         "label": "«Das ist wahrhaftig der Prophet.»",
+         "ref": "JHN.7.40"
+        },
+        {
+         "label": "«Das ist der Christus.»",
+         "ref": "JHN.7.41"
+        },
+        {
+         "label": "«Kommt denn der Christus etwa aus Galiläa? … aus Betlehem, dem Dorf, wo David war»",
+         "ref": "JHN.7.41-JHN.7.42"
+        },
+        {
+         "label": "So entstand seinetwegen eine Spaltung in der Menge",
+         "ref": "JHN.7.43"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
    }
   }
  ]

@@ -176,7 +176,7 @@ GSW = {
  "MAT.11.14": "und{1} [wänn]{2} ir s [wänd]{3} [aanäh]{4}: [Er]{5} [isch]{6} [de Elija]{7}, [wo]{8} [söll]{9} [choo]{10}.",
  "MAT.11.15": "[Wär]{1} [Ohre]{3} [hät]{2}, [söll lose]{4}!",
  "MAT.11.16": "[Mit was]{1} [söll ich]{3} [die]{4,6} [Generation]{5} [vergliiche]{3}? Si [isch]{8} [wie]{7} [Chind]{9}, [wo]{10} [uf]{11} [de]{12} [Märt]{13} [sitzed]{10} und [de]{16} [andere]{17} [zuerüefed]{15} ~2(δέ verbindet nu locker mit em Vorige; nöd eigens widergää) ~14(ἅ «wo» nimmt «Chind» uuf; mit «und» aagschlosse)",
- "MAT.11.17": "und [säged]{1}: ‹[Mir händ]{2} [öi]{3} [uf de Flöte gspilt]{2}, und{4} [ir händ]{6} [nöd]{5} [tanzet]{6}; [mir händ]{7} [Klaglieder gsunge]{7}, und{8} [ir händ]{10} öi [nöd]{9} [a d Bruscht gschlage]{10}.›",
+ "MAT.11.17": "und [säged]{1}: ‹[Mir händ]{2} [öi]{3} [uf de Flöte gspilt]{2}, und{4} [ir händ]{6} [nöd]{5} [tanzet]{6}; [mir händ]{7} [Chlaglieder gsunge]{7}, und{8} [ir händ]{10} öi [nöd]{9} [a d Bruscht gschlage]{10}.›",
  "MAT.11.18": "[De Johannes]{3} [isch]{1} [nämli]{2} [choo]{1} und [hät]{5} [nöd]{4} [gässe]{5} [und nöd]{6} [trunke]{7}, und{8} [si säged]{9}: ‹[Er hät]{11} [en Dämon]{10}.›",
  "MAT.11.19": "[De Mänschesohn]{2-5} [isch choo]{1} und [hät gässe]{6} und{7} [trunke]{8}, und{9} [si säged]{10}: ‹[Lueg]{11}, [was für en Mänsch]{12}: [en Frässer]{13} und{14} [Süffel]{15}, [en Fründ]{17} [vo Zöllner]{16} und{18} [Sünder]{19}!› Und{20} [d Wiisheit]{22,23} [isch]{21} [dur]{24} [iri]{27} [Wärch]{25,26} [is Rächt gsetzt worde]{21}.»",
  "MAT.11.20": "[Dänn]{1} [hät er aagfange]{2}, [d Städt]{4,5} [uszschimpfe]{3}, [wo]{6,7} [di meischte]{9,10} [vo sine]{12} [Chrafttate]{11} [passiert sind]{8}, [wil]{13} si [nöd]{14} [umgchehrt sind]{15}:",
