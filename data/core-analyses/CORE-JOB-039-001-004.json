@@ -23,7 +23,7 @@
     "range": "JOB.39.1-JOB.39.4",
     "elements": [
      {
-      "label": "Kennst du die Zeit, in der Steinböcke und Hirschkühe Junge bekommen, und zählst du ihre Monate?",
+      "label": "Kennst du die Zeit, in der Steinböcke und Hirschkühe Junge bekommen, und zählst du die Monate, die sie trächtig sind?",
       "ref": "JOB.39.1-JOB.39.2",
       "role": "Fragen"
      },
@@ -49,12 +49,14 @@
        "refs": [
         "JOB.38.4",
         "JOB.38.5",
+        "JOB.38.12",
         "JOB.38.18",
+        "JOB.38.21",
         "JOB.38.33",
         "JOB.39.1",
         "JOB.39.2"
        ],
-       "role": "steht in vielen Fragen JHWHs seit [[JOB.38.4]]"
+       "role": "steht seit [[JOB.38.4]] in JHWHs Fragen und Worten an Hiob, hier zweimal"
       }
      ]
     },
@@ -66,7 +68,7 @@
  "moments": [
   {
    "reference": "JOB.39.1-JOB.39.2",
-   "text_de": "JHWH fragt Hiob, ob er die Zeit kennt, in der die Steinböcke Junge bekommen, und ob er ihre Monate zählt.",
+   "text_de": "JHWH fragt Hiob, ob er die Zeit kennt, in der die Steinböcke Junge bekommen, und ob er die Monate zählt, die sie trächtig sind.",
    "reason_de": "Erstes Glied der Reihe in diesem Kapitel (Kriterien 1 und 2).",
    "keywords": [
     "Kennst du die Zeit, in der die Steinböcke Junge bekommen",
@@ -98,9 +100,97 @@
    "fingerprint": "8495448e5866f026"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-29",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "39,1–4 geprüft: Fragen und Beschreibung getrennt, Handelnde stimmen. Leitwort «wissen» am hebräischen Text bestätigt. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Moment und Struktur 39,1–2: «ihre Monate» → «die Monate, die sie trächtig sind»",
+   "Leitwort «wissen»: «in vielen Fragen» gestrichen, 38,12 und 38,21 ergänzt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "JOB.39.1-JOB.39.2",
+      "text_de": "JHWH fragt Hiob, ob er die Zeit kennt, in der die Steinböcke Junge bekommen, und ob er ihre Monate zählt.",
+      "reason_de": "Erstes Glied der Reihe in diesem Kapitel (Kriterien 1 und 2).",
+      "keywords": [
+       "Kennst du die Zeit, in der die Steinböcke Junge bekommen",
+       "Zählst du die Monate"
+      ]
+     },
+     {
+      "reference": "JOB.39.3-JOB.39.4",
+      "text_de": "Die Tiere bringen ihre Jungen zur Welt; die Jungen wachsen im Freien auf und kehren nicht zurück.",
+      "reason_de": "Beschreibung nach den Fragen (Kriterium 1).",
+      "keywords": [
+       "bringen ihre Jungen zur Welt",
+       "sie wachsen im Freien auf"
+      ]
+     }
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "argument",
+       "subtype": "Fragen – Beschreibung",
+       "range": "JOB.39.1-JOB.39.4",
+       "elements": [
+        {
+         "label": "Kennst du die Zeit, in der Steinböcke und Hirschkühe Junge bekommen, und zählst du ihre Monate?",
+         "ref": "JOB.39.1-JOB.39.2",
+         "role": "Fragen"
+        },
+        {
+         "label": "Sie bringen ihre Jungen zur Welt; die Jungen wachsen im Freien auf und kehren nicht zu ihnen zurück",
+         "ref": "JOB.39.3-JOB.39.4",
+         "role": "Beschreibung"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-HIOB",
+          "refs": [
+           "JOB.39.1-JOB.39.4"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "wissen, kennen (יָדַע)",
+          "refs": [
+           "JOB.38.4",
+           "JOB.38.5",
+           "JOB.38.18",
+           "JOB.38.33",
+           "JOB.39.1",
+           "JOB.39.2"
+          ],
+          "role": "steht in vielen Fragen JHWHs seit [[JOB.38.4]]"
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
