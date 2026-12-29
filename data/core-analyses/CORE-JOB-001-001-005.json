@@ -50,7 +50,7 @@
     "features": {
      "speakers": [
       {
-       "who": "narrator",
+       "who": "Erzähler",
        "refs": [
         "JOB.1.1-JOB.1.4"
        ]
@@ -143,9 +143,12 @@
   "Auf welche Weise Hiob sie heiligt ([[JOB.1.5]]) – der Text sagt es nicht"
  ],
  "persons": [
-  "FIG-HIOB"
+  "FIG-HIOB",
+  "FIG-KINDER-HIOBS"
  ],
- "places": [],
+ "places": [
+  "FIG-ORT-UZ"
+ ],
  "basis": [
   {
    "field": "text_de",
@@ -172,6 +175,106 @@
    "date": "2026-12-29",
    "change_de": "Überarbeitet",
    "previous": {
+    "persons": [
+     "FIG-HIOB"
+    ],
+    "places": [],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "series",
+       "subtype": "Vorstellung: Wesen – Kinder – Besitz – Feste – Brauch",
+       "range": "JOB.1.1-JOB.1.5",
+       "elements": [
+        {
+         "label": "Untadelig und aufrecht, fürchtet Gott und meidet das Böse",
+         "ref": "JOB.1.1",
+         "role": "Wesen"
+        },
+        {
+         "label": "Sieben Söhne und drei Töchter",
+         "ref": "JOB.1.2",
+         "role": "Kinder"
+        },
+        {
+         "label": "Siebentausend Schafe und Ziegen, dreitausend Kamele, fünfhundert Gespanne Rinder, fünfhundert Eselinnen, sehr viele Knechte; grösser als alle Leute des Ostens",
+         "ref": "JOB.1.3",
+         "role": "Besitz und Rang"
+        },
+        {
+         "label": "Die Söhne machen Festmähler und laden ihre drei Schwestern ein",
+         "ref": "JOB.1.4",
+         "role": "Feste"
+        },
+        {
+         "label": "Danach heiligt Hiob sie und bringt Brandopfer dar, denn vielleicht haben sie gesündigt",
+         "ref": "JOB.1.5",
+         "role": "Brauch"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "narrator",
+          "refs": [
+           "JOB.1.1-JOB.1.4"
+          ]
+         },
+         {
+          "who": "FIG-HIOB",
+          "note": "Hiob sagt den Grund seiner Opfer; zu wem, steht nicht da.",
+          "refs": [
+           "JOB.1.5"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "untadelig (תָּם)",
+          "refs": [
+           "JOB.1.1",
+           "JOB.1.8",
+           "JOB.2.3",
+           "JOB.8.20",
+           "JOB.9.20-JOB.9.22"
+          ],
+          "role": "steht im Rahmen in jeder Beschreibung Hiobs und wird in den Reden von Bildad und Hiob aufgenommen"
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Vermutung",
+          "ref": "JOB.1.5",
+          "note": "«Vielleicht»: Hiob rechnet mit einer Sünde seiner Söhne; der Erzähler sagt nicht, dass es eine gab."
+         }
+        ],
+        "numbers": [
+         {
+          "ref": "JOB.1.2",
+          "note": "Sieben Söhne, drei Töchter"
+         },
+         {
+          "ref": "JOB.1.3",
+          "note": "7000 Schafe und Ziegen, 3000 Kamele, 500 Gespanne Rinder, 500 Eselinnen"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "JOB.42.12-JOB.42.13"
+          ],
+          "kind": "Vorher und nachher",
+          "note": "Am Schluss des Buchs stehen wieder sieben Söhne, drei Töchter und die Herden."
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    },
     "moments": [
      {
       "reference": "JOB.1.1",

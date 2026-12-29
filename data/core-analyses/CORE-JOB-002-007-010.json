@@ -64,7 +64,7 @@
        ]
       },
       {
-       "who": "narrator",
+       "who": "Erzähler",
        "refs": [
         "JOB.2.10"
        ]
@@ -120,7 +120,8 @@
  ],
  "persons": [
   "FIG-ANKLAEGER",
-  "FIG-HIOB"
+  "FIG-HIOB",
+  "FIG-FRAU-HIOBS"
  ],
  "places": [],
  "basis": [
@@ -150,6 +151,91 @@
    "date": "2026-12-29",
    "change_de": "Überarbeitet",
    "previous": {
+    "persons": [
+     "FIG-ANKLAEGER",
+     "FIG-HIOB"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Schlag – Asche – Wort der Frau – Antwort – Urteil",
+       "range": "JOB.2.7-JOB.2.10",
+       "elements": [
+        {
+         "label": "Der Satan schlägt Hiob mit bösen Geschwüren, von der Sohle seines Fusses bis zu seinem Scheitel",
+         "ref": "JOB.2.7",
+         "role": "Schlag"
+        },
+        {
+         "label": "Hiob sitzt mitten in der Asche und schabt sich mit einer Tonscherbe",
+         "ref": "JOB.2.8",
+         "role": "Hiobs Lage"
+        },
+        {
+         "label": "Seine Frau: Hältst du noch immer an deiner Lauterkeit fest? Fluche Gott und stirb!",
+         "ref": "JOB.2.9",
+         "role": "Wort der Frau"
+        },
+        {
+         "label": "Hiob: Auch das Gute nehmen wir von Gott an, und das Böse sollen wir nicht annehmen?",
+         "ref": "JOB.2.10",
+         "role": "Hiobs Antwort"
+        },
+        {
+         "label": "Hiob sündigt nicht mit seinen Lippen",
+         "ref": "JOB.2.10",
+         "role": "Urteil des Erzählers"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Hiobs Frau",
+          "to": "FIG-HIOB",
+          "refs": [
+           "JOB.2.9"
+          ]
+         },
+         {
+          "who": "FIG-HIOB",
+          "to": "seine Frau",
+          "refs": [
+           "JOB.2.10"
+          ]
+         },
+         {
+          "who": "narrator",
+          "refs": [
+           "JOB.2.10"
+          ]
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "JOB.2.3",
+           "JOB.2.5"
+          ],
+          "kind": "aufgenommen",
+          "note": "Die Frau nimmt «Lauterkeit» aus dem Wort JHWHs und «fluchen» aus dem Wort des Satans auf."
+         },
+         {
+          "refs": [
+           "JOB.1.22"
+          ],
+          "kind": "ähnlicher Satz",
+          "note": "Auch dort sagt der Erzähler, dass Hiob nicht sündigt; hier heisst es «mit seinen Lippen»."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      }
+     ]
+    },
     "core_de": "Der Satan schlägt Hiob mit bösen Geschwüren; seine Frau sagt, er solle Gott fluchen und sterben, aber Hiob weist sie zurecht und sündigt nicht mit seinen Lippen.",
     "gist_de": "Der Satan schlägt Hiob mit bösen Geschwüren. Hiobs Frau sagt: «Fluche Gott und stirb!» Hiob fragt sie, ob wir das Gute von Gott annehmen sollen und das Böse nicht. Er sündigt nicht mit seinen Lippen.",
     "moments": [

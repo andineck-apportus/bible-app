@@ -65,7 +65,7 @@
        ]
       },
       {
-       "who": "narrator",
+       "who": "Erzähler",
        "refs": [
         "JOB.1.22"
        ]
@@ -165,7 +165,11 @@
   "Dass Hiob nichts von dem Gespräch vor JHWH weiss: Der Text sagt es nicht; es fällt auf, dass er es nie erwähnt"
  ],
  "persons": [
-  "FIG-HIOB"
+  "FIG-HIOB",
+  "FIG-KINDER-HIOBS",
+  "FIG-BOTEN-HIOBS",
+  "FIG-LEUTE-SABA",
+  "FIG-CHALDAEER"
  ],
  "places": [],
  "basis": [
@@ -175,9 +179,10 @@
    "fingerprint": "597af54d22ab9e99"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
   "supersedes": null
  },
  "review": {
@@ -185,5 +190,134 @@
   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
   "summary_de": "Die vier Botschaften 1,13–22 (Reihenfolge, Täter, Verluste), Hiobs Antwort und das Urteil des Erzählers stimmen. «Söhne und Töchter» in 1,19 entspricht dem Entscheid beim Vers. Hochdeutsch und Züritüütsch sprachlich gelesen.",
   "changes_de": []
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-HIOB"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Fest – vier Botschaften – Hiobs Antwort – Urteil des Erzählers",
+       "range": "JOB.1.13-JOB.1.22",
+       "elements": [
+        {
+         "label": "Hiobs Söhne und Töchter essen und trinken im Haus ihres erstgeborenen Bruders",
+         "ref": "JOB.1.13",
+         "role": "Fest"
+        },
+        {
+         "label": "Vier Boten kommen nacheinander zu Hiob",
+         "ref": "JOB.1.14-JOB.1.19",
+         "role": "vier Botschaften",
+         "child": "s2"
+        },
+        {
+         "label": "Hiob zerreisst sein Obergewand, schert sich den Kopf, fällt zur Erde und betet an",
+         "ref": "JOB.1.20",
+         "role": "was Hiob tut"
+        },
+        {
+         "label": "Hiob preist den Namen JHWHs, der gegeben und genommen hat",
+         "ref": "JOB.1.21",
+         "role": "was Hiob sagt"
+        },
+        {
+         "label": "Bei all dem sündigt Hiob nicht",
+         "ref": "JOB.1.22",
+         "role": "Urteil des Erzählers"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "die vier Boten",
+          "to": "FIG-HIOB",
+          "refs": [
+           "JOB.1.14-JOB.1.19"
+          ]
+         },
+         {
+          "who": "FIG-HIOB",
+          "note": "Hiob spricht zu niemand Bestimmtem.",
+          "refs": [
+           "JOB.1.21"
+          ]
+         },
+         {
+          "who": "narrator",
+          "refs": [
+           "JOB.1.22"
+          ]
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "JOB.1.11"
+          ],
+          "kind": "Gegenbild",
+          "note": "Der Satan hat gesagt, Hiob werde JHWH fluchen; hier preist Hiob den Namen JHWHs, im Hebräischen mit demselben Verb."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Vier gleich gebaute Botschaften: Verlust → «nur ich allein bin entkommen»",
+       "range": "JOB.1.14-JOB.1.19",
+       "elements": [
+        {
+         "label": "Leute von Saba → Rinder und Eselinnen weg, Diener erschlagen",
+         "ref": "JOB.1.14-JOB.1.15",
+         "role": "erster Bote"
+        },
+        {
+         "label": "Feuer Gottes vom Himmel → Schafe und Ziegen und Diener verbrannt",
+         "ref": "JOB.1.16",
+         "role": "zweiter Bote"
+        },
+        {
+         "label": "Chaldäer → Kamele weg, Diener erschlagen",
+         "ref": "JOB.1.17",
+         "role": "dritter Bote"
+        },
+        {
+         "label": "Grosser Wind → das Haus fällt auf Hiobs Söhne und Töchter, sie sterben",
+         "ref": "JOB.1.18-JOB.1.19",
+         "role": "vierter Bote"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "nur ich allein bin entkommen",
+          "refs": [
+           "JOB.1.15",
+           "JOB.1.16",
+           "JOB.1.17",
+           "JOB.1.19"
+          ],
+          "role": "schliesst jede Botschaft ab"
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
