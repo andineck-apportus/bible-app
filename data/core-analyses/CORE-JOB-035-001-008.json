@@ -1,0 +1,177 @@
+{
+ "id": "CORE-JOB-035-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JOB.35.1-JOB.35.8",
+ "target": "TU-JOB-035-001-008",
+ "core_de": "Elihu hält Hiob vor, er habe sich mehr im Recht genannt als Gott, und fragt, was Hiobs Sünde Gott antut und was seine Gerechtigkeit Gott gibt; beides trifft Menschen.",
+ "gist_de": "Elihu zeigt Hiob die Wolken hoch über ihm und fragt: Was tut Hiobs Sünde Gott an, und was gibt ihm seine Gerechtigkeit? Beides, sagt Elihu, trifft einen Menschen wie Hiob.",
+ "mode": "wisdom",
+ "voice": {
+  "speaker": "FIG-ELIHU",
+  "addressee": "FIG-HIOB"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "argument",
+    "subtype": "Angeführte Worte Hiobs – Blick zum Himmel – Doppelfrage – Folgerung",
+    "range": "JOB.35.1-JOB.35.8",
+    "elements": [
+     {
+      "label": "Hältst du das für Recht, dass du gesagt hast: Ich bin mehr im Recht als Gott?",
+      "ref": "JOB.35.1-JOB.35.3",
+      "role": "Frage mit angeführten Worten"
+     },
+     {
+      "label": "Ich gebe dir und deinen Freunden Antwort",
+      "ref": "JOB.35.4",
+      "role": "Ankündigung"
+     },
+     {
+      "label": "Schau zum Himmel hinauf: Die Wolken sind hoch über dir",
+      "ref": "JOB.35.5",
+      "role": "Aufforderung"
+     },
+     {
+      "label": "Was macht Gott Sünde oder Gerechtigkeit aus?",
+      "ref": "JOB.35.6-JOB.35.7",
+      "role": "zwei Fälle",
+      "child": "s2"
+     },
+     {
+      "label": "Einen Mann wie dich trifft dein Frevel und einen Menschen deine Gerechtigkeit",
+      "ref": "JOB.35.8",
+      "role": "Folgerung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ELIHU",
+       "to": "FIG-HIOB",
+       "note": "Elihus dritte Rede reicht bis [[JOB.35.16]]; [[JOB.35.4]] gilt auch Hiobs Freunden.",
+       "refs": [
+        "JOB.35.2-JOB.35.8"
+       ]
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "JOB.35.2",
+       "note": "Der hebräische Ausdruck kann «mehr als Gott» oder «vor Gott» heissen, wie in [[JOB.32.2]]."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "JOB.32.2"
+       ],
+       "kind": "Vergleich",
+       "note": "Der Erzähler nennt dort denselben Punkt als Grund für Elihus Zorn."
+      },
+      {
+       "refs": [
+        "JOB.7.20"
+       ],
+       "kind": "aufgenommen",
+       "note": "Hiob hat Gott selbst gefragt: «Habe ich gesündigt, was tue ich dir damit an …?»"
+      },
+      {
+       "refs": [
+        "JOB.22.2-JOB.22.3"
+       ],
+       "kind": "gleicher Gedanke",
+       "note": "Elifas hat gefragt, ob ein Mann Gott nützen kann."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Zwei Fälle, je eine Frage",
+    "range": "JOB.35.6-JOB.35.7",
+    "elements": [
+     {
+      "label": "Wenn du gesündigt hast → was tust du ihm an?",
+      "ref": "JOB.35.6",
+      "role": "Sünde"
+     },
+     {
+      "label": "Wenn du im Recht bist → was gibst du ihm, was empfängt er aus deiner Hand?",
+      "ref": "JOB.35.7",
+      "role": "Gerechtigkeit"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JOB.35.2-JOB.35.3",
+   "text_de": "Elihu hält Hiob vor, er habe gesagt, er sei mehr im Recht als Gott, und fragt, was es ihm nützt.",
+   "reason_de": "Streitpunkt der dritten Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "Ich bin mehr im Recht als Gott",
+    "was es dir nützt"
+   ]
+  },
+  {
+   "reference": "JOB.35.5-JOB.35.7",
+   "text_de": "Elihu fordert Hiob auf, zum Himmel zu schauen, und fragt, was Sünde oder Gerechtigkeit Gott antut oder gibt.",
+   "reason_de": "Elihus Antwort als Doppelfrage (Kriterien 1 und 2).",
+   "keywords": [
+    "Schau zum Himmel hinauf",
+    "Wenn du gesündigt hast, was tust du ihm an",
+    "Wenn du im Recht bist, was gibst du ihm"
+   ]
+  },
+  {
+   "reference": "JOB.35.8",
+   "text_de": "Elihu sagt, dass Frevel und Gerechtigkeit einen Menschen treffen.",
+   "reason_de": "Folgerung (Kriterien 1 und 3).",
+   "keywords": [
+    "Einen Mann wie dich trifft dein Frevel"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Elihu antwortet auch Hiobs Freunden ([[JOB.35.4]]) – in der Struktur"
+ ],
+ "persons": [
+  "FIG-ELIHU",
+  "FIG-HIOB"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JOB.35.1-JOB.35.8",
+   "fingerprint": "9a76d4669b436387"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-29 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-29: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-29",
+  "first_asserted_at": "2026-12-29",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-29",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Elihu hält Hiob vor, er habe sich mehr im Recht genannt als Gott, und fragt, was Hiobs Sünde Gott antut und was seine Gerechtigkeit Gott gibt; beides trifft nur Menschen."
+   }
+  }
+ ]
+}

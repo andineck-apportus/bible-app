@@ -1,0 +1,420 @@
+[
+ {
+  "suffix": "JOB-035-001-008",
+  "level": "section",
+  "target": "TU-JOB-035-001-008",
+  "reference": "JOB.35.1-JOB.35.8",
+  "date": "2026-12-29",
+  "core_de": "Elihu hält Hiob vor, er habe sich mehr im Recht genannt als Gott, und fragt, was Hiobs Sünde Gott antut und was seine Gerechtigkeit Gott gibt; beides trifft Menschen.",
+  "gist_de": "Elihu zeigt Hiob die Wolken hoch über ihm und fragt: Was tut Hiobs Sünde Gott an, und was gibt ihm seine Gerechtigkeit? Beides, sagt Elihu, trifft einen Menschen wie Hiob.",
+  "gsw": {
+   "gist_de": "De Elihu zeigt em Hiob d Wolche höch über ihm und fröget: Was tuet d Sünd vom Hiob Gott aa, und was git ihm sini Grächtigkeit? Beides, seit de Elihu, trifft en Mänsch wie de Hiob."
+  },
+  "mode": "wisdom",
+  "voice": {
+   "speaker": "FIG-ELIHU",
+   "addressee": "FIG-HIOB"
+  },
+  "moments": [
+   {
+    "reference": "JOB.35.2-JOB.35.3",
+    "text_de": "Elihu hält Hiob vor, er habe gesagt, er sei mehr im Recht als Gott, und fragt, was es ihm nützt.",
+    "reason_de": "Streitpunkt der dritten Rede (Kriterien 1 und 2).",
+    "keywords": [
+     "Ich bin mehr im Recht als Gott",
+     "was es dir nützt"
+    ]
+   },
+   {
+    "reference": "JOB.35.5-JOB.35.7",
+    "text_de": "Elihu fordert Hiob auf, zum Himmel zu schauen, und fragt, was Sünde oder Gerechtigkeit Gott antut oder gibt.",
+    "reason_de": "Elihus Antwort als Doppelfrage (Kriterien 1 und 2).",
+    "keywords": [
+     "Schau zum Himmel hinauf",
+     "Wenn du gesündigt hast, was tust du ihm an",
+     "Wenn du im Recht bist, was gibst du ihm"
+    ]
+   },
+   {
+    "reference": "JOB.35.8",
+    "text_de": "Elihu sagt, dass Frevel und Gerechtigkeit einen Menschen treffen.",
+    "reason_de": "Folgerung (Kriterien 1 und 3).",
+    "keywords": [
+     "Einen Mann wie dich trifft dein Frevel"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Elihu antwortet auch Hiobs Freunden ([[JOB.35.4]]) – in der Struktur"
+  ],
+  "persons": [
+   "FIG-ELIHU",
+   "FIG-HIOB"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "argument",
+     "subtype": "Angeführte Worte Hiobs – Blick zum Himmel – Doppelfrage – Folgerung",
+     "range": "JOB.35.1-JOB.35.8",
+     "elements": [
+      {
+       "label": "Hältst du das für Recht, dass du gesagt hast: Ich bin mehr im Recht als Gott?",
+       "ref": "JOB.35.1-JOB.35.3",
+       "role": "Frage mit angeführten Worten"
+      },
+      {
+       "label": "Ich gebe dir und deinen Freunden Antwort",
+       "ref": "JOB.35.4",
+       "role": "Ankündigung"
+      },
+      {
+       "label": "Schau zum Himmel hinauf: Die Wolken sind hoch über dir",
+       "ref": "JOB.35.5",
+       "role": "Aufforderung"
+      },
+      {
+       "label": "Was macht Gott Sünde oder Gerechtigkeit aus?",
+       "ref": "JOB.35.6-JOB.35.7",
+       "role": "zwei Fälle",
+       "child": "s2"
+      },
+      {
+       "label": "Einen Mann wie dich trifft dein Frevel und einen Menschen deine Gerechtigkeit",
+       "ref": "JOB.35.8",
+       "role": "Folgerung"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-ELIHU",
+        "to": "FIG-HIOB",
+        "note": "Elihus dritte Rede reicht bis [[JOB.35.16]]; [[JOB.35.4]] gilt auch Hiobs Freunden.",
+        "refs": [
+         "JOB.35.2-JOB.35.8"
+        ]
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "JOB.35.2",
+        "note": "Der hebräische Ausdruck kann «mehr als Gott» oder «vor Gott» heissen, wie in [[JOB.32.2]]."
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "JOB.32.2"
+        ],
+        "kind": "Vergleich",
+        "note": "Der Erzähler nennt dort denselben Punkt als Grund für Elihus Zorn."
+       },
+       {
+        "refs": [
+         "JOB.7.20"
+        ],
+        "kind": "aufgenommen",
+        "note": "Hiob hat Gott selbst gefragt: «Habe ich gesündigt, was tue ich dir damit an …?»"
+       },
+       {
+        "refs": [
+         "JOB.22.2-JOB.22.3"
+        ],
+        "kind": "gleicher Gedanke",
+        "note": "Elifas hat gefragt, ob ein Mann Gott nützen kann."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "condition",
+     "subtype": "Zwei Fälle, je eine Frage",
+     "range": "JOB.35.6-JOB.35.7",
+     "elements": [
+      {
+       "label": "Wenn du gesündigt hast → was tust du ihm an?",
+       "ref": "JOB.35.6",
+       "role": "Sünde"
+      },
+      {
+       "label": "Wenn du im Recht bist → was gibst du ihm, was empfängt er aus deiner Hand?",
+       "ref": "JOB.35.7",
+       "role": "Gerechtigkeit"
+      }
+     ],
+     "visual": "switch",
+     "basis": "text"
+    }
+   ]
+  }
+ },
+ {
+  "suffix": "JOB-035-009-016",
+  "level": "section",
+  "target": "TU-JOB-035-009-016",
+  "reference": "JOB.35.9-JOB.35.16",
+  "date": "2026-12-29",
+  "core_de": "Elihu sagt, dass Unterdrückte schreien und keiner nach Gott fragt, der ihn gemacht hat; Gott antwortet nicht, wegen des Hochmuts der Bösen, und Hiob soll auf ihn warten.",
+  "gist_de": "Elihu sagt, dass Unterdrückte schreien, aber keiner fragt: «Wo ist Gott, der mich gemacht hat, der in der Nacht Lieder gibt …?» Hiob soll auf Gott warten; er macht, sagt Elihu, viele Worte ohne Erkenntnis.",
+  "gsw": {
+   "gist_de": "De Elihu seit, dass Underdruckti schreied, aber niemer fröget: «Wo isch Gott, wo mich gmacht hät, wo i de Nacht Lieder git …?» De Hiob söll uf Gott warte; er macht, seit de Elihu, vili Wort ohni Erkänntnis."
+  },
+  "mode": "wisdom",
+  "voice": {
+   "speaker": "FIG-ELIHU",
+   "addressee": "FIG-HIOB"
+  },
+  "moments": [
+   {
+    "reference": "JOB.35.9-JOB.35.11",
+    "text_de": "Elihu sagt, dass die Leute unter der Unterdrückung schreien und keiner nach Gott fragt, der in der Nacht Lieder gibt.",
+    "reason_de": "Einwand gegen die Klage, Gott höre nicht (Kriterien 1 und 2).",
+    "keywords": [
+     "Unter all der Unterdrückung schreien die Leute",
+     "der in der Nacht Lieder gibt"
+    ]
+   },
+   {
+    "reference": "JOB.35.12-JOB.35.14",
+    "text_de": "Elihu sagt, dass Gott wegen des Hochmuts der Bösen nicht antwortet; Hiobs Rechtsfall liegt vor Gott, und Hiob soll warten.",
+    "reason_de": "Anwendung auf Hiob (Kriterien 1 und 2).",
+    "keywords": [
+     "er antwortet nicht, wegen des Hochmuts der Bösen",
+     "du sollst auf ihn warten"
+    ]
+   },
+   {
+    "reference": "JOB.35.15-JOB.35.16",
+    "text_de": "Elihu sagt, dass Hiob seinen Mund für nichts als Hauch aufreisst und ohne Erkenntnis viele Worte macht.",
+    "reason_de": "Schluss und Urteil Elihus (Kriterien 1 und 3).",
+    "keywords": [
+     "da reisst Hiob seinen Mund auf für nichts als Hauch",
+     "ohne Erkenntnis macht er viele Worte"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Dass Gott die Menschen mehr lehrt als die Tiere ([[JOB.35.11]]) – in der Struktur",
+   "Dass Gottes Zorn nicht straft ([[JOB.35.15]]) – in der Struktur; das Wort für «Torheit» ist unsicher"
+  ],
+  "persons": [
+   "FIG-ELIHU",
+   "FIG-HIOB"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "argument",
+     "subtype": "Schrei ohne Frage nach Gott – keine Antwort – warten – Vorwurf",
+     "range": "JOB.35.9-JOB.35.16",
+     "elements": [
+      {
+       "label": "Unter der Unterdrückung schreien die Leute",
+       "ref": "JOB.35.9",
+       "role": "Beobachtung"
+      },
+      {
+       "label": "Keiner hat gesagt: Wo ist Gott, der in der Nacht Lieder gibt und uns mehr lehrt als die Tiere?",
+       "ref": "JOB.35.10-JOB.35.11",
+       "role": "was fehlt"
+      },
+      {
+       "label": "Er antwortet nicht, wegen des Hochmuts der Bösen; auf Falschheit hört Gott nicht",
+       "ref": "JOB.35.12-JOB.35.13",
+       "role": "warum keine Antwort kommt"
+      },
+      {
+       "label": "Auch wenn du ihn nicht erblickst: Der Rechtsfall liegt vor ihm, du sollst auf ihn warten",
+       "ref": "JOB.35.14",
+       "role": "Anwendung auf Hiob"
+      },
+      {
+       "label": "Weil Gottes Zorn nicht straft, reisst Hiob seinen Mund auf für nichts als Hauch",
+       "ref": "JOB.35.15-JOB.35.16",
+       "role": "Vorwurf"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-ELIHU",
+        "to": "FIG-HIOB",
+        "refs": [
+         "JOB.35.9-JOB.35.14"
+        ]
+       },
+       {
+        "who": "FIG-ELIHU",
+        "note": "Hier spricht Elihu von Hiob in der dritten Person.",
+        "refs": [
+         "JOB.35.15-JOB.35.16"
+        ]
+       }
+      ],
+      "stance": [
+       {
+        "ref": "JOB.35.16",
+        "kind": "Vorwurf",
+        "note": "So urteilt Elihu über Hiob; der Erzähler sagt es nicht."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Hauch (הֶבֶל)",
+        "refs": [
+         "JOB.7.16",
+         "JOB.21.34",
+         "JOB.27.12",
+         "JOB.35.16"
+        ],
+        "role": "Hiob sagt es von seinen Tagen und von den Worten der Freunde, Elihu von Hiobs Worten"
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "JOB.30.20"
+        ],
+        "kind": "Vergleich",
+        "note": "Hiob hat zu Gott gesagt: «Ich rufe zu dir um Hilfe, und du antwortest mir nicht.»"
+       },
+       {
+        "refs": [
+         "JOB.23.8-JOB.23.9"
+        ],
+        "kind": "aufgenommen",
+        "note": "Hiob hat gesagt, dass er Gott nicht erblickt."
+       },
+       {
+        "refs": [
+         "JOB.38.2"
+        ],
+        "kind": "gleiche Worte",
+        "note": "JHWH fragt nach dem, der den Plan mit «Worten ohne Erkenntnis» verdunkelt."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    }
+   ]
+  }
+ },
+ {
+  "suffix": "JOB-035",
+  "level": "chapter",
+  "target": "SUM-CH-JOB-035",
+  "reference": "JOB.35.1-JOB.35.16",
+  "date": "2026-12-29",
+  "children": [
+   "JOB-035-001-008",
+   "JOB-035-009-016"
+  ],
+  "core_de": "Elihu sagt zu Hiob, dass Sünde und Gerechtigkeit Menschen treffen; Gott antwortet auf das Schreien der Unterdrückten nicht, wegen des Hochmuts der Bösen, und Hiob soll auf ihn warten.",
+  "gist_de": "Elihu fragt Hiob, was seine Sünde Gott antut und was seine Gerechtigkeit ihm gibt. Unterdrückte schreien, und Gott antwortet nicht, «wegen des Hochmuts der Bösen»; Hiob soll auf ihn warten, sagt Elihu.",
+  "gsw": {
+   "gist_de": "De Elihu fröget de Hiob, was sini Sünd Gott aatuet und was sini Grächtigkeit ihm git. Underdruckti schreied, und Gott antwortet nöd, «wäge em Hochmuet vo de Böse»; de Hiob söll uf ihn warte, seit de Elihu."
+  },
+  "mode": "wisdom",
+  "voice": {
+   "speaker": "FIG-ELIHU",
+   "addressee": "FIG-HIOB"
+  },
+  "moments": [
+   {
+    "reference": "JOB.35.2-JOB.35.7",
+    "text_de": "Elihu hält Hiob vor, er habe sich mehr im Recht genannt als Gott, und fragt, was Sünde oder Gerechtigkeit Gott antut oder gibt.",
+    "reason_de": "Streitpunkt und Antwort (Kriterien 1 und 2).",
+    "keywords": [
+     "Ich bin mehr im Recht als Gott",
+     "Wenn du gesündigt hast, was tust du ihm an"
+    ]
+   },
+   {
+    "reference": "JOB.35.9-JOB.35.14",
+    "text_de": "Elihu sagt, dass Gott wegen des Hochmuts der Bösen nicht antwortet und dass Hiob auf ihn warten soll.",
+    "reason_de": "Elihus Erklärung zu Gottes Schweigen (Kriterien 1 und 2).",
+    "keywords": [
+     "er antwortet nicht, wegen des Hochmuts der Bösen",
+     "du sollst auf ihn warten"
+    ]
+   },
+   {
+    "reference": "JOB.35.16",
+    "text_de": "Elihu sagt, dass Hiob ohne Erkenntnis viele Worte macht.",
+    "reason_de": "Schluss der Rede (Kriterium 3).",
+    "keywords": [
+     "ohne Erkenntnis macht er viele Worte"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Gott, der in der Nacht Lieder gibt und mehr lehrt als die Tiere ([[JOB.35.10-JOB.35.11]]) – im Abschnitt"
+  ],
+  "persons": [
+   "FIG-ELIHU",
+   "FIG-HIOB"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "argument",
+     "subtype": "Zwei Einwände gegen Hiob",
+     "range": "JOB.35.1-JOB.35.16",
+     "elements": [
+      {
+       "label": "Wenn du gesündigt hast oder im Recht bist: Was macht es Gott aus? Es trifft Menschen",
+       "ref": "JOB.35.1-JOB.35.8",
+       "role": "zu Hiobs Frage nach dem Nutzen"
+      },
+      {
+       "label": "Unterdrückte schreien, und Gott antwortet nicht, wegen des Hochmuts der Bösen; du sollst auf ihn warten",
+       "ref": "JOB.35.9-JOB.35.16",
+       "role": "zum Schrei ohne Antwort"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-ELIHU",
+        "to": "FIG-HIOB",
+        "note": "Elihus dritte Rede.",
+        "refs": [
+         "JOB.35.2-JOB.35.14"
+        ]
+       },
+       {
+        "who": "FIG-ELIHU",
+        "refs": [
+         "JOB.35.15-JOB.35.16"
+        ]
+       }
+      ],
+      "crossref": [
+       {
+        "refs": [
+         "JOB.7.20",
+         "JOB.30.20"
+        ],
+        "kind": "aufgenommen",
+        "note": "Hiob hat gefragt, was seine Sünde Gott antut, und geklagt, dass Gott nicht antwortet."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    }
+   ]
+  }
+ }
+]
