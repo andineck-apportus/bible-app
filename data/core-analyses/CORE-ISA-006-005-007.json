@@ -1,0 +1,168 @@
+{
+ "id": "CORE-ISA-006-005-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ISA.6.5-ISA.6.7",
+ "target": "TU-ISA-006-005-007",
+ "core_de": "Jesaja ruft «Weh mir!», denn er ist ein Mann mit unreinen Lippen und hat den König, JHWH der Heerscharen, gesehen; einer der Serafim berührt seinen Mund mit einer glühenden Kohle vom Altar und sagt, dass seine Schuld weg und seine Sünde gesühnt ist.",
+ "gist_de": "Jesaja ruft: «Weh mir!», denn seine Lippen sind unrein; ein Seraf berührt seinen Mund mit einer glühenden Kohle und sagt: «Deine Schuld ist weg, und deine Sünde ist gesühnt.»",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "FIG-JESAJA"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "reversal",
+    "subtype": "verloren – berührt – gesühnt",
+    "range": "ISA.6.5-ISA.6.7",
+    "elements": [
+     {
+      "label": "«Weh mir! Denn ich bin verloren.»",
+      "ref": "ISA.6.5",
+      "role": "Not",
+      "child": "s2"
+     },
+     {
+      "label": "Einer von den Serafim fliegt zu ihm, in der Hand eine glühende Kohle, mit einer Zange vom Altar genommen",
+      "ref": "ISA.6.6",
+      "role": "Wende"
+     },
+     {
+      "label": "Er berührt damit seinen Mund",
+      "ref": "ISA.6.7",
+      "role": "Wende"
+     },
+     {
+      "label": "«Deine Schuld ist weg, und deine Sünde ist gesühnt.»",
+      "ref": "ISA.6.7",
+      "role": "Zuspruch"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-JESAJA",
+       "refs": [
+        "ISA.6.5"
+       ]
+      },
+      {
+       "who": "FIG-SERAFIM",
+       "to": "FIG-JESAJA",
+       "refs": [
+        "ISA.6.7"
+       ]
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Lippen",
+       "refs": [
+        "ISA.6.5",
+        "ISA.6.7"
+       ],
+       "role": "unrein (6,5), berührt (6,7)"
+      },
+      {
+       "word": "sehen",
+       "refs": [
+        "ISA.6.1",
+        "ISA.6.5",
+        "ISA.6.9",
+        "ISA.6.10"
+       ],
+       "role": "Jesaja hat den Herrn gesehen (6,1.5); das Volk soll sehen und nicht erkennen (6,9)"
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "dreimal «denn»",
+    "range": "ISA.6.5",
+    "elements": [
+     {
+      "label": "Ich bin ein Mann mit unreinen Lippen",
+      "ref": "ISA.6.5",
+      "role": "Grund 1"
+     },
+     {
+      "label": "Ich wohne mitten in einem Volk mit unreinen Lippen",
+      "ref": "ISA.6.5",
+      "role": "Grund 2"
+     },
+     {
+      "label": "Meine Augen haben den König, JHWH der Heerscharen, gesehen",
+      "ref": "ISA.6.5",
+      "role": "Grund 3"
+     }
+    ],
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ISA.6.5",
+   "text_de": "Jesaja sagt: «Weh mir! Denn ich bin verloren.» Er hat unreine Lippen, wohnt mitten in einem Volk mit unreinen Lippen und hat den König, JHWH der Heerscharen, gesehen.",
+   "reason_de": "Anfang (Kriterium 3): Jesajas Antwort auf die Schau.",
+   "keywords": [
+    "ein Mann mit unreinen Lippen",
+    "JHWH der Heerscharen, gesehen"
+   ]
+  },
+  {
+   "reference": "ISA.6.6-ISA.6.7",
+   "text_de": "Einer von den Serafim fliegt mit einer glühenden Kohle vom Altar zu ihm, berührt seinen Mund und sagt: «Deine Schuld ist weg, und deine Sünde ist gesühnt.»",
+   "reason_de": "Wendepunkt (Kriterium 2) und Erkennungsmoment (Kriterium 4).",
+   "keywords": [
+    "eine glühende Kohle",
+    "deine Schuld ist weg"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Zange (6,6) – in structure s1"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-JESAJA",
+  "FIG-SERAFIM"
+ ],
+ "places": [
+  "FIG-ORT-TEMPEL-SALOMOS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ISA.6.5-ISA.6.7",
+   "fingerprint": "9470b92e06be201f"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "places": [
+     "FIG-ORT-TEMPEL"
+    ]
+   }
+  }
+ ]
+}
