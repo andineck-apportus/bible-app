@@ -11,6 +11,7 @@
 - **Menschen, Gruppen, Wesen und Orte:** 41 neue Einträge, mit den Kernanalysen verknüpft, zum Beispiel Ebed-Melech, die Rechabiter, Johanan, der Wachthof und die Zisterne Malkijas. Bestehende sind um Jeremia ergänzt, etwa Gedalja, Ismael und Nebusaradan. Der Stammbaum ordnet auch die Kapitel 29–52 dem König zu, den der Text nennt.
 - **Jeremia 1–28 überarbeitet:** Die Mundart folgt im ganzen Buch derselben Schreibweise. In [[JER.27.9]] stehen die Worte der Propheten jetzt als wörtliche Rede, in [[JER.5.7]] steht nach der Regel zu «Hure» und «Prostituierte» jetzt «Prostituierte».
 - **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 287 Verse mit JHWH in Jeremia 29–52. «Den Herrn JHWH» wird zu «Gott den HERRN».
+- **Ladegrösse:** Das Verzeichnis der App wächst mit jedem Buch; die erste Ansicht von Markus 4 lädt jetzt 361 kB. Die Grenze der Prüfung liegt neu bei 375 statt 360 kB ([PAKETE.md](docs/PAKETE.md)).
 - Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu Jeremia fehlen noch.
 
 ## v1.65 — 2026-12-31 — Hesekiel übersetzt
