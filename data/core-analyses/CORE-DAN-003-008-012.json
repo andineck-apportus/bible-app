@@ -1,0 +1,255 @@
+{
+ "id": "CORE-DAN-003-008-012",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "DAN.3.8-DAN.3.12",
+ "target": "TU-DAN-003-008-012",
+ "core_de": "Chaldäische Männer verklagen bei König Nebukadnezzar die jüdischen Männer Schadrach, Meschach und Abed-Nego: Sie dienen seinen Göttern nicht und beten das goldene Standbild nicht an.",
+ "gist_de": "Chaldäische Männer verklagen die Juden bei König Nebukadnezzar: Schadrach, Meschach und Abed-Nego dienen seinen Göttern nicht und beten das goldene Standbild nicht an.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftritt – Befehl – Anklage",
+    "range": "DAN.3.8-DAN.3.12",
+    "elements": [
+     {
+      "label": "Chaldäische Männer kommen herbei und verklagen die Juden",
+      "ref": "DAN.3.8",
+      "role": "Auftritt"
+     },
+     {
+      "label": "Sie erinnern den König an seinen Befehl: Wer nicht niederfällt und anbetet, wird in den brennenden Feuerofen geworfen",
+      "ref": "DAN.3.9-DAN.3.11",
+      "role": "Berufung auf den Befehl"
+     },
+     {
+      "label": "Sie klagen Schadrach, Meschach und Abed-Nego an, die der König über die Verwaltung der Provinz Babylon eingesetzt hat",
+      "ref": "DAN.3.12",
+      "role": "Anklage",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "chaldäische Männer",
+       "to": "FIG-NEBUKADNEZZAR",
+       "refs": [
+        "DAN.3.9-DAN.3.12"
+       ]
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "DAN.3.8",
+       "note": "Gemeint sein können Leute aus dem Volk der Chaldäer oder die Gelehrten, die in [[DAN.2.2]] so heissen."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "DAN.2.49"
+       ],
+       "kind": "Vorgeschichte",
+       "note": "Dort setzt der König die drei auf Daniels Bitte ein."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Drei Vorwürfe",
+    "range": "DAN.3.12",
+    "elements": [
+     {
+      "label": "Sie haben nicht auf den König geachtet",
+      "ref": "DAN.3.12",
+      "role": "erster Vorwurf"
+     },
+     {
+      "label": "Sie dienen seinen Göttern nicht",
+      "ref": "DAN.3.12",
+      "role": "zweiter Vorwurf"
+     },
+     {
+      "label": "Sie beten das goldene Standbild nicht an",
+      "ref": "DAN.3.12",
+      "role": "dritter Vorwurf"
+     }
+    ],
+    "features": {
+     "stance": [
+      {
+       "ref": "DAN.3.12",
+       "note": "So sagen es die Ankläger. In Vers 18 sagen die drei selbst, dass sie den Göttern nicht dienen und das Standbild nicht anbeten."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "DAN.3.8",
+   "text_de": "Chaldäische Männer kommen herbei und verklagen die Juden.",
+   "reason_de": "Auslöser des Konflikts (Kriterium 3).",
+   "keywords": [
+    "verklagten die Juden"
+   ]
+  },
+  {
+   "reference": "DAN.3.12",
+   "text_de": "Schadrach, Meschach und Abed-Nego dienen den Göttern des Königs nicht und beten das Standbild nicht an.",
+   "reason_de": "Anklage, um die es im Kapitel geht (Kriterien 1 und 2).",
+   "keywords": [
+    "Deinen Göttern dienen sie nicht",
+    "beten sie nicht an"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der wiederholte Wortlaut des Befehls (3,10–11) – im Aufbau knapp"
+ ],
+ "persons": [
+  "FIG-NEBUKADNEZZAR",
+  "FIG-CHALDAEISCHE-MAENNER",
+  "FIG-DREI-FREUNDE-DANIELS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "DAN.3.8-DAN.3.12",
+   "fingerprint": "e76bc4d66a740a51"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Auftritt, Berufung auf den Befehl und die drei Vorwürfe gegen 3,8–12 geprüft; die Vorwürfe bleiben die der Ankläger. Wer «chaldäische Männer» genau sind, bleibt offen. Hochdeutsch und Züritüütsch danach in einem eigenen Durchgang sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung: Sprecher an den Anfang gestellt, weil «sagen sie: Sie …» die Angeklagten meinen konnte (beide Sprachen)"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-NEBUKADNEZZAR"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Auftritt – Befehl – Anklage",
+       "range": "DAN.3.8-DAN.3.12",
+       "elements": [
+        {
+         "label": "Chaldäische Männer kommen herbei und verklagen die Juden",
+         "ref": "DAN.3.8",
+         "role": "Auftritt"
+        },
+        {
+         "label": "Sie erinnern den König an seinen Befehl: Wer nicht niederfällt und anbetet, wird in den brennenden Feuerofen geworfen",
+         "ref": "DAN.3.9-DAN.3.11",
+         "role": "Berufung auf den Befehl"
+        },
+        {
+         "label": "Sie sagen, was Schadrach, Meschach und Abed-Nego tun, die der König über die Verwaltung der Provinz eingesetzt hat",
+         "ref": "DAN.3.12",
+         "role": "Anklage",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "chaldäische Männer",
+          "to": "FIG-NEBUKADNEZZAR",
+          "refs": [
+           "DAN.3.9-DAN.3.12"
+          ]
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "DAN.3.8",
+          "note": "Gemeint sein können Leute aus dem Volk der Chaldäer oder die Gelehrten, die in [[DAN.2.2]] so heissen."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "DAN.2.49"
+          ],
+          "kind": "Vorgeschichte",
+          "note": "Dort setzt der König die drei auf Daniels Bitte ein."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Drei Vorwürfe",
+       "range": "DAN.3.12",
+       "elements": [
+        {
+         "label": "Sie haben nicht auf den König geachtet",
+         "ref": "DAN.3.12",
+         "role": "erster Vorwurf"
+        },
+        {
+         "label": "Sie dienen seinen Göttern nicht",
+         "ref": "DAN.3.12",
+         "role": "zweiter Vorwurf"
+        },
+        {
+         "label": "Sie beten das goldene Standbild nicht an",
+         "ref": "DAN.3.12",
+         "role": "dritter Vorwurf"
+        }
+       ],
+       "features": {
+        "stance": [
+         {
+          "ref": "DAN.3.12",
+          "note": "So sagen es die Ankläger. In Vers 18 sagen die drei selbst, dass sie den Göttern nicht dienen und das Standbild nicht anbeten."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

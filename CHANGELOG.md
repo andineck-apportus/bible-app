@@ -2,6 +2,18 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.63 — 2026-12-31 — Daniel, Hosea und Joel übersetzt
+
+- **Daniel, Hosea und Joel aus dem Hebräischen und Aramäischen übersetzt**, in Hochdeutsch und Züritüütsch: 627 Verse in 102 Abschnitten, mit Wortzuordnung, 615 Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Die App zeigt alle drei Bücher.
+- **Die Bücher des Zwölfprophetenbuchs folgen gemeinsamen Regeln:** «Tag JHWHs», «umkehren», «Treue», «Spruch JHWHs» und weitere Leitwörter heissen überall gleich. Wo zwei Bücher denselben Satz haben, steht derselbe Wortlaut.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen und dem aramäischen Text; nur in [[HOS.13.10]] und [[HOS.13.15]] folgt er dem UBS-Bericht, der dort eine andere Lesart vorzieht. 82 Entscheide nennen eine andere Lesart oder Deutung mit Bewertung, 68 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Offenes bleibt offen:** Der Text nennt die Könige in [[DAN.11.2-DAN.11.45]] nicht mit Namen, sagt nicht, ob die Frau in [[HOS.3.1]] Gomer ist, und lässt offen, ob das Volk in [[JOL.2.2-JOL.2.11]] Heuschrecken oder Soldaten sind. Lesetext und Zusammenfassungen entscheiden das nicht; die Deutungen stehen in der Kernanalyse.
+- **Verszählung:** In Daniel 4–6, Hosea 1–2 und 11–14 sowie Joel 2–3 zählen hebräische und viele deutsche Ausgaben anders. Die Kernanalysen weisen darauf hin. Alle Verweise anderer Bücher auf Daniel, Hosea und Joel sind durchgesehen und folgen der Zählung der App.
+- **Zitate angeglichen:** Wo andere Bücher diese drei zitieren, steht jetzt der übersetzte Wortlaut: Hintergrund zu Matthäus ([[DAN.12.12]]), Entscheide zu [[MAT.23.23]], [[ACT.2.20]], [[ROM.9.25]] und Jona 4, Kernanalysen zu Jona 3–4. Die Lesetexte sind unverändert, frühere Fassungen im Archiv.
+- **Menschen, Gruppen, Wesen und Orte:** 55 neue Einträge, mit den Kernanalysen verknüpft, zum Beispiel Belschazzar, der Mann in Leinen, die vier Tiere, Hoseas Vater Beeri und Joels Vater Petuël. Wen der Text nicht benennt, der heisst nach dem, was dasteht.
+- **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 72 Verse mit JHWH in diesen drei Büchern.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu den drei Büchern fehlen noch.
+
 ## v1.62 — 2026-12-31 — Ein Link zeigt genau seine Stelle
 
 - **Eine geöffnete Stelle gilt, bis ein Mensch scrollt** (Auftrag Andi Neck). Die App unterscheidet jetzt, ob jemand scrollt (Rad, Finger, Taste, Rollbalken) oder ob sich die Seite von selbst verschiebt. Ohne Mensch rückt sie die Stelle wieder an ihren Platz, und die Adresse bleibt.
