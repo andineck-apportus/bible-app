@@ -16,6 +16,18 @@
 - **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 399 Verse mit JHWH in Hesekiel.
 - Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu Hesekiel fehlen noch.
 
+## v1.64 — 2026-12-31 — Jesaja übersetzt
+
+- **Das ganze Buch Jesaja aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1292 Verse in 200 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und für das ganze Buch.
+- **Offenes bleibt offen:** Wer der Knecht ist ([[ISA.42.1]], [[ISA.49.1-ISA.49.6]], [[ISA.52.13-ISA.53.12]]), wer das Kind ([[ISA.9.6]]) und der Sohn der jungen Frau ([[ISA.7.14]]), sagt der Text nicht; die Möglichkeiten stehen im Entscheid beim Vers oder als Deutung in der Kernanalyse, nicht in Titel und Zusammenfassung. Dasselbe gilt für die Frage, ob das ganze Buch von Jesaja stammt.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 252 Entscheide nennen eine gut begründete andere Lesart oder Deutung mit Bewertung, 80 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Gleicher Wortlaut:** [[ISA.36.1-ISA.39.8]] und [[2KI.18.13-2KI.20.19]] lauten gleich, wo der hebräische Text gleich ist; Unterschiede stehen im Entscheid. Dasselbe gilt für Kehrverse und für Sätze, die im Buch zweimal vorkommen (zum Beispiel [[ISA.35.10]] und [[ISA.51.11]]), und für Wendungen, die Jesaja mit Hosea und Joel teilt ([[ISA.1.1]], [[ISA.13.6]]).
+- **Menschen, Gruppen, Wesen und Orte:** 54 neue Einträge, mit den Kernanalysen verknüpft, zum Beispiel Immanuel, die Serafim, Schebna, Eljakim, die Tochter Zion, der Freudenbote, Sargon und Tarschisch. Bestehende sind um Jesaja ergänzt, darunter Kyrus, Merodach-Baladan, Leviatan und Rahab.
+- **Stammbaum:** Wer zuerst bei Jesaja vorkommt, steht beim König, den der Text für dieses Kapitel nennt (Usija, Ahas, Hiskija), sonst beim Propheten.
+- **Schnittstelle:** Der Fall des Gottesnamens («der HERR», «des HERRN» …) steht auch für die 394 Verse mit JHWH in Jesaja.
+- **Verweise anderer Bücher auf Jesaja** sind am übersetzten Text nachgelesen. Berichtigt: eine Versangabe nach hebräischer Zählung (jetzt [[ISA.64.8]]) und zwei Zitate ([[ISA.38.10]], [[ISA.53.12]]).
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu Jesaja fehlen noch.
+
 ## v1.63 — 2026-12-31 — Daniel, Hosea und Joel übersetzt
 
 - **Daniel, Hosea und Joel aus dem Hebräischen und Aramäischen übersetzt**, in Hochdeutsch und Züritüütsch: 627 Verse in 102 Abschnitten, mit Wortzuordnung, 615 Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Die App zeigt alle drei Bücher.

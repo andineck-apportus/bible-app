@@ -1,0 +1,261 @@
+{
+ "id": "CORE-ISA-037-001-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ISA.37.1-ISA.37.7",
+ "target": "TU-ISA-037-001-007",
+ "core_de": "König Hiskija hört die Worte des Rabschake, zerreisst seine Kleider und lässt den Propheten Jesaja um ein Gebet für den Rest bitten; Jesaja antwortet mit einem Wort JHWHs: Hiskija soll sich nicht fürchten, der König von Assyrien wird in sein Land zurückkehren und dort durch das Schwert fallen.",
+ "gist_de": "König Hiskija zerreisst seine Kleider und lässt den Propheten Jesaja um ein Gebet für den Rest bitten. JHWH lässt ihm durch Jesaja sagen, er solle sich nicht fürchten: Der König von Assyrien werde in sein Land zurückkehren und dort durch das Schwert fallen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Trauer – Botschaft – Antwort",
+    "range": "ISA.37.1-ISA.37.7",
+    "elements": [
+     {
+      "label": "Hiskija hört die Worte, zerreisst seine Kleider, hüllt sich in Sacktuch und geht in das Haus JHWHs",
+      "ref": "ISA.37.1",
+      "role": "Trauer",
+      "links": [
+       "ISA.36.22"
+      ]
+     },
+     {
+      "label": "Er schickt Eljakim, den Palastvorsteher, Schebna, den Schreiber, und die Ältesten der Priester zu Jesaja",
+      "ref": "ISA.37.2",
+      "role": "Boten"
+     },
+     {
+      "label": "Hiskijas Botschaft an Jesaja",
+      "ref": "ISA.37.3-ISA.37.4",
+      "role": "Bitte",
+      "child": "s2"
+     },
+     {
+      "label": "Jesajas Antwort: ein Wort JHWHs für Hiskija",
+      "ref": "ISA.37.5-ISA.37.7",
+      "role": "Antwort",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Hiskija (durch Boten)",
+       "to": "Jesaja",
+       "refs": [
+        "ISA.37.3-ISA.37.4"
+       ]
+      },
+      {
+       "who": "JHWH (durch Jesaja)",
+       "to": "Hiskija",
+       "refs": [
+        "ISA.37.6-ISA.37.7"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2KI.19.1-2KI.19.7"
+       ],
+       "kind": "gleiche Erzählung",
+       "note": "Fast wörtlich gleich."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "argument",
+    "subtype": "Not → Hoffnung → Bitte",
+    "range": "ISA.37.3-ISA.37.4",
+    "elements": [
+     {
+      "label": "Dieser Tag ist ein Tag der Not und der Strafe und der Schande",
+      "ref": "ISA.37.3",
+      "role": "Not"
+     },
+     {
+      "label": "Bild: Die Kinder sind bis an den Muttermund gekommen, und zum Gebären fehlt die Kraft",
+      "ref": "ISA.37.3",
+      "role": "Bild"
+     },
+     {
+      "label": "Vielleicht hört JHWH die Worte des Rabschake, den der König von Assyrien geschickt hat, um den lebendigen Gott zu verhöhnen, und bestraft ihn dafür",
+      "ref": "ISA.37.4",
+      "role": "Hoffnung",
+      "links": [
+       "ISA.37.17"
+      ]
+     },
+     {
+      "label": "Sprich ein Gebet für den Rest, der noch da ist",
+      "ref": "ISA.37.4",
+      "role": "Bitte",
+      "links": [
+       "ISA.37.32"
+      ]
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "refs": [
+        "ISA.37.4"
+       ],
+       "kind": "Vermutung",
+       "note": "«Vielleicht hört JHWH …»: eine Hoffnung Hiskijas, keine Zusage."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "verhöhnen",
+       "refs": [
+        "ISA.37.4",
+        "ISA.37.17",
+        "ISA.37.23",
+        "ISA.37.24"
+       ],
+       "role": "in Hiskijas Botschaft, in seinem Gebet und zweimal in der Antwort JHWHs"
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "series",
+    "subtype": "Zuspruch und Ankündigungen",
+    "range": "ISA.37.6-ISA.37.7",
+    "elements": [
+     {
+      "label": "Fürchte dich nicht vor den Worten, mit denen die Diener des Königs von Assyrien JHWH gelästert haben",
+      "ref": "ISA.37.6",
+      "role": "Zuspruch"
+     },
+     {
+      "label": "JHWH legt einen Geist in den König von Assyrien",
+      "ref": "ISA.37.7",
+      "role": "Ankündigung"
+     },
+     {
+      "label": "Er wird eine Nachricht hören und in sein Land zurückkehren",
+      "ref": "ISA.37.7",
+      "role": "Ankündigung",
+      "links": [
+       "ISA.37.37"
+      ]
+     },
+     {
+      "label": "JHWH wird ihn in seinem Land durch das Schwert fallen lassen",
+      "ref": "ISA.37.7",
+      "role": "Ankündigung",
+      "links": [
+       "ISA.37.38"
+      ]
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "refs": [
+        "ISA.37.7"
+       ],
+       "kind": "Ankündigung",
+       "note": "Rückkehr und Tod Sanheribs erzählt [[ISA.37.37-ISA.37.38]]."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ISA.37.7",
+       "note": "Was für ein Geist und was für eine Nachricht gemeint sind, sagt der Text nicht."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ISA.37.1-ISA.37.2",
+   "text_de": "Hiskija zerreisst seine Kleider, geht in das Haus JHWHs und schickt Eljakim, Schebna und die Ältesten der Priester zu Jesaja.",
+   "reason_de": "Anfang des Bogens: Hiskijas Antwort auf die Drohung (Kriterium 3).",
+   "keywords": [
+    "Er zerriss seine Kleider",
+    "ging in das Haus JHWHs",
+    "zum Propheten Jesaja"
+   ]
+  },
+  {
+   "reference": "ISA.37.3-ISA.37.4",
+   "text_de": "Hiskija lässt Jesaja sagen, dieser Tag sei ein Tag der Not; vielleicht hört JHWH die Worte, mit denen der lebendige Gott verhöhnt wird, und Jesaja soll für den Rest beten.",
+   "reason_de": "Die Bitte, auf die alles Weitere antwortet (Kriterien 1 und 2).",
+   "keywords": [
+    "ein Tag der Not",
+    "Vielleicht hört JHWH",
+    "ein Gebet für den Rest"
+   ]
+  },
+  {
+   "reference": "ISA.37.5-ISA.37.7",
+   "text_de": "Jesaja lässt Hiskija als Wort JHWHs ausrichten, er solle sich nicht fürchten; der König von Assyrien wird in sein Land zurückkehren und dort durch das Schwert fallen.",
+   "reason_de": "Trägt die Kernaussage; die Ankündigung bestimmt den Rest des Kapitels (Kriterien 1 und 2).",
+   "keywords": [
+    "Fürchte dich nicht",
+    "in sein Land zurückkehren",
+    "durch das Schwert fallen"
+   ],
+   "mode": "prophecy"
+  }
+ ],
+ "omitted_de": [
+  "Die Ämter Eljakims und Schebnas (37,2) – in der Struktur (s1)",
+  "Das Bild von der Geburt, zu der die Kraft fehlt (37,3) – in der Struktur (s2)"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-HISKIJA",
+  "FIG-JESAJA",
+  "FIG-ELJAKIM-SCHEBNA-JOACH"
+ ],
+ "places": [
+  "FIG-ORT-TEMPEL-SALOMOS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ISA.37.1-ISA.37.7",
+   "fingerprint": "3c584ea6cbd3a643"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Trauer, Sendung zu Jesaja, Bitte um Gebet und Antwort an 37,1–7 geprüft; die indirekte Rede ist richtig zugeordnet.",
+  "changes_de": [
+   "Zusammenfassung in Züritüütsch: Reihenfolge der Fürwörter berichtigt.",
+   "Nach der Prüfung: Menschen, Gruppen und Orte ergänzt verknüpft; Inhalt unverändert."
+  ]
+ }
+}

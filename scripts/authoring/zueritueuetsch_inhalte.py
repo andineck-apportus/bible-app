@@ -102,7 +102,7 @@ I18N = {
                 "text_de": "S griechisch Wort für Hüüchler hät ursprünglich Schauspiler uf de Büni bezeichnet. D «Chammer» isch e Vorrats- oder Inneruum gsii, i eifache Hüüser oft de einzig Ruum ohni Fänschter und mit Tür. I heidnische Gebät hät me d Gottheite mit vilne Näme und Biiname aagrüeft, damit me di richtig Aared troffe hät und erhört worde isch (vgl. 1 Kön 18,26).",
                 "terms": ["Schauspiler, Hüüchler", "Vorratsruum, Chammer", "plappere, läär Wort mache"]},
  "BG-LP-0004": {"topic_de": "Gott als Vatter aarede",
-                "text_de": "Au d hebräisch Bible und jüdischi Gebät nänned Gott Vatter (Jes 63,16; 64,7; Sir 23,1). Dass Jesus Gott ganz direkt mit «Vatter» aaredt, uf Aramäisch «Abba» (Mk 14,36), und sini Jünger dezue aaleitet, wird oft als bsunders vertrout beschribe. S früeje Chrischtetum hät s aramäisch Wort sogar i griechische Brief bhalte (Röm 8,15; Gal 4,6).",
+                "text_de": "Au d hebräisch Bible und jüdischi Gebät nänned Gott Vatter (Jes 63,16; 64,8; Sir 23,1). Dass Jesus Gott ganz direkt mit «Vatter» aaredt, uf Aramäisch «Abba» (Mk 14,36), und sini Jünger dezue aaleitet, wird oft als bsunders vertrout beschribe. S früeje Chrischtetum hät s aramäisch Wort sogar i griechische Brief bhalte (Röm 8,15; Gal 4,6).",
                 "uncertain_de": "Di verbreiteti Erkläärig, «Abba» seig d Chindersprach «Papi», gilt hüt als übertribe; s Wort händ au Erwachseni gägenüber irem Vatter bruucht.",
                 "terms": ["Vatter", "Vatter"]},
  "BG-LP-0005": {"topic_de": "De Name heilige",

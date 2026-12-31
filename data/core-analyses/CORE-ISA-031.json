@@ -1,0 +1,187 @@
+{
+ "id": "CORE-ISA-031",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "ISA.31.1-ISA.31.9",
+ "target": "SUM-CH-ISA-031",
+ "children": [
+  "CORE-ISA-031-001-003",
+  "CORE-ISA-031-004-009"
+ ],
+ "core_de": "Wehe denen, die in Ägypten Hilfe suchen und JHWH nicht befragen: Ägypten ist Mensch und nicht Gott. JHWH der Heerscharen wird auf den Berg Zion herabkommen und Jerusalem beschützen, und Assyrien wird fallen durch ein Schwert, nicht von einem Menschen.",
+ "gist_de": "Ein Weheruf gilt denen, die in Ägypten Hilfe suchen und JHWH nicht befragen; Ägypten ist Mensch und nicht Gott. JHWH der Heerscharen wird Jerusalem beschützen, und Assyrien wird fallen durch ein Schwert, nicht von einem Menschen.",
+ "mode": "prophecy",
+ "voice": {
+  "speaker": "JHWH in 31,4–5 («so hat JHWH zu mir gesagt») und 31,8–9 («Spruch JHWHs»); sonst nennt der Text keinen Sprecher",
+  "addressee": "die Israeliten («ihr») in 31,6–7"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Weheruf – Schutz – Aufruf – Assyrien",
+    "range": "ISA.31.1-ISA.31.9",
+    "elements": [
+     {
+      "label": "Wehe denen, die nach Ägypten hinabziehen, um Hilfe zu finden; Ägypten ist Mensch und nicht Gott",
+      "ref": "ISA.31.1-ISA.31.3",
+      "role": "Weheruf",
+      "child": "s2"
+     },
+     {
+      "label": "JHWH der Heerscharen wird herabkommen und Jerusalem beschützen",
+      "ref": "ISA.31.4-ISA.31.5",
+      "role": "Schutz"
+     },
+     {
+      "label": "Kehrt um, ihr Israeliten; jeder wird seine Götzen verwerfen",
+      "ref": "ISA.31.6-ISA.31.7",
+      "role": "Aufruf"
+     },
+     {
+      "label": "Assyrien wird fallen, und seine Fürsten werden erschrecken",
+      "ref": "ISA.31.8-ISA.31.9",
+      "role": "Assyrien"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "Mensch",
+       "refs": [
+        "ISA.31.3",
+        "ISA.31.8"
+       ],
+       "role": "Ägypten ist Mensch (31,3), das Schwert gegen Assyrien ist nicht von einem Menschen (31,8)"
+      },
+      {
+       "word": "fallen",
+       "refs": [
+        "ISA.31.3",
+        "ISA.31.8"
+       ],
+       "role": "wem Ägypten hilft (31,3) und Assyrien (31,8)"
+      }
+     ],
+     "modality": [
+      {
+       "refs": [
+        "ISA.31.2-ISA.31.5",
+        "ISA.31.7-ISA.31.9"
+       ],
+       "kind": "Ankündigung"
+      },
+      {
+       "refs": [
+        "ISA.31.6"
+       ],
+       "kind": "Aufforderung"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "ISA.30.1",
+       "kind": "ähnlicher Weheruf",
+       "note": "[[ISA.30.1-ISA.30.7]] redet ebenfalls von der Hilfe Ägyptens, [[ISA.30.27-ISA.30.33]] vom Schrecken Assyriens."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Ägypten ↔ JHWH",
+    "range": "ISA.31.1-ISA.31.8",
+    "elements": [
+     {
+      "label": "Wer hilft, wird stolpern, und wem geholfen wird, der wird fallen ↔ JHWH wird Jerusalem beschützen, entreissen und befreien",
+      "ref": "ISA.31.3",
+      "role": "Hilfe",
+      "links": [
+       "ISA.31.5"
+      ]
+     },
+     {
+      "label": "Ägypten ist Mensch und nicht Gott ↔ Assyrien wird fallen durch ein Schwert, nicht von einem Menschen",
+      "ref": "ISA.31.3",
+      "role": "Mensch",
+      "links": [
+       "ISA.31.8"
+      ]
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ISA.31.1-ISA.31.3",
+   "text_de": "Wehe denen, die nach Ägypten hinabziehen, um Hilfe zu finden, und JHWH nicht befragen; Ägypten ist Mensch und nicht Gott.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1); aus dem Abschnitt [[ISA.31.1-ISA.31.3]].",
+   "keywords": [
+    "die nach Ägypten hinabziehen, um Hilfe zu finden",
+    "Ägypten ist Mensch und nicht Gott"
+   ]
+  },
+  {
+   "reference": "ISA.31.4-ISA.31.5",
+   "text_de": "JHWH der Heerscharen wird auf den Berg Zion herabkommen und Jerusalem beschützen wie fliegende Vögel.",
+   "reason_de": "Wendepunkt (Kriterium 2); aus dem Abschnitt [[ISA.31.4-ISA.31.9]].",
+   "keywords": [
+    "Wie fliegende Vögel",
+    "Jerusalem beschützen"
+   ]
+  },
+  {
+   "reference": "ISA.31.6-ISA.31.9",
+   "text_de": "Die Israeliten sollen umkehren, und Assyrien wird fallen durch ein Schwert, nicht von einem Menschen.",
+   "reason_de": "Aufruf und Ausgang (Kriterien 2 und 3); aus dem Abschnitt [[ISA.31.4-ISA.31.9]].",
+   "keywords": [
+    "Kehrt um zu dem",
+    "Und Assyrien wird fallen durch ein Schwert"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass JHWH weise ist und gegen das Haus der Übeltäter aufstehen wird (31,2) – im Abschnitt [[ISA.31.1-ISA.31.3]]",
+  "Die Götzen aus Silber und Gold (31,7) – im Abschnitt [[ISA.31.4-ISA.31.9]]"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [
+  "FIG-ORT-AEGYPTEN",
+  "FIG-ORT-JERUSALEM",
+  "FIG-ORT-ZION"
+ ],
+ "basis": [
+  {
+   "record": "CORE-ISA-031-001-003",
+   "fingerprint": "fae2df61894c382f"
+  },
+  {
+   "record": "CORE-ISA-031-004-009",
+   "fingerprint": "6fd9276b07628d70"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Hauptaussage und beide Abschnitte an Kapitel 31 geprüft.",
+  "changes_de": []
+ }
+}

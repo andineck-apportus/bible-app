@@ -1,0 +1,269 @@
+{
+ "id": "CORE-ISA-038-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ISA.38.1-ISA.38.8",
+ "target": "TU-ISA-038-001-008",
+ "core_de": "Jesaja sagt dem todkranken Hiskija als Wort JHWHs, dass er sterben wird. Hiskija betet und weint, und JHWH lässt ihm durch Jesaja sagen, dass er sein Gebet gehört hat, seinen Tagen fünfzehn Jahre hinzufügt und ihn und die Stadt aus der Hand des Königs von Assyrien retten wird; als Zeichen geht die Sonne zehn Stufen zurück.",
+ "gist_de": "Hiskija ist todkrank, betet zu JHWH und weint. JHWH lässt ihm durch Jesaja sagen, er habe sein Gebet gehört, füge seinen Tagen fünfzehn Jahre hinzu und werde ihn und die Stadt aus der Hand des Königs von Assyrien retten.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Ankündigung des Todes – Gebet – Zusage – Zeichen",
+    "range": "ISA.38.1-ISA.38.8",
+    "elements": [
+     {
+      "label": "Hiskija wird todkrank; Jesaja sagt als Wort JHWHs: Du wirst sterben und nicht am Leben bleiben",
+      "ref": "ISA.38.1",
+      "role": "Ankündigung"
+     },
+     {
+      "label": "Hiskija dreht sein Gesicht zur Wand, bittet JHWH, daran zu denken, wie er vor ihm gelebt und dass er getan hat, was gut ist in seinen Augen, und weint heftig",
+      "ref": "ISA.38.2-ISA.38.3",
+      "role": "Gebet"
+     },
+     {
+      "label": "JHWH, der Gott seines Vorfahren David, schickt Jesaja mit einer Zusage zu Hiskija",
+      "ref": "ISA.38.4-ISA.38.6",
+      "role": "Zusage",
+      "child": "s2"
+     },
+     {
+      "label": "Als Zeichen, dass JHWH tun wird, was er gesagt hat, lässt er den Schatten zehn Stufen rückwärts gehen; die Sonne geht zehn Stufen zurück",
+      "ref": "ISA.38.7-ISA.38.8",
+      "role": "Zeichen",
+      "links": [
+       "ISA.38.22"
+      ]
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "JHWH (durch Jesaja)",
+       "to": "FIG-HISKIJA",
+       "refs": [
+        "ISA.38.1"
+       ]
+      },
+      {
+       "who": "FIG-HISKIJA",
+       "to": "FIG-GOTT",
+       "refs": [
+        "ISA.38.3"
+       ]
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-JESAJA",
+       "refs": [
+        "ISA.38.5-ISA.38.8"
+       ]
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "ISA.38.4-ISA.38.6",
+       "note": "Auf die Ankündigung, dass Hiskija sterben wird, folgt nach seinem Gebet die Zusage von fünfzehn Jahren."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "leben, am Leben bleiben",
+       "refs": [
+        "ISA.38.1",
+        "ISA.38.9",
+        "ISA.38.16",
+        "ISA.38.21"
+       ],
+       "role": "in Kapitel 38: in der Ankündigung verneint (38,1), in der Überschrift des Lieds als «genesen» (38,9), in der Bitte (38,16) und im Satz über die Feigen (38,21); im Hebräischen dasselbe Verb"
+      },
+      {
+       "word": "verlässlich, Verlässlichkeit",
+       "refs": [
+        "ISA.38.3",
+        "ISA.38.18",
+        "ISA.38.19",
+        "ISA.39.8"
+       ],
+       "role": "in den Kapiteln 38 und 39: in Hiskijas Gebet (38,3), zweimal im Lied (38,18–19) und in seiner Antwort an Jesaja (39,8)"
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "ISA.38.6",
+       "note": "Die Rettung aus der Hand des Königs von Assyrien steht hier noch bevor; erzählt hat sie der Text schon in [[ISA.37.36-ISA.37.37]]."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "ISA.38.6",
+       "note": "Jerusalem ist hier nicht genannt; «diese Stadt» ist nach [[ISA.37.32-ISA.37.35]] Jerusalem."
+      },
+      {
+       "ref": "ISA.38.8",
+       "note": "Wohl eine Treppe, an der man den Stand der Sonne ablesen konnte; der Text erklärt es nicht."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "2KI.20.1-2KI.20.11",
+       "kind": "gleiche Erzählung",
+       "note": "Dort stehen die Feigen und Hiskijas Frage nach dem Zeichen vor dem Zeichen, und JHWH sagt auch, dass er Hiskija heilt."
+      },
+      {
+       "ref": "2CH.32.24",
+       "kind": "gleiche Erzählung",
+       "note": "Dort in einem Vers: Hiskija wird todkrank, betet und bekommt ein Wunderzeichen."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "was JHWH zusagt",
+    "range": "ISA.38.5-ISA.38.6",
+    "elements": [
+     {
+      "label": "Ich habe dein Gebet gehört, ich habe deine Tränen gesehen",
+      "ref": "ISA.38.5",
+      "role": "Erhörung"
+     },
+     {
+      "label": "Ich füge deinen Tagen fünfzehn Jahre hinzu",
+      "ref": "ISA.38.5",
+      "role": "Zusage"
+     },
+     {
+      "label": "Aus der Hand des Königs von Assyrien werde ich dich und diese Stadt retten",
+      "ref": "ISA.38.6",
+      "role": "Zusage"
+     },
+     {
+      "label": "Ich werde diese Stadt beschützen",
+      "ref": "ISA.38.6",
+      "role": "Zusage",
+      "links": [
+       "ISA.37.35"
+      ]
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "refs": [
+        "ISA.38.5-ISA.38.6"
+       ],
+       "kind": "Zusage"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "retten",
+       "refs": [
+        "ISA.31.5",
+        "ISA.36.14",
+        "ISA.36.15",
+        "ISA.36.18",
+        "ISA.36.19",
+        "ISA.36.20",
+        "ISA.37.11",
+        "ISA.37.12",
+        "ISA.38.6"
+       ],
+       "role": "in den Kapiteln 31 und 36 bis 38: in den Reden des Rabschake und der Boten bestritten, hier in der Zusage JHWHs"
+      },
+      {
+       "word": "beschützen",
+       "refs": [
+        "ISA.31.5",
+        "ISA.37.35",
+        "ISA.38.6"
+       ],
+       "role": "an allen drei Stellen heisst es, dass JHWH die Stadt beschützen wird (31,5 nennt Jerusalem)"
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ISA.38.1-ISA.38.3",
+   "text_de": "Jesaja sagt dem todkranken Hiskija als Wort JHWHs, dass er sterben wird; Hiskija dreht sein Gesicht zur Wand, betet und weint.",
+   "reason_de": "Anfang des Bogens (Kriterium 3).",
+   "keywords": [
+    "du wirst sterben und nicht am Leben bleiben",
+    "betete zu JHWH",
+    "Hiskija weinte heftig"
+   ]
+  },
+  {
+   "reference": "ISA.38.4-ISA.38.6",
+   "text_de": "JHWH lässt Hiskija durch Jesaja sagen, dass er sein Gebet gehört hat, seinen Tagen fünfzehn Jahre hinzufügt und ihn und die Stadt retten wird.",
+   "reason_de": "Wendepunkt; trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "Ich habe dein Gebet gehört, ich habe deine Tränen gesehen",
+    "fünfzehn Jahre",
+    "dich und diese Stadt retten"
+   ]
+  },
+  {
+   "reference": "ISA.38.7-ISA.38.8",
+   "text_de": "Als Zeichen lässt JHWH den Schatten auf den Stufen des Ahas zehn Stufen rückwärts gehen, und die Sonne geht zehn Stufen zurück.",
+   "reason_de": "Erkennungsmoment der Stelle (Kriterien 2 und 4).",
+   "keywords": [
+    "zehn Stufen rückwärts gehen",
+    "auf den Stufen des Ahas"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass Hiskija sagt, er habe getan, was in den Augen JHWHs gut ist (38,3) – in der Struktur (s1)",
+  "Dass JHWH sich den Gott von Hiskijas Vorfahren David nennt (38,5) – in der Struktur (s1)",
+  "Worum es bei den «Stufen des Ahas» geht (38,8) – offen, in der Struktur vermerkt (s1)"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-HISKIJA",
+  "FIG-JESAJA"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ISA.38.1-ISA.38.8",
+   "fingerprint": "ab8062cd62671c0b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "An 38,1–8 geprüft: wer zu wem redet (JHWH durch Jesaja, Hiskija zu JHWH), fünfzehn Jahre, Rettung und Schutz der Stadt, Zeichen mit dem Schatten und der Sonne; Querverweise auf 2. Könige 20 stimmen. Kernaussage, Momente und Zusammenfassung in beiden Sprachen belegt.",
+  "changes_de": [
+   "Leitwort «beschützen»: In 31,5 redet nicht JHWH selbst, sondern der Text über ihn",
+   "Leitwörter «leben», «verlässlich» und «retten»: genannt, für welche Kapitel die Stellen gelten"
+  ]
+ }
+}
