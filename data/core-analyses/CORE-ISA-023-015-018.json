@@ -11,7 +11,7 @@
  "mode": "prophecy",
  "voice": {
   "speaker": "der Text nennt keinen Sprecher; in 23,16 steht ein Lied",
-  "addressee": "die vergessene Hure im Lied (23,16)"
+  "addressee": "die vergessene Prostituierte im Lied (23,16)"
  },
  "structure": {
   "root": "s1",
@@ -28,7 +28,7 @@
       "role": "vergessen"
      },
      {
-      "label": "Am Ende geht es Tyrus wie im Lied von der Hure: Nimm eine Leier, damit man an dich denkt",
+      "label": "Am Ende geht es Tyrus wie im Lied von der Prostituierten: Nimm eine Leier, damit man an dich denkt",
       "ref": "ISA.23.15-ISA.23.16",
       "role": "Lied"
      },
@@ -46,8 +46,8 @@
     "features": {
      "speakers": [
       {
-       "who": "das Lied von der Hure",
-       "to": "die vergessene Hure",
+       "who": "das Lied von der Prostituierten",
+       "to": "die vergessene Prostituierte",
        "ref": "ISA.23.16",
        "note": "Der Text führt das Lied an, ohne zu sagen, woher es kommt."
       }
@@ -80,7 +80,7 @@
         "ISA.23.15",
         "ISA.23.16"
        ],
-       "role": "Tyrus und die Hure im Lied"
+       "role": "Tyrus und die Prostituierte im Lied"
       },
       {
        "word": "Hurenlohn",
@@ -115,11 +115,11 @@
  "moments": [
   {
    "reference": "ISA.23.15-ISA.23.16",
-   "text_de": "Tyrus wird siebzig Jahre lang vergessen sein und dann sein wie im Lied von der vergessenen Hure.",
+   "text_de": "Tyrus wird siebzig Jahre lang vergessen sein und dann sein wie im Lied von der vergessenen Prostituierten.",
    "reason_de": "Erkennungsmoment (Kriterium 4).",
    "keywords": [
     "siebzig Jahre lang vergessen",
-    "du vergessene Hure"
+    "du vergessene Prostituierte"
    ]
   },
   {
@@ -154,12 +154,153 @@
   {
    "field": "text_de",
    "reference": "ISA.23.15-ISA.23.18",
-   "fingerprint": "71168091f77fa919"
+   "fingerprint": "0f47c59bc925bca5"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "ISA.23.15-ISA.23.16",
+      "text_de": "Tyrus wird siebzig Jahre lang vergessen sein und dann sein wie im Lied von der vergessenen Hure.",
+      "reason_de": "Erkennungsmoment (Kriterium 4).",
+      "keywords": [
+       "siebzig Jahre lang vergessen",
+       "du vergessene Hure"
+      ]
+     },
+     {
+      "reference": "ISA.23.17",
+      "text_de": "JHWH wendet sich Tyrus zu, und es kehrt zu seinem Hurenlohn zurück.",
+      "reason_de": "Wendepunkt (Kriterium 2).",
+      "keywords": [
+       "JHWH wendet sich Tyrus zu",
+       "kehrt zu seinem Hurenlohn zurück"
+      ]
+     },
+     {
+      "reference": "ISA.23.18",
+      "text_de": "Sein Gewinn wird JHWH heilig sein und denen gehören, die vor JHWH wohnen.",
+      "reason_de": "Trägt die Kernaussage (Kriterium 1) und Ausgang (Kriterium 3).",
+      "keywords": [
+       "JHWH heilig",
+       "denen, die vor JHWH wohnen"
+      ]
+     }
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "vergessen – JHWH wendet sich zu – heilig",
+       "range": "ISA.23.15-ISA.23.18",
+       "elements": [
+        {
+         "label": "Tyrus wird siebzig Jahre lang vergessen sein",
+         "ref": "ISA.23.15",
+         "role": "vergessen"
+        },
+        {
+         "label": "Am Ende geht es Tyrus wie im Lied von der Hure: Nimm eine Leier, damit man an dich denkt",
+         "ref": "ISA.23.15-ISA.23.16",
+         "role": "Lied"
+        },
+        {
+         "label": "JHWH wendet sich Tyrus zu; es kehrt zu seinem Hurenlohn zurück",
+         "ref": "ISA.23.17",
+         "role": "Zuwendung"
+        },
+        {
+         "label": "Sein Gewinn wird JHWH heilig sein; er gehört denen, die vor JHWH wohnen",
+         "ref": "ISA.23.18",
+         "role": "Gewinn"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "das Lied von der Hure",
+          "to": "die vergessene Hure",
+          "ref": "ISA.23.16",
+          "note": "Der Text führt das Lied an, ohne zu sagen, woher es kommt."
+         }
+        ],
+        "modality": [
+         {
+          "refs": [
+           "ISA.23.15",
+           "ISA.23.17-ISA.23.18"
+          ],
+          "kind": "Ankündigung"
+         },
+         {
+          "ref": "ISA.23.16",
+          "kind": "Aufruf im Lied"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "siebzig Jahre",
+          "refs": [
+           "ISA.23.15",
+           "ISA.23.17"
+          ],
+          "role": "gliedernd: Anfang und Ende der Frist"
+         },
+         {
+          "word": "vergessen",
+          "refs": [
+           "ISA.23.15",
+           "ISA.23.16"
+          ],
+          "role": "Tyrus und die Hure im Lied"
+         },
+         {
+          "word": "Hurenlohn",
+          "refs": [
+           "ISA.23.17",
+           "ISA.23.18"
+          ],
+          "role": "erst Rückkehr zum Lohn, dann wird er JHWH heilig"
+         }
+        ],
+        "chronology": [
+         {
+          "refs": [
+           "ISA.23.15",
+           "ISA.23.17"
+          ],
+          "note": "Frist: siebzig Jahre, «wie die Tage eines einzigen Königs»; einen Anfang nennt der Text nicht."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ISA.23.17",
+          "note": "Ob «Hurenlohn» und «huren» den Handel meinen, sagt der Text nicht; daneben steht das Wort «Gewinn» (23,3.18)."
+         }
+        ]
+       },
+       "visual": "timeline",
+       "basis": "text"
+      }
+     ]
+    },
+    "voice": {
+     "speaker": "der Text nennt keinen Sprecher; in 23,16 steht ein Lied",
+     "addressee": "die vergessene Hure im Lied (23,16)"
+    }
+   }
+  }
+ ]
 }
