@@ -43,7 +43,7 @@
       "child": "s2"
      },
      {
-      "label": "Wie sie werden die, die sie machen, und jeder, der auf sie vertraut",
+      "label": "Wie sie werden die, die sie machen, jeder, der auf sie vertraut",
       "ref": "PSA.115.8",
       "role": "Folge"
      }
@@ -148,7 +148,7 @@
   },
   {
    "reference": "PSA.115.8",
-   "text_de": "Wie die Götzenbilder werden die, die sie machen, und jeder, der auf sie vertraut.",
+   "text_de": "Wie die Götzenbilder werden die, die sie machen, jeder, der auf sie vertraut.",
    "reason_de": "Folge, Leitwort vertrauen (Kriterien 1, 2 und 3).",
    "keywords": [
     "Wie sie werden die, die sie machen"
@@ -169,9 +169,169 @@
    "fingerprint": "d7c227dc1cf03b98"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, drei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu Titel und Zusammenfassung in beiden Sprachen. Bestätigt: Bitte, Frage der Nationen und Gegensatz; die sieben Glieder der Reihe; «tun, machen» im Hebräischen dasselbe Verb. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "115,8: «und jeder» → «jeder» in Moment und Struktur, weil der Text kein «und» hat"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "PSA.115.1-PSA.115.3",
+      "text_de": "JHWH soll nicht den Betenden, sondern seinem Namen Ehre geben; ihr Gott ist im Himmel und tut alles, was er will.",
+      "reason_de": "Bitte und Antwort auf die Frage der Nationen (Kriterien 1 und 3).",
+      "keywords": [
+       "Nicht uns, JHWH, nicht uns, sondern deinem Namen gib Ehre",
+       "unser Gott ist im Himmel"
+      ]
+     },
+     {
+      "reference": "PSA.115.4-PSA.115.7",
+      "text_de": "Die Götzenbilder der Nationen sind ein Werk von Menschenhänden; sie haben einen Mund, aber sie reden nicht.",
+      "reason_de": "Gegenbild in einer Reihe (Kriterien 1 und 4).",
+      "keywords": [
+       "ein Werk von Menschenhänden",
+       "Sie haben einen Mund, aber sie reden nicht"
+      ]
+     },
+     {
+      "reference": "PSA.115.8",
+      "text_de": "Wie die Götzenbilder werden die, die sie machen, und jeder, der auf sie vertraut.",
+      "reason_de": "Folge, Leitwort vertrauen (Kriterien 1, 2 und 3).",
+      "keywords": [
+       "Wie sie werden die, die sie machen"
+      ]
+     }
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "contrast",
+       "subtype": "Gott im Himmel ↔ Götzenbilder aus Menschenhand",
+       "range": "PSA.115.1-PSA.115.8",
+       "elements": [
+        {
+         "label": "JHWH soll nicht den Betenden, sondern seinem Namen Ehre geben, wegen seiner Treue und seiner Verlässlichkeit",
+         "ref": "PSA.115.1",
+         "role": "Bitte"
+        },
+        {
+         "label": "Warum sollen die Nationen sagen: «Wo ist denn ihr Gott?»",
+         "ref": "PSA.115.2",
+         "role": "Frage"
+        },
+        {
+         "label": "Der Gott der Betenden ist im Himmel; alles, was er will, tut er",
+         "ref": "PSA.115.3",
+         "role": "die eine Seite"
+        },
+        {
+         "label": "Die Götzenbilder der Nationen: Silber und Gold, ein Werk von Menschenhänden",
+         "ref": "PSA.115.4-PSA.115.7",
+         "role": "die andere Seite",
+         "child": "s2"
+        },
+        {
+         "label": "Wie sie werden die, die sie machen, und jeder, der auf sie vertraut",
+         "ref": "PSA.115.8",
+         "role": "Folge"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "tun, machen",
+          "refs": [
+           "PSA.115.3",
+           "PSA.115.8"
+          ],
+          "role": "Gott tut, was er will; die Götzenbilder werden gemacht; im Hebräischen dasselbe Verb"
+         }
+        ],
+        "speakers": [
+         {
+          "who": "die Betenden",
+          "to": "FIG-GOTT",
+          "refs": [
+           "PSA.115.1"
+          ],
+          "note": "Ab [[PSA.115.2]] sprechen sie von Gott."
+         },
+         {
+          "who": "die Nationen",
+          "refs": [
+           "PSA.115.2"
+          ],
+          "note": "Ihre Worte stehen in einer Frage."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Was die Götzenbilder haben und nicht können",
+       "range": "PSA.115.4-PSA.115.7",
+       "elements": [
+        {
+         "label": "Mund ↔ sie reden nicht",
+         "ref": "PSA.115.5",
+         "role": "Glied"
+        },
+        {
+         "label": "Augen ↔ sie sehen nicht",
+         "ref": "PSA.115.5",
+         "role": "Glied"
+        },
+        {
+         "label": "Ohren ↔ sie hören nicht",
+         "ref": "PSA.115.6",
+         "role": "Glied"
+        },
+        {
+         "label": "Nase ↔ sie riechen nicht",
+         "ref": "PSA.115.6",
+         "role": "Glied"
+        },
+        {
+         "label": "Hände ↔ sie tasten nicht",
+         "ref": "PSA.115.7",
+         "role": "Glied"
+        },
+        {
+         "label": "Füsse ↔ sie gehen nicht",
+         "ref": "PSA.115.7",
+         "role": "Glied"
+        },
+        {
+         "label": "Kehle ↔ sie geben keinen Laut",
+         "ref": "PSA.115.7",
+         "role": "Glied"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
