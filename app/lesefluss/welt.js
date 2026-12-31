@@ -163,7 +163,7 @@ const KOENIGSZEIT_CHR=[['2CH.10.1','rehabeam'],['2CH.13.1','abija'],['2CH.14.1',
 const BEI={elisa:'joram',jona:'amazja',seeleute:'amazja',hosea:'usija',gomer:'usija',jesreel:'usija',loruhama:'usija',loammi:'usija',jesaja:'usija',jeremia:'joschija','simeoniter-gedor':'hiskija','micha-moreschet':'hiskija'};
 // Wen zuerst ein Prophetenbuch nennt: beim König, den der Text für dieses Kapitel nennt (Jer 21,1; 25,1; 26,1; 27,3.12; 28,1; für 29–52 noch zu ergänzen). Nennt er keinen, steht er dort,
 // wo der Prophet steht, aber mit «Lebte in dieser Zeit» statt mit dem Namen des Königs: Der Text sagt es nicht.
-const PROPHET={ISA:'jesaja',JER:'jeremia',HOS:'hosea',JON:'jona'},KOENIG_KAP={JER:{21:'zidkija',25:'jojakim',26:'jojakim',27:'zidkija',28:'zidkija'}};
+const PROPHET={ISA:'jesaja',JER:'jeremia',EZK:'hesekiel',HOS:'hosea',JON:'jona'},KOENIG_KAP={JER:{21:'zidkija',25:'jojakim',26:'jojakim',27:'zidkija',28:'zidkija'}};
 function beiKoenig(id){const p=mensch(id),K=/^2CH\./.test(p.r)?KOENIGSZEIT_CHR:/^[12]KI\./.test(p.r)?KOENIGSZEIT:null,w=r=>{const [b,c,v]=r.split('-')[0].split('.');return (b==='2KI')*1e6+c*1e3+ +v;};
   const [b,c]=(p.r||'').split('.');return BEI[id]||(p.e==='zwei'&&(K?K.filter(([r])=>w(r)<=w(p.r)).map(x=>x[1]).pop()||K[0][1]:(KOENIG_KAP[b]||{})[c]))||'';}
 function zweigHtml(id,L){const W=welt().p;if(!L)return `<li class="zweig"><p class="gv">${beiKoenig(id)?`Zur Zeit von König ${esc(W[beiKoenig(id)].n)}`:'Lebte in dieser Zeit'}</p><p class="zw">${gmChip(id)}</p></li>`;
