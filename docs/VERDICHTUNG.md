@@ -162,6 +162,7 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
 25. **Orte und Menschen der Einheit** (2026-12-28). `persons` und `places` nennen, wer im Abschnitt handelt oder spricht und wo er
    spielt. Ist der Ort dort nicht genannt, aber aus dem Kapitel klar, vermerkt die Struktur, woraus er erschlossen ist.
    Orte, die nur angekündigt oder in einer Rede genannt sind, zählen nicht ([[1SA.10.3-1SA.10.8]]).
+   Ein Eintrag wird nur verknüpft, wenn er denselben Ort meint wie der Text: «Berg Paran» ([[HAB.3.3]]) ist nicht die Wüste Paran.
 26. **Zweimal erzählt, einmal gezählt** (2026-12-28, aus Richter 20). Erzählt der Text dasselbe Ereignis zweimal, zuerst kurz und
    dann genauer, sagt die Zusammenfassung das ausdrücklich ([[JDG.20.29-JDG.20.48]]). Zahlen und Taten stehen nur einmal;
    abweichende Zahlen bleiben beide stehen und werden nicht ausgeglichen. Was doppelt vorkommt, steht in `omitted_de`.
@@ -251,7 +252,9 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
   oder «sie» ohne genannten Bezug steht in der Rede selbst («Ich habe dich niedergedrückt», [[NAM.1.12]]), nicht als Satzglied («ein «du» hat JHWH niedergedrückt»),
   weil Werfall und Wenfall gleich lauten. Ein «ich», das als Prophet redet (es gibt Worte JHWHs weiter, bekommt von ihm Antwort oder sagt, wozu es da ist; [[HAB.2.1-HAB.2.2]],
   [[MIC.3.8]]), heisst wie in der Überschrift des Buchs; `voice` hält fest, dass nur die Überschrift den Namen nennt. Bleibt offen, wer «ich» sagt ([[MIC.1.8]]; [[MIC.7.1]]),
-  steht das höchstens einmal je Zusammenfassung («ein «ich», das der Text nicht nennt»); sonst wird unpersönlich gefasst («Eine Klage folgt: …»). Eine Aufforderung, die kaum ernst gemeint ist ([[AMO.4.4]]), steht wörtlich in Anführungszeichen.
+  steht das höchstens einmal je Zusammenfassung («ein «ich», das der Text nicht nennt»); sonst wird unpersönlich gefasst («Eine Klage folgt: …»). Setzt eine Rede ohne Einleitung ein, heisst ihre
+  Rolle in `structure` nach dem Inhalt («Ankündigung»); «Antwort» heisst sie nur, wenn der Text es sagt ([[HAB.2.2]]). Geht ein angekündigter Spruch über die Abschnittsgrenze
+  ([[HAB.2.6-HAB.2.19]]), nennt der nächste Abschnitt erneut, wer ihn spricht. Eine Aufforderung, die kaum ernst gemeint ist ([[AMO.4.4]]), steht wörtlich in Anführungszeichen.
 - `omitted_de` nennt die Ebene, auf der das Weggelassene wirklich steht (Abschnitt, Kapitel oder nur Aufbau). Wird eine Zusammenfassung gekürzt, wird die Angabe nachgeführt.
 
 ## Umfang je Ebene
