@@ -43,7 +43,7 @@
       "role": "Ort"
      },
      {
-      "label": "Nicht aufgezählt: die Söhne der Nebenfrauen; Tamar ist ihre Schwester",
+      "label": "Nicht aufgezählt: die Söhne der Nebenfrauen; Tamar ist die Schwester der Söhne Davids",
       "ref": "1CH.3.9",
       "role": "Schluss"
      }
@@ -130,7 +130,7 @@
   },
   {
    "reference": "1CH.3.5-1CH.3.9",
-   "text_de": "In Jerusalem werden ihm Schima, Schobab, Natan und Salomo von Batschua geboren und neun weitere; dazu kommen Söhne der Nebenfrauen, und Tamar ist ihre Schwester.",
+   "text_de": "In Jerusalem werden ihm Schima, Schobab, Natan und Salomo von Batschua geboren und neun weitere; dazu kommen Söhne der Nebenfrauen; Tamar ist die Schwester der Söhne Davids.",
    "reason_de": "Zweite Gruppe; mit Salomo geht das Kapitel weiter (Kriterien 1 und 3).",
    "keywords": [
     "Natan und Salomo, vier von Batschua",
@@ -140,7 +140,7 @@
   }
  ],
  "omitted_de": [
-  "Herkunft der Mütter (3,1–3.5) – in der Struktur",
+  "Herkunft der Mütter in Hebron (3,1–3) – in der Struktur",
   "Dass zwei Namen doppelt stehen, Elischama und Elifelet (3,6.8) – in der Struktur"
  ],
  "persons": [
@@ -166,9 +166,158 @@
    "fingerprint": "3dbb890835b1297a"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Söhne, Mütter, Orte der Geburt, Regierungszeiten und die Zahlen sechs, vier und neun am Text 3,1–9 geprüft. [[2SA.3.2-2SA.3.5]], [[2SA.5.13-2SA.5.16]] und [[2SA.11.3]] nachgelesen.",
+  "changes_de": [
+   "Zusammenfassung, Moment 2 und Struktur: Tamar erschien als Schwester der Söhne der Nebenfrauen → «Schwester der Söhne Davids» (3,9).",
+   "omitted_de: Versangabe berichtigt."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "1CH.3.1-1CH.3.4",
+      "text_de": "In Hebron werden David sechs Söhne von sechs Frauen geboren: Amnon, Daniel, Absalom, Adonija, Schefatja und Jitream; er regiert dort sieben Jahre und sechs Monate.",
+      "reason_de": "Erste Gruppe, vom Text gezählt (Kriterien 1 und 2).",
+      "keywords": [
+       "die ihm in Hebron geboren wurden",
+       "Sechs wurden ihm in Hebron geboren",
+       "sieben Jahre und sechs Monate"
+      ]
+     },
+     {
+      "reference": "1CH.3.5-1CH.3.9",
+      "text_de": "In Jerusalem werden ihm Schima, Schobab, Natan und Salomo von Batschua geboren und neun weitere; dazu kommen Söhne der Nebenfrauen, und Tamar ist ihre Schwester.",
+      "reason_de": "Zweite Gruppe; mit Salomo geht das Kapitel weiter (Kriterien 1 und 3).",
+      "keywords": [
+       "Natan und Salomo, vier von Batschua",
+       "zusammen neun",
+       "Tamar war ihre Schwester"
+      ]
+     }
+    ],
+    "omitted_de": [
+     "Herkunft der Mütter (3,1–3.5) – in der Struktur",
+     "Dass zwei Namen doppelt stehen, Elischama und Elifelet (3,6.8) – in der Struktur"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "tree",
+       "subtype": "Davids Söhne nach dem Ort der Geburt",
+       "range": "1CH.3.1-1CH.3.9",
+       "elements": [
+        {
+         "label": "In Hebron: sechs Söhne von sechs Frauen",
+         "ref": "1CH.3.1-1CH.3.4",
+         "role": "Ort",
+         "child": "s2"
+        },
+        {
+         "label": "David regiert sieben Jahre und sechs Monate in Hebron und dreiunddreissig Jahre in Jerusalem",
+         "ref": "1CH.3.4",
+         "role": "Regierungszeit"
+        },
+        {
+         "label": "In Jerusalem, von Batschua, der Tochter Ammiëls: Schima, Schobab, Natan und Salomo",
+         "ref": "1CH.3.5",
+         "role": "Ort"
+        },
+        {
+         "label": "In Jerusalem: Jibhar, Elischama, Elifelet, Nogah, Nefeg, Jafia, Elischama, Eljada und Elifelet, zusammen neun",
+         "ref": "1CH.3.6-1CH.3.8",
+         "role": "Ort"
+        },
+        {
+         "label": "Nicht aufgezählt: die Söhne der Nebenfrauen; Tamar ist ihre Schwester",
+         "ref": "1CH.3.9",
+         "role": "Schluss"
+        }
+       ],
+       "features": {
+        "numbers": [
+         {
+          "ref": "1CH.3.4-1CH.3.8",
+          "note": "Der Text zählt sechs, vier und neun Söhne; eine Gesamtzahl nennt er nicht."
+         },
+         {
+          "refs": [
+           "1CH.3.6",
+           "1CH.3.8"
+          ],
+          "note": "Elischama und Elifelet stehen unter den neun Namen je zweimal."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "2SA.3.2-2SA.3.5",
+           "2SA.5.13-2SA.5.16"
+          ],
+          "note": "Ähnliche Listen; dort heisst der zweite Sohn Kilab, und in Jerusalem sind es elf Namen."
+         },
+         {
+          "refs": [
+           "2SA.11.3"
+          ],
+          "note": "Batschua, die Mutter Salomos, heisst dort Batseba, die Tochter Eliams."
+         }
+        ]
+       },
+       "visual": "tree",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "numbered",
+       "subtype": "Die sechs Söhne aus Hebron mit ihren Müttern",
+       "range": "1CH.3.1-1CH.3.4",
+       "elements": [
+        {
+         "label": "1. Amnon, von Ahinoam aus Jesreel",
+         "ref": "1CH.3.1"
+        },
+        {
+         "label": "2. Daniel, von Abigajil aus Karmel",
+         "ref": "1CH.3.1"
+        },
+        {
+         "label": "3. Absalom, von Maacha, der Tochter Talmais, des Königs von Geschur",
+         "ref": "1CH.3.2"
+        },
+        {
+         "label": "4. Adonija, von Haggit",
+         "ref": "1CH.3.2"
+        },
+        {
+         "label": "5. Schefatja, von Abital",
+         "ref": "1CH.3.3"
+        },
+        {
+         "label": "6. Jitream, von Egla",
+         "ref": "1CH.3.3"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
