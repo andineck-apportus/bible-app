@@ -78,7 +78,9 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     Wer in der Zeit der zwei Reiche lebt und keine Familie auf der Bahn hat, steht beim König von Juda, zu dessen Zeit die Königsbücher
     zuerst von ihm erzählen (seit 2026-12-29; Tabelle `KOENIGSZEIT` in `app/lesefluss/welt.js`). Nennt ihn der
     Text schon vor 1. Könige 12, steht er beim ersten dieser Könige, Rehabeam (Jerobeam, Schischak). Von Hand eingetragen wird nur, wen
-    andere Bücher nennen oder wer erst später wirkt. Der Bedienungstest prüft, ob jeder Mensch in seiner Zeit steht.
+    andere Bücher nennen oder wer erst später wirkt. Wen zuerst ein Prophetenbuch nennt, steht beim König, den der Text für dieses Kapitel nennt
+    (Tabelle `KOENIG_KAP`, seit 2026-12-31); nennt er keinen, steht er dort, wo der Prophet steht, mit «Lebte in dieser Zeit» statt mit dem
+    Namen des Königs. Der Bedienungstest prüft, ob jeder Mensch in seiner Zeit steht.
 17. **Zwei Linien zu Jesus** laufen als zwei Spuren nebeneinander (Matthäus, Lukas), wo die Listen auseinandergehen, und treffen sich
     bei Schealtiël, Serubbabel und Josef. Könige, die Matthäus auslässt, sind gestrichelt und zählen nicht als seine Namen. Die
     Erklärungsversuche stehen als mehrere Deutungen da, mit Gegenargument, ohne Entscheid.
@@ -175,6 +177,8 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     Schritten steht der aktuelle immer an derselben Stelle, gross und vollständig; die Liste gleitet darunter durch.
 58. **Ein Sprung zeigt den Titel.** Springt die Seite zu einem Abschnitt, steht dessen Titel ganz sichtbar unter der oberen Leiste
     (`scroll-margin-top` für alle Abschnitte und Titel; nicht `scroll-padding` für die Seite, das verschiebt die Lesestelle).
+    Bricht der Text danach neu um, etwa weil die Schrift erst jetzt geladen ist, rückt die angesteuerte Stelle wieder an ihren
+    Platz, bis man selbst scrollt (`nachziehen()`).
 
 59. **Wege: eine Stelle, fünf Zugänge** (Prototyp, [ZUGAENGE.md](ZUGAENGE.md)). «Wege» in der Leiste (Taste W) öffnet fünf Türen zum
     Abschnitt, den man gerade liest. Verlassen führt an dieselbe Lesestelle zurück.

@@ -366,12 +366,16 @@ function drawFlow(r){
   const nb=LESBAR[LESBAR.indexOf(r.b)+1];
   $('#main').innerHTML=`<article class="flow">${h}</section></article><div class="weiter"><a href="#/${r.b}"><b>${esc(B.de)}</b><span>Zur Übersicht des Buchs</span></a>${nb?`<a class="vor" href="${url.les(nb,1)}"><b>${esc(BOOK[nb].de)}</b><span>Weiterlesen</span></a>`:''}</div>`;FLOW=r.b;
 }
-let lastY=0,lastH=0,halt=0,sprung=null;   // sprung: angesteuerter Vers; er gilt als Lesestelle, bis man selbst scrollt (sonst rutscht sie bei jedem Hin und Her einen Vers zurück)
+let lastY=0,lastH=0,halt=0,sprung=null;   // sprung: angesteuerte Stelle; sie gilt als Lesestelle, bis man selbst scrollt (sonst rutscht sie bei jedem Hin und Her einen Vers zurück)
 function jump(c,v){const e=v>1?vEl(c,v):$(`.kap[data-c="${c}"]`);if(!e)return;halt=performance.now()+250;const y=e.getBoundingClientRect().top+scrollY-(v>1?innerHeight*.22:$('#bar').offsetHeight+8);scrollTo(0,c===1&&!(v>1)?0:Math.max(0,y));lastY=scrollY;   // ein Sprung ist kein Lesen: die Leiste bleibt, auch wenn ein langsames Gerät das Scrollen erst spät meldet. Ebenso, wenn die Seite wächst (Schrift geladen) und der Browser die Lesestelle nachschiebt (lastH)
-  sprung=v>1?{r:`${cur.b}.${c}.${v}`,y:scrollY}:null;track(true);}
+  sprung={r:`${cur.b}.${c}.${v||1}`,y:scrollY,h:textH()};track(true);}
+const textH=()=>$('.flow')?.offsetHeight;
+function nachziehen(){   // Wird der Text neu umbrochen (Schrift geladen, Spalte schmaler), rückt die angesteuerte Stelle wieder an ihren Platz. Selbst gescrollt hat dann niemand: sonst gäbe es sprung nicht mehr
+  if(!sprung||cur.lv!==4||FLOW!==cur.b||!sprung.r.startsWith(cur.b+'.')||sprung.h===textH())return false;const p=pt(sprung.r);jump(p.c,p.v);return true;}
+new ResizeObserver(nachziehen).observe($('#main'));
 let hashT;
 function track(force){   // wo man liest: Ort, Fortschritt, Abschnitt im Kontext, Adresse
-  if(cur.lv!==4||FLOW!==cur.b)return;const L=trackV;let lo=0,hi=L.length-1;const line=Math.min(innerHeight*.3,220);
+  if(cur.lv!==4||FLOW!==cur.b||nachziehen())return;const L=trackV;let lo=0,hi=L.length-1;const line=Math.min(innerHeight*.3,220);
   while(lo<hi){const m=lo+hi>>1;L[m].getBoundingClientRect().bottom>line?hi=m:lo=m+1;}
   if(sprung&&(Math.abs(scrollY-sprung.y)>24||!sprung.r.startsWith(cur.b+'.')))sprung=null;const p=pt(sprung?sprung.r:L[lo].dataset.r),moved=!pos||pos.c!==p.c||pos.v!==p.v||pos.b!==p.b;W.style.setProperty('--p',scrollY/Math.max(1,document.body.scrollHeight-innerHeight));
   if(!moved&&!force)return;const oc=cur.c;pos=p;cur.c=p.c;cur.v=p.v;const s=secAt(p.b,p.c,p.v);if(s!==selSec){selSec=s;if(!$('#ctx').contains(document.activeElement))drawCtx();}
