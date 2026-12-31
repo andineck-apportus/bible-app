@@ -85,7 +85,9 @@ BESONDERES = {
     "JOL": ["Gleicher Wortlaut: [[JOL.1.15]] mit [[ISA.13.6]], [[JOL.3.16]] mit [[AMO.1.2]]."],
     "AMO": ["Kehrverse in Kapitel 1 und 2 überall gleich wiedergeben; [[AMO.1.4]]–[[AMO.1.10]] mit [[JER.49.27]]."],
     "MIC": ["[[MIC.4.1]]–[[MIC.4.3]] hat fast denselben Text wie [[ISA.2.2]]–[[ISA.2.4]]: Wortlaut aus Jesaja übernehmen, die Unterschiede des hebräischen Texts sichtbar lassen und beim Vers nennen. Ist Jesaja noch nicht auf main, den Zweig "
-            "uebersetzung/ISA.1-ISA.66 lesen. [[MIC.3.12]] wird in [[JER.26.18]] angeführt."],
+            "uebersetzung/ISA.1-ISA.66 lesen. [[MIC.3.12]] wird in [[JER.26.18]] angeführt.",
+            "Micha 6 dient als Beispiel für «noch nicht übersetzt» in scripts/test_bibelstelle.cjs und app/schnittstelle/beispiel.html: Mit der Veröffentlichung schlägt dieser Test fehl. "
+            "Beide auf ein Kapitel umstellen, das noch fehlt; fehlt keines mehr, den Fall im Test künstlich herstellen (z. B. eine nicht vorhandene Datei) und die Zeile auf der Beispielseite entfernen."],
     "NAM": ["[[NAM.1.15]] mit [[ISA.52.7]] vergleichen."],
     "HAB": ["[[HAB.3.19]] mit [[2SA.22.34]] und Psalm 18 vergleichen."],
     "ZEP": ["[[ZEP.2.15]] mit [[ISA.47.8]] vergleichen."],
