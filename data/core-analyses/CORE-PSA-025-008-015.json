@@ -11,7 +11,7 @@
  "mode": "psalm",
  "voice": {
   "speaker": "der Beter (sagt «ich»; die Überschrift nennt David)",
-  "addressee": "FIG-GOTT"
+  "addressee": "JHWH in Vers 11; sonst redet der Beter über ihn"
  },
  "structure": {
   "root": "s1",
@@ -38,9 +38,9 @@
       "role": "Mitte: Bitte an JHWH"
      },
      {
-      "label": "Den Menschen, der JHWH fürchtet, lehrt JHWH den Weg, den er wählen soll; er wird im Glück wohnen, und seine Nachkommen werden das Land besitzen",
+      "label": "«Wer ist der Mensch, der JHWH fürchtet?» Ihn lehrt JHWH den Weg, den er wählen soll; er wird im Glück wohnen, und seine Nachkommen werden das Land besitzen",
       "ref": "PSA.25.12-PSA.25.13",
-      "role": "über den, der JHWH fürchtet"
+      "role": "Frage und Antwort: der Mensch, der JHWH fürchtet"
      },
      {
       "label": "Die Freundschaft JHWHs gilt denen, die ihn fürchten; seinen Bund lässt er sie erkennen",
@@ -146,9 +146,122 @@
    "fingerprint": "58cd18471190e24c"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, drei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu Titel und Zusammenfassung in beiden Sprachen. Bestätigt: Rede über JHWH, Bitte in der Mitte, Rede über JHWH; wer den Weg wählt, bleibt offen. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "25,12 ist im Text eine Frage und war als Aussage wiedergegeben → Frage mit Antwort; damit fällt auch der missverständliche Mundartsatz «De Mänsch … lehrt JHWH de Wäg» weg",
+   "Zusammenfassung: 25,9b («er lehrt die Demütigen seinen Weg», Titel des Abschnitts) fehlte → ergänzt",
+   "Angeredeter: nur Vers 11 redet JHWH an → Wechsel genannt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "frame",
+       "subtype": "Rede über JHWH – Bitte an JHWH – Rede über JHWH",
+       "range": "PSA.25.8-PSA.25.15",
+       "elements": [
+        {
+         "label": "JHWH ist gut und aufrecht; darum lehrt er Sünder den Weg, leitet die Demütigen im Recht und lehrt sie seinen Weg",
+         "ref": "PSA.25.8-PSA.25.9",
+         "role": "über JHWH"
+        },
+        {
+         "label": "Alle Pfade JHWHs sind Treue und Verlässlichkeit für die, die seinen Bund und seine Zeugnisse halten",
+         "ref": "PSA.25.10",
+         "role": "über JHWH"
+        },
+        {
+         "label": "«Um deines Namens willen, JHWH, vergib meine Schuld, denn sie ist gross!»",
+         "ref": "PSA.25.11",
+         "role": "Mitte: Bitte an JHWH"
+        },
+        {
+         "label": "Den Menschen, der JHWH fürchtet, lehrt JHWH den Weg, den er wählen soll; er wird im Glück wohnen, und seine Nachkommen werden das Land besitzen",
+         "ref": "PSA.25.12-PSA.25.13",
+         "role": "über den, der JHWH fürchtet"
+        },
+        {
+         "label": "Die Freundschaft JHWHs gilt denen, die ihn fürchten; seinen Bund lässt er sie erkennen",
+         "ref": "PSA.25.14",
+         "role": "über die, die JHWH fürchten"
+        },
+        {
+         "label": "Die Augen des Beters sind immer auf JHWH gerichtet, denn JHWH zieht seine Füsse aus dem Netz",
+         "ref": "PSA.25.15",
+         "role": "Vertrauen"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "der Beter",
+          "refs": [
+           "PSA.25.8-PSA.25.10",
+           "PSA.25.12-PSA.25.15"
+          ],
+          "note": "Er redet von JHWH."
+         },
+         {
+          "who": "der Beter",
+          "to": "FIG-GOTT",
+          "refs": [
+           "PSA.25.11"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Weg",
+          "refs": [
+           "PSA.25.8",
+           "PSA.25.9",
+           "PSA.25.12"
+          ],
+          "role": "JHWH lehrt den Weg, um den der Beter in [[PSA.25.4]] bittet; im Hebräischen dasselbe Wort"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "PSA.25.12",
+          "note": "Ob der Mensch den Weg wählt oder Gott ihn für ihn wählt, lässt der hebräische Satz offen."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "PSA.37.9"
+          ],
+          "kind": "gleiche Wendung",
+          "note": "«Das Land besitzen» kehrt in Psalm 37 mehrmals wieder."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    },
+    "voice": {
+     "speaker": "der Beter (sagt «ich»; die Überschrift nennt David)",
+     "addressee": "FIG-GOTT"
+    }
+   }
+  }
+ ]
 }

@@ -7,7 +7,7 @@
  "reference": "PSA.33.1-PSA.33.9",
  "target": "TU-PSA-033-001-009",
  "core_de": "Die Gerechten sollen über JHWH jubeln und ihm ein neues Lied singen, denn sein Wort ist aufrecht. Durch sein Wort ist der Himmel gemacht worden; alle auf der Erde sollen sich vor ihm fürchten.",
- "gist_de": "Die Gerechten sollen über JHWH jubeln, denn sein Wort ist aufrecht. «Durch das Wort JHWHs ist der Himmel gemacht worden und durch den Hauch seines Mundes sein ganzes Heer.»",
+ "gist_de": "Die Gerechten sollen über JHWH jubeln, denn sein Wort ist aufrecht. Der Psalm sagt: «Durch das Wort JHWHs ist der Himmel gemacht worden und durch den Hauch seines Mundes sein ganzes Heer.»",
  "mode": "psalm",
  "voice": {
   "speaker": "die Betenden (sagen erst ab Vers 20 «wir»; der Psalm hat keine Überschrift)"
@@ -22,7 +22,7 @@
     "range": "PSA.33.1-PSA.33.9",
     "elements": [
      {
-      "label": "Die Gerechten sollen über JHWH jubeln, ihm mit Leier und Harfe danken und ihm ein neues Lied singen",
+      "label": "Die Gerechten sollen über JHWH jubeln (zu den Aufrechten passt das Lob), ihm mit Leier und Harfe danken und ihm ein neues Lied singen",
       "ref": "PSA.33.1-PSA.33.3",
       "role": "Aufruf"
      },
@@ -125,9 +125,98 @@
    "fingerprint": "49a7794b34761708"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, drei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu Titel und Zusammenfassung in beiden Sprachen. Bestätigt: zweimal Aufruf mit Begründung; «sein ganzes Heer» auf den Himmel bezogen wie im Hebräischen. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "Kurzsatz: Zitat ohne Einleitung → «Der Psalm sagt: …»",
+   "33,1b (das Lob passt zu den Aufrechten) und 33,9b («er befahl, und es stand da») fehlten → ergänzt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "Die Gerechten sollen über JHWH jubeln, denn sein Wort ist aufrecht. «Durch das Wort JHWHs ist der Himmel gemacht worden und durch den Hauch seines Mundes sein ganzes Heer.»",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "cause",
+       "subtype": "Aufruf → Begründung, zweimal",
+       "range": "PSA.33.1-PSA.33.9",
+       "elements": [
+        {
+         "label": "Die Gerechten sollen über JHWH jubeln, ihm mit Leier und Harfe danken und ihm ein neues Lied singen",
+         "ref": "PSA.33.1-PSA.33.3",
+         "role": "Aufruf"
+        },
+        {
+         "label": "Denn das Wort JHWHs ist aufrecht, sein Werk geschieht in Zuverlässigkeit; er liebt Gerechtigkeit und Recht, und von seiner Treue ist die Erde voll",
+         "ref": "PSA.33.4-PSA.33.5",
+         "role": "Begründung: Wort und Werk"
+        },
+        {
+         "label": "Durch sein Wort sind der Himmel und sein ganzes Heer gemacht; er sammelt das Wasser des Meeres und legt die Urfluten in Vorratskammern",
+         "ref": "PSA.33.6-PSA.33.7",
+         "role": "Entfaltung: Himmel und Meer"
+        },
+        {
+         "label": "Alle auf der Erde sollen sich vor JHWH fürchten",
+         "ref": "PSA.33.8",
+         "role": "Aufruf"
+        },
+        {
+         "label": "«Denn er sprach, und es geschah; er befahl, und es stand da.»",
+         "ref": "PSA.33.9",
+         "role": "Begründung"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "der Psalm",
+          "to": "die Gerechten",
+          "refs": [
+           "PSA.33.1-PSA.33.3"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "das Wort JHWHs",
+          "refs": [
+           "PSA.33.4",
+           "PSA.33.6"
+          ],
+          "role": "Es ist aufrecht, und durch es ist der Himmel gemacht; im Hebräischen dasselbe Wort"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.1.3"
+          ],
+          "kind": "ähnlicher Satz",
+          "note": "Auch in der Schöpfungserzählung spricht Gott, und es geschieht."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
