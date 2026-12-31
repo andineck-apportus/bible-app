@@ -61,6 +61,9 @@ try:
     assert auftrag.wartet([("LAM", 1)]) == ["JER"] and auftrag.wartet([("JER", 29), ("LAM", 1)]) == ["JER"]
     auftrag.uebersetzt = lambda: {("JER", c) for c in range(1, 29)}
     assert auftrag.wartet([("JER", c) for c in range(29, 53)] + [("LAM", 1)]) == []
+    auftrag.uebersetzt = lambda: set()   # läuft Jeremia 1–28, blockiert Klagelieder die folgenden Bücher nicht
+    frei = [b for k in auftrag.auftraege("at", {("JER", 1)}) for b, _ in k]
+    assert not {"JER", "LAM"} & set(frei) and {"EZK", "DAN", "MAL"} <= set(frei)
 finally:
     auftrag.uebersetzt = echt4
 

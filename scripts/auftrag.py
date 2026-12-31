@@ -200,8 +200,8 @@ def auftraege(testament, belegt):
     for b in ORDNUNG:
         if (b in ot_books.TAGS) != (testament == "at"):
             continue
-        if any(x == b for x, _ in belegt):
-            continue   # der zweite Teil eines Buchs folgt erst, wenn der erste auf main ist: gemeinsame buch.json, gleiche Leitbegriffe
+        if any(x == b or x in NACH.get(b, ()) for x, _ in belegt):
+            continue   # der zweite Teil eines Buchs folgt erst, wenn der erste auf main ist: gemeinsame buch.json, gleiche Leitbegriffe; ebenso Bücher nach NACH
         offen = [c for c in range(1, KAPITEL[b] + 1) if (b, c) not in uebersetzt()]
         if not offen:
             continue
@@ -586,9 +586,10 @@ def main():
                 print(f"Angefangen: {b} {teil[0]}–{teil[-1]} von {KAPITEL[b]}")
         for k, (wann, fertige) in offen.items():
             print(f"Reserviert: {k} – {len(fertige)} von {len(bereich(k))} Kapiteln auf dem Zweig {ZWEIG}{k}, letzter Stand {wann}")
-        rest = [(b, c) for b in dict.fromkeys(b for b, _ in belegt) for c in range(1, KAPITEL[b] + 1) if (b, c) not in da and (b, c) not in belegt]
+        laeuft = {b for b, _ in belegt}
+        rest = [(b, c) for b in ORDNUNG if laeuft & {b, *NACH.get(b, ())} for c in range(1, KAPITEL[b] + 1) if (b, c) not in da and (b, c) not in belegt]
         if rest:
-            print("Folgt erst, wenn der reservierte Teil desselben Buchs auf main ist: " + ", ".join(name([(b, c) for c in cs]) for b, cs in je_buch(rest).items()))
+            print("Folgt erst, wenn der reservierte Teil auf main ist: " + ", ".join(name([(b, c) for c in cs]) for b, cs in je_buch(rest).items()))
         for t in ("at", "nt"):
             L = auftraege(t, belegt)
             print(f"Offen {t.upper()}: {len(L)} Aufträge, {zahl(sum(woerter(x) for x in L))} Wörter: " + ", ".join(name(x) + (f" (wartet auf {', '.join(wartet(x))})" if wartet(x) else "") for x in L))
