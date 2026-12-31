@@ -35,15 +35,29 @@ def buecher():
 
 
 @functools.lru_cache(maxsize=None)
+def _zeugen(buch):
+    return [lies(p)["verses"] if p.is_file() else {} for p in (ROOT / f"data/witness-texts/CNTR-GA{z}-{buch}.json" for z in ZEUGEN)]
+
+
+def _hat(texte, ref):
+    """Hat jede der beiden ältesten Handschriften den Vers? None: dort nicht erhalten"""
+    return [None if ref not in t else t[ref].strip("¶ ") not in ("", "-") for t in texte]
+
+
+def fehlt_beiden(ref):
+    """Neues Testament: Fehlt der Vers in beiden ältesten Handschriften?"""
+    return ref[:3] in buecher() and _hat(_zeugen(ref[:3]), ref) == [False, False]
+
+
+@functools.lru_cache(maxsize=None)
 def bestand(buch):
     """{Vers: Fall} für alle Verse des Buchs, bei denen Grundtext und Handschriften nicht alle übereinstimmen."""
     if buch not in buecher():
         return {r: f for r, f in AT.items() if r.startswith(f"{buch}.")}
     grund = {t["reference"] for p in (ROOT / "data/tokens").glob(f"SBLGNT-{buch}-[0-9][0-9][0-9].json") for t in lies(p).get("tokens") or []}
-    texte = [lies(p)["verses"] if p.is_file() else {} for p in (ROOT / f"data/witness-texts/CNTR-GA{z}-{buch}.json" for z in ZEUGEN)]
-    out = {}
+    texte, out = _zeugen(buch), {}
     for ref in (f"{buch}.{c}.{v}" for c, n in enumerate(buecher()[buch], 1) for v in range(1, n + 1)):
-        hat = [None if ref not in t else t[ref].strip("¶ ") not in ("", "-") for t in texte]   # None: dort nicht erhalten
+        hat = _hat(texte, ref)
         if ref in grund and False not in hat:
             continue
         if None in hat:   # kam bisher bei keinem abweichenden Vers vor; die Regel sagt dazu nichts
