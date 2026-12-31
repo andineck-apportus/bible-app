@@ -1,0 +1,143 @@
+{
+ "id": "CORE-PSA-005-001-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.5.1-PSA.5.7",
+ "target": "TU-PSA-005-001-007",
+ "core_de": "Am Morgen betet der Beter zu JHWH, seinem König und seinem Gott, und hält Ausschau. Frevel gefällt Gott nicht, und Prahler bestehen nicht vor ihm; der Beter aber darf durch die grosse Treue JHWHs in das Haus JHWHs kommen.",
+ "gist_de": "Am Morgen hört JHWH die Stimme des Beters. Frevel gefällt Gott nicht; der Beter sagt: «Ich aber darf durch deine grosse Treue in dein Haus kommen.»",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "der Beter (sagt «ich»; die Überschrift nennt David)",
+  "addressee": "FIG-GOTT"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "poem",
+    "subtype": "Bitte – Begründung – «Ich aber»",
+    "range": "PSA.5.1-PSA.5.7",
+    "elements": [
+     {
+      "label": "Bitte: JHWH soll die Worte, das Seufzen und den Hilfeschrei des Beters hören",
+      "ref": "PSA.5.1-PSA.5.2",
+      "role": "Anrede und Bitte"
+     },
+     {
+      "label": "Am Morgen hört JHWH seine Stimme; er legt JHWH seine Worte vor und hält Ausschau",
+      "ref": "PSA.5.3",
+      "role": "Zuversicht"
+     },
+     {
+      "label": "Wer vor Gott nicht besteht ↔ wer in sein Haus kommen darf",
+      "ref": "PSA.5.4-PSA.5.7",
+      "role": "Begründung",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "der Beter",
+       "to": "FIG-GOTT",
+       "refs": [
+        "PSA.5.1-PSA.5.7"
+       ]
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Die Unheil tun ↔ ich aber",
+    "range": "PSA.5.4-PSA.5.7",
+    "elements": [
+     {
+      "label": "Frevel gefällt Gott nicht, Böses ist bei ihm nicht zu Gast",
+      "ref": "PSA.5.4",
+      "role": "Gott"
+     },
+     {
+      "label": "Prahler bestehen nicht vor Gottes Augen; er hasst alle, die Unheil tun",
+      "ref": "PSA.5.5",
+      "role": "die einen"
+     },
+     {
+      "label": "Wer Lüge redet, den vernichtet er; wer Blut vergiesst und betrügt, den verabscheut JHWH",
+      "ref": "PSA.5.6",
+      "role": "die einen"
+     },
+     {
+      "label": "Der Beter darf durch Gottes grosse Treue in sein Haus kommen und betet in Ehrfurcht an",
+      "ref": "PSA.5.7",
+      "role": "ich aber"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.5.1-PSA.5.3",
+   "text_de": "Der Beter bittet JHWH, seinen König und Gott, ihn zu hören; am Morgen legt er JHWH seine Worte vor und hält Ausschau.",
+   "reason_de": "Anrede und Bitte (Kriterien 1 und 2).",
+   "keywords": [
+    "mein König und mein Gott",
+    "am Morgen lege ich dir meine Worte vor"
+   ]
+  },
+  {
+   "reference": "PSA.5.4-PSA.5.6",
+   "text_de": "Gott gefällt kein Frevel; Prahler bestehen nicht vor seinen Augen, und wer Lüge redet, den vernichtet er.",
+   "reason_de": "Begründung und die eine Seite des Gegensatzes (Kriterium 1).",
+   "keywords": [
+    "kein Gott, dem Frevel gefällt",
+    "Prahler bestehen nicht vor deinen Augen"
+   ]
+  },
+  {
+   "reference": "PSA.5.7",
+   "text_de": "Der Beter darf durch JHWHs grosse Treue in sein Haus kommen und betet in Ehrfurcht an.",
+   "reason_de": "Die andere Seite, «Ich aber» (Kriterien 1 und 3).",
+   "keywords": [
+    "durch deine grosse Treue in dein Haus kommen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Überschrift mit den Nechilot ([[PSA.5.1]]); was das Wort bedeutet, ist unbekannt"
+ ],
+ "persons": [
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.5.1-PSA.5.7",
+   "fingerprint": "90836f8b4a3e0e40"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, drei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu die Zusammenfassung in beiden Sprachen. Bestätigt: Bitte, Begründung und «Ich aber»; der geänderte Wortlaut von 5,1 («Leih … dein Ohr») passt zu Moment und Struktur. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "5,6: «wer Blut vergiesst und betrügt, den verabscheut JHWH» fehlte in der Zusammenfassung → ergänzt, beide Sprachen"
+  ]
+ }
+}

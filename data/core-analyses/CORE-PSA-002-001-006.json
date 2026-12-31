@@ -1,0 +1,152 @@
+{
+ "id": "CORE-PSA-002-001-006",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.2.1-PSA.2.6",
+ "target": "TU-PSA-002-001-006",
+ "core_de": "Der Psalm fragt, warum Nationen toben; die Könige der Erde verbünden sich gegen JHWH und seinen Gesalbten. Der im Himmel thront, lacht über sie und sagt in seinem Zorn, dass er seinen König auf Zion eingesetzt hat.",
+ "gist_de": "Die Könige der Erde verbünden sich gegen JHWH und seinen Gesalbten. Der im Himmel thront, lacht und sagt: «Ich aber habe meinen König eingesetzt auf Zion, meinem heiligen Berg!»",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "der Psalm nennt keinen Sprecher"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Frage – Rede der Herrscher – Antwort vom Himmel",
+    "range": "PSA.2.1-PSA.2.6",
+    "elements": [
+     {
+      "label": "Warum toben Nationen und denken sich Völkerschaften Nichtiges aus?",
+      "ref": "PSA.2.1",
+      "role": "Frage des Psalms"
+     },
+     {
+      "label": "Die Könige der Erde stellen sich auf gegen JHWH und gegen seinen Gesalbten",
+      "ref": "PSA.2.2",
+      "role": "Aufstand"
+     },
+     {
+      "label": "«Lasst uns ihre Fesseln zerreissen und ihre Stricke von uns werfen!»",
+      "ref": "PSA.2.3",
+      "role": "Rede der Herrscher"
+     },
+     {
+      "label": "Der im Himmel thront, lacht und spottet über sie",
+      "ref": "PSA.2.4",
+      "role": "Reaktion"
+     },
+     {
+      "label": "Im Zorn erschreckt er sie und sagt: «Ich aber habe meinen König eingesetzt auf Zion, meinem heiligen Berg!»",
+      "ref": "PSA.2.5-PSA.2.6",
+      "role": "Antwort JHWHs"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "Sprecher des Psalms",
+       "refs": [
+        "PSA.2.1-PSA.2.2",
+        "PSA.2.4-PSA.2.5"
+       ]
+      },
+      {
+       "who": "die Könige und Herrscher",
+       "to": "zueinander",
+       "refs": [
+        "PSA.2.3"
+       ]
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "die Könige und Herrscher",
+       "refs": [
+        "PSA.2.6"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "ACT.4.25-ACT.4.26"
+       ],
+       "kind": "Zitat",
+       "note": "Die Gemeinde in Jerusalem betet mit diesen Versen."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.2.1-PSA.2.3",
+   "text_de": "Der Psalm fragt, warum Nationen toben; die Könige der Erde verbünden sich gegen JHWH und seinen Gesalbten und wollen ihre Fesseln zerreissen.",
+   "reason_de": "Frage und Aufstand, mit der Rede der Herrscher (Kriterien 1 und 2).",
+   "keywords": [
+    "Warum toben Nationen",
+    "gegen JHWH und gegen seinen Gesalbten",
+    "ihre Fesseln zerreissen"
+   ]
+  },
+  {
+   "reference": "PSA.2.4-PSA.2.6",
+   "text_de": "Der im Himmel thront, lacht und sagt in seinem Zorn, dass er seinen König auf Zion eingesetzt hat.",
+   "reason_de": "Antwort und Höhepunkt des Abschnitts (Kriterien 1 und 2).",
+   "keywords": [
+    "der im Himmel thront, lacht",
+    "Ich aber habe meinen König eingesetzt auf Zion"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Zorn und Zornglut ([[PSA.2.5]]) sind in einem Wort zusammengefasst"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GESALBTER-PSALM-2"
+ ],
+ "places": [
+  "FIG-ORT-ZION"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.2.1-PSA.2.6",
+   "fingerprint": "517591477963336b"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, zwei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu die Zusammenfassung in beiden Sprachen. Bestätigt: Frage bleibt Frage, Rede der Herrscher und Rede vom Himmel richtig zugeordnet. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "2,5: «erschreckt er sie» fehlte in der Struktur und unter «weggelassen» → in der Struktur ergänzt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-GOTT"
+    ]
+   }
+  }
+ ]
+}

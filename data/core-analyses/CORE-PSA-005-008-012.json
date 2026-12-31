@@ -1,0 +1,153 @@
+{
+ "id": "CORE-PSA-005-008-012",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.5.8-PSA.5.12",
+ "target": "TU-PSA-005-008-012",
+ "core_de": "Der Beter bittet JHWH, ihn in Gerechtigkeit zu leiten und die schuldig zu sprechen, in deren Mund nichts verlässlich ist. Alle aber, die bei JHWH Zuflucht suchen, sollen sich für immer freuen, denn JHWH segnet den Gerechten.",
+ "gist_de": "Der Beter bittet JHWH, ihn zu leiten und seine Gegner schuldig zu sprechen. Alle, die bei JHWH Zuflucht suchen, sollen sich freuen: Er umgibt den Gerechten wie mit einem grossen Schild.",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "der Beter (sagt «ich»; die Überschrift nennt David)",
+  "addressee": "FIG-GOTT"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "poem",
+    "subtype": "Drei Bitten und ihre Begründung",
+    "range": "PSA.5.8-PSA.5.12",
+    "elements": [
+     {
+      "label": "Für den Beter: JHWH soll ihn in Gerechtigkeit leiten und den Weg vor ihm ebnen",
+      "ref": "PSA.5.8",
+      "role": "Bitte"
+     },
+     {
+      "label": "Gegen die Gegner: Gott soll sie schuldig sprechen und verstossen",
+      "ref": "PSA.5.9-PSA.5.10",
+      "role": "Bitte",
+      "child": "s2"
+     },
+     {
+      "label": "Für alle, die bei JHWH Zuflucht suchen: Sie sollen sich freuen und für immer jubeln; JHWH soll seinen Schutz über sie ausbreiten",
+      "ref": "PSA.5.11",
+      "role": "Bitte"
+     },
+     {
+      "label": "Denn JHWH segnet den Gerechten und umgibt ihn wie mit einem grossen Schild mit Wohlgefallen",
+      "ref": "PSA.5.12",
+      "role": "Begründung"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "PSA.5.10",
+       "kind": "Bitte",
+       "note": "Dass die Gegner fallen, ist erbeten, nicht berichtet."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "Was sie tun → was der Beter erbittet",
+    "range": "PSA.5.9-PSA.5.10",
+    "elements": [
+     {
+      "label": "In ihrem Mund ist nichts Verlässliches, ihr Inneres ist Verderben; ein offenes Grab ist ihre Kehle, ihre Zunge machen sie glatt",
+      "ref": "PSA.5.9",
+      "role": "Klage über die Gegner"
+     },
+     {
+      "label": "Gott soll sie schuldig sprechen; sie sollen durch ihre eigenen Pläne fallen",
+      "ref": "PSA.5.10",
+      "role": "Bitte"
+     },
+     {
+      "label": "Denn sie haben sich gegen Gott aufgelehnt",
+      "ref": "PSA.5.10",
+      "role": "Begründung"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "ROM.3.13"
+       ],
+       "kind": "Zitat",
+       "note": "Paulus zitiert den Satz vom offenen Grab."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.5.8",
+   "text_de": "Der Beter bittet JHWH, ihn in Gerechtigkeit zu leiten und den Weg JHWHs vor ihm zu ebnen.",
+   "reason_de": "Bitte für sich selbst (Kriterien 1 und 2).",
+   "keywords": [
+    "leite mich in deiner Gerechtigkeit",
+    "Ebne deinen Weg vor mir"
+   ]
+  },
+  {
+   "reference": "PSA.5.9-PSA.5.10",
+   "text_de": "In ihrem Mund ist nichts Verlässliches; er bittet, dass Gott sie schuldig spricht und sie durch ihre eigenen Pläne fallen.",
+   "reason_de": "Klage über die Gegner und Bitte gegen sie (Kriterium 1).",
+   "keywords": [
+    "in ihrem Mund ist nichts Verlässliches",
+    "Sie sollen fallen durch ihre eigenen Pläne"
+   ]
+  },
+  {
+   "reference": "PSA.5.11-PSA.5.12",
+   "text_de": "Alle, die bei JHWH Zuflucht suchen, sollen sich freuen; denn JHWH segnet den Gerechten und umgibt ihn wie mit einem Schild.",
+   "reason_de": "Schluss: Wunsch und Zuversicht (Kriterium 3).",
+   "keywords": [
+    "alle, die bei dir Zuflucht suchen",
+    "wie mit einem grossen Schild"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die einzelnen Bilder für Mund, Kehle und Zunge ([[PSA.5.9]]) – in der Struktur"
+ ],
+ "persons": [
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.5.8-PSA.5.12",
+   "fingerprint": "7c2dfe5f2f102973"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, drei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu die Zusammenfassung in beiden Sprachen. Bestätigt: Bitten gegen die Gegner als Bitten, Begründungen bei ihrem Satz, Zitat in Römer 3,13. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "5,11: «Breite deinen Schutz über sie aus» fehlte in der Struktur → ergänzt"
+  ]
+ }
+}

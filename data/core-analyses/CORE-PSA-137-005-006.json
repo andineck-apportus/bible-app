@@ -1,0 +1,122 @@
+{
+ "id": "CORE-PSA-137-005-006",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.137.5-PSA.137.6",
+ "target": "TU-PSA-137-005-006",
+ "core_de": "Wenn der Beter Jerusalem vergisst, soll seine rechte Hand vergessen, was sie kann. Seine Zunge soll am Gaumen kleben, wenn er Jerusalem nicht höher stellt als seine grösste Freude.",
+ "gist_de": "Der Beter sagt: «Wenn ich dich vergesse, Jerusalem, dann soll meine rechte Hand vergessen, was sie kann!» Seine Zunge soll am Gaumen kleben, wenn er Jerusalem nicht höher stellt als seine grösste Freude.",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "der Beter (sagt «ich»)",
+  "addressee": "Jerusalem («dich»)"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "condition",
+    "subtype": "Wenn …, dann soll … – soll …, wenn …",
+    "range": "PSA.137.5-PSA.137.6",
+    "elements": [
+     {
+      "label": "Wenn der Beter Jerusalem vergisst",
+      "ref": "PSA.137.5",
+      "role": "Bedingung"
+     },
+     {
+      "label": "Dann soll seine rechte Hand vergessen, was sie kann",
+      "ref": "PSA.137.5",
+      "role": "Folge, die er auf sich nimmt"
+     },
+     {
+      "label": "Seine Zunge soll an seinem Gaumen kleben",
+      "ref": "PSA.137.6",
+      "role": "Folge, die er auf sich nimmt"
+     },
+     {
+      "label": "Wenn er nicht an Jerusalem denkt und die Stadt nicht höher stellt als seine grösste Freude",
+      "ref": "PSA.137.6",
+      "role": "Bedingung"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "vergessen",
+       "refs": [
+        "PSA.137.5"
+       ],
+       "role": "zuerst der Beter, dann seine Hand; im Hebräischen dasselbe Verb"
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "PSA.137.5",
+       "note": "Bis hier redeten mehrere («wir»), jetzt redet einer («ich»)."
+      }
+     ],
+     "modality": [
+      {
+       "ref": "PSA.137.5-PSA.137.6",
+       "kind": "Selbstverwünschung",
+       "note": "Der Beter wünscht sich Schlimmes für den Fall, dass er Jerusalem vergisst."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.137.5",
+   "text_de": "Wenn der Beter Jerusalem vergisst, soll seine rechte Hand vergessen, was sie kann.",
+   "reason_de": "Selbstverwünschung mit Wortspiel (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "Wenn ich dich vergesse, Jerusalem"
+   ]
+  },
+  {
+   "reference": "PSA.137.6",
+   "text_de": "Seine Zunge soll am Gaumen kleben, wenn er Jerusalem nicht höher stellt als seine grösste Freude.",
+   "reason_de": "Zweite Selbstverwünschung (Kriterien 1 und 3).",
+   "keywords": [
+    "Meine Zunge soll an meinem Gaumen kleben",
+    "höher stelle als meine grösste Freude"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Keine Glieder weggelassen"
+ ],
+ "persons": [],
+ "places": [
+  "FIG-ORT-JERUSALEM"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.137.5-PSA.137.6",
+   "fingerprint": "d0145bde5c323c9a"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, zwei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu Titel und Zusammenfassung in beiden Sprachen. Bestätigt: Selbstverwünschung mit Bedingung und Folge; Leitwort am Hebräischen geprüft. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "Kurzsatz: Sprecher vor dem Zitat genannt",
+   "137,6: «Der Beter will Jerusalem höher stellen» machte aus der Bedingung einen Vorsatz → «wenn er Jerusalem nicht höher stellt …», beide Sprachen"
+  ]
+ }
+}

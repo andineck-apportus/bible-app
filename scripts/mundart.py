@@ -456,7 +456,7 @@ _WORT = re.compile(r"[A-Za-zÄÖÜäöüÀ-ÿ]+")
 
 # Werktitel, wörtliche fremdsprachige Zitate (Regel Runde 4) und biblische Namen, die wie ein Mundartwort aussehen: vor der Prüfung entfernt
 FREMD = ["Matthew's Gospel", "Luke's Gospel", "Abba Isn't Daddy", "Das Evangelium des Johannes", "La date de la Cène",
-         "Im Anfang war die Tat", "Giv'at ha-Mivtar", "Jaare-Oregim", "Nevi'im", "ta'am", "La Légende des siècles", "Luke's", "ra'a"]
+         "Im Anfang war die Tat", "Giv'at ha-Mivtar", "Jaare-Oregim", "vo Jaar", "«Jaar»", "Nevi'im", "ta'am", "La Légende des siècles", "Luke's", "ra'a"]
 
 
 def pruefe(text):

@@ -75,7 +75,7 @@ const rich=s=>esc(ohneKennung(String(s||''))).replace(/\[\[([0-9A-Z]{3}(?:\.[0-9
 const plain=s=>ohneKennung(String(s||'')).replace(/\[\[([^\]]+)\]\]/g,(m,r)=>refText(r));
 // Absätze; Zeilen mit «– » werden eine Liste, darin Pfeile und Gegensätze Spalten
 const paras=s=>String(s||'').split(/\n{2,}/).filter(Boolean).map(p=>p.split(/\n(?=– )|(?<=(?:^|\n)– [^\n]*)\n(?!– )/).map(z=>z.startsWith('– ')?`<li>${gliedHtml(z.slice(2))}</li>`:`<p>${rich(z)}</p>`).join('').replace(/(?:<li>.*?<\/li>)+/gs,'<ul class="sz-l">$&</ul>')).join('');
-const satz=s=>{const t=plain(s),re=/[^\s.]{2}[.!?][»"”’)]*(?=\s+[«"A-ZÄÖÜ]|\s*$)/g;let m;   // erster ganzer Satz; nie mitten in einem Zitat
+const satz=s=>{const t=plain(s),re=/[^\s.]{2}[.!?][»"”’)]*(?=\s+[«"A-ZÄÖÜ]|\s*$|\s*\n)/g;let m;   // erster ganzer Satz, auch vor einer Liste; nie mitten in einem Zitat
   while(m=re.exec(t)){const x=t.slice(0,m.index+m[0].length);if(x.split('«').length===x.split('»').length)return x;}return t;};
 
 // ------------------------------------------------------------------ Pakete der App (docs/PAKETE.md)

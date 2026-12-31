@@ -188,6 +188,8 @@ def _gsw(o, drin=False):
     if isinstance(o, list):
         return [_gsw(v, drin) for v in o]
     if isinstance(o, dict):
+        if o.get("wort") and o.get("de") == o.get("gsw"):   # Begriff eines Buchs, in beiden Sprachen gleich: fester Name («Jaar», [[PSA.132.6]])
+            return o
         return {k: v if k in OHNE else _gsw(v, drin or k == "gsw" or k.endswith("_gsw")) for k, v in o.items()}
     return o
 

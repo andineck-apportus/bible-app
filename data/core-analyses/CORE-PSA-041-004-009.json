@@ -1,0 +1,171 @@
+{
+ "id": "CORE-PSA-041-004-009",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.41.4-PSA.41.9",
+ "target": "TU-PSA-041-004-009",
+ "core_de": "Der Beter hat JHWH um Gnade und Heilung gebeten, denn er hat gegen JHWH gesündigt. Seine Feinde fragen, wann er stirbt, und tuscheln über ihn. Sogar der Mensch, dem er vertraute, hat gegen ihn die Ferse erhoben.",
+ "gist_de": "Die Feinde des Beters fragen: «Wann stirbt er und vergeht sein Name?» Sogar der Mensch, dem er vertraute und der sein Brot ass, hat gegen ihn die Ferse erhoben.",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "der Beter (sagt «ich»; die Überschrift nennt David)",
+  "addressee": "Gott in Vers 4; danach redet der Beter über seine Feinde"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "poem",
+    "subtype": "Bitte und Klage",
+    "range": "PSA.41.4-PSA.41.9",
+    "elements": [
+     {
+      "label": "Der Beter sagte: «JHWH, sei mir gnädig! Heile meine Seele, denn ich habe gegen dich gesündigt!»",
+      "ref": "PSA.41.4",
+      "role": "Bitte mit Bekenntnis"
+     },
+     {
+      "label": "Seine Feinde reden Böses, und sogar ein Vertrauter wendet sich gegen ihn",
+      "ref": "PSA.41.5-PSA.41.9",
+      "role": "Klage",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "PSA.41.4",
+       "note": "Der hebräische Text zeigt nicht an, wo dieses Gebet endet; es kann auch bis [[PSA.41.10]] reichen."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "climax",
+    "subtype": "Von den Feinden bis zum Vertrauten",
+    "range": "PSA.41.5-PSA.41.9",
+    "elements": [
+     {
+      "label": "Die Feinde reden Böses über ihn: «Wann stirbt er und vergeht sein Name?»",
+      "ref": "PSA.41.5",
+      "role": "die Feinde"
+     },
+     {
+      "label": "Einer kommt, um nach ihm zu sehen, und redet Falsches; sein Herz sammelt Unheil, er geht hinaus und redet davon",
+      "ref": "PSA.41.6",
+      "role": "ein Besucher"
+     },
+     {
+      "label": "Alle, die ihn hassen, tuscheln miteinander und planen sein Unglück",
+      "ref": "PSA.41.7",
+      "role": "alle, die ihn hassen"
+     },
+     {
+      "label": "Etwas Verderbliches sei über ihn ausgegossen, und er stehe nicht wieder auf",
+      "ref": "PSA.41.8",
+      "role": "ihre Worte"
+     },
+     {
+      "label": "Sogar der Mensch, mit dem er in Frieden lebte, dem er vertraute und der sein Brot ass, hat gegen ihn die Ferse erhoben",
+      "ref": "PSA.41.9",
+      "role": "sogar der Vertraute"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die Feinde",
+       "refs": [
+        "PSA.41.5"
+       ],
+       "note": "Sie reden vom Beter, nicht zu ihm."
+      },
+      {
+       "who": "wohl alle, die ihn hassen",
+       "refs": [
+        "PSA.41.8"
+       ],
+       "note": "Der hebräische Text leitet die Worte nicht ein."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "JHN.13.18"
+       ],
+       "kind": "Zitat",
+       "note": "Dort führt Jesus den Satz vom Brot und von der Ferse an."
+      }
+     ]
+    },
+    "visual": "stairs",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.41.4",
+   "text_de": "Der Beter sagte: JHWH soll ihm gnädig sein und seine Seele heilen, denn er hat gegen JHWH gesündigt.",
+   "reason_de": "Bitte mit Bekenntnis (Kriterien 1 und 2).",
+   "keywords": [
+    "sei mir gnädig",
+    "ich habe gegen dich gesündigt"
+   ]
+  },
+  {
+   "reference": "PSA.41.5-PSA.41.8",
+   "text_de": "Seine Feinde fragen, wann er stirbt; alle, die ihn hassen, tuscheln über ihn.",
+   "reason_de": "Reden der Feinde, zählt als ein Moment (Kriterium 2).",
+   "keywords": [
+    "Wann stirbt er und vergeht sein Name",
+    "Miteinander tuscheln über mich"
+   ]
+  },
+  {
+   "reference": "PSA.41.9",
+   "text_de": "Sogar der Mensch, dem er vertraute und der sein Brot ass, hat gegen ihn die Ferse erhoben.",
+   "reason_de": "Höhepunkt der Klage (Kriterien 2 und 3).",
+   "keywords": [
+    "dem ich vertraute",
+    "die Ferse erhoben"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Das Herz des Besuchers, das Unheil sammelt ([[PSA.41.6]]), und das Verderbliche, das über den Beter ausgegossen sei ([[PSA.41.8]]) – in der Struktur"
+ ],
+ "persons": [
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.41.4-PSA.41.9",
+   "fingerprint": "cf3d96947ce6a863"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, drei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu Titel und Zusammenfassung in beiden Sprachen. Bestätigt: Bitte im Rückblick, Reden der Feinde als Rede, Steigerung bis zum Vertrauten, Zitat im Johannesevangelium. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "41,6: Es ist das Herz des Besuchers, das Unheil sammelt",
+   "Titel: «ein Freund wird untreu» → «sogar ein Vertrauter ist gegen ihn»; 41,9 sagt «dem ich vertraute»",
+   "Angeredeter: nur in Vers 4 Gott",
+   "Auslassungen der Zusammenfassung nachgetragen: 41,6 und 41,8"
+  ]
+ }
+}
