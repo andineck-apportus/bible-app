@@ -1,0 +1,276 @@
+{
+ "id": "CORE-JER-036-001-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JER.36.1-JER.36.8",
+ "target": "TU-JER-036-001-008",
+ "core_de": "JHWH befiehlt Jeremia, alle Worte, die er zu ihm geredet hat, auf eine Schriftrolle zu schreiben; vielleicht hört das Haus Juda von all dem Unheil, damit sie umkehren, und dann vergibt er ihre Schuld. Baruch schreibt nach Jeremias Diktat und liest die Worte im Haus JHWHs vor.",
+ "gist_de": "JHWH befiehlt Jeremia, alle Worte, die er zu ihm geredet hat, auf eine Schriftrolle zu schreiben. Vielleicht hört das Haus Juda vom Unheil, damit sie umkehren; dann vergibt er ihnen. Baruch schreibt nach Jeremias Diktat und liest die Worte im Haus JHWHs vor.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Auftrag JHWHs – Diktat – Auftrag Jeremias – Lesung",
+    "range": "JER.36.1-JER.36.8",
+    "elements": [
+     {
+      "label": "Im vierten Jahr Jojakims, des Königs von Juda, kommt dieses Wort von JHWH zu Jeremia",
+      "ref": "JER.36.1",
+      "role": "Zeit"
+     },
+     {
+      "label": "Jeremia soll alle Worte auf eine Schriftrolle schreiben, die JHWH über Israel, Juda und alle Nationen zu ihm geredet hat, seit den Tagen Joschijas und bis zu diesem Tag",
+      "ref": "JER.36.2",
+      "role": "Auftrag JHWHs"
+     },
+     {
+      "label": "Vielleicht hört das Haus Juda vom Unheil, damit sie umkehren",
+      "ref": "JER.36.3",
+      "role": "Absicht",
+      "child": "s2"
+     },
+     {
+      "label": "Jeremia ruft Baruch, und Baruch schreibt nach Jeremias Diktat alle Worte JHWHs auf eine Schriftrolle",
+      "ref": "JER.36.4",
+      "role": "Diktat"
+     },
+     {
+      "label": "Baruch soll die Worte im Haus JHWHs vorlesen",
+      "ref": "JER.36.5-JER.36.7",
+      "role": "Auftrag Jeremias",
+      "child": "s3"
+     },
+     {
+      "label": "Baruch tut alles, was Jeremia ihm befohlen hat: Er liest im Haus JHWHs aus der Schrift die Worte JHWHs vor",
+      "ref": "JER.36.8",
+      "role": "Ausführung"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "nach dem Diktat",
+       "refs": [
+        "JER.36.4",
+        "JER.36.6"
+       ],
+       "role": "sagt, wie die Worte in die Rolle kommen"
+      },
+      {
+       "word": "vielleicht",
+       "refs": [
+        "JER.36.3",
+        "JER.36.7"
+       ],
+       "role": "steht im Auftrag JHWHs und im Auftrag Jeremias"
+      },
+      {
+       "word": "umkehren, jeder von seinem bösen Weg",
+       "refs": [
+        "JER.36.3",
+        "JER.36.7"
+       ],
+       "role": "steht in beiden Aufträgen nach «vielleicht»"
+      }
+     ],
+     "speakers": [
+      {
+       "who": "narrator",
+       "to": "die Leserinnen und Leser",
+       "refs": [
+        "JER.36.1",
+        "JER.36.4",
+        "JER.36.8"
+       ]
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-JEREMIA",
+       "refs": [
+        "JER.36.2-JER.36.3"
+       ]
+      },
+      {
+       "who": "FIG-JEREMIA",
+       "to": "FIG-BARUCH",
+       "refs": [
+        "JER.36.5-JER.36.7"
+       ]
+      }
+     ],
+     "chronology": [
+      {
+       "ref": "JER.36.1",
+       "note": "Viertes Jahr Jojakims, dasselbe Jahr wie in [[JER.25.1]] und [[JER.45.1]]."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "JER.36.2",
+       "note": "Die Septuaginta (Ausgabe von Swete) hat «Jerusalem» statt «Israel»."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "cause",
+    "subtype": "was JHWH mit der Rolle will",
+    "range": "JER.36.3",
+    "elements": [
+     {
+      "label": "Vielleicht hört das Haus Juda von all dem Unheil, das JHWH ihnen anzutun plant",
+      "ref": "JER.36.3",
+      "role": "Möglichkeit"
+     },
+     {
+      "label": "Damit sie umkehren, jeder von seinem bösen Weg",
+      "ref": "JER.36.3",
+      "role": "Zweck"
+     },
+     {
+      "label": "Dann vergibt JHWH ihre Schuld und ihre Sünde",
+      "ref": "JER.36.3",
+      "role": "Folge"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "JER.36.3",
+       "kind": "vielleicht",
+       "note": "Ob das Haus Juda hört und umkehrt, bleibt offen."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "JER.26.3",
+       "kind": "ähnlicher Satz",
+       "note": "Auch dort heisst es: Vielleicht hören sie und kehren um, jeder von seinem bösen Weg."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "argument",
+    "subtype": "was Jeremia Baruch aufträgt, und weshalb",
+    "range": "JER.36.5-JER.36.7",
+    "elements": [
+     {
+      "label": "Jeremia ist verhindert und kann nicht ins Haus JHWHs gehen",
+      "ref": "JER.36.5",
+      "role": "Lage"
+     },
+     {
+      "label": "Baruch soll an einem Fasttag im Haus JHWHs dem Volk und ganz Juda, allen, die aus ihren Städten kommen, aus der Rolle die Worte JHWHs vorlesen",
+      "ref": "JER.36.6",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Vielleicht bringen sie ihre Bitte um Gnade vor JHWH und kehren um",
+      "ref": "JER.36.7",
+      "role": "Möglichkeit"
+     },
+     {
+      "label": "Denn gross sind der Zorn und der Grimm, die JHWH gegen dieses Volk angekündigt hat",
+      "ref": "JER.36.7",
+      "role": "Grund"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "JER.36.7",
+       "kind": "vielleicht",
+       "note": "Jeremia sagt nicht, dass sie umkehren werden."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "JER.36.5",
+       "note": "Warum Jeremia nicht ins Haus JHWHs gehen kann, sagt der Text nicht. Dasselbe Wort heisst in [[JER.33.1]] «eingesperrt»; hier kann er sich mit Baruch verstecken ([[JER.36.19]])."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JER.36.2-JER.36.3",
+   "text_de": "Jeremia soll alle Worte JHWHs auf eine Schriftrolle schreiben; vielleicht hört das Haus Juda vom Unheil, damit sie umkehren, dann vergibt JHWH ihre Schuld.",
+   "reason_de": "Auftrag und Absicht (Kriterien 1, 2 und 3).",
+   "keywords": [
+    "Nimm dir eine Schriftrolle",
+    "Vielleicht hört das Haus Juda",
+    "Dann vergebe ich ihre Schuld"
+   ]
+  },
+  {
+   "reference": "JER.36.4",
+   "text_de": "Baruch schreibt nach Jeremias Diktat alle Worte JHWHs auf.",
+   "reason_de": "Ausführung (Kriterium 1).",
+   "keywords": [
+    "nach dem Diktat Jeremias"
+   ]
+  },
+  {
+   "reference": "JER.36.5-JER.36.8",
+   "text_de": "Jeremia ist verhindert; Baruch liest im Haus JHWHs aus der Schrift die Worte JHWHs vor.",
+   "reason_de": "Zweiter Auftrag und Ausführung (Kriterien 1 und 3).",
+   "keywords": [
+    "Ich bin verhindert",
+    "im Haus JHWHs vor"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Warum Jeremia verhindert ist ([[JER.36.5]]) – sagt der Text nicht; in der Struktur vermerkt"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-JEREMIA",
+  "FIG-BARUCH"
+ ],
+ "places": [
+  "FIG-ORT-TEMPEL-SALOMOS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JER.36.1-JER.36.8",
+   "fingerprint": "6d3451720a986857"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Auftrag JHWHs, Diktat und Auftrag Jeremias am Text 36,1–8 geprüft; «vielleicht» und «Diktat» am hebräischen Wort, 25,1, 26,3 und 45,1 nachgeschlagen. Zusammenfassung, Titel und Kurzfassung Hochdeutsch und Züritüütsch in einem eigenen Durchgang gelesen.",
+  "changes_de": [
+   "Kurzfassung: Das Haus Juda hört vom Unheil; «davon» war unklar (36,3). In beiden Sprachen.",
+   "Struktur: «damit sie umkehren» als Zweck, nicht als zweite Möglichkeit (36,3).",
+   "Zusammenfassung: Baruch soll auch ganz Juda vorlesen (36,6); letzter Satz vollständig (36,8). In beiden Sprachen."
+  ]
+ }
+}

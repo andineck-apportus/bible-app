@@ -2,6 +2,18 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.66 — 2026-12-31 — Jeremia ganz übersetzt
+
+- **Jeremia 29–52 aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 675 Verse in 91 Abschnitten, mit Wortzuordnung, 634 Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu für das ganze Buch. Zusammen mit den Kapiteln 1–28 (v1.61) ist das Buch vollständig; die App zeigt es jetzt.
+- **Gleicher Satz, gleicher Wortlaut:** Was im Buch zweimal steht, lautet gleich, zum Beispiel [[JER.6.22-JER.6.24]] und [[JER.50.41-JER.50.43]], [[JER.10.12-JER.10.16]] und [[JER.51.15-JER.51.19]]. Kapitel 52 folgt dem Wortlaut von [[2KI.24.18-2KI.25.30]]; es weicht nur ab, wo auch der hebräische Text abweicht.
+- **Ankündigung bleibt Ankündigung, Rede bleibt Rede:** Die Zusammenfassungen unterscheiden, was geschieht, was JHWH ankündigt und was jemand sagt. Wo der Text den Sprecher nicht nennt, bleibt er offen.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 114 Entscheide nennen eine andere Lesart oder Deutung mit Bewertung, 44 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Menschen, Gruppen, Wesen und Orte:** 41 neue Einträge, mit den Kernanalysen verknüpft, zum Beispiel Ebed-Melech, die Rechabiter, Johanan, der Wachthof und die Zisterne Malkijas. Bestehende sind um Jeremia ergänzt, etwa Gedalja, Ismael und Nebusaradan. Der Stammbaum ordnet auch die Kapitel 29–52 dem König zu, den der Text nennt.
+- **Jeremia 1–28 überarbeitet:** Die Mundart folgt im ganzen Buch derselben Schreibweise. In [[JER.27.9]] stehen die Worte der Propheten jetzt als wörtliche Rede, in [[JER.5.7]] steht nach der Regel zu «Hure» und «Prostituierte» jetzt «Prostituierte».
+- **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 287 Verse mit JHWH in Jeremia 29–52. «Den Herrn JHWH» wird zu «Gott den HERRN».
+- **Ladegrösse:** Das Verzeichnis der App wächst mit jedem Buch; die erste Ansicht von Markus 4 lädt jetzt 361 kB. Die Grenze der Prüfung liegt neu bei 375 statt 360 kB ([PAKETE.md](docs/PAKETE.md)).
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu Jeremia fehlen noch.
+
 ## v1.65 — 2026-12-31 — Hesekiel übersetzt
 
 - **Hesekiel aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1273 Verse in 182 Abschnitten, mit Wortzuordnung, 1116 Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Die App zeigt das ganze Buch.
