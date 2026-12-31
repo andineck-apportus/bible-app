@@ -10,7 +10,7 @@
  "gist_de": "Leute sagen: «Kommt, wir wollen Pläne gegen Jeremia schmieden!» Jeremia bittet JHWH um Vergeltung: Sie haben für sein Leben eine Grube gegraben, und JHWH soll ihre Schuld nicht vergeben.",
  "mode": "prayer",
  "voice": {
-  "speaker": "nicht genannt («sie sagten», Vers 18); ab Vers 19 Jeremia zu JHWH"
+  "speaker": "nicht genannt («sie sagten», Vers 18); ab Vers 19 Jeremia zu JHWH (erschlossen)"
  },
  "structure": {
   "root": "s1",
@@ -46,13 +46,18 @@
        "to": "FIG-GOTT",
        "refs": [
         "JER.18.19-JER.18.23"
-       ]
+       ],
+       "note": "im Text nicht genannt; aus Vers 18 erschlossen"
       }
      ],
      "interpretation": [
       {
        "ref": "JER.18.18",
        "note": "Wer hier redet, sagt der Text nicht."
+      },
+      {
+       "ref": "JER.18.19-JER.18.23",
+       "note": "Der Text nennt den Betenden nicht. Dass es Jeremia ist, zeigt [[JER.18.18]]: Die Pläne richten sich gegen ihn."
       }
      ],
      "crossref": [
@@ -60,7 +65,7 @@
        "refs": [
         "NEH.4.5"
        ],
-       "note": "fast dieselbe Bitte: die Schuld nicht vergeben"
+       "note": "ähnliche Bitte: die Schuld nicht zudecken, die Sünde nicht auslöschen"
       }
      ],
      "modality": [
@@ -184,11 +189,145 @@
   "first_asserted_at": "2026-12-31",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Rede der Gegner, Bitten, Rückblick und Begründungen am Text 18,18–23 geprüft; wer in 18,18 redet und ob JHWH die Bitten erfüllt, bleibt offen.",
+  "changes_de": [
+   "Struktur und Sprecher: vermerkt, dass Jeremia ab 18,19 erschlossen ist.",
+   "Struktur: [[NEH.4.5]] ist eine ähnliche Bitte, nicht «fast dieselbe»; der Wortlaut ist anders."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Plan der Gegner – Gebet Jeremias",
+       "range": "JER.18.18-JER.18.23",
+       "elements": [
+        {
+         "label": "«Kommt, wir wollen Pläne gegen Jeremia schmieden!» Weisung, Rat und Wort gehen nicht verloren; mit der Zunge schlagen, nicht auf ihn achten",
+         "ref": "JER.18.18",
+         "role": "Rede der Gegner"
+        },
+        {
+         "label": "Gebet Jeremias",
+         "ref": "JER.18.19-JER.18.23",
+         "role": "Gebet",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "«sie», ohne Namen",
+          "refs": [
+           "JER.18.18"
+          ]
+         },
+         {
+          "who": "FIG-JEREMIA",
+          "to": "FIG-GOTT",
+          "refs": [
+           "JER.18.19-JER.18.23"
+          ]
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "JER.18.18",
+          "note": "Wer hier redet, sagt der Text nicht."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "NEH.4.5"
+          ],
+          "note": "fast dieselbe Bitte: die Schuld nicht vergeben"
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Bitte",
+          "ref": "JER.18.21-JER.18.23",
+          "note": "Bitte um Vergeltung; ob JHWH sie erfüllt, sagt der Text nicht."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "form",
+       "subtype": "Klage eines Einzelnen",
+       "form_type": "lament",
+       "range": "JER.18.19-JER.18.23",
+       "elements": [
+        {
+         "label": "Gib acht auf mich und hör auf die Stimme meiner Gegner",
+         "ref": "JER.18.19",
+         "role": "Anrede und Bitte"
+        },
+        {
+         "label": "Soll Gutes mit Bösem vergolten werden? Eine Grube für sein Leben; er stand vor JHWH, um Gutes über sie zu reden",
+         "ref": "JER.18.20",
+         "role": "Klage und Rückblick"
+        },
+        {
+         "label": "Was mit ihnen geschehen soll",
+         "ref": "JER.18.21-JER.18.22",
+         "role": "Bitte",
+         "child": "s3"
+        },
+        {
+         "label": "JHWH kennt ihren Plan, Jeremias Tod; er soll nicht vergeben, sie ins Stolpern bringen und zur Zeit seines Zorns an ihnen handeln",
+         "ref": "JER.18.23",
+         "role": "Schlussbitte"
+        }
+       ],
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "series",
+       "subtype": "Die Bitten im Einzelnen",
+       "range": "JER.18.21-JER.18.22",
+       "elements": [
+        {
+         "label": "Die Söhne dem Hunger, sie selbst dem Schwert",
+         "ref": "JER.18.21"
+        },
+        {
+         "label": "Die Frauen kinderlos und Witwen",
+         "ref": "JER.18.21"
+        },
+        {
+         "label": "Die Männer vom Tod umgebracht, die jungen Männer in der Schlacht erschlagen",
+         "ref": "JER.18.21"
+        },
+        {
+         "label": "Geschrei aus den Häusern, wenn plötzlich eine Räuberbande kommt; denn sie haben Grube und Schlingen gelegt",
+         "ref": "JER.18.22"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    },
+    "voice": {
+     "speaker": "nicht genannt («sie sagten», Vers 18); ab Vers 19 Jeremia zu JHWH"
+    },
     "gist_de": "Leute sagen: «Kommt, wir wollen Pläne gegen Jeremia schmieden!» Er bittet JHWH um Vergeltung: Sie haben für sein Leben eine Grube gegraben, und JHWH soll ihre Schuld nicht vergeben."
    }
   }
