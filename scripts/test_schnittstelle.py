@@ -84,6 +84,12 @@ def main():
         art = next((a for m, a in ART if re.fullmatch(m, n)), None)
         zahl[art] = zahl.get(art, 0) + 1
         pruefe(x, S["$defs"][art], n, S) if art else fehler.append(f"{n}: unbekannte Datei")
+    # Gottesname: «JHWH Gott» gehört nur zusammen, wenn «Gott» zum Namen gehört, nicht vor «ist» (31.12.2026)
+    for t, f, soll in (("Wenn JHWH Gott ist, dann folgt ihm nach!", "N", "Wenn der HERR Gott ist, dann folgt ihm nach!"),   # 1KI.18.21, JOS.22.34, PSA.100.3
+                       ("Und JHWH Gott rief den Menschen.", "N", "Und Gott der HERR rief den Menschen."),   # GEN.3.9
+                       ("Ich habe beim Herrn JHWH meine Zuflucht genommen.", "D", "Ich habe bei Gott dem HERRN meine Zuflucht genommen.")):   # PSA.73.28
+        if (hat := gottesname.ersetze(t, f)) != soll:
+            fehler.append(f"Gottesname: «{hat}» statt «{soll}»")
     # 2. Jeder Vers, unabhängig vom App-Bau aus data/translations/ gelesen
     I, NAV = D["index.json"], {b["code"]: b["verses_per_chapter"] for b in lies(ROOT / "data/navigation/NAV-PROT66-KJV.json")["books"]}
     faelle, verse, teilweise = gottesname.lade(), 0, []
