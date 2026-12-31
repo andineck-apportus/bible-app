@@ -259,6 +259,9 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
   dasselbe mit denselben Verben als «Spruch JHWHs» sagt ([[MIC.2.12]] und [[MIC.4.6]]); `voice` nennt die Stelle. Setzt eine Rede ohne Einleitung ein, heisst ihre
   Rolle in `structure` nach dem Inhalt («Ankündigung»); «Antwort» heisst sie nur, wenn der Text es sagt ([[HAB.2.2]]). Geht ein angekündigter Spruch über die Abschnittsgrenze
   ([[HAB.2.6-HAB.2.19]]), nennt der nächste Abschnitt erneut, wer ihn spricht. Eine Aufforderung, die kaum ernst gemeint ist ([[AMO.4.4]]), steht wörtlich in Anführungszeichen.
+- Eindeutige Bezüge (aus Zefanja, 2027-01-01): Steht vor «er», «ihm» oder «sein» ein anderes männliches Hauptwort (Tag, Baal, Rest), wird der Name wiederholt,
+  auch JHWH. Führt der Text jemanden erst ohne Namen ein («die gewalttätige Stadt», [[ZEP.3.1]]) und nennt den Namen später ([[ZEP.3.14]]), heisst er in der
+  Zusammenfassung bis dahin wie im Text; `voice` nennt den späteren Namen.
 - `omitted_de` nennt die Ebene, auf der das Weggelassene wirklich steht (Abschnitt, Kapitel oder nur Aufbau). Wird eine Zusammenfassung gekürzt, wird die Angabe nachgeführt.
 
 ## Umfang je Ebene
