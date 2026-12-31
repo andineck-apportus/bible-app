@@ -1,0 +1,228 @@
+{
+ "id": "CORE-DAN-002-001-013",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "DAN.2.1-DAN.2.13",
+ "target": "TU-DAN-002-001-013",
+ "core_de": "König Nebukadnezzar verlangt von den Weisen, dass sie ihn seinen Traum und die Deutung wissen lassen; sie sagen, das könne kein Mensch, und er befiehlt, alle Weisen von Babylon umzubringen.",
+ "gist_de": "König Nebukadnezzar verlangt, dass die Weisen ihn seinen Traum und die Deutung wissen lassen; die Chaldäer sagen, das könne kein Mensch, und der König befiehlt, alle Weisen von Babylon umzubringen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Traum – Streit um die Deutung – Urteil",
+    "range": "DAN.2.1-DAN.2.13",
+    "elements": [
+     {
+      "label": "König Nebukadnezzar hat Träume, sein Geist wird unruhig, und er lässt Wahrsagepriester, Beschwörer, Zauberer und Chaldäer rufen",
+      "ref": "DAN.2.1-DAN.2.3",
+      "role": "Anlass"
+     },
+     {
+      "label": "Der König und die Chaldäer reden über den Traum und seine Deutung",
+      "ref": "DAN.2.4-DAN.2.11",
+      "role": "Gespräch",
+      "child": "s2"
+     },
+     {
+      "label": "Der König wird wütend und befiehlt, alle Weisen von Babylon umzubringen",
+      "ref": "DAN.2.12",
+      "role": "Befehl"
+     },
+     {
+      "label": "Die Weisen sollen getötet werden, und man sucht Daniel und seine Gefährten, um sie zu töten",
+      "ref": "DAN.2.13",
+      "role": "Folge"
+     }
+    ],
+    "features": {
+     "chronology": [
+      {
+       "ref": "DAN.2.1",
+       "note": "Zweites Jahr der Regierung. Wie das zu den drei Jahren Ausbildung in [[DAN.1.5]] passt, sagt der Text nicht."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "DAN.2.3",
+       "note": "Ob der König den Traum vergessen hat oder die Weisen prüfen will, sagt der Text nicht."
+      },
+      {
+       "ref": "DAN.2.13",
+       "note": "Ob das Töten schon angefangen hat oder erst bevorsteht, lässt die aramäische Form offen."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "DAN.2.4",
+       "note": "Von hier bis 7,28 ist der Text aramäisch geschrieben."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "GEN.41.8"
+       ],
+       "kind": "ähnliche Szene",
+       "note": "Auch der Geist des Pharaos wird nach einem Traum unruhig, und niemand kann ihm die Träume deuten. Der Pharao erzählt sie aber."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "dialogue",
+    "subtype": "Forderung und Weigerung",
+    "range": "DAN.2.4-DAN.2.11",
+    "elements": [
+     {
+      "label": "Die Chaldäer: «Erzähl deinen Knechten den Traum, dann teilen wir die Deutung mit»",
+      "ref": "DAN.2.4",
+      "role": "Angebot"
+     },
+     {
+      "label": "Der König: Drohung und Versprechen",
+      "ref": "DAN.2.5-DAN.2.6",
+      "role": "Forderung",
+      "child": "s3"
+     },
+     {
+      "label": "Die Chaldäer bitten zum zweiten Mal, den Traum zu hören",
+      "ref": "DAN.2.7",
+      "role": "Bitte"
+     },
+     {
+      "label": "Der König: Ihr wollt Zeit gewinnen und habt euch abgesprochen, lügnerische Worte zu reden; erzählt mir den Traum, dann weiss ich, dass ihr mir auch die Deutung mitteilen könnt",
+      "ref": "DAN.2.8-DAN.2.9",
+      "role": "Vorwurf"
+     },
+     {
+      "label": "Die Chaldäer: Kein Mensch auf der Erde kann das mitteilen, und kein König hat je so etwas verlangt; nur die Götter könnten es, und die wohnen nicht bei den Menschen",
+      "ref": "DAN.2.10-DAN.2.11",
+      "role": "Weigerung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "die Chaldäer",
+       "to": "FIG-NEBUKADNEZZAR",
+       "refs": [
+        "DAN.2.4",
+        "DAN.2.7",
+        "DAN.2.10-DAN.2.11"
+       ]
+      },
+      {
+       "who": "FIG-NEBUKADNEZZAR",
+       "to": "die Chaldäer",
+       "refs": [
+        "DAN.2.5-DAN.2.6",
+        "DAN.2.8-DAN.2.9"
+       ]
+      }
+     ],
+     "stance": [
+      {
+       "ref": "DAN.2.8-DAN.2.9",
+       "note": "Der Vorwurf ist die Sicht des Königs; der Erzähler bestätigt ihn nicht."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "nicht wissen lassen ↔ mitteilen",
+    "range": "DAN.2.5-DAN.2.6",
+    "elements": [
+     {
+      "label": "Wenn ihr mich den Traum und seine Deutung nicht wissen lasst → werdet ihr in Stücke gehauen, und eure Häuser werden zu Misthaufen gemacht",
+      "ref": "DAN.2.5",
+      "role": "Drohung"
+     },
+     {
+      "label": "Wenn ihr den Traum und seine Deutung mitteilt → bekommt ihr Geschenke und Belohnung und grosse Ehre",
+      "ref": "DAN.2.6",
+      "role": "Versprechen"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "refs": [
+        "DAN.3.29"
+       ],
+       "kind": "gleiche Strafe",
+       "note": "In Kapitel 3 droht der König mit derselben Strafe, dort zum Schutz des Gottes der drei."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "DAN.2.5-DAN.2.6",
+   "text_de": "Der König verlangt den Traum und die Deutung, unter Drohung und mit Versprechen.",
+   "reason_de": "Bedingung, die das Kapitel in Gang setzt (Kriterien 1 und 3).",
+   "keywords": [
+    "den Traum und seine Deutung",
+    "in Stücke gehauen"
+   ]
+  },
+  {
+   "reference": "DAN.2.10-DAN.2.11",
+   "text_de": "Die Chaldäer sagen, dass kein Mensch die Sache mitteilen kann, nur die Götter, und die wohnen nicht bei den Menschen.",
+   "reason_de": "Aussage, auf die Daniel in Vers 27 und 28 antwortet (Kriterien 1 und 2).",
+   "keywords": [
+    "die wohnen nicht bei den Menschen",
+    "Es gibt keinen Menschen auf der Erde"
+   ]
+  },
+  {
+   "reference": "DAN.2.12-DAN.2.13",
+   "text_de": "Der König befiehlt, alle Weisen umzubringen; auch Daniel und seine Gefährten werden gesucht.",
+   "reason_de": "Folge, die Daniel betrifft (Kriterien 1 und 3).",
+   "keywords": [
+    "alle Weisen von Babylon umzubringen",
+    "suchte Daniel und seine Gefährten"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die zweite Bitte der Chaldäer, den Traum zu erzählen (2,7) – im Aufbau",
+  "Dass noch nie ein König so etwas verlangt hat (2,10) – im Aufbau"
+ ],
+ "persons": [
+  "FIG-NEBUKADNEZZAR",
+  "FIG-DANIEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "DAN.2.1-DAN.2.13",
+   "fingerprint": "f56ea98aa9b03f36"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ }
+}

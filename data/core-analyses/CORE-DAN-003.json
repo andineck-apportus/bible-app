@@ -1,0 +1,203 @@
+{
+ "id": "CORE-DAN-003",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "chapter",
+ "reference": "DAN.3.1-DAN.3.30",
+ "target": "SUM-CH-DAN-003",
+ "children": [
+  "CORE-DAN-003-001-007",
+  "CORE-DAN-003-008-012",
+  "CORE-DAN-003-013-018",
+  "CORE-DAN-003-019-023",
+  "CORE-DAN-003-024-027",
+  "CORE-DAN-003-028-030"
+ ],
+ "core_de": "Schadrach, Meschach und Abed-Nego beten das goldene Standbild von König Nebukadnezzar nicht an und werden in den Feuerofen geworfen; ihr Gott rettet sie, und der König preist ihn.",
+ "gist_de": "Schadrach, Meschach und Abed-Nego beten das goldene Standbild von König Nebukadnezzar nicht an, ob ihr Gott sie rettet oder nicht. Sie werden in den Feuerofen geworfen und gerettet, und der König preist ihren Gott.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Befehl – Weigerung – Feuer – Rettung – neuer Befehl",
+    "range": "DAN.3.1-DAN.3.30",
+    "elements": [
+     {
+      "label": "Nebukadnezzar stellt ein goldenes Standbild auf; wer es nicht anbetet, wird in den brennenden Feuerofen geworfen",
+      "ref": "DAN.3.1-DAN.3.7",
+      "role": "Befehl"
+     },
+     {
+      "label": "Chaldäische Männer verklagen Schadrach, Meschach und Abed-Nego",
+      "ref": "DAN.3.8-DAN.3.12",
+      "role": "Anklage"
+     },
+     {
+      "label": "Die drei geben dem König Antwort",
+      "ref": "DAN.3.13-DAN.3.18",
+      "role": "Weigerung",
+      "child": "s2"
+     },
+     {
+      "label": "Die drei werden gefesselt in den Feuerofen geworfen",
+      "ref": "DAN.3.19-DAN.3.23",
+      "role": "Strafe"
+     },
+     {
+      "label": "Der König sieht vier Männer ungefesselt im Feuer, und die drei kommen unversehrt heraus",
+      "ref": "DAN.3.24-DAN.3.27",
+      "role": "Rettung"
+     },
+     {
+      "label": "Der König preist ihren Gott und stellt unter Strafe, etwas Verächtliches gegen ihn zu sagen",
+      "ref": "DAN.3.28-DAN.3.30",
+      "role": "neuer Befehl"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "anbeten",
+       "refs": [
+        "DAN.3.5",
+        "DAN.3.6",
+        "DAN.3.7",
+        "DAN.3.10",
+        "DAN.3.11",
+        "DAN.3.12",
+        "DAN.3.14",
+        "DAN.3.15",
+        "DAN.3.18",
+        "DAN.3.28"
+       ],
+       "role": "vom Befehl über die Weigerung bis zum Wort des Königs, dass sie keinen anbeten ausser ihrem Gott"
+      },
+      {
+       "word": "retten",
+       "refs": [
+        "DAN.3.15",
+        "DAN.3.17",
+        "DAN.3.28"
+       ],
+       "role": "«Wer ist der Gott, der euch … retten könnte?»: Der König fragt, die drei antworten, und am Schluss sagt es der König selbst"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "DAN.6.16",
+        "DAN.6.26"
+       ],
+       "kind": "ähnliche Erzählung",
+       "note": "In Kapitel 6 wird Daniel in die Löwengrube geworfen und gerettet, und auch dort gibt der König danach einen Befehl zugunsten von Daniels Gott."
+      }
+     ]
+    },
+    "visual": "scenes",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Antwort der drei",
+    "range": "DAN.3.17-DAN.3.18",
+    "elements": [
+     {
+      "label": "Wenn unser Gott uns retten kann → rettet er uns aus dem Feuerofen",
+      "ref": "DAN.3.17",
+      "role": "wenn"
+     },
+     {
+      "label": "Und wenn nicht → beten wir das goldene Standbild auch dann nicht an",
+      "ref": "DAN.3.18",
+      "role": "und wenn nicht"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "DAN.3.4-DAN.3.6",
+   "text_de": "Alle Völker sollen das goldene Standbild anbeten; wer nicht anbetet, wird in den Feuerofen geworfen.",
+   "reason_de": "Befehl, der das Kapitel in Gang setzt (Kriterien 1 und 3).",
+   "keywords": [
+    "das goldene Standbild anbeten"
+   ]
+  },
+  {
+   "reference": "DAN.3.17-DAN.3.18",
+   "text_de": "Wenn ihr Gott die drei retten kann, dann rettet er sie; und wenn nicht, beten sie das Standbild nicht an.",
+   "reason_de": "Mitte des Kapitels (Kriterien 1 und 2).",
+   "keywords": [
+    "Und wenn nicht"
+   ]
+  },
+  {
+   "reference": "DAN.3.25",
+   "text_de": "Der König sieht vier Männer ungefesselt im Feuer umhergehen.",
+   "reason_de": "Wendepunkt (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "vier Männer ungefesselt"
+   ]
+  },
+  {
+   "reference": "DAN.3.28-DAN.3.29",
+   "text_de": "Der König preist den Gott, der seine Knechte gerettet hat, und stellt Verächtliches gegen ihn unter Strafe.",
+   "reason_de": "Umkehr der Lage (Kriterien 1 und 3).",
+   "keywords": [
+    "seine Knechte gerettet",
+    "der so retten kann"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Listen der Beamten und Instrumente (3,2–7) – im Bibeltext",
+  "Dass die Flamme die Männer tötet, die die drei hinaufgebracht haben (3,22) – im Abschnitt",
+  "Dass die griechischen Fassungen und die Vulgata mehr Text haben – als Textform beim Abschnitt 3,24–27"
+ ],
+ "persons": [
+  "FIG-NEBUKADNEZZAR"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "record": "CORE-DAN-003-001-007",
+   "fingerprint": "ca8309ed29cc316b"
+  },
+  {
+   "record": "CORE-DAN-003-008-012",
+   "fingerprint": "9328a034a2b4e7e7"
+  },
+  {
+   "record": "CORE-DAN-003-013-018",
+   "fingerprint": "79a59cc4a3bbaa9a"
+  },
+  {
+   "record": "CORE-DAN-003-019-023",
+   "fingerprint": "c3823d89cca1ae3e"
+  },
+  {
+   "record": "CORE-DAN-003-024-027",
+   "fingerprint": "b9fb6e49485cf5f0"
+  },
+  {
+   "record": "CORE-DAN-003-028-030",
+   "fingerprint": "6e6886f4b5b7a7d4"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ }
+}
