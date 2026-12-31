@@ -39,7 +39,9 @@ Lokalisierung: `gsw.gist_de` wird als localization data/localizations/gsw-u-sd-c
 geschrieben (Fingerabdruck des Originals); geprüft werden Mundart-Schreibung (lukas_einheitlich.pruefe_mundart) und Zitate
 wörtlich (scripts/zitate.py: Hochdeutsch gegen die hochdeutsche, Mundart gegen die Mundart-Arbeitsübersetzung).
 
-    python3 scripts/authoring/kernanalyse.py [--check] [BUCH … | BUCH-KAPITEL …]    # z. B. RUT oder ACT-003
+    python3 scripts/authoring/kernanalyse.py [--check] BUCH … | BUCH-KAPITEL … | --alle    # z. B. RUT oder ACT-003
+
+Ohne Buch, Kapitel oder --alle bricht es ab und schreibt nichts; --check allein prüft alle Bücher.
 
 Je Buch eine Datei <BUCH>.json oder je Kapitel eine (ACT-003.json), damit mehrere gleichzeitig arbeiten können; die Buchebene steht
 dann in <BUCH>.json. Neue Einheiten brauchen `date` (JJJJ-MM-TT).
@@ -429,4 +431,4 @@ def _write_loc(u, rec):
 CHECK_ONLY = "--check" in sys.argv
 
 if __name__ == "__main__":
-    run([a for a in sys.argv[1:] if a != "--check"])
+    run(_lib.auswahl(sys.argv[1:]))
