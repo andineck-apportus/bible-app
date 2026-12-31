@@ -387,13 +387,13 @@ function halten(){   // gilt die geöffnete Stelle noch? Wenn ja, steht sie dana
 function merke(e){lese={e,o:e.getBoundingClientRect().top,y:scrollY};}
 function ruecke(){if(halten()||cur.lv!==4||!lese||!lese.e.isConnected)return;const d=lese.e.getBoundingClientRect().top-lese.o+scrollY-lese.y;if(Math.abs(d)>1){scrollBy(0,d);lastY=scrollY;}merke(lese.e);}
 new ResizeObserver(ruecke).observe($('#main'));
-let hashT;
+let hashT,ADR='';   // ADR: die Adresse, die gerade gezeigt wird. Steht schon eine andere da, hat jemand getippt und show() folgt gleich: Die Lesestelle darf sie nicht überschreiben, sonst geht der Tipp verloren
 function track(force){   // wo man liest: Ort, Fortschritt, Abschnitt im Kontext, Adresse
   if(cur.lv!==4||FLOW!==cur.b||!trackV[0].isConnected)return;let p=halten()&&{b:ziel.b,c:ziel.c,v:ziel.v};
   if(!p){const L=trackV,y=oben()+14;let lo=0,hi=L.length-1;while(lo<hi){const m=lo+hi+1>>1;kopfTop(L[m])<=y?lo=m:hi=m-1;}p=pt(L[lo].dataset.r);merke(L[lo]);}
   const moved=!pos||pos.c!==p.c||pos.v!==p.v||pos.b!==p.b;W.style.setProperty('--p',scrollY/Math.max(1,document.body.scrollHeight-innerHeight));
   if(!moved&&!force)return;const oc=cur.c;pos=p;cur.c=p.c;cur.v=p.v;const s=secAt(p.b,p.c,p.v);if(s!==selSec){selSec=s;if(!$('#ctx').contains(document.activeElement))drawCtx();}
-  if(oc!==p.c||force)chrome();else stufenNeu();clearTimeout(hashT);hashT=setTimeout(()=>{if(cur.lv!==4)return;mem.set('stelle',pos);history.replaceState(null,'',url.les(p.b,p.c,p.v));},350);
+  if(oc!==p.c||force)chrome();else stufenNeu();clearTimeout(hashT);hashT=setTimeout(()=>{if(cur.lv!==4||location.hash!==ADR)return;mem.set('stelle',pos);history.replaceState(null,'',url.les(p.b,p.c,p.v));ADR=location.hash;},350);
 }
 let trackV=[];
 
@@ -672,7 +672,7 @@ addEventListener('pagehide',()=>{if(canSay)synth.cancel();});
 let zug=0,RT='';   // RT: im Stammbaum hinauf, hinunter oder zur Seite
 const zeitHin=(id,sofort)=>{const e=$('#z-'+id);if(e)scrollTo({top:e.getBoundingClientRect().top+scrollY-120,behavior:sofort?'auto':'smooth'});};
 async function show(first){
-  const my=++zug,r=parse(location.hash),old=cur,uebers=sprungText(old,location.hash);for(const n in FEHL)delete FEHL[n];if($('#nav').open)$('#nav').close();clearTimeout(hashT);
+  const my=++zug,r=parse(ADR=location.hash),old=cur,uebers=sprungText(old,location.hash);for(const n in FEHL)delete FEHL[n];if($('#nav').open)$('#nav').close();clearTimeout(hashT);
   if(r.lv>3&&!PACK[SL+r.b]){if(old.b!==r.b||first)$('#main').innerHTML=ladeBuch('Text'),FLOW='';try{await load(SL+r.b);}catch(e){if(my===zug)$('#main').innerHTML=fehlHtml('Der Text','tief');return;}if(my!==zug)return;}
   if(r.z==='menschen'&&['alle','frauen'].includes(r.id)){r.alle=r.id;r.id=undefined;}
   if(r.z){if(!welt()||r.z==='arbeit'&&!PACK['w/arbeit']){if(old===cur)$('#main').innerHTML=ladeBuch('Seite');try{await Promise.all([load('w/welt'),r.z==='arbeit'&&load('w/arbeit')]);}catch(e){if(my===zug)$('#main').innerHTML=fehlHtml('Diese Seite','tief');return;}if(my!==zug)return;}
