@@ -29,7 +29,7 @@
       "role": "Weheruf"
      },
      {
-      "label": "Sie sollen nach Kalne, Gross-Hamat und Gat gehen und sehen: Sind sie besser als diese Königreiche, oder ist ihr Gebiet grösser?",
+      "label": "Sie sollen nach Kalne, Gross-Hamat und Gat gehen; gefragt wird: «Sind sie besser als diese Königreiche, oder ist ihr Gebiet grösser als euer Gebiet?»",
       "ref": "AMO.6.2",
       "role": "Frage"
      },
@@ -174,9 +174,139 @@
    "fingerprint": "eec6c272b4ce334f"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Gegenprüfung durch eine weitere Instanz.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Weheruf, Leben der Sorglosen und Folge gegen 6,1–7 geprüft; wer in 6,2 mit wem verglichen wird, bleibt offen. Leitwort «Josef» am Urtext bestätigt. Hochdeutsch und Züritüütsch danach in einem eigenen Durchgang sprachlich gelesen.",
+  "changes_de": [
+   "Aufbau und Zusammenfassung: Vergleich in 6,2 als wörtliche Frage; vorher las man «sie» als die Sorglosen (Zusammenfassung in beiden Sprachen)"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Gegenprüfung durch eine weitere Instanz",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "form",
+       "subtype": "Weheruf – Frage – Vorwurf – Folge",
+       "form_type": "woe",
+       "range": "AMO.6.1-AMO.6.7",
+       "elements": [
+        {
+         "label": "Wehe den Sorglosen in Zion und denen, die auf den Berg Samarias vertrauen, den Angesehenen der ersten unter den Nationen, zu denen das Haus Israel kommt",
+         "ref": "AMO.6.1",
+         "role": "Weheruf"
+        },
+        {
+         "label": "Sie sollen nach Kalne, Gross-Hamat und Gat gehen und sehen: Sind sie besser als diese Königreiche, oder ist ihr Gebiet grösser?",
+         "ref": "AMO.6.2",
+         "role": "Frage"
+        },
+        {
+         "label": "Sie schieben den bösen Tag von sich und bringen den Sitz der Gewalt näher",
+         "ref": "AMO.6.3",
+         "role": "Vorwurf"
+        },
+        {
+         "label": "Wie sie leben ↔ woran sie nicht leiden",
+         "ref": "AMO.6.4-AMO.6.6",
+         "role": "Gegensatz",
+         "child": "s2"
+        },
+        {
+         "label": "Darum werden sie jetzt in die Verbannung gehen, an der Spitze der Verbannten, und das Gelage der Hingestreckten wird aufhören",
+         "ref": "AMO.6.7",
+         "role": "Folge"
+        }
+       ],
+       "features": {
+        "wordplay": [
+         {
+          "refs": [
+           "AMO.6.1",
+           "AMO.6.6",
+           "AMO.6.7"
+          ],
+          "note": "Im Hebräischen gehören «die erste» (Vers 1), «das beste» (Vers 6) und «Spitze» (Vers 7) zum selben Wortstamm: Die Ersten gehen als Erste."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "AMO.6.2",
+          "note": "Wer mit wem verglichen wird und wer die Frage stellt, ist nicht ganz klar."
+         },
+         {
+          "ref": "AMO.6.1",
+          "note": "Statt «auf den Berg Samarias vertrauen» kann es auch heissen: sich auf dem Berg Samarias sicher fühlen."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "Wie sie leben ↔ woran sie nicht leiden",
+       "range": "AMO.6.4-AMO.6.6",
+       "elements": [
+        {
+         "label": "Sie liegen auf Betten aus Elfenbein, hingestreckt auf ihren Lagern, und essen Lämmer aus der Herde und Kälber aus dem Maststall",
+         "ref": "AMO.6.4",
+         "role": "Betten und Essen"
+        },
+        {
+         "label": "Sie klimpern zum Klang der Harfe; wie David haben sie sich Instrumente für den Gesang ausgedacht",
+         "ref": "AMO.6.5",
+         "role": "Musik"
+        },
+        {
+         "label": "Sie trinken Wein aus Schalen und salben sich mit dem besten Öl",
+         "ref": "AMO.6.6",
+         "role": "Wein und Öl"
+        },
+        {
+         "label": "Aber am Zusammenbruch Josefs leiden sie nicht",
+         "ref": "AMO.6.6",
+         "role": "Gegensatz"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "AMO.6.6",
+          "note": "«Josef» steht hier für das Volk im Nordreich."
+         }
+        ],
+        "leitwort": [
+         {
+          "refs": [
+           "AMO.5.6",
+           "AMO.5.15",
+           "AMO.6.6"
+          ],
+          "word": "Josef",
+          "role": "Name für das Volk: das Haus Josef, der Rest Josefs, der Zusammenbruch Josefs"
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

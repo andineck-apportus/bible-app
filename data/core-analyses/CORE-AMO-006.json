@@ -78,7 +78,7 @@
       "role": "Schwur"
      },
      {
-      "label": "Sie haben das Recht in Gift verwandelt und freuen sich über Lo-Dabar",
+      "label": "Das Haus Israel hat das Recht in Gift verwandelt und freut sich über Lo-Dabar",
       "ref": "AMO.6.12-AMO.6.13",
       "role": "Vorwurf"
      },
@@ -115,7 +115,7 @@
   },
   {
    "reference": "AMO.6.12-AMO.6.14",
-   "text_de": "Sie haben das Recht in Gift verwandelt; JHWH will gegen das Haus Israel eine Nation aufstehen lassen.",
+   "text_de": "Das Haus Israel hat das Recht in Gift verwandelt; JHWH will gegen das Haus Israel eine Nation aufstehen lassen.",
    "reason_de": "Vorwurf und Ankündigung (Kriterien 1 und 3).",
    "keywords": [
     "das Recht in Gift verwandelt",
@@ -138,16 +138,141 @@
  "basis": [
   {
    "record": "CORE-AMO-006-001-007",
-   "fingerprint": "26f680b1df82b935"
+   "fingerprint": "6364110c274574b2"
   },
   {
    "record": "CORE-AMO-006-008-014",
-   "fingerprint": "0ac1155b7e8f1c9b"
+   "fingerprint": "84ef2e3ed5e64a29"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Gegenprüfung durch eine weitere Instanz.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Weheruf und Schwur sind vertreten, «jetzt» und «an der Spitze» in der Zusammenfassung erhalten. Hochdeutsch und Züritüütsch danach in einem eigenen Durchgang sprachlich gelesen.",
+  "changes_de": [
+   "Moment 3 und Aufbau: «Sie haben …» → «Das Haus Israel hat das Recht in Gift verwandelt»",
+   "Züritüütsch: «verabschüüet» → «verabschüüt», Schreibung wie im Bestand"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Gegenprüfung durch eine weitere Instanz",
+   "previous": {
+    "moments": [
+     {
+      "reference": "AMO.6.1-AMO.6.7",
+      "text_de": "Wehe den Sorglosen in Zion und denen, die auf den Berg Samarias vertrauen: Am Zusammenbruch Josefs leiden sie nicht, und darum werden sie in die Verbannung gehen.",
+      "reason_de": "Weheruf mit seiner Folge (Kriterien 1 und 2).",
+      "keywords": [
+       "den Sorglosen in Zion",
+       "am Zusammenbruch Josefs leiden sie nicht",
+       "an der Spitze der Verbannten"
+      ]
+     },
+     {
+      "reference": "AMO.6.8-AMO.6.11",
+      "text_de": "JHWH hat bei sich selbst geschworen: Er verabscheut den Stolz Jakobs und will die Stadt ausliefern.",
+      "reason_de": "Schwur (Kriterien 1 und 2).",
+      "keywords": [
+       "Ich verabscheue den Stolz Jakobs",
+       "ich liefere die Stadt aus"
+      ]
+     },
+     {
+      "reference": "AMO.6.12-AMO.6.14",
+      "text_de": "Sie haben das Recht in Gift verwandelt; JHWH will gegen das Haus Israel eine Nation aufstehen lassen.",
+      "reason_de": "Vorwurf und Ankündigung (Kriterien 1 und 3).",
+      "keywords": [
+       "das Recht in Gift verwandelt",
+       "eine Nation aufstehen"
+      ]
+     }
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Weheruf – Schwur",
+       "range": "AMO.6.1-AMO.6.14",
+       "elements": [
+        {
+         "label": "Weheruf über die Sorglosen",
+         "ref": "AMO.6.1-AMO.6.7",
+         "role": "Weheruf",
+         "child": "s2"
+        },
+        {
+         "label": "Schwur JHWHs gegen den Stolz Jakobs",
+         "ref": "AMO.6.8-AMO.6.14",
+         "role": "Schwur",
+         "child": "s3"
+        }
+       ],
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "Wie sie leben → darum Verbannung",
+       "range": "AMO.6.1-AMO.6.7",
+       "elements": [
+        {
+         "label": "Wehe den Sorglosen in Zion und denen, die auf den Berg Samarias vertrauen",
+         "ref": "AMO.6.1-AMO.6.3",
+         "role": "Weheruf"
+        },
+        {
+         "label": "Sie liegen auf Betten aus Elfenbein und trinken Wein aus Schalen ↔ am Zusammenbruch Josefs leiden sie nicht",
+         "ref": "AMO.6.4-AMO.6.6",
+         "role": "Gegensatz"
+        },
+        {
+         "label": "Darum werden sie jetzt in die Verbannung gehen, an der Spitze der Verbannten",
+         "ref": "AMO.6.7",
+         "role": "Folge"
+        }
+       ],
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "cause",
+       "subtype": "Schwur – Vorwurf – Ankündigung",
+       "range": "AMO.6.8-AMO.6.14",
+       "elements": [
+        {
+         "label": "JHWH verabscheut den Stolz Jakobs und will die Stadt ausliefern; bleiben zehn Männer in einem Haus übrig, werden sie sterben",
+         "ref": "AMO.6.8-AMO.6.11",
+         "role": "Schwur"
+        },
+        {
+         "label": "Sie haben das Recht in Gift verwandelt und freuen sich über Lo-Dabar",
+         "ref": "AMO.6.12-AMO.6.13",
+         "role": "Vorwurf"
+        },
+        {
+         "label": "JHWH will gegen das Haus Israel eine Nation aufstehen lassen",
+         "ref": "AMO.6.14",
+         "role": "Ankündigung"
+        }
+       ],
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

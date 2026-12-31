@@ -2,6 +2,18 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.68 — 2026-12-31 — Amos übersetzt
+
+- **Amos aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 146 Verse in 25 Abschnitten, mit Wortzuordnung, 173 Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und für das ganze Buch. Die App zeigt das Buch.
+- **Gleiches bleibt gleich:** Der Satz «Wegen drei Vergehen von … und wegen vier nehme ich es nicht zurück» und der Kehrvers «Und doch seid ihr nicht umgekehrt zu mir» lauten überall gleich, ebenso Wendungen, die Amos mit Hosea, Joel und Jeremia teilt.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** 30 Entscheide nennen eine andere Lesart oder Deutung mit Bewertung, 9 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten. In [[AMO.4.3]] und [[AMO.5.26]] liest der Bericht mit anderen Vokalen; der Lesetext folgt dort der überlieferten Lesung.
+- **Offenes bleibt offen:** Was das Wort für «Bleilot» in [[AMO.7.7]] genau heisst und wo Harmon liegt ([[AMO.4.3]]), ist nicht bekannt; das steht im Entscheid beim Vers. Aufforderungen, die kaum ernst gemeint sind ([[AMO.4.4]]), zitieren die Zusammenfassungen wörtlich.
+- **Menschen und Gruppen:** Die Frauen von Samaria, die Sorglosen und die Händler sind neu; Amos und der Priester Amazja sind ergänzt und stehen im Stammbaum bei König Usija.
+- **Andere Bücher angeglichen, Lesetext unverändert:** Entscheide zu [[ACT.7.43]], [[ACT.15.17]] und [[GEN.10.14]] und eine Deutung zu Markus 14 zitieren Amos jetzt im übersetzten Wortlaut. In Joel 3 kündigen zwei Titel jetzt an, statt in der Gegenwart zu berichten.
+- **Hosea 8,14:** Das Feuer «frisst» die Paläste, wie in Amos, Joel und Jeremia; vorher stand «verzehrt».
+- **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 72 Verse mit JHWH in Amos. Die Beispielseite zeigt Micha 6 nicht mehr als fehlendes Kapitel, weil Micha bald folgt; der Test stellt ein fehlendes Kapitel künstlich her.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu Amos fehlen noch.
+
 ## v1.67 — 2026-12-31 — Ein Tipp auf einen Vers geht nicht mehr verloren
 
 - **Behoben:** War die Seite gerade beschäftigt, öffnete ein Tipp auf einen Vers ihn manchmal nicht. Der Zeitgeber, der die Lesestelle in die Adresse schreibt, überschrieb die eben angetippte Adresse, bevor die App sie las (seit 26.12.). Jetzt schreibt er nur, wenn noch die gezeigte Adresse dasteht. Der App-Test («landen») prüft den Fall mit einem echten Klick auf eine beschäftigte Seite.
