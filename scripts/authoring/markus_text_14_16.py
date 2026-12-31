@@ -422,14 +422,14 @@ DEC_GSW = [
  ("MRK.14.48", "en Röiber", "interpretive", "λῃστὴν", None, ["en Bandit", "en Ufständische"], "λῃστής sind oft bewaffneti Bande oder Ufständischi gsii; s gliich Wort staat für di zwei Mitgchrüüzigte ([[MRK.15.27]])."),
  ("MRK.14.61", "de Christus", "traditional", "χριστὸς", None, ["de Messias", "de Gsalbet"], None),
  ("MRK.14.62", "Ich bi s", "interpretive", "Ἐγώ εἰμι", "Ich bi", None, "Als Antwort heisst ἐγώ εἰμι «ich bi s», also «ja». Di gliiche Wort stönd i de griechische Bible für Gott, wo sich vorstellt ([[EXO.3.14]]); öb de Markus das aaklinge laat, isch umstritte."),
- ("MRK.14.64", "Er heb de Tod verdient", "adapted", "ἔνοχον εἶναι θανάτου", "er seig schuldig vom Tod", None, "D Mundart hät kei Genitiv; de Sinn isch: er müess sterbe."),
+ ("MRK.14.64", "Er heb de Tod verdient", "adapted", "ἔνοχον εἶναι θανάτου", "er seig schuldig vom Tod", None, "D Mundart hät kein Genitiv; de Sinn isch: er müess sterbe."),
  ("MRK.14.70", "dini Sprach passt dezue", "literal", "ἡ λαλιά σου ὁμοιάζει", None, None, "Staat im Token-Text vom SBLGNT; WH, Treg und NA28 lönd s wäg (lueg d Alternative)."),
  ("MRK.14.71", "sich z verflueche", "interpretive", "ἀναθεματίζειν", None, ["en (Jesus) z verflueche"], "S Verb hät keis Objekt."),
  ("MRK.14.72", "er hät dra dänkt", "interpretive", "ἐπιβαλὼν", None, ["er isch in Träne usbroche"], "D Bedüütig vo ἐπιβαλών isch unsicher."),
  ("MRK.15.2", "Du seisch es", "literal", "Σὺ λέγεις", None, None, None),
  ("MRK.15.34", "Eloi, Eloi, lema sabachthani", "literal", "Ἐλωῒ ἐλωῒ λεμὰ σαβαχθάνι", None, None, "Aramäisch: ʾelāhî ʾelāhî lǝmā šǝbaqtanî, de Aafang vo [[PSA.22.1]]. De Markus übersetzt sälber."),
  ("MRK.15.34", "für was", "literal", "εἰς τί", "wozue", ["wieso"], "εἰς τί fröget nach em Zwäck."),
- ("MRK.15.39", "Sohn vo Gott", "interpretive", "υἱὸς θεοῦ", None, ["de Sohn vo Gott", "en Sohn vo Gott"], "Ohni Artikel: «en Sohn vo Gott» und «de Sohn vo Gott» sind beidi möglich. Im Ganze nimmt de Satz [[MRK.1.1]] und [[MRK.1.11]] uuf. «Sohn vo Gott» ohni Artikel laat beides offe (s Hochtüütsch hät «Sohn vo Gott»; d Mundart hät kei Genitiv); redaktionelle Entscheid."),
+ ("MRK.15.39", "Sohn vo Gott", "interpretive", "υἱὸς θεοῦ", None, ["de Sohn vo Gott", "en Sohn vo Gott"], "Ohni Artikel: «en Sohn vo Gott» und «de Sohn vo Gott» sind beidi möglich. Im Ganze nimmt de Satz [[MRK.1.1]] und [[MRK.1.11]] uuf. «Sohn vo Gott» ohni Artikel laat beides offe (s Hochtüütsch hät «Sohn vo Gott»; d Mundart hät kein Genitiv); redaktionelle Entscheid."),
  ("MRK.15.40", "d Maria vo Magdala", "interpretive", "Μαρία ἡ Μαγδαληνὴ", "d Maria, d Magdalenerin", ["d Maria Magdalena"], None),
  ("MRK.16.2", "am erschte Tag", "literal", "μιᾷ", None, None, "σάββατα heisst au «Wuche»."),
  ("MRK.16.8", "si händ nämli Angscht ghaa", "literal", "ἐφοβοῦντο γάρ", None, None, "I de CNTR-Transkriptione vo de Handschrifte 01 und 03 hört s Evangelium mit däm Satz uuf. Öb de Markus so hät wele schlüüsse, öb en ursprüngliche Schluss verlore gange isch oder öb s Wärch nöd fertig worde isch, isch umstritte."),
@@ -439,7 +439,7 @@ DEC_GSW = [
  ("MRK.14.4", "Für was isch die Verschwändig vom Salböl guet?", "adapted", "Εἰς τί ἡ ἀπώλεια αὕτη τοῦ μύρου γέγονεν", "Für was isch die Verschwändig vom Salböl gscheh?", None, "So fröget me i de Mundart nach em Sinn vo öppisem."),
  ("MRK.14.6", "öppis Guets", "adapted", "καλὸν ἔργον", "es guets Wärch", ["öppis Schöns"], "καλός heisst «guet» und «schön»; «es guets Wärch» seit me i de Mundart chuum."),
  ("MRK.14.18", "liferet mich uus", "adapted", "παραδώσει με", "wird mich uslifere", None, "Futur. D Mundart seit Künftigs mit em Präsens (gliich i [[MRK.14.27]], [[MRK.14.30]], [[MRK.14.31]], [[MRK.16.7]], [[MRK.16.17]]–[[MRK.16.18]]). I [[MRK.14.62]] bliibt «ir wärded … gseh», wil s Künftig deet betont isch und susch unklar wär."),
- ("MRK.14.21", "wo de Mänschesohn usliferet", "adapted", "διʼ οὗ ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται", "dur dä de Mänschesohn usgliferet wird", None, "Aktiv statt Passiv mit «dur»; s Uslifere vom Judas isch gmeint, kei göttlichs Passiv."),
+ ("MRK.14.21", "wo de Mänschesohn usliferet", "adapted", "διʼ οὗ ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται", "dur dä de Mänschesohn usgliferet wird", None, "Aktiv statt Passiv mit «dur»; s Uslifere vom Judas isch gmeint, keis göttlichs Passiv."),
  ("MRK.15.7", "Es hät aber eine gää, wo Barabbas gheisse hät", "adapted", "ἦν δὲ ὁ λεγόμενος Βαραββᾶς", "Es isch aber de sogenannt Barabbas gsii", None, "D Mundart stellt e neui Person mit «es hät … gää» vor (wie [[MRK.12.20]])."),
  ("MRK.15.41", "händ für en gsorgt", "interpretive", "διηκόνουν αὐτῷ", "händ em dienet", ["händ en underschtützt"], "διακονέω heisst «diene, versorge», au mit Gäld und Ässe."),
  ("MRK.16.11", "dass si en gseh hät", "adapted", "ἐθεάθη ὑπʼ αὐτῆς", "dass er vo ire gseh worde seig", None, "Passiv mit Täter (ὑπʼ αὐτῆς) im Aktiv widergää."),
@@ -494,7 +494,7 @@ ALTS = [
   ["Di beide Wörter gsehnd sich im Schriftbild ähnlich; «händ gschlage» glättet di ungwöhnlich Wändig.",
    "Nach de automatische Zueornig läsed 01, 02, 03 und 04 ἔλαβον; 05 und 032 händ ἐλάμβανον, en anderi Form vom gliiche Verb. ἔβαλλον händ di druckte Usgabe KJTR, RP und Stephanus."]),
  ("VAR-SBLGNTAPP-MRK-014-068-02:R2", "MRK.14.68", "Vorhof; und ein Hahn krähte.", "Vorhof.", "Vorhof gange; und en Güggel hät gchräht.", "Vorhof gange.", "mittel",
-  "Ohne den ersten Hahnenschrei hat das «zum zweiten Mal» in [[MRK.14.72]] keinen Bezug im Text.", "Ohni de erscht Güggelschrei hät s «zum zweite Mal» i [[MRK.14.72]] kei Bezug im Text.",
+  "Ohne den ersten Hahnenschrei hat das «zum zweiten Mal» in [[MRK.14.72]] keinen Bezug im Text.", "Ohni de erscht Güggelschrei hät s «zum zweite Mal» i [[MRK.14.72]] kein Bezug im Text.",
   {"R1": [("καὶ ἀλέκτωρ ἐφώνησεν", "und ein Hahn krähte", None)], "R2": [("–", "(fehlt)", "ohne Hahnenschrei")]},
   {"R1": [("καὶ ἀλέκτωρ ἐφώνησεν", "und en Güggel hät gchräht", None)], "R2": [("–", "(fehlt)", "ohni Güggelschrei")]},
   ["Der Satz kann ergänzt worden sein, damit das «zum zweiten Mal» ([[MRK.14.72]]) einen ersten Hahnenschrei hat; er kann auch weggelassen worden sein, um an die anderen Evangelien anzugleichen, die nur einen Hahnenschrei kennen.",
@@ -520,7 +520,7 @@ ALTS = [
  ("VAR-SBLGNTAPP-MRK-015-027-01:R2", "MRK.15.27", "zu seiner Linken.", "zu seiner Linken. [28] Und die Schrift wurde erfüllt, die sagt: «Und er wurde zu den Gesetzlosen gerechnet.»",
   "linggs vo ihm.", "linggs vo ihm. [28] Und d Schrift isch erfüllt worde, wo seit: «Und er isch zu de Gsetzlose zellt worde.»", "bedeutsam",
   "Mit dem Zusatz steht ein eigener Vers 15,28, der die Kreuzigung zwischen zwei Räubern als Erfüllung von [[ISA.53.12]] deutet. Im SBLGNT fehlt der Vers; deshalb hat [[MRK.15.28]] hier keinen Text.",
-  "Mit em Zuesatz staat en eigene Vers 15,28, wo d Chrüüzigig zwüsche zwei Röiber als Erfüllig vo [[ISA.53.12]] düütet. Im SBLGNT fehlt de Vers; drum hät [[MRK.15.28]] da kei Text.",
+  "Mit em Zuesatz staat en eigene Vers 15,28, wo d Chrüüzigig zwüsche zwei Röiber als Erfüllig vo [[ISA.53.12]] düütet. Im SBLGNT fehlt de Vers; drum hät [[MRK.15.28]] da kein Text.",
   {"R1": [("αὐτοῦ", "(ohne Vers 28)", None)], "R2": [("Καὶ ἐπληρώθη ἡ γραφὴ ἡ λέγουσα, Καὶ μετὰ ἀνόμων ἐλογίσθη", "Und die Schrift wurde erfüllt, die sagt: Und er wurde zu den Gesetzlosen gerechnet.", "Vers 28")]},
   {"R1": [("αὐτοῦ", "(ohni Vers 28)", None)], "R2": [("Καὶ ἐπληρώθη ἡ γραφὴ ἡ λέγουσα, Καὶ μετὰ ἀνόμων ἐλογίσθη", "Und d Schrift isch erfüllt worde, wo seit: Und er isch zu de Gsetzlose zellt worde.", "Vers 28")]},
   ["Dasselbe Jesajawort zitiert Jesus in [[LUK.22.37]]; von dort kann es als Deutung hierher gelangt sein.",
@@ -664,11 +664,11 @@ NOTES_GSW = [
  ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Näme mit Artikel («Jesus», «de Petrus»); Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv («s Riich vo Gott»); "
+  "Näme mit Artikel («Jesus», «de Petrus»); Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv («s Riich vo Gott»); "
   "«öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de Urtext bruucht (göttlichs Passiv)."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de "
   "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),
- ("[[MRK.15.28]] staat nöd im SBLGNT und hät drum da kei Text; de Vers staat als Alternative bi [[MRK.15.27]]."),
+ ("[[MRK.15.28]] staat nöd im SBLGNT und hät drum da kein Text; de Vers staat als Alternative bi [[MRK.15.27]]."),
  ("Markusschlüss: De SBLGNT druckt nach [[MRK.16.8]] i Doppelklammere ⟦ ⟧ de chürzer Schluss (in 16,8) und de länger Schluss "
   "[[MRK.16.9]]–[[MRK.16.20]]. Beidi sind übersetzt, wil si im Text stönd; d Klammere zeiged, dass es spöteri Ergänzige sind. "
   "I de CNTR-Transkriptione vo 01 und 03 hört s Evangelium mit 16,8 uuf."),

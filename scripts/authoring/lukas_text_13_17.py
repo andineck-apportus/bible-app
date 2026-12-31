@@ -380,7 +380,7 @@ GSW = {
  "LUK.16.10": "[Wär]{1} [im]{3} [Chliinschte]{4} [tröi]{2} isch, [isch]{9} [au]{5} [im]{6} [Grosse]{7} [tröi]{8}; und{10} [wär]{11} [im]{12} [Chliinschte]{13} [unehrlich]{14} isch, [isch]{19} [au]{15} [im]{16} [Grosse]{17} [unehrlich]{18}.",
  "LUK.16.11": "[Wänn]{1} [ir]{9} [also]{2} [im Umgang mit]{3} [em]{4} [ungrächte]{5} [Mammon]{6} [nöd]{8} [tröi]{7} [gsii sind]{9}, [wär]{12} [wird]{14} [öi]{13} [s]{10} [Wahre]{11} [aavertroue]{14}?",
  "LUK.16.12": "Und{1} [wänn]{2} [ir]{8} [mit]{3} [em]{4} [Frömde]{5} [nöd]{7} [tröi]{6} [gsii sind]{8}, [wär]{11} [wird]{12} [öi]{13} [s]{9} [Öie]{10} [gää]{12}?",
- "LUK.16.13": "[Kei]{1} [Diener]{2} [cha]{3} [zwei]{4} [Herre]{5} [diene]{6}; [dänn]{8} [entweder]{7} [hasst er]{11} [de]{9} [eint]{10} und{12} [liebt]{15} [de]{13} [ander]{14}, [oder]{16} [er hebt]{18} [zum eine]{17} und{19} [verachtet]{22} [de]{20} [ander]{21}. [Ir chönd]{24} [nöd]{23} [Gott]{25} [diene]{26} und{27} [em Mammon]{28}.»",
+ "LUK.16.13": "[Kein]{1} [Diener]{2} [cha]{3} [zwei]{4} [Herre]{5} [diene]{6}; [dänn]{8} [entweder]{7} [hasst er]{11} [de]{9} [eint]{10} und{12} [liebt]{15} [de]{13} [ander]{14}, [oder]{16} [er hebt]{18} [zum eine]{17} und{19} [verachtet]{22} [de]{20} [ander]{21}. [Ir chönd]{24} [nöd]{23} [Gott]{25} [diene]{26} und{27} [em Mammon]{28}.»",
  "LUK.16.14": "[Das alles]{3,4} [händ]{1} [aber]{2} [d Pharisäer]{5,6} [ghört]{1}, [wo]{8} [gäldgiirig]{7} [gsii sind]{8}, und{9} [si händ d Nase grümpft]{10} [über ihn]{11}.",
  "LUK.16.15": "Und{1} [er hät]{2} [zu ine]{3} [gseit]{2}: «[Ir]{4} [sind]{5} [die]{6}, [wo sich]{8} [vor]{9} [de Lüüt]{10,11} [als grächt hiistelled]{7}; [aber]{13} [Gott]{12,14} [kännt]{15} [öii]{16,18} [Herze]{17}. [Dänn]{19} [was]{20} [bi]{21} [de Mänsche]{22} [höch aagseh isch]{23}, isch [en Gruus]{24} [vor]{25} [Gott]{26,27}.",
  "LUK.16.16": "[S Gsetz]{1,2} und{3} [d Prophete]{4,5} [gälted bis]{6} [zum Johannes]{7}; [vo dänn aa]{8,9} [wird]{14} [s Riich]{10,11} [vo Gott]{12,13} [verchündet]{14}, und{15} [jede]{16} [drängt sich]{19} [ine]{17,18}.",
@@ -771,7 +771,7 @@ ALTS = [
   "die andere aber zurückgelassen. [36] Zwei werden auf dem Feld sein; der eine wird mitgenommen und der andere zurückgelassen.»",
   "di ander aber zrugglaa.»", "di ander aber zrugglaa. [36] Zwei wärded uf em Fäld sii; de eint wird mitgnoo und de ander zrugglaa.»", "bedeutsam",
   "Mit dem Zusatz steht ein eigener Vers 17,36 mit einem dritten Beispiel. Im SBLGNT fehlt der Vers; deshalb hat [[LUK.17.36]] hier keinen Text.",
-  "Mit em Zuesatz staat en eigene Vers 17,36 mit eme dritte Biispiil. Im SBLGNT fehlt de Vers; drum hät [[LUK.17.36]] da kei Text.",
+  "Mit em Zuesatz staat en eigene Vers 17,36 mit eme dritte Biispiil. Im SBLGNT fehlt de Vers; drum hät [[LUK.17.36]] da kein Text.",
   {"R1": [("ἀφεθήσεται", "(ohne Vers 36)", "WH, Treg, NA28, RP")], "R2": [("ἀφεθήσεται. δύο ἐν ἀγρῷ· εἷς παραλημφθήσεται καὶ ὁ ἕτερος ἀφεθήσεται", "Zwei auf dem Feld: der eine wird mitgenommen und der andere zurückgelassen", "Vers 36, TR")]},
   {"R1": [("ἀφεθήσεται", "(ohni Vers 36)", "WH, Treg, NA28, RP")], "R2": [("ἀφεθήσεται. δύο ἐν ἀγρῷ· εἷς παραλημφθήσεται καὶ ὁ ἕτερος ἀφεθήσεται", "Zwei uf em Fäld: de eint wird mitgnoo und de ander zrugglaa", "Vers 36, TR")]},
   ["Der Satz entspricht [[MAT.24.40]] und kann von dort übernommen sein.",
@@ -885,12 +885,12 @@ NOTES_GSW = [
  ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im "
+  "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im "
   "Präsens; Passiv nu, wo s de Urtext bruucht (göttlichs Passiv)."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de "
   "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),
- ("[[LUK.17.36]] staat nöd im SBLGNT und hät drum da kei Text; de Vers staat als Alternative bi [[LUK.17.35]]."),
- ("Mundart hät kei Präteritum: Gschichte staat im Perfekt, s historisch Präsens bliibt Präsens. μετανοέω isch durgehend "
+ ("[[LUK.17.36]] staat nöd im SBLGNT und hät drum da kein Text; de Vers staat als Alternative bi [[LUK.17.35]]."),
+ ("Mundart hät keis Präteritum: Gschichte staat im Perfekt, s historisch Präsens bliibt Präsens. μετανοέω isch durgehend "
   "«umchehre», δοῦλος «Chnächt», βασιλεία τοῦ θεοῦ «Riich vo Gott»."),
 ]
 

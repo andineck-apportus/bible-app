@@ -99,12 +99,12 @@ DE = {
 
 GSW = {
  # ------------------------------------------------------------ Kapitel 6,1–4
- "MAT.6.1": "[Passed uuf]{1}, dass [ir]{7} [öii]{5} [Grächtigkeit]{3,4} nöd{6} [vor]{8} [de Lüüt]{9,10} [üebed]{7}, [damit]{11,12} [si]{14} [öi gsehnd]{13}; [suscht]{15-18:idiom} [händ ir]{21} kei{20} [Lohn]{19} [bi]{22} [öiem]{25} [Vatter]{23,24} [i de Himmel]{26-29}. ~2(«aber»; überleitend, nöd eigens widergää)",
+ "MAT.6.1": "[Passed uuf]{1}, dass [ir]{7} [öii]{5} [Grächtigkeit]{3,4} nöd{6} [vor]{8} [de Lüüt]{9,10} [üebed]{7}, [damit]{11,12} [si]{14} [öi gsehnd]{13}; [suscht]{15-18:idiom} [händ ir]{21} kein{20} [Lohn]{19} [bi]{22} [öiem]{25} [Vatter]{23,24} [i de Himmel]{26-29}. ~2(«aber»; überleitend, nöd eigens widergää)",
  "MAT.6.2": "Wänn{1} [du]{3} also{2} [Almose]{4} [gisch]{3}, [blas]{6} nöd{5} [d Posuune]{6} [vor]{7} [dir]{8} [här]{7}, wie{9} [s]{12} [d Hüüchler]{10,11} [i]{13} [de Synagoge]{14,15} und{16} [i]{17} [de Gasse]{18,19} [mached]{12}, damit{20} [d Lüüt]{22-24} [si rüemed]{21}. Amen{25}, [ich säge]{26} [öi]{27}: [Si händ]{28} [ire]{31} [Lohn]{29,30} [scho überchoo]{28}.",
  "MAT.6.3": "Wänn{3} du{1} aber{2} [Almose]{4} [gisch]{3}, [söll]{6} [dini]{9} [linggi Hand]{7,8} nöd{5} [wüsse]{6}, [was]{10} [dini]{14} [rächti]{12,13} [macht]{11},",
  "MAT.6.4": "damit{1} [dis]{3} [Almose]{4,5} [im Verborgne]{6-8} [bliibt]{2}; und{9} [din]{12} [Vatter]{10,11}, [wo]{13} [is Verborgne]{15-17} [gseht]{14}, [wird s]{18} [dir]{19} [vergälte]{18}.",
  # ------------------------------------------------------------ Kapitel 6,16–34
- "MAT.6.16": "Wänn{1} [ir]{3} aber{2} [faschted]{3}, [mached]{5} kei{4} [suurs Gsicht]{9} wie{6} [d Hüüchler]{7,8}; [si mached]{10} nämli{11} [ires]{14} [Gsicht]{12,13} [unkänntlich]{10}, damit{15} [d Lüüt]{17,18} [gsehnd]{16}, dass si [faschted]{19}. Amen{20}, [ich säge]{21} [öi]{22}: [Si händ]{23} [ire]{26} [Lohn]{24,25} [scho überchoo]{23}.",
+ "MAT.6.16": "Wänn{1} [ir]{3} aber{2} [faschted]{3}, [mached]{5} keis{4} [suurs Gsicht]{9} wie{6} [d Hüüchler]{7,8}; [si mached]{10} nämli{11} [ires]{14} [Gsicht]{12,13} [unkänntlich]{10}, damit{15} [d Lüüt]{17,18} [gsehnd]{16}, dass si [faschted]{19}. Amen{20}, [ich säge]{21} [öi]{22}: [Si händ]{23} [ire]{26} [Lohn]{24,25} [scho überchoo]{23}.",
  "MAT.6.17": "[Wänn]{3} du{1} aber{2} [faschtisch]{3}, [salb]{4} [din]{5} [Chopf]{6,7} und{8} [wäsch]{12} [dis]{11} [Gsicht]{9,10},",
  "MAT.6.18": "damit{1} nöd{2} [d Lüüt]{4,5} [gsehnd]{3}, dass du [faschtisch]{6}, sondern{7} [din]{10} [Vatter]{8,9}, [wo]{11} [im Verborgne]{12-14} isch; und{15} [din]{18} [Vatter]{16,17}, [wo]{19} [is Verborgne]{21-23} [gseht]{20}, [wird s]{24} [dir]{25} [vergälte]{24}.",
  "MAT.6.19": "[Sammled]{2} [öi]{3} kei{1} [Schätz]{4} [uf]{5} [de Erde]{6,7}, wo{8} [Schabe]{9} und{10} [Frass]{11} [alles kaputt mached]{12} und{13} wo{14} [Dieb]{15} [iibräched]{16} und{17} [stähled]{18}.",
@@ -344,7 +344,7 @@ DEC_GSW = [
  ("MAT.6.28", "chrampfed", "adapted", "κοπιῶσιν", "müeied sich ab", None, "«Chrampfe» = hert schaffe."),
  ("MAT.6.29", "Pracht", "adapted", "δόξῃ", "Herrlichkeit", None, None),
  ("MAT.6.30", "ir Chliigläubige", "literal", "ὀλιγόπιστοι", None, None, "Es Wort vom Matthäus ([[MAT.8.26]], [[MAT.14.31]], [[MAT.16.8]]); einheitlich «Chliigläubigi»."),
- ("MAT.6.32", "d Heide", "interpretive", "τὰ ἔθνη", "d Völker", ["d Nichtjude"], "Wie [[MAT.6.7]]. Gmeint isch e Läbeswiis ohni Vertroue uf de Gott vo Israel, kei Urteil über Mänsche vo andere Herkunft."),
+ ("MAT.6.32", "d Heide", "interpretive", "τὰ ἔθνη", "d Völker", ["d Nichtjude"], "Wie [[MAT.6.7]]. Gmeint isch e Läbeswiis ohni Vertroue uf de Gott vo Israel, keis Urteil über Mänsche vo andere Herkunft."),
  ("MAT.6.33", "s Riich", "literal", "τὴν βασιλείαν", None, ["sis Riich", "s Riich vo Gott"], "Im SBLGNT ohni Zuesatz; «sini» cha sich uf beides bezieh. Lueg d Alternative."),
  ("MAT.6.34", "Jedem Tag längt sini eiget Plag", "adapted", "ἀρκετὸν τῇ ἡμέρᾳ ἡ κακία αὐτῆς", "Gnueg für de Tag isch sis Übel", None, "κακία heisst da Not, Müe; «eigene» isch ergänzt."),
  ("MAT.6.34", "wird für sich sälber sorge", "literal", "μεριμνήσει αὑτῆς", None, None, "Zur Läsart «für s Sine» lueg d Alternative."),
@@ -538,9 +538,9 @@ UNITS_GSW = {
  "TU-MAT-006-001-034": ("Almose, Gebät und Faschte; Schätz und Sorge",
   "Jesus warnt devor, d Grächtigkeit vor de Lüüt z üebe, zum gseh z wärde: Almose, Gebät und Faschte söled im Verborgne gscheh, dänn wird de Vatter, wo is Verborgne gseht, s vergälte; zum Bätte git er s Vatterunser und seit, dass de Vatter nu dene vergit, wo sälber de Lüüt vergänd. Dänn fordered er uuf, Schätz im Himmel statt uf de Erde z sammle, nännt s Aug d Lampe vom Liib und seit, dass niemer Gott und em Mammon cha diene. Si söled sich kei Sorge mache um Ässe und Chleider, dänn de himmlisch Vatter weiss, was si bruuched; si söled zerscht s Riich und sini Grächtigkeit sueche."),
  "TU-MAT-006-001-004": ("Vom Almosegää",
-  "Jesus warnt, d Grächtigkeit nöd vor de Lüüt z üebe, zum vo ine gseh z wärde; suscht git s kei Lohn bim Vatter i de Himmel. Wär Almose git, söll nöd d Posuune vor sich här blase, wie s d Hüüchler i de Synagoge und i de Gasse mached, zum vo de Lüüt grüemt z wärde; die händ ire Lohn scho überchoo. Di lingg Hand söll nöd wüsse, was di rächt macht; de Vatter, wo is Verborgne gseht, wird s vergälte."),
+  "Jesus warnt, d Grächtigkeit nöd vor de Lüüt z üebe, zum vo ine gseh z wärde; suscht git s kein Lohn bim Vatter i de Himmel. Wär Almose git, söll nöd d Posuune vor sich här blase, wie s d Hüüchler i de Synagoge und i de Gasse mached, zum vo de Lüüt grüemt z wärde; die händ ire Lohn scho überchoo. Di lingg Hand söll nöd wüsse, was di rächt macht; de Vatter, wo is Verborgne gseht, wird s vergälte."),
  "TU-MAT-006-016-018": ("Vom Faschte",
-  "Wär faschtet, söll kei suurs Gsicht mache wie d Hüüchler, wo ires Gsicht unkänntlich mached, damit d Lüüt gsehnd, dass si faschted; die händ ire Lohn scho überchoo. Wär faschtet, söll de Chopf salbe und s Gsicht wäsche, damit nöd d Lüüt s gsehnd, sondern de Vatter im Verborgne; er wird s vergälte."),
+  "Wär faschtet, söll keis suurs Gsicht mache wie d Hüüchler, wo ires Gsicht unkänntlich mached, damit d Lüüt gsehnd, dass si faschted; die händ ire Lohn scho überchoo. Wär faschtet, söll de Chopf salbe und s Gsicht wäsche, damit nöd d Lüüt s gsehnd, sondern de Vatter im Verborgne; er wird s vergälte."),
  "TU-MAT-006-019-024": ("Schätz im Himmel",
   "Jesus fordered uuf, kei Schätz uf de Erde z sammle, wo Schabe und Frass alles kaputt mached und Dieb stääled, sondern im Himmel; dänn wo de Schatz isch, deet wird au s Herz sii. S Aug isch d Lampe vom Liib: Isch s klar, wird de ganz Liib hell sii, isch s schlächt, fiischter. Niemer cha zwei Herre diene; me cha nöd Gott diene und em Mammon."),
  "TU-MAT-006-025-034": ("Mached öi kei Sorge",
@@ -600,13 +600,13 @@ NOTES_GSW = [
   "δικαιοσύνη «Grächtigkeit», μισθός «Lohn», ἐλεημοσύνη «Almose», μεριμνάω «sich Sorge mache», ὀλιγόπιστοι «Chliigläubigi», ἔθνη «d Heide», "
   "μαμωνᾶς «Mammon», κρίνω «richte», ἀνομία «Gsetzlosigkeit», δυνάμεις «Machttate», ὄχλος «d Mängi», οἱ ὄχλοι «d Lüüt». ὑποκριταί heisst wie im Vaterunser-Stuck "
   "und bim Markus «Hüüchler»."),
- ("Mundart: Näme mit Artikel («de Salomo», «Jesus»); Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv («s Riich vo de Himmel»); "
+ ("Mundart: Näme mit Artikel («de Salomo», «Jesus»); Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv («s Riich vo de Himmel»); "
   "s griechisch Futur oft mit em Präsens («er hanget am eint aa»)."),
  "D Bärgpredig staat als ei Red i « », vo [[MAT.5.3]] bis [[MAT.7.27]]; Zitat drin stönd i ‹ ›.",
  "D Übersetzig folgt a allne Apparatstelle em SBLGNT, au i [[MAT.6.25]], [[MAT.6.33]] und [[MAT.7.14]]. I Matthäus 6–7 fehlt im SBLGNT kei Vers.",
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
-  "Urtext bruucht (göttlichs Passiv) oder kei Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
+  "Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
+  "Urtext bruucht (göttlichs Passiv) oder kein Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
 ]
 
 

@@ -121,7 +121,7 @@ GSW = {
  "MAT.5.30": "Und{1} [wänn]{2} [dini]{5} [rächt]{3,4} [Hand]{6} [dich]{8} [z Fall bringt]{7}, [hau]{9} [si]{10} [ab]{9} und{11} [wirf]{12} si [vo]{13} [dir]{14} [wäg]{12}! [Es isch]{15} [nämli]{16} [besser]{15} [für dich]{17}, [dass]{18} [eis]{20} [vo dine]{23} [Glider]{21,22} [verlore gaat]{19} und{24} [nöd]{25} [din]{29} [ganz]{26} [Liib]{27,28} [i]{30} [d Höll]{31} [chunnt]{32}.",
  "MAT.5.31": "[Es isch]{1} [aber]{2} [gseit worde]{1}: ‹[Wär]{3,4} [sini]{8} [Frau]{6,7} [entlaat]{5}, [söll]{9} [ire]{10} [en Scheidigsbrief]{11} [gää]{9}.›",
  "MAT.5.32": "[Ich]{1} [aber]{2} [säg]{3} [öi]{4}: [Jede, wo]{6,7} [sini]{11} [Frau]{9,10} [entlaat]{8} – [ussert]{12} [wäge]{13} [Unzucht]{14} –, [macht]{15}, [dass]{15} [mit ire]{16} [d Ehe broche wird]{17}; und{18} [wär]{19,20} [e Gschideni]{21} [hüratet]{22}, [bricht d Ehe]{23}. ~5(ὅτι leitet d Ussag ii; mit em Doppelpunkt widergää)",
- "MAT.5.33": "[Ir händ]{2} [wiiter]{1} [ghört]{2}, [dass]{3} [zu de Alte]{5,6} [gseit worde isch]{4}: ‹[Du söllsch]{8} [kei]{7} [Meineid schwöre]{8}; [du söllsch]{9} [aber]{10} [em Herr]{11,12} [dini]{15} [Eid]{13,14} [halte]{9}.›",
+ "MAT.5.33": "[Ir händ]{2} [wiiter]{1} [ghört]{2}, [dass]{3} [zu de Alte]{5,6} [gseit worde isch]{4}: ‹[Du söllsch]{8} [kein]{7} [Meineid schwöre]{8}; [du söllsch]{9} [aber]{10} [em Herr]{11,12} [dini]{15} [Eid]{13,14} [halte]{9}.›",
  "MAT.5.34": "[Ich]{1} [aber]{2} [säg]{3} [öi]{4}: [Ir söled]{6} [überhaupt]{7} [nöd]{5} [schwöre]{6}, [weder]{8} [bim]{9,10} [Himmel]{11}, [dänn]{12} [er isch]{14} [de Thron]{13} [vo Gott]{15,16},",
  "MAT.5.35": "[no]{1} [bi]{2} [de Erde]{3,4}, [dänn]{5} [si isch]{7} [de Schämel]{6} [für sini]{10} [Füess]{8,9}, [no]{11} [bi]{12} [Jerusalem]{13}, [dänn]{14} [es isch]{16} [d Stadt]{15} [vom grosse]{17,18} [Chönig]{19}.",
  "MAT.5.36": "[Schwör]{6} [au nöd]{1} [bi]{2} [dim]{5} [Chopf]{3,4}, [dänn]{7} [du chasch]{9} [nöd]{8} [es einzigs]{10} [Haar]{11} [wiiss]{12} [oder]{14} [schwarz]{15} [mache]{13}.",
@@ -311,7 +311,7 @@ DEC_GSW = [
  ("MAT.5.1", "d Lüüt", "adapted", "τοὺς ὄχλους", "d Mängine", ["d Mängi"], "Einheitlich im Matthäus: ὄχλος «d Mängi», οἱ ὄχλοι «d Lüüt»."),
  ("MAT.5.1", "abgsässe", "literal", "καθίσαντος", None, None, "En jüdische Lehrer hät im Sitze glehrt."),
  ("MAT.5.3", "Selig", "traditional", "Μακάριοι", None, ["Glücklich", "Wohl dene"],
-  "Grundentscheid für Matthäus: μακάριος immer «selig» (wie bi de Johannes-Übersetzig). D Seligpriisig wünscht Glück und spricht s zue; si isch kei Uftrag. «sind» isch ergänzt."),
+  "Grundentscheid für Matthäus: μακάριος immer «selig» (wie bi de Johannes-Übersetzig). D Seligpriisig wünscht Glück und spricht s zue; si isch kein Uftrag. «sind» isch ergänzt."),
  ("MAT.5.3", "di Arme im Geischt", "interpretive", "οἱ πτωχοὶ τῷ πνεύματι", None, ["die, wo vor Gott arm sind", "di Arme"],
   "Gmeint sind Mänsche, wo sich vor Gott arm und bedürftig wüssed, oder di Arme und Plaagete, wo uf Gott hoffed ([[ISA.61.1]]); [[LUK.6.20]] seit nu «di Arme»."),
  ("MAT.5.3", "s Himmelriich", "traditional", "ἡ βασιλεία τῶν οὐρανῶν", "s Riich vo de Himmel", ["s Riich vo Gott"],
@@ -356,7 +356,7 @@ DEC_GSW = [
  ("MAT.5.37", "Öies Ja söll es Ja sii, öies Nei es Nei", "interpretive", "ἔστω δὲ ὁ λόγος ὑμῶν ναὶ ναί, οὒ οὔ", "Öii Red aber söll sii: «Ja, ja», «nei, nei»", None,
   "Wörtli «Ja, ja», «nei, nei». Hüt tönt «jaja» und «neinei» aber abschwächend, nöd bekräftigend; drum seit d Übersetzig de Sinn wie [[JAS.5.12]]: es Ja bliibt es Ja."),
  ("MAT.5.37", "vom Böse", "interpretive", "ἐκ τοῦ πονηροῦ", None, None, "Männlich (de Bös, de Tüüfel) oder sächlich (s Bös) möglich; wie im Vaterunser ([[MAT.6.13]])."),
- ("MAT.5.39", "em Böse nöd widerstaa", "interpretive", "μὴ ἀντιστῆναι τῷ πονηρῷ", None, ["däm, wo öi Böses tuet, kei Widerstand leischte"],
+ ("MAT.5.39", "em Böse nöd widerstaa", "interpretive", "μὴ ἀντιστῆναι τῷ πονηρῷ", None, ["däm, wo öi Böses tuet, kein Widerstand leischte"],
   "τῷ πονηρῷ cha de bös Mänsch oder s Bös meine; d Biispil drnaa redet vo Mänsche, wo eim Urächt tüend."),
  ("MAT.5.39", "Bagge", "literal", "σιαγόνα", None, None, "En Schlag uf de rächt Bagge isch für Rächtshänder en Schlag mit em Handrugge, e Beleidigig."),
  ("MAT.5.40", "Hemd", "adapted", "τὸν χιτῶνά", "Undergwand", None, "χιτών isch s Undergwand, ἱμάτιον de Mantel (s Obergwand)."),
@@ -545,7 +545,7 @@ UNITS_GSW = {
  "TU-MAT-005-027-032": ("Vom Ebruch und vo de Scheidig",
   "Zum Gebot «Du söllsch nöd d Ehe bräche» seit Jesus: Wär e Frau aaluegt, zum si begehre, hät i sim Herz scho mit ire d Ehe broche. Wänn s rächt Aug oder di rächt Hand eim z Fall bringt, söll me s Aug usriisse und d Hand abhaue; s isch besser, es Glid z verlüüre, als dass de ganz Liib i d Höll chunnt. Zur Wiisig, wär sini Frau entlaat, söll ire en Scheidigsbrief gää, seit er: Wär sini Frau entlaat, ussert wäge Unzucht, macht, dass mit ire d Ehe broche wird, und wär en Entlasseni hüratet, bricht d Ehe."),
  "TU-MAT-005-033-037": ("Vom Schwöre",
-  "Zu de Alte isch gseit worde, si söled kei Meineid schwöre und em Herr iri Eid halte. Jesus seit, me söll überhaupt nöd schwöre: nöd bim Himmel, em Thron vo Gott, nöd bi de Erde, em Schämel für sini Füess, nöd bi Jerusalem, de Stadt vom grosse Chönig, und nöd bim eigene Chopf, dänn me chan kei einzigs Haar wiiss oder schwarz mache. Ires Ja söll es Ja sii, ires Nei es Nei; was meh isch, isch vom Böse."),
+  "Zu de Alte isch gseit worde, si söled kein Meineid schwöre und em Herr iri Eid halte. Jesus seit, me söll überhaupt nöd schwöre: nöd bim Himmel, em Thron vo Gott, nöd bi de Erde, em Schämel für sini Füess, nöd bi Jerusalem, de Stadt vom grosse Chönig, und nöd bim eigene Chopf, dänn me chan keis einzigs Haar wiiss oder schwarz mache. Ires Ja söll es Ja sii, ires Nei es Nei; was meh isch, isch vom Böse."),
  "TU-MAT-005-038-042": ("Vo de Vergältig",
   "Em Satz «Aug um Aug und Zahn um Zahn» stellt Jesus gägenüber: Me söll em Böse nöd widerstaa. Wär eim uf de rächt Bagge schlaat, däm söll me au de ander anehebe; wär vor Gricht s Hemd wott näh, däm au de Mantel laa; wär eim zwingt, ei Meile mitzgaa, mit däm söll me zwei gaa. Wär bittet, däm söll me gää, und vo däm, wo öppis entlehne wott, söll me sich nöd abcheere."),
  "TU-MAT-005-043-048": ("Vo de Findesliebi",
@@ -595,11 +595,11 @@ NOTES_GSW = [
   "ich säge öi»; «Vatter i de Himmel», «himmlisch»; «Schriftglehrti», «Pharisäer»; μακάριος «selig»; δικαιοσύνη «Grächtigkeit»; "
   "σκανδαλίζω «z Fall bringe»; γέεννα «Höll»; μισθός «Lohn»; οὐ μή «sicher nöd»; ἄνθρωποι «d Lüüt»; ὄχλος «d Mängi», "
   "οἱ ὄχλοι «d Lüüt»; προσέρχομαι «härechoo»; δοξάζω «priise»."),
- ("Mundart: Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv («s Riich vo de Himmel»). D Bärgpredig staat als ei Red i « », vo [[MAT.5.3]] bis [[MAT.7.27]]; Zitat drin stönd i ‹ ›."),
+ ("Mundart: Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv («s Riich vo de Himmel»). D Bärgpredig staat als ei Red i « », vo [[MAT.5.3]] bis [[MAT.7.27]]; Zitat drin stönd i ‹ ›."),
  "Eigeni Formulierig; nöd us ere veröffentlichte Mundart-Bible übernoo.",
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
-  "Urtext bruucht (göttlichs Passiv) oder kei Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
+  "Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
+  "Urtext bruucht (göttlichs Passiv) oder kein Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
 ]
 
 

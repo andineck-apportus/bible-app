@@ -180,7 +180,7 @@ GSW = {
  "JHN.8.34": "[Jesus]{3,4} [hät]{1} [ine]{2} [gantwortet]{1}: «[Amen]{5}, [amen]{6}, [ich säge]{7} [öi]{8}: [Jede]{10}, [wo]{11} [d Sünd]{13,14} [tuet]{12}, [isch]{16} [en Sklav]{15} [vo de Sünd]{17,18}. ~9(ὅτι leitet d direkt Red ii)",
  "JHN.8.35": "[De]{1} [Sklav]{3} [bliibt]{5} [aber]{2} [nöd]{4} [für immer]{9-11} [im]{6,7} [Huus]{8}; [de]{12} [Sohn]{13} [bliibt]{14} [für immer]{15-17}.",
  "JHN.8.36": "[Wänn]{1} [öi]{5} [also]{2} [de Sohn]{3,4} [frei macht]{6}, [dänn sind ir]{9} [würkli]{7} [frei]{8}.",
- "JHN.8.37": "[Ich weiss]{1}, [dass]{2} [ir]{5} [Nachkomme]{3} [vom Abraham]{4} [sind]{5}; [aber]{6} [ir wänd]{7} [mich]{8} [umbringe]{9}, [wil]{10} [mis]{13,14} [Wort]{11,12} [bi]{17} [öi]{18} [kei Platz findt]{15,16}.",
+ "JHN.8.37": "[Ich weiss]{1}, [dass]{2} [ir]{5} [Nachkomme]{3} [vom Abraham]{4} [sind]{5}; [aber]{6} [ir wänd]{7} [mich]{8} [umbringe]{9}, [wil]{10} [mis]{13,14} [Wort]{11,12} [bi]{17} [öi]{18} [kein Platz findt]{15,16}.",
  "JHN.8.38": "[Was]{1} [ich]{2} [bim]{4,5} [Vatter]{6} [gseh han]{3}, [das rede ich]{7}; und{8} [ir]{9} [tüend]{16} [also]{10}, [was]{11} [ir]{12} [vom]{13,14} [Vatter]{15} [ghört händ]{12}.»",
  "JHN.8.39": "[Si händ gantwortet]{1} und{2} [zuen em]{4} [gseit]{3}: «[Öise]{7} [Vatter]{5,6} [isch]{9} [de Abraham]{8}.» [Jesus]{12,13} [seit]{10} [zu ine]{11}: «[Wänn]{14} [ir]{18} [Chind]{15} [vom Abraham]{16,17} [sind]{18}, [dänn würded ir]{23} [d Wärch]{19,20} [vom Abraham]{21,22} [tue]{23};",
  "JHN.8.40": "[jetzt]{1} [aber]{2} [wänd ir]{3} [mich]{4} [umbringe]{5}, [en Mänsch]{6}, [wo]{7} [öi]{10} [d Wahrheit]{8,9} [gseit hät]{11}, [so wie]{12} [ich]{13} [si]{12} [vo]{14} [Gott]{15,16} [ghört han]{13}. [Das]{17} [hät]{20} [de Abraham]{18} [nöd]{19} [gmacht]{20}.",
@@ -192,7 +192,7 @@ GSW = {
  "JHN.8.46": "[Wär]{1} [vo]{2} [öi]{3} [cha]{4} [mir]{5} [e Sünd]{6,7} [nachewiise]{4}? [Wänn]{8} [ich]{10} [d Wahrheit]{9} [säge]{10}, [wieso]{11,12} [glaubed]{15} [ir]{13} [mir]{16} [nöd]{14}?",
  "JHN.8.47": "[Wär]{1} [us]{3} [Gott]{4,5} [isch]{2}, [ghört]{10} [d Wort]{6,7} [vo Gott]{8,9}; [drum]{11,12} [ghöred]{15} [ir]{13} [nöd]{14}, [wil]{16} [ir]{21} [nöd]{20} [us]{17} [Gott]{18,19} [sind]{21}.»",
  "JHN.8.48": "[D Jude]{2,3} [händ gantwortet]{1} und{4} [zuen em]{6} [gseit]{5}: «[Händ]{8} [mir]{10} [nöd]{7} [rächt]{8}, [wänn mir säged]{9}, [dass]{11} [du]{14} [en Samaritaner]{12} [bisch]{13} und{15} [en Dämon]{16} [häsch]{17}?»",
- "JHN.8.49": "[Jesus]{2} [hät gantwortet]{1}: «[Ich]{3} [han]{6} [kei]{5} [Dämon]{4}, [sondern]{7} [ich ehre]{8} [min]{11} [Vatter]{9,10}, und{12} [ir]{13} [entehred]{14} [mich]{15}.",
+ "JHN.8.49": "[Jesus]{2} [hät gantwortet]{1}: «[Ich]{3} [han]{6} [kein]{5} [Dämon]{4}, [sondern]{7} [ich ehre]{8} [min]{11} [Vatter]{9,10}, und{12} [ir]{13} [entehred]{14} [mich]{15}.",
  "JHN.8.50": "[Ich]{1} [sueche]{4} [aber]{2} [nöd]{3} [mini]{7} [Ehr]{5,6}; [es git]{8} [eine]{9}, [wo si suecht]{10} und{11} [richtet]{12}.",
  "JHN.8.51": "[Amen]{1}, [amen]{2}, [ich säge]{3} [öi]{4}: [Wänn]{5} [öpper]{6} [mis]{7,8} [Wort]{9} [bhaltet]{10}, [dä gseht]{14} [de Tod]{11} [nie]{12,13} [und nimmer]{15-17}.»",
  "JHN.8.52": "[D Jude]{3,4} [händ]{1} [zuen em]{2} [gseit]{1}: «[Jetzt]{5} [wüssed mir]{6}, [dass]{7} [du]{9} [en Dämon]{8} [häsch]{9}. [De Abraham]{10} [isch gstorbe]{11} und{12} [d Prophete]{13,14} au, und{15} [du]{16} [seisch]{17}: ‹[Wänn]{18} [öpper]{19} [mis]{22} [Wort]{20,21} [bhaltet]{23}, [dä versuecht]{26} [de Tod]{27} [nie]{24,25} [und nimmer]{28-30}.›",
@@ -257,7 +257,7 @@ PA_DE = ("In den im Projekt erfassten CNTR-Transkriptionen (Sekundärtranskripti
          "erhalten (Lücken in 6,51–8,51 bzw. 7,4–8,33), sie geben also keine Auskunft; auch die Transkription von 𝔓45 enthält "
          "hier keinen Text.")
 PA_GSW = ("I de erfasste CNTR-Transkriptione staat für [[JHN.7.53]]–[[JHN.8.11]] bi 01 (Codex Sinaiticus), 03 (Codex Vaticanus), "
-          "029, 032, 𝔓66 und 𝔓75 kei Text; deet chunnt nach [[JHN.7.52]] grad [[JHN.8.12]]. 05 (Codex Bezae) hät de Abschnitt, "
+          "029, 032, 𝔓66 und 𝔓75 kein Text; deet chunnt nach [[JHN.7.52]] grad [[JHN.8.12]]. 05 (Codex Bezae) hät de Abschnitt, "
           "mit eigenem Wortluut. 02 und 04 sind a dere Stell nöd erhalte und säged drum nüüt; au d Transkription vo 𝔓45 hät da "
           "kei Text.")
 
@@ -438,7 +438,7 @@ DEC_GSW = [
   "D Eltere sind sälber Jude; «d Jude» meint da di Instanz, wo über de Usschluss us de Synagoge entscheidet. Lueg [[JHN.8.22]]."),
  ("JHN.9.24", "Gib Gott d Ehr", "adapted", "Δὸς δόξαν τῷ θεῷ", "Gib Gott Herrlichkeit", None, "Redewändig: vor Gott d Wahrheit säge (vgl. [[JOS.7.19]])."),
  ("JHN.9.38", "er isch vor ihm uf d Chnü gfalle", "interpretive", "προσεκύνησεν αὐτῷ", None, ["er hät en aabättet"],
-  "I de CNTR-Transkriptione vo 01, 032 und 𝔓75 staat für [[JHN.9.38]] kei Text; 02, 03, 05 und 𝔓66 händ de Vers."),
+  "I de CNTR-Transkriptione vo 01, 032 und 𝔓75 staat für [[JHN.9.38]] kein Text; 02, 03, 05 und 𝔓66 händ de Vers."),
  ("JHN.8.51", "nie und nimmer", "adapted", "οὐ μὴ θεωρήσῃ εἰς τὸν αἰῶνα", "sicher nöd bis i d Ewigkeit", ["i Ewigkeit nöd"], "Di doppelt Verneinig mit εἰς τὸν αἰῶνα isch mit de feschte Mundart-Wändig «nie und nimmer» widergää; gliich i [[JHN.8.52]]."),
  ("JHN.9.10", "ufgange", "adapted", "ἠνεῴχθησάν", "ufgmacht worde", None, "Mundart seit eher «d Auge sind ufgange» als s Passiv «ufgmacht worde»; wär s macht, bliibt wie im Griechische offe."),
 ]
@@ -683,7 +683,7 @@ NOTES_GSW = [
  ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im "
+  "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im "
   "Präsens; Passiv nu, wo s de Urtext bruucht (göttlichs Passiv)."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de "
   "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),

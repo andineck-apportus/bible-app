@@ -426,7 +426,7 @@ DEC_GSW = [
  ("MAT.26.63", "de Christus", "traditional", "ὁ χριστὸς", None, ["de Gsalbt", "de Messias"], None),
  ("MAT.26.64", "Vo jetzt aa", "interpretive", "ἀπʼ ἄρτι", None, ["Ab jetzt"], "Jesus verbindet [[PSA.110.1]] und [[DAN.7.13]]."),
  ("MAT.26.66", "Er hät de Tod verdient", "adapted", "Ἔνοχος θανάτου ἐστίν", "er isch schuldig vom Tod", None,
-  "D Mundart hät kei Genitiv; de Sinn isch: er mües sterbe."),
+  "D Mundart hät kein Genitiv; de Sinn isch: er mües sterbe."),
  ("MAT.26.67", "händ em Chläpf gää", "interpretive", "ἐράπισαν", None, ["händ en mit Stöck gschlage"], None),
  ("MAT.26.69", "Dienschtmeitli", "adapted", "παιδίσκη", "Magd", None, "S Mundartwort für e jungi Dienerin."),
  ("MAT.26.71", "em Nazoräer", "literal", "τοῦ Ναζωραίου", None, ["em Nazarener"],

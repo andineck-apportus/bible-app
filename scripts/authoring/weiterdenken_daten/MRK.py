@@ -385,7 +385,7 @@ _Q = [
     # 8,11–13
     (101, _tu("008-011-013"), 1, "Warum gibt Jesus kein Zeichen, obwohl er so viel getan hat?",
      "Er seufzt tief und sagt: «Diesem Geschlecht wird kein Zeichen gegeben werden!» ([[MRK.8.12]])",
-     "Wieso git Jesus kei Zeiche, obwohl er so vil gmacht hät?",
+     "Wieso git Jesus keis Zeiche, obwohl er so vil gmacht hät?",
      "Er süüfzt tüüf und seit: «Dere Generation wird kei Zeiche gää!» ([[MRK.8.12]])"),
     (102, _tu("008-011-013"), 2, "Was für ein Zeichen würde dich überzeugen?",
      None, "Was für es Zeiche würd dich überzüüge?", None),
@@ -686,7 +686,7 @@ _Q = [
     (184, _tu("014-001-011"), 2, "Ist das Salböl verschwendet?",
      None, "Isch s Salböl verschwändet?", None),
     (185, _tu("014-001-011"), 3, "Was mag Judas bewogen haben, zu den Hohepriestern zu gehen – wo der Text keinen Grund nennt?",
-     None, "Was hät ächt de Judas bewoge, zu de Hoheprieschter z gaa – wo de Text kei Grund nännt?", None),
+     None, "Was hät ächt de Judas bewoge, zu de Hoheprieschter z gaa – wo de Text kein Grund nännt?", None),
     # 14,12–21
     (186, _tu("014-012-021"), 1, "Warum fragt einer nach dem anderen: Doch nicht ich?",
      "Jesus sagt beim Mahl: «Einer von euch wird mich ausliefern, der mit mir isst» ([[MRK.14.18-MRK.14.19]]).",

@@ -207,7 +207,7 @@ NOTES = [
   ["HEB.13.22-HEB.13.25", "JAS.1.1", "1PE.1.1"], ["Eusebius, Kirchengeschichte 6,25,14 (Origenes über den Hebräerbrief)"],
   [T("grc", "καθολικός", "allgemein")],
   "Brief a wiiti Chreis",
-  "De Hebräerbrief nännt kei Verfasser; dass er vom Paulus seig, hät me scho i de Alte Chile bezwiiflet – de Origenes hät gmeint, wär en gschribe heb, wüssi i Würklichkeit Gott. Di andere Brief (Jakobus, 1. und 2. Petrus, 1. bis 3. Johannes, Judas) heissed «katholischi», das heisst allgemeini Brief, wil di meischte nöd a en einzelni Gmeind grichtet sind ([[JAS.1.1]]; [[1PE.1.1]]).",
+  "De Hebräerbrief nännt kein Verfasser; dass er vom Paulus seig, hät me scho i de Alte Chile bezwiiflet – de Origenes hät gmeint, wär en gschribe heb, wüssi i Würklichkeit Gott. Di andere Brief (Jakobus, 1. und 2. Petrus, 1. bis 3. Johannes, Judas) heissed «katholischi», das heisst allgemeini Brief, wil di meischte nöd a en einzelni Gmeind grichtet sind ([[JAS.1.1]]; [[1PE.1.1]]).",
   "Wär die Brief gschribe hät und wänn, isch bi mehreri umstritte, bsunders bim 2. Petrusbrief. Es paar devo sind no im 4. Jahrhundert nöd überall als Teil vom Kanon aagnoo gsii.",
   ["allgemein"]),
  ("BG-GROUP-10-0001", "book_group", "GROUP-10", "CTX-HIST-EARLY-CHRISTIANITY", "probable",

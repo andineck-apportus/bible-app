@@ -178,7 +178,7 @@ GSW = {
  "MRK.1.45": "[Er]{1} [isch]{3} [aber]{2} [gange]{3} [und hät aagfange]{4}, [vil]{6} [z verzelle]{5} und{7} [d Sach]{9,10} [überall bekannt z mache]{8}. [So]{11} [hät]{14} [Jesus]{13} [nüme]{12} [offe]{15} [in]{16} [e Stadt]{17} [chöne]{14} [gaa]{18}, [sondern]{19} [er isch]{24} [dusse]{20} [a]{21} [einsame]{22} [Ort]{23} [gsii]{24}. Und{25} d Lüüt [sind]{26} [vo überall här]{29} [zuen]{27} [em]{28} [choo]{26}.",
  # ------------------------------------------------------------ Kapitel 2
  "MRK.2.1": "Und{1} [won er]{2} [nach es paar]{6} [Täg]{7} [wider]{3} [uf]{4} [Kafarnaum]{5} [choo isch]{2}, [hät me ghört]{8}, [dass]{9} [er]{12} [dihei]{10,11} [isch]{12}.",
- "MRK.2.2": "Und{1} [vil]{3} [sind zämechoo]{2}, [so dass]{4} es [kei Platz]{6} [meh]{5} ghaa hät, [nöd emal]{7} [vor]{8,9} [de Tür]{10,11}; und{12} [er hät]{13} [ine]{14} [s Wort]{15,16} [verchündet]{13}.",
+ "MRK.2.2": "Und{1} [vil]{3} [sind zämechoo]{2}, [so dass]{4} es [kein Platz]{6} [meh]{5} ghaa hät, [nöd emal]{7} [vor]{8,9} [de Tür]{10,11}; und{12} [er hät]{13} [ine]{14} [s Wort]{15,16} [verchündet]{13}.",
  "MRK.2.3": "Und{1} [es chömed]{2} Lüüt [und bringed]{3} [en Glähmte]{6} [zuen]{4} [em]{5}; [vier]{9} [händ]{7,8} [en treit]{7,8}.",
  "MRK.2.4": "Und{1} [wil si]{3} en [wäge]{6} [de Mängi]{7,8} [nöd]{2} [zuen em]{5} [händ chöne]{3} [bringe]{4}, [händ si]{9} [s Dach]{10,11} [über]{12} [ihm]{13} [abdeckt]{9}. Und{14} [wo si es Loch gmacht händ]{15}, [lönd si]{16} [d Matte]{17,18} [abe]{16}, [wo]{19} [de Glähmt]{20,21} [druf gläge isch]{22}.",
  "MRK.2.5": "Und{1} [wo]{2} [Jesus]{3,4} [ire]{7} [Glaube]{5,6} [gseh hät]{2}, [seit er]{8} [zum Glähmte]{9,10}: «[Chind]{11}, [dini]{13} [Sünde]{14,15} [sind vergää]{12}.»",
@@ -320,7 +320,7 @@ DEC_DE = [
 ]
 
 DEC_GSW = [
- ("MRK.1.1", "De Aafang", "literal", "Ἀρχὴ", None, ["De Beginn", "De Ursprung"], "De Vers hät kei Verb. Me chan en als Überschrift vom ganze Buech läse oder als Iileitig zu [[MRK.1.2-MRK.1.8]]: Dänn isch s Uftrete vom Täufer de «Aafang» vom Evangelium."),
+ ("MRK.1.1", "De Aafang", "literal", "Ἀρχὴ", None, ["De Beginn", "De Ursprung"], "De Vers hät keis Verb. Me chan en als Überschrift vom ganze Buech läse oder als Iileitig zu [[MRK.1.2-MRK.1.8]]: Dänn isch s Uftrete vom Täufer de «Aafang» vom Evangelium."),
  ("MRK.1.1", "Evangelium", "traditional", "εὐαγγελίου", "vo de guete Nachricht", ["vo de Fröidebotschaft"], "εὐαγγέλιον isch di guet Nachricht; bim Markus no kei Buechgattig, sondern d Botschaft, wo verchündet wird (vgl. [[MRK.1.14-MRK.1.15]])."),
  ("MRK.1.1", "vo Jesus", "interpretive", "Ἰησοῦ", None, ["über Jesus"], "Es cha d Nachricht über Jesus gmeint sii oder d Nachricht, wo Jesus sälber verchündet (vgl. [[MRK.1.14]]). «vo» laat beides offe."),
  ("MRK.1.1", "Christus", "traditional", "χριστοῦ", "vom Gsalbte", ["Messias"], "χριστός git s hebräisch Wort für «Gsalbte» (Messias) wider. Zur Läsart «Sohn vo Gott» lueg d Alternative."),
@@ -432,7 +432,7 @@ ALTS = [
   ["Zorn als Regung Jesu konnte anstössig wirken; ein Schreiber hätte ihn eher durch Erbarmen ersetzt als umgekehrt. Matthäus und Lukas nennen an dieser Stelle gar kein Gefühl. Das spricht für «Zorn» als schwierigere Lesart.",
    "Für «Erbarmen» sprechen die breite Bezeugung und der Zusammenhang einer Heilungsbitte; es wird auch vermutet, dass zwei ähnliche Wörter in einer aramäischen Vorlage verwechselt wurden (Hypothese).",
    AUTO + " hat nur Bezae «von Zorn ergriffen»; Sinaiticus, Alexandrinus, Vaticanus, Washingtonianus und Ephraemi lesen «von Erbarmen ergriffen». 𝔓137 ist nicht erhalten."],
-  ["Zorn als Regig vo Jesus hät chöne aastössig wirke; en Schriiber hät en eher dur Erbarme ersetzt als umgekehrt. De Matthäus und de Lukas nänned da gar kei Gfühl. Das redt für «Zorn» als schwierigeri Läsart.",
+  ["Zorn als Regig vo Jesus hät chöne aastössig wirke; en Schriiber hät en eher dur Erbarme ersetzt als umgekehrt. De Matthäus und de Lukas nänned da gar keis Gfühl. Das redt für «Zorn» als schwierigeri Läsart.",
    "Für «Erbarme» reded di breit Bezüügig und de Zämehang vo ere Bitt um Heilig; mänggi vermueted au, dass zwei ähnlichi Wörter imene aramäische Vorbild verwächslet worde sind (Hypothese).",
    "Nach de automatische Zueornig hät nur de Bezae «voll Zorn»; de Sinaiticus, de Alexandrinus, de Vaticanus, de Washingtonianus und de Ephraemi läsed «voll Erbarme». 𝔓137 isch nöd erhalte."]),
  ("VAR-SBLGNTAPP-MRK-002-016-07:R2", "MRK.2.16", "Sündern?»", "Sündern und trinkt?»", "Sünder?»", "Sünder und trinkt?»", "gering",
@@ -567,7 +567,7 @@ NOTES_GSW = [
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel («Jesus», «de Johannes»); Perfekt statt Präteritum, s historisch Präsens vom Markus bliibt; «wo» als Relativwort; "
-  "kei Genitiv («s Riich vo Gott»); «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de Urtext bruucht (göttlichs Passiv); "
+  "kein Genitiv («s Riich vo Gott»); «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de Urtext bruucht (göttlichs Passiv); "
   "εὐθύς meischtens «grad»."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf em erfasste Wortluut vo de "
   "CNTR-Transkription, nöd uf eigener Prüefig vo de Handschrifte."),

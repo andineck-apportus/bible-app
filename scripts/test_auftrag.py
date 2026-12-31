@@ -108,6 +108,8 @@ with tempfile.TemporaryDirectory() as t:
                      ("ghört{1} dä{2} nöd{3} zu{4} ihm{5}. Zu ihm chömed ir.", "ghört{1} dä{2} nöd{3} zu{4} ihm{5}. Zu ihm chömed ir."),
                      ("Und{1} JHWH{7} hät{2} [em Mose]{3,4} und{5} [em Aaron]{6} grüeft{2}; [sim]{7} Sohn{8} Josef{9} [grüeft]{10}", "Und{1} JHWH{7} hät{2} [de Mose]{3,4} und{5} [de Aaron]{6} grüeft{2}; [sin]{7} Sohn{8} Josef{9} [grüeft]{10}"),
                      ("wo [e Abgab]{3} git, a{8} [e ängi]{10} Stell{9}, e{1} gueti{2} Frau{3}, wie e Üüle", "won [en Abgab]{3} git, a{8} [en ängi]{10} Stell{9}, e{1} gueti{2} Frau{3}, wien en Üüle"),
+                     ("Kei{1} [frömde Maa]{2,3}, kei{4} Frau{5}, kei{6} Huus{7}, kei{8} [so grosse]{9} Chönig{10}", "Kein{1} [frömde Maa]{2,3}, kei{4} Frau{5}, keis{6} Huus{7}, kein{8} [so grosse]{9} Chönig{10}"),
+                     ("kei Antwort, kei anderi Götter, kei Chind, kein Chind, kei Lösegäld, mir händ kei Brot mitgnoo", "kei Antwort, kei anderi Götter, kei Chind, kein Chind, keis Lösegäld, mir händ kei Brot mitgnoo"),
                      ("[du häsch]{1} mir{2} [grüeft]{1}, er rüeft em Elija.", "[du häsch]{1} mich{2} [grüeft]{1}, er rüeft de Elija."),
                      ("Er rüeft em Volk zue, hät hinder em Bueb häre grüeft und rüeft zu dir. Uf em Bärg rüeft Jesus.", "Er rüeft em Volk zue, hät hinder em Bueb häre grüeft und rüeft zu dir. Uf em Bärg rüeft Jesus."),
                      ("händ das ghört und händ zu ihm gseit", "händ das ghört und händ zuen em gseit"),

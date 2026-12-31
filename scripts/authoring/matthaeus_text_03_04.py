@@ -458,7 +458,7 @@ ALTS = [
   ["αὐτῷ kann ergänzt sein, um zu sagen, wem sich die Himmel öffnen; ebenso kann es weggefallen sein, etwa unter dem Einfluss von [[LUK.3.21]].",
    "Laut der automatischen Zuordnung liest 03 ohne αὐτῷ, 04 und 032 mit; die Erstschrift von 01 ohne, eine Korrektur mit. Für 05 liefert die Zuordnung keinen verwertbaren Befund."],
   ["αὐτῷ cha ergänzt sii, zum säge, für wär sich d Himmel uftüend; oder es isch wäggfalle, öppe under em Iifluss vo [[LUK.3.21]].",
-   "Nach de automatische Zueornig list 03 ohni αὐτῷ, 04 und 032 mit; d Erschtschrift vo 01 ohni, e Korrektur mit. Für 05 git d Zueornig kei bruuchbare Befund."]),
+   "Nach de automatische Zueornig list 03 ohni αὐτῷ, 04 und 032 mit; d Erschtschrift vo 01 ohni, e Korrektur mit. Für 05 git d Zueornig kein bruuchbare Befund."]),
  ("VAR-SBLGNTAPP-MAT-004-005-01:R2", "MAT.4.5", "er stellte ihn", "er stellt ihn",
   "er hät en uf d Zinne vom Tempel gstellt", "er stellt en uf d Zinne vom Tempel", "gering",
   "Mit dem Präsens läuft das erzählende Präsens («nimmt … mit») weiter.",
@@ -614,10 +614,10 @@ NOTES_GSW = [
   "«aabätte» (vor Gott), vor Mänsche und vor Jesus «sich niderwärfe»; ἀναχωρέω «sich zruggzieh»; τὰ ἔθνη «d Völker»; "
   "ὄχλος «d Mängi», ὄχλοι «d Lüüt»; θάλασσα «See» (im Zitat «Meer»); «Viperebruet»; «s Evangelium vom Riich»; δαιμονιζόμενοι «Bsässni»; «Mondsüchtigi»."),
  ("Mundart: Näme mit Artikel («Jesus», «de Johannes»); Perfekt statt Präteritum, nu s erzellend Präsens bliibt; «wo» als "
-  "Relativwort; kei Genitiv («s Riich vo de Himmel»)."),
+  "Relativwort; kein Genitiv («s Riich vo de Himmel»)."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
-  "Urtext bruucht (göttlichs Passiv) oder kei Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
+  "Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
+  "Urtext bruucht (göttlichs Passiv) oder kein Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
 ]
 
 

@@ -216,7 +216,7 @@ GSW = {
  "JHN.15.21": "[Aber]{1} [das]{2} [alles]{3} [tüend si]{4} [öi]{5,6} [aa]{4} [wäge]{7} [mim]{10} [Name]{8,9}, [wil]{11} [si]{13} [dä]{14} [nöd]{12} [känned]{13}, [wo]{15} [mich]{16} [gschickt hät]{15}.",
  "JHN.15.22": "[Wänn]{1} [ich]{3} [nöd]{2} [choo wär]{3} und{4} [zu ine]{6} [gredt hett]{5}, [hetted si]{9} [kei]{8} [Sünd]{7}; [aber]{11} [jetzt]{10} [händ si]{14} [kei]{13} [Usred]{12} [für]{15} [iri]{16,18} [Sünd]{17}.",
  "JHN.15.23": "[Wär]{1} [mich]{2} [hasst]{3}, [hasst]{8} [au]{4} [min]{7} [Vatter]{5,6}.",
- "JHN.15.24": "[Wänn]{1} [ich]{5} [nöd]{4} [d]{2} [Wärch]{3} [under]{6} [ine]{7} [taa hett]{5}, [wo]{8} [kei]{9} [andere]{10} [taa hät]{11}, [hetted si]{14} [kei]{13} [Sünd]{12}; [aber]{16} [jetzt]{15} [händ si]{18} s [gseh]{18} [und]{19} [händ]{20} [mich]{22} [und au]{23} [min]{26} [Vatter]{24,25} [ghasst]{20}. ~17(καί … καί «sowohl … als au» nöd eigens widergää) ~21(καί … καί «sowohl … als au» vor ἐμέ nöd eigens widergää)",
+ "JHN.15.24": "[Wänn]{1} [ich]{5} [nöd]{4} [d]{2} [Wärch]{3} [under]{6} [ine]{7} [taa hett]{5}, [wo]{8} [kein]{9} [andere]{10} [taa hät]{11}, [hetted si]{14} [kei]{13} [Sünd]{12}; [aber]{16} [jetzt]{15} [händ si]{18} s [gseh]{18} [und]{19} [händ]{20} [mich]{22} [und au]{23} [min]{26} [Vatter]{24,25} [ghasst]{20}. ~17(καί … καί «sowohl … als au» nöd eigens widergää) ~21(καί … καί «sowohl … als au» vor ἐμέ nöd eigens widergää)",
  "JHN.15.25": "[Aber]{1} das gscheht, [damit]{2} [s]{4} [Wort]{5} [erfüllt wird]{3}, [wo]{6} [i]{7} [irem]{8,10} [Gsetz]{9} [gschribe staat]{11}: ‹[Si händ]{13} [mich]{14} [ohni Grund]{15} [ghasst]{13}.› ~12(ὅτι leitet s Zitat ii)",
  "JHN.15.26": "[Wänn]{1} [de]{3} [Biistand]{4} [chunnt]{2}, [wo]{5} [ich]{6} [öi]{8} [vom]{9,10} [Vatter]{11} [schicke]{7}, [de Geischt]{12,13} [vo de]{14} [Wahrheit]{15}, [wo]{16} [vom]{17,18} [Vatter]{19} [usgaat]{20}, [dä]{21} [git]{22} [über]{23} [mich]{24} [Züügnis]{22}.",
  "JHN.15.27": "[Und]{3} [au]{1} [ir]{2} [gänd Züügnis]{4}, [wil]{5} [ir]{10} [vo]{6} [Aafang]{7} [aa]{6} [bi]{8} [mir]{9} [sind]{10}.",
@@ -395,7 +395,7 @@ ALTS = [
   ["ὅτι kann weggelassen worden sein, weil der Satz mit ihm schwer verständlich ist.",
    AZ + " lesen 01, 02, 03, 04, 05, 032 und 𝔓66 mit ὅτι; 𝔓75 hat hier keinen erhaltenen Text."],
   ["ὅτι cha wäggla worde sii, wil de Satz mit ihm schwär z verstaa isch.",
-   AZ_G + " läsed 01, 02, 03, 04, 05, 032 und 𝔓66 mit ὅτι; 𝔓75 hät da kei erhaltene Text."]),
+   AZ_G + " läsed 01, 02, 03, 04, 05, 032 und 𝔓66 mit ὅτι; 𝔓75 hät da kein erhaltene Text."]),
  ("VAR-SBLGNTAPP-JHN-014-004-01:R2", "JHN.14.4", "dahin kennt ihr den Weg", "wisst ihr, und den Weg kennt ihr",
   "ir känned de Wäg dört ane, wo ich ane gaa", "ir wüssed, wo ich ane gaa, und ir känned de Wäg", "gering",
   "Ziel und Weg werden getrennt genannt.", "Ziil und Wäg wärded tränt gnännt.",
@@ -666,7 +666,7 @@ NOTES_GSW = [
  ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Näme mit Artikel («Jesus», «de Petrus»); Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; "
+  "Näme mit Artikel («Jesus», «de Petrus»); Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; "
   "Künftigs meischtens im Präsens; Passiv nu, wo s de Urtext bruucht (göttlichs Passiv)."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de "
   "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),

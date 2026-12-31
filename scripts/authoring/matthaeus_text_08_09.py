@@ -134,7 +134,7 @@ GSW = {
  "MAT.8.17": "[damit]{1} [sich erfüllt]{2}, [was]{3} [dur]{5} [de Prophet]{7,8} [Jesaja]{6} [gseit worde isch]{4}: «[Er sälber]{10} [hät]{14} [öisi]{13} [Schwäche]{11,12} [gnoo]{14} und{15} [d Chrankheite]{16,17} [treit]{18}.» ~9(λέγοντος «wo seit» leitet s Zitat ii; mit em Doppelpunkt widergää)",
  "MAT.8.18": "[Wo]{1} [aber]{2} [Jesus]{3,4} [di vile]{5} [Lüüt]{6} [um]{7} [sich]{8} [gseh hät]{1}, [hät er befohle]{9}, [as]{11,12} [ander Ufer]{13} [z fahre]{10}.",
  "MAT.8.19": "Und{1} [en]{3} [Schriftglehrte]{4} [isch härechoo]{2} und [hät]{5} [zuen em]{6} [gseit]{5}: «[Lehrer]{7}, [ich gaa]{8} [dir]{9} [nache]{8}, [wo]{10} [du]{12} [au]{11} [hiigaasch]{12}.»",
- "MAT.8.20": "Und{1} [Jesus]{4,5} [seit]{2} [zuen em]{3}: «[D Füchs]{6,7} [händ]{9} [Höhle]{8}, und{10} [d Vögel]{11,12} [am Himmel]{13,14} [Näscht]{15}; [aber]{17} [de Mänschesohn]{16,18-20} [hät]{22} [kei]{21} Ort, [won]{23} [er]{26} [de Chopf]{24,25} [cha anelegge]{26}.»",
+ "MAT.8.20": "Und{1} [Jesus]{4,5} [seit]{2} [zuen em]{3}: «[D Füchs]{6,7} [händ]{9} [Höhle]{8}, und{10} [d Vögel]{11,12} [am Himmel]{13,14} [Näscht]{15}; [aber]{17} [de Mänschesohn]{16,18-20} [hät]{22} [kein]{21} Ort, [won]{23} [er]{26} [de Chopf]{24,25} [cha anelegge]{26}.»",
  "MAT.8.21": "[En andere]{1} [vo de]{3} [Jünger]{4} [aber]{2} [hät]{5} [zuen em]{6} [gseit]{5}: «[Herr]{7}, [erlaub]{8} [mir]{9}, [zerscht]{10} [go]{11} [min]{16} [Vatter]{14,15} [beerdige]{13}.» ~12(καί verbindet di beide Verb; mit «go» widergää)",
  "MAT.8.22": "[Jesus]{1,3} [aber]{2} [seit]{4} [zu ihm]{5}: «[Chumm]{6} [mir]{7} [nache]{6}, und{8} [lass]{9} [d Tote]{10,11} [iri]{13,14} [Tote]{15} [beerdige]{12}!»",
  "MAT.8.23": "Und{1} [won er]{3} [in]{4} [es Boot]{5} [gstige isch]{2}, [sind]{6} [ihm]{7} [sini]{10} [Jünger]{8,9} [nachegange]{6}.",
@@ -185,7 +185,7 @@ GSW = {
  "MAT.9.33": "Und{1} [won er]{2} [de Dämon]{3,4} [usgtribe ghaa hät]{2}, [hät]{5} [de Stumm]{6,7} [gredt]{5}. Und{8} [d Lüüt]{10,11} [händ gstuunt]{9} und [gseit]{12}: «[No nie]{13} [hät me]{14} [so öppis]{15} [in]{16} [Israel]{17,18} [gseh]{14}!»",
  "MAT.9.34": "[D Pharisäer]{1,3} [aber]{2} [händ gseit]{4}: «[Mit]{5} [em Herrscher]{6,7} [vo de Dämone]{8,9} [triibt er]{10} [d Dämone]{11,12} [uus]{10}.»",
  "MAT.9.35": "Und{1} [Jesus]{3,4} [isch]{2} [dur]{2} [alli]{7} [Städt]{5,6} und{8} [Dörfer]{9,10} [zoge]{2}, [hät]{11} [i]{12} [ire]{13,15} [Synagoge]{14} [glehrt]{11} und{16} [hät]{17} [s Evangelium]{18,19} [vom Riich]{20,21} [verchündet]{17} und{22} [hät]{23} [jedi]{24} [Chrankheit]{25} und{26} [jedes]{27} [Liide]{28} [gheilt]{23}.",
- "MAT.9.36": "[Won er]{1} [aber]{2} [d Lüüt]{3,4} [gseh hät]{1}, [hät er Erbarme]{5} [mit]{6} [ine]{7} [ghaa]{5}, [wil]{8} [si]{9} [gschunde]{10} und{11} [hilflos]{12} [gsii sind]{9} [wie]{13} [Schaf]{14}, wo [kei]{15} [Hirt]{17} [händ]{16}.",
+ "MAT.9.36": "[Won er]{1} [aber]{2} [d Lüüt]{3,4} [gseh hät]{1}, [hät er Erbarme]{5} [mit]{6} [ine]{7} [ghaa]{5}, [wil]{8} [si]{9} [gschunde]{10} und{11} [hilflos]{12} [gsii sind]{9} [wie]{13} [Schaf]{14}, wo [kein]{15} [Hirt]{17} [händ]{16}.",
  "MAT.9.37": "[Dänn]{1} [seit er]{2} [zu sine]{3,5} [Jünger]{4}: «[D Ernte]{6,8} isch [zwar]{7} [gross]{9}, [aber]{11} es git [wenig]{13} [Arbeiter]{10,12}.",
  "MAT.9.38": "[Bitted]{1} [also]{2} [de Herr]{3,4} [vo de Ernte]{5,6}, [dass]{7} [er]{8} [Arbeiter]{9} [i]{10} [sini]{11,13} [Ernte]{12} [usschickt]{8}.»",
 }
@@ -703,7 +703,7 @@ UNITS_GSW = {
  "TU-MAT-009-018-026": ("D Tochter vom Vorsteher und d Frau mit em Bluetfluss", "Wäred Jesus redt, wirft sich en Vorsteher vor ihm nider: Sini Tochter seig äbe gstorbe, aber wänn Jesus ere d Hand ufleg, wärd si läbe. Jesus staat uuf und gaat mit sine Jünger mit ihm. E Frau, wo sit zwölf Jahr a Bluetfluss liidet, rüert vo hine de Saum vo sim Mantel aa, dänn si seit bi sich, si wärd grettet, wänn si nur sin Mantel aarüeri. Jesus dräht sich um und seit: «Häb Muet, Tochter! Din Glaube hät dich grettet»; vo dere Stund aa isch d Frau grettet. Im Huus vom Vorsteher schickt Jesus d Flötespiler und d Mängi, wo Lärm macht, wäg, dänn s Meitli seig nöd gstorbe, sondern schlafi; si lached en uus. Wo d Mängi usegschickt isch, gaat er ine, nimmt s Meitli a de Hand, und es staat uuf. D Nachricht verbreitet sich i dere ganze Gäged."),
  "TU-MAT-009-027-031": ("Zwei Blindi wärded gheilt", "Zwei Blindi gönd Jesus nache und schreied: «Häb Erbarme mit öis, Sohn vo David!» Im Huus fröget er si, öb si glaubed, dass er das cha mache; si antworted: «Ja, Herr.» Er rüert iri Auge aa und seit: «Nach öiem Glaube söll öi gscheh», und iri Auge gönd uuf. Jesus schnauzt si hert aa, niemer dörf s erfahre; si aber gönd use und mached en i dere ganze Gäged bekannt."),
  "TU-MAT-009-032-034": ("En stumme Bsässne", "Si bringed en stumme Mänsch zu Jesus, wo bsässe isch. Wo de Dämon ustribe isch, redt de Stumm; d Lüüt stuuned und säged, so öppis heb me in Israel no nie gseh. D Pharisäer aber säged, er triibi d Dämone dur de Herrscher vo de Dämone uus."),
- "TU-MAT-009-035-038": ("D Ernte isch gross", "Jesus zieht dur alli Städt und Dörfer, lehrt i ire Synagoge, verchündet s Evangelium vom Riich und heilt jedi Chrankheit und jedes Liide. Won er d Lüüt gseht, hät er Erbarme mit ine, wil si gschunde und hilflos sind wie Schaf, wo kei Hirt händ. Er seit zu sine Jünger, d Ernte seig zwar gross, d Arbeiter aber wenig; si söled de Herr vo de Ernte bitte, dass er Arbeiter i sini Ernte usschickt."),
+ "TU-MAT-009-035-038": ("D Ernte isch gross", "Jesus zieht dur alli Städt und Dörfer, lehrt i ire Synagoge, verchündet s Evangelium vom Riich und heilt jedi Chrankheit und jedes Liide. Won er d Lüüt gseht, hät er Erbarme mit ine, wil si gschunde und hilflos sind wie Schaf, wo kein Hirt händ. Er seit zu sine Jünger, d Ernte seig zwar gross, d Arbeiter aber wenig; si söled de Herr vo de Ernte bitte, dass er Arbeiter i sini Ernte usschickt."),
 }
 
 NOTES_DE = [
@@ -755,8 +755,8 @@ NOTES_GSW = [
  ("Text: D Übersetzig folgt de SBLGNT-Token. Im SBLGNT fählt i Kapitel 8–9 kei Vers; [[MAT.9.34]] fählt nach de "
   "CNTR-Transkription i 05, de Apparat hät aber kei Variante."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
-  "Urtext bruucht (göttlichs Passiv) oder kei Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
+  "Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
+  "Urtext bruucht (göttlichs Passiv) oder kein Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
 ]
 
 

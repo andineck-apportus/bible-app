@@ -2,6 +2,10 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.52 — 2026-12-31 — Züritüütsch: «kein Maa, kei Frau, keis Huus»
+
+- **«kei» richtet sich nach dem Geschlecht des Worts** (Entscheid Andi Neck): männlich «kein Sohn» ([[2KI.4.14]]), weiblich und in der Mehrzahl «kei Pflanze» ([[GEN.2.5]]), sächlich «keis Brot» und «keis Wasser» ([[1KI.13.9]]). Vorher stand männlich immer «kei» und sächlich beides. 403 Verse, die Wortzuordnung, Zusammenfassungen, Hinweise und Hintergrundtexte sind angeglichen. Das Prüfwerkzeug meldet die alte Form bei eindeutigen Wörtern; wo Einzahl und Mehrzahl gleich lauten («Chind», «Zeiche»), ist nach dem Sinn entschieden.
+
 ## v1.51 — 2026-12-31 — Züritüütsch: «en einzigi Stund»
 
 - **Vor einem weiblichen Wort mit Vokal heisst der Artikel «en»** (Entscheid Andi Neck): «en einzigi Stund» ([[MAT.26.40]]), «en Antwort», «en Abgab». Vor Konsonant bleibt «e gueti Frau». 91 Verse und die Zusammenfassungen, Hinweise und Hintergrundtexte sind angeglichen; das Prüfwerkzeug meldet die alte Form.

@@ -213,7 +213,7 @@ GSW = {
  "MRK.4.37": "Und{1} [es chunnt]{2} [en grosse]{4} [Sturmwind]{3,5} [uuf]{2}, und{6} [d Wälle]{7,8} [händ]{9} [is]{10,11} [Boot]{12} [gschlage]{9}, [so dass]{13} [s Boot]{16,17} [scho]{14} [am Vollaufe gsii isch]{15}.",
  "MRK.4.38": "Und{1} [er]{2} [isch]{3} [im]{4,5} [Heck]{6} [uf]{7} [em Chüssi]{8,9} [gsii]{3} und [hät gschlafe]{10}. Und{11} [si wecked]{12} [en]{13} und{14} [säged]{15} [zuen em]{16}: «[Lehrer]{17}, [isch es dir gliich]{18-20}, [dass]{21} [mir undergönd]{22}?»",
  "MRK.4.39": "Und{1} [er isch verwachet]{2}, [hät]{3} [de Wind]{4,5} [aagfahre]{3} und{6} [hät]{7} [zum]{8} [See]{9} [gseit]{7}: «[Schwiig]{10}! [Bis still]{11}!» Und{12} [de Wind]{14,15} [hät sich gleit]{13}, und{16} [es isch]{17} [ganz]{19} [still]{18} [worde]{17}.",
- "MRK.4.40": "Und{1} [er hät]{2} [zu ine]{3} [gseit]{2}: «[Wieso]{4} [sind er]{6} so [ängschtlich]{5}? [Händ er]{8} [no kei]{7} [Glaube]{9}?»",
+ "MRK.4.40": "Und{1} [er hät]{2} [zu ine]{3} [gseit]{2}: «[Wieso]{4} [sind er]{6} so [ängschtlich]{5}? [Händ er]{8} [no kein]{7} [Glaube]{9}?»",
  "MRK.4.41": "Und{1} [si händ]{2} [grossi]{4} [Angscht]{3} [überchoo]{2} und{5} [händ]{6} [zuenand]{7,8} [gseit]{6}: «[Wär]{9} [isch]{12} [dänn]{10} [dä]{11}, [dass]{13} [sogar]{14} [de Wind]{15,16} und{17} [de See]{18,19} [ihm]{21} [folged]{20}?»",
  # ------------------------------------------------------------ Kapitel 5
  "MRK.5.1": "Und{1} [si sind]{2} [uf]{3,4} [di ander Siite]{5} [vom See]{6,7} [choo]{2}, [is]{8,9} [Gebiet]{10} [vo de Gerasener]{11,12}.",
@@ -267,7 +267,7 @@ GSW = {
  "MRK.6.5": "Und{1} [er hät]{3} [deet]{4} [kei]{2,6} [Chrafttat]{7} [chöne]{3} [tue]{5}, [usser]{8,9} dass er [es paar]{10} [Chranke]{11} [d Händ]{13,14} [ufgleit]{12} und [si gheilt hät]{15}.",
  "MRK.6.6": "Und{1} [er hät sich]{2} [über]{3} [ire]{6} [Unglaube]{4,5} [gwunderet]{2}. Und{7} [er isch]{8} [i de Dörfer]{9,10} [rundum]{11} [umegange]{8} [und hät glehrt]{12}.",
  "MRK.6.7": "Und{1} [er rüeft]{2} [di Zwölf]{3,4} [zu sich]{2} und{5} [hät aagfange]{6}, [si]{7} [je zwei]{9,10} [uszschicke]{8}, und{11} [hät]{12} [ine]{13} [Vollmacht]{14} [über]{15} [di unreine Geischter]{16-18} [gää]{12}.",
- "MRK.6.8": "Und{1} [er hät]{2} [ine]{3} [befohle]{2}, [dass]{4} si [nüüt]{5} [uf]{7} [de Wäg]{8} [mitnämed]{6} [usser]{9,10} [nur]{12} [en Stäcke]{11}: [kei]{13} [Brot]{14}, [kei]{15} [Täsche]{16}, [kei]{17} [Chupfergäld]{21} [im]{18,19} [Gurt]{20},",
+ "MRK.6.8": "Und{1} [er hät]{2} [ine]{3} [befohle]{2}, [dass]{4} si [nüüt]{5} [uf]{7} [de Wäg]{8} [mitnämed]{6} [usser]{9,10} [nur]{12} [en Stäcke]{11}: [keis]{13} [Brot]{14}, [kei]{15} [Täsche]{16}, [keis]{17} [Chupfergäld]{21} [im]{18,19} [Gurt]{20},",
  "MRK.6.9": "[sondern]{1} [Sandale]{3} [aahaa]{2}; «und{4} [legged]{6} [nöd]{5} [zwei]{7} [Underchleider]{8} [aa]{6}!»",
  "MRK.6.10": "Und{1} [er hät]{2} [ine]{3} [gseit]{2}: «[Wänn er irgendwo]{4,5} [in]{7} [es Huus]{8} [ine gönd]{6}, [dänn bliibed]{10} [deet]{9}, [bis]{11,12} er [vo deet]{14} [wiiterziehnd]{13}.",
  "MRK.6.11": "Und{1} [wänn]{2,3} [en Ort]{4} [öi]{7} [nöd]{5} [ufnimmt]{6} [und]{8} me [öi]{10} [nöd]{8} [zuelost]{9}, [dänn gönd]{11} [vo deet]{12} [furt]{11} und [schüttled]{13} [de Staub]{14-16} [under]{17} [öine]{20} [Füess]{18,19} [ab]{13}, [als]{21} [Züügnis]{22} [für si]{23}.»",
@@ -293,7 +293,7 @@ GSW = {
  "MRK.6.31": "Und{1} [er seit]{2} [zu ine]{3}: «[Chömed]{4} [ir]{5} [sälber]{6} [elei]{7,8} [an]{9} [en einsame]{10} [Ort]{11} und{12} [ruehed]{13} [es bitzli]{14} [uus]{13}!» [Es sind]{15} [nämli]{16} [vil]{22} [gsii]{15}, [wo choo]{17,18} und{19} [gange sind]{20,21}, und{23} [si händ]{26} [nöd emal]{24} [Ziit ghaa]{26} [zum Ässe]{25}.",
  "MRK.6.32": "Und{1} [si sind]{2} [elei]{9,10} [im]{3,4} [Boot]{5} [an]{6} [en einsame]{7} [Ort]{8} [gfahre]{2}.",
  "MRK.6.33": "Und{1} [vil]{7} [händ]{2} [si]{3} [furtfahre]{4} [gseh]{2} und{5} [händ si]{6} [erchännt]{6}, und{8} [z Fuess]{9} [sind si]{14} [us]{10} [allne]{11} [Städt]{12,13} [deet]{15} [zämegloffe]{14} und{16} [sind]{17} [vor ine]{18} [aachoo]{17}.",
- "MRK.6.34": "Und{1} [won er usgstige isch]{2}, [hät er]{3} [e grossi]{4} [Mängi]{5} [gseh]{3}. Und{6} [er hät]{7} [Erbarme]{7} [mit]{8} [ine]{9} [ghaa]{7}, [wil]{10} si [wie]{12} [Schaf]{13} [gsii sind]{11}, wo [kei]{14} [Hirt]{16} [händ]{15}, und{17} [er hät aagfange]{18}, [si]{20} [vil]{21} [z lehre]{19}.",
+ "MRK.6.34": "Und{1} [won er usgstige isch]{2}, [hät er]{3} [e grossi]{4} [Mängi]{5} [gseh]{3}. Und{6} [er hät]{7} [Erbarme]{7} [mit]{8} [ine]{9} [ghaa]{7}, [wil]{10} si [wie]{12} [Schaf]{13} [gsii sind]{11}, wo [kein]{14} [Hirt]{16} [händ]{15}, und{17} [er hät aagfange]{18}, [si]{20} [vil]{21} [z lehre]{19}.",
  "MRK.6.35": "Und{1} [wo s]{5} [scho]{2} [spät]{3,4} [worde isch]{5}, [sind]{6} [sini]{10} [Jünger]{8,9} [zuen em]{7} [choo]{6} [und händ gseit]{11}: «[De Ort]{15,16} [isch]{14} [einsam]{13}, und{17} es isch [scho]{18} [spät]{19,20}. ~12(ὅτι leitet d direkt Red ii)",
  "MRK.6.36": "[Schick]{1} [si]{2} [furt]{1}, [damit]{3} si [i]{5} [d]{6} [Höf]{8} und{9} [Dörfer]{10} [rundume]{7} [gönd]{4} und [sich]{12} [öppis]{13} [z ässe]{14} [chaufed]{11}.»",
  "MRK.6.37": "[Er]{1} [hät]{3,4} [ine]{5} [aber]{2} [gantwortet]{3,4}: «[Gänd]{6} [ir]{8} [ine]{7} [z ässe]{9}!» Und{10} [si säged]{11} [zuen em]{12}: «[Söled mer go]{13} [für zweihundert Denar]{15,16} [Brot]{17} [chaufe]{14} und{18} [ine]{20} [z ässe]{21} [gää]{19}?»",
@@ -494,7 +494,7 @@ ALTS = [
   ["De Zuesatz nimmt s Stichwort «lose» us [[MRK.4.23]] und [[MRK.4.24]] uuf und verdüütlicht.",
    "Nach de automatische Zueornig läsed de Sinaiticus, de Vaticanus und de Ephraemi ohni Zuesatz, de Alexandrinus mit; de Washingtonianus und de Bezae sind keiner Läsart zueordnet."]),
  ("VAR-SBLGNTAPP-MRK-004-040-01:R2", "MRK.4.40", "Habt ihr noch keinen Glauben", "Wie kommt es, dass ihr keinen Glauben habt",
-  "Händ er no kei Glaube", "Wie chunnt s, dass er kei Glaube händ", "gering",
+  "Händ er no kei Glaube", "Wie chunnt s, dass er kein Glaube händ", "gering",
   "Ohne «noch» fehlt der Gedanke, dass Glaube erst wachsen muss; der Vorwurf wird grundsätzlicher.", "Ohni «no» fehlt de Gedanke, dass de Glaube zerscht mues wachse; de Vorwurf wird grundsätzlicher.",
   {"R1": [("οὔπω", "noch nicht", None)], "R2": [("οὕτως Πῶς οὐκ", "so? Wie (habt ihr) nicht", "zwei Fragen")]},
   {"R1": [("οὔπω", "no nöd", None)], "R2": [("οὕτως Πῶς οὐκ", "so? Wie (händ er) nöd", "zwei Frage")]},
@@ -651,7 +651,7 @@ NOTES_GSW = ["KI-Entwurf ohni fachlichi Prüefig.", ("D Mundart isch no nöd vo 
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel («Jesus», «de Johannes»); Perfekt statt Präteritum, s historisch Präsens vom Markus bliibt; «wo» als Relativwort; "
-  "kei Genitiv («s Riich vo Gott»); «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de Urtext bruucht (göttlichs Passiv); "
+  "kein Genitiv («s Riich vo Gott»); «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de Urtext bruucht (göttlichs Passiv); "
   "εὐθύς meischtens «grad»."),
              ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1, WREAD-CNTR-MRK-004/005/006-…), "
               "nöd uf eigener Prüefig vo de Handschrifte."),

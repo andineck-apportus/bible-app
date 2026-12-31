@@ -437,7 +437,7 @@ ALTS = [
   ["Die kürzere Form schliesst an «bis zum Christus» in [[MAT.1.17]] an; «Jesus» kann aus [[MAT.1.1]] ergänzt sein. Ebenso kann das Wort ausgefallen sein: In den Handschriften stehen beide Namen als Kürzel (ΙΥ ΧΥ) nebeneinander.",
    "Die automatische Zuordnung führt 01, 03, 04 und 032 bei der Auslassung. Das stimmt mit den CNTR-Transkriptionen nicht überein: Danach lesen 01 und 04 Ἰησοῦ χριστοῦ, 03 umgestellt χριστοῦ Ἰησοῦ und 032 nur Ἰησοῦ (ohne «Christus»). Demnach hat keine dieser Handschriften die Lesart von Treg; die automatische Zuordnung ist hier unsicher. 05 hat eine Lücke."],
   ["Di chürzer Form schlüüsst a «bis zum Christus» i [[MAT.1.17]] aa; «Jesus» cha us [[MAT.1.1]] ergänzt sii. Oder s Wort isch usgfalle: I de Handschrifte stönd beidi Näme als Chürzel näbenand.",
-   "D automatisch Zueornig füert 01, 03, 04 und 032 bi de Uslassig. Das stimmt mit de CNTR-Transkriptione nöd überii: Nach dene läsed 01 und 04 Ἰησοῦ χριστοῦ, 03 umgstellt χριστοῦ Ἰησοῦ und 032 nur Ἰησοῦ. Kei vo dene Handschrifte hät also d Läsart vom Treg; d Zueornig isch da unsicher. 05 hät e Lucke."]),
+   "D automatisch Zueornig füert 01, 03, 04 und 032 bi de Uslassig. Das stimmt mit de CNTR-Transkriptione nöd überii: Nach dene läsed 01 und 04 Ἰησοῦ χριστοῦ, 03 umgstellt χριστοῦ Ἰησοῦ und 032 nur Ἰησοῦ. Keini vo dene Handschrifte hät also d Läsart vom Treg; d Zueornig isch da unsicher. 05 hät e Lucke."]),
  ("VAR-SBLGNTAPP-MAT-001-018-02:R2", "MAT.1.18", "Mit dem Ursprung", "Mit der Geburt", "Mit em Ursprung", "Mit de Geburt", "gering",
   "γέννησις heisst eindeutig «Geburt»; γένεσις («Ursprung») knüpft an [[MAT.1.1]] an.",
   "γέννησις heisst eidüütig «Geburt»; γένεσις («Ursprung») knüpft a [[MAT.1.1]] aa.",
@@ -585,8 +585,8 @@ NOTES_GSW = [
   "(«de Sohn vom David»). Im Stammbaum «isch de Vatter vo … worde» für ἐγέννησεν, wil «zeuge» im Züritüütsch "
   "ungwöhnlich isch."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
-  "Urtext bruucht (göttlichs Passiv) oder kei Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
+  "Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
+  "Urtext bruucht (göttlichs Passiv) oder kein Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
 ]
 
 

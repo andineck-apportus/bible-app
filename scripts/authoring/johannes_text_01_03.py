@@ -213,7 +213,7 @@ GSW = {
  # ------------------------------------------------------------ Kapitel 2
  "JHN.2.1": "Und{1} [am]{2} [dritte]{4,5} [Tag]{3} [isch]{7} [z]{8} [Kana]{9} [in Galiläa]{10,11} [e Hochziit]{6} [gsii]{7}, und{12} [d Mueter]{14,15} [vo Jesus]{16,17} [isch]{13} [deet]{18} [gsii]{13}.",
  "JHN.2.2": "[Au]{3} [Jesus]{4,5} und{6} [sini]{9} [Jünger]{7,8} [sind]{1} [a d]{10,11} [Hochziit]{12} [iiglade worde]{1}. ~2(δέ «aber» verbindet nu locker mit em Vorige; nöd eigens widergää)",
- "JHN.2.3": "Und{1} [wo]{2} [de Wii]{3} [usgange isch]{2}, [seit]{4} [d Mueter]{5,6} [vo Jesus]{7,8} [zuen]{9} [em]{10}: «[Si händ]{13} [kei]{12} [Wii]{11} meh.»",
+ "JHN.2.3": "Und{1} [wo]{2} [de Wii]{3} [usgange isch]{2}, [seit]{4} [d Mueter]{5,6} [vo Jesus]{7,8} [zuen]{9} [em]{10}: «[Si händ]{13} [kein]{12} [Wii]{11} meh.»",
  "JHN.2.4": "Und{1} [Jesus]{4,5} [seit]{2} [zu ire]{3}: «[Was]{6} [han ich]{7} [mit]{8} [dir]{9} [z tue]{6}, [Frau]{10}? [Mini]{15} [Stund]{13,14} [isch]{12} [no nöd]{11} [choo]{12}.»",
  "JHN.2.5": "[Sini]{4} [Mueter]{2,3} [seit]{1} [zu de]{5} [Diener]{6}: «[Was]{7,8} [er]{10} [öi]{11} [au]{9} [seit]{10}, [das mached]{12}!»",
  "JHN.2.6": "[Deet]{3} [sind]{1} [aber]{2} [sächs]{6} [steinerni]{4} [Wasserchrüeg]{5} [für]{7} [d]{8} [Reinigig]{9} [vo de Jude]{10,11} [gstande]{12}; [i jede]{14} [sind]{13} [zwei]{16} [oder]{17} [drü]{18} [Metrete]{15} [ine gange]{13}.",
@@ -536,11 +536,11 @@ DEC_GSW = [
  ("JHN.2.16", "zumene Chaufhuus", "adapted", "οἶκον ἐμπορίου", "zumene Huus vom Handel", ["zumene Märt"],
   "«Chaufhuus» bhaltet s Wort «Huus» zweimal wie s Griechisch (οἶκον … οἶκον)."),
  ("JHN.2.19", "Riissed dä Tempel ab", "interpretive", "Λύσατε τὸν ναὸν τοῦτον", None, ["Wänn ir dä Tempel abriissed"],
-  "Imperativ mit Bedingigs-Sinn: kei Uftrag, sondern «wänn ir …»."),
+  "Imperativ mit Bedingigs-Sinn: kein Uftrag, sondern «wänn ir …»."),
  ("JHN.2.19", "stelle ich en uuf", "interpretive", "ἐγερῶ αὐτόν", None, ["wecke ich en uuf"],
   "ἐγείρω heisst «ufstelle, ufrichte» bi Hüüser und «uferwecke» bi Tote ([[JHN.2.22]]). S Missverständnis läbt vo däm Doppelsinn."),
  ("JHN.2.20", "hät me a däm Tempel baut", "adapted", "οἰκοδομήθη ὁ ναὸς οὗτος", "isch dä Tempel baut worde", None,
-  "D Mundart zieht s Aktiv mit «me» em Passiv vor; da isch kei göttlichs Passiv gmeint."),
+  "D Mundart zieht s Aktiv mit «me» em Passiv vor; da isch keis göttlichs Passiv gmeint."),
  ("JHN.2.20", "wottsch", "adapted", "ἐγερεῖς", "wirsch … ufstelle", None,
   "Futur; i de Mundart als ungläubigi Frag mit «wele»."),
  ("JHN.3.3", "vo obe", "interpretive", "ἄνωθεν", None, ["vo nöiem", "nomal"],
@@ -710,7 +710,7 @@ UNITS_GSW = {
  "TU-JHN-001-035-042": ("Di erschte Jünger", "Zwei Jünger vom Johannes ghöred, wien er vo Jesus seit, er seig s Lamm vo Gott, und gönd Jesus nache. Uf sini Frag, was si sueched, fröged si, won er bliibt, und bliibed dä Tag bi ihm. Eine vo ine, de Andreas, seit sim Brüeder Simon, si hebed de Messias gfunde, und bringt en zu Jesus; Jesus seit em, er wärd Kephas heisse."),
  "TU-JHN-001-043-051": ("De Philippus und de Natanaël", "Jesus rüeft de Philippus, er söll ihm nachechoo. De Philippus seit em Natanaël, si hebed dä gfunde, vo däm de Mose und d Prophete gschribe händ: Jesus vo Nazaret. De Natanaël zwiiflet, chunnt aber mit; Jesus seit, er seig en ächte Israelit ohni Falschs, und er heb en under em Fiigebaum gseh; de Natanaël bekännt en als Sohn vo Gott und Chönig vo Israel. Jesus seit Grössers aa: Si wärded de Himmel offe gseh und d Ängel vo Gott ufe- und abestiige uf de Mänschesohn."),
  "TU-JHN-002-001-025": ("Kana und de Tempel z Jerusalem", "A ere Hochziit z Kana wird s Wasser, wo d Diener uf s Wort vo Jesus schöpfed, zu Wii; das isch de Aafang vo de Zeiche, Jesus offebaret sini Herrlichkeit, und sini Jünger glaubed a ihn. Vor em Passa jagt Jesus d Händler und d Gäldwächsler us em Tempel z Jerusalem. Wo d Jude es Zeiche wänd, seit er, wänn si dä Tempel abriissed, stell er en i drü Täg uuf; de Evangelischt erchlärt, er heb vom Tempel vo sim Liib gredt. Vili glaubed wäge de Zeiche a ihn, aber Jesus vertraut sich ine nöd aa, wil er weiss, was im Mänsch inne isch."),
- "TU-JHN-002-001-012": ("D Hochziit z Kana", "A ere Hochziit z Kana gaat de Wii uus. D Mueter vo Jesus seit zuen em: «Si händ kei Wii meh.» Er antwortet, sini Stund seig no nöd choo. Sini Mueter seit de Diener, si söled mache, was er ine säg. Uf s Wort vo Jesus fülled d Diener sächs steinerni Chrüeg mit Wasser und bringed devo em Spiismeischter; s Wasser isch zu Wii worde, und de Spiismeischter seit zum Brüütigam, er heb de guet Wii bis jetzt ufbhalte. So macht Jesus de Aafang vo de Zeiche und offebaret sini Herrlichkeit; sini Jünger glaubed a ihn. Dänn gaat er mit de Mueter, de Brüeder und de Jünger für es paar Täg uf Kafarnaum."),
+ "TU-JHN-002-001-012": ("D Hochziit z Kana", "A ere Hochziit z Kana gaat de Wii uus. D Mueter vo Jesus seit zuen em: «Si händ kein Wii meh.» Er antwortet, sini Stund seig no nöd choo. Sini Mueter seit de Diener, si söled mache, was er ine säg. Uf s Wort vo Jesus fülled d Diener sächs steinerni Chrüeg mit Wasser und bringed devo em Spiismeischter; s Wasser isch zu Wii worde, und de Spiismeischter seit zum Brüütigam, er heb de guet Wii bis jetzt ufbhalte. So macht Jesus de Aafang vo de Zeiche und offebaret sini Herrlichkeit; sini Jünger glaubed a ihn. Dänn gaat er mit de Mueter, de Brüeder und de Jünger für es paar Täg uf Kafarnaum."),
  "TU-JHN-002-013-022": ("D Tempelreinigig", "Vor em Passa jagt Jesus im Tempel z Jerusalem mit ere Geissle alli mitsamt de Schaf und Rinder use, schüttet s Münz vo de Gäldwächsler uus und seit, si söled s Huus vo sim Vatter nöd zumene Chaufhuus mache; d Jünger dänked a [[PSA.69.9]]. D Jude wänd es Zeiche. Jesus antwortet: «Riissed dä Tempel ab, und i drü Täg stelle ich en uuf.» Si säged, a däm Tempel heb me sächsevierzg Jahr baut; er aber redt, seit de Erzäler, vom Tempel vo sim Liib, und won er uferweckt worde isch, dänked d Jünger a das Wort."),
  "TU-JHN-002-023-025": ("Glaube wäge de Zeiche", "Am Passafäscht z Jerusalem glaubed vili a sin Name, wil si sini Zeiche gsehnd. Jesus aber vertraut sich ine nöd aa, dänn er kännt alli und weiss sälber, was im Mänsch inne isch."),
  "TU-JHN-003-001-036": ("De Nikodemus und s letscht Züügnis vom Täufer", "De Nikodemus, en Pharisäer und en Oberschte vo de Jude, chunnt znacht zu Jesus. Jesus seit em, wär nöd vo obe, us Wasser und Geischt gebore wärd, chönn s Riich vo Gott nöd gseh und nöd ine choo; de Nikodemus verstaat s nöd. Jesus redt vom Mänschesohn, wo mues erhöcht wärde wie d Schlange i de Wüeschti, und devo, dass Gott d Wält so gliebt hät, dass er de einzig Sohn gää hät; s Gricht isch, dass d Mänsche d Fiischteri meh gliebt händ als s Liecht. Jesus tauft in Judäa, de Johannes z Änon. Wo d Jünger vom Johannes em säged, dass alli zu Jesus gönd, vergliicht sich de Johannes mit em Fründ vom Brüütigam: Dä mues wachse, er sälber chliiner wärde. Wär vom Himmel chunnt, isch über allne; wär a de Sohn glaubt, hät ewigs Läbe. Öb [[JHN.3.16]]–[[JHN.3.21]] und [[JHN.3.31]]–[[JHN.3.36]] no zu de Rede vo Jesus und vom Täufer ghöred oder de Evangelischt erchlärt, laat de Text offe."),
@@ -799,7 +799,7 @@ NOTES_GSW = [
   "οἱ Ἰουδαῖοι wörtlich «d Jude» (Düütigsentscheid, lueg decisions)."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel («Jesus», «de Johannes»); Gott heisst «Gott», de Vatter «de Vatter»; Perfekt statt Präteritum; "
-  "«wo» als Relativwort; kei Genitiv («s Lamm vo Gott»); «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
+  "«wo» als Relativwort; kein Genitiv («s Lamm vo Gott»); «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
   "Urtext bruucht (göttlichs Passiv)."),
  ("Redegränze: S Griechisch hät kei Aafüerigszeiche. D Übersetzig laat d Red vo Jesus bis [[JHN.3.21]] und die vom Täufer bis "
   "[[JHN.3.36]] laufe; öb deet de Evangelischt erchlärt, isch offe."),

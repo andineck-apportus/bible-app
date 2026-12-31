@@ -145,7 +145,7 @@ GSW = {
  "MAT.27.11": "[Jesus]{1,3} [isch]{4} [aber]{2} [vor]{5} [em Statthalter]{6,7} [gstande]{4}; und{8} [de Statthalter]{11,12} [hät]{9} [en]{10} [gfröget]{9}: «[Bisch]{15} [du]{14} [de Chönig]{16,17} [vo de Jude]{18,19}?» [Jesus]{20,22} [hät gseit]{23}: «[Du]{24} [seisch es]{25}.» ~13(λέγων «sägend» leitet d direkt Red ii) ~21(δέ verbindet nu locker; nöd eigens widergää)",
  "MAT.27.12": "Und{1} [wo]{2,3} [d Hoheprieschter]{6-8} und{9} [Ältischte]{10} [en]{5} [aachlagt händ]{4}, [hät er]{12} [nüüt]{11} [gantwortet]{12}.",
  "MAT.27.13": "[Dänn]{1} [seit]{2} [de Pilatus]{4,5} [zuen em]{3}: «[Ghörsch]{7} [nöd]{6}, [was]{8} [si alles gäge]{10} [dich]{9} [vorbringed]{10}?»",
- "MAT.27.14": "Und{1} [er hät]{3} [ihm]{4} [uf]{5} [kei einzigs]{2,6,7} [Wort]{8} [gantwortet]{3}, [so dass]{9} [sich]{10} [de Statthalter]{11,12} [fescht]{13} [gwunderet hät]{10}.",
+ "MAT.27.14": "Und{1} [er hät]{3} [ihm]{4} [uf]{5} [keis einzigs]{2,6,7} [Wort]{8} [gantwortet]{3}, [so dass]{9} [sich]{10} [de Statthalter]{11,12} [fescht]{13} [gwunderet hät]{10}.",
  "MAT.27.15": "[Und]{2} [zum]{1} [Fäscht]{3} [hät]{4} [de Statthalter]{5,6} [de Mängi]{9,10} [jewiils]{4} [eine]{8} [Gfangne]{11} [freiglaa]{7}, [wo]{12} [si händ wele]{13}.",
  "MAT.27.16": "[Si händ]{1} [aber]{2} [dozmal]{3} [en berüchtigte]{5} [Gfangne]{4} [ghaa]{1}, [wo]{6} [Jesus]{7} [Barabbas]{8} [gheisse hät]{6}.",
  "MAT.27.17": "[Wo]{1} [si]{3} [also]{2} [binenand gsii sind]{1}, [hät]{4} [de Pilatus]{6,7} [zu ine]{5} [gseit]{4}: «[Wän]{8} [wänd ir]{9}, [dass ich]{10} [öi]{11} [freilaa]{10}: [Jesus]{12} [Barabbas]{13,14} [oder]{15} [Jesus]{16}, [wo]{17} [me]{18} [Christus]{19} [nännt]{18}?»",

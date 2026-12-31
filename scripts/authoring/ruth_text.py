@@ -137,7 +137,7 @@ GSW = {
  "RUT.1.10": "Und{1} [si händ]{2} [zu ire]{3,4} [gseit]{2}: «[Nei]{5}, [mir gönd]{8} [mit dir]{6,7} [zu]{9} [dim Volk]{10,11} [zrugg]{8}!»",
  "RUT.1.11": "Aber{1} [d Noomi]{3} [hät gseit]{2}: «[Chehred um]{4}, [mini Töchtere]{5,6}! [Wieso]{7,8} [wänd ir]{9} [mit mir]{10,11} [choo]{9}? [Han ich]{14,15} [dänn no]{13} [Söhn]{16} [i]{17} [mim Buuch]{18,19}, [wo]{20} [öii]{22,23} [Manne]{24,25} [chönnted wärde]{21}? ~12(" + Q_G + ")",
  "RUT.1.12": "[Chehred um]{1}, [mini Töchtere]{2,3}, [gönd]{4}! Dänn{5} [ich bi z alt]{6} [für]{7,8} [en Maa]{9,10}. [Wänn]{11} [ich au würd säge]{12}: ‹[Ich han]{13,14,15} [Hoffnig]{16}›, [ja, wänn]{17} [ich]{18} [hüt znacht]{19,20} [en Maa]{21,22} [hett]{18} und{23} [sogar]{24} [Söhn]{26} [überchäm]{25} –",
- "RUT.1.13": "[würded ir]{3} [drum]{2} [warte]{3}, [bis]{4,5} [si gross wäred]{6}? [Würded ir öi]{9} [drum]{8} [zruggbhalte]{9} [und kei]{10,11} [Maa]{13,14} [näh]{12}? [Nei]{15}, [mini Töchtere]{16,17}! Dänn{18} [es isch]{19} [für mich]{20,21} [vil]{22} [bitterer]{19} [als]{23} [für öi]{24}, dänn{25} [d Hand]{29} [vo JHWH]{30} [hät sich]{26} [gäge mich]{27,28} [gwändet]{26}.» ~1(" + Q_G + ") ~7(" + Q_G + ")",
+ "RUT.1.13": "[würded ir]{3} [drum]{2} [warte]{3}, [bis]{4,5} [si gross wäred]{6}? [Würded ir öi]{9} [drum]{8} [zruggbhalte]{9} [und kein]{10,11} [Maa]{13,14} [näh]{12}? [Nei]{15}, [mini Töchtere]{16,17}! Dänn{18} [es isch]{19} [für mich]{20,21} [vil]{22} [bitterer]{19} [als]{23} [für öi]{24}, dänn{25} [d Hand]{29} [vo JHWH]{30} [hät sich]{26} [gäge mich]{27,28} [gwändet]{26}.» ~1(" + Q_G + ") ~7(" + Q_G + ")",
  "RUT.1.14": "Da{1} [händ si]{2,3,4:idiom} [nomal]{7} [lut]{2,3,4:idiom} [briegget]{6}. Und{8} [d Orpa]{10} [hät]{9} [iri Schwiegermueter]{11,12,13} [küsst]{9}, [aber]{14} [d Rut]{15} [hät sich]{16} [a]{17} [ire]{18} [feschtghebt]{16}. ~5(" + VAV_G + ")",
  "RUT.1.15": "Da{1} [hät si gseit]{2}: «[Lueg]{3}, [dini Schwägerin]{5,6} [isch]{4} [zu]{7} [irem Volk]{8,9} und{10} [zu]{11} [ire Götter]{12,13} [zrugggange]{4}. [Gang]{14} au [zrugg]{14}, [dinere Schwägerin]{16,17} [nache]{15}!»",
  "RUT.1.16": "Aber{1} [d Rut]{3} [hät gseit]{2}: «[Dräng]{5} [mich]{6,7} [nöd]{4}, [dass ich dich verlaa]{8,9,10} und [vo dir wäg]{13,14,15} [umchehre]{11,12}! Dänn{16} [wo]{17,18} [du anegaasch]{19}, [gaa ich ane]{20}, und{21} [wo]{22,23} [du übernachtisch]{24}, [übernachte ich]{25}. [Dis Volk]{26,27} isch [mis Volk]{28,29}, und{30} [din Gott]{31,32} isch [min Gott]{33,34}.",
@@ -412,7 +412,7 @@ DEC_GSW = [
   "Wortspiil: D Hungersnot isch usgrächnet z Betlehem gsii, hebräisch «Huus vom Brot» (בֵּית לֶחֶם)."),
  ("RUT.1.8", "Tröii", "interpretive", "חֶסֶד", None, ["Güeti", "Liebi"],
   "חֶסֶד isch es Leitwort vom Buech ([[RUT.2.20]], [[RUT.3.10]]): verlässlichi Zuewändig i ere Beziehig, wo über das usegaat, wo me "
-  "schuldig isch. Kei Wort deckt das ganz ab; da staat überall «Tröii», damit me d Widerholig gseht."),
+  "schuldig isch. Keis Wort deckt das ganz ab; da staat überall «Tröii», damit me d Widerholig gseht."),
  ("RUT.1.8", "erwiise", "literal", "יַעַשׂ", "mache", None,
   "D Tokens folged da em Qere (i MACULA als Qere markiert). Gschribe isch nach de masoretische Randaagab e lengeri Form; d Bedüütig "
   "änderet nöd. S Ketiv sälber isch i de Date nöd enthalte."),
@@ -686,7 +686,7 @@ def run():
                 notes = [AUTH_GSW + " D Übersetzig isch nöd vo Fachlüüt prüeft.",
                          ("Nöi übersetzt am 2026-11-21 us em Hebräische nach de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); "
                           "di früener Fassig staat im revision_log."),
-                         "Für s Buech Rut isch no kei freie textkritische Apparat erfasst: Qumran-Fragmänt, Septuaginta und anderi alti "
+                         "Für s Buech Rut isch no kein freie textkritische Apparat erfasst: Qumran-Fragmänt, Septuaginta und anderi alti "
                          "Übersetzige sind nöd i de Date. Wo Entscheidige alti Übersetzige erwähned, beruet das uf allgemeinem Wüsse und isch "
                          "nöd a Date prüeft."]
                 if qr:

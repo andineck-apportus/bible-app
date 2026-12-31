@@ -181,7 +181,7 @@ GSW = {
  "JHN.10.38": "[Wänn]{1} [ich si]{3} [aber]{2} [tue]{3}, [dänn glaubed]{10} [de Wärch]{8,9}, [au wänn]{4} [ir]{7} [mir]{5} [nöd]{6} [glaubed]{7}, [damit]{11} [ir erchänned]{12} und{13} [immer meh erchänned]{14}, [dass]{15} [de Vatter]{18,19} [in]{16} [mir]{17} isch [und ich]{20} [im]{21,22} [Vatter]{23}.»",
  "JHN.10.39": "[Da]{2} [händ si]{1} [wider]{3} [probiert]{1}, [en]{4} [z verhafte]{5}; und{6} [er isch]{7} [ine]{11} [us]{8} [de Händ]{9,10} [entwütscht]{7}.",
  "JHN.10.40": "Und{1} [er isch]{2} [wider]{3} [ännet]{4} [de Jordan]{5,6} [gange]{2}, [a]{7} [de Ort]{8,9}, [wo]{10} [de Johannes]{12} [zerscht]{13,14} [tauft hät]{11,15}, und{16} [isch]{17} [deet]{18} [bliibe]{17}.",
- "JHN.10.41": "Und{1} [vili]{2} [sind]{3} [zuen]{4} [em]{5} [choo]{3} und{6} [händ gseit]{7}: «[De Johannes]{9} [hät]{12} [zwar]{10} [kei]{13} [Zeiche]{11} [gmacht]{12}, [aber]{15} [alles]{14}, [was]{16} [de Johannes]{18} [über]{19} [dä]{20} [gseit hät]{17}, [isch]{22} [wahr]{21} [gsii]{22}.» ~8(ὅτι leitet d direkt Red ii)",
+ "JHN.10.41": "Und{1} [vili]{2} [sind]{3} [zuen]{4} [em]{5} [choo]{3} und{6} [händ gseit]{7}: «[De Johannes]{9} [hät]{12} [zwar]{10} [keis]{13} [Zeiche]{11} [gmacht]{12}, [aber]{15} [alles]{14}, [was]{16} [de Johannes]{18} [über]{19} [dä]{20} [gseit hät]{17}, [isch]{22} [wahr]{21} [gsii]{22}.» ~8(ὅτι leitet d direkt Red ii)",
  "JHN.10.42": "Und{1} [vili]{2} [händ]{3} [deet]{6} [a]{4} [ihn]{5} [glaubt]{3}.",
  # ------------------------------------------------------------ Kapitel 11
  "JHN.11.1": "[Es isch]{1} [aber]{2} [eine]{3} [chrank]{4} [gsii]{1}, [de Lazarus]{5} [vo]{6} [Betanie]{7}, [us]{8} [em Dorf]{9,10} [vo de Maria]{11} und{12} [vo irere]{16} [Schwöschter]{14,15} [Marta]{13}.",
@@ -485,7 +485,7 @@ NOTES_GSW = [
  ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im "
+  "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im "
   "Präsens; Passiv nu, wo s de Urtext bruucht (göttlichs Passiv)."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de "
   "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),

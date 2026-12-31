@@ -26,7 +26,7 @@ REFLECTIONS = [
      "question_de": "Wer ist die «auserwählte Herrin» – eine Frau oder eine Gemeinde?",
      "note_de": "Der Brief nennt keinen Namen ([[2JN.1.1]]); am Schluss grüssen «die Kinder deiner auserwählten Schwester» ([[2JN.1.13]]).",
      "gsw": {"question_de": "Wär isch di «userwählt Herrin» – e Frau oder e Gmeind?",
-             "note_de": "De Brief nännt kei Name ([[2JN.1.1]]); am Schluss grüessed «d Chind vo dinere userwählte Schwöschter» ([[2JN.1.13]])."}},
+             "note_de": "De Brief nännt kein Name ([[2JN.1.1]]); am Schluss grüessed «d Chind vo dinere userwählte Schwöschter» ([[2JN.1.13]])."}},
     # Kapitel
     {"id": "REFL-2JN-0003", "subject": "SUM-CH-2JN-001", "order": 1,
      "question_de": "Wo endet Gastfreundschaft?",
@@ -38,7 +38,7 @@ REFLECTIONS = [
      "question_de": "Warum nennt sich der Schreiber nur «der Älteste»?",
      "note_de": "Er nennt keinen Namen ([[2JN.1.1]]); die Empfänger wussten offenbar, wer gemeint war.",
      "gsw": {"question_de": "Wieso nännt sich de Schriiber nu «De Ältischt»?",
-             "note_de": "Er nännt kei Name ([[2JN.1.1]]); d Empfänger händ offebar gwüsst, wär gmeint isch."}},
+             "note_de": "Er nännt kein Name ([[2JN.1.1]]); d Empfänger händ offebar gwüsst, wär gmeint isch."}},
     {"id": "REFL-2JN-0005", "subject": "TU-2JN-001-001-003", "order": 2,
      "question_de": "Was heisst es, jemanden «in Wahrheit» zu lieben?",
      "note_de": "«… die ich in Wahrheit liebe – und nicht ich allein» ([[2JN.1.1]]).",

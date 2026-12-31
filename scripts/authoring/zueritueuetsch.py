@@ -126,7 +126,7 @@ w("translations", {"id": "TRANS-MAT-006-005-015-GSW-ZH-WORKING", **COMMON, "tags
                        "6,5: «die stönd … gärn … zum bätte» für φιλοῦσιν … ἑστῶτες προσεύχεσθαι (sie lieben es, stehend zu beten).",
                        "6,5: «ich säg s eu» für ἀμὴν λέγω ὑμῖν; «Amen» bleibt stehen.",
                        "6,9: Mundart kennt keinen Imperativ der 3. Person; darum «söll … wärde», «söll choo», «söll gscheh».",
-                       "6,12: «vergää händ» gibt den Aorist wider; Mundart hat kei Präteritum.",
+                       "6,12: «vergää händ» gibt den Aorist wider; Mundart hat keis Präteritum.",
                    ],
                    "decisions": MT_DEC, "decisions_note_de": DEC_NOTE, "alternatives": MT_ALTS, "alternatives_note_de": ALT_NOTE})
 

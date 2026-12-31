@@ -434,7 +434,7 @@ GSW = {
  "LUK.24.36": "[Während]{4} [si]{3} [aber]{2} [devo]{1} [gredt händ]{4}, [isch]{6} [er sälber]{5} [mitten]{7,8} [under ine]{9} [gstande]{6}.",
  "LUK.24.37": "[Si sind]{1} [aber]{2} [verschrocke]{1} und{3} [händ Angscht überchoo]{4,5} und [händ gmeint]{6}, [si gsäched]{8} [en Geischt]{7}.",
  "LUK.24.38": "Und{1} [er hät]{2} [zu ine]{3} [gseit]{2}: «[Wieso]{4} [sind ir]{6} [eso verstört]{5}, und{7} [wieso]{8,9} [stiiged]{11} [Zwiifel]{10} [i]{12} [öiem]{13,15} [Herz]{14} [uuf]{11}?",
- "LUK.24.39": "[Lueged]{1} [mini]{2,4} [Händ]{3} und{5} [mini]{6,8} [Füess]{7} [aa]{1}, [dass]{9} [ich]{10} s [sälber]{12} [bi]{11}! [Tasted]{13} [mich]{14} [aa]{13} und{15} [lueged]{16}, [dänn]{17} [en Geischt]{18} [hät]{23} [kei]{22} [Fleisch]{19} und{20} [Chnoche]{21}, [wie]{24} [ir gsehnd]{26}, [dass ich]{25} [si han]{27}.»",
+ "LUK.24.39": "[Lueged]{1} [mini]{2,4} [Händ]{3} und{5} [mini]{6,8} [Füess]{7} [aa]{1}, [dass]{9} [ich]{10} s [sälber]{12} [bi]{11}! [Tasted]{13} [mich]{14} [aa]{13} und{15} [lueged]{16}, [dänn]{17} [en Geischt]{18} [hät]{23} [keis]{22} [Fleisch]{19} und{20} [Chnoche]{21}, [wie]{24} [ir gsehnd]{26}, [dass ich]{25} [si han]{27}.»",
  "LUK.24.40": "Und{1} [won er]{3} [das]{2} [gseit hät]{3}, [hät er]{4} [ine]{5} [d Händ]{6,7} und{8} [d Füess]{9,10} [zeigt]{4}.",
  "LUK.24.41": "Wo [si]{4} [aber]{2} [vor]{5} [Fröid]{6,7} [no]{1} [nöd händ chöne glaube]{3} und{8} [gstuunet händ]{9}, [hät er]{10} [zu ine]{11} [gseit]{10}: «[Händ ir]{12} [da]{15} [öppis]{13} [z ässe]{14}?»",
  "LUK.24.42": "[Dänn]{2} [händ]{3} [s]{1} [em]{4} [es Stuck]{7} [brate]{6} [Fisch]{5} [gää]{3}.",
@@ -723,7 +723,7 @@ ALTS = [
  ("VAR-SBLGNTAPP-LUK-023-016-01:R2", "LUK.23.16", "freilassen.»", "freilassen.» [17] Er musste ihnen aber zum Fest einen freilassen.",
   "freilaa.»", "freilaa.» [17] Er hät ine aber zum Fäscht müese eine freilaa.", "mittel",
   "Mit dem Zusatz steht ein eigener Vers 23,17, der den Brauch der Freilassung zum Fest erklärt. Im SBLGNT fehlt der Vers; deshalb hat [[LUK.23.17]] hier keinen Text.",
-  "Mit em Zuesatz staat en eigene Vers 23,17, wo de Bruuch vo de Freilassig zum Fäscht erchlärt. Im SBLGNT fehlt de Vers; drum hät [[LUK.23.17]] da kei Text.",
+  "Mit em Zuesatz staat en eigene Vers 23,17, wo de Bruuch vo de Freilassig zum Fäscht erchlärt. Im SBLGNT fehlt de Vers; drum hät [[LUK.23.17]] da kein Text.",
   {"R1": [("ἀπολύσω", "(ohne Vers 17)", None)], "R2": [("Ἀνάγκην δὲ εἶχεν ἀπολύειν αὐτοῖς κατὰ ἑορτὴν ἕνα", "Er musste ihnen aber zum Fest einen freilassen.", "Vers 17, RP")]},
   {"R1": [("ἀπολύσω", "(ohni Vers 17)", None)], "R2": [("Ἀνάγκην δὲ εἶχεν ἀπολύειν αὐτοῖς κατὰ ἑορτὴν ἕνα", "Er hät ine aber zum Fäscht müese eine freilaa.", "Vers 17, RP")]},
   ["Der Satz erklärt die Forderung nach Barabbas ([[LUK.23.18]]), die bei Lukas sonst ohne Vorbereitung kommt; ähnliche Angaben stehen in [[MRK.15.6]] und [[MAT.27.15]].",
@@ -832,7 +832,7 @@ ALTS = [
   ["Der Zusatz kann aus späterem Gebrauch (Honig bei der Taufe oder beim Mahl) eingedrungen sein.",
    TRANS + " hat keine der erfassten Handschriften (01, 02, 03, 05, 032, 𝔓75) den Zusatz; unter den erfassten Texten steht er nur in den gedruckten Ausgaben KJTR, RP und Stephanus."],
   ["De Zuesatz cha us em spöte Bruuch iidrunge sii.",
-   TRANS_G + " hät kei vo de erfasste Handschrifte de Zuesatz; nur di druckte Usgabe KJTR, RP und Stephanus."]),
+   TRANS_G + " hät keini vo de erfasste Handschrifte de Zuesatz; nur di druckte Usgabe KJTR, RP und Stephanus."]),
  ("VAR-SBLGNTAPP-LUK-024-047-01:R2", "LUK.24.47", "Umkehr und Vergebung der Sünden", "Umkehr zur Vergebung der Sünden",
   "Umkehr und Vergäbig vo de Sünde", "Umkehr zur Vergäbig vo de Sünde", "mittel",
   "Die Umkehr führt zur Vergebung, statt neben ihr zu stehen. Hier folgt der SBLGNT-Text Treg und RP gegen WH und NA28.",
@@ -979,11 +979,11 @@ NOTES_GSW = [
  ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im "
+  "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im "
   "Präsens; Passiv nu, wo s de Urtext bruucht (göttlichs Passiv)."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de "
   "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),
- ("[[LUK.23.17]] staat nöd im SBLGNT und hät drum da kei Text; de Vers staat als Alternative bi [[LUK.23.16]]."),
+ ("[[LUK.23.17]] staat nöd im SBLGNT und hät drum da kein Text; de Vers staat als Alternative bi [[LUK.23.16]]."),
  ("Klammere im SBLGNT: [[LUK.22.19]]–[[LUK.22.20]] (ab «wo für öi gää wird»), [[LUK.24.40]] und Teil vo [[LUK.24.51]] und "
   "[[LUK.24.52]] stönd im SBLGNT i eckige Klammere [ ]; Westcott-Hort setzt die und [[LUK.22.43]]–[[LUK.22.44]], [[LUK.23.34]], "
   "[[LUK.24.6]] und [[LUK.24.12]] i Doppelklammere ⟦ ⟧. D Übersetzig git de ganz Token-Text wider; d Klammere stönd nöd im "

@@ -1121,7 +1121,7 @@ REFLECTIONS = [
      "question_de": "Was meint Jesus mit «für ihn leben alle»?",
      "note_de": "Jesus begründet die Auferstehung mit dem Gott Abrahams, Isaaks und Jakobs, der kein Gott von Toten ist ([[LUK.20.37-LUK.20.38]]).",
      "gsw": {"question_de": "Was meint Jesus mit «für ihn läbed alli»?",
-             "note_de": "Jesus begründet d Uferstehig mit em Gott vom Abraham, Isaak und Jakob, wo kei Gott vo Tote isch ([[LUK.20.37-LUK.20.38]])."}},
+             "note_de": "Jesus begründet d Uferstehig mit em Gott vom Abraham, Isaak und Jakob, wo kein Gott vo Tote isch ([[LUK.20.37-LUK.20.38]])."}},
     {"id": "REFL-LUK-0278", "subject": "TU-LUK-020-027-040", "order": 2,
      "question_de": "Warum antworten Schriftgelehrte am Ende mit Zustimmung?",
      "gsw": {"question_de": "Wieso antworted Schriftglehrti am Schluss mit Zuestimmig?"}},
@@ -1160,7 +1160,7 @@ REFLECTIONS = [
      "question_de": "Was gibt Halt, wenn selbst der Tempel nicht bleibt?",
      "note_de": "Jesus sagt den Untergang der schönen Steine an und verspricht zugleich: «kein Haar von eurem Kopf wird verloren gehen» ([[LUK.21.6]], [[LUK.21.18]]).",
      "gsw": {"question_de": "Was git Halt, wänn sogar de Tempel nöd bliibt?",
-             "note_de": "Jesus seit de Undergang vo de schöne Stei aa und verspricht glichzitig: «kei Haar vo öiem Chopf gaat verlore» ([[LUK.21.6]], [[LUK.21.18]])."}},
+             "note_de": "Jesus seit de Undergang vo de schöne Stei aa und verspricht glichzitig: «keis Haar vo öiem Chopf gaat verlore» ([[LUK.21.6]], [[LUK.21.18]])."}},
     {"id": "REFL-LUK-0287", "subject": "TU-LUK-021-005-019", "order": 2,
      "question_de": "Woran erkennt man die, die «unter meinem Namen» kommen und sagen: «Ich bin es!»?",
      "gsw": {"question_de": "Wora erchännt me die, wo «i mim Name» chömed und säged: «Ich bi s!»?"}},
@@ -1678,7 +1678,7 @@ RECEPTIONS += [{**_COMMON, **_x} for _x in [
   },
   "gsw": {
    "period_de": "2012",
-   "text_de": "D Amy-Jill Levine widerspricht de verbreitete Erchlärig, de Prieschter und de Levit seied us Angscht vor rituelle Unreinheit verbiigange: D Levite sind a das Verbot nöd bunde gsii, de Prieschter isch vo Jerusalem wäg unterwägs gsii, und nach jüdischem Rächt gaat s Rette vo me Läbe allne andere Gebot vor. Für di erschte Zuehörer seig de Samaritaner kei Usgstossne, sondern en Fiind gsii; s Gliichnis säg, dass Fiind zu Nächschte wärde chönd."
+   "text_de": "D Amy-Jill Levine widerspricht de verbreitete Erchlärig, de Prieschter und de Levit seied us Angscht vor rituelle Unreinheit verbiigange: D Levite sind a das Verbot nöd bunde gsii, de Prieschter isch vo Jerusalem wäg unterwägs gsii, und nach jüdischem Rächt gaat s Rette vo me Läbe allne andere Gebot vor. Für di erschte Zuehörer seig de Samaritaner kein Usgstossne, sondern en Fiind gsii; s Gliichnis säg, dass Fiind zu Nächschte wärde chönd."
   }
  }
 ]]

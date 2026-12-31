@@ -140,7 +140,7 @@ DE = {
 GSW = {
  # ------------------------------------------------------------ Kapitel 24
  "MAT.24.1": "Und{1} [Jesus]{3,4} [isch]{2} [us]{5} [em Tempel]{6,7} [use]{2} und [isch furtgange]{8}, und{9} [sini]{13} [Jünger]{11,12} [sind härechoo]{10}, [go]{14} [ihm]{15} [d Bauwärch]{16,17} [vom Tempel]{18,19} [zeige]{14}.",
- "MAT.24.2": "[Er]{1} [hät]{3,4} [aber]{2} [zu ine]{5} [gseit]{3,4}: «[Gsehnd ir]{7} [das]{8} [alles]{9} [nöd]{6}? [Amen]{10}, [ich säge]{11} [öi]{12}: [Da]{16} [bliibt]{15} [kei]{13,14} [Stei]{17} [uf]{18} [em andere]{19}, [wo]{20} [nöd]{21} [abbroche wird]{22}.»",
+ "MAT.24.2": "[Er]{1} [hät]{3,4} [aber]{2} [zu ine]{5} [gseit]{3,4}: «[Gsehnd ir]{7} [das]{8} [alles]{9} [nöd]{6}? [Amen]{10}, [ich säge]{11} [öi]{12}: [Da]{16} [bliibt]{15} [kein]{13,14} [Stei]{17} [uf]{18} [em andere]{19}, [wo]{20} [nöd]{21} [abbroche wird]{22}.»",
  "MAT.24.3": "[Und]{2} [won]{1} [er]{3} [uf]{4} [em Ölbärg]{5-8} [gsässe isch]{1}, [sind]{9} [d Jünger]{11,12} [elei]{13,14} [zuen em]{10} [härechoo]{9} und [händ gseit]{15}: «[Säg]{16} [öis]{17}: [Wänn]{18} [passiert]{20} [das]{19}, und{21} [was]{22} isch [s Zeiche]{23,24} [vo dinere]{25,26} [Aachunft]{27} und{28} [vo de Volländig]{29} [vo de Wältziit]{30,31}?»",
  "MAT.24.4": "Und{1} [Jesus]{3,4} [hät]{2,5} [ine]{6} [gantwortet]{2,5}: «[Passed uuf]{7}, [dass]{8} [öi]{10} [niemer]{9} [i d Irri füert]{11}!",
  "MAT.24.5": "[Vili]{1} [chömed]{3} [nämli]{2} [i]{4} [mim]{7} [Name]{5,6} und [säged]{8}: ‹[Ich]{9} [bi]{10} [de Christus]{11,12}›, und{13} [si füered]{15} [vili]{14} [i d Irri]{15}.",
@@ -160,7 +160,7 @@ GSW = {
  "MAT.24.19": "[Aber]{2} [wehe]{1} [de Fraue, wo schwanger sind]{3-6}, und{7} [dene, won es Chind stilled]{8,9}, [i]{10} [dene]{11,12} [Täg]{13}!",
  "MAT.24.20": "[Bätted]{1} [aber]{2}, [dass]{3} [öii]{8} [Flucht]{6,7} [nöd]{4} [in Winter]{9} [fallt]{5} [und au nöd]{10} [uf en Sabbat]{11}.",
  "MAT.24.21": "[Dänn]{3} [git s]{1} [nämli]{2} [e grossi]{5} [Bedrängnis]{4}, [wie]{6} [s]{8} [no keini]{7} [gää hät]{8} [sit]{9} [em Aafang]{10} [vo de Wält]{11} [bis]{12} [hüt]{13,14} [und au]{15} [nie meh]{16,17} [gää wird]{18}.",
- "MAT.24.22": "Und{1} [wänn]{2} [die]{7} [Täg]{5,6} [nöd]{3} [verchürzt worde wäred]{4}, [dänn wär]{9} [kei]{8,11} [Mänsch]{12} [grettet worde]{10}; [aber]{14} [wäge]{13} [de Userwählte]{15,16} [wärded]{17} [die]{20} [Täg]{18,19} [verchürzt]{17}.",
+ "MAT.24.22": "Und{1} [wänn]{2} [die]{7} [Täg]{5,6} [nöd]{3} [verchürzt worde wäred]{4}, [dänn wär]{9} [kein]{8,11} [Mänsch]{12} [grettet worde]{10}; [aber]{14} [wäge]{13} [de Userwählte]{15,16} [wärded]{17} [die]{20} [Täg]{18,19} [verchürzt]{17}.",
  "MAT.24.23": "[Wänn]{2} [dänn]{1} [öpper]{3} [zu öi]{4} [seit]{5}: ‹[Lueg]{6}, [da]{7} isch [de Christus]{8,9}!› [oder]{10}: ‹[Da]{11}!›, [dänn glaubed s]{13} [nöd]{12}!",
  "MAT.24.24": "[Es träted]{1} [nämli]{2} [falschi Christusse]{3} und{4} [falschi Prophete]{5} [uuf]{1} und{6} [tüend]{7} [grossi]{9} [Zeiche]{8} und{10} [Wunder]{11}, [so dass si]{12} [sogar]{16} [d Userwählte]{17,18} [i d Irri füered]{13}, [wänn]{14} [s mögli wär]{15}.",
  "MAT.24.25": "[Lueg]{1}, [ich han s]{2} [öi]{3} [voruus gseit]{2}.",
@@ -193,7 +193,7 @@ GSW = {
  # ------------------------------------------------------------ Kapitel 25
  "MAT.25.1": "[Dänn]{1} [isch es]{2} [mit em Himmelriich]{3-6} [wie]{2} [mit zäh]{7} [Jungfraue]{8}, [wo]{9} [iri]{13} [Lampe]{11,12} [gnoo händ]{10} und [em Brüütigam]{17,18} [entgäge gange sind]{14-16}.",
  "MAT.25.2": "[Föif]{1} [vo]{3} [ine]{4} [sind]{5} [aber]{2} [dumm]{6} [gsii]{5} und{7} [föif]{8} [gschiid]{9}.",
- "MAT.25.3": "[Di dumme]{1,3} [händ]{4} [nämli]{2} [iri]{7} [Lampe]{5,6} [gnoo]{4}, [händ]{9} aber [kei]{8} [Öl]{12} [mit sich]{10,11} [gnoo]{9};",
+ "MAT.25.3": "[Di dumme]{1,3} [händ]{4} [nämli]{2} [iri]{7} [Lampe]{5,6} [gnoo]{4}, [händ]{9} aber [keis]{8} [Öl]{12} [mit sich]{10,11} [gnoo]{9};",
  "MAT.25.4": "[aber]{2} [di gschiide]{1,3} [händ]{4} [zu]{9} [ire]{12} [Lampe]{10,11} [Öl]{5} [i]{6} [Gfäss]{7,8} [mitgnoo]{4}.",
  "MAT.25.5": "[Und]{2} [wil]{1} [de Brüütigam]{3,4} [uf sich warte laa hät]{1}, [sind]{5} [alli]{6} [iignickt]{5} und{7} [händ gschlafe]{8}.",
  "MAT.25.6": "[Und]{2} [z Mitternacht]{1,3} [isch]{5} [es Gschrei]{4} [losgange]{5}: ‹[Lueg]{6}, [de Brüütigam]{7,8}! [Gönd use]{9}, [ihm]{12} [entgäge]{10,11}!›",
@@ -495,7 +495,7 @@ DEC_GSW = [
  ("MAT.25.1", "isch es mit em Himmelriich wie", "adapted", "ὁμοιωθήσεται ἡ βασιλεία τῶν οὐρανῶν", "wird s Himmelriich gliich sii wie", ["wird s gaa wie"],
   "S Futur bezieht s Gliichnis uf d Ziit vo de Aachunft («Dänn»); d Mundart seit Künftigs im Präsens."),
  ("MAT.25.2", "dumm", "adapted", "μωραὶ", "tööricht", ["unvernünftig"],
-  "«Tööricht» isch kei Mundartwort; «dumm» und «gschiid» stönd sich gägenüber wie μωρός und φρόνιμος. Es gaat um vorusluegends Handle, nöd um Intelligänz."),
+  "«Tööricht» isch keis Mundartwort; «dumm» und «gschiid» stönd sich gägenüber wie μωρός und φρόνιμος. Es gaat um vorusluegends Handle, nöd um Intelligänz."),
  ("MAT.25.5", "iignickt", "adapted", "ἐνύσταξαν", "schläfrig worde", None, "«Iinicke» isch s Mundartwort defür."),
  ("MAT.25.9", "Es chönnt", "interpretive", "Μήποτε οὐ μὴ ἀρκέσῃ", None, ["Nei, susch längt s nöd"],
   "De Satz isch verchürzt: μήποτε drückt e Befürchtig uus, οὐ μή e starchi Verneinig."),

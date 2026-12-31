@@ -266,7 +266,7 @@ DEC_GSW = [
  ("JHN.20.1", "fiischter", "literal", "σκοτίας", None, ["tunkel"], "Grundentscheid: σκοτία «Fiischteri»; da als Eigeschaftswort."),
  ("JHN.21.20", "bim Znacht", "adapted", "ἐν τῷ δείπνῳ", "bim Mahl", None, "δεῖπνον wie i [[JHN.13.2]]."),
  ("JHN.21.15", "Sohn vom Johannes", "adapted", "Ἰωάννου", "vom Johannes", None, "Wie [[JHN.1.42]]."),
- ("JHN.21.15", "gern han", "interpretive", "ἀγαπᾷς φιλῶ", None, ["liebe"], "Jesus fröget zweimal mit ἀγαπάω («liebsch mich»), de Petrus antwortet mit φιλέω («ich han dich gern»); s dritt Mal fröget Jesus sälber mit φιλέω. D Übersetzig underscheidet d Wörter wie im ganze Evangelium. «Gern haa» cha i de Mundart schwächer töne als «liebe»; das isch kei Entscheid für en Abstufig. Düütig A: De Wächsel bedüütet öppis (de Petrus wagt nach de Verleugnig nur s bescheideneri Wort). Gägeargument, Düütig B: De Johannes bruucht beidi Verbe ohni erkennbare Underschiid ([[JHN.3.35]] / [[JHN.5.20]]; [[JHN.13.23]] / [[JHN.20.2]]), und [[JHN.21.17]] begründet d Truur mit em «dritte Mal»."),
+ ("JHN.21.15", "gern han", "interpretive", "ἀγαπᾷς φιλῶ", None, ["liebe"], "Jesus fröget zweimal mit ἀγαπάω («liebsch mich»), de Petrus antwortet mit φιλέω («ich han dich gern»); s dritt Mal fröget Jesus sälber mit φιλέω. D Übersetzig underscheidet d Wörter wie im ganze Evangelium. «Gern haa» cha i de Mundart schwächer töne als «liebe»; das isch kein Entscheid für en Abstufig. Düütig A: De Wächsel bedüütet öppis (de Petrus wagt nach de Verleugnig nur s bescheideneri Wort). Gägeargument, Düütig B: De Johannes bruucht beidi Verbe ohni erkennbare Underschiid ([[JHN.3.35]] / [[JHN.5.20]]; [[JHN.13.23]] / [[JHN.20.2]]), und [[JHN.21.17]] begründet d Truur mit em «dritte Mal»."),
  ("JHN.21.15", "meh als die", "interpretive", "πλέον τούτων", None, ["meh als di andere Jünger mich liebed", "meh als das da"], "τούτων cha «die (Jünger)» oder «das (da)» heisse."),
  ("JHN.21.18", "Amen, amen, ich säge dir", "literal", "ἀμὴν ἀμὴν λέγω σοι", None, None, "Grundentscheid (" + GRUND + "): s doppelt Amen bliibt staa."),
  ("JHN.21.19", "würd verherrliche", "literal", "δοξάσει", None, ["würd ehre"], "Grundentscheid (" + GRUND + "): δοξάζω durchgehend «verherrliche»."),
@@ -457,7 +457,7 @@ NOTES_GSW = [
  ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Näme mit Artikel («Jesus», «de Petrus»); Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; "
+  "Näme mit Artikel («Jesus», «de Petrus»); Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; "
   "Künftigs meischtens im Präsens; Passiv nu, wo s de Urtext bruucht (göttlichs Passiv)."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de "
   "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),

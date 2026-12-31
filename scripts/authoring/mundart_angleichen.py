@@ -97,6 +97,9 @@ def wie_im_vers(ziel, vers):
             neu = re.sub(rf"^{a}\b", b, ziel)
             if neu != ziel and im_vers(neu, vers):
                 return neu
+    if re.search(r"\b[Kk]ei\b", ziel):   # «kein Maa», «keis Huus»: nur, wenn das Stück mit einer einzigen Form im Vers steht
+        formen = [f for f in (re.sub(r"\b([Kk])ei\b", rf"\1{w}", ziel) for w in ("ei", "ein", "eis")) if all(im_vers(t.strip(), vers) for t in f.split("…"))]
+        ziel = formen[0] if len(formen) == 1 else ziel
     for a, b in (("zu ihm", "zuen em"), ("zuen em", "zu ihm")):
         if im_vers(a, ziel) and not im_vers(a, vers) and im_vers(b, vers):
             ziel = re.sub(rf"\b{a}\b", b, ziel)
@@ -146,6 +149,11 @@ def zuordnung(alt, neu, rec):
                         x["target"] = w if x["target"] == a else x["target"][len(a) + 1:]
                         e["target"] = w[:1].upper() + w[1:] if e["target"][:1].isupper() else w
                         break
+    for v in {e["reference"] for e in E}:   # mehrere «kei» im Vers, aber nicht alle gleich: von Hand prüfen
+        formen = set(re.findall(r"\bkei[ns]?\b", neu.get(v, "").lower()))
+        if alt.get(v) != neu.get(v) and len(formen) > 1:
+            fehlt += [(v, f"{e['target']} ({'/'.join(sorted(formen))}?)") for e in E if e["reference"] == v and re.search(r"\bkei\b", e.get("target") or "")
+                      and sum(all(im_vers(t.strip(), neu[v]) for t in re.sub(r"\b([Kk])ei\b", rf"\1{w}", e["target"]).split("…")) for w in ("ei", "ein", "eis")) > 1]
     allein = re.compile(r"(?<![\w-])([Ee])$")   # «e» und das Wort danach stehen in zwei Einträgen: «en» vor Vokal
     for e in E:
         v = e["reference"]

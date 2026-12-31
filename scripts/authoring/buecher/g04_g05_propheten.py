@@ -184,7 +184,7 @@ NOTES = [
                      "Schrifte und wird am Gedänktag vo de Tempelzerstörig (9. Av) gläse.",
              "uncertain": "Vili Forscher nämed mehreri Dichter aa, wo z Juda bald nach 586 v. Chr. gschribe händ; "
                           "öb einzelni Lieder erscht spöter entstande sind, isch offe. Dass s Buech vom Jeremia "
-                          "isch, isch Überliferig, s Buech sälber nännt kei Name. Öb d Lieder für Chlagfiire "
+                          "isch, isch Überliferig, s Buech sälber nännt kein Name. Öb d Lieder für Chlagfiire "
                           "dichtet worde sind, isch e Vermuetig.",
              "terms": ["«Ach, wie!» (hebräisch Name vom Buech)"]}},
     # ---------------------------------------------------------------- Ezechiel

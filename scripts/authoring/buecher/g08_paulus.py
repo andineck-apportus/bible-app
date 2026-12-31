@@ -335,7 +335,7 @@ NOTES = [
                   "[[2CO.11.23]]): Di vile Botegäng zwüsche em Paulus und Philippi ([[PHP.2.19-PHP.2.30]]) wäred vo deet uus "
                   "liechter möglich gsii, und Amtssitz vom Statthalter wie au kaiserlichi Sklave und Freiglassni hät s au i "
                   "de Provinze gää. E dritti Möglichkeit isch d Haft z Cäsarea um 57–59 n. Chr. ([[ACT.23.33-ACT.24.27]]).",
-          "uncertain": "Kei vo de drü Aanahme isch gsicheret. E Haft z Ephesus wird nur erschlosse; d Apostelgschicht "
+          "uncertain": "Keini vo de drü Aanahme isch gsicheret. E Haft z Ephesus wird nur erschlosse; d Apostelgschicht "
                        "erwähnt si nöd. D Wahl beiiflusst d Datierig und d Iiornig vom Brief under di andere Paulusbrief; di "
                        "gliich Frag stellt sich bim Philemonbrief und, falls vom Paulus, bim Kolosserbrief.",
           "terms": ["Prätorium: Amtssitz vo me Statthalter oder di kaiserlich Garde"]}},

@@ -330,7 +330,7 @@ INTERPRETATIONS = [
    "Ob einzelne Züge auf Hochzeitsbräuche der Zeit zurückgehen, ist unsicher (BG-MAT-4013)."],
   [("grc", "φρόνιμος", "klug, besonnen"), ("grc", "μωρός", "töricht, dumm"), ("grc", "λαμπάς", "Lampe, Fackel")],
   "S Öl staat im Gliichnis vo de zäh Jungfraue am eheschte für e Bereitschaft, wo mer nöd im letschte Augeblick cha uslehne: es Läbe, wo d Wort vo Jesus tuet. Defür spricht s gliich Wortpaar «gschiid» und «dumm» wie bim Huusbau ([[MAT.7.24-MAT.7.27]]) und de Schluss «Bliibed also wach» ([[MAT.25.13]]), obwohl au di gschiide schlafed ([[MAT.25.5]]): Nöd s Wachbliibe underscheidet si, sondern de Vorrat.",
-  "De Matthäus düütet s Öl nöd. Dass di Gschiide nöd teiled ([[MAT.25.9]]), ghört zur Gschicht und isch kei Vorbild für Hertherzigkeit.",
+  "De Matthäus düütet s Öl nöd. Dass di Gschiide nöd teiled ([[MAT.25.9]]), ghört zur Gschicht und isch keis Vorbild für Hertherzigkeit.",
   ["Jedi Düütig vom Öl (Heilige Geischt, Glaube, gueti Wärch, Liebi) bliibt Allegorie; mängi läsed s Gliichnis nu als Mahnig, uf e langi Warteziit parat z sii.",
    "Anderi betoned di zueglosse Tür ([[MAT.25.10-MAT.25.12]]): Es git es «z spat»; s Gliichnis zilt dänn vor allem uf de Ärnscht vo de Entscheidig.",
    "Öb einzelni Züüg uf Hochziitbrüüch vo de Ziit zruggönd, isch unsicher (BG-MAT-4013)."],
@@ -414,7 +414,7 @@ PRINCIPLES = [
   "Gott mit em ganze Herz und de Nächscht wie sich sälber z liebe isch de Massstab, wo alli einzelne Gebot dra hanged und dra usgleit wärded ([[MAT.22.37-MAT.22.40]])."),
  ("PRIN-MAT-4002", ["FIND-MAT-4005", "INT-MAT-4004"],
   "In der Gemeinschaft Jesu begründen Titel und Ehrenplätze keinen Vorrang; wer gross sein will, soll dienen, und Reden und Tun sollen übereinstimmen ([[MAT.23.3]]; [[MAT.23.8-MAT.23.12]]).", "probable",
-  "I de Gmeinschaft vo Jesus begründed Titel und Ehreplätz kei Vorrang; wär gross wott sii, söll diene, und Rede und Tue söled übereistimme ([[MAT.23.3]]; [[MAT.23.8-MAT.23.12]])."),
+  "I de Gmeinschaft vo Jesus begründed Titel und Ehreplätz kein Vorrang; wär gross wott sii, söll diene, und Rede und Tue söled übereistimme ([[MAT.23.3]]; [[MAT.23.8-MAT.23.12]])."),
  ("PRIN-MAT-4003", ["FIND-MAT-4009", "FIND-MAT-4010", "FIND-MAT-4011", "INT-MAT-4009"],
   "Weil niemand Tag und Stunde kennt, ist nicht das Berechnen des Endes gefragt, sondern treues, waches Handeln mit dem Anvertrauten im Alltag ([[MAT.24.36]]; [[MAT.24.45-MAT.24.46]]; [[MAT.25.21]]).", "probable",
   "Wil niemer Tag und Stund kännt, isch nöd s Beräche vom Änd gfröget, sondern tröis, wachs Handle mit em Aavertraute im Alltag ([[MAT.24.36]]; [[MAT.24.45-MAT.24.46]]; [[MAT.25.21]])."),
@@ -452,7 +452,7 @@ APPLICATIONS = [
   "Gemeinden können ihren Auftrag nicht nur im Taufen, sondern auch im Lehren und Einüben der Weisungen Jesu sehen und Menschen mit Zweifeln Raum geben, statt sie auszuschliessen.",
   "Der Missionsauftrag rechtfertigt keinen Zwang und keine Geringschätzung anderer Religionen; wie Matthäus selbst das Verhältnis zu Israel sah, ist umstritten (INT-MAT-4014).",
   "Gmeinde chönd ire Uftrag nöd nur im Taufe, sondern au im Lehre und Iiüebe vo de Wiisige vo Jesus gseh und Mänsche mit Zwiifel Platz gää, statt si uszschlüüsse.",
-  "De Missionsuftrag rächtfertiget kei Zwang und kei Gringschätzig vo andere Religione; wie de Matthäus sälber s Verhältnis zu Israel gseh hät, isch umstritte (INT-MAT-4014)."),
+  "De Missionsuftrag rächtfertiget kein Zwang und kei Gringschätzig vo andere Religione; wie de Matthäus sälber s Verhältnis zu Israel gseh hät, isch umstritte (INT-MAT-4014)."),
 ]
 
 # (id, Abschnitt, Frage, Stand | Mundart)
@@ -751,7 +751,7 @@ BACKGROUND = [
   [],
   "Fraue als erschti Züügine",
   "Nach em Josephus hät s Züügnis vo Fraue vor Gricht wäge irem «Liichtsinn» nöd söle aagnoo wärde; ähnlichi Iischränkige känned spöteri rabbinischi Text. Dass alli vier Evangelie Fraue als erschti am leere Grab nänned ([[MAT.28.1]]; [[MRK.16.1]]; [[LUK.24.1-LUK.24.10]]; [[JHN.20.1]]), wird drum oft als Hiiwiis uf en alti Überliferig gwärtet, wo mer nöd erfunde hett. Bim Matthäus sind s d Maria vo Magdala und «di ander Maria», wo scho bi Chrüüz und Grab debii gsii sind ([[MAT.27.55-MAT.27.56]]; [[MAT.27.61]]); si überchömed vom Ängel und vom Uferweckte de Uftrag, s de Jünger z brichte ([[MAT.28.7]]; [[MAT.28.10]]).",
-  "D Iischränkig hät vor Gricht gulte, nöd für jedi Mitteilig; wie starch si s Alltagsläbe prägt hät, isch umstritte. S Argument vo de «Pinlichkeit» isch e historischi Wahrschiinlichkeitsüberlegig, kei Bewiis. Zum leere Grab bim Markus lueg FIND-MRK-2014.",
+  "D Iischränkig hät vor Gricht gulte, nöd für jedi Mitteilig; wie starch si s Alltagsläbe prägt hät, isch umstritte. S Argument vo de «Pinlichkeit» isch e historischi Wahrschiinlichkeitsüberlegig, kein Bewiis. Zum leere Grab bim Markus lueg FIND-MRK-2014.",
   []),
  ("BG-MAT-4025", U(28, 16, 20), "MAT.28.19", READERS, "probable", "Taufe auf den dreifachen Namen",
   "Die Taufformel «auf den Namen des Vaters und des Sohnes und des heiligen Geistes» ([[MAT.28.19]]) steht wortgleich in der Didache, einer frühchristlichen Gemeindeordnung, die oft ins späte 1. oder frühe 2. Jahrhundert datiert wird. Die Apostelgeschichte spricht dagegen von einer Taufe «auf den Namen Jesu Christi» oder «des Herrn Jesus» ([[ACT.2.38]]; [[ACT.8.16]]; [[ACT.10.48]]; [[ACT.19.5]]). «Auf den Namen» (εἰς τὸ ὄνομα) bedeutet: in die Zugehörigkeit zu dem, dessen Name genannt wird. Alle bekannten Handschriften von Matthäus haben die dreigliedrige Formel.",
@@ -771,7 +771,7 @@ BACKGROUND = [
   [("grc", "κλέπτω", "stehlen")],
   "De Vorwurf vom Liichediebstahl",
   "De Matthäus schlüüsst de Bricht vo de Wach mit de Bemerkig, «die Gschicht» heb sich «bi Jude verbreitet bis hüt» ([[MAT.28.15]]). De Vorwurf, d Jünger hebed d Liich gstole, isch au spöter bezüügt: De Justin de Märtyrer schriibt um 160 n. Chr. im Dialog mit em Jud Tryphon, mer verbreiti, d Jünger hebed Jesus znacht us em Grab gstole und behauptet, er seig uferstande. D Gschicht vo de Grabwach ([[MAT.27.62-MAT.27.66]]; [[MAT.28.11-MAT.28.15]]) antwortet uf dä Vorwurf. Si zeigt zuglich, dass beid Siite vorusgsetzt händ, s Grab seig leer gsii.",
-  "De Justin isch en chrischtliche Züüg und möglicherwiis abhängig vom Matthäus; sini Aagab isch kei unabhängige jüdische Beleg. «Bi Jude» (παρὰ Ἰουδαίοις) isch ohni Artikel; öb alli Jude oder bestimmti Chreis gmeint sind, isch offe.",
+  "De Justin isch en chrischtliche Züüg und möglicherwiis abhängig vom Matthäus; sini Aagab isch kein unabhängige jüdische Beleg. «Bi Jude» (παρὰ Ἰουδαίοις) isch ohni Artikel; öb alli Jude oder bestimmti Chreis gmeint sind, isch offe.",
   ["stäle"]),
 ]
 

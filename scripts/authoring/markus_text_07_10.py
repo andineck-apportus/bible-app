@@ -258,12 +258,12 @@ GSW = {
  "MRK.8.9": "[Es sind]{1} [aber]{2} [öppe]{3} [viertuusig]{4} [gsii]{1}. Und{5} [er hät]{6} [si]{7} [heigschickt]{6}.",
  "MRK.8.10": "Und{1} [grad]{2} [isch er]{3} [mit]{7} [sine]{10} [Jünger]{8,9} [is]{4,5} [Boot]{6} [gstige]{3} [und isch]{11} [i]{12} [d]{13} [Gäged]{14} [vo Dalmanuta]{15} [choo]{11}.",
  "MRK.8.11": "Und{1} [d]{3} [Pharisäer]{4} [sind usechoo]{2} und{5} [händ aagfange]{6}, [mit ihm]{8} [z strite]{7}; [si händ]{9} [vo]{10} [ihm]{11} [es Zeiche]{12} [vom]{13,14} [Himmel]{15} [verlangt]{9}, [zum en]{17} [uf d Prob stelle]{16}.",
- "MRK.8.12": "Und{1} [er hät]{2} [i]{3} [sim]{5} [Geischt]{4} [tüüf gsüüfzget]{2} [und seit]{6}: «[Wieso]{7} [suecht]{11} [die]{10} [Generation]{8,9} [es Zeiche]{12}? [Amen]{13}, [ich säge]{14} [öi]{15}: [Dere]{20} [Generation]{18,19} [wird]{17} [kei]{16} [Zeiche]{21} [gää]{17}!»",
+ "MRK.8.12": "Und{1} [er hät]{2} [i]{3} [sim]{5} [Geischt]{4} [tüüf gsüüfzget]{2} [und seit]{6}: «[Wieso]{7} [suecht]{11} [die]{10} [Generation]{8,9} [es Zeiche]{12}? [Amen]{13}, [ich säge]{14} [öi]{15}: [Dere]{20} [Generation]{18,19} [wird]{17} [keis]{16} [Zeiche]{21} [gää]{17}!»",
  "MRK.8.13": "Und{1} [er hät]{2} [si]{3} [la staa]{2}, [isch]{5} [wider]{4} [iigstige]{5} [und isch]{6} [uf]{7,8} [di ander Siite]{9} [gfahre]{6}.",
  "MRK.8.14": "Und{1} [si händ vergässe]{2}, [Brot]{4} [mitznäh]{3}, und{5} [usser]{6,7} [eim]{8} [Brot]{9} [händ si]{11} [keis]{10} [bi]{12} [sich]{13} [im]{14,15} [Boot]{16} [ghaa]{11}.",
  "MRK.8.15": "Und{1} [er hät]{2} [si]{3} [gwarnt]{2} [und gseit]{4}: «[Lueged]{5}, [hüeted öi]{6} [vor]{7} [em]{8} [Suurteig]{9} [vo de]{10} [Pharisäer]{11} und{12} [vor em]{13} [Suurteig]{14} [vom Herodes]{15}!»",
- "MRK.8.16": "Und{1} [si händ]{2} [mitenand]{3,4} [überleit]{2}, [dass]{5} [si]{8} [kei]{7} [Brot]{6} [hebed]{8}.",
- "MRK.8.17": "Und{1} [er hät s gmerkt]{2} [und seit]{3} [zu ine]{4}: «[Wieso]{5} [überlegged ir]{6}, [dass]{7} [ir]{10} [kei]{9} [Brot]{8} [händ]{10}? [Begriifed ir]{12} [immer no nöd]{11} [und verstönd ir]{14} [nöd]{13}? [Händ ir]{16} [öies]{19} [Herz]{17,18} [verhärtet]{15}?",
+ "MRK.8.16": "Und{1} [si händ]{2} [mitenand]{3,4} [überleit]{2}, [dass]{5} [si]{8} [keis]{7} [Brot]{6} [hebed]{8}.",
+ "MRK.8.17": "Und{1} [er hät s gmerkt]{2} [und seit]{3} [zu ine]{4}: «[Wieso]{5} [überlegged ir]{6}, [dass]{7} [ir]{10} [keis]{9} [Brot]{8} [händ]{10}? [Begriifed ir]{12} [immer no nöd]{11} [und verstönd ir]{14} [nöd]{13}? [Händ ir]{16} [öies]{19} [Herz]{17,18} [verhärtet]{15}?",
  "MRK.8.18": "[Ir händ]{2} [Auge]{1} und [gsehnd]{4} [nöd]{3}, und{5} [ir händ]{7} [Ohre]{6} und [ghöred]{9} [nöd]{8}? Und{10} [erinnered ir öi]{12} [nöd]{11},",
  "MRK.8.19": "[wo]{1} [ich]{5} [di]{2} [föif]{3} [Brot]{4} [für]{6} [di]{7} [Föiftuusig]{8} [broche han]{5}: [Wie vil]{9} [Chörb]{10} [voll]{12} [Bröcke]{11} [händ ir ufgläse]{13}?» [Si säged]{14} [zuen em]{15}: «[Zwölf]{16}.»",
  "MRK.8.20": "«Und{2} [wo]{1} [di]{3} [sibe]{4} [für]{5} [di]{6} [Viertuusig]{7}: [Wie vil]{8} [Chörb]{9} [voll]{10} [Bröcke]{11} [händ ir ufgläse]{12}?» Und{13} [si säged]{14} [zuen em]{15}: «[Sibe]{16}.»",
@@ -519,7 +519,7 @@ DEC_GSW = [
  ("MRK.9.42", "en grosse Mülistei", "interpretive", "μύλος ὀνικὸς", "en Esel-Mülistei", None, "De schwär Stei vo ere Müli, won en Esel dräht."),
  ("MRK.9.43", "Höll", "traditional", "γέενναν", "Gehenna", None, "γέεννα: s Hinnomtal bi Jerusalem, Bild für de Ort vom Gricht."),
  ("MRK.9.49", "mit Füür", "literal", "πυρὶ ἁλισθήσεται", None, None, "Schwär z verstaa; erwoge wärded Lüüterig dur Liide, Opfersalz ([[LEV.2.13]]) oder s Gricht."),
- ("MRK.9.50", "chönd ir", "adapted", "ἀρτύσετε", "wärded ir", None, "D Mundart hät kei Futur; «chönd» trifft de Sinn vo de Frag."),
+ ("MRK.9.50", "chönd ir", "adapted", "ἀρτύσετε", "wärded ir", None, "D Mundart hät keis Futur; «chönd» trifft de Sinn vo de Frag."),
  ("MRK.10.2", "entlaa", "literal", "ἀπολῦσαι", None, ["sich la scheide vo"], "Rächtssprach: De Maa hät d Frau mit emne Scheidigsbrief entlaa ([[DEU.24.1]])."),
  ("MRK.10.8", "ei Fleisch sii", "literal", "σάρκα μίαν", "zu eim Fleisch", ["ei Liib"], "Zitat us [[GEN.2.24]]."),
  ("MRK.10.15", "wien es Chind", "interpretive", "ὡς παιδίον", None, None, "Offe: wien es Chind öppis aanimmt, oder wie me es Chind aanimmt."),
@@ -576,7 +576,7 @@ ALTS = [
    "Nach de automatische Zueornig läsed de Sinaiticus, de Alexandrinus und de Vaticanus «halte», de Bezae, de Washingtonianus und 𝔓45 «ufrichte» (𝔓45 zum Teil ergänzt)."]),
  ("VAR-SBLGNTAPP-MRK-007-015-03:R2", "MRK.7.15", "was den Menschen unrein macht.»", "was den Menschen unrein macht. Wenn jemand Ohren hat zu hören, der höre!»",
   "macht de Mänsch unrein.»", "macht de Mänsch unrein. Wär Ohre hät zum Lose, dä söll lose!»", "gering",
-  "Der Zusatz bildet den Vers [[MRK.7.16]] der KJV-Zählung; im SBLGNT fehlt er, deshalb hat [[MRK.7.16]] hier keinen Übersetzungstext.", "De Zuesatz isch de Vers [[MRK.7.16]] (KJV-Zellig); im SBLGNT fehlt er, drum hät [[MRK.7.16]] da kei Text.",
+  "Der Zusatz bildet den Vers [[MRK.7.16]] der KJV-Zählung; im SBLGNT fehlt er, deshalb hat [[MRK.7.16]] hier keinen Übersetzungstext.", "De Zuesatz isch de Vers [[MRK.7.16]] (KJV-Zellig); im SBLGNT fehlt er, drum hät [[MRK.7.16]] da kein Text.",
   {"R1": [("ἄνθρωπον", "(ohne Vers 16)", "SBLGNT, WH, NA28")], "R2": [("ἄνθρωπον. Εἴ τις ἔχει ὦτα ἀκούειν ἀκουέτω", "Wenn jemand Ohren hat zu hören, der höre!", "Treg, RP")]},
   {"R1": [("ἄνθρωπον", "(ohni Vers 16)", None)], "R2": [("… Εἴ τις ἔχει ὦτα ἀκούειν ἀκουέτω", "Wär Ohre hät zum Lose, dä söll lose!", None)]},
   ["Der Satz steht bei Markus auch in [[MRK.4.9]] und [[MRK.4.23]] und kann von dort als passender Abschluss übernommen worden sein; umgekehrt kann er versehentlich ausgefallen sein.", COLL_NOTE],
@@ -817,7 +817,7 @@ NOTES_GSW = ["KI-Entwurf ohni fachlichi Prüefig.", ("D Mundart isch no nöd vo 
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel («Jesus», «de Johannes»); Perfekt statt Präteritum, s historisch Präsens vom Markus bliibt; «wo» als Relativwort; "
-  "kei Genitiv («s Riich vo Gott»); «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de Urtext bruucht (göttlichs Passiv); "
+  "kein Genitiv («s Riich vo Gott»); «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de Urtext bruucht (göttlichs Passiv); "
   "εὐθύς meischtens «grad»."),
              ("Vers ohni SBLGNT-Text: [[MRK.7.16]], [[MRK.9.44]] und [[MRK.9.46]] (KJV-Zellig) stönd nöd im SBLGNT und händ drum "
               "kei Text; ire Wortluut us andere Usgabe staat bi de Alternative zu [[MRK.7.15]], [[MRK.9.43]] und [[MRK.9.45]]."),

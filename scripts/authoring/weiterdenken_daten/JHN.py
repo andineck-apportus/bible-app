@@ -211,7 +211,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0049", "subject": "TU-JHN-005-001-009", "order": 1,
      "question_de": "Warum fragt Jesus einen, der seit achtunddreissig Jahren krank ist, ob er gesund werden will?",
      "note_de": "Der Mann antwortet nicht mit Ja, sondern damit, dass er keinen Menschen hat ([[JHN.5.6-JHN.5.7]]).",
-     "gsw": {"question_de": "Wieso fröget Jesus eine, wo sit achtedriissg Jahr chrank isch, öb er gsund wärde well?", "note_de": "De Maa antwortet nöd mit Ja, sondern dermit, dass er kei Mänsch hät ([[JHN.5.6-JHN.5.7]])."}},
+     "gsw": {"question_de": "Wieso fröget Jesus eine, wo sit achtedriissg Jahr chrank isch, öb er gsund wärde well?", "note_de": "De Maa antwortet nöd mit Ja, sondern dermit, dass er kein Mänsch hät ([[JHN.5.6-JHN.5.7]])."}},
     {"id": "REFL-JHN-0050", "subject": "TU-JHN-005-001-009", "order": 2,
      "question_de": "«Ich habe keinen Menschen»: Wer fehlt Menschen, die lange warten?",
      "gsw": {"question_de": "«Ich han kei Mänsch»: Wär fehlt Mänsche, wo lang warted?"}},
@@ -505,7 +505,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0122", "subject": "TU-JHN-010-040-042", "order": 1,
      "question_de": "Johannes hat kein Zeichen getan – und doch glauben die Leute seinem Wort: Was macht ein Zeugnis glaubwürdig?",
      "note_de": "«Johannes hat zwar kein Zeichen getan, aber alles, was Johannes über diesen gesagt hat, war wahr» ([[JHN.10.41]]).",
-     "gsw": {"question_de": "De Johannes hät kei Zeiche gmacht – und glich glaubed d Lüüt sim Wort: Was macht es Züügnis glaubwürdig?", "note_de": "«De Johannes hät zwar kei Zeiche gmacht, aber alles, was de Johannes über dä gseit hät, isch wahr gsii» ([[JHN.10.41]])."}},
+     "gsw": {"question_de": "De Johannes hät keis Zeiche gmacht – und glich glaubed d Lüüt sim Wort: Was macht es Züügnis glaubwürdig?", "note_de": "«De Johannes hät zwar keis Zeiche gmacht, aber alles, was de Johannes über dä gseit hät, isch wahr gsii» ([[JHN.10.41]])."}},
     {"id": "REFL-JHN-0123", "subject": "TU-JHN-010-040-042", "order": 2,
      "question_de": "Warum geht Jesus gerade an den Ort zurück, wo Johannes zuerst getauft hatte?",
      "gsw": {"question_de": "Wieso gaat Jesus grad a de Ort zrugg, wo de Johannes zerscht tauft hät?"}},
@@ -888,7 +888,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0215", "subject": "TU-JHN-019-013-016", "order": 1,
      "question_de": "«Wir haben keinen König ausser dem Kaiser» – was bedeutet dieser Satz im Mund der Hohepriester?",
      "note_de": "Pilatus hatte gefragt: «Euren König soll ich kreuzigen?» ([[JHN.19.15]])",
-     "gsw": {"question_de": "«Mir händ kei Chönig usser em Kaiser» – was bedüütet dä Satz im Muul vo de Hoheprieschter?", "note_de": "De Pilatus hät gfröget: «Öie Chönig söll ich chrüüzige?» ([[JHN.19.15]])"}},
+     "gsw": {"question_de": "«Mir händ kein Chönig usser em Kaiser» – was bedüütet dä Satz im Muul vo de Hoheprieschter?", "note_de": "De Pilatus hät gfröget: «Öie Chönig söll ich chrüüzige?» ([[JHN.19.15]])"}},
     {"id": "REFL-JHN-0216", "subject": "TU-JHN-019-013-016", "order": 2,
      "question_de": "Der Erzähler nennt Ort und Stunde genau: Warum?",
      "gsw": {"question_de": "De Verzeller nännt Ort und Stund gnau: Wieso?"}},
@@ -1055,7 +1055,7 @@ RECEPTIONS = [
      },
      "gsw": {
       "period_de": "um 180",
-      "text_de": "De Irenäus vo Lyon schriibt, de Johannes, de Jünger vom Herr, wo a sinere Bruscht gläge isch, heb s Evangelium usegää, won er z Ephesus i de Provinz Asia gläbt hät. Drus isch di verbreitet chirchlich Überliferig zum Verfasser worde; s Buech sälber nännt kei Name ([[JHN.21.24]])."
+      "text_de": "De Irenäus vo Lyon schriibt, de Johannes, de Jünger vom Herr, wo a sinere Bruscht gläge isch, heb s Evangelium usegää, won er z Ephesus i de Provinz Asia gläbt hät. Drus isch di verbreitet chirchlich Überliferig zum Verfasser worde; s Buech sälber nännt kein Name ([[JHN.21.24]])."
      }
     },
     {

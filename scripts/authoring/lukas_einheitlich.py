@@ -168,7 +168,7 @@ MUNDART = {
     "königspaläscht": "chönigspalascht", "königspalääscht": "chönigspalascht", "königswürde": "chönigswürde",
     "königswürdi": "chönigswürdi", "dreikönigstag": "dreichönigstag", "gottesknächt": "gotteschnächt", "diräkter":
     "direkter", "diräkts": "direkts", "indiräkt": "indirekt", "drüümal": "drümal", "sölled": "söled", "welles":
-    "weles", "sigid": "seiged", "chöntsch": "chönntsch", "kein": "kei", "dem": "däm", "achtzää": "achtzäh", "achzää":
+    "weles", "sigid": "seiged", "chöntsch": "chönntsch", "dem": "däm", "achtzää": "achtzäh", "achzää":
     "achtzäh", "drizää": "drizäh", "föifzää": "füfzäh", "nüünzää": "nüünzäh", "siebezää": "sibezäh", "dezueggää":
     "dezuegää", "mitggää": "mitgää", "zruggzale": "zruggzahle", "heuchler": "hüüchler", "aposchtelgschicht":
     "apostelgschicht", "jaarhundert": "jahrhundert", "jaarzähnt": "jahrzähnt", "tämpelbezirk": "tempelbezirk",
@@ -237,7 +237,7 @@ def _flach(x):
 # Imperativ «häb» (von «haa») in festen Wendungen; scripts/mundart.py meldet «häb» als Konjunktiv (-> «heb»).
 # Auszeichnungsfest ([Häb]{3} [kei Angscht]{4,5}). Dazu englische Buchtitel mit Genitiv-Apostroph («Luke's Gospel»), die
 # das Apostroph-Muster (Regel 1.11) sonst meldet.
-FEHLALARM = re.compile(r"\b([Hh])äb(?=(?:\]\{[^}]*\})?\s+\[?(?:kei|keis|keini|Erbarme|Geduld|Sorg|Acht|Vertroue|Muet)\b)")
+FEHLALARM = re.compile(r"\b([Hh])äb(?=(?:\]\{[^}]*\})?\s+\[?(?:kei|kein|keis|keini|Erbarme|Geduld|Sorg|Acht|Vertroue|Muet)\b)")
 FEHLALARM_TITEL = re.compile(r"\b(Luke|Mark|Matthew|John)['’]s (?=Gospel\b)")
 # Datensatz-IDs im Text (FIND-LUK-0008): «FIND» ist kein Mundartwort (Wortliste: «find» -> «fiind»).
 FEHLALARM_ID = re.compile(r"\b[A-Z]{2,}(?:-[A-Z0-9]+)+\b")
