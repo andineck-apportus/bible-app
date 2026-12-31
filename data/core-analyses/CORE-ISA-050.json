@@ -63,7 +63,7 @@
         "ISA.53.6",
         "ISA.53.11"
        ],
-       "role": "50,1"
+       "role": "in den Kapiteln 50 und 53: 50,1"
       },
       {
        "word": "vertrauen",
@@ -196,7 +196,7 @@
  "basis": [
   {
    "record": "CORE-ISA-050-001-003",
-   "fingerprint": "3cac6536440d9bd3"
+   "fingerprint": "e82788644512bd33"
   },
   {
    "record": "CORE-ISA-050-004-011",
@@ -214,7 +214,8 @@
   "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
   "summary_de": "Beide Abschnitte, die Fragen JHWHs, die Rede des Ungenannten und der Aufruf sind enthalten.",
   "changes_de": [
-   "Kernaussage, Kurzsatz, Momente und Zusammenfassung: Fragen aus 50,2 als Fragen; Bezug von «ihrer Schuld» eindeutig."
+   "Kernaussage, Kurzsatz, Momente und Zusammenfassung: Fragen aus 50,2 als Fragen; Bezug von «ihrer Schuld» eindeutig.",
+   "Nach der Prüfung: Geltungsbereich oder Stellenliste eines Leitworts ergänzt; Aussagen unverändert."
   ]
  },
  "revision_log": [
@@ -222,6 +223,138 @@
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "JHWH ruft – einer hört – Aufruf",
+       "range": "ISA.50.1-ISA.50.11",
+       "elements": [
+        {
+         "label": "JHWH fragt nach dem Scheidebrief; er hat gerufen, und niemand hat geantwortet",
+         "ref": "ISA.50.1-ISA.50.3",
+         "role": "JHWH ruft"
+        },
+        {
+         "label": "Einer hört wie Schüler und hat seinen Rücken denen hingehalten, die schlugen; der Herr JHWH hilft ihm",
+         "ref": "ISA.50.4-ISA.50.9",
+         "role": "einer hört",
+         "child": "s2"
+        },
+        {
+         "label": "Wer in Finsternis geht, soll vertrauen; wer ein Feuer anzündet, geht in die eigene Flamme",
+         "ref": "ISA.50.10-ISA.50.11",
+         "role": "Aufruf"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "der Herr JHWH",
+          "refs": [
+           "ISA.50.4",
+           "ISA.50.5",
+           "ISA.50.7",
+           "ISA.50.9"
+          ],
+          "role": "50,4.5.7.9"
+         },
+         {
+          "word": "Schuld",
+          "refs": [
+           "ISA.50.1",
+           "ISA.53.5",
+           "ISA.53.6",
+           "ISA.53.11"
+          ],
+          "role": "50,1"
+         },
+         {
+          "word": "vertrauen",
+          "refs": [
+           "ISA.12.2",
+           "ISA.26.3",
+           "ISA.26.4",
+           "ISA.30.12",
+           "ISA.30.15",
+           "ISA.31.1",
+           "ISA.36.4",
+           "ISA.36.5",
+           "ISA.36.6",
+           "ISA.36.7",
+           "ISA.36.9",
+           "ISA.36.15",
+           "ISA.37.10",
+           "ISA.42.17",
+           "ISA.47.10",
+           "ISA.50.10",
+           "ISA.59.4"
+          ],
+          "role": "50,10"
+         }
+        ],
+        "modality": [
+         {
+          "refs": [
+           "ISA.50.1-ISA.50.2",
+           "ISA.50.8-ISA.50.9"
+          ],
+          "kind": "Frage"
+         },
+         {
+          "refs": [
+           "ISA.50.4-ISA.50.6"
+          ],
+          "kind": "Rückblick"
+         },
+         {
+          "refs": [
+           "ISA.50.10"
+          ],
+          "kind": "Aufforderung"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ISA.50.4",
+          "note": "Wer «ich» sagt, nennt der Text nicht; in 50,10 ist vom Knecht JHWHs die Rede."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "ISA.49.14",
+          "kind": "Bezug",
+          "note": "Dort sagt Zion, JHWH habe sie verlassen."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "nicht antworten ↔ hören",
+       "range": "ISA.50.2-ISA.50.5",
+       "elements": [
+        {
+         "label": "Niemand war da, niemand hat geantwortet",
+         "ref": "ISA.50.2",
+         "role": "nicht antworten"
+        },
+        {
+         "label": "Er weckt mir das Ohr, damit ich höre wie Schüler",
+         "ref": "ISA.50.4-ISA.50.5",
+         "role": "hören"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    },
     "core_de": "JHWH hat gerufen, und niemand hat geantwortet; er fragt, ob seine Hand zu kurz ist, um loszukaufen. Einer, den der Text nicht nennt, hört wie ein Schüler und ist geschlagen worden; der Herr JHWH hilft ihm. Wer in Finsternis geht, soll auf JHWH vertrauen.",
     "gist_de": "JHWH hat gerufen, und niemand hat geantwortet. Einer, den der Text nicht nennt, ist geschlagen worden, und der Herr JHWH hilft ihm. Wer in Finsternis geht, soll auf den Namen JHWHs vertrauen.",
     "moments": [
