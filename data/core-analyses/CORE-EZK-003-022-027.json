@@ -62,7 +62,7 @@
         "EZK.3.22",
         "EZK.3.24-EZK.3.27"
        ],
-       "note": "Die Rede geht in Kapitel 4 weiter."
+       "note": "In 3,22 sagt der Text nur «er»; dass JHWH redet, zeigt der Zusammenhang. Die Rede geht in Kapitel 4 weiter."
       },
       {
        "who": "FIG-EZECHIEL",
@@ -156,9 +156,131 @@
    "fingerprint": "73f49d22c994b21c"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Struktur, Textart, Sprecher, Weggelassenes und Zusammenfassung Vers für Vers gegen den übersetzten Text geprüft, Leitwörter am hebräischen Text nachgeschlagen. Hochdeutsch und Züritüütsch in einem eigenen Durchgang sprachlich gelesen. Wer die Stricke anlegt, bleibt offen.",
+  "changes_de": [
+   "Sprecher: vermerkt, dass 3,22 nur «er» sagt",
+   "Zusammenfassung: «dort will er mit ihm reden» (3,22) ergänzt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Ebene – Erscheinung – Haus – Verstummen",
+       "range": "EZK.3.22-EZK.3.27",
+       "elements": [
+        {
+         "label": "Die Hand JHWHs kommt über Hesekiel; er soll in die Ebene hinausgehen",
+         "ref": "EZK.3.22",
+         "role": "Auftrag"
+        },
+        {
+         "label": "Dort steht die Herrlichkeit JHWHs wie am Strom Kebar; er fällt auf sein Gesicht",
+         "ref": "EZK.3.23",
+         "role": "Erscheinung"
+        },
+        {
+         "label": "Ein Geist stellt ihn auf die Füsse; er soll sich in seinem Haus einschliessen",
+         "ref": "EZK.3.24",
+         "role": "Auftrag"
+        },
+        {
+         "label": "Man wird ihm Stricke anlegen, und er wird nicht unter sie hinausgehen",
+         "ref": "EZK.3.25",
+         "role": "Ankündigung"
+        },
+        {
+         "label": "Verstummen und reden",
+         "ref": "EZK.3.26-EZK.3.27",
+         "role": "Ankündigung",
+         "child": "s2"
+        },
+        {
+         "label": "Wer hört, soll hören, und wer es bleiben lässt, soll es bleiben lassen, denn sie sind ein widerspenstiges Haus",
+         "ref": "EZK.3.27",
+         "role": "Schluss"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-EZECHIEL",
+          "refs": [
+           "EZK.3.22",
+           "EZK.3.24-EZK.3.27"
+          ],
+          "note": "Die Rede geht in Kapitel 4 weiter."
+         },
+         {
+          "who": "FIG-EZECHIEL",
+          "to": "Leser",
+          "refs": [
+           "EZK.3.23"
+          ],
+          "note": "erzählt in der Ich-Form"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "EZK.3.25",
+          "note": "Wer die Stricke anlegt, sagt der Text hier nicht; in [[EZK.4.8]] ist es JHWH."
+         },
+         {
+          "ref": "EZK.3.22",
+          "note": "Welche Ebene gemeint ist, sagt der Text nicht."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "EZK.1.28",
+          "kind": "Rückverweis",
+          "note": "Der Text verweist selbst auf die Herrlichkeit am Strom Kebar."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "condition",
+       "subtype": "stumm ↔ JHWH redet",
+       "range": "EZK.3.26-EZK.3.27",
+       "elements": [
+        {
+         "label": "JHWH wird Hesekiels Zunge am Gaumen kleben lassen → er wird verstummen und keiner sein, der zurechtweist",
+         "ref": "EZK.3.26",
+         "role": "Verstummen"
+        },
+        {
+         "label": "JHWH redet mit ihm → JHWH öffnet ihm den Mund, und er soll sagen: «So spricht der Herr JHWH»",
+         "ref": "EZK.3.27",
+         "role": "Reden"
+        }
+       ],
+       "visual": "switch",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
