@@ -404,6 +404,9 @@ PROPHETENREGELN = (   # entschieden am 2026-12-31, weil Jesaja, Jeremia und Hese
     "שָׂרִים: im Dienst eines Königs «Beamte» / «Beamte» wie [[2KI.24.12]] und [[2KI.24.14]]; wo sie selbst herrschen oder als Rang neben Königen stehen, «Fürsten» / «Fürschte» wie [[PSA.148.11]]. Entscheid beim ersten Vorkommen je Kapitel mit der anderen Möglichkeit.",
     "רָעָב: in der Reihe mit Schwert und Pest und als Todesursache «Hunger» / «Hunger» («Schwert, Hunger und Pest»); als Ereignis, das über ein Land kommt, «Hungersnot» / «Hungersnot» wie [[2KI.25.3]].",
     "נְאֻם־יהוה «Spruch JHWHs»: mitten in einem Satzteil zwischen Gedankenstrichen wie [[OBA.1.8]] und [[GEN.22.16]]; an der Grenze zweier Satzteile und am Schluss mit Komma wie [[1SA.2.30]] und [[2KI.19.33]].",
+    "זוֹנָה: «Prostituierte» / «Prostituierti», wo eine Frau gemeint ist, die davon lebt, auch im Vergleich («wie eine Prostituierte»), wie [[JOS.2.1]] und [[PRO.23.27]]; «Hure» / «Huer», wo eine Stadt oder ein Volk so genannt wird, wie [[JER.3.3]] und [[REV.17.1]]. "
+    "זָנָה «huren» / «huere, ghueret»; das Hauptwort heisst in beiden Sprachen «Hurerei». Nicht abschwächen, nicht verstärken.",
+    "Stammbaum: Das Buch in `app/lesefluss/welt.js` in `PROPHET` eintragen (Buch → Prophet) und in `KOENIG_KAP` den König je Kapitel, wo der Text ihn nennt; Regel in docs/LESEFLUSS.md. Sonst fällt der Bedienungstest «jeder Mensch steht in seiner Zeit» durch.",
 )
 LEITUNG = "Bibelübersetzung durchführen"   # Name der leitenden Sitzung; sie vergibt die Aufträge (docs/UEBERSETZEN.md, «Wer was macht»)
 

@@ -1,0 +1,190 @@
+{
+ "id": "CORE-JER-026-001-006",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JER.26.1-JER.26.6",
+ "target": "TU-JER-026-001-006",
+ "core_de": "Jeremia soll im Vorhof des Hauses JHWHs alle Worte reden, die JHWH ihm befohlen hat. Vielleicht, sagt JHWH, hören die Leute aus den Städten Judas und kehren um, dann reut ihn das Unheil, das er plant; hören sie nicht, macht er das Haus wie Schilo und die Stadt zum Fluch für alle Nationen der Erde.",
+ "gist_de": "Jeremia soll im Vorhof des Hauses JHWHs alle Worte JHWHs reden. Vielleicht, sagt JHWH, hören die Leute und kehren um, dann reut ihn das Unheil; hören sie nicht, macht er «dieses Haus wie Schilo» und die Stadt zum Fluch für alle Nationen.",
+ "mode": "prophecy",
+ "voice": {
+  "speaker": "FIG-GOTT",
+  "addressee": "FIG-JEREMIA"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Zeit – Auftrag – Bedingungen",
+    "range": "JER.26.1-JER.26.6",
+    "elements": [
+     {
+      "label": "Am Anfang der Königsherrschaft Jojakims, des Sohnes Joschijas, kommt dieses Wort von JHWH",
+      "ref": "JER.26.1",
+      "role": "Zeit"
+     },
+     {
+      "label": "Im Vorhof des Hauses JHWHs zu allen Städten Judas alle Worte reden: «Nimm kein Wort weg!»",
+      "ref": "JER.26.2",
+      "role": "Auftrag"
+     },
+     {
+      "label": "Was JHWH tut, wenn die Leute hören, und was, wenn sie nicht hören",
+      "ref": "JER.26.3-JER.26.6",
+      "role": "zwei Möglichkeiten",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-JEREMIA",
+       "refs": [
+        "JER.26.2-JER.26.6"
+       ],
+       "note": "Den Namen Jeremia nennt der Text erst in [[JER.26.7]]."
+      },
+      {
+       "who": "JHWH durch Jeremia",
+       "to": "die Leute aus den Städten Judas («ihr»)",
+       "refs": [
+        "JER.26.4-JER.26.6"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "kind": "Möglichkeit",
+       "ref": "JER.26.3",
+       "note": "«Vielleicht»: Ob sie hören, bleibt offen."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "hören",
+       "refs": [
+        "JER.26.3",
+        "JER.26.4",
+        "JER.26.5",
+        "JER.26.13"
+       ],
+       "role": "steht in beiden Bedingungen; in [[JER.26.13]] ruft Jeremia dazu auf"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "JER.7.1-JER.7.15",
+       "kind": "ähnliche Rede",
+       "note": "Auch dort soll Jeremia beim Haus JHWHs reden, und auch dort soll es dem Haus gehen wie Schilo ([[JER.7.14]])."
+      },
+      {
+       "ref": "JER.18.7-JER.18.8",
+       "kind": "ähnlicher Satz",
+       "note": "Dort steht als Regel: Kehrt eine Nation von ihrer Bosheit um, reut JHWH das Unheil, das er ihr anzutun geplant hat."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "hören → es reut JHWH; nicht hören → das Haus wie Schilo",
+    "range": "JER.26.3-JER.26.6",
+    "elements": [
+     {
+      "label": "Die Leute hören vielleicht und kehren um, jeder von seinem bösen Weg → JHWH reut das Unheil, das er ihnen wegen der Bosheit ihrer Taten anzutun plant",
+      "ref": "JER.26.3",
+      "role": "erste Möglichkeit"
+     },
+     {
+      "label": "Die Leute hören nicht auf JHWH, leben nicht nach seiner Weisung und hören nicht auf die Propheten → JHWH macht das Haus wie Schilo und die Stadt zum Fluch für alle Nationen der Erde",
+      "ref": "JER.26.4-JER.26.6",
+      "role": "zweite Möglichkeit"
+     }
+    ],
+    "features": {
+     "pattern_break": [
+      {
+       "ref": "JER.26.5",
+       "note": "Mitten im Bedingungssatz steht, was schon geschehen ist: Früh und immer wieder hat JHWH die Propheten gesandt, aber die Leute haben nicht gehört."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JER.26.1-JER.26.2",
+   "text_de": "Am Anfang der Königsherrschaft Jojakims soll Jeremia im Vorhof des Hauses JHWHs zu allen Städten Judas reden und kein Wort wegnehmen.",
+   "reason_de": "Auftrag, Zeit und Schauplatz (Kriterien 2 und 3).",
+   "keywords": [
+    "Stell dich in den Vorhof des Hauses JHWHs",
+    "Nimm kein Wort weg"
+   ]
+  },
+  {
+   "reference": "JER.26.3",
+   "text_de": "JHWH sagt: Vielleicht hören die Leute aus den Städten Judas und kehren um, jeder von seinem bösen Weg; dann reut ihn das Unheil, das er ihnen anzutun plant.",
+   "reason_de": "Wozu Jeremia reden soll; trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "Vielleicht hören sie und kehren um",
+    "Dann reut mich das Unheil"
+   ]
+  },
+  {
+   "reference": "JER.26.4-JER.26.6",
+   "text_de": "Wenn die Leute nicht auf JHWH hören, nicht nach seiner Weisung leben und nicht auf die Propheten hören, macht JHWH das Haus wie Schilo und die Stadt zum Fluch für alle Nationen der Erde.",
+   "reason_de": "Bedingung und Folge, Erkennungsmoment (Kriterien 1 und 4).",
+   "keywords": [
+    "Wenn ihr nicht auf mich hört",
+    "dann mache ich dieses Haus wie Schilo",
+    "zum Fluch für alle Nationen der Erde"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Joschija, der Vater Jojakims ([[JER.26.1]]) – Nebenangabe; nur in der Struktur",
+  "Dass JHWH den Leuten seine Weisung vorgelegt hat ([[JER.26.4]]) – Nebensatz zur Weisung"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-JEREMIA"
+ ],
+ "places": [
+  "FIG-ORT-TEMPEL-SALOMOS",
+  "FIG-ORT-SCHILO"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JER.26.1-JER.26.6",
+   "fingerprint": "3030632974f8b0bb"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Auftrag, Zeitangabe, beide Möglichkeiten und ihre Folgen am Text 26,1–6 geprüft; «hören» am hebräischen Wort, 7,1–15 und 18,7–8 nachgeschlagen. Zusammenfassung Hochdeutsch und Züritüütsch in einem eigenen Durchgang gelesen.",
+  "changes_de": [
+   "Kernaussage und Kurzfassung: «Vielleicht …» sagt JHWH zu Jeremia (26,3); vorher las es sich als Inhalt der Rede, die Jeremia halten soll. In beiden Sprachen.",
+   "Momente, Struktur und Zusammenfassung: «die Leute» genannt statt «sie» ohne Bezug.",
+   "Verweis auf 7,1–15: Auch dort steht ein Auftrag, kein Bericht.",
+   "Weggelassenes: die vorgelegte Weisung (26,4) ergänzt."
+  ]
+ }
+}
