@@ -54,6 +54,16 @@ for kap in range(1, 5):
 # 4b. Ist ein Teil eines Buchs reserviert, wird der andere nicht vergeben
 assert not any(b == "GEN" for k in auftrag.auftraege("at", {("GEN", 1)}) for b, _ in k)
 
+# 4c. Klagelieder wartet auf Jeremia und geht mit dessen zweitem Teil mit; ein Auftrag wartet nicht auf seine eigenen Kapitel
+echt4 = auftrag.uebersetzt
+try:
+    auftrag.uebersetzt = lambda: set()
+    assert auftrag.wartet([("LAM", 1)]) == ["JER"] and auftrag.wartet([("JER", 29), ("LAM", 1)]) == ["JER"]
+    auftrag.uebersetzt = lambda: {("JER", c) for c in range(1, 29)}
+    assert auftrag.wartet([("JER", c) for c in range(29, 53)] + [("LAM", 1)]) == []
+finally:
+    auftrag.uebersetzt = echt4
+
 # 5. Fehler werden gesammelt gemeldet: fehlender Vers, nicht zugeordnetes Wort, ß, unbeurteilte strittige Stelle, falscher Abschnitt, Tippfehler im Feldnamen
 def meldungen(k, de):
     with tempfile.TemporaryDirectory() as t:
