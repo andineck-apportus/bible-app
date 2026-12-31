@@ -8,6 +8,7 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 Texte unter `/api/v1/` und ein Skript zum Einbinden sind da ([SCHNITTSTELLE.md](SCHNITTSTELLE.md)). Noch zu tun:
 - **Zakkai** beim Testen mit der Schnittstelle vergleichen lassen, als eigene Aufgabe in dessen Repo; die Schritte stehen in der Anleitung. Die CLS-Website ist umgestellt (v1.55).
 - **App-Test «Buchgrenze»:** Beim ersten Lauf von v1.56 auf GitHub führte die Pfeiltaste nach links bei `#/LUK/1` nicht zu `#/MRK/16`. Die Ursache ist offen: Weder ein sehr langsamer Rechner noch ein verspäteter Eintrag der Leseposition (`track()`) erzeugen den Fehler; er trat in 106 gezielten Versuchen nie auf. Der Test wartet jetzt auf die Adresse statt auf eine feste Zeit und zeigt bei einem Fehler, ob die Taste ankam und wer die Adresse geändert hat.
+- **App-Test «laden»:** Beim ersten Lauf von v1.65 auf GitHub erschien nach dem Klick auf Markus 4,39 der Reiter «Urtext» nicht innert 8 Sekunden; der zweite Lauf desselben Stands bestand. Die Ursache ist offen: In 48 Versuchen mit vier- bis sechsfach gebremstem Rechner und 8 Läufen des Testteils trat der Fehler nie auf. Der Test sollte bei einem Fehler zeigen, ob der Klick ankam, die Adresse und den Inhalt des Fensters «Kontext».
 - **Prüfung** des Fensters auf echten Geräten und mit Bildschirmlesern.
 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
