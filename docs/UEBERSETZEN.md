@@ -36,14 +36,14 @@ claude --worktree uebersetzen-ezk --name uebersetzen-ezk --permission-mode auto 
 
 ### Reihenfolge
 
-Stand 2026-12-31, 16 Uhr; massgebend ist immer `auftrag.py stand`. Fertig sind 51 von 66 Büchern: das ganze Neue Testament, 1. Mose bis Hohelied, Obadja und Jona.
+Stand 2026-12-31, 16.15 Uhr; massgebend ist immer `auftrag.py stand`. Fertig sind 51 von 66 Büchern: das ganze Neue Testament, 1. Mose bis Hohelied, Obadja und Jona.
 
 | Auftrag | Bücher | Stand | Bemerkung |
 |---|---|---|---|
-| `ISA.1-ISA.66` | Jesaja | in Arbeit (Claude CLI) | 1–37 übersetzt, 1–9 gegengelesen |
-| `EZK.1-EZK.48` | Hesekiel | in Arbeit (Claude CLI) | 1–8 übersetzt |
+| `ISA.1-ISA.66` | Jesaja | in Arbeit (Claude CLI) | Text fertig und gegengelesen, Zusammenfassungen ab 38 fehlen |
+| `EZK.1-EZK.48` | Hesekiel | in Arbeit (Claude CLI) | 1–30 übersetzt |
 | `DAN.1-MAL.4` | Daniel bis Maleachi, ohne Obadja und Jona | in Arbeit (Claude CLI) | jedes Buch kommt einzeln auf `main` |
-| `JER.29-LAM.5` | Jeremia 29–52, Klagelieder | als Nächstes | Jeremia 1–28 ist auf `main` (v1.61) |
+| `JER.29-LAM.5` | Jeremia 29–52, Klagelieder | in Arbeit (Claude CLI) | Jeremia 1–28 ist auf `main` (v1.61); die App zeigt Jeremia erst mit Kapitel 52 |
 
 ### Die leitende Sitzung wechseln
 
