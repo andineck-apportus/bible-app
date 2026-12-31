@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.60 — 2026-12-31 — Eine geöffnete Stelle bleibt an ihrem Platz
+
+- **Behoben: Eine frisch geöffnete Adresse wie `#/GEN/1,31` landete manchmal beim Vers davor.** Kam die Schrift erst nach dem Sprung an, brach der Text neu um, und die App hielt das Nachrücken des Browsers für eigenes Scrollen. In Browsern, die nicht selbst nachrücken (`overflow-anchor`), rutschte die Stelle sogar um ganze Bildschirme weg, auch bei ganzen Kapiteln.
+- **Jetzt** rückt die angesteuerte Stelle nach jedem neuen Umbruch wieder an ihren Platz, bis man selbst scrollt. Das gilt auch für Links aus anderen Programmen, die mehrere Verse öffnen.
+- Nachgestellt mit verspäteter Schrift: 60 Aufrufe (10 Stellen, drei Bildschirmgrössen, mit und ohne Nachrücken), vorher 47 falsch, jetzt keiner. Neue Prüfung «landen» im App-Test. Geprüft in Chromium, nicht auf echten Geräten.
+
 ## v1.59 — 2026-12-31 — Verweise anderer Bücher auf die Psalmen berichtigt
 
 - **Sieben falsche Versangaben berichtigt,** alle nach hebräischer Zählung gesetzt: bei Psalmen mit Überschrift liegt sie einen Vers höher als die Zählung der App. Betroffen waren Entscheide, Hintergrund, Weiterdenken und eine Kernanalyse zu [[MAT.5.3]], [[MAT.5.35]], [[MAT.6.5]], [[MAT.27.46]], [[MRK.15.34]], [[LUK.1.69]] und [[JHN.19.23-JHN.19.24]], zum Beispiel [[PSA.22.1]] statt Vers 2. Beim Hintergrund zu [[MAT.6.5]] stimmt jetzt auch der Vers aus Daniel ([[DAN.6.10]]).
