@@ -117,16 +117,16 @@
    {
     "id": "s2",
     "pattern": "contrast",
-    "subtype": "bei Gott ↔ bei uns",
+    "subtype": "bei Gott ↔ beim Volk",
     "range": "DAN.9.7-DAN.9.10",
     "elements": [
      {
-      "label": "Bei Gott ist die Gerechtigkeit ↔ bei uns ist offene Schande, bei Juda, Jerusalem und ganz Israel, in der Nähe und in der Ferne",
+      "label": "Bei Gott ist die Gerechtigkeit ↔ beim Volk ist offene Schande, bei Juda, Jerusalem und ganz Israel, in der Nähe und in der Ferne",
       "ref": "DAN.9.7-DAN.9.8",
       "role": "Gerechtigkeit"
      },
      {
-      "label": "Bei Gott ist Erbarmen und Vergebung ↔ wir haben uns gegen ihn aufgelehnt und nicht auf seine Stimme gehört",
+      "label": "Bei Gott ist Erbarmen und Vergebung ↔ das Volk hat sich gegen ihn aufgelehnt und nicht auf seine Stimme gehört",
       "ref": "DAN.9.9-DAN.9.10",
       "role": "Erbarmen"
      }
@@ -211,7 +211,7 @@
      "text_forms": [
       {
        "ref": "DAN.9.17",
-       "note": "«um des Herrn willen»: Andere alte Fassungen haben «um deinetwillen, Herr»."
+       "note": "«um des Herrn willen»: Die alte griechische Übersetzung des Theodotion hat «um deinetwillen, Herr», die lateinische Vulgata «um deiner selbst willen»."
       }
      ]
     },
@@ -271,11 +271,229 @@
   "first_asserted_at": "2026-12-31",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bekenntnis, Gegensatz, Unheil und Bitte gegen 9,4–19 geprüft; alles steht als Daniels Rede, die Bitte nicht als Zusage. Leitwörter «hören» und «gerecht, Gerechtigkeit» am Urtext bestätigt. Hochdeutsch und Züritüütsch danach in einem eigenen Durchgang sprachlich gelesen.",
+  "changes_de": [
+   "Zusammenfassung: Der Satz über Fluch und Eid ist als Daniels Bekenntnis gekennzeichnet; die Begründung mit dem Erbarmen steht wörtlich (9,18), weil «ihrer» und «seines» zweideutig waren (beide Sprachen)",
+   "Aufbau: «bei uns», «wir» ausserhalb eines Zitats → «beim Volk», «das Volk»",
+   "Textform zu 9,17: «andere alte Fassungen» → Theodotion und Vulgata je mit ihrem Wortlaut, nach dem Entscheid beim Vers"
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Anrede – Bekenntnis – Gegensatz – Unheil – Bitte",
+       "range": "DAN.9.4-DAN.9.19",
+       "elements": [
+        {
+         "label": "Daniel betet zu JHWH, dem grossen und gefürchteten Gott, der den Bund und die Treue denen hält, die ihn lieben und seine Gebote halten",
+         "ref": "DAN.9.4",
+         "role": "Anrede"
+        },
+        {
+         "label": "«Wir haben gesündigt»: Sie sind von Gottes Geboten abgewichen und haben nicht auf die Propheten gehört",
+         "ref": "DAN.9.5-DAN.9.6",
+         "role": "Bekenntnis"
+        },
+        {
+         "label": "Daniel stellt Gott und das Volk einander gegenüber",
+         "ref": "DAN.9.7-DAN.9.10",
+         "role": "Gegensatz",
+         "child": "s2"
+        },
+        {
+         "label": "Israel hat die Weisung übertreten, und der Fluch, der in der Weisung des Mose geschrieben steht, ist gekommen",
+         "ref": "DAN.9.11-DAN.9.14",
+         "role": "Unheil",
+         "child": "s3"
+        },
+        {
+         "label": "Daniel bittet für Jerusalem, das Heiligtum und das Volk",
+         "ref": "DAN.9.15-DAN.9.19",
+         "role": "Bitte",
+         "child": "s4"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-DANIEL",
+          "to": "FIG-GOTT",
+          "refs": [
+           "DAN.9.4-DAN.9.19"
+          ],
+          "note": "Ab Vers 9 wechselt das Gebet mehrmals zwischen «du» und «er»."
+         }
+        ],
+        "modality": [
+         {
+          "ref": "DAN.9.16-DAN.9.19",
+          "note": "Bitte, keine Zusage."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "hören",
+          "refs": [
+           "DAN.9.6",
+           "DAN.9.10",
+           "DAN.9.11",
+           "DAN.9.14",
+           "DAN.9.17",
+           "DAN.9.18",
+           "DAN.9.19"
+          ],
+          "role": "dasselbe hebräische Verb: Viermal bekennt Daniel, dass das Volk nicht gehört hat; dreimal bittet er Gott, zu hören"
+         },
+         {
+          "word": "gerecht, Gerechtigkeit",
+          "refs": [
+           "DAN.9.7",
+           "DAN.9.14",
+           "DAN.9.16",
+           "DAN.9.18",
+           "DAN.9.24"
+          ],
+          "role": "verwandte hebräische Wörter: Gerecht ist JHWH; auf eigene gerechte Taten beruft sich Daniel nicht; in 9,24 soll «ewige Gerechtigkeit» gebracht werden"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "NEH.1.5"
+          ],
+          "kind": "fast gleiche Anrede",
+          "note": "Auch Nehemia betet zum grossen und gefürchteten Gott, der den Bund und die Treue hält."
+         },
+         {
+          "refs": [
+           "EZR.9.6-EZR.9.15",
+           "NEH.9.5-NEH.9.37"
+          ],
+          "kind": "ähnliches Gebet",
+          "note": "Auch dort wird die Schuld des Volkes in der Wir-Form bekannt."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "bei Gott ↔ bei uns",
+       "range": "DAN.9.7-DAN.9.10",
+       "elements": [
+        {
+         "label": "Bei Gott ist die Gerechtigkeit ↔ bei uns ist offene Schande, bei Juda, Jerusalem und ganz Israel, in der Nähe und in der Ferne",
+         "ref": "DAN.9.7-DAN.9.8",
+         "role": "Gerechtigkeit"
+        },
+        {
+         "label": "Bei Gott ist Erbarmen und Vergebung ↔ wir haben uns gegen ihn aufgelehnt und nicht auf seine Stimme gehört",
+         "ref": "DAN.9.9-DAN.9.10",
+         "role": "Erbarmen"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "cause",
+       "subtype": "Schuld → Unheil",
+       "range": "DAN.9.11-DAN.9.14",
+       "elements": [
+        {
+         "label": "Ganz Israel hat die Weisung übertreten",
+         "ref": "DAN.9.11",
+         "role": "Schuld"
+        },
+        {
+         "label": "Der Fluch und der Eid aus der Weisung des Mose ergossen sich über das Volk; «denn wir haben gegen ihn gesündigt»",
+         "ref": "DAN.9.11",
+         "role": "Fluch"
+        },
+        {
+         "label": "JHWH hat sein Wort wahr gemacht und ein grosses Unheil über Jerusalem gebracht",
+         "ref": "DAN.9.12",
+         "role": "Unheil"
+        },
+        {
+         "label": "Sie haben JHWH nicht angefleht, um von ihrer Schuld umzukehren; JHWH ist gerecht bei allem, was er getan hat",
+         "ref": "DAN.9.13-DAN.9.14",
+         "role": "Urteil"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "refs": [
+           "DEU.28.15"
+          ],
+          "kind": "gemeinte Weisung",
+          "note": "Dort kündigt Mose Flüche an, wenn das Volk nicht auf die Stimme JHWHs hört."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s4",
+       "pattern": "series",
+       "subtype": "Bitten",
+       "range": "DAN.9.15-DAN.9.19",
+       "elements": [
+        {
+         "label": "Gott hat sein Volk mit starker Hand aus dem Land Ägypten herausgeführt; «wir haben gesündigt, wir haben gefrevelt»",
+         "ref": "DAN.9.15",
+         "role": "Rückblick"
+        },
+        {
+         "label": "Er soll seinen Zorn und seinen Grimm von seiner Stadt Jerusalem abwenden",
+         "ref": "DAN.9.16",
+         "role": "für die Stadt"
+        },
+        {
+         "label": "Er soll auf das Gebet hören und sein Angesicht leuchten lassen über dem verwüsteten Heiligtum",
+         "ref": "DAN.9.17",
+         "role": "für das Heiligtum"
+        },
+        {
+         "label": "Er soll die Augen öffnen und die Verwüstungen sehen, nicht wegen ihrer gerechten Taten, sondern wegen seines grossen Erbarmens",
+         "ref": "DAN.9.18",
+         "role": "Grund: Erbarmen"
+        },
+        {
+         "label": "«Herr, höre! Herr, vergib! Herr, gib acht und handle!» Er soll nicht zögern, denn sein Name ist ausgerufen über seiner Stadt und seinem Volk",
+         "ref": "DAN.9.19",
+         "role": "Grund: sein Name"
+        }
+       ],
+       "features": {
+        "text_forms": [
+         {
+          "ref": "DAN.9.17",
+          "note": "«um des Herrn willen»: Andere alte Fassungen haben «um deinetwillen, Herr»."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    },
     "places": [
      "FIG-ORT-JERUSALEM"
     ]
