@@ -124,7 +124,7 @@
     "features": {
      "speakers": [
       {
-       "who": "ein Prophet, den JHWH schickt",
+       "who": "FIG-PROPHET-AMAZJA",
        "to": "FIG-AMAZJA-JUDA",
        "refs": [
         "2CH.25.15",
@@ -133,7 +133,7 @@
       },
       {
        "who": "FIG-AMAZJA-JUDA",
-       "to": "der Prophet",
+       "to": "FIG-PROPHET-AMAZJA",
        "refs": [
         "2CH.25.16"
        ]
@@ -235,7 +235,8 @@
   "FIG-GOTT",
   "FIG-JOASCH-ISRAEL",
   "FIG-GRUPPE-ISRAEL",
-  "FIG-GRUPPE-EDOM"
+  "FIG-GRUPPE-EDOM",
+  "FIG-PROPHET-AMAZJA"
  ],
  "places": [
   "FIG-ORT-BET-SCHEMESCH",
@@ -251,7 +252,7 @@
    "fingerprint": "e816b728ae63fa5a"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Menschen, Gruppen und Orte verknüpft.",
  "knowledge": {
   "asserted_at": "2026-12-31",
   "first_asserted_at": "2026-12-31",
@@ -302,6 +303,204 @@
       ]
      }
     ]
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "change_de": "Menschen, Gruppen und Orte verknüpft",
+   "previous": {
+    "persons": [
+     "FIG-AMAZJA-JUDA",
+     "FIG-GOTT",
+     "FIG-JOASCH-ISRAEL",
+     "FIG-GRUPPE-ISRAEL",
+     "FIG-GRUPPE-EDOM"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Götter von Seir – Prophet – Herausforderung – Niederlage – Jerusalem",
+       "range": "2CH.25.14-2CH.25.24",
+       "elements": [
+        {
+         "label": "Nach dem Sieg über die Edomiter stellt Amazja die Götter der Leute von Seir für sich als Götter auf, betet sie an und räuchert ihnen",
+         "ref": "2CH.25.14",
+         "role": "Götter von Seir"
+        },
+        {
+         "label": "JHWHs Zorn flammt auf; er schickt einen Propheten, und Amazja weist ihn zurück",
+         "ref": "2CH.25.15-2CH.25.16",
+         "role": "der Prophet",
+         "child": "s2"
+        },
+        {
+         "label": "Amazja hält Rat und lässt Joasch, dem König von Israel, sagen: «Komm, wir wollen einander ins Gesicht sehen!»",
+         "ref": "2CH.25.17",
+         "role": "Herausforderung"
+        },
+        {
+         "label": "Joasch antwortet mit dem Bild vom Dornstrauch und warnt Amazja",
+         "ref": "2CH.25.18-2CH.25.19",
+         "role": "Warnung Joaschs",
+         "child": "s3"
+        },
+        {
+         "label": "Amazja hört nicht darauf; das kommt von Gott, damit er sie ausliefert, weil sie nach den Göttern Edoms gefragt haben",
+         "ref": "2CH.25.20",
+         "role": "Deutung des Erzählers"
+        },
+        {
+         "label": "In Bet-Schemesch sehen sie einander ins Gesicht; Juda wird von Israel geschlagen und flieht",
+         "ref": "2CH.25.21-2CH.25.22",
+         "role": "Niederlage"
+        },
+        {
+         "label": "Joasch nimmt Amazja gefangen, bringt ihn nach Jerusalem und reisst eine Bresche von 400 Ellen in die Mauer",
+         "ref": "2CH.25.23",
+         "role": "Bresche"
+        },
+        {
+         "label": "Er nimmt alles Gold und Silber, die Geräte aus dem Haus Gottes bei Obed-Edom, die Schätze des Königs und die Geiseln mit und kehrt nach Samaria zurück",
+         "ref": "2CH.25.24",
+         "role": "Beute"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "fragen nach",
+          "refs": [
+           "2CH.25.15",
+           "2CH.25.20"
+          ],
+          "role": "die Frage des Propheten und die Deutung des Erzählers mit demselben Verb"
+         },
+         {
+          "word": "hören auf",
+          "refs": [
+           "2CH.25.16",
+           "2CH.25.20"
+          ],
+          "role": "Amazja hört nicht auf den Rat des Propheten und nicht auf Joasch"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "2KI.14.8-2KI.14.14",
+          "kind": "Parallelfassung",
+          "note": "Die Götter von Seir, der Prophet und der Satz, dass es von Gott kam, stehen nur hier."
+         },
+         {
+          "ref": "2CH.22.7",
+          "kind": "ähnlicher Satz",
+          "note": "Auch bei Ahasja sagt der Text, es kam von Gott."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "dialogue",
+       "subtype": "Frage – Drohung – Ankündigung",
+       "range": "2CH.25.15-2CH.25.16",
+       "elements": [
+        {
+         "label": "Prophet: Warum hast du nach den Göttern gefragt, die ihr eigenes Volk nicht aus deiner Hand gerettet haben?",
+         "ref": "2CH.25.15",
+         "role": "Frage"
+        },
+        {
+         "label": "Amazja: Haben wir dich zum Berater des Königs gemacht? Hör auf! Warum soll man dich erschlagen?",
+         "ref": "2CH.25.16",
+         "role": "Drohung"
+        },
+        {
+         "label": "Prophet: Ich weiss, dass Gott beschlossen hat, dich zu vernichten, weil du das getan und nicht auf meinen Rat gehört hast",
+         "ref": "2CH.25.16",
+         "role": "Ankündigung"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "ein Prophet, den JHWH schickt",
+          "to": "FIG-AMAZJA-JUDA",
+          "refs": [
+           "2CH.25.15",
+           "2CH.25.16"
+          ]
+         },
+         {
+          "who": "FIG-AMAZJA-JUDA",
+          "to": "der Prophet",
+          "refs": [
+           "2CH.25.16"
+          ]
+         }
+        ],
+        "wordplay": [
+         {
+          "refs": [
+           "2CH.25.16",
+           "2CH.25.17"
+          ],
+          "note": "«Berater», «beschlossen», «Rat» und «hielt Rat» gehören im Hebräischen zum selben Wortstamm."
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "parable",
+       "subtype": "Bild → Anwendung",
+       "range": "2CH.25.18-2CH.25.19",
+       "elements": [
+        {
+         "label": "Der Dornstrauch lässt der Zeder sagen: Gib deine Tochter meinem Sohn zur Frau! → Du hast Edom geschlagen, und dein Herz hat dich überheblich gemacht",
+         "ref": "2CH.25.18",
+         "role": "Bild und Anwendung"
+        },
+        {
+         "label": "Ein wildes Tier zertritt den Dornstrauch → Warum willst du das Unheil herausfordern und fallen, du und Juda mit dir?",
+         "ref": "2CH.25.18-2CH.25.19",
+         "role": "Bild und Anwendung"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-JOASCH-ISRAEL",
+          "to": "FIG-AMAZJA-JUDA",
+          "refs": [
+           "2CH.25.18-2CH.25.19"
+          ]
+         }
+        ],
+        "stance": [
+         {
+          "ref": "2CH.25.19",
+          "note": "Dass Amazja überheblich ist, sagt Joasch, nicht der Erzähler."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "2CH.25.18",
+          "note": "Wer mit Dornstrauch, Zeder und wildem Tier gemeint ist, sagt Joasch nicht ausdrücklich."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
    }
   }
  ]

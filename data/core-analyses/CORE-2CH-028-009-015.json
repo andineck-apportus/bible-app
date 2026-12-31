@@ -116,7 +116,7 @@
     "features": {
      "speakers": [
       {
-       "who": "der Prophet Oded",
+       "who": "FIG-ODED",
        "to": "das Heer Israels",
        "refs": [
         "2CH.28.9-2CH.28.11"
@@ -164,7 +164,7 @@
     "features": {
      "speakers": [
       {
-       "who": "Asarja, Berechja, Hiskija und Amasa",
+       "who": "FIG-OBERHAEUPTER-EFRAIM",
        "to": "die Heimkehrenden vom Kriegszug",
        "refs": [
         "2CH.28.13"
@@ -218,7 +218,9 @@
  ],
  "persons": [
   "FIG-GRUPPE-ISRAEL",
-  "FIG-GOTT"
+  "FIG-GOTT",
+  "FIG-ODED",
+  "FIG-OBERHAEUPTER-EFRAIM"
  ],
  "places": [
   "FIG-ORT-SAMARIA",
@@ -231,7 +233,7 @@
    "fingerprint": "23e6106bd7ba445a"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Menschen, Gruppen und Orte verknüpft.",
  "knowledge": {
   "asserted_at": "2026-12-31",
   "first_asserted_at": "2026-12-31",
@@ -253,6 +255,187 @@
     "persons": [
      "FIG-GRUPPE-ISRAEL"
     ]
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "change_de": "Menschen, Gruppen und Orte verknüpft",
+   "previous": {
+    "persons": [
+     "FIG-GRUPPE-ISRAEL",
+     "FIG-GOTT"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Oded – Oberhäupter – Gerüstete – Heimkehr",
+       "range": "2CH.28.9-2CH.28.15",
+       "elements": [
+        {
+         "label": "Der Prophet Oded geht dem Heer entgegen, das nach Samaria kommt, und fordert, dass sie die Gefangenen zurückschicken",
+         "ref": "2CH.28.9-2CH.28.11",
+         "role": "Oded",
+         "child": "s2"
+        },
+        {
+         "label": "Asarja, Berechja, Hiskija und Amasa, Oberhäupter der Efraimiter, stellen sich gegen die, die vom Kriegszug kommen",
+         "ref": "2CH.28.12-2CH.28.13",
+         "role": "Oberhäupter",
+         "child": "s3"
+        },
+        {
+         "label": "Die Gerüsteten lassen die Gefangenen und die Beute vor den Oberen und der ganzen Versammlung zurück",
+         "ref": "2CH.28.14",
+         "role": "Gerüstete"
+        },
+        {
+         "label": "Mit Namen bestimmte Männer kleiden die Gefangenen, geben ihnen Schuhe, Essen und Trinken und salben sie",
+         "ref": "2CH.28.15",
+         "role": "Hilfe"
+        },
+        {
+         "label": "Sie führen die Erschöpften auf Eseln, bringen die Gefangenen nach Jericho zu ihren Brüdern und kehren nach Samaria zurück",
+         "ref": "2CH.28.15",
+         "role": "Heimkehr"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "der glühende Zorn",
+          "refs": [
+           "2CH.28.11",
+           "2CH.28.13"
+          ],
+          "role": "erst sagt es Oded, dann sagen es die Oberhäupter der Efraimiter"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "2CH.28.12",
+          "note": "Hiskija, der Sohn Schallums, ist nicht der spätere König Hiskija."
+         },
+         {
+          "ref": "2CH.28.15",
+          "note": "Wer die mit Namen bestimmten Männer sind, sagt der Text nicht."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "2KI.16.5",
+          "kind": "Unterschied",
+          "note": "Von Oded und von der Rückkehr der Gefangenen erzählt 2. Könige nichts."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "argument",
+       "subtype": "Lage – Vorwurf – Frage – Forderung – Grund",
+       "range": "2CH.28.9-2CH.28.11",
+       "elements": [
+        {
+         "label": "JHWH hat die Judäer aus Zorn über Juda in die Hand der Israeliten gegeben",
+         "ref": "2CH.28.9",
+         "role": "Lage"
+        },
+        {
+         "label": "Diese haben mit einer Wut getötet, die bis zum Himmel reicht, und denken daran, die Leute von Juda und Jerusalem als Sklaven und Sklavinnen zu unterwerfen",
+         "ref": "2CH.28.9-2CH.28.10",
+         "role": "Vorwurf"
+        },
+        {
+         "label": "Liegt nicht gerade auf ihnen selbst Schuld gegenüber JHWH, ihrem Gott?",
+         "ref": "2CH.28.10",
+         "role": "Frage"
+        },
+        {
+         "label": "Sie sollen die Gefangenen zurückschicken, die sie von ihren Brüdern weggeführt haben",
+         "ref": "2CH.28.11",
+         "role": "Forderung"
+        },
+        {
+         "label": "Denn der glühende Zorn JHWHs liegt auf ihnen",
+         "ref": "2CH.28.11",
+         "role": "Grund"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "der Prophet Oded",
+          "to": "das Heer Israels",
+          "refs": [
+           "2CH.28.9-2CH.28.11"
+          ]
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "LEV.25.42",
+          "kind": "Zusammenhang",
+          "note": "Dort sollen Israeliten nicht verkauft werden, wie man einen Sklaven verkauft; Oded nennt diese Vorschrift nicht."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "argument",
+       "subtype": "Forderung – Grund – Vorwurf – Grund",
+       "range": "2CH.28.13",
+       "elements": [
+        {
+         "label": "Die Gefangenen sollen nicht hierhergebracht werden",
+         "ref": "2CH.28.13",
+         "role": "Forderung"
+        },
+        {
+         "label": "Denn das wäre eine Schuld gegenüber JHWH, die auf uns fällt",
+         "ref": "2CH.28.13",
+         "role": "Grund"
+        },
+        {
+         "label": "Ihr denkt daran, unsere Sünden und unsere Schuld noch zu vergrössern",
+         "ref": "2CH.28.13",
+         "role": "Vorwurf"
+        },
+        {
+         "label": "Denn unsere Schuld ist gross, und glühender Zorn liegt auf Israel",
+         "ref": "2CH.28.13",
+         "role": "Grund"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Asarja, Berechja, Hiskija und Amasa",
+          "to": "die Heimkehrenden vom Kriegszug",
+          "refs": [
+           "2CH.28.13"
+          ]
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "2CH.28.13",
+          "note": "Der hebräische Satz ist knapp; er kann auch heissen, dass die Schuld gegenüber JHWH schon auf ihnen liegt."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
    }
   }
  ]

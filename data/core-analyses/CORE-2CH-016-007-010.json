@@ -41,7 +41,7 @@
     "features": {
      "speakers": [
       {
-       "who": "Hanani, der Seher",
+       "who": "FIG-HANANI-SEHER",
        "to": "FIG-ASA",
        "refs": [
         "2CH.16.7-2CH.16.9"
@@ -186,7 +186,8 @@
  ],
  "persons": [
   "FIG-ASA",
-  "FIG-GOTT"
+  "FIG-GOTT",
+  "FIG-HANANI-SEHER"
  ],
  "places": [
   "FIG-ORT-GEFAENGNIS"
@@ -198,9 +199,10 @@
    "fingerprint": "51d1e23d1f407102"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Menschen, Gruppen und Orte verknüpft.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
  },
  "review": {
@@ -210,5 +212,156 @@
   "changes_de": [
    "Zusammenfassung zu Vers 10: «auch» gestrichen, denn es steht nicht im Text; in beiden Sprachen"
   ]
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Menschen, Gruppen und Orte verknüpft",
+   "previous": {
+    "persons": [
+     "FIG-ASA",
+     "FIG-GOTT"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Vorwurf – Zorn – Gewalt",
+       "range": "2CH.16.7-2CH.16.10",
+       "elements": [
+        {
+         "label": "Der Seher Hanani kommt zu Asa, dem König von Juda, und hält ihm vor, worauf er sich gestützt hat",
+         "ref": "2CH.16.7-2CH.16.9",
+         "role": "Wort des Sehers",
+         "child": "s2"
+        },
+        {
+         "label": "Asa wird zornig auf Hanani und setzt ihn ins Haus mit dem Block",
+         "ref": "2CH.16.10",
+         "role": "Asas Antwort"
+        },
+        {
+         "label": "Zu jener Zeit misshandelt Asa einige aus dem Volk",
+         "ref": "2CH.16.10",
+         "role": "Asa und das Volk"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Hanani, der Seher",
+          "to": "FIG-ASA",
+          "refs": [
+           "2CH.16.7-2CH.16.9"
+          ]
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "2CH.16.10",
+          "note": "Das Wort für «Block» ist selten und meint wohl ein Holzgestell, in das man Gefangene einschloss. Was Asa den Leuten aus dem Volk antat, sagt der Text nicht."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "argument",
+       "subtype": "Vorwurf – Gegenbeispiel – Grund – Folge",
+       "range": "2CH.16.7-2CH.16.9",
+       "elements": [
+        {
+         "label": "Auf Aram gestützt ↔ auf JHWH gestützt",
+         "ref": "2CH.16.7-2CH.16.8",
+         "role": "Vergleich",
+         "child": "s3"
+        },
+        {
+         "label": "Die Augen JHWHs ziehen auf der ganzen Erde umher, damit er sich stark zeigt für die, deren Herz ungeteilt bei ihm ist",
+         "ref": "2CH.16.9",
+         "role": "Grund"
+        },
+        {
+         "label": "Asa hat darin töricht gehandelt",
+         "ref": "2CH.16.9",
+         "role": "Urteil in Hananis Rede"
+        },
+        {
+         "label": "Von jetzt an hat Asa Kriege",
+         "ref": "2CH.16.9",
+         "role": "Folge"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "ungeteiltes Herz",
+          "refs": [
+           "2CH.15.17",
+           "2CH.16.9"
+          ],
+          "role": "der Erzähler sagt es von Asa; Hanani sagt, für solche Menschen zeigt sich JHWH stark"
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "contrast",
+       "subtype": "auf Aram gestützt ↔ auf JHWH gestützt",
+       "range": "2CH.16.7-2CH.16.8",
+       "elements": [
+        {
+         "label": "Asa hat sich auf den König von Aram gestützt und nicht auf JHWH → das Heer des Königs von Aram ist seiner Hand entkommen",
+         "ref": "2CH.16.7",
+         "role": "Aram"
+        },
+        {
+         "label": "Asa hat sich auf JHWH gestützt → JHWH hat die Kuschiter und die Libyer, ein grosses Heer mit sehr vielen Streitwagen und Reitern, in seine Hand gegeben",
+         "ref": "2CH.16.8",
+         "role": "JHWH"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "sich stützen auf",
+          "refs": [
+           "2CH.14.11",
+           "2CH.16.7",
+           "2CH.16.8"
+          ],
+          "role": "zuerst in Asas Gebet, dann in Hananis Vorwurf und in seinem Gegenbeispiel"
+         },
+         {
+          "word": "Hand",
+          "refs": [
+           "2CH.16.7",
+           "2CH.16.8"
+          ],
+          "role": "aus der Hand entkommen, in die Hand gegeben"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "2CH.14.9-2CH.14.13",
+          "kind": "Rückbezug",
+          "note": "Dort schlägt JHWH die Kuschiter vor Asa; die Libyer nennt Kapitel 14 nicht."
+         }
+        ]
+       },
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

@@ -67,16 +67,16 @@
     "features": {
      "speakers": [
       {
-       "who": "Ahab",
-       "to": "Micha",
+       "who": "FIG-AHAB",
+       "to": "FIG-MICHA-JIMLA",
        "refs": [
         "2CH.18.14",
         "2CH.18.15"
        ]
       },
       {
-       "who": "Micha",
-       "to": "Ahab",
+       "who": "FIG-MICHA-JIMLA",
+       "to": "FIG-AHAB",
        "refs": [
         "2CH.18.14",
         "2CH.18.16",
@@ -85,28 +85,28 @@
        ]
       },
       {
-       "who": "Ahab",
-       "to": "Joschafat",
+       "who": "FIG-AHAB",
+       "to": "FIG-JOSCHAFAT",
        "refs": [
         "2CH.18.17"
        ]
       },
       {
-       "who": "Zidkija",
-       "to": "Micha",
+       "who": "FIG-ZIDKIJA-KENAANA",
+       "to": "FIG-MICHA-JIMLA",
        "refs": [
         "2CH.18.23"
        ]
       },
       {
-       "who": "Micha",
-       "to": "Zidkija",
+       "who": "FIG-MICHA-JIMLA",
+       "to": "FIG-ZIDKIJA-KENAANA",
        "refs": [
         "2CH.18.24"
        ]
       },
       {
-       "who": "Micha",
+       "who": "FIG-MICHA-JIMLA",
        "to": "alle Völker",
        "refs": [
         "2CH.18.27"
@@ -197,14 +197,14 @@
       },
       {
        "who": "FIG-GOTT",
-       "to": "ein Geist",
+       "to": "FIG-GEIST-DER-LUEGE",
        "refs": [
         "2CH.18.20",
         "2CH.18.21"
        ]
       },
       {
-       "who": "ein Geist",
+       "who": "FIG-GEIST-DER-LUEGE",
        "to": "FIG-GOTT",
        "refs": [
         "2CH.18.20",
@@ -212,8 +212,8 @@
        ]
       },
       {
-       "who": "Micha",
-       "to": "Ahab",
+       "who": "FIG-MICHA-JIMLA",
+       "to": "FIG-AHAB",
        "refs": [
         "2CH.18.18",
         "2CH.18.22"
@@ -340,7 +340,7 @@
    "fingerprint": "fcfa9b02c4baa2ae"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Menschen, Gruppen und Orte verknüpft.",
  "knowledge": {
   "asserted_at": "2026-12-31",
   "first_asserted_at": "2026-12-31",
@@ -527,6 +527,288 @@
         },
         {
          "label": "JHWH hat einen Geist der Lüge in den Mund der Propheten Ahabs hier gelegt",
+         "ref": "2CH.18.22",
+         "role": "bei Ahab: die Propheten"
+        },
+        {
+         "label": "JHWH hat Unheil über Ahab geredet",
+         "ref": "2CH.18.22",
+         "role": "bei Ahab: der König"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "das Heer des Himmels",
+          "refs": [
+           "2CH.18.19"
+          ]
+         },
+         {
+          "who": "FIG-GOTT",
+          "to": "ein Geist",
+          "refs": [
+           "2CH.18.20",
+           "2CH.18.21"
+          ]
+         },
+         {
+          "who": "ein Geist",
+          "to": "FIG-GOTT",
+          "refs": [
+           "2CH.18.20",
+           "2CH.18.21"
+          ]
+         },
+         {
+          "who": "Micha",
+          "to": "Ahab",
+          "refs": [
+           "2CH.18.18",
+           "2CH.18.22"
+          ]
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "2CH.18.20",
+          "note": "Im Hebräischen steht «der Geist»; wer er ist, sagt der Text nicht."
+         },
+         {
+          "ref": "2CH.18.22",
+          "note": "Der Text schwächt nicht ab, dass der Geist der Lüge von JHWH kommt. Zugleich erfährt Ahab es durch Micha, bevor er in den Kampf zieht."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "2CH.18.9",
+          "kind": "Gegenüber",
+          "note": "Dort sitzen die beiden Könige auf ihren Thronen, und alle Propheten reden vor ihnen."
+         }
+        ]
+       },
+       "visual": "levels",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "condition",
+       "subtype": "Kehrt Ahab in Frieden zurück?",
+       "range": "2CH.18.26-2CH.18.27",
+       "elements": [
+        {
+         "label": "Ahab: Micha soll wenig Brot und wenig Wasser bekommen, bis Ahab in Frieden zurückkommt",
+         "ref": "2CH.18.26",
+         "role": "was Ahab erwartet"
+        },
+        {
+         "label": "Micha: Wenn Ahab wirklich in Frieden zurückkehrt → hat JHWH nicht durch Micha geredet",
+         "ref": "2CH.18.27",
+         "role": "Bedingung und Folge"
+        },
+        {
+         "label": "Was gilt, wenn Ahab nicht in Frieden zurückkehrt, spricht Micha nicht aus",
+         "role": "andere Seite",
+         "empty": true
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "kind": "Bedingung",
+          "ref": "2CH.18.27"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "DEU.18.22",
+          "kind": "Zusammenhang",
+          "note": "Daran, ob ein Wort eintrifft, erkennt man dort, ob JHWH es geredet hat."
+         },
+         {
+          "ref": "2CH.18.34",
+          "kind": "Eintreffen",
+          "note": "Ahab stirbt am Abend des Kampfs."
+         }
+        ]
+       },
+       "visual": "switch",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "change_de": "Menschen, Gruppen und Orte verknüpft",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Zwei Antworten – Vision – Gefängnis",
+       "range": "2CH.18.14-2CH.18.27",
+       "elements": [
+        {
+         "label": "Micha antwortet Ahab zuerst fast wie die anderen Propheten: «Zieht hinauf und habt Erfolg!»",
+         "ref": "2CH.18.14",
+         "role": "erste Antwort"
+        },
+        {
+         "label": "Ahab verlangt, dass Micha ihm im Namen JHWHs nichts als die Wahrheit sagt",
+         "ref": "2CH.18.15",
+         "role": "Schwur verlangt"
+        },
+        {
+         "label": "Micha sah ganz Israel zerstreut auf den Bergen, wie Schafe, die keinen Hirten haben; JHWH sagte, sie hätten keinen Herrn, und jeder solle in Frieden in sein Haus zurückkehren",
+         "ref": "2CH.18.16",
+         "role": "zweite Antwort"
+        },
+        {
+         "label": "Ahab sagt zu Joschafat, er habe es ja gesagt: Micha rede nur Böses über ihn",
+         "ref": "2CH.18.17",
+         "role": "Reaktion"
+        },
+        {
+         "label": "Micha erzählt, was er bei JHWH gesehen hat",
+         "ref": "2CH.18.18-2CH.18.22",
+         "role": "Vision",
+         "child": "s2"
+        },
+        {
+         "label": "Zidkija schlägt Micha auf die Wange und fragt, auf welchem Weg der Geist JHWHs von ihm weggegangen sei; Micha sagt, Zidkija werde es an dem Tag sehen, an dem er sich im innersten Zimmer versteckt",
+         "ref": "2CH.18.23-2CH.18.24",
+         "role": "Streit"
+        },
+        {
+         "label": "Ahab befiehlt, Micha zu Amon, dem Obersten der Stadt, und zu Joasch, dem Sohn des Königs, zurückzubringen und ins Gefängnis zu legen",
+         "ref": "2CH.18.25-2CH.18.26",
+         "role": "Befehl"
+        },
+        {
+         "label": "Micha nennt eine Bedingung, ob Ahab in Frieden zurückkehrt, und ruft: «Hört, ihr Völker alle!»",
+         "ref": "2CH.18.26-2CH.18.27",
+         "role": "Bedingung",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Ahab",
+          "to": "Micha",
+          "refs": [
+           "2CH.18.14",
+           "2CH.18.15"
+          ]
+         },
+         {
+          "who": "Micha",
+          "to": "Ahab",
+          "refs": [
+           "2CH.18.14",
+           "2CH.18.16",
+           "2CH.18.18-2CH.18.22",
+           "2CH.18.27"
+          ]
+         },
+         {
+          "who": "Ahab",
+          "to": "Joschafat",
+          "refs": [
+           "2CH.18.17"
+          ]
+         },
+         {
+          "who": "Zidkija",
+          "to": "Micha",
+          "refs": [
+           "2CH.18.23"
+          ]
+         },
+         {
+          "who": "Micha",
+          "to": "Zidkija",
+          "refs": [
+           "2CH.18.24"
+          ]
+         },
+         {
+          "who": "Micha",
+          "to": "alle Völker",
+          "refs": [
+           "2CH.18.27"
+          ]
+         }
+        ],
+        "stance": [
+         {
+          "ref": "2CH.18.14",
+          "note": "Micha wiederholt fast die Worte der anderen Propheten. Ahab merkt, dass er es nicht ernst meint; woran, sagt der Text nicht."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "2CH.18.16",
+          "note": "Der Hirte ist ein Bild für den Anführer; Micha sagt damit wohl den Tod des Königs voraus."
+         },
+         {
+          "ref": "2CH.18.25",
+          "note": "Ob Joasch ein Sohn Ahabs ist, sagt der Text nicht."
+         },
+         {
+          "ref": "2CH.18.14",
+          "note": "Der Abschnitt nennt den Ort nicht; dass es beim Tor von Samaria ist, ist aus [[2CH.18.9]] erschlossen."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "1KI.22.15-1KI.22.28",
+          "kind": "Parallelfassung",
+          "note": "Dort redet Micha in der ersten Antwort nur einen an, hier mehrere."
+         },
+         {
+          "ref": "NUM.27.17",
+          "kind": "Zusammenhang",
+          "note": "Dort bittet Mose um einen Anführer, damit das Volk nicht ist wie Schafe, die keinen Hirten haben."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "realms",
+       "subtype": "Im Himmel ↔ bei Ahab",
+       "range": "2CH.18.18-2CH.18.22",
+       "elements": [
+        {
+         "label": "JHWH sitzt auf seinem Thron, und das ganze Heer des Himmels steht zu seiner Rechten und zu seiner Linken",
+         "ref": "2CH.18.18",
+         "role": "im Himmel: Bild"
+        },
+        {
+         "label": "JHWH fragt, wer Ahab überredet, dass er hinaufzieht und bei Ramoth in Gilead fällt",
+         "ref": "2CH.18.19",
+         "role": "im Himmel: Frage"
+        },
+        {
+         "label": "Ein Geist sagt, er werde ein Geist der Lüge im Mund aller Propheten Ahabs",
+         "ref": "2CH.18.20-2CH.18.21",
+         "role": "im Himmel: Angebot"
+        },
+        {
+         "label": "JHWH sagt, der Geist solle Ahab überreden, und schickt ihn hinaus",
+         "ref": "2CH.18.21",
+         "role": "im Himmel: Auftrag"
+        },
+        {
+         "label": "JHWH hat einen Geist der Lüge in den Mund der Propheten Ahabs gelegt",
          "ref": "2CH.18.22",
          "role": "bei Ahab: die Propheten"
         },

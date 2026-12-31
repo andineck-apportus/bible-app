@@ -47,7 +47,7 @@
     "features": {
      "speakers": [
       {
-       "who": "Asarja, der Sohn Odeds",
+       "who": "FIG-ASARJA-ODED",
        "to": "Asa, Juda und Benjamin",
        "refs": [
         "2CH.15.2-2CH.15.7"
@@ -203,7 +203,8 @@
  "persons": [
   "FIG-ASA",
   "FIG-GOTT",
-  "FIG-GRUPPE-ISRAEL"
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-ASARJA-ODED"
  ],
  "places": [],
  "basis": [
@@ -213,7 +214,7 @@
    "fingerprint": "348585677e4a5652"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Menschen, Gruppen und Orte verknüpft.",
  "knowledge": {
   "asserted_at": "2026-12-31",
   "first_asserted_at": "2026-12-31",
@@ -274,6 +275,172 @@
        "elements": [
         {
          "label": "Der Geist Gottes kommt über Asarja, den Sohn Odeds, und er geht Asa entgegen",
+         "ref": "2CH.15.1-2CH.15.2",
+         "role": "Anlass"
+        },
+        {
+         "label": "JHWH ist bei ihnen, wenn sie bei ihm sind",
+         "ref": "2CH.15.2",
+         "role": "Zusage mit Bedingung",
+         "child": "s2"
+        },
+        {
+         "label": "Israel war lange ohne den wahren Gott",
+         "ref": "2CH.15.3-2CH.15.6",
+         "role": "Rückblick",
+         "child": "s3"
+        },
+        {
+         "label": "Asa, Juda und Benjamin sollen stark sein und die Hände nicht sinken lassen, denn es gibt einen Lohn für ihr Tun",
+         "ref": "2CH.15.7",
+         "role": "Aufruf mit Grund"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "Asarja, der Sohn Odeds",
+          "to": "Asa, Juda und Benjamin",
+          "refs": [
+           "2CH.15.2-2CH.15.7"
+          ]
+         }
+        ],
+        "authority": [
+         {
+          "ref": "2CH.15.1",
+          "note": "Der Text sagt vor der Rede, dass der Geist Gottes über Asarja kam."
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Bedingung",
+          "ref": "2CH.15.2"
+         },
+         {
+          "kind": "Aufruf",
+          "ref": "2CH.15.7"
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "condition",
+       "subtype": "nach JHWH fragen oder ihn verlassen",
+       "range": "2CH.15.2",
+       "elements": [
+        {
+         "label": "Wenn sie bei JHWH sind → ist er bei ihnen",
+         "ref": "2CH.15.2",
+         "role": "Grundsatz"
+        },
+        {
+         "label": "Wenn sie nach JHWH fragen → lässt er sich von ihnen finden",
+         "ref": "2CH.15.2",
+         "role": "eine Seite"
+        },
+        {
+         "label": "Wenn sie JHWH verlassen → verlässt er sie",
+         "ref": "2CH.15.2",
+         "role": "andere Seite"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "ref": "DEU.4.29",
+          "kind": "Zusammenhang",
+          "note": "Auch dort findet Israel JHWH, wenn es mit ganzem Herzen und ganzer Seele nach ihm fragt."
+         }
+        ]
+       },
+       "visual": "switch",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "series",
+       "subtype": "Israel ohne den wahren Gott und in der Not",
+       "range": "2CH.15.3-2CH.15.6",
+       "elements": [
+        {
+         "label": "Lange Zeit war Israel ohne den wahren Gott, ohne einen Priester, der lehrt, und ohne Weisung",
+         "ref": "2CH.15.3",
+         "role": "was fehlte"
+        },
+        {
+         "label": "In seiner Not kehrte Israel zu JHWH um und suchte ihn, und er liess sich finden",
+         "ref": "2CH.15.4",
+         "role": "Umkehr"
+        },
+        {
+         "label": "In jenen Zeiten gab es keinen Frieden, sondern grosse Verwirrung lag auf allen Bewohnern der Länder",
+         "ref": "2CH.15.5",
+         "role": "kein Friede"
+        },
+        {
+         "label": "Ein Volk wurde vom anderen zerschlagen und eine Stadt von der anderen, denn Gott brachte sie mit jeder Art von Not in Verwirrung",
+         "ref": "2CH.15.6",
+         "role": "Not"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "sich finden lassen",
+          "refs": [
+           "2CH.15.2",
+           "2CH.15.4",
+           "2CH.15.15"
+          ],
+          "role": "zuerst Zusage, dann Rückblick auf Israel, am Schluss erzählt der Text es von Juda"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "2CH.15.3",
+          "note": "Der hebräische Satz hat kein Verb. Welche Zeit Asarja meint, sagt der Text nicht; man kann den Satz auch als Ankündigung lesen."
+         },
+         {
+          "ref": "2CH.15.5",
+          "note": "«Die Länder» können fremde Länder oder die Gegenden Israels sein."
+         },
+         {
+          "ref": "2CH.15.6",
+          "note": "Welche Völker und Städte gemeint sind, sagt der Text nicht."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-31",
+   "change_de": "Menschen, Gruppen und Orte verknüpft",
+   "previous": {
+    "persons": [
+     "FIG-ASA",
+     "FIG-GOTT",
+     "FIG-GRUPPE-ISRAEL"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "argument",
+       "subtype": "Zusage – Rückblick – Aufruf",
+       "range": "2CH.15.1-2CH.15.7",
+       "elements": [
+        {
+         "label": "Der Geist Gottes kommt über Asarja, den Sohn Odeds, und Asarja geht Asa entgegen",
          "ref": "2CH.15.1-2CH.15.2",
          "role": "Anlass"
         },
