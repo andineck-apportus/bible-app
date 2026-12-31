@@ -285,7 +285,7 @@ _MARKE = r"(?:\]?\{[\d,-]+\})?"
 _EIGET = re.compile(rf"(?:\b(\w+)({_MARKE} \[?))?\b([Ee])iget\b")
 _ZU_IHM = re.compile(rf"\bzu({_MARKE} \[?)ihm\b")
 _BETONT_VOR = re.compile(r"\b(?:au|wänd mir|ghör\w*(?: (?:dä|die|das|er|si|es|mir|ir|nöd|alles|niemer|öpper)){0,2})$")   # nicht «händ das ghört und händ zu ihm gseit»
-_BETONT_NACH = re.compile(r" (?:ghör|elei\b|sälber\b|(?:und|oder) zu[mr]?\b)")
+_BETONT_NACH = re.compile(r" (?:ghör|elei\b|sälber\b|(?:und|oder) zu[mr]?\b|usegaa, vor s Lager)")
 _VORANGESTELLT = re.compile(r" (?:seit|säged|wird|redt)\b")   # «und zu ihm seit er: …»
 
 
