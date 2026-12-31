@@ -83,8 +83,13 @@
       {
        "word": "Rache",
        "refs": [
+        "ISA.1.24",
         "ISA.34.8",
-        "ISA.35.4"
+        "ISA.35.4",
+        "ISA.47.3",
+        "ISA.59.17",
+        "ISA.61.2",
+        "ISA.63.4"
        ],
        "role": "hier für den Rechtsstreit Zions; in 35,4 Zuspruch an die Verzagten"
       }
@@ -205,6 +210,132 @@
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Schwert – Schlachtopfer – Grund",
+       "range": "ISA.34.5-ISA.34.8",
+       "elements": [
+        {
+         "label": "Mein Schwert hat sich im Himmel satt getrunken; auf Edom fährt es herab und auf das Volk, das ich dem Bann weihe, zum Gericht",
+         "ref": "ISA.34.5",
+         "role": "Schwert"
+        },
+        {
+         "label": "Schlachtopfer in Bozra, grosses Schlachten im Land Edom",
+         "ref": "ISA.34.6-ISA.34.7",
+         "role": "Schlachtopfer",
+         "child": "s2"
+        },
+        {
+         "label": "Denn JHWH hat einen Tag der Rache, ein Jahr der Vergeltung für den Rechtsstreit Zions",
+         "ref": "ISA.34.8",
+         "role": "Grund («denn»)"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "refs": [
+           "ISA.34.5"
+          ]
+         },
+         {
+          "who": "der Text nennt keinen Sprecher",
+          "refs": [
+           "ISA.34.6-ISA.34.8"
+          ],
+          "note": "Er redet über JHWH."
+         }
+        ],
+        "modality": [
+         {
+          "refs": [
+           "ISA.34.5"
+          ],
+          "kind": "Vergangenheit",
+          "note": "Im Hebräischen steht die Vergangenheit. Es kann eine Ankündigung sein, die redet, als sei es schon geschehen."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Schwert",
+          "refs": [
+           "ISA.34.5",
+           "ISA.34.6"
+          ],
+          "role": "zuerst sagt JHWH «mein Schwert», dann heisst es «das Schwert JHWHs»"
+         },
+         {
+          "word": "sich satt trinken",
+          "refs": [
+           "ISA.34.5",
+           "ISA.34.7"
+          ],
+          "role": "das Schwert im Himmel (34,5), das Land Edom an Blut (34,7)"
+         },
+         {
+          "word": "Rache",
+          "refs": [
+           "ISA.34.8",
+           "ISA.35.4"
+          ],
+          "role": "hier für den Rechtsstreit Zions; in 35,4 Zuspruch an die Verzagten"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ISA.34.6",
+          "note": "Der Text redet von einem Opferfest; mit Lämmern, Böcken und Stieren meint er wohl die Leute von Edom."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "ISA.63.4",
+          "kind": "ähnlicher Satz",
+          "note": "[[ISA.63.1-ISA.63.6]]: Einer kommt aus Bozra in Edom und redet vom «Tag der Rache»."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "das Schlachten in vier Zügen",
+       "range": "ISA.34.6-ISA.34.7",
+       "elements": [
+        {
+         "label": "Das Schwert JHWHs ist voll Blut und trieft von Fett, vom Blut von Lämmern und Böcken, vom Nierenfett von Widdern",
+         "ref": "ISA.34.6",
+         "role": "Schwert"
+        },
+        {
+         "label": "JHWH hat ein Schlachtopfer in Bozra",
+         "ref": "ISA.34.6",
+         "role": "Ort"
+        },
+        {
+         "label": "Wildstiere und junge Stiere stürzen zusammen mit starken Stieren nieder",
+         "ref": "ISA.34.7",
+         "role": "Stiere"
+        },
+        {
+         "label": "Ihr Land trinkt sich satt an Blut, und ihr Staub trieft von Fett",
+         "ref": "ISA.34.7",
+         "role": "Land"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    },
     "omitted_de": [
      "Das Nierenfett von Widdern (34,6) – in structure s2",
      "Der Staub, der von Fett trieft (34,7) – in structure s2"
