@@ -1,0 +1,139 @@
+{
+ "id": "CORE-PSA-007-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.7.1-PSA.7.5",
+ "target": "TU-PSA-007-001-005",
+ "core_de": "David sucht Zuflucht bei JHWH und bittet ihn, ihn vor seinen Verfolgern zu retten. Wenn Unrecht an seinen Händen ist, sagt er, dann soll ein Feind ihn verfolgen und sein Leben zu Boden treten.",
+ "gist_de": "David bittet JHWH um Rettung vor allen, die ihn verfolgen. Wenn Unrecht an seinen Händen ist, sagt er, dann soll ein Feind ihn einholen und sein Leben zu Boden treten.",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "FIG-DAVID",
+  "addressee": "FIG-GOTT"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "poem",
+    "subtype": "Bitte – Unschuldserklärung",
+    "range": "PSA.7.1-PSA.7.5",
+    "elements": [
+     {
+      "label": "Bei JHWH sucht David Zuflucht; er soll ihn vor allen Verfolgern retten",
+      "ref": "PSA.7.1",
+      "role": "Anrede und Bitte"
+     },
+     {
+      "label": "Sonst zerreisst ihn einer wie ein Löwe, und niemand rettet",
+      "ref": "PSA.7.2",
+      "role": "Not"
+     },
+     {
+      "label": "Wenn David Unrecht getan hat, soll es ihn selbst treffen",
+      "ref": "PSA.7.3-PSA.7.5",
+      "role": "Unschuldserklärung",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-DAVID",
+       "to": "FIG-GOTT",
+       "refs": [
+        "PSA.7.1-PSA.7.5"
+       ],
+       "note": "Nach der Überschrift."
+      }
+     ],
+     "pattern_break": [
+      {
+       "ref": "PSA.7.2",
+       "note": "In [[PSA.7.1]] sind es viele Verfolger, in [[PSA.7.2]] ist es einer; der Wechsel steht so im Hebräischen."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Wenn …, dann soll …",
+    "range": "PSA.7.3-PSA.7.5",
+    "elements": [
+     {
+      "label": "Wenn Unrecht an seinen Händen ist",
+      "ref": "PSA.7.3",
+      "role": "Bedingung"
+     },
+     {
+      "label": "Wenn er dem Böses angetan hat, der mit ihm in Frieden lebt, und den ausgeraubt hat, der ihn ohne Grund bedrängt",
+      "ref": "PSA.7.4",
+      "role": "Bedingung"
+     },
+     {
+      "label": "Dann soll ein Feind ihn verfolgen und einholen, sein Leben zu Boden treten und seine Ehre in den Staub legen",
+      "ref": "PSA.7.5",
+      "role": "Folge, die er auf sich nimmt"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "PSA.7.4",
+       "note": "Der zweite Halbsatz kann auch heissen, dass David seinen Bedränger sogar befreit hat."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.7.1-PSA.7.2",
+   "text_de": "David sucht bei JHWH Zuflucht und bittet um Rettung vor seinen Verfolgern; sonst zerreisst ihn einer wie ein Löwe.",
+   "reason_de": "Anrede, Bitte und Not (Kriterien 1 und 2).",
+   "keywords": [
+    "bei dir suche ich Zuflucht",
+    "wie ein Löwe"
+   ]
+  },
+  {
+   "reference": "PSA.7.3-PSA.7.5",
+   "text_de": "Wenn David Unrecht getan hat, dann soll ein Feind ihn verfolgen und sein Leben zu Boden treten.",
+   "reason_de": "Bedingung und Folge, zählt als ein Moment (Kriterien 1 und 2).",
+   "keywords": [
+    "wenn Unrecht an meinen Händen ist",
+    "mein Leben zu Boden treten"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Sela ([[PSA.7.5]]): Zeichen, dessen Bedeutung unbekannt ist",
+  "Wer Kusch war und was er sagte ([[PSA.7.1]]), ist nicht bekannt"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.7.1-PSA.7.5",
+   "fingerprint": "878f9ca445b19b9d"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ }
+}
