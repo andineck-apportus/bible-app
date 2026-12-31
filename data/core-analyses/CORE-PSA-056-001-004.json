@@ -11,7 +11,7 @@
  "mode": "psalm",
  "voice": {
   "speaker": "FIG-DAVID",
-  "addressee": "FIG-GOTT"
+  "addressee": "Gott; in Vers 4 redet David über ihn"
  },
  "structure": {
   "root": "s1",
@@ -28,7 +28,7 @@
       "role": "Bitte mit Begründung"
      },
      {
-      "label": "Den ganzen Tag bedrängen ihn die Gegner, und viele kämpfen gegen ihn",
+      "label": "Den ganzen Tag bedrängen ihn die Gegner, und viele kämpfen gegen ihn; er sagt: «du in der Höhe»",
       "ref": "PSA.56.1-PSA.56.2",
       "role": "Klage"
      },
@@ -44,6 +44,23 @@
      }
     ],
     "features": {
+     "speakers": [
+      {
+       "who": "FIG-DAVID",
+       "to": "FIG-GOTT",
+       "refs": [
+        "PSA.56.1-PSA.56.3"
+       ],
+       "note": "Nach der Überschrift."
+      },
+      {
+       "who": "FIG-DAVID",
+       "refs": [
+        "PSA.56.4"
+       ],
+       "note": "Er redet über Gott."
+      }
+     ],
      "crossref": [
       {
        "refs": [
@@ -110,9 +127,94 @@
    "fingerprint": "35ae39d2a547b402"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, zwei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu Titel und Zusammenfassung in beiden Sprachen. Bestätigt: Anlass nur nach der Überschrift, Bitte mit Begründung, Kehrvers als Rede, Deutung von «Höhe» als Vermutung; Leitwort am Hebräischen geprüft. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "56,4: der ganze Kehrvers in der Zusammenfassung",
+   "56,2: «du in der Höhe» in der Struktur ergänzt, die Anmerkung verweist darauf",
+   "Sprecher und Angeredeter: Überschrift und Wechsel in Vers 4 vermerkt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "poem",
+       "subtype": "Bitte – Bedrängnis – Vertrauen",
+       "range": "PSA.56.1-PSA.56.4",
+       "elements": [
+        {
+         "label": "Gott soll David gnädig sein, denn Menschen schnappen nach ihm",
+         "ref": "PSA.56.1",
+         "role": "Bitte mit Begründung"
+        },
+        {
+         "label": "Den ganzen Tag bedrängen ihn die Gegner, und viele kämpfen gegen ihn",
+         "ref": "PSA.56.1-PSA.56.2",
+         "role": "Klage"
+        },
+        {
+         "label": "«Am Tag, an dem ich mich fürchte, vertraue ich auf dich.»",
+         "ref": "PSA.56.3",
+         "role": "Vertrauen"
+        },
+        {
+         "label": "«Gott lobe ich für sein Wort. Auf Gott vertraue ich, ich fürchte mich nicht. Was kann Fleisch mir antun?»",
+         "ref": "PSA.56.4",
+         "role": "Kehrvers"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "refs": [
+           "1SA.21.10-1SA.21.15"
+          ],
+          "kind": "Anlass",
+          "note": "Dort steht, wie David nach Gat flieht."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "PSA.56.2",
+          "note": "Mit «du in der Höhe» ist wohl Gott angeredet; der hebräische Text hat nur das Wort «Höhe»."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "sich fürchten",
+          "refs": [
+           "PSA.56.3",
+           "PSA.56.4"
+          ],
+          "role": "Am Tag, an dem David sich fürchtet, vertraut er auf Gott; danach sagt er, dass er sich nicht fürchtet"
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    },
+    "voice": {
+     "speaker": "FIG-DAVID",
+     "addressee": "FIG-GOTT"
+    }
+   }
+  }
+ ]
 }
