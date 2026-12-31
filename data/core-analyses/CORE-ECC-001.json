@@ -11,8 +11,8 @@
   "CORE-ECC-001-004-011",
   "CORE-ECC-001-012-018"
  ],
- "core_de": "Kohelet sagt, dass alles Hauch ist und dass es nichts Neues unter der Sonne gibt; auch sein eigenes Erforschen mit Weisheit nennt er Jagen nach Wind.",
- "gist_de": "Kohelet sagt, dass alles Hauch ist, und fragt, welchen Gewinn der Mensch von all seiner Mühsal hat. Es gibt gar nichts Neues unter der Sonne, sagt er. Auch sein eigenes Erforschen mit Weisheit nennt er Jagen nach Wind.",
+ "core_de": "Kohelet sagt, dass alles Hauch ist und dass es nichts Neues unter der Sonne gibt; er wollte Weisheit und Torheit erkennen, und auch das nennt er Jagen nach Wind.",
+ "gist_de": "Kohelet sagt, dass alles Hauch ist, und fragt, welchen Gewinn der Mensch von all seiner Mühsal hat. Es gibt gar nichts Neues unter der Sonne, sagt er. Er wollte Weisheit und Torheit erkennen; auch das nennt er Jagen nach Wind.",
  "mode": "wisdom",
  "voice": {
   "speaker": "FIG-KOHELET"
@@ -50,7 +50,7 @@
         "ECC.1.1",
         "ECC.1.2"
        ],
-       "note": "Überschrift und «sagt Kohelet»"
+       "note": "Die Überschrift und «sagt Kohelet» gehören einer Stimme, die über Kohelet redet."
       },
       {
        "who": "FIG-KOHELET",
@@ -132,7 +132,7 @@
  "basis": [
   {
    "record": "CORE-ECC-001-001-003",
-   "fingerprint": "09927ee5a55258db"
+   "fingerprint": "720733410086dfa0"
   },
   {
    "record": "CORE-ECC-001-004-011",
@@ -140,12 +140,99 @@
   },
   {
    "record": "CORE-ECC-001-012-018",
-   "fingerprint": "28f609bee0ebea9c"
+   "fingerprint": "d509c2132abba423"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Alle drei Abschnitte an 1,1–18 geprüft. Leitwörter am hebräischen Text geprüft. Hochdeutsch und Züritüütsch sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage, Kurzsatz und Zusammenfassung, beide Sprachen: «Jagen nach Wind» gilt in 1,17 dem Erkennen von Weisheit und Torheit, nicht dem «Erforschen mit Weisheit».",
+   "Sprecher: Notiz zur Stimme des Rahmens als ganzer Satz."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Kohelet sagt, dass alles Hauch ist und dass es nichts Neues unter der Sonne gibt; auch sein eigenes Erforschen mit Weisheit nennt er Jagen nach Wind.",
+    "gist_de": "Kohelet sagt, dass alles Hauch ist, und fragt, welchen Gewinn der Mensch von all seiner Mühsal hat. Es gibt gar nichts Neues unter der Sonne, sagt er. Auch sein eigenes Erforschen mit Weisheit nennt er Jagen nach Wind.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "argument",
+       "subtype": "Satz und Frage – Beobachtung – eigenes Vorhaben",
+       "range": "ECC.1.1-ECC.1.18",
+       "elements": [
+        {
+         "label": "Alles ist Hauch. Welchen Gewinn hat der Mensch von all seiner Mühsal?",
+         "ref": "ECC.1.1-ECC.1.3",
+         "role": "Satz und Frage"
+        },
+        {
+         "label": "Generationen, Sonne, Wind und Bäche gehen und kommen: nichts Neues unter der Sonne",
+         "ref": "ECC.1.4-ECC.1.11",
+         "role": "Beobachtung"
+        },
+        {
+         "label": "Kohelet erforschte alles mit Weisheit: Hauch und Jagen nach Wind",
+         "ref": "ECC.1.12-ECC.1.18",
+         "role": "eigenes Vorhaben"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "narrator",
+          "refs": [
+           "ECC.1.1",
+           "ECC.1.2"
+          ],
+          "note": "Überschrift und «sagt Kohelet»"
+         },
+         {
+          "who": "FIG-KOHELET",
+          "refs": [
+           "ECC.1.2-ECC.1.18"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Hauch (הֶבֶל)",
+          "refs": [
+           "ECC.1.2",
+           "ECC.1.14"
+          ],
+          "role": "Am Anfang des Kapitels und im Befund seines Erforschens"
+         },
+         {
+          "word": "unter der Sonne (תַּחַת הַשֶּׁמֶשׁ)",
+          "refs": [
+           "ECC.1.3",
+           "ECC.1.9",
+           "ECC.1.14"
+          ],
+          "role": "Steht in allen drei Abschnitten"
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
