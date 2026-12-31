@@ -1,0 +1,137 @@
+{
+ "id": "CORE-1CH-002-025-041",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1CH.2.25-1CH.2.41",
+ "target": "TU-1CH-002-025-041",
+ "core_de": "Der Text nennt die Nachkommen Jerachmeels; Scheschan, der nur Töchter hat, gibt seine Tochter seinem ägyptischen Knecht Jarha zur Frau, und von ihr geht die Linie weiter bis zu Elischama.",
+ "gist_de": "Der Text nennt die Nachkommen Jerachmeels. Scheschan hat nur Töchter; er gibt seine Tochter seinem ägyptischen Knecht Jarha zur Frau, und über ihren Sohn Attai geht die Linie weiter.",
+ "mode": "genealogy",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "tree",
+    "subtype": "Jerachmeels Söhne und die Linie Onams",
+    "range": "1CH.2.25-1CH.2.41",
+    "elements": [
+     {
+      "label": "Ram, der Erstgeborene: Maaz, Jamin und Eker",
+      "ref": "1CH.2.25-1CH.2.27"
+     },
+     {
+      "label": "Buna, Oren, Ozem und Ahija: nur die Namen",
+      "ref": "1CH.2.25"
+     },
+     {
+      "label": "Onam, der Sohn Ataras, einer anderen Frau Jerachmeels: Schammai und Jada",
+      "ref": "1CH.2.26-1CH.2.28",
+      "role": "Linie, die weitergeht",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "1CH.2.25",
+       "note": "Dieser Ram ist ein Sohn Jerachmeels, nicht sein Bruder Ram aus [[1CH.2.9]]."
+      }
+     ]
+    },
+    "visual": "tree",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "tree",
+    "subtype": "Die Linien von Schammai und Jada",
+    "range": "1CH.2.28-1CH.2.41",
+    "elements": [
+     {
+      "label": "Schammai: Nadab und Abischur; Abischur hat mit Abihajil die Söhne Achban und Molid",
+      "ref": "1CH.2.28-1CH.2.29"
+     },
+     {
+      "label": "Nadab: Seled, der ohne Söhne stirbt, und Appajim → Jischi → Scheschan",
+      "ref": "1CH.2.30-1CH.2.31"
+     },
+     {
+      "label": "Jada: Jeter, der ohne Söhne stirbt, und Jonatan mit den Söhnen Pelet und Sasa",
+      "ref": "1CH.2.32-1CH.2.33"
+     },
+     {
+      "label": "Scheschan hat nur Töchter; er gibt Jarha, seinem ägyptischen Knecht, seine Tochter zur Frau: Attai → Natan → Sabad → Eflal → Obed → Jehu → Asarja → Helez → Elasa → Sismai → Schallum → Jekamja → Elischama",
+      "ref": "1CH.2.34-1CH.2.41",
+      "role": "Fortsetzung über die Tochter"
+     }
+    ],
+    "features": {
+     "pattern_break": [
+      {
+       "ref": "1CH.2.33-1CH.2.41",
+       "note": "«Das waren die Nachkommen Jerachmeels» schliesst die Liste ab; danach folgt noch, wie Scheschans Linie über seine Tochter weitergeht."
+      }
+     ],
+     "interpretation": [
+      {
+       "refs": [
+        "1CH.2.31",
+        "1CH.2.34"
+       ],
+       "note": "2,31 nennt als «Söhne Scheschans» Achlai; nach 2,34 hatte er keine Söhne. Ob Achlai eine Tochter oder ein späterer Nachkomme ist, sagt der Text nicht."
+      }
+     ]
+    },
+    "visual": "tree",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1CH.2.25-1CH.2.33",
+   "text_de": "Jerachmeel hat fünf Söhne und von Atara den Sohn Onam; dessen Nachkommen stehen in den Linien von Schammai und Jada.",
+   "reason_de": "Der Baum trägt den Abschnitt und zählt als ein Moment (Kriterium 1).",
+   "keywords": [
+    "die Söhne Jerachmeels, des Erstgeborenen Hezrons",
+    "die Mutter Onams",
+    "die Nachkommen Jerachmeels"
+   ]
+  },
+  {
+   "reference": "1CH.2.34-1CH.2.41",
+   "text_de": "Scheschan hat keine Söhne, sondern nur Töchter; er gibt Jarha, seinem ägyptischen Knecht, seine Tochter zur Frau, und von ihrem Sohn Attai führt die Linie bis zu Elischama.",
+   "reason_de": "Die einzige erzählte Handlung des Abschnitts (Kriterien 2 und 3).",
+   "keywords": [
+    "Scheschan hatte keine Söhne, sondern nur Töchter",
+    "einen ägyptischen Knecht",
+    "Attai",
+    "Elischama"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Abischurs Frau Abihajil mit ihren Söhnen und die Söhne Jonatans (2,29.33) – in der Struktur",
+  "Die zehn Namen zwischen Natan und Elischama, einzeln (2,36–41) – in der Struktur"
+ ],
+ "persons": [],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1CH.2.25-1CH.2.41",
+   "fingerprint": "79f9b1bb7dc6b52a"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ }
+}
