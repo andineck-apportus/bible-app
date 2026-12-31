@@ -247,11 +247,19 @@ def _ohne_fehlalarm(t):
     return FEHLALARM_ID.sub("", FEHLALARM_TITEL.sub(r"\1s ", FEHLALARM.sub(r"\1aa", t)))
 
 
+def _ohne_fremd(t):
+    """Ohne die Namen und fremdsprachigen Titel aus mundart.FREMD (z. B. den Ortsnamen «Jaar», Ps 132,6)."""
+    for f in mundart.FREMD:
+        t = t.replace(f, " ")
+    return t
+
+
 def pruefe_mundart(texte, wo, streng=True):
     """Bricht ab, wenn ein Mundart-Text eine abgelöste Form der Lukas-Liste (MUNDART) oder – mit streng (Vorgabe) – einen
     Fund von scripts/mundart.py (docs/ZUERITUEUETSCH.md) enthält. Ausgenommen sind die Fehlalarme in FEHLALARM."""
     texte = list(_flach(list(texte)))
-    alt = sorted({f"{w} -> {MUNDART[w.lower()]}" for t in texte for w in _WORT.findall(t) if w.lower() in MUNDART})
+    alt = sorted({f"{w} -> {MUNDART[w.lower()]}" for t in texte for w in _WORT.findall(_ohne_fremd(t))
+                  if w.lower() in MUNDART})
     funde = sorted({f"{g} -> {neu} [{regel}]" for t in texte
                     for g, regel, neu in mundart.pruefe(_ohne_fehlalarm(t))}) if streng else []
     if alt or funde:
