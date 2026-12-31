@@ -2,6 +2,11 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.67 — 2026-12-31 — Ein Tipp auf einen Vers geht nicht mehr verloren
+
+- **Behoben:** War die Seite gerade beschäftigt, öffnete ein Tipp auf einen Vers ihn manchmal nicht. Der Zeitgeber, der die Lesestelle in die Adresse schreibt, überschrieb die eben angetippte Adresse, bevor die App sie las (seit 26.12.). Jetzt schreibt er nur, wenn noch die gezeigte Adresse dasteht. Der App-Test («landen») prüft den Fall mit einem echten Klick auf eine beschäftigte Seite.
+- Sehr wahrscheinlich war das auch der Grund für den Aussetzer des App-Tests «laden» beim ersten Lauf von v1.65.
+
 ## v1.66 — 2026-12-31 — Jeremia ganz übersetzt
 
 - **Jeremia 29–52 aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 675 Verse in 91 Abschnitten, mit Wortzuordnung, 634 Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu für das ganze Buch. Zusammen mit den Kapiteln 1–28 (v1.61) ist das Buch vollständig; die App zeigt es jetzt.
