@@ -2,6 +2,20 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.65 — 2026-12-31 — Hesekiel übersetzt
+
+- **Hesekiel aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1273 Verse in 182 Abschnitten, mit Wortzuordnung, 1116 Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Die App zeigt das ganze Buch.
+- **Gleiches bleibt gleich:** Der Satz «erkennen, dass ich JHWH bin», «Menschenkind», «Und das Wort JHWHs geschah zu mir» und «Spruch des Herrn JHWH» heissen im ganzen Buch gleich, ebenso doppelt überlieferte Stücke wie [[EZK.3.17-EZK.3.19]] und [[EZK.33.7-EZK.33.9]] oder die Lebewesen in Kapitel 1 und 10. Der Wortlaut ist auch mit Jeremia und 3. Mose abgestimmt.
+- **Harte Bilder bleiben hart:** Die Kapitel 16 und 23 reden von Jerusalem und Samaria als Frauen, mit sexueller Sprache und Gewalt. Der Lesetext schwächt das nicht ab und verstärkt es nicht; Titel und Zusammenfassungen sagen, dass es ein Bild und Rede JHWHs ist.
+- **Ankündigung, Anordnung und Bericht sind getrennt:** Was Hesekiel sieht, steht in den Zusammenfassungen in der Gegenwart, was JHWH ankündigt, mit «wird», was er anordnet, mit «soll».
+- **Masse stehen da wie im Text:** Nennt ein Vers in Kapitel 40 bis 48 keine Einheit, steht auch im Lesetext keine ([[EZK.45.1]], [[EZK.48.8]]); welche gemeint sein kann, sagt der Entscheid. Ob das Haus ein Bauplan, eine Ankündigung oder ein Bild ist, sagt der Text nicht; die Deutungen stehen in der Kernanalyse.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 236 Entscheide nennen eine andere Lesart oder Deutung mit Bewertung, 170 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Verszählung:** Hebräische und viele deutsche Ausgaben zählen [[EZK.20.45-EZK.20.49]] als 21,1–5 und Kapitel 21 darum fünf Verse höher.
+- **Menschen, Gruppen, Wesen und Orte:** 56 neue Einträge, mit den Kernanalysen verknüpft, zum Beispiel die vier Lebewesen, Ohola und Oholiba, Gog, der Mann mit der Messrute, die Ebene mit den vertrockneten Knochen und der Bach aus dem Haus JHWHs. Wen der Text nicht benennt, der heisst nach dem, was dasteht.
+- **Stammbaum:** Hesekiel und seine Frau stehen bei den Menschen in der Verbannung. Der Prophet heisst in der App jetzt überall wie das Buch, «Hesekiel» statt «Ezechiel».
+- **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 399 Verse mit JHWH in Hesekiel.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu Hesekiel fehlen noch.
+
 ## v1.63 — 2026-12-31 — Daniel, Hosea und Joel übersetzt
 
 - **Daniel, Hosea und Joel aus dem Hebräischen und Aramäischen übersetzt**, in Hochdeutsch und Züritüütsch: 627 Verse in 102 Abschnitten, mit Wortzuordnung, 615 Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Die App zeigt alle drei Bücher.
