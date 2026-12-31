@@ -286,7 +286,7 @@ GSW = {
  "MRK.15.32": "[De Christus]{1,2}, [de Chönig]{3,4} [vo Israel]{5}, [söll]{6} [jetzt]{7} [vom]{8,9} [Chrüüz]{10} [abechoo]{6}, [damit]{11} [mir]{12} [s gsehnd]{12} und{13} [glaubed]{14}!» Und{15} [die]{16}, wo [mit]{18} [ihm]{19} [gchrüüziget worde sind]{17}, [händ]{20} [en]{21} [beschimpft]{20}.",
  "MRK.15.33": "Und{1} [wo]{2} [di sächst]{4} [Stund]{3} [choo isch]{2}, [isch es]{6} [im]{7} [ganze]{8,9} [Land]{10} [fiischter]{5} [worde]{6} [bis]{11} [zur nüünte]{13} [Stund]{12}.",
  "MRK.15.34": "Und{1} [i de]{2} [nüünte]{3} [Stund]{4} [hät]{5} [Jesus]{6,7} [mit luuter]{9} [Stimm]{8} [grüeft]{5}: «[Eloi]{10}, [Eloi]{11}, [lema]{12} [sabachthani]{13}?», [das]{14} [heisst]{15} [übersetzt]{16}: «[Min]{19} [Gott]{17,18}, [min]{22} [Gott]{20,21}, [für was]{23,24} [häsch du]{25} [mich]{26} [verlaa]{25}?»",
- "MRK.15.35": "Und{1} [es paar]{2} [vo dene, wo dabii gstande sind]{3,4}, [händ das ghört]{5} und [gseit]{6}: «[Lueged]{7}, [er rüeft]{9} [em Elija]{8}!»",
+ "MRK.15.35": "Und{1} [es paar]{2} [vo dene, wo dabii gstande sind]{3,4}, [händ das ghört]{5} und [gseit]{6}: «[Lueged]{7}, [er rüeft]{9} [de Elija]{8}!»",
  "MRK.15.36": "[Eine]{3} [isch]{1} [aber]{2} [anegrännt]{1}, [hät]{5} [en Schwamm]{6} [mit Essig]{7} [gfüllt]{5} und [en]{8} [uf es Rohr]{9} [gsteckt]{8}. Er [hät]{10} [em]{11} [z trinke gää]{10} [und gseit]{12}: «[Warted]{13}, [mir wänd luege]{14}, [öb]{15} [de Elija]{17} [chunnt]{16} [go]{18} [en]{19} [abenäh]{18}!» ~4(καί «und» oder «au» nach τις; nöd eigens widergää)",
  "MRK.15.37": "[Jesus]{1,3} [hät]{4} [aber]{2} [en luute]{6} [Schrei]{5} [usgstosse]{4} und [isch gstorbe]{7}.",
  "MRK.15.38": "Und{1} [de Vorhang]{2,3} [im Tempel]{4,5} [isch]{6} [in zwei Stuck]{7,8} [verrisse]{6}, [vo]{9} [obe]{10} [bis]{11} [unde]{12}.",

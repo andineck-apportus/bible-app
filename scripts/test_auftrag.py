@@ -106,6 +106,9 @@ with tempfile.TemporaryDirectory() as t:
     for alt, neu in (("sini{1} eiget{2} Stadt{3}, es{4} eigets{5} Grab{6}, [sis eiget]{7} Huus{8}, s Eigetum", "sini{1} eigeni{2} Stadt{3}, es{4} eiges{5} Grab{6}, [sis eigene]{7} Huus{8}, s Eigetum"),
                      ("hät{1} zu{2} ihm{3} gseit{4}, [zu ihm]{5}", "hät{1} zuen{2} em{3} gseit{4}, [zuen em]{5}"),
                      ("ghört{1} dä{2} nöd{3} zu{4} ihm{5}. Zu ihm chömed ir.", "ghört{1} dä{2} nöd{3} zu{4} ihm{5}. Zu ihm chömed ir."),
+                     ("Und{1} JHWH{7} hät{2} [em Mose]{3,4} und{5} [em Aaron]{6} grüeft{2}; [sim]{7} Sohn{8} Josef{9} [grüeft]{10}", "Und{1} JHWH{7} hät{2} [de Mose]{3,4} und{5} [de Aaron]{6} grüeft{2}; [sin]{7} Sohn{8} Josef{9} [grüeft]{10}"),
+                     ("[du häsch]{1} mir{2} [grüeft]{1}, er rüeft em Elija.", "[du häsch]{1} mich{2} [grüeft]{1}, er rüeft de Elija."),
+                     ("Er rüeft em Volk zue, hät hinder em Bueb häre grüeft und rüeft zu dir. Uf em Bärg rüeft Jesus.", "Er rüeft em Volk zue, hät hinder em Bueb häre grüeft und rüeft zu dir. Uf em Bärg rüeft Jesus."),
                      ("händ das ghört und händ zu ihm gseit", "händ das ghört und händ zuen em gseit"),
                      ("De Verklärig vo Jesus erklärt er am sibete Tag, sibetuusig", "De Verklärig vo Jesus erchlärt er am sibte Tag, sibetuusig"),
                      ("er befilt, ich gibe, das gschiet, er findet settigs Guldigs", "er befiehlt, ich gib, das gscheht, er findt söttigs Goldigs")):

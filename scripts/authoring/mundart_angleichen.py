@@ -92,6 +92,11 @@ def wie_im_vers(ziel, vers):
             neu = re.sub(r"\beiget\b", form, ziel)
             if all(im_vers(t.strip(), vers) for t in neu.split("…")):
                 return neu
+    if not im_vers(ziel, vers):   # «rüefe» mit Wenfall: «em Elija» → «de Elija»
+        for a, b in mundart._WENFALL.items():
+            neu = re.sub(rf"^{a}\b", b, ziel)
+            if neu != ziel and im_vers(neu, vers):
+                return neu
     for a, b in (("zu ihm", "zuen em"), ("zuen em", "zu ihm")):
         if im_vers(a, ziel) and not im_vers(a, vers) and im_vers(b, vers):
             ziel = re.sub(rf"\b{a}\b", b, ziel)

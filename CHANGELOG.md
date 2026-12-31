@@ -2,6 +2,10 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.50 — 2026-12-31 — Züritüütsch: «hät de Mose grüeft»
+
+- **«rüefe» steht überall mit dem Wenfall** (Entscheid Andi Neck): «JHWH hät de Mose grüeft» ([[LEV.1.1]]) statt «em Mose grüeft», ebenso «du häsch mich grüeft» ([[1SA.3.5]]). «Em Volk zuerüefe» und «hinder em Bueb häre rüefe» bleiben. Bibeltext, Wortzuordnung und Zusammenfassungen sind angeglichen; das Prüfwerkzeug meldet die alte Form.
+
 ## v1.49 — 2026-12-31 — Züritüütsch: zehn Formen entschieden, «Hiob» überall gleich
 
 - **Zehn Mundartformen in allen Büchern einheitlich** (Entscheid Andi Neck nach Vorlage mit Satzbeispielen und Auszählung echter Texte): «goldig», «findt», «erchläre», «eigeni», «söttig», «zuen em» (betont bleibt «zu ihm»), «gscheht», «sibte», «befiehlt», «ich gib». Bibeltext, Wortzuordnung, Zusammenfassungen und Erklärtexte sind angeglichen; `scripts/mundart.py` prüft die Formen auch in neuen Übersetzungen.

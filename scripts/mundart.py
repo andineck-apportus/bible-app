@@ -304,9 +304,44 @@ def betont(text, m):
     return bool(_BETONT_VOR.search(vor) or _BETONT_NACH.match(nach) or re.search(r"\bund$", vor) and _VORANGESTELLT.match(nach))
 
 
+# «rüefe» mit Wenfall (Entscheid Andi Neck 2026-12-31): «hät de Mose grüeft», «du häsch mich grüeft». Der Wemfall bleibt bei zuerüefe, nacherüefe
+# und nach einem Verhältniswort («hinder em Bueb häre grüeft», «zu dir rüefe»).
+_G = rf"{_MARKE} \[?"
+_N = r"[A-ZÄÖÜ][\w-]+"
+_RUEFE = [re.compile(rf"(?<!\w)(?P<w>em|mim|dim|sim)(?P<g>{_G})(?P<n>{_N})(?=(?:{_G}(?:und{_G}em{_G})?{_N})?{_G}(?:la{_G})?(?:grüeft|rüeft|rüefe)\b)"),
+          re.compile(rf"(?<=\brüeft)(?P<v>{_G}(?:(?:er|si|es|JHWH|Jesus|(?:de|d) {_N}){_G})?)(?P<w>em|mim|dim|sim)(?P<g>{_G})(?P<n>{_N})"),
+          re.compile(rf"(?<=\brüef)(?P<v>{_G})(?P<w>em|mim|dim|sim)(?P<g>{_G})(?P<n>{_N})"),
+          re.compile(rf"(?<!\w)(?P<w>mir|dir)(?P<g>)(?P<n>)(?={_G}(?:grüeft|rüeft)\b)")]
+_VERHAELTNIS = re.compile(r"\b(?:zu|zuen|vo|vor|bi|mit|us|uf|i|in|hinder|nach|gäge|under|über|a|an|ab|für|näbed|won?)$", re.I)
+_NACHGESTELLT = re.compile(r"^[^.!?:;«»‹›]*\b(?:zue|nache|naa)\b")
+_WENFALL = {"em": "de", "mim": "min", "dim": "din", "sim": "sin", "mir": "mich", "dir": "dich"}
+_SAECHLICH = {"Volk", "Chind", "Heer", "Land", "Meitli"}
+
+
+def _rueefe(text):
+    """Alle Stellen (Anfang, Ende, Wort, neu), an denen «rüefe» mit dem Wemfall steht."""
+    ohne = lambda s: re.sub(r"\]?\{[\d,-]+\}|\[(?!\[)", "", s)
+    for rx in _RUEFE:
+        for m in rx.finditer(text):
+            vor, nach = ohne(text[:m.start("w")]).rstrip(), ohne(text[m.end():])
+            if _VERHAELTNIS.search(vor) or _NACHGESTELLT.match(nach):
+                continue
+            if m["w"] == "mir" and not re.search(r"\bhä(?:t|sch)$", vor):   # «mir» heisst auch «wir»
+                continue
+            yield m.start("w"), m.end("w"), m["w"], "s" if m["w"] == "em" and m["n"] in _SAECHLICH else _WENFALL[m["w"]]
+
+
+def rueefe(text):
+    for a, e, _, neu in sorted(set(_rueefe(text)), reverse=True):
+        text = text[:a] + neu + text[e:]
+    # zweites Glied: «rüeft de Mose und em Aaron»
+    return re.sub(rf"(\brüeft{_G}(?:(?:er|si|es|JHWH|Jesus|(?:de|d) {_N}){_G})?de{_G}{_N}{_G}und{_G})em(?={_G}{_N})",
+                  lambda m: m.group(0) if _NACHGESTELLT.match(text[m.end():]) else m.group(1) + "de", text)
+
+
 def kontext(text):
     """Wendet die Regeln an, die den Satz brauchen; für ganze Texte, nicht für einzelne Wörter der Zuordnung."""
-    text = _EIGET.sub(_eiget, text)
+    text = rueefe(_EIGET.sub(_eiget, text))
     return _ZU_IHM.sub(lambda m: m.group(0) if betont(text, m) else f"zuen{m.group(1)}em", text)
 
 
@@ -367,6 +402,8 @@ def pruefe(text):
             funde.append((m.group(0), regel, neu))
     for m in _EIGET.finditer(text or ""):
         funde.append((m.group(0), "Entscheid 2026-12-31", "eigeni, eigene, eiges"))
+    for a, e, w, neu in _rueefe(text or ""):
+        funde.append((text[a:e + 20].strip(), "Entscheid 2026-12-31 (rüefe)", neu + " … (rüefe mit Wenfall)"))
     for m in _ZU_IHM.finditer(text or ""):
         if text[:m.start()].strip() and not betont(text, m):   # «zu ihm» allein (Zitat eines Wortes) kann betont sein
             funde.append((m.group(0), "Entscheid 2026-12-31", "zuen em (betont: zu ihm)"))

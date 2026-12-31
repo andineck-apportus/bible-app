@@ -282,6 +282,9 @@ Wikipedia, dazu Blogs und eine Mundartausgabe des Blick; dieselben Texte wie obe
   `elei`, `sälber` und neben einem zweiten `zu` (`zu ihm und zu de Manne`), dazu `Also wänd mir zu ihm usegaa` ([[HEB.13.13]]).
 - **Anrede an Gott:** `JHWH, du Gott vo Israel`, nicht «JHWH, de Gott vo Israel». Wo über Gott gesprochen wird, bleibt der Artikel.
 - Ebenso, ohne eigene Vorlage: `achzg` auch in Zusammensetzungen (`achzgtuusig`).
+- **`rüefe` mit Wenfall:** `Gott hät de Mänsch grüeft` ([[GEN.3.9]]), `hät de Mose grüeft` ([[LEV.1.1]]), `du häsch mich grüeft` ([[1SA.3.5]]), nicht «hät em Mose grüeft».
+  Im Bestand stand der Wenfall schon häufiger. Der Wemfall bleibt bei `zuerüefe` und `nacherüefe` (`rüeft em Volk zue`), nach einem Verhältniswort
+  (`hinder em Bueb häre grüeft`) und bei `rüefe zu` (`ich rüefe zu dir`).
 
 ### Gott, Jesus und der Heilige Geist (Entscheid Andi Neck 2026-11-24)
 
