@@ -2,6 +2,25 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.52 — 2026-12-31 — Züritüütsch: «kein Maa, kei Frau, keis Huus»
+
+- **«kei» richtet sich nach dem Geschlecht des Worts** (Entscheid Andi Neck): männlich «kein Sohn» ([[2KI.4.14]]), weiblich und in der Mehrzahl «kei Pflanze» ([[GEN.2.5]]), sächlich «keis Brot» und «keis Wasser» ([[1KI.13.9]]). Vorher stand männlich immer «kei» und sächlich beides. 403 Verse, die Wortzuordnung, Zusammenfassungen, Hinweise und Hintergrundtexte sind angeglichen. Das Prüfwerkzeug meldet die alte Form bei eindeutigen Wörtern; wo Einzahl und Mehrzahl gleich lauten («Chind», «Zeiche»), ist nach dem Sinn entschieden.
+
+## v1.51 — 2026-12-31 — Züritüütsch: «en einzigi Stund»
+
+- **Vor einem weiblichen Wort mit Vokal heisst der Artikel «en»** (Entscheid Andi Neck): «en einzigi Stund» ([[MAT.26.40]]), «en Antwort», «en Abgab». Vor Konsonant bleibt «e gueti Frau». 91 Verse und die Zusammenfassungen, Hinweise und Hintergrundtexte sind angeglichen; das Prüfwerkzeug meldet die alte Form.
+
+## v1.50 — 2026-12-31 — Züritüütsch: «hät de Mose grüeft»
+
+- **«rüefe» steht überall mit dem Wenfall** (Entscheid Andi Neck): «JHWH hät de Mose grüeft» ([[LEV.1.1]]) statt «em Mose grüeft», ebenso «du häsch mich grüeft» ([[1SA.3.5]]). «Em Volk zuerüefe» und «hinder em Bueb häre rüefe» bleiben. Bibeltext, Wortzuordnung und Zusammenfassungen sind angeglichen; das Prüfwerkzeug meldet die alte Form.
+
+## v1.49 — 2026-12-31 — Züritüütsch: zehn Formen entschieden, «Hiob» überall gleich
+
+- **Zehn Mundartformen in allen Büchern einheitlich** (Entscheid Andi Neck nach Vorlage mit Satzbeispielen und Auszählung echter Texte): «goldig», «findt», «erchläre», «eigeni», «söttig», «zuen em» (betont bleibt «zu ihm»), «gscheht», «sibte», «befiehlt», «ich gib». Bibeltext, Wortzuordnung, Zusammenfassungen und Erklärtexte sind angeglichen; `scripts/mundart.py` prüft die Formen auch in neuen Übersetzungen.
+- **Anrede an Gott:** In Gebeten heisst es auf Züritüütsch «JHWH, du Gott vo Israel» statt «JHWH, de Gott vo Israel», zum Beispiel [[1KI.8.23]]. Wo über Gott gesprochen wird, bleibt der Artikel.
+- **Kürzel passen zum Buchnamen:** Die App zitiert «Hiob 19,25», «Pred 3,1» und «Hes 37,1» statt «Ijob», «Koh» und «Ez», ebenso «Rut» statt «Ruth». Esra, Obadja und Jona heissen beim Zitieren jetzt wie in der übrigen Dokumentation «Esra», «Obd» und «Jona». Ein Test vergleicht die zwei Listen der Kürzel. Eingaben mit den alten Kürzeln funktionieren weiterhin. Auch in den Erklärtexten steht überall «Hiob».
+- Regeln in [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md) und [BIBELSTELLEN.md](docs/BIBELSTELLEN.md). Muttersprachlich geprüft sind die Texte als Ganzes nicht.
+
 ## v1.48 — 2026-12-29 — Nehemia, Ester und Hiob übersetzt
 
 - **Nehemia, Ester und Hiob ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1642 Verse in 202 Abschnitten (Nehemia 405, Ester 167, Hiob 1070 Verse), mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für jedes Buch. Damit stehen vierundvierzig ganze Bücher in der App.

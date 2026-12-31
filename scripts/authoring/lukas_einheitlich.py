@@ -88,7 +88,7 @@ EGEN_GSW = ("Erzählformle ἐγένετο («es isch gsii») nach em Vorbild vo
             "en Abschnitt aafangt, isch si widergää – καὶ ἐγένετο «Und es isch gsii», ἐγένετο δέ «Es isch aber gsii», wie i "
             "[[LUK.11.1]] (" + _marken(ABSCHNITTSBEGINN) + "). Innerhalb vom Abschnitt, wo si nume de nächscht Schritt "
             "aahänkt, isch si nöd eigens widergää, wil si de Satz deet nur schwärfällig macht (" + _marken(INNERHALB) + "). "
-            "Wo ἐγένετο es eigets Verb isch («isch worde», «isch choo», «isch gsii», «hät s gää»), isch es eso übersetzt.")
+            "Wo ἐγένετο es eiges Verb isch («isch worde», «isch choo», «isch gsii», «hät s gää»), isch es eso übersetzt.")
 EGEN_SKIP_DE = "ἐγένετο «es geschah»: Erzählformel innerhalb des Abschnitts; nicht eigens wiedergegeben"
 EGEN_SKIP_GSW = "ἐγένετο «es isch gsii»: Erzählformle innerhalb vom Abschnitt; nöd eigens widergää"
 
@@ -135,7 +135,7 @@ MUNDART = {
     "dar", "daarstelle": "darstelle", "daarstellig": "darstellig", "daarstellt": "darstellt", "daarzstelle":
     "darzstelle", "daate": "date", "einzaal": "einzahl", "zaal": "zahl", "zaale": "zahle", "zaalt": "zahlt",
     "zaalzeiche": "zahlzeiche", "meerzaal": "mehrzahl", "värszaale": "värszahle", "erchläärt": "erchlärt",
-    "erkläärig": "erklärig", "erkläärige": "erklärige", "erfaart": "erfahrt", "faarplan": "fahrplan", "himmelfaart":
+    "erkläärig": "erchlärig", "erkläärige": "erchlärige", "erfaart": "erfahrt", "faarplan": "fahrplan", "himmelfaart":
     "himmelfahrt", "widerfaare": "widerfahre", "gfaar": "gfahr", "fleet": "fleht", "frööge": "fröge", "fääled":
     "fehled", "fäälentwicklige": "fehlentwicklige", "fääler": "fehler", "verfäält": "verfehlt", "gleerte": "glehrte",
     "gläägeheit": "glägeheit", "gnaad": "gnad", "graabe": "grabe", "groosszügig": "grosszügig", "gseend": "gsehnd",
@@ -172,7 +172,7 @@ MUNDART = {
     "königspaläscht": "chönigspalascht", "königspalääscht": "chönigspalascht", "königswürde": "chönigswürde",
     "königswürdi": "chönigswürdi", "dreikönigstag": "dreichönigstag", "gottesknächt": "gotteschnächt", "diräkter":
     "direkter", "diräkts": "direkts", "indiräkt": "indirekt", "drüümal": "drümal", "sölled": "söled", "welles":
-    "weles", "sigid": "seiged", "chöntsch": "chönntsch", "kein": "kei", "dem": "däm", "achtzää": "achtzäh", "achzää":
+    "weles", "sigid": "seiged", "chöntsch": "chönntsch", "dem": "däm", "achtzää": "achtzäh", "achzää":
     "achtzäh", "drizää": "drizäh", "föifzää": "füfzäh", "nüünzää": "nüünzäh", "siebezää": "sibezäh", "dezueggää":
     "dezuegää", "mitggää": "mitgää", "zruggzale": "zruggzahle", "heuchler": "hüüchler", "aposchtelgschicht":
     "apostelgschicht", "jaarhundert": "jahrhundert", "jaarzähnt": "jahrzähnt", "tämpelbezirk": "tempelbezirk",
@@ -193,7 +193,7 @@ MUNDART = {
     "treui": "tröii", "niedrigi": "nidrigi", "niedrigkeit": "nidrigkeit",
     "gliederig": "gliderig", "gliederigsbild": "gliderigsbild", "siebezäh": "sibezäh", "siebetägig": "sibetägig",
     "siebetägige": "sibetägige", "underschid": "underschiid", "unterschid": "underschiid", "abschid": "abschiid",
-    "abschidsred": "abschiidsred", "erkläärige": "erklärige", "erkläärig": "erklärig", "stärn": "stern",
+    "abschidsred": "abschiidsred", "erkläärige": "erchlärige", "erkläärig": "erchlärig", "stärn": "stern",
     "stärne": "sterne", "abegchnüület": "abegchnület", "chnüület": "chnület", "umchehrig": "umkehrig",
     "umchehr": "umkehr", "krüüzti": "gchrüüzti", "chrüzigig": "chrüüzigig",
     "überiicho": "überiichoo", "umcho": "umchoo", "inezcho": "inezchoo", "entcho": "entchoo", "ender": "eher",
@@ -241,7 +241,7 @@ def _flach(x):
 # Imperativ «häb» (von «haa») in festen Wendungen; scripts/mundart.py meldet «häb» als Konjunktiv (-> «heb»).
 # Auszeichnungsfest ([Häb]{3} [kei Angscht]{4,5}). Dazu englische Buchtitel mit Genitiv-Apostroph («Luke's Gospel»), die
 # das Apostroph-Muster (Regel 1.11) sonst meldet.
-FEHLALARM = re.compile(r"\b([Hh])äb(?=(?:\]\{[^}]*\})?\s+\[?(?:kei|keis|keini|Erbarme|Geduld|Sorg|Acht|Vertroue|Muet)\b)")
+FEHLALARM = re.compile(r"\b([Hh])äb(?=(?:\]\{[^}]*\})?\s+\[?(?:kei|kein|keis|keini|Erbarme|Geduld|Sorg|Acht|Vertroue|Muet)\b)")
 FEHLALARM_TITEL = re.compile(r"\b(Luke|Mark|Matthew|John)['’]s (?=Gospel\b)")
 # Datensatz-IDs im Text (FIND-LUK-0008): «FIND» ist kein Mundartwort (Wortliste: «find» -> «fiind»).
 FEHLALARM_ID = re.compile(r"\b[A-Z]{2,}(?:-[A-Z0-9]+)+\b")

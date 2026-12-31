@@ -72,13 +72,13 @@ _ERGAENZT = {
          "fischternis fischteri tämpelwiiig brüedere stedt diräkt tumm",
 }
 _ERGAENZT["Runde 3"] = ("läär lääre lääri lääres spaat spoot spööter schöön schööni schööner schöönscht chräit "
-                       "gchräit dräit umdräit gsät chilche volch hääggli hääkli wortlut kein dem bliibid glaubid "
+                       "gchräit dräit umdräit gsät chilche volch hääggli hääkli wortlut dem bliibid glaubid "
                        "dörfid seigid")
 _ZIEL_R3 = {"läär": "leer", "lääre": "leere", "lääri": "leeri", "lääres": "leeres", "spaat": "spät", "spoot": "spät",
             "spööter": "spöter", "schöön": "schön", "schööni": "schöni", "schööner": "schöner",
             "schöönscht": "schönscht", "chräit": "chräht", "gchräit": "gchräht", "dräit": "dräht", "umdräit": "umdräht",
             "gsät": "gsäit", "chilche": "chile", "volch": "volk", "hääggli": "häggli", "hääkli": "häggli",
-            "wortlut": "wortluut", "kein": "kei", "dem": "däm", "bliibid": "bliibed", "glaubid": "glaubed",
+            "wortlut": "wortluut", "dem": "däm", "bliibid": "bliibed", "glaubid": "glaubed",
             "dörfid": "dörfed", "seigid": "seiged"}
 _ERGAENZT["Runde 4"] = ("zügnis zügnisse ellei det gförchtet förchte förcht förchted verriisse umchert umchere umchered "
                        "umgchert chräie erniedriget erniedrige aagchündt stärn stärne eues voruusgseit voruussag "
@@ -112,12 +112,12 @@ _ZIEL_VERGLEICH = {
     "lengi": "längi", "lenger": "länger", "wem": "wäm", "zähnte": "zehnte", "stäle": "stähle", "narig": "nahrig", "blaase": "blase",
     "blaast": "blast", "ufblaase": "ufblase", "ufblaast": "ufblast", "schooss": "schoss", "rach": "raach", "plaant": "plant", "ruehm": "ruem",
     "rueh": "rue", "unrueh": "unrue", "unruehe": "unrue", "muetter": "mueter", "muetterliib": "mueterliib", "vilicht": "villicht",
-    "befil": "befihl", "bätet": "bättet", "versiglet": "versieglet", "nümme": "nüme", "devoo": "devo", "hüttige": "hütige",
+    "befil": "befiehl", "bätet": "bättet", "versiglet": "versieglet", "nümme": "nüme", "devoo": "devo", "hüttige": "hütige",
     "hüttigi": "hütigi", "chömmende": "chömende", "chönted": "chönnted", "vorus": "voruus", "voruusgange": "vorusgange", "daastaa": "dastaa",
     "zruggää": "zrugggää", "allei": "elei", "denn": "dänn", "friede": "fride", "emene": "eme", "irer": "irere", "ärn": "ernte",
     "hüchelei": "hüüchelei", "glichnis": "gliichnis", "opfergaab": "opfergab", "muess": "mues", "chönne": "chöne", "usggange": "usgange",
     "schwigervatter": "schwiegervatter", "schwiegervater": "schwiegervatter", "schwiegermuetter": "schwiegermueter", "änet": "ännet", "toterich": "toteriich", "füfzä": "füfzäh", "verfälig": "verfehlig",
-    "passamaal": "passamahl", "menschesohn": "mänschesohn", "chum": "chume", "gschieht": "gschiet", "gstärkt": "gstärcht",
+    "passamaal": "passamahl", "menschesohn": "mänschesohn", "chum": "chume", "gschieht": "gscheht", "gschiet": "gscheht", "gstärkt": "gstärcht",
     "dört": "deet", "dörthi": "deethii", "dörthii": "deethii", "moorn": "morn",
     "dethii": "deethii", "dethi": "deethii", "dethär": "deethär", "tänke": "dänke", "tänk": "dänk", "tänkt": "dänkt", "tänked": "dänked", "tänksch": "dänksch",
     "tüüte": "düüte", "tüütet": "düütet", "tüüted": "düüted", "tüütli": "düütli", "tüütlich": "düütlich", "tüütlichi": "düütlichi", "tüütlicher": "düütlicher"}
@@ -165,8 +165,9 @@ MUSTER = [
     # Gegenrichtung: «Gott vo Israel», «Gott vom Fride» ohne Artikel → «de Gott vo …»; ausgenommen, wo «vo/vom» zum Verb
     # oder zu einem anderen Wort gehört («Gott vo ganzem Herze liebe», «laat Gott vom Böse ab», «was Gott vo sich seit»,
     # «underscheidet de Geischt vo Gott vom Geischt …», «hät Gott vo de Tote uferweckt»)
-    (re.compile(r"(?<!\b[Dd]e )(?<!\b[Ee]n )(?<!\b[Ee]m )(?<!\b[Vv]om )(?<!\b[Zz]um )(?<!\b[Bb]im )(?<!\b[Ii]m )(?<!\bkei )"
-                r"(?<!\bsin )(?<!\bmin )(?<!\bdin )(?<!\böise )\bGott vom? (?!ganzem\b|sich\b|Böse\b|Chliinere\b|Geischt\b|de Tote\b)"), "Gott vo … ohne Artikel", "2 Artikel", "de Gott vo …"),
+    # In der Anrede steht «du» statt des Artikels: «JHWH, du Gott vo de Heerschare» (Psalmen, 2026-12-31)
+    (re.compile(r"(?<!\b[Dd]e )(?<!\b[Ee]n )(?<!\b[Ee]m )(?<!\b[Vv]om )(?<!\b[Zz]um )(?<!\b[Bb]im )(?<!\b[Ii]m )(?<!\bkei )(?<!\bkein )"
+                r"(?<!\bsin )(?<!\bmin )(?<!\bdin )(?<!\böise )(?<!\b[Dd]u )\bGott vom? (?!ganzem\b|sich\b|Böse\b|Chliinere\b|Geischt\b|de Tote\b)"), "Gott vo … ohne Artikel", "2 Artikel", "de Gott vo …"),
     # nicht umschreiben mit «em Abraham sin Gott» (Entscheid Andi Neck 2026-11-24)
     (re.compile(r"\bem [A-ZÄÖÜ][a-zäöü]+ sin Gott\b"), "em … sin Gott", "2 Artikel", "de Gott vom …"),
     # vergää (vergeben: er vergit) ≠ vergaa (vergehen: es vergaat) – Sünde und Schuld werden vergää (Prüfung 2026-11-24)
@@ -216,8 +217,23 @@ STAEMME = [
     (r"(?<![Ss])([Cc])hlaag(?=t?\b)", r"\1hlag", "Chlag, chlagt"),
     (r"(\b|Öl|öl|Tempel|Wii)([Bb])erg(?=predig|land|e?\b)", r"\1\2ärg", "Bärg, Ölbärg"),
 ]
+# Entscheid Andi Neck 2026-12-31 nach Vorlage mit Satzbeispielen (docs/ZUERITUEUETSCH.md «Entscheide vom 31.12.2026»)
+STAEMME_ENTSCHEID = [
+    (r"([Gg])uldig", r"\1oldig", "goldig"),
+    (r"([Ff])indet\b", r"\1indt", "findt"),
+    (r"(?<![Vv])([Ee])rklär", r"\1rchlär", "erchläre, Erchlärig (aber: verkläre)"),
+    (r"\b([Ss])ettig", r"\1öttig", "söttig, söttigi, söttigs"),
+    (r"\b([Ss])ibet(?=(?:e[nmr]?|i|s)?\b)", r"\1ibt", "am sibte Tag (aber: sibetuusig)"),
+    (r"\b([Bb]ef|[Ee]mpf)ih?l(?=t?\b|sch\b)", r"\1iehl", "befiehlt, empfiehlt"),
+    (r"([Gg])ibe\b", r"\1ib", "ich gib"),
+    (r"([Aa])chtzg", r"\1chzg", "achzg"),
+    (r"\b([Ee])igetli", r"\1igentli", "eigentli"),
+    (r"\b([Ee])iget(?=(?:e|i|er|em)\b)", r"\1igen", "eigeni, eigene (aber: Eigetum)"),
+    (r"\b([Ee])igets\b", r"\1iges", "es eiges Huus"),
+]
 ABGLEICH = [
     *((re.compile(rx), neu, "Vergleich 2026-12-28", hinweis) for rx, neu, hinweis in STAEMME),
+    *((re.compile(rx), neu, "Entscheid 2026-12-31", hinweis) for rx, neu, hinweis in STAEMME_ENTSCHEID),
     (re.compile(r"\b([Bb])i(?= ich\b)"), r"\1in", "Vergleich 2026-12-28", "bin ich (sonst bi)"),
     (re.compile(r"\b([Ss]o) spricht(?= (?:JHWH|de)\b)"), r"\1 seit", "Leitbegriffe", "So seit JHWH (Botenformel)"),
     (re.compile(r"\b([Bb])in\b(?! ich\b)"), r"\1i", "Vergleich 2026-12-28", "bi (nur vor ich: bin ich)"),
@@ -262,6 +278,152 @@ ABGLEICH = [
 
 _GLEIT = re.compile(r"\b([Ww]o|[Ww]ie|[Zz]ue|[Cc]ha) (er|es|em|en)\b")
 _GLEIT_ZUVIEL = re.compile(r"\b([Ww]o|[Ww]ie)n (ich|si|me|mer|ir|s|alli|irgend|iifrig|imene)\b")
+
+
+# Formen, die vom Satz abhängen (Entscheid 2026-12-31). Die Muster lesen auch über Wortnummern hinweg («[zu]{4} ihm{5}»).
+_MARKE = r"(?:\]?\{[\d,-]+\})?"
+_EIGET = re.compile(rf"(?:\b(\w+)({_MARKE} \[?))?\b([Ee])iget\b")
+_ZU_IHM = re.compile(rf"\bzu({_MARKE} \[?)ihm\b")
+_BETONT_VOR = re.compile(r"\b(?:au|wänd mir|ghör\w*(?: (?:dä|die|das|er|si|es|mir|ir|nöd|alles|niemer|öpper)){0,2})$")   # nicht «händ das ghört und händ zu ihm gseit»
+_BETONT_NACH = re.compile(r" (?:ghör|elei\b|sälber\b|(?:und|oder) zu[mr]?\b|usegaa, vor s Lager)")
+_VORANGESTELLT = re.compile(r" (?:seit|säged|wird|redt)\b")   # «und zu ihm seit er: …»
+
+
+def _eiget(m):
+    """Unverändertes «eiget»: weiblich «eigeni», nach «es/keis» «eiges», sonst «eigene» («sini eigeni Stadt», «es eiges Grab», «sis eigene Huus»)."""
+    w = (m.group(1) or "").lower()
+    form = "eigeni" if w.endswith("i") or w == "e" else "eiges" if w in ("es", "keis") else "eigene"
+    return (m.group(1) or "") + (m.group(2) or "") + m.group(3) + form[1:]
+
+
+def betont(text, m):
+    """«zu ihm» trägt den Ton und bleibt: am Satzanfang (gross geschrieben, kein Fund), vorangestellt, bei «ghöre», «au», «elei»,
+    «sälber», neben einem zweiten «zu» und in «also wänd mir zu ihm usegaa» ([[HEB.13.13]])."""
+    ohne = lambda s: re.sub(r"\]?\{[\d,-]+\}|\[(?!\[)", "", s)
+    vor, nach = ohne(text[:m.start()]).rstrip()[-60:], ohne(text[m.end():])[:30]
+    return bool(_BETONT_VOR.search(vor) or _BETONT_NACH.match(nach) or re.search(r"\bund$", vor) and _VORANGESTELLT.match(nach))
+
+
+# «rüefe» mit Wenfall (Entscheid Andi Neck 2026-12-31): «hät de Mose grüeft», «du häsch mich grüeft». Der Wemfall bleibt bei zuerüefe, nacherüefe
+# und nach einem Verhältniswort («hinder em Bueb häre grüeft», «zu dir rüefe»).
+_G = rf"{_MARKE} \[?"
+_N = r"[A-ZÄÖÜ][\w-]+"
+_RUEFE = [re.compile(rf"(?<!\w)(?P<w>em|mim|dim|sim)(?P<g>{_G})(?P<n>{_N})(?=(?:{_G}(?:und{_G}em{_G})?{_N})?{_G}(?:la{_G})?(?:grüeft|rüeft|rüefe)\b)"),
+          re.compile(rf"(?<=\brüeft)(?P<v>{_G}(?:(?:er|si|es|JHWH|Jesus|(?:de|d) {_N}){_G})?)(?P<w>em|mim|dim|sim)(?P<g>{_G})(?P<n>{_N})"),
+          re.compile(rf"(?<=\brüef)(?P<v>{_G})(?P<w>em|mim|dim|sim)(?P<g>{_G})(?P<n>{_N})"),
+          re.compile(rf"(?<!\w)(?P<w>mir|dir)(?P<g>)(?P<n>)(?={_G}(?:grüeft|rüeft)\b)")]
+_VERHAELTNIS = re.compile(r"\b(?:zu|zuen|vo|vor|bi|mit|us|uf|i|in|hinder|nach|gäge|under|über|a|an|ab|für|näbed|won?)$", re.I)
+_NACHGESTELLT = re.compile(r"^[^.!?:;«»‹›]*\b(?:zue|nache|naa)\b")
+_WENFALL = {"em": "de", "mim": "min", "dim": "din", "sim": "sin", "mir": "mich", "dir": "dich"}
+_SAECHLICH = {"Volk", "Chind", "Heer", "Land", "Meitli"}
+
+
+def _rueefe(text):
+    """Alle Stellen (Anfang, Ende, Wort, neu), an denen «rüefe» mit dem Wemfall steht."""
+    ohne = lambda s: re.sub(r"\]?\{[\d,-]+\}|\[(?!\[)", "", s)
+    for rx in _RUEFE:
+        for m in rx.finditer(text):
+            vor, nach = ohne(text[:m.start("w")]).rstrip(), ohne(text[m.end():])
+            if _VERHAELTNIS.search(vor) or _NACHGESTELLT.match(nach):
+                continue
+            if m["w"] == "mir" and not re.search(r"\bhä(?:t|sch)$", vor):   # «mir» heisst auch «wir»
+                continue
+            yield m.start("w"), m.end("w"), m["w"], "s" if m["w"] == "em" and m["n"] in _SAECHLICH else _WENFALL[m["w"]]
+
+
+def rueefe(text):
+    for a, e, _, neu in sorted(set(_rueefe(text)), reverse=True):
+        text = text[:a] + neu + text[e:]
+    # zweites Glied: «rüeft de Mose und em Aaron»
+    return re.sub(rf"(\brüeft{_G}(?:(?:er|si|es|JHWH|Jesus|(?:de|d) {_N}){_G})?de{_G}{_N}{_G}und{_G})em(?={_G}{_N})",
+                  lambda m: m.group(0) if _NACHGESTELLT.match(text[m.end():]) else m.group(1) + "de", text)
+
+
+# Weiblicher unbestimmter Artikel vor Vokal «en» (Entscheid Andi Neck 2026-12-31): «en einzigi Stund», «en Antwort», «won en Abgab»; sonst «e gueti Frau».
+# «e» ist im Züritüütschen immer der weibliche Artikel (männlich «en», sächlich «es»). Liest über Wortnummern hinweg («[e]{3} einzigi{4}»).
+_E_VOKAL = re.compile(rf"(?:(?<![\w-])([Ww]o|[Ww]ie|[Zz]ue|[Cc]ha)({_G}))?(?<![\w-])([Ee])({_G})(?=[aeiouäöüAEIOUÄÖÜ]\w)")
+
+
+def en_vor_vokal(text):
+    return _E_VOKAL.sub(lambda m: (f"{m[1]}n{m[2]}" if m[1] else "") + f"{m[3]}n{m[4]}", text)
+
+
+# «kei» nach dem Geschlecht (Entscheid Andi Neck 2026-12-31): männlich «kein Maa», weiblich und Mehrzahl «kei Frau», «kei Götter», sächlich «keis Huus»;
+# allein stehend «keine», «keini», «keis». Die Listen nennen Wörter, die mit «kei» nur in der Einzahl vorkommen; zusammengesetzte Wörter zählen nach ihrem
+# letzten Teil («Lösegäld»). Lautet die Mehrzahl gleich («Stei», «Chind», «Zeiche», «Züüge»), entscheidet der Sinn, das Werkzeug meldet nichts.
+_KEIN = """
+    Aafang Aahaltspunkt Aalass Aaspruch Aastoss Aate Aateil Akzänt Apparat Artikel Augezüüg Balke Baum Befund Beleg Bestand Betrag Betrug Bewiis Bezug
+    Blick Blinde Bode Brief Bruuch Bruutpriis Bund Chessel Chrieg Chönig Dank Deckel Dieb Dokter Durscht Dämon Eigename Einzige Entrunnene Entscheid
+    Erfolg Ersatz Ertrag Faarplan Fahrplan Fall Fels Fluech Freibrief Freispruch Fride Gang Geischt Genitiv Glaube Gliichgsinnte Gott Groll Grund
+    Grundbsitz Gröiel Grössere Gwünn Gägesatz Gäldbüütel Götz Hagel Halt Hauptsatz Herr Hiiwiis Hirt Hof Hoheprieschter Hund Hung Hunger Iidruck Jubel
+    Jud Kadaver Kampf Kuss Lahme Lehrtext Lektoratsentscheid Levit Lohn Luftzug Luut Lärm Maa Makel Mantel Marsch Meineid Mänsch Münzname Naawuchs
+    Name Narr Niid Notfall Nutze Nöibekehrte Ort Ortsname Pharao Plan Platz Prophet Punkt Rat Raubvogel Ruechlose Ruem Rueort Rueplatz Räge Saft Satz
+    Schade Schatte Schiidsrichter Schlaf Schlag Schmied Schmuck Schnuuf Sinn Sklav Sohn Spatz Speer Spruch Sprössling Stamm Striit Sumpf Suurteig Säge
+    Süffel Tau Teil Text Textzüüg Tisch Titel Tod Todesschatte Tribut Troscht Tuusch Ufruer Ufschlag Ufschub Uftrag Umgang Unbefuegte Unbeschnittene
+    Underhalt Underschid Underschiid Usgang Usgstossne Usruef Usschluss Uswäg Vatter Vers Verstand Vorrang Vorrat Vorwand Vorwurf Wall Widerspruch
+    Widerstand Wii Wiirauch Wiise Wille Wind Wortstamm Wurf Wurm Wächsel Wänn-Satz Wärt Zauber Ziitplan Ziitpunkt Zins Zorn Zuesatz Zuezogne Zwang
+    Zwüschefall
+""".split()
+_KEIS = """
+    Aadänke Aasehe Abbild Amen Amt Aramäisch Aug Bekänntnis Bestächigsgäld Betanie Bewusstsii Bild Bildwort Bluet Boot Brot Buech Bürgerrächt Chleid
+    Chorn Chriegsgschrei Chriegsvolk Chupfergäld Chönigriich Chöpfli Dihei Ding Entrünne Erbarme Erbrächt Erbteil Ergäbnis Fett Fleisch Fragewort
+    Fragmänt Fragwort Frauechleid Futur Fäld Füür Gebiet Gelübd Gfalle Gfühl Gold Gricht Grücht Gschirr Gschänk Gschöpf Gsetz Gsicht Gspröch
+    Gspängscht Gspänscht Gstrüüch Gwicht Gwüsse Gägestück Gägeteil Gäld Gäldstuck Götterbild Haar Hauptverb Hauptwort Heer Herz Hindernis
+    Hochziitgwand Holz Hosanna Huus Ideal Iise Iisetzigswort Joch Jota Ketiv Lamm Land Leid Läbe Lärmsignal Lösegäld Manna Mass Meitli Mischgwäb
+    Misstroue Mitleid Mitliid Mundartwort Muschter Mänschechind Nei Objekt Ohr Partizip Passiv Programm Präteritum Rezept Rind Rohr Rächt Räucherwärch
+    Salz Schwärt Schärmässer Silber Singe Sozialprogramm Sprungbei Stammesgebiet Steimal Strau Strichli Subjekt System Tagesliecht Todesurteil Tüechli
+    Ufmerke Ungezifer Unglück Unheil Unrächt Urteil Veh Verb Verbot Verdienscht Verfahre Verhältniswort Volk Vorbild Vorhabe Wasser Werturteil
+    Widerchäue Wirtschaftsprogramm Wohlgfalle Wort Wärchzüüg Wätter Wüsse Zitat Züügnis Änd Öl Übersetzigswort
+""".split()
+_KEI_WEIBLICH = re.compile(r"(?:ig|heit|keit|schaft|[Aa]ntwort|[Ff]lamm)$")
+_KEI_MEHRZAHL = (("", " Brot mitgnoo"), ("markiert ", " Teil"))   # «keine Brote» ([[MAT.16.7]]), «keine Teile»
+_KEI_KOPF = {**{w.lower(): "kein" for w in _KEIN}, **{w.lower(): "keis" for w in _KEIS}}
+_KEI = re.compile(rf"(?<![\w-])([Kk]ei[ns]?)(?={_G}[\w«‹„])")
+_KEI_FORT = re.compile(r"\s*[«‹„]?((?:(?:so|eso|ganz|grad|meh) )*)((?:[a-zäöü][\wäöü]* ){0,3}?)[«‹„]?([A-ZÄÖÜ][\w-]+)")
+
+
+def _kei_form(nach):
+    """Form vor dem folgenden Text (ohne Wortnummern) oder None, wenn die Regel allein nicht entscheidet."""
+    if re.match(r"\s*(?:so |eso )?(?:andere|einzige)\b(?! [A-ZÄÖÜ]\w*er\b)", nach):
+        return "kein"
+    m = _KEI_FORT.match(nach)
+    if not m:
+        return None
+    adj, nomen = m[2].split(), m[3]
+    if adj and (adj[0] in ("und", "oder", "vo", "us", "i", "a", "wie", "im", "am") or len(adj[0]) < 4):
+        return None
+    if adj and adj[0].endswith("i"):
+        return "kei"
+    if _KEI_WEIBLICH.search(nomen) and nomen not in _KEIN + _KEIS:
+        return "kei"
+    n = nomen.lower()
+    kopf = n if n in _KEI_KOPF else max((k for k in _KEI_KOPF if len(k) > 3 and n.endswith(k)), key=len, default=None)
+    if kopf:
+        return _KEI_KOPF[kopf]
+    return "keis" if adj and adj[0].endswith("s") else None
+
+
+def _kei(text):
+    """Alle Stellen (Anfang, Ende, Wort, neu), an denen «kei», «kein» oder «keis» nicht zum Geschlecht passt."""
+    ohne = lambda s: re.sub(r"\]?\{[\d,-]+\}|\[(?!\[)", "", s)
+    for m in _KEI.finditer(text):
+        nach = ohne(text[m.end():m.end() + 160])
+        vor = ohne(text[max(0, m.start() - 40):m.start()])
+        neu = None if any(vor.endswith(v) and nach.startswith(n) for v, n in _KEI_MEHRZAHL) else _kei_form(nach)
+        if neu and neu != m[1].lower():
+            yield m.start(1), m.end(1), m[1], m[1][0] + neu[1:]
+
+
+def kei(text):
+    for a, e, _, neu in reversed(list(_kei(text))):
+        text = text[:a] + neu + text[e:]
+    return text
+
+
+def kontext(text):
+    """Wendet die Regeln an, die den Satz brauchen; für ganze Texte, nicht für einzelne Wörter der Zuordnung."""
+    text = kei(en_vor_vokal(rueefe(_EIGET.sub(_eiget, text))))
+    return _ZU_IHM.sub(lambda m: m.group(0) if betont(text, m) else f"zuen{m.group(1)}em", text)
 
 
 def ersetze(text):
@@ -319,6 +481,17 @@ def pruefe(text):
     for rx, _, regel, neu in ABGLEICH:
         for m in rx.finditer(text or ""):
             funde.append((m.group(0), regel, neu))
+    for m in _EIGET.finditer(text or ""):
+        funde.append((m.group(0), "Entscheid 2026-12-31", "eigeni, eigene, eiges"))
+    for m in _E_VOKAL.finditer(text or ""):
+        funde.append((text[m.start(3):m.end() + 14].strip(), "Entscheid 2026-12-31 (en vor Vokal)", "en …"))
+    for a, e, w, neu in _kei(text or ""):
+        funde.append((text[a:e + 20].strip(), "Entscheid 2026-12-31 (kein, kei, keis)", neu + " …"))
+    for a, e, w, neu in _rueefe(text or ""):
+        funde.append((text[a:e + 20].strip(), "Entscheid 2026-12-31 (rüefe)", neu + " … (rüefe mit Wenfall)"))
+    for m in _ZU_IHM.finditer(text or ""):
+        if text[:m.start()].strip() and not betont(text, m):   # «zu ihm» allein (Zitat eines Wortes) kann betont sein
+            funde.append((m.group(0), "Entscheid 2026-12-31", "zuen em (betont: zu ihm)"))
     return funde
 
 

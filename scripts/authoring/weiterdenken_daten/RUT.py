@@ -53,7 +53,7 @@ REFLECTIONS = [
      "question_de": "Warum bleibt der nähere Löser namenlos?",
      "note_de": "Boas spricht ihn nur mit «du Soundso» an ([[RUT.4.1]]); er verzichtet, um sein eigenes Erbteil nicht zu schädigen ([[RUT.4.6]]).",
      "gsw": {"question_de": "Wieso bliibt de nöcher Löser ohni Name?",
-             "note_de": "De Boas redt en nur mit «du Soundso» aa ([[RUT.4.1]]); er verzichtet, damit er sis eiget Erbteil nöd schädiget ([[RUT.4.6]])."}},
+             "note_de": "De Boas redt en nur mit «du Soundso» aa ([[RUT.4.1]]); er verzichtet, damit er sis eigene Erbteil nöd schädiget ([[RUT.4.6]])."}},
     # 1,1–5
     {"id": "REFL-RUT-0008", "subject": "TU-RUT-001-001-005", "order": 1,
      "question_de": "Wie lebt es sich als Fremde in einem anderen Land?",
@@ -161,7 +161,7 @@ REFLECTIONS = [
     {"id": "REFL-RUT-0027", "subject": "TU-RUT-003-016-018", "order": 2,
      "question_de": "Wie fühlt sich das Warten an, wenn andere über die eigene Zukunft entscheiden?",
      "note_de": "Noomi sagt zu Rut: «Bleib sitzen, meine Tochter, bis du weisst, wie die Sache ausgeht» ([[RUT.3.18]]).",
-     "gsw": {"question_de": "Wie fühlt sich s Warte aa, wänn anderi über di eiget Zuekunft entscheided?",
+     "gsw": {"question_de": "Wie fühlt sich s Warte aa, wänn anderi über di eigeni Zuekunft entscheided?",
              "note_de": "D Noomi seit zur Rut: «Wart ab, mini Tochter, bis du weisch, wie d Sach usgaat» ([[RUT.3.18]])."}},
     # 4,1–12
     {"id": "REFL-RUT-0028", "subject": "TU-RUT-004-001-012", "order": 1,
@@ -225,7 +225,7 @@ RECEPTIONS = [
      "sources_de": ["Babylonischer Talmud, Bava Batra 14b"],
      "confidence": "high",
      "gsw": {"period_de": "Babylonische Talmud, öppe 3.–6. Jahrhundert",
-             "text_de": "E Überliferig im Talmud nännt de Samuel als Verfasser vo sim Buech und vo de Büecher Richter und Rut und stellt d Rut a de Aafang vo de «Schrifte», no vor d Psalme. I chrischtliche Bible staat d Rut dagäge nach em Buech vo de Richter, wil d Gschicht «i de Ziit, wo d Richter grichtet händ» spillt ([[RUT.1.1]])."}},
+             "text_de": "En Überliferig im Talmud nännt de Samuel als Verfasser vo sim Buech und vo de Büecher Richter und Rut und stellt d Rut a de Aafang vo de «Schrifte», no vor d Psalme. I chrischtliche Bible staat d Rut dagäge nach em Buech vo de Richter, wil d Gschicht «i de Ziit, wo d Richter grichtet händ» spillt ([[RUT.1.1]])."}},
     {"id": "RCPT-RUT-0005", "subject": "TU-RUT-002-004-017", "tradition": "art", "period_de": "1660–1664",
      "text_de": "Nicolas Poussin malt in seinem Zyklus der vier Jahreszeiten den Sommer als Erntefeld, auf dem Boas Rut beim Ährenlesen begegnet; auch die anderen Jahreszeiten zeigen biblische Szenen.",
      "sources_de": ["Nicolas Poussin, «Der Sommer» (Rut und Boas), Zyklus «Die vier Jahreszeiten», Louvre, Paris"],

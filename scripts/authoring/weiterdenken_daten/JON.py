@@ -21,7 +21,7 @@ REFLECTIONS = [
      "question_de": "Was würdest du Gott auf seine letzte Frage antworten?",
      "note_de": "Das Buch endet mit Gottes Frage an Jona ([[JON.4.11]]); eine Antwort Jonas wird nicht erzählt.",
      "gsw": {"question_de": "Was würdsch du Gott uf sini letscht Frag antworte?",
-             "note_de": "S Buech hört mit de Frag vo Gott a de Jona uf ([[JON.4.11]]); e Antwort vom Jona wird nöd verzellt."}},
+             "note_de": "S Buech hört mit de Frag vo Gott a de Jona uf ([[JON.4.11]]); en Antwort vom Jona wird nöd verzellt."}},
     {"id": "REFL-JON-0002", "subject": "SUM-BOOK-JON", "order": 2,
      "question_de": "Wie verhalten sich die Fremden in diesem Buch – und wie der Prophet?",
      "note_de": "Die Seeleute beten und fürchten JHWH ([[JON.1.14-JON.1.16]]), Ninive kehrt um ([[JON.3.5]]) – Jona flieht und zürnt.",
@@ -30,7 +30,7 @@ REFLECTIONS = [
     {"id": "REFL-JON-0003", "subject": "SUM-BOOK-JON", "order": 3,
      "question_de": "Ist das Buch eher eine ernste oder eine humorvolle Erzählung?",
      "note_de": "Ein Prophet flieht vor Gott aufs Meer, ein Fisch verschluckt ihn, sogar das Vieh trägt Sacktuch ([[JON.3.8]]).",
-     "gsw": {"question_de": "Isch s Buech ender e ärnschti oder e luschtigi Gschicht?",
+     "gsw": {"question_de": "Isch s Buech ender en ärnschti oder e luschtigi Gschicht?",
              "note_de": "En Prophet flüchtet vor Gott uf s Meer, en Fisch verschluckt en, sogar s Veh treit Sacktuech ([[JON.3.8]])."}},
     # Kapitel
     {"id": "REFL-JON-0004", "subject": "SUM-CH-JON-001", "order": 1,

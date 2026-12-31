@@ -99,12 +99,12 @@ DE = {
 
 GSW = {
  # ------------------------------------------------------------ Kapitel 6,1–4
- "MAT.6.1": "[Passed uuf]{1}, dass [ir]{7} [öii]{5} [Grächtigkeit]{3,4} nöd{6} [vor]{8} [de Lüüt]{9,10} [üebed]{7}, [damit]{11,12} [si]{14} [öi gsehnd]{13}; [suscht]{15-18:idiom} [händ ir]{21} kei{20} [Lohn]{19} [bi]{22} [öiem]{25} [Vatter]{23,24} [i de Himmel]{26-29}. ~2(«aber»; überleitend, nöd eigens widergää)",
+ "MAT.6.1": "[Passed uuf]{1}, dass [ir]{7} [öii]{5} [Grächtigkeit]{3,4} nöd{6} [vor]{8} [de Lüüt]{9,10} [üebed]{7}, [damit]{11,12} [si]{14} [öi gsehnd]{13}; [suscht]{15-18:idiom} [händ ir]{21} kein{20} [Lohn]{19} [bi]{22} [öiem]{25} [Vatter]{23,24} [i de Himmel]{26-29}. ~2(«aber»; überleitend, nöd eigens widergää)",
  "MAT.6.2": "Wänn{1} [du]{3} also{2} [Almose]{4} [gisch]{3}, [blas]{6} nöd{5} [d Posuune]{6} [vor]{7} [dir]{8} [här]{7}, wie{9} [s]{12} [d Hüüchler]{10,11} [i]{13} [de Synagoge]{14,15} und{16} [i]{17} [de Gasse]{18,19} [mached]{12}, damit{20} [d Lüüt]{22-24} [si rüemed]{21}. Amen{25}, [ich säge]{26} [öi]{27}: [Si händ]{28} [ire]{31} [Lohn]{29,30} [scho überchoo]{28}.",
  "MAT.6.3": "Wänn{3} du{1} aber{2} [Almose]{4} [gisch]{3}, [söll]{6} [dini]{9} [linggi Hand]{7,8} nöd{5} [wüsse]{6}, [was]{10} [dini]{14} [rächti]{12,13} [macht]{11},",
  "MAT.6.4": "damit{1} [dis]{3} [Almose]{4,5} [im Verborgne]{6-8} [bliibt]{2}; und{9} [din]{12} [Vatter]{10,11}, [wo]{13} [is Verborgne]{15-17} [gseht]{14}, [wird s]{18} [dir]{19} [vergälte]{18}.",
  # ------------------------------------------------------------ Kapitel 6,16–34
- "MAT.6.16": "Wänn{1} [ir]{3} aber{2} [faschted]{3}, [mached]{5} kei{4} [suurs Gsicht]{9} wie{6} [d Hüüchler]{7,8}; [si mached]{10} nämli{11} [ires]{14} [Gsicht]{12,13} [unkänntlich]{10}, damit{15} [d Lüüt]{17,18} [gsehnd]{16}, dass si [faschted]{19}. Amen{20}, [ich säge]{21} [öi]{22}: [Si händ]{23} [ire]{26} [Lohn]{24,25} [scho überchoo]{23}.",
+ "MAT.6.16": "Wänn{1} [ir]{3} aber{2} [faschted]{3}, [mached]{5} keis{4} [suurs Gsicht]{9} wie{6} [d Hüüchler]{7,8}; [si mached]{10} nämli{11} [ires]{14} [Gsicht]{12,13} [unkänntlich]{10}, damit{15} [d Lüüt]{17,18} [gsehnd]{16}, dass si [faschted]{19}. Amen{20}, [ich säge]{21} [öi]{22}: [Si händ]{23} [ire]{26} [Lohn]{24,25} [scho überchoo]{23}.",
  "MAT.6.17": "[Wänn]{3} du{1} aber{2} [faschtisch]{3}, [salb]{4} [din]{5} [Chopf]{6,7} und{8} [wäsch]{12} [dis]{11} [Gsicht]{9,10},",
  "MAT.6.18": "damit{1} nöd{2} [d Lüüt]{4,5} [gsehnd]{3}, dass du [faschtisch]{6}, sondern{7} [din]{10} [Vatter]{8,9}, [wo]{11} [im Verborgne]{12-14} isch; und{15} [din]{18} [Vatter]{16,17}, [wo]{19} [is Verborgne]{21-23} [gseht]{20}, [wird s]{24} [dir]{25} [vergälte]{24}.",
  "MAT.6.19": "[Sammled]{2} [öi]{3} kei{1} [Schätz]{4} [uf]{5} [de Erde]{6,7}, wo{8} [Schabe]{9} und{10} [Frass]{11} [alles kaputt mached]{12} und{13} wo{14} [Dieb]{15} [iibräched]{16} und{17} [stähled]{18}.",
@@ -115,18 +115,18 @@ GSW = {
  "MAT.6.24": "Niemer{1} [cha]{2} [zwei]{3} [Herre]{4} [diene]{5}; dänn{7} entweder{6} [hasst er]{10} [de eint]{8,9} und{11} [liebt]{14} [de ander]{12,13}, oder{15} [er hanget]{17} [am eint]{16} [aa]{17} und{18} [verachtet]{21} [de ander]{19,20}. [Ir chönd]{23} nöd{22} [Gott]{24} [diene]{25} und{26} [em Mammon]{27}.",
  "MAT.6.25": "[Drum]{1,2} [säge ich]{3} [öi]{4}: [Mached öi]{6} kei{5} [Sorge]{6} [um]{7} [öies]{9} [Läbe]{8}, was{10} [ir ässed]{11}, [und au nöd]{12} [um]{13} [öie]{15} [Liib]{14}, was{16} [ir aalegged]{17}. [Isch]{22} nöd{18} [s Läbe]{19,20} [meh]{21} [als]{23} [s Ässe]{24} und{25} [de Liib]{26,27} meh [als d Chleider]{28,29}?",
  "MAT.6.26": "[Lueged]{1} [d Vögel]{3,4} [am Himmel]{5,6} [aa]{2}: [Si säied]{9} nöd{8}, [si ernted]{11} nöd{10} und [sammled]{13} [au nüüt]{12} [i]{14} [Schüüre]{15} [ii]{13}, und{16} [öie]{19} [himmlisch]{20,21} [Vatter]{17,18} [git]{22} [ine]{23} [z ässe]{22}. [Sind]{27} [ir]{25} nöd{24} [vil meh]{26} [wärt]{27} [als si]{28}? ~7(«dass»; im Doppelpunkt ufgange)",
- "MAT.6.27": "Wär{1} [vo]{3} [öi]{4} [cha]{6} dänn{2} [sinere]{11} [Läbesziit]{9,10} [e einzigi]{13} [Elle]{12} [dezuetue]{7,8}, [wänn er sich Sorge macht]{5}?",
+ "MAT.6.27": "Wär{1} [vo]{3} [öi]{4} [cha]{6} dänn{2} [sinere]{11} [Läbesziit]{9,10} [en einzigi]{13} [Elle]{12} [dezuetue]{7,8}, [wänn er sich Sorge macht]{5}?",
  "MAT.6.28": "Und{1} [wieso]{4} [mached ir öi Sorge]{5} [um]{2} [d Chleider]{3}? [Lueged]{6} [d Lilie]{7,8} [uf em Fäld]{9,10} [genau aa]{6}, wie{11} [si wachsed]{12}: [Si chrampfed]{14} nöd{13} und [spinned]{16} [au nöd]{15}.",
  "MAT.6.29": "[Ich säge]{1} [öi]{3} aber{2}: [Nöd emal]{5} [de Salomo]{6} [i]{7} [all]{8} [sinere]{11} [Pracht]{9,10} [isch aagleit gsii]{12} wie{13} [eini]{14} [vo dene]{15}. ~4(ὅτι leitet di direkt Red ii)",
  "MAT.6.30": "Wänn{1} aber{2} [Gott]{14,15} [s Gras]{3,4} so{16} [aaleit]{17}, [wo]{8} hüt{7} [uf em Fäld]{5,6} [staat]{8} und{9} [wo me]{13} morn{10} [in]{11} [Ofe]{12} [wirft]{13}, [tuet er s]{18} [dänn nöd]{18} [vil]{19} [meh]{20} [für öi]{21}, [ir Chliigläubige]{22}?",
  "MAT.6.31": "[Mached öi]{3} also{2} kei{1} [Sorge]{3} [und säged]{4}: ‹Was{5} [söled mir ässe]{6}?›, oder{7}: ‹Was{8} [söled mir trinke]{9}?›, oder{10}: ‹Was{11} [söled mir aalegge]{12}?›",
  "MAT.6.32": "[Das alles]{1,3} [sueched]{6} nämli{2} [d Heide]{4,5}; [öie]{11} [himmlisch]{12,13} [Vatter]{9,10} [weiss]{7} ja{8}, dass{14} [ir]{15} [das alles]{16,17} [bruuched]{15}.",
  "MAT.6.33": "[Sueched]{1} aber{2} zerscht{3} [s Riich]{4,5} und{6} [sini]{9} [Grächtigkeit]{7,8}, und{10} [das alles]{11,12} [wird]{13} [öi]{14} [dezuegää]{13}.",
- "MAT.6.34": "[Mached öi]{3} also{2} kei{1} [Sorge]{3} [um]{4} [de morgig Tag]{5,6}; dänn{8} [de morgig Tag]{7,9} [wird]{10} [für sich sälber]{11} [sorge]{10}. [Jedem]{13} [Tag]{14} [längt]{12} [sini]{17} [eiget Plag]{15,16}.",
+ "MAT.6.34": "[Mached öi]{3} also{2} kei{1} [Sorge]{3} [um]{4} [de morgig Tag]{5,6}; dänn{8} [de morgig Tag]{7,9} [wird]{10} [für sich sälber]{11} [sorge]{10}. [Jedem]{13} [Tag]{14} [längt]{12} [sini]{17} [eigeni Plag]{15,16}.",
  # ------------------------------------------------------------ Kapitel 7
  "MAT.7.1": "[Richted]{2} nöd{1}, damit{3} [ir]{5} nöd{4} [grichtet wärded]{5}.",
  "MAT.7.2": "Dänn{3} [mit em]{1} [Urteil]{4}, [wo]{2} [ir richted]{5}, [wärded ir grichtet]{6}, und{7} [mit em]{8} [Mass]{10}, [wo]{9} [ir mässed]{11}, [wird]{12} [öi]{13} [gmässe]{12}.",
- "MAT.7.3": "Wieso{1} [gsehsch du]{3} aber{2} [de Splitter]{4,5} [im]{6-8} [Aug]{9} [vo dim]{12} [Brüeder]{10,11} und{14} [merksch]{21} [de Balke]{13,19} [i]{15,16} [dim eigete]{17} [Aug]{18} nöd{20}?",
+ "MAT.7.3": "Wieso{1} [gsehsch du]{3} aber{2} [de Splitter]{4,5} [im]{6-8} [Aug]{9} [vo dim]{12} [Brüeder]{10,11} und{14} [merksch]{21} [de Balke]{13,19} [i]{15,16} [dim eigene]{17} [Aug]{18} nöd{20}?",
  "MAT.7.4": "Oder{1} wie{2} [chasch du]{3} [zu]{4} [dim]{6} [Brüeder]{5} [säge]{3}: ‹[Lass mi]{7} [de Splitter]{9,10} [us]{11} [dim]{14} [Aug]{12,13} [usezieh]{8}›, und{15} lueg{16}, [i]{19,20} [dim]{22} [Aug]{21} isch [de Balke]{17,18}?",
  "MAT.7.5": "[Du Hüüchler]{1}! [Zieh]{2} zerscht{3} [de Balke]{8,9} [us]{4} [dim]{7} [Aug]{5,6} [use]{2}, und{10} dänn{11} [gsehsch du klar]{12}, zum [de Splitter]{14,15} [us]{16} [em Aug]{17,18} [vo dim]{21} [Brüeder]{19,20} [usezieh]{13}.",
  "MAT.7.6": "[Gänd]{2} [s Heilig]{3,4} nöd{1} [de Hünd]{5,6}, [und rüered]{8} [öii]{11} [Perle]{9,10} [au nöd]{7} [vor]{12} [d Säu]{13,14}, damit{15} [si]{16} [die]{17} nöd{15} [mit]{18} [ire]{21} [Füess]{19,20} [vertrampled]{16} und{22} [sich umdräied]{23} und [öi]{25} [verriissed]{24}.",
@@ -338,15 +338,15 @@ DEC_GSW = [
   "μεριμνάω isch s ängschtlich, aagspannt Sorge; Leitwort vo [[MAT.6.25-MAT.6.34]]. Zur Läsart «oder was ir trinked» lueg d Alternative."),
  ("MAT.6.25", "Läbe", "interpretive", "ψυχῇ", "Seel", None, None),
  ("MAT.6.26", "d Vögel am Himmel", "literal", "τὰ πετεινὰ τοῦ οὐρανοῦ", "d Vögel vom Himmel", None, None),
- ("MAT.6.27", "sinere Läbesziit e einzigi Elle dezuetue", "interpretive", "προσθεῖναι ἐπὶ τὴν ἡλικίαν αὐτοῦ πῆχυν ἕνα", None, ["sinere Grössi e Elle dezuetue"],
+ ("MAT.6.27", "sinere Läbesziit en einzigi Elle dezuetue", "interpretive", "προσθεῖναι ἐπὶ τὴν ἡλικίαν αὐτοῦ πῆχυν ἕνα", None, ["sinere Grössi en Elle dezuetue"],
   "ἡλικία heisst «Läbesziit» und «Grössi»; d Elle (öppe 45 cm) isch es Längemass."),
  ("MAT.6.28", "Lilie", "traditional", "κρίνα", None, ["Blueme"], "Welli Blueme gmeint isch, isch unsicher."),
  ("MAT.6.28", "chrampfed", "adapted", "κοπιῶσιν", "müeied sich ab", None, "«Chrampfe» = hert schaffe."),
  ("MAT.6.29", "Pracht", "adapted", "δόξῃ", "Herrlichkeit", None, None),
  ("MAT.6.30", "ir Chliigläubige", "literal", "ὀλιγόπιστοι", None, None, "Es Wort vom Matthäus ([[MAT.8.26]], [[MAT.14.31]], [[MAT.16.8]]); einheitlich «Chliigläubigi»."),
- ("MAT.6.32", "d Heide", "interpretive", "τὰ ἔθνη", "d Völker", ["d Nichtjude"], "Wie [[MAT.6.7]]. Gmeint isch e Läbeswiis ohni Vertroue uf de Gott vo Israel, kei Urteil über Mänsche vo andere Herkunft."),
+ ("MAT.6.32", "d Heide", "interpretive", "τὰ ἔθνη", "d Völker", ["d Nichtjude"], "Wie [[MAT.6.7]]. Gmeint isch e Läbeswiis ohni Vertroue uf de Gott vo Israel, keis Urteil über Mänsche vo andere Herkunft."),
  ("MAT.6.33", "s Riich", "literal", "τὴν βασιλείαν", None, ["sis Riich", "s Riich vo Gott"], "Im SBLGNT ohni Zuesatz; «sini» cha sich uf beides bezieh. Lueg d Alternative."),
- ("MAT.6.34", "Jedem Tag längt sini eiget Plag", "adapted", "ἀρκετὸν τῇ ἡμέρᾳ ἡ κακία αὐτῆς", "Gnueg für de Tag isch sis Übel", None, "κακία heisst da Not, Müe; «eiget» isch ergänzt."),
+ ("MAT.6.34", "Jedem Tag längt sini eiget Plag", "adapted", "ἀρκετὸν τῇ ἡμέρᾳ ἡ κακία αὐτῆς", "Gnueg für de Tag isch sis Übel", None, "κακία heisst da Not, Müe; «eigene» isch ergänzt."),
  ("MAT.6.34", "wird für sich sälber sorge", "literal", "μεριμνήσει αὑτῆς", None, None, "Zur Läsart «für s Sine» lueg d Alternative."),
  ("MAT.7.1", "Richted nöd", "interpretive", "Μὴ κρίνετε", None, ["Verurteiled nöd"], "Gmeint isch s Verurteile vo andere ([[MAT.7.3-MAT.7.5]]), nöd jedes Underscheide."),
  ("MAT.7.2", "mit em Mass, wo ir mässed", "literal", "ἐν ᾧ μέτρῳ μετρεῖτε", None, None, "Gliich wie [[MRK.4.24]]."),
@@ -411,7 +411,7 @@ ALTS = [
   ["Der Gegensatz «im Verborgenen – öffentlich» lag nahe und kann als Erläuterung ergänzt worden sein; dieselbe Erweiterung steht in [[MAT.6.6]].",
    "Umgekehrt könnte die Wendung gestrichen worden sein, weil ein öffentlicher Lohn dem Gedanken der Stelle zu widersprechen schien.",
    AUTO + " haben Sinaiticus, Vaticanus und Bezae den kurzen Text, nur Washingtonianus den Zusatz."],
-  ["De Gägesatz «im Verborgne – öffentlich» isch nöch gläge und cha als Erklärig ergänzt worde sii; di gliich Erwiiterig staat i [[MAT.6.6]].",
+  ["De Gägesatz «im Verborgne – öffentlich» isch nöch gläge und cha als Erchlärig ergänzt worde sii; di gliich Erwiiterig staat i [[MAT.6.6]].",
    "Umgekeert chönnt d Wändig gstriche worde sii, wott en öffentliche Lohn em Gedanke vo de Stell schiinbar widersproche hät.",
    AUTO_G + " händ de Sinaiticus, de Vaticanus und de Bezae de churz Text, nur de Washingtonianus de Zuesatz."]),
  ("VAR-SBLGNTAPP-MAT-006-021-01:R2", "MAT.6.21", "wo dein Schatz ist", "wo euer Schatz ist", "wo din Schatz isch", "wo öie Schatz isch", "gering",
@@ -538,17 +538,17 @@ UNITS_GSW = {
  "TU-MAT-006-001-034": ("Almose, Gebät und Faschte; Schätz und Sorge",
   "Jesus warnt devor, d Grächtigkeit vor de Lüüt z üebe, zum gseh z wärde: Almose, Gebät und Faschte söled im Verborgne gscheh, dänn wird de Vatter, wo is Verborgne gseht, s vergälte; zum Bätte git er s Vatterunser und seit, dass de Vatter nu dene vergit, wo sälber de Lüüt vergänd. Dänn fordered er uuf, Schätz im Himmel statt uf de Erde z sammle, nännt s Aug d Lampe vom Liib und seit, dass niemer Gott und em Mammon cha diene. Si söled sich kei Sorge mache um Ässe und Chleider, dänn de himmlisch Vatter weiss, was si bruuched; si söled zerscht s Riich und sini Grächtigkeit sueche."),
  "TU-MAT-006-001-004": ("Vom Almosegää",
-  "Jesus warnt, d Grächtigkeit nöd vor de Lüüt z üebe, zum vo ine gseh z wärde; suscht git s kei Lohn bim Vatter i de Himmel. Wär Almose git, söll nöd d Posuune vor sich här blase, wie s d Hüüchler i de Synagoge und i de Gasse mached, zum vo de Lüüt grüemt z wärde; die händ ire Lohn scho überchoo. Di lingg Hand söll nöd wüsse, was di rächt macht; de Vatter, wo is Verborgne gseht, wird s vergälte."),
+  "Jesus warnt, d Grächtigkeit nöd vor de Lüüt z üebe, zum vo ine gseh z wärde; suscht git s kein Lohn bim Vatter i de Himmel. Wär Almose git, söll nöd d Posuune vor sich här blase, wie s d Hüüchler i de Synagoge und i de Gasse mached, zum vo de Lüüt grüemt z wärde; die händ ire Lohn scho überchoo. Di lingg Hand söll nöd wüsse, was di rächt macht; de Vatter, wo is Verborgne gseht, wird s vergälte."),
  "TU-MAT-006-016-018": ("Vom Faschte",
-  "Wär faschtet, söll kei suurs Gsicht mache wie d Hüüchler, wo ires Gsicht unkänntlich mached, damit d Lüüt gsehnd, dass si faschted; die händ ire Lohn scho überchoo. Wär faschtet, söll de Chopf salbe und s Gsicht wäsche, damit nöd d Lüüt s gsehnd, sondern de Vatter im Verborgne; er wird s vergälte."),
+  "Wär faschtet, söll keis suurs Gsicht mache wie d Hüüchler, wo ires Gsicht unkänntlich mached, damit d Lüüt gsehnd, dass si faschted; die händ ire Lohn scho überchoo. Wär faschtet, söll de Chopf salbe und s Gsicht wäsche, damit nöd d Lüüt s gsehnd, sondern de Vatter im Verborgne; er wird s vergälte."),
  "TU-MAT-006-019-024": ("Schätz im Himmel",
   "Jesus fordered uuf, kei Schätz uf de Erde z sammle, wo Schabe und Frass alles kaputt mached und Dieb stääled, sondern im Himmel; dänn wo de Schatz isch, deet wird au s Herz sii. S Aug isch d Lampe vom Liib: Isch s klar, wird de ganz Liib hell sii, isch s schlächt, fiischter. Niemer cha zwei Herre diene; me cha nöd Gott diene und em Mammon."),
  "TU-MAT-006-025-034": ("Mached öi kei Sorge",
-  "Jesus seit, si söled sich kei Sorge mache um Ässe und Chleider. De himmlisch Vatter git de Vögel z ässe, und nöd emal de Salomo isch aagleit gsii wie e Lilie; wänn Gott scho s Gras eso aaleit, wie vil meh wird er si aalegge, di Chliigläubige. Mit Sorge mache cha niemer sinere Läbesziit öppis dezuetue. All das sueched d Heide; de Vatter aber weiss, dass si s bruuched. Si söled zerscht s Riich und sini Grächtigkeit sueche, dänn wird ine das alles dezue gää, und sich kei Sorge um de morgig Tag mache: Jedem Tag längt sini eiget Plag."),
+  "Jesus seit, si söled sich kei Sorge mache um Ässe und Chleider. De himmlisch Vatter git de Vögel z ässe, und nöd emal de Salomo isch aagleit gsii wie e Lilie; wänn Gott scho s Gras eso aaleit, wie vil meh wird er si aalegge, di Chliigläubige. Mit Sorge mache cha niemer sinere Läbesziit öppis dezuetue. All das sueched d Heide; de Vatter aber weiss, dass si s bruuched. Si söled zerscht s Riich und sini Grächtigkeit sueche, dänn wird ine das alles dezue gää, und sich kei Sorge um de morgig Tag mache: Jedem Tag längt sini eigeni Plag."),
  "TU-MAT-007-001-029": ("Richte, Bitte, di zwei Wäg und de Schluss vo de Bärgpredig",
-  "Jesus seit: Richted nöd; wär de Splitter im Aug vo sim Brüeder gseht, söll zerscht de Balke us em eigete Aug usezieh; s Heilig söll me nöd de Hünd gää. Er macht Muet zum Bitte, dänn de Vatter i de Himmel wird dene Guets gää, won en drum bitted, und fasst zäme: Was ir wänd, dass öi d Lüüt tüend, das tüend au ine; das isch s Gsetz und d Prophete. Er rüeft uuf, dur s äng Tor ine z gaa, warnt vor falsche Prophete, wo me a ire Frücht erchännt, und seit, dass nöd jede, wo «Herr, Herr» seit, is Riich vo de Himmel chunnt, sondern wär de Wille vom Vatter tuet. Wär sini Wort ghört und tuet, isch wien en gschiide Maa, wo uf de Fels baut hät; wär si nöd tuet, wien en dumme, wo uf Sand baut hät. Wo Jesus mit de Red fertig isch, sind d Lüüt überwältiget, dänn er lehrt mit Vollmacht."),
+  "Jesus seit: Richted nöd; wär de Splitter im Aug vo sim Brüeder gseht, söll zerscht de Balke us em eigene Aug usezieh; s Heilig söll me nöd de Hünd gää. Er macht Muet zum Bitte, dänn de Vatter i de Himmel wird dene Guets gää, won en drum bitted, und fasst zäme: Was ir wänd, dass öi d Lüüt tüend, das tüend au ine; das isch s Gsetz und d Prophete. Er rüeft uuf, dur s äng Tor ine z gaa, warnt vor falsche Prophete, wo me a ire Frücht erchännt, und seit, dass nöd jede, wo «Herr, Herr» seit, is Riich vo de Himmel chunnt, sondern wär de Wille vom Vatter tuet. Wär sini Wort ghört und tuet, isch wien en gschiide Maa, wo uf de Fels baut hät; wär si nöd tuet, wien en dumme, wo uf Sand baut hät. Wo Jesus mit de Red fertig isch, sind d Lüüt überwältiget, dänn er lehrt mit Vollmacht."),
  "TU-MAT-007-001-006": ("Vom Richte",
-  "Jesus seit: Richted nöd, damit ir nöd grichtet wärded; mit em Mass, wo ir mässed, wird öi gmässe. Wär de Splitter im Aug vo sim Brüeder gseht, söll zerscht de Balke us em eigete Aug usezieh. S Heilig söll me nöd de Hünd gää und d Perle nöd vor d Säu rüere."),
+  "Jesus seit: Richted nöd, damit ir nöd grichtet wärded; mit em Mass, wo ir mässed, wird öi gmässe. Wär de Splitter im Aug vo sim Brüeder gseht, söll zerscht de Balke us em eigene Aug usezieh. S Heilig söll me nöd de Hünd gää und d Perle nöd vor d Säu rüere."),
  "TU-MAT-007-007-012": ("Bitted, sueched, chlopfed aa",
   "Jesus fordered uf z bitte, z sueche und aazchlopfe, dänn wär bittet, überchunnt. Wänn scho Mänsche, wo bös sind, irem Sohn kei Stei statt Brot gänd, sondern ire Chind gueti Gabe, wie vil meh wird de Vatter i de Himmel dene Guets gää, won en drum bitted. Was ir wänd, dass öi d Lüüt tüend, das söled ir ine tue; das isch s Gsetz und d Prophete."),
  "TU-MAT-007-013-014": ("S äng Tor",
@@ -592,7 +592,7 @@ NOTES_GSW = [
  ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf em erfasste Wortluut vo de "
-  "CNTR-Transkriptione, nöd uf eigeter Prüefig vo de Handschrifte."),
+  "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),
  ("Abgränzig: [[MAT.6.5-MAT.6.15]] staat i TRANS-MAT-006-005-015-GSW-ZH-WORKING (scripts/authoring/vaterunser.py) und wird da nöd aagrüert. "
   "Wörter sind druf abgstimmt: «Hüüchler», «Synagoge», «Si händ ire Lohn scho überchoo», «din Vatter, wo is Verborgne gseht, wird s dir "
   "vergälte», «i de Himmel», «himmlisch Vatter», «d Heide», «d Lüüt», «ir»."),
@@ -600,13 +600,13 @@ NOTES_GSW = [
   "δικαιοσύνη «Grächtigkeit», μισθός «Lohn», ἐλεημοσύνη «Almose», μεριμνάω «sich Sorge mache», ὀλιγόπιστοι «Chliigläubigi», ἔθνη «d Heide», "
   "μαμωνᾶς «Mammon», κρίνω «richte», ἀνομία «Gsetzlosigkeit», δυνάμεις «Machttate», ὄχλος «d Mängi», οἱ ὄχλοι «d Lüüt». ὑποκριταί heisst wie im Vaterunser-Stuck "
   "und bim Markus «Hüüchler»."),
- ("Mundart: Näme mit Artikel («de Salomo», «Jesus»); Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv («s Riich vo de Himmel»); "
+ ("Mundart: Näme mit Artikel («de Salomo», «Jesus»); Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv («s Riich vo de Himmel»); "
   "s griechisch Futur oft mit em Präsens («er hanget am eint aa»)."),
  "D Bärgpredig staat als ei Red i « », vo [[MAT.5.3]] bis [[MAT.7.27]]; Zitat drin stönd i ‹ ›.",
  "D Übersetzig folgt a allne Apparatstelle em SBLGNT, au i [[MAT.6.25]], [[MAT.6.33]] und [[MAT.7.14]]. I Matthäus 6–7 fehlt im SBLGNT kei Vers.",
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
-  "Urtext bruucht (göttlichs Passiv) oder kei Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
+  "Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
+  "Urtext bruucht (göttlichs Passiv) oder kein Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
 ]
 
 
@@ -691,7 +691,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-MAT-{span}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

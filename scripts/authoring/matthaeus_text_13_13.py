@@ -110,7 +110,7 @@ GSW = {
  "MAT.13.7": "[Anders]{1} [isch]{3} [i]{4} [d]{5} [Dörn]{6} [gheit]{3}, und{7} [d Dörn]{9,10} [sind ufgschosse]{8} und{11} [händ]{12} [s]{13} [verstickt]{12}. ~2(δέ verbindet nu locker mit em Vorige; nöd eigens widergää)",
  "MAT.13.8": "[Anders]{1} [aber]{2} [isch]{3} [uf]{4} [de]{5} [guet]{7,8} [Bode]{6} [gheit]{3}, und{9} [es hät]{10} [Frucht]{11} [bracht]{10}: [teils]{12,13} [hundertfach]{14}, [teils]{15,16} [sächzgfach]{17}, [teils]{18,19} [driissgfach]{20}.",
  "MAT.13.9": "[Wär]{1} [Ohre]{3} [hät]{2}, [söll lose]{4}!»",
- "MAT.13.10": "Und{1} [d Jünger]{3,4} [sind härechoo]{2} und [händ]{5} [zu ihm]{6} [gseit]{5}: «[Wieso]{7,8} [redsch]{11} [i]{9} [Gliichnis]{10} [zu ine]{12}?»",
+ "MAT.13.10": "Und{1} [d Jünger]{3,4} [sind härechoo]{2} und [händ]{5} [zuen em]{6} [gseit]{5}: «[Wieso]{7,8} [redsch]{11} [i]{9} [Gliichnis]{10} [zu ine]{12}?»",
  "MAT.13.11": "[Er]{1} [aber]{2} [hät gantwortet]{3} und [zu ine]{5} [gseit]{4}: «[Öi]{7} [isch es gää]{8}, [d Gheimnis]{10,11} [vom Himmelriich]{12-15} [z verstaa]{9}, [aber]{17} [dene]{16} [isch es]{19} [nöd]{18} [gää]{19}. ~6(ὅτι leitet d direkt Red ii)",
  "MAT.13.12": "[Wär]{1} [nämli]{2} [hät]{3}, [däm]{5} [wird gää]{4}, und{6} [er hät meh als gnueg]{7}; [wär]{8} [aber]{9} [nöd]{10} [hät]{11}, [däm]{16,17} [wird]{15} [au]{12} [das]{13} [no]{12} [gnoo]{15}, [won]{13} [er hät]{14}.",
  "MAT.13.13": "[Drum]{1,2} [rede ich]{6} [i]{3} [Gliichnis]{4} [zu ine]{5}, [wil]{7} [si]{10} [mit offne Auge]{8} [nöd]{9} [gsehnd]{10} und{11} [mit offne Ohre]{12} [nöd]{13} [ghöred]{14} [und nöd]{15} [verstönd]{16}.",
@@ -127,8 +127,8 @@ GSW = {
  "MAT.13.24": "[Es anders]{1} [Gliichnis]{2} [hät er]{3} [ine]{4} [verzellt]{3}: «[S Himmelriich]{7-10} [isch wien]{6} [en Mänsch]{11}, [wo]{12} [guete]{13} [Same]{14} [uf]{15} [sis]{18} [Fäld]{16,17} [gsäit hät]{12}. ~5(λέγων «sägend» leitet d direkt Red ii)",
  "MAT.13.25": "[Wo]{1,3} [aber]{2} [d Lüüt]{5,6} [gschlafe händ]{4}, [isch]{7} [sin]{8} [Fiind]{9,10} [choo]{7} und{11} [hät]{12} [Uchruut]{13} [mitten]{14,15} [in]{16} [Weize]{17} [gsäit]{12} und{18} [isch wider gange]{19}.",
  "MAT.13.26": "[Wo]{1} [aber]{2} [d Saat]{4,5} [ufgange isch]{3} und{6} [Frucht]{7} [aagsetzt hät]{8}, [dänn]{9} [isch]{10} [au]{11} [s Uchruut]{12,13} [füürechoo]{10}.",
- "MAT.13.27": "[D Chnächt]{3,4} [vom Huusherr]{5,6} [sind]{1} [aber]{2} [zuen em choo]{1} und [händ]{7} [zu ihm]{8} [gseit]{7}: ‹[Herr]{9}, [häsch]{13} [nöd]{10} [guete]{11} [Same]{12} [uf]{14} [dis]{16} [Fäld]{15,17} [gsäit]{13}? [Vo wo]{18} [chunnt]{20} [dänn]{19} [s Uchruut]{21}?›",
- "MAT.13.28": "[Er]{1} [aber]{2} [hät]{3} [zu ine]{4} [gseit]{3}: ‹[Das]{7} [hät]{8} [en Fiind]{5,6} [gmacht]{8}.› [D Chnächt]{9,11} [aber]{10} [säged]{13} [zu ihm]{12}: ‹[Wottsch]{14} [also]{15}, [dass mir]{17} [gönd]{16} und [s]{18} [usriissed]{17}?›",
+ "MAT.13.27": "[D Chnächt]{3,4} [vom Huusherr]{5,6} [sind]{1} [aber]{2} [zuen em choo]{1} und [händ]{7} [zuen em]{8} [gseit]{7}: ‹[Herr]{9}, [häsch]{13} [nöd]{10} [guete]{11} [Same]{12} [uf]{14} [dis]{16} [Fäld]{15,17} [gsäit]{13}? [Vo wo]{18} [chunnt]{20} [dänn]{19} [s Uchruut]{21}?›",
+ "MAT.13.28": "[Er]{1} [aber]{2} [hät]{3} [zu ine]{4} [gseit]{3}: ‹[Das]{7} [hät]{8} [en Fiind]{5,6} [gmacht]{8}.› [D Chnächt]{9,11} [aber]{10} [säged]{13} [zuen em]{12}: ‹[Wottsch]{14} [also]{15}, [dass mir]{17} [gönd]{16} und [s]{18} [usriissed]{17}?›",
  "MAT.13.29": "[Er]{1} [aber]{2} [seit]{3}: ‹[Nei]{4}, [susch]{5} [riissed ir]{9} [bim Usriisse]{6} [vom Uchruut]{7,8} [grad au]{10} [de Weize]{12,13} [mit]{11} [uus]{9}.",
  "MAT.13.30": "[Lönd]{1} [beides]{3} [mitenand wachse]{2} [bis]{4} [zur]{5} [Ernte]{6}; und{7} [i de]{8} [Ziit]{9} [vo de]{10} [Ernte]{11} [säge ich]{12} [de Schnitter]{13,14}: „[Riissed]{15} [zerscht]{16} [s Uchruut]{17,18} [uus]{15} und{19} [binded]{20} [s]{21} [zu]{22} [Büschel]{23}, [zum]{24,25} [verbränne]{26,27}; [de Weize]{28,30} [aber]{29} [bringed]{31} [i]{32} [mini]{35} [Schüür]{33,34}!“›»",
  "MAT.13.31": "[Es anders]{1} [Gliichnis]{2} [hät er]{3} [ine]{4} [verzellt]{3}: «[S Himmelriich]{8-11} [isch wien]{6,7} [es Sänfchorn]{12,13}, [won]{14} [en Mänsch]{16} [gnoo]{15} und [uf]{18} [sis]{21} [Fäld]{19,20} [gsäit hät]{17}. ~5(λέγων «sägend» leitet d direkt Red ii)",
@@ -136,7 +136,7 @@ GSW = {
  "MAT.13.33": "[Es anders]{1} [Gliichnis]{2} [hät er]{3} [ine]{4} [verzellt]{3}: «[S Himmelriich]{7-10} [isch wie]{5,6} [Suurteig]{11}, [wo]{12} [e Frau]{14} [gnoo]{13} und [i]{16} [drü]{19} [Mass]{18} [Mehl]{17} [gmischt hät]{15}, [bis]{20,21} [alles]{23} [duregsüüret gsii isch]{22}.»",
  "MAT.13.34": "[Das]{1} [alles]{2} [hät]{3} [Jesus]{4,5} [i]{6} [Gliichnis]{7} [zu de]{8} [Lüüt]{9} [gredt]{3}, und{10} [ohni]{11} [Gliichnis]{12} [hät er]{14} [nüüt]{13} [zu ine]{15} [gredt]{14},",
  "MAT.13.35": "[damit]{1} [sich erfüllt]{2}, [was]{3} [dur]{5} [de Prophet]{6,7} [gseit worde isch]{4}: «[Ich tue]{9} [mis]{14} [Muul]{12,13} [uf]{9} [i]{10} [Gliichnis]{11}, [ich bringe]{15} [füre]{15}, [was]{16} [sit]{17} [de Grundlegig]{18} [verborge isch]{16}.» ~8(λέγοντος «wo seit» leitet s Zitat ii; mit em Doppelpunkt widergää)",
- "MAT.13.36": "[Dänn]{1} [hät er]{2} [d Lüüt]{3,4} [la gaa]{2} und [isch]{5} [is]{6,7} [Huus]{8} [gange]{5}. Und{9} [sini]{14} [Jünger]{12,13} [sind]{10} [zu ihm]{11} [choo]{10} und [händ gseit]{15}: «[Erklär]{16} [öis]{17} [s Gliichnis]{18,19} [vom Uchruut]{20,21} [uf em Fäld]{22,23}!»",
+ "MAT.13.36": "[Dänn]{1} [hät er]{2} [d Lüüt]{3,4} [la gaa]{2} und [isch]{5} [is]{6,7} [Huus]{8} [gange]{5}. Und{9} [sini]{14} [Jünger]{12,13} [sind]{10} [zuen em]{11} [choo]{10} und [händ gseit]{15}: «[Erchlär]{16} [öis]{17} [s Gliichnis]{18,19} [vom Uchruut]{20,21} [uf em Fäld]{22,23}!»",
  "MAT.13.37": "[Er]{1} [aber]{2} [hät gantwortet]{3} und [gseit]{4}: «[Dä]{5}, wo [de guet]{7,8} [Same]{9} [säit]{6}, [isch]{10} [de Mänschesohn]{11-14};",
  "MAT.13.38": "[s Fäld]{1,3} [isch]{4} [d Wält]{5,6}; [de guet]{7,9} [Same]{10}, [das]{11} [sind]{12} [d Söhn]{13,14} [vom Riich]{15,16}; und{18} [s Uchruut]{17,19} [sind]{20} [d Söhn]{21,22} [vom Bös]{23,24}; ~2(δέ reiht d Erklärige anenand; nöd eigens widergää) ~8(δέ reiht d Erklärige anenand; nöd eigens widergää)",
  "MAT.13.39": "[de Fiind]{1,3}, [wo]{4} [s]{6} [gsäit hät]{5}, [isch]{7} [de Tüüfel]{8,9}; [d Ernte]{10,12} [isch]{15} [d Volländig]{13} [vo de Wältziit]{14}, und{17} [d Schnitter]{16,18} [sind]{20} [Ängel]{19}. ~2(δέ reiht d Erklärige anenand; nöd eigens widergää) ~11(δέ reiht d Erklärige anenand; nöd eigens widergää)",
@@ -801,7 +801,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-MAT-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

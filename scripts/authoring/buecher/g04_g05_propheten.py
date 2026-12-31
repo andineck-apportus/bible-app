@@ -184,7 +184,7 @@ NOTES = [
                      "Schrifte und wird am Gedänktag vo de Tempelzerstörig (9. Av) gläse.",
              "uncertain": "Vili Forscher nämed mehreri Dichter aa, wo z Juda bald nach 586 v. Chr. gschribe händ; "
                           "öb einzelni Lieder erscht spöter entstande sind, isch offe. Dass s Buech vom Jeremia "
-                          "isch, isch Überliferig, s Buech sälber nännt kei Name. Öb d Lieder für Chlagfiire "
+                          "isch, isch Überliferig, s Buech sälber nännt kein Name. Öb d Lieder für Chlagfiire "
                           "dichtet worde sind, isch e Vermuetig.",
              "terms": ["«Ach, wie!» (hebräisch Name vom Buech)"]}},
     # ---------------------------------------------------------------- Ezechiel
@@ -221,7 +221,7 @@ NOTES = [
                           "umstritte; vili Forscher rächned mit Fortschriibige, anderi läsed s Buech als "
                           "wiitgehend einheitlich. Was s «driissigscht Jahr» i [[EZK.1.1]] meint (vilicht s Alter "
                           "vom Ezechiel), isch unklar. E früeni griechischi Handschrift (Papyrus 967) hät i "
-                          "[[EZK.36.1-EZK.39.29]] en chürzere Täxt und e anderi Kapitelfolg.",
+                          "[[EZK.36.1-EZK.39.29]] en chürzere Täxt und en anderi Kapitelfolg.",
              "terms": ["Menschesohn, Mänsch"]}},
     # ---------------------------------------------------------------- Daniel
     {"id": "BG-DAN-BOOK-0001", "book": "DAN", "context": IP, "confidence": "probable",

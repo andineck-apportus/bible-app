@@ -125,8 +125,8 @@ GSW = {
  "MAT.10.6": "[Gönd]{1} [vilmeh]{3} [zu]{4} [de]{5} [verlorene]{7,8} [Schaf]{6} [vom Huus]{9} [Israel]{10}! ~2(δέ verbindet mit em Vorige; mit «vilmeh» usdrückt)",
  "MAT.10.7": "[Und]{2} [underwägs]{1} [verchünded]{3} und [säged]{4}: ‹[S Himmelriich]{7-10} [isch nöch choo]{6}.› ~5(ὅτι leitet d direkt Red ii)",
  "MAT.10.8": "[Heiled]{2} [Chranki]{1}, [wecked]{4} [Toti]{3} [uuf]{4}, [mached]{6} [Ussätzigi]{5} [rein]{6}, [triibed]{8} [Dämone]{7} [uus]{8}! [Umesuscht]{9} [händ ir überchoo]{10}, [umesuscht]{11} [gänd]{12}!",
- "MAT.10.9": "[Schaffed öi]{2} [kei]{1} [Gold]{3}, [kei]{4} [Silber]{5} [und kei]{6} [Chupfergäld]{7} [für]{8} [öii]{11} [Gürtel]{9,10} [aa]{2},",
- "MAT.10.10": "[kei]{1} [Täsche]{2} [für]{3} [de Wäg]{4}, [nöd]{5} [zwei]{6} [Underchleider]{7}, [kei]{8} [Sandale]{9} [und kei]{10} [Stäcke]{11}; [de]{14} [Arbeiter]{15} [isch]{12} [nämli]{13} [sis]{18} [Ässe]{16,17} [wärt]{12}.",
+ "MAT.10.9": "[Schaffed öi]{2} [keis]{1} [Gold]{3}, [keis]{4} [Silber]{5} [und keis]{6} [Chupfergäld]{7} [für]{8} [öii]{11} [Gürtel]{9,10} [aa]{2},",
+ "MAT.10.10": "[kei]{1} [Täsche]{2} [für]{3} [de Wäg]{4}, [nöd]{5} [zwei]{6} [Underchleider]{7}, [kei]{8} [Sandale]{9} [und kein]{10} [Stäcke]{11}; [de]{14} [Arbeiter]{15} [isch]{12} [nämli]{13} [sis]{18} [Ässe]{16,17} [wärt]{12}.",
  "MAT.10.11": "[Wänn]{4} [ir]{8} [aber]{3} [in]{1} [e]{2} [Stadt]{5} [oder]{6} [es Dorf]{7} [chömed]{8}, [fröged]{9}, [wär]{10} [deet]{11,12} es [wärt]{13} [isch]{14}; [und]{15} [bliibed]{16} [deet]{15}, [bis]{17,18} [ir wiiterziehnd]{19}.",
  "MAT.10.12": "[Wänn ir]{1} [aber]{2} [in es]{3,4} [Huus]{5} [ine gönd]{1}, [grüessed]{6} [d Lüüt drin]{7}.",
  "MAT.10.13": "Und{1} [wänn]{2} [s Huus]{5,6} es [wärt]{7} [isch]{4}, [söll]{8} [öie]{11} [Fride]{9,10} [druf]{12,13} [choo]{8}; [wänn]{14} s [aber]{15} [nöd]{16} [wärt]{18} [isch]{17}, [söll]{24} [öie]{21} [Fride]{19,20} [zu]{22} [öi]{23} [zruggchoo]{24}. ~3(μέν bildet mit δέ es Gägesatzpaar; nöd eigens widergää)",
@@ -140,7 +140,7 @@ GSW = {
  "MAT.10.21": "[En Brüeder]{3} [liferet]{1} [aber]{2} [de Brüeder]{4} [zum]{5} [Tod]{6} [uus]{1} und{7} [en Vatter]{8} [s Chind]{9}, und{10} [Chind]{12} [stönd]{11} [gäge]{13} [d Eltere]{14} [uuf]{11} und{15} [bringed]{16} [si]{17} [um]{16}.",
  "MAT.10.22": "Und{1} [alli]{4,5} [wärded]{2} öi [hasse]{3} [wäge]{6} [mim]{9} [Name]{7,8}. [Wär]{10} [aber]{11} [bis]{13} [zum Schluss]{14} [durehebt]{12}, [dä]{15} [wird grettet]{16}.",
  "MAT.10.23": "[Wänn]{1} [si]{3} [öi]{4} [aber]{2} [i]{5} [dere]{6,8} [Stadt]{7} [verfolged]{3}, [flüchted]{9} [i]{10} [di]{11} [nächscht]{12}. [Amen]{13}, [ich säge]{15} [öi]{16} [nämli]{14}: [Ir chömed]{19} [sicher nöd]{17,18} [dur]{19} [alli Städt]{20,21} [vo Israel]{22,23}, [bis]{24,25} [de Mänschesohn]{27-30} [chunnt]{26}.",
- "MAT.10.24": "[En Jünger]{3} [staat]{2} [nöd]{1} [über]{4} [em]{5} [Lehrer]{6} [und kei]{7} [Chnächt]{8} [über]{9} [sim]{10,12} [Herr]{11}.",
+ "MAT.10.24": "[En Jünger]{3} [staat]{2} [nöd]{1} [über]{4} [em]{5} [Lehrer]{6} [und kein]{7} [Chnächt]{8} [über]{9} [sim]{10,12} [Herr]{11}.",
  "MAT.10.25": "[Es längt]{1} [em]{2} [Jünger]{3}, [wänn]{4} er [wie]{6} [sin]{7,9} [Lehrer]{8} [wird]{5}, und{10} [em]{11} [Chnächt]{12}, wänn er [wie]{13} [sin]{14,16} [Herr]{15} wird. [Wänn]{17} si [em]{18} [Huusherr]{19} [Beelzebul]{20} [gseit händ]{21}, [dänn erscht rächt]{22,23} [die]{24} [vo sim]{26} [Huus]{25}!",
  "MAT.10.26": "[Fürchted]{3} [si]{4} [also]{2} [nöd]{1}! [Es isch]{7} [nämli]{6} [nüüt]{5} [zuedeckt]{8}, [wo]{9} [nöd]{10} [ufdeckt wird]{11}, und{12} nüüt [verborge]{13}, [wo]{14} [nöd]{15} [bekannt wird]{16}.",
  "MAT.10.27": "[Was]{1} [ich]{2} [öi]{3} [i]{4} [de Fiischteri]{5,6} [säge]{2}, [das säged]{7} [im]{8,9} [Liecht]{10}; und{11} [was]{12} [ir]{16} [is]{13,14} [Ohr]{15} gflüschteret [überchömed]{16}, [das verchünded]{17} [uf]{18} [de]{19} [Dächer]{20}.",
@@ -155,7 +155,7 @@ GSW = {
  "MAT.10.36": "und{1} [d Fiind]{2} [vomene Mänsch]{3,4} sind [sini]{7} [eigete Lüüt]{5,6}.",
  "MAT.10.37": "[Wär]{1} [de Vatter]{3} [oder]{4} [d Mueter]{5} [meh]{6} [gern hät]{2} [als mich]{7}, [isch]{9} [mich]{10} [nöd]{8} [wärt]{11}; und{12} [wär]{13} [de Sohn]{15} [oder]{16} [d Tochter]{17} [meh]{18} [gern hät]{14} [als mich]{19}, [isch]{21} [mich]{22} [nöd]{20} [wärt]{23};",
  "MAT.10.38": "und{1} [wär]{2} [sis]{5,7} [Chrüüz]{6} [nöd]{3} [uf sich nimmt]{4} und{8} [mir]{11} [nachegaat]{9,10}, [isch]{13} [mich]{14} [nöd]{12} [wärt]{15}.",
- "MAT.10.39": "[Wär]{1} [sis]{3,5} [Läbe]{4} [gfunde hät]{2}, [verlüürt]{6} [s]{7}, und{8} [wär]{9} [sis]{11,13} [Läbe]{12} [wäge mir]{14,15} [verlore hät]{10}, [findet]{16} [s]{17}.",
+ "MAT.10.39": "[Wär]{1} [sis]{3,5} [Läbe]{4} [gfunde hät]{2}, [verlüürt]{6} [s]{7}, und{8} [wär]{9} [sis]{11,13} [Läbe]{12} [wäge mir]{14,15} [verlore hät]{10}, [findt]{16} [s]{17}.",
  "MAT.10.40": "[Wär]{1} [öi]{3} [ufnimmt]{2}, [nimmt]{5} [mich]{4} [uuf]{5}; und{6} [wär]{7} [mich]{8} [ufnimmt]{9}, [nimmt]{10} [dä]{11} [uuf]{10}, [wo]{12} [mich]{13} [gschickt hät]{12}.",
  "MAT.10.41": "[Wär]{1} [en Prophet]{3} [ufnimmt]{2}, [wil er en Prophet isch]{4-6:idiom}, [überchunnt]{9} [de Lohn]{7} [vomene Prophet]{8}; und{10} [wär]{11} [en Grächte]{13} [ufnimmt]{12}, [wil er en Grächte isch]{14-16:idiom}, [überchunnt]{19} [de Lohn]{17} [vomene Grächte]{18}.",
  "MAT.10.42": "Und{1} [wär]{2,3} [eim]{5} [vo dene]{6,8} [Chliine]{7} au [nur]{11} [en Bächer]{9} [chalts Wasser]{10} [z trinke git]{4}, [wil er en Jünger isch]{12-14:idiom} – [Amen]{15}, [ich säge]{16} [öi]{17}: [Dä]{20} [verlüürt]{20} [sin]{21,23} [Lohn]{22} [sicher nöd]{18,19}.»",
@@ -165,12 +165,12 @@ GSW = {
  "MAT.11.3": "und hät [ihm]{2} [la säge]{1}: «[Bisch]{4} [du]{3} [dä]{5}, [wo chunnt]{6}, [oder]{7} [müend mir]{9} [uf en andere]{8} [warte]{9}?»",
  "MAT.11.4": "Und{1} [Jesus]{3,4} [hät]{2} [ine]{6} [gantwortet]{2}: «[Gönd]{7} und [verzelled]{8} [em Johannes]{9}, [was]{10} [ir ghöred]{11} und{12} [gsehnd]{13}: ~5(εἶπεν «hät gseit» näbe «gantwortet» nöd eigens widergää)",
  "MAT.11.5": "[Blindi]{1} [gsehnd wider]{2}, und{3} [Lahmi]{4} [laufed]{5}, [Ussätzigi]{6} [wärded rein]{7}, und{8} [Taubi]{9} [ghöred]{10}, und{11} [Toti]{12} [wärded uferweckt]{13}, und{14} [de Arme]{15} [wird s Evangelium verchündet]{16};",
- "MAT.11.6": "und{1} [selig]{2} [isch]{3}, [wär]{4,5} [a]{8} [mir]{9} [kei]{6} [Aastoss nimmt]{7}.»",
+ "MAT.11.6": "und{1} [selig]{2} [isch]{3}, [wär]{4,5} [a]{8} [mir]{9} [kein]{6} [Aastoss nimmt]{7}.»",
  "MAT.11.7": "Wo [die]{1} [aber]{2} [gange sind]{3}, [hät]{4} [Jesus]{5,6} [aagfange]{4}, [zu de Lüüt]{8,9} [über]{10} [de Johannes]{11} [z rede]{7}: «[Was]{12} [sind ir]{13} [i]{14} [d Wüeschti]{15,16} [usegange]{13} [go luege]{17}? [Es Schilfrohr]{18}, wo [de]{19} [Wind]{20} [hin und här schüttlet]{21}?",
  "MAT.11.8": "[Oder]{1} [was]{2} [sind ir usegange]{3} [go luege]{4}? [En Mänsch]{5} [i]{6} [weichi Chleider]{7} [aagleit]{8}? [Lueg]{9}, [die]{10}, wo [weichi Chleider]{11,12} [träged]{13}, [sind]{19} [i]{14} [de]{15} [Hüüser]{16} [vo de Chönige]{17,18}.",
  "MAT.11.9": "[Oder]{1} [was]{2} [sind ir usegange]{3}? [En Prophet]{4} [go luege]{5}? [Ja]{6}, [ich säge]{7} [öi]{8}: [sogar]{9} [meh]{10} [als en Prophet]{11}.",
  "MAT.11.10": "[Dä]{1} [isch es]{2}, [vo]{3} [däm]{4} [gschribe staat]{5}: ‹[Lueg]{6}, [ich]{7} [schicke]{8} [min]{9,11} [Bote]{10} [vor]{12,13} [dir]{14} [här]{12,13}, [wo]{15} [din]{17,19} [Wäg]{18} [vor]{20} [dir]{21} [parat macht]{16}.›",
- "MAT.11.11": "[Amen]{1}, [ich säge]{2} [öi]{3}: [Under]{6} [dene, wo vo Fraue gebore sind]{7,8}, [isch]{5} [kei Grössere]{4,9} [uftrete]{5} [als de Johannes]{10} [de]{11} [Täufer]{12}; [aber]{14} [de]{13} [Chliinscht]{15} [im]{16,17} [Himmelriich]{18-20} [isch]{23} [grösser]{21} [als er]{22}.",
+ "MAT.11.11": "[Amen]{1}, [ich säge]{2} [öi]{3}: [Under]{6} [dene, wo vo Fraue gebore sind]{7,8}, [isch]{5} [kein Grössere]{4,9} [uftrete]{5} [als de Johannes]{10} [de]{11} [Täufer]{12}; [aber]{14} [de]{13} [Chliinscht]{15} [im]{16,17} [Himmelriich]{18-20} [isch]{23} [grösser]{21} [als er]{22}.",
  "MAT.11.12": "[Sit]{1} [de Täg]{3,4} [vom Johannes]{5} [em]{6} [Täufer]{7} [bis]{8} [hüt]{9} [tuet me]{14} [em Himmelriich]{10-13} [Gwalt aa]{14}, und{15} [Gwalttätigi]{16} [riissed]{17} [s]{18} [a sich]{17}. ~2(δέ verbindet nu locker mit em Vorige; nöd eigens widergää)",
  "MAT.11.13": "[Alli]{1} [Prophete]{3,4} und{5} [s Gsetz]{6,7} [händ]{10} [nämli]{2} [bis]{8} [zum Johannes]{9} [prophezeit]{10};",
  "MAT.11.14": "und{1} [wänn]{2} ir s [wänd]{3} [aanäh]{4}: [Er]{5} [isch]{6} [de Elija]{7}, [wo]{8} [söll]{9} [choo]{10}.",
@@ -187,8 +187,8 @@ GSW = {
  "MAT.11.25": "[Zu dere]{1,2,3} [Ziit]{4} [hät]{8} [Jesus]{6,7} [gseit]{8}: «[Ich priise]{9} [dich]{10}, [Vatter]{11}, [Herr]{12} [vom Himmel]{13,14} und{15} [vo de Erde]{16,17}, [dass]{18} [du]{19} [das]{20} [vor]{21} [Wiise]{22} und{23} [Verständige]{24} [verborge häsch]{19} und{25} [es]{27} [de Unmündige]{28} [offebart häsch]{26}. ~5(ἀποκριθείς «antwortend», obwohl kei Frag voruus gaat; nöd eigens widergää)",
  "MAT.11.26": "[Ja]{1}, [Vatter]{2,3}, [wil]{4} s [dir]{8,9} [eso]{5} [gfalle hät]{6,7}.",
  "MAT.11.27": "[Alles]{1} [hät]{3} [mir]{2} [min]{5,7} [Vatter]{6} [übergää]{3}, und{8} [niemer]{9} [kännt]{10} [de Sohn]{11,12} [usser]{13,14} [de Vatter]{15,16}, und{17} [niemer]{20} [kännt]{21} [de Vatter]{18,19} [usser]{22,23} [de Sohn]{24,25} und{26} [jede, wo]{27,28} s [de Sohn]{30,31} ihm [wott]{29} [offebare]{32}. ~4(ὑπό «vo»: im Aktiv nöd nötig)",
- "MAT.11.28": "[Chömed]{1} [zu]{2} [mir]{3}, [alli]{4}, [wo]{5} [sich abmüehed]{6} und{7} [schwär z träge händ]{8}; [ich]{9} [gibe]{10} [öi]{11} [Rue]{10}.",
- "MAT.11.29": "[Nämed]{1} [mis]{2,4} [Joch]{3} [uf]{5} [öi]{6} und{7} [lerned]{8} [vo]{9} [mir]{10}, [wil]{11} [ich]{13} [sanftmüetig]{12} und{14} [demüetig]{15} [im Herz]{16,17} [bi]{13}, und{18} [ir findet]{19} [Rue]{20} [für]{21} [öii]{23} [Seele]{22}.",
+ "MAT.11.28": "[Chömed]{1} [zu]{2} [mir]{3}, [alli]{4}, [wo]{5} [sich abmüehed]{6} und{7} [schwär z träge händ]{8}; [ich]{9} [gib]{10} [öi]{11} [Rue]{10}.",
+ "MAT.11.29": "[Nämed]{1} [mis]{2,4} [Joch]{3} [uf]{5} [öi]{6} und{7} [lerned]{8} [vo]{9} [mir]{10}, [wil]{11} [ich]{13} [sanftmüetig]{12} und{14} [demüetig]{15} [im Herz]{16,17} [bi]{13}, und{18} [ir findt]{19} [Rue]{20} [für]{21} [öii]{23} [Seele]{22}.",
  "MAT.11.30": "[Mis]{1,4} [Joch]{3} isch [nämli]{2} [sanft]{5}, und{6} [mini]{7,9} [Lascht]{8} [isch]{11} [liecht]{10}.»",
 }
 
@@ -417,7 +417,7 @@ DEC_GSW = [
  ('MAT.10.29', 'Verchauft me', 'adapted', 'πωλεῖται', 'Wärded … verchauft', None, 'Aktiv mit «me» statt Passiv.'),
  ('MAT.10.37', 'gern hät', 'literal', 'φιλῶν', None, ['liebt'], 'S Verb isch φιλέω; wie bi Johannes «gern haa». I de Mundart isch das de natürlich Usdruck.'),
  ('MAT.10.41', 'wil er en Prophet isch', 'adapted', 'εἰς ὄνομα προφήτου', 'uf de Name vo me Prophet', ['als Prophet'], 'εἰς ὄνομα isch e semitischi Wändig für «als». Gliich «wil er en Grächte isch», «wil er en Jünger isch».'),
- ('MAT.11.6', 'selig', 'traditional', 'μακάριός', None, ['glücklich z priise', 'wohl däm'], 'Vorschlag für e einheitlichi Widergab vo μακάριος im Matthäusevangelium ([[MAT.5.3]]–[[MAT.5.11]]).'),
+ ('MAT.11.6', 'selig', 'traditional', 'μακάριός', None, ['glücklich z priise', 'wohl däm'], 'Vorschlag für en einheitlichi Widergab vo μακάριος im Matthäusevangelium ([[MAT.5.3]]–[[MAT.5.11]]).'),
  ('MAT.11.6', 'kei Aastoss nimmt', 'interpretive', 'μὴ σκανδαλισθῇ', 'nöd z Fall bracht wird', ['nöd irr wird a mir'], 'σκανδαλίζω: aktiv «z Fall bringe» (wie [[MRK.9.42]]), passiv gägenüber ere Person «Aastoss näh a» (wie [[MRK.6.3]]), susch «z Fall choo»; σκάνδαλον «Fallstrick».'),
  ('MAT.11.7', 'zu de Lüüt', 'adapted', 'τοῖς ὄχλοις', 'zu de Mängene', ['zu de Mängi'], 'Gmeinsami Matthäus-Widergab: ὄχλος «d Mängi», οἱ ὄχλοι «d Lüüt», wil «Mängene» i de Mundart ungwohnt isch.'),
  ('MAT.11.7', 'wo de Wind hin und här schüttlet', 'adapted', 'ὑπὸ ἀνέμου σαλευόμενον', 'wo vom Wind hin und här gschüttlet wird', None, 'Aktiv statt Passiv.'),
@@ -575,7 +575,7 @@ ALTS = [
    'Laut der automatischen Zuordnung lesen 01, 03 und 032 wie der SBLGNT (032 mit der Form ἐξεληλύθατε), 04 und 05 ἰδεῖν vor προφήτην. Die Zuordnung vergleicht nur die '
    'Wortstellung; über Satzzeichen in den Handschriften sagt sie nichts.'],
   ['Di alte Handschrifte händ chuum Satzzeiche; wo d Frag ufhört, entscheided d Herusgäber. ἰδεῖν vor προφήτην cha d Frag a [[MAT.11.8]] aagliiche; oder d Stellig nach '
-   'προφήτην isch us Versehe entstande. Mit de Läsart vom SBLGNT wird «en Prophet go luege» e eigeti, stiigereti Frag.',
+   'προφήτην isch us Versehe entstande. Mit de Läsart vom SBLGNT wird «en Prophet go luege» en eigeti, stiigereti Frag.',
    'Nach de automatische Zueornig läsed 01, 03 und 032 wie de SBLGNT (032 mit de Form ἐξεληλύθατε), 04 und 05 ἰδεῖν vor προφήτην. D Zueornig vergliicht nu d Wortstellig; '
    'über Satzzeiche i de Handschrifte seit si nüüt.']),
  ('VAR-SBLGNTAPP-MAT-011-010-01:R2',
@@ -680,7 +680,7 @@ ALTS = [
   'wo du bis in Himmel erhöcht worde bisch,',
   'mittel',
   'Statt einer Frage steht eine Aussage: Kafarnaum ist bis zum Himmel erhöht worden und wird hinabgestossen.',
-  'Statt ere Frag staat e Ussag: Kafarnaum isch bis in Himmel erhöcht worde.',
+  'Statt ere Frag staat en Ussag: Kafarnaum isch bis in Himmel erhöcht worde.',
   {'R1': [('μὴ ἕως οὐρανοῦ ὑψωθήσῃ', 'wirst du etwa bis zum Himmel erhöht werden?', 'WH, Treg, NA28')],
    'R2': [('ἡ ἕως τοῦ οὐρανοῦ ὑψωθεῖσα', 'die du bis zum Himmel erhöht worden bist', 'RP')]},
   {'R1': [('μὴ ἕως οὐρανοῦ ὑψωθήσῃ', 'wirsch öppe bis in Himmel erhöcht wärde?', 'WH, Treg, NA28')],
@@ -706,7 +706,7 @@ ALTS = [
   ['Das Passiv καταβιβασθήσῃ betont, dass Gott richtet, und kann als Verdeutlichung entstanden sein; ebenso kann καταβήσῃ die Form vereinfachen. Auch eine Angleichung an '
    'die Parallele [[LUK.10.15]] kommt in Frage.',
    'Laut der automatischen Zuordnung lesen 03, 032 und 05 καταβήσῃ, 01 und 04 καταβιβασθήσῃ.'],
-  ['S Passiv καταβιβασθήσῃ betont, dass Gott richtet, und cha als Verdüütlichig entstande sii; oder καταβήσῃ vereifacht d Form. Au e Aagliichig a [[LUK.10.15]] chunnt '
+  ['S Passiv καταβιβασθήσῃ betont, dass Gott richtet, und cha als Verdüütlichig entstande sii; oder καταβήσῃ vereifacht d Form. Au en Aagliichig a [[LUK.10.15]] chunnt '
    'in Frag.',
    'Nach de automatische Zueornig läsed 03, 032 und 05 καταβήσῃ, 01 und 04 καταβιβασθήσῃ.']),
 ]
@@ -871,7 +871,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-MAT-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

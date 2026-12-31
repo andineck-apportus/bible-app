@@ -99,7 +99,7 @@ INTERPRETATIONS = [
   ["Andere sehen in der Unterordnung der Frauen eine von Gott gegebene, bleibende Ordnung, die nicht nur mit dem Ruf nach aussen begründet ist.",
    "Andere betonen, dass der Text auch die Sklaverei nicht in Frage stellt; wer diese heute ablehnt, liest die Haustafel ohnehin nicht als zeitlose Ordnung."],
   [],
-  "D Huustafle übernimmt di damals üblich Ornig vom Huus und begründet si mit em Ruef vo de Gmeind: D Gläubige söled kei Aalass zu Verachtig gää. Si isch drum a d Gsellschaft vo irere Ziit bunde.",
+  "D Huustafle übernimmt di damals üblich Ornig vom Huus und begründet si mit em Ruef vo de Gmeind: D Gläubige söled kein Aalass zu Verachtig gää. Si isch drum a d Gsellschaft vo irere Ziit bunde.",
   "Wie wiit die Bindig gaat, isch für di hütig Aawändig entscheidend und umstritte.",
   ["Anderi gsehnd i de Underornig vo de Fraue e vo Gott gää, bliibendi Ornig, wo nöd nur mit em Ruef gäge usse begründet isch.",
    "Anderi betoned, dass de Text au d Sklaverei nöd i Frag stellt; wär die hüt ablehnt, liest d Huustafle sowiso nöd als ziitlosi Ornig."],
@@ -121,7 +121,7 @@ PRINCIPLES = [
   "Glaube zeigt sich im gwöhnliche Alltag und wird a däm gmässe: Wär seit, er kenni Gott, söll s mit sine Tate nöd verleugne ([[TIT.1.16]])."),
  ("PRIN-TIT-0002", ["FIND-TIT-0006", "INT-TIT-0005"],
   "Freundlichkeit gegenüber allen Menschen gründet in Gottes Freundlichkeit, nicht in der eigenen Vortrefflichkeit: Auch die Glaubenden waren einmal verirrt ([[TIT.3.2-TIT.3.5]]).", "probable",
-  "Fründlichkeit gägenüber allne Mänsche gründet i de Fründlichkeit vo Gott, nöd i de eigete Vortrefflichkeit: Au d Gläubige sind emal verirrt gsii ([[TIT.3.2-TIT.3.5]])."),
+  "Fründlichkeit gägenüber allne Mänsche gründet i de Fründlichkeit vo Gott, nöd i de eigene Vortrefflichkeit: Au d Gläubige sind emal verirrt gsii ([[TIT.3.2-TIT.3.5]])."),
 ]
 APPLICATIONS = [
  ("APP-TIT-0001", "PRIN-TIT-0001",
