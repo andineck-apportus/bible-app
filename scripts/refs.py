@@ -12,7 +12,8 @@ import functools
 import re
 import sys
 
-# (USFM-Code, deutsche Anzeige nach Loccumer Richtlinien, weitere Eingabe-Aliasse)
+# (USFM-Code, deutsche Anzeige, weitere Eingabe-Aliasse). Die Anzeige folgt den Loccumer Richtlinien, ausser wo das Buch in der App anders
+# heisst: «Hiob», «Pred» und «Hes» passend zu Hiob, Prediger und Hesekiel (Entscheid Andi Neck 2026-12-31, docs/BIBELSTELLEN.md)
 BOOKS = [
     ("GEN", "Gen", ["1Mose", "1 Mose", "Genesis"]),
     ("EXO", "Ex", ["2Mose", "2 Mose", "Exodus", "Exod"]),
@@ -31,15 +32,15 @@ BOOKS = [
     ("EZR", "Esra", ["Esr", "Ezra"]),
     ("NEH", "Neh", ["Nehemia", "Nehemiah"]),
     ("EST", "Est", ["Ester", "Esther"]),
-    ("JOB", "Ijob", ["Hiob", "Hi", "Job"]),
+    ("JOB", "Hiob", ["Ijob", "Hi", "Job"]),
     ("PSA", "Ps", ["Psalm", "Psalmen", "Psalms", "Pss"]),
     ("PRO", "Spr", ["Sprüche", "Sprueche", "Proverbs", "Prov"]),
-    ("ECC", "Koh", ["Kohelet", "Prediger", "Pred", "Ecclesiastes", "Eccl"]),
+    ("ECC", "Pred", ["Prediger", "Koh", "Kohelet", "Ecclesiastes", "Eccl"]),
     ("SNG", "Hld", ["Hoheslied", "Song", "Song of Songs"]),
     ("ISA", "Jes", ["Jesaja", "Isaiah", "Isa"]),
     ("JER", "Jer", ["Jeremia", "Jeremiah"]),
     ("LAM", "Klgl", ["Klagelieder", "Lamentations", "Lam"]),
-    ("EZK", "Ez", ["Ezechiel", "Hesekiel", "Hes", "Ezekiel", "Ezek"]),
+    ("EZK", "Hes", ["Hesekiel", "Ez", "Ezechiel", "Ezekiel", "Ezek"]),
     ("DAN", "Dan", ["Daniel"]),
     ("HOS", "Hos", ["Hosea"]),
     ("JOL", "Joel", []),

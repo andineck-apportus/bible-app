@@ -62,7 +62,7 @@ NOTES = [
                   "Erlass uf Korinth choo sind ([[ACT.18.2]]); im Römerbrief grüesst de Paulus di beide wider z Rom "
                   "([[ROM.16.3]]). Nach em Tod vom Claudius (54 n. Chr.) händ Jude wahrschiinli wider chöne zrugg choo. Es paar läsed de Brief "
                   "vor däm Hintergrund: E Gmeind, wo underdesse stärcher nichtjüdisch prägt gsii isch, und jüdischi "
-                  "Chrischte, wo zrugg choo sind, händ müese zämefinde. Das chönnt d Mahnige erkläre, enand aazneh "
+                  "Chrischte, wo zrugg choo sind, händ müese zämefinde. Das chönnt d Mahnige erchläre, enand aazneh "
                   "([[ROM.11.13-ROM.11.18]]; [[ROM.14.1]]; [[ROM.15.7]]).",
           "uncertain": "Öb «Chrestus» de Christus meint, isch nöd sicher; es isch au en gwöhnliche Personename gsii. S Jahr "
                        "vom Erlass (meischtens 49 n. Chr., nach em spötere Gschichtsschriiber Orosius) und sin Umfang (alli "
@@ -152,7 +152,7 @@ NOTES = [
                   "zämegfüegt worde sind. Gründ sind tüütlichi Brüch: Nach de Versöhnig i [[2CO.7.5-2CO.7.16]] schlaat de "
                   "Ton i [[2CO.10.1-2CO.13.14]] plötzlich i e scharfi Verteidigig um; d Kapitel 8 und 9 behandled d "
                   "Sammlig zwei Mal, wie wänn si jedes für sich stüended; und [[2CO.6.14-2CO.7.1]] underbricht de "
-                  "Gedankegang. Anderi halted de Brief für e Einheit: De Paulus chönnt über e längeri Ziit diktiert oder "
+                  "Gedankegang. Anderi halted de Brief für en Einheit: De Paulus chönnt über e längeri Ziit diktiert oder "
                   "uf nöii Nachrichte reagiert haa, und au anderi antiki Brief kenned sonig Stimmigswächsel. Die App "
                   "entscheidet d Frag nöd.",
           "uncertain": "D Teiligshypothese underscheided sich stark (zwei bis föif Teilbrief); kei alti Handschrift "
@@ -309,7 +309,7 @@ NOTES = [
                   "([[PHP.2.25]]; [[PHP.4.18]]). Dass de Brief vom Paulus isch, isch unbestritte.",
           "uncertain": "Wänn und wo de Brief entstande isch, hangt vom Ort vo de Haft ab (lueg di zweit Notiz). Es paar "
                        "halted de Brief wäge em abrupte Überggang i [[PHP.3.1-PHP.3.2]] für e Zämestellig us zwei oder drü "
-                       "Brief, anderi für e Einheit. S Gründigsjahr isch us de Chronologie vo de Apostelgschicht "
+                       "Brief, anderi für en Einheit. S Gründigsjahr isch us de Chronologie vo de Apostelgschicht "
                        "erschlosse.",
           "terms": []}},
  {"id": "BG-PHP-BOOK-0002", "book": "PHP", "context": EC, "confidence": "possible",
@@ -335,7 +335,7 @@ NOTES = [
                   "[[2CO.11.23]]): Di vile Botegäng zwüsche em Paulus und Philippi ([[PHP.2.19-PHP.2.30]]) wäred vo deet uus "
                   "liechter möglich gsii, und Amtssitz vom Statthalter wie au kaiserlichi Sklave und Freiglassni hät s au i "
                   "de Provinze gää. E dritti Möglichkeit isch d Haft z Cäsarea um 57–59 n. Chr. ([[ACT.23.33-ACT.24.27]]).",
-          "uncertain": "Kei vo de drü Aanahme isch gsicheret. E Haft z Ephesus wird nur erschlosse; d Apostelgschicht "
+          "uncertain": "Keini vo de drü Aanahme isch gsicheret. E Haft z Ephesus wird nur erschlosse; d Apostelgschicht "
                        "erwähnt si nöd. D Wahl beiiflusst d Datierig und d Iiornig vom Brief under di andere Paulusbrief; di "
                        "gliich Frag stellt sich bim Philemonbrief und, falls vom Paulus, bim Kolosserbrief.",
           "terms": ["Prätorium: Amtssitz vo me Statthalter oder di kaiserlich Garde"]}},

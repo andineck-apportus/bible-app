@@ -1,0 +1,144 @@
+{
+ "id": "CORE-1CH-017-001-002",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1CH.17.1-1CH.17.2",
+ "target": "TU-1CH-017-001-002",
+ "core_de": "David sagt zum Propheten Natan, er wohne im Haus aus Zedernholz, die Lade des Bundes JHWHs aber sei unter Zeltbahnen; Natan sagt, David solle alles tun, was in seinem Herzen ist, denn Gott sei mit ihm.",
+ "gist_de": "David sagt zum Propheten Natan, er wohne im Haus aus Zedernholz, die Lade des Bundes JHWHs aber sei unter Zeltbahnen; Natan sagt, David solle alles tun, was in seinem Herzen ist.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Lage – Wort Davids – Antwort Natans",
+    "range": "1CH.17.1-1CH.17.2",
+    "elements": [
+     {
+      "label": "David wohnt in seinem Haus",
+      "ref": "1CH.17.1",
+      "role": "Lage"
+     },
+     {
+      "label": "David zu Natan: Ich wohne im Haus, die Lade ist unter Zeltbahnen",
+      "ref": "1CH.17.1",
+      "role": "Wort Davids",
+      "child": "s2"
+     },
+     {
+      "label": "Natan zu David: Alles, was in deinem Herzen ist, tu es! Denn Gott ist mit dir",
+      "ref": "1CH.17.2",
+      "role": "Antwort mit Grund"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-DAVID",
+       "refs": [
+        "1CH.17.1"
+       ],
+       "to": "FIG-NATAN"
+      },
+      {
+       "who": "FIG-NATAN",
+       "refs": [
+        "1CH.17.2"
+       ],
+       "to": "FIG-DAVID"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "1CH.16.1"
+       ],
+       "note": "Dort kommt die Lade in das Zelt, das David für sie aufgeschlagen hat."
+      },
+      {
+       "refs": [
+        "2SA.7.1-2SA.7.3"
+       ],
+       "note": "Dasselbe Gespräch; dort steht dazu, dass JHWH dem König ringsum Ruhe vor seinen Feinden verschafft hat."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "David ↔ die Lade",
+    "range": "1CH.17.1",
+    "elements": [
+     {
+      "label": "David ↔ die Lade des Bundes JHWHs",
+      "ref": "1CH.17.1",
+      "role": "wer"
+     },
+     {
+      "label": "im Haus aus Zedernholz ↔ unter Zeltbahnen",
+      "ref": "1CH.17.1",
+      "role": "wo"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1CH.17.1",
+   "text_de": "David wohnt im Haus aus Zedernholz, die Lade des Bundes JHWHs aber ist unter Zeltbahnen.",
+   "reason_de": "Ausgangslage und Anstoss für das ganze Kapitel (Kriterien 1 und 3).",
+   "keywords": [
+    "ich wohne im Haus aus Zedernholz",
+    "die Lade des Bundes JHWHs aber ist unter Zeltbahnen"
+   ]
+  },
+  {
+   "reference": "1CH.17.2",
+   "text_de": "Natan sagt, David solle alles tun, was in seinem Herzen ist, denn Gott sei mit ihm.",
+   "reason_de": "Antwort, auf die in der Nacht das Wort Gottes folgt (Kriterien 1 und 2).",
+   "keywords": [
+    "Alles, was in deinem Herzen ist",
+    "Gott ist mit dir"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Dass David ein Haus für JHWH bauen will, sagt er hier nicht ausdrücklich; erst das Wort JHWHs spricht vom Bauen (17,4)"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-NATAN"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1CH.17.1-1CH.17.2",
+   "fingerprint": "12775102c33761aa"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Rede und Antwort am Text 17,1–2 geprüft; dass David den Bau nicht ausdrücklich nennt, ist richtig festgehalten.",
+  "changes_de": []
+ }
+}

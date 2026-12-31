@@ -7,6 +7,7 @@ import pathlib
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import refs  # noqa: E402
 import versification as V  # noqa: E402
 
 
@@ -49,6 +50,10 @@ plan, out, empty = targets("NEH", text("NEH", counts))
 assert empty == ["NEH.7.68"] and "NEH.7.68" not in out and "NEH.7.73" in out
 # Umrechnung ohne Text: gleiche Ziele wie mit Text, bekannte Stellen, jedes Ziel gibt es in der Navigation
 nav = {b["code"]: b["verses_per_chapter"] for b in json.loads((V.ROOT / "data/navigation/NAV-PROT66-KJV.json").read_text(encoding="utf-8"))["books"]}
+# Das Kürzel der App (erster alias der Navigation) ist dasselbe wie in scripts/refs.py: «Hiob», «Pred», «Hes» (docs/BIBELSTELLEN.md)
+for b in json.loads((V.ROOT / "data/navigation/NAV-PROT66-KJV.json").read_text(encoding="utf-8"))["books"]:
+    kuerzel = (b.get("alias") or [b["abbr"]])[0]
+    assert kuerzel == refs.DISPLAY_DE[b["code"]].replace(" ", ""), (b["code"], kuerzel, refs.DISPLAY_DE[b["code"]])
 karte = {b: V.hebrew_verse_map(b) for b in list(nav)[:39]}
 for src, dst in {"GEN.32.1": "GEN.31.55", "EXO.7.26": "EXO.8.1", "NUM.17.1": "NUM.16.36", "1KI.5.1": "1KI.4.21", "JOL.3.1": "JOL.2.28", "MAL.3.19": "MAL.4.1",
                  "PSA.51.1": "PSA.51.1", "PSA.51.3": "PSA.51.1", "PSA.23.1": "PSA.23.1", "JON.2.1": "JON.1.17", "DAN.6.1": "DAN.5.31", "HOS.14.1": "HOS.13.16"}.items():

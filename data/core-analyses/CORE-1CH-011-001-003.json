@@ -1,0 +1,183 @@
+{
+ "id": "CORE-1CH-011-001-003",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1CH.11.1-1CH.11.3",
+ "target": "TU-1CH-011-001-003",
+ "core_de": "Ganz Israel versammelt sich bei David in Hebron und sagt, JHWH habe zu ihm gesagt, er solle Israel weiden und Fürst über Israel werden. David schliesst mit den Ältesten Israels einen Bund vor JHWH, und sie salben ihn zum König über Israel, nach dem Wort JHWHs durch Samuel.",
+ "gist_de": "Ganz Israel versammelt sich bei David in Hebron; er schliesst mit den Ältesten Israels einen Bund vor JHWH, und sie salben ihn zum König über Israel, nach dem Wort JHWHs durch Samuel.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Rede – Bund – Salbung",
+    "range": "1CH.11.1-1CH.11.3",
+    "elements": [
+     {
+      "label": "Ganz Israel versammelt sich bei David in Hebron und redet zu ihm",
+      "ref": "1CH.11.1-1CH.11.2",
+      "role": "Rede",
+      "child": "s2"
+     },
+     {
+      "label": "Alle Ältesten Israels kommen zum König nach Hebron; David schliesst mit ihnen einen Bund vor JHWH",
+      "ref": "1CH.11.3",
+      "role": "Bund"
+     },
+     {
+      "label": "Sie salben David zum König über Israel, nach dem Wort JHWHs durch Samuel",
+      "ref": "1CH.11.3",
+      "role": "Salbung"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "refs": [
+        "1CH.11.3",
+        "1CH.11.10"
+       ],
+       "word": "nach dem Wort JHWHs",
+       "role": "steht bei der Salbung und bei den Helden, die David zum König machen"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.5.1-2SA.5.3"
+       ],
+       "note": "Parallelfassung; dort kommen «alle Stämme Israels», und der Zusatz «nach dem Wort JHWHs durch Samuel» fehlt."
+      },
+      {
+       "refs": [
+        "1SA.16.13"
+       ],
+       "note": "Dort salbt Samuel David."
+      },
+      {
+       "refs": [
+        "1CH.10.14"
+       ],
+       "note": "Dort heisst es, dass JHWH David das Königtum übertrug."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Was ganz Israel sagt",
+    "range": "1CH.11.1-1CH.11.2",
+    "elements": [
+     {
+      "label": "«Wir sind dein Knochen und dein Fleisch»",
+      "ref": "1CH.11.1",
+      "role": "Verwandtschaft"
+     },
+     {
+      "label": "Schon als Saul König war, führte David Israel hinaus und brachte es wieder heim",
+      "ref": "1CH.11.2",
+      "role": "bisheriges Tun"
+     },
+     {
+      "label": "JHWH hat zu David gesagt, er solle sein Volk Israel weiden und Fürst über sein Volk Israel werden",
+      "ref": "1CH.11.2",
+      "role": "Wort JHWHs"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "refs": [
+        "1CH.11.1-1CH.11.2"
+       ],
+       "who": "FIG-GRUPPE-ISRAEL",
+       "to": "FIG-DAVID"
+      },
+      {
+       "refs": [
+        "1CH.11.2"
+       ],
+       "who": "FIG-GOTT",
+       "to": "FIG-DAVID",
+       "note": "wiedergegeben in der Rede Israels"
+      }
+     ],
+     "modality": [
+      {
+       "ref": "1CH.11.2",
+       "kind": "Auftrag",
+       "note": "«Du sollst mein Volk Israel weiden, und du sollst Fürst … werden»"
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1CH.11.1-1CH.11.2",
+   "text_de": "Ganz Israel sagt zu David, sie seien sein Knochen und sein Fleisch, und JHWH habe zu ihm gesagt, er solle Fürst über Israel werden.",
+   "reason_de": "Die Rede nennt, worauf sich die Salbung stützt (Kriterien 1 und 2).",
+   "keywords": [
+    "wir sind dein Knochen und dein Fleisch",
+    "du sollst Fürst über mein Volk Israel werden"
+   ]
+  },
+  {
+   "reference": "1CH.11.3",
+   "text_de": "David schliesst mit den Ältesten einen Bund vor JHWH, und sie salben ihn zum König über Israel, nach dem Wort JHWHs durch Samuel.",
+   "reason_de": "Ziel des Abschnitts (Kriterien 1 und 3).",
+   "keywords": [
+    "einen Bund vor JHWH",
+    "sie salbten David zum König über Israel"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Wann JHWH das zu David gesagt hat (11,2) – der Text sagt es nicht",
+  "Wie Samuel David gesalbt hat – 1. Chronik erzählt es nicht; Querverweis in der Struktur"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-AELTESTE-ISRAELS",
+  "FIG-GOTT",
+  "FIG-SAMUEL"
+ ],
+ "places": [
+  "FIG-ORT-HEBRON"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1CH.11.1-1CH.11.3",
+   "fingerprint": "8640ae37125420fa"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Rede Israels, Bund und Salbung am Text 11,1–3 geprüft: wer zu wem redet, das Wort JHWHs in der Rede und «nach dem Wort JHWHs durch Samuel» stimmen. Parallele [[2SA.5.1-2SA.5.3]] nachgelesen.",
+  "changes_de": [
+   "persons: Saul gestrichen; er kommt nur als Zeitangabe vor (11,2)."
+  ]
+ }
+}

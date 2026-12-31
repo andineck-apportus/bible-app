@@ -72,7 +72,7 @@ welche Form gilt.
 ## 2 Formen (nach Gallmann, Kap. 6)
 
 **Artikel:** `de Maa`, `d Frau`, `s Chind`; Dativ `em Maa`, `de Frau`, `em Chind`; Plural `d Manne`, Dativ `de
-Manne`. Unbestimmt `en Maa`, `e Frau`, `es Chind`; Dativ `eme Maa`, `ere Frau`, `eme Chind`. Zusammengezogen: `vom`,
+Manne`. Unbestimmt `en Maa`, `e Frau` (vor Vokal `en`: `en alti Frau`, `en Antwort`), `es Chind`; Dativ `eme Maa`, `ere Frau`, `eme Chind`. Zusammengezogen: `vom`,
 `im`, `am`, `ufem`, `bim`, `zum`, `zur`; `amene`, `imene`, `vomene`, `zumene`.
 Nach `mit`, `uf`, `us`, `bi` bleibt der unbestimmte Artikel getrennt (`mit eme Maa`, `uf eme Bärg`), vor weiblichen
 Nomen immer (`vo ere Frau`, `i ere Stadt`; so überwiegend im Bestand, festgehalten 2026-12-28 aus 3. Mose, muttersprachlich
@@ -109,7 +109,7 @@ Maa`), nach unbestimmtem stark (`en guete Maa`, `e gueti Frau`, `es chliises Chi
 - **Wer fragt, steht vor der Frage** (2026-12-28, aus Hebräer): `De Verfasser fröget: Zu welem vo de Ängel hät Gott je
   gseit …?`, nicht mitten in der Frage («Zu welem, fröget de Verfasser, hät Gott …?»).
 - Unbestimmt: `öpper` (jemand), `öppis` (etwas), `niemer` (niemand), `nüüt` (nichts), `mänge`, `jede`, `alli`,
-  `es paar`, `me` (man), `kei`, `keini` (kein).
+  `es paar`, `me` (man), `kein Maa`, `kei Frau`, `keis Huus` (siehe Entscheide vom 31.12.2026).
 
 **Zahlen:** `eis`, `zwei`, `drü`, `vier`, `föif`; vor Nomen unveränderlich `zwei Manne`, `zwei Fraue`, `zwei Chind`.
 Ordnungszahl `erscht`, `zweit`, `dritt`. Nach Zahl Einzahl bei Massen: `zwei Glas Wii`, `drü Jahr`.
@@ -173,8 +173,8 @@ Eigenname ist (z. B. Buchtitel); im Bibeltext nicht.
   `Betreuig`).
 - 1. Person Einzahl auf -e (`ich säge`, `ich mache`; aber `ich gaa`, `ich chume`, `ich han`); `ich wird`. Konjunktiv I
   ausser `seig`/`heb`/`wärd` mit -i erlaubt (`er chömi`, `er wüssi`); Mehrzahl immer -ed, nie -id.
-- Dativ vor Personennamen `em` (`em Titus`), nicht «am»; `däm` (nicht «dem») als hinweisendes Wort; `kei` auch vor
-  Vokal.
+- Dativ vor Personennamen `em` (`em Titus`), nicht «am»; `däm` (nicht «dem») als hinweisendes Wort;
+  weibliches `kei` auch vor Vokal (`kei Antwort`).
 - `cho` nur vor Infinitiv (`cho luege`), sonst `choo`.
 - Wortschatz: `Chile` (nicht «Chilche»), `Volk`, `Ängel`, `Frömd`, `Chnü`, `chnüle`, `Stern`, `Fäscht` (Fest) /
   `fescht` (fest), `Zahn`/`Zäh` (Zähne), `zäh` (zehn), `Wortluut`, `ränned`, `Umkehr`.
@@ -257,6 +257,50 @@ e in `werfe`, `Schmerz`, `schnell`, `Quelle`, `Felse`, `sterbe`, `Befehl`, `Fund
 Bibelausgaben von Weber und Boesch und Schobingers Grammatik). Fester Name, geht der Regel 1.9 vor.
 
 **Verneinung:** `nöd` (betont `nööd`), doppelte Verneinung ist Mundart und erlaubt (`er hät nie nüüt gseit`).
+
+### Entscheide vom 31.12.2026 (Andi Neck)
+
+Zehn Formen standen im Bestand verschieden. Vorgelegt mit Satzbeispielen und einer Auszählung echter Texte (rund 300 000 Wörter, vor allem Alemannische
+Wikipedia, dazu Blogs und eine Mundartausgabe des Blick; dieselben Texte wie oben, hier Wörter statt Texte gezählt):
+
+| Form | nicht | Beispiel | echte Texte |
+|---|---|---|---|
+| `goldig` | guldig | de goldig Altar ([[EXO.40.26]]) | 13 : 0 |
+| `findt` | findet | Und wänn er chunnt, findt er s gwüscht ([[LUK.11.25]]) | 45 : 24 |
+| `erchläre`, `Erchlärig` | erkläre | s isch schwär z erchläre ([[HEB.5.11]]); aber `verkläre`, `Verklärig` | 24 : 9 |
+| `eigeni`, `eigene`, `eigener` | eiget- | sini eigeni Lascht ([[GAL.6.5]]) | 37 : 6 |
+| `söttig`, `söttigi`, `söttigs` | settig | es söttigs Chind ([[MAT.18.5]]) | 29 : 15 |
+| `zuen em` | zu ihm | Si säged zuen em ([[MAT.20.33]]) | 3 : 0 |
+| `gscheht` | gschiet | was gscheht dänn am dürre? ([[LUK.23.31]]) | kaum Belege |
+| `sibte` | sibete | am sibte Tag ([[EXO.16.30]]); aber `sibetuusig` | kaum Belege |
+| `befiehlt`, `befiehl!`, `empfiehlt` | befihlt, befilt | was JHWH öi befiehlt ([[NUM.9.8]]) | keine Belege |
+| `ich gib`, `ich vergib` | ich gibe | Lueg, ich gib ihm min Bund ([[NUM.25.12]]) | 1 : 1 |
+
+- **`eigen` gebeugt:** männlich `sin eigene Lohn`, weiblich `sini eigeni Stadt`, sächlich `sis eigene Huus`, aber nach `es` und `keis` `es eiges Grab`;
+  Mehrzahl `di eigene Lüüt`. Das Nomen bleibt `Eigetum`; `eigentli` (nicht «eigetli»).
+- **Betontes `zu ihm` bleibt:** am Satzanfang (`Zu ihm chömed ir`), vorangestellt (`und zu ihm seit er`), bei `ghöre` (`ghört dä nöd zu ihm`), nach `au`, vor
+  `elei`, `sälber` und neben einem zweiten `zu` (`zu ihm und zu de Manne`), dazu `Also wänd mir zu ihm usegaa` ([[HEB.13.13]]).
+- **Anrede an Gott:** `JHWH, du Gott vo Israel`, nicht «JHWH, de Gott vo Israel». Wo über Gott gesprochen wird, bleibt der Artikel.
+- Ebenso, ohne eigene Vorlage: `achzg` auch in Zusammensetzungen (`achzgtuusig`).
+- **Weiblicher Artikel vor Vokal `en`:** `en einzigi Stund` ([[MAT.26.40]]), `en Antwort`, `en Abgab`, `als en Ornig`, auch nach `wo`, `wie`, `cha` mit Gleit-n
+  (`won en Abgab`, `wien en Überschrift`). Vor Konsonant bleibt `e gueti Frau`. Echte Texte: vor einem Adjektiv mit Vokal 48-mal `en`, 27-mal `e`. Im Bestand stand
+  meist `e`; frühere Notizen in den Buchdateien, die «e» auch vor Vokal verlangen, gelten nicht mehr.
+- **`kein`, `kei`, `keis` nach dem Geschlecht** (Andi Neck: «wichtig: kein Maa, nicht kei Maa»):
+
+  | | Form | Beispiel |
+  |---|---|---|
+  | männlich Einzahl | `kein` | `kein Sohn` ([[2KI.4.14]]), `kein Chönig` ([[JDG.17.6]]) |
+  | weiblich Einzahl, Mehrzahl | `kei` | `kei Pflanze` ([[GEN.2.5]]), `kei Götze` ([[LEV.26.1]]) |
+  | sächlich Einzahl | `keis` | `keis Brot`, `keis Wasser` ([[1KI.13.9]]) |
+  | allein stehend | `keine`, `keini`, `keis` | `händ si keis bi sich` ([[MRK.8.14]]) |
+  | Wemfall | `keim`, `keinere`, Mehrzahl `keine` | `keim Mänsch`, `i keinere Handschrift` |
+
+  Ein zitiertes Wort ist sächlich (`da staat keis «und»`). Lauten Einzahl und Mehrzahl gleich (`Stei`, `Chind`, `Zeiche`, `Züüge`, `Nachkomme`), entscheidet der
+  Sinn nach dem Urtext: `kein Nachkomme hät er` ([[JOB.18.19]]), aber `kei Chind` für «keine Kinder» ([[JDG.13.2]]). Diese Wörter meldet das Prüfwerkzeug nicht; sie
+  sind von Hand zu prüfen. Echte Texte: männlich rund 20-mal `kein` und 5-mal `kei`, sächlich 17-mal `keis` und 2-mal `kei`.
+- **`rüefe` mit Wenfall:** `Gott hät de Mänsch grüeft` ([[GEN.3.9]]), `hät de Mose grüeft` ([[LEV.1.1]]), `du häsch mich grüeft` ([[1SA.3.5]]), nicht «hät em Mose grüeft».
+  Im Bestand stand der Wenfall schon häufiger. Der Wemfall bleibt bei `zuerüefe` und `nacherüefe` (`rüeft em Volk zue`), nach einem Verhältniswort
+  (`hinder em Bueb häre grüeft`) und bei `rüefe zu` (`ich rüefe zu dir`).
 
 ### Gott, Jesus und der Heilige Geist (Entscheid Andi Neck 2026-11-24)
 

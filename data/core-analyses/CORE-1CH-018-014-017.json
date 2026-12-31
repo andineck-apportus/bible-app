@@ -1,0 +1,158 @@
+{
+ "id": "CORE-1CH-018-014-017",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "1CH.18.14-1CH.18.17",
+ "target": "TU-1CH-018-014-017",
+ "core_de": "David regiert über ganz Israel und übt Recht und Gerechtigkeit für sein ganzes Volk; der Text nennt dazu seine Amtsleute und ihre Ämter.",
+ "gist_de": "David regiert über ganz Israel und übt Recht und Gerechtigkeit für sein ganzes Volk; der Text nennt seine Amtsleute.",
+ "mode": "statement",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Regierung – Amtsleute",
+    "range": "1CH.18.14-1CH.18.17",
+    "elements": [
+     {
+      "label": "David regiert über ganz Israel und übt Recht und Gerechtigkeit für sein ganzes Volk",
+      "ref": "1CH.18.14",
+      "role": "Regierung"
+     },
+     {
+      "label": "Seine Amtsleute",
+      "ref": "1CH.18.15-1CH.18.17",
+      "role": "Verzeichnis",
+      "child": "s2"
+     }
+    ],
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "register",
+    "subtype": "Name → Amt",
+    "range": "1CH.18.15-1CH.18.17",
+    "elements": [
+     {
+      "label": "Joab, der Sohn Zerujas → über das Heer gesetzt",
+      "ref": "1CH.18.15",
+      "role": "Heer"
+     },
+     {
+      "label": "Joschafat, der Sohn Ahiluds → Sprecher",
+      "ref": "1CH.18.15",
+      "role": "Hof"
+     },
+     {
+      "label": "Zadok, der Sohn Ahitubs, und Abimelech, der Sohn Abjatars → Priester",
+      "ref": "1CH.18.16",
+      "role": "Priester"
+     },
+     {
+      "label": "Schawscha → Schreiber",
+      "ref": "1CH.18.16",
+      "role": "Hof"
+     },
+     {
+      "label": "Benaja, der Sohn Jojadas → über die Keretiter und Peletiter gesetzt",
+      "ref": "1CH.18.17",
+      "role": "Heer"
+     },
+     {
+      "label": "Die Söhne Davids → die Ersten an der Seite des Königs",
+      "ref": "1CH.18.17",
+      "role": "Hof"
+     }
+    ],
+    "features": {
+     "text_forms": [
+      {
+       "ref": "1CH.18.16",
+       "note": "Septuaginta und Vulgata haben «Ahimelech» statt «Abimelech», so auch [[2SA.8.17]]."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.8.15-2SA.8.18"
+       ],
+       "note": "Dieselbe Liste; dort heisst der Schreiber Seraja, und die Söhne Davids sind Priester."
+      },
+      {
+       "refs": [
+        "2SA.20.23-2SA.20.26"
+       ],
+       "note": "Eine zweite Liste der Amtsleute Davids."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "1CH.18.14",
+   "text_de": "David regiert über ganz Israel und übt Recht und Gerechtigkeit für sein ganzes Volk.",
+   "reason_de": "Der Satz, der das Kapitel zusammenfasst (Kriterien 1 und 2).",
+   "keywords": [
+    "David regierte über ganz Israel",
+    "Recht und Gerechtigkeit für sein ganzes Volk"
+   ]
+  },
+  {
+   "reference": "1CH.18.15-1CH.18.17",
+   "text_de": "Joab ist über das Heer gesetzt, Joschafat ist Sprecher, Zadok und Abimelech sind Priester, Schawscha ist Schreiber, Benaja ist über die Keretiter und Peletiter gesetzt, und die Söhne Davids sind die Ersten an der Seite des Königs.",
+   "reason_de": "Das Verzeichnis zählt als ein Moment mit allen Gliedern (Kriterium 1).",
+   "keywords": [
+    "war über das Heer gesetzt",
+    "war der Sprecher",
+    "waren Priester",
+    "die Ersten an der Seite des Königs"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Was der «Sprecher» genau tut (18,15) – unsicher; Entscheid beim Vers",
+  "Die Namensformen Abimelech und Schawscha (18,16) – Entscheide beim Vers"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-GRUPPE-ISRAEL",
+  "FIG-BEAMTE-DAVIDS",
+  "FIG-JOAB",
+  "FIG-ZADOK",
+  "FIG-BENAJA",
+  "FIG-KERETITER-PELETITER",
+  "FIG-SOEHNE-DAVIDS"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "1CH.18.14-1CH.18.17",
+   "fingerprint": "2d6dd36c4ddefd43"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Namen, Ämter und Reihenfolge am Text 18,14–17 geprüft; keine Abweichung.",
+  "changes_de": []
+ }
+}

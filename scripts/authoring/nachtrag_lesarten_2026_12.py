@@ -90,9 +90,9 @@ NEU = {
         "GSW-ZH": ("Unzucht, Diebstähl, Mord,", "Ehebrüch, Unzucht, Mord, Diebstähl,",
                    "Nur d Reihefolg isch anders; «Ehebrüch» staat dänn nöd erscht i [[MRK.7.22]].",
                    "Unzucht, Diebstähl, Mord, Ehebrüch", "Ehebrüch, Unzucht, Mord, Diebstähl",
-                   ["I lange Ufzellige hät sich bim Abschriibe d Reihefolg liecht verschobe; au [[MAT.15.19]] hät en eigeti.",
+                   ["I lange Ufzellige hät sich bim Abschriibe d Reihefolg liecht verschobe; au [[MAT.15.19]] hät en eigeni.",
                     "Nach de automatische Zueornig läsed de Sinaiticus und de Vaticanus wie de SBLGNT. De Alexandrinus und de Washingtonianus fanged "
-                    "mit «Ehebrüch» aa; de Bezae hät en eigeti Reihe."])}),
+                    "mit «Ehebrüch» aa; de Bezae hät en eigeni Reihe."])}),
 }
 # Sätze, die durch den Nachtrag überholt sind: (Übersetzung, Schicht, Feld, alt, neu)
 SAETZE = [

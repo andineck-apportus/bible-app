@@ -137,6 +137,10 @@ def core_refs_nc(root):
     write(p, d)
 
 
+def gottesname_falsch(root):
+    write(root / "data/divine-names/DNAME-DE-RUT.json", {"id": "DNAME-DE-RUT", "type": "divine_name_cases", "status": "draft", "tags": [], "language": "de-CH", "book": "RUT", "cases": {"RUT.4.11": "dab0dc01 X"}})
+
+
 def bad_annotation(root):
     p = root / "data/annotations/MACULA-SBLGNT-MRK-001.json"
     d = json.loads(p.read_text())
@@ -208,6 +212,13 @@ def bad_mark(root):
     write(p, d)
 
 
+def short_mark(root):
+    p = root / "data/findings/FIND-LP-0004.json"
+    d = json.loads(p.read_text())
+    d["claim_de"] += " Vgl. [[MAT.6.3-4]]."
+    write(p, d)
+
+
 def overlap(root):
     p = root / "data/translations/TRANS-MRK-003-031-035-DE-WORKING.json"
     d = json.loads(p.read_text())
@@ -227,6 +238,7 @@ def lost_version(root):
 
 
 GRUND = POOL.submit(_lauf, lambda root: None)   # ohne eingebauten Fehler
+case("Fall des Gottesnamens unbekannt", gottesname_falsch, "cases[RUT.4.11] braucht die Prüfsumme")
 case("Fassung am Werkzeug vorbei geändert", bad_version, "ausserhalb von scripts/fassungen.py geändert")
 case("Veröffentlichte Fassung verschwunden", lost_version, "dürfen nicht verschwinden")
 case("Kern verweist auf NC", core_refs_nc, "verweist aus dem freien Kern auf NC-Datensatz")
@@ -240,6 +252,7 @@ case("Entscheidung ohne Zieltext", bad_decision, "Zieltext nicht in der Überset
 case("Entscheidung unbekannte Art", bad_decision, "unbekannte Art")
 case("Entscheidung falsches Griechisch", bad_decision, "nicht im Vers")
 case("Stellen-Marke nicht kanonisch", bad_mark, "keine kanonische Stelle")
+case("Stellen-Marke falsch gebaut", short_mark, "[[MAT.6.3-4]] ist keine kanonische Stelle")
 case("Überschneidung gleicher Sprache", overlap, "Überschneidung gleicher Sprache")
 case("Lokalisierung Listenlänge", bad_localization, "passt nicht zum Original")
 case("Lokalisierung unbekanntes Feld", bad_localization, "fehlt im Original")
