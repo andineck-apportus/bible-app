@@ -7,7 +7,6 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 ## Bibelstellen für andere Programme (v1.54, 2026-12-31)
 Texte unter `/api/v1/` und ein Skript zum Einbinden sind da ([SCHNITTSTELLE.md](SCHNITTSTELLE.md)). Noch zu tun:
 - **Zakkai** beim Testen mit der Schnittstelle vergleichen lassen, als eigene Aufgabe in dessen Repo; die Schritte stehen in der Anleitung. Die CLS-Website ist umgestellt (v1.55).
-- **App:** Eine frisch geöffnete Adresse wie `#/GEN/1,31` springt manchmal zum Vers davor, weil das Nachladen der Schrift den Sprung verwirft (`track()` in `app/lesefluss/seite.js`; gemeldet aus dem CLS-Projekt). Das betrifft auch die Links des Bausteins zu mehreren Versen.
 - **App-Test «Buchgrenze»:** Beim ersten Lauf von v1.56 auf GitHub führte die Pfeiltaste nach links bei `#/LUK/1` nicht zu `#/MRK/16`. Die Ursache ist offen: Weder ein sehr langsamer Rechner noch ein verspäteter Eintrag der Leseposition (`track()`) erzeugen den Fehler; er trat in 106 gezielten Versuchen nie auf. Der Test wartet jetzt auf die Adresse statt auf eine feste Zeit und zeigt bei einem Fehler, ob die Taste ankam und wer die Adresse geändert hat.
 - **Prüfung** des Fensters auf echten Geräten und mit Bildschirmlesern.
 
