@@ -87,7 +87,8 @@ def main():
     # Gottesname: «JHWH Gott» gehört nur zusammen, wenn «Gott» zum Namen gehört, nicht vor «ist» (31.12.2026)
     for t, f, soll in (("Wenn JHWH Gott ist, dann folgt ihm nach!", "N", "Wenn der HERR Gott ist, dann folgt ihm nach!"),   # 1KI.18.21, JOS.22.34, PSA.100.3
                        ("Und JHWH Gott rief den Menschen.", "N", "Und Gott der HERR rief den Menschen."),   # GEN.3.9
-                       ("Ich habe beim Herrn JHWH meine Zuflucht genommen.", "D", "Ich habe bei Gott dem HERRN meine Zuflucht genommen.")):   # PSA.73.28
+                       ("Ich habe beim Herrn JHWH meine Zuflucht genommen.", "D", "Ich habe bei Gott dem HERRN meine Zuflucht genommen."),   # PSA.73.28
+                       ("Denn eine Arbeit ist das für den Herrn JHWH.", "A", "Denn eine Arbeit ist das für Gott den HERRN.")):   # JER.50.25
         if (hat := gottesname.ersetze(t, f)) != soll:
             fehler.append(f"Gottesname: «{hat}» statt «{soll}»")
     # 2. Jeder Vers, unabhängig vom App-Bau aus data/translations/ gelesen
