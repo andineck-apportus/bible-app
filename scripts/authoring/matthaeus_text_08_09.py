@@ -509,7 +509,7 @@ ALTS = [
   {"R1": [("Γαδαρηνῶν", "vo de Gadarener", "WH, Treg, NA28")], "R2": [("Γεργεσηνῶν", "vo de Gergesener", "RP")]},
   ["Die Evangelien nennen den Ort verschieden: [[MRK.5.1]] und [[LUK.8.26]] haben im SBLGNT «Gerasener», Matthäus «Gadarener». Gerasa und Gadara lagen beide nicht direkt am See; «Gergesa» wurde schon in der alten Kirche (Origenes) am Seeufer gesucht. Abschreiber können den Namen deshalb geographisch angepasst oder an andere Überlieferungen angeglichen haben; ebenso kann «Gergesener» eine alte Ortsüberlieferung bewahren. In der Überlieferung kommen alle drei Namen vor.",
    "Laut der automatischen Zuordnung lesen 01, 03 und 04 Γαδαρηνῶν, 032 Γεργεσηνῶν."],
-  ["D Evangelie nänned de Ort verschide: [[MRK.5.1]] und [[LUK.8.26]] händ «Gerasener», de Matthäus «Gadarener». Gerasa und Gadara sind beidi nöd direkt am See gläge; «Gergesa» hät me scho i de alte Chile (Origenes) am Seeufer gsuecht. Abschriiber chönnted de Name drum aapasst haa; oder «Gergesener» bewahrt e alti Ortsüberliferig.",
+  ["D Evangelie nänned de Ort verschide: [[MRK.5.1]] und [[LUK.8.26]] händ «Gerasener», de Matthäus «Gadarener». Gerasa und Gadara sind beidi nöd direkt am See gläge; «Gergesa» hät me scho i de alte Chile (Origenes) am Seeufer gsuecht. Abschriiber chönnted de Name drum aapasst haa; oder «Gergesener» bewahrt en alti Ortsüberliferig.",
    "Nach de automatische Zueornig läsed 01, 03 und 04 Γαδαρηνῶν, 032 Γεργεσηνῶν."]),
  ("VAR-SBLGNTAPP-MAT-008-029-01:R2", "MAT.8.29", "mit dir zu tun, Sohn Gottes", "mit dir zu tun, Jesus, Sohn Gottes", "mit dir z tue, Sohn vo Gott", "mit dir z tue, Jesus, Sohn vo Gott", "gering",
   "Die Dämonen nennen Jesus auch beim Namen.", "D Dämone nänned Jesus au bim Name.",

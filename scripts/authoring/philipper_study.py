@@ -192,7 +192,7 @@ INTERPRETATIONS = [
   "De Paulus rächnet dermit, nach em Tod grad «bi Christus» z sii ([[PHP.1.23]]), no vor de Verwandlig vom Liib, won er erscht bim Choo vom Retter erwartet ([[PHP.3.20-PHP.3.21]]). Dermit setzt er e Gmeinschaft mit Christus zwüsched Tod und Uferstehig voruus, ohni si z beschriibe.",
   "Em Paulus gaat s um sini Entscheidig zwüsched Läbe und Sterbe, nöd um e Lehr über s Jensiits.",
   ["Anderi meined, us de Sicht vom Sterbende gäbs kei Wartziit: De nächscht bewusst Augeblick nach em Tod seig d Uferstehig; en eigene Zwüschezuestand lehri de Paulus nöd. Anderswo redt er vom «Iischlafe» vo de Tote ([[1TH.4.13-1TH.4.15]]).",
-   "Anderi gsehnd e Entwicklig im Dänke vom Paulus: Under de Todesgfahr vo de Haft tret d Erwartig, s Widerchoo sälber z erläbe ([[1TH.4.17]]), hinder di persönlich Gmeinschaft mit Christus im Tod zrugg (vgl. [[2CO.5.1-2CO.5.8]])."],
+   "Anderi gsehnd en Entwicklig im Dänke vom Paulus: Under de Todesgfahr vo de Haft tret d Erwartig, s Widerchoo sälber z erläbe ([[1TH.4.17]]), hinder di persönlich Gmeinschaft mit Christus im Tod zrugg (vgl. [[2CO.5.1-2CO.5.8]])."],
   ["ufbräche, losbinde; da vom Sterbe", "Gwünn"]),
  ("INT-PHP-0007", U(3, 7, 11), ["FIND-PHP-0011"],
   "«Durch den Glauben an Christus» ([[PHP.3.9]]): Der Genitiv nennt den, auf den sich der Glaube richtet; die zweite Erwähnung «auf Grund des Glaubens» unterstreicht, dass die Gerechtigkeit von Gott durch Vertrauen empfangen wird.",

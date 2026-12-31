@@ -221,7 +221,7 @@ NOTES = [
                           "umstritte; vili Forscher rächned mit Fortschriibige, anderi läsed s Buech als "
                           "wiitgehend einheitlich. Was s «driissigscht Jahr» i [[EZK.1.1]] meint (vilicht s Alter "
                           "vom Ezechiel), isch unklar. E früeni griechischi Handschrift (Papyrus 967) hät i "
-                          "[[EZK.36.1-EZK.39.29]] en chürzere Täxt und e anderi Kapitelfolg.",
+                          "[[EZK.36.1-EZK.39.29]] en chürzere Täxt und en anderi Kapitelfolg.",
              "terms": ["Menschesohn, Mänsch"]}},
     # ---------------------------------------------------------------- Daniel
     {"id": "BG-DAN-BOOK-0001", "book": "DAN", "context": IP, "confidence": "probable",

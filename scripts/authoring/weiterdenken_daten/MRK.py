@@ -39,7 +39,7 @@ _Q = [
     (4, _ch(1), 1, "Was ist der «Anfang des Evangeliums» – nur das erste Kapitel oder das ganze Buch?",
      "Markus beginnt ohne Geburtsgeschichte mit einem Satz wie eine Überschrift: «Anfang des Evangeliums von Jesus Christus» ([[MRK.1.1]]).",
      "Was isch «de Aafang vom Evangelium» – nur s erscht Kapitel oder s ganz Buech?",
-     "De Markus fangt ohni Geburtsgschicht aa, mit eme Satz wie e Überschrift: «De Aafang vom Evangelium vo Jesus Christus» ([[MRK.1.1]])."),
+     "De Markus fangt ohni Geburtsgschicht aa, mit eme Satz wien en Überschrift: «De Aafang vom Evangelium vo Jesus Christus» ([[MRK.1.1]])."),
     (5, _ch(1), 2, "Warum geht im ersten Kapitel alles so schnell?",
      None, "Wieso gaat im erschte Kapitel alles so schnell?", None),
     # 1,1–8
@@ -350,7 +350,7 @@ _Q = [
      "Was macht en Mänsch unrein – nach Jesus und nach sine Gsprächspartner?",
      "Jesus seit: «was us em Mänsch usechunnt, das macht de Mänsch unrein» ([[MRK.7.15]])."),
     (91, _tu("007-001-023"), 2, "Wann wird eine Überlieferung hilfreich, wann hinderlich?",
-     None, "Wänn isch e Überliferig e Hilf, wänn es Hindernis?", None),
+     None, "Wänn isch en Überliferig e Hilf, wänn es Hindernis?", None),
     (92, _tu("007-001-023"), 3, "Wie mögen jüdische und nichtjüdische Hörer den Satz «So erklärte er alle Speisen für rein» verstanden haben?",
      None, "Wie händ ächt jüdischi und nöd-jüdischi Zuehörer de Satz «So hät er alli Spiise für rein erchlärt» verstande?", None),
     # 7,24–30
@@ -566,7 +566,7 @@ _Q = [
      "Wieso antwortet Jesus mit ere Gägefrag?",
      "Gfröget nach sinere Vollmacht, fröget er nach de Taufi vom Johannes: «Isch si vom Himmel gsii oder vo Mänsche?» ([[MRK.11.30]])"),
     (152, _tu("011-027-033"), 2, "Wann ist «Wir wissen es nicht» eine ehrliche Antwort?",
-     None, "Wänn isch «Mir wüssed s nöd» e ehrlichi Antwort?", None),
+     None, "Wänn isch «Mir wüssed s nöd» en ehrlichi Antwort?", None),
 
     # ---------- Kapitel 12 ----------
     (153, _ch(12), 1, "Wer stellt in diesem Kapitel wem Fragen – und welche Frage bleibt offen?",
@@ -883,7 +883,7 @@ RECEPTIONS = [
                               "https://voices.sefaria.org/sheets/435098 (Sefaria, Textauszug mit Stellenangabe); https://en.wikipedia.org/wiki/Simeon_ben_Menasya",
                               "Bestätigt: R. Schimon ben Menasja: «Der Sabbat ist euch gegeben, und ihr seid nicht dem Sabbat gegeben», zu [[EXO.31.14]]; Wikipedia vergleicht ausdrücklich mit [[MRK.2.27]].")]),
      "gsw": {"period_de": "2.–3. Jahrhundert (Midrasch)",
-             "text_de": "En ähnliche Gedanke staat i de jüdische Uslegig vo [[EXO.31.14]]: De Rabbi Simeon ben Menasja seit, de Sabbat seig «öi übergää», nöd ir em Sabbat. De Satz wird oft näbed [[MRK.2.27]] gstellt; e Abhängigkeit i di eint oder ander Richtig cha me drus nöd ableite."}},
+             "text_de": "En ähnliche Gedanke staat i de jüdische Uslegig vo [[EXO.31.14]]: De Rabbi Simeon ben Menasja seit, de Sabbat seig «öi übergää», nöd ir em Sabbat. De Satz wird oft näbed [[MRK.2.27]] gstellt; en Abhängigkeit i di eint oder ander Richtig cha me drus nöd ableite."}},
     {"id": "RCPT-MRK-0007", "subject": _tu("007-001-023"), "tradition": "jewish", "period_de": "um 200 (Mischna)",
      "text_de": "Auch die rabbinische Tradition kennt das Problem, dass ein Gelübde den Eltern Hilfe entziehen kann: Nach Rabbi Eliezer darf ein solches Gelübde mit Rücksicht auf die Ehre von Vater und Mutter gelöst werden; die Mehrheit der Gelehrten ist zurückhaltender und lässt es nur zu, wo das Gelübde die Eltern selbst betrifft. Die Mischna zeigt, dass die Frage hinter [[MRK.7.11-MRK.7.12]] auch innerjüdisch verhandelt wurde.",
      "sources_de": ["Mischna Nedarim 9,1"], "confidence": "probable",

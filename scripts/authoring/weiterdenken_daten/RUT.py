@@ -225,7 +225,7 @@ RECEPTIONS = [
      "sources_de": ["Babylonischer Talmud, Bava Batra 14b"],
      "confidence": "high",
      "gsw": {"period_de": "Babylonische Talmud, öppe 3.–6. Jahrhundert",
-             "text_de": "E Überliferig im Talmud nännt de Samuel als Verfasser vo sim Buech und vo de Büecher Richter und Rut und stellt d Rut a de Aafang vo de «Schrifte», no vor d Psalme. I chrischtliche Bible staat d Rut dagäge nach em Buech vo de Richter, wil d Gschicht «i de Ziit, wo d Richter grichtet händ» spillt ([[RUT.1.1]])."}},
+             "text_de": "En Überliferig im Talmud nännt de Samuel als Verfasser vo sim Buech und vo de Büecher Richter und Rut und stellt d Rut a de Aafang vo de «Schrifte», no vor d Psalme. I chrischtliche Bible staat d Rut dagäge nach em Buech vo de Richter, wil d Gschicht «i de Ziit, wo d Richter grichtet händ» spillt ([[RUT.1.1]])."}},
     {"id": "RCPT-RUT-0005", "subject": "TU-RUT-002-004-017", "tradition": "art", "period_de": "1660–1664",
      "text_de": "Nicolas Poussin malt in seinem Zyklus der vier Jahreszeiten den Sommer als Erntefeld, auf dem Boas Rut beim Ährenlesen begegnet; auch die anderen Jahreszeiten zeigen biblische Szenen.",
      "sources_de": ["Nicolas Poussin, «Der Sommer» (Rut und Boas), Zyklus «Die vier Jahreszeiten», Louvre, Paris"],

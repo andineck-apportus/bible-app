@@ -118,7 +118,7 @@ RECEPTIONS = [
      "text_de": "Die Forschung verbindet die Anklage mit der Eroberung Jerusalems durch die Babylonier 587/586 v. Chr. Auch andere biblische Texte werfen Edom vor, sich an jenem Tag gegen Jerusalem gestellt zu haben (etwa [[PSA.137.7]]); zudem haben [[OBA.1.1-OBA.1.9]] eine enge Parallele in [[JER.49.7-JER.49.22]]. Wann Obadja selbst entstand, ist umstritten.",
      "confidence": "probable",
      "gsw": {"period_de": "20. und 21. Jahrhundert",
-             "text_de": "D Forschig verbindet d Aachlag mit de Eroberig vo Jerusalem dur d Babylonier 587/586 v. Chr. Au anderi biblischi Text werfed Edom vor, es heb sich a däm Tag gäge Jerusalem gstellt (öppe [[PSA.137.7]]); usserdem händ [[OBA.1.1-OBA.1.9]] e engi Parallele i [[JER.49.7-JER.49.22]]. Wänn de Obadja sälber entstande isch, isch umstritte."}},
+             "text_de": "D Forschig verbindet d Aachlag mit de Eroberig vo Jerusalem dur d Babylonier 587/586 v. Chr. Au anderi biblischi Text werfed Edom vor, es heb sich a däm Tag gäge Jerusalem gstellt (öppe [[PSA.137.7]]); usserdem händ [[OBA.1.1-OBA.1.9]] en engi Parallele i [[JER.49.7-JER.49.22]]. Wänn de Obadja sälber entstande isch, isch umstritte."}},
 ]
 
 # Quellenprüfung (docs/QUELLENPRUEFUNG.md)

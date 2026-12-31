@@ -595,7 +595,7 @@ DEC_GSW = [
  ("LUK.5.39", "De alt isch guet", "literal", "Ὁ παλαιὸς χρηστός ἐστιν", None, ["De alt isch besser"], "Es paar Handschrifte händ «besser» (lueg d Alternative)."),
  ("LUK.6.4", "Schaubrot", "traditional", "ἄρτους προθέσεως", "d Brot vo de Uslag", None, "Zwölf Brot im Heiligtum vor Gott, wo nachher de Prieschter ghört händ ([[LEV.24.5]]–[[LEV.24.9]])."),
  ("LUK.6.20", "Selig", "traditional", "Μακάριοι", None, ["Glücklich"], "μακάριος priist öpper glücklich, wil Gott a ihm handlet."),
- ("LUK.6.20", "ir Arme", "interpretive", "οἱ πτωχοί", "di Arme", None, "De Nominativ mit Artikel isch da e Aared, wie de Nachsatz «öi ghört» zeigt."),
+ ("LUK.6.20", "ir Arme", "interpretive", "οἱ πτωχοί", "di Arme", None, "De Nominativ mit Artikel isch da en Aared, wie de Nachsatz «öi ghört» zeigt."),
  ("LUK.6.29", "s Hemd", "adapted", "χιτῶνα", "s Undergwand", None, "ἱμάτιον isch s Obergwand (Mantel), χιτών s Undergwand."),
  ("LUK.6.32", "Dank", "interpretive", "χάρις", None, ["Aaerchännig", "Gunscht"], None),
  ("LUK.6.35", "ohni öppis zrugg z erwarte", "interpretive", "μηδὲν ἀπελπίζοντες", None, ["ohni a öpperem z verzwiifle"], "ἀπελπίζω heisst suscht «verzwiifle»; da wohl «zrugg erhoffe»."),

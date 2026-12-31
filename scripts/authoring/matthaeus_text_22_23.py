@@ -593,7 +593,7 @@ ALTS = [
   {'R1': [('κράσπεδα', 'die Quasten', 'WH, Treg, NA28')], 'R2': [('κράσπεδα τῶν ἱματίων αὐτῶν', 'die Quasten ihrer Gewänder', 'NIV, RP')]},
   {'R1': [('κράσπεδα', 'd Quaste', 'WH, Treg, NA28')], 'R2': [('κράσπεδα τῶν ἱματίων αὐτῶν', 'd Quaste a ire Gwänder', 'NIV, RP')]},
   ['Erklärende Ergänzung (vgl. [[MAT.9.20]], [[MAT.14.36]]) liegt nahe; ebenso kann der Zusatz als selbstverständlich weggefallen sein.', 'Laut der automatischen Zuordnung lesen 01, 03 und 05 ohne Zusatz, 032 mit ihm.'],
-  ['E erklärendi Ergänzig liit nöch; oder de Zuesatz isch als sälbverständlich wäggfalle.', 'Nach de automatische Zueornig läsed 01, 03 und 05 ohni Zuesatz, 032 mit.']),
+  ['En erklärendi Ergänzig liit nöch; oder de Zuesatz isch als sälbverständlich wäggfalle.', 'Nach de automatische Zueornig läsed 01, 03 und 05 ohni Zuesatz, 032 mit.']),
  ('VAR-SBLGNTAPP-MAT-023-008-01:R2', 'MAT.23.8', 'denn einer ist euer Lehrer', 'denn einer ist euer Lehrmeister, der Christus', 'dänn nu eine isch öie Lehrer', 'dänn nu eine isch öie Lehrmeischter, de Christus', 'mittel',
   'Der Lehrer wird schon hier als der Christus benannt und mit dem Wort aus [[MAT.23.10]] bezeichnet.',
   'De Lehrer wird scho da als de Christus gnännt, mit em Wort us [[MAT.23.10]].',

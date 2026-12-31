@@ -431,7 +431,7 @@ DEC_GSW = [
   "di absolut Form ([[JHN.8.24]], [[JHN.8.28]], [[JHN.8.58]], [[JHN.13.19]]) «ich bi». Im Mund vom Gheilte isch das e gwöhnlichi Identifikation; "
   "es paar Usleger ghöred en Aaklang a d Ich-bi-Wort vo Jesus, das isch e Düütig."),
  ("JHN.8.58", "bin ich", "interpretive", "ἐγὼ εἰμί", None, ["bin ich scho gsii"],
-  "S Präsens «ich bi» staat gäge s «worde isch» bim Abraham; drum isch es bhalte. Vili ghöred drin, wie Gott sich vorstellt (vgl. [[EXO.3.14]], [[ISA.43.10]]); anderi läsed e Ussag über s Dasii vo Jesus vor em Abraham."),
+  "S Präsens «ich bi» staat gäge s «worde isch» bim Abraham; drum isch es bhalte. Vili ghöred drin, wie Gott sich vorstellt (vgl. [[EXO.3.14]], [[ISA.43.10]]); anderi läsed en Ussag über s Dasii vo Jesus vor em Abraham."),
  ("JHN.9.11", "bin ich sehend worde", "interpretive", "ἀνέβλεψα", "han ich ufgluegt", ["han ich wider gseh"], None),
  ("JHN.9.16", "Zeiche", "literal", "σημεῖα", None, ["Wunder"], "σημεῖον überall «Zeiche»."),
  ("JHN.9.22", "d Jude", "interpretive", "οἱ Ἰουδαῖοι", None, ["di jüdische Behörde"],

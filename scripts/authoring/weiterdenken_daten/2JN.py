@@ -97,7 +97,7 @@ RECEPTIONS = [
      "sources_de": ["Clemens von Alexandria, Adumbrationes (Erläuterungen) zum 2. Johannesbrief, lateinisch erhalten"],
      "confidence": "probable",
      "gsw": {"period_de": "um 200",
-             "text_de": "De Clemens vo Alexandria meint i sine erhaltene Erlüterige, de Brief seig a e Frau z Babylon gschribe, wo Electa heissi, und de Name bezeichni zgliich d Erwählig vo de Chile. Öb e einzelni Frau oder e Gmeind gmeint isch, gseht me bis hüt verschide."}},
+             "text_de": "De Clemens vo Alexandria meint i sine erhaltene Erlüterige, de Brief seig a e Frau z Babylon gschribe, wo Electa heissi, und de Name bezeichni zgliich d Erwählig vo de Chile. Öb en einzelni Frau oder e Gmeind gmeint isch, gseht me bis hüt verschide."}},
 ]
 
 # Quellenprüfung (docs/QUELLENPRUEFUNG.md)

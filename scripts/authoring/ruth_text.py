@@ -462,7 +462,7 @@ DEC_GSW = [
   "D Tokens folged da em Qere (i MACULA als Qere markiert). S gschribni Ketiv list me meischt als «Bekannte, Vertraute»; es isch i de "
   "Date nöd enthalte."),
  ("RUT.2.3", "zuefällig", "interpretive", "מִקְרֶהָ", "es hät si ire Zuefall troffe", None,
-  "D Erzälig redt betont vom Zuefall; vili Usleger gsänd drin e absichtlichi Undertriibig, wo Gott sini Füerig dahinder staat. De Text "
+  "D Erzälig redt betont vom Zuefall; vili Usleger gsänd drin en absichtlichi Undertriibig, wo Gott sini Füerig dahinder staat. De Text "
   "seit das nöd usdrücklich."),
  ("RUT.2.7", "chuum", "interpretive", "מְעָט", None, ["nu churz"],
   "De Schluss vom Vers isch schwär verständlich; villicht isch de Text beschädiget. «Huus» meint wohl e Schutzhütte uf em Fäld. Di alte "
@@ -486,7 +486,7 @@ DEC_GSW = [
  ("RUT.2.20", "Löser", "literal", "מִגֹּאֲלֵנוּ", None, ["Uslöser", "Verwandti mit Iilöserächt"],
   "En גֹּאֵל isch en noche Verwandte, wo verchaufts Familieland zruggchauft ([[LEV.25.25]]), Verwandti us de Schuldsklaverei uslöst "
   "([[LEV.25.48]]) oder für erschlageni Verwandti iistaat. D Pflicht, d Witwe vo me chinderlos verstorbne Brüeder z hürate ([[DEU.25.5]]), "
-  "isch e eigeni Iirichtig; s Buech Rut verbindet beides."),
+  "isch en eigeni Iirichtig; s Buech Rut verbindet beides."),
  ("RUT.2.9", "Lueg uf s Fäld", "adapted", "עֵינַיִךְ בַּשָּׂדֶה", "Dini Auge uf s Fäld", None,
   "Wörtlich «dini Auge uf em Fäld»; gmeint isch: Lueg, uf welem Fäld si schnided, und bliib deet."),
  ("RUT.2.12", "du söllsch de voll Lohn überchoo", "adapted", "וּתְהִי מַשְׂכֻּרְתֵּךְ שְׁלֵמָה", "din Lohn söll voll sii", None,
@@ -512,7 +512,7 @@ DEC_GSW = [
  ("RUT.3.10", "dini Tröii", "interpretive", "חַסְדֵּךְ", None, ["dini Güeti"],
   "Di «erscht» Tröii isch wohl d Tröii vo de Rut zur Noomi ([[RUT.2.11]]), di «spöter», dass si en Löser us de Familie suecht statt en "
   "jüngere Maa."),
- ("RUT.3.11", "e tüchtigi Frau", "interpretive", "אֵשֶׁת חַיִל", "e Frau vo Chraft", ["e aagsehnigi Frau", "e Frau vo Wärt"],
+ ("RUT.3.11", "e tüchtigi Frau", "interpretive", "אֵשֶׁת חַיִל", "e Frau vo Chraft", ["en aagsehnigi Frau", "e Frau vo Wärt"],
   "S gliich חַיִל wie bim Boas ([[RUT.2.1]]); di zwei sind enand ebebürtig. D Wändig staat au i [[PRO.31.10]]; i es paar hebräische "
   "Bibelusgabe (nach em Codex Leningradensis) chunnt s Buech Rut grad nach de Sprüch."),
  ("RUT.3.11", "jede im Tor", "adapted", "כָּל שַׁעַר", "s ganz Tor", ["di ganz Stadt"],
@@ -546,7 +546,7 @@ DEC_GSW = [
  ("RUT.4.6", "schadi ich mim eigete Erbteil", "interpretive", "אַשְׁחִית", "verdirbe ich", None,
   "Vermuetlich, wil en Sohn mit de Rut als Erb vom Machlon gälte würd und s Fäld dänn nöd bim Löser bliib. De Text seit de Grund nöd."),
  ("RUT.4.7", "Schue", "literal", "נַעֲלוֹ", None, ["Sandale"],
-  "De Erzähler erchlärt en alte Bruuch. I [[DEU.25.9]] wird em Schwager, wo nöd wott, de Schue zur Schand abzoge; da bsieglet er e Übertragig."),
+  "De Erzähler erchlärt en alte Bruuch. I [[DEU.25.9]] wird em Schwager, wo nöd wott, de Schue zur Schand abzoge; da bsieglet er en Übertragig."),
  ("RUT.4.11", "bring es zu Vermöge", "interpretive", "עֲשֵׂה חַיִל", "tue Chraft", ["wird mächtig", "überchum Nachkomme"],
   "Wider חַיִל wie i [[RUT.2.1]] und [[RUT.3.11]]; gmeint chönd Wohlstand, Aasehe oder vili Chind sii."),
  ("RUT.4.11", "mach dir en Name", "interpretive", "קְרָא שֵׁם", "rüef en Name", ["wird berüemt"],
@@ -557,7 +557,7 @@ DEC_GSW = [
   "Unklar isch, öb de Name vom Löser (vom Chind) oder vo JHWH gmeint isch."),
  ("RUT.4.15", "s Läbe", "interpretive", "מֵשִׁיב נֶפֶשׁ", "eine, wo d Seel zruggbringt", None,
   "«Zruggbringe» (שׁוּב) nimmt d Chlag vo de Noomi uuf: «leer hät mich JHWH zruggbracht» ([[RUT.1.21]])."),
- ("RUT.4.16", "Pflegeri", "literal", "לְאֹמֶנֶת", None, ["Amme"], "Öb d Geschte e Adoption usdruckt, isch umstritte."),
+ ("RUT.4.16", "Pflegeri", "literal", "לְאֹמֶנֶת", None, ["Amme"], "Öb d Geschte en Adoption usdruckt, isch umstritte."),
  ("RUT.4.18", "Stammbaum", "adapted", "תּוֹלְדוֹת", "Zeugige", None,
   "D Formle kännt me us em Buech Genesis (z. B. [[GEN.5.1]]). D Lischte nännt zäh Generatione vom Perez bis zum David; de Boas staat a "
   "de sibete Stell."),

@@ -417,7 +417,7 @@ DEC_GSW = [
  ('MAT.10.29', 'Verchauft me', 'adapted', 'πωλεῖται', 'Wärded … verchauft', None, 'Aktiv mit «me» statt Passiv.'),
  ('MAT.10.37', 'gern hät', 'literal', 'φιλῶν', None, ['liebt'], 'S Verb isch φιλέω; wie bi Johannes «gern haa». I de Mundart isch das de natürlich Usdruck.'),
  ('MAT.10.41', 'wil er en Prophet isch', 'adapted', 'εἰς ὄνομα προφήτου', 'uf de Name vo me Prophet', ['als Prophet'], 'εἰς ὄνομα isch e semitischi Wändig für «als». Gliich «wil er en Grächte isch», «wil er en Jünger isch».'),
- ('MAT.11.6', 'selig', 'traditional', 'μακάριός', None, ['glücklich z priise', 'wohl däm'], 'Vorschlag für e einheitlichi Widergab vo μακάριος im Matthäusevangelium ([[MAT.5.3]]–[[MAT.5.11]]).'),
+ ('MAT.11.6', 'selig', 'traditional', 'μακάριός', None, ['glücklich z priise', 'wohl däm'], 'Vorschlag für en einheitlichi Widergab vo μακάριος im Matthäusevangelium ([[MAT.5.3]]–[[MAT.5.11]]).'),
  ('MAT.11.6', 'kei Aastoss nimmt', 'interpretive', 'μὴ σκανδαλισθῇ', 'nöd z Fall bracht wird', ['nöd irr wird a mir'], 'σκανδαλίζω: aktiv «z Fall bringe» (wie [[MRK.9.42]]), passiv gägenüber ere Person «Aastoss näh a» (wie [[MRK.6.3]]), susch «z Fall choo»; σκάνδαλον «Fallstrick».'),
  ('MAT.11.7', 'zu de Lüüt', 'adapted', 'τοῖς ὄχλοις', 'zu de Mängene', ['zu de Mängi'], 'Gmeinsami Matthäus-Widergab: ὄχλος «d Mängi», οἱ ὄχλοι «d Lüüt», wil «Mängene» i de Mundart ungwohnt isch.'),
  ('MAT.11.7', 'wo de Wind hin und här schüttlet', 'adapted', 'ὑπὸ ἀνέμου σαλευόμενον', 'wo vom Wind hin und här gschüttlet wird', None, 'Aktiv statt Passiv.'),
@@ -575,7 +575,7 @@ ALTS = [
    'Laut der automatischen Zuordnung lesen 01, 03 und 032 wie der SBLGNT (032 mit der Form ἐξεληλύθατε), 04 und 05 ἰδεῖν vor προφήτην. Die Zuordnung vergleicht nur die '
    'Wortstellung; über Satzzeichen in den Handschriften sagt sie nichts.'],
   ['Di alte Handschrifte händ chuum Satzzeiche; wo d Frag ufhört, entscheided d Herusgäber. ἰδεῖν vor προφήτην cha d Frag a [[MAT.11.8]] aagliiche; oder d Stellig nach '
-   'προφήτην isch us Versehe entstande. Mit de Läsart vom SBLGNT wird «en Prophet go luege» e eigeti, stiigereti Frag.',
+   'προφήτην isch us Versehe entstande. Mit de Läsart vom SBLGNT wird «en Prophet go luege» en eigeti, stiigereti Frag.',
    'Nach de automatische Zueornig läsed 01, 03 und 032 wie de SBLGNT (032 mit de Form ἐξεληλύθατε), 04 und 05 ἰδεῖν vor προφήτην. D Zueornig vergliicht nu d Wortstellig; '
    'über Satzzeiche i de Handschrifte seit si nüüt.']),
  ('VAR-SBLGNTAPP-MAT-011-010-01:R2',
@@ -680,7 +680,7 @@ ALTS = [
   'wo du bis in Himmel erhöcht worde bisch,',
   'mittel',
   'Statt einer Frage steht eine Aussage: Kafarnaum ist bis zum Himmel erhöht worden und wird hinabgestossen.',
-  'Statt ere Frag staat e Ussag: Kafarnaum isch bis in Himmel erhöcht worde.',
+  'Statt ere Frag staat en Ussag: Kafarnaum isch bis in Himmel erhöcht worde.',
   {'R1': [('μὴ ἕως οὐρανοῦ ὑψωθήσῃ', 'wirst du etwa bis zum Himmel erhöht werden?', 'WH, Treg, NA28')],
    'R2': [('ἡ ἕως τοῦ οὐρανοῦ ὑψωθεῖσα', 'die du bis zum Himmel erhöht worden bist', 'RP')]},
   {'R1': [('μὴ ἕως οὐρανοῦ ὑψωθήσῃ', 'wirsch öppe bis in Himmel erhöcht wärde?', 'WH, Treg, NA28')],
@@ -706,7 +706,7 @@ ALTS = [
   ['Das Passiv καταβιβασθήσῃ betont, dass Gott richtet, und kann als Verdeutlichung entstanden sein; ebenso kann καταβήσῃ die Form vereinfachen. Auch eine Angleichung an '
    'die Parallele [[LUK.10.15]] kommt in Frage.',
    'Laut der automatischen Zuordnung lesen 03, 032 und 05 καταβήσῃ, 01 und 04 καταβιβασθήσῃ.'],
-  ['S Passiv καταβιβασθήσῃ betont, dass Gott richtet, und cha als Verdüütlichig entstande sii; oder καταβήσῃ vereifacht d Form. Au e Aagliichig a [[LUK.10.15]] chunnt '
+  ['S Passiv καταβιβασθήσῃ betont, dass Gott richtet, und cha als Verdüütlichig entstande sii; oder καταβήσῃ vereifacht d Form. Au en Aagliichig a [[LUK.10.15]] chunnt '
    'in Frag.',
    'Nach de automatische Zueornig läsed 03, 032 und 05 καταβήσῃ, 01 und 04 καταβιβασθήσῃ.']),
 ]

@@ -339,9 +339,18 @@ def rueefe(text):
                   lambda m: m.group(0) if _NACHGESTELLT.match(text[m.end():]) else m.group(1) + "de", text)
 
 
+# Weiblicher unbestimmter Artikel vor Vokal «en» (Entscheid Andi Neck 2026-12-31): «en einzigi Stund», «en Antwort», «won en Abgab»; sonst «e gueti Frau».
+# «e» ist im Züritüütschen immer der weibliche Artikel (männlich «en», sächlich «es»). Liest über Wortnummern hinweg («[e]{3} einzigi{4}»).
+_E_VOKAL = re.compile(rf"(?:(?<![\w-])([Ww]o|[Ww]ie|[Zz]ue|[Cc]ha)({_G}))?(?<![\w-])([Ee])({_G})(?=[aeiouäöüAEIOUÄÖÜ]\w)")
+
+
+def en_vor_vokal(text):
+    return _E_VOKAL.sub(lambda m: (f"{m[1]}n{m[2]}" if m[1] else "") + f"{m[3]}n{m[4]}", text)
+
+
 def kontext(text):
     """Wendet die Regeln an, die den Satz brauchen; für ganze Texte, nicht für einzelne Wörter der Zuordnung."""
-    text = rueefe(_EIGET.sub(_eiget, text))
+    text = en_vor_vokal(rueefe(_EIGET.sub(_eiget, text)))
     return _ZU_IHM.sub(lambda m: m.group(0) if betont(text, m) else f"zuen{m.group(1)}em", text)
 
 
@@ -402,6 +411,8 @@ def pruefe(text):
             funde.append((m.group(0), regel, neu))
     for m in _EIGET.finditer(text or ""):
         funde.append((m.group(0), "Entscheid 2026-12-31", "eigeni, eigene, eiges"))
+    for m in _E_VOKAL.finditer(text or ""):
+        funde.append((text[m.start(3):m.end() + 14].strip(), "Entscheid 2026-12-31 (en vor Vokal)", "en …"))
     for a, e, w, neu in _rueefe(text or ""):
         funde.append((text[a:e + 20].strip(), "Entscheid 2026-12-31 (rüefe)", neu + " … (rüefe mit Wenfall)"))
     for m in _ZU_IHM.finditer(text or ""):

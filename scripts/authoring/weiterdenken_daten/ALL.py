@@ -153,7 +153,7 @@ RECEPTIONS = [
      "sources_de": ["Babylonischer Talmud, Bava Batra 14b"],
      "confidence": "high",
      "gsw": {"period_de": "Babylonische Talmud, öppe 3.–6. Jahrhundert",
-             "text_de": "E Überliferig im Talmud ordnet d Prophete: Josua, Richter, Samuel, Chönige, Jeremia, Ezechiel, Jesaja und di Zwölf. D Chlaglieder und de Daniel stönd deet nöd bi de Prophete, sondern bi de «Schrifte». I de chrischtliche Aaornig, wo de griechische und latiinische Überliferig folgt, stönd d Chlaglieder und de Daniel bi de Prophete; de Daniel ghört deet zu de vier grosse Prophete."}},
+             "text_de": "En Überliferig im Talmud ordnet d Prophete: Josua, Richter, Samuel, Chönige, Jeremia, Ezechiel, Jesaja und di Zwölf. D Chlaglieder und de Daniel stönd deet nöd bi de Prophete, sondern bi de «Schrifte». I de chrischtliche Aaornig, wo de griechische und latiinische Überliferig folgt, stönd d Chlaglieder und de Daniel bi de Prophete; de Daniel ghört deet zu de vier grosse Prophete."}},
     {"id": "RCPT-ALL-0010", "subject": "SUM-GROUP-05", "tradition": "jewish", "period_de": "um 180 v. Chr.; Talmud",
      "text_de": "Schon Jesus Sirach spricht von «den zwölf Propheten» als Gruppe. In der jüdischen Überlieferung gelten sie als ein einziges Buch («die Zwölf»), das auf einer Rolle geschrieben wurde.",
      "sources_de": ["Jesus Sirach 49,10", "Babylonischer Talmud, Bava Batra 14b"],

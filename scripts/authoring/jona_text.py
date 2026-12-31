@@ -161,7 +161,7 @@ NIHAM_DE = ("נִחַם (Nifal) meint, dass jemand eine Absicht oder ein angekü
             "von seiner Bosheit um, so reut Gott das angedrohte Unheil. Wie sich das zu [[NUM.23.19]] und [[1SA.15.29]] («Gott ist nicht ein "
             "Mensch, dass ihn etwas reute») verhält, wird in der Auslegung verschieden beantwortet. Das Wort steht in Jona dreimal "
             "([[JON.3.9]], [[JON.3.10]], [[JON.4.2]]).")
-NIHAM_GSW = ("נִחַם (Nifal) meint, dass öpper e Absicht oder es aagchündets Urteil us innerer Bewegig zruggnimmt. «Röie» isch di "
+NIHAM_GSW = ("נִחַם (Nifal) meint, dass öpper en Absicht oder es aagchündets Urteil us innerer Bewegig zruggnimmt. «Röie» isch di "
              "traditionell Widergaab; si setzt bi Gott kei Schuld voruus. [[JER.18.8]] beschriibt grad dä Fall: Wänn es Volk vo sinere "
              "Bosheit umchehrt, dänn röit Gott s aadroote Unheil. Wie sich das zu [[NUM.23.19]] und [[1SA.15.29]] verhaltet, beantwortet "
              "d Uslegig verschide. S Wort staat im Jona drümal ([[JON.3.9]], [[JON.3.10]], [[JON.4.2]]).")
@@ -507,7 +507,7 @@ DEC_GSW = [
  ("JON.4.10", "i ere Nacht", "adapted", "בִּן לַיְלָה", "Sohn vo ere Nacht", None, "S Hebräisch drückt Herkunft und Alter mit «Sohn» uus."),
  ("JON.4.10", "zgrund gange isch", "literal", "אָבָד", None, None, "S gliich Verb wie «zgrund gaa» i [[JON.1.6]], [[JON.1.14]] und [[JON.3.9]]."),
  ("JON.4.11", "Mitleid haa", "interpretive", "אָחוּס", None, None,
-  "De Satz hät keis Fragewort; dass er e Fraag isch, ergit sich us em Zämehang. S Buech hört mit dere Fraag uuf; e Antwort vom Jona wird nöd "
+  "De Satz hät keis Fragewort; dass er e Fraag isch, ergit sich us em Zämehang. S Buech hört mit dere Fraag uuf; en Antwort vom Jona wird nöd "
   "verzellt."),
  ("JON.4.11", "hundertzwänzgtuusig", "adapted", "שְׁתֵּים עֶשְׂרֵה רִבּוֹ", "zwölf Zäätuusigi", None, "רִבּוֹ isch e Zäätuusig."),
  ("JON.4.11", "chönd underscheide", "interpretive", "לֹא יָדַע בֵּין", "nöd wüsse zwüsche", None,

@@ -429,7 +429,7 @@ ALTS = [
   {"R1": [("καὶ πυρί", "und Füür", "WH, Treg, NA28")], "R2": [("–", "ohni «und Füür»", "RP")]},
   ["Die Worte können durch Angleichung an [[MRK.1.8]] weggefallen sein; umgekehrt kann eine Angleichung an [[LUK.3.16]], wo sie ebenfalls stehen, sie ergänzt haben.",
    "Laut der automatischen Zuordnung lesen 01, 03, 04 und 032 mit καὶ πυρί; 05 ist nicht erhalten. Sie führt ED-RP bei der Lesart ohne die Worte (wie der Apparat), KJTR und Stephanus mit ihnen."],
-  ["D Wort chönd dur Aagliichig a [[MRK.1.8]] wäggfalle sii; umgekehrt cha e Aagliichig a [[LUK.3.16]], wo s au staat, si ergänzt haa.",
+  ["D Wort chönd dur Aagliichig a [[MRK.1.8]] wäggfalle sii; umgekehrt chan en Aagliichig a [[LUK.3.16]], wo s au staat, si ergänzt haa.",
    "Nach de automatische Zueornig läsed 01, 03, 04 und 032 mit καὶ πυρί; 05 isch nöd erhalte."]),
  ("VAR-SBLGNTAPP-MAT-003-012-01:R2", "MAT.3.12", "in die Scheune", "in seine Scheune", "i d Schüür", "i sini Schüür", "gering",
   "Mit αὐτοῦ ist es «seine» Scheune, wie zuvor seine Tenne und sein Weizen.",

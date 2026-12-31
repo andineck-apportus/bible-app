@@ -152,7 +152,7 @@ NOTES = [
                   "zämegfüegt worde sind. Gründ sind tüütlichi Brüch: Nach de Versöhnig i [[2CO.7.5-2CO.7.16]] schlaat de "
                   "Ton i [[2CO.10.1-2CO.13.14]] plötzlich i e scharfi Verteidigig um; d Kapitel 8 und 9 behandled d "
                   "Sammlig zwei Mal, wie wänn si jedes für sich stüended; und [[2CO.6.14-2CO.7.1]] underbricht de "
-                  "Gedankegang. Anderi halted de Brief für e Einheit: De Paulus chönnt über e längeri Ziit diktiert oder "
+                  "Gedankegang. Anderi halted de Brief für en Einheit: De Paulus chönnt über e längeri Ziit diktiert oder "
                   "uf nöii Nachrichte reagiert haa, und au anderi antiki Brief kenned sonig Stimmigswächsel. Die App "
                   "entscheidet d Frag nöd.",
           "uncertain": "D Teiligshypothese underscheided sich stark (zwei bis föif Teilbrief); kei alti Handschrift "
@@ -309,7 +309,7 @@ NOTES = [
                   "([[PHP.2.25]]; [[PHP.4.18]]). Dass de Brief vom Paulus isch, isch unbestritte.",
           "uncertain": "Wänn und wo de Brief entstande isch, hangt vom Ort vo de Haft ab (lueg di zweit Notiz). Es paar "
                        "halted de Brief wäge em abrupte Überggang i [[PHP.3.1-PHP.3.2]] für e Zämestellig us zwei oder drü "
-                       "Brief, anderi für e Einheit. S Gründigsjahr isch us de Chronologie vo de Apostelgschicht "
+                       "Brief, anderi für en Einheit. S Gründigsjahr isch us de Chronologie vo de Apostelgschicht "
                        "erschlosse.",
           "terms": []}},
  {"id": "BG-PHP-BOOK-0002", "book": "PHP", "context": EC, "confidence": "possible",

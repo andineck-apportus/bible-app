@@ -376,7 +376,7 @@ ALTS = [
   ["VAR-SBLGNTAPP-JHN-010-029-01"]),
  ("VAR-SBLGNTAPP-JHN-010-029-01:R2", "JHN.10.29", "Mein Vater – was er mir gegeben hat – ist grösser als alle", "Mein Vater, der sie mir gegeben hat, ist grösser als alle",
   "Min Vatter – was er mir gää hät – isch grösser als alli", "Min Vatter, wo mir si gää hät, isch grösser als alli", "bedeutsam",
-  "Mit ὅς («der») ist der ganze Satz eine Aussage über den Vater; «sie» (die Schafe) ist sinngemäss ergänzt.", "Mit ὅς («wo») isch de ganz Satz e Ussag über de Vatter; «si» (d Schaf) isch sinngemäss ergänzt.",
+  "Mit ὅς («der») ist der ganze Satz eine Aussage über den Vater; «sie» (die Schafe) ist sinngemäss ergänzt.", "Mit ὅς («wo») isch de ganz Satz en Ussag über de Vatter; «si» (d Schaf) isch sinngemäss ergänzt.",
   {"R1": [("ὃ", "was", "WH, Treg, NA28, SBLGNT")], "R2": [("ὃς", "der", "RP")]},
   {"R1": [("ὃ", "was", "WH, Treg, NA28, SBLGNT")], "R2": [("ὃς", "wo", "RP")]},
   ["ὅς passt zum männlichen μείζων und glättet den Satz; ὃ passt zum sächlichen μεῖζον (siehe VAR-SBLGNTAPP-JHN-010-029-03).",

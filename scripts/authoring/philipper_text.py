@@ -168,7 +168,7 @@ GSW = {
  "PHP.1.29": "[Dänn]{1} [öi]{2} [isch]{3} [es]{4} [für]{5} [Christus]{6} [gschänkt worde]{3}: [nöd]{7} [nur]{8} [a]{10} [ihn]{11} [z glaube]{9,12}, [sondern]{13} [au]{14} [für]{16} [ihn]{17} [z liide]{15,18},",
  "PHP.1.30": "[wil ir]{4} [de gliich]{1,2} [Kampf]{3} [kämpfed]{4}, [wo]{5} [ir]{6} [a]{7} [mir]{8} [gseh händ]{6} und{9} [jetzt]{10} [vo]{12} [mir]{13} [ghöred]{11}.",
  # ------------------------------------------------------------ Kapitel 2
- "PHP.2.1": "[Wänn s]{1} [also]{3} [irgend e]{2} [Ermuetigig]{4} [in]{5} [Christus]{6} [git]{1}, [wänn]{7} [irgend en]{8} [Trost]{9} [vo de Liebi]{10}, [wänn]{11} [irgend e]{12} [Gmeinschaft]{13} [vom Geischt]{14}, [wänn]{15} [irgend]{16} [Herzlichkeit]{17} und{18} [Erbarme]{19},",
+ "PHP.2.1": "[Wänn s]{1} [also]{3} [irgend en]{2} [Ermuetigig]{4} [in]{5} [Christus]{6} [git]{1}, [wänn]{7} [irgend en]{8} [Trost]{9} [vo de Liebi]{10}, [wänn]{11} [irgend e]{12} [Gmeinschaft]{13} [vom Geischt]{14}, [wänn]{15} [irgend]{16} [Herzlichkeit]{17} und{18} [Erbarme]{19},",
  "PHP.2.2": "[dänn mached]{1} [mini]{2} [Fröid]{3,4} [vollkomme]{1}: [dass]{5} [ir]{8} [s Gliiche]{6,7} [dänked]{8}, [di gliich]{9,10} [Liebi]{11} [händ]{12}, [einmüetig]{13} [uf eis]{14,15} [uus sind]{16}.",
  "PHP.2.3": "[Mached nüüt]{1} [us]{2} [Eigenutz]{3} [und au nöd]{4} [us]{5} [Ruemsucht]{6}, [sondern]{7} [halted]{11} [i]{8} [Demuet]{9} [enand]{10} [für wichtiger]{12} [als öi sälber]{13};",
  "PHP.2.4": "[jede]{4} [söll]{5} [nöd]{1} nur [uf s]{2} [Eigene]{3} [luege]{5}, [sondern]{6} [jede]{10} [au]{7} [uf das]{8} [vo de andere]{9}.",

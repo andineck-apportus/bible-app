@@ -331,7 +331,7 @@ DEC_GSW = [
  ("MAT.1.18", "Ursprung", "interpretive", "γένεσις", None, ["Geburt", "Entstehig"],
   "Gliich wie i [[MAT.1.1]]. D Läsart γέννησις «Geburt» staat als Alternative."),
  ("MAT.1.18", "verlobt gsii", "literal", "μνηστευθείσης", None, None,
-  "D Verlobig isch rächtlich scho e Ehe gsii; s Zämeläbe isch erscht spöter choo. Drum heisst de Josef «ire Maa» und d Maria «dini Frau». S griechisch Partizip isch als eigene Satz widergää."),
+  "D Verlobig isch rächtlich scho en Ehe gsii; s Zämeläbe isch erscht spöter choo. Drum heisst de Josef «ire Maa» und d Maria «dini Frau». S griechisch Partizip isch als eigene Satz widergää."),
  ("MAT.1.18", "schwanger isch", "adapted", "ἐν γαστρὶ ἔχουσα", "im Buuch hät", None, "Feschti griechischi Wändig für «schwanger sii»."),
  ("MAT.1.18", "vo Heiligem Geischt", "literal", "ἐκ πνεύματος ἁγίου", None, ["vom Heilige Geischt"],
   "Grundentscheid: πνεῦμα ἅγιον: mit Artikel im Griechische «de Heilig Geischt», ohni Artikel wie im Urtext «Heilige Geischt» (z. B. «mit Heiligem Geischt», «voll Heiligem Geischt»); als Subjekt bliibt de Artikel, damit de Satz läsbar bliibt (Entscheid Andi Neck 2026-11-24). Da ohni Artikel, ebenso [[MAT.1.20]], [[MAT.3.11]]; mit Artikel [[MAT.12.32]], [[MAT.28.19]]. D Ussag «vo Heiligem Geischt» staat im Satz jetzt bim «schwanger», wo si hiighört, und isch nüme mit eme Komma abgsetzt."),
@@ -411,7 +411,7 @@ ALTS = [
      "Ἀσάφ kann ein Schreibversehen sein, eine schon in Vorlagen vorgefundene Form oder eine bewusste Anspielung auf den "
      "Psalmdichter (vgl. Amos in [[MAT.1.10]]).",
      "Laut der automatischen Zuordnung lesen 01, 03 und 04 Ἀσάφ, 032 Ἀσά; 05 hat hier eine Lücke."],
-    ["Ἀσά cha e Aagliichig a de Chönigsname i de Chönigsbüecher und de Chronik sii ([[1KI.15.9]], [[1CH.3.10]]). Ἀσάφ chan "
+    ["Ἀσά chan en Aagliichig a de Chönigsname i de Chönigsbüecher und de Chronik sii ([[1KI.15.9]], [[1CH.3.10]]). Ἀσάφ chan "
      "en Schriibfähler sii, e Form, wo scho i Vorlage gstande isch, oder e bewussti Aaspilig uf de Psalmdichter (vgl. Amos "
      "i [[MAT.1.10]]).",
      "Nach de automatische Zueornig läsed 01, 03 und 04 Ἀσάφ, 032 Ἀσά; 05 hät da e Lucke."])
@@ -426,7 +426,7 @@ ALTS = [
   {"R1": [("Ἀμώς, Ἀμώς", "Amos, Amos", "WH, Treg, NA28")], "R2": [("Ἀμών, Ἀμών", "Amon, Amon", "NIV, RP")]},
   ["Ἀμών kann eine Angleichung an den Königsnamen in den Königsbüchern und der Chronik sein ([[2KI.21.18]], [[1CH.3.14]]). Ἀμώς kann ein Hör- oder Schreibversehen sein, eine schon in Vorlagen vorgefundene Form oder eine Anspielung auf den Propheten (vgl. Asaf in [[MAT.1.7]]).",
    "Laut der automatischen Zuordnung lesen 01, 03 und 04 Ἀμώς, 032 Ἀμών; 05 hat hier eine Lücke."],
-  ["Ἀμών cha e Aagliichig a de Chönigsname i de Chönigsbüecher und de Chronik sii. Ἀμώς chan en Hör- oder Schriibfähler sii, e Form, wo scho i Vorlage gstande isch, oder en Aaspilig uf de Prophet.",
+  ["Ἀμών chan en Aagliichig a de Chönigsname i de Chönigsbüecher und de Chronik sii. Ἀμώς chan en Hör- oder Schriibfähler sii, e Form, wo scho i Vorlage gstande isch, oder en Aaspilig uf de Prophet.",
    "Nach de automatische Zueornig läsed 01, 03 und 04 Ἀμώς, 032 Ἀμών; 05 hät da e Lucke."]),
  ("VAR-SBLGNTAPP-MAT-001-018-01:R2", "MAT.1.18", "Mit dem Ursprung Jesu Christi", "Mit dem Ursprung des Christus",
   "Mit em Ursprung vo Jesus Christus", "Mit em Ursprung vom Christus", "gering",

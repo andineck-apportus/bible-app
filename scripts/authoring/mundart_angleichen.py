@@ -36,7 +36,7 @@ MARKE = re.compile(r"(\w+\{[\d,-]+\}(?=[\[\w])|\[[^\]]*\]\{[\d,-]+\}|~[\d,-]+\([
 
 def text(t, bindewort=False, ganz=True):
     """ganz=False: nur ein Stück eines Verses, Regeln mit Satzbezug (mundart.kontext) gelten dann nicht."""
-    t = mundart.kontext(t) if ganz else t
+    t = mundart.kontext(t) if ganz else mundart.en_vor_vokal(t)
     t = WILL.sub(lambda m: m.group(1) + ("il" if bindewort else "ott"), mundart.ersetze(t))
     for alt, neu in EINZELN:
         t = t.replace(alt, neu)
@@ -146,6 +146,14 @@ def zuordnung(alt, neu, rec):
                         x["target"] = w if x["target"] == a else x["target"][len(a) + 1:]
                         e["target"] = w[:1].upper() + w[1:] if e["target"][:1].isupper() else w
                         break
+    allein = re.compile(r"(?<![\w-])([Ee])$")   # «e» und das Wort danach stehen in zwei Einträgen: «en» vor Vokal
+    for e in E:
+        v = e["reference"]
+        if v in neu and mundart._E_VOKAL.search(alt.get(v, "")) and e.get("target") and allein.search(e["target"]):
+            if re.search(r"(?<![\w-])[Ee](?![\w-])", neu[v]):
+                fehlt.append((v, e["target"] + " (e oder en?)"))
+            else:
+                e["target"] += "n"
     for v in {e["reference"] for e in E}:
         if v in neu and alt.get(v) != neu[v] and "zu ihm" in alt[v]:
             offen = zuen_em(alt[v], neu[v], [(e, vorher[id(e)]) for e in E if e["reference"] == v and e.get("target")])

@@ -72,7 +72,7 @@ welche Form gilt.
 ## 2 Formen (nach Gallmann, Kap. 6)
 
 **Artikel:** `de Maa`, `d Frau`, `s Chind`; Dativ `em Maa`, `de Frau`, `em Chind`; Plural `d Manne`, Dativ `de
-Manne`. Unbestimmt `en Maa`, `e Frau`, `es Chind`; Dativ `eme Maa`, `ere Frau`, `eme Chind`. Zusammengezogen: `vom`,
+Manne`. Unbestimmt `en Maa`, `e Frau` (vor Vokal `en`: `en alti Frau`, `en Antwort`), `es Chind`; Dativ `eme Maa`, `ere Frau`, `eme Chind`. Zusammengezogen: `vom`,
 `im`, `am`, `ufem`, `bim`, `zum`, `zur`; `amene`, `imene`, `vomene`, `zumene`.
 Nach `mit`, `uf`, `us`, `bi` bleibt der unbestimmte Artikel getrennt (`mit eme Maa`, `uf eme Bärg`), vor weiblichen
 Nomen immer (`vo ere Frau`, `i ere Stadt`; so überwiegend im Bestand, festgehalten 2026-12-28 aus 3. Mose, muttersprachlich
@@ -282,6 +282,9 @@ Wikipedia, dazu Blogs und eine Mundartausgabe des Blick; dieselben Texte wie obe
   `elei`, `sälber` und neben einem zweiten `zu` (`zu ihm und zu de Manne`), dazu `Also wänd mir zu ihm usegaa` ([[HEB.13.13]]).
 - **Anrede an Gott:** `JHWH, du Gott vo Israel`, nicht «JHWH, de Gott vo Israel». Wo über Gott gesprochen wird, bleibt der Artikel.
 - Ebenso, ohne eigene Vorlage: `achzg` auch in Zusammensetzungen (`achzgtuusig`).
+- **Weiblicher Artikel vor Vokal `en`:** `en einzigi Stund` ([[MAT.26.40]]), `en Antwort`, `en Abgab`, `als en Ornig`, auch nach `wo`, `wie`, `cha` mit Gleit-n
+  (`won en Abgab`, `wien en Überschrift`). Vor Konsonant bleibt `e gueti Frau`. Echte Texte: vor einem Adjektiv mit Vokal 48-mal `en`, 27-mal `e`. Im Bestand stand
+  meist `e`; frühere Notizen in den Buchdateien, die «e» auch vor Vokal verlangen, gelten nicht mehr.
 - **`rüefe` mit Wenfall:** `Gott hät de Mänsch grüeft` ([[GEN.3.9]]), `hät de Mose grüeft` ([[LEV.1.1]]), `du häsch mich grüeft` ([[1SA.3.5]]), nicht «hät em Mose grüeft».
   Im Bestand stand der Wenfall schon häufiger. Der Wemfall bleibt bei `zuerüefe` und `nacherüefe` (`rüeft em Volk zue`), nach einem Verhältniswort
   (`hinder em Bueb häre grüeft`) und bei `rüefe zu` (`ich rüefe zu dir`).
