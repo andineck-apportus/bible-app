@@ -6,7 +6,7 @@
 
 - **Zehn Mundartformen in allen Büchern einheitlich** (Entscheid Andi Neck nach Vorlage mit Satzbeispielen und Auszählung echter Texte): «goldig», «findt», «erchläre», «eigeni», «söttig», «zuen em» (betont bleibt «zu ihm»), «gscheht», «sibte», «befiehlt», «ich gib». Bibeltext, Wortzuordnung, Zusammenfassungen und Erklärtexte sind angeglichen; `scripts/mundart.py` prüft die Formen auch in neuen Übersetzungen.
 - **Anrede an Gott:** In Gebeten heisst es auf Züritüütsch «JHWH, du Gott vo Israel» statt «JHWH, de Gott vo Israel», zum Beispiel [[1KI.8.23]]. Wo über Gott gesprochen wird, bleibt der Artikel.
-- **Kürzel passen zum Buchnamen:** Die App zitiert «Hiob 19,25», «Pred 3,1» und «Hes 37,1» statt «Ijob», «Koh» und «Ez». Eingaben mit den alten Kürzeln funktionieren weiterhin. Auch in den Erklärtexten steht überall «Hiob».
+- **Kürzel passen zum Buchnamen:** Die App zitiert «Hiob 19,25», «Pred 3,1» und «Hes 37,1» statt «Ijob», «Koh» und «Ez», ebenso «Rut» statt «Ruth». Esra, Obadja und Jona heissen beim Zitieren jetzt wie in der übrigen Dokumentation «Esra», «Obd» und «Jona». Ein Test vergleicht die zwei Listen der Kürzel. Eingaben mit den alten Kürzeln funktionieren weiterhin. Auch in den Erklärtexten steht überall «Hiob».
 - Regeln in [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md) und [BIBELSTELLEN.md](docs/BIBELSTELLEN.md). Muttersprachlich geprüft sind die Texte als Ganzes nicht.
 
 ## v1.48 — 2026-12-29 — Nehemia, Ester und Hiob übersetzt

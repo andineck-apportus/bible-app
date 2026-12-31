@@ -18,7 +18,7 @@ Regeln:
 - Kapitel und Vers sind positive Ganzzahlen ohne führende Nullen, getrennt durch Punkte.
 - Bereiche nennen beide Enden vollständig (`MRK.3.22-MRK.3.30`, nicht `MRK.3.22-30`). Beide Enden haben dieselbe Genauigkeit, liegen im selben Buch, und das Ende liegt nach dem Anfang.
 - Mehrere getrennte Stellen sind eine Liste von Stellen, kein zusammengesetzter Text.
-- Die deutsche Anzeige folgt den Loccumer Richtlinien (Mt, Mk, Lk, Joh, Apg, Röm, 1 Kor …). **Das Kürzel passt immer zum Buchnamen in der App** (Entscheid Andi Neck 2026-12-31): `Hiob` (nicht «Ijob»), `Pred` für Prediger (nicht «Koh»), `Hes` für Hesekiel (nicht «Ez»). Eingaben mit den anderen Kürzeln erkennt die App weiterhin.
+- Die deutsche Anzeige folgt den Loccumer Richtlinien (Mt, Mk, Lk, Joh, Apg, Röm, 1 Kor …). **Das Kürzel passt immer zum Buchnamen in der App** (Entscheid Andi Neck 2026-12-31): `Hiob` (nicht «Ijob»), `Pred` für Prediger (nicht «Koh»), `Hes` für Hesekiel (nicht «Ez»), `Rut` (nicht «Ruth»). Die Liste steht in `scripts/refs.py` und als erster `alias` in `data/navigation/NAV-PROT66-KJV.json`; `scripts/test_versification.py` prüft, dass beide gleich sind. Eingaben mit den anderen Kürzeln erkennt die App weiterhin.
 - Der Name der Person heisst in allen Texten und Sprachen «Hiob», auch in Erklärtexten und auf Züritüütsch («de Hiob»). Nicht gemeint ist Job, der Sohn Issachars ([[GEN.46.13]]).
 
 ## Was nicht in die Stelle gehört
