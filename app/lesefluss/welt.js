@@ -164,7 +164,8 @@ const BEI={elisa:'joram',jona:'amazja',seeleute:'amazja',hosea:'usija',amos:'usi
 // Wen zuerst ein Prophetenbuch nennt: beim König, den der Text für dieses Kapitel nennt (Jer 21,1; 25,1; 26,1; 27,3.12; 28,1; 29,3; 32,1; 33,1 mit 32,2; 34,2; 35,1; 36,1; 37,1; 38,5; 39,1; 51,59; 52,1). Nennt er keinen, steht er dort,
 // wo der Prophet steht, aber mit «Lebte in dieser Zeit» statt mit dem Namen des Königs: Der Text sagt es nicht.
 // Hesekiel selbst lebt schon in der Verbannung. Wer in seinem Buch noch in Jerusalem lebt, steht darum beim König nach Jojachins Verbannung (Hes 1,2; 8,1; 2Kön 24,15–17), ebenfalls mit «Lebte in dieser Zeit».
-const STATION={EZK:'zidkija'};
+// Nahum und Habakuk nennen keinen König: Nahum steht zwischen dem Fall von No-Amon, auf den er zurückblickt (Nah 3,8; um 663 v. Chr.), und dem Fall Ninives (612), also bei Joschija; Habakuk beim Aufkommen der Chaldäer (Hab 1,6; um 605), also bei Jojakim. Beides ist erschlossen und umstritten.
+const STATION={EZK:'zidkija',NAM:'joschija',HAB:'jojakim'};
 const PROPHET={ISA:'jesaja',JER:'jeremia',EZK:'hesekiel',HOS:'hosea',AMO:'amos',MIC:'micha-moreschet',ZEP:'zefanja',JON:'jona'},KOENIG_KAP={ISA:{6:'usija',7:'ahas',36:'hiskija',37:'hiskija',38:'hiskija',39:'hiskija'},JER:{21:'zidkija',25:'jojakim',26:'jojakim',27:'zidkija',28:'zidkija',29:'zidkija',32:'zidkija',33:'zidkija',34:'zidkija',35:'jojakim',36:'jojakim',37:'zidkija',38:'zidkija',39:'zidkija',51:'zidkija',52:'zidkija'}};
 function beiKoenig(id){const p=mensch(id),K=/^2CH\./.test(p.r)?KOENIGSZEIT_CHR:/^[12]KI\./.test(p.r)?KOENIGSZEIT:null,w=r=>{const [b,c,v]=r.split('-')[0].split('.');return (b==='2KI')*1e6+c*1e3+ +v;};
   const [b,c]=(p.r||'').split('.');return BEI[id]||(p.e==='zwei'&&(K?K.filter(([r])=>w(r)<=w(p.r)).map(x=>x[1]).pop()||K[0][1]:(KOENIG_KAP[b]||{})[c]))||'';}
