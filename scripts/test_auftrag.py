@@ -67,6 +67,10 @@ try:
 finally:
     auftrag.uebersetzt = echt4
 
+# 4d. Der Starttext nennt die leitende Sitzung und das Limit
+text = auftrag.start("EZK.1-EZK.48")
+assert auftrag.LEITUNG in text and "/usage" in text and "90 %" in text and "origin/uebersetzung/EZK.1-EZK.48" in text
+
 # 5. Fehler werden gesammelt gemeldet: fehlender Vers, nicht zugeordnetes Wort, ß, unbeurteilte strittige Stelle, falscher Abschnitt, Tippfehler im Feldnamen
 def meldungen(k, de):
     with tempfile.TemporaryDirectory() as t:

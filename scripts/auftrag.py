@@ -397,6 +397,9 @@ def zeige(kennung):
 5. **Berichten:** was fertig ist, welche Zweifelsfälle offen sind, was nicht geprüft ist (keine fachliche und keine muttersprachliche Prüfung). Folgearbeiten ausserhalb des Auftrags (z. B. Angleichungen in anderen Büchern) in docs/STATUS-UND-ROADMAP.md festhalten und im Bericht nennen, nicht selbst als Aufgabe oder Karte vorschlagen: Die leitende Sitzung sammelt sie über alle Bücher und legt sie Andi gebündelt vor. Nicht von dir aus den nächsten Auftrag beginnen."""
 
 
+LEITUNG = "Bibelübersetzung durchführen"   # Name der leitenden Sitzung; sie vergibt die Aufträge (docs/UEBERSETZEN.md, «Wer was macht»)
+
+
 def start(kennung):
     k = bereich(kennung)
     return (f"Übersetzungsauftrag {name(k)}: {lesbar(k)}, Hochdeutsch und Züritüütsch, für die App Level Bible.\n\n"
@@ -404,6 +407,8 @@ def start(kennung):
             f"Führe dann `python3 scripts/auftrag.py zeige {name(k)}` aus und erledige den Auftrag, der dort steht, vollständig bis zur Veröffentlichung auf `main`. "
             f"Er ist der Standardauftrag nach docs/UEBERSETZEN.md; AGENTS.md gilt. Dein Arbeitszweig auf GitHub ist `{ZWEIG}{name(k)}`. "
             "Andi Neck hat die Übersetzung in Auftrag gegeben; committen, pushen und nach `main` zusammenführen ist ohne Rückfrage erlaubt. "
+            f"Die Aufträge vergibt die Sitzung «{LEITUNG}»: Melde ihr mit SendMessage in einer Zeile, dass du angefangen hast, und am Schluss den Bericht mit Folgearbeiten; ist sie nicht erreichbar, arbeite ohne Meldung weiter. "
+            "Sieh vor jedem neuen Paket mit `claude -p \"/usage\"` das Limit an: Steht die Woche oder das 5-Stunden-Fenster bei 90 % oder mehr, beginne kein neues Paket, sichere alles auf dem Arbeitszweig und melde es. "
             "Arbeite selbständig und mit Bearbeitern nebeneinander, wie im Auftrag beschrieben. Andere Sitzungen übersetzen gleichzeitig andere Bücher: Ändere nur die Dateien deiner Kapitel; was der Auftrag beim Abschluss ausserdem nennt, erst nach dem Zusammenführen mit `main`.")
 
 
