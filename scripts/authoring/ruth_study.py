@@ -350,7 +350,7 @@ BACKGROUND = [
   ["RUT.4.7-RUT.4.8", "DEU.25.9", "PSA.60.8"], [],
   [("heb", "נַעַל", "Schuh, Sandale", "naal")],
   "De Schue als Zeiche",
-  "Nach [[RUT.4.7]] hät me früener z Israel e Lösig oder en Tusch bestätiget, indem eine sin Schue abzoge und em andere gää hät. De Schue staat für s Rächt, es Grundstück z betrete und z beaasprüche (vgl. [[PSA.60.8]]: «Uf Edom wirfe ich min Schue»). I [[DEU.25.9]] isch s Abzieh vom Schue degäge es Schandzeiche: D Witwe zieht em Schwager, wo d Schwagerehe verweigeret, de Schue ab und spöit vor im uus. Im Rutbuech fehlt die Beschämig; de Verwandt verzichtet i me gordnete Rächtsakt.",
+  "Nach [[RUT.4.7]] hät me früener z Israel e Lösig oder en Tusch bestätiget, indem eine sin Schue abzoge und em andere gää hät. De Schue staat für s Rächt, es Grundstück z betrete und z beaasprüche (vgl. [[PSA.60.8]]: «Uf Edom wirf ich min Schue»). I [[DEU.25.9]] isch s Abzieh vom Schue degäge es Schandzeiche: D Witwe zieht em Schwager, wo d Schwagerehe verweigeret, de Schue ab und spöit vor im uus. Im Rutbuech fehlt die Beschämig; de Verwandt verzichtet i me gordnete Rächtsakt.",
   "Öb beidi Brüüch zämehanged, isch umstritte.", ["Schue, Sandale"]),
  ("BG-RUT-0008", U(1, 1, 5), "RUT.1.2", CTX, "probable", "Betlehem in Juda",
   "Betlehem lag rund 8 Kilometer südlich von Jerusalem im judäischen Bergland, umgeben von Feldern und Weiden. Die Familie Elimelechs heisst «Efratiter aus Betlehem in Juda» ([[RUT.1.2]]); Efrata ist ein Sippen- oder Ortsname, der mit Betlehem verbunden ist ([[RUT.4.11]]; [[MIC.5.2]]). Der Name Betlehem wird meist als «Haus des Brotes» gedeutet; dass gerade dort Hungersnot herrscht ([[RUT.1.1]]), wird oft als Anspielung gelesen. Aus Betlehem stammt David ([[1SA.16.1]]; [[1SA.17.12]]).",

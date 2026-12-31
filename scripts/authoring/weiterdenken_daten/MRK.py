@@ -769,9 +769,9 @@ _Q = [
      None, "Isch am Spott «Anderi hät er grettet, sich sälber chan er nöd rette» öppis Wahrs?", None),
     # 15,33–41
     (209, _tu("015-033-041"), 1, "Was bedeutet es, dass Jesus mit einem Psalmwort der Verlassenheit stirbt?",
-     "Er schreit: «Eloi, Eloi, lema sabachthani?» – die Anfangsworte von Psalm 22 ([[MRK.15.34]], [[PSA.22.2]]).",
+     "Er schreit: «Eloi, Eloi, lema sabachthani?» – die Anfangsworte von Psalm 22 ([[MRK.15.34]], [[PSA.22.1]]).",
      "Was bedüütet s, dass Jesus mit eme Psalmwort vo de Verlassenheit stirbt?",
-     "Er rüeft: «Eloi, Eloi, lema sabachthani?» – d Aafangswort vom Psalm 22 ([[MRK.15.34]], [[PSA.22.2]])."),
+     "Er rüeft: «Eloi, Eloi, lema sabachthani?» – d Aafangswort vom Psalm 22 ([[MRK.15.34]], [[PSA.22.1]])."),
     (210, _tu("015-033-041"), 2, "Warum ist es ein römischer Hauptmann, der sagt: «Wahrhaftig, dieser Mensch war Gottes Sohn!»?",
      None, "Wieso isch es en römische Hauptmaa, wo seit: «Dä Mänsch isch würkli Sohn vo Gott gsii!»?", None),
     (211, _tu("015-033-041"), 3, "Was sehen die Frauen, die von ferne zuschauen?",

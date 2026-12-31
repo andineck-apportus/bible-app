@@ -2,6 +2,14 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.59 — 2026-12-31 — Verweise anderer Bücher auf die Psalmen berichtigt
+
+- **Sieben falsche Versangaben berichtigt,** alle nach hebräischer Zählung gesetzt: bei Psalmen mit Überschrift liegt sie einen Vers höher als die Zählung der App. Betroffen waren Entscheide, Hintergrund, Weiterdenken und eine Kernanalyse zu [[MAT.5.3]], [[MAT.5.35]], [[MAT.6.5]], [[MAT.27.46]], [[MRK.15.34]], [[LUK.1.69]] und [[JHN.19.23-JHN.19.24]], zum Beispiel [[PSA.22.1]] statt Vers 2. Beim Hintergrund zu [[MAT.6.5]] stimmt jetzt auch der Vers aus Daniel ([[DAN.6.10]]).
+- **Vier falsche Aussagen berichtigt:** [[PSA.75.8]] steht nicht bei den Propheten ([[REV.14.10]]); [[PSA.69.9]] ist in der hebräischen Bibel Vers 10 (Befund zu Johannes 2); Psalm 118 ist kein Wallfahrtslied, sondern gehört zum Hallel ([[MRK.11.9]]); [[PSA.80.8-PSA.80.16]] erzählt vom verwüsteten Weinstock, nicht von enttäuschender Frucht ([[JHN.15.1]]).
+- **Zitate aus dem hebräischen Psalm haben den Wortlaut des Lesetexts,** in Hochdeutsch und Züritüütsch: 13 Stellen der Liste, zum Beispiel «zerschlagen» ([[REV.2.27]]), «Lobt Jah!» ([[REV.19.1]]) und «Korn vom Himmel» (Hintergrund zu Johannes 6), dazu acht weitere gleicher Art, die beim Durchsehen aufgefallen sind. Wo die griechische Fassung des Psalms gemeint ist, steht das jetzt dabei, zum Beispiel «Galle» in [[PSA.69.21]].
+- **Bibeltext und Wortzuordnung sind unverändert.** Die Arbeitsregel zu 2. Samuel 22 sagt jetzt, dass Psalm 18 übersetzt ist.
+- Von derselben Instanz am übersetzten Text nachgelesen; nicht von einer weiteren Instanz, nicht fachlich und nicht muttersprachlich geprüft.
+
 ## v1.58 — 2026-12-31 — Sprüche, Prediger und Hohelied übersetzt
 
 - **Sprüche, Prediger und Hohelied ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1254 Verse in 167 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für jedes der drei Bücher.
