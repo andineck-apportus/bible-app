@@ -1,0 +1,233 @@
+{
+ "id": "CORE-HOS-002-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "HOS.2.1-HOS.2.5",
+ "target": "TU-HOS-002-001-005",
+ "core_de": "JHWH fordert die Kinder auf, mit ihrer Mutter zu streiten: Sie soll ihre Hurerei entfernen, sonst wird er sie wie ein dürres Land werden lassen; denn sie will ihren Liebhabern nachlaufen.",
+ "gist_de": "JHWH fordert die Kinder auf, mit ihrer Mutter zu streiten: Sie soll ihre Hurerei entfernen, sonst wird er sie wie ein dürres Land werden lassen. Sie hat gesagt, sie wolle ihren Liebhabern nachlaufen.",
+ "mode": "prophecy",
+ "voice": {
+  "speaker": "FIG-GOTT"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Zuruf an die Geschwister, dann Streit mit der Mutter",
+    "range": "HOS.2.1-HOS.2.5",
+    "elements": [
+     {
+      "label": "Zu den Brüdern «Ammi!» sagen, zu den Schwestern «Ruhama!»",
+      "ref": "HOS.2.1",
+      "role": "Zuruf"
+     },
+     {
+      "label": "Streit mit der Mutter",
+      "ref": "HOS.2.2-HOS.2.5",
+      "role": "Anklage",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "die Kinder («eure Mutter»)",
+       "refs": [
+        "HOS.2.2-HOS.2.5"
+       ],
+       "note": "Dass JHWH redet, zeigt erst «Spruch JHWHs» in [[HOS.2.13]]."
+      },
+      {
+       "who": "die Mutter",
+       "ref": "HOS.2.5",
+       "note": "JHWH führt an, was sie gesagt hat."
+      }
+     ],
+     "wordplay": [
+      {
+       "ref": "HOS.2.1",
+       "note": "«Ammi» und «Ruhama» sind die Namen Lo-Ammi und Lo-Ruhama ([[HOS.1.6-HOS.1.9]]) ohne das «Nicht»."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "HOS.2.2",
+       "note": "Hosea redet von Israel wie von einer Frau; in [[HOS.1.2]] ist es das Land, das hurt. Wer die Mutter ist, sagt dieser Abschnitt nicht."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "Forderung – sonst – Grund",
+    "range": "HOS.2.2-HOS.2.5",
+    "elements": [
+     {
+      "label": "Die Kinder sollen mit ihrer Mutter streiten: Sie ist nicht JHWHs Frau, und er ist nicht ihr Mann; sie soll Hurerei und Ehebruch entfernen",
+      "ref": "HOS.2.2",
+      "role": "Forderung"
+     },
+     {
+      "label": "Sonst zieht er sie nackt aus, macht sie der Wüste gleich, lässt sie werden wie ein dürres Land und vor Durst sterben",
+      "ref": "HOS.2.3",
+      "role": "Drohung"
+     },
+     {
+      "label": "Über ihre Kinder wird er sich nicht erbarmen, denn sie sind Kinder der Hurerei",
+      "ref": "HOS.2.4",
+      "role": "kein Erbarmen"
+     },
+     {
+      "label": "Denn ihre Mutter hat gehurt und gesagt: «Ich will meinen Liebhabern nachlaufen, die mir mein Brot und mein Wasser geben, meine Wolle und meinen Flachs, mein Öl und meine Getränke.»",
+      "ref": "HOS.2.5",
+      "role": "Grund"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "HOS.2.2-HOS.2.3",
+   "text_de": "Die Kinder sollen mit ihrer Mutter streiten: Sie soll ihre Hurerei entfernen, sonst wird JHWH sie der Wüste gleich machen und vor Durst sterben lassen.",
+   "reason_de": "Aufforderung mit Drohung (Kriterien 1 und 2).",
+   "keywords": [
+    "Streitet mit eurer Mutter",
+    "mache sie der Wüste gleich"
+   ]
+  },
+  {
+   "reference": "HOS.2.5",
+   "text_de": "Die Mutter hat gesagt, sie wolle ihren Liebhabern nachlaufen, die ihr Brot, Wasser, Wolle, Flachs, Öl und Getränke geben.",
+   "reason_de": "Grund des Streits in ihren eigenen Worten (Kriterien 1 und 2).",
+   "keywords": [
+    "Ich will meinen Liebhabern nachlaufen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "«Ammi» und «Ruhama» ([[HOS.2.1]]) erklärt der Text hier nicht – die Umkehrung der Namen steht im Aufbau"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "HOS.2.1-HOS.2.5",
+   "fingerprint": "0ab2a8b65d961bb2"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Zuruf an die Geschwister, dann Streit mit der Mutter",
+       "range": "HOS.2.1-HOS.2.5",
+       "elements": [
+        {
+         "label": "Zu den Brüdern «Ammi!» sagen, zu den Schwestern «Ruhama!»",
+         "ref": "HOS.2.1",
+         "role": "Zuruf"
+        },
+        {
+         "label": "Streit mit der Mutter",
+         "ref": "HOS.2.2-HOS.2.5",
+         "role": "Anklage",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "die Kinder («eure Mutter»)",
+          "refs": [
+           "HOS.2.2-HOS.2.5"
+          ],
+          "note": "Dass JHWH redet, zeigt erst «Spruch JHWHs» in [[HOS.2.13]]."
+         },
+         {
+          "who": "die Mutter",
+          "ref": "HOS.2.5",
+          "note": "JHWH führt an, was sie gesagt hat."
+         }
+        ],
+        "wordplay": [
+         {
+          "ref": "HOS.2.1",
+          "note": "«Ammi» und «Ruhama» sind die Namen Lo-Ammi und Lo-Ruhama ([[HOS.1.6-HOS.1.9]]) ohne das «Nicht»."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "HOS.2.2",
+          "note": "Hosea redet von Israel wie von einer Frau; in [[HOS.1.2]] ist es das Land, das hurt. Wer die Mutter ist, sagt dieser Abschnitt nicht."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "condition",
+       "subtype": "Forderung – sonst – Grund",
+       "range": "HOS.2.2-HOS.2.5",
+       "elements": [
+        {
+         "label": "Die Kinder sollen mit ihrer Mutter streiten: Sie ist nicht JHWHs Frau, und er ist nicht ihr Mann; sie soll Hurerei und Ehebruch entfernen",
+         "ref": "HOS.2.2",
+         "role": "Forderung"
+        },
+        {
+         "label": "Sonst zieht er sie nackt aus, macht sie der Wüste gleich, lässt sie werden wie ein dürres Land und vor Durst sterben",
+         "ref": "HOS.2.3",
+         "role": "Drohung"
+        },
+        {
+         "label": "Über ihre Kinder erbarmt er sich nicht, denn sie sind Kinder der Hurerei",
+         "ref": "HOS.2.4",
+         "role": "kein Erbarmen"
+        },
+        {
+         "label": "Denn ihre Mutter hat gehurt und gesagt: «Ich will meinen Liebhabern nachlaufen, die mir mein Brot und mein Wasser geben, meine Wolle und meinen Flachs, mein Öl und meine Getränke.»",
+         "ref": "HOS.2.5",
+         "role": "Grund"
+        }
+       ],
+       "visual": "switch",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}
