@@ -1,0 +1,162 @@
+{
+ "id": "CORE-PSA-013-001-006",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.13.1-PSA.13.6",
+ "target": "TU-PSA-013-001-006",
+ "core_de": "Viermal fragt der Beter JHWH, wie lange er ihn vergessen will und wie lange sich sein Feind über ihn erheben darf. Er bittet um Antwort, vertraut auf JHWHs Treue und will für JHWH singen.",
+ "gist_de": "Der Beter fragt: «Wie lange, JHWH, willst du mich vergessen?» Er bittet um Antwort und sagt am Schluss: «Ich aber vertraue auf deine Treue.»",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "der Beter (sagt «ich»; die Überschrift nennt David)",
+  "addressee": "Gott; in Vers 6 redet der Beter über ihn"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "curve",
+    "subtype": "Von der Klage über die Bitte zum Vertrauen",
+    "range": "PSA.13.1-PSA.13.6",
+    "elements": [
+     {
+      "label": "Viermal «Wie lange»",
+      "ref": "PSA.13.1-PSA.13.2",
+      "role": "Klage",
+      "child": "s2"
+     },
+     {
+      "label": "JHWH soll antworten und die Augen des Beters hell machen, damit er nicht in den Todesschlaf fällt",
+      "ref": "PSA.13.3",
+      "role": "Bitte"
+     },
+     {
+      "label": "Damit der Feind nicht sagen kann: «Ich habe ihn bezwungen!», und die Bedränger nicht jubeln, weil er wankt",
+      "ref": "PSA.13.4",
+      "role": "Zweck der Bitte"
+     },
+     {
+      "label": "«Ich aber vertraue auf deine Treue»; das Herz des Beters soll über die Rettung jubeln",
+      "ref": "PSA.13.5",
+      "role": "Scharnier: Vertrauen"
+     },
+     {
+      "label": "Er will für JHWH singen, denn JHWH hat ihm Gutes getan",
+      "ref": "PSA.13.6",
+      "role": "Lobversprechen"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "der Beter",
+       "to": "FIG-GOTT",
+       "refs": [
+        "PSA.13.1-PSA.13.6"
+       ]
+      },
+      {
+       "who": "der Feind",
+       "refs": [
+        "PSA.13.4"
+       ]
+      }
+     ]
+    },
+    "visual": "stairs",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Vier Fragen «Wie lange»",
+    "range": "PSA.13.1-PSA.13.2",
+    "elements": [
+     {
+      "label": "Wie lange will JHWH den Beter vergessen? «Für immer?»",
+      "ref": "PSA.13.1",
+      "role": "JHWH"
+     },
+     {
+      "label": "Wie lange verbirgt JHWH sein Angesicht vor ihm?",
+      "ref": "PSA.13.1",
+      "role": "JHWH"
+     },
+     {
+      "label": "Wie lange muss er in seiner Seele Rat suchen und den ganzen Tag Kummer tragen?",
+      "ref": "PSA.13.2",
+      "role": "er selbst"
+     },
+     {
+      "label": "Wie lange darf sich sein Feind über ihn erheben?",
+      "ref": "PSA.13.2",
+      "role": "der Feind"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.13.1-PSA.13.2",
+   "text_de": "Viermal fragt der Beter «Wie lange»: Will JHWH ihn vergessen und sein Angesicht vor ihm verbergen, muss er Kummer tragen, darf sich der Feind über ihn erheben?",
+   "reason_de": "Klage als Reihe von Fragen, zählt als ein Moment (Kriterien 1 und 2).",
+   "keywords": [
+    "willst du mich vergessen",
+    "Kummer in meinem Herzen tragen"
+   ]
+  },
+  {
+   "reference": "PSA.13.3-PSA.13.4",
+   "text_de": "JHWH soll antworten und seine Augen hell machen, damit er nicht in den Todesschlaf fällt und seine Bedränger nicht jubeln.",
+   "reason_de": "Bitte mit Zweck (Kriterium 2).",
+   "keywords": [
+    "antworte mir, JHWH, mein Gott",
+    "Mach meine Augen hell"
+   ]
+  },
+  {
+   "reference": "PSA.13.5-PSA.13.6",
+   "text_de": "Der Beter vertraut auf JHWHs Treue und will für JHWH singen, denn er hat ihm Gutes getan.",
+   "reason_de": "Wende und Schluss (Kriterien 1 und 3).",
+   "keywords": [
+    "Ich aber vertraue auf deine Treue",
+    "Ich will für JHWH singen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Keine Glieder weggelassen"
+ ],
+ "persons": [
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.13.1-PSA.13.6",
+   "fingerprint": "b4b5d66eb8e66bfa"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, drei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu die Zusammenfassung in beiden Sprachen. Bestätigt: vier Fragen «Wie lange» gezählt, sie bleiben Fragen; der geänderte Wortlaut von 13,3 («Todesschlaf») ist übernommen. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "13,4: «der Feind nicht jubelt» → «seine Bedränger»; der Feind spricht, die Bedränger jubeln",
+   "13,4: Jubel der Bedränger in der Struktur ergänzt",
+   "Angeredeter nach Versen getrennt: zu Gott, über Gott oder zu anderen"
+  ]
+ }
+}

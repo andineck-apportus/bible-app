@@ -72,6 +72,7 @@ Die Antworten sperren nichts. Alles bleibt für alle erreichbar.
 3. Falsche Namen sind Menschen, die im Buch oft vorkommen, keine aus Stammbäumen.
 4. Nach der Antwort steht, woran man sie erkennt. Falsch heisst «Nicht ganz», mit der richtigen Antwort.
 5. Verfehltes kommt im selben Weg einmal wieder, höchstens drei Aufgaben.
+6. Jeder Abschnitt hat mindestens eine Aufgabe. Nur ein Abschnitt aus einem einzigen Vers darf ohne bleiben, wenn der Vers keine hergibt (die Lobsprüche in [[PSA.41.13]] und [[PSA.89.52]]); auf das Lesen folgt dann gleich das Erzählen.
 
 ## Daten und Schutz
 

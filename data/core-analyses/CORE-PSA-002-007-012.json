@@ -1,0 +1,210 @@
+{
+ "id": "CORE-PSA-002-007-012",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.2.7-PSA.2.12",
+ "target": "TU-PSA-002-007-012",
+ "core_de": "Einer verkündet, was JHWH zu ihm gesagt hat: Er ist JHWHs Sohn und wird die Nationen zerschlagen, die JHWH ihm auf seine Bitte gibt. Die Könige der Erde sollen JHWH mit Furcht dienen und den Sohn küssen; glücklich sind alle, die bei ihm Zuflucht suchen.",
+ "gist_de": "JHWH sagt: «Mein Sohn bist du», und verspricht dem, der es verkündet, Nationen, wenn er bittet. Die Könige sollen JHWH dienen und den Sohn küssen; glücklich sind alle, die bei ihm Zuflucht suchen.",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "einer, der «ich» sagt und zu dem JHWH «Mein Sohn bist du» sagt",
+  "addressee": "die Könige und Richter der Erde"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "poem",
+    "subtype": "Zusage an den Sohn – Warnung an die Könige – Glücklichruf",
+    "range": "PSA.2.7-PSA.2.12",
+    "elements": [
+     {
+      "label": "Der Beschluss JHWHs: was JHWH zu dem sagt, der ihn verkündet",
+      "ref": "PSA.2.7-PSA.2.9",
+      "role": "Zusage",
+      "child": "s2"
+     },
+     {
+      "label": "Die Könige und Richter der Erde sollen JHWH dienen und den Sohn küssen",
+      "ref": "PSA.2.10-PSA.2.12",
+      "role": "Warnung",
+      "child": "s3"
+     },
+     {
+      "label": "Glücklich sind alle, die bei ihm Zuflucht suchen!",
+      "ref": "PSA.2.12",
+      "role": "Glücklichruf"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "einer, der «ich» sagt",
+       "refs": [
+        "PSA.2.7"
+       ],
+       "note": "Er nennt sich nicht; nach [[PSA.2.6]] und [[PSA.2.7]] ist wohl der König gemeint."
+      },
+      {
+       "who": "FIG-GOTT",
+       "to": "der, der den Beschluss verkündet",
+       "refs": [
+        "PSA.2.7-PSA.2.9"
+       ]
+      },
+      {
+       "who": "nicht genannt",
+       "to": "die Könige und Richter der Erde",
+       "refs": [
+        "PSA.2.10-PSA.2.12"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "ref": "PSA.2.8-PSA.2.9",
+       "kind": "Zusage",
+       "note": "Die Nationen sind auf die Bitte hin versprochen; dass er sie zerschlägt, ist angekündigt."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "PSA.2.12",
+       "note": "Wer zornig wird und bei wem man Zuflucht sucht, JHWH oder der Sohn, sagt der Text nicht."
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.7.14"
+       ],
+       "kind": "ähnlicher Satz",
+       "note": "Dort will JHWH dem Nachkommen Davids Vater sein."
+      },
+      {
+       "refs": [
+        "ACT.13.33",
+        "HEB.1.5"
+       ],
+       "kind": "Zitat",
+       "note": "Beide Stellen beziehen «Mein Sohn bist du» auf Jesus."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Was JHWH zusagt",
+    "range": "PSA.2.7-PSA.2.9",
+    "elements": [
+     {
+      "label": "«Mein Sohn bist du, ich habe dich heute gezeugt»",
+      "ref": "PSA.2.7",
+      "role": "Sohn"
+     },
+     {
+      "label": "Bitte → Nationen als Erbteil, die Enden der Erde als Besitz",
+      "ref": "PSA.2.8",
+      "role": "Erbteil"
+     },
+     {
+      "label": "Er wird sie mit einem Stab aus Eisen zerschlagen, wie Töpfergeschirr",
+      "ref": "PSA.2.9",
+      "role": "Macht über die Nationen"
+     }
+    ],
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "Aufruf, sonst …",
+    "range": "PSA.2.10-PSA.2.12",
+    "elements": [
+     {
+      "label": "Kommt zur Einsicht, dient JHWH mit Furcht und jubelt mit Zittern, küsst den Sohn",
+      "ref": "PSA.2.10-PSA.2.12",
+      "role": "Aufruf"
+     },
+     {
+      "label": "Sonst wird er zornig, und ihr kommt auf dem Weg um; denn schnell entbrennt sein Zorn",
+      "ref": "PSA.2.12",
+      "role": "Folge, wenn sie es nicht tun"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.2.7-PSA.2.9",
+   "text_de": "JHWH sagt zu einem: «Mein Sohn bist du»; auf seine Bitte will er ihm Nationen als Erbteil geben, und dieser wird sie zerschlagen.",
+   "reason_de": "Der Beschluss JHWHs, Mitte des Psalms in wörtlicher Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "Mein Sohn bist du, ich habe dich heute gezeugt",
+    "Nationen als dein Erbteil",
+    "mit einem Stab aus Eisen zerschlagen"
+   ]
+  },
+  {
+   "reference": "PSA.2.10-PSA.2.12",
+   "text_de": "Die Könige sollen zur Einsicht kommen, JHWH mit Furcht dienen und den Sohn küssen; glücklich sind alle, die bei ihm Zuflucht suchen.",
+   "reason_de": "Warnung und Schluss (Kriterien 2 und 3).",
+   "keywords": [
+    "ihr Könige, kommt zur Einsicht",
+    "Küsst den Sohn",
+    "die bei ihm Zuflucht suchen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Das Töpfergeschirr ([[PSA.2.9]]) – in der Struktur"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GESALBTER-PSALM-2"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.2.7-PSA.2.12",
+   "fingerprint": "c0a2d10f75a4d767"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, zwei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu die Zusammenfassung in beiden Sprachen. Bestätigt: Rede JHWHs an den, der den Beschluss verkündet, als Zusage; wer in 2,12 zornig wird, bleibt offen; Zitate in der Apostelgeschichte und im Hebräerbrief. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "2,8: «die Nationen» → «Nationen» im Kurzsatz, beide Sprachen; der Text sagt nicht, dass es alle sind"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-GOTT"
+    ]
+   }
+  }
+ ]
+}

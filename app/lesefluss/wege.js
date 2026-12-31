@@ -89,6 +89,7 @@ function wegeBlatt(){const s=cur.lv>4?cur.s:selSec;if(!s)return;const d=$('#wege
 function bereich(ref){const x=rg({range:ref}),L=[],n=BOOK[x.book].verses_per_chapter;for(let c=x.c0;c<=x.c1;c++)for(let v=c===x.c0?x.v0:1;v<=(c===x.c1?x.v1:n[c-1]);v++)if(text(x.book,c,v))L.push({b:x.book,c,v,r:`${x.book}.${c}.${v}`,t:text(x.book,c,v)});return L;}
 const glatt=t=>{t=t.trim();for(const [a,z] of [['‹','›'],['«','»']]){let auf=0,vorn=0;for(const c of t){if(c===a)auf++;else if(c===z)auf?auf--:vorn++;}t=a.repeat(vorn)+t+z.repeat(auf);}return t;};   // ein Satz mitten aus einer Rede bekommt beide Anführungszeichen
 const saetzeVon=L=>L.flatMap(x=>x.t.split(/(?<=[.!?][»›]*)\s+(?=[«‹]*[A-ZÄÖÜ])/).map(t=>({r:x.r,t:glatt(t)})));
+const stehtIn=L=>{const T=L.map(x=>x.t).join(' '),S=new Set(saetzeVon(L).map(x=>x.t));return t=>T.includes(t)||S.has(t);};   // auch wenn saetzeVon die Anführungszeichen ergänzt hat (Offb 3,6)
 function stuecke(L){const out=[];for(const x of L){let a=0,akt='';const flush=()=>{const q=akt.trimEnd();if(q){out.push({r:x.r,a,b:a+q.length,q});}a+=akt.length;akt='';};   // Satzstücke zum Antippen: an Satzzeichen getrennt, nie sehr kurz
   for(const t of x.t.split(/(?<=[,;:.!?–][»›]*\s)/)){akt+=t;if(akt.trim().length>=14)flush();}
   if(akt.trim()&&out.length&&out[out.length-1].r===x.r&&akt.trim().length<14){const l=out[out.length-1];l.b=a+akt.trimEnd().length;l.q=x.t.slice(l.a,l.b);}else flush();}return out;}
@@ -118,8 +119,8 @@ const AUF={
   weiter(s,L,war){const S=saetzeVon(L),I=mischen(S.map((_,i)=>i).slice(0,-1)).filter(i=>S[i].t.length>24&&S[i].t.length<150&&S[i+1].t.length>18&&S[i+1].t.length<130&&!war.has(S[i+1].t));if(S.length<5)return null;
     for(const i of I){const F=mischen(S.filter((x,j)=>j>i+1&&x.t.length>18&&x.t.length<130||j<i&&x.t.length>18&&x.t.length<130)).map(x=>x.t).filter(t=>t!==S[i+1].t&&t!==S[i].t);if(F.length<2)continue;war.add(S[i+1].t);
       return wahlAufgabe('weiter','Was kommt gleich danach?',S[i+1].t,[...new Set(F)],`Es geht weiter in ${beleg(S[i+1].r)}.`,{vor:`<blockquote>${esc(S[i].t)}</blockquote>`,lang:1});}return null;},
-  nicht(s,L,war){const S=mischen(saetzeVon(L).filter(x=>x.t.length>30&&x.t.length<120&&!war.has(x.t))),T=L.map(x=>x.t).join(' ');if(S.length<4)return null;const o=mischen(secsOf(s.book).filter(x=>x!==s&&Math.abs(x.c0-s.c0)>1));
-    for(const x of o){const f=saetzeVon(bereich(x.range)).find(y=>y.t.length>30&&y.t.length<120&&!T.includes(y.t));if(f)return wahlAufgabe('nicht','Welcher Satz gehört nicht hierher?',f.t,S.map(y=>y.t),`Dieser Satz steht in ${beleg(f.r)}, bei «${esc(plain(x.title))}».`,{lang:1});}return null;},
+  nicht(s,L,war){const S=mischen(saetzeVon(L).filter(x=>x.t.length>30&&x.t.length<120&&!war.has(x.t))),drin=stehtIn(L);if(S.length<4)return null;const o=mischen(secsOf(s.book).filter(x=>x!==s&&Math.abs(x.c0-s.c0)>1));
+    for(const x of o){const f=saetzeVon(bereich(x.range)).find(y=>y.t.length>30&&y.t.length<120&&!drin(y.t));if(f)return wahlAufgabe('nicht','Welcher Satz gehört nicht hierher?',f.t,S.map(y=>y.t),`Dieser Satz steht in ${beleg(f.r)}, bei «${esc(plain(x.title))}».`,{lang:1});}return null;},
   dabei(s,L){const T=L.map(x=>x.t).join(' '),name=i=>i!=='jesus'&&i!=='gott'&&!mensch(i).a&&!/^(D(er|ie|as)|Eine?|Zwei|Drei) /.test(mensch(i).n),im=n=>new RegExp(`(^|[^\\p{L}])${n.split(/[\s(]/)[0].replace(/[^\p{L}-]/gu,'')}`,'u').test(T),ids=menschenIn(s.book,L),da=ids.filter(i=>name(i)&&im(mensch(i).n)),P=(PACK[KB(s.book)]||{}).p||{};if(!da.length)return null;
     const oft={};for(const i of Object.values(P).flat())oft[i]=(oft[i]||0)+1;   // zur Wahl stehen Menschen, die im Buch oft vorkommen, keine Namen aus Stammbäumen
     const F=mischen(Object.keys(oft).filter(i=>mensch(i)&&name(i)&&!ids.includes(i)&&!im(mensch(i).n)).sort((a,b)=>oft[b]-oft[a]).slice(0,12).map(i=>mensch(i).n)),i=mischen(da)[0],n=mensch(i).n;
@@ -213,10 +214,10 @@ const SCHRITTE={
       schluss(s,wt()?'Nimm es mit.':'Schön, dass du da warst.',()=>{const w=wt();return w?`<p class="mitw">${esc(w)}</p><p class="wgu">Heute steht es auf deiner Startseite.</p>`:'<p class="wgu">Auch ohne ein bestimmtes Wort.</p>';})].map(x=>x&&x.k==='schluss'?{...x,get h(){return wt()?'Nimm es mit.':'Schön, dass du da warst.';},vor:()=>{const W=wort(),r={};for(const p of W)r[p.r]?r[p.r]={...r[p.r],b:p.b}:r[p.r]={...p};const P=Object.values(r).map(p=>{const v=pt(p.r);return {...p,q:text(v.b,v.c,v.v).slice(p.a,p.b)};});if(P.length){WEG().wort={d:heuteTag(),r:s.range,w:wt()};notizSetz('wort',P,stift('Berührt mich',3),ein('antwort').trim());}else if(ein('antwort').trim())notizSetz('wort',[ganzerVers(st()[0].r)],'',ein('antwort').trim());}}:x);},
 
   // Entdecken: erst raten, dann lesen, dann spielen, dann in eigenen Worten
-  entdecken(s,L){const andere=mischen(secsOf(s.book).filter(x=>x!==s)).slice(0,30),K=x=>saetzeVon(bereich(x.range)).filter(y=>y.t.length>34&&y.t.length<110),T=L.map(x=>x.t).join(' '),r=mischen(K(s))[0],F=[];for(const x of andere){const y=mischen(K(x))[0];if(y&&!T.includes(y.t)&&!F.includes(y.t)&&F.length<3)F.push(y.t);}
-    const vor=r&&F.length>1&&zeitP()>3?{typ:'vor',frage:'Was meinst du?',o:mischen([{t:r.t,ok:true},...F.slice(0,2).map(t=>({t}))]),lang:1,nach:'Gleich liest du die ganze Stelle.',zweit:true}:null;
-    return [vor&&{k:'aufgabe',h:'Was meinst du?',u:`Die Stelle heisst «${esc(plain(s.title))}». Welcher Satz kommt darin vor? Raten ist erlaubt.`,a:vor},lesen(s,L,esc(plain(s.title)),'Lies in deinem Tempo. Danach wird gespielt.'),
-      ...aufgabenFuer(s,L).map(a=>({k:'aufgabe',h:esc(a.frage),a})),erinnern(s),
+  entdecken(s,L){const andere=mischen(secsOf(s.book).filter(x=>x!==s)).slice(0,30),K=x=>saetzeVon(bereich(x.range)).filter(y=>y.t.length>34&&y.t.length<110),drin=stehtIn(L),r=mischen(K(s))[0],F=[];for(const x of andere){const y=mischen(K(x))[0];if(y&&!drin(y.t)&&!F.includes(y.t)&&F.length<3)F.push(y.t);}
+    const vor=r&&F.length>1&&zeitP()>3?{typ:'vor',frage:'Was meinst du?',o:mischen([{t:r.t,ok:true},...F.slice(0,2).map(t=>({t}))]),lang:1,nach:'Gleich liest du die ganze Stelle.',zweit:true}:null,A=aufgabenFuer(s,L);
+    return [vor&&{k:'aufgabe',h:'Was meinst du?',u:`Die Stelle heisst «${esc(plain(s.title))}». Welcher Satz kommt darin vor? Raten ist erlaubt.`,a:vor},lesen(s,L,esc(plain(s.title)),`Lies in deinem Tempo.${A.length?' Danach wird gespielt.':''}`),
+      ...A.map(a=>({k:'aufgabe',h:esc(a.frage),a})),erinnern(s),
       schluss(s,'Entdeckt.',()=>kern(s)+(x=>x?`<div class="woffen"><small>Zum Weiterdenken, ohne richtige Antwort</small><p>${rich(x.q)}</p></div>`:'')(fragenVon(s)[0]))];},
   erinnern(s,L){const w=new Set(),a=AUF.luecke(s,L,w)||AUF.weiter(s,L,w);return [erinnern(s,true),a&&{k:'aufgabe',h:esc(a.frage),a},schluss(s,'Wieder aufgefrischt.',()=>kern(s))];},
 

@@ -64,13 +64,15 @@ def ersetze(t, faelle, davor=""):
     assert len(F) == len(faelle), t
     for f, m in zip(faelle, F):
         o, p, x = o + t[p:m.start()], m.end(), FORM[f]
-        if h := re.search(r"\b(der|des|dem|Der|Des|Dem) Herrn? $", o):   # der Herr JHWH → Gott der HERR
+        if h := re.search(r"\b([Bb]ei|[Zz]u|[Vv]o)[mn] Herrn $", o):   # beim Herrn JHWH → bei Gott dem HERRN
+            o, x = o[:h.start()] + {"vo": "von", "Vo": "Von"}.get(h[1], h[1]) + " Gott ", FORM["D"]
+        elif h := re.search(r"\b(der|des|dem|Der|Des|Dem) Herrn? $", o):   # der Herr JHWH → Gott der HERR
             o = o[:h.start()] + {"der": "Gott ", "des": "Gottes ", "dem": "Gott "}[h[1].lower()]
             if h[1].lower() == "dem":
                 x = FORM["D"]
         elif h := re.search(r"\bHerr $", o):   # Anrede: Herr JHWH → Gott, HERR
             o, x = o[:h.start()] + "Gott, ", "HERR"
-        elif t[p:].startswith(" Gott") and not t[p:].startswith(" Gottes") and f != "G":   # JHWH Gott → Gott der HERR
+        elif f != "G" and re.match(r" Gott\b(?! (?:ist|war|sei|bist|wäre)\b)", t[p:]):   # JHWH Gott → Gott der HERR, aber: dass JHWH Gott ist
             x, p = "Gott, HERR" if f == "V" else "Gott " + FORM[f], p + 5
         elif f == "D" and (h := re.search(r"\b(\w+) $", o)) and h[1] in ZIEH:
             o, x = o[:h.start()] + ZIEH[h[1]] + " ", "HERRN"

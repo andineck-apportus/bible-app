@@ -1,0 +1,132 @@
+{
+ "id": "CORE-PSA-136-001-003",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.136.1-PSA.136.3",
+ "target": "TU-PSA-136-001-003",
+ "core_de": "Der Psalm ruft dreimal auf, JHWH zu danken, dem Gott der Götter und dem Herrn der Herren. Denn er ist gut, und seine Treue bleibt für immer.",
+ "gist_de": "Der Psalm ruft auf: «Dankt JHWH, denn er ist gut, denn seine Treue bleibt für immer.» JHWH ist der Gott der Götter und der Herr der Herren.",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "der Psalm nennt für diese Verse keinen Sprecher (in den Versen 23 und 24 sagen die Betenden «uns»); er hat keine Überschrift",
+  "addressee": "mehrere, die danken sollen («Dankt»); der Text nennt sie nicht"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "series",
+    "subtype": "Dreimal «Dankt»",
+    "range": "PSA.136.1-PSA.136.3",
+    "elements": [
+     {
+      "label": "«Dankt JHWH, denn er ist gut»",
+      "ref": "PSA.136.1",
+      "role": "Aufruf"
+     },
+     {
+      "label": "«Dankt dem Gott der Götter»",
+      "ref": "PSA.136.2",
+      "role": "Aufruf"
+     },
+     {
+      "label": "«Dankt dem Herrn der Herren»",
+      "ref": "PSA.136.3",
+      "role": "Aufruf"
+     }
+    ],
+    "features": {
+     "leitwort": [
+      {
+       "word": "danken",
+       "refs": [
+        "PSA.136.1",
+        "PSA.136.2",
+        "PSA.136.3"
+       ],
+       "role": "dreimal am Anfang des Verses; im Hebräischen dasselbe Verb"
+      },
+      {
+       "word": "denn seine Treue bleibt für immer",
+       "refs": [
+        "PSA.136.1-PSA.136.3"
+       ],
+       "role": "Kehrvers, in jedem Vers gleich; im Hebräischen dieselben Wörter"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "PSA.118.1",
+        "PSA.106.1",
+        "PSA.107.1"
+       ],
+       "kind": "gleicher Satz",
+       "note": "Auch dort steht: «Dankt JHWH, denn er ist gut, denn seine Treue bleibt für immer.»"
+      },
+      {
+       "refs": [
+        "DEU.10.17"
+       ],
+       "kind": "gleicher Ausdruck",
+       "note": "Auch dort heisst JHWH Gott der Götter und Herr der Herren."
+      }
+     ]
+    },
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.136.1",
+   "text_de": "Der Psalm ruft auf, JHWH zu danken, denn er ist gut, denn seine Treue bleibt für immer.",
+   "reason_de": "Aufruf und Kehrvers (Kriterien 1, 2 und 3).",
+   "keywords": [
+    "Dankt JHWH, denn er ist gut, denn seine Treue bleibt für immer"
+   ]
+  },
+  {
+   "reference": "PSA.136.2-PSA.136.3",
+   "text_de": "JHWH ist der Gott der Götter und der Herr der Herren.",
+   "reason_de": "Zwei Titel (Kriterien 1 und 2).",
+   "keywords": [
+    "Dankt dem Gott der Götter",
+    "Dankt dem Herrn der Herren"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Keine Glieder weggelassen"
+ ],
+ "persons": [
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.136.1-PSA.136.3",
+   "fingerprint": "b27fd527f6161b80"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, zwei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu Titel und Zusammenfassung in beiden Sprachen. Bestätigt: dreimal «Dankt» mit Kehrvers; Verweise auf die Psalmen 106, 107 und 118 und auf 5. Mose 10,17 nachgeschlagen; Leitwörter am Hebräischen geprüft. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "Kurzsatz: Sprecher vor dem Zitat genannt",
+   "Struktur: «Dank an …» → der Aufruf selbst",
+   "Sprecher: «uns» in 136,23–24 mit Versangabe ergänzt"
+  ]
+ }
+}

@@ -302,6 +302,29 @@ Wikipedia, dazu Blogs und eine Mundartausgabe des Blick; dieselben Texte wie obe
   Im Bestand stand der Wenfall schon häufiger. Der Wemfall bleibt bei `zuerüefe` und `nacherüefe` (`rüeft em Volk zue`), nach einem Verhältniswort
   (`hinder em Bueb häre grüeft`) und bei `rüefe zu` (`ich rüefe zu dir`).
 
+### Noch nicht entschieden (Stand 2026-12-31)
+
+Diese Formen stehen im Bestand gemischt. Bis zum Entscheid von Andi Neck gilt für neue Texte die Form in der ersten Spalte. Entschiedenes wandert als Regel nach oben, wird über alle Bücher
+angewendet und dann in `scripts/mundart.py` geprüft. Gezählt mit `mundart.korpus()` über Bibeltext und erklärende Texte auf `main`.
+
+| Vorläufig | Andere Form | Anzahl | Frage |
+|---|---|---|---|
+| `suscht` | `susch` | 180 : 123 | |
+| `wie e Frau` | `wien e Frau` | 53 : 29 | vor Mitlaut; vor Selbstlaut gilt `wien en` |
+| `gsalbt` | `gsalbet` | 98 : 76 | |
+| `vile` | `vilne` | 137 : 62 | Wemfall Mehrzahl: `mit vile Wort` oder `mit vilne Wort` |
+| `graate` | `grate` | 22 : 14 | |
+| `ratet` | `raatet` | 19 : 17 | |
+| `abgwändt` | `abgwändet` | 24 : 15 | |
+| `-zgscht-` | `-zgischt-` | 53 : 30 | |
+| `Fülli` (Menge), `Füli` (junges Pferd) | `Füli` für beides | 31 : 44 | `Füli` meint im Bestand meist die Menge; einzeln anzusehen |
+| `Läsart` | `Lesart` | 92 : 4 | nur in Vermerken; ebenso `Läsetext` oder `Lesetext` |
+| `laa mich … la ghöre` | `laa mich … ghöre` | nicht gezählt | `laa` mit oder ohne `la` vor der Grundform |
+| `de Eländ` | `de Elände` | nicht gezählt | Wemfall Mehrzahl, nach dem Muster `de Arme` |
+
+Klar häufiger und nur noch anzugleichen: `Chrankheit` (119 : 28 `Chranket`), `mängisch` (23 : 2 `mängmal`), `Büüt` (80 : 10 `Büüti`), `sit` (216 : 16 `siit`), `erchänne` (392 : 31 `erkänne`; das Nomen `Erkänntnis` bleibt),
+`Fiischteri` (207 : 6 `Finschternis`), `zwüsche` (528 : 11 `zwüsched`), `bsiegt` (29 : 2 `bsiigt`), `Lüge` (55 : 2 `Lugi`), `abgmüet` (16 : 2 `abgmüeht`).
+
 ### Gott, Jesus und der Heilige Geist (Entscheid Andi Neck 2026-11-24)
 
 - **Gott und Jesus ohne Artikel**, wie man in der Schweiz von ihnen spricht: «Jesus hät gseit», «Gott hät d Wält gmacht», «vo Jesus», «zu Gott», «bi Jesus» (nicht «de Jesus», «em Jesus», «vom Jesus»). Die übrigen Personennamen behalten den Artikel (de Petrus, d Maria).

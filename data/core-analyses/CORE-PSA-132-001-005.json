@@ -1,0 +1,137 @@
+{
+ "id": "CORE-PSA-132-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.132.1-PSA.132.5",
+ "target": "TU-PSA-132-001-005",
+ "core_de": "JHWH soll an David und an alle seine Mühsal denken. David hat JHWH geschworen, sich keinen Schlaf zu gönnen, bis er einen Platz für JHWH findet.",
+ "gist_de": "JHWH soll an David und an alle seine Mühsal denken. David hat JHWH geschworen, seinen Augen keinen Schlaf zu gönnen, bis er einen Platz für JHWH findet.",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "der Psalm nennt in den Versen 1 und 2 keinen Sprecher; in den Versen 3 bis 5 redet David",
+  "addressee": "JHWH in Vers 1; Vers 2 redet von ihm"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "poem",
+    "subtype": "Bitte – Schwur – Verzicht – Ziel",
+    "range": "PSA.132.1-PSA.132.5",
+    "elements": [
+     {
+      "label": "«Denk, JHWH, an David, an alle seine Mühsal!»",
+      "ref": "PSA.132.1",
+      "role": "Bitte"
+     },
+     {
+      "label": "David hat JHWH geschworen und dem Starken Jakobs ein Gelübde abgelegt",
+      "ref": "PSA.132.2",
+      "role": "Schwur"
+     },
+     {
+      "label": "Er geht nicht in das Zelt seines Hauses und steigt nicht auf sein Bett",
+      "ref": "PSA.132.3",
+      "role": "Verzicht: Haus und Bett"
+     },
+     {
+      "label": "Er gönnt seinen Augen keinen Schlaf und seinen Augenlidern keinen Schlummer",
+      "ref": "PSA.132.4",
+      "role": "Verzicht: Schlaf"
+     },
+     {
+      "label": "Bis er einen Platz für JHWH findet, eine Wohnung für den Starken Jakobs",
+      "ref": "PSA.132.5",
+      "role": "Ziel"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-DAVID",
+       "to": "FIG-GOTT",
+       "refs": [
+        "PSA.132.3-PSA.132.5"
+       ],
+       "note": "Sein Schwur steht als wörtliche Rede."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "der Starke Jakobs",
+       "refs": [
+        "PSA.132.2",
+        "PSA.132.5"
+       ],
+       "role": "am Anfang und am Schluss des Schwurs; im Hebräischen dieselben Wörter"
+      }
+     ],
+     "crossref": [
+      {
+       "refs": [
+        "2SA.7.1-2SA.7.2"
+       ],
+       "kind": "Bezug",
+       "note": "Auch dort geht es David um einen Ort für die Lade Gottes; von einem Schwur steht dort nichts."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.132.1-PSA.132.2",
+   "text_de": "JHWH soll an David und an seine Mühsal denken; David hat JHWH geschworen.",
+   "reason_de": "Bitte am Anfang (Kriterien 1 und 3).",
+   "keywords": [
+    "Denk, JHWH, an David",
+    "Er hat JHWH geschworen"
+   ]
+  },
+  {
+   "reference": "PSA.132.3-PSA.132.5",
+   "text_de": "David hat geschworen, seinen Augen keinen Schlaf zu gönnen, bis er einen Platz für JHWH findet.",
+   "reason_de": "Wörtliche Rede, der Schwur (Kriterien 1, 2 und 4).",
+   "keywords": [
+    "ich gönne meinen Augen keinen Schlaf",
+    "bis ich einen Platz für JHWH finde"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der Schlummer der Augenlider ([[PSA.132.4]]) – in der Struktur"
+ ],
+ "persons": [
+  "FIG-DAVID",
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.132.1-PSA.132.5",
+   "fingerprint": "6beaab80706226f4"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, zwei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu Titel und Zusammenfassung in beiden Sprachen. Bestätigt: Bitte und Schwur getrennt, Davids Rede als solche; Verweis auf 2. Samuel 7,1–2 nachgeschlagen; Leitwort am Hebräischen geprüft. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "Moment 132,3–5: Teil des Schwurs stand als Tatsache da («David gönnt …») → «David hat geschworen, …»",
+   "Personen: JHWH ergänzt (in 132,1 angeredet)",
+   "Weggelassenes nachgetragen: 132,4"
+  ]
+ }
+}

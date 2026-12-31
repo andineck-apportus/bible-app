@@ -1,0 +1,134 @@
+{
+ "id": "CORE-PSA-082-006-008",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.82.6-PSA.82.8",
+ "target": "TU-PSA-082-006-008",
+ "core_de": "Gott hat zu den Göttern gesagt, dass sie Götter und Söhne des Höchsten sind; doch wie Menschen werden sie sterben. Der Psalm bittet Gott, aufzustehen und die Erde zu richten, denn er nimmt alle Nationen als Erbteil in Besitz.",
+ "gist_de": "Gott sagt zu den Göttern: «Doch wie Menschen werdet ihr sterben, und wie einer der Fürsten werdet ihr fallen.» Der Psalm bittet: «Steh auf, Gott, richte die Erde!»",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "in den Versen 6 und 7 redet Gott zu den Göttern; in Vers 8 bittet der Psalm Gott, ohne einen Sprecher zu nennen (die Überschrift nennt Asaf)"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "poem",
+    "subtype": "Urteil – Bitte",
+    "range": "PSA.82.6-PSA.82.8",
+    "elements": [
+     {
+      "label": "Gott hat gesagt: «Götter seid ihr und Söhne des Höchsten, ihr alle!»",
+      "ref": "PSA.82.6",
+      "role": "Gottes Wort"
+     },
+     {
+      "label": "Doch wie Menschen werden sie sterben, und wie einer der Fürsten werden sie fallen",
+      "ref": "PSA.82.7",
+      "role": "Ankündigung"
+     },
+     {
+      "label": "Gott soll aufstehen und die Erde richten",
+      "ref": "PSA.82.8",
+      "role": "Bitte"
+     },
+     {
+      "label": "Denn er nimmt alle Nationen als Erbteil in Besitz",
+      "ref": "PSA.82.8",
+      "role": "Grund"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "die Götter",
+       "refs": [
+        "PSA.82.6-PSA.82.7"
+       ]
+      },
+      {
+       "who": "der Psalm; er nennt keinen Sprecher",
+       "to": "FIG-GOTT",
+       "refs": [
+        "PSA.82.8"
+       ]
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "JHN.10.34",
+       "note": "Jesus zitiert dort aus [[PSA.82.6]]."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.82.6-PSA.82.7",
+   "text_de": "Gott hat zu den Göttern gesagt, dass sie Götter sind; doch wie Menschen werden sie sterben.",
+   "reason_de": "Urteil (Kriterien 1 und 2).",
+   "keywords": [
+    "Götter seid ihr und Söhne des Höchsten",
+    "wie Menschen werdet ihr sterben"
+   ]
+  },
+  {
+   "reference": "PSA.82.8",
+   "text_de": "Gott soll aufstehen und die Erde richten.",
+   "reason_de": "Bitte am Schluss (Kriterien 1 und 3).",
+   "keywords": [
+    "Steh auf, Gott, richte die Erde"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Keine Glieder weggelassen"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-GOETTER-PSALM-82"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.82.6-PSA.82.8",
+   "fingerprint": "02b1798e2c3cb067"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Menschen und Orte der Psalmen verknüpft.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, zwei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu Titel und Zusammenfassung in beiden Sprachen. Bestätigt: Sprecherwechsel in 82,8 richtig; Verweis auf Joh 10,34 stimmt. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "Zusammenfassung: 82,7 stand als Zitat ohne Einleitung, und «Ich selbst habe gesagt» (82,6) war zur Aussage geworden → beide Verse als ein Zitat",
+   "Kernaussage und Moment 82,6–7: «sie» → «zu den Göttern»"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Menschen und Orte der Psalmen verknüpft",
+   "previous": {
+    "persons": [
+     "FIG-GOTT"
+    ]
+   }
+  }
+ ]
+}

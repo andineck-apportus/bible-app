@@ -1,0 +1,147 @@
+{
+ "id": "CORE-PSA-011-004-007",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.11.4-PSA.11.7",
+ "target": "TU-PSA-011-004-007",
+ "core_de": "JHWH thront im Himmel und prüft die Menschen: Den, der Gewalt liebt, hasst er, die gerechten Taten aber liebt er. Die Aufrechten werden sein Angesicht sehen.",
+ "gist_de": "JHWH, dessen Thron im Himmel ist, prüft die Menschen. Den, der Gewalt liebt, hasst er; er ist gerecht, und die Aufrechten werden sein Angesicht sehen.",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "der Beter (sagt «ich»; die Überschrift nennt David)"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "poem",
+    "subtype": "JHWH thront – prüft – unterscheidet",
+    "range": "PSA.11.4-PSA.11.7",
+    "elements": [
+     {
+      "label": "JHWH ist in seinem heiligen Tempel, sein Thron ist im Himmel; er sieht und prüft die Menschen",
+      "ref": "PSA.11.4",
+      "role": "JHWH thront"
+     },
+     {
+      "label": "Die einen ↔ die anderen",
+      "ref": "PSA.11.5-PSA.11.7",
+      "role": "er unterscheidet",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "modality": [
+      {
+       "ref": "PSA.11.6",
+       "kind": "Wunsch",
+       "note": "Der Regen auf die Frevler ist erbeten, nicht berichtet."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "gerecht, der Gerechte",
+       "refs": [
+        "PSA.11.3",
+        "PSA.11.5",
+        "PSA.11.7"
+       ],
+       "role": "auf die Frage, was der Gerechte noch tun kann, folgt: JHWH prüft den Gerechten und ist selbst gerecht"
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Die Gerechten ↔ die Frevler",
+    "range": "PSA.11.5-PSA.11.7",
+    "elements": [
+     {
+      "label": "JHWH prüft den Gerechten",
+      "ref": "PSA.11.5",
+      "role": "die Gerechten"
+     },
+     {
+      "label": "Den Frevler und den, der Gewalt liebt, hasst er",
+      "ref": "PSA.11.5",
+      "role": "die Frevler"
+     },
+     {
+      "label": "Schlingen soll er auf die Frevler regnen lassen; Feuer, Schwefel und glühender Wind sind ihr Anteil",
+      "ref": "PSA.11.6",
+      "role": "die Frevler"
+     },
+     {
+      "label": "Er liebt gerechte Taten; die Aufrechten werden sein Angesicht sehen",
+      "ref": "PSA.11.7",
+      "role": "die Gerechten"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.11.4",
+   "text_de": "JHWH ist in seinem heiligen Tempel, sein Thron ist im Himmel; seine Augen sehen, seine Blicke prüfen die Menschen.",
+   "reason_de": "Antwort auf den Rat zur Flucht (Kriterien 1 und 2).",
+   "keywords": [
+    "sein Thron ist im Himmel",
+    "seine Blicke prüfen die Menschen"
+   ]
+  },
+  {
+   "reference": "PSA.11.5-PSA.11.6",
+   "text_de": "JHWH prüft den Gerechten; den Frevler und den, der Gewalt liebt, hasst er, und er soll Schlingen auf die Frevler regnen lassen.",
+   "reason_de": "Gegensatz von Gerechten und Frevlern (Kriterium 1).",
+   "keywords": [
+    "JHWH prüft den Gerechten",
+    "auf die Frevler Schlingen regnen lassen"
+   ]
+  },
+  {
+   "reference": "PSA.11.7",
+   "text_de": "JHWH ist gerecht und liebt gerechte Taten; die Aufrechten werden sein Angesicht sehen.",
+   "reason_de": "Begründung und Schluss (Kriterium 3).",
+   "keywords": [
+    "Denn JHWH ist gerecht",
+    "Die Aufrechten werden sein Angesicht sehen"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Feuer, Schwefel und glühender Wind ([[PSA.11.6]]) – in der Struktur"
+ ],
+ "persons": [
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.11.4-PSA.11.7",
+   "fingerprint": "6fb7e26a3a835998"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, drei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu die Zusammenfassung in beiden Sprachen. Bestätigt: Wunsch in 11,6 bleibt Wunsch, Gegensatz der Gerechten und der Frevler; «gerecht» im Hebräischen dasselbe Wort. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "Mundart: «Dä, wo Gwalt liebt, hasst er» → «Er hasst dä, wo Gwalt liebt»; «dä» am Satzanfang liest sich als der Handelnde"
+  ]
+ }
+}
