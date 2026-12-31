@@ -28,7 +28,7 @@
       "role": "Bild"
      },
      {
-      "label": "Weil sie alle zu Schlacken geworden sind, sammelt JHWH sie mitten in Jerusalem",
+      "label": "Weil sie alle zu Schlacken geworden sind, wird JHWH sie mitten in Jerusalem sammeln",
       "ref": "EZK.22.19",
       "role": "Folgerung"
      },
@@ -108,7 +108,7 @@
       "role": "blasen"
      },
      {
-      "label": "Silber wird im Schmelzofen geschmolzen ↔ sie werden mitten in der Stadt geschmolzen",
+      "label": "Silber wird im Schmelzofen geschmolzen ↔ sie werden mitten in der Stadt geschmolzen werden",
       "ref": "EZK.22.22",
       "role": "schmelzen",
       "links": [
@@ -124,7 +124,7 @@
  "moments": [
   {
    "reference": "EZK.22.18-EZK.22.19",
-   "text_de": "Das Haus Israel ist zu Schlacken geworden; darum sammelt JHWH es mitten in Jerusalem.",
+   "text_de": "Das Haus Israel ist zu Schlacken geworden; darum wird JHWH es mitten in Jerusalem sammeln.",
    "reason_de": "Bild und Folgerung (Kriterien 1 und 4).",
    "keywords": [
     "das Haus Israel ist für mich zu Schlacken geworden",
@@ -167,9 +167,163 @@
    "fingerprint": "2f930f8a31912632"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Struktur, Textart, Sprecher, Weggelassenes und Zusammenfassung Vers für Vers gegen den übersetzten Text geprüft, Leitwörter am hebräischen Text nachgeschlagen. Hochdeutsch und Züritüütsch in einem eigenen Durchgang sprachlich gelesen. Den Vergleich zieht der Text selbst («wie … so»). «Mitten darin» (22,21.22) bezieht sich im Hebräischen auf die Stadt. Die Erkenntnisformel gilt denselben Leuten, die geschmolzen werden, und steht deshalb wörtlich.",
+  "changes_de": [
+   "Moment 1 und Struktur 22,19: «sammelt» → «wird sammeln»",
+   "Zusammenfassung: «für ihn» (konnte Hesekiel meinen) → wörtliche Rede; «mitten darin» → «mitten in der Stadt»; «hineinlegen» (22,20) ergänzt; 22,22 wörtlich"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "moments": [
+     {
+      "reference": "EZK.22.18-EZK.22.19",
+      "text_de": "Das Haus Israel ist zu Schlacken geworden; darum sammelt JHWH es mitten in Jerusalem.",
+      "reason_de": "Bild und Folgerung (Kriterien 1 und 4).",
+      "keywords": [
+       "das Haus Israel ist für mich zu Schlacken geworden",
+       "sammle ich euch mitten in Jerusalem"
+      ]
+     },
+     {
+      "reference": "EZK.22.20-EZK.22.21",
+      "text_de": "Wie man Metalle im Schmelzofen schmilzt, so wird JHWH sie in seinem Zorn sammeln und schmelzen.",
+      "reason_de": "Vergleich, den der Text selbst zieht (Kriterien 1 und 2).",
+      "keywords": [
+       "mitten in einen Schmelzofen sammelt",
+       "mit dem Feuer meiner Wut gegen euch blasen"
+      ]
+     },
+     {
+      "reference": "EZK.22.22",
+      "text_de": "Sie werden erkennen, dass JHWH seinen Grimm über sie ausgegossen hat.",
+      "reason_de": "Ziel (Kriterium 2).",
+      "keywords": [
+       "meinen Grimm über euch ausgegossen habe"
+      ]
+     }
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "parable",
+       "subtype": "Schmelzofen ↔ Jerusalem",
+       "range": "EZK.22.17-EZK.22.22",
+       "elements": [
+        {
+         "label": "Das Haus Israel ist zu Schlacken geworden: Bronze, Zinn, Eisen und Blei im Schmelzofen, Silberschlacken",
+         "ref": "EZK.22.18",
+         "role": "Bild"
+        },
+        {
+         "label": "Weil sie alle zu Schlacken geworden sind, sammelt JHWH sie mitten in Jerusalem",
+         "ref": "EZK.22.19",
+         "role": "Folgerung"
+        },
+        {
+         "label": "Wie man ↔ so JHWH",
+         "ref": "EZK.22.20-EZK.22.22",
+         "role": "Vergleich",
+         "child": "s2"
+        },
+        {
+         "label": "Sie werden erkennen, dass JHWH seinen Grimm über sie ausgegossen hat",
+         "ref": "EZK.22.22",
+         "role": "Ziel"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-EZECHIEL",
+          "refs": [
+           "EZK.22.18-EZK.22.22"
+          ]
+         },
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-GRUPPE-ISRAEL",
+          "refs": [
+           "EZK.22.19-EZK.22.22"
+          ],
+          "note": "ab 22,19 mit «ihr» angeredet"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Schlacken (סִיגִים)",
+          "refs": [
+           "EZK.22.18",
+           "EZK.22.19"
+          ],
+          "role": "dreimal: Bild und Begründung"
+         }
+        ],
+        "modality": [
+         {
+          "refs": [
+           "EZK.22.19-EZK.22.22"
+          ],
+          "kind": "Ankündigung",
+          "note": "Sammeln und Schmelzen stehen als etwas, das kommen wird."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "EZK.22.18",
+          "note": "«Silberschlacken sind sie geworden» ist sehr knapp; möglich ist auch «Schlacken, mit Silber vermischt»."
+         }
+        ]
+       },
+       "visual": "levels",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "parallel",
+       "subtype": "Bild ↔ was JHWH ankündigt",
+       "range": "EZK.22.20-EZK.22.22",
+       "elements": [
+        {
+         "label": "Man sammelt Silber, Bronze, Eisen, Blei und Zinn im Schmelzofen ↔ JHWH wird sie in seinem Zorn und Grimm sammeln",
+         "ref": "EZK.22.20",
+         "role": "sammeln"
+        },
+        {
+         "label": "Man bläst ein Feuer darüber an ↔ JHWH wird mit dem Feuer seiner Wut gegen sie blasen",
+         "ref": "EZK.22.20-EZK.22.21",
+         "role": "blasen"
+        },
+        {
+         "label": "Silber wird im Schmelzofen geschmolzen ↔ sie werden mitten in der Stadt geschmolzen",
+         "ref": "EZK.22.22",
+         "role": "schmelzen",
+         "links": [
+          "EZK.22.19"
+         ]
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
