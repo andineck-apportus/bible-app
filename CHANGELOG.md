@@ -2,7 +2,7 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
-## v1.55 — 2026-12-31 — 2. Chronik und Esra übersetzt
+## v1.56 — 2026-12-31 — 2. Chronik und Esra übersetzt
 
 - **2. Chronik und Esra ganz aus dem Hebräischen und Aramäischen übersetzt**, in Hochdeutsch und Züritüütsch: 1102 Verse in 153 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für beide ganzen Bücher. Es sind das sechsundvierzigste und siebenundvierzigste ganze Buch in der App; damit sind alle Geschichtsbücher von Josua bis Ester übersetzt.
 - **Unterschiede zu Könige bleiben stehen** und sind beim Vers vermerkt, nicht ausgeglichen: JHWH hilft Joschafat im Kampf ([[2CH.18.31]]), in 1. Könige steht davon nichts ([[1KI.22.32]]); Manasse betet und kehrt nach Jerusalem zurück ([[2CH.33.12-2CH.33.13]]), 2. Könige erzählt das nicht; Jojachin wird mit acht Jahren König ([[2CH.36.9]]), in 2. Könige mit achtzehn ([[2KI.24.8]]). Wo der Urtext dasselbe sagt, steht derselbe Wortlaut, auch bei den Psalmversen in Kapitel 6 und in den Listen von Esra 2 und Nehemia 7. Ein neues Werkzeug (`scripts/parallelen.py`) zeigt diese Stellen.
@@ -12,6 +12,12 @@
 - **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 337 Verse mit JHWH in 2. Chronik und Esra; «der HERR» ist damit in allen übersetzten Büchern einschaltbar.
 - **1. Könige:** «Hiram-Abi» ([[1KI.7.13]]), «So sagt der König» ([[1KI.22.27]]) und die Zusammenfassung zu [[1KI.8.35]] sind an 2. Chronik angeglichen.
 - Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Büchern fehlen noch.
+
+## v1.55 — 2026-12-31 — Baustein: erste Website umgestellt
+
+- **Die CLS-Website zeigt Bibelstellen mit dem Baustein** statt mit einer eigenen Kopie der Texte.
+- **Hinweise zu fehlenden Versen kürzer:** «Vers 37 steht hier nicht: Er fehlt in den ältesten erhaltenen Handschriften.» statt eines Satzes mit dem Kürzel der griechischen Ausgabe. Das gilt für die Schnittstelle; die App bleibt, wie sie war.
+- **Lädt der Text nicht**, heisst der Link im Fenster «In Level Bible lesen» statt «Anderswo lesen», wenn er dorthin führt.
 
 ## v1.54 — 2026-12-31 — Bibelstellen für andere Programme
 

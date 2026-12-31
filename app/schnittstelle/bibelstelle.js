@@ -260,7 +260,7 @@ async function oeffne(ref, o = {}) {
     }
     return zeige(vorerst, el('p', {}, fehlt ? T.missing : T.failed), el('p', {className: 'fuss'},
       ...(fehlt ? [] : [el('button', {type: 'button', className: 'kn voll', onclick: () => oeffne(ref, o)}, T.retry)]),
-      ...(href && !(fehlt && href.startsWith(APP)) ? [hinaus(href, T.elsewhere, fehlt ? 'kn voll' : '')] : [])));
+      ...(href && !(fehlt && href.startsWith(APP)) ? [hinaus(href, href.startsWith(APP) ? T.link : T.elsewhere, fehlt ? 'kn voll' : '')] : [])));
   }
   clearTimeout(warten);
   if (ich !== dran) return;

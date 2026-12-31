@@ -107,14 +107,14 @@ def hinweise(b, c, text):
         elif f == "strich":
             s = f"{wer} {fehlt} in {'fast allen hebräischen Handschriften der masoretischen Überlieferung' if at else 'den ältesten erhaltenen Handschriften'}."
         elif f == "aufgenommen":
-            s = f"{wer} {steht} nicht in der griechischen Ausgabe, aus der hier übersetzt wird (SBLGNT), aber in den ältesten erhaltenen Handschriften."
+            s = f"{wer} {steht} nicht in der griechischen Ausgabe, aus der hier übersetzt wird, aber in den ältesten erhaltenen Handschriften."
         elif at:
             if zaehlung_de.zurueck(b).get((k1, v1), ((c, a),) * 2)[1] != (c, z):   # deutsche Bibeln zählen ihn mit dem nächsten zusammen (Neh 7,68)
                 wer = f"Der Anfang von Vers {v1}"
             s = f"{wer} {steht} nicht im hebräischen Text, aus dem hier übersetzt wird (Westminster Leningrad Codex)."
         else:
-            s = f"{wer} {steht} nicht in der griechischen Ausgabe, aus der hier übersetzt wird (SBLGNT)" + (
-                ". Die ältesten erhaltenen Handschriften sind sich nicht einig." if uneinig else f", und {'sie fehlen' if viele else 'er fehlt'} in den ältesten erhaltenen Handschriften.")
+            s = f"{wer} {steht} hier nicht: " + ("Die ältesten erhaltenen Handschriften sind sich nicht einig, und die griechische Ausgabe, aus der hier übersetzt wird, lässt " + ("sie" if viele else "ihn") + " weg."
+                if uneinig else f"{'Sie fehlen' if viele else 'Er fehlt'} in den ältesten erhaltenen Handschriften.")
         N.append({"from": a, "to": z, "kind": ART[f], "text": s})
     return N
 
