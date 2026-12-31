@@ -14,7 +14,7 @@ unberührt. Je Eintrag drei Zeilen:
 Völker, Personifikationen wie Frau Weisheit), place, object. Merkmale «schlüssel=wert», mit «;» getrennt:
 
     p=   Kennung in app/lesefluss/welt/personen.txt (dort stehen Familie, Zeit und Ort); fehlt sie, gelten g, e, r, o, v, m, pa
-    g=   m oder w, bei Menschen Pflicht; Gruppen nur aus Frauen w, sonst leer   e=  Epoche (app/lesefluss/welt/epochen.json), leer: an keine Zeit gebunden
+    g=   m oder w, bei Menschen Pflicht; Gruppen nur aus Frauen w, sonst leer   e=  Epoche (app/lesefluss/welt/epochen.json), leer: an keine Zeit gebunden, so auch Gestalten aus Gleichnis und Bildrede (Ohola, Tochter Zion)
     r=   erste Stelle        o=  Ort nach OpenBible.info        v= Vater   m= Mutter   pa= Partner (Kennungen aus personen.txt)
     k=   wo er vorkommt: Kennungen nach STEPBible (H2332, G1216@ACT.19.24) oder Verse (GEN.3.1-GEN.3.5), siehe scripts/eigennamen.py
     ort= Orte nach OpenBible.info (app/lesefluss/welt/ortsdaten.json), bei Gleichnamigen mit #n; daraus kommen Lage und Stellen

@@ -12,7 +12,7 @@
 - **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 236 Entscheide nennen eine andere Lesart oder Deutung mit Bewertung, 170 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
 - **Verszählung:** Hebräische und viele deutsche Ausgaben zählen [[EZK.20.45-EZK.20.49]] als 21,1–5 und Kapitel 21 darum fünf Verse höher.
 - **Menschen, Gruppen, Wesen und Orte:** 56 neue Einträge, mit den Kernanalysen verknüpft, zum Beispiel die vier Lebewesen, Ohola und Oholiba, Gog, der Mann mit der Messrute, die Ebene mit den vertrockneten Knochen und der Bach aus dem Haus JHWHs. Wen der Text nicht benennt, der heisst nach dem, was dasteht.
-- **Stammbaum:** Hesekiel und seine Frau stehen bei den Menschen in der Verbannung. Der Prophet heisst in der App jetzt überall wie das Buch, «Hesekiel» statt «Ezechiel».
+- **Stammbaum:** Hesekiel und seine Frau stehen bei den Menschen in der Verbannung. Wer in seinem Buch noch in Jerusalem lebt, steht beim letzten König vor der Zerstörung, mit «Lebte in dieser Zeit»; Gestalten aus Gleichnissen wie Ohola sind an keine Zeit gebunden. Der Prophet heisst in der App jetzt überall wie das Buch, «Hesekiel» statt «Ezechiel».
 - **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 399 Verse mit JHWH in Hesekiel.
 - Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu Hesekiel fehlen noch.
 
