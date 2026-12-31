@@ -5,7 +5,7 @@
 ## v1.68 — 2026-12-31 — Amos übersetzt
 
 - **Amos aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 146 Verse in 25 Abschnitten, mit Wortzuordnung, 173 Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und für das ganze Buch. Die App zeigt das Buch.
-- **Gleiches bleibt gleich:** Der Satz «Wegen drei Vergehen von … und wegen vier nehme ich es nicht zurück» und der Kehrvers «Und doch seid ihr nicht umgekehrt zu mir» lauten überall gleich, ebenso Wendungen, die Amos mit Hosea, Joel und Jeremia teilt.
+- **Gleiches bleibt gleich:** Der Satz «Wegen der drei Vergehen von … und wegen der vier nehme ich es nicht zurück» und der Kehrvers «Und doch seid ihr nicht umgekehrt zu mir» lauten überall gleich, ebenso Wendungen, die Amos mit Hosea, Joel und Jeremia teilt.
 - **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** 30 Entscheide nennen eine andere Lesart oder Deutung mit Bewertung, 9 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten. In [[AMO.4.3]] und [[AMO.5.26]] liest der Bericht mit anderen Vokalen; der Lesetext folgt dort der überlieferten Lesung.
 - **Offenes bleibt offen:** Was das Wort für «Bleilot» in [[AMO.7.7]] genau heisst und wo Harmon liegt ([[AMO.4.3]]), ist nicht bekannt; das steht im Entscheid beim Vers. Aufforderungen, die kaum ernst gemeint sind ([[AMO.4.4]]), zitieren die Zusammenfassungen wörtlich.
 - **Menschen und Gruppen:** Die Frauen von Samaria, die Sorglosen und die Händler sind neu; Amos und der Priester Amazja sind ergänzt und stehen im Stammbaum bei König Usija.
