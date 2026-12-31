@@ -17,11 +17,10 @@ Sagt Andi «weiter übersetzen», macht die angesprochene Sitzung Folgendes, ohn
 
 ### Reihenfolge
 
-Stand 2026-12-31, 13 Uhr; massgebend ist immer `auftrag.py stand`. Fertig sind 47 von 66 Büchern: das ganze Neue Testament, 1. Mose bis Hiob, Obadja und Jona.
+Stand 2026-12-31, 13 Uhr; massgebend ist immer `auftrag.py stand`. Fertig sind 48 von 66 Büchern: das ganze Neue Testament, 1. Mose bis Psalmen, Obadja und Jona.
 
 | Auftrag | Bücher | Stand | Gleichzeitig möglich |
 |---|---|---|---|
-| `PSA.1-PSA.150` | Psalmen | Schlussprüfung | |
 | `PRO.1-SNG.8` | Sprüche, Prediger, Hohelied | Text fertig, Zusammenfassungen | |
 | `ISA.1-ISA.66` | Jesaja | in Arbeit | |
 | `JER.1-JER.28` | Jeremia 1–28 | in Arbeit | |
