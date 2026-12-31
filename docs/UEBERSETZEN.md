@@ -153,6 +153,7 @@ Die Urtexte haben keine Anführungszeichen; sie sind eine Entscheidung der Über
 5. Frühere Rede oder die Rede eines anderen, mit eigener Einleitung angeführt, hat Zeichen, auch wenn der Sprecher sich selbst anführt («Habe ich dir nicht gesagt: ‹…›?»).
 6. Alle Sprachen setzen Anfang, Ende und Ebene gleich. Nur einzelne Wörter in Zeichen («Golgota») dürfen abweichen. Hat eine Sprache andere Zeichen (Englisch “…”, darin ‘…’), gelten dieselben Ebenen.
 7. Ist umstritten, wer spricht oder wo eine Rede endet, schliessen die Zeichen dort, wo der Text den Wechsel erkennen lässt; ein Entscheid beim Vers nennt die anderen Möglichkeiten ([[JHN.3.16]], [[GAL.2.14]], [[DEU.32.28]]).
+8. In Prophetenbüchern (aus Micha und Sacharja, 2027-01-01): Steht «Spruch JHWHs» nach einer Frage oder einem Ausruf, folgt es ohne Komma auf das Satzzeichen («…? Spruch JHWHs.»), weil es keine Redeeinleitung ist. Bleibt offen, wer spricht oder angeredet ist, nennt auch der Entscheid keinen Namen als Tatsache, sondern sagt, was offen ist und welche Möglichkeiten es gibt.
 
 **Altes Testament**
 - Der Gottesname steht als JHWH, in beiden Sprachen. אֲדֹנָי «Herr», אֱלֹהִים «Gott».

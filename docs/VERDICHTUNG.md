@@ -146,7 +146,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
 20. **Ein Zweck bleibt bei seinem Verb** (2026-12-28, aus 1. Thessalonicher). Wird ein Satz gekürzt, bleibt ein «damit»- oder
    «denn»-Satz bei der Aussage, zu der er im Text gehört ([[1TH.5.9-1TH.5.10]]: Christus ist gestorben, damit wir mit ihm leben).
    Umgekehrt stellt die Kurzfassung keinen Zusammenhang her, den der Text nicht nennt: Beim Kürzen kommt kein «denn», «weil»,
-   «also», «darum», «dann», «trotzdem», «obwohl» oder «dabei» dazu, das der Text nicht hat ([[1SA.8.19]]); stehen Mahnungen nebeneinander, wird die
+   «also», «darum», «dann», «trotzdem», «obwohl» oder «dabei» dazu, das der Text nicht hat ([[1SA.8.19]]), auch kein «jetzt», «vorher» oder
+   «wieder» als Zeitfolge zwischen Sprüchen, die nur nebeneinanderstehen (aus Micha, 2027-01-01); stehen Mahnungen nebeneinander, wird die
    erste nicht mit einem Doppelpunkt zur Überschrift der übrigen ([[HEB.13.1-HEB.13.6]]).
 21. **Bedingung, Wahl und Angebot bleiben auch im Kurzsatz** (2026-12-28, aus Josua und Richter). Ein Gelübde, eine Drohung, ein
    Angebot oder eine Wahl steht mit allen Bedingungen und beiden Seiten, auch in Kurzsatz, Moment und Struktur: «Wenn JHWH die

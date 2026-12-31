@@ -258,6 +258,11 @@ Bibelausgaben von Weber und Boesch und Schobingers Grammatik). Fester Name, geht
 
 **Verneinung:** `nöd` (betont `nööd`), doppelte Verneinung ist Mundart und erlaubt (`er hät nie nüüt gseit`).
 
+**Aus Micha und Sacharja (2027-01-01):**
+- `hört mit … uuf` heisst «hört auf zu …» (`si hört mit Rede uuf`). Für «endet mit» steht `am Schluss staat …`; `hört s Buech uuf` geht, wo klar vom Ende des Buchs die Rede ist.
+- Ein Wunsch («er weise dich zurecht») steht mit `söll`: `JHWH söll dich zrächtwiise` ([[ZEC.3.2]]).
+- Nach `mich` und `dich` als Objekt heisst der Relativsatz `dä, wo …` (`uf mich luege, dä, wo si durbohrt händ`, [[ZEC.12.10]]), damit er nicht am falschen Wort hängt.
+
 ### Entscheide vom 31.12.2026 (Andi Neck)
 
 Zehn Formen standen im Bestand verschieden. Vorgelegt mit Satzbeispielen und einer Auszählung echter Texte (rund 300 000 Wörter, vor allem Alemannische
