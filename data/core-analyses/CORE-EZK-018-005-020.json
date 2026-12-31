@@ -7,7 +7,7 @@
  "reference": "EZK.18.5-EZK.18.20",
  "target": "TU-EZK-018-005-020",
  "core_de": "JHWH nennt drei Fälle: Ein Gerechter wird leben, sein Sohn, der Gräuel tut, wird nicht leben, und dessen Sohn, der nicht das Gleiche tut, wird leben. Kein Sohn trägt an der Schuld des Vaters mit und kein Vater an der Schuld des Sohnes.",
- "gist_de": "JHWH nennt einen Gerechten, seinen Sohn, der Gräuel tut, und dessen Sohn, der nicht das Gleiche tut. Keiner trägt an der Schuld des anderen mit; die Person, die sündigt, sie wird sterben.",
+ "gist_de": "JHWH sagt: Ein Gerechter wird leben, sein Sohn, der Gräuel tut, wird nicht leben, und dessen Sohn, der nicht das Gleiche tut, wird leben. Kein Sohn trägt an der Schuld des Vaters mit und kein Vater an der Schuld des Sohnes.",
  "mode": "prophecy",
  "voice": {
   "speaker": "FIG-GOTT"
@@ -92,6 +92,10 @@
       {
        "ref": "EZK.18.11",
        "note": "«obwohl er selbst das alles nicht getan hat» meint wohl den Vater; es kann auch der Sohn gemeint sein."
+      },
+      {
+       "ref": "EZK.18.17",
+       "note": "«vom Elenden hat er seine Hand zurückgehalten» meint wohl, dass er dem Elenden nichts angetan hat."
       }
      ],
      "crossref": [
@@ -298,9 +302,269 @@
    "fingerprint": "01372131bea08c6f"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente, Struktur, Textart, Sprecher, Weggelassenes und Zusammenfassung Vers für Vers gegen den übersetzten Text geprüft, Leitwörter am hebräischen Text nachgeschlagen. Hochdeutsch und Züritüütsch in einem eigenen Durchgang sprachlich gelesen. Im Kurzsatz fehlten die Urteile, in der Zusammenfassung einzelne Taten und das Todesurteil (18,13).",
+  "changes_de": [
+   "Kurzsatz: Urteil in allen drei Fällen",
+   "Zusammenfassung: 18,6.8.11.13.19 ergänzt; «nicht sterben, sondern leben» → zwei Aussagen wie im Text (18,17)",
+   "Merkmal Deutung zu 18,17 ergänzt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "JHWH nennt einen Gerechten, seinen Sohn, der Gräuel tut, und dessen Sohn, der nicht das Gleiche tut. Keiner trägt an der Schuld des anderen mit; die Person, die sündigt, sie wird sterben.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "condition",
+       "subtype": "drei Generationen, dann die Regel",
+       "range": "EZK.18.5-EZK.18.20",
+       "elements": [
+        {
+         "label": "Ein Gerechter → er wird ganz gewiss leben",
+         "ref": "EZK.18.5-EZK.18.9",
+         "role": "erster Fall",
+         "child": "s2"
+        },
+        {
+         "label": "Sein Sohn, der Gräuel tut → er wird nicht leben",
+         "ref": "EZK.18.10-EZK.18.13",
+         "role": "zweiter Fall",
+         "child": "s3"
+        },
+        {
+         "label": "Dessen Sohn, der nicht das Gleiche tut → er wird ganz gewiss leben",
+         "ref": "EZK.18.14-EZK.18.17",
+         "role": "dritter Fall",
+         "child": "s4"
+        },
+        {
+         "label": "Dessen Vater hat andere ausgebeutet, seinen Bruder beraubt und getan, was nicht gut ist → er stirbt wegen seiner Schuld",
+         "ref": "EZK.18.18",
+         "role": "der Vater daneben"
+        },
+        {
+         "label": "«Warum trägt der Sohn nicht an der Schuld des Vaters mit?» Der Sohn hat getan, was recht und gerecht ist → er wird ganz gewiss leben",
+         "ref": "EZK.18.19",
+         "role": "Einwand und Antwort"
+        },
+        {
+         "label": "Regel: Die Person, die sündigt, sie wird sterben; kein Sohn trägt an der Schuld des Vaters mit und kein Vater an der Schuld des Sohnes; Gerechtigkeit und Frevel liegen auf dem, der sie tut",
+         "ref": "EZK.18.20",
+         "role": "Regel"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GRUPPE-ISRAEL",
+          "to": "FIG-GOTT",
+          "note": "Frage in 18,19, von JHWH angeführt: «Und ihr sagt»."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "er wird ganz gewiss leben (חָיֹה יִחְיֶה)",
+          "refs": [
+           "EZK.18.9",
+           "EZK.18.17",
+           "EZK.18.19"
+          ],
+          "role": "Urteil über den Gerechten und zweimal über den Enkel"
+         },
+         {
+          "word": "Schuld (עָוֺן)",
+          "refs": [
+           "EZK.18.17",
+           "EZK.18.18",
+           "EZK.18.19",
+           "EZK.18.20"
+          ],
+          "role": "vom Urteil über den Enkel bis zur Regel"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "EZK.18.6",
+          "note": "Was «auf den Bergen essen» meint, erklärt der Text nicht; wohl Opfermahle für andere Götter."
+         },
+         {
+          "ref": "EZK.18.11",
+          "note": "«obwohl er selbst das alles nicht getan hat» meint wohl den Vater; es kann auch der Sohn gemeint sein."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "EZK.18.4",
+          "kind": "gleicher Satz",
+          "note": "«Die Person, die sündigt, sie wird sterben» rahmt die drei Fälle."
+         }
+        ]
+       },
+       "visual": "switch",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "der Gerechte",
+       "range": "EZK.18.5-EZK.18.9",
+       "elements": [
+        {
+         "label": "Tut, was recht und gerecht ist",
+         "ref": "EZK.18.5",
+         "role": "Überschrift"
+        },
+        {
+         "label": "Isst nicht auf den Bergen, erhebt die Augen nicht zu den Götzen",
+         "ref": "EZK.18.6",
+         "role": "andere Götter"
+        },
+        {
+         "label": "Macht die Frau seines Nächsten nicht unrein, kommt einer Frau während ihrer Monatsblutung nicht nahe",
+         "ref": "EZK.18.6",
+         "role": "Frauen"
+        },
+        {
+         "label": "Unterdrückt niemanden, gibt das Pfand zurück, raubt nichts",
+         "ref": "EZK.18.7",
+         "role": "Nächste"
+        },
+        {
+         "label": "Gibt dem Hungrigen sein Brot, bekleidet den Nackten",
+         "ref": "EZK.18.7",
+         "role": "Bedürftige"
+        },
+        {
+         "label": "Gibt nichts gegen Zins, nimmt keinen Aufschlag",
+         "ref": "EZK.18.8",
+         "role": "Geld"
+        },
+        {
+         "label": "Hält seine Hand vom Unrecht zurück, fällt ein wahres Urteil",
+         "ref": "EZK.18.8",
+         "role": "Recht"
+        },
+        {
+         "label": "Lebt nach JHWHs Ordnungen, hält seine Rechtsvorschriften und handelt in Treue",
+         "ref": "EZK.18.9",
+         "role": "Zusammenfassung"
+        },
+        {
+         "label": "«Der ist gerecht. Er wird ganz gewiss leben»",
+         "ref": "EZK.18.9",
+         "role": "Urteil"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "series",
+       "subtype": "sein Sohn",
+       "range": "EZK.18.10-EZK.18.13",
+       "elements": [
+        {
+         "label": "Ein Räuber, der Blut vergiesst und auch nur eines von diesen Dingen tut",
+         "ref": "EZK.18.10",
+         "role": "Überschrift"
+        },
+        {
+         "label": "Sein Vater hat das alles nicht getan",
+         "ref": "EZK.18.11",
+         "role": "Vergleich"
+        },
+        {
+         "label": "Isst auf den Bergen, macht die Frau seines Nächsten unrein",
+         "ref": "EZK.18.11",
+         "role": "Tat"
+        },
+        {
+         "label": "Unterdrückt den Elenden und Armen, begeht Raub, gibt ein Pfand nicht zurück",
+         "ref": "EZK.18.12",
+         "role": "Tat"
+        },
+        {
+         "label": "Erhebt die Augen zu den Götzen, tut Gräuel",
+         "ref": "EZK.18.12",
+         "role": "Tat"
+        },
+        {
+         "label": "Leiht gegen Zins, nimmt Aufschlag",
+         "ref": "EZK.18.13",
+         "role": "Tat"
+        },
+        {
+         "label": "«Soll er leben? Er wird nicht leben!» Er muss mit dem Tod bestraft werden; sein Blut kommt auf ihn",
+         "ref": "EZK.18.13",
+         "role": "Urteil"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s4",
+       "pattern": "series",
+       "subtype": "dessen Sohn",
+       "range": "EZK.18.14-EZK.18.17",
+       "elements": [
+        {
+         "label": "Sieht alle Sünden seines Vaters und tut nicht das Gleiche",
+         "ref": "EZK.18.14",
+         "role": "Überschrift"
+        },
+        {
+         "label": "Isst nicht auf den Bergen, erhebt die Augen nicht zu den Götzen, macht die Frau seines Nächsten nicht unrein",
+         "ref": "EZK.18.15",
+         "role": "Tat"
+        },
+        {
+         "label": "Unterdrückt niemanden, nimmt kein Pfand, raubt nichts",
+         "ref": "EZK.18.16",
+         "role": "Tat"
+        },
+        {
+         "label": "Gibt dem Hungrigen sein Brot, bekleidet den Nackten",
+         "ref": "EZK.18.16",
+         "role": "Tat"
+        },
+        {
+         "label": "Hält seine Hand vom Elenden zurück, nimmt weder Zins noch Aufschlag",
+         "ref": "EZK.18.17",
+         "role": "Tat"
+        },
+        {
+         "label": "Tut JHWHs Rechtsvorschriften und lebt nach seinen Ordnungen",
+         "ref": "EZK.18.17",
+         "role": "Zusammenfassung"
+        },
+        {
+         "label": "Stirbt nicht wegen der Schuld seines Vaters; «Er wird ganz gewiss leben»",
+         "ref": "EZK.18.17",
+         "role": "Urteil"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
