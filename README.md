@@ -35,6 +35,7 @@ Die frühere App und alle eigenen Bilder liegen seit 2026-12-26 im [Archiv](arch
 | [docs/QUELLEN-NACHTRAGEN.md](docs/QUELLEN-NACHTRAGEN.md) | Was zu tun ist, wenn eine Quelle nach der Übersetzung dazukommt |
 | [docs/KONTEXTQUELLEN.md](docs/KONTEXTQUELLEN.md) | Freie Quellen zu Personen, Orten, Sprachen, Alltag und Politik |
 | [docs/PAKETE.md](docs/PAKETE.md) | Pakete der App: laden, Sprachen, offline |
+| [docs/SCHNITTSTELLE.md](docs/SCHNITTSTELLE.md) | Bibelstellen für andere Programme: Texte unter `/api/v1/` und ein Skript zum Einbinden |
 | [docs/GESICHERTHEIT.md](docs/GESICHERTHEIT.md) | Wie Unterschiede ausgegeben und nach Gesichertheit bewertet werden |
 | [CHANGELOG.md](CHANGELOG.md) | Änderungen und Entwicklung von v0.1 bis heute |
 | [docs/KONZEPT.md](docs/KONZEPT.md) | Ziel, Analyseebenen, Zoom-System und Kontextdimensionen |
@@ -58,6 +59,8 @@ Python 3, keine externen Pakete für die vorhandenen Skripte:
 python3 scripts/validate.py
 python3 scripts/test_validate.py
 python3 scripts/test_import.py
+node scripts/test_bibelstelle.cjs         # Baustein für andere Websites im Browser prüfen
+python3 scripts/test_schnittstelle.py     # Textschnittstelle prüfen, nach dem Bauen (docs/SCHNITTSTELLE.md)
 python3 scripts/auftrag.py stand          # was übersetzt ist und was als Nächstes kommt (docs/UEBERSETZEN.md)
 python3 scripts/refs.py "Mk 3,22–30"   # Stelle in kanonische Form umwandeln
 python3 scripts/build_app.py            # App bauen (unter einer Minute)

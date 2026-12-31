@@ -1,8 +1,14 @@
-# Status und nächste Schritte · 2026-12-29
+# Status und nächste Schritte · 2026-12-31
 
 **Seit 2026-12-26 ist «Lesefluss» die App** ([LESEFLUSS.md](LESEFLUSS.md)); eigene Bilder und frühere App sind [archiviert](../archive/bilder-2026-12/README.md).
 Offen: Prüfung auf echten Geräten und mit Bildschirmleser; Bibeltext der übrigen 22 Bücher; fachliche und muttersprachliche Prüfung; ob englische
 Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu Bildern und zu `app/bible/` beschreiben den früheren Stand.
+
+## Bibelstellen für andere Programme (v1.53, 2026-12-31)
+Texte unter `/api/v1/` und ein Skript zum Einbinden sind da ([SCHNITTSTELLE.md](SCHNITTSTELLE.md)). Noch zu tun:
+- **CLS-Website** auf den Baustein umstellen und **Zakkai** mit der Schnittstelle vergleichen lassen, je als eigene Aufgabe in deren Repo; die Schritte stehen in der Anleitung.
+- **App:** Eine frisch geöffnete Adresse wie `#/GEN/1,31` springt manchmal zum Vers davor, weil das Nachladen der Schrift den Sprung verwirft (`track()` in `app/lesefluss/seite.js`; gemeldet aus dem CLS-Projekt). Das betrifft auch die Links des Bausteins zu mehreren Versen.
+- **Prüfung** des Fensters auf echten Geräten und mit Bildschirmlesern.
 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
 Übersetzt sind 19 906 von 31 102 Versen in Hochdeutsch und Züritüütsch, 2609 Abschnitte: vierundvierzig ganze Bücher, darunter die ganze Tora und das ganze Neue Testament (neu 3. Mose, v1.25, 4. Mose, v1.26, Apostelgeschichte, v1.27, und 2. Mose, v1.28; dazu 1. und 2. Petrus, Judas und Offenbarung, v1.29; Römer, 1. und 2. Korinther, v1.30; Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus, v1.31; 1. Mose, v1.23 und v1.40; 5. Mose, v1.41; Josua und Richter, v1.43; 2. Samuel, v1.44; 1. Samuel, v1.45; 2. Könige, v1.46; 1. Könige, v1.47; Nehemia, Ester und Hiob, v1.48).

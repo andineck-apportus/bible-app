@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bibelstellen einbinden – Level Bible</title>
+<meta name="description" content="Bibelstellen aus Level Bible auf der eigenen Website zeigen: ein Skript, gewöhnliche Links, freie Texte (CC0).">
+<link rel="icon" href="/zeichen.svg">
+<style>
+@font-face{font-family:Literata;font-weight:200 900;font-display:swap;src:url(/fonts/literata-latin.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:300 900;font-display:swap;src:url(/fonts/figtree.ttf)}
+:root{color-scheme:light dark;--grund:light-dark(#fafbfd,#0e1015);--blatt:light-dark(#fff,#161922);--ink:light-dark(#14161d,#f2f4f9);--ink2:light-dark(#5b6172,#a9b0c0);--linie:light-dark(#d8dce6,#363c4a);--link:light-dark(#3556E0,#9AB3FF);
+ --lb-ui-font:Figtree,system-ui,sans-serif}
+:root[data-farben=light]{color-scheme:light}:root[data-farben=dark]{color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;background:var(--grund);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+main{max-width:46rem;margin:0 auto;padding:clamp(28px,6vw,64px) 20px 80px}
+h1{margin:0 0 12px;font:600 clamp(30px,6vw,42px)/1.15 Literata,Georgia,serif;text-wrap:balance}h2{margin:52px 0 10px;font-size:23px;line-height:1.3}p{margin:10px 0}a{color:var(--link);text-underline-offset:3px}
+.stellen{margin:18px 0 0;padding:0;list-style:none}.stellen li{display:flex;flex-wrap:wrap;gap:2px 16px;padding:12px 0;border-top:1px solid var(--linie)}.stellen a{flex:0 0 13rem;font:500 20px/1.4 Literata,Georgia,serif}.stellen span{flex:1 1 16rem;color:var(--ink2)}
+fieldset{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.8rem),1fr));gap:14px 18px;margin:20px 0 26px;padding:18px 20px 20px;border:1px solid var(--linie);border-radius:16px;background:var(--blatt)}legend{padding:0 6px;font-weight:650}
+label{display:grid;gap:4px;font-size:15.5px;color:var(--ink2)}select{width:100%;min-height:44px;padding:0 10px;border:1px solid var(--linie);border-radius:10px;background:var(--grund);color:var(--ink);font:inherit;font-size:16px}
+pre{margin:14px 0;padding:16px 18px;overflow-x:auto;border:1px solid var(--linie);border-radius:14px;background:var(--blatt);font:15px/1.6 ui-monospace,Menlo,Consolas,monospace}code{font:.92em ui-monospace,Menlo,Consolas,monospace}
+.rahmen{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:16px}th,td{padding:10px 14px 10px 0;border-top:1px solid var(--linie);text-align:left;vertical-align:top}th{font-size:15px;color:var(--ink2)}td:first-child{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<h1>Bibelstellen auf der eigenen Website</h1>
+<p>Ein Skript und gewöhnliche Links genügen: Wer auf eine Bibelstelle tippt, liest sie in einem Fenster auf deiner Seite. Der Text kommt aus <a href="https://levelbible.pages.dev">Level Bible</a>, ist nah am Urtext übersetzt und frei (CC0).</p>
+
+<h2>Ausprobieren</h2>
+<fieldset><legend>Einstellungen</legend>
+<label>Sprache<select data-setz="lang"><option value="de">Hochdeutsch</option><option value="gsw">Züritüütsch</option></select></label>
+<label>Gottesname<select data-setz="name"><option>JHWH</option><option value="HERR">der HERR</option></select></label>
+<label>Für Erwachsene<select data-setz="study"><option value="">nur der Text</option><option value="1">mit Hintergrund und Urtext</option></select></label>
+<label>Farben<select id="farben"><option value="">wie das Gerät</option><option value="light">hell</option><option value="dark">dunkel</option></select></label>
+</fieldset>
+<ul class="stellen">
+<li><a href="https://levelbible.pages.dev/#/GEN/1/31" data-b="GEN.1.31">1. Mose 1,31</a><span>ein Vers</span></li>
+<li><a href="https://levelbible.pages.dev/#/MRK/4,35" data-b="MRK.4.35-MRK.4.41">Markus 4,35–41</a><span>mehrere Verse; «Ganzes Kapitel» zeigt den Zusammenhang</span></li>
+<li><a href="https://levelbible.pages.dev/#/JON/1/17" data-b="JON.1.17">Jona 2,1</a><span>im Programm steht <code>JON.1.17</code>, Menschen lesen «Jona 2,1»</span></li>
+<li><a href="https://levelbible.pages.dev/#/EXO/2,23" data-b="EXO.2.23-EXO.4.31">2. Mose 2,23–4,31</a><span>eine lange Stelle mit «Weiterlesen»</span></li>
+<li><a href="https://levelbible.pages.dev/#/MRK/16" data-b="MRK.16">Markus 16</a><span>ein Kapitel mit Versen, die in den ältesten Handschriften fehlen</span></li>
+<li><a href="https://levelbible.pages.dev/#/JHN/14,2" data-b="JHN.14.2-JHN.14.3 RUT.1.16-RUT.1.17">Johannes 14,2–3; Rut 1,16–17</a><span>Stellen aus zwei Büchern</span></li>
+<li><a href="https://www.bibleserver.com/LUT/Psalm23" data-b="PSA.23">Psalm 23</a><span>noch nicht übersetzt: Das Fenster führt zum Ziel des Links</span></li>
+</ul>
+
+<h2>Einbinden</h2>
+<pre><code>&lt;script defer src="https://levelbible.pages.dev/api/v1/bibelstelle.js"&gt;&lt;/script&gt;
+
+&lt;a href="https://levelbible.pages.dev/#/MRK/4,35" data-b="MRK.4.35-MRK.4.41"&gt;Markus 4,35–41&lt;/a&gt;</code></pre>
+<p>Ohne Skript und mit Ctrl- oder Cmd-Klick bleibt es ein gewöhnlicher Link. Es gibt keine Cookies und keine Zählung.</p>
+<div class="rahmen"><table>
+<tr><th>Am Skript</th><th>Wirkung</th></tr>
+<tr><td><code>data-lang="gsw"</code></td><td>Züritüütsch statt Hochdeutsch</td></tr>
+<tr><td><code>data-name="HERR"</code></td><td>im Alten Testament «der HERR» statt «JHWH» (nur Hochdeutsch)</td></tr>
+<tr><td><code>data-study</code></td><td>für Erwachsene: Hintergrund und Urtext zum Aufklappen</td></tr>
+<tr><td><code>data-link="off"</code></td><td>kein Link zu Level Bible</td></tr>
+<tr><td><code>data-theme="dark"</code></td><td>dunkel; auch <code>light</code> und <code>auto</code>. Ohne Angabe wie die Seite (<code>color-scheme</code>)</td></tr>
+<tr><td><code>data-missing="follow"</code></td><td>Stelle noch nicht übersetzt: gleich dem Link folgen</td></tr>
+<tr><td><code>data-base="/bibel/"</code></td><td>Texte aus einer eigenen Kopie laden</td></tr>
+</table></div>
+<p>Farben und Schriften bestimmst du mit CSS, zum Beispiel:</p>
+<pre><code>:root { --lb-ground: #fff; --lb-ink: #06372f; --lb-accent: #06372f; --lb-soft: #e8f4ef; --lb-text-font: Georgia, serif; }</code></pre>
+<p>Selbst entscheiden, was bei einer fehlenden Stelle geschieht:</p>
+<pre><code>document.addEventListener('levelbible:missing', e =&gt; { e.preventDefault(); /* e.detail.ref, e.detail.href */ });</code></pre>
+
+<h2>Nur die Texte</h2>
+<div class="rahmen"><table>
+<tr><th>Datei</th><th>Inhalt</th></tr>
+<tr><td><a href="index.json">index.json</a></td><td>Sprachen, Bücher, Datum der Fassung je Kapitel, Lizenz</td></tr>
+<tr><td><a href="de/JON.1.json">de/JON.1.json</a></td><td>ein Kapitel: Verse, Fassungen, Hinweise zu Versen, die in den ältesten Handschriften fehlen</td></tr>
+<tr><td><a href="de/JON.json">de/JON.json</a></td><td>ein ganzes Buch</td></tr>
+<tr><td><a href="de/study/JON.1.json">de/study/JON.1.json</a></td><td>Hintergrund und Urtext Wort für Wort</td></tr>
+<tr><td><a href="numbering.json">numbering.json</a></td><td>Verszählung: hier und in deutschen Bibeln</td></tr>
+</table></div>
+<p>Die Übersetzung ist ein Entwurf: nicht fachlich und nicht muttersprachlich geprüft. Der Text ist frei (CC0), der Urtext steht unter CC BY 4.0; die Quellen stehen in jeder Datei.</p>
+</main>
+<script src="bibelstelle.js"></script>
+<script>
+for (const s of document.querySelectorAll('[data-setz]')) s.onchange = () => LevelBible.set({[s.dataset.setz]: s.dataset.setz === 'study' ? !!s.value : s.value});
+document.getElementById('farben').onchange = e => { document.documentElement.dataset.farben = e.target.value; };
+</script>
+</body>
+</html>

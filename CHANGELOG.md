@@ -2,6 +2,13 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.53 — 2026-12-31 — Bibelstellen für andere Programme
+
+- **Textschnittstelle unter `/api/v1/`** (Entscheide Andi Neck): Bibeltext je Kapitel und je Buch, Datum der Fassung je Abschnitt, Hinweise zu Versen, die in den ältesten Handschriften fehlen, Hintergrund und Urtext Wort für Wort, in Hochdeutsch und Züritüütsch. Jede Website darf sie laden; der Vertrag steht in `schema/api-v1.json`, und eine Prüfung vergleicht jeden Vers mit `data/translations/`.
+- **Baustein zum Einbinden:** Ein Skript öffnet Links zu Bibelstellen als Fenster auf der fremden Seite, ohne iFrame, Cookies und Zählung. Es zeigt nur den Vers; Hintergrund und Urtext gibt es auf Wunsch des Programms. Beispiel: https://levelbible.pages.dev/api/v1/
+- **Verszählung und Gottesname:** Menschen sehen die Zählung deutscher Bibeln («Jona 2,1» für [[JON.1.17]]). Statt JHWH ist «der HERR» einschaltbar; der Fall steht für alle 2751 hochdeutschen Verse mit JHWH in `data/divine-names/`, übernommen aus der CLS-Website.
+- Die App und ihre Pakete sind unverändert. Anleitung, auch für CLS und Zakkai: [SCHNITTSTELLE.md](docs/SCHNITTSTELLE.md). Geprüft in Chromium, nicht auf echten Geräten und nicht mit Bildschirmlesern.
+
 ## v1.52 — 2026-12-31 — Züritüütsch: «kein Maa, kei Frau, keis Huus»
 
 - **«kei» richtet sich nach dem Geschlecht des Worts** (Entscheid Andi Neck): männlich «kein Sohn» ([[2KI.4.14]]), weiblich und in der Mehrzahl «kei Pflanze» ([[GEN.2.5]]), sächlich «keis Brot» und «keis Wasser» ([[1KI.13.9]]). Vorher stand männlich immer «kei» und sächlich beides. 403 Verse, die Wortzuordnung, Zusammenfassungen, Hinweise und Hintergrundtexte sind angeglichen. Das Prüfwerkzeug meldet die alte Form bei eindeutigen Wörtern; wo Einzahl und Mehrzahl gleich lauten («Chind», «Zeiche»), ist nach dem Sinn entschieden.

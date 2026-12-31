@@ -23,6 +23,7 @@ import sys
 import build_source_map
 import fassungen
 import lesefluss_welt
+import schnittstelle
 import versbestand
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -322,7 +323,8 @@ for f in ("manifest.webmanifest", "zeichen.svg"):
 (ZIEL / "lesen.html").write_text('<!doctype html><meta charset="utf-8"><title>Level Bible</title><script>location.replace("./"+location.hash)</script><a href="./">Level Bible</a>\n', encoding="utf-8")
 KURZ = "".join(f"/{x}\n  Cache-Control: no-cache\n" for x in ("", "index.html", "lesen.html", "sw.js", "manifest.webmanifest", "zeichen.svg"))
 LANG = "".join(f"/{x}/*\n  Cache-Control: public, max-age=31536000, immutable\n" for x in ("fonts", "k", "l", "n", "o", "u", "w"))
-(ZIEL / "_headers").write_text("# Cloudflare Pages: Cache und Sicherheit (erzeugt von scripts/build_app.py)\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n" + KURZ + LANG, encoding="utf-8")
+api = schnittstelle.schreibe(ZIEL, PAKETE, d["nav"], SPRACHEN)   # Bibelstellen für andere Programme (docs/SCHNITTSTELLE.md)
+(ZIEL / "_headers").write_text("# Cloudflare Pages: Cache und Sicherheit (erzeugt von scripts/build_app.py)\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n" + KURZ + LANG + schnittstelle.KOPFZEILEN, encoding="utf-8")
 dateien = sum(1 for f in ZIEL.rglob("*") if f.is_file())
 assert dateien < 20000, f"{dateien} Dateien: Cloudflare Pages nimmt im freien Tarif höchstens 20'000 (docs/PAKETE.md)"
-print(f"PASS: build/bible/index.html ({len(seite) // 1000} kB, gepackt {len(gzip.compress(seite.encode(), 9)) // 1000} kB), {len(PAKETE) + 1} Pakete, {dateien} Dateien")
+print(f"PASS: build/bible/index.html ({len(seite) // 1000} kB, gepackt {len(gzip.compress(seite.encode(), 9)) // 1000} kB), {len(PAKETE) + 1} Pakete, Schnittstelle {api[0]} Dateien ({api[1] // 1000000} MB), zusammen {dateien} Dateien")
