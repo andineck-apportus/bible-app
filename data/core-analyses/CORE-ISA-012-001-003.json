@@ -1,0 +1,191 @@
+{
+ "id": "CORE-ISA-012-001-003",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ISA.12.1-ISA.12.3",
+ "target": "TU-ISA-012-001-003",
+ "core_de": "An jenem Tag wird einer JHWH danken: JHWH war zornig auf ihn, aber sein Zorn hat sich abgewandt, und er tröstet ihn. Gott ist seine Rettung, und mit Jubel werden sie Wasser schöpfen aus den Quellen der Rettung.",
+ "gist_de": "Ein Angeredeter wird JHWH danken, dessen Zorn sich abgewandt hat und der ihn tröstet: «Seht, Gott ist meine Rettung!» Mit Jubel werden sie Wasser schöpfen aus den Quellen der Rettung.",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "ein Angeredeter («du», 12,1), dem das Danklied in den Mund gelegt wird; der Text nennt keinen Namen",
+  "addressee": "JHWH in 12,1; in 12,2 redet das Lied über Gott, in 12,3 redet der Text ein «ihr» an"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Ankündigung – Lied – Zusage",
+    "range": "ISA.12.1-ISA.12.3",
+    "elements": [
+     {
+      "label": "Du wirst sagen an jenem Tag",
+      "ref": "ISA.12.1",
+      "role": "Ankündigung"
+     },
+     {
+      "label": "Das Lied des Getrösteten",
+      "ref": "ISA.12.1-ISA.12.2",
+      "role": "Lied",
+      "child": "s2"
+     },
+     {
+      "label": "Ihr werdet mit Jubel Wasser schöpfen aus den Quellen der Rettung",
+      "ref": "ISA.12.3",
+      "role": "Zusage"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "ein Angeredeter («du»)",
+       "to": "JHWH",
+       "refs": [
+        "ISA.12.1-ISA.12.2"
+       ],
+       "note": "Das Lied wird ihm für jenen Tag in den Mund gelegt."
+      },
+      {
+       "who": "nicht genannt",
+       "to": "ein «ihr»",
+       "refs": [
+        "ISA.12.3"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "refs": [
+        "ISA.12.1",
+        "ISA.12.3"
+       ],
+       "kind": "Ankündigung"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Rettung",
+       "refs": [
+        "ISA.12.2",
+        "ISA.12.3"
+       ],
+       "role": "dreimal: zweimal im Lied und in den Quellen der Rettung"
+      },
+      {
+       "word": "sein Zorn nicht abgewandt, seine Hand ausgestreckt",
+       "refs": [
+        "ISA.5.25",
+        "ISA.9.12",
+        "ISA.9.17",
+        "ISA.9.21",
+        "ISA.10.4"
+       ],
+       "role": "hier die Umkehrung: «Dein Zorn hat sich abgewandt»"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "EXO.15.2",
+       "kind": "wörtliche Aufnahme",
+       "note": "«Meine Stärke und mein Lied ist Jah» steht auch im Lied am Meer."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "form",
+    "form_type": "thanksgiving",
+    "subtype": "Danklied",
+    "range": "ISA.12.1-ISA.12.2",
+    "elements": [
+     {
+      "label": "Ich danke dir, JHWH!",
+      "ref": "ISA.12.1",
+      "role": "Lobankündigung"
+     },
+     {
+      "label": "Du warst zornig auf mich; dein Zorn hat sich abgewandt, und du tröstest mich",
+      "ref": "ISA.12.1",
+      "role": "Rückblick"
+     },
+     {
+      "label": "Seht, Gott ist meine Rettung! Ich vertraue und fürchte mich nicht",
+      "ref": "ISA.12.2",
+      "role": "Vertrauen"
+     },
+     {
+      "label": "Denn meine Stärke und mein Lied ist Jah, JHWH, und er wurde mir zur Rettung",
+      "ref": "ISA.12.2",
+      "role": "Begründung"
+     }
+    ],
+    "features": {
+     "genre": [
+      {
+       "kind": "Danklied",
+       "note": "Einordnung der Forschung; der Text nennt keine Gattung."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "proposal",
+    "source_de": "Gattung «Danklied» als Einordnung der Forschung, nach docs/STRUKTURKATALOG.md, Abschnitt 3.22 (form_type thanksgiving); der Text nennt keine Gattung."
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ISA.12.1",
+   "text_de": "Der Angeredete wird JHWH danken: JHWHs Zorn hat sich abgewandt, und er tröstet ihn.",
+   "reason_de": "Wendepunkt (Kriterium 2): vom Zorn zum Trost.",
+   "keywords": [
+    "Dein Zorn hat sich abgewandt",
+    "du tröstest mich"
+   ]
+  },
+  {
+   "reference": "ISA.12.2",
+   "text_de": "Gott ist seine Rettung; er vertraut und fürchtet sich nicht.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1).",
+   "keywords": [
+    "Gott ist meine Rettung",
+    "Ich vertraue und fürchte mich nicht"
+   ]
+  },
+  {
+   "reference": "ISA.12.3",
+   "text_de": "Mit Jubel werden sie Wasser schöpfen aus den Quellen der Rettung.",
+   "reason_de": "Ausgang (Kriterium 3) und Erkennungsmoment (Kriterium 4).",
+   "keywords": [
+    "aus den Quellen der Rettung"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der Gottesname «Jah, JHWH» (12,2) – in structure s2",
+  "Wer mit «du» angeredet ist (12,1), sagt der Text nicht – als Merkmal speakers"
+ ],
+ "persons": [
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ISA.12.1-ISA.12.3",
+   "fingerprint": "ac88360ff86d7ffe"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ }
+}

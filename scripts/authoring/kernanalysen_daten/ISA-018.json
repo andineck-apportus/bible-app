@@ -1,0 +1,413 @@
+[
+ {
+  "suffix": "ISA-018-001-003",
+  "level": "section",
+  "target": "TU-ISA-018-001-003",
+  "reference": "ISA.18.1-ISA.18.3",
+  "date": "2026-12-31",
+  "core_de": "Ein Weheruf gilt dem Land jenseits der Ströme von Kusch, das Gesandte über das Meer schickt. Schnelle Boten sollen zu einem gefürchteten Volk gehen, und alle Bewohner der Erde werden das Feldzeichen sehen und das Horn hören.",
+  "gist_de": "Ein Weheruf gilt dem Land jenseits der Ströme von Kusch, das Gesandte über das Meer schickt; schnelle Boten sollen zu einem gefürchteten Volk gehen, und alle auf der Erde werden Feldzeichen und Horn wahrnehmen.",
+  "gsw": {
+   "gist_de": "En Wehruef gilt em Land ännet de Flüss vo Kusch, wo Gsandti über s Meer schickt; schnelli Bote söled zumene gfürchtete Volk gaa, und alli uf de Erde gsehnd s Fäldzeiche und ghöred s Horn."
+  },
+  "mode": "prophecy",
+  "voice": {
+   "speaker": "der Text nennt keinen Sprecher",
+   "addressee": "das Land jenseits der Ströme von Kusch (18,1), die schnellen Boten (18,2), alle Bewohner der Erde (18,3)"
+  },
+  "moments": [
+   {
+    "reference": "ISA.18.1-ISA.18.2",
+    "text_de": "Ein Weheruf gilt dem Land jenseits der Ströme von Kusch; schnelle Boten sollen zu einem Volk gehen, das weit und breit gefürchtet ist.",
+    "reason_de": "Trägt die Kernaussage (Kriterium 1) und ist der Erkennungsmoment (Kriterium 4).",
+    "keywords": [
+     "jenseits der Ströme von Kusch",
+     "ihr schnellen Boten",
+     "das gefürchtet ist weit und breit"
+    ]
+   },
+   {
+    "reference": "ISA.18.3",
+    "text_de": "Alle, die den Erdkreis bewohnen, werden das Feldzeichen sehen und das Horn hören.",
+    "reason_de": "Ausweitung auf die ganze Erde (Kriterium 2) und Ausgang (Kriterium 3).",
+    "keywords": [
+     "Ihr alle, die den Erdkreis bewohnen",
+     "ein Feldzeichen auf den Bergen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Dass die Nation von gewaltiger Kraft ist und alles zertritt (18,2) – in structure s2",
+   "Ob die schnellen Boten die Gesandten aus Kusch sind, sagt der Text nicht – als Merkmal interpretation"
+  ],
+  "persons": [
+   "FIG-GESANDTE-KUSCH"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Weheruf – Auftrag – alle Welt",
+     "range": "ISA.18.1-ISA.18.3",
+     "elements": [
+      {
+       "label": "Wehe, du Land voll schwirrender Flügel, jenseits der Ströme von Kusch",
+       "ref": "ISA.18.1",
+       "role": "Weheruf"
+      },
+      {
+       "label": "das Gesandte über das Meer schickt und in Booten aus Papyrus über das Wasser",
+       "ref": "ISA.18.2",
+       "role": "Gesandte"
+      },
+      {
+       "label": "Geht, ihr schnellen Boten, zu einem Volk",
+       "ref": "ISA.18.2",
+       "role": "Auftrag",
+       "child": "s2"
+      },
+      {
+       "label": "Ihr alle, die den Erdkreis bewohnen: Wenn man ein Feldzeichen auf den Bergen aufrichtet, werdet ihr es sehen, und wenn man das Horn bläst, werdet ihr es hören",
+       "ref": "ISA.18.3",
+       "role": "alle Welt"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "nicht genannt",
+        "to": "das Land, die Boten, alle Bewohner der Erde",
+        "refs": [
+         "ISA.18.1-ISA.18.3"
+        ]
+       }
+      ],
+      "modality": [
+       {
+        "ref": "ISA.18.2",
+        "kind": "Aufforderung"
+       },
+       {
+        "ref": "ISA.18.3",
+        "kind": "Ankündigung"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Feldzeichen",
+        "refs": [
+         "ISA.5.26",
+         "ISA.11.10",
+         "ISA.11.12",
+         "ISA.13.2",
+         "ISA.18.3"
+        ],
+        "role": "hier für alle Bewohner der Erde sichtbar"
+       }
+      ],
+      "interpretation": [
+       {
+        "ref": "ISA.18.2",
+        "note": "Ob die Boten die Gesandten aus Kusch sind, die heimgeschickt werden, oder andere, sagt der Text nicht."
+       },
+       {
+        "ref": "ISA.18.1",
+        "note": "Ob das «Wehe» droht oder nur anruft, ist umstritten."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "series",
+     "subtype": "das Volk",
+     "range": "ISA.18.2",
+     "elements": [
+      {
+       "label": "hochgewachsen und mit glatter Haut",
+       "ref": "ISA.18.2",
+       "role": "1"
+      },
+      {
+       "label": "gefürchtet weit und breit",
+       "ref": "ISA.18.2",
+       "role": "2"
+      },
+      {
+       "label": "von gewaltiger Kraft, die alles zertritt",
+       "ref": "ISA.18.2",
+       "role": "3"
+      },
+      {
+       "label": "deren Land Ströme durchschneiden",
+       "ref": "ISA.18.2",
+       "role": "4"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  }
+ },
+ {
+  "suffix": "ISA-018-004-007",
+  "level": "section",
+  "target": "TU-ISA-018-004-007",
+  "reference": "ISA.18.4-ISA.18.7",
+  "date": "2026-12-31",
+  "core_de": "JHWH sagt, dass er ruhig bleibt und zuschaut. Vor der Ernte aber werden die Triebe abgeschnitten und den Raubvögeln und Tieren überlassen, und in jener Zeit wird JHWH der Heerscharen ein Geschenk von dem gefürchteten Volk zum Berg Zion gebracht.",
+  "gist_de": "JHWH sagt: «Ich bleibe ruhig und schaue zu an meinem Ort»; vor der Ernte schneidet er die Triebe ab, und in jener Zeit wird ihm von dem gefürchteten Volk ein Geschenk zum Berg Zion gebracht.",
+  "gsw": {
+   "gist_de": "JHWH seit: «Ich bliib ruehig und luege zue a mim Ort»; vor de Ernte schniidet er d Trieb ab, und i säbere Ziit wird em vo däm gfürchtete Volk es Gschänk zum Bärg Zion bracht."
+  },
+  "mode": "prophecy",
+  "voice": {
+   "speaker": "JHWH in 18,4 («ich»), eingeleitet von einem «mir», wohl Jesaja; ab 18,5 redet der Text von «er»",
+   "addressee": "der Sprecher, zu dem JHWH redet («zu mir»)"
+  },
+  "moments": [
+   {
+    "reference": "ISA.18.4",
+    "text_de": "JHWH hat gesagt, dass er ruhig bleibt und zuschaut an seinem Ort.",
+    "reason_de": "Trägt die Kernaussage (Kriterium 1), als wörtliche Rede betont (Kriterium 2).",
+    "keywords": [
+     "Ich bleibe ruhig und schaue zu an meinem Ort"
+    ]
+   },
+   {
+    "reference": "ISA.18.5-ISA.18.6",
+    "text_de": "Vor der Ernte schneidet er die Triebe ab; sie werden den Raubvögeln und Tieren überlassen.",
+    "reason_de": "Wendepunkt (Kriterium 2): Aus dem Zuschauen wird ein Eingriff.",
+    "keywords": [
+     "schneidet er die Triebe mit Winzermessern ab",
+     "den Raubvögeln der Berge"
+    ]
+   },
+   {
+    "reference": "ISA.18.7",
+    "text_de": "In jener Zeit wird JHWH der Heerscharen ein Geschenk von dem gefürchteten Volk zum Berg Zion gebracht.",
+    "reason_de": "Ausgang (Kriterium 3).",
+    "keywords": [
+     "ein Geschenk gebracht",
+     "zum Berg Zion"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Dass die Raubvögel den Sommer und die Tiere den Winter darauf verbringen (18,6) – in structure s1"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-JESAJA"
+  ],
+  "places": [
+   "FIG-ORT-ZION"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "zuschauen – abschneiden – Geschenk",
+     "range": "ISA.18.4-ISA.18.7",
+     "elements": [
+      {
+       "label": "JHWH hat zu mir gesagt: «Ich bleibe ruhig und schaue zu an meinem Ort, wie flimmernde Hitze bei hellem Licht, wie eine Tauwolke in der Hitze der Ernte»",
+       "ref": "ISA.18.4",
+       "role": "Zuschauen"
+      },
+      {
+       "label": "Vor der Ernte, wenn die Blüte zur reifenden Traube wird, schneidet er die Triebe ab und nimmt die Ranken weg",
+       "ref": "ISA.18.5",
+       "role": "Eingriff"
+      },
+      {
+       "label": "Sie werden alle den Raubvögeln und den Tieren überlassen, Sommer und Winter",
+       "ref": "ISA.18.6",
+       "role": "Folge"
+      },
+      {
+       "label": "In jener Zeit wird JHWH der Heerscharen ein Geschenk gebracht, ein Volk, hochgewachsen und mit glatter Haut, zum Berg Zion",
+       "ref": "ISA.18.7",
+       "role": "Geschenk"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GOTT",
+        "to": "ein «ich», wohl Jesaja",
+        "refs": [
+         "ISA.18.4"
+        ],
+        "note": "Ob JHWHs Rede bis 18,6 geht, zeigt der Text nicht an."
+       }
+      ],
+      "modality": [
+       {
+        "refs": [
+         "ISA.18.5-ISA.18.7"
+        ],
+        "kind": "Ankündigung, teils als Bild"
+       }
+      ],
+      "interpretation": [
+       {
+        "refs": [
+         "ISA.18.5-ISA.18.6"
+        ],
+        "note": "Wofür Triebe und Ranken stehen, sagt der Text nicht."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "das Volk, hochgewachsen, gefürchtet, von Strömen durchschnitten",
+        "refs": [
+         "ISA.18.2",
+         "ISA.18.7"
+        ],
+        "role": "rahmend: dieselben Worte bei den Boten und beim Geschenk"
+       }
+      ],
+      "text_forms": [
+       {
+        "ref": "ISA.18.7",
+        "note": "Im hebräischen Text ist das Volk selbst das Geschenk; die Septuaginta, die Vulgata und die grosse Jesajarolle vom Toten Meer lesen «von einem Volk»."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  }
+ },
+ {
+  "suffix": "ISA-018",
+  "level": "chapter",
+  "target": "SUM-CH-ISA-018",
+  "reference": "ISA.18.1-ISA.18.7",
+  "children": [
+   "ISA-018-001-003",
+   "ISA-018-004-007"
+  ],
+  "date": "2026-12-31",
+  "core_de": "Dem Land jenseits der Ströme von Kusch, das Gesandte schickt, gilt ein Weheruf. JHWH bleibt ruhig und schaut zu, schneidet aber vor der Ernte die Triebe ab, und schliesslich wird ihm von dem gefürchteten Volk ein Geschenk zum Berg Zion gebracht.",
+  "gist_de": "Ein Weheruf gilt dem Land jenseits der Ströme von Kusch; JHWH bleibt ruhig und schaut zu, schneidet vor der Ernte die Triebe ab, und ihm wird ein Geschenk zum Berg Zion gebracht.",
+  "gsw": {
+   "gist_de": "En Wehruef gilt em Land ännet de Flüss vo Kusch; JHWH bliibt ruehig und lueget zue, schniidet vor de Ernte d Trieb ab, und ihm wird es Gschänk zum Bärg Zion bracht."
+  },
+  "mode": "prophecy",
+  "voice": {
+   "speaker": "FIG-JESAJA",
+   "addressee": "das Land jenseits der Ströme von Kusch, schnelle Boten, alle Bewohner der Erde (18,1–3)"
+  },
+  "moments": [
+   {
+    "reference": "ISA.18.1-ISA.18.3",
+    "text_de": "Dem Land jenseits der Ströme von Kusch gilt ein Weheruf; schnelle Boten sollen zu einem gefürchteten Volk gehen.",
+    "reason_de": "Anfang (Kriterium 3) und Erkennungsmoment (Kriterium 4), aus dem Abschnitt [[ISA.18.1-ISA.18.3]].",
+    "keywords": [
+     "jenseits der Ströme von Kusch",
+     "ihr schnellen Boten"
+    ]
+   },
+   {
+    "reference": "ISA.18.4-ISA.18.6",
+    "text_de": "JHWH bleibt ruhig und schaut zu; vor der Ernte schneidet er die Triebe ab.",
+    "reason_de": "Trägt die Kernaussage (Kriterium 1), aus dem Abschnitt [[ISA.18.4-ISA.18.7]].",
+    "keywords": [
+     "Ich bleibe ruhig und schaue zu",
+     "schneidet er die Triebe"
+    ]
+   },
+   {
+    "reference": "ISA.18.7",
+    "text_de": "JHWH der Heerscharen wird ein Geschenk zum Berg Zion gebracht.",
+    "reason_de": "Ausgang (Kriterium 3), aus dem Abschnitt [[ISA.18.4-ISA.18.7]].",
+    "keywords": [
+     "ein Geschenk gebracht",
+     "zum Berg Zion"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Beschreibung des Volkes im Einzelnen (18,2.7) – in den Abschnitten"
+  ],
+  "persons": [
+   "FIG-GOTT",
+   "FIG-JESAJA",
+   "FIG-GESANDTE-KUSCH"
+  ],
+  "places": [
+   "FIG-ORT-ZION"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "frame",
+     "subtype": "Boten hin – Geschenk zurück",
+     "range": "ISA.18.1-ISA.18.7",
+     "elements": [
+      {
+       "label": "Wehe dem Land, das Gesandte schickt; schnelle Boten sollen zu dem gefürchteten Volk gehen",
+       "ref": "ISA.18.1-ISA.18.2",
+       "role": "Rahmen: Boten"
+      },
+      {
+       "label": "Alle Bewohner der Erde werden Feldzeichen und Horn wahrnehmen",
+       "ref": "ISA.18.3",
+       "role": "alle Welt"
+      },
+      {
+       "label": "JHWH: «Ich bleibe ruhig und schaue zu an meinem Ort»",
+       "ref": "ISA.18.4",
+       "role": "Mitte: Zuschauen"
+      },
+      {
+       "label": "Vor der Ernte schneidet er die Triebe ab",
+       "ref": "ISA.18.5-ISA.18.6",
+       "role": "Mitte: Eingriff"
+      },
+      {
+       "label": "Von dem gefürchteten Volk wird JHWH ein Geschenk zum Berg Zion gebracht",
+       "ref": "ISA.18.7",
+       "role": "Rahmen: Geschenk"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "ein Volk, hochgewachsen und mit glatter Haut, gefürchtet weit und breit",
+        "refs": [
+         "ISA.18.2",
+         "ISA.18.7"
+        ],
+        "role": "rahmend, fast wörtlich gleich"
+       }
+      ],
+      "modality": [
+       {
+        "refs": [
+         "ISA.18.5-ISA.18.7"
+        ],
+        "kind": "Ankündigung"
+       }
+      ]
+     },
+     "visual": "rings",
+     "basis": "text"
+    }
+   ]
+  }
+ }
+]
