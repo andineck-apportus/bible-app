@@ -295,6 +295,7 @@ Texte unter `/api/v1/` und ein Skript zum Einbinden sind da ([SCHNITTSTELLE.md](
 5. Kein automatischer Test für die Importer `import_sblgnt_book.py` und `import_sblgnt_apparatus.py` (sie prüfen die Quellen beim Import selbst).
 6. Erledigt (v0.40): Kürzerer Markusschluss (in 16,8) und längerer Schluss 16,9–20 sind übersetzt, in ⟦ ⟧ gesetzt und als spätere Ergänzungen erklärt.
 7. Der Apparateintrag 7,21–22 liesse sich mit versübergreifenden `base_tokens` eindeutig zuordnen; noch nicht umgesetzt.
+8. **Erste Ansicht verkleinern** (gemessen mit v1.66): Das Verzeichnis je Sprache enthält die Zusammenfassungen aller Bücher (gepackt rund 40 kB) und wächst mit jedem Buch. Sie erst auf der Buchseite zu laden, brächte die erste Ansicht wieder deutlich unter 360 kB ([PAKETE.md](PAKETE.md)).
 
 ## Befunde aus dem Import
 - Die alte Arbeitstranskription von Mk 3,29–30 weicht nur in einem Wort von SBLGNT ab: `ἀλλ’` statt `ἀλλὰ` (3,29). Vergleich: `reports/compare-TEXT-MRK-003-029-030-WORKING-vs-SBLGNT.json`. Die Transkription bleibt als historischer Arbeitsstand erhalten.
