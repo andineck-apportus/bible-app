@@ -85,7 +85,7 @@ INTERPRETATIONS = [
   ["Kritische Stimmen sehen in den Versen einen Ausdruck nationaler Hoffnung und Vergeltung, der nicht durch den letzten Satz entschärft wird."],
   [("heb", "מְלוּכָה", "Königsherrschaft", "melucha")],
   "De Schluss «d Chönigsherrschaft wird em JHWH ghöre» ([[OBA.1.21]]) stellt d Ruggwinnig vom Land under d Herrschaft vo Gott: S Ziil isch nöd d Vorherrschaft vo Israel, sondern dass Gott Chönig isch.",
-  "D Värs 19–21 beschriibed zuegliich e Usdehnig vom Land und es Gricht über de Esau.",
+  "D Värs 19–21 beschriibed zuegliich en Usdehnig vom Land und es Gricht über de Esau.",
   ["Kritischi Stimme gsehnd i de Värs en Usdruck vo nationaler Hoffnig und Vergeltig, wo dur de letscht Satz nöd entschärft wird."],
   ["Königsherrschaft"]),
 ]
@@ -108,7 +108,7 @@ APPLICATIONS = [
   "Wer sich sicher fühlt, weil er stark, reich oder gut vernetzt ist, kann sich an Edom erinnern: Gerade die Verbündeten haben es getäuscht ([[OBA.1.7]]).",
   "Das ist eine Übertragung; der Text spricht vom Gericht Gottes über ein Volk, nicht von Lebensklugheit.",
   "Wär sich sicher füült, wil er starch, riich oder guet vernetzt isch, cha sich a Edom erinnere: Grad d Verbündete händ s tüüscht ([[OBA.1.7]]).",
-  "Das isch e Übertragig; de Text redt vom Gricht vo Gott über es Volk, nöd vo Läbesklugheit."),
+  "Das isch en Übertragig; de Text redt vom Gricht vo Gott über es Volk, nöd vo Läbesklugheit."),
 ]
 QUESTIONS = [
  ("QUESTION-OBA-0001", "TU-OBA-001-001-021", "Wann ist das Buch Obadja entstanden?",

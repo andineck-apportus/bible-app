@@ -137,6 +137,10 @@ def core_refs_nc(root):
     write(p, d)
 
 
+def gottesname_falsch(root):
+    write(root / "data/divine-names/DNAME-DE-RUT.json", {"id": "DNAME-DE-RUT", "type": "divine_name_cases", "status": "draft", "tags": [], "language": "de-CH", "book": "RUT", "cases": {"RUT.4.11": "dab0dc01 X"}})
+
+
 def bad_annotation(root):
     p = root / "data/annotations/MACULA-SBLGNT-MRK-001.json"
     d = json.loads(p.read_text())
@@ -227,6 +231,7 @@ def lost_version(root):
 
 
 GRUND = POOL.submit(_lauf, lambda root: None)   # ohne eingebauten Fehler
+case("Fall des Gottesnamens unbekannt", gottesname_falsch, "cases[RUT.4.11] braucht die Prüfsumme")
 case("Fassung am Werkzeug vorbei geändert", bad_version, "ausserhalb von scripts/fassungen.py geändert")
 case("Veröffentlichte Fassung verschwunden", lost_version, "dürfen nicht verschwinden")
 case("Kern verweist auf NC", core_refs_nc, "verweist aus dem freien Kern auf NC-Datensatz")

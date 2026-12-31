@@ -334,7 +334,7 @@ def schreibe(code, kap, B, G, k, je):
         if alts:
             rec.update(alternatives=alts, alternatives_note_de="Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + au,
                        alternatives_origin_note=("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                 if lang == "de" else "Möglichi Erklärige, wie d Underschiid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide."))
+                                                 if lang == "de" else "Möglichi Erchlärige, wie d Underschiid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide."))
         alt = D / "translations" / f"{rid}.json"
         if not alt.exists() or not (lies(alt).get("version") or {}).get("date"):   # erste Fassung: Regelstand von heute
             os.environ["BIBLE_PROCESS"] = ",".join(regelstand(lang, at))

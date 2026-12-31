@@ -266,27 +266,27 @@ DE = {
 GSW = {
  # ------------------------------------------------------------ Kapitel 18
  "LUK.18.1": "[Er hät]{1} [ine]{4} [aber]{2} [es Gliichnis]{3} [verzellt]{1}, [zum zeige, dass]{5,6} [si]{10} [immer]{8} [söled]{7} [bätte]{9} und{11} [nöd]{12} [de Muet verlüüre]{13}.",
- "LUK.18.2": "[Er hät gseit]{1}: «[I]{5} [ere]{6} [Stadt]{7} [isch]{4} [en]{3} [Richter]{2} [gsii]{4}, [wo]{11} [Gott]{8,9} [nöd]{10} [gfürchtet hät]{11} und{12} [uf kei]{14} [Mänsch]{13} [Rücksicht gnoo hät]{15}.",
- "LUK.18.3": "[I]{4} [dere]{7} [Stadt]{5,6} [isch]{3} [aber]{2} [e Witwe]{1} [gsii]{3}, und{8} [si isch immer wider]{9} [zu]{10} [ihm]{11} [choo]{9} [und hät gseit]{12}: ‹[Verschaff]{13} [mir]{14} [Rächt]{13} [gäge]{15} [mine]{18} [Gägner]{16,17}!›",
- "LUK.18.4": "Und{1} [e Ziit lang]{4,5} [hät er]{3} [nöd]{2} [wele]{3}. [Dänach]{6,7} [hät er]{9} [sich]{10,11} [aber]{8} [gseit]{9}: ‹[Au wänn]{12,13} [ich]{17} [Gott]{14,15} [nöd]{16} [fürchte]{17} [und uf kei]{18} [Mänsch]{19} [Rücksicht nimm]{20},",
+ "LUK.18.2": "[Er hät gseit]{1}: «[I]{5} [ere]{6} [Stadt]{7} [isch]{4} [en]{3} [Richter]{2} [gsii]{4}, [wo]{11} [Gott]{8,9} [nöd]{10} [gfürchtet hät]{11} und{12} [uf kein]{14} [Mänsch]{13} [Rücksicht gnoo hät]{15}.",
+ "LUK.18.3": "[I]{4} [dere]{7} [Stadt]{5,6} [isch]{3} [aber]{2} [e Witwe]{1} [gsii]{3}, und{8} [si isch immer wider]{9} [zuen]{10} [em]{11} [choo]{9} [und hät gseit]{12}: ‹[Verschaff]{13} [mir]{14} [Rächt]{13} [gäge]{15} [mine]{18} [Gägner]{16,17}!›",
+ "LUK.18.4": "Und{1} [e Ziit lang]{4,5} [hät er]{3} [nöd]{2} [wele]{3}. [Dänach]{6,7} [hät er]{9} [sich]{10,11} [aber]{8} [gseit]{9}: ‹[Au wänn]{12,13} [ich]{17} [Gott]{14,15} [nöd]{16} [fürchte]{17} [und uf kein]{18} [Mänsch]{19} [Rücksicht nimm]{20},",
  "LUK.18.5": "[wil]{1,3} [mir]{5} [die]{9} [Witwe]{7,8} [halt]{2} [Müe]{6} [macht]{4}, [verschaffe ich]{10} [ere]{11} [Rächt]{10}, [damit]{12} [si]{16} [nöd]{13} [ohni Änd]{14,15} [chunnt]{16} und [mich]{18} [fertig macht]{17}.›»",
  "LUK.18.6": "[De Herr]{3,4} [hät]{1} [aber]{2} [gseit]{1}: «[Losed]{5}, [was]{6} [de]{7} [ungrächt]{9,10} [Richter]{8} [seit]{11}!",
- "LUK.18.7": "[Sött]{6} [aber]{2} [Gott]{1,3} [sine]{11} [Userwählte]{9,10} [nöd]{4,5} [Rächt]{7,8} [verschaffe]{6}, [wo]{12} [Tag]{15} und{16} [Nacht]{17} [zu ihm]{14} [schreied]{13}? Und{18} [laat er]{19} [si]{20,21} [warte]{19}?",
+ "LUK.18.7": "[Sött]{6} [aber]{2} [Gott]{1,3} [sine]{11} [Userwählte]{9,10} [nöd]{4,5} [Rächt]{7,8} [verschaffe]{6}, [wo]{12} [Tag]{15} und{16} [Nacht]{17} [zuen em]{14} [schreied]{13}? Und{18} [laat er]{19} [si]{20,21} [warte]{19}?",
  "LUK.18.8": "[Ich säge]{1} [öi]{2}: [Er verschafft]{4} [ine]{7} [Rächt]{5,6}, und zwar [schnell]{8,9}. [Aber]{10} [findt]{17} [de Mänschesohn]{11-14} [ächt]{16} [de Glaube]{18,19} [uf]{20} [de Erde]{21,22}, [wänn er chunnt]{15}?» ~3(" + RIGHT_G + ")",
  "LUK.18.9": "[Er hät]{1} [aber]{2} [au]{3} [es paar]{4,5} [das]{19} [Gliichnis]{17,18} [verzellt]{1}, [wo]{6} [vo sich]{8,9} [überzüügt gsii sind]{7}, [dass]{10} [si]{11} [grächt]{12} [sind]{11}, und{13} [di andere]{15,16} [verachtet händ]{14}:",
  "LUK.18.10": "«[Zwei]{2} [Mänsche]{1} [sind]{3} [in]{4} [Tempel]{5,6} [ufe gange]{3} [go bätte]{7}, [de]{8} [eint]{9} [en Pharisäer]{10} und{11} [de]{12} [ander]{13} [en Zöllner]{14}.",
  "LUK.18.11": "[De Pharisäer]{1,2} [hät sich häregstellt]{3} [und hät]{7} [bi sich]{4,5} [eso]{6} [bättet]{7}: ‹[Gott]{8,9}, [ich danke]{10} [dir]{11}, [dass]{12} [ich]{14} [nöd]{13} [bi]{14} [wie]{15} [di andere]{16,17} [Mänsche]{18,19}: [Röiber]{20}, [Ungrächti]{21}, [Ehebrächer]{22}, [oder]{23} [au]{24} [wie]{25} [dä]{26} [Zöllner]{27,28} da.",
- "LUK.18.12": "[Ich faschte]{1} [zweimal]{2} [i de Wuche]{3,4}, [ich gibe de Zehnte]{5} [vo allem]{6}, [was]{7} [ich iinime]{8}.›",
+ "LUK.18.12": "[Ich faschte]{1} [zweimal]{2} [i de Wuche]{3,4}, [ich gib de Zehnte]{5} [vo allem]{6}, [was]{7} [ich iinime]{8}.›",
  "LUK.18.13": "[De Zöllner]{1,3} [isch]{5} [aber]{2} [wiit wäg]{4} [gstande]{5} [und hät]{7} [nöd emal]{6,8} [d Auge]{9,10} [zum]{12,13} [Himmel]{14} [wele]{7} [ufhebe]{11}, [sondern]{15} [hät]{16} [a]{17} [sini]{19} [Bruscht]{18} [gschlage]{16} [und gseit]{20}: ‹[Gott]{21,22}, [bis]{23} [mir]{24} [Sünder]{25,26} [gnädig]{23}!›",
  "LUK.18.14": "[Ich säge]{1} [öi]{2}: [Dä]{4} [isch]{3} [grächtfertiget]{5} [hei]{6-9} [gange]{3}, [und nöd]{10} [säbe]{11}. [Dänn]{12} [jede]{13}, [wo]{14} [sich sälber]{16} [erhöcht]{15}, [wird ernidriget]{17}; [wär]{18} [aber]{19} [sich sälber]{21} [ernidriget]{20}, [wird erhöcht]{22}.»",
- "LUK.18.15": "[Me hät]{1} [aber]{2} [au]{4} [di chliine Chind]{5,6} [zu ihm]{3} [bracht]{1}, [damit]{7} [er]{9} [si]{8} [aalangi]{9}. [Aber]{11} [wo]{10} [d Jünger]{12,13} das [gseh händ]{10}, [händ si]{14} [d Lüüt]{15} [aagfahre]{14}.",
- "LUK.18.16": "[Jesus]{1,3} [hät]{4} [si]{5} [aber]{2} [zu sich grüeft]{4} [und gseit]{6}: «[Lönd]{7} [d Chind]{8,9} [zu]{11} [mir]{12} [choo]{10} und{13} [hindered]{15} [si]{16} [nöd]{14}; [dänn]{18} [settige]{17,19} [ghört]{20} [s Riich]{21,22} [vo Gott]{23,24}.",
+ "LUK.18.15": "[Me hät]{1} [aber]{2} [au]{4} [di chliine Chind]{5,6} [zuen em]{3} [bracht]{1}, [damit]{7} [er]{9} [si]{8} [aalangi]{9}. [Aber]{11} [wo]{10} [d Jünger]{12,13} das [gseh händ]{10}, [händ si]{14} [d Lüüt]{15} [aagfahre]{14}.",
+ "LUK.18.16": "[Jesus]{1,3} [hät]{4} [si]{5} [aber]{2} [zu sich grüeft]{4} [und gseit]{6}: «[Lönd]{7} [d Chind]{8,9} [zu]{11} [mir]{12} [choo]{10} und{13} [hindered]{15} [si]{16} [nöd]{14}; [dänn]{18} [söttige]{17,19} [ghört]{20} [s Riich]{21,22} [vo Gott]{23,24}.",
  "LUK.18.17": "[Amen]{1}, [ich säge]{2} [öi]{3}: [Wär]{4,5} [s Riich]{8,9} [vo Gott]{10,11} [nöd]{6} [aanimmt]{7} [wien]{12} [es Chind]{13}, [dä chunnt]{16} [sicher nöd]{14,15} [ine]{17,18}.»",
  "LUK.18.18": "Und{1} [en]{3} [füerende Maa]{5} [hät]{2} [en]{4} [gfröget]{2}: «[Guete]{8} [Lehrer]{7}, [was]{9} [mues ich mache]{10}, damit ich [ewigs]{12} [Läbe]{11} [erbe]{13}?» ~6(λέγων «sägend» leitet d Red ii)",
- "LUK.18.19": "[Jesus]{4,5} [hät]{1} [aber]{2} [zu ihm]{3} [gseit]{1}: «[Wieso]{6} [seisch]{8} du [mir]{7} [guet]{9}? [Niemer]{10} isch [guet]{11} [usser]{12,13} [Gott]{15,16} [elei]{14}.",
+ "LUK.18.19": "[Jesus]{4,5} [hät]{1} [aber]{2} [zuen em]{3} [gseit]{1}: «[Wieso]{6} [seisch]{8} du [mir]{7} [guet]{9}? [Niemer]{10} isch [guet]{11} [usser]{12,13} [Gott]{15,16} [elei]{14}.",
  "LUK.18.20": "[D Gebot]{1,2} [kännsch du]{3}: ‹[Du söllsch nöd]{4} [d Ehe bräche]{5}, [du söllsch nöd]{6} [töte]{7}, [du söllsch nöd]{8} [stähle]{9}, [du söllsch nöd]{10} [falsch ussäge]{11}, [ehr]{12} [din]{15} [Vatter]{13,14} und{16} dini [Mueter]{17,18}.›»",
  "LUK.18.21": "[Er]{1} [hät]{3} [aber]{2} [gseit]{3}: «[Das]{4} [alles]{5} [han ich ghalte]{6} [vo]{7} [minere]{9} [Jugend]{8} [aa]{7}.»",
- "LUK.18.22": "[Wo]{1} [Jesus]{3,4} das [ghört hät]{1}, [hät er]{5} [zu ihm]{6} [gseit]{5}: «[Eis]{8} [fehlt]{10} [dir]{9} [no]{7}: [Verchauf]{14} [alles]{11}, [was]{12} [du häsch]{13}, und{15} [verteil s]{16} [a d Arme]{17}, und{18} [dänn häsch du]{19} [en Schatz]{20} [im]{21} [Himmel]{22}; und{23} [chumm]{24}, [folg]{25} [mir]{26} [nache]{25}!» ~2",
+ "LUK.18.22": "[Wo]{1} [Jesus]{3,4} das [ghört hät]{1}, [hät er]{5} [zuen em]{6} [gseit]{5}: «[Eis]{8} [fehlt]{10} [dir]{9} [no]{7}: [Verchauf]{14} [alles]{11}, [was]{12} [du häsch]{13}, und{15} [verteil s]{16} [a d Arme]{17}, und{18} [dänn häsch du]{19} [en Schatz]{20} [im]{21} [Himmel]{22}; und{23} [chumm]{24}, [folg]{25} [mir]{26} [nache]{25}!» ~2",
  "LUK.18.23": "[Won]{3} [er]{1} [das]{4} [aber]{2} [ghört hät]{3}, [isch er]{6} [ganz truurig]{5} [worde]{6}; [er isch]{7} [nämli]{8} [sehr]{10} [riich]{9} [gsii]{7}.",
  "LUK.18.24": "[Jesus]{4,5} [hät]{1} [en]{3} [aber]{2} [aagluegt]{1} [und gseit]{6}: «[Wie]{7} [schwär]{8} [chömed]{18} [die]{9}, wo [Vermöge]{10,11} [händ]{12}, [is]{13,14} [Riich]{15} [vo Gott]{16,17} [ine]{18}!",
  "LUK.18.25": "[Es isch]{3} [nämli]{2} [liechter]{1}, dass [es Kamel]{4} [dur]{5} [es Nadelöhr]{6,7} [gaat]{8}, [als]{9} dass [en Riiche]{10} [is]{11,12} [Riich]{13} [vo Gott]{14,15} [ine chunnt]{16}.»",
@@ -306,18 +306,18 @@ GSW = {
  "LUK.18.39": "Und{1} [d Lüüt, wo]{2} [vorusgange sind]{3}, [händ]{4} [en]{5} [aagfahre]{4}, [er söll]{6} [still sii]{7}. [Er]{8} [hät]{12} [aber]{9} [no vil]{10} [lüüter]{11} [gschroue]{12}: «[Sohn]{13} [vom David]{14}, [häb Erbarme]{15} [mit mir]{16}!»",
  "LUK.18.40": "[Jesus]{3,4} [isch]{1} [aber]{2} [staa blibe]{1} [und hät befohle]{5}, [en]{6} [zu]{8} [sich]{9} [z bringe]{7}. [Won]{10} [er]{12} [dänn]{11} [nöcher choo isch]{10}, [hät er]{13} [en]{14} [gfröget]{13}:",
  "LUK.18.41": "«[Was]{1} [wottsch]{3}, [dass ich]{4} [dir]{2} [mache]{4}?» [Er]{5} [hät]{7} [aber]{6} [gseit]{7}: «[Herr]{8}, [dass]{9} [ich wider gseh]{10}!»",
- "LUK.18.42": "Und{1} [Jesus]{2,3} [hät]{4} [zu ihm]{5} [gseit]{4}: «[Du söllsch wider gseh]{6}! [Din]{9} [Glaube]{7,8} [hät]{10} [dich]{11} [grettet]{10}.»",
+ "LUK.18.42": "Und{1} [Jesus]{2,3} [hät]{4} [zuen em]{5} [gseit]{4}: «[Du söllsch wider gseh]{6}! [Din]{9} [Glaube]{7,8} [hät]{10} [dich]{11} [grettet]{10}.»",
  "LUK.18.43": "Und{1} [sofort]{2} [hät er wider gseh]{3}, und{4} [er isch]{5} [ihm]{6} [nachegfolget]{5} [und hät]{7} [Gott]{8,9} [d Ehr gää]{7}. Und{10} [wo]{14} [s ganz]{11,12} [Volk]{13} das [gseh hät]{14}, [hät s]{15,16} [Gott]{17,18} [globt]{15,16}.",
  # ------------------------------------------------------------ Kapitel 19
  "LUK.19.1": "Und{1} [er isch]{2} [uf Jericho]{4,5} [choo]{2} und [isch dur d Stadt zoge]{3}.",
  "LUK.19.2": "Und{1} [lueg]{2}, da isch [en Maa]{3} gsii, wo [Zachäus]{6} [gheisse hät]{4,5}; und{7} [er]{8} [isch]{9} [Oberzöllner]{10} und{11} [riich]{13} [gsii]{9}. ~12(αὐτός «er» widerholt s Subjekt; nöd eigens widergää)",
  "LUK.19.3": "Und{1} [er hät probiert]{2} [z gseh]{3}, [wär]{6} [Jesus]{4,5} [isch]{7}, und{8} [er hät s]{10} [nöd]{9} [chöne]{10} [wäge]{11} [de Mängi]{12,13}; [dänn]{14} [er isch]{18} [vo Gstalt]{15,16} [chlii]{17} [gsii]{18}.",
  "LUK.19.4": "Und{1} [er isch]{2} [voruus]{3-5} [gsprunge]{2} [und isch]{6} [uf]{7} [en Muulbeerfiigebaum]{8} [ufegchlätteret]{6}, [damit]{9} [er]{10} [en]{11} [gseht]{10}; [dänn]{12} [er hät]{14} [deet]{13} [söle]{14} [verbiichoo]{15}.",
- "LUK.19.5": "Und{1} [wo]{2} [Jesus]{8,9} [a]{4} [d Stell]{5,6} [choo isch]{3}, [hät er ufegluegt]{7} [und]{10} [zu ihm]{11,12} [gseit]{10}: «[Zachäus]{13}, [chumm]{15} [schnell]{14} [abe]{15}! [Dänn]{17} [hüt]{16} [mues ich]{22,23} [i]{18} [dim]{21} [Huus]{19,20} [bliibe]{24}.»",
+ "LUK.19.5": "Und{1} [wo]{2} [Jesus]{8,9} [a]{4} [d Stell]{5,6} [choo isch]{3}, [hät er ufegluegt]{7} [und]{10} [zuen em]{11,12} [gseit]{10}: «[Zachäus]{13}, [chumm]{15} [schnell]{14} [abe]{15}! [Dänn]{17} [hüt]{16} [mues ich]{22,23} [i]{18} [dim]{21} [Huus]{19,20} [bliibe]{24}.»",
  "LUK.19.6": "Und{1} [er isch]{3} [schnell]{2} [abechoo]{3} und{4} [hät]{5} [en]{6} [mit Fröid]{7} [ufgnoo]{5}.",
  "LUK.19.7": "Und{1} [alli]{3}, [wo s gseh händ]{2}, [händ gmotzt]{4} [und gseit]{5}: «[Bi]{7} [eme sündige]{8} [Maa]{9} [isch er iichehrt]{10}, [zum deet z Gascht sii]{11}!» ~6(" + RIGHT_G + ")",
- "LUK.19.8": "[De Zachäus]{3} [isch]{1} [aber]{2} [häregstande]{1} [und hät]{4} [zum]{5,6} [Herr]{7} [gseit]{4}: «[Lueg]{8}, [Herr]{14}, [d Hälfti]{9,10} [vo mim]{11} [Vermöge]{12,13} [gibe ich]{17} [de Arme]{15,16}, und{18} [wänn]{19} [ich]{22} [öpperem]{20} [öppis]{21} [abprässt han]{22}, [gibe ich]{23} [s vierfach]{24} [zrugg]{23}.»",
- "LUK.19.9": "[Jesus]{5,6} [hät]{1} [aber]{2} [zu ihm]{3,4} [gseit]{1}: «[Hüt]{8} [isch]{13} [Rettig]{9} [zu däm]{10,12} [Huus]{11} [choo]{13}, [dänn]{14} [au]{15} [er]{16} [isch]{19} [en Sohn]{17} [vom Abraham]{18}. ~7(" + RIGHT_G + ")",
+ "LUK.19.8": "[De Zachäus]{3} [isch]{1} [aber]{2} [häregstande]{1} [und hät]{4} [zum]{5,6} [Herr]{7} [gseit]{4}: «[Lueg]{8}, [Herr]{14}, [d Hälfti]{9,10} [vo mim]{11} [Vermöge]{12,13} [gib ich]{17} [de Arme]{15,16}, und{18} [wänn]{19} [ich]{22} [öpperem]{20} [öppis]{21} [abprässt han]{22}, [gib ich]{23} [s vierfach]{24} [zrugg]{23}.»",
+ "LUK.19.9": "[Jesus]{5,6} [hät]{1} [aber]{2} [zuen em]{3,4} [gseit]{1}: «[Hüt]{8} [isch]{13} [Rettig]{9} [zu däm]{10,12} [Huus]{11} [choo]{13}, [dänn]{14} [au]{15} [er]{16} [isch]{19} [en Sohn]{17} [vom Abraham]{18}. ~7(" + RIGHT_G + ")",
  "LUK.19.10": "[Dänn]{2} [de Mänschesohn]{3-6} [isch choo]{1}, [zum sueche]{7} und{8} [zum rette]{9}, [was]{10} [verlore isch]{11}.»",
  "LUK.19.11": "[Wo]{1} [si]{3} [das]{4} [aber]{2} [ghört händ]{1}, [hät er]{6} [no]{5} [es Gliichnis]{7} [verzellt]{6}, [wil]{8,9} [er]{13} [nöch]{10} [bi Jerusalem]{12} [gsii isch]{11} und{14} [si]{16} [gmeint händ]{15}, [dass]{17} [s Riich]{20,21} [vo Gott]{22,23} [sofort]{18} [söll]{19} [sichtbar wärde]{24}.",
  "LUK.19.12": "[Er hät]{1} [also]{2} [gseit]{1}: «[En]{4} [Maa]{3} [us vornähmer Familie]{5} [isch]{6} [in]{7} [es wiit entfernts]{9} [Land]{8} [greist]{6}, zum [sich]{11} [d Chönigswürde]{12} [z hole]{10} und{13} [zrugg z choo]{14}.",
@@ -325,15 +325,15 @@ GSW = {
  "LUK.19.14": "[Sini]{4} [Mitbürger]{1,3} [händ]{5} [en]{6} [aber]{2} [ghasst]{5} und{7} [händ]{8} [e Gsandtschaft]{9} [hinder]{10} [ihm]{11} [nache]{10} [gschickt]{8} [und händ la säge]{12}: ‹[Mir wänd]{14} [nöd]{13}, dass [dä]{15} [über]{17} [öis]{18} [Chönig wird]{16}!›",
  "LUK.19.15": "Und{1} [won]{3,4} [er]{6} [zruggchoo isch]{5}, nachdem er [d Chönigswürde]{8,9} [überchoo hät]{7}, [dänn]{10} [hät er]{11} [die]{16} [Chnächt]{14,15} [zu sich]{13} [la rüefe]{12}, [won er ine]{17} [s Silber]{19,20} [gää ghaa hät]{18}, [damit er]{21} [erfahrt]{22}, [was]{23} [si erwirtschaftet händ]{24}. ~2(ἐγένετο «es isch gsii»: Erzählformle innerhalb vom Abschnitt; nöd eigens widergää)",
  "LUK.19.16": "[Da]{2} [isch]{1} [de]{3} [erscht]{4} [choo]{1} [und hät gseit]{5}: ‹[Herr]{6}, [dini]{9} [Mine]{7,8} [hät]{11} [zäh]{10} [Mine]{12} [dezue verdient]{11}.›",
- "LUK.19.17": "Und{1} [er hät]{2} [zu ihm]{3} [gseit]{2}: ‹[Guet gmacht]{4}, [du guete]{5} [Chnächt]{6}! [Wil]{7} [du]{11} [im]{8} [Chliinschte]{9} [tröi]{10} [gsii bisch]{11}, [söllsch du]{12} [Macht]{13} [haa]{14} [über]{15} [zäh]{16} [Städt]{17}.›",
+ "LUK.19.17": "Und{1} [er hät]{2} [zuen em]{3} [gseit]{2}: ‹[Guet gmacht]{4}, [du guete]{5} [Chnächt]{6}! [Wil]{7} [du]{11} [im]{8} [Chliinschte]{9} [tröi]{10} [gsii bisch]{11}, [söllsch du]{12} [Macht]{13} [haa]{14} [über]{15} [zäh]{16} [Städt]{17}.›",
  "LUK.19.18": "Und{1} [de]{3} [zweit]{4} [isch choo]{2} [und hät gseit]{5}: ‹[Herr]{9}, [dini]{8} [Mine]{6,7} [hät]{10} [föif]{11} [Mine]{12} [iibracht]{10}.›",
  "LUK.19.19": "[Zu däm]{4} [hät er]{1} [aber]{2} [ebeso]{3} [gseit]{1}: ‹[Au]{5} [du]{6} [söllsch]{8} [über]{7} [föif]{9} [Städt]{10} [regiere]{8}.›",
  "LUK.19.20": "Und{1} [de]{2} [ander]{3} [isch choo]{4} [und hät gseit]{5}: ‹[Herr]{6}, [lueg]{7}, da isch [dini]{10} [Mine]{8,9}; [die]{11} [han ich]{12} [i]{14} [eme Tüechli]{15} [ufbewahrt]{13}.",
  "LUK.19.21": "[Ich han]{1} [nämli]{2} [Angscht ghaa]{1} [vor dir]{3}, [wil]{4} [du]{7} [en stränge]{6} [Maa]{5} [bisch]{7}: [Du nimmsch]{8}, [was]{9} du [nöd]{10} [anegleit häsch]{11}, und{12} [erntisch]{13}, [was]{14} du [nöd]{15} [aagsäit häsch]{16}.›",
- "LUK.19.22": "[Er seit]{1} [zu ihm]{2}: ‹[Nach]{3} [dine eigete Wort]{4-6} [richte ich]{7} [dich]{8}, [du böse]{9} [Chnächt]{10}! [Du häsch gwüsst]{11}, [dass]{12} [ich]{13} [en stränge]{15} [Maa]{14} [bi]{16}: [Ich nime]{17}, [was]{18} ich [nöd]{19} [anegleit han]{20}, und{21} [ernte]{22}, [was]{23} ich [nöd]{24} [aagsäit han]{25}?",
+ "LUK.19.22": "[Er seit]{1} [zuen em]{2}: ‹[Nach]{3} [dine eigene Wort]{4-6} [richte ich]{7} [dich]{8}, [du böse]{9} [Chnächt]{10}! [Du häsch gwüsst]{11}, [dass]{12} [ich]{13} [en stränge]{15} [Maa]{14} [bi]{16}: [Ich nime]{17}, [was]{18} ich [nöd]{19} [anegleit han]{20}, und{21} [ernte]{22}, [was]{23} ich [nöd]{24} [aagsäit han]{25}?",
  "LUK.19.23": "Und{1} [wieso]{2,3} [häsch]{5} [mis]{6} [Silber]{7,8} [nöd]{4} [uf]{9} [d Bank]{10} [bracht]{5}? [Dänn]{11} [hett]{15} [ich]{11} [s]{16} [bi minere Rückchehr]{12} [mit]{13} [Zins]{14} [iizoge]{17}.›",
  "LUK.19.24": "Und{1} [zu de Umstehende]{2,3} [hät er gseit]{4}: ‹[Nämed]{5} [em]{6,7} [d Mine]{8,9} [wäg]{5} und{10} [gänd si]{11} [däm]{12}, [wo]{16} [di zäh]{13,14} [Mine]{15} [hät]{16}!› –",
- "LUK.19.25": "– und{1} [si händ]{2} [zu ihm]{3} [gseit]{2}: ‹[Herr]{4}, [er hät]{5} [zäh]{6} [Mine]{7}!› –",
+ "LUK.19.25": "– und{1} [si händ]{2} [zuen em]{3} [gseit]{2}: ‹[Herr]{4}, [er hät]{5} [zäh]{6} [Mine]{7}!› –",
  "LUK.19.26": "‹[Ich säge]{1} [öi]{2}: [Jedem]{4,5}, [wo hät]{6}, [wird gää]{7}; [aber]{9} [vo]{8} [däm]{10}, wo [nüüt]{11} [hät]{12}, [wird]{16} [au]{13} [das]{14} [wäggnoo]{16}, [won]{14} [er hät]{15}. ~3(" + RIGHT_G + ")",
  "LUK.19.27": "[Aber]{1} [mini]{4} [Fiind]{2,3} [da]{5}, [wo]{6} [nöd]{7} [händ wele]{8}, [dass ich]{9} [über]{11} [si]{12} [Chönig wird]{10}, [bringed]{13} [da ane]{14} und{15} [mached]{16} [si]{17} [vor]{18} [mine Auge]{19} [nider]{16}!›»",
  "LUK.19.28": "Und{1} [nachdem er]{2} [das]{3} [gseit hät]{2}, [isch er]{4} [voruus]{5} [gange]{4} [und isch]{6} [uf]{7} [Jerusalem]{8} [ufe]{6}.",
@@ -347,19 +347,19 @@ GSW = {
  "LUK.19.36": "[Won]{1} [er]{3} [aber]{2} [wiiterzoge isch]{1}, [händ si]{4} [iri]{7} [Mäntel]{5,6} [uf]{8} [em]{9} [Wäg]{10} [usbreitet]{4}.",
  "LUK.19.37": "[Won]{1} [er]{3} [aber]{2} [scho]{4} [nöch]{1} [bim]{5,6} [Abstiig]{7} [vom Ölbärg]{8-11} [gsii isch]{1}, [hät]{12} [di ganz]{13,14} [Schar]{15} [vo de Jünger]{16,17} [aagfange]{12}, [voll Fröid]{18} [Gott]{20,21} [mit luuter]{23} [Stimm]{22} [z lobe]{19} [für]{24} [all]{25} [di mächtige Tate]{28}, [wo]{26} [si gseh händ]{27},",
  "LUK.19.38": "[und händ grüeft]{1}: «[Gsägnet]{2} seig [de Chönig]{3,5}, [wo chunnt]{4} [im]{6} [Name]{7} [vom Herr]{8}! [Im]{9} [Himmel]{10} [Fride]{11} und{12} [Ehr]{13} [i]{14} [de Höchi]{15}!»",
- "LUK.19.39": "Und{1} [es paar]{2} [vo de Pharisäer]{3,4} [us]{5} [de Mängi]{6,7} [händ]{8} [zu ihm]{9,10} [gseit]{8}: «[Lehrer]{11}, [wiis]{12} [dini]{15} [Jünger]{13,14} [zrächt]{12}!»",
+ "LUK.19.39": "Und{1} [es paar]{2} [vo de Pharisäer]{3,4} [us]{5} [de Mängi]{6,7} [händ]{8} [zuen em]{9,10} [gseit]{8}: «[Lehrer]{11}, [wiis]{12} [dini]{15} [Jünger]{13,14} [zrächt]{12}!»",
  "LUK.19.40": "Und{1} [er hät gantwortet]{2} [und gseit]{3}: «[Ich säge]{4} [öi]{5}: [Wänn]{7} [die]{8} [schwiiged]{9}, [dänn schreied]{12} [d Stei]{10,11}.» ~6(" + RIGHT_G + ")",
  "LUK.19.41": "Und{1} [won]{2} [er nöcher choo isch]{3} und [d Stadt]{5,6} [gseh hät]{4}, [hät er]{7} [über]{8} [si]{9} [briegget]{7}",
  "LUK.19.42": "[und gseit]{1}: «[Wänn]{3} doch [au]{9} [du]{10} [a]{5} [däm]{8} [Tag]{6,7} [erchännt hettsch]{4}, [was]{11} [zum Fride füert]{12,13}! – [Jetzt]{14} [aber]{15} [isch es]{16} [vor]{17} [dine]{19} [Auge]{18} [verborge]{16}. ~2(" + RIGHT_G + ")",
  "LUK.19.43": "[Dänn]{1} [es chömed]{2} [Täg]{3} [über]{4} [dich]{5}, und{6} [dini]{10} [Fiind]{8,9} [wärded]{7} [en Wall]{11} [um dich]{12} [ufschütte]{7} und{13} [dich]{15} [iischlüüsse]{14} und{16} [dich]{18} [vo allne Siite]{19} [bedränge]{17},",
- "LUK.19.44": "und{1} [si wärded]{2} [dich]{3} und{4} [dini]{7} [Chind]{5,6} [i]{8} [dir]{9} [em Bode gliichmache]{2}, und{10} [si wärded]{12} [i]{16} [dir]{17} [kei]{11} [Stei]{13} [uf]{14} [em andere]{15} [laa]{12}, [wil]{18,19} du [d Ziit]{22,23} [vo dinere]{26} [Heimsuechig]{24,25} [nöd]{20} [erchännt häsch]{21}.»",
+ "LUK.19.44": "und{1} [si wärded]{2} [dich]{3} und{4} [dini]{7} [Chind]{5,6} [i]{8} [dir]{9} [em Bode gliichmache]{2}, und{10} [si wärded]{12} [i]{16} [dir]{17} [kein]{11} [Stei]{13} [uf]{14} [em andere]{15} [laa]{12}, [wil]{18,19} du [d Ziit]{22,23} [vo dinere]{26} [Heimsuechig]{24,25} [nöd]{20} [erchännt häsch]{21}.»",
  "LUK.19.45": "Und{1} [er isch]{2} [in]{3} [Tempel]{4,5} [ine gange]{2} [und hät aagfange]{6}, [d Händler]{8,9} [usezjage]{7},",
  "LUK.19.46": "[und hät]{1} [zu ine]{2} [gseit]{1}: «[Es staat gschribe]{3}: ‹[Mis]{8} [Huus]{6,7} [wird]{5} [es Huus]{9} [zum Bätte]{10} [sii]{5}.› [Ir]{11} [aber]{12} [händ]{14} [e Röiberhöli]{15,16} [drus]{13} [gmacht]{14}.» ~4(καί «und» leitet s Zitat ii; nöd eigens widergää)",
  "LUK.19.47": "Und{1} [er hät]{2,3} [jede Tag]{4-6} [im]{7,8} [Tempel]{9} [glehrt]{2,3}. [D Hoheprieschter]{10,12} und{13} [d Schriftglehrte]{14,15} [händ]{16} [aber]{11} [probiert]{16}, [en]{17} [umzbringe]{18}, [ebeso]{19} [di Füerende]{20,21} [vom Volk]{22,23},",
  "LUK.19.48": "und{1} [si händ]{3} [nöd]{2} [gfunde]{3}, [was]{4,5} [si sötted mache]{6}; [dänn]{9} [s ganz]{10} [Volk]{7,8} [hät]{11} [a sine Lippe]{12,13:idiom} [ghanget]{11}.",
  # ------------------------------------------------------------ Kapitel 20
  "LUK.20.1": "[Und es isch gsii]{1,2} [a]{3} [eim]{4} [vo dene Täg]{5,6}, [won]{7} [er]{8} [im]{11,12} [Tempel]{13} [s Volk]{9,10} [glehrt]{7} und{14} [s Evangelium verchündet hät]{15}: [D Hoheprieschter]{17,18} und{19} [d Schriftglehrte]{20,21} [sind]{16} [mit]{22} [de Ältischte]{23,24} [härechoo]{16}",
- "LUK.20.2": "und{1} [händ]{2} [zu ihm]{4,5} [gseit]{2}: «[Säg]{6} [öis]{7}: [Mit]{8} [was für ere]{9} [Vollmacht]{10} [machsch du]{12} [das]{11}? [Oder]{13} [wär]{14} [isch es]{15}, [wo]{16} [dir]{18} [die]{21} [Vollmacht]{19,20} [gää hät]{17}?» ~3(λέγοντες «sägend»; nöd eigens widergää)",
+ "LUK.20.2": "und{1} [händ]{2} [zuen em]{4,5} [gseit]{2}: «[Säg]{6} [öis]{7}: [Mit]{8} [was für ere]{9} [Vollmacht]{10} [machsch du]{12} [das]{11}? [Oder]{13} [wär]{14} [isch es]{15}, [wo]{16} [dir]{18} [die]{21} [Vollmacht]{19,20} [gää hät]{17}?» ~3(λέγοντες «sägend»; nöd eigens widergää)",
  "LUK.20.3": "Er [hät]{3} [aber]{2} [gantwortet]{1} und [zu ine]{4,5} [gseit]{3}: «[Au ich]{8} [fröge]{6} [öi]{7} [öppis]{9}, und{10} [säged]{11} [mir]{12}:",
  "LUK.20.4": "[Isch]{6} [d]{1} [Taufi]{2} [vom Johannes]{3} [vom]{4} [Himmel]{5} [gsii]{6} [oder]{7} [vo]{8} [Mänsche]{9}?»",
  "LUK.20.5": "[Si]{1} [händ]{3} [aber]{2} [mitenand]{4,5} [überleit]{3} [und gseit]{6}: «[Wänn]{8} [mir säged]{9}: ‹[Vom]{10} [Himmel]{11}›, [dänn seit er]{12}: ‹[Wieso]{13,14} [händ ir]{16} [em]{17} [nöd]{15} [glaubt]{16}?› ~7(" + RIGHT_G + ")",
@@ -407,11 +407,11 @@ GSW = {
  "LUK.20.47": "[wo]{1} [d Hüüser]{3,4} [vo de Witwe]{5,6} [uffrässed]{2} und{7} [zum Schii]{8} [lang]{9} [bätted]{10}. [Die]{11} [überchömed]{12} [es umso härters]{13} [Urteil]{14}.»",
  # ------------------------------------------------------------ Kapitel 21
  "LUK.21.1": "[Er hät]{1} [aber]{2} [ufegluegt]{1} [und hät]{3} [gseh]{3}, wie [d Riiche]{4,12} [iri]{11} [Gabe]{9,10} [i]{6} [de Opferstock]{7,8} [iigworfe händ]{5}.",
- "LUK.21.2": "[Da]{2} [hät er]{1} [e]{3} [armi]{5} [Witwe]{4} [gseh]{1}, wo [deet]{7} [zwei]{9} [Lepta]{8} [iigworfe hät]{6},",
+ "LUK.21.2": "[Da]{2} [hät er]{1} [en]{3} [armi]{5} [Witwe]{4} [gseh]{1}, wo [deet]{7} [zwei]{9} [Lepta]{8} [iigworfe hät]{6},",
  "LUK.21.3": "und{1} [hät gseit]{2}: «[Wahrhaftig]{3}, [ich säge]{4} [öi]{5}: [Die]{11} [armi]{10} [Witwe]{7-9} [hät]{14} [meh]{12} [iigworfe]{14} [als alli]{13}. ~6(" + RIGHT_G + ")",
  "LUK.21.4": "[Dänn]{2} [die]{3} [alli]{1} [händ]{8} [us]{4} [irem]{7} [Überfluss]{5,6} [zu]{9} [de Gabe]{10,11} [iigworfe]{8}; [aber]{13} [si]{12} [hät]{23} [us]{14} [irem]{17} [Mangel]{15,16} [de ganz]{18} [Läbesunderhalt]{19,20} [iigworfe]{23}, [wo]{21} [si ghaa hät]{22}.»",
  "LUK.21.5": "Und{1} [won]{3} [es paar]{2} [vom]{4,5} [Tempel]{6} [gseit händ]{3}, [dass]{7} er [mit schöne]{9} [Stei]{8} und{10} [Weihgschänk]{11} [gschmückt seig]{12}, [hät er gseit]{13}:",
- "LUK.21.6": "«[Das]{1}, [was]{2} [ir da gsehnd]{3} – [es chömed]{4} [Täg]{5}, [wo]{6,7} [kei]{8} [Stei]{10} [uf]{11} [em andere]{12} [bliibt]{9}, [wo]{13} [nöd]{14} [abbroche wird]{15}.»",
+ "LUK.21.6": "«[Das]{1}, [was]{2} [ir da gsehnd]{3} – [es chömed]{4} [Täg]{5}, [wo]{6,7} [kein]{8} [Stei]{10} [uf]{11} [em andere]{12} [bliibt]{9}, [wo]{13} [nöd]{14} [abbroche wird]{15}.»",
  "LUK.21.7": "[Si händ]{1} [en]{3} [aber]{2} [gfröget]{1}: «[Lehrer]{5}, [wänn]{6} [passiert]{9} [das]{8} [dänn]{7}, und{10} [was]{11} isch [s Zeiche]{12,13}, [wänn]{14} [das]{16} [söll]{15} [passiere]{17}?» ~4(λέγοντες «sägend»; nöd eigens widergää)",
  "LUK.21.8": "[Er]{1} [hät]{3} [aber]{2} [gseit]{3}: «[Passed uuf]{4}, [dass ir öi]{6} [nöd]{5} [i d Irri füere lönd]{6}! [Dänn]{8} [vili]{7} [chömed]{9} [i]{10} [mim]{13} [Name]{11,12} [und säged]{14}: ‹[Ich]{15} [bi s]{16}!›, und{17}: ‹[D Ziit]{18,19} [isch nöch]{20}!› [Laufed]{22} [ine]{24} [nöd]{21} [nache]{23}!",
  "LUK.21.9": "[Wänn]{1} [ir]{3} [aber]{2} [vo Chrieg]{4} und{5} [Ufständ]{6} [ghöred]{3}, [lönd öi]{8} [nöd]{7} [verschrecke]{8}! [Dänn]{10} [das]{11} [mues]{9} [zerscht]{13} [passiere]{12}, [aber]{14} [s Änd]{17,18} chunnt [nöd]{15} [grad]{16}.»",
@@ -420,10 +420,10 @@ GSW = {
  "LUK.21.12": "[Vor]{1} [all]{4} [däm]{3} [wärded si]{5} [aber]{2} [iri]{10} [Händ]{8,9} [a]{6} [öi]{7} [legge]{5} und{11} [öi verfolge]{12}; [si wärded öi]{13} [a]{14} [d Synagoge]{15,16} und{17} [i d Gfängnis]{18} [uslifere]{13}, und [ir wärded]{19} [vor]{20} [Chönig]{21} und{22} [Statthalter]{23} [gfüert]{19} [wäge]{24} [mim]{27} [Name]{25,26}.",
  "LUK.21.13": "[Das wird]{1} [für öi]{2} [zum]{3} [Züügnis]{4} [füere]{1}.",
  "LUK.21.14": "[Nämed öi]{1} [also]{2} [z Herze]{3-6}, öi [nöd]{7} [zum voruus Gedanke z mache]{8}, [wie ir öi verteidiged]{9};",
- "LUK.21.15": "[dänn]{2} [ich]{1} [gibe]{3} [öi]{4} [di richtige Wort]{5} und{6} [Wiisheit]{7}, [wo]{8} [alli]{14} [öii]{17} [Gägner]{15,16} [weder]{9} [chönd]{10} [standhalte]{11} [no]{12} [widerspräche]{13}.",
+ "LUK.21.15": "[dänn]{2} [ich]{1} [gib]{3} [öi]{4} [di richtige Wort]{5} und{6} [Wiisheit]{7}, [wo]{8} [alli]{14} [öii]{17} [Gägner]{15,16} [weder]{9} [chönd]{10} [standhalte]{11} [no]{12} [widerspräche]{13}.",
  "LUK.21.16": "[Ir wärded]{1} [aber]{2} [sogar]{3} [vo]{4} [Eltere]{5} und{6} [Brüeder]{7} und{8} [Verwandte]{9} und{10} [Fründ]{11} [usgliferet]{1}, und{12} [si wärded]{13} [es paar]{14} [vo öi]{15} [umbringe]{13},",
  "LUK.21.17": "und{1} [ir wärded]{2} [vo]{4} [allne]{5} [ghasst]{3} [sii]{2} [wäge]{6,7} [mim]{9} [Name]{8}.",
- "LUK.21.18": "Und{1} [kei]{7,8} [Haar]{2} [vo]{3} [öiem]{6} [Chopf]{4,5} [gaat verlore]{9}.",
+ "LUK.21.18": "Und{1} [keis]{7,8} [Haar]{2} [vo]{3} [öiem]{6} [Chopf]{4,5} [gaat verlore]{9}.",
  "LUK.21.19": "[Mit]{1} [öiem]{4} [Durehebe]{2,3} [gwünned]{5} [öies]{8} [Läbe]{6,7}!",
  "LUK.21.20": "[Wänn]{1} [ir]{3} [aber]{2} [Jerusalem]{7} [vo Heer]{5,6} [umzinglet]{4} [gsehnd]{3}, [dänn]{8} [merked]{9}, [dass]{10} [sini]{14} [Verwüeschtig]{12,13} [nöch]{11} [isch]{11}.",
  "LUK.21.21": "[Dänn]{1} [söled]{6} [die]{2} [z]{3} [Judäa]{4,5} [i]{7} [d Bärge]{8,9} [flüchte]{6}, und{10} [die]{11} [i]{12} [de Stadt]{13,14} [söled usegaa]{15}, und{16} [die]{17} [uf]{18} [em Land]{19,20} [söled]{22} [nöd]{21} [ine]{23,24} [gaa]{22};",
@@ -443,7 +443,7 @@ GSW = {
  "LUK.21.35": "[wie]{1} [e Falle]{2}. [Dänn]{4} [er chunnt]{3} [über]{5} [alli]{6}, [wo]{7} [uf]{9} [de ganze]{11} [Erde]{10,12,13} [wohned]{8}.",
  "LUK.21.36": "[Bliibed]{1} [aber]{2} [jederziit]{3-5} [wach]{1} [und bätted]{6}, [damit]{7} [ir d Chraft händ]{8}, [däm allem]{10,11} [z entchoo]{9}, [wo]{12} [söll]{13} [passiere]{14}, und{15} [vor]{17} [em Mänschesohn]{18-21} [z bestaa]{16}.»",
  "LUK.21.37": "[Er hät]{1,8} [aber]{2} [tagsüber]{3,4} [im]{5,6} [Tempel]{7} [glehrt]{1,8}; [aber]{10} [znacht]{9,11} [isch er usegange]{12} [und hät]{13} [uf]{14} [em]{15} [sogenannte]{17,18} [Ölbärg]{16,19} [übernachtet]{13}.",
- "LUK.21.38": "Und{1} [s ganz]{2,3} [Volk]{4} [isch]{5} [am Morge früe]{5} [zu]{6} [ihm]{7} [in]{8,9} [Tempel]{10} [choo]{5}, zum [em]{12} [zuelose]{11}.",
+ "LUK.21.38": "Und{1} [s ganz]{2,3} [Volk]{4} [isch]{5} [am Morge früe]{5} [zuen]{6} [em]{7} [in]{8,9} [Tempel]{10} [choo]{5}, zum [em]{12} [zuelose]{11}.",
 }
 
 # (Stelle, Zieltext, Art, griechisch, wörtlicher, weitere Möglichkeiten, Begründung)
@@ -600,10 +600,10 @@ DEC_GSW = [
  ("LUK.18.32", "de Heide", "traditional", "τοῖς ἔθνεσιν", None, ["de Völker"], "ἔθνη sind im jüdische Sprachgebruuch d Nichtjude; da sind d Römer gmeint."),
  ("LUK.18.35", "Es isch aber gsii", "literal", "Ἐγένετο δὲ", None, None, EGEN_GSW),
  ("LUK.18.37", "vo Nazaret", "adapted", "ὁ Ναζωραῖος", "de Nazoräer", None, None),
- ("LUK.18.42", "Du söllsch wider gseh", "adapted", "Ἀνάβλεψον", "Lueg wider", None, "D Mundart hät für «wider gseh» kei natürliche Befehlsform."),
+ ("LUK.18.42", "Du söllsch wider gseh", "adapted", "Ἀνάβλεψον", "Lueg wider", None, "D Mundart hät für «wider gseh» kein natürliche Befehlsform."),
  ("LUK.18.43", "d Ehr gää", "adapted", "δοξάζων", "verherrlichend", ["priise"], None),
  ("LUK.19.7", "gmotzt", "adapted", "διεγόγγυζον", "gmurret", ["gmuulet"], None),
- ("LUK.19.8", "gibe ich", "interpretive", "δίδωμι", None, ["wott ich gää"], "Präsens: e Entschluss («ab jetzt») oder e Gwohnet; meischt als Entschluss gläse."),
+ ("LUK.19.8", "gibe ich", "interpretive", "δίδωμι", None, ["wott ich gää"], "Präsens: en Entschluss («ab jetzt») oder e Gwohnet; meischt als Entschluss gläse."),
  ("LUK.19.9", "Rettig", "interpretive", "σωτηρία", None, ["Heil"], None),
  ("LUK.19.13", "Chnächt", "traditional", "δούλους", "Sklave", ["Diener"], None),
  ("LUK.19.13", "Mine", "literal", "μνᾶς", None, None, "E Mine isch e Rächnigsiiheit vo hundert Drachme gsii, öppe hundert Taglöhn."),
@@ -654,7 +654,7 @@ ALTS = [
    AUTO_G + " läsed 02 und 032 mit Zuesatz, 05 au, aber i anderer Wortstellig; 01 und 03 händ en im erfasste Wortluut nöd."]),
  ("VAR-SBLGNTAPP-LUK-018-028-02:R2", "LUK.18.28", "haben alles, was uns gehörte, verlassen", "haben alles verlassen",
   "händ alles, wo öis ghört hät, verlaa", "händ alles verlaa", "gering",
-  "«Wir haben alles verlassen und sind dir gefolgt» statt «das Unsere verlassend sind wir dir gefolgt».", "«Mir händ alles verlaa und sind dir nachegfolget» statt «s Eigete verlaa».",
+  "«Wir haben alles verlassen und sind dir gefolgt» statt «das Unsere verlassend sind wir dir gefolgt».", "«Mir händ alles verlaa und sind dir nachegfolget» statt «s Eigene verlaa».",
   {"R1": [("ἀφέντες τὰ ἴδια", "das Unsere verlassend", None)], "R2": [("ἀφήκαμεν πάντα καὶ", "wir haben alles verlassen und", "RP")]},
   {"R1": [("ἀφέντες τὰ ἴδια", "s Eigete verlaa", None)], "R2": [("ἀφήκαμεν πάντα καὶ", "mir händ alles verlaa und", "RP")]},
   ["R2 entspricht dem Wortlaut bei Markus und Matthäus ([[MRK.10.28]], [[MAT.19.27]]); Abschreiber haben Paralleltexte oft angeglichen. τὰ ἴδια ist eine Wendung, die Lukas auch sonst verwendet ([[ACT.4.32]]).",
@@ -788,9 +788,9 @@ UNITS = [
 ]
 UNITS_GSW = {
  "TU-LUK-018-001-043": ("Vom Bätte, vom Riichtum und de Wäg uf Jericho", "Mit zwei Gliichnis lehrt Jesus, wie me drahebt und demüetig bättet: E Witwe setzt sich gäge en ungrächte Richter dure, und en Zöllner, nöd en sälbschtgrächte Pharisäer, gaat grächtfertiget hei. Jesus nimmt d Chind aa. Eme riiche Maa rätet er, alles z verchaufe und ihm nachezfolge; Riichi chömed schwär is Riich vo Gott, aber bi Gott isch möglich, was bi Mänsche unmöglich isch. Er seit de Zwölf sis Liide und sini Uferstehig aa, si verstönd s nöd. Bi Jericho heilt er en Blinde, won en als Sohn vom David aarüeft."),
- "TU-LUK-018-001-008": ("D Witwe und de Richter", "E Witwe bittet en Richter, wo weder Gott fürchtet no uf Mänsche Rücksicht nimmt, immer wider um ires Rächt. Er git nach, damit si en nöd wiiter fertig macht. Jesus folgeret: Gott verschafft sine Userwählte, wo zu ihm schreied, erscht rächt und schnell Rächt. Aber findt de Mänschesohn, wänn er chunnt, de Glaube?"),
+ "TU-LUK-018-001-008": ("D Witwe und de Richter", "E Witwe bittet en Richter, wo weder Gott fürchtet no uf Mänsche Rücksicht nimmt, immer wider um ires Rächt. Er git nach, damit si en nöd wiiter fertig macht. Jesus folgeret: Gott verschafft sine Userwählte, wo zuen em schreied, erscht rächt und schnell Rächt. Aber findt de Mänschesohn, wänn er chunnt, de Glaube?"),
  "TU-LUK-018-009-014": ("De Pharisäer und de Zöllner", "Jesus verzellt s Gliichnis Lüüt, wo sich für grächt halted und anderi verachted. En Pharisäer dankt Gott, dass er nöd isch wie di andere, und zellt sini Frömmigkeit uuf. En Zöllner staat wiit wäg und bittet nur: «Gott, bis mir Sünder gnädig!» Dä gaat grächtfertiget hei, nöd säbe; dänn wär sich sälber erhöcht, wird ernidriget, und wär sich sälber ernidriget, wird erhöcht."),
- "TU-LUK-018-015-017": ("Jesus und d Chind", "Me bringt chliini Chind zu Jesus; d Jünger fahred d Lüüt aa. Jesus rüeft d Chind zu sich: Settige ghört s Riich vo Gott, und wär s nöd aanimmt wien es Chind, chunnt nöd ine."),
+ "TU-LUK-018-015-017": ("Jesus und d Chind", "Me bringt chliini Chind zu Jesus; d Jünger fahred d Lüüt aa. Jesus rüeft d Chind zu sich: Söttige ghört s Riich vo Gott, und wär s nöd aanimmt wien es Chind, chunnt nöd ine."),
  "TU-LUK-018-018-030": ("De riich Maa und de Lohn vo de Nachfolg", "En füerende Maa fröget, was er mües mache, damit er ewigs Läbe erbt. Er seit, er heb d Gebot vo Jugend aa ghalte; Jesus seit em, er söll alles verchaufe, de Arme gää und ihm nachefolge. De Maa wird truurig, dänn er isch sehr riich. Jesus seit, wie schwär Riichi is Riich vo Gott chömed; bi Gott aber isch möglich, was für Mänsche unmöglich isch. Wär wäge em Riich vo Gott verlaa hät, was em ghört hät, überchunnt jetzt vilfach zrugg und i de chömende Wältziit ewigs Läbe."),
  "TU-LUK-018-031-034": ("Aasag vo Liide und Uferstehig", "Uf em Wäg uf Jerusalem seit Jesus de Zwölf, dass am Mänschesohn erfüllt wird, was d Prophete gschribe händ: Er wird de Heide usgliferet, verspottet, misshandlet und umbracht und am dritte Tag uferstaa. D Jünger verstönd nüüt devo; s Wort bliibt ine verborge."),
  "TU-LUK-018-035-043": ("De Blind bi Jericho", "En blinde Bettler am Wäg bi Jericho rüeft Jesus als Sohn vom David um Erbarme aa und laat sich nöd zum Schwiige bringe. Jesus fröget, was er für en söll mache, und seit: «Du söllsch wider gseh! Din Glaube hät dich grettet.» De Maa gseht wider, folgt Jesus und git Gott d Ehr, und s ganz Volk lobt Gott."),
@@ -807,9 +807,9 @@ UNITS_GSW = {
  "TU-LUK-020-027-040": ("D Frag nach de Uferstehig", "Sadduzäer, wo d Uferstehig bestriited, fröged nach ere Frau, wo nachenand sibe Brüeder ghüratet hät: Wäm ghört si i de Uferstehig? Jesus antwortet: Die, wo zur chömende Wältziit ghöred, hürated nüme und chönd nüme sterbe; si sind wie d Ängel und Söhn vo Gott. Dass d Tote uferweckt wärded, zeigt scho de Mose bim Dornbusch, won er de Herr de Gott vom Abraham, vom Isaak und vom Jakob nännt; Gott isch en Gott vo de Läbige. Es paar Schriftglehrti lobed d Antwort; dänach traut sich niemer meh, en z fröge."),
  "TU-LUK-020-041-044": ("De Sohn und Herr vom David", "Jesus fröget, wie me cha säge, de Christus seig de Sohn vom David, wänn de David en im Psalm ([[PSA.110.1]]) sin Herr nännt."),
  "TU-LUK-020-045-047": ("Warnig vor de Schriftglehrte", "Vor em ganze Volk warnt Jesus sini Jünger vor Schriftglehrte, wo Aaseh und Ehreplätz sueched, Witwe um iri Hüüser bringed und zum Schii lang bätted. Si überchömed es umso härters Urteil."),
- "TU-LUK-021-001-038": ("D Gab vo de Witwe und d Red über di chömend Ziit", "E armi Witwe git mit zwei chliine Münze meh als alli Riiche, dänn si git alles, was si zum Läbe hät. Won es paar de Tempel bewunderet, seit Jesus aa, dass kei Stei uf em andere bliibt. Er warnt vor Verfüerer, seit Chrieg, Erdbebe, Hungersnöt und Verfolgige aa und verspricht de Verfolgte di richtige Wort und Wiisheit; mit Durehebe gwünned si ires Läbe. Jerusalem wird belageret und zertrampet. Dänn gschehnd Zeiche am Himmel, und de Mänschesohn chunnt i ere Wolche; di Sine söled ufluege, dänn iri Erlösig chunnt nöch. Jesus mahnt, wach z bliibe, und lehrt jede Tag im Tempel."),
- "TU-LUK-021-001-004": ("D Gab vo de Witwe", "Jesus gseht Riichi iri Gabe i de Opferstock werfe und e armi Witwe zwei Lepta. Er seit: Si hät meh iigworfe als alli; di andere händ vo irem Überfluss gää, si us irem Mangel ire ganz Läbesunderhalt."),
- "TU-LUK-021-005-019": ("S Änd vom Tempel, Verfüerig und Verfolgig", "Jesus seit aa, dass vom prächtige Tempel kei Stei uf em andere bliibt. Uf d Frag nach em Wänn und em Zeiche warnt er vor Verfüerer, wo i sim Name uftreted, und vor Angscht bi Chrieg: S Änd chunnt nöd grad. Völker und Riich wärded sich erhebe, Erdbebe, Hungersnöt, Süüche und Zeiche am Himmel chömed. Vorher aber wärded d Jünger verfolgt, usgliferet und vor Chönig gstellt; Jesus sälber git ine di richtige Wort und Wiisheit. Si wärded ghasst, es paar umbracht, aber kei Haar gaat verlore; mit Durehebe gwünned si ires Läbe."),
+ "TU-LUK-021-001-038": ("D Gab vo de Witwe und d Red über di chömend Ziit", "En armi Witwe git mit zwei chliine Münze meh als alli Riiche, dänn si git alles, was si zum Läbe hät. Won es paar de Tempel bewunderet, seit Jesus aa, dass kei Stei uf em andere bliibt. Er warnt vor Verfüerer, seit Chrieg, Erdbebe, Hungersnöt und Verfolgige aa und verspricht de Verfolgte di richtige Wort und Wiisheit; mit Durehebe gwünned si ires Läbe. Jerusalem wird belageret und zertrampet. Dänn gschehnd Zeiche am Himmel, und de Mänschesohn chunnt i ere Wolche; di Sine söled ufluege, dänn iri Erlösig chunnt nöch. Jesus mahnt, wach z bliibe, und lehrt jede Tag im Tempel."),
+ "TU-LUK-021-001-004": ("D Gab vo de Witwe", "Jesus gseht Riichi iri Gabe i de Opferstock werfe und en armi Witwe zwei Lepta. Er seit: Si hät meh iigworfe als alli; di andere händ vo irem Überfluss gää, si us irem Mangel ire ganz Läbesunderhalt."),
+ "TU-LUK-021-005-019": ("S Änd vom Tempel, Verfüerig und Verfolgig", "Jesus seit aa, dass vom prächtige Tempel kei Stei uf em andere bliibt. Uf d Frag nach em Wänn und em Zeiche warnt er vor Verfüerer, wo i sim Name uftreted, und vor Angscht bi Chrieg: S Änd chunnt nöd grad. Völker und Riich wärded sich erhebe, Erdbebe, Hungersnöt, Süüche und Zeiche am Himmel chömed. Vorher aber wärded d Jünger verfolgt, usgliferet und vor Chönig gstellt; Jesus sälber git ine di richtige Wort und Wiisheit. Si wärded ghasst, es paar umbracht, aber keis Haar gaat verlore; mit Durehebe gwünned si ires Läbe."),
  "TU-LUK-021-020-024": ("D Verwüeschtig vo Jerusalem", "Wänn Heer Jerusalem umzingled, isch sini Verwüeschtig nöch: Wär z Judäa isch, söll i d Bärge flüchte. Es sind Täg vom Strafgricht, grossi Not chunnt übers Land und Zorn über s Volk; vili falled oder wärded verschleppt, und Jerusalem wird vo de Völker zertrampet, bis d Ziite vo de Völker erfüllt sind."),
  "TU-LUK-021-025-028": ("S Choo vom Mänschesohn", "Zeiche a Sunne, Mond und Sterne und s Tose vom Meer mached de Völker Angscht; d Mächt vom Himmel wärded erschütteret. Dänn gseht me de Mänschesohn i ere Wolche mit Macht und grosser Herrlichkeit choo. Wänn das aafangt, söled sich d Jünger ufrichte, dänn iri Erlösig chunnt nöch."),
  "TU-LUK-021-029-033": ("S Gliichnis vom Fiigebaum", "Wie d Bäum, wo ustriibed, de Summer aazeiged, so zeiged die Ereignis, dass s Riich vo Gott nöch isch. Die Generation vergaat nöd, bis alles passiert; Himmel und Erde vergönd, d Wort vo Jesus aber nöd."),
@@ -839,14 +839,14 @@ NOTES_GSW = [
  ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im "
+  "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im "
   "Präsens; Passiv nu, wo s de Urtext bruucht (göttlichs Passiv)."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de "
-  "CNTR-Transkriptione, nöd uf eigeter Prüefig vo de Handschrifte."),
+  "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),
  ("De Lukas faat Abschnitt oft mit ἐγένετο «es isch gsii» aa; am Aafang vo me Abschnitt isch d Formle widergää, "
   "innerhalb nöd eigens. ὅτι vor direkter Red "
   "und λέγων/λέγοντες «sägend» näbed eme andere Verb vom Säge sind nöd eigens widergää."),
- ("Mundart hät kei Präteritum und kei Genitiv: d Vergangeheit staat im Perfekt, de Genitiv mit «vo» oder «em/de» (z. B. "
+ ("Mundart hät keis Präteritum und kein Genitiv: d Vergangeheit staat im Perfekt, de Genitiv mit «vo» oder «em/de» (z. B. "
   "«s Riich vo Gott», «de Sohn vom David»)."),
 ]
 
@@ -931,7 +931,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschiid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschiid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-LUK-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

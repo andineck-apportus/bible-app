@@ -216,7 +216,7 @@ GSW = {
  "MRK.14.34": "und{1} [seit]{2} [zu ine]{3}: «[Mini]{8} [Seel]{6,7} [isch]{5} [tüüf truurig]{4}, [bis in Tod]{9,10}. [Bliibed]{11} [da]{12} und{13} [bliibed wach]{14}!»",
  "MRK.14.35": "Und{1} [er isch]{2} [es Stückli]{3} [wiitergange]{2}, [isch]{4} [uf]{5} [de Bode]{6,7} [gfalle]{4} und{8} [hät bättet]{9}, [dass]{10} [d Stund]{17,18} [a]{15} [ihm]{16} [verbiigaat]{14}, [wänn]{11} s [mögli]{12} [isch]{13};",
  "MRK.14.36": "und{1} [er hät gseit]{2}: «[Abba]{3}, [Vatter]{4,5}, [alles]{6} isch [dir]{8} [mögli]{7}. [Nimm]{9} [dä]{12} [Bächer]{10,11} [vo]{13} [mir]{14} [wäg]{9}! [Aber]{15} [nöd]{16}, [was]{17} [ich]{18} [wott]{19}, [sondern]{20} [was]{21} [du]{22} wottsch.»",
- "MRK.14.37": "Und{1} [er chunnt]{2} und{3} [findet]{4} [si]{5} [am Schlafe]{6} und{7} [seit]{8} [zum Petrus]{9,10}: «[Simon]{11}, [schlafsch]{12}? [Häsch es]{14} [nöd]{13} [gschafft]{14}, [ei]{15} [Stund]{16} [wach z bliibe]{17}?",
+ "MRK.14.37": "Und{1} [er chunnt]{2} und{3} [findt]{4} [si]{5} [am Schlafe]{6} und{7} [seit]{8} [zum Petrus]{9,10}: «[Simon]{11}, [schlafsch]{12}? [Häsch es]{14} [nöd]{13} [gschafft]{14}, [ei]{15} [Stund]{16} [wach z bliibe]{17}?",
  "MRK.14.38": "[Bliibed wach]{1} und{2} [bätted]{3}, [damit]{4} [ir]{6} [nöd]{5} [i]{7} [Versuechig]{8} [chömed]{6}! [De]{9} [Geischt]{11} isch [zwar]{10} [willig]{12}, [s]{13} [Fleisch]{15} [aber]{14} [schwach]{16}.»",
  "MRK.14.39": "Und{1} [er isch]{3} [wider]{2} [wäggange]{3}, [hät bättet]{4} und [di gliiche]{5,6} [Wort]{7} [gseit]{8}.",
  "MRK.14.40": "Und{1} [won er]{3} [wider]{2} [choo isch]{3}, [hät er]{4} [si]{5} [am Schlafe]{6} [aatroffe]{4}; [iri]{9} [Auge]{10,11} [sind]{7} [nämli]{8} [ganz schwär gsii]{12}, und{13} [si händ]{15} [nöd]{14} [gwüsst]{15}, [was]{16} [si]{17} [em]{18} [söled antworte]{17}.",
@@ -272,7 +272,7 @@ GSW = {
  "MRK.15.17": "Und{1} [si leged]{2} [em]{3} [en Purpurmantel]{4} [aa]{2} und{5} [flächted]{8} [en Dornechranz]{9,10} und [setzed]{6} en [em]{7} [uuf]{6};",
  "MRK.15.18": "und{1} [si händ aagfange]{2}, [en]{4} [z grüesse]{3}: «[Mir grüessed dich]{5}, [Chönig]{6} [vo de Jude]{7,8}!»",
  "MRK.15.19": "Und{1} [si händ]{2} [en]{3} [mit eme Rohr]{6} [uf de]{4} [Chopf]{5} [gschlage]{2} und{7} [händ]{8} [en]{9} [aagspöit]{8}, und{10} [si sind]{11} [uf d Chnü]{12,13} [gange]{11} und [händ sich]{14} [vor ihm]{15} [verneigt]{14}.",
- "MRK.15.20": "Und{1} [wo]{2} [si]{3} [en]{4} [gnueg verspottet händ]{3}, [händ si]{5} [em]{6} [de Purpurmantel]{7,8} [abzoge]{5} und{9} [händ]{10} [em]{11} [sini eigete]{14,15} [Chleider]{12,13} [aagleit]{10}. Und{16} [si füered]{17} [en]{18} [use]{17}, [damit si]{19} [en]{21} [chrüüziged]{20}.",
+ "MRK.15.20": "Und{1} [wo]{2} [si]{3} [en]{4} [gnueg verspottet händ]{3}, [händ si]{5} [em]{6} [de Purpurmantel]{7,8} [abzoge]{5} und{9} [händ]{10} [em]{11} [sini eigene]{14,15} [Chleider]{12,13} [aagleit]{10}. Und{16} [si füered]{17} [en]{18} [use]{17}, [damit si]{19} [en]{21} [chrüüziged]{20}.",
  "MRK.15.21": "Und{1} [si zwinged]{2} [de Simon]{5} [vo Kyrene]{6}, [wo grad]{3} [vom]{8} [Fäld]{9} [chunnt]{7} [und verbiigaat]{3}, [dass er]{15} [sis]{19} [Chrüüz]{17,18} [treit]{16}. [Er]{4} isch [de Vatter]{10,11} [vom Alexander]{12} und{13} [vom Rufus]{14} gsii.",
  "MRK.15.22": "Und{1} [si bringed]{2} [en]{3} [a]{4} [de]{5} [Ort]{7} [Golgota]{6}, [das]{8} [heisst]{9} [übersetzt]{10} «[Schädelplatz]{11,12}».",
  "MRK.15.23": "Und{1} [si händ]{2} [em]{3} [Wii]{5} [mit Myrrhe drin]{4} [wele gää]{2}; [aber]{7} [er]{6} [hät en]{9} [nöd]{8} [gnoo]{9}.",
@@ -286,7 +286,7 @@ GSW = {
  "MRK.15.32": "[De Christus]{1,2}, [de Chönig]{3,4} [vo Israel]{5}, [söll]{6} [jetzt]{7} [vom]{8,9} [Chrüüz]{10} [abechoo]{6}, [damit]{11} [mir]{12} [s gsehnd]{12} und{13} [glaubed]{14}!» Und{15} [die]{16}, wo [mit]{18} [ihm]{19} [gchrüüziget worde sind]{17}, [händ]{20} [en]{21} [beschimpft]{20}.",
  "MRK.15.33": "Und{1} [wo]{2} [di sächst]{4} [Stund]{3} [choo isch]{2}, [isch es]{6} [im]{7} [ganze]{8,9} [Land]{10} [fiischter]{5} [worde]{6} [bis]{11} [zur nüünte]{13} [Stund]{12}.",
  "MRK.15.34": "Und{1} [i de]{2} [nüünte]{3} [Stund]{4} [hät]{5} [Jesus]{6,7} [mit luuter]{9} [Stimm]{8} [grüeft]{5}: «[Eloi]{10}, [Eloi]{11}, [lema]{12} [sabachthani]{13}?», [das]{14} [heisst]{15} [übersetzt]{16}: «[Min]{19} [Gott]{17,18}, [min]{22} [Gott]{20,21}, [für was]{23,24} [häsch du]{25} [mich]{26} [verlaa]{25}?»",
- "MRK.15.35": "Und{1} [es paar]{2} [vo dene, wo dabii gstande sind]{3,4}, [händ das ghört]{5} und [gseit]{6}: «[Lueged]{7}, [er rüeft]{9} [em Elija]{8}!»",
+ "MRK.15.35": "Und{1} [es paar]{2} [vo dene, wo dabii gstande sind]{3,4}, [händ das ghört]{5} und [gseit]{6}: «[Lueged]{7}, [er rüeft]{9} [de Elija]{8}!»",
  "MRK.15.36": "[Eine]{3} [isch]{1} [aber]{2} [anegrännt]{1}, [hät]{5} [en Schwamm]{6} [mit Essig]{7} [gfüllt]{5} und [en]{8} [uf es Rohr]{9} [gsteckt]{8}. Er [hät]{10} [em]{11} [z trinke gää]{10} [und gseit]{12}: «[Warted]{13}, [mir wänd luege]{14}, [öb]{15} [de Elija]{17} [chunnt]{16} [go]{18} [en]{19} [abenäh]{18}!» ~4(καί «und» oder «au» nach τις; nöd eigens widergää)",
  "MRK.15.37": "[Jesus]{1,3} [hät]{4} [aber]{2} [en luute]{6} [Schrei]{5} [usgstosse]{4} und [isch gstorbe]{7}.",
  "MRK.15.38": "Und{1} [de Vorhang]{2,3} [im Tempel]{4,5} [isch]{6} [in zwei Stuck]{7,8} [verrisse]{6}, [vo]{9} [obe]{10} [bis]{11} [unde]{12}.",
@@ -422,14 +422,14 @@ DEC_GSW = [
  ("MRK.14.48", "en Röiber", "interpretive", "λῃστὴν", None, ["en Bandit", "en Ufständische"], "λῃστής sind oft bewaffneti Bande oder Ufständischi gsii; s gliich Wort staat für di zwei Mitgchrüüzigte ([[MRK.15.27]])."),
  ("MRK.14.61", "de Christus", "traditional", "χριστὸς", None, ["de Messias", "de Gsalbet"], None),
  ("MRK.14.62", "Ich bi s", "interpretive", "Ἐγώ εἰμι", "Ich bi", None, "Als Antwort heisst ἐγώ εἰμι «ich bi s», also «ja». Di gliiche Wort stönd i de griechische Bible für Gott, wo sich vorstellt ([[EXO.3.14]]); öb de Markus das aaklinge laat, isch umstritte."),
- ("MRK.14.64", "Er heb de Tod verdient", "adapted", "ἔνοχον εἶναι θανάτου", "er seig schuldig vom Tod", None, "D Mundart hät kei Genitiv; de Sinn isch: er müess sterbe."),
+ ("MRK.14.64", "Er heb de Tod verdient", "adapted", "ἔνοχον εἶναι θανάτου", "er seig schuldig vom Tod", None, "D Mundart hät kein Genitiv; de Sinn isch: er müess sterbe."),
  ("MRK.14.70", "dini Sprach passt dezue", "literal", "ἡ λαλιά σου ὁμοιάζει", None, None, "Staat im Token-Text vom SBLGNT; WH, Treg und NA28 lönd s wäg (lueg d Alternative)."),
  ("MRK.14.71", "sich z verflueche", "interpretive", "ἀναθεματίζειν", None, ["en (Jesus) z verflueche"], "S Verb hät keis Objekt."),
  ("MRK.14.72", "er hät dra dänkt", "interpretive", "ἐπιβαλὼν", None, ["er isch in Träne usbroche"], "D Bedüütig vo ἐπιβαλών isch unsicher."),
  ("MRK.15.2", "Du seisch es", "literal", "Σὺ λέγεις", None, None, None),
  ("MRK.15.34", "Eloi, Eloi, lema sabachthani", "literal", "Ἐλωῒ ἐλωῒ λεμὰ σαβαχθάνι", None, None, "Aramäisch: ʾelāhî ʾelāhî lǝmā šǝbaqtanî, de Aafang vo [[PSA.22.1]]. De Markus übersetzt sälber."),
  ("MRK.15.34", "für was", "literal", "εἰς τί", "wozue", ["wieso"], "εἰς τί fröget nach em Zwäck."),
- ("MRK.15.39", "Sohn vo Gott", "interpretive", "υἱὸς θεοῦ", None, ["de Sohn vo Gott", "en Sohn vo Gott"], "Ohni Artikel: «en Sohn vo Gott» und «de Sohn vo Gott» sind beidi möglich. Im Ganze nimmt de Satz [[MRK.1.1]] und [[MRK.1.11]] uuf. «Sohn vo Gott» ohni Artikel laat beides offe (s Hochtüütsch hät «Sohn vo Gott»; d Mundart hät kei Genitiv); redaktionelle Entscheid."),
+ ("MRK.15.39", "Sohn vo Gott", "interpretive", "υἱὸς θεοῦ", None, ["de Sohn vo Gott", "en Sohn vo Gott"], "Ohni Artikel: «en Sohn vo Gott» und «de Sohn vo Gott» sind beidi möglich. Im Ganze nimmt de Satz [[MRK.1.1]] und [[MRK.1.11]] uuf. «Sohn vo Gott» ohni Artikel laat beides offe (s Hochtüütsch hät «Sohn vo Gott»; d Mundart hät kein Genitiv); redaktionelle Entscheid."),
  ("MRK.15.40", "d Maria vo Magdala", "interpretive", "Μαρία ἡ Μαγδαληνὴ", "d Maria, d Magdalenerin", ["d Maria Magdalena"], None),
  ("MRK.16.2", "am erschte Tag", "literal", "μιᾷ", None, None, "σάββατα heisst au «Wuche»."),
  ("MRK.16.8", "si händ nämli Angscht ghaa", "literal", "ἐφοβοῦντο γάρ", None, None, "I de CNTR-Transkriptione vo de Handschrifte 01 und 03 hört s Evangelium mit däm Satz uuf. Öb de Markus so hät wele schlüüsse, öb en ursprüngliche Schluss verlore gange isch oder öb s Wärch nöd fertig worde isch, isch umstritte."),
@@ -439,7 +439,7 @@ DEC_GSW = [
  ("MRK.14.4", "Für was isch die Verschwändig vom Salböl guet?", "adapted", "Εἰς τί ἡ ἀπώλεια αὕτη τοῦ μύρου γέγονεν", "Für was isch die Verschwändig vom Salböl gscheh?", None, "So fröget me i de Mundart nach em Sinn vo öppisem."),
  ("MRK.14.6", "öppis Guets", "adapted", "καλὸν ἔργον", "es guets Wärch", ["öppis Schöns"], "καλός heisst «guet» und «schön»; «es guets Wärch» seit me i de Mundart chuum."),
  ("MRK.14.18", "liferet mich uus", "adapted", "παραδώσει με", "wird mich uslifere", None, "Futur. D Mundart seit Künftigs mit em Präsens (gliich i [[MRK.14.27]], [[MRK.14.30]], [[MRK.14.31]], [[MRK.16.7]], [[MRK.16.17]]–[[MRK.16.18]]). I [[MRK.14.62]] bliibt «ir wärded … gseh», wil s Künftig deet betont isch und susch unklar wär."),
- ("MRK.14.21", "wo de Mänschesohn usliferet", "adapted", "διʼ οὗ ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται", "dur dä de Mänschesohn usgliferet wird", None, "Aktiv statt Passiv mit «dur»; s Uslifere vom Judas isch gmeint, kei göttlichs Passiv."),
+ ("MRK.14.21", "wo de Mänschesohn usliferet", "adapted", "διʼ οὗ ὁ υἱὸς τοῦ ἀνθρώπου παραδίδοται", "dur dä de Mänschesohn usgliferet wird", None, "Aktiv statt Passiv mit «dur»; s Uslifere vom Judas isch gmeint, keis göttlichs Passiv."),
  ("MRK.15.7", "Es hät aber eine gää, wo Barabbas gheisse hät", "adapted", "ἦν δὲ ὁ λεγόμενος Βαραββᾶς", "Es isch aber de sogenannt Barabbas gsii", None, "D Mundart stellt e neui Person mit «es hät … gää» vor (wie [[MRK.12.20]])."),
  ("MRK.15.41", "händ für en gsorgt", "interpretive", "διηκόνουν αὐτῷ", "händ em dienet", ["händ en underschtützt"], "διακονέω heisst «diene, versorge», au mit Gäld und Ässe."),
  ("MRK.16.11", "dass si en gseh hät", "adapted", "ἐθεάθη ὑπʼ αὐτῆς", "dass er vo ire gseh worde seig", None, "Passiv mit Täter (ὑπʼ αὐτῆς) im Aktiv widergää."),
@@ -494,7 +494,7 @@ ALTS = [
   ["Di beide Wörter gsehnd sich im Schriftbild ähnlich; «händ gschlage» glättet di ungwöhnlich Wändig.",
    "Nach de automatische Zueornig läsed 01, 02, 03 und 04 ἔλαβον; 05 und 032 händ ἐλάμβανον, en anderi Form vom gliiche Verb. ἔβαλλον händ di druckte Usgabe KJTR, RP und Stephanus."]),
  ("VAR-SBLGNTAPP-MRK-014-068-02:R2", "MRK.14.68", "Vorhof; und ein Hahn krähte.", "Vorhof.", "Vorhof gange; und en Güggel hät gchräht.", "Vorhof gange.", "mittel",
-  "Ohne den ersten Hahnenschrei hat das «zum zweiten Mal» in [[MRK.14.72]] keinen Bezug im Text.", "Ohni de erscht Güggelschrei hät s «zum zweite Mal» i [[MRK.14.72]] kei Bezug im Text.",
+  "Ohne den ersten Hahnenschrei hat das «zum zweiten Mal» in [[MRK.14.72]] keinen Bezug im Text.", "Ohni de erscht Güggelschrei hät s «zum zweite Mal» i [[MRK.14.72]] kein Bezug im Text.",
   {"R1": [("καὶ ἀλέκτωρ ἐφώνησεν", "und ein Hahn krähte", None)], "R2": [("–", "(fehlt)", "ohne Hahnenschrei")]},
   {"R1": [("καὶ ἀλέκτωρ ἐφώνησεν", "und en Güggel hät gchräht", None)], "R2": [("–", "(fehlt)", "ohni Güggelschrei")]},
   ["Der Satz kann ergänzt worden sein, damit das «zum zweiten Mal» ([[MRK.14.72]]) einen ersten Hahnenschrei hat; er kann auch weggelassen worden sein, um an die anderen Evangelien anzugleichen, die nur einen Hahnenschrei kennen.",
@@ -520,13 +520,13 @@ ALTS = [
  ("VAR-SBLGNTAPP-MRK-015-027-01:R2", "MRK.15.27", "zu seiner Linken.", "zu seiner Linken. [28] Und die Schrift wurde erfüllt, die sagt: «Und er wurde zu den Gesetzlosen gerechnet.»",
   "linggs vo ihm.", "linggs vo ihm. [28] Und d Schrift isch erfüllt worde, wo seit: «Und er isch zu de Gsetzlose zellt worde.»", "bedeutsam",
   "Mit dem Zusatz steht ein eigener Vers 15,28, der die Kreuzigung zwischen zwei Räubern als Erfüllung von [[ISA.53.12]] deutet. Im SBLGNT fehlt der Vers; deshalb hat [[MRK.15.28]] hier keinen Text.",
-  "Mit em Zuesatz staat en eigete Vers 15,28, wo d Chrüüzigig zwüsche zwei Röiber als Erfüllig vo [[ISA.53.12]] düütet. Im SBLGNT fehlt de Vers; drum hät [[MRK.15.28]] da kei Text.",
+  "Mit em Zuesatz staat en eigene Vers 15,28, wo d Chrüüzigig zwüsche zwei Röiber als Erfüllig vo [[ISA.53.12]] düütet. Im SBLGNT fehlt de Vers; drum hät [[MRK.15.28]] da kein Text.",
   {"R1": [("αὐτοῦ", "(ohne Vers 28)", None)], "R2": [("Καὶ ἐπληρώθη ἡ γραφὴ ἡ λέγουσα, Καὶ μετὰ ἀνόμων ἐλογίσθη", "Und die Schrift wurde erfüllt, die sagt: Und er wurde zu den Gesetzlosen gerechnet.", "Vers 28")]},
   {"R1": [("αὐτοῦ", "(ohni Vers 28)", None)], "R2": [("Καὶ ἐπληρώθη ἡ γραφὴ ἡ λέγουσα, Καὶ μετὰ ἀνόμων ἐλογίσθη", "Und d Schrift isch erfüllt worde, wo seit: Und er isch zu de Gsetzlose zellt worde.", "Vers 28")]},
   ["Dasselbe Jesajawort zitiert Jesus in [[LUK.22.37]]; von dort kann es als Deutung hierher gelangt sein.",
    "In den CNTR-Transkriptionen von 01, 02, 03, 04 und 05 fehlt Vers 28 (die automatische Zuordnung führt diese Handschriften bei R1); bei 032 ist die Stelle nicht erhalten, 059 hat hier R1 mit teils beschädigtem bzw. ergänztem Wortlaut. Die gedruckten Ausgaben, die den Vers enthalten, führen ihn als eigenen Vers; die Kollation zu 15,27 erfasst ihn deshalb nicht."],
   ["S gliich Jesajawort zitiert Jesus i [[LUK.22.37]]; vo deet cha s als Düütig da ane choo sii.",
-   "I de CNTR-Transkriptione vo 01, 02, 03, 04 und 05 fehlt de Vers 28; bi 032 isch d Stell nöd erhalte. Di druckte Usgabe mit em Vers füered en als eigete Vers; d Kollation zu 15,27 erfasst en drum nöd."]),
+   "I de CNTR-Transkriptione vo 01, 02, 03, 04 und 05 fehlt de Vers 28; bi 032 isch d Stell nöd erhalte. Di druckte Usgabe mit em Vers füered en als eigene Vers; d Kollation zu 15,27 erfasst en drum nöd."]),
  ("VAR-SBLGNTAPP-MRK-015-034-03:R2", "MRK.15.34", "lema", "lama", "lema", "lama", "gering",
   "Andere Umschrift des Fragewortes «wozu».", "En anderi Umschrift vom Fragewort «für was».",
   {"R1": [("λεμὰ", "lema", "aramäische Form")], "R2": [("λαμὰ", "lama", None)], "R3": [("λιμὰ", "lima", None)]},
@@ -623,7 +623,7 @@ UNITS_GSW = {
  "TU-MRK-014-012-021": ("Vorbereitig vom Passamahl und Aasag vo de Usliferig", "Zwei Jünger finded de Ruum, wie s Jesus gseit hät. Bim Ässe seit Jesus, dass eine, wo mit ihm isst, en wird uslifere; de Wäg vom Mänschesohn entspricht de Schrift, aber wehe däm Mänsch, won en usliferet."),
  "TU-MRK-014-022-025": ("Brot und Bächer", "Jesus git s Brot als sin Liib und de Bächer als sis Bluet vom Bund, wo für vili vergosse wird, und luegt voruus uf s nöi Trinke im Riich vo Gott."),
  "TU-MRK-014-026-031": ("Aasag vo de Flucht und de Verleugnig", "Uf em Wäg zum Ölberg seit Jesus mit [[ZEC.13.7]] voruus, dass alli z Fall chömed, und verspricht, ine nach de Uferweckig uf Galiläa voruszgaa. De Petrus beteuret sini Tröii; Jesus seit em sini drüfach Verleugnig aa."),
- "TU-MRK-014-032-042": ("Getsemani", "Jesus bättet i Todesangscht, de Bächer söll a ihm verbii gaa, und git sich doch em Wille vom Vatter häre. Drümal findet er d Jünger am Schlafe; dänn isch d Stund vo de Usliferig da."),
+ "TU-MRK-014-032-042": ("Getsemani", "Jesus bättet i Todesangscht, de Bächer söll a ihm verbii gaa, und git sich doch em Wille vom Vatter häre. Drümal findt er d Jünger am Schlafe; dänn isch d Stund vo de Usliferig da."),
  "TU-MRK-014-043-052": ("D Gfangenahm", "De Judas chunnt mit ere bewaffnete Mängi und git s abgmacht Zeiche, en Kuss. Jesus wird packt und gseht drin d Schrifte erfüllt; alli Jünger flüchted, en junge Maa sogar blutt."),
  "TU-MRK-014-053-065": ("Vor em Hohe Rat", "Falschi Züüge widerspräched enand. Uf d Frag vom Hoheprieschter bekännt Jesus, er seig de Christus, und redt vom Mänschesohn zur Rächte vo de Macht. De Rat verurteilt en wäge Läschterig zum Tod; me verspottet und schlaat en."),
  "TU-MRK-014-066-072": ("De Petrus verleugnet Jesus", "Im Hof wird de Petrus drümal als Aahänger vo Jesus erchännt und strittet s immer heftiger ab. Wo de Güggel zum zweite Mal chräht, erinneret er sich as Wort vo Jesus und briegget."),
@@ -664,11 +664,11 @@ NOTES_GSW = [
  ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Näme mit Artikel («Jesus», «de Petrus»); Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv («s Riich vo Gott»); "
+  "Näme mit Artikel («Jesus», «de Petrus»); Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv («s Riich vo Gott»); "
   "«öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de Urtext bruucht (göttlichs Passiv)."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de "
-  "CNTR-Transkriptione, nöd uf eigeter Prüefig vo de Handschrifte."),
- ("[[MRK.15.28]] staat nöd im SBLGNT und hät drum da kei Text; de Vers staat als Alternative bi [[MRK.15.27]]."),
+  "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),
+ ("[[MRK.15.28]] staat nöd im SBLGNT und hät drum da kein Text; de Vers staat als Alternative bi [[MRK.15.27]]."),
  ("Markusschlüss: De SBLGNT druckt nach [[MRK.16.8]] i Doppelklammere ⟦ ⟧ de chürzer Schluss (in 16,8) und de länger Schluss "
   "[[MRK.16.9]]–[[MRK.16.20]]. Beidi sind übersetzt, wil si im Text stönd; d Klammere zeiged, dass es spöteri Ergänzige sind. "
   "I de CNTR-Transkriptione vo 01 und 03 hört s Evangelium mit 16,8 uuf."),
@@ -744,7 +744,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-MRK-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

@@ -102,7 +102,7 @@ REFLECTIONS = [
      "question_de": "Was müsste sich ändern, wenn jeder auf das achtet, was den anderen dient?",
      "note_de": "«Jeder achte nicht nur auf das Eigene, sondern jeder auch auf das der anderen» ([[PHP.2.4]]).",
      "gsw": {"question_de": "Was müessti sich ändere, wänn jede uf das luegt, was de andere dient?",
-             "note_de": "«Jede söll nöd nur uf s Eigete luege, sondern jede au uf das vo de andere» ([[PHP.2.4]])."}},
+             "note_de": "«Jede söll nöd nur uf s Eigene luege, sondern jede au uf das vo de andere» ([[PHP.2.4]])."}},
     {"id": "REFL-PHP-0017", "subject": "TU-PHP-002-001-011", "order": 2,
      "question_de": "Was bedeutet es, an Gottgleichheit nicht festzuhalten wie an einer Beute?",
      "note_de": "Christus «hielt es nicht für ein Beutestück, Gott gleich zu sein», sondern entäusserte sich ([[PHP.2.6-PHP.2.7]]).",

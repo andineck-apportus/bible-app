@@ -148,7 +148,7 @@ GSW = {
  "MAT.2.2": "und [händ gfröget]{1}: «[Wo]{2} [isch]{3} [de]{4} [nöigebore]{5} [Chönig]{6} [vo de Jude]{7,8}? [Mir händ]{9} [nämli]{10} [sin]{11} [Stern]{12,13} [gseh]{9} [ufgaa]{14-16}, und{17} [jetzt sind mer choo]{18}, [damit mer öis]{19} [vor ihm]{20} [niderwerfed]{19}.»",
  "MAT.2.3": "[Wo]{1} [de Chönig]{3,4} [Herodes]{5} [aber]{2} [das ghört hät]{1}, [isch er verschrocke]{6}, und{7} [ganz]{8} [Jerusalem]{9} [mit]{10} [ihm]{11}.",
  "MAT.2.4": "Und{1} [er hät]{2} [alli]{3} [Hoheprieschter]{4,5} und{6} [Schriftglehrti]{7} [vom Volk]{8,9} [zämegrüeft]{2} und [hät]{10} [si]{11,12} [gfröget]{10}, [wo]{13} [de Christus]{14,15} [söll gebore wärde]{16}.",
- "MAT.2.5": "[Si]{1} [aber]{2} [händ]{3} [zu ihm]{4} [gseit]{3}: «[Z]{5} [Betlehem]{6} [in Judäa]{7,8}; [dänn]{10} [so]{9} [staat]{11} [bim]{12,13} [Prophet]{14} [gschribe]{11}:",
+ "MAT.2.5": "[Si]{1} [aber]{2} [händ]{3} [zuen em]{4} [gseit]{3}: «[Z]{5} [Betlehem]{6} [in Judäa]{7,8}; [dänn]{10} [so]{9} [staat]{11} [bim]{12,13} [Prophet]{14} [gschribe]{11}:",
  "MAT.2.6": "‹[Und]{1} [du]{2}, [Betlehem]{3}, [Land]{4} [Juda]{5}, [du bisch]{8} [überhaupt nöd]{6} [di chliinscht]{7} [under]{9} [de Fürschte]{10,11} [vo Juda]{12}; [dänn]{15} [us]{13} [dir]{14} [chunnt]{16} [en Herrscher]{17} [use]{16}, [wo]{18} [mis]{22} [Volk]{20,21} [Israel]{23,24} [hüetet]{19}.›»",
  "MAT.2.7": "[Dänn]{1} [hät]{4} [de Herodes]{2} [d Sterndüüter]{5,6} [heimlich]{3} [zu sich grüeft]{4} und [hät]{7} [si]{8,9} [genau usgfröget]{7}, [wänn]{10,11} [de]{12} [Stern]{14} [erschine isch]{13}.",
  "MAT.2.8": "Und{1} [er hät]{2} [si]{3} [uf]{4} [Betlehem]{5} [gschickt]{2} und [gseit]{6}: «[Gönd]{7} und [forsched]{8} [genau]{9} [nach]{10} [em Chind]{11,12}; [und sobald]{13,14} [ir]{15} [s gfunde händ]{15}, [gänd]{16} [mir]{17} [Bscheid]{16}, [damit]{18} [au ich]{19} [cha]{21} [choo]{20} und [mich]{21} [vor ihm]{22} [niderwerfe]{21}.»",
@@ -331,12 +331,12 @@ DEC_GSW = [
  ("MAT.1.18", "Ursprung", "interpretive", "γένεσις", None, ["Geburt", "Entstehig"],
   "Gliich wie i [[MAT.1.1]]. D Läsart γέννησις «Geburt» staat als Alternative."),
  ("MAT.1.18", "verlobt gsii", "literal", "μνηστευθείσης", None, None,
-  "D Verlobig isch rächtlich scho e Ehe gsii; s Zämeläbe isch erscht spöter choo. Drum heisst de Josef «ire Maa» und d Maria «dini Frau». S griechisch Partizip isch als eigete Satz widergää."),
+  "D Verlobig isch rächtlich scho en Ehe gsii; s Zämeläbe isch erscht spöter choo. Drum heisst de Josef «ire Maa» und d Maria «dini Frau». S griechisch Partizip isch als eigene Satz widergää."),
  ("MAT.1.18", "schwanger isch", "adapted", "ἐν γαστρὶ ἔχουσα", "im Buuch hät", None, "Feschti griechischi Wändig für «schwanger sii»."),
  ("MAT.1.18", "vo Heiligem Geischt", "literal", "ἐκ πνεύματος ἁγίου", None, ["vom Heilige Geischt"],
   "Grundentscheid: πνεῦμα ἅγιον: mit Artikel im Griechische «de Heilig Geischt», ohni Artikel wie im Urtext «Heilige Geischt» (z. B. «mit Heiligem Geischt», «voll Heiligem Geischt»); als Subjekt bliibt de Artikel, damit de Satz läsbar bliibt (Entscheid Andi Neck 2026-11-24). Da ohni Artikel, ebenso [[MAT.1.20]], [[MAT.3.11]]; mit Artikel [[MAT.12.32]], [[MAT.28.19]]. D Ussag «vo Heiligem Geischt» staat im Satz jetzt bim «schwanger», wo si hiighört, und isch nüme mit eme Komma abgsetzt."),
  ("MAT.1.19", "grächt", "interpretive", "δίκαιος", None, ["fromm"],
-  "Grundentscheid: δίκαιος «grächt», δικαιοσύνη «Grächtigkeit». Öb de Josef sich trännt, wil er grächt isch, oder öb er als Grächte d Maria wott schone, laat de Text offe; drum stönd di zwei Partizip als eigete Satz ohni «drum»."),
+  "Grundentscheid: δίκαιος «grächt», δικαιοσύνη «Grächtigkeit». Öb de Josef sich trännt, wil er grächt isch, oder öb er als Grächte d Maria wott schone, laat de Text offe; drum stönd di zwei Partizip als eigene Satz ohni «drum»."),
  ("MAT.1.19", "sich heimlich vo ire z tränne", "adapted", "λάθρᾳ ἀπολῦσαι αὐτήν", "si heimlich z entlaa", ["sich vo ire scheide"],
   "ἀπολύω isch bim Matthäus s Wort für d Scheidig ([[MAT.5.31]]–[[MAT.5.32]], [[MAT.19.3]])."),
  ("MAT.1.20", "lueg", "traditional", "ἰδοὺ", "lueg emal", ["da", "uf eimal"],
@@ -368,7 +368,7 @@ DEC_GSW = [
  ("MAT.2.7", "Dänn", "traditional", "Τότε", None, ["Da"],
   "Grundentscheid fürs ganz Evangelium: erzählends τότε «dänn» (90-mal)."),
  ("MAT.2.12", "händ si d Wiisig überchoo", "interpretive", "χρηματισθέντες", None, ["sind gwarnt worde"],
-  "χρηματίζω im Passiv: e (göttlichi) Wiisig überchoo. Ebeso [[MAT.2.22]]. S Partizip isch als eigete Satz widergää."),
+  "χρηματίζω im Passiv: e (göttlichi) Wiisig überchoo. Ebeso [[MAT.2.22]]. S Partizip isch als eigene Satz widergää."),
  ("MAT.2.12", "zruggzoge", "literal", "ἀνεχώρησαν", None, ["zrugggange"],
   "Vorschlag fürs ganz Evangelium: ἀναχωρέω «sich zruggzieh» (10-mal), oft s Uswiiche vor Gfahr."),
  ("MAT.2.16", "für dumm verchauft händ", "adapted", "ἐνεπαίχθη ὑπὸ τῶν μάγων", "isch vo de Sterndüüter verspottet worde", ["aagloge händ"],
@@ -382,7 +382,7 @@ DEC_GSW = [
  ("MAT.2.20", "as Läbe händ wele", "adapted", "ζητοῦντες τὴν ψυχὴν", "d Seel gsuecht händ", None,
   "Hebräisch prägti Wändig; erinneret a [[EXO.4.19]] (Mose)."),
  ("MAT.2.23", "Me wird em Nazoräer säge", "interpretive", "ὅτι Ναζωραῖος κληθήσεται", "Er wird Nazoräer gnännt wärde", ["dass me em Nazoräer seit"],
-  "Es Prophetewort mit däm Wortlaut git s im Alte Teschtament nöd. Erklärt wird s über nēṣer «Schoss» ([[ISA.11.1]]), über nāzîr «Nasiräer» ([[JDG.13.5]]) oder über de schlächt Ruef vo Nazaret ([[JHN.1.46]]). Aktiv mit «me» statt Passiv."),
+  "Es Prophetewort mit däm Wortlaut git s im Alte Teschtament nöd. Erchlärt wird s über nēṣer «Schoss» ([[ISA.11.1]]), über nāzîr «Nasiräer» ([[JDG.13.5]]) oder über de schlächt Ruef vo Nazaret ([[JHN.1.46]]). Aktiv mit «me» statt Passiv."),
  ('MAT.1.16', 'und de Josef isch de Maa vo de Maria gsii', 'adapted', 'τὸν ἄνδρα Μαρίας', 'vom Josef, vom Maa vo de Maria', None, 'D Apposition isch als eigete Satzteil widergää, damit de Satz zämehängend fliesst (Satzbau-Entscheid Andi Neck 2026-11-24); «de Josef isch … gsii» isch ergänzt.'),
  ('MAT.1.20', 'd Maria als dini Frau zu dir z näh', 'adapted', 'παραλαβεῖν Μαρίαν τὴν γυναῖκά σου', 'd Maria, dini Frau, zu dir z näh', None, '«als» statt eme Iischub mit Kommas (Satzbau-Entscheid Andi Neck 2026-11-24); de Sinn bliibt.'),
 ]
@@ -411,7 +411,7 @@ ALTS = [
      "Ἀσάφ kann ein Schreibversehen sein, eine schon in Vorlagen vorgefundene Form oder eine bewusste Anspielung auf den "
      "Psalmdichter (vgl. Amos in [[MAT.1.10]]).",
      "Laut der automatischen Zuordnung lesen 01, 03 und 04 Ἀσάφ, 032 Ἀσά; 05 hat hier eine Lücke."],
-    ["Ἀσά cha e Aagliichig a de Chönigsname i de Chönigsbüecher und de Chronik sii ([[1KI.15.9]], [[1CH.3.10]]). Ἀσάφ chan "
+    ["Ἀσά chan en Aagliichig a de Chönigsname i de Chönigsbüecher und de Chronik sii ([[1KI.15.9]], [[1CH.3.10]]). Ἀσάφ chan "
      "en Schriibfähler sii, e Form, wo scho i Vorlage gstande isch, oder e bewussti Aaspilig uf de Psalmdichter (vgl. Amos "
      "i [[MAT.1.10]]).",
      "Nach de automatische Zueornig läsed 01, 03 und 04 Ἀσάφ, 032 Ἀσά; 05 hät da e Lucke."])
@@ -426,7 +426,7 @@ ALTS = [
   {"R1": [("Ἀμώς, Ἀμώς", "Amos, Amos", "WH, Treg, NA28")], "R2": [("Ἀμών, Ἀμών", "Amon, Amon", "NIV, RP")]},
   ["Ἀμών kann eine Angleichung an den Königsnamen in den Königsbüchern und der Chronik sein ([[2KI.21.18]], [[1CH.3.14]]). Ἀμώς kann ein Hör- oder Schreibversehen sein, eine schon in Vorlagen vorgefundene Form oder eine Anspielung auf den Propheten (vgl. Asaf in [[MAT.1.7]]).",
    "Laut der automatischen Zuordnung lesen 01, 03 und 04 Ἀμώς, 032 Ἀμών; 05 hat hier eine Lücke."],
-  ["Ἀμών cha e Aagliichig a de Chönigsname i de Chönigsbüecher und de Chronik sii. Ἀμώς chan en Hör- oder Schriibfähler sii, e Form, wo scho i Vorlage gstande isch, oder en Aaspilig uf de Prophet.",
+  ["Ἀμών chan en Aagliichig a de Chönigsname i de Chönigsbüecher und de Chronik sii. Ἀμώς chan en Hör- oder Schriibfähler sii, e Form, wo scho i Vorlage gstande isch, oder en Aaspilig uf de Prophet.",
    "Nach de automatische Zueornig läsed 01, 03 und 04 Ἀμώς, 032 Ἀμών; 05 hät da e Lucke."]),
  ("VAR-SBLGNTAPP-MAT-001-018-01:R2", "MAT.1.18", "Mit dem Ursprung Jesu Christi", "Mit dem Ursprung des Christus",
   "Mit em Ursprung vo Jesus Christus", "Mit em Ursprung vom Christus", "gering",
@@ -437,7 +437,7 @@ ALTS = [
   ["Die kürzere Form schliesst an «bis zum Christus» in [[MAT.1.17]] an; «Jesus» kann aus [[MAT.1.1]] ergänzt sein. Ebenso kann das Wort ausgefallen sein: In den Handschriften stehen beide Namen als Kürzel (ΙΥ ΧΥ) nebeneinander.",
    "Die automatische Zuordnung führt 01, 03, 04 und 032 bei der Auslassung. Das stimmt mit den CNTR-Transkriptionen nicht überein: Danach lesen 01 und 04 Ἰησοῦ χριστοῦ, 03 umgestellt χριστοῦ Ἰησοῦ und 032 nur Ἰησοῦ (ohne «Christus»). Demnach hat keine dieser Handschriften die Lesart von Treg; die automatische Zuordnung ist hier unsicher. 05 hat eine Lücke."],
   ["Di chürzer Form schlüüsst a «bis zum Christus» i [[MAT.1.17]] aa; «Jesus» cha us [[MAT.1.1]] ergänzt sii. Oder s Wort isch usgfalle: I de Handschrifte stönd beidi Näme als Chürzel näbenand.",
-   "D automatisch Zueornig füert 01, 03, 04 und 032 bi de Uslassig. Das stimmt mit de CNTR-Transkriptione nöd überii: Nach dene läsed 01 und 04 Ἰησοῦ χριστοῦ, 03 umgstellt χριστοῦ Ἰησοῦ und 032 nur Ἰησοῦ. Kei vo dene Handschrifte hät also d Läsart vom Treg; d Zueornig isch da unsicher. 05 hät e Lucke."]),
+   "D automatisch Zueornig füert 01, 03, 04 und 032 bi de Uslassig. Das stimmt mit de CNTR-Transkriptione nöd überii: Nach dene läsed 01 und 04 Ἰησοῦ χριστοῦ, 03 umgstellt χριστοῦ Ἰησοῦ und 032 nur Ἰησοῦ. Keini vo dene Handschrifte hät also d Läsart vom Treg; d Zueornig isch da unsicher. 05 hät e Lucke."]),
  ("VAR-SBLGNTAPP-MAT-001-018-02:R2", "MAT.1.18", "Mit dem Ursprung", "Mit der Geburt", "Mit em Ursprung", "Mit de Geburt", "gering",
   "γέννησις heisst eindeutig «Geburt»; γένεσις («Ursprung») knüpft an [[MAT.1.1]] an.",
   "γέννησις heisst eidüütig «Geburt»; γένεσις («Ursprung») knüpft a [[MAT.1.1]] aa.",
@@ -572,9 +572,9 @@ NOTES_GSW = [
  ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de "
-  "CNTR-Transkriptione, nöd uf eigeter Prüefig vo de Handschrifte. I [[MAT.1.18]] und [[MAT.2.17]] widerspricht d "
+  "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte. I [[MAT.1.18]] und [[MAT.2.17]] widerspricht d "
   "automatisch Zueornig de Transkriptione; d Alternative säged das."),
- ("Eigeti Formulierig, direkt us em Griechische (SBLGNT); nöd us ere veröffentlichte Mundart-Bible. Einheitlichi Begriff "
+ ("Eigeni Formulierig, direkt us em Griechische (SBLGNT); nöd us ere veröffentlichte Mundart-Bible. Einheitlichi Begriff "
   "fürs ganz Matthäusevangelium: Χριστός «Christus», ἰδού «lueg», τότε «dänn», «Hoheprieschter», «Schriftglehrti», "
   "«de Heilig Geischt» (mit Artikel wie im Griechische, ohni Artikel «Heilige Geischt»), d Erfüllungsformle «damit sich erfüllt, was … dur de Prophet gseit worde isch:»."),
  ("Einheitlich fürs Matthäusevangelium: προσκυνέω «sich (vor em) niderwärfe» («aabätte» nu für Gott). Neu feschtgleit "
@@ -585,8 +585,8 @@ NOTES_GSW = [
   "(«de Sohn vom David»). Im Stammbaum «isch de Vatter vo … worde» für ἐγέννησεν, wil «zeuge» im Züritüütsch "
   "ungwöhnlich isch."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
-  "Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
-  "Urtext bruucht (göttlichs Passiv) oder kei Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
+  "Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de "
+  "Urtext bruucht (göttlichs Passiv) oder kein Täter nännt; Aktiv mit «me», wo s natürlicher isch."),
 ]
 
 
@@ -662,7 +662,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-MAT-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

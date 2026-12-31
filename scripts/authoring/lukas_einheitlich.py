@@ -53,12 +53,16 @@ die indirekte Rede (Konjunktiv «er heb»). Der Imperativ von «haa» heisst abe
 Apostroph in englischen Buchtiteln («The Preface to Luke's Gospel») und Datensatz-IDs im Text («FIND-LUK-0008» als Wort
 «FIND»); Regelvorschläge in der Rückmeldung vom 2026-11-21.
 """
+import functools
+import json
 import os
+import pathlib
 import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import mundart  # noqa: E402  (scripts/mundart.py)
+import refs  # noqa: E402
 
 DATUM = "2026-10-26"
 GRUND = "Vereinheitlichung Lukas 2026-10-26"
@@ -84,7 +88,7 @@ EGEN_GSW = ("Erzählformle ἐγένετο («es isch gsii») nach em Vorbild vo
             "en Abschnitt aafangt, isch si widergää – καὶ ἐγένετο «Und es isch gsii», ἐγένετο δέ «Es isch aber gsii», wie i "
             "[[LUK.11.1]] (" + _marken(ABSCHNITTSBEGINN) + "). Innerhalb vom Abschnitt, wo si nume de nächscht Schritt "
             "aahänkt, isch si nöd eigens widergää, wil si de Satz deet nur schwärfällig macht (" + _marken(INNERHALB) + "). "
-            "Wo ἐγένετο es eigets Verb isch («isch worde», «isch choo», «isch gsii», «hät s gää»), isch es eso übersetzt.")
+            "Wo ἐγένετο es eiges Verb isch («isch worde», «isch choo», «isch gsii», «hät s gää»), isch es eso übersetzt.")
 EGEN_SKIP_DE = "ἐγένετο «es geschah»: Erzählformel innerhalb des Abschnitts; nicht eigens wiedergegeben"
 EGEN_SKIP_GSW = "ἐγένετο «es isch gsii»: Erzählformle innerhalb vom Abschnitt; nöd eigens widergää"
 
@@ -131,7 +135,7 @@ MUNDART = {
     "dar", "daarstelle": "darstelle", "daarstellig": "darstellig", "daarstellt": "darstellt", "daarzstelle":
     "darzstelle", "daate": "date", "einzaal": "einzahl", "zaal": "zahl", "zaale": "zahle", "zaalt": "zahlt",
     "zaalzeiche": "zahlzeiche", "meerzaal": "mehrzahl", "värszaale": "värszahle", "erchläärt": "erchlärt",
-    "erkläärig": "erklärig", "erkläärige": "erklärige", "erfaart": "erfahrt", "faarplan": "fahrplan", "himmelfaart":
+    "erkläärig": "erchlärig", "erkläärige": "erchlärige", "erfaart": "erfahrt", "faarplan": "fahrplan", "himmelfaart":
     "himmelfahrt", "widerfaare": "widerfahre", "gfaar": "gfahr", "fleet": "fleht", "frööge": "fröge", "fääled":
     "fehled", "fäälentwicklige": "fehlentwicklige", "fääler": "fehler", "verfäält": "verfehlt", "gleerte": "glehrte",
     "gläägeheit": "glägeheit", "gnaad": "gnad", "graabe": "grabe", "groosszügig": "grosszügig", "gseend": "gsehnd",
@@ -168,7 +172,7 @@ MUNDART = {
     "königspaläscht": "chönigspalascht", "königspalääscht": "chönigspalascht", "königswürde": "chönigswürde",
     "königswürdi": "chönigswürdi", "dreikönigstag": "dreichönigstag", "gottesknächt": "gotteschnächt", "diräkter":
     "direkter", "diräkts": "direkts", "indiräkt": "indirekt", "drüümal": "drümal", "sölled": "söled", "welles":
-    "weles", "sigid": "seiged", "chöntsch": "chönntsch", "kein": "kei", "dem": "däm", "achtzää": "achtzäh", "achzää":
+    "weles", "sigid": "seiged", "chöntsch": "chönntsch", "dem": "däm", "achtzää": "achtzäh", "achzää":
     "achtzäh", "drizää": "drizäh", "föifzää": "füfzäh", "nüünzää": "nüünzäh", "siebezää": "sibezäh", "dezueggää":
     "dezuegää", "mitggää": "mitgää", "zruggzale": "zruggzahle", "heuchler": "hüüchler", "aposchtelgschicht":
     "apostelgschicht", "jaarhundert": "jahrhundert", "jaarzähnt": "jahrzähnt", "tämpelbezirk": "tempelbezirk",
@@ -189,7 +193,7 @@ MUNDART = {
     "treui": "tröii", "niedrigi": "nidrigi", "niedrigkeit": "nidrigkeit",
     "gliederig": "gliderig", "gliederigsbild": "gliderigsbild", "siebezäh": "sibezäh", "siebetägig": "sibetägig",
     "siebetägige": "sibetägige", "underschid": "underschiid", "unterschid": "underschiid", "abschid": "abschiid",
-    "abschidsred": "abschiidsred", "erkläärige": "erklärige", "erkläärig": "erklärig", "stärn": "stern",
+    "abschidsred": "abschiidsred", "erkläärige": "erchlärige", "erkläärig": "erchlärig", "stärn": "stern",
     "stärne": "sterne", "abegchnüület": "abegchnület", "chnüület": "chnület", "umchehrig": "umkehrig",
     "umchehr": "umkehr", "krüüzti": "gchrüüzti", "chrüzigig": "chrüüzigig",
     "überiicho": "überiichoo", "umcho": "umchoo", "inezcho": "inezchoo", "entcho": "entchoo", "ender": "eher",
@@ -237,7 +241,7 @@ def _flach(x):
 # Imperativ «häb» (von «haa») in festen Wendungen; scripts/mundart.py meldet «häb» als Konjunktiv (-> «heb»).
 # Auszeichnungsfest ([Häb]{3} [kei Angscht]{4,5}). Dazu englische Buchtitel mit Genitiv-Apostroph («Luke's Gospel»), die
 # das Apostroph-Muster (Regel 1.11) sonst meldet.
-FEHLALARM = re.compile(r"\b([Hh])äb(?=(?:\]\{[^}]*\})?\s+\[?(?:kei|keis|keini|Erbarme|Geduld|Sorg|Acht|Vertroue|Muet)\b)")
+FEHLALARM = re.compile(r"\b([Hh])äb(?=(?:\]\{[^}]*\})?\s+\[?(?:kei|kein|keis|keini|Erbarme|Geduld|Sorg|Acht|Vertroue|Muet)\b)")
 FEHLALARM_TITEL = re.compile(r"\b(Luke|Mark|Matthew|John)['’]s (?=Gospel\b)")
 # Datensatz-IDs im Text (FIND-LUK-0008): «FIND» ist kein Mundartwort (Wortliste: «find» -> «fiind»).
 FEHLALARM_ID = re.compile(r"\b[A-Z]{2,}(?:-[A-Z0-9]+)+\b")
@@ -247,11 +251,30 @@ def _ohne_fehlalarm(t):
     return FEHLALARM_ID.sub("", FEHLALARM_TITEL.sub(r"\1s ", FEHLALARM.sub(r"\1aa", t)))
 
 
+@functools.lru_cache(maxsize=None)
+def _feste_namen():
+    """{Buch: Einträge aus `begriffe` (texte_daten/<BUCH>/buch.json), die in beiden Sprachen gleich lauten und in MUNDART stehen}."""
+    out = {}
+    for p in (pathlib.Path(__file__).resolve().parent / "texte_daten").glob("*/buch.json"):
+        out[p.parent.name] = {b["gsw"] for b in json.loads(p.read_text(encoding="utf-8")).get("begriffe", [])
+                              if b.get("gsw") and b["gsw"] == b.get("de") and b["gsw"].lower() in MUNDART}
+    return out
+
+
+def _namen_fuer(wo):
+    """Feste Namen des Buchs, dessen Kürzel in wo steht («1CH 2 Text», «TU-1CH-002-042-055»); nennt wo kein Buch, die aller Bücher."""
+    codes = set(re.findall(r"(?<![A-Z0-9])(?:[1-3][A-Z]{2}|[A-Z]{3})(?![A-Z0-9])", wo)) & refs.CODES
+    return {n for b, namen in _feste_namen().items() if not codes or b in codes for n in namen}
+
+
 def pruefe_mundart(texte, wo, streng=True):
     """Bricht ab, wenn ein Mundart-Text eine abgelöste Form der Lukas-Liste (MUNDART) oder – mit streng (Vorgabe) – einen
-    Fund von scripts/mundart.py (docs/ZUERITUEUETSCH.md) enthält. Ausgenommen sind die Fehlalarme in FEHLALARM."""
+    Fund von scripts/mundart.py (docs/ZUERITUEUETSCH.md) enthält. Ausgenommen sind die Fehlalarme in FEHLALARM und, nur
+    für die Liste MUNDART, feste Namen des Buchs in genau dieser Schreibung: Der Mann «Schaaf» ([[1CH.2.47]], [[1CH.2.49]])
+    ist kein falsch geschriebenes «Schaf». Die Tiere mit «aa» fallen in jenem Buch darum nicht mehr auf."""
     texte = list(_flach(list(texte)))
-    alt = sorted({f"{w} -> {MUNDART[w.lower()]}" for t in texte for w in _WORT.findall(t) if w.lower() in MUNDART})
+    namen = _namen_fuer(wo)
+    alt = sorted({f"{w} -> {MUNDART[w.lower()]}" for t in texte for w in _WORT.findall(t) if w.lower() in MUNDART and w not in namen})
     funde = sorted({f"{g} -> {neu} [{regel}]" for t in texte
                     for g, regel, neu in mundart.pruefe(_ohne_fehlalarm(t))}) if streng else []
     if alt or funde:

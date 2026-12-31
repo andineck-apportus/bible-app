@@ -168,10 +168,10 @@ GSW = {
  "PHP.1.29": "[Dänn]{1} [öi]{2} [isch]{3} [es]{4} [für]{5} [Christus]{6} [gschänkt worde]{3}: [nöd]{7} [nur]{8} [a]{10} [ihn]{11} [z glaube]{9,12}, [sondern]{13} [au]{14} [für]{16} [ihn]{17} [z liide]{15,18},",
  "PHP.1.30": "[wil ir]{4} [de gliich]{1,2} [Kampf]{3} [kämpfed]{4}, [wo]{5} [ir]{6} [a]{7} [mir]{8} [gseh händ]{6} und{9} [jetzt]{10} [vo]{12} [mir]{13} [ghöred]{11}.",
  # ------------------------------------------------------------ Kapitel 2
- "PHP.2.1": "[Wänn s]{1} [also]{3} [irgend e]{2} [Ermuetigig]{4} [in]{5} [Christus]{6} [git]{1}, [wänn]{7} [irgend en]{8} [Trost]{9} [vo de Liebi]{10}, [wänn]{11} [irgend e]{12} [Gmeinschaft]{13} [vom Geischt]{14}, [wänn]{15} [irgend]{16} [Herzlichkeit]{17} und{18} [Erbarme]{19},",
+ "PHP.2.1": "[Wänn s]{1} [also]{3} [irgend en]{2} [Ermuetigig]{4} [in]{5} [Christus]{6} [git]{1}, [wänn]{7} [irgend en]{8} [Trost]{9} [vo de Liebi]{10}, [wänn]{11} [irgend e]{12} [Gmeinschaft]{13} [vom Geischt]{14}, [wänn]{15} [irgend]{16} [Herzlichkeit]{17} und{18} [Erbarme]{19},",
  "PHP.2.2": "[dänn mached]{1} [mini]{2} [Fröid]{3,4} [vollkomme]{1}: [dass]{5} [ir]{8} [s Gliiche]{6,7} [dänked]{8}, [di gliich]{9,10} [Liebi]{11} [händ]{12}, [einmüetig]{13} [uf eis]{14,15} [uus sind]{16}.",
  "PHP.2.3": "[Mached nüüt]{1} [us]{2} [Eigenutz]{3} [und au nöd]{4} [us]{5} [Ruemsucht]{6}, [sondern]{7} [halted]{11} [i]{8} [Demuet]{9} [enand]{10} [für wichtiger]{12} [als öi sälber]{13};",
- "PHP.2.4": "[jede]{4} [söll]{5} [nöd]{1} nur [uf s]{2} [Eigete]{3} [luege]{5}, [sondern]{6} [jede]{10} [au]{7} [uf das]{8} [vo de andere]{9}.",
+ "PHP.2.4": "[jede]{4} [söll]{5} [nöd]{1} nur [uf s]{2} [Eigene]{3} [luege]{5}, [sondern]{6} [jede]{10} [au]{7} [uf das]{8} [vo de andere]{9}.",
  "PHP.2.5": "[Händ]{2} [die]{1} [Gsinnig]{2} [under]{3} [öi]{4}, [wo]{5} [au]{6} [i]{7} [Christus Jesus]{8,9} gsii isch:",
  "PHP.2.6": "[Er]{1} [isch]{5} [i]{2} [de Gstalt]{3} [vo Gott]{4} [gsii]{5} und [hät]{8} [es]{9} [nöd]{6} [für e Büüt]{7} [ghalte]{8}, [Gott]{12} [gliich]{11} [z sii]{10},",
  "PHP.2.7": "[sondern]{1} [er hät]{3} [sich sälber]{2} [leer gmacht]{3}, [hät]{6} [d Gstalt]{4} [vomene Sklav]{5} [aagnoo]{6} [und isch]{10} [de Mänsche]{9} [gliich]{7,8} [worde]{10}. Und{11} [won er]{13} [im Usgseh]{12} [wien]{14} [en Mänsch]{15} [gsii isch]{13},",
@@ -187,8 +187,8 @@ GSW = {
  "PHP.2.17": "[Aber]{1} [au wänn]{2,3} [ich als Trankopfer usgschüttet wird]{4} [über]{5} [em]{6} [Opfer]{7} und{8} [Gottesdienscht]{9} [vo öiem]{12} [Glaube]{10,11}, [fröie ich mich]{13} und{14} [fröi mich mit]{15} [öi]{17} [allne]{16}.",
  "PHP.2.18": "[Fröied]{6} [öi]{6} [aber]{2} [au]{4} [ir]{5} [gnau so]{1,3} und{7} [fröied öi mit]{8} [mir]{9}!",
  "PHP.2.19": "[Ich hoffe]{1} [aber]{2} [im]{3} [Herr]{4} Jesus{5}, [de Timotheus]{6} [bald]{7} [zu öi]{9} [z schicke]{8}, [damit]{10} [au ich]{11} [Muet überchume]{12}, [wänn ich erfahre]{13}, [wie s um öi staat]{14-16}.",
- "PHP.2.20": "Dänn{2} [ich han]{3} [kei]{1} [Gliichgsinnte]{4}, [wo]{5} [sich]{10} [so ufrichtig]{6} [um]{7,8} [öi]{9} [kümmeret]{10};",
- "PHP.2.21": "dänn{3} [alli]{1,2} [sueched]{6} [ires Eigete]{4,5}, [nöd]{7} [das]{8}, [wo Jesus Christus ghört]{9,10}.",
+ "PHP.2.20": "Dänn{2} [ich han]{3} [kein]{1} [Gliichgsinnte]{4}, [wo]{5} [sich]{10} [so ufrichtig]{6} [um]{7,8} [öi]{9} [kümmeret]{10};",
+ "PHP.2.21": "dänn{3} [alli]{1,2} [sueched]{6} [ires Eigene]{4,5}, [nöd]{7} [das]{8}, [wo Jesus Christus ghört]{9,10}.",
  "PHP.2.22": "[Ir känned]{5} [aber]{2} [sini]{4} [Bewährig]{1,3}: [dass]{6} er [wien]{7} [es Chind]{9} [em Vatter]{8} [mit]{10} [mir]{11} [für]{13} [s]{14} [Evangelium]{15} [dient hät]{12}.",
  "PHP.2.23": "[Ich hoffe]{4} [also]{3}, [dä]{1} [grad]{12} [z schicke]{5}, [sobald]{6,7} [ich gseh]{8}, [wie s um mich staat]{9-11}. ~2(μέν bereitet de Gägesatz zu [[PHP.2.24]] vor; nöd eigens widergää)",
  "PHP.2.24": "[Ich vertraue]{1} [aber]{2} [im]{3} [Herr]{4} druf, [dass]{5} [au]{6} [ich sälber]{7} [bald]{8} [chume]{9}.",
@@ -196,7 +196,7 @@ GSW = {
  "PHP.2.26": "[dänn]{1} [er hät]{3} [Sehnsucht ghaa]{2} [nach öi]{5} [allne]{4} und{6} [isch ganz unruehig gsii]{7}, [wil]{8} [ir ghört händ]{9}, [dass]{10} [er chrank gsii isch]{11}.",
  "PHP.2.27": "[Er isch]{3} [ja]{2} [au]{1} [chrank gsii]{3}, [nöch]{4} [am Tod]{5}. [Aber]{6} [Gott]{7,8} [hät sich]{9} [über en]{10} [erbarmet]{9}, [und]{13} [nöd]{11} [nur]{14} [über en]{12}, [sondern]{15} [au]{16} [über mich]{17}, [damit]{18} [ich]{23} [nöd]{19} [Truur]{20} [uf]{21} [Truur]{22} [han]{23}.",
  "PHP.2.28": "[Drum]{2} [schicke ich]{3} [en]{4} [umso schneller]{1}, [damit]{5} [ir öi]{9} [fröied]{9}, [wänn ir]{6} [en]{7} [wider]{8} [gsehnd]{6}, [und ich]{10} [weniger Chummer]{11} [han]{12}.",
- "PHP.2.29": "[Nämed]{1} [en]{3} [also]{2} [uf]{1} [im]{4} [Herr]{5} [mit]{6} [ganzer]{7} [Fröid]{8}, und{9} [händ]{13} [settigi]{10,11} [in Ehre]{12};",
+ "PHP.2.29": "[Nämed]{1} [en]{3} [also]{2} [uf]{1} [im]{4} [Herr]{5} [mit]{6} [ganzer]{7} [Fröid]{8}, und{9} [händ]{13} [söttigi]{10,11} [in Ehre]{12};",
  "PHP.2.30": "[dänn]{1} [er isch]{8} [wäge]{2} [em]{3} [Wärch]{4} [vo Christus]{5} [bis a]{6} [de Tod]{7} [anechoo]{8} [und hät]{9} [sis Läbe]{10,11} [ufs Spil gsetzt]{9}, [damit er]{12} [ersetzt]{13}, [was]{14} [öi]{15} [bim]{17} [Dienscht]{20} [für]{18} [mich]{19} [no gfehlt hät]{16}.",
  # ------------------------------------------------------------ Kapitel 3
  "PHP.3.1": "[Im Übrige]{1,2}, [mini]{4} [Brüeder und Schwöschtere]{3}: [Fröied öi]{5} [im]{6} [Herr]{7}! [Mir]{12} isch es [zwar]{13} [nöd]{14} [lästig]{15}, [öi]{11} [s Gliiche]{8,9} [z schriibe]{10}, [öi]{16} [aber]{17} [git s Sicherheit]{18}.",
@@ -312,7 +312,7 @@ DEC_GSW = [
  ("PHP.1.17", "Eigenutz", "interpretive", "ἐριθείας", None, ["Rivalität", "Parteigeischt", "Ehrgiiz"], "ἐριθεία meint sälbschtsüchtigs Strebe, oft mit Parteibildig; gliich i [[PHP.2.3]]."),
  ("PHP.1.19", "Rettig", "interpretive", "σωτηρίαν", None, ["Befreiig", "Heil"], "De Wortluut nimmt [[JOB.13.16]] (griechischi Fassig) uuf. Gmeint cha d Freilassig us de Haft sii oder di ändgültig Rettig vor Gott; de nächscht Vers («dur s Läbe oder dur de Tod») redt eher für s Zweite."),
  ("PHP.1.20", "Freimuet", "literal", "παρρησίᾳ", None, ["Offeheit", "Unerschrockeheit"], "παρρησία isch s freie, offene Rede ohni Angscht, ursprünglich s Rächt vom Bürger i de Volksversammlig."),
- ("PHP.1.21", "s Läbe Christus", "literal", "τὸ ζῆν Χριστὸς", None, ["mis Läbe ghört Christus"], "De churz Satz hät kei Verb. Wörtlich bhalte, damit d Spannig zwüsche «Läbe» und «Sterbe» bliibt; gmeint isch, dass Christus Inhalt und Ziil vom Läbe isch."),
+ ("PHP.1.21", "s Läbe Christus", "literal", "τὸ ζῆν Χριστὸς", None, ["mis Läbe ghört Christus"], "De churz Satz hät keis Verb. Wörtlich bhalte, damit d Spannig zwüsche «Läbe» und «Sterbe» bliibt; gmeint isch, dass Christus Inhalt und Ziil vom Läbe isch."),
  ("PHP.1.22", "Fleisch", "literal", "σαρκί", None, ["Körper", "irdische Läbe"], "σάρξ staat da nöd für Sünd, sondern für s liiblich, irdisch Läbe."),
  ("PHP.1.22", "weiss ich", "interpretive", "γνωρίζω", "mache ich bekannt", ["säge ich"], "γνωρίζω heisst suscht «bekannt mache»; da wahrschiinli: Ich cha s nöd säge."),
  ("PHP.1.23", "ufzbräche", "literal", "ἀναλῦσαι", "ufzlöse", ["z sterbe"], "ἀναλύειν heisst losbinde, s Lager abbräche, es Schiff losmache; es Bild für s Sterbe."),
@@ -321,10 +321,10 @@ DEC_GSW = [
  ("PHP.2.1", "Gmeinschaft", "literal", "κοινωνία πνεύματος", None, ["Teilhab am Geischt"], "De Genitiv cha d Gmeinschaft meine, wo de Geischt schafft, oder d Teilhab am Geischt."),
  ("PHP.2.2", "s Gliiche dänked", "literal", "τὸ αὐτὸ φρονῆτε", None, ["gliich gsinnt sind", "uf s Gliiche uus sind"], "φρονεῖν (dänke, gsinnt sii, uf öppis uus sii) isch es Leitwort vom Brief (vgl. [[PHP.2.5]], [[PHP.3.15]], [[PHP.4.2]]). Es meint nöd di gliich Meinig, sondern di gliich Usrichtig."),
  ("PHP.2.3", "Demuet", "literal", "ταπεινοφροσύνῃ", None, ["Bescheideheit"], "I de griechische Umwält meischt abwärtend (d Haltig vo de Nidrige); im früene Chrischtetum ufgwärtet. Vgl. [[PHP.2.8]]: Christus «hät sich ernidriget»."),
- ("PHP.2.5", "wo au i Christus Jesus gsii isch", "interpretive", "ὃ καὶ ἐν Χριστῷ Ἰησοῦ", "wo au i Christus Jesus", ["wie s sich für die ghört, wo i Christus Jesus sind"], "De Nebesatz hät kei Verb. Ergänzt me «gsii isch», isch Christus Vorbild; ergänzt me «sich ghört», isch d Gmeinschaft «in Christus» de Massstab. Beides wird vertrete."),
+ ("PHP.2.5", "wo au i Christus Jesus gsii isch", "interpretive", "ὃ καὶ ἐν Χριστῷ Ἰησοῦ", "wo au i Christus Jesus", ["wie s sich für die ghört, wo i Christus Jesus sind"], "De Nebesatz hät keis Verb. Ergänzt me «gsii isch», isch Christus Vorbild; ergänzt me «sich ghört», isch d Gmeinschaft «in Christus» de Massstab. Beides wird vertrete."),
  ("PHP.2.6", "Gstalt", "literal", "μορφῇ", None, ["Wäse", "Daseinswiis"], "μορφή isch d Gstalt, i dere öppis erschiint und isch. De Hymnus stellt «Gstalt vo Gott» und «Gstalt vo me Sklav» ([[PHP.2.7]]) gägenand."),
  ("PHP.2.6", "für e Büüt", "interpretive", "ἁρπαγμὸν", "für en Ruub", ["für öppis, won er a sich riisse müesst", "für öppis, won er fescht- oder usnütze müesst"], "ἁρπαγμός isch suscht chuum belegt. Drei Deutige: öppis, won er unrächtmässig zersch rouben müesst; öppis, won er mit Gwalt feschthebt; oder es Vorrächt, wo me zum eigene Vorteil usnützt. Di letscht wird hüt oft vertrete; «Büüt» laat d Frag offe."),
- ("PHP.2.7", "leer gmacht", "literal", "ἐκένωσεν", None, ["entüüsseret", "uf alles verzichtet"], "κενόω heisst «leer mache». Uf was Christus verzichtet hät, seit de Text nöd; di nächschte Partizip (hät aagnoo, isch gliich worde) erkläred s als Aanaa vo de Sklavegstalt."),
+ ("PHP.2.7", "leer gmacht", "literal", "ἐκένωσεν", None, ["entüüsseret", "uf alles verzichtet"], "κενόω heisst «leer mache». Uf was Christus verzichtet hät, seit de Text nöd; di nächschte Partizip (hät aagnoo, isch gliich worde) erchläred s als Aanaa vo de Sklavegstalt."),
  ("PHP.2.7", "vomene Sklav", "literal", "δούλου", None, ["vomene Chnächt", "vomene Diener"], "Da bewusst «Sklav»: De Gägesatz zur «Gstalt vo Gott» isch schroff; de Sklav isch rächtlos gsii, de Chrüüztod ([[PHP.2.8]]) e Sklavestraf."),
  ("PHP.2.9", "über alles erhöht", "interpretive", "ὑπερύψωσεν", "überhöht", ["höch erhöht", "ufs Höchscht erhöht"], "S zämegsetzt Verb (ὑπέρ + ὑψόω) steigeret; es cha di höchscht Stellig oder d Erhöhig über alles bezeichne."),
  ("PHP.2.11", "de Herr", "literal", "κύριος", None, ["Herr (als Gottesname)"], "[[PHP.2.10-PHP.2.11]] nämed [[ISA.45.23]] uuf, wo Gott seit: «Mir wird sich jedes Chnü böige.» κύριος staat i de griechische Bible für de Gottesname; de Hymnus leit Jesus so de Name vo Gott bi."),
@@ -348,14 +348,14 @@ DEC_GSW = [
  ("PHP.3.21", "armselige", "adapted", "ταπεινώσεως", "vo de Nidrigkeit", ["vergängliche"], "Wörtlich «Liib vo öisere Nidrigkeit» und «Liib vo sinere Herrlichkeit»; als Eigeschaftswörter widergää."),
  ("PHP.4.1", "Siegerchranz", "interpretive", "στέφανός", "Chranz", ["Chroone", "Ehrechranz"], "στέφανος isch de Chranz vom Sieger im Wettkampf oder de Feschtchranz, kei Königschroone."),
  ("PHP.4.3", "Gfährte", "interpretive", "σύζυγε", "Jochgenoss", ["Syzygus (als Name)", "Mitarbeiter"], "σύζυγος heisst «eine, wo mit im Joch gaat». Wär gmeint isch, weiss me nöd; es paar läsed s Wort als Eigename."),
- ("PHP.4.5", "Güeti", "interpretive", "ἐπιεικὲς", None, ["Milti", "Fründlichkeit", "Naachsicht", "Glasseheit"], "τὸ ἐπιεικές meint d Haltig, nöd uf em eigete Rächt z beharre; kei Wort deckt s ganz ab."),
+ ("PHP.4.5", "Güeti", "interpretive", "ἐπιεικὲς", None, ["Milti", "Fründlichkeit", "Naachsicht", "Glasseheit"], "τὸ ἐπιεικές meint d Haltig, nöd uf em eigene Rächt z beharre; keis Wort deckt s ganz ab."),
  ("PHP.4.7", "bewacht", "literal", "φρουρήσει", None, ["behüete", "schütze"], "φρουρεῖν isch es militärischs Wort: Wach halte. I de Garnisonsstadt Philippi isch das es vertrauts Bild gsii."),
  ("PHP.4.8", "Tugend", "literal", "ἀρετὴ", None, ["Tüechtigkeit"], "ἀρετή isch en Leitbegriff vo de griechische Ethik und chunnt bim Paulus nur da vor."),
  ("PHP.4.9", "überchoo", "literal", "παρελάβετε", None, ["übernoo"], "παραλαμβάνειν isch es Fachwort für s Übernäh vo ere Überliferig."),
  ("PHP.4.11", "zfride z sii", "adapted", "αὐτάρκης", "sälbschtgnüegsam", ["mir sälber z gnüege", "unabhängig z sii"], "αὐτάρκεια isch es Ideal vo de Stoiker gsii: unabhängig vo de üssere Umständ. De Paulus nimmt s Wort uuf, begründet d Chraft dezue aber i [[PHP.4.13]] mit däm, won en starch macht."),
  ("PHP.4.12", "bi ich iigweiht", "literal", "μεμύημαι", None, ["han ich glernt"], "μυεῖσθαι isch es Fachwort vo de Mysteriekult: in es Gheimnis iigweiht wärde."),
  ("PHP.4.15", "uf d Rächnig", "literal", "λόγον", None, ["was Gää und Näh aagaat"], "Gschäftssprach: Konto, Abrächnig vo Gää und Näh. Gliich i [[PHP.4.17]] und [[PHP.4.18]]."),
- ("PHP.4.22", "Huus vom Kaiser", "literal", "Καίσαρος οἰκίας", None, ["kaiserlichi Dienerschaft"], "Gmeint sind nöd Familiemitglieder, sondern Sklave und Freiglasseni im kaiserliche Dienscht; settigi hät s z Rom und i de Provinze gä."),
+ ("PHP.4.22", "Huus vom Kaiser", "literal", "Καίσαρος οἰκίας", None, ["kaiserlichi Dienerschaft"], "Gmeint sind nöd Familiemitglieder, sondern Sklave und Freiglasseni im kaiserliche Dienscht; söttigi hät s z Rom und i de Provinze gä."),
  ("PHP.1.18", "Me verchündet de Christus", "adapted", "Χριστὸς καταγγέλλεται", "de Christus wird verchündet", None,
   "Mundart zieht s Aktiv mit «me» vor (docs/ZUERITUEUETSCH.md); kei göttlichs Passiv."),
  ("PHP.4.12", "mit wenig uschoo", "adapted", "ταπεινοῦσθαι", "ernidriget wärde", ["mich iischränke"],
@@ -400,7 +400,7 @@ ALTS = [
   ["Die Namen wurden in Handschriften als Kürzel geschrieben (ΚΥ für κυρίου, ΧΥ für Χριστοῦ), die leicht zu verwechseln waren.",
    "Die automatische Zuordnung konnte die Handschriften hier keiner Lesart zuweisen. Im erfassten Wortlaut der CNTR-Transkription steht bei Sinaiticus und Alexandrinus das Kürzel für «Herr», bei Vaticanus und 𝔓46 das für «Christus»; Ephraemi hat keinen Namen. Das ist eine Sekundärtranskription, keine eigene Prüfung der Handschriften."],
   ["D Näme sind i Handschrifte als Chürzel gschribe worde (ΚΥ für κυρίου, ΧΥ für Χριστοῦ), wo me liecht hät chöne verwächsle.",
-   "D automatisch Zueornig hät d Handschrifte da keinere Läsart chöne zueteile. Im erfasste Wortluut vo de CNTR-Transkription staat bim Sinaiticus und bim Alexandrinus s Chürzel für «Herr», bim Vaticanus und bi 𝔓46 das für «Christus»; de Ephraemi hät kei Name. Das isch e Sekundärtranskription, kei eigeti Prüefig vo de Handschrifte."]),
+   "D automatisch Zueornig hät d Handschrifte da keinere Läsart chöne zueteile. Im erfasste Wortluut vo de CNTR-Transkription staat bim Sinaiticus und bim Alexandrinus s Chürzel für «Herr», bim Vaticanus und bi 𝔓46 das für «Christus»; de Ephraemi hät kein Name. Das isch e Sekundärtranskription, kei eigeni Prüefig vo de Handschrifte."]),
  ("VAR-SBLGNTAPP-PHP-003-012-01:R2", "PHP.3.12", "von Christus ergriffen", "von Christus Jesus ergriffen", "Christus packt hät", "Christus Jesus packt hät", "gering",
   "Nur die Länge des Namens ändert sich; die Editionen sind geteilt.", "Nu d Längi vom Name änderet; d Usgabe sind teilt.",
   {"R1": [("Χριστοῦ", "Christus", "kurz")], "R2": [("Χριστοῦ Ἰησοῦ", "Christus Jesus", "lang")], "R3": [("τοῦ Χριστοῦ Ἰησοῦ", "dem Christus Jesus", "mit Artikel")]},
@@ -408,7 +408,7 @@ ALTS = [
   ["Die vollere Form «Christus Jesus» ist im Brief häufig und konnte beim Abschreiben leicht ergänzt werden; ebenso leicht konnte ein kurzes Kürzel ausfallen.",
    "Die automatische Zuordnung wies die Handschriften keiner Lesart zu. Im erfassten Wortlaut der CNTR-Transkription haben Sinaiticus, Alexandrinus und 𝔓46 «Christus Jesus», Vaticanus nur «Christus» (Sekundärtranskription, keine eigene Prüfung)."],
   ["Di vollscht Form «Christus Jesus» isch im Brief hüüfig und hät bim Abschriibe liecht chöne ergänzt wärde; gliich liecht hät es churzes Chürzel chöne usfalle.",
-   "D automatisch Zueornig hät d Handschrifte keinere Läsart zueteilt. Im erfasste Wortluut vo de CNTR-Transkription händ de Sinaiticus, de Alexandrinus und 𝔓46 «Christus Jesus», de Vaticanus nur «Christus» (Sekundärtranskription, kei eigeti Prüefig)."]),
+   "D automatisch Zueornig hät d Handschrifte keinere Läsart zueteilt. Im erfasste Wortluut vo de CNTR-Transkription händ de Sinaiticus, de Alexandrinus und 𝔓46 «Christus Jesus», de Vaticanus nur «Christus» (Sekundärtranskription, kei eigeni Prüefig)."]),
  ("VAR-SBLGNTAPP-PHP-003-013-01:R2", "PHP.3.13", "von mir selbst nicht", "von mir selbst noch nicht", "vo mir sälber nöd", "vo mir sälber no nöd", "gering",
   "«Noch nicht» betont, dass Paulus unterwegs ist; der Sinn ändert sich kaum.", "«No nöd» betont, dass de Paulus no understwägs isch; de Sinn änderet chuum.",
   {"R1": [("οὐ", "nicht", "")], "R2": [("οὔπω", "noch nicht", "")]},
@@ -505,8 +505,8 @@ UNITS_GSW = {
  "TU-PHP-002-001-011": ("Einmüetig i de Gsinnig vo Christus", "D Philipper söled einmüetig sii, enand höcher achte als sich sälber und nöd nur uf s Eige luege. En Abschnitt i Hymnusform ([[PHP.2.6-PHP.2.11]]) verzellt, wie Christus sich leer gmacht hät, d Gstalt vo me Sklav aagnoo hät und ghorsam worde isch bis zum Tod am Chrüüz, und wie Gott en erhöht hät, damit alli en als Herr bekänned."),
  "TU-PHP-002-012-018": ("Liechter i de Wält", "Wil Gott i ine s Wele und s Vollbringe würkt, söled d Philipper mit Furcht und Zittere a irere Rettig schaffe, ohni Muule läbe und wie Liechter lüüchte. De Paulus fröit sich, sogar wänn sis Läbe als Opfer usgschüttet wird."),
  "TU-PHP-002-019-030": ("Timotheus und Epaphroditus", "De Paulus wott de Timotheus bald schicke, wo sich wien en Sohn bewährt hät, und schickt de Epaphroditus zrugg, de Gsandt vo de Gmeind, wo todchrank gsii isch und sis Läbe für de Dienscht iigsetzt hät."),
- "TU-PHP-003-001-021": ("Alles für Christus", "De Paulus warnt schaarf vor Lüüt, wo uf d Beschniidig setzed, und verzellt, wien er sini eigete Vorzüg wäge Christus als Verluscht aaluegt. Er isch no underwägs zum Ziil und rüeft uuf, sim Biispiil z folge; s Bürgerrächt vo de Gläubige isch im Himmel."),
- "TU-PHP-003-001-011": ("Gwünn und Verluscht", "Wär uf s Fleisch vertraut, däm hebt de Paulus sini eigeti Herkunft und Gsetzeströii entgäge; aber gägenüber de Erchänntnis vo Christus erklärt er si für Verluscht. Er suecht d Grächtigkeit us Gott dur de Glaube; er wott Christus erchänne, d Chraft vo sinere Uferstehig und d Gmeinschaft mit sim Liide."),
+ "TU-PHP-003-001-021": ("Alles für Christus", "De Paulus warnt schaarf vor Lüüt, wo uf d Beschniidig setzed, und verzellt, wien er sini eigene Vorzüg wäge Christus als Verluscht aaluegt. Er isch no underwägs zum Ziil und rüeft uuf, sim Biispiil z folge; s Bürgerrächt vo de Gläubige isch im Himmel."),
+ "TU-PHP-003-001-011": ("Gwünn und Verluscht", "Wär uf s Fleisch vertraut, däm hebt de Paulus sini eigeni Herkunft und Gsetzeströii entgäge; aber gägenüber de Erchänntnis vo Christus erchlärt er si für Verluscht. Er suecht d Grächtigkeit us Gott dur de Glaube; er wott Christus erchänne, d Chraft vo sinere Uferstehig und d Gmeinschaft mit sim Liide."),
  "TU-PHP-003-012-021": ("Em Ziil entgäge", "De Paulus hät s Ziil no nöd erreicht, jagt em aber nache. D Gmeind söll en nachahme und nöd läbe wie di vile, wo als Fiind vom Chrüüz vo Christus uf s Irdische uus sind; si erwartet de Retter us em Himmel, wo de Liib verwandle wird."),
  "TU-PHP-004-001-023": ("Fröid, Fride und Dank", "De Paulus mahnt zwei Mitarbeiterinne zur Einigkeit, rüeft zur Fröid im Herr und zum Bätte statt Sorge uuf und verspricht de Fride vo Gott. Er dankt für d Gab vo de Gmeind, won er als Opfer für Gott verstaat, und hört mit Grüess uuf."),
  "TU-PHP-004-001-009": ("Fröied öi im Herr", "De Paulus bittet d Euodia und d Syntyche, einig z sii. D Gmeind söll sich immer fröie, fründlich sii, iri Aaliige vor Gott bringe und bedänke, was wahr, grächt und liebenswärt isch; de Fride vo Gott wird si bewache."),
@@ -519,7 +519,7 @@ NOTES_DE = ["KI-Entwurf ohne fachliche Prüfung.", ("Die Zuordnung von Handschri
             ("Die Abfolge [[PHP.1.16]]/[[PHP.1.17]] (in einem Teil der Überlieferung vertauscht) ist im importierten Apparat nicht als eigene Variante erfasst und deshalb hier nicht als Alternative geführt.")]
 NOTES_GSW = ["KI-Entwurf ohni fachlichi Prüefig.", ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
              "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."), ("D Zueornig vo Handschrifte zu Läsarte "
-             "beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de CNTR-Transkription, nöd uf eigeter Prüefig vo de Handschrifte.")]
+             "beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de CNTR-Transkription, nöd uf eigener Prüefig vo de Handschrifte.")]
 
 
 def run():
@@ -592,7 +592,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschiid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschiid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-PHP-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

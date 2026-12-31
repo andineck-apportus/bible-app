@@ -80,7 +80,7 @@ Ohne Schriften (einmalig bis 250 kB). Hochgerechnet nach Versen (4215 von 31 102
 
 ## Grenzen
 
-- **Dateizahl:** Cloudflare Pages nimmt im freien Tarif höchstens 20 000 Dateien je Seite und 25 MiB je Datei. Die ganze Bibel braucht rund 3400 gemeinsame Dateien und 2450 je Sprache, also Platz für etwa sechs Sprachen. Der Bau bricht vorher ab. Danach: bezahlter Tarif (100 000 Dateien) oder kleine Kapitel zusammenlegen.
+- **Dateizahl:** Cloudflare Pages nimmt im freien Tarif höchstens 20 000 Dateien je Seite und 25 MiB je Datei. Die ganze Bibel braucht rund 3400 gemeinsame Dateien und 4900 je Sprache: 2450 für die App und 2450 für die Textschnittstelle ([SCHNITTSTELLE.md](SCHNITTSTELLE.md)). Das reicht für drei Sprachen (vor der Schnittstelle für sechs). Der Bau bricht vorher ab. Danach: bezahlter Tarif (100 000 Dateien) oder kleine Kapitel zusammenlegen.
 - **Suche im Text:** findet nur Bücher, die schon offen waren. Eine Suche über die ganze Bibel braucht ein eigenes Register.
 - **Prüfung:** Laden, Sprachtrennung und Offline prüft `scripts/test_app.cjs` (Teile `laden` und `offline`) in Chromium. Safari, Firefox und echte Geräte sind nicht geprüft.
 
