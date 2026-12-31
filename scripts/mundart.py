@@ -165,8 +165,9 @@ MUSTER = [
     # Gegenrichtung: «Gott vo Israel», «Gott vom Fride» ohne Artikel → «de Gott vo …»; ausgenommen, wo «vo/vom» zum Verb
     # oder zu einem anderen Wort gehört («Gott vo ganzem Herze liebe», «laat Gott vom Böse ab», «was Gott vo sich seit»,
     # «underscheidet de Geischt vo Gott vom Geischt …», «hät Gott vo de Tote uferweckt»)
+    # In der Anrede steht «du» statt des Artikels: «JHWH, du Gott vo de Heerschare» (Psalmen, 2026-12-31)
     (re.compile(r"(?<!\b[Dd]e )(?<!\b[Ee]n )(?<!\b[Ee]m )(?<!\b[Vv]om )(?<!\b[Zz]um )(?<!\b[Bb]im )(?<!\b[Ii]m )(?<!\bkei )"
-                r"(?<!\bsin )(?<!\bmin )(?<!\bdin )(?<!\böise )\bGott vom? (?!ganzem\b|sich\b|Böse\b|Chliinere\b|Geischt\b|de Tote\b)"), "Gott vo … ohne Artikel", "2 Artikel", "de Gott vo …"),
+                r"(?<!\bsin )(?<!\bmin )(?<!\bdin )(?<!\böise )(?<!\b[Dd]u )\bGott vom? (?!ganzem\b|sich\b|Böse\b|Chliinere\b|Geischt\b|de Tote\b)"), "Gott vo … ohne Artikel", "2 Artikel", "de Gott vo …"),
     # nicht umschreiben mit «em Abraham sin Gott» (Entscheid Andi Neck 2026-11-24)
     (re.compile(r"\bem [A-ZÄÖÜ][a-zäöü]+ sin Gott\b"), "em … sin Gott", "2 Artikel", "de Gott vom …"),
     # vergää (vergeben: er vergit) ≠ vergaa (vergehen: es vergaat) – Sünde und Schuld werden vergää (Prüfung 2026-11-24)
