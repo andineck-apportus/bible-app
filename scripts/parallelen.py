@@ -5,10 +5,13 @@ Wortlaut unserer Übersetzung (docs/UEBERSETZEN.md, «Gleicher Urtext, gleicher 
     python3 scripts/parallelen.py 2CH.6               # ganzes Kapitel
     python3 scripts/parallelen.py 2CH.6.14-2CH.6.21   # nur diese Verse
     python3 scripts/parallelen.py 2CH EZR --liste     # nur die Stellen, für ganze Bücher
+    python3 scripts/parallelen.py 2CH.6 --abgleich    # gleiche hebräische Wörter, bei uns verschieden wiedergegeben
 
 Je Vers: die ähnlichsten Verse mit dem Grad der Übereinstimmung (Konsonanten, 1.00 = gleich), was hier zusätzlich steht (+)
 und was nur dort steht (–), und die Übersetzung dort: Hochdeutsch und Züritüütsch mit den Wortnummern jener Stelle, soweit sie
 in scripts/authoring/texte_daten/ liegt. Die Nummern hier können andere sein: massgebend ist das Arbeitsblatt.
+--abgleich braucht beide Stellen in scripts/authoring/texte_daten/ und zeigt nur, was zu prüfen ist: Ein Unterschied kann richtig
+sein (anderer Satzbau, anderer Handelnder, Regel des Buchs).
 Verglichen werden nur die Konsonanten; andere Vokale oder Satzteilungen zeigt das Werkzeug nicht. Aramäische und hebräische
 Kapitel werden gleich behandelt.
 Ist die Ausgabe lang, steht sie in build/parallelen/ (nicht in Git).
@@ -45,6 +48,17 @@ def verse():
             for (r, _), w in wort.items():
                 out.setdefault(r, []).append(w)
     return out
+
+
+@functools.lru_cache(maxsize=None)
+def nummern(ref):
+    """Wortnummern (Positionen) je Wort von verse()[ref], in derselben Reihenfolge."""
+    code, kap, _ = ref.split(".")
+    out = collections.OrderedDict()
+    for t in sorted(B.lies(B.D / "tokens" / f"WLC-{code}-{int(kap):03d}.json")["tokens"], key=lambda t: t["position"]):
+        if t["reference"] == ref:
+            out.setdefault(t.get("word_no", t["position"]), []).append(int(t["id"].rsplit("-", 1)[1]))
+    return list(out.values())
 
 
 gramme = lambda s: collections.Counter(s[i:i + 4] for i in range(len(s) - 3))
@@ -103,8 +117,41 @@ def kapitel(code, kap, lang):
     return out
 
 
+@functools.lru_cache(maxsize=None)
+def wiedergabe(ref, lang):
+    """{(Index des Worts, …): Wortlaut} aus der Eingabedatei, None ohne Eingabedatei."""
+    code, kap, v = ref.split(".")
+    if not (B.SRC / code / f"{int(kap):03d}.{lang}.json").exists() or v not in kapitel(code, int(kap), lang):
+        return None
+    wort = {n: i for i, ns in enumerate(nummern(ref)) for n in ns}
+    out = collections.defaultdict(list)
+    for pos, ziel, _ in B.parse(kapitel(code, int(kap), lang)[v])[1]:
+        out[tuple(sorted({wort[n] for n in pos if n in wort}))].append(ziel)
+    return out
+
+
+def abgleich(ref, r, lang):
+    """-> [(Wörter, hier, dort)]: gleiche Folgen ab zwei Wörtern, die verschieden wiedergegeben sind."""
+    a, b, hier, dort, out = verse()[ref], verse()[r], wiedergabe(ref, lang), wiedergabe(r, lang), []
+    if hier is None or dort is None:
+        return []
+    for i, j, n in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        if n < 2:
+            continue
+        links = lambda w, ab: {tuple(x - ab for x in k): " ".join(z) for k, z in w.items() if k and ab <= k[0] and k[-1] < ab + n}
+        h, d = links(hier, i), links(dort, j)
+        anders = sorted({x for k in set(h) | set(d) if h.get(k, "").lower() != d.get(k, "").lower() for x in k})
+        while anders:   # zusammenhängende Wörter in einer Zeile
+            z = [anders.pop(0)]
+            while anders and anders[0] == z[-1] + 1:
+                z.append(anders.pop(0))
+            zeile = lambda w: " ".join(w[k] for k in sorted(w) if set(k) & set(z)) or "(nicht für sich wiedergegeben)"
+            out.append((" ".join(a[i + x] for x in z), zeile(h), zeile(d)))
+    return out
+
+
 def main(args):
-    liste, args = "--liste" in args, [a.upper() for a in args if not a.startswith("--")]
+    vergleich, liste, args = "--abgleich" in args, "--liste" in args, [a.upper() for a in args if not a.startswith("--")]
     if not args:
         raise SystemExit(__doc__)
     aus = io.StringIO()
@@ -119,6 +166,14 @@ def main(args):
                 if c != m[1] or m[2] and k != m[2] or not von <= int(v) <= bis:
                     continue
                 funde = aehnlich(ref)
+                if vergleich:
+                    for g, _, r in funde:
+                        zeilen = [(lang, *x) for lang in ("de", "gsw") for x in abgleich(ref, r, lang)]
+                        if zeilen:
+                            print(f"{ref} = {r} ({g:.2f})")
+                            for lang, w, h, d in zeilen:
+                                print(f"  {lang}: {w}: «{h}» – dort «{d}»")
+                    continue
                 if liste:
                     if funde:
                         print(ref, " ".join(f"{r}:{g:.2f}" for g, _, r in funde))
