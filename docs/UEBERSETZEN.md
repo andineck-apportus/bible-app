@@ -10,10 +10,29 @@ Sagt Andi «weiter übersetzen», macht die angesprochene Sitzung Folgendes, ohn
 1. `git fetch origin && python3 scripts/auftrag.py stand` zeigt, was übersetzt, was reserviert und was offen ist. Der Befehl liest den Stand von GitHub, nicht aus einer Liste.
 2. **Abgebrochenes zuerst:** Ist ein Auftrag reserviert, aber keine Sitzung arbeitet mehr daran, wird er in einer neuen Sitzung ab seinem Zweig (`uebersetzung/…`) fortgesetzt. Im Zweifel nachsehen, ob die Sitzung noch läuft; nie zwei Sitzungen am selben Auftrag.
 3. **Auffüllen, so weit Limit und Rechner reichen** (Grenzen unten): `python3 scripts/auftrag.py naechste --at <ANZAHL> --nt 0 --reservieren`; das Neue Testament ist fertig. Der Befehl wählt die nächsten offenen Kapitel in Bibelreihenfolge, legt je Auftrag den Zweig auf GitHub an und gibt den Starttext aus. Nur was so reserviert ist, darf eine Sitzung übersetzen: Damit arbeiten nie zwei am selben Buch, auch nicht aus verschiedenen Sitzungen, Rechnern oder der Cloud.
-4. **Je Auftrag eine eigene Sitzung starten,** mit eigenem Arbeitsordner und genau dem ausgegebenen Starttext. Die Sitzung holt damit zuerst den Stand ihres Zweigs, weil der neue Ordner von einem älteren `main` stammen kann. Lässt die App keinen direkten Start zu, die Sitzung als Karte vorschlagen; Andi startet sie mit einem Klick.
+4. **Je Auftrag eine eigene Sitzung starten,** mit eigenem Arbeitsordner und genau dem ausgegebenen Starttext. Die Sitzung holt damit zuerst den Stand ihres Zweigs, weil der neue Ordner von einem älteren `main` stammen kann. Wie und wo, steht unter «Wer was macht».
 5. Kurz melden, welche Aufträge laufen und was danach noch offen ist. Sind `ACT.1-ACT.28` und `GEN.1-GEN.27` fertig, dabei einmal an Englisch erinnern ([ENGLISCH.md](ENGLISCH.md)).
 
 **Dauerauftrag** (Andi, 2026-12-31): so schnell wie möglich durch die ganze Bibel. Ist ein Auftrag auf `main` und online, startet die leitende Sitzung den nächsten, ohne auf ein neues «weiter übersetzen» zu warten.
+
+### Wer was macht
+
+Andi, 2026-12-31: Eine Sitzung leitet, die Übersetzungs- und Prüfarbeit läuft in Claude CLI über einen eigenen Plan.
+
+| | Leitende Sitzung (App, «Bibelübersetzung durchführen») | Übersetzungssitzung (Claude CLI) |
+|---|---|---|
+| Aufgabe | gibt Auskunft über Stand und nächste Schritte, reserviert und vergibt Aufträge, liest fertige Bücher online nach, sammelt Folgearbeiten | erledigt einen Auftrag ganz: übersetzen, gegenlesen, prüfen, veröffentlichen |
+| Limit | Plan der App | Plan, mit dem Claude CLI angemeldet ist; Stand mit `claude -p "/usage"` |
+
+Start aus der leitenden Sitzung, je Auftrag in einem eigenen Tab des Terminals:
+
+```bash
+claude --worktree uebersetzen-ezk --name uebersetzen-ezk --permission-mode auto "$(python3 scripts/auftrag.py start EZK.1-EZK.48)"
+```
+
+- **Fortschritt gleich sichtbar machen** (Andi, 2026-12-31): Alles Fertige kommt von selbst auf `main` und online. Die App zeigt ein Buch, sobald alle seine Kapitel da sind; darum veröffentlicht ein Auftrag mit mehreren Büchern jedes Buch einzeln, sobald es fertig ist. Die leitende Sitzung liest danach einige Verse auf beiden Adressen nach.
+- Ein begonnener Auftrag wechselt nur an einer sauberen Stelle: Die bisherige Sitzung lässt laufende Pakete fertig werden, sichert alles auf dem Zweig (auch Ungeprüftes, so bezeichnet), schreibt ihr Wissen in `buch.json` und `wortlaut.json` und meldet den Stand. Erst danach startet die neue.
+- Ist ein 5-Stunden-Fenster aufgebraucht, bleiben die Sitzungen stehen. Nach dem Neubeginn schickt ihnen die leitende Sitzung eine Nachricht, dann arbeiten sie weiter.
 
 ### Reihenfolge
 
@@ -24,7 +43,7 @@ Stand 2026-12-31, 13.30 Uhr; massgebend ist immer `auftrag.py stand`. Fertig sin
 | `ISA.1-ISA.66` | Jesaja | in Arbeit | |
 | `JER.1-JER.28` | Jeremia 1–28 | in Arbeit | |
 | `EZK.1-EZK.48` | Hesekiel | in Arbeit | |
-| `DAN.1-MAL.4` | Daniel bis Maleachi, ohne Obadja und Jona | als Nächstes | ja |
+| `DAN.1-MAL.4` | Daniel bis Maleachi, ohne Obadja und Jona | in Arbeit | |
 | `JER.29-LAM.5` | Jeremia 29–52, Klagelieder | danach | erst, wenn Jeremia 1–28 auf `main` ist |
 
 ### Die leitende Sitzung wechseln
@@ -47,7 +66,7 @@ Gemessen wird in Wörtern des Grundtexts, nicht in Kapiteln: Ein Kapitel hat zwi
 | Paket (ein Bearbeiter) | 2500 Wörter | 2–7 Kapitel, je nach Länge; ein längeres Kapitel ist allein ein Paket |
 | Bearbeiter zugleich in einer Sitzung | 4 | |
 | Sitzungen zugleich | 3 bis 5, auf Wunsch von Andi bis 8 | auf einem Mac; schon bei dreien brachen einzelne App-Tests wegen Zeitüberschreitung ab, sie bestanden bei der Wiederholung |
-| Wochenlimit | ab 90 % kein neuer Auftrag | ein Auftrag braucht rund 5 bis 6 %; was laufende Aufträge noch brauchen, dazurechnen |
+| Wochenlimit des Plans, in dem übersetzt wird | ab 90 % kein neuer Auftrag | ein Auftrag braucht rund 5 bis 6 %; was laufende Aufträge noch brauchen, dazurechnen |
 
 Grund: Beim Übersetzen und Gegenlesen muss ein Bearbeiter Urtext, Regeln und beide Fassungen zugleich vor sich haben. Wird das Paket grösser, werden die hinteren Kapitel erfahrungsgemäss flüchtiger. Die Werte beruhen auf einem einzigen Buch (Lukas, unten) und sind vorläufig. Nach jedem Auftrag wird die Tabelle «Erfahrungswerte» nachgeführt; passen die Grenzen nicht, werden sie hier und in `scripts/auftrag.py` geändert.
 
