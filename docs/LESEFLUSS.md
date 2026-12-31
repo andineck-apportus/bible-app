@@ -175,6 +175,8 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     Schritten steht der aktuelle immer an derselben Stelle, gross und vollständig; die Liste gleitet darunter durch.
 58. **Ein Sprung zeigt den Titel.** Springt die Seite zu einem Abschnitt, steht dessen Titel ganz sichtbar unter der oberen Leiste
     (`scroll-margin-top` für alle Abschnitte und Titel; nicht `scroll-padding` für die Seite, das verschiebt die Lesestelle).
+    Bricht der Text danach neu um, etwa weil die Schrift erst jetzt geladen ist, rückt die angesteuerte Stelle wieder an ihren
+    Platz, bis man selbst scrollt (`nachziehen()`).
 
 59. **Wege: eine Stelle, fünf Zugänge** (Prototyp, [ZUGAENGE.md](ZUGAENGE.md)). «Wege» in der Leiste (Taste W) öffnet fünf Türen zum
     Abschnitt, den man gerade liest. Verlassen führt an dieselbe Lesestelle zurück.
