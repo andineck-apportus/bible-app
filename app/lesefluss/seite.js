@@ -367,7 +367,7 @@ function drawFlow(r){
   $('#main').innerHTML=`<article class="flow">${h}</section></article><div class="weiter"><a href="#/${r.b}"><b>${esc(B.de)}</b><span>Zur Übersicht des Buchs</span></a>${nb?`<a class="vor" href="${url.les(nb,1)}"><b>${esc(BOOK[nb].de)}</b><span>Weiterlesen</span></a>`:''}</div>`;FLOW=r.b;
 }
 // Eine geöffnete Stelle (Link, Adresse, Blättern) gilt, bis ein Mensch scrollt. Verschiebt sich die Seite von selbst (Schrift, Umbruch, Browser), rückt sie wieder an ihren Platz, und die Adresse bleibt.
-// Mensch heisst: Rad, Finger, Scroll-Taste, Rollbalken. Bildschirmleser und die Suche des Browsers geben kein solches Zeichen: Scrollt es, ohne dass sich der Text geändert hat, gilt das nach der ersten Sekunde auch.
+// Mensch heisst: Rad, Finger, Scroll-Taste, Rollbalken. Bildschirmleser und die Suche des Browsers geben kein solches Zeichen: Scrollt es, ohne dass sich der Text geändert hat, gilt das nach zwei Sekunden auch.
 // Danach gilt der Vers, bei dem man gerade liest (lese): Bricht der Text neu um, bleibt er auf derselben Höhe. Das Nachrücken der Browser ist dafür aus (overflow-anchor in stil.css), sonst rückte es doppelt.
 let lastY=0,lastH=0,ziel=null,lese=null,hand=-1e4;
 const frei=()=>{ziel=lese=null;},oben=()=>$('#bar').offsetHeight+8;   // oben: ein Mass für alles, unabhängig vom Bildschirm. Hier beginnt eine geöffnete Stelle, und wer weiterliest, ist beim Vers, der hier steht
@@ -382,7 +382,7 @@ function jump(c,v){if(!$(`.kap[data-c="${c}"]`))return;ziel={b:cur.b,c,v:v>1&&vE
 function halten(){   // gilt die geöffnete Stelle noch? Wenn ja, steht sie danach an ihrem Platz
   if(!ziel)return false;if(cur.lv!==4||FLOW!==cur.b||ziel.b!==cur.b||!trackV[0].isConnected){frei();return false;}   // isConnected: Während eine andere Seite lädt, ist der Text schon weg
   const t=performance.now(),weg=Math.abs(scrollY-ziel.ist)>4,neu=Math.abs(zielY()-ziel.y)>1;
-  if(weg&&(t-hand<600||!neu&&t-ziel.seit>1000)){frei();return false;}
+  if(weg&&(t-hand<600||!neu&&t-ziel.seit>2000)){frei();return false;}
   if(neu)ziel.seit=t;if(neu||weg)hin();return true;}
 function merke(e){lese={e,o:e.getBoundingClientRect().top,y:scrollY};}
 function ruecke(){if(halten()||cur.lv!==4||!lese||!lese.e.isConnected)return;const d=lese.e.getBoundingClientRect().top-lese.o+scrollY-lese.y;if(Math.abs(d)>1){scrollBy(0,d);lastY=scrollY;}merke(lese.e);}
@@ -696,7 +696,7 @@ async function show(first){
 }
 let WVON0='';addEventListener('hashchange',e=>{WVON0=(e.oldURL||'').replace(/^[^#]*/,'')||'#/';show();});history.scrollRestoration='manual';
 let tick=false;
-addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;rollT=performance.now();const d=scrollY-lastY,H=document.body.scrollHeight,gewachsen=H!==lastH;lastH=H;if(Math.abs(d)>6){if(!ziel&&!gewachsen)W.classList.toggle('ruhig',cur.lv===4&&d>0&&scrollY>80&&!SEL&&(!ctxOn()||blatt==='klein'));lastY=scrollY;}track();reiseFolgt();});},{passive:true});
+addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;rollT=performance.now();const d=scrollY-lastY,H=document.body.scrollHeight,gewachsen=H!==lastH;lastH=H;if(Math.abs(d)>6){if(!halten()&&!gewachsen)W.classList.toggle('ruhig',cur.lv===4&&d>0&&scrollY>80&&!SEL&&(!ctxOn()||blatt==='klein'));lastY=scrollY;}track();reiseFolgt();});},{passive:true});
 let rw=innerWidth,warBreit=wide.matches;addEventListener('resize',()=>{if(innerWidth===rw)return;rw=innerWidth;const p=pos&&{...pos};if(warBreit!==wide.matches){warBreit=wide.matches;blattStart();}W.classList.toggle('hatctx',ctxOn());drawCtx();chrome();if(cur.lv===4&&p)jump(p.c,p.v);placeStifte();if($('#op')){opMass();karteZeig();}});
 
 // ------------------------------------------------------------------ Auswahlfeld mit Tippsuche, überall dasselbe. Auf Geräten mit Finger das Rad des Systems: grösser und vertraut.
