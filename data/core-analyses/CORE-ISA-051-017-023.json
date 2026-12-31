@@ -82,6 +82,7 @@
        "word": "trösten",
        "refs": [
         "ISA.12.1",
+        "ISA.22.4",
         "ISA.40.1",
         "ISA.49.13",
         "ISA.51.3",
@@ -89,6 +90,7 @@
         "ISA.51.19",
         "ISA.52.9",
         "ISA.54.11",
+        "ISA.57.6",
         "ISA.61.2",
         "ISA.66.13"
        ],
@@ -237,6 +239,163 @@
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Becher getrunken – was ihr zugestossen ist – Becher genommen",
+       "range": "ISA.51.17-ISA.51.23",
+       "elements": [
+        {
+         "label": "Raff dich auf, steh auf, Jerusalem, die du den Becher seines Grimms getrunken hast!",
+         "ref": "ISA.51.17",
+         "role": "Becher getrunken"
+        },
+        {
+         "label": "Niemand ist da, der sie führt, von allen Kindern, die sie geboren hat",
+         "ref": "ISA.51.18",
+         "role": "niemand führt"
+        },
+        {
+         "label": "Verwüstung und Zusammenbruch, Hunger und Schwert; wie soll ich dich trösten?",
+         "ref": "ISA.51.19",
+         "role": "zugestossen"
+        },
+        {
+         "label": "Deine Kinder liegen an der Ecke jeder Strasse wie eine Antilope im Netz",
+         "ref": "ISA.51.20",
+         "role": "Kinder"
+        },
+        {
+         "label": "Ich habe den Becher des Taumels aus deiner Hand genommen",
+         "ref": "ISA.51.21-ISA.51.23",
+         "role": "Becher genommen",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "aufwachen",
+          "refs": [
+           "ISA.51.9",
+           "ISA.51.17",
+           "ISA.52.1"
+          ],
+          "role": "hier an Jerusalem, mit «raff dich auf» übersetzt (51,17)"
+         },
+         {
+          "word": "Becher",
+          "refs": [
+           "ISA.51.17",
+           "ISA.51.22"
+          ],
+          "role": "aus der Hand JHWHs getrunken (51,17), aus ihrer Hand genommen (51,22)"
+         },
+         {
+          "word": "Grimm",
+          "refs": [
+           "ISA.51.13",
+           "ISA.51.17",
+           "ISA.51.20",
+           "ISA.51.22"
+          ],
+          "role": "JHWHs Grimm im Becher (51,17.22) und in ihren Kindern (51,20)"
+         },
+         {
+          "word": "trösten",
+          "refs": [
+           "ISA.12.1",
+           "ISA.40.1",
+           "ISA.49.13",
+           "ISA.51.3",
+           "ISA.51.12",
+           "ISA.51.19",
+           "ISA.52.9",
+           "ISA.54.11",
+           "ISA.61.2",
+           "ISA.66.13"
+          ],
+          "role": "«wie soll ich dich trösten?» (51,19)"
+         }
+        ],
+        "modality": [
+         {
+          "refs": [
+           "ISA.51.17",
+           "ISA.51.21"
+          ],
+          "kind": "Aufforderung"
+         },
+         {
+          "refs": [
+           "ISA.51.19"
+          ],
+          "kind": "Frage"
+         },
+         {
+          "refs": [
+           "ISA.51.22-ISA.51.23"
+          ],
+          "kind": "Zusage"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ISA.51.19",
+          "note": "Man kann auch verstehen: «Wer wird dich trösten?»"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "JER.25.15",
+          "kind": "gleiches Bild",
+          "note": "Auch dort ein Becher mit dem Wein des Grimms aus der Hand JHWHs, für die Nationen."
+         },
+         {
+          "ref": "PSA.75.8",
+          "kind": "ähnliches Bild",
+          "note": "Auch dort ein Becher in der Hand JHWHs, den die Frevler trinken müssen."
+         },
+         {
+          "ref": "ISA.52.1-ISA.52.2",
+          "kind": "Fortsetzung",
+          "note": "Zion soll aufwachen und den Staub abschütteln."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "reversal",
+       "subtype": "der Becher wechselt die Hand",
+       "range": "ISA.51.17-ISA.51.23",
+       "elements": [
+        {
+         "label": "Jerusalem hat den Becher seines Grimms getrunken ↔ Sie wird ihn nicht mehr trinken",
+         "ref": "ISA.51.17-ISA.51.22",
+         "role": "trinken"
+        },
+        {
+         "label": "Der Becher war in ihrer Hand ↔ JHWH wird ihn in die Hand derer geben, die sie quälen",
+         "ref": "ISA.51.22-ISA.51.23",
+         "role": "Hand"
+        },
+        {
+         "label": "Sie sagten: «Bück dich, damit wir darübergehen!» ↔ Sie bekommen den Becher",
+         "ref": "ISA.51.23",
+         "role": "Quäler"
+        }
+       ],
+       "visual": "switch",
+       "basis": "text"
+      }
+     ]
+    },
     "gist_de": "Jerusalem soll aufstehen: Sie hat aus der Hand JHWHs den Becher seines Grimms getrunken. JHWH hat ihr den Becher aus der Hand genommen und wird ihn in die Hand derer geben, die sie quälen."
    }
   }
