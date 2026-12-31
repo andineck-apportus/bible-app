@@ -76,6 +76,8 @@ Mehr braucht es nicht: Hat eine Sprache erst einzelne Bücher, zeigt die App nur
 | Erste Ansicht Matthäus 5 | 2330 kB | 244 kB | rund 370 kB |
 | Einen Vers öffnen | im Buch enthalten | 13 bis 18 kB | gleich |
 
+**Nachgemessen am 31.12.2026** (30 221 von 31 102 Versen): Verzeichnis der Sprache 161 kB, Startseite 157 kB, erste Ansicht Markus 4 361 kB. Das Verzeichnis wächst mit jedem übersetzten Buch; für die ganze Bibel sind rund 367 kB zu erwarten. Die Grenze in `scripts/test_app.cjs` (Teil `laden`) liegt darum seit v1.66 bei 375 statt 360 kB. Kleiner würde die erste Ansicht, wenn die Buchzusammenfassungen (gepackt rund 40 kB) erst auf der Buchseite geladen würden.
+
 Ohne Schriften (einmalig bis 250 kB). Hochgerechnet nach Versen (4215 von 31 102) bzw. Kapiteln (112 von 1189). Eine ganze Sprache offline wären rund 1,5 MB Lesetext, 11 MB Kontext und 12 MB Urtext.
 
 ## Grenzen

@@ -1,0 +1,206 @@
+{
+ "id": "CORE-JER-040-001-006",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JER.40.1-JER.40.6",
+ "target": "TU-JER-040-001-006",
+ "core_de": "Nebusaradan macht Jeremia, der mit Ketten gefesselt unter den Verschleppten ist, von den Ketten los und lässt ihn wählen: Ist es in Jeremias Augen gut, soll er mit nach Babylon kommen, ist es schlecht, soll er gehen, wohin es ihm recht ist; Jeremia geht zu Gedalja nach Mizpa und wohnt mitten im Volk.",
+ "gist_de": "Nebusaradan macht Jeremia von den Ketten los. Ist es in Jeremias Augen gut, soll er mit nach Babylon kommen; ist es schlecht, soll er gehen, wohin es ihm recht ist. Er geht zu Gedalja nach Mizpa und wohnt mitten im Volk.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Überschrift und Lage – Rede – Abschied – Ankunft",
+    "range": "JER.40.1-JER.40.6",
+    "elements": [
+     {
+      "label": "Ein Wort kommt von JHWH zu Jeremia, nachdem Nebusaradan ihn von Rama hat gehen lassen; er hat ihn geholt, als Jeremia mit Ketten gefesselt war, mitten unter den Verschleppten von Jerusalem und Juda",
+      "ref": "JER.40.1",
+      "role": "Überschrift und Lage"
+     },
+     {
+      "label": "Nebusaradan lässt Jeremia holen und redet mit ihm",
+      "ref": "JER.40.2-JER.40.5",
+      "role": "Rede",
+      "child": "s2"
+     },
+     {
+      "label": "Nebusaradan gibt ihm Verpflegung und ein Geschenk und lässt ihn gehen",
+      "ref": "JER.40.5",
+      "role": "Abschied"
+     },
+     {
+      "label": "Jeremia kommt zu Gedalja nach Mizpa und wohnt bei ihm mitten im Volk, das im Land übrig geblieben ist",
+      "ref": "JER.40.6",
+      "role": "Ankunft"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-NEBUSARADAN",
+       "to": "FIG-JEREMIA",
+       "refs": [
+        "JER.40.2-JER.40.5"
+       ],
+       "note": "In [[JER.40.3]] redet er mehrere mit «ihr» an."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "JER.39.11-JER.39.14",
+       "kind": "erster Bericht",
+       "note": "Dort wird Jeremia aus dem Wachthof geholt und Gedalja übergeben. Der Text gleicht die beiden Berichte nicht aus."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "JER.40.1",
+       "note": "Welches Wort JHWHs gemeint ist, sagt der Text nicht: Es folgt eine Erzählung. Erst in [[JER.42.7]] kommt ein Wort JHWHs zu Jeremia."
+      },
+      {
+       "ref": "JER.40.5",
+       "note": "«Und noch kehrte er nicht zurück» ist schwer verständlich; danach redet Nebusaradan weiter, ohne dass der Text es sagt."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "sequence",
+    "subtype": "Rückblick – Befreiung – Wahl – Rat",
+    "range": "JER.40.2-JER.40.5",
+    "elements": [
+     {
+      "label": "JHWH hat das Unheil gegen diesen Ort angekündigt und kommen lassen; denn ihr habt gegen JHWH gesündigt und nicht auf seine Stimme gehört",
+      "ref": "JER.40.2-JER.40.3",
+      "role": "Rückblick"
+     },
+     {
+      "label": "Nebusaradan hat Jeremia heute von den Ketten an seinen Händen losgemacht",
+      "ref": "JER.40.4",
+      "role": "Befreiung"
+     },
+     {
+      "label": "Jeremia soll wählen",
+      "ref": "JER.40.4",
+      "role": "Wahl",
+      "child": "s3"
+     },
+     {
+      "label": "Jeremia soll zu Gedalja zurückkehren, den der König von Babylon über die Städte Judas eingesetzt hat, und bei ihm wohnen, oder gehen, wohin es ihm recht ist",
+      "ref": "JER.40.5",
+      "role": "Rat"
+     }
+    ],
+    "features": {
+     "stance": [
+      {
+       "ref": "JER.40.2-JER.40.3",
+       "note": "So redet der babylonische Befehlshaber über JHWH und das Volk; der Erzähler sagt nichts dazu."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "mitkommen oder bleiben",
+    "range": "JER.40.4",
+    "elements": [
+     {
+      "label": "Wenn es in Jeremias Augen gut ist, mit nach Babylon zu kommen → er soll kommen, und Nebusaradan wird sein Auge auf ihn richten",
+      "ref": "JER.40.4",
+      "role": "erste Möglichkeit"
+     },
+     {
+      "label": "Wenn es in seinen Augen schlecht ist → er soll es lassen und gehen, wohin es ihm gut und recht ist; das ganze Land liegt vor ihm",
+      "ref": "JER.40.4",
+      "role": "zweite Möglichkeit"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JER.40.2-JER.40.3",
+   "text_de": "Nebusaradan sagt zu Jeremia, JHWH habe das Unheil angekündigt und kommen lassen, «denn ihr habt gegen JHWH gesündigt und habt nicht auf seine Stimme gehört».",
+   "reason_de": "Rede des babylonischen Befehlshabers über JHWH (Kriterien 2 und 4).",
+   "keywords": [
+    "JHWH hat es kommen lassen",
+    "denn ihr habt gegen JHWH gesündigt"
+   ]
+  },
+  {
+   "reference": "JER.40.4-JER.40.5",
+   "text_de": "Nebusaradan hat Jeremia von den Ketten losgemacht und lässt ihn wählen: mit nach Babylon kommen oder gehen, wohin es ihm recht ist.",
+   "reason_de": "Wendepunkt; trägt die Kernaussage (Kriterien 1 und 3).",
+   "keywords": [
+    "ich habe dich heute von den Ketten losgemacht",
+    "das ganze Land liegt vor dir"
+   ]
+  },
+  {
+   "reference": "JER.40.6",
+   "text_de": "Jeremia kommt zu Gedalja nach Mizpa und wohnt bei ihm mitten im Volk.",
+   "reason_de": "Ausgang (Kriterien 1 und 3).",
+   "keywords": [
+    "Jeremia kam zu Gedalja",
+    "mitten im Volk"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Verpflegung und das Geschenk ([[JER.40.5]]) – in Struktur und Zusammenfassung, nicht im Kurzsatz",
+  "Die Vorfahren Gedaljas, Ahikam und Schafan ([[JER.40.5-JER.40.6]]) – Nebenangaben"
+ ],
+ "persons": [
+  "FIG-JEREMIA",
+  "FIG-NEBUSARADAN",
+  "FIG-GEDALJA",
+  "FIG-VERSCHLEPPTE-JUDA"
+ ],
+ "places": [
+  "FIG-ORT-RAMA-BENJAMIN",
+  "FIG-ORT-MIZPA-BENJAMIN"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JER.40.1-JER.40.6",
+   "fingerprint": "771773c2a63ccd4c"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Überschrift, Rede Nebusaradans, Wahl und Ankunft am Text 40,1–6 geprüft; 39,11–14 und 42,7 nachgeschlagen. Zusammenfassung Hochdeutsch und Züritüütsch in einem eigenen Durchgang gelesen.",
+  "changes_de": [
+   "Moment 1 und Zusammenfassung: Der Vorwurf steht wörtlich; «sie» hatte keinen Bezug (40,3). In beiden Sprachen.",
+   "Zusammenfassung: Was Nebusaradan sagt, bleibt als seine Rede erkennbar (40,4); «von Jerusalem und Juda» ergänzt und «verschleppt» statt «gebracht» (40,1). In beiden Sprachen.",
+   "Kernaussage: «in Jeremias Augen» statt «in seinen Augen».",
+   "Weggelassenes: Wo die Punkte stehen, richtig angegeben (auch in der Zusammenfassung, nicht nur in der Struktur)."
+  ]
+ }
+}

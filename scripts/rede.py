@@ -20,8 +20,9 @@ NAME = re.compile(r"TRANS-([A-Z0-9]{3})-\d{3}-\d{3}-\d{3}-([A-Z-]+)-WORKING$")
 # Wer redet hier jetzt? Verb des Sagens in der dritten Person; «ich sage euch: …» redet weiter und bekommt keine Zeichen.
 EINLEITUNG = re.compile(r"\b(?:sagt|sagte|sagten|sagen|sprach|sprachen|spricht|sprecht|rief|riefen|ruft|antwortete|antworteten|antwortet|fragte|fragten|"
                         r"schrie|schrien|gebot|befahl|dachte|dachten|geschrieben)\b(?! von\b)[^,:]*$")
-# Keine Einleitung: Botenformel, Ankündigung der eigenen Worte, Aufforderung an den Angeredeten («Sagt mir: …»), Urteil («schuldig spricht: …», PRO 17,15)
-KEINE = re.compile(r"\b[Ss]o (?:spricht|sagt)\b|\b(?:[Ii]ch|[Ww]ir|das sagte)\b|\b[Ss]ag(?:t)? (?:uns|mir)\b|\bDer Lehrer sagt\b|\bDas sagt\b|\bspricht (?:Gott|der Herr)\b|\b(?:gerecht|schuldig|frei) (?:spricht|sprechen|sprach|sprachen)\b")
+# Keine Einleitung: Botenformel, Ankündigung der eigenen Worte, Aufforderung an den Angeredeten («Sagt mir: …»), Urteil («schuldig spricht: …», PRO 17,15),
+# herbeirufen und zusammenrufen («ruft Königreiche herbei: Ararat, Minni und Aschkenas!», JER 51,27)
+KEINE = re.compile(r"\b[Ss]o (?:spricht|sagt)\b|\b(?:[Ii]ch|[Ww]ir|das sagte)\b|\b[Ss]ag(?:t)? (?:uns|mir)\b|\bDer Lehrer sagt\b|\bDas sagt\b|\bspricht (?:Gott|der Herr)\b|\b(?:gerecht|schuldig|frei) (?:spricht|sprechen|sprach|sprachen)\b|\b(?:ruf|rief)\w* .*\b(?:herbei|zusammen)$")
 # Angesehen und bewusst ohne Zeichen; der Grund steht dabei
 OHNE = {
     "1CO.7.1": "vielleicht eine Parole aus Korinth; der Grundtext kennzeichnet sie nicht (Entscheid beim Vers)",

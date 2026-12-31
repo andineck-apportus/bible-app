@@ -66,8 +66,8 @@ def ersetze(t, faelle, davor=""):
         o, p, x = o + t[p:m.start()], m.end(), FORM[f]
         if h := re.search(r"\b([Bb]ei|[Zz]u|[Vv]o)[mn] Herrn $", o):   # beim Herrn JHWH → bei Gott dem HERRN
             o, x = o[:h.start()] + {"vo": "von", "Vo": "Von"}.get(h[1], h[1]) + " Gott ", FORM["D"]
-        elif h := re.search(r"\b(der|des|dem|Der|Des|Dem) Herrn? $", o):   # der Herr JHWH → Gott der HERR
-            o = o[:h.start()] + {"der": "Gott ", "des": "Gottes ", "dem": "Gott "}[h[1].lower()]
+        elif h := re.search(r"\b(der|des|dem|den|Der|Des|Dem|Den) Herrn? $", o):   # der Herr JHWH → Gott der HERR
+            o = o[:h.start()] + {"der": "Gott ", "des": "Gottes ", "dem": "Gott ", "den": "Gott "}[h[1].lower()]
             if h[1].lower() == "dem":
                 x = FORM["D"]
         elif h := re.search(r"\bHerr $", o):   # Anrede: Herr JHWH → Gott, HERR

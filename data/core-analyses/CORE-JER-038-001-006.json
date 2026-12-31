@@ -1,0 +1,233 @@
+{
+ "id": "CORE-JER-038-001-006",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JER.38.1-JER.38.6",
+ "target": "TU-JER-038-001-006",
+ "core_de": "Jeremia kündigt dem ganzen Volk an, dass die Stadt in die Hand des Heeres des Königs von Babylon gegeben wird; die Beamten verlangen seinen Tod, König Zidkija sagt, er sei in ihrer Hand, und sie werfen ihn in eine Zisterne, in der er im Schlamm einsinkt.",
+ "gist_de": "Jeremia kündigt an: Die Stadt wird in die Hand des Heeres des Königs von Babylon gegeben. Die Beamten verlangen seinen Tod, und König Zidkija sagt: «Seht, er ist in eurer Hand.» Sie werfen ihn in eine Zisterne, und er sinkt im Schlamm ein.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "sequence",
+    "subtype": "Rede – Forderung – Antwort des Königs – Zisterne",
+    "range": "JER.38.1-JER.38.6",
+    "elements": [
+     {
+      "label": "Schefatja, Gedalja, Juchal und Paschhur hören, was Jeremia zum ganzen Volk redet",
+      "ref": "JER.38.1-JER.38.3",
+      "role": "Rede und Hörer",
+      "child": "s2"
+     },
+     {
+      "label": "Die Beamten sagen zum König, Jeremia solle getötet werden",
+      "ref": "JER.38.4",
+      "role": "Forderung",
+      "child": "s3"
+     },
+     {
+      "label": "König Zidkija sagt: Er ist in eurer Hand, denn der König vermag nichts gegen euch",
+      "ref": "JER.38.5",
+      "role": "Antwort des Königs"
+     },
+     {
+      "label": "Sie werfen Jeremia in die Zisterne Malkijas, des Sohnes des Königs, im Wachthof und lassen ihn an Seilen hinab; darin ist kein Wasser, sondern Schlamm, und Jeremia sinkt ein",
+      "ref": "JER.38.6",
+      "role": "Ausführung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-JEREMIA",
+       "to": "das ganze Volk",
+       "refs": [
+        "JER.38.2-JER.38.3"
+       ],
+       "note": "Jeremia gibt zwei Worte JHWHs weiter, beide mit «So spricht JHWH»."
+      },
+      {
+       "who": "die Beamten",
+       "to": "FIG-ZIDKIJA",
+       "refs": [
+        "JER.38.4"
+       ]
+      },
+      {
+       "who": "FIG-ZIDKIJA",
+       "to": "die Beamten",
+       "refs": [
+        "JER.38.5"
+       ],
+       "note": "Der König redet von sich in der dritten Person."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "Hand",
+       "refs": [
+        "JER.38.3",
+        "JER.38.4",
+        "JER.38.5"
+       ],
+       "role": "von der Hand des Heeres, in die die Stadt gegeben wird, zu den schlaffen Händen der Krieger und zur Hand der Beamten, in der Jeremia ist"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "JER.21.9",
+       "kind": "fast gleicher Satz",
+       "note": "Wer in der Stadt bleibt, wird sterben; wer zu den Chaldäern hinausgeht, wird leben und sein Leben als Beute haben."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "JER.38.1-JER.38.4",
+       "note": "Der Text nennt vier Männer und dann «die Beamten». Dass die vier zu ihnen gehören, liegt nahe; ausdrücklich sagt er es nicht."
+      },
+      {
+       "ref": "JER.38.3",
+       "note": "«Er wird sie einnehmen»: Das kann der König oder sein Heer sein."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "JER.38.5",
+       "note": "In der Septuaginta gehört der zweite Satz zur Erzählung: Der König vermochte nichts gegen sie."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "zwei Worte mit «So spricht JHWH»",
+    "range": "JER.38.2-JER.38.3",
+    "elements": [
+     {
+      "label": "Wer in der Stadt bleibt, wird durch Schwert, Hunger und Pest sterben ↔ wer zu den Chaldäern hinausgeht, wird leben und sein Leben als Beute haben",
+      "ref": "JER.38.2",
+      "role": "erstes Wort: zwei Möglichkeiten"
+     },
+     {
+      "label": "Die Stadt wird in die Hand des Heeres des Königs von Babylon gegeben, und er wird sie einnehmen",
+      "ref": "JER.38.3",
+      "role": "zweites Wort: Ankündigung"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "argument",
+    "subtype": "Forderung mit zwei Gründen",
+    "range": "JER.38.4",
+    "elements": [
+     {
+      "label": "Dieser Mann soll getötet werden",
+      "ref": "JER.38.4",
+      "role": "Forderung"
+     },
+     {
+      "label": "Denn mit solchen Worten macht er die Hände der Krieger und des ganzen Volkes schlaff",
+      "ref": "JER.38.4",
+      "role": "erster Grund"
+     },
+     {
+      "label": "Denn er sucht nicht das Wohl dieses Volkes, sondern das Unheil",
+      "ref": "JER.38.4",
+      "role": "zweiter Grund"
+     }
+    ],
+    "features": {
+     "stance": [
+      {
+       "ref": "JER.38.4",
+       "note": "Die Gründe sind der Vorwurf der Beamten; der Erzähler sagt nichts dazu."
+      }
+     ]
+    },
+    "visual": "arrows",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JER.38.2-JER.38.3",
+   "text_de": "Jeremia sagt zum ganzen Volk: Wer in der Stadt bleibt, wird sterben, wer zu den Chaldäern hinausgeht, wird leben; und die Stadt wird in die Hand des Heeres des Königs von Babylon gegeben.",
+   "reason_de": "Anlass des Konflikts (Kriterien 1 und 3).",
+   "keywords": [
+    "Wer aber zu den Chaldäern hinausgeht",
+    "in die Hand des Heeres des Königs von Babylon gegeben"
+   ]
+  },
+  {
+   "reference": "JER.38.4-JER.38.5",
+   "text_de": "Die Beamten verlangen vom König, dass Jeremia getötet wird, und Zidkija sagt, er sei in ihrer Hand.",
+   "reason_de": "Wendepunkt, wörtliche Rede (Kriterien 1 und 2).",
+   "keywords": [
+    "Dieser Mann soll doch getötet werden",
+    "er ist in eurer Hand"
+   ]
+  },
+  {
+   "reference": "JER.38.6",
+   "text_de": "Sie werfen Jeremia in die Zisterne, und er sinkt im Schlamm ein.",
+   "reason_de": "Ausgang, Erkennungsmoment (Kriterien 3 und 4).",
+   "keywords": [
+    "warfen ihn in die Zisterne",
+    "Jeremia sank im Schlamm ein"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Väter der vier Männer ([[JER.38.1]]) – Nebenangaben; die Namen der Männer stehen in Struktur und Zusammenfassung, nicht im Kurzsatz",
+  "Dass die Zisterne Malkija gehört, dem Sohn des Königs, und im Wachthof ist ([[JER.38.6]]) – in Struktur und Zusammenfassung, nicht im Kurzsatz",
+  "Schwert, Hunger und Pest einzeln und das Leben als Beute ([[JER.38.2]]) – in Struktur und Zusammenfassung, nicht im Kurzsatz"
+ ],
+ "persons": [
+  "FIG-JEREMIA",
+  "FIG-ZIDKIJA",
+  "FIG-PASCHHUR-MALKIJA",
+  "FIG-BEAMTE-ZIDKIJAS",
+  "FIG-JUCHAL"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM",
+  "FIG-ORT-ZISTERNE-MALKIJA",
+  "FIG-ORT-WACHTHOF"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JER.38.1-JER.38.6",
+   "fingerprint": "12f7e58d0c047bf1"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Ankündigung, Forderung der Beamten, Antwort des Königs und Zisterne am Text 38,1–6 geprüft; «Hand» am hebräischen Wort nachgeschlagen. Zusammenfassung Hochdeutsch und Züritüütsch in einem eigenen Durchgang gelesen.",
+  "changes_de": [
+   "Weggelassenes: Wo die Punkte stehen, richtig angegeben (auch in der Zusammenfassung, nicht nur in der Struktur)."
+  ]
+ }
+}
