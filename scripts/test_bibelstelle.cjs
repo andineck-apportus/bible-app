@@ -20,6 +20,7 @@ let n = 0; const fails = [], ok = (t, c, x) => { n++; if (!c) fails.push(t + (x 
 // 2. Baustein: Level Bible unter einer Adresse, die einbindende Seite unter einer anderen
 const L = {aus: false, warte: 0, log: []};
 const level = http.createServer((q, r) => { let f = decodeURIComponent(q.url.split('?')[0]).slice(1); if (f.endsWith('/')) f += 'index.html'; L.log.push([f, q.headers.cookie || '']); if (L.aus) return q.socket.destroy();
+  if (/\/MIC\.6\.json$/.test(f)) f = 'fehlt';   // Micha 6 steht hier für ein Kapitel, das noch nicht übersetzt ist: Dieser Server hat es nie
   fs.readFile(path.join(ROOT, f), (e, d) => setTimeout(() => { r.writeHead(e ? 404 : 200, {'Content-Type': e ? ART.html : ART[f.split('.').pop()] || 'application/octet-stream', 'Access-Control-Allow-Origin': '*'}); r.end(e ? 'Nicht gefunden' : d); }, L.warte)); });
 const S = {seite: ''}, fremd = http.createServer((q, r) => { r.writeHead(200, {'Content-Type': ART.html}); r.end(q.url === '/' ? S.seite : '<title>Ziel</title>' + q.url); });
 const LINKS = `<p>Vorher <a id="vers" href="https://levelbible.pages.dev/#/GEN/1/31" data-b="GEN.1.31">1. Mose 1,31</a>, <a id="stelle" href="/ziel" data-b="MRK.4.35-MRK.4.41">Markus 4,35–41</a>, <a id="kurz" href="/ziel" data-b="MRK.4.35-41">kurz</a>,
