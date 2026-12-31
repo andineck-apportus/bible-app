@@ -109,7 +109,7 @@ FINDINGS = [
  ("FIND-RUT-0014", U(4, 1, 12), "literary_observation",
   "Mitten in der Gerichtsszene erklärt der Erzähler einen Brauch: «Dies war früher in Israel …» ([[RUT.4.7]]). Er setzt voraus, dass seine Leser den Brauch mit dem Schuh nicht mehr kennen. Den Verwandten, der ablehnt, nennt Boas nicht beim Namen, sondern mit einer Floskel, etwa «Herr Soundso» ([[RUT.4.1]]).",
   ["RUT.4.1", "RUT.4.7"], "high", "Beobachtung am Wortlaut (פלני אלמני in [[RUT.4.1]]).",
-  "Mitt i de Grichtsszene erklärt de Erzähler en Bruuch: «Das isch früener z Israel gsii …» ([[RUT.4.7]]). Er setzt voruus, dass sini Läser de Bruuch mit em Schue nüme känned. De Verwandt, wo ablehnt, nännt de Boas nöd bim Name, sondern mit ere Floskle, öppe «Herr Sowieso» ([[RUT.4.1]]).",
+  "Mitt i de Grichtsszene erchlärt de Erzähler en Bruuch: «Das isch früener z Israel gsii …» ([[RUT.4.7]]). Er setzt voruus, dass sini Läser de Bruuch mit em Schue nüme känned. De Verwandt, wo ablehnt, nännt de Boas nöd bim Name, sondern mit ere Floskle, öppe «Herr Sowieso» ([[RUT.4.1]]).",
   "Beobachtig am Wortluut (פלני אלמני i [[RUT.4.1]])."),
 ]
 
@@ -126,7 +126,7 @@ INTERPRETATIONS = [
   "D Düütig hanget a de Datierig i di früe Chönigsziit und am Schluss [[RUT.4.17-RUT.4.22]].",
   ["De David wird erscht i de letschte Värs gnännt; d Erzählig sälber handlet vo de Noomi, de Rut und em Boas, nöd vom Chönigtum.",
    "Vili Usleger haltet de Stammbaum [[RUT.4.18-RUT.4.22]] für en spötere Aahang; ohni en trittet d Davidlinie zrugg.",
-   "E moabitischi Ahnin wär ender en Aagriffspunkt gäge de David; dass me si erfindet, zum en stütze, isch unwahrschiinlich. Wänn d Überliferig alt isch, erklärt si s Buech nur, si begründet nöd sin Zwäck."],
+   "E moabitischi Ahnin wär ender en Aagriffspunkt gäge de David; dass me si erfindt, zum en stütze, isch unwahrschiinlich. Wänn d Überliferig alt isch, erchlärt si s Buech nur, si begründet nöd sin Zwäck."],
   ["Nachkomme, Gschlächterfolg"]),
  ("INT-RUT-0002", CHAPTER[1], ["FIND-RUT-0008"],
   "Das Buch ist eine Gegenstimme zur Auflösung der Mischehen unter Esra und Nehemia ([[EZR.10.1-EZR.10.44]]; [[NEH.13.23-NEH.13.27]]) und zum Ausschluss der Moabiter aus der Gemeinde ([[DEU.23.3]]): Ausgerechnet eine moabitische Ehefrau wird Ahnin Davids. Das ständige «die Moabiterin» hält diesen Punkt wach.",

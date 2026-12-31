@@ -46,7 +46,7 @@ _Q = [
     (6, _tu("001-001-008"), 1, "Warum ziehen so viele Menschen in die Wüste hinaus, um Johannes zu hören?",
      "Das ganze Land Judäa und alle Jerusalemer ziehen zu ihm hinaus und bekennen ihre Sünden ([[MRK.1.5]]).",
      "Wieso ziehnd so vil Lüüt i d Wüeschti use, zum de Johannes ghöre?",
-     "S ganz Land Judäa und alli vo Jerusalem ziehnd zu ihm use und bekänned iri Sünde ([[MRK.1.5]])."),
+     "S ganz Land Judäa und alli vo Jerusalem ziehnd zuen em use und bekänned iri Sünde ([[MRK.1.5]])."),
     (7, _tu("001-001-008"), 2, "Was heisst es, einem anderen den Weg zu bereiten?",
      None, "Was heisst s, eme andere de Wäg z bereite?", None),
     (8, _tu("001-001-008"), 3, "Wie klingt es, wenn jemand von sich sagt: Ich bin nicht wert, ihm die Sandalen zu lösen?",
@@ -212,7 +212,7 @@ _Q = [
     (52, _tu("004-010-012"), 1, "Wer gehört zu denen «um ihn», wer zu «jenen draussen» – und kann sich das ändern?",
      "Den Zwölf und denen um Jesus ist das Geheimnis gegeben, «jenen draussen aber geschieht alles in Gleichnissen» ([[MRK.4.11]]).",
      "Wär ghört zu dene «um en ume», wär zu «dene dusse» – und chan sich das ändere?",
-     "De Zwölf und dene um Jesus isch s Gheimnis gää, «dene dusse aber gschiet alles i Gliichnis» ([[MRK.4.11]])."),
+     "De Zwölf und dene um Jesus isch s Gheimnis gää, «dene dusse aber gscheht alles i Gliichnis» ([[MRK.4.11]])."),
     (53, _tu("004-010-012"), 2, "Wie hörst du ein Wort, das du nicht sofort verstehst?",
      None, "Wie ghörsch du es Wort, wo d nöd grad verstaasch?", None),
     # 4,13–20
@@ -242,7 +242,7 @@ _Q = [
      "Wieso wählt Jesus für s Riich vo Gott grad s chliinscht Somechorn?",
      "S Sänfchorn isch chliiner als alli Some und wird grösser als alli Gartechrüüter ([[MRK.4.31-MRK.4.32]])."),
     (61, _tu("004-030-034"), 2, "Wer findet im Schatten solcher Zweige Platz?",
-     None, "Wär findt im Schatte vo settige Äscht Platz?", None),
+     None, "Wär findt im Schatte vo söttige Äscht Platz?", None),
     # 4,35–41
     (62, _tu("004-035-041"), 1, "Was ist schlimmer für die Jünger: der Sturm oder dass Jesus schläft?",
      "Sie wecken ihn: «Lehrer, kümmert es dich nicht, dass wir umkommen?» ([[MRK.4.38]])",
@@ -352,7 +352,7 @@ _Q = [
     (91, _tu("007-001-023"), 2, "Wann wird eine Überlieferung hilfreich, wann hinderlich?",
      None, "Wänn isch e Überliferig e Hilf, wänn es Hindernis?", None),
     (92, _tu("007-001-023"), 3, "Wie mögen jüdische und nichtjüdische Hörer den Satz «So erklärte er alle Speisen für rein» verstanden haben?",
-     None, "Wie händ ächt jüdischi und nöd-jüdischi Zuehörer de Satz «So hät er alli Spiise für rein erklärt» verstande?", None),
+     None, "Wie händ ächt jüdischi und nöd-jüdischi Zuehörer de Satz «So hät er alli Spiise für rein erchlärt» verstande?", None),
     # 7,24–30
     (93, _tu("007-024-030"), 1, "Was bewegt Jesus, nachdem die Frau ihm widersprochen hat?",
      "Auf ihr Wort von den Hündchen unter dem Tisch sagt er: «Um dieses Wortes willen – geh!» ([[MRK.7.28-MRK.7.29]])",

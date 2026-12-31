@@ -177,7 +177,7 @@ NOTES = [
   ["LUK.1.1-LUK.1.4", "JHN.21.24"], ["Irenäus, Gegen die Häresien 3,1,1 (um 180 n. Chr.)"],
   [T("grc", "βίος", "Leben, Lebensbeschreibung"), T("grc", "σύνοψις", "Zusammenschau")],
   "Vier Verzellige vo Jesus",
-  "D Evangelie verzelled vom Läbe, vom Tod und vo de Uferstehig vo Jesus; iri Form isch nöch bi antike Läbesbeschriibige (bios). Matthäus, Markus und Lukas heissed Synoptiker, wil me si i ere Zämeschau näbenand cha legge; si teiled vil Stoff, oft wörtlich. Verbreitet isch d Erklärig, dass de Matthäus und de Lukas s Markusevangelium und e zweiti, verloreni Spruchsammlig («Q») bruucht händ. De Johannes verzellt eigeständig. De Lukas seit sälber, dass er Überliferige gsammlet und gornet hät ([[LUK.1.1-LUK.1.4]]).",
+  "D Evangelie verzelled vom Läbe, vom Tod und vo de Uferstehig vo Jesus; iri Form isch nöch bi antike Läbesbeschriibige (bios). Matthäus, Markus und Lukas heissed Synoptiker, wil me si i ere Zämeschau näbenand cha legge; si teiled vil Stoff, oft wörtlich. Verbreitet isch d Erchlärig, dass de Matthäus und de Lukas s Markusevangelium und e zweiti, verloreni Spruchsammlig («Q») bruucht händ. De Johannes verzellt eigeständig. De Lukas seit sälber, dass er Überliferige gsammlet und gornet hät ([[LUK.1.1-LUK.1.4]]).",
   "Näbed de Zwei-Quelle-Theorie wärded anderi Modell vertrete (z. B. de Lukas heb de Matthäus kännt, ohni «Q»). D Verfasser wärded i de Evangelie sälber nöd gnännt (vgl. aber [[JHN.21.24]]); d Überschrifte «Evangelium nach …» sind ab em 2. Jahrhundert bezüügt.",
   ["Läbe, Läbesbeschriibig", "Zämeschau"]),
  ("BG-GROUP-07-0001", "book_group", "GROUP-07", "CTX-HIST-EARLY-CHRISTIANITY", "probable",

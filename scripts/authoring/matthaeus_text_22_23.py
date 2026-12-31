@@ -129,28 +129,28 @@ GSW = {
  "MAT.22.2": "«[Mit em Himmelriich]{2-5} [isch es wie]{1} [mit eme Chönig]{6,7}, [wo]{8} [für]{11} [sin]{13} [Sohn]{12} [es Hochziitfäscht]{10} [gää hät]{9}.",
  "MAT.22.3": "Und{1} [er hät]{2} [sini]{5} [Chnächt]{3,4} [gschickt]{2}, [go]{6} [di]{7} [Iigladne]{8} [as]{9,10} [Hochziitfäscht]{11} [rüefe]{6}; und{12} [si händ]{14} [nöd]{13} [wele]{14} [choo]{15}.",
  "MAT.22.4": "[Wider]{1} [hät er]{2} [anderi]{3} [Chnächt]{4} [gschickt]{2} und [gseit]{5}: ‹[Säged]{6} [de]{7} [Iigladne]{8}: „[Lueg]{9}, [ich han]{13} [mis]{12} [Ässe]{10,11} [parat gmacht]{13}, [mini]{16} [Ochse]{14,15} und{17} [s]{18} [Mastveh]{19} [sind gmetzget]{20}, und{21} [alles]{22} [isch parat]{23}. [Chömed]{24} [as]{25,26} [Hochziitfäscht]{27}!“›",
- "MAT.22.5": "[Aber]{2} [si]{1} [händ sich nüüt drus gmacht]{3} und [sind gange]{4}, [de eint]{5,6} [uf]{7} [sin]{8} [eigete]{9} [Acher]{10}, [de ander]{11,12} [a]{13} [sis]{14,16} [Gschäft]{15}.",
+ "MAT.22.5": "[Aber]{2} [si]{1} [händ sich nüüt drus gmacht]{3} und [sind gange]{4}, [de eint]{5,6} [uf]{7} [sin]{8} [eigene]{9} [Acher]{10}, [de ander]{11,12} [a]{13} [sis]{14,16} [Gschäft]{15}.",
  "MAT.22.6": "[Di]{1} [andere]{3} [händ]{4} [aber]{2} [sini]{7} [Chnächt]{5,6} [packt]{4}, [misshandlet]{8} und{9} [umbracht]{10}.",
  "MAT.22.7": "[Da]{2} [isch]{4} [de Chönig]{1,3} [toub worde]{4}, und{5} [er hät]{6} [sini]{9} [Truppe]{7,8} [gschickt]{6}, [hät]{10} [die]{13} [Mörder]{11,12} [umbracht]{10} und{14} [iri]{17} [Stadt]{15,16} [aazündt]{18}.",
  "MAT.22.8": "[Dänn]{1} [seit er]{2} [zu sine]{3,5} [Chnächt]{4}: ‹[S Hochziitfäscht]{6,8} [isch]{10} [scho]{7} [parat]{9}, [aber]{12} [di]{11} [Iigladne]{13} [sind]{15} s [nöd]{14} [wärt]{16} [gsii]{15}.",
  "MAT.22.9": "[Gönd]{1} [drum]{2} [a]{3} [d]{4} [Usgäng]{5} [vo de Strasse]{6,7}, und{8} [laded]{12} [alli, wo]{9} [ir finded]{11}, [as]{13,14} [Hochziitfäscht]{15} [ii]{12}!› ~10(ἐάν verallgemeineret «alli, wo»; nöd eigens widergää)",
  "MAT.22.10": "Und{1} [die]{5} [Chnächt]{3,4} [sind]{2} [uf]{6} [d]{7} [Strasse]{8} [use]{2} und [händ]{9} [alli]{10} [zämegholt]{9}, [wo]{11} [si gfunde händ]{12}, [Bösi]{13} [und]{14,15} [Gueti]{16}; und{17} [s Hochziitfäscht]{19,20} [isch voll]{18} [Gäscht]{21} [worde]{18}.",
  "MAT.22.11": "[Wo]{1} [aber]{2} [de Chönig]{3,4} [ine choo isch]{1}, [go]{5} [d Gäscht]{6,7} [aaluege]{5}, [hät er]{8} [deet]{9} [en Mänsch]{10} [gseh]{8}, [wo]{12} [kei]{11} [Hochziitgwand]{13,14} [aaghaa hät]{12}.",
- "MAT.22.12": "Und{1} [er seit]{2} [zu ihm]{3}: ‹[Fründ]{4}, [wie]{5} [bisch du]{6} [da]{7} [ine choo]{6}, [ohni]{8,9} [es Hochziitgwand]{10,11}?› [Und]{13} [er]{12} [isch stumm blibe]{14}.",
+ "MAT.22.12": "Und{1} [er seit]{2} [zuen em]{3}: ‹[Fründ]{4}, [wie]{5} [bisch du]{6} [da]{7} [ine choo]{6}, [ohni]{8,9} [es Hochziitgwand]{10,11}?› [Und]{13} [er]{12} [isch stumm blibe]{14}.",
  "MAT.22.13": "[Dänn]{1} [hät]{4} [de Chönig]{2,3} [zu de]{5} [Diener]{6} [gseit]{4}: ‹[Binded]{7} [ihm]{8} [d Füess]{9} und{10} [d Händ]{11} und [rüered]{12} [en]{13} [use]{12} [i]{14} [d]{15} [Fiischteri]{16} [dusse]{17,18}! [Deet]{19} [git s]{20} [Hüüle]{21,22} und{23} [Zändchnirsche]{24-27}.›",
  "MAT.22.14": "[Vili]{1} [sind]{3} [nämli]{2} [iiglade]{4}, [aber]{6} [wenig]{5} [userwählt]{7}.»",
  "MAT.22.15": "[Dänn]{1} [sind]{2} [d Pharisäer]{3,4} [gange]{2} und [händ sich berate]{5,6}, [wie]{7} [si]{9} [en]{8} [mit]{10} [ere Ussag]{11} [i d Falle locke chönnted]{9}.",
- "MAT.22.16": "Und{1} [si schicked]{2} [iri]{6} [Jünger]{4,5} [mit]{7} [de Herodianer]{8,9} [zu ihm]{3}, [und die säged]{10}: «[Lehrer]{11}, [mir wüssed]{12}, [dass]{13} [du]{15} [ehrlich]{14} [bisch]{15} und{16} [de Wäg]{17,18} [vo Gott]{19,20} [nach de]{21} [Wahrheit]{22} [lehrsch]{23}, und{24} [du]{27} [chümmersch di]{26} [um]{28} [niemer]{25,29}; [dänn]{31} [du luegsch]{32} [nöd]{30} [uf]{33} [s Aaseh]{34} [vo de Mänsche]{35}.",
+ "MAT.22.16": "Und{1} [si schicked]{2} [iri]{6} [Jünger]{4,5} [mit]{7} [de Herodianer]{8,9} [zuen em]{3}, [und die säged]{10}: «[Lehrer]{11}, [mir wüssed]{12}, [dass]{13} [du]{15} [ehrlich]{14} [bisch]{15} und{16} [de Wäg]{17,18} [vo Gott]{19,20} [nach de]{21} [Wahrheit]{22} [lehrsch]{23}, und{24} [du]{27} [chümmersch di]{26} [um]{28} [niemer]{25,29}; [dänn]{31} [du luegsch]{32} [nöd]{30} [uf]{33} [s Aaseh]{34} [vo de Mänsche]{35}.",
  "MAT.22.17": "[Säg]{1} [öis]{3} [also]{2}: [Was]{4} [meinsch]{6} [du]{5}? [Isch es erlaubt]{7}, [em Kaiser]{10} [Stüür]{9} [z zahle]{8}, [oder]{11} [nöd]{12}?»",
  "MAT.22.18": "[Jesus]{3,4} [hät]{1} [aber]{2} [iri]{7} [Bosheit]{5,6} [gmerkt]{1} und [gseit]{8}: «[Wieso]{9} [stelled ir]{11} [mich]{10} [uf d Prob]{11}, [ir Hüüchler]{12}?",
  "MAT.22.19": "[Zeiged]{1} [mir]{2} [d]{3} [Münz]{4} [für d Stüür]{5,6}!» [Und]{8} [si]{7} [händ]{9} [ihm]{10} [en Denar]{11} [bracht]{9}.",
  "MAT.22.20": "Und{1} [er seit]{2} [zu ine]{3}: «[Vo wäm]{4} isch [das]{7} [Bild]{5,6} und{8} [d Ufschrift]{9,10}?»",
  "MAT.22.21": "[Si säged]{1} [zu ihm]{2}: «[Vom Kaiser]{3}.» [Dänn]{4} [seit er]{5} [zu ine]{6}: «[Gänd]{7} [also]{8} [em Kaiser]{11}, [was]{9} [em Kaiser]{10} ghört, und{12} [Gott]{16,17}, [was]{13} [Gott]{14,15} ghört!»",
  "MAT.22.22": "Und{1} [wo si das ghört händ]{2}, [händ si gstuunt]{3}; und{4} [si händ]{5} [en]{6} [la staa]{5} und [sind gange]{7}.",
- "MAT.22.23": "[A]{1} [däm]{2} [Tag]{3,4} [sind]{5} [Sadduzäer]{7} [zu ihm]{6} [härechoo]{5}, [wo säged]{8}, [es gäb]{10} [kei]{9} [Uferstehig]{11}, und{12} [si händ]{13} [en]{14} [gfröget]{13}",
+ "MAT.22.23": "[A]{1} [däm]{2} [Tag]{3,4} [sind]{5} [Sadduzäer]{7} [zuen em]{6} [härechoo]{5}, [wo säged]{8}, [es gäb]{10} [kei]{9} [Uferstehig]{11}, und{12} [si händ]{13} [en]{14} [gfröget]{13}",
  "MAT.22.24": "[und gseit]{1}: «[Lehrer]{2}, [de Mose]{3} [hät gseit]{4}: ‹[Wänn]{5} [öpper]{6} [stirbt]{7} und [kei]{8} [Chind]{10} [hät]{9}, [dänn söll]{11} [sin]{14} [Brüeder]{12,13} [sini]{17} [Frau]{15,16} [hürate]{11} und{18} [sim]{23} [Brüeder]{21,22} [Nachkomme]{20} [verschaffe]{19}.›",
  "MAT.22.25": "[Bi]{3} [öis]{4} [hät s]{1} [aber]{2} [sibe]{5} [Brüeder]{6} [gää]{1}. Und{7} [de erscht]{8,9} [hät ghürate]{10} und [isch gstorbe]{11}, und{12} [wil er]{14} [kei]{13} [Nachkomme]{15} [ghaa hät]{14}, [hät er]{16} [sini]{19} [Frau]{17,18} [sim]{22} [Brüeder]{20,21} [hinderlaa]{16}.",
- "MAT.22.26": "[Gliich]{1} isch s [au]{2} [em zweite]{3,4} und{5} [em dritte]{6,7} gange, [bis]{8} [zum]{9} [sibete]{10}.",
+ "MAT.22.26": "[Gliich]{1} isch s [au]{2} [em zweite]{3,4} und{5} [em dritte]{6,7} gange, [bis]{8} [zum]{9} [sibte]{10}.",
  "MAT.22.27": "[Zletscht]{1} [nach allne]{3} [isch]{4} [dänn]{2} [d Frau]{5,6} [gstorbe]{4}.",
  "MAT.22.28": "[Vo wäm]{5} [vo de]{6} [sibe]{7} [isch si]{8} [dänn]{4} [i]{1} [de Uferstehig]{2,3} [d Frau]{9}? [Alli]{10} [händ]{12} [si]{13} [nämli]{11} zur Frau [ghaa]{12}.»",
  "MAT.22.29": "[Jesus]{3,4} [hät]{1,5} [ine]{6} [aber]{2} [gantwortet]{1,5}: «[Ir irred öi]{7}, [wil ir]{9} [weder]{8} [d Schrifte]{10,11} [känned]{9} [no]{12} [d Chraft]{13,14} [vo Gott]{15,16}.",
@@ -161,12 +161,12 @@ GSW = {
  "MAT.22.34": "[Wo]{4} [aber]{2} [d Pharisäer]{1,3} [ghört händ]{4}, [dass]{5} [er]{6} [d Sadduzäer]{7,8} [zum Schwiige bracht hät]{6}, [händ si sich]{9} [am gliiche Ort]{10-12} [versammlet]{9}.",
  "MAT.22.35": "Und{1} [en Gsetzeslehrer]{3,6} [vo]{4} [ine]{5} [hät]{2} [en]{8} [uf d Prob stelle wele]{7} und [gfröget]{2}:",
  "MAT.22.36": "«[Lehrer]{1}, [weles]{2} [Gebot]{3} [isch s gröscht]{4} [im]{5,6} [Gsetz]{7}?»",
- "MAT.22.37": "[Und]{2} [er]{1} [hät]{3} [zu ihm]{4} [gseit]{3}: «‹[Du söllsch]{5} [de Herr]{6}, [din]{9} [Gott]{7,8}, [liebe]{5} [mit]{10} [dim]{14} [ganze]{11} [Herz]{12,13} und{15} [mit]{16} [dinere]{20} [ganze]{17} [Seel]{18,19} und{21} [mit]{22} [dim]{26} [ganze]{23} [Verstand]{24,25}.›",
+ "MAT.22.37": "[Und]{2} [er]{1} [hät]{3} [zuen em]{4} [gseit]{3}: «‹[Du söllsch]{5} [de Herr]{6}, [din]{9} [Gott]{7,8}, [liebe]{5} [mit]{10} [dim]{14} [ganze]{11} [Herz]{12,13} und{15} [mit]{16} [dinere]{20} [ganze]{17} [Seel]{18,19} und{21} [mit]{22} [dim]{26} [ganze]{23} [Verstand]{24,25}.›",
  "MAT.22.38": "[Das]{1} [isch]{2} [s]{3} [gröscht]{4} und{5} [erscht]{6} [Gebot]{7}.",
  "MAT.22.39": "[S zweit]{1} [isch]{3} [aber]{2} [gliich]{3} [wie das]{4}: ‹[Du söllsch]{5} [din]{6,8} [Nächschte]{7} [liebe]{5} [wie]{9} [dich sälber]{10}.›",
  "MAT.22.40": "[A]{1} [dene]{2,3} [zwei]{4} [Gebot]{5} [hanged]{9} [s ganz]{6,7} [Gsetz]{8} und{10} [d Prophete]{11,12}.»",
  "MAT.22.41": "[Wo]{1} [aber]{2} [d Pharisäer]{3,4} [binenand gsii sind]{1}, [hät]{5} [Jesus]{7,8} [si]{6} [gfröget]{5}",
- "MAT.22.42": "[und gseit]{1}: «[Was]{2} [meined]{4} [ir]{3} [über]{5} [de Christus]{6,7}? [Vo wäm]{8} [isch er]{10} [de Sohn]{9}?» [Si säged]{11} [zu ihm]{12}: «[Vom David]{13,14}.»",
+ "MAT.22.42": "[und gseit]{1}: «[Was]{2} [meined]{4} [ir]{3} [über]{5} [de Christus]{6,7}? [Vo wäm]{8} [isch er]{10} [de Sohn]{9}?» [Si säged]{11} [zuen em]{12}: «[Vom David]{13,14}.»",
  "MAT.22.43": "[Er seit]{1} [zu ine]{2}: «[Wie]{3} [nännt]{8} [en]{9} [dänn]{4} [de David]{5} [im]{6} [Geischt]{7} ‹[Herr]{10}›, [won er seit]{11}:",
  "MAT.22.44": "‹[De Herr]{2} [hät]{1} [zu mim]{3,5} [Herr]{4} [gseit]{1}: „[Sitz]{6} [rächts]{8} [vo]{7} [mir]{9}, [bis]{10,11} [ich]{12} [dini]{15} [Fiind]{13,14} [under]{16} [dini]{19} [Füess]{17,18} [legge]{12}“›?",
  "MAT.22.45": "[Wänn]{1} [also]{2} [de David]{3} [en]{5} ‹[Herr]{6}› [nännt]{4}, [wie]{7} [isch er]{10} dänn [sin]{9} [Sohn]{8}?»",
@@ -504,7 +504,7 @@ DEC_GSW = [
  ("MAT.23.34", "bringed ir um", "adapted", "ἀποκτενεῖτε", "wärded ir umbringe", None, "Künftigs im Präsens, wie s d Mundart seit; ebenso di andere Verbe im Vers."),
  ("MAT.23.35", "unschuldig Bluet", "adapted", "αἷμα δίκαιον", "grächt Bluet", None, "«Unschuldig Bluet» isch di gwohnt Wändig für s Bluet vo Grächte."),
  ("MAT.23.35", "vom Secharja, em Sohn vom Berechja", "interpretive", "Ζαχαρίου υἱοῦ Βαραχίου", None, ["vom Zacharias, em Sohn vom Barachias"],
-  "Im Tempelvorhof gsteiniget worde isch nach [[2CH.24.20]]–[[2CH.24.22]] de Secharja, de Sohn vom Jojada; de Secharja, de Sohn vom Berechja, isch de Prophet vo [[ZEC.1.1]]. Erklärige: e Verwächslig oder Verschmelzig; en anderi Person (de Josephus verzellt vomene Zacharias, Sohn vom Baris). D Übersetzig harmonisiert nöd."),
+  "Im Tempelvorhof gsteiniget worde isch nach [[2CH.24.20]]–[[2CH.24.22]] de Secharja, de Sohn vom Jojada; de Secharja, de Sohn vom Berechja, isch de Prophet vo [[ZEC.1.1]]. Erchlärige: e Verwächslig oder Verschmelzig; en anderi Person (de Josephus verzellt vomene Zacharias, Sohn vom Baris). D Übersetzig harmonisiert nöd."),
  ("MAT.23.36", "die Generation", "literal", "τὴν γενεὰν ταύτην", None, ["das Gschlächt"],
   "γενεά meint d Mänsche vo ere Ziit; «Generation» wie i de Markus-Übersetzig ([[MRK.13.30]])."),
  ("MAT.23.37", "wo d Prophete umbringt", "literal", "ἡ ἀποκτείνουσα τοὺς προφήτας", None, ["wo du d Prophete umbringsch"],
@@ -526,7 +526,7 @@ V14_ORIGIN_DE = ("Der Weheruf entspricht wörtlich weitgehend [[MRK.12.40]] und 
                  "[[MAT.23.13]]) eingefügt ist. Ebenso denkbar ist, dass er beim Abschreiben wegen der gleich beginnenden "
                  "Weherufe ausgefallen ist.")
 V14_ORIGIN_GSW = ("De Weheruef entspricht wiitgehend [[MRK.12.40]] und [[LUK.20.47]] und cha vo deet übernoo sii; das würd "
-                  "au erkläre, wieso er a zwei verschidne Stelle staat. Oder er isch bim Abschriibe usgfalle, wil d "
+                  "au erchläre, wieso er a zwei verschidne Stelle staat. Oder er isch bim Abschriibe usgfalle, wil d "
                   "Weherüef gliich aafanged.")
 V14_COLL_DE = ("Die automatische Zuordnung hat nur den Wortlaut am Ende von [[MAT.23.12]] bzw. [[MAT.23.13]] verglichen und "
                "01, 03, 032 und 05 der Lesart ohne Zusatz zugeordnet (04 ist hier nicht erhalten); ob in ihnen der "
@@ -829,7 +829,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-MAT-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

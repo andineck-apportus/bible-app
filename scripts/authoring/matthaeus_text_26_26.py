@@ -123,7 +123,7 @@ GSW = {
  "MAT.26.4": "und{1} [händ mitenand berate]{2}, [wie]{3} [si]{7} [Jesus]{4,5} [mit ere Lischt]{6} [chönnted packe]{7} und{8} [umbringe]{9}.",
  "MAT.26.5": "[Si händ]{1} [aber]{2} [gseit]{1}: «[Nöd]{3} [am]{4,5} [Fäscht]{6}, [susch]{7,8} [git s]{10} no [en Ufruer]{9} [im]{11,12} [Volk]{13}!»",
  "MAT.26.6": "[Und]{2} [wo]{4} [Jesus]{1,3} [z]{5} [Betanie]{6} [im]{7} [Huus]{8} [vom Simon]{9} [em Ussätzige]{10,11} [gsii isch]{4},",
- "MAT.26.7": "[isch]{1} [e Frau]{3} [mit]{4} [eme Alabaschterfläschli]{5} [voll]{6} [tüürem]{7} [Salböl]{6} [zu ihm]{2} [härechoo]{1}, und{8} [si hät]{9} s [ihm]{13} [über]{10} [de]{11} [Chopf]{12} [gschüttet]{9}, [won er am Tisch gläge isch]{14}.",
+ "MAT.26.7": "[isch]{1} [e Frau]{3} [mit]{4} [eme Alabaschterfläschli]{5} [voll]{6} [tüürem]{7} [Salböl]{6} [zuen em]{2} [härechoo]{1}, und{8} [si hät]{9} s [ihm]{13} [über]{10} [de]{11} [Chopf]{12} [gschüttet]{9}, [won er am Tisch gläge isch]{14}.",
  "MAT.26.8": "[Wo]{1} [aber]{2} [d Jünger]{3,4} [das gseh händ]{1}, [händ si sich ufgregt]{5} und [gseit]{6}: «[Für was]{7,8} [die]{11} [Verschwändig]{9,10}?",
  "MAT.26.9": "[Me hett]{1} [das]{3} [nämli]{2} [für vil Gäld]{5} [chöne]{1} [verchaufe]{4} und{6} [de Arme]{8} [gää]{7}.»",
  "MAT.26.10": "[Jesus]{3,4} [hät das]{1} [aber]{2} [gmerkt]{1} und [zu ine]{6} [gseit]{5}: «[Wieso]{7} [plaged ir]{8,9} [d]{10} [Frau]{11}? [Si hät]{15} [nämli]{13} [öppis Schöns]{12,14} [für]{16} [mich]{17} [gmacht]{15}.",
@@ -138,10 +138,10 @@ GSW = {
  "MAT.26.19": "Und{1} [d Jünger]{3,4} [händ gmacht]{2}, [wie]{5} [s ine]{7} [Jesus]{8,9} [uftreit hät]{6}, und{10} [händ]{11} [s Passa]{12,13} [parat gmacht]{11}.",
  "MAT.26.20": "[Und]{2} [wo s]{3} [Abig]{1} [worde isch]{3}, [isch er]{4} [mit]{5} [de]{6} [zwölf]{7} [Jünger]{8} [am Tisch gläge]{4}.",
  "MAT.26.21": "Und{1} [während]{2} [si]{3} [gässe händ]{2}, [hät er gseit]{4}: «[Amen]{5}, [ich säge]{6} [öi]{7}: [Eine]{9} [vo]{10} [öi]{11} [liferet]{12} [mich]{13} [uus]{12}.» ~8(ὅτι leitet d direkt Red ii)",
- "MAT.26.22": "Und{1} [si sind]{2} [fescht]{3} [truurig worde]{2}, und [eine nach em andere]{7,8} [hät aagfange]{4}, [zu ihm]{6} [z säge]{5}: «[Ich]{10} [bi s]{11} [doch nöd]{9}, [Herr]{12}?»",
+ "MAT.26.22": "Und{1} [si sind]{2} [fescht]{3} [truurig worde]{2}, und [eine nach em andere]{7,8} [hät aagfange]{4}, [zuen em]{6} [z säge]{5}: «[Ich]{10} [bi s]{11} [doch nöd]{9}, [Herr]{12}?»",
  "MAT.26.23": "[Er]{1} [hät]{3,4} [aber]{2} [gantwortet]{3,4}: «[Dä, wo]{5} [mit]{7} [mir]{8} [d Hand]{9,10} [i]{11} [d Schüssle]{12,13} [tunkt hät]{6}, [dä]{14} [liferet]{16} [mich]{15} [uus]{16}.",
  "MAT.26.24": "[De Mänschesohn]{1,3,4,5} [gaat]{6} [zwar]{2} [sin Wäg]{6}, [wie]{7} s [über]{9} [ihn]{10} [gschribe staat]{8}; [aber]{12} [wehe]{11} [däm]{13,15} [Mänsch]{14}, [wo]{16,17} [de Mänschesohn]{18-21} [usliferet]{22}! [Es wär]{24} [guet]{23} [für en]{25}, [wänn]{26} [dä]{29,31} [Mänsch]{30} [nöd]{27} [gebore worde wär]{28}.»",
- "MAT.26.25": "[Und]{2} [de Judas]{3}, [won]{4} [en]{6} [usgliferet hät]{5}, [hät]{1,7} [gseit]{1,7}: «[Ich]{9} [bi s]{10} [doch nöd]{8}, [Rabbi]{11}?» [Er seit]{12} [zu ihm]{13}: «[Du]{14} [häsch es gseit]{15}.»",
+ "MAT.26.25": "[Und]{2} [de Judas]{3}, [won]{4} [en]{6} [usgliferet hät]{5}, [hät]{1,7} [gseit]{1,7}: «[Ich]{9} [bi s]{10} [doch nöd]{8}, [Rabbi]{11}?» [Er seit]{12} [zuen em]{13}: «[Du]{14} [häsch es gseit]{15}.»",
  "MAT.26.26": "[Und]{2} [während]{1} [si]{3} [gässe händ]{1}, [hät]{4} [Jesus]{5,6} [Brot]{7} [gnoo]{4} und{8} [de Säge gsproche]{9}, [hät s broche]{10} und{11} [de Jünger]{13,14} [gää]{12} und [gseit]{15}: «[Nämed]{16}, [ässed]{17}! [Das]{18} [isch]{19} [min]{22} [Liib]{20,21}.»",
  "MAT.26.27": "Und{1} [er hät]{2} [en Bächer]{3} [gnoo]{2} und{4} [s Dankgebät gsproche]{5}, [hät]{6} en [ine]{7} [gää]{6} und [gseit]{8}: «[Trinked]{9} [alli]{12} [drus]{10,11}!",
  "MAT.26.28": "[Dänn]{2} [das]{1} [isch]{3} [mis]{6} [Bluet]{4,5} [vom Bund]{7,8}, [wo]{9} [für]{10} [vili]{11} [vergosse wird]{12} [zur]{13} [Vergäbig]{14} [vo de Sünde]{15}.",
@@ -150,8 +150,8 @@ GSW = {
  "MAT.26.31": "[Dänn]{1} [seit]{2} [Jesus]{4,5} [zu ine]{3}: «[Ir]{7} [alli]{6} [nämed]{8} [i]{11} [dere]{12,14} [Nacht]{13} [a]{9} [mir]{10} [Aastoss]{8}; [es staat]{15} [nämli]{16} [gschribe]{15}: ‹[Ich schlaa]{17} [de Hirt]{18,19}, und{20} [d Schaf]{22,23} [vo de Herde]{24,25} [wärded verströit]{21}.›",
  "MAT.26.32": "[Aber]{2} [nachdem]{1,3} [ich]{5} [uferweckt worde bi]{4}, [gaa ich]{6} [öi]{7} [nach]{8,9} [Galiläa]{10} [voruus]{6}.»",
  "MAT.26.33": "[De Petrus]{3,4} [hät]{1,5} [ihm]{6} [aber]{2} [gantwortet]{1,5}: «[Au wänn]{7} [alli]{8} [a]{10} [dir]{11} [Aastoss nämed]{9}: [Ich]{12} [nime]{14} [nie]{13} [Aastoss]{14}!»",
- "MAT.26.34": "[Jesus]{3,4} [hät]{1} [zu ihm]{2} [gseit]{1}: «[Amen]{5}, [ich säge]{6} [dir]{7}: [Du verleugnisch]{17} [mich]{18} [i]{9} [dere]{10,11} [Nacht]{12} [drümal]{16}, [bevor]{13} [en Güggel]{14} [chräht]{15}.» ~8(ὅτι leitet d direkt Red ii)",
- "MAT.26.35": "[De Petrus]{3,4} [seit]{1} [zu ihm]{2}: «[Au wänn]{5} [ich]{7} [mit]{8} [dir]{9} [sterbe]{10} [müesst]{6}, [ich verleugne]{14} [dich]{13} [sicher nöd]{11,12}!» [Gnau so]{15} [händ]{20} [au]{16} [alli]{17} [Jünger]{18,19} [gredt]{20}.",
+ "MAT.26.34": "[Jesus]{3,4} [hät]{1} [zuen em]{2} [gseit]{1}: «[Amen]{5}, [ich säge]{6} [dir]{7}: [Du verleugnisch]{17} [mich]{18} [i]{9} [dere]{10,11} [Nacht]{12} [drümal]{16}, [bevor]{13} [en Güggel]{14} [chräht]{15}.» ~8(ὅτι leitet d direkt Red ii)",
+ "MAT.26.35": "[De Petrus]{3,4} [seit]{1} [zuen em]{2}: «[Au wänn]{5} [ich]{7} [mit]{8} [dir]{9} [sterbe]{10} [müesst]{6}, [ich verleugne]{14} [dich]{13} [sicher nöd]{11,12}!» [Gnau so]{15} [händ]{20} [au]{16} [alli]{17} [Jünger]{18,19} [gredt]{20}.",
  "MAT.26.36": "[Dänn]{1} [chunnt]{2} [Jesus]{5,6} [mit]{3} [ine]{4} [zu]{7} [eme Grundstück]{8}, [wo]{9} [Getsemani]{10} [heisst]{9}, und{11} [seit]{12} [zu de]{13} [Jünger]{14}: «[Sitzed]{15} [da]{16} [ane]{15}, [solang]{17,18} [ich]{21} [dört äne]{20} [gang]{19} [go bätte]{21}.»",
  "MAT.26.37": "Und{1} [er hät]{2} [de Petrus]{3,4} und{5} [di]{6} [zwei]{7} [Söhn]{8} [vom Zebedäus]{9} [mitgnoo]{2} und [hät aagfange]{10}, [truurig z wärde]{11} und{12} [Angscht z haa]{13}.",
  "MAT.26.38": "[Dänn]{1} [seit er]{2} [zu ine]{3}: «[Mini]{8} [Seel]{6,7} [isch]{5} [zum Sterbe truurig]{4,9,10}. [Bliibed]{11} [da]{12} und{13} [wached]{14} [mit]{15} [mir]{16}!»",
@@ -166,7 +166,7 @@ GSW = {
  "MAT.26.47": "Und{1} [während er]{3} [no]{2} [gredt hät]{4}, [lueg]{5}, [da isch]{10} [de Judas]{6} [choo]{10}, [eine]{7} [vo de]{8} [Zwölf]{9}. Und{11} [mit]{12} [ihm]{13} isch [e grossi]{15} [Mängi]{14} [vo]{20} [de Hoheprieschter]{21,22} und{23} [Ältischte]{24} [vom Volk]{25,26} choo, [mit]{16} [Schwärter]{17} und{18} [Chnüppel]{19}.",
  "MAT.26.48": "[Dä, won]{1} [en]{4} [usgliferet hät]{3}, [hät]{5} [ine]{6} [aber]{2} [es Zeiche]{7} [gää]{5} und [gseit]{8}: «[Dä, wo]{9,10} [ich küsse]{11}, [dä]{12} [isch es]{13}; [packed]{14} [en]{15}!»",
  "MAT.26.49": "Und{1} [grad]{2} [isch er]{3} [zu]{4} [Jesus]{5} [härechoo]{3} und [hät gseit]{6}: «[Grüess di]{7}, [Rabbi]{8}!», und{9} [hät]{10} [en]{11} [küsst]{10}.",
- "MAT.26.50": "[Jesus]{1,3} [hät]{4} [aber]{2} [zu ihm]{5} [gseit]{4}: «[Fründ]{6}, mach, [für was]{7,8} [du da bisch]{9}!» [Dänn]{10} [sind si härechoo]{11}, [händ]{12} [d Händ]{13,14} [a]{15} [Jesus]{16,17} [gleit]{12} und{18} [händ]{19} [en]{20} [feschtgnoo]{19}.",
+ "MAT.26.50": "[Jesus]{1,3} [hät]{4} [aber]{2} [zuen em]{5} [gseit]{4}: «[Fründ]{6}, mach, [für was]{7,8} [du da bisch]{9}!» [Dänn]{10} [sind si härechoo]{11}, [händ]{12} [d Händ]{13,14} [a]{15} [Jesus]{16,17} [gleit]{12} und{18} [händ]{19} [en]{20} [feschtgnoo]{19}.",
  "MAT.26.51": "Und{1} [lueg]{2}: [Eine]{3} [vo dene]{4}, wo [mit]{5} [Jesus]{6} gsii sind, [hät]{7} [d Hand]{8,9} [usgstreckt]{7}, [sis]{13} [Schwärt]{11,12} [zoge]{10} und{14} [de Chnächt]{16,17} [vom Hoheprieschter]{18,19} [troffe]{15} und [ihm]{21} [s Ohr]{22,23} [abghaue]{20}.",
  "MAT.26.52": "[Dänn]{1} [seit]{2} [Jesus]{4,5} [zu ihm]{3}: «[Steck]{6} [dis]{9} [Schwärt]{7,8} [a]{10} [sin]{11,13} [Platz]{12} [zrugg]{6}! [Alli]{14}, [wo]{16} [zum Schwärt]{18} [griifed]{17}, [chömed]{21} [nämli]{15} [dur]{19} [s Schwärt]{20} [um]{21}.",
  "MAT.26.53": "[Oder]{1} [meinsch]{2}, [ich chönnt]{5} [mim]{7,9} [Vatter]{8} [nöd]{4} [rüefe]{6}, und{10} [er würd]{11} [mir]{12} [grad]{13} [meh als]{14} [zwölf]{15} [Legione]{16} [Ängel]{17} [schicke]{11}? ~3(ὅτι leitet de Inhalt ii; nöd eigens widergää)",
@@ -178,14 +178,14 @@ GSW = {
  "MAT.26.59": "[D Hoheprieschter]{1,3} und{4} [de]{5} [ganz]{7} [Hoch Rat]{6} [händ]{8} [aber]{2} [es falschs Züügnis]{9} [gäge]{10} [Jesus]{11,12} [gsuecht]{8}, [damit si]{13} [en]{14} [chönnted umbringe]{15},",
  "MAT.26.60": "und{1} [händ]{3} [keis]{2} [gfunde]{3}, [obwohl]{5} [vili]{4} [falschi Züüge]{6} [härechoo sind]{5}. [Zletscht]{7} [sind]{9} [aber]{8} [zwei]{10} [härechoo]{9}",
  "MAT.26.61": "und [händ gseit]{1}: «[Dä]{2} [hät gseit]{3}: ‹[Ich cha]{4} [de Tempel]{6,7} [vo Gott]{8,9} [abriisse]{5} und{10} [in]{11} [drü]{12} [Täg]{13} [ufbaue]{14}.›»",
- "MAT.26.62": "Und{1} [de Hoheprieschter]{3,4} [isch ufgstande]{2} und [hät]{5} [zu ihm]{6} [gseit]{5}: «[Antwortisch]{8} [nüüt]{7}? [Was]{9} [säged]{12} [die]{10} [gäge]{12} [dich]{11} [uus]{12}?»",
- "MAT.26.63": "[Jesus]{1,3} [hät]{4} [aber]{2} [gschwige]{4}. Und{5} [de Hoheprieschter]{6,7} [hät]{8} [zu ihm]{9} [gseit]{8}: «[Ich beschwöre]{10} [dich]{11} [bim]{12,13,15} [läbige]{16} [Gott]{14}, [dass]{17} [du]{19} [öis]{18} [seisch]{19}, [öb]{20} [du]{21} [de Christus]{23,24} [bisch]{22}, [de Sohn]{25,26} [vo Gott]{27,28}.»",
- "MAT.26.64": "[Jesus]{3,4} [seit]{1} [zu ihm]{2}: «[Du]{5} [häsch es gseit]{6}. [Aber]{7} [ich säge]{8} [öi]{9}: [Vo jetzt aa]{10,11} [gsehnd ir]{12} [de Mänschesohn]{13-16} [rächts]{18,19} [vo de Macht]{20,21} [sitze]{17} und{22} [uf]{24} [de Wolche]{25,26} [vom Himmel]{27,28} [choo]{23}.»",
+ "MAT.26.62": "Und{1} [de Hoheprieschter]{3,4} [isch ufgstande]{2} und [hät]{5} [zuen em]{6} [gseit]{5}: «[Antwortisch]{8} [nüüt]{7}? [Was]{9} [säged]{12} [die]{10} [gäge]{12} [dich]{11} [uus]{12}?»",
+ "MAT.26.63": "[Jesus]{1,3} [hät]{4} [aber]{2} [gschwige]{4}. Und{5} [de Hoheprieschter]{6,7} [hät]{8} [zuen em]{9} [gseit]{8}: «[Ich beschwöre]{10} [dich]{11} [bim]{12,13,15} [läbige]{16} [Gott]{14}, [dass]{17} [du]{19} [öis]{18} [seisch]{19}, [öb]{20} [du]{21} [de Christus]{23,24} [bisch]{22}, [de Sohn]{25,26} [vo Gott]{27,28}.»",
+ "MAT.26.64": "[Jesus]{3,4} [seit]{1} [zuen em]{2}: «[Du]{5} [häsch es gseit]{6}. [Aber]{7} [ich säge]{8} [öi]{9}: [Vo jetzt aa]{10,11} [gsehnd ir]{12} [de Mänschesohn]{13-16} [rächts]{18,19} [vo de Macht]{20,21} [sitze]{17} und{22} [uf]{24} [de Wolche]{25,26} [vom Himmel]{27,28} [choo]{23}.»",
  "MAT.26.65": "[Dänn]{1} [hät]{4} [de Hoheprieschter]{2,3} [sini]{7} [Chleider]{5,6} [verrisse]{4} und [gseit]{8}: «[Er hät gläschteret]{9}! [Für was]{10} [bruuched mir]{12,13} [no]{11} [Züüge]{14}? [Lueg]{15}, [jetzt]{16} [händ ir]{17} [d Läschterig]{18,19} [ghört]{17}.",
  "MAT.26.66": "[Was]{1} [meined]{3} [ir]{2}?» [Si]{4} [händ]{6,7} [aber]{5} [gantwortet]{6,7}: «[Er hät]{10} [de Tod]{9} [verdient]{8}!»",
  "MAT.26.67": "[Dänn]{1} [händ si]{2} [ihm]{6} [is]{3,4} [Gsicht]{5} [gspöit]{2} und{7} [en]{9} [mit de Füüscht]{8} [gschlage]{8}; [anderi]{10} [aber]{11} [händ em Chläpf gää]{12}",
  "MAT.26.68": "und [händ gseit]{1}: «[Weissag]{2} [öis]{3}, [Christus]{4}: [Wär]{5} [isch es]{6}, [wo]{7} [dich]{9} [gschlage hät]{8}?»",
- "MAT.26.69": "[De Petrus]{1,3} [isch]{4} [aber]{2} [dusse]{5} [im]{6,7} [Hof]{8} [gsässe]{4}. Und{9} [es]{12} [Dienschtmeitli]{13} [isch]{10} [zu ihm]{11} [härechoo]{10} und [hät gseit]{14}: «[Au]{15} [du]{16} [bisch]{17} [mit]{18} [Jesus]{19} [em Galiläer]{20,21} [gsii]{17}!»",
+ "MAT.26.69": "[De Petrus]{1,3} [isch]{4} [aber]{2} [dusse]{5} [im]{6,7} [Hof]{8} [gsässe]{4}. Und{9} [es]{12} [Dienschtmeitli]{13} [isch]{10} [zuen em]{11} [härechoo]{10} und [hät gseit]{14}: «[Au]{15} [du]{16} [bisch]{17} [mit]{18} [Jesus]{19} [em Galiläer]{20,21} [gsii]{17}!»",
  "MAT.26.70": "[Er]{1} [hät s]{3} [aber]{2} [vor]{4} [allne]{5} [abgstritte]{3} und [gseit]{6}: «[Ich weiss]{8} [nöd]{7}, [was]{9} [du seisch]{10}.»",
  "MAT.26.71": "[Won er]{1} [aber]{2} [zum]{3,4} [Tor]{5} [use isch]{1}, [hät]{6} [en]{7} [e anderi]{8} [gseh]{6} und{9} [seit]{10} [zu dene]{11}, wo [deet]{12} gsii sind: «[Dä]{13} [isch]{14} [mit]{15} [Jesus]{16} [em Nazoräer]{17,18} [gsii]{14}!»",
  "MAT.26.72": "Und{1} [wider]{2} [hät er s]{3} [mit]{4} [eme Eid]{5} [abgstritte]{3}: «[Ich känne]{8} [dä]{9} [Mänsch]{10} [nöd]{7}!» ~6(ὅτι leitet d direkt Red ii)",
@@ -761,7 +761,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-MAT-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

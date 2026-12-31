@@ -198,7 +198,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0046", "subject": "TU-JHN-004-043-054", "order": 1,
      "question_de": "Der Mann geht los, bevor er weiss, ob es stimmt: Was trägt ihn auf diesem Weg?",
      "note_de": "«Der Mann glaubte dem Wort, das Jesus zu ihm gesagt hatte, und machte sich auf den Weg» ([[JHN.4.50]]).",
-     "gsw": {"question_de": "De Maa gaat los, bevor er weiss, öb s stimmt: Was treit en uf däm Wäg?", "note_de": "«De Maa hät em Wort glaubt, wo Jesus zu ihm gseit hät, und hät sich uf de Wäg gmacht» ([[JHN.4.50]])."}},
+     "gsw": {"question_de": "De Maa gaat los, bevor er weiss, öb s stimmt: Was treit en uf däm Wäg?", "note_de": "«De Maa hät em Wort glaubt, wo Jesus zuen em gseit hät, und hät sich uf de Wäg gmacht» ([[JHN.4.50]])."}},
     {"id": "REFL-JHN-0047", "subject": "TU-JHN-004-043-054", "order": 2,
      "question_de": "Jesus scheint die Bitte zuerst abzuweisen: Warum bleibt der Vater dran?",
      "gsw": {"question_de": "Jesus schiint d Bitt zerscht abzwiise: Wieso bliibt de Vatter dra?"}},
@@ -326,7 +326,7 @@ REFLECTIONS = [
      "gsw": {"question_de": "Niemer redt offe über Jesus, us Angscht: Wänn schwiigsch du, obwohl d e Meinig häsch?", "note_de": "I de Mängi wird gmurmlet, aber niemer redt offe über ihn ([[JHN.7.12-JHN.7.13]])."}},
     {"id": "REFL-JHN-0078", "subject": "TU-JHN-007-010-013", "order": 2,
      "question_de": "Die Menge urteilt «er ist gut» oder «er verführt»: Was bräuchte es für ein eigenes Urteil?",
-     "gsw": {"question_de": "D Mängi urteilt «er isch guet» oder «er verfüert»: Was bruuchti s für es eigets Urteil?"}},
+     "gsw": {"question_de": "D Mängi urteilt «er isch guet» oder «er verfüert»: Was bruuchti s für es eiges Urteil?"}},
     # TU-JHN-007-014-024
     {"id": "REFL-JHN-0079", "subject": "TU-JHN-007-014-024", "order": 1,
      "question_de": "Wie urteilt man «nicht nach dem Augenschein»?",
@@ -444,7 +444,7 @@ REFLECTIONS = [
      "gsw": {"question_de": "D Eltere wiiched uus: Wie hettsch du a irere Stell gantwortet?", "note_de": "Si fürchted, us de Synagoge usgschlosse z wärde ([[JHN.9.22]])."}},
     {"id": "REFL-JHN-0107", "subject": "TU-JHN-009-013-023", "order": 2,
      "question_de": "Die einen sagen «nicht von Gott», die andern «Wie kann ein sündiger Mensch solche Zeichen tun?»: Welche Gründe haben beide Seiten?",
-     "gsw": {"question_de": "Di eine säged «nöd vo Gott», di andere «Wie chan en sündige Mänsch settigi Zeiche tue?»: Weli Gründ händ beidi Siite?"}},
+     "gsw": {"question_de": "Di eine säged «nöd vo Gott», di andere «Wie chan en sündige Mänsch söttigi Zeiche tue?»: Weli Gründ händ beidi Siite?"}},
     # TU-JHN-009-024-034
     {"id": "REFL-JHN-0108", "subject": "TU-JHN-009-024-034", "order": 1,
      "question_de": "«Eines weiss ich»: Was ist die Stärke einer Antwort, die nicht mehr behauptet, als sie weiss?",
@@ -602,7 +602,7 @@ REFLECTIONS = [
      "gsw": {"question_de": "Vil glaubed, säged s aber nöd: Was choschtet es Bekenntnis?", "note_de": "Si fürchted, us de Synagoge usgschlosse z wärde ([[JHN.12.42]])."}},
     {"id": "REFL-JHN-0146", "subject": "TU-JHN-012-037-043", "order": 2,
      "question_de": "Wie gehst du mit der Erklärung um, dass Unglaube «erfüllt», was Jesaja sagte?",
-     "gsw": {"question_de": "Wie gaasch du mit de Erklärig um, dass de Unglaube erfüllt, was de Jesaja gseit hät?"}},
+     "gsw": {"question_de": "Wie gaasch du mit de Erchlärig um, dass de Unglaube erfüllt, was de Jesaja gseit hät?"}},
     # TU-JHN-012-044-050
     {"id": "REFL-JHN-0147", "subject": "TU-JHN-012-044-050", "order": 1,
      "question_de": "«nicht gekommen, um die Welt zu richten, sondern um die Welt zu retten» – und doch gibt es ein Gericht: Wie verträgt sich das?",
@@ -648,7 +648,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0157", "subject": "TU-JHN-013-031-038", "order": 1,
      "question_de": "«Ein neues Gebot gebe ich euch»: Was ist neu daran, einander zu lieben?",
      "note_de": "Jesus fügt hinzu: «Wie ich euch geliebt habe» ([[JHN.13.34]]).",
-     "gsw": {"question_de": "«Es nöis Gebot gibe ich öi»: Was isch nöi dra, enand z liebe?", "note_de": "Jesus seit derzue: «Wie ich öi gliebt han» ([[JHN.13.34]])."}},
+     "gsw": {"question_de": "«Es nöis Gebot gib ich öi»: Was isch nöi dra, enand z liebe?", "note_de": "Jesus seit derzue: «Wie ich öi gliebt han» ([[JHN.13.34]])."}},
     {"id": "REFL-JHN-0158", "subject": "TU-JHN-013-031-038", "order": 2,
      "question_de": "Petrus verspricht viel und meint es ernst: Wie geht es dir mit Versprechen, die grösser sind als du?",
      "gsw": {"question_de": "De Petrus verspricht vil und meint s ärnscht: Wie gaat s dir mit Verspräche, wo grösser sind als du?"}},
@@ -680,7 +680,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0165", "subject": "TU-JHN-014-027-031", "order": 1,
      "question_de": "Was unterscheidet den Frieden, den Jesus gibt, von dem, den die Welt gibt?",
      "note_de": "«Nicht wie die Welt gibt, gebe ich euch» ([[JHN.14.27]]).",
-     "gsw": {"question_de": "Was unterscheidet de Fride, wo Jesus git, vo däm, wo d Wält git?", "note_de": "«Ich gibe öi nöd eso, wie d Wält git» ([[JHN.14.27]])."}},
+     "gsw": {"question_de": "Was unterscheidet de Fride, wo Jesus git, vo däm, wo d Wält git?", "note_de": "«Ich gib öi nöd eso, wie d Wält git» ([[JHN.14.27]])."}},
     {"id": "REFL-JHN-0166", "subject": "TU-JHN-014-027-031", "order": 2,
      "question_de": "«Steht auf, lasst uns von hier gehen!» – wohin führt dieser Aufbruch?",
      "gsw": {"question_de": "«Stönd uuf, mir gönd vo da wäg!» – wohi füert dä Ufbruch?"}},
@@ -712,7 +712,7 @@ REFLECTIONS = [
      "gsw": {"question_de": "D Jünger söled mit Hass rächne: Wie ghöred das Mänsche, wo würkli verfolgt wärded – und wie die, wo s nöd wärded?", "note_de": "«Wänn d Wält öi hasst, dänn wüssed, dass si mich vor öi ghasst hät» ([[JHN.15.18]])."}},
     {"id": "REFL-JHN-0173", "subject": "TU-JHN-015-018-027", "order": 2,
      "question_de": "Der Geist legt Zeugnis ab «und auch ihr»: Was ist das Eigene am Zeugnis der Jünger?",
-     "gsw": {"question_de": "De Geischt leit Züügnis ab «und au ir»: Was isch s Eigete am Züügnis vo de Jünger?"}},
+     "gsw": {"question_de": "De Geischt leit Züügnis ab «und au ir»: Was isch s Eigene am Züügnis vo de Jünger?"}},
     # SUM-CH-JHN-016
     {"id": "REFL-JHN-0174", "subject": "SUM-CH-JHN-016", "order": 1,
      "question_de": "Jesus sagt den Jüngern Schweres im Voraus: Hilft es, Schweres vorher zu wissen?",
@@ -1378,7 +1378,7 @@ RECEPTIONS = [
      },
      "gsw": {
       "period_de": "1965 bis hüt",
-      "text_de": "D Passionsgschicht vom Johannes, i dere oft pauschal «d Jude» handled, isch dur Jahrhundert zur Aachlag vo allne Jude bruucht worde und hät Judefiindschaft gnährt. S Zweit Vatikanisch Konzil haltet i de Erklärig «Nostra aetate» fescht: Zwar hebed jüdischi Obrigkeite mit ire Aahänger uf de Tod vo Christus drängt (mit Verwiis uf [[JHN.19.6]]); aber me dörf das Gscheh weder allne Jude, wo dänn gläbt händ, no de hütige Jude zur Lascht legge. Nöieri Uslegig fröget, wän s Evangelium mit «de Jude» jewiils meint."
+      "text_de": "D Passionsgschicht vom Johannes, i dere oft pauschal «d Jude» handled, isch dur Jahrhundert zur Aachlag vo allne Jude bruucht worde und hät Judefiindschaft gnährt. S Zweit Vatikanisch Konzil haltet i de Erchlärig «Nostra aetate» fescht: Zwar hebed jüdischi Obrigkeite mit ire Aahänger uf de Tod vo Christus drängt (mit Verwiis uf [[JHN.19.6]]); aber me dörf das Gscheh weder allne Jude, wo dänn gläbt händ, no de hütige Jude zur Lascht legge. Nöieri Uslegig fröget, wän s Evangelium mit «de Jude» jewiils meint."
      }
     },
     {

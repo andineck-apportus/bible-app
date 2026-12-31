@@ -2,6 +2,13 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.49 — 2026-12-31 — Züritüütsch: zehn Formen entschieden, «Hiob» überall gleich
+
+- **Zehn Mundartformen in allen Büchern einheitlich** (Entscheid Andi Neck nach Vorlage mit Satzbeispielen und Auszählung echter Texte): «goldig», «findt», «erchläre», «eigeni», «söttig», «zuen em» (betont bleibt «zu ihm»), «gscheht», «sibte», «befiehlt», «ich gib». Bibeltext, Wortzuordnung, Zusammenfassungen und Erklärtexte sind angeglichen; `scripts/mundart.py` prüft die Formen auch in neuen Übersetzungen.
+- **Anrede an Gott:** In Gebeten heisst es auf Züritüütsch «JHWH, du Gott vo Israel» statt «JHWH, de Gott vo Israel», zum Beispiel [[1KI.8.23]]. Wo über Gott gesprochen wird, bleibt der Artikel.
+- **Kürzel passen zum Buchnamen:** Die App zitiert «Hiob 19,25», «Pred 3,1» und «Hes 37,1» statt «Ijob», «Koh» und «Ez». Eingaben mit den alten Kürzeln funktionieren weiterhin. Auch in den Erklärtexten steht überall «Hiob».
+- Regeln in [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md) und [BIBELSTELLEN.md](docs/BIBELSTELLEN.md). Muttersprachlich geprüft sind die Texte als Ganzes nicht.
+
 ## v1.48 — 2026-12-29 — Nehemia, Ester und Hiob übersetzt
 
 - **Nehemia, Ester und Hiob ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1642 Verse in 202 Abschnitten (Nehemia 405, Ester 167, Hiob 1070 Verse), mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für jedes Buch. Damit stehen vierundvierzig ganze Bücher in der App.

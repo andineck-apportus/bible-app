@@ -121,7 +121,7 @@ PRINCIPLES = [
   "Glaube zeigt sich im gwöhnliche Alltag und wird a däm gmässe: Wär seit, er kenni Gott, söll s mit sine Tate nöd verleugne ([[TIT.1.16]])."),
  ("PRIN-TIT-0002", ["FIND-TIT-0006", "INT-TIT-0005"],
   "Freundlichkeit gegenüber allen Menschen gründet in Gottes Freundlichkeit, nicht in der eigenen Vortrefflichkeit: Auch die Glaubenden waren einmal verirrt ([[TIT.3.2-TIT.3.5]]).", "probable",
-  "Fründlichkeit gägenüber allne Mänsche gründet i de Fründlichkeit vo Gott, nöd i de eigete Vortrefflichkeit: Au d Gläubige sind emal verirrt gsii ([[TIT.3.2-TIT.3.5]])."),
+  "Fründlichkeit gägenüber allne Mänsche gründet i de Fründlichkeit vo Gott, nöd i de eigene Vortrefflichkeit: Au d Gläubige sind emal verirrt gsii ([[TIT.3.2-TIT.3.5]])."),
 ]
 APPLICATIONS = [
  ("APP-TIT-0001", "PRIN-TIT-0001",

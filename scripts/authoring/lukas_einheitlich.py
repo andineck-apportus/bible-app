@@ -84,7 +84,7 @@ EGEN_GSW = ("Erzählformle ἐγένετο («es isch gsii») nach em Vorbild vo
             "en Abschnitt aafangt, isch si widergää – καὶ ἐγένετο «Und es isch gsii», ἐγένετο δέ «Es isch aber gsii», wie i "
             "[[LUK.11.1]] (" + _marken(ABSCHNITTSBEGINN) + "). Innerhalb vom Abschnitt, wo si nume de nächscht Schritt "
             "aahänkt, isch si nöd eigens widergää, wil si de Satz deet nur schwärfällig macht (" + _marken(INNERHALB) + "). "
-            "Wo ἐγένετο es eigets Verb isch («isch worde», «isch choo», «isch gsii», «hät s gää»), isch es eso übersetzt.")
+            "Wo ἐγένετο es eiges Verb isch («isch worde», «isch choo», «isch gsii», «hät s gää»), isch es eso übersetzt.")
 EGEN_SKIP_DE = "ἐγένετο «es geschah»: Erzählformel innerhalb des Abschnitts; nicht eigens wiedergegeben"
 EGEN_SKIP_GSW = "ἐγένετο «es isch gsii»: Erzählformle innerhalb vom Abschnitt; nöd eigens widergää"
 
@@ -131,7 +131,7 @@ MUNDART = {
     "dar", "daarstelle": "darstelle", "daarstellig": "darstellig", "daarstellt": "darstellt", "daarzstelle":
     "darzstelle", "daate": "date", "einzaal": "einzahl", "zaal": "zahl", "zaale": "zahle", "zaalt": "zahlt",
     "zaalzeiche": "zahlzeiche", "meerzaal": "mehrzahl", "värszaale": "värszahle", "erchläärt": "erchlärt",
-    "erkläärig": "erklärig", "erkläärige": "erklärige", "erfaart": "erfahrt", "faarplan": "fahrplan", "himmelfaart":
+    "erkläärig": "erchlärig", "erkläärige": "erchlärige", "erfaart": "erfahrt", "faarplan": "fahrplan", "himmelfaart":
     "himmelfahrt", "widerfaare": "widerfahre", "gfaar": "gfahr", "fleet": "fleht", "frööge": "fröge", "fääled":
     "fehled", "fäälentwicklige": "fehlentwicklige", "fääler": "fehler", "verfäält": "verfehlt", "gleerte": "glehrte",
     "gläägeheit": "glägeheit", "gnaad": "gnad", "graabe": "grabe", "groosszügig": "grosszügig", "gseend": "gsehnd",
@@ -189,7 +189,7 @@ MUNDART = {
     "treui": "tröii", "niedrigi": "nidrigi", "niedrigkeit": "nidrigkeit",
     "gliederig": "gliderig", "gliederigsbild": "gliderigsbild", "siebezäh": "sibezäh", "siebetägig": "sibetägig",
     "siebetägige": "sibetägige", "underschid": "underschiid", "unterschid": "underschiid", "abschid": "abschiid",
-    "abschidsred": "abschiidsred", "erkläärige": "erklärige", "erkläärig": "erklärig", "stärn": "stern",
+    "abschidsred": "abschiidsred", "erkläärige": "erchlärige", "erkläärig": "erchlärig", "stärn": "stern",
     "stärne": "sterne", "abegchnüület": "abegchnület", "chnüület": "chnület", "umchehrig": "umkehrig",
     "umchehr": "umkehr", "krüüzti": "gchrüüzti", "chrüzigig": "chrüüzigig",
     "überiicho": "überiichoo", "umcho": "umchoo", "inezcho": "inezchoo", "entcho": "entchoo", "ender": "eher",

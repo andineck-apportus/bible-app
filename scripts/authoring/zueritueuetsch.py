@@ -132,7 +132,7 @@ w("translations", {"id": "TRANS-MAT-006-005-015-GSW-ZH-WORKING", **COMMON, "tags
 
 # ---------------------------------------------------------------- Lukas 11,1–4
 LK = {
-    1: "Und es isch gsii, won er amene Ort am Bätte gsii isch: Won er ufghört hät, hät eine vo sine Jünger zu ihm gseit: «Herr, leer öis bätte, wie au de Johannes sini Jünger glehrt hät.»",
+    1: "Und es isch gsii, won er amene Ort am Bätte gsii isch: Won er ufghört hät, hät eine vo sine Jünger zuen em gseit: «Herr, leer öis bätte, wie au de Johannes sini Jünger glehrt hät.»",
     2: "Er hät zu ine gseit: «Wänn ir bätted, säged: ‹Vatter, diin Name söll gheiliget wärde, diis Riich söll choo.",
     3: "Öises täglich Broot gib üs Taag für Taag.",
     4: "Und vergib öis öisi Sünde, dänn au mir sälber vergänd jedem, wo öis öppis schuldig isch; und füer öis nöd i d Versuechig.›»",
@@ -170,8 +170,8 @@ MK = {
     28: "Amen, ich säg s öi: Alles wird de Söhn vo de Mänsche vergää, d Sünde und d Läschterige, so vil si au läschtered.",
     29: "Wär aber gäge de Heilig Geischt läschteret, hät i Ewigkeit kei Vergäbig, sondern isch schuldig a ere ewige Sünd.»",
     30: "Si händ nämli gseit: «Er hät en unreine Geischt.»",
-    31: "Und sini Mueter und sini Brüeder chömed, und wo si dusse gstande sind, händ si zu ihm gschickt und en la rüefe.",
-    32: "Und e Mängi isch um en ume gsässe, und si säged zu ihm: «Lueg, dini Mueter und dini Brüeder sind dusse und sueched dich.»",
+    31: "Und sini Mueter und sini Brüeder chömed, und wo si dusse gstande sind, händ si zuen em gschickt und en la rüefe.",
+    32: "Und e Mängi isch um en ume gsässe, und si säged zuen em: «Lueg, dini Mueter und dini Brüeder sind dusse und sueched dich.»",
     33: "Und er git ine zur Antwort: «Wär isch mini Mueter, und wär sind mini Brüeder?»",
     34: "Und er luegt die aa, wo im Chreis um en ume sitzed, und seit: «Lueg, mini Mueter und mini Brüeder!",
     35: "Dänn wär de Wile vo Gott tuet, dä isch min Brüeder und mini Schwöschter und mini Mueter.»",

@@ -258,6 +258,31 @@ Bibelausgaben von Weber und Boesch und Schobingers Grammatik). Fester Name, geht
 
 **Verneinung:** `nöd` (betont `nööd`), doppelte Verneinung ist Mundart und erlaubt (`er hät nie nüüt gseit`).
 
+### Entscheide vom 31.12.2026 (Andi Neck)
+
+Zehn Formen standen im Bestand verschieden. Vorgelegt mit Satzbeispielen und einer Auszählung echter Texte (rund 300 000 Wörter, vor allem Alemannische
+Wikipedia, dazu Blogs und eine Mundartausgabe des Blick; dieselben Texte wie oben, hier Wörter statt Texte gezählt):
+
+| Form | nicht | Beispiel | echte Texte |
+|---|---|---|---|
+| `goldig` | guldig | de goldig Altar ([[EXO.40.26]]) | 13 : 0 |
+| `findt` | findet | Und wänn er chunnt, findt er s gwüscht ([[LUK.11.25]]) | 45 : 24 |
+| `erchläre`, `Erchlärig` | erkläre | s isch schwär z erchläre ([[HEB.5.11]]); aber `verkläre`, `Verklärig` | 24 : 9 |
+| `eigeni`, `eigene`, `eigener` | eiget- | sini eigeni Lascht ([[GAL.6.5]]) | 37 : 6 |
+| `söttig`, `söttigi`, `söttigs` | settig | es söttigs Chind ([[MAT.18.5]]) | 29 : 15 |
+| `zuen em` | zu ihm | Si säged zuen em ([[MAT.20.33]]) | 3 : 0 |
+| `gscheht` | gschiet | was gscheht dänn am dürre? ([[LUK.23.31]]) | kaum Belege |
+| `sibte` | sibete | am sibte Tag ([[EXO.16.30]]); aber `sibetuusig` | kaum Belege |
+| `befiehlt`, `befiehl!`, `empfiehlt` | befihlt, befilt | was JHWH öi befiehlt ([[NUM.9.8]]) | keine Belege |
+| `ich gib`, `ich vergib` | ich gibe | Lueg, ich gib ihm min Bund ([[NUM.25.12]]) | 1 : 1 |
+
+- **`eigen` gebeugt:** männlich `sin eigene Lohn`, weiblich `sini eigeni Stadt`, sächlich `sis eigene Huus`, aber nach `es` und `keis` `es eiges Grab`;
+  Mehrzahl `di eigene Lüüt`. Das Nomen bleibt `Eigetum`; `eigentli` (nicht «eigetli»).
+- **Betontes `zu ihm` bleibt:** am Satzanfang (`Zu ihm chömed ir`), vorangestellt (`und zu ihm seit er`), bei `ghöre` (`ghört dä nöd zu ihm`), nach `au`, vor
+  `elei`, `sälber` und neben einem zweiten `zu` (`zu ihm und zu de Manne`), dazu `Also wänd mir zu ihm usegaa` ([[HEB.13.13]]).
+- **Anrede an Gott:** `JHWH, du Gott vo Israel`, nicht «JHWH, de Gott vo Israel». Wo über Gott gesprochen wird, bleibt der Artikel.
+- Ebenso, ohne eigene Vorlage: `achzg` auch in Zusammensetzungen (`achzgtuusig`).
+
 ### Gott, Jesus und der Heilige Geist (Entscheid Andi Neck 2026-11-24)
 
 - **Gott und Jesus ohne Artikel**, wie man in der Schweiz von ihnen spricht: «Jesus hät gseit», «Gott hät d Wält gmacht», «vo Jesus», «zu Gott», «bi Jesus» (nicht «de Jesus», «em Jesus», «vom Jesus»). Die übrigen Personennamen behalten den Artikel (de Petrus, d Maria).

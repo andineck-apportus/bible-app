@@ -105,13 +105,13 @@ GSW = {
  # ------------------------------------------------------------ Kapitel 4
  "MAT.4.1": "[Dänn]{1} [hät]{4} [de Geischt]{8-10} [Jesus]{2,3} [i]{5} [d Wüeschti]{6,7} [ufegfüert]{4}, [damit]{11} [de Tüüfel]{12-14} [en versuecht]{11}.",
  "MAT.4.2": "Und{1} [won er]{2} [vierzg]{4} [Täg]{3} und{5} [vierzg]{7} [Nächt]{6} [gfaschtet hät]{2}, [hät er]{9} [am Schluss]{8} [Hunger überchoo]{9}.",
- "MAT.4.3": "Und{1} [de Versuecher]{3,4} [isch härechoo]{2} und [hät]{5} [zu ihm]{6} [gseit]{5}: «[Wänn]{7} du [de Sohn]{8} [vo Gott]{10,11} [bisch]{9}, dänn [säg]{12}, [dass]{13} [die]{16} [Stei]{14,15} [zu Brot]{17} [wärded]{18}!»",
+ "MAT.4.3": "Und{1} [de Versuecher]{3,4} [isch härechoo]{2} und [hät]{5} [zuen em]{6} [gseit]{5}: «[Wänn]{7} du [de Sohn]{8} [vo Gott]{10,11} [bisch]{9}, dänn [säg]{12}, [dass]{13} [die]{16} [Stei]{14,15} [zu Brot]{17} [wärded]{18}!»",
  "MAT.4.4": "[Er]{1} [aber]{2} [hät gantwortet]{3} und [gseit]{4}: «[Es staat gschribe]{5}: ‹[De Mänsch]{11,12} [läbt]{10} [nöd]{6} [nur]{9} [vom]{7} [Brot]{8}, [sondern]{13} [vo]{14} [jedem]{15} [Wort]{16}, wo [us]{18} [em Mund]{19} [vo Gott]{20} [chunnt]{17}.›»",
  "MAT.4.5": "[Dänn]{1} [nimmt]{2} [en]{3} [de Tüüfel]{4,5} [mit]{2} [i]{6} [di heilig]{7,8} [Stadt]{9}, und{10} [er hät]{11} [en]{12} [uf]{13} [d Zinne]{14,15} [vom Tempel]{16,17} [gstellt]{11}",
- "MAT.4.6": "und{1} [seit]{2} [zu ihm]{3}: «[Wänn]{4} du [de Sohn]{5} [vo Gott]{7,8} [bisch]{6}, dänn [rüer]{9} [dich]{10} [abe]{11}! [Es staat]{12} [nämli]{13} [gschribe]{12}: ‹[Er git]{18} [sine]{17} [Ängel]{15,16} [dinetwäge]{19,20} [de Uftrag]{18}, und{21} [si träged]{24} [dich]{25} [uf]{22} [de Händ]{23}, [damit]{26} du [din]{32} [Fuess]{30,31} [nöd]{26} [a]{28} [en Stei]{29} [aaschlaasch]{27}.›» ~14(ὅτι leitet s Zitat ii)",
- "MAT.4.7": "[Jesus]{3,4} [hät]{1} [zu ihm]{2} [gseit]{1}: «[Es staat]{6} [au]{5} [gschribe]{6}: ‹[Du söllsch]{8} [de Herr]{9}, [din]{12} [Gott]{10,11}, [nöd]{7} [uf d Prob stelle]{8}.›»",
+ "MAT.4.6": "und{1} [seit]{2} [zuen em]{3}: «[Wänn]{4} du [de Sohn]{5} [vo Gott]{7,8} [bisch]{6}, dänn [rüer]{9} [dich]{10} [abe]{11}! [Es staat]{12} [nämli]{13} [gschribe]{12}: ‹[Er git]{18} [sine]{17} [Ängel]{15,16} [dinetwäge]{19,20} [de Uftrag]{18}, und{21} [si träged]{24} [dich]{25} [uf]{22} [de Händ]{23}, [damit]{26} du [din]{32} [Fuess]{30,31} [nöd]{26} [a]{28} [en Stei]{29} [aaschlaasch]{27}.›» ~14(ὅτι leitet s Zitat ii)",
+ "MAT.4.7": "[Jesus]{3,4} [hät]{1} [zuen em]{2} [gseit]{1}: «[Es staat]{6} [au]{5} [gschribe]{6}: ‹[Du söllsch]{8} [de Herr]{9}, [din]{12} [Gott]{10,11}, [nöd]{7} [uf d Prob stelle]{8}.›»",
  "MAT.4.8": "[Wider]{1} [nimmt]{2} [en]{3} [de Tüüfel]{4,5} [mit]{2} [uf]{6} [en ganz]{9} [höche]{8} [Bärg]{7} und{10} [zeigt]{11} [ihm]{12} [alli]{13} [Riich]{14,15} [vo de Wält]{16,17} und{18} [iri]{21} [Herrlichkeit]{19,20}",
- "MAT.4.9": "und{1} [hät]{2} [zu ihm]{3} [gseit]{2}: «[Das]{4} [alles]{6} [gibe ich]{7} [dir]{5}, [wänn]{8} du [di uf de Bode wirfsch]{9} und [mich]{11} [aabättisch]{10}.»",
+ "MAT.4.9": "und{1} [hät]{2} [zuen em]{3} [gseit]{2}: «[Das]{4} [alles]{6} [gib ich]{7} [dir]{5}, [wänn]{8} du [di uf de Bode wirfsch]{9} und [mich]{11} [aabättisch]{10}.»",
  "MAT.4.10": "[Dänn]{1} [seit]{2} [Jesus]{4,5} [zu ihm]{3}: «[Gang wäg]{6}, [Satan]{7}! [Es staat]{8} [nämli]{9} [gschribe]{8}: ‹[Du söllsch]{14} [de Herr]{10}, [din]{13} [Gott]{11,12}, [aabätte]{14} und{15} [nu]{17} [ihm]{16} [diene]{18}.›»",
  "MAT.4.11": "[Dänn]{1} [laat]{2} [de Tüüfel]{4,5} [vo ihm]{3} [ab]{2}, und{6} [lueg]{7}, [Ängel]{8} [sind härechoo]{9} und{10} [händ]{11} [ihm]{12} [dienet]{11}.",
  "MAT.4.12": "[Won er]{1} [aber]{2} [ghört hät]{1}, [dass]{3} [de Johannes]{4} [usgliferet worde isch]{5}, [hät er sich]{6} [uf]{7} [Galiläa]{8,9} [zruggzoge]{6}.",
@@ -317,7 +317,7 @@ DEC_GSW = [
  ("MAT.3.14", "hät en wele devo abhalte", "interpretive", "διεκώλυεν αὐτὸν", "hät en abghalte", ["hät probiert, en abzhalte"],
   "Imperfekt vom Versuech: De Johannes wott, aber er macht s nöd. S Gspröch [[MAT.3.14]]–[[MAT.3.15]] hät nur de Matthäus."),
  ("MAT.3.15", "di ganz Grächtigkeit z erfülle", "interpretive", "πληρῶσαι πᾶσαν δικαιοσύνην", "alli Grächtigkeit z erfülle", ["alles z tue, was Gott wott"],
-  "Grundentscheid fürs Matthäusevangelium: δικαιοσύνη überall «Grächtigkeit» (7-mal). Gmeint isch meischtens s rächt Tue nach em Wille vo Gott. Was es da heisst, wird verschide erklärt (Ghorsam, Verbundeheit mit em Volk, Erfüllig vo de Schrift). «Öis» cha Jesus und de Johannes meine oder Jesus elei."),
+  "Grundentscheid fürs Matthäusevangelium: δικαιοσύνη überall «Grächtigkeit» (7-mal). Gmeint isch meischtens s rächt Tue nach em Wille vo Gott. Was es da heisst, wird verschide erchlärt (Ghorsam, Verbundeheit mit em Volk, Erfüllig vo de Schrift). «Öis» cha Jesus und de Johannes meine oder Jesus elei."),
  ("MAT.3.15", "laat er en mache", "adapted", "ἀφίησιν αὐτόν", "laat er en", ["laat er s zue"],
   "S gliich Verb wie «Lass es zue» am Aafang vom Vers."),
  ("MAT.3.16", "grad", "literal", "εὐθὺς", None, ["sofort"],
@@ -327,7 +327,7 @@ DEC_GSW = [
  ("MAT.3.16", "d Himmel sind ufgange", "literal", "ἠνεῴχθησαν οἱ οὐρανοί", None, None,
   "Plural wie im Griechische; rüeiger als s «Ufriisse» bim Markus ([[MRK.1.10]]). Zur Läsart «sind ihm ufgange» lueg d Alternative."),
  ("MAT.3.17", "Dä isch min liebe Sohn", "literal", "Οὗτός ἐστιν ὁ υἱός μου ὁ ἀγαπητός", None, ["Das isch min Sohn, wo ich gern han"],
-  "Bim Matthäus redt d Stimm über Jesus («Dä isch»), bim Markus zu ihm («Du bisch»). Aaklang a [[PSA.2.7]] und [[ISA.42.1]]."),
+  "Bim Matthäus redt d Stimm über Jesus («Dä isch»), bim Markus zuen em («Du bisch»). Aaklang a [[PSA.2.7]] und [[ISA.42.1]]."),
  ("MAT.4.1", "Tüüfel", "literal", "διαβόλου", "Verleumder", None,
   "διάβολος heisst wörtli «Verleumder»; überall «Tüüfel». I [[MAT.4.3]] heisst er «de Versuecher», i [[MAT.4.10]] «Satan»."),
  ("MAT.4.1", "en versuecht", "adapted", "πειρασθῆναι ὑπὸ τοῦ διαβόλου", "für vom Tüüfel versuecht z wärde", ["uf d Prob stellt"],
@@ -469,7 +469,7 @@ ALTS = [
    "Laut der automatischen Zuordnung lesen 01, 03, 04 und 05 ἔστησεν, 032 ἵστησιν."],
   ["S Präsens cha as vorig παραλαμβάνει («nimmt») aaglicht sii; umgekehrt cha de Aorist e Glättig sii.",
    "Nach de automatische Zueornig läsed 01, 03, 04 und 05 ἔστησεν, 032 ἵστησιν."]),
- ("VAR-SBLGNTAPP-MAT-004-009-01:R2", "MAT.4.9", "und sagte zu ihm", "und sagt zu ihm", "und hät zu ihm gseit", "und seit zu ihm", "gering",
+ ("VAR-SBLGNTAPP-MAT-004-009-01:R2", "MAT.4.9", "und sagte zu ihm", "und sagt zu ihm", "und hät zuen em gseit", "und seit zu ihm", "gering",
   "Präsens statt Vergangenheit; der Sinn bleibt gleich.", "Präsens statt Vergangeheit; de Sinn bliibt gliich.",
   {"R1": [("εἶπεν", "sagte", "WH, Treg, NA28")], "R2": [("λέγει", "sagt", "RP")]},
   {"R1": [("εἶπεν", "hät gseit", "WH, Treg, NA28")], "R2": [("λέγει", "seit", "RP")]},
@@ -551,7 +551,7 @@ UNITS_GSW = {
  "TU-MAT-003-001-017": ("De Johannes de Täufer und d Taufi vo Jesus",
   "De Johannes de Täufer tritt i de Wüeschti vo Judäa uuf und verchündet: «Chehred um, dänn s Riich vo de Himmel isch nöch choo!»; de Erzeller bezieht s Wort us [[ISA.40.3]] uf ihn. D Lüüt us Jerusalem, ganz Judäa und de Gäged um de Jordan lönd sich vo ihm taufe und bekännd iri Sünde. De Pharisäer und Sadduzäer, wo zu sinere Taufi chömed, seit er Viperebruet, verlangt Frucht, wo zur Umkehr passt, und seit, d Axt liggi scho a de Wurzle vo de Bäum; er chündet en Stärchere aa, wo mit Heiligem Geischt und Füür wird taufe. Jesus chunnt vo Galiläa, zum sich la taufe. De Johannes wott en abhalte, laat en aber mache, wo Jesus seit, eso ghöri es sich, alli Grächtigkeit z erfülle. Nach de Taufi gönd d Himmel uuf, Jesus gseht de Geischt vo Gott wie e Tuube uf sich choo, und e Stimm seit: «Dä isch min liebe Sohn.»"),
  "TU-MAT-003-001-012": ("De Johannes de Täufer",
-  "I dene Täg tritt de Johannes de Täufer i de Wüeschti vo Judäa uuf und verchündet: «Chehred um, dänn s Riich vo de Himmel isch nöch choo!» De Erzeller seit, vo ihm redi de Jesaja: d Stimm vo eim, wo i de Wüeschti rüeft ([[ISA.40.3]]). De Johannes hät es Gwand us Kamelhaar und en lädrige Gurt aa und isst Höischrecke und wilde Hung. Jerusalem, ganz Judäa und d Gäged um de Jordan gönd zu ihm use; d Lüüt lönd sich im Jordan vo ihm taufe und bekännd iri Sünde. Won er vili Pharisäer und Sadduzäer zu sinere Taufi gseht choo, seit er ine Viperebruet und verlangt Frucht, wo zur Umkehr passt. Si söled sich nöd druf berüefe, dass de Abraham ire Vatter isch, dänn Gott chönn us Stei em Abraham Chind erwecke; d Axt liggi scho a de Wurzle vo de Bäum. Er tauft mit Wasser zur Umkehr; dä, wo nach ihm chunnt, isch stärcher als er, wird mit Heiligem Geischt und Füür taufe, sin Weize i d Schüür sammle und d Sprüür mit Füür verbrenne, wo nie usgaat."),
+  "I dene Täg tritt de Johannes de Täufer i de Wüeschti vo Judäa uuf und verchündet: «Chehred um, dänn s Riich vo de Himmel isch nöch choo!» De Erzeller seit, vo ihm redi de Jesaja: d Stimm vo eim, wo i de Wüeschti rüeft ([[ISA.40.3]]). De Johannes hät es Gwand us Kamelhaar und en lädrige Gurt aa und isst Höischrecke und wilde Hung. Jerusalem, ganz Judäa und d Gäged um de Jordan gönd zuen em use; d Lüüt lönd sich im Jordan vo ihm taufe und bekännd iri Sünde. Won er vili Pharisäer und Sadduzäer zu sinere Taufi gseht choo, seit er ine Viperebruet und verlangt Frucht, wo zur Umkehr passt. Si söled sich nöd druf berüefe, dass de Abraham ire Vatter isch, dänn Gott chönn us Stei em Abraham Chind erwecke; d Axt liggi scho a de Wurzle vo de Bäum. Er tauft mit Wasser zur Umkehr; dä, wo nach ihm chunnt, isch stärcher als er, wird mit Heiligem Geischt und Füür taufe, sin Weize i d Schüür sammle und d Sprüür mit Füür verbrenne, wo nie usgaat."),
  "TU-MAT-003-013-017": ("D Taufi vo Jesus",
   "Jesus chunnt vo Galiläa a de Jordan zum Johannes, zum sich vo ihm la taufe. De Johannes wott en abhalte, dänn er heb s nötig, vo Jesus tauft z wärde. Jesus antwortet: «Lass es jetzt zue! Dänn so ghört es sich für öis, alli Grächtigkeit z erfülle.» Dänn laat de Johannes en mache. Wo Jesus nach de Taufi us em Wasser ufechunnt, gönd d Himmel uuf; er gseht de Geischt vo Gott wie e Tuube abechoo und uf sich choo, und e Stimm us de Himmel seit: «Dä isch min liebe Sohn, a däm han ich Gfalle gfunde.»"),
  "TU-MAT-004-001-025": ("D Versuechig und de Aafang z Galiläa",
@@ -605,7 +605,7 @@ NOTES_GSW = [
  ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) und em deet erfasste "
-  "Wortluut vo de CNTR-Transkriptione, nöd uf eigeter Prüefig vo de Handschrifte."),
+  "Wortluut vo de CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),
  ("Einheitlichi Begriff im Matthäus: «s Riich vo de Himmel», «s Riich vo Gott», «de Mänschesohn», «Amen, ich säge öi», «Vatter i "
   "de Himmel», ἰδού «lueg», εὐθέως/εὐθύς «grad», τότε «dänn», «Chehred um», «Umkehr», «Dämon», «Bsässne», «de Heilig Geischt» (mit Artikel wie im Griechische, ohni Artikel «Heilige Geischt»), "
   "«Christus», d Erfüllungsformle «damit erfüllt wird, was … dur de Prophet gseit worde isch»."),
@@ -693,7 +693,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-MAT-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

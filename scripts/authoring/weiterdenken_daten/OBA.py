@@ -86,7 +86,7 @@ REFLECTIONS = [
     {"id": "REFL-OBA-0013", "subject": "TU-OBA-001-019-021", "order": 1,
      "question_de": "Was erhofften Verbannte, die solche Ortsnamen hörten?",
      "note_de": "Von den Verbannten Jerusalems, «die in Sefarad sind», heisst es, sie würden die Städte des Negev in Besitz nehmen ([[OBA.1.20]]).",
-     "gsw": {"question_de": "Was händ Verbannti ghoffet, wo settigi Ortsnäme ghört händ?",
+     "gsw": {"question_de": "Was händ Verbannti ghoffet, wo söttigi Ortsnäme ghört händ?",
              "note_de": "Vo de Verbannte vo Jerusalem, «wo i Sefarad sind», heisst s, si wärded d Städt vom Negev in Bsitz näh ([[OBA.1.20]])."}},
     {"id": "REFL-OBA-0014", "subject": "TU-OBA-001-019-021", "order": 2,
      "question_de": "Was ändert der letzte Satz an allem, was vorher kam?",

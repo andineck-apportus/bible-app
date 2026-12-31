@@ -161,7 +161,7 @@ REFLECTIONS = [
     {"id": "REFL-1JN-0027", "subject": "TU-1JN-003-019-024", "order": 1,
      "question_de": "Was tröstet, wenn das eigene Herz einen verurteilt?",
      "note_de": "«Gott ist grösser als unser Herz und weiss alles» ([[1JN.3.20]]).",
-     "gsw": {"question_de": "Was tröschtet, wänn s eiget Herz eim verurteilt?",
+     "gsw": {"question_de": "Was tröschtet, wänn s eigene Herz eim verurteilt?",
              "note_de": "«Gott isch grösser als öises Herz und weiss alles» ([[1JN.3.20]])."}},
     {"id": "REFL-1JN-0028", "subject": "TU-1JN-003-019-024", "order": 2,
      "question_de": "Warum werden Glauben und Lieben hier ein einziges Gebot genannt?",

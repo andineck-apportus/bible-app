@@ -102,6 +102,15 @@ with tempfile.TemporaryDirectory() as t:
     import mundart_angleichen
     assert mundart_angleichen.auszeichnung("Bi{2} ich{2} dört{3}, wän{1} [cha]{4} ich{4}? Im Nu{5}, nu{6} moorn{7} [ich bi]{8}.") == \
         "Bin{2} ich{2} deet{3}, wän{1} [chan]{4} ich{4}? Im Nu{5}, nur{6} morn{7} [ich bi]{8}."
+    # Entscheide vom 31.12.2026: «eigen» gebeugt, «zuen em» ausser betont, auch über Wortnummern hinweg
+    for alt, neu in (("sini{1} eiget{2} Stadt{3}, es{4} eigets{5} Grab{6}, [sis eiget]{7} Huus{8}, s Eigetum", "sini{1} eigeni{2} Stadt{3}, es{4} eiges{5} Grab{6}, [sis eigene]{7} Huus{8}, s Eigetum"),
+                     ("hät{1} zu{2} ihm{3} gseit{4}, [zu ihm]{5}", "hät{1} zuen{2} em{3} gseit{4}, [zuen em]{5}"),
+                     ("ghört{1} dä{2} nöd{3} zu{4} ihm{5}. Zu ihm chömed ir.", "ghört{1} dä{2} nöd{3} zu{4} ihm{5}. Zu ihm chömed ir."),
+                     ("händ das ghört und händ zu ihm gseit", "händ das ghört und händ zuen em gseit"),
+                     ("De Verklärig vo Jesus erklärt er am sibete Tag, sibetuusig", "De Verklärig vo Jesus erchlärt er am sibte Tag, sibetuusig"),
+                     ("er befilt, ich gibe, das gschiet, er findet settigs Guldigs", "er befiehlt, ich gib, das gscheht, er findt söttigs Goldigs")):
+        assert mundart_angleichen.auszeichnung(alt) == neu, mundart_angleichen.auszeichnung(alt)
+        assert not mundart_angleichen.mundart.pruefe(neu), mundart_angleichen.mundart.pruefe(neu)
     assert mundart_angleichen.auszeichnung("vorus{22,23}[gschickt]{19}, damit{17} er{3} vorus{4} gaat{5}") == "vorus{22,23}[gschickt]{19}, damit{17} er{3} voruus{4} gaat{5}"
     assert _lib.parse("er{1}: «~2(x) [Willst du]{3}?»")[0] == "er: «Willst du?»"
     assert _lib.parse("Volk{1}: ~2,3(leitet die Rede ein) «Wer{4}») ~5-6")[::2] == ("Volk: «Wer»)", {2: "leitet die Rede ein", 3: "leitet die Rede ein", 5: None, 6: None})

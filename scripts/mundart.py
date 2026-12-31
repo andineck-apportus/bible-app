@@ -112,12 +112,12 @@ _ZIEL_VERGLEICH = {
     "lengi": "längi", "lenger": "länger", "wem": "wäm", "zähnte": "zehnte", "stäle": "stähle", "narig": "nahrig", "blaase": "blase",
     "blaast": "blast", "ufblaase": "ufblase", "ufblaast": "ufblast", "schooss": "schoss", "rach": "raach", "plaant": "plant", "ruehm": "ruem",
     "rueh": "rue", "unrueh": "unrue", "unruehe": "unrue", "muetter": "mueter", "muetterliib": "mueterliib", "vilicht": "villicht",
-    "befil": "befihl", "bätet": "bättet", "versiglet": "versieglet", "nümme": "nüme", "devoo": "devo", "hüttige": "hütige",
+    "befil": "befiehl", "bätet": "bättet", "versiglet": "versieglet", "nümme": "nüme", "devoo": "devo", "hüttige": "hütige",
     "hüttigi": "hütigi", "chömmende": "chömende", "chönted": "chönnted", "vorus": "voruus", "voruusgange": "vorusgange", "daastaa": "dastaa",
     "zruggää": "zrugggää", "allei": "elei", "denn": "dänn", "friede": "fride", "emene": "eme", "irer": "irere", "ärn": "ernte",
     "hüchelei": "hüüchelei", "glichnis": "gliichnis", "opfergaab": "opfergab", "muess": "mues", "chönne": "chöne", "usggange": "usgange",
     "schwigervatter": "schwiegervatter", "schwiegervater": "schwiegervatter", "schwiegermuetter": "schwiegermueter", "änet": "ännet", "toterich": "toteriich", "füfzä": "füfzäh", "verfälig": "verfehlig",
-    "passamaal": "passamahl", "menschesohn": "mänschesohn", "chum": "chume", "gschieht": "gschiet", "gstärkt": "gstärcht",
+    "passamaal": "passamahl", "menschesohn": "mänschesohn", "chum": "chume", "gschieht": "gscheht", "gschiet": "gscheht", "gstärkt": "gstärcht",
     "dört": "deet", "dörthi": "deethii", "dörthii": "deethii", "moorn": "morn",
     "dethii": "deethii", "dethi": "deethii", "dethär": "deethär", "tänke": "dänke", "tänk": "dänk", "tänkt": "dänkt", "tänked": "dänked", "tänksch": "dänksch",
     "tüüte": "düüte", "tüütet": "düütet", "tüüted": "düüted", "tüütli": "düütli", "tüütlich": "düütlich", "tüütlichi": "düütlichi", "tüütlicher": "düütlicher"}
@@ -217,8 +217,23 @@ STAEMME = [
     (r"(?<![Ss])([Cc])hlaag(?=t?\b)", r"\1hlag", "Chlag, chlagt"),
     (r"(\b|Öl|öl|Tempel|Wii)([Bb])erg(?=predig|land|e?\b)", r"\1\2ärg", "Bärg, Ölbärg"),
 ]
+# Entscheid Andi Neck 2026-12-31 nach Vorlage mit Satzbeispielen (docs/ZUERITUEUETSCH.md «Entscheide vom 31.12.2026»)
+STAEMME_ENTSCHEID = [
+    (r"([Gg])uldig", r"\1oldig", "goldig"),
+    (r"([Ff])indet\b", r"\1indt", "findt"),
+    (r"(?<![Vv])([Ee])rklär", r"\1rchlär", "erchläre, Erchlärig (aber: verkläre)"),
+    (r"\b([Ss])ettig", r"\1öttig", "söttig, söttigi, söttigs"),
+    (r"\b([Ss])ibet(?=(?:e[nmr]?|i|s)?\b)", r"\1ibt", "am sibte Tag (aber: sibetuusig)"),
+    (r"\b([Bb]ef|[Ee]mpf)ih?l(?=t?\b|sch\b)", r"\1iehl", "befiehlt, empfiehlt"),
+    (r"([Gg])ibe\b", r"\1ib", "ich gib"),
+    (r"([Aa])chtzg", r"\1chzg", "achzg"),
+    (r"\b([Ee])igetli", r"\1igentli", "eigentli"),
+    (r"\b([Ee])iget(?=(?:e|i|er|em)\b)", r"\1igen", "eigeni, eigene (aber: Eigetum)"),
+    (r"\b([Ee])igets\b", r"\1iges", "es eiges Huus"),
+]
 ABGLEICH = [
     *((re.compile(rx), neu, "Vergleich 2026-12-28", hinweis) for rx, neu, hinweis in STAEMME),
+    *((re.compile(rx), neu, "Entscheid 2026-12-31", hinweis) for rx, neu, hinweis in STAEMME_ENTSCHEID),
     (re.compile(r"\b([Bb])i(?= ich\b)"), r"\1in", "Vergleich 2026-12-28", "bin ich (sonst bi)"),
     (re.compile(r"\b([Ss]o) spricht(?= (?:JHWH|de)\b)"), r"\1 seit", "Leitbegriffe", "So seit JHWH (Botenformel)"),
     (re.compile(r"\b([Bb])in\b(?! ich\b)"), r"\1i", "Vergleich 2026-12-28", "bi (nur vor ich: bin ich)"),
@@ -263,6 +278,36 @@ ABGLEICH = [
 
 _GLEIT = re.compile(r"\b([Ww]o|[Ww]ie|[Zz]ue|[Cc]ha) (er|es|em|en)\b")
 _GLEIT_ZUVIEL = re.compile(r"\b([Ww]o|[Ww]ie)n (ich|si|me|mer|ir|s|alli|irgend|iifrig|imene)\b")
+
+
+# Formen, die vom Satz abhängen (Entscheid 2026-12-31). Die Muster lesen auch über Wortnummern hinweg («[zu]{4} ihm{5}»).
+_MARKE = r"(?:\]?\{[\d,-]+\})?"
+_EIGET = re.compile(rf"(?:\b(\w+)({_MARKE} \[?))?\b([Ee])iget\b")
+_ZU_IHM = re.compile(rf"\bzu({_MARKE} \[?)ihm\b")
+_BETONT_VOR = re.compile(r"\b(?:au|wänd mir|ghör\w*(?: (?:dä|die|das|er|si|es|mir|ir|nöd|alles|niemer|öpper)){0,2})$")   # nicht «händ das ghört und händ zu ihm gseit»
+_BETONT_NACH = re.compile(r" (?:ghör|elei\b|sälber\b|(?:und|oder) zu[mr]?\b)")
+_VORANGESTELLT = re.compile(r" (?:seit|säged|wird|redt)\b")   # «und zu ihm seit er: …»
+
+
+def _eiget(m):
+    """Unverändertes «eiget»: weiblich «eigeni», nach «es/keis» «eiges», sonst «eigene» («sini eigeni Stadt», «es eiges Grab», «sis eigene Huus»)."""
+    w = (m.group(1) or "").lower()
+    form = "eigeni" if w.endswith("i") or w == "e" else "eiges" if w in ("es", "keis") else "eigene"
+    return (m.group(1) or "") + (m.group(2) or "") + m.group(3) + form[1:]
+
+
+def betont(text, m):
+    """«zu ihm» trägt den Ton und bleibt: am Satzanfang (gross geschrieben, kein Fund), vorangestellt, bei «ghöre», «au», «elei»,
+    «sälber», neben einem zweiten «zu» und in «also wänd mir zu ihm usegaa» ([[HEB.13.13]])."""
+    ohne = lambda s: re.sub(r"\]?\{[\d,-]+\}|\[(?!\[)", "", s)
+    vor, nach = ohne(text[:m.start()]).rstrip()[-60:], ohne(text[m.end():])[:30]
+    return bool(_BETONT_VOR.search(vor) or _BETONT_NACH.match(nach) or re.search(r"\bund$", vor) and _VORANGESTELLT.match(nach))
+
+
+def kontext(text):
+    """Wendet die Regeln an, die den Satz brauchen; für ganze Texte, nicht für einzelne Wörter der Zuordnung."""
+    text = _EIGET.sub(_eiget, text)
+    return _ZU_IHM.sub(lambda m: m.group(0) if betont(text, m) else f"zuen{m.group(1)}em", text)
 
 
 def ersetze(text):
@@ -320,6 +365,11 @@ def pruefe(text):
     for rx, _, regel, neu in ABGLEICH:
         for m in rx.finditer(text or ""):
             funde.append((m.group(0), regel, neu))
+    for m in _EIGET.finditer(text or ""):
+        funde.append((m.group(0), "Entscheid 2026-12-31", "eigeni, eigene, eiges"))
+    for m in _ZU_IHM.finditer(text or ""):
+        if text[:m.start()].strip() and not betont(text, m):   # «zu ihm» allein (Zitat eines Wortes) kann betont sein
+            funde.append((m.group(0), "Entscheid 2026-12-31", "zuen em (betont: zu ihm)"))
     return funde
 
 

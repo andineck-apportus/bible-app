@@ -145,10 +145,10 @@ DE = {
 GSW = {
  # ------------------------------------------------------------ Kapitel 8
  "JHN.8.1": "[Jesus]{1} [isch]{3} [aber]{2} [uf]{4} [de]{5} [Ölbärg]{6-8} [gange]{3}.",
- "JHN.8.2": "[Am Morge früe]{1} [isch er]{4} [aber]{2} [wider]{3} [in]{5} [de]{6} [Tempel]{7} [choo]{4}, und{8} [s ganz]{9,10} [Volk]{11} [isch]{12} [zu ihm choo]{12}; und{13} [er isch abgsässe]{14} [und hät]{15} [si]{16} [glehrt]{15}.",
- "JHN.8.3": "[Da]{2} [bringed]{1} [d Schriftglehrte]{3,4} und{5} [d Pharisäer]{6,7} [e Frau]{10} [zu]{8} [ihm]{9}, [wo me]{13} [bim]{11} [Ehebruch]{12} [verwütscht hät]{13}; und{14} [si stelled]{15} [si]{16} [i]{17} [d Mitti]{18}",
- "JHN.8.4": "und [säged]{1} [zu ihm]{2}, [zum]{3} en [uf d Prob stelle]{3}: «[Lehrer]{4}, [die]{5} [Frau]{6,7} [isch]{8} [uf früscher Tat]{9,10} [bim Ehebruch]{11} [verwütscht worde]{8}.",
- "JHN.8.5": "[De Mose]{5} [hät]{7} [öis]{6} [aber]{2} [im]{1,3} [Gsetz]{4} [befohle]{7}, [settigi]{8,9} [z steinige]{10}. [Was]{13} [seisch]{14} [jetzt]{12} [du]{11}?»",
+ "JHN.8.2": "[Am Morge früe]{1} [isch er]{4} [aber]{2} [wider]{3} [in]{5} [de]{6} [Tempel]{7} [choo]{4}, und{8} [s ganz]{9,10} [Volk]{11} [isch]{12} [zuen em choo]{12}; und{13} [er isch abgsässe]{14} [und hät]{15} [si]{16} [glehrt]{15}.",
+ "JHN.8.3": "[Da]{2} [bringed]{1} [d Schriftglehrte]{3,4} und{5} [d Pharisäer]{6,7} [e Frau]{10} [zuen]{8} [em]{9}, [wo me]{13} [bim]{11} [Ehebruch]{12} [verwütscht hät]{13}; und{14} [si stelled]{15} [si]{16} [i]{17} [d Mitti]{18}",
+ "JHN.8.4": "und [säged]{1} [zuen em]{2}, [zum]{3} en [uf d Prob stelle]{3}: «[Lehrer]{4}, [die]{5} [Frau]{6,7} [isch]{8} [uf früscher Tat]{9,10} [bim Ehebruch]{11} [verwütscht worde]{8}.",
+ "JHN.8.5": "[De Mose]{5} [hät]{7} [öis]{6} [aber]{2} [im]{1,3} [Gsetz]{4} [befohle]{7}, [söttigi]{8,9} [z steinige]{10}. [Was]{13} [seisch]{14} [jetzt]{12} [du]{11}?»",
  "JHN.8.6": "[Das]{1} [händ si]{3} [aber]{2} [gseit]{3}, [zum]{4} [en]{5} [uf d Prob stelle]{4}, [damit]{6} [si]{7} [en]{9} [chönd]{7} [aachlage]{8}. [Jesus]{10,12} [hät sich]{13,14} [aber]{11} [abebückt]{13,14} [und hät]{17} [mit em]{15} [Finger]{16} [uf]{18} [de]{19} [Bode]{20} [gschribe]{17} [ohni uf si iizgaa]{21,22}.",
  "JHN.8.7": "[Wo]{1} [si]{3} [en]{5} [aber]{2} [immer wiiter]{3} [gfröget händ]{4}, [hät er sich ufgrichtet]{6} [und hät]{7} [zu]{8} [ine]{9} [gseit]{7}: «[Wär]{10} [vo öi]{12} [ohni Sünd isch]{11}, [söll]{18} [als Erschte]{13} [de]{16} [Stei]{17} [uf]{14} [si]{15} [rüere]{18}.»",
  "JHN.8.8": "Und{1} [wider]{2} [hät er sich abebückt]{3,4} [und hät]{5} [uf]{6} [de]{7} [Bode]{8} [gschribe]{5}.",
@@ -156,19 +156,19 @@ GSW = {
  "JHN.8.10": "[Jesus]{3,4} [hät sich]{1} [aber]{2} [ufgrichtet]{1}, und{5} [won er]{7} [niemer]{6} [gseh hät]{7} [usser]{8} [de]{9} [Frau]{10}, [hät er]{11} [zu ire]{12} [gseit]{11}: «[Wo]{13} [sind]{14} [si]{15}, [dini]{18} [Aachläger]{16,17}? [Hät]{21} [di]{20} [niemer]{19} [verurteilt]{21}?»",
  "JHN.8.11": "[Da]{2} [hät si]{1} [gseit]{3}: «[Niemer]{4}, [Herr]{5}.» [Und]{7} [Jesus]{8,9} [hät gseit]{6}: «[Ich]{11} [verurteile]{13} [di]{12} [au nöd]{10}. [Gang]{14}, und{15} [sündig]{17} [nüme]{16}!»⟧",
  "JHN.8.12": "[Dänn]{2} [hät]{4} [Jesus]{5,6} [wider]{1} [zu ine]{3} [gredt]{4} [und gseit]{7}: «[Ich]{8} [bi]{9} [s Liecht]{10,11} [vo de Wält]{12,13}. [Wär]{14} [mir]{16} [nachegaat]{15}, [lauft]{19} [sicher nöd]{17,18} [i]{20} [de Fiischteri]{21,22}, [sondern]{23} [hät]{24} [s Liecht]{25,26} [vom Läbe]{27,28}.»",
- "JHN.8.13": "[Dänn]{2} [händ]{1} [d Pharisäer]{4,5} [zu ihm]{3} [gseit]{1}: «[Du]{6} [gisch]{9} [über]{7} [dich sälber]{8} [Züügnis]{9}; [dis]{12} [Züügnis]{10,11} [isch]{14} [nöd]{13} [wahr]{15}.»",
+ "JHN.8.13": "[Dänn]{2} [händ]{1} [d Pharisäer]{4,5} [zuen em]{3} [gseit]{1}: «[Du]{6} [gisch]{9} [über]{7} [dich sälber]{8} [Züügnis]{9}; [dis]{12} [Züügnis]{10,11} [isch]{14} [nöd]{13} [wahr]{15}.»",
  "JHN.8.14": "[Jesus]{2} [hät]{1} [ine]{5} [gantwortet]{1} und{3} [gseit]{4}: «[Au wänn]{6} [ich]{7} [über]{9} [mich sälber]{10} [Züügnis gib]{8}, [isch]{12} [mis]{15} [Züügnis]{13,14} [wahr]{11}, [wil]{16} [ich weiss]{17}, [vo wo]{18} [ich choo bi]{19} und{20} [wo]{21} [ich ane gaa]{22}; [aber]{24} [ir]{23} [wüssed]{26} [nöd]{25}, [vo wo]{27} [ich chume]{28} [oder]{29} [wo]{30} [ich ane gaa]{31}.",
  "JHN.8.15": "[Ir]{1} [richted]{5} [nach]{2} [em]{3} [Fleisch]{4}, [ich]{6} [richte]{8} [niemer]{7,9}.",
  "JHN.8.16": "[Und]{1} [wänn]{2} [ich]{5} [dänn]{4} [richte]{3}, [isch]{11} [mis]{8,9} [Urteil]{6,7} [wahr]{10}, [wil]{12} [ich]{15} [nöd]{14} [elei]{13} [bi]{15}, [sondern]{16} [ich]{17} und{18} [de Vatter]{22}, [wo]{19} [mich]{21} [gschickt hät]{20}.",
  "JHN.8.17": "[Au]{1,5} [i]{2} [öiem]{6,7} [Gsetz]{3,4} [staat gschribe]{8}, [dass]{9} [s Züügnis]{12,13} [vo zwei]{10} [Mänsche]{11} [wahr]{14} [isch]{15}.",
  "JHN.8.18": "[Ich]{1} [bi]{2} [dä]{3}, [wo]{4} [über]{5} [mich sälber]{6} [Züügnis git]{4}, und{7} [über]{9} [mich]{10} [git]{8} [de Vatter]{14} [Züügnis]{8}, [wo]{11} [mich]{13} [gschickt hät]{12}.»",
- "JHN.8.19": "[Dänn]{2} [händ si]{1} [zu ihm]{3} [gseit]{1}: «[Wo]{4} [isch]{5} [din]{8} [Vatter]{6,7}?» [Jesus]{10} [hät gantwortet]{9}: «[Ir känned]{13} [weder]{11} [mich]{12} [no]{14} [min]{17} [Vatter]{15,16}; [wänn]{18} [ir]{20} [mich]{19} [würded känne]{20}, [dänn würded ir]{25} [au]{21} [min]{24} [Vatter]{22,23} [känne]{26}.»",
+ "JHN.8.19": "[Dänn]{2} [händ si]{1} [zuen em]{3} [gseit]{1}: «[Wo]{4} [isch]{5} [din]{8} [Vatter]{6,7}?» [Jesus]{10} [hät gantwortet]{9}: «[Ir känned]{13} [weder]{11} [mich]{12} [no]{14} [min]{17} [Vatter]{15,16}; [wänn]{18} [ir]{20} [mich]{19} [würded känne]{20}, [dänn würded ir]{25} [au]{21} [min]{24} [Vatter]{22,23} [känne]{26}.»",
  "JHN.8.20": "[Die]{1} [Wort]{2,3} [hät er]{4} [bi]{5} [de]{6} [Schatzchammer]{7} [gredt]{4}, [won er]{8} [im]{9,10} [Tempel]{11} [glehrt hät]{8}; und{12} [niemer]{13} [hät]{14} [en]{15} [verhaftet]{14}, [wil]{16} [sini]{21} [Stund]{19,20} [no nöd]{17} [choo gsii isch]{18}.",
  "JHN.8.21": "[Dänn]{2} [hät er]{1} [wider]{3} [zu ine]{4} [gseit]{1}: «[Ich]{5} [gaa wäg]{6}, und{7} [ir sueched]{8} [mich]{9}, und{10} [ir sterbed]{15} [i]{11} [öiere]{12,14} [Sünd]{13}. [Wo]{16} [ich]{17} [ane gaa]{18}, [chönd]{21} [ir]{19} [nöd]{20} [häre choo]{22}.»",
  "JHN.8.22": "[Dänn]{2} [händ]{1} [d Jude]{3,4} [gseit]{1}: «[Bringt er]{6} [sich]{7} [doch nöd öppe]{5} [sälber]{7} [um]{6}, [wil]{8} [er seit]{9}: ‹[Wo]{10} [ich]{11} [ane gaa]{12}, [chönd]{15} [ir]{13} [nöd]{14} [häre choo]{16}›?»",
  "JHN.8.23": "Und{1} [er hät]{2} [zu ine]{3} [gseit]{2}: «[Ir]{4} [sind]{8} [vo]{5} [unde]{6,7}, [ich]{9} [bi]{13} [vo]{10} [obe]{11,12}; [ir]{14} [sind]{19} [us]{15} [dere]{16} [Wält]{17,18}, [ich]{20} [bi]{22} [nöd]{21} [us]{23} [dere]{26} [Wält]{24,25}.",
  "JHN.8.24": "[Drum]{2} [han ich]{1} [öi]{3} [gseit]{1}, [dass]{4} [ir]{5} [i]{6} [öine]{7,9} [Sünde]{8} [sterbed]{5}; [dänn]{11} [wänn]{10} [ir]{13} [nöd]{12} [glaubed]{13}, [dass]{14} [ich]{15} [bi]{16}, [sterbed ir]{17} [i]{18} [öine]{19,21} [Sünde]{20}.»",
- "JHN.8.25": "[Dänn]{2} [händ si]{1} [zu ihm]{3} [gseit]{1}: «[Wär]{5} [bisch]{6} [du]{4}?» [Jesus]{9,10} [hät]{7} [zu ine]{8} [gseit]{7}: «[Für was]{13,14} [rede ich]{16} [überhaupt]{11,12} [no]{15} [mit öi]{17}?",
+ "JHN.8.25": "[Dänn]{2} [händ si]{1} [zuen em]{3} [gseit]{1}: «[Wär]{5} [bisch]{6} [du]{4}?» [Jesus]{9,10} [hät]{7} [zu ine]{8} [gseit]{7}: «[Für was]{13,14} [rede ich]{16} [überhaupt]{11,12} [no]{15} [mit öi]{17}?",
  "JHN.8.26": "[Ich han]{2} [vil]{1} [über]{3} [öi]{4} [z säge]{5} und{6} [z richte]{7}; [aber]{8} [dä]{9}, [wo]{10} [mich]{11} [gschickt hät]{10}, [isch]{13} [wahrhaftig]{12}, [und ich]{14} [säge]{20} [de Wält]{21-23} [das]{19}, [wo]{15} [ich]{16} [vo]{17} [ihm]{18} [ghört han]{16}.»",
  "JHN.8.27": "[Si händ]{2} [nöd]{1} [verstande]{2}, [dass]{3} [er]{7} [zu ine]{6} [vom]{4} [Vatter]{5} [gredt hät]{7}.",
  "JHN.8.28": "[Dänn]{2} [hät]{1} [Jesus]{3,4} [gseit]{1}: «[Wänn]{5} [ir]{6} [de Mänschesohn]{7-10} [erhöcht händ]{6}, [dänn]{11} [erchänned ir]{12}, [dass]{13} [ich]{14} [bi]{15} und{16} [nüüt]{20} [vo]{17} [mir us]{18} [mache]{19}, [sondern]{21} [eso]{27} [rede]{28}, [wie]{22} [mich]{24} [de Vatter]{25,26} [glehrt hät]{23}.",
@@ -180,27 +180,27 @@ GSW = {
  "JHN.8.34": "[Jesus]{3,4} [hät]{1} [ine]{2} [gantwortet]{1}: «[Amen]{5}, [amen]{6}, [ich säge]{7} [öi]{8}: [Jede]{10}, [wo]{11} [d Sünd]{13,14} [tuet]{12}, [isch]{16} [en Sklav]{15} [vo de Sünd]{17,18}. ~9(ὅτι leitet d direkt Red ii)",
  "JHN.8.35": "[De]{1} [Sklav]{3} [bliibt]{5} [aber]{2} [nöd]{4} [für immer]{9-11} [im]{6,7} [Huus]{8}; [de]{12} [Sohn]{13} [bliibt]{14} [für immer]{15-17}.",
  "JHN.8.36": "[Wänn]{1} [öi]{5} [also]{2} [de Sohn]{3,4} [frei macht]{6}, [dänn sind ir]{9} [würkli]{7} [frei]{8}.",
- "JHN.8.37": "[Ich weiss]{1}, [dass]{2} [ir]{5} [Nachkomme]{3} [vom Abraham]{4} [sind]{5}; [aber]{6} [ir wänd]{7} [mich]{8} [umbringe]{9}, [wil]{10} [mis]{13,14} [Wort]{11,12} [bi]{17} [öi]{18} [kei Platz findet]{15,16}.",
+ "JHN.8.37": "[Ich weiss]{1}, [dass]{2} [ir]{5} [Nachkomme]{3} [vom Abraham]{4} [sind]{5}; [aber]{6} [ir wänd]{7} [mich]{8} [umbringe]{9}, [wil]{10} [mis]{13,14} [Wort]{11,12} [bi]{17} [öi]{18} [kei Platz findt]{15,16}.",
  "JHN.8.38": "[Was]{1} [ich]{2} [bim]{4,5} [Vatter]{6} [gseh han]{3}, [das rede ich]{7}; und{8} [ir]{9} [tüend]{16} [also]{10}, [was]{11} [ir]{12} [vom]{13,14} [Vatter]{15} [ghört händ]{12}.»",
- "JHN.8.39": "[Si händ gantwortet]{1} und{2} [zu ihm]{4} [gseit]{3}: «[Öise]{7} [Vatter]{5,6} [isch]{9} [de Abraham]{8}.» [Jesus]{12,13} [seit]{10} [zu ine]{11}: «[Wänn]{14} [ir]{18} [Chind]{15} [vom Abraham]{16,17} [sind]{18}, [dänn würded ir]{23} [d Wärch]{19,20} [vom Abraham]{21,22} [tue]{23};",
+ "JHN.8.39": "[Si händ gantwortet]{1} und{2} [zuen em]{4} [gseit]{3}: «[Öise]{7} [Vatter]{5,6} [isch]{9} [de Abraham]{8}.» [Jesus]{12,13} [seit]{10} [zu ine]{11}: «[Wänn]{14} [ir]{18} [Chind]{15} [vom Abraham]{16,17} [sind]{18}, [dänn würded ir]{23} [d Wärch]{19,20} [vom Abraham]{21,22} [tue]{23};",
  "JHN.8.40": "[jetzt]{1} [aber]{2} [wänd ir]{3} [mich]{4} [umbringe]{5}, [en Mänsch]{6}, [wo]{7} [öi]{10} [d Wahrheit]{8,9} [gseit hät]{11}, [so wie]{12} [ich]{13} [si]{12} [vo]{14} [Gott]{15,16} [ghört han]{13}. [Das]{17} [hät]{20} [de Abraham]{18} [nöd]{19} [gmacht]{20}.",
- "JHN.8.41": "[Ir]{1} [tüend]{2} [d Wärch]{3,4} [vo öiem]{7} [Vatter]{5,6}.» [Si händ]{8} [zu ihm]{9} [gseit]{8}: «[Mir]{10} [sind]{14} [nöd]{13} [us]{11} [Unzucht]{12} [gebore]{14}; [mir händ]{17} [en einzige]{15} [Vatter]{16}: [Gott]{18,19}.»",
+ "JHN.8.41": "[Ir]{1} [tüend]{2} [d Wärch]{3,4} [vo öiem]{7} [Vatter]{5,6}.» [Si händ]{8} [zuen em]{9} [gseit]{8}: «[Mir]{10} [sind]{14} [nöd]{13} [us]{11} [Unzucht]{12} [gebore]{14}; [mir händ]{17} [en einzige]{15} [Vatter]{16}: [Gott]{18,19}.»",
  "JHN.8.42": "[Jesus]{3,4} [hät]{1} [zu ine]{2} [gseit]{1}: «[Wänn]{5} [Gott]{6,7} [öie]{9} [Vatter]{8} [wär]{10}, [dänn würded]{12} [ir]{11} [mich]{13} [liebe]{11}; [dänn]{15} [ich]{14} [bi]{19} [vo]{16} [Gott]{17,18} [usgange]{19} und{20} [bi jetzt da]{21}. [Ich bi]{26} [ja]{23} [au nöd]{22} [vo]{24} [mir us]{25} [choo]{26}, [sondern]{27} [er]{28} [hät]{30} [mich]{29} [gschickt]{30}.",
  "JHN.8.43": "[Wieso]{1,2} [verstönd ir]{8} [mini]{5,6} [Red]{3,4} [nöd]{7}? [Wil]{9} [ir]{11} [mis]{15,16} [Wort]{13,14} [nöd]{10} [chönd]{11} [ghöre]{12}.",
- "JHN.8.44": "[Ir]{1} [stammed]{7} [vom]{2,3} [Vatter]{4}, [em Tüüfel]{5,6}, und{8} [d Glüscht]{9,10} [vo öiem]{13} [Vatter]{11,12} [wänd ir]{14} [tue]{15}. [Dä]{16} [isch]{18} [vo]{19} [Aafang aa]{20} [en Mänschemörder]{17} [gsii]{18}, und{21} [er staat]{26} [nöd]{25} [i]{22} [de Wahrheit]{23,24}, [wil]{27} [kei]{28} [Wahrheit]{30} [in]{31} [ihm]{32} [isch]{29}. [Wänn]{33} [er lügt]{34-36}, [redt er]{40} [us]{37} [sim Eigete]{38,39}, [dänn]{41} [er isch]{43} [en Lügner]{42} und{44} [de Vatter]{45,46} [devo]{47}.",
+ "JHN.8.44": "[Ir]{1} [stammed]{7} [vom]{2,3} [Vatter]{4}, [em Tüüfel]{5,6}, und{8} [d Glüscht]{9,10} [vo öiem]{13} [Vatter]{11,12} [wänd ir]{14} [tue]{15}. [Dä]{16} [isch]{18} [vo]{19} [Aafang aa]{20} [en Mänschemörder]{17} [gsii]{18}, und{21} [er staat]{26} [nöd]{25} [i]{22} [de Wahrheit]{23,24}, [wil]{27} [kei]{28} [Wahrheit]{30} [in]{31} [ihm]{32} [isch]{29}. [Wänn]{33} [er lügt]{34-36}, [redt er]{40} [us]{37} [sim Eigene]{38,39}, [dänn]{41} [er isch]{43} [en Lügner]{42} und{44} [de Vatter]{45,46} [devo]{47}.",
  "JHN.8.45": "[Aber]{2} [mir]{9} [glaubed ir]{8} [nöd]{7}, [wil]{3} [ich]{1} [d Wahrheit]{4,5} [säge]{6}.",
  "JHN.8.46": "[Wär]{1} [vo]{2} [öi]{3} [cha]{4} [mir]{5} [e Sünd]{6,7} [nachewiise]{4}? [Wänn]{8} [ich]{10} [d Wahrheit]{9} [säge]{10}, [wieso]{11,12} [glaubed]{15} [ir]{13} [mir]{16} [nöd]{14}?",
  "JHN.8.47": "[Wär]{1} [us]{3} [Gott]{4,5} [isch]{2}, [ghört]{10} [d Wort]{6,7} [vo Gott]{8,9}; [drum]{11,12} [ghöred]{15} [ir]{13} [nöd]{14}, [wil]{16} [ir]{21} [nöd]{20} [us]{17} [Gott]{18,19} [sind]{21}.»",
- "JHN.8.48": "[D Jude]{2,3} [händ gantwortet]{1} und{4} [zu ihm]{6} [gseit]{5}: «[Händ]{8} [mir]{10} [nöd]{7} [rächt]{8}, [wänn mir säged]{9}, [dass]{11} [du]{14} [en Samaritaner]{12} [bisch]{13} und{15} [en Dämon]{16} [häsch]{17}?»",
+ "JHN.8.48": "[D Jude]{2,3} [händ gantwortet]{1} und{4} [zuen em]{6} [gseit]{5}: «[Händ]{8} [mir]{10} [nöd]{7} [rächt]{8}, [wänn mir säged]{9}, [dass]{11} [du]{14} [en Samaritaner]{12} [bisch]{13} und{15} [en Dämon]{16} [häsch]{17}?»",
  "JHN.8.49": "[Jesus]{2} [hät gantwortet]{1}: «[Ich]{3} [han]{6} [kei]{5} [Dämon]{4}, [sondern]{7} [ich ehre]{8} [min]{11} [Vatter]{9,10}, und{12} [ir]{13} [entehred]{14} [mich]{15}.",
  "JHN.8.50": "[Ich]{1} [sueche]{4} [aber]{2} [nöd]{3} [mini]{7} [Ehr]{5,6}; [es git]{8} [eine]{9}, [wo si suecht]{10} und{11} [richtet]{12}.",
  "JHN.8.51": "[Amen]{1}, [amen]{2}, [ich säge]{3} [öi]{4}: [Wänn]{5} [öpper]{6} [mis]{7,8} [Wort]{9} [bhaltet]{10}, [dä gseht]{14} [de Tod]{11} [nie]{12,13} [und nimmer]{15-17}.»",
- "JHN.8.52": "[D Jude]{3,4} [händ]{1} [zu ihm]{2} [gseit]{1}: «[Jetzt]{5} [wüssed mir]{6}, [dass]{7} [du]{9} [en Dämon]{8} [häsch]{9}. [De Abraham]{10} [isch gstorbe]{11} und{12} [d Prophete]{13,14} au, und{15} [du]{16} [seisch]{17}: ‹[Wänn]{18} [öpper]{19} [mis]{22} [Wort]{20,21} [bhaltet]{23}, [dä versuecht]{26} [de Tod]{27} [nie]{24,25} [und nimmer]{28-30}.›",
+ "JHN.8.52": "[D Jude]{3,4} [händ]{1} [zuen em]{2} [gseit]{1}: «[Jetzt]{5} [wüssed mir]{6}, [dass]{7} [du]{9} [en Dämon]{8} [häsch]{9}. [De Abraham]{10} [isch gstorbe]{11} und{12} [d Prophete]{13,14} au, und{15} [du]{16} [seisch]{17}: ‹[Wänn]{18} [öpper]{19} [mis]{22} [Wort]{20,21} [bhaltet]{23}, [dä versuecht]{26} [de Tod]{27} [nie]{24,25} [und nimmer]{28-30}.›",
  "JHN.8.53": "[Bisch]{4} [du]{2} [öppe]{1} [grösser]{3} [als]{5} [öise]{7} [Vatter]{6} [Abraham]{8}, [wo]{9} [gstorbe isch]{10}? [Au]{11} [d Prophete]{12,13} [sind gstorbe]{14}. [Für wän]{15} [hältsch]{17} [du dich]{16}?»",
  "JHN.8.54": "[Jesus]{2} [hät gantwortet]{1}: «[Wänn]{3} [ich]{4} [mich sälber]{6} [verherrliche]{5}, [isch]{11} [mini]{9} [Ehr]{7,8} [nüüt]{10}. [Es isch]{12} [min]{15} [Vatter]{13,14}, [wo]{16} [mich]{18} [verherrlicht]{17}. [Vo ihm]{19} [säged]{21} [ir]{20}: ‹[Er isch]{25} [öise]{24} [Gott]{23}›, ~22(ὅτι leitet d direkt Red ii)",
  "JHN.8.55": "und{1} [ir händ]{3} [en]{4} [nöd]{2} [erchännt]{3}; [aber]{6} [ich]{5} [känne]{7} [en]{8}. [Und wänn]{9} [ich würd säge]{10}: ‹[Ich känne]{13} [en]{14} [nöd]{12}›, [dänn wär ich]{15} [en Lügner]{18} [gliich wie]{16} [ir]{17}. [Aber]{19} [ich känne]{20} [en]{21} und{22} [bhalte]{26} [sis]{25} [Wort]{23,24}. ~11(ὅτι leitet d direkt Red ii)",
  "JHN.8.56": "[De Abraham]{1}, [öie]{4} [Vatter]{2,3}, [hät gjublet]{5}, [dass]{6} [er]{7} [min]{10,11} [Tag]{8,9} [söll gseh]{7}, und{12} [er hät en gseh]{13} und{14} [hät sich gfröit]{15}.»",
- "JHN.8.57": "[Dänn]{2} [händ]{1} [d Jude]{3,4} [zu]{5} [ihm]{6} [gseit]{1}: «[Du bisch]{10} [no nöd]{9} [füfzg]{7} [Jahr]{8} [alt]{10} und{11} [häsch]{13} [de Abraham]{12} [gseh]{13}?»",
+ "JHN.8.57": "[Dänn]{2} [händ]{1} [d Jude]{3,4} [zuen]{5} [em]{6} [gseit]{1}: «[Du bisch]{10} [no nöd]{9} [füfzg]{7} [Jahr]{8} [alt]{10} und{11} [häsch]{13} [de Abraham]{12} [gseh]{13}?»",
  "JHN.8.58": "[Jesus]{3} [hät]{1} [zu ine]{2} [gseit]{1}: «[Amen]{4}, [amen]{5}, [ich säge]{6} [öi]{7}: [Bevor]{8} [de Abraham]{9} [worde isch]{10}, [bin]{12} [ich]{11}.»",
  "JHN.8.59": "[Da]{2} [händ si]{1} [Stei]{3} [ufghebt]{1}, [damit]{4} si [uf]{6} [ihn]{7} [chönd rüere]{5}. [Jesus]{8} [hät sich]{10} [aber]{9} [versteckt]{10} und{11} [isch]{12} [us]{13} [em]{14} [Tempel]{15} [usegange]{12}.",
  # ------------------------------------------------------------ Kapitel 9
@@ -210,16 +210,16 @@ GSW = {
  "JHN.9.4": "[Mir]{1} [müend]{2} [d Wärch]{4,5} [vo däm]{6} [tue]{3}, [wo]{7} [mich]{8} [gschickt hät]{7}, [solang]{9} [es Tag]{10} [isch]{11}; [es chunnt]{12} [d Nacht]{13}, [wo]{14} [niemer]{15} [cha]{16} [schaffe]{17}.",
  "JHN.9.5": "[Solang]{1} [ich]{5} [i]{2} [de Wält]{3,4} [bi]{5}, [bin ich]{7} [s Liecht]{6} [vo de Wält]{8,9}.»",
  "JHN.9.6": "[Won er]{2} [das]{1} [gseit hät]{2}, [hät er]{3} [uf de Bode]{4} [gspöit]{3} und{5} [hät]{6} [us]{8} [em]{9} [Spöiz]{10} [en Brei]{7} [gmacht]{6} und{11} [hät]{12} [em]{13} [de]{14} [Brei]{15} [uf]{16} [d]{17} [Auge]{18} [gstriche]{12}",
- "JHN.9.7": "und{1} [hät]{2} [zu ihm]{3} [gseit]{2}: «[Gang]{4}, [wäsch di]{5} [im]{6,7} [Teich]{8} [Siloam]{9,10}» ([das]{11} [heisst übersetzt]{12}: «[Gschickt]{13}»). [Dänn]{15} [isch er gange]{14} und{16} [hät sich gwäsche]{17} und{18} [isch]{19} [zruggchoo]{19} [und hät chöne gseh]{20}.",
+ "JHN.9.7": "und{1} [hät]{2} [zuen em]{3} [gseit]{2}: «[Gang]{4}, [wäsch di]{5} [im]{6,7} [Teich]{8} [Siloam]{9,10}» ([das]{11} [heisst übersetzt]{12}: «[Gschickt]{13}»). [Dänn]{15} [isch er gange]{14} und{16} [hät sich gwäsche]{17} und{18} [isch]{19} [zruggchoo]{19} [und hät chöne gseh]{20}.",
  "JHN.9.8": "[D Nachbere]{1,3} und{4} [die]{5}, [won]{6} [en]{7} [früener]{8,9} [als]{10} [Bettler]{11,12} [gseh händ]{6}, [händ]{13} [dänn]{2} [gseit]{13}: «[Isch]{16} [das]{15} [nöd]{14} [dä]{17}, wo [deet gsässe isch]{18} und{19} [bettlet hät]{20}?»",
  "JHN.9.9": "[Anderi]{1} [händ gseit]{2}: «[Er]{4} [isch es]{5}.» [Anderi]{6} [händ gseit]{7}: «[Nei]{8}, [aber]{9} [er gseht]{12} [em]{11} [ähnlich]{10}.» [Er sälber]{13} [hät gseit]{14}: «[Ich]{16} [bi s]{17}.» ~3(ὅτι leitet d direkt Red ii) ~15(ὅτι leitet d direkt Red ii)",
- "JHN.9.10": "[Dänn]{2} [händ si]{1} [zu ihm]{3} [gseit]{1}: «[Wie]{4} [sind]{5} [dir]{6} [d Auge]{7,8} [ufgange]{5}?»",
+ "JHN.9.10": "[Dänn]{2} [händ si]{1} [zuen em]{3} [gseit]{1}: «[Wie]{4} [sind]{5} [dir]{6} [d Auge]{7,8} [ufgange]{5}?»",
  "JHN.9.11": "[Er]{2} [hät gantwortet]{1}: «[De Mänsch]{3,4}, [wo]{5} [Jesus]{7} [heisst]{6}, [hät]{9} [en Brei]{8} [gmacht]{9} und{10} [hät]{11} [mer]{12} [d Auge]{13,14} [iigstriche]{11} und{15} [hät]{16} [zu mir]{17} [gseit]{16}: ‹[Gang]{19} [zum]{20,21} [Siloam]{22} und{23} [wäsch di]{24}!› [Dänn]{26} [bin ich gange]{25}, und{27} [wo ich mich gwäsche han]{28}, [bin ich sehend worde]{29}.» ~18(ὅτι leitet d direkt Red ii)",
- "JHN.9.12": "Und{1} [si händ]{2} [zu ihm]{3} [gseit]{2}: «[Wo]{4} [isch]{5} [dä]{6}?» [Er seit]{7}: «[Ich weiss]{9} [es nöd]{8}.»",
+ "JHN.9.12": "Und{1} [si händ]{2} [zuen em]{3} [gseit]{2}: «[Wo]{4} [isch]{5} [dä]{6}?» [Er seit]{7}: «[Ich weiss]{9} [es nöd]{8}.»",
  "JHN.9.13": "[Si bringed]{1} [dä]{2,6}, [wo früener]{7} [blind gsii isch]{8}, [zu]{3} [de Pharisäer]{4,5}.",
  "JHN.9.14": "[Es isch]{1} [aber]{2} [Sabbat]{3} [gsii]{1} [a däm Tag, wo]{4-6} [Jesus]{10,11} [de]{7} [Brei]{8} [gmacht]{9} und{12} [em]{14} [d Auge]{15,16} [ufgmacht hät]{13}.",
  "JHN.9.15": "[Dänn]{2} [händ]{3} [en]{4} [au]{5} [d Pharisäer]{6,7} [wider]{1} [gfröget]{3}, [wien]{8} [er sehend worde seig]{9}. [Da]{11} [hät]{12} [er]{10} [zu ine]{13} [gseit]{12}: «[Er hät]{15} [mer]{16} [en Brei]{14} [uf]{17} [d Auge]{18,19} [gleit]{15}, und{20} [ich han mich gwäsche]{21}, und{22} [ich gseh]{23}.»",
- "JHN.9.16": "[Dänn]{2} [händ]{1} [es paar]{6} [vo]{3} [de Pharisäer]{4,5} [gseit]{1}: «[Dä]{9} [Mänsch]{12,13} [isch]{8} [nöd]{7} [vo]{10} [Gott]{11}, [wil]{14} [er]{18} [de Sabbat]{15,16} [nöd]{17} [haltet]{18}.» [Anderi]{19} [händ gseit]{20}: «[Wie]{21} [chan]{22} [en sündige]{24} [Mänsch]{23} [settigi]{25} [Zeiche]{26} [tue]{27}?» Und{28} [es hät]{30} [e Spaltig]{29} [under]{31} [ine]{32} [gää]{30}.",
+ "JHN.9.16": "[Dänn]{2} [händ]{1} [es paar]{6} [vo]{3} [de Pharisäer]{4,5} [gseit]{1}: «[Dä]{9} [Mänsch]{12,13} [isch]{8} [nöd]{7} [vo]{10} [Gott]{11}, [wil]{14} [er]{18} [de Sabbat]{15,16} [nöd]{17} [haltet]{18}.» [Anderi]{19} [händ gseit]{20}: «[Wie]{21} [chan]{22} [en sündige]{24} [Mänsch]{23} [söttigi]{25} [Zeiche]{26} [tue]{27}?» Und{28} [es hät]{30} [e Spaltig]{29} [under]{31} [ine]{32} [gää]{30}.",
  "JHN.9.17": "[Dänn]{2} [säged si]{1} [wider]{5} [zum]{3} [Blinde]{4}: «[Was]{6} [seisch]{8} [du]{7} [über]{9} [ihn]{10}, [wil]{11} [er]{12} [dir]{13} [d Auge]{14,15} [ufgmacht hät]{12}?» [Da]{17} [hät er]{16} [gseit]{18}: «[Er isch]{21} [en Prophet]{20}.» ~19(ὅτι leitet d direkt Red ii)",
  "JHN.9.18": "[D Jude]{4,5} [händ]{2} [em]{6,7} [dänn]{3} [nöd]{1} [glaubt]{2}, [dass]{8} [er]{9} [blind]{10} [gsii]{9} und{11} [sehend worde seig]{12}, [bis]{13,14} [si]{15} [d Eltere]{16,17} [vo däm]{18,19} [grüeft händ]{15}, [wo sehend worde isch]{20},",
  "JHN.9.19": "und{1} [händ]{2} [si]{3} [gfröget]{2}: «[Isch]{6} [das]{5} [öie]{9} [Sohn]{7,8}, [vo däm]{10} [ir]{11} [säged]{12}, [er seig]{15} [blind]{14} [gebore]{15}? [Wie]{16} [gseht er]{18} [dänn]{17} [jetzt]{19}?» ~4(λέγοντες «sägend» vor de direkte Red nöd eigens widergää) ~13(ὅτι leitet d indirekt Red ii)",
@@ -227,9 +227,9 @@ GSW = {
  "JHN.9.21": "[aber]{2} [mir wüssed]{6} [nöd]{5}, [wien]{1} [er]{4} [jetzt]{3} [gseht]{4}, [oder]{7} [wär]{8} [em]{10} [d Auge]{11,12} [ufgmacht hät]{9}, [das wüssed]{15} [mir]{13} [nöd]{14}. [Fröged]{17} [en]{16}, [er isch alt gnueg]{18,19}, [er]{20} [cha]{23} [sälber]{20} [für]{21} [sich]{22} [rede]{23}.»",
  "JHN.9.22": "[Das]{1} [händ]{2} [sini]{5} [Eltere]{3,4} [gseit]{2}, [wil]{6} [si]{7} [vor de Jude]{8,9} [Angscht ghaa händ]{7}; [dänn]{11} [d Jude]{13,14} [händ]{12} [scho]{10} [beschlosse]{12}, [dass]{15} [wär]{16,17} [en]{18} [als Christus]{20} [bekännt]{19}, [us de Synagoge usgschlosse wird]{21,22}.",
  "JHN.9.23": "[Drum]{1,2} [händ]{6} [sini]{5} [Eltere]{3,4} [gseit]{6}: «[Er isch alt gnueg]{8,9}, [fröged]{11} [en]{10} sälber!» ~7(ὅτι leitet d direkt Red ii)",
- "JHN.9.24": "[Dänn]{2} [händ si]{1} [de Mänsch]{3,4}, [wo]{7} [blind]{9} [gsii isch]{8}, [nomal]{5,6} [grüeft]{1} und{10} [zu ihm]{12} [gseit]{11}: «[Gib]{13} [Gott]{15,16} [d Ehr]{14}! [Mir]{17} [wüssed]{18}, [dass]{19} [dä]{20} [Mänsch]{21,22} [en Sünder]{23} [isch]{24}.»",
+ "JHN.9.24": "[Dänn]{2} [händ si]{1} [de Mänsch]{3,4}, [wo]{7} [blind]{9} [gsii isch]{8}, [nomal]{5,6} [grüeft]{1} und{10} [zuen em]{12} [gseit]{11}: «[Gib]{13} [Gott]{15,16} [d Ehr]{14}! [Mir]{17} [wüssed]{18}, [dass]{19} [dä]{20} [Mänsch]{21,22} [en Sünder]{23} [isch]{24}.»",
  "JHN.9.25": "[Dänn]{2} [hät]{1} [dä]{3} [gantwortet]{1}: «[Öb]{4} [er]{6} [en Sünder]{5} [isch]{6}, [weiss ich]{8} [nöd]{7}; [eis]{9} [weiss ich]{10}: [dass]{11} [ich]{13} [blind]{12} [gsii bi]{13} und [jetzt]{14} [gseh]{15}.»",
- "JHN.9.26": "[Dänn]{2} [händ si]{1} [zu ihm]{3} [gseit]{1}: «[Was]{4} [hät er]{5} [mit dir]{6} [gmacht]{5}? [Wie]{7} [hät er]{8} [dir]{9} [d Auge]{10,11} [ufgmacht]{8}?»",
+ "JHN.9.26": "[Dänn]{2} [händ si]{1} [zuen em]{3} [gseit]{1}: «[Was]{4} [hät er]{5} [mit dir]{6} [gmacht]{5}? [Wie]{7} [hät er]{8} [dir]{9} [d Auge]{10,11} [ufgmacht]{8}?»",
  "JHN.9.27": "[Er hät]{1} [ine]{2} [gantwortet]{1}: «[Ich han]{3} [s öi]{4} [scho]{5} [gseit]{3}, und{6} [ir händ]{8} [nöd]{7} [zueglost]{8}. [Wieso]{9} [wänd ir]{11} s [nomal]{10} [ghöre]{12}? [Wänd]{16} [öppe]{13} [au]{14} [ir]{15} [sini]{17} [Jünger]{18} [wärde]{19}?»",
  "JHN.9.28": "[Si händ]{1} [en]{2} [beschimpft]{1} und{3} [gseit]{4}: «[Du]{5} [bisch]{7} [en Jünger]{6} [vo däm]{8}, [aber]{10} [mir]{9} [sind]{13} [Jünger]{14} [vom Mose]{11,12}.",
  "JHN.9.29": "[Mir]{1} [wüssed]{2}, [dass]{3} [Gott]{6,7} [mit em Mose]{4} [gredt hät]{5}; [aber]{9} [vo däm]{8} [wüssed mir]{11} [nöd]{10}, [vo won]{12} [er isch]{13}.»",
@@ -237,13 +237,13 @@ GSW = {
  "JHN.9.31": "[Mir wüssed]{1}, [dass]{2} [Gott]{4,5} [nöd]{6} [uf Sünder]{3} [lost]{7}; [sondern]{8} [wänn]{9} [öpper]{10} [gottesfürchtig]{11} [isch]{12} und{13} [sin]{16} [Wille]{14,15} [tuet]{17}, [uf dä]{18} [lost er]{19}.",
  "JHN.9.32": "[Sit Mänschegedänke]{1-3} [hät me]{5} [nöd]{4} [ghört]{5}, [dass]{6} [öpper]{8} [eme Blinde]{10}, [wo so gebore worde isch]{11}, [d Auge]{9} [ufgmacht hät]{7}.",
  "JHN.9.33": "[Wänn]{1} [dä]{4} [nöd]{2} [vo]{5} [Gott]{6} [wär]{3}, [chönnt er]{8} [nüüt]{7,10} [mache]{9}.»",
- "JHN.9.34": "[Si händ gantwortet]{1} und{2} [zu ihm]{4} [gseit]{3}: «[Du]{7} [bisch]{8} [ganz]{9} [i]{5} [Sünde]{6} [gebore]{8}, und{10} [du]{11} [lehrsch]{12} [öis]{13}?» Und{14} [si händ]{15,17} [en]{16} [usegjagt]{15,17}.",
+ "JHN.9.34": "[Si händ gantwortet]{1} und{2} [zuen em]{4} [gseit]{3}: «[Du]{7} [bisch]{8} [ganz]{9} [i]{5} [Sünde]{6} [gebore]{8}, und{10} [du]{11} [lehrsch]{12} [öis]{13}?» Und{14} [si händ]{15,17} [en]{16} [usegjagt]{15,17}.",
  "JHN.9.35": "[Jesus]{2} [hät ghört]{1}, [dass]{3} [si]{4,6} [en]{5} [usegjagt händ]{4,6}, und{7} [won er]{8} [en]{9} [gfunde hät]{8}, [hät er gseit]{10}: «[Glaubsch]{12} [du]{11} [a]{13} [de Mänschesohn]{14-17}?»",
  "JHN.9.36": "[Dä]{2} [hät gantwortet]{1} und{3} [gseit]{4}: «[Und]{5} [wär]{6} [isch]{7} es, [Herr]{8}, [damit]{9} [ich]{10} [a]{11} [ihn]{12} [chan glaube]{10}?»",
- "JHN.9.37": "[Jesus]{3,4} [hät]{1} [zu ihm]{2} [gseit]{1}: «[Du häsch]{6} [en]{7} [ja]{5} [gseh]{6}, und{8} [dä]{9}, [wo]{10} [mit]{11} [dir]{12} [redt]{10}, [dä]{13} [isch es]{14}.»",
+ "JHN.9.37": "[Jesus]{3,4} [hät]{1} [zuen em]{2} [gseit]{1}: «[Du häsch]{6} [en]{7} [ja]{5} [gseh]{6}, und{8} [dä]{9}, [wo]{10} [mit]{11} [dir]{12} [redt]{10}, [dä]{13} [isch es]{14}.»",
  "JHN.9.38": "[Da]{2} [hät er]{1} [gseit]{3}: «[Ich glaube]{4}, [Herr]{5}!» Und{6} [er isch]{7} [vor ihm]{8} [uf d Chnü gfalle]{7}.",
  "JHN.9.39": "Und{1} [Jesus]{3,4} [hät gseit]{2}: «[Zum]{5} [Gricht]{6} [bin]{12} [ich]{7} [i]{8} [die]{11} [Wält]{9,10} [choo]{12}, [damit]{13} [die]{14}, [wo nöd]{15} [gsehnd]{16}, [gsehnd]{17} und{18} [die]{19}, [wo gsehnd]{20}, [blind]{21} [wärded]{22}.»",
- "JHN.9.40": "[Pharisäer]{2,3,4}, [wo]{9} [bi]{7} [ihm]{8} [gsii sind]{9}, [händ]{1} [das]{5} [ghört]{1} und{10} [händ]{11} [zu ihm]{12} [gseit]{11}: «[Sind]{17} [öppe]{13} [au]{14} [mir]{15} [blind]{16}?» ~6(οἱ «die»: nöd eigens widergää)",
+ "JHN.9.40": "[Pharisäer]{2,3,4}, [wo]{9} [bi]{7} [ihm]{8} [gsii sind]{9}, [händ]{1} [das]{5} [ghört]{1} und{10} [händ]{11} [zuen em]{12} [gseit]{11}: «[Sind]{17} [öppe]{13} [au]{14} [mir]{15} [blind]{16}?» ~6(οἱ «die»: nöd eigens widergää)",
  "JHN.9.41": "[Jesus]{3,4} [hät]{1} [zu ine]{2} [gseit]{1}: «[Wänn]{5} [ir]{7} [blind]{6} [wäred]{7}, [hetted ir]{9,10} [kei]{8} [Sünd]{11}; [aber]{13} [jetzt]{12} [säged ir]{14}: ‹[Mir gsehnd]{16}.› [Öii]{19} [Sünd]{17,18} [bliibt]{20}. ~15(ὅτι leitet d direkt Red ii)",
 }
 
@@ -258,7 +258,7 @@ PA_DE = ("In den im Projekt erfassten CNTR-Transkriptionen (Sekundärtranskripti
          "hier keinen Text.")
 PA_GSW = ("I de erfasste CNTR-Transkriptione staat für [[JHN.7.53]]–[[JHN.8.11]] bi 01 (Codex Sinaiticus), 03 (Codex Vaticanus), "
           "029, 032, 𝔓66 und 𝔓75 kei Text; deet chunnt nach [[JHN.7.52]] grad [[JHN.8.12]]. 05 (Codex Bezae) hät de Abschnitt, "
-          "mit eigetem Wortluut. 02 und 04 sind a dere Stell nöd erhalte und säged drum nüüt; au d Transkription vo 𝔓45 hät da "
+          "mit eigenem Wortluut. 02 und 04 sind a dere Stell nöd erhalte und säged drum nüüt; au d Transkription vo 𝔓45 hät da "
           "kei Text.")
 
 # (Stelle, Zieltext, Art, griechisch, wörtlicher, weitere Möglichkeiten, Begründung)
@@ -614,7 +614,7 @@ UNITS_GSW = {
   "Wort «Bevor de Abraham worde isch, bin ich» nämed si Stei uuf; Jesus versteckt sich und gaat us em Tempel use."),
  "TU-JHN-008-001-011": ("Jesus und d Frau, wo bim Ehebruch verwütscht worde isch",
   "Jesus gaat uf de Ölbärg und lehrt am Morge früe im Tempel. D Schriftglehrte und d Pharisäer bringed e Frau, wo bim Ehebruch verwütscht worde isch, stelled si i d Mitti "
-  "und fröged en, zum en uf d Prob z stelle, was er zum Gebot vom Mose säg, settigi z steinige. Jesus bückt sich und schriibt uf de Bode; dänn seit er, wär vo ine ohni Sünd "
+  "und fröged en, zum en uf d Prob z stelle, was er zum Gebot vom Mose säg, söttigi z steinige. Jesus bückt sich und schriibt uf de Bode; dänn seit er, wär vo ine ohni Sünd "
   "seig, söll als Erschte en Stei uf si rüere. Eine nach em andere gaat use, aagfange bi de Ältischte. Jesus fröget d Frau, öb si niemer verurteilt heb, seit, au er verurteili "
   "si nöd, und schickt si furt: Si söll nüme sündige. De SBLGNT setzt de Abschnitt ([[JHN.7.53]]–[[JHN.8.11]]) i Doppelklammere ⟦ ⟧; i de Textforschig wird er wiitume als "
   "spöteri Iifüegig is Johannesevangelium beurteilt. " + PA_GSW + " Nach Aagabe vo de Forschig staat er i es paar spöteri Handschrifte an ere andere Stell. Vili Chile läsed en "
@@ -638,14 +638,14 @@ UNITS_GSW = {
   "sin Tag söll gseh. Uf de Iiwand, er seig no nöd füfzg Jahr alt, antwortet er: «Bevor de Abraham worde isch, bin ich.» Si nämed Stei uuf, zum uf en z rüere; Jesus versteckt "
   "sich und gaat us em Tempel use."),
  "TU-JHN-009-001-041": ("En Blindgeborne wird sehend",
-  "Jesus gseht en Mänsch, wo vo Geburt aa blind isch. Uf d Frag vo de Jünger, wär gsündiget heb, antwortet er: weder er no sini Eltere; a ihm söled d Wärch vo Gott offebar wärde. Er striicht em en Brei uf d Auge und schickt en zum Teich Siloam; de Maa chunnt sehend zrugg. D Heilig isch amene Sabbat gscheh; d Pharisäer fröged en uus, d Jude sini Eltere, und die wiiched uus, wil si Angscht händ, us de Synagoge usgschlosse z wärde. Bim zweite Verhör bliibt de Gheilt debii, dass Jesus vo Gott sii müesi, und wird usegworfe. Jesus findet en; de Maa glaubt a de Mänschesohn. Jesus seit, er seig zum Gricht choo, damit die, wo nöd gsehnd, gsehnd und die, wo gsehnd, blind wärded; de Pharisäer, wo fröged, öb au si blind seiged, seit er, iri Sünd bliibi."),
+  "Jesus gseht en Mänsch, wo vo Geburt aa blind isch. Uf d Frag vo de Jünger, wär gsündiget heb, antwortet er: weder er no sini Eltere; a ihm söled d Wärch vo Gott offebar wärde. Er striicht em en Brei uf d Auge und schickt en zum Teich Siloam; de Maa chunnt sehend zrugg. D Heilig isch amene Sabbat gscheh; d Pharisäer fröged en uus, d Jude sini Eltere, und die wiiched uus, wil si Angscht händ, us de Synagoge usgschlosse z wärde. Bim zweite Verhör bliibt de Gheilt debii, dass Jesus vo Gott sii müesi, und wird usegworfe. Jesus findt en; de Maa glaubt a de Mänschesohn. Jesus seit, er seig zum Gricht choo, damit die, wo nöd gsehnd, gsehnd und die, wo gsehnd, blind wärded; de Pharisäer, wo fröged, öb au si blind seiged, seit er, iri Sünd bliibi."),
  "TU-JHN-009-001-012": ("D Heilig vom Blindgeborne",
   "D Jünger fröged, öb de Maa oder sini Eltere gsündiget hebed, dass er blind gebore worde isch. Jesus seit zu beidem nei: A ihm söled d Wärch vo Gott offebar wärde; solang "
   "er i de Wält isch, isch er s Liecht vo de Wält. Er macht us Spöiz en Brei, striicht en em Blinde uf d Auge und schickt en zum Teich Siloam; de Maa wäscht sich und chunnt "
   "sehend zrugg. D Nachbere strited, öb er s seig; er seit «Ich bi s» und verzellt, wie Jesus en gheilt hät, weiss aber nöd, wo Jesus isch."),
  "TU-JHN-009-013-023": ("De Gheilt und sini Eltere wärded befröget",
   "Me bringt de Gheilt zu de Pharisäer; es isch Sabbat gsii, won en Jesus gheilt hät. Es paar säged, Jesus seig nöd vo Gott, wil er de Sabbat nöd haltet; anderi "
-  "fröged, wien en Sünder settigi Zeiche chönn tue. De Gheilt nännt Jesus en Prophet. D Jude glaubed nöd, dass er blind gsii isch, und fröged sini Eltere; die bestätiged, "
+  "fröged, wien en Sünder söttigi Zeiche chönn tue. De Gheilt nännt Jesus en Prophet. D Jude glaubed nöd, dass er blind gsii isch, und fröged sini Eltere; die bestätiged, "
   "dass er ire blind gebore Sohn isch, verwiised aber für alles Wiitere uf en sälber, wil si vor de Jude Angscht händ: Die händ beschlosse, jede us de Synagoge uszschlüüsse, "
   "wo Jesus als Christus bekännt."),
  "TU-JHN-009-024-034": ("S zweit Verhör und de Usschluss",
@@ -653,7 +653,7 @@ UNITS_GSW = {
   "und fröget, öb au si sini Jünger welled wärde. Si beschimpfed en und berüefed sich uf de Mose. Er hebt ine entgäge, Gott losi nöd uf Sünder, und no nie heb me ghört, dass eim, wo blind gebore isch, d Auge ufgmacht worde seiged; wär dä nöd vo Gott, "
   "chönnt er nüüt mache. Si säged, er seig ganz i Sünde gebore, und rüered en use."),
  "TU-JHN-009-035-041": ("Gseh und blind sii",
-  "Jesus findet dä, wo usegworfe worde isch, und fröget en, öb er a de Mänschesohn glaubi. Wo sich Jesus als dä z erchänne git, wo mit ihm redt, seit de Maa «Ich glaube, Herr» und "
+  "Jesus findt dä, wo usegworfe worde isch, und fröget en, öb er a de Mänschesohn glaubi. Wo sich Jesus als dä z erchänne git, wo mit ihm redt, seit de Maa «Ich glaube, Herr» und "
   "fallt vor ihm uf d Chnü. Jesus seit, er seig zum Gricht i die Wält choo, damit die, wo nöd gsehnd, gsehnd und die, wo gsehnd, blind wärded. Pharisäer, wo bi ihm sind, fröged, öb au si "
   "blind seiged; Jesus antwortet: Wäred si blind, hetted si kei Sünd; jetzt aber säged si: «Mir gsehnd»; iri Sünd bliibi."),
 }
@@ -686,7 +686,7 @@ NOTES_GSW = [
   "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv; «öis», «öi»; Künftigs meischtens im "
   "Präsens; Passiv nu, wo s de Urtext bruucht (göttlichs Passiv)."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de "
-  "CNTR-Transkriptione, nöd uf eigeter Prüefig vo de Handschrifte."),
+  "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),
  ("Johanneischi Schlüsselwörter wie i de Grundentscheid zu Johannes 1–3 (scripts/authoring/johannes_text_01_03.py): ἐγώ εἰμι «Ich bi …», "
   "δόξα «Herrlichkeit» («Ehr», wo s Aasehe bi Mänsche meint: [[JHN.8.50]], [[JHN.8.54]], [[JHN.9.24]]), absolut ἐγώ εἰμι «ich bi», als Antwort «Ich bi s» ([[JHN.9.9]]), σημεῖον «Zeiche», μένω «bliibe», ἀμὴν ἀμήν «Amen, amen, ich säge öi», κόσμος «Wält», ὑψόω «erhöche»."),
  ("οἱ Ἰουδαῖοι heisst wörtlich «d Jude»; das isch en Düütigsentscheid (Alternative: «di jüdische Füerer»), lueg [[JHN.8.22]]. Es isch nöd als "
@@ -766,7 +766,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschiid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschiid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-JHN-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

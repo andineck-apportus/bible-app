@@ -34,7 +34,9 @@ EINZAHL = re.compile(rf"((?:minere{_M} Frau|zu{_M} ire|s Ässe|Amnon|für si|Hin
 MARKE = re.compile(r"(\w+\{[\d,-]+\}(?=[\[\w])|\[[^\]]*\]\{[\d,-]+\}|~[\d,-]+\([^)]*\))")
 
 
-def text(t, bindewort=False):
+def text(t, bindewort=False, ganz=True):
+    """ganz=False: nur ein Stück eines Verses, Regeln mit Satzbezug (mundart.kontext) gelten dann nicht."""
+    t = mundart.kontext(t) if ganz else t
     t = WILL.sub(lambda m: m.group(1) + ("il" if bindewort else "ott"), mundart.ersetze(t))
     for alt, neu in EINZELN:
         t = t.replace(alt, neu)
@@ -49,7 +51,7 @@ def auszeichnung(t):
     """Vers mit Wortzuordnung («Wort{3} [zwei Wörter]{4,5}»): Aus einem Wort können zwei werden, aus zweien eines."""
     if "{" not in t:
         return text(t)
-    t = einzahl(t)
+    t = einzahl(mundart.kontext(t))
     def verschmilz(m):
         p, w = m.group(1), VERSCHMELZUNG.get((m.group(1).lower(), m.group(3)))
         w = w[:1].upper() + w[1:] if p[:1].isupper() else w
@@ -59,9 +61,9 @@ def auszeichnung(t):
     teile = MARKE.split(t)
     for i, s in enumerate(teile):
         if i % 2:
-            teile[i] = s if s[0] not in "[" else text(s)
+            teile[i] = s if s[0] not in "[" else text(s, ganz=False)
         else:
-            teile[i] = re.sub(r"\b([Ii]ne (?!und\b)(?:z )?[a-zäöü]+)(\{[\d,-]+\})", r"[\1]\2", text(s))
+            teile[i] = re.sub(r"\b([Ii]ne (?!und\b)(?:z )?[a-zäöü]+)(\{[\d,-]+\})", r"[\1]\2", text(s, ganz=False))
     # «wie alli», «wie s» (ohne Gleit-n), «bin ich», «chan ich» auch über die Wortnummern hinweg («Bi{2} ich{2}»)
     teile = [re.sub(r"\b([Ww])ien(\]?\{[\d,-]+\} \[?(?:s|alli|irgend|iifrig|imene)\b)", r"\1ie\2", "".join(teile))]
     return re.sub(r"\b(?:([Bb])i|([Cc]h)a)(\]?\{[\d,-]+\} \[?ich\b)", lambda m: (m.group(1) + "in" if m.group(1) else m.group(2) + "an") + m.group(3), "".join(teile))
@@ -83,15 +85,45 @@ def felder(o, f, alles=False):
     return o
 
 
+def wie_im_vers(ziel, vers):
+    """«eiget» und «zu ihm» in einem Stück des Verses so schreiben, wie sie im Vers stehen."""
+    if re.search(r"\beiget\b", ziel):
+        for form in ("eigene", "eigeni", "eiges"):
+            neu = re.sub(r"\beiget\b", form, ziel)
+            if all(im_vers(t.strip(), vers) for t in neu.split("…")):
+                return neu
+    for a, b in (("zu ihm", "zuen em"), ("zuen em", "zu ihm")):
+        if im_vers(a, ziel) and not im_vers(a, vers) and im_vers(b, vers):
+            ziel = re.sub(rf"\b{a}\b", b, ziel)
+    return ziel
+
+
+def zuen_em(alt, neu, eintraege):
+    """«zu» und «ihm» stehen in zwei Einträgen: die nächstgelegenen Paare nachführen. Gibt zurück, wie viele fehlen."""
+    zahl = lambda t: len(re.findall(r"\bzuen em\b", t, re.I))
+    offen = zahl(neu) - zahl(alt) - sum(zahl(e["target"]) - zahl(vorher) for e, vorher in eintraege)
+    paare = sorted((abs(i - j), i, j) for i, (a, _) in enumerate(eintraege) for j, (b, _) in enumerate(eintraege)
+                   if i != j and re.search(r"(?:^|\s)[Zz]u$", a["target"]) and re.match(r"ihm\b", b["target"]))
+    weg = set()
+    for _, i, j in paare:
+        if offen > 0 and not {i, j} & weg:
+            weg |= {i, j}
+            offen -= 1
+            eintraege[i][0]["target"] += "en"
+            eintraege[j][0]["target"] = "em" + eintraege[j][0]["target"][3:]
+    return offen
+
+
 def zuordnung(alt, neu, rec):
     """Zuordnung nachführen: gleiche Regeln; verschmilzt ein Verhältniswort mit dem Artikel, geht der Artikel ans Verhältniswort."""
     E = rec["alignments"]
     fehlt = []
+    vorher = {id(e): e.get("target") for e in E}
     for i, e in enumerate(E):
         v = e["reference"]
         if alt.get(v) == neu.get(v) or not e.get("target"):
             continue
-        e["target"] = re.sub(r"\b([AaIi]) s$", r"\1s", text(e["target"]))
+        e["target"] = wie_im_vers(re.sub(r"\b([AaIi]) s$", r"\1s", text(e["target"], ganz=False)), neu[v])
         if "bliibe" in e["target"] and "bliibe" not in neu[v]:
             e["target"] = e["target"].replace("bliibe", "blibe")
         if "Chammere" in e["target"] and "Chammere" not in neu[v]:
@@ -109,6 +141,10 @@ def zuordnung(alt, neu, rec):
                         x["target"] = w if x["target"] == a else x["target"][len(a) + 1:]
                         e["target"] = w[:1].upper() + w[1:] if e["target"][:1].isupper() else w
                         break
+    for v in {e["reference"] for e in E}:
+        if v in neu and alt.get(v) != neu[v] and "zu ihm" in alt[v]:
+            offen = zuen_em(alt[v], neu[v], [(e, vorher[id(e)]) for e in E if e["reference"] == v and e.get("target")])
+            fehlt += [(v, "zuen em")] * max(offen, 0)
     for e in E:
         v = e["reference"]
         if alt.get(v) != neu.get(v) and e.get("target") and any(t not in neu[v] or im_vers(t, alt[v]) and not im_vers(t, neu[v]) for t in map(str.strip, e["target"].split("…")) if t):
@@ -207,7 +243,9 @@ def lokalisierung(f):
 def uebersetzung(f):
     rec = json.loads(f.read_text(encoding="utf-8"))
     neu = felder(rec, text)
-    for e in neu.get("decisions", []):   # Zitat im Entscheid wie der Vers
+    for e, a in zip(neu.get("decisions", []), rec.get("decisions", [])):   # Zitat im Entscheid wie der Vers
+        if e.get("target") and e.get("reference") in neu["text_by_reference"] and e["target"] != a["target"]:
+            e["target"] = wie_im_vers(text(a["target"], ganz=False), neu["text_by_reference"][e["reference"]])
         if "bliibe" in e.get("target", "") and "bliibe" not in neu["text_by_reference"].get(e.get("reference"), "bliibe"):
             e["target"] = e["target"].replace("bliibe", "blibe")
     return f, rec, neu

@@ -158,7 +158,7 @@ GSW = {
  "MRK.11.10": "[Gsägnet seig]{1} [s]{2} [Riich]{4} [vo öisem]{5,7} [Vatter]{6} [David]{8}, [wo chunnt]{3}! [Hosanna]{9} [i]{10} [de]{11} [Höchi]{12}!»",
  "MRK.11.11": "Und{1} [er isch]{2} [uf]{3} [Jerusalem]{4} [in]{5,6} [Tempel]{7} [choo]{2} und{8} [hät sich]{9} [alles]{10} [rundum aagluegt]{9}. [Wil]{13} [s]{14,15} [scho]{12} [spät]{11} [gsii isch]{13}, [isch er]{16} [mit]{19} [de]{20} [Zwölf]{21} [use]{16} [uf]{17} [Betanie]{18} [gange]{16}.",
  "MRK.11.12": "Und{1} [am]{2} [nächschte Tag]{3}, [wo]{4} [si]{5} [vo]{6} [Betanie]{7} [wäggange sind]{4}, [hät er Hunger ghaa]{8}.",
- "MRK.11.13": "Und{1} [er hät]{2} [vo]{4} [wiitem]{5} [en Fiigebaum]{3} [gseh]{2}, [wo]{6} [Bletter]{7} [ghaa hät]{6}. [Er isch ane gange]{8} go luege, [öb]{9} [er]{12} [villicht]{10} [öppis]{11} [dra]{13,14} [findet]{12}. Und{15} [won er]{16} [zuen]{17} [em]{18} [choo isch]{16}, [hät er]{20} [nüüt]{19} [gfunde]{20} [usser]{21,22} [Bletter]{23}; [es isch]{28} [nämli]{25} [nöd]{27} [d]{24} [Ziit]{26} [für Fiige]{29} [gsii]{28}.",
+ "MRK.11.13": "Und{1} [er hät]{2} [vo]{4} [wiitem]{5} [en Fiigebaum]{3} [gseh]{2}, [wo]{6} [Bletter]{7} [ghaa hät]{6}. [Er isch ane gange]{8} go luege, [öb]{9} [er]{12} [villicht]{10} [öppis]{11} [dra]{13,14} [findt]{12}. Und{15} [won er]{16} [zuen]{17} [em]{18} [choo isch]{16}, [hät er]{20} [nüüt]{19} [gfunde]{20} [usser]{21,22} [Bletter]{23}; [es isch]{28} [nämli]{25} [nöd]{27} [d]{24} [Ziit]{26} [für Fiige]{29} [gsii]{28}.",
  "MRK.11.14": "Und{1} [druf abe]{2} [hät er]{3} [zuen em]{4} [gseit]{3}: «[I]{6} [alli]{7} [Ewigkeit]{8} [söll]{13} [nie meh]{5} [öpper]{11} [vo]{9} [dir]{10} [Frucht]{12} [ässe]{13}!» Und{14} [sini]{18} [Jünger]{16,17} [händ das ghört]{15}.",
  "MRK.11.15": "Und{1} [si chömed]{2} [uf]{3} [Jerusalem]{4}. Und{5} [er isch]{6} [in]{7,8} [Tempel]{9} [ine gange]{6} und [hät aagfange]{10}, [d]{12} [Verchäufer]{13} und{14} [d]{15} [Chäufer]{16} [im]{17,18} [Tempel]{19} [usezjage]{11}; und{20} [er hät]{32} [d]{21} [Tisch]{22} [vo de]{23} [Gäldwächsler]{24} und{25} [d]{26} [Stüel]{27} [vo de]{28} [Tuubeverchäufer]{29-31} [umgheit]{32},",
  "MRK.11.16": "und{1} [er hät]{3} [nöd]{2} [zueglaa]{3}, [dass]{4} [öpper]{5} [es Grät]{7} [dur]{8} [de]{9} [Tempel]{10} [treit]{6}.",
@@ -166,7 +166,7 @@ GSW = {
  "MRK.11.18": "Und{1} [d]{3} [Hoheprieschter]{4} und{5} [d]{6} [Schriftglehrte]{7} [händ das ghört]{2} und{8} [händ gsuecht]{9}, [wie]{10} [si]{12} [en]{11} [chönnted umbringe]{12}. [Si händ]{13} [nämli]{14} [Angscht ghaa]{13} [vor ihm]{15}, [wil]{17} [di]{18} [ganz]{16} [Mängi]{19} [über]{21} [sini]{22,24} [Lehr]{23} [gstuunt hät]{20}.",
  "MRK.11.19": "Und{1} [wänn]{2} [s]{4} [Abig]{3} [worde isch]{4}, [sind si]{5} [us]{6} [de]{7} [Stadt]{8} [use gange]{5}.",
  "MRK.11.20": "Und{1} [wo si]{2} [am Morge früe]{3} [verbiigange sind]{2}, [händ si]{4} [de]{5} [Fiigebaum]{6} [gseh]{4}: [Er isch]{7} [vo]{8} [de Wurzle]{9} [uf]{8} [verdorret gsii]{7}.",
- "MRK.11.21": "Und{1} [de Petrus]{3,4} [bsinnt sich]{2} und [seit]{5} [zu ihm]{6}: «[Rabbi]{7}, [lueg]{8}, [de]{9} [Fiigebaum]{10}, [wo]{11} [du verfluecht häsch]{12}, [isch verdorret]{13}!»",
+ "MRK.11.21": "Und{1} [de Petrus]{3,4} [bsinnt sich]{2} und [seit]{5} [zuen em]{6}: «[Rabbi]{7}, [lueg]{8}, [de]{9} [Fiigebaum]{10}, [wo]{11} [du verfluecht häsch]{12}, [isch verdorret]{13}!»",
  "MRK.11.22": "Und{1} [Jesus]{3,4} [git]{2,5} [ine]{6} [zur Antwort]{2,5}: «[Händ]{7} [Glaube]{8} [a Gott]{9}!",
  "MRK.11.23": "[Amen]{1}, [ich säge]{2} [öi]{3}: [Wär]{5,6} [zu]{8} [däm]{10} [Bärg]{9} [seit]{7}: ‹[Heb di uuf]{11} und{12} [stürz di]{13} [is]{14,15} [Meer]{16}!› und{17} [i]{20} [sim]{21,23} [Herz]{22} [nöd]{18} [zwiiflet]{19}, [sondern]{24} [glaubt]{25}, [dass]{26} [passiert]{29}, [was]{27} [er seit]{28}, [dä]{31} [überchunnt s]{30}. ~4(ὅτι leitet die Rede ein)",
  "MRK.11.24": "[Drum]{1,2} [säge ich]{3} [öi]{4}: [Bi allem]{5}, [wo]{6} [ir drum bättet]{7} und{8} [bittet]{9}, [glaubed]{10}, [dass]{11} [ir s überchoo händ]{12}, [dänn]{13} [überchömed ir s]{14,15}.",
@@ -242,7 +242,7 @@ GSW = {
  "MRK.13.16": "und{1} [wär]{2} [uf]{3} [em]{4} [Fäld]{5} isch, [söll]{7} [nöd]{6} [zrugg]{8-10} [gaa]{7}, [go]{11} [sin]{12,14} [Mantel]{13} [hole]{11}.",
  "MRK.13.17": "[Wehe]{1} [aber]{2} [de]{3} [Schwangere]{4-6} und{7} [dene]{8}, [wo stilled]{9}, [i]{10} [dene]{11,12} [Täg]{13}!",
  "MRK.13.18": "[Bätted]{1} [aber]{2}, [dass]{3} [s]{5} [nöd]{4} [im Winter]{6} [passiert]{5}.",
- "MRK.13.19": "[Dänn]{2} [die]{3,5} [Täg]{4} [sind]{1} [e Bedrängnis]{6}, [wie s]{7} [kei]{8} [settigi]{10} [gää hät]{9} [sit em]{11} [Aafang]{12} [vo de Schöpfig]{13}, [wo]{14} [Gott]{16,17} [gschaffe hät]{15}, [bis]{18} [hüt]{19,20}, und{21} [wie s au nie meh]{22,23} [eini git]{24}.",
+ "MRK.13.19": "[Dänn]{2} [die]{3,5} [Täg]{4} [sind]{1} [e Bedrängnis]{6}, [wie s]{7} [kei]{8} [söttigi]{10} [gää hät]{9} [sit em]{11} [Aafang]{12} [vo de Schöpfig]{13}, [wo]{14} [Gott]{16,17} [gschaffe hät]{15}, [bis]{18} [hüt]{19,20}, und{21} [wie s au nie meh]{22,23} [eini git]{24}.",
  "MRK.13.20": "Und{1} [wänn]{2} [de Herr]{5} [d]{6} [Täg]{7} [nöd]{3} [verchürzt hett]{4}, [wär]{9} [kei]{8} [Mänsch]{11,12} [grettet worde]{10}; [aber]{13} [wäge]{14} [de]{15} [Userwählte]{16}, [won]{17} [er userwählt hät]{18}, [hät er]{19} [d]{20} [Täg]{21} [verchürzt]{19}.",
  "MRK.13.21": "Und{1} [wänn]{3} [dänn]{2} [öpper]{4} [zu öi]{5} [seit]{6}: ‹[Lueg]{7}, [da]{8} isch [de]{9} [Christus]{10}! [Lueg]{11}, [deet]{12}!›, [glaubed s]{14} [nöd]{13}!",
  "MRK.13.22": "[Dänn]{2} [es stönd]{1} [falschi Christusse]{3} und{4} [falschi Prophete]{5} [uuf]{1} und{6} [tüend]{7} [Zeiche]{8} und{9} [Wunder]{10}, [damit]{11,12} [si]{13} [d]{16} [Userwählte]{17} [verfüered]{13}, [wänn]{14} [s mögli isch]{15}.",
@@ -468,7 +468,7 @@ ALTS = [
   {"R1": [("λιμοί", "Hungersnöt", "SBLGNT")], "R2": [("λιμοί καὶ ταραχαί", "Hungersnöt und Unrue", "")]},
   ["Erweiterungen solcher Aufzählungen sind beim Abschreiben häufig; ein Ausfall des Wortes ist ebenfalls möglich.",
    "Laut der automatischen Zuordnung hat Alexandrinus (Erstschrift und Korrektur) den Zusatz, Vaticanus und Bezae nicht. Sinaiticus liest anders (im erfassten Wortlaut ohne «Hungersnöte»); Washingtonianus liest ebenfalls anders, im erfassten Wortlaut stehen dort «Hungersnöte» und «Unruhen» in anderer Anordnung. Ephraemi ist hier nicht erhalten."],
-  ["Erwiiterige vo settige Ufzellige sind bim Abschriibe hüüfig; dass s Wort usgfalle isch, isch au mögli.",
+  ["Erwiiterige vo söttige Ufzellige sind bim Abschriibe hüüfig; dass s Wort usgfalle isch, isch au mögli.",
    "Nach de automatische Zueornig hät de Alexandrinus (Erschtschrift und Korrektur) de Zuesatz, de Vaticanus und de Bezae nöd. De Sinaiticus list anders (im erfasste Wortluut ohni «Hungersnöt»); de Washingtonianus list au anders, im erfasste Wortluut stönd deet «Hungersnöt» und «Unrue» i andere Aaornig. De Ephraemi isch da nöd erhalte."]),
  ("VAR-SBLGNTAPP-MRK-013-014-01:R2", "MRK.13.14", "den Gräuel der Verwüstung dort stehen seht, wo er nicht darf", "den Gräuel der Verwüstung, von dem der Prophet Daniel gesprochen hat, dort stehen seht, wo er nicht darf", "de Gröiel vo de Verwüeschtig deet gsehnd staa, won er nöd darf", "de Gröiel vo de Verwüeschtig, vo däm de Prophet Daniel gredt hät, deet gsehnd staa, won er nöd darf", "mittel",
   "Der Zusatz nennt die Quelle des Ausdrucks; ausserdem steht das Partizip sächlich (ἑστώς), sodass der Hinweis auf eine Person entfällt.", "De Zuesatz nännt d Quelle vom Usdruck; usserdem staat s Partizip sächlich (ἑστώς), so dass de Hiiwiis uf e Person wägfallt.",
@@ -548,7 +548,7 @@ UNITS = [
 UNITS_GSW = {
  "TU-MRK-011-001-033": ("Jesus chunnt uf Jerusalem", "Jesus riitet uf eme Füli in Jerusalem ii, und d Lüüt rüefed Hosanna. Er verfluecht en Fiigebaum ohni Frucht, jagt d Händler us em Tempel und redt vom Glaube, vom Bätte und vom Vergää. D Füerende z Jerusalem stelled sini Vollmacht in Frag. De Vers [[MRK.11.26]] vo de KJV-Zellig fehlt im Grundtext."),
  "TU-MRK-011-001-011": ("Iizug in Jerusalem", "Zwei Jünger holed es Füli, wie s ine Jesus vorusgseit hät. Jesus riitet uf Jerusalem; vil breited Mäntel und Zweig uf de Wäg, und d Lüüt vor und hinder ihm rüefed: «Hosanna! Gsägnet seig dä, wo chunnt im Name vom Herr!» Im Tempel luegt er sich um und gaat, wil s scho spät isch, mit de Zwölf use uf Betanie."),
- "TU-MRK-011-012-014": ("De Fiigebaum ohni Frucht", "Jesus hät Hunger, findet a me Fiigebaum nur Bletter – s isch nöd d Ziit für Fiige – und seit, niemer söll je wider Frucht vo ihm ässe."),
+ "TU-MRK-011-012-014": ("De Fiigebaum ohni Frucht", "Jesus hät Hunger, findt a me Fiigebaum nur Bletter – s isch nöd d Ziit für Fiige – und seit, niemer söll je wider Frucht vo ihm ässe."),
  "TU-MRK-011-015-019": ("Jesus im Tempel", "Jesus jagt Verchäufer und Chäufer us em Tempel, schmeisst d Tisch vo de Gäldwächsler um und lehrt mit Wort us em Jesaja und em Jeremia: S Huus vo Gott söll es Huus zum Bätte für alli Völker sii, aber si händ e Röiberhöli drus gmacht. D Hoheprieschter und d Schriftglehrte sueched en Wäg, zum en umzbringe, dänn si händ Angscht vor ihm, wil di ganz Mängi vo sinere Lehr überwältiget isch."),
  "TU-MRK-011-020-025": ("De verdorret Fiigebaum: Glaube, Bätte, Vergää", "Am Morge isch de Fiigebaum verdorret. Jesus rüeft zum Glaube a Gott uuf: Wär nöd zwiiflet, cha Bärge versetze; wär bättet, söll mit de Erhörig rächne und dene vergää, won er öppis gäge si hät."),
  "TU-MRK-011-027-033": ("D Frag nach de Vollmacht", "Hoheprieschter, Schriftglehrti und Ältischti fröged Jesus, mit was für ere Vollmacht er handlet. Er stellt d Gägefrag nach de Taufi vom Johannes. Wil si us Angscht vor de Mängi nur säged: «Mir wüssed s nöd», git au er kei Antwort."),
@@ -585,7 +585,7 @@ NOTES_GSW = ["KI-Entwurf ohni fachlichi Prüefig.", ("D Mundart isch no nöd vo 
   "Näme mit Artikel («Jesus», «de Petrus»); Perfekt statt Präteritum; «wo» als Relativwort; kei Genitiv («s Riich vo Gott»); "
   "«öis», «öi»; Künftigs meischtens im Präsens; Passiv nur, wo s de Urtext bruucht (göttlichs Passiv)."),
              ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1, "
-              "WREAD-CNTR-MRK-011..013), nöd uf eigeter Prüefig vo de Handschrifte."),
+              "WREAD-CNTR-MRK-011..013), nöd uf eigener Prüefig vo de Handschrifte."),
              ("[[MRK.11.26]] (KJV-Zellig) fehlt im SBLGNT wie i de Usgabe vo Westcott/Hort, Tregelles und NA28; er staat im Text "
               "vo Robinson/Pierpont. Wil s defür kei SBLGNT-Tokens git, hät die Übersetzig für [[MRK.11.26]] kei Text; de Wortluut "
               "staat bi de Alternative zu [[MRK.11.25]]."),
@@ -667,7 +667,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-MRK-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

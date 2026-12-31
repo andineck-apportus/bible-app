@@ -74,7 +74,7 @@ REFLECTIONS = [
     {"id": "REFL-LUK-0011", "subject": "TU-LUK-001-001-004", "order": 1,
      "question_de": "Warum braucht Theophilus einen eigenen Bericht, obwohl viele schon geschrieben haben?",
      "note_de": "Lukas nennt die vielen früheren Berichte und schreibt trotzdem «der Reihe nach» neu ([[LUK.1.1-LUK.1.3]]).",
-     "gsw": {"question_de": "Wieso bruucht de Theophilus en eigete Bricht, obwohl vil scho gschribe händ?",
+     "gsw": {"question_de": "Wieso bruucht de Theophilus en eigene Bricht, obwohl vil scho gschribe händ?",
              "note_de": "De Lukas nennt di vile früenere Bricht und schriibt gliich nomal «schön de Reie nach» ([[LUK.1.1-LUK.1.3]])."}},
     {"id": "REFL-LUK-0012", "subject": "TU-LUK-001-001-004", "order": 2,
      "question_de": "Was macht für dich einen Bericht zuverlässig?",
@@ -456,7 +456,7 @@ REFLECTIONS = [
      "question_de": "Wie mögen Mutter und Brüder diese Antwort gehört haben?",
      "note_de": "Sie stehen draussen und können wegen der Menge nicht zu ihm ([[LUK.8.19-LUK.8.20]]).",
      "gsw": {"question_de": "Wie händ d Mueter und d Brüeder die Antwort ächt ghört?",
-             "note_de": "Si stönd dusse und chönd wäg de Mängi nöd zu ihm ([[LUK.8.19-LUK.8.20]])."}},
+             "note_de": "Si stönd dusse und chönd wäg de Mängi nöd zuen em ([[LUK.8.19-LUK.8.20]])."}},
     {"id": "REFL-LUK-0109", "subject": "TU-LUK-008-019-021", "order": 2,
      "question_de": "Was macht Menschen zu einer Familie?",
      "gsw": {"question_de": "Was macht Mänsche zu nere Familie?"}},
@@ -1166,7 +1166,7 @@ REFLECTIONS = [
      "gsw": {"question_de": "Wora erchännt me die, wo «i mim Name» chömed und säged: «Ich bi s!»?"}},
     {"id": "REFL-LUK-0288", "subject": "TU-LUK-021-005-019", "order": 3,
      "question_de": "Was heisst Standhaftigkeit, wenn selbst die eigene Familie sich abwendet?",
-     "gsw": {"question_de": "Was heisst Standhaftigkeit, wänn sogar di eiget Familie sich abwändet?"}},
+     "gsw": {"question_de": "Was heisst Standhaftigkeit, wänn sogar di eigeni Familie sich abwändet?"}},
     {"id": "REFL-LUK-0289", "subject": "TU-LUK-021-020-024", "order": 1,
      "question_de": "Wie mögen Leser nach dem Jahr 70, als Jerusalem zerstört war, diese Worte gelesen haben?",
      "note_de": "Jesus spricht von Heeren um Jerusalem und von Gefangenen, die zu allen Völkern weggeführt werden ([[LUK.21.20]], [[LUK.21.24]]).",
@@ -1368,7 +1368,7 @@ REFLECTIONS = [
      "question_de": "Wer erkennt in diesem Kapitel, dass Jesus unschuldig ist?",
      "note_de": "Pilatus findet keine Schuld, der eine Verbrecher sagt «dieser aber hat nichts Unrechtes getan», der Hauptmann nennt ihn gerecht ([[LUK.23.4]], [[LUK.23.41]], [[LUK.23.47]]).",
      "gsw": {"question_de": "Wär merkt i däm Kapitel, dass Jesus unschuldig isch?",
-             "note_de": "De Pilatus findet kei Schuld, de eint Verbrächer seit «aber dä da hät nüüt Unrächts gmacht», de Hauptmaa nennt ihn grächt ([[LUK.23.4]], [[LUK.23.41]], [[LUK.23.47]])."}},
+             "note_de": "De Pilatus findt kei Schuld, de eint Verbrächer seit «aber dä da hät nüüt Unrächts gmacht», de Hauptmaa nennt ihn grächt ([[LUK.23.4]], [[LUK.23.41]], [[LUK.23.47]])."}},
     {"id": "REFL-LUK-0339", "subject": "TU-LUK-024-001-012", "order": 1,
      "question_de": "Warum halten die Apostel den Bericht der Frauen für «leeres Gerede»?",
      "note_de": "Die Frauen werden mit Namen genannt; den Aposteln aber kommen ihre Worte vor «wie leeres Gerede» ([[LUK.24.10-LUK.24.11]]).",
@@ -1645,7 +1645,7 @@ RECEPTIONS += [{**_COMMON, **_x} for _x in [
   },
   "gsw": {
    "period_de": "2014",
-   "text_de": "Di jüdisch Neutestamentlerin Amy-Jill Levine list d Gliichnis vo Jesus als Gschichte vo me jüdische Lehrer für jüdischi Zuehörer. Zum verlorne Sohn meint si, di erschte Zuehörer hetted en nöd als Gschicht vo Umkehr oder Vergäbig ghört; si stellt de elter Sohn i d Mitti: De Vatter merki, dass grad dä ihm verlore gange seig, und wär verlore isch, chönn im eigete Huus sii. Zgliich kritisiert si Uslegige, wo d Gliichnis zur guete Nachricht für Chrischte und zur schlächte für Jude mached. Anderi, zum Biispil de Luke Timothy Johnson i sinere Bsprächig, haltet dergäge, d Erzälig lauf grad uf Umkehr use."
+   "text_de": "Di jüdisch Neutestamentlerin Amy-Jill Levine list d Gliichnis vo Jesus als Gschichte vo me jüdische Lehrer für jüdischi Zuehörer. Zum verlorne Sohn meint si, di erschte Zuehörer hetted en nöd als Gschicht vo Umkehr oder Vergäbig ghört; si stellt de elter Sohn i d Mitti: De Vatter merki, dass grad dä ihm verlore gange seig, und wär verlore isch, chönn im eigene Huus sii. Zgliich kritisiert si Uslegige, wo d Gliichnis zur guete Nachricht für Chrischte und zur schlächte für Jude mached. Anderi, zum Biispil de Luke Timothy Johnson i sinere Bsprächig, haltet dergäge, d Erzälig lauf grad uf Umkehr use."
   }
  },
  {

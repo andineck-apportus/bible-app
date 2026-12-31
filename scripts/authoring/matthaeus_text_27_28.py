@@ -144,13 +144,13 @@ GSW = {
  "MAT.27.10": "und{1} [si händ]{2} [si]{3} [für]{4} [de Acker]{5,6} [vom Töpfer]{7,8} [gää]{2}, [wie]{9} [mir]{11} [de Herr]{12} [befohle hät]{10}.»",
  "MAT.27.11": "[Jesus]{1,3} [isch]{4} [aber]{2} [vor]{5} [em Statthalter]{6,7} [gstande]{4}; und{8} [de Statthalter]{11,12} [hät]{9} [en]{10} [gfröget]{9}: «[Bisch]{15} [du]{14} [de Chönig]{16,17} [vo de Jude]{18,19}?» [Jesus]{20,22} [hät gseit]{23}: «[Du]{24} [seisch es]{25}.» ~13(λέγων «sägend» leitet d direkt Red ii) ~21(δέ verbindet nu locker; nöd eigens widergää)",
  "MAT.27.12": "Und{1} [wo]{2,3} [d Hoheprieschter]{6-8} und{9} [Ältischte]{10} [en]{5} [aachlagt händ]{4}, [hät er]{12} [nüüt]{11} [gantwortet]{12}.",
- "MAT.27.13": "[Dänn]{1} [seit]{2} [de Pilatus]{4,5} [zu ihm]{3}: «[Ghörsch]{7} [nöd]{6}, [was]{8} [si alles gäge]{10} [dich]{9} [vorbringed]{10}?»",
+ "MAT.27.13": "[Dänn]{1} [seit]{2} [de Pilatus]{4,5} [zuen em]{3}: «[Ghörsch]{7} [nöd]{6}, [was]{8} [si alles gäge]{10} [dich]{9} [vorbringed]{10}?»",
  "MAT.27.14": "Und{1} [er hät]{3} [ihm]{4} [uf]{5} [kei einzigs]{2,6,7} [Wort]{8} [gantwortet]{3}, [so dass]{9} [sich]{10} [de Statthalter]{11,12} [fescht]{13} [gwunderet hät]{10}.",
  "MAT.27.15": "[Und]{2} [zum]{1} [Fäscht]{3} [hät]{4} [de Statthalter]{5,6} [de Mängi]{9,10} [jewiils]{4} [eine]{8} [Gfangne]{11} [freiglaa]{7}, [wo]{12} [si händ wele]{13}.",
  "MAT.27.16": "[Si händ]{1} [aber]{2} [dozmal]{3} [en berüchtigte]{5} [Gfangne]{4} [ghaa]{1}, [wo]{6} [Jesus]{7} [Barabbas]{8} [gheisse hät]{6}.",
  "MAT.27.17": "[Wo]{1} [si]{3} [also]{2} [binenand gsii sind]{1}, [hät]{4} [de Pilatus]{6,7} [zu ine]{5} [gseit]{4}: «[Wän]{8} [wänd ir]{9}, [dass ich]{10} [öi]{11} [freilaa]{10}: [Jesus]{12} [Barabbas]{13,14} [oder]{15} [Jesus]{16}, [wo]{17} [me]{18} [Christus]{19} [nännt]{18}?»",
  "MAT.27.18": "[Er hät]{1} [nämli]{2} [gwüsst]{1}, [dass]{3} [si]{6} [en]{7} [us]{4} [Niid]{5} [usgliferet händ]{6}.",
- "MAT.27.19": "[Und]{2} [won]{1} [er]{3} [uf]{4} [em Richterstuel]{5,6} [gsässe isch]{1}, [hät]{7} [sini]{12} [Frau]{10,11} [zu]{8} [ihm]{9} [gschickt]{7} [und em la säge]{13}: «[Du]{15} [söllsch nüüt]{14} [z tue haa]{14} [mit]{16} [däm]{19} [Grächte]{17,18}! [Ich han]{22} [nämli]{21} [hüt]{23} [im]{24} [Traum]{25} [wäge ihm]{26,27} [vil]{20} [glitte]{22}.»",
+ "MAT.27.19": "[Und]{2} [won]{1} [er]{3} [uf]{4} [em Richterstuel]{5,6} [gsässe isch]{1}, [hät]{7} [sini]{12} [Frau]{10,11} [zuen]{8} [em]{9} [gschickt]{7} [und em la säge]{13}: «[Du]{15} [söllsch nüüt]{14} [z tue haa]{14} [mit]{16} [däm]{19} [Grächte]{17,18}! [Ich han]{22} [nämli]{21} [hüt]{23} [im]{24} [Traum]{25} [wäge ihm]{26,27} [vil]{20} [glitte]{22}.»",
  "MAT.27.20": "[Aber]{2} [d Hoheprieschter]{1,3} und{4} [d Ältischte]{5,6} [händ]{7} [d Lüüt]{8,9} [überredt]{7}, [dass si]{10} [de Barabbas]{12,13} [söled verlange]{11} [und]{15} [Jesus]{14,16} [la umbringe]{17}.",
  "MAT.27.21": "[De Statthalter]{3,4} [hät]{1,5} [ine]{6} [aber]{2} [gantwortet]{1,5}: «[Wele]{7} [vo]{9} [dene]{10} [zwei]{11} [wänd ir]{8}, [dass ich]{12} [öi]{13} [freilaa]{12}?» [Si]{14} [händ]{16} [aber]{15} [gseit]{16}: «[De Barabbas]{17,18}!»",
  "MAT.27.22": "[De Pilatus]{3,4} [seit]{1} [zu ine]{2}: «[Was]{5} [söll ich]{7} [dänn]{6} [mit Jesus]{8} [mache]{7}, [wo]{9} [me]{10} [Christus]{11} [nännt]{10}?» [Si säged]{12} [alli]{13}: «[Er söll gchrüüziget wärde]{14}!»",
@@ -195,7 +195,7 @@ GSW = {
  "MAT.27.61": "[Es sind]{1} [aber]{2} [deet]{3} [d Maria]{4} [vo Magdala]{5,6} und{7} [di]{8} [ander]{9} [Maria]{10} [gsii]{1}; [si sind]{11} [gägenüber]{12} [vom Grab]{13,14} [gsässe]{11}.",
  "MAT.27.62": "[Am]{1} [nächschte Tag]{3}, [wo]{4} [uf]{6} [de Rüschttag]{7,8} [folgt]{5}, [sind]{9} [aber]{2} [d Hoheprieschter]{10,11} und{12} [d Pharisäer]{13,14} [bim]{15} [Pilatus]{16} [zämechoo]{9}",
  "MAT.27.63": "[und händ gseit]{1}: «[Herr]{2}, [es isch öis in Sinn choo]{3}, [dass]{4} [dä]{5} [Verfüerer]{6,7} [no]{9} [zu Läbziite]{10} [gseit hät]{8}: ‹[Nach]{11} [drü]{12} [Täg]{13} [wird ich uferweckt]{14}.›",
- "MAT.27.64": "[Befihl]{1} [drum]{2}, [dass me]{3} [s Grab]{4,5} [bis]{6} [zum dritte]{7,8} [Tag]{9} [sicheret]{3}, [damit nöd]{10} [sini]{14} [Jünger]{12,13} [chömed]{11}, [en]{16} [stähled]{15} und{17} [em Volk]{19,20} [säged]{18}: ‹[Er isch]{21} [vo]{22} [de Tote]{23,24} [uferweckt worde]{21}›; und{25} [dänn isch]{26} [di letscht]{27,28} [Verfüerig]{29} [schlimmer]{30} [als di]{31} [erscht]{32}.»",
+ "MAT.27.64": "[Befiehl]{1} [drum]{2}, [dass me]{3} [s Grab]{4,5} [bis]{6} [zum dritte]{7,8} [Tag]{9} [sicheret]{3}, [damit nöd]{10} [sini]{14} [Jünger]{12,13} [chömed]{11}, [en]{16} [stähled]{15} und{17} [em Volk]{19,20} [säged]{18}: ‹[Er isch]{21} [vo]{22} [de Tote]{23,24} [uferweckt worde]{21}›; und{25} [dänn isch]{26} [di letscht]{27,28} [Verfüerig]{29} [schlimmer]{30} [als di]{31} [erscht]{32}.»",
  "MAT.27.65": "[De Pilatus]{3,4} [hät]{1} [zu ine]{2} [gseit]{1}: «[Ir händ]{5} [e Wach]{6}. [Gönd]{7} [und sicheret s]{8}, [so guet]{9} [ir chönd]{10}!»",
  "MAT.27.66": "[Und]{2} [si]{1} [sind gange]{3} und [händ]{4} [s Grab]{5,6} [mit]{10} [de Wach]{11,12} [gsicheret]{4} und [de Stei]{8,9} [versieglet]{7}.",
  # ------------------------------------------------------------ Kapitel 28
@@ -493,7 +493,7 @@ DEC_GSW = [
   "πλάνος und πλάνη ([[MAT.27.64]]): «Verfüerer» und «Verfüerig»."),
  ("MAT.27.63", "es isch öis in Sinn choo", "adapted", "ἐμνήσθημεν", "mir händ öis erinneret", None, "So seit me s im Züritüütsch."),
  ("MAT.27.65", "Ir händ e Wach", "interpretive", "Ἔχετε κουστωδίαν", None, ["Nämed e Wach!"],
-  "Cha heisse «Ir händ e Wach» (eigeti, Tempelwach) oder «Nämed e Wach!» (römischi Soldate)."),
+  "Cha heisse «Ir händ e Wach» (eigeni, Tempelwach) oder «Nämed e Wach!» (römischi Soldate)."),
  ("MAT.27.65", "so guet ir chönd", "adapted", "ὡς οἴδατε", "wie ir s wüssed", None, None),
  ("MAT.28.1", "nach em Sabbat", "interpretive", "Ὀψὲ σαββάτων", "spat am Sabbat", ["Am Änd vom Sabbat"],
   "ὀψέ cha «spat am» oder «nach» heisse; gmeint isch de Morge nach em Sabbat."),
@@ -876,7 +876,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-MAT-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

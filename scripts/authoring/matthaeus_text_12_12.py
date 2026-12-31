@@ -105,7 +105,7 @@ DE = {
 GSW = {
  # ------------------------------------------------------------ Kapitel 12
  "MAT.12.1": "[Zu dere]{1,2} [Ziit]{3,4} [isch]{5} [Jesus]{6,7} [am Sabbat]{8,9} [dur]{10} [d Chornfälder]{11,12} [gange]{5}. [Sini]{16} [Jünger]{13,15} [händ]{17} [aber]{14} [Hunger ghaa]{17} und{18} [händ aagfange]{19}, [Ähre]{21} [abzrupfe]{20} und{22} [z ässe]{23}.",
- "MAT.12.2": "[D Pharisäer]{1,3} [aber]{2} [händ das gseh]{4} und [zu ihm]{6} [gseit]{5}: «[Lueg]{7}, [dini]{10} [Jünger]{8,9} [mached]{11}, [was]{12} [me]{15} [am Sabbat]{16,17} [nöd]{13} [darf]{14} [mache]{15}.»",
+ "MAT.12.2": "[D Pharisäer]{1,3} [aber]{2} [händ das gseh]{4} und [zuen em]{6} [gseit]{5}: «[Lueg]{7}, [dini]{10} [Jünger]{8,9} [mached]{11}, [was]{12} [me]{15} [am Sabbat]{16,17} [nöd]{13} [darf]{14} [mache]{15}.»",
  "MAT.12.3": "[Er]{1} [aber]{2} [hät]{3} [zu ine]{4} [gseit]{3}: «[Händ ir]{6} [nöd]{5} [gläse]{6}, [was]{7} [de David]{9} [gmacht hät]{8}, [won]{10} [er]{11} und{12} [sini Lüüt]{13-15} [Hunger ghaa händ]{11},",
  "MAT.12.4": "[wien]{1} [er]{2} [is]{3,4} [Huus]{5} [vo Gott]{6,7} [ine gange isch]{2} und{8} [si]{13} [d Schaubrot]{9-12} [gässe händ]{13}, [was]{14} [weder]{15} [er]{18} [no]{20} [sini Lüüt]{21-23} [händ]{17} [dörfe]{16} [ässe]{19}, [sondern]{24,25} [nur]{28} [d Prieschter]{26,27}?",
  "MAT.12.5": "[Oder]{1} [händ ir]{3} [nöd]{2} [im]{4,5} [Gsetz]{6} [gläse]{3}, [dass]{7} [d Prieschter]{10,11} [am Sabbat]{8,9} [im]{12,13} [Tempel]{14} [de Sabbat]{15,16} [entheiliged]{17} und{18} [doch]{19} [ohni Schuld]{19} [sind]{20}?",
@@ -125,7 +125,7 @@ GSW = {
  "MAT.12.19": "[Er]{2} [strittet]{2} [nöd]{1} [und]{3} [schreit]{4} [nöd]{3}, [und niemer]{5,7} [ghört]{6} [uf]{8} [de Strasse]{9,10} [sini]{13} [Stimm]{11,12}.",
  "MAT.12.20": "[Es gchnickts]{2} [Rohr]{1} [bricht er]{4} [nöd]{3} [ab]{4}, und{5} [en glimmende]{7} [Docht]{6} [löscht er]{9} [nöd]{8} [uus]{9}, [bis]{10} [er]{12} [em Rächt]{15,16} [zum]{13} [Sieg]{14} [verholfe hät]{12}. ~11(ἄν laat de Ziitpunkt offe; nöd eigens widergää)",
  "MAT.12.21": "Und{1} [uf sin]{2,4} [Name]{3} [hoffed]{6} [d Völker]{5}.»",
- "MAT.12.22": "[Dänn]{1} [isch]{2} [en Bsässne]{4} [zu ihm]{3} [bracht worde]{2}, [wo blind]{5} und{6} [stumm gsii isch]{7}; und{8} [er hät]{9} [en]{10} [gheilt]{9}, [so dass]{11} [de Stumm]{12,13} [gredt]{14} und{15} [gseh hät]{16}.",
+ "MAT.12.22": "[Dänn]{1} [isch]{2} [en Bsässne]{4} [zuen em]{3} [bracht worde]{2}, [wo blind]{5} und{6} [stumm gsii isch]{7}; und{8} [er hät]{9} [en]{10} [gheilt]{9}, [so dass]{11} [de Stumm]{12,13} [gredt]{14} und{15} [gseh hät]{16}.",
  "MAT.12.23": "Und{1} [alli]{3} [Lüüt]{4,5} [sind usser sich gsii]{2} und{6} [händ gseit]{7}: «[Isch]{10} [dä]{9} [ächt]{8} [de Sohn]{11,12} [vom David]{13}?»",
  "MAT.12.24": "[Wo]{4} [aber]{2} [d Pharisäer]{1,3} [das ghört händ]{4}, [händ si gseit]{5}: «[Dä]{6} [triibt]{8} [d Dämone]{9,10} [nur]{7,11,12} [mit]{13} [em Beelzebul]{14,15} [uus]{8}, [em Oberschte]{16} [vo de Dämone]{17,18}.»",
  "MAT.12.25": "[Er hät]{1} [aber]{2} [gwüsst]{1}, [was si dänked]{3,4,5}, und [hät]{6} [zu ine]{7} [gseit]{6}: «[Jedes]{8} [Riich]{9}, [wo]{10} [in sich sälber]{11,12} [gspalte isch]{10}, [gaat zgrund]{13}, und{14} [jedi]{15} [Stadt]{16} [oder]{17} [jedes Huus]{18}, [wo]{19} [in sich sälber]{20,21} [gspalte isch]{19}, [hät]{23} [kei]{22} [Bestand]{23}.",
@@ -146,11 +146,11 @@ GSW = {
  "MAT.12.40": "[Wie]{1} [de Jona]{4} [nämli]{2} [drü]{10} [Täg]{11} und{12} [drü]{13} [Nächt]{14} [im]{5,6} [Buuch]{7} [vom grosse Fisch]{8,9} [gsii isch]{3}, [eso]{15} [wird]{16} [de Mänschesohn]{17-20} [drü]{26} [Täg]{27} und{28} [drü]{29} [Nächt]{30} [im]{21,22} [Herz]{23} [vo de Erde]{24,25} [sii]{16}.",
  "MAT.12.41": "[D Manne]{1} [vo Ninive]{2} [stönd]{3} [im]{4,5} [Gricht]{6} [zäme mit]{7} [dere]{10} [Generation]{8,9} [uuf]{3} und{11} [verurteiled]{12} [si]{13}; [si sind]{15} [nämli]{14} [uf]{16} [d Predig]{17,18} [vom Jona]{19} [hii]{16} [umgchehrt]{15}, und{20} [lueg]{21}, [da]{24} isch [meh]{22} [als de Jona]{23}.",
  "MAT.12.42": "[D Chönigin]{1} [vom Süde]{2} [staat]{3} [im]{4,5} [Gricht]{6} [zäme mit]{7} [dere]{10} [Generation]{8,9} [uuf]{3} und{11} [verurteilt]{12} [si]{13}; [si isch]{15} [nämli]{14} [vom]{16} [Änd]{17,18} [vo de Erde]{19,20} [choo]{15}, [zum]{21} [d Wiisheit]{22,23} [vom Salomo]{24} [ghöre]{21}, und{25} [lueg]{26}, [da]{29} isch [meh]{27} [als de Salomo]{28}.",
- "MAT.12.43": "[Wänn]{1} [aber]{2} [de unrein]{3,4} [Geischt]{5} [us em]{7,8} [Mänsch]{9} [usegange isch]{6}, [zieht er]{10} [dur]{11} [dürri]{12} [Gägende]{13} [und suecht]{14} [Rue]{15} und{16} [findet]{18} [kei]{17}.",
- "MAT.12.44": "[Dänn]{1} [seit er]{2}: ‹[Ich gaa]{7} [i]{3} [mis]{6} [Huus]{4,5} [zrugg]{7}, [vo wo]{8} [ich]{9} [usegange bi]{9}.› Und{10} [wänn er chunnt]{11}, [findet er]{12} s [leer]{13}, [gwüscht]{14} und{15} [ufgruumt]{16}.",
+ "MAT.12.43": "[Wänn]{1} [aber]{2} [de unrein]{3,4} [Geischt]{5} [us em]{7,8} [Mänsch]{9} [usegange isch]{6}, [zieht er]{10} [dur]{11} [dürri]{12} [Gägende]{13} [und suecht]{14} [Rue]{15} und{16} [findt]{18} [kei]{17}.",
+ "MAT.12.44": "[Dänn]{1} [seit er]{2}: ‹[Ich gaa]{7} [i]{3} [mis]{6} [Huus]{4,5} [zrugg]{7}, [vo wo]{8} [ich]{9} [usegange bi]{9}.› Und{10} [wänn er chunnt]{11}, [findt er]{12} s [leer]{13}, [gwüscht]{14} und{15} [ufgruumt]{16}.",
  "MAT.12.45": "[Dänn]{1} [gaat er]{2} und{3} [nimmt]{4} [sibe]{7} [anderi]{8} [Geischter]{9} [mit]{5,6}, [wo nöch böser sind]{10} [als er sälber]{11}; und{12} [si gönd ine]{13} [und wohned]{14} [deet]{15}, und{16} [am Schluss]{18,19} [isch es]{17} [mit däm]{20,22} [Mänsch]{21} [schlimmer]{23} [als am Aafang]{24,25}. [Eso]{26} [gaat s]{27} [au]{28} [dere]{31} [böse]{32,33} [Generation]{29,30}.»",
  "MAT.12.46": "[Won]{1} [er]{3} [no]{1} [zu de Lüüt]{5,6} [gredt hät]{4}, [lueg]{7}, [da sind]{14} [sini]{13} [Mueter]{8,9} und{10} sini [Brüeder]{11,12} [dusse]{15} [gstande]{14} [und händ]{16} [mit ihm]{17} [wele]{16} [rede]{18}. ~2(δέ verbindet nu locker mit em Vorige; nöd eigens widergää)",
- "MAT.12.47": "[Öpper]{3} [hät]{1} [zu ihm]{4} [gseit]{1}: «[Lueg]{5}, [dini]{8} [Mueter]{6,7} und{9} [dini]{12} [Brüeder]{10,11} [stönd]{14} [dusse]{13} [und wänd]{15} [mit dir]{16} [rede]{17}.» ~2(δέ verbindet nu locker mit em Vorige; nöd eigens widergää)",
+ "MAT.12.47": "[Öpper]{3} [hät]{1} [zuen em]{4} [gseit]{1}: «[Lueg]{5}, [dini]{8} [Mueter]{6,7} und{9} [dini]{12} [Brüeder]{10,11} [stönd]{14} [dusse]{13} [und wänd]{15} [mit dir]{16} [rede]{17}.» ~2(δέ verbindet nu locker mit em Vorige; nöd eigens widergää)",
  "MAT.12.48": "[Er]{1} [hät]{3,4} [aber]{2} [däm]{5} [gantwortet]{3,4}, [wo]{6} [ihm]{7} [das gseit hät]{6}: «[Wär]{8} [isch]{9} [mini]{12} [Mueter]{10,11}, und{13} [wär]{14} [sind]{15} [mini]{18} [Brüeder]{16,17}?»",
  "MAT.12.49": "Und{1} [er hät]{2} [sini]{5} [Hand]{3,4} [gäge]{6} [sini]{9} [Jünger]{7,8} [usgstreckt]{2} und [gseit]{10}: «[Lueg]{11}, [mini]{14} [Mueter]{12,13} und{15} [mini]{18} [Brüeder]{16,17}!",
  "MAT.12.50": "[Wär]{1,3} [nämli]{2} [de Wille]{5,6} [vo mim]{7,9} [Vatter]{8} [i]{10,11} [de Himmel]{12} [tuet]{4}, [dä]{13} [isch]{20} [min]{14} [Brüeder]{15} und{16} mini [Schwöschter]{17} und{18} mini [Mueter]{19}.»",
@@ -716,7 +716,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-MAT-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

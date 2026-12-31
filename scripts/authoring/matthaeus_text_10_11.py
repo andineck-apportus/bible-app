@@ -155,7 +155,7 @@ GSW = {
  "MAT.10.36": "und{1} [d Fiind]{2} [vomene Mänsch]{3,4} sind [sini]{7} [eigete Lüüt]{5,6}.",
  "MAT.10.37": "[Wär]{1} [de Vatter]{3} [oder]{4} [d Mueter]{5} [meh]{6} [gern hät]{2} [als mich]{7}, [isch]{9} [mich]{10} [nöd]{8} [wärt]{11}; und{12} [wär]{13} [de Sohn]{15} [oder]{16} [d Tochter]{17} [meh]{18} [gern hät]{14} [als mich]{19}, [isch]{21} [mich]{22} [nöd]{20} [wärt]{23};",
  "MAT.10.38": "und{1} [wär]{2} [sis]{5,7} [Chrüüz]{6} [nöd]{3} [uf sich nimmt]{4} und{8} [mir]{11} [nachegaat]{9,10}, [isch]{13} [mich]{14} [nöd]{12} [wärt]{15}.",
- "MAT.10.39": "[Wär]{1} [sis]{3,5} [Läbe]{4} [gfunde hät]{2}, [verlüürt]{6} [s]{7}, und{8} [wär]{9} [sis]{11,13} [Läbe]{12} [wäge mir]{14,15} [verlore hät]{10}, [findet]{16} [s]{17}.",
+ "MAT.10.39": "[Wär]{1} [sis]{3,5} [Läbe]{4} [gfunde hät]{2}, [verlüürt]{6} [s]{7}, und{8} [wär]{9} [sis]{11,13} [Läbe]{12} [wäge mir]{14,15} [verlore hät]{10}, [findt]{16} [s]{17}.",
  "MAT.10.40": "[Wär]{1} [öi]{3} [ufnimmt]{2}, [nimmt]{5} [mich]{4} [uuf]{5}; und{6} [wär]{7} [mich]{8} [ufnimmt]{9}, [nimmt]{10} [dä]{11} [uuf]{10}, [wo]{12} [mich]{13} [gschickt hät]{12}.",
  "MAT.10.41": "[Wär]{1} [en Prophet]{3} [ufnimmt]{2}, [wil er en Prophet isch]{4-6:idiom}, [überchunnt]{9} [de Lohn]{7} [vomene Prophet]{8}; und{10} [wär]{11} [en Grächte]{13} [ufnimmt]{12}, [wil er en Grächte isch]{14-16:idiom}, [überchunnt]{19} [de Lohn]{17} [vomene Grächte]{18}.",
  "MAT.10.42": "Und{1} [wär]{2,3} [eim]{5} [vo dene]{6,8} [Chliine]{7} au [nur]{11} [en Bächer]{9} [chalts Wasser]{10} [z trinke git]{4}, [wil er en Jünger isch]{12-14:idiom} – [Amen]{15}, [ich säge]{16} [öi]{17}: [Dä]{20} [verlüürt]{20} [sin]{21,23} [Lohn]{22} [sicher nöd]{18,19}.»",
@@ -187,8 +187,8 @@ GSW = {
  "MAT.11.25": "[Zu dere]{1,2,3} [Ziit]{4} [hät]{8} [Jesus]{6,7} [gseit]{8}: «[Ich priise]{9} [dich]{10}, [Vatter]{11}, [Herr]{12} [vom Himmel]{13,14} und{15} [vo de Erde]{16,17}, [dass]{18} [du]{19} [das]{20} [vor]{21} [Wiise]{22} und{23} [Verständige]{24} [verborge häsch]{19} und{25} [es]{27} [de Unmündige]{28} [offebart häsch]{26}. ~5(ἀποκριθείς «antwortend», obwohl kei Frag voruus gaat; nöd eigens widergää)",
  "MAT.11.26": "[Ja]{1}, [Vatter]{2,3}, [wil]{4} s [dir]{8,9} [eso]{5} [gfalle hät]{6,7}.",
  "MAT.11.27": "[Alles]{1} [hät]{3} [mir]{2} [min]{5,7} [Vatter]{6} [übergää]{3}, und{8} [niemer]{9} [kännt]{10} [de Sohn]{11,12} [usser]{13,14} [de Vatter]{15,16}, und{17} [niemer]{20} [kännt]{21} [de Vatter]{18,19} [usser]{22,23} [de Sohn]{24,25} und{26} [jede, wo]{27,28} s [de Sohn]{30,31} ihm [wott]{29} [offebare]{32}. ~4(ὑπό «vo»: im Aktiv nöd nötig)",
- "MAT.11.28": "[Chömed]{1} [zu]{2} [mir]{3}, [alli]{4}, [wo]{5} [sich abmüehed]{6} und{7} [schwär z träge händ]{8}; [ich]{9} [gibe]{10} [öi]{11} [Rue]{10}.",
- "MAT.11.29": "[Nämed]{1} [mis]{2,4} [Joch]{3} [uf]{5} [öi]{6} und{7} [lerned]{8} [vo]{9} [mir]{10}, [wil]{11} [ich]{13} [sanftmüetig]{12} und{14} [demüetig]{15} [im Herz]{16,17} [bi]{13}, und{18} [ir findet]{19} [Rue]{20} [für]{21} [öii]{23} [Seele]{22}.",
+ "MAT.11.28": "[Chömed]{1} [zu]{2} [mir]{3}, [alli]{4}, [wo]{5} [sich abmüehed]{6} und{7} [schwär z träge händ]{8}; [ich]{9} [gib]{10} [öi]{11} [Rue]{10}.",
+ "MAT.11.29": "[Nämed]{1} [mis]{2,4} [Joch]{3} [uf]{5} [öi]{6} und{7} [lerned]{8} [vo]{9} [mir]{10}, [wil]{11} [ich]{13} [sanftmüetig]{12} und{14} [demüetig]{15} [im Herz]{16,17} [bi]{13}, und{18} [ir findt]{19} [Rue]{20} [für]{21} [öii]{23} [Seele]{22}.",
  "MAT.11.30": "[Mis]{1,4} [Joch]{3} isch [nämli]{2} [sanft]{5}, und{6} [mini]{7,9} [Lascht]{8} [isch]{11} [liecht]{10}.»",
 }
 
@@ -871,7 +871,7 @@ def run():
                 rec["alternatives"] = alts
                 rec["alternatives_note_de"] = "Wiedergabe abweichender Lesarten, soweit sie die Übersetzung verändern. " + (AUTH if lang == "de" else AUTH_GSW)
                 rec["alternatives_origin_note"] = ("Mögliche Erklärungen, wie die Unterschiede entstanden sein könnten. Sie stehen nebeneinander; keine ist als richtig entschieden."
-                                                   if lang == "de" else "Möglichi Erklärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
+                                                   if lang == "de" else "Möglichi Erchlärige, wie d Underschid entstande sii chönnted. Si stönd näbenand; keini isch als richtig entschide.")
             n += write(D / "translations" / f"{tid}.json", rec)
             aid = f"ALIGN-MAT-{c:03d}-001-{last:03d}-{code}-001"
             n += write(D / "alignments" / f"{aid}.json", {

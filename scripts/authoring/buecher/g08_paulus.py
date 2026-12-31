@@ -62,7 +62,7 @@ NOTES = [
                   "Erlass uf Korinth choo sind ([[ACT.18.2]]); im Römerbrief grüesst de Paulus di beide wider z Rom "
                   "([[ROM.16.3]]). Nach em Tod vom Claudius (54 n. Chr.) händ Jude wahrschiinli wider chöne zrugg choo. Es paar läsed de Brief "
                   "vor däm Hintergrund: E Gmeind, wo underdesse stärcher nichtjüdisch prägt gsii isch, und jüdischi "
-                  "Chrischte, wo zrugg choo sind, händ müese zämefinde. Das chönnt d Mahnige erkläre, enand aazneh "
+                  "Chrischte, wo zrugg choo sind, händ müese zämefinde. Das chönnt d Mahnige erchläre, enand aazneh "
                   "([[ROM.11.13-ROM.11.18]]; [[ROM.14.1]]; [[ROM.15.7]]).",
           "uncertain": "Öb «Chrestus» de Christus meint, isch nöd sicher; es isch au en gwöhnliche Personename gsii. S Jahr "
                        "vom Erlass (meischtens 49 n. Chr., nach em spötere Gschichtsschriiber Orosius) und sin Umfang (alli "
