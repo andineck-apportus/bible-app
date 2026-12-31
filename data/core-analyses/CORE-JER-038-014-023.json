@@ -1,0 +1,252 @@
+{
+ "id": "CORE-JER-038-014-023",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "JER.38.14-JER.38.23",
+ "target": "TU-JER-038-014-023",
+ "core_de": "König Zidkija schwört Jeremia heimlich, ihn nicht zu töten, und Jeremia sagt ihm als Wort JHWHs: Wenn er zu den Beamten des Königs von Babylon hinausgeht, wird er leben, und die Stadt wird nicht verbrannt; wenn er nicht hinausgeht, wird die Stadt verbrannt, und er wird der Hand der Chaldäer nicht entkommen.",
+ "gist_de": "Jeremia sagt König Zidkija als Wort JHWHs: Geht er zu den Beamten des Königs von Babylon hinaus, wird er leben und die Stadt nicht verbrannt; geht er nicht, wird sie verbrannt, und er wird nicht entkommen.",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "narrator"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "drei Wortwechsel zwischen König und Prophet",
+    "range": "JER.38.14-JER.38.23",
+    "elements": [
+     {
+      "label": "Zidkija lässt Jeremia in den dritten Eingang im Haus JHWHs holen: Er will ihn etwas fragen, und Jeremia soll ihm nichts verschweigen",
+      "ref": "JER.38.14",
+      "role": "Zidkija: Aufforderung"
+     },
+     {
+      "label": "Jeremia fragt, ob der König ihn nicht töten wird, wenn er es ihm sagt; gibt er ihm einen Rat, hört der König nicht auf ihn",
+      "ref": "JER.38.15",
+      "role": "Jeremia: Gegenfrage"
+     },
+     {
+      "label": "Zidkija schwört heimlich bei JHWH: Er wird Jeremia nicht töten und ihn nicht in die Hand der Männer geben, die ihm nach dem Leben trachten",
+      "ref": "JER.38.16",
+      "role": "Zidkija: Schwur"
+     },
+     {
+      "label": "Jeremia sagt als Wort JHWHs, was geschehen wird, wenn der König hinausgeht und wenn er nicht hinausgeht",
+      "ref": "JER.38.17-JER.38.18",
+      "role": "Jeremia: zwei Möglichkeiten",
+      "child": "s2"
+     },
+     {
+      "label": "Zidkija hat Angst, dass man ihn in die Hand der übergelaufenen Judäer gibt und sie ihn misshandeln",
+      "ref": "JER.38.19",
+      "role": "Zidkija: Einwand"
+     },
+     {
+      "label": "Jeremia sagt, man werde ihn nicht ausliefern, und stellt Hören und Weigern gegenüber",
+      "ref": "JER.38.20-JER.38.23",
+      "role": "Jeremia: Antwort",
+      "child": "s3"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-ZIDKIJA",
+       "to": "FIG-JEREMIA",
+       "refs": [
+        "JER.38.14",
+        "JER.38.16",
+        "JER.38.19"
+       ]
+      },
+      {
+       "who": "FIG-JEREMIA",
+       "to": "FIG-ZIDKIJA",
+       "refs": [
+        "JER.38.15",
+        "JER.38.17-JER.38.18",
+        "JER.38.20-JER.38.23"
+       ],
+       "note": "[[JER.38.17-JER.38.18]] gibt Jeremia als Wort JHWHs weiter; in [[JER.38.21-JER.38.23]] sagt er, was JHWH ihn hat sehen lassen."
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "hinausgehen, hinausführen",
+       "refs": [
+        "JER.38.17",
+        "JER.38.18",
+        "JER.38.21",
+        "JER.38.22",
+        "JER.38.23"
+       ],
+       "role": "Geht der König nicht hinaus, werden seine Frauen und Kinder hinausgeführt; im Hebräischen dasselbe Verb."
+      },
+      {
+       "word": "in die Hand geben",
+       "refs": [
+        "JER.38.3",
+        "JER.38.16",
+        "JER.38.18",
+        "JER.38.19"
+       ],
+       "role": "gesagt von der Stadt, von Jeremia und vom König"
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "JER.39.4-JER.39.8",
+       "kind": "Fortsetzung",
+       "note": "Dort flieht Zidkija in der Nacht und wird eingeholt, und die Chaldäer verbrennen das Haus des Königs und das Haus des Volkes."
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "condition",
+    "subtype": "hinausgehen oder nicht",
+    "range": "JER.38.17-JER.38.18",
+    "elements": [
+     {
+      "label": "Wenn Zidkija zu den Beamten des Königs von Babylon hinausgeht → er und sein Haus werden leben, und die Stadt wird nicht verbrannt",
+      "ref": "JER.38.17",
+      "role": "erste Möglichkeit"
+     },
+     {
+      "label": "Wenn er nicht hinausgeht → die Stadt wird in die Hand der Chaldäer gegeben und verbrannt, und er wird ihrer Hand nicht entkommen",
+      "ref": "JER.38.18",
+      "role": "zweite Möglichkeit"
+     }
+    ],
+    "features": {
+     "interpretation": [
+      {
+       "ref": "JER.38.17",
+       "note": "«Hinausgehen» heisst hier wohl: sich ergeben."
+      }
+     ]
+    },
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "condition",
+    "subtype": "hören oder sich weigern",
+    "range": "JER.38.20-JER.38.23",
+    "elements": [
+     {
+      "label": "Man wird Zidkija nicht ausliefern; er soll auf die Stimme JHWHs hören → es wird ihm gut gehen, und er wird am Leben bleiben",
+      "ref": "JER.38.20",
+      "role": "Aufforderung und Zusage"
+     },
+     {
+      "label": "Wenn er sich weigert hinauszugehen → was JHWH Jeremia hat sehen lassen",
+      "ref": "JER.38.21-JER.38.23",
+      "role": "Folge der Weigerung",
+      "child": "s4"
+     }
+    ],
+    "visual": "switch",
+    "basis": "text"
+   },
+   {
+    "id": "s4",
+    "pattern": "sequence",
+    "subtype": "was JHWH Jeremia hat sehen lassen",
+    "range": "JER.38.21-JER.38.23",
+    "elements": [
+     {
+      "label": "Alle Frauen im Haus des Königs werden hinausgeführt und sagen: Die Männer, mit denen Zidkija in Frieden lebte, haben ihn verleitet und bezwungen; seine Füsse sind im Morast eingesunken, sie aber sind zurückgewichen",
+      "ref": "JER.38.22",
+      "role": "die Frauen und ihre Worte"
+     },
+     {
+      "label": "Zidkijas Frauen und Kinder führt man zu den Chaldäern hinaus; er wird von der Hand des Königs von Babylon gepackt und wird die Stadt mit Feuer verbrennen",
+      "ref": "JER.38.23",
+      "role": "Familie, König und Stadt"
+     }
+    ],
+    "features": {
+     "crossref": [
+      {
+       "ref": "OBA.1.7",
+       "kind": "gleiche Wendung",
+       "note": "Die Männer, mit denen man in Frieden lebt, führen in die Irre."
+      }
+     ],
+     "text_forms": [
+      {
+       "ref": "JER.38.23",
+       "note": "In der Septuaginta wird die Stadt verbrannt; der hebräische Text sagt, Zidkija werde sie verbrennen. Gemeint ist wohl: Er ist schuld am Brand."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "JER.38.14-JER.38.16",
+   "text_de": "Zidkija will Jeremia etwas fragen; Jeremia fragt, ob der König ihn dann nicht töten wird, und Zidkija schwört ihm heimlich, es nicht zu tun.",
+   "reason_de": "Anfang des Gesprächs (Kriterium 3).",
+   "keywords": [
+    "Ich will dich etwas fragen",
+    "Ich werde dich nicht töten"
+   ]
+  },
+  {
+   "reference": "JER.38.17-JER.38.18",
+   "text_de": "Jeremia sagt als Wort JHWHs: Wenn Zidkija hinausgeht, wird er leben, und die Stadt wird nicht verbrannt; wenn er nicht hinausgeht, wird sie verbrannt, und er wird nicht entkommen.",
+   "reason_de": "Höhepunkt der Rede; trägt die Kernaussage (Kriterien 1 und 2).",
+   "keywords": [
+    "wirst du am Leben bleiben",
+    "werden sie mit Feuer verbrennen"
+   ]
+  },
+  {
+   "reference": "JER.38.19-JER.38.23",
+   "text_de": "Zidkija hat Angst vor den übergelaufenen Judäern; Jeremia bittet ihn, auf die Stimme JHWHs zu hören, und sagt, was geschehen wird, wenn er sich weigert.",
+   "reason_de": "Einwand und letzte Warnung (Kriterien 1 und 3).",
+   "keywords": [
+    "Ich habe Angst vor den Judäern",
+    "Hör doch auf die Stimme JHWHs"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Der dritte Eingang im Haus JHWHs ([[JER.38.14]]) – nur in der Struktur",
+  "Was die Frauen über Zidkijas Vertraute sagen werden ([[JER.38.22]]) – nur in der Struktur"
+ ],
+ "persons": [
+  "FIG-JEREMIA",
+  "FIG-ZIDKIJA"
+ ],
+ "places": [
+  "FIG-ORT-JERUSALEM",
+  "FIG-ORT-TEMPEL-SALOMOS"
+ ],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "JER.38.14-JER.38.23",
+   "fingerprint": "a2ffcb188d1a8549"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ }
+}
