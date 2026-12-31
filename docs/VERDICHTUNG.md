@@ -254,7 +254,8 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
   oder «sie» ohne genannten Bezug steht in der Rede selbst («Ich habe dich niedergedrückt», [[NAM.1.12]]), nicht als Satzglied («ein «du» hat JHWH niedergedrückt»),
   weil Werfall und Wenfall gleich lauten. Ein «ich», das als Prophet redet (es gibt Worte JHWHs weiter, bekommt von ihm Antwort oder sagt, wozu es da ist; [[HAB.2.1-HAB.2.2]],
   [[MIC.3.8]]), heisst wie in der Überschrift des Buchs; `voice` hält fest, dass nur die Überschrift den Namen nennt. Bleibt offen, wer «ich» sagt ([[MIC.1.8]]; [[MIC.7.1]]),
-  steht das höchstens einmal je Zusammenfassung («ein «ich», das der Text nicht nennt»); sonst wird unpersönlich gefasst («Eine Klage folgt: …»). Setzt eine Rede ohne Einleitung ein, heisst ihre
+  steht das höchstens einmal je Zusammenfassung («ein «ich», das der Text nicht nennt»); sonst wird unpersönlich gefasst («Eine Klage folgt: …»). Es darf JHWH heissen, wenn dasselbe Buch
+  dasselbe mit denselben Verben als «Spruch JHWHs» sagt ([[MIC.2.12]] und [[MIC.4.6]]); `voice` nennt die Stelle. Setzt eine Rede ohne Einleitung ein, heisst ihre
   Rolle in `structure` nach dem Inhalt («Ankündigung»); «Antwort» heisst sie nur, wenn der Text es sagt ([[HAB.2.2]]). Geht ein angekündigter Spruch über die Abschnittsgrenze
   ([[HAB.2.6-HAB.2.19]]), nennt der nächste Abschnitt erneut, wer ihn spricht. Eine Aufforderung, die kaum ernst gemeint ist ([[AMO.4.4]]), steht wörtlich in Anführungszeichen.
 - `omitted_de` nennt die Ebene, auf der das Weggelassene wirklich steht (Abschnitt, Kapitel oder nur Aufbau). Wird eine Zusammenfassung gekürzt, wird die Angabe nachgeführt.
