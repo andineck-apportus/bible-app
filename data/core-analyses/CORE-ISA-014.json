@@ -13,8 +13,8 @@
   "CORE-ISA-014-024-027",
   "CORE-ISA-014-028-032"
  ],
- "core_de": "JHWH wird mit Jakob Erbarmen haben, und Israel wird einen Spruch über den König von Babylon anstimmen, der in den Himmel wollte und ins Totenreich hinabgestürzt wird. JHWH hat geschworen, Assyrien zu zerbrechen; Philistäa soll sich nicht zu früh freuen, die Elenden aber finden in Zion Zuflucht.",
- "gist_de": "JHWH wird mit Jakob Erbarmen haben, und Israel wird über den König von Babylon spotten, der sich dem Höchsten gleichmachen wollte und ins Totenreich hinabgestürzt wird; JHWH hat geschworen, Assyrien zu zerbrechen, und Philistäa wird gewarnt.",
+ "core_de": "JHWH wird mit Jakob Erbarmen haben, und Israel wird einen Spruch über den König von Babylon anstimmen, der in den Himmel hinaufsteigen wollte und ins Totenreich hinabgestürzt wird. JHWH hat geschworen, Assyrien zu zerbrechen; Philistäa soll sich nicht freuen, und die Elenden von JHWHs Volk finden in Zion Zuflucht.",
+ "gist_de": "JHWH wird mit Jakob Erbarmen haben, und Israel wird einen Spruch über den König von Babylon anstimmen, der sich dem Höchsten gleichmachen wollte und ins Totenreich hinabgestürzt wird; JHWH hat geschworen, Assyrien zu zerbrechen, und Philistäa soll sich nicht freuen.",
  "mode": "prophecy",
  "voice": {
   "speaker": "FIG-JESAJA",
@@ -68,7 +68,13 @@
         "ISA.14.28",
         "ISA.15.1",
         "ISA.17.1",
-        "ISA.19.1"
+        "ISA.19.1",
+        "ISA.21.1",
+        "ISA.21.11",
+        "ISA.21.13",
+        "ISA.22.1",
+        "ISA.23.1",
+        "ISA.30.6"
        ],
        "role": "14,28 fängt mit einer Datierung neu an"
       }
@@ -174,34 +180,162 @@
  ],
  "places": [
   "FIG-ORT-BABYLON-STADT",
-  "FIG-ORT-ASSYRIEN",
-  "FIG-ORT-ZION"
+  "FIG-ORT-ASSYRIEN"
  ],
  "basis": [
   {
    "record": "CORE-ISA-014-001-003",
-   "fingerprint": "b2d27ebfc174d05d"
+   "fingerprint": "37084eb46777a7c5"
   },
   {
    "record": "CORE-ISA-014-004-011",
-   "fingerprint": "5fa60a55689629cc"
+   "fingerprint": "a6f53cc6cf5aa77d"
   },
   {
    "record": "CORE-ISA-014-012-023",
-   "fingerprint": "90a78226774e185f"
+   "fingerprint": "c0b9e0085fe53f34"
   },
   {
    "record": "CORE-ISA-014-024-027",
-   "fingerprint": "dd3c97d0ac635f56"
+   "fingerprint": "7121c957fbab2829"
   },
   {
    "record": "CORE-ISA-014-028-032",
-   "fingerprint": "ae5ca1f076a8a969"
+   "fingerprint": "6574d37fd1da4333"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Gegen die fünf Abschnitte geprüft; alle vier Teile und die Datierung kommen vor, Ankündigung und Schwur sind als solche erkennbar. Nach der Änderung am Aufbau von 14,1–3 nochmals verglichen: Das Kapitel stimmt damit überein.",
+  "changes_de": [
+   "Kernaussage: «nicht zu früh freuen» → «nicht freuen» (14,29).",
+   "Kernsatz: «spotten» und «gewarnt» durch die Worte des Texts ersetzt.",
+   "Zusammenfassung: «aber» vor Zion gestrichen (14,32)."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "JHWH wird mit Jakob Erbarmen haben, und Israel wird einen Spruch über den König von Babylon anstimmen, der in den Himmel wollte und ins Totenreich hinabgestürzt wird. JHWH hat geschworen, Assyrien zu zerbrechen; Philistäa soll sich nicht zu früh freuen, die Elenden aber finden in Zion Zuflucht.",
+    "gist_de": "JHWH wird mit Jakob Erbarmen haben, und Israel wird über den König von Babylon spotten, der sich dem Höchsten gleichmachen wollte und ins Totenreich hinabgestürzt wird; JHWH hat geschworen, Assyrien zu zerbrechen, und Philistäa wird gewarnt.",
+    "places": [
+     "FIG-ORT-BABYLON-STADT",
+     "FIG-ORT-ASSYRIEN",
+     "FIG-ORT-ZION"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "collection",
+       "subtype": "Israel – Babylon – Assyrien – Philistäa",
+       "range": "ISA.14.1-ISA.14.32",
+       "elements": [
+        {
+         "label": "JHWH wird mit Jakob Erbarmen haben und Israel Ruhe verschaffen",
+         "ref": "ISA.14.1-ISA.14.3",
+         "role": "Israel"
+        },
+        {
+         "label": "Der Spruch über den König von Babylon",
+         "ref": "ISA.14.4-ISA.14.23",
+         "role": "Babylon",
+         "child": "s2"
+        },
+        {
+         "label": "JHWH hat geschworen: Ich zerbreche Assyrien in meinem Land",
+         "ref": "ISA.14.24-ISA.14.27",
+         "role": "Assyrien"
+        },
+        {
+         "label": "Freu dich nicht, Philistäa! JHWH hat Zion gegründet",
+         "ref": "ISA.14.28-ISA.14.32",
+         "role": "Philistäa"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Stock und Stab, zerbrochen",
+          "refs": [
+           "ISA.14.5",
+           "ISA.14.29"
+          ],
+          "role": "verbindet: JHWH hat den Stock der Herrscher zerbrochen; Philistäa soll sich nicht freuen, dass der Stock zerbrochen ist"
+         },
+         {
+          "word": "Ausspruch",
+          "refs": [
+           "ISA.13.1",
+           "ISA.14.28",
+           "ISA.15.1",
+           "ISA.17.1",
+           "ISA.19.1"
+          ],
+          "role": "14,28 fängt mit einer Datierung neu an"
+         }
+        ],
+        "interpretation": [
+         {
+          "refs": [
+           "ISA.14.4",
+           "ISA.14.25"
+          ],
+          "note": "Der König von Babylon und Assyrien stehen nebeneinander; ob beide Sprüche dieselbe Zeit meinen, sagt der Text nicht."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "sequence",
+       "subtype": "der Spruch über den König",
+       "range": "ISA.14.4-ISA.14.23",
+       "elements": [
+        {
+         "label": "Aus ist es mit dem Antreiber; die Erde ist zur Ruhe gekommen",
+         "ref": "ISA.14.4-ISA.14.8",
+         "role": "Erde"
+        },
+        {
+         "label": "Das Totenreich empfängt ihn: Auch du bist schwach geworden wie wir",
+         "ref": "ISA.14.9-ISA.14.11",
+         "role": "Totenreich"
+        },
+        {
+         "label": "Er wollte in den Himmel hinauf und wird hinabgestürzt",
+         "ref": "ISA.14.12-ISA.14.15",
+         "role": "Himmel und Grube"
+        },
+        {
+         "label": "Er liegt hingeworfen, weg von seinem Grab; seine Söhne sollen die Erde nicht besitzen",
+         "ref": "ISA.14.16-ISA.14.21",
+         "role": "ohne Grab"
+        },
+        {
+         "label": "JHWH: Von Babylon rotte ich Namen und Rest aus",
+         "ref": "ISA.14.22-ISA.14.23",
+         "role": "Spruch JHWHs"
+        }
+       ],
+       "visual": "levels",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

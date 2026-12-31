@@ -84,7 +84,7 @@
       },
       {
        "ref": "ISA.18.1",
-       "note": "Ob das «Wehe» droht oder nur anruft, ist umstritten."
+       "note": "Ob das «Wehe» droht oder nur anruft, sagt der Text nicht."
       }
      ]
     },
@@ -151,7 +151,9 @@
  "persons": [
   "FIG-GESANDTE-KUSCH"
  ],
- "places": [],
+ "places": [
+  "FIG-ORT-KUSCH"
+ ],
  "basis": [
   {
    "field": "text_de",
@@ -165,11 +167,131 @@
   "first_asserted_at": "2026-12-31",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Weheruf, Gesandte, Auftrag, die vier Angaben zum Volk und der Ruf an alle an 18,1–3 geprüft; ob die Boten die Gesandten sind, bleibt offen.",
+  "changes_de": [
+   "Deutung: «ist umstritten» ohne Quelle, jetzt «sagt der Text nicht».",
+   "Kusch ist als Ort verknüpft."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "places": [],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Weheruf – Auftrag – alle Welt",
+       "range": "ISA.18.1-ISA.18.3",
+       "elements": [
+        {
+         "label": "Wehe, du Land voll schwirrender Flügel, jenseits der Ströme von Kusch",
+         "ref": "ISA.18.1",
+         "role": "Weheruf"
+        },
+        {
+         "label": "das Gesandte über das Meer schickt und in Booten aus Papyrus über das Wasser",
+         "ref": "ISA.18.2",
+         "role": "Gesandte"
+        },
+        {
+         "label": "Geht, ihr schnellen Boten, zu einem Volk",
+         "ref": "ISA.18.2",
+         "role": "Auftrag",
+         "child": "s2"
+        },
+        {
+         "label": "Ihr alle, die den Erdkreis bewohnen: Wenn man ein Feldzeichen auf den Bergen aufrichtet, werdet ihr es sehen, und wenn man das Horn bläst, werdet ihr es hören",
+         "ref": "ISA.18.3",
+         "role": "alle Welt"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "nicht genannt",
+          "to": "das Land, die Boten, alle Bewohner der Erde",
+          "refs": [
+           "ISA.18.1-ISA.18.3"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "ref": "ISA.18.2",
+          "kind": "Aufforderung"
+         },
+         {
+          "ref": "ISA.18.3",
+          "kind": "Ankündigung"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Feldzeichen",
+          "refs": [
+           "ISA.5.26",
+           "ISA.11.10",
+           "ISA.11.12",
+           "ISA.13.2",
+           "ISA.18.3"
+          ],
+          "role": "hier für alle Bewohner der Erde sichtbar"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ISA.18.2",
+          "note": "Ob die Boten die Gesandten aus Kusch sind, die heimgeschickt werden, oder andere, sagt der Text nicht."
+         },
+         {
+          "ref": "ISA.18.1",
+          "note": "Ob das «Wehe» droht oder nur anruft, ist umstritten."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "das Volk",
+       "range": "ISA.18.2",
+       "elements": [
+        {
+         "label": "hochgewachsen und mit glatter Haut",
+         "ref": "ISA.18.2",
+         "role": "1"
+        },
+        {
+         "label": "gefürchtet weit und breit",
+         "ref": "ISA.18.2",
+         "role": "2"
+        },
+        {
+         "label": "von gewaltiger Kraft, die alles zertritt",
+         "ref": "ISA.18.2",
+         "role": "3"
+        },
+        {
+         "label": "deren Land Ströme durchschneiden",
+         "ref": "ISA.18.2",
+         "role": "4"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    },
     "omitted_de": [
      "Die Boote aus Papyrus (18,2) – in structure s1",
      "Ob die schnellen Boten die Gesandten aus Kusch sind, sagt der Text nicht – als Merkmal interpretation"

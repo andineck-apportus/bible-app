@@ -61,7 +61,13 @@
         "ISA.14.28",
         "ISA.15.1",
         "ISA.17.1",
-        "ISA.19.1"
+        "ISA.19.1",
+        "ISA.21.1",
+        "ISA.21.11",
+        "ISA.21.13",
+        "ISA.22.1",
+        "ISA.23.1",
+        "ISA.30.6"
        ],
        "role": "Überschrift"
       },
@@ -82,7 +88,7 @@
       {
        "ref": "JER.48.34-JER.48.38",
        "kind": "ähnlicher Wortlaut",
-       "note": "Der Spruch Jeremias über Moab nimmt vieles aus Jesaja 15–16 auf oder teilt eine Vorlage damit."
+       "note": "Der Spruch Jeremias über Moab nimmt vieles aus [[ISA.15.1-ISA.16.14]] auf oder teilt eine Vorlage damit."
       }
      ],
      "interpretation": [
@@ -169,9 +175,146 @@
    "fingerprint": "5a6ee15d6cfd1588"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Verwüstung, Orte und Zeichen der Klage an 15,1–4 geprüft; Vergangenheit und Gegenwart stimmen, wer Moab verwüstet hat, bleibt offen. Mundart gelesen.",
+  "changes_de": [
+   "Querverweis: Stelle als Marke geschrieben."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "cause",
+       "subtype": "Verwüstung → Klage",
+       "range": "ISA.15.1-ISA.15.4",
+       "elements": [
+        {
+         "label": "Ausspruch über Moab",
+         "ref": "ISA.15.1",
+         "role": "Überschrift"
+        },
+        {
+         "label": "In einer Nacht ist Ar verwüstet, vernichtet; in einer Nacht ist Kir verwüstet, vernichtet",
+         "ref": "ISA.15.1",
+         "role": "Verwüstung"
+        },
+        {
+         "label": "Wo überall geklagt wird",
+         "ref": "ISA.15.2-ISA.15.4",
+         "role": "Klage",
+         "child": "s2"
+        },
+        {
+         "label": "Darum schreien die Kämpfer Moabs laut auf, die Seele zittert ihm",
+         "ref": "ISA.15.4",
+         "role": "Wirkung"
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "refs": [
+           "ISA.15.1-ISA.15.4"
+          ],
+          "kind": "Vergangenheit und Gegenwart",
+          "note": "Im Hebräischen steht die Vergangenheit. Es kann eine Ankündigung sein, die redet, als sei es schon geschehen."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Ausspruch",
+          "refs": [
+           "ISA.13.1",
+           "ISA.14.28",
+           "ISA.15.1",
+           "ISA.17.1",
+           "ISA.19.1"
+          ],
+          "role": "Überschrift"
+         },
+         {
+          "word": "heulen",
+          "refs": [
+           "ISA.13.6",
+           "ISA.14.31",
+           "ISA.15.2",
+           "ISA.15.3",
+           "ISA.15.8",
+           "ISA.16.7"
+          ],
+          "role": "prägt die ganze Klage über Moab"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "JER.48.34-JER.48.38",
+          "kind": "ähnlicher Wortlaut",
+          "note": "Der Spruch Jeremias über Moab nimmt vieles aus Jesaja 15–16 auf oder teilt eine Vorlage damit."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ISA.15.1",
+          "note": "Wer Moab verwüstet hat, sagt der Text nicht."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Orte und Zeichen der Klage",
+       "range": "ISA.15.2-ISA.15.4",
+       "elements": [
+        {
+         "label": "Tempel und Kulthöhen, auch Dibon: Man ist hinaufgestiegen, um zu weinen",
+         "ref": "ISA.15.2",
+         "role": "1"
+        },
+        {
+         "label": "Nebo und Medeba: Darüber heult Moab",
+         "ref": "ISA.15.2",
+         "role": "2"
+        },
+        {
+         "label": "Köpfe und Bärte: Glatze, abgeschnittener Bart",
+         "ref": "ISA.15.2",
+         "role": "3"
+        },
+        {
+         "label": "Strassen, Dächer, Plätze: Sacktuch, Heulen, Tränen",
+         "ref": "ISA.15.3",
+         "role": "4"
+        },
+        {
+         "label": "Hesbon und Elale haben geschrien, bis nach Jahaz war es zu hören",
+         "ref": "ISA.15.4",
+         "role": "5"
+        }
+       ],
+       "visual": "map",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
