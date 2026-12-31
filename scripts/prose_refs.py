@@ -8,7 +8,8 @@ Die Anzeige («Mt 6,34», «Matt 6:34», «6,34» im selben Buch) erzeugt die Ap
 
 - ``mark(text, ctx)`` wandelt deutsche Schreibweisen in Marken um (für Migration und Autorenwerkzeuge);
   ``ctx`` ist der Buchcode für Stellen ohne Buch («vgl. 6,34»).
-- ``marks(text)`` liefert alle Marken eines Texts, ``unmarked(text)`` Stellen, die noch nicht markiert sind.
+- ``marks(text)`` liefert alle Marken eines Texts, ``malformed(text)`` falsch gebaute («[[NUM.18.9-10]]»),
+  ``unmarked(text)`` Stellen, die noch nicht markiert sind.
 - ``render(text, lang)`` erzeugt die Anzeige (de: «Mt 6,34», en: «Matt 6:34»).
 Nur Standardbibliothek.
 """
@@ -94,6 +95,11 @@ def mark(text, ctx=None):
             break
         text = new
     return text, changes
+
+
+def malformed(text):
+    """Doppelte Klammern, die keine gültig gebaute Marke sind («[[NUM.18.9-10]]» statt «[[NUM.18.9-NUM.18.10]]»)."""
+    return [m for m in re.findall(r"\[\[[^\[\]]*\]\]", text) if not MARK_RE.fullmatch(m)] if "[[" in text else []
 
 
 def marks(text):

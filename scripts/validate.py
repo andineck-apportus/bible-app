@@ -536,6 +536,8 @@ def main():
                 mark_count += 1
                 if not refs.is_canonical(m):
                     errors.append(f"{rel}: {path} Marke [[{m}]] ist keine kanonische Stelle")
+            for m in prose_refs.malformed(v):   # die App zeigt sie sonst als Klammertext
+                errors.append(f"{rel}: {path} Marke {m} ist keine kanonische Stelle")
             for u in prose_refs.unmarked(v):
                 warnings.append(f"{rel}: {path} Stelle «{u}» nicht als [[…]] markiert")
         elif isinstance(v, list):

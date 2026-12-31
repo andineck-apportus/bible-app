@@ -10,6 +10,7 @@
 - **Zusammenfassung der Geschichtsbücher neu geschrieben,** am übersetzten Text aller zwölf Bücher: Sie erzählt jetzt den Weg vom Einzug in das Land bis in die Zeit der Könige von Persien; vorher nannte sie nur Themen.
 - **Menschen, Gruppen und Orte:** 46 neue Einträge (22 Menschen, 15 Gruppen, 9 Orte), mit den Kernanalysen verknüpft, zum Beispiel Serach der Kuschiter, Jahasiël, Secharja, Oded, Kyrus, Darius, Tattenai und die ausländischen Frauen in Esra 10. Rund 60 bestehende Einträge sind ergänzt. Wer zuerst in 2. Chronik vorkommt, steht unter «Menschen» beim König seiner Zeit.
 - **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 337 Verse mit JHWH in 2. Chronik und Esra; «der HERR» ist damit in allen übersetzten Büchern einschaltbar.
+- **Datenprüfung:** Falsch gebaute Bibelstellen-Marken («NUM.18.9-10» statt «NUM.18.9-NUM.18.10») sind jetzt ein Fehler; vorher fielen sie erst im App-Test auf.
 - **1. Könige:** «Hiram-Abi» ([[1KI.7.13]]), «So sagt der König» ([[1KI.22.27]]) und die Zusammenfassung zu [[1KI.8.35]] sind an 2. Chronik angeglichen.
 - Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Büchern fehlen noch.
 
