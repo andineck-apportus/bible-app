@@ -98,8 +98,9 @@ def mark(text, ctx=None):
 
 
 def malformed(text):
-    """Doppelte Klammern, die keine gültig gebaute Marke sind («[[NUM.18.9-10]]» statt «[[NUM.18.9-NUM.18.10]]»)."""
-    return [m for m in re.findall(r"\[\[[^\[\]]*\]\]", text) if not MARK_RE.fullmatch(m)] if "[[" in text else []
+    """Marken mit Buchkürzel, die nicht gültig gebaut sind («[[NUM.18.9-10]]» statt «[[NUM.18.9-NUM.18.10]]»).
+    «[[Stelle]]» und «[[…]]» erklären nur die Schreibweise."""
+    return [m for m in re.findall(r"\[\[[1-3]?[A-Z]{2,3}\.[^\[\]]*\]\]", text) if not MARK_RE.fullmatch(m)] if "[[" in text else []
 
 
 def marks(text):
