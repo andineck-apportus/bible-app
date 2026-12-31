@@ -375,7 +375,7 @@ def main():
             if not core:
                 errors.append(f"{rel}: core_basis verweist auf unbekannte Kernanalyse {cb.get('core')}")
             elif localizations.fingerprint(json.dumps({k: core.get(k) for k in ("core_de", "moments", "structure") if k != "structure" or core.get(k)}, ensure_ascii=False, sort_keys=True)) != cb.get("fingerprint"):
-                warnings.append(f"{rel}: Zusammenfassung veraltet – Kernanalyse {cb.get('core')} hat sich geändert; mit scripts/authoring/zusammenfassungen.py erneuern")
+                warnings.append(f"{rel}: Zusammenfassung veraltet – Kernanalyse {cb.get('core')} hat sich geändert; mit scripts/authoring/zusammenfassungen.py <BUCH> erneuern")
         if r.get("type") == "core_analysis":
             # Kernanalyse (docs/VERDICHTUNG.md): veraltet, wenn sich der Text bzw. eine Kernanalyse darunter seit der Prüfung geändert hat
             for b_ in r.get("basis") or []:
@@ -386,7 +386,7 @@ def main():
                     a_, z_ = (tuple(map(int, x.split(".")[1:])) for x in (b_["reference"].split("-") * 2)[:2])
                     soll_ = " ".join(t for cv, t in arbeitstext(records, b_["reference"][:3]) if a_ <= cv <= z_)
                 if localizations.fingerprint(soll_) != b_["fingerprint"]:
-                    warnings.append(f"{rel}: Kernanalyse veraltet – {b_.get('record') or b_['reference']} hat sich seit der Prüfung geändert; erneut prüfen, dann mit scripts/authoring/kernanalyse.py erneuern")
+                    warnings.append(f"{rel}: Kernanalyse veraltet – {b_.get('record') or b_['reference']} hat sich seit der Prüfung geändert; erneut prüfen, dann mit scripts/authoring/kernanalyse.py <BUCH> erneuern")
         if r.get("type") == "lexicon" and not isinstance(r.get("entries"), dict):
             errors.append(f"{rel}: lexicon braucht entries als Objekt (Schlüssel → Eintrag)")
         if r.get("type") == "crossref_set":

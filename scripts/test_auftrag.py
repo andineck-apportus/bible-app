@@ -5,6 +5,7 @@ import io
 import json
 import pathlib
 import re
+import subprocess
 import sys
 import tempfile
 
@@ -155,5 +156,19 @@ for wo9 in ("1CH 2 Text", "TU-1CH-002-042-055", "1CH.txt:7", "BRIEFE.txt:7"):   
     assert not gemeldet("de Schaaf", wo9), wo9
 for text9, wo9 in (("es schaaf", "1CH 2 Text"), ("de Schaaf", "2SA 7 Text"), ("de Schaaf", "TU-2SA-007-001-017")):
     assert gemeldet(text9, wo9), (text9, wo9)
+
+# 10. Kernanalysen und Zusammenfassungen schreiben nur, was genannt ist: ohne Angabe nichts, alle Bücher nur mit --alle (Entscheid Andi Neck 2026-12-31)
+for argv, erwartet in ((["PRO"], ["PRO"]), (["RUT", "ACT-003"], ["RUT", "ACT-003"]), (["--check", "PRO"], ["PRO"]), (["--alle"], []), (["--check"], []), (["--alle", "--check"], [])):
+    assert _lib.auswahl(argv) == erwartet, argv
+for argv in ([], ["--alle", "PRO"], ["--chek", "PRO"], ["--all"]):
+    try:
+        _lib.auswahl(argv)
+        raise AssertionError(f"nicht abgelehnt: {argv}")
+    except SystemExit as e:
+        assert "Nichts geschrieben" in str(e), argv
+for w10 in ("kernanalyse.py", "zusammenfassungen.py"):   # das Werkzeug selbst; eine leere Eingabe, damit ein Fehler hier nichts schreibt
+    with tempfile.TemporaryDirectory() as leer:
+        r10 = subprocess.run([sys.executable, str(B.ROOT / "scripts/authoring" / w10)], capture_output=True, text=True, env={**os.environ, "BIBLE_CORE_SRC": leer, "BIBLE_SUMMARY_SRC": leer})
+    assert r10.returncode == 1 and "Buch oder Kapitel nennen" in r10.stderr, (w10, r10)
 
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")

@@ -118,6 +118,20 @@ def eigene_dateien(ordner):
         yield f, inhalt
 
 
+def auswahl(argv):
+    """Bücher und Kapitel der Befehlszeile. Geschrieben wird nur, was genannt ist: Der ganze Bestand braucht --alle.
+    Leere Liste = alle Bücher, möglich nur mit --alle oder --check (schreibt nichts)."""
+    fremd = [a for a in argv if a.startswith("-") and a not in ("--alle", "--check")]
+    buecher = [a for a in argv if not a.startswith("-")]
+    if fremd:
+        raise SystemExit(f"FEHLER: unbekannte Angabe {', '.join(fremd)}; es gibt --alle und --check. Nichts geschrieben.")
+    if buecher and "--alle" in argv:
+        raise SystemExit("FEHLER: entweder Bücher nennen oder --alle, nicht beides. Nichts geschrieben.")
+    if not buecher and not {"--alle", "--check"} & set(argv):
+        raise SystemExit("FEHLER: Buch oder Kapitel nennen, z. B. RUT oder ACT-003. Für alle Bücher --alle, nur prüfen mit --check. Nichts geschrieben.")
+    return buecher
+
+
 def load_summary_overrides():
     """Zusammenfassungen aus der Kernanalyse (scripts/authoring/zusammenfassungen.py): {Datensatz-ID: Eintrag}."""
     global _OVERRIDES
