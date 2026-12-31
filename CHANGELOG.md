@@ -11,6 +11,7 @@
 - **Menschen, Wesen und Orte:** 15 neue Einträge, mit den Kernanalysen verknüpft, zum Beispiel die Nachkommen Korachs, der Gesalbte in Psalm 2, der König und die Königstochter in Psalm 45, die Götter in Psalm 82, die Wüste Juda, Zoan und das Baka-Tal. 21 bestehende Einträge sind ergänzt, darunter Asaf, Achisch, Leviatan, Zion und die Verschleppten aus Juda.
 - **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 632 Psalmverse mit JHWH. Dabei ist ein Fehler behoben: Mit «der HERR» heisst es jetzt richtig «Wenn der HERR Gott ist, dann folgt ihm nach!» ([[1KI.18.21]]), ebenso in [[JOS.22.34]]; vorher stand dort «Gott der HERR ist».
 - **Altes Testament und Dichtung:** Die Zusammenfassung des Alten Testaments nennt neben der Klage jetzt auch das Lob, die der Dichtung auch Lieder, Klage, Bitte, Dank und Lob.
+- **App:** Im Weg «Entdecken» konnte ein Satz, der im Buch mehrmals vorkommt, zugleich richtige und falsche Antwort sein (selten, zum Beispiel [[REV.3.6]]); das ist behoben. Ein Abschnitt aus einem einzigen Vers darf ohne Aufgabe bleiben. Die Buchseite zeigt auch dann nur den ersten Satz der Zusammenfassung, wenn danach eine Liste folgt. Beispiel für eine noch nicht übersetzte Stelle ist auf der Seite der Schnittstelle jetzt Micha 6 statt Psalm 23.
 - Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu den Psalmen fehlen noch.
 
 ## v1.56 — 2026-12-31 — 2. Chronik und Esra übersetzt
