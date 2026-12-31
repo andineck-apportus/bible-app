@@ -103,20 +103,18 @@ Ein Kapitel:
 - `python3 scripts/test_schnittstelle.py` prüft jede Datei gegen den Vertrag, vergleicht ihn mit dem vorigen Stand und jeden Vers mit `data/translations/`. `node scripts/test_bibelstelle.cjs` prüft den Baustein im Browser. Beides läuft vor jedem Veröffentlichen.
 - Der Text selbst ändert sich mit jeder neuen Fassung. Wer einen festen Wortlaut braucht, behält eine eigene Kopie und vergleicht.
 
-## CLS: eigene Kopie ablösen
+## CLS-Website: umgestellt am 31.12.2026
 
-Eigene Aufgabe im Repo `cls`, noch nicht gemacht. Heute holt `werkzeug/bibeltext.py` den Text nach `inhalte/bibeltext.json`, und `website/bibelstelle.js` zeigt ihn.
+Die Website der Christlichen Lebensschulung (Repo `cls`) zeigt Bibelstellen mit dem Baustein. Sie ist zugleich ein Muster für andere:
 
-| Heute bei CLS | Danach |
+| Aufgabe | Lösung dort |
 |---|---|
-| `website/bibelstelle.js`, Stile `.bs-*` für das Fenster | `<script defer src="https://levelbible.pages.dev/api/v1/bibelstelle.js" data-name="HERR">` und die CSS-Variablen mit den Farben der Website. Die Links mit `data-b` und `data-t` bleiben. |
-| Dateien `bibel/<BUCH>.<Kapitel>.json` | fallen weg; das Fenster lädt direkt |
-| `inhalte/bibeltext.json` für Text, der auf der Seite selbst steht (Leseplan) | beim Bauen `/api/v1/de/<BUCH>.json` laden, Feld `lord`, sonst `text` |
-| `werkzeug/gottesname.py`, `gottesname.json` | fallen weg; gepflegt wird `data/divine-names/` |
-| Tabelle der Verszählung in `werkzeug/stellen.py` | `numbering.json` (enthält auch Neh 7,69–73, Apg 19,41 und 2. Kor 13,13–14, die in der Tabelle fehlen) |
-| `REDEN` und `HANDSCHRIFT` in `werkzeug/bibeltext.py` | fallen weg: Anführungszeichen am Rand ergänzt der Baustein, Hinweise stehen in `notes` |
+| Fenster | `bibelstelle.js` mit `data-name="HERR"`; eigene Farben über `--lb-*`, eigene Worte über `LevelBible.set({texts})` |
+| Bücher, die noch fehlen | der Link führt zur Lutherbibel, das Fenster sagt es und bietet ihn an |
+| Bibeltext, der auf der Seite selbst steht | beim Bauen aus `/api/v1/de/<BUCH>.json`: `lord`, sonst `text` |
+| Verszählung | `numbering.json` |
 
-Reihenfolge: zuerst das Skript umstellen und auf einer Seite vergleichen, dann das Bauen, zuletzt die alten Werkzeuge löschen. Für Bücher, die noch fehlen, zeigt das Fenster einen Hinweis und den Link der Seite (Lutherbibel); sobald ein Buch dazukommt, erscheint es ohne neuen Bau der Website.
+Verglichen sind alle 7679 Bibelstellen der Website im alten und im neuen Fenster: Der Wortlaut ist gleich, ausser dem kurzen Zusatz in Markus 16,8, den das Fenster jetzt zeigt, und einigen Anführungszeichen am Rand, die jetzt richtig schliessen.
 
 ## Zakkai: Texte beim Testen vergleichen
 

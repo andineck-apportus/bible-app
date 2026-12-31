@@ -284,7 +284,7 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
 
 - Eingabe der Bearbeiter: `scripts/authoring/kernanalysen_daten/<BUCH>.json` oder je Kapitel `<BUCH>-<KKK>.json` (eine Liste von Einheiten);
   beim Übersetzen neuer Bücher nach [UEBERSETZEN.md](UEBERSETZEN.md).
-- `python3 scripts/authoring/kernanalyse.py [BUCH …]` prüft und schreibt `data/core-analyses/CORE-<suffix>.json`
+- `python3 scripts/authoring/kernanalyse.py BUCH …` (alle Bücher nur mit `--alle`) prüft und schreibt `data/core-analyses/CORE-<suffix>.json`
   (Typ `core_analysis`).
 - Geprüft werden:
   - Umfang je Ebene und Pflichtfelder;
@@ -298,7 +298,7 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
   überein, meldet der Validator die Kernanalyse als veraltet.
 
 - Zusammenfassungen aus der Kernanalyse: `scripts/authoring/zusammenfassungen_daten/<BUCH>.json` (Hochdeutsch und
-  Züritüütsch je Einheit), `python3 scripts/authoring/zusammenfassungen.py [BUCH …]` prüft Umfang und Momente und schreibt
+  Züritüütsch je Einheit), `python3 scripts/authoring/zusammenfassungen.py BUCH …` (alle Bücher nur mit `--alle`) prüft Umfang und Momente und schreibt
   Datensatz, Mundart-Lokalisierung, revision_log und `core_basis` (Kernanalyse mit Fingerabdruck). Ältere
   Autorenwerkzeuge übernehmen diese Texte über `scripts/authoring/_lib.py`, damit ein erneuter Lauf sie nicht zurücksetzt.
 

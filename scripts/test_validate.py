@@ -212,6 +212,13 @@ def bad_mark(root):
     write(p, d)
 
 
+def short_mark(root):
+    p = root / "data/findings/FIND-LP-0004.json"
+    d = json.loads(p.read_text())
+    d["claim_de"] += " Vgl. [[MAT.6.3-4]]."
+    write(p, d)
+
+
 def overlap(root):
     p = root / "data/translations/TRANS-MRK-003-031-035-DE-WORKING.json"
     d = json.loads(p.read_text())
@@ -245,6 +252,7 @@ case("Entscheidung ohne Zieltext", bad_decision, "Zieltext nicht in der Überset
 case("Entscheidung unbekannte Art", bad_decision, "unbekannte Art")
 case("Entscheidung falsches Griechisch", bad_decision, "nicht im Vers")
 case("Stellen-Marke nicht kanonisch", bad_mark, "keine kanonische Stelle")
+case("Stellen-Marke falsch gebaut", short_mark, "[[MAT.6.3-4]] ist keine kanonische Stelle")
 case("Überschneidung gleicher Sprache", overlap, "Überschneidung gleicher Sprache")
 case("Lokalisierung Listenlänge", bad_localization, "passt nicht zum Original")
 case("Lokalisierung unbekanntes Feld", bad_localization, "fehlt im Original")
