@@ -7,7 +7,7 @@
  "reference": "PSA.130.1-PSA.130.4",
  "target": "TU-PSA-130-001-004",
  "core_de": "Aus der Tiefe ruft der Beter zu JHWH und bittet ihn, auf seine Stimme zu hören. Wenn JHWH die Schuld anrechnet, wer kann bestehen? Doch bei ihm ist die Vergebung, damit man ihn fürchtet.",
- "gist_de": "Aus der Tiefe ruft der Beter zu JHWH. Wenn JHWH die Schuld anrechnet, wer kann bestehen? «Doch bei dir ist die Vergebung, damit man dich fürchtet.»",
+ "gist_de": "Aus der Tiefe ruft der Beter zu JHWH. Er fragt: «Wenn du die Schuld anrechnest, Jah, Herr, wer kann bestehen?» Doch bei JHWH ist die Vergebung, damit man ihn fürchtet.",
  "mode": "psalm",
  "voice": {
   "speaker": "der Beter (sagt «ich»; die Überschrift nennt keinen Namen)",
@@ -28,7 +28,7 @@
       "role": "Ruf"
      },
      {
-      "label": "Der Herr soll auf seine Stimme hören, seine Ohren sollen auf das laute Flehen achten",
+      "label": "Der Herr soll auf die Stimme des Beters hören, seine Ohren sollen auf das laute Flehen achten",
       "ref": "PSA.130.2",
       "role": "Bitte"
      },
@@ -123,9 +123,97 @@
    "fingerprint": "a1d572341f0c012f"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, drei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu Titel und Zusammenfassung in beiden Sprachen. Bestätigt: Frage bleibt Frage, «damit man dich fürchtet» als Zweck; Leitwörter am Hebräischen geprüft. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "Kurzsatz: Sprecher genannt; die Frage steht als Frage des Beters da",
+   "130,2: «sein lautes Flehen» nach JHWH als Subjekt → «das laute Flehen des Beters», Struktur und Zusammenfassung, beide Sprachen"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "Aus der Tiefe ruft der Beter zu JHWH. Wenn JHWH die Schuld anrechnet, wer kann bestehen? «Doch bei dir ist die Vergebung, damit man dich fürchtet.»",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "poem",
+       "subtype": "Ruf – Bitte – Frage – Wende",
+       "range": "PSA.130.1-PSA.130.4",
+       "elements": [
+        {
+         "label": "Aus der Tiefe ruft der Beter zu JHWH",
+         "ref": "PSA.130.1",
+         "role": "Ruf"
+        },
+        {
+         "label": "Der Herr soll auf seine Stimme hören, seine Ohren sollen auf das laute Flehen achten",
+         "ref": "PSA.130.2",
+         "role": "Bitte"
+        },
+        {
+         "label": "«Wenn du die Schuld anrechnest, Jah, Herr, wer kann bestehen?»",
+         "ref": "PSA.130.3",
+         "role": "Frage"
+        },
+        {
+         "label": "Doch bei JHWH ist die Vergebung, damit man ihn fürchtet",
+         "ref": "PSA.130.4",
+         "role": "Wende mit Zweck"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Herr",
+          "refs": [
+           "PSA.130.2",
+           "PSA.130.3"
+          ],
+          "role": "so redet der Beter JHWH an; im Hebräischen dasselbe Wort"
+         },
+         {
+          "word": "Stimme",
+          "refs": [
+           "PSA.130.2"
+          ],
+          "role": "steht im Hebräischen zweimal, das zweite Mal im Ausdruck «mein lautes Flehen»"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "PSA.130.1",
+          "note": "Der Text sagt nicht, welche Not mit der «Tiefe» gemeint ist."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "PSA.69.2"
+          ],
+          "kind": "gleiches Wort",
+          "note": "Dort versinkt der Beter in tiefem Wasser; im Hebräischen steht dasselbe Wort wie hier für «Tiefe»."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }

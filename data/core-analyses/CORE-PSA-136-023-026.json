@@ -7,7 +7,7 @@
  "reference": "PSA.136.23-PSA.136.26",
  "target": "TU-PSA-136-023-026",
  "core_de": "JHWH dachte an die Betenden, als sie erniedrigt waren, und entriss sie ihren Bedrängern. Er gibt allem, was lebt, Brot. Der Psalm ruft auf, dem Gott des Himmels zu danken, denn seine Treue bleibt für immer.",
- "gist_de": "JHWH dachte an die Betenden, als sie erniedrigt waren. Er gibt allem, was lebt, Brot. «Dankt dem Gott des Himmels, denn seine Treue bleibt für immer!»",
+ "gist_de": "JHWH dachte an die Betenden, als sie erniedrigt waren. Er gibt allem, was lebt, Brot. Der Psalm ruft auf: «Dankt dem Gott des Himmels, denn seine Treue bleibt für immer!»",
  "mode": "psalm",
  "voice": {
   "speaker": "die Betenden (sagen in den Versen 23 und 24 «uns»)",
@@ -38,7 +38,7 @@
       "role": "Brot"
      },
      {
-      "label": "Dank an den Gott des Himmels",
+      "label": "«Dankt dem Gott des Himmels»",
       "ref": "PSA.136.26",
       "role": "Aufruf"
      }
@@ -112,9 +112,86 @@
    "fingerprint": "2ea3e69b06d435d6"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, drei Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu Titel und Zusammenfassung in beiden Sprachen. Bestätigt: Wechsel zu «uns», Not nicht näher bestimmt; Leitwort am Hebräischen geprüft. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "Kurzsatz: Sprecher vor dem zweiten Satz genannt",
+   "Struktur: «Dank an …» → der Aufruf selbst"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "gist_de": "JHWH dachte an die Betenden, als sie erniedrigt waren. Er gibt allem, was lebt, Brot. «Dankt dem Gott des Himmels, denn seine Treue bleibt für immer!»",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "poem",
+       "subtype": "Gedenken – Rettung – Brot – Aufruf",
+       "range": "PSA.136.23-PSA.136.26",
+       "elements": [
+        {
+         "label": "JHWH dachte an die Betenden, als sie erniedrigt waren",
+         "ref": "PSA.136.23",
+         "role": "Gedenken"
+        },
+        {
+         "label": "Er entriss sie ihren Bedrängern",
+         "ref": "PSA.136.24",
+         "role": "Rettung"
+        },
+        {
+         "label": "Er gibt allem, was lebt, Brot",
+         "ref": "PSA.136.25",
+         "role": "Brot"
+        },
+        {
+         "label": "Dank an den Gott des Himmels",
+         "ref": "PSA.136.26",
+         "role": "Aufruf"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "denn seine Treue bleibt für immer",
+          "refs": [
+           "PSA.136.23-PSA.136.26"
+          ],
+          "role": "Kehrvers, in jedem Vers gleich; im Hebräischen dieselben Wörter"
+         }
+        ],
+        "pattern_break": [
+         {
+          "ref": "PSA.136.23",
+          "note": "Hier redet der Psalm zum ersten Mal von «uns»."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "PSA.136.23",
+          "note": "Der Psalm sagt nicht, welche Not gemeint ist."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
