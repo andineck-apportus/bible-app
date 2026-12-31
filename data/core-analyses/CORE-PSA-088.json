@@ -10,7 +10,7 @@
   "CORE-PSA-088-001-009",
   "CORE-PSA-088-010-018"
  ],
- "core_de": "Der Beter schreit zu JHWH, dem Gott seiner Rettung. Gott hat ihn in die tiefste Grube gelegt und seine Bekannten von ihm entfernt. Er fragt, warum JHWH seine Seele verstösst; der Psalm endet mit dem Wort «Finsternis».",
+ "core_de": "Der Beter schreit zu JHWH, dem Gott seiner Rettung. Gott hat ihn in die tiefste Grube gelegt und seine Bekannten von ihm entfernt. Er fragt, warum JHWH seine Seele verstösst; seine Bekannten sind Finsternis.",
  "gist_de": "Der Beter schreit zu JHWH, dem Gott seiner Rettung; Gott hat ihn in die tiefste Grube gelegt. Er fragt: «Warum, JHWH, verstösst du meine Seele, verbirgst du dein Angesicht vor mir?»",
  "mode": "psalm",
  "voice": {
@@ -60,9 +60,10 @@
        "word": "Finsternis",
        "refs": [
         "PSA.88.6",
+        "PSA.88.12",
         "PSA.88.18"
        ],
-       "role": "In der Grube und als letztes Wort des Psalms"
+       "role": "In der Grube, in der Frage nach den Toten und als letztes Wort des Psalms; im Hebräischen dieselbe Wurzel"
       },
       {
        "word": "entfernt",
@@ -138,9 +139,97 @@
    "fingerprint": "cf859d26d67e76c7"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Geprüft: Kernaussage, Kurzsatz, vier Momente mit Schlüsselwörtern, Struktur, Merkmale und Verweise, dazu Titel und Zusammenfassung in beiden Sprachen. Bestätigt: Gattung als Vorschlag gekennzeichnet; fehlende Wende vermerkt; Leitwörter «Finsternis» und «entfernt» am Hebräischen geprüft. Gefunden und berichtigt: siehe Änderungen.",
+  "changes_de": [
+   "Kernaussage: «der Psalm endet mit dem Wort …» redet über den Text → «seine Bekannten sind Finsternis» (88,18)",
+   "Zusammenfassung: Zitat aus 88,14 stand ohne Einleitung → «fragt»",
+   "Leitwort «Finsternis»: 88,12 ergänzt"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Der Beter schreit zu JHWH, dem Gott seiner Rettung. Gott hat ihn in die tiefste Grube gelegt und seine Bekannten von ihm entfernt. Er fragt, warum JHWH seine Seele verstösst; der Psalm endet mit dem Wort «Finsternis».",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "form",
+       "form_type": "lament",
+       "subtype": "Klagelied des Einzelnen ohne Wende",
+       "range": "PSA.88.1-PSA.88.18",
+       "elements": [
+        {
+         "label": "Der Beter schreit zum Gott seiner Rettung; Gott hat ihn in die tiefste Grube gelegt und seine Bekannten von ihm entfernt",
+         "ref": "PSA.88.1-PSA.88.9",
+         "role": "Anrede und Klage"
+        },
+        {
+         "label": "Tut Gott an den Toten Wunder? Warum verstösst JHWH die Seele des Beters?",
+         "ref": "PSA.88.10-PSA.88.14",
+         "role": "Fragen und Hilferuf"
+        },
+        {
+         "label": "Gottes Schrecken haben den Beter vernichtet; seine Bekannten sind Finsternis",
+         "ref": "PSA.88.15-PSA.88.18",
+         "role": "Klage"
+        }
+       ],
+       "features": {
+        "genre": [
+         {
+          "note": "«Klagelied» ist eine Einordnung als Gattungsbegriff, keine Angabe des Textes."
+         }
+        ],
+        "pattern_break": [
+         {
+          "ref": "PSA.88.18",
+          "note": "Eine Wende zu Zuversicht oder Lob, wie sie in anderen Klageliedern steht ([[PSA.13.5-PSA.13.6]]), fehlt hier."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Finsternis",
+          "refs": [
+           "PSA.88.6",
+           "PSA.88.18"
+          ],
+          "role": "In der Grube und als letztes Wort des Psalms"
+         },
+         {
+          "word": "entfernt",
+          "refs": [
+           "PSA.88.8",
+           "PSA.88.18"
+          ],
+          "role": "Gott hat die Bekannten, den Freund und den Gefährten entfernt"
+         }
+        ],
+        "text_forms": [
+         {
+          "note": "In der hebräischen Zählung ist die Überschrift ein eigener Vers; der Psalm steht dort als 88,2–19."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "proposal",
+       "source_de": "Gattung «Klagelied» als Einordnung der Forschung, nach docs/STRUKTURKATALOG.md, Abschnitt 3.22 (form_type lament); der Text nennt keine Gattung."
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
