@@ -7,15 +7,37 @@ Die Schritte selbst stehen in den Prozessen ([PROZESSE.md](PROZESSE.md)); hier s
 
 Sagt Andi «weiter übersetzen», macht die angesprochene Sitzung Folgendes, ohne nachzufragen:
 
-1. `python3 scripts/auftrag.py stand` zeigt, was übersetzt, was reserviert und was offen ist.
+1. `git fetch origin && python3 scripts/auftrag.py stand` zeigt, was übersetzt, was reserviert und was offen ist. Der Befehl liest den Stand von GitHub, nicht aus einer Liste.
 2. **Abgebrochenes zuerst:** Ist ein Auftrag reserviert, aber keine Sitzung arbeitet mehr daran, wird er in einer neuen Sitzung ab seinem Zweig (`uebersetzung/…`) fortgesetzt. Im Zweifel nachsehen, ob die Sitzung noch läuft; nie zwei Sitzungen am selben Auftrag.
-3. **Auffüllen bis zwei Sitzungen laufen,** eine im Alten und eine im Neuen Testament: `python3 scripts/auftrag.py naechste --reservieren`. Der Befehl wählt die nächsten offenen Kapitel in Bibelreihenfolge, legt je Auftrag den Zweig auf GitHub an und gibt den Starttext aus. Läuft schon eine Sitzung, nur das andere Testament holen (`--at 0` oder `--nt 0`).
+3. **Auffüllen, so weit Limit und Rechner reichen** (Grenzen unten): `python3 scripts/auftrag.py naechste --at <ANZAHL> --nt 0 --reservieren`; das Neue Testament ist fertig. Der Befehl wählt die nächsten offenen Kapitel in Bibelreihenfolge, legt je Auftrag den Zweig auf GitHub an und gibt den Starttext aus. Nur was so reserviert ist, darf eine Sitzung übersetzen: Damit arbeiten nie zwei am selben Buch, auch nicht aus verschiedenen Sitzungen, Rechnern oder der Cloud.
 4. **Je Auftrag eine eigene Sitzung starten,** mit eigenem Arbeitsordner und genau dem ausgegebenen Starttext. Die Sitzung holt damit zuerst den Stand ihres Zweigs, weil der neue Ordner von einem älteren `main` stammen kann. Lässt die App keinen direkten Start zu, die Sitzung als Karte vorschlagen; Andi startet sie mit einem Klick.
 5. Kurz melden, welche Aufträge laufen und was danach noch offen ist. Sind `ACT.1-ACT.28` und `GEN.1-GEN.27` fertig, dabei einmal an Englisch erinnern ([ENGLISCH.md](ENGLISCH.md)).
 
+**Dauerauftrag** (Andi, 2026-12-31): so schnell wie möglich durch die ganze Bibel. Ist ein Auftrag auf `main` und online, startet die leitende Sitzung den nächsten, ohne auf ein neues «weiter übersetzen» zu warten.
+
+### Reihenfolge
+
+Stand 2026-12-31, 13 Uhr; massgebend ist immer `auftrag.py stand`. Fertig sind 47 von 66 Büchern: das ganze Neue Testament, 1. Mose bis Hiob, Obadja und Jona.
+
+| Auftrag | Bücher | Stand | Gleichzeitig möglich |
+|---|---|---|---|
+| `PSA.1-PSA.150` | Psalmen | Schlussprüfung | |
+| `PRO.1-SNG.8` | Sprüche, Prediger, Hohelied | Text fertig, Zusammenfassungen | |
+| `ISA.1-ISA.66` | Jesaja | in Arbeit | |
+| `JER.1-JER.28` | Jeremia 1–28 | in Arbeit | |
+| `EZK.1-EZK.48` | Hesekiel | in Arbeit | |
+| `DAN.1-MAL.4` | Daniel bis Maleachi, ohne Obadja und Jona | als Nächstes | ja |
+| `JER.29-LAM.5` | Jeremia 29–52, Klagelieder | danach | erst, wenn Jeremia 1–28 auf `main` ist |
+
+### Die leitende Sitzung wechseln
+
+- Es leitet immer nur eine Sitzung. Übersetzungssitzungen melden sich bei der, die sie gestartet hat. Am einfachsten wechselt die Leitung, wenn kein Auftrag läuft; sonst liest die neue Sitzung den Stand aus `auftrag.py stand` und dem Changelog.
+- Was eine neue Sitzung wissen muss, steht im Projekt: Regeln hier und in [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), offene Mundartformen dort unter «Noch nicht entschieden», Hinweise je Buch in `BESONDERES` in `scripts/auftrag.py` (`zeige` gibt sie aus), Folgearbeiten in [STATUS-UND-ROADMAP.md](STATUS-UND-ROADMAP.md).
+- Der Starttext reicht so, wie ihn `start` ausgibt. Neue Erkenntnisse kommen in diese Dateien, nicht als Zusatz in einen einzelnen Starttext und nicht nur in Notizen auf einem Rechner.
+
 **Folgearbeiten laufen bei der leitenden Sitzung zusammen** (Regel vom 2026-12-28, nach einer Rückfrage von Andi): Andi muss nicht in den einzelnen Sitzungen nachsehen, was noch zu tun ist. Eine Übersetzungssitzung schlägt keine eigenen Folgeaufgaben als Karte vor, sondern hält sie in `docs/STATUS-UND-ROADMAP.md` fest und nennt sie im Schlussbericht. Die leitende Sitzung liest jeden Bericht, sammelt die Punkte über alle Bücher, erledigt, was zu ihrem Auftrag gehört, und legt Andi den Rest gebündelt vor, jede Sache nur einmal.
 
-Varianten: Andi kann mehr Sitzungen verlangen («starte weitere»): `naechste --at 3 --nt 3 --reservieren`, zusammen höchstens acht. Der zweite Teil eines geteilten Buchs folgt erst, wenn der erste auf `main` ist; das Werkzeug lässt ihn so lange aus. Ebenso warten Bücher, die über weite Strecken den Wortlaut eines anderen Buchs haben (1. Chronik auf 1. und 2. Samuel, 2. Chronik auf 1. und 2. Könige), damit Gleiches gleich übersetzt wird. Ferner «weiter übersetzen mit Römer» (`start ROM.1-ROM.16`, vorher den Zweig reservieren).
+Varianten: Andi kann mehr oder weniger Sitzungen verlangen, zusammen höchstens acht. Der zweite Teil eines geteilten Buchs folgt erst, wenn der erste auf `main` ist; das Werkzeug lässt ihn so lange aus. Ebenso warten Bücher, die über weite Strecken den Wortlaut eines anderen Buchs haben (1. Chronik auf 1. und 2. Samuel, 2. Chronik auf 1. und 2. Könige), damit Gleiches gleich übersetzt wird. Ferner «weiter übersetzen mit Römer» (`start ROM.1-ROM.16`, vorher den Zweig reservieren).
 
 ## Grenzen
 
@@ -26,7 +48,8 @@ Gemessen wird in Wörtern des Grundtexts, nicht in Kapiteln: Ein Kapitel hat zwi
 | Sitzung (ein Auftrag) | 20 000 Wörter | ein grosses Buch, z. B. die Apostelgeschichte mit 28 Kapiteln; kleine Bücher werden gebündelt, grössere geteilt |
 | Paket (ein Bearbeiter) | 2500 Wörter | 2–7 Kapitel, je nach Länge; ein längeres Kapitel ist allein ein Paket |
 | Bearbeiter zugleich in einer Sitzung | 4 | |
-| Sitzungen zugleich | 2, auf Wunsch von Andi bis 8 | eine je Testament; mehr, solange Nutzungslimit und Rechner reichen |
+| Sitzungen zugleich | 3 bis 5, auf Wunsch von Andi bis 8 | auf einem Mac; schon bei dreien brachen einzelne App-Tests wegen Zeitüberschreitung ab, sie bestanden bei der Wiederholung |
+| Wochenlimit | ab 90 % kein neuer Auftrag | ein Auftrag braucht rund 5 bis 6 %; was laufende Aufträge noch brauchen, dazurechnen |
 
 Grund: Beim Übersetzen und Gegenlesen muss ein Bearbeiter Urtext, Regeln und beide Fassungen zugleich vor sich haben. Wird das Paket grösser, werden die hinteren Kapitel erfahrungsgemäss flüchtiger. Die Werte beruhen auf einem einzigen Buch (Lukas, unten) und sind vorläufig. Nach jedem Auftrag wird die Tabelle «Erfahrungswerte» nachgeführt; passen die Grenzen nicht, werden sie hier und in `scripts/auftrag.py` geändert.
 
