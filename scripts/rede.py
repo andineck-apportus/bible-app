@@ -2,7 +2,7 @@
 """Wörtliche Rede im Bibeltext prüfen (Regel: docs/UEBERSETZEN.md, «Wörtliche Rede»).
 
 Fehler, je Buch und Sprache über Kapitelgrenzen hinweg: Schluss fehlt, Schluss ohne Anfang, falsche Ebene (aussen «…»,
-darin ‹…›, darin „…“); eine Redeeinleitung mit Doppelpunkt, nach der kein Zeichen steht; Anfang, Ende oder Ebene anders
+darin ‹…›, darin „…“); eine Redeeinleitung mit Doppelpunkt, nach der kein Zeichen steht (ausser innerhalb von „…“); Anfang, Ende oder Ebene anders
 als in der hochdeutschen Fassung. Ein fehlender Schluss löst Folgemeldungen aus, darum meldet jedes Buch nur die erste Stelle.
 Ist ein Buch erst teilweise übersetzt, darf eine Rede am Rand einer Lücke offen bleiben.
 
@@ -97,9 +97,17 @@ def gleich(a, b):
 
 
 def ohne_zeichen(V):
-    R = sorted(V, key=schluessel)
+    """Redeeinleitungen ohne Zeichen. Innerhalb von „…“ beginnt die vierte Ebene, dort steht nach der Regel keines."""
+    R, tiefe, zuletzt = sorted(V, key=schluessel), 0, None
     for i, r in enumerate(R):
+        k = schluessel(r)[0]
+        if zuletzt is not None and k > zuletzt + 1:
+            tiefe = 0   # Lücke im Buch: Was davor offen war, ist unbekannt
+        offen, zuletzt = tiefe, k
+        tiefe = max(0, tiefe + sum((z in AUF) - (z in ZU) for z in V[r]))
         for m in re.finditer(r":(?=\s|$)", V[r]):
+            if offen + sum((z in AUF) - (z in ZU) for z in V[r][:m.start()]) >= len(AUF):
+                continue
             nach = V[r][m.end():].strip() or (V[R[i + 1]] if i + 1 < len(R) else "")
             vor = re.split(rf"[.!?;:{AUF}{ZU}]", V[r][:m.start()])[-1]
             if nach.lstrip("⟦")[:1] not in AUF and EINLEITUNG.search(vor) and not KEINE.search(vor) and r not in OHNE:

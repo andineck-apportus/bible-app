@@ -416,6 +416,10 @@ assert "wird nicht geschlossen" in _rede({"1.1": "Er sagte: «Geh!", "2.1": "Und
 assert "die nicht begonnen hat" in _rede({"1.1": "Geh!»"})[0]
 assert _rede({"1.1": "«Amen, ich sage euch: Geht! So spricht JHWH: Geht!»"}) == [], "Ankündigung der eigenen Worte, Botenformel"
 assert _rede({"1.1": "Er sagte: «Geh!»"}, {"1.1": "Er hät gseit: ‹Gang!›"})[-1] == "RUT.1.1: Zeichen «» (DE), ‹› (GSW-ZH)"
+VIERTE = {"1.1": "Er sagte: «Sag: ‹So spricht JHWH: „Hört nicht auf die Leute,", "1.2": "die zu euch sagen: Ihr werdet nicht dienen!“›»"}
+assert _rede(VIERTE, VIERTE) == [], ("vierte Ebene ohne Zeichen (JER 27,9)", _rede(VIERTE, VIERTE))
+assert "ohne Anführungszeichen" in _rede({"1.1": "Er sagte: «Sag: ‹Die Leute sagen: Ihr werdet nicht dienen!›»"})[0], "dritte Ebene braucht Zeichen"
+assert "ohne Anführungszeichen" in _rede({"1.1": "«Sag: ‹Hört: „Geht!“›» Da sagte Boas: Geht!"})[0], "nach dem Schluss der Rede zählt wieder die erste Ebene"
 assert _rede({"1.1": "Der Ort heisst «Golgota»."}, {"1.1": "De Ort heisst Golgota."}) == [], "einzelne Wörter dürfen abweichen"
 
 code_, grund_ = GRUND.result()
