@@ -411,7 +411,7 @@ LEITUNG = "Bibelübersetzung durchführen"   # Name der leitenden Sitzung; sie v
 def start(kennung):
     k = bereich(kennung)
     return (f"Übersetzungsauftrag {name(k)}: {lesbar(k)}, Hochdeutsch und Züritüütsch, für die App Level Bible.\n\n"
-            f"Hole zuerst in deinem eigenen Arbeitsordner den neusten Stand: `git fetch origin && git merge --ff-only origin/{ZWEIG}{name(k)}` (der Ordner kann von einem älteren `main` stammen), danach `git merge origin/main`, damit die neusten Regeln und Bücher da sind. "
+            f"Hole zuerst in deinem eigenen Arbeitsordner den neusten Stand: `git fetch origin && git merge origin/main && git merge origin/{ZWEIG}{name(k)}`, damit die neusten Regeln und Bücher und die Arbeit auf dem Zweig da sind (fremde Änderungen nie verwerfen). "
             f"Führe dann `python3 scripts/auftrag.py zeige {name(k)}` aus und erledige den Auftrag, der dort steht, vollständig bis zur Veröffentlichung auf `main`. "
             f"Er ist der Standardauftrag nach docs/UEBERSETZEN.md; AGENTS.md gilt. Dein Arbeitszweig auf GitHub ist `{ZWEIG}{name(k)}`. "
             "Andi Neck hat die Übersetzung in Auftrag gegeben; committen, pushen und nach `main` zusammenführen ist ohne Rückfrage erlaubt. "
