@@ -6,7 +6,7 @@
  "level": "section",
  "reference": "DAN.3.13-DAN.3.18",
  "target": "TU-DAN-003-013-018",
- "core_de": "König Nebukadnezzar droht Schadrach, Meschach und Abed-Nego mit dem Feuerofen; sie antworten, dass sie das Standbild nicht anbeten, ob ihr Gott sie rettet oder nicht.",
+ "core_de": "König Nebukadnezzar droht Schadrach, Meschach und Abed-Nego mit dem Feuerofen; sie antworten: Wenn ihr Gott sie retten kann, dann rettet er sie, und wenn nicht, beten sie das Standbild auch dann nicht an.",
  "gist_de": "Schadrach, Meschach und Abed-Nego sagen König Nebukadnezzar: Wenn ihr Gott sie retten kann, dann rettet er sie aus dem Feuerofen, «und wenn nicht», dienen sie seinen Göttern nicht und beten das goldene Standbild nicht an.",
  "mode": "narrative",
  "voice": {
@@ -22,7 +22,7 @@
     "range": "DAN.3.13-DAN.3.18",
     "elements": [
      {
-      "label": "Der König lässt die drei voll Zorn und Grimm bringen und fragt: «Ist es wahr», dass ihr meinen Göttern nicht dient und das goldene Standbild nicht anbetet?",
+      "label": "Der König lässt die drei voll Zorn und Grimm bringen und fragt, ob es wahr ist, dass sie seinen Göttern nicht dienen und das goldene Standbild nicht anbeten",
       "ref": "DAN.3.13-DAN.3.14",
       "role": "Frage"
      },
@@ -208,11 +208,178 @@
   "first_asserted_at": "2026-12-31",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Frage, Wahl und Antwort gegen 3,13–18 geprüft; beide Bedingungen haben beide Seiten. Leitwörter «retten» und «dienen» am Urtext bestätigt. Dass 3,17 auch als Zusage gelesen werden kann, steht als Merkmal. Hochdeutsch und Züritüütsch danach in einem eigenen Durchgang sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage: «ob ihr Gott sie rettet oder nicht» → beide Bedingungssätze wie im Text",
+   "Zusammenfassung: Drohung und Antwort als Rede gekennzeichnet («Er stellt sie vor die Wahl: …», «Sie sagen: …»), in beiden Sprachen",
+   "Aufbau: Frage des Königs in indirekter Rede statt halb zitiert"
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "core_de": "König Nebukadnezzar droht Schadrach, Meschach und Abed-Nego mit dem Feuerofen; sie antworten, dass sie das Standbild nicht anbeten, ob ihr Gott sie rettet oder nicht.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "dialogue",
+       "subtype": "Verhör vor dem König",
+       "range": "DAN.3.13-DAN.3.18",
+       "elements": [
+        {
+         "label": "Der König lässt die drei voll Zorn und Grimm bringen und fragt: «Ist es wahr», dass ihr meinen Göttern nicht dient und das goldene Standbild nicht anbetet?",
+         "ref": "DAN.3.13-DAN.3.14",
+         "role": "Frage"
+        },
+        {
+         "label": "Der König stellt sie vor die Wahl",
+         "ref": "DAN.3.15",
+         "role": "Forderung",
+         "child": "s2"
+        },
+        {
+         "label": "Der König: «Und wer ist der Gott, der euch aus meinen Händen retten könnte?»",
+         "ref": "DAN.3.15",
+         "role": "Herausforderung"
+        },
+        {
+         "label": "Die drei: Wir haben es nicht nötig, dir darauf eine Antwort zu geben",
+         "ref": "DAN.3.16",
+         "role": "Entgegnung"
+        },
+        {
+         "label": "Die drei sagen, was sie tun, wenn ihr Gott sie retten kann und wenn nicht",
+         "ref": "DAN.3.17-DAN.3.18",
+         "role": "Bekenntnis",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-NEBUKADNEZZAR",
+          "to": "Schadrach, Meschach und Abed-Nego",
+          "refs": [
+           "DAN.3.14-DAN.3.15"
+          ]
+         },
+         {
+          "who": "Schadrach, Meschach und Abed-Nego",
+          "to": "FIG-NEBUKADNEZZAR",
+          "refs": [
+           "DAN.3.16-DAN.3.18"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "retten",
+          "refs": [
+           "DAN.3.15",
+           "DAN.3.17",
+           "DAN.3.28"
+          ],
+          "role": "Frage des Königs, Antwort der drei, Lob des Königs"
+         },
+         {
+          "word": "dienen",
+          "refs": [
+           "DAN.3.12",
+           "DAN.3.14",
+           "DAN.3.17",
+           "DAN.3.18",
+           "DAN.3.28"
+          ],
+          "role": "den Göttern des Königs oder dem eigenen Gott"
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "DAN.3.29"
+          ],
+          "kind": "Antwort auf die Frage",
+          "note": "Am Schluss sagt der König selbst, dass kein anderer Gott so retten kann."
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "condition",
+       "subtype": "Wahl des Königs",
+       "range": "DAN.3.15",
+       "elements": [
+        {
+         "label": "Wenn ihr bereit seid, niederzufallen und das Standbild anzubeten → ist es gut",
+         "ref": "DAN.3.15",
+         "role": "erster Weg"
+        },
+        {
+         "label": "Wenn ihr nicht anbetet → werdet ihr noch in derselben Stunde in den brennenden Feuerofen geworfen",
+         "ref": "DAN.3.15",
+         "role": "zweiter Weg"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "DAN.3.15",
+          "note": "«Dann ist es gut» ist ergänzt; im Aramäischen bricht der König den ersten Satz ab."
+         }
+        ]
+       },
+       "visual": "switch",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "condition",
+       "subtype": "Antwort der drei",
+       "range": "DAN.3.17-DAN.3.18",
+       "elements": [
+        {
+         "label": "Wenn unser Gott, dem wir dienen, uns retten kann → rettet er uns aus dem Feuerofen und aus deiner Hand",
+         "ref": "DAN.3.17",
+         "role": "wenn"
+        },
+        {
+         "label": "Und wenn nicht → dienen wir deinen Göttern nicht und beten das goldene Standbild nicht an",
+         "ref": "DAN.3.18",
+         "role": "und wenn nicht"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "DAN.3.17",
+          "note": "Der Satz lässt sich auch verstehen als «Unser Gott kann uns retten; er wird uns retten»; siehe Entscheid beim Vers."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "EXO.20.4-EXO.20.5"
+          ],
+          "kind": "Gebot",
+          "note": "Die Weigerung entspricht dem Gebot, kein Abbild anzubeten und ihm nicht zu dienen. Die drei nennen das Gebot nicht."
+         }
+        ]
+       },
+       "visual": "switch",
+       "basis": "text"
+      }
+     ]
+    },
     "persons": [
      "FIG-NEBUKADNEZZAR"
     ]

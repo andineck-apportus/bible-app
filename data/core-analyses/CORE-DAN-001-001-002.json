@@ -6,7 +6,7 @@
  "level": "section",
  "reference": "DAN.1.1-DAN.1.2",
  "target": "TU-DAN-001-001-002",
- "core_de": "Nebukadnezzar, der König von Babylon, belagert Jerusalem; der Herr gibt Jojakim, den König von Juda, und einen Teil der Geräte des Hauses Gottes in seine Hand, und Nebukadnezzar bringt die Geräte ins Schatzhaus seines Gottes.",
+ "core_de": "Nebukadnezzar, der König von Babylon, belagert Jerusalem; der Herr gibt Jojakim, den König von Juda, und einen Teil der Geräte des Hauses Gottes in Nebukadnezzars Hand, und Nebukadnezzar bringt die Geräte ins Schatzhaus seines Gottes.",
  "gist_de": "Der Herr gibt Jojakim, den König von Juda, und einen Teil der Geräte des Hauses Gottes in die Hand Nebukadnezzars, des Königs von Babylon; dieser bringt die Geräte ins Schatzhaus seines Gottes.",
  "mode": "narrative",
  "voice": {
@@ -34,7 +34,7 @@
      {
       "label": "Nebukadnezzar bringt die Geräte ins Land Sinear, ins Schatzhaus seines Gottes",
       "ref": "DAN.1.2",
-      "role": "Folge"
+      "role": "Wegbringen"
      }
     ],
     "features": {
@@ -117,11 +117,81 @@
   "first_asserted_at": "2026-12-31",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Belagerung, Übergabe und Wegbringen gegen 1,1–2 geprüft; dass der Herr gibt, steht im Text. Ob nur die Geräte oder auch Jojakim weggebracht wird, bleibt offen. Querverweise am Text gelesen, soweit übersetzt. Hochdeutsch und Züritüütsch danach in einem eigenen Durchgang sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage: «in seine Hand» → «in Nebukadnezzars Hand», weil «seine» auch den Herrn meinen konnte",
+   "Aufbau: Rolle «Folge» → «Wegbringen», weil der Text nur die Abfolge nennt"
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "core_de": "Nebukadnezzar, der König von Babylon, belagert Jerusalem; der Herr gibt Jojakim, den König von Juda, und einen Teil der Geräte des Hauses Gottes in seine Hand, und Nebukadnezzar bringt die Geräte ins Schatzhaus seines Gottes.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Belagerung – Übergabe – Wegbringen",
+       "range": "DAN.1.1-DAN.1.2",
+       "elements": [
+        {
+         "label": "Nebukadnezzar, der König von Babylon, kommt nach Jerusalem und belagert es",
+         "ref": "DAN.1.1",
+         "role": "Anlass"
+        },
+        {
+         "label": "Der Herr gibt Jojakim, den König von Juda, und einen Teil der Geräte des Hauses Gottes in Nebukadnezzars Hand",
+         "ref": "DAN.1.2",
+         "role": "Übergabe"
+        },
+        {
+         "label": "Nebukadnezzar bringt die Geräte ins Land Sinear, ins Schatzhaus seines Gottes",
+         "ref": "DAN.1.2",
+         "role": "Folge"
+        }
+       ],
+       "features": {
+        "chronology": [
+         {
+          "ref": "DAN.1.1",
+          "note": "Drittes Jahr Jojakims. [[JER.25.1]] setzt sein viertes Jahr mit dem ersten Jahr Nebukadnezzars gleich; wie die beiden Angaben zusammenpassen, sagt der Text nicht."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "DAN.1.2",
+          "note": "«Er brachte sie»: Ob nur die Geräte gemeint sind oder auch Jojakim, sagt der Text nicht."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "2CH.36.6-2CH.36.7"
+          ],
+          "kind": "Gegenstück",
+          "note": "Dort zieht Nebukadnezzar gegen Jojakim herauf und bringt einige der Geräte des Hauses JHWHs nach Babylon."
+         },
+         {
+          "refs": [
+           "EZR.1.7"
+          ],
+          "kind": "Rückgabe",
+          "note": "König Kyrus holt die Geräte heraus, die Nebukadnezzar aus Jerusalem geholt hatte."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      }
+     ]
+    },
     "places": [
      "FIG-ORT-JERUSALEM"
     ]

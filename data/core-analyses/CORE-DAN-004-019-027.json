@@ -6,7 +6,7 @@
  "level": "section",
  "reference": "DAN.4.19-DAN.4.27",
  "target": "TU-DAN-004-019-027",
- "core_de": "Daniel deutet: Der Baum ist König Nebukadnezzar, und man wird ihn von den Menschen wegtreiben, bis er erkennt, dass der Höchste Macht hat; dann bleibt ihm sein Königreich. Daniel rät ihm, mit seinen Sünden zu brechen.",
+ "core_de": "Daniel deutet: Der Baum ist König Nebukadnezzar, und man wird ihn von den Menschen wegtreiben, bis er erkennt, dass der Höchste Macht hat; sein Königreich bleibt ihm, sobald er das erkennt. Daniel rät ihm, mit seinen Sünden zu brechen.",
  "gist_de": "Daniel deutet König Nebukadnezzar den Traum: Der Baum ist der König. Man wird ihn von den Menschen wegtreiben, bis er erkennt, dass der Höchste Macht hat; Daniel rät ihm, mit seinen Sünden zu brechen.",
  "mode": "narrative",
  "voice": {
@@ -68,7 +68,7 @@
      "stance": [
       {
        "ref": "DAN.4.19",
-       "note": "Daniel erschrickt über die Deutung und nennt den König «mein Herr»."
+       "note": "Daniels Gedanken erschrecken ihn; er nennt den König «mein Herr»."
       }
      ]
     },
@@ -87,7 +87,7 @@
       "role": "Baum"
      },
      {
-      "label": "Baum gefällt, bei den Tieren, sieben Zeiten ↔ man wird ihn von den Menschen wegtreiben, er wird bei den Tieren wohnen und Gras essen wie die Rinder, bis er erkennt, dass der Höchste Macht hat",
+      "label": "Baum gefällt, bei den Tieren, sieben Zeiten ↔ man wird ihn von den Menschen wegtreiben, er wird bei den Tieren wohnen, und man wird ihm Gras zu essen geben wie den Rindern, bis er erkennt, dass der Höchste Macht hat",
       "ref": "DAN.4.23-DAN.4.25",
       "role": "Fällen"
      },
@@ -178,9 +178,152 @@
    "fingerprint": "a8dfc48d766bab02"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Erschrecken, Deutung und Rat gegen 4,19–27 geprüft; Ankündigung bleibt Ankündigung, «vielleicht» bleibt erhalten. Leitwörter «Macht haben, Herrschaft» und «erkennen» am Urtext bestätigt. Hochdeutsch und Züritüütsch danach in einem eigenen Durchgang sprachlich gelesen.",
+  "changes_de": [
+   "Kernaussage: «dann bleibt ihm» → «bleibt ihm, sobald er das erkennt», wie in 4,26",
+   "Aufbau und Zusammenfassung: «Gras essen» → «man wird ihm Gras zu essen geben», Tau ergänzt (beide Sprachen)",
+   "Merkmal: «erschrickt über die Deutung» → «Daniels Gedanken erschrecken ihn»"
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "core_de": "Daniel deutet: Der Baum ist König Nebukadnezzar, und man wird ihn von den Menschen wegtreiben, bis er erkennt, dass der Höchste Macht hat; dann bleibt ihm sein Königreich. Daniel rät ihm, mit seinen Sünden zu brechen.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Erschrecken – Deutung – Rat",
+       "range": "DAN.4.19-DAN.4.27",
+       "elements": [
+        {
+         "label": "Daniel ist eine Weile wie erstarrt und wünscht, der Traum gelte den Gegnern des Königs",
+         "ref": "DAN.4.19",
+         "role": "Erschrecken"
+        },
+        {
+         "label": "Daniel deutet den Baum und das Wort des Wächters",
+         "ref": "DAN.4.20-DAN.4.26",
+         "role": "Deutung",
+         "child": "s2"
+        },
+        {
+         "label": "Daniel rät dem König, mit seinen Sünden durch Gerechtigkeit und mit seiner Schuld durch Erbarmen mit den Elenden zu brechen; vielleicht wird seine Ruhe dann von Dauer sein",
+         "ref": "DAN.4.27",
+         "role": "Rat"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-NEBUKADNEZZAR",
+          "to": "FIG-DANIEL",
+          "refs": [
+           "DAN.4.19"
+          ]
+         },
+         {
+          "who": "FIG-DANIEL",
+          "to": "FIG-NEBUKADNEZZAR",
+          "refs": [
+           "DAN.4.19-DAN.4.27"
+          ]
+         }
+        ],
+        "modality": [
+         {
+          "ref": "DAN.4.25",
+          "note": "Ankündigung mit Ziel: «bis du erkennst»."
+         },
+         {
+          "ref": "DAN.4.27",
+          "note": "«Vielleicht»: Der Rat ist keine Zusage."
+         }
+        ],
+        "stance": [
+         {
+          "ref": "DAN.4.19",
+          "note": "Daniel erschrickt über die Deutung und nennt den König «mein Herr»."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "parallel",
+       "subtype": "Bild ↔ Deutung",
+       "range": "DAN.4.20-DAN.4.26",
+       "elements": [
+        {
+         "label": "Grosser, starker Baum, der bis zum Himmel reicht ↔ der König: Seine Grösse reicht bis zum Himmel und seine Herrschaft bis ans Ende der Erde",
+         "ref": "DAN.4.20-DAN.4.22",
+         "role": "Baum"
+        },
+        {
+         "label": "Baum gefällt, bei den Tieren, sieben Zeiten ↔ man wird ihn von den Menschen wegtreiben, er wird bei den Tieren wohnen und Gras essen wie die Rinder, bis er erkennt, dass der Höchste Macht hat",
+         "ref": "DAN.4.23-DAN.4.25",
+         "role": "Fällen"
+        },
+        {
+         "label": "Wurzelstock übrig gelassen ↔ sein Königreich bleibt ihm, sobald er erkennt, dass der Himmel Macht hat",
+         "ref": "DAN.4.26",
+         "role": "Wurzelstock"
+        }
+       ],
+       "features": {
+        "authority": [
+         {
+          "ref": "DAN.4.24",
+          "note": "Was der Wächter ruft, nennt Daniel den «Beschluss des Höchsten»."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Macht haben, Herrschaft",
+          "refs": [
+           "DAN.4.3",
+           "DAN.4.17",
+           "DAN.4.22",
+           "DAN.4.25",
+           "DAN.4.26",
+           "DAN.4.32",
+           "DAN.4.34"
+          ],
+          "role": "verwandte aramäische Wörter: die Herrschaft Gottes und die Herrschaft des Königs; viermal soll erkannt werden, dass der Höchste (oder der Himmel) Macht hat"
+         },
+         {
+          "word": "erkennen",
+          "refs": [
+           "DAN.4.17",
+           "DAN.4.25",
+           "DAN.4.26",
+           "DAN.4.32"
+          ],
+          "role": "Ziel des Beschlusses: zuerst die Lebenden, dann der König"
+         }
+        ]
+       },
+       "visual": "levels",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
