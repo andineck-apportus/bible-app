@@ -82,6 +82,14 @@ _lib.D = TMP / "data"
 vorher = P.read_text(encoding="utf-8"), F.archiv(P.stem).read_text(encoding="utf-8")
 ok("_lib.write legt eine neue Fassung an", _lib.write(P, rec("sieben"), "Regel F") and lies()["version"]["change_de"] == "Regel F" and not fehler())
 ok("_lib.write ohne Änderung schreibt nichts", _lib.write(P, rec("sieben"), "Regel G") is False and lies()["version"]["change_de"] == "Regel F")
+Q = P.with_name("FIG-TEST.json")
+FIG = {"id": "FIG-TEST", "type": "figure", "name_de": "eins", "knowledge": {"asserted_at": "2026-10-14", "supersedes": None}}
+_lib.write(Q, dict(FIG), "")
+_lib.write(Q, {**FIG, "name_de": "zwei"}, "Regel H")
+import datetime  # noqa: E402
+L = json.loads(Q.read_text(encoding="utf-8"))["revision_log"]
+ok("_lib.write datiert eine Änderung ohne Angabe auf heute, nicht auf den Tag der Entstehung", [x["date"] for x in L] == [datetime.date.today().isoformat()])
+Q.unlink()
 P.write_text(vorher[0], encoding="utf-8"); F.archiv(P.stem).write_text(vorher[1], encoding="utf-8")
 
 gut, archiv = P.read_text(encoding="utf-8"), F.archiv(P.stem).read_text(encoding="utf-8")
