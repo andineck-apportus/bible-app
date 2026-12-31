@@ -34,9 +34,11 @@ const SPR=SPRACHEN.find(s=>s.id===SET.spr)||SPRACHEN[0],SL=`l/${SPR.id}/`;SET.sp
 // Der Kontext ist von Anfang an da (Entscheid Andi Neck 2026-12-27); wer ihn schliesst, findet ihn auf dieser Ebene geschlossen wieder.
 // lesen, tief: breit, neben Text bzw. Vers; schmalL, schmalT: Stufe des Blatts auf schmalen Bildschirmen (beim Lesen nur der Kopf, beim Vers halb offen)
 const CTX={lesen:true,tief:true,schmalL:'klein',schmalT:'halb',tab:'aufbau',...mem.get('kontext2',{})};if(CTX.tab==='notizen'&&!wide.matches)CTX.tab='aufbau';
+// Zuerst die Schrift, dann der Text: Sonst bricht er nach dem Zeichnen neu um. Kommt sie in 1,5 Sekunden nicht, geht es ohne sie weiter
+const schriftDa=()=>SET.sa==='sans'?0:Promise.race([document.fonts.load(`18px ${SET.sa==='modern'?'Figtree':'Literata'}`),new Promise(f=>setTimeout(f,1500))]).catch(()=>{});
 function applySet(){W.style.setProperty('--fs',SET.fs);W.dataset.sa=SET.sa;W.dataset.mk=SET.mk;W.classList.toggle('ohnez',!SET.z);W.classList.toggle('ohnet',!SET.t);W.classList.toggle('ohnem',!SET.m);W.classList.toggle('zeilen',SET.zeilen);W.classList.toggle('ohneeb',!SET.eb);
   if(SET.theme)W.dataset.theme=SET.theme;else delete W.dataset.theme;}
-applySet();
+applySet();if(/^#\/\w{3}\/\d/.test(location.hash))schriftDa();
 let toastT;const toast=t=>{const e=$('#toast');e.textContent=t;e.classList.add('an');clearTimeout(toastT);toastT=setTimeout(()=>e.classList.remove('an'),2600);};
 
 // ------------------------------------------------------------------ Adressen
@@ -335,9 +337,7 @@ function setCtx(on,tab){if(cur.lv<4)return;
   const a=anchor();if(cur.lv===4)CTX.lesen=on;else CTX.tief=on;mem.set('kontext2',CTX);
   W.classList.toggle('hatctx',ctxOn());drawCtx();chrome();a&&a();placeStifte();
 }
-function anchor(){   // die Stelle im Text bleibt stehen, wenn sich die Breite ändert
-  if(cur.lv!==4||!pos)return null;const e=vEl(pos.c,pos.v);if(!e)return null;const y=e.getBoundingClientRect().top;return ()=>scrollBy(0,e.getBoundingClientRect().top-y);
-}
+const anchor=()=>cur.lv===4&&ruecke;   // die Stelle im Text bleibt stehen, wenn sich Breite oder Schriftgrösse ändern
 const bedarf=(tab,s,k)=>tab==='notizen'?[]:tab==='urtext'?[UN(s.book,k.c)]:tab==='damals'?[KN(s),KB(s.book),'w/welt']:[KN(s)];   // was ein Reiter braucht
 function drawCtx(){
   const c=$('#ctx'),s=cur.lv>4?cur.s:selSec;if(!ctxOn()||!s){c.innerHTML='';c.dataset.k=c.dataset.fehlt='';urStop();return;}
@@ -366,18 +366,32 @@ function drawFlow(r){
   const nb=LESBAR[LESBAR.indexOf(r.b)+1];
   $('#main').innerHTML=`<article class="flow">${h}</section></article><div class="weiter"><a href="#/${r.b}"><b>${esc(B.de)}</b><span>Zur Übersicht des Buchs</span></a>${nb?`<a class="vor" href="${url.les(nb,1)}"><b>${esc(BOOK[nb].de)}</b><span>Weiterlesen</span></a>`:''}</div>`;FLOW=r.b;
 }
-let lastY=0,lastH=0,halt=0,sprung=null;   // sprung: angesteuerte Stelle; sie gilt als Lesestelle, bis man selbst scrollt (sonst rutscht sie bei jedem Hin und Her einen Vers zurück)
-function jump(c,v){const e=v>1?vEl(c,v):$(`.kap[data-c="${c}"]`);if(!e)return;halt=performance.now()+250;const y=e.getBoundingClientRect().top+scrollY-(v>1?innerHeight*.22:$('#bar').offsetHeight+8);scrollTo(0,c===1&&!(v>1)?0:Math.max(0,y));lastY=scrollY;   // ein Sprung ist kein Lesen: die Leiste bleibt, auch wenn ein langsames Gerät das Scrollen erst spät meldet. Ebenso, wenn die Seite wächst (Schrift geladen) und der Browser die Lesestelle nachschiebt (lastH)
-  sprung={r:`${cur.b}.${c}.${v||1}`,y:scrollY,h:textH()};track(true);}
-const textH=()=>$('.flow')?.offsetHeight;
-function nachziehen(){   // Wird der Text neu umbrochen (Schrift geladen, Spalte schmaler), rückt die angesteuerte Stelle wieder an ihren Platz. Selbst gescrollt hat dann niemand: sonst gäbe es sprung nicht mehr
-  if(!sprung||cur.lv!==4||FLOW!==cur.b||!sprung.r.startsWith(cur.b+'.')||sprung.h===textH())return false;const p=pt(sprung.r);jump(p.c,p.v);return true;}
-new ResizeObserver(nachziehen).observe($('#main'));
+// Eine geöffnete Stelle (Link, Adresse, Blättern) gilt, bis ein Mensch scrollt. Verschiebt sich die Seite von selbst (Schrift, Umbruch, Browser), rückt sie wieder an ihren Platz, und die Adresse bleibt.
+// Mensch heisst: Rad, Finger, Scroll-Taste, Rollbalken. Bildschirmleser und die Suche des Browsers geben kein solches Zeichen: Scrollt es, ohne dass sich der Text geändert hat, gilt das nach der ersten Sekunde auch.
+// Danach gilt der Vers, bei dem man gerade liest (lese): Bricht der Text neu um, bleibt er auf derselben Höhe. Das Nachrücken der Browser ist dafür aus (overflow-anchor in stil.css), sonst rückte es doppelt.
+let lastY=0,lastH=0,ziel=null,lese=null,hand=-1e4;
+const frei=()=>{ziel=lese=null;},oben=()=>$('#bar').offsetHeight+8;   // oben: ein Mass für alles, unabhängig vom Bildschirm. Hier beginnt eine geöffnete Stelle, und wer weiterliest, ist beim Vers, der hier steht
+for(const n of ['wheel','touchmove','keydown','mousedown'])addEventListener(n,e=>{const t=e.target,balken=n==='mousedown'&&t===W&&e.clientX>=W.clientWidth;
+  if(n==='keydown'?!['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' ','Tab'].includes(e.key):n==='mousedown'&&!balken)return;if(t.closest&&t.closest('#ctx,dialog'))return;hand=performance.now()+(balken?1e4:0);},{passive:true,capture:true});
+function kopf(e){   // wo ein Vers beginnt: mit dem Kapitel oder Zwischentitel, der über ihm steht
+  const t=!e.previousElementSibling&&e.parentElement.previousElementSibling;if(!t||!t.matches('h2,h3'))return e;return t.matches('h2')||t.previousElementSibling&&t.previousElementSibling.matches('h2')?t.closest('.kap'):t;}
+function zielY(){const e=ziel.v>1?vEl(ziel.c,ziel.v):$(`.kap[data-c="${ziel.c}"]`);return ziel.c===1&&ziel.v<2?0:Math.max(0,Math.min(kopfTop(e)+scrollY-oben(),W.scrollHeight-innerHeight));}
+const kopfTop=e=>(e.matches('.v')?kopf(e):e).getBoundingClientRect().top;
+function hin(){ziel.y=zielY();if(Math.abs(scrollY-ziel.y)>.5)scrollTo(0,ziel.y);ziel.ist=lastY=scrollY;}
+function jump(c,v){if(!$(`.kap[data-c="${c}"]`))return;ziel={b:cur.b,c,v:v>1&&vEl(c,v)?v:1,seit:performance.now()};hin();track(true);}
+function halten(){   // gilt die geöffnete Stelle noch? Wenn ja, steht sie danach an ihrem Platz
+  if(!ziel)return false;if(cur.lv!==4||FLOW!==cur.b||ziel.b!==cur.b||!trackV[0].isConnected){frei();return false;}   // isConnected: Während eine andere Seite lädt, ist der Text schon weg
+  const t=performance.now(),weg=Math.abs(scrollY-ziel.ist)>4,neu=Math.abs(zielY()-ziel.y)>1;
+  if(weg&&(t-hand<600||!neu&&t-ziel.seit>1000)){frei();return false;}
+  if(neu)ziel.seit=t;if(neu||weg)hin();return true;}
+function merke(e){lese={e,o:e.getBoundingClientRect().top,y:scrollY};}
+function ruecke(){if(halten()||cur.lv!==4||!lese||!lese.e.isConnected)return;const d=lese.e.getBoundingClientRect().top-lese.o+scrollY-lese.y;if(Math.abs(d)>1){scrollBy(0,d);lastY=scrollY;}merke(lese.e);}
+new ResizeObserver(ruecke).observe($('#main'));
 let hashT;
 function track(force){   // wo man liest: Ort, Fortschritt, Abschnitt im Kontext, Adresse
-  if(cur.lv!==4||FLOW!==cur.b||nachziehen())return;const L=trackV;let lo=0,hi=L.length-1;const line=Math.min(innerHeight*.3,220);
-  while(lo<hi){const m=lo+hi>>1;L[m].getBoundingClientRect().bottom>line?hi=m:lo=m+1;}
-  if(sprung&&(Math.abs(scrollY-sprung.y)>24||!sprung.r.startsWith(cur.b+'.')))sprung=null;const p=pt(sprung?sprung.r:L[lo].dataset.r),moved=!pos||pos.c!==p.c||pos.v!==p.v||pos.b!==p.b;W.style.setProperty('--p',scrollY/Math.max(1,document.body.scrollHeight-innerHeight));
+  if(cur.lv!==4||FLOW!==cur.b||!trackV[0].isConnected)return;let p=halten()&&{b:ziel.b,c:ziel.c,v:ziel.v};
+  if(!p){const L=trackV,y=oben()+14;let lo=0,hi=L.length-1;while(lo<hi){const m=lo+hi+1>>1;kopfTop(L[m])<=y?lo=m:hi=m-1;}p=pt(L[lo].dataset.r);merke(L[lo]);}
+  const moved=!pos||pos.c!==p.c||pos.v!==p.v||pos.b!==p.b;W.style.setProperty('--p',scrollY/Math.max(1,document.body.scrollHeight-innerHeight));
   if(!moved&&!force)return;const oc=cur.c;pos=p;cur.c=p.c;cur.v=p.v;const s=secAt(p.b,p.c,p.v);if(s!==selSec){selSec=s;if(!$('#ctx').contains(document.activeElement))drawCtx();}
   if(oc!==p.c||force)chrome();else stufenNeu();clearTimeout(hashT);hashT=setTimeout(()=>{if(cur.lv!==4)return;mem.set('stelle',pos);history.replaceState(null,'',url.les(p.b,p.c,p.v));},350);
 }
@@ -642,7 +656,7 @@ function raNext(){const tok=++RA.tok,x=RA.L[RA.i];urStop();synth.cancel();if(!x)
   if(cur.lv===6&&(cur.c!==x.c||cur.v!==x.v))location.hash=url.v(RA.b,x.c,x.v);else raShow(x);
   const t=text(RA.b,x.c,x.v).replace(/JHWH/g,SET.gott),say=(x.h&&cur.lv!==6?[x.h]:[]).concat(t.match(/.{1,240}(?:[.!?;:,]»?(?=\s|$)|$)/gs)||[t]);let j=0;
   const go=()=>{if(tok!==RA.tok||RA.ruht)return;if(j>=say.length){RA.i++;raNext();return;}const u=new SpeechSynthesisUtterance(say[j]),v=stimme(SPR.stimme);if(v)u.voice=v;u.lang=v?v.lang:SPR.stimme;u.rate=SET.tempo;u.onend=u.onerror=()=>{if(tok!==RA.tok)return;j++;go();};synth.speak(u);};go();raDraw();}
-function raShow(x){$$('.v.say').forEach(e=>e.classList.remove('say'));if(!x||!RA.an)return;const e=$(`.v[data-r="${RA.b}.${x.c}.${x.v}"]`);if(!e)return;if(cur.lv!==6)e.classList.add('say');const q=e.getBoundingClientRect();if(q.top<70||q.bottom>innerHeight-130)scrollTo({top:scrollY+q.top-innerHeight*.3,behavior:'smooth'});}
+function raShow(x){$$('.v.say').forEach(e=>e.classList.remove('say'));if(!x||!RA.an)return;const e=$(`.v[data-r="${RA.b}.${x.c}.${x.v}"]`);if(!e)return;if(cur.lv!==6)e.classList.add('say');const q=e.getBoundingClientRect();if(q.top<70||q.bottom>innerHeight-130){frei();scrollTo({top:scrollY+q.top-innerHeight*.3,behavior:'smooth'});}}
 function raPause(){if(!RA.an){raStart();return;}RA.ruht=!RA.ruht;RA.tok++;synth.cancel();if(!RA.ruht)raNext();raDraw();}
 function raStop(){RA.an=false;RA.ruht=false;RA.tok++;if(canSay)synth.cancel();raShow();raDraw();}
 function raDraw(){const e=$('#spieler');e.hidden=!RA.an;const x=RA.L[RA.i];if(RA.an&&x)e.innerHTML=`<b>${x.c},${x.v}</b><button class="ib" data-do="vor" aria-label="${RA.ruht?'Weiter vorlesen':'Anhalten'}">${RA.ruht?IC.spiel:IC.pause}</button><button class="ib" data-do="vorzu" aria-label="Vorlesen beenden">${IC.zu}</button>`;if($('#bar').innerHTML)chrome();}
@@ -674,6 +688,7 @@ async function show(first){
     else if(r.lv===4){selSec=null;drawFlow(r);trackV=$$('.flow .v');blattStart(old);pos=null;jump(r.c,r.v);}
     else{pos={b:r.b,c:r.c,v:r.v};mem.set('stelle',pos);blattStart(old);wortgruppen();drawVers();drawCtx();versDazu();chrome();scrollTo(0,0);}
     document.title=`${ort(r)} · Level Bible`;if(RA.an)raShow(RA.L[RA.i]);};
+  if(r.lv>3&&!(old.lv>3)){await schriftDa();if(my!==zug)return;}
   W.dataset.richtung=RT||(r.lv>old.lv||r.z&&!old.z?'tief':r.lv<old.lv||old.z&&!r.z?'hoch':'');RT='';
   if(!first&&(r.lv!==old.lv||r.z!==old.z||r.z==='menschen')&&r.z!=='weg'&&document.startViewTransition&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const t=document.startViewTransition(paint);UEBER=t.finished.catch(()=>{});await t.updateCallbackDone.catch(()=>{});}else paint();
   if(my===zug)bildLaden();
@@ -681,7 +696,7 @@ async function show(first){
 }
 let WVON0='';addEventListener('hashchange',e=>{WVON0=(e.oldURL||'').replace(/^[^#]*/,'')||'#/';show();});history.scrollRestoration='manual';
 let tick=false;
-addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;rollT=performance.now();const d=scrollY-lastY,H=document.body.scrollHeight,gewachsen=H!==lastH;lastH=H;if(Math.abs(d)>6){if(performance.now()>halt&&!gewachsen)W.classList.toggle('ruhig',cur.lv===4&&d>0&&scrollY>80&&!SEL&&(!ctxOn()||blatt==='klein'));lastY=scrollY;}track();reiseFolgt();});},{passive:true});
+addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{tick=false;rollT=performance.now();const d=scrollY-lastY,H=document.body.scrollHeight,gewachsen=H!==lastH;lastH=H;if(Math.abs(d)>6){if(!ziel&&!gewachsen)W.classList.toggle('ruhig',cur.lv===4&&d>0&&scrollY>80&&!SEL&&(!ctxOn()||blatt==='klein'));lastY=scrollY;}track();reiseFolgt();});},{passive:true});
 let rw=innerWidth,warBreit=wide.matches;addEventListener('resize',()=>{if(innerWidth===rw)return;rw=innerWidth;const p=pos&&{...pos};if(warBreit!==wide.matches){warBreit=wide.matches;blattStart();}W.classList.toggle('hatctx',ctxOn());drawCtx();chrome();if(cur.lv===4&&p)jump(p.c,p.v);placeStifte();if($('#op')){opMass();karteZeig();}});
 
 // ------------------------------------------------------------------ Auswahlfeld mit Tippsuche, überall dasselbe. Auf Geräten mit Finger das Rad des Systems: grösser und vertraut.
@@ -735,7 +750,7 @@ document.addEventListener('click',e=>{const t=e.target,q=s=>t.closest(s);let x;
   if(x=q('[data-rt]'))RT=x.dataset.rt;
   if(x=q('[data-dtab]')){const n=x.dataset.dtab;const nz=CTX.tab==='notizen';setCtx(!(ctxOn()&&blatt!=='klein'&&nz===(n==='notizen')),n==='notizen'?n:nz?'aufbau':'');return;}
   if(cur.lv===6&&(x=q('[data-g]'))){const s=getSelection();if(s&&!s.isCollapsed)return;pick=pick===+x.dataset.g?null:+x.dataset.g;$$('.dw').forEach(d=>d.classList.toggle('on',+d.dataset.g===pick));CTX.tab='urtext';if(!ctxOn())setCtx(true);else drawCtx();if(pick!=null)$('.wort')?.scrollIntoView({block:'nearest',behavior:'smooth'});return;}
-  if(x=q('[data-zeig]')){const p=pt(x.dataset.zeig),v=$(`.v[data-r="${x.dataset.zeig}"]`);if(v&&cur.lv<6&&!e.metaKey&&!e.ctrlKey){e.preventDefault();if(wide.matches)v.scrollIntoView({block:'center',behavior:'smooth'});else{if(blatt==='voll')setBlatt('halb');scrollTo({top:scrollY+v.getBoundingClientRect().top-innerHeight*.18,behavior:'smooth'});}v.classList.add('say');setTimeout(()=>v.classList.remove('say'),1800);}return;}
+  if(x=q('[data-zeig]')){const p=pt(x.dataset.zeig),v=$(`.v[data-r="${x.dataset.zeig}"]`);if(v&&cur.lv<6&&!e.metaKey&&!e.ctrlKey){e.preventDefault();frei();if(wide.matches)v.scrollIntoView({block:'center',behavior:'smooth'});else{if(blatt==='voll')setBlatt('halb');scrollTo({top:scrollY+v.getBoundingClientRect().top-innerHeight*.18,behavior:'smooth'});}v.classList.add('say');setTimeout(()=>v.classList.remove('say'),1800);}return;}
   if(x=q('[data-nb]')){nb=x.dataset.nb;$('#nav').dataset.stufe='kapitel';drawNav();$('#nav .rechts').scrollTop=0;return;}
   if(x=q('[data-alle]')){noteAll=x.dataset.alle==='1';noteF='';drawCtx();return;}
   if(x=q('[data-filter]')){noteF=noteF===+x.dataset.filter?'':+x.dataset.filter;drawCtx();return;}

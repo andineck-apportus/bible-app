@@ -175,8 +175,11 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     Schritten steht der aktuelle immer an derselben Stelle, gross und vollständig; die Liste gleitet darunter durch.
 58. **Ein Sprung zeigt den Titel.** Springt die Seite zu einem Abschnitt, steht dessen Titel ganz sichtbar unter der oberen Leiste
     (`scroll-margin-top` für alle Abschnitte und Titel; nicht `scroll-padding` für die Seite, das verschiebt die Lesestelle).
-    Bricht der Text danach neu um, etwa weil die Schrift erst jetzt geladen ist, rückt die angesteuerte Stelle wieder an ihren
-    Platz, bis man selbst scrollt (`nachziehen()`).
+    **58a. Eine geöffnete Stelle gilt, bis ein Mensch scrollt.** Ein Link auf Kapitel oder Vers zeigt genau diese Stelle, mit ihrem
+    Titel, direkt unter der oberen Leiste und auf jedem Bildschirm gleich; am Ende eines Buchs so weit oben, wie die Seite reicht.
+    Rad, Finger, Scroll-Taste und Rollbalken sind ein Mensch. Verschiebt sich die Seite ohne ihn (Schrift, neuer Umbruch, Browser),
+    rückt die Stelle zurück und die Adresse bleibt (`halten()`). Scrollt danach ein Mensch, bleibt bei einem neuen Umbruch der Vers
+    stehen, den er gerade liest (`ruecke()`). Der Text erscheint erst mit seiner Schrift, höchstens 1,5 Sekunden später.
 
 59. **Wege: eine Stelle, fünf Zugänge** (Prototyp, [ZUGAENGE.md](ZUGAENGE.md)). «Wege» in der Leiste (Taste W) öffnet fünf Türen zum
     Abschnitt, den man gerade liest. Verlassen führt an dieselbe Lesestelle zurück.
