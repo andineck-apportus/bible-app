@@ -357,7 +357,7 @@ DEC_DE = [
  ("MAT.23.23", "ihr gebt den Zehnten", "literal", "ἀποδεκατοῦτε", None, ["ihr verzehntet"],
   "Zum Zehnten von den Erträgen des Landes vgl. [[LEV.27.30]] und [[DEU.14.22]]. Minze, Dill und Kümmel sind Gartenkräuter; ob sie zehntpflichtig waren, wurde damals diskutiert. κύμινον ist der Kreuzkümmel."),
  ("MAT.23.23", "das Recht", "interpretive", "τὴν κρίσιν", "das Gericht", ["die Gerechtigkeit", "das gerechte Urteil"],
-  "κρίσις heisst «Gericht, Urteil, Recht». Zusammen mit «Barmherzigkeit» und «Treue» erinnert die Reihe an prophetische Weisung wie [[MIC.6.8]] (Recht und Güte) und [[HOS.12.6]] (Güte und Recht). In [[MAT.23.33]] ist κρίσις mit «Gericht» wiedergegeben."),
+  "κρίσις heisst «Gericht, Urteil, Recht». Zusammen mit «Barmherzigkeit» und «Treue» erinnert die Reihe an prophetische Weisung wie [[MIC.6.8]] (Recht und Güte) und [[HOS.12.6]] (Treue und Recht). In [[MAT.23.33]] ist κρίσις mit «Gericht» wiedergegeben."),
  ("MAT.23.23", "die Barmherzigkeit", "literal", "τὸ ἔλεος", None, ["das Erbarmen"],
   "Vgl. [[MAT.9.13]] und [[MAT.12.7]] (Zitat aus [[HOS.6.6]])."),
  ("MAT.23.23", "die Treue", "interpretive", "τὴν πίστιν", None, ["den Glauben", "die Zuverlässigkeit"],

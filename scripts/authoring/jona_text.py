@@ -328,7 +328,7 @@ DEC_DE = [
   "Jona wollte dem zuvorkommen, was er von Gott erwartete."),
  ("JON.4.2", "ein gnädiger", "traditional", "חַנּוּן וְרַחוּם", None, ["huldvoll und mitfühlend"],
   "Jona zitiert das Gottesbekenntnis aus [[EXO.34.6]] (dort in umgekehrter Reihenfolge «barmherzig und gnädig»). Genau dieselbe Reihe mit dem "
-  "Schluss «und es reut ihn das Unheil» steht in [[JOL.2.13]]; vgl. [[PSA.86.15]], [[PSA.103.8]], [[NEH.9.17]]. Was Israel tröstet, nennt "
+  "Schluss «und das Unheil reut ihn» steht in [[JOL.2.13]]; vgl. [[PSA.86.15]], [[PSA.103.8]], [[NEH.9.17]]. Was Israel tröstet, nennt "
   "Jona als Grund seiner Flucht."),
  ("JON.4.2", "langsam", "literal", "אֶרֶךְ אַפַּיִם", "lang an Nase", ["geduldig", "langmütig"],
   "«Lang an Nase (Atem)» heisst: Der Zorn kommt nicht schnell."),
