@@ -11,7 +11,7 @@
   "CORE-ISA-004-002-006"
  ],
  "core_de": "Sieben Frauen werden einen einzigen Mann festhalten und bitten: «Nimm den Hohn von uns!» Wer in Jerusalem übrig bleibt, wird heilig genannt, wenn der Herr die Stadt gewaschen hat, und über dem Berg Zion wird JHWH Wolke und Feuer erschaffen und eine Hütte Zuflucht sein.",
- "gist_de": "Sieben Frauen werden einen einzigen Mann festhalten; wer in Jerusalem übrig bleibt, wird heilig genannt, und über dem Berg Zion werden Wolke, Feuer und eine Hütte zum Schutz sein.",
+ "gist_de": "Sieben Frauen werden einen einzigen Mann festhalten; wer in Jerusalem übrig bleibt, wird heilig genannt; über dem Berg Zion wird JHWH Wolke und Feuer erschaffen, und eine Hütte wird Zuflucht sein.",
  "mode": "prophecy",
  "voice": {
   "speaker": "FIG-JESAJA"
@@ -28,7 +28,7 @@
      {
       "label": "Sieben Frauen werden einen einzigen Mann festhalten: «Nimm den Hohn von uns!»",
       "ref": "ISA.4.1",
-      "role": "Not"
+      "role": "Bitte"
      },
      {
       "label": "Der Spross JHWHs wird zur Zierde für die Geretteten Israels",
@@ -41,7 +41,7 @@
       "role": "heilig"
      },
      {
-      "label": "Über dem Berg Zion Wolke und Feuerglanz, eine Hütte als Zuflucht",
+      "label": "Über dem Berg Zion wird JHWH Wolke und Feuerglanz erschaffen, eine Hütte wird Zuflucht sein",
       "ref": "ISA.4.5-ISA.4.6",
       "role": "Schutz"
      }
@@ -114,11 +114,11 @@
  "basis": [
   {
    "record": "CORE-ISA-004-001-001",
-   "fingerprint": "155f536f28ff56be"
+   "fingerprint": "1fd9865907b30a9a"
   },
   {
    "record": "CORE-ISA-004-002-006",
-   "fingerprint": "346d78795a108f82"
+   "fingerprint": "783299c6b1467471"
   }
  ],
  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
@@ -127,11 +127,76 @@
   "first_asserted_at": "2026-12-31",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Kernaussage, Momente und Struktur am ganzen Kapitel und an den zwei Abschnitten geprüft; der Kehrsatz «an jenem Tag» (4,1.2) stimmt.",
+  "changes_de": [
+   "Kurzsatz: Wer Wolke und Feuer erschafft (4,5), fehlte; in beiden Sprachen.",
+   "structure s1: Rolle bei 4,1 «Not» → «Bitte»; der Text nennt keine Not, er gibt eine Bitte wieder. 4,5–6 steht jetzt als Zukunft."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "gist_de": "Sieben Frauen werden einen einzigen Mann festhalten; wer in Jerusalem übrig bleibt, wird heilig genannt, und über dem Berg Zion werden Wolke, Feuer und eine Hütte zum Schutz sein.",
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "zwei Ankündigungen für jenen Tag",
+       "range": "ISA.4.1-ISA.4.6",
+       "elements": [
+        {
+         "label": "Sieben Frauen werden einen einzigen Mann festhalten: «Nimm den Hohn von uns!»",
+         "ref": "ISA.4.1",
+         "role": "Not"
+        },
+        {
+         "label": "Der Spross JHWHs wird zur Zierde für die Geretteten Israels",
+         "ref": "ISA.4.2",
+         "role": "Zierde"
+        },
+        {
+         "label": "Wer in Jerusalem übrig bleibt, wird heilig genannt, wenn der Herr die Stadt gewaschen hat",
+         "ref": "ISA.4.3-ISA.4.4",
+         "role": "heilig"
+        },
+        {
+         "label": "Über dem Berg Zion Wolke und Feuerglanz, eine Hütte als Zuflucht",
+         "ref": "ISA.4.5-ISA.4.6",
+         "role": "Schutz"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "an jenem Tag",
+          "refs": [
+           "ISA.4.1",
+           "ISA.4.2"
+          ],
+          "role": "leitet beide Ankündigungen ein"
+         }
+        ],
+        "modality": [
+         {
+          "refs": [
+           "ISA.4.1-ISA.4.6"
+          ],
+          "kind": "Ankündigung"
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      }
+     ]
+    },
     "persons": [
      "FIG-GOTT"
     ]

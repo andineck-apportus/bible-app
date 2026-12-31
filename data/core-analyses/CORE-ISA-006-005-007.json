@@ -7,7 +7,7 @@
  "reference": "ISA.6.5-ISA.6.7",
  "target": "TU-ISA-006-005-007",
  "core_de": "Jesaja ruft «Weh mir!», denn er ist ein Mann mit unreinen Lippen und hat den König, JHWH der Heerscharen, gesehen; einer der Serafim berührt seinen Mund mit einer glühenden Kohle vom Altar und sagt, dass seine Schuld weg und seine Sünde gesühnt ist.",
- "gist_de": "Jesaja ruft: «Weh mir!», denn seine Lippen sind unrein; ein Seraf berührt seinen Mund mit einer glühenden Kohle und sagt: «Deine Schuld ist weg, und deine Sünde ist gesühnt.»",
+ "gist_de": "Jesaja ruft: «Weh mir!», denn seine Lippen sind unrein, und er hat JHWH der Heerscharen gesehen; ein Seraf berührt seinen Mund mit einer glühenden Kohle und sagt: «Deine Schuld ist weg, und deine Sünde ist gesühnt.»",
  "mode": "narrative",
  "voice": {
   "speaker": "FIG-JESAJA"
@@ -24,7 +24,7 @@
      {
       "label": "«Weh mir! Denn ich bin verloren.»",
       "ref": "ISA.6.5",
-      "role": "Not",
+      "role": "Weheruf",
       "child": "s2"
      },
      {
@@ -38,7 +38,7 @@
       "role": "Wende"
      },
      {
-      "label": "«Deine Schuld ist weg, und deine Sünde ist gesühnt.»",
+      "label": "«Sieh, das hat deine Lippen berührt. Und deine Schuld ist weg, und deine Sünde ist gesühnt.»",
       "ref": "ISA.6.7",
       "role": "Zuspruch"
      }
@@ -86,7 +86,7 @@
    {
     "id": "s2",
     "pattern": "cause",
-    "subtype": "dreimal «denn»",
+    "subtype": "drei Gründe für «ich bin verloren»",
     "range": "ISA.6.5",
     "elements": [
      {
@@ -131,7 +131,8 @@
   }
  ],
  "omitted_de": [
-  "Die Zange (6,6) – in structure s1"
+  "Die Zange (6,6) – in structure s1",
+  "Die Worte «Sieh, das hat deine Lippen berührt» (6,7) – in structure s1"
  ],
  "persons": [
   "FIG-GOTT",
@@ -154,11 +155,123 @@
   "first_asserted_at": "2026-12-31",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Weheruf, drei Gründe, Berührung und Zuspruch am Text 6,5–7 geprüft; wer handelt und wer spricht, stimmt.",
+  "changes_de": [
+   "Kurzsatz: Der zweite Grund, dass er JHWH der Heerscharen gesehen hat (6,5), fehlte; in beiden Sprachen.",
+   "structure s2: «dreimal «denn»» stimmte nicht zu den drei Gründen (das erste «denn» gehört zu «ich bin verloren») → «drei Gründe».",
+   "structure s1 und omitted: «Sieh, das hat deine Lippen berührt» (6,7) nachgetragen; Rolle «Not» → «Weheruf»."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "gist_de": "Jesaja ruft: «Weh mir!», denn seine Lippen sind unrein; ein Seraf berührt seinen Mund mit einer glühenden Kohle und sagt: «Deine Schuld ist weg, und deine Sünde ist gesühnt.»",
+    "omitted_de": [
+     "Die Zange (6,6) – in structure s1"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "reversal",
+       "subtype": "verloren – berührt – gesühnt",
+       "range": "ISA.6.5-ISA.6.7",
+       "elements": [
+        {
+         "label": "«Weh mir! Denn ich bin verloren.»",
+         "ref": "ISA.6.5",
+         "role": "Not",
+         "child": "s2"
+        },
+        {
+         "label": "Einer von den Serafim fliegt zu ihm, in der Hand eine glühende Kohle, mit einer Zange vom Altar genommen",
+         "ref": "ISA.6.6",
+         "role": "Wende"
+        },
+        {
+         "label": "Er berührt damit seinen Mund",
+         "ref": "ISA.6.7",
+         "role": "Wende"
+        },
+        {
+         "label": "«Deine Schuld ist weg, und deine Sünde ist gesühnt.»",
+         "ref": "ISA.6.7",
+         "role": "Zuspruch"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-JESAJA",
+          "refs": [
+           "ISA.6.5"
+          ]
+         },
+         {
+          "who": "FIG-SERAFIM",
+          "to": "FIG-JESAJA",
+          "refs": [
+           "ISA.6.7"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Lippen",
+          "refs": [
+           "ISA.6.5",
+           "ISA.6.7"
+          ],
+          "role": "unrein (6,5), berührt (6,7)"
+         },
+         {
+          "word": "sehen",
+          "refs": [
+           "ISA.6.1",
+           "ISA.6.5",
+           "ISA.6.9",
+           "ISA.6.10"
+          ],
+          "role": "Jesaja hat den Herrn gesehen (6,1.5); das Volk soll sehen und nicht erkennen (6,9)"
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "cause",
+       "subtype": "dreimal «denn»",
+       "range": "ISA.6.5",
+       "elements": [
+        {
+         "label": "Ich bin ein Mann mit unreinen Lippen",
+         "ref": "ISA.6.5",
+         "role": "Grund 1"
+        },
+        {
+         "label": "Ich wohne mitten in einem Volk mit unreinen Lippen",
+         "ref": "ISA.6.5",
+         "role": "Grund 2"
+        },
+        {
+         "label": "Meine Augen haben den König, JHWH der Heerscharen, gesehen",
+         "ref": "ISA.6.5",
+         "role": "Grund 3"
+        }
+       ],
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    },
     "places": [
      "FIG-ORT-TEMPEL"
     ]

@@ -22,7 +22,7 @@
     "range": "ISA.4.2-ISA.4.6",
     "elements": [
      {
-      "label": "Der Spross JHWHs wird zur Zierde, die Frucht des Landes zum Stolz für die Geretteten Israels",
+      "label": "Der Spross JHWHs wird zur Zierde und zur Herrlichkeit, die Frucht des Landes zum Stolz und zum Glanz für die Geretteten Israels",
       "ref": "ISA.4.2",
       "role": "Zierde"
      },
@@ -38,7 +38,7 @@
       "child": "s2"
      },
      {
-      "label": "Über dem Berg Zion: am Tag eine Wolke und Rauch, in der Nacht der Glanz eines flammenden Feuers",
+      "label": "Über der ganzen Stätte des Berges Zion und über seinen Versammlungen: am Tag eine Wolke und Rauch, in der Nacht der Glanz eines flammenden Feuers",
       "ref": "ISA.4.5",
       "role": "Zeichen"
      },
@@ -177,7 +177,8 @@
   }
  ],
  "omitted_de": [
-  "Wer oder was der Spross ist, sagt der Text nicht – als Merkmal interpretation"
+  "Wer oder was der Spross ist, sagt der Text nicht – als Merkmal interpretation",
+  "Die Versammlungen auf dem Berg Zion (4,5) und dass die Frucht des Landes zum Glanz wird (4,2) – in structure s1"
  ],
  "persons": [
   "FIG-GOTT",
@@ -200,11 +201,158 @@
   "first_asserted_at": "2026-12-31",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Spross, heilige Übriggebliebene, Reinigung und Schutz am Text 4,2–6 geprüft; alles steht als Ankündigung; wer oder was der Spross ist, bleibt offen, [[JER.23.5]] steht nur als Vergleich im Merkmal.",
+  "changes_de": [
+   "Zusammenfassung: «jeder, der in Jerusalem zum Leben aufgeschrieben ist» (4,3) und das Schutzdach über der ganzen Herrlichkeit (4,5) fehlten; ergänzt, in beiden Sprachen.",
+   "structure s1 und omitted: die Versammlungen (4,5) und «zum Glanz» (4,2) nachgetragen; «Glanz» ist in s1 Leitwort und fehlte im Label."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "omitted_de": [
+     "Wer oder was der Spross ist, sagt der Text nicht – als Merkmal interpretation"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Spross – heilig – gewaschen – Schutz",
+       "range": "ISA.4.2-ISA.4.6",
+       "elements": [
+        {
+         "label": "Der Spross JHWHs wird zur Zierde, die Frucht des Landes zum Stolz für die Geretteten Israels",
+         "ref": "ISA.4.2",
+         "role": "Zierde"
+        },
+        {
+         "label": "Wer in Zion übrig bleibt, wird heilig genannt: jeder, der in Jerusalem zum Leben aufgeschrieben ist",
+         "ref": "ISA.4.3",
+         "role": "heilig"
+        },
+        {
+         "label": "Wenn der Herr die Stadt gereinigt hat",
+         "ref": "ISA.4.4",
+         "role": "Voraussetzung",
+         "child": "s2"
+        },
+        {
+         "label": "Über dem Berg Zion: am Tag eine Wolke und Rauch, in der Nacht der Glanz eines flammenden Feuers",
+         "ref": "ISA.4.5",
+         "role": "Zeichen"
+        },
+        {
+         "label": "Schutzdach und Hütte",
+         "ref": "ISA.4.5-ISA.4.6",
+         "role": "Schutz",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "modality": [
+         {
+          "refs": [
+           "ISA.4.2-ISA.4.6"
+          ],
+          "kind": "Ankündigung",
+          "note": "«an jenem Tag»"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ISA.4.2",
+          "note": "«Spross» meint, was aus dem Boden wächst; daneben steht «die Frucht des Landes». In [[JER.23.5]] ist mit demselben Wort ein Nachkomme Davids gemeint. Der Text sagt hier nicht, wer oder was der Spross ist."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Glanz",
+          "refs": [
+           "ISA.4.2",
+           "ISA.3.18"
+          ],
+          "role": "dort weggenommen, hier für die Geretteten"
+         },
+         {
+          "word": "Töchter Zions",
+          "refs": [
+           "ISA.4.4",
+           "ISA.3.16",
+           "ISA.3.17"
+          ],
+          "role": "dort angeklagt, hier gewaschen"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "ISA.4.5",
+          "kind": "Anklang",
+          "note": "Wolke am Tag und Feuer in der Nacht wie beim Auszug aus Ägypten: [[EXO.13.21]]."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Reinigung der Stadt",
+       "range": "ISA.4.4",
+       "elements": [
+        {
+         "label": "den Kot der Töchter Zions abgewaschen",
+         "ref": "ISA.4.4",
+         "role": "1"
+        },
+        {
+         "label": "das Blut Jerusalems weggespült",
+         "ref": "ISA.4.4",
+         "role": "2"
+        },
+        {
+         "label": "durch den Geist des Gerichts und den Geist des Verbrennens",
+         "ref": "ISA.4.4",
+         "role": "wodurch"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "series",
+       "subtype": "wovor die Hütte schützt",
+       "range": "ISA.4.5-ISA.4.6",
+       "elements": [
+        {
+         "label": "Über der ganzen Herrlichkeit wird ein Schutzdach sein",
+         "ref": "ISA.4.5",
+         "role": "Schutzdach"
+        },
+        {
+         "label": "Schatten am Tag vor der Hitze",
+         "ref": "ISA.4.6",
+         "role": "Hütte 1"
+        },
+        {
+         "label": "Zuflucht und Versteck vor Unwetter und Regen",
+         "ref": "ISA.4.6",
+         "role": "Hütte 2"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    },
     "persons": [
      "FIG-GOTT"
     ],

@@ -10,8 +10,8 @@
  "gist_de": "Weil dieses Volk das sanfte Wasser des Schiloach verworfen hat, wird der König von Assyrien Juda überfluten wie ein Strom; der Plan der Völker wird zunichte, «denn Gott ist mit uns».",
  "mode": "prophecy",
  "voice": {
-  "speaker": "FIG-GOTT",
-  "addressee": "FIG-JESAJA"
+  "speaker": "JHWH in 8,5–8; in 8,9–10 nennt der Text keinen Sprecher",
+  "addressee": "Jesaja in 8,5–8; die Völker in 8,9–10"
  },
  "structure": {
   "root": "s1",
@@ -112,7 +112,7 @@
       "role": "verworfen"
      },
      {
-      "label": "das mächtige, grosse Wasser des Stroms: der König von Assyrien und all seine Herrlichkeit",
+      "label": "das mächtige, grosse Wasser des Stroms: der König von Assyrien und all seine Herrlichkeit; er wird über alle seine Flussbetten steigen und über alle seine Ufer treten",
       "ref": "ISA.8.7",
       "role": "kommt herauf"
      }
@@ -179,16 +179,15 @@
   }
  ],
  "omitted_de": [
-  "Die Freude an Rezin und am Sohn Remaljas (8,6) – in der Zusammenfassung genannt, in structure s1"
+  "Die Flussbetten und Ufer, über die das Wasser tritt (8,7) – in structure s2",
+  "«Zerbrecht, ihr Völker» und «Hört hin, alle aus der Ferne der Erde» (8,9) – in structure s3"
  ],
  "persons": [
   "FIG-GOTT",
   "FIG-JESAJA",
   "FIG-IMMANUEL"
  ],
- "places": [
-  "FIG-ORT-SCHILOACH"
- ],
+ "places": [],
  "basis": [
   {
    "field": "text_de",
@@ -196,9 +195,183 @@
    "fingerprint": "1da9fa018189a353"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Grund, Folge und Anrede an die Völker am Text 8,5–10 geprüft; «sanft» und «mächtig» stehen im Text; Name und Satz «Gott ist mit uns» stimmen mit [[ISA.7.14]] überein.",
+  "changes_de": [
+   "voice: JHWHs Rede an Jesaja ist nur für 8,5–8 bezeugt; ab 8,9 sind die Völker angeredet, ein Sprecher ist nicht genannt.",
+   "places: Schiloach gestrichen; das Wasser ist in der Rede ein Bild, erzählt wird dort nichts (docs/VERDICHTUNG.md, Regel 25).",
+   "omitted: Die Freude an Rezin steht in der Zusammenfassung; stattdessen Flussbetten und Ufer (8,7) und die ersten Aufrufe (8,9); structure s2 ergänzt.",
+   "Die Zusammenfassung stimmt mit dem Text überein und ist unverändert."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "omitted_de": [
+     "Die Freude an Rezin und am Sohn Remaljas (8,6) – in der Zusammenfassung genannt, in structure s1"
+    ],
+    "places": [
+     "FIG-ORT-SCHILOACH"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "cause",
+       "subtype": "verworfen → überflutet; dann die Völker",
+       "range": "ISA.8.5-ISA.8.10",
+       "elements": [
+        {
+         "label": "Weil dieses Volk das Wasser des Schiloach verworfen hat und Freude hat an Rezin und am Sohn Remaljas",
+         "ref": "ISA.8.5-ISA.8.6",
+         "role": "Grund"
+        },
+        {
+         "label": "Darum lässt der Herr das Wasser des Stroms heraufkommen",
+         "ref": "ISA.8.7",
+         "role": "Folge",
+         "child": "s2"
+        },
+        {
+         "label": "Es wird in Juda eindringen und bis zum Hals reichen; seine Flügel werden dein Land füllen, Immanuel!",
+         "ref": "ISA.8.8",
+         "role": "Folge"
+        },
+        {
+         "label": "Die Völker: ihr Plan wird zunichte",
+         "ref": "ISA.8.9-ISA.8.10",
+         "role": "Wende",
+         "child": "s3"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-JESAJA",
+          "refs": [
+           "ISA.8.5-ISA.8.8"
+          ]
+         },
+         {
+          "who": "nicht genannt",
+          "to": "die Völker",
+          "refs": [
+           "ISA.8.9-ISA.8.10"
+          ],
+          "note": "Ab 8,9 redet der Text die Völker an."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Immanuel / Gott ist mit uns",
+          "refs": [
+           "ISA.7.14",
+           "ISA.8.8",
+           "ISA.8.10"
+          ],
+          "role": "Name und Satz, im Hebräischen dieselben Wörter"
+         },
+         {
+          "word": "nicht zustande kommen",
+          "refs": [
+           "ISA.7.7",
+           "ISA.8.10"
+          ],
+          "role": "vom Plan der zwei Könige und vom Plan der Völker"
+         }
+        ],
+        "modality": [
+         {
+          "refs": [
+           "ISA.8.7-ISA.8.8"
+          ],
+          "kind": "Ankündigung"
+         },
+         {
+          "refs": [
+           "ISA.8.9-ISA.8.10"
+          ],
+          "kind": "Aufforderung, deren Scheitern gleich mitgesagt wird"
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "sanftes ↔ mächtiges Wasser",
+       "range": "ISA.8.6-ISA.8.7",
+       "elements": [
+        {
+         "label": "das Wasser des Schiloach, das sanft fliesst: verworfen",
+         "ref": "ISA.8.6",
+         "role": "verworfen"
+        },
+        {
+         "label": "das mächtige, grosse Wasser des Stroms: der König von Assyrien und all seine Herrlichkeit",
+         "ref": "ISA.8.7",
+         "role": "kommt herauf"
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "series",
+       "subtype": "Aufrufe an die Völker",
+       "range": "ISA.8.9-ISA.8.10",
+       "elements": [
+        {
+         "label": "Zerbrecht und erschreckt! Hört hin, alle aus der Ferne!",
+         "ref": "ISA.8.9",
+         "role": "1"
+        },
+        {
+         "label": "Rüstet euch und erschreckt! (zweimal)",
+         "ref": "ISA.8.9",
+         "role": "2"
+        },
+        {
+         "label": "Macht einen Plan: Er wird zunichte",
+         "ref": "ISA.8.10",
+         "role": "3"
+        },
+        {
+         "label": "Redet ein Wort: Es wird nicht zustande kommen",
+         "ref": "ISA.8.10",
+         "role": "4"
+        },
+        {
+         "label": "Denn Gott ist mit uns",
+         "ref": "ISA.8.10",
+         "role": "Grund"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    },
+    "voice": {
+     "speaker": "FIG-GOTT",
+     "addressee": "FIG-JESAJA"
+    }
+   }
+  }
+ ]
 }
