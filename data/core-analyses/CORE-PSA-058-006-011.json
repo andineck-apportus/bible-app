@@ -1,0 +1,164 @@
+{
+ "id": "CORE-PSA-058-006-011",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.58.6-PSA.58.11",
+ "target": "TU-PSA-058-006-011",
+ "core_de": "Der Psalm bittet Gott, den Frevlern die Zähne auszubrechen; zerfliessen sollen sie wie Wasser. Der Gerechte wird sich freuen, wenn er Rache sieht, und die Menschen werden sagen, dass es einen Gott gibt, der auf der Erde richtet.",
+ "gist_de": "Der Psalm bittet Gott, den Frevlern die Zähne auszubrechen; sie sollen zerfliessen wie Wasser. Der Gerechte wird sich freuen, und die Menschen werden sagen, dass es einen Gott gibt, der auf der Erde richtet.",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "der Psalm nennt keinen Sprecher; die Überschrift nennt David",
+  "addressee": "FIG-GOTT"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "poem",
+    "subtype": "Bitte – Bilder – Ankündigung",
+    "range": "PSA.58.6-PSA.58.11",
+    "elements": [
+     {
+      "label": "«Gott, brich ihnen die Zähne im Mund aus! Zerschlage die Gebisse der jungen Löwen, JHWH!»",
+      "ref": "PSA.58.6",
+      "role": "Bitte"
+     },
+     {
+      "label": "Was mit den Frevlern geschehen soll",
+      "ref": "PSA.58.7-PSA.58.8",
+      "role": "Wünsche",
+      "child": "s2"
+     },
+     {
+      "label": "Bevor «eure» Töpfe den Dornstrauch spüren, ob grün oder in Glut, fegt er ihn im Sturm weg",
+      "ref": "PSA.58.9",
+      "role": "Bild"
+     },
+     {
+      "label": "Der Gerechte wird sich freuen, wenn er Rache sieht, und seine Füsse im Blut des Frevlers waschen",
+      "ref": "PSA.58.10",
+      "role": "Ankündigung"
+     },
+     {
+      "label": "Die Menschen werden sagen: «Ja, der Gerechte erhält Frucht; ja, es gibt einen Gott, der auf der Erde richtet!»",
+      "ref": "PSA.58.11",
+      "role": "Ankündigung"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "der Psalm",
+       "to": "FIG-GOTT",
+       "refs": [
+        "PSA.58.6"
+       ]
+      },
+      {
+       "who": "die Menschen",
+       "refs": [
+        "PSA.58.11"
+       ],
+       "note": "Angekündigte Rede."
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "PSA.58.9",
+       "note": "Wer den Dornstrauch wegfegt, sagt der Vers nicht; davor und danach ist von Gott die Rede."
+      }
+     ],
+     "modality": [
+      {
+       "refs": [
+        "PSA.58.6-PSA.58.8"
+       ],
+       "note": "Bitte und Wünsche, kein Bericht."
+      },
+      {
+       "refs": [
+        "PSA.58.10-PSA.58.11"
+       ],
+       "note": "Ankündigung."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "Vergleiche",
+    "range": "PSA.58.7-PSA.58.8",
+    "elements": [
+     {
+      "label": "Zerfliessen wie Wasser, das sich verläuft",
+      "ref": "PSA.58.7",
+      "role": "Vergleich"
+     },
+     {
+      "label": "Pfeile, die einer anlegt, sollen sein, als wären sie stumpf",
+      "ref": "PSA.58.7",
+      "role": "Vergleich"
+     },
+     {
+      "label": "Wie eine Schnecke, die beim Kriechen zerfliesst",
+      "ref": "PSA.58.8",
+      "role": "Vergleich"
+     },
+     {
+      "label": "Wie eine Fehlgeburt, die die Sonne nie gesehen hat",
+      "ref": "PSA.58.8",
+      "role": "Vergleich"
+     }
+    ],
+    "visual": "grid",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.58.6-PSA.58.9",
+   "text_de": "Der Psalm bittet Gott, den Frevlern die Zähne auszubrechen; sie sollen zerfliessen wie Wasser und sein wie eine Schnecke, die zerfliesst.",
+   "reason_de": "Bitte mit einer Reihe von Bildern (Kriterien 1 und 2).",
+   "keywords": [
+    "brich ihnen die Zähne im Mund aus",
+    "Zerfliessen sollen sie wie Wasser"
+   ]
+  },
+  {
+   "reference": "PSA.58.10-PSA.58.11",
+   "text_de": "Der Gerechte wird sich freuen, wenn er Rache sieht; die Menschen werden sagen, dass Gott auf der Erde richtet.",
+   "reason_de": "Ankündigung am Schluss (Kriterien 1 und 3).",
+   "keywords": [
+    "Der Gerechte wird sich freuen",
+    "der auf der Erde richtet"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die stumpfen Pfeile ([[PSA.58.7]]), die Fehlgeburt ([[PSA.58.8]]) und der Dornstrauch ([[PSA.58.9]]) – in der Struktur"
+ ],
+ "persons": [
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.58.6-PSA.58.11",
+   "fingerprint": "e6b5954ada520c1e"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ }
+}
