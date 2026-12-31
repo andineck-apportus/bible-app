@@ -2,6 +2,17 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.69 — 2027-01-01 — Klagelieder übersetzt
+
+- **Klagelieder 1–5 aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 154 Verse in 16 Abschnitten, mit Wortzuordnung, 146 Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Die App zeigt das ganze Buch. Der Auftrag Jeremia 29 bis Klagelieder 5 ist damit abgeschlossen.
+- **Wer redet, bleibt sichtbar:** Einmal klagt eine Stimme über die Stadt, dann die Stadt selbst, ein Mann oder ein «Wir». Was sie über JHWH sagen, steht in den Zusammenfassungen als ihre Rede. Wo der Text nicht sagt, wer redet, bleibt es offen.
+- **Alphabetlieder:** In den Kapiteln 1 bis 4 folgen die Versanfänge dem hebräischen Alphabet. Die Übersetzung ahmt das nicht nach; ein Hinweis beim Kapitel erklärt es, auch die Buchstabenfolge Pe vor Ajin in den Kapiteln 2 bis 4.
+- **Kein Verfasser im hebräischen Text:** Septuaginta (Ausgabe von Swete) und Vulgata haben vor [[LAM.1.1]] eine Einleitung, die Jeremia nennt. Das steht im Entscheid beim Vers, nicht im Lesetext.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 25 Entscheide nennen eine andere Lesart oder Deutung mit Bewertung, 13 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Menschen und Gestalten:** 5 neue Einträge, mit den Kernanalysen verknüpft: der Mann, der Elend gesehen hat, der Gesalbte JHWHs, die Tochter Edom, die Frauen im Hunger Jerusalems, die Propheten und Priester Zions. «Die Tochter Zion» ist um Jeremia, die Klagelieder und vier Einzelstellen ergänzt.
+- **Verweise nachgelesen:** Die Verweise anderer Bücher auf die Klagelieder passen zum übersetzten Text.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu den Klageliedern fehlen noch.
+
 ## v1.68 — 2026-12-31 — Amos übersetzt
 
 - **Amos aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 146 Verse in 25 Abschnitten, mit Wortzuordnung, 173 Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und für das ganze Buch. Die App zeigt das Buch.
