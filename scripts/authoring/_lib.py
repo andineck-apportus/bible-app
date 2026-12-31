@@ -11,6 +11,7 @@ Auszeichnung je Vers (Zielsprache in der Reihenfolge des Übersetzungstexts):
 - ``{n:idiom}``: Zuordnung als Redewendung (kind idiom).
 Der Übersetzungstext entsteht aus der Auszeichnung; so stimmen Text und Wortzuordnung immer überein.
 """
+import datetime
 import hashlib
 import json
 import os
@@ -179,7 +180,7 @@ def write(path, rec, change_de="Inhalt überarbeitet"):
         # Datum und Grund einer Überarbeitung lassen sich für einen Lauf setzen (z. B. Sprachprüfung):
         # BIBLE_REVISION_DATE=2026-10-14 BIBLE_REVISION_REASON="Sprachprüfung: …" python3 scripts/authoring/<werkzeug>.py
         rec["revision_log"] = old.get("revision_log", []) + [{
-            "date": os.environ.get("BIBLE_REVISION_DATE") or rec.get("knowledge", {}).get("asserted_at", ""),
+            "date": os.environ.get("BIBLE_REVISION_DATE") or datetime.date.today().isoformat(),
             "change_de": os.environ.get("BIBLE_REVISION_REASON") or change_de, "previous": prev}]
         rec["knowledge"] = old.get("knowledge", rec.get("knowledge"))
     neu = path.with_name(f".{path.name}.{os.getpid()}")   # unteilbar ersetzen: andere Bearbeiter lesen denselben Ordner

@@ -2,6 +2,15 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.62 — 2026-12-31 — Ein Link zeigt genau seine Stelle
+
+- **Eine geöffnete Stelle gilt, bis ein Mensch scrollt** (Auftrag Andi Neck). Die App unterscheidet jetzt, ob jemand scrollt (Rad, Finger, Taste, Rollbalken) oder ob sich die Seite von selbst verschiebt. Ohne Mensch rückt sie die Stelle wieder an ihren Platz, und die Adresse bleibt.
+- **Ein festes Mass statt zwei vom Bildschirm abhängige.** Kapitel und Vers stehen mit ihrem Titel direkt unter der oberen Leiste. Behoben: Auf Bildschirmen über 1000 Pixel Höhe ging die Adresse beim Weiterlesen ein bis zwei Verse zurück.
+- **Zuerst die Schrift, dann der Text.** Er bricht nach dem Erscheinen nicht mehr neu um. Kommt die Schrift in 1,5 Sekunden nicht, erscheint er ohne sie.
+- **Wer schon liest, bleibt bei seinem Vers,** wenn der Text neu umbricht, in allen Browsern gleich.
+- Ein Link auf einen Vers, den es nicht gibt (`#/GEN/40,99`), öffnet das Kapitel statt den Anfang des Buchs.
+- Die Korrektur aus v1.60 und zwei ältere sind dadurch ersetzt. Die Prüfung «landen» im App-Test stört die Seite absichtlich: späte Schrift, wachsender Inhalt, neuer Umbruch, Scrollen ohne Mensch, vier Bildschirmgrössen.
+
 ## v1.61 — 2026-12-31 — Jeremia 1–28 übersetzt
 
 - **Jeremia 1–28 aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 689 Verse in 114 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel. Die App zeigt Jeremia erst, wenn auch die Kapitel 29–52 übersetzt sind; darum gibt es noch keine Kernanalyse und keine Zusammenfassung für das ganze Buch.
