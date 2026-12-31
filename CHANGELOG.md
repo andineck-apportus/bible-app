@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.55 — 2026-12-31 — Baustein: erste Website umgestellt
+
+- **Die CLS-Website zeigt Bibelstellen mit dem Baustein** statt mit einer eigenen Kopie der Texte.
+- **Hinweise zu fehlenden Versen kürzer:** «Vers 37 steht hier nicht: Er fehlt in den ältesten erhaltenen Handschriften.» statt eines Satzes mit dem Kürzel der griechischen Ausgabe. Das gilt für die Schnittstelle; die App bleibt, wie sie war.
+- **Lädt der Text nicht**, heisst der Link im Fenster «In Level Bible lesen» statt «Anderswo lesen», wenn er dorthin führt.
+
 ## v1.54 — 2026-12-31 — Bibelstellen für andere Programme
 
 - **Textschnittstelle unter `/api/v1/`** (Entscheide Andi Neck): Bibeltext je Kapitel und je Buch, Datum der Fassung je Abschnitt, Hinweise zu Versen, die in den ältesten Handschriften fehlen, Hintergrund und Urtext Wort für Wort, in Hochdeutsch und Züritüütsch. Jede Website darf sie laden; der Vertrag steht in `schema/api-v1.json`, und eine Prüfung vergleicht jeden Vers mit `data/translations/`.

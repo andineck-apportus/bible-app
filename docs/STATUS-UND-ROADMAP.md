@@ -6,7 +6,7 @@ Bedienung, Merkverse und Offline-Fassung zurückkommen. Angaben weiter unten zu 
 
 ## Bibelstellen für andere Programme (v1.54, 2026-12-31)
 Texte unter `/api/v1/` und ein Skript zum Einbinden sind da ([SCHNITTSTELLE.md](SCHNITTSTELLE.md)). Noch zu tun:
-- **CLS-Website** auf den Baustein umstellen und **Zakkai** mit der Schnittstelle vergleichen lassen, je als eigene Aufgabe in deren Repo; die Schritte stehen in der Anleitung.
+- **Zakkai** beim Testen mit der Schnittstelle vergleichen lassen, als eigene Aufgabe in dessen Repo; die Schritte stehen in der Anleitung. Die CLS-Website ist umgestellt (v1.55).
 - **App:** Eine frisch geöffnete Adresse wie `#/GEN/1,31` springt manchmal zum Vers davor, weil das Nachladen der Schrift den Sprung verwirft (`track()` in `app/lesefluss/seite.js`; gemeldet aus dem CLS-Projekt). Das betrifft auch die Links des Bausteins zu mehreren Versen.
 - **Prüfung** des Fensters auf echten Geräten und mit Bildschirmlesern.
 
