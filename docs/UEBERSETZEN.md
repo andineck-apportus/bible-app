@@ -113,6 +113,7 @@ Die Urtexte haben keine Anführungszeichen; sie sind eine Entscheidung der Über
 
 **Altes Testament**
 - Der Gottesname steht als JHWH, in beiden Sprachen. אֲדֹנָי «Herr», אֱלֹהִים «Gott».
+- Für andere Programme, die «der HERR» zeigen, bekommt jeder hochdeutsche Vers mit JHWH beim Abschliessen den Fall eingetragen: `python3 scripts/gottesname.py offen <BUCH>` ([SCHNITTSTELLE.md](SCHNITTSTELLE.md)). Am Lesetext ändert das nichts.
 - Die Erzählform (wajjiqtol) steht im Präteritum. Das einleitende «und» wird in der Regel wiedergegeben («und», «da», «so», «aber»); Weglassen ist die Ausnahme, mit Vermerk in der Wortzuordnung.
 - Das Objektzeichen אֵת und einleitendes לֵאמֹר werden nicht übersetzt; das Werkzeug vermerkt es.
 - Gelesene Form (Qere) im Text, geschriebene Form (Ketiv) im Entscheid, wenn sie den Sinn ändert.

@@ -38,6 +38,7 @@ import sys
 ROOT = pathlib.Path(__import__("os").environ.get("BIBLE_APP_ROOT") or pathlib.Path(__file__).resolve().parents[1])
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import refs  # noqa: E402
+import gottesname  # noqa: E402
 import localizations  # noqa: E402
 import prose_refs  # noqa: E402
 import versbestand  # noqa: E402
@@ -292,6 +293,10 @@ def main():
                 for f in ("source_ref", "standard_ref"):
                     if f in e:
                         check_ref(rel, f"entries[{i}].{f}", e[f]); ref_count += 1
+        if r.get("type") == "divine_name_cases":
+            errors += [f"{rel}: {e}" for e in gottesname.pruefe(r)]
+            for ref in r.get("cases") or {}:
+                check_ref(rel, f"cases[{ref}]", ref); ref_count += 1
         if r.get("type") == "verse_numbering_map":
             # Zählung alter Übersetzungen (scripts/zaehlung.py): jedes Ziel gibt es in der Navigation
             for b, e in (r.get("books") or {}).items():
@@ -648,6 +653,10 @@ def main():
     # Anführungszeichen der wörtlichen Rede, je Buch über Kapitelgrenzen (docs/UEBERSETZEN.md, «Wörtliche Rede»)
     import rede  # noqa: E402
     errors += [f"Wörtliche Rede: {e}" for e in rede.pruefe(rede.texte(ROOT), rede.kapitelzahl(ROOT))]
+
+    # «der HERR» statt JHWH für die Schnittstelle (docs/SCHNITTSTELLE.md): fehlt der Fall, liefert sie für den Vers nur JHWH
+    if offen_ := gottesname.alle(gottesname.texte(), gottesname.lade())[1]:
+        warnings.append(f"{len(offen_)} Verse ohne geltenden Fall für «der HERR» ({' '.join(sorted({r[:3] for r in offen_}))}); ansehen und eintragen: python3 scripts/gottesname.py offen")
 
     # Fassungen der eigenen Übersetzungen (docs/VERSIONIERUNG.md): jede frühere Fassung ist aus data/versions/ herstellbar
     import fassungen  # noqa: E402

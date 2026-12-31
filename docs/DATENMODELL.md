@@ -91,6 +91,9 @@ Ausgabe: `build/bible/` (`index.html` und Pakete als `.json.gz`, deterministisch
 
 **Zählung der alten Übersetzungen (`verse_numbering_map`, neuer Typ, Schema v0.14; nichts zu migrieren).** `data/versification/NAV-<TEXT>.json` und `data-nc/versification/NAV-PESH.json` ordnen die Verse von Septuaginta (Swete), Vulgata, Peschitta und koptischen Texten der Navigationszählung zu. `books.<BUCH>.map` nennt nur Verse, die abweichen: Vers der Ausgabe → Liste der Navigationsverse, leer bei Zusätzen ohne Gegenstück. `by_content` (nach dem Inhalt statt nach der Regel), `by_hand` (von Hand am Text bestimmt, Grund in `notes_de`) und `uncertain` (Regel und Inhalt widersprechen sich, es gilt die Regel) legen die Herkunft offen. Die Texte selbst behalten die Zählung ihrer Quelle. Werkzeug `scripts/zaehlung.py`; Abfrage im Code mit `navigation(text, buch, vers)`.
 
+## Fall des Gottesnamens (`divine_name_cases`, seit v1.53)
+**Neuer Typ, Schema v0.15; nichts zu migrieren.** `data/divine-names/DNAME-DE-<BUCH>.json` nennt unter `cases` je hochdeutschem Vers mit JHWH die Prüfsumme des Verses (CRC-32) und je Vorkommen den Fall: N der HERR, G des HERRN, D dem HERRN, A den HERRN, V Anrede. Daraus macht die Schnittstelle für andere Programme «der HERR» ([SCHNITTSTELLE.md](SCHNITTSTELLE.md)); der Lesetext schreibt immer JHWH. Passt die Prüfsumme nicht mehr, gilt der Eintrag nicht; der Validator meldet solche Verse als WARN. Pflegen nur mit `scripts/gottesname.py`.
+
 ## Strittige Stellen des Alten Testaments (seit v1.15)
 Übersetzungen aus dem Hebräischen nach `PROC-UEBERSETZUNG@1.4` beurteilen jeden Eintrag des UBS-Berichts (`data/textual-decisions/`) in ihrem Abschnitt:
 
