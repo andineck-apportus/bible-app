@@ -10,15 +10,15 @@
  "gist_de": "Jeremia nimmt den Becher mit dem Wein des Grimms aus JHWHs Hand und gibt allen Nationen zu trinken, von Jerusalem und den Städten Judas bis zu allen Königreichen der Erde. Der König von Scheschach wird nach ihnen trinken.",
  "mode": "prophecy",
  "voice": {
-  "speaker": "Jeremia, der selbst erzählt («zu mir»)"
+  "speaker": "FIG-JEREMIA"
  },
  "structure": {
   "root": "s1",
   "units": [
    {
     "id": "s1",
-    "pattern": "sign_act",
-    "subtype": "Auftrag – Deutung – Ausführung",
+    "pattern": "sequence",
+    "subtype": "Auftrag – Ankündigung – Ausführung",
     "range": "JER.25.15-JER.25.26",
     "elements": [
      {
@@ -29,7 +29,7 @@
      {
       "label": "Sie werden trinken und taumeln und sich wie Wahnsinnige aufführen vor dem Schwert, das JHWH unter sie schickt",
       "ref": "JER.25.16",
-      "role": "Deutung"
+      "role": "Ankündigung"
      },
      {
       "label": "Jeremia nimmt den Becher und gibt allen Nationen zu trinken",
@@ -199,11 +199,166 @@
   "first_asserted_at": "2026-12-31",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Auftrag und die ganze Reihe der Nationen (25,18–26) Glied um Glied am Text geprüft; ob Jeremia es in einer Vision erlebt oder als Zeichen vollzieht, bleibt offen; Scheschach als Deckname steht nur als Deutung.",
+  "changes_de": [
+   "Sprecher: Jeremia, der selbst erzählt.",
+   "Struktur: Baumuster «Zeichenhandlung» → «Ablauf», weil der Text offenlässt, ob es ein Zeichen oder eine Vision ist; Rolle von 25,16 «Deutung» → «Ankündigung»."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sign_act",
+       "subtype": "Auftrag – Deutung – Ausführung",
+       "range": "JER.25.15-JER.25.26",
+       "elements": [
+        {
+         "label": "«Nimm diesen Becher mit dem Wein des Grimms aus meiner Hand und gib ihn allen Nationen zu trinken»",
+         "ref": "JER.25.15",
+         "role": "Auftrag"
+        },
+        {
+         "label": "Sie werden trinken und taumeln und sich wie Wahnsinnige aufführen vor dem Schwert, das JHWH unter sie schickt",
+         "ref": "JER.25.16",
+         "role": "Deutung"
+        },
+        {
+         "label": "Jeremia nimmt den Becher und gibt allen Nationen zu trinken",
+         "ref": "JER.25.17-JER.25.26",
+         "role": "Ausführung",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-GOTT",
+          "to": "FIG-JEREMIA",
+          "refs": [
+           "JER.25.15-JER.25.16"
+          ]
+         },
+         {
+          "who": "Jeremia, der selbst erzählt («zu mir»)",
+          "refs": [
+           "JER.25.17-JER.25.26"
+          ]
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "JER.25.17",
+          "note": "Ob Jeremia es in einer Vision erlebt oder als Zeichen vollzieht, sagt der Text nicht."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "PSA.75.8",
+          "kind": "gleiches Bild",
+          "note": "Auch dort ist ein Becher mit Wein in der Hand JHWHs."
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "JER.25.15",
+          "note": "In der Septuaginta (Ausgabe von Swete) steht dieser Abschnitt an anderer Stelle: Mit diesem Vers beginnt dort Kapitel 32."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Wer trinken muss, der Reihe nach",
+       "range": "JER.25.18-JER.25.26",
+       "elements": [
+        {
+         "label": "Jerusalem, die Städte Judas, seine Könige und Fürsten → zu Trümmern, zum Entsetzen, zum Gespött und zum Fluch, so wie es heute ist",
+         "ref": "JER.25.18",
+         "role": "Juda"
+        },
+        {
+         "label": "Der Pharao, der König von Ägypten, seine Knechte, seine Beamten und sein ganzes Volk",
+         "ref": "JER.25.19",
+         "role": "Ägypten"
+        },
+        {
+         "label": "Das Völkergemisch, die Könige von Uz, die Könige der Philister: Aschkelon, Gaza, Ekron und der Rest von Aschdod",
+         "ref": "JER.25.20",
+         "role": "Uz und Philister"
+        },
+        {
+         "label": "Edom, Moab und die Ammoniter",
+         "ref": "JER.25.21",
+         "role": "Nachbarn"
+        },
+        {
+         "label": "Die Könige von Tyrus, von Sidon und der Küste auf der anderen Seite des Meeres",
+         "ref": "JER.25.22",
+         "role": "Küste"
+        },
+        {
+         "label": "Dedan, Tema, Bus und alle mit gestutztem Haar an der Schläfe; die Könige von Arabien und die Könige des Völkergemischs in der Wüste",
+         "ref": "JER.25.23-JER.25.24",
+         "role": "Wüste"
+        },
+        {
+         "label": "Die Könige von Simri, von Elam und von Medien",
+         "ref": "JER.25.25",
+         "role": "Simri, Elam, Medien"
+        },
+        {
+         "label": "Alle Könige des Nordens, die nahen und die fernen, und alle Königreiche der Erde",
+         "ref": "JER.25.26",
+         "role": "Norden und ganze Erde"
+        },
+        {
+         "label": "Der König von Scheschach, nach ihnen",
+         "ref": "JER.25.26",
+         "role": "Zuletzt"
+        }
+       ],
+       "features": {
+        "wordplay": [
+         {
+          "ref": "JER.25.26",
+          "word": "Scheschach",
+          "note": "Wohl ein Deckname für Babylon: Tauscht man im hebräischen Alphabet den ersten Buchstaben mit dem letzten und so weiter, wird aus «Babel» «Scheschach». In [[JER.51.41]] stehen beide Namen nebeneinander."
+         }
+        ],
+        "chronology": [
+         {
+          "ref": "JER.25.18",
+          "note": "«so wie es heute ist» blickt auf Jerusalem in Trümmern; welcher Tag gemeint ist, sagt der Text nicht."
+         }
+        ],
+        "text_forms": [
+         {
+          "ref": "JER.25.26",
+          "note": "In der Septuaginta (Ausgabe von Swete) fehlt der Satz über Scheschach."
+         }
+        ]
+       },
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    },
+    "voice": {
+     "speaker": "Jeremia, der selbst erzählt («zu mir»)"
+    },
     "omitted_de": [
      "Die Städte der Philister, Aschkelon, Gaza, Ekron und der Rest von Aschdod ([[JER.25.20]]) – nur in der Struktur",
      "Die mit gestutztem Haar an der Schläfe ([[JER.25.23]]) und die Könige des Völkergemischs in der Wüste ([[JER.25.24]]) – nur in der Struktur"
