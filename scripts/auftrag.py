@@ -69,6 +69,26 @@ BESONDERES = {
     "NEH": ["[[NEH.7.68]] steht als «[–]» (docs/VERSBESTAND.md): in scripts/versbestand.py unter AT als \"luecke\" eintragen; der Hinweistext der App dazu (fehltHtml in app/lesefluss/seite.js) spricht bisher nur vom griechischen Text und braucht eine Fassung für das Alte Testament. Hebräische Zählung beachten."],
     "GEN": ["1. Mose 1–27 ist fertig: Grundentscheide, Formeln und Namensformen in buch.json gelten auch für 28–50. Das Leitwort «Das ist die Geschichte von» (Kernanalyse zu Kapitel 25) mit den Stellen in 36 und 37 ergänzen.",
             "Zitate aus Genesis im Neuen Testament (z. B. [[GEN.1.27]] in [[MRK.10.6]], [[GEN.2.24]] in [[MRK.10.7]]) nachschlagen: gleicher Wortlaut, wo der Urtext dasselbe sagt."],
+    "JER": ["Jeremia ist auf zwei Aufträge verteilt (1–28; 29–52 mit Klagelieder). Der erste legt Leitbegriffe, Formeln und Namen in buch.json fest, der zweite übernimmt sie unverändert.",
+            "Gleicher Wortlaut (`python3 scripts/parallelen.py JER --liste` zeigt alle Stellen): Kapitel 52 mit [[2KI.24.18]]–[[2KI.25.30]]; [[JER.39.1]]–[[JER.39.10]] mit Kapitel 52 und 2. Könige 25; [[JER.40.8]]–[[JER.40.9]] mit "
+            "[[2KI.25.23]]–[[2KI.25.24]]; [[JER.49.14]]–[[JER.49.16]] mit [[OBA.1.1]]–[[OBA.1.4]]; [[JER.48.29]]–[[JER.48.33]] mit [[ISA.16.6]]–[[ISA.16.10]]; [[JER.48.43]] mit [[ISA.24.17]]. Im Buch selbst: "
+            "[[JER.6.13]]–[[JER.6.15]] und [[JER.8.10]]–[[JER.8.12]]; [[JER.6.22]]–[[JER.6.24]] und [[JER.50.41]]–[[JER.50.43]]; [[JER.10.12]]–[[JER.10.16]] und [[JER.51.15]]–[[JER.51.19]]; [[JER.23.19]] und [[JER.30.23]]; "
+            "[[JER.49.19]]–[[JER.49.21]] und [[JER.50.44]]–[[JER.50.46]]. Unterschiede des Urtexts nicht ausgleichen. Ist Jesaja noch nicht auf main, den Zweig uebersetzung/ISA.1-ISA.66 lesen.",
+            "[[JER.10.11]] ist aramäisch. Verweise aus fertigen Büchern prüfen: [[JER.25.11]] und [[JER.29.10]] in [[2CH.36.21]], Anklänge an Jeremia 20 in Hiob (docs/STATUS-UND-ROADMAP.md)."],
+    "LAM": ["Kapitel 1–4 sind Alphabetlieder: gleich behandeln wie die Alphabetpsalmen und [[PRO.31.10]]–[[PRO.31.31]] (buch.json der Psalmen und der Sprüche)."],
+    "EZK": ["Vor dem ersten Paket in buch.json festlegen: die Formel, mit der JHWHs Wort an Ezechiel geschieht (sie kehrt fast in jedem Kapitel wieder, vgl. [[JER.1.4]], [[ZEC.4.8]]), «erkennen, dass ich JHWH bin», die Anrede בֶּן־אָדָם, "
+            "אֲדֹנָי יהוה, כְּבוֹד יהוה, גִּלּוּלִים, dazu Masse und Bauteile in Kapitel 40–48, abgestimmt mit 2. Mose 25–40 und 1. Könige 6–7.",
+            "Gleicher Wortlaut im Buch: Kapitel 1 und 10; [[EZK.3.17]]–[[EZK.3.19]] und [[EZK.33.7]]–[[EZK.33.9]]; [[EZK.18.26]]–[[EZK.18.29]] und [[EZK.33.13]]–[[EZK.33.20]]; [[EZK.45.24]] und [[EZK.46.5]]–[[EZK.46.11]]. "
+            "Dazu [[EZK.45.21]] mit [[NUM.28.16]]–[[NUM.28.17]] und [[EZK.20.12]] mit [[EXO.31.13]]. Name des Buchs in Hochdeutsch und Mundart: Hesekiel, Kürzel Hes."],
+    "DAN": ["[[DAN.2.4]] (zweite Hälfte) bis [[DAN.7.28]] ist aramäisch: Titel, Formeln und Verwaltungswörter mit den aramäischen Teilen von Esra abstimmen (EZR/buch.json). [[DAN.9.2]] nimmt Jeremia auf ([[JER.25.11]], [[JER.29.10]]); "
+            "ist Jeremia noch nicht auf main, den Zweig lesen."],
+    "JOL": ["Gleicher Wortlaut: [[JOL.1.15]] mit [[ISA.13.6]], [[JOL.3.16]] mit [[AMO.1.2]]."],
+    "AMO": ["Kehrverse in Kapitel 1 und 2 überall gleich wiedergeben; [[AMO.1.4]]–[[AMO.1.10]] mit [[JER.49.27]]."],
+    "MIC": ["[[MIC.4.1]]–[[MIC.4.3]] hat fast denselben Text wie [[ISA.2.2]]–[[ISA.2.4]]: Wortlaut aus Jesaja übernehmen, die Unterschiede des hebräischen Texts sichtbar lassen und beim Vers nennen. Ist Jesaja noch nicht auf main, den Zweig "
+            "uebersetzung/ISA.1-ISA.66 lesen. [[MIC.3.12]] wird in [[JER.26.18]] angeführt."],
+    "NAM": ["[[NAM.1.15]] mit [[ISA.52.7]] vergleichen."],
+    "HAB": ["[[HAB.3.19]] mit [[2SA.22.34]] und Psalm 18 vergleichen."],
+    "ZEP": ["[[ZEP.2.15]] mit [[ISA.47.8]] vergleichen."],
 }
 
 
@@ -164,13 +184,14 @@ def zweige():
 
 
 # Bücher, die über weite Strecken den Wortlaut eines anderen Buchs haben: erst, wenn dieses auf main ist, damit Gleiches gleich übersetzt wird.
-NACH = {"1CH": ("1SA", "2SA"), "2CH": ("1KI", "2KI")}
+# Klagelieder ist klein und wird mit dem zweiten Teil von Jeremia gebündelt; ohne diesen Eintrag würde es allein vergeben, solange Jeremia 1–28 läuft.
+NACH = {"1CH": ("1SA", "2SA"), "2CH": ("1KI", "2KI"), "LAM": ("JER",)}
 
 
 def wartet(kapitel):
     """Bücher, auf die ein Auftrag noch wartet (NACH)."""
     da = uebersetzt()
-    return [v for b in dict.fromkeys(b for b, _ in kapitel) for v in NACH.get(b, ()) if any((v, c) not in da for c in range(1, KAPITEL[v] + 1))]
+    return [v for b in dict.fromkeys(b for b, _ in kapitel) for v in NACH.get(b, ()) if any((v, c) not in da and (v, c) not in kapitel for c in range(1, KAPITEL[v] + 1))]
 
 
 def auftraege(testament, belegt):
@@ -179,8 +200,8 @@ def auftraege(testament, belegt):
     for b in ORDNUNG:
         if (b in ot_books.TAGS) != (testament == "at"):
             continue
-        if any(x == b for x, _ in belegt):
-            continue   # der zweite Teil eines Buchs folgt erst, wenn der erste auf main ist: gemeinsame buch.json, gleiche Leitbegriffe
+        if any(x == b or x in NACH.get(b, ()) for x, _ in belegt):
+            continue   # der zweite Teil eines Buchs folgt erst, wenn der erste auf main ist: gemeinsame buch.json, gleiche Leitbegriffe; ebenso Bücher nach NACH
         offen = [c for c in range(1, KAPITEL[b] + 1) if (b, c) not in uebersetzt()]
         if not offen:
             continue
@@ -565,6 +586,10 @@ def main():
                 print(f"Angefangen: {b} {teil[0]}–{teil[-1]} von {KAPITEL[b]}")
         for k, (wann, fertige) in offen.items():
             print(f"Reserviert: {k} – {len(fertige)} von {len(bereich(k))} Kapiteln auf dem Zweig {ZWEIG}{k}, letzter Stand {wann}")
+        laeuft = {b for b, _ in belegt}
+        rest = [(b, c) for b in ORDNUNG if laeuft & {b, *NACH.get(b, ())} for c in range(1, KAPITEL[b] + 1) if (b, c) not in da and (b, c) not in belegt]
+        if rest:
+            print("Folgt erst, wenn der reservierte Teil auf main ist: " + ", ".join(name([(b, c) for c in cs]) for b, cs in je_buch(rest).items()))
         for t in ("at", "nt"):
             L = auftraege(t, belegt)
             print(f"Offen {t.upper()}: {len(L)} Aufträge, {zahl(sum(woerter(x) for x in L))} Wörter: " + ", ".join(name(x) + (f" (wartet auf {', '.join(wartet(x))})" if wartet(x) else "") for x in L))
