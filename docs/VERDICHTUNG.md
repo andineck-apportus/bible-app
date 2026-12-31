@@ -246,6 +246,11 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
   Nennt der Text Gott nicht (Ester), ergänzt ihn auch der Kurzsatz nicht; ein vermuteter Bezug ([[EST.4.14]]) steht als Deutung mit Hinweis.
 - Einzelne Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung (Regel 8). Grusslisten nennen im Abschnitt alle Namen in Gruppen,
   im Kapitel nur die ersten.
+- Offene Rede bei den Propheten (aus Joel, Amos und Nahum, 2027-01-01): Nennt der Text den Sprecher oder die Angeredeten nicht, nennt ihn auch die Zusammenfassung
+  nicht; `voice` beschreibt dann in einem Satz, was der Text zeigt («sonst nennt der Text keinen Sprecher»), und gibt bei einem Wechsel die Verse an. Ein «du», «ihr»
+  oder «sie» ohne genannten Bezug steht in der Rede selbst («Ich habe dich niedergedrückt», [[NAM.1.12]]), nicht als Satzglied («ein «du» hat JHWH niedergedrückt»),
+  weil Werfall und Wenfall gleich lauten. Eine Aufforderung, die kaum ernst gemeint ist ([[AMO.4.4]]), steht wörtlich in Anführungszeichen.
+- `omitted_de` nennt die Ebene, auf der das Weggelassene wirklich steht (Abschnitt, Kapitel oder nur Aufbau). Wird eine Zusammenfassung gekürzt, wird die Angabe nachgeführt.
 
 ## Umfang je Ebene
 
