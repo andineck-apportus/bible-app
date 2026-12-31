@@ -163,6 +163,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
    spielt. Ist der Ort dort nicht genannt, aber aus dem Kapitel klar, vermerkt die Struktur, woraus er erschlossen ist.
    Orte, die nur angekündigt oder in einer Rede genannt sind, zählen nicht ([[1SA.10.3-1SA.10.8]]).
    Ein Eintrag wird nur verknüpft, wenn er denselben Ort meint wie der Text: «Berg Paran» ([[HAB.3.3]]) ist nicht die Wüste Paran.
+   Bei Sprüchen über Völker steht das Volk in `persons`; eine Stadt steht in `places` nur, wenn der Spruch ihr als Ganzes gilt
+   (Ninive in [[ZEP.2.13-ZEP.2.15]], nicht die Städte der Philister in [[AMO.1.6-AMO.1.8]] und [[ZEP.2.4]]).
 26. **Zweimal erzählt, einmal gezählt** (2026-12-28, aus Richter 20). Erzählt der Text dasselbe Ereignis zweimal, zuerst kurz und
    dann genauer, sagt die Zusammenfassung das ausdrücklich ([[JDG.20.29-JDG.20.48]]). Zahlen und Taten stehen nur einmal;
    abweichende Zahlen bleiben beide stehen und werden nicht ausgeglichen. Was doppelt vorkommt, steht in `omitted_de`.
