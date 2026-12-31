@@ -150,7 +150,7 @@
       "role": "Frauen"
      },
      {
-      "label": "Fürsten sind durch ihre Hand aufgehängt worden, Älteste hat man nicht geehrt",
+      "label": "Fürsten sind «durch ihre Hand» aufgehängt worden; Älteste hat man nicht geehrt",
       "ref": "LAM.5.12",
       "role": "Fürsten und Älteste"
      },
@@ -165,7 +165,14 @@
       "role": "Leben der Stadt"
      }
     ],
-    "features": {},
+    "features": {
+     "interpretation": [
+      {
+       "ref": "LAM.5.12",
+       "note": "Wessen Hand gemeint ist, sagt der Text nicht ausdrücklich; wohl die der Feinde."
+      }
+     ]
+    },
     "visual": "grid",
     "basis": "text"
    }
@@ -203,7 +210,7 @@
   }
  ],
  "omitted_de": [
-  "«wie man uns verhöhnt» (5,1), «unsere Mütter sind wie Witwen» (5,3), «niemand ist da, der uns aus ihrer Hand reisst» (5,8), die Ältesten, die dem Tor fernbleiben, und das Saitenspiel (5,14), der Tanz (5,15): nur im Aufbau"
+  "«wie man uns verhöhnt» (5,1), die Häuser (5,2), «unsere Mütter sind wie Witwen» (5,3), die fehlende Ruhe (5,5), «niemand ist da, der uns aus ihrer Hand reisst» (5,8), die Ältesten, die dem Tor fernbleiben, und das Saitenspiel (5,14), der Tanz (5,15): nur im Aufbau"
  ],
  "persons": [
   "FIG-GOTT"
@@ -218,9 +225,188 @@
    "fingerprint": "5d6c6202a0d6ae62"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2027-01-01: Überarbeitet.",
  "knowledge": {
-  "asserted_at": "2026-12-31",
+  "asserted_at": "2027-01-01",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2027-01-01",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Bitte, Reihe der Nöte, Trauer und Bekenntnis am Text 5,1–18 geprüft; Hiob 19,9, Psalm 79,4, Jeremia 31,29 und Hesekiel 18,2 nachgeschlagen. Weggelassenes mit Struktur und Zusammenfassung verglichen. Zusammenfassung Hochdeutsch und Züritüütsch in einem eigenen Durchgang gelesen.",
+  "changes_de": [
+   "Aufbau: In 5,12 war unklar, wessen Hand gemeint ist; «durch ihre Hand» steht jetzt als Zitat, und ein Hinweis nennt die Stelle offen.",
+   "Weggelassenes: die Häuser (5,2) und die fehlende Ruhe (5,5) ergänzt."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2027-01-01",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "omitted_de": [
+     "«wie man uns verhöhnt» (5,1), «unsere Mütter sind wie Witwen» (5,3), «niemand ist da, der uns aus ihrer Hand reisst» (5,8), die Ältesten, die dem Tor fernbleiben, und das Saitenspiel (5,14), der Tanz (5,15): nur im Aufbau"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "poem",
+       "subtype": "Bitte – was geschehen ist – Trauer und Bekenntnis – der Berg Zion",
+       "range": "LAM.5.1-LAM.5.18",
+       "elements": [
+        {
+         "label": "JHWH soll daran denken, was den Betenden geschehen ist, und sehen, wie man sie verhöhnt",
+         "ref": "LAM.5.1",
+         "role": "Bitte"
+        },
+        {
+         "label": "Was ihnen geschehen ist",
+         "ref": "LAM.5.2-LAM.5.14",
+         "role": "Klage",
+         "child": "s2"
+        },
+        {
+         "label": "Die Freude ihres Herzens hat aufgehört, ihr Tanz ist in Trauer verwandelt",
+         "ref": "LAM.5.15",
+         "role": "Trauer"
+        },
+        {
+         "label": "Gefallen ist die Krone von ihrem Kopf; «Weh uns doch! Denn wir haben gesündigt.»",
+         "ref": "LAM.5.16",
+         "role": "Bekenntnis"
+        },
+        {
+         "label": "Darum ist ihr Herz krank geworden, und ihre Augen sind dunkel geworden wegen des Berges Zion, der verwüstet ist; Füchse streifen auf ihm umher",
+         "ref": "LAM.5.17-LAM.5.18",
+         "role": "Trauer um Zion"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "die Betenden («wir»); wer sie sind, sagt der Text nicht",
+          "to": "FIG-GOTT",
+          "ref": "LAM.5.1-LAM.5.18"
+         }
+        ],
+        "modality": [
+         {
+          "kind": "Bitte",
+          "ref": "LAM.5.1"
+         },
+         {
+          "kind": "Bekenntnis",
+          "ref": "LAM.5.16"
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "gesündigt",
+          "refs": [
+           "LAM.5.7",
+           "LAM.5.16"
+          ],
+          "role": "zuerst von den Vorfahren, dann von den Betenden selbst; im Hebräischen dasselbe Verb"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "PSA.79.4",
+          "kind": "ähnliche Klage",
+          "note": "Auch dort klagen Betende über den Hohn, der sie trifft."
+         },
+         {
+          "ref": "JER.31.29",
+          "kind": "gleiches Thema",
+          "note": "Dort steht das Sprichwort von den Vätern und den Söhnen; vergleiche [[LAM.5.7]] und [[EZK.18.2]]."
+         },
+         {
+          "ref": "JOB.19.9",
+          "kind": "gleiches Bild",
+          "note": "Auch Hiob klagt, dass ihm die Krone vom Kopf genommen ist."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "Was den Betenden geschehen ist",
+       "range": "LAM.5.2-LAM.5.14",
+       "elements": [
+        {
+         "label": "Ihr Erbteil ist Fremden zugefallen, ihre Häuser Ausländern",
+         "ref": "LAM.5.2",
+         "role": "Erbteil und Häuser"
+        },
+        {
+         "label": "Sie sind Waisen geworden und haben keinen Vater; ihre Mütter sind wie Witwen",
+         "ref": "LAM.5.3",
+         "role": "Familien"
+        },
+        {
+         "label": "Ihr Wasser trinken sie für Geld, ihr Holz bekommen sie gegen Bezahlung",
+         "ref": "LAM.5.4",
+         "role": "Wasser und Holz"
+        },
+        {
+         "label": "Die Verfolger sitzen ihnen im Nacken; keine Ruhe wird ihnen gegönnt",
+         "ref": "LAM.5.5",
+         "role": "Verfolger"
+        },
+        {
+         "label": "Ägypten und Assyrien haben sie die Hand gegeben, um genug Brot zu haben",
+         "ref": "LAM.5.6",
+         "role": "Brot aus der Fremde"
+        },
+        {
+         "label": "Die Vorfahren haben gesündigt und sind nicht mehr da; die Betenden tragen deren Schuld",
+         "ref": "LAM.5.7",
+         "role": "Schuld der Vorfahren"
+        },
+        {
+         "label": "Sklaven herrschen über sie; niemand reisst sie aus deren Hand",
+         "ref": "LAM.5.8",
+         "role": "Herrschaft"
+        },
+        {
+         "label": "Unter Lebensgefahr holen sie ihr Brot; ihre Haut glüht vor der Glut des Hungers",
+         "ref": "LAM.5.9-LAM.5.10",
+         "role": "Hunger"
+        },
+        {
+         "label": "Frauen hat man in Zion Gewalt angetan, Jungfrauen in den Städten Judas",
+         "ref": "LAM.5.11",
+         "role": "Frauen"
+        },
+        {
+         "label": "Fürsten sind durch ihre Hand aufgehängt worden, Älteste hat man nicht geehrt",
+         "ref": "LAM.5.12",
+         "role": "Fürsten und Älteste"
+        },
+        {
+         "label": "Junge Männer haben die Handmühle getragen, Burschen sind unter dem Holz gestolpert",
+         "ref": "LAM.5.13",
+         "role": "Junge Männer"
+        },
+        {
+         "label": "Die Ältesten bleiben dem Tor fern, die jungen Männer ihrem Saitenspiel",
+         "ref": "LAM.5.14",
+         "role": "Leben der Stadt"
+        }
+       ],
+       "features": {},
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
