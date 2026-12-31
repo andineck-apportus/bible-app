@@ -140,7 +140,8 @@ def abgleich(ref, r, lang):
             continue
         links = lambda w, ab: {tuple(x - ab for x in k): " ".join(z) for k, z in w.items() if k and ab <= k[0] and k[-1] < ab + n}
         h, d = links(hier, i), links(dort, j)
-        anders = sorted({x for k in set(h) | set(d) if h.get(k, "").lower() != d.get(k, "").lower() for x in k})
+        rand = {x - ab for w, ab in ((hier, i), (dort, j)) for k in w if k and not (ab <= k[0] and k[-1] < ab + n) for x in k}   # mit anderen Wörtern zusammen übersetzt
+        anders = sorted({x for k in set(h) | set(d) if h.get(k, "").lower() != d.get(k, "").lower() for x in k} - rand)
         while anders:   # zusammenhängende Wörter in einer Zeile
             z = [anders.pop(0)]
             while anders and anders[0] == z[-1] + 1:
