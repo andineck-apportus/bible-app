@@ -299,7 +299,7 @@ DEC_DE = [
  ("MAT.21.15", "die Kinder", "interpretive", "τοὺς παῖδας", None, ["die Knaben", "die Jungen"],
   "παῖς ist ein Kind, oft ein Knabe; das Wort kann auch Diener bedeuten. Hier im Zusammenhang mit [[MAT.21.16]] Kinder."),
  ("MAT.21.16", "Lob", "literal", "αἶνον", None, None,
-  "Wörtlich nach der Septuaginta von [[PSA.8.2]]; der hebräische Text hat dort «Macht, Bollwerk»."),
+  "Wörtlich nach der Septuaginta von [[PSA.8.2]]; der hebräische Text hat dort «Stärke»."),
  ("MAT.21.19", "verdorrte auf der Stelle", "literal", "ἐξηράνθη παραχρῆμα", None, ["verdorrte sofort"],
   "Bei Matthäus verdorrt der Baum sofort; in [[MRK.11.20]] sehen die Jünger ihn erst am nächsten Morgen verdorrt."),
  ("MAT.21.21", "Glauben", "literal", "πίστιν", None, ["Vertrauen"],
