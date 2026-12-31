@@ -130,7 +130,7 @@ Seit v0.6 sind die Typnamen kanonisch in `snake_case` (`study`, `text_unit`); da
 - `world` (Menschen, Gruppen, Wesen): `person` = Kennung in `app/lesefluss/welt/personen.txt` (Familie, Zeit, Ort) oder eigene Angaben zu Geschlecht, Zeit und erster Stelle.
 - `geo` (Orte): Name in `app/lesefluss/welt/ortsdaten.json` (OpenBible.info, CC BY 4.0). Fehlt er, ist die Lage nicht bekannt, und das steht im Text.
 
-`being` ist neu (v1.36): Engel, Tiere und Gestalten einer Vision, Götter der Völker. Rein additiv, nichts zu migrieren.
+`being` ist neu (v1.36): Engel, Tiere und Gestalten einer Vision, Götter der Völker. Rein additiv, nichts zu migrieren. Auch Personifikationen wie Frau Weisheit sind `being` (v1.58). Einzelne Menschen (`person`) haben immer ein Geschlecht, denn die App zeigt es als Zeichen; `figuren.py` prüft es.
 
 **Wer einen Eintrag bekommt:**
 1. Jeder Mensch, der handelt, spricht oder von dem einzeln erzählt wird, auch ohne Namen (die Tochter des Pharaos). Im Neuen Testament dazu jeder namentlich genannte Zeitgenosse.
