@@ -2,6 +2,17 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.55 — 2026-12-31 — 2. Chronik und Esra übersetzt
+
+- **2. Chronik und Esra ganz aus dem Hebräischen und Aramäischen übersetzt**, in Hochdeutsch und Züritüütsch: 1102 Verse in 153 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für beide ganzen Bücher. Es sind das sechsundvierzigste und siebenundvierzigste ganze Buch in der App; damit sind alle Geschichtsbücher von Josua bis Ester übersetzt.
+- **Unterschiede zu Könige bleiben stehen** und sind beim Vers vermerkt, nicht ausgeglichen: JHWH hilft Joschafat im Kampf ([[2CH.18.31]]), in 1. Könige steht davon nichts ([[1KI.22.32]]); Manasse betet und kehrt nach Jerusalem zurück ([[2CH.33.12-2CH.33.13]]), 2. Könige erzählt das nicht; Jojachin wird mit acht Jahren König ([[2CH.36.9]]), in 2. Könige mit achtzehn ([[2KI.24.8]]). Wo der Urtext dasselbe sagt, steht derselbe Wortlaut, auch bei den Psalmversen in Kapitel 6 und in den Listen von Esra 2 und Nehemia 7. Ein neues Werkzeug (`scripts/parallelen.py`) zeigt diese Stellen.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen und aramäischen Text. 98 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, 51 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Zusammenfassung der Geschichtsbücher neu geschrieben,** am übersetzten Text aller zwölf Bücher: Sie erzählt jetzt den Weg vom Einzug in das Land bis in die Zeit der Könige von Persien; vorher nannte sie nur Themen.
+- **Menschen, Gruppen und Orte:** 46 neue Einträge (22 Menschen, 15 Gruppen, 9 Orte), mit den Kernanalysen verknüpft, zum Beispiel Serach der Kuschiter, Jahasiël, Secharja, Oded, Kyrus, Darius, Tattenai und die ausländischen Frauen in Esra 10. Rund 60 bestehende Einträge sind ergänzt. Wer zuerst in 2. Chronik vorkommt, steht unter «Menschen» beim König seiner Zeit.
+- **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 337 Verse mit JHWH in 2. Chronik und Esra; «der HERR» ist damit in allen übersetzten Büchern einschaltbar.
+- **1. Könige:** «Hiram-Abi» ([[1KI.7.13]]), «So sagt der König» ([[1KI.22.27]]) und die Zusammenfassung zu [[1KI.8.35]] sind an 2. Chronik angeglichen.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Büchern fehlen noch.
+
 ## v1.54 — 2026-12-31 — Bibelstellen für andere Programme
 
 - **Textschnittstelle unter `/api/v1/`** (Entscheide Andi Neck): Bibeltext je Kapitel und je Buch, Datum der Fassung je Abschnitt, Hinweise zu Versen, die in den ältesten Handschriften fehlen, Hintergrund und Urtext Wort für Wort, in Hochdeutsch und Züritüütsch. Jede Website darf sie laden; der Vertrag steht in `schema/api-v1.json`, und eine Prüfung vergleicht jeden Vers mit `data/translations/`.
