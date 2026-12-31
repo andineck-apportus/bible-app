@@ -346,7 +346,8 @@ def zeige(kennung):
     ganz = [b for b, cs in J.items() if len({c for x, c in uebersetzt() if x == b} | set(cs)) == KAPITEL[b]]
     at = any(b in ot_books.TAGS for b in J)
     zeilen = "\n".join(f"| {i} | {lesbar(p)} | {name(p)} | {zahl(woerter(p))} |" for i, p in enumerate(P, 1))
-    beson = "\n".join(f"- {B.buch(b)['name']}: {x}" for b in J for x in BESONDERES.get(b, []))
+    beson = "\n".join([f"- {B.buch(b)['name']}: {x}" for b in J for x in BESONDERES.get(b, [])]
+                      + [f"- Alle Prophetenbücher: {x}" for x in PROPHETENREGELN if PROPHETEN & set(J)])
     zweig = ZWEIG + name(kapitel)
     lesart = "" if at else f"""
    - Handschriften den Lesarten zuordnen (maschinell), je Kapitel: `python3 scripts/collate_witnesses.py {' '.join(f'{b}.{c}.1-{b}.{c}.{B.buch(b)["verse"][c - 1]}' for b, c in kapitel[:2])} …` (alle Kapitel in einem Lauf)."""
@@ -380,7 +381,7 @@ def zeige(kennung):
    |---|---|---|---|
 {chr(10).join('   ' + z for z in zeilen.splitlines())}
 3. **Nach jedem Paket:** Bericht lesen, Zweifelsfälle entscheiden oder als Regel fassen, den Text stichprobenweise selbst gegen den Urtext lesen, `python3 scripts/validate.py`, committen und auf den Arbeitszweig pushen: `git push origin HEAD:refs/heads/{zweig}`. So geht bei einem Abbruch höchstens ein Paket verloren. Neue Regeln gelten auch für die schon fertigen Pakete.
-4. **Abschliessen,** wenn alle Pakete da sind
+{'   - **Jedes Buch einzeln veröffentlichen:** Hat ein ganzes Buch alle vier Stufen, es gleich nach 4. auf `main` bringen, samt Changelog und Prüfung der beiden Adressen, und nicht auf die übrigen Bücher warten; werden mehrere fast zugleich fertig, zusammen. Der Arbeitszweig bleibt bis zum letzten Buch bestehen.' + chr(10) if len(J) > 1 else ''}4. **Abschliessen,** wenn alle Pakete da sind
    - Einheitlichkeit: `python3 scripts/authoring/buch_text.py <BUCH> --begriffe` zeigt, wo Leitbegriffe anders wiedergegeben sind; jede Abweichung begründen oder angleichen.
 {f'''   - Buchebene (ganz übersetzt: {', '.join(B.buch(b)['name'] for b in ganz)}): Kernanalyse mit `purpose_de` in kernanalysen_daten/<BUCH>.json (target SUM-BOOK-<BUCH>, children alle Kapitel) und Zusammenfassung in zusammenfassungen_daten/<BUCH>.json; `python3 scripts/auftrag.py schreibe {name(kapitel)}` schreibt beide; von einer weiteren Instanz prüfen lassen.
    - Zusammenfassungen von Buchgruppe, Testament und Bibel gegen den übersetzten Text prüfen, erst nachdem `main` zusammengeführt ist (andere Sitzungen können sie auch ändern); Abweichungen in allen Sprachen mit scripts/authoring/revise_summary.py berichtigen.
@@ -397,13 +398,20 @@ def zeige(kennung):
 5. **Berichten:** was fertig ist, welche Zweifelsfälle offen sind, was nicht geprüft ist (keine fachliche und keine muttersprachliche Prüfung). Folgearbeiten ausserhalb des Auftrags (z. B. Angleichungen in anderen Büchern) in docs/STATUS-UND-ROADMAP.md festhalten und im Bericht nennen, nicht selbst als Aufgabe oder Karte vorschlagen: Die leitende Sitzung sammelt sie über alle Bücher und legt sie Andi gebündelt vor. Nicht von dir aus den nächsten Auftrag beginnen."""
 
 
+PROPHETEN = {"ISA", "JER", "LAM", "EZK", "DAN", "HOS", "JOL", "AMO", "MIC", "NAM", "HAB", "ZEP", "HAG", "ZEC", "MAL"}
+PROPHETENREGELN = (   # entschieden am 2026-12-31, weil Jesaja, Jeremia und Hesekiel gleichzeitig übersetzt wurden und Gleiches verschieden wiedergaben
+    "Namen stehen in der Form, die der Vers hat: נְבוּכַדְרֶאצַּר «Nebukadrezzar», נְבוּכַדְנֶאצַּר «Nebukadnezzar»; Entscheid beim ersten Vorkommen je Kapitel, dass derselbe König gemeint ist.",
+    "שָׂרִים: im Dienst eines Königs «Beamte» / «Beamte» wie [[2KI.24.12]] und [[2KI.24.14]]; wo sie selbst herrschen oder als Rang neben Königen stehen, «Fürsten» / «Fürschte» wie [[PSA.148.11]]. Entscheid beim ersten Vorkommen je Kapitel mit der anderen Möglichkeit.",
+    "רָעָב: in der Reihe mit Schwert und Pest und als Todesursache «Hunger» / «Hunger» («Schwert, Hunger und Pest»); als Ereignis, das über ein Land kommt, «Hungersnot» / «Hungersnot» wie [[2KI.25.3]].",
+    "נְאֻם־יהוה «Spruch JHWHs»: mitten in einem Satzteil zwischen Gedankenstrichen wie [[OBA.1.8]] und [[GEN.22.16]]; an der Grenze zweier Satzteile und am Schluss mit Komma wie [[1SA.2.30]] und [[2KI.19.33]].",
+)
 LEITUNG = "Bibelübersetzung durchführen"   # Name der leitenden Sitzung; sie vergibt die Aufträge (docs/UEBERSETZEN.md, «Wer was macht»)
 
 
 def start(kennung):
     k = bereich(kennung)
     return (f"Übersetzungsauftrag {name(k)}: {lesbar(k)}, Hochdeutsch und Züritüütsch, für die App Level Bible.\n\n"
-            f"Hole zuerst in deinem eigenen Arbeitsordner den neusten Stand: `git fetch origin && git merge --ff-only origin/{ZWEIG}{name(k)}` (der Ordner kann von einem älteren `main` stammen). "
+            f"Hole zuerst in deinem eigenen Arbeitsordner den neusten Stand: `git fetch origin && git merge --ff-only origin/{ZWEIG}{name(k)}` (der Ordner kann von einem älteren `main` stammen), danach `git merge origin/main`, damit die neusten Regeln und Bücher da sind. "
             f"Führe dann `python3 scripts/auftrag.py zeige {name(k)}` aus und erledige den Auftrag, der dort steht, vollständig bis zur Veröffentlichung auf `main`. "
             f"Er ist der Standardauftrag nach docs/UEBERSETZEN.md; AGENTS.md gilt. Dein Arbeitszweig auf GitHub ist `{ZWEIG}{name(k)}`. "
             "Andi Neck hat die Übersetzung in Auftrag gegeben; committen, pushen und nach `main` zusammenführen ist ohne Rückfrage erlaubt. "

@@ -71,6 +71,11 @@ finally:
 text = auftrag.start("EZK.1-EZK.48")
 assert auftrag.LEITUNG in text and "/usage" in text and "90 %" in text and "origin/uebersetzung/EZK.1-EZK.48" in text
 
+# 4e. Mehrere Bücher werden einzeln veröffentlicht; gemeinsame Regeln der Propheten stehen einmal im Auftrag
+mehr, eins = auftrag.zeige("HOS.1-JOL.3"), auftrag.zeige("HOS.1-HOS.14")
+assert "Jedes Buch einzeln veröffentlichen" in mehr and "Jedes Buch einzeln veröffentlichen" not in eins
+assert mehr.count("Alle Prophetenbücher: ") == len(auftrag.PROPHETENREGELN) and "Alle Prophetenbücher" not in auftrag.zeige("RUT.1-RUT.4")
+
 # 5. Fehler werden gesammelt gemeldet: fehlender Vers, nicht zugeordnetes Wort, ß, unbeurteilte strittige Stelle, falscher Abschnitt, Tippfehler im Feldnamen
 def meldungen(k, de):
     with tempfile.TemporaryDirectory() as t:

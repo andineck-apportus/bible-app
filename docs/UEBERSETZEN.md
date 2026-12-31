@@ -30,6 +30,7 @@ Start aus der leitenden Sitzung, je Auftrag in einem eigenen Tab des Terminals:
 claude --worktree uebersetzen-ezk --name uebersetzen-ezk --permission-mode auto "$(python3 scripts/auftrag.py start EZK.1-EZK.48)"
 ```
 
+- **Fortschritt gleich sichtbar machen** (Andi, 2026-12-31): Alles Fertige kommt von selbst auf `main` und online. Die App zeigt ein Buch, sobald alle seine Kapitel da sind; darum veröffentlicht ein Auftrag mit mehreren Büchern jedes Buch einzeln, sobald es fertig ist. Die leitende Sitzung liest danach einige Verse auf beiden Adressen nach.
 - Ein begonnener Auftrag wechselt nur an einer sauberen Stelle: Die bisherige Sitzung lässt laufende Pakete fertig werden, sichert alles auf dem Zweig (auch Ungeprüftes, so bezeichnet), schreibt ihr Wissen in `buch.json` und `wortlaut.json` und meldet den Stand. Erst danach startet die neue.
 - Ist ein 5-Stunden-Fenster aufgebraucht, bleiben die Sitzungen stehen. Nach dem Neubeginn schickt ihnen die leitende Sitzung eine Nachricht, dann arbeiten sie weiter.
 
