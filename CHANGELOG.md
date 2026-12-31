@@ -2,6 +2,17 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.57 — 2026-12-31 — Psalmen übersetzt
+
+- **Alle 150 Psalmen aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 2461 Verse in 418 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Psalm, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das achtundvierzigste ganze Buch in der App.
+- **Klagen bleiben Klagen, Bitten bleiben Bitten:** Auch harte Worte gegen Feinde stehen da, wie der Text sie sagt ([[PSA.137.8-PSA.137.9]]), und die Zusammenfassung nennt, wer sie spricht. Wer «ich» sagt, heisst «der Beter»; «David» steht dort, wo die Überschrift eine Lage aus seinem Leben nennt ([[PSA.51.1]]). Die Überschriften gehören zum Text und stehen in Vers 1; der Hinweis beim Vers erklärt unsichere Wörter wie «Maskil» oder «Sela».
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 315 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, zum Beispiel «wie ein Löwe» ([[PSA.22.16]]) und den fehlenden Satz in [[PSA.145.13]]; 206 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Gleicher Urtext, gleicher Wortlaut:** Kehrverse, doppelt überlieferte Psalmen (14 und 53, 40 und 70, 57, 60 und 108) und die Lieder in [[2SA.22.1-2SA.22.51]] und [[1CH.16.8-1CH.16.36]] stimmen dort überein, wo das Hebräische übereinstimmt. Unterschiede bleiben stehen. Zitate im Neuen Testament sind nicht angeglichen, denn sie folgen dem griechischen Text.
+- **Menschen, Wesen und Orte:** 15 neue Einträge, mit den Kernanalysen verknüpft, zum Beispiel die Nachkommen Korachs, der Gesalbte in Psalm 2, der König und die Königstochter in Psalm 45, die Götter in Psalm 82, die Wüste Juda, Zoan und das Baka-Tal. 21 bestehende Einträge sind ergänzt, darunter Asaf, Achisch, Leviatan, Zion und die Verschleppten aus Juda.
+- **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 632 Psalmverse mit JHWH. Dabei ist ein Fehler behoben: Mit «der HERR» heisst es jetzt richtig «Wenn der HERR Gott ist, dann folgt ihm nach!» ([[1KI.18.21]]), ebenso in [[JOS.22.34]]; vorher stand dort «Gott der HERR ist».
+- **Altes Testament und Dichtung:** Die Zusammenfassung des Alten Testaments nennt neben der Klage jetzt auch das Lob, die der Dichtung auch Lieder, Klage, Bitte, Dank und Lob.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu den Psalmen fehlen noch.
+
 ## v1.56 — 2026-12-31 — 2. Chronik und Esra übersetzt
 
 - **2. Chronik und Esra ganz aus dem Hebräischen und Aramäischen übersetzt**, in Hochdeutsch und Züritüütsch: 1102 Verse in 153 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für beide ganzen Bücher. Es sind das sechsundvierzigste und siebenundvierzigste ganze Buch in der App; damit sind alle Geschichtsbücher von Josua bis Ester übersetzt.
