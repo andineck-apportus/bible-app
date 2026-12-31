@@ -88,7 +88,7 @@
       ]
      },
      {
-      "label": "Es ist wahr: Die Könige von Assyrien haben alle Länder verwüstet und ihre Götter ins Feuer geworfen",
+      "label": "Es ist wahr: Die Könige von Assyrien haben alle Länder verwüstet, ihre Götter ins Feuer geworfen und sie vernichtet",
       "ref": "ISA.37.18-ISA.37.19",
       "role": "Lage",
       "links": [
@@ -195,7 +195,7 @@
   }
  ],
  "omitted_de": [
-  "Dass Hiskija den Brief aus der Hand der Boten nimmt (37,14) – in structure s1"
+  "Dass die Könige von Assyrien die Götter der Länder vernichtet haben (37,19) – in der Struktur (s2)"
  ],
  "persons": [
   "FIG-GOTT",
@@ -211,9 +211,173 @@
    "fingerprint": "c01b62f5a0c745d1"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "omitted_de": [
+     "Dass Hiskija den Brief aus der Hand der Boten nimmt (37,14) – in structure s1"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Brief – Haus JHWHs – Gebet",
+       "range": "ISA.37.14-ISA.37.20",
+       "elements": [
+        {
+         "label": "Hiskija nimmt den Brief aus der Hand der Boten und liest ihn",
+         "ref": "ISA.37.14",
+         "role": "Brief",
+         "links": [
+          "ISA.37.9"
+         ]
+        },
+        {
+         "label": "Er geht in das Haus JHWHs hinauf und breitet den Brief vor JHWH aus",
+         "ref": "ISA.37.14",
+         "role": "Haus JHWHs",
+         "links": [
+          "ISA.37.1"
+         ]
+        },
+        {
+         "label": "Er betet zu JHWH",
+         "ref": "ISA.37.15-ISA.37.20",
+         "role": "Gebet",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "FIG-HISKIJA",
+          "to": "FIG-GOTT",
+          "refs": [
+           "ISA.37.16-ISA.37.20"
+          ]
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "2KI.19.14-2KI.19.19"
+          ],
+          "kind": "gleiches Gebet",
+          "note": "Dort endet es mit «dass du, JHWH, Gott bist, du allein»."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "argument",
+       "subtype": "Anrede → Bitte um Gehör → Lage → Grund → Bitte → Zweck",
+       "range": "ISA.37.16-ISA.37.20",
+       "elements": [
+        {
+         "label": "JHWH der Heerscharen, Gott Israels, der auf den Kerubim thront: Du allein bist Gott für alle Königreiche der Erde, du hast den Himmel und die Erde gemacht",
+         "ref": "ISA.37.16",
+         "role": "Anrede"
+        },
+        {
+         "label": "Wende mir dein Ohr zu, öffne deine Augen, höre alle Worte, die Sanherib geschickt hat, um den lebendigen Gott zu verhöhnen",
+         "ref": "ISA.37.17",
+         "role": "Bitte um Gehör",
+         "links": [
+          "ISA.37.4"
+         ]
+        },
+        {
+         "label": "Es ist wahr: Die Könige von Assyrien haben alle Länder verwüstet und ihre Götter ins Feuer geworfen",
+         "ref": "ISA.37.18-ISA.37.19",
+         "role": "Lage",
+         "links": [
+          "ISA.37.11"
+         ]
+        },
+        {
+         "label": "Denn das waren keine Götter, sondern das Werk von Menschenhänden, Holz und Stein",
+         "ref": "ISA.37.19",
+         "role": "Grund",
+         "links": [
+          "ISA.37.12"
+         ]
+        },
+        {
+         "label": "Rette uns aus seiner Hand",
+         "ref": "ISA.37.20",
+         "role": "Bitte",
+         "links": [
+          "ISA.37.35"
+         ]
+        },
+        {
+         "label": "damit alle Königreiche der Erde erkennen, dass du JHWH bist, du allein",
+         "ref": "ISA.37.20",
+         "role": "Zweck"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "du allein",
+          "refs": [
+           "ISA.37.16",
+           "ISA.37.20"
+          ],
+          "role": "am Anfang und am Schluss des Gebets, beide Male zusammen mit «alle Königreiche der Erde»"
+         },
+         {
+          "word": "verhöhnen",
+          "refs": [
+           "ISA.37.4",
+           "ISA.37.17",
+           "ISA.37.23",
+           "ISA.37.24"
+          ],
+          "role": "37,17 nimmt die Botschaft an Jesaja auf (37,4)"
+         }
+        ],
+        "modality": [
+         {
+          "refs": [
+           "ISA.37.17"
+          ],
+          "kind": "Bitte"
+         },
+         {
+          "refs": [
+           "ISA.37.20"
+          ],
+          "kind": "Bitte mit Zweck"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "ISA.2.8",
+          "kind": "ähnlicher Ausdruck",
+          "note": "Auch dort sind die Götzen das Werk von Händen."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
