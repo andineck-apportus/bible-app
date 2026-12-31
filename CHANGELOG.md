@@ -2,6 +2,19 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.58 — 2026-12-31 — Sprüche, Prediger und Hohelied übersetzt
+
+- **Sprüche, Prediger und Hohelied ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 1254 Verse in 167 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für jedes der drei Bücher.
+- **Einzelsprüche bleiben Einzelsprüche:** In [[PRO.10.1-PRO.22.16]] und [[PRO.25.1-PRO.29.27]] stehen die Sprüche in den Zusammenfassungen nebeneinander, ohne erfundenen Zusammenhang. Kehren ganze Sprüche wieder, haben sie denselben Wortlaut, zum Beispiel [[PRO.14.12]] und [[PRO.16.25]].
+- **Prediger:** Der Redende heisst Kohelet, wie im hebräischen Text. Das Leitwort ist «Hauch» («Hauch, nichts als Hauch», [[ECC.1.2]]). Wo eine andere Stimme über Kohelet redet ([[ECC.1.1-ECC.1.2]], [[ECC.7.27]], [[ECC.12.8-ECC.12.14]]), ist das vermerkt.
+- **Hohelied:** Der hebräische Text nennt keine Sprecher. Wer redet oder angeredet ist, steht nur dort als sicher, wo die hebräischen Formen es zeigen; alles andere ist als Deutung gekennzeichnet. Die Zusammenfassungen sagen, was dasteht, und deuten das Lied nicht als Bild für etwas anderes.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 179 Entscheide nennen eine gut begründete andere Lesart oder Deutung mit Bewertung, 123 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Menschen, Gruppen und Orte:** 24 neue Einträge (15 Menschen, 8 Gruppen, 1 Ort), mit den Kernanalysen verknüpft, zum Beispiel Agur, Lemuel und seine Mutter, die tüchtige Frau, Schulammit, die Töchter Jerusalems und Saron. 14 bestehende sind ergänzt, darunter Kohelet, Frau Weisheit, Frau Dummheit, die Geliebte und der Geliebte im Hohelied.
+- **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 87 Verse mit JHWH in den Sprüchen; in Prediger und Hohelied kommt der Name nicht vor, höchstens in der Kurzform Jah ([[SNG.8.6]]).
+- **Zusammenfassung der Dichtung neu geschrieben,** am übersetzten Text aller fünf Bücher von Hiob bis Hohelied: Sie sagt jetzt zu jedem Buch, was darin steht; vorher nannte sie nur Themen.
+- **Gleiche Wendung, gleicher Wortlaut:** «Überlass JHWH deine Werke» ([[PRO.16.3]]) steht jetzt wie in [[PSA.37.5]], und das Zitat aus [[PRO.16.33]] im Hintergrund zu Jona folgt dem übersetzten Text. Zitate im Neuen Testament sind nicht angeglichen, denn sie folgen dem griechischen Text.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Büchern fehlen noch.
+
 ## v1.57 — 2026-12-31 — Psalmen übersetzt
 
 - **Alle 150 Psalmen aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 2461 Verse in 418 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Psalm, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das achtundvierzigste ganze Buch in der App.
