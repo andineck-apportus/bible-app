@@ -1,0 +1,148 @@
+{
+ "id": "CORE-PSA-030-001-005",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "PSA.30.1-PSA.30.5",
+ "target": "TU-PSA-030-001-005",
+ "core_de": "Der Beter will JHWH erheben, denn JHWH hat ihn geheilt und sein Leben aus dem Totenreich heraufgeholt. Die Getreuen sollen JHWH Loblieder singen, denn sein Zorn dauert einen Augenblick, sein Wohlgefallen ein Leben lang.",
+ "gist_de": "JHWH hat das Leben des Beters aus dem Totenreich heraufgeholt. JHWHs Getreue sollen ihm Loblieder singen: «Denn einen Augenblick dauert sein Zorn, ein Leben lang sein Wohlgefallen.»",
+ "mode": "psalm",
+ "voice": {
+  "speaker": "der Beter (sagt «ich»; die Überschrift nennt David)",
+  "addressee": "FIG-GOTT"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "poem",
+    "subtype": "Lob – Bericht – Aufruf – Begründung",
+    "range": "PSA.30.1-PSA.30.5",
+    "elements": [
+     {
+      "label": "Der Beter will JHWH erheben, denn JHWH hat ihn heraufgezogen und seine Feinde sich nicht über ihn freuen lassen",
+      "ref": "PSA.30.1",
+      "role": "Lobankündigung mit Begründung"
+     },
+     {
+      "label": "Der Beter hat zu JHWH um Hilfe geschrien, und JHWH hat ihn geheilt",
+      "ref": "PSA.30.2",
+      "role": "Bericht: Schrei und Heilung"
+     },
+     {
+      "label": "JHWH hat sein Leben aus dem Totenreich heraufgeholt; der Beter musste nicht in die Grube hinabsteigen",
+      "ref": "PSA.30.3",
+      "role": "Bericht: Rettung"
+     },
+     {
+      "label": "Die Getreuen sollen JHWH Loblieder singen, ihm danken und an seinen heiligen Namen denken",
+      "ref": "PSA.30.4",
+      "role": "Aufruf"
+     },
+     {
+      "label": "Der Augenblick und das Leben, der Abend und der Morgen",
+      "ref": "PSA.30.5",
+      "role": "Begründung",
+      "child": "s2"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "der Beter",
+       "to": "FIG-GOTT",
+       "refs": [
+        "PSA.30.1-PSA.30.3"
+       ]
+      },
+      {
+       "who": "der Beter",
+       "to": "die Getreuen JHWHs",
+       "refs": [
+        "PSA.30.4-PSA.30.5"
+       ]
+      }
+     ],
+     "interpretation": [
+      {
+       "ref": "PSA.30.3",
+       "note": "Mit dem Totenreich und der Grube ist die Nähe des Todes gemeint; was geschehen ist, sagt der Text nicht genauer als mit dem Wort «geheilt» in [[PSA.30.2]]."
+      }
+     ]
+    },
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "contrast",
+    "subtype": "Kurz ↔ lang, Abend ↔ Morgen",
+    "range": "PSA.30.5",
+    "elements": [
+     {
+      "label": "Einen Augenblick dauert JHWHs Zorn ↔ ein Leben lang sein Wohlgefallen",
+      "ref": "PSA.30.5",
+      "role": "Zorn ↔ Wohlgefallen"
+     },
+     {
+      "label": "Am Abend kehrt Weinen ein ↔ am Morgen ist Jubel",
+      "ref": "PSA.30.5",
+      "role": "Weinen ↔ Jubel"
+     }
+    ],
+    "visual": "columns",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "PSA.30.1-PSA.30.3",
+   "text_de": "JHWH hat den Beter geheilt und sein Leben aus dem Totenreich heraufgeholt.",
+   "reason_de": "Lob mit Begründung und Bericht (Kriterien 1 und 2).",
+   "keywords": [
+    "du hast mich geheilt",
+    "aus dem Totenreich heraufgeholt"
+   ]
+  },
+  {
+   "reference": "PSA.30.4",
+   "text_de": "Die Getreuen sollen JHWH Loblieder singen und ihm danken.",
+   "reason_de": "Aufruf (Kriterium 1).",
+   "keywords": [
+    "Singt JHWH Loblieder"
+   ]
+  },
+  {
+   "reference": "PSA.30.5",
+   "text_de": "JHWHs Zorn dauert einen Augenblick, sein Wohlgefallen ein Leben lang.",
+   "reason_de": "Begründung des Aufrufs (Kriterien 1 und 2).",
+   "keywords": [
+    "einen Augenblick dauert sein Zorn",
+    "am Morgen ist Jubel"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Überschrift «zur Einweihung des Hauses» ([[PSA.30.1]]); welches Haus gemeint ist, sagt der Text nicht"
+ ],
+ "persons": [
+  "FIG-GOTT"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "PSA.30.1-PSA.30.5",
+   "fingerprint": "0942fa7bc3f09cbc"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ }
+}
