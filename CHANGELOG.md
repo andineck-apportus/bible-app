@@ -2,12 +2,22 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
-## v1.53 — 2026-12-31 — Bibelstellen für andere Programme
+## v1.54 — 2026-12-31 — Bibelstellen für andere Programme
 
 - **Textschnittstelle unter `/api/v1/`** (Entscheide Andi Neck): Bibeltext je Kapitel und je Buch, Datum der Fassung je Abschnitt, Hinweise zu Versen, die in den ältesten Handschriften fehlen, Hintergrund und Urtext Wort für Wort, in Hochdeutsch und Züritüütsch. Jede Website darf sie laden; der Vertrag steht in `schema/api-v1.json`, und eine Prüfung vergleicht jeden Vers mit `data/translations/`.
 - **Baustein zum Einbinden:** Ein Skript öffnet Links zu Bibelstellen als Fenster auf der fremden Seite, ohne iFrame, Cookies und Zählung. Es zeigt nur den Vers; Hintergrund und Urtext gibt es auf Wunsch des Programms. Beispiel: https://levelbible.pages.dev/api/v1/
-- **Verszählung und Gottesname:** Menschen sehen die Zählung deutscher Bibeln («Jona 2,1» für [[JON.1.17]]). Statt JHWH ist «der HERR» einschaltbar; der Fall steht für alle 2751 hochdeutschen Verse mit JHWH in `data/divine-names/`, übernommen aus der CLS-Website.
+- **Verszählung und Gottesname:** Menschen sehen die Zählung deutscher Bibeln («Jona 2,1» für [[JON.1.17]]). Statt JHWH ist «der HERR» einschaltbar; der Fall steht für alle 2895 hochdeutschen Verse mit JHWH in `data/divine-names/`: 2751 übernommen aus der CLS-Website, 144 in 1. Chronik neu.
 - Die App und ihre Pakete sind unverändert. Anleitung, auch für CLS und Zakkai: [SCHNITTSTELLE.md](docs/SCHNITTSTELLE.md). Geprüft in Chromium, nicht auf echten Geräten und nicht mit Bildschirmlesern.
+
+## v1.53 — 2026-12-31 — 1. Chronik übersetzt
+
+- **1. Chronik ganz aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 942 Verse in 112 Abschnitten, mit Wortzuordnung, Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt und Kapitel, dazu Kernanalyse und Zusammenfassung für das ganze Buch. Es ist das fünfundvierzigste ganze Buch in der App.
+- **Unterschiede zu Samuel und Könige bleiben stehen** und sind beim Vers vermerkt, nicht ausgeglichen: Satan reizt David zur Zählung auf ([[1CH.21.1]]), in 2. Samuel ist es JHWH ([[2SA.24.1]]); Elhanan erschlägt Lachmi, den Bruder Goliats ([[1CH.20.5]]), in 2. Samuel Goliat ([[2SA.21.19]]). Wo der Urtext dasselbe sagt, steht derselbe Wortlaut; das Lied in Kapitel 16 ist mit den Psalmen abgesprochen.
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 66 Entscheide nennen eine gut begründete andere Lesart mit Bewertung, 36 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten. In [[1CH.25.3]] fehlt im hebräischen Text ein Name; der Lesetext lässt die Lücke sichtbar.
+- **Namenlisten lesbar gemacht:** Titel und Zusammenfassungen sagen, zu wem eine Liste führt; wer mit «er» oder «sein Sohn» gemeint ist, bleibt offen, wo der Text es offenlässt.
+- **Menschen, Gruppen und Orte:** 25 neue Einträge (12 Menschen, 9 Gruppen, 4 Orte), mit den Kernanalysen verknüpft, zum Beispiel Jabez, Scheera, Asaf, Heman, Jedutun, Amasai, die Sänger und die Torhüter zur Zeit Davids und das Zelt für die Lade in Jerusalem. 40 bestehende Einträge sind um 1. Chronik ergänzt, zum Beispiel Zadok, Isch-Boschet, Obed-Edom und die Bundeslade.
+- **1. und 2. Samuel:** Vier Kapitel zitieren im Entscheid beim Vers jetzt den übersetzten Wortlaut von 1. Chronik, zum Beispiel [[2SA.23.17]] zu [[1CH.11.19]]. Am Lesetext ändert sich nichts.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesem Buch fehlen noch.
 
 ## v1.52 — 2026-12-31 — Züritüütsch: «kein Maa, kei Frau, keis Huus»
 

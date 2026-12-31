@@ -157,8 +157,8 @@ function wegZu(id){const W=welt().p,von=new Map([[id,null]]),Q=[id];while(Q.leng
 // · Amazja 2Kön 14,1.23 · Usija 2Kön 15,1–27 · Jotam 2Kön 15,30.32.37 · Ahas 2Kön 16,1; 17,1 · Hiskija 2Kön 18,1.9–11. Eine Ordnungshilfe, keine Zeitrechnung.
 // Wen der Text schon vorher nennt (Jerobeam und Schischak in 1Kön 11), der steht beim ersten König dieser Zeit, Rehabeam: 1Kön 12,1–3; 14,25.
 const KOENIGSZEIT=[['1KI.12.1','rehabeam'],['1KI.15.1','abija'],['1KI.15.9','asa'],['1KI.17.1','joschafat'],['2KI.4.1','joram'],['2KI.8.25','ahasja'],['2KI.11.1','joasch'],['2KI.14.1','amazja'],['2KI.15.1','usija'],['2KI.15.29','jotam'],['2KI.16.1','ahas'],['2KI.17.5','hiskija'],['2KI.21.1','manasse2'],['2KI.21.19','amon'],['2KI.22.1','joschija'],['2KI.23.31','joahas'],['2KI.23.34','jojakim'],['2KI.24.8','jojachin'],['2KI.24.17','zidkija']];
-// Ausnahmen: wer in den Königsbüchern erst später wirkt, und wen andere Bücher nennen: Elischa 2Kön 3–8 · Jona 2Kön 14,23–25 · Hosea Hos 1,1 · Jesaja Jes 1,1 · Jeremia Jer 1,2
-const BEI={elisa:'joram',jona:'amazja',seeleute:'amazja',hosea:'usija',gomer:'usija',jesreel:'usija',loruhama:'usija',loammi:'usija',jesaja:'usija',jeremia:'joschija'};
+// Ausnahmen: wer in den Königsbüchern erst später wirkt, und wen andere Bücher nennen: Elischa 2Kön 3–8 · Jona 2Kön 14,23–25 · Hosea Hos 1,1 · Jesaja Jes 1,1 · Jeremia Jer 1,2 · Simeoniter bei Gedor 1Chr 4,41
+const BEI={elisa:'joram',jona:'amazja',seeleute:'amazja',hosea:'usija',gomer:'usija',jesreel:'usija',loruhama:'usija',loammi:'usija',jesaja:'usija',jeremia:'joschija','simeoniter-gedor':'hiskija'};
 function beiKoenig(id){const p=mensch(id),w=r=>{const [b,c,v]=r.split('-')[0].split('.');return (b==='2KI')*1e6+c*1e3+ +v;};
   return BEI[id]||(p.e==='zwei'&&/^[12]KI\./.test(p.r)&&(KOENIGSZEIT.filter(([r])=>w(r)<=w(p.r)).map(x=>x[1]).pop()||KOENIGSZEIT[0][1]))||'';}
 function zweigHtml(id,L){const W=welt().p;if(!L)return `<li class="zweig"><p class="gv">${beiKoenig(id)?`Zur Zeit von König ${esc(W[beiKoenig(id)].n)}`:'Lebte in dieser Zeit'}</p><p class="zw">${gmChip(id)}</p></li>`;
