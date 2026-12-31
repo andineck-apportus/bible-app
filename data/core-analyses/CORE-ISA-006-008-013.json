@@ -1,0 +1,267 @@
+{
+ "id": "CORE-ISA-006-008-013",
+ "type": "core_analysis",
+ "status": "draft",
+ "tags": [],
+ "level": "section",
+ "reference": "ISA.6.8-ISA.6.13",
+ "target": "TU-ISA-006-008-013",
+ "core_de": "Der Herr fragt, wen er senden soll, und Jesaja sagt: «Hier bin ich, sende mich!» Er soll zu diesem Volk sagen: «Hört immerzu, und versteht nicht!», und sein Herz stumpf machen, bis die Städte verwüstet daliegen und das Ackerland eine Einöde ist. JHWH wird die Menschen weit wegbringen; ein heiliger Same ist der Stumpf, der bleibt.",
+ "gist_de": "Der Herr sendet Jesaja, das Herz dieses Volkes stumpf zu machen, bis die Städte verwüstet daliegen; von dem Land bleibt ein Stumpf: «Ein heiliger Same ist sein Stumpf.»",
+ "mode": "narrative",
+ "voice": {
+  "speaker": "FIG-JESAJA"
+ },
+ "structure": {
+  "root": "s1",
+  "units": [
+   {
+    "id": "s1",
+    "pattern": "dialogue",
+    "subtype": "Frage – Antwort – Auftrag – Rückfrage – Antwort",
+    "range": "ISA.6.8-ISA.6.13",
+    "elements": [
+     {
+      "label": "Der Herr: «Wen soll ich senden, und wer geht für uns?»",
+      "ref": "ISA.6.8",
+      "role": "Frage"
+     },
+     {
+      "label": "Jesaja: «Hier bin ich, sende mich!»",
+      "ref": "ISA.6.8",
+      "role": "Antwort"
+     },
+     {
+      "label": "Der Herr: «Geh und sag zu diesem Volk»",
+      "ref": "ISA.6.9-ISA.6.10",
+      "role": "Auftrag",
+      "child": "s2"
+     },
+     {
+      "label": "Jesaja: «Wie lange, Herr?»",
+      "ref": "ISA.6.11",
+      "role": "Rückfrage"
+     },
+     {
+      "label": "Der Herr: Bis die Städte verwüstet daliegen",
+      "ref": "ISA.6.11-ISA.6.13",
+      "role": "Antwort",
+      "child": "s4"
+     }
+    ],
+    "features": {
+     "speakers": [
+      {
+       "who": "FIG-GOTT",
+       "to": "FIG-JESAJA",
+       "refs": [
+        "ISA.6.8-ISA.6.13"
+       ],
+       "note": "In 6,12 ist von JHWH in der dritten Person die Rede; ob seine Antwort weitergeht, zeigt der Text nicht an."
+      },
+      {
+       "who": "FIG-JESAJA",
+       "to": "FIG-GOTT",
+       "refs": [
+        "ISA.6.8",
+        "ISA.6.11"
+       ]
+      }
+     ],
+     "modality": [
+      {
+       "refs": [
+        "ISA.6.9-ISA.6.10"
+       ],
+       "kind": "Befehl",
+       "note": "«Hört …, und versteht nicht!», «Mach das Herz … stumpf»: Es sind Befehle, keine Feststellungen."
+      }
+     ],
+     "text_forms": [
+      {
+       "refs": [
+        "ISA.6.9-ISA.6.10"
+       ],
+       "note": "Die Septuaginta hat «ihr werdet hören und nicht verstehen» und «Das Herz dieses Volkes ist stumpf geworden»; so steht es in [[MAT.13.14-MAT.13.15]]."
+      },
+      {
+       "ref": "ISA.6.13",
+       "note": "In der Septuaginta fehlt der Satz «Ein heiliger Same ist sein Stumpf»."
+      }
+     ],
+     "crossref": [
+      {
+       "ref": "ISA.6.9-ISA.6.10",
+       "kind": "Zitat",
+       "note": "[[MAT.13.14-MAT.13.15]], [[JHN.12.40]], [[ACT.28.26-ACT.28.27]]"
+      }
+     ],
+     "leitwort": [
+      {
+       "word": "dieses Volk",
+       "refs": [
+        "ISA.6.9",
+        "ISA.6.10",
+        "ISA.8.6",
+        "ISA.8.11",
+        "ISA.8.12",
+        "ISA.9.16"
+       ],
+       "role": "der Herr sagt hier «dieses Volk», nicht «mein Volk»"
+      }
+     ]
+    },
+    "visual": "dialogue",
+    "basis": "text"
+   },
+   {
+    "id": "s2",
+    "pattern": "series",
+    "subtype": "der Auftrag in zwei Teilen",
+    "range": "ISA.6.9-ISA.6.10",
+    "elements": [
+     {
+      "label": "Sagen: «Hört immerzu, und versteht nicht! Und seht immerzu, und erkennt nicht!»",
+      "ref": "ISA.6.9",
+      "role": "reden"
+     },
+     {
+      "label": "Machen: Herz stumpf, Ohren schwer, Augen verklebt, damit es nicht umkehrt und man es heilt",
+      "ref": "ISA.6.10",
+      "role": "tun",
+      "child": "s3"
+     }
+    ],
+    "visual": "outline",
+    "basis": "text"
+   },
+   {
+    "id": "s3",
+    "pattern": "reversal",
+    "subtype": "Herz, Ohren, Augen ↔ Augen, Ohren, Herz",
+    "range": "ISA.6.10",
+    "elements": [
+     {
+      "label": "Herz stumpf machen ↔ damit es nicht mit seinem Herzen versteht",
+      "ref": "ISA.6.10",
+      "role": "aussen"
+     },
+     {
+      "label": "Ohren schwer machen ↔ damit es nicht mit seinen Ohren hört",
+      "ref": "ISA.6.10",
+      "role": "dazwischen"
+     },
+     {
+      "label": "Augen verkleben ↔ damit es nicht mit seinen Augen sieht",
+      "ref": "ISA.6.10",
+      "role": "Mitte"
+     }
+    ],
+    "visual": "mirror",
+    "basis": "proposal",
+    "source_de": "Beobachtung dieser Kernanalyse: Herz, Ohren, Augen kehren in umgekehrter Reihenfolge wieder. Die Reihenfolge steht im Text (6,10); dass sie als Spiegelbau gemeint ist, ist ein Vorschlag."
+   },
+   {
+    "id": "s4",
+    "pattern": "sequence",
+    "subtype": "bis … – und was weiter geschehen wird",
+    "range": "ISA.6.11-ISA.6.13",
+    "elements": [
+     {
+      "label": "Städte ohne Bewohner, Häuser ohne Menschen, das Ackerland eine Einöde",
+      "ref": "ISA.6.11",
+      "role": "1"
+     },
+     {
+      "label": "JHWH wird die Menschen weit wegbringen, und die Verlassenheit wird gross sein",
+      "ref": "ISA.6.12",
+      "role": "2"
+     },
+     {
+      "label": "Auch ein Zehntel, das noch da ist, wird wieder abgeweidet, wie Terebinthe und Eiche, bei denen nach dem Fällen ein Stumpf bleibt",
+      "ref": "ISA.6.13",
+      "role": "3"
+     },
+     {
+      "label": "Ein heiliger Same ist sein Stumpf",
+      "ref": "ISA.6.13",
+      "role": "was bleibt"
+     }
+    ],
+    "features": {
+     "numbers": [
+      {
+       "ref": "ISA.6.13",
+       "note": "ein Zehntel"
+      }
+     ]
+    },
+    "visual": "stairs",
+    "basis": "text"
+   }
+  ]
+ },
+ "moments": [
+  {
+   "reference": "ISA.6.8",
+   "text_de": "Der Herr fragt: «Wen soll ich senden, und wer geht für uns?» Jesaja sagt: «Hier bin ich, sende mich!»",
+   "reason_de": "Wendepunkt (Kriterium 2) und Erkennungsmoment (Kriterium 4).",
+   "keywords": [
+    "Wen soll ich senden",
+    "Hier bin ich, sende mich"
+   ]
+  },
+  {
+   "reference": "ISA.6.9-ISA.6.10",
+   "text_de": "Jesaja soll diesem Volk sagen: «Hört immerzu, und versteht nicht!», und sein Herz stumpf machen, damit es nicht versteht und umkehrt und man es heilt.",
+   "reason_de": "Trägt die Kernaussage (Kriterium 1): der Auftrag.",
+   "keywords": [
+    "Hört immerzu, und versteht nicht",
+    "Mach das Herz dieses Volkes stumpf"
+   ]
+  },
+  {
+   "reference": "ISA.6.11-ISA.6.13",
+   "text_de": "Auf die Frage «Wie lange, Herr?» antwortet der Herr: bis die Städte verwüstet daliegen und das Ackerland eine Einöde ist. JHWH wird die Menschen weit wegbringen; auch ein Zehntel, das noch da ist, wird wieder abgeweidet. Ein heiliger Same ist sein Stumpf.",
+   "reason_de": "Ausgang (Kriterium 3).",
+   "keywords": [
+    "Wie lange, Herr",
+    "Bis die Städte verwüstet daliegen",
+    "Ein heiliger Same ist sein Stumpf"
+   ]
+  }
+ ],
+ "omitted_de": [
+  "Die Häuser ohne Menschen (6,11) und die grosse Verlassenheit mitten im Land (6,12) – in structure s4"
+ ],
+ "persons": [
+  "FIG-GOTT",
+  "FIG-JESAJA",
+  "FIG-GRUPPE-ISRAEL"
+ ],
+ "places": [],
+ "basis": [
+  {
+   "field": "text_de",
+   "reference": "ISA.6.8-ISA.6.13",
+   "fingerprint": "562c996aabe3ca6c"
+  }
+ ],
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "knowledge": {
+  "asserted_at": "2026-12-31",
+  "supersedes": null
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Frage, Sendung, Auftrag, Rückfrage und Antwort am Text 6,8–13 geprüft; die Befehle in 6,9–10 sind als Befehle erhalten; die Fassung der Septuaginta steht nur als Merkmal; der Spiegelbau in 6,10 ist als Vorschlag gekennzeichnet.",
+  "changes_de": [
+   "Kernaussage: «dem Volk sagen, dass es hört und nicht versteht» machte aus dem Befehl eine Feststellung; jetzt mit den Worten aus 6,9.",
+   "Kernaussage, Moment 3 und Zusammenfassung: 6,12 gehört nicht mehr zum «bis»-Satz, sondern ist eine eigene Ankündigung; in beiden Sprachen.",
+   "Zusammenfassung: «wie ein gefällter Baum» → die Terebinthe und die Eiche (6,13); verglichen wird das Abweiden, der Stumpf bleibt nach dem Fällen; in beiden Sprachen.",
+   "omitted und structure s4: Häuser ohne Menschen und die Verlassenheit (6,11–12) nachgetragen.",
+   "Leitwort «dieses Volk»: Die Rolle gilt nur für diese Stelle, nicht für alle genannten."
+  ]
+ }
+}
