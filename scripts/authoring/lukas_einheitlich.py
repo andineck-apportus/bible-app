@@ -53,12 +53,16 @@ die indirekte Rede (Konjunktiv «er heb»). Der Imperativ von «haa» heisst abe
 Apostroph in englischen Buchtiteln («The Preface to Luke's Gospel») und Datensatz-IDs im Text («FIND-LUK-0008» als Wort
 «FIND»); Regelvorschläge in der Rückmeldung vom 2026-11-21.
 """
+import functools
+import json
 import os
+import pathlib
 import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import mundart  # noqa: E402  (scripts/mundart.py)
+import refs  # noqa: E402
 
 DATUM = "2026-10-26"
 GRUND = "Vereinheitlichung Lukas 2026-10-26"
@@ -247,11 +251,30 @@ def _ohne_fehlalarm(t):
     return FEHLALARM_ID.sub("", FEHLALARM_TITEL.sub(r"\1s ", FEHLALARM.sub(r"\1aa", t)))
 
 
+@functools.lru_cache(maxsize=None)
+def _feste_namen():
+    """{Buch: Einträge aus `begriffe` (texte_daten/<BUCH>/buch.json), die in beiden Sprachen gleich lauten und in MUNDART stehen}."""
+    out = {}
+    for p in (pathlib.Path(__file__).resolve().parent / "texte_daten").glob("*/buch.json"):
+        out[p.parent.name] = {b["gsw"] for b in json.loads(p.read_text(encoding="utf-8")).get("begriffe", [])
+                              if b.get("gsw") and b["gsw"] == b.get("de") and b["gsw"].lower() in MUNDART}
+    return out
+
+
+def _namen_fuer(wo):
+    """Feste Namen des Buchs, dessen Kürzel in wo steht («1CH 2 Text», «TU-1CH-002-042-055»); nennt wo kein Buch, die aller Bücher."""
+    codes = set(re.findall(r"(?<![A-Z0-9])(?:[1-3][A-Z]{2}|[A-Z]{3})(?![A-Z0-9])", wo)) & refs.CODES
+    return {n for b, namen in _feste_namen().items() if not codes or b in codes for n in namen}
+
+
 def pruefe_mundart(texte, wo, streng=True):
     """Bricht ab, wenn ein Mundart-Text eine abgelöste Form der Lukas-Liste (MUNDART) oder – mit streng (Vorgabe) – einen
-    Fund von scripts/mundart.py (docs/ZUERITUEUETSCH.md) enthält. Ausgenommen sind die Fehlalarme in FEHLALARM."""
+    Fund von scripts/mundart.py (docs/ZUERITUEUETSCH.md) enthält. Ausgenommen sind die Fehlalarme in FEHLALARM und, nur
+    für die Liste MUNDART, feste Namen des Buchs in genau dieser Schreibung: Der Mann «Schaaf» ([[1CH.2.47]], [[1CH.2.49]])
+    ist kein falsch geschriebenes «Schaf». Die Tiere mit «aa» fallen in jenem Buch darum nicht mehr auf."""
     texte = list(_flach(list(texte)))
-    alt = sorted({f"{w} -> {MUNDART[w.lower()]}" for t in texte for w in _WORT.findall(t) if w.lower() in MUNDART})
+    namen = _namen_fuer(wo)
+    alt = sorted({f"{w} -> {MUNDART[w.lower()]}" for t in texte for w in _WORT.findall(t) if w.lower() in MUNDART and w not in namen})
     funde = sorted({f"{g} -> {neu} [{regel}]" for t in texte
                     for g, regel, neu in mundart.pruefe(_ohne_fehlalarm(t))}) if streng else []
     if alt or funde:

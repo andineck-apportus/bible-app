@@ -127,4 +127,18 @@ els8[7]["label"] = els8[5]["label"]
 kernanalyse.check_structure(e8, f8)
 assert len(f8) == 1 and "heissen gleich" in f8[0], f8
 
+# 9. Ein fester Name gilt nur in seinem Buch und nur in genau dieser Schreibung nicht als falsche Mundart (1CH 2,47.49: «Schaaf»)
+def gemeldet(text, wo):
+    try:
+        B.lukas_einheitlich.pruefe_mundart([text], wo)
+    except SystemExit as e:
+        return "Schaaf -> schaf" in str(e) or "schaaf -> schaf" in str(e)
+    return False
+
+
+for wo9 in ("1CH 2 Text", "TU-1CH-002-042-055", "1CH.txt:7", "BRIEFE.txt:7"):   # Text, Kernanalyse, Menschen und Orte; ohne Buch gilt der Name
+    assert not gemeldet("de Schaaf", wo9), wo9
+for text9, wo9 in (("es schaaf", "1CH 2 Text"), ("de Schaaf", "2SA 7 Text"), ("de Schaaf", "TU-2SA-007-001-017")):
+    assert gemeldet(text9, wo9), (text9, wo9)
+
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")
