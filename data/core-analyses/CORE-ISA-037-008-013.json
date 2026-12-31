@@ -158,7 +158,11 @@
         "ISA.36.7",
         "ISA.36.9",
         "ISA.36.15",
-        "ISA.37.10"
+        "ISA.37.10",
+        "ISA.42.17",
+        "ISA.47.10",
+        "ISA.50.10",
+        "ISA.59.4"
        ],
        "role": "37,10: der Gott, auf den Hiskija vertraut"
       }
@@ -222,11 +226,184 @@
   "first_asserted_at": "2026-12-31",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Rückkehr des Rabschake, Nachricht über Tirhaka und Botschaft an Hiskija an 37,8–13 geprüft.",
+  "changes_de": [
+   "Zusammenfassung: «etwa» gehört zu den Göttern der Nationen, nicht zu den Orten (37,12).",
+   "Leitwort «vertrauen»: Stellenliste an die übrigen Kapitel angeglichen."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Rückkehr – Nachricht – neue Boten",
+       "range": "ISA.37.8-ISA.37.13",
+       "elements": [
+        {
+         "label": "Der Rabschake hat gehört, dass der König von Assyrien von Lachisch aufgebrochen ist; er kehrt zurück und findet ihn im Kampf gegen Libna",
+         "ref": "ISA.37.8",
+         "role": "Rückkehr",
+         "links": [
+          "ISA.36.2"
+         ]
+        },
+        {
+         "label": "Der König von Assyrien hört: Tirhaka, der König von Kusch, ist ausgezogen, um gegen ihn zu kämpfen",
+         "ref": "ISA.37.9",
+         "role": "Nachricht",
+         "links": [
+          "ISA.37.7"
+         ]
+        },
+        {
+         "label": "Er schickt Boten zu Hiskija",
+         "ref": "ISA.37.9",
+         "role": "Boten"
+        },
+        {
+         "label": "Die Botschaft an Hiskija, den König von Juda",
+         "ref": "ISA.37.10-ISA.37.13",
+         "role": "Drohung",
+         "child": "s2"
+        }
+       ],
+       "features": {
+        "open_end": [
+         {
+          "ref": "ISA.37.9",
+          "note": "Ob es zum Kampf mit Tirhaka kommt, erzählt der Text nicht."
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ISA.37.9",
+          "note": "Ob das die Nachricht ist, von der [[ISA.37.7]] redet, sagt der Text nicht."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "2KI.19.8-2KI.19.13"
+          ],
+          "kind": "gleiche Erzählung",
+          "note": "Dort schickt er «wieder» Boten; hier heisst es ein zweites Mal «er hörte es»."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "argument",
+       "subtype": "Behauptung → Beleg → Fragen",
+       "range": "ISA.37.10-ISA.37.13",
+       "elements": [
+        {
+         "label": "Dein Gott soll dich nicht täuschen, wenn er sagt, Jerusalem werde nicht in die Hand des Königs von Assyrien gegeben",
+         "ref": "ISA.37.10",
+         "role": "Behauptung",
+         "links": [
+          "ISA.36.14-ISA.36.15"
+         ]
+        },
+        {
+         "label": "Die Könige von Assyrien haben alle Länder ganz und gar vernichtet. Und du solltest gerettet werden?",
+         "ref": "ISA.37.11",
+         "role": "Beleg"
+        },
+        {
+         "label": "Haben die Götter der Nationen sie etwa gerettet: Gosan, Haran, Rezef und die Leute von Eden?",
+         "ref": "ISA.37.12",
+         "role": "Frage",
+         "links": [
+          "ISA.36.18"
+         ]
+        },
+        {
+         "label": "Wo sind die Könige von Hamat, Arpad, Sefarwajim, Hena und Iwa?",
+         "ref": "ISA.37.13",
+         "role": "Frage",
+         "links": [
+          "ISA.36.19"
+         ]
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "der König von Assyrien (durch Boten)",
+          "to": "Hiskija",
+          "refs": [
+           "ISA.37.10-ISA.37.13"
+          ]
+         }
+        ],
+        "stance": [
+         {
+          "ref": "ISA.37.12",
+          "note": "Der König von Assyrien stellt den Gott Hiskijas neben die Götter der Nationen; Hiskija widerspricht im Gebet ([[ISA.37.19]])."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "retten",
+          "refs": [
+           "ISA.31.5",
+           "ISA.36.14",
+           "ISA.36.15",
+           "ISA.36.18",
+           "ISA.36.19",
+           "ISA.36.20",
+           "ISA.37.11",
+           "ISA.37.12",
+           "ISA.38.6"
+          ],
+          "role": "die Frage aus 36,18–20 kehrt wieder; in 31,5 steht dasselbe Verb («entreissen»)"
+         },
+         {
+          "word": "vertrauen",
+          "refs": [
+           "ISA.12.2",
+           "ISA.26.3",
+           "ISA.26.4",
+           "ISA.30.12",
+           "ISA.30.15",
+           "ISA.31.1",
+           "ISA.36.4",
+           "ISA.36.5",
+           "ISA.36.6",
+           "ISA.36.7",
+           "ISA.36.9",
+           "ISA.36.15",
+           "ISA.37.10"
+          ],
+          "role": "37,10: der Gott, auf den Hiskija vertraut"
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "ISA.36.14",
+          "kind": "gleicher Ausdruck",
+          "note": "Dort soll Hiskija das Volk nicht täuschen, hier sein Gott ihn."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      }
+     ]
+    },
     "omitted_de": [
      "Dass der Rabschake den Aufbruch von Lachisch gehört hatte (37,8) – in structure s1"
     ]

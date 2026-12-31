@@ -68,7 +68,11 @@
         "ISA.36.7",
         "ISA.36.9",
         "ISA.36.15",
-        "ISA.37.10"
+        "ISA.37.10",
+        "ISA.42.17",
+        "ISA.47.10",
+        "ISA.50.10",
+        "ISA.59.4"
        ],
        "role": "trägt die erste Rede (36,4–9) und kehrt in der zweiten wieder (36,15)"
       },
@@ -134,7 +138,7 @@
       "role": "JHWH"
      },
      {
-      "label": "auf Reiter: Hiskija könne keine für zweitausend Pferde stellen",
+      "label": "auf Streitwagen und Reiter: zweitausend Pferde, «wenn du für sie Reiter stellen kannst»",
       "ref": "ISA.36.8-ISA.36.9",
       "role": "Reiter"
      }
@@ -200,15 +204,15 @@
  "basis": [
   {
    "record": "CORE-ISA-036-001-003",
-   "fingerprint": "c648120a1612e108"
+   "fingerprint": "b066e75fef177b5f"
   },
   {
    "record": "CORE-ISA-036-004-010",
-   "fingerprint": "21e9d7f2e324f9d5"
+   "fingerprint": "c8ae2e1d151fd2b6"
   },
   {
    "record": "CORE-ISA-036-011-022",
-   "fingerprint": "98bbc56a5fe66b69"
+   "fingerprint": "63990c87e6f037fd"
   }
  ],
  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
@@ -217,11 +221,147 @@
   "first_asserted_at": "2026-12-31",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Hauptaussage und alle drei Abschnitte an Kapitel 36 geprüft.",
+  "changes_de": [
+   "Aufbau: Bei den zweitausend Pferden steht die Bedingung aus 36,8, nicht die Behauptung, Hiskija könne keine Reiter stellen.",
+   "Leitwort «vertrauen»: Stellenliste an die übrigen Kapitel angeglichen."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Feldzug – Rede an Hiskija – Rede an das Volk – Schweigen",
+       "range": "ISA.36.1-ISA.36.22",
+       "elements": [
+        {
+         "label": "Sanherib nimmt die befestigten Städte Judas ein; der Rabschake kommt mit einem grossen Heer nach Jerusalem",
+         "ref": "ISA.36.1-ISA.36.3",
+         "role": "Feldzug"
+        },
+        {
+         "label": "Der Rabschake lässt Hiskija fragen: Auf wen vertraust du?",
+         "ref": "ISA.36.4-ISA.36.10",
+         "role": "Rede an Hiskija",
+         "child": "s2"
+        },
+        {
+         "label": "Der Rabschake ruft dem Volk auf der Mauer zu: Hört nicht auf Hiskija!",
+         "ref": "ISA.36.11-ISA.36.20",
+         "role": "Rede an das Volk"
+        },
+        {
+         "label": "Sie schweigen; die Beamten melden Hiskija die Worte des Rabschake mit zerrissenen Kleidern",
+         "ref": "ISA.36.21-ISA.36.22",
+         "role": "Schweigen",
+         "links": [
+          "ISA.37.1"
+         ]
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "vertrauen",
+          "refs": [
+           "ISA.12.2",
+           "ISA.26.3",
+           "ISA.26.4",
+           "ISA.30.12",
+           "ISA.30.15",
+           "ISA.31.1",
+           "ISA.36.4",
+           "ISA.36.5",
+           "ISA.36.6",
+           "ISA.36.7",
+           "ISA.36.9",
+           "ISA.36.15",
+           "ISA.37.10"
+          ],
+          "role": "trägt die erste Rede (36,4–9) und kehrt in der zweiten wieder (36,15)"
+         },
+         {
+          "word": "retten",
+          "refs": [
+           "ISA.31.5",
+           "ISA.36.14",
+           "ISA.36.15",
+           "ISA.36.18",
+           "ISA.36.19",
+           "ISA.36.20",
+           "ISA.37.11",
+           "ISA.37.12",
+           "ISA.38.6"
+          ],
+          "role": "trägt die zweite Rede (36,14–20)"
+         }
+        ],
+        "open_end": [
+         {
+          "ref": "ISA.36.22",
+          "note": "Ob JHWH Jerusalem rettet, bleibt offen; weiter in [[ISA.37.1]]."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "2KI.18.13-2KI.18.37"
+          ],
+          "kind": "gleiche Erzählung",
+          "note": "Dort zusätzlich mit der Zahlung Hiskijas an den König von Assyrien."
+         },
+         {
+          "ref": "ISA.10.9",
+          "kind": "ähnliche Rede",
+          "note": "[[ISA.10.8-ISA.10.11]]: Auch dort vergleicht der König von Assyrien Jerusalem mit den Städten, die er schon eingenommen hat."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "worauf Hiskija nach den Worten des Rabschake vertrauen könnte",
+       "range": "ISA.36.5-ISA.36.9",
+       "elements": [
+        {
+         "label": "auf Plan und Stärke: blosse Worte der Lippen",
+         "ref": "ISA.36.5",
+         "role": "Plan"
+        },
+        {
+         "label": "auf Ägypten: ein geknickter Stab aus Schilfrohr",
+         "ref": "ISA.36.6",
+         "role": "Ägypten"
+        },
+        {
+         "label": "auf JHWH: dessen Kulthöhen und Altäre Hiskija entfernt hat",
+         "ref": "ISA.36.7",
+         "role": "JHWH"
+        },
+        {
+         "label": "auf Reiter: Hiskija könne keine für zweitausend Pferde stellen",
+         "ref": "ISA.36.8-ISA.36.9",
+         "role": "Reiter"
+        }
+       ],
+       "visual": "grid",
+       "basis": "text"
+      }
+     ]
+    },
     "omitted_de": [
      "Ägypten als geknickter Stab und die Wette um 2000 Pferde (36,6.8) – im Abschnitt [[ISA.36.4-ISA.36.10]]",
      "Der Wechsel vom Aramäischen zum Judäischen (36,11–13) – im Abschnitt [[ISA.36.11-ISA.36.22]]",

@@ -133,7 +133,11 @@
         "ISA.36.7",
         "ISA.36.9",
         "ISA.36.15",
-        "ISA.37.10"
+        "ISA.37.10",
+        "ISA.42.17",
+        "ISA.47.10",
+        "ISA.50.10",
+        "ISA.59.4"
        ],
        "role": "auf Unterdrückung und Krummes vertrauen sie (30,12); im Vertrauen wird ihre Stärke liegen (30,15)"
       },
@@ -174,6 +178,28 @@
        "kind": "ähnlicher Auftrag",
        "note": "Auch dort soll auf eine Tafel geschrieben werden."
       }
+     ],
+     "modality": [
+      {
+       "refs": [
+        "ISA.30.8"
+       ],
+       "kind": "Aufforderung"
+      },
+      {
+       "refs": [
+        "ISA.30.15"
+       ],
+       "kind": "Zusage",
+       "note": "Danach steht: «Aber ihr habt nicht gewollt.»"
+      },
+      {
+       "refs": [
+        "ISA.30.13-ISA.30.14",
+        "ISA.30.16-ISA.30.17"
+       ],
+       "kind": "Ankündigung"
+      }
      ]
     },
     "visual": "outline",
@@ -182,7 +208,7 @@
    {
     "id": "s2",
     "pattern": "series",
-    "subtype": "fünf Forderungen an die Seher",
+    "subtype": "Forderungen an die Seher",
     "range": "ISA.30.10-ISA.30.11",
     "elements": [
      {
@@ -289,7 +315,7 @@
       {
        "ref": "DEU.32.30",
        "kind": "ähnliches Bild",
-       "note": "Auch dort verfolgt einer tausend."
+       "note": "Dort steht die Frage, wie einer tausend verfolgen könnte."
       }
      ]
     },
@@ -353,11 +379,308 @@
   "first_asserted_at": "2026-12-31",
   "supersedes": null
  },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Auftrag zum Aufschreiben, Rede des Volks an die Seher, Schuld als Riss, Wort der Umkehr und Flucht an 30,8–17 geprüft; die Sprecher stimmen.",
+  "changes_de": [
+   "Aufbau: Die Zahl «fünf» bei den Forderungen an die Seher stimmte nicht mit dem Text überein und ist weggelassen.",
+   "Satzarten im Aufbau festgehalten: Aufforderung, Zusage, Ankündigung.",
+   "Verweis auf 5. Mose 32,30: Dort steht eine Frage.",
+   "Zusammenfassung: «Krummes» neben «Unterdrückung» ergänzt (30,12).",
+   "Leitwort «vertrauen»: Stellenliste an die übrigen Kapitel angeglichen."
+  ]
+ },
  "revision_log": [
   {
    "date": "2026-12-31",
    "change_de": "Überarbeitet",
    "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Auftrag – Grund – zwei Worte des Heiligen Israels",
+       "range": "ISA.30.8-ISA.30.17",
+       "elements": [
+        {
+         "label": "Schreib es auf eine Tafel und ritze es in ein Buch ein, damit es da ist, bis in Ewigkeit",
+         "ref": "ISA.30.8",
+         "role": "Auftrag"
+        },
+        {
+         "label": "Denn ein widerspenstiges Volk ist es, verlogene Kinder, die nicht auf die Weisung JHWHs hören wollen",
+         "ref": "ISA.30.9",
+         "role": "Grund"
+        },
+        {
+         "label": "Was sie zu den Sehern sagen",
+         "ref": "ISA.30.10-ISA.30.11",
+         "role": "ihre Worte",
+         "child": "s2"
+        },
+        {
+         "label": "So spricht der Heilige Israels: Weil ihr dieses Wort verworfen habt, wird diese Schuld werden wie ein Riss",
+         "ref": "ISA.30.12-ISA.30.14",
+         "role": "erstes Wort",
+         "child": "s3"
+        },
+        {
+         "label": "So spricht der Herr JHWH, der Heilige Israels: In Umkehr und Ruhe werdet ihr gerettet werden; aber ihr habt nicht gewollt",
+         "ref": "ISA.30.15-ISA.30.17",
+         "role": "zweites Wort",
+         "child": "s4"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "der Text nennt den Redenden nicht",
+          "to": "ein Einzelner, wohl Jesaja",
+          "refs": [
+           "ISA.30.8"
+          ],
+          "note": "In [[ISA.8.1]] bekommt Jesaja einen ähnlichen Auftrag."
+         },
+         {
+          "who": "das Volk",
+          "to": "die Seher",
+          "refs": [
+           "ISA.30.10-ISA.30.11"
+          ]
+         },
+         {
+          "who": "FIG-GOTT",
+          "to": "das Volk («ihr»)",
+          "refs": [
+           "ISA.30.12-ISA.30.17"
+          ],
+          "note": "Zweimal eingeleitet mit «So spricht …» (30,12.15)."
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "der Heilige Israels",
+          "refs": [
+           "ISA.1.4",
+           "ISA.5.19",
+           "ISA.5.24",
+           "ISA.10.20",
+           "ISA.12.6",
+           "ISA.17.7",
+           "ISA.29.19",
+           "ISA.30.11",
+           "ISA.30.12",
+           "ISA.30.15",
+           "ISA.31.1",
+           "ISA.37.23",
+           "ISA.41.14",
+           "ISA.41.16",
+           "ISA.41.20",
+           "ISA.43.3",
+           "ISA.43.14",
+           "ISA.45.11",
+           "ISA.47.4",
+           "ISA.48.17",
+           "ISA.49.7",
+           "ISA.54.5",
+           "ISA.55.5",
+           "ISA.60.9",
+           "ISA.60.14"
+          ],
+          "role": "das Volk will ihn aus den Augen haben (30,11), und er antwortet zweimal (30,12.15)"
+         },
+         {
+          "word": "nicht wollen",
+          "refs": [
+           "ISA.28.12",
+           "ISA.30.9",
+           "ISA.30.15"
+          ],
+          "role": "rahmt den Abschnitt: Sie wollen nicht hören (30,9), sie haben nicht gewollt (30,15)"
+         },
+         {
+          "word": "vertrauen",
+          "refs": [
+           "ISA.12.2",
+           "ISA.26.3",
+           "ISA.26.4",
+           "ISA.30.12",
+           "ISA.30.15",
+           "ISA.31.1",
+           "ISA.36.4",
+           "ISA.36.5",
+           "ISA.36.6",
+           "ISA.36.7",
+           "ISA.36.9",
+           "ISA.36.15",
+           "ISA.37.10"
+          ],
+          "role": "auf Unterdrückung und Krummes vertrauen sie (30,12); im Vertrauen wird ihre Stärke liegen (30,15)"
+         },
+         {
+          "word": "Weg",
+          "refs": [
+           "ISA.30.11",
+           "ISA.30.21"
+          ],
+          "role": "hier «Weicht vom Weg ab», in 30,21 «Das ist der Weg, geht darauf!»"
+         },
+         {
+          "word": "Feldzeichen",
+          "refs": [
+           "ISA.5.26",
+           "ISA.11.10",
+           "ISA.11.12",
+           "ISA.13.2",
+           "ISA.18.3",
+           "ISA.30.17",
+           "ISA.31.9",
+           "ISA.33.23",
+           "ISA.49.22",
+           "ISA.62.10"
+          ],
+          "role": "hier Bild für das, was allein übrig bleibt"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ISA.30.15",
+          "note": "Ob die Umkehr zu JHWH gemeint ist oder die Rückkehr vom Weg nach Ägypten, sagt der Text nicht."
+         }
+        ],
+        "crossref": [
+         {
+          "ref": "ISA.8.1",
+          "kind": "ähnlicher Auftrag",
+          "note": "Auch dort soll auf eine Tafel geschrieben werden."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "series",
+       "subtype": "fünf Forderungen an die Seher",
+       "range": "ISA.30.10-ISA.30.11",
+       "elements": [
+        {
+         "label": "«Ihr sollt nichts sehen!»",
+         "ref": "ISA.30.10",
+         "role": "1"
+        },
+        {
+         "label": "«Schaut für uns nicht, was richtig ist!»",
+         "ref": "ISA.30.10",
+         "role": "2"
+        },
+        {
+         "label": "«Sagt uns Schmeichelhaftes, schaut Täuschungen!»",
+         "ref": "ISA.30.10",
+         "role": "3"
+        },
+        {
+         "label": "«Weicht vom Weg ab, biegt vom Pfad ab»",
+         "ref": "ISA.30.11",
+         "role": "4"
+        },
+        {
+         "label": "«schafft uns den Heiligen Israels aus den Augen!»",
+         "ref": "ISA.30.11",
+         "role": "5"
+        }
+       ],
+       "visual": "stairs",
+       "basis": "text"
+      },
+      {
+       "id": "s3",
+       "pattern": "cause",
+       "subtype": "weil – darum, mit zwei Bildern",
+       "range": "ISA.30.12-ISA.30.14",
+       "elements": [
+        {
+         "label": "Weil ihr dieses Wort verworfen habt und auf Unterdrückung und Krummes vertraut",
+         "ref": "ISA.30.12",
+         "role": "Grund"
+        },
+        {
+         "label": "darum wird diese Schuld für euch werden wie ein Riss an einer hohen Mauer, deren Zusammenbruch plötzlich kommt",
+         "ref": "ISA.30.13",
+         "role": "Folge: Mauer"
+        },
+        {
+         "label": "zerbrochen wie ein Krug, von dem keine Scherbe bleibt, um Feuer zu holen oder Wasser zu schöpfen",
+         "ref": "ISA.30.14",
+         "role": "Folge: Krug"
+        }
+       ],
+       "features": {
+        "interpretation": [
+         {
+          "ref": "ISA.30.14",
+          "note": "Wer zerbricht, sagt der Text nicht: Es kann «man» heissen oder JHWH meinen."
+         }
+        ]
+       },
+       "visual": "arrows",
+       "basis": "text"
+      },
+      {
+       "id": "s4",
+       "pattern": "dialogue",
+       "subtype": "Wort und Widerrede",
+       "range": "ISA.30.15-ISA.30.17",
+       "elements": [
+        {
+         "label": "In Umkehr und Ruhe werdet ihr gerettet werden, im Stillhalten und im Vertrauen wird eure Stärke liegen. Aber ihr habt nicht gewollt",
+         "ref": "ISA.30.15",
+         "role": "JHWH"
+        },
+        {
+         "label": "«Nein, auf Pferden wollen wir fliehen!»",
+         "ref": "ISA.30.16",
+         "role": "das Volk"
+        },
+        {
+         "label": "Darum werdet ihr fliehen",
+         "ref": "ISA.30.16",
+         "role": "JHWH"
+        },
+        {
+         "label": "«Und auf schnellen Tieren wollen wir reiten!»",
+         "ref": "ISA.30.16",
+         "role": "das Volk"
+        },
+        {
+         "label": "Darum werden eure Verfolger schnell sein",
+         "ref": "ISA.30.16",
+         "role": "JHWH"
+        },
+        {
+         "label": "Tausend fliehen vor dem Schelten eines Einzigen; ihr werdet fliehen, bis ihr übrig bleibt wie ein Mast und wie ein Feldzeichen",
+         "ref": "ISA.30.17",
+         "role": "Ausgang"
+        }
+       ],
+       "features": {
+        "crossref": [
+         {
+          "ref": "DEU.32.30",
+          "kind": "ähnliches Bild",
+          "note": "Auch dort verfolgt einer tausend."
+         }
+        ]
+       },
+       "visual": "dialogue",
+       "basis": "text"
+      }
+     ]
+    },
     "omitted_de": [
      "Dass das Volk den Sehern das Sehen verbietet und sagt, sie sollten vom Weg abweichen (30,10–11) – in structure s2",
      "Der zerbrochene Krug, von dem keine brauchbare Scherbe bleibt (30,14) – in structure s3",

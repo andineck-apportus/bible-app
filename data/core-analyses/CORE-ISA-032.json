@@ -55,10 +55,12 @@
         "ISA.5.16",
         "ISA.9.7",
         "ISA.16.5",
+        "ISA.26.9",
         "ISA.28.17",
         "ISA.32.1",
         "ISA.32.16",
         "ISA.33.5",
+        "ISA.54.17",
         "ISA.56.1",
         "ISA.58.2",
         "ISA.59.9",
@@ -184,7 +186,7 @@
  "basis": [
   {
    "record": "CORE-ISA-032-001-008",
-   "fingerprint": "ce95f9032d5afd83"
+   "fingerprint": "f972aae79efccf38"
   },
   {
    "record": "CORE-ISA-032-009-014",
@@ -192,12 +194,152 @@
   },
   {
    "record": "CORE-ISA-032-015-020",
-   "fingerprint": "eecd2c6fdd368bb2"
+   "fingerprint": "daf3dbcb01b60dbe"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "review": {
+  "date": "2026-12-31",
+  "by_de": "Weitere Instanz (hat die Kernanalyse nicht geschrieben), gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+  "summary_de": "Hauptaussage und alle drei Abschnitte an Kapitel 32 geprüft; der Umschlag bei «bis» (32,15) ist enthalten.",
+  "changes_de": [
+   "Leitwort «Recht und Gerechtigkeit»: Stellenliste an die übrigen Kapitel angeglichen."
+  ]
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "König – Frauen und Stadt – Geist",
+       "range": "ISA.32.1-ISA.32.20",
+       "elements": [
+        {
+         "label": "Ein König wird in Gerechtigkeit regieren, und Fürsten werden nach dem Recht herrschen",
+         "ref": "ISA.32.1-ISA.32.8",
+         "role": "König"
+        },
+        {
+         "label": "Die sorglosen Frauen sollen zittern; die lärmende Stadt ist verlassen",
+         "ref": "ISA.32.9-ISA.32.14",
+         "role": "Frauen und Stadt",
+         "child": "s2"
+        },
+        {
+         "label": "bis Geist aus der Höhe ausgegossen wird: Recht, Gerechtigkeit und Frieden",
+         "ref": "ISA.32.15-ISA.32.20",
+         "role": "Geist"
+        }
+       ],
+       "features": {
+        "leitwort": [
+         {
+          "word": "Recht und Gerechtigkeit",
+          "refs": [
+           "ISA.1.21",
+           "ISA.1.27",
+           "ISA.5.7",
+           "ISA.5.16",
+           "ISA.9.7",
+           "ISA.16.5",
+           "ISA.28.17",
+           "ISA.32.1",
+           "ISA.32.16",
+           "ISA.33.5",
+           "ISA.56.1",
+           "ISA.58.2",
+           "ISA.59.9",
+           "ISA.59.14"
+          ],
+          "role": "am Anfang vom König und den Fürsten (32,1), am Schluss in Wüste und Obstgarten (32,16)"
+         },
+         {
+          "word": "sorglos",
+          "refs": [
+           "ISA.32.9",
+           "ISA.32.11",
+           "ISA.32.18",
+           "ISA.33.20"
+          ],
+          "role": "sorglose Frauen sollen zittern (32,9.11), das Volk wird an sorglosen Ruheplätzen wohnen (32,18)"
+         },
+         {
+          "word": "für immer",
+          "refs": [
+           "ISA.32.14",
+           "ISA.32.17"
+          ],
+          "role": "verlassen «für immer» (32,14), dann «bis» (32,15); Ruhe und Sicherheit «für immer» (32,17)"
+         }
+        ],
+        "modality": [
+         {
+          "refs": [
+           "ISA.32.1-ISA.32.5",
+           "ISA.32.10",
+           "ISA.32.15-ISA.32.19"
+          ],
+          "kind": "Ankündigung"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "ISA.32.1",
+          "note": "Welcher König gemeint ist, sagt der Text nicht; auch nicht, ob seine Herrschaft und der Geist aus der Höhe (32,15) zur selben Zeit kommen."
+         }
+        ]
+       },
+       "visual": "outline",
+       "basis": "text"
+      },
+      {
+       "id": "s2",
+       "pattern": "contrast",
+       "subtype": "vorher ↔ wenn der Geist ausgegossen ist",
+       "range": "ISA.32.9-ISA.32.18",
+       "elements": [
+        {
+         "label": "Ihr sorglosen Frauen, die ihr euch sicher fühlt, zittert ↔ Mein Volk wird in sicheren Wohnungen wohnen und an sorglosen Ruheplätzen",
+         "ref": "ISA.32.9",
+         "role": "Sicherheit",
+         "links": [
+          "ISA.32.18"
+         ]
+        },
+        {
+         "label": "Auf dem Boden meines Volkes wachsen Dornen und Disteln ↔ Die Wüste wird zum Obstgarten werden",
+         "ref": "ISA.32.13",
+         "role": "Boden",
+         "links": [
+          "ISA.32.15"
+         ]
+        },
+        {
+         "label": "Ofel und Wachtturm sind zu Höhlen geworden für immer ↔ Ruhe und Sicherheit für immer",
+         "ref": "ISA.32.14",
+         "role": "für immer",
+         "links": [
+          "ISA.32.17"
+         ]
+        }
+       ],
+       "visual": "columns",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
