@@ -56,13 +56,13 @@
      "speakers": [
       {
        "who": "der Oberste der Hofbeamten",
-       "to": "FIG-DANIEL-JUNG",
+       "to": "FIG-DANIEL",
        "refs": [
         "DAN.1.10"
        ]
       },
       {
-       "who": "FIG-DANIEL-JUNG",
+       "who": "FIG-DANIEL",
        "to": "der Aufseher",
        "refs": [
         "DAN.1.11-DAN.1.13"
@@ -144,8 +144,11 @@
   "Warum die Speisen und der Wein Daniel unrein machen würden, sagt der Text nicht"
  ],
  "persons": [
-  "FIG-DANIEL-JUNG",
-  "FIG-GOTT"
+  "FIG-DANIEL",
+  "FIG-GOTT",
+  "FIG-ASCHPENAS",
+  "FIG-AUFSEHER-DANIEL",
+  "FIG-DREI-FREUNDE-DANIELS"
  ],
  "places": [],
  "basis": [
@@ -155,9 +158,121 @@
    "fingerprint": "2ede1d230a9ee71f"
   }
  ],
- "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung.",
+ "authorship_de": "KI-Entwurf (Claude) vom 2026-12-31 nach docs/VERDICHTUNG.md; keine fachliche Prüfung. Zuletzt überarbeitet am 2026-12-31: Überarbeitet.",
  "knowledge": {
   "asserted_at": "2026-12-31",
+  "first_asserted_at": "2026-12-31",
   "supersedes": null
- }
+ },
+ "revision_log": [
+  {
+   "date": "2026-12-31",
+   "change_de": "Überarbeitet",
+   "previous": {
+    "persons": [
+     "FIG-DANIEL-JUNG",
+     "FIG-GOTT"
+    ],
+    "structure": {
+     "root": "s1",
+     "units": [
+      {
+       "id": "s1",
+       "pattern": "sequence",
+       "subtype": "Vorsatz – Bedenken – Probe – Ergebnis",
+       "range": "DAN.1.8-DAN.1.16",
+       "elements": [
+        {
+         "label": "Daniel nimmt sich vor, sich mit den Speisen und dem Wein des Königs nicht unrein zu machen, und bittet den Obersten der Hofbeamten",
+         "ref": "DAN.1.8",
+         "role": "Vorsatz und Bitte"
+        },
+        {
+         "label": "Gott lässt Daniel beim Obersten der Hofbeamten Treue und Erbarmen finden",
+         "ref": "DAN.1.9",
+         "role": "Gott handelt"
+        },
+        {
+         "label": "Der Oberste fürchtet den König: Sehen ihre Gesichter schlechter aus als die der anderen, bringen sie ihn um seinen Kopf",
+         "ref": "DAN.1.10",
+         "role": "Bedenken"
+        },
+        {
+         "label": "Daniel schlägt dem Aufseher vor, sie zehn Tage lang mit Gemüse und Wasser auf die Probe zu stellen und dann ihr Aussehen anzusehen",
+         "ref": "DAN.1.11-DAN.1.13",
+         "role": "Vorschlag"
+        },
+        {
+         "label": "Der Aufseher hört auf sie; am Ende der zehn Tage sehen sie besser aus als alle, die die Speisen des Königs essen",
+         "ref": "DAN.1.14-DAN.1.15",
+         "role": "Probe und Ergebnis"
+        },
+        {
+         "label": "Der Aufseher nimmt jeweils ihre Speisen und den Wein weg und gibt ihnen Gemüse",
+         "ref": "DAN.1.16",
+         "role": "Folge"
+        }
+       ],
+       "features": {
+        "speakers": [
+         {
+          "who": "der Oberste der Hofbeamten",
+          "to": "FIG-DANIEL-JUNG",
+          "refs": [
+           "DAN.1.10"
+          ]
+         },
+         {
+          "who": "FIG-DANIEL-JUNG",
+          "to": "der Aufseher",
+          "refs": [
+           "DAN.1.11-DAN.1.13"
+          ]
+         }
+        ],
+        "leitwort": [
+         {
+          "word": "Aussehen",
+          "refs": [
+           "DAN.1.4",
+           "DAN.1.13",
+           "DAN.1.15"
+          ],
+          "role": "dasselbe hebräische Wort: gut aussehen müssen sie von Anfang an, und am Aussehen zeigt sich das Ergebnis der Probe"
+         }
+        ],
+        "numbers": [
+         {
+          "refs": [
+           "DAN.1.12",
+           "DAN.1.14",
+           "DAN.1.15"
+          ],
+          "note": "zehn Tage, dreimal genannt: Vorschlag, Probe, Ende"
+         }
+        ],
+        "interpretation": [
+         {
+          "ref": "DAN.1.8",
+          "note": "Den Grund für «unrein» nennt der Text nicht."
+         }
+        ],
+        "crossref": [
+         {
+          "refs": [
+           "GEN.39.21"
+          ],
+          "kind": "ähnliche Lage",
+          "note": "JHWH wendet Josef in Ägypten seine Treue zu und gibt ihm Gunst beim Vorsteher des Gefängnisses."
+         }
+        ]
+       },
+       "visual": "scenes",
+       "basis": "text"
+      }
+     ]
+    }
+   }
+  }
+ ]
 }
