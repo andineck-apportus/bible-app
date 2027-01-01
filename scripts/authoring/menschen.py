@@ -491,7 +491,20 @@ def weitere(D, e, s):
         x = teil_liste(D.stellen[i][3 if s == "de" else 4])
         dort = next((o["name"] for o in e["other"] if R[0] in o["refs"] and not aehnlich(e["name"], o["name"])), "")
         aus.append(f"{x if x.startswith('Torh') else klein(x)} ([[{R[0]}]]{dort and {'de': ', dort als ', 'gsw': ', deet als '}[s] + dort})")
-    return ({"de": "Auch ", "gsw": "Au "}[s] + reihe(aus, "und") + ".") if aus else ""
+    if len(aus) > 1 and re.search(r", (?:die|der|denen|wo) ", aus[-2]):   # ein Nebensatz endet mit Komma: «der Leviten, die heimkehren ([[…]]), und in der Liste …»
+        aus[-2] += ","
+    sippe_ = [r for r in e["refs"] if e["_rollen"].get(r) == "sippe" and r not in e["_gesagt"] and r not in e["_volk"]]
+    satz = {"de": "Auch ", "gsw": "Au "}[s] + reihe(aus, "und") + "." if aus else ""
+    teile = []
+    for feld, de, gsw in (("EZR.8.3-EZR.8.14", "kehren auch Männer mit Esra heim", "chömed au Manne mit em Esra hei"),
+                          ("EZR.10.18-EZR.10.43", "stehen auch Männer in der Liste derer, die eine ausländische Frau geheiratet haben", "stönd au Manne i de Lischte vo dene, won en usländischi Frau ghüratet händ")):
+        if R := [r for r in sippe_ if trifft(r, feld)]:
+            teile.append(f"{de if s == 'de' else gsw} ({marken(R[:2])})")
+    if teile:
+        nur = e["_zeile"] is not None and "Sippe" in D.stellen[e["_zeile"]][3]   # vorher steht schon «Nach diesem Namen heisst eine Sippe»
+        wer = {"de": "Aus dieser Sippe " if nur else "Aus der Sippe dieses Namens ", "gsw": "Us dere Sippe " if nur else "Us de Sippe mit däm Name "}[s]
+        satz += (" " if satz else "") + wer + {"de": "; aus ihr ", "gsw": "; us ire "}[s].join(teile) + "."
+    return satz
 
 
 def teil_liste(t):
@@ -641,6 +654,10 @@ def ortsvater(D, e, K, s):
     for r in e["refs"]:
         n = re.escape(e["name"])
         t, g = D.text["de"].get(r, "") if r.startswith("1CH.") else "", D.text["gsw"].get(r, "")
+        if e["gender"] == "m" and (m := re.search(rf"das sind die (Väter von [\w-]+): [^.]*(?<![\wäöü]){n}(?![\wäöü])", t)):   # «Und das sind die Väter von Etam: Jesreel, Jischma und Jidbasch»
+            h = re.search(r"d (Vätter vo [\w-]+):", g)
+            return {"de": f"Im Text einer der «{m[1]}» ([[{r}]]); gemeint sind wohl Gründer oder Oberhäupter des Ortes.",
+                    "gsw": f"Im Text eine vo de «{h[1]}» ([[{r}]]); gmeint sind wohl Gründer oder Oberhäupter vom Ort."}[s]
         m = re.search(rf"(?<![\wäöü]){n}(?:, sein Erstgeborener – das war|,| war) (?:der|den|dem) Vater ((?:von |des |der )[^,.;:–]+)", t) or re.search(rf"(?<!, )[dD]er Vater (von [\w-]+), {n}", t)
         if m and not any(x in m[1] for x in kinder):
             h = re.search(rf"(?<![\wäöü]){n}(?:, sin Erschtgeborene – das isch|(?: worde| überchoo)?,| isch) (?:de|em) Vatter ((?:vo |vom |vo de )[^,.;:–]+?)(?: gsii)?(?= –|[,.;:–])", g) or re.search(rf"[dD]e Vatter (vo [\w-]+), (?:de )?{n}", g)
@@ -751,8 +768,8 @@ def text(e, D, K, s):
         m = reihe([f"[[{r}]]" for r in e["_volk"][:3]], "und")
         L.append({"de": f"In {m} steht der Name für das Volk oder die Sippe dieses Namens.", "gsw": f"I {m} staat de Name für s Volk oder d Sippe mit däm Name."}[s])
     if e["_uid"] in D.regel["ort"]:
-        L.append({"de": "Vielleicht ist ein Ort gemeint: «Vater von» kann in diesen Listen auch «Gründer von» heissen.",
-                  "gsw": "Villicht isch en Ort gmeint: «Vatter vo» cha i dene Lischte au «Gründer vo» heisse."}[s])
+        L.append({"de": "Vielleicht ist ein Ort gemeint: In diesen Listen heisst auch der Gründer eines Ortes sein «Vater».",
+                  "gsw": "Villicht isch en Ort gmeint: I dene Lischte heisst au de Gründer vomene Ort sin «Vatter»."}[s])
     for i, _ in [x for x in (e["father"], e["mother"]) if x]:
         if (x := zweitname(D, e, K, i)) and x[1] not in " ".join(L):
             L.append({"de": f"{x[0]} ist wohl derselbe wie {x[1]} ([[{x[2]}]]).", "gsw": f"De {x[0]} isch wohl de gliich wie de {x[1]} ([[{x[2]}]])."}[s])
@@ -761,11 +778,13 @@ def text(e, D, K, s):
             L.append({"de": f"Ob damit {n} aus [[{K[i]['refs'][0]}]] gemeint ist, sagt der Text nicht.", "gsw": f"Öb damit de {n} us [[{K[i]['refs'][0]}]] gmeint isch, seit de Text nöd."}[s])
     if e.get("_sippe"):
         zwei = len(e["_sippe"]) > 1
-        L.append({"de": f"So {'heissen auch zwei Sippen' if zwei else 'heisst auch eine Sippe'} der Heimkehrer ({marken(e['_sippe'])}); ob ein einzelner Mensch oder die Sippe gemeint ist, sagt der Text nicht.",
-                  "gsw": f"So {'heissed au zwei Sippe' if zwei else 'heisst au e Sippe'} vo de Heichehrte ({marken(e['_sippe'])}); öb en einzelne Mänsch oder d Sippe gmeint isch, seit de Text nöd."}[s])
+        offen = (("ob es dieselbe ist", "öb s di gliich isch") if set(e["_rollen"].values()) == {"sippe"} else   # «Von den Nachkommen von Bani»: sicher eine Sippe
+                 ("ob ein einzelner Mensch oder die Sippe gemeint ist", "öb en einzelne Mänsch oder d Sippe gmeint isch"))
+        L.append({"de": f"So {'heissen auch zwei Sippen' if zwei else 'heisst auch eine Sippe'} der Heimkehrer ({marken(e['_sippe'])}); {offen[0]}, sagt der Text nicht.",
+                  "gsw": f"So {'heissed au zwei Sippe' if zwei else 'heisst au e Sippe'} vo de Heigchehrte ({marken(e['_sippe'])}); {offen[1]}, seit de Text nöd."}[s])
     er = {"de": "sie" if e["gender"] == "w" else "er", "gsw": "si" if e["gender"] == "w" else "er"}[s]
-    if e.get("maybe"):
-        b = reihe([beiname(K[x["id"]], K, s, e) for x in e["maybe"]], "oder")
+    if M := [x for x in e.get("maybe", []) if not (e.get("_sippe") and e["_sippe"][0] in K[x["id"]]["refs"])]:   # die Sippe nennt schon der Satz davor
+        b = reihe([beiname(K[x["id"]], K, s, e, D) for x in M], "oder")
         L.append({"de": f"Ob {er} {'dieselbe' if e['gender'] == 'w' else 'derselbe'} ist wie {b}, sagt der Text nicht.",
                   "gsw": f"Öb {er} {'di gliich' if e['gender'] == 'w' else 'de gliich'} isch wie {b}, seit de Text nöd."}[s])
     if e.get("_viele"):
@@ -803,11 +822,13 @@ def spanne(R):
     return [x for g in L for x in ([f"{g[0]}-{g[-1]}"] if len(g) > 2 else g)][:6]
 
 
-def beiname(x, K, s, e=None):
+def beiname(x, K, s, e=None, D=None):
     """Name im Satz eines anderen: «Hilkija ([[2KI.22.4]])»; stehen zwei Gleichnamige im selben Vers, hilft die Stelle nicht"""
     n = kurzname(x["name"])
     fremd = {r for o in x.get("other", []) if not aehnlich(x["name"], o["name"]) for r in o["refs"]}
     hier = next((r for r in x["refs"] if r not in fremd), x["refs"][0])   # Johanan heisst in Nehemia 12,11 Jonatan
+    if e and D and e["father"] and hier not in e["refs"]:   # am besten der Vers, der auch denselben Vater nennt: «Johanans, des Sohnes Eljaschibs»
+        hier = next((r for r in x["refs"] if r not in fremd and im_vers(D, kurzname(K[e["father"][0]]["name"]), r)), hier)
     if e and hier in e["refs"]:
         return {"de": f"{'die' if x['gender'] == 'w' else 'der'} andere {n} im selben Vers", "gsw": f"{'di' if x['gender'] == 'w' else 'de'} ander {n} im gliiche Värs"}[s]
     art = "" if s == "de" else "d " if x["gender"] == "w" else "de "
