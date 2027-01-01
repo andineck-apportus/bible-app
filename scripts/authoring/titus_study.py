@@ -33,7 +33,7 @@ FINDINGS = [
  ("FIND-TIT-0002", "TU-TIT-001-010-016", "quotation",
   "[[TIT.1.12]] zitiert einen griechischen Vers (Hexameter): «Kreter sind immer Lügner, böse Tiere, faule Bäuche». Die Wendung «Kreter sind immer Lügner» steht auch beim Dichter Kallimachos; Clemens von Alexandria (um 200) schreibt den Vers Epimenides von Kreta zu.",
   ["TIT.1.12"], "probable", "Kallimachos, Hymnos auf Zeus 8; Clemens von Alexandria, Stromata 1,59. Die Zuschreibung an Epimenides ist antike Überlieferung, nicht gesichert.",
-  "[[TIT.1.12]] zitiert en griechische Vers (Hexameter): «Kreter sind immer Lugner, bösi Tier, fuuli Büüch». D Wändig «Kreter sind immer Lugner» staat au bim Dichter Kallimachos; de Clemens vo Alexandria (um 200) schriibt de Vers em Epimenides vo Kreta zue.",
+  "[[TIT.1.12]] zitiert en griechische Vers (Hexameter): «Kreter sind immer Lügner, bösi Tier, fuuli Büüch». D Wändig «Kreter sind immer Lügner» staat au bim Dichter Kallimachos; de Clemens vo Alexandria (um 200) schriibt de Vers em Epimenides vo Kreta zue.",
   "Kallimachos, Hymnos uf Zeus 8; Clemens vo Alexandria, Stromata 1,59. D Zueschriibig a de Epimenides isch antiki Überliferig, nöd gsicheret."),
  ("FIND-TIT-0003", "TU-TIT-002-011-015", "key_terms",
   "Das Verb «erscheinen» (ἐπιφαίνω) und das Nomen «Erscheinen» (ἐπιφάνεια) tragen den Brief: Die Gnade Gottes «ist erschienen» ([[TIT.2.11]]), die Herrlichkeit wird erwartet ([[TIT.2.13]]), die Güte Gottes «erschien» ([[TIT.3.4]]).",

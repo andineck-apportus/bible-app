@@ -434,7 +434,7 @@ NOTES = [
                      "s Gricht aasäge, de grosse assyrische Stadt, wo um 700 v. Chr. Hauptstadt worde und 612 v. "
                      "Chr. undergange isch. De Jona flüchtet und erläbt dänn, wie Gott sich über d Stadt, wo "
                      "umchehrt, erbarmet; dergäge protestiert er mit em Bekänntnis us [[EXO.34.6]] ([[JON.4.2]]). S "
-                     "Buech hört mit ere offene Frag vo Gott uf ([[JON.4.11]]). Jesus redt vom «Zeiche vom Jona» "
+                     "Buech hört mit ere offene Frag vo Gott uuf ([[JON.4.11]]). Jesus redt vom «Zeiche vom Jona» "
                      "([[MAT.12.39-MAT.12.41]]). De Name Jona heisst «Tuube».",
              "uncertain": "Traditionell wird s Buech als Bricht über Ereigniss vom 8. Jahrhundert v. Chr. gläse; "
                           "defür wird oft uf d Wort vo Jesus verwise. Vili Forscher läsed s als Lehrverzellig us "

@@ -214,7 +214,7 @@ GSW = {
  "PHP.3.13": "[Brüeder und Schwöschtere]{1}, [ich]{2} [meine]{5} [vo mir sälber]{3} [nöd]{4}, [dass ich s scho packt heb]{6}. [Eis]{7} [aber]{8}: [Ich vergisse]{12}, [was]{9,10} [hinder mir]{11} liit, [und]{14} [streck mich]{16} [nach däm]{13} [uus]{16}, [was vor mir]{15} liit,",
  "PHP.3.14": "[ich jage]{3} [uf s Ziil zue]{1,2}, [zum]{4,5} [Siegerpriis]{6} [vo de]{7} [himmlische]{8} [Beruefig]{9} [vo Gott]{10,11} [in]{12} [Christus Jesus]{13,14}.",
  "PHP.3.15": "[Mir alli]{1}, [wo]{1} [riif]{3} sind, [wänd]{5} [also]{2} [so]{4} [dänke]{5}; und{6} [wänn]{7} [ir]{10} [i öppisem]{8} [anders]{9} [dänked]{10}, [dänn offebaret]{16} [öi]{15} [Gott]{13,14} [au]{11} [das]{12}.",
- "PHP.3.16": "Nume{1}: [Wo]{2,3} [mir aachoo sind]{4}, da [wämmer]{7} [uf de gliiche Linie]{5,6} [wiitergaa]{7}.",
+ "PHP.3.16": "Nur{1}: [Wo]{2,3} [mir aachoo sind]{4}, da [wämmer]{7} [uf de gliiche Linie]{5,6} [wiitergaa]{7}.",
  "PHP.3.17": "[Mached s]{3} [mir]{2} [alli zäme nache]{1}, [Brüeder und Schwöschtere]{4}, und{5} [lueged uf]{6} [die]{7}, wo [so]{8} [läbed]{9}, [wie]{10} [ir]{11} [öis]{13} [als Vorbild]{12} [händ]{11}.",
  "PHP.3.18": "Dänn{2} [vili]{1} [läbed]{3} [als]{13} [Fiind]{14} [vom]{15} [Chrüüz]{16} [vo Christus]{17,18}; [vo dene]{4} han ich [öi]{7} [oft]{5} [gseit]{6}, [und]{9} [jetzt]{8} [säge ich s]{12} [au]{10} [mit Träne]{11}.",
  "PHP.3.19": "[Ires]{1} [Änd]{2,3} isch [s Verderbe]{4}, [ire]{5} [Gott]{6,7} isch [de Buuch]{8,9}, und{10} [iri Ehr]{11,12} [liit]{11,12} [i]{13} [irere]{16} [Schand]{14,15}; [si]{17} sind [uf s Irdische]{18,19} [uus]{20}.",
@@ -232,8 +232,8 @@ GSW = {
  "PHP.4.9": "[Was]{1} ir [au]{2} [glernt]{3} und{4} [überchoo]{5} und{6} [ghört]{7} und{8} [gseh händ]{9} [a]{10} [mir]{11}, [das]{12} [tüend]{13}! Und{14} [de]{15} [Gott]{16} [vom]{17} [Fride]{18} [isch]{19} [mit]{20} [öi]{21}.",
  "PHP.4.10": "[Ich han mich]{1} [aber]{2} [im]{3} [Herr]{4} [sehr]{5} [gfröit]{1}, [dass]{6} [ir]{9} [ändlich]{7,8} [wider ufblüet sind]{9}, [für]{11} [mich]{12} [z sorge]{10,13}. [Ir händ]{17} [ja]{14,15} [au]{16} [dra dänkt]{17}, [aber]{19} [es hät öi d Glägeheit gfehlt]{18}.",
  "PHP.4.11": "[Nöd]{1}, [dass]{2} ich das [wäge]{3} [Mangel]{4} [säg]{5}; dänn{7} [ich]{6} [han glernt]{8}, [zfride z sii]{12,13}, [wo]{9,10} [ich au bi]{11}.",
- "PHP.4.12": "[Ich cha]{1} [au]{2} [mit wenig uschoo]{3}, [ich cha]{4} [au]{5} [im Überfluss läbe]{6}; [i]{7} [allem]{8} und{9} [i]{10} [jedem]{11} [bi ich iigweiht]{12}: [satt sii]{13,14} [und]{15} [hungere]{16}, [Überfluss haa]{17,18} [und]{19} [Mangel liide]{20}.",
- "PHP.4.13": "[Alles]{1} [cha ich]{2} [dur]{3} [dä]{4}, wo [mich]{6} [starch macht]{5}.",
+ "PHP.4.12": "[Ich cha]{1} [au]{2} [mit wenig uschoo]{3}, [ich cha]{4} [au]{5} [im Überfluss läbe]{6}; [i]{7} [allem]{8} und{9} [i]{10} [jedem]{11} [bin ich iigweiht]{12}: [satt sii]{13,14} [und]{15} [hungere]{16}, [Überfluss haa]{17,18} [und]{19} [Mangel liide]{20}.",
+ "PHP.4.13": "[Alles]{1} [chan ich]{2} [dur]{3} [dä]{4}, wo [mich]{6} [starch macht]{5}.",
  "PHP.4.14": "[Aber]{1} [ir händ]{3} [guet]{2} [dra taa]{3}, [dass ir]{4} [a]{6} [minere]{5} [Not]{7} [Aateil gnoo händ]{4}.",
  "PHP.4.15": "[Ir Philipper]{5} [wüssed]{1} [aber]{2} [au]{3} [sälber]{4}: [Wo]{11} ich [am]{7} [Aafang]{8} [vom]{9} [Evangelium]{10} [vo]{13} [Makedonie]{14} [ufbroche bi]{12}, [hät]{18} [kei]{15} [Gmeind]{17} [mit mir]{16} [Gmeinschaft ghaa]{18} [uf d Rächnig]{19,20} [vo Gää]{21} und{22} [Näh]{23} [usser]{24,25} [ir]{26} [elei]{27}. ~6(ὅτι leitet de Inhalt vom Wüsse ii; mit em Doppelpunkt widergää)",
  "PHP.4.16": "[Dänn]{1} [au]{2} [z]{3} [Thessalonich]{4} [händ ir]{13} [mir]{12} [meh als eimal]{5-8:idiom} öppis [gschickt]{13} [für]{9} [das]{10}, [wo ich bruucht han]{11}.",
@@ -510,7 +510,7 @@ UNITS_GSW = {
  "TU-PHP-003-012-021": ("Em Ziil entgäge", "De Paulus hät s Ziil no nöd erreicht, jagt em aber nache. D Gmeind söll en nachahme und nöd läbe wie di vile, wo als Fiind vom Chrüüz vo Christus uf s Irdische uus sind; si erwartet de Retter us em Himmel, wo de Liib verwandle wird."),
  "TU-PHP-004-001-023": ("Fröid, Fride und Dank", "De Paulus mahnt zwei Mitarbeiterinne zur Einigkeit, rüeft zur Fröid im Herr und zum Bätte statt Sorge uuf und verspricht de Fride vo Gott. Er dankt für d Gab vo de Gmeind, won er als Opfer für Gott verstaat, und hört mit Grüess uuf."),
  "TU-PHP-004-001-009": ("Fröied öi im Herr", "De Paulus bittet d Euodia und d Syntyche, einig z sii. D Gmeind söll sich immer fröie, fründlich sii, iri Aaliige vor Gott bringe und bedänke, was wahr, grächt und liebenswärt isch; de Fride vo Gott wird si bewache."),
- "TU-PHP-004-010-020": ("Dank für d Gab", "De Paulus fröit sich über d Unterstützig, betont aber, dass er glernt hät, i jeder Lag uszchoo, dur dä, won en starch macht. D Gab gseht er als Frucht für d Gmeind und als Opfer, wo Gott gfallt; Gott wird alles erfülle, was si bruuched."),
+ "TU-PHP-004-010-020": ("Dank für d Gab", "De Paulus fröit sich über d Unterstützig, betont aber, dass er glernt hät, i jedere Lag uszchoo, dur dä, won en starch macht. D Gab gseht er als Frucht für d Gmeind und als Opfer, wo Gott gfallt; Gott wird alles erfülle, was si bruuched."),
  "TU-PHP-004-021-023": ("Grüess und Sägeswunsch", "Gruess a jede Heilige, Grüess vo de Gschwüschterti bim Paulus und vo allne Heilige, bsunders us em Huus vom Kaiser, und de Sägeswunsch vo de Gnad."),
 }
 

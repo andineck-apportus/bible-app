@@ -161,7 +161,7 @@ w("translations", {"id": "TRANS-LUK-011-001-004-GSW-ZH-WORKING", **COMMON, "tags
 MK = {
     20: "Und er chunnt i es Huus; und wider chunnt d Mängi zäme, so dass si nöd emal händ chöne Brot ässe.",
     21: "Und wo das sini Lüüt ghört händ, sind si usegange, zum en feschthebe; si händ nämli gseit: «Er isch nüme bi Troscht.»",
-    22: "Und d Schriftglehrte, wo vo Jerusalem abe choo sind, händ gseit: «Er hät de Beelzebul», und: «Dur de Herrscher vo de Dämone triibt er d Dämone us.»",
+    22: "Und d Schriftglehrte, wo vo Jerusalem abechoo sind, händ gseit: «Er hät de Beelzebul», und: «Dur de Herrscher vo de Dämone triibt er d Dämone uus.»",
     23: "Und er hät si zu sich grüeft und i Gliichnis zu ine gseit: «Wie cha de Satan de Satan ustriibe?",
     24: "Und wänn es Riich gäge sich sälber gspalte isch, cha das Riich nöd bestaa.",
     25: "Und wänn es Huus gäge sich sälber gspalte isch, wird das Huus nöd chöne bestaa.",
@@ -278,8 +278,8 @@ TU_GSW = {
     "TU-MAT-006-014-015": ("Vergää und Vergäbig übercho", "Jesus nimmt d Bitt um Vergäbig uf: Wär andere vergit, däm vergit au Gott."),
     "TU-LUK-011-001-004": ("Herr, leer üs bätte", "En Jünger bittet Jesus, si bätte z leere. Jesus antwortet mit ere churze Fassig vom Vatterunser mit föif Bitte."),
     "TU-MRK-003-020-035": ("Aaghörigi und Schriftgleerti urteiled über Jesus", "Zwei Gruppe urteiled über Jesus: sini eigeni Familie und Gleerti us Jerusalem. De Markus verzellt beidi Gschichte inenand."),
-    "TU-MRK-003-020-021": ("D Aaghörige vo Jesus mached sich uf, zum en hole", "Jesus isch vo so vil Lüüt umringt, dass er nöd emal zum Ässe chunnt. Sini Aaghörige wänd en zrugghole, wil si meined, er seig nüme bi Troscht."),
-    "TU-MRK-003-022-030": ("De Striit um de Beelzebul", "Gleerti us Jerusalem behaupted, Jesus triibi d Dämone mit Hilf vom Tüüfel us. Jesus zeigt mit Bilder, warum das nöd ufgaat, und warnt ärnschthaft dervor, s Wirke vo Gott em Bööse zuezschriibe."),
+    "TU-MRK-003-020-021": ("D Aaghörige vo Jesus mached sich uuf, zum en hole", "Jesus isch vo so vil Lüüt umringt, dass er nöd emal zum Ässe chunnt. Sini Aaghörige wänd en zrugghole, wil si meined, er seig nüme bi Troscht."),
+    "TU-MRK-003-022-030": ("De Striit um de Beelzebul", "Gleerti us Jerusalem behaupted, Jesus triibi d Dämone mit Hilf vom Tüüfel uus. Jesus zeigt mit Bilder, warum das nöd ufgaat, und warnt ärnschthaft dervor, s Wirke vo Gott em Bööse zuezschriibe."),
     "TU-MRK-003-031-035": ("D Mueter und d Brüeder vo Jesus; wär zu siner Familie ghört", "D Mueter und d Brüeder vo Jesus stönd dusse und lönd en rüefe. Jesus seit: Wär tuet, was Gott wott, ghört zu minere Familie."),
 }
 for tid, (title, summary) in TU_GSW.items():

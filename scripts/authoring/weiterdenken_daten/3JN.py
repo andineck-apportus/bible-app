@@ -32,7 +32,7 @@ REFLECTIONS = [
      "question_de": "Woran zeigt sich, ob jemand Erster sein will oder dienen will?",
      "note_de": "Diotrephes ist einer, «der unter ihnen der Erste sein will» ([[3JN.1.9]]); Gaius rüstet Reisende aus ([[3JN.1.6]]).",
      "gsw": {"question_de": "Wora zeigt sich, öb öpper de Erscht wott sii oder wott diene?",
-             "note_de": "De Diotrephes isch eine, «wo under ine de Erscht sii wott» ([[3JN.1.9]]); de Gaius rüschtet Reisendi us ([[3JN.1.6]])."}},
+             "note_de": "De Diotrephes isch eine, «wo under ine de Erscht sii wott» ([[3JN.1.9]]); de Gaius rüschtet Reisendi uus ([[3JN.1.6]])."}},
     # 1–4
     {"id": "REFL-3JN-0004", "subject": "TU-3JN-001-001-004", "order": 1,
      "question_de": "Worüber freust du dich bei anderen am meisten?",

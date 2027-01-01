@@ -48,7 +48,7 @@ REFLECTIONS = [
      "question_de": "Was riskiert Rut in dieser Nacht – und was riskiert Boas?",
      "note_de": "Boas sagt am Morgen: «Es darf nicht bekannt werden, dass die Frau zur Tenne gekommen ist» ([[RUT.3.14]]).",
      "gsw": {"question_de": "Was riskiert d Rut i dere Nacht – und was riskiert de Boas?",
-             "note_de": "De Boas seit am Morge: «Es dörf nöd uschoo, dass d Frau uf d Tänn choo isch» ([[RUT.3.14]])."}},
+             "note_de": "De Boas seit am Morge: «Es darf nöd uschoo, dass d Frau uf d Tänn choo isch» ([[RUT.3.14]])."}},
     {"id": "REFL-RUT-0007", "subject": "SUM-CH-RUT-004", "order": 1,
      "question_de": "Warum bleibt der nähere Löser namenlos?",
      "note_de": "Boas spricht ihn nur mit «du Soundso» an ([[RUT.4.1]]); er verzichtet, um sein eigenes Erbteil nicht zu schädigen ([[RUT.4.6]]).",
@@ -128,7 +128,7 @@ REFLECTIONS = [
     {"id": "REFL-RUT-0021", "subject": "TU-RUT-002-018-023", "order": 2,
      "question_de": "Was ist ein Löser – und wer kann heute für andere einstehen?",
      "note_de": "Noomi sagt von Boas: «Er ist einer von unseren Lösern» ([[RUT.2.20]]); was das heisst, zeigt erst Kapitel 4.",
-     "gsw": {"question_de": "Was isch en Löser – und wär chan hüt für anderi iistaa?",
+     "gsw": {"question_de": "Was isch en Löser – und wär cha hüt für anderi iistaa?",
              "note_de": "D Noomi seit vom Boas: «Er isch eine vo öise Löser» ([[RUT.2.20]]); was das heisst, zeigt erscht s Kapitel 4."}},
     # 3,1–5
     {"id": "REFL-RUT-0022", "subject": "TU-RUT-003-001-005", "order": 1,

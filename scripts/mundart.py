@@ -122,6 +122,10 @@ _ZIEL_VERGLEICH = {
     "dethii": "deethii", "dethi": "deethii", "dethär": "deethär", "tänke": "dänke", "tänk": "dänk", "tänkt": "dänkt", "tänked": "dänked", "tänksch": "dänksch",
     "tüüte": "düüte", "tüütet": "düütet", "tüüted": "düüted", "tüütli": "düütli", "tüütlich": "düütlich", "tüütlichi": "düütlichi", "tüütlicher": "düütlicher"}
 _ERGAENZT["Vergleich 2026-12-28"] = " ".join(_ZIEL_VERGLEICH)
+# Angleichung nach der Mundartprüfung (2027-01-01, docs/ZUERITUEUETSCH.md «Angleichung vom 1.1.2027»): Formen mit klarer Mehrheit im Bestand
+_ZIEL_2027 = {"mitten": "zmitzt", "mitts": "zmitzt", "lugner": "lügner", "gsündigt": "gsündiget", "jeder": "jedere", "grüeze": "grüesse", "grüezt": "grüesst",
+              "reut": "röit", "greut": "gröit", "freut": "fröit", "gfreut": "gfröit", "unchruut": "uchruut"}
+_ERGAENZT["Angleichung 2027-01-01"] = " ".join(_ZIEL_2027)
 _ZIEL_LEV = {"böim": "bäum", "abzele": "abzelle", "uusrächne": "usrächne", "zuekumft": "zuekunft"}
 _ZIEL = {
     "broot": "brot", "taag": "tag", "aabig": "abig", "raat": "rat", "schlaaf": "schlaf",
@@ -138,7 +142,7 @@ _ZIEL = {
     "gsehne": "gseh", "frögt": "fröget", "himel": "himmel", "schriftgleerte": "schriftglehrte",
     "schriftgleert": "schriftglehrt", "schriftgelehrte": "schriftglehrte", "hüchler": "hüüchler", "find": "fiind",
     "spraach": "sprach", "spraache": "sprache", "schleeg": "schläg", "uussag": "ussag", "lieferet": "liferet",
-    "fischternis": "fiischteri", "fischteri": "fiischteri", "tämpelwiiig": "tempelweihi", "brüedere": "brüeder",
+    "fischternis": "dunkelheit", "fischteri": "dunkelheit", "tämpelwiiig": "tempelweihi", "brüedere": "brüeder",
     "stedt": "städt", "diräkt": "direkt", "tumm": "dumm",
 }
 _ZIEL.update(_ZIEL_R3)
@@ -146,6 +150,7 @@ _ZIEL.update(_ZIEL_R4)
 _ZIEL.update(_ZIEL_LEV)
 _ZIEL.update(_ZIEL_ABGLEICH)
 _ZIEL.update(_ZIEL_VERGLEICH)
+_ZIEL.update(_ZIEL_2027)
 for _regel, _woerter in _ERGAENZT.items():
     for _w in _woerter.split():
         WORTLISTE.setdefault(_w, (_ZIEL[_w], _regel))
@@ -231,7 +236,19 @@ STAEMME_ENTSCHEID = [
     (r"\b([Ee])iget(?=(?:e|i|er|em)\b)", r"\1igen", "eigeni, eigene (aber: Eigetum)"),
     (r"\b([Ee])igets\b", r"\1iges", "es eiges Huus"),
 ]
+# Angleichung vom 1.1.2027
+STAEMME_2027 = [
+    (r"\b(?:Fii|Fi)n?schter(?:i|nis)\b", "Dunkelheit", "Dunkelheit (Entscheid Andi Neck 2027-01-01; «Sunnefinschternis» und das Eigenschaftswort «fiischter» bleiben)"),
+    (r"\b([Ff])üüre(?=[a-zäöü])", r"\1üre", "fürechoo, fürenäh (aber: s Füüre = Feuern)"),
+    (r"([Ff])aar(?=e|t|\b)", r"\1ahr", "überegfahre, Gfahr (Dehnungs-h)"),
+    (r"\bhab\b", "häb", "häb kei Angscht"),
+    (r"\bHab(?= kei)", "Häb", "häb kei Angscht"),
+    (r"\bmitte\b", "zmitzt", "zmitzt"),
+    (r"\breue\b", "röie", "röie (das Nomen Reue bleibt)"),
+    (r"\bMitte(?= (?:im?|in|under|us|dur|drii)\b)", "Zmitzt", "zmitzt (das Nomen heisst d Mitti)"),
+]
 ABGLEICH = [
+    *((re.compile(rx), neu, "Angleichung 2027-01-01", hinweis) for rx, neu, hinweis in STAEMME_2027),
     *((re.compile(rx), neu, "Vergleich 2026-12-28", hinweis) for rx, neu, hinweis in STAEMME),
     *((re.compile(rx), neu, "Entscheid 2026-12-31", hinweis) for rx, neu, hinweis in STAEMME_ENTSCHEID),
     (re.compile(r"\b([Bb])i(?= ich\b)"), r"\1in", "Vergleich 2026-12-28", "bin ich (sonst bi)"),
@@ -420,8 +437,76 @@ def kei(text):
     return text
 
 
+# Angleichung vom 1.1.2027: Regeln, die den Satz brauchen. Jede liefert (Anfang, Ende, neu) und liest über Wortnummern hinweg.
+# Richtungswörter vor dem Verb zusammen («usegange», «zruggzgaa»). Getrennt bleibt, was eine Klammer schliesst («vor ine häre gange», «da häre choo»,
+# «uf em Wäg zrugg»), eine Aufzählung («vorwärts oder zrugg gaat») und ein Hauptsatz mit dem Richtungswort am Anfang («Abe fahrt iri Pracht»).
+_VERB = (r"gaa|gange|choo|bracht|bringe|gfüert|füere|gschickt|schicke|gworfe|werfe|gstellt|stelle|legge|gleit|zoge|zieh|grännt|gloffe|gfahre|gstosse|drunge|gwiche|grüeft|rüefe|"
+         r"gää|näh|gnoo|gholt|hole|überchoo|bstellt|begleitet|gmässe|gläge")
+_VERB_ENDE = r"gaat|gönd|chunnt|chömed|bringt|bringed|git|gänd|luegt|flüüsst|flüügt|überchunnt|überchömed|bliibt"   # nur am Ende des Nebensatzes
+_RICHTUNG = re.compile(rf"(?<![\w-])(?P<adv>[Uu]fe|[Uu]se|[Aa]be|[Hh]äre|[Zz]rugg)(?P<g>{_G})(?:z(?P<h>{_G}))?(?:(?:{_VERB})\b|(?:{_VERB_ENDE})\b(?={_MARKE}(?:[.,;:!?»›)\n]| [–(]| (?:und|oder|isch)\b|$)))"
+                       rf"|(?<![\w-])(?P<adv2>[Uu]se)(?P<g2>{_G})gschosse\b")
+_KLAMMER_VOR = {"vor", "hinder", "vo", "vom", "gäge"}
+_KLAMMER_NEU = {"zu", "zuen", "zum", "zur", "i", "in", "im", "is", "a", "as", "am", "an", "uf", "us", "bi", "mit", "für", "nöch", "dur"}
+
+
+def _ohne_marken(s):
+    return re.sub(r"\]?\{[\d,-]+\}|\[(?!\[)", "", s)
+
+
+def _richtung(text):
+    for m in _RICHTUNG.finditer(text):
+        adv = (m["adv"] or m["adv2"]).lower()
+        vor = re.split(r"[.,;:!?«»‹›–(]", _ohne_marken(text[max(0, m.start() - 160):m.start()]))[-1].split()
+        if vor and vor[-1] in ("oder", "druf", "da", "deet") or vor[-3:] == ["uf", "em", "Wäg"] or vor[-3:] == ["Uf", "em", "Wäg"]:
+            continue
+        if adv == "häre" and next((w.lower() in _KLAMMER_VOR for w in reversed(vor) if w.lower() in _KLAMMER_VOR | _KLAMMER_NEU), False):
+            continue
+        yield m.start(), m.end(), m[0].replace(" ", "")
+
+
+# «darf» in der Aussage, «dörf» in der Möglichkeitsform: abhängig von Bitten, Fragen, Sagen, Meinen oder Bestimmen («bittet, dass er dörf bliibe»)
+_DOERF_NACH = re.compile(r"\b(?:[Öö]b|(?:er|ge|ver)?bitt\w*|bätt\w*|[Ff]rag|g?fröge\w*|säge|säged|seit|gseit|glaub(?:e|ed|t|sch)?|meint|meined|g?schroue|schreit|bestimm\w*|entscheid\w*|feschtghalte|"
+                         r"fescht|wider, en|hebed|heb|seig|seiged|wärd)\b")
+
+
+def _doerf(text):
+    for m in re.finditer(r"\b([Dd])örf\b", text):
+        vor = re.split(r"[.!?«‹„]", _ohne_marken(text[:m.start()]))[-1]
+        if not _DOERF_NACH.search(vor):
+            yield m.start(), m.end(), m[1] + "arf"
+
+
+_ADJEKTIV = "ganz|himmlisch|alt|ander|üsser|inner|prächtig|unrein|ziitlich|tröi|glüehend"
+_SATZ_2027 = [
+    (re.compile(rf"(?<=[\wäöü»…\]}}] )(\[?)uf(?={_MARKE}(?:[.,;:!?]| \(| –| und\b))"), lambda m: m[1] + "uuf", "uuf (allein stehend betont)"),
+    (re.compile(rf"(?<=[\wäöü»…\]}}] )(\[?)us(?={_MARKE}(?:[.,;:!?]| \(| –| und\b|$))"), lambda m: m[1] + "uus", "uus (allein stehend betont)"),
+    (re.compile(r"(\b[Vv]om? [^«»]*)\bus(?=»)"), lambda m: m[1] + "uus", "vo sich uus (nachgestellt betont)"),
+    (re.compile(rf"\b([Cc]h)an\b(?!{_G}(?:ich|er|es|em|en|e)\b)"), lambda m: m[1] + "a", "cha wohne (Gleit-n nur vor er, es, em, en und ich)"),
+    (re.compile(rf"\bDe({_G})da(?={_G}(?:isch|hät|wird|seit|gaat|chunnt)\b)"), lambda m: f"Dä{m[1]}da", "Dä da"),
+    (re.compile(rf"\bde({_G})da(?={_G}(?:isch|hät|wird|seit|gaat|chunnt)\b)"), lambda m: f"dä{m[1]}da", "dä da"),
+    (re.compile(rf"\b([Dd])({_G})Ältischte\b"), lambda m: f"{m[1]}i{m[2]}Ältischte", "di Ältischte"),
+    (re.compile(rf"\b((?:[AaEeIi]m|[Vv]om|[Zz]um|[Bb]im){_G})eint\b"), lambda m: m[1] + "einte", "am einte"),
+    (re.compile(rf"\b((?:[MmDdSs]in|[Kk]ein|[Öö]ise|[Öö]ie|[Ii]re){_G})({_ADJEKTIV})(?={_G}[A-ZÄÖÜ])"), lambda m: m[1] + m[2] + "e", "din ganze Liib (männlich nach Besitzwort mit -e)"),
+]
+
+
+def _angleichung(text):
+    """Alle Fundstellen der satzabhängigen Regeln vom 1.1.2027: (Anfang, Ende, neu, Hinweis)."""
+    yield from ((a, e, neu, "Richtungswort vor dem Verb zusammen: usegange, zruggzgaa") for a, e, neu in _richtung(text))
+    yield from ((a, e, neu, "darf (Aussage); dörf nur abhängig: bittet, dass er dörf") for a, e, neu in _doerf(text))
+    for rx, neu, hinweis in _SATZ_2027:
+        yield from ((m.start(), m.end(), neu(m), hinweis) for m in rx.finditer(text))
+
+
+def angleichung(text):
+    for a, e, neu, _ in sorted(_angleichung(text), reverse=True):
+        text = text[:a] + neu + text[e:]
+    return text
+
+
 def kontext(text):
     """Wendet die Regeln an, die den Satz brauchen; für ganze Texte, nicht für einzelne Wörter der Zuordnung."""
+    text = angleichung(text)
     text = kei(en_vor_vokal(rueefe(_EIGET.sub(_eiget, text))))
     return _ZU_IHM.sub(lambda m: m.group(0) if betont(text, m) else f"zuen{m.group(1)}em", text)
 
@@ -456,7 +541,7 @@ _WORT = re.compile(r"[A-Za-zÄÖÜäöüÀ-ÿ]+")
 
 # Werktitel, wörtliche fremdsprachige Zitate (Regel Runde 4) und biblische Namen, die wie ein Mundartwort aussehen: vor der Prüfung entfernt
 FREMD = ["Matthew's Gospel", "Luke's Gospel", "Abba Isn't Daddy", "Das Evangelium des Johannes", "La date de la Cène",
-         "Im Anfang war die Tat", "Giv'at ha-Mivtar", "Jaare-Oregim", "vo Jaar", "«Jaar»", "Nevi'im", "ta'am", "La Légende des siècles", "Luke's", "ra'a"]
+         "Im Anfang war die Tat", "Giv'at ha-Mivtar", "Jaare-Oregim", "vo Jaar", "«Jaar»", "Nevi'im", "ta'am", "Die Mitte der Zeit", "La Légende des siècles", "Luke's", "ra'a"]
 
 
 def pruefe(text):
@@ -489,6 +574,8 @@ def pruefe(text):
         funde.append((text[a:e + 20].strip(), "Entscheid 2026-12-31 (kein, kei, keis)", neu + " …"))
     for a, e, w, neu in _rueefe(text or ""):
         funde.append((text[a:e + 20].strip(), "Entscheid 2026-12-31 (rüefe)", neu + " … (rüefe mit Wenfall)"))
+    for a, e, neu, hinweis in _angleichung(text or ""):
+        funde.append((text[a:e], "Angleichung 2027-01-01", f"{neu} ({hinweis})"))
     for m in _ZU_IHM.finditer(text or ""):
         if text[:m.start()].strip() and not betont(text, m):   # «zu ihm» allein (Zitat eines Wortes) kann betont sein
             funde.append((m.group(0), "Entscheid 2026-12-31", "zuen em (betont: zu ihm)"))

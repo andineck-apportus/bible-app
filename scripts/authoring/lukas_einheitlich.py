@@ -32,7 +32,7 @@ soweit sie mit dem Regelwerk übereinstimmen. Neu am 2026-11-21 (Begründung jew
 «Broot»), Ernte (Zweifel: nahe am Hochdeutschen), zwei auch vor männlichen Nomen (2 Zahlen, nicht «zwee»), Apostel (3),
 seig (2 Konjunktiv, nicht «sig»), jetzt (3), wieso (Pilot), überchoo (1.2 wie choo), schlafe/gschlafe (1.3, kein
 Doppelvokal, wo das Hochdeutsche die Länge schon trägt), Tür/Türe (1.3), chönnt/chönnted (1.9 Doppelmitlaut nach
-Hochdeutsch), befohle, Wohnig (1.3 Dehnungs-h), usgää/gässe (1.10), wäm (2 Fragewort), Fiischteri (Pilot Johannes).
+Hochdeutsch), befohle, Wohnig (1.3 Dehnungs-h), usgää/gässe (1.10), wäm (2 Fragewort).
 
 Angleichung an docs/ZUERITUEUETSCH.md (2026-11-21, zweiter Durchgang): Aus MUNDART gestrichen, was dem Regelwerk
 widerspricht: «sterbe» -> «stärbe» (Regel 1.6: «sterbe»), «cho» -> «choo» (Abschnitt 2 Infinitiv: «cho luege» bei
@@ -125,7 +125,7 @@ MUNDART = {
     "iigschlaafe": "iigschlafe", "schlaaft": "schlaft", "gschlaafe": "gschlafe",
     "broot": "brot", "schaubroot": "schaubrot", "zwee": "zwei", "aposchtel": "apostel", "sig": "seig", "jetz": "jetzt",
     "werum": "wieso", "übercho": "überchoo", "hüchler": "hüüchler", "ärnt": "ernte", "ärnte": "ernte",
-    "fischter": "fiischter", "fischtere": "fiischtere", "fischternis": "fiischteri", "niemertem": "niemerem",
+    "fischter": "fiischter", "fischtere": "fiischtere", "fischternis": "dunkelheit", "niemertem": "niemerem",
     "niemert": "niemer", "drüü": "drü", "Tämpel": "tempel", "schriftgleerte": "schriftglehrte", "schriftgleerti": "schriftglehrti",
     # Zweiter Durchgang 2026-11-21 (Anwendung der Regeln 1.3, 1.5–1.8, Abschnitte 2 und 3 auf Formen, die in Lukas
     # vorkamen; Kontextfälle wie «naa» = nach/nah, «root» = Rat/rät, «mer» = man/wir von Hand gelöst)

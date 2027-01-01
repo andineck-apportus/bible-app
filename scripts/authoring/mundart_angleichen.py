@@ -1,13 +1,18 @@
 """Wendet die eindeutigen Mundartregeln (scripts/mundart.py, ersetze) auf den ganzen Bestand an: Bibeltext, Wortzuordnung, Lokalisierungen
 und deren Quellen in scripts/authoring/. Regelwerk: docs/ZUERITUEUETSCH.md.
 
-Aufruf: python3 scripts/authoring/mundart_angleichen.py --probe   (zeigt, was sich ändern würde)
-        BIBLE_REVISION_DATE=… BIBLE_REVISION_REASON="…" python3 scripts/authoring/mundart_angleichen.py
+Aufruf: python3 scripts/authoring/mundart_angleichen.py                 (Probelauf: zählt, was sich ändern würde, und schreibt nichts)
+        python3 scripts/authoring/mundart_angleichen.py --zeige         (dazu jeder geänderte Vers, vorher und nachher)
+        BIBLE_REVISION_DATE=… BIBLE_REVISION_REASON="…" python3 scripts/authoring/mundart_angleichen.py --schreibe
 Mit --ohne JDG bleiben die Dateien eines Buchs unberührt, an dem gerade jemand arbeitet; danach nochmals ohne diese Angabe laufen lassen.
+Geschrieben wird nur mit --schreibe und nur, wenn der Grund der Überarbeitung gesetzt ist; unbekannte Angaben brechen ab.
 Ein erneuter Lauf ändert nichts. Geändert wird nur die Schreibung; Formen, die vom Zusammenhang abhängen, stehen in EINZELN.
 """
+import argparse
+import difflib
 import json
 import multiprocessing
+import os
 import pathlib
 import re
 import sys
@@ -24,7 +29,13 @@ VERSCHMELZUNG = {("a", "s"): "as", ("i", "s"): "is", ("vo", "eme"): "vomene", ("
 # «will» heisst als Verb «wott», als Bindewort «wil»: In Hintergrund und Deutungen steht überall das Bindewort, sonst das Verb.
 WILL = re.compile(r"\b([Ww])ill\b")
 # Partizip ohne eindeutiges Hilfsverb davor («und bi füfzäh Täg bi ihm bliibe»)
-EINZELN = [("und bi füfzäh Täg bi ihm bliibe", "und bi füfzäh Täg bi ihm blibe")]
+EINZELN = [("und bi füfzäh Täg bi ihm bliibe", "und bi füfzäh Täg bi ihm blibe"),
+           # «darf» als Aussage, obwohl davor ein Wort des Bittens, Sagens oder Fragens steht (mundart._doerf)
+           ("wohi er suscht gieng, und dörf glichziitig", "wohi er suscht gieng, und darf glichziitig"),
+           ("en Jud us Tarsus isch, und dörf vo de Stäge", "en Jud us Tarsus isch, und darf vo de Stäge"),
+           ("wär bittet, dörf mit eme Vatter", "wär bittet, darf mit eme Vatter"),
+           ("uf s Wort vom Hiob, er darf", "uf s Wort vom Hiob, er dörf"),
+           ("lad ihm debii kei Sünd uf", "lad ihm debii kei Sünd uuf")]
 # «Kammer» in der Einzahl heisst «d Chammer»; «i d Chammere» allein sagt nicht, ob eine oder mehrere gemeint sind. Darum steht hier der Zusammenhang
 # (mit oder ohne Wortnummern), in dem der Grundtext die Einzahl hat.
 _M = r"(?:\]?\{[\d,-]+\})?"
@@ -122,6 +133,49 @@ def zuen_em(alt, neu, eintraege):
     return offen
 
 
+def abbildung(alt, neu):
+    """Zu jeder Stelle im alten Vers die Stelle im neuen; None, wo sich nur das ganze Wort entspricht («uf» → «uuf»)."""
+    a, b = (re.findall(r"\w+|\W", t) for t in (alt, neu))
+    wo, x, y = {}, 0, 0
+    for art, i, j, k, l in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        A, B = a[i:j], b[k:l]
+        if "".join(A).replace(" ", "") == "".join(B).replace(" ", ""):   # gleich oder zusammengeschrieben («use choo» → «usechoo»)
+            links, rechts = "".join(A), "".join(B)
+            n = m = 0
+            while n < len(links):
+                if links[n] == " " and (m >= len(rechts) or rechts[m] != " "):
+                    wo[x + n] = (y + m, y + m)
+                else:
+                    wo[x + n] = (y + m, y + m + 1)
+                    m += 1
+                n += 1
+        elif len(A) == len(B):
+            u, v = x, y
+            for p, q in zip(A, B):
+                for n in range(len(p)):
+                    wo[u + n] = (v, v + len(q)) if p != q else (v + n, v + n + 1)
+                u, v = u + len(p), v + len(q)
+        else:
+            for n in range(x, x + sum(map(len, A))):
+                wo[n] = None
+        x, y = x + sum(map(len, A)), y + sum(map(len, B))
+    return wo
+
+
+def nachgefuehrt(ziel, alt, neu, wo):
+    """Wortlaut eines Eintrags im neuen Vers, Teil für Teil nach der Stelle im alten; None, wenn die Stelle nicht eindeutig ist."""
+    out = []
+    teile = [ziel] if ziel in alt else ziel.split("…")   # «…» kann auch im Vers selbst stehen, als Lücke im Urtext (1. Chronik 25,3)
+    for t in (t.strip() for t in teile):
+        stellen = [m.start() for m in re.finditer(re.escape(t), alt)] if t else []
+        ganz = [s for s in stellen if not re.match(r"\w", alt[s - 1:s]) and not re.match(r"\w", alt[s + len(t):s + len(t) + 1])]
+        formen = {neu[wo[s][0]:wo[s + len(t) - 1][1]] if wo.get(s) and wo.get(s + len(t) - 1) else None for s in ganz or stellen}
+        if len(formen) != 1 or None in formen:
+            return None
+        out.append(formen.pop())
+    return " … ".join(out)
+
+
 def zuordnung(alt, neu, rec):
     """Zuordnung nachführen: gleiche Regeln; verschmilzt ein Verhältniswort mit dem Artikel, geht der Artikel ans Verhältniswort."""
     E = rec["alignments"]
@@ -166,14 +220,26 @@ def zuordnung(alt, neu, rec):
         if v in neu and alt.get(v) != neu[v] and "zu ihm" in alt[v]:
             offen = zuen_em(alt[v], neu[v], [(e, vorher[id(e)]) for e in E if e["reference"] == v and e.get("target")])
             fehlt += [(v, "zuen em")] * max(offen, 0)
+    wo = {v: abbildung(alt[v], neu[v]) for v in {e["reference"] for e in E} if v in neu and alt.get(v) != neu[v]}
+    fertig = set()
+    for e in E:   # Regeln mit Satzbezug («usechoo», «uuf», «di Ältischte»): nach der Stelle im Vers
+        v = e["reference"]
+        if v in wo and vorher[id(e)] and not any(re.search(rf"\b{p} {a}\b", alt[v], re.I) and re.search(rf"\b{w}\b", neu[v], re.I) for (p, a), w in VERSCHMELZUNG.items()):
+            ziel = nachgefuehrt(vorher[id(e)], alt[v], neu[v], wo[v])
+            if ziel:
+                e["target"] = ziel
+                fertig.add(id(e))
+            elif any(nachgefuehrt(t, alt[v], neu[v], wo[v]) is None for t in vorher[id(e)].split("…")):
+                fehlt.append((v, f"{vorher[id(e)]} (Stelle nicht eindeutig)"))
+                fertig.add(id(e))
     for e in E:
         v = e["reference"]
-        if alt.get(v) != neu.get(v) and e.get("target") and any(t not in neu[v] or im_vers(t, alt[v]) and not im_vers(t, neu[v]) for t in map(str.strip, e["target"].split("…")) if t):
+        if id(e) not in fertig and alt.get(v) != neu.get(v) and e.get("target") and any(t not in neu[v] or im_vers(t, alt[v]) and not im_vers(t, neu[v]) for t in map(str.strip, e["target"].split("…")) if t):
             fehlt.append((v, e["target"]))
     return fehlt
 
 
-OHNE_BUCH = sys.argv[sys.argv.index("--ohne") + 1] if "--ohne" in sys.argv else None
+OHNE_BUCH = None   # gesetzt mit --ohne
 
 
 def frei(dateien):
@@ -269,12 +335,29 @@ def uebersetzung(f):
     for e, a in zip(neu.get("decisions", []), rec.get("decisions", [])):   # Zitat im Entscheid wie der Vers
         if e.get("target") and e.get("reference") in neu["text_by_reference"] and e["target"] != a["target"]:
             e["target"] = wie_im_vers(text(a["target"], ganz=False), neu["text_by_reference"][e["reference"]])
+        if a.get("target") and e.get("reference") in neu["text_by_reference"]:   # Regeln mit Satzbezug gelten im Zitat nur, wenn sie im Vers gelten
+            v, w = rec["text_by_reference"][e["reference"]], neu["text_by_reference"][e["reference"]]
+            e["target"] = nachgefuehrt(a["target"], v, w, abbildung(v, w)) or e["target"]
         if "bliibe" in e.get("target", "") and "bliibe" not in neu["text_by_reference"].get(e.get("reference"), "bliibe"):
             e["target"] = e["target"].replace("bliibe", "blibe")
     return f, rec, neu
 
 
-def main(probe):
+def argumente(argv=None):
+    """Ohne --schreibe ist es ein Probelauf. argparse bricht bei unbekannten Angaben ab und schreibt dabei nichts."""
+    p = argparse.ArgumentParser(description="Gleicht die Mundartformen nach docs/ZUERITUEUETSCH.md im ganzen Bestand an. Ohne --schreibe nur Probelauf.", allow_abbrev=False)
+    art = p.add_mutually_exclusive_group()
+    art.add_argument("--schreibe", action="store_true", help="schreibt die Änderungen; BIBLE_REVISION_REASON muss gesetzt sein")
+    art.add_argument("--probe", action="store_true", help="Probelauf (gilt auch ohne Angabe)")
+    p.add_argument("--zeige", action="store_true", help="gibt jeden geänderten Vers vorher und nachher aus")
+    p.add_argument("--ohne", metavar="BUCH", choices=sorted(mundart._BUECHER), help="lässt die Dateien eines Buchs unberührt, z. B. JDG")
+    a = p.parse_args(argv)
+    if a.schreibe and not os.environ.get("BIBLE_REVISION_REASON"):
+        p.error("--schreibe braucht den Grund der Überarbeitung: BIBLE_REVISION_REASON=\"…\"")
+    return a
+
+
+def main(probe=True, zeige=False):
     n = {"Quellen": 0, "Übersetzungen": 0, "Wortzuordnungen": 0, "Lokalisierungen": 0}
     for f, neu in quellen():
         n["Quellen"] += 1
@@ -304,7 +387,15 @@ def main(probe):
     print(f"Zuordnungen ohne Entsprechung im Vers: {len(fehlt)}")
     for v, t in fehlt:
         print("  ", v, t)
+    if zeige:
+        for alt, neu in verse.values():
+            for v in alt:
+                if alt[v] != neu[v]:
+                    print(f"{v}\n  - {alt[v]}\n  + {neu[v]}")
+    print("Probelauf, nichts geschrieben. Schreiben mit --schreibe." if probe else "Geschrieben.")
 
 
 if __name__ == "__main__":
-    main("--probe" in sys.argv)
+    _a = argumente()
+    OHNE_BUCH = _a.ohne
+    main(not _a.schreibe, _a.zeige)
