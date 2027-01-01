@@ -689,9 +689,9 @@ BACKGROUND_3JN = [
   ["3JN.1.1-3JN.1.4", "3JN.1.13-3JN.1.14", "JHN.15.13-JHN.15.15"], [],
   [("grc", "ὑγιαίνω", "gesund sein"), ("grc", "φίλος", "Freund")],
   "Briefformle im Gruess und am Schluss",
-  "De 3. Johannesbrief folgt äng em Muschter vo private griechische Brief: Absänder und Empfänger, dänn en Wunsch für s Wohlergaa und d Gsundheit vom Empfänger («dass es dir i allem guet gaat und dass du gsund bisch», [[3JN.1.2]]), Fröid über Nachrichte, wo me überchoo hät, Hauptteil, Aachündigig vomene Bsuech und Grüess. Söttigi Gsundheitswünsch sind i Papyrusbrief sehr hüüfig. Ungwöhnlich für es chrischtlichs Schriibe isch de Gruess «d Fründ» (οἱ φίλοι) statt «d Brüeder» ([[3JN.1.14]]); er erinneret a [[JHN.15.13-JHN.15.15]], wo Jesus sini Jünger Fründ nännt.",
-  "Öb «d Fründ» bewusst as Johannesevangelium aaknüpft oder eifach di üblich Briefsprach ufnimmt, isch offe.",
-  ["gsund sii", "Fründ"]),
+  "De 3. Johannesbrief folgt äng em Muschter vo private griechische Brief: Absänder und Empfänger, dänn en Wunsch für s Wohlergaa und d Gsundheit vom Empfänger («dass es dir i allem guet gaat und dass du gsund bisch», [[3JN.1.2]]), Fröid über Nachrichte, wo me überchoo hät, Hauptteil, Aachündigig vomene Bsuech und Grüess. Söttigi Gsundheitswünsch sind i Papyrusbrief sehr hüüfig. Ungwöhnlich für es chrischtlichs Schriibe isch de Gruess «d Fründe» (οἱ φίλοι) statt «d Brüeder» ([[3JN.1.14]]); er erinneret a [[JHN.15.13-JHN.15.15]], wo Jesus sini Jünger Fründe nännt.",
+  "Öb «d Fründe» bewusst as Johannesevangelium aaknüpft oder eifach di üblich Briefsprach ufnimmt, isch offe.",
+  ["gsund sii", "Fründ, Mehrzahl Fründe"]),
 ]
 SUMMARIES_3JN = [
  ("SUM-CH-3JN-001", "Der Älteste lobt Gaius, weil er in der Wahrheit wandelt und reisende Brüder treu aufnimmt und für die Weiterreise ausrüstet; so werden er und andere zu Mitarbeitern für die Wahrheit. Diotrephes dagegen will der Erste sein, weist den Ältesten und die Brüder ab und schliesst Gastgeber aus der Gemeinde aus. Für Demetrius legt der Älteste ein gutes Zeugnis ab und hofft, Gaius bald zu sehen.",
