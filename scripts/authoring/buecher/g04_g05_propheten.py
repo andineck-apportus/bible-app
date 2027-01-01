@@ -429,17 +429,17 @@ NOTES = [
      "terms": [T("heb", "יוֹנָה", "Jona: «Taube»", "jona")],
      "gsw": {"topic": "De Jona: e Verzellig über en Prophet",
              "text": "Anders als di andere Prophetebüecher sammlet s Buech Jona chuum Prophetewort – es enthaltet nur "
-                     "en einzige Spruch ([[JON.3.4]]) –, sondern verzellt vo me Prophet. En Jona, Sohn vom Amittai, "
-                     "wird under em Jerobeam II. im 8. Jahrhundert v. Chr. erwähnt ([[2KI.14.25]]). Er sött Ninive "
-                     "s Gricht aasäge, de grosse assyrische Stadt, wo um 700 v. Chr. Hauptstadt worde und 612 v. "
-                     "Chr. undergange isch. De Jona flüchtet und erläbt dänn, wie Gott sich über d Stadt, wo "
-                     "umchehrt, erbarmet; dergäge protestiert er mit em Bekänntnis us [[EXO.34.6]] ([[JON.4.2]]). S "
-                     "Buech hört mit ere offene Frag vo Gott uuf ([[JON.4.11]]). Jesus redt vom «Zeiche vom Jona» "
+                     "en einzige Spruch ([[JON.3.4]]) –, sondern verzellt vomene Prophet. En Jona, Sohn vom Amittai, "
+                     "wird under em Jerobeam II. im 8. Jahrhundert v. Chr. erwähnt ([[2KI.14.25]]). Er söll Ninive "
+                     "s Gricht aachünde, de grosse assyrische Stadt, wo um 700 v. Chr. Hauptstadt worde und 612 v. "
+                     "Chr. undergange isch. De Jona flüchtet und erläbt dänn, wie Gott sich über d Stadt erbarmet, "
+                     "wo si umchehrt; dergäge protestiert er mit em Bekänntnis us [[EXO.34.6]] ([[JON.4.2]]). Am "
+                     "Schluss vom Buech staat en offeni Frag vo Gott ([[JON.4.11]]). Jesus redt vom «Zeiche vom Jona» "
                      "([[MAT.12.39-MAT.12.41]]). De Name Jona heisst «Tuube».",
-             "uncertain": "Traditionell wird s Buech als Bricht über Ereigniss vom 8. Jahrhundert v. Chr. gläse; "
+             "uncertain": "Traditionell wird s Buech als Bricht über Ereignis vom 8. Jahrhundert v. Chr. gläse; "
                           "defür wird oft uf d Wort vo Jesus verwise. Vili Forscher läsed s als Lehrverzellig us "
-                          "persischer oder hellenistischer Ziit, wäge späte Sprachforme, em Titel «Chönig vo "
-                          "Ninive» ([[JON.3.6]]), de Grössi vo de Stadt ([[JON.3.3]]) und wott assyrischi Quelle "
+                          "de persische oder hellenistische Ziit, wäge späte Sprachforme, em Titel «Chönig vo "
+                          "Ninive» ([[JON.3.6]]), de Grössi vo de Stadt ([[JON.3.3]]) und wil assyrischi Quelle "
                           "kei Umkehr vo Ninive känned. Öb de Psalm [[JON.2.2-JON.2.9]] vo Aafang aa zum Buech "
                           "ghört hät, isch umstritte.",
              "terms": ["Jona: «Tuube»"]}},
