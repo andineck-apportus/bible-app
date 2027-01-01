@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.75 — 2027-01-01 — Eigene Adresse: levelbible.app
+
+- **Level Bible ist unter https://levelbible.app/ erreichbar** (Entscheid Andi Neck 2027-01-01). levelbible.com und levelbible.org leiten dorthin um. Auch der Baustein zum Einbinden, die Schnittstelle `/api/v1/` und ihre Anleitung nennen die neue Adresse.
+- **Die früheren Adressen bleiben:** levelbible.pages.dev und atmo-bible.pages.dev erhalten weiterhin denselben Stand und zeigen einen Hinweis. Markierungen und Notizen hängen im Browser an der Adresse; man nimmt sie als Datei mit.
+- Die App nennt den Suchmaschinen levelbible.app als massgebliche Adresse (`canonical`), weil dieselben Seiten an drei Adressen stehen.
+
 ## v1.74 — 2027-01-01 — Züritüütsch: Lesefluss zuerst
 
 - **Im Züritüütsch geht der Lesefluss vor der Wörtlichkeit** (Entscheid Andi Neck 2027-01-01, `PROC-MUNDART@3.0`): zuerst so, wie man es jemandem mündlich sagen würde, dann mit dem Urtext verglichen. Das Hochdeutsche bleibt nahe am Wortlaut. Was frei und was fest ist, steht in [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4. Grundlage ist der Blindvergleich in der [Mundartprüfung](docs/MUNDARTPRUEFUNG-2027-01.md).

@@ -57,7 +57,7 @@ Platzhalter: `[Adresse]` (Postadresse des Vereins; steht bewusst nicht in diesem
 >
 > Sehr geehrte Frau Raiser
 >
-> Der gemeinnützige Verein Christliche Lebensschulung CLS gibt die frei zugängliche Studien-App Level Bible heraus: https://levelbible.pages.dev/. Sie enthält die ganze Bibel in zwei eigenen Übersetzungen, Hochdeutsch und Zürichdeutsch, beide direkt aus dem Hebräischen, Aramäischen und Griechischen, mit Zuordnung jedes Worts zum Grundtext. Die Übersetzungen sind als Entwurf gekennzeichnet und fachlich noch nicht geprüft. Das Projekt verfolgt keinen Erwerbszweck.
+> Der gemeinnützige Verein Christliche Lebensschulung CLS gibt die frei zugängliche Studien-App Level Bible heraus: https://levelbible.app/. Sie enthält die ganze Bibel in zwei eigenen Übersetzungen, Hochdeutsch und Zürichdeutsch, beide direkt aus dem Hebräischen, Aramäischen und Griechischen, mit Zuordnung jedes Worts zum Grundtext. Die Übersetzungen sind als Entwurf gekennzeichnet und fachlich noch nicht geprüft. Das Projekt verfolgt keinen Erwerbszweck.
 >
 > Wir verwenden bisher nur frei lizenzierte Daten (SBLGNT mit Apparat, Westminster Leningrad Codex, MACULA). Die grösste Lücke ist ein wissenschaftlicher textkritischer Apparat. Wir fragen deshalb an, ob und zu welchen Bedingungen wir folgende Daten in der App verwenden dürfen, am liebsten in maschinenlesbarer Form:
 >
@@ -79,7 +79,7 @@ Platzhalter: `[Adresse]` (Postadresse des Vereins; steht bewusst nicht in diesem
 > Sehr geehrter Herr Professor Strutwolf
 > Sehr geehrte Damen und Herren
 >
-> Der gemeinnützige Verein Christliche Lebensschulung CLS gibt die frei zugängliche Studien-App Level Bible heraus: https://levelbible.pages.dev/. Sie enthält die ganze Bibel in zwei eigenen Übersetzungen aus dem Urtext und macht Lesarten bis zu den Handschriften nachvollziehbar. Dafür nutzen wir die Transkriptionen von CNTR und zum Johannesevangelium jene des IGNTP. Für die Apostelgeschichte, Markus und Matthäus haben wir erst wenige Handschriften und möchten Ihre Transkriptionen einbeziehen.
+> Der gemeinnützige Verein Christliche Lebensschulung CLS gibt die frei zugängliche Studien-App Level Bible heraus: https://levelbible.app/. Sie enthält die ganze Bibel in zwei eigenen Übersetzungen aus dem Urtext und macht Lesarten bis zu den Handschriften nachvollziehbar. Dafür nutzen wir die Transkriptionen von CNTR und zum Johannesevangelium jene des IGNTP. Für die Apostelgeschichte, Markus und Matthäus haben wir erst wenige Handschriften und möchten Ihre Transkriptionen einbeziehen.
 >
 > Ihre Schnittstelle fragen wir nicht ab, weil die Website für grössere Datenmengen um eine Absprache bittet. Wir haben deshalb diese Fragen:
 >
@@ -101,7 +101,7 @@ Platzhalter: `[Adresse]` (Postadresse des Vereins; steht bewusst nicht in diesem
 >
 > Dear Professor Kraft,
 >
-> We are building a free, non-commercial Bible study application that explains the biblical text from the original languages (https://levelbible.pages.dev/). We would like to use the CATSS LXX morphological text, under the terms of the CCAT user declaration, to show the Septuagint alongside the Hebrew text.
+> We are building a free, non-commercial Bible study application that explains the biblical text from the original languages (https://levelbible.app/). We would like to use the CATSS LXX morphological text, under the terms of the CCAT user declaration, to show the Septuagint alongside the Hebrew text.
 >
 > Could you tell us whether the user declaration is still to be sent to the address in the readme (201 Logan Hall), or whether there is a current form or e-mail procedure? We will acknowledge CATSS in the application and keep the data separate from our openly licensed content.
 >
@@ -114,7 +114,7 @@ Platzhalter: `[Adresse]` (Postadresse des Vereins; steht bewusst nicht in diesem
 >
 > Dear Sir or Madam,
 >
-> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) is developing a free, non-profit Bible study application that translates directly from the Hebrew and Greek, with word-by-word alignment and explanations for readers without the biblical languages (https://levelbible.pages.dev/). We use MACULA Hebrew and MACULA Greek (CC BY 4.0).
+> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) is developing a free, non-profit Bible study application that translates directly from the Hebrew and Greek, with word-by-word alignment and explanations for readers without the biblical languages (https://levelbible.app/). We use MACULA Hebrew and MACULA Greek (CC BY 4.0).
 >
 > The MACULA files also contain data from the Semantic Dictionary of Biblical Hebrew and the MARBLE semantic domains, marked "used with permission". We have left these fields out. May we use them in our application, and under what conditions? They would be shown with full attribution and not passed on to third parties.
 >
@@ -129,7 +129,7 @@ Platzhalter: `[Adresse]` (Postadresse des Vereins; steht bewusst nicht in diesem
 >
 > Dear Sir or Madam,
 >
-> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) is developing a free, non-profit Bible study application that shows textual variants of the Greek New Testament with the editions that support each reading (https://levelbible.pages.dev/). We currently compare the SBLGNT, Westcott-Hort, Robinson-Pierpont and others. We would like to add the Tyndale House Greek New Testament as a comparison text, word by word. May we use the text for this purpose, and under what conditions?
+> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) is developing a free, non-profit Bible study application that shows textual variants of the Greek New Testament with the editions that support each reading (https://levelbible.app/). We currently compare the SBLGNT, Westcott-Hort, Robinson-Pierpont and others. We would like to add the Tyndale House Greek New Testament as a comparison text, word by word. May we use the text for this purpose, and under what conditions?
 >
 > With kind regards,
 > Andi Neck, Christliche Lebensschulung CLS, [Adresse]
@@ -140,7 +140,7 @@ Platzhalter: `[Adresse]` (Postadresse des Vereins; steht bewusst nicht in diesem
 >
 > Dear Sir or Madam,
 >
-> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) is developing a free, non-profit Bible study application (https://levelbible.pages.dev/). Where manuscripts differ, readers can trace a reading back to the manuscript. We would like to show the following image(s) next to our transcription:
+> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) is developing a free, non-profit Bible study application (https://levelbible.app/). Where manuscripts differ, readers can trace a reading back to the manuscript. We would like to show the following image(s) next to our transcription:
 >
 > - [Handschrift / Inventarnummer, Seite, Bibelstelle, Bild-ID oder Link]
 >
@@ -161,7 +161,7 @@ Frage 1 klärt, ob das so gewünscht ist.
 >
 > Guten Tag
 >
-> Der gemeinnützige Verein Christliche Lebensschulung CLS entwickelt eine kostenlose, werbefreie App zum Lesen und Verstehen der Bibel (https://levelbible.pages.dev/). Auf den Ebenen Testament
+> Der gemeinnützige Verein Christliche Lebensschulung CLS entwickelt eine kostenlose, werbefreie App zum Lesen und Verstehen der Bibel (https://levelbible.app/). Auf den Ebenen Testament
 > und Buch möchten wir Ihre Übersichtsvideos und Poster zeigen, statt eigene Übersichtsbilder zu erstellen:
 >
 > - Videos: eingebettet über YouTube (Kanal «BibleProject – Deutsch»), unverändert, nicht auf unseren Servern.
@@ -185,7 +185,7 @@ Frage 1 klärt, ob das so gewünscht ist.
 >
 > Dear Sir or Madam,
 >
-> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) publishes Level Bible, a free Bible study app with its own translations of the whole Bible from the original languages: https://levelbible.pages.dev/. We would like to use item 1101 under its CC BY-NC-SA 3.0 licence to compare the Septuagint with the Hebrew text.
+> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) publishes Level Bible, a free Bible study app with its own translations of the whole Bible from the original languages: https://levelbible.app/. We would like to use item 1101 under its CC BY-NC-SA 3.0 licence to compare the Septuagint with the Hebrew text.
 >
 > In about half of the books, every second word is missing. Psalm 1:1 (ps.1101), for example, reads ΜΑΚΑΡΙΟΣ ΟΣ ΕΠΟΡΕΥΘΗ instead of ΜΑΚΑΡΙΟΣ ΑΝΗΡ ΟΣ ΟΥΚ ΕΠΟΡΕΥΘΗ. Genesis, Isaiah, Jeremiah and Job are also affected. We checked an archived copy from 2019, as your server did not respond.
 >

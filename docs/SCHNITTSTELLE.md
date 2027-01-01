@@ -1,6 +1,6 @@
 # Bibelstellen für andere Programme: Textschnittstelle und Baustein
 
-**Stand 2026-12-31: umgesetzt** (Entscheide Andi Neck 2026-12-31, siehe [ENTSCHEIDUNGEN.md](ENTSCHEIDUNGEN.md)). Beispiel zum Ausprobieren: https://levelbible.pages.dev/api/v1/
+**Stand 2026-12-31: umgesetzt** (Entscheide Andi Neck 2026-12-31, siehe [ENTSCHEIDUNGEN.md](ENTSCHEIDUNGEN.md)). Beispiel zum Ausprobieren: https://levelbible.app/api/v1/
 
 Andere Programme (CLS-Website, Zakkai, weitere) zeigen Bibelstellen aus Level Bible, ohne den Text zu kopieren. Es gibt zwei Teile, einzeln brauchbar:
 
@@ -20,9 +20,9 @@ flowchart LR
 ## Baustein einbinden
 
 ```html
-<script defer src="https://levelbible.pages.dev/api/v1/bibelstelle.js"></script>
+<script defer src="https://levelbible.app/api/v1/bibelstelle.js"></script>
 
-<a href="https://levelbible.pages.dev/#/MRK/4,35" data-b="MRK.4.35-MRK.4.41">Markus 4,35–41</a>
+<a href="https://levelbible.app/#/MRK/4,35" data-b="MRK.4.35-MRK.4.41">Markus 4,35–41</a>
 ```
 
 - Kinder und Eltern sehen nur den Vers. «Ganzes Kapitel» zeigt den Zusammenhang, lange Stellen gehen mit «Weiterlesen» weiter.
