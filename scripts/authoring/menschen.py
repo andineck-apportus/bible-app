@@ -503,7 +503,11 @@ def weitere(D, e, s):
     if teile:
         nur = e["_zeile"] is not None and "Sippe" in D.stellen[e["_zeile"]][3]   # vorher steht schon «Nach diesem Namen heisst eine Sippe»
         wer = {"de": "Aus dieser Sippe " if nur else "Aus der Sippe dieses Namens ", "gsw": "Us dere Sippe " if nur else "Us de Sippe mit däm Name "}[s]
+        if e.get("_doppelt"):   # zwei Sippen heissen Elam: welche bei Esra gemeint ist, sagt der Text nicht
+            wer = {"de": "Aus einer Sippe dieses Namens ", "gsw": "Us ere Sippe mit däm Name "}[s]
         satz += (" " if satz else "") + wer + {"de": "; aus ihr ", "gsw": "; us ire "}[s].join(teile) + "."
+        if e.get("_doppelt"):
+            satz += {"de": " Zwei Sippen heissen so; welche es ist, sagt der Text nicht.", "gsw": " Zwei Sippe heissed eso; weli s isch, seit de Text nöd."}[s]
     return satz
 
 
@@ -793,9 +797,13 @@ def text(e, D, K, s):
                   "gsw": f"I de Ziit vom Esra und vom Nehemia heissed mehreri eso; öb {er} {'eini' if e['gender'] == 'w' else 'eine'} vo ine isch, seit de Text nöd."}[s])
     if e.get("_weit"):
         a, b = e["_weit"]
+        a = next((r for r in e["refs"] if trifft(r, FRUEH) and e["_rollen"][r] == "kopf" and f"[[{r}]]" in " ".join(L)), a)   # lieber eine Stelle, die der Eintrag schon nennt
         jahre = {"de": ("achtzig", "neunzig"), "gsw": ("achzg", "nüünzg")}[s][b.startswith("NEH")]   # 538 v. Chr. bis Esra 458 oder Nehemia 445
         L.append({"de": f"Zwischen [[{a}]] und [[{b}]] liegen nach üblicher Datierung rund {jahre} Jahre: Gemeint ist wohl eine Sippe, oder zwei Menschen heissen gleich.",
                   "gsw": f"Zwüsche [[{a}]] und [[{b}]] liged nach üblicher Datierig öppe {jahre} Jahr: Gmeint isch wohl e Sippe, oder zwei Mänsche heissed gliich."}[s])
+        if umzug := [r for r in e["refs"] if trifft(r, "NEH.12.32-NEH.12.42") and e["_rollen"][r] == "kopf"]:   # im Umzug stehen blosse Namen
+            L.append({"de": f"Dass auch in {reihe([f'[[{r}]]' for r in umzug], 'und')} derselbe Mensch gemeint ist, ist erschlossen.",
+                      "gsw": f"Dass au i {reihe([f'[[{r}]]' for r in umzug], 'und')} de gliich Mänsch gmeint isch, isch erschlosse."}[s])
     elif e.get("identity") == "inferred":
         rest = e.get("_erschlossen") or [r for r in e["refs"] if f"[[{r}]]" not in " ".join(L) or r in beleg and f"[[{r}]]" not in " ".join(L[1:])]   # die Stelle für den Vater sagt noch nicht, dass er derselbe ist
         if 0 < len(rest) < 4:
@@ -998,6 +1006,10 @@ def liste(D):
         x = sippen.get(e["name"], [])
         if x and k not in [y for y, _ in x] and any(trifft(r, "NEH.10.14-NEH.10.27") or r.startswith(("NEH.3.", "NEH.6.")) and e["_rollen"][r] == "ahne" or r.startswith(("EZR.8.", "EZR.10.")) and e["_rollen"][r] == "sippe" for r in e["refs"]) and not any(trifft(r, "EZR.2.3-EZR.2.61") for r in e["refs"]):
             e["_sippe"] = [r for _, r in x][:2]
+    for k, e in E.items():
+        nach = lambda x: [r for r in x["refs"] if x["_rollen"][r] == "sippe" and trifft(r, "EZR.2.3-EZR.2.61,EZR.10.18-EZR.10.43")]
+        priester = lambda x: any(trifft(r, "EZR.2.36-EZR.2.39,EZR.10.18-EZR.10.22") for r in nach(x))   # Harim: eine Sippe der Priester, eine andere im Volk
+        e["_doppelt"] = bool(nach(e)) and any(o is not e and o["name"] == e["name"] and nach(o) and priester(o) == priester(e) and not getrennt(D, e, o) for o in E.values())
     vielleicht_derselbe(D, E, K)
     for i, x in K.items():
         x["_alle"] = R_von(i)
