@@ -1,4 +1,4 @@
-# Nur auf dem Branch diag-blatt: sucht die Ursache des roten Teils 3/4. Liefert nichts aus, wird danach gelöscht.
+# Nur auf dem Branch diag-blatt: sucht, warum nach einem schnellen Wisch der nächste Tipp verloren geht. Liefert nichts aus, wird danach gelöscht.
 name: diag-blatt
 on:
   push:
@@ -8,16 +8,7 @@ permissions:
 jobs:
   diag:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - {teil: 1/4, mal: 4}
-          - {teil: 2/4, mal: 6}
-          - {teil: 3/4, mal: 8, nr: a}
-          - {teil: 3/4, mal: 8, nr: b}
-          - {teil: 4/4, mal: 5}
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,11 +17,14 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - run: python3 scripts/build_app.py
+      - uses: actions/cache@v4
+        id: bau
+        with:
+          path: build/bible
+          key: bau-${{ hashFiles('app/**', 'scripts/build_app.py') }}
+      - if: steps.bau.outputs.cache-hit != 'true'
+        run: python3 scripts/build_app.py
       - run: |
           npm install --no-save --no-audit --no-fund playwright
           npx playwright install --with-deps chromium
-      - run: |
-          rot=0
-          for i in $(seq ${{ matrix.mal }}); do echo "=== Teil ${{ matrix.teil }} Durchgang $i"; node scripts/test_app.cjs ${{ matrix.teil }} || rot=$((rot+1)); done
-          echo "ERGEBNIS Teil ${{ matrix.teil }}: $rot von ${{ matrix.mal }} rot"; [ $rot = 0 ]
+      - run: node scripts/diag_tipp.cjs 6
