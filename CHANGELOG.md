@@ -2,6 +2,11 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.79 — 2027-01-01 — Mundart neu fassen: Jedes Buch wird nur einmal vergeben
+
+- **Aufträge und Reservierung für die Neufassung** in `scripts/auftrag.py`: `stand` zeigt, was neu gefasst, in Arbeit und offen ist; `naechste --mundart --reservieren` gibt genau einen Auftrag an genau eine Sitzung. Die 64 Bücher nach Philipper und Obadja ergeben 30 Aufträge; Bücher mit gemeinsamen Texten (Evangelien, Könige und Chronik, Jesaja und Jeremia mit 2. Könige, Judas mit 2. Petrus) kommen zusammen oder nacheinander ([UEBERSETZEN.md](docs/UEBERSETZEN.md#mundart-neu-fassen)). Am Bibeltext ändert sich nichts.
+- **Lücke geschlossen, auch beim Übersetzen:** Gingen zwei Sitzungen vom gleichen Stand aus, galt derselbe Auftrag bisher bei beiden als reserviert, weil Git beim zweiten Mal keinen Fehler meldet. Jetzt zählt nur ein neu angelegter Zweig. Ein Test stellt den Fall nach.
+
 ## v1.78 — 2027-01-01 — Kontext-Blatt: Der Tipp nach einem schnellen Wisch geht nicht mehr verloren
 
 - **Was war:** Wer das Kontext-Blatt am Kopf sehr schnell zuwischte und etwa eine halbe Sekunde später tippte, musste in Chrome zweimal tippen. Gemessen mit Chrome auf Linux: 11 von 12 Tipps verloren, nach einer Sekunde Pause keiner.
