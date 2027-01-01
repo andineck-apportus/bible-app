@@ -13,8 +13,8 @@
   "target_translation": "TRANS-RUT-002-001-023-GSW-ZH-WORKING",
   "coverage": "complete",
   "coverage_de": "Jedes der 604 Morphem-Tokens ist genau einer Zuordnung zugewiesen.",
-  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/ruth_text.py).",
-  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-13 auf Wunsch von Andi Neck; am 2026-11-21 neu übersetzt (KI-Entwurf, Claude) aus dem hebräischen Text (WLC) nach docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt). Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
+  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/buch_text.py).",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-13 auf Wunsch von Andi Neck; am 2027-01-01 neu gefasst (KI-Entwurf, Claude), Lesefluss zuerst, aus dem hebräischen Text nach docs/ZUERITUEUETSCH.md. Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
   "knowledge": {
     "asserted_at": "2026-10-13",
     "supersedes": null
@@ -26,8 +26,9 @@
         "TOK-WLC-RUT-002-001-001"
       ],
       "source": "וּֽ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.1",
@@ -44,7 +45,7 @@
         "TOK-WLC-RUT-002-001-003"
       ],
       "source": "נָעֳמִ֞י",
-      "target": "d Noomi",
+      "target": "D Noomi",
       "kind": "lexical"
     },
     {
@@ -62,7 +63,7 @@
         "TOK-WLC-RUT-002-001-005"
       ],
       "source": "לְ",
-      "target": "vo … här",
+      "target": "vo",
       "kind": "lexical"
     },
     {
@@ -78,12 +79,20 @@
     {
       "reference": "RUT.2.1",
       "source_tokens": [
-        "TOK-WLC-RUT-002-001-008",
+        "TOK-WLC-RUT-002-001-008"
+      ],
+      "source": "אִ֚ישׁ",
+      "target": "en Maa",
+      "kind": "lexical"
+    },
+    {
+      "reference": "RUT.2.1",
+      "source_tokens": [
         "TOK-WLC-RUT-002-001-009",
         "TOK-WLC-RUT-002-001-010"
       ],
-      "source": "אִ֚ישׁ גִּבּ֣וֹר חַ֔יִל",
-      "target": "en Maa mit Vermöge",
+      "source": "גִּבּ֣וֹר חַ֔יִל",
+      "target": "mit Vermöge",
       "kind": "phrase"
     },
     {
@@ -119,18 +128,27 @@
         "TOK-WLC-RUT-002-001-014"
       ],
       "source": "וּ",
-      "target": "und",
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
+    },
+    {
+      "reference": "RUT.2.1",
+      "source_tokens": [
+        "TOK-WLC-RUT-002-001-015"
+      ],
+      "source": "שְׁמ֖",
+      "target": "hät … gheisse",
       "kind": "lexical"
     },
     {
       "reference": "RUT.2.1",
       "source_tokens": [
-        "TOK-WLC-RUT-002-001-015",
         "TOK-WLC-RUT-002-001-016"
       ],
-      "source": "שְׁמ֖ וֹ",
-      "target": "er hät … gheisse",
-      "kind": "phrase"
+      "source": "וֹ",
+      "target": "Dä",
+      "kind": "lexical"
     },
     {
       "reference": "RUT.2.1",
@@ -147,8 +165,9 @@
         "TOK-WLC-RUT-002-002-001"
       ],
       "source": "וַ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.2",
@@ -175,7 +194,7 @@
         "TOK-WLC-RUT-002-002-005"
       ],
       "source": "הַ מּוֹאֲבִיָּ֜ה",
-      "target": "d Moabiterin",
+      "target": "D Moabiterin",
       "kind": "phrase"
     },
     {
@@ -211,7 +230,7 @@
         "TOK-WLC-RUT-002-002-009"
       ],
       "source": "נָּ֤א",
-      "target": "Lass mich doch",
+      "target": "Ich wett gern",
       "kind": "lexical"
     },
     {
@@ -221,7 +240,7 @@
         "TOK-WLC-RUT-002-002-011"
       ],
       "source": "הַ שָּׂדֶה֙",
-      "target": "ufs Fäld",
+      "target": "uf s Fäld",
       "kind": "phrase"
     },
     {
@@ -258,7 +277,7 @@
         "TOK-WLC-RUT-002-002-016"
       ],
       "source": "אַחַ֕ר",
-      "target": "hinder … här",
+      "target": "hinder … nache",
       "kind": "lexical"
     },
     {
@@ -267,36 +286,20 @@
         "TOK-WLC-RUT-002-002-017"
       ],
       "source": "אֲשֶׁ֥ר",
-      "target": "däm",
+      "target": "eim",
       "kind": "lexical"
     },
     {
       "reference": "RUT.2.2",
       "source_tokens": [
-        "TOK-WLC-RUT-002-002-018"
-      ],
-      "source": "אֶמְצָא",
-      "target": "ich … find",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.2",
-      "source_tokens": [
-        "TOK-WLC-RUT-002-002-019"
-      ],
-      "source": "חֵ֖ן",
-      "target": "Gnad",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.2",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-002-018",
+        "TOK-WLC-RUT-002-002-019",
         "TOK-WLC-RUT-002-002-020",
         "TOK-WLC-RUT-002-002-021",
         "TOK-WLC-RUT-002-002-022"
       ],
-      "source": "בְּ עֵינָ֑י ו",
-      "target": "wo … bi ihm",
+      "source": "אֶמְצָא חֵ֖ן בְּ עֵינָ֑י ו",
+      "target": "s guet mit mir meint",
       "kind": "phrase"
     },
     {
@@ -314,7 +317,7 @@
         "TOK-WLC-RUT-002-002-024"
       ],
       "source": "תֹּ֥אמֶר",
-      "target": "si hät … gseit",
+      "target": "hät … gseit",
       "kind": "lexical"
     },
     {
@@ -370,8 +373,9 @@
         "TOK-WLC-RUT-002-003-003"
       ],
       "source": "וַ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.3",
@@ -379,7 +383,7 @@
         "TOK-WLC-RUT-002-003-004"
       ],
       "source": "תָּבוֹא֙",
-      "target": "choo",
+      "target": "Si isch … choo",
       "kind": "lexical"
     },
     {
@@ -407,7 +411,7 @@
         "TOK-WLC-RUT-002-003-008"
       ],
       "source": "בַּ שָּׂדֶ֔ה",
-      "target": "uf em Fäld",
+      "target": "uf s Fäld",
       "kind": "phrase"
     },
     {
@@ -416,7 +420,7 @@
         "TOK-WLC-RUT-002-003-009"
       ],
       "source": "אַחֲרֵ֖י",
-      "target": "hinder … här",
+      "target": "hinder",
       "kind": "lexical"
     },
     {
@@ -441,29 +445,13 @@
     {
       "reference": "RUT.2.3",
       "source_tokens": [
-        "TOK-WLC-RUT-002-003-013"
-      ],
-      "source": "יִּ֣קֶר",
-      "target": "es hät sich … so ergää",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.3",
-      "source_tokens": [
-        "TOK-WLC-RUT-002-003-014"
-      ],
-      "source": "מִקְרֶ֔",
-      "target": "zuefällig",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.3",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-003-013",
+        "TOK-WLC-RUT-002-003-014",
         "TOK-WLC-RUT-002-003-015"
       ],
-      "source": "הָ",
-      "target": "dass si … choo isch",
-      "kind": "lexical"
+      "source": "יִּ֣קֶר מִקְרֶ֔ הָ",
+      "target": "wie s de Zuefall hät wele",
+      "kind": "phrase"
     },
     {
       "reference": "RUT.2.3",
@@ -473,7 +461,7 @@
         "TOK-WLC-RUT-002-003-018"
       ],
       "source": "חֶלְקַ֤ת הַ שָּׂדֶה֙",
-      "target": "uf s Fäldstück",
+      "target": "das Stuck Fäld",
       "kind": "phrase"
     },
     {
@@ -483,7 +471,7 @@
         "TOK-WLC-RUT-002-003-020"
       ],
       "source": "לְ בֹ֔עַז",
-      "target": "vom Boas",
+      "target": "em Boas",
       "kind": "phrase"
     },
     {
@@ -492,7 +480,7 @@
         "TOK-WLC-RUT-002-003-021"
       ],
       "source": "אֲשֶׁ֖ר",
-      "target": "wo",
+      "target": "däm",
       "kind": "lexical"
     },
     {
@@ -528,7 +516,7 @@
         "TOK-WLC-RUT-002-004-001"
       ],
       "source": "וְ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -537,7 +525,7 @@
         "TOK-WLC-RUT-002-004-002"
       ],
       "source": "הִנֵּה",
-      "target": "grad da",
+      "target": "grad",
       "kind": "lexical"
     },
     {
@@ -564,7 +552,7 @@
         "TOK-WLC-RUT-002-004-005"
       ],
       "source": "מִ",
-      "target": "vo",
+      "target": "us",
       "kind": "lexical"
     },
     {
@@ -583,8 +571,9 @@
         "TOK-WLC-RUT-002-004-008"
       ],
       "source": "וַ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.4",
@@ -592,7 +581,7 @@
         "TOK-WLC-RUT-002-004-009"
       ],
       "source": "יֹּ֥אמֶר",
-      "target": "hät … gseit",
+      "target": "Er hät … gseit",
       "kind": "lexical"
     },
     {
@@ -685,7 +674,7 @@
         "TOK-WLC-RUT-002-005-001"
       ],
       "source": "וַ",
-      "target": "Und",
+      "target": "Dänn",
       "kind": "lexical"
     },
     {
@@ -694,7 +683,7 @@
         "TOK-WLC-RUT-002-005-002"
       ],
       "source": "יֹּ֤אמֶר",
-      "target": "hät … gseit",
+      "target": "hät … gfröget",
       "kind": "lexical"
     },
     {
@@ -709,20 +698,12 @@
     {
       "reference": "RUT.2.5",
       "source_tokens": [
-        "TOK-WLC-RUT-002-005-004"
-      ],
-      "source": "לְ",
-      "target": "zu",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.5",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-005-004",
         "TOK-WLC-RUT-002-005-005",
         "TOK-WLC-RUT-002-005-006"
       ],
-      "source": "נַעֲר֔ וֹ",
-      "target": "sim Chnächt",
+      "source": "לְ נַעֲר֔ וֹ",
+      "target": "sin Chnächt",
       "kind": "phrase"
     },
     {
@@ -798,17 +779,19 @@
         "TOK-WLC-RUT-002-006-001"
       ],
       "source": "וַ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.6",
       "source_tokens": [
-        "TOK-WLC-RUT-002-006-002"
+        "TOK-WLC-RUT-002-006-002",
+        "TOK-WLC-RUT-002-006-011"
       ],
-      "source": "יַּ֗עַן",
+      "source": "יַּ֗עַן יֹּאמַ֑ר",
       "target": "hät gantwortet",
-      "kind": "lexical"
+      "kind": "phrase"
     },
     {
       "reference": "RUT.2.6",
@@ -817,7 +800,7 @@
         "TOK-WLC-RUT-002-006-004"
       ],
       "source": "הַ נַּ֛עַר",
-      "target": "de Chnächt",
+      "target": "De Chnächt",
       "kind": "phrase"
     },
     {
@@ -832,29 +815,13 @@
     {
       "reference": "RUT.2.6",
       "source_tokens": [
-        "TOK-WLC-RUT-002-006-006"
-      ],
-      "source": "נִּצָּ֥ב",
-      "target": "d Ufsicht … ghaa hät",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.6",
-      "source_tokens": [
-        "TOK-WLC-RUT-002-006-007"
-      ],
-      "source": "עַל",
-      "target": "über",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.6",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-006-006",
+        "TOK-WLC-RUT-002-006-007",
         "TOK-WLC-RUT-002-006-008",
         "TOK-WLC-RUT-002-006-009"
       ],
-      "source": "הַ קּוֹצְרִ֖ים",
-      "target": "d Schnitter",
+      "source": "נִּצָּ֥ב עַל הַ קּוֹצְרִ֖ים",
+      "target": "d Ufsicht ghaa hät",
       "kind": "phrase"
     },
     {
@@ -863,17 +830,9 @@
         "TOK-WLC-RUT-002-006-010"
       ],
       "source": "וַ",
-      "target": "und",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.6",
-      "source_tokens": [
-        "TOK-WLC-RUT-002-006-011"
-      ],
-      "source": "יֹּאמַ֑ר",
-      "target": "gseit",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.6",
@@ -890,7 +849,7 @@
         "TOK-WLC-RUT-002-006-013"
       ],
       "source": "נַעֲרָ֤ה",
-      "target": "e jungi Frau",
+      "target": "e jungi",
       "kind": "lexical"
     },
     {
@@ -899,7 +858,7 @@
         "TOK-WLC-RUT-002-006-014"
       ],
       "source": "מֽוֹאֲבִיָּה֙",
-      "target": "us Moab",
+      "target": "Moabiterin",
       "kind": "lexical"
     },
     {
@@ -971,8 +930,9 @@
         "TOK-WLC-RUT-002-007-001"
       ],
       "source": "וַ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.7",
@@ -980,7 +940,7 @@
         "TOK-WLC-RUT-002-007-002"
       ],
       "source": "תֹּ֗אמֶר",
-      "target": "si hät gseit",
+      "target": "Si hät gseit",
       "kind": "lexical"
     },
     {
@@ -998,7 +958,7 @@
         "TOK-WLC-RUT-002-007-004"
       ],
       "source": "נָּא֙",
-      "target": "Lass mich bitte",
+      "target": "Ich wett gern",
       "kind": "lexical"
     },
     {
@@ -1016,7 +976,7 @@
         "TOK-WLC-RUT-002-007-006"
       ],
       "source": "אָסַפְתִּ֣י",
-      "target": "zämeläse",
+      "target": "zämesammle",
       "kind": "lexical"
     },
     {
@@ -1043,7 +1003,7 @@
         "TOK-WLC-RUT-002-007-009"
       ],
       "source": "אַחֲרֵ֖י",
-      "target": "hinder … här",
+      "target": "hinder … nache",
       "kind": "lexical"
     },
     {
@@ -1089,7 +1049,7 @@
         "TOK-WLC-RUT-002-007-015"
       ],
       "source": "תַּעֲמ֗וֹד",
-      "target": "isch … da",
+      "target": "isch da blibe",
       "kind": "lexical"
     },
     {
@@ -1099,7 +1059,7 @@
         "TOK-WLC-RUT-002-007-017"
       ],
       "source": "מֵ אָ֤ז",
-      "target": "vom … aa",
+      "target": "vom",
       "kind": "phrase"
     },
     {
@@ -1115,12 +1075,21 @@
     {
       "reference": "RUT.2.7",
       "source_tokens": [
-        "TOK-WLC-RUT-002-007-020",
+        "TOK-WLC-RUT-002-007-020"
+      ],
+      "source": "וְ",
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
+    },
+    {
+      "reference": "RUT.2.7",
+      "source_tokens": [
         "TOK-WLC-RUT-002-007-021"
       ],
-      "source": "וְ עַד",
+      "source": "עַד",
       "target": "bis",
-      "kind": "phrase"
+      "kind": "lexical"
     },
     {
       "reference": "RUT.2.7",
@@ -1137,7 +1106,7 @@
         "TOK-WLC-RUT-002-007-023"
       ],
       "source": "זֶ֛ה",
-      "target": "da",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -1166,7 +1135,7 @@
         "TOK-WLC-RUT-002-007-028"
       ],
       "source": "מְעָֽט",
-      "target": "nur chuum",
+      "target": "nur ganz churz",
       "kind": "lexical"
     },
     {
@@ -1218,20 +1187,12 @@
       "reference": "RUT.2.8",
       "source_tokens": [
         "TOK-WLC-RUT-002-008-006",
-        "TOK-WLC-RUT-002-008-007"
-      ],
-      "source": "הֲ ל֧וֹא",
-      "target": "emal",
-      "kind": "phrase"
-    },
-    {
-      "reference": "RUT.2.8",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-008-007",
         "TOK-WLC-RUT-002-008-008"
       ],
-      "source": "שָׁמַ֣עַתְּ",
-      "target": "Los",
-      "kind": "lexical"
+      "source": "הֲ ל֧וֹא שָׁמַ֣עַתְּ",
+      "target": "Los doch",
+      "kind": "phrase"
     },
     {
       "reference": "RUT.2.8",
@@ -1304,8 +1265,9 @@
         "TOK-WLC-RUT-002-008-018"
       ],
       "source": "וְ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.8",
@@ -1331,7 +1293,7 @@
         "TOK-WLC-RUT-002-008-021"
       ],
       "source": "תַעֲבוּרִ֖י",
-      "target": "gang … wäg",
+      "target": "Gang … wäg",
       "kind": "lexical"
     },
     {
@@ -1350,7 +1312,7 @@
         "TOK-WLC-RUT-002-008-024"
       ],
       "source": "וְ",
-      "target": "und",
+      "target": "sondern",
       "kind": "lexical"
     },
     {
@@ -1369,7 +1331,7 @@
         "TOK-WLC-RUT-002-008-027"
       ],
       "source": "תִדְבָּקִ֖י ן",
-      "target": "bliib",
+      "target": "heb dich",
       "kind": "phrase"
     },
     {
@@ -1378,7 +1340,7 @@
         "TOK-WLC-RUT-002-008-028"
       ],
       "source": "עִם",
-      "target": "bi",
+      "target": "a",
       "kind": "lexical"
     },
     {
@@ -1388,7 +1350,7 @@
         "TOK-WLC-RUT-002-008-030"
       ],
       "source": "נַעֲרֹתָֽ י",
-      "target": "mine Arbeiterinne",
+      "target": "mini Arbeiterinne",
       "kind": "phrase"
     },
     {
@@ -1398,7 +1360,7 @@
         "TOK-WLC-RUT-002-009-002"
       ],
       "source": "עֵינַ֜יִ ךְ",
-      "target": "Lueg",
+      "target": "Bhalt … im Aug",
       "kind": "phrase"
     },
     {
@@ -1408,7 +1370,7 @@
         "TOK-WLC-RUT-002-009-004"
       ],
       "source": "בַּ שָּׂדֶ֤ה",
-      "target": "uf s Fäld",
+      "target": "s Fäld",
       "kind": "phrase"
     },
     {
@@ -1427,7 +1389,7 @@
         "TOK-WLC-RUT-002-009-007"
       ],
       "source": "יִקְצֹרוּ ן֙",
-      "target": "si schnided",
+      "target": "si am Schniide sind",
       "kind": "phrase"
     },
     {
@@ -1454,7 +1416,7 @@
         "TOK-WLC-RUT-002-009-010"
       ],
       "source": "אַחֲרֵי",
-      "target": "hinder … här",
+      "target": "hinder … nache",
       "kind": "lexical"
     },
     {
@@ -1479,11 +1441,13 @@
     {
       "reference": "RUT.2.9",
       "source_tokens": [
-        "TOK-WLC-RUT-002-009-014"
+        "TOK-WLC-RUT-002-009-014",
+        "TOK-WLC-RUT-002-009-018",
+        "TOK-WLC-RUT-002-009-019"
       ],
-      "source": "צִוִּ֛יתִי",
-      "target": "Han ich … befohle",
-      "kind": "lexical"
+      "source": "צִוִּ֛יתִי לְ בִלְתִּ֣י",
+      "target": "Han ich … verbotte",
+      "kind": "phrase"
     },
     {
       "reference": "RUT.2.9",
@@ -1493,7 +1457,7 @@
       "source": "אֶת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "RUT.2.9",
@@ -1508,20 +1472,10 @@
     {
       "reference": "RUT.2.9",
       "source_tokens": [
-        "TOK-WLC-RUT-002-009-018",
-        "TOK-WLC-RUT-002-009-019"
-      ],
-      "source": "לְ בִלְתִּ֣י",
-      "target": "nöd",
-      "kind": "phrase"
-    },
-    {
-      "reference": "RUT.2.9",
-      "source_tokens": [
         "TOK-WLC-RUT-002-009-020"
       ],
       "source": "נָגְעֵ֑",
-      "target": "aalanged",
+      "target": "aazrüere",
       "kind": "lexical"
     },
     {
@@ -1530,7 +1484,7 @@
         "TOK-WLC-RUT-002-009-021"
       ],
       "source": "ךְ",
-      "target": "dass si dich",
+      "target": "dich",
       "kind": "lexical"
     },
     {
@@ -1656,29 +1610,22 @@
     {
       "reference": "RUT.2.10",
       "source_tokens": [
-        "TOK-WLC-RUT-002-010-002"
+        "TOK-WLC-RUT-002-010-002",
+        "TOK-WLC-RUT-002-010-007"
       ],
-      "source": "תִּפֹּל֙",
-      "target": "isch si … gfalle",
-      "kind": "lexical"
+      "source": "תִּפֹּל֙ תִּשְׁתַּ֖חוּ",
+      "target": "hät si sich … verneigt",
+      "kind": "phrase"
     },
     {
       "reference": "RUT.2.10",
       "source_tokens": [
-        "TOK-WLC-RUT-002-010-003"
-      ],
-      "source": "עַל",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.10",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-010-003",
         "TOK-WLC-RUT-002-010-004",
         "TOK-WLC-RUT-002-010-005"
       ],
-      "source": "פָּנֶ֔י הָ",
-      "target": "s Gsicht",
+      "source": "עַל פָּנֶ֔י הָ",
+      "target": "mit em Gsicht",
       "kind": "phrase"
     },
     {
@@ -1687,17 +1634,9 @@
         "TOK-WLC-RUT-002-010-006"
       ],
       "source": "וַ",
-      "target": "und",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.10",
-      "source_tokens": [
-        "TOK-WLC-RUT-002-010-007"
-      ],
-      "source": "תִּשְׁתַּ֖חוּ",
-      "target": "hät sich … verneigt",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.10",
@@ -1749,38 +1688,14 @@
     {
       "reference": "RUT.2.10",
       "source_tokens": [
-        "TOK-WLC-RUT-002-010-015"
-      ],
-      "source": "מָצָ֨אתִי",
-      "target": "han ich … gfunde",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.10",
-      "source_tokens": [
-        "TOK-WLC-RUT-002-010-016"
-      ],
-      "source": "חֵ֤ן",
-      "target": "Gnad",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.10",
-      "source_tokens": [
-        "TOK-WLC-RUT-002-010-017"
-      ],
-      "source": "בְּ",
-      "target": "bi",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.10",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-010-015",
+        "TOK-WLC-RUT-002-010-016",
+        "TOK-WLC-RUT-002-010-017",
         "TOK-WLC-RUT-002-010-018",
         "TOK-WLC-RUT-002-010-019"
       ],
-      "source": "עֵינֶ֨י ךָ֙",
-      "target": "dir",
+      "source": "מָצָ֨אתִי חֵ֤ן בְּ עֵינֶ֨י ךָ֙",
+      "target": "meinsch du s so guet mit mir",
       "kind": "phrase"
     },
     {
@@ -1813,12 +1728,20 @@
     {
       "reference": "RUT.2.10",
       "source_tokens": [
-        "TOK-WLC-RUT-002-010-023",
+        "TOK-WLC-RUT-002-010-023"
+      ],
+      "source": "וְ",
+      "target": "doch",
+      "kind": "lexical"
+    },
+    {
+      "reference": "RUT.2.10",
+      "source_tokens": [
         "TOK-WLC-RUT-002-010-024"
       ],
-      "source": "וְ אָּנֹכִ֖י",
-      "target": "wo ich doch",
-      "kind": "phrase"
+      "source": "אָּנֹכִ֖י",
+      "target": "Ich",
+      "kind": "lexical"
     },
     {
       "reference": "RUT.2.10",
@@ -1835,17 +1758,19 @@
         "TOK-WLC-RUT-002-011-001"
       ],
       "source": "וַ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.11",
       "source_tokens": [
-        "TOK-WLC-RUT-002-011-002"
+        "TOK-WLC-RUT-002-011-002",
+        "TOK-WLC-RUT-002-011-005"
       ],
-      "source": "יַּ֤עַן",
-      "target": "hät gantwortet",
-      "kind": "lexical"
+      "source": "יַּ֤עַן יֹּ֣אמֶר",
+      "target": "hät … gantwortet",
+      "kind": "phrase"
     },
     {
       "reference": "RUT.2.11",
@@ -1853,7 +1778,7 @@
         "TOK-WLC-RUT-002-011-003"
       ],
       "source": "בֹּ֨עַז֙",
-      "target": "de Boas",
+      "target": "De Boas",
       "kind": "lexical"
     },
     {
@@ -1862,17 +1787,9 @@
         "TOK-WLC-RUT-002-011-004"
       ],
       "source": "וַ",
-      "target": "und",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.11",
-      "source_tokens": [
-        "TOK-WLC-RUT-002-011-005"
-      ],
-      "source": "יֹּ֣אמֶר",
-      "target": "gseit",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.11",
@@ -1881,7 +1798,7 @@
         "TOK-WLC-RUT-002-011-007"
       ],
       "source": "לָ֔ הּ",
-      "target": "zu ire",
+      "target": "ire",
       "kind": "phrase"
     },
     {
@@ -1927,7 +1844,7 @@
         "TOK-WLC-RUT-002-011-013"
       ],
       "source": "אֲשֶׁר",
-      "target": "wo",
+      "target": "was",
       "kind": "lexical"
     },
     {
@@ -1936,7 +1853,7 @@
         "TOK-WLC-RUT-002-011-014"
       ],
       "source": "עָשִׂית֙",
-      "target": "du … gmacht häsch",
+      "target": "du … taa häsch",
       "kind": "lexical"
     },
     {
@@ -1992,8 +1909,9 @@
         "TOK-WLC-RUT-002-011-022"
       ],
       "source": "וַ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.11",
@@ -2001,7 +1919,7 @@
         "TOK-WLC-RUT-002-011-023"
       ],
       "source": "תַּֽעַזְבִ֞י",
-      "target": "wie du … verlaa häsch",
+      "target": "Du häsch … verlaa",
       "kind": "lexical"
     },
     {
@@ -2045,20 +1963,12 @@
     {
       "reference": "RUT.2.11",
       "source_tokens": [
-        "TOK-WLC-RUT-002-011-030"
-      ],
-      "source": "אֶ֨רֶץ֙",
-      "target": "s Land",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.11",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-011-030",
         "TOK-WLC-RUT-002-011-031",
         "TOK-WLC-RUT-002-011-032"
       ],
-      "source": "מֽוֹלַדְתֵּ֔ ךְ",
-      "target": "wo du här chunnsch",
+      "source": "אֶ֨רֶץ֙ מֽוֹלַדְתֵּ֔ ךְ",
+      "target": "dini Heimet",
       "kind": "phrase"
     },
     {
@@ -2076,26 +1986,18 @@
         "TOK-WLC-RUT-002-011-034"
       ],
       "source": "תֵּ֣לְכִ֔י",
-      "target": "gange bisch",
+      "target": "bisch … gange",
       "kind": "lexical"
     },
     {
       "reference": "RUT.2.11",
       "source_tokens": [
-        "TOK-WLC-RUT-002-011-035"
-      ],
-      "source": "אֶל",
-      "target": "zumene",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.11",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-011-035",
         "TOK-WLC-RUT-002-011-036"
       ],
-      "source": "עַ֕ם",
-      "target": "Volk",
-      "kind": "lexical"
+      "source": "אֶל עַ֕ם",
+      "target": "zumene Volk",
+      "kind": "phrase"
     },
     {
       "reference": "RUT.2.11",
@@ -2132,7 +2034,7 @@
       ],
       "source": "תְּמ֥וֹל שִׁלְשֽׁוֹם",
       "target": "vorher",
-      "kind": "idiom"
+      "kind": "phrase"
     },
     {
       "reference": "RUT.2.12",
@@ -2140,7 +2042,7 @@
         "TOK-WLC-RUT-002-012-001"
       ],
       "source": "יְשַׁלֵּ֥ם",
-      "target": "söll … vergälte",
+      "target": "söll … belohne",
       "kind": "lexical"
     },
     {
@@ -2155,12 +2057,20 @@
     {
       "reference": "RUT.2.12",
       "source_tokens": [
-        "TOK-WLC-RUT-002-012-003",
+        "TOK-WLC-RUT-002-012-003"
+      ],
+      "source": "פָּעֳלֵ֑",
+      "target": "für das, wo du taa häsch",
+      "kind": "lexical"
+    },
+    {
+      "reference": "RUT.2.12",
+      "source_tokens": [
         "TOK-WLC-RUT-002-012-004"
       ],
-      "source": "פָּעֳלֵ֑ ךְ",
-      "target": "dir … was du gmacht häsch",
-      "kind": "phrase"
+      "source": "ךְ",
+      "target": "dich",
+      "kind": "lexical"
     },
     {
       "reference": "RUT.2.12",
@@ -2168,27 +2078,28 @@
         "TOK-WLC-RUT-002-012-005"
       ],
       "source": "וּ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.12",
       "source_tokens": [
-        "TOK-WLC-RUT-002-012-006"
-      ],
-      "source": "תְהִ֨י",
-      "target": "du söllsch … überchoo",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.12",
-      "source_tokens": [
-        "TOK-WLC-RUT-002-012-007",
+        "TOK-WLC-RUT-002-012-006",
         "TOK-WLC-RUT-002-012-008"
       ],
-      "source": "מַשְׂכֻּרְתֵּ֜ ךְ",
-      "target": "Lohn",
+      "source": "תְהִ֨י ךְ",
+      "target": "Du söllsch … überchoo",
       "kind": "phrase"
+    },
+    {
+      "reference": "RUT.2.12",
+      "source_tokens": [
+        "TOK-WLC-RUT-002-012-007"
+      ],
+      "source": "מַשְׂכֻּרְתֵּ֜",
+      "target": "Lohn",
+      "kind": "lexical"
     },
     {
       "reference": "RUT.2.12",
@@ -2224,7 +2135,7 @@
         "TOK-WLC-RUT-002-012-013"
       ],
       "source": "אֱלֹהֵ֣י",
-      "target": "Gott",
+      "target": "em Gott",
       "kind": "lexical"
     },
     {
@@ -2242,7 +2153,7 @@
         "TOK-WLC-RUT-002-012-015"
       ],
       "source": "אֲשֶׁר",
-      "target": "wo",
+      "target": "Zu ihm",
       "kind": "lexical"
     },
     {
@@ -2251,7 +2162,7 @@
         "TOK-WLC-RUT-002-012-016"
       ],
       "source": "בָּ֖את",
-      "target": "du zuen em choo bisch",
+      "target": "bisch du choo",
       "kind": "lexical"
     },
     {
@@ -2260,7 +2171,7 @@
         "TOK-WLC-RUT-002-012-017"
       ],
       "source": "לַ",
-      "target": "go",
+      "target": "zum",
       "kind": "lexical"
     },
     {
@@ -2269,7 +2180,7 @@
         "TOK-WLC-RUT-002-012-018"
       ],
       "source": "חֲס֥וֹת",
-      "target": "Schutz sueche",
+      "target": "Zueflucht sueche",
       "kind": "lexical"
     },
     {
@@ -2297,8 +2208,9 @@
         "TOK-WLC-RUT-002-013-001"
       ],
       "source": "וַ֠",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.13",
@@ -2306,44 +2218,20 @@
         "TOK-WLC-RUT-002-013-002"
       ],
       "source": "תֹּאמֶר",
-      "target": "si hät gseit",
+      "target": "Si hät gseit",
       "kind": "lexical"
     },
     {
       "reference": "RUT.2.13",
       "source_tokens": [
-        "TOK-WLC-RUT-002-013-003"
-      ],
-      "source": "אֶמְצָא",
-      "target": "Möcht ich … finde",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.13",
-      "source_tokens": [
-        "TOK-WLC-RUT-002-013-004"
-      ],
-      "source": "חֵ֨ן",
-      "target": "Gnad",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.13",
-      "source_tokens": [
-        "TOK-WLC-RUT-002-013-005"
-      ],
-      "source": "בְּ",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.13",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-013-003",
+        "TOK-WLC-RUT-002-013-004",
+        "TOK-WLC-RUT-002-013-005",
         "TOK-WLC-RUT-002-013-006",
         "TOK-WLC-RUT-002-013-007"
       ],
-      "source": "עֵינֶ֤י ךָ",
-      "target": "dine Auge",
+      "source": "אֶמְצָא חֵ֨ן בְּ עֵינֶ֤י ךָ",
+      "target": "Hoffentli … meinsch du s … guet mit mir",
       "kind": "phrase"
     },
     {
@@ -2362,7 +2250,7 @@
         "TOK-WLC-RUT-002-013-010"
       ],
       "source": "כִּ֣י",
-      "target": "Dänn",
+      "target": "ja",
       "kind": "lexical"
     },
     {
@@ -2371,7 +2259,7 @@
         "TOK-WLC-RUT-002-013-011"
       ],
       "source": "נִֽחַמְתָּ֔",
-      "target": "du häsch … tröschtet",
+      "target": "Du häsch … tröschtet",
       "kind": "lexical"
     },
     {
@@ -2396,21 +2284,13 @@
     {
       "reference": "RUT.2.13",
       "source_tokens": [
-        "TOK-WLC-RUT-002-013-015"
-      ],
-      "source": "דִבַּ֖רְתָּ",
-      "target": "häsch … zuegredt",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.13",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-013-015",
         "TOK-WLC-RUT-002-013-016",
         "TOK-WLC-RUT-002-013-017"
       ],
-      "source": "עַל לֵ֣ב",
-      "target": "fründlich",
-      "kind": "idiom"
+      "source": "דִבַּ֖רְתָּ עַל לֵ֣ב",
+      "target": "fründlich zuegredt",
+      "kind": "phrase"
     },
     {
       "reference": "RUT.2.13",
@@ -2428,7 +2308,7 @@
         "TOK-WLC-RUT-002-013-020"
       ],
       "source": "וְ",
-      "target": "obwohl",
+      "target": "Debii",
       "kind": "lexical"
     },
     {
@@ -2455,7 +2335,7 @@
         "TOK-WLC-RUT-002-013-023"
       ],
       "source": "אֶֽהְיֶ֔ה",
-      "target": "bi",
+      "target": "bin",
       "kind": "lexical"
     },
     {
@@ -2483,7 +2363,7 @@
         "TOK-WLC-RUT-002-013-027"
       ],
       "source": "שִׁפְחֹתֶֽי ךָ",
-      "target": "vo dine Mägd",
+      "target": "dini Mägd",
       "kind": "phrase"
     },
     {
@@ -2492,8 +2372,9 @@
         "TOK-WLC-RUT-002-014-001"
       ],
       "source": "וַ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.14",
@@ -2526,21 +2407,13 @@
     {
       "reference": "RUT.2.14",
       "source_tokens": [
-        "TOK-WLC-RUT-002-014-006"
-      ],
-      "source": "לְ",
-      "target": "zur",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.14",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-014-006",
         "TOK-WLC-RUT-002-014-007",
         "TOK-WLC-RUT-002-014-008",
         "TOK-WLC-RUT-002-014-009"
       ],
-      "source": "עֵ֣ת הָ אֹ֗כֶל",
-      "target": "Ässeziit",
+      "source": "לְ עֵ֣ת הָ אֹ֗כֶל",
+      "target": "Wo s Ziit zum Ässe gsii isch",
       "kind": "phrase"
     },
     {
@@ -2567,8 +2440,9 @@
         "TOK-WLC-RUT-002-014-012"
       ],
       "source": "וְ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.14",
@@ -2623,7 +2497,7 @@
         "TOK-WLC-RUT-002-014-020"
       ],
       "source": "פִּתֵּ֖ ךְ",
-      "target": "dis Stück",
+      "target": "din Bisse",
       "kind": "phrase"
     },
     {
@@ -2650,7 +2524,7 @@
         "TOK-WLC-RUT-002-014-023"
       ],
       "source": "וַ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -2659,7 +2533,7 @@
         "TOK-WLC-RUT-002-014-024"
       ],
       "source": "תֵּ֨שֶׁב֙",
-      "target": "si hät sich … anegsetzt",
+      "target": "hät si sich … gsetzt",
       "kind": "lexical"
     },
     {
@@ -2725,8 +2599,9 @@
         "TOK-WLC-RUT-002-014-034"
       ],
       "source": "וַ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.14",
@@ -2734,7 +2609,7 @@
         "TOK-WLC-RUT-002-014-035"
       ],
       "source": "תֹּ֥אכַל",
-      "target": "si hät gässe",
+      "target": "Si hät gässe",
       "kind": "lexical"
     },
     {
@@ -2743,8 +2618,9 @@
         "TOK-WLC-RUT-002-014-036"
       ],
       "source": "וַ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.14",
@@ -2752,7 +2628,7 @@
         "TOK-WLC-RUT-002-014-037"
       ],
       "source": "תִּשְׂבַּ֖ע",
-      "target": "isch satt worde",
+      "target": "bis si satt gsii isch",
       "kind": "lexical"
     },
     {
@@ -2770,7 +2646,7 @@
         "TOK-WLC-RUT-002-014-039"
       ],
       "source": "תֹּתַֽר",
-      "target": "hät no übrig ghaa",
+      "target": "hät no öppis übrig glaa",
       "kind": "lexical"
     },
     {
@@ -2788,7 +2664,7 @@
         "TOK-WLC-RUT-002-015-002"
       ],
       "source": "תָּ֖קָם",
-      "target": "si ufgstande isch",
+      "target": "si … ufgstande isch",
       "kind": "lexical"
     },
     {
@@ -2798,7 +2674,7 @@
         "TOK-WLC-RUT-002-015-004"
       ],
       "source": "לְ לַקֵּ֑ט",
-      "target": "go ufläse",
+      "target": "zum Ufläse",
       "kind": "phrase"
     },
     {
@@ -2809,7 +2685,7 @@
       "source": "וַ",
       "target": null,
       "kind": "untranslated",
-      "note": "Verbindigswort וְ/וַ; nöd eigens widergää"
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.15",
@@ -2837,7 +2713,7 @@
       "source": "אֶת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "RUT.2.15",
@@ -2857,7 +2733,7 @@
       "source": "לֵ",
       "target": null,
       "kind": "untranslated",
-      "note": "לֵאמֹר «zum säge» leitet d Red ii; mit em Doppelpunkt widergää"
+      "note": "לֵאמֹר «zum säge» leitet d Red ii; im Tüütsche dur de Doppelpunkt usdruckt"
     },
     {
       "reference": "RUT.2.15",
@@ -2867,7 +2743,7 @@
       "source": "אמֹ֗ר",
       "target": null,
       "kind": "untranslated",
-      "note": "לֵאמֹר «zum säge» leitet d Red ii; mit em Doppelpunkt widergää"
+      "note": "לֵאמֹר «zum säge» leitet d Red ii; im Tüütsche dur de Doppelpunkt usdruckt"
     },
     {
       "reference": "RUT.2.15",
@@ -2912,8 +2788,9 @@
         "TOK-WLC-RUT-002-015-018"
       ],
       "source": "וְ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.15",
@@ -2930,7 +2807,7 @@
         "TOK-WLC-RUT-002-015-020"
       ],
       "source": "תַכְלִימֽוּ",
-      "target": "stelled … bloss",
+      "target": "Stelled … bloss",
       "kind": "lexical"
     },
     {
@@ -2948,8 +2825,9 @@
         "TOK-WLC-RUT-002-016-001"
       ],
       "source": "וְ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.16",
@@ -2975,7 +2853,7 @@
         "TOK-WLC-RUT-002-016-004"
       ],
       "source": "תָּשֹׁ֥לּוּ",
-      "target": "ziehnd … use",
+      "target": "Ziehnd … use",
       "kind": "lexical"
     },
     {
@@ -3031,7 +2909,7 @@
         "TOK-WLC-RUT-002-016-012"
       ],
       "source": "וְ",
-      "target": "damit si",
+      "target": "damit",
       "kind": "lexical"
     },
     {
@@ -3040,7 +2918,7 @@
         "TOK-WLC-RUT-002-016-013"
       ],
       "source": "לִקְּטָ֖ה",
-      "target": "s ufläse cha",
+      "target": "si s cha ufläse",
       "kind": "lexical"
     },
     {
@@ -3049,7 +2927,7 @@
         "TOK-WLC-RUT-002-016-014"
       ],
       "source": "וְ",
-      "target": "und",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -3077,7 +2955,7 @@
         "TOK-WLC-RUT-002-016-018"
       ],
       "source": "בָֽ הּ",
-      "target": "mit ere",
+      "target": "mit ire",
       "kind": "phrase"
     },
     {
@@ -3095,7 +2973,7 @@
         "TOK-WLC-RUT-002-017-002"
       ],
       "source": "תְּלַקֵּ֥ט",
-      "target": "hät si … ufgläse",
+      "target": "hät si … Ähre ufgläse",
       "kind": "lexical"
     },
     {
@@ -3133,7 +3011,7 @@
         "TOK-WLC-RUT-002-017-008"
       ],
       "source": "וַ",
-      "target": "Und",
+      "target": "Dänn",
       "kind": "lexical"
     },
     {
@@ -3142,7 +3020,7 @@
         "TOK-WLC-RUT-002-017-009"
       ],
       "source": "תַּחְבֹּט֙",
-      "target": "si hät usdrosche",
+      "target": "hät si usgchlopft",
       "kind": "lexical"
     },
     {
@@ -3153,7 +3031,7 @@
       "source": "אֵ֣ת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "RUT.2.17",
@@ -3188,7 +3066,7 @@
         "TOK-WLC-RUT-002-017-014"
       ],
       "source": "יְהִ֖י",
-      "target": "es isch … gsii",
+      "target": "es hät … gää",
       "kind": "lexical"
     },
     {
@@ -3224,8 +3102,9 @@
         "TOK-WLC-RUT-002-018-001"
       ],
       "source": "וַ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.18",
@@ -3233,7 +3112,7 @@
         "TOK-WLC-RUT-002-018-002"
       ],
       "source": "תִּשָּׂא֙",
-      "target": "si hät s mitgnoo",
+      "target": "Si hät s ufglade",
       "kind": "lexical"
     },
     {
@@ -3300,7 +3179,7 @@
       "source": "אֵ֣ת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "RUT.2.18",
@@ -3326,7 +3205,7 @@
         "TOK-WLC-RUT-002-018-014"
       ],
       "source": "וַ",
-      "target": "Und",
+      "target": "Dänn",
       "kind": "lexical"
     },
     {
@@ -3335,7 +3214,7 @@
         "TOK-WLC-RUT-002-018-015"
       ],
       "source": "תּוֹצֵא֙",
-      "target": "si hät … usepackt",
+      "target": "hät … füregholt",
       "kind": "lexical"
     },
     {
@@ -3353,7 +3232,7 @@
         "TOK-WLC-RUT-002-018-017"
       ],
       "source": "תִּתֶּן",
-      "target": "gää",
+      "target": "hät … gää",
       "kind": "lexical"
     },
     {
@@ -3374,7 +3253,7 @@
       "source": "אֵ֥ת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "RUT.2.18",
@@ -3400,7 +3279,7 @@
         "TOK-WLC-RUT-002-018-023"
       ],
       "source": "מִ",
-      "target": "wo si",
+      "target": "wo",
       "kind": "lexical"
     },
     {
@@ -3410,7 +3289,7 @@
         "TOK-WLC-RUT-002-018-025"
       ],
       "source": "שָּׂבְעָֽ הּ",
-      "target": "satt gsii isch",
+      "target": "si satt gsii isch",
       "kind": "phrase"
     },
     {
@@ -3419,8 +3298,9 @@
         "TOK-WLC-RUT-002-019-001"
       ],
       "source": "וַ",
-      "target": "Da",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.19",
@@ -3448,7 +3328,7 @@
         "TOK-WLC-RUT-002-019-006"
       ],
       "source": "חֲמוֹתָ֜ הּ",
-      "target": "iri Schwiegermueter",
+      "target": "Iri Schwiegermueter",
       "kind": "phrase"
     },
     {
@@ -3466,7 +3346,7 @@
         "TOK-WLC-RUT-002-019-008"
       ],
       "source": "לִקַּ֤טְתְּ",
-      "target": "häsch … ufgläse",
+      "target": "häsch du … ufgläse",
       "kind": "lexical"
     },
     {
@@ -3503,7 +3383,7 @@
         "TOK-WLC-RUT-002-019-013"
       ],
       "source": "עָשִׂ֔ית",
-      "target": "häsch gschaffet",
+      "target": "häsch du gschaffet",
       "kind": "lexical"
     },
     {
@@ -3540,7 +3420,7 @@
         "TOK-WLC-RUT-002-019-018"
       ],
       "source": "וַ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -3549,7 +3429,7 @@
         "TOK-WLC-RUT-002-019-019"
       ],
       "source": "תַּגֵּ֣ד",
-      "target": "si hät … verzellt",
+      "target": "hät … verzellt",
       "kind": "lexical"
     },
     {
@@ -3571,7 +3451,7 @@
       "source": "אֵ֤ת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "RUT.2.19",
@@ -3599,8 +3479,9 @@
         "TOK-WLC-RUT-002-019-028"
       ],
       "source": "וַ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.19",
@@ -3608,7 +3489,7 @@
         "TOK-WLC-RUT-002-019-029"
       ],
       "source": "תֹּ֗אמֶר",
-      "target": "hät gseit",
+      "target": "Si hät gseit",
       "kind": "lexical"
     },
     {
@@ -3633,13 +3514,11 @@
     {
       "reference": "RUT.2.19",
       "source_tokens": [
-        "TOK-WLC-RUT-002-019-033",
-        "TOK-WLC-RUT-002-019-035",
-        "TOK-WLC-RUT-002-019-036"
+        "TOK-WLC-RUT-002-019-033"
       ],
-      "source": "אֲשֶׁ֨ר עִמּ֛ וֹ",
-      "target": "wo … bi ihm",
-      "kind": "phrase"
+      "source": "אֲשֶׁ֨ר",
+      "target": "wo",
+      "kind": "lexical"
     },
     {
       "reference": "RUT.2.19",
@@ -3649,6 +3528,16 @@
       "source": "עָשִׂ֧יתִי",
       "target": "ich … gschaffet han",
       "kind": "lexical"
+    },
+    {
+      "reference": "RUT.2.19",
+      "source_tokens": [
+        "TOK-WLC-RUT-002-019-035",
+        "TOK-WLC-RUT-002-019-036"
+      ],
+      "source": "עִמּ֛ וֹ",
+      "target": "bi ihm",
+      "kind": "phrase"
     },
     {
       "reference": "RUT.2.19",
@@ -3775,7 +3664,7 @@
         "TOK-WLC-RUT-002-020-013"
       ],
       "source": "עָזַ֣ב",
-      "target": "ufghört hät … z zeige",
+      "target": "ufgää hät",
       "kind": "lexical"
     },
     {
@@ -3796,7 +3685,7 @@
         "TOK-WLC-RUT-002-020-018"
       ],
       "source": "אֶת הַ חַיִּ֖ים",
-      "target": "de Läbige",
+      "target": "zu de Läbige",
       "kind": "phrase"
     },
     {
@@ -3816,7 +3705,7 @@
         "TOK-WLC-RUT-002-020-022"
       ],
       "source": "אֶת הַ מֵּתִ֑ים",
-      "target": "de Tote",
+      "target": "zu de Tote",
       "kind": "phrase"
     },
     {
@@ -3862,7 +3751,7 @@
         "TOK-WLC-RUT-002-020-028"
       ],
       "source": "קָר֥וֹב",
-      "target": "isch … nöch verwandt",
+      "target": "isch nöch … verwandt",
       "kind": "lexical"
     },
     {
@@ -3882,7 +3771,7 @@
         "TOK-WLC-RUT-002-020-032"
       ],
       "source": "הָ אִ֔ישׁ",
-      "target": "De Maa",
+      "target": "Dä Maa",
       "kind": "phrase"
     },
     {
@@ -3891,7 +3780,7 @@
         "TOK-WLC-RUT-002-020-033"
       ],
       "source": "מִֽ",
-      "target": "isch eine",
+      "target": "eine vo",
       "kind": "lexical"
     },
     {
@@ -3901,7 +3790,7 @@
         "TOK-WLC-RUT-002-020-035"
       ],
       "source": "גֹּאֲלֵ֖ נוּ",
-      "target": "vo öise Löser",
+      "target": "öise Löser … wo öis chönd uslöse",
       "kind": "phrase"
     },
     {
@@ -3910,7 +3799,7 @@
         "TOK-WLC-RUT-002-020-036"
       ],
       "source": "הֽוּא",
-      "target": "er",
+      "target": "Er isch",
       "kind": "lexical"
     },
     {
@@ -3919,8 +3808,9 @@
         "TOK-WLC-RUT-002-021-001"
       ],
       "source": "וַ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "RUT.2.21",
@@ -3947,7 +3837,7 @@
         "TOK-WLC-RUT-002-021-005"
       ],
       "source": "הַ מּוֹאֲבִיָּ֑ה",
-      "target": "d Moabiterin",
+      "target": "D Moabiterin",
       "kind": "phrase"
     },
     {
@@ -3976,7 +3866,7 @@
         "TOK-WLC-RUT-002-021-010"
       ],
       "source": "אֵלַ֗ י",
-      "target": "mir",
+      "target": "zu mir",
       "kind": "phrase"
     },
     {
@@ -3985,36 +3875,20 @@
         "TOK-WLC-RUT-002-021-011"
       ],
       "source": "עִם",
-      "target": "bi",
+      "target": "a",
       "kind": "lexical"
     },
     {
       "reference": "RUT.2.21",
       "source_tokens": [
         "TOK-WLC-RUT-002-021-012",
-        "TOK-WLC-RUT-002-021-013"
-      ],
-      "source": "הַ נְּעָרִ֤ים",
-      "target": "de Chnächt",
-      "kind": "phrase"
-    },
-    {
-      "reference": "RUT.2.21",
-      "source_tokens": [
-        "TOK-WLC-RUT-002-021-014"
-      ],
-      "source": "אֲשֶׁר",
-      "target": "wo",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.21",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-021-013",
+        "TOK-WLC-RUT-002-021-014",
         "TOK-WLC-RUT-002-021-015",
         "TOK-WLC-RUT-002-021-016"
       ],
-      "source": "לִ י֙",
-      "target": "zu mir ghöred",
+      "source": "הַ נְּעָרִ֤ים אֲשֶׁר לִ י֙",
+      "target": "mini Chnächt",
       "kind": "phrase"
     },
     {
@@ -4024,7 +3898,7 @@
         "TOK-WLC-RUT-002-021-018"
       ],
       "source": "תִּדְבָּקִ֔י ן",
-      "target": "Bliib",
+      "target": "Heb dich",
       "kind": "phrase"
     },
     {
@@ -4034,7 +3908,7 @@
         "TOK-WLC-RUT-002-021-020"
       ],
       "source": "עַ֣ד אִם",
-      "target": "bis si",
+      "target": "bis",
       "kind": "phrase"
     },
     {
@@ -4043,7 +3917,7 @@
         "TOK-WLC-RUT-002-021-021"
       ],
       "source": "כִּלּ֔וּ",
-      "target": "iibracht händ",
+      "target": "si … fertig sind",
       "kind": "lexical"
     },
     {
@@ -4054,44 +3928,20 @@
       "source": "אֵ֥ת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "RUT.2.21",
       "source_tokens": [
-        "TOK-WLC-RUT-002-021-023"
-      ],
-      "source": "כָּל",
-      "target": "di ganz",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.21",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-021-023",
         "TOK-WLC-RUT-002-021-024",
-        "TOK-WLC-RUT-002-021-025"
-      ],
-      "source": "הַ קָּצִ֖יר",
-      "target": "Ernt",
-      "kind": "phrase"
-    },
-    {
-      "reference": "RUT.2.21",
-      "source_tokens": [
-        "TOK-WLC-RUT-002-021-026"
-      ],
-      "source": "אֲשֶׁר",
-      "target": "wo",
-      "kind": "lexical"
-    },
-    {
-      "reference": "RUT.2.21",
-      "source_tokens": [
+        "TOK-WLC-RUT-002-021-025",
+        "TOK-WLC-RUT-002-021-026",
         "TOK-WLC-RUT-002-021-027",
         "TOK-WLC-RUT-002-021-028"
       ],
-      "source": "לִֽ י",
-      "target": "mir ghört",
+      "source": "כָּל הַ קָּצִ֖יר אֲשֶׁר לִֽ י",
+      "target": "mit minere ganze Ernte",
       "kind": "phrase"
     },
     {
@@ -4229,7 +4079,7 @@
         "TOK-WLC-RUT-002-022-018"
       ],
       "source": "יִפְגְּעוּ",
-      "target": "me … belästiget",
+      "target": "öpper … belästiget",
       "kind": "lexical"
     },
     {
@@ -4284,7 +4134,7 @@
         "TOK-WLC-RUT-002-023-002"
       ],
       "source": "תִּדְבַּ֞ק",
-      "target": "isch si … blibe",
+      "target": "hät si sich … ghebt",
       "kind": "lexical"
     },
     {
@@ -4293,7 +4143,7 @@
         "TOK-WLC-RUT-002-023-003"
       ],
       "source": "בְּ",
-      "target": "bi",
+      "target": "a",
       "kind": "lexical"
     },
     {
@@ -4302,7 +4152,7 @@
         "TOK-WLC-RUT-002-023-004"
       ],
       "source": "נַעֲר֥וֹת",
-      "target": "de Arbeiterinne",
+      "target": "d Arbeiterinne",
       "kind": "lexical"
     },
     {
@@ -4321,7 +4171,7 @@
         "TOK-WLC-RUT-002-023-007"
       ],
       "source": "לְ לַקֵּ֔ט",
-      "target": "zum Ufläse",
+      "target": "bim Ufläse",
       "kind": "phrase"
     },
     {
@@ -4339,7 +4189,7 @@
         "TOK-WLC-RUT-002-023-009"
       ],
       "source": "כְּל֥וֹת",
-      "target": "verbii gsii sind",
+      "target": "fertig gsii sind",
       "kind": "lexical"
     },
     {
@@ -4388,7 +4238,7 @@
         "TOK-WLC-RUT-002-023-018"
       ],
       "source": "תֵּ֖שֶׁב",
-      "target": "si hät … gwohnt",
+      "target": "gwohnt hät si",
       "kind": "lexical"
     },
     {
@@ -4413,9 +4263,19 @@
   ],
   "version": {
     "date": "2027-01-01",
-    "process": null,
-    "sources": null,
-    "change_de": "Mundartformen nach der Mundartprüfung vom 1.1.2027 angeglichen (docs/ZUERITUEUETSCH.md); «Dunkelheit» statt «Fiischteri» nach Entscheid Andi Neck 2027-01-01"
+    "process": [
+      "PROC-UEBERSETZUNG@1.5",
+      "PROC-MUNDART@3.0",
+      "PROC-LESARTEN@1.0"
+    ],
+    "sources": [
+      "SRC-MACULA-HEBREW",
+      "SRC-SWETE",
+      "SRC-UBS-HOTTP",
+      "SRC-VULGATA-CLEMENTINA",
+      "SRC-WLC"
+    ],
+    "change_de": "Formen und Wendungen auf Züritüütsch nach dem Entscheid vom 2027-01-01 angeglichen (docs/ZUERITUEUETSCH.md, «Formen und Wendungen für die Neufassung»)"
   },
   "revision_log": [
     {

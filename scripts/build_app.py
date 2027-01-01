@@ -292,11 +292,13 @@ for marke, inhalt in (("/*__STIL__*/", stil),
 dienst = (QUELLE / "sw.js").read_text(encoding="utf-8")   # liefert Gespeichertes ohne Netz
 assert dienst.count("__SPEICHER__") == 1
 (ZIEL / "sw.js").write_text(dienst.replace("__SPEICHER__", speicher), encoding="utf-8")
-for f in ("manifest.webmanifest", "zeichen.svg"):
+LOGOS = ("zeichen.svg", "zeichen-192.png", "zeichen-512.png", "zeichen-maske-512.png", "apple-touch-icon.png")   # PNG für den Startbildschirm, aus zeichen.svg
+assert {i["src"] for i in lies("app/lesefluss/manifest.webmanifest")["icons"]} <= set(LOGOS), "manifest.webmanifest nennt ein Logo, das nicht mitkommt"
+for f in ("manifest.webmanifest", *LOGOS):
     shutil.copy(QUELLE / f, ZIEL / f)
 # frühere Adresse der Probe: Links und gemerkte Seiten führen weiter
 (ZIEL / "lesen.html").write_text('<!doctype html><meta charset="utf-8"><title>Level Bible</title><script>location.replace("./"+location.hash)</script><a href="./">Level Bible</a>\n', encoding="utf-8")
-KURZ = "".join(f"/{x}\n  Cache-Control: no-cache\n" for x in ("", "index.html", "lesen.html", "sw.js", "manifest.webmanifest", "zeichen.svg"))
+KURZ = "".join(f"/{x}\n  Cache-Control: no-cache\n" for x in ("", "index.html", "lesen.html", "sw.js", "manifest.webmanifest", *LOGOS))
 LANG = "".join(f"/{x}/*\n  Cache-Control: public, max-age=31536000, immutable\n" for x in ("fonts", "k", "l", "n", "o", "u", "w"))
 api = schnittstelle.schreibe(ZIEL, PAKETE, d["nav"], SPRACHEN)   # Bibelstellen für andere Programme (docs/SCHNITTSTELLE.md)
 (ZIEL / "_headers").write_text("# Cloudflare Pages: Cache und Sicherheit (erzeugt von scripts/build_app.py)\n/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n" + KURZ + LANG + schnittstelle.KOPFZEILEN, encoding="utf-8")

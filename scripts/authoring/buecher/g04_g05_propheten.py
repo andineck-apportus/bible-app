@@ -112,13 +112,13 @@ NOTES = [
                      "gwürkt ([[JER.1.1-JER.1.3]]). I die Ziit fallet de Zämebruch vo Assyrie, de Sieg vo "
                      "Babylon über Ägypte bi Karkemisch 605 v. Chr. ([[JER.46.2]]), di erscht Verschleppig 597 "
                      "v. Chr. und d Zerstörig vo de Stadt. Brief uf Tonscherbe us Lachisch stammed us de letschte "
-                     "Mönet vor em Fall; i eim heisst s, me passi uf d Füürzeiche vo Lachisch uuf, wott me Aseka nöd "
+                     "Mönet vor em Fall; i eim heisst s, me passi uf d Füürzeiche vo Lachisch uuf, wil me Aseka nöd "
                      "gsäch – nach [[JER.34.7]] sind Lachisch und Aseka di letschte feschte Städt gsii. S Buech "
                      "verzellt sälber, wie de Jeremia sim Schriiber Baruch diktiert und d Rolle nach irere "
                      "Verbrännig erwiiteret nöi hät lah schriibe ([[JER.36.4]]; [[JER.36.32]]). Am Schluss "
                      "isch de Jeremia uf Ägypte mitgnoo worde ([[JER.43.6-JER.43.7]]).",
              "uncertain": "Öb de Jeremia würkli 627/626 v. Chr. aagfange hät, isch umstritte; es paar Forscher "
-                          "setzed de Aafang spöter aa, wott chuum Wort sicher i d Ziit vom Joschija datiert sind. "
+                          "setzed de Aafang spöter aa, wil chuum Wort sicher i d Ziit vom Joschija datiert sind. "
                           "Wie vil vom Buech uf de Jeremia und de Baruch zruggaat und wie vil uf spöteri "
                           "Bearbeiter, wo iri Prosareden nöch bi de Sprach vom Deuteronomium sind, isch offe. Öb "
                           "de Lachisch-Brief heisst, dass Aseka scho gfalle gsii isch, wird verschide düütet.",
@@ -179,7 +179,7 @@ NOTES = [
                      "Wort, «Echa», «Ach, wie!». D Lieder [[LAM.1.1-LAM.4.22]] sind Alphabet-Gedicht: D Strophe "
                      "fanged dr Reihe nach mit de 22 Buechstabe vom hebräische Alphabet aa, i [[LAM.3.1-LAM.3.66]] "
                      "je drü Värs. S letscht Lied ([[LAM.5.1-LAM.5.22]]) hät au 22 Värs, folgt aber nöd em "
-                     "Alphabet. S Buech nännt kei Verfasser. D griechisch Übersetzig und di jüdisch Überliferig "
+                     "Alphabet. S Buech nännt kein Verfasser. D griechisch Übersetzig und di jüdisch Überliferig "
                      "schriibed s em Jeremia zue (vgl. [[2CH.35.25]]). I de hebräische Bible staat s bi de "
                      "Schrifte und wird am Gedänktag vo de Tempelzerstörig (9. Av) gläse.",
              "uncertain": "Vili Forscher nämed mehreri Dichter aa, wo z Juda bald nach 586 v. Chr. gschribe händ; "
@@ -357,7 +357,7 @@ NOTES = [
              "text": "D Überschrift nännt weder Chönig no Jahr ([[JOL.1.1]]); wänn de Joel gwürkt hät, isch offe. Sin "
                      "Name heisst «JHWH isch Gott». Aalass isch e Höischreckeplag mit Tröchni ([[JOL.1.4]]; "
                      "[[JOL.1.17-JOL.1.20]]), wo de Joel als Vorzeiche vom «Tag vo JHWH», hebräisch «jom JHWH», "
-                     "düütet ([[JOL.2.1-JOL.2.11]]); er rüeft zu Faschte und Umkehr am Tempel uf "
+                     "düütet ([[JOL.2.1-JOL.2.11]]); er rüeft zu Faschte und Umkehr am Tempel uuf "
                      "([[JOL.2.12-JOL.2.17]]). Bekannt isch d Verheissig, Gott wärd sin Geischt uf alli usgüüsse "
                      "([[JOL.2.28-JOL.2.32]]); de Petrus füert si a de Pfingschte aa ([[ACT.2.16-ACT.2.21]]). De "
                      "Joel teilt vili Wändige mit andere Prophete: «Schwärter zu Pflueg-Schare» chunnt bi ihm umgchehrt vor "
@@ -429,17 +429,17 @@ NOTES = [
      "terms": [T("heb", "יוֹנָה", "Jona: «Taube»", "jona")],
      "gsw": {"topic": "De Jona: e Verzellig über en Prophet",
              "text": "Anders als di andere Prophetebüecher sammlet s Buech Jona chuum Prophetewort – es enthaltet nur "
-                     "en einzige Spruch ([[JON.3.4]]) –, sondern verzellt vo me Prophet. En Jona, Sohn vom Amittai, "
-                     "wird under em Jerobeam II. im 8. Jahrhundert v. Chr. erwähnt ([[2KI.14.25]]). Er sött Ninive "
-                     "s Gricht aasäge, de grosse assyrische Stadt, wo um 700 v. Chr. Hauptstadt worde und 612 v. "
-                     "Chr. undergange isch. De Jona flüchtet und erläbt dänn, wie Gott sich über d Stadt, wo "
-                     "umchehrt, erbarmet; dergäge protestiert er mit em Bekänntnis us [[EXO.34.6]] ([[JON.4.2]]). S "
-                     "Buech hört mit ere offene Frag vo Gott uuf ([[JON.4.11]]). Jesus redt vom «Zeiche vom Jona» "
+                     "en einzige Spruch ([[JON.3.4]]) –, sondern verzellt vomene Prophet. En Jona, Sohn vom Amittai, "
+                     "wird under em Jerobeam II. im 8. Jahrhundert v. Chr. erwähnt ([[2KI.14.25]]). Er söll Ninive "
+                     "s Gricht aachünde, de grosse assyrische Stadt, wo um 700 v. Chr. Hauptstadt worde und 612 v. "
+                     "Chr. undergange isch. De Jona flüchtet und erläbt dänn, wie Gott sich über d Stadt erbarmet, "
+                     "wo si umchehrt; dergäge protestiert er mit em Bekänntnis us [[EXO.34.6]] ([[JON.4.2]]). Am "
+                     "Schluss vom Buech staat en offeni Frag vo Gott ([[JON.4.11]]). Jesus redt vom «Zeiche vom Jona» "
                      "([[MAT.12.39-MAT.12.41]]). De Name Jona heisst «Tuube».",
-             "uncertain": "Traditionell wird s Buech als Bricht über Ereigniss vom 8. Jahrhundert v. Chr. gläse; "
+             "uncertain": "Traditionell wird s Buech als Bricht über Ereignis vom 8. Jahrhundert v. Chr. gläse; "
                           "defür wird oft uf d Wort vo Jesus verwise. Vili Forscher läsed s als Lehrverzellig us "
-                          "persischer oder hellenistischer Ziit, wäge späte Sprachforme, em Titel «Chönig vo "
-                          "Ninive» ([[JON.3.6]]), de Grössi vo de Stadt ([[JON.3.3]]) und wott assyrischi Quelle "
+                          "de persische oder hellenistische Ziit, wäge späte Sprachforme, em Titel «Chönig vo "
+                          "Ninive» ([[JON.3.6]]), de Grössi vo de Stadt ([[JON.3.3]]) und wil assyrischi Quelle "
                           "kei Umkehr vo Ninive känned. Öb de Psalm [[JON.2.2-JON.2.9]] vo Aafang aa zum Buech "
                           "ghört hät, isch umstritte.",
              "terms": ["Jona: «Tuube»"]}},
@@ -677,7 +677,7 @@ NOTES = [
      "terms": [T("heb", "מַלְאָכִי", "Maleachi: «mein Bote»", "mal'achi"),
                T("heb", "פֶּחָה", "Statthalter", "pecha")],
      "gsw": {"topic": "De Maleachi: Strittgspröch i persischer Ziit",
-             "text": "Maleachi heisst «mi Bott»; öb das en Personename isch, isch unsicher, wott s gliich Wort i "
+             "text": "Maleachi heisst «mi Bott»; öb das en Personename isch, isch unsicher, wil s gliich Wort i "
                      "[[MAL.3.1]] staat, und di griechisch Übersetzig git [[MAL.1.1]] mit «dur sin Bott» wider. S "
                      "Buech setzt en wider ufbaute Tempel mit Opferbetriib voruus ([[MAL.1.6-MAL.1.14]]) und en "
                      "Statthalter, hebräisch «pecha» ([[MAL.1.8]]), wie au de Haggai eine für Juda under persischer "
@@ -685,7 +685,7 @@ NOTES = [
                      "([[MAL.3.8-MAL.3.10]]) erinnered a de Nehemia ([[NEH.13.10-NEH.13.12]]; "
                      "[[NEH.13.23-NEH.13.27]]); meischtens wird de Maleachi drum is 5. Jahrhundert v. Chr. datiert. "
                      "Typisch sind Strittgspröch: Gott seit öppis, s Volk fröget zrugg «Wodrin …?», Gott antwortet "
-                     "([[MAL.1.2]]). I de meischte weschtliche christliche Bible hört s Alt Teschtamänt mit de Aachündigig vom Elia uf "
+                     "([[MAL.1.2]]). I de meischte weschtliche christliche Bible hört s Alt Teschtamänt mit de Aachündigig vom Elia uuf "
                      "([[MAL.4.5-MAL.4.6]]), wo s Nöi Teschtamänt uf de Johannes de Täufer bezieht ([[MAT.11.14]]).",
              "uncertain": "Öb de Maleachi vor, wäred oder nach em Nehemia (Mitti 5. Jahrhundert v. Chr.) ufträte "
                           "isch, isch umstritte. Di jüdisch Überliferig (Targum) setzt de Bott em Esra gliich; das "

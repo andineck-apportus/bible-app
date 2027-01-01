@@ -652,10 +652,12 @@ def main():
     # Züritüütsch nach docs/ZUERITUEUETSCH.md (scripts/mundart.py): Bibeltext und Lokalisierungen; Bildbeschreibungen
     # gezeichneter Bilder (ILL-…) nur als WARN, bis sie mit dem Bild neu entstehen.
     import mundart  # noqa: E402
-    for buch_, art_, wo_, text_ in mundart.korpus():
+    for buch_, art_, wo_, text_ in (texte_ := [*mundart.korpus()]):
         for gef_, regel_, neu_ in mundart.pruefe(text_):
             msg_ = f"{wo_}: Mundart «{gef_}» → «{neu_}» (Regel {regel_}, docs/ZUERITUEUETSCH.md)"
             (warnings if wo_.startswith("ILL-") else errors).append(msg_)
+    # Formen der Neufassung (Entscheid 2027-01-01, dritte Runde): nur in Kapiteln, die nach «Lesefluss zuerst» neu gefasst sind
+    errors += [f"{wo_}: Mundart «{gef_}» → «{neu_}» (Formen der Neufassung, docs/ZUERITUEUETSCH.md)" for wo_, gef_, neu_, _ in mundart.neufassung(texte_, *mundart.neu_gefasst())]
 
     # Anführungszeichen der wörtlichen Rede, je Buch über Kapitelgrenzen (docs/UEBERSETZEN.md, «Wörtliche Rede»)
     import rede  # noqa: E402

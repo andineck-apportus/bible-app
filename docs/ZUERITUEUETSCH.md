@@ -397,6 +397,8 @@ Andi Neck hat 17 Vorschläge mit Satzbeispielen entschieden: «ja alle ausser 4 
 | 16 | `e verchehrti und verdrähti Generation` | chrummi | [[PHP.2.15]], [[DEU.32.5]]; mit Dehnungs-h wie `dräht` |
 | 17 | `Truurgwand` | Sacktuech | das raue Gewand zum Trauern (שַׂק, σάκκος): `es Truurgwand aalegge`. «Sacktuech» hört man als Taschentuch. Wo ein Sack für Getreide gemeint ist, bleibt `Sack` |
 
+**Geprüft** wird, was ohne Zusammenhang eindeutig ist, und nur in neu gefassten Kapiteln (Merkmal `neu_gefasst`); Erklärtexte zählen, sobald das ganze Buch neu gefasst ist. `buch_text.py` und der Validator melden es als Fehler. Ein wörtliches Zitat aus einem Kapitel, das noch nicht neu gefasst ist, behält dessen Form. `python3 scripts/mundart.py --neufassung <BUCH>` nennt dazu unter «ansehen» die Stellen, die ein Mensch oder eine Instanz beurteilen muss, vor allem «mir» für «wir» (Nr. 2, 7 und 9).
+
 **Zu Nr. 4:** «Tänn» ist nicht üblich (Andi Neck). `Dröschplatz` hat die leitende Sitzung gewählt, weil `drösche` und `Dröschschlitte` im Bestand stehen und [[LUK.3.17]] schon «Dreschplatz» hat; Andi Neck kann anders entscheiden. Beispiel: `So isch si uf de Dröschplatz abegange` ([[RUT.3.6]]). Betroffen sind 38 Verse, meist in Rut 3, 2. Samuel 24 und 1. Chronik 21.
 
 **Kleine Schreibfragen: die häufigere Form gilt.**

@@ -315,6 +315,9 @@ def strittig(root, beurteilt):
     p = root / "data/translations/TRANS-RUT-004-001-022-DE-WORKING.json"
     d = json.loads(p.read_text())
     d["version"].update({"process": ["PROC-UEBERSETZUNG@1.4"], "sources": ["SRC-UBS-HOTTP"] if beurteilt else ["SRC-SWETE"]})
+    for e in d["decisions"]:   # der Fall bringt seine eigenen Beurteilungen mit; die echten und die früheren Fassungen gehören nicht dazu
+        e.pop("disputed", None)
+    (root / "data/versions" / f"{p.stem}.jsonl").unlink(missing_ok=True)
     bericht = json.loads((root / "data/textual-decisions/HOTTP-RUT.json").read_text())["entries"]
     im_kapitel = {f"HOTTP-RUT:{k}": e["refs"] for k, e in bericht.items() if e["refs"][0].startswith("RUT.4.")}
     x = next(k for k, v in im_kapitel.items() if v == ["RUT.4.4"])
