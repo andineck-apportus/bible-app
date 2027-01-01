@@ -21,7 +21,7 @@ Offen, zum Entscheid für Andi Neck:
 - **Zwei Verse, die man falsch verstehen kann,** beim Gegenlesen aufgefallen, schon älter: [[2KI.18.32]] «Und ir läbed und sterbed nöd» (gemeint: ihr werdet leben und nicht sterben) und [[JER.51.48]] «chömed d Verwüeschter über s» (gemeint ist Babylon).
 
 ### Aus der Neufassung von Matthäus (2027-01-01)
-Beim Übersetzen und Gegenlesen aufgefallen; für andere Bücher ist davon nichts entschieden.
+Matthäus ist auf Züritüütsch ganz neu gefasst (v1.91), samt Zusammenfassungen und Erklärtexten; muttersprachlich und fachlich nicht geprüft. Beim Übersetzen und Gegenlesen aufgefallen; für andere Bücher ist davon nichts entschieden, wo nicht «entschieden» steht.
 
 - **Kleinste Münzen, entschieden (Andi Neck 2027-01-01):** As, Quadrans und Lepton heissen im Züritüütsch «e chliini Münze», mit dem Namen im Entscheid beim Vers ([[MAT.5.26]], [[MAT.10.29]]; Regel Nr. 22 in [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md)). Mit der Neufassung von Markus und Lukas folgen [[MRK.12.42]] (der Quadrans bleibt dort), [[LUK.12.6]], [[LUK.12.59]] und [[LUK.21.2]].
 - **Tageszeiten, Regelvorschlag, offen für Andi Neck:** Der Urtext zählt die Stunden ab Sonnenaufgang. In Matthäus steht vorläufig der Sinn («öppe am nüüni», [[MAT.20.3]]; «Gäge Morge», [[MAT.14.25]]) und die Zählung des Urtexts («i de dritte Stund», «i de vierte Nachtwach») im Entscheid, weil man sie beim Hören als Uhrzeit missversteht. Die übrigen Bücher haben die Zählung im Text (z. B. [[MRK.15.25]], [[ACT.3.1]], [[JHN.4.6]]) und würden es mit ihrer Neufassung übernehmen; das Hochdeutsche bleibt beim Wortlaut.
@@ -39,15 +39,18 @@ Beim Übersetzen und Gegenlesen aufgefallen; für andere Bücher ist davon nicht
 | `dänaa` | `dernach` | 0 : 33 |
 | `d Chönig` (Mehrzahl) | `d Chönige` | nicht sicher zählbar: `ire Chönig` ist auch Einzahl; `Chönige` steht 299-mal |
 
-- **Bindewörter am Satzanfang, entschieden (Andi Neck 2027-01-01)** nach dem Blindvergleich von [[MAT.23.1-MAT.23.12]]: begründendes «Dänn» weglassen oder durch «nämli» ersetzen, «Aber» an den Satzanfang. In Matthäus umgesetzt; offen in den früher neu gefassten Büchern (Philipper, Obadja, Titus, 2. und 3. Johannes, Jona, Rut).
+- **Bindewörter am Satzanfang, entschieden (Andi Neck 2027-01-01)** nach dem Blindvergleich von [[MAT.23.1-MAT.23.12]]: begründendes «Dänn» weglassen oder durch «nämli» ersetzen, «Aber» an den Satzanfang. Umgesetzt in Matthäus und in den sieben früher neu gefassten Büchern (v1.90).
 - **Doppelte Schreibungen ohne Regel,** je im Bibeltext der übrigen Bücher gezählt; in Matthäus steht jetzt die erste: `gehrt` / `geehrt` (7 : 4), `dra` / `draa` (148 : 51, mit dem alten Matthäus), `hergää` / `häregää` (8 : 8), `s ewig Läbe` / `ewigs Läbe` (11 : 24; mit Artikel, weil es ohne steif klingt).
+- **Schreibungen in den Erklärtexten, Regelvorschlag:** In den Texten zu Matthäus einheitlich gesetzt, in anderen Büchern noch gemischt: `Vers` (nicht «Värs»), `viermal`, `föifmal` usw. zusammengeschrieben wie `drümal`, `während` (nicht «wäred», das heisst «wären»), `brichtet` für «berichtet» (`bricht` heisst «bricht»), `me` für «man» (nicht «mer»), `Vertroue`, `Wolche`, `Fels`, `Toteriich`, `nur no`, `Oschte`, `in Galiläa`, Ortsnamen wie im Lesetext (`Tyrus`). «Züüg» für erzählerische Züge und «Abfall» für Glaubensabfall meiden, weil man «Zeug» und «Müll» hört.
+- **Stellen im Lesetext von Matthäus zum Nachdenken,** je mit Entscheid beim Vers: [[MAT.5.3]] «vor Gott arm» und [[MAT.11.12]] legen sich auf eine Deutung fest; [[MAT.23.8]] hat in der Mundart «Brüeder und Schwöschtere», im Hochdeutschen «Brüder»; der Rahmen «Gott isch mit öis» ([[MAT.1.23]]) und «Ich bi alli Täg bi öi» ([[MAT.28.20]]) klingt nicht mehr gleich.
+- **Redezeichen in [[MAT.13.50-MAT.13.51]]:** Jesus redet im Urtext ohne neue Einleitung weiter, beide Sprachen schliessen die Rede aber nach Vers 50. Eine Änderung beträfe auch das Hochdeutsche.
+- **Zitate aus Markus und Lukas in den Erklärtexten zu Matthäus** nach deren Neufassung nachführen (`python3 scripts/zitate.py MRK`), unter anderem [[MRK.2.27]], [[MRK.3.21]], [[LUK.7.35]], [[LUK.11.20]] und [[LUK.16.16]].
 
-### Lücken in Matthäus, Markus und Lukas (v1.83, 2027-01-01)
-Beim Überführen von Matthäus und im Probelauf zu Markus und Lukas gefunden; der Lesetext ist nicht betroffen. Jeder Auftrag «Mundart neu fassen» schliesst die Lücken seines Buchs. Der hochdeutsche Lesetext bleibt dabei Zeichen für Zeichen gleich; die neue Fassung bekommt einen eigenen Grund (`BIBLE_REVISION_REASON_DE`).
+### Lücken in Markus und Lukas (v1.83, 2027-01-01)
+Beim Überführen von Matthäus und im Probelauf zu Markus und Lukas gefunden; die Lücken in Matthäus sind mit der Neufassung geschlossen (v1.91); der Lesetext ist nicht betroffen. Jeder Auftrag «Mundart neu fassen» schliesst die Lücken seines Buchs. Der hochdeutsche Lesetext bleibt dabei Zeichen für Zeichen gleich; die neue Fassung bekommt einen eigenen Grund (`BIBLE_REVISION_REASON_DE`).
 
 | Auftrag | Wortzuordnung fehlt | Befolgte Lesarten fehlen in `follows_readings` | Wortzuordnung fehlerhaft (nur Mundart) |
 |---|---|---|---|
-| MAT | [[MAT.6.5-MAT.6.8]], [[MAT.6.14-MAT.6.15]], beide Sprachen | – | – |
 | MRK | [[MRK.3.20-MRK.3.21]], [[MRK.3.31-MRK.3.35]], nur Hochdeutsch | [[MRK.3.20-MRK.3.21]] (3) und [[MRK.3.31-MRK.3.35]] (13), nur Hochdeutsch; [[MRK.7.21]] (1), beide Sprachen | [[MRK.8.17]] |
 | LUK | [[LUK.11.1]], beide Sprachen | [[LUK.24.40]], [[LUK.24.51]], [[LUK.24.52]] (je 1), beide Sprachen | [[LUK.19.30]], [[LUK.24.41]] |
 

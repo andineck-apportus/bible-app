@@ -1711,7 +1711,7 @@ RECEPTIONS = [
           "https://www.christianunity.va/content/unitacristiani/en/commissione-per-i-rapporti-religiosi-con-l-ebraismo/nostra-aetate-n--4/en1.html (Dikasterium zur Förderung der Einheit der Christen)",
           "Nr. 4: Was in seinem Leiden geschah, kann weder allen damals lebenden Juden ohne Unterschied noch den heutigen Juden zur Last gelegt werden; die Erklärung beklagt Hass, Verfolgungen und Antisemitismus gegen Juden zu jeder Zeit und von jedem; verkündet am 28. Oktober 1965. Die Seite vatican.va war beim Nachschlagen nicht erreichbar."), recheck=True),
      "gsw": {"period_de": "Würkig über Jahrhundert; chilchlichi Nöibsinnig 1965",
-             "text_de": "De Ruef «Sis Bluet über öis und über öisi Chind!» ([[MAT.27.25]]) isch über Jahrhundert als Bewiis für e Schuld vo allne Jude am Tod vo Jesus gläse worde und hät Judefiindschaft und Verfolgig gnährt. Nach de Schoa hät di römisch-katholisch Chile 1965 i de Konzilserchlärig «Nostra aetate» feschtghalte, s Liide vom Christus dörf me weder ohni Underschid allne Jude zur Lascht lege, wo dazumal gläbt händ, no de hütige Jude, und hät jedi Form vo Antisemitismus beklagt."}},
+             "text_de": "De Ruef «Sis Bluet über öis und über öisi Chind!» ([[MAT.27.25]]) isch über Jahrhundert als Bewiis für e Schuld vo allne Jude am Tod vo Jesus gläse worde und hät Judefiindschaft und Verfolgig gnährt. Nach de Schoa hät di römisch-katholisch Chile 1965 i de Konzilserchlärig «Nostra aetate» feschtghalte, s Liide vom Christus dörf me weder ohni Underschid allne Jude zur Lascht legge, wo dazumal gläbt händ, no de hütige Jude, und hät jedi Form vo Antisemitismus beklagt."}},
 ]
 
 # Prüfvermerk der Prüfrunde vom 2026-10-29 (getrennte Instanz; docs/WEITERDENKEN.md, Feld check)

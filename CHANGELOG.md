@@ -2,6 +2,21 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.91 — 2027-01-01 — Matthäus auf Züritüütsch neu gefasst
+
+- **Das ganze Matthäusevangelium** ist auf Züritüütsch nach «Lesefluss zuerst» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4) direkt aus dem griechischen Text neu entstanden: 1050 von 1068 Versen lauten anders. Der hochdeutsche Lesetext ist Zeichen für Zeichen gleich geblieben.
+
+| Stelle | vorher | jetzt |
+|---|---|---|
+| [[MAT.6.34]] | Mached öi also kei Sorge um de morgig Tag; dänn de morgig Tag wird für sich sälber sorge. Jedem Tag längt sini eigeni Plag. | Mached öi also kei Sorge um de morndrig Tag! Dä macht sich sini Sorge sälber. Jede Tag hät gnueg a sinere eigene Plag. |
+| [[MAT.7.12]] | Tüend also au ir de Lüüt alles, wo ir wänd, dass si öi tüend; dänn das isch s Gsetz und d Prophete. | Gönd also i allem mit de Lüüt eso um, wie ir wänd, dass si mit öi umgönd! Das isch s Gsetz und d Prophete. |
+| [[MAT.28.20]] | … Ich bi bi öi alli Täg, bis zur Volländig vo de Wältziit. | … Ich bi alli Täg bi öi, bis zum Änd vo de Wältziit. |
+
+- **Nachgeführt** sind alle Zusammenfassungen, Kernaussagen, Befunde, Deutungen, Hintergründe und Fragen zum Weiterdenken zu Matthäus, dazu Zitate aus Matthäus beim Vaterunser und in zwei Texten zu Lukas.
+- **Im Hochdeutschen berichtigt,** nur in Zusammenfassungen und Erklärtexten, jeweils am übersetzten Text: unter anderem das Zitat zu [[MAT.8.17]], der Ort in [[MAT.19.1]] (in Judäa, nicht auf dem Weg dorthin), [[MAT.24.51]], wer nach [[MAT.28.10]] nach Galiläa gehen soll (die Brüder, nicht die Frauen), und dass auch [[MRK.14.70]] die Sprechweise des Petrus erwähnt.
+- **Wortzuordnung ergänzt** in [[MAT.6.5-MAT.6.8]] und [[MAT.6.14-MAT.6.15]], in beiden Sprachen.
+- **Geprüft:** Text und Erklärtexte hat je eine weitere Instanz gegengelesen; zwei Instanzen haben zwölf Verse blind mit der alten Fassung verglichen und die neue in 10 und in 9 davon vorgezogen. Muttersprachlich und fachlich ist nichts geprüft. Offene Fragen stehen in der [Roadmap](docs/STATUS-UND-ROADMAP.md).
+
 ## v1.90 — 2027-01-01 — Mundart: «Dänn» und «Aber» am Satzanfang angeglichen
 
 - **Begründendes «Dänn» am Satzanfang** (Entscheid Andi Neck 2027-01-01, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Nr. 20): 25 Stellen in Rut, Philipper, Jona, Titus, Obadja, 2. und 3. Johannes einzeln umgeformt, je nach Satz ohne Bindewort, mit `nämli` oder mit `wil`. Zum Beispiel [[JON.4.3]] «Sterbe isch für mich besser als läbe» und [[PHP.1.7]] «wil ich öi im Herz han». Wo «Dänn» für «dann» steht, bleibt es, ebenso die festgelegten Wendungen in [[OBA.1.15]] und [[OBA.1.18]].
