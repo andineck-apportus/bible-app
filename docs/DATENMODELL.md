@@ -143,6 +143,16 @@ Seit v0.6 sind die Typnamen kanonisch in `snake_case` (`study`, `text_unit`); da
 
 **Zuordnung zum Vers** (`scripts/eigennamen.py`): über die Kennung des Eigennamens im Urtext, für beide Testamente; sie trennt Gleichnamige und braucht keine Handliste je Buch. Von Hand kommen nur die Verse dazu, in denen jemand ohne Namen handelt oder ein Ort Schauplatz ist.
 
+**Gegenprobe: Jede Zuordnung wird zweimal bestimmt** (Auftrag Andi Neck 2027-01-01). Kennungen mit Buchstaben können falsch vergeben sein: `G3137G` stand für Maria, die Mutter Jesu, und für Maria, die Mutter von Jakobus und Joses; `H1162G` für Boas aus Betlehem und für die Säule Boas. Darum vergleicht `python3 scripts/namensabgleich.py` (auch beim Bauen der App) Vers für Vers mit dem Namensverzeichnis TIPNR von STEPBible (`data/name-registers/NAMEREG-STEP-TIPNR.json`, Typ `name_register`, CC BY 4.0; Importer `scripts/import_tipnr.py`):
+- Verglichen wird über Vers und Grundnummer (`G3137`), nicht über den Buchstaben: Die Buchstaben sind in unseren Wortdaten und in TIPNR nicht gleich vergeben (Asaf ist `H0623H` und `H0623G`).
+- `scripts/authoring/menschen_daten/tipnr.txt` sagt, welcher Mensch bei uns welchem in TIPNR entspricht; wer über Kennungen zugeordnet ist, muss dort stehen.
+- Jeder Unterschied steht in `abweichungen.txt` mit Art und Grund: `stamm` (Stamm oder Volk statt des Menschen), `text` (anderer Text oder anderes Wort), `zaehlung`, `streit` (umstrittene Gleichsetzung), `tipnr` (Fehler in TIPNR), `eigen` (von uns anders entschieden). Ein Unterschied ohne Zeile und eine Zeile ohne Unterschied sind Fehler.
+- Ein Stammvater steht nur bei den Versen, in denen er selbst gemeint ist: in der Erzählung und im Stammbaum, wo er Sohn oder Vater ist («Die Söhne Judas waren …»), nicht bei Stamm, Land oder Reich.
+- «Christus» ohne «Jesus» ist in den Evangelien und der Apostelgeschichte ein Titel und keine Nennung; in den Briefen und der Offenbarung steht es für Jesus.
+- Setzt TIPNR zwei Menschen gleich und der Text sagt es nicht, bleiben es bei uns zwei, und beide Einträge nennen die Stelle und sagen, dass es derselbe sein könnte.
+
+TIPNR ist eine Gegenprobe, keine Vorlage: Wo der Bibeltext etwas anderes sagt, gilt der Text.
+
 **Kernanalysen** (`persons`, `places`, `voice`): Ein Eintrag wird verknüpft, wenn er in der Einheit vorkommt und die Analyse ihn nennt; beim Abschnitt auch, wenn er in mindestens zwei Versen vorkommt, bei Abschnitt und Kapitel, wenn er in einem Fünftel der Verse vorkommt; beim Buch nur, wenn die Analyse ihn nennt. Allgemeine Einträge wie `FIG-ROLLE-KOENIG` stehen nur, wo der Text offen lässt, wer gemeint ist.
 
 ## Bildsprache (v0.55 bis 2026-12-26, archiviert)

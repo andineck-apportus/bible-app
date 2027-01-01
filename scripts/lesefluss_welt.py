@@ -610,6 +610,10 @@ def baue(d):
              "ev": [[x["jahr"], x["de"]] for x in zug["ereignisse"] if x["nach"] == e["id"]]} for e in zug["folge"] + zug["epochen"]]
     P, wo = personen(lex, ortnr, {e["id"] for e in zeit})
     pruefe_zeit(P, zug)
+    import namensabgleich   # liest selbst dieses Modul
+    namensabgleich.WELT[:] = [(P, wo)]
+    if fehler := namensabgleich.pruefe()[0]:   # wer in welchem Vers steht, gegen das Namensverzeichnis TIPNR
+        raise SystemExit("Namensabgleich: " + "\n".join(fehler))
     buecher = sorted({u["range"][:3] for u in d["sections"]})
     pak = {b: {"relations": [], "bg": []} | lies(BAU / f"b/{b}.json.gz") for b in buecher}   # frisch übersetzte Bücher haben beides noch nicht
     text = {b: lies(BAU / f"l/de/{b}.json.gz")["layer"]["text"] for b in buecher}

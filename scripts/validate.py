@@ -389,6 +389,11 @@ def main():
                     warnings.append(f"{rel}: Kernanalyse veraltet – {b_.get('record') or b_['reference']} hat sich seit der Prüfung geändert; erneut prüfen, dann mit scripts/authoring/kernanalyse.py <BUCH> erneuern")
         if r.get("type") == "lexicon" and not isinstance(r.get("entries"), dict):
             errors.append(f"{rel}: lexicon braucht entries als Objekt (Schlüssel → Eintrag)")
+        if r.get("type") == "name_register":
+            for uid, e in {**r.get("persons", {}), **r.get("groups", {})}.items():
+                for ref in dict.fromkeys(x for n in e.get("names", []) for x in n["refs"]):
+                    check_ref(rel, f"persons[{uid}]", ref)
+                    ref_count += 1
         if r.get("type") == "crossref_set":
             parsed = set()
             for frm, items in (r.get("entries") or {}).items():

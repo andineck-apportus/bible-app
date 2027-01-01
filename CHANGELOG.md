@@ -2,6 +2,13 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.79 — 2027-01-01 — Wer in welchem Vers steht: Zuordnungen geprüft und berichtigt
+
+- **Zwei Verwechslungen berichtigt:** In [[MAT.27.56]], [[MAT.27.61]] und [[MAT.28.1]], [[MRK.15.40]] und [[MRK.15.47]] und [[LUK.24.10]] stand Maria, die Mutter Jesu, wo Maria, die Mutter von Jakobus und Joses, gemeint ist. Sie hat jetzt einen eigenen Eintrag. Und Boas aus Betlehem steht nicht mehr bei der Säule Boas im Tempel ([[1KI.7.21]]).
+- **Alle Zuordnungen ein zweites Mal bestimmt** (Auftrag Andi Neck 2027-01-01): Vers für Vers verglichen mit dem freien Namensverzeichnis TIPNR von STEPBible (CC BY 4.0). Berichtigt oder ergänzt sind rund 100 Einträge. Meist fehlten Verse, in denen derselbe Name anders geschrieben ist (Ornan für Arauna), die Stammbäume der Chronik bei den Söhnen Jakobs oder «Christus» ohne «Jesus» in den Briefen. Aus sechs Einträgen sind mitgezählte Väter und Söhne entfernt (Uri bei Bezalel, Salu bei Simri).
+- **Umstrittenes steht beim Menschen:** Wo offen ist, ob zwei Namen denselben Menschen meinen, sagt der Eintrag das mit Stelle: Matthäus und Levi, Thaddäus und Judas, Kleopas und Klopas, Scheschbazzar und Serubbabel, Jischwi und Abinadab.
+- **Neue Prüfung** `scripts/namensabgleich.py`: Weicht eine Zuordnung von TIPNR ab und ist der Grund nicht eingetragen, bricht der Bau der App ab. Die Regel steht in [DATENMODELL.md](docs/DATENMODELL.md), «Gegenprobe». Fachlich ist das nicht geprüft.
+
 ## v1.78 — 2027-01-01 — Kontext-Blatt: Der Tipp nach einem schnellen Wisch geht nicht mehr verloren
 
 - **Was war:** Wer das Kontext-Blatt am Kopf sehr schnell zuwischte und etwa eine halbe Sekunde später tippte, musste in Chrome zweimal tippen. Gemessen mit Chrome auf Linux: 11 von 12 Tipps verloren, nach einer Sekunde Pause keiner.

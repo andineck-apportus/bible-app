@@ -1,0 +1,89 @@
+# Wo unsere Zuordnung von TIPNR abweicht, und warum. Geprüft mit scripts/namensabgleich.py: Eine Abweichung ohne Zeile hier ist ein Fehler, eine Zeile ohne
+# Abweichung auch. Beurteilt am 2027-01-01 am eigenen Bibeltext; fachlich nicht geprüft.
+#
+# geteilt|Kennung in TIPNR|Art|Grund          TIPNR führt als einen Menschen, was bei uns mehrere sind
+# Kennung|+ oder -|Stellen|Art|Grund          + steht bei uns und nicht in TIPNR, - steht in TIPNR und nicht bei uns; Stellen: Vers, Versbereich, Kapitel, Buch oder *
+# Art: stamm (Stamm oder Volk statt des Menschen), text (anderer Text oder anderes Wort), zaehlung, streit (umstrittene Gleichsetzung; steht auch beim Menschen),
+#      tipnr (Fehler in TIPNR), eigen (von uns anders entschieden)
+
+# --- Ein Mensch in TIPNR, mehrere bei uns
+geteilt|Ahimelech@1Sa.14.3-Psa|streit|Ahija ([[1SA.14.3]]) und Ahimelech in Nob sind beide Söhne Ahitubs; ob es einer ist, sagt der Text nicht
+geteilt|Abinadab@1Sa.14.49-1Ch|streit|Jischwi steht in der Liste von Sauls Söhnen dort, wo andere Listen Abinadab haben
+geteilt|Zerubbabel@1Ch.3.19-Mat|streit|Scheschbazzar und Serubbabel legen beide das Fundament des Tempels
+geteilt|John@Mat.4.21-Rev|streit|Johannes auf Patmos nennt sich nicht Sohn des Zebedäus
+geteilt|Judas@Mat.10.3-Act|streit|Thaddäus bei Markus und Matthäus, Judas, Sohn des Jakobus, bei Lukas
+geteilt|Matthew@Mat.9.9-Act|streit|Der Zöllner heisst bei Matthäus Matthäus, bei Markus und Lukas Levi
+geteilt|Mary@Mat.27.56-Jhn|streit|Maria, die Mutter von Jakobus und Joses, und Maria, die zu Klopas gehört
+geteilt|Demetrius@Act.19.24-3Jn|streit|Der Silberschmied in Ephesus und Demetrius im 3. Johannesbrief haben nur den Namen gemeinsam
+geteilt|Ben-hadad@1Ki.15.18-Jer|streit|Ben-Hadad zur Zeit Asas und Ben-Hadad zur Zeit Ahabs
+geteilt|Erastus@Act.19.22-2Ti|streit|Der Helfer des Paulus und der Verwalter der Stadt
+geteilt|Jeduthun@1Ch.6.44-Psa|streit|Etan und Jedutun stehen in verschiedenen Listen neben Heman und Asaf
+geteilt|Tiglath-pileser@2Ki.15.19-Hos|streit|«König Jareb» bei Hosea ist sonst nicht bekannt
+geteilt|Hophra@Jer.37.5-Ezk|streit|Hesekiel nennt den Pharao nicht mit Namen
+geteilt|Shalmaneser@2Ki.17.3-Hos|streit|Wer Schalman bei Hosea ist, sagt der Text nicht
+geteilt|Sennacherib@2Ki.18.13-Isa|tipnr|Sargon ([[ISA.20.1]]) ist ein anderer König als Sanherib
+geteilt|Ahasuerus@Ezr.4.6-Dan|tipnr|Der Vater des Meders Darius ([[DAN.9.1]]) ist nicht der König im Buch Ester
+geteilt|Jezebel@1Ki.16.31-Rev|eigen|Die Frau in Thyatira trägt den Namen der Königin nur als Vergleich
+geteilt|Jesus@Isa.7.14-Rev|eigen|Jesaja kündigt Immanuel seinem König als Zeichen an; Matthäus bezieht es auf Jesus. Textbefund und Deutung bleiben getrennt
+
+# --- Stamm oder Volk statt des Menschen: Bei uns steht der Stammvater nur, wo er selbst gemeint ist (Erzählung, Stammbaum)
+jakob|-|*|stamm|«Israel» für das Volk und «Jakob» für das Volk
+levi|-|*|stamm|der Stamm Levi, die Leviten
+juda|-|*|stamm|der Stamm und das Reich Juda
+benjamin|-|*|stamm|der Stamm Benjamin
+efraim|-|*|stamm|der Stamm Efraim, das Nordreich
+manasse|-|*|stamm|der Stamm Manasse
+ruben|-|*|stamm|der Stamm Ruben
+gad|-|*|stamm|der Stamm Gad
+josef|-|*|stamm|die Nachkommen Josefs: Efraim und Manasse
+naftali|-|*|stamm|der Stamm Naftali
+sebulon|-|*|stamm|der Stamm Sebulon
+ascher|-|*|stamm|der Stamm Ascher
+issachar|-|*|stamm|der Stamm Issachar
+simeon|-|*|stamm|der Stamm Simeon
+korach|-|PSA|stamm|die Nachkommen Korachs, Sänger am Tempel
+kehat|-|NUM.3,NUM.4,NUM.7.9,NUM.26.57,JOS.21,1CH.6.61,1CH.6.66,1CH.6.70,1CH.15.5,1CH.23.6|stamm|die Sippe der Kehatiter
+adam|-|GEN.5.2|stamm|Hier ist «Mensch» der Name für Mann und Frau zusammen
+
+# --- Titel statt Name
+jesus|-|MAT,MRK,LUK,JHN,ACT|eigen|«Christus» ohne «Jesus» ist in den Evangelien und der Apostelgeschichte ein Titel («der Christus»); erst in den Briefen und der Offenbarung steht er als Name
+tartan-aschdod|-|2KI.18.17|eigen|«Tartan» ist ein Titel; Sanherib schickt einen anderen Mann als Sargon
+augustus|-|LUK.3.1|tipnr|«Kaiser» gehört hier zu Tiberius
+augustus|-|ACT.25.21,ACT.25.25|tipnr|«der erhabene Kaiser» ist hier ein Titel: gemeint ist der Kaiser zur Zeit des Paulus, nicht Augustus
+augustus|-|ACT.27.1|eigen|die Kaiserliche Kohorte, eine Einheit des Heeres
+klaudius|-|ACT.25,ACT.26,ACT.27,ACT.28|tipnr|Der Kaiser, auf den sich Paulus beruft, ist nach der üblichen Datierung Nero; Claudius starb 54 n. Chr.
+kaiser-nero|+|ACT.25,ACT.26,ACT.27,ACT.28|tipnr|Gegenstück zu Claudius: nach der üblichen Datierung Nero, der Text nennt keinen Namen
+
+# --- Anderer Text oder anderes Wort
+merab|-|2SA.21.8|text|Der hebräische Text nennt hier Michal; Merab steht nur in einem Teil der Zeugen
+zidkija|-|JER.27.1|text|Der hebräische Text nennt hier Jojakim
+barak|-|1SA.12.11|text|Der hebräische Text nennt hier Bedan; Barak steht in den alten Übersetzungen
+jesus|+|MRK.16.8,MRK.16.19,ACT.10.48,ACT.18.25,ROM.16.24,GAL.2.19,EPH.1.10,EPH.5.29,COL.3.15,1TH.2.7,2TH.2.8,1PE.3.15|text|Unser griechischer Text hat den Namen hier; TIPNR folgt teils anderen Ausgaben oder zählt den Vers anders
+petrus|+|MRK.16.8|text|Der kurze Markusschluss nennt Petrus
+jakob|+|GEN.33.20|tipnr|«Gott, der Gott Israels»: Jakob hat diesen Namen eben erhalten ([[GEN.32.28]])
+ben-hadad-ahab|+|1KI.20.3|tipnr|Lücke in TIPNR: Der Vers nennt ihn mit Namen
+dan|+|EXO.1.4|tipnr|TIPNR zählt die Aufzählung der Söhne Jakobs hier zum Ort Dan
+mose|+|ACT.13.38|zaehlung|Der Name steht je nach Ausgabe in Vers 38 oder 39
+maria|-|MRK.15.47|tipnr|Gemeint ist Maria, die Mutter des Joses ([[MRK.15.40]]), nicht die Mutter Jesu
+mariajakobus|+|MRK.15.47|tipnr|«Maria, die Mutter des Joses» wie in [[MRK.15.40]]
+jojachin|-|JER.22.11|tipnr|Schallum, der Sohn Joschijas, ist Joahas, nicht Jojachin
+judas|-|JHN.14.22|eigen|Der Vers sagt ausdrücklich: nicht der Iskariot
+
+# --- Umstrittene Gleichsetzung an einzelnen Stellen
+ben-hadad-ahab|-|JER.49.27|streit|«die Paläste Ben-Hadads»: Mehrere Könige von Damaskus heissen so; welcher gemeint ist, sagt der Spruch nicht
+pharao-necho|-|JER.46.17,JER.46.25|streit|Der Spruch nennt nur «Pharao»; ob Necho oder ein späterer gemeint ist, sagt er nicht
+pharao-hesekiel|-|JER.47.1|streit|Welcher Pharao Gaza schlug, sagt der Text nicht
+asarja-hoschaja|-|2KI.25.23,JER.40.8|streit|Jaasanja, der Sohn des Maachatiters, könnte Jesanja, der Sohn Hoschajas, sein ([[JER.42.1]])
+ehud|-|1CH.8.6|streit|Ob der Ehud in der Liste Benjamins der Richter ist, sagt der Text nicht
+hilkija|-|JER.29.3|streit|Gemarjas Vater Hilkija könnte der Hohepriester sein
+hur|-|EXO.31.2,EXO.35.30,EXO.38.22,1CH.2,1CH.4,2CH.1.5|streit|Hur, der Grossvater Bezalels, könnte der Helfer Moses sein
+jakobus2|-|MAT.27.56,MRK.15.40,MRK.16.1,LUK.24.10|streit|Jakobus «der Kleine», der Sohn einer Maria, könnte der Sohn des Alphäus sein
+jason|-|ROM.16.21|streit|Jason in Rom 16 könnte der Gastgeber in Thessalonich sein
+jojada|-|MAT.23.35|streit|Matthäus nennt Secharjas Vater Berechja, die Chronik Jojada
+jonadab|-|2SA.21.21,1CH.20.7,1CH.27.32|streit|Jonatan, der Sohn Schimas, könnte Jonadab sein, der auch Sohn Schimas ist
+joschija-zefanja|-|ZEC.6.14|streit|Hen, der Sohn Zefanjas, steht dort, wo man Joschija erwartet
+kaleb-hezron|-|1CH.4.1|streit|Karmi steht hier, wo [[1CH.2.9]] Kelubai hat
+kleopas|-|*|streit|Kleopas, Klopas und Alphäus sind drei griechische Namen; manche halten sie für einen Mann
+obed-edom|-|1CH.25.17|tipnr|Der Vers nennt Schimi, nicht Obed-Edom
+schebna|-|2KI.18,2KI.19,ISA.36,ISA.37|streit|Schebna, der Schreiber, könnte der frühere Palastvorsteher sein ([[ISA.22.15]])
+schechanja-elam|-|NEH.3.29|streit|Schechanja, der Vater Schemajas, könnte der Mann sein, der Esra den Bund vorschlägt

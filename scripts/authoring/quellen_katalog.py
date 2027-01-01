@@ -25,13 +25,13 @@ from _lib import D, write  # noqa: E402
 
 DATE = "2026-10-13"
 # Neu aufgenommen bei der Recherche zu Textkritik und Kontext (docs/KONTEXTQUELLEN.md)
-NEU_1227 = ("SRC-UBS-HOTTP", "SRC-UBS-REALIA", "SRC-STEP-TIPNR", "SRC-ACAI", "SRC-WIKIDATA",
+NEU_1227 = ("SRC-UBS-HOTTP", "SRC-UBS-REALIA", "SRC-ACAI", "SRC-WIKIDATA",
             "SRC-GND", "SRC-PERIODO", "SRC-ORACC", "SRC-TYNDALE-OBD", "SRC-DALMAN-KRAUSS",
             "SRC-DEISSMANN-MM", "SRC-ITINERE", "SRC-ORBIS", "SRC-VILLAGES-EMPIRES", "SRC-EUSEBIUS-ONOMASTIKON",
             "SRC-PLEIADES", "SRC-AED", "SRC-JOSEPHUS-DE", "SRC-GRESSMANN-AOT", "SRC-IIP", "SRC-ATIQOT", "SRC-ACCORD-CHRONOLOGY",
             "SRC-WIBILEX")
 # Einträge, deren Angaben später geprüft bzw. geändert wurden (Prüfdatum je Eintrag; die übrigen behalten DATE)
-CHECKED = {**{k: "2027-01-01" for k in ("SRC-THIELE", "SRC-NTVMR", "SRC-ALEPPO-MIQRA", "SRC-IGNTP-PAULUS")}, **{k: "2026-12-27" for k in ("SRC-IGNTP", "SRC-LSJ", "SRC-ABBOTT-SMITH", "SRC-BDB", "SRC-VULGATA-CLEMENTINA", "SRC-COPTIC-SCRIPTORIUM", "SRC-CROSSWIRE-COPSAHHORNER", "SRC-CROSSWIRE-COPSAHBIBLE2", "SRC-SAMARITAN", "SRC-ETCBC-PESHITTA", "SRC-ANE-TEXTS", "SRC-PERSEUS", "SRC-PAPYRI-INFO", "SRC-OFFENE-BIBEL", "SRC-SEFARIA", *NEU_1227, "SRC-SWETE", "SRC-SWETE-MORPHEUS", "SRC-OTA-1101", "SRC-CATSS")}, "SRC-NATURAL-EARTH": "2026-12-26", "SRC-TWEMOJI": "2026-12-26", "SRC-OPENBIBLE-GEO": "2026-12-26", **{k: "2026-10-14" for k in ("SRC-SDBH", "SRC-STEP-TAHOT", "SRC-STEP-TBESH", "SRC-UBS-DBH", "SRC-STEP-TAGNT",
+CHECKED = {**{k: "2027-01-01" for k in ("SRC-STEP-TIPNR", "SRC-THIELE", "SRC-NTVMR", "SRC-ALEPPO-MIQRA", "SRC-IGNTP-PAULUS")}, **{k: "2026-12-27" for k in ("SRC-IGNTP", "SRC-LSJ", "SRC-ABBOTT-SMITH", "SRC-BDB", "SRC-VULGATA-CLEMENTINA", "SRC-COPTIC-SCRIPTORIUM", "SRC-CROSSWIRE-COPSAHHORNER", "SRC-CROSSWIRE-COPSAHBIBLE2", "SRC-SAMARITAN", "SRC-ETCBC-PESHITTA", "SRC-ANE-TEXTS", "SRC-PERSEUS", "SRC-PAPYRI-INFO", "SRC-OFFENE-BIBEL", "SRC-SEFARIA", *NEU_1227, "SRC-SWETE", "SRC-SWETE-MORPHEUS", "SRC-OTA-1101", "SRC-CATSS")}, "SRC-NATURAL-EARTH": "2026-12-26", "SRC-TWEMOJI": "2026-12-26", "SRC-OPENBIBLE-GEO": "2026-12-26", **{k: "2026-10-14" for k in ("SRC-SDBH", "SRC-STEP-TAHOT", "SRC-STEP-TBESH", "SRC-UBS-DBH", "SRC-STEP-TAGNT",
                                      "SRC-MARBLE", "SRC-STEP-TBESG", "SRC-UBS-DGNT")}}
 AUTH = "Katalogangaben KI-Entwurf (Claude) vom 2026-10-13 nach docs/QUELLEN.md; Lizenzen vor jedem Import erneut prüfen."
 
@@ -248,8 +248,10 @@ C = [
  ("SRC-UBS-REALIA", "UBS: Gegenstände, Pflanzen und Tiere der Bibel", "all", "context", "sa", "BY-SA", "not_used", [], [],
   "https://github.com/ubsicap/ubs-open-license/tree/main/flora-fauna-realia",
   "762 Einträge zu Landwirtschaft, Haus, Kleidung, Essen, Musik, Geld, an Wort und Vers gebunden. Erste Wahl für den Alltag. Bilder nicht übernehmen (Rechte je Bild verschieden)."),
- ("SRC-STEP-TIPNR", "STEPBible TIPNR (Eigennamen)", "all", "context", "free", "BY", "not_used", [], [], "https://github.com/STEPBible/STEPBible-Data",
-  "3129 Personen mit Stellen und Verwandtschaft, gleiche Kennungen wie unsere Personenliste. Nur Kennungen, Stellen und Verwandtschaft: Beschreibungen sind maschinell erzeugt, das Stammesfeld ist teils falsch."),
+ ("SRC-STEP-TIPNR", "STEPBible TIPNR (Eigennamen)", "all", "context", "free", "BY", "used", ["data/name-registers/NAMEREG-STEP-TIPNR.json"],
+  ["https://github.com/STEPBible/STEPBible-Data"], "https://github.com/STEPBible/STEPBible-Data",
+  "Wer in welchem Vers mit Namen vorkommt, und wer mit wem verwandt ist: Gegenprobe zu unseren Zuordnungen und Grundlage für die Menschen, die nur in Namenslisten stehen. "
+  "Nur Kennungen, Stellen, Geschlecht und Verwandtschaft übernommen; Beschreibungen, Stammesfeld und Zeitangabe nicht (maschinell erzeugt, teils falsch)."),
  ("SRC-ACAI", "ACAI (Personen, Orte, Gruppen je Wort)", "all", "context", "sa", "BY-SA", "not_used", [], [], "https://github.com/BibleAquifer/ACAI",
   "Ordnet Personen, Orte und Gruppen den Wörtern im Urtext zu, auch Pronomen; passt zu MACULA. Ordner keyterms ausschliessen (UBS-Daten nur mit Erlaubnis)."),
  ("SRC-WIKIDATA", "Wikidata", "all", "context", "free", "CC0", "not_used", [], [], "https://www.wikidata.org/wiki/Wikidata:Licensing",
