@@ -154,20 +154,22 @@ Ablauf eines Auftrags:
 
 Zwölf Bücher entstanden mit eigenen Werkzeugen (`scripts/authoring/<buch>_text*.py`), die nicht mehr über den Bestand laufen dürfen: Spätere Angleichungen stehen nur in `data/`. `ueberfuehren.py` leitet die Eingabedateien darum aus dem Bestand ab und weist nach, dass Text, Wortzuordnung, Entscheide und Lesarten Zeichen für Zeichen gleich bleiben.
 
-1. `python3 scripts/authoring/ueberfuehren.py <BUCH>` schreibt nichts, zeigt den Nachweis und was `buch_text.py` strenger verlangt («offen»).
+1. `python3 scripts/authoring/ueberfuehren.py <BUCH>` schreibt nichts. Es zeigt den Nachweis, in einem Trockenlauf jedes Feld, das `buch_text.py` in `data/` ändern würde («ändert sich beim Schreiben»), und was `buch_text.py` strenger verlangt («offen»).
 2. `… <BUCH> --schreibe` legt `texte_daten/<BUCH>/` an und teilt Kernanalysen und Zusammenfassungen je Kapitel auf. In den Sprachdateien steht `ueberfuehrt` mit dem Tag; `gegengelesen` fehlt zu Recht.
 3. Offenes beheben, dann `buch_text.py <BUCH>` schreiben lassen: `git status` darf in `data/` nichts zeigen. `kernanalyse.py <BUCH>` und `zusammenfassungen.py <BUCH>` ebenso.
+   Folgt gleich darauf die Neufassung der Mundart, bleibt Offenes stehen, das nur die bisherige Mundart betrifft: Sie wird ersetzt. So bei Matthäus.
 4. Das alte Werkzeug stilllegen (`sys.exit` im Aufruf) und README nachführen. Die Werkzeuge der Vertiefung (`<buch>_study.py`) einzeln auf Abweichungen vom Bestand prüfen, zuerst am Bestand angleichen, erst dann laufen lassen. Sie kennen kein `--help` und schreiben sofort.
 
 | Buch | Stand 2027-01-01 (Probelauf) | Vorher nötig |
 |---|---|---|
-| Philipper, Obadja | überführt | |
-| Titus, 2. Johannes, 3. Johannes | Nachweis besteht | nichts |
-| Jona | Nachweis besteht | 3 strittige Stellen je Sprache beurteilen, ältere Mundartformen |
-| Rut | Nachweis besteht | 15 strittige Stellen je Sprache beurteilen, ältere Mundartformen |
+| Philipper, Obadja, Titus, 2. Johannes, 3. Johannes, Jona, Rut | überführt | In Jona 3 und in Rut 15 strittige Stellen je Sprache beurteilen; das geschieht mit der Neufassung |
 | 1. Johannes | besteht nicht | In [[1JN.5.10]] passt die Wortzuordnung im Bestand nicht zum Vers; zuerst dort berichtigen |
 | Johannes | besteht nicht | Entscheide und Lesarten weichen im Format ab (Entscheide ohne `note`); [[JHN.7.53-JHN.8.11]] in ⟦ ⟧ |
-| Matthäus, Markus, Lukas | geht noch nicht | Ein Teil der Kapitel liegt in mehreren veröffentlichten Datensätzen; `buch_text.py` kennt nur ganze Kapitel. Das Werkzeug braucht eine Aufteilung je Kapitel, damit die IDs bleiben |
+| Matthäus | überführt | 22 Meldungen zu älteren Mundartformen in Hinweisen, Entscheiden und Lesarten; sie fallen mit der Neufassung weg |
+| Markus | Hochdeutsch besteht, Mundart bis auf einen Vers | In [[MRK.8.17]] hängen zwei griechische Wörter am selben «nonig» |
+| Lukas | Hochdeutsch besteht, Mundart bis auf zwei Verse | In [[LUK.19.30]] hängen zwei Wörter am selben «is», in [[LUK.24.41]] am selben «nonig» |
+
+**Kapitel in mehreren Datensätzen:** Matthäus 6, Markus 3 und Lukas 11 sind in Teilen veröffentlicht (Matthäus 6 als 1–4, 5–15 und 16–34). Übersetzt wird in einer Datei je Kapitel; die Aufteilung steht in `<KKK>.json` unter `datensaetze` und `gruppen` und hält die IDs fest. In [[MAT.6.5-MAT.6.8]], [[MAT.6.14-MAT.6.15]], [[LUK.11.1]] und im Hochdeutschen von [[MRK.3.20-MRK.3.21]] und [[MRK.3.31-MRK.3.35]] fehlt die Wortzuordnung im Bestand. Wird ein Text neu gefasst, verlangt `buch_text.py` sie: Dann kommt unter `zuordnungen` ein eigener Datensatz dazu, die bestehende ID behält ihren Bereich.
 
 ## Grundentscheide für alle Bücher
 

@@ -462,6 +462,16 @@ Versteht man ein Bild oder einen Begriff in der Mundart nicht, steht der Sinn im
 | [[PHP.2.22]] | Ir känned aber sini Bewährig: dass er wien es Chind em Vatter mit mir für s Evangelium dient hät. | Ir wüssed aber, wien er sich bewährt hät: Er hät mit mir zäme für s Evangelium dienet, wien es Chind sim Vatter. |
 | [[LUK.18.9]] | Er hät aber au es paar das Gliichnis verzellt, wo vo sich überzüügt gsii sind, … | Es hät es paar Lüüt ghaa, wo vo sich sälber überzüügt gsii sind, … Dene hät er au das Gliichnis verzellt: |
 
+**Arbeitsregeln dazu** (aus der Probe mit Philipper und Obadja; Festlegung der leitenden Sitzung vom 2027-01-01, bis Andi Neck anders entscheidet):
+
+| Fall | Regel | Beispiel |
+|---|---|---|
+| Der hebräische Text wechselt mitten in der Anrede von «du» zu «er» | Die Mundart bleibt beim «du»; ein Entscheid nennt die hebräische Person. | [[OBA.1.3]], [[OBA.1.7]] |
+| Zweck und Bedingung | Ein Zwecksatz («damit», ἵνα) wird nicht als geschehene Tat erzählt, ein Bedingungssatz nicht in Fragen aufgelöst. | [[PHP.2.30]], [[PHP.2.1]] |
+| Ein Genitiv, der im Urtext offen ist | Er bleibt offen («Frucht vo de Grächtigkeit»). Nur wo man ihn so nicht versteht, wird er aufgelöst, mit Entscheid. | [[PHP.1.11]] |
+| Ein δέ, das nur überleitet | Es darf am Anfang eines Abschnitts wegfallen, mit Vermerk in der Wortzuordnung (`~n(leitet nur über)`). | |
+| «Spruch vo JHWH» mitten im Satz | Es darf an eine Satzteilgrenze rücken. | [[OBA.1.8]] |
+
 Grundlage: Blindvergleich von 22 Abschnitten ([MUNDARTPRUEFUNG-2027-01.md](MUNDARTPRUEFUNG-2027-01.md)) und das Urteil von Andi über zehn
 Stellen daraus. Die bisherigen Texte gelten weiter, bis ein Buch nach dieser Regel neu gefasst ist.
 

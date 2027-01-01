@@ -228,14 +228,19 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     unter den anderen. Wessen König der Text nicht nennt, steht in keiner Zeile, sondern gesammelt darunter.
     **69c. Prophet heisst, wen die Bibel so nennt** (auch Seher, Mann Gottes) oder wen sie prophetisch reden lässt, mit Stelle. Nicht
     aufgenommen ist, wem der Text selbst widerspricht (Hananja, [[JER.28.15]]).
-70. **Alle Namen sind da, aber nicht im Weg** (Auftrag Andi Neck 2027-01-01). Rund 2300 Menschen kommen nur mit Namen vor, meist ein
+70. **Wer dahintersteht, sieht man auf der Startseite** (`#/ueber`; Auftrag Andi Neck 2027-01-01, nach der Rückmeldung, man erkenne nicht,
+    wer Level Bible macht). Der erste Satz nennt den Trägerverein, die Christliche Lebensschulung CLS in Zürich, und führt zur Seite
+    «Wer steht dahinter?»; auch die Einstellungen führen dorthin. Die Seite sagt kurz, wer der Verein ist, was uns wichtig ist und wie weit
+    der Text geprüft ist, und verlinkt auf clslife.org und Zakkai. Wir versprechen dort nichts, was man nicht nachprüfen kann: «nach festen,
+    offenen Regeln», nicht «ohne Vorurteile». Angaben zum Verein folgen dem, was CLS über sich selbst schreibt. Keine Mailadresse in der App.
+71. **Alle Namen sind da, aber nicht im Weg** (Auftrag Andi Neck 2027-01-01). Rund 2300 Menschen kommen nur mit Namen vor, meist ein
     einziges Mal. Sie stehen nicht in Stammbaum, Tabelle, Karte und «Frauen», sondern unter «Alle Namen» zugeklappt je Zeit, in der Suche
     nach den bekannteren Menschen, auf der Tafel ihrer Verwandten und beim Vers. Jeder hat eine eigene Seite mit Familie, Stellen, Zeit und
     den Gleichnamigen (`#/menschen/<kennung>`, Ansicht `namen.js`).
-    **70a. Listen überfluten den Kontext nicht.** Beim Vers stehen diese Menschen unter «Weitere Namen»: offen bis sechs, sonst zugeklappt;
+    **71a. Listen überfluten den Kontext nicht.** Beim Vers stehen diese Menschen unter «Weitere Namen»: offen bis sechs, sonst zugeklappt;
     beim Abschnitt immer zugeklappt.
-    **70b. Sie laden erst bei Bedarf** (Paket `w/namen`). Der Start der App und das Lesen holen sie nicht.
-    **70c. Die Zahl ist ehrlich:** mit Namen, ohne Namen und Gruppen getrennt, aus den Daten gezählt, mit dem Grund, warum andere anders zählen.
+    **71b. Sie laden erst bei Bedarf** (Paket `w/namen`). Der Start der App und das Lesen holen sie nicht.
+    **71c. Die Zahl ist ehrlich:** mit Namen, ohne Namen und Gruppen getrennt, aus den Daten gezählt, mit dem Grund, warum andere anders zählen.
 
 ## Inhalte zu Menschen, Orten und Zeit
 

@@ -633,12 +633,13 @@ def fertig(kennung, bereinigen):
 
     da = lambda p: p.exists() and lies(p)
     for b, c in kapitel:
-        n, wo = B.buch(b)["verse"][c - 1], f"{b} {c}"
-        for lang, (_, kurz) in B.LANG.items():
+        n, wo, kopf = B.buch(b)["verse"][c - 1], f"{b} {c}", da(A / f"texte_daten/{b}/{c:03d}.json") or {}
+        gruppen = {f"TU-{b}-{c:03d}-{g['von']:03d}-{g['bis']:03d}" for g in kopf.get("gruppen", [])}   # eigene Zusammenfassung, keine Kernanalyse (Mt 6, Mk 3)
+        for lang in B.LANG:
             e = da(A / f"texte_daten/{b}/{c:03d}.{lang}.json") or {}
-            if not (D / f"translations/TRANS-{b}-{c:03d}-001-{n:03d}-{kurz}-WORKING.json").exists():
+            if not all((D / f"translations/{t['id']}.json").exists() for t in B.datensaetze(b, c, kopf, lang)):
                 fehlt.append(f"{wo} {lang}: Übersetzung nicht geschrieben")
-            if e.get("ueberfuehrt"):   # unverändert aus dem Bestand übernommen: nichts behaupten, aber auch nichts verlangen
+            if B.unveraendert(e):   # unverändert aus dem Bestand übernommen: nichts behaupten, aber auch nichts verlangen
                 print(f"HINWEIS: {wo} {lang}: am {e['ueberfuehrt']} unverändert überführt, nicht neu gegengelesen")
             elif not all((e.get("gegengelesen") or {}).get(x) for x in ("inhalt", "sprache")):
                 fehlt.append(f"{wo} {lang}: nicht gegengelesen (gegengelesen.inhalt, .sprache)")
@@ -647,13 +648,13 @@ def fertig(kennung, bereinigen):
             ordner = "text-units" if rid.startswith("TU-") else "summaries"
             rec, loc = da(D / f"{ordner}/{rid}.json") or {}, da(D / f"localizations/gsw-u-sd-chzh/{rid}.json") or {}
             feld = "summary_de" if ordner == "text-units" else "text_de"
-            if not rec.get(feld) or not rec.get("core_basis"):
+            if not rec.get(feld) or not (rec.get("core_basis") or rid in gruppen):
                 fehlt.append(f"{rid}: Zusammenfassung aus der Kernanalyse fehlt")
             if not (loc.get("fields") or {}).get(feld):
                 fehlt.append(f"{rid}: Zusammenfassung in Züritüütsch fehlt")
         k = da(D / f"core-analyses/CORE-{b}-{c:03d}.json") or {}
         ganz = f"TU-{b}-{c:03d}-001-{n:03d}"
-        for cid in [f"CORE-{b}-{c:03d}"] + [x.replace("TU-", "CORE-", 1) for x in einheiten if x != ganz or len(einheiten) == 1]:
+        for cid in [f"CORE-{b}-{c:03d}"] + [x.replace("TU-", "CORE-", 1) for x in einheiten if x not in gruppen and (x != ganz or len(einheiten) == 1)]:
             if kern_ok(cid) and cid != f"CORE-{b}-{c:03d}" and cid not in k.get("children", []):
                 fehlt.append(f"{cid}: fehlt unter children des Kapitels")
     for b in je_buch(kapitel):

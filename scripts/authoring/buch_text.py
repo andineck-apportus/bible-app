@@ -18,6 +18,13 @@ buch.json       {"datum": "2026-12-28", "grundsaetze_de": ["…"], "grundsaetze_
                  "abschnitte": [{"von": 1, "bis": 5, "art": "narrative", "titel_de": "…", "titel_gsw": "…"}]}
                 art: narrative (Erzählung), narrative_with_saying (Erzählung mit Ausspruch), dialogue (Gespräch), discourse (Rede), argumentative_discourse
                 (Beweisführung), parable (Gleichnis), prayer (Gebet), genealogy (Stammbaum), greeting (Gruss), household_code (Haustafel), section (sonst)
+  gruppen       nur Mt 6, Mk 3: veröffentlichte Abschnitte, die mehrere Abschnitte umfassen: [{"von": 5, "bis": 15, "art": "section", "titel_de": "…", "titel_gsw": "…",
+                "zusammenfassung_de": "…", "zusammenfassung_gsw": "…"}]; die Zusammenfassung steht hier, weil Gruppen keine Kernanalyse haben;
+                «ohne_ganzes»: true, wenn es für das ganze Kapitel keine eigene Einheit gibt (Mk 3)
+  datensaetze   nur Mt 6, Mk 3, Lk 11: Diese Kapitel sind in mehreren Datensätzen veröffentlicht; die Aufteilung hält ihre IDs fest.
+                {"de": [{"von": 5, "bis": 15, "zuordnungen": [{"id": "ALIGN-…", "von": 9, "bis": 13}], "felder": {"tags": ["…"]}}], "gsw": [ … ]}
+                Ohne «zuordnungen» gilt eine für den ganzen Teil; «felder» sind Angaben, die vom Üblichen abweichen. Übersetzt wird trotzdem das
+                ganze Kapitel in einer Datei. Verse ohne Wortzuordnung gibt es nur in unverändert überführten Texten
 001.de.json     {"verse": {"1": "Auszeichnung"}, "entscheide": [ … ], "strittig_ohne_wirkung": ["HOTTP-GEN:00015"],
 001.gsw.json     "lesarten": [ … ], "hinweise": ["…"], "quellen": ["SRC-…"], "gegengelesen": {"inhalt": "2026-12-28", "sprache": "2026-12-28", "aenderungen": ["V. 4: … → …, weil …"]}}
   verse         Auszeichnung je Vers wie in scripts/authoring/_lib.py: «Wort{3} [mehrere Wörter]{4,5} ~6(Hinweis)»; die Zahlen
@@ -36,7 +43,11 @@ buch.json       {"datum": "2026-12-28", "grundsaetze_de": ["…"], "grundsaetze_
   neu_gefasst   nur Mundart: Tag, an dem ein schon veröffentlichtes Kapitel nach «Lesefluss zuerst» neu übersetzt wurde (docs/UEBERSETZEN.md, «Mundart
                 neu fassen»); beim Schreiben BIBLE_PROCESS und BIBLE_REVISION_REASON setzen; hat das Hochdeutsche einen
                 eigenen Grund, dazu BIBLE_REVISION_REASON_DE
-  ueberfuehrt   Tag, an dem ueberfuehren.py den Text unverändert aus dem Bestand übernommen hat; «gegengelesen» fehlt dann zu Recht
+  hinweise_je_teil  Hinweise, die nur in einem Datensatz des Kapitels stehen: {"5": ["…"]}, Schlüssel ist sein erster Vers
+  wortnotizen   Notiz zu einem wiedergegebenen Wort: {"v": 11, "woerter": [4, 5], "note": "…"}; «woerter» wie in der Auszeichnung. «source» nur, wenn
+                der Urtext im veröffentlichten Datensatz anders geschrieben ist («οἱ … καταβάντες»)
+  ueberfuehrt   Tag, an dem ueberfuehren.py den Text unverändert aus dem Bestand übernommen hat; «gegengelesen» fehlt dann zu Recht;
+                Entscheide ohne note bleiben, wie sie veröffentlicht sind (nichts nachträglich begründen)
 
 Geprüft wird alles auf einmal, die Fehler kommen gesammelt: jedes Wort des Grundtexts genau einmal zugeordnet, Abschnitte
 lückenlos, Entscheide und Lesarten wörtlich im Vers, strittige Stellen beurteilt, Bestand der Verse (docs/VERSBESTAND.md),
@@ -66,8 +77,8 @@ SRC = pathlib.Path(os.environ.get("BIBLE_TEXT_SRC") or ROOT / "scripts/authoring
 LANG = {"de": ("de-CH", "DE"), "gsw": ("gsw-u-sd-chzh", "GSW-ZH")}
 KIND = {"literal", "adapted", "interpretive", "traditional"}
 ENTSCHEID = {"v", "target", "kind", "grc", "heb", "more_literal", "other_options", "note", "disputed"}
-LESART = {"v", "reading", "from_text", "to_text", "effect", "note", "readings", "origin"}
-DATEI = {"verse", "entscheide", "strittig_ohne_wirkung", "lesarten", "hinweise", "quellen", "gegengelesen", "neu_gefasst", "ueberfuehrt"}
+LESART = {"v", "reading", "from_text", "to_text", "effect", "note", "readings", "origin"}   # dazu möglich: related_variants
+DATEI = {"verse", "entscheide", "strittig_ohne_wirkung", "lesarten", "hinweise", "quellen", "gegengelesen", "neu_gefasst", "ueberfuehrt", "hinweise_je_teil", "wortnotizen"}
 # Angaben zur Arbeitsweise gehören zu der Fassung, bei der sie entstanden sind: Ändert sich nur ihre Vorlage in diesem Werkzeug, entsteht keine neue Fassung
 VORLAGE = {"method_de", "orthography_de", "register_de", "review_de", "authorship_de", "summary_authorship_de", "core_basis", "decisions_note_de", "alternatives_note_de",
            "alternatives_origin_note", "coverage_de", "target_convention_de", "knowledge", "version", "revision_log"}
@@ -107,6 +118,37 @@ def lesarten(code):
     return {v["id"]: v for v in map(lies, (D / "variants" / f"sblgntapp-{code.lower()}").glob("*.json"))}
 
 
+def datensaetze(code, kap, k, lang):
+    """Veröffentlichte Datensätze eines Kapitels: fast immer einer, in Mt 6, Mk 3 und Lk 11 mehrere (<KKK>.json, datensaetze)."""
+    out = []
+    for t in (k.get("datensaetze") or {}).get(lang) or [{"von": 1, "bis": buch(code)["verse"][kap - 1]}]:
+        ort = f"{code}-{kap:03d}-{t['von']:03d}-{t['bis']:03d}-{LANG[lang][1]}"
+        out.append({"felder": {}, "zuordnungen": [{"id": f"ALIGN-{ort}-001", "von": t["von"], "bis": t["bis"]}], **t, "id": f"TRANS-{ort}-WORKING"})
+    return out
+
+
+def unveraendert(d):
+    """Unverändert aus dem Bestand überführt: Was dort fehlt (Begründung, Wortzuordnung), wird nicht verlangt und nicht erfunden."""
+    return bool(d.get("ueberfuehrt")) and not d.get("neu_gefasst")
+
+
+def ohne_zuordnung(code, kap, k, lang, d, fehler):
+    """Prüft die Aufteilung in Datensätze. -> {Verse, die in keiner Wortzuordnung stehen}"""
+    wo, weiter, offen = f"{code} {kap} {lang} datensaetze", 1, set()
+    for t in datensaetze(code, kap, k, lang):
+        if t["von"] != weiter or t["bis"] < t["von"]:
+            fehler.append(f"{wo}: Teil {t['von']}–{t['bis']} schliesst nicht an Vers {weiter - 1} an")
+        weiter, da = t["bis"] + 1, [v for z in t["zuordnungen"] for v in range(z["von"], z["bis"] + 1)]
+        if len(da) != len(set(da)) or not set(da) <= set(range(t["von"], t["bis"] + 1)):
+            fehler.append(f"{wo}: Zuordnungen überschneiden sich oder reichen über den Teil {t['von']}–{t['bis']} hinaus")
+        offen |= set(range(t["von"], t["bis"] + 1)) - set(da)
+    if weiter != buch(code)["verse"][kap - 1] + 1:
+        fehler.append(f"{wo}: Teile enden bei Vers {weiter - 1}, das Kapitel hat {buch(code)['verse'][kap - 1]}")
+    if offen and not unveraendert(d):
+        fehler.append(f"{wo}: Verse ohne Wortzuordnung ({', '.join(map(str, sorted(offen)))}); in {kap:03d}.json unter «zuordnungen» ergänzen")
+    return offen
+
+
 def urtext(code, kap):
     """-> (ID der Wortliste, {Vers: {Nummer: Wort}}, {Vers: {Nummer: fester Hinweis je Sprache}})"""
     B = buch(code)
@@ -129,7 +171,7 @@ def urtext(code, kap):
     return tid, toks, frei
 
 
-def verse_zuordnen(code, kap, lang, d, fehler):
+def verse_zuordnen(code, kap, lang, d, fehler, ohne=()):
     B, (tid, toks, frei) = buch(code), urtext(code, kap)
     texte, zuordnung = {}, []
     auf = {r for r, f in versbestand.bestand(code).items() if f == "aufgenommen"}
@@ -140,6 +182,9 @@ def verse_zuordnen(code, kap, lang, d, fehler):
         r, m = f"{code}.{kap}.{v}", d["verse"][v]
         if r not in toks:
             fehler.append(f"{r}: aufgenommener Vers ohne Wörter des Urtexts; zuerst anlegen: python3 scripts/aufgenommen.py {code}")
+            continue
+        if int(v) in ohne and unveraendert(d):   # im Bestand ohne Wortzuordnung: nur der Text
+            texte[r] = m
             continue
         try:
             _, links, skips = parse(m)
@@ -157,6 +202,13 @@ def verse_zuordnen(code, kap, lang, d, fehler):
         if "ß" in t:
             fehler.append(f"{r}: «ß» (Schweizer Schreibung verlangt ss)")
         texte[r], zuordnung = t, zuordnung + a
+    for i, w in enumerate(d.get("wortnotizen", [])):
+        nr = lambda e: [int(x.rsplit("-", 1)[1]) for x in e["source_tokens"]]
+        ziel = [e for e in zuordnung if set(w) <= {"v", "woerter", "note", "source"} and e["reference"] == f"{code}.{kap}.{w.get('v')}" and nr(e) == w.get("woerter")]
+        if not ziel or ziel[0]["target"] is None or not w.get("note"):
+            fehler.append(f"{code}.{kap}.{w.get('v')} {lang} wortnotizen[{i}]: v, woerter und note nötig; die Wörter müssen zusammen eine Zuordnung sein (nicht ~n)")
+            continue
+        ziel[0].update({k: w[k] for k in ("source", "note") if k in w})
     auf_, zu = ("".join(texte.values()).count(x) for x in "«»")
     if auf_ != zu:
         print(f"HINWEIS {code} {kap} {lang}: {auf_} «, {zu} » – Rede über die Kapitelgrenze oder Zeichen vergessen?")
@@ -178,7 +230,7 @@ def entscheide(code, kap, lang, d, texte, fehler):
     toks = urtext(code, kap)[1]
     for i, e in enumerate(d.get("entscheide", [])):
         r = f"{code}.{kap}.{e.get('v')}"
-        if set(e) - ENTSCHEID or e.get("kind") not in KIND or not e.get("target") or not e.get("note"):
+        if set(e) - ENTSCHEID or e.get("kind") not in KIND or not e.get("target") or not (e.get("note") or unveraendert(d)):
             fehler.append(f"{wo(i, r)}: v, target, kind {sorted(KIND)} und note nötig; unbekannt: {sorted(set(e) - ENTSCHEID)}")
             continue
         if e["target"] not in texte.get(r, ""):
@@ -204,23 +256,26 @@ def andere_lesarten(code, kap, lang, d, texte, fehler):
     out = []
     for i, a in enumerate(d.get("lesarten", [])):
         r, wo = f"{code}.{kap}.{a.get('v')}", f"{code} {kap} {lang} lesarten[{i}]"
-        if set(a) != LESART:
+        if set(a) - {"related_variants"} != LESART:
             fehler.append(f"{wo}: Felder {sorted(LESART ^ set(a))} fehlen oder sind unbekannt")
             continue
         vid, _, rid = a["reading"].partition(":")
-        var = lesarten(code).get(vid)
+        var = lesarten(code).get(vid) or next(map(lies, (D / "variants").glob(f"*/{vid}.json")), None) or next(map(lies, (D / "variants").glob(f"{vid}.json")), None)
         if not var or rid not in {x["reading_id"] for x in var["readings"]}:
             fehler.append(f"{wo}: Lesart {a['reading']} gibt es nicht")
         if a["from_text"] not in texte.get(r, ""):
             fehler.append(f"{wo}: «{a['from_text']}» steht nicht in {r}")
-        out.append({"reading": a["reading"], "reference": r, **{k: a[k] for k in ("from_text", "to_text", "effect", "note", "readings", "origin")}})
+        out.append({"reading": a["reading"], "reference": r, **{k: a[k] for k in ("from_text", "to_text", "effect", "note", "readings", "origin", "related_variants") if k in a}})
     return out
 
 
 def abschnitte(code, kap, k, fehler):
     """-> [(ID, von, bis, Art, Titel de, Titel gsw)]; lückenlos über das ganze Kapitel."""
     n, out, weiter = buch(code)["verse"][kap - 1], [], 1
+    luecke = {int(r.split(".")[2]) for r, f in versbestand.bestand(code).items() if f == "luecke" and r.startswith(f"{code}.{kap}.")}
     for a in k.get("abschnitte", []):
+        while weiter in luecke and a["von"] > weiter:   # Vers steht nicht im Lesetext (Mk 11,26): Er darf zwischen zwei Abschnitten liegen
+            weiter += 1
         if a["von"] != weiter or a["bis"] < a["von"]:
             fehler.append(f"{code} {kap}: Abschnitt {a['von']}–{a['bis']} schliesst nicht an Vers {weiter - 1} an")
         if a.get("art") not in ARTEN:
@@ -232,6 +287,21 @@ def abschnitte(code, kap, k, fehler):
     return out
 
 
+def einheiten(code, kap, k, teile, fehler=None):
+    """Texteinheiten eines Kapitels, die grösste zuerst. -> [(ID, von, bis, Art, Titel de, Titel gsw, [IDs der Teile], Angaben)]"""
+    n_v, uid = buch(code)["verse"][kap - 1], lambda a: f"TU-{code}-{kap:03d}-{a['von']:03d}-{a['bis']:03d}"
+    ganz, angaben, gruppen = uid({"von": 1, "bis": n_v}), {uid(a): a for a in k.get("abschnitte", [])}, []
+    for g in k.get("gruppen", []):
+        innen = [x[0] for x in teile if g["von"] <= x[1] and x[2] <= g["bis"]]
+        if fehler is not None and (len(innen) < 2 or not {g["von"], g["bis"]} <= {v for x in teile if x[0] in innen for v in x[1:3]} or g.get("art") not in ARTEN):
+            fehler.append(f"{code} {kap}: Gruppe {g['von']}–{g['bis']} deckt sich nicht mit mehreren Abschnitten, oder ihre art ist unbekannt")
+        gruppen.append((uid(g), g["von"], g["bis"], g["art"], g["titel_de"], g["titel_gsw"], innen, g))
+    einzeln = [(*x, [], angaben.get(x[0], {})) for x in teile if x[0] != ganz]
+    oben = sorted([*gruppen, *(x for x in einzeln if not any(x[0] in g[6] for g in gruppen))], key=lambda x: x[1])
+    kopf = [] if k.get("ohne_ganzes") else [(ganz, 1, n_v, k.get("art") or (teile[0][3] if not einzeln else "section"), k["titel_de"], k["titel_gsw"], [x[0] for x in oben], k)]
+    return [*kopf, *gruppen, *einzeln]
+
+
 def _texte(o):
     if isinstance(o, str):
         return [o]
@@ -240,7 +310,7 @@ def _texte(o):
 
 def mundart(code, kap, k, d, texte, fehler):
     frei = lambda o: [re.sub(r"\[\[[^\]]*\]\]", "", x) for x in _texte(o)]
-    teile = {"Text": list(texte.values()), "Titel": [k["titel_gsw"], *(a["titel_gsw"] for a in k.get("abschnitte", []))], "Hinweise": frei(d.get("hinweise")),
+    teile = {"Text": list(texte.values()), "Titel": [k["titel_gsw"], *(a["titel_gsw"] for a in [*k.get("gruppen", []), *k.get("abschnitte", [])])], "Hinweise": frei([d.get("hinweise"), d.get("hinweise_je_teil")]),
              "Entscheide": frei([[e.get("target"), e.get("more_literal"), e.get("other_options"), e.get("note")] for e in d.get("entscheide", [])]),
              "Lesarten": frei([[a.get("to_text"), a.get("effect"), a.get("note"), a.get("origin"),
                                 [[y.get("text"), y.get("note")] for x in a.get("readings", {}).values() for y in x]] for a in d.get("lesarten", [])])}
@@ -286,8 +356,8 @@ def verwaiste(code, kap, gilt):
 
 
 def sichere(pfad, rec):
-    """Schreibt nur, wenn sich am Inhalt etwas geändert hat, nicht allein wegen einer geänderten Vorlage."""
-    inhalt = lambda r: {"segmentation_note_de": SEG, **{k: v for k, v in r.items() if k not in VORLAGE}}
+    """Schreibt nur, wenn sich am Inhalt etwas geändert hat, nicht allein wegen einer geänderten Vorlage einer anderen Reihenfolge der befolgten Lesarten oder eines leeren Felds."""
+    inhalt = lambda r: {"segmentation_note_de": SEG, **{k: sorted(v) if k == "follows_readings" else v for k, v in r.items() if k not in VORLAGE and v not in (None, [])}}
     return False if pfad.exists() and inhalt(lies(pfad)) == inhalt(rec) else write(pfad, rec)
 
 
@@ -297,59 +367,62 @@ def schreibe(code, kap, B, G, k, je):
     urt = "hebräischen Text (Westminster Leningrad Codex, Morpheme nach MACULA Hebrew)" if at else "SBLGNT"
     auth_g = (f"KI-Entwurf (Claude) vom {datum} auf Wunsch von Andi Neck, aus dem {'hebräischen' if at else 'griechischen'} Text nach docs/ZUERITUEUETSCH.md. "
               "Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.")
-    n, ganz = 0, f"TU-{code}-{kap:03d}-001-{n_v:03d}"
+    n, ganz, alle = 0, f"TU-{code}-{kap:03d}-001-{n_v:03d}", einheiten(code, kap, k, je["abschnitte"])
     if not (D / f"works/WORK-{code}.json").exists():
         n += write(D / f"works/WORK-{code}.json", {"id": f"WORK-{code}", "type": "work", "status": "draft", "tags": [B["tag"]], "name": B["name"],
                                                   "original_language": "he" if at else "grc"})
-    teile = [x for x in je["abschnitte"] if x[0] != ganz]
-    einheiten = [(ganz, 1, n_v, k.get("art") or (je["abschnitte"][0][3] if not teile else "section"), k["titel_de"], k["titel_gsw"]), *teile]
-    n += verwaiste(code, kap, {x[0] for x in einheiten})
+    n += verwaiste(code, kap, {x[0] for x in alle})
     zus = load_summary_overrides()
-    for uid, a, b, art, t_de, t_gsw in einheiten:
-        rec = {"id": uid, "type": "text_unit", "status": "draft", "tags": [B["tag"]], "work": f"WORK-{code}", "range": f"{code}.{kap}.{a}" + (f"-{code}.{kap}.{b}" if b != a else ""),
-               "kind": art, "title": t_de, **({"parts": [x[0] for x in teile]} if uid == ganz and teile else {}),
-               "segmentation_note_de": SEG + (" " + k["gliederung_de"] if uid == ganz and k.get("gliederung_de") else ""),
+    for uid, a, b, art, t_de, t_gsw, teile, angaben in alle:
+        zusatz = angaben.get("gliederung_de")   # «gliederung_ganz_de» ersetzt den üblichen Satz
+        rec = {"id": uid, "type": "text_unit", "status": "draft", "tags": angaben.get("tags") or [B["tag"]], "work": f"WORK-{code}", "range": f"{code}.{kap}.{a}" + (f"-{code}.{kap}.{b}" if b != a else ""),
+               "kind": art, "title": t_de, **({"parts": teile} if teile else {}),
+               "segmentation_note_de": angaben.get("gliederung_ganz_de") or SEG + (f" {zusatz}" if zusatz else ""),
                "knowledge": {"asserted_at": datum, "supersedes": None}}
-        if uid in zus:
-            rec.update(summary_de=zus[uid]["de"], summary_authorship_de=auth)
+        # Gruppen haben keine Kernanalyse; ihre Zusammenfassung steht in <KKK>.json
+        eigene = zus.get(uid) or ({"de": angaben["zusammenfassung_de"], "gsw": angaben["zusammenfassung_gsw"]} if angaben.get("zusammenfassung_de") else None)
+        au_l = f"KI-Entwurf (Claude) vom {datum}; Titel und Zusammenfassung in Züritüütsch; Mundart noch nicht muttersprachlich geprüft."
+        if eigene:
+            rec.update(summary_de=eigene["de"], summary_authorship_de=auth)
+            if uid not in zus and (pl := D / f"localizations/{LANG['gsw'][0]}/{uid}.json").exists():
+                au_l = lies(pl)["authorship_de"]
         n += sichere(D / "text-units" / f"{uid}.json", rec)
-        n += localize(uid, rec, {"title": t_gsw, **({"summary_de": zus[uid]["gsw"]} if uid in zus else {})}, LANG["gsw"][0], "GSW-ZH", "CTX-CH-ZH-GSW-2026",
-                      f"KI-Entwurf (Claude) vom {datum}; Titel und Zusammenfassung in Züritüütsch; Mundart noch nicht muttersprachlich geprüft.", datum)
+        n += localize(uid, rec, {"title": t_gsw, **({"summary_de": eigene["gsw"]} if eigene else {})}, LANG["gsw"][0], "GSW-ZH", "CTX-CH-ZH-GSW-2026", au_l, datum)
     sid = f"SUM-CH-{code}-{kap:03d}"
     if sid in zus and not (D / f"summaries/{sid}.json").exists():
         n += write(D / f"summaries/{sid}.json", {"id": sid, "type": "summary", "status": "draft", "tags": [B["tag"]], "scope": "chapter", "language": "de",
                                                  "text_de": zus[sid]["de"], "authorship_de": auth, "knowledge": {"asserted_at": datum, "supersedes": None}})
     refs = [r for r in je["de"][1]] if "de" in je else []
-    dazu = [] if at else [t for t, _ in aufgenommen.woerter(code, kap)]   # Wortlisten der aufgenommenen Verse
-    stellen = ", ".join("–".join(f"[[{r}]]" for r in t["reference"].split("-")) for t in dazu)
+    neue = [] if at else [t for t, _ in aufgenommen.woerter(code, kap)]   # Wortlisten der aufgenommenen Verse
     aussen = {x: os.environ.get(x) for x in ("BIBLE_PROCESS", "BIBLE_SOURCES", "BIBLE_REVISION_REASON")}   # gilt für alle Kapitel und beide Sprachen des Laufs
-    for lang in ("de", "gsw"):
-        if lang not in je:
-            continue
+    for lang, t in [(x, t) for x in ("de", "gsw") if x in je for t in datensaetze(code, kap, k, x)]:
         d, (tid, texte, zuordnung), dec, ohne, alts = je["daten"][lang], je[lang], *je["entscheide"][lang], je["lesarten"][lang]
-        sprache, kurz = LANG[lang]
-        rid, au = f"TRANS-{code}-{kap:03d}-001-{n_v:03d}-{kurz}-WORKING", auth if lang == "de" else auth_g
+        im = lambda r, a=t: a["von"] <= int(r.split("-")[0].split(".")[2]) <= a["bis"]   # Vers des Datensatzes bzw. der Wortzuordnung
+        texte, dec, alts, dazu = {r: x for r, x in texte.items() if im(r)}, [e for e in dec if im(e["reference"])], [e for e in alts if im(e["reference"])], [x for x in neue if im(x["reference"])]
+        stellen = ", ".join("–".join(f"[[{r}]]" for r in x["reference"].split("-")) for x in dazu)
+        sprache = LANG[lang][0]
+        rid, au = t["id"], auth if lang == "de" else auth_g
         alt, neu = D / "translations" / f"{rid}.json", d.get("neu_gefasst")
         vorher = (lies(alt).get("version") or {}) if alt.exists() else {}
         frisch = neu or not alt.exists()   # nach «Lesefluss zuerst» entstanden
         if neu:
             au = au.replace(" auf Wunsch von Andi Neck, aus dem", f" auf Wunsch von Andi Neck; am {neu} neu gefasst (KI-Entwurf, Claude), Lesefluss zuerst, aus dem")
-        rec = {"id": rid, "type": "translation", "status": "draft", "tags": [B["tag"]], "reference": f"{code}.{kap}.1-{code}.{kap}.{n_v}",
+        rec = {"id": rid, "type": "translation", "status": "draft", "tags": [B["tag"]], "reference": f"{code}.{kap}.{t['von']}-{code}.{kap}.{t['bis']}",
                "language": sprache, "translation_kind": "literal_original_working"}
         if lang == "gsw":
             rec.update(language_label_de="Züritüütsch", language_name_de="Zürichdeutsch", target_context="CTX-CH-ZH-GSW-2026",
                        orthography_de="Nach docs/ZUERITUEUETSCH.md: Schreibung nahe am Hochdeutschen nach dem SRF-Merkblatt; Wortformen nach Gallmann, Zürichdeutsches Wörterbuch.",
                        register_de=REGISTER["lesefluss" if frisch else "wortlaut"],
-                       control_translation=f"TRANS-{code}-{kap:03d}-001-{n_v:03d}-DE-WORKING",
+                       control_translation=rid.replace("-GSW-ZH-", "-DE-"),
                        review_de="Mundart noch nicht geprüft. Vorgesehen: Prüfung durch Andi Neck (Muttersprachler), mit Datum einzutragen.")
         gg = d.get("gegengelesen") or {}
         rec.update(method_de=(f"Wörtlich orientierte Arbeitsübersetzung aus dem {urt}: Satzbau und Wortwahl des Urtexts möglichst sichtbar, verständliches, zeitgemässes Deutsch; Zeitformen und Satzarten erhalten. Schweizer Rechtschreibung. Eigene Formulierung; nicht aus einer veröffentlichten deutschen Bibel übernommen."
                               if lang == "de" else f"Direkt aus dem {urt} übersetzt, mit Wortzuordnung; die hochdeutsche Arbeitsübersetzung dient nur als Kontrolle. Nicht aus einer veröffentlichten Mundart-Bibel übernommen."),
-                   based_on_edition=B["ausgabe"], based_on_tokens=tid, **({"supplementary_tokens": [t["id"] for t in dazu]} if dazu else {}))
+                   based_on_edition=B["ausgabe"], based_on_tokens=tid, **({"supplementary_tokens": [x["id"] for x in dazu]} if dazu else {}))
         if not at:
-            rec["follows_readings"] = sorted(f"{vid}:R1" for vid, v in lesarten(code).items() if v["reference"] in set(refs or texte))
+            rec["follows_readings"] = sorted(f"{vid}:R1" for vid, v in lesarten(code).items() if v["reference"].split("-")[0] in {r for r in refs or texte if im(r)})   # eine Lesart kann über zwei Verse gehen (Mt 1,7–8)
         gelesen = [GELESEN[lang].format(*(datum_de(gg[x]) for x in ("inhalt", "sprache")))] if gg.get("inhalt") and gg.get("sprache") else []
-        rec.update(text_by_reference=texte, authorship_de=au, translation_notes=[*gelesen, *G.get(f"grundsaetze_{lang}", []), *([ZUSATZ[lang].format(stellen)] if dazu else []), *d.get("hinweise", [])],
+        rec.update(text_by_reference=texte, authorship_de=au, translation_notes=[*gelesen, *G.get(f"grundsaetze_{lang}", []), *([ZUSATZ[lang].format(stellen)] if dazu else []), *d.get("hinweise", []), *(d.get("hinweise_je_teil") or {}).get(str(t["von"]), [])],
                    knowledge={"asserted_at": datum, "supersedes": None}, decisions=dec,
                    decisions_note_de="Übersetzungsentscheidungen: wörtlich (literal), sprachlich angepasst (adapted), Deutungsentscheidung (interpretive) oder der vertrauten Wiedergabe folgend (traditional). " + au)
         if ohne:
@@ -370,17 +443,19 @@ def schreibe(code, kap, B, G, k, je):
             os.environ["BIBLE_PROCESS"] = ",".join(pro)
         if lang == "de" and os.environ.get("BIBLE_REVISION_REASON_DE"):
             os.environ["BIBLE_REVISION_REASON"] = os.environ["BIBLE_REVISION_REASON_DE"]
-        quellen = {*(("SRC-WLC", "SRC-MACULA-HEBREW", "SRC-UBS-HOTTP") if at else ("SRC-SBLGNT-2010", "SRC-MACULA-GREEK", "SRC-SBLGNT-APPARATUS")), *(t["bibliographic_source"] for t in dazu), *d.get("quellen", [])}
+        quellen = {*(("SRC-WLC", "SRC-MACULA-HEBREW", "SRC-UBS-HOTTP") if at else ("SRC-SBLGNT-2010", "SRC-MACULA-GREEK", "SRC-SBLGNT-APPARATUS")), *(x["bibliographic_source"] for x in dazu), *d.get("quellen", [])}
         os.environ["BIBLE_SOURCES"] = ",".join(sorted(quellen))
-        n += sichere(alt, rec)
-        aid = f"ALIGN-{code}-{kap:03d}-001-{n_v:03d}-{kurz}-001"
-        n += sichere(D / "alignments" / f"{aid}.json", {
-            "id": aid, "type": "alignment", "status": "draft", "tags": [B["tag"]], "reference": rec["reference"], "source_language": "he" if at else "grc",
-            "target_language": sprache, "source_basis": B["ausgabe"], "source_tokens_set": tid, **({"supplementary_tokens": [t["id"] for t in dazu]} if dazu else {}), "target_translation": rid, "coverage": "complete",
-            "coverage_de": f"Jedes der {sum(len(z['source_tokens']) for z in zuordnung)} {'Morphem' if at else 'SBLGNT'}-Tokens ist genau einer Zuordnung zugewiesen."
-                           + (f" Davon stammen {sum(len(t['tokens']) for t in dazu)} Wörter ({stellen}) aus der Wortliste {', '.join(t['id'] for t in dazu)}, weil der SBLGNT diese Verse nicht hat." if dazu else ""),
-            "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/buch_text.py).",
-            "authorship_de": au, "knowledge": {"asserted_at": datum, "supersedes": None}, "alignments": zuordnung})
+        n += sichere(alt, {**rec, **t["felder"]})
+        for z in t["zuordnungen"]:
+            eintraege, extra = [e for e in zuordnung if im(e["reference"], z)], [x for x in dazu if im(x["reference"], z)]
+            stellen = ", ".join("–".join(f"[[{r}]]" for r in x["reference"].split("-")) for x in extra)
+            n += sichere(D / "alignments" / f"{z['id']}.json", {
+                "id": z["id"], "type": "alignment", "status": "draft", "tags": [B["tag"]], "reference": f"{code}.{kap}.{z['von']}-{code}.{kap}.{z['bis']}", "source_language": "he" if at else "grc",
+                "target_language": sprache, "source_basis": B["ausgabe"], "source_tokens_set": tid, **({"supplementary_tokens": [x["id"] for x in extra]} if extra else {}), "target_translation": rid, "coverage": "complete",
+                "coverage_de": f"Jedes der {sum(len(e['source_tokens']) for e in eintraege)} {'Morphem' if at else 'SBLGNT'}-Tokens ist genau einer Zuordnung zugewiesen."
+                               + (f" Davon stammen {sum(len(x['tokens']) for x in extra)} Wörter ({stellen}) aus der Wortliste {', '.join(x['id'] for x in extra)}, weil der SBLGNT diese Verse nicht hat." if extra else ""),
+                "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/buch_text.py).",
+                "authorship_de": au, "knowledge": {"asserted_at": datum, "supersedes": None}, "alignments": eintraege, **z.get("felder", {})})
         for x, w in aussen.items():
             os.environ.pop(x, None)
             if w:
@@ -392,11 +467,13 @@ def begriffe(code, G, ohne_mundart=False):
     """Für jeden Begriff aus buch.json: Stellen, deren Wiedergabe den festgelegten Wortlaut nicht enthält (von Hand beurteilen)."""
     B, nfc = buch(code), lambda w: unicodedata.normalize("NFC", w or "")   # Punkte und Vokalzeichen stehen je nach Quelle in anderer Reihenfolge
     for g in G.get("begriffe", []):
-        for lang, (_, kurz) in LANG.items():
+        for lang, (sprache, _) in LANG.items():
             if ohne_mundart and lang == "gsw":
                 continue
             soll, ab, n = [x.strip().lower() for x in g[lang].split("/")], collections.defaultdict(list), 0
-            for p in sorted((D / "alignments").glob(f"ALIGN-{code}-*-{kurz}-001.json")):
+            for p in sorted((D / "alignments").glob(f"ALIGN-{code}-*.json")):
+                if lies(p).get("target_language") != sprache:
+                    continue
                 A = grammatik(code, int(p.name.split("-")[2]))
                 for z in lies(p)["alignments"]:
                     if any(nfc(A.get(t, {}).get("lemma")) == nfc(g["wort"]) for t in z["source_tokens"]):
@@ -450,11 +527,12 @@ def main(args):
             fehler.append(f"{code} {kap}: {e}")
             continue
         je = {"daten": daten, "entscheide": {}, "lesarten": {}, "abschnitte": abschnitte(code, kap, k, fehler)}
+        einheiten(code, kap, k, je["abschnitte"], fehler)
         for lang, d in daten.items():
             gg = d.get("gegengelesen") or {}
             if set(d) - DATEI or set(gg) - {"inhalt", "sprache", "aenderungen"} or any(not re.fullmatch(r"\d{4}-\d\d-\d\d", x) for x in (*(gg[x] for x in ("inhalt", "sprache") if x in gg), *(d[x] for x in ("neu_gefasst", "ueberfuehrt") if x in d))):
                 fehler.append(f"{code} {kap} {lang}: unbekannte Felder {sorted(set(d) - DATEI)} oder gegengelesen, neu_gefasst, ueberfuehrt nicht als Tag (JJJJ-MM-TT)")
-            je[lang] = verse_zuordnen(code, kap, lang, d, fehler)
+            je[lang] = verse_zuordnen(code, kap, lang, d, fehler, ohne_zuordnung(code, kap, k, lang, d, fehler))
             je["entscheide"][lang] = entscheide(code, kap, lang, d, je[lang][1], fehler)
             je["lesarten"][lang] = andere_lesarten(code, kap, lang, d, je[lang][1], fehler)
             fehler += [f"{x} ({lang})" for x in versbestand.pruefe(code, je[lang][1])]

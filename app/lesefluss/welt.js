@@ -480,7 +480,7 @@ function bauZu(b,ks,k){const S=new Set(ks.map(q=>`${b}.${q.c}.${q.v}`)),v=k&&`${
 const planZeile=([b,i])=>`<a href="#/plaene/${b.id}/${i+1}">${bauKlein(b,b.s[i])}<span><b>${esc(b.s[i].n)}</b><small>${esc(bauTitel(b))}</small></span></a>`;
 const tempelVergleich=()=>{const L=[['Zelt',30,10],['Tempel Salomos',70,20],['Tempel des Herodes',100,100]];return `<section class="gruppe"><h2>Die Häuser im Vergleich</h2><p class="satz">Grundriss ohne Höfe, alle im gleichen Massstab.</p><div class="tvg">${L.map(([n,w,h])=>`<figure><span style="width:calc(${w}*var(--e));height:calc(${h}*var(--e))"></span><figcaption><b>${n}</b><small>${w/2} × ${h/2} m</small></figcaption></figure>`).join('')}</div></section>`;};
 function drawZugang(r){const m=$('#main');
-  m.innerHTML=`<div class="seite z-${r.z}">${r.z==='menschen'?(r.alle==='zeiten'?zeiten().seite(r):r.alle==='frauen'?frauenHtml():r.alle==='name'?nliste().seite(r.id):r.alle?menschenHtml():reiseHtml()):r.z==='zeit'?zeitHtml():r.z==='weg'?wegHtmlGanz(r):r.z==='wege'?wegeHtml(r):r.z==='arbeit'?arbeitHtml(r):r.bau?bauHtml(r):r.z==='plaene'?plaeneHtml():orteHtml()}</div>`;
+  m.innerHTML=`<div class="seite z-${r.z}">${r.z==='menschen'?(r.alle==='zeiten'?zeiten().seite(r):r.alle==='frauen'?frauenHtml():r.alle==='name'?nliste().seite(r.id):r.alle?menschenHtml():reiseHtml()):r.z==='zeit'?zeitHtml():r.z==='weg'?wegHtmlGanz(r):r.z==='wege'?wegeHtml(r):r.z==='arbeit'?arbeitHtml(r):r.z==='ueber'?ueberHtml():r.bau?bauHtml(r):r.z==='plaene'?plaeneHtml():orteHtml()}</div>`;
   if(r.z==='orte')karteStart(r);if(r.bau)bauMitte();if(r.zt)zeiten().start(r);if(r.alle==='frauen'&&FTH)frauenFilter(FTH);
   if(r.z==='zeit')$$('[data-ep]').forEach(a=>r.id===a.dataset.ep&&a.setAttribute('aria-current','true'));
 }
