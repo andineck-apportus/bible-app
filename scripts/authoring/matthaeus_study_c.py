@@ -368,7 +368,7 @@ INTERPRETATIONS = [
   [("grc", "ὀφθαλμὸς πονηρός", "böses Auge: Neid, Missgunst"), ("grc", "ἀγαθός", "gut; gütig, grosszügig")],
   "S Gliichnis zeigt d Güeti vo Gott, wo nöd nach Leischtig rächnet: D Letschte überchömed, was en Tag zum Läbe bruucht, und de Erschte gscheht keis Unrächt. De Striitpunkt isch de Niid vo dene, wo meined, si hebed meh verdient ([[MAT.20.15]]). Im Zämehang antwortet s uf d Frag vom Petrus nach em Lohn ([[MAT.19.27]]): Au d Zuesage a d Jünger sind Güeti, kein Aaspruch.",
   "Wär d «Letschte» sind, seit s Gliichnis nöd; jedi Zueornig zu bestimmte Gruppe isch Düütig.",
-  ["Allegorisch: D Erschte sind Israel bzw. d Fromme, d Letschte Heide oder Sünder, wo spat dezuechömed (verbreitet sit de Alte Chile); d Stunde sind au uf Läbesalter oder Wältziitalter tüütet worde.",
+  ["Allegorisch: D Erschte sind Israel bzw. d Fromme, d Letschte Heide oder Sünder, wo spat dezuechömed (verbreitet sit de Alte Chile); d Stunde sind au uf Läbesalter oder Wältziitalter düütet worde.",
    "Sozialgschichtlich: S Gliichnis zeigt d Not vo de Taglöhner, wo ohni Arbet umestönd, und en Huusherr, wo jedem git, was en Tag zum Läbe bruucht (öppe d Luise Schottroff).",
    "Kritischi Läsart: De Huusherr handlet willkürlich, und d Chlag vo de Erschte isch verständlich; s Gliichnis provoziert bewusst und laat d Frag offe."],
   ["bös Aug: Niid, Missgunscht", "guet; güetig, grosszügig"]),
@@ -404,7 +404,7 @@ PRINCIPLES = [
   "Vor Gott zelled weder Rang no Verdienscht; Grössi zeigt sich im Diene, und d Güeti vo Gott gägenüber andere isch kein Grund für Niid ([[MAT.20.1-MAT.20.16]]; [[MAT.20.25-MAT.20.28]])."),
  ("PRIN-MAT-3005", ["FIND-MAT-3010", "INT-MAT-3005"],
   "Christliche Freiheit kann auf ihr Recht verzichten, um anderen keinen unnötigen Anstoss zu geben ([[MAT.17.24-MAT.17.27]]).", "possible",
-  "Christlichi Freiheit cha uf ires Rächt verzichte, zum andere kei unnötige Aastoss gää ([[MAT.17.24-MAT.17.27]])."),
+  "Christlichi Freiheit cha uf ires Rächt verzichte, zum andere kein unnötige Aastoss gää ([[MAT.17.24-MAT.17.27]])."),
 ]
 
 # (id, Grundsatz, Aussage, Grenzen | Mundart: Aussage, Grenzen)

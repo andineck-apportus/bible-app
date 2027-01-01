@@ -329,7 +329,7 @@ REFLECTIONS = [
      "question_de": "Was erwartet jemand, der bittet, sucht und anklopft?",
      "note_de": "Jesus vergleicht mit einem Vater, der seinem Sohn, der um Brot bittet, keinen Stein gibt ([[MAT.7.9-MAT.7.11]]).",
      "gsw": {"question_de": "Was erwartet öpper, wo bittet, suecht und aachlopfet?",
-             "note_de": "Jesus vergliicht mit eme Vatter, wo sim Sohn, wo um Brot bittet, kei Stei git ([[MAT.7.9-MAT.7.11]])."}},
+             "note_de": "Jesus vergliicht mit eme Vatter, wo sim Sohn, wo um Brot bittet, kein Stei git ([[MAT.7.9-MAT.7.11]])."}},
     {"id": "REFL-MAT-0079", "subject": "TU-MAT-007-007-012", "order": 2,
      "question_de": "Welche Erfahrungen stehen gegen das Versprechen «Wer sucht, findet»?",
      "gsw": {"question_de": "Weli Erfahrige stönd gäge s Verspräche «wär suecht, findt»?"}},
