@@ -20,6 +20,24 @@ Offen, zum Entscheid für Andi Neck:
 - **Gemischte Formen:** am 1.1.2027 entschieden ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Formen und Wendungen für die Neufassung»); vier Fragen bleiben offen unter «Noch nicht entschieden». Die Bücher bekommen die Formen mit ihrer Neufassung.
 - **Zwei Verse, die man falsch verstehen kann,** beim Gegenlesen aufgefallen, schon älter: [[2KI.18.32]] «Und ir läbed und sterbed nöd» (gemeint: ihr werdet leben und nicht sterben) und [[JER.51.48]] «chömed d Verwüeschter über s» (gemeint ist Babylon).
 
+### Aus der Neufassung von Matthäus (2027-01-01)
+Beim Übersetzen und Gegenlesen aufgefallen; für andere Bücher ist davon nichts entschieden.
+
+- **Münznamen, offen für Andi Neck:** «Die damaligen Münznamen in den Text» (Entscheid vom 2026-10-26, [WEITERDENKEN.md](WEITERDENKEN.md)) und «Lesefluss zuerst» (2027-01-01) ziehen in verschiedene Richtungen. Zwei Namen versteht man beim Hören nicht: «de letscht Quadrans» ([[MAT.5.26]]) und «für en As» ([[MAT.10.29]]). Bis zum Entscheid bleiben sie stehen; beim Vers 5,26 steht «s letscht Münzli» als andere Möglichkeit. Ebenso betroffen wären in Matthäus die Doppeldrachme ([[MAT.17.24]]) und der Stater ([[MAT.17.27]]), in den anderen Evangelien das Lepton ([[MRK.12.42]], [[LUK.12.59]], [[LUK.21.2]]).
+- **«Landesfürscht» für τετραάρχης:** In [[MAT.14.1]] steht neu «Landesfürscht» statt «Tetrarch», mit dem Wortlaut im Entscheid. [[LUK.3.1]], [[LUK.3.19]], [[LUK.9.7]] und [[ACT.13.1]] haben bis zu ihrer Neufassung «Tetrarch» und übernehmen es dann.
+- **Formen, die `scripts/mundart.py` nicht meldet.** Vorschlag: in die Prüfung aufnehmen. Gezählt im Bibeltext aller Bücher in `data/`, vor der Neufassung von Matthäus:
+
+| Falsch | Gültig | Anzahl falsch : gültig |
+|---|---|---|
+| `Schwiigermueter`, `Schwiigertochter` | `Schwieger-` | 2 : 78 |
+| `grüezed` | `grüessed` | 0 : 48 |
+| `Gägend`, `Gägende` | `Gäged`, `Gägede` | 3 : 28 |
+| `Some` | `Same` | 1 : 32 |
+| `Gspängscht` | `Gspänscht` (Vorschlag, wie [[MRK.6.49]]) | 1 : 1 |
+| `useziehe` | `usezieh` | 0 : 10 |
+| `dänaa` | `dernach` | 0 : 33 |
+| `d Chönig` (Mehrzahl) | `d Chönige` | nicht sicher zählbar: `ire Chönig` ist auch Einzahl; `Chönige` steht 299-mal |
+
 ### Lücken in Matthäus, Markus und Lukas (v1.83, 2027-01-01)
 Beim Überführen von Matthäus und im Probelauf zu Markus und Lukas gefunden; der Lesetext ist nicht betroffen. Jeder Auftrag «Mundart neu fassen» schliesst die Lücken seines Buchs. Der hochdeutsche Lesetext bleibt dabei Zeichen für Zeichen gleich; die neue Fassung bekommt einen eigenen Grund (`BIBLE_REVISION_REASON_DE`).
 
