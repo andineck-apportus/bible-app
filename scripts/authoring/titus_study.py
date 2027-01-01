@@ -28,7 +28,7 @@ FINDINGS = [
  ("FIND-TIT-0001", "TU-TIT-001-005-009", "terminology",
   "Der Abschnitt beginnt mit «Älteste» (Mehrzahl, [[TIT.1.5]]) und fährt mit «denn der Aufseher muss …» (Einzahl, [[TIT.1.7]]) fort; das «denn» verbindet beide Begriffe zu einer Begründung.",
   ["TIT.1.5-TIT.1.7"], "high", "Beobachtung am Wortlaut.",
-  "De Abschnitt fangt mit «Ältischti» (Mehrzahl, [[TIT.1.5]]) aa und fahrt mit «dänn de Ufseher mues …» (Einzahl, [[TIT.1.7]]) wiiter; s «dänn» verbindet beidi Begriff zu ere Begründig.",
+  "De Abschnitt fangt mit «Ältischti» (Mehrzahl, [[TIT.1.5]]) aa und fahrt mit «De Ufseher mues nämli …» (Einzahl, [[TIT.1.7]]) wiiter; s «nämli» verbindet beidi Begriff zu ere Begründig.",
   "Beobachtig am Wortluut."),
  ("FIND-TIT-0002", "TU-TIT-001-010-016", "quotation",
   "[[TIT.1.12]] zitiert einen griechischen Vers (Hexameter): «Kreter sind immer Lügner, böse Tiere, faule Bäuche». Die Wendung «Kreter sind immer Lügner» steht auch beim Dichter Kallimachos; Clemens von Alexandria (um 200) schreibt den Vers Epimenides von Kreta zu.",
