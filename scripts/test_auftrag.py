@@ -13,6 +13,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts/authoring")]
 import auftrag  # noqa: E402
 import buch_text as B  # noqa: E402
+import fassungen  # noqa: E402
 import jona_text  # noqa: E402
 
 # 1. Jeder Schritt der geltenden Prozesse hat genau eine Rolle, Prüfschritte liegen nie bei der bearbeitenden Instanz, Verweise stimmen
@@ -45,10 +46,10 @@ for kap in range(1, 5):
         fehler = []
         _, text, zu = B.verse_zuordnen("JON", kap, lang, {"verse": verse}, fehler)
         kurz = B.LANG[lang][1]
-        alt = json.loads((ROOT / f"data/translations/TRANS-JON-{kap:03d}-001-{n:03d}-{kurz}-WORKING.json").read_text())["text_by_reference"]
-        ali = json.loads((ROOT / f"data/alignments/ALIGN-JON-{kap:03d}-001-{n:03d}-{kurz}-001.json").read_text())["alignments"]
+        staende = lambda art, rid: [r for _, r in fassungen.verlauf(json.loads((ROOT / f"data/{art}/{rid}.json").read_text()))]   # Jona kann seither neu gefasst sein
         paare = lambda L: sorted((tuple(z["source_tokens"]), z["target"] or "") for z in L)
-        assert not fehler and text == alt and paare(zu) == paare(ali), (kap, lang, fehler[:3])
+        assert not fehler and any(text == r["text_by_reference"] for r in staende("translations", f"TRANS-JON-{kap:03d}-001-{n:03d}-{kurz}-WORKING")), (kap, lang, fehler[:3])
+        assert any(paare(zu) == paare(r["alignments"]) for r in staende("alignments", f"ALIGN-JON-{kap:03d}-001-{n:03d}-{kurz}-001")), (kap, lang)
 
 
 # 4b. Ist ein Teil eines Buchs reserviert, wird der andere nicht vergeben
@@ -337,5 +338,14 @@ with tempfile.TemporaryDirectory() as tmp12:
         assert erster12 not in auftrag.zweige(auftrag.ZWEIG_MUNDART, auftrag.neu_gefasst)   # auf main: erledigt, auch wenn der Zweig noch da ist
     finally:
         auftrag.ROOT = wurzel12
+
+# 13. Zusammenfassungen: Die Mundart darf lange Sätze teilen, bis drei Sätze mehr als das Hochdeutsche, höchstens einer weniger
+import zusammenfassungen  # noqa: E402
+kern13 = next(k for k in (json.loads(p.read_text()) for p in sorted((ROOT / "data/core-analyses").glob("CORE-PHP-002-*.json"))) if k["level"] == "section")
+def saetze13(de, gsw):
+    errs = []
+    zusammenfassungen.check({"core": kern13["id"], "ids": [], "de": " ".join(["Das ist ein Satz."] * de), "gsw": " ".join(["Das isch en Satz."] * gsw)}, errs, [])
+    return [x for x in errs if "Mundart hat" in x]
+assert not saetze13(3, 6) and not saetze13(3, 2) and saetze13(3, 7) and saetze13(3, 1)
 
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")
