@@ -148,7 +148,7 @@ BACKGROUND = [
   "Edom war für seine Weisheit bekannt ([[JER.49.7]]); Elifas, einer der Freunde Hiobs, stammt aus Teman ([[JOB.2.11]]). Teman ist ein Landesteil oder eine Sippe Edoms ([[GEN.36.11]]) und steht in V. 9 für das ganze Land. Darauf spielt die Drohung an, die Weisen Edoms zu vernichten.",
   None, ["JER.49.7", "JOB.2.11", "GEN.36.11"], [], [],
   "D Wiisheit vo Edom und Teman",
-  "Edom isch für sini Wiisheit bekannt gsii ([[JER.49.7]]); de Elifas, eine vo de Fründ vom Hiob, chunnt us Teman ([[JOB.2.11]]). Teman isch en Landesteil oder e Sippe vo Edom ([[GEN.36.11]]) und staat i V. 9 für s ganz Land. Uf die Wiisheit spilt d Drohig aa: JHWH wott di wiise Lüüt in Edom vernichte.",
+  "Edom isch für sini Wiisheit bekannt gsii ([[JER.49.7]]); de Elifas, eine vo de Fründe vom Hiob, chunnt us Teman ([[JOB.2.11]]). Teman isch en Landesteil oder e Sippe vo Edom ([[GEN.36.11]]) und staat i V. 9 für s ganz Land. Uf die Wiisheit spilt d Drohig aa: JHWH wott di wiise Lüüt in Edom vernichte.",
   None, []),
  ("BG-OBA-0004", "TU-OBA-001-015-018", "OBA.1.16", "CTX-OBA-AFTER-587", "high", "Der Becher des Gerichts",
   "«Trinken» ist bei den Propheten ein Bild für das Gericht: Gott reicht den Nationen einen Becher, den sie leeren müssen ([[JER.25.15-JER.25.29]]); auch Edom wird ihn trinken ([[LAM.4.21]]). «Ihr» in V. 16 kann Juda meinen, das den Becher schon getrunken hat, oder Edom, das auf dem Zion gefeiert hat.",

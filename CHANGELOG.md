@@ -2,6 +2,12 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.87 — 2027-01-01 — Mundart: «Fründe» und die Schwurformel festgelegt
+
+- **Mehrzahl `Fründe`, Einzahl `Fründ`** (Entscheid Andi Neck 2027-01-01, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Nr. 18). Angeglichen in den schon neu gefassten Büchern: [[3JN.1.14]] «D Fründe lönd dich grüesse» und Erklärtexte zu 3. Johannes, Obadja und Philipper.
+- **Schwurformel nach dem Sinn** wie in [[RUT.1.17]]: «Gott söll mich schwär strafe, wänn …» (Nr. 19). Elf Verse in Samuel und Könige bekommen sie mit ihrer Neufassung; das Hochdeutsche bleibt wörtlich.
+- **Prüfung:** `scripts/mundart.py` meldet «Fründ» in neu gefassten Kapiteln, wo es sicher Mehrzahl ist. «öise Fründ» kann Einzahl sein ([[JHN.11.11]]) und steht darum nur unter «ansehen».
+
 ## v1.86 — 2027-01-01 — Titus, 2. und 3. Johannes, Jona und Rut auf Züritüütsch neu gefasst
 
 - **Fünf Bücher neu aus dem Urtext** nach der Regel «Lesefluss zuerst» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4; Auftrag Andi Neck 2027-01-01): 204 von 206 Versen lauten anders. Zum Beispiel [[JON.4.7]] «hät Gott en Wurm la choo» statt «en Wurm bstellt», [[RUT.1.17]] «JHWH söll mich schwär strafe, wänn mich öppis anders vo dir trännt als de Tod!» statt «So söll JHWH mit mir mache, und no meh».

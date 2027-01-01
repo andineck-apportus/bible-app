@@ -82,12 +82,12 @@ REFLECTIONS = [
      "question_de": "Wen würdest du gern «jeden mit Namen» grüssen?",
      "note_de": "Der Brief endet: «Grüsse die Freunde, jeden mit Namen» ([[3JN.1.14]]).",
      "gsw": {"question_de": "Wän würdsch du gern «jede mit Name» grüesse?",
-             "note_de": "De Brief hört eso uuf: «Grüess d Fründ, jede mit Name!» ([[3JN.1.14]])."}},
+             "note_de": "De Brief hört eso uuf: «Grüess d Fründe, jede mit Name!» ([[3JN.1.14]])."}},
     {"id": "REFL-3JN-0013", "subject": "TU-3JN-001-013-014", "order": 2,
      "question_de": "Warum nennt der Älteste die Glaubenden hier «Freunde»?",
      "note_de": "Zweimal heisst es «die Freunde» ([[3JN.1.14]]); sonst spricht der Brief von «Geschwistern» ([[3JN.1.3]]; [[3JN.1.5]]).",
-     "gsw": {"question_de": "Wieso nännt de Ältischt d Gläubige da «Fründ»?",
-             "note_de": "Zweimal heisst s «d Fründ» ([[3JN.1.14]]); suscht redt de Brief vo «Gschwüschterti» ([[3JN.1.3]]; [[3JN.1.5]])."}},
+     "gsw": {"question_de": "Wieso nännt de Ältischt d Gläubige da «Fründe»?",
+             "note_de": "Zweimal heisst s «d Fründe» ([[3JN.1.14]]); suscht redt de Brief vo «Gschwüschterti» ([[3JN.1.3]]; [[3JN.1.5]])."}},
 ]
 
 RECEPTIONS = [

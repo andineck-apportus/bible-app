@@ -396,8 +396,12 @@ Andi Neck hat 17 Vorschläge mit Satzbeispielen entschieden: «ja alle ausser 4 
 | 15 | `de Tag vo JHWH isch nöch` | nöch isch de Tag vo JHWH | [[OBA.1.15]], [[JOL.1.15]], [[JOL.3.14]], [[ISA.13.6]], [[ZEP.1.7]] |
 | 16 | `e verchehrti und verdrähti Generation` | chrummi | [[PHP.2.15]], [[DEU.32.5]]; mit Dehnungs-h wie `dräht` |
 | 17 | `Truurgwand` | Sacktuech | das raue Gewand zum Trauern (שַׂק, σάκκος): `es Truurgwand aalegge`. «Sacktuech» hört man als Taschentuch. Wo ein Sack für Getreide gemeint ist, bleibt `Sack` |
+| 18 | `d Fründe`, `mini Fründe`, `vo sine Fründe` | d Fründ | Mehrzahl mit -e; Einzahl `de Fründ`, `min Fründ`, `öise Fründ` |
+| 19 | `Gott söll mich schwär strafe, wänn …` | So söll Gott mit mir mache, und no meh | Schwurformel, nach dem Sinn wie in [[RUT.1.17]]; siehe unten |
 
 **Geprüft** wird, was ohne Zusammenhang eindeutig ist, und nur in neu gefassten Kapiteln (Merkmal `neu_gefasst`); Erklärtexte zählen, sobald das ganze Buch neu gefasst ist. `buch_text.py` und der Validator melden es als Fehler. Ein wörtliches Zitat aus einem Kapitel, das noch nicht neu gefasst ist, behält dessen Form. `python3 scripts/mundart.py --neufassung <BUCH>` nennt dazu unter «ansehen» die Stellen, die ein Mensch oder eine Instanz beurteilen muss, vor allem «mir» für «wir» (Nr. 2, 7 und 9).
+
+**Zu Nr. 18 und 19** (Entscheid Andi Neck 2027-01-01, nach der ersten Etappe): «Bei Freund oder Freunde. Ich finde Freunde gut mit E am Ende, also so wie es bisher war. Und bei Schwur, da folge ich deinem Rat, also deinem Vorschlag.» Die Schwurformel steht auch in [[1SA.3.17]], [[1SA.14.44]], [[1SA.20.13]], [[1SA.25.22]], [[2SA.3.9]], [[2SA.3.35]], [[2SA.19.13]], [[1KI.2.23]], [[1KI.19.2]], [[1KI.20.10]] und [[2KI.6.31]]; diese Verse bekommen sie mit ihrer Neufassung. Wen die Strafe treffen soll und wer angerufen wird (Gott, JHWH, `d Götter`), bleibt wie im Urtext. Beteuert der Schwur, dass etwas geschieht (oft mit כִּי), heisst es `wänn … nöd`. Das Hochdeutsche bleibt wörtlich; die wörtliche Form steht im Entscheid beim Vers.
 
 **Zu Nr. 4:** «Tänn» ist nicht üblich (Andi Neck). `Dröschplatz` hat die leitende Sitzung gewählt, weil `drösche` und `Dröschschlitte` im Bestand stehen und [[LUK.3.17]] schon «Dreschplatz» hat; Andi Neck kann anders entscheiden. Beispiel: `So isch si uf de Dröschplatz abegange` ([[RUT.3.6]]). Betroffen sind 38 Verse, meist in Rut 3, 2. Samuel 24 und 1. Chronik 21.
 

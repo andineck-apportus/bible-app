@@ -384,10 +384,13 @@ for falsch, richtig in (("Si isch uf s Tänn gange.", "Si isch uf de Dröschplat
                         ("Er hät ihm nöd dankt.", "Er hät ihm danket und dankt hüt na."), ("De David isch gsalbt worde.", "De Gsalbti hät gredt."),
                         ("Wämmer gaa?", "Wänd mer gaa?"), ("wäge vilne Sache", "wäge vile Sache"), ("De Züüg redt.", "De Züüge redt vo sim Züüg."),
                         ("Dänn JHWH hät gredt.", "Dänn JHWH hät s gseit."), ("i Sacktuech", "es Truurgwand und en Sack Chorn"), ("S Strau brännt.", "S Stroh brännt."),
-                        ("das, was er hät", "das, wo er hät"), ("us em Mund", "us em Muul, uf Mundart"), ("er hät s erkännt", "d Erkänntnis, er hät s erchännt")):
+                        ("das, was er hät", "das, wo er hät"), ("us em Mund", "us em Muul, uf Mundart"), ("er hät s erkännt", "d Erkänntnis, er hät s erchännt"),
+                        ("D Fründ lönd dich grüesse.", "D Fründe lönd dich grüesse, vo Fründ zu Fründ."), ("mit sine Fründ", "mit sim Fründ, eim Fründ und de Fründ vom David"),
+                        ("eine vo de Fründ", "De Lazarus, öise Fründ, und öie Fründ, min Fründ, en Fründ"), ("dini beide Fründ", "dini beide Fründe, d Fründschaft und d Fründinne")):
     assert len(neu15(("RUT", "Bibeltext", "RUT.3.6", falsch))) == 1, falsch
     assert not neu15(("RUT", "Bibeltext", "RUT.3.6", richtig)), richtig
     assert not neu15(("RUT", "Bibeltext", "RUT.2.6", falsch), ("2SA", "Bibeltext", "2SA.24.16", falsch), ("2SA", "Lokalisierung", "BG-2SA-0001", falsch)), falsch
+assert [g for _, g, *_ in mundart.neufassung((("RUT", "Bibeltext", "RUT.3.6", "Öise Fründ, min Fründ und ängi Fründ."),), {("RUT", 3)}, set(), mundart.NEUFASSUNG_ANSEHEN)] == ["Fründ", "Fründ"]
 t15 = (("2SA", "Bibeltext", "2SA.24.18", "Bau en Altar uf em Tänn vom Arauna!"), ("RUT", "Lokalisierung", "BG-RUT-0005", "«Bau en Altar uf em Tänn» ([[2SA.24.18]])"),
        ("RUT", "Lokalisierung", "BG-RUT-0006", "«S Tänn isch leer», seit eine."))
 assert neu15(*t15) == [("BG-RUT-0006", "Tänn")]   # wörtliches Zitat aus einem noch nicht neu gefassten Kapitel behält die Form
