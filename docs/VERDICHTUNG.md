@@ -255,13 +255,16 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
   oder «sie» ohne genannten Bezug steht in der Rede selbst («Ich habe dich niedergedrückt», [[NAM.1.12]]), nicht als Satzglied («ein «du» hat JHWH niedergedrückt»),
   weil Werfall und Wenfall gleich lauten. Ein «ich», das als Prophet redet (es gibt Worte JHWHs weiter, bekommt von ihm Antwort oder sagt, wozu es da ist; [[HAB.2.1-HAB.2.2]],
   [[MIC.3.8]]), heisst wie in der Überschrift des Buchs; `voice` hält fest, dass nur die Überschrift den Namen nennt. Bleibt offen, wer «ich» sagt ([[MIC.1.8]]; [[MIC.7.1]]),
-  steht das höchstens einmal je Zusammenfassung («ein «ich», das der Text nicht nennt»); sonst wird unpersönlich gefasst («Eine Klage folgt: …»). Es darf JHWH heissen, wenn dasselbe Buch
+  steht das höchstens einmal je Zusammenfassung («ein «ich», das der Text nicht nennt»); sonst wird unpersönlich gefasst («Eine Klage folgt: …»). Handelt ein ungenanntes «ich» ([[ZEC.11.4-ZEC.11.14]]), heisst es beim ersten Mal «einer, den der Text nicht nennt», danach nach seiner Rolle («der Hirt»); Einträge zu Menschen folgen derselben Lösung. Es darf JHWH heissen, wenn dasselbe Buch
   dasselbe mit denselben Verben als «Spruch JHWHs» sagt ([[MIC.2.12]] und [[MIC.4.6]]); `voice` nennt die Stelle. Setzt eine Rede ohne Einleitung ein, heisst ihre
   Rolle in `structure` nach dem Inhalt («Ankündigung»); «Antwort» heisst sie nur, wenn der Text es sagt ([[HAB.2.2]]). Geht ein angekündigter Spruch über die Abschnittsgrenze
   ([[HAB.2.6-HAB.2.19]]), nennt der nächste Abschnitt erneut, wer ihn spricht. Eine Aufforderung, die kaum ernst gemeint ist ([[AMO.4.4]]), steht wörtlich in Anführungszeichen.
 - Eindeutige Bezüge (aus Zefanja, 2027-01-01): Steht vor «er», «ihm» oder «sein» ein anderes männliches Hauptwort (Tag, Baal, Rest), wird der Name wiederholt,
   auch JHWH. Führt der Text jemanden erst ohne Namen ein («die gewalttätige Stadt», [[ZEP.3.1]]) und nennt den Namen später ([[ZEP.3.14]]), heisst er in der
-  Zusammenfassung bis dahin wie im Text; `voice` nennt den späteren Namen.
+  Zusammenfassung bis dahin wie im Text; `voice` nennt den späteren Namen. Ein Name ohne Artikel steht nicht als Objekt am Satzanfang, wenn man ihn als Subjekt
+  lesen kann: «Man soll JHWH um Regen bitten», nicht «JHWH soll man um Regen bitten».
+- Belege (aus Sacharja, 2027-01-01): «Deutung:» mit «viele», «manche» oder «jüdische Ausleger» steht nur mit Quelle; ohne Quelle heisst es «kann verstanden werden als …»
+  mit der Stelle, die dafür spricht. «Dieselbe Verbform» steht bei Leitwörtern nur, wenn die Form nachgesehen ist, sonst «dasselbe Verb».
 - `omitted_de` nennt die Ebene, auf der das Weggelassene wirklich steht (Abschnitt, Kapitel oder nur Aufbau). Wird eine Zusammenfassung gekürzt, wird die Angabe nachgeführt.
 
 ## Umfang je Ebene

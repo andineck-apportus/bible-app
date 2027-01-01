@@ -5,7 +5,7 @@
 
 Git-versionierter Bibel-Wissensfundus: Quellen, Textbefunde, konkurrierende Interpretationen, Prinzipien und kontextabhängige Anwendungen nachvollziehbar miteinander verbinden.
 
-**Stand: 26. Dezember 2026 · Bibeltext aus dem Urtext übersetzt (Hochdeutsch und Züritüütsch): Matthäus, Markus, Lukas, Johannes, Philipper, Titus, 1–3 Johannes (Griechisch), Rut, Obadja, Jona (Hebräisch). KI-Entwürfe, fachlich und muttersprachlich nicht geprüft.**
+**Stand: 1. Januar 2027 · Alle 66 Bücher sind aus dem Urtext übersetzt (Hebräisch, Aramäisch, Griechisch), in Hochdeutsch und Züritüütsch. KI-Entwürfe, fachlich und muttersprachlich nicht geprüft.**
 
 Vorhanden sind rund 15 000 strukturierte Datensätze, darunter:
 - der **ganze griechische Text des Markusevangeliums** (SBLGNT, 11 286 Wörter mit stabilen IDs) mit Lemma, Morphologie, Syntaxrollen, Referenten und Glossen aus MACULA Greek als eigener Annotationsschicht,
