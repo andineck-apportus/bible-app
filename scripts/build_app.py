@@ -96,31 +96,6 @@ def arbeitsweise():
 arbeitsweise()
 
 
-def zaehlung():
-    """Wo die Verszählung deutscher Bibeln (wie im Hebräischen) von der Bezugszählung (KJV) abweicht: je Buch und Kapitel [von, bis, Kapitel, Versatz].
-    Quelle: TVTMS (data/versification/). Nötig, damit ein Verweis in der Lutherbibel den richtigen Vers öffnet."""
-    out = {}
-    for i, b in enumerate(d["nav"]["books"]):
-        p = ROOT / f"data/versification/VRS-TVTMS-{b['code']}.json"
-        if i >= 39 or not p.is_file():
-            continue
-        paare = {}
-        for e in json.loads(p.read_text(encoding="utf-8"))["entries"]:
-            if "Hebrew" not in e["source_type"] or e["action"] != "Renumber verse" or e.get("standard_sub") or not e.get("source_ref") or not e.get("standard_ref"):
-                continue
-            von, nach = (tuple(map(int, e[k].split(".")[1:])) for k in ("standard_ref", "source_ref"))
-            if von != nach:
-                paare.setdefault(von, nach)
-        for (c, v), (c2, v2) in sorted(paare.items()):
-            L = out.setdefault(b["code"], {}).setdefault(str(c), [])
-            if L and L[-1][1] == v - 1 and L[-1][2:] == [c2, v2 - v]:
-                L[-1][1] = v
-            else:
-                L.append([v, v, c2, v2 - v])
-    assert out["MIC"]["5"] == [[1, 1, 4, 13], [2, 15, 5, -1]] and out["MAL"]["4"][0][2:] == [3, 18] and out["PSA"]["51"][0][2:] == [51, 2], "Verszählung"
-    return out
-
-
 def teilen():
     """Aus den Buchdaten die Pakete der App (docs/PAKETE.md). k/ und u/ enthalten nur Felder, die seite.js, welt.js und wege.js lesen.
       l/<Sprache>/common        Verzeichnis: Abschnitte mit Titel, Zusammenfassungen der oberen Ebenen
@@ -305,7 +280,7 @@ for f in schriften:   # auch die Schrift trägt ihre Fassung in der Adresse
     versionen[f] = hashlib.sha256((ZIEL / f).read_bytes()).hexdigest()[:8]
     stil = stil.replace(f"url({f})", f"url({f}?v={versionen[f]})")
 speicher = f"level{FORMAT}-"
-daten = {"v": versionen, "speicher": speicher, "sprachen": SPRACHEN, "pfade": pfade(), "zahl": zaehlung(), "nav": d["nav"], "videos": lies("app/lesefluss/videos.json"),
+daten = {"v": versionen, "speicher": speicher, "sprachen": SPRACHEN, "pfade": pfade(), "nav": d["nav"], "videos": lies("app/lesefluss/videos.json"),
          "bp": {k: v for k, v in lies("app/lesefluss/bibleproject.json").items() if k != "source"}}
 seite = (QUELLE / "template.html").read_text(encoding="utf-8")
 for marke, inhalt in (("/*__STIL__*/", stil),

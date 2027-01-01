@@ -414,10 +414,10 @@ function ortWahl(i,sofort){K.sel=i;K.s=null;const e=$('#ortkarte'),o=welt().o.or
     (M.length?`<p class="neben"><small>Menschen</small>${M.sort((a,b)=>entry(b)-entry(a)).slice(0,12).map(x=>`<a href="#/menschen/${x}">${esc(mensch(x).n)}</a>`).join('')}</p>`:'')+
     (nb.length?`<p class="neben"><small>In der Nähe</small>${nb.map(([x,d])=>`<a href="#/orte/${x}">${esc(welt().o.orte[x][0])} <i>${d<10?d.toFixed(0)||1:Math.round(d)} km</i></a>`).join('')}</p>`:'')+
     stellenHtml(S);}
-// Alle Stellen eines Orts, nach Büchern, jede anklickbar. Bücher ohne eigenen Text öffnen den Vers in der Lutherbibel.
-function stellenHtml(S){const n=S.reduce((n,x)=>n+x[1].length,0),a=b=>([c,v])=>{const r=`${b}.${c}.${v}`,q=deut({b,c,v});return `<a href="${refHref(r)}">${q.c},${q.v}</a>`;};
+// Alle Stellen eines Orts, nach Büchern, jede anklickbar.
+function stellenHtml(S){const n=S.reduce((n,x)=>n+x[1].length,0),a=b=>([c,v])=>`<a href="${refHref(`${b}.${c}.${v}`)}">${c},${v}</a>`;
   const buch=([b,L])=>`<div><b>${esc(BOOK[b].de)}</b>${L.slice(0,8).map(a(b)).join('')}${L.length>8?`<details><summary>${L.length-8} weitere</summary>${L.slice(8).map(a(b)).join('')}</details>`:''}</div>`,k=S.length>7?5:S.length;
-  return `<h3>${n===1?'Die Stelle in der Bibel':`Alle ${n} Stellen in der Bibel`}</h3>${S.some(([b])=>!hasText(b))?'<p class="leise">Mit <span class="aus-pf">↗</span> öffnet sich der Vers in der Lutherbibel auf bibleserver.com, weil das Buch hier noch keinen Text hat.</p>':''}<div class="ost">${S.slice(0,k).map(buch).join('')}</div>${S.length>k?`<details class="mehr"><summary>In ${S.length-k} weiteren Büchern</summary><div class="ost">${S.slice(k).map(buch).join('')}</div></details>`:''}`;}
+  return `<h3>${n===1?'Die Stelle in der Bibel':`Alle ${n} Stellen in der Bibel`}</h3><div class="ost">${S.slice(0,k).map(buch).join('')}</div>${S.length>k?`<details class="mehr"><summary>In ${S.length-k} weiteren Büchern</summary><div class="ost">${S.slice(k).map(buch).join('')}</div></details>`:''}`;}
 function karteStart(r){K.ord=null;K.gp=null;K.gaus=false;if(!K.b)gebietSetz(null);K.la=-1;K.pk=null;if(!K.w)karteAuf(...GEBIET.alles,true);else klemm();karteStand(r,true);
   const e=$('#karte'),P=new Map();let weg=0;
   e.addEventListener('wheel',v=>{v.preventDefault();const r=e.getBoundingClientRect();karteZoom(Math.exp(-v.deltaY*(v.ctrlKey?.012:.003)),v.clientX-r.left,v.clientY-r.top);},{passive:false});
