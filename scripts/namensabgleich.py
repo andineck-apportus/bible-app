@@ -136,11 +136,58 @@ def geteilt():
     return {u for _, (a, u, *_) in zeilen("abweichungen.txt") if a == "geteilt"}
 
 
+STAMMVAETER = "Ruben Simeon Levi Juda Dan Naftali Gad Ascher Issachar Sebulon Josef Benjamin Manasse Efraim".split()
+
+
+def eingesetzt():
+    """Steht im hochdeutschen Vers ein Name, gehört er dort jemandem. Die Kennungen des Urtexts finden zwei Fälle nicht:
+    - Der Urtext hat nur «er», unsere Übersetzung nennt den Namen («Da sagte Mose»).
+    - Der Name gilt sonst dem Stamm, hier dem Stammvater selbst («Machir, der Sohn Manasses»)."""
+    P, _ = welt()
+    _, alle = verse_eigen()
+    kurz = lambda n: re.split(r",| in | aus | \(", n)[0]
+    da, namen = collections.defaultdict(set), set()
+    for pid, R in alle.items():
+        for r in R:
+            da[r].update({kurz(P[pid]["n"]), *re.findall(r"[A-ZÄÖÜ][\wäöüëï-]+", P[pid]["n"])})   # «Johannes der Täufer» ist auch «Johannes»
+    for p in P.values():
+        if not p.get("a") and re.fullmatch(r"[A-ZÄÖÜ]\S{2,}", kurz(p["n"])):
+            namen.add(kurz(p["n"]))
+    namen -= {"Gott", "Satan"}   # Wesen: über ihre eigenen Kennungen
+    liste = ROOT / "data/name-registers/NAMEREG-MENSCHEN.json"
+    for e in json.loads(liste.read_text(encoding="utf-8"))["persons"].values() if liste.exists() else ():
+        for n in (e, *e.get("other", [])):
+            for r in e["refs"]:
+                da[r].add(n["name"])
+    eigen = set()   # Wörter des Urtexts, die Eigennamen sind
+    for p in (ROOT / "data/annotations").glob("MACULA-*.json"):
+        for t, e in json.loads(p.read_text(encoding="utf-8"))["entries"].items():
+            if "proper" in (e.get("type"), e.get("subtype")) or str(e.get("morph") or "").startswith("Np"):
+                eigen.add(t)
+    im_urtext = collections.defaultdict(str)   # Vers → Wortlaut, mit dem wir die Eigennamen des Urtexts wiedergeben
+    for p in (ROOT / "data/alignments").glob("ALIGN-*-DE-*.json"):
+        for x in json.loads(p.read_text(encoding="utf-8"))["alignments"]:
+            if x.get("target") and any(t in eigen for t in x["source_tokens"]):
+                im_urtext[x["reference"]] += f" {x['target']} "
+    wort = lambda n: rf"(?<![\wäöü-])(?:{n})(?:s|’)?(?![\wäöüß-])"
+    muster = re.compile(wort("|".join(sorted(map(re.escape, namen - set(STAMMVAETER)), key=len, reverse=True))))
+    stamm = re.compile(rf"(?:Sohn|Sohnes|Erstgeborene\w*|Gebeine|Vorfahren) ({'|'.join(STAMMVAETER)})(?:s|’)?(?![\wäöüß-])|({'|'.join(STAMMVAETER)})(?:s|’)?, (?:der|des|dem|den) Sohn(?:es)? (?:Jakobs|Israels|Josefs)")
+    nenner = lambda x: next((n for n in namen if x == n or x in (f"{n}s", f"{n}’")), x)
+    aus = []
+    for p in sorted((ROOT / "data/translations").glob("TRANS-*-DE-*WORKING.json")):
+        for r, t in json.loads(p.read_text(encoding="utf-8")).get("text_by_reference", {}).items():
+            for x in {nenner(m[0]) for m in muster.finditer(t)}:
+                if x not in da[r] and not re.search(wort(re.escape(x)), im_urtext[r]):
+                    aus.append((r, x, t))
+            aus += [(r, n, t) for n in {m[1] or m[2] for m in stamm.finditer(t)} if n not in da[r]]
+    return sorted(aus, key=lambda x: (lage(x[0]), x[1]))
+
+
 def erklaert():
     """{(Kennung, Zeichen): [(Stellen, Art, Grund)]}"""
     out = collections.defaultdict(list)
     for wo, f in zeilen("abweichungen.txt"):
-        if f[0] == "geteilt":
+        if f[0] in ("geteilt", "eingesetzt"):
             continue
         pid, zeichen, stellen, art, warum = f
         assert zeichen in ("+", "-") and art in ARTEN and warum, wo
@@ -180,6 +227,14 @@ def pruefe():
         was = "steht bei uns, aber nicht in TIPNR" if zeichen == "+" else "steht in TIPNR, aber nicht bei uns"
         fehler.append(f"{pid} {zeichen} {was}: {' '.join(L[:24])}{f' … ({len(L)})' if len(L) > 24 else ''}")
     fehler += [f"{wo}: {m} trifft keine Abweichung mehr" for L in zeile.values() for st, _, _, wo in L for m in st if (wo, m) not in benutzt]
+    ausnahme, traf = [(n, m, wo) for wo, f in zeilen("abweichungen.txt") if f[0] == "eingesetzt" for n in [f[1]] for m in f[2].split(",")], set()
+    for r, n, t in eingesetzt():
+        x = {a for a in ausnahme if a[0] == n and trifft(r, a[1])}
+        traf |= x
+        if not x:
+            i = t.find(n)
+            fehler.append(f"{r}: {n} steht in unserem Text, ist dort aber niemandem zugeordnet: … {t[max(0, i - 50):i + 50]} …")
+    fehler += [f"{wo}: eingesetzt {n} {m} trifft nichts mehr" for n, m, wo in ausnahme if (n, m, wo) not in traf]
     return fehler, klar
 
 

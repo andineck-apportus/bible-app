@@ -3,7 +3,7 @@
 # Mehrere Väter mit Quelle: «jakob2:Mt;eli2:Lk». Text leer: Beschreibung aus data/figures. Epoche: Kennung aus zeit.json oder der Grund, warum es keine gibt (-offen, -ewig …, siehe epochen.json).
 # Vorkommen: STEPBible-Kennungen (H2332, G2096, G1216@3JN) und Verse (GEN.3.1-GEN.3.6), siehe scripts/eigennamen.py; leer, wenn der Datensatz
 # sie in mentions nennt. Wer keine Familie, sondern nur einen Datensatz mit world hat, braucht hier keine Zeile (scripts/authoring/figuren.py).
-adam|Adam|m||||ur||ADAM|G0076,H0121G,GEN.2.7-GEN.2.8,GEN.2.15-GEN.2.25,GEN.3.6-GEN.3.24,H0120H@GEN.4.1|GEN.2.7|Der erste Mensch, von Gott aus Erde gemacht. Der Name heisst auf Hebräisch «Mensch» ([[GEN.2.7]]). Mit Adam beginnt der Stammbaum bei Lukas ([[LUK.3.38]]).
+adam|Adam|m||||ur||ADAM|G0076,H0121G@GEN,H0121G@1CH,H0121G@HOS,GEN.2.7-GEN.2.8,GEN.2.15-GEN.2.25,GEN.3.6-GEN.3.24,H0120H@GEN.4.1|GEN.2.7|Der erste Mensch, von Gott aus Erde gemacht. Der Name heisst auf Hebräisch «Mensch» ([[GEN.2.7]]). Mit Adam beginnt der Stammbaum bei Lukas ([[LUK.3.38]]). In [[HOS.6.7]] kann auch «Mensch» oder ein Ort namens Adam gemeint sein.
 eva|Eva|w|||adam|ur||EVA||GEN.3.20|
 kain|Kain|m|adam|eva||ur||KAIN|G2535,H7014B|GEN.4.1|
 abel|Abel|m|adam|eva||ur||ABEL|G0006,H1893|GEN.4.2|
@@ -27,7 +27,7 @@ regu|Regu|m|peleg|||ur|||G4466,H7466|GEN.11.18|In der Linie von Sem zu Abraham.
 serug|Serug|m|regu|||ur|||G4562,H8286|GEN.11.20|In der Linie von Sem zu Abraham.
 nahor|Nahor|m|serug|||ur|||G3493,H5152G|GEN.11.22|Grossvater Abrahams.
 terach|Terach|m|nahor|||vaeter|Haran|TERACH||GEN.11.27|
-abraham|Abraham|m|terach|||vaeter|Hebron|ABRAHAM|G0011,H0087,H0085|GEN.12.1|Gott ruft ihn aus Haran in ein unbekanntes Land und verheisst ihm Nachkommen, so zahlreich wie die Sterne ([[GEN.12.1-GEN.12.3]], [[GEN.15.5]]). Juden, Christen und Muslime sehen in ihm ihren Vater im Glauben.
+abraham|Abraham|m|terach|||vaeter|Hebron|ABRAHAM|G0011,H0087,H0085,GEN.21.33|GEN.12.1|Gott ruft ihn aus Haran in ein unbekanntes Land und verheisst ihm Nachkommen, so zahlreich wie die Sterne ([[GEN.12.1-GEN.12.3]], [[GEN.15.5]]). Juden, Christen und Muslime sehen in ihm ihren Vater im Glauben.
 nahor2|Nahor|m|terach||milka|vaeter|Haran|NAHOR||GEN.11.27|
 haran|Haran|m|terach|||vaeter|Ur|HARAN||GEN.11.27|
 milka|Milka|w|haran||nahor2|vaeter||MILKA||GEN.11.29|
@@ -37,31 +37,31 @@ hagar|Hagar|w|||abraham|vaeter|Beer-Seba|HAGAR|H1904,G0028|GEN.16.1|
 ketura|Ketura|w|||abraham|vaeter||KETURA||GEN.25.1|
 ismael|Ismael|m|abraham|hagar||vaeter||ISMAEL||GEN.16.15|
 midian|Midian|m|abraham|ketura||vaeter|||H4080G@GEN.25,H4080G@1CH.1|GEN.25.2|Stammvater der Midianiter, bei denen Mose später Zuflucht findet ([[EXO.2.15]]).
-isaak|Isaak|m|abraham|sara||vaeter|Beer-Seba|ISAAK|G2464,H3327,H3446@PSA,H3446@JER.33,H3446@AMO|GEN.21.3|Der lang ersehnte Sohn von Abraham und Sara. Sein Name spielt auf «lachen» an ([[GEN.21.1-GEN.21.6]]). Über ihn geht die Verheissung weiter ([[GEN.26.3-GEN.26.4]]).
+isaak|Isaak|m|abraham|sara||vaeter|Beer-Seba|ISAAK|G2464,H3327,H3446@PSA,H3446@JER.33|GEN.21.3|Der lang ersehnte Sohn von Abraham und Sara. Sein Name spielt auf «lachen» an ([[GEN.21.1-GEN.21.6]]). Über ihn geht die Verheissung weiter ([[GEN.26.3-GEN.26.4]]).
 betuel|Betuël|m|nahor2|milka||vaeter|Haran|BETUEL||GEN.22.23|
 rebekka|Rebekka|w|betuel||isaak|vaeter|Haran|REBEKKA||GEN.24.15|
 laban|Laban|m|betuel|||vaeter|Haran|LABAN||GEN.24.29|
-esau|Esau|m|isaak|rebekka||vaeter||ESAU|H6215H@1CH|GEN.25.25|
-jakob|Jakob|m|isaak|rebekka||vaeter|Beth-El|JAKOB|G2384H,H3290@PSA.105,H3290@GEN,H3290@EXO,H3290@LEV,H3290@NUM.32,H3290@DEU.1,H3290@DEU.6,H3290@DEU.9,H3290@DEU.29,H3290@DEU.30,H3290@DEU.34,H3290@RUT,H3478@GEN.32.28,H3478@GEN.35.10,H3478@GEN.35.21,H3478@GEN.35.22,H3478@GEN.37.3,H3478@GEN.37.13,H3478@GEN.43.6,H3478@GEN.43.8,H3478@GEN.43.11,H3478@GEN.45.28,H3478@GEN.46.1,H3478@GEN.46.2,H3478@GEN.46.29,H3478@GEN.46.30,H3478@GEN.47.29,H3478@GEN.47.31,H3478@GEN.48.2,H3478@GEN.48.8,H3478@GEN.48.10,H3478@GEN.48.11,H3478@GEN.48.13,H3478@GEN.48.14,H3478@GEN.48.21,H3478@GEN.49.2,H3478@GEN.50.2|GEN.25.26|Er erschleicht sich den Segen seines Vaters und flieht vor seinem Bruder Esau ([[GEN.27.1-GEN.27.45]]). Später ringt am Jabbok ein Mann mit ihm und gibt ihm den Namen Israel; Jakob sagt danach, er habe Gott gesehen ([[GEN.32.22-GEN.32.32]]). Seine Söhne sind die Stammväter der zwölf Stämme.
+esau|Esau|m|isaak|rebekka||vaeter||ESAU|H6215H@1CH,GEN.33.5,GEN.33.8,GEN.33.11,GEN.33.12,DEU.2.5,GEN.36.40|GEN.25.25|
+jakob|Jakob|m|isaak|rebekka||vaeter|Beth-El|JAKOB|G2384H,H3290@PSA.105,H3290@GEN,H3290@EXO,H3290@LEV,H3290@NUM.32,H3290@DEU.1,H3290@DEU.6,H3290@DEU.9,H3290@DEU.29,H3290@DEU.30,H3290@DEU.34,H3290@RUT,H3478@GEN.32.28,H3478@GEN.35.10,H3478@GEN.35.21,H3478@GEN.35.22,H3478@GEN.37.3,H3478@GEN.37.13,H3478@GEN.43.6,H3478@GEN.43.8,H3478@GEN.43.11,H3478@GEN.45.28,H3478@GEN.46.1,H3478@GEN.46.2,H3478@GEN.46.29,H3478@GEN.46.30,H3478@GEN.47.29,H3478@GEN.47.31,H3478@GEN.48.2,H3478@GEN.48.8,H3478@GEN.48.10,H3478@GEN.48.11,H3478@GEN.48.13,H3478@GEN.48.14,H3478@GEN.48.21,H3478@GEN.49.2,H3478@GEN.50.2,GEN.32.26,GEN.33.5,GEN.33.8,GEN.33.13,GEN.33.15|GEN.25.26|Er erschleicht sich den Segen seines Vaters und flieht vor seinem Bruder Esau ([[GEN.27.1-GEN.27.45]]). Später ringt am Jabbok ein Mann mit ihm und gibt ihm den Namen Israel; Jakob sagt danach, er habe Gott gesehen ([[GEN.32.22-GEN.32.32]]). Seine Söhne sind die Stammväter der zwölf Stämme.
 lea|Lea|w|laban||jakob|vaeter|Haran|LEA||GEN.29.16|
 rahel|Rahel|w|laban||jakob|vaeter|Betlehem|RAHEL|G4478,H7354,GEN.30.3,GEN.30.15,GEN.30.23-GEN.30.24,GEN.31.15-GEN.31.16,GEN.31.35,GEN.35.17-GEN.35.18|GEN.29.16|Jakobs grosse Liebe, für die er vierzehn Jahre arbeitet ([[GEN.29.18-GEN.29.30]]). Mutter von Josef und Benjamin; sie stirbt bei Benjamins Geburt ([[GEN.35.16-GEN.35.19]]). Matthäus erinnert an Rahel, die um ihre Kinder weint ([[MAT.2.18]]).
 bilha|Bilha|w|||jakob|vaeter||BILHA||GEN.29.29|
 silpa|Silpa|w|||jakob|vaeter||SILPA||GEN.29.24|
-ruben|Ruben|m|jakob|lea||vaeter||RUBEN|1CH.2.1,1CH.5.1,1CH.5.3|GEN.29.32|
+ruben|Ruben|m|jakob|lea||vaeter||RUBEN|1CH.2.1,1CH.5.1,1CH.5.3,NUM.1.20,JOS.15.6,JOS.18.17|GEN.29.32|
 simeon|Simeon|m|jakob|lea||vaeter||SIMEON-SOHN-JAKOBS|1CH.2.1,1CH.4.24|GEN.29.33|
-levi|Levi|m|jakob|lea||vaeter||LEVI-SOHN-JAKOBS|1CH.2.1,1CH.6.1,1CH.6.16,1CH.6.38,1CH.6.43,1CH.6.47|GEN.29.34|
-juda|Juda|m|jakob|lea||vaeter||JUDA|1CH.2.1,1CH.2.3,1CH.2.4,1CH.4.1,1CH.4.21,1CH.9.4|GEN.29.35|
-dan|Dan|m|jakob|bilha||vaeter|||H1835H,H1835G@EXO.1.4|GEN.30.6|Stammvater des Stammes Dan, aus dem Simson kommt.
-naftali|Naftali|m|jakob|bilha||vaeter|||G3508,H5321G@GEN,H5321G@EXO.1,1CH.2.2,1CH.7.13|GEN.30.8|Stammvater des Stammes Naftali in Galiläa.
-gad|Gad|m|jakob|silpa||vaeter|||H1410G@GEN,H1410G@EXO.1,G1045,1CH.2.2|GEN.30.11|Stammvater des Stammes Gad im Ostjordanland.
-ascher|Ascher|m|jakob|silpa||vaeter|||G0768,H0836@GEN,H0836@EXO.1,1CH.2.2,1CH.7.30|GEN.30.13|Stammvater des Stammes Ascher, zu dem die Prophetin Hanna gehört ([[LUK.2.36]]).
-issachar|Issachar|m|jakob|lea||vaeter|||H3485G@GEN,H3485G@EXO.1,G2466,1CH.2.1,1CH.7.1|GEN.30.18|Stammvater des Stammes Issachar.
-sebulon|Sebulon|m|jakob|lea||vaeter|||G2194,H2074@GEN,H2074@EXO.1,1CH.2.1|GEN.30.20|Stammvater des Stammes Sebulon in Galiläa.
+levi|Levi|m|jakob|lea||vaeter||LEVI-SOHN-JAKOBS|1CH.2.1,1CH.6.1,1CH.6.16,1CH.6.38,1CH.6.43,1CH.6.47,EXO.32.26,EXO.32.28,NUM.16.1,1CH.23.6,EZR.8.18|GEN.29.34|
+juda|Juda|m|jakob|lea||vaeter||JUDA|1CH.2.1,1CH.2.3,1CH.2.4,1CH.4.1,1CH.4.21,1CH.9.4,GEN.38.3,GEN.38.5,NEH.11.24,LUK.3.33|GEN.29.35|
+dan|Dan|m|jakob|bilha||vaeter|||H1835H,H1835G@EXO.1.4,JOS.19.47,JDG.18.29|GEN.30.6|Stammvater des Stammes Dan, aus dem Simson kommt.
+naftali|Naftali|m|jakob|bilha||vaeter|||H5321G@GEN,H5321G@EXO.1,1CH.2.2,1CH.7.13|GEN.30.8|Stammvater des Stammes Naftali in Galiläa.
+gad|Gad|m|jakob|silpa||vaeter|||H1410G@GEN,H1410G@EXO.1,1CH.2.2|GEN.30.11|Stammvater des Stammes Gad im Ostjordanland.
+ascher|Ascher|m|jakob|silpa||vaeter|||H0836@GEN,H0836@EXO.1,1CH.2.2,1CH.7.30,NUM.26.46|GEN.30.13|Stammvater des Stammes Ascher, zu dem die Prophetin Hanna gehört ([[LUK.2.36]]).
+issachar|Issachar|m|jakob|lea||vaeter|||H3485G@GEN,H3485G@EXO.1,1CH.2.1,1CH.7.1|GEN.30.18|Stammvater des Stammes Issachar.
+sebulon|Sebulon|m|jakob|lea||vaeter|||H2074@GEN,H2074@EXO.1,1CH.2.1|GEN.30.20|Stammvater des Stammes Sebulon in Galiläa.
 dina|Dina|w|jakob|lea||vaeter|Sichem|DINA||GEN.30.21|
-josef|Josef|m|jakob|rahel||vaeter|Ägypten|JOSEF|G2501N,H3130G@GEN,H3130G@EXO.1,H3130G@EXO.13,H3130G@PSA.105,PSA.105.18-PSA.105.22,GEN.37.4-GEN.37.11,GEN.37.14-GEN.37.24,GEN.37.26-GEN.37.27,GEN.37.30,GEN.37.32-GEN.37.36,GEN.39.3,GEN.39.8-GEN.39.9,GEN.39.11-GEN.39.20,GEN.39.23,GEN.40.7,GEN.40.13-GEN.40.15,GEN.40.18-GEN.40.19,GEN.41.12-GEN.41.13,GEN.41.33,GEN.41.38,GEN.41.40,GEN.41.43,GEN.42.10,GEN.42.12-GEN.42.20,GEN.42.24,GEN.42.30-GEN.42.34,GEN.43.3,GEN.43.5-GEN.43.7,GEN.43.11,GEN.43.13,GEN.43.27-GEN.43.34,GEN.44.1,GEN.44.5,GEN.44.8-GEN.44.10,GEN.44.16-GEN.44.34,GEN.45.2,GEN.45.5-GEN.45.8,GEN.45.10-GEN.45.15,GEN.45.19,GEN.45.22-GEN.45.24,GEN.46.31-GEN.46.34,GEN.47.2,GEN.47.6,GEN.47.18-GEN.47.25,GEN.47.30-GEN.47.31,GEN.48.5,GEN.48.19,GEN.48.21-GEN.48.22,GEN.49.23-GEN.49.26,GEN.50.5-GEN.50.6,GEN.50.12-GEN.50.13,GEN.50.18,GEN.50.20-GEN.50.21,1CH.2.2,1CH.5.1,1CH.5.2,1CH.7.29|GEN.30.24|
+josef|Josef|m|jakob|rahel||vaeter|Ägypten|JOSEF|G2501N@JHN,H3130G@GEN,H3130G@EXO.1,H3130G@EXO.13,H3130G@PSA.105,PSA.105.18-PSA.105.22,GEN.37.4-GEN.37.11,GEN.37.14-GEN.37.24,GEN.37.26-GEN.37.27,GEN.37.30,GEN.37.32-GEN.37.36,GEN.39.3,GEN.39.8-GEN.39.9,GEN.39.11-GEN.39.20,GEN.39.23,GEN.40.7,GEN.40.13-GEN.40.15,GEN.40.18-GEN.40.19,GEN.41.12-GEN.41.13,GEN.41.33,GEN.41.38,GEN.41.40,GEN.41.43,GEN.42.10,GEN.42.12-GEN.42.20,GEN.42.24,GEN.42.30-GEN.42.34,GEN.43.3,GEN.43.5-GEN.43.7,GEN.43.11,GEN.43.13,GEN.43.27-GEN.43.34,GEN.44.1,GEN.44.5,GEN.44.8-GEN.44.10,GEN.44.16-GEN.44.34,GEN.45.2,GEN.45.5-GEN.45.8,GEN.45.10-GEN.45.15,GEN.45.19,GEN.45.22-GEN.45.24,GEN.46.31-GEN.46.34,GEN.47.2,GEN.47.6,GEN.47.18-GEN.47.25,GEN.47.30-GEN.47.31,GEN.48.5,GEN.48.19,GEN.48.21-GEN.48.22,GEN.49.23-GEN.49.26,GEN.50.5-GEN.50.6,GEN.50.12-GEN.50.13,GEN.50.18,GEN.50.20-GEN.50.21,1CH.2.2,1CH.5.1,1CH.5.2,1CH.7.29,GEN.41.48,GEN.47.3,GEN.48.10,NUM.26.28,NUM.27.1,NUM.32.33,NUM.36.12,JOS.17.1,JOS.17.2,JOS.24.32,G2501N@ACT,G2501N@HEB|GEN.30.24|
 benjamin|Benjamin|m|jakob|rahel||vaeter|Betlehem|BENJAMIN|1CH.2.2,1CH.7.6,1CH.8.1|GEN.35.18|
 asenat|Asenat|w|||josef|vaeter|Ägypten|ASENAT||GEN.41.45|
-manasse|Manasse|m|josef|asenat||vaeter|Ägypten|MANASSE-SOHN-JOSEFS|1CH.7.14,1CH.7.17|GEN.41.51|
+manasse|Manasse|m|josef|asenat||vaeter|Ägypten|MANASSE-SOHN-JOSEFS|1CH.7.14,1CH.7.17,NUM.27.1,NUM.32.33,NUM.32.39,NUM.32.40,NUM.32.41,NUM.36.1,NUM.36.12,DEU.3.14,JOS.13.31,JOS.17.1,JOS.17.2,JOS.17.3,1KI.4.13|GEN.41.51|
 efraim|Efraim|m|josef|asenat||vaeter|Ägypten|EFRAIM||GEN.41.52|
 tamar|Tamar|w|||juda|vaeter||TAMAR||GEN.38.6|
 perez|Perez|m|juda|tamar||vaeter||PEREZ||GEN.38.29|
@@ -75,8 +75,8 @@ kehat|Kehat|m|levi|||auszug|Ägypten||GEN.46.11,EXO.6.16,EXO.6.18,H6955@1CH.6.1,
 amram|Amram|m|kehat|||auszug|Ägypten|AMRAM||EXO.6.20|
 jochebed|Jochebed|w|levi||amram|auszug|Ägypten|JOCHEBED||EXO.6.20|
 mirjam|Mirjam|w|amram|jochebed||auszug||MIRJAM||EXO.15.20|
-aaron|Aaron|m|amram|jochebed||auszug||AARON|G0002,H0175|EXO.4.14|
-mose|Mose|m|amram|jochebed||auszug|Sinai|MOSE|G3475,H4872,H4873,H4519K@JDG.18.30|EXO.2.10|Als Säugling aus dem Nil gerettet, am Hof des Pharaos aufgewachsen. Gott ruft ihn aus dem brennenden Dornbusch ([[EXO.3.1-EXO.3.12]]). Er führt Israel aus Ägypten und bringt vom Sinai die Gebote. Vom Berg Nebo aus sieht er das Land und stirbt in Moab ([[DEU.34.1-DEU.34.6]]). Bei der Verklärung Jesu erscheint er mit Elija ([[MRK.9.4]]).
+aaron|Aaron|m|amram|jochebed||auszug||AARON|G0002,H0175,LEV.16.17|EXO.4.14|
+mose|Mose|m|amram|jochebed||auszug|Sinai|MOSE|G3475,H4872,H4873,EXO.8.10,EXO.18.3,EXO.32.18,EXO.33.15,EXO.33.18,NUM.10.31|EXO.2.10|Als Säugling aus dem Nil gerettet, am Hof des Pharaos aufgewachsen. Gott ruft ihn aus dem brennenden Dornbusch ([[EXO.3.1-EXO.3.12]]). Er führt Israel aus Ägypten und bringt vom Sinai die Gebote. Vom Berg Nebo aus sieht er das Land und stirbt in Moab ([[DEU.34.1-DEU.34.6]]). Bei der Verklärung Jesu erscheint er mit Elija ([[MRK.9.4]]).
 elischeba|Elischeba|w|amminadab||aaron|auszug||ELISCHEBA||EXO.6.23|
 nadab|Nadab|m|aaron|elischeba||auszug||NADAB||LEV.10.1|
 abihu|Abihu|m|aaron|elischeba||auszug||ABIHU||LEV.10.1|
@@ -100,15 +100,15 @@ isai|Isai|m|obed|||koenige|Betlehem|ISAI|G2421,H3448|RUT.4.22|
 eliab|Eliab|m|isai|||koenige|Betlehem|ELIAB|H0446I|1SA.16.6|
 abinadab|Abinadab|m|isai|||koenige|Betlehem||H0041I|1SA.16.8|Bruder Davids.
 schamma|Schamma|m|isai|||koenige|Betlehem||H8048J,H8093,H8092I|1SA.16.9|Bruder Davids.
-zeruja|Zeruja|w|isai|||koenige|||H6870|1CH.2.16|Schwester Davids, Mutter von Joab, Abischai und Asaël.
-joab|Joab|m||zeruja||koenige||JOAB|H3097G|2SA.2.18|
+zeruja|Zeruja|w|isai|||koenige|||H6870|1CH.2.16|Schwester Davids, Mutter von Joab, Abischai und Asaël. Ihre Schwester Abigajil heisst in [[2SA.17.25]] Tochter des Nahasch; wie das zusammengehört, sagt der Text nicht.
+joab|Joab|m||zeruja||koenige||JOAB|H3097G,2SA.10.11,2SA.18.23,1KI.2.35,1CH.19.12|2SA.2.18|
 abischai|Abischai|m||zeruja||koenige||ABISCHAI|H0052|1SA.26.6|
 asael|Asaël|m||zeruja||koenige||ASAEL|H6214G|2SA.2.18|
-david|David|m|isai|||koenige|Jerusalem|DAVID|G1138,H1732|1SA.16.13|Hirtenjunge aus Betlehem, von Samuel gesalbt ([[1SA.16.11-1SA.16.13]]), Sieger über Goliat, dann König in Jerusalem. Gott verheisst ihm ein Königshaus für immer ([[2SA.7.12-2SA.7.16]]). Darum wird Jesus «Sohn Davids» genannt ([[MRK.10.47]]). Die Bibel erzählt auch seine Schuld an Batseba und Urija ([[2SA.11.1-2SA.11.27]]).
+david|David|m|isai|||koenige|Jerusalem|DAVID|G1138,H1732,1SA.18.13,2SA.3.13,2SA.6.13,2SA.9.11,2SA.13.37,1CH.16.37|1SA.16.13|Hirtenjunge aus Betlehem, von Samuel gesalbt ([[1SA.16.11-1SA.16.13]]), Sieger über Goliat, dann König in Jerusalem. Gott verheisst ihm ein Königshaus für immer ([[2SA.7.12-2SA.7.16]]). Darum wird Jesus «Sohn Davids» genannt ([[MRK.10.47]]). Die Bibel erzählt auch seine Schuld an Batseba und Urija ([[2SA.11.1-2SA.11.27]]).
 ahimelech|Ahimelech|m||||koenige|Nobe|AHIMELECH|H0288G|1SA.21.1|
 kisch|Kisch|m||||koenige||KISCH|G2797,H7027G|1SA.9.1|
-saul|Saul|m|kisch|||koenige|Gibea|SAUL|G4549H,H7586G|1SA.9.2|
-jonatan|Jonatan|m|saul|||koenige||JONATAN|H3129N,H3083H|1SA.13.2|
+saul|Saul|m|kisch|||koenige|Gibea|SAUL|G4549H,H7586G,1SA.15.27|1SA.9.2|
+jonatan|Jonatan|m|saul|||koenige||JONATAN|H3129N,H3083H,1SA.20.36|1SA.13.2|
 malkischua|Malkischua|m|saul|||koenige|||H4444|1SA.14.49|Sohn Sauls. Er fällt mit seinem Vater und zwei Brüdern auf dem Gilboa ([[1SA.31.1-1SA.31.6]]).
 jischwi|Jischwi|m|saul|||koenige|||H3440H|1SA.14.49|Sohn Sauls, nur in [[1SA.14.49]] genannt. In den anderen Listen von Sauls Söhnen steht an dieser Stelle Abinadab ([[1SA.31.2]], [[1CH.8.33]]). Er könnte derselbe sein wie Abinadab oder wie Isch-Boschet ([[2SA.2.8]]); der Text sagt es nicht.
 abinadab2|Abinadab|m|saul|||koenige|||H0041H|1SA.31.2|Sohn Sauls. Er fällt mit seinem Vater und zwei Brüdern auf dem Gilboa ([[1SA.31.1-1SA.31.6]]). Nicht der Bruder Davids. Er könnte derselbe sein wie Jischwi ([[1SA.14.49]]).
@@ -130,7 +130,7 @@ tamar2|Tamar|w|david|maacha||koenige|Jerusalem|TAMAR-DAVIDS-TOCHTER|H8559H|2SA.1
 tamar3|Tamar|w|absalom|||koenige||TAMAR-ABSALOMS-TOCHTER|H8559I|2SA.14.27|
 adonija|Adonija|m|david|haggit||koenige|Jerusalem|ADONIJA|H0138G|2SA.3.4|
 natan|Natan|m|david|batseba||koenige|Jerusalem||G3481,H5416G|2SA.5.14|Sohn Davids. Über ihn führt Lukas die Linie zu Jesus. Nicht der Prophet Natan.
-salomo|Salomo|m|david|batseba||koenige|Jerusalem|SALOMO|G4672G,H8010,2CH.1.7-2CH.1.12,2CH.3.1-2CH.4.22,2CH.6.1-2CH.6.42,2CH.7.12-2CH.7.22,2CH.8.2-2CH.8.6,H3041|2SA.12.24|Sohn Davids und Batsebas, berühmt für Weisheit und Pracht ([[1KI.10.4-1KI.10.7]]). Er baut den Tempel in Jerusalem. Nach seinem Tod zerbricht das Reich.
+salomo|Salomo|m|david|batseba||koenige|Jerusalem|SALOMO|G4672G@MAT,H8010,2CH.1.7-2CH.1.12,2CH.3.1-2CH.4.22,2CH.6.1-2CH.6.42,2CH.7.12-2CH.7.22,2CH.8.2-2CH.8.6,H3041,1KI.9.24,1KI.11.23,1KI.11.33,G4672G@LUK,G4672G@ACT.7|2SA.12.24|Sohn Davids und Batsebas, berühmt für Weisheit und Pracht ([[1KI.10.4-1KI.10.7]]). Er baut den Tempel in Jerusalem. Nach seinem Tod zerbricht das Reich.
 natan-prophet|Natan|m||||koenige|Jerusalem|NATAN|H5416H|2SA.7.2|
 zadok2|Zadok|m||||koenige|Jerusalem|ZADOK|H6659G|2SA.8.17|
 arauna|Arauna (Ornan)|m||||koenige|Jerusalem|ORNAN|H0728,H0771|2SA.24.16|Jebusiter, dem die Tenne gehört, die David kauft und auf der er einen Altar baut; dort soll das Haus Gottes stehen ([[2SA.24.16-2SA.24.25]], [[1CH.22.1]]). Im 2. Buch Samuel heisst er Arauna, in der Chronik Ornan ([[1CH.21.15-1CH.21.28]], [[2CH.3.1]]).
@@ -140,7 +140,7 @@ asa|Asa|m|abija|||zwei|Jerusalem|ASA|G0760|1KI.15.9|
 joschafat|Joschafat|m|asa|asuba||zwei|Jerusalem|JOSCHAFAT|G2498|1KI.22.41|
 joram|Joram|m|joschafat|||zwei|Jerusalem|JORAM-JUDA|G2496|2KI.8.16|
 omri|Omri|m||||zwei|Samaria|OMRI||1KI.16.23|
-jerobeam|Jerobeam|m||||zwei|Sichem|JEROBEAM|H3379G|1KI.11.26|Efraimiter, Sohn Nebats und der Witwe Zerua. Salomo setzt ihn über die Lastarbeit des Hauses Josef ([[1KI.11.26-1KI.11.28]]). Der Prophet Ahija gibt ihm zehn von zwölf Stücken seines Mantels als Zeichen für zehn Stämme ([[1KI.11.29-1KI.11.39]]). Nach Salomos Tod macht ihn ganz Israel zum König ([[1KI.12.20]]). Er stellt in Beth-El und in Dan je ein goldenes Kalb auf ([[1KI.12.26-1KI.12.33]]). Von späteren Königen Israels sagt das Buch, sie gingen auf seinem Weg ([[1KI.15.34]], [[1KI.16.19]], [[1KI.16.26]]).
+jerobeam|Jerobeam|m||||zwei|Sichem|JEROBEAM|H3379G,2CH.11.15|1KI.11.26|Efraimiter, Sohn Nebats und der Witwe Zerua. Salomo setzt ihn über die Lastarbeit des Hauses Josef ([[1KI.11.26-1KI.11.28]]). Der Prophet Ahija gibt ihm zehn von zwölf Stücken seines Mantels als Zeichen für zehn Stämme ([[1KI.11.29-1KI.11.39]]). Nach Salomos Tod macht ihn ganz Israel zum König ([[1KI.12.20]]). Er stellt in Beth-El und in Dan je ein goldenes Kalb auf ([[1KI.12.26-1KI.12.33]]). Von späteren Königen Israels sagt das Buch, sie gingen auf seinem Weg ([[1KI.15.34]], [[1KI.16.19]], [[1KI.16.26]]).
 ahab|Ahab|m|omri|||zwei|Samaria|AHAB||1KI.16.29|
 isebel|Isebel|w|||ahab|zwei|Samaria|ISEBEL||1KI.16.31|
 atalja|Atalja|w|ahab||joram|zwei|Jerusalem|ATALJA||2KI.11.1|
@@ -155,9 +155,9 @@ manasse2|Manasse|m|hiskija|hefziba||zwei|Jerusalem|MANASSE|G3128H,H4519H|2KI.21.
 amon|Amon|m|manasse2|meschullemet||zwei|Jerusalem|AMON-JUDA|G0301H|2KI.21.19|
 joschija|Joschija|m|amon|jedida||zwei|Jerusalem|JOSCHIJA|G2502,H2977G,2CH.34.1-2CH.34.8,2CH.34.16-2CH.34.21,2CH.34.24-2CH.34.33,2CH.35.2-2CH.35.4|2KI.22.1|
 joahas|Joahas|m|joschija|hamutal||zwei|Ägypten|JOAHAS-JUDA||2KI.23.31|
-jojakim|Jojakim|m|joschija|sebuda||zwei|Jerusalem|JOJAKIM|H3079,H0471I|2KI.23.34|
-zidkija|Zidkija|m|joschija|hamutal||zwei|Babylon|ZIDKIJA||2KI.24.17|
-jojachin|Jojachin (Jechonja)|m|jojakim|nehuschta||exil|Babylon|JOJACHIN|G2423,H3078,H3204@JER,H3659@JER,JER.22.24-JER.22.30,H3204@1CH,H3204@EST,H3112@EZK|2KI.24.8|
+jojakim|Jojakim|m|joschija|sebuda||zwei|Jerusalem|JOJAKIM|H3079,H0471I,2KI.24.2|2KI.23.34|
+zidkija|Zidkija|m|joschija|hamutal||zwei|Babylon|ZIDKIJA|2KI.25.1,JER.52.4|2KI.24.17|
+jojachin|Jojachin (Jechonja)|m|jojakim|nehuschta||exil|Babylon|JOJACHIN|G2423,H3078,H3204@JER,H3659@JER,JER.22.24-JER.22.30,H3204@1CH,H3204@EST,H3112@EZK,2KI.24.17,2KI.25.29,JER.52.33,2CH.36.10|2KI.24.8|
 schealtiel|Schealtiël|m|jojachin:Mt;neri:Lk|||exil|Babylon||G4528H,G4528G,H7597A,H7597B,H7598@EZR|1CH.3.17|Im Exil geboren. Nach Matthäus Sohn Jechonjas, nach Lukas Sohn Neris.
 serubbabel|Serubbabel|m|schealtiel|||rueckkehr|Jerusalem|SERUBBABEL|G2216H,G2216G,H2216,H2217|HAG.1.1|Statthalter von Juda nach dem Exil, führt den Wiederaufbau des Tempels an. In [[1CH.3.19]] ist sein Vater Pedaja, ein Bruder Schealtiëls.
 abihud|Abihud|m|serubbabel|||zwischen|||G0010|MAT.1.13|Nur bei Matthäus genannt.
@@ -170,7 +170,7 @@ eleasar2|Eleasar|m|eliud|||zwischen|||G1648|MAT.1.15|Nur bei Matthäus genannt.
 mattan|Mattan|m|eleasar2|||zwischen|||G3157|MAT.1.15|Nur bei Matthäus genannt.
 jakob2|Jakob|m|mattan|||zwischen|||G2384G|MAT.1.15|Nach Matthäus Vater Josefs.
 josef2|Josef|m|jakob2:Mt;eli2:Lk|||jesus|Nazaret|JOSEF-NAZARET|G2501G|MAT.1.16|
-maria|Maria|w|||josef2|jesus|Nazaret|MARIA-MUTTER-JESU|G3137G@MAT.1,G3137G@MAT.2,G3137G@MAT.13,G3137G@MRK.6,G3137G@LUK.1,G3137G@LUK.2,G3137G@ACT,JHN.2.1,JHN.2.3,JHN.2.5,JHN.2.12,JHN.19.25-JHN.19.27|LUK.1.27|Eine junge Frau aus Nazaret, der Gabriel die Geburt Jesu ankündigt ([[LUK.1.26-LUK.1.38]]). Sie steht beim Kreuz ([[JHN.19.25]]) und betet nach Ostern mit den Jüngern ([[ACT.1.14]]).
+maria|Maria|w|||josef2|jesus|Nazaret|MARIA-MUTTER-JESU|G3137G@MAT.1,G3137G@MAT.2,G3137G@MAT.13,G3137G@MRK.6,G3137G@LUK.1,G3137G@LUK.2,G3137G@ACT,JHN.2.1,JHN.2.3,JHN.2.5,JHN.2.12,JHN.19.25-JHN.19.27,MAT.2.13,MAT.2.14,MAT.2.20,MAT.2.21,MAT.12.46,MAT.12.47,MRK.3.31,MRK.3.32,LUK.2.33,LUK.2.48,LUK.2.51,LUK.8.19,LUK.8.20,JHN.6.42|LUK.1.27|Eine junge Frau aus Nazaret, der Gabriel die Geburt Jesu ankündigt ([[LUK.1.26-LUK.1.38]]). Sie steht beim Kreuz ([[JHN.19.25]]) und betet nach Ostern mit den Jüngern ([[ACT.1.14]]).
 jesus|Jesus|m|josef2:«wie man meinte»|maria||jesus|Nazaret|JESUS|G2424G,G2424,G5547@ROM,G5547@1CO,G5547@2CO,G5547@GAL,G5547@EPH,G5547@PHP,G5547@COL,G5547@1TH,G5547@2TH,G5547@1TI,G5547@2TI,G5547@TIT,G5547@PHM,G5547@HEB,G5547@JAS,G5547@1PE,G5547@2PE,G5547@1JN,G5547@2JN,G5547@JUD,G5547@REV|MAT.1.16|Geboren in Betlehem, aufgewachsen in Nazaret. Er verkündet das Reich Gottes, heilt und ruft in die Nachfolge. In Jerusalem wird er gekreuzigt; die Evangelien bezeugen, dass er auferstanden ist, und bekennen ihn als Christus und Sohn Gottes ([[MRK.1.1]], [[JHN.20.31]]).
 jakobus3|Jakobus|m|josef2|maria||gemeinden|Jerusalem|JAKOBUS-BRUDER-JESU||MRK.6.3|
 joses|Joses|m|josef2|maria||jesus|Nazaret||G2500G@MRK.6.3,G2501H@MAT.13.55|MRK.6.3|Bruder Jesu. Wie die «Brüder» mit Jesus verwandt sind, wird verschieden gedeutet.
@@ -178,7 +178,7 @@ judas3|Judas|m|josef2|maria||jesus|Nazaret|JUDAS-BRUDER-JAKOBUS||MRK.6.3|
 simon3|Simon|m|josef2|maria||jesus|Nazaret||G4613H|MRK.6.3|Bruder Jesu.
 zacharias|Zacharias|m||||jesus||ZACHARIAS|G2197H|LUK.1.5|
 elisabet|Elisabet|w|||zacharias|jesus||ELISABET|G1665|LUK.1.5|
-taeufer|Johannes der Täufer|m|zacharias|elisabet||jesus|Jordan|JOHANNES-TAEUFER|G2491G|LUK.1.13|Sohn von Zacharias und Elisabet. Er ruft in der Wüste zur Umkehr und tauft im Jordan, auch Jesus ([[MRK.1.4-MRK.1.9]]). Herodes Antipas lässt ihn enthaupten ([[MRK.6.17-MRK.6.29]]). Auch der Geschichtsschreiber Josephus berichtet von ihm.
+taeufer|Johannes der Täufer|m|zacharias|elisabet||jesus|Jordan|JOHANNES-TAEUFER|G2491G,LUK.11.1|LUK.1.13|Sohn von Zacharias und Elisabet. Er ruft in der Wüste zur Umkehr und tauft im Jordan, auch Jesus ([[MRK.1.4-MRK.1.9]]). Herodes Antipas lässt ihn enthaupten ([[MRK.6.17-MRK.6.29]]). Auch der Geschichtsschreiber Josephus berichtet von ihm.
 johannes0|Johannes (Jona)|m||||jesus|Betsaida||G2491K,G0920|JHN.1.42|Vater von Simon Petrus und Andreas. Matthäus nennt ihn Jona ([[MAT.16.17]]).
 petrus|Simon Petrus|m|johannes0|||jesus|Kafarnaum|PETRUS|G4074G,G4613O,G2786,G4826K|MRK.1.16|Fischer am See von Galiläa, eigentlich Simon. Jesus nennt ihn Kephas, griechisch Petrus, «Fels» ([[JHN.1.42]]). Er bekennt Jesus als Christus ([[MRK.8.29]]) und verleugnet ihn dann dreimal ([[MRK.14.66-MRK.14.72]]). Später leitet er die erste Gemeinde mit ([[ACT.2.14]]).
 andreas|Andreas|m|johannes0|||jesus|Betsaida|ANDREAS|G0406|MRK.1.16|
@@ -206,17 +206,17 @@ drusilla|Drusilla|w|agrippa1|||gemeinden|Cäsarea|DRUSILLA||ACT.24.24|
 lois|Lois|w||||gemeinden||LOIS|G3090|2TI.1.5|
 eunike|Eunike|w||lois||gemeinden|Lystra|EUNIKE|G2131,ACT.16.1|2TI.1.5|
 timotheus|Timotheus|m||eunike||gemeinden|Lystra|TIMOTHEUS|G5095|ACT.16.1|
-eli|Eli|m||||richter|Silo|ELI|H5941|1SA.1.3|
+eli|Eli|m||||richter|Silo|ELI|H5941,1SA.3.17,1SA.3.18,1SA.4.18|1SA.1.3|
 hofni|Hofni|m|eli|||richter|Silo||H2652|1SA.1.3|Priester in Schilo wie sein Vater Eli und sein Bruder Pinhas. Der Erzähler nennt beide «niederträchtige Leute» ([[1SA.2.12]]); sie sterben am selben Tag ([[1SA.2.34]], [[1SA.4.11]]).
 pinhas2|Pinhas|m|eli||frau-pinhas|richter|Silo||H6372H@1SA|1SA.1.3|Priester in Schilo wie sein Vater Eli und sein Bruder Hofni, nicht der Enkel Aarons. Beide Brüder sterben am selben Tag ([[1SA.2.34]], [[1SA.4.11]]).
 frau-pinhas|Die Frau von Pinhas|w|||pinhas2|richter|Silo|FRAU-PINHAS||1SA.4.19|
 ikabod|Ikabod|m|pinhas2|frau-pinhas||richter|Silo||H0350|1SA.4.21|Enkel Elis, geboren, als seine Mutter hört, dass die Lade weggenommen ist. Sie sagt dabei: «Die Herrlichkeit ist aus Israel fortgezogen!» ([[1SA.4.19-1SA.4.22]])
 elkana|Elkana|m||||richter|Rama|ELKANA|H0511H|1SA.1.1|
 hanna|Hanna|w|||elkana|richter|Silo|HANNA|H2584|1SA.1.2|
-samuel|Samuel|m|elkana|hanna||richter|Rama|SAMUEL|G4545,H8050G|1SA.1.20|
+samuel|Samuel|m|elkana|hanna||richter|Rama|SAMUEL|G4545,H8050G,1SA.16.9|1SA.1.20|
 manoach|Manoach|m|||frau-manoachs|richter||MANOACH|H4495|JDG.13.2|
 frau-manoachs|Die Frau Manoachs|w|||manoach|richter||FRAU-MANOACHS||JDG.13.2|
-simson|Simson|m|manoach|frau-manoachs||richter||SIMSON|G4546,H8123|JDG.13.24|
+simson|Simson|m|manoach|frau-manoachs||richter||SIMSON|G4546,H8123,JDG.15.19|JDG.13.24|
 amos|Amos|m||||zwei|Thekoa|AMOS|H5986,AMO.7.1-AMO.7.9,AMO.8.1-AMO.8.2,AMO.9.1|AMO.1.1|
 amazja-beth-el|Amazja, der Priester|m||||zwei|Beth-El|AMAZJA|AMO.7.10-AMO.7.17|AMO.7.10|
 hosea|Hosea|m|beeri-hosea|||zwei|Samaria|HOSEA|G5617,H1954J,HOS.1.4,HOS.1.6,HOS.1.9,HOS.3.1-HOS.3.3|HOS.1.1|
@@ -244,7 +244,7 @@ natanael|Natanaël|m||||jesus|Kana|NATANAEL|G3482|JHN.1.45|
 nikodemus|Nikodemus|m||||jesus|Jerusalem|NIKODEMUS|G3530|JHN.3.1|
 magdalena|Maria aus Magdala|w||||jesus||MARIA-MAGDALA|G3137I|JHN.20.1|Aus Magdala am See von Galiläa. Jesus hat sie von schwerer Not befreit ([[LUK.8.2]]). Sie ist beim Kreuz und am Grab und begegnet als Erste dem Auferstandenen ([[JHN.20.11-JHN.20.18]]).
 mariaklopas|Maria, Frau des Klopas|w||||jesus|Jerusalem|MARIA-KLOPAS|G3137K|JHN.19.25|Eine der Frauen beim Kreuz Jesu ([[JHN.19.25]]). Auf Griechisch steht nur ‹die des Klopas›; das kann seine Frau meinen oder seine Tochter. Sie könnte dieselbe sein wie Maria, die Mutter von Jakobus und Joses ([[MRK.15.40]]).
-mariajakobus|Maria, die Mutter von Jakobus und Joses|w||||jesus|Jerusalem|MARIA-MUTTER-JAKOBUS|G3137G@MAT.27,G3137G@MAT.28,G3137G@MRK.15,G3137G@MRK.16,G3137G@LUK.24|MRK.15.40|Sie sieht von fern, wie Jesus gekreuzigt wird, und geht am ersten Tag der Woche mit Maria aus Magdala zum Grab ([[MAT.27.56]], [[MRK.15.40]], [[MRK.16.1]], [[LUK.24.10]]). Sie könnte dieselbe sein wie Maria, die zu Klopas gehört ([[JHN.19.25]]); der Text sagt es nicht.
+mariajakobus|Maria, die Mutter von Jakobus und Joses|w||||jesus|Jerusalem|MARIA-MUTTER-JAKOBUS|G3137G@MAT.27,G3137G@MAT.28,G3137G@MRK.15,G3137G@MRK.16,G3137G@LUK.24|MRK.15.40|Sie sieht von fern, wie Jesus gekreuzigt wird, und geht am ersten Tag der Woche mit Maria aus Magdala zum Grab ([[MAT.27.56]], [[MRK.15.40]], [[MRK.16.1]], [[LUK.24.10]]). Sie könnte dieselbe sein wie Maria, die zu Klopas gehört ([[JHN.19.25]]); der Text sagt es nicht. Auch zwei Brüder von Jesus heissen Jakobus und Joses ([[MRK.6.3]]); ob es ihre Söhne sind, sagt er auch nicht.
 salome|Salome|w||||jesus|Jerusalem|SALOME|G4539|MRK.15.40|
 johanna|Johanna|w||||jesus||JOHANNA|G2489|LUK.8.3|
 susanna|Susanna|w||||jesus||SUSANNA|G4677|LUK.8.3|
@@ -261,11 +261,11 @@ zachaeus|Zachäus|m||||jesus|Jericho||G2195|LUK.19.2|Oberster Zöllner in Jerich
 kleopas|Kleopas|m||||jesus|Emmaus||G2810|LUK.24.18|Einer der beiden Jünger auf dem Weg nach Emmaus ([[LUK.24.18]]). Er könnte derselbe Mann sein wie Klopas, dessen Frau Maria beim Kreuz steht ([[JHN.19.25]]); der Text sagt es nicht.
 theophilus|Theophilus|m||||gemeinden||THEOPHILUS||LUK.1.3|
 augustus|Kaiser Augustus|m||||jesus|Rom||G0828,G2541G@LUK.2.1|LUK.2.1|Erster römischer Kaiser, regierte von 27 v. Chr. bis 14 n. Chr. In seiner Zeit wird Jesus geboren.
-tiberius|Kaiser Tiberius|m||||jesus|Rom||G5086,G2541G@LUK.3.1,G2541J|LUK.3.1|Römischer Kaiser von 14 bis 37 n. Chr., also während Jesus wirkte und gekreuzigt wurde.
+tiberius|Kaiser Tiberius|m||||jesus|Rom||G5086,G2541G@LUK.3.1,G2541J|LUK.3.1|Römischer Kaiser von 14 bis 37 n. Chr., also während Jesus wirkte und gekreuzigt wurde. Mit Namen steht er nur in [[LUK.3.1]]; wo die Evangelien sonst «der Kaiser» sagen ([[MRK.12.14]]), ist er es der Zeit nach.
 quirinius|Quirinius|m||||jesus|||G2958|LUK.2.2|Römischer Statthalter von Syrien. Josephus setzt seine Schätzung ins Jahr 6 n. Chr.; wie das zu Lukas passt, ist umstritten.
-elija|Elija|m||||zwei||ELIJA|G2243,H0452G|1KI.17.1|Prophet im Nordreich, Gegner von König Ahab und Isebel. Auf dem Karmel fordert er die Propheten Baals heraus ([[1KI.18.20-1KI.18.40]]). Viele erwarteten, dass er wiederkommt ([[MAL.4.5]], [[MRK.9.11-MRK.9.13]]).
-elisa|Elischa|m||||zwei||ELISA|G1666,H0477|1KI.19.19|
-naaman|Naaman|m||||zwei|Damaskus|NAAMAN|G3497,H5283I|2KI.5.1|
+elija|Elija|m||||zwei||ELIJA|G2243,H0452G,2KI.1.9|1KI.17.1|Prophet im Nordreich, Gegner von König Ahab und Isebel. Auf dem Karmel fordert er die Propheten Baals heraus ([[1KI.18.20-1KI.18.40]]). Viele erwarteten, dass er wiederkommt ([[MAL.4.5]], [[MRK.9.11-MRK.9.13]]).
+elisa|Elischa|m||||zwei||ELISA|G1666,H0477,2KI.5.16,2KI.6.6|1KI.19.19|
+naaman|Naaman|m||||zwei|Damaskus|NAAMAN|G3497,H5283I,2KI.5.4,2KI.5.16|2KI.5.1|
 jesaja|Jesaja|m||||zwei|Jerusalem|JESAJA|G2268,H3470A|ISA.1.1|
 jeremia|Jeremia|m||||zwei|Jerusalem|JEREMIA|G2408,H3414L|JER.1.1|
 baruch|Baruch|m||||zwei|Jerusalem|BARUCH|H1263J|JER.32.12|
@@ -279,7 +279,7 @@ jona|Jona|m||||zwei|Ninive|JONA|G2495H,H3124|JON.1.1|
 obadja|Obadja|m||||exil||OBADJA|H5662R|OBA.1.1|
 abjatar|Abjatar|m|ahimelech|||koenige|Jerusalem|ABJATAR|H0054|1SA.22.20|
 urija|Urija|m||||koenige|Jerusalem|URIJA|G3774,H0223A|2SA.11.3|
-paulus|Paulus|m||||gemeinden|Tarsus|PAULUS|G3972G,G4569G,G4549G|PHP.1.1|Jüdischer Schriftgelehrter aus Tarsus, zuerst Verfolger der Gemeinden. Nach einer Begegnung mit dem Auferstandenen wird er Apostel ([[ACT.9.1-ACT.9.19]], [[PHP.3.5-PHP.3.7]]). Er gründet Gemeinden in Kleinasien und Griechenland und schreibt ihnen Briefe.
+paulus|Paulus|m||||gemeinden|Tarsus|PAULUS|G3972G,G4569G,G4549G,ACT.23.34,ACT.25.3|PHP.1.1|Jüdischer Schriftgelehrter aus Tarsus, zuerst Verfolger der Gemeinden. Nach einer Begegnung mit dem Auferstandenen wird er Apostel ([[ACT.9.1-ACT.9.19]], [[PHP.3.5-PHP.3.7]]). Er gründet Gemeinden in Kleinasien und Griechenland und schreibt ihnen Briefe.
 titus|Titus|m||||gemeinden|Kreta|TITUS|G5103|TIT.1.4|
 epaphroditus|Epaphroditus|m||||gemeinden|Philippi|EPAPHRODITUS|G1891|PHP.2.25|
 euodia|Euodia|w||||gemeinden|Philippi|EUODIA|G2136|PHP.4.2|
@@ -325,7 +325,7 @@ magd-en-rogel|Die Magd bei En-Rogel|w||||koenige||MAGD-EN-ROGEL||2SA.17.17|
 frau-von-tekoa|Die kluge Frau aus Tekoa|w||||koenige|Thekoa|FRAU-VON-TEKOA||2SA.14.2|
 kinderfrau-mefi-boschets|Die Kinderfrau Mefi-Boschets|w||||koenige||KINDERFRAU-MEFI-BOSCHETS||2SA.4.4|
 abischag|Abischag|w||||koenige|Jerusalem|ABISCHAG||1KI.1.3|
-saba|Königin von Saba|w||||koenige||KOENIGIN-SABA|1KI.10.1-1KI.10.13,2CH.9.1-2CH.9.12,G0938H@MAT.12.42,G0938H@LUK.11.31|1KI.10.1|Sie reist zu Salomo, um seine Weisheit mit Rätselfragen zu prüfen ([[1KI.10.1-1KI.10.13]]). Jesus nennt sie als Vorbild ([[MAT.12.42]]).
+saba|Königin von Saba|w||||koenige||KOENIGIN-SABA|1KI.10.1-1KI.10.10,2CH.9.1-2CH.9.9,G0938H@MAT.12.42,G0938H@LUK.11.31,1KI.10.13,2CH.9.12|1KI.10.1|Sie reist zu Salomo, um seine Weisheit mit Rätselfragen zu prüfen ([[1KI.10.1-1KI.10.13]]). Jesus nennt sie als Vorbild ([[MAT.12.42]]).
 sarepta|Witwe von Sarepta|w||||zwei||WITWE-SAREPTA||1KI.17.9|
 schunem|Frau von Schunem|w||||zwei||SCHUNEMITERIN||2KI.4.8|
 hulda|Hulda|w||||zwei|Jerusalem|HULDA||2KI.22.14|
@@ -333,7 +333,7 @@ ahasveros|Ahasveros|m||||rueckkehr|Susan|AHASVEROS|H0325@EST,H0325@EZR|EST.1.1|
 waschti|Waschti|w|||ahasveros|rueckkehr|Susan|WASCHTI||EST.1.9|
 abihajil-ester|Abihajil|m||||rueckkehr||ABIHAJIL-VATER-ESTERS||EST.2.15|
 mordechai|Mordechai|m||||rueckkehr|Susan|MORDECHAI|H4782H|EST.2.5|
-haman|Haman|m||||rueckkehr|Susan|HAMAN|H2001|EST.3.1|
+haman|Haman|m||||rueckkehr|Susan|HAMAN|H2001,EST.9.25|EST.3.1|
 seresch|Seresch|w|||haman|rueckkehr|Susan|SERESCH||EST.5.10|
 ester|Ester|w|abihajil-ester||ahasveros|rueckkehr|Susan|ESTER|H0635,H1919|EST.2.7|Jüdische Waise, Königin von Persien. Sie wagt sich ungerufen vor den König und rettet ihr Volk ([[EST.4.16]], [[EST.7.1-EST.7.6]]).
 samariterin|Frau am Jakobsbrunnen|w||||jesus||||JHN.4.7|Eine Samaritanerin, die Jesus um Wasser bittet. Aus dem Gespräch wächst Glaube, und sie erzählt der ganzen Stadt von ihm ([[JHN.4.7-JHN.4.42]]).
@@ -347,7 +347,7 @@ priska|Priska|w||||gemeinden||PRISKA||ACT.18.2|
 phoebe|Phöbe|w||||gemeinden||PHOEBE||ROM.16.1|
 junia|Junia|w||||gemeinden|Rom|JUNIA||ROM.16.7|
 # Weitere Menschen auf den Reisen (reisen.txt)
-josua|Josua|m||||auszug|||H3091G,H1954K,G2424I,H3442O@NEH.8.17|EXO.17.9|Diener und Nachfolger von Mose. Er führt das Volk über den Jordan ins Land ([[JOS.1.1-JOS.1.9]]).
+josua|Josua|m||||auszug|||H3091G,H1954K,G2424I,H3442O@NEH.8.17,JOS.10.30,JOS.10.32,JOS.24.23|EXO.17.9|Diener und Nachfolger von Mose. Er führt das Volk über den Jordan ins Land ([[JOS.1.1-JOS.1.9]]).
 achan|Achan|m||||richter||ACHAN|H5912,H5917|JOS.7.1|
 jeschua|Jeschua|m|jozadak|||rueckkehr|Jerusalem|JESCHUA|H3442P,H3091J,H3443,EZR.10.18|HAG.1.1|Sohn Jozadaks, Hohepriester nach dem Exil. Haggai und Sacharja nennen ihn Josua ([[HAG.1.1]], [[ZEC.3.1]]), Esra und Nehemia Jeschua ([[EZR.3.2]], [[NEH.12.26]]).
 artaxerxes|Artaxerxes|m||||rueckkehr|Susan|ARTAXERXES|H0783A,H0783B,EZR.4.17-EZR.4.22,EZR.7.27-EZR.7.28,EZR.8.22|EZR.7.1|
@@ -397,7 +397,7 @@ seeleute|Seeleute auf dem Schiff nach Tarschisch|||||zwei||GRUPPE-SEELEUTE|JON.1
 @Lk serubbabel = ; resa Resa G4488 ; joanan Joanan G2490 ; joda Joda G6043 ; josech Josech G6044 ; semein Semein G4584 ; mattathias2 Mattathias G3161H ; maat Maat G3092 ; naggai Naggai G3477 ; esli Esli G2069 ; naum Naum G3486 ; amos2 Amos G0301G ; mattathias1 Mattathias G3161G ; josef4 Josef G2501J ; jannai Jannai G2388 ; melchi1 Melchi G3197G ; levi4 Levi G3017G ; mattat1 Mattat G3158G ; eli2 Eli G2242 ; josef2 =
 # Könige von Israel und Joscheba aus 2. Könige (2026-12-28).
 joram2|Joram (Israel)|m|ahab|isebel||zwei|Samaria|JORAM-ISRAEL||2KI.3.1|
-jehu|Jehu|m||||zwei|Samaria|JEHU||2KI.9.2|
+jehu|Jehu|m||||zwei|Samaria|JEHU|2KI.9.6,2KI.9.25,2KI.10.15|2KI.9.2|
 joahas2|Joahas (Israel)|m|jehu|||zwei|Samaria|JOAHAS-ISRAEL|H3099H@2KI.14.1|2KI.13.1|
 joasch2|Joasch (Israel)|m|joahas2|||zwei|Samaria|JOASCH-ISRAEL||2KI.13.10|
 jerobeam2|Jerobeam, Sohn des Joasch|m|joasch2|||zwei|Samaria|JEROBEAM-II||2KI.14.23|

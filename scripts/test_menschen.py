@@ -92,6 +92,14 @@ for pid, ref in (("maria", "MAT.27.56"), ("boas", "1KI.7.21")):
     for f in (ab.verse_eigen, ab.pruefe):
         getattr(f, "cache_clear", lambda: None)()
 
+# Ein Name, den nur unsere Übersetzung nennt, und ein Stammvater, dessen Kennung dem Stamm gilt
+namen, alle = ab.verse_eigen()
+echt = ab.verse_eigen
+for pid, ref in (("mose", "EXO.33.18"), ("manasse", "NUM.32.40")):
+    ab.verse_eigen = lambda: (namen, {**alle, pid: set(alle[pid]) - {ref}})
+    ok(f"gemeldet: {pid} fehlt bei {ref}", any(x[0] == ref for x in ab.eingesetzt()))
+ab.verse_eigen = echt
+
 if schlecht:
     sys.exit("\n".join(schlecht[:40]) + f"\nFEHLER: {len(schlecht)} von {gut + len(schlecht)}")
 print(f"PASS: {gut} Prüfungen, {len(N)} Menschen")

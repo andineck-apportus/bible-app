@@ -183,23 +183,29 @@ def wortfolge(D, wer):
     """({Kind: {Vater oder Mutter: [Stelle]}}, {(Mensch, Stelle): Rolle}) aus dem hebräischen Text. Rolle: «ahne» steht in «X, Sohn von Y» auf der Seite
     von Y, «sippe» in «die Söhne von Y», sonst «kopf»."""
     eltern, rolle = collections.defaultdict(lambda: collections.defaultdict(list)), {}
+    direkt = collections.defaultdict(set)   # «X, Sohn von Y» und «dessen Sohn X»: der Text nennt den einen Vater
 
-    def merke(k, v, r):
+    def merke(k, v, r, unmittelbar=False):
         if k != v:
             eltern[k][v].append(r)
+            if unmittelbar:
+                direkt[k].add((v, r))
 
     def setze(u, r, was):
         if rolle.get((u, r)) != "kopf":   # wer irgendwo im Vers selbst genannt ist, bleibt es
             rolle[u, r] = was
-    liste = (None, None)
+    liste, letzter = (None, None), ("", 0, None)   # letzter: der Name am Schluss des Verses davor
     for r in sorted(D.wort, key=lage):
-        b, c, _ = r.split(".")
+        b, c, v = r.split(".")
         if b not in AT:
             for _, _, k in D.wort[r]:
                 for u in wer(r, k)[:1]:
                     setze(u, r, "kopf")
             continue
         L, namen_, zeugt, subjekt = [k for _, _, k in D.wort[r]], [], False, None
+        weiter = D.text["de"].get(r, "").startswith(("des Sohnes", "dessen Sohn")) and letzter[:2] == (f"{b}.{c}", int(v) - 1)
+        if weiter and letzter[2]:   # der Stammbaum läuft über die Versgrenze: «… des Sohnes Schimis, | des Sohnes Jahats»
+            namen_.append((-1, letzter[2]))
         vater = liste[0] if liste[1] == (b, c) else None
         i = 0
         while i < len(L):
@@ -229,7 +235,7 @@ def wortfolge(D, wer):
                     if len(namen_) >= 2 and namen_[-1][0] == i - 1:
                         if vater and vater != namen_[-2][1]:
                             eltern[namen_[-1][1]].pop(vater, None)
-                        merke(namen_[-1][1], namen_[-2][1], r)
+                        merke(namen_[-1][1], namen_[-2][1], r, True)
                     i += 2
                     continue
                 while j < len(L) and L[j] in ("H9009", "H0853", "H0376G"):
@@ -239,8 +245,8 @@ def wortfolge(D, wer):
                     schon = {x for _, x in namen_}
                     y = [x for x in y if x not in schon][:1] or y[:1]
                 if y:
-                    if namen_ and namen_[-1][0] >= i - 1 and i > 0:
-                        merke(namen_[-1][1], y[0], r)
+                    if namen_ and namen_[-1][0] >= i - 1 and (i > 0 or weiter):
+                        merke(namen_[-1][1], y[0], r, True)
                         setze(y[0], r, "ahne")
                     else:
                         vater, zeugt = y[0], False
@@ -255,7 +261,8 @@ def wortfolge(D, wer):
                 subjekt, zeugt, vater = namen_[-1][1], True, None
             i += 1
         liste = (vater, (b, c))
-    return eltern, rolle
+        letzter = (f"{b}.{c}", int(v), namen_[-1][1] if namen_ else None)
+    return eltern, rolle, direkt
 
 
 AT = set("GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM EZK DAN HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL".split())
@@ -289,10 +296,16 @@ def wer_ist(D, refs):
 
 # --- Sätze ---------------------------------------------------------------------------------------------------------------------------------------
 
+# Andere Namen, auch wenn sie ähnlich klingen: kein «auch … geschrieben»
+ANDERE = {frozenset(x.split("/")) for x in "Ebjasaf/Asaf Masch/Meschech Elischua/Elischama Zohar/Serach Usiël/Asarel Schebanja/Schechanja Elihu/Eliab Meremot/Merajot Iddo/Adaja "
+          "Schaul/Joël Usija/Asarja Muppim/Schefufam Haroë/Reaja Jora/Harif Schemaja/Schammua Joses/Josef".split()}
+
+
 def aehnlich(a, b):
-    """Zwei Schreibweisen eines Namens oder zwei Namen? Verglichen werden die Mitlaute."""
+    """Zwei Schreibweisen eines Namens oder zwei Namen? Verglichen werden die Mitlaute und der ganze Name."""
     k = lambda x: re.sub(r"(.)\1+", r"\1", re.sub(r"[aeiouyäöüëïjh' -]", "", x.lower().replace("sch", "S").replace("ch", "K").replace("z", "s").replace("f", "p").replace("g", "k")))
-    return difflib.SequenceMatcher(None, k(a), k(b)).ratio() >= 0.67
+    gleich = lambda x, y: difflib.SequenceMatcher(None, x, y).ratio()
+    return frozenset((a, b)) not in ANDERE and gleich(k(a), k(b)) >= 0.75 and gleich(a.lower(), b.lower()) >= 0.5
 
 
 reihe = lambda L, und: L[0] if len(L) == 1 else f"{', '.join(L[:-1])} {und} {L[-1]}"
@@ -313,80 +326,151 @@ def rufname(x, e, D):
     return n
 
 
-def verwandt(e, D, K, s):
-    """Der Satz zur Familie ohne Punkt, oder ''"""
+def verwandt(e, D, K, s, teile=False):
+    """Der Satz zur Familie ohne Punkt, oder ''. Mit `teile` auch das Zweite: «Vater von Josua, Sohn von Elischama»"""
     w, wert = e["gender"] == "w", lambda i: (rufname(K[i], e, D), K[i]["gender"])
-    und = "und" if s == "de" else "und"
+    und = "und"
     wohl = {"de": "Wahrscheinlich ", "gsw": "Wahrschinlich "}[s]
     eltern = [x for x in (e["father"], e["mother"]) if x]
     if len(eltern) == 2:   # «Judas Frau» hat keinen Namen: dann genügt der Vater
         eltern = [x for x in eltern if " " not in kurzname(K[x[0]]["name"])] or eltern[:1]
-    if eltern:
-        t = f"{'Tochter' if w else 'Sohn' if e['gender'] else 'Kind' if s == 'de' else 'Chind'} " + reihe([mit_von(*wert(i), s) for i, _ in eltern], und)
-        return t if all(x for _, x in eltern) else wohl + t
-    if e["partners"] and (w or not e["children"]):
-        t = f"{'Frau' if w else {'de': 'Mann', 'gsw': 'Maa'}[s]} " + reihe([mit_von(*wert(i), s) for i, _ in e["partners"]], und)
-        return t if all(x for _, x in e["partners"]) else wohl + t
-    if e["children"]:
-        L = [mit_von(*wert(i), s) for i, _ in e["children"]]
+
+    def satz(t, L):
+        return t if all(x for _, x in L) else wohl + t
+
+    def von_eltern():
+        return satz(f"{'Tochter' if w else 'Sohn' if e['gender'] else 'Kind' if s == 'de' else 'Chind'} " + reihe([mit_von(*wert(i), s) for i, _ in eltern], und), eltern)
+
+    def von_kindern(kinder):
+        L = [mit_von(*wert(i), s) for i, _ in kinder]
         if len(L) > 4:
-            L = [*L[:3], {"de": f"{len(L) - 3} weiteren", "gsw": f"{len(L) - 3} wiitere"}[s]]
+            n = len(L) - 3
+            zahl = {"de": "zwei drei vier fünf sechs sieben acht neun zehn elf zwölf", "gsw": "zwei drü vier föif sächs sibe acht nüün zäh elf zwölf"}[s].split()
+            L = [*L[:3], f"{zahl[n - 2] if 2 <= n <= 12 else n} {'weiteren' if s == 'de' else 'wiitere'}"]
         if s == "de":   # «Vater von A, B und C»
             L = ["von " + reihe([x.removeprefix("von ") for x in L], und)]
-        t = f"{({'de': 'Mutter', 'gsw': 'Mueter'} if w else {'de': 'Vater', 'gsw': 'Vatter'} if e['gender'] else {'de': 'Vater oder Mutter', 'gsw': 'Vatter oder Mueter'})[s]} " + reihe(L, und)
-        return t if all(x for _, x in e["children"]) else wohl + t
+        return satz(f"{({'de': 'Mutter', 'gsw': 'Mueter'} if w else {'de': 'Vater', 'gsw': 'Vatter'} if e['gender'] else {'de': 'Vater oder Mutter', 'gsw': 'Vatter oder Mueter'})[s]} " + reihe(L, und), kinder)
+    if eltern:
+        bekannt = [x for x in e["children"] if "tipnr" not in K[x[0]]]   # Kinder mit eigenem Eintrag in der App: an ihnen kennt man ihn
+        if bekannt and not any("tipnr" not in K[x] for x, _ in eltern):
+            return von_kindern(bekannt) + (f", {von_eltern()}" if teile else "")
+        return von_eltern() + (f", {von_kindern(e['children'])}" if teile and e["children"] and e["_rolle"] == "ahne" else "")
+    if e["partners"] and (w or not e["children"]):
+        return satz(f"{'Frau' if w else {'de': 'Mann', 'gsw': 'Maa'}[s]} " + reihe([mit_von(*wert(i), s) for i, _ in e["partners"]], und), e["partners"])
+    if e["children"]:
+        return von_kindern(e["children"])
     if e["siblings"]:
         return f"{({'de': 'Schwester', 'gsw': 'Schwöschter'} if w else {'de': 'Bruder', 'gsw': 'Brüeder'})[s]} " + reihe([mit_von(*wert(i), s) for i, _ in e["siblings"][:3]], und)
     return ""
 
 
 kurzname = lambda n: re.split(r",| in | aus | \(", n)[0]
+STAEMME = re.compile(r"(?<![\wäöü])(Ruben|Simeon|Juda|Issachar|Sebulon|Efraim|Manasse|Benjamin|Dan|Ascher|Gad|Naftali)(?:s|es|’)?(?![\wäöüß])")
+
+
+def stamm(D, e, ref):
+    """Der Stamm, für den er in diesem Vers steht: der letzte, den der Vers vor seinem Namen nennt"""
+    t = D.text["de"].get(ref, "")
+    i = re.search(rf"(?<![\wäöü]){re.escape(e['name'])}", t)
+    L = STAEMME.findall(t[:i.start()] if i else t) or STAEMME.findall(t)
+    return L[-1] if L else ""
 
 
 def stelle_satz(e, D, s):
-    """Was die Stelle sagt, mit Versen; abgestuft danach, ob er dort selbst genannt ist oder nur als Vater, Vorfahr oder Sippe"""
+    """(Was die Stelle sagt, Verse); abgestuft danach, ob er dort selbst genannt ist oder nur als Vater, Vorfahr oder Sippe"""
     i, rolle = e["_zeile"], e["_rolle"]
     verse = [r for r in e["refs"] if D.zeile(r) == i and r not in e["_volk"]][:2]
     if i is None:
-        return ""
+        return "", []
     f = D.stellen[i]
     text = f[3 if s == "de" else 4]
     if text == "-":   # die Zeile belegt nur die Zeit
-        return ""
+        return "", []
+    if "{stamm}" in text:
+        x = stamm(D, e, verse[0]) if rolle == "kopf" else ""
+        text = text.replace("{stamm}", x and {"de": f", für den Stamm {x}", "gsw": f", für de Stamm {x}"}[s])
     if f[1] == "alle" or rolle == "kopf":
-        return f"{text} ({marken(verse)})."
+        return text, verse
     in_liste = text.startswith(("In der Liste", "I de Lischte"))
     if rolle == "sippe":
         t = {"de": "Nach diesem Namen heisst eine Sippe", "gsw": "Nach däm Name heisst e Sippe"}[s]
-    elif e["children"] and not e["father"] and not e["mother"]:   # «Vater von …» steht schon davor
-        t = {"de": "Genannt", "gsw": "Gnännt"}[s]
-        return f"{t} {klein(text)} ({marken(verse)})." if in_liste else f"{t} {'in' if s == 'de' else 'i'} {marken(verse)}."
+    elif e["children"]:   # «Vater von …» steht schon davor
+        return ({"de": "Genannt", "gsw": "Gnännt"}[s] + " " + klein(text), verse) if in_liste else ("", verse)
     else:
         t = {"de": "Als Vater oder Vorfahr genannt", "gsw": "Als Vatter oder Vorfahr gnännt"}[s]
-    return f"{t}{', ' + klein(text) if in_liste else ''} ({marken(verse)})."
+    return f"{t}{', ' + klein(text) if in_liste else ''}", verse
+
+
+def wendung(D, e, s):
+    """Was der Vers gleich nach dem Namen über ihn sagt: «der Anatotiter», «der Vorsteher des halben Bezirks Jerusalem». Nur im ersten Fall und wenn der
+    ganze Ausdruck ihm gilt; Verwandtschaft steht schon davor."""
+    WORT = r"(?:[a-zäöü]+e )?[A-ZÄÖÜ][^\s,.;:«»]*(?: [^,.;:«»]+)?"
+    verwandte = re.compile(r"(Vater|Vatter|Sohn|Söhne|Bruder|Brüeder|Schwester|Schwöschter|Tochter|Frau|Mutter|Mueter|Mann|Maa|Erstgeborene|Erschtgeboreni)\b")
+    for r in e["refs"]:
+        n = re.escape(next((o["name"] for o in e["other"] if r in o["refs"] and not o.get("still")), e["name"]))
+        t, g = D.text["de"].get(r, ""), D.text["gsw"].get(r, "")
+        if len(re.findall(rf"(?<![\wäöü]){n}", t)) != 1:   # zwei Gleichnamige im Vers
+            continue
+        m = re.search(rf"(?<![\wäöü]){n}(?:, der Sohn [^,.;:]+)?, der ({WORT})(?=[,.;:])", t)
+        x = m[1] if m else (m := re.search(rf"(?<![\wäöü]){n}(?:, (?:dem|den) ([A-ZÄÖÜ]\w*iter)|(?:s|es|’), des ([A-ZÄÖÜ]\w*iter)s)(?=[,.;: ])", t)) and (m[1] or m[2])
+        if x and re.fullmatch(r"(Erste|Zweite|Dritte|Vierte|Fünfte|Sechste|Siebte|Achte|Neunte|Zehnte|Anführer)", x):   # sagt allein nichts
+            continue
+        if not x or verwandte.match(x.split(" ")[-1]) or verwandte.match(x) or x.split(" ")[-1][0].islower():
+            continue
+        h = re.search(rf"(?<![\wäöü]){n}(?:,? (?:de|em) Sohn (?:vo|vom|em) [^,.;:]+)?,? (?:de|em) ({WORT})(?=[,.;:])", g)
+        if not h and not re.fullmatch(r"\w+iter", x):
+            continue
+        return (f"der {x}" if s == "de" else f"de {h[1] if h else x}"), r
+    return "", None
 
 
 def text(e, D, K, s):
     L = []
-    v, st = verwandt(e, D, K, s), stelle_satz(e, D, s)
+    v, (st, verse) = verwandt(e, D, K, s, True), stelle_satz(e, D, s)
     z = D.zusatz.get(e["_uid"])
-    if v and not (z and z[0].split()[0] == verwandt(e, D, K, "de").split()[0]):
-        L.append(v + ("." if st or z else f" ({marken(e['refs'][:2])})."))
+    z = z and z[0 if s == "de" else 1]
+    de = stelle_satz(e, D, "de")[0]
+    familie = [kurzname(K[i]["name"]) for i, _ in [x for x in (e["father"], e["mother"]) if x] + e["partners"] + e["children"]]
+    in_zeile = any(re.search(rf"(?<![\wäöü]){re.escape(n)}s?(?![\wäöü])", de) for n in familie)
+    if z and z[0] == "=":   # der Zusatz sagt alles über die Stelle
+        z, st, verse = z[1:], "", []
+    if st and v and in_zeile and de.startswith(("In der Familie", "Unter den Söhnen", "Im Stammbaum")):   # «Sohn von Ismael. Unter den Söhnen Ismaels»
+        st = ""
+    if st and z and de.startswith(("In der Geschichte", "In der Zeit", "In der Familie", "In der Erzählung")):
+        st = ""
+    if v and in_zeile and st and de.startswith(("Einer der", "Eine der")):   # «Einer der zehn Söhne Hamans» sagt es schon
+        v = ""
+    if v and z and z.split()[0] == v.split()[0]:
+        v = ""
+    wo = f" ({marken(verse)})" if verse else ""
+    if v:
+        # Die Stelle, an der es steht, wo der nächste Satz eine andere nennt
+        beleg = None
+        for i in ([x[0] for x in (e["father"], e["mother"]) if x] or [x[0] for x in e["partners"] + e["children"] + e["siblings"]])[:1]:
+            if not nahe(verse, set(K[i]["_alle"])) and (p := nahe(e["refs"], set(K[i]["_alle"]))):
+                beleg = p[0]
+        L.append(v + (f" ([[{beleg}]])" if beleg else "" if st or z or not verse else wo) + ".")
     if z:
-        L.append(z[0 if s == "de" else 1])
-        if not st:
-            L[-1] = L[-1].removesuffix(".") + f" ({marken(e['refs'][:2])})." if "[[" not in L[-1] else L[-1]
+        L.append(z if st or not wo or "[[" in z else z.removesuffix(".") + f"{wo}.")
     if st:
-        L.append(st)
-    if e.get("other"):
-        for o in e["other"]:
-            if o.get("still"):
-                continue
-            m = marken(o["refs"][:2])
-            if aehnlich(e["name"], o["name"]):
-                L.append({"de": f"Auch {o['name']} geschrieben ({m}).", "gsw": f"Au {o['name']} gschribe ({m})."}[s])
-            else:
-                L.append({"de": f"Wohl {'dieselbe' if e['gender'] == 'w' else 'derselbe'} wie {o['name']} ({m}).", "gsw": f"Wohl {'di gliich wie d' if e['gender'] == 'w' else 'de gliich wie de'} {o['name']} ({m})."}[s])
+        L.append(f"{st}{wo}.")
+    if not z:
+        x, r = wendung(D, e, s)
+        if x and wendung(D, e, "de")[0].split()[1] not in de:
+            L.append(f"Im Text: «{x}»" + (f" ([[{r}]])." if r not in verse else "."))
+    auch, wohl = [], []
+    for o in e["other"]:
+        if not o.get("still"):
+            (auch if aehnlich(e["name"], o["name"]) else wohl).append(o)
+    if auch:
+        x = reihe([f"{o['name']} ({marken(o['refs'][:2])})" for o in auch], "und")
+        L.append({"de": f"Auch {x} geschrieben.", "gsw": f"Au {x} gschribe."}[s])
+    if wohl:
+        w = e["gender"] == "w"
+        x = reihe([("" if s == "de" else "d " if w else "de ") + f"{o['name']} ({marken(o['refs'][:2])})" for o in wohl], "und")
+        L.append({"de": f"Wohl {'dieselbe' if w else 'derselbe'} wie {x}.", "gsw": f"Wohl {'di gliich wie' if w else 'de gliich wie'} {x}."}[s])
+    for n, r in e["_anders"]:
+        L.append({"de": f"In [[{r}]] steht {n} als {'ihr' if e['gender'] == 'w' else 'sein'} Vater.", "gsw": f"I [[{r}]] staat de {n} als {'ire' if e['gender'] == 'w' else 'sin'} Vatter."}[s])
     if e["_volk"]:
         m = marken(e["_volk"][:2]).replace(", ", " und ")
         L.append({"de": f"In {m} steht der Name für das Volk oder die Sippe, die nach ihm heisst.", "gsw": f"I {m} staat de Name für s Volk oder d Sippe, wo nach im heisst."}[s])
@@ -398,10 +482,16 @@ def text(e, D, K, s):
         b = reihe([beiname(K[x["id"]], K, s) for x in e["maybe"]], "oder")
         L.append({"de": f"Ob {er} {'dieselbe' if e['gender'] == 'w' else 'derselbe'} ist wie {b}, sagt der Text nicht.",
                   "gsw": f"Öb {er} {'di gliich' if e['gender'] == 'w' else 'de gliich'} isch wie {b}, seit de Text nöd."}[s])
-    if e.get("identity") == "inferred":
-        L.append({"de": "Dass an allen Stellen derselbe Mensch gemeint ist, ist erschlossen.", "gsw": "Das a allne Stelle de gliich Mänsch gmeint isch, isch erschlosse."}[s])
+    if e.get("_weit"):
+        a, b = e["_weit"]
+        L.append({"de": f"Zwischen [[{a}]] und [[{b}]] liegen nach üblicher Datierung rund achtzig Jahre: Gemeint ist wohl eine Sippe, oder zwei Menschen heissen gleich.",
+                  "gsw": f"Zwüsched [[{a}]] und [[{b}]] liged nach üblicher Datierig öppe achzg Jahr: Gmeint isch wohl e Sippe, oder zwei Mänsche heissed gliich."}[s])
+    elif e.get("identity") == "inferred":
+        L.append({"de": "Dass an allen Stellen derselbe Mensch gemeint ist, ist erschlossen.", "gsw": "Dass a allne Stelle de gliich Mänsch gmeint isch, isch erschlosse."}[s])
     if not L:
         L.append({"de": f"Genannt in {marken(e['refs'][:2])}.", "gsw": f"Gnännt i {marken(e['refs'][:2])}."}[s])
+    if not any("[[" in x for x in L):   # jeder Eintrag nennt seine Stelle
+        L[0] = f"{L[0].removesuffix('.')} ({marken(e['refs'][:2])})."
     return " ".join(L)
 
 
@@ -429,7 +519,7 @@ def liste(D):
         fehler.append(f"{u}: kein Vers mit diesem Namen in unserem Urtext; «aus» oder «name» in berichtigt.txt")
         del refs[u]
     wer = wer_ist(D, {u: set(r) for u, r in refs.items()})
-    eltern, rolle = wortfolge(D, wer)
+    eltern, rolle, direkt = wortfolge(D, wer)
     alt = {e["tipnr"]: i for i, e in _json(ZIEL)["persons"].items()} if ZIEL.exists() else {}
     E, kid = {}, {}
     for u, R in refs.items():
@@ -452,6 +542,8 @@ def liste(D):
     def ziel(u):
         """Kennung bei uns oder None"""
         return kid.get(u) or (D.eigen[u][0] if D.eigen.get(u) else u if u in K else None)
+    vers_von, alle_verse = ab.verse_eigen()
+    R_von = lambda i: E[i]["refs"] if i in E else sorted(alle_verse.get(i, ()), key=lage)
     unsicher = []
     for k, e in E.items():
         u = e["_uid"]
@@ -469,6 +561,7 @@ def liste(D):
                 if m in ("?", "a", "d", "f") or v not in D.reg["persons"] or not ziel(v):
                     continue
                 e[feld] = (ziel(v), True)
+                fehler += [f"{k}: {x}; «{art}» in berichtigt.txt" for x in unbelegt(D, u, v, R_von(ziel(v)), e, K[ziel(v)], direkt)]
                 belegt = v in eltern.get(u, {})
                 if not belegt:
                     unsicher.append((art, u, v))
@@ -494,7 +587,6 @@ def liste(D):
             if v:
                 kinder[v[0]].append((k, v[1]))
     # Kinder, die schon bei uns stehen (data/figures/, personen.txt): nur, wo die Wortfolge im Vers es zeigt oder «kind» es mit Stelle sagt
-    vers_von = ab.verse_eigen()[0]
     for u in kid:
         gesagt = {x.lstrip("-"): x[0] != "-" for x in D.regel["kind"].get(u, [""])[0].split(",") if x}
         fehler += [f"berichtigt.txt: kind {u}: {x} gibt es nicht" for x in gesagt if x not in D.P]
@@ -554,6 +646,19 @@ def liste(D):
                 fehler.append(f"berichtigt.txt: vielleicht {u}: {v} ist nicht aufgenommen")
             elif u in kid:
                 E[kid[u]].setdefault("maybe", []).append({"id": ziel(v)})
+    for i, x in K.items():
+        x["_alle"] = R_von(i)
+    for e in E.values():   # ein anderer Vater, den ein Vers nennt: «Ebjasaf, der Sohn Elkanas» neben «Söhne Korachs: … Ebjasaf»
+        da = {v[0] for v in (e["father"], e["mother"]) if v}
+        e["_anders"] = []
+        for v, r in sorted(direkt.get(e["_uid"], ()), key=lambda x: lage(x[1])) if da else ():
+            i = ziel(v)
+            t, x = D.text["de"].get(r, ""), re.escape(kurzname(K[i]["name"])) if i else ""
+            selbst = "|".join(re.escape(n) for n in (e["name"], *(o["name"] for o in e["other"])))
+            if i and i not in da and K[i]["gender"] == "m" and i not in [ziel(y) for y, _ in e["_anders"]] and re.search(
+                    rf"(?<![\wäöü])({selbst})(s|es|’)?, (der|des|dem|den) Sohn(es|s)? {x}|^des Sohnes {x}|dessen Sohn ({selbst})", t):
+                e["_anders"].append((v, r))
+        e["_anders"] = [(kurzname(K[ziel(v)]["name"]), r) for v, r in e["_anders"]]
     for e in E.values():
         e["text"] = {s: text(e, D, K, s) for s in ("de", "gsw")}
         e["title"] = {s: verwandt(e, D, K, s) for s in ("de", "gsw")}
@@ -579,6 +684,30 @@ def liste(D):
     return E, K, fehler, unsicher, eltern, rolle
 
 
+def nahe(R, S):
+    """Die erste Stelle aus R, in deren Nähe (gleiches Kapitel, höchstens drei Verse entfernt) eine aus S liegt, und diese Stelle"""
+    for r in R:
+        b, c, v = r.split(".")
+        for d in (0, -1, 1, -2, 2, -3, 3):
+            if (x := f"{b}.{c}.{int(v) + d}") in S:
+                return r, x
+
+
+def unbelegt(D, u, v, S, e, x, direkt):
+    """Was gegen eine Angabe zu Vater oder Mutter aus TIPNR spricht. TIPNR legt Gleichnamige zusammen und nennt Vorfahren «Vater»; ohne Entscheid von Hand gilt
+    eine Angabe nur, wenn beide nahe beieinander stehen, der Text keinen anderen Vater nennt und nicht nur von Nachkommen spricht."""
+    orte = [(r, y) for r in e["refs"] if (p := nahe([r], set(S))) for y in [p[1]]]
+    if not orte:
+        yield f"{v} steht nie in der Nähe"
+        return
+    anders = {(w, r) for w, r in direkt.get(u, ()) if D.reg["persons"].get(w, D.neu.get(w, {})).get("gender") == x["gender"]}
+    if anders and v not in {w for w, _ in anders}:
+        yield f"laut Wortfolge Kind von {sorted(anders)}, in TIPNR von {v}"
+    n = re.escape(kurzname(x["name"]))
+    if all(re.search(rf"Nachkommen\b[^.;:]{{0,40}}{n}", D.text["de"].get(y, "")) and not re.search(r"\b(Sohn|Sohnes|Söhne|Söhnen|zeugte|gebar)\b", D.text["de"].get(y, "") + D.text["de"].get(r, "")) for r, y in orte):
+        yield f"der Text sagt nur «Nachkommen» ({orte[0][1]})"
+
+
 # Die Listen der ersten Heimkehrer und die der Zeit Esras und Nehemias liegen rund achtzig Jahre auseinander: gleicher Name, aber kaum derselbe Mensch
 FRUEH = "EZR.1.1-EZR.6.22,NEH.7.6-NEH.7.73,NEH.12.1-NEH.12.9"
 SPAET = "EZR.7.1-EZR.10.44,NEH.1.1-NEH.7.5,NEH.8.1-NEH.11.36,NEH.12.27-NEH.13.31"
@@ -596,7 +725,9 @@ def derselbe(D, e, R, E, nachbar):
         orte.append((r, was, nah(9) & verwandte, nah(1)))
     if len(orte) < 2 or all(w != "kopf" for _, w, *_ in orte):
         return True
-    if any(trifft(r, FRUEH) for r, w, *_ in orte if w == "kopf") and any(trifft(r, SPAET) for r, w, *_ in orte if w == "kopf"):
+    frueh, spaet = ([r for r, w, *_ in orte if w == "kopf" and trifft(r, x)] for x in (FRUEH, SPAET))
+    if frueh and spaet:
+        e["_weit"] = (frueh[0], spaet[0])
         return False
     gleich = lambda a, b: a[0].rsplit(".", 1)[0] == b[0].rsplit(".", 1)[0] or a[2] & b[2] or len(a[3] & b[3]) >= 2
     offen, da = orte[1:], orte[:1]

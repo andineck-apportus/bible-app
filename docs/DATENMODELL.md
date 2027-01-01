@@ -151,6 +151,8 @@ Seit v0.6 sind die Typnamen kanonisch in `snake_case` (`study`, `text_unit`); da
 - «Christus» ohne «Jesus» ist in den Evangelien und der Apostelgeschichte ein Titel und keine Nennung; in den Briefen und der Offenbarung steht es für Jesus.
 - Setzt TIPNR zwei Menschen gleich und der Text sagt es nicht, bleiben es bei uns zwei, und beide Einträge nennen die Stelle und sagen, dass es derselbe sein könnte.
 
+- **Steht in unserem Vers ein Name, gehört er dort jemandem.** Zwei Fälle findet die Kennung nicht, darum sucht die Prüfung sie im hochdeutschen Text: Der Urtext hat nur «er», unsere Übersetzung nennt den Namen («Da sagte Mose», [[EXO.33.18]]); oder die Kennung gilt dem Stamm, gemeint ist der Stammvater («Machir, der Sohn Manasses», [[NUM.32.40]]). Solche Verse stehen von Hand beim Menschen. Ist es ein Ort oder ein gewöhnliches Wort, steht es als `eingesetzt` mit Grund in `abweichungen.txt`.
+
 TIPNR ist eine Gegenprobe, keine Vorlage: Wo der Bibeltext etwas anderes sagt, gilt der Text.
 
 ### Alle namentlich genannten Menschen (Auftrag Andi Neck 2027-01-01)
@@ -162,9 +164,10 @@ Wer mit Namen genannt ist und weder in `data/figures/` noch in `personen.txt` st
 **Regeln:**
 - **Name** aus unserer Übersetzung, über die Wortzuordnung des Namens im Vers, nie aus dem Englischen. Heisst jemand an zwei Stellen verschieden (Zohar und Serach), stehen beide da.
 - **Stellen:** nur Verse, in denen der Name in unserem Lesetext steht. Umgekehrt gehört jeder Personenname im Urtext in jedem Vers jemandem; Ausnahmen (Länder, Völker, Titel) stehen mit Grund in `berichtigt.txt`.
-- **Verwandtschaft:** «Vorfahr» in TIPNR ist kein Vater und wird nicht übernommen, ebenso wenig «Gründer» und Angaben mit «?». Was die Wortfolge im hebräischen Vers nicht zeigt, ist von Hand gelesen. Beziehungen stimmen in beide Richtungen.
-- **Beschreibung** nach festen Regeln: Verwandtschaft, dann Art der Liste oder Erzählung mit Stelle (`stellen.txt`). Nichts aus den Beschreibungen von TIPNR.
-- **Zeit** nur, wenn der Mensch an der Stelle selbst auftritt. Wer bloss als Vater oder Vorfahr genannt ist, hat keine.
+- **Verwandtschaft:** «Vorfahr» in TIPNR ist kein Vater und wird nicht übernommen, ebenso wenig «Gründer» und Angaben mit «?». Was die Wortfolge im hebräischen Vers nicht zeigt, ist von Hand gelesen. Beziehungen stimmen in beide Richtungen. Einen Vater oder eine Mutter aus TIPNR übernimmt das Werkzeug nur, wenn sie in der Nähe des Kindes genannt sind (gleiches Kapitel, höchstens drei Verse entfernt), der Vers keinen anderen Vater nennt («X, Sohn von Y») und nicht bloss «Nachkommen» sagt; sonst verlangt es einen Entscheid von Hand (`vater` in `berichtigt.txt`). Nennt eine zweite Stelle einen anderen Vater, sagt der Eintrag beides.
+- **Derselbe Mensch, anderer Name:** Ist es nur eine andere Schreibweise (Mitlaute zu drei Vierteln, Buchstaben zur Hälfte gleich), steht «Auch … geschrieben», sonst «Wohl derselbe wie …».
+- **Beschreibung** nach festen Regeln: Verwandtschaft, dann Art der Liste oder Erzählung mit Stelle (`stellen.txt`), dann was der Vers gleich nach dem Namen sagt («Im Text: «der Anatotiter»»). Wer in einer Liste nur als Vater oder Vorfahr steht, ist so bezeichnet. Was eine Liste nicht sagt, aber im Vers steht, ergänzt `zusatz`; beginnt er mit «=», ersetzt er den Satz zur Liste. Nichts aus den Beschreibungen von TIPNR.
+- **Zeit** nur, wenn der Mensch an der Stelle selbst auftritt. Wer bloss als Vater oder Vorfahr genannt ist, hat keine. Steht ein Name bei den ersten Heimkehrern und wieder bei Esra oder Nehemia, liegen rund achtzig Jahre dazwischen: Der Eintrag sagt das.
 - **Gleichnamige** bleiben getrennt. Die App nennt sie unter «Nicht zu verwechseln mit» und sagt, dass der Text oft offen lässt, ob zwei derselbe sind.
 
 Berichtigungen stehen mit Grund in `scripts/authoring/menschen_daten/berichtigt.txt`, nie in der erzeugten Liste. `python3 scripts/authoring/menschen.py` schreibt sie neu, `--check` vergleicht, `--zeige NAME` zeigt einen Eintrag. `python3 scripts/test_menschen.py` prüft die Liste und baut Fehler ein, die gemeldet werden müssen. Fachlich ist die Liste nicht geprüft.
