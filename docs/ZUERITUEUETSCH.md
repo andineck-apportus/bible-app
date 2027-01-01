@@ -362,10 +362,41 @@ Prüfung: Sätze mit vorangestelltem, durch Kommas abgetrenntem Satzglied oder m
 
 ## 4 Übersetzen
 
+### Lesefluss zuerst (Entscheid Andi Neck 2027-01-01, `PROC-MUNDART@3.0`)
+
+**Im Züritüütsch geht der Lesefluss vor der Wörtlichkeit.** Das Hochdeutsche bleibt nahe am Wortlaut; die Mundart sagt dasselbe so, wie man es
+hier sagt. Was man beim ersten Hören nicht versteht, ist nicht fertig übersetzt. Dass die Mundart dadurch weiter vom Wortlaut weg ist, ist
+gewollt: Wer ihn sucht, findet ihn im Hochdeutschen und in der Wortzuordnung.
+
+1. Den ganzen Abschnitt im Urtext verstehen, nicht Vers für Vers übertragen.
+2. Überlegen, wie man es jemandem mündlich sagen würde, und das aufschreiben.
+3. Erst danach mit dem Urtext vergleichen: Ist alles da, ist nichts dazugekommen?
+
+| Frei | Fest |
+|---|---|
+| Satzbau und Reihenfolge im Vers, Sätze teilen oder verbinden | wer handelt, wer zu wem spricht, Zeitstufe, Satzart |
+| Bindewörter («aber», «und», «dänn»): nur, wo man sie auch sagen würde | der Gedankengang: Grund, Folge und Gegensatz bleiben erkennbar |
+| Hauptwort wird Verb («sini Bewährig» → «wien er sich bewährt hät») | nichts Wesentliches weglassen, nichts dazudeuten |
+| Redewendungen des Urtexts, die hier niemand braucht («i sine Auge») | Bilder, die man versteht, und die Leitwörter eines Buchs |
+| | Offenes bleibt offen |
+
+Versteht man ein Bild oder einen Begriff in der Mundart nicht, steht der Sinn im Text und der Wortlaut im Entscheid beim Vers.
+
+| Stelle | vorher | nach dieser Regel |
+|---|---|---|
+| [[PHP.2.22]] | Ir känned aber sini Bewährig: dass er wien es Chind em Vatter mit mir für s Evangelium dient hät. | Ir wüssed aber, wien er sich bewährt hät: Er hät mit mir zäme für s Evangelium dienet, wien es Chind sim Vatter. |
+| [[LUK.18.9]] | Er hät aber au es paar das Gliichnis verzellt, wo vo sich überzüügt gsii sind, … | Es hät es paar Lüüt ghaa, wo vo sich sälber überzüügt gsii sind, … Dene hät er au das Gliichnis verzellt: |
+
+Grundlage: Blindvergleich von 22 Abschnitten ([MUNDARTPRUEFUNG-2027-01.md](MUNDARTPRUEFUNG-2027-01.md)) und das Urteil von Andi über zehn
+Stellen daraus. Die bisherigen Texte gelten weiter, bis ein Buch nach dieser Regel neu gefasst ist.
+
+### Weitere Regeln
+
 - Immer aus dem Urtext (AGENTS.md); die hochdeutsche Fassung ist nur Kontrolle. Mundart-Satzbau statt
   hochdeutschem Satzbau: Perfekt statt Präteritum, `wo` statt Relativpronomen, Nebensätze nicht verschachteln,
   lieber zwei Sätze.
-- Gleich bleibt: Bedeutung, Personen, Zeitstufe (Vergangenheit bleibt Vergangenheit), Satzart, Wortzuordnung.
+- Gleich bleibt: Bedeutung, Personen, Zeitstufe (Vergangenheit bleibt Vergangenheit), Satzart. Jedes Wort des Urtexts bleibt zugeordnet,
+  auch wenn es in der Mundart in einer Wendung aufgeht.
 - Erzählt wird im Perfekt. Das erzählende Präsens des Griechischen («er seit zu ine») bleibt in der Regel Präsens; Perfekt, wo das
   Präsens den Lesefluss stört. Direkte Rede wie gesprochen.
 

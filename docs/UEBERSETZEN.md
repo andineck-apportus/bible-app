@@ -122,10 +122,11 @@ Aufträge werden nicht von Hand angepasst. Ist etwas falsch oder fehlt etwas, wi
 Sie fassen zusammen, wie die zwölf ersten Bücher übersetzt sind. Abweichen darf ein Buch nur mit Begründung in seiner `buch.json` oder ein Vers mit einem Entscheid.
 
 **Übersetzungsart**
-- Wörtlich orientiert in verständlichem, heutigem Deutsch: Satzbau, Bilder und Wiederholungen des Urtexts bleiben sichtbar, soweit das Deutsche es trägt.
+- Hochdeutsch: wörtlich orientiert in verständlichem, heutigem Deutsch. Satzbau, Bilder und Wiederholungen des Urtexts bleiben sichtbar, soweit das Deutsche es trägt.
+- Züritüütsch: **Lesefluss zuerst** (Entscheid Andi Neck 2027-01-01). Zuerst so, wie man es jemandem mündlich sagen würde, dann gegen den Urtext geprüft; was frei und was fest ist, steht in [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Abschnitt 4.
 - Wirkt eine wörtliche Wendung heute gegen ihren Sinn, steht der Sinn im Text und der Wortlaut im Entscheid.
 - Leitwörter eines Buchs bekommen möglichst überall dieselbe Wiedergabe.
-- Zeitform und Satzart bleiben. Erzählt wird im Deutschen im Präteritum; die Mundart erzählt im Perfekt. Das erzählende Präsens des Griechischen bleibt in beiden Sprachen Präsens.
+- Zeitform und Satzart bleiben. Erzählt wird im Deutschen im Präteritum; die Mundart erzählt im Perfekt. Das erzählende Präsens des Griechischen bleibt Präsens, in der Mundart nur, solange es den Lesefluss nicht stört.
 - Was der Text offenlässt, bleibt offen. Ergänzt wird nur, was die Sprache verlangt; Ergänzungen bleiben ohne Zuordnung.
 - Fehlt im Grundtext erkennbar ein Name oder eine Zahl, bleibt die Lücke sichtbar: Im Lesetext steht «…», der Entscheid sagt, was fehlt und was andere Textzeugen haben ([[1SA.13.1]], [[NEH.12.17]]). Nie einen Namen oder eine Zahl aus Vermutung einsetzen.
 
