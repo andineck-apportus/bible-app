@@ -182,7 +182,9 @@ def write(path, rec, change_de="Inhalt überarbeitet"):
         rec["revision_log"] = old.get("revision_log", []) + [{
             "date": os.environ.get("BIBLE_REVISION_DATE") or datetime.date.today().isoformat(),
             "change_de": os.environ.get("BIBLE_REVISION_REASON") or change_de, "previous": prev}]
-        rec["knowledge"] = old.get("knowledge", rec.get("knowledge"))
+        wissen = old.get("knowledge", rec.get("knowledge"))
+        if wissen is not None:   # Datensätze ohne das Feld bekommen kein leeres
+            rec["knowledge"] = wissen
     neu = path.with_name(f".{path.name}.{os.getpid()}")   # unteilbar ersetzen: andere Bearbeiter lesen denselben Ordner
     neu.write_text(json.dumps(rec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     os.replace(neu, path)
