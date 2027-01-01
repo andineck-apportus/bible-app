@@ -511,7 +511,7 @@ DEC_GSW = [
   "verzellt."),
  ("JON.4.11", "hundertzwänzgtuusig", "adapted", "שְׁתֵּים עֶשְׂרֵה רִבּוֹ", "zwölf Zäätuusigi", None, "רִבּוֹ isch e Zäätuusig."),
  ("JON.4.11", "chönd underscheide", "interpretive", "לֹא יָדַע בֵּין", "nöd wüsse zwüsche", None,
-  "D Wändig cha chliini Chind meine, wo rächts und links no nöd underscheided; oder alli Iiwoner, wo d Wiisig vo Gott nöd känned und drum "
+  "D Wändig cha chliini Chind meine, wo rächts und links nonig underscheided; oder alli Iiwoner, wo d Wiisig vo Gott nöd känned und drum "
   "Rächt und Unrächt nöd chönd underscheide. Beides wird verträtte."),
  ("JON.4.11", "Veh", "literal", "בְהֵמָה", None, None,
   "S Buech hört mit «vill Veh» uuf: S Mitleid vo Gott schliesst au d Tier ii (vgl. [[JON.3.7]], [[PSA.36.6]])."),

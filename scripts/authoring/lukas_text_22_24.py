@@ -270,7 +270,7 @@ GSW = {
  # ------------------------------------------------------------ Kapitel 22
  "LUK.22.1": "[S Fäscht]{3,4} [vo de ungsüürete Brot]{5,6}, [wo]{7} [me]{8} [Passa]{9} [seit]{8}, [isch]{1} [aber]{2} [nöcher choo]{1}.",
  "LUK.22.2": "Und{1} [d Hoheprieschter]{3,4} und{5} [d Schriftglehrte]{6,7} [händ gsuecht]{2}, [wie]{8,9} [si]{10} [en]{11} [chönnted us em Wäg rume]{10}; [dänn]{13} [si händ]{12} [vor em Volk]{14,15} [Angscht ghaa]{12}.",
- "LUK.22.3": "[Dänn]{2} [isch]{1} [de Satan]{3} [in]{4} [de Judas]{5} [gfahre]{1}, [wo me]{6} [Iskariot]{8} [gseit hät]{7} [und wo]{9} [zum]{10,11} [Chreis]{12} [vo de Zwölf]{13,14} [ghört hät]{9}.",
+ "LUK.22.3": "[Dänn]{2} [isch]{1} [de Satan]{3} [i]{4} [de Judas]{5} [gfahre]{1}, [wo me]{6} [Iskariot]{8} [gseit hät]{7} [und wo]{9} [zum]{10,11} [Chreis]{12} [vo de Zwölf]{13,14} [ghört hät]{9}.",
  "LUK.22.4": "Und{1} [er isch gange]{2} und [hät]{3} [mit de]{4} [Hoheprieschter]{5} und{6} [Hauptlüüt]{7} [bsproche]{3}, [wien]{8,9} [er]{11} [en]{12} [ine]{10} [chönnt uslifere]{11}.",
  "LUK.22.5": "Und{1} [si händ sich gfröit]{2} und{3} [sind überiichoo]{4}, [ihm]{5} [Silber]{6} [z gää]{7}.",
  "LUK.22.6": "Und{1} [er hät iigwilliget]{2} und{3} [hät]{4} [e gueti Glägeheit]{5} [gsuecht]{4}, [zum]{6} [en]{8} [ine]{11} [uszlifere]{7}, [ohni dass]{9} [d Mängi]{10} [debii isch]{9}.",
@@ -427,7 +427,7 @@ GSW = {
  "LUK.24.29": "Und{1} [si händ]{2} [en]{3} [drängt]{2} [und gseit]{4}: «[Bliib]{5} [bi]{6} [öis]{7}, [dänn]{8} [es gaat]{11} [gäge]{9} [Abig]{10}, und{12} [de Tag]{15,16} [hät sich]{13} [scho]{14} [gneigt]{13}!» Und{17} [er isch ine gange]{18}, [zum]{19} [bi]{21} [ine]{22} [z bliibe]{20}.",
  "LUK.24.30": "Und{1} [won]{3,4} [er]{6} [mit]{7} [ine]{8} [am Tisch gläge isch]{5}, [hät er]{9} [s Brot]{10,11} [gnoo]{9}, [de Lobpriis gsproche]{12}, [s broche]{14} und{13} [ine]{16} [gää]{15}. ~2(ἐγένετο «es isch gsii»: Erzählformle innerhalb vom Abschnitt; nöd eigens widergää)",
  "LUK.24.31": "[Dänn]{2} [sind]{3} [ine]{1} [d Auge]{4,5} [ufgange]{3}, und{6} [si händ]{7} [en]{8} [erchännt]{7}; und{9} [er]{10} [isch]{12} [für]{13} [si]{14} [unsichtbar]{11} [worde]{12}.",
- "LUK.24.32": "Und{1} [si händ]{2} [zunenand]{3,4} [gseit]{2}: «[Hät]{9,10} [nöd]{5} [öises]{6,8} [Herz]{7} [i]{11} [öis]{12} [brännt]{9,10}, [won]{13} [er]{14} [uf]{16} [em Wäg]{17,18} [mit öis]{15} [gredt hät]{14}, [won]{19} [er]{20} [öis]{21} [d Schrifte]{22,23} [ufgschlosse hät]{20}?»",
+ "LUK.24.32": "Und{1} [si händ]{2} [zunenand]{3,4} [gseit]{2}: «[Hät]{9,10} [nöd]{5} [öises]{6,8} [Herz]{7} [in]{11} [öis]{12} [brännt]{9,10}, [won]{13} [er]{14} [uf]{16} [em Wäg]{17,18} [mit öis]{15} [gredt hät]{14}, [won]{19} [er]{20} [öis]{21} [d Schrifte]{22,23} [ufgschlosse hät]{20}?»",
  "LUK.24.33": "Und{1} [si sind]{2} [no i de gliiche]{3,4} [Stund]{5} [ufbroche]{2} und [sind]{6} [uf]{7} [Jerusalem]{8} [zruggchehrt]{6}. Und{9} [si händ]{10} [d Elf]{12,13} und{14} [iri Gfährte]{15-17} [versammlet]{11} [aatroffe]{10},",
  "LUK.24.34": "[wo gseit händ]{1}: «[De Herr]{5,6} [isch]{4} [würkli]{3} [uferweckt worde]{4} und{7} [isch]{8} [em Simon]{9} [erschine]{8}!» ~2(ὅτι leitet di direkt Red ii)",
  "LUK.24.35": "Und{1} [si]{2} [händ verzellt]{3}, [was]{4} [uf]{5} [em Wäg]{6,7} gscheh isch, und{8} [wie]{9} [si]{11} en [erchännt händ]{10} [bim]{12,13} [Bräche]{14} [vom Brot]{15,16}.",
@@ -618,7 +618,7 @@ DEC_DE = [
 DEC_GSW = [
  ('LUK.22.5', 'Silber', 'literal', 'ἀργύριον', None, ['Gäld'], 'ἀργύριον «Silber», Gäld i Silbermünze; wie [[MRK.14.11]]; d Summe nännt nu de Matthäus ([[MAT.26.15]]). ἀργύριον einheitlich: Einzahl «Silber», Mehrzahl ἀργύρια «Silberstück» ([[MAT.26.15]]). Damalige Münzname im Text, de Wärt i de Erklärig (Entscheid Andi Neck 2026-10-26).'),
  ("LUK.22.1", "S Fäscht vo de ungsüürete Brot", "adapted", "ἡ ἑορτὴ τῶν ἀζύμων", "s Fäscht vo de Ungsüürete", None, "Name vom sibetägige Fäscht, wo as Passa aaschlüsst ([[LEV.23.5]]–[[LEV.23.6]]); de Lukas setzt beides gliich."),
- ("LUK.22.3", "isch de Satan in de Judas gfahre", "literal", "Εἰσῆλθεν δὲ Σατανᾶς εἰς Ἰούδαν", None, None, "Vgl. [[LUK.4.13]] und [[JHN.13.27]]."),
+ ("LUK.22.3", "isch de Satan i de Judas gfahre", "literal", "Εἰσῆλθεν δὲ Σατανᾶς εἰς Ἰούδαν", None, None, "Vgl. [[LUK.4.13]] und [[JHN.13.27]]."),
  ("LUK.22.4", "Hauptlüüt", "interpretive", "στρατηγοῖς", None, ["Kommandante vo de Tempelwach"], "Wohl d Kommandante vo de Tempelwach ([[LUK.22.52]])."),
  ("LUK.22.4", "uslifere", "literal", "παραδῷ", None, ["verrate"], "παραδίδωμι heisst «übergää, uslifere» und isch überall eso widergää ([[LUK.22.48]], [[LUK.23.25]], [[LUK.24.7]], [[LUK.24.20]])."),
  ("LUK.22.8", "s Passamahl", "interpretive", "τὸ πάσχα", "s Passa", None, "πάσχα isch s Fäscht, s Mahl und s Lamm; da s Mahl."),
@@ -655,7 +655,7 @@ DEC_GSW = [
  ("LUK.23.41", "Und bi öis gscheht s zwar zrächt", "adapted", "καὶ ἡμεῖς μὲν δικαίως", "Und mir zwar zrächt", None, None),
  ("LUK.23.42", "mit dinere Chönigsherrschaft", "interpretive", "ἐν τῇ βασιλείᾳ σου", "i dinere Chönigsherrschaft", ["i dis Riich"], "WH und NA28 läsed εἰς τὴν βασιλείαν «i dis Riich» (lueg d Alternative)."),
  ("LUK.23.43", "Hüt bisch du", "interpretive", "σήμερον", None, ["Ich säge dir hüt: Du bisch"], "D Handschrifte händ kei Satzzeiche; fascht alli beziehnd σήμερον uf das, wo nachechunnt."),
- ("LUK.23.45", "wil d Sunne ire Schii verlore hät", "interpretive", "τοῦ ἡλίου ἐκλιπόντος", "wo d Sunne usbliben isch", ["wil sich d Sunne verfinschteret hät"], "ἐκλείπω heisst «usbliibe, ufhöre». Lueg d Alternative."),
+ ("LUK.23.45", "wil d Sunne ire Schii verlore hät", "interpretive", "τοῦ ἡλίου ἐκλιπόντος", "wo d Sunne usbliben isch", ["wil sich d Sunne verdunklet hät"], "ἐκλείπω heisst «usbliibe, ufhöre». Lueg d Alternative."),
  ("LUK.23.46", "isch er gstorbe", "adapted", "ἐξέπνευσεν", "hät er usghuucht", None, None),
  ("LUK.23.47", "grächt", "interpretive", "δίκαιος", None, ["unschuldig"], None),
  ("LUK.23.54", "Rüschttag", "literal", "ἡμέρα παρασκευῆς", "Tag vo de Vorbereitig", ["Friitig"], None),
@@ -768,10 +768,10 @@ ALTS = [
   ["D Fassige setzed verschideni Vorstellige voruus: s Choo vo Jesus als Chönig oder s Iigaa i d Herrlichkeit (vgl. [[LUK.24.26]]).",
    AUTO_G + " läsed 01, 02, 04 und 032 R1, 03 und 𝔓75 R2; 05 hät en eigeni Fassig."]),
  ("VAR-SBLGNTAPP-LUK-023-045-01:R2", "LUK.23.45", "weil die Sonne ihren Schein verlor. Der Vorhang des Tempels aber riss", "und die Sonne verfinsterte sich, und der Vorhang des Tempels riss",
-  "wil d Sunne ire Schii verlore hät. De Vorhang vom Tempel isch aber", "und d Sunne hät sich verfinschteret, und de Vorhang vom Tempel isch", "gering",
+  "wil d Sunne ire Schii verlore hät. De Vorhang vom Tempel isch aber", "und d Sunne hät sich verdunklet, und de Vorhang vom Tempel isch", "gering",
   "Ohne das Wort ἐκλείπω, das an eine Sonnenfinsternis denken lässt.", "Ohni s Wort ἐκλείπω, wo a e Sunnefinschternis lat dänke.",
   {"R1": [("τοῦ ἡλίου ἐκλιπόντος, ἐσχίσθη δὲ", "weil die Sonne ihren Schein verlor; es riss aber", "WH, NA28")], "R2": [("καὶ ἐσκοτίσθη ὁ ἥλιος, καὶ ἐσχίσθη", "und die Sonne verfinsterte sich, und es riss", "Treg, RP")]},
-  {"R1": [("τοῦ ἡλίου ἐκλιπόντος, ἐσχίσθη δὲ", "wil d Sunne ire Schii verlore hät; es isch aber verrisse", "WH, NA28")], "R2": [("καὶ ἐσκοτίσθη ὁ ἥλιος, καὶ ἐσχίσθη", "und d Sunne hät sich verfinschteret, und es isch verrisse", "Treg, RP")]},
+  {"R1": [("τοῦ ἡλίου ἐκλιπόντος, ἐσχίσθη δὲ", "wil d Sunne ire Schii verlore hät; es isch aber verrisse", "WH, NA28")], "R2": [("καὶ ἐσκοτίσθη ὁ ἥλιος, καὶ ἐσχίσθη", "und d Sunne hät sich verdunklet, und es isch verrisse", "Treg, RP")]},
   ["Die Fassung R2 kann eine Glättung sein, die das Wort vermeidet, das an eine (zur Passazeit unmögliche) Sonnenfinsternis denken lässt; vgl. die Wendung in [[MRK.13.24]].",
    AUTO + " lesen 01, 03, 04 und 𝔓75 R1, 02 und 032 R2; 05 hat ἐσκοτίσθη δὲ ὁ ἥλιος."],
   ["D Fassig R2 cha e Glättig sii, wo s Wort vermiidet, wo a e Sunnefinschternis lat dänke.",
@@ -923,7 +923,7 @@ UNITS = [
 ]
 UNITS_GSW = {
  "TU-LUK-022-001-071": ("Passamahl, Ölberg, Gfangenahm und Verhör", "D Hoheprieschter und d Schriftglehrte sueched en Wäg, zu Jesus us em Wäg z rume; de Judas, wo de Satan in en gfahre isch, bietet aa, en uszlifere. Bim Passamahl laat Jesus en Bächer under de Apostel teile, git ine s Brot als sin Liib und seit, dass dä, won en usliferet, mit ihm am Tisch isch. Er wiist de Striit, wär de Gröscht seig, zrugg, verspricht ine en Aateil a sim Riich und seit em Petrus d Verleugnig voruus. Am Ölbärg bättet er i Todesangscht; de Judas chunnt mit ere Mängi, Jesus wird feschtgnoo. Im Hof vom Hoheprieschter verleugnet en de Petrus drümal. Am Morge fröget en de Rat, öb er de Christus und de Sohn vo Gott seig; sini Antwort gilt ine als Züügnis. D Wort [[LUK.22.19]]–[[LUK.22.20]] (ab «für öi») und [[LUK.22.43]]–[[LUK.22.44]] fehled imene Teil vo de Überliferig."),
- "TU-LUK-022-001-006": ("De Plan gäge Jesus und s Aagebot vom Judas", "S Fäscht vo de ungsüürete Brot chunnt nöcher. D Hoheprieschter und d Schriftglehrte sueched, wie si Jesus chönnted us em Wäg rume, händ aber Angscht vor em Volk. De Satan fahrt in de Judas; dä macht mit de Hoheprieschter und de Hauptlüüt ab, Jesus gäge Gäld uszlifere, ohni dass d Mängi debii isch."),
+ "TU-LUK-022-001-006": ("De Plan gäge Jesus und s Aagebot vom Judas", "S Fäscht vo de ungsüürete Brot chunnt nöcher. D Hoheprieschter und d Schriftglehrte sueched, wie si Jesus chönnted us em Wäg rume, händ aber Angscht vor em Volk. De Satan fahrt i de Judas; dä macht mit de Hoheprieschter und de Hauptlüüt ab, Jesus gäge Gäld uszlifere, ohni dass d Mängi debii isch."),
  "TU-LUK-022-007-013": ("Vorbereitig vom Passamahl", "Am Tag, wo me s Passalamm mues schlachte, schickt Jesus de Petrus und de Johannes voruus. Si gönd eme Maa mit eme Wasserchrueg nach, finded de Ruum, wie s Jesus gseit hät, und mached s Passamahl parat."),
  "TU-LUK-022-014-023": ("S Passamahl", "Jesus seit de Apostel, er heb sich gsehnt, das Passamahl vor sim Liide mit ine z ässe; erscht im Riich vo Gott wärd s erfüllt. Er laat en Bächer under ine teile, git ine s Brot als sin Liib, wo für si gää wird, und nach em Ässe de Bächer als de nöi Bund i sim Bluet. Dänn seit er, dass dä, won en usliferet, mit ihm am Tisch isch; d Jünger fröged sich, wär s seig. D Wort vom Liib «für öi» bis zum Bächer nach em Ässe ([[LUK.22.19]]–[[LUK.22.20]]) fehled imene Teil vo de Überliferig."),
  "TU-LUK-022-024-030": ("De Striit, wär de Gröscht isch", "D Jünger strited, wär als de Gröscht gälti. Jesus stellt de Herrscher vo de Völker s Diene gägenüber: Er sälber isch under ine wie eine, wo dient. Wil si bi ihm usghalte händ, übergit er ine d Chönigsherrschaft: Si wärded a sim Tisch ässe und trinke und di zwölf Stämm vo Israel richte."),
@@ -976,7 +976,7 @@ NOTES_DE = [
 NOTES_GSW = [
  "KI-Entwurf ohni fachlichi Prüefig.",
  ("Gägeläsig am 2026-10-26 dur e getrännti KI-Instanz (Claude), wo d Übersetzig nöd gschribe hät: Vers für Vers gäge de SBLGNT, Wortzueornig stichprobewiis. Das isch kei fachlichi und kei muettersprachlichi Prüefig."),
- ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
+ ("D Mundart isch nonig vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im "

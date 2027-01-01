@@ -169,15 +169,15 @@ GSW = {
  "MRK.11.21": "Und{1} [de Petrus]{3,4} [bsinnt sich]{2} und [seit]{5} [zuen em]{6}: «[Rabbi]{7}, [lueg]{8}, [de]{9} [Fiigebaum]{10}, [wo]{11} [du verfluecht häsch]{12}, [isch verdorret]{13}!»",
  "MRK.11.22": "Und{1} [Jesus]{3,4} [git]{2,5} [ine]{6} [zur Antwort]{2,5}: «[Händ]{7} [Glaube]{8} [a Gott]{9}!",
  "MRK.11.23": "[Amen]{1}, [ich säge]{2} [öi]{3}: [Wär]{5,6} [zu]{8} [däm]{10} [Bärg]{9} [seit]{7}: ‹[Heb di uuf]{11} und{12} [stürz di]{13} [is]{14,15} [Meer]{16}!› und{17} [i]{20} [sim]{21,23} [Herz]{22} [nöd]{18} [zwiiflet]{19}, [sondern]{24} [glaubt]{25}, [dass]{26} [passiert]{29}, [was]{27} [er seit]{28}, [dä]{31} [überchunnt s]{30}. ~4(ὅτι leitet die Rede ein)",
- "MRK.11.24": "[Drum]{1,2} [säge ich]{3} [öi]{4}: [Bi allem]{5}, [wo]{6} [ir drum bättet]{7} und{8} [bittet]{9}, [glaubed]{10}, [dass]{11} [ir s überchoo händ]{12}, [dänn]{13} [überchömed ir s]{14,15}.",
+ "MRK.11.24": "[Drum]{1,2} [säg ich]{3} [öi]{4}: [Bi allem]{5}, [wo]{6} [ir drum bättet]{7} und{8} [bittet]{9}, [glaubed]{10}, [dass]{11} [ir s überchoo händ]{12}, [dänn]{13} [überchömed ir s]{14,15}.",
  "MRK.11.25": "Und{1} [wänn]{2} [ir dastönd]{3} [und bättet]{4} und [wänn]{6} [ir]{8} [öppis]{7} [gäge]{9} [öpper]{10} [händ]{8}, [dänn vergänd]{5} em, [damit]{11} [au]{12} [öie]{13,15} [Vatter]{14} [im]{16-18} [Himmel]{19} [öi]{21} [öii]{22,24} [Fehltritt]{23} [vergit]{20}.»",
  "MRK.11.27": "Und{1} [si chömed]{2} [wider]{3} [uf]{4} [Jerusalem]{5}. Und{6} [won]{10} [er]{11} [im]{7,8} [Tempel]{9} [umelauft]{10}, [chömed]{12} [d]{15} [Hoheprieschter]{16} und{17} [d]{18} [Schriftglehrte]{19} und{20} [di]{21} [Ältischte]{22} [zuen]{13} [em]{14}",
  "MRK.11.28": "und{1} [händ]{2} [zuen em]{3} [gseit]{2}: «[Mit]{4} [was für ere]{5} [Vollmacht]{6} [machsch du]{8} [das]{7}? [Oder]{9} [wär]{10} [hät]{12} [dir]{11} [die]{13,15} [Vollmacht]{14} [gää]{12}, [dass]{16} [du]{18} [das]{17} [machsch]{18}?»",
- "MRK.11.29": "[Jesus]{1,3} [hät]{4} [zu ine]{5} [gseit]{4}: «[Ich stelle]{6} [öi]{7} [e Frag]{8,9}, und{10} [gänd]{11} [mir]{12} [en Antwort]{11}; [dänn]{13} [säge ich]{14} [öi]{15}, [mit]{16} [was für ere]{17} [Vollmacht]{18} [ich]{20} [das]{19} [mache]{20}. ~2(δέ zeigt de Sprächerwächsel aa; nöd eigens widergää)",
+ "MRK.11.29": "[Jesus]{1,3} [hät]{4} [zu ine]{5} [gseit]{4}: «[Ich stelle]{6} [öi]{7} [e Frag]{8,9}, und{10} [gänd]{11} [mir]{12} [en Antwort]{11}; [dänn]{13} [säg ich]{14} [öi]{15}, [mit]{16} [was für ere]{17} [Vollmacht]{18} [ich]{20} [das]{19} [mache]{20}. ~2(δέ zeigt de Sprächerwächsel aa; nöd eigens widergää)",
  "MRK.11.30": "[D]{1} [Taufi]{2} [vom]{3} [Johannes]{4}: [Isch]{7} si [vom]{5} [Himmel]{6} [gsii]{7} [oder]{8} [vo]{9} [Mänsche]{10}? [Gänd]{11} [mir]{12} [en Antwort]{11}!»",
  "MRK.11.31": "Und{1} [si händ]{2} [under sich]{3,4} [hin und här überleit]{2} [und gseit]{5}: «[Was]{6} [söled mer säge]{7}? [Wänn]{8} [mer säged]{9}: ‹[Vom]{10} [Himmel]{11}›, [dänn seit er]{12}: ‹[Wieso]{13,14} [händ ir]{17} [em]{18} [dänn]{15} [nöd]{16} [glaubt]{17}?›",
  "MRK.11.32": "[Söled mer]{2} [aber]{1} [säge]{2}: ‹[Vo]{3} [Mänsche]{4}›?» – [Si händ Angscht ghaa]{5} [vor de]{6} [Mängi]{7}; [dänn]{9} [alli]{8} [händ]{10} [de Johannes]{11,12} [würkli]{13} [für]{14,16} [en Prophet]{15} [ghalte]{10}.",
- "MRK.11.33": "Und{1} [si säged]{2,5} [zu Jesus]{3,4}: «[Mir wüssed s]{7} [nöd]{6}.» Und{8} [Jesus]{9,10} [seit]{11} [zu ine]{12}: «[Dänn säge]{15} [ich]{14} [öi]{16} [au nöd]{13}, [mit]{17} [was für ere]{18} [Vollmacht]{19} [ich]{21} [das]{20} [mache]{21}.»",
+ "MRK.11.33": "Und{1} [si säged]{2,5} [zu Jesus]{3,4}: «[Mir wüssed s]{7} [nöd]{6}.» Und{8} [Jesus]{9,10} [seit]{11} [zu ine]{12}: «[Dänn säg]{15} [ich]{14} [öi]{16} [au nöd]{13}, [mit]{17} [was für ere]{18} [Vollmacht]{19} [ich]{21} [das]{20} [mache]{21}.»",
  # ------------------------------------------------------------ Kapitel 12
  "MRK.12.1": "Und{1} [er hät aagfange]{2}, [i]{4} [Gliichnis]{5} [zu ine]{3} [z rede]{6}: «[En Mänsch]{8} [hät]{9} [en Wiibärg]{7} [aapflanzt]{9}, und{10} [er hät]{11} [en Haag]{12} [drum ume gmacht]{11} und{13} [e Trottegrueb]{15} [usghobe]{14} und{16} [en Turm]{18} [baut]{17}, und{19} [er hät]{20} [en]{21} [a Wiibuure]{22} [verpachtet]{20} und{23} [isch verreist]{24}.",
  "MRK.12.2": "Und{1} [wo s Ziit gsii isch]{6,7}, [hät er]{2} [en Chnächt]{8} [zu]{3} [de]{4} [Wiibuure]{5} [gschickt]{2}; [dä hät]{9} [bi]{10} [de]{11} [Wiibuure]{12} [sin Aateil a]{14} [de]{15} [Frücht]{16} [vom]{17} [Wiibärg]{18} [söle hole]{13}.",
@@ -230,7 +230,7 @@ GSW = {
  "MRK.13.4": "«[Säg]{1} [öis]{2}: [Wänn]{3} [passiert]{5} [das]{4}, und{6} [was]{7} isch [s]{8} [Zeiche]{9}, [wänn]{10} [sich]{13} [das]{12} [alles]{14} [söll]{11} [erfülle]{13}?»",
  "MRK.13.5": "[Dänn]{2} [hät]{4} [Jesus]{1,3} [aagfange]{4}, [zu ine]{6} [z säge]{5}: «[Passed uuf]{7}, [dass]{8} [öi]{10} [niemer]{9} [verfüert]{11}!",
  "MRK.13.6": "[Vili]{1} [chömed]{2} [i]{3} [mim]{4,6} [Name]{5} [und säged]{7}: ‹[Ich]{9} [bi s]{10}›, und{11} [si verfüered]{13} [vili]{12}. ~8(ὅτι leitet die Rede ein)",
- "MRK.13.7": "[Wänn]{1} [ir]{3} [aber]{2} [vo Chrieg]{4} und{5} [Chriegsgrücht]{6,7} [ghöred]{3}, [dänn lönd öi]{9} [nöd]{8} [erschrecke]{9}. [Das mues]{10} [passiere]{11}, [aber]{12} [s]{14} [Änd]{15} isch [no nöd]{13} da.",
+ "MRK.13.7": "[Wänn]{1} [ir]{3} [aber]{2} [vo Chrieg]{4} und{5} [Chriegsgrücht]{6,7} [ghöred]{3}, [dänn lönd öi]{9} [nöd]{8} [erschrecke]{9}. [Das mues]{10} [passiere]{11}, [aber]{12} [s]{14} [Änd]{15} isch [nonig]{13} da.",
  "MRK.13.8": "[Dänn]{2} [es staat]{1} [Volk]{3} [gäge]{4} [Volk]{5} [uuf]{1} und{6} [Riich]{7} [gäge]{8} [Riich]{9}; [es git]{10} [a vilne Orte]{12,13} [Erdbebe]{11}, [es git]{14} [Hungersnöt]{15}. [Das]{18} isch [de Aafang]{16} [vo de Wehe]{17}.",
  "MRK.13.9": "[Lueged]{1} [ir]{3} [aber]{2} [uf öi sälber]{4}! [Me liferet]{5} [öi]{6} [a]{7} [d Gricht]{8} [uus]{5} und{9} [schlaat öi]{12} [i]{10} [de Synagoge]{11}, und{13} [wäge mir]{19,20} [müend ir]{18} [vor]{14} [Statthalter]{15} und{16} [Chönige]{17} [staa]{18}, [als Züügnis]{21,22} [für si]{23}.",
  "MRK.13.10": "Und{1} [zerscht]{6} [mues]{7} [me]{8} [allne]{2,3} [Völker]{4,5} [s]{9} [Evangelium]{10} [verchünde]{8}.",
@@ -247,7 +247,7 @@ GSW = {
  "MRK.13.21": "Und{1} [wänn]{3} [dänn]{2} [öpper]{4} [zu öi]{5} [seit]{6}: ‹[Lueg]{7}, [da]{8} isch [de]{9} [Christus]{10}! [Lueg]{11}, [deet]{12}!›, [glaubed s]{14} [nöd]{13}!",
  "MRK.13.22": "[Dänn]{2} [es stönd]{1} [falschi Christusse]{3} und{4} [falschi Prophete]{5} [uuf]{1} und{6} [tüend]{7} [Zeiche]{8} und{9} [Wunder]{10}, [damit]{11,12} [si]{13} [d]{16} [Userwählte]{17} [verfüered]{13}, [wänn]{14} [s mögli isch]{15}.",
  "MRK.13.23": "[Passed]{3} [ir]{1} [aber]{2} [uuf]{3}! [Ich han]{4} [öi]{5} [alles]{6} [vorusgseit]{4}.",
- "MRK.13.24": "[Aber]{1} [i]{2} [dene]{3,4} [Täg]{5} [nach]{6} [dere]{7,9} [Bedrängnis]{8} [wird]{12} [d]{10} [Sunne]{11} [fiischter]{12}, und{13} [de]{14} [Mond]{15} [git]{17} [sis]{18,20} [Liecht]{19} [nöd]{16},",
+ "MRK.13.24": "[Aber]{1} [i]{2} [dene]{3,4} [Täg]{5} [nach]{6} [dere]{7,9} [Bedrängnis]{8} [wird]{12} [d]{10} [Sunne]{11} [dunkel]{12}, und{13} [de]{14} [Mond]{15} [git]{17} [sis]{18,20} [Liecht]{19} [nöd]{16},",
  "MRK.13.25": "und{1} [d]{2} [Sterne]{3} [gheied]{4,8} [vom]{5,6} [Himmel]{7} [abe]{4,8}, und{9} [d]{10} [Mächt]{11} [im]{12-14} [Himmel]{15} [wärded erschütteret]{16}.",
  "MRK.13.26": "Und{1} [dänn]{2} [gsehnd si]{3} [de Mänschesohn]{4-7} [choo]{8} [i]{9} [Wolche]{10} [mit]{11} [grosser]{13} [Macht]{12} und{14} [Herrlichkeit]{15}.",
  "MRK.13.27": "Und{1} [dänn]{2} [schickt er]{3} [d]{4} [Ängel]{5} [uus]{3} und{6} [holt]{7} [d]{8} [Userwählte]{9} [zäme]{7} [us]{10} [de]{11} [vier]{12} [Wind]{13}, [vom]{14} [Änd]{15} [vo de Erde]{16} [bis]{17} [as Änd]{18} [vom Himmel]{19}.",
@@ -260,7 +260,7 @@ GSW = {
  "MRK.13.34": "[Es isch wie]{1} [bimene Mänsch]{2}, [wo verreist isch]{3}: [Er hät]{4} [sis]{5,7} [Huus]{6} [verlaa]{4} und{8} [sine]{10,12} [Chnächt]{11} [d]{13} [Vollmacht]{14} [gää]{9}, [jedem]{15} [sini]{16,18} [Arbet]{17}, und{19} [em]{20} [Türhüeter]{21} [hät er befohle]{22}, [dass]{23} [er wach bliibt]{24}.",
  "MRK.13.35": "[Bliibed]{1} [also]{2} [wach]{1}! [Dänn]{5} [ir wüssed]{4} [nöd]{3}, [wänn]{6} [de]{7} [Herr]{8} [vom]{9} [Huus]{10} [chunnt]{11}: [öb]{12} [am Abig]{13} [oder]{14} [um Mitternacht]{15} [oder]{16} [wänn de Güggel chräht]{17} [oder]{18} [am Morge früe]{19},",
  "MRK.13.36": "[damit]{1} [er]{4} [öi]{5} [nöd]{1} [am Schlafe]{6} [aatrifft]{4}, [wänn er]{2} [plötzlich]{3} [chunnt]{2}.",
- "MRK.13.37": "[Was]{1} [ich]{4} [aber]{2} [öi]{3} [säge]{4}, [das säge ich]{6} [allne]{5}: [Bliibed wach]{7}!»",
+ "MRK.13.37": "[Was]{1} [ich]{4} [aber]{2} [öi]{3} [säge]{4}, [das säg ich]{6} [allne]{5}: [Bliibed wach]{7}!»",
 }
 
 # Übersetzungsentscheidungen: (Stelle, Zieltext, Art, griechisch, wörtlicher, andere Möglichkeiten, Begründung)
@@ -579,7 +579,7 @@ NOTES_DE = ["KI-Entwurf ohne fachliche Prüfung.",
             "Markus erzählt oft im Präsens; die Übersetzung behält dieses historische Präsens bei.",
             "Die grosse Rede Jesu reicht von [[MRK.13.5]] bis [[MRK.13.37]]; die Anführungszeichen markieren das.",
             "Eigene Formulierung; nicht aus einer veröffentlichten deutschen Bibel übernommen."]
-NOTES_GSW = ["KI-Entwurf ohni fachlichi Prüefig.", ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
+NOTES_GSW = ["KI-Entwurf ohni fachlichi Prüefig.", ("D Mundart isch nonig vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel («Jesus», «de Petrus»); Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv («s Riich vo Gott»); "

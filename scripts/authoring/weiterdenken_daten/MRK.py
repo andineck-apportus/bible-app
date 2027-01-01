@@ -371,8 +371,8 @@ _Q = [
     # ---------- Kapitel 8 ----------
     (97, _ch(8), 1, "Was sehen die Jünger – und was noch nicht?",
      "Zwischen der Frage «Versteht ihr noch nicht?» und dem Bekenntnis des Petrus wird ein Blinder in zwei Schritten sehend ([[MRK.8.21-MRK.8.29]]).",
-     "Was gsehnd d Jünger – und was no nöd?",
-     "Zwüsche de Frag «Verstönd ir immer no nöd?» und em Bekänntnis vom Petrus wird en Blinde i zwei Schritt sehend ([[MRK.8.21-MRK.8.29]])."),
+     "Was gsehnd d Jünger – und was nonig?",
+     "Zwüsche de Frag «Verstönd ir immer nonig?» und em Bekänntnis vom Petrus wird en Blinde i zwei Schritt sehend ([[MRK.8.21-MRK.8.29]])."),
     (98, _ch(8), 2, "Was ändert sich, nachdem Petrus gesagt hat: «Du bist der Christus»?",
      None, "Was änderet sich, nachdem de Petrus gseit hät: «Du bisch de Christus»?", None),
     # 8,1–10
@@ -627,7 +627,7 @@ _Q = [
     (168, _ch(13), 1, "Wem gilt das «Wacht!» am Ende der Rede?",
      "Jesus spricht zu vier Jüngern und schliesst: «Was ich aber euch sage, das sage ich allen: Wacht!» ([[MRK.13.3]], [[MRK.13.37]])",
      "Wäm gilt s «Bliibed wach!» am Schluss vo de Red?",
-     "Jesus redt zu vier Jünger und hört uf mit: «Was ich aber öi säge, das säge ich allne: Bliibed wach!» ([[MRK.13.3]], [[MRK.13.37]])"),
+     "Jesus redt zu vier Jünger und hört uf mit: «Was ich aber öi säge, das säg ich allne: Bliibed wach!» ([[MRK.13.3]], [[MRK.13.37]])"),
     # 13,1–2
     (169, _tu("013-001-002"), 1, "Wie mag ein Jünger aus Galiläa diese Antwort gehört haben?",
      "Er staunt über die Steine und Bauten des Tempels; Jesus sagt: kein Stein bleibt auf dem anderen ([[MRK.13.1-MRK.13.2]]).",
@@ -653,7 +653,7 @@ _Q = [
     (175, _tu("013-024-027"), 1, "Ist dieses Bild eher bedrohlich oder tröstlich?",
      "Sonne und Mond verfinstern sich, und der Menschensohn sammelt die Auserwählten aus den vier Winden ([[MRK.13.24]], [[MRK.13.27]]).",
      "Isch das Bild ender bedrohlich oder tröschtlich?",
-     "Sunne und Mond wärded finschter, und de Mänschesohn sammlet d Userwählte us de vier Wind ([[MRK.13.24]], [[MRK.13.27]])."),
+     "Sunne und Mond wärded dunkel, und de Mänschesohn sammlet d Userwählte us de vier Wind ([[MRK.13.24]], [[MRK.13.27]])."),
     (176, _tu("013-024-027"), 2, "Woher kennen die Hörer damals die Bilder von Sonne, Mond und Sternen?",
      None, "Vo wo händ d Zuehörer dazmal d Bilder vo Sunne, Mond und Sterne kännt?", None),
     # 13,28–31

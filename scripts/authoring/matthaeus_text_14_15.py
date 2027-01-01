@@ -119,9 +119,9 @@ DE = {
 GSW = {
  # ------------------------------------------------------------ Kapitel 14
  "MAT.14.1": "[Zu]{1} [dere]{2} [Ziit]{3,4} [hät]{5} [de Tetrarch]{7,8} [Herodes]{6} [ghört]{5}, [was me]{9,10} [vo Jesus]{11} [verzellt]{9,10},",
- "MAT.14.2": "und{1} [hät]{2} [zu]{3} [sine]{5} [Diener]{4} [gseit]{2}: «[Das]{6} [isch]{7} [de Johannes]{8} [de Täufer]{9,10}; [er]{11} [isch]{12} [vo]{13} [de Tote]{14,15} [uferweckt worde]{12}, und{16} [drum]{17,18} [würked]{21} [d Chräft]{19,20} [i]{22} [ihm]{23}.»",
+ "MAT.14.2": "und{1} [hät]{2} [zu]{3} [sine]{5} [Diener]{4} [gseit]{2}: «[Das]{6} [isch]{7} [de Johannes]{8} [de Täufer]{9,10}; [er]{11} [isch]{12} [vo]{13} [de Tote]{14,15} [uferweckt worde]{12}, und{16} [drum]{17,18} [würked]{21} [d Chräft]{19,20} [in]{22} [ihm]{23}.»",
  "MAT.14.3": "[De Herodes]{1,3} [hät]{4} [nämli]{2} [de Johannes]{5,6} [wäge]{13} [de Herodias]{14} [la verhafte]{4}, [en]{8} [gfesslet]{7} und{9} [is]{10} [Gfängnis]{11} [gsteckt]{12}. D Herodias isch [d Frau]{15,16} [vo sim]{20} [Brüeder]{18,19} [Philippus]{17} gsii.",
- "MAT.14.4": "[De Johannes]{4,5} [hät]{1} [ihm]{3} [nämli]{2} [gseit]{1}: «[Du]{8} [darfsch]{7} [si]{10} [nöd]{6} [haa]{9}.»",
+ "MAT.14.4": "[De Johannes]{4,5} [hät]{1} [ihm]{3} [nämli]{2} [gseit]{1}: «[Du]{8} [dörfsch]{7} [si]{10} [nöd]{6} [haa]{9}.»",
  "MAT.14.5": "Und{1} [er hät]{2} [en]{3} [zwar]{2} [wele]{2} [umbringe]{4}, aber [er hät]{5} [Angscht]{5} [vor]{6} [de Lüüt]{7} [ghaa]{5}, [wil]{8} [die]{12} [en]{11} [für]{9} [en Prophet]{10} [ghalte händ]{12}.",
  "MAT.14.6": "[Wo]{3} [aber]{2} [de Herodes]{4,5} [Geburtstag]{1} [gfiiret hät]{3}, [hät]{6} [d Tochter]{7,8} [vo de Herodias]{9,10} [vor allne]{11-13} [tanzet]{6}, und{14} [si hät]{15} [em Herodes]{16,17} [gfalle]{15}.",
  "MAT.14.7": "[Drum]{1} [hät er]{4} [ere]{5} [mit]{2} [eme Eid]{3} [versproche]{4}, [er gäb]{6} ere, [was]{7} [si]{9} [au]{8} [verlangi]{9}.",
@@ -171,7 +171,7 @@ GSW = {
  "MAT.15.14": "[Lönd]{1} [si]{2}! [Si sind]{4} [blind]{3}, [Füerer]{5} [vo Blinde]{6}. [Wänn]{10} [aber]{8} [en Blinde]{7} [en Blinde]{9} [füert]{11}, [gheied]{15} [beid]{12} [i]{13} [d Grueb]{14}.»",
  "MAT.15.15": "[De Petrus]{3,4} [hät gantwortet]{1} und [zuen em]{6} [gseit]{5}: «[Erchlär]{7} [öis]{8} [das]{11} [Gliichnis]{9,10}!» ~2(δέ verbindet nu locker; nöd eigens widergää)",
  "MAT.15.16": "[Er]{1} [hät gseit]{3}: «[Sind]{8} [au]{5} [ir]{6} [immer no]{4} [ohni Verstand]{7}? ~2(δέ verbindet nu locker; nöd eigens widergää)",
- "MAT.15.17": "[Merked ir]{2} [nöd]{1}, [dass]{3} [alles]{4}, [wo]{5} [is]{7,8} [Muul]{9} [ine gaat]{6}, [in]{10} [de Buuch]{11,12} [gaat]{13} und{14} [in]{15} de [Abtritt]{16} [usgschide wird]{17}?",
+ "MAT.15.17": "[Merked ir]{2} [nöd]{1}, [dass]{3} [alles]{4}, [wo]{5} [is]{7,8} [Muul]{9} [ine gaat]{6}, [i]{10} [de Buuch]{11,12} [gaat]{13} und{14} [i]{15} de [Abtritt]{16} [usgschide wird]{17}?",
  "MAT.15.18": "[Was]{1} [aber]{2} [us]{4} [em Muul]{5,6} [usechunnt]{3}, [chunnt]{10} [us]{7} [em Herz]{8,9} [use]{10}, [und das]{11} [macht]{12} [de Mänsch]{13,14} [unrein]{12}.",
  "MAT.15.19": "[Us]{1} [em Herz]{3,4} [chömed]{5} [nämli]{2} [bösi]{7} [Gedanke]{6} [use]{5}: [Mord]{8}, [Ehebruch]{9}, [Unzucht]{10}, [Diebstahl]{11}, [falschi Züügnis]{12}, [Läschterige]{13}.",
  "MAT.15.20": "[Das]{1} [isch es]{2}, [was]{3} [de Mänsch]{5,6} [unrein macht]{4}; [aber]{8} [mit ungwäschne]{9} [Händ]{10} [ässe]{7,11} [macht]{13} [de Mänsch]{14,15} [nöd]{12} [unrein]{13}.»",

@@ -226,8 +226,8 @@ GSW = {
  "MRK.7.14": "Und{1} [er hät]{2} [d]{4} [Mängi]{5} [wider]{3} [zu sich grüeft]{2} [und]{6} [zu ine]{7} [gseit]{6}: «[Losed]{8} [mir]{9} [alli]{10} [zue]{8} und{11} [verstönd s]{12}!",
  "MRK.7.15": "[Es git]{2} [nüüt]{1} [usserhalb]{3} [vom Mänsch]{4,5}, [wo]{9} [in]{7} [en]{8} [ine gaat]{6} und [en]{12} [unrein mache]{11} [cha]{10}; [sondern]{13} [was]{14} [us]{15} [em Mänsch]{16,17} [usechunnt]{18}, [das]{20} [macht]{21} [de Mänsch]{22,23} [unrein]{21}.» ~19(ἐστιν «isch»; im verchürzte Satz nöd eigens widergää)",
  "MRK.7.17": "Und{1} [won]{2} [er]{3} [vo]{6} [de Mängi]{7,8} [wäg]{6} [in]{4} [es Huus]{5} [gange isch]{3}, [händ]{9} [en]{10} [sini]{13} [Jünger]{11,12} [nach em Gliichnis]{14,15} [gfröget]{9}.",
- "MRK.7.18": "Und{1} [er seit]{2} [zu ine]{3}: «[Sind]{8} [au]{5} [ir]{6} [eso]{4} [unverständig]{7}? [Begriifed ir]{10} [nöd]{9}, [dass]{11} [alles]{12}, [wo]{13} [vo usse]{14} [in]{16} [de Mänsch]{17,18} [ine gaat]{15}, [en]{21} [nöd]{19} [unrein mache]{22} [cha]{20},",
- "MRK.7.19": "[wil]{1} s [nöd]{2} [i]{5} [sis]{4} [Herz]{6,7} [ine gaat]{3}, [sondern]{8} [in]{9} [de Buuch]{10,11}, und{12} [in]{13} [de Abtritt]{14,15} [usegaat]{16}?» – [So hät er]{17} [alli]{18} [Spiise]{19,20} [für rein erchlärt]{17}.",
+ "MRK.7.18": "Und{1} [er seit]{2} [zu ine]{3}: «[Sind]{8} [au]{5} [ir]{6} [eso]{4} [unverständig]{7}? [Begriifed ir]{10} [nöd]{9}, [dass]{11} [alles]{12}, [wo]{13} [vo usse]{14} [i]{16} [de Mänsch]{17,18} [ine gaat]{15}, [en]{21} [nöd]{19} [unrein mache]{22} [cha]{20},",
+ "MRK.7.19": "[wil]{1} s [nöd]{2} [i]{5} [sis]{4} [Herz]{6,7} [ine gaat]{3}, [sondern]{8} [i]{9} [de Buuch]{10,11}, und{12} [i]{13} [de Abtritt]{14,15} [usegaat]{16}?» – [So hät er]{17} [alli]{18} [Spiise]{19,20} [für rein erchlärt]{17}.",
  "MRK.7.20": "[Er hät]{1} [aber]{2} [gseit]{1}: «[Was]{4} [us]{5} [em Mänsch]{6,7} [usechunnt]{8}, [das]{9} [macht]{10} [de Mänsch]{11,12} [unrein]{10}. ~3(ὅτι leitet d direkt Red ii)",
  "MRK.7.21": "[Dänn]{2} [vo inne]{1} [us]{3} [em Herz]{4,5} [vo de Mänsche]{6,7} [chömed]{12} [di]{8} [böse]{10,11} [Gedanke]{9} [use]{12}: [Unzucht]{13}, [Diebstähl]{14}, [Mord]{15},",
  "MRK.7.22": "[Ehebrüch]{1}, [Gier]{2}, [Bosheite]{3}, [List]{4}, [Usschweifig]{5}, [es böses]{7} [Aug]{6}, [Läschterig]{8}, [Hochmuet]{9}, [Unvernunft]{10}.",
@@ -263,11 +263,11 @@ GSW = {
  "MRK.8.14": "Und{1} [si händ vergässe]{2}, [Brot]{4} [mitznäh]{3}, und{5} [usser]{6,7} [eim]{8} [Brot]{9} [händ si]{11} [keis]{10} [bi]{12} [sich]{13} [im]{14,15} [Boot]{16} [ghaa]{11}.",
  "MRK.8.15": "Und{1} [er hät]{2} [si]{3} [gwarnt]{2} [und gseit]{4}: «[Lueged]{5}, [hüeted öi]{6} [vor]{7} [em]{8} [Suurteig]{9} [vo de]{10} [Pharisäer]{11} und{12} [vor em]{13} [Suurteig]{14} [vom Herodes]{15}!»",
  "MRK.8.16": "Und{1} [si händ]{2} [mitenand]{3,4} [überleit]{2}, [dass]{5} [si]{8} [keis]{7} [Brot]{6} [hebed]{8}.",
- "MRK.8.17": "Und{1} [er hät s gmerkt]{2} [und seit]{3} [zu ine]{4}: «[Wieso]{5} [überlegged ir]{6}, [dass]{7} [ir]{10} [keis]{9} [Brot]{8} [händ]{10}? [Begriifed ir]{12} [immer no nöd]{11} [und verstönd ir]{14} [nöd]{13}? [Händ ir]{16} [öies]{19} [Herz]{17,18} [verhärtet]{15}?",
+ "MRK.8.17": "Und{1} [er hät s gmerkt]{2} [und seit]{3} [zu ine]{4}: «[Wieso]{5} [überlegged ir]{6}, [dass]{7} [ir]{10} [keis]{9} [Brot]{8} [händ]{10}? [Begriifed ir]{12} [immer nonig]{11} [und verstönd ir]{14} [nöd]{13}? [Händ ir]{16} [öies]{19} [Herz]{17,18} [verhärtet]{15}?",
  "MRK.8.18": "[Ir händ]{2} [Auge]{1} und [gsehnd]{4} [nöd]{3}, und{5} [ir händ]{7} [Ohre]{6} und [ghöred]{9} [nöd]{8}? Und{10} [erinnered ir öi]{12} [nöd]{11},",
  "MRK.8.19": "[wo]{1} [ich]{5} [di]{2} [föif]{3} [Brot]{4} [für]{6} [di]{7} [Föiftuusig]{8} [broche han]{5}: [Wie vil]{9} [Chörb]{10} [voll]{12} [Bröcke]{11} [händ ir ufgläse]{13}?» [Si säged]{14} [zuen em]{15}: «[Zwölf]{16}.»",
  "MRK.8.20": "«Und{2} [wo]{1} [di]{3} [sibe]{4} [für]{5} [di]{6} [Viertuusig]{7}: [Wie vil]{8} [Chörb]{9} [voll]{10} [Bröcke]{11} [händ ir ufgläse]{12}?» Und{13} [si säged]{14} [zuen em]{15}: «[Sibe]{16}.»",
- "MRK.8.21": "Und{1} [er hät]{2} [zu ine]{3} [gseit]{2}: «[Verstönd ir]{5} [immer no nöd]{4}?»",
+ "MRK.8.21": "Und{1} [er hät]{2} [zu ine]{3} [gseit]{2}: «[Verstönd ir]{5} [immer nonig]{4}?»",
  "MRK.8.22": "Und{1} [si chömed]{2} [uf]{3} [Betsaida]{4}. Und{5} [me bringt]{6} [ihm]{7} [en Blinde]{8} und{9} [bittet]{10} [en]{11}, [dass er]{12} [en]{13} [aalangi]{14}.",
  "MRK.8.23": "Und{1} [er hät]{2} [de]{5} [Blind]{6} [a]{3} [de Hand]{4} [gnoo]{2} [und hät]{7} [en]{8} [us]{9} [em]{10} [Dorf]{11} [usegfüert]{7}; und{12} [er hät]{13} [ihm]{17} [i]{14} [d]{15} [Auge]{16} [gspöit]{13}, [hät]{18} [ihm]{21} [d]{19} [Händ]{20} [ufgleit]{18} [und hät]{22} [en]{23} [gfröget]{22}: «[Gsehsch]{26} [öppis]{25}?» ~24(εἰ leitet d Frag ii; i de direkte Red nöd eigens widergää)",
  "MRK.8.24": "Und{1} [er hät ufegluegt]{2} [und gseit]{3}: «[Ich gseh]{4} [d]{5} [Mänsche]{6}, [dänn]{7} [ich gseh]{10} si [wie]{8} [Bäum]{9} [umelaufe]{11}.»",
@@ -333,7 +333,7 @@ GSW = {
  "MRK.9.47": "Und{1} [wänn]{2} [dis]{5} [Aug]{3,4} [dich]{7} [zu Fall bringt]{6}, [riiss]{8} [s]{9} [use]{8}! [Es isch]{12} [besser]{10} [für dich]{11}, [mit eim Aug]{13} [is]{15,16} [Riich]{17} [vo Gott]{18,19} [ine z choo]{14}, [als]{20} [mit]{23} [zwei]{21} [Auge]{22} [i]{25} [d]{26} [Höll]{27} [gworfe z wärde]{24},",
  "MRK.9.48": "[wo]{1} [ire]{4} [Wurm]{2,3} [nöd]{5} [stirbt]{6} und{7} [s]{8} [Füür]{9} [nöd]{10} [verlöscht]{11}.",
  "MRK.9.49": "[Jede]{1} [wird]{4} [nämli]{2} [mit Füür]{3} [gsalze]{4}.",
- "MRK.9.50": "[S]{2} [Salz]{3} isch [guet]{1}; [wänn]{4} [s]{6} [Salz]{7} [aber]{5} [fad]{8} [wird]{9}, [mit was]{10,11} [chönd ir]{13} [s]{12} [würze]{13}? [Händ]{14} [Salz]{17} [i]{15} [öi]{16} und{18} [händ Fride]{19} [mitenand]{20,21}!»",
+ "MRK.9.50": "[S]{2} [Salz]{3} isch [guet]{1}; [wänn]{4} [s]{6} [Salz]{7} [aber]{5} [fad]{8} [wird]{9}, [mit was]{10,11} [chönd ir]{13} [s]{12} [würze]{13}? [Händ]{14} [Salz]{17} [in]{15} [öi]{16} und{18} [händ Fride]{19} [mitenand]{20,21}!»",
  # ------------------------------------------------------------ Kapitel 10
  "MRK.10.1": "Und{1} [vo deet]{2} [bricht er uuf]{3} [und chunnt]{4} [is]{5,6} [Gebiet]{7} [vo]{8} [Judäa]{9} und{10} [ännet]{11} [de]{12} [Jordan]{13}; und{14} [wider]{16} [chömed]{15} [Schare vo Lüüt]{17} [bi]{18} [ihm]{19} [zäme]{15}, und{20} [er hät]{24} [si]{25} [wider]{23} [glehrt]{24}, [wien]{21} [er s gwohnt gsii isch]{22}.",
  "MRK.10.2": "Und{1} [si händ]{2} [en]{3} [gfröget]{2}, [öb]{4} [en Maa]{6} [sini Frau]{7} [entlaa]{8} [dörf]{5}; [si händ]{9} [en]{10} [uf d Prob stelle wele]{9}.",
@@ -356,7 +356,7 @@ GSW = {
  "MRK.10.19": "[Du kännsch]{3} [d]{1} [Gebot]{2}: ‹[Du söllsch nöd]{4} [töte]{5}; [du söllsch nöd]{6} [d Ehe bräche]{7}; [du söllsch nöd]{8} [stähle]{9}; [du söllsch nöd]{10} [falsch ussäge]{11}; [du söllsch nöd]{12} [beroube]{13}; [ehr]{14} [din]{17} [Vatter]{15,16} und{18} [dini]{19} [Mueter]{20}›.»",
  "MRK.10.20": "[Er]{1} [hät]{3} [zuen em]{4} [gseit]{3}: «[Lehrer]{5}, [das]{6} [alles]{7} [han ich]{8} [sit]{9} [minere]{11} [Jugend]{10} [ghalte]{8}.» ~2(δέ zeigt de Sprächerwächsel aa; nöd eigens widergää)",
  "MRK.10.21": "[Jesus]{1,3} [hät]{4} [en]{5} [aagluegt]{4} [und hät]{6} [en]{7} [gern überchoo]{6}, und{8} [er hät]{9} [zuen em]{10} [gseit]{9}: «[Eis]{11} [fehlt]{13} [dir]{12}: [Gang]{14} und [verchauf]{17}, [was]{15} [du häsch]{16}, und{18} [gib s]{19} [de]{20} [Arme]{21}, und{22} [du wirsch]{23} [en Schatz]{24} [im]{25} [Himmel]{26} [haa]{23}. Und{27} [dänn chumm]{28} und [folg]{29} [mir]{30} [nache]{29}!» ~2(δέ zeigt de Sprächerwächsel aa; nöd eigens widergää)",
- "MRK.10.22": "[Er]{1} [isch]{3} [aber]{2} [bi]{4} [däm]{5} [Wort]{6} [ganz finster worde]{3} [und isch]{7} [truurig]{8} [devo gange]{7}; [er hät]{9,11} [nämli]{10} [vil]{13} [Bsitz]{12} [ghaa]{9,11}.",
+ "MRK.10.22": "[Er]{1} [isch]{3} [aber]{2} [bi]{4} [däm]{5} [Wort]{6} [ganz bedrückt worde]{3} [und isch]{7} [truurig]{8} [devo gange]{7}; [er hät]{9,11} [nämli]{10} [vil]{13} [Bsitz]{12} [ghaa]{9,11}.",
  "MRK.10.23": "Und{1} [Jesus]{3,4} [luegt sich um]{2} [und seit]{5} [zu]{6} [sine]{8} [Jünger]{7}: «[Wie]{9} [schwär]{10} [chömed]{20} [die]{11}, wo [Vermöge]{12,13} [händ]{14}, [is]{15,16} [Riich]{17} [vo Gott]{18,19} [ine]{20}!»",
  "MRK.10.24": "[D]{1} [Jünger]{3} [sind]{4} [aber]{2} [erschrocke]{4} [über]{5} [sini]{8} [Wort]{6,7}. [Aber]{10} [Jesus]{9,11} [antwortet]{13} [wider]{12} [und seit]{14} [zu ine]{15}: «[Chind]{16}, [wie]{17} [schwär]{18} [isch es]{19}, [is]{20,21} [Riich]{22} [vo Gott]{23,24} [ine z choo]{25}!",
  "MRK.10.25": "[Es isch]{2} [liechter]{1}, [dass es Kamel]{3} [dur]{4} [s]{5} [Öhr]{6} [vo de]{7} [Nadle]{8} [gaat]{9}, [als]{10} [dass en Riiche]{11} [is]{12,13} [Riich]{14} [vo Gott]{15,16} [ine chunnt]{17}.»",
@@ -524,6 +524,7 @@ DEC_GSW = [
  ("MRK.10.8", "ei Fleisch sii", "literal", "σάρκα μίαν", "zu eim Fleisch", ["ei Liib"], "Zitat us [[GEN.2.24]]."),
  ("MRK.10.15", "wien es Chind", "interpretive", "ὡς παιδίον", None, None, "Offe: wien es Chind öppis aanimmt, oder wie me es Chind aanimmt."),
  ("MRK.10.21", "gern überchoo", "interpretive", "ἠγάπησεν", "gliebt", None, "Aorist als Aafang vo de Zueneigig."),
+ ("MRK.10.22", "ganz bedrückt worde", "adapted", "στυγνάσας", "trüeb worde", None, "S gliich Verb staat i [[MAT.16.3]] für de trüeb Himmel. Da zeigt s, wie s em Maa z Muet isch."),
  ("MRK.10.38", "Bächer", "literal", "ποτήριον", "Chelch", None, "Bild für s Gschick, oft Liide ([[MRK.14.36]])."),
  ("MRK.10.38", "tauft wirde", "interpretive", "βαπτίζομαι", None, ["undergtunkt wirde"], "Bildlich: vom Liide überflutet wärde."),
  ("MRK.10.44", "Sklav", "literal", "δοῦλος", None, ["Chnächt"], "Steigerig gägenüber «Diener» i [[MRK.10.43]]."),
@@ -783,7 +784,7 @@ UNITS_GSW = {
  "TU-MRK-008-001-038": ("Brot, Blindheit und s Bekänntnis vom Petrus", "Jesus macht viertuusig Mänsche satt; d Pharisäer verlanged es Zeiche; d Jünger verstönd d Brotwunder nöd. En Blinde wird i zwei Schritt sehend. Bi Cäsarea Philippi bekännt de Petrus Jesus als de Christus; Jesus chündet s erscht Mal sis Liide aa und rüeft i d Nachfolg mit em Chrüüz."),
  "TU-MRK-008-001-010": ("Viertuusig wärded satt", "Us Erbarme mit de Mängi, wo sit drü Täg bi ihm isch, nimmt Jesus sibe Brot und es paar Fischli, dankt, bricht und laat verteile. Alli wärded satt; sibe Chörb bliibed übrig."),
  "TU-MRK-008-011-013": ("Kei Zeiche", "D Pharisäer verlanged es Zeiche vom Himmel, zum en uf d Prob stelle. Jesus verwiigeret s dere Generation feierlich und fahrt furt."),
- "TU-MRK-008-014-021": ("De Suurteig und s Unverständnis vo de Jünger", "Im Boot warnt Jesus vor em Suurteig vo de Pharisäer und vom Herodes; d Jünger dänked as Brot, wo fehlt. Jesus erinneret a beidi Speisige und fröget: Verstönd ir immer no nöd?"),
+ "TU-MRK-008-014-021": ("De Suurteig und s Unverständnis vo de Jünger", "Im Boot warnt Jesus vor em Suurteig vo de Pharisäer und vom Herodes; d Jünger dänked as Brot, wo fehlt. Jesus erinneret a beidi Speisige und fröget: Verstönd ir immer nonig?"),
  "TU-MRK-008-022-026": ("De Blind vo Betsaida", "Jesus heilt en Blinde vor em Dorf i zwei Schritt: Zerscht gseht er Mänsche wie Bäum, dänn alles dütlich."),
  "TU-MRK-008-027-030": ("Du bisch de Christus", "Uf em Wäg uf Cäsarea Philippi fröget Jesus, für wär en d Lüüt und d Jünger haltet. De Petrus seit: Du bisch de Christus. Jesus schärft ine ii, niemerem vo ihm z verzelle."),
  "TU-MRK-008-031-038": ("Liidesaachündigig und Nachfolg", "Jesus seit offe, dass de Mänschesohn mues liide, verworfe, tötet wärde und uferstaa. De Petrus widerspricht und wird zrächtgwise. Wär em nachefolge wott, söll sich sälber verleugne und sis Chrüüz träge; wär sis Läbe wott rette, verlüürt s."),
@@ -813,7 +814,7 @@ NOTES_DE = ["KI-Entwurf ohne fachliche Prüfung.",
             "Begriffe wie in der Arbeitsübersetzung von [[MRK.3.20-MRK.3.35]]: «Menge» für ὄχλος, «Amen, ich sage euch», «Siehe».",
             ("Die Zuordnung von Handschriften zu Lesarten in den Alternativen beruht auf maschineller Kollation "
              "(METHOD-AUTO-COLLATION-V1) bzw. auf der CNTR-Transkription, nicht auf eigener Prüfung der Handschriften.")]
-NOTES_GSW = ["KI-Entwurf ohni fachlichi Prüefig.", ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
+NOTES_GSW = ["KI-Entwurf ohni fachlichi Prüefig.", ("D Mundart isch nonig vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel («Jesus», «de Johannes»); Perfekt statt Präteritum, s historisch Präsens vom Markus bliibt; «wo» als Relativwort; "

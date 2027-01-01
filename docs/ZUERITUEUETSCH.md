@@ -315,7 +315,7 @@ Wikipedia, dazu Blogs und eine Mundartausgabe des Blick; dieselben Texte wie obe
 ### Angleichung vom 1.1.2027
 
 **Entscheid Andi Neck 2027-01-01: `Dunkelheit`, nicht «Fiischteri».** Das sagt heute niemand mehr. Gilt auch statt «Finschternis», in Lesetext, Wortzuordnung, Entscheiden, Zitaten,
-Zusammenfassungen und Erklärtexten. Entschieden ist nur das Hauptwort; `fiischter` und `verfiischteret` stehen bei den offenen Fragen. «Sunnefinschternis» bleibt.
+Zusammenfassungen und Erklärtexten. «Sunnefinschternis» bleibt. Das Eigenschafts- und das Tätigkeitswort folgen seit v1.77: `dunkel`, `verdunklet` (unten).
 
 Stehen im Urtext zwei Wörter für Dunkel nebeneinander, bleiben sie unterscheidbar, und gleiche Fügungen lauten gleich (Entscheid beim Vers):
 
@@ -339,6 +339,38 @@ geprüft mit `scripts/mundart.py`:
 - **Dehnungs-h bei `fahre`:** `überegfahre`, `Gfahr`.
 - **Mehrheitsformen:** `häb kei Angscht`, `gsündiget`, `Lügner`, `vo jedere Sünd`, `di Ältischte`, `grüesse`, `es röit mich`, `gfröit`, `Uchruut`.
 
+### Sieben Formen (Entscheid Andi Neck 2027-01-01, v1.77)
+
+Über alle 66 Bücher angewendet, in Lesetext, Wortzuordnung, Entscheiden, Lesarten, Zitaten, Zusammenfassungen und Erklärtexten; geprüft mit `scripts/mundart.py`.
+
+| Form | nicht | Regel |
+|---|---|---|
+| `in öis`, `i mir` | i öis, in mir | nächste Tabelle |
+| `nonig` | no nöd | für «noch nicht»: `Mini Ziit isch nonig da` ([[JHN.7.6]]) |
+| `Liib` | Körper | auch in den Gesetzestexten: `de Huut vo sim Liib` ([[LEV.13.2]]); Mehrzahl `Liiber` ([[NEH.9.37]]). Zusammensetzungen (`Körperteil`) und `körperlich` in Erklärtexten bleiben |
+| `dunkel`, `verdunklet`, `Verdunklig` | fiischter, finschter, verfiischteret | `isch … dunkel worde` ([[MRK.15.33]]), `im Dunkle` ([[LUK.12.3]]) |
+| `säg ich` | säge ich | nur dieses Verb und nur in dieser Stellung: `Drum säg ich öi` ([[MAT.6.25]]), aber `ich säge` |
+| `suscht` | susch | auch `umesuscht` |
+| `du dörfsch` | du darfsch | `Du dörfsch si nöd haa` ([[MAT.14.4]]), aber `er darf` |
+
+**`in` oder `i`:**
+
+| `in` | `i` |
+|---|---|
+| vor persönlichen Fürwörtern mit Vokal: `in öis`, `in öi`, `in ihm`, `in ihn`, `in ine`, `in ire` (in ihr, [[PSA.87.5]]) | vor `mir`, `dir`, `sich`: `Bliibed i mir` ([[JHN.15.4]]) |
+| vor dem unbestimmten Artikel `en`, `e`, `es`: `in es Buech` ([[REV.1.11]]) | vor Zahlen mit Konsonant: `i drü Täg` ([[MAT.26.61]]) |
+| vor Namen und Hauptwörtern ohne Artikel, die mit Vokal anfangen: `in Israel`, `in Ägypte`, `in Ewigkeit` | vor Begleitern: `i irem`, `i ire Auge`, `i irere`, `i öisem`, `i öiem`, `i allem`, `i alli`, `i aller`, `i ere`, `i eim`, `i einere` |
+| vor Namen mit Konsonant, wo es schon so stand: `in Juda`, `in Christus` | |
+| für «in den»: `in Himmel`, `in Tempel` | |
+
+**Anwendung des Entscheids** (Festlegung der leitenden Sitzung vom 1.1.2027, nicht im Wortlaut des Entscheids):
+- Begleiter, die vereinzelt mit `in` standen, haben `i`: `i sim Name` ([[JHN.20.31]]), `i däm` ([[1JN.2.5]]), ebenso `i de Hof` ([[JHN.18.15]], «in de» 14-mal gegen rund 7800-mal «i de»).
+- Alle Orts-, Volks- und Personennamen haben `in`, auch die vereinzelten mit `i`: `in Galatie` ([[GAL.1.2]]), `in Jakob` ([[NUM.23.21]]); ebenso `in Gott`, `in JHWH`, `in Jesus`.
+- Unverändert: ein Name als neuer Name (`sin Name i Jojakim gänderet`, [[2KI.23.34]]) und Buchnamen mit Kapitel (`i Jesaja 40–55`), weil es auch `i [[ISA.40.1]]` heisst.
+- **Gesicht und Blick:** «dunkel» passt dort nicht. Es heisst, was man heute sagt, mit dem Wortlaut des Urtexts im Entscheid beim Vers: `mis truurig Gsicht ablegge` ([[JOB.9.27]]), `Ich lueg öi nöd bös aa` ([[JER.3.12]]), `ganz bedrückt worde` ([[MRK.10.22]], wie [[GEN.40.7]]).
+- **Zwei Dunkel-Wörter im Vers** bleiben unterscheidbar: `dunkel wird s für öi … de Tag verdunklet sich` ([[MIC.3.6]], חשׁך und קדר).
+- **Eine andere Möglichkeit** beim Vers, die sonst gleich lauten würde wie der Lesetext, behält ihren Wortlaut: `De Liib`, andere Möglichkeit `De Körper` ([[1CO.6.13]]).
+
 ### Noch nicht entschieden (Stand 2027-01-01)
 
 Diese Formen stehen im Bestand gemischt. Bis zum Entscheid von Andi Neck gilt für neue Texte die Form in der ersten Spalte. Entschiedenes wandert als Regel nach oben, wird über alle Bücher
@@ -346,7 +378,6 @@ angewendet und dann in `scripts/mundart.py` geprüft. Gezählt mit `mundart.korp
 
 | Vorläufig | Andere Form | Anzahl | Frage |
 |---|---|---|---|
-| `suscht` | `susch` | 180 : 123 | |
 | `wie e Frau` | `wien e Frau` | 53 : 29 | vor Mitlaut; vor Selbstlaut gilt `wien en` |
 | `gsalbt` | `gsalbet` | 98 : 76 | |
 | `vile` | `vilne` | 137 : 62 | Wemfall Mehrzahl: `mit vile Wort` oder `mit vilne Wort` |
@@ -359,18 +390,21 @@ angewendet und dann in `scripts/mundart.py` geprüft. Gezählt mit `mundart.korp
 | `laa mich … la ghöre` | `laa mich … ghöre` | nicht gezählt | `laa` mit oder ohne `la` vor der Grundform |
 | `de Eländ` | `de Elände` | nicht gezählt | Wemfall Mehrzahl, nach dem Muster `de Arme` |
 | `Züüge` | `Züüg` | 72 : 68 | Einzahl («der Zeuge»); in der Mehrzahl gilt `Züüge` |
-| `fiischter`, `verfiischteret` | `dunkel`, `verdunklet` | 73 : nicht gezählt | nach dem Entscheid zu `Dunkelheit`: auch das Eigenschafts- und das Tätigkeitswort? `fiischter worde` ([[MRK.15.33]]), `im Fiischtere` ([[LUK.12.3]], [[ISA.29.15]]); 3-mal steht «finschter» |
 | `bereue` | `beröie` | 11 : 4 | neben `es röit mich`; ebenso das Nomen `Reue` |
-| `im Dunkle` | `im Dunkel` | 9 : 4 | wo kein zweites Dunkel-Wort danebensteht: [[PSA.91.6]], [[DEU.28.29]] gegen [[JOB.28.3]], [[PRO.7.9]] |
+| `im Dunkle` | `im Dunkel` | 21 : 6 | `vor de Pescht, wo im Dunkle umegaat` ([[PSA.91.6]]) gegen `zmitzt i de Nacht und im Dunkel` ([[PRO.7.9]]), `s Gstei im Dunkel` ([[JOB.28.3]]). In [[ISA.59.9]] und [[JOB.30.3]] steht ein zweites Dunkel-Wort daneben oder ein Genitiv danach |
+| `i` vor Eigenschaftswort mit Vokal | `in` | 49 : 15 | ohne Artikel: `nöie Wii i alti Schlüüch` ([[MAT.9.17]]), `i andere Sprache` ([[ACT.2.4]]) gegen `in ewiger Fiindschaft` ([[EZK.25.15]]). Vereinzelt steht `in` auch vor Konsonant: `in wiisse Chleider` ([[JHN.20.12]]) |
+| `i eis`, `i eini`, `i irgend`, `i öppisem`, `i öpperem` | `in eis` … | 39 : 0 | Fürwörter und Zahlwörter mit Vokal, die nicht im Entscheid stehen: `i eis vo de Boot iigstige` ([[LUK.5.3]]), `i irgend ere Bedrängnis` ([[2CO.1.4]]) |
+| `a öis`, `a ihm` | `an öis`, `an ihm` | 492 : 52 | gleiche Frage wie bei `in öis`: `damit ir a öis das lehred` ([[1CO.4.6]]) gegen `bis Bluet an ine abegloffe isch` ([[1KI.18.28]]) |
+| `immer nonig` | `immer no nöd` | 11 : 0 | «immer noch nicht»; folgt der Regel `nonig`, eine prüfende Instanz fragt nach: `Verstönd ir immer nonig?` ([[MRK.8.21]]) |
+| `im Adam` | `in Adam` | 1 : 0 | Name mit Artikel, neben `in Christus` im gleichen Vers: `wie im Adam alli sterbed, eso wärded au in Christus alli läbig gmacht` ([[1CO.15.22]]) |
 | `zerstreut` | `zerströit` | 82 : 10 | |
 | `häregange` | `häre gange` | 45 : 18 | nur nach `vor`, `hinder`, `gäge`: `vor ine häre gange`; gezählt mit `gaa`, `gange`, `gaat`, `gönd` |
-| `dörfsch` | `darfsch` | 43 : 7 | neben `er darf` |
 | `cha e` | `chan e` | 5 : 1 | vor dem weiblichen Artikel: `Chan e Frau` ([[ISA.49.15]]) |
 
-Dreizehn weitere Fragen mit Satzbeispielen und Zahlen stehen in der [Mundartprüfung vom 1.1.2027](MUNDARTPRUEFUNG-2027-01.md#neue-zweifelsfälle-für-andi), etwa `in öis` oder `i öis`, `nonig` oder `no nöd`, `Liib` oder `Körper`.
+Acht weitere Fragen mit Satzbeispielen und Zahlen stehen in der [Mundartprüfung vom 1.1.2027](MUNDARTPRUEFUNG-2027-01.md#neue-zweifelsfälle-für-andi), etwa `mer` oder `mir`, `dient` oder `dienet`, `d Tänn` oder `s Tänn`.
 
 Klar häufiger und nur noch anzugleichen: `Chrankheit` (119 : 28 `Chranket`), `mängisch` (23 : 2 `mängmal`), `Büüt` (80 : 10 `Büüti`), `sit` (216 : 16 `siit`), `erchänne` (392 : 31 `erkänne`; das Nomen `Erkänntnis` bleibt),
-`zwüsche` (528 : 11 `zwüsched`), `bsiegt` (29 : 2 `bsiigt`), `Lüge` (55 : 2 `Lugi`), `abgmüet` (16 : 2 `abgmüeht`), `wiit wäg vo` (206 : 24 `wiit ewäg vo`), `fangt … aa` (211 : 25 `faat … aa`).
+`zwüsche` (528 : 11 `zwüsched`), `bsiegt` (29 : 2 `bsiigt`), `Lüge` (55 : 2 `Lugi`), `abgmüet` (16 : 2 `abgmüeht`), `wiit wäg vo` (206 : 24 `wiit ewäg vo`), `fangt … aa` (211 : 25 `faat … aa`), `ich säge` (150 : 2 `ich säg`).
 
 ### Gott, Jesus und der Heilige Geist (Entscheid Andi Neck 2026-11-24)
 
