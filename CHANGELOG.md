@@ -9,6 +9,13 @@
 - **Umstrittenes steht beim Menschen:** Wo offen ist, ob zwei Namen denselben Menschen meinen, sagt der Eintrag das mit Stelle: Matthäus und Levi, Thaddäus und Judas, Kleopas und Klopas, Scheschbazzar und Serubbabel, Jischwi und Abinadab.
 - **Neue Prüfung** `scripts/namensabgleich.py`: Weicht eine Zuordnung von TIPNR ab und ist der Grund nicht eingetragen, bricht der Bau der App ab. Die Regel steht in [DATENMODELL.md](docs/DATENMODELL.md), «Gegenprobe». Fachlich ist das nicht geprüft.
 
+## v1.80 — 2027-01-01 — Mundart neu fassen: Arbeitsregeln und fünf Bücher in der gemeinsamen Ablage
+
+- **Fünf Arbeitsregeln** zu «Lesefluss zuerst» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4), aus der Probe mit Philipper und Obadja: Anrede bleibt beim «du», ein Zweck wird nicht als Tat erzählt, ein offener Genitiv bleibt offen, ein überleitendes δέ darf wegfallen, «Spruch vo JHWH» darf an eine Satzteilgrenze rücken. Festlegung der leitenden Sitzung, bis Andi Neck anders entscheidet.
+- **Zusammenfassungen in Mundart** dürfen bis drei Sätze mehr haben als im Hochdeutschen (bisher einen), weil die Mundart lange Sätze teilt.
+- **Titus, 2. und 3. Johannes, Jona und Rut** liegen jetzt in der gemeinsamen Ablage `texte_daten/`, nachgewiesen Zeichen für Zeichen gleich. Die alten Werkzeuge dieser Bücher sind stillgelegt. Am Bibeltext ändert sich nichts.
+- **Keine neue Fassung ohne echte Änderung:** Eine andere Reihenfolge der befolgten Lesarten oder ein leeres Feld zählt beim Schreiben nicht mehr als Änderung.
+
 ## v1.79 — 2027-01-01 — Mundart neu fassen: Jedes Buch wird nur einmal vergeben
 
 - **Aufträge und Reservierung für die Neufassung** in `scripts/auftrag.py`: `stand` zeigt, was neu gefasst, in Arbeit und offen ist; `naechste --mundart --reservieren` gibt genau einen Auftrag an genau eine Sitzung. Die 64 Bücher nach Philipper und Obadja ergeben 30 Aufträge; Bücher mit gemeinsamen Texten (Evangelien, Könige und Chronik, Jesaja und Jeremia mit 2. Könige, Judas mit 2. Petrus) kommen zusammen oder nacheinander ([UEBERSETZEN.md](docs/UEBERSETZEN.md#mundart-neu-fassen)). Am Bibeltext ändert sich nichts.

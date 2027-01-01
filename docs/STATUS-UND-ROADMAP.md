@@ -35,14 +35,8 @@ Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Erg
 | [[OBA.1.15]], [[JOL.1.15]], [[JOL.3.14]], [[ISA.13.6]], [[ZEP.1.7]] | Dänn nöch isch de Tag vo JHWH | Dänn de Tag vo JHWH isch nöch |
 | [[PHP.2.15]], [[DEU.32.5]] | e verchehrti und verdrähti Generation | e chrummi und verdrähti Generation |
 
-- **Regelvorschläge zu [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Abschnitt 4:**
-  - Wechselt der hebräische Text mitten in der Anrede von «du» zu «er», bleibt die Mundart beim «du», mit Entscheid ([[OBA.1.3]], [[OBA.1.7]]).
-  - Ein Zwecksatz («damit», ἵνα) wird nicht als geschehene Tat erzählt ([[PHP.2.30]]), ein Bedingungssatz nicht in Fragen aufgelöst ([[PHP.2.1]]).
-  - Ein Genitiv, der im Urtext offen ist, bleibt offen («Frucht vo de Grächtigkeit», [[PHP.1.11]]); nur wo man ihn so nicht versteht, wird er aufgelöst, mit Entscheid.
-  - Leitet ein δέ nur über, fällt es am Anfang eines Abschnitts weg, mit Vermerk in der Wortzuordnung.
-  - «Spruch vo JHWH» darf an eine Satzteilgrenze rücken ([[OBA.1.8]]).
+- **Fünf Arbeitsregeln zu [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Abschnitt 4,** gelten seit dem 2027-01-01 als Festlegung der leitenden Sitzung; Andi Neck kann sie bestätigen oder ändern.
 - **Vorschläge zu den Erklärtexten:**
-  - Zusammenfassungen dürfen in der Mundart bis drei Sätze mehr haben als im Hochdeutschen; `zusammenfassungen.py` erlaubt einen.
   - Ein Zitat aus der Bibel steht in Erklärtexten nach dem Lesetext; eine wörtlichere Wiedergabe nur mit dem Zusatz «wörtlich» und dem Urtextwort.
   - Nach einem Satz über Gott oder Christus steht in Zusammenfassungen wieder der Name statt «er».
   - Kernanalysen der übrigen Propheten durchsehen: Eine Ankündigung steht auch in der Zusammenfassung in der Zukunft (in Obadja stand teils die Gegenwart).

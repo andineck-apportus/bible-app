@@ -161,10 +161,7 @@ Zwölf Bücher entstanden mit eigenen Werkzeugen (`scripts/authoring/<buch>_text
 
 | Buch | Stand 2027-01-01 (Probelauf) | Vorher nötig |
 |---|---|---|
-| Philipper, Obadja | überführt | |
-| Titus, 2. Johannes, 3. Johannes | Nachweis besteht | nichts |
-| Jona | Nachweis besteht | 3 strittige Stellen je Sprache beurteilen, ältere Mundartformen |
-| Rut | Nachweis besteht | 15 strittige Stellen je Sprache beurteilen, ältere Mundartformen |
+| Philipper, Obadja, Titus, 2. Johannes, 3. Johannes, Jona, Rut | überführt | In Jona 3 und in Rut 15 strittige Stellen je Sprache beurteilen; das geschieht mit der Neufassung |
 | 1. Johannes | besteht nicht | In [[1JN.5.10]] passt die Wortzuordnung im Bestand nicht zum Vers; zuerst dort berichtigen |
 | Johannes | besteht nicht | Entscheide und Lesarten weichen im Format ab (Entscheide ohne `note`); [[JHN.7.53-JHN.8.11]] in ⟦ ⟧ |
 | Matthäus, Markus, Lukas | geht noch nicht | Ein Teil der Kapitel liegt in mehreren veröffentlichten Datensätzen; `buch_text.py` kennt nur ganze Kapitel. Das Werkzeug braucht eine Aufteilung je Kapitel, damit die IDs bleiben |
