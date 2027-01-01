@@ -527,8 +527,8 @@ def stelle_satz(e, D, s):
     if "{haus}" in text:   # «von Esra: Meschullam»: er ist das Oberhaupt der Sippe Esra
         x = re.search({"de": rf"[vV]on ([\wäöüëï-]+): {re.escape(e['name'])}", "gsw": rf"[vV]om ([\wäöüëï-]+): (?:de )?{re.escape(e['name'])}"}[s], D.text[s].get(verse[0], ""))
         text = text.replace("{haus}", x and {"de": f", für die Sippe {x[1]}", "gsw": f", für d Sippe {x[1]}"}[s] or "")
-    for v in re.findall(r"[{][+]([A-Z0-9.]+)[}]", text):   # die Stelle, an der es steht, neben der Liste der Namen
-        verse, text = sorted({*verse[:1], v}, key=lage), text.replace(f"{{+{v}}}", "")
+    if dazu := re.findall(r"[{][+]([A-Z0-9.]+)[}]", text):   # die Stelle, an der es steht, neben der Liste der Namen
+        verse, text = sorted({*verse[:1], *dazu}, key=lage), re.sub(r"[{][+][A-Z0-9.]+[}]", "", text)
     if rolle == "ahne" and f[1] == "alle" and ERZAEHLT.match(f[3]):   # «Genannt in der Geschichte von …»: er tritt dort nicht auf
         return {"de": "Genannt ", "gsw": "Gnännt "}[s] + klein(text), verse
     if f[1] == "alle" or rolle == "kopf":
@@ -712,11 +712,12 @@ def text(e, D, K, s):
         L.append(x)
     orte = [K[i] for i, _ in e["children"] if i in K and K[i].get("_uid") in D.regel["ort"]]
     if orte and not any(o["name"] in " ".join(L) for o in orte):
-        x = reihe([mit_von(o["name"], o["gender"], s) for o in orte], "und")
+        mit_von_ort = lambda o: f"vo {o['name']}" if s == "gsw" and any(f"vo {o['name']}" in D.text["gsw"].get(r, "") for r in o["refs"]) else mit_von(kurzname(o["name"]), o["gender"], s)
+        x = reihe([mit_von_ort(o) for o in orte], "und")
         r = next((y for y in e["refs"] if y in orte[0]["refs"]), e["refs"][0])
         alle = [K[i] for i, _ in e["children"]]
         if len(alle) > len(orte):   # «Eschton zeugte Bet-Rafa, Paseach und Tehinna»
-            y, x = x, reihe([mit_von(kurzname(o["name"]), o["gender"], s) for o in alle], "und")
+            y, x = x, reihe([mit_von_ort(o) for o in alle], "und")
             L.append({"de": f"Vater {x} ([[{r}]]); bei {y.removeprefix('von ')} ist vielleicht der Ort gemeint.", "gsw": f"Vatter {x} ([[{r}]]); bi {' und '.join(o['name'] for o in orte)} isch villicht de Ort gmeint."}[s])
         else:
             L.append({"de": f"Vater {x} ([[{r}]]); vielleicht ist der Ort gemeint.", "gsw": f"Vatter {x} ([[{r}]]); villicht isch de Ort gmeint."}[s])
@@ -759,7 +760,8 @@ def text(e, D, K, s):
         L.append({"de": f"Ob {er} {'dieselbe' if e['gender'] == 'w' else 'derselbe'} ist wie {b}, sagt der Text nicht.",
                   "gsw": f"Öb {er} {'di gliich' if e['gender'] == 'w' else 'de gliich'} isch wie {b}, seit de Text nöd."}[s])
     if e.get("_viele"):
-        L.append({"de": f"In der Zeit Esras und Nehemias heissen mehrere so; ob {er} {'eine' if e['gender'] == 'w' else 'einer'} von ihnen ist, sagt der Text nicht.",
+        L.append({"de": "In der Zeit Esras und Nehemias heissen noch weitere so.", "gsw": "I de Ziit vom Esra und vom Nehemia heissed no wiiteri eso."}[s] if e.get("maybe") else
+                 {"de": f"In der Zeit Esras und Nehemias heissen mehrere so; ob {er} {'eine' if e['gender'] == 'w' else 'einer'} von ihnen ist, sagt der Text nicht.",
                   "gsw": f"I de Ziit vom Esra und vom Nehemia heissed mehreri eso; öb {er} {'eini' if e['gender'] == 'w' else 'eine'} vo ine isch, seit de Text nöd."}[s])
     if e.get("_weit"):
         a, b = e["_weit"]
@@ -921,7 +923,7 @@ def liste(D):
         if u in D.regel["erschlossen"]:
             e["identity"], e["_erschlossen"] = "inferred", D.regel["erschlossen"][u][0].split(",")
     for k, e in E.items():
-        if not e["epoch"]:
+        if not e["epoch"] and any(D.stellen[i][2][0] != "-" for i in map(D.zeile, e["refs"]) if i is not None):   # im Stammbaum sagt die Ehe noch keine Zeit
             ehe = {(E[x]["epoch"] if x in E else D.P[x]["e"]) for x, s in e["partners"] if s} - {""}
             e["epoch"] = ehe.pop() if len(ehe) == 1 else ""
         if not e["epoch"]:
@@ -1017,7 +1019,8 @@ JAHRE = (("2CH.11.1-2CH.12.16", 920), ("2CH.14.1-2CH.16.14", 890), ("1KI.22.1-1K
 def zu_weit(a, b):
     """Liegen die Stellen zweier Menschen mehr als siebzig Jahre auseinander?"""
     x, y = ({j for r in e["refs"] for S, j in JAHRE if trifft(r, S)} for e in (a, b))
-    return bool(x and y) and min(abs(i - j) for i in x for j in y) > 70
+    fa, sa, fb, sb = (any(e["_rollen"].get(r) == "kopf" and trifft(r, S) for r in e["refs"]) for e in (a, b) for S in (FRUEH, SPAET))   # die ersten Heimkehrer und die Zeit Esras
+    return (fa, sa, fb, sb) in ((True, False, False, True), (False, True, True, False)) or bool(x and y) and min(abs(i - j) for i in x for j in y) > 70
 
 
 # Überschriften der Listen nach dem Exil: wer Priester, Levit oder aus dem Volk ist
