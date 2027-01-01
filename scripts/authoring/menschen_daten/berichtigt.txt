@@ -6,9 +6,12 @@
 # name|Kennung|Name=Stellen;Name=Stellen           Name nach unserer Übersetzung, wo die Wortzuordnung ihn nicht hergibt; der erste ist der Hauptname
 # neu|Name@STELLE|Name|m oder w|Stellen|Grund      eigener Mensch, den TIPNR mit einem anderen zusammenlegt oder nicht führt
 # vater, mutter, partner, geschwister|Kennung|Kennung oder -|Grund    ersetzt die Angabe aus TIPNR; «-»: nicht belegt; «?» vor der Kennung: wahrscheinlich, im Text nicht gesagt
-# kind|Kennung|Mensch bei uns,-Mensch bei uns|Grund  Kind, das schon einen Eintrag in der App hat: im Text gesagt oder mit «-» nicht gesagt
+# kind|Kennung|Mensch bei uns,-Mensch bei uns|Grund  Kind, das schon einen Eintrag in der App hat: im Text gesagt, mit «-» nicht gesagt, mit «?» offen
 # geschlecht|Kennung|m, w oder -|Grund             berichtigt; «-»: im Text nicht gesagt
 # vielleicht|Kennung|Kennung|Grund                 könnte derselbe Mensch sein
+# zwei|Kennung|Kennung|Grund                       sicher zwei Menschen, obwohl auch Vater oder Kind gleich heissen
+# rolle|Kennung|Stellen|ahne, sippe oder kopf|Grund   dort nur als Vater, Mutter oder Vorfahr genannt, wo die Wortfolge es nicht zeigt
+# erschlossen|Kennung|Stellen|Grund              dass diese Stellen ihn meinen, sagt der Text nicht
 # volk|Kennung|Stellen|Grund                       dort steht der Name für das Volk oder die Sippe, die nach ihm heisst
 # gewiss|Kennung|Grund                             alle Stellen meinen denselben Menschen, auch wo die Prüfung keinen Beleg findet
 # ort|Kennung|Grund                                der Name kann auch ein Ort sein
@@ -439,7 +442,7 @@ vater|Asarja@1CH.9.11|-|«Sohn Hilkijas»: welcher Hilkija, ist offen
 
 # --- Kinder, die schon einen Eintrag in der App haben
 kind|Abiel@1Sa.9.1-1Ch|ner|1SA.14.51
-kind|Beriah@1Ch.7.23|scheera|1CH.7.24: «seine Tochter»
+kind|Beriah@1Ch.7.23|?scheera|1CH.7.24: «seine Tochter»
 kind|Cainan@Luk.3.36|schelach|LUK.3.35-36
 kind|Ephrathah@Rut.1.2-1Ch|-hur,-ram|1CH.2.19 nennt Hur, den Grossvater Bezalels; ob der Hur neben Mose derselbe ist, sagt der Text nicht. Ram ist ein Sohn Hezrons
 kind|Gilead@Jdg.11.1-|jiftach|JDG.11.1
@@ -557,7 +560,7 @@ zusatz|Schebna@2KI.18.18|Schreiber am Hof Hiskijas; verhandelt mit dem Gesandten
 zusatz|Hosai@2CH.33.19|Nach ihm heisst eine Schrift, die die Chronik zu König Manasse nennt.|Nach im heisst e Schrift, wo d Chronik zum Chönig Manasse nännt.
 zusatz|Jonatan@1CH.27.32|Onkel Davids, Ratgeber und Schreiber.|Em David sin Onkel, Ratgäber und Schriiber.
 zusatz|Jonatan@2SA.21.21|Neffe Davids; erschlägt in Gat einen Mann mit vierundzwanzig Fingern und Zehen.|Em David sin Neffe; erschlaat z Gat en Maa mit vierezwänzg Finger und Zehe.
-zusatz|Elihu@1Ch.27.18|Aus den Brüdern Davids, Oberster über den Stamm Juda.|Us de Brüeder vom David, de Oberschti über de Stamm Juda.
+zusatz|Elihu@1Ch.27.18|=Oberster des Stammes Juda ([[1CH.27.18]]). Die Liste der Brüder in [[1CH.2.13-1CH.2.15]] nennt ihn nicht.|=De Oberscht vom Stamm Juda ([[1CH.27.18]]). D Lischte vo de Brüeder i [[1CH.2.13-1CH.2.15]] nännt en nöd.
 zusatz|Abigail@2Sa.17.25-1Ch|Schwester Zerujas und Mutter Amasas. Die Chronik zählt sie zu den Schwestern Davids, das Samuelbuch nennt sie Tochter des Nahasch.|D Schwöschter vo de Zeruja und d Mueter vom Amasa. D Chronik zellt si zu de Schwöschtere vom David, s Samuelbuech nännt si Tochter vom Nahasch.
 zusatz|Jahdai@1Ch.2.47|Ob Jahdai ein Mann oder eine Frau ist, sagt der Text nicht.|Öb de Jahdai en Maa oder e Frau isch, seit de Text nöd.
 zusatz|Klopas@JHN.19.25|Eine der Frauen am Kreuz Jesu heisst nach ihm «Maria, die Frau des Klopas».|Eini vo de Fraue am Chrüüz vo Jesus heisst nach im.
@@ -678,3 +681,74 @@ zusatz|Rephaiah@1Ch.3.21|Wie er mit Hananja verwandt ist, sagt der Text nicht.|W
 zusatz|Arnan@1Ch.3.21|Wie er mit Hananja verwandt ist, sagt der Text nicht.|Wien er mit em Hananja verwandt isch, seit de Text nöd.
 zusatz|Obadiah@1Ch.3.21|Wie er mit Hananja verwandt ist, sagt der Text nicht.|Wien er mit em Hananja verwandt isch, seit de Text nöd.
 zusatz|Shecaniah@1Ch.3.21-|Wie er mit Hananja verwandt ist, sagt der Text nicht.|Wien er mit em Hananja verwandt isch, seit de Text nöd.
+
+# --- Zweite Stichprobe (2027-01-01) und die Prüfung auf gleiche Ahnenreihen
+vater|Zichri@1Ch.9.15-Neh|asaf|Stammbaum mit Lücken: Nachkomme
+vater|Galal@1Ch.9.16-Neh|jedutun|Stammbaum mit Lücken: Nachkomme
+partner|Abihail@2Ch.11.18|Jerimoth@2Ch.11.18|unser Text: Mutter der Braut
+rolle|Abihail@2Ch.11.18|2CH.11.18|ahne|als Mutter genannt
+erschlossen|Mattaniah@Neh.11.22-|NEH.12.35|anderer Sohn, der Vater heisst Michaja
+erschlossen|Mica@Neh.11.22-|NEH.12.35|heisst dort Michaja
+erschlossen|Teman@Gen.36.11-Job|GEN.36.42,1CH.1.53|zweite Liste der Oberhäupter, «nach ihren Orten»
+erschlossen|Kenaz@Gen.36.11-1Ch|GEN.36.42,1CH.1.53|zweite Liste der Oberhäupter, «nach ihren Orten»
+vielleicht|Mattaniah@Neh.11.22-|Mattaniah@1Ch.9.15-Neh|
+vielleicht|Mica@Neh.11.22-|Mica@1Ch.9.15-Neh|
+vielleicht|Nahash@2Sa.10.2-1Ch|nahasch|
+vielleicht|Nahash@2Sa.17.27|Nahash@2Sa.10.2-1Ch|
+vielleicht|Hezekiah@Zep.1.1|hiskija|
+vielleicht|Shaphan@Ezk.8.11|schafan|
+vielleicht|Kish@Est.2.5|kisch|
+vielleicht|Hilkiah@Jer.1.1|hilkija|
+vielleicht|Eliashib@Ezr.10.6|eljaschib|
+vielleicht|Sallu@Neh.11.7|Sallu@1Ch.9.7|
+vielleicht|Meshullam@Neh.11.7|Meshullam@1Ch.9.7|
+vielleicht|Malchijah@1Ch.9.12-Neh|Malchiah@Jer.21.1-|
+vielleicht|Schechanja@NEH.3.29|Shecaniah@1Ch.3.21-|
+vielleicht|Shemaiah@Neh.3.29|Shemaiah@1Ch.3.22|
+vielleicht|Achsah@1Ch.2.49|achsa|
+neu|Malkija@JER.38.6|Malkija|m|JER.38.6|«der Sohn des Königs»: ob er der Vater Paschhurs ist, sagt der Text nicht
+nicht|Malchiah@Jer.21.1-|JER.38.6|eigener Eintrag
+vielleicht|Malkija@JER.38.6|Malchiah@Jer.21.1-|
+zusatz|Malkija@JER.38.6|=Im Text: «der Sohn des Königs». In seine Zisterne im Wachthof wird Jeremia geworfen ([[JER.38.6]]).|=Im Text: «de Sohn vom Chönig». I sini Zischterne im Wachthof wird de Jeremia gworfe ([[JER.38.6]]).
+zwei|Ahitub@1Ch.6.11-Ezr|Ahitub@2Sa.8.17-1Ch|beide in derselben Ahnenreihe (1CH.6.7-12)
+zwei|Amariah@1Ch.6.11-Ezr|Amariah@1Ch.6.7-|beide in derselben Ahnenreihe (1CH.6.7-12)
+zwei|Joel@2Ch.29.12|Shaul@1Ch.6.24-|unter König Hiskija; der andere ist ein Vorfahr Hemans
+zwei|Azariah@2Ch.29.12a|Uzziah@1Ch.6.24-|unter König Hiskija; der andere ist ein Vorfahr Hemans
+zwei|Jonatan@2SA.21.21|Jonathan@2Sa.23.32-1Ch|Neffe Davids und ein Harariter
+zwei|Azariah@1Ch.6.10-Ezr|Azariah@2Ch.28.12|ein Priester und ein Efraimiter
+zwei|Johanan@1Ch.6.9-|Johanan@2Ch.28.12|ein Priester und ein Efraimiter
+zwei|Joah@1Ch.6.21-|Joah@2Ch.29.12a|unter König Hiskija; der andere ist ein Vorfahr Asafs
+zwei|Zimmah@1Ch.6.20-|Zimmah@2Ch.29.12|unter König Hiskija; der andere ist ein Vorfahr Asafs
+zwei|Amasai@1Ch.6.25-|Amasai@2Ch.29.12|unter König Hiskija; der andere ist ein Vorfahr Hemans
+zwei|Mahat@1CH.6.35|Mahath@2Ch.29.12|unter König Hiskija; der andere ist ein Vorfahr Hemans
+geschwister|Joel@1Ch.11.38|Nathan@2Sa.23.36-1Ch|«der Bruder Natans»
+geschwister|Nathan@2Sa.23.36-1Ch|Joel@1Ch.11.38|«der Bruder Natans»
+geschwister|Lotan@Gen.36.20-1Ch|Timna@Gen.36.12-1Ch|GEN.36.22
+geschwister|Elihu@1Ch.27.18|david|«einer von den Brüdern Davids»
+erschlossen|Nathan@2Sa.23.36-1Ch|1CH.11.38|dort steht Joël statt Jigal
+zusatz|Ephai@Jer.40.8|=Seine Söhne sind unter den Offizieren, die nach der Zerstörung Jerusalems zu Gedalja kommen ([[JER.40.8]]). Im Text: «der Netofatiter».|=Sini Söhn sind under den Offizier, wo nach de Zerstörig vo Jerusalem zum Gedalja chömed ([[JER.40.8]]). Im Text: «de Netofatiter».
+zusatz|Nicolaus@Act.6.5|=Einer der sieben Männer, die in Jerusalem für den täglichen Dienst gewählt werden; Proselyt aus Antiochien ([[ACT.6.5]]).|=Eine vo de sibe Manne, wo z Jerusalem für de tääglich Dienscht gwählt werded; Proselyt us Antiochie ([[ACT.6.5]]).
+zusatz|Narcissus@Rom.16.11|=Paulus grüsst Leute aus seinem Haus; ob er selbst an Jesus glaubt, sagt der Text nicht ([[ROM.16.11]]).|=De Paulus grüesst Lüüt us sim Huus; öb er sälber a Jesus glaubt, seit de Text nöd ([[ROM.16.11]]).
+zusatz|Mikloth@1Ch.27.4|=Vorsteher in der Abteilung Dodais, der Heerführer für den zweiten Monat ist ([[1CH.27.4]]).|=Vorsteher i de Abteilig vom Dodai, wo Heerfüerer für de zweit Monet isch ([[1CH.27.4]]).
+zusatz|Dodo@Jdg.10.1|=Grossvater des Richters Tola ([[JDG.10.1]]).|=Grossvatter vom Richter Tola ([[JDG.10.1]]).
+zusatz|Joash@1Ki.22.26-2Ch|=Im Text: «der Sohn des Königs». Zu ihm und zu Amon lässt König Ahab den Propheten Micha bringen ([[1KI.22.26]]).|=Im Text: «de Sohn vom Chönig». Zu ihm und zum Amon laat de Chönig Ahab de Prophet Micha bringe ([[1KI.22.26]]).
+zusatz|Rechab@2Ki.10.15-Jer|Nach ihm heissen die Rechabiter ([[JER.35.6]]).|Nach im heissed d Rechabiter ([[JER.35.6]]).
+vater|Esarhaddon@2Ki.19.37-Isa|sanherib|2KI.19.37: «sein Sohn Asarhaddon» meint den Sohn Sanheribs
+vater|Shelomith@Ezr.8.10|-|Josifja ist der Vater dessen, dessen Name im hebräischen Text fehlt
+vater|Timna@Gen.36.12-1Ch|?Seir@Gen.36.20-1Ch|erschlossen: «die Schwester Lotans»
+erschlossen|Timna@Gen.36.12-1Ch|GEN.36.22,GEN.36.40|Nebenfrau des Elifas, Schwester Lotans, Oberhaupt: ob immer dieselbe, sagt der Text nicht
+rolle|Anak@Num.13.22-Jdg|NUM.13.22,NUM.13.28,JOS.15.14|sippe|«die Nachkommen Anaks»
+rolle|Aristobulus@Rom.16.10|ROM.16.10|ahne|Hausherr
+rolle|Azariah@Neh.3.23-|NEH.3.24|kopf|baut neben seinem Haus (NEH.3.23)
+rolle|Haggedolim@Neh.11.14|NEH.11.14|ahne|nur als Vater genannt
+rolle|Pyrrhus@Act.20.4|ACT.20.4|ahne|nur als Vater genannt
+rolle|Rapha@2Sa.21.16-1Ch|2SA.21.16,2SA.21.18,2SA.21.20,2SA.21.22,1CH.20.6,1CH.20.8|sippe|«Nachkommen Rafas»
+rolle|Simon@Mat.26.6-Luk|MAT.26.6,MRK.14.3|kopf|Gastgeber
+rolle|Zabbai@Neh.3.20|NEH.3.20|ahne|nur als Vater genannt
+rolle|Hassenua@1CH.9.7|NEH.11.9,1CH.9.7|ahne|nur als Vater genannt
+zusatz|Aristobulus@Rom.16.10|=Paulus grüsst Leute aus seinem Haus; ob er selbst an Jesus glaubt, sagt der Text nicht ([[ROM.16.10]]).|=De Paulus grüesst Lüüt us sim Huus; öb er sälber a Jesus glaubt, seit de Text nöd ([[ROM.16.10]]).
+vater|Isshiah@1Ch.24.21-|Rehabiah@1Ch.23.17-|1CH.24.21: «von den Söhnen Rehabjas: das Oberhaupt Jischija»
+zusatz|Rapha@2Sa.21.16-1Ch|=Seine Nachkommen aus Gat kämpfen gegen David und seine Männer ([[2SA.21.16]], [[2SA.21.22]]).|=Sini Nachkomme us Gat kämpfed gäge de David und sini Manne ([[2SA.21.16]], [[2SA.21.22]]).
+zusatz|Henadad@Ezr.3.9-Neh|=Nach diesem Namen heisst eine Sippe der Leviten, die beim Bau des Tempels und der Mauer hilft ([[EZR.3.9]], [[NEH.3.18]]).|=Nach däm Name heisst e Sippe vo de Levite, wo bim Bau vom Tempel und vo de Muur hilft ([[EZR.3.9]], [[NEH.3.18]]).
+zusatz|Beriah@1Ch.7.23|=Der Vers erklärt den Namen: «denn in seinem Haus war Unglück geschehen» ([[1CH.7.23]]).|=De Värs erchläärt de Name mit em Unglück, wo i sim Huus passiert isch ([[1CH.7.23]]).
+rolle|Harim@NEH.12.15|NEH.12.15|sippe|«von Harim: Adna»: das Haupt ist Adna

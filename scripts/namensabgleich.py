@@ -23,7 +23,7 @@ import lesefluss_welt
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DATEN = ROOT / "scripts/authoring/menschen_daten"
 REGISTER = ROOT / "data/name-registers/NAMEREG-STEP-TIPNR.json"
-ARTEN = {"stamm": "Stamm oder Volk statt des Menschen", "text": "anderer Text oder anderes Wort", "zaehlung": "andere Zählung", "streit": "umstrittene Gleichsetzung",
+ARTEN = {"stamm": "Stamm oder Volk statt des Menschen", "ort": "Ort oder Bau, der nach ihm heisst", "text": "anderer Text oder anderes Wort", "zaehlung": "andere Zählung", "streit": "umstrittene Gleichsetzung",
          "tipnr": "Fehler in TIPNR", "eigen": "von uns anders entschieden"}
 ALS_MENSCH = ("name", "variant", "alternative")
 grund = lambda k: re.sub(r"[A-Za-z]$", "", k.split("@")[0])
@@ -92,7 +92,7 @@ def verse_eigen():
         for ref, codes in eigennamen.woerter(b).items():
             for k in codes:
                 for r, wer in Z.kennung.get(k, []):
-                    if not r or f"{ref}.".startswith(f"{r}."):
+                    if (not r or f"{ref}.".startswith(f"{r}.")) and ref not in Z.nicht[wer]:
                         name[wer].add(ref)
         for ref, ids in Z.je_vers(b).items():
             for wer in ids:
@@ -136,7 +136,24 @@ def geteilt():
     return {u for _, (a, u, *_) in zeilen("abweichungen.txt") if a == "geteilt"}
 
 
+# Nach Menschen benannte Orte und Bauten: Der Name steht da, gemeint ist der Ort
+ORTSNAMEN = {"david": r"Davidsstadt|(?:Stadt|Turm) Davids", "saul": r"Gibea Sauls(?!,)", "jakob": "Quelle Jakobs", "salomo": "Säulenhalle Salomos"}
+# Wendungen, in denen «Jakob» oder «Israel» den Menschen meint, nicht das Volk
+JAKOB = re.compile(r"Isaaks?,? und (?:Jakob|Israel)|Erstgeborenen? (?:Israels|Jakobs)|Sohne?s (?:Israels|Jakobs)|(?:die|der) Söhne? (?:Israels|Jakobs): ")
 STAMMVAETER = "Ruben Simeon Levi Juda Dan Naftali Gad Ascher Issachar Sebulon Josef Benjamin Manasse Efraim".split()
+
+
+def ortsnamen():
+    """Verse, in denen ein Mensch zugeordnet ist, der Name aber nur einen Ort oder Bau nennt («Davidsstadt»)"""
+    P, _ = welt()
+    (namen, alle), aus = verse_eigen(), []
+    for p in sorted((ROOT / "data/translations").glob("TRANS-*-DE-*WORKING.json")):
+        for r, t in json.loads(p.read_text(encoding="utf-8")).get("text_by_reference", {}).items():
+            for pid, muster in ORTSNAMEN.items():
+                if r in alle[pid] and (m := re.search(muster, t)) and not re.search(rf"(?<![\wäöü-]){P[pid]['n']}", re.sub(muster, "", t)):
+                    if r in namen[pid]:
+                        aus.append((r, pid, m[0]))
+    return aus
 
 
 def eingesetzt():
@@ -180,6 +197,8 @@ def eingesetzt():
                 if x not in da[r] and not re.search(wort(re.escape(x)), im_urtext[r]):
                     aus.append((r, x, t))
             aus += [(r, n, t) for n in {m[1] or m[2] for m in stamm.finditer(t)} if n not in da[r]]
+            if JAKOB.search(t) and r not in alle["jakob"]:
+                aus.append((r, "Jakob", t))
     return sorted(aus, key=lambda x: (lage(x[0]), x[1]))
 
 
@@ -234,6 +253,8 @@ def pruefe():
         if not x:
             i = t.find(n)
             fehler.append(f"{r}: {n} steht in unserem Text, ist dort aber niemandem zugeordnet: … {t[max(0, i - 50):i + 50]} …")
+    for r, pid, ort in ortsnamen():
+        fehler.append(f"{r}: {pid} steht dort, gemeint ist der Ort «{ort}»; «!{r}» beim Menschen")
     fehler += [f"{wo}: eingesetzt {n} {m} trifft nichts mehr" for n, m, wo in ausnahme if (n, m, wo) not in traf]
     return fehler, klar
 

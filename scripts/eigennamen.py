@@ -76,7 +76,7 @@ class Zuordnung:
     """Sammelt Kennungen und Stellen je Schlüssel und gibt je Vers die Schlüssel in der Reihenfolge des Textes zurück."""
 
     def __init__(self):
-        self.kennung, self.stelle = collections.defaultdict(list), collections.defaultdict(list)
+        self.kennung, self.stelle, self.nicht = collections.defaultdict(list), collections.defaultdict(list), collections.defaultdict(set)
 
     def merke(self, wer, codes=(), refs=()):
         for k in codes:
@@ -85,6 +85,10 @@ class Zuordnung:
             if (ref, wer) not in self.kennung[code]:
                 self.kennung[code].append((ref, wer))
         for r in refs:
+            if r[0] == "!":   # dort gilt die Kennung nicht ihm: «Davidsstadt»
+                assert STELLE.fullmatch(r[1:]) and "-" not in r, f"{wer}: Stelle {r}"
+                self.nicht[wer].add(r[1:])
+                continue
             assert STELLE.fullmatch(r), f"{wer}: Stelle {r}"
             self.stelle[r.split(".")[0]].append((r, wer))
 
@@ -93,7 +97,7 @@ class Zuordnung:
         for ref, codes in woerter(buch).items():
             for k in codes:
                 for r, wer in self.kennung.get(k, []):
-                    if (not r or f"{ref}.".startswith(f"{r}.")) and wer not in out[ref]:
+                    if (not r or f"{ref}.".startswith(f"{r}.")) and wer not in out[ref] and ref not in self.nicht[wer]:
                         out[ref].append(wer)
         for r, wer in self.stelle.get(buch, []):
             for v in bereich(r, alle):

@@ -74,6 +74,8 @@ faelscht("Ehe nur auf einer Seite", lambda F: F[next(x for x, _ in F[p]["partner
 faelscht("derselbe Mensch zweimal", lambda F: F.update({"doppelt": dict(F[a], _uid=F[a]["_uid"])}), "seltener, als Menschen so heissen")
 faelscht("unbekannte Zeit", lambda F: F[a].update(epoch="steinzeit"), "Epoche steinzeit")
 faelscht("Mundart", lambda F: F[a]["text"].update(gsw="Er hät zwee Söhn."), "Mundart")
+v = next(k for k, e in E.items() if e["_uid"] == "Haggedolim@Neh.11.14")   # «Sabdiël, der Sohn Haggedolims»: im Amt ist der Sohn
+faelscht("Vater in einer Amtsliste als Beteiligter", lambda F: (F[v]["_rollen"].update({"NEH.11.14": "kopf"}), F[v].update(_uid="ohne Entscheid")), "nur als Vater, Sippe oder Hausherr")
 
 # Die Gegenprobe meldet genau die zwei Verwechslungen, mit denen sie begonnen hat
 ok("Gegenprobe ohne Fehler", not (f := ab.pruefe()[0]), f[:3])
@@ -95,9 +97,12 @@ for pid, ref in (("maria", "MAT.27.56"), ("boas", "1KI.7.21")):
 # Ein Name, den nur unsere Übersetzung nennt, und ein Stammvater, dessen Kennung dem Stamm gilt
 namen, alle = ab.verse_eigen()
 echt = ab.verse_eigen
-for pid, ref in (("mose", "EXO.33.18"), ("manasse", "NUM.32.40")):
+for pid, ref in (("mose", "EXO.33.18"), ("manasse", "NUM.32.40"), ("jakob", "1KI.18.36")):
     ab.verse_eigen = lambda: (namen, {**alle, pid: set(alle[pid]) - {ref}})
     ok(f"gemeldet: {pid} fehlt bei {ref}", any(x[0] == ref for x in ab.eingesetzt()))
+for pid, ref in (("david", "1KI.3.1"), ("saul", "ISA.10.29")):   # «Davidsstadt», «Gibea Sauls»: der Ort, nicht der Mensch
+    ab.verse_eigen = lambda: ({**namen, pid: set(namen[pid]) | {ref}}, {**alle, pid: set(alle[pid]) | {ref}})
+    ok(f"gemeldet: {pid} bei {ref}", any(x[:2] == (ref, pid) for x in ab.ortsnamen()))
 ab.verse_eigen = echt
 
 if schlecht:
