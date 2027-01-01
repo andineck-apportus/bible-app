@@ -714,7 +714,7 @@ def pruefungen():
             print("Eine andere Sitzung prüft gerade; warte …", flush=True)
             fcntl.flock(sperre, fcntl.LOCK_EX)
         with concurrent.futures.ThreadPoolExecutor(3) as ex:
-            f = [x for g in ex.map(lambda a: py(*a), (["validate"], ["build_app"], ["test_versification", "test_fassungen", "test_import", "test_auftrag"])) for x in g]
+            f = [x for g in ex.map(lambda a: py(*a), (["validate"], ["build_app"], ["test_versification", "test_fassungen", "test_import", "test_auftrag", "test_menschen"])) for x in g]
             f += [x for g in ex.map(lambda x: x(), (lambda: py("test_validate"), lambda: [*app(1, 3), *py("test_schnittstelle")], lambda: [*app(4, 2), teil("node", "scripts/test_bibelstelle.cjs")])) for x in g]
     print("PASS: alle Prüfungen bestanden" if not any(f) else f"FEHLER: {sum(map(bool, f))} Prüfungen nicht bestanden")
     raise SystemExit(any(f))

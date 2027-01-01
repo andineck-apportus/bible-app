@@ -248,7 +248,7 @@ C = [
  ("SRC-UBS-REALIA", "UBS: Gegenstände, Pflanzen und Tiere der Bibel", "all", "context", "sa", "BY-SA", "not_used", [], [],
   "https://github.com/ubsicap/ubs-open-license/tree/main/flora-fauna-realia",
   "762 Einträge zu Landwirtschaft, Haus, Kleidung, Essen, Musik, Geld, an Wort und Vers gebunden. Erste Wahl für den Alltag. Bilder nicht übernehmen (Rechte je Bild verschieden)."),
- ("SRC-STEP-TIPNR", "STEPBible TIPNR (Eigennamen)", "all", "context", "free", "BY", "used", ["data/name-registers/NAMEREG-STEP-TIPNR.json"],
+ ("SRC-STEP-TIPNR", "STEPBible TIPNR (Eigennamen)", "all", "context", "free", "BY", "used", ["data/name-registers/NAMEREG-STEP-TIPNR.json", "data/name-registers/NAMEREG-MENSCHEN.json"],
   ["https://github.com/STEPBible/STEPBible-Data"], "https://github.com/STEPBible/STEPBible-Data",
   "Wer in welchem Vers mit Namen vorkommt, und wer mit wem verwandt ist: Gegenprobe zu unseren Zuordnungen und Grundlage für die Menschen, die nur in Namenslisten stehen. "
   "Nur Kennungen, Stellen, Geschlecht und Verwandtschaft übernommen; Beschreibungen, Stammesfeld und Zeitangabe nicht (maschinell erzeugt, teils falsch)."),

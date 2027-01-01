@@ -437,6 +437,43 @@ def zeiten(P, epochen, text):
     return {"s": s, "i": Z["i"], "p": Z["p"], "m": [x[:3] for x in Z["m"]], "js": (lesefluss / "zeiten.js").read_text(encoding="utf-8"), "css": (lesefluss / "zeiten.css").read_text(encoding="utf-8")}
 
 
+# Wen die Bibel nur mit einem Titel nennt, zählt als Mensch ohne Namen, auch wenn TIPNR den Titel führt; «Daniel bei Hesekiel» und Gog haben dort keinen eigenen Eintrag
+TITEL = {"kaiser-nero", "pharao-abraham", "pharao-auszug", "pharao-josef", "pharao-unterdrueckung", "rabschake", "tartan-aschdod"}
+MIT_NAMEN = {"daniel-hesekiel", "gog"}
+
+
+def namen(P, zu):
+    """Paket w/namen: die übrigen Menschen mit Namen aus data/name-registers/NAMEREG-MENSCHEN.json, samt Skript. Wer im Stammbaum dort Verwandte oder Gleichnamige hat, trägt w."""
+    N, out, je = json.loads((ROOT / "data/name-registers/NAMEREG-MENSCHEN.json").read_text(encoding="utf-8"))["persons"], {}, collections.defaultdict(dict)
+    kurz = lambda n: re.split(r",| in | aus | \(", n)[0]
+    namen_ = {n for e in N.values() for n in (e["name"], *(o["name"] for o in e.get("other", [])))}
+    for k, e in N.items():
+        x = {"n": e["name"], "g": e["gender"], "t": e["text"]["de"], "r": e["refs"], **({"e": e["epoch"]} if e.get("epoch") else {"z": e["undated"]})}
+        if e.get("title"):
+            x["u"] = e["title"]["de"]
+        if e.get("other"):
+            x["o"] = [o["name"] for o in e["other"]]
+        for a, b in (("v", "father"), ("m", "mother"), ("p", "partners"), ("s", "siblings"), ("a2", "groups")):
+            if e.get(b):
+                x[a] = e[b]
+        if L := [y for y in e.get("children", []) if y[0] in P]:   # die übrigen Kinder nennen ihre Eltern selbst
+            x["k"] = L
+        out[k] = x
+        for r in e["refs"]:
+            je[r[:3]][r] = je[r[:3]].get(r, 0) + 1
+        for y in [v[0] for v in (e.get("father"), e.get("mother")) if v] + [y[0] for b in ("partners", "children", "siblings") for y in e.get(b, [])]:
+            assert y in P or y in N, f"NAMEREG-MENSCHEN {k}: {y} gibt es nicht"
+            if y in P:
+                P[y]["w"] = 1
+    M = {k: p for k, p in P.items() if not p.get("a") and p["g"] and p.get("r")}   # ohne Gott, Engel und Satan, und ohne wen die Bibel nicht erwähnt
+    for k, p in M.items():
+        if kurz(p["n"]) in namen_:
+            p["w"] = 1
+    mit = [p["g"] for k, p in M.items() if (k in zu or k in MIT_NAMEN) and k not in TITEL] + [e["gender"] for e in N.values()]
+    z = {"m": mit.count("m"), "w": mit.count("w"), "x": mit.count(""), "o": len(M) + len(N) - len(mit), "g": sum(p.get("a") == "g" for p in P.values())}
+    return {"p": out, "z": z, "js": (ROOT / "app/lesefluss/namen.js").read_text(encoding="utf-8")}, je
+
+
 # Im eigenen Buch oder im Lied steht der Name nicht in jeder genannten Stelle: Dan 1,1 und Obd 11 nennen die Zeit, Lk 1,76 redet das Kind an, Offb 1,3 das Buch.
 OHNE_NAMEN = {"daniel", "obadja", "taeufer", "johannes4", "hesekiel", "abraham"}
 
@@ -614,6 +651,7 @@ def baue(d):
     namensabgleich.WELT[:] = [(P, wo)]
     if fehler := namensabgleich.pruefe()[0]:   # wer in welchem Vers steht, gegen das Namensverzeichnis TIPNR
         raise SystemExit("Namensabgleich: " + "\n".join(fehler))
+    paket_namen, je_vers = namen(P, namensabgleich.zuordnung()[0])
     buecher = sorted({u["range"][:3] for u in d["sections"]})
     pak = {b: {"relations": [], "bg": []} | lies(BAU / f"b/{b}.json.gz") for b in buecher}   # frisch übersetzte Bücher haben beides noch nicht
     text = {b: lies(BAU / f"l/de/{b}.json.gz")["layer"]["text"] for b in buecher}
@@ -666,7 +704,7 @@ def baue(d):
                 fremd[s] = q[:8]
         nt = next(g["testament"] for g in d["nav"]["groups"] if b in g["books"])
         zg = zeugen(b)
-        groesse[b] = schreib(b, {"p": vers[b], "pa": {s: L for s, L in still.items() if teile[s]["range"][:3] == b}, "q": zg, "e": {r: t for r, t in zusatz.items() if r[:3] == b}, "x": fremd, "b": [kurz(x) for x in ueber if x.get("book") == b or x["scope"] == "testament" and x["testament"] == nt]})
+        groesse[b] = schreib(b, {"p": vers[b], "n": je_vers.get(b, {}), "pa": {s: L for s, L in still.items() if teile[s]["range"][:3] == b}, "q": zg, "e": {r: t for r, t in zusatz.items() if r[:3] == b}, "x": fremd, "b": [kurz(x) for x in ueber if x.get("book") == b or x["scope"] == "testament" and x["testament"] == nt]})
     hg = {x["topic"]: kurz(x) for b in buecher for x in pak[b]["bg"]} | {x["topic"]: kurz(x) for x in ueber}
     ot, oh, ohne, schau = ortstexte(O, hg, figorte)
     karte, R, G = grundkarte(O), reisen(O, P, {e["id"] for e in zeit}), gebiete(O, {e["id"] for e in zeit}, P)
@@ -679,6 +717,7 @@ def baue(d):
     g = schreib("welt", {"p": P, "z": zeit, "zo": {x["id"]: [x["de"], x["text"]] for x in zug["ohne_zeit"]}, "r": R, "g": G, "fr": frauen(P), "sp": sprachen(O, {e["id"] for e in zeit}), "bz": bauzeit(O), "o": {k: O[k] for k in ("orte", "verse", "namen")} | karte
                          | {"heute": heutige(O["orte"], karte), "t": ot, "ol": ohne, "sv": schau, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
     schreib("zeiten", zeiten(P, zeit, text))
+    schreib("namen", paket_namen)
     art = collections.Counter(p.get("a", "") for p in P.values())
     print(f"PASS: Welt: {art['']} Menschen, {art['g']} Gruppen, {art['w']} Wesen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte ({len(ot)} mit Text, {len(oh)} mit Hintergrund) und {len(ohne)} ohne bekannte Lage, {len(zeit)} Epochen, {len(R)} Reisen mit {sum(len(r['s']) for r in R)} Stationen, {g // 1000} kB; "
           f"Hintergrund aus Parallelstellen: {sum(1 for s in teile if nach[s])} Abschnitte verknüpft")

@@ -137,7 +137,7 @@ def teilen():
     for b in buecher:
         B, Z, W, N = hol(f"b/{b}"), hol(f"z/{b}"), hol(f"w/{b}"), {} if os.environ.get("BIBLE_APP_NO_NC") else hol(f"n/{b}")
         L = {lg: x for lg in sprachen if (x := hol(f"l/{lg}/{b}")).get("layer", {}).get("text")}
-        P[f"k/{b}.0"] = {"p": W["p"], "b": W["b"]}
+        P[f"k/{b}.0"] = {"p": W["p"], "b": W["b"]} | ({"n": W["n"]} if W.get("n") else {})
         aufgenommen = [r for r, f in versbestand.bestand(b).items() if f == "aufgenommen"]
         for lg, x in L.items():
             T = x["layer"]
@@ -208,7 +208,7 @@ def teilen():
         t = lambda x, k: x[k] if lg == "de" else gemein[lg].get(x["id"], {}).get(k) or x[k]
         P[f"l/{lg}/common"] = {"s": [[s["id"], s["unit"] if s["unit"] != s["id"] else 0, s["range"], t(s, "title")] for s in S if s["id"] in hat[lg]],
                                "sums": {i: gemein[lg].get(i, {}).get("text") or x["text"] for i, x in d["sums"].items() if not i.startswith("SUM-CH-")}}
-    for n in ("welt", "buecher", "arbeit", "zeiten"):
+    for n in ("welt", "buecher", "arbeit", "zeiten", "namen"):
         P[f"w/{n}"] = hol(f"w/{n}")
     return P
 
@@ -270,7 +270,7 @@ def klassen():
     """Die Wege haben eigene Klassennamen. Ein Name, den auch seite.js oder welt.js benutzt, hat schon einmal den Stammbaum zerstört (.lk: Lücke und Lukas)."""
     css = re.sub(r"/\*.*?\*/", "", (QUELLE / "stil.css").read_text(encoding="utf-8").split("Wege in den Text (wege.js)")[1].split("*/", 1)[1], flags=re.S)
     eigene = {m.group(1) for k in re.findall(r"([^{}]+)\{", css) for x in re.split(r",(?![^(]*\))", k) for m in [re.match(r"^\.([\w-]+)$", x.strip())] if m}
-    andere = "".join((QUELLE / f).read_text(encoding="utf-8") for f in ("seite.js", "welt.js", "offline.js", "zeiten.js"))
+    andere = "".join((QUELLE / f).read_text(encoding="utf-8") for f in ("seite.js", "welt.js", "offline.js", "zeiten.js", "namen.js"))
     fremd = {w for a in re.findall(r"class=\\?[\"']([^\"']*)", andere) for w in re.findall(r"[\w-]+", a)} | {"mt", "lk"}
     assert len(eigene) > 60 and not eigene & fremd, f"Klassennamen doppelt vergeben: {sorted(eigene & fremd)}"
 

@@ -4,7 +4,9 @@
 const welt=()=>PACK['w/welt'];
 // Menschen nach Zeiten: Daten, Skript und Gestaltung liegen zusammen in w/zeiten (zeiten.js, zeiten.css) und kommen erst, wenn man die Ansicht öffnet
 const zeiten=()=>{const Z=PACK['w/zeiten'];if(!Z||!welt())return null;if(!Z.an){const s=document.createElement('style');s.textContent=Z.css;document.head.append(s);Z.an=new Function('Z',Z.js)(Z);}return Z.an;};
-const mensch=id=>welt().p[id],epoche=id=>welt().z.find(e=>e.id===id);
+// Die übrigen Menschen mit Namen (namen.js): Daten und Skript liegen in w/namen und kommen erst, wenn jemand sie braucht
+const nliste=()=>{const N=PACK['w/namen'];if(!N||!welt())return null;if(!N.an)N.an=new Function('N',N.js)(N);return N.an;};
+const mensch=id=>welt().p[id]||(PACK['w/namen']||{p:{}}).p[id],epoche=id=>welt().z.find(e=>e.id===id);
 const zeitName=id=>{const p=mensch(id);return p.e?epoche(p.e).kurz:welt().zo[p.z][0];};   // die Epoche oder der Grund, warum es keine gibt (epochen.json, ohne_zeit)
 const jahr=j=>j<0?`${-j} v. Chr.`:`${j} n. Chr.`,jahre=e=>e.von==null?'ohne Jahreszahlen':`um ${e.von<0&&e.bis<0?-e.von:jahr(e.von)} bis ${jahr(e.bis)}`;
 const epocheVon=b=>welt().z.find(e=>e.b.some(x=>x[0]===b));
@@ -13,6 +15,11 @@ const PFEIL={auf:'<path d="M12 19V5M6 11l6-6 6 6"/>',ab:'<path d="M12 5v14M6 13l
 // ------------------------------------------------------------------ Kontext: Damals
 const versKey=(b,k)=>`${b}.${k.c}.${k.v}`;
 function menschenIn(b,ks){const P=(PACK[KB(b)]||{}).p||{},n=new Map();for(const k of ks)for(const id of P[versKey(b,k)]||[])n.set(id,(n.get(id)||0)+1);return [...n].sort((x,y)=>y[1]-x[1]).map(x=>x[0]);}
+// Lange Namenslisten (1Chr 1–9, Esr 2, Neh 7) überfluten den Kontext nicht: Die übrigen Namen stehen zugeklappt darunter, beim Vers offen, wenn es wenige sind
+function weitereNamen(b,ks,k){const Z=(PACK[KB(b)]||{}).n||{},L=ks.map(q=>versKey(b,q)).filter(r=>Z[r]),n=L.reduce((s,r)=>s+Z[r],0);
+  return n?`<section class="teil"><details class="bl wn" data-wn="${L.join(' ')}"${k&&n<7?' open':''}><summary>${k?'Weitere Namen in diesem Vers':'Weitere Namen in diesem Abschnitt'}</summary><div class="wni"></div></details></section>`:'';}
+function namenFuell(d){const i=$('.wni',d);if(!d.open||!i||i.dataset.da)return;if(!i.firstChild)i.innerHTML=ladeBuch('Die Namen');load('w/namen').then(()=>{if(d.isConnected){i.dataset.da=1;i.innerHTML=nliste().zeig(nliste().inVersen(d.dataset.wn.split(' ')));}}).catch(()=>{if(d.isConnected)i.innerHTML=fehlHtml('Die Namen');});}
+document.addEventListener('toggle',e=>{if(e.target.dataset&&e.target.dataset.wn)namenFuell(e.target);},true);
 // Orte: genannte (OpenBible.info) und Schauplätze, deren Name im Vers nicht fällt (sv); solche ohne bekannte Lage (Eden, die Wohnung in der Wüste) stehen nicht auf der Karte
 function orteAlle(b,ks){const o=welt().o,s=new Set();for(const k of ks)for(const V of [o.verse,o.sv])for(const [v,i] of V[`${b}.${k.c}`]||[])if(v===k.v)s.add(i);return [...s];}
 const orteIn=(b,ks)=>orteAlle(b,ks).filter(i=>i<welt().o.orte.length),orteOhne=(b,ks)=>orteAlle(b,ks).map(i=>welt().o.ol[i-welt().o.orte.length]).filter(Boolean);
@@ -35,7 +42,7 @@ function damalsHtml(s,k){
     (L=>L.length?teil(L.length>1?'Sprachen an dieser Stelle':'Sprache an dieser Stelle',L.map(h=>`<p class="sph"><strong>${k?'':esc(refText(h.r))+' · '}${esc(h.n)}</strong> ${esc(h.t)} <small class="sps">${h.s.map(x=>sprachPunkt(x)).join('')}</small></p>`).join('')):'')(sprachBeiStelle(b,k?[k]:ks))+
     (e?teil('Was war das für eine Zeit?',zeitText(e,!n)):'')+
     teil(pv.length?'Wer in diesem Vers vorkommt':pk?`Wer in Kapitel ${s.c0} vorkommt`:'Wer in diesem Abschnitt vorkommt',(pv.length?pv:ps).slice(0,14).map(menschZeile).join(''))+
-    (pv.length&&ps.length>pv.length?teil('Im selben Abschnitt',ps.filter(x=>!pv.includes(x)).slice(0,14).map(menschZeile).join('')):'')+
+    (pv.length&&ps.length>pv.length?teil('Im selben Abschnitt',ps.filter(x=>!pv.includes(x)).slice(0,14).map(menschZeile).join('')):'')+(k&&weitereNamen(b,[k],k)||weitereNamen(b,ks))+
     teil(ok?`Orte in Kapitel ${s.c0}`:'Orte',(os.length?karteKlein(os,ov):'')+oz.map(ortOhne).join(''))+teil(`Zum Buch ${esc(BOOK[b].de)}`,((PACK[KB(b)]||{}).b||[]).map(x=>hgHtml(x)).join(''))+'</div>';
 }
 function zeitText(e,open){const z=(h,t)=>t?`<div><dt>${h}</dt><dd>${rich(t)}</dd></div>`:'';
@@ -142,11 +149,13 @@ function gpHtml(id){const p=mensch(id),W=welt().p,F=familie(id),e=p.e&&epoche(p.
   return `<div class="gk"><button class="gkt" data-do="gpauf" aria-expanded="${R.offen}"><small>${esc(zeitName(id))}</small><b>${mw(id)}${esc(p.n)}${linie().has(id)?stern:''}</b><span>${esc(plain(p.t))}</span></button><button class="ib" data-do="fahrt" aria-label="${R.fahrt?'Fahrt anhalten':'Fahrt starten'}" ${tip(R.fahrt?'Anhalten':'Von selbst weiterfahren')}>${R.fahrt?IC.pause:IC.spiel}</button><button class="ib gpz" data-do="gpzu" aria-label="Zuklappen">${IC.zu}</button></div>`+
     `<div class="gi" tabindex="-1"><p class="satz">${rich(p.t)}</p>${z('Eltern',[...p.v.map(([v,s])=>gmChip(v,q[s]||(s?` (${esc(s)})`:''))),...(p.m?[gmChip(p.m)]:[])])}${z(p.g==='w'?(p.p.length>1?'Männer':'Mann'):(p.p.length>1?'Frauen':'Frau'),p.p.map(x=>gmChip(x)))}${z('Kinder',F.k.map(x=>{const n=kinderVon(x).length;return gmChip(x,n&&!linie().has(x)?` <i>+${n}</i>`:'');}),'kd')}${z('Geschwister',F.g.map(x=>gmChip(x)))}`+
       `${kb.length?z('Lesen',kb.map(([n,r])=>`<a href="${refHref(r[0])}">${esc(refText(r[0]))}${n>1?` <i>+${n-1}</i>`:''}</a>`)):p.r?z('Zuerst genannt',[rich(`[[${p.r}]]`)]):''}${z('Zeit und Ort',[...(e?[`<a href="#/zeit/${e.id}">${esc(e.kurz)}</a>`]:[]),...(o?[`<a href="#/orte/${p.o}">${esc(o[0])}</a>`]:[])])}${z('Auf der Karte',rs.map(r=>`<a href="#/orte/reise/${r.id}">${esc(r.n)}</a>`))}`+
-      `${nN>F.k.length?`<p class="leise" style="margin-top:12px">${nN} Nachkommen in diesem Stammbaum.</p>`:''}${linie().has(id)?'':'<p class="gf"><button class="kn2" data-do="gpzu">Weiter der Linie nach</button></p>'}</div>`;}
+      `${nN>F.k.length?`<p class="leise" style="margin-top:12px">${nN} Nachkommen in diesem Stammbaum.</p>`:''}${p.w?'<div class="gpn"></div>':''}${linie().has(id)?'':'<p class="gf"><button class="kn2" data-do="gpzu">Weiter der Linie nach</button></p>'}</div>`;}
 function gpZeig(id,fest){if(!$('#gp'))return;if(fest){R.fest=1;if(!R.gleitet)R.y=scrollY;R.offen=true;if(!entdeckt().has(id)){entdeckt().add(id);mem.set('entdeckt',[...entdeckt()]);}}
-  if(R.id!==id||fest||!$('#gp .gi')){R.id=id;$('#gp').innerHTML=gpHtml(id);}$('#gp').classList.toggle('mitkind',!!fest&&!linie().has(id)&&kinderVon(id).length>0);$('#gp').classList.toggle('offen',R.offen);
+  if(R.id!==id||fest||!$('#gp .gi')){R.id=id;$('#gp').innerHTML=gpHtml(id);}if(R.offen&&mensch(id).w)gpNamen(id);$('#gp').classList.toggle('mitkind',!!fest&&!linie().has(id)&&kinderVon(id).length>0);$('#gp').classList.toggle('offen',R.offen);
   kinderZeigen(fest?id:'');
   $$('.gs.jetzt').forEach(x=>x.classList.remove('jetzt'));$$(`.gs[data-g="${id}"]`).forEach(x=>x.classList.add('jetzt'));}
+// Verwandte und Gleichnamige, die nur in der langen Liste stehen, kommen nach, sobald die Tafel offen ist
+function gpNamen(id){const e=$('#gp .gpn');if(!e||e.firstChild)return;load('w/namen').then(()=>{const d=$('#gp .gpn');if(d&&R.id===id&&!d.firstChild)d.innerHTML=nliste().dazu(id);}).catch(()=>{});}
 // Wer angetippt ist, dessen Kinder leuchten auf der Bahn auf; vor allem bei den Frauen sieht man so, wessen Mutter sie sind.
 function kinderZeigen(id){const K2=id?kinderVon(id):[];$$('.bahn .kind,.bahn .an').forEach(e=>{e.classList.remove('kind','an');});if(!id)return;
   $$(`.bahn .gm [data-gm="${id}"],.bahn .gg [data-gm="${id}"]`).forEach(e=>e.classList.add('an'));
@@ -201,12 +210,12 @@ function reiseStart(zurueck){R.fest=0;R.offen=false;R.fahrt=0;R.m=-1;if(cur.id){
 
 const EINSTIEG=['adam','abraham','mose','rut','david','maria','jesus','petrus','paulus'];
 function menschenHtml(){const W=welt().p,A=einzelne(),mehr=(h,a)=>`<section class="gruppe" data-mg><h2>${h}</h2><div class="namen">${Object.keys(W).filter(x=>W[x].a===a).map(namenChip).join('')}</div></section>`,n=A.filter(x=>entdeckt().has(x)).length,ohne=A.filter(x=>!W[x].e);
-  return kopfMenschen('alle')+`<input type="search" class="mf" data-mf placeholder="Name suchen" aria-label="Name suchen" autocomplete="off">`+
+  return kopfMenschen('alle')+`<input type="search" class="mf" data-mf placeholder="Name suchen" aria-label="Name suchen" autocomplete="off">`+nliste().zahlen()+
     `<div class="reihe links" style="margin-top:18px">${EINSTIEG.map(x=>karteMensch(x,'kind',esc(epoche(W[x].e).kurz))).join('')}</div>${n?`<p class="leise stand"><span style="--w:${(n/A.length*100).toFixed(1)}%"></span>${n} von ${A.length} Menschen entdeckt</p>`:''}`+
-    welt().z.map(e=>{const L=A.filter(x=>W[x].e===e.id);return `<section class="gruppe" data-mg><h2><a href="#/zeit/${e.id}">${esc(e.kurz)} ›</a></h2><div class="namen">${L.map(namenChip).join('')}</div></section>`;}).join('')+
-    Object.entries(welt().zo).map(([k,[h,t]])=>{const L=ohne.filter(x=>W[x].z===k);return L.length?`<section class="gruppe" data-mg><h2>${esc(h)}</h2><p class="satz">${esc(t)}</p><div class="namen">${L.map(namenChip).join('')}</div></section>`:'';}).join('')+`${mehr('Gruppen und Völker','g')}${mehr('Engel, Tiere und Gestalten','w')}<p class="leise" style="margin-top:36px">Entwurf, fachlich noch nicht geprüft. Die Geschlechtsregister in ${rich('[[MAT.1.1-MAT.1.17]]')}, ${rich('[[LUK.3.23-LUK.3.38]]')} und ${rich('[[RUT.4.18-RUT.4.22]]')} sind Name für Name mit dem Text verglichen.</p>`;}
+    welt().z.map(e=>{const L=A.filter(x=>W[x].e===e.id);return `<section class="gruppe" data-mg><h2><a href="#/zeit/${e.id}">${esc(e.kurz)} ›</a></h2><div class="namen">${L.map(namenChip).join('')}</div>${nliste().weitere(e.id)}</section>`;}).join('')+
+    Object.entries(welt().zo).map(([k,[h,t]])=>{const L=ohne.filter(x=>W[x].z===k),w=nliste().weitere(k);return L.length||w?`<section class="gruppe" data-mg><h2>${esc(h)}</h2><p class="satz">${esc(t)}</p><div class="namen">${L.map(namenChip).join('')}</div>${w}</section>`:'';}).join('')+`${mehr('Gruppen und Völker','g')}${mehr('Engel, Tiere und Gestalten','w')}<p class="leise" style="margin-top:36px">Entwurf, fachlich noch nicht geprüft. Die Geschlechtsregister in ${rich('[[MAT.1.1-MAT.1.17]]')}, ${rich('[[LUK.3.23-LUK.3.38]]')} und ${rich('[[RUT.4.18-RUT.4.22]]')} sind Name für Name mit dem Text verglichen.</p>`;}
 const namenChip=x=>`<a href="#/menschen/${x}"${entdeckt().has(x)?' class="da"':''}>${linie().has(x)?stern:''}${mw(x)}${esc(mensch(x).n)}</a>`;
-function filterMenschen(q){const f=fold(q);$$('[data-mg]').forEach(g=>{let n=0;$$('.namen a',g).forEach(a=>{a.hidden=!!f&&!fold(a.textContent).includes(f);n+=!a.hidden;});g.hidden=!n;});}
+function filterMenschen(q){const f=fold(q);$$('[data-mg]').forEach(g=>{let n=0;$$('.namen a',g).forEach(a=>{a.hidden=!!f&&!fold(a.dataset.n||a.textContent).includes(f);n+=!a.hidden;});const d=$('details.wn',g);if(d){const m=$$('a:not([hidden])',d).length;d.hidden=!m;d.open=!!f&&m>0;$('summary',d).textContent=`${m} weitere Namen`.replace(/^1 weitere Namen/,'1 weiterer Name');}g.hidden=!n;});}
 
 // ------------------------------------------------------------------ Zugang Zeit: alle Epochen untereinander, oben als Leiste
 function zeitHtml(){const W=welt().p;
@@ -471,7 +480,7 @@ function bauZu(b,ks,k){const S=new Set(ks.map(q=>`${b}.${q.c}.${q.v}`)),v=k&&`${
 const planZeile=([b,i])=>`<a href="#/plaene/${b.id}/${i+1}">${bauKlein(b,b.s[i])}<span><b>${esc(b.s[i].n)}</b><small>${esc(bauTitel(b))}</small></span></a>`;
 const tempelVergleich=()=>{const L=[['Zelt',30,10],['Tempel Salomos',70,20],['Tempel des Herodes',100,100]];return `<section class="gruppe"><h2>Die Häuser im Vergleich</h2><p class="satz">Grundriss ohne Höfe, alle im gleichen Massstab.</p><div class="tvg">${L.map(([n,w,h])=>`<figure><span style="width:calc(${w}*var(--e));height:calc(${h}*var(--e))"></span><figcaption><b>${n}</b><small>${w/2} × ${h/2} m</small></figcaption></figure>`).join('')}</div></section>`;};
 function drawZugang(r){const m=$('#main');
-  m.innerHTML=`<div class="seite z-${r.z}">${r.z==='menschen'?(r.alle==='zeiten'?zeiten().seite(r):r.alle==='frauen'?frauenHtml():r.alle?menschenHtml():reiseHtml()):r.z==='zeit'?zeitHtml():r.z==='weg'?wegHtmlGanz(r):r.z==='wege'?wegeHtml(r):r.z==='arbeit'?arbeitHtml(r):r.z==='ueber'?ueberHtml():r.bau?bauHtml(r):r.z==='plaene'?plaeneHtml():orteHtml()}</div>`;
+  m.innerHTML=`<div class="seite z-${r.z}">${r.z==='menschen'?(r.alle==='zeiten'?zeiten().seite(r):r.alle==='frauen'?frauenHtml():r.alle==='name'?nliste().seite(r.id):r.alle?menschenHtml():reiseHtml()):r.z==='zeit'?zeitHtml():r.z==='weg'?wegHtmlGanz(r):r.z==='wege'?wegeHtml(r):r.z==='arbeit'?arbeitHtml(r):r.z==='ueber'?ueberHtml():r.bau?bauHtml(r):r.z==='plaene'?plaeneHtml():orteHtml()}</div>`;
   if(r.z==='orte')karteStart(r);if(r.bau)bauMitte();if(r.zt)zeiten().start(r);if(r.alle==='frauen'&&FTH)frauenFilter(FTH);
   if(r.z==='zeit')$$('[data-ep]').forEach(a=>r.id===a.dataset.ep&&a.setAttribute('aria-current','true'));
 }
