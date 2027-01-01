@@ -696,7 +696,7 @@ BACKGROUND = [
   "Öb d Bestimmige vo de Mischna, um 200 n. Chr. ufgschribe, scho fürs Verfahre gäge Jesus gulte händ, isch sehr unsicher. Zum Hohe Rat und sine Befuegnis lueg BG-MRK-2007.",
   ["lästere", "verrisse"]),
  ("BG-MAT-4019", U(26, 69, 75), "MAT.26.73", GAL, "possible", "Die Sprechweise der Galiläer",
-  "«Deine Sprechweise verrät dich» ([[MAT.26.73]]): Galiläer sprachen ein Aramäisch, das man in Jerusalem erkannte. Der Babylonische Talmud überliefert spätere Spottgeschichten über Galiläer, die die Kehllaute nicht unterschieden und darum missverstanden wurden. Matthäus fügt die Begründung hinzu, die bei Markus fehlt ([[MRK.14.70]]: «denn du bist auch ein Galiläer»). Zum Hahnenschrei als Zeitangabe in der Nacht vgl. [[MRK.13.35]].",
+  "«Deine Sprechweise verrät dich» ([[MAT.26.73]]): Galiläer sprachen ein Aramäisch, das man in Jerusalem erkannte. Der Babylonische Talmud überliefert spätere Spottgeschichten über Galiläer, die die Kehllaute nicht unterschieden und darum missverstanden wurden. Bei Markus heisst es an dieser Stelle «denn du bist auch ein Galiläer, und deine Sprechweise passt dazu» ([[MRK.14.70]]); der zweite Teil fehlt dort in mehreren alten Handschriften (siehe die Alternativen der Arbeitsübersetzung). Zum Hahnenschrei als Zeitangabe in der Nacht vgl. [[MRK.13.35]].",
   "Die talmudischen Geschichten sind Jahrhunderte später und überzeichnet; wie sich das galiläische Aramäisch im 1. Jahrhundert genau unterschied, ist nur teilweise bekannt.",
   ["MAT.26.69-MAT.26.75", "MRK.14.70", "MRK.13.35"],
   ["Babylonischer Talmud, Eruvin 53a–b"],

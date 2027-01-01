@@ -1413,7 +1413,7 @@ REFLECTIONS = [
      "gsw": {"question_de": "De Petrus briegget bitter: Was isch i däm Briegge alles drin?",
              "note_de": "Wo de Güggel chräht, erinneret er sich as Wort vo Jesus, gaat use und briegget ([[MAT.26.74-MAT.26.75]])."}},
     {"id": "REFL-MAT-0351", "subject": "TU-MAT-026-069-075", "order": 2,
-     "question_de": "Eine Magd fragt, und Petrus leugnet: Warum ist die Angst vor kleinen Fragen manchmal grösser als vor grossen Gefahren?",
+     "question_de": "Eine Magd spricht ihn an, und Petrus leugnet: Warum ist die Angst vor kleinen Fragen manchmal grösser als vor grossen Gefahren?",
      "gsw": {"question_de": "E Magd fröget, und de Petrus lügnet: Wieso isch d Angscht vor chliine Frage mängisch grösser als vor grossi Gfahr?"}},
     {"id": "REFL-MAT-0352", "subject": "SUM-CH-MAT-027", "order": 1,
      "question_de": "Wer trägt Verantwortung für den Tod Jesu – und wie wurde diese Frage durch die Jahrhunderte missbraucht?",
