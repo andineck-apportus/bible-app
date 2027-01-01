@@ -110,12 +110,49 @@ Die Texte erzeugt `scripts/auftrag.py` aus den geltenden Prozessfassungen, für 
 | `start <AUFTRAG>` | Text, mit dem eine Sitzung gestartet wird |
 | `zeige <AUFTRAG>` | der ganze Auftrag für die leitende Sitzung |
 | `rolle text`, `rolle textpruefung`, `rolle verdichtung`, `rolle verdichtungspruefung` `<PAKET>` | die vier Bearbeiteraufträge |
+| `rolle neufassung`, `rolle neufassungspruefung`, `rolle nachfuehrung`, `rolle nachfuehrungspruefung` `<PAKET>` | Mundart eines fertigen Buchs neu fassen (unten) |
 | `schreibe <PAKET>` | prüfen und schreiben; mit dem ganzen Auftrag auch die Buchebene |
 | `fertig <AUFTRAG>` | Schlusskontrolle: Fehlt ein Text, eine Gegenlesung, eine Zusammenfassung? Hat sich der Text seit der Prüfung geändert? |
 | `pruefungen` | alle Prüfungen des Projekts nebeneinander, je Rechner immer nur eine Sitzung |
 | `pruefe` | Ist jeder Schritt der geltenden Prozesse einer Rolle zugeteilt? |
 
 Aufträge werden nicht von Hand angepasst. Ist etwas falsch oder fehlt etwas, wird die Regel geändert: der Prozess (neue Fassung), dieses Dokument oder das Werkzeug. Was nur ein Buch betrifft, steht in `BESONDERES` in `scripts/auftrag.py`.
+
+## Mundart neu fassen
+
+Für ein Buch, das schon online ist und dessen Züritüütsch nach der Regel «Lesefluss zuerst» ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Abschnitt 4) ganz neu entsteht. Das Hochdeutsche bleibt, samt Abschnitten und stabilen IDs. Erprobt an Philipper und Obadja ([MUNDARTPROBE-2027-01.md](MUNDARTPROBE-2027-01.md)).
+
+```mermaid
+flowchart LR
+  A["Vorgaben in buch.json,<br>alte Mundart aus<br>texte_daten/ nehmen"] --> N["neufassung<br>(A, sieht die alte<br>Mundart nicht)"]
+  N --> P["neufassungspruefung<br>(B: zuerst nur hören,<br>dann gegen den Urtext)"]
+  P --> V["Blindvergleich<br>alt gegen neu"] --> S["schreiben"] --> F["nachfuehrung<br>und deren Prüfung"]
+```
+
+1. **Vorbereiten:** In `buch.json` stehen Leitbegriffe, die Formeln, die in anderen Büchern gleich lauten, und `vorgaben_de` (nur für Bearbeiter, nicht in der App). Die bisherigen `<KKK>.gsw.json` werden mit einem eigenen Commit entfernt und die Mundarttitel auf «?» gesetzt, damit die neue Fassung ohne Blick auf die alte entsteht.
+2. **Aufträge:** `python3 scripts/auftrag.py rolle neufassung PHP.1-PHP.4`, danach `neufassungspruefung`, `nachfuehrung`, `nachfuehrungspruefung`. Grenzen wie oben: höchstens 2500 Wörter des Urtexts je Bearbeiter. Wer prüft, hat nichts davon geschrieben.
+3. **Blindvergleich:** alte und neue Fassung nebeneinander, ohne zu sagen, welche welche ist, zwei Instanzen mit vertauschter Reihenfolge. Ist die alte Wendung besser, wird sie übernommen und genannt, ausser derselbe Urtext steht in einem anderen Buch schon so wie in der neuen Fassung; dann kommt sie zu den offenen Fragen. Die übernommenen Wendungen liest eine weitere Instanz gegen. Beispiele «vorher / nachher» aus dem verglichenen Buch verraten die Herkunft; solche Stellen im Regelwerk nicht lesen lassen.
+4. **Schreiben:** `BIBLE_PROCESS=PROC-MUNDART@<Fassung> BIBLE_REVISION_DATE=<Tag> BIBLE_REVISION_REASON="…" python3 scripts/authoring/buch_text.py <BUCH>`. `neu_gefasst` in `<KKK>.gsw.json` setzt `register_de` auf die neue Regel; das Hochdeutsche bleibt dabei ohne neue Fassung. Ändert sich auch das Hochdeutsche, bekommt es mit `BIBLE_REVISION_REASON_DE` einen eigenen Grund; einen neuen Regelstand nur, wenn sich sein Lesetext ändert.
+5. **Nachführen:** `python3 scripts/zitate.py <BUCH>` zeigt jedes Zitat aus dem früheren Lesetext, das nicht mehr wörtlich dasteht, in allen Büchern. Dazu Kernanalysen, Zusammenfassungen aller Zoomstufen, Vertiefung, Menschen und Orte. Nacherzählungen ohne Anführungszeichen findet das Werkzeug nicht; sie liest die nachführende Instanz durch.
+
+## Frühe Bücher überführen
+
+Zwölf Bücher entstanden mit eigenen Werkzeugen (`scripts/authoring/<buch>_text*.py`), die nicht mehr über den Bestand laufen dürfen: Spätere Angleichungen stehen nur in `data/`. `ueberfuehren.py` leitet die Eingabedateien darum aus dem Bestand ab und weist nach, dass Text, Wortzuordnung, Entscheide und Lesarten Zeichen für Zeichen gleich bleiben.
+
+1. `python3 scripts/authoring/ueberfuehren.py <BUCH>` schreibt nichts, zeigt den Nachweis und was `buch_text.py` strenger verlangt («offen»).
+2. `… <BUCH> --schreibe` legt `texte_daten/<BUCH>/` an und teilt Kernanalysen und Zusammenfassungen je Kapitel auf. In den Sprachdateien steht `ueberfuehrt` mit dem Tag; `gegengelesen` fehlt zu Recht.
+3. Offenes beheben, dann `buch_text.py <BUCH>` schreiben lassen: `git status` darf in `data/` nichts zeigen. `kernanalyse.py <BUCH>` und `zusammenfassungen.py <BUCH>` ebenso.
+4. Das alte Werkzeug stilllegen (`sys.exit` im Aufruf) und README nachführen. Die Werkzeuge der Vertiefung (`<buch>_study.py`) einzeln auf Abweichungen vom Bestand prüfen, zuerst am Bestand angleichen, erst dann laufen lassen. Sie kennen kein `--help` und schreiben sofort.
+
+| Buch | Stand 2027-01-01 (Probelauf) | Vorher nötig |
+|---|---|---|
+| Philipper, Obadja | überführt | |
+| Titus, 2. Johannes, 3. Johannes | Nachweis besteht | nichts |
+| Jona | Nachweis besteht | 3 strittige Stellen je Sprache beurteilen, ältere Mundartformen |
+| Rut | Nachweis besteht | 15 strittige Stellen je Sprache beurteilen, ältere Mundartformen |
+| 1. Johannes | besteht nicht | In [[1JN.5.10]] passt die Wortzuordnung im Bestand nicht zum Vers; zuerst dort berichtigen |
+| Johannes | besteht nicht | Entscheide und Lesarten weichen im Format ab (Entscheide ohne `note`); [[JHN.7.53-JHN.8.11]] in ⟦ ⟧ |
+| Matthäus, Markus, Lukas | geht noch nicht | Ein Teil der Kapitel liegt in mehreren veröffentlichten Datensätzen; `buch_text.py` kennt nur ganze Kapitel. Das Werkzeug braucht eine Aufteilung je Kapitel, damit die IDs bleiben |
 
 ## Grundentscheide für alle Bücher
 
@@ -259,3 +296,4 @@ Die Urtexte haben keine Anführungszeichen; sie sind eine Entscheidung der Über
 | Jeremia 29–52 (2026-12-31) | 11 160 | 5 Pakete zu 2144 bis 2389 Wörtern, je ein Bearbeiter und ein Prüfer; Paket 1 bis nach der Textprüfung allein, dann höchstens 4 nebeneinander; je eine weitere Instanz für die Buchebene (alle 52 Kapitel) und für Menschen und Orte | knapp 4 Stunden bis zum Abschluss, ohne Schlussprüfungen; am Anfang wegen des Limits nur ein Bearbeiter | Textprüfung rund 12, Prüfung der Verdichtung 11 bis 17, Buchebene 13 Minuten. Die Textprüfung vermerkt 93 Änderungen im Hochdeutschen und 164 in der Mundart, die Prüfung der Verdichtung 326. Häufig: unklares «er» oder «sein» neben JHWH, Auftrag oder Ankündigung als Bericht, Weggelassenes falsch vermerkt. Die Regeln aus Jeremia 1–28 haben geholfen: weniger Änderungen am Text als dort. Auf der Buchebene war die Zeitfolge falsch, weil das Buch nicht nach der Zeit geordnet ist; dort hilft eine Liste nach Kapiteln. Einträge zu Orten, die gleichzeitig in Jesaja und Hesekiel entstanden, mussten beim Zusammenführen neu erzeugt werden. Die Grenzen passen |
 | Klagelieder (2027-01-01) | 1540 | 1 Paket, ein Bearbeiter und ein Prüfer; je eine weitere Instanz für die Buchebene, Menschen und Gestalten beim Prüfer der Verdichtung | rund 2 Stunden bis zum Abschluss, ohne Schlussprüfungen | Textprüfung 13, Verdichtung 19, Prüfung der Verdichtung 17 Minuten. Die Textprüfung vermerkt 15 Änderungen im Hochdeutschen und 38 in der Mundart, die Prüfung der Verdichtung 49. Häufig: Rede über JHWH als Tatsache, hebräisches Perfekt als Gegenwart. Der Hinweis auf eine Einleitung der alten Übersetzungen fehlte im Werkzeug und war im Entwurf falsch |
 | Daniel bis Maleachi, ohne Obadja und Jona (2026-12-31/2027-01-01) | 19 295 | 14 Pakete, je ein Bearbeiter und ein Prüfer; Paket 1 bis nach der Textprüfung allein, dann höchstens 4 nebeneinander; die Buchebene prüft, wer das letzte Paket des Buchs prüft; eine weitere Instanz für die Zusammenfassungen der Buchgruppen und des Alten Testaments | rund 12 Stunden bis zum Abschluss, ohne Schlussprüfungen, samt Wartezeiten wegen des Limits; drei Veröffentlichungen (v1.63, v1.68, v1.70) | Die Prüfung der Verdichtung vermerkt 838 Änderungen in 307 Kernanalysen. Häufig: Sprecher oder Angeredete genannt, die der Text offen lässt, Ankündigung als Bericht, Aussagen eines Buchs mehreren Büchern zugeschrieben, «jetzt» oder «dann» ohne Halt im Text. Kleine Bücher mit gleichen Wendungen brauchen eine gemeinsame Liste (`DAN/gemeinsam.json`, `DAN/wortlaut.json`), sonst weichen gleiche Sätze voneinander ab |
+| **Mundart neu fassen:** Philipper, Obadja (2027-01-01) | 1917 | 2 Pakete (1626 und 291 Wörter), je ein Bearbeiter und ein Prüfer für den Text und für die Erklärtexte; dazu zwei Instanzen für den Blindvergleich und eine, die übernommene Wendungen gegenliest | rund 1½ Stunden mit Überführung, Werkzeug und Ergebnisdokument, ohne Schlussprüfungen | Philipper: Text 24, Textprüfung 9, Erklärtexte 11, deren Prüfung 10 Minuten; Obadja: 11, 6, 9 und 7. Der Aufwand hängt am Paket, nicht am Wort: Obadja brauchte fast so viele Tokens wie Philipper. Kleine Bücher darum zusammen in ein Paket. Zahlen und Hochrechnung: [MUNDARTPROBE-2027-01.md](MUNDARTPROBE-2027-01.md) |

@@ -104,10 +104,10 @@ git clone https://github.com/Clear-Bible/macula-hebrew
 python3 scripts/import_macula_hebrew_book.py OBA --macula macula-hebrew --macula-commit 47db250bd55d0d8577f2a94fba114ef16c35b23c --tag TAG-OBADIAH
 python3 scripts/import_comparison_bibles.py TIT --open-bibles open-bibles --bible-databases bible_databases   # ebenso OBA
 python3 scripts/authoring/titus_text.py; python3 scripts/authoring/titus_study.py
-python3 scripts/authoring/obadja_text.py; python3 scripts/authoring/obadja_study.py
+python3 scripts/authoring/buch_text.py OBA; python3 scripts/authoring/obadja_study.py   # Text seit 2027-01-01 in texte_daten/OBA/
 # Rut und Philipper (v0.35): gleiche Importer (RUT über MACULA Hebrew, PHP über SBLGNT/MACULA/CNTR), dann
 python3 scripts/authoring/ruth_text.py; python3 scripts/authoring/ruth_study.py
-python3 scripts/authoring/philipper_text.py; python3 scripts/authoring/philipper_study.py
+python3 scripts/authoring/buch_text.py PHP; python3 scripts/authoring/philipper_study.py   # Text seit 2027-01-01 in texte_daten/PHP/
 # Johannes (v0.44): gleiche Importer, zusätzlich STEPBible TAGNT
 python3 scripts/import_sblgnt_book.py JHN --tag TAG-JOHN --sblgnt SBLGNT --sblgnt-commit c4d241a9c1c479a55b989ba35a4976c1d0b8052c \
   --macula macula-greek --macula-commit 8423afe47b9e8f24b7772e808af45c7159a6fe7e

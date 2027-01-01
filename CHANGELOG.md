@@ -2,11 +2,20 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.76 — 2027-01-01 — Philipper und Obadja auf Züritüütsch neu gefasst
+
+- **Beide Bücher auf Züritüütsch neu aus dem Urtext** nach «Lesefluss zuerst» (`PROC-MUNDART@3.0`), als Probe für die übrigen 64 Bücher. Im Blindvergleich zogen zwei Instanzen die neue Fassung in je 15 von 17 Abschnitten vor; in 33 Versen ist eine bessere Wendung der früheren Fassung übernommen. Zehn Gegenüberstellungen, Aufwand und was vor einem grossen Lauf zu ändern ist: [MUNDARTPROBE-2027-01.md](docs/MUNDARTPROBE-2027-01.md). Keine muttersprachliche Prüfung.
+- **Obadja in beiden Sprachen an die anderen Propheten angeglichen:** Gleicher hebräischer Text wie in [[JER.49.7-JER.49.16]] lautet jetzt gleich, zum Beispiel «Nationen» statt «Völker», «Nachricht» statt «Kunde», «Übermut». Die acht strittigen Stellen im UBS-Bericht sind beurteilt; geändert hat sich dadurch [[OBA.1.20]] («Verbannte dieser Festung» statt «dieses Heeres»). Im Hochdeutschen sind 14 von 21 Versen geändert, in Philipper keiner.
+- **Mitgezogen:** Kernanalysen, Zusammenfassungen, Hintergrund, Befunde, Deutungen, Fragen und Zitate zu beiden Büchern in beiden Sprachen, von einer weiteren Instanz gegen den neuen Text geprüft. Ältere hochdeutsche Zitate in der Vertiefung zu Philipper lauten jetzt wie der Lesetext; Ankündigungen in Obadja stehen auch in den Zusammenfassungen in der Zukunft.
+- **Werkzeuge:** `scripts/authoring/ueberfuehren.py` bringt frühe Bücher in die gemeinsame Ablage und weist nach, dass sich dabei nichts ändert. `scripts/auftrag.py` kennt die Rollen für «Mundart eines fertigen Buchs neu fassen», und `scripts/zitate.py <BUCH>` findet Zitate, die nicht mehr im Lesetext stehen ([UEBERSETZEN.md](docs/UEBERSETZEN.md)).
+- **Offen für Andi Neck:** ob und in welcher Reihenfolge die übrigen Bücher folgen, sechs Wendungen, die in mehreren Büchern zugleich zu ändern wären, neun Regelvorschläge und 18 Formen ohne Regel ([STATUS-UND-ROADMAP.md](docs/STATUS-UND-ROADMAP.md)).
+
 ## v1.75 — 2027-01-01 — Eigene Adresse: levelbible.app
 
 - **Level Bible ist unter https://levelbible.app/ erreichbar** (Entscheid Andi Neck 2027-01-01). levelbible.com und levelbible.org leiten dorthin um. Auch der Baustein zum Einbinden, die Schnittstelle `/api/v1/` und ihre Anleitung nennen die neue Adresse.
 - **Die früheren Adressen bleiben:** levelbible.pages.dev und atmo-bible.pages.dev erhalten weiterhin denselben Stand und zeigen einen Hinweis. Markierungen und Notizen hängen im Browser an der Adresse; man nimmt sie als Datei mit.
 - Die App nennt den Suchmaschinen levelbible.app als massgebliche Adresse (`canonical`), weil dieselben Seiten an drei Adressen stehen.
+- **Schwung am Kontext-Blatt auch auf langsamen Geräten:** Die App misst die Geschwindigkeit am Zeitpunkt der Berührung statt an dem der Verarbeitung. War ein Gerät ausgelastet, blieb das Blatt bisher nach einem schnellen Wisch stehen.
 
 ## v1.74 — 2027-01-01 — Züritüütsch: Lesefluss zuerst
 

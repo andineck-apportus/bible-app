@@ -14,7 +14,49 @@ Texte unter `/api/v1/` und ein Skript zum Einbinden sind da ([SCHNITTSTELLE.md](
 Die [Mundartprüfung](MUNDARTPRUEFUNG-2027-01.md) hat die früh übersetzten Bücher mit den neuen verglichen. Ihre Regelverstösse und die Formen mit klarer Mehrheit sind über alle 66 Bücher angeglichen, «Dunkelheit» ersetzt «Fiischteri» ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Angleichung vom 1.1.2027»). Muttersprachlich nicht geprüft. Offen, zum Entscheid für Andi Neck:
 - **Dreizehn Zweifelsfälle** mit Satzbeispielen und Zahlen: [Mundartprüfung, «Neue Zweifelsfälle für Andi»](MUNDARTPRUEFUNG-2027-01.md#neue-zweifelsfälle-für-andi), zum Beispiel «in öis» oder «i öis», «nonig» oder «no nöd», «Liib» oder «Körper».
 - **«fiischter», «verfiischteret», «im Fiischtere»:** Entschieden ist nur das Hauptwort «Dunkelheit». Diese und sechs weitere neue Fragen stehen in [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Noch nicht entschieden».
-- **Strittige Stellen in Rut, Jona und Obadja:** noch nicht nachgeführt; sie kommen zusammen mit der Überarbeitung des Texts. Dazu gehört [[RUT.3.15]] «er ging»: Der Entscheid sagt noch, «sie ging» sei in den Daten nicht erfasst; inzwischen liegen der UBS-Bericht (`HOTTP-RUT:00973`) und die Vulgata mit «sie ging» vor.
+- **Strittige Stellen in Rut und Jona:** noch nicht nachgeführt (Obadja seit v1.76); sie kommen zusammen mit der Überarbeitung des Texts. Dazu gehört [[RUT.3.15]] «er ging»: Der Entscheid sagt noch, «sie ging» sei in den Daten nicht erfasst; inzwischen liegen der UBS-Bericht (`HOTTP-RUT:00973`) und die Vulgata mit «sie ging» vor.
+
+### Aus der Probe mit Philipper und Obadja (v1.76, 2027-01-01)
+Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Ergebnis, Vergleich und Aufwand stehen in der [Mundartprobe](MUNDARTPROBE-2027-01.md). Muttersprachlich nicht geprüft. Offen für Andi Neck:
+- **Ob die übrigen Bücher folgen,** und in welcher Reihenfolge.
+- **Wörter, die in zwei Büchern gleich lauten müssen.** In beiden Blindvergleichen gefiel die frühere Wendung besser; derselbe Urtext steht aber auch in einem anderen Buch. Ändern nur in beiden zusammen:
+
+| Stellen | steht jetzt | gefiel besser |
+|---|---|---|
+| [[OBA.1.3]], [[JER.49.16]] | de Übermuet vo dim Herz | de Hochmuet vo dim Herz («Übermuet» klingt nach Ausgelassenheit) |
+| [[OBA.1.7]], [[JER.38.22]] | d Manne, wo du mit ine im Fride gläbt häsch | dini Fründe |
+| [[OBA.1.18]], [[ISA.1.2]], [[ISA.22.25]], [[ISA.25.8]], [[JOL.3.8]] | dänn JHWH hät gredt | dänn JHWH hät s gseit |
+| [[OBA.1.1]], [[ISA.1.1]], [[NAM.1.1]], [[2CH.32.32]] | d Schau vom Obadja | keine der beiden Fassungen; «Schau» hört man als Show. Vorschlag: «Was de Obadja gseh hät» |
+| [[OBA.1.15]], [[JOL.1.15]], [[JOL.3.14]], [[ISA.13.6]], [[ZEP.1.7]] | Dänn nöch isch de Tag vo JHWH | Dänn de Tag vo JHWH isch nöch |
+| [[PHP.2.15]], [[DEU.32.5]] | e verchehrti und verdrähti Generation | e chrummi und verdrähti Generation |
+
+- **Regelvorschläge zu [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Abschnitt 4:**
+  - Wechselt der hebräische Text mitten in der Anrede von «du» zu «er», bleibt die Mundart beim «du», mit Entscheid ([[OBA.1.3]], [[OBA.1.7]]).
+  - Ein Zwecksatz («damit», ἵνα) wird nicht als geschehene Tat erzählt ([[PHP.2.30]]), ein Bedingungssatz nicht in Fragen aufgelöst ([[PHP.2.1]]).
+  - Ein Genitiv, der im Urtext offen ist, bleibt offen («Frucht vo de Grächtigkeit», [[PHP.1.11]]); nur wo man ihn so nicht versteht, wird er aufgelöst, mit Entscheid.
+  - Leitet ein δέ nur über, fällt es am Anfang eines Abschnitts weg, mit Vermerk in der Wortzuordnung.
+  - «Spruch vo JHWH» darf an eine Satzteilgrenze rücken ([[OBA.1.8]]).
+- **Vorschläge zu den Erklärtexten:**
+  - Zusammenfassungen dürfen in der Mundart bis drei Sätze mehr haben als im Hochdeutschen; `zusammenfassungen.py` erlaubt einen.
+  - Ein Zitat aus der Bibel steht in Erklärtexten nach dem Lesetext; eine wörtlichere Wiedergabe nur mit dem Zusatz «wörtlich» und dem Urtextwort.
+  - Nach einem Satz über Gott oder Christus steht in Zusammenfassungen wieder der Name statt «er».
+  - Kernanalysen der übrigen Propheten durchsehen: Eine Ankündigung steht auch in der Zusammenfassung in der Zukunft (in Obadja stand teils die Gegenwart).
+- **Mundartformen ohne Regel,** im Bestand gemischt (gezählt mit `mundart.korpus()` über Bibeltext und erklärende Texte, ohne diese zwei Bücher):
+
+| Form | Anzahl | Form | Anzahl |
+|---|---|---|---|
+| `Röiber` / `Räuber` | 56 : 13 | `in öi` / `i öi` | 31 : 20 |
+| `griife` / `griiffe` | 46 : 20 | `in Ehre` / `i Ehre` | 4 : 7 |
+| `vo de Sterne` / `vo de Stern` | 19 : 3 | `das, wo` / `das, was` | 202 : 52 |
+| `büüge` / `böige` | 51 : 20 | `danket` / `dankt` (Mittelwort) | 3 : 6 |
+| `kümmere` / `chümmere` | 51 : 19 | `bis zum Tod` / `bis in Tod` | 24 : 14 |
+| `Strau` / `Stroh` | 32 : 5 | `gspüürt` / `gspürt` | 13 : 4 |
+| `wänd mir` / `wämmer` | 84 : 33 | `uf s Spiil` / `ufs Spiil` | 10 : 7 |
+| `Freiglasseni` / `Freiglaasseni` | 6 : 2 | `no nöd` / `nonig` | 116 : 69 |
+| `Herkunft` / `Härkunft` | 57 : 23 | `zweimal` / `zwei Mal` | 103 : 64 |
+
+- **Regelverstoss in drei Versen anderer Bücher:** `verdrähti`, `verdrähed`, `umdrähe` mit Dehnungs-h statt «verdrääiti» ([[DEU.32.5]]), «verdrääed» ([[PSA.56.5]]), «umdrääie» ([[DEU.23.13]]). `scripts/mundart.py` findet sie noch nicht.
+- **Hochdeutsch:** «so dass» neben «sodass» (28 : 211 im Bibeltext; «so dass» auch in [[OBA.1.9]]); רָעָה heisst in [[OBA.1.13]] «Unglück», sonst oft «Unheil».
 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
 Übersetzt ist die ganze Bibel, alle 66 Bücher in Hochdeutsch und Züritüütsch, 31 086 Verse in 4284 Abschnitten (nach dem ersten Bestand: 3. Mose, v1.25, 4. Mose, v1.26, Apostelgeschichte, v1.27, und 2. Mose, v1.28; dazu 1. und 2. Petrus, Judas und Offenbarung, v1.29; Römer, 1. und 2. Korinther, v1.30; Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus, v1.31; 1. Mose, v1.23 und v1.40; 5. Mose, v1.41; Josua und Richter, v1.43; 2. Samuel, v1.44; 1. Samuel, v1.45; 2. Könige, v1.46; 1. Könige, v1.47; Nehemia, Ester und Hiob, v1.48; 1. Chronik, v1.53; 2. Chronik und Esra, v1.56; Psalmen, v1.57; Sprüche, Prediger und Hohelied, v1.58; Daniel, Hosea und Joel, v1.63; Jesaja, v1.64; Hesekiel, v1.65; Jeremia, v1.61 und v1.66; Amos, v1.68; Klagelieder, v1.69; Micha, Nahum, Habakuk, Zefanja, Haggai, Sacharja und Maleachi, v1.70). Die übrigen 16 Verse der KJV-Zählung stehen nicht im Grundtext, aus dem wir übersetzen: [[NEH.7.68]] fehlt im hebräischen Text, 15 Verse wie [[MRK.9.44]] und [[ACT.8.37]] im SBLGNT. Entwurf, von weiteren Instanzen gegengelesen; fachlich und muttersprachlich nicht geprüft. Als Nächstes: Vertiefung (Hintergrund, Deutungen, Weiterdenken) für die Bücher, die sie noch nicht haben, und die Folgearbeiten unten.
@@ -134,7 +176,6 @@ Die [Mundartprüfung](MUNDARTPRUEFUNG-2027-01.md) hat die früh übersetzten Bü
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: Stellen, an denen der UBS-Bericht eine andere Lesart vorzieht als der Lesetext ([[DAN.11.41]], [[HOS.5.11]], [[HOS.6.5]], [[HOS.7.14]], [[AMO.4.3]], [[AMO.5.26]]) oder geteilt ist ([[DAN.8.11]]); wie die Abende und Morgen in [[DAN.8.14]] und die Wochen in [[DAN.9.24-DAN.9.27]] zählen; ob Nebukadnezzar der Vater oder ein Vorfahr Belschazzars ist ([[DAN.5.2]]); [[HOS.6.7]], [[HOS.8.10]], [[HOS.11.4]], [[HOS.11.12]] und [[HOS.13.14]]; der «erste Monat» in [[JOL.2.23]]; das «Bleilot» in [[AMO.7.7]].
 - **Mundart im ganzen Bestand:** «Värs» neben «Vers» (rund 300-mal); «Tämpelprostituiert-» in [[DEU.23.17]] und [[JOB.36.14]]; «aakündet» und «kündet» neben «chündet … aa» (rund 120-mal). `scripts/mundart.py` könnte diese Formen prüfen, dazu «trätted» (richtig «treted») und «dörf» ausserhalb der Möglichkeitsform. Gezählt am 2026-12-31 in Texten und Vermerken: «Biispiil» 99 neben «Biispil» 426, «Lesart» 72 neben «Läsart» 564, «danaa» 10 neben «nachane» 406; dazu «bäbt» und «bäbe» für «bebt» und «bebe» in 1. Mose 45, Ester 5, 1. Samuel 31, 1. Chronik 10 und 2. Samuel 22.
 - **`scripts/mundart.py`** ersetzt «ich verriisse» und meldet «ire Gott vom Land Ägypte» als fehlenden Artikel, beides zu Unrecht.
-- **Obadja angleichen** an die Regeln des Zwölfprophetenbuchs: «Schauung», «Kunde», «Völker» für die Nationen, «Rettung» für פְּלֵיטָה ([[OBA.1.17]], gleicher Satz wie [[JOL.2.32]]).
 - **Regelvorschläge für [VERDICHTUNG.md](VERDICHTUNG.md):** Wer nur in einer Zeitangabe oder als Vergleich vorkommt, steht nicht in `persons` oder `places`; nach dem Kürzen prüfen, worauf sich «sein» und «ihr» beziehen; nennt der Text keinen Sprecher, sagt `voice` das in einem Satz, statt das Feld wegzulassen (in Hosea fehlt es noch).
 - **Werkzeuge:** `figuren.py` sollte prüfen, ob `pa=` (Partner) und `v=` (Vater) auf vorhandene Kennungen zeigen und ob jeder Ort in `personen.txt` so in den Ortsdaten steht («Thekoa», nicht «Tekoa»); bisher zeigt es erst der App-Bau. `buch_text.py` könnte «steht nur hier» in Entscheiden mit den Wortdaten vergleichen und prüfen, ob der hebräische Wortlaut eines Entscheids zu den Wörtern im Lesetext gehört (in Daniel bis Habakuk mit Hilfsskripten geprüft, zwei Fehler berichtigt). `auftrag.py schreibe` könnte bei geprüften Einheiten den Grund «Gegenprüfung» in den Verlauf schreiben.
 
@@ -158,7 +199,7 @@ Die [Mundartprüfung](MUNDARTPRUEFUNG-2027-01.md) hat die früh übersetzten Bü
 **Jeremia ist übersetzt (v1.61, v1.66)** und steht in der App: Text, Wortzuordnung, Entscheide, Kernanalysen und Zusammenfassungen bis zur Buchebene, Menschen und Orte, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund, Deutungen, Weiterdenken) als eigener Auftrag, darunter die Klagen Jeremias, die Tempelrede (Kapitel 7 und 26), wahre und falsche Propheten (Kapitel 23, 27–29), der neue Bund ([[JER.31.31-JER.31.34]]), die Könige nach Joschija, die Zeit nach dem Fall Jerusalems (Kapitel 40–44), die Sprüche über die Nationen und die andere Reihenfolge und Länge des Buchs in der Septuaginta.
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: Stellen, an denen der UBS-Bericht eine andere Lesart vorzieht als der Lesetext oder geteilt ist ([[JER.4.29]], [[JER.5.7]], [[JER.9.5]], [[JER.9.6]], [[JER.15.13]], [[JER.15.14]], [[JER.16.7]], [[JER.18.14]], [[JER.23.33]], [[JER.23.39]], [[JER.25.34]], [[JER.27.9]], [[JER.29.8]], [[JER.38.23]], [[JER.46.15]], [[JER.46.17]], [[JER.47.5]], [[JER.48.6]], [[JER.49.1]], [[JER.49.3]], [[JER.51.3]]); «Jojakim» in [[JER.27.1]], obwohl das Kapitel von Zidkija handelt; der Sinn von [[JER.31.22]], [[JER.33.4]], [[JER.51.35]] und [[JER.51.58]]; wer an den Stellen ohne genannten Sprecher redet, etwa in [[JER.47.5]] und [[JER.48.31-JER.48.36]].
-- **Mit den anderen Propheten vergleichen,** sobald sie auf `main` sind: [[MIC.3.12]] steht in [[JER.26.18]] und braucht denselben Wortlaut; [[AMO.1.14-AMO.1.15]] mit [[JER.49.2-JER.49.3]]; [[HAB.2.13]] mit [[JER.51.58]]. Jesaja 13–16 und 24 sind mit Jeremia 48–50 verglichen, [[EZK.12.2]], [[EZK.13.10]] und [[EZK.18.2]] mit [[JER.5.21]], [[JER.6.14]] und [[JER.31.29]], Hiob 3 mit Jeremia 20, 2. Könige 24–25 mit Jeremia 52; sie passen zusammen. Schon jetzt möglich: Obadja 1–9 mit [[JER.49.7-JER.49.16]] (dort «Völker» und «Kunde», hier «Nationen» und «Nachricht»; in der Mundart von [[OBA.1.3]] «wohnt» statt «wohnsch»), [[OBA.1.7]] mit [[JER.38.22]], «Zeit der Bedrängnis» in [[DAN.12.1]] mit «Zeit der Not» in [[JER.30.7]] und den Psalmen.
+- **Mit den anderen Propheten vergleichen,** sobald sie auf `main` sind: [[MIC.3.12]] steht in [[JER.26.18]] und braucht denselben Wortlaut; [[AMO.1.14-AMO.1.15]] mit [[JER.49.2-JER.49.3]]; [[HAB.2.13]] mit [[JER.51.58]]. Jesaja 13–16 und 24 sind mit Jeremia 48–50 verglichen, [[EZK.12.2]], [[EZK.13.10]] und [[EZK.18.2]] mit [[JER.5.21]], [[JER.6.14]] und [[JER.31.29]], Hiob 3 mit Jeremia 20, 2. Könige 24–25 mit Jeremia 52; sie passen zusammen. Obadja 1–9 ist mit [[JER.49.7-JER.49.16]] und [[JER.38.22]] angeglichen (v1.76). Schon jetzt möglich: «Zeit der Bedrängnis» in [[DAN.12.1]] mit «Zeit der Not» in [[JER.30.7]] und den Psalmen.
 - **Stammbaum:** In `app/lesefluss/welt.js` fehlt die Tabelle `KOENIG_KAP` (König je Kapitel) noch für Amos, Micha, Nahum, Habakuk und Zefanja, ebenso die Propheten in `PROPHET`. Jojachin ist in [[1CH.3.16-1CH.3.17]] und [[EST.2.6]] noch nicht zugeordnet.
 - **Mundart in anderen Büchern:** «erkänn-» statt «erchänn-» in rund 40 Kapiteldateien, vereinzelt «gsech» neben «gsäch», «Tämpel», «naagange», «s ganze Land», «si all»; «Zisterne» neben «Zischterne», «ich ha» neben «ich han», «ha» als Grundform, «Wortspil» neben «Wortspiil», «Lästext» neben «Läsetext», «losgchauft», «siit», «iiträte», «d Eh» neben «d Ehe», «wie n er» neben «wien er».
 - **`scripts/mundart.py`** könnte diese Formen prüfen, dazu «zuen ine» (richtig «zu ine»), «vilne», «naachane», «kündet» (richtig «chündet») «is es Buech» (richtig «i es Buech») und «keini» vor einem Hauptwort (richtig «kei»).
@@ -271,7 +312,7 @@ Die [Mundartprüfung](MUNDARTPRUEFUNG-2027-01.md) hat die früh übersetzten Bü
 **Vor der Übersetzung des Alten Testaments:**
 1. Erledigt (v1.14): Der textkritische Bericht der UBS (HOTTP) liegt mit 4515 Stellen in `data/textual-decisions/`.
 2. Erledigt (v1.15): Die Verszählung von Septuaginta, Vulgata, Peschitta und koptischen Texten ist umgerechnet ([BIBELSTELLEN.md](BIBELSTELLEN.md)). Bei 204 von 124 604 Versen ist die Zuordnung unsicher und als unsicher gekennzeichnet.
-3. Erledigt (v1.15): Regel für strittige Stellen, `PROC-UEBERSETZUNG@1.4` ([PROZESSE.md](PROZESSE.md)). Rut, Jona und Obadja sind noch nach der früheren Regel übersetzt; ihre 26 Stellen im UBS-Bericht sind bei der nächsten Überarbeitung zu beurteilen.
+3. Erledigt (v1.15): Regel für strittige Stellen, `PROC-UEBERSETZUNG@1.4` ([PROZESSE.md](PROZESSE.md)). Rut und Jona sind noch nach der früheren Regel übersetzt; ihre 18 Stellen im UBS-Bericht sind bei der nächsten Überarbeitung zu beurteilen. Obadja ist nachgeführt (v1.76).
 4. Erledigt (v1.16): Die Texte vom Toten Meer liegen für alle 36 Bücher vor, die in der Quelle vorkommen (317 Texte aus 262 Handschriften). 1 Chronik, Nehemia und Ester fehlen dort.
 
 **Später möglich, ohne die Übersetzung zu blockieren:** Antworten von INTF, Bibelgesellschaft und Oxford; Kontextquellen ([KONTEXTQUELLEN.md](KONTEXTQUELLEN.md)). Was neue Quellen dann auslösen: [QUELLEN-NACHTRAGEN.md](QUELLEN-NACHTRAGEN.md).
