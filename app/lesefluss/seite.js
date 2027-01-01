@@ -804,21 +804,21 @@ document.addEventListener('keydown',e=>{const k=e.key.length===1?e.key.toLowerCa
   for(const n of ['pointerdown','keydown','scroll'])addEventListener(n,zu,{capture:true,passive:true});}
 // Blatt ziehen: am Kopf mit Finger oder Maus; im Inhalt mit dem Finger, sobald er ganz oben steht. Losgelassen rastet es ein: zu, klein, halb, voll.
 {const c=$('#ctx');let Y=null,H=0,zug=false,L=[],ziel=false;
-  const an=y=>{Y=y;H=c.offsetHeight;zug=false;L=[[performance.now(),y]];};
-  const mit=y=>{if(!zug){zug=true;W.classList.add('zieht');}W.style.setProperty('--bh',Math.max(0,H-(y-Y))+'px');const t=performance.now();L.push([t,y]);L=L.filter(l=>t-l[0]<120);};
-  const los=()=>{if(Y==null)return;Y=null;if(!zug)return;zug=false;ziel=true;setTimeout(()=>ziel=false,60);
-    const t=performance.now();L=L.filter(l=>t-l[0]<120);if(!L.length)L=[[t,0]];   // Schwung zählt nur, wenn der Finger beim Loslassen noch in Bewegung war
+  const an=(y,t)=>{Y=y;H=c.offsetHeight;zug=false;L=[[t,y]];};   // t: wann der Finger dort war (timeStamp), nicht wann wir dazu kommen; sonst ist auf einem ausgelasteten Gerät jeder Schwung zu langsam
+  const mit=(y,t)=>{if(!zug){zug=true;W.classList.add('zieht');}W.style.setProperty('--bh',Math.max(0,H-(y-Y))+'px');L.push([t,y]);L=L.filter(l=>t-l[0]<120);};
+  const los=e=>{if(Y==null)return;Y=null;if(!zug)return;zug=false;ziel=true;setTimeout(()=>ziel=false,60);
+    const t=e.timeStamp;L=L.filter(l=>t-l[0]<120);if(!L.length)L=[[t,0]];   // Schwung zählt nur, wenn der Finger beim Loslassen noch in Bewegung war
     const h=c.offsetHeight,H4=[0,84,innerHeight*.52,innerHeight-116],a=L[0],z=L[L.length-1],v=z[0]>a[0]?(z[1]-a[1])/(z[0]-a[0]):0;   // Höhe je Stufe
     const nah=H4.map(x=>Math.abs(x-h)).reduce((m,x,i,A)=>x<A[m]?i:m,0),i=v>.35?H4.reduce((m,x,i)=>x<h-20?i:m,0):v<-.35?Math.max(1,H4.findIndex(x=>x>h+20)):nah;
     setBlatt(STUFEN[i<0||i>3?3:i===0&&v<=.35&&h>42?1:i]);};
-  c.addEventListener('pointerdown',e=>{if(!wide.matches&&e.isPrimary&&e.button===0&&e.target.closest('.kopf'))an(e.clientY);});
-  c.addEventListener('pointermove',e=>{if(Y==null||e.pointerType==='touch'&&!e.target.closest('.kopf')&&!c.hasPointerCapture(e.pointerId))return;if(!zug&&Math.abs(e.clientY-Y)<6)return;if(!zug)c.setPointerCapture(e.pointerId);mit(e.clientY);});
-  c.addEventListener('pointerup',los);c.addEventListener('pointercancel',e=>{if(e.target.closest('.kopf')||zug&&c.hasPointerCapture(e.pointerId))los();});
+  c.addEventListener('pointerdown',e=>{if(!wide.matches&&e.isPrimary&&e.button===0&&e.target.closest('.kopf'))an(e.clientY,e.timeStamp);});
+  c.addEventListener('pointermove',e=>{if(Y==null||e.pointerType==='touch'&&!e.target.closest('.kopf')&&!c.hasPointerCapture(e.pointerId))return;if(!zug&&Math.abs(e.clientY-Y)<6)return;if(!zug)c.setPointerCapture(e.pointerId);mit(e.clientY,e.timeStamp);});
+  c.addEventListener('pointerup',los);c.addEventListener('pointercancel',e=>{if(e.target.closest('.kopf')||zug&&c.hasPointerCapture(e.pointerId))los(e);});
   c.addEventListener('click',e=>{if(ziel){e.stopPropagation();e.preventDefault();}},true);
   let S=null;
   c.addEventListener('touchstart',e=>{S=!wide.matches&&e.touches.length===1&&!e.target.closest('.kopf,textarea,input')&&c.scrollTop<=0?[e.touches[0].clientX,e.touches[0].clientY]:null;},{passive:true});
-  c.addEventListener('touchmove',e=>{if(!S)return;const x=e.touches[0].clientX-S[0],y=e.touches[0].clientY-S[1];if(Y==null){if(y<=0||Math.abs(x)>y){S=null;return;}an(S[1]);}e.preventDefault();mit(e.touches[0].clientY);},{passive:false});
-  for(const n of ['touchend','touchcancel'])c.addEventListener(n,()=>{if(S){S=null;los();}});
+  c.addEventListener('touchmove',e=>{if(!S)return;const x=e.touches[0].clientX-S[0],y=e.touches[0].clientY-S[1];if(Y==null){if(y<=0||Math.abs(x)>y){S=null;return;}an(S[1],e.timeStamp);}e.preventDefault();mit(e.touches[0].clientY,e.timeStamp);},{passive:false});
+  for(const n of ['touchend','touchcancel'])c.addEventListener(n,e=>{if(S){S=null;los(e);}});
   let D=0;$('#dock').addEventListener('touchstart',e=>{D=e.touches[0].clientY;},{passive:true});   // von den Werkzeugen nach oben wischen öffnet das Blatt
   $('#dock').addEventListener('touchend',e=>{if(cur.lv>3&&!blatt&&D-e.changedTouches[0].clientY>30){e.preventDefault();setCtx(true);}});}
 for(const n of ['wheel','touchstart','keydown'])addEventListener(n,e=>{if(R.fahrt&&e.key!==' '&&(n==='wheel'||!(e.target.closest&&e.target.closest('#gp'))))fahrt(false);},{passive:true});   // wer selbst scrollt, übernimmt

@@ -15,6 +15,7 @@
 - **Level Bible ist unter https://levelbible.app/ erreichbar** (Entscheid Andi Neck 2027-01-01). levelbible.com und levelbible.org leiten dorthin um. Auch der Baustein zum Einbinden, die Schnittstelle `/api/v1/` und ihre Anleitung nennen die neue Adresse.
 - **Die früheren Adressen bleiben:** levelbible.pages.dev und atmo-bible.pages.dev erhalten weiterhin denselben Stand und zeigen einen Hinweis. Markierungen und Notizen hängen im Browser an der Adresse; man nimmt sie als Datei mit.
 - Die App nennt den Suchmaschinen levelbible.app als massgebliche Adresse (`canonical`), weil dieselben Seiten an drei Adressen stehen.
+- **Schwung am Kontext-Blatt auch auf langsamen Geräten:** Die App misst die Geschwindigkeit am Zeitpunkt der Berührung statt an dem der Verarbeitung. War ein Gerät ausgelastet, blieb das Blatt bisher nach einem schnellen Wisch stehen.
 
 ## v1.74 — 2027-01-01 — Züritüütsch: Lesefluss zuerst
 
