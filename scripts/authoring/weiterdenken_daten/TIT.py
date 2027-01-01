@@ -43,7 +43,7 @@ REFLECTIONS = [
      "question_de": "Was ändert es, wenn man daran denkt, wie man selbst einmal war?",
      "note_de": "«Denn auch wir waren einst unverständig, ungehorsam, irregeführt» ([[TIT.3.3]]) – so wird die Mahnung zur Freundlichkeit begründet ([[TIT.3.2]]).",
      "gsw": {"question_de": "Was änderet s, wänn me dra dänkt, wie me sälber emal gsii isch?",
-             "note_de": "«Dänn früener sind au mir unverständig gsii und unghorsam. Mir sind i d Irri gfüert worde» ([[TIT.3.3]]) – so wird d Mahnig zur Fründlichkeit begründet ([[TIT.3.2]])."}},
+             "note_de": "«Früener sind nämli au mir unverständig gsii und unghorsam. Mir sind i d Irri gfüert worde» ([[TIT.3.3]]) – so wird d Mahnig zur Fründlichkeit begründet ([[TIT.3.2]])."}},
     # 1,1–4
     {"id": "REFL-TIT-0006", "subject": "TU-TIT-001-001-004", "order": 1,
      "question_de": "Was bedeutet es, jemanden «mein echtes Kind im gemeinsamen Glauben» zu nennen?",

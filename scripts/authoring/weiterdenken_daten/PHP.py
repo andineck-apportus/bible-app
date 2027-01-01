@@ -85,7 +85,7 @@ REFLECTIONS = [
      "question_de": "Wie würdest du den Satz «Für mich ist das Leben …» zu Ende führen?",
      "note_de": "Paulus schreibt: «Für mich ist das Leben Christus und das Sterben Gewinn» ([[PHP.1.21]]).",
      "gsw": {"question_de": "Wie würdsch du de Satz «Für mich isch s Läbe …» fertig mache?",
-             "note_de": "De Paulus schriibt: «Dänn für mich isch s Läbe Christus und s Sterbe Gwünn» ([[PHP.1.21]])."}},
+             "note_de": "De Paulus schriibt: «Für mich isch nämli s Läbe Christus und s Sterbe Gwünn» ([[PHP.1.21]])."}},
     # 1,27–30
     {"id": "REFL-PHP-0014", "subject": "TU-PHP-001-027-030", "order": 1,
      "question_de": "Was heisst es, als «Bürger» zu leben, wie es dem Evangelium entspricht?",
