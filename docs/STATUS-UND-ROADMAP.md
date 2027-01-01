@@ -39,6 +39,7 @@ Beim Übersetzen und Gegenlesen aufgefallen; für andere Bücher ist davon nicht
 | `dänaa` | `dernach` | 0 : 33 |
 | `d Chönig` (Mehrzahl) | `d Chönige` | nicht sicher zählbar: `ire Chönig` ist auch Einzahl; `Chönige` steht 299-mal |
 
+- **Bindewörter am Satzanfang, Regelvorschlag, offen für Andi Neck.** Im Blindvergleich von [[MAT.23.1-MAT.23.12]] zogen beide Instanzen die neue Fassung vor (10 von 12 Versen, 2 gleich; 9 von 12, 3 gleich), nannten aber dieselben zwei Schwächen. Vorschlag: (1) Ein begründendes «Dänn …» am Satzanfang hört man zuerst als «dann»: weglassen, wo der Grund ohne Bindewort klar ist, sonst «nämli» («Nur eine isch nämli öie Lehrer»). (2) «Aber» steht am Satzanfang, nicht nach dem Fürwort oder Namen («Aber ir söled …», nicht «Ir aber söled …»). In Matthäus sind es rund 58 und 80 Stellen; die anderen neu gefassten Bücher wären gleich durchzusehen.
 - **Doppelte Schreibungen ohne Regel,** je im Bibeltext der übrigen Bücher gezählt; in Matthäus steht jetzt die erste: `gehrt` / `geehrt` (7 : 4), `dra` / `draa` (148 : 51, mit dem alten Matthäus), `hergää` / `häregää` (8 : 8), `s ewig Läbe` / `ewigs Läbe` (11 : 24; mit Artikel, weil es ohne steif klingt).
 
 ### Lücken in Matthäus, Markus und Lukas (v1.83, 2027-01-01)
