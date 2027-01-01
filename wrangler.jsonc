@@ -1,0 +1,13 @@
+{
+  // Level Bible bei Cloudflare, Konto CLS: die gebaute Seite aus build/bible/ als Worker mit statischen Dateien.
+  // Ausgeliefert wird durch GitHub Actions (.github/workflows/deploy.yml), nach demselben Muster wie Zakkai und die Website von CLS.
+  "name": "levelbible",
+  "compatibility_date": "2026-12-17",
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "build/bible",
+    // /api/ hat eine eigene Fehlerseite (api/404.html); Kopfzeilen für Cache und CORS stehen in build/bible/_headers
+    "not_found_handling": "404-page"
+  }
+}
