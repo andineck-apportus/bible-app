@@ -377,4 +377,27 @@ for angaben, erlaubt in (({"ueberfuehrt": "2027-01-01"}, True), (neu14, False), 
 gruppe14 = next(x for x in B.einheiten("MAT", 6, k14, B.abschnitte("MAT", 6, k14, [])) if x[0] == "TU-MAT-006-005-015")
 assert gruppe14[6] == ["TU-MAT-006-005-008", "TU-MAT-006-009-013", "TU-MAT-006-014-015"]
 
+# Formen der Neufassung (scripts/mundart.py): nur in neu gefassten Kapiteln, Erklärtexte erst mit dem ganzen Buch
+import mundart
+neu15 = lambda *texte, da={("RUT", 3)}, ganz={"RUT"}: [(w, g) for w, g, *_ in mundart.neufassung(texte, da, ganz)]
+for falsch, richtig in (("Si isch uf s Tänn gange.", "Si isch uf de Dröschplatz gange."), ("Das isch wie e Blueme.", "Das isch wien e Blueme."),
+                        ("Er hät ihm nöd dankt.", "Er hät ihm danket und dankt hüt na."), ("De David isch gsalbt worde.", "De Gsalbti hät gredt."),
+                        ("Wämmer gaa?", "Wänd mer gaa?"), ("wäge vilne Sache", "wäge vile Sache"), ("De Züüg redt.", "De Züüge redt vo sim Züüg."),
+                        ("Dänn JHWH hät gredt.", "Dänn JHWH hät s gseit."), ("i Sacktuech", "es Truurgwand und en Sack Chorn"), ("S Strau brännt.", "S Stroh brännt."),
+                        ("das, was er hät", "das, wo er hät"), ("us em Mund", "us em Muul, uf Mundart"), ("er hät s erkännt", "d Erkänntnis, er hät s erchännt")):
+    assert len(neu15(("RUT", "Bibeltext", "RUT.3.6", falsch))) == 1, falsch
+    assert not neu15(("RUT", "Bibeltext", "RUT.3.6", richtig)), richtig
+    assert not neu15(("RUT", "Bibeltext", "RUT.2.6", falsch), ("2SA", "Bibeltext", "2SA.24.16", falsch), ("2SA", "Lokalisierung", "BG-2SA-0001", falsch)), falsch
+t15 = (("2SA", "Bibeltext", "2SA.24.18", "Bau en Altar uf em Tänn vom Arauna!"), ("RUT", "Lokalisierung", "BG-RUT-0005", "«Bau en Altar uf em Tänn» ([[2SA.24.18]])"),
+       ("RUT", "Lokalisierung", "BG-RUT-0006", "«S Tänn isch leer», seit eine."))
+assert neu15(*t15) == [("BG-RUT-0006", "Tänn")]   # wörtliches Zitat aus einem noch nicht neu gefassten Kapitel behält die Form
+assert neu15(*t15, da={("RUT", 3), ("2SA", 24)}) == [("2SA.24.18", "Tänn"), ("BG-RUT-0005", "Tänn"), ("BG-RUT-0006", "Tänn")]
+assert not neu15(*t15, ganz=set())
+for neu, erwartet in (("2027-01-01", 1), (None, 0)):   # buch_text.py meldet sie schon beim Übersetzen
+    f15 = []
+    B.mundart("RUT", 3, {"titel_gsw": "I de Nacht"}, {"neu_gefasst": neu, "entscheide": [{"target": "Dröschplatz", "other_options": ["Tänn"]}]}, {"RUT.3.6": "Si isch uf s Tänn gange."}, f15)
+    assert len(f15) == erwartet, f15
+da15, ganz15 = mundart.neu_gefasst()
+assert ("OBA", 1) in da15 and "OBA" in ganz15 and not ("GEN", 1) in da15
+
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")

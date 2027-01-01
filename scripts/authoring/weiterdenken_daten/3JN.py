@@ -65,7 +65,7 @@ REFLECTIONS = [
      "question_de": "Warum will der Älteste den Konflikt erst bei seinem Kommen ansprechen?",
      "note_de": "«Darum werde ich, wenn ich komme, seine Taten zur Sprache bringen» ([[3JN.1.10]]).",
      "gsw": {"question_de": "Wieso wott de Ältischt de Konflikt erscht aaspräche, wänn er chunnt?",
-             "note_de": "«Wänn ich chume, bringe ich drum zur Sprach, was er tuet» ([[3JN.1.10]])."}},
+             "note_de": "«Wänn ich chume, bring ich drum zur Sprach, was er tuet» ([[3JN.1.10]])."}},
     # 11–12
     {"id": "REFL-3JN-0010", "subject": "TU-3JN-001-011-012", "order": 1,
      "question_de": "Wen ahmst du nach?",

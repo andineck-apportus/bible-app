@@ -33,18 +33,9 @@ Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Erg
 
 ### Aus der ersten Etappe: Titus, 2. und 3. Johannes, Jona, Rut (v1.85, 2027-01-01)
 Die fünf Bücher sind auf Züritüütsch neu gefasst, die strittigen Stellen in Rut und Jona in beiden Sprachen beurteilt. Muttersprachlich und fachlich nicht geprüft. Offen für Andi Neck:
-- **Mundartformen ohne Regel,** im Bestand gemischt (Bibeltext und erklärende Texte, ohne Anspruch auf genaue Zahlen):
-
-| Form | Anzahl | Form | Anzahl |
-|---|---|---|---|
-| `Muul` / `Mund` | 706 : 155 | `lingg` / `link` | 83 : 62 |
-| `s Tänn` / `d Tänn` | 26 : 20 | `liechter` / `liichter` | 33 : 17 |
-| `Schueh` / `Schue` | 20 : 16 | `ärnscht` / `ernscht` | 14 : 8 |
-| `bring ich` / `bringe ich` (ebenso `stirb ich`, `lös ich`) | 41 : 8 | `vo de Bärge` / `vo de Bärg` | 45 : 12 |
-| `dergäge` / `degäge` | 59 : 31 | `Värs` / `Vers` | 87 : 33 |
-| `Seelüüt` / `Matrose` | 40 : 34 | `sächs Mal` / `sächsmal` | 25 : 5 |
-| `Lehrerzählig` / `Lehrverzellig` | 4 : 3 | `missgönne` / `vergönne` | nur einzeln |
-
+- **Mundart, nach der Regel «die häufigere Form gilt» angewendet,** aber noch nicht einzeln im Regelwerk: `Värs` (87) statt «Vers» (33), `dergäge` (59) statt «degäge» (31), `Schueh` (20) statt «Schue» (16), `ärnscht` (14) statt «ernscht» (8), `vo de Bärge` (45) statt «vo de Bärg» (12).
+- **Mundart, noch zu entscheiden:** `zweimal` ist festgelegt, im Bestand steht sonst aber meist «sächs Mal» (25) statt «sächsmal» (5); dazu `Seelüüt` oder `Matrose` (40 : 34), `Lehrerzählig` oder `Lehrverzellig`, `missgönne` oder `vergönne`.
+- **«Dröschplatz»** ([[RUT.3.2]], [[RUT.3.3]], [[RUT.3.6]], [[RUT.3.14]]) ist ein Vorschlag der leitenden Sitzung; ein anderes Wort lässt sich an diesen vier Versen und 15 Stellen in Erklärtexten leicht einsetzen.
 - **Gleicher Urtext, gleicher Wortlaut in mehreren Büchern,** zuerst festzulegen:
   - Schwurformel «So söll JHWH mit mir mache, und no meh»: in [[RUT.1.17]] jetzt nach dem Sinn. Ebenso in [[1SA.3.17]], [[1SA.14.44]], [[1SA.25.22]], [[2SA.3.9]], [[1KI.2.23]], [[1KI.19.2]], [[2KI.6.31]]?
   - «de Maa vo nur einere Frau» in [[TIT.1.6]], [[1TI.3.2]] und [[1TI.3.12]]; «die Ziit» ([[TIT.2.12]]) oder «Wältziit» ([[1TI.6.17]], [[2TI.4.10]]).

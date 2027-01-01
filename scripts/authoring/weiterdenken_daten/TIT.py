@@ -140,7 +140,7 @@ RECEPTIONS = [
      "sources_de": ["Clemens von Alexandria, Stromateis 1,14", "Hieronymus, Kommentar zum Titusbrief, zu 1,12"],
      "confidence": "high",
      "gsw": {"period_de": "um 200; 4. Jahrhundert",
-             "text_de": "De Vers «D Kreter sind immer Lügner, bösi Tier, fuuli Frässer» ([[TIT.1.12]]) schriibt scho de Clemens vo Alexandria em Dichter Epimenides vo Kreta zue; de Hieronymus nännt i sim Titus-Kommentar au de Epimenides. Spöter isch de Satz vomene Kreter, dass alli Kreter lüged, zum Biispil für s «Lügner-Paradox» vo de Logik worde."}},
+             "text_de": "De Värs «D Kreter sind immer Lügner, bösi Tier, fuuli Frässer» ([[TIT.1.12]]) schriibt scho de Clemens vo Alexandria em Dichter Epimenides vo Kreta zue; de Hieronymus nännt i sim Titus-Kommentar au de Epimenides. Spöter isch de Satz vomene Kreter, dass alli Kreter lüged, zum Biispil für s «Lügner-Paradox» vo de Logik worde."}},
     {"id": "RCPT-TIT-0002", "subject": "SUM-BOOK-TIT", "tradition": "modern_scholarship", "period_de": "seit dem 18. Jahrhundert",
      "text_de": "Seit dem 18. Jahrhundert werden die beiden Briefe an Timotheus und der Brief an Titus zusammen «Pastoralbriefe» genannt, weil sie sich an Leiter von Gemeinden richten. Seit dem 19. Jahrhundert halten viele Forschende sie wegen Sprache, Gemeindeordnung und Lage für Schriften aus der Zeit nach Paulus; andere halten an Paulus als Verfasser fest.",
      "sources_de": ["D. N. Berdot (1703) und Paul Anton (1726): Bezeichnung «Pastoralbriefe»", "Friedrich Schleiermacher (1807): Beginn der Echtheitskritik"],

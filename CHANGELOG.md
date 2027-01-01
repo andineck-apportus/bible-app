@@ -9,6 +9,8 @@
 - **Rut 4,5 in Zusammenfassung und Kernanalyse berichtigt:** Boas sagt, der Löser erwerbe das Feld «auch von Rut», so wie es im Lesetext steht, nicht «auch Rut».
 - **Gegengelesen:** Eine weitere Instanz las jedes Buch zuerst nur auf Mundart und verglich es dann Vers für Vers mit dem Urtext. Im Blindvergleich mit je einem Abschnitt pro Buch zogen beide Instanzen in allen fünf die neue Fassung vor; in elf Versen ist dafür eine bessere Wendung der früheren übernommen. Fachlich und muttersprachlich ist nichts geprüft.
 - **Mitgezogen:** Kernanalysen, Zusammenfassungen aller Zoomstufen, Hintergrund, Befunde, Deutungen und Fragen zu den fünf Büchern.
+- **Formen nach dem Entscheid von Andi Neck (v1.84)** stehen in diesen fünf Büchern und in Philipper und Obadja, samt Zitaten und Erklärtexten. Zum Beispiel [[OBA.1.1]] «Was de Obadja gseh hät», [[OBA.1.7]] «Dini Fründe händ dich tüüscht», [[JON.3.5]] «händ Truurgwänder aagleit», [[RUT.3.6]] «uf de Dröschplatz abegange» und unbetontes `mer`.
+- **Neue Prüfung:** `buch_text.py` und der Validator melden die eindeutigen dieser Formen in neu gefassten Kapiteln als Fehler; `python3 scripts/mundart.py --neufassung <BUCH>` zeigt auch die Stellen, die man im Satz ansehen muss.
 - **Werkzeuge:** Sieben Hintergrundnotizen anderer Bücher hätte ein Lauf auf alte Formen zurückgesetzt; `hintergrund_buecher.py` ist an den Bestand angeglichen. Aufwand in [UEBERSETZEN.md](docs/UEBERSETZEN.md), offene Formen in [STATUS-UND-ROADMAP.md](docs/STATUS-UND-ROADMAP.md).
 
 ## v1.84 — 2027-01-01 — Mundart: Formen und Wendungen für die Neufassung entschieden

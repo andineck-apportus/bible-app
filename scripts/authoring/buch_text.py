@@ -319,6 +319,9 @@ def mundart(code, kap, k, d, texte, fehler):
             lukas_einheitlich.pruefe_mundart([x for x in t if x], f"{code} {kap} {was}")
         except SystemExit as e:
             fehler.append(str(e))
+    if d.get("neu_gefasst"):   # Formen, die erst mit der Neufassung gelten; Entscheide dürfen die frühere Form als andere Möglichkeit nennen
+        fehler += [f"{code} {kap} {was}: «{m.group(0)}» → «{neu}» (Formen der Neufassung, docs/ZUERITUEUETSCH.md)"
+                   for was in ("Text", "Titel", "Hinweise") for t in teile[was] if t for rx, neu in lukas_einheitlich.mundart.NEUFASSUNG for m in rx.finditer(t)]
 
 
 def regelstand(lang, at):

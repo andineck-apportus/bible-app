@@ -7,6 +7,7 @@ Präteritum, «um z», Apostroph, Genitiv). Wortwahl und Satzbau prüft eine get
   python3 scripts/mundart.py            Übersicht je Buch und Regel
   python3 scripts/mundart.py JHN        Einzelfunde eines Buchs (Bibeltext und Lokalisierungen)
   python3 scripts/mundart.py --text "…" einen Text prüfen
+  python3 scripts/mundart.py --neufassung [BUCH …]   Formen, die nur in neu gefassten Kapiteln gelten: FEHLER (eindeutig) und «ansehen»
 
 Als Modul: pruefe(text) -> Liste (gefunden, Regel, Vorschlag).
 """
@@ -628,6 +629,73 @@ def pruefe(text):
     return funde
 
 
+# Formen und Wendungen für die Neufassung (Entscheid Andi Neck 2027-01-01, dritte Runde; docs/ZUERITUEUETSCH.md). Sie gelten nur in Kapiteln mit
+# `neu_gefasst`; die übrigen Bücher bekommen sie mit ihrer Neufassung. Hier steht nur, was ohne Zusammenhang eindeutig ist.
+_HAA = r"(?:hät|händ|han|häsch|heb|hebed|hett|hetted|hettsch)"
+NEUFASSUNG = [(re.compile(rx), neu) for rx, neu in (
+    (r"\b(?:[Ww]ie|[Cc]ha|[Ww]o|[Zz]ue) e\b", "wien e, chan e, won e (vor dem Artikel e wie vor en)"),
+    (r"\b[Ww]ämm(?:er|ir)\b", "wänd mer"),
+    (r"\bStrau\b", "Stroh"),
+    (r"\bTänn\b", "Dröschplatz"),
+    (rf"\b{_HAA}\b(?:(?!\b(?:und|oder|aber)\b)[^.,;:!?«»–])*\b(?:dankt|dient|gsalbt)\b|\b(?:dankt|dient|gsalbt) (?:{_HAA}|worde)\b", "Mittelwort danket, dienet, gsalbet"),
+    (r"\bvilne\b", "vile"),
+    (r"\b(?:[Dd]e|[Ee]n|[Kk]ein) Züüg\b", "Züüge (der Zeuge)"),
+    (r"\b[Dd]änn JHWH hät gredt\b", "dänn JHWH hät s gseit (vor einer Rede: hät gseit)"),
+    (r"\bSchau vo[m ]", "Was de … gseh hät"),
+    (r"\b[Nn]öch isch de Tag vo JHWH\b", "de Tag vo JHWH isch nöch"),
+    (r"\b[Cc]hrummi und verdrähti\b", "verchehrti und verdrähti"),
+    (r"\b(?:Sacktuech|Sacktüech\w*)\b", "Truurgwand"),
+    (r"\b(?:Räuber\w*|Mund|Härkunft|Freiglaasseni|Lesarte?|Lesetext|Chranket|Büüti|mängmal|ungehorsam|zwüsched|ufs|ufem)\b",
+     "Röiber, Muul, Herkunft, Freiglasseni, Läsart, Läsetext, Chrankheit, Büüt, mängisch, unghorsam, zwüsche, uf s, uf em"),
+    (r"\b[Cc]hümmer(?:e|ed|t|sch|et)\b", "kümmere"),
+    (r"\b[Ee]rkänn(?!tnis)\w*", "erchänn…"),
+    (r"\b(?:[Zz]wei Mal|\w*gspürt|griiffe|abgmüeht|[Bb]ringe ich|bis in Tod|vo de Stern)\b", "zweimal, gspüürt, griife, abgmüet, bring ich, bis zum Tod, vo de Sterne"),
+    (r"\bdas, was\b", "das, wo"),
+    (r"\b[Ss]iit (?=(?:em|de|ere|eme|mine|sine|sinere|minere|alter|Jahr|Aafang|hüt|wänn)\b)", "sit"),
+    (r"\b[Ii]mmer (?:no|nöd) nöd\b", "immer nonig"),
+    (r"\b(?:[Aa]n (?:öis|öi|ihm|ire|ine)|[Ii]n (?:eis|eim|einere|alti|alte|anderi|andere))\b", "a öis, a ihm, i eis, i alti, i andere"),
+)]
+# Zum Ansehen, nicht eindeutig: «mir» kann «wir» oder «mir» heissen, `büüge` auch «biegen», `umesuscht` auch «vergeblich». Nur über `--neufassung`.
+NEUFASSUNG_ANSEHEN = [(re.compile(rx), neu) for rx, neu in (
+    (r"\b(?:\w+ed|händ|sind|wänd|chönd|gönd|stönd|tüend|gänd|nänd|lönd|müend|gsehnd|[Dd]amit|[Dd]ass|[Ww]änn|[Ww]il|[Öö]b|[Bb]is|[Bb]evor|[Ww]ie|[Ww]o|[Ww]as) mir\b", "unbetontes «wir»: mer"),
+    (r"\b(?:ver)?[Bb]üüg\w*", "für «beugen»: böige"),
+    (r"\b[Uu]mesuscht\b", "wenn «gratis» gemeint ist: gschänkt"),
+)]
+
+
+_ZITAT = re.compile(r"«([^«»]+)»")
+
+
+def neu_gefasst(root=None):
+    """({(Buch, Kapitel)}, {Buch, dessen Kapitel alle neu gefasst sind}) nach scripts/authoring/texte_daten/."""
+    da, offen = set(), set()
+    for f in glob.glob(os.path.join(root or ROOT, "scripts/authoring/texte_daten/*/[0-9][0-9][0-9].gsw.json")):
+        buch, kap = os.path.basename(os.path.dirname(f)), int(os.path.basename(f)[:3])
+        with open(f, encoding="utf-8") as h:
+            (da if json.load(h).get("neu_gefasst") else offen).add((buch, kap))
+    return da, {b for b, _ in da} - {b for b, _ in offen}
+
+
+def neufassung(texte, da, ganz, regeln=NEUFASSUNG):
+    """(Stelle, gefunden, Vorschlag, Umgebung) für alle Texte (wie korpus()) aus neu gefassten Kapiteln.
+
+    Bibeltext zählt nach dem Kapitel, Erklärtext erst, wenn das ganze Buch neu gefasst ist. Ein wörtliches Zitat «…» aus einem Kapitel, das noch nicht
+    neu gefasst ist, behält dessen Form, bis auch dieses Kapitel an die Reihe kommt."""
+    texte, frueher = list(texte), None
+    for buch, art, wo, text in texte:
+        if not ((buch, int(wo.split(".")[1])) in da if art == "Bibeltext" else buch in ganz):
+            continue
+        for rx, neu in regeln:
+            for m in rx.finditer(text or ""):
+                zitat = next((z.group(1) for z in _ZITAT.finditer(text) if z.start() < m.start() and m.end() < z.end()), None) if art != "Bibeltext" else None
+                if zitat:
+                    if frueher is None:
+                        frueher = [t for b, a, w, t in texte if a == "Bibeltext" and (b, int(w.split(".")[1])) not in da]
+                    if any(zitat.strip(" .,;:!?…") in t for t in frueher):
+                        continue
+                yield wo, m.group(0), neu, text[max(0, m.start() - 30):m.end() + 30].replace("\n", " ")
+
+
 _OHNE = {"id", "type", "status", "tags", "reference", "language", "subject", "subjects", "revision_log", "knowledge",
          "authorship_de", "check", "localizes", "target", "field", "fields_source"}
 
@@ -673,6 +741,13 @@ def main(argv):
     if len(argv) > 1 and argv[1] == "--text":
         for f in pruefe(" ".join(argv[2:])):
             print(*f, sep="\t")
+        return
+    if len(argv) > 1 and argv[1] == "--neufassung":
+        texte, (da, ganz) = [x for x in korpus()], neu_gefasst()
+        for was, regeln in (("FEHLER", NEUFASSUNG), ("ansehen", NEUFASSUNG_ANSEHEN)):
+            for wo, gef, neu, umgebung in neufassung(texte, da, ganz, regeln):
+                if not argv[2:] or _buch(wo) in argv[2:]:
+                    print(f"{was}\t{wo}\t{gef}\t…{umgebung}…\t{neu}")
         return
     nur = argv[1] if len(argv) > 1 else None
     tab = defaultdict(Counter)

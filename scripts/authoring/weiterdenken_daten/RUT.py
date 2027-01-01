@@ -37,7 +37,7 @@ REFLECTIONS = [
     {"id": "REFL-RUT-0004", "subject": "SUM-CH-RUT-001", "order": 1,
      "question_de": "Voll weggegangen, leer zurückgekommen – stimmt das, was Noomi sagt?",
      "note_de": "Noomi sagt: «Leer hat mich JHWH zurückgebracht» ([[RUT.1.21]]), während Rut neben ihr steht ([[RUT.1.22]]).",
-     "gsw": {"question_de": "Mit volle Händ furtgange, mit leere Händ zruggchoo: Stimmt das, was d Noomi seit?",
+     "gsw": {"question_de": "Mit volle Händ furtgange, mit leere Händ zruggchoo: Stimmt das, wo d Noomi seit?",
              "note_de": "D Noomi seit: «Mit leere Händ hät mich JHWH zruggbracht» ([[RUT.1.21]]), und dänebe staat d Rut ([[RUT.1.22]])."}},
     {"id": "REFL-RUT-0005", "subject": "SUM-CH-RUT-002", "order": 1,
      "question_de": "Ist es Zufall, dass Rut auf das Feld des Boas kommt?",
@@ -48,7 +48,7 @@ REFLECTIONS = [
      "question_de": "Was riskiert Rut in dieser Nacht – und was riskiert Boas?",
      "note_de": "Boas sagt am Morgen: «Es darf nicht bekannt werden, dass die Frau zur Tenne gekommen ist» ([[RUT.3.14]]).",
      "gsw": {"question_de": "Was riskiert d Rut i dere Nacht – und was riskiert de Boas?",
-             "note_de": "De Boas seit am Morge: «Es darf niemer wüsse, dass d Frau uf s Tänn choo isch» ([[RUT.3.14]])."}},
+             "note_de": "De Boas seit am Morge: «Es darf niemer wüsse, dass d Frau uf de Dröschplatz choo isch» ([[RUT.3.14]])."}},
     {"id": "REFL-RUT-0007", "subject": "SUM-CH-RUT-004", "order": 1,
      "question_de": "Warum bleibt der nähere Löser namenlos?",
      "note_de": "Boas spricht ihn nur mit «du Soundso» an ([[RUT.4.1]]); er verzichtet, um sein eigenes Erbteil nicht zu schädigen ([[RUT.4.6]]).",
@@ -225,7 +225,7 @@ RECEPTIONS = [
      "sources_de": ["Babylonischer Talmud, Bava Batra 14b"],
      "confidence": "high",
      "gsw": {"period_de": "Babylonische Talmud, öppe 3.–6. Jahrhundert",
-             "text_de": "En Überliferig im Talmud nännt de Samuel als Verfasser vo sim Buech und vo de Büecher Richter und Rut und stellt s Buech Rut an Aafang vo de «Schrifte», no vor d Psalme. I de chrischtliche Bible staat s degäge nach em Buech vo de Richter, wil d Gschicht i dere Ziit spilt, «wo d Richter grichtet händ» ([[RUT.1.1]])."}},
+             "text_de": "En Überliferig im Talmud nännt de Samuel als Verfasser vo sim Buech und vo de Büecher Richter und Rut und stellt s Buech Rut an Aafang vo de «Schrifte», no vor d Psalme. I de chrischtliche Bible staat s dergäge nach em Buech vo de Richter, wil d Gschicht i dere Ziit spilt, «wo d Richter grichtet händ» ([[RUT.1.1]])."}},
     {"id": "RCPT-RUT-0005", "subject": "TU-RUT-002-004-017", "tradition": "art", "period_de": "1660–1664",
      "text_de": "Nicolas Poussin malt in seinem Zyklus der vier Jahreszeiten den Sommer als Erntefeld, auf dem Boas Rut beim Ährenlesen begegnet; auch die anderen Jahreszeiten zeigen biblische Szenen.",
      "sources_de": ["Nicolas Poussin, «Der Sommer» (Rut und Boas), Zyklus «Die vier Jahreszeiten», Louvre, Paris"],
@@ -243,7 +243,7 @@ RECEPTIONS = [
      "sources_de": ["Victor Hugo, «Booz endormi», in: La Légende des siècles, 1. Reihe (1859)"],
      "confidence": "high",
      "gsw": {"period_de": "1859",
-             "text_de": "De Victor Hugo widmet em Boas, wo schlaft, s Gedicht «Booz endormi» («De schlafend Boas») im erschte Teil vo sinere Gedichtsammlig «La Légende des siècles»; es malt d Nacht uf em Tänn ([[RUT.3.7-RUT.3.8]]) dichterisch uus."}},
+             "text_de": "De Victor Hugo widmet em Boas, wo schlaft, s Gedicht «Booz endormi» («De schlafend Boas») im erschte Teil vo sinere Gedichtsammlig «La Légende des siècles»; es malt d Nacht uf em Dröschplatz ([[RUT.3.7-RUT.3.8]]) dichterisch uus."}},
 ]
 
 # Quellenprüfung (docs/QUELLENPRUEFUNG.md)

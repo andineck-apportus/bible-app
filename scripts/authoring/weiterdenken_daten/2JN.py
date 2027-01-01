@@ -21,7 +21,7 @@ REFLECTIONS = [
      "question_de": "Wie gehören Wahrheit und Liebe zusammen?",
      "note_de": "Beide Wörter kehren in den dreizehn Versen immer wieder, schon im Gruss: «in Wahrheit und Liebe» ([[2JN.1.3]]).",
      "gsw": {"question_de": "Wie ghöred Wahrheit und Liebi zäme?",
-             "note_de": "Beidi Wörter chömed i dene drizäh Vers immer wider vor, scho im Gruess: «in Wahrheit und Liebi» ([[2JN.1.3]])."}},
+             "note_de": "Beidi Wörter chömed i dene drizäh Värs immer wider vor, scho im Gruess: «in Wahrheit und Liebi» ([[2JN.1.3]])."}},
     {"id": "REFL-2JN-0002", "subject": "SUM-BOOK-2JN", "order": 2,
      "question_de": "Wer ist die «auserwählte Herrin» – eine Frau oder eine Gemeinde?",
      "note_de": "Der Brief nennt keinen Namen ([[2JN.1.1]]); am Schluss grüssen «die Kinder deiner auserwählten Schwester» ([[2JN.1.13]]).",
@@ -54,7 +54,7 @@ REFLECTIONS = [
      "question_de": "Kann man Liebe gebieten?",
      "note_de": "Der Älteste bittet, «dass wir einander lieben», und nennt es ein Gebot von Anfang an ([[2JN.1.5]]).",
      "gsw": {"question_de": "Cha me Liebi befehle?",
-             "note_de": "De Ältischt bittet, «dass mir enand liebed», und seit, das seig es Gebot vo Aafang aa ([[2JN.1.5]])."}},
+             "note_de": "De Ältischt bittet, «dass mer enand liebed», und seit, das seig es Gebot vo Aafang aa ([[2JN.1.5]])."}},
     # 7–11
     {"id": "REFL-2JN-0008", "subject": "TU-2JN-001-007-011", "order": 1,
      "question_de": "Ist es lieblos, jemanden nicht zu grüssen?",

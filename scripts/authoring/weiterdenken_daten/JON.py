@@ -31,7 +31,7 @@ REFLECTIONS = [
      "question_de": "Ist das Buch eher eine ernste oder eine humorvolle Erzählung?",
      "note_de": "Ein Prophet flieht vor Gott aufs Meer, ein Fisch verschluckt ihn, sogar das Vieh trägt Sacktuch ([[JON.3.8]]).",
      "gsw": {"question_de": "Isch s Buech eher en ärnschti oder e luschtigi Gschicht?",
-             "note_de": "En Prophet flüchtet vor Gott uf s Meer, en Fisch verschluckt en, sogar s Veh treit Sacktuech ([[JON.3.8]])."}},
+             "note_de": "En Prophet flüchtet vor Gott uf s Meer, en Fisch verschluckt en, sogar s Veh treit es Truurgwand ([[JON.3.8]])."}},
     # Kapitel
     {"id": "REFL-JON-0004", "subject": "SUM-CH-JON-001", "order": 1,
      "question_de": "Kann man vor Gott weglaufen?",

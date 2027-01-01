@@ -47,7 +47,7 @@ REFLECTIONS = [
      "question_de": "Kann man Freude befehlen?",
      "note_de": "Paulus wiederholt: «Freut euch im Herrn allezeit! Noch einmal sage ich: Freut euch!» ([[PHP.4.4]]).",
      "gsw": {"question_de": "Cha me Fröid befehle?",
-             "note_de": "De Paulus seit s zwei Mal: «Fröied öi immer im Herr! Ich säge s nomal: Fröied öi!» ([[PHP.4.4]])."}},
+             "note_de": "De Paulus seit s zweimal: «Fröied öi immer im Herr! Ich säge s nomal: Fröied öi!» ([[PHP.4.4]])."}},
     # 1,1–2
     {"id": "REFL-PHP-0007", "subject": "TU-PHP-001-001-002", "order": 1,
      "question_de": "Warum nennt sich Paulus hier Knecht und nicht Apostel?",
@@ -106,7 +106,7 @@ REFLECTIONS = [
     {"id": "REFL-PHP-0017", "subject": "TU-PHP-002-001-011", "order": 2,
      "question_de": "Was bedeutet es, an Gottgleichheit nicht festzuhalten wie an einer Beute?",
      "note_de": "Christus «hielt es nicht für ein Beutestück, Gott gleich zu sein», sondern entäusserte sich ([[PHP.2.6-PHP.2.7]]).",
-     "gsw": {"question_de": "Was heisst es, s Gliichsii mit Gott nöd feschtzhebe wie e Büüt?",
+     "gsw": {"question_de": "Was heisst es, s Gliichsii mit Gott nöd feschtzhebe wien e Büüt?",
              "note_de": "Christus «hät s nöd als Büüt aagluegt, gliich z sii wie Gott», sondern «hät sich sälber leer gmacht» ([[PHP.2.6-PHP.2.7]])."}},
     {"id": "REFL-PHP-0018", "subject": "TU-PHP-002-001-011", "order": 3,
      "question_de": "Wer beugt hier die Knie – und wer bekennt?",
@@ -166,7 +166,7 @@ REFLECTIONS = [
      "question_de": "Was bedeutet der Satz «unser Bürgerrecht ist im Himmel» für das Leben auf der Erde?",
      "note_de": "«Unser Bürgerrecht ist im Himmel, von wo wir auch den Retter erwarten» ([[PHP.3.20]]).",
      "gsw": {"question_de": "Was bedüütet de Satz «Öises Bürgerrächt isch ja im Himmel» für s Läbe uf de Erde?",
-             "note_de": "«Öises Bürgerrächt isch ja im Himmel. Vo deet erwarted mir au de Retter» ([[PHP.3.20]])."}},
+             "note_de": "«Öises Bürgerrächt isch ja im Himmel. Vo deet erwarted mer au de Retter» ([[PHP.3.20]])."}},
     # 4,1–9
     {"id": "REFL-PHP-0029", "subject": "TU-PHP-004-001-009", "order": 1,
      "question_de": "Warum nennt Paulus den Streit zweier Frauen beim Namen?",
@@ -193,7 +193,7 @@ REFLECTIONS = [
      "question_de": "Warum sagt Paulus hier nicht einfach Danke?",
      "note_de": "Er freut sich über die Gabe, betont aber zweimal, er sei nicht darauf aus ([[PHP.4.11]]; [[PHP.4.17]]).",
      "gsw": {"question_de": "Wieso seit de Paulus da nöd eifach Danke?",
-             "note_de": "Er fröit sich, betont aber zwei Mal, dass es ihm nöd um s Gschänk gaat ([[PHP.4.11]]; [[PHP.4.17]])."}},
+             "note_de": "Er fröit sich, betont aber zweimal, dass es ihm nöd um s Gschänk gaat ([[PHP.4.11]]; [[PHP.4.17]])."}},
     # 4,21–23
     {"id": "REFL-PHP-0034", "subject": "TU-PHP-004-021-023", "order": 1,
      "question_de": "Was bedeutet es, dass Grüsse «aus dem Haus des Kaisers» kommen?",
