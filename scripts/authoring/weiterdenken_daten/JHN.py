@@ -640,7 +640,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0155", "subject": "TU-JHN-013-021-030", "order": 1,
      "question_de": "Die Jünger blicken einander ratlos an, und auch nach dem Bissen versteht keiner am Tisch, wozu Jesus Judas das sagt: Was sagt das über Judas – und über die anderen?",
      "note_de": "Die Jünger blicken einander ratlos an ([[JHN.13.22]], [[JHN.13.28]]).",
-     "gsw": {"question_de": "D Jünger lueged enand ratlos aa, und au nach em Bisse verstaat kei am Tisch, für was Jesus em Judas das seit: Was seit das über de Judas – und über di andere?", "note_de": "D Jünger lueged enand ratlos aa ([[JHN.13.22]], [[JHN.13.28]])."}},
+     "gsw": {"question_de": "D Jünger lueged enand ratlos aa, und au nach em Bisse verstaat keine am Tisch, für was Jesus em Judas das seit: Was seit das über de Judas – und über di andere?", "note_de": "D Jünger lueged enand ratlos aa ([[JHN.13.22]], [[JHN.13.28]])."}},
     {"id": "REFL-JHN-0156", "subject": "TU-JHN-013-021-030", "order": 2,
      "question_de": "«Es war aber Nacht» – was trägt dieser kurze Satz?",
      "gsw": {"question_de": "«Es isch aber Nacht gsii» – was treit dä churz Satz?"}},
@@ -1492,7 +1492,7 @@ RECEPTIONS += [{**_COMMON, **_x} for _x in [
     {
      "source": "Adele Reinhartz, Befriending the Beloved Disciple (2001), Auszüge",
      "found_at": "https://bibelwelt.de/wp-content/uploads/2021/04/Befriending.pdf (Helmut Schütz, Auseinandersetzung mit dem Buch, mit Zitaten); Verlagsangabe auch https://bibleodyssey.com/author/adele-reinhartz",
-     "finding_de": "Nachprüfung 2026-10-29 (weitere Instanz): Continuum 2001 bestätigt. In den Zitaten heisst der geliebte Jünger «the implied author of the Gospel of John», nicht Erzähler; das sympathetic reading sucht das Verbindende, das engaged reading nimmt das Trännende ernst und anerkennt die Andersheit des Anderen. Berichtigt: «Erzähler» durch «im Text greifbarer Verfasser (impliziter Autor)» ersetzt, die beiden letzten Lesarten genauer gefasst und das Mundart-Zitat an die Arbeitsübersetzung angeglichen (alt: «Jünger, wo Jesus gern gha hät»)."
+     "finding_de": "Nachprüfung 2026-10-29 (weitere Instanz): Continuum 2001 bestätigt. In den Zitaten heisst der geliebte Jünger «the implied author of the Gospel of John», nicht Erzähler; das sympathetic reading sucht das Verbindende, das engaged reading nimmt das Trennende ernst und anerkennt die Andersheit des Anderen. Berichtigt: «Erzähler» durch «im Text greifbarer Verfasser (impliziter Autor)» ersetzt, die beiden letzten Lesarten genauer gefasst und das Mundart-Zitat an die Arbeitsübersetzung angeglichen (alt: «Jünger, wo Jesus gern gha hät»)."
     }
    ]
   },
