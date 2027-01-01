@@ -338,4 +338,33 @@ with tempfile.TemporaryDirectory() as tmp12:
     finally:
         auftrag.ROOT = wurzel12
 
+# 14. Überführte Kapitel schreiben den Bestand unverändert; Mt 6 liegt in drei Datensätzen, seine IDs bleiben (docs/UEBERSETZEN.md, «Frühe Bücher überführen»)
+import ueberfuehren as U  # noqa: E402
+lies14 = lambda kap, was="": B.lies(B.SRC / f"MAT/{kap:03d}{was}.json")
+for lang in B.LANG:
+    im_bestand, zu14 = U.bestand("MAT")
+    recs14, teile14 = [r for *_, r in im_bestand[6, lang]], B.datensaetze("MAT", 6, lies14(6), lang)
+    assert [t["id"] for t in teile14] == [r["id"] for r in recs14] and len(recs14) == 3
+    assert {a["id"] for r in recs14 for *_, a in zu14[r["id"]]} <= {z["id"] for t in teile14 for z in t["zuordnungen"]}
+for kap in (1, 6, 16):   # 1,7–8 und 16,2–3: Lesarten über zwei Verse
+    k14, d14, f14 = lies14(kap), lies14(kap, ".de"), []
+    je14 = {"daten": {"de": d14}, "abschnitte": B.abschnitte("MAT", kap, k14, f14)}
+    je14["de"] = B.verse_zuordnen("MAT", kap, "de", d14, f14, B.ohne_zuordnung("MAT", kap, k14, "de", d14, f14))
+    je14["entscheide"] = {"de": B.entscheide("MAT", kap, "de", d14, je14["de"][1], f14)}
+    je14["lesarten"] = {"de": B.andere_lesarten("MAT", kap, "de", d14, je14["de"][1], f14)}
+    anders14 = [x for x in U.trockenlauf("MAT", kap, k14, je14, B.lies(B.SRC / "MAT/buch.json")) if not x.startswith("L10N-")]
+    assert not f14 and not anders14, (kap, f14[:3], anders14)
+k14, neu14, f14 = lies14(6), {"ueberfuehrt": "2027-01-01", "neu_gefasst": "2027-01-02"}, []
+ohne14 = {"datensaetze": {"gsw": [{"von": 1, "bis": 34, "zuordnungen": [{"id": "ALIGN-X", "von": 1, "bis": 33}]}]}}
+assert B.ohne_zuordnung("MAT", 6, ohne14, "gsw", {"ueberfuehrt": "2027-01-01"}, f14) == {34} and not f14   # Lücke aus dem Bestand bleibt
+B.ohne_zuordnung("MAT", 6, ohne14, "gsw", neu14, f14)
+assert "Verse ohne Wortzuordnung (34)" in f14[0], f14   # neu gefasst: jedes Wort braucht eine Zuordnung
+e14 = {"entscheide": [{"v": 1, "target": "Text", "kind": "literal"}]}
+for angaben, erlaubt in (({"ueberfuehrt": "2027-01-01"}, True), (neu14, False), ({}, False)):   # Entscheid ohne Begründung nur aus dem Bestand
+    f14 = []
+    B.entscheide("MAT", 6, "de", {**e14, **angaben}, {"MAT.6.1": "Text"}, f14)
+    assert (not f14) == erlaubt, (angaben, f14)
+gruppe14 = next(x for x in B.einheiten("MAT", 6, k14, B.abschnitte("MAT", 6, k14, [])) if x[0] == "TU-MAT-006-005-015")
+assert gruppe14[6] == ["TU-MAT-006-005-008", "TU-MAT-006-009-013", "TU-MAT-006-014-015"]
+
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")
