@@ -661,6 +661,9 @@ NEUFASSUNG_ANSEHEN = [(re.compile(rx), neu) for rx, neu in (
     (r"\b(?:\w+ed|händ|sind|wänd|chönd|gönd|stönd|tüend|gänd|nänd|lönd|müend|gsehnd|[Dd]amit|[Dd]ass|[Ww]änn|[Ww]il|[Öö]b|[Bb]is|[Bb]evor|[Ww]ie|[Ww]o|[Ww]as) mir\b", "unbetontes «wir»: mer"),
     (r"\b(?:ver)?[Bb]üüg\w*", "für «beugen»: böige"),
     (r"\b[Uu]mesuscht\b", "wenn «gratis» gemeint ist: gschänkt"),
+    (r"(?:^|(?<=[.!?:;»«‹] )|(?<=[«‹]))Dänn\b(?! (?:JHWH hät s gseit|de Tag vo JHWH isch nöch))", "begründendes «Dänn» am Satzanfang: weglassen oder nämli («dann» bleibt)"),
+    (r"\b(?:[Ii]ch|[Dd]u|[Ee]r|[Ss]i|[Mm]ir|[Ii]r|[Dd]ie|[Dd]ä) aber\b", "Aber am Satzanfang («Aber ir …»)"),
+    (r"\b(?:Asse?|Quadrans|Lept(?:a|on))\b", "e chliini Münze ([[MRK.12.42]]: Quadrans bleibt)"),
     (r"(?<!\b[MmDdSs]in )(?<!\b[DdMmSs]im )(?<!\b[Ee]n )(?<!\b[Dd]e )(?<!\b[Vv]om )(?<!\b[Zz]um )(?<!\bme )(?<!\beim )\bFründ\b", "in der Mehrzahl: Fründe («öise Fründ» kann Einzahl sein)"),
 )]
 

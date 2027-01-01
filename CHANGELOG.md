@@ -2,6 +2,11 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.89 — 2027-01-01 — Mundart: «Dänn», «Aber» und die kleinsten Münzen
+
+- **Entscheid Andi Neck 2027-01-01** ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Nr. 20 bis 22): Begründendes «Dänn» am Satzanfang fällt weg oder wird `nämli`, «Aber» steht am Satzanfang statt nach dem Fürwort, und As, Quadrans und Lepton heissen in der Mundart `e chliini Münze`.
+- `python3 scripts/mundart.py --neufassung <BUCH>` zeigt die Stellen zum Ansehen. Am Bibeltext ändert sich hier noch nichts: Jedes Buch bekommt die Formen mit seiner Neufassung, die sieben schon neu gefassten in einer eigenen Revision.
+
 ## v1.88 — 2027-01-01 — Alle Menschen, die die Bibel mit Namen nennt
 
 - **2333 Menschen kommen dazu** (Auftrag Andi Neck 2027-01-01): 2260 Männer, 62 Frauen, bei 11 sagt der Text das Geschlecht nicht. Jeder hat Namen, Bibelstellen, einen kurzen Satz und, wo der Text sie nennt, Eltern, Kinder und Ehe, auf Hochdeutsch und Züritüütsch. Zusammen mit den bisherigen Einträgen sind es 3030 Menschen mit Namen und 160 ohne Namen.

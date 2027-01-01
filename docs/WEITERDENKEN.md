@@ -106,7 +106,7 @@ Eintrag je Tag und Grund; auch gestrichene Felder). Prozess: PROC-WEITERDENKEN (
 
 ## Münzen und Gewichte
 
-Entscheid Andi Neck 2026-10-26: «Geld ist ein Wertmittel (von dem her braucht es bildlich keine Unterscheidung); die damaligen Münznamen in den Text und die Umrechnung in die Erklärung.»
+Entscheid Andi Neck 2026-10-26: «Geld ist ein Wertmittel (von dem her braucht es bildlich keine Unterscheidung); die damaligen Münznamen in den Text und die Umrechnung in die Erklärung.» Seit dem 2027-01-01 heissen As, Quadrans und Lepton im Züritüütsch `e chliini Münze` ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Nr. 22); im Hochdeutschen bleiben die Namen.
 
 - **Bibeltext:** die damaligen Namen, nie heutige oder Schweizer Geldwörter («Rappen», «Batzen», «Groschen», «Franken»). Einheitliche Schreibung, Hochdeutsch / Züritüütsch (Mehrzahl in Klammern):
 
