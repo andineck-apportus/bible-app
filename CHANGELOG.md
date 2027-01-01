@@ -2,6 +2,14 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.75 — 2027-01-01 — Philipper und Obadja auf Züritüütsch neu gefasst
+
+- **Beide Bücher auf Züritüütsch neu aus dem Urtext** nach «Lesefluss zuerst» (`PROC-MUNDART@3.0`), als Probe für die übrigen 64 Bücher. Im Blindvergleich zogen zwei Instanzen die neue Fassung in je 15 von 17 Abschnitten vor; in 33 Versen ist eine bessere Wendung der früheren Fassung übernommen. Zehn Gegenüberstellungen, Aufwand und was vor einem grossen Lauf zu ändern ist: [MUNDARTPROBE-2027-01.md](docs/MUNDARTPROBE-2027-01.md). Keine muttersprachliche Prüfung.
+- **Obadja in beiden Sprachen an die anderen Propheten angeglichen:** Gleicher hebräischer Text wie in [[JER.49.7-JER.49.16]] lautet jetzt gleich, zum Beispiel «Nationen» statt «Völker», «Nachricht» statt «Kunde», «Übermut». Die acht strittigen Stellen im UBS-Bericht sind beurteilt; geändert hat sich dadurch [[OBA.1.20]] («Verbannte dieser Festung» statt «dieses Heeres»). Im Hochdeutschen sind 14 von 21 Versen geändert, in Philipper keiner.
+- **Mitgezogen:** Kernanalysen, Zusammenfassungen, Hintergrund, Befunde, Deutungen, Fragen und Zitate zu beiden Büchern in beiden Sprachen, von einer weiteren Instanz gegen den neuen Text geprüft. Ältere hochdeutsche Zitate in der Vertiefung zu Philipper lauten jetzt wie der Lesetext; Ankündigungen in Obadja stehen auch in den Zusammenfassungen in der Zukunft.
+- **Werkzeuge:** `scripts/authoring/ueberfuehren.py` bringt frühe Bücher in die gemeinsame Ablage und weist nach, dass sich dabei nichts ändert. `scripts/auftrag.py` kennt die Rollen für «Mundart eines fertigen Buchs neu fassen», und `scripts/zitate.py <BUCH>` findet Zitate, die nicht mehr im Lesetext stehen ([UEBERSETZEN.md](docs/UEBERSETZEN.md)).
+- **Offen für Andi Neck:** ob und in welcher Reihenfolge die übrigen Bücher folgen, sechs Wendungen, die in mehreren Büchern zugleich zu ändern wären, neun Regelvorschläge und 18 Formen ohne Regel ([STATUS-UND-ROADMAP.md](docs/STATUS-UND-ROADMAP.md)).
+
 ## v1.74 — 2027-01-01 — Züritüütsch: Lesefluss zuerst
 
 - **Im Züritüütsch geht der Lesefluss vor der Wörtlichkeit** (Entscheid Andi Neck 2027-01-01, `PROC-MUNDART@3.0`): zuerst so, wie man es jemandem mündlich sagen würde, dann mit dem Urtext verglichen. Das Hochdeutsche bleibt nahe am Wortlaut. Was frei und was fest ist, steht in [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4. Grundlage ist der Blindvergleich in der [Mundartprüfung](docs/MUNDARTPRUEFUNG-2027-01.md).

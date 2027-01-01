@@ -36,6 +36,11 @@ Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Erg
   - Ein Genitiv, der im Urtext offen ist, bleibt offen («Frucht vo de Grächtigkeit», [[PHP.1.11]]); nur wo man ihn so nicht versteht, wird er aufgelöst, mit Entscheid.
   - Leitet ein δέ nur über, fällt es am Anfang eines Abschnitts weg, mit Vermerk in der Wortzuordnung.
   - «Spruch vo JHWH» darf an eine Satzteilgrenze rücken ([[OBA.1.8]]).
+- **Vorschläge zu den Erklärtexten:**
+  - Zusammenfassungen dürfen in der Mundart bis drei Sätze mehr haben als im Hochdeutschen; `zusammenfassungen.py` erlaubt einen.
+  - Ein Zitat aus der Bibel steht in Erklärtexten nach dem Lesetext; eine wörtlichere Wiedergabe nur mit dem Zusatz «wörtlich» und dem Urtextwort.
+  - Nach einem Satz über Gott oder Christus steht in Zusammenfassungen wieder der Name statt «er».
+  - Kernanalysen der übrigen Propheten durchsehen: Eine Ankündigung steht auch in der Zusammenfassung in der Zukunft (in Obadja stand teils die Gegenwart).
 - **Mundartformen ohne Regel,** im Bestand gemischt (gezählt mit `mundart.korpus()` über Bibeltext und erklärende Texte, ohne diese zwei Bücher):
 
 | Form | Anzahl | Form | Anzahl |
@@ -48,6 +53,7 @@ Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Erg
 | `Strau` / `Stroh` | 32 : 5 | `gspüürt` / `gspürt` | 13 : 4 |
 | `wänd mir` / `wämmer` | 84 : 33 | `uf s Spiil` / `ufs Spiil` | 10 : 7 |
 | `Freiglasseni` / `Freiglaasseni` | 6 : 2 | `no nöd` / `nonig` | 116 : 69 |
+| `Herkunft` / `Härkunft` | 57 : 23 | `zweimal` / `zwei Mal` | 103 : 64 |
 
 - **Regelverstoss in drei Versen anderer Bücher:** `verdrähti`, `verdrähed`, `umdrähe` mit Dehnungs-h statt «verdrääiti» ([[DEU.32.5]]), «verdrääed» ([[PSA.56.5]]), «umdrääie» ([[DEU.23.13]]). `scripts/mundart.py` findet sie noch nicht.
 - **Hochdeutsch:** «so dass» neben «sodass» (28 : 211 im Bibeltext; «so dass» auch in [[OBA.1.9]]); רָעָה heisst in [[OBA.1.13]] «Unglück», sonst oft «Unheil».
