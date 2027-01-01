@@ -26,7 +26,7 @@ REFLECTIONS = [
      "question_de": "Was bedeutet es, die Tür für Fremde offen zu halten?",
      "note_de": "Gaius handelt treu an Geschwistern, «und noch dazu an Fremden» ([[3JN.1.5]]).",
      "gsw": {"question_de": "Was bedüütet s, d Tür für Frömdi offe z bhalte?",
-             "note_de": "De Gaius isch tröi i allem, was er für d Gschwüschterti tuet, «und das, obwohl s Frömdi sind» ([[3JN.1.5]])."}},
+             "note_de": "De Gaius isch tröi i allem, was er für d Gschwüschterti tuet, «und das no für Frömdi» ([[3JN.1.5]])."}},
     # Kapitel
     {"id": "REFL-3JN-0003", "subject": "SUM-CH-3JN-001", "order": 1,
      "question_de": "Woran zeigt sich, ob jemand Erster sein will oder dienen will?",

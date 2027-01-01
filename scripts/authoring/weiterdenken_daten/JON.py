@@ -51,7 +51,7 @@ REFLECTIONS = [
     {"id": "REFL-JON-0007", "subject": "SUM-CH-JON-004", "order": 1,
      "question_de": "Kann man jemandem Gottes Gnade missgönnen?",
      "note_de": "Jona sagt, er sei geflohen, weil er wusste, dass Gott gnädig und barmherzig ist ([[JON.4.2]]).",
-     "gsw": {"question_de": "Cha me öpperem d Gnad vo Gott vergönne?",
+     "gsw": {"question_de": "Cha me öpperem d Gnad vo Gott missgönne?",
              "note_de": "De Jona seit, er seig gflüchtet, wil er gwüsst heb, dass Gott gnädig und barmherzig isch ([[JON.4.2]])."}},
     # 1,1–3
     {"id": "REFL-JON-0008", "subject": "TU-JON-001-001-003", "order": 1,
@@ -162,7 +162,7 @@ REFLECTIONS = [
      "question_de": "Warum erwähnt Gott am Schluss auch das viele Vieh?",
      "note_de": "Gottes letzte Worte nennen die Menschen, die rechts und links nicht unterscheiden können, «und dazu viel Vieh» ([[JON.4.11]]).",
      "gsw": {"question_de": "Wieso erwähnt Gott am Schluss au s vile Veh?",
-             "note_de": "Di letschte Wort vo Gott nänned d Mänsche, wo rächts und links nöd chönd underscheide, «und mit so vil Veh» ([[JON.4.11]])."}},
+             "note_de": "Di letschte Wort vo Gott nänned d Mänsche, wo rächts und links nöd chönd underscheide, und «so vil Veh» ([[JON.4.11]])."}},
     {"id": "REFL-JON-0029", "subject": "TU-JON-004-005-011", "order": 3,
      "question_de": "Wem gilt dein Mitleid – und wem gilt es nicht?",
      "note_de": "Gott vergleicht Jonas Mitleid mit dem Rizinus mit seinem eigenen Mitleid mit Ninive ([[JON.4.10-JON.4.11]]).",
@@ -200,7 +200,7 @@ RECEPTIONS = [
      "sources_de": ["Herman Melville, Moby-Dick, Kapitel 9 «The Sermon»"],
      "confidence": "high",
      "gsw": {"period_de": "1851",
-             "text_de": "Im Roman «Moby-Dick» vom Herman Melville hät de Pater Mapple i de Kapälle vo de Walfänger e Predig über de Jona: über en Mänsch, wo vor em Uftrag vo Gott flüchtet. Er folgeret: Wär Gott wott folge, mues sich sälber nöd folge."}},
+             "text_de": "Im Roman «Moby-Dick» vom Herman Melville hät de Pater Mapple i de Kapelle vo de Walfänger e Predig über de Jona: über en Mänsch, wo vor em Uftrag vo Gott flüchtet. Er folgeret: Wär Gott wott folge, mues sich sälber nöd folge."}},
 ]
 
 # Quellenprüfung (docs/QUELLENPRUEFUNG.md)

@@ -472,7 +472,7 @@ FINDINGS_2JN = [
  ("FIND-2JN-0002", U("2JN", 1, 7, 11), "parallel_text",
   "[[2JN.1.7]] nimmt [[1JN.4.2-1JN.4.3]] auf: Viele Verführer sind «in die Welt ausgegangen», die nicht bekennen, dass Jesus Christus «im Fleisch kommt»; das ist «der Verführer und der Antichrist». Anders als in [[1JN.4.2]] (Perfekt ἐληλυθότα, «gekommen ist») steht hier ein Partizip Präsens (ἐρχόμενον, «kommend»). Neu gegenüber dem 1. Brief ist die Folgerung für die Gastfreundschaft: Wer diese Lehre nicht bringt, soll nicht ins Haus aufgenommen und nicht gegrüsst werden; wer ihn grüsst, hat teil an seinen bösen Werken ([[2JN.1.10-2JN.1.11]]).",
   ["1JN.4.2-1JN.4.3", "2JN.1.7-2JN.1.11"], "high", "Beobachtung am Wortlaut.",
-  "[[2JN.1.7]] nimmt [[1JN.4.2-1JN.4.3]] uuf: Vil Verfüerer sind «i d Wält usezoge». Si bekänned nöd, dass Jesus Christus «im Fleisch chunnt»; so eine isch «de Verfüerer und de Antichrischt». Anders als i [[1JN.4.2]] (Perfekt ἐληλυθότα, «choo isch») staat da es Partizip Präsens (ἐρχόμενον, «chömend»). Nöi gägenüber em 1. Brief isch d Folgerig für d Gaschtfründschaft: Wär die Lehr nöd mitbringt, dä söll me nöd is Huus ufnäh und nöd grüesse; wär ihn grüesst, macht sich mitschuldig a sine böse Wärch ([[2JN.1.10-2JN.1.11]]).",
+  "[[2JN.1.7]] nimmt [[1JN.4.2-1JN.4.3]] uuf: Vil Verfüerer sind «i d Wält usezoge». Si bekänned nöd, dass Jesus Christus «im Fleisch chunnt»; so eine isch «de Verfüerer und de Antichrischt». Anders als i [[1JN.4.2]] (Perfekt ἐληλυθότα, «choo isch») staat da es Partizip Präsens (ἐρχόμενον, «chömend»). Nöi gägenüber em 1. Brief isch d Folgerig für d Gaschtfründschaft: Wär die Lehr nöd mitbringt, dä söll me nöd is Huus ufnäh und nöd grüesse; wär en grüesst, macht bi sine böse Wärch mit ([[2JN.1.10-2JN.1.11]]).",
   "Beobachtig am Wortluut."),
  ("FIND-2JN-0003", U("2JN", 1, 12, 13), "literary_structure",
   "Der 2. und der 3. Johannesbrief sind ähnlich gebaut: Beide beginnen mit «der Älteste» (ὁ πρεσβύτερος) und «den ich liebe in Wahrheit» ([[2JN.1.1]]; [[3JN.1.1]]), beide freuen sich «sehr» (ἐχάρην λίαν) über Leute, die «in der Wahrheit wandeln» ([[2JN.1.4]]; [[3JN.1.3-3JN.1.4]]), und beide schliessen fast gleich: Der Älteste hätte viel zu schreiben, will es aber nicht mit Tinte (und Papier bzw. Schreibrohr) tun, sondern hofft, «von Mund zu Mund» zu reden ([[2JN.1.12]]; [[3JN.1.13-3JN.1.14]]). Beide sind sehr kurz: nach dem SBLGNT 245 bzw. 219 Wörter in 13 bzw. 14 Versen (nach anderer Zählung 15).",
@@ -567,7 +567,7 @@ BACKGROUND_2JN = [
   "Huusgmeinde und reisendi Lehrer",
   "Di früene Gmeinde händ sich i Privathüüser versammlet ([[ROM.16.5]]; [[1CO.16.19]]; [[PHM.1.2]]). Wär Gläubigi bherbergt hät, hät oft au de Ruum für d Versammlig und d Lehr gstellt. Zwüsche de Gmeinde sind Apostel, Prophete, Lehrer und Bote greist; si händ vo de Gaschtfründschaft vo de Gmeinde gläbt. Das hät Missbruuch mit sich bracht: D Didache, e Gmeindsornig wahrschiinli vom Änd vom 1. oder Aafang vom 2. Jahrhundert, verlangt, en reisende Apostel wie de Herr ufznäh, aber nur ein oder zwei Täg; wär drü Täg bliibt oder Gäld verlangt, seig en falsche Prophet (Didache, Kapitel 11). Gläubigi, wo durereised, söll me understütze, wär aber wott bliibe, söll schaffe (Kapitel 12). Vor däm Hintergrund isch s en Entscheid vo de Huusgmeind gsii, öb me en Lehrer ufnimmt, nöd nur e privati Fründlichkeit.",
   "Öb d Didache und d Johannesbrief di gliich Praxis vorussetzed, isch nöd beleit; Datierig und Härkunft vo de Didache sind umstritte.",
-  ["Huus, Hushalt"]),
+  ["Huus, Huushalt"]),
  ("BG-2JN-0002", U("2JN", 1, 12, 13), "2JN.1.12", "CTX-JOHANNINE-READERS", "probable", "Papier, Tinte und Schreibrohr",
   "Der Älteste spricht von «Papier und Tinte» ([[2JN.1.12]]) und von «Tinte und Schreibrohr» ([[3JN.1.13]]). χάρτης bezeichnet ein Blatt Papyrus: Aus dem Mark der Papyruspflanze wurden Streifen kreuzweise aufeinandergelegt, gepresst und geglättet. Tinte (μέλαν, «das Schwarze») bestand meist aus Russ und einem Bindemittel wie Gummi; geschrieben wurde mit einem zugespitzten Schilfrohr (κάλαμος). Private Briefe auf Papyrus sind aus Ägypten zu Tausenden erhalten; viele sind etwa so lang wie der 2. und 3. Johannesbrief. Weil es keine allgemeine Post gab, gab man Briefe Reisenden mit; oft sollte der Überbringer zusätzlich mündlich berichten. Die Bevorzugung des Gesprächs «von Mund zu Mund» ist ein verbreiteter Briefschluss.",
   "Dass beide Briefe auf je ein Papyrusblatt passten, wird aus ihrer Länge erschlossen (vgl. BG-2JN-BOOK-0001); die Originale sind nicht erhalten.",
@@ -580,7 +580,7 @@ BACKGROUND_2JN = [
 ]
 SUMMARIES_2JN = [
  ("SUM-CH-2JN-001", "Der Älteste schreibt der «auserwählten Herrin» und ihren Kindern, die er in Wahrheit liebt. Er freut sich, dass einige in der Wahrheit wandeln, und erinnert an das Gebot von Anfang an, einander zu lieben. Er warnt vor Verführern, die nicht bekennen, dass Jesus Christus im Fleisch kommt, und weist an, solche Lehrer nicht aufzunehmen. Mehr will er bei einem Besuch mündlich sagen.",
-  "De Ältischt schriibt a di «userwählt Herrin» und a iri Chind, won er in Wahrheit liebt. Er fröit sich, dass es paar i de Wahrheit läbed, und erinneret as Gebot vo Aafang aa, enand z liebe. Er warnt vor Verfüerer, wo nöd bekänned, dass Jesus Christus im Fleisch chunnt, und seit, me söll söttigi Lehrer nöd ufnäh. Meh wott er bimene Bsuech persönlich säge."),
+  "De Ältischt schriibt a di «userwählt Herrin» und a iri Chind, won er in Wahrheit liebt. Er fröit sich, dass es paar i de Wahrheit läbed, und erinneret as Gebot vo Aafang aa, enand z liebe. Er warnt vor Verfüerer, wo nöd bekänned, dass Jesus Christus im Fleisch chunnt, und seit, me söll söttigi Lehrer nöd ufnäh. Meh wott er bi eme Bsuech persönlich säge."),
 ]
 
 # =================================================================================================================
@@ -661,7 +661,7 @@ QUESTIONS_3JN = [
  ("QUESTION-3JN-0002", U("3JN", 1, 11, 12),
   "Ist Demetrius ([[3JN.1.12]]) der Überbringer des Briefes, den der Älteste empfiehlt?",
   "Die Empfehlung passt zu einem Boten, den Gaius aufnehmen soll; ausdrücklich sagt der Brief das nicht.",
-  "Isch de Demetrius ([[3JN.1.12]]), wo de Ältischt empfiehlt, de Überbringer vom Brief?",
+  "De Ältischt empfiehlt de Demetrius ([[3JN.1.12]]): Isch dä de Überbringer vom Brief?",
   "D Empfehlig passt zumene Bot, wo de Gaius söll ufnäh; usdrücklich seit de Brief das nöd."),
 ]
 RELATIONS_3JN = [
@@ -680,8 +680,8 @@ BACKGROUND_3JN = [
   ["3JN.1.5-3JN.1.8", "ROM.12.13", "ROM.15.24", "1CO.16.6", "TIT.3.13", "HEB.13.2", "1PE.4.9"], [],
   [("grc", "προπέμπω", "weiterschicken, geleiten, für die Weiterreise ausstatten"), ("grc", "ξένος", "Fremder, Gast"), ("grc", "ἐθνικός", "heidnisch; Nichtjude bzw. Nichtchrist")],
   "Gaschtfründschaft und Usrüschtig für d Wiiterreis",
-  "Gaschthüüser a de Strasse händ en schlächte Ruef ghaa; wär hät chöne, hät bi Verwandte, Gschäftsfründ oder Glaubensgnosse übernachtet. Jüdischi und christlichi Gmeinde händ d Gaschtfründschaft als Pflicht pflegt ([[ROM.12.13]]; [[HEB.13.2]]; [[1PE.4.9]]). S Wort προπέμπω («wiiterschicke, begleite») meint meh als verabschiede: Me hät Reisende Proviant, Gäld oder Begleitig für di nächscht Etappe mitgää ([[ROM.15.24]]; [[1CO.16.6]]; [[TIT.3.13]]). Dass d Bote «vo de Heide nüüt» aanämed ([[3JN.1.7]]), underscheidet si vo umeziehende Philosophe und Kultprophete, wo vo ire Zuehörer gläbt händ; si sind drum uf d Gmeinde aagwise gsii.",
-  "Öb ἐθνικοί da Nichtchriste allgemein meint oder Mänsche, wo d Bote ine s Evangelium bracht händ, isch offe. Wie verbreitet zahlti Wanderlehrer gsii sind, wird verschide iigschätzt.",
+  "Gaschthüüser a de Strasse händ en schlächte Ruef ghaa; wär hät chöne, hät bi Verwandte, Gschäftsfründ oder Glaubensgnosse übernachtet. Jüdischi und chrischtlichi Gmeinde händ d Gaschtfründschaft als Pflicht pflegt ([[ROM.12.13]]; [[HEB.13.2]]; [[1PE.4.9]]). S Wort προπέμπω («wiiterschicke, begleite») meint meh als verabschiede: Me hät Reisende Proviant, Gäld oder Begleitig für di nächscht Etappe mitgää ([[ROM.15.24]]; [[1CO.16.6]]; [[TIT.3.13]]). Dass d Bote «vo de Heide nüüt» aanämed ([[3JN.1.7]]), underscheidet si vo umeziehende Philosophe und Kultprophete, wo vo ire Zuehörer gläbt händ; si sind drum uf d Gmeinde aagwise gsii.",
+  "Öb ἐθνικοί da Nichtchrischte allgemein meint oder Mänsche, wo d Bote ine s Evangelium bracht händ, isch offe. Wie verbreitet zahlti Wanderlehrer gsii sind, wird verschide iigschätzt.",
   ["wiiterschicke, begleite, für d Wiiterreis usrüschte", "Frömde, Gascht", "heidnisch; Nichtjud bzw. Nichtchrischt"]),
  ("BG-3JN-0002", U("3JN", 1, 1, 4), "3JN.1.2", "CTX-JOHANNINE-READERS", "probable", "Briefformeln in Gruss und Schluss",
   "Der 3. Johannesbrief folgt eng dem Muster privater griechischer Briefe: Absender und Empfänger, dann ein Wunsch für das Wohlergehen und die Gesundheit des Empfängers («dass es dir in allem gut gehe und du gesund seist», [[3JN.1.2]]), Freude über erhaltene Nachrichten, Hauptteil, Ankündigung eines Besuchs und Grüsse. Solche Gesundheitswünsche sind in Papyrusbriefen sehr häufig. Ungewöhnlich für ein christliches Schreiben ist der Gruss «die Freunde» (οἱ φίλοι) statt «die Brüder» ([[3JN.1.14]]); er erinnert an [[JHN.15.13-JHN.15.15]], wo Jesus die Jünger «Freunde» nennt.",
@@ -689,7 +689,7 @@ BACKGROUND_3JN = [
   ["3JN.1.1-3JN.1.4", "3JN.1.13-3JN.1.14", "JHN.15.13-JHN.15.15"], [],
   [("grc", "ὑγιαίνω", "gesund sein"), ("grc", "φίλος", "Freund")],
   "Briefformle im Gruess und am Schluss",
-  "De 3. Johannesbrief folgt äng em Muschter vo private griechische Brief: Absänder und Empfänger, dänn en Wunsch für s Wohlergaa und d Gsundheit vom Empfänger («dass es dir i allem guet gaat und dass du gsund bisch», [[3JN.1.2]]), Fröid über Nachrichte, wo me überchoo hät, Hauptteil, Aachündigig vomene Bsuech und Grüess. Söttigi Gsundheitswünsch sind i Papyrusbrief sehr hüüfig. Ungwöhnlich für es christlichs Schriibe isch de Gruess «d Fründ» (οἱ φίλοι) statt «d Brüeder» ([[3JN.1.14]]); er erinneret a [[JHN.15.13-JHN.15.15]], wo Jesus sini Jünger Fründ nännt.",
+  "De 3. Johannesbrief folgt äng em Muschter vo private griechische Brief: Absänder und Empfänger, dänn en Wunsch für s Wohlergaa und d Gsundheit vom Empfänger («dass es dir i allem guet gaat und dass du gsund bisch», [[3JN.1.2]]), Fröid über Nachrichte, wo me überchoo hät, Hauptteil, Aachündigig vomene Bsuech und Grüess. Söttigi Gsundheitswünsch sind i Papyrusbrief sehr hüüfig. Ungwöhnlich für es chrischtlichs Schriibe isch de Gruess «d Fründ» (οἱ φίλοι) statt «d Brüeder» ([[3JN.1.14]]); er erinneret a [[JHN.15.13-JHN.15.15]], wo Jesus sini Jünger Fründ nännt.",
   "Öb «d Fründ» bewusst as Johannesevangelium aaknüpft oder eifach di üblich Briefsprach ufnimmt, isch offe.",
   ["gsund sii", "Fründ"]),
 ]

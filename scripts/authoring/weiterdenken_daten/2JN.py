@@ -60,7 +60,7 @@ REFLECTIONS = [
      "question_de": "Ist es lieblos, jemanden nicht zu grüssen?",
      "note_de": "«Wer ihn grüsst, hat Anteil an seinen bösen Werken» ([[2JN.1.11]]) – im selben Brief, der zur Liebe aufruft ([[2JN.1.5]]).",
      "gsw": {"question_de": "Isch es lieblos, öpper nöd z grüesse?",
-             "note_de": "«Wär ihn grüesst, macht sich mitschuldig a sine böse Wärch» ([[2JN.1.11]]) – im gliiche Brief, wo zur Liebi ufrüeft ([[2JN.1.5]])."}},
+             "note_de": "«Wär en grüesst, macht bi sine böse Wärch mit» ([[2JN.1.11]]) – im gliiche Brief, wo zur Liebi ufrüeft ([[2JN.1.5]])."}},
     {"id": "REFL-2JN-0009", "subject": "TU-2JN-001-007-011", "order": 2,
      "question_de": "Warum ist das Bekenntnis, «dass Jesus Christus im Fleisch kommt», hier so entscheidend?",
      "note_de": "Wer es nicht bekennt, heisst «der Verführer und der Antichrist» ([[2JN.1.7]], vgl. [[1JN.4.2-1JN.4.3]]).",
