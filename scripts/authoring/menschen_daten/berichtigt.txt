@@ -10,12 +10,13 @@
 # geschlecht|Kennung|m, w oder -|Grund             berichtigt; «-»: im Text nicht gesagt
 # vielleicht|Kennung|Kennung|Grund                 könnte derselbe Mensch sein
 # zwei|Kennung|Kennung|Grund                       sicher zwei Menschen, obwohl auch Vater oder Kind gleich heissen
-# rolle|Kennung|Stellen|ahne, sippe oder kopf|Grund   dort nur als Vater, Mutter oder Vorfahr genannt, wo die Wortfolge es nicht zeigt
+# rolle|Kennung|Stellen|ahne, sippe, kopf oder zeit|Grund   ahne: dort nur als Vater, Mutter, Vorfahr oder Ehepartner genannt, wo die Wortfolge es nicht zeigt; zeit: nur Zeitangabe («in den Tagen Jojakims»)
 # erschlossen|Kennung|Stellen|Grund              dass diese Stellen ihn meinen, sagt der Text nicht
 # volk|Kennung|Stellen|Grund                       dort steht der Name für das Volk oder die Sippe, die nach ihm heisst
 # gewiss|Kennung|Grund                             alle Stellen meinen denselben Menschen, auch wo die Prüfung keinen Beleg findet
 # ort|Kennung|Grund                                der Name kann auch ein Ort sein
 # zusatz|Kennung|Hochdeutsch|Züritüütsch           ein Satz, den die Regeln nicht hergeben; mit «=» davor ersetzt er den Satz zur Stelle
+# zitat|Kennung|Stelle[|ganz]                      der Satz zitiert den Teil des Verses, der ihn nennt, oder den ganzen Vers: Amt oder Tat, die die Liste nicht hergibt
 # kein|Kennung des Wortes[@STELLE],…|Grund         dieser Eigenname im Urtext meint (dort) keinen Menschen, der einen Eintrag braucht
 
 # --- Titel, Wesen, Völker, Bilder: keine Menschen mit diesem Namen
@@ -52,7 +53,6 @@ aus|Abinadab@1Ki.4.11|steht nur im Namen Ben-Abinadab
 
 # --- Namen, die die Wortzuordnung nicht hergibt
 name|Ben-hesed@1Ki.4.10|Ben-Hesed=1KI.4.10
-name|Adino@2Sa.23.8|Adino=2SA.23.8
 name|Arba@Jos.14.15-|Arba=JOS.14.15,JOS.15.13,JOS.21.11
 name|Haggedolim@Neh.11.14|Haggedolim=NEH.11.14
 name|Izhar@1Ch.4.7|Zohar=1CH.4.7
@@ -134,7 +134,6 @@ neu|Ner@1CH.8.33|Ner|m|1CH.8.33,1CH.9.39|TIPNR setzt ihn mit Abiël gleich
 neu|Jeïël@1CH.9.35|Jeïël|m|1CH.9.35|TIPNR setzt ihn mit Abiël gleich
 neu|Basemat@GEN.26.34|Basemat|w|GEN.26.34|TIPNR setzt sie mit Ada gleich
 neu|Basemat@GEN.36.3|Basemat|w|GEN.36.3,GEN.36.4,GEN.36.10,GEN.36.13,GEN.36.17|TIPNR setzt sie mit Mahalat gleich
-neu|Binnui@NEH.10.9|Binnui|m|NEH.10.9,NEH.12.8|TIPNR setzt ihn mit Bani gleich
 neu|Juda@NEH.12.8|Juda|m|NEH.12.8|TIPNR setzt ihn mit Hodija gleich
 neu|Eschek@1CH.8.39|Eschek|m|1CH.8.39|TIPNR setzt ihn mit Elasa gleich
 neu|Huram@1CH.8.5|Huram|m|1CH.8.5|TIPNR setzt ihn mit Huppim gleich
@@ -198,7 +197,6 @@ vater|Basemat@GEN.26.34|Elon@Gen.26.34-|
 partner|Basemat@GEN.26.34|esau|
 partner|Basemat@GEN.36.3|esau|
 vater|Basemat@GEN.36.3|ismael|
-vater|Binnui@NEH.10.9|-|
 vater|Juda@NEH.12.8|-|
 vater|Eschek@1CH.8.39|-|der Text nennt nur den Bruder
 geschwister|Eschek@1CH.8.39|Azel@1Ch.8.37-|1CH.8.39: «Escheks, seines Bruders»
@@ -236,7 +234,6 @@ vater|Gedaliah@1Ch.25.3-|jedutun|1CH.25.3; TIPNR setzt Jedutun mit Etan gleich
 vater|Zeri@1Ch.25.3-|jedutun|1CH.25.3
 vater|Jeshaiah@1Ch.25.3-|jedutun|1CH.25.3
 vater|Hashabiah@1Ch.25.3-|jedutun|1CH.25.3
-vater|Mattithiah@1Ch.15.18-|jedutun|1CH.25.3
 vater|Shemaiah@2Ch.29.14|-|«von den Nachkommen Jedutuns»
 vater|Uzziel@2Ch.29.14|-|«von den Nachkommen Jedutuns»
 vater|Jehuel@2Ch.29.14|-|«von den Nachkommen Hemans»
@@ -270,8 +267,6 @@ vater|Jonatan@2SA.21.21|schamma|Schima, der Bruder Davids
 vater|Karmi@1CH.4.1|-|«Nachkommen Judas»
 vater|Hen@ZEC.6.14|Zephaniah@Zec.6.10-|
 vater|Jaschubi-Lehem@1CH.4.22|Shelah@Gen.38.5-1Ch|
-vater|Uzza@1Ch.8.7|Gera@1Ch.8.7|TIPNR: Ehud
-vater|Ahihud@1Ch.8.7|Gera@1Ch.8.7|TIPNR: Ehud
 vater|Naaman@1Ch.8.7|Ehud@1CH.8.6|
 vater|Ahijah@1Ch.8.7|Ehud@1CH.8.6|
 vater|Gera@1Ch.8.7|Ehud@1CH.8.6|
@@ -402,8 +397,6 @@ vater|Shemaiah@Neh.12.36|-|
 
 vater|Lahmi@2Sa.21.16-1Ch|-|
 geschwister|Lahmi@2Sa.21.16-1Ch|Goliath@1Sa.17.4-1Ch|
-vater|Jehozabad@2Ki.12.21-2Ch|Shomer@2Ki.12.21-2Ch|so 2KI.12.21; nach 2CH.24.26 heisst die Mutter Schimrit
-mutter|Jehozabad@2Ki.12.21-2Ch|Schimrit@2CH.24.26|
 partner|Shomer@2Ki.12.21-2Ch|-|
 
 vater|Ben-Geber@1Ki.4.13|-|TIPNR: Geber; der Text sagt es nicht
@@ -425,8 +418,6 @@ vater|Pispa@1Ch.7.38|Jeter@1CH.7.38|
 vater|Arah@1Ch.7.39|Ulla@1CH.7.39|
 vater|Hanniel@1Ch.7.39|Ulla@1CH.7.39|
 vater|Rizia@1Ch.7.39|Ulla@1CH.7.39|
-vater|Elihu@1Ch.26.7|?Shemaiah@1Ch.26.4-|«seine Brüder»
-vater|Semachiah@1Ch.26.7|?Shemaiah@1Ch.26.4-|«seine Brüder»
 vater|Ishbi-benob@2Sa.21.16|-|«von den Nachkommen Rafas»
 vater|Saph@2Sa.21.18-1Ch|-|«von den Nachkommen Rafas»
 vater|Joash@1Ki.22.26-2Ch|?ahab|«der Sohn des Königs»
@@ -564,9 +555,6 @@ zusatz|Elihu@1Ch.27.18|=Oberster des Stammes Juda ([[1CH.27.18]]). Die Liste der
 zusatz|Abigail@2Sa.17.25-1Ch|Schwester Zerujas und Mutter Amasas. Die Chronik zählt sie zu den Schwestern Davids, das Samuelbuch nennt sie Tochter des Nahasch.|D Schwöschter vo de Zeruja und d Mueter vom Amasa. D Chronik zellt si zu de Schwöschtere vom David, s Samuelbuech nännt si Tochter vom Nahasch.
 zusatz|Jahdai@1Ch.2.47|Ob Jahdai ein Mann oder eine Frau ist, sagt der Text nicht.|Öb de Jahdai en Maa oder e Frau isch, seit de Text nöd.
 zusatz|Klopas@JHN.19.25|Eine der Frauen am Kreuz Jesu heisst nach ihm «Maria, die Frau des Klopas».|Eini vo de Fraue am Chrüüz vo Jesus heisst nach im.
-zusatz|Azariah@Dan.1.6-|Der oberste Hofbeamte gibt ihm den Namen Abed-Nego ([[DAN.1.7]]).|De oberschti Hofbeamti git im de Name Abed-Nego ([[DAN.1.7]]).
-zusatz|Hananiah@Dan.1.6-|Der oberste Hofbeamte gibt ihm den Namen Schadrach ([[DAN.1.7]]).|De oberschti Hofbeamti git im de Name Schadrach ([[DAN.1.7]]).
-zusatz|Mishael@Dan.1.6-|Der oberste Hofbeamte gibt ihm den Namen Meschach ([[DAN.1.7]]).|De oberschti Hofbeamti git im de Name Meschach ([[DAN.1.7]]).
 zusatz|Simeon@Act.13.1|Man nennt ihn Niger.|Me nännt en Niger.
 zusatz|Kelaiah@Ezr.10.23|Er heisst auch Kelita.|Er heisst au Kelita.
 zusatz|Bithiah@1Ch.4.18|Tochter des Pharaos.|Tochter vom Pharao.
@@ -580,8 +568,6 @@ zusatz|Amariah@2Ch.19.11|Oberster Priester, zuständig für alles, was JHWH betr
 zusatz|Zebadiah@2Ch.19.11|Vorsteher des Hauses Juda, zuständig für alles, was den König betrifft.|Vorsteher vom Huus Juda, zueständig für alles, wo de Chönig betrifft.
 zusatz|Amon@1Ki.22.26-2Ch|Oberster der Stadt Samaria; zu ihm wird der Prophet Micha gebracht.|De Oberscht vo de Stadt Samaria; zu im wird de Prophet Micha bracht.
 zusatz|Arza@1Ki.16.9|Palastvorsteher in Tirza; in seinem Haus wird König Ela umgebracht.|Palaschtvorsteher z Tirza; i sim Huus wird de Chönig Ela umbracht.
-zusatz|Bidkar@2Ki.9.25|Wagenkämpfer Jehus.|Wagekämpfer vom Jehu.
-zusatz|Bohan@Jos.15.6-|Nach ihm heisst ein Stein an der Grenze zwischen Juda und Benjamin.|Nach im heisst en Stei a de Gränze zwüsched Juda und Benjamin.
 zusatz|Genubath@1Ki.11.20|Wächst in Ägypten mit den Söhnen des Pharaos auf.|Wachst z Ägypte mit de Söhn vom Pharao uuf.
 zusatz|Ben-ammi@Gen.19.38|Auf ihn werden die Ammoniter zurückgeführt.|Uf in werded d Ammoniter zruggfüert.
 zusatz|Moab@Gen.19.37a|Auf ihn werden die Moabiter zurückgeführt.|Uf in werded d Moabiter zruggfüert.
@@ -597,7 +583,6 @@ zusatz|Joram@2Sa.8.10-1Ch|Bringt David im Auftrag seines Vaters Geschenke.|Bring
 zusatz|Nathan-melech@2Ki.23.11|Hofbeamter, mit einer Kammer beim Tempel.|Hofbeamte, mit ere Chammere bim Tempel.
 zusatz|Nobah@Num.32.42|Nimmt Kenat ein und nennt den Ort nach sich selbst.|Nimmt Kenat ii und nännt de Ort nach sich sälber.
 zusatz|Jair@Num.32.41-1Ch|Nimmt Dörfer östlich des Jordans ein, die nach ihm heissen.|Nimmt Dörfer öschtlich vom Jordan ii, wo nach im heissed.
-zusatz|Osnappar@Ezr.4.10|König, der fremde Völker in Samaria angesiedelt hat; oft mit Assurbanipal von Assyrien gleichgesetzt.|Chönig, wo fremdi Völker z Samaria aagsidlet hät; vil setzed en mit em Assurbanipal vo Assyrie gliich.
 zusatz|Ram@Job.32.2|Aus seiner Sippe stammt Elihu.|Us sinere Sippe stammt de Elihu.
 zusatz|Shemer@1Ki.16.24|Verkauft König Omri den Berg, auf dem die Stadt Samaria gebaut wird; sie heisst nach ihm.|Verchauft em Chönig Omri de Bärg, wo d Stadt Samaria druff bout wird; si heisst nach im.
 zusatz|So@2Ki.17.4|König von Ägypten; Hoschea schickt Boten zu ihm.|Chönig vo Ägypte; de Hoschea schickt Bote zu im.
@@ -737,7 +722,6 @@ vater|Esarhaddon@2Ki.19.37-Isa|sanherib|2KI.19.37: «sein Sohn Asarhaddon» mein
 vater|Shelomith@Ezr.8.10|-|Josifja ist der Vater dessen, dessen Name im hebräischen Text fehlt
 vater|Timna@Gen.36.12-1Ch|?Seir@Gen.36.20-1Ch|erschlossen: «die Schwester Lotans»
 erschlossen|Timna@Gen.36.12-1Ch|GEN.36.22,GEN.36.40|Nebenfrau des Elifas, Schwester Lotans, Oberhaupt: ob immer dieselbe, sagt der Text nicht
-rolle|Anak@Num.13.22-Jdg|NUM.13.22,NUM.13.28,JOS.15.14|sippe|«die Nachkommen Anaks»
 rolle|Aristobulus@Rom.16.10|ROM.16.10|ahne|Hausherr
 rolle|Azariah@Neh.3.23-|NEH.3.24|kopf|baut neben seinem Haus (NEH.3.23)
 rolle|Haggedolim@Neh.11.14|NEH.11.14|ahne|nur als Vater genannt
@@ -752,3 +736,354 @@ zusatz|Rapha@2Sa.21.16-1Ch|=Seine Nachkommen aus Gat kämpfen gegen David und se
 zusatz|Henadad@Ezr.3.9-Neh|=Nach diesem Namen heisst eine Sippe der Leviten, die beim Bau des Tempels und der Mauer hilft ([[EZR.3.9]], [[NEH.3.18]]).|=Nach däm Name heisst e Sippe vo de Levite, wo bim Bau vom Tempel und vo de Muur hilft ([[EZR.3.9]], [[NEH.3.18]]).
 zusatz|Beriah@1Ch.7.23|=Der Vers erklärt den Namen: «denn in seinem Haus war Unglück geschehen» ([[1CH.7.23]]).|=De Värs erchläärt de Name mit em Unglück, wo i sim Huus passiert isch ([[1CH.7.23]]).
 rolle|Harim@NEH.12.15|NEH.12.15|sippe|«von Harim: Adna»: das Haupt ist Adna
+
+# --- Vollständige Lesung aller Einträge gegen den Text (2027-01-01)
+neu|Ana@GEN.36.20|Ana|m|GEN.36.20,GEN.36.29,1CH.1.38|Sohn Seirs und Oberhaupt; der andere ist der Sohn Zibons (GEN.36.24)
+nicht|Anah@Gen.36.2-1Ch|GEN.36.20,GEN.36.29,1CH.1.38|dort ist Ana, der Sohn Seirs, genannt
+vater|Ana@GEN.36.20|Seir@Gen.36.20-1Ch|GEN.36.20
+vielleicht|Anah@Gen.36.2-1Ch|Ana@GEN.36.20|Onkel und Neffe, oder derselbe
+neu|Gera@JDG.3.15|Gera|m|JDG.3.15|Vater Ehuds in der Richterzeit; der Sohn Benjamins lebt Jahrhunderte früher
+nicht|Gera@Gen.46.21-1Ch|JDG.3.15,1CH.8.5|JDG.3.15 nennt den Vater Ehuds, 1CH.8.5 einen Sohn Belas
+auch|Gera@1Ch.8.3|1CH.8.5|zweiter Gera in der Reihe der Söhne Belas
+gewiss|Gera@1Ch.8.3|Reihe der Söhne Belas
+kind|Gera@JDG.3.15|ehud|JDG.3.15
+kind|Gera@Gen.46.21-1Ch|-ehud|JDG.3.15 meint einen anderen
+vielleicht|Gera@Gen.46.21-1Ch|Gera@1Ch.8.3|gleicher Name, der Text trennt oder verbindet sie nicht
+neu|Berechja@1CH.15.23|Berechja|m|1CH.15.23|Torhüter bei der Lade; mit dem Vater Asafs nicht gleichgesetzt
+nicht|Berechiah@1Ch.6.39-|1CH.15.23|ein Torhüter; dass es der Vater Asafs ist, sagt der Text nicht
+vielleicht|Berechiah@1Ch.6.39-|Berechja@1CH.15.23|gleicher Name, der Text trennt oder verbindet sie nicht
+neu|Sacharja@1CH.15.18|Sacharja|m|1CH.15.18,1CH.15.20,1CH.16.5|Levit, spielt Harfe
+neu|Sacharja@1CH.15.24|Sacharja|m|1CH.15.24|Priester, bläst die Trompete
+nicht|Zechariah@1Ch.9.21-|1CH.15.18,1CH.15.20,1CH.15.24,1CH.16.5|ein Levit mit Harfe und ein Priester mit Trompete; der Torhüter ist Sohn Meschelemjas
+neu|Benaja@1CH.15.24|Benaja|m|1CH.15.24,1CH.16.6|Priester, bläst die Trompete; der andere ist Levit mit Harfe
+nicht|Benaiah@1Ch.15.18-|1CH.15.24,1CH.16.6|dort ist ein Priester genannt
+gewiss|Benaja@1CH.15.24|beide Male der Priester mit der Trompete
+gewiss|Sacharja@1CH.15.18|dieselbe Reihe der Sänger
+neu|Konanja@2CH.35.9|Konanja|m|2CH.35.9|unter Joschija, mindestens 75 Jahre nach Hiskija
+nicht|Conaniah@2Ch.31.12-|2CH.35.9|zur Zeit Joschijas, mindestens 75 Jahre später
+neu|Seraja@NEH.11.11|Seraja|m|NEH.11.11|Sohn Hilkijas, wohnt zur Zeit Nehemias in Jerusalem
+nicht|Seraiah@2Ki.25.18-Jer|NEH.11.11|dieser Seraja wohnt zur Zeit Nehemias in Jerusalem
+vielleicht|Asarja@1CH.9.11|Seraja@NEH.11.11|gleiche Ahnenreihe in der Parallelliste
+vielleicht|Asarja@1CH.9.11|Azariah@1Ch.6.13-Ezr|gleicher Name und Vater
+neu|Appajim@1CH.2.30|Appajim|m|1CH.2.30,1CH.2.31|TIPNR führt ihn als Gruppe
+vater|Appajim@1CH.2.30|Nadab@1Ch.2.28-|1CH.2.30
+vater|Ishi@1Ch.2.31|Appajim@1CH.2.30|1CH.2.31
+neu|Kisch@1CH.8.30|Kisch|m|1CH.8.30,1CH.9.36|Sohn Jeïëls; Sauls Vater ist in 1CH.8.33 Sohn Ners
+vater|Kisch@1CH.8.30|Jeïël@1CH.9.35|1CH.9.36
+vielleicht|Kisch@1CH.8.30|kisch|Sauls Vater
+gewiss|Kisch@1CH.8.30|dieselbe Liste
+neu|Ner@1CH.9.36|Ner|m|1CH.9.36|Sohn Jeïëls
+vater|Ner@1CH.9.36|Jeïël@1CH.9.35|1CH.9.36
+vielleicht|Ner@1CH.9.36|ner|Grossvater oder Onkel Sauls
+aus|Parosh@Ezr.8.3|dieselbe Sippe wie Parosh@Ezr.2.3-Neh
+auch|Parosh@Ezr.2.3-Neh|EZR.8.3|dieselbe Sippe
+aus|Henadad@Neh.3.18|dieselbe Sippe wie Henadad@Ezr.3.9-Neh
+auch|Henadad@Ezr.3.9-Neh|NEH.3.18,NEH.3.24|dieselbe Sippe
+aus|Henadad@Neh.3.24|dieselbe Sippe wie Henadad@Ezr.3.9-Neh
+aus|Binnui@Neh.3.24|derselbe wie der Levit Binnui aus der Sippe Henadad (NEH.10.9)
+neu|Binnui@NEH.10.9|Binnui|m|NEH.3.24,NEH.10.9,NEH.12.8|Levit aus der Sippe Henadad
+vater|Binnui@NEH.10.9|Henadad@Ezr.3.9-Neh|NEH.3.24
+vater|Bavvai@Neh.3.18|Henadad@Ezr.3.9-Neh|NEH.3.18
+vielleicht|Joab@Ezr.8.9|Joab@Ezr.2.6-Neh|wohl dieselbe Sippe
+volk|Akkub@1Ch.9.17-Neh|EZR.2.42,NEH.7.45|dort heisst eine Sippe der Torhüter so
+volk|Talmon@1Ch.9.17-Neh|EZR.2.42,NEH.7.45|dort heisst eine Sippe der Torhüter so
+volk|Shallum@1Ch.9.17-Neh|EZR.2.42,NEH.7.45|dort heisst eine Sippe der Torhüter so
+volk|Pashhur@1Ch.9.12-Neh|EZR.2.38,EZR.10.22,NEH.7.41|dort heisst eine Priestersippe so
+vielleicht|Pashhur@1Ch.9.12-Neh|paschhur-malkija|gleicher Name und Vater
+aus|Matri@1Sa.10.21|«die Sippe der Matriter»: eine Sippe
+aus|Haahashtari@1Ch.4.6|«die Ahaschtariter»: eine Sippe
+rolle|Eliphaz@Gen.36.4-1Ch|GEN.36.15,GEN.36.16|ahne|Vater und Grossvater der Oberhäupter
+rolle|Reuel@Gen.36.4-1Ch|GEN.36.17|ahne|Vater der Oberhäupter
+rolle|Hadad@Gen.36.39-1Ch|1CH.1.51|ahne|«Und Hadad starb»: steht vor der Liste
+rolle|Mehetabel@Gen.36.39-1Ch|GEN.36.39,1CH.1.50|ahne|Frau des Königs
+rolle|Matred@Gen.36.39-1Ch|GEN.36.39,1CH.1.50|ahne|Mutter oder Vater der Königin
+rolle|Mezahab@Gen.36.39-1Ch|GEN.36.39,1CH.1.50|ahne|Vorfahr der Königin
+rolle|Er@Gen.38.3-1Ch|GEN.46.12,NUM.26.19,1CH.2.3|ahne|«Er und Onan waren im Land Kanaan gestorben»
+rolle|Onan@Gen.38.4-1Ch|GEN.46.12,NUM.26.19,1CH.2.3|ahne|«Er und Onan waren im Land Kanaan gestorben»
+rolle|Machir@Gen.50.23-1Ch|NUM.26.29,JOS.17.1,1CH.7.14,1CH.7.15,1CH.7.16|ahne|als Stammvater genannt
+rolle|Gilead@Num.26.29-1Ch|NUM.26.29,JOS.17.1,1CH.2.21,1CH.2.23,1CH.7.14|ahne|als Stammvater genannt
+rolle|Arba@Jos.14.15-|JOS.14.15,JOS.15.13,JOS.21.11|ahne|Gestalt der Vorzeit
+rolle|Anak@Num.13.22-Jdg|NUM.13.22,NUM.13.28,NUM.13.33,DEU.9.2,JOS.15.13,JOS.15.14,JOS.21.11,JDG.1.20|ahne|nur als Ahne genannt
+rolle|Zabdi@Jos.7.1-1Ch|JOS.7.17|ahne|Grossvater Achans
+rolle|Beor@Num.22.5-2Pe|NUM.24.3,NUM.24.15,2PE.2.15|ahne|Vater Bileams
+rolle|Jair@Num.32.41-1Ch|1KI.4.13|ahne|«die Dörfer Jaïrs»
+rolle|Shallum@2Ki.22.14-2Ch|2KI.22.14,2CH.34.22|ahne|Mann der Prophetin Hulda
+rolle|Taphath@1Ki.4.11|1KI.4.11|ahne|Frau eines Verwalters
+rolle|Basemath@1Ki.4.15|1KI.4.15|ahne|Frau eines Verwalters
+rolle|Narcissus@Rom.16.11|ROM.16.11|ahne|Hausherr
+rolle|Ladan@1CH.23.7|1CH.26.21|ahne|Vorfahr
+rolle|Darius@Neh.12.22|NEH.12.22|zeit|Zeitangabe
+rolle|Shimri@1Ch.26.10|1CH.26.10|kopf|vom Vater zum Oberhaupt gemacht
+rolle|Jeush@2Ch.11.19|2CH.11.19|kopf|Sohn Rehabeams
+volk|Aram@Gen.10.22-1Ch|1CH.2.23|«Geschur und Aram»: das Volk
+vater|Elihu@1Ch.26.7|-|«seine Brüder»: wessen, sagt der Vers nicht
+vater|Semachiah@1Ch.26.7|-|«seine Brüder»: wessen, sagt der Vers nicht
+vater|Jaasiel@1Ch.27.21|?abner|der Vers nennt nur den Namen
+vater|Elasah@Jer.29.3|?schafan|der Vers nennt nur den Namen
+vater|Zabud@1Ki.4.5|?natan-prophet|der Vers nennt nur den Namen
+vater|Azariah@1Ki.4.5|?natan-prophet|der Vers nennt nur den Namen
+vater|Baana@1Ki.4.16|?huschai|der Vers nennt nur den Namen
+vater|Baana@1Ki.4.12|?Ahilud@2Sa.8.16-1Ch|der Vers nennt nur den Namen
+vater|Uzza@1Ch.8.7|?Gera@1Ch.8.7|«er zeugte»: Gera oder Ehud
+vater|Ahihud@1Ch.8.7|?Gera@1Ch.8.7|«er zeugte»: Gera oder Ehud
+vater|Jedaiah@1Ch.9.10-Neh|?Joiarib@1Ch.9.10-Neh|so nur NEH.11.10
+mutter|Jehozabad@2Ki.12.21-2Ch|?Schimrit@2CH.24.26|2CH.24.26 nennt Schimrit, 2KI.12.21 Schomer
+vater|Jehozabad@2Ki.12.21-2Ch|?Shomer@2Ki.12.21-2Ch|2CH.24.26 nennt Schimrit, 2KI.12.21 Schomer
+vater|Mattithiah@1Ch.15.18-|?jedutun|1CH.25.3, wenn er derselbe ist
+kind|Uriel@2Ch.13.2|?maacha2|2CH.13.2 nennt Michaja
+kind|Ahitub@1Sa.14.3-|ahija-priester,ahimelech|1SA.14.3, 1SA.22.9
+partner|Shallum@2Ki.22.14-2Ch|hulda|2KI.22.14
+geschlecht|Ahlai@1Ch.2.31|-|der Text sagt es nicht
+geschlecht|Ahlai@1Ch.11.41|-|der Text sagt es nicht
+geschlecht|Maacah@1Ch.11.43|-|der Text sagt es nicht
+geschlecht|Matred@Gen.36.39-1Ch|-|der Text sagt es nicht
+geschwister|Nethanel@1Ch.2.14|david|1CH.2.15
+geschwister|Raddai@1Ch.2.14|david|1CH.2.15
+geschwister|Ozem@1Ch.2.15|david|1CH.2.15
+geschwister|Mamre@Gen.14.13|Eshcol@Gen.14.13-;Aner@Gen.14.13-|GEN.14.13
+geschwister|Eshcol@Gen.14.13-|Mamre@Gen.14.13;Aner@Gen.14.13-|GEN.14.13
+geschwister|Aner@Gen.14.13-|Mamre@Gen.14.13;Eshcol@Gen.14.13-|GEN.14.13
+geschwister|Nemuel@Num.26.9|Dathan@Num.16.1-Psa;Abiram@Num.16.1-Psa|NUM.26.9
+erschlossen|Oholibamah@Gen.36.2-1Ch|GEN.36.41,1CH.1.52|das Oberhaupt Oholibama
+erschlossen|Iddo@2Ch.9.29-|2CH.9.29|dort heisst er Jedo
+erschlossen|Dodo@2Sa.23.9-1Ch|1CH.27.4|der Heerführer Dodai
+erschlossen|Meraioth@1Ch.6.6-Neh|1CH.9.11,NEH.11.11|dort ist er Sohn Ahitubs
+erschlossen|Hassenua@1CH.9.7|NEH.11.9|Urgrossvater Sallus, Vater Judas
+erschlossen|Mattithiah@1Ch.15.18-|1CH.25.3,1CH.25.21|der Sohn Jedutuns
+erschlossen|Ahitub@1Sa.14.3-|1SA.22.9|dass der Vater Ahijas auch der Vater Ahimelechs ist
+vielleicht|Hattush@Ezr.8.2|Hattush@1Ch.3.22|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Shecaniah@Ezr.8.3|Shecaniah@1Ch.3.21-|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Jehohanan@Ezr.10.6|Johanan@Neh.12.11-|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Kelaiah@Ezr.10.23|Kelita@Neh.8.7-|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Ard@Gen.46.21|Ard@Num.26.40|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Naaman@Gen.46.21-1Ch|Naaman@Num.26.40-1Ch|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Huppim@Gen.46.21-1Ch|Huppim@1Ch.7.12-|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Asriel@Num.26.31-Jos|Asriel@1Ch.7.14|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Shammah@2Sa.23.11|Shammah@2Sa.23.33-1Ch|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Elhanan@2Sa.21.19-1Ch|Elhanan@2Sa.23.24-1Ch|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Eliam@2Sa.11.3-1Ch|Eliam@2Sa.23.34|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Paarai@2Sa.23.35|Naarai@1Ch.11.37|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Eliphelet@2Sa.23.34|Eliphal@1Ch.11.35|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Iri@1Ch.7.7|Ir@1Ch.7.12|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Abiezer@Num.26.30-Jdg|Abiezer@1Ch.7.18|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Shechem@Num.26.31-Jos|Shechem@1Ch.7.19|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Uthai@1Ch.9.4|Athaiah@Neh.11.4|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Asaiah@1Ch.9.5|Maaseiah@Neh.11.5|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Immer@1Ch.9.12-Neh|Immer@1Ch.24.14-Jer|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Shamhuth@1Ch.27.8|Shammah@2Sa.23.25-1Ch|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Joah@2Ch.29.12a|Joah@2Ch.29.12b|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Malchijah@Neh.3.11|Malchijah@Ezr.10.31|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Col-hozeh@Neh.3.15|Col-hozeh@Neh.11.5|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Harim@NEH.12.15|Harim@1Ch.24.8-Neh|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Asaiah@1Ch.15.6-|Asaiah@1Ch.6.30|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Joel@1Ch.15.7-|Joel@1Ch.23.8-|gleicher Name, der Text trennt oder verbindet sie nicht
+vielleicht|Zechariah@Neh.12.16|sacharja-prophet|Sohn Iddos
+vielleicht|Iddo@Neh.12.4-|iddo-sacharja|Priester zur Zeit Serubbabels
+zitat|Jabal@Gen.4.20|GEN.4.20|ganz
+zitat|Jubal@Gen.4.21|GEN.4.21|ganz
+zitat|Anah@Gen.36.2-1Ch|GEN.36.24|ganz
+zitat|Elizaphan@Exo.6.22-2Ch|NUM.3.30
+zitat|Eliasaph@Num.3.24|NUM.3.24
+zitat|Zuriel@Num.3.35|NUM.3.35
+zitat|Zur@Num.25.15|NUM.25.15|ganz
+zitat|Naharai@2Sa.23.37-1Ch|2SA.23.37
+zitat|Ira@2Sa.20.26|2SA.20.26
+zitat|Elhanan@2Sa.21.19-1Ch|2SA.21.19
+zitat|Elihoreph@1Ki.4.3|1KI.4.3
+zitat|Azariah@1Ki.4.5|1KI.4.5
+zitat|Jether@1Ch.2.32|1CH.2.32
+zitat|Seled@1Ch.2.30|1CH.2.30
+zitat|Ahi@1Ch.5.15|1CH.5.15
+zitat|Joel@1Ch.5.12|1CH.5.12
+zitat|Beerah@1Ch.5.6|1CH.5.6|ganz
+zitat|Bela@1Ch.5.8|1CH.5.8|ganz
+zitat|Beriah@1Ch.8.13-|1CH.8.13|ganz
+zitat|Shema@1Ch.8.13|1CH.8.13|ganz
+zitat|Mattithiah@1Ch.9.31|1CH.9.31
+zitat|Mibhar@1Ch.11.38|1CH.11.38
+zitat|Adina@1Ch.11.42|1CH.11.42
+zitat|Ahiezer@1Ch.12.3|1CH.12.3
+zitat|Ishmaiah@1Ch.12.4|1CH.12.4
+zitat|Ezer@1Ch.12.9|1CH.12.9
+zitat|Adnah@1Ch.12.20|1CH.12.20
+zitat|Jozabad@1Ch.12.20a|1CH.12.20
+zitat|Jozabad@1Ch.12.20b|1CH.12.20
+zitat|Jediael@1Ch.12.20|1CH.12.20
+zitat|Michael@1Ch.12.20|1CH.12.20
+zitat|Elihu@1Ch.12.20|1CH.12.20
+zitat|Zillethai@1Ch.12.20|1CH.12.20
+zitat|Elkanah@1Ch.12.6|1CH.12.6
+zitat|Isshiah@1Ch.12.6|1CH.12.6
+zitat|Azarel@1Ch.12.6|1CH.12.6
+zitat|Joezer@1Ch.12.6|1CH.12.6
+zitat|Jashobeam@1Ch.12.6|1CH.12.6
+zitat|Shebuel@1Ch.23.16-|1CH.26.24
+zitat|Eleazar@1Ch.23.21-|1CH.23.22|ganz
+zitat|Ahijah@1Ch.26.20|1CH.26.20
+zitat|Jerijah@1Ch.26.31|1CH.26.31
+zitat|Ammizabad@1Ch.27.6|1CH.27.6
+zitat|Zebadiah@1Ch.27.7|1CH.27.7
+zitat|Azmaveth@1Ch.27.25|1CH.27.25
+zitat|Jonathan@1Ch.27.25|1CH.27.25
+zitat|Ezri@1Ch.27.26|1CH.27.26
+zitat|Shimei@1Ch.27.27|1CH.27.27
+zitat|Zabdi@1Ch.27.27|1CH.27.27
+zitat|Baal-hanan@1Ch.27.28|1CH.27.28
+zitat|Joash@1Ch.27.28|1CH.27.28
+zitat|Shaphat@1Ch.27.29|1CH.27.29
+zitat|Shitrai@1Ch.27.29|1CH.27.29
+zitat|Jehdeiah@1Ch.27.30|1CH.27.30
+zitat|Obil@1Ch.27.30|1CH.27.30
+zitat|Jaziz@1Ch.27.31|1CH.27.31
+zitat|Zechariah@1Ch.9.21-|1CH.26.14
+zitat|Amasiah@2Ch.17.16|2CH.17.16
+zitat|Jeiel@2Ch.26.11|2CH.26.11
+zitat|Maaseiah@2Ch.26.11|2CH.26.11
+zitat|Hananiah@2Ch.26.11|2CH.26.11
+zitat|Conaniah@2Ch.31.12-|2CH.31.12
+zitat|Shimei@2Ch.31.12-|2CH.31.12
+zitat|Kore@2Ch.31.14|2CH.31.14
+zitat|Mahath@2Ch.29.12|2CH.29.12
+zitat|Joel@2Ch.29.12|2CH.29.12
+zitat|Kish@2Ch.29.12|2CH.29.12
+zitat|Azariah@2Ch.29.12b|2CH.29.12
+zitat|Joah@2Ch.29.12a|2CH.29.12
+zitat|Eden@2Ch.29.12|2CH.29.12
+zitat|Shimri@2Ch.29.13|2CH.29.13
+zitat|Jeuel@2Ch.29.13|2CH.29.13
+zitat|Zechariah@2Ch.29.13|2CH.29.13
+zitat|Mattaniah@2Ch.29.13|2CH.29.13
+zitat|Jonathan@Ezr.10.15|EZR.10.15
+zitat|Jahzeiah@Ezr.10.15|EZR.10.15
+zitat|Meshullam@Ezr.10.15|EZR.10.15
+zitat|Shabbethai@Ezr.10.15|EZR.10.15
+zitat|Uzziel@Neh.3.8|NEH.3.8
+zitat|Hananiah@Neh.3.8|NEH.3.8
+zitat|Malchijah@Neh.3.31|NEH.3.31
+zitat|Joel@Neh.11.9|NEH.11.9
+zitat|Judah@Neh.11.9|NEH.11.9
+zitat|Shabbethai@Neh.11.16|NEH.11.16
+zitat|Gishpa@Neh.11.21|NEH.11.21
+zitat|Ziha@Neh.11.21|NEH.11.21
+zitat|Uzzi@Neh.11.22|NEH.11.22
+zitat|Pethahiah@Neh.11.24|NEH.11.24
+zitat|Jozabad@Neh.11.16|NEH.11.16
+zitat|Meshullam@Neh.12.25|NEH.12.25|ganz
+zitat|Jezrahiah@Neh.12.42|NEH.12.42
+zitat|Eliakim@Neh.12.41|NEH.12.41
+zitat|Maaseiah@Neh.12.41|NEH.12.41
+zitat|Miniamin@Neh.12.41|NEH.12.41
+zitat|Micaiah@Neh.12.41|NEH.12.41
+zitat|Elioenai@Neh.12.41|NEH.12.41
+zitat|Zechariah@Neh.12.41|NEH.12.41
+zitat|Hananiah@Neh.12.41|NEH.12.41
+zitat|Shemaiah@Neh.12.36|NEH.12.36
+zitat|Azarel@Neh.12.36|NEH.12.36
+zitat|Milalai@Neh.12.36|NEH.12.36
+zitat|Gilalai@Neh.12.36|NEH.12.36
+zitat|Maai@Neh.12.36|NEH.12.36
+zitat|Nethanel@Neh.12.36|NEH.12.36
+zitat|Judah@Neh.12.36|NEH.12.36
+zitat|Hanani@Neh.12.36|NEH.12.36
+zitat|Ampliatus@Rom.16.8|ROM.16.8
+zitat|Urbanus@Rom.16.9|ROM.16.9
+zitat|Stachys@Rom.16.9|ROM.16.9
+zitat|Apelles@Rom.16.10|ROM.16.10
+zitat|Herodion@Rom.16.11|ROM.16.11
+zitat|Persis@Rom.16.12|ROM.16.12
+zitat|Tryphaena@Rom.16.12|ROM.16.12
+zitat|Tryphosa@Rom.16.12|ROM.16.12
+zitat|Jason@ROM.16.21|ROM.16.21
+zitat|Sosipater@ROM.16.21|ROM.16.21
+zitat|Sopater@Act.20.4-Rom|ACT.20.4
+zitat|Secundus@Act.20.4|ACT.20.4
+zusatz|Shimri@1Ch.26.10|Sein Vater macht ihn zum Oberhaupt, obwohl er nicht der Erstgeborene ist.|Sin Vatter macht en zum Oberhaupt, obwohl er nöd de Erschtgeborene isch.
+zusatz|Jehiel@1Ch.27.32|=Ist zur Zeit Davids bei den Söhnen des Königs ([[1CH.27.32]]).|=Isch zur Ziit vom David bi de Söhn vom Chönig ([[1CH.27.32]]).
+zusatz|Pahath-moab@Ezr.2.6-Neh|=Nach diesem Namen heisst eine Sippe in der Liste der Heimkehrer aus Babel ([[EZR.2.6]], [[NEH.7.11]]).|=Nach däm Name heisst e Sippe i de Lischte vo de Heichehrte us Babel ([[EZR.2.6]], [[NEH.7.11]]).
+zusatz|Osnappar@Ezr.4.10|=Siedelt nach einem Brief an König Artaxerxes fremde Völker in Samaria an ([[EZR.4.10]]); oft mit König Assurbanipal von Assyrien gleichgesetzt.|=Siedlet nach eme Brief a de Chönig Artaxerxes frömdi Völker z Samaria aa ([[EZR.4.10]]); vilmal mit em Chönig Assurbanipal vo Assyrie gliichgsetzt.
+zusatz|Zedekiah@Neh.10.1|=Steht neben dem Statthalter Nehemia an der Spitze derer, die den Bund besiegeln; ob er Priester oder Beamter ist, sagt der Text nicht ([[NEH.10.1]]).|=Staat näbed em Statthalter Nehemia a de Spitze vo dene, wo de Bund besigled; öb er Prieschter oder Beamte isch, seit de Text nöd ([[NEH.10.1]]).
+zusatz|Darius@Neh.12.22|=König von Persien. Nach seiner Regierung ist angegeben, bis wann die Priester aufgeschrieben sind ([[NEH.12.22]]).|=Chönig vo Persie. Nach sinere Regierig isch aagää, bis wänn d Prieschter ufgschribe sind ([[NEH.12.22]]).
+zusatz|Ahlai@1Ch.2.31|Bei den «Söhnen Scheschans» steht nur dieser Name ([[1CH.2.31]]); nach [[1CH.2.34]] hat Scheschan aber nur Töchter.|Bi de «Söhn vom Scheschan» staat nur dä Name ([[1CH.2.31]]); nach [[1CH.2.34]] hät de Scheschan aber nur Töchtere.
+zusatz|Jedaiah@1Ch.9.10-Neh|«Sohn Jojaribs» heisst er nur in [[NEH.11.10]]; in [[1CH.9.10]] stehen beide nebeneinander.|«Sohn vom Jojarib» heisst er nur i [[NEH.11.10]]; i [[1CH.9.10]] stönd beidi näbedenand.
+zusatz|Jehozabad@2Ki.12.21-2Ch|Das Königsbuch nennt Schomer, die Chronik die Moabiterin Schimrit ([[2CH.24.26]]); ob beide Namen denselben Menschen meinen, sagt der Text nicht.|S Chönigsbuech nännt de Schomer, d Chronik d Moabiterin Schimrit ([[2CH.24.26]]); öb beidi Näme de gliich Mänsch meined, seit de Text nöd.
+zusatz|Maacah@1Ch.7.15-|In [[1CH.7.15]] heisst die Schwester Maacha, in [[1CH.7.16]] die Frau Machirs; ob beide dieselbe sind, sagt der Text nicht.|I [[1CH.7.15]] heisst d Schwöschter Maacha, i [[1CH.7.16]] d Frau vom Machir; öb beidi di gliich sind, seit de Text nöd.
+zusatz|Elon@Gen.26.34-|Ob Basemat und Ada zwei Töchter sind oder eine mit zwei Namen, sagt der Text nicht.|Öb d Basemat und d Ada zwei Töchtere sind oder eini mit zwei Näme, seit de Text nöd.
+zusatz|Lud@Gen.10.22-Ezk|Ob in [[ISA.66.19]] und [[EZK.27.10]] sein Volk gemeint ist oder die Luditer aus [[GEN.10.13]], sagt der Text nicht.|Öb i [[ISA.66.19]] und [[EZK.27.10]] sis Volk gmeint isch oder d Luditer us [[GEN.10.13]], seit de Text nöd.
+zusatz|Elihu@1Ch.26.7|Der Vers nennt ihn unter «seinen Brüdern», ohne zu sagen, wessen.|De Värs nännt en under «sine Brüeder», ohni z säge, vo wäm.
+zusatz|Semachiah@1Ch.26.7|Der Vers nennt ihn unter «seinen Brüdern», ohne zu sagen, wessen.|De Värs nännt en under «sine Brüeder», ohni z säge, vo wäm.
+zusatz|Tubal-cain@Gen.4.22|Schmiedet Werkzeug aus Bronze und Eisen ([[GEN.4.22]]).|Schmidet Wärchzüüg us Bronze und Iise ([[GEN.4.22]]).
+zusatz|Er@Gen.38.3-1Ch|Der erste Mann Tamars; JHWH lässt ihn sterben ([[GEN.38.7]]).|De erscht Maa vo de Tamar; de JHWH laat en sterbe ([[GEN.38.7]]).
+zusatz|Onan@Gen.38.4-1Ch|Soll mit Tamar für seinen toten Bruder Nachkommen zeugen und verweigert es; auch er stirbt ([[GEN.38.8-GEN.38.10]]).|Sött mit de Tamar für sin tote Brüeder Nachkomme züüge und wott nöd; au er stirbt ([[GEN.38.8-GEN.38.10]]).
+zusatz|Shelah@Gen.38.5-1Ch|Ihn verspricht Juda Tamar als Mann, gibt ihn ihr aber nicht ([[GEN.38.11]], [[GEN.38.14]]).|En verspricht de Juda de Tamar als Maa, git en ire aber nöd ([[GEN.38.11]], [[GEN.38.14]]).
+zusatz|Shua@Gen.38.2-1Ch|Kanaaniter ([[GEN.38.2]]).|Kanaaniter ([[GEN.38.2]]).
+zusatz|Potiphera@Gen.41.45-|Priester von On; seine Tochter wird Josefs Frau ([[GEN.41.45]]).|Prieschter vo On; sini Tochter wird em Josef sini Frau ([[GEN.41.45]]).
+zusatz|Mishael@Exo.6.22-Lev|Trägt mit Elizafan die toten Söhne Aarons aus dem Lager ([[LEV.10.4]]).|Treit mit em Elizafan di tote Söhn vom Aaron us em Lager ([[LEV.10.4]]).
+zusatz|Hoham@Jos.10.3|=König von Hebron, einer der fünf Könige, die Josua besiegt und tötet ([[JOS.10.3]], [[JOS.10.26]]).|=Chönig vo Hebron, eine vo de föif Chönig, wo de Josua besiigt und töötet ([[JOS.10.3]], [[JOS.10.26]]).
+zusatz|Piram@Jos.10.3|=König von Jarmut, einer der fünf Könige, die Josua besiegt und tötet ([[JOS.10.3]], [[JOS.10.26]]).|=Chönig vo Jarmut, eine vo de föif Chönig, wo de Josua besiigt und töötet ([[JOS.10.3]], [[JOS.10.26]]).
+zusatz|Japhia@Jos.10.3|=König von Lachisch, einer der fünf Könige, die Josua besiegt und tötet ([[JOS.10.3]], [[JOS.10.26]]).|=Chönig vo Lachisch, eine vo de föif Chönig, wo de Josua besiigt und töötet ([[JOS.10.3]], [[JOS.10.26]]).
+zusatz|Debir@Jos.10.3|=König von Eglon, einer der fünf Könige, die Josua besiegt und tötet ([[JOS.10.3]], [[JOS.10.26]]).|=Chönig vo Eglon, eine vo de föif Chönig, wo de Josua besiigt und töötet ([[JOS.10.3]], [[JOS.10.26]]).
+zusatz|Jobab@Jos.11.1|=König von Madon, im Bündnis gegen Josua ([[JOS.11.1]]).|=Chönig vo Madon, im Bündnis gäge de Josua ([[JOS.11.1]]).
+zusatz|Arba@Jos.14.15-|=Der grösste Mann unter den Anakitern; nach ihm hiess Hebron früher Kirjat-Arba ([[JOS.14.15]]).|=De gröscht Maa under de Anakiter; nach im hät Hebron früener Kirjat-Arba gheisse ([[JOS.14.15]]).
+zusatz|Bohan@Jos.15.6-|=Der Text nennt ihn Sohn Rubens; nach ihm heisst ein Stein an der Grenze von Juda und Benjamin ([[JOS.15.6]], [[JOS.18.17]]).|=De Text nännt en Sohn vom Ruben; nach im heisst en Stei a de Gränze vo Juda und Benjamin ([[JOS.15.6]], [[JOS.18.17]]).
+zusatz|Abinadab@1Sa.7.1-1Ch|=In seinem Haus in Kirjat-Jearim steht die Lade, bis David sie holt ([[1SA.7.1]], [[2SA.6.3]]).|=I sim Huus z Kirjat-Jearim staat d Lade, bis de David si holt ([[1SA.7.1]], [[2SA.6.3]]).
+zusatz|Joel@1Sa.8.2-1Ch|Samuel setzt ihn als Richter ein; er nimmt Bestechungsgeld an und beugt das Recht ([[1SA.8.1-1SA.8.3]]).|De Samuel setzt en als Richter ii; er nimmt Bestächigsgält aa und büügt s Rächt ([[1SA.8.1-1SA.8.3]]).
+zusatz|Abijah@1Sa.8.2-1Ch|Samuel setzt ihn als Richter ein; er nimmt Bestechungsgeld an und beugt das Recht ([[1SA.8.1-1SA.8.3]]).|De Samuel setzt en als Richter ii; er nimmt Bestächigsgält aa und büügt s Rächt ([[1SA.8.1-1SA.8.3]]).
+zusatz|Uzzah@2Sa.6.3-1Ch|Lenkt den Wagen mit der Lade, hält sie fest, als die Rinder stolpern, und stirbt ([[2SA.6.6-2SA.6.7]]).|Länkt de Wage mit de Lade, hebt si fescht, wo d Rinder stolpered, und stirbt ([[2SA.6.6-2SA.6.7]]).
+zusatz|Ahio@2Sa.6.3-1Ch|Lenkt den Wagen mit der Lade und geht vor ihr her ([[2SA.6.3-2SA.6.4]]).|Länkt de Wage mit de Lade und gaat vor ire häre ([[2SA.6.3-2SA.6.4]]).
+zusatz|Saph@2Sa.21.18-1Ch|=Einer der Nachkommen Rafas; Sibbechai erschlägt ihn im Kampf gegen die Philister ([[2SA.21.18]]).|=Eine vo de Nachkomme vom Rafa; de Sibbechai erschlaat en im Kampf gäge d Philister ([[2SA.21.18]]).
+zusatz|Eleazar@2Sa.23.9-1Ch|Kämpft gegen die Philister, bis seine Hand am Schwert kleben bleibt ([[2SA.23.10]]).|Kämpft gäge d Philister, bis sini Hand am Schwärt chläbe bliibt ([[2SA.23.10]]).
+zusatz|Shammah@2Sa.23.11|Verteidigt ein Feld voller Linsen, als das Volk vor den Philistern flieht ([[2SA.23.11-2SA.23.12]]).|Verteidigt es Fäld voll Linse, wo s Volk vor de Philister flüücht ([[2SA.23.11-2SA.23.12]]).
+zusatz|Lahmi@2Sa.21.16-1Ch|=Bruder Goliats; Elhanan erschlägt ihn ([[1CH.20.5]]). Nach [[2SA.21.19]] erschlägt Elhanan Goliat selbst.|=Brüeder vom Goliat; de Elhanan erschlaat en ([[1CH.20.5]]). Nach [[2SA.21.19]] erschlaat de Elhanan de Goliat sälber.
+zusatz|Zeruah@1Ki.11.26|Witwe ([[1KI.11.26]]).|Witwe ([[1KI.11.26]]).
+zusatz|Ethbaal@1Ki.16.31|=König der Sidonier; seine Tochter Isebel wird die Frau König Ahabs ([[1KI.16.31]]).|=Chönig vo de Sidonier; sini Tochter Isebel wird d Frau vom Chönig Ahab ([[1KI.16.31]]).
+zusatz|Bidkar@2Ki.9.25|=Wagenkämpfer Jehus; soll König Jorams Leichnam auf das Feld Nabots werfen ([[2KI.9.25]]).|=Wagekämpfer vom Jehu; sött d Liich vom Chönig Joram uf s Fäld vom Nabot schmiisse ([[2KI.9.25]]).
+zusatz|Jarha@1Ch.2.34-|=Ägyptischer Knecht Scheschans, der ihm eine Tochter zur Frau gibt ([[1CH.2.34]], [[1CH.2.35]]).|=Ägyptische Chnächt vom Scheschan, wo im e Tochter zur Frau git ([[1CH.2.34]], [[1CH.2.35]]).
+zusatz|Pelatiah@1Ch.4.42|Zieht mit seinen Brüdern und fünfhundert Männern ins Gebirge Seir; sie schlagen den Rest von Amalek ([[1CH.4.42-1CH.4.43]]).|Ziet mit sine Brüeder und föifhundert Manne is Gebirg Seir; si schlönd de Räscht vo Amalek ([[1CH.4.42-1CH.4.43]]).
+zusatz|Neariah@1Ch.4.42|Zieht mit seinen Brüdern und fünfhundert Männern ins Gebirge Seir; sie schlagen den Rest von Amalek ([[1CH.4.42-1CH.4.43]]).|Ziet mit sine Brüeder und föifhundert Manne is Gebirg Seir; si schlönd de Räscht vo Amalek ([[1CH.4.42-1CH.4.43]]).
+zusatz|Rephaiah@1Ch.4.42|Zieht mit seinen Brüdern und fünfhundert Männern ins Gebirge Seir; sie schlagen den Rest von Amalek ([[1CH.4.42-1CH.4.43]]).|Ziet mit sine Brüeder und föifhundert Manne is Gebirg Seir; si schlönd de Räscht vo Amalek ([[1CH.4.42-1CH.4.43]]).
+zusatz|Uzziel@1Ch.4.42|Zieht mit seinen Brüdern und fünfhundert Männern ins Gebirge Seir; sie schlagen den Rest von Amalek ([[1CH.4.42-1CH.4.43]]).|Ziet mit sine Brüeder und föifhundert Manne is Gebirg Seir; si schlönd de Räscht vo Amalek ([[1CH.4.42-1CH.4.43]]).
+zusatz|Ezer@1Ch.7.21|Die Männer von Gat töten ihn und Elad, als sie ihnen das Vieh wegnehmen wollen; Efraim trauert lange ([[1CH.7.21-1CH.7.22]]).|D Manne vo Gat tööted in und de Elad, wo s ine s Veh wänd wägnää; de Efraim truuret lang ([[1CH.7.21-1CH.7.22]]).
+zusatz|Elead@1Ch.7.21|Die Männer von Gat töten ihn und Eser, als sie ihnen das Vieh wegnehmen wollen; Efraim trauert lange ([[1CH.7.21-1CH.7.22]]).|D Manne vo Gat tööted in und de Eser, wo s ine s Veh wänd wägnää; de Efraim truuret lang ([[1CH.7.21-1CH.7.22]]).
+zusatz|Shemed@1Ch.8.12|Baut die Orte Ono und Lod ([[1CH.8.12]]).|Baut d Ort Ono und Lod ([[1CH.8.12]]).
+zusatz|Shaharaim@1Ch.8.8|Schickt seine Frauen Huschim und Baara weg und hat danach Kinder im Gebiet Moabs ([[1CH.8.8]]).|Schickt sini Fraue Huschim und Baara wäg und hät deet druf Chind im Gebiet vo Moab ([[1CH.8.8]]).
+zusatz|Azariah@1Ch.6.10-Ezr|Dient als Priester im Tempel, den Salomo gebaut hat ([[1CH.6.10]]).|Dienet als Prieschter im Tempel, wo de Salomo baut hät ([[1CH.6.10]]).
+zusatz|Mattaniah@1Ch.9.15-Neh|Spricht beim Gebet als Leiter zuerst den Dank ([[NEH.11.17]]).|Seit bim Gebät als Leiter zerscht de Dank ([[NEH.11.17]]).
+zusatz|Abijah@1Ch.24.10-Luk|Zu seiner Dienstgruppe gehört Zacharias, der Vater von Johannes dem Täufer ([[LUK.1.5]]).|Zu sinere Dienschtgruppe ghört de Zacharias, de Vatter vom Johannes em Täufer ([[LUK.1.5]]).
+zusatz|Shelomoth@1Ch.26.25-|=Ist zur Zeit Davids mit seinen Brüdern für die Schatzkammern mit den heiligen Gaben zuständig ([[1CH.26.26]]).|=Isch zur Ziit vom David mit sine Brüeder für d Schatzchammere mit de heilige Gabe zueständig ([[1CH.26.26]]).
+zusatz|Hashabiah@1Ch.26.30|=Hat zur Zeit Davids mit seinen Brüdern die Aufsicht über Israel westlich des Jordans ([[1CH.26.30]]).|=Hät zur Ziit vom David mit sine Brüeder d Ufsicht über Israel weschtlich vom Jordan ([[1CH.26.30]]).
+zusatz|Oded@2Ch.15.1-|Prophet; seine Worte machen König Asa Mut ([[2CH.15.8]]).|Prophet; sini Wort mached em Chönig Asa Muet ([[2CH.15.8]]).
+zusatz|Hashabiah@Ezr.8.19-Neh|=Levit von den Nachkommen Meraris, für den Dienst im Tempel geholt; ihm und anderen vertraut Esra die Gaben für den Tempel an ([[EZR.8.19]], [[EZR.8.24]]).|=Levit vo de Nachkomme vom Merari, für de Dienscht im Tempel gholt; im und andere vertraut de Esra d Gabe für de Tempel aa ([[EZR.8.19]], [[EZR.8.24]]).
+zusatz|Jeshaiah@Ezr.8.19|=Levit von den Nachkommen Meraris, für den Dienst im Tempel geholt ([[EZR.8.19]]).|=Levit vo de Nachkomme vom Merari, für de Dienscht im Tempel gholt ([[EZR.8.19]]).
+zusatz|Meshullam@Neh.3.4-|Seine Tochter ist mit dem Sohn Tobijas verheiratet, des Gegners Nehemias ([[NEH.6.18]]).|Sini Tochter isch mit em Sohn vom Tobija verhüratet, em Gägner vom Nehemia ([[NEH.6.18]]).
+zusatz|Rehum@Neh.3.17|=Levit, baut an der Mauer Jerusalems ([[NEH.3.17]]).|=Levit, baut a de Muur vo Jerusalem ([[NEH.3.17]]).
+zusatz|Shelemiah@Neh.13.13|=Priester; Nehemia vertraut ihm mit anderen die Vorratskammern an ([[NEH.13.13]]).|=Prieschter; de Nehemia vertraut im mit andere d Vorratschammere aa ([[NEH.13.13]]).
+zusatz|Zadok@Neh.13.13|=Schreiber; Nehemia vertraut ihm mit anderen die Vorratskammern an ([[NEH.13.13]]).|=Schriiber; de Nehemia vertraut im mit andere d Vorratschammere aa ([[NEH.13.13]]).
+zusatz|Pedaiah@Neh.13.13|=Levit; Nehemia vertraut ihm mit anderen die Vorratskammern an ([[NEH.13.13]]).|=Levit; de Nehemia vertraut im mit andere d Vorratschammere aa ([[NEH.13.13]]).
+zusatz|Zechariah@Neh.12.35|=Priester oder Musiker bei der Einweihung der Mauer Jerusalems, Nachkomme Asafs ([[NEH.12.35]]).|=Prieschter oder Musiker bi de Iiweihig vo de Muur vo Jerusalem, Nachkomm vom Asaf ([[NEH.12.35]]).
+zusatz|Ahab@Jer.29.21-|=Tritt unter den Verschleppten in Babylon als Prophet auf. Jeremia nennt es Lüge und kündigt an, dass Nebukadnezzar ihn erschlägt ([[JER.29.21]], [[JER.29.22]]).|=Tritt under de Verschleppte z Babylon als Prophet uuf. De Jeremia seit däm Lugi und chündt aa, dass de Nebukadnezzar en erschlaat ([[JER.29.21]], [[JER.29.22]]).
+zusatz|Zedekiah@Jer.29.21-|=Tritt unter den Verschleppten in Babylon als Prophet auf. Jeremia nennt es Lüge und kündigt an, dass Nebukadnezzar ihn erschlägt ([[JER.29.21]], [[JER.29.22]]).|=Tritt under de Verschleppte z Babylon als Prophet uuf. De Jeremia seit däm Lugi und chündt aa, dass de Nebukadnezzar en erschlaat ([[JER.29.21]], [[JER.29.22]]).
+zusatz|Shallum@Jer.32.7|=Onkel Jeremias; von seinem Sohn kauft Jeremia das Feld in Anatot ([[JER.32.7]]).|=Unggle vom Jeremia; vo sim Sohn chauft de Jeremia s Fäld z Anatot ([[JER.32.7]]).
+zusatz|Jerahmeel@Jer.36.26|=Im Text: «der Sohn des Königs». Soll im Auftrag des Königs Baruch und Jeremia festnehmen ([[JER.36.26]]).|=Im Text: «de Sohn vom Chönig». Sött im Uftrag vom Chönig de Baruch und de Jeremia verhafte ([[JER.36.26]]).
+zusatz|Tabeal@Isa.7.6|=Nur als Vater genannt: Seinen Sohn wollen die Könige von Aram und Israel in Juda zum König machen ([[ISA.7.6]]).|=Nur als Vatter gnännt: Sin Sohn wänd d Chönig vo Aram und Israel z Juda zum Chönig mache ([[ISA.7.6]]).
+zusatz|Simon@Mat.26.6-Luk|=Im Text: «Simon der Aussätzige». In seinem Haus in Betanien salbt eine Frau Jesus ([[MAT.26.6]], [[MRK.14.3]]).|=Im Text: «de Simon, de Uussätzig». I sim Huus z Betanie salbt e Frau Jesus ([[MAT.26.6]], [[MRK.14.3]]).
+zusatz|Jakobus@MAT.27.56|=Im Text: «Jakobus der Kleine». Nach ihm und seinem Bruder Joses heisst seine Mutter Maria, die bei der Kreuzigung zuschaut ([[MAT.27.56]], [[MRK.15.40]]).|=Im Text: «de Jakobus, de Chlii». Nach im und sim Brüeder Joses heisst sini Mueter Maria, wo bi de Chrüüzigig zueluegt ([[MAT.27.56]], [[MRK.15.40]]).
+zusatz|Lysanias@Luk.3.1|=Tetrarch von Abilene zur Zeit, als Johannes der Täufer auftritt ([[LUK.3.1]]).|=Tetrarch vo Abilene zu de Ziit, wo de Johannes de Täufer uftritt ([[LUK.3.1]]).
+zusatz|Manaen@Act.13.1|Mit dem Tetrarchen Herodes aufgewachsen.|Mit em Tetrarch Herodes ufgwachse.
+zusatz|Lucius@Act.13.1-Rom|Aus Kyrene.|Us Kyrene.
+zusatz|Hananiah@Dan.1.6-|Heisst am Hof Schadrach ([[DAN.1.7]]). Betet mit Mischaël und Asarja das goldene Standbild Nebukadnezzars nicht an und überlebt den Feuerofen ([[DAN.3.12]], [[DAN.3.26]]).|Heisst am Hof Schadrach ([[DAN.1.7]]). Bättet mit em Mischaël und em Asarja s goldige Standbild vom Nebukadnezzar nöd aa und überläbt de Füürofe ([[DAN.3.12]], [[DAN.3.26]]).
+zusatz|Mishael@Dan.1.6-|Heisst am Hof Meschach ([[DAN.1.7]]). Betet mit Hananja und Asarja das goldene Standbild Nebukadnezzars nicht an und überlebt den Feuerofen ([[DAN.3.12]], [[DAN.3.26]]).|Heisst am Hof Meschach ([[DAN.1.7]]). Bättet mit em Hananja und em Asarja s goldige Standbild vom Nebukadnezzar nöd aa und überläbt de Füürofe ([[DAN.3.12]], [[DAN.3.26]]).
+zusatz|Azariah@Dan.1.6-|Heisst am Hof Abed-Nego ([[DAN.1.7]]). Betet mit Hananja und Mischaël das goldene Standbild Nebukadnezzars nicht an und überlebt den Feuerofen ([[DAN.3.12]], [[DAN.3.26]]).|Heisst am Hof Abed-Nego ([[DAN.1.7]]). Bättet mit em Hananja und em Mischaël s goldige Standbild vom Nebukadnezzar nöd aa und überläbt de Füürofe ([[DAN.3.12]], [[DAN.3.26]]).
+zusatz|Uriel@2Ch.13.2|Der Vers nennt seine Tochter Michaja, die Mutter König Abijas; in [[2CH.11.20]] heisst sie Maacha, Tochter Absaloms.|De Värs nännt sini Tochter Michaja, d Mueter vom Chönig Abija; i [[2CH.11.20]] heisst si Maacha, Tochter vom Absalom.
+zusatz|Hoshaiah@Jer.42.1-|In [[JER.42.1]] heisst der Sohn Jesanja, in [[JER.43.2]] Asarja.|I [[JER.42.1]] heisst de Sohn Jesanja, i [[JER.43.2]] Asarja.
+zusatz|Zedekiah@1Ch.3.16|Ob er Sohn Jojakims oder Jechonjas ist, lässt der Vers offen ([[1CH.3.16]]).|Öb er Sohn vom Jojakim oder vom Jechonja isch, laat de Värs offe ([[1CH.3.16]]).
+zusatz|Pedaiah@1Ch.3.18-|Die Chronik nennt ihn Vater Serubbabels ([[1CH.3.19]]); sonst heisst Serubbabel Sohn Schealtiëls ([[EZR.3.2]]).|D Chronik nännt en Vatter vom Serubbabel ([[1CH.3.19]]); suscht heisst de Serubbabel Sohn vom Schealtiël ([[EZR.3.2]]).
+zusatz|Timna@Gen.36.12-1Ch|Nebenfrau von Elifas und Mutter Amaleks ([[GEN.36.12]]); [[1CH.1.36]] zählt den Namen unter den Söhnen von Elifas auf.|Näbefrau vom Elifas und Mueter vom Amalek ([[GEN.36.12]]); [[1CH.1.36]] zellt de Name under de Söhn vom Elifas uuf.
+zusatz|Dathan@Num.16.1-Psa|Die Erde verschlingt ihn mit seiner Familie ([[NUM.16.32]]).|D Erde verschluckt en mit sinere Familie ([[NUM.16.32]]).
+zusatz|Abiram@Num.16.1-Psa|Die Erde verschlingt ihn mit seiner Familie ([[NUM.16.32]]).|D Erde verschluckt en mit sinere Familie ([[NUM.16.32]]).
+zusatz|Huppim@1Ch.7.12-|Machir nimmt für ihn und Schuppim eine Frau ([[1CH.7.15]]).|De Machir nimmt für in und de Schuppim e Frau ([[1CH.7.15]]).
+zusatz|Shuppim@1Ch.7.12-|Machir nimmt für ihn und Huppim eine Frau ([[1CH.7.15]]).|De Machir nimmt für in und de Huppim e Frau ([[1CH.7.15]]).
+zusatz|Jeïël@1CH.9.35|Der Text zählt zehn Söhne auf ([[1CH.9.36]], [[1CH.9.37]]).|De Text zellt zäh Söhn uuf ([[1CH.9.36]], [[1CH.9.37]]).
+kein|H0326|«die Ahaschtariter»: eine Sippe
+zusatz|Micaiah@2Ki.22.12-2Ch|In [[2CH.34.20]] heisst der Sohn Abdon.|I [[2CH.34.20]] heisst de Sohn Abdon.
+zusatz|Azariah@Neh.7.7-|In der gleichen Liste steht in [[EZR.2.2]] an seiner Stelle Seraja.|I de gliiche Lischte staat i [[EZR.2.2]] a sinere Stell de Seraja.
+zusatz|Seraiah@Ezr.2.2-Neh|In der gleichen Liste steht in [[NEH.7.7]] an seiner Stelle Asarja.|I de gliiche Lischte staat i [[NEH.7.7]] a sinere Stell de Asarja.

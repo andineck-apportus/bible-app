@@ -7,6 +7,7 @@ import collections
 import copy
 import json
 import pathlib
+import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -76,6 +77,11 @@ faelscht("unbekannte Zeit", lambda F: F[a].update(epoch="steinzeit"), "Epoche st
 faelscht("Mundart", lambda F: F[a]["text"].update(gsw="Er hät zwee Söhn."), "Mundart")
 v = next(k for k, e in E.items() if e["_uid"] == "Haggedolim@Neh.11.14")   # «Sabdiël, der Sohn Haggedolims»: im Amt ist der Sohn
 faelscht("Vater in einer Amtsliste als Beteiligter", lambda F: (F[v]["_rollen"].update({"NEH.11.14": "kopf"}), F[v].update(_uid="ohne Entscheid")), "nur als Vater, Sippe oder Hausherr")
+
+c = erst(lambda e: e["epoch"] == "koenige" and e["father"] and e["father"][0] in E)
+faelscht("Vater lebt nach dem Kind", lambda F: F[F[c]["father"][0]].update(epoch="gemeinden"), "steht in der späteren Zeit")
+g = erst(lambda e: re.match(r"Sohn von [^ ]+ \(\[\[2SA", e["text"]["de"]))
+faelscht("Stelle nennt den Vater nicht", lambda F: F[g]["text"].update(de=re.sub(r"\[\[.*?\]\]", "[[GEN.1.1]]", F[g]["text"]["de"], count=1)), "[[GEN.1.1]] nennt")
 
 # Die Gegenprobe meldet genau die zwei Verwechslungen, mit denen sie begonnen hat
 ok("Gegenprobe ohne Fehler", not (f := ab.pruefe()[0]), f[:3])
