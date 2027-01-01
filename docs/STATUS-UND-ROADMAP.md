@@ -21,6 +21,19 @@ Offen, zum Entscheid für Andi Neck:
 - **Zwei Verse, die man falsch verstehen kann,** beim Gegenlesen aufgefallen, schon älter: [[2KI.18.32]] «Und ir läbed und sterbed nöd» (gemeint: ihr werdet leben und nicht sterben) und [[JER.51.48]] «chömed d Verwüeschter über s» (gemeint ist Babylon).
 - **Strittige Stellen in Rut und Jona:** noch nicht nachgeführt (Obadja seit v1.76); sie kommen zusammen mit der Überarbeitung des Texts. Dazu gehört [[RUT.3.15]] «er ging»: Der Entscheid sagt noch, «sie ging» sei in den Daten nicht erfasst; inzwischen liegen der UBS-Bericht (`HOTTP-RUT:00973`) und die Vulgata mit «sie ging» vor.
 
+### Lücken in Matthäus, Markus und Lukas (v1.83, 2027-01-01)
+Beim Überführen von Matthäus und im Probelauf zu Markus und Lukas gefunden; der Lesetext ist nicht betroffen. Jeder Auftrag «Mundart neu fassen» schliesst die Lücken seines Buchs. Der hochdeutsche Lesetext bleibt dabei Zeichen für Zeichen gleich; die neue Fassung bekommt einen eigenen Grund (`BIBLE_REVISION_REASON_DE`).
+
+| Auftrag | Wortzuordnung fehlt | Befolgte Lesarten fehlen in `follows_readings` | Wortzuordnung fehlerhaft (nur Mundart) |
+|---|---|---|---|
+| MAT | [[MAT.6.5-MAT.6.8]], [[MAT.6.14-MAT.6.15]], beide Sprachen | – | – |
+| MRK | [[MRK.3.20-MRK.3.21]], [[MRK.3.31-MRK.3.35]], nur Hochdeutsch | [[MRK.3.20-MRK.3.21]] (3) und [[MRK.3.31-MRK.3.35]] (13), nur Hochdeutsch; [[MRK.7.21]] (1), beide Sprachen | [[MRK.8.17]] |
+| LUK | [[LUK.11.1]], beide Sprachen | [[LUK.24.40]], [[LUK.24.51]], [[LUK.24.52]] (je 1), beide Sprachen | [[LUK.19.30]], [[LUK.24.41]] |
+
+- **Wortzuordnung ergänzen:** In `<KKK>.json` unter `datensaetze` je Lücke einen eigenen Eintrag bei `zuordnungen` anlegen; die bestehenden IDs behalten ihren Bereich. Danach in `<KKK>.de.json` die Wörter dieser Verse auszeichnen.
+- **Befolgte Lesarten** ergänzt `buch_text.py` beim ersten Schreiben von selbst; `ueberfuehren.py <BUCH>` zeigt sie vorher an.
+- **Die Werkzeuge der Vertiefung** (`markus_study_*`, `lukas_study_*`) vor dem ersten Lauf im Trockenlauf mit dem Bestand vergleichen: Bei Matthäus hätten sie 24 Mundarttexte auf ältere Formen zurückgesetzt.
+
 ### Aus der Probe mit Philipper und Obadja (v1.76, 2027-01-01)
 Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Ergebnis, Vergleich und Aufwand stehen in der [Mundartprobe](MUNDARTPROBE-2027-01.md). Muttersprachlich nicht geprüft. Offen für Andi Neck:
 - **Ob die übrigen Bücher folgen,** und in welcher Reihenfolge.
