@@ -146,7 +146,7 @@ REFLECTIONS = [
      "question_de": "Rut sollte warten, bis Boas ihr sagt, was sie tun soll – stattdessen sagt sie es ihm. Warum?",
      "note_de": "Noomi hatte gesagt: «Er wird dir sagen, was du tun sollst» ([[RUT.3.4]]); Rut aber bittet: «Breite den Zipfel deines Gewandes über deine Dienerin aus» ([[RUT.3.9]]).",
      "gsw": {"question_de": "D Rut hett söle warte, bis de Boas ire seit, was si söll tue. Statt däm seit si s ihm. Wieso?",
-             "note_de": "D Noomi hät gseit: «Er seit dir dänn, was du söllsch tue» ([[RUT.3.4]]); d Rut aber bittet: «Breit de Zipfel vo dim Gwand über dini Dieneri uus» ([[RUT.3.9]])."}},
+             "note_de": "D Noomi hät gseit: «Er seit dir dänn, was du söllsch tue» ([[RUT.3.4]]); aber d Rut bittet: «Breit de Zipfel vo dim Gwand über dini Dieneri uus» ([[RUT.3.9]])."}},
     {"id": "REFL-RUT-0025", "subject": "TU-RUT-003-006-015", "order": 2,
      "question_de": "Warum überlässt Boas dem näheren Löser den Vortritt, statt einfach zuzugreifen?",
      "note_de": "Boas schwört, Rut zu lösen, falls der nähere Löser nicht will ([[RUT.3.12-RUT.3.13]]).",
