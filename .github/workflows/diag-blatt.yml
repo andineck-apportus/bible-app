@@ -8,12 +8,16 @@ permissions:
 jobs:
   diag:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     strategy:
       fail-fast: false
       matrix:
-        art: [zeit, ohne]
-        nr: [1, 2]
+        include:
+          - {teil: 1/4, mal: 4}
+          - {teil: 2/4, mal: 6}
+          - {teil: 3/4, mal: 8, nr: a}
+          - {teil: 3/4, mal: 8, nr: b}
+          - {teil: 4/4, mal: 5}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -26,4 +30,7 @@ jobs:
       - run: |
           npm install --no-save --no-audit --no-fund playwright
           npx playwright install --with-deps chromium
-      - run: for i in 1 2 3 4; do echo "=== ${{ matrix.art }} Durchgang $i"; node scripts/diag_${{ matrix.art }}.cjs 3/4 || true; done
+      - run: |
+          rot=0
+          for i in $(seq ${{ matrix.mal }}); do echo "=== Teil ${{ matrix.teil }} Durchgang $i"; node scripts/test_app.cjs ${{ matrix.teil }} || rot=$((rot+1)); done
+          echo "ERGEBNIS Teil ${{ matrix.teil }}: $rot von ${{ matrix.mal }} rot"; [ $rot = 0 ]
