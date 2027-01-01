@@ -503,6 +503,9 @@ def stelle_satz(e, D, s):
     if "{sippe}" in text:
         x = sippe(D, e, verse[0], s) if rolle == "kopf" else ""
         text = f"{gross(x[2:])}, {klein(text[7:])}" if x and text[0] == "{" else text.replace("{sippe}", x and " " + x[2:])
+    if "{haus}" in text:   # «von Esra: Meschullam»: er ist das Oberhaupt der Sippe Esra
+        x = re.search({"de": rf"[vV]on ([\wäöüëï-]+): {re.escape(e['name'])}", "gsw": rf"[vV]om ([\wäöüëï-]+): (?:de )?{re.escape(e['name'])}"}[s], D.text[s].get(verse[0], ""))
+        text = text.replace("{haus}", x and {"de": f", für die Sippe {x[1]}", "gsw": f", für d Sippe {x[1]}"}[s] or "")
     for v in re.findall(r"[{][+]([A-Z0-9.]+)[}]", text):   # die Stelle, an der es steht, neben der Liste der Namen
         verse, text = [*verse[:1], v], text.replace(f"{{+{v}}}", "")
     if rolle == "ahne" and f[1] == "alle" and ERZAEHLT.match(f[3]):   # «Genannt in der Geschichte von …»: er tritt dort nicht auf
@@ -565,16 +568,54 @@ def teilsatz(D, e, ref, s, ganz=False):
     return "?"
 
 
+AMT = r"(?:Oberhaupt|Oberhäupter|Oberste|Krieger|Anführer|Vorsteher|Aufseher|Verwalter|Fürsten)"
+
+
+def amt(D, e, schon):
+    """Die Stelle, wenn der Vers ein Amt nennt, das der Eintrag nicht sagt, und es ihm gilt: als Beisatz («Eljada, ein tüchtiger Krieger»), vor dem Namen
+    («das Oberhaupt Lotan») oder für die ganze Reihe («Michael, Obadja, Joël und Jischija, zusammen fünf Oberhäupter»)"""
+    for r in e["refs"]:
+        if e["_rollen"].get(r, "kopf") != "kopf" or r in e["_volk"]:
+            continue
+        x = teilsatz(D, e, r, "de")
+        n = rf"(?<![\wäöü]){re.escape(next((o['name'] for o in e['other'] if r in o['refs']), e['name']))}(?![\wäöü])"
+        m = re.search(rf"{n}(?:, (?:der|des|dem) Sohn[^,:;]*)*, (?:das|ein|der|des|den|dem) (?:[a-zäöü]+ )*({AMT})|(?:das|als|war) ({AMT}) (?:war )?{n}|{n} war das ({AMT})|"
+                      rf"(?<!Söhne ){n}[^:;]*(?:, zusammen \w+,? |, das waren seine Söhne, |, |, den |, Männer, die tüchtige )({AMT})|({AMT})[^:;]*: (?:[^:;]* )?{n}", x)
+        if m and len(x) <= 240 and teilsatz(D, e, r, "gsw") != "?":
+            w = next(g for g in m.groups() if g)[:6].lower()
+            if w.replace("ä", "a") not in schon.lower().replace("ä", "a"):
+                return r
+    return None
+
+
+def vater_anders(D, e, K, s, schon):
+    """Heisst der Vater an einer Stelle, die den Sohn nennt, anders als im Eintrag, sagt es der Eintrag: «In [[GEN.36.26]] heisst der Vater Dischan»"""
+    aus = []
+    for i, _ in [x for x in (e["father"], e["mother"]) if x]:
+        k, L = K[i], []
+        haupt = [r for r in k["_alle"] if not any(r in o["refs"] for o in k.get("other", []))]
+        for name_, orte in [(kurzname(k["name"]), haupt), *((o["name"], o["refs"]) for o in k.get("other", []))]:
+            R = [r for r in e["refs"] if (p := nahe([r], set(k["_alle"]))) and p[1] in orte]
+            if R and " " not in name_ and not re.search(rf"(?<![\wäöü]){re.escape(name_)}(?![\wäöü])", schon) and (not aehnlich(name_, k["name"]) or {name_, k["name"]} == {"Dischan", "Dischon"}):
+                L.append((R[0], name_))
+        w = k["gender"] == "w"
+        if L:
+            aus.append({"de": f"In [[{L[0][0]}]] heisst {'die Mutter' if w else 'der Vater'} {L[0][1]}" + "".join(f", in [[{r}]] {n}" for r, n in L[1:]) + ".",
+                        "gsw": f"I [[{L[0][0]}]] heisst {'d Mueter' if w else 'de Vatter'} {L[0][1]}" + "".join(f", i [[{r}]] {n}" for r, n in L[1:]) + "."}[s])
+    return aus
+
+
 def ortsvater(D, e, K, s):
     """«Salma, der Vater von Betlehem»: In den Stammbäumen der Chronik heisst das wohl Gründer oder Oberhaupt des Ortes."""
     kinder = {x for i, _ in e["children"] for x in (K[i]["name"], *(o["name"] for o in K[i].get("other", [])))}
     for r in e["refs"]:
         n = re.escape(e["name"])
-        m = re.search(rf"(?<![\wäöü]){n}(?:,| war) (?:der|den|dem) Vater ((?:von |des |der )[^,.;:–]+)|[dD]er Vater (von [\w-]+), {n}", D.text["de"].get(r, "")) if r.startswith("1CH.") else None
-        g = re.search(rf"(?<![\wäöü]){n}(?:,| isch) (?:de|em) Vatter ((?:vo |vom |vo de )[^,.;:–]+?)(?: gsii)?(?=[,.;:–])|[dD]e Vatter (vo [\w-]+), (?:de )?{n}", D.text["gsw"].get(r, "")) if m else None
-        if m and not any(x in (m[1] or m[2]) for x in kinder):
-            x = {"de": m[1] or m[2], "gsw": g and (g[1] or g[2])}[s]
-            return x and {"de": f"Im Text: «der Vater {x}» ([[{r}]]); gemeint ist wohl der Gründer oder das Oberhaupt des Ortes.",
+        t, g = D.text["de"].get(r, "") if r.startswith("1CH.") else "", D.text["gsw"].get(r, "")
+        m = re.search(rf"(?<![\wäöü]){n}(?:, sein Erstgeborener – das war|,| war) (?:der|den|dem) Vater ((?:von |des |der )[^,.;:–]+)", t) or re.search(rf"(?<!, )[dD]er Vater (von [\w-]+), {n}", t)
+        if m and not any(x in m[1] for x in kinder):
+            h = re.search(rf"(?<![\wäöü]){n}(?:, sin Erschtgeborene – das isch|(?: worde| überchoo)?,| isch) (?:de|em) Vatter ((?:vo |vom |vo de )[^,.;:–]+?)(?: gsii)?(?= –|[,.;:–])", g) or re.search(rf"[dD]e Vatter (vo [\w-]+), (?:de )?{n}", g)
+            x = {"de": m, "gsw": h}[s][1].strip()
+            return {"de": f"Im Text: «der Vater {x}» ([[{r}]]); gemeint ist wohl der Gründer oder das Oberhaupt des Ortes.",
                           "gsw": f"Im Text: «de Vatter {x}» ([[{r}]]); gmeint isch wohl de Gründer oder s Oberhaupt vom Ort."}[s]
     return ""
 
@@ -622,6 +663,11 @@ def text(e, D, K, s):
         x, r = wendung(D, e, s)
         if x and not re.search(rf"(?<![\wäöü]){re.escape(wendung(D, e, 'de')[0].split()[-1])}(?![\wäöü])", de):
             L.append(f"Im Text: «{x}»" + (f" ([[{r}]])." if r not in verse else "."))
+    if s == "de":   # welcher Vers das Amt nennt, entscheidet der hochdeutsche Text für beide Sprachen
+        e["_amt"] = None if z or "Im Text: «" in " ".join(L) else amt(D, e, " ".join(L))
+    if e["_amt"]:
+        x = teilsatz(D, e, e["_amt"], s), e["_amt"]
+        L.append(f"Im Text: «{x[0]}»" + (f" ([[{x[1]}]])." if x[1] not in verse or len(verse) > 1 else "."))
     e["_gesagt"] = [r for r in e["refs"] if f"[[{r}]]" in " ".join(L)]
     if x := weitere(D, e, s):
         L.append(x)
@@ -641,6 +687,7 @@ def text(e, D, K, s):
         w = e["gender"] == "w"
         x = reihe([("" if s == "de" else "d " if w else "de ") + f"{o['name']} ({marken(o['refs'][:2])})" for o in wohl], "und")
         L.append({"de": f"Wohl {'dieselbe' if w else 'derselbe'} wie {x}.", "gsw": f"Wohl {'di gliich wie' if w else 'de gliich wie'} {x}."}[s])
+    L += vater_anders(D, e, K, s, L[0])
     for n, r in e["_anders"]:
         L.append({"de": f"In [[{r}]] steht {n} als {'ihr' if e['gender'] == 'w' else 'sein'} Vater.", "gsw": f"I [[{r}]] staat de {n} als {'ire' if e['gender'] == 'w' else 'sin'} Vatter."}[s])
     if e["_volk"]:
@@ -662,8 +709,9 @@ def text(e, D, K, s):
                   "gsw": f"Öb {er} {'di gliich' if e['gender'] == 'w' else 'de gliich'} isch wie {b}, seit de Text nöd."}[s])
     if e.get("_weit"):
         a, b = e["_weit"]
-        L.append({"de": f"Zwischen [[{a}]] und [[{b}]] liegen nach üblicher Datierung rund achtzig Jahre: Gemeint ist wohl eine Sippe, oder zwei Menschen heissen gleich.",
-                  "gsw": f"Zwüsched [[{a}]] und [[{b}]] liged nach üblicher Datierig öppe achzg Jahr: Gmeint isch wohl e Sippe, oder zwei Mänsche heissed gliich."}[s])
+        jahre = {"de": ("achtzig", "neunzig"), "gsw": ("achzg", "nüünzg")}[s][b.startswith("NEH")]   # 538 v. Chr. bis Esra 458 oder Nehemia 445
+        L.append({"de": f"Zwischen [[{a}]] und [[{b}]] liegen nach üblicher Datierung rund {jahre} Jahre: Gemeint ist wohl eine Sippe, oder zwei Menschen heissen gleich.",
+                  "gsw": f"Zwüsche [[{a}]] und [[{b}]] liged nach üblicher Datierig öppe {jahre} Jahr: Gmeint isch wohl e Sippe, oder zwei Mänsche heissed gliich."}[s])
     elif e.get("identity") == "inferred":
         rest = e.get("_erschlossen") or [r for r in e["refs"] if f"[[{r}]]" not in " ".join(L)]
         if 0 < len(rest) < 4:
@@ -884,7 +932,7 @@ def liste(D):
                 E[k]["title"] = {s: zahl[s][i] for s in zahl}
                 mal = len(L) - 2
                 E[k]["text"]["de"] += f" Der Name steht dort {['zweimal', 'dreimal'][mal]}, für verschiedene Menschen."
-                E[k]["text"]["gsw"] += f" De Name staat deet {['zweimal', 'drüümal'][mal]}, für verschideni Mänsche."
+                E[k]["text"]["gsw"] += f" De Name staat deet {['zweimal', 'drümal'][mal]}, für verschideni Mänsche."
     return E, K, fehler, unsicher, eltern, rolle
 
 
@@ -1034,7 +1082,7 @@ def abdeckung(D, E):
             if not w or any(w[-1].rstrip("’s") == x.rstrip("s") for x in heisst[r]):
                 continue
             wer = {u for x, u in dort[r] if x == b}
-            if wer and wer <= set(D.eigen) or not wer and (r, b) in gruppe or any(p in unsere[r] for _, p in D.Z.kennung.get(c, [])):
+            if wer and wer <= set(D.eigen) or not wer and (r, b) in gruppe and not re.search(rf"[Ss]öhne (?:von )?(?!Israels)[\wäöüëï-]+ waren [^.:;]*{w[-1]}", D.text["de"].get(r, "")) or any(p in unsere[r] for _, p in D.Z.kennung.get(c, [])):
                 continue
             if k := next((k for k in ((c, ""), (c, r)) if k in D.kein), None):
                 gebraucht.add(k)
@@ -1142,6 +1190,10 @@ def pruefe(D, E, K):
         for t in (e["text"]["gsw"], e["title"]["gsw"]):
             fehler += [f"{k}: Mundart «{a}» → «{c}»" for a, _, c in mundart.pruefe(re.sub(r"\[\[.*?\]\]", "", t))]
 
+    for k, e in E.items():
+        a, b = ([re.findall(r"\[\[.*?\]\]", re.sub(r"«.*?»", "", e["text"][s])) for s in ("de", "gsw")], [e["text"][s].count("Im Text: «") for s in ("de", "gsw")])
+        if a[0] != a[1] or b[0] != b[1]:
+            fehler.append(f"{k}: Hochdeutsch und Mundart sagen nicht dasselbe: {e['text']['de']} | {e['text']['gsw']}")
     fehler += abdeckung(D, E) + gleiche_reihe(D, E, K) + nur_vater(D, E) + zeitfolge(E, D) + belegt(D, E)
 
     def ahnen(k, weg):
