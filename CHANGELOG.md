@@ -2,7 +2,7 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
-## v1.85 — 2027-01-01 — Titus, 2. und 3. Johannes, Jona und Rut auf Züritüütsch neu gefasst
+## v1.86 — 2027-01-01 — Titus, 2. und 3. Johannes, Jona und Rut auf Züritüütsch neu gefasst
 
 - **Fünf Bücher neu aus dem Urtext** nach der Regel «Lesefluss zuerst» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4; Auftrag Andi Neck 2027-01-01): 204 von 206 Versen lauten anders. Zum Beispiel [[JON.4.7]] «hät Gott en Wurm la choo» statt «en Wurm bstellt», [[RUT.1.17]] «JHWH söll mich schwär strafe, wänn mich öppis anders vo dir trännt als de Tod!» statt «So söll JHWH mit mir mache, und no meh».
 - **Der hochdeutsche Lesetext bleibt Zeichen für Zeichen gleich.** Neu sind dort die 18 strittigen Stellen aus Jona und Rut mit Bewertung beim Vers; keine verlangt einen anderen Text. Berichtigt sind Angaben zu Handschriften bei [[TIT.2.7]], [[2JN.1.8]] und in Rut.
@@ -12,6 +12,10 @@
 - **Formen nach dem Entscheid von Andi Neck (v1.84)** stehen in diesen fünf Büchern und in Philipper und Obadja, samt Zitaten und Erklärtexten. Zum Beispiel [[OBA.1.1]] «Was de Obadja gseh hät», [[OBA.1.7]] «Dini Fründe händ dich tüüscht», [[JON.3.5]] «händ Truurgwänder aagleit», [[RUT.3.6]] «uf de Dröschplatz abegange» und unbetontes `mer`.
 - **Neue Prüfung:** `buch_text.py` und der Validator melden die eindeutigen dieser Formen in neu gefassten Kapiteln als Fehler; `python3 scripts/mundart.py --neufassung <BUCH>` zeigt auch die Stellen, die man im Satz ansehen muss.
 - **Werkzeuge:** Sieben Hintergrundnotizen anderer Bücher hätte ein Lauf auf alte Formen zurückgesetzt; `hintergrund_buecher.py` ist an den Bestand angeglichen. Aufwand in [UEBERSETZEN.md](docs/UEBERSETZEN.md), offene Formen in [STATUS-UND-ROADMAP.md](docs/STATUS-UND-ROADMAP.md).
+
+## v1.85 — 2027-01-01 — Logo auf dem Startbildschirm
+
+- **Level Bible auf dem Startbildschirm zeigt jetzt das Logo, auch auf dem iPhone.** Das Logo gab es nur als SVG; dazu kommen PNG-Dateien für iPhone und Android, erzeugt aus `app/lesefluss/zeichen.svg`. Am Logo selbst ändert sich nichts. Auf echten Geräten nicht geprüft.
 
 ## v1.84 — 2027-01-01 — Mundart: Formen und Wendungen für die Neufassung entschieden
 

@@ -31,10 +31,13 @@ Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Erg
 - **Regelverstoss in drei Versen anderer Bücher:** `verdrähti`, `verdrähed`, `umdrähe` mit Dehnungs-h statt «verdrääiti» ([[DEU.32.5]]), «verdrääed» ([[PSA.56.5]]), «umdrääie» ([[DEU.23.13]]). `scripts/mundart.py` findet sie noch nicht.
 - **Hochdeutsch:** «so dass» neben «sodass» (28 : 211 im Bibeltext; «so dass» auch in [[OBA.1.9]]); רָעָה heisst in [[OBA.1.13]] «Unglück», sonst oft «Unheil».
 
-### Aus der ersten Etappe: Titus, 2. und 3. Johannes, Jona, Rut (v1.85, 2027-01-01)
+### Aus der ersten Etappe: Titus, 2. und 3. Johannes, Jona, Rut (v1.86, 2027-01-01)
 Die fünf Bücher sind auf Züritüütsch neu gefasst, die strittigen Stellen in Rut und Jona in beiden Sprachen beurteilt. Muttersprachlich und fachlich nicht geprüft. Offen für Andi Neck:
 - **Mundart, nach der Regel «die häufigere Form gilt» angewendet,** aber noch nicht einzeln im Regelwerk: `Värs` (87) statt «Vers» (33), `dergäge` (59) statt «degäge» (31), `Schueh` (20) statt «Schue» (16), `ärnscht` (14) statt «ernscht» (8), `vo de Bärge` (45) statt «vo de Bärg» (12).
 - **Mundart, noch zu entscheiden:** `zweimal` ist festgelegt, im Bestand steht sonst aber meist «sächs Mal» (25) statt «sächsmal» (5); dazu `Seelüüt` oder `Matrose` (40 : 34), `Lehrerzählig` oder `Lehrverzellig`, `missgönne` oder `vergönne`.
+- **Mundart, beim Angleichen aufgefallen:**
+  - «Fründ» oder «Fründe» in der Mehrzahl: [[OBA.1.7]] hat nach dem Entscheid «Dini Fründe», [[3JN.1.14]] «d Fründ». Im Bestand steht meist «d Fründ» (132 : 7).
+  - `däm, wo` gilt hier gleich wie `das, wo` ([[TIT.2.1]]). Ausgenommen ist die Aufzählung in [[PHP.4.8]] («was wahr isch und was …»); auch `alles, was` bleibt.
 - **«Dröschplatz»** ([[RUT.3.2]], [[RUT.3.3]], [[RUT.3.6]], [[RUT.3.14]]) ist ein Vorschlag der leitenden Sitzung; ein anderes Wort lässt sich an diesen vier Versen und 15 Stellen in Erklärtexten leicht einsetzen.
 - **Gleicher Urtext, gleicher Wortlaut in mehreren Büchern,** zuerst festzulegen:
   - Schwurformel «So söll JHWH mit mir mache, und no meh»: in [[RUT.1.17]] jetzt nach dem Sinn. Ebenso in [[1SA.3.17]], [[1SA.14.44]], [[1SA.25.22]], [[2SA.3.9]], [[1KI.2.23]], [[1KI.19.2]], [[2KI.6.31]]?
