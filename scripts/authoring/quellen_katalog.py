@@ -31,7 +31,7 @@ NEU_1227 = ("SRC-UBS-HOTTP", "SRC-UBS-REALIA", "SRC-STEP-TIPNR", "SRC-ACAI", "SR
             "SRC-PLEIADES", "SRC-AED", "SRC-JOSEPHUS-DE", "SRC-GRESSMANN-AOT", "SRC-IIP", "SRC-ATIQOT", "SRC-ACCORD-CHRONOLOGY",
             "SRC-WIBILEX")
 # Einträge, deren Angaben später geprüft bzw. geändert wurden (Prüfdatum je Eintrag; die übrigen behalten DATE)
-CHECKED = {"SRC-THIELE": "2027-01-01", **{k: "2026-12-27" for k in ("SRC-IGNTP", "SRC-LSJ", "SRC-ABBOTT-SMITH", "SRC-BDB", "SRC-VULGATA-CLEMENTINA", "SRC-COPTIC-SCRIPTORIUM", "SRC-CROSSWIRE-COPSAHHORNER", "SRC-CROSSWIRE-COPSAHBIBLE2", "SRC-SAMARITAN", "SRC-ETCBC-PESHITTA", "SRC-ANE-TEXTS", "SRC-PERSEUS", "SRC-PAPYRI-INFO", "SRC-OFFENE-BIBEL", "SRC-SEFARIA", *NEU_1227, "SRC-SWETE", "SRC-SWETE-MORPHEUS", "SRC-OTA-1101", "SRC-CATSS")}, "SRC-NATURAL-EARTH": "2026-12-26", "SRC-TWEMOJI": "2026-12-26", "SRC-OPENBIBLE-GEO": "2026-12-26", **{k: "2026-10-14" for k in ("SRC-SDBH", "SRC-STEP-TAHOT", "SRC-STEP-TBESH", "SRC-UBS-DBH", "SRC-STEP-TAGNT",
+CHECKED = {**{k: "2027-01-01" for k in ("SRC-THIELE", "SRC-NTVMR", "SRC-ALEPPO-MIQRA", "SRC-IGNTP-PAULUS")}, **{k: "2026-12-27" for k in ("SRC-IGNTP", "SRC-LSJ", "SRC-ABBOTT-SMITH", "SRC-BDB", "SRC-VULGATA-CLEMENTINA", "SRC-COPTIC-SCRIPTORIUM", "SRC-CROSSWIRE-COPSAHHORNER", "SRC-CROSSWIRE-COPSAHBIBLE2", "SRC-SAMARITAN", "SRC-ETCBC-PESHITTA", "SRC-ANE-TEXTS", "SRC-PERSEUS", "SRC-PAPYRI-INFO", "SRC-OFFENE-BIBEL", "SRC-SEFARIA", *NEU_1227, "SRC-SWETE", "SRC-SWETE-MORPHEUS", "SRC-OTA-1101", "SRC-CATSS")}, "SRC-NATURAL-EARTH": "2026-12-26", "SRC-TWEMOJI": "2026-12-26", "SRC-OPENBIBLE-GEO": "2026-12-26", **{k: "2026-10-14" for k in ("SRC-SDBH", "SRC-STEP-TAHOT", "SRC-STEP-TBESH", "SRC-UBS-DBH", "SRC-STEP-TAGNT",
                                      "SRC-MARBLE", "SRC-STEP-TBESG", "SRC-UBS-DGNT")}}
 AUTH = "Katalogangaben KI-Entwurf (Claude) vom 2026-10-13 nach docs/QUELLEN.md; Lizenzen vor jedem Import erneut prüfen."
 
@@ -60,9 +60,9 @@ C = [
  ("SRC-LENINGRAD-PHOTOS", "Codex Leningradensis, Farbfotos", "at", "manuscripts", "free", "PD?", "not_used", [], [],
   "https://archive.org/details/Leningrad_Codex_Color_Images",
   "Für einen Abgleich am Faksimile; Haltung des Fotografen ungeprüft, deshalb noch nicht eingebunden."),
- ("SRC-ALEPPO-MIQRA", "Aleppo-Codex (Miqra al pi ha-Masora)", "at", "manuscripts", "sa", "BY-SA", "not_used", [], [],
-  "https://github.com/Sefaria/Sefaria-Export",
-  "Älterer Mustercodex, aber ohne den grössten Teil der Tora. Als Vergleich zum WLC vorgesehen, sobald eine Lesarten-Ansicht für das AT steht."),
+ ("SRC-ALEPPO-MIQRA", "Miqra al pi ha-Masora (Edition auf Grundlage des Aleppo-Codex)", "at", "editions", "sa", "BY-SA", "not_used", [], [],
+  "https://github.com/bdenckla/MAM-basics",
+  "Heutige Edition, keine Abschrift des Codex: Wo der Aleppo-Codex fehlt, folgt sie dem Codex Leningradensis und weiteren Handschriften. In Josua, Jesaja und Psalmen fast nur andere Schreibweisen (geprüft 2027-01-01); als Text nicht übernommen."),
  ("SRC-QUMRAN-IMAGES", "Qumran-Rollen, Bilder (Leon Levy Library)", "at", "manuscripts", "ask", "Anfrage", "not_used", [], [],
   "https://www.deadseascrolls.org.il/terms", "Bilder nur mit schriftlicher Erlaubnis der Israel Antiquities Authority."),
  ("SRC-ETCBC-DSS", "Texte vom Toten Meer, ETCBC dss (Abegg)", "at", "manuscripts", "nc", "BY-NC", "used",
@@ -121,7 +121,10 @@ C = [
   ["https://github.com/Center-for-New-Testament-Restoration/transcriptions"], None,
   "Handschriften bis 400 n. Chr. und Ausgabentexte; maschinelle Zuordnung zu den Lesarten."),
  ("SRC-NTVMR", None, "nt", "manuscripts", "free", "BY", "cited", [], ["https://ntvmr.uni-muenster.de/"], None,
-  "Katalog und Verweise (Handschriftennummern). Die Daten-API ist noch nicht angebunden; sie würde viel mehr Handschriften erschliessen als CNTR."),
+  "Katalog und Verweise (Handschriftennummern). CC BY 4.0 für die Transkriptionen ist nur aus Fachartikeln belegt; automatische Abrufe der Schnittstelle untersagt die Website ohne Absprache. Anfrage an das INTF vorgesehen."),
+ ("SRC-IGNTP-PAULUS", "IGNTP-Transkriptionen der Paulusbriefe (Römer, Galater, Epheser)", "nt", "manuscripts", "free", "BY", "not_used", [], [],
+  "https://edata.bham.ac.uk/1111/",
+  "Abschriften griechischer Handschriften: Römer 166, Galater 226, Epheser 163 (edata.bham.ac.uk/1111, /1107, /1109). Lizenz am Ort gelesen am 2027-01-01. Empfohlen, sobald die App viele Handschriften zeigen kann."),
  ("SRC-IGNTP", "IGNTP-Transkriptionen", "nt", "manuscripts", "free", "BY", "used",
   ["data/witness-texts-igntp/IGNTP-*.json"], ["https://itseeweb.cal.bham.ac.uk/iohannes/download.html"],
   "https://itseeweb.cal.bham.ac.uk/iohannes/download.html",

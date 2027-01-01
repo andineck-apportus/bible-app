@@ -1,6 +1,6 @@
 # Anfragen an Rechteinhaber
 
-Stand 13. Oktober 2026. Gehört zum Quellenkatalog (`data/sources/`, Quellenkarte `app/quellenkarte/index.html`). Hier stehen die Quellen der Klasse «auf Anfrage», bei denen sich eine Anfrage lohnt, mit Kontakt und Entwurf. Gesendete Anfragen und Antworten bitte unten im Protokoll eintragen; eine Zusage wird erst nach schriftlicher Bestätigung im Katalog als Recht vermerkt.
+Stand 1. Januar 2027 (Entwürfe 1, 2 und 8 nach Abschluss der Übersetzung und der [Quellenprüfung](QUELLENPRUEFUNG-2027-01.md) angepasst; übrige Stand 13. Oktober 2026). Gehört zum Quellenkatalog (`data/sources/`, Quellenkarte `app/quellenkarte/index.html`). Hier stehen die Quellen der Klasse «auf Anfrage», bei denen sich eine Anfrage lohnt, mit Kontakt und Entwurf. Gesendete Anfragen und Antworten bitte unten im Protokoll eintragen; eine Zusage wird erst nach schriftlicher Bestätigung im Katalog als Recht vermerkt.
 
 ## «Anfrage» und «Erlaubnis»: kein Unterschied
 
@@ -57,33 +57,40 @@ Platzhalter: `[Adresse]` (Postadresse des Vereins; steht bewusst nicht in diesem
 >
 > Sehr geehrte Frau Raiser
 >
-> Der gemeinnützige Verein Christliche Lebensschulung CLS entwickelt eine frei zugängliche Studien-App, die die Bibel aus dem Urtext erschliesst: eigene Übersetzungen aus dem Hebräischen und Griechischen mit Wortzuordnung, Lesarten mit Bewertung ihrer Gesichertheit und Hintergrund zur Entstehung. Ziel ist, die Bibel für das Studium verständlicher zu machen; das Projekt ist gemeinnützig und verfolgt keinen Erwerbszweck. Eine Vorschau: https://levelbible.pages.dev/.
+> Der gemeinnützige Verein Christliche Lebensschulung CLS gibt die frei zugängliche Studien-App Level Bible heraus: https://levelbible.pages.dev/. Sie enthält die ganze Bibel in zwei eigenen Übersetzungen, Hochdeutsch und Zürichdeutsch, beide direkt aus dem Hebräischen, Aramäischen und Griechischen, mit Zuordnung jedes Worts zum Grundtext. Die Übersetzungen sind als Entwurf gekennzeichnet und fachlich noch nicht geprüft. Das Projekt verfolgt keinen Erwerbszweck.
 >
-> Wir verwenden bisher nur offen lizenzierte Daten (SBLGNT mit Apparat, Westminster Leningrad Codex, MACULA). Die grösste Lücke ist ein kuratierter textkritischer Apparat. Wir fragen deshalb an, ob und zu welchen Bedingungen wir folgende Daten in der App verwenden dürfen:
+> Wir verwenden bisher nur frei lizenzierte Daten (SBLGNT mit Apparat, Westminster Leningrad Codex, MACULA). Die grösste Lücke ist ein wissenschaftlicher textkritischer Apparat. Wir fragen deshalb an, ob und zu welchen Bedingungen wir folgende Daten in der App verwenden dürfen, am liebsten in maschinenlesbarer Form:
 >
-> 1. Apparat des Novum Testamentum Graece (NA28) in maschinenlesbarer Form, zunächst für einzelne Bücher (Markus, Philipper, Titus);
-> 2. Apparat der Biblia Hebraica Stuttgartensia für einzelne Bücher (Rut, Obadja);
-> 3. Text des Rahlfs-Hanhart als Vergleich zum hebräischen Text.
+> 1. den Apparat des Novum Testamentum Graece (NA28);
+> 2. den Apparat der Biblia Hebraica Stuttgartensia;
+> 3. den Text der Septuaginta nach Rahlfs-Hanhart als Vergleich zum hebräischen Text.
 >
-> Die Daten würden getrennt von unseren frei lizenzierten Inhalten gespeichert, mit vollständiger Quellenangabe angezeigt und nicht an Dritte weitergegeben. Gerne beschreiben wir Umfang und technische Umsetzung genauer.
+> Unser Ziel ist die ganze Bibel. Ist das nicht möglich, hilft uns auch ein Anfang mit einzelnen Büchern, zum Beispiel Markus, Römer, Jesaja und den Psalmen.
+>
+> Die App würde die Angaben beim jeweiligen Vers mit vollständiger Quellenangabe zeigen. Wir würden sie getrennt von unseren frei lizenzierten Inhalten speichern und nicht in unseren öffentlichen Datenbestand aufnehmen. Gerne beschreiben wir Umfang und technische Umsetzung genauer.
 >
 > Freundliche Grüsse
 > Andi Neck, Christliche Lebensschulung CLS, [Adresse]
 
 ### 2. INTF Münster (Deutsch)
 
-> **Betreff:** Anfrage: Nutzung der ECM-Daten (Markus, Apostelgeschichte) und der NTVMR-Schnittstelle in einer gemeinnützigen Studien-App
+> **Betreff:** Anfrage: Transkriptionen des NTVMR und Daten der Editio Critica Maior für eine gemeinnützige Studien-App
 >
 > Sehr geehrter Herr Professor Strutwolf
 > Sehr geehrte Damen und Herren
 >
-> Der gemeinnützige Verein Christliche Lebensschulung CLS entwickelt eine frei zugängliche Studien-App zum Neuen Testament, die Lesarten bis zu den Handschriften nachvollziehbar macht (https://levelbible.pages.dev/). Bisher ordnen wir Handschriften maschinell aus den CNTR-Transkriptionen den Variantenstellen des SBLGNT-Apparats zu und kennzeichnen das als ungeprüft.
+> Der gemeinnützige Verein Christliche Lebensschulung CLS gibt die frei zugängliche Studien-App Level Bible heraus: https://levelbible.pages.dev/. Sie enthält die ganze Bibel in zwei eigenen Übersetzungen aus dem Urtext und macht Lesarten bis zu den Handschriften nachvollziehbar. Dafür nutzen wir die Transkriptionen von CNTR und zum Johannesevangelium jene des IGNTP. Für die Apostelgeschichte, Markus und Matthäus haben wir erst wenige Handschriften und möchten Ihre Transkriptionen einbeziehen.
 >
-> Wir möchten stattdessen auf die Daten der digitalen Editio Critica Maior zurückgreifen, zuerst für Markus: Variantenstellen, Lesarten und Zeugen. Dürfen wir diese Daten in der App anzeigen und speichern, und unter welcher Lizenz? Ausserdem möchten wir wissen, ob die Transkriptionen über die NTVMR-Schnittstelle unter CC BY 4.0 genutzt werden dürfen und ob es Regeln für die Zahl der Abfragen gibt.
+> Ihre Schnittstelle fragen wir nicht ab, weil die Website für grössere Datenmengen um eine Absprache bittet. Wir haben deshalb diese Fragen:
 >
-> Eine letzte Frage: Das CrossWire-Modul «CopSahBible2» enthält Ihr sahidisches Neues Testament mit der Angabe «Creative Commons: by-sa». Trifft das zu, und in welcher Version?
+> 1. Gilt CC BY 4.0 für alle Transkriptionen im NTVMR, auch für jene zur Editio Critica Maior?
+> 2. Gibt es einen Gesamtexport der TEI-Dateien, und wo liegt er? Falls nicht: Dürfen wir die Dateien einmalig abrufen, und in welchem Tempo?
+> 3. Auf Zenodo liegt ein daraus abgeleiteter Datensatz (DOI 10.5281/zenodo.15789063). Sind Sie einverstanden, wenn wir ihn verwenden?
+> 4. Dürfen wir zusätzlich Variantenstellen, Lesarten und Zeugen der digitalen Editio Critica Maior in der App zeigen, zuerst für Markus und die Apostelgeschichte, und zu welchen Bedingungen?
+> 5. Das CrossWire-Modul «CopSahBible2» enthält Ihr sahidisches Neues Testament mit der Angabe «Creative Commons: by-sa». Trifft das zu, und in welcher Version?
+> 6. Welche Quellenangabe wünschen Sie, und wohin dürfen wir gefundene Fehler melden?
 >
-> Das Projekt ist gemeinnützig; alle Daten erscheinen mit Quellenangabe, und Korrekturen melden wir gerne zurück.
+> Das Projekt verfolgt keinen Erwerbszweck; alle Daten erscheinen mit Quellenangabe.
 >
 > Freundliche Grüsse
 > Andi Neck, Christliche Lebensschulung CLS, [Adresse]
@@ -178,7 +185,7 @@ Frage 1 klärt, ob das so gewünscht ist.
 >
 > Dear Sir or Madam,
 >
-> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) is developing a free Bible app: https://levelbible.pages.dev/. We would like to use item 1101 under its CC BY-NC-SA 3.0 licence.
+> The non-profit association Christliche Lebensschulung CLS (Zurich, Switzerland) publishes Level Bible, a free Bible study app with its own translations of the whole Bible from the original languages: https://levelbible.pages.dev/. We would like to use item 1101 under its CC BY-NC-SA 3.0 licence to compare the Septuagint with the Hebrew text.
 >
 > In about half of the books, every second word is missing. Psalm 1:1 (ps.1101), for example, reads ΜΑΚΑΡΙΟΣ ΟΣ ΕΠΟΡΕΥΘΗ instead of ΜΑΚΑΡΙΟΣ ΑΝΗΡ ΟΣ ΟΥΚ ΕΠΟΡΕΥΘΗ. Genesis, Isaiah, Jeremiah and Job are also affected. We checked an archived copy from 2019, as your server did not respond.
 >

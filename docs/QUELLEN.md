@@ -83,9 +83,9 @@ Die laufend gepflegte Übersicht steht im Quellenkatalog (`data/sources/`) und a
 ### Handschriften und Transkriptionen
 | Quelle | Inhalt | Rechte / Zugang |
 |---|---|---|
-| **NTVMR** (INTF Münster) | Katalog aller rund 5800 Handschriften (Kurzgefasste Liste), Bilder, Transkriptionen, öffentliche API | Transkriptionen 🟢 CC BY 4.0; Bilder teils nur mit kostenlosem Konto oder Zusatzrechten ([NTVMR](https://ntvmr.uni-muenster.de), [API-Beschreibung](https://digitalorientalist.com/2025/04/29/exploring-the-new-testament-virtual-manuscript-room-api/)) |
+| **NTVMR** (INTF Münster) | Katalog aller rund 5800 Handschriften (Kurzgefasste Liste), Bilder, Transkriptionen, öffentliche API | Transkriptionen laut Fachartikeln CC BY 4.0, am Ort nicht nachgelesen; **automatische Abrufe der Schnittstelle nur nach Absprache** (robots.txt, 2027-01-01; [QUELLENPRUEFUNG-2027-01.md](QUELLENPRUEFUNG-2027-01.md)); Bilder teils nur mit kostenlosem Konto oder Zusatzrechten ([NTVMR](https://ntvmr.uni-muenster.de), [API-Beschreibung](https://digitalorientalist.com/2025/04/29/exploring-the-new-testament-virtual-manuscript-room-api/)) |
 | **CNTR** | Transkriptionen aller bekannten Handschriften bis 400 n. Chr., Kollation | Freigegebene Transkriptionen 🟢 CC BY-SA 4.0, daraus erstellte Texte CC BY 4.0; vieles noch Beta ([Ressourcen](https://greekcntr.org/resources/)) |
-| **IGNTP** | Rund 350 TEI-Transkriptionen, v. a. Johannes | 🟢 CC BY ([Birmingham](https://www.birmingham.ac.uk/news/2017/igntp-releases-open-data)) — **231 griechische Handschriften importiert** (`data/witness-texts-igntp/`, 2026-12-27) |
+| **IGNTP** | Rund 350 TEI-Transkriptionen, v. a. Johannes | 🟢 CC BY ([Birmingham](https://www.birmingham.ac.uk/news/2017/igntp-releases-open-data)) — **231 griechische Handschriften importiert** (`data/witness-texts-igntp/`, 2026-12-27). Dazu Paulusbriefe im [Forschungsarchiv Birmingham](https://edata.bham.ac.uk/1111/), CC BY 4.0: Römer 166, Galater 226, Epheser 163 Handschriften, noch nicht importiert |
 | Codex Sinaiticus Project | Transkription und Bilder | 🟠 CC BY-NC-SA 3.0 ([Download](https://www.codexsinaiticus.org/en/project/transcription_download.aspx)) |
 | CSNTM | Hochauflösende Bilder | 🟡 Ansicht für nicht kommerzielle Forschung; Weiterverwendung auf Anfrage ([Bedingungen](https://www.csntm.org/terms-of-use-copyright/)) |
 | DigiVatLib | u. a. Codex Vaticanus (B) | 🟡 Ansicht frei (IIIF); Reproduktion über die Vatikanische Bibliothek |
@@ -198,7 +198,7 @@ Festgelegt am 2026-10-09 ([LIZENZEN.md](../LIZENZEN.md)): Die App betreibt ein g
 
 1. **NT-Text:** SBLGNT ✔ (Mk 3,22–30); Morphologie von MorphGNT (CC BY-SA) auf MACULA Greek (CC BY 4.0) umstellen; ganze Bücher importieren; Syntax und Referenten aus MACULA.
 2. **NT-Varianten auf Editionsebene:** SBLGNT-Apparat ✔ (Mk 3,22–30); TAGNT für die Editionszugehörigkeit jedes Worts ✔ (v0.39, alle importierten NT-Bücher).
-3. **NT-Handschriften:** NTVMR-API (CC BY 4.0) für konkrete Zeugenbelege, CNTR (CC BY-SA) ergänzend; ECM Markus online lesen und als Fundstelle zitieren.
+3. **NT-Handschriften:** CNTR (CC BY-SA) und IGNTP (CC BY; Johannes ✔, als Nächstes Römer, Galater, Epheser); NTVMR erst nach Zusage des INTF ([QUELLENPRUEFUNG-2027-01.md](QUELLENPRUEFUNG-2027-01.md)); ECM Markus online lesen und als Fundstelle zitieren.
 4. **Versifikation:** STEPBible TVTMS.
 5. **AT:** WLC/UXLC + OSHB + MACULA Hebrew + STEP (TAHOT für Ketiv ✔ v0.39).
 6. **Lexik:** UBS-Wörterbücher Griechisch und Hebräisch (CC BY-SA 4.0, github.com/ubsicap/ubs-open-license) und STEP-Kurzglossen TBESG/TBESH ✔ (v0.39; TBESH-Bedeutungen sind Abridged BDB von Online Bible und nicht frei); LSJ, Abbott-Smith, BDB ✔ (Daten 2026-12-27, noch nicht in der App); BDAG/HALOT als Verweis (Bibliothek).
