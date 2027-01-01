@@ -39,6 +39,8 @@ Beim Übersetzen und Gegenlesen aufgefallen; für andere Bücher ist davon nicht
 | `dänaa` | `dernach` | 0 : 33 |
 | `d Chönig` (Mehrzahl) | `d Chönige` | nicht sicher zählbar: `ire Chönig` ist auch Einzahl; `Chönige` steht 299-mal |
 
+- **Doppelte Schreibungen ohne Regel,** je im Bibeltext der übrigen Bücher gezählt; in Matthäus steht jetzt die erste: `gehrt` / `geehrt` (7 : 4), `dra` / `draa` (148 : 51, mit dem alten Matthäus), `hergää` / `häregää` (8 : 8), `s ewig Läbe` / `ewigs Läbe` (11 : 24; mit Artikel, weil es ohne steif klingt).
+
 ### Lücken in Matthäus, Markus und Lukas (v1.83, 2027-01-01)
 Beim Überführen von Matthäus und im Probelauf zu Markus und Lukas gefunden; der Lesetext ist nicht betroffen. Jeder Auftrag «Mundart neu fassen» schliesst die Lücken seines Buchs. Der hochdeutsche Lesetext bleibt dabei Zeichen für Zeichen gleich; die neue Fassung bekommt einen eigenen Grund (`BIBLE_REVISION_REASON_DE`).
 
