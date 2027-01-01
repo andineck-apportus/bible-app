@@ -119,7 +119,7 @@ python3 scripts/import_comparison_bibles.py JHN --open-bibles open-bibles --bibl
 python3 scripts/import_stepbible_tagged.py --step STEPBible-Data --step-commit 93ec3621485afd10fd45fcf43630d42de28d8eb8 JHN
 # Lesarten aller Bücher (v1.17, v1.18): je Buch import_sblgnt_apparatus.py, assess_edition_agreement.py und import_cntr_transcriptions.py
 # mit denselben Fassungen wie oben; import_stepbible_tagged.py nimmt mehrere Bücher auf einmal
-for f in scripts/authoring/johannes_text_*.py scripts/authoring/johannes_study_?.py; do python3 $f; done
+python3 scripts/authoring/buch_text.py JHN; for f in scripts/authoring/johannes_study_?.py; do python3 $f; done   # Text seit 2027-01-01 in texte_daten/JHN/
 # Querverweise (OpenBible.info, CC BY) über die Kopie in scrollmapper/bible_databases
 python3 scripts/import_openbible_crossrefs.py bible_databases/sources/extras/cross_references.txt \
   --source-url https://github.com/scrollmapper/bible_databases --upstream-commit e1b254cef86d0e65b1a5d1a94b8b112d0f296a2c

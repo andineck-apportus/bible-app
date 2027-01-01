@@ -141,6 +141,11 @@ assert dict(zusatz) == {r: [w for w in map(aufgenommen.schlicht, wh[r].split()) 
 roemer = {"ROM.16.23": "a", "ROM.16.24": "⟦b⟧", "ROM.16.25": "c", "ROM.16.26": "d", "ROM.16.27": "e"}
 assert B.pruefe("ROM", roemer) == [] and len(B.pruefe("ROM", {r: t for r, t in roemer.items() if r < "ROM.16.25"})) == 3
 assert len(B.pruefe("ROM", {**roemer, "ROM.16.24": "b"})) == 1 and any("wird nicht geschlossen" in x for x in B.pruefe("ROM", {**roemer, "ROM.16.24": "⟦b"}))
+# Einzelne Kapitel (buch_text.py): Joh 7,53–8,11 geht über die Kapitelgrenze; jede Hälfte gilt für sich, eine fehlende oder überzählige Klammer nicht
+joh7, joh8 = {"JHN.7.52": "a", "JHN.7.53": "⟦b"}, {**{r: "c" for r in bereich("JHN", 8, 1, 10)}, "JHN.8.11": "d⟧", "JHN.8.12": "e"}
+assert B.pruefe("JHN", joh7) == B.pruefe("JHN", joh8) == B.pruefe("JHN", {**joh7, **joh8}) == []
+assert B.pruefe("JHN", {**joh7, "JHN.7.53": "b"}) and B.pruefe("JHN", {**joh7, "JHN.7.52": "⟦a", "JHN.7.53": "b"}) and B.pruefe("JHN", {**joh8, "JHN.8.11": "d"})
+assert B.pruefe("JHN", {**joh8, "JHN.8.1": "⟦c"}) and B.pruefe("JHN", {**joh7, **joh8, "JHN.7.53": "b"}) and B.pruefe("JHN", {"JHN.9.1": "⟦a"})
 # Handschriften und Ausgaben des CNTR: Kein Vers passt deutlich besser zum Nachbarvers des SBLGNT als zum eigenen (so fiel die in der
 # Quelle vertauschte Zählung von Phil 1,16–17 auf). Verglichen werden gemeinsame Wörter ohne Akzente;
 # hat der Vers mindestens die Hälfte der eigenen Wörter, ist er richtig und nur länger (Joh 16,16; Lk 20,30 in der byzantinischen Fassung).

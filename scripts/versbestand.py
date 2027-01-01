@@ -71,13 +71,21 @@ def pruefe(buch, text):
     B, fehler, offen, stellen = bestand(buch), [], False, []
     alten, nicht_alten = ("beiden ältesten Handschriften", "nicht in beiden ältesten Handschriften") if buch in buecher() else ("fast allen hebräischen Handschriften (UBS-Bericht)", "nach dem UBS-Bericht nicht in fast allen hebräischen Handschriften")
     text = {r: text[r] for r in sorted(text, key=lambda r: [int(x) for x in r.split(".")[1:]])}
+    folge = [f"{buch}.{c}.{v}" for c, n in enumerate(buecher().get(buch, []), 1) for v in range(1, n + 1)]
+
+    def ueber_den_rand(ref, schritt):
+        """Nur ein Teil des Buchs (buch_text.py prüft je Kapitel): Geht die Stelle im Nachbarvers weiter, der nicht dabei ist (Joh 7,53 und 8,1)?"""
+        i = folge.index(ref) + schritt if ref in folge else -1
+        return 0 <= i < len(folge) and folge[i] not in text and B.get(ref) == B.get(folge[i]) == "strich"
+
+    offen = bool(text) and ueber_den_rand(next(iter(text)), -1)
     for ref, t in text.items():
         ganz = offen or t.lstrip("«‹ ").startswith("⟦")
         if t.count("⟦") > 1 or t.count("⟧") > 1 or offen and "⟦" in t or "⟧" in t and not (offen or "⟦" in t):
             fehler.append(f"{ref}: ⟦ ⟧ gehen nicht auf")
         stellen.append((ref, ganz, not ganz and "⟦" in t))
         offen = (offen or "⟦" in t) and "⟧" not in t
-    if offen:
+    if offen and not ueber_den_rand(ref, 1):
         fehler.append(f"{ref}: ⟦ wird nicht geschlossen")
     for i, (ref, ganz, teil) in enumerate(stellen):
         if ganz and B.get(ref) != "strich":
