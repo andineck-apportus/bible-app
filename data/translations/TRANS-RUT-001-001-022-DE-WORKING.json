@@ -8,7 +8,7 @@
   "reference": "RUT.1.1-RUT.1.22",
   "language": "de-CH",
   "translation_kind": "literal_original_working",
-  "method_de": "Wörtlich orientierte Arbeitsübersetzung aus dem hebräischen Text (Westminster Leningrad Codex, Morpheme nach MACULA Hebrew): Satzbau und Bilder des Hebräischen möglichst sichtbar, verständliches Deutsch. Der Gottesname steht als JHWH. Schweizer Rechtschreibung. Eigene Formulierung; nicht aus einer veröffentlichten deutschen Bibel übernommen.",
+  "method_de": "Wörtlich orientierte Arbeitsübersetzung aus dem hebräischen Text (Westminster Leningrad Codex, Morpheme nach MACULA Hebrew): Satzbau und Wortwahl des Urtexts möglichst sichtbar, verständliches, zeitgemässes Deutsch; Zeitformen und Satzarten erhalten. Schweizer Rechtschreibung. Eigene Formulierung; nicht aus einer veröffentlichten deutschen Bibel übernommen.",
   "based_on_edition": "ED-WLC",
   "based_on_tokens": "TOKSET-WLC-RUT-001",
   "text_by_reference": {
@@ -35,12 +35,12 @@
     "RUT.1.21": "Voll bin ich weggegangen, und leer hat mich JHWH zurückgebracht. Warum nennt ihr mich Noomi, wo doch JHWH gegen mich ausgesagt hat und der Allmächtige mir Böses angetan hat?»",
     "RUT.1.22": "So kehrte Noomi zurück, und mit ihr Rut, die Moabiterin, ihre Schwiegertochter, die aus dem Gebiet von Moab zurückkam. Und sie kamen nach Betlehem zu Beginn der Gerstenernte."
   },
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-13 auf Wunsch von Andi Neck; keine fachliche Prüfung erfolgt.",
   "translation_notes": [
     "KI-Entwurf (Claude) vom 2026-10-13 auf Wunsch von Andi Neck; keine fachliche Prüfung erfolgt. Die Übersetzung ist nicht von Fachleuten geprüft.",
-    "Für das Buch Rut ist noch kein freier textkritischer Apparat erfasst: Qumran-Fragmente, Septuaginta und andere alte Übersetzungen sind nicht in den Daten. Wo Entscheidungen alte Übersetzungen erwähnen, beruht das auf allgemeinem Wissen und ist nicht an Daten geprüft.",
-    "Ketiv/Qere: In [[RUT.1.8]] markiert MACULA Qere-Formen (gelesene statt geschriebene Form). Die Übersetzung folgt diesen Formen; die geschriebenen Ketiv-Formen sind in den Daten nicht enthalten."
+    "Der Lesetext folgt dem hebräischen Text. Strittige Stellen sind nach dem UBS-Bericht und den alten Übersetzungen beurteilt; die Bewertung steht im Entscheid beim Vers.",
+    "Ketiv/Qere: In [[RUT.1.8]] weicht die gelesene Form (Qere) von der geschriebenen (Ketiv) ab. Die Übersetzung folgt dem Qere. Ketiv nach STEPBible TAHOT, Vokale von Tyndale House ergänzt."
   ],
-  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-13 auf Wunsch von Andi Neck; keine fachliche Prüfung erfolgt.",
   "knowledge": {
     "asserted_at": "2026-10-13",
     "supersedes": null
@@ -116,7 +116,7 @@
       "kind": "literal",
       "heb": "יַעַשׂ",
       "more_literal": "tue",
-      "note": "Die Tokens folgen hier dem Qere (in MACULA als Qere markiert). Geschrieben ist nach der masoretischen Randangabe eine längere Form; die Bedeutung ändert sich nicht. Das Ketiv selbst ist in den Daten nicht enthalten."
+      "note": "Die Tokens folgen hier dem Qere (in MACULA als Qere markiert). Geschrieben (Ketiv) ist die längere Form יַעֲשֶׂה; die Bedeutung ändert sich nicht (Ketiv nach STEPBible TAHOT, Vokale von Tyndale House ergänzt)."
     },
     {
       "reference": "RUT.1.9",
@@ -261,7 +261,10 @@
       "other_options": [
         "mich gedemütigt"
       ],
-      "note": "עָנָה בְּ heisst «gegen jemanden aussagen». Mit anderen Vokalen gelesen (עִנָּה) hiesse es «hat mich gedemütigt»; so verstehen es manche alte Übersetzungen (in den Daten nicht erfasst)."
+      "note": "עָנָה בְּ heisst «gegen jemanden aussagen». Mit anderen Vokalen gelesen (עִנָּה) heisst es «hat mich gedemütigt»; so haben es die Septuaginta (Ausgabe von Swete) und die Vulgata, ebenso die Peschitta. Der UBS-Bericht behält «ausgesagt» (A).",
+      "disputed": [
+        "HOTTP-RUT:00967"
+      ]
     },
     {
       "reference": "RUT.1.22",
@@ -275,11 +278,21 @@
     }
   ],
   "decisions_note_de": "Übersetzungsentscheidungen: wörtlich (literal), sprachlich angepasst (adapted), Deutungsentscheidung (interpretive) oder der vertrauten Wiedergabe folgend (traditional). KI-Entwurf (Claude) vom 2026-10-13 auf Wunsch von Andi Neck; keine fachliche Prüfung erfolgt.",
+  "disputed_unchanged": [
+    "HOTTP-RUT:00965",
+    "HOTTP-RUT:00966"
+  ],
   "version": {
-    "date": "2026-10-13",
+    "date": null,
     "process": null,
-    "sources": null,
-    "change_de": "Erste Fassung",
-    "commit": "be8ce24c5e9f9a30cb18919a9a59f8d056169824"
+    "sources": [
+      "SRC-MACULA-HEBREW",
+      "SRC-STEP-TAHOT",
+      "SRC-SWETE",
+      "SRC-UBS-HOTTP",
+      "SRC-VULGATA-CLEMENTINA",
+      "SRC-WLC"
+    ],
+    "change_de": "15 strittige Stellen nach dem UBS-Bericht beurteilt, Angaben zu alten Übersetzungen und zum Ketiv an den Daten geprüft; Lesetext unverändert"
   }
 }
