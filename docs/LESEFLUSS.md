@@ -228,6 +228,11 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     unter den anderen. Wessen König der Text nicht nennt, steht in keiner Zeile, sondern gesammelt darunter.
     **69c. Prophet heisst, wen die Bibel so nennt** (auch Seher, Mann Gottes) oder wen sie prophetisch reden lässt, mit Stelle. Nicht
     aufgenommen ist, wem der Text selbst widerspricht (Hananja, [[JER.28.15]]).
+70. **Wer dahintersteht, sieht man auf der Startseite** (`#/ueber`; Auftrag Andi Neck 2027-01-01, nach der Rückmeldung, man erkenne nicht,
+    wer Level Bible macht). Der erste Satz nennt den Trägerverein, die Christliche Lebensschulung CLS in Zürich, und führt zur Seite
+    «Wer steht dahinter?»; auch die Einstellungen führen dorthin. Die Seite sagt kurz, wer der Verein ist, was uns wichtig ist und wie weit
+    der Text geprüft ist, und verlinkt auf clslife.org und Zakkai. Wir versprechen dort nichts, was man nicht nachprüfen kann: «nach festen,
+    offenen Regeln», nicht «ohne Vorurteile». Angaben zum Verein folgen dem, was CLS über sich selbst schreibt. Keine Mailadresse in der App.
 
 ## Inhalte zu Menschen, Orten und Zeit
 

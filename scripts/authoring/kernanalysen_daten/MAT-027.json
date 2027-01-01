@@ -1,0 +1,1042 @@
+[
+ {
+  "suffix": "MAT-027-001-010",
+  "level": "section",
+  "target": "TU-MAT-027-001-010",
+  "reference": "MAT.27.1-MAT.27.10",
+  "core_de": "Am Morgen beschliessen die Hohepriester und Ältesten Jesu Tod und liefern ihn gefesselt dem Statthalter Pilatus aus; Judas bereut, bringt die dreissig Silberstücke zurück und sagt: «Ich habe gesündigt, indem ich unschuldiges Blut ausgeliefert habe», doch sie weisen ihn ab; er wirft das Geld in den Tempel, geht weg und erhängt sich; die Hohepriester kaufen mit dem Blutgeld den Acker des Töpfers als Begräbnisplatz für Fremde, und so wird erfüllt, was durch den Propheten Jeremia gesagt ist.",
+  "gist_de": "Jesus wird Pilatus ausgeliefert; Judas bereut, bringt das Geld zurück und erhängt sich.",
+  "gsw": {
+   "gist_de": "Jesus wird em Pilatus usgliferet; de Judas beröit, bringt s Gäld zrugg und erhänkt sich."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.27.1-MAT.27.2",
+    "text_de": "Am Morgen fassen alle Hohepriester und die Ältesten einen Beschluss gegen Jesus, um ihn zu töten; sie fesseln ihn und liefern ihn Pilatus, dem Statthalter, aus.",
+    "reason_de": "Übergang zur römischen Gewalt (Kriterium 3).",
+    "recognition_de": "Jesus gefesselt vor Pilatus.",
+    "keywords": [
+     "einen Beschluss gegen Jesus, um ihn zu töten",
+     "lieferten ihn Pilatus, dem Statthalter, aus"
+    ]
+   },
+   {
+    "reference": "MAT.27.3-MAT.27.5",
+    "text_de": "Judas reut es; er bringt die dreissig Silberstücke zurück: «Ich habe gesündigt, indem ich unschuldiges Blut ausgeliefert habe.» – «Was geht uns das an? Sieh du zu!» Er wirft die Silberstücke in den Tempel, geht weg und erhängt sich.",
+    "reason_de": "Ende des Judas (Kriterien 2 und 4; Tod nicht ausblenden).",
+    "recognition_de": "Judas wirft die Silberstücke hin.",
+    "keywords": [
+     "Ich habe gesündigt, indem ich unschuldiges Blut ausgeliefert habe",
+     "Was geht uns das an? Sieh du zu!",
+     "und er ging weg und erhängte sich"
+    ]
+   },
+   {
+    "reference": "MAT.27.6-MAT.27.10",
+    "text_de": "Die Hohepriester: «Es ist nicht erlaubt, sie in den Tempelschatz zu legen, denn es ist der Preis für Blut»; sie kaufen den Acker des Töpfers als Begräbnisplatz für die Fremden – «Blutacker»; da wurde erfüllt, was durch Jeremia, den Propheten, gesagt ist.",
+    "reason_de": "Erfüllungszitat, vom Text gesetzt (Kriterium 2).",
+    "recognition_de": "Acker des Töpfers.",
+    "keywords": [
+     "denn es ist der Preis für Blut",
+     "den Acker des Töpfers",
+     "Da wurde erfüllt, was durch Jeremia, den Propheten, gesagt ist"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Dass das Zitat vor allem Sach 11,12–13 entspricht, ist Befund der Auslegung (in structure)"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-HOHEPRIESTER",
+   "FIG-GRUPPE-AELTESTE",
+   "FIG-PILATUS",
+   "FIG-JUDAS-ISKARIOT"
+  ],
+  "places": [
+   "FIG-ORT-TEMPEL",
+   "FIG-ORT-ACKER"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "interleave",
+     "subtype": "Jesus an Pilatus ↔ Ende des Judas",
+     "range": "MAT.27.1-MAT.27.10",
+     "elements": [
+      {
+       "label": "Beschluss am Morgen; gefesselt an Pilatus ausgeliefert",
+       "ref": "MAT.27.1-MAT.27.2",
+       "role": "Strang Jesus"
+      },
+      {
+       "label": "Judas bereut, bringt die Silberstücke zurück: «Ich habe gesündigt …» – «Was geht uns das an?»",
+       "ref": "MAT.27.3-MAT.27.4",
+       "role": "Strang Judas"
+      },
+      {
+       "label": "Er wirft die Silberstücke in den Tempel und erhängt sich",
+       "ref": "MAT.27.5",
+       "role": "Strang Judas"
+      },
+      {
+       "label": "Blutgeld: Acker des Töpfers – «Blutacker»; erfüllt, was durch Jeremia gesagt ist",
+       "ref": "MAT.27.6-MAT.27.10",
+       "role": "Erfüllung",
+       "child": "s2"
+      }
+     ],
+     "visual": "lanes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "fulfilment",
+     "subtype": "Erfüllungszitat ↔ Ereignis",
+     "range": "MAT.27.6-MAT.27.10",
+     "elements": [
+      {
+       "label": "Sie kauften davon den Acker des Töpfers als Begräbnisplatz für die Fremden",
+       "ref": "MAT.27.7",
+       "role": "Ereignis"
+      },
+      {
+       "label": "«Und sie nahmen die dreissig Silberstücke … und sie gaben sie für den Acker des Töpfers»",
+       "ref": "MAT.27.9-MAT.27.10",
+       "role": "Zitat"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "ref": "ZEC.11.12-ZEC.11.13",
+        "kind": "Zitat (dem Wortlaut nach)"
+       },
+       {
+        "ref": "JER.32.6-JER.32.9",
+        "kind": "Bezug (Ackerkauf)"
+       }
+      ],
+      "interpretation": [
+       {
+        "note": "Matthäus nennt Jeremia; der Wortlaut steht vor allem Sach 11,12–13 nahe – Befund der Auslegung."
+       }
+      ]
+     },
+     "visual": "levels",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mt 19–28 und Buch nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Zwei Stränge Jesus ↔ Judas; Erfüllungsformel steht im Text (27,9); Jeremia ↔ Sach 11 als Befund der Auslegung.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-027-011-026",
+  "level": "section",
+  "target": "TU-MAT-027-011-026",
+  "reference": "MAT.27.11-MAT.27.26",
+  "core_de": "Pilatus fragt Jesus: «Bist du der König der Juden?» – «Du sagst es»; auf die Anklagen schweigt Jesus, sodass sich der Statthalter wundert; Pilatus stellt die Menge vor die Wahl zwischen Jesus Barabbas und Jesus, den man Christus nennt, seine Frau lässt ihm sagen, er solle nichts mit jenem Gerechten zu tun haben, doch die von den Hohepriestern überredete Menge verlangt Barabbas und schreit: «Er soll gekreuzigt werden!»; Pilatus wäscht sich vor der Menge die Hände – «Ich bin unschuldig an dem Blut dieses Menschen» –, das Volk antwortet: «Sein Blut über uns und über unsere Kinder!», und er lässt Barabbas frei, Jesus aber geisseln und liefert ihn zur Kreuzigung aus.",
+  "gist_de": "Pilatus gibt Barabbas frei, wäscht sich die Hände und liefert Jesus zur Kreuzigung aus.",
+  "gsw": {
+   "gist_de": "De Pilatus laat de Barabbas frei, wäscht sich d Händ und liferet Jesus zum Chrüüzige uus."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.27.11-MAT.27.14",
+    "text_de": "«Bist du der König der Juden?» – «Du sagst es.» Auf die Anklagen der Hohepriester und Ältesten antwortet er nichts, auf kein einziges Wort, sodass der Statthalter sich sehr wundert.",
+    "reason_de": "Verhör und Schweigen (Kriterien 1 und 2).",
+    "recognition_de": "Jesus schweigt vor Pilatus.",
+    "keywords": [
+     "Bist du der König der Juden?",
+     "Du sagst es",
+     "antwortete er nichts"
+    ]
+   },
+   {
+    "reference": "MAT.27.15-MAT.27.23",
+    "text_de": "«Wen wollt ihr, dass ich euch freilasse: Jesus Barabbas oder Jesus, den man Christus nennt?»; seine Frau: «Du sollst nichts zu tun haben mit jenem Gerechten!»; die Hohepriester überreden die Mengen; «Barabbas!» – «Er soll gekreuzigt werden!» – «Was hat er denn Böses getan?» – noch lauter: «Er soll gekreuzigt werden!»",
+    "reason_de": "Wahl und Ruf der Menge (Kriterien 2 und 4).",
+    "recognition_de": "Die Menge ruft: Kreuzige!",
+    "keywords": [
+     "Jesus Barabbas oder Jesus, den man Christus nennt?",
+     "Du sollst nichts zu tun haben mit jenem Gerechten!",
+     "Er soll gekreuzigt werden!",
+     "Was hat er denn Böses getan?"
+    ]
+   },
+   {
+    "reference": "MAT.27.24-MAT.27.26",
+    "text_de": "Pilatus nimmt Wasser, wäscht sich vor der Menge die Hände: «Ich bin unschuldig an dem Blut dieses Menschen. Seht ihr zu!» Das ganze Volk: «Sein Blut über uns und über unsere Kinder!» Er lässt Barabbas frei, Jesus aber lässt er geisseln und liefert ihn aus, damit er gekreuzigt würde.",
+    "reason_de": "Urteil und Ausgang (Kriterien 1 und 3).",
+    "recognition_de": "Pilatus wäscht sich die Hände.",
+    "keywords": [
+     "wusch sich vor der Menge die Hände",
+     "Ich bin unschuldig an dem Blut dieses Menschen",
+     "Sein Blut über uns und über unsere Kinder!",
+     "Jesus aber liess er geisseln"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Der Ruf in [[MAT.27.25]] wurde in der Geschichte zur Rechtfertigung von Judenhass missbraucht; er steht im Bericht, ist aber kein Urteil über das jüdische Volk – Hintergrund und Wirkungsgeschichte (in structure)",
+   "Das Fest-Brauchtum der Freilassung (27,15) – Hintergrund damals"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-PILATUS",
+   "FIG-GRUPPE-HOHEPRIESTER",
+   "FIG-GRUPPE-AELTESTE",
+   "FIG-GRUPPE-MENGE",
+   "FIG-BARABBAS",
+   "FIG-ROLLE-FRAU"
+  ],
+  "places": [
+   "FIG-ORT-PRAETORIUM"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "form",
+     "form_type": "lawsuit",
+     "subtype": "Verfahren vor dem Statthalter: Frage – Schweigen – Wahl – Warnung – Ruf – Händewaschen – Urteil",
+     "range": "MAT.27.11-MAT.27.26",
+     "elements": [
+      {
+       "label": "Frage: «Bist du der König der Juden?» – «Du sagst es.»",
+       "ref": "MAT.27.11",
+       "role": "Verhör"
+      },
+      {
+       "label": "Anklage der Hohepriester und Ältesten; Jesus antwortet nichts; Pilatus wundert sich",
+       "ref": "MAT.27.12-MAT.27.14",
+       "role": "Anklage und Schweigen"
+      },
+      {
+       "label": "Wahl: Jesus Barabbas oder Jesus, den man Christus nennt; Pilatus weiss vom Neid",
+       "ref": "MAT.27.15-MAT.27.18",
+       "role": "Wahl"
+      },
+      {
+       "label": "Die Frau des Pilatus: «Du sollst nichts zu tun haben mit jenem Gerechten!»",
+       "ref": "MAT.27.19",
+       "role": "Warnung"
+      },
+      {
+       "label": "Die Mengen, überredet: «Barabbas!» – «Er soll gekreuzigt werden!» (zweimal)",
+       "ref": "MAT.27.20-MAT.27.23",
+       "role": "Ruf"
+      },
+      {
+       "label": "Pilatus wäscht sich die Hände: «Ich bin unschuldig an dem Blut dieses Menschen»; das Volk: «Sein Blut über uns und über unsere Kinder!»",
+       "ref": "MAT.27.24-MAT.27.25",
+       "role": "Händewaschen"
+      },
+      {
+       "label": "Barabbas frei; Jesus gegeisselt und zur Kreuzigung ausgeliefert",
+       "ref": "MAT.27.26",
+       "role": "Urteil"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-PILATUS",
+        "to": "FIG-JESUS",
+        "ref": "MAT.27.11-MAT.27.13"
+       },
+       {
+        "who": "FIG-PILATUS",
+        "to": "FIG-GRUPPE-MENGE",
+        "ref": "MAT.27.17-MAT.27.24"
+       },
+       {
+        "who": "FIG-GRUPPE-MENGE",
+        "to": "FIG-PILATUS",
+        "ref": "MAT.27.21-MAT.27.25"
+       }
+      ],
+      "interpretation": [
+       {
+        "note": "Der Ruf [[MAT.27.25]] ist Teil des Berichts; seine Auslegung als Kollektivschuld ist geschichtlich missbraucht worden und wird von der heutigen Auslegung weitgehend abgelehnt."
+       }
+      ]
+     },
+     "visual": "outline",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mt 19–28 und Buch nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Verfahren vor Pilatus mit allen Gliedern; Hinweis zur Wirkungsgeschichte von 27,25 als Interpretation, nicht als Text.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-027-027-031",
+  "level": "section",
+  "target": "TU-MAT-027-027-031",
+  "reference": "MAT.27.27-MAT.27.31",
+  "core_de": "Im Prätorium versammeln die Soldaten des Statthalters die ganze Kohorte um Jesus, legen ihm einen scharlachroten Mantel um, setzen ihm einen Kranz aus Dornen auf, geben ihm ein Rohr in die Hand, knien vor ihm und verspotten ihn: «Sei gegrüsst, König der Juden!», spucken ihn an und schlagen ihn mit dem Rohr auf den Kopf; dann ziehen sie ihm seine Kleider wieder an und führen ihn ab, um ihn zu kreuzigen.",
+  "gist_de": "Die Soldaten verspotten Jesus als König der Juden mit Mantel, Dornenkranz und Rohr.",
+  "gsw": {
+   "gist_de": "D Soldate verspotted Jesus als Chönig vo de Jude mit Mantel, Dornechranz und Rohr."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.27.27-MAT.27.31",
+    "text_de": "Sie legen ihm einen scharlachroten Mantel um, flechten einen Kranz aus Dornen, setzen ihn auf seinen Kopf, geben ihm ein Rohr in die rechte Hand, fallen vor ihm auf die Knie und verspotten ihn: «Sei gegrüsst, König der Juden!»; sie spucken ihn an, schlagen ihn mit dem Rohr auf den Kopf und führen ihn ab, um ihn zu kreuzigen.",
+    "reason_de": "Erkennungsmoment der Verspottung (Kriterien 2 und 4; Gewalt nicht ausblenden).",
+    "recognition_de": "Dornenkranz, Mantel, Rohr; Soldaten knien zum Spott.",
+    "keywords": [
+     "einen scharlachroten Mantel",
+     "einen Kranz aus Dornen",
+     "Sei gegrüsst, König der Juden!",
+     "und schlugen ihn auf den Kopf"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Zahl der Soldaten einer Kohorte – Hintergrund damals"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-SOLDATEN"
+  ],
+  "places": [
+   "FIG-ORT-PRAETORIUM"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Spottkrönung: Mantel – Dornenkranz – Rohr – Kniefall – Gruss – Schläge – Abführen",
+     "range": "MAT.27.27-MAT.27.31",
+     "elements": [
+      {
+       "label": "Die Soldaten nehmen Jesus ins Prätorium und versammeln die ganze Kohorte",
+       "ref": "MAT.27.27",
+       "role": "Ort"
+      },
+      {
+       "label": "ausgezogen, scharlachroter Mantel",
+       "ref": "MAT.27.28",
+       "role": "Mantel"
+      },
+      {
+       "label": "Kranz aus Dornen auf den Kopf, Rohr in die rechte Hand; Kniefall: «Sei gegrüsst, König der Juden!»",
+       "ref": "MAT.27.29",
+       "role": "Spottkrönung"
+      },
+      {
+       "label": "Sie spucken ihn an und schlagen ihn mit dem Rohr auf den Kopf",
+       "ref": "MAT.27.30",
+       "role": "Misshandlung"
+      },
+      {
+       "label": "Mantel aus, eigene Kleider an; abgeführt, um ihn zu kreuzigen",
+       "ref": "MAT.27.31",
+       "role": "Abführen"
+      }
+     ],
+     "features": {
+      "stance": [
+       {
+        "ref": "MAT.27.29",
+        "note": "Spott: Huldigung als Hohn"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mt 19–28 und Buch nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Spottkrönung in ihrer Folge; Spott als Haltung vermerkt.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-027-032-044",
+  "level": "section",
+  "target": "TU-MAT-027-032-044",
+  "reference": "MAT.27.32-MAT.27.44",
+  "core_de": "Simon aus Kyrene wird gezwungen, Jesu Kreuz zu tragen; auf Golgota kreuzigen sie Jesus, verlosen seine Kleider und bringen über seinem Kopf die Anklage an: «Dies ist Jesus, der König der Juden»; mit ihm werden zwei Räuber gekreuzigt; die Vorübergehenden lästern: «Rette dich selbst! Wenn du Gottes Sohn bist, steig herab vom Kreuz!», die Hohepriester mit den Schriftgelehrten und Ältesten spotten: «Andere hat er gerettet, sich selbst kann er nicht retten», und auch die Räuber beschimpfen ihn.",
+  "gist_de": "Jesus wird auf Golgota gekreuzigt, und alle verspotten ihn: «Rette dich selbst!»",
+  "gsw": {
+   "gist_de": "Jesus wird uf Golgota gchrüüziget, und alli verspotted en: «rett dich sälber!»"
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.27.32-MAT.27.34",
+    "text_de": "Sie zwingen einen Mann aus Kyrene namens Simon, sein Kreuz zu tragen; an dem Ort Golgota, «Schädelstätte», geben sie ihm Wein mit Galle; er will ihn nicht trinken.",
+    "reason_de": "Weg zum Kreuz (Kriterium 3).",
+    "recognition_de": "Simon trägt das Kreuz.",
+    "keywords": [
+     "diesen zwangen sie, sein Kreuz zu tragen",
+     "Golgota"
+    ]
+   },
+   {
+    "reference": "MAT.27.35-MAT.27.38",
+    "text_de": "Sie kreuzigen ihn und verteilen seine Kleider, indem sie das Los werfen; sie bewachen ihn; über seinem Kopf die Anklage: «Dies ist Jesus, der König der Juden»; mit ihm zwei Räuber, einer zur Rechten und einer zur Linken.",
+    "reason_de": "Kreuzigung, Erkennungsmoment (Kriterien 1 und 4).",
+    "recognition_de": "Jesus am Kreuz mit der Inschrift.",
+    "keywords": [
+     "Als sie ihn aber gekreuzigt hatten",
+     "indem sie das Los warfen",
+     "Dies ist Jesus, der König der Juden"
+    ]
+   },
+   {
+    "reference": "MAT.27.39-MAT.27.44",
+    "text_de": "Die Vorübergehenden lästern: «Rette dich selbst! Wenn du Gottes Sohn bist, steig herab vom Kreuz!»; die Hohepriester mit den Schriftgelehrten und Ältesten: «Andere hat er gerettet, sich selbst kann er nicht retten»; ebenso die Räuber.",
+    "reason_de": "Dreifacher Spott (Kriterium 2).",
+    "recognition_de": "Spötter unter dem Kreuz.",
+    "keywords": [
+     "Wenn du Gottes Sohn bist, steig herab vom Kreuz!",
+     "Andere hat er gerettet, sich selbst kann er nicht retten",
+     "Auf dieselbe Weise aber beschimpften ihn auch die Räuber"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Einzelheiten der Kreuzigung werden nicht ausgemalt (BILDSPRACHE.md)",
+   "Die Anspielungen auf Ps 22 (Kleider, Kopfschütteln) nennt der Text nicht ausdrücklich – Bezug (in structure)"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-SIMON-KYRENE",
+   "FIG-GRUPPE-SOLDATEN",
+   "FIG-GRUPPE-HOHEPRIESTER",
+   "FIG-GRUPPE-SCHRIFTGELEHRTE",
+   "FIG-GRUPPE-AELTESTE",
+   "FIG-GRUPPE-MENGE"
+  ],
+  "places": [
+   "FIG-ORT-GOLGOTA"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Kreuzweg – Kreuzigung – Inschrift – Spott",
+     "range": "MAT.27.32-MAT.27.44",
+     "elements": [
+      {
+       "label": "Simon aus Kyrene muss das Kreuz tragen",
+       "ref": "MAT.27.32",
+       "role": "Weg"
+      },
+      {
+       "label": "Golgota; Wein mit Galle – er will ihn nicht trinken",
+       "ref": "MAT.27.33-MAT.27.34",
+       "role": "Ort"
+      },
+      {
+       "label": "Gekreuzigt; Kleider verlost; bewacht",
+       "ref": "MAT.27.35-MAT.27.36",
+       "role": "Kreuzigung"
+      },
+      {
+       "label": "Anklage über dem Kopf: «Dies ist Jesus, der König der Juden»; zwei Räuber rechts und links",
+       "ref": "MAT.27.37-MAT.27.38",
+       "role": "Inschrift"
+      },
+      {
+       "label": "Dreifacher Spott",
+       "ref": "MAT.27.39-MAT.27.44",
+       "role": "Spott",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "ref": "PSA.22.7",
+        "kind": "Bezug (Kopfschütteln)"
+       },
+       {
+        "ref": "PSA.22.18",
+        "kind": "Bezug (Kleider verlost)"
+       },
+       {
+        "ref": "PSA.22.8",
+        "kind": "Bezug («Er hat auf Gott vertraut»)"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "series",
+     "subtype": "drei Gruppen von Spöttern",
+     "range": "MAT.27.39-MAT.27.44",
+     "elements": [
+      {
+       "label": "Die Vorübergehenden: «Du, der du den Tempel niederreisst … rette dich selbst! Wenn du Gottes Sohn bist, steig herab vom Kreuz!»",
+       "ref": "MAT.27.39-MAT.27.40",
+       "role": "1"
+      },
+      {
+       "label": "Die Hohepriester mit den Schriftgelehrten und Ältesten: «Andere hat er gerettet, sich selbst kann er nicht retten … Er hat auf Gott vertraut»",
+       "ref": "MAT.27.41-MAT.27.43",
+       "role": "2"
+      },
+      {
+       "label": "Die Räuber, die mit ihm gekreuzigt waren, beschimpfen ihn ebenso",
+       "ref": "MAT.27.44",
+       "role": "3"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mt 19–28 und Buch nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Kreuzweg – Kreuzigung – Inschrift – drei Gruppen von Spöttern vollständig (Vorübergehende, Hohepriester mit Schriftgelehrten und Ältesten, Räuber).",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-027-045-056",
+  "level": "section",
+  "target": "TU-MAT-027-045-056",
+  "reference": "MAT.27.45-MAT.27.56",
+  "core_de": "Von der sechsten bis zur neunten Stunde liegt Finsternis über dem Land; Jesus schreit: «Eli, Eli, lema sabachthani?» – «Mein Gott, mein Gott, wozu hast du mich verlassen?»; einige meinen, er rufe Elija, einer gibt ihm Essig zu trinken; Jesus schreit noch einmal mit lauter Stimme und gibt den Geist auf; der Vorhang des Tempels reisst von oben bis unten, die Erde bebt, Felsen spalten sich, Gräber öffnen sich; der Hauptmann und die Wachen fürchten sich und sagen: «Wahrhaftig, dieser war Gottes Sohn!»; viele Frauen, die ihm von Galiläa an gefolgt sind, schauen von ferne zu, unter ihnen Maria aus Magdala.",
+  "gist_de": "Jesus schreit «Mein Gott, mein Gott, wozu hast du mich verlassen?» und stirbt; der Hauptmann bekennt: «Wahrhaftig, dieser war Gottes Sohn!»",
+  "gsw": {
+   "gist_de": "Jesus schreit «Min Gott, min Gott, wieso häsch du mich verlaa?» und stirbt; de Hauptmaa bekännt: «Dä isch würkli de Sohn vo Gott gsii!»"
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.27.45-MAT.27.50",
+    "text_de": "Von der sechsten Stunde an Finsternis über dem ganzen Land; um die neunte Stunde schreit Jesus: «Mein Gott, mein Gott, wozu hast du mich verlassen?»; einige: «Der ruft Elija!»; einer gibt ihm Essig; Jesus schreit noch einmal mit lauter Stimme und gibt den Geist auf.",
+    "reason_de": "Tod Jesu, Höhepunkt (Kriterien 1, 2 und 4).",
+    "recognition_de": "Jesus stirbt am Kreuz in der Finsternis.",
+    "keywords": [
+     "kam eine Finsternis über das ganze Land",
+     "Mein Gott, mein Gott, wozu hast du mich verlassen?",
+     "und gab den Geist auf"
+    ]
+   },
+   {
+    "reference": "MAT.27.51-MAT.27.53",
+    "text_de": "Der Vorhang des Tempels reisst von oben bis unten entzwei, die Erde bebt, die Felsen spalten sich, die Gräber öffnen sich, und viele Leiber der entschlafenen Heiligen werden auferweckt; nach seiner Auferweckung erscheinen sie vielen in der heiligen Stadt.",
+    "reason_de": "Zeichen beim Tod (Kriterium 2).",
+    "recognition_de": "Zerrissener Tempelvorhang, Erdbeben.",
+    "keywords": [
+     "der Vorhang des Tempels riss von oben bis unten entzwei",
+     "und die Erde bebte"
+    ]
+   },
+   {
+    "reference": "MAT.27.54-MAT.27.56",
+    "text_de": "Der Hauptmann und die mit ihm Jesus bewachten, fürchten sich sehr: «Wahrhaftig, dieser war Gottes Sohn!» Viele Frauen schauen von ferne zu, die ihm von Galiläa an gefolgt sind, unter ihnen Maria aus Magdala, Maria, die Mutter von Jakobus und Josef, und die Mutter der Söhne des Zebedäus.",
+    "reason_de": "Bekenntnis und Zeuginnen (Kriterien 1 und 3).",
+    "recognition_de": "Der Hauptmann bekennt; Frauen von ferne.",
+    "keywords": [
+     "Wahrhaftig, dieser war Gottes Sohn!",
+     "viele Frauen, die von ferne zuschauten"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Wiedergabe des Rufs in aramäisch-hebräischer Form und die Deutung von Ps 22,1 – Hintergrund (in structure)"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-ROLLE-HAUPTMANN",
+   "FIG-GRUPPE-SOLDATEN",
+   "FIG-MARIA-MAGDALA",
+   "FIG-MARIA-MUTTER-JAKOBUS",
+   "FIG-ROLLE-MUTTER",
+   "FIG-GRUPPE-FRAUEN"
+  ],
+  "places": [
+   "FIG-ORT-GOLGOTA",
+   "FIG-ORT-TEMPEL"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Finsternis – Schrei – Missverständnis – Tod – Zeichen – Bekenntnis – Zeuginnen",
+     "range": "MAT.27.45-MAT.27.56",
+     "elements": [
+      {
+       "label": "Finsternis von der sechsten bis zur neunten Stunde",
+       "ref": "MAT.27.45",
+       "role": "Zeichen"
+      },
+      {
+       "label": "«Eli, Eli, lema sabachthani?» – «Mein Gott, mein Gott, wozu hast du mich verlassen?»",
+       "ref": "MAT.27.46",
+       "role": "Schrei"
+      },
+      {
+       "label": "«Der ruft Elija!»; Schwamm mit Essig; «Wir wollen sehen, ob Elija kommt»",
+       "ref": "MAT.27.47-MAT.27.49",
+       "role": "Missverständnis"
+      },
+      {
+       "label": "Jesus schreit noch einmal mit lauter Stimme und gibt den Geist auf",
+       "ref": "MAT.27.50",
+       "role": "Tod"
+      },
+      {
+       "label": "Vorhang zerrissen, Erdbeben, Felsen gespalten, Gräber geöffnet, Heilige auferweckt",
+       "ref": "MAT.27.51-MAT.27.53",
+       "role": "Zeichen"
+      },
+      {
+       "label": "Der Hauptmann und die Wachen: «Wahrhaftig, dieser war Gottes Sohn!»",
+       "ref": "MAT.27.54",
+       "role": "Bekenntnis"
+      },
+      {
+       "label": "Viele Frauen von ferne, unter ihnen Maria aus Magdala, Maria, die Mutter von Jakobus und Josef, und die Mutter der Söhne des Zebedäus",
+       "ref": "MAT.27.55-MAT.27.56",
+       "role": "Zeuginnen"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "ref": "PSA.22.1",
+        "kind": "Zitat"
+       }
+      ],
+      "chronology": [
+       {
+        "ref": "MAT.27.45-MAT.27.46",
+        "note": "sechste bis neunte Stunde"
+       }
+      ],
+      "wordplay": [
+       {
+        "ref": "MAT.27.46-MAT.27.47",
+        "note": "«Eli» wird als «Elija» missverstanden."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mt 19–28 und Buch nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Finsternis – Schrei – Missverständnis – Tod – Zeichen – Bekenntnis – Zeuginnen.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-027-057-061",
+  "level": "section",
+  "target": "TU-MAT-027-057-061",
+  "reference": "MAT.27.57-MAT.27.61",
+  "core_de": "Am Abend bittet Josef aus Arimatäa, ein reicher Mann und Jünger Jesu, Pilatus um den Leib Jesu; er wickelt ihn in ein reines Leinentuch, legt ihn in sein neues, in den Felsen gehauenes Grab und wälzt einen grossen Stein vor den Eingang; Maria aus Magdala und die andere Maria sitzen dem Grab gegenüber.",
+  "gist_de": "Josef aus Arimatäa legt Jesus in sein neues Felsengrab; die beiden Marias sitzen gegenüber.",
+  "gsw": {
+   "gist_de": "De Josef vo Arimatäa leit Jesus i sis nöi Felsegrab; di beide Maria sitzed vis-à-vis."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.27.57-MAT.27.61",
+    "text_de": "Josef aus Arimatäa, ein reicher Mann und selbst ein Jünger Jesu, bittet Pilatus um den Leib Jesu; er wickelt ihn in ein reines Leinentuch, legt ihn in sein neues Grab im Felsen und wälzt einen grossen Stein vor den Eingang; Maria aus Magdala und die andere Maria sitzen dem Grab gegenüber.",
+    "reason_de": "Begräbnis mit Zeuginnen (Kriterien 1, 3 und 4).",
+    "recognition_de": "Josef legt Jesus ins Grab; zwei Frauen gegenüber.",
+    "keywords": [
+     "bat um den Leib Jesu",
+     "wickelte ihn in ein reines Leinentuch",
+     "er wälzte einen grossen Stein vor den Eingang des Grabes",
+     "Maria aus Magdala und die andere Maria"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Nichts Wesentliches"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-JOSEF-ARIMATAEA",
+   "FIG-PILATUS",
+   "FIG-MARIA-MAGDALA",
+   "FIG-ROLLE-FRAU"
+  ],
+  "places": [
+   "FIG-ORT-GRAB"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Bitte – Leinentuch – Grab – Stein – Zeuginnen",
+     "range": "MAT.27.57-MAT.27.61",
+     "elements": [
+      {
+       "label": "Am Abend: Josef aus Arimatäa, reich, Jünger Jesu, bittet Pilatus um den Leib; Pilatus befiehlt, ihn herauszugeben",
+       "ref": "MAT.27.57-MAT.27.58",
+       "role": "Bitte"
+      },
+      {
+       "label": "in ein reines Leinentuch gewickelt",
+       "ref": "MAT.27.59",
+       "role": "Leinentuch"
+      },
+      {
+       "label": "in sein neues, in den Felsen gehauenes Grab gelegt; grosser Stein vor dem Eingang",
+       "ref": "MAT.27.60",
+       "role": "Grab"
+      },
+      {
+       "label": "Maria aus Magdala und die andere Maria sitzen dem Grab gegenüber",
+       "ref": "MAT.27.61",
+       "role": "Zeuginnen"
+      }
+     ],
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mt 19–28 und Buch nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Bitte – Leinentuch – Grab – Stein – Zeuginnen.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-027-062-066",
+  "level": "section",
+  "target": "TU-MAT-027-062-066",
+  "reference": "MAT.27.62-MAT.27.66",
+  "core_de": "Am nächsten Tag erinnern die Hohepriester und Pharisäer Pilatus daran, dass «jener Verführer» gesagt hat, er werde nach drei Tagen auferweckt, und bitten, das Grab bis zum dritten Tag zu sichern, damit die Jünger ihn nicht stehlen; Pilatus antwortet: «Ihr habt eine Wache», und sie sichern das Grab mit der Wache und versiegeln den Stein.",
+  "gist_de": "Die Hohepriester und Pharisäer lassen das Grab bewachen und den Stein versiegeln.",
+  "gsw": {
+   "gist_de": "D Hoheprieschter und d Pharisäer lönd s Grab bewache und de Stei versigle."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.27.62-MAT.27.66",
+    "text_de": "Die Hohepriester und Pharisäer bei Pilatus: «Herr, wir haben uns erinnert, dass jener Verführer gesagt hat … ‹Nach drei Tagen werde ich auferweckt.›» – sichern, damit nicht seine Jünger ihn stehlen; Pilatus: «Ihr habt eine Wache. Geht hin, sichert es»; sie versiegeln den Stein und stellen die Wache.",
+    "reason_de": "Bitte und Sicherung des Grabes (Kriterien 2 und 4).",
+    "recognition_de": "Versiegelter Stein, Wache vor dem Grab.",
+    "keywords": [
+     "Nach drei Tagen werde ich auferweckt",
+     "Ihr habt eine Wache",
+     "indem sie den Stein versiegelten"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Rüsttag und Datierung – Hintergrund damals"
+  ],
+  "persons": [
+   "FIG-GRUPPE-HOHEPRIESTER",
+   "FIG-GRUPPE-PHARISAEER",
+   "FIG-PILATUS",
+   "FIG-GRUPPE-SOLDATEN"
+  ],
+  "places": [
+   "FIG-ORT-GRAB-VERSCHLOSSEN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Bitte – Antwort – Sicherung",
+     "range": "MAT.27.62-MAT.27.66",
+     "elements": [
+      {
+       "label": "Hohepriester und Pharisäer bei Pilatus: Jener Verführer sagte: Nach drei Tagen werde ich auferweckt",
+       "ref": "MAT.27.62-MAT.27.63",
+       "role": "Bitte"
+      },
+      {
+       "label": "Grab sichern bis zum dritten Tag, damit die Jünger ihn nicht stehlen und sagen: «Er ist auferweckt worden»",
+       "ref": "MAT.27.64",
+       "role": "Begründung"
+      },
+      {
+       "label": "Pilatus: «Ihr habt eine Wache. Geht hin, sichert es, wie ihr es versteht!»",
+       "ref": "MAT.27.65",
+       "role": "Antwort"
+      },
+      {
+       "label": "Sie sichern das Grab mit der Wache und versiegeln den Stein",
+       "ref": "MAT.27.66",
+       "role": "Sicherung"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "ref": "MAT.28.11-MAT.28.15",
+        "kind": "Fortsetzung"
+       }
+      ],
+      "stance": [
+       {
+        "ref": "MAT.27.63",
+        "note": "«jener Verführer» – Rede der Gegner"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mt 19–28 und Buch nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Bitte – Begründung – Antwort – Sicherung; «jener Verführer» als Rede der Gegner.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-027",
+  "level": "chapter",
+  "target": "SUM-CH-MAT-027",
+  "reference": "MAT.27.1-MAT.27.66",
+  "children": [
+   "MAT-027-001-010",
+   "MAT-027-011-026",
+   "MAT-027-027-031",
+   "MAT-027-032-044",
+   "MAT-027-045-056",
+   "MAT-027-057-061",
+   "MAT-027-062-066"
+  ],
+  "core_de": "Die Hohepriester liefern Jesus gefesselt an Pilatus aus, während Judas das Blutgeld zurückbringt und sich erhängt; Pilatus fragt «Bist du der König der Juden?», gibt aber auf Verlangen der Menge, die ruft «Er soll gekreuzigt werden!», Barabbas frei, wäscht sich die Hände und lässt Jesus geisseln; die Soldaten verspotten ihn mit Dornenkranz und Mantel als König; auf Golgota wird er gekreuzigt und verspottet, und nach dem Schrei «Mein Gott, mein Gott, wozu hast du mich verlassen?» stirbt er, der Vorhang des Tempels reisst, und der Hauptmann bekennt: «Wahrhaftig, dieser war Gottes Sohn!»; Josef aus Arimatäa legt ihn in sein Grab, und die Hohepriester und Pharisäer sichern das Grab mit der Wache und versiegeln den Stein.",
+  "gist_de": "Jesus wird verurteilt, verspottet, gekreuzigt und begraben; der Hauptmann bekennt ihn als Gottes Sohn.",
+  "gsw": {
+   "gist_de": "Jesus wird verurteilt, verspottet, gchrüüziget und beärdiget; de Hauptmaa bekännt en als Sohn vo Gott."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.27.1-MAT.27.26",
+    "text_de": "Gefesselt an Pilatus ausgeliefert; Judas erhängt sich; «Er soll gekreuzigt werden!»; Pilatus wäscht sich die Hände und liefert Jesus aus.",
+    "reason_de": "Erster und zweiter Abschnitt (Kriterien 2 und 4).",
+    "recognition_de": "Feld 1: Jesus gefesselt vor Pilatus, der sich die Hände wäscht.",
+    "keywords": [
+     "Er soll gekreuzigt werden!"
+    ]
+   },
+   {
+    "reference": "MAT.27.27-MAT.27.31",
+    "text_de": "Die Soldaten setzen ihm einen Kranz aus Dornen auf und verspotten ihn: «Sei gegrüsst, König der Juden!»",
+    "reason_de": "Dritter Abschnitt (Kriterium 4).",
+    "recognition_de": "Feld 2: Verspottung mit Dornenkranz.",
+    "keywords": [
+     "Sei gegrüsst, König der Juden!"
+    ]
+   },
+   {
+    "reference": "MAT.27.35-MAT.27.54",
+    "text_de": "Gekreuzigt unter der Inschrift «König der Juden»; «Mein Gott, mein Gott, wozu hast du mich verlassen?»; er gibt den Geist auf; «Wahrhaftig, dieser war Gottes Sohn!»",
+    "reason_de": "Vierter und fünfter Abschnitt, Höhepunkt (Kriterien 1 und 4).",
+    "recognition_de": "Feld 3: Jesus am Kreuz; der Hauptmann bekennt.",
+    "keywords": [
+     "Wahrhaftig, dieser war Gottes Sohn!"
+    ]
+   },
+   {
+    "reference": "MAT.27.57-MAT.27.66",
+    "text_de": "Josef legt den Leib in sein neues Grab und wälzt einen Stein davor; die Hohepriester und Pharisäer sichern das Grab mit der Wache und versiegeln den Stein.",
+    "reason_de": "Sechster und siebter Abschnitt, Schluss (Kriterium 3).",
+    "recognition_de": "Feld 4: Grab mit Stein, Siegel und Wache.",
+    "keywords": [
+     "er wälzte einen grossen Stein vor den Eingang des Grabes"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Einzelheiten (Frau des Pilatus, Simon von Kyrene, Zeichen beim Tod) – in den Abschnitten"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-PILATUS",
+   "FIG-GRUPPE-HOHEPRIESTER",
+   "FIG-JUDAS-ISKARIOT",
+   "FIG-GRUPPE-MENGE",
+   "FIG-GRUPPE-SOLDATEN",
+   "FIG-ROLLE-HAUPTMANN",
+   "FIG-JOSEF-ARIMATAEA",
+   "FIG-MARIA-MAGDALA"
+  ],
+  "places": [
+   "FIG-ORT-PRAETORIUM",
+   "FIG-ORT-GOLGOTA",
+   "FIG-ORT-GRAB"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Passion II: Pilatus – Verspottung – Kreuzigung – Tod – Begräbnis – Wache",
+     "range": "MAT.27.1-MAT.27.66",
+     "elements": [
+      {
+       "label": "Auslieferung an Pilatus; Ende des Judas",
+       "ref": "MAT.27.1-MAT.27.10",
+       "role": "Abschnitt 1"
+      },
+      {
+       "label": "Jesus vor Pilatus",
+       "ref": "MAT.27.11-MAT.27.26",
+       "role": "Abschnitt 2"
+      },
+      {
+       "label": "Die Soldaten verspotten Jesus",
+       "ref": "MAT.27.27-MAT.27.31",
+       "role": "Abschnitt 3"
+      },
+      {
+       "label": "Die Kreuzigung",
+       "ref": "MAT.27.32-MAT.27.44",
+       "role": "Abschnitt 4"
+      },
+      {
+       "label": "Der Tod Jesu",
+       "ref": "MAT.27.45-MAT.27.56",
+       "role": "Abschnitt 5"
+      },
+      {
+       "label": "Das Begräbnis",
+       "ref": "MAT.27.57-MAT.27.61",
+       "role": "Abschnitt 6"
+      },
+      {
+       "label": "Die Wache am Grab",
+       "ref": "MAT.27.62-MAT.27.66",
+       "role": "Abschnitt 7"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "König der Juden",
+        "refs": [
+         "MAT.27.11",
+         "MAT.27.29",
+         "MAT.27.37"
+        ],
+        "role": "Titel in Verhör, Spott und Inschrift"
+       },
+       {
+        "word": "Gottes Sohn",
+        "refs": [
+         "MAT.27.40",
+         "MAT.27.43",
+         "MAT.27.54"
+        ],
+        "role": "Spott ↔ Bekenntnis"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mt 19–28 und Buch nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden nach Korrektur",
+   "summary_de": "Sieben Abschnitte in vier Momenten; Leitworte «König der Juden» und «Gottes Sohn».",
+   "changes_de": [
+    "core_de: Nicht Pilatus lässt versiegeln; die Hohepriester und Pharisäer sichern das Grab mit der Wache und versiegeln den Stein ([[MAT.27.66]]). Moment 4 entsprechend angepasst."
+   ]
+  }
+ }
+]

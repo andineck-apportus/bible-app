@@ -1,0 +1,842 @@
+[
+ {
+  "suffix": "MAT-004-001-011",
+  "level": "section",
+  "target": "TU-MAT-004-001-011",
+  "reference": "MAT.4.1-MAT.4.11",
+  "core_de": "Vom Geist in die Wüste geführt, wird Jesus nach vierzig Tagen Fasten vom Teufel dreimal versucht – Steine zu Brot machen, sich von der Zinne des Tempels stürzen, alle Reiche der Welt für eine Anbetung – und antwortet jedes Mal mit «Es steht geschrieben», zuletzt: «Geh weg, Satan!»; da verlässt ihn der Teufel, und Engel dienen ihm.",
+  "gist_de": "In der Wüste widersteht Jesus dreimal dem Teufel, jedes Mal mit «Es steht geschrieben».",
+  "gsw": {
+   "gist_de": "I de Wüeschti widerstaat Jesus drümal em Tüüfel, jedesmal mit «Es staat gschribe»."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.4.1-MAT.4.2",
+    "text_de": "Jesus wird vom Geist in die Wüste hinaufgeführt, um vom Teufel versucht zu werden; nach vierzig Tagen und vierzig Nächten Fasten hat er Hunger.",
+    "reason_de": "Anfang und Lage (Kriterium 3).",
+    "recognition_de": "Jesus allein in der Wüste, hungrig; der Teufel als dunkler Schatten.",
+    "keywords": [
+     "vom Geist in die Wüste hinaufgeführt",
+     "vierzig Tage und vierzig Nächte"
+    ]
+   },
+   {
+    "reference": "MAT.4.3-MAT.4.10",
+    "text_de": "Der Teufel versucht Jesus dreimal: «Wenn du Gottes Sohn bist, sag, dass diese Steine zu Broten werden» – «Der Mensch lebt nicht vom Brot allein, sondern von jedem Wort aus dem Mund Gottes»; auf der Zinne des Tempels: «wirf dich hinab», mit einem Schriftwort von den Engeln – «Du sollst den Herrn, deinen Gott, nicht auf die Probe stellen»; auf einem sehr hohen Berg alle Reiche der Welt, wenn Jesus ihn anbetet – «Geh weg, Satan! Den Herrn, deinen Gott, sollst du anbeten und ihm allein dienen.»",
+    "reason_de": "Die Reihe der drei Versuchungen zählt als ein Moment mit allen Gliedern (Kriterien 1, 2 und 4).",
+    "recognition_de": "Raster: drei Orte, je Versuchung und Antwort «Es steht geschrieben».",
+    "keywords": [
+     "Wenn du Gottes Sohn bist",
+     "Es steht geschrieben",
+     "Geh weg, Satan!"
+    ]
+   },
+   {
+    "reference": "MAT.4.11",
+    "text_de": "Da verlässt ihn der Teufel, und Engel treten heran und dienen ihm.",
+    "reason_de": "Ausgang (Kriterium 3).",
+    "recognition_de": "Der Schatten weicht; Engel bei Jesus.",
+    "keywords": [
+     "Engel traten heran und dienten ihm"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Frage, wie die Versuchung «geschah» (Vision oder Weg) – nicht erklärt"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-SATAN",
+   "FIG-HEILIGER-GEIST",
+   "FIG-GRUPPE-ENGEL"
+  ],
+  "places": [
+   "FIG-ORT-WUESTE",
+   "FIG-ORT-TEMPEL",
+   "FIG-ORT-BERG"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Wüste – drei Versuchungen – Engel",
+     "range": "MAT.4.1-MAT.4.11",
+     "elements": [
+      {
+       "label": "Vom Geist in die Wüste geführt; vierzig Tage Fasten; Hunger",
+       "ref": "MAT.4.1-MAT.4.2",
+       "role": "Anfang"
+      },
+      {
+       "label": "Drei Versuchungen, je mit Antwort aus der Schrift",
+       "ref": "MAT.4.3-MAT.4.10",
+       "role": "Reihe",
+       "child": "s2"
+      },
+      {
+       "label": "Der Teufel verlässt ihn; Engel dienen ihm",
+       "ref": "MAT.4.11",
+       "role": "Ausgang"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "ref": "LUK.4.1-LUK.4.13",
+        "kind": "Parallelfassung",
+        "note": "zweite und dritte Versuchung in umgekehrter Reihenfolge; nicht angleichen"
+       }
+      ],
+      "text_forms": [
+       {
+        "ref": "MAT.4.10",
+        "note": "Lesart «Geh hinter mich, Satan»; die Arbeitsübersetzung folgt dem SBLGNT."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "matrix",
+     "subtype": "3 Versuchungen × (Ort, Versuchung, Antwort)",
+     "range": "MAT.4.3-MAT.4.10",
+     "elements": [
+      {
+       "label": "Wüste – «Wenn du Gottes Sohn bist, dann sag, dass diese Steine zu Broten werden!»",
+       "ref": "MAT.4.3",
+       "role": "Versuchung 1",
+       "row": "1",
+       "col": "Versuchung"
+      },
+      {
+       "label": "«Es steht geschrieben: Der Mensch lebt nicht vom Brot allein, sondern von jedem Wort, das aus dem Mund Gottes kommt.»",
+       "ref": "MAT.4.4",
+       "role": "Antwort 1",
+       "row": "1",
+       "col": "Antwort"
+      },
+      {
+       "label": "Zinne des Tempels in der heiligen Stadt – «Wenn du Gottes Sohn bist, dann wirf dich hinab!», mit einem Schriftwort: Seine Engel werden dich auf Händen tragen",
+       "ref": "MAT.4.5-MAT.4.6",
+       "role": "Versuchung 2",
+       "row": "2",
+       "col": "Versuchung"
+      },
+      {
+       "label": "«Es steht auch geschrieben: Du sollst den Herrn, deinen Gott, nicht auf die Probe stellen.»",
+       "ref": "MAT.4.7",
+       "role": "Antwort 2",
+       "row": "2",
+       "col": "Antwort"
+      },
+      {
+       "label": "Sehr hoher Berg – alle Reiche der Welt: «Das alles werde ich dir geben, wenn du niederfällst und mich anbetest.»",
+       "ref": "MAT.4.8-MAT.4.9",
+       "role": "Versuchung 3",
+       "row": "3",
+       "col": "Versuchung"
+      },
+      {
+       "label": "«Geh weg, Satan! Denn es steht geschrieben: Den Herrn, deinen Gott, sollst du anbeten und ihm allein dienen.»",
+       "ref": "MAT.4.10",
+       "role": "Antwort 3",
+       "row": "3",
+       "col": "Antwort"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-SATAN",
+        "to": "FIG-JESUS",
+        "refs": [
+         "MAT.4.3",
+         "MAT.4.6",
+         "MAT.4.9"
+        ]
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-SATAN",
+        "refs": [
+         "MAT.4.4",
+         "MAT.4.7",
+         "MAT.4.10"
+        ]
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "Es steht geschrieben",
+        "refs": [
+         "MAT.4.4",
+         "MAT.4.6",
+         "MAT.4.7",
+         "MAT.4.10"
+        ],
+        "role": "jede Antwort; einmal zitiert auch der Teufel"
+       }
+      ],
+      "pattern_break": [
+       {
+        "ref": "MAT.4.6",
+        "note": "Der Teufel zitiert selbst die Schrift ([[PSA.91.11-PSA.91.12]])."
+       },
+       {
+        "ref": "MAT.4.9",
+        "note": "Die dritte Versuchung beginnt nicht mit «Wenn du Gottes Sohn bist»; Jesus weist den Satan mit Namen ab."
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "DEU.8.3",
+        "kind": "Zitat"
+       },
+       {
+        "ref": "DEU.6.16",
+        "kind": "Zitat"
+       },
+       {
+        "ref": "DEU.6.13",
+        "kind": "Zitat"
+       },
+       {
+        "ref": "PSA.91.11-PSA.91.12",
+        "kind": "Zitat des Teufels"
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Drei Versuchungen als Raster mit Ort, Forderung und Antwort vollständig, «Es steht geschrieben» bei jeder Antwort (7: «auch»), Schriftzitat des Teufels (Ps 91) und fehlendes «Wenn du Gottes Sohn bist» in der dritten als Musterbruch; Reihenfolge nach Matthäus, Lukas nicht angeglichen.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-004-012-017",
+  "level": "section",
+  "target": "TU-MAT-004-012-017",
+  "reference": "MAT.4.12-MAT.4.17",
+  "core_de": "Als Jesus hört, dass Johannes ausgeliefert worden ist, zieht er sich nach Galiläa zurück und lässt sich in Kafarnaum am See nieder – so erfüllt sich Jesajas Wort, dass das Volk in der Finsternis ein grosses Licht gesehen hat; von da an verkündigt Jesus: «Kehrt um, denn das Reich der Himmel ist nahe gekommen!»",
+  "gist_de": "Jesus lässt sich in Kafarnaum nieder und beginnt zu verkündigen: «Kehrt um, denn das Reich der Himmel ist nahe gekommen!»",
+  "gsw": {
+   "gist_de": "Jesus wohnt z Kafarnaum und faat aa z verchünde: «Chehred um, dänn s Himmelriich isch nöch choo!»"
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.4.12-MAT.4.16",
+    "text_de": "Als Jesus hört, dass Johannes ausgeliefert worden ist, zieht er sich nach Galiläa zurück, verlässt Nazaret und lässt sich in Kafarnaum am See nieder, damit erfüllt würde, was Jesaja sagt: Das Volk, das in Finsternis sass, hat ein grosses Licht gesehen, und denen im Land und Schatten des Todes ist ein Licht aufgegangen.",
+    "reason_de": "Ortswechsel und Deutung durch das Prophetenwort (Kriterien 1 und 2).",
+    "recognition_de": "Licht geht auf über dem Volk, das in der Finsternis sitzt; Kafarnaum am See.",
+    "keywords": [
+     "zog er sich nach Galiläa zurück",
+     "hat ein grosses Licht gesehen"
+    ]
+   },
+   {
+    "reference": "MAT.4.17",
+    "text_de": "Von da an beginnt Jesus zu verkündigen: «Kehrt um, denn das Reich der Himmel ist nahe gekommen!»",
+    "reason_de": "Beginn der Verkündigung, Wendepunkt (Kriterien 2 und 3).",
+    "recognition_de": "Jesus ruft den Leuten zu; Band «Kehrt um!».",
+    "keywords": [
+     "Von da an begann Jesus zu verkündigen",
+     "Kehrt um, denn das Reich der Himmel ist nahe gekommen!"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Gebietsnamen Sebulon und Naftali im Einzelnen – im Zitat, Hintergrund"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-VOLK"
+  ],
+  "places": [
+   "FIG-ORT-SEE"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Anlass – Ortswechsel – Erfüllung – Beginn",
+     "range": "MAT.4.12-MAT.4.17",
+     "elements": [
+      {
+       "label": "Johannes ist ausgeliefert: Jesus zieht sich nach Galiläa zurück",
+       "ref": "MAT.4.12",
+       "role": "Anlass"
+      },
+      {
+       "label": "Er verlässt Nazaret und lässt sich in Kafarnaum am See nieder",
+       "ref": "MAT.4.13",
+       "role": "Ortswechsel"
+      },
+      {
+       "label": "Erfüllungszitat: Licht für das Volk in der Finsternis",
+       "ref": "MAT.4.14-MAT.4.16",
+       "role": "Deutung durch den Erzähler",
+       "child": "s2"
+      },
+      {
+       "label": "Von da an verkündigt Jesus: «Kehrt um, denn das Reich der Himmel ist nahe gekommen!»",
+       "ref": "MAT.4.17",
+       "role": "Beginn"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "ref": "MAT.3.2",
+        "kind": "gleicher Ruf",
+        "note": "wie Johannes"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "subtype": "Finsternis ↔ Licht (im Prophetenwort)",
+     "range": "MAT.4.14-MAT.4.16",
+     "elements": [
+      {
+       "label": "Das Volk, das in Finsternis sass ↔ hat ein grosses Licht gesehen",
+       "ref": "MAT.4.16",
+       "role": "Paar 1"
+      },
+      {
+       "label": "denen, die im Land und Schatten des Todes sassen ↔ ist ein Licht aufgegangen",
+       "ref": "MAT.4.16",
+       "role": "Paar 2"
+      },
+      {
+       "label": "damit erfüllt würde, was durch Jesaja gesagt ist: Land Sebulon und Naftali, Galiläa der Völker",
+       "ref": "MAT.4.14-MAT.4.15",
+       "role": "Erfüllungsvermerk"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "ref": "ISA.9.1-ISA.9.2",
+        "kind": "Zitat",
+        "note": "deutsche Zählung Jes 8,23–9,1"
+       }
+      ]
+     },
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Anlass, Ortswechsel, Erfüllungszitat (Jes 8,23–9,1) mit Finsternis ↔ Licht und Beginn der Verkündigung mit dem Ruf des Täufers richtig.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-004-018-022",
+  "level": "section",
+  "target": "TU-MAT-004-018-022",
+  "reference": "MAT.4.18-MAT.4.22",
+  "core_de": "Am See von Galiläa ruft Jesus zwei Brüderpaare, die Fischer Simon Petrus und Andreas sowie Jakobus und Johannes, die Söhne des Zebedäus: «Kommt mir nach, und ich werde euch zu Menschenfischern machen!» – sogleich lassen sie Netze, Boot und Vater zurück und folgen ihm.",
+  "gist_de": "Jesus ruft am See zwei Brüderpaare, und sie lassen sogleich Netze, Boot und Vater zurück und folgen ihm.",
+  "gsw": {
+   "gist_de": "Jesus rüeft am See zwei Brüederpaar, und si lönd grad Netz, Boot und Vatter zrugg und folged ihm."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.4.18-MAT.4.20",
+    "text_de": "Am See sieht Jesus Simon, genannt Petrus, und Andreas, seinen Bruder, wie sie als Fischer ein Wurfnetz auswerfen, und sagt: «Kommt mir nach, und ich werde euch zu Menschenfischern machen!»; sogleich lassen sie die Netze liegen und folgen ihm.",
+    "reason_de": "Erste Berufung mit dem Ruf im Wortlaut (Kriterien 1 und 4).",
+    "recognition_de": "Jesus am Ufer ruft Petrus und Andreas mit dem Netz.",
+    "keywords": [
+     "Kommt mir nach, und ich werde euch zu Menschenfischern machen!",
+     "liessen sogleich die Netze liegen und folgten ihm"
+    ]
+   },
+   {
+    "reference": "MAT.4.21-MAT.4.22",
+    "text_de": "Weiter sieht er Jakobus und Johannes, die Söhne des Zebedäus, im Boot mit ihrem Vater beim Herrichten der Netze und ruft sie; sogleich lassen sie das Boot und ihren Vater zurück und folgen ihm.",
+    "reason_de": "Zweite, gleich gebaute Berufung (Kriterium 2).",
+    "recognition_de": "Jakobus und Johannes verlassen Boot und Vater Zebedäus.",
+    "keywords": [
+     "liessen sogleich das Boot und ihren Vater zurück und folgten ihm"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Wie die Fischer Jesus schon kannten – nicht erzählt"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-PETRUS",
+   "FIG-ANDREAS",
+   "FIG-JAKOBUS-ZEBEDAEUS",
+   "FIG-JOHANNES-ZEBEDAEUS",
+   "FIG-ZEBEDAEUS"
+  ],
+  "places": [
+   "FIG-ORT-SEE"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "zwei Berufungen",
+     "range": "MAT.4.18-MAT.4.22",
+     "elements": [
+      {
+       "label": "Simon Petrus und Andreas werden gerufen und folgen",
+       "ref": "MAT.4.18-MAT.4.20",
+       "role": "Szene 1"
+      },
+      {
+       "label": "Jakobus und Johannes werden gerufen und folgen",
+       "ref": "MAT.4.21-MAT.4.22",
+       "role": "Szene 2"
+      },
+      {
+       "label": "Gleich gebaute Szenen",
+       "ref": "MAT.4.18-MAT.4.22",
+       "role": "Bau",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "sogleich … folgten ihm",
+        "refs": [
+         "MAT.4.20",
+         "MAT.4.22"
+        ],
+        "role": "Ausgang beider Szenen"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "parallel",
+     "subtype": "Parallelszenen",
+     "range": "MAT.4.18-MAT.4.22",
+     "elements": [
+      {
+       "label": "sah zwei Brüder: Simon Petrus und Andreas ↔ zwei andere Brüder: Jakobus und Johannes",
+       "ref": "MAT.4.18-MAT.4.21",
+       "role": "wer"
+      },
+      {
+       "label": "warfen ein Wurfnetz in den See (Fischer) ↔ richteten im Boot mit Zebedäus die Netze her",
+       "ref": "MAT.4.18-MAT.4.21",
+       "role": "Arbeit"
+      },
+      {
+       "label": "«Kommt mir nach, und ich werde euch zu Menschenfischern machen!» ↔ er rief sie",
+       "ref": "MAT.4.19-MAT.4.21",
+       "role": "Ruf"
+      },
+      {
+       "label": "liessen sogleich die Netze liegen ↔ liessen sogleich das Boot und ihren Vater zurück",
+       "ref": "MAT.4.20-MAT.4.22",
+       "role": "Zurückgelassenes"
+      },
+      {
+       "label": "folgten ihm ↔ folgten ihm",
+       "ref": "MAT.4.20-MAT.4.22",
+       "role": "Ausgang"
+      }
+     ],
+     "features": {
+      "pattern_break": [
+       {
+        "ref": "MAT.4.21-MAT.4.22",
+        "note": "In der zweiten Szene steht der Ruf ohne Wortlaut; zurückgelassen wird mehr: Boot und Vater."
+       }
+      ],
+      "wordplay": [
+       {
+        "ref": "MAT.4.19",
+        "note": "Fischer → Menschenfischer"
+       }
+      ]
+     },
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Zwei gleich gebaute Berufungen mit Musterbruch (Ruf ohne Wortlaut, mehr zurückgelassen) vollständig.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-004-023-025",
+  "level": "section",
+  "target": "TU-MAT-004-023-025",
+  "reference": "MAT.4.23-MAT.4.25",
+  "core_de": "Jesus zieht in ganz Galiläa umher, lehrt in den Synagogen, verkündigt das Evangelium vom Reich und heilt jede Krankheit; die Kunde von ihm verbreitet sich in ganz Syrien, man bringt ihm alle Kranken – Besessene, Mondsüchtige und Gelähmte –, er heilt sie, und viele Menschenmengen aus Galiläa, der Dekapolis, Jerusalem, Judäa und von jenseits des Jordan folgen ihm.",
+  "gist_de": "Jesus zieht lehrend, verkündigend und heilend durch Galiläa, und viele Menschenmengen folgen ihm.",
+  "gsw": {
+   "gist_de": "Jesus zieht lehrend, verchündend und heilend dur Galiläa, und vili Lüüt folged ihm."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.4.23",
+    "text_de": "Jesus zieht in ganz Galiläa umher, lehrt in ihren Synagogen, verkündigt das Evangelium vom Reich und heilt jede Krankheit und jedes Leiden im Volk.",
+    "reason_de": "Die drei Tätigkeiten fassen sein Wirken zusammen (Kriterium 1); Rahmen mit [[MAT.9.35]].",
+    "recognition_de": "Drei Felder: lehren, verkündigen, heilen.",
+    "keywords": [
+     "lehrte in ihren Synagogen",
+     "verkündigte das Evangelium vom Reich",
+     "heilte jede Krankheit und jedes Leiden im Volk"
+    ]
+   },
+   {
+    "reference": "MAT.4.24-MAT.4.25",
+    "text_de": "Die Kunde von ihm verbreitet sich in ganz Syrien; man bringt ihm alle Kranken, Besessene, Mondsüchtige und Gelähmte, und er heilt sie; viele Menschenmengen aus Galiläa, der Dekapolis, Jerusalem, Judäa und von jenseits des Jordan folgen ihm.",
+    "reason_de": "Wirkung und Ausweitung (Kriterium 3).",
+    "recognition_de": "Kranke werden zu Jesus gebracht; eine grosse Menge folgt.",
+    "keywords": [
+     "Besessene und Mondsüchtige und Gelähmte",
+     "es folgten ihm viele Menschenmengen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Ausdruck «mondsüchtig» – Krankheitsbild der Zeit, Hintergrund"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-KRANKE",
+   "FIG-GRUPPE-MENGE"
+  ],
+  "places": [
+   "FIG-ORT-SYNAGOGE"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "cause",
+     "subtype": "Wirken → Kunde → Kranke → Heilung → Nachfolge",
+     "range": "MAT.4.23-MAT.4.25",
+     "elements": [
+      {
+       "label": "Er zieht in ganz Galiläa umher: lehren, verkündigen, heilen",
+       "ref": "MAT.4.23",
+       "role": "Wirken",
+       "child": "s2"
+      },
+      {
+       "label": "→ die Kunde von ihm verbreitet sich in ganz Syrien",
+       "ref": "MAT.4.24",
+       "role": "Folge 1"
+      },
+      {
+       "label": "→ man bringt ihm alle Kranken",
+       "ref": "MAT.4.24",
+       "role": "Folge 2",
+       "child": "s3"
+      },
+      {
+       "label": "→ und er heilt sie",
+       "ref": "MAT.4.24",
+       "role": "Folge 3"
+      },
+      {
+       "label": "→ es folgen ihm viele Menschenmengen",
+       "ref": "MAT.4.25",
+       "role": "Folge 4",
+       "child": "s4"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "ref": "MAT.9.35",
+        "kind": "Rahmen",
+        "note": "fast gleicher Satz; umschliesst Bergpredigt und Taten (Kap. 5–9)"
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "series",
+     "subtype": "drei Tätigkeiten",
+     "range": "MAT.4.23",
+     "elements": [
+      {
+       "label": "lehrte in ihren Synagogen",
+       "ref": "MAT.4.23",
+       "role": "1"
+      },
+      {
+       "label": "verkündigte das Evangelium vom Reich",
+       "ref": "MAT.4.23",
+       "role": "2"
+      },
+      {
+       "label": "heilte jede Krankheit und jedes Leiden im Volk",
+       "ref": "MAT.4.23",
+       "role": "3"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "series",
+     "subtype": "Kranke",
+     "range": "MAT.4.24",
+     "elements": [
+      {
+       "label": "von mancherlei Krankheiten und Qualen geplagt",
+       "ref": "MAT.4.24",
+       "role": "allgemein"
+      },
+      {
+       "label": "Besessene",
+       "ref": "MAT.4.24",
+       "role": "1"
+      },
+      {
+       "label": "Mondsüchtige",
+       "ref": "MAT.4.24",
+       "role": "2"
+      },
+      {
+       "label": "Gelähmte",
+       "ref": "MAT.4.24",
+       "role": "3"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    },
+    {
+     "id": "s4",
+     "pattern": "register",
+     "subtype": "Herkunft der Menge",
+     "range": "MAT.4.25",
+     "elements": [
+      {
+       "label": "Galiläa",
+       "ref": "MAT.4.25"
+      },
+      {
+       "label": "Dekapolis",
+       "ref": "MAT.4.25"
+      },
+      {
+       "label": "Jerusalem",
+       "ref": "MAT.4.25"
+      },
+      {
+       "label": "Judäa",
+       "ref": "MAT.4.25"
+      },
+      {
+       "label": "jenseits des Jordan",
+       "ref": "MAT.4.25"
+      }
+     ],
+     "visual": "map",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Drei Tätigkeiten, Krankheitsarten und Herkunft der Menge vollständig; Rahmen mit 9,35 belegt. Die Pfeilkette folgt der Reihung des Textes («und … und»), eine Ursache nennt er nicht ausdrücklich.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-004",
+  "level": "chapter",
+  "target": "SUM-CH-MAT-004",
+  "reference": "MAT.4.1-MAT.4.25",
+  "children": [
+   "MAT-004-001-011",
+   "MAT-004-012-017",
+   "MAT-004-018-022",
+   "MAT-004-023-025"
+  ],
+  "core_de": "Jesus widersteht in der Wüste dreimal dem Teufel mit dem Wort der Schrift; nach der Auslieferung des Johannes zieht er nach Galiläa, wo das Volk in der Finsternis ein grosses Licht sieht, und verkündigt «Kehrt um, denn das Reich der Himmel ist nahe gekommen»; er ruft die ersten Jünger, die alles zurücklassen, und zieht lehrend, verkündigend und heilend durch Galiläa, während viele Menschen ihm folgen.",
+  "gist_de": "Jesus widersteht dem Teufel, beginnt in Galiläa zu verkündigen, ruft die ersten Jünger und heilt, und viele folgen ihm.",
+  "gsw": {
+   "gist_de": "Jesus widerstaat em Tüüfel, fangt z Galiläa aa z verchünde, rüeft di erschte Jünger und heilt, und vili folged ihm."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.4.1-MAT.4.11",
+    "text_de": "In der Wüste versucht der Teufel Jesus dreimal; Jesus antwortet jedes Mal «Es steht geschrieben», zuletzt «Geh weg, Satan!», und Engel dienen ihm.",
+    "reason_de": "Erster Abschnitt mit der Reihe als einem Moment (Kriterium 1).",
+    "recognition_de": "Feld 1: Jesus weist den Teufel ab.",
+    "keywords": [
+     "Es steht geschrieben",
+     "Geh weg, Satan!"
+    ]
+   },
+   {
+    "reference": "MAT.4.12-MAT.4.17",
+    "text_de": "Jesus zieht nach Galiläa, wo das Volk in der Finsternis ein grosses Licht sieht, und verkündigt: «Kehrt um, denn das Reich der Himmel ist nahe gekommen!»",
+    "reason_de": "Zweiter Abschnitt, Beginn der Verkündigung (Kriterium 3).",
+    "recognition_de": "Feld 2: Jesus ruft das Volk zur Umkehr.",
+    "keywords": [
+     "hat ein grosses Licht gesehen",
+     "Kehrt um, denn das Reich der Himmel ist nahe gekommen!"
+    ]
+   },
+   {
+    "reference": "MAT.4.18-MAT.4.22",
+    "text_de": "Am See ruft Jesus Petrus und Andreas, Jakobus und Johannes; sie lassen Netze, Boot und Vater zurück und folgen ihm.",
+    "reason_de": "Dritter Abschnitt (Kriterium 4).",
+    "recognition_de": "Feld 3: Ruf der Fischer am See.",
+    "keywords": [
+     "Kommt mir nach, und ich werde euch zu Menschenfischern machen!"
+    ]
+   },
+   {
+    "reference": "MAT.4.23-MAT.4.25",
+    "text_de": "Jesus lehrt, verkündigt und heilt in ganz Galiläa; viele Menschenmengen folgen ihm.",
+    "reason_de": "Vierter Abschnitt, Zusammenfassung des Wirkens (Kriterium 1).",
+    "recognition_de": "Feld 4: Jesus heilt Kranke, die Menge folgt.",
+    "keywords": [
+     "heilte jede Krankheit und jedes Leiden im Volk",
+     "es folgten ihm viele Menschenmengen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Einzelheiten der drei Versuchungen und des Prophetenworts – in den Abschnitten"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-SATAN",
+   "FIG-PETRUS",
+   "FIG-ANDREAS",
+   "FIG-GRUPPE-KRANKE",
+   "FIG-GRUPPE-MENGE"
+  ],
+  "places": [
+   "FIG-ORT-WUESTE",
+   "FIG-ORT-SEE"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Bewährung – Beginn – Jünger – Wirken",
+     "range": "MAT.4.1-MAT.4.25",
+     "elements": [
+      {
+       "label": "Versuchung in der Wüste",
+       "ref": "MAT.4.1-MAT.4.11",
+       "role": "Abschnitt 1"
+      },
+      {
+       "label": "Jesus zieht nach Galiläa und verkündigt",
+       "ref": "MAT.4.12-MAT.4.17",
+       "role": "Abschnitt 2"
+      },
+      {
+       "label": "Die ersten Jünger",
+       "ref": "MAT.4.18-MAT.4.22",
+       "role": "Abschnitt 3"
+      },
+      {
+       "label": "Jesus lehrt, verkündigt und heilt",
+       "ref": "MAT.4.23-MAT.4.25",
+       "role": "Abschnitt 4"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "folgen",
+        "refs": [
+         "MAT.4.20",
+         "MAT.4.22",
+         "MAT.4.25"
+        ],
+        "role": "Antwort auf Ruf und Wirken"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Vier Abschnitte mit Kernaussage; Leitwort «folgen» (4,20; 4,22; 4,25) belegt.",
+   "changes_de": []
+  }
+ }
+]

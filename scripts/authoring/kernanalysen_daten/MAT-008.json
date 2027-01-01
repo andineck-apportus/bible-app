@@ -1,0 +1,1069 @@
+[
+ {
+  "suffix": "MAT-008-001-004",
+  "level": "section",
+  "target": "TU-MAT-008-001-004",
+  "reference": "MAT.8.1-MAT.8.4",
+  "core_de": "Als Jesus vom Berg herabsteigt, wirft sich ein Aussätziger vor ihm nieder: «Herr, wenn du willst, kannst du mich rein machen»; Jesus streckt die Hand aus, berührt ihn – «Ich will; werde rein!» –, und er wird sogleich rein; Jesus heisst ihn, niemandem davon zu sagen, sondern sich dem Priester zu zeigen und die Gabe darzubringen, die Mose angeordnet hat, ihnen zum Zeugnis.",
+  "gist_de": "Jesus berührt einen Aussätzigen – «Ich will; werde rein!» – und schickt ihn zum Priester.",
+  "gsw": {
+   "gist_de": "Jesus rüert en Ussätzige aa – «Ich wott; wird rein!» – und schickt en zum Prieschter."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.8.1-MAT.8.3",
+    "text_de": "Grosse Mengen folgen Jesus vom Berg; ein Aussätziger wirft sich vor ihm nieder und sagt: «Herr, wenn du willst, kannst du mich rein machen»; Jesus streckt die Hand aus, berührt ihn und sagt: «Ich will; werde rein!», und sogleich wird er rein.",
+    "reason_de": "Bitte und Antwort spiegeln sich, Heilung durch Berührung (Kriterien 1, 2 und 4).",
+    "recognition_de": "Jesus berührt den knienden Aussätzigen.",
+    "keywords": [
+     "Herr, wenn du willst, kannst du mich rein machen",
+     "Ich will; werde rein!"
+    ]
+   },
+   {
+    "reference": "MAT.8.4",
+    "text_de": "Jesus sagt ihm: «Sieh zu, dass du es niemandem sagst; sondern geh, zeig dich dem Priester und bring die Gabe dar, die Mose angeordnet hat, ihnen zum Zeugnis.»",
+    "reason_de": "Auftrag nach der Heilung (Kriterium 3).",
+    "recognition_de": "Jesus schickt den Geheilten zum Priester.",
+    "keywords": [
+     "Sieh zu, dass du es niemandem sagst",
+     "zeig dich dem Priester"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Reinigungsvorschriften im Einzelnen – Hintergrund damals"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-ROLLE-AUSSAETZIGER",
+   "FIG-GRUPPE-MENGE",
+   "FIG-ROLLE-PRIESTER"
+  ],
+  "places": [
+   "FIG-ORT-BERG"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Bitte – Berührung und Wort – Auftrag",
+     "range": "MAT.8.1-MAT.8.4",
+     "elements": [
+      {
+       "label": "Vom Berg herab; grosse Mengen folgen ihm",
+       "ref": "MAT.8.1",
+       "role": "Übergang"
+      },
+      {
+       "label": "Bitte und Antwort",
+       "ref": "MAT.8.2-MAT.8.3",
+       "role": "Heilung",
+       "child": "s2"
+      },
+      {
+       "label": "Auftrag: nicht sagen, sondern dem Priester zeigen",
+       "ref": "MAT.8.4",
+       "role": "Auftrag",
+       "child": "s3"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "ref": "LEV.14.2-LEV.14.32",
+        "kind": "Bezug",
+        "note": "die Gabe, die Mose angeordnet hat"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "dialogue",
+     "subtype": "Bitte ↔ Antwort (gespiegelt)",
+     "range": "MAT.8.2-MAT.8.3",
+     "elements": [
+      {
+       "label": "«Herr, wenn du willst,» ↔ «Ich will;»",
+       "ref": "MAT.8.2-MAT.8.3",
+       "role": "Wille"
+      },
+      {
+       "label": "«kannst du mich rein machen» ↔ «werde rein!» – und sogleich wurde er rein",
+       "ref": "MAT.8.2-MAT.8.3",
+       "role": "rein"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-ROLLE-AUSSAETZIGER",
+        "to": "FIG-JESUS",
+        "ref": "MAT.8.2"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-ROLLE-AUSSAETZIGER",
+        "ref": "MAT.8.3"
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "contrast",
+     "subtype": "«nicht … sondern»",
+     "range": "MAT.8.4",
+     "elements": [
+      {
+       "label": "Sieh zu, dass du es niemandem sagst",
+       "ref": "MAT.8.4",
+       "role": "nicht"
+      },
+      {
+       "label": "sondern geh, zeig dich dem Priester und bring die Gabe dar, die Mose angeordnet hat, ihnen zum Zeugnis",
+       "ref": "MAT.8.4",
+       "role": "sondern"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Gespiegelte Bitte ↔ Antwort und Auftrag «nicht … sondern» richtig; Priester nur genannt, nicht anwesend.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-008-005-013",
+  "level": "section",
+  "target": "TU-MAT-008-005-013",
+  "reference": "MAT.8.5-MAT.8.13",
+  "core_de": "Ein Hauptmann in Kafarnaum bittet Jesus für seinen gelähmten Diener und sagt, er sei nicht wert, dass Jesus unter sein Dach komme; ein Wort genüge, wie auch seine eigenen Befehle befolgt werden; Jesus staunt über einen Glauben, wie er ihn in Israel bei niemandem gefunden hat, kündigt an, dass viele von Osten und Westen mit Abraham, Isaak und Jakob im Reich der Himmel zu Tisch liegen, die Söhne des Reiches aber hinausgeworfen werden, und sagt: «Wie du geglaubt hast, soll dir geschehen» – in jener Stunde wird der Diener gesund.",
+  "gist_de": "Ein Hauptmann vertraut, dass ein Wort Jesu genügt; Jesus rühmt seinen Glauben, und der Diener wird gesund.",
+  "gsw": {
+   "gist_de": "En Hauptmaa vertraut, dass es Wort vo Jesus längt; Jesus rüemt sin Glaube, und de Diener wird gsund."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.8.5-MAT.8.9",
+    "text_de": "Ein Hauptmann bittet Jesus: «Herr, mein Diener liegt gelähmt im Haus und wird schrecklich gequält»; Jesus will kommen und ihn heilen, doch der Hauptmann sagt: «Ich bin nicht wert, dass du unter mein Dach kommst; sprich nur ein Wort, und mein Diener wird gesund werden», denn auch er befiehlt, und man tut es.",
+    "reason_de": "Bitte und Glaubenswort mit Begründung (Kriterien 1 und 2).",
+    "recognition_de": "Der Hauptmann bittet Jesus; der gelähmte Diener im Haus.",
+    "keywords": [
+     "mein Diener liegt gelähmt im Haus",
+     "sprich nur ein Wort, und mein Diener wird gesund werden"
+    ]
+   },
+   {
+    "reference": "MAT.8.10-MAT.8.12",
+    "text_de": "Jesus staunt und sagt zu denen, die ihm folgen: «Bei niemandem in Israel habe ich einen so grossen Glauben gefunden»; viele werden von Osten und Westen kommen und mit Abraham, Isaak und Jakob im Reich der Himmel zu Tisch liegen, die Söhne des Reiches aber werden in die äussere Finsternis hinausgeworfen.",
+    "reason_de": "Deutung durch Jesus mit Gegensatz (Kriterium 2).",
+    "recognition_de": "Zwei Spalten: viele von Osten und Westen am Tisch ↔ Söhne des Reiches in der Finsternis.",
+    "keywords": [
+     "Bei niemandem in Israel habe ich einen so grossen Glauben gefunden",
+     "Viele werden von Osten und Westen kommen"
+    ],
+    "mode": "speech"
+   },
+   {
+    "reference": "MAT.8.13",
+    "text_de": "Jesus sagt zum Hauptmann: «Geh! Wie du geglaubt hast, soll dir geschehen», und in jener Stunde wird der Diener gesund.",
+    "reason_de": "Ausgang: Heilung durch das Wort aus der Ferne (Kriterien 3 und 4).",
+    "recognition_de": "Wort Jesu → der Diener steht gesund auf.",
+    "keywords": [
+     "Wie du geglaubt hast, soll dir geschehen",
+     "in jener Stunde wurde der Diener gesund"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Militärischer Rang des Hauptmanns im Einzelnen – Hintergrund"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-ROLLE-HAUPTMANN",
+   "FIG-ROLLE-DIENER",
+   "FIG-GRUPPE-JUENGER",
+   "FIG-ABRAHAM"
+  ],
+  "places": [
+   "FIG-ORT-HAUS"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Bitte – Glaubenswort – Staunen – Heilung",
+     "range": "MAT.8.5-MAT.8.13",
+     "elements": [
+      {
+       "label": "Der Hauptmann bittet für seinen gelähmten Diener",
+       "ref": "MAT.8.5-MAT.8.6",
+       "role": "Bitte"
+      },
+      {
+       "label": "Jesus: «Ich werde kommen und ihn heilen»",
+       "ref": "MAT.8.7",
+       "role": "Angebot"
+      },
+      {
+       "label": "Glaubenswort mit Begründung aus der Erfahrung",
+       "ref": "MAT.8.8-MAT.8.9",
+       "role": "Glaube",
+       "child": "s2"
+      },
+      {
+       "label": "Jesus staunt: so grosser Glaube; Wort über das Reich",
+       "ref": "MAT.8.10-MAT.8.12",
+       "role": "Deutung",
+       "child": "s3"
+      },
+      {
+       "label": "«Wie du geglaubt hast, soll dir geschehen» – in jener Stunde wird der Diener gesund",
+       "ref": "MAT.8.13",
+       "role": "Ausgang"
+      }
+     ],
+     "features": {
+      "text_forms": [
+       {
+        "ref": "MAT.8.10",
+        "note": "Lesart «Nicht einmal in Israel habe ich einen so grossen Glauben gefunden»."
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "LUK.7.1-LUK.7.10",
+        "kind": "Parallelfassung",
+        "note": "dort Boten statt des Hauptmanns selbst; nicht angleichen"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "argument",
+     "subtype": "Beispiel aus der Erfahrung → Schluss",
+     "range": "MAT.8.8-MAT.8.9",
+     "elements": [
+      {
+       "label": "Ich bin nicht wert, dass du unter mein Dach kommst; sprich nur ein Wort, und mein Diener wird gesund werden",
+       "ref": "MAT.8.8",
+       "role": "These"
+      },
+      {
+       "label": "Denn auch ich bin ein Mensch unter Befehlsgewalt und habe Soldaten unter mir",
+       "ref": "MAT.8.9",
+       "role": "Beleg"
+      },
+      {
+       "label": "«Geh!» – und er geht; «Komm!» – und er kommt; «Tu das!» – und er tut es",
+       "ref": "MAT.8.9",
+       "role": "Beispiele"
+      }
+     ],
+     "visual": "arrows",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "contrast",
+     "subtype": "viele von Osten und Westen ↔ die Söhne des Reiches",
+     "range": "MAT.8.11-MAT.8.12",
+     "elements": [
+      {
+       "label": "Viele werden von Osten und Westen kommen und mit Abraham und Isaak und Jakob im Reich der Himmel zu Tisch liegen",
+       "ref": "MAT.8.11",
+       "role": "die einen"
+      },
+      {
+       "label": "die Söhne des Reiches aber werden in die äussere Finsternis hinausgeworfen werden; dort wird das Weinen und das Zähneknirschen sein",
+       "ref": "MAT.8.12",
+       "role": "die anderen"
+      }
+     ],
+     "features": {
+      "modality": [
+       {
+        "ref": "MAT.8.11-MAT.8.12",
+        "kind": "Ankündigung",
+        "note": "Zukunft, kein Bericht"
+       }
+      ]
+     },
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Bitte, Begründung aus der Befehlserfahrung, Staunen, Gerichtswort als Ankündigung (viele ↔ Söhne des Reiches) und Heilung aus der Ferne vollständig; Parallele Lk 7 nicht angeglichen.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-008-014-017",
+  "level": "section",
+  "target": "TU-MAT-008-014-017",
+  "reference": "MAT.8.14-MAT.8.17",
+  "core_de": "Im Haus des Petrus berührt Jesus die Hand der fiebernden Schwiegermutter, das Fieber verlässt sie, und sie steht auf und dient ihm; am Abend bringt man viele Besessene, er treibt die Geister mit einem Wort aus und heilt alle Kranken – damit erfüllt würde, was Jesaja sagt: «Er selbst hat unsere Schwächen genommen und die Krankheiten getragen.»",
+  "gist_de": "Jesus heilt die Schwiegermutter des Petrus, und sie dient ihm; am Abend heilt er viele Kranke.",
+  "gsw": {
+   "gist_de": "Jesus heilt d Schwiegermueter vom Petrus, und si dient ihm; am Abig heilt er vili Chranki."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.8.14-MAT.8.15",
+    "text_de": "Im Haus des Petrus sieht Jesus dessen Schwiegermutter mit Fieber liegen; er berührt ihre Hand, das Fieber verlässt sie, und sie steht auf und dient ihm.",
+    "reason_de": "Einzelne Heilung mit Erkennungsmoment (Kriterium 4).",
+    "recognition_de": "Jesus nimmt die Hand der liegenden Frau; sie steht auf und dient.",
+    "keywords": [
+     "berührte ihre Hand",
+     "sie stand auf und diente ihm"
+    ]
+   },
+   {
+    "reference": "MAT.8.16-MAT.8.17",
+    "text_de": "Am Abend bringt man viele Besessene; er treibt die Geister mit einem Wort aus und heilt alle Kranken, damit erfüllt würde, was Jesaja sagt: «Er selbst hat unsere Schwächen genommen und die Krankheiten getragen.»",
+    "reason_de": "Ausweitung auf viele und Deutung durch das Prophetenwort (Kriterien 1 und 2).",
+    "recognition_de": "Abend: viele Kranke vor dem Haus, Jesus treibt Geister aus.",
+    "keywords": [
+     "trieb die Geister mit einem Wort aus",
+     "Er selbst hat unsere Schwächen genommen und die Krankheiten getragen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Lage des Hauses in Kafarnaum – Hintergrund"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-SCHWIEGERMUTTER-PETRUS",
+   "FIG-ROLLE-BESESSENER",
+   "FIG-GRUPPE-KRANKE"
+  ],
+  "places": [
+   "FIG-ORT-HAUS"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "eine Heilung – viele Heilungen – Erfüllung",
+     "range": "MAT.8.14-MAT.8.17",
+     "elements": [
+      {
+       "label": "Die Schwiegermutter des Petrus: Berührung → Fieber weicht → sie steht auf und dient ihm",
+       "ref": "MAT.8.14-MAT.8.15",
+       "role": "eine"
+      },
+      {
+       "label": "Am Abend viele Besessene: mit einem Wort ausgetrieben, alle Kranken geheilt",
+       "ref": "MAT.8.16",
+       "role": "viele"
+      },
+      {
+       "label": "Erfüllungszitat",
+       "ref": "MAT.8.17",
+       "role": "Deutung durch den Erzähler",
+       "child": "s2"
+      }
+     ],
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "fulfilment",
+     "subtype": "Erfüllungszitat",
+     "range": "MAT.8.17",
+     "elements": [
+      {
+       "label": "damit erfüllt würde, was durch den Propheten Jesaja gesagt ist",
+       "ref": "MAT.8.17",
+       "role": "Erfüllungsvermerk"
+      },
+      {
+       "label": "Er selbst hat unsere Schwächen genommen und die Krankheiten getragen",
+       "ref": "MAT.8.17",
+       "role": "Zitat"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "ref": "ISA.53.4",
+        "kind": "Zitat"
+       }
+      ]
+     },
+     "visual": "levels",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Eine Heilung – viele Heilungen – Erfüllungszitat (Jes 53,4) richtig.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-008-018-022",
+  "level": "section",
+  "target": "TU-MAT-008-018-022",
+  "reference": "MAT.8.18-MAT.8.22",
+  "core_de": "Als Jesus ans andere Ufer aufbrechen will, sprechen ihn zwei auf die Nachfolge an: Einem Schriftgelehrten, der ihm folgen will, wohin er auch geht, sagt er, die Füchse hätten Höhlen und die Vögel Nester, der Menschensohn aber keinen Ort, wo er den Kopf hinlegen kann; einem Jünger, der zuerst seinen Vater begraben will, sagt er: «Folge mir, und lass die Toten ihre Toten begraben!»",
+  "gist_de": "Zwei wollen Jesus folgen; er sagt: Der Menschensohn hat keinen Ort zum Ruhen – und: «Lass die Toten ihre Toten begraben!»",
+  "gsw": {
+   "gist_de": "Zwei wänd Jesus folge; er seit: De Mänschesohn hät kein Ort zum Rue – und: «lass d Tote iri Tote beerdige!»"
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.8.19-MAT.8.20",
+    "text_de": "Ein Schriftgelehrter sagt: «Lehrer, ich werde dir folgen, wohin du auch gehst»; Jesus antwortet: «Die Füchse haben Höhlen und die Vögel des Himmels Nester, der Menschensohn aber hat keinen Ort, wo er den Kopf hinlegen kann.»",
+    "reason_de": "Erstes Gespräch über die Nachfolge (Kriterien 1 und 4).",
+    "recognition_de": "Schriftgelehrter vor Jesus; Fuchs mit Höhle und Vogelnest.",
+    "keywords": [
+     "ich werde dir folgen, wohin du auch gehst",
+     "der Menschensohn aber hat keinen Ort, wo er den Kopf hinlegen kann"
+    ]
+   },
+   {
+    "reference": "MAT.8.21-MAT.8.22",
+    "text_de": "Ein anderer von den Jüngern sagt: «Herr, erlaube mir, zuerst wegzugehen und meinen Vater zu begraben»; Jesus sagt: «Folge mir, und lass die Toten ihre Toten begraben!»",
+    "reason_de": "Zweites Gespräch, Pointe (Kriterien 1 und 2).",
+    "recognition_de": "Ein Jünger will zum Grab des Vaters; Jesus: «Folge mir!».",
+    "keywords": [
+     "erlaube mir, zuerst wegzugehen und meinen Vater zu begraben",
+     "Folge mir, und lass die Toten ihre Toten begraben!"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Ob die beiden mitgehen, sagt der Text nicht (offenes Ende, in structure)"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-ROLLE-SCHRIFTGELEHRTER",
+   "FIG-ROLLE-JUENGER"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "dialogue",
+     "subtype": "zwei Gespräche: Angebot – Antwort",
+     "range": "MAT.8.18-MAT.8.22",
+     "elements": [
+      {
+       "label": "Anlass: Jesus befiehlt, ans andere Ufer aufzubrechen",
+       "ref": "MAT.8.18",
+       "role": "Anlass"
+      },
+      {
+       "label": "Schriftgelehrter: «Lehrer, ich werde dir folgen, wohin du auch gehst»",
+       "ref": "MAT.8.19",
+       "role": "Angebot 1"
+      },
+      {
+       "label": "Jesus: Füchse und Vögel ↔ der Menschensohn",
+       "ref": "MAT.8.20",
+       "role": "Antwort 1",
+       "child": "s2"
+      },
+      {
+       "label": "Ein Jünger: «Herr, erlaube mir, zuerst wegzugehen und meinen Vater zu begraben»",
+       "ref": "MAT.8.21",
+       "role": "Bitte 2"
+      },
+      {
+       "label": "Jesus: «Folge mir, und lass die Toten ihre Toten begraben!»",
+       "ref": "MAT.8.22",
+       "role": "Antwort 2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-ROLLE-SCHRIFTGELEHRTER",
+        "to": "FIG-JESUS",
+        "ref": "MAT.8.19"
+       },
+       {
+        "who": "FIG-ROLLE-JUENGER",
+        "to": "FIG-JESUS",
+        "ref": "MAT.8.21"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "beide",
+        "refs": [
+         "MAT.8.20",
+         "MAT.8.22"
+        ]
+       }
+      ],
+      "open_end": [
+       {
+        "ref": "MAT.8.22",
+        "note": "Ob die beiden mitgehen, sagt der Text nicht."
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "folgen",
+        "refs": [
+         "MAT.8.19",
+         "MAT.8.22",
+         "MAT.8.23"
+        ],
+        "role": "Thema; in 8,23 folgen die Jünger ins Boot"
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "subtype": "Füchse und Vögel ↔ der Menschensohn",
+     "range": "MAT.8.20",
+     "elements": [
+      {
+       "label": "Die Füchse haben Höhlen, und die Vögel des Himmels Nester",
+       "ref": "MAT.8.20",
+       "role": "Tiere"
+      },
+      {
+       "label": "der Menschensohn aber hat keinen Ort, wo er den Kopf hinlegen kann",
+       "ref": "MAT.8.20",
+       "role": "Menschensohn"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Zwei Gespräche mit offenem Ausgang richtig; Sprecher getrennt.",
+   "changes_de": [
+    "core_de: «zwei sagen, sie wollen ihm folgen» → «zwei sprechen ihn auf die Nachfolge an»; der zweite bittet zuerst um Aufschub."
+   ]
+  }
+ },
+ {
+  "suffix": "MAT-008-023-027",
+  "level": "section",
+  "target": "TU-MAT-008-023-027",
+  "reference": "MAT.8.23-MAT.8.27",
+  "core_de": "Jesus steigt ins Boot, seine Jünger folgen ihm; ein grosses Beben erhebt sich auf dem See, die Wellen bedecken das Boot, er aber schläft; sie wecken ihn: «Herr, rette! Wir gehen zugrunde!»; er tadelt ihre Furcht und Kleingläubigkeit, gebietet Winden und See, und es wird eine grosse Stille, sodass die Menschen staunend fragen: «Was für einer ist dieser, dass ihm sogar die Winde und der See gehorchen?»",
+  "gist_de": "Im Sturm wecken die Jünger Jesus; er fährt Winde und See an, und es wird eine grosse Stille.",
+  "gsw": {
+   "gist_de": "Im Sturm wecked d Jünger Jesus; er fahrt d Wind und de See aa, und es wird ganz still."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.8.23-MAT.8.25",
+    "text_de": "Jesus steigt ins Boot, die Jünger folgen ihm; ein grosses Beben entsteht auf dem See, die Wellen bedecken das Boot, er aber schläft; sie wecken ihn: «Herr, rette! Wir gehen zugrunde!»",
+    "reason_de": "Not und Hilferuf (Kriterien 3 und 4).",
+    "recognition_de": "Boot in hohen Wellen, Jesus schläft, die Jünger in Angst.",
+    "keywords": [
+     "er aber schlief",
+     "Herr, rette! Wir gehen zugrunde!"
+    ]
+   },
+   {
+    "reference": "MAT.8.26",
+    "text_de": "Jesus sagt: «Warum seid ihr so furchtsam, ihr Kleingläubigen?», steht auf, fährt die Winde und den See an, und es wird eine grosse Stille.",
+    "reason_de": "Wendepunkt (Kriterium 2).",
+    "recognition_de": "Jesus steht im Boot und gebietet dem Sturm; der See wird still.",
+    "keywords": [
+     "Warum seid ihr so furchtsam, ihr Kleingläubigen?",
+     "es wurde eine grosse Stille"
+    ]
+   },
+   {
+    "reference": "MAT.8.27",
+    "text_de": "Die Menschen staunen: «Was für einer ist dieser, dass ihm sogar die Winde und der See gehorchen?»",
+    "reason_de": "Schlussfrage, auf die die Erzählung zuläuft (Kriterium 2).",
+    "recognition_de": "Staunende Jünger im stillen Boot; Fragezeichen.",
+    "keywords": [
+     "Was für einer ist dieser, dass ihm sogar die Winde und der See gehorchen?"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Grösse des Bootes, die Tageszeit – nicht erzählt"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-JUENGER"
+  ],
+  "places": [
+   "FIG-ORT-SEE"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Not – Wort – Stille – Frage",
+     "range": "MAT.8.23-MAT.8.27",
+     "elements": [
+      {
+       "label": "Jesus steigt ins Boot, die Jünger folgen ihm",
+       "ref": "MAT.8.23",
+       "role": "Anfang"
+      },
+      {
+       "label": "Ein grosses Beben, die Wellen bedecken das Boot; er schläft",
+       "ref": "MAT.8.24",
+       "role": "Not"
+      },
+      {
+       "label": "«Herr, rette! Wir gehen zugrunde!»",
+       "ref": "MAT.8.25",
+       "role": "Hilferuf"
+      },
+      {
+       "label": "Zuerst das Wort an die Jünger, dann das Wort an Winde und See: Umschlag",
+       "ref": "MAT.8.26",
+       "role": "Wendepunkt",
+       "child": "s2"
+      },
+      {
+       "label": "«Was für einer ist dieser …?»",
+       "ref": "MAT.8.27",
+       "role": "Schlussfrage"
+      }
+     ],
+     "features": {
+      "open_end": [
+       {
+        "ref": "MAT.8.27",
+        "note": "Die Frage bleibt im Text ohne Antwort."
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "MRK.4.35-MRK.4.41",
+        "kind": "Parallelfassung",
+        "note": "bei Matthäus tadelt Jesus die Jünger vor dem Wort an den See; nicht angleichen"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "reversal",
+     "subtype": "grosses Beben → grosse Stille",
+     "range": "MAT.8.24-MAT.8.26",
+     "elements": [
+      {
+       "label": "es entstand ein grosses Beben auf dem See",
+       "ref": "MAT.8.24",
+       "role": "vorher"
+      },
+      {
+       "label": "er fuhr die Winde und den See an",
+       "ref": "MAT.8.26",
+       "role": "Umschlagpunkt"
+      },
+      {
+       "label": "es wurde eine grosse Stille",
+       "ref": "MAT.8.26",
+       "role": "nachher"
+      }
+     ],
+     "visual": "mirror",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Not – Wort – Stille – Frage mit Umschlag «grosses Beben → grosse Stille»; Reihenfolge nach Matthäus (Tadel vor dem Wort an den See) vermerkt; offene Schlussfrage.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-008-028-034",
+  "level": "section",
+  "target": "TU-MAT-008-028-034",
+  "reference": "MAT.8.28-MAT.8.34",
+  "core_de": "Im Gebiet der Gadarener kommen Jesus zwei gefährliche Besessene aus den Grabstätten entgegen und schreien: «Was haben wir mit dir zu tun, Sohn Gottes?»; die Dämonen bitten, in die Schweineherde geschickt zu werden, Jesus sagt «Geht!», die Herde stürzt in den See und stirbt im Wasser; die Hirten fliehen und berichten in der Stadt, und die ganze Stadt bittet Jesus, ihr Gebiet zu verlassen.",
+  "gist_de": "Jesus treibt die Dämonen zweier Besessener in eine Schweineherde; die Stadt bittet ihn, ihr Gebiet zu verlassen.",
+  "gsw": {
+   "gist_de": "Jesus triibt d Dämone vo zwei Bsässne in e Säuherde; d Stadt bittet en, ires Gebiet z verlaa."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.8.28-MAT.8.29",
+    "text_de": "Am anderen Ufer kommen Jesus zwei Besessene aus den Grabstätten entgegen, so gefährlich, dass niemand dort vorbeigehen kann; sie schreien: «Was haben wir mit dir zu tun, Sohn Gottes? Bist du hierher gekommen, um uns vor der Zeit zu quälen?»",
+    "reason_de": "Begegnung und Bekenntnis der Dämonen (Kriterien 1 und 4).",
+    "recognition_de": "Zwei Besessene vor den Grabhöhlen schreien Jesus an.",
+    "keywords": [
+     "zwei Besessene, die aus den Grabstätten herauskamen",
+     "Was haben wir mit dir zu tun, Sohn Gottes?"
+    ]
+   },
+   {
+    "reference": "MAT.8.30-MAT.8.32",
+    "text_de": "Die Dämonen bitten: «Wenn du uns austreibst, schick uns in die Herde der Schweine!»; Jesus sagt: «Geht!»; sie fahren in die Schweine, die ganze Herde stürmt den Abhang hinunter in den See, und sie sterben im Wasser.",
+    "reason_de": "Austreibung mit Wort und sichtbarer Folge (Kriterien 2 und 4).",
+    "recognition_de": "Jesus: «Geht!»; die Schweine stürzen in den See.",
+    "keywords": [
+     "schick uns in die Herde der Schweine!",
+     "sie starben im Wasser"
+    ]
+   },
+   {
+    "reference": "MAT.8.33-MAT.8.34",
+    "text_de": "Die Hirten fliehen, berichten in der Stadt alles, auch das mit den Besessenen; die ganze Stadt kommt heraus und bittet Jesus, aus ihrem Gebiet wegzugehen.",
+    "reason_de": "Ausgang: Ablehnung (Kriterium 3).",
+    "recognition_de": "Die Stadtleute bitten Jesus wegzugehen.",
+    "keywords": [
+     "baten sie, dass er aus ihrem Gebiet weggehe"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Lage von Gadara – Hintergrund"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-ROLLE-BESESSENER",
+   "FIG-ROLLE-ZWEITER-BESESSENER",
+   "FIG-ROLLE-HIRTE",
+   "FIG-GRUPPE-MENGE"
+  ],
+  "places": [
+   "FIG-ORT-GRAB",
+   "FIG-ORT-SEE",
+   "FIG-ORT-STADT"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Begegnung – Bitte – Austreibung – Ablehnung",
+     "range": "MAT.8.28-MAT.8.34",
+     "elements": [
+      {
+       "label": "Zwei gefährliche Besessene kommen aus den Grabstätten entgegen",
+       "ref": "MAT.8.28",
+       "role": "Begegnung"
+      },
+      {
+       "label": "Wortwechsel der Dämonen mit Jesus",
+       "ref": "MAT.8.29-MAT.8.32",
+       "role": "Gespräch",
+       "child": "s2"
+      },
+      {
+       "label": "Die Herde stürmt in den See und stirbt im Wasser",
+       "ref": "MAT.8.32",
+       "role": "Folge"
+      },
+      {
+       "label": "Die Hirten fliehen und berichten in der Stadt",
+       "ref": "MAT.8.33",
+       "role": "Bericht"
+      },
+      {
+       "label": "Die ganze Stadt bittet Jesus, aus ihrem Gebiet wegzugehen",
+       "ref": "MAT.8.34",
+       "role": "Ausgang"
+      }
+     ],
+     "features": {
+      "numbers": [
+       {
+        "ref": "MAT.8.28",
+        "note": "zwei Besessene (bei [[MRK.5.2]] und [[LUK.8.27]] einer); nicht angleichen"
+       }
+      ],
+      "text_forms": [
+       {
+        "ref": "MAT.8.28",
+        "note": "Lesart «Gergesener» (andere Fassungen «Gerasener»); die Arbeitsübersetzung folgt dem SBLGNT."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "dialogue",
+     "subtype": "Dämonen ↔ Jesus",
+     "range": "MAT.8.29-MAT.8.32",
+     "elements": [
+      {
+       "label": "Dämonen: «Was haben wir mit dir zu tun, Sohn Gottes? Bist du hierher gekommen, um uns vor der Zeit zu quälen?»",
+       "ref": "MAT.8.29",
+       "role": "Ruf"
+      },
+      {
+       "label": "Dämonen: «Wenn du uns austreibst, schick uns in die Herde der Schweine!»",
+       "ref": "MAT.8.31",
+       "role": "Bitte"
+      },
+      {
+       "label": "Jesus: «Geht!»",
+       "ref": "MAT.8.32",
+       "role": "Befehl"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "die Dämonen (durch die Besessenen)",
+        "to": "FIG-JESUS",
+        "refs": [
+         "MAT.8.29",
+         "MAT.8.31"
+        ]
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "die Dämonen",
+        "ref": "MAT.8.32"
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Zwei Besessene (nicht angeglichen), Wortwechsel der Dämonen, Folge und Ablehnung vollständig; Lesart Gergesener/Gerasener vermerkt.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "MAT-008",
+  "level": "chapter",
+  "target": "SUM-CH-MAT-008",
+  "reference": "MAT.8.1-MAT.8.34",
+  "children": [
+   "MAT-008-001-004",
+   "MAT-008-005-013",
+   "MAT-008-014-017",
+   "MAT-008-018-022",
+   "MAT-008-023-027",
+   "MAT-008-028-034"
+  ],
+  "core_de": "Nach der Bergpredigt zeigt Jesus seine Macht in Wort und Tat: Er macht einen Aussätzigen rein, heilt den Diener des Hauptmanns, dessen Glauben er rühmt, die Schwiegermutter des Petrus und viele Kranke, er sagt, was Nachfolge kostet, stillt den Sturm auf dem See und treibt im Gebiet der Gadarener Dämonen in eine Schweineherde aus, worauf die Stadt ihn bittet wegzugehen.",
+  "gist_de": "Jesus heilt einen Aussätzigen, den Diener des Hauptmanns und viele Kranke, stillt den Sturm und treibt Dämonen aus.",
+  "gsw": {
+   "gist_de": "Jesus heilt en Ussätzige, de Diener vom Hauptmaa und vili Chranki, stillt de Sturm und triibt Dämone uus."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MAT.8.2-MAT.8.13",
+    "text_de": "Jesus berührt einen Aussätzigen und macht ihn rein, und er heilt den Diener des Hauptmanns mit einem Wort, weil dieser glaubt: «Wie du geglaubt hast, soll dir geschehen.»",
+    "reason_de": "Erste zwei Abschnitte: Heilung durch Berührung und durch das Wort (Kriterien 1 und 4).",
+    "recognition_de": "Feld 1: Jesus berührt den Aussätzigen; der Hauptmann bittet.",
+    "keywords": [
+     "Ich will; werde rein!",
+     "Wie du geglaubt hast, soll dir geschehen"
+    ]
+   },
+   {
+    "reference": "MAT.8.14-MAT.8.22",
+    "text_de": "Jesus heilt die Schwiegermutter des Petrus und am Abend viele Kranke und Besessene – er hat unsere Krankheiten getragen –; zwei, die ihm folgen wollen, hören: Der Menschensohn hat keinen Ort für seinen Kopf; «Folge mir!»",
+    "reason_de": "Dritter und vierter Abschnitt (Kriterium 1).",
+    "recognition_de": "Feld 2: Die Schwiegermutter steht auf und dient; Jesus ruft «Folge mir!».",
+    "keywords": [
+     "sie stand auf und diente ihm",
+     "Folge mir, und lass die Toten ihre Toten begraben!"
+    ]
+   },
+   {
+    "reference": "MAT.8.23-MAT.8.27",
+    "text_de": "Im Sturm wecken ihn die Jünger; er gebietet Winden und See, es wird still, und sie fragen: «Was für einer ist dieser?»",
+    "reason_de": "Fünfter Abschnitt, Erkennungsmoment (Kriterium 4).",
+    "recognition_de": "Feld 3: Jesus stillt den Sturm.",
+    "keywords": [
+     "Herr, rette! Wir gehen zugrunde!",
+     "es wurde eine grosse Stille"
+    ]
+   },
+   {
+    "reference": "MAT.8.28-MAT.8.34",
+    "text_de": "Bei den Gadarenern treibt Jesus die Dämonen zweier Besessener in eine Schweineherde aus, die im See umkommt; die Stadt bittet ihn wegzugehen.",
+    "reason_de": "Sechster Abschnitt, Ausgang mit Ablehnung (Kriterium 3).",
+    "recognition_de": "Feld 4: Die Schweine stürzen in den See, die Besessenen sind frei.",
+    "keywords": [
+     "sie starben im Wasser",
+     "baten sie, dass er aus ihrem Gebiet weggehe"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Einzelheiten der Gespräche (Priester, Befehlsgewalt, Füchse und Vögel) – in den Abschnitten"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-ROLLE-AUSSAETZIGER",
+   "FIG-ROLLE-HAUPTMANN",
+   "FIG-SCHWIEGERMUTTER-PETRUS",
+   "FIG-GRUPPE-JUENGER",
+   "FIG-ROLLE-BESESSENER"
+  ],
+  "places": [
+   "FIG-ORT-SEE"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Heilungen – Nachfolge – Sturm – Austreibung",
+     "range": "MAT.8.1-MAT.8.34",
+     "elements": [
+      {
+       "label": "Ein Aussätziger wird rein",
+       "ref": "MAT.8.1-MAT.8.4",
+       "role": "Abschnitt 1"
+      },
+      {
+       "label": "Der Hauptmann von Kafarnaum",
+       "ref": "MAT.8.5-MAT.8.13",
+       "role": "Abschnitt 2"
+      },
+      {
+       "label": "Die Schwiegermutter des Petrus und viele Heilungen",
+       "ref": "MAT.8.14-MAT.8.17",
+       "role": "Abschnitt 3"
+      },
+      {
+       "label": "Vom Ernst der Nachfolge",
+       "ref": "MAT.8.18-MAT.8.22",
+       "role": "Abschnitt 4"
+      },
+      {
+       "label": "Die Stillung des Sturms",
+       "ref": "MAT.8.23-MAT.8.27",
+       "role": "Abschnitt 5"
+      },
+      {
+       "label": "Die zwei Besessenen bei den Gadarenern",
+       "ref": "MAT.8.28-MAT.8.34",
+       "role": "Abschnitt 6"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "folgen",
+        "refs": [
+         "MAT.8.1",
+         "MAT.8.10",
+         "MAT.8.19",
+         "MAT.8.22",
+         "MAT.8.23"
+        ],
+        "role": "verbindet Heilungen und Nachfolge"
+       }
+      ],
+      "interpretation": [
+       {
+        "note": "Kapitel 8–9 als Gegenstück zur Bergpredigt («Messias des Wortes – Messias der Tat») ist ein Vorschlag der Forschung."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen nach dem Pilot Mt 5–7; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; keine fachliche Prüfung durch eine Person",
+   "summary_de": "Sechs Abschnitte in vier Momenten, jeder Abschnitt erkennbar; Gegenstück zur Bergpredigt als Vorschlag der Forschung gekennzeichnet.",
+   "changes_de": []
+  }
+ }
+]
