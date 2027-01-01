@@ -30,7 +30,7 @@ REFLECTIONS = [
     # Kapitel
     {"id": "REFL-OBA-0003", "subject": "SUM-CH-OBA-001", "order": 1,
      "question_de": "Ist «Wie du getan hast, wird dir getan werden» Drohung, Trost oder beides?",
-     "note_de": "Der Satz steht in der Mitte des Buches ([[OBA.1.15]]) und gilt für «alle Völker».",
+     "note_de": "Der Satz steht in der Mitte des Buches ([[OBA.1.15]]) und gilt für «alle Nationen».",
      "gsw": {"question_de": "Isch «Wie du gmacht häsch, so wird mit dir gmacht» e Drohig, en Troscht oder beides?",
              "note_de": "De Satz staat i de Mitti vom Buech ([[OBA.1.15]]) und gilt für «alli Völker»."}},
     # 1–4
@@ -41,18 +41,18 @@ REFLECTIONS = [
              "note_de": "Edom wont höch i de Felse und seit i sim Herz: «Wär holt mich abe uf de Bode?» ([[OBA.1.3]])."}},
     {"id": "REFL-OBA-0005", "subject": "TU-OBA-001-001-004", "order": 2,
      "question_de": "Wer spricht in diesem Abschnitt eigentlich zu wem?",
-     "note_de": "Ein «wir» hört eine Kunde, ein Bote ruft die Völker, und JHWH redet Edom direkt an ([[OBA.1.1-OBA.1.2]]).",
+     "note_de": "Ein «wir» hört eine Nachricht, ein Bote ruft die Nationen, und JHWH redet Edom direkt an ([[OBA.1.1-OBA.1.2]]).",
      "gsw": {"question_de": "Wär redt i däm Abschnitt eigentli zu wäm?",
              "note_de": "Es «mir» ghört e Nachricht, en Bote rüeft d Völker, und JHWH redt Edom direkt aa ([[OBA.1.1-OBA.1.2]])."}},
     # 5–9
     {"id": "REFL-OBA-0006", "subject": "TU-OBA-001-005-009", "order": 1,
      "question_de": "Was bleibt von Bündnissen, wenn es ernst wird?",
-     "note_de": "«Die Männer deines Friedens» täuschen und überwältigen Edom ([[OBA.1.7]]).",
+     "note_de": "«Die Männer, mit denen du in Frieden lebtest», täuschen und bezwingen Edom ([[OBA.1.7]]).",
      "gsw": {"question_de": "Was bliibt vo Bündnis, wänn s ärnscht gilt?",
              "note_de": "«Dini Fründe» tüüsched und überwältiged Edom ([[OBA.1.7]])."}},
     {"id": "REFL-OBA-0007", "subject": "TU-OBA-001-005-009", "order": 2,
      "question_de": "Warum trifft es gerade die Weisheit Edoms?",
-     "note_de": "JHWH will «die Weisen aus Edom» und «die Einsicht vom Gebirge Esaus» vernichten ([[OBA.1.8]]).",
+     "note_de": "JHWH will «die Weisen aus Edom» und «die Einsicht vom Gebirge Esau» vernichten ([[OBA.1.8]]).",
      "gsw": {"question_de": "Wieso trifft s grad d Wiisheit vo Edom?",
              "note_de": "JHWH wott «di Wiise us Edom» und «de Verstand vom Gebirg vo Esau» vernichte ([[OBA.1.8]])."}},
     # 10–14
@@ -73,13 +73,13 @@ REFLECTIONS = [
              "note_de": "D Reihe fangt mit «lueg nöd … abe» und «fröi dich nöd» aa ([[OBA.1.12]]) und hört mit Gwalt a Flüchtling uuf ([[OBA.1.14]])."}},
     # 15–18
     {"id": "REFL-OBA-0011", "subject": "TU-OBA-001-015-018", "order": 1,
-     "question_de": "Warum weitet sich der Blick hier von Edom auf alle Völker?",
-     "note_de": "«Nahe ist der Tag JHWHs über alle Völker» ([[OBA.1.15]]); zuvor ging es nur um Edom.",
+     "question_de": "Warum weitet sich der Blick hier von Edom auf alle Nationen?",
+     "note_de": "«Nahe ist der Tag JHWHs über alle Nationen» ([[OBA.1.15]]); zuvor ging es nur um Edom.",
      "gsw": {"question_de": "Wieso wiitet sich de Blick da vo Edom uf alli Völker?",
              "note_de": "«Dänn de Tag vo JHWH isch nöch über alli Völker» ([[OBA.1.15]]); vorher isch es nur um Edom gange."}},
     {"id": "REFL-OBA-0012", "subject": "TU-OBA-001-015-018", "order": 2,
      "question_de": "Was ist mit dem Bild vom Trinken gemeint?",
-     "note_de": "«Wie ihr getrunken habt auf meinem heiligen Berg, werden alle Völker trinken» ([[OBA.1.16]]); der Text erklärt das Bild nicht.",
+     "note_de": "«Wie ihr getrunken habt auf meinem heiligen Berg, werden alle Nationen trinken» ([[OBA.1.16]]); der Text erklärt das Bild nicht.",
      "gsw": {"question_de": "Was isch mit em Bild vom Trinke gmeint?",
              "note_de": "«Wie ir trunke händ uf mim heilige Bärg, so trinked alli Völker» ([[OBA.1.16]]); de Text erchlärt s Bild nöd."}},
     # 19–21

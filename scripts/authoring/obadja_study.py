@@ -71,8 +71,8 @@ INTERPRETATIONS = [
   ["Wär s Buech früe datiert, liest d Värs als Warnig vor ere Tat, wo no bevorstaat."],
   ["nöd (Verbot)"]),
  ("INT-OBA-0003", "TU-OBA-001-015-018", ["FIND-OBA-0004", "FIND-OBA-0005"],
-  "Edom steht im Buch nicht nur für ein Nachbarvolk, sondern beispielhaft für alle Völker, die am Tag JHWHs gerichtet werden ([[OBA.1.15-OBA.1.16]]). Spätere jüdische Ausleger haben «Edom» auf Rom bezogen.",
-  "possible", "Der Übergang von Edom zu «allen Völkern» in V. 15 kann auch eine spätere Erweiterung des Buches sein.",
+  "Edom steht im Buch nicht nur für ein Nachbarvolk, sondern beispielhaft für alle Nationen, die am Tag JHWHs gerichtet werden ([[OBA.1.15-OBA.1.16]]). Spätere jüdische Ausleger haben «Edom» auf Rom bezogen.",
+  "possible", "Der Übergang von Edom zu «allen Nationen» in V. 15 kann auch eine spätere Erweiterung des Buches sein.",
   ["Andere betonen, dass das Buch konkret bleibt: Es geht um die Schuld eines bestimmten Nachbarn an einem bestimmten Tag."],
   [("heb", "יוֹם יְהוָה", "Tag JHWHs", "jom JHWH")],
   "Edom staat im Buech nöd nur für es Nochbervolk, sondern bispilhaft für alli Völker, wo am Tag vo JHWH grichtet wärded ([[OBA.1.15-OBA.1.16]]). Spöteri jüdischi Usleger händ «Edom» uf Rom bezoge.",
@@ -131,7 +131,7 @@ RELATIONS = [
 
 BACKGROUND = [
  ("BG-OBA-0001", "TU-OBA-001-001-004", "OBA.1.3", "CTX-OBA-AFTER-587", "probable", "Edom und seine Felsen",
-  "Edom lag südöstlich des Toten Meeres in einem Bergland aus rotem Sandstein mit schwer zugänglichen Höhen; Hauptstadt war Bozra. Durch das Land führten Handelswege. Die Lage galt als sicher, daran knüpft «der du wohnst in den Klüften des Felsens» an.",
+  "Edom lag südöstlich des Toten Meeres in einem Bergland aus rotem Sandstein mit schwer zugänglichen Höhen; Hauptstadt war Bozra. Durch das Land führten Handelswege. Die Lage galt als sicher, daran knüpft «der du in den Klüften des Felsens wohnst» an.",
   "Ob mit «Sela» ein bestimmter Ort gemeint ist, ist offen. Vorgeschlagen werden die edomitische Siedlung auf dem Umm el-Biyara im Talkessel des späteren Petra und es-Sela bei Bozra; Petra selbst ist eine jüngere Gründung der Nabatäer.",
   ["OBA.1.3", "GEN.36.33", "JER.49.13"], [], [("heb", "סֶלַע", "Fels; vielleicht Ortsname Sela", "sela")],
   "Edom und sini Felse",
@@ -151,7 +151,7 @@ BACKGROUND = [
   "Edom isch für sini Wiisheit bekannt gsii ([[JER.49.7]]); de Elifas, eine vo de Fründ vom Hiob, stammt us Teman ([[JOB.2.11]]). Teman isch en Landesteil oder e Sippe vo Edom ([[GEN.36.11]]) und staat i V. 9 für s ganz Land. Druf spilt d Drohig aa, d Wiise vo Edom z vernichte.",
   None, []),
  ("BG-OBA-0004", "TU-OBA-001-015-018", "OBA.1.16", "CTX-OBA-AFTER-587", "high", "Der Becher des Gerichts",
-  "«Trinken» ist bei den Propheten ein Bild für das Gericht: Gott reicht den Völkern einen Becher, den sie leeren müssen ([[JER.25.15-JER.25.29]]); auch Edom wird ihn trinken ([[LAM.4.21]]). «Ihr» in V. 16 kann Juda meinen, das den Becher schon getrunken hat, oder Edom, das auf dem Zion gefeiert hat.",
+  "«Trinken» ist bei den Propheten ein Bild für das Gericht: Gott reicht den Nationen einen Becher, den sie leeren müssen ([[JER.25.15-JER.25.29]]); auch Edom wird ihn trinken ([[LAM.4.21]]). «Ihr» in V. 16 kann Juda meinen, das den Becher schon getrunken hat, oder Edom, das auf dem Zion gefeiert hat.",
   "Wer mit «ihr» gemeint ist, ist umstritten.",
   ["JER.25.15-JER.25.29", "LAM.4.21"], [], [],
   "De Becher vom Gricht",
