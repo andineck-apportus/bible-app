@@ -172,7 +172,7 @@ Die Urtexte haben keine Anführungszeichen; sie sind eine Entscheidung der Über
 - ἔθνη ist «Völker», auch in Zitaten aus dem Alten Testament; «Heiden» nur, wo der Text selbst Nichtjuden im Gegensatz zu Israel meint, mit Entscheid. Einzahl ἔθνος «Volk»; «Nation», wo im selben Zusammenhang λαός «Volk» steht.
 - Zitate aus dem Alten Testament folgen dem griechischen Wortlaut der Stelle, nicht dem hebräischen Text.
 
-**Mundart:** [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md) gilt vollständig. `buch_text.py` prüft gegen `scripts/mundart.py` und die strengere Liste in `scripts/authoring/lukas_einheitlich.py` und nennt die gültige Form.
+**Mundart:** [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md) gilt vollständig. `buch_text.py` prüft gegen `scripts/mundart.py` und die strengere Liste in `scripts/authoring/lukas_einheitlich.py` und nennt die gültige Form. Eine neu festgelegte Form gilt für alle Bücher: Regel in [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md) und `scripts/mundart.py`, dann `python3 scripts/authoring/mundart_angleichen.py` (Probelauf, schreibt nichts; mit `--zeige` jeder Vers vorher und nachher), die Fundstellen im Satz ansehen und erst danach mit `--schreibe` und gesetztem `BIBLE_REVISION_REASON` anwenden.
 
 **Leitbegriffe über die Bücher hinweg** (redaktioneller Vorschlag vom 2026-12-27, fachlich nicht geprüft). Weil mehrere Bücher gleichzeitig entstehen, gelten diese Wiedergaben überall, wo der Satz sie trägt; Abweichungen mit Entscheid. «Hochdeutsch / Züritüütsch»; steht nur eine Form, ist sie in beiden gleich.
 

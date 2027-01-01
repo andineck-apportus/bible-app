@@ -131,7 +131,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0029", "subject": "TU-JHN-003-016-021", "order": 1,
      "question_de": "Was heisst es, dass Gott «die Welt» liebt – und nicht nur einige?",
      "note_de": "Im selben Abschnitt liebt «die Welt» die Finsternis mehr als das Licht ([[JHN.3.16]], [[JHN.3.19]]).",
-     "gsw": {"question_de": "Was heisst s, dass Gott «d Wält» liebt – und nöd nur es paar?", "note_de": "Im gliiche Abschnitt hät «d Wält» d Fiischteri lieber als s Liecht ([[JHN.3.16]], [[JHN.3.19]])."}},
+     "gsw": {"question_de": "Was heisst s, dass Gott «d Wält» liebt – und nöd nur es paar?", "note_de": "Im gliiche Abschnitt hät «d Wält» d Dunkelheit lieber als s Liecht ([[JHN.3.16]], [[JHN.3.19]])."}},
     {"id": "REFL-JHN-0030", "subject": "TU-JHN-003-016-021", "order": 2,
      "question_de": "«Das aber ist das Gericht: Das Licht ist in die Welt gekommen …»: Was heisst «Gericht», wenn es so beschrieben wird?",
      "gsw": {"question_de": "«Und das isch s Gricht: S Liecht isch i d Wält choo …»: Was heisst «Gricht», wänn s eso beschribe wird?"}},
@@ -286,7 +286,7 @@ REFLECTIONS = [
      "gsw": {"question_de": "Si beruefed sich druf, dass si sini Eltere känned: Chan Vertrautheit de Blick verstelle – oder au schärfe?", "note_de": "«Isch das nöd Jesus, de Sohn vom Josef, wo mir sin Vatter und sini Mueter känned?» ([[JHN.6.42]])"}},
     {"id": "REFL-JHN-0068", "subject": "TU-JHN-006-041-051", "order": 2,
      "question_de": "Niemand kann kommen, wenn der Vater ihn nicht «zieht»: Was löst dieses Wort bei dir aus?",
-     "gsw": {"question_de": "Niemer chan choo, wänn de Vatter en nöd «zieht»: Was löst das Wort bi dir uus?"}},
+     "gsw": {"question_de": "Niemer cha choo, wänn de Vatter en nöd «zieht»: Was löst das Wort bi dir uus?"}},
     # TU-JHN-006-052-059
     {"id": "REFL-JHN-0069", "subject": "TU-JHN-006-052-059", "order": 1,
      "question_de": "Die Zuhörer streiten über das Wort vom Fleisch: Was macht es so anstössig?",
@@ -722,7 +722,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0175", "subject": "TU-JHN-016-001-004", "order": 1,
      "question_de": "Wie kann jemand meinen, Gott zu dienen, wenn er andere verfolgt?",
      "note_de": "Jesus sagt es voraus und nennt den Grund: «weil sie weder den Vater noch mich erkannt haben» ([[JHN.16.2-JHN.16.3]]).",
-     "gsw": {"question_de": "Wie chan öpper meine, er dieni Gott, wänn er anderi verfolgt?", "note_de": "Jesus seit s voruus und nännt de Grund: «wil si weder de Vatter no mich erchännt händ» ([[JHN.16.2-JHN.16.3]])."}},
+     "gsw": {"question_de": "Wie cha öpper meine, er dieni Gott, wänn er anderi verfolgt?", "note_de": "Jesus seit s voruus und nännt de Grund: «wil si weder de Vatter no mich erchännt händ» ([[JHN.16.2-JHN.16.3]])."}},
     {"id": "REFL-JHN-0176", "subject": "TU-JHN-016-001-004", "order": 2,
      "question_de": "Jesus kündigt an, man werde die Jünger aus der Synagoge ausschliessen: Wie klingt dieser Satz für die Ausgeschlossenen, und wie aus der Sicht der Synagoge?",
      "note_de": "Manche Forschende sehen darin Erfahrungen der ersten Leser, andere halten das für unsicher ([[JHN.16.2]]).",
@@ -847,7 +847,7 @@ REFLECTIONS = [
     {"id": "REFL-JHN-0205", "subject": "TU-JHN-018-039-040", "order": 1,
      "question_de": "Barabbas statt Jesus: Was sagt diese Wahl über die Stimmung des Augenblicks?",
      "note_de": "«Barabbas aber war ein Räuber» – mit diesem knappen Satz endet das Kapitel ([[JHN.18.40]]).",
-     "gsw": {"question_de": "De Barabbas statt Jesus: Was seit die Wahl über d Stimmig vom Augeblick?", "note_de": "«De Barabbas isch aber en Röiber gsii» – mit däm churze Satz hört s Kapitel uf ([[JHN.18.40]])."}},
+     "gsw": {"question_de": "De Barabbas statt Jesus: Was seit die Wahl über d Stimmig vom Augeblick?", "note_de": "«De Barabbas isch aber en Röiber gsii» – mit däm churze Satz hört s Kapitel uuf ([[JHN.18.40]])."}},
     {"id": "REFL-JHN-0206", "subject": "TU-JHN-018-039-040", "order": 2,
      "question_de": "Wie hat Barabbas diesen Tag wohl erlebt?",
      "gsw": {"question_de": "Wie hät de Barabbas dä Tag ächt erläbt?"}},
@@ -1378,7 +1378,7 @@ RECEPTIONS = [
      },
      "gsw": {
       "period_de": "1965 bis hüt",
-      "text_de": "D Passionsgschicht vom Johannes, i dere oft pauschal «d Jude» handled, isch dur Jahrhundert zur Aachlag vo allne Jude bruucht worde und hät Judefiindschaft gnährt. S Zweit Vatikanisch Konzil haltet i de Erchlärig «Nostra aetate» fescht: Zwar hebed jüdischi Obrigkeite mit ire Aahänger uf de Tod vo Christus drängt (mit Verwiis uf [[JHN.19.6]]); aber me dörf das Gscheh weder allne Jude, wo dänn gläbt händ, no de hütige Jude zur Lascht legge. Nöieri Uslegig fröget, wän s Evangelium mit «de Jude» jewiils meint."
+      "text_de": "D Passionsgschicht vom Johannes, i dere oft pauschal «d Jude» handled, isch dur Jahrhundert zur Aachlag vo allne Jude bruucht worde und hät Judefiindschaft gnährt. S Zweit Vatikanisch Konzil haltet i de Erchlärig «Nostra aetate» fescht: Zwar hebed jüdischi Obrigkeite mit ire Aahänger uf de Tod vo Christus drängt (mit Verwiis uf [[JHN.19.6]]); aber me darf das Gscheh weder allne Jude, wo dänn gläbt händ, no de hütige Jude zur Lascht legge. Nöieri Uslegig fröget, wän s Evangelium mit «de Jude» jewiils meint."
      }
     },
     {

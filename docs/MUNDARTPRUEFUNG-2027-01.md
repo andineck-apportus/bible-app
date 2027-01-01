@@ -1,6 +1,6 @@
 # Mundartprüfung: Sind die früh übersetzten Bücher schwächer?
 
-Stand 2027-01-01. Geprüft haben Instanzen, keine Person aus Zürich: **keine muttersprachliche Prüfung**. Am Bibeltext ist nichts geändert.
+Stand 2027-01-01. Geprüft haben Instanzen, keine Person aus Zürich: **keine muttersprachliche Prüfung**. Die Prüfung selbst hat am Bibeltext nichts geändert; seit v1.73 (2027-01-01) sind die Formen angeglichen und die Nebenfunde behoben ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Angleichung vom 1.1.2027»). Zitate und Zahlen hier zeigen den Stand davor.
 
 ## Ergebnis
 
@@ -291,7 +291,7 @@ Nicht entschieden, nur gesammelt. Zahlen: früh + neu im Bibeltext.
 
 ## Nebenfunde
 
-Nicht behoben, am Urtext nachgesehen:
+Am Urtext nachgesehen, behoben mit v1.73:
 - **[[MAT.13.28-MAT.13.30]], Inhalt:** Die Knechte wollen das Unkraut einsammeln (συλλέγω), ausgerissen würde dabei der Weizen (ἐκριζόω). Das Hochdeutsche trennt das («einsammeln», «ausreisst»), die Mundart sagt beides «usriisse». Ein Entscheid dazu fehlt.
 - **[[RUT.3.15]], missverständlich:** «heb en uuf» meint wohl «halt ihn auf» wie das Hochdeutsche, lässt sich aber als «heb ihn auf» verstehen. Der Urtext sagt «fass ihn, halt ihn fest» (אָחַז).
 - **[[JHN.8.44]]:** Der SBLGNT hat ἔστηκεν, in den Grammatikdaten des Projekts als Imperfekt bestimmt; beide Sprachen sagen «steht», ein Entscheid dazu fehlt. Zu prüfen.

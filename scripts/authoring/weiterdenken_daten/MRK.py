@@ -232,7 +232,7 @@ _Q = [
     # 4,26–29
     (58, _tu("004-026-029"), 1, "Was kann der Mensch tun, und was geschieht von selbst?",
      "Der Same sprosst und wächst – «er selbst weiss nicht, wie» ([[MRK.4.27]]).",
-     "Was chan de Mänsch tue, und was gscheht vo sälber?",
+     "Was cha de Mänsch tue, und was gscheht vo sälber?",
      "De Same spriesst und wachst – «er sälber weiss nöd, wie» ([[MRK.4.27]])."),
     (59, _tu("004-026-029"), 2, "Wo erlebst du Wachstum, das du nicht machen kannst?",
      None, "Wo erläbsch du Wachstum, wo d nöd mache chasch?", None),
@@ -264,7 +264,7 @@ _Q = [
      "Wieso bitted d Lüüt Jesus, ires Gebiet z verlaa?",
      "Si gsehnd de Bsässe aagleit und bi Verstand – und händ Angscht ([[MRK.5.15]], [[MRK.5.17]])."),
     (67, _tu("005-001-020"), 2, "Warum darf der Geheilte nicht mitgehen?",
-     None, "Wieso dörf de Gheilt nöd mitgaa?", None),
+     None, "Wieso darf de Gheilt nöd mitgaa?", None),
     (68, _tu("005-001-020"), 3, "Was macht einen Menschen so einsam, dass er in den Grabstätten wohnt?",
      None, "Was macht en Mänsch so einsam, dass er i de Greber wohnt?", None),
     # 5,21–24
@@ -292,7 +292,7 @@ _Q = [
     # ---------- Kapitel 6 ----------
     (75, _ch(6), 1, "Warum wird mitten in die Aussendung der Zwölf der Tod des Johannes erzählt?",
      "Zwischen Aussendung und Rückkehr der Apostel steht die Geschichte, wie Herodes Johannes enthaupten liess ([[MRK.6.7]], [[MRK.6.14-MRK.6.29]], [[MRK.6.30]]).",
-     "Wieso wird mitts i d Ussendig vo de Zwölf de Tod vom Johannes verzellt?",
+     "Wieso wird zmitzt i d Ussendig vo de Zwölf de Tod vom Johannes verzellt?",
      "Zwüsche de Ussendig und de Ruggchehr vo de Apostel staat d Gschicht, wie de Herodes de Johannes hät la chöpfe ([[MRK.6.7]], [[MRK.6.14-MRK.6.29]], [[MRK.6.30]])."),
     # 6,1–6
     (76, _tu("006-001-006"), 1, "Warum ist es so schwer, jemanden neu zu sehen, den man schon lange kennt?",
@@ -893,7 +893,7 @@ RECEPTIONS = [
                                  "Bestätigt: R. Eliezer erlaubt, ein Gelübde «wegen der Ehre von Vater und Mutter» zu öffnen; die Weisen verbieten es, ausser wenn die Sache zwischen ihm und seinen Eltern liegt. Kein Bezug auf [[MRK.7]] auf der Seite.")]),
                       "result": "partly"},
      "gsw": {"period_de": "öppe 200 (Mischna)",
-             "text_de": "Au di rabbinisch Tradition kännt s Problem, dass es Glübd de Eltere Hilf chan entzieh: Nach em Rabbi Eliezer dörf me so es Glübd mit Rücksicht uf d Ehr vo Vatter und Mueter löse; d Mehrheit vo de Glehrte isch zrugghaltender und laat s nur zue, wo s Glübd d Eltere sälber betrifft. D Mischna zeigt, dass d Frag hinder [[MRK.7.11-MRK.7.12]] au innerjüdisch verhandlet worde isch."}},
+             "text_de": "Au di rabbinisch Tradition kännt s Problem, dass es Glübd de Eltere Hilf cha entzieh: Nach em Rabbi Eliezer darf me so es Glübd mit Rücksicht uf d Ehr vo Vatter und Mueter löse; d Mehrheit vo de Glehrte isch zrugghaltender und laat s nur zue, wo s Glübd d Eltere sälber betrifft. D Mischna zeigt, dass d Frag hinder [[MRK.7.11-MRK.7.12]] au innerjüdisch verhandlet worde isch."}},
     {"id": "RCPT-MRK-0008", "subject": _tu("010-017-031"), "tradition": "church_fathers", "period_de": "um 200",
      "text_de": "Clemens von Alexandria legt in einer eigenen Schrift «Welcher Reiche wird gerettet?» die Geschichte nach dem Wortlaut des Markusevangeliums aus. Er versteht den Auftrag, alles zu verkaufen, nicht als Gebot, den Besitz wegzugeben, sondern als Aufforderung, die Leidenschaften der Seele abzulegen; Reichtum sei ein Werkzeug, das gut oder schlecht gebraucht werden kann. Andere, etwa in der Mönchsbewegung, haben das Wort wörtlich genommen.",
      "sources_de": ["Clemens von Alexandria, Welcher Reiche wird gerettet? (Quis dives salvetur) 5; 11–14"], "confidence": "high",
@@ -948,7 +948,7 @@ RECEPTIONS = [
                               "https://en.wikipedia.org/wiki/St_Mark_Passion,_BWV_247",
                               "Bestätigt: Erstaufführung Karfreitag, 23. März 1731, Leipzig; Libretto Picander, 1732 gedruckt erhalten; Musik verloren; Rekonstruktionen vor allem aus der Trauer-Ode BWV 198; Rezitative und Turba-Chöre fehlen.")]),
      "gsw": {"period_de": "1731",
-             "text_de": "De Johann Sebastian Bach füert am Karfriitig 1731 z Leipzig e Markus-Passion uf (BWV 247), mit Dichtige vom Picander. De Text isch erhalte, d Musig verlore; Rekonstruktione griifed vor allem uf d Trauer-Ode vom Bach (BWV 198) zrugg und müend d Evangelie-Rezitativ ergänze."}},
+             "text_de": "De Johann Sebastian Bach füert am Karfriitig 1731 z Leipzig e Markus-Passion uuf (BWV 247), mit Dichtige vom Picander. De Text isch erhalte, d Musig verlore; Rekonstruktione griifed vor allem uf d Trauer-Ode vom Bach (BWV 198) zrugg und müend d Evangelie-Rezitativ ergänze."}},
     {"id": "RCPT-MRK-0014", "subject": _tu("016-009-020"), "tradition": "modern_scholarship", "period_de": "19.–21. Jahrhundert",
      "text_de": "Der längere Schluss [[MRK.16.9-MRK.16.20]] fehlt in den beiden ältesten vollständigen Bibelhandschriften, dem Codex Sinaiticus und dem Codex Vaticanus, steht aber in fast allen anderen Handschriften. Die Forschung hält ihn überwiegend für eine spätere Ergänzung; viele Bibelausgaben drucken ihn mit einem Hinweis oder in Klammern. In der kirchlichen Lesung wird er weiterhin verwendet.",
      "sources_de": ["Codex Sinaiticus", "Codex Vaticanus"], "confidence": "high",

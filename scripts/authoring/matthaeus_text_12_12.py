@@ -121,7 +121,7 @@ GSW = {
  "MAT.12.15": "[Jesus]{1,3} [aber]{2} [hät das gmerkt]{4} und [isch]{5} [vo deet]{6} [wäggange]{5}. Und{7} [vili]{10} [sind]{8} [ihm]{9} [nachegange]{8}, und{11} [er hät]{12} [si]{13} [alli]{14} [gheilt]{12}.",
  "MAT.12.16": "Und{1} [er hät]{2} [ine]{3} [sträng verbote]{2}, [en]{7} [bekannt]{6} [z mache]{8}, ~4(ἵνα «dass» im Infinitiv enthalte) ~5(μή «nöd» im «verbote» enthalte)",
  "MAT.12.17": "[damit]{1} [sich erfüllt]{2}, [was]{3} [dur]{5} [de Prophet]{7,8} [Jesaja]{6} [gseit worde isch]{4}: ~9(λέγοντος «wo seit» leitet s Zitat ii; mit em Doppelpunkt widergää)",
- "MAT.12.18": "«[Lueg]{1}, [min]{4} [Chnächt]{2,3}, [wo]{5} [ich usgwählt han]{6}, [min]{9} [Gliebte]{7,8}, [a]{10} [däm]{11} [ich]{13,14,15} [Fröid]{12} [han]{12}! [Ich]{16} [lege]{16} [min]{19} [Geischt]{17,18} [uf]{20} [ihn]{21}, und{22} [er]{26} [verchündet]{26} [de Völker]{24,25} [s Rächt]{23}.",
+ "MAT.12.18": "«[Lueg]{1}, [min]{4} [Chnächt]{2,3}, [wo]{5} [ich usgwählt han]{6}, [min]{9} [Gliebte]{7,8}, [a]{10} [däm]{11} [ich]{13,14,15} [Fröid]{12} [han]{12}! [Ich]{16} [legge]{16} [min]{19} [Geischt]{17,18} [uf]{20} [ihn]{21}, und{22} [er]{26} [verchündet]{26} [de Völker]{24,25} [s Rächt]{23}.",
  "MAT.12.19": "[Er]{2} [strittet]{2} [nöd]{1} [und]{3} [schreit]{4} [nöd]{3}, [und niemer]{5,7} [ghört]{6} [uf]{8} [de Strasse]{9,10} [sini]{13} [Stimm]{11,12}.",
  "MAT.12.20": "[Es gchnickts]{2} [Rohr]{1} [bricht er]{4} [nöd]{3} [ab]{4}, und{5} [en glimmende]{7} [Docht]{6} [löscht er]{9} [nöd]{8} [uus]{9}, [bis]{10} [er]{12} [em Rächt]{15,16} [zum]{13} [Sieg]{14} [verholfe hät]{12}. ~11(ἄν laat de Ziitpunkt offe; nöd eigens widergää)",
  "MAT.12.21": "Und{1} [uf sin]{2,4} [Name]{3} [hoffed]{6} [d Völker]{5}.»",

@@ -81,7 +81,7 @@ REFLECTIONS = [
      "question_de": "Wie wird aus einer kleinen Gruppe in Jerusalem eine Bewegung bis nach Rom?",
      "note_de": "Die Apostelgeschichte folgt dem Weg «in Jerusalem und in ganz Judäa und Samarien und bis ans Ende der Erde» ([[ACT.1.8]]) und endet mit Paulus in Rom ([[ACT.28.30-ACT.28.31]]).",
      "gsw": {"question_de": "Wie wird us ere chliine Gruppe z Jerusalem e Bewegig bis uf Rom?",
-             "note_de": "D Apostelgschicht folgt em Wäg «z Jerusalem und i ganz Judäa und Samarie und bis as Änd vo de Erde» ([[ACT.1.8]]) und hört mit em Paulus z Rom uf ([[ACT.28.30-ACT.28.31]])."}},
+             "note_de": "D Apostelgschicht folgt em Wäg «z Jerusalem und i ganz Judäa und Samarie und bis as Änd vo de Erde» ([[ACT.1.8]]) und hört mit em Paulus z Rom uuf ([[ACT.28.30-ACT.28.31]])."}},
     {"id": "REFL-ALL-0014", "subject": "SUM-GROUP-08", "order": 1,
      "question_de": "Wie liest man Briefe, die an andere Menschen geschrieben wurden?",
      "note_de": "Die Paulusbriefe antworten auf bestimmte Fragen und Konflikte bestimmter Gemeinden und Personen.",
@@ -96,7 +96,7 @@ REFLECTIONS = [
      "question_de": "Wie wirken Bilder von Untergang und neuer Welt auf Menschen, die bedrängt sind?",
      "note_de": "Die Offenbarung richtet sich an sieben Gemeinden in Kleinasien ([[REV.1.4]]) und endet mit dem Bild einer neuen Stadt ([[REV.21.1-REV.21.4]]).",
      "gsw": {"question_de": "Wie würked Bilder vo Undergang und nöier Wält uf Mänsche, wo bedrängt sind?",
-             "note_de": "D Offebarig richtet sich a sibe Gmeinde z Chliiasie ([[REV.1.4]]) und hört mit em Bild vo ere nöie Stadt uf ([[REV.21.1-REV.21.4]])."}},
+             "note_de": "D Offebarig richtet sich a sibe Gmeinde z Chliiasie ([[REV.1.4]]) und hört mit em Bild vo ere nöie Stadt uuf ([[REV.21.1-REV.21.4]])."}},
 ]
 
 RECEPTIONS = [

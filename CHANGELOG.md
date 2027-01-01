@@ -2,6 +2,18 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.73 — 2027-01-01 — Züritüütsch angeglichen: «Dunkelheit» statt «Fiischteri», drei Stellen am Urtext berichtigt
+
+- **Geprüft, ob die früh übersetzten Bücher auf Züritüütsch schwächer sind** ([MUNDARTPRUEFUNG-2027-01.md](docs/MUNDARTPRUEFUNG-2027-01.md)): im Klang nicht, bei den Regeln schon. Geurteilt haben prüfende Instanzen, keine Person aus Zürich.
+- **«Dunkelheit» statt «Fiischteri» und «Finschternis»** (Entscheid Andi Neck 2027-01-01), in Lesetext, Wortzuordnung, Entscheiden, Zitaten, Zusammenfassungen und Erklärtexten. Wo der Urtext zwei Wörter für Dunkel nebeneinander hat, bleiben sie unterscheidbar: «vo de Dunkelheit und vom tüüfe Dunkel» in [[JOL.2.2]] und [[ZEP.1.15]], dazu sieben weitere Verse, je mit Entscheid; [[PSA.97.2]] ist an die gleiche Fügung angeglichen. Das Hochdeutsche bleibt «Finsternis».
+- **Formen in allen 66 Büchern gleich** ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), «Angleichung vom 1.1.2027»): «zmitzt» statt «mitten», «usegange» in einem Wort, «darf» in der Aussage, «din ganze Liib», «di Ältischte», «häb kei Angscht» und weitere. `scripts/mundart.py` prüft sie. Mit den Versen oben und den drei Stellen unten sind es im Züritüütschen 331 geänderte Verse in 51 Büchern, im Hochdeutschen zwei.
+- **Drei Stellen am Urtext berichtigt,** je mit Entscheid beim Vers und von einer unbeteiligten Instanz gegengelesen:
+  - [[MAT.13.28-MAT.13.30]] und [[MAT.13.40]], Züritüütsch: Das Unkraut wird «zämegläse» (συλλέγω), ausgerissen würde der Weizen (ἐκριζόω). Bisher stand für beides «usriisse».
+  - [[RUT.3.15]], beide Sprachen: «halt ihn fest» / «heb en fescht» (אָחַז) statt «halt ihn auf» / «heb en uuf», das sich auch als «anhalten» oder «aufheben» lesen liess.
+  - [[JHN.8.44]], beide Sprachen: «er stand nicht in der Wahrheit» / «er isch nöd i de Wahrheit gstande», nach der Form im SBLGNT (οὐκ ἔστηκεν). Die Lesart mit «er steht» (οὐχ ἕστηκεν) steht beim Vers.
+- **Werkzeug:** `scripts/authoring/mundart_angleichen.py` ist ohne Angabe ein Probelauf und schreibt nur noch mit `--schreibe` und einem Grund; Unbekanntes bricht ab. Bisher schrieb es bei jedem Aufruf ausser `--probe`, auch bei `--help`. Wortzuordnung und Entscheide führt es nach der Stelle im Vers nach.
+- **Offen für Andi Neck:** dreizehn Zweifelsfälle aus der Prüfung und sieben neue, darunter «fiischter» ([STATUS-UND-ROADMAP.md](docs/STATUS-UND-ROADMAP.md)).
+
 ## v1.72 — 2027-01-01 — Bibelstellen führen immer zum eigenen Text
 
 - **Kein Verweis mehr auf bibleserver.com** ([LESEFLUSS.md](docs/LESEFLUSS.md), Regel 19): Der Ausweg zur Lutherbibel galt für Bücher, die hier noch fehlten. Seit v1.70 haben alle 66 Bücher Text. Entfernt sind der Link, sein Zeichen «↗», der Satz dazu bei den Orten und die Umrechnung der Verszählung in `scripts/build_app.py`, die nur diesem Link diente. `scripts/zaehlung_de.py` bleibt, die Schnittstelle braucht es.

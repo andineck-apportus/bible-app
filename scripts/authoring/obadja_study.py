@@ -103,7 +103,7 @@ APPLICATIONS = [
   "Heute kann das heissen: Schadenfreude über das Unglück anderer, auch in sozialen Medien, und schweigendes Zuschauen bei Unrecht in der Nachbarschaft oder unter Bekannten sind nicht harmlos.",
   "Obadja spricht von Völkern im Krieg; der Text lässt sich nicht einfach auf persönliche Beziehungen übertragen. Er darf auch nicht dazu dienen, heutige Völker als «Edom» zu brandmarken oder Rache zu rechtfertigen.",
   "Hüt cha das heisse: Schadefröid über s Unglück vo andere, au i soziale Medie, und schwiigends Zueluege bi Unrächt i de Nochberschaft oder under Bekannte sind nöd harmlos.",
-  "De Obadja redt vo Völker im Chrieg; de Text laat sich nöd eifach uf persönlichi Beziehige übertrage. Er dörf au nöd defür bruucht wärde, hütigi Völker als «Edom» z brandmarke oder Raach z rächtfertige."),
+  "De Obadja redt vo Völker im Chrieg; de Text laat sich nöd eifach uf persönlichi Beziehige übertrage. Er darf au nöd defür bruucht wärde, hütigi Völker als «Edom» z brandmarke oder Raach z rächtfertige."),
  ("APP-OBA-0002", "PRIN-OBA-0002",
   "Wer sich sicher fühlt, weil er stark, reich oder gut vernetzt ist, kann sich an Edom erinnern: Gerade die Verbündeten haben es getäuscht ([[OBA.1.7]]).",
   "Das ist eine Übertragung; der Text spricht vom Gericht Gottes über ein Volk, nicht von Lebensklugheit.",

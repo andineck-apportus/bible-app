@@ -137,9 +137,43 @@ with tempfile.TemporaryDirectory() as t:
                      ("Er rüeft em Volk zue, hät hinder em Bueb häre grüeft und rüeft zu dir. Uf em Bärg rüeft Jesus.", "Er rüeft em Volk zue, hät hinder em Bueb häre grüeft und rüeft zu dir. Uf em Bärg rüeft Jesus."),
                      ("händ das ghört und händ zu ihm gseit", "händ das ghört und händ zuen em gseit"),
                      ("De Verklärig vo Jesus erklärt er am sibete Tag, sibetuusig", "De Verklärig vo Jesus erchlärt er am sibte Tag, sibetuusig"),
+                     # Angleichung vom 1.1.2027 samt «Dunkelheit» (Entscheid Andi Neck 2027-01-01)
+                     ("D{1} Fiischteri{2} isch{3} fiischter{4}, e{5} Sunnefinschternis{6} bringt{7} Finschternis{8}", "D{1} Dunkelheit{2} isch{3} fiischter{4}, e{5} Sunnefinschternis{6} bringt{7} Dunkelheit{8}"),
+                     ("isch{1} us{2} em{3} Huus{4} [use]{1} [gange]{1}, [häre choo]{5}, [zrugg]{6} z{7} [gaa]{6}.", "isch{1} us{2} em{3} Huus{4} [use]{1}[gange]{1}, [härechoo]{5}, [zrugg]{6}z{7}[gaa]{6}."),
+                     ("isch vor ine häre gange und da häre choo. Abe fahrt iri Pracht, vorwärts oder zrugg gaat er, uf em Wäg zrugg gaat si.", None),
+                     ("Das{1} dörf{2} nöd{3} passiere{4}. Er{5} bittet{6}, [dass er]{7} dörf{8} bliibe{9}.", "Das{1} darf{2} nöd{3} passiere{4}. Er{5} bittet{6}, [dass er]{7} dörf{8} bliibe{9}."),
+                     ("Stand{1} uf{1}! Er{2} gaat{3} [vo Zion]{4} us{5}, us{6} em{7} Huus{8} uf{9} d{10} Strass{11}.", "Stand{1} uuf{1}! Er{2} gaat{3} [vo Zion]{4} uus{5}, us{6} em{7} Huus{8} uf{9} d{10} Strass{11}."),
+                     ("«warte uf» und «vo sich us»", "«warte uf» und «vo sich uus»"),
+                     ("Wär{1} chan{2} wohne{3}? Chan{4} [en Maa]{5}? Da{6} chan{7} er{8} nöd{9}, wil{10} er{11} nöd{12} chan{13}.", "Wär{1} cha{2} wohne{3}? Chan{4} [en Maa]{5}? Da{6} chan{7} er{8} nöd{9}, wil{10} er{11} nöd{12} cha{13}."),
+                     ("De{1} da{2} isch{3} mitten{4} under{5} öi{6}, din{7} ganz{8} Liib{9}, am{10} eint{11}", "Dä{1} da{2} isch{3} zmitzt{4} under{5} öi{6}, din{7} ganze{8} Liib{9}, am{10} einte{11}"),
+                     ("d{1} Ältischte{2} sind{3} Lugner{4}, vo{5} jeder{6} Sünd{7}; es{8} reut{9} mich{10}, hab{11} kei{12} Angscht{13}", "di{1} Ältischte{2} sind{3} Lügner{4}, vo{5} jedere{6} Sünd{7}; es{8} röit{9} mich{10}, häb{11} kei{12} Angscht{13}"),
+                     ("füürechoo, überegfaare, gsündigt, er grüezt, s Füüre, d Mitti, Unchruut", "fürechoo, überegfahre, gsündiget, er grüesst, s Füüre, d Mitti, Uchruut"),
                      ("er befilt, ich gibe, das gschiet, er findet settigs Guldigs", "er befiehlt, ich gib, das gscheht, er findt söttigs Goldigs")):
+        neu = neu or alt   # None: bleibt, wie es ist
         assert mundart_angleichen.auszeichnung(alt) == neu, mundart_angleichen.auszeichnung(alt)
         assert not mundart_angleichen.mundart.pruefe(neu), mundart_angleichen.mundart.pruefe(neu)
+    # Zuordnung nach der Stelle im Vers: «us» als Verhältniswort bleibt, als Verbteil wird es lang; zusammengeschriebene Teile bleiben getrennt zugeordnet
+    alt = "Er isch us em Huus use gange und rüeft vom Dach us, d Ältischte und d Fraue chömed."
+    neu = mundart_angleichen.text(alt)
+    assert neu == "Er isch us em Huus usegange und rüeft vom Dach uus, di Ältischte und d Fraue chömed.", neu
+    E = {"alignments": [{"reference": "GEN.1.1", "target": z} for z in ("isch … gange", "use", "us em Huus", "vom Dach us", "d Ältischte", "d")]}
+    fehlt = mundart_angleichen.zuordnung({"GEN.1.1": alt}, {"GEN.1.1": neu}, E)
+    assert [e["target"] for e in E["alignments"]] == ["isch … gange", "use", "us em Huus", "vom Dach uus", "di Ältischte", "d"], E
+    assert fehlt == [("GEN.1.1", "d (Stelle nicht eindeutig)")], fehlt
+    v = "de Jesaja, …, de Haschabja isch mitten drin"   # «…» im Vers ist eine Lücke im Urtext, kein Sprung in der Zuordnung
+    w = mundart_angleichen.text(v)
+    assert mundart_angleichen.nachgefuehrt("de Jesaja, …, de Haschabja", v, w, mundart_angleichen.abbildung(v, w)) == "de Jesaja, …, de Haschabja"
+    assert mundart_angleichen.nachgefuehrt("de Jesaja … mitten", v, w, mundart_angleichen.abbildung(v, w)) == "de Jesaja … zmitzt"
+    # Geschrieben wird nur mit --schreibe und einem Grund; Unbekanntes bricht ab, --help erklärt und schreibt nichts
+    os.environ.pop("BIBLE_REVISION_REASON", None)
+    assert not mundart_angleichen.argumente([]).schreibe and mundart_angleichen.argumente(["--probe", "--ohne", "JDG"]).ohne == "JDG"
+    for falsch, code in ((["--schreibe"], 2), (["--schreib"], 2), (["--probe", "--schreibe"], 2), (["JDG"], 2), (["--ohne", "XYZ"], 2), (["--help"], 0)):
+        with contextlib.redirect_stderr(io.StringIO()), contextlib.redirect_stdout(io.StringIO()):
+            try:
+                mundart_angleichen.argumente(falsch)
+                raise AssertionError(f"{falsch} nicht abgewiesen")
+            except SystemExit as e:
+                assert e.code == code, (falsch, e.code)
     assert mundart_angleichen.auszeichnung("vorus{22,23}[gschickt]{19}, damit{17} er{3} vorus{4} gaat{5}") == "vorus{22,23}[gschickt]{19}, damit{17} er{3} voruus{4} gaat{5}"
     assert _lib.parse("er{1}: «~2(x) [Willst du]{3}?»")[0] == "er: «Willst du?»"
     assert _lib.parse("Volk{1}: ~2,3(leitet die Rede ein) «Wer{4}») ~5-6")[::2] == ("Volk: «Wer»)", {2: "leitet die Rede ein", 3: "leitet die Rede ein", 5: None, 6: None})

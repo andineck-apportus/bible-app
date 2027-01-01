@@ -36,7 +36,7 @@ welche Form gilt.
 2. **Lange Vokale doppelt, wo das Hochdeutsche keine Hilfe gibt:** wo hochdeutsch `au`, `ei`, `eu` steht, die
    Mundart aber einen langen Einzellaut hat: `Huus`, `Muur`, `Ziit`, `schriibe`, `Lüüt`, `tüür`, `Chrüüz`. Ebenso
    bei mundarteigenen Längen, die das Hochdeutsche nicht hat: `gaa`, `staa`, `choo`, `überchoo`, `gsii`, `haa`, `laa`,
-   `nüüt`, `Aafang`, `Fiind`, `Fiischteri`.
+   `nüüt`, `Aafang`, `Fiind`, `Füür`.
 3. **Sonst wie im Hochdeutschen:** Dehnungs-h und Doppelvokale nach hochdeutschem Vorbild, auch wenn kurz gesprochen:
    `ihm`, `ihn`, `ohni`, `Jahr`, `mehr`/`meh`, `gseh`, `Lehrer`, `wahr`, `Wahrheit`, `fehlt`, `Sohn`, `Söhn`. Bei
    einsilbigen Verben mit langem Vokal ebenfalls h: `gseh`, `gscheh`, `zieh`, `näh`. Hat das Hochdeutsche denselben
@@ -208,7 +208,12 @@ Eigenname ist (z. B. Buchtitel); im Bibeltext nicht.
 - Weitere Einzelformen: `Reihe`, `Reihefolg`, `Chönig`, `eher`, `Furcht`, `Makedonie`, `staa`, `si ligged`, `si baued`, Mehrzahl `Chönige`.
 
 Diese Formen meldet und ersetzt `scripts/mundart.py`; `scripts/authoring/mundart_angleichen.py` wendet sie auf den ganzen Bestand samt
-Wortzuordnung und Quellen an.
+Wortzuordnung und Quellen an. Ohne Angabe ist das ein Probelauf, der nichts schreibt (`--zeige` listet jeden geänderten Vers vorher und nachher). Geschrieben wird
+nur so, und erst, wenn jede Fundstelle im Satz angesehen ist:
+
+```
+BIBLE_REVISION_DATE=JJJJ-MM-TT BIBLE_REVISION_REASON="…" python3 scripts/authoring/mundart_angleichen.py --schreibe
+```
 
 ### Festlegungen aus dem Vergleich mit echten Texten (2026-12-28)
 
@@ -307,7 +312,34 @@ Wikipedia, dazu Blogs und eine Mundartausgabe des Blick; dieselben Texte wie obe
   Im Bestand stand der Wenfall schon häufiger. Der Wemfall bleibt bei `zuerüefe` und `nacherüefe` (`rüeft em Volk zue`), nach einem Verhältniswort
   (`hinder em Bueb häre grüeft`) und bei `rüefe zu` (`ich rüefe zu dir`).
 
-### Noch nicht entschieden (Stand 2026-12-31)
+### Angleichung vom 1.1.2027
+
+**Entscheid Andi Neck 2027-01-01: `Dunkelheit`, nicht «Fiischteri».** Das sagt heute niemand mehr. Gilt auch statt «Finschternis», in Lesetext, Wortzuordnung, Entscheiden, Zitaten,
+Zusammenfassungen und Erklärtexten. Entschieden ist nur das Hauptwort; `fiischter` und `verfiischteret` stehen bei den offenen Fragen. «Sunnefinschternis» bleibt.
+
+Stehen im Urtext zwei Wörter für Dunkel nebeneinander, bleiben sie unterscheidbar, und gleiche Fügungen lauten gleich (Entscheid beim Vers):
+
+| Urtext | Mundart | Beispiel |
+|---|---|---|
+| חֹשֶׁךְ, חֲשֵׁכָה, σκότος, σκοτία, ζόφος | `Dunkelheit` | `i Dunkelheit` ([[JOL.2.31]]), `s Liecht schiint i de Dunkelheit` ([[JHN.1.5]]) |
+| אֹפֶל, אֲפֵלָה | `Dunkel`; unmittelbar neben חֹשֶׁךְ `tüüfs Dunkel` | `im Dunkel` ([[JOB.28.3]]), `vo de Dunkelheit und vom tüüfe Dunkel` ([[JOL.2.2]], [[ZEP.1.15]]) |
+| עֲרָפֶל; γνόφος in [[HEB.12.18]], wo es um den Sinai geht | `dunkli Wolche` | `Wolche und dunkli Wolche` ([[PSA.97.2]]), [[DEU.4.11]] |
+
+**Aus der [Mundartprüfung](MUNDARTPRUEFUNG-2027-01.md):** Formen, die einer geltenden Regel widersprachen oder im Bestand klar in der Minderheit waren. Über alle 66 Bücher angewendet,
+geprüft mit `scripts/mundart.py`:
+
+- **`zmitzt`** für «mitten», «mitts», «mitte»: `zmitzt under ine` ([[EZK.37.28]]). Das Nomen bleibt `Mitti`.
+- **Richtungswörter vor dem Verb zusammen:** `ufegange`, `zruggchoo`, `usezgaa`, `fürechoo` (nicht «füürechoo»). Getrennt bleibt `ine gaa` (2. Mose, oben), nach einem Verhältniswort
+  (`vor ine häre gange`, offen) und wo das Richtungswort den Satz eröffnet.
+- **`uuf` und `uus` lang, wo sie allein stehen,** also am Satzende oder vor einem Satzzeichen: `Stand uuf!` ([[PSA.7.6]]), `vo deet uus` ([[DEU.4.29]]). Vor dem Verb im gleichen Wort kurz: `ufgstande`, `usgange`.
+- **`darf` in der Aussage,** `dörf` nur in der abhängigen Möglichkeitsform: `me darf si nöd ässe` ([[LEV.19.23]]), aber `ich han de Chönig gfröget, öb ich dörf gaa` ([[NEH.13.6]]).
+- **Männliches Adjektiv nach Besitzwort oder `kein` mit -e:** `din ganze Liib` ([[MAT.5.29]]), `öie himmlische Vatter` ([[MAT.6.26]]).
+- **`Dä da`** als hinweisendes Fürwort: `Dä da isch au mit ihm gsii` ([[LUK.22.56]], nicht «De da»). **`am einte`**, nicht «am eint».
+- **Kein Gleit-n bei `cha` vor Mitlaut:** `cha wohne` ([[1SA.27.5]]). Nur vor `ich`, `er`, `es`, `em`, `en`: `chan er`.
+- **Dehnungs-h bei `fahre`:** `überegfahre`, `Gfahr`.
+- **Mehrheitsformen:** `häb kei Angscht`, `gsündiget`, `Lügner`, `vo jedere Sünd`, `di Ältischte`, `grüesse`, `es röit mich`, `gfröit`, `Uchruut`.
+
+### Noch nicht entschieden (Stand 2027-01-01)
 
 Diese Formen stehen im Bestand gemischt. Bis zum Entscheid von Andi Neck gilt für neue Texte die Form in der ersten Spalte. Entschiedenes wandert als Regel nach oben, wird über alle Bücher
 angewendet und dann in `scripts/mundart.py` geprüft. Gezählt mit `mundart.korpus()` über Bibeltext und erklärende Texte auf `main`.
@@ -327,9 +359,18 @@ angewendet und dann in `scripts/mundart.py` geprüft. Gezählt mit `mundart.korp
 | `laa mich … la ghöre` | `laa mich … ghöre` | nicht gezählt | `laa` mit oder ohne `la` vor der Grundform |
 | `de Eländ` | `de Elände` | nicht gezählt | Wemfall Mehrzahl, nach dem Muster `de Arme` |
 | `Züüge` | `Züüg` | 72 : 68 | Einzahl («der Zeuge»); in der Mehrzahl gilt `Züüge` |
+| `fiischter`, `verfiischteret` | `dunkel`, `verdunklet` | 73 : nicht gezählt | nach dem Entscheid zu `Dunkelheit`: auch das Eigenschafts- und das Tätigkeitswort? `fiischter worde` ([[MRK.15.33]]), `im Fiischtere` ([[LUK.12.3]], [[ISA.29.15]]); 3-mal steht «finschter» |
+| `bereue` | `beröie` | 11 : 4 | neben `es röit mich`; ebenso das Nomen `Reue` |
+| `im Dunkle` | `im Dunkel` | 9 : 4 | wo kein zweites Dunkel-Wort danebensteht: [[PSA.91.6]], [[DEU.28.29]] gegen [[JOB.28.3]], [[PRO.7.9]] |
+| `zerstreut` | `zerströit` | 82 : 10 | |
+| `häregange` | `häre gange` | 45 : 18 | nur nach `vor`, `hinder`, `gäge`: `vor ine häre gange`; gezählt mit `gaa`, `gange`, `gaat`, `gönd` |
+| `dörfsch` | `darfsch` | 43 : 7 | neben `er darf` |
+| `cha e` | `chan e` | 5 : 1 | vor dem weiblichen Artikel: `Chan e Frau` ([[ISA.49.15]]) |
+
+Dreizehn weitere Fragen mit Satzbeispielen und Zahlen stehen in der [Mundartprüfung vom 1.1.2027](MUNDARTPRUEFUNG-2027-01.md#neue-zweifelsfälle-für-andi), etwa `in öis` oder `i öis`, `nonig` oder `no nöd`, `Liib` oder `Körper`.
 
 Klar häufiger und nur noch anzugleichen: `Chrankheit` (119 : 28 `Chranket`), `mängisch` (23 : 2 `mängmal`), `Büüt` (80 : 10 `Büüti`), `sit` (216 : 16 `siit`), `erchänne` (392 : 31 `erkänne`; das Nomen `Erkänntnis` bleibt),
-`Fiischteri` (207 : 6 `Finschternis`), `zwüsche` (528 : 11 `zwüsched`), `bsiegt` (29 : 2 `bsiigt`), `Lüge` (55 : 2 `Lugi`), `abgmüet` (16 : 2 `abgmüeht`), `wiit wäg vo` (206 : 24 `wiit ewäg vo`), `fangt … aa` (211 : 25 `faat … aa`).
+`zwüsche` (528 : 11 `zwüsched`), `bsiegt` (29 : 2 `bsiigt`), `Lüge` (55 : 2 `Lugi`), `abgmüet` (16 : 2 `abgmüeht`), `wiit wäg vo` (206 : 24 `wiit ewäg vo`), `fangt … aa` (211 : 25 `faat … aa`).
 
 ### Gott, Jesus und der Heilige Geist (Entscheid Andi Neck 2026-11-24)
 

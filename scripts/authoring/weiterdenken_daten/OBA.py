@@ -59,7 +59,7 @@ REFLECTIONS = [
     {"id": "REFL-OBA-0008", "subject": "TU-OBA-001-010-014", "order": 1,
      "question_de": "Kann man schuldig werden, indem man nur danebensteht?",
      "note_de": "Der Vorwurf beginnt nicht mit einer Tat: «Am Tag, als du abseits standest … warst auch du wie einer von ihnen» ([[OBA.1.11]]).",
-     "gsw": {"question_de": "Chan me schuldig wärde, wänn me nur dernäbe staat?",
+     "gsw": {"question_de": "Cha me schuldig wärde, wänn me nur dernäbe staat?",
              "note_de": "De Vorwurf fangt nöd mit ere Tat aa: «Du bisch abseits gstande … A däm Tag bisch au du wie eine vo ine gsii» ([[OBA.1.11]])."}},
     {"id": "REFL-OBA-0009", "subject": "TU-OBA-001-010-014", "order": 2,
      "question_de": "Was bewirkt es, dass «am Tag» so oft wiederholt wird?",
@@ -70,7 +70,7 @@ REFLECTIONS = [
      "question_de": "Wo beginnt Schadenfreude, und wo endet sie?",
      "note_de": "Die Reihe beginnt mit «schau nicht … herab» und «freu dich nicht» ([[OBA.1.12]]) und endet mit Gewalt an Flüchtlingen ([[OBA.1.14]]).",
      "gsw": {"question_de": "Wo fangt Schadefröid aa, und wo hört si uuf?",
-             "note_de": "D Reihe fangt mit «lueg nöd … abe» und «fröi dich nöd» aa ([[OBA.1.12]]) und hört mit Gwalt a Flüchtling uf ([[OBA.1.14]])."}},
+             "note_de": "D Reihe fangt mit «lueg nöd … abe» und «fröi dich nöd» aa ([[OBA.1.12]]) und hört mit Gwalt a Flüchtling uuf ([[OBA.1.14]])."}},
     # 15–18
     {"id": "REFL-OBA-0011", "subject": "TU-OBA-001-015-018", "order": 1,
      "question_de": "Warum weitet sich der Blick hier von Edom auf alle Völker?",

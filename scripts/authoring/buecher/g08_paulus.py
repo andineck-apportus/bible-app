@@ -60,9 +60,9 @@ NOTES = [
                   "Aastifte vom Chrestus» immer wider Unrueh gstiftet heged. Vili Forscher gsend drin en Striit i de "
                   "Synagoge über Jesus als Christus. D Apostelgschicht erwähnt de Aquila und d Priszilla, wo wäge däm "
                   "Erlass uf Korinth choo sind ([[ACT.18.2]]); im Römerbrief grüesst de Paulus di beide wider z Rom "
-                  "([[ROM.16.3]]). Nach em Tod vom Claudius (54 n. Chr.) händ Jude wahrschiinli wider chöne zrugg choo. Es paar läsed de Brief "
+                  "([[ROM.16.3]]). Nach em Tod vom Claudius (54 n. Chr.) händ Jude wahrschiinli wider chöne zruggchoo. Es paar läsed de Brief "
                   "vor däm Hintergrund: E Gmeind, wo underdesse stärcher nichtjüdisch prägt gsii isch, und jüdischi "
-                  "Chrischte, wo zrugg choo sind, händ müese zämefinde. Das chönnt d Mahnige erchläre, enand aazneh "
+                  "Chrischte, wo zruggchoo sind, händ müese zämefinde. Das chönnt d Mahnige erchläre, enand aazneh "
                   "([[ROM.11.13-ROM.11.18]]; [[ROM.14.1]]; [[ROM.15.7]]).",
           "uncertain": "Öb «Chrestus» de Christus meint, isch nöd sicher; es isch au en gwöhnliche Personename gsii. S Jahr "
                        "vom Erlass (meischtens 49 n. Chr., nach em spötere Gschichtsschriiber Orosius) und sin Umfang (alli "
@@ -122,7 +122,7 @@ NOTES = [
   "gsw": {"topic": "Es gspannts Verhältnis zu Korinth",
           "text": "Nach em 1. Korintherbrief isch s Verhältnis zwüsche em Paulus und de Gmeind schlächter worde. Er hät en "
                   "schmerzliche Zwüschebsuech gmacht ([[2CO.2.1]]) und dänn en Brief «under vile Träne» gschribe "
-                  "([[2CO.2.4]]). De Titus hät en wahrschiinli überbracht und isch mit guete Nachrichte zrugg choo, wo de Paulus z "
+                  "([[2CO.2.4]]). De Titus hät en wahrschiinli überbracht und isch mit guete Nachrichte zruggchoo, wo de Paulus z "
                   "Makedonie uf en gwartet hät ([[2CO.2.12-2CO.2.13]]; [[2CO.7.5-2CO.7.7]]). Vo deet us hät de Paulus "
                   "wahrschiinli um 55/56 n. Chr. de 2. Korintherbrief gschribe. Er wirbt drin für d Sammlig für Jerusalem "
                   "([[2CO.8.1-2CO.9.15]]) und setzt sich mit Gägner usenand, won er spöttisch «Überapostel» nännt "
@@ -398,8 +398,8 @@ NOTES = [
                   "freii Stadt mit eigener Verwaltig. Iri oberschte Beamte händ Politarche gheisse ([[ACT.17.6]]); de "
                   "Titel isch dur Inschrifte us de Stadt bezüügt. De Paulus hät d Gmeind um 49/50 n. Chr. gründet, hät aber "
                   "bald müese flüüche ([[ACT.17.1-ACT.17.10]]). Vili Mitglider händ sich vo de Götterbilder abgwändt ghaa "
-                  "([[1TH.1.9]]). Bsorgt hät de Paulus de Timotheus vo Athen us zrugg gschickt; nach sim guete Bricht hät "
-                  "er de Brief gschribe, wahrschiinli um 50/51 n. Chr. vo Korinth us ([[1TH.3.1-1TH.3.6]]). De Brief isch "
+                  "([[1TH.1.9]]). Bsorgt hät de Paulus de Timotheus vo Athen us zrugggschickt; nach sim guete Bricht hät "
+                  "er de Brief gschribe, wahrschiinli um 50/51 n. Chr. vo Korinth uus ([[1TH.3.1-1TH.3.6]]). De Brief isch "
                   "unbestritte vom Paulus und gilt meischtens als di ältischt erhalte Schrift vom Nöie Teschtamänt.",
           "uncertain": "Wie lang de Paulus deet gsii isch, isch umstritte: D Apostelgschicht nännt drü Sabbat "
                        "([[ACT.17.2]]), d Understützig us Philippi, wo meh als eimal choo isch ([[PHP.4.16]]), laat eher a "
