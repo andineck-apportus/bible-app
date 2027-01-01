@@ -5,9 +5,10 @@
 ## v1.90 — 2027-01-01 — Mundart: «Dänn» und «Aber» am Satzanfang angeglichen
 
 - **Begründendes «Dänn» am Satzanfang** (Entscheid Andi Neck 2027-01-01, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Nr. 20): 25 Stellen in Rut, Philipper, Jona, Titus, Obadja, 2. und 3. Johannes einzeln umgeformt, je nach Satz ohne Bindewort, mit `nämli` oder mit `wil`. Zum Beispiel [[JON.4.3]] «Sterbe isch für mich besser als läbe» und [[PHP.1.7]] «wil ich öi im Herz han». Wo «Dänn» für «dann» steht, bleibt es, ebenso die festgelegten Wendungen in [[OBA.1.15]] und [[OBA.1.18]].
-- **«Aber» vor dem gebeugten Verb rückt an den Satzanfang** (Nr. 21 mit Ergänzung) in [[JON.2.9]], [[PHP.1.17]], [[PHP.1.22]], [[PHP.1.28]], [[RUT.4.4]], [[TIT.1.15]] und [[TIT.2.1]], ebenso in den Erklärtexten («Aber de Jona flüchtet …»). In [[TIT.1.3]] steht «Und zu sinere Ziit», weil der Satz dort nur weiterführt.
+- **«Aber» vor dem gebeugten Verb rückt an den Satzanfang** (Nr. 21 mit Ergänzung) in [[JON.2.9]], [[PHP.1.17]], [[PHP.1.22]], [[PHP.1.28]], [[RUT.4.4]], [[TIT.1.15]] und [[TIT.2.1]], ebenso in den Erklärtexten («Aber de Jona flüchtet …»). In [[TIT.1.3]] steht «Und zu sinere Ziit», weil der Gegensatz schon in den Zeitangaben liegt.
 - **Klarer:** [[PHP.1.29]] «Öi isch nämli gschänkt worde, dass ir nöd nur a Christus dörfed glaube, sondern au für ihn liide»; vorher konnte man ein Geschenk für Christus verstehen.
-- Zitate und Zusammenfassungen sind nachgeführt. Eine weitere Instanz hat die geänderten Verse gegengelesen; muttersprachlich ist nichts geprüft. Das Hochdeutsche bleibt gleich.
+- **Zusammenfassung zu [[PHP.1.27-PHP.1.30]] berichtigt,** in beiden Sprachen: Nach dem Grundtext ist es ein einziges Anzeichen für die Gegner, und es zeigt ihr Verderben und die Rettung der Gemeinde an. Bisher stand ein zweites Anzeichen für die Gemeinde.
+- Zitate und Zusammenfassungen sind nachgeführt. Eine weitere Instanz hat die geänderten Verse gegengelesen; muttersprachlich ist nichts geprüft. Der hochdeutsche Lesetext bleibt gleich.
 
 ## v1.89 — 2027-01-01 — Mundart: «Dänn», «Aber» und die kleinsten Münzen
 
