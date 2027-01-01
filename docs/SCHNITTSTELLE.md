@@ -110,7 +110,7 @@ Die Website der Christlichen Lebensschulung (Repo `cls`) zeigt Bibelstellen mit 
 | Aufgabe | Lösung dort |
 |---|---|
 | Fenster | `bibelstelle.js` mit `data-name="HERR"`; eigene Farben über `--lb-*`, eigene Worte über `LevelBible.set({texts})` |
-| Bücher, die noch fehlen | der Link führt zur Lutherbibel, das Fenster sagt es und bietet ihn an |
+| Verse, die nicht im Text stehen | der Hinweis aus `notes` (`absent`), im Fenster und beim Text auf der Seite; kein Link auf eine andere Bibel |
 | Bibeltext, der auf der Seite selbst steht | beim Bauen aus `/api/v1/de/<BUCH>.json`: `lord`, sonst `text` |
 | Verszählung | `numbering.json` |
 

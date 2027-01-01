@@ -88,9 +88,10 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 18. **Keine eigene Abschnittsebene** (Entscheid Andi Neck 2026-12-26): Sie wiederholte das Kapitel. Sechs Ebenen: Bibel, Testament,
     Buchgruppe, Buch, Kapitel, Vers. Aufbau und Kerngedanke des Abschnitts stehen im Kontext. Alte Adressen (`#/MRK/4/35-`) führen
     zum Lesen. Auch die Zusammenfassungen aller Abschnitte auf der Buchseite entfallen; die Daten bleiben erhalten.
-19. **Jede genannte Bibelstelle ist anklickbar und führt zum Vers.** Hat das Buch hier noch keinen Text, öffnet sich der Vers mit «↗»
-    in einem eigenen Tab in der Lutherbibel 2017 (bibleserver.com). Nur verlinkt, nichts übernommen. Solche Stellen sind gezählt wie
-    in deutschen Bibeln (Mi 5,1 statt KJV 5,2), umgerechnet mit TVTMS (`data/versification/`). Keine Stellen ohne Verweis aufzählen.
+19. **Jede genannte Bibelstelle ist anklickbar und führt zum Vers in Level Bible,** nie zu einer anderen Bibel. Seit dem 1.1.2027 haben alle
+    66 Bücher Text. Fehlte einer weiteren Sprache noch ein Buch, öffnet die Stelle die Seite dieses Buchs. Tippt jemand in der Suche ein
+    Kapitel, das es nicht gibt («Mk 20»), öffnet sich das Buch; bei Büchern mit einem Kapitel ist die Zahl der Vers («Jud 5»). Keine
+    Stellen ohne Verweis aufzählen.
 20. **Stammbaum: eine Zeile ist eine Generation.** Geschwister stehen neben dem Menschen auf gleicher Höhe, nie darunter; darüber steht,
     wessen Kinder es sind. In den schmalen Spuren sind sie als «Geschwister» angeschrieben. Halbgeschwister nennen ihre Mutter.
 21. **Frauen gehören dazu:** auf der Karte ihres Mannes, wenn ein Kind oder die Ehe genannt ist, die Mutter in der Linie zuerst; dazu eine

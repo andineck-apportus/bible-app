@@ -1,5 +1,5 @@
 'use strict';
-const {nav:NAV,videos:VIDEOS,bp:BP,zahl:ZAHL,v:VERSION,sprachen:SPRACHEN}=DATEN;
+const {nav:NAV,videos:VIDEOS,bp:BP,v:VERSION,sprachen:SPRACHEN}=DATEN;
 // ------------------------------------------------------------------ Gerüst (Ebenen und Abschnitte)
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],W=document.documentElement;
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -63,11 +63,9 @@ function parse(h){
 }
 const url={v:(b,c,v)=>`#/${b}/${c}/${v}`,les:(b,c,v)=>`#/${b}/${c}${v>1?','+v:''}`};
 let cur={lv:0},pos=mem.get('stelle',null),selSec=null;   // pos: {b,c,v}, die Stelle oben im Lesetext
-// Bücher ohne eigenen Text: Der Vers öffnet sich in der Lutherbibel, gezählt wie in deutschen Bibeln (DATEN.zahl, scripts/build_app.py)
-const LUT='https://www.bibleserver.com/LUT/',deut=p=>{const x=p.v&&!hasText(p.b,p.c)&&((ZAHL[p.b]||{})[p.c]||[]).find(x=>p.v>=x[0]&&p.v<=x[1]);return x?{b:p.b,c:x[2],v:p.v+x[3]}:p;};
-const extern=p=>LUT+encodeURIComponent(`${BOOK[p.b].de.replace('. ','.')}${p.c}${p.v?','+p.v:''}`);
-const refText=ref=>{const [a,z]=ref.split('-'),p=deut(pt(a)),q=z&&deut(pt(z)),n=(BOOK[p.b]||{}).abbr||p.b;return p.v?`${n} ${q?span(p.c,p.v,q.c,q.v):p.c+','+p.v}`:p.c?`${n} ${p.c}`:(BOOK[p.b]||{}).de||p.b;};
-const refHref=ref=>{const p=pt(ref.split('-')[0]);if(!BOOK[p.b])return '#/';if(!p.c)return '#/'+p.b;if(!hasText(p.b,p.c))return extern(deut(p));return p.v?url.v(p.b,p.c,p.v):url.les(p.b,p.c);};
+// Bibelstellen führen immer zum eigenen Text (docs/LESEFLUSS.md, Regel 19)
+const refText=ref=>{const [a,z]=ref.split('-'),p=pt(a),q=z&&pt(z),n=(BOOK[p.b]||{}).abbr||p.b;return p.v?`${n} ${q?span(p.c,p.v,q.c,q.v):p.c+','+p.v}`:p.c?`${n} ${p.c}`:(BOOK[p.b]||{}).de||p.b;};
+const refHref=ref=>{const p=pt(ref.split('-')[0]);if(!BOOK[p.b])return '#/';if(!p.c)return '#/'+p.b;return p.v?url.v(p.b,p.c,p.v):url.les(p.b,p.c);};
 // Verweise auf interne Kennungen (BG-…, QUESTION-…) gehören nicht in den Lesetext: Klammerzusatz bzw. Satz «Zu … siehe BG-…» weglassen
 const KENN='(?:BG|QUESTION|INT|FINDING|FIND|VAR|TOPIC|CTX|REF|REC|DEC|PRIN|APP)-[A-Z0-9]+(?:-[A-Z0-9]+)*',KRE=new RegExp(KENN),KL=KENN+'(?:(?:, | und | sowie )'+KENN+')*';
 const ohneKennung=t=>!t||!KRE.test(t)?t:t
@@ -588,8 +586,10 @@ function drawNav(){const B=BOOK[nb],c=cur.b===nb&&cur.lv>3?cur.c:pos&&pos.b===nb
 const fold=s=>s.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/[.\s]/g,'');
 function parseRef(q){const m=q.trim().match(/^((?:[1-5]\.?\s*)?\p{L}+\.?(?:\s+\p{L}+)?)\s*(\d+)?(?:\s*[,:.]\s*(\d+))?/u);if(!m)return null;const f=fold(m[1]),b=NAV.books.find(b=>[b.de,b.abbr,b.code,...(b.alias||[])].some(x=>x&&fold(x)===f))||(f.length>2&&NAV.books.find(b=>fold(b.de).startsWith(f)));
   return b?{b:b.code,c:+m[2]||0,v:+m[3]||0}:null;}
-function suche(q){const z=$('#nav .zwei');if(!q.trim()){drawNav();return;}const r=parseRef(q),hit=[];
-  if(r)hit.push(`<a href="${r.c&&!hasText(r.b,r.c)?extern(r):refHref(r.b+(r.c?'.'+r.c+(r.v?'.'+r.v:''):''))}"><small>Öffnen</small>${esc(BOOK[r.b].de)}${r.c?' '+r.c:''}${r.v?','+r.v:''}</a>`);
+function suche(q){const z=$('#nav .zwei');if(!q.trim()){drawNav();return;}const r=parseRef(q),hit=[],B=r&&BOOK[r.b];
+  // Ein Kapitel, das es nicht gibt, öffnet das Buch; bei Büchern mit nur einem Kapitel ist die Zahl der Vers («Jud 5»)
+  if(r&&r.c>B.n)[r.c,r.v]=B.n===1&&!r.v&&r.c<=B.verses_per_chapter[0]?[1,r.c]:[0,0];
+  if(r)hit.push(`<a href="${refHref(r.b+(r.c?'.'+r.c+(r.v?'.'+r.v:''):''))}"><small>Öffnen</small>${esc(BOOK[r.b].de)}${r.c?' '+r.c:''}${r.v?','+r.v:''}</a>`);
   const w=q.trim().toLowerCase();if(w.length>1&&!welt()&&!FEHL['w/welt'])load('w/welt').then(()=>{const i=$('#nav input');if(!$('#nav').open||i.value!==q)return;const a=document.activeElement,h=a.matches('#nav .tr a')&&a.getAttribute('href');suche(q);if(h){const L=$$('#nav .tr a');(L.find(x=>x.getAttribute('href')===h)||L[0]||i).focus();}}).catch(()=>{});   // Menschen, Orte und Pläne kommen dazu, sobald sie da sind; wer schon in den Treffern ist, bleibt beim selben
   if(w.length>1&&welt()){const f=fold(q);for(const b of welt().bz){const i=b.s.findIndex(s=>[s.j,...s.n.split(/\s+/)].some(x=>x.length>3&&fold(x).startsWith(f))),da=`${b.n} ${bauTitel(b)}`.split(/\s+/).some(x=>fold(x).startsWith(f));if(da||w.length>3&&i>=0)hit.push(`<a href="#/plaene/${b.id}${da?'':'/'+(i+1)}"><small>Plan</small><span>${esc(da?bauTitel(b):b.s[i].n)}</span></a>`);}for(const [id,p] of Object.entries(welt().p))if(hit.length<7&&fold(p.n).startsWith(f)&&(p.k||p.t.length>60))hit.push(`<a href="#/menschen/${id}"><small>Mensch</small><span>${esc(p.n)}</span></a>`);
     let n=0;welt().o.orte.forEach((o,i)=>{if(n<4&&fold(o[0]).startsWith(f)&&gewicht(i)){n++;hit.push(`<a href="#/orte/${i}"><small>Ort</small><span>${esc(o[0])}</span></a>`);}});}
@@ -769,7 +769,6 @@ document.addEventListener('click',e=>{const t=e.target,q=s=>t.closest(s);let x;
     if(q('sup')||SEL||ctxOn()&&CTX.tab==='notizen'){W.classList.remove('ruhig');toggleVerse(x.dataset.r);}else{const p=pt(x.dataset.r);location.hash=url.v(p.b,p.c,p.v);}}
   else if(q('main')&&!q('a,button')&&SEL&&(getSelection()||{isCollapsed:true}).isCollapsed)clearSel();
 });
-document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest(`a[href^="${LUT}"]`);if(a){a.target='_blank';a.rel='noopener';}},true);   // fremde Seite: eigener Tab, die Lesestelle bleibt
 document.addEventListener('selectionchange',()=>{clearTimeout(langT);langT=setTimeout(readSelection,280);});
 document.addEventListener('input',e=>{const t=e.target;
   if(t.closest('.nk')){const k=MARKS.find(k=>k.id===t.closest('.nk').dataset.nk);if(!k)return;const war=!!k.n;k.n=t.value;k.z=Date.now();saveMarks();if(war!==!!k.n){MV=byVerse();for(const p of k.p){const v=$(`.v[data-r="${p.r}"] .t`),q=pt(p.r);if(v&&cur.lv<6)v.innerHTML=verseInner(p.r,text(q.b,q.c,q.v));else if(v)drawVers();}}}

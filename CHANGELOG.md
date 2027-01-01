@@ -2,6 +2,13 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.72 — 2027-01-01 — Bibelstellen führen immer zum eigenen Text
+
+- **Kein Verweis mehr auf bibleserver.com** ([LESEFLUSS.md](docs/LESEFLUSS.md), Regel 19): Der Ausweg zur Lutherbibel galt für Bücher, die hier noch fehlten. Seit v1.70 haben alle 66 Bücher Text. Entfernt sind der Link, sein Zeichen «↗», der Satz dazu bei den Orten und die Umrechnung der Verszählung in `scripts/build_app.py`, die nur diesem Link diente. `scripts/zaehlung_de.py` bleibt, die Schnittstelle braucht es.
+- **Suche berichtigt:** Ein Kapitel, das es nicht gibt («Mk 20»), führte noch zu bibleserver.com. Jetzt öffnet sich das Buch. Bei Büchern mit einem Kapitel ist die Zahl der Vers: «Jud 5» öffnet [[JUD.1.5]].
+- **Bedienungstest:** Jedes Kapitel der Bibel hat Text, Bibelstellen führen zum eigenen Text, und die App enthält keinen Verweis auf bibleserver.com.
+- [SCHNITTSTELLE.md](docs/SCHNITTSTELLE.md): Die CLS-Website verweist ebenfalls nicht mehr auf die Lutherbibel.
+
 ## v1.71 — 2027-01-01 — Menschen nach Zeiten: wer zur gleichen Zeit lebte
 
 - **Neue Ansicht «Menschen › Zeiten»** (`#/menschen/zeiten`, [LESEFLUSS.md](docs/LESEFLUSS.md), Regel 69): eine Tabelle mit den Königen von Juda, den Königen von Israel und den Propheten nebeneinander. Was in derselben Zeile steht, ist gleichzeitig.
