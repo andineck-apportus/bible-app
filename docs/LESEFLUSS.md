@@ -170,6 +170,13 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     (Mensch, Auto) macht die Grösse fassbar.
 55. **Jeder Mensch steht in seiner Zeit.** Wer keine Familie auf der Bahn hat, steht in seiner Epoche; in der Zeit der zwei Reiche beim
     König von Juda, zu dessen Zeit die Bibel von ihm erzählt (`BEI` in `welt.js`, mit Stelle). Eine Prüfung stellt das für alle sicher.
+    **Eine Zeit braucht einen Beleg** (Auftrag Andi Neck 2027-01-01). Es gibt genau drei: (1) Die Kapitel, die zuerst von jemandem
+    erzählen, spielen in dieser Zeit. (2) Die Familie steht dort. (3) Eine Stelle nennt die Zeit (`zeitbeleg` in
+    `app/lesefluss/welt/epochen.json`). Ohne Beleg gibt es keine Zeit, sondern den Grund dafür: «Zeit nicht genannt» (Hiob, Joël),
+    «Zu mehreren Zeiten» (Philister), «Angekündigt» (Gog), «Gestalt aus einem Bild» (Tochter Zion, die Tiere bei Daniel) oder «An keine
+    Zeit gebunden» (Engel, Götter der Völker). Wer keine Zeit hat, steht nie auf der Bahn, sondern darunter, mit dem Grund. Die App weicht nie
+    still auf eine andere Stelle aus. Geprüft beim Erfassen (`figuren.py`), beim Bauen (`pruefe_zeit` in `scripts/lesefluss_welt.py`)
+    und im Bedienungstest, ohne Ausnahmen.
 56. **Was Schritte hat, lässt sich abspielen.** Reisen, Pläne und Gebiete haben denselben Knopf und dieselben Tasten: Leertaste spielt ab
     und hält an, ← → blättern, Home und End springen an Anfang und Schluss. Ein Schritt bleibt so lange, wie man zum Lesen braucht,
     mindestens fünf Sekunden; ein feiner Balken zeigt die Zeit. Selbst blättern geht jederzeit, am letzten Schritt hält es an.

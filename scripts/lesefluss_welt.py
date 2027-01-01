@@ -32,6 +32,25 @@ def schreib(name, d):
     return p.stat().st_size
 
 
+def pruefe_zeit(P, zug):
+    """Regel «Jeder Mensch steht in seiner Zeit» (docs/LESEFLUSS.md): Eine Epoche ist belegt durch die Kapitel, die zuerst von jemandem erzählen,
+    durch die Familie oder durch eine Stelle, die die Zeit nennt (zeitbeleg). Sonst steht statt der Epoche der Grund, warum es keine gibt."""
+    spannen = [(e["id"], *b) for e in zug["folge"] + zug["epochen"] for b in e["b"] + zug["auch"].get(e["id"], [])]
+
+    def erzaehlt(ref):
+        b, c = (ref.split("-")[0].split(".") + ["0"])[:2]
+        return {s[0] for s in spannen if s[1] == b and (len(s) == 2 or int(s[2].split("–")[0]) <= int(c) <= int(s[2].split("–")[-1]))}
+    familie = {x for i, p in P.items() for x in [v[0] for v in p["v"]] + [p["m"]] + p["p"] + p["s"] if x} | {i for i, p in P.items() if p["v"] or p["m"] or p["p"] or p["s"]}
+    gruende, fehler = {g["id"] for g in zug["ohne_zeit"]}, []
+    for i, p in P.items():
+        if bool(p["e"]) == bool(p.get("z")) or p.get("z", "offen") not in gruende:
+            fehler.append(f"{i}: braucht eine Epoche oder einen Grund, warum es keine gibt")
+        elif p["e"] and p["e"] not in erzaehlt(p["r"]) and i not in familie and i not in zug["zeitbeleg"]:
+            fehler.append(f"{i}: Epoche {p['e']} ist nicht belegt ({p['r']} erzählt nicht aus dieser Zeit): zeitbeleg in epochen.json oder e=-offen")
+    fehler += [f"{i}: zeitbeleg in epochen.json ohne Mensch oder ohne Epoche" for i in zug["zeitbeleg"] if not P.get(i, {}).get("e")]
+    assert not fehler, "\n".join(fehler)
+
+
 def personen(lexikon, ortnr, epochen):
     """Menschen aus personen.txt (mit Familie) und aus data/figures (mit world: Einzelne, Gruppen, Wesen) und ihr Vorkommen im Urtext."""
     P, Z = {}, eigennamen.Zuordnung()
@@ -48,15 +67,17 @@ def personen(lexikon, ortnr, epochen):
             continue
         pid, name, g, vater, mutter, partner, ep, ort, fig, step, ref, text = z.split("|")
         assert pid not in P, f"doppelt: {pid}"
-        assert not ep or ep in epochen, f"{pid}: Epoche {ep}"
+        assert ep in epochen or ep[:1] == "-", f"{pid}: Epoche {ep}"
         assert not ort or ort in ortnr, f"{pid}: Ort {ort}"
         assert not fig or fig in lexikon, f"{pid}: Datensatz FIG-{fig} fehlt"
         assert not text or not fig or "mentions" not in lexikon[fig], f"{pid}: Text steht im Datensatz FIG-{fig}"
         assert text or fig, f"{pid}: ohne Beschreibung"
         q = partner.split(",") if partner else []
-        P[pid] = {"n": name, "g": g, "v": [x.partition(":")[::2] for x in vater.split(";") if x], "m": mutter, "e": ep,
+        P[pid] = {"n": name, "g": g, "v": [x.partition(":")[::2] for x in vater.split(";") if x], "m": mutter, "e": "" if ep[0] == "-" else ep,
                   "o": ortnr.get(ort, -1), "r": ref, "t": text or lexikon[fig]["identity_de"],
                   "p": [x for x in q if x[0] != "~"], "s": [x[1:] for x in q if x[0] == "~"]}
+        if ep[0] == "-":
+            P[pid]["z"] = ep[1:]
         if fig and (a := art(lexikon[fig])):
             P[pid]["a"] = a
         merke(pid, step, lexikon.get(fig))
@@ -84,6 +105,8 @@ def personen(lexikon, ortnr, epochen):
                   "o": ortnr.get(w.get("place"), -1), "r": w["reference"], "t": f["identity_de"], "p": w.get("partner", []), "s": []}
         if a := art(f):
             P[pid]["a"] = a
+        if not w["epoch"]:
+            P[pid]["z"] = w.get("undated", "")
         merke(pid, "", f)
     for pid, p in P.items():
         p["v"] = [list(x) for x in p["v"]]
@@ -530,6 +553,7 @@ def baue(d):
     zeit = [{"id": e["id"], "n": e["de"], "von": e.get("von"), "bis": e.get("bis"), "b": e["b"], **texte[e["id"]],
              "ev": [[x["jahr"], x["de"]] for x in zug["ereignisse"] if x["nach"] == e["id"]]} for e in zug["folge"] + zug["epochen"]]
     P, wo = personen(lex, ortnr, {e["id"] for e in zeit})
+    pruefe_zeit(P, zug)
     buecher = sorted({u["range"][:3] for u in d["sections"]})
     pak = {b: {"relations": [], "bg": []} | lies(BAU / f"b/{b}.json.gz") for b in buecher}   # frisch übersetzte Bücher haben beides noch nicht
     text = {b: lies(BAU / f"l/de/{b}.json.gz")["layer"]["text"] for b in buecher}
@@ -592,7 +616,7 @@ def baue(d):
         if x.get("book"):
             alle.setdefault(x["book"], []).append(kurz(x))
     schreib("buecher", alle)
-    g = schreib("welt", {"p": P, "z": zeit, "r": R, "g": G, "fr": frauen(P), "sp": sprachen(O, {e["id"] for e in zeit}), "bz": bauzeit(O), "o": {k: O[k] for k in ("orte", "verse", "namen")} | karte
+    g = schreib("welt", {"p": P, "z": zeit, "zo": {x["id"]: [x["de"], x["text"]] for x in zug["ohne_zeit"]}, "r": R, "g": G, "fr": frauen(P), "sp": sprachen(O, {e["id"] for e in zeit}), "bz": bauzeit(O), "o": {k: O[k] for k in ("orte", "verse", "namen")} | karte
                          | {"heute": heutige(O["orte"], karte), "t": ot, "ol": ohne, "sv": schau, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
     art = collections.Counter(p.get("a", "") for p in P.values())
     print(f"PASS: Welt: {art['']} Menschen, {art['g']} Gruppen, {art['w']} Wesen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte ({len(ot)} mit Text, {len(oh)} mit Hintergrund) und {len(ohne)} ohne bekannte Lage, {len(zeit)} Epochen, {len(R)} Reisen mit {sum(len(r['s']) for r in R)} Stationen, {g // 1000} kB; "

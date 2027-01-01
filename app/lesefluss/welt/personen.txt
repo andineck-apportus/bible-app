@@ -1,6 +1,6 @@
 # Personen und Familien für den Stammbaum und den Kontext der Probe «Lesefluss». Entwurf (KI, Claude, 2026-12-26), fachlich nicht geprüft.
 # id | Name | m/w | Vater | Mutter | Partner (~id = Geschwister ohne genannte Eltern) | Epoche | Ort | Datensatz FIG-… | Vorkommen | Stelle | Text
-# Mehrere Väter mit Quelle: «jakob2:Mt;eli2:Lk». Text leer: Beschreibung aus data/figures. Epoche: Kennung aus zeit.json.
+# Mehrere Väter mit Quelle: «jakob2:Mt;eli2:Lk». Text leer: Beschreibung aus data/figures. Epoche: Kennung aus zeit.json oder der Grund, warum es keine gibt (-offen, -ewig …, siehe epochen.json).
 # Vorkommen: STEPBible-Kennungen (H2332, G2096, G1216@3JN) und Verse (GEN.3.1-GEN.3.6), siehe scripts/eigennamen.py; leer, wenn der Datensatz
 # sie in mentions nennt. Wer keine Familie, sondern nur einen Datensatz mit world hat, braucht hier keine Zeile (scripts/authoring/figuren.py).
 adam|Adam|m||||ur||ADAM|G0076,H0121G,GEN.2.7-GEN.2.8,GEN.2.15-GEN.2.25,GEN.3.6-GEN.3.24|GEN.2.7|Der erste Mensch, von Gott aus Erde gemacht. Der Name heisst auf Hebräisch «Mensch» ([[GEN.2.7]]). Mit Adam beginnt der Stammbaum bei Lukas ([[LUK.3.38]]).
@@ -225,9 +225,9 @@ jesreel|Jesreel|m|hosea|gomer||zwei||JESREEL|HOS.1.3-HOS.1.4|HOS.1.4|
 loruhama|Lo-Ruhama|w|hosea|gomer||zwei||LO-RUHAMA|H3819,HOS.2.1,HOS.2.23|HOS.1.6|
 loammi|Lo-Ammi|m|hosea|gomer||zwei||LO-AMMI|H3818,HOS.1.8,HOS.2.1,HOS.2.23|HOS.1.9|
 # Weitere Personen des Neuen Testaments ohne Familie im Stammbaum: Beschreibung aus dem Bildlexikon
-gott|Gott|||||||GOTT|G2316,H3068G,H3069,H3050,H0430G,H0410G,H7706,H0410J,H0410K,H0410L,H0430H|JHN.1.1|
-geist|Heiliger Geist|||||||HEILIGER-GEIST||JHN.1.32|
-satan|Satan|||||||SATAN|G4567|MRK.1.13|
+gott|Gott|||||-ewig||GOTT|G2316,H3068G,H3069,H3050,H0430G,H0410G,H7706,H0410J,H0410K,H0410L,H0430H|JHN.1.1|
+geist|Heiliger Geist|||||-ewig||HEILIGER-GEIST||JHN.1.32|
+satan|Satan|||||-ewig||SATAN|G4567|MRK.1.13|
 barabbas|Barabbas|m||||jesus|Jerusalem|BARABBAS|G0912|MRK.15.7|
 bartholomaeus|Bartholomäus|m||||jesus||BARTHOLOMAEUS|G0918|MRK.3.18|
 bartimaeus|Bartimäus|m||||jesus|Jericho|BARTIMAEUS|G0924|MRK.10.46|
@@ -255,7 +255,7 @@ malchus|Malchus|m||||jesus|Jerusalem|MALCHUS|G3124|JHN.18.10|
 jairus|Jairus|m||||jesus|Kafarnaum|JAIRUS|G2383|MRK.5.22|
 simeon2|Simeon|m||||jesus|Jerusalem|SIMEON|G4826G|LUK.2.25|
 hanna2|Hanna|w||||jesus|Jerusalem|HANNA-PROPHETIN|G0451|LUK.2.36|
-gabriel|Gabriel|||||||ENGEL-GABRIEL|G1043,H1403|DAN.8.16|Er lässt Daniel die Vision vom Widder und vom Ziegenbock verstehen und bringt ihm das Wort über die siebzig Wochen ([[DAN.8.16-DAN.8.17]], [[DAN.9.21-DAN.9.24]]). Zacharias und Maria kündigt er die Geburt von Johannes und von Jesus an ([[LUK.1.19]], [[LUK.1.26-LUK.1.38]]).
+gabriel|Gabriel|||||-ewig||ENGEL-GABRIEL|G1043,H1403|DAN.8.16|Er lässt Daniel die Vision vom Widder und vom Ziegenbock verstehen und bringt ihm das Wort über die siebzig Wochen ([[DAN.8.16-DAN.8.17]], [[DAN.9.21-DAN.9.24]]). Zacharias und Maria kündigt er die Geburt von Johannes und von Jesus an ([[LUK.1.19]], [[LUK.1.26-LUK.1.38]]).
 zachaeus|Zachäus|m||||jesus|Jericho||G2195|LUK.19.2|Oberster Zöllner in Jericho, klein und reich. Er steigt auf einen Baum, um Jesus zu sehen, und nimmt ihn als Gast auf.
 kleopas|Kleopas|m||||jesus|Emmaus||G2810|LUK.24.18|Einer der beiden Jünger auf dem Weg nach Emmaus.
 theophilus|Theophilus|m||||gemeinden||THEOPHILUS||LUK.1.3|
@@ -373,13 +373,13 @@ abimelech2|Abimelech|m|gideon|||richter||ABIMELECH-SOHN-GIDEONS||JDG.8.31|
 jotam2|Jotam|m|gideon|||richter||JOTAM-SOHN-GIDEONS||JDG.9.5|
 ehud|Ehud|m||||richter||EHUD|H0164G|JDG.3.15|
 jiftach|Jiftach|m||||richter||JIFTACH|G2422,H3316H|JDG.11.1|
-hiob|Hiob|m||||||HIOB|G2492,H0347|JOB.1.1|
-frau-hiobs|Die Frau Hiobs|w|||hiob|||FRAU-HIOBS||JOB.2.9|
-elifas|Elifas|m||||||ELIFAS|H0464H|JOB.2.11|
-bildad|Bildad|m||||||BILDAD|H1085|JOB.2.11|
-zofar|Zofar|m||||||ZOFAR|H6691|JOB.2.11|
-elihu|Elihu|m||||||ELIHU|H0453K|JOB.32.2|
-anklaeger|Der Satan im Buch Hiob|||||||ANKLAEGER|H7854@JOB|JOB.1.6|
+hiob|Hiob|m||||-offen||HIOB|G2492,H0347|JOB.1.1|
+frau-hiobs|Die Frau Hiobs|w|||hiob|-offen||FRAU-HIOBS||JOB.2.9|
+elifas|Elifas|m||||-offen||ELIFAS|H0464H|JOB.2.11|
+bildad|Bildad|m||||-offen||BILDAD|H1085|JOB.2.11|
+zofar|Zofar|m||||-offen||ZOFAR|H6691|JOB.2.11|
+elihu|Elihu|m||||-offen||ELIHU|H0453K|JOB.32.2|
+anklaeger|Der Satan im Buch Hiob|||||-ewig||ANKLAEGER|H7854@JOB|JOB.1.6|
 loeser|Der nähere Löser|m||||richter|Betlehem|LOESER|RUT.3.12-RUT.3.13,RUT.4.1-RUT.4.8|RUT.3.12|
 philippus4|Philippus, einer der Sieben|m||||gemeinden|Cäsarea|PHILIPPUS-EVANGELIST|G5376J,ACT.8.5-ACT.8.13,ACT.8.26-ACT.8.40,ACT.21.8-ACT.21.9|ACT.6.5|Einer der Sieben, die für die Versorgung der Witwen gewählt werden ([[ACT.6.5]]). Er verkündet in Samaria Christus ([[ACT.8.5]]), erklärt dem Kämmerer aus Äthiopien die Schrift und tauft ihn ([[ACT.8.26-ACT.8.40]]). Später heisst er «der Evangelist» und wohnt in Cäsarea ([[ACT.21.8]]). Nicht der Apostel Philippus.
 kaemmerer|Der Kämmerer aus Äthiopien|m||||gemeinden|Gaza|KAEMMERER|ACT.8.27-ACT.8.39|ACT.8.27|

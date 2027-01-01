@@ -14,7 +14,8 @@ unberührt. Je Eintrag drei Zeilen:
 Völker, Personifikationen wie Frau Weisheit), place, object. Merkmale «schlüssel=wert», mit «;» getrennt:
 
     p=   Kennung in app/lesefluss/welt/personen.txt (dort stehen Familie, Zeit und Ort); fehlt sie, gelten g, e, r, o, v, m, pa
-    g=   m oder w, bei Menschen Pflicht; Gruppen nur aus Frauen w, sonst leer   e=  Epoche (app/lesefluss/welt/epochen.json), leer: an keine Zeit gebunden, so auch Gestalten aus Gleichnis und Bildrede (Ohola, Tochter Zion)
+    g=   m oder w, bei Menschen Pflicht; Gruppen nur aus Frauen w, sonst leer   e=  Epoche (app/lesefluss/welt/epochen.json), Pflicht. Nennt die Bibel keine, steht dort der Grund:
+         -offen (nicht genannt), -viele (mehrere Zeiten), -kuenftig (angekündigt), -bild (Gedicht, Beispiel, Traum, Vision), -ewig (Gott, Engel, Götter); Regel in docs/DATENMODELL.md
     r=   erste Stelle        o=  Ort nach OpenBible.info        v= Vater   m= Mutter   pa= Partner (Kennungen aus personen.txt)
     k=   wo er vorkommt: Kennungen nach STEPBible (H2332, G1216@ACT.19.24) oder Verse (GEN.3.1-GEN.3.5), siehe scripts/eigennamen.py
     ort= Orte nach OpenBible.info (app/lesefluss/welt/ortsdaten.json), bei Gleichnamigen mit #n; daraus kommen Lage und Stellen
@@ -95,7 +96,8 @@ def main(argv):
     for bc, L in orte["verse"].items():
         for v, i in L:
             im_vers[i].add(f"{bc}.{v}")
-    epochen = {e["id"] for t in ("folge", "epochen") for e in json.loads((ROOT / "app/lesefluss/welt/epochen.json").read_text(encoding="utf-8"))[t]}
+    zug = json.loads((ROOT / "app/lesefluss/welt/epochen.json").read_text(encoding="utf-8"))
+    epochen = {e["id"] for t in ("folge", "epochen") for e in zug[t]} | {"-" + e["id"] for e in zug["ohne_zeit"]}
     personen = {z.split("|")[0] for z in (ROOT / "app/lesefluss/welt/personen.txt").read_text(encoding="utf-8").splitlines() if z and z[0] not in "#@"}
     text = uebersetzt()
     eigen = {e["id"] for e in E}
@@ -162,9 +164,13 @@ def main(argv):
                 fehler.append(f"{wo}: g=m gilt nur für einzelne Menschen; Gruppen haben kein g, Gruppen nur aus Frauen g=w")
             if e["kind"] == "person" and not m.get("g"):
                 fehler.append(f"{wo}: g=m oder g=w fehlt (die App zeigt bei jedem Menschen ein Zeichen); Personifikationen sind being")
-            if m.get("e") and m["e"] not in epochen or m.get("g", "") not in ("", "m", "w") or "r" not in m or m.get("o") and m["o"] not in nach:
+            if m.get("e") not in epochen:
+                fehler.append(f"{wo}: e= fehlt oder ist unbekannt: eine Epoche oder der Grund, warum es keine gibt ({', '.join(sorted(x for x in epochen if x[0] == '-'))})")
+            if m.get("g", "") not in ("", "m", "w") or "r" not in m or m.get("o") and m["o"] not in nach:
                 fehler.append(f"{wo}: Merkmale {m}")
-            welt = {"person": m.get("p") or e["id"].lower(), "gender": m.get("g", ""), "epoch": m.get("e", ""), "reference": m.get("r", "")}
+            welt = {"person": m.get("p") or e["id"].lower(), "gender": m.get("g", ""), "epoch": "" if m.get("e", "-")[0] == "-" else m["e"], "reference": m.get("r", "")}
+            if not welt["epoch"]:
+                welt["undated"] = m.get("e", "")[1:]
             welt |= {n: liste(m, k) if k == "pa" else m[k] for k, n in (("o", "place"), ("v", "father"), ("m", "mother"), ("pa", "partner")) if k in m}
         L = sorted(set(vorkommen[e["id"]]), key=lambda r: (list(TAG).index(r.split(".")[0]) if r.split(".")[0] in TAG else 99, *map(int, r.split(".")[1:])))
         if not L:
