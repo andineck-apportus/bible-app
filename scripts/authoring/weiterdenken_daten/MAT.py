@@ -1231,7 +1231,7 @@ REFLECTIONS = [
      "gsw": {"question_de": "Weli Haltig wott die Red bi de Jünger wecke – Angscht, Wachsamkeit oder Hoffnig?",
              "note_de": "Jesus seit: «Passed uuf, dass öi niemer i d Irri füert!» und «lönd öi nöd verschrecke» ([[MAT.24.4]], [[MAT.24.6]]) und hört mit em Bild vom tröie und vom böse Chnächt uuf ([[MAT.24.45-MAT.24.51]])."}},
     {"id": "REFL-MAT-0305", "subject": "TU-MAT-024-001-002", "order": 1,
-     "question_de": "Die Jünger bewundern die Bauten, Jesus kündigt ihr Ende an: Was ist sicher, was vergeht?",
+     "question_de": "Die Jünger zeigen Jesus die Bauten des Tempels, er kündigt ihr Ende an: Was ist sicher, was vergeht?",
      "note_de": "«Hier wird kein Stein auf dem anderen gelassen, der nicht abgebrochen wird» ([[MAT.24.2]]).",
      "gsw": {"question_de": "D Jünger bewunderet d Boute, Jesus chündt ires Änd aa: Was isch sicher, was vergaat?",
              "note_de": "«Da bliibt kein Stei uf em andere, wo nöd abbroche wird» ([[MAT.24.2]])."}},

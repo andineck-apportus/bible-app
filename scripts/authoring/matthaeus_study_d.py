@@ -280,7 +280,7 @@ INTERPRETATIONS = [
    "Mängi gsehnd de Ruef scho bim Iizug ([[MAT.21.9]]) erfüllt und läsed [[MAT.23.39]] als Rückverwiis druf."],
   ["verlaa, verödet, Wüeschti"]),
  ("INT-MAT-4006", U(24, 32, 35), ["FIND-MAT-4007", "FIND-MAT-4009"],
-  "«Dieses Geschlecht» ([[MAT.24.34]]) meint am ehesten die Zeitgenossen Jesu, wie in [[MAT.23.36]] und [[MAT.11.16]]. «All das» bezieht sich dann auf die angekündigten Bedrängnisse bis zur Zerstörung des Tempels ([[MAT.24.4-MAT.24.28]]); der folgende Satz «Von jenem Tag aber und der Stunde weiss niemand» ([[MAT.24.36]]) unterscheidet davon den unbekannten Zeitpunkt des Kommens.",
+  "«Dieses Geschlecht» ([[MAT.24.34]]) meint am ehesten die Zeitgenossen Jesu, wie in [[MAT.23.36]] und [[MAT.11.16]]. «All das» bezieht sich dann auf die angekündigten Bedrängnisse bis zur Zerstörung des Tempels ([[MAT.24.4-MAT.24.28]]); der Satz «Von jenem Tag aber und der Stunde weiss niemand» ([[MAT.24.36]]) unterscheidet davon den unbekannten Zeitpunkt des Kommens.",
   "possible",
   "Die Abgrenzung ist schwierig, weil [[MAT.24.29]] das Kommen des Menschensohns «sogleich nach der Bedrängnis jener Tage» ansetzt und [[MAT.24.33]] dasselbe «all das» gebraucht.",
   ["γενεά kann auch «Art, Volk» heissen; dann ginge es um den Fortbestand Israels oder der Menschheit bis zum Ende.",
