@@ -324,6 +324,13 @@ def mundart(code, kap, k, d, texte, fehler):
                    for was in ("Text", "Titel", "Hinweise") for t in teile[was] if t for rx, neu in lukas_einheitlich.mundart.NEUFASSUNG for m in rx.finditer(t)]
 
 
+def mundart_im_hochdeutschen(wo, d):
+    """Eine hochdeutsche Anmerkung nennt keinen Mundartwortlaut: Die Mundart hat eigene Entscheide, und mit ihrer Neufassung wäre er falsch."""
+    return [f"{wo}: Anmerkung nennt einen Mundartwortlaut («{m.group(0)}»); er gehört in die Entscheide der Mundart"
+            for t in re.findall(r'"((?:[^"\\]|\\.)*)"', json.dumps([d.get(x) for x in ("entscheide", "lesarten", "hinweise", "hinweise_je_teil", "wortnotizen")], ensure_ascii=False))
+            for m in re.finditer(r"(?:Mundart|Züritüütsch)[^«».;()]{0,25}«[^»]*»", t)]
+
+
 def regelstand(lang, at):
     p = ["PROC-UEBERSETZUNG", *(["PROC-MUNDART"] if lang == "gsw" else []), *([] if at else ["PROC-LESARTEN"])]
     return [f"{x}@{lies(D / 'processes' / f'{x}.json')['current']}" for x in p]
@@ -541,6 +548,8 @@ def main(args):
             fehler += [f"{x} ({lang})" for x in versbestand.pruefe(code, je[lang][1])]
         if "gsw" in daten:
             mundart(code, kap, k, daten["gsw"], je["gsw"][1], fehler)
+            if daten["gsw"].get("neu_gefasst"):
+                fehler += mundart_im_hochdeutschen(f"{code} {kap} de", daten.get("de") or {})
         fertig.append((kap, k, je))
     if fehler:
         print("\n".join("FEHLER: " + f for f in fehler))

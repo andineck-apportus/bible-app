@@ -20,6 +20,44 @@ Offen, zum Entscheid für Andi Neck:
 - **Gemischte Formen:** am 1.1.2027 entschieden ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Formen und Wendungen für die Neufassung»); vier Fragen bleiben offen unter «Noch nicht entschieden». Die Bücher bekommen die Formen mit ihrer Neufassung.
 - **Zwei Verse, die man falsch verstehen kann,** beim Gegenlesen aufgefallen, schon älter: [[2KI.18.32]] «Und ir läbed und sterbed nöd» (gemeint: ihr werdet leben und nicht sterben) und [[JER.51.48]] «chömed d Verwüeschter über s» (gemeint ist Babylon).
 
+### Aus der Neufassung von Matthäus (2027-01-01)
+Matthäus ist auf Züritüütsch ganz neu gefasst (v1.91), samt Zusammenfassungen und Erklärtexten; muttersprachlich und fachlich nicht geprüft. Beim Übersetzen und Gegenlesen aufgefallen; für andere Bücher ist davon nichts entschieden, wo nicht «entschieden» steht.
+
+- **Kleinste Münzen, entschieden (Andi Neck 2027-01-01):** As, Quadrans und Lepton heissen im Züritüütsch «e chliini Münze», mit dem Namen im Entscheid beim Vers ([[MAT.5.26]], [[MAT.10.29]]; Regel Nr. 22 in [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md)). Mit der Neufassung von Markus und Lukas folgen [[MRK.12.42]] (der Quadrans bleibt dort), [[LUK.12.6]], [[LUK.12.59]] und [[LUK.21.2]].
+- **Tageszeiten, Regelvorschlag, offen für Andi Neck:** Der Urtext zählt die Stunden ab Sonnenaufgang. In Matthäus steht vorläufig der Sinn («öppe am nüüni», [[MAT.20.3]]; «Gäge Morge», [[MAT.14.25]]) und die Zählung des Urtexts («i de dritte Stund», «i de vierte Nachtwach») im Entscheid, weil man sie beim Hören als Uhrzeit missversteht. Die übrigen Bücher haben die Zählung im Text (z. B. [[MRK.15.25]], [[ACT.3.1]], [[JHN.4.6]]) und würden es mit ihrer Neufassung übernehmen; das Hochdeutsche bleibt beim Wortlaut.
+- **«Landesfürscht» für τετραάρχης:** In [[MAT.14.1]] steht neu «Landesfürscht» statt «Tetrarch», mit dem Wortlaut im Entscheid. [[LUK.3.1]], [[LUK.3.19]], [[LUK.9.7]] und [[ACT.13.1]] haben bis zu ihrer Neufassung «Tetrarch» und übernehmen es dann.
+- **Formen, die `scripts/mundart.py` nicht meldet.** Vorschlag: in die Prüfung aufnehmen. Gezählt im Bibeltext aller Bücher in `data/`, vor der Neufassung von Matthäus:
+
+| Falsch | Gültig | Anzahl falsch : gültig |
+|---|---|---|
+| `Schwiigermueter`, `Schwiigertochter` | `Schwieger-` | 2 : 78 |
+| `grüezed` | `grüessed` | 0 : 48 |
+| `Gägend`, `Gägende` | `Gäged`, `Gägede` | 3 : 28 |
+| `Some` | `Same` | 1 : 32 |
+| `Gspängscht` | `Gspänscht` (Vorschlag, wie [[MRK.6.49]]) | 1 : 1 |
+| `useziehe` | `usezieh` | 0 : 10 |
+| `dänaa` | `dernach` | 0 : 33 |
+| `d Chönig` (Mehrzahl) | `d Chönige` | nicht sicher zählbar: `ire Chönig` ist auch Einzahl; `Chönige` steht 299-mal |
+
+- **Bindewörter am Satzanfang, entschieden (Andi Neck 2027-01-01)** nach dem Blindvergleich von [[MAT.23.1-MAT.23.12]]: begründendes «Dänn» weglassen oder durch «nämli» ersetzen, «Aber» an den Satzanfang. Umgesetzt in Matthäus und in den sieben früher neu gefassten Büchern (v1.90).
+- **Doppelte Schreibungen ohne Regel,** je im Bibeltext der übrigen Bücher gezählt; in Matthäus steht jetzt die erste: `gehrt` / `geehrt` (7 : 4), `dra` / `draa` (148 : 51, mit dem alten Matthäus), `hergää` / `häregää` (8 : 8), `s ewig Läbe` / `ewigs Läbe` (11 : 24; mit Artikel, weil es ohne steif klingt).
+- **Schreibungen in den Erklärtexten, Regelvorschlag:** In den Texten zu Matthäus einheitlich gesetzt, in anderen Büchern noch gemischt: `Vers` (nicht «Värs»), `viermal`, `föifmal` usw. zusammengeschrieben wie `drümal`, `während` (nicht «wäred», das heisst «wären»), `brichtet` für «berichtet» (`bricht` heisst «bricht»), `me` für «man» (nicht «mer»), `Vertroue`, `Wolche`, `Fels`, `Toteriich`, `nur no`, `Oschte`, `in Galiläa`, Ortsnamen wie im Lesetext (`Tyrus`). «Züüg» für erzählerische Züge und «Abfall» für Glaubensabfall meiden, weil man «Zeug» und «Müll» hört.
+- **Stellen im Lesetext von Matthäus zum Nachdenken,** je mit Entscheid beim Vers: [[MAT.5.3]] «vor Gott arm» und [[MAT.11.12]] legen sich auf eine Deutung fest; [[MAT.23.8]] hat in der Mundart «Brüeder und Schwöschtere», im Hochdeutschen «Brüder»; der Rahmen «Gott isch mit öis» ([[MAT.1.23]]) und «Ich bi alli Täg bi öi» ([[MAT.28.20]]) klingt nicht mehr gleich.
+- **Redezeichen in [[MAT.13.50-MAT.13.51]]:** Jesus redet im Urtext ohne neue Einleitung weiter, beide Sprachen schliessen die Rede aber nach Vers 50. Eine Änderung beträfe auch das Hochdeutsche.
+- **Zitate aus Markus und Lukas in den Erklärtexten zu Matthäus** nach deren Neufassung nachführen (`python3 scripts/zitate.py MRK`), unter anderem [[MRK.2.27]], [[MRK.3.21]], [[LUK.7.35]], [[LUK.11.20]] und [[LUK.16.16]].
+
+### Lücken in Markus und Lukas (v1.83, 2027-01-01)
+Beim Überführen von Matthäus und im Probelauf zu Markus und Lukas gefunden; die Lücken in Matthäus sind mit der Neufassung geschlossen (v1.91); der Lesetext ist nicht betroffen. Jeder Auftrag «Mundart neu fassen» schliesst die Lücken seines Buchs. Der hochdeutsche Lesetext bleibt dabei Zeichen für Zeichen gleich; die neue Fassung bekommt einen eigenen Grund (`BIBLE_REVISION_REASON_DE`).
+
+| Auftrag | Wortzuordnung fehlt | Befolgte Lesarten fehlen in `follows_readings` | Wortzuordnung fehlerhaft (nur Mundart) |
+|---|---|---|---|
+| MRK | [[MRK.3.20-MRK.3.21]], [[MRK.3.31-MRK.3.35]], nur Hochdeutsch | [[MRK.3.20-MRK.3.21]] (3) und [[MRK.3.31-MRK.3.35]] (13), nur Hochdeutsch; [[MRK.7.21]] (1), beide Sprachen | [[MRK.8.17]] |
+| LUK | [[LUK.11.1]], beide Sprachen | [[LUK.24.40]], [[LUK.24.51]], [[LUK.24.52]] (je 1), beide Sprachen | [[LUK.19.30]], [[LUK.24.41]] |
+
+- **Wortzuordnung ergänzen:** In `<KKK>.json` unter `datensaetze` je Lücke einen eigenen Eintrag bei `zuordnungen` anlegen; die bestehenden IDs behalten ihren Bereich. Danach in `<KKK>.de.json` die Wörter dieser Verse auszeichnen.
+- **Befolgte Lesarten** ergänzt `buch_text.py` beim ersten Schreiben von selbst; `ueberfuehren.py <BUCH>` zeigt sie vorher an.
+- **Die Werkzeuge der Vertiefung** (`markus_study_*`, `lukas_study_*`) vor dem ersten Lauf im Trockenlauf mit dem Bestand vergleichen: Bei Matthäus hätten sie 24 Mundarttexte auf ältere Formen zurückgesetzt.
+
 ### Aus der Probe mit Philipper und Obadja (v1.76, 2027-01-01)
 Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Ergebnis, Vergleich und Aufwand stehen in der [Mundartprobe](MUNDARTPROBE-2027-01.md). Muttersprachlich nicht geprüft. Offen für Andi Neck:
 - **Entschieden (Andi Neck 2027-01-01):** Die ganze Bibel wird in Etappen neu gefasst (`python3 scripts/auftrag.py stand`). Die sechs Wendungen, die in zwei Büchern gleich lauten müssen, und die gemischten Formen stehen im Regelwerk ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Formen und Wendungen für die Neufassung»).
@@ -224,7 +262,7 @@ Die fünf Bücher sind auf Züritüütsch neu gefasst, die strittigen Stellen in
 - **2. Könige 25:** `kernanalyse.py --check 2KI-025` meldet beim Abschnitt [[2KI.25.18-2KI.25.21]] im Merkmal `numbers` eine Stelle ausserhalb der Einheit ([[JER.52.25]]). Den Vergleich mit Jeremia an die passende Stelle setzen.
 - **Rut 3,15, «er ging» oder «sie ging»:** Der Entscheid sagt «in den Daten nicht erfasst», UBS-Bericht und Vulgata liegen aber vor; zusammen mit den 15 strittigen Stellen in Rut beurteilen.
 - **Falsche Daten im Verlauf berichtigen:** Bis zum 2026-12-31 trug `_lib.write` eine Änderung ohne `BIBLE_REVISION_DATE` mit dem Tag der Entstehung ein statt mit dem Tag der Änderung (behoben). Erkennbar falsch sind 336 Einträge zu Menschen und Orten und 15 Übersetzungen dazu, weil ihre Daten nicht aufsteigen; weitere können betroffen sein. Das richtige Datum steht in der Git-Geschichte. Inhalt und frühere Werte stimmen.
-- **Ältere Autorenwerkzeuge nicht über den Bestand laufen lassen** (`matthaeus_*`, `markus_*`, `lukas_*`, `johannes_*`, `ruth_study`, `jona_study`, `weiterdenken` in `scripts/authoring/`): Im Probelauf vom 2026-12-31 brachen fünf ab, die übrigen hätten spätere Angleichungen der Mundart zurückgesetzt. Offen ist, sie auf den heutigen Stand zu bringen oder stillzulegen; bis dahin nur einzelne Datensätze ändern und das Werkzeug mitführen. Stillgelegt sind seit 2027-01-01 die Textwerkzeuge von Philipper, Obadja und Matthäus (`matthaeus_text_*`); ihr Text steht in `texte_daten/` ([UEBERSETZEN.md](UEBERSETZEN.md), «Frühe Bücher überführen»). Die Werkzeuge der Vertiefung (`matthaeus_study_*`) sind noch nicht geprüft.
+- **Ältere Autorenwerkzeuge nicht über den Bestand laufen lassen** (`matthaeus_*`, `markus_*`, `lukas_*`, `johannes_*`, `ruth_study`, `jona_study`, `weiterdenken` in `scripts/authoring/`): Im Probelauf vom 2026-12-31 brachen fünf ab, die übrigen hätten spätere Angleichungen der Mundart zurückgesetzt. Offen ist, sie auf den heutigen Stand zu bringen oder stillzulegen; bis dahin nur einzelne Datensätze ändern und das Werkzeug mitführen. Stillgelegt sind seit 2027-01-01 die Textwerkzeuge von Philipper, Obadja und Matthäus (`matthaeus_text_*`); ihr Text steht in `texte_daten/` ([UEBERSETZEN.md](UEBERSETZEN.md), «Frühe Bücher überführen»). Die Werkzeuge der Vertiefung zu Matthäus (`matthaeus_study_a` bis `_d`, `weiterdenken_daten/MAT.py`) sind am 2027-01-01 an den Bestand angeglichen; im Trockenlauf ändern sie nichts.
 - **Menschen und Orte:** Regel klären, ob Gruppen ohne Namen, die nur ein Psalm nennt, einen Eintrag bekommen («die Könige der Erde» [[PSA.2.2]], die Könige vor Zion [[PSA.48.4]], die Nachkommen Efraims [[PSA.78.9]]). Tarschisch, das Ziel Jonas ([[JON.1.3]]), hat noch keinen Eintrag. Ob der König in Psalm 34 Achisch ist, bleibt offen; er ist darum in der Kernanalyse nicht verknüpft.
 - **Verweise auf noch nicht übersetzte Bücher prüfen:** Jona 2. Nachgelesen sind Jesaja, auch [[ISA.27.1]] (Leviatan) und [[ISA.51.9]] (Rahab), v1.64, Jeremia, v1.66, und die Klagelieder, v1.69.
 - **App:** Die Überschrift eines Psalms steht im Lesetext als Teil von Vers 1, ohne eigene Darstellung; Gedichtzeilen sind nicht abgesetzt. Beides braucht einen Entscheid (Regel in [LESEFLUSS.md](LESEFLUSS.md)). Einzelne Psalmen heissen in der App «Psalmen 22», gebräuchlich ist «Psalm 22». Die Beispielseite der Schnittstelle zeigt Micha 6 als noch nicht übersetzte Stelle (bisher Psalm 23), ebenso `scripts/test_bibelstelle.cjs`; mit dem letzten Auftrag des Alten Testaments fällt das Beispiel weg.

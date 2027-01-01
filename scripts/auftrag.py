@@ -107,6 +107,8 @@ BESONDERES_MUNDART = {
     "RUT": ["Die strittigen Stellen (`python3 scripts/zeugen.py --strittig RUT`) nach PROC-UEBERSETZUNG@1.5 in beiden Sprachen beurteilen, auch [[RUT.3.15]] «er ging» / «sie ging». Sonst bleibt das Hochdeutsche."],
     "JON": ["Die strittigen Stellen (`python3 scripts/zeugen.py --strittig JON`) nach PROC-UEBERSETZUNG@1.5 in beiden Sprachen beurteilen. Sonst bleibt das Hochdeutsche.",
             "Leitbegriffe und Formeln an die Sprache des Zwölfprophetenbuchs angleichen (`python3 scripts/parallelen.py JON --liste`)."],
+    **{b: ["Lücken in Wortzuordnung und befolgten Lesarten in beiden Sprachen schliessen (docs/STATUS-UND-ROADMAP.md, «Lücken in Matthäus, Markus und Lukas»); "
+           "am hochdeutschen Lesetext ändert sich kein Zeichen, der Grund steht in BIBLE_REVISION_REASON_DE."] for b in ("MAT", "MRK", "LUK")},
 }
 
 

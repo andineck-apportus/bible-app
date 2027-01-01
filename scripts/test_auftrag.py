@@ -403,4 +403,9 @@ for neu, erwartet in (("2027-01-01", 1), (None, 0)):   # buch_text.py meldet sie
 da15, ganz15 = mundart.neu_gefasst()
 assert ("OBA", 1) in da15 and "OBA" in ganz15 and not ("GEN", 1) in da15
 
+# 16. Hochdeutsche Anmerkungen nennen keinen Mundartwortlaut (bei Matthäus waren es 46, alle aus der früheren Fassung)
+mh16 = lambda note: B.mundart_im_hochdeutschen("MAT 1 de", {"entscheide": [{"v": 20, "target": "siehe", "note": note}]})
+assert len(mh16("ἰδού «siehe» (Mundart «lueg»).")) == 1 and len(mh16("einheitlich «da», in der Mundart meist «dänn»")) == 1
+assert not mh16("ἰδού «siehe»; in der Mundart anders gelöst. Ebenso «da».")
+
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")

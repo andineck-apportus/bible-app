@@ -13,8 +13,8 @@
   "target_translation": "TRANS-MAT-028-001-020-GSW-ZH-WORKING",
   "coverage": "complete",
   "coverage_de": "Jedes der 329 SBLGNT-Tokens ist genau einer Zuordnung zugewiesen.",
-  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/matthaeus_text_27_28.py).",
-  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-18 auf Wunsch von Andi Neck; am 2026-11-21 neu übersetzt (KI-Entwurf, Claude) aus dem griechischen Text (SBLGNT) nach docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt). Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
+  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/buch_text.py).",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-18 auf Wunsch von Andi Neck; am 2027-01-01 neu gefasst (KI-Entwurf, Claude), Lesefluss zuerst, aus dem griechischen Text nach docs/ZUERITUEUETSCH.md. Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
   "knowledge": {
     "asserted_at": "2026-10-18",
     "supersedes": null
@@ -35,8 +35,9 @@
         "TOK-SBLGNT-MAT-028-001-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "MAT.28.1",
@@ -90,7 +91,7 @@
         "TOK-SBLGNT-MAT-028-001-009"
       ],
       "source": "ἦλθεν",
-      "target": "sind … choo",
+      "target": "sind … gange",
       "kind": "lexical"
     },
     {
@@ -154,7 +155,7 @@
         "TOK-SBLGNT-MAT-028-001-017"
       ],
       "source": "θεωρῆσαι",
-      "target": "go … aaluege",
+      "target": "go luege",
       "kind": "lexical"
     },
     {
@@ -164,26 +165,18 @@
         "TOK-SBLGNT-MAT-028-001-019"
       ],
       "source": "τὸν τάφον",
-      "target": "s Grab",
+      "target": "zum Grab",
       "kind": "phrase"
     },
     {
       "reference": "MAT.28.2",
       "source_tokens": [
-        "TOK-SBLGNT-MAT-028-002-001"
-      ],
-      "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
-    },
-    {
-      "reference": "MAT.28.2",
-      "source_tokens": [
+        "TOK-SBLGNT-MAT-028-002-001",
         "TOK-SBLGNT-MAT-028-002-002"
       ],
-      "source": "ἰδοὺ",
-      "target": "lueg",
-      "kind": "lexical"
+      "source": "καὶ ἰδοὺ",
+      "target": "Da",
+      "kind": "phrase"
     },
     {
       "reference": "MAT.28.2",
@@ -200,7 +193,7 @@
         "TOK-SBLGNT-MAT-028-002-004"
       ],
       "source": "ἐγένετο",
-      "target": "Es hät … gää",
+      "target": "hät s … gää",
       "kind": "lexical"
     },
     {
@@ -209,7 +202,7 @@
         "TOK-SBLGNT-MAT-028-002-005"
       ],
       "source": "μέγας",
-      "target": "es grosses",
+      "target": "es starchs",
       "kind": "lexical"
     },
     {
@@ -227,7 +220,7 @@
         "TOK-SBLGNT-MAT-028-002-007"
       ],
       "source": "γὰρ",
-      "target": "nämli",
+      "target": "wil",
       "kind": "lexical"
     },
     {
@@ -245,7 +238,7 @@
         "TOK-SBLGNT-MAT-028-002-009"
       ],
       "source": "καταβὰς",
-      "target": "isch … abechoo",
+      "target": "abechoo isch",
       "kind": "lexical"
     },
     {
@@ -254,7 +247,7 @@
         "TOK-SBLGNT-MAT-028-002-010"
       ],
       "source": "ἐξ",
-      "target": "vom",
+      "target": "us",
       "kind": "lexical"
     },
     {
@@ -263,7 +256,7 @@
         "TOK-SBLGNT-MAT-028-002-011"
       ],
       "source": "οὐρανοῦ",
-      "target": "Himmel",
+      "target": "em Himmel",
       "kind": "lexical"
     },
     {
@@ -272,8 +265,9 @@
         "TOK-SBLGNT-MAT-028-002-012"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "MAT.28.2",
@@ -281,7 +275,7 @@
         "TOK-SBLGNT-MAT-028-002-013"
       ],
       "source": "προσελθὼν",
-      "target": "isch härechoo",
+      "target": "Er isch häregange",
       "kind": "lexical"
     },
     {
@@ -334,11 +328,13 @@
     {
       "reference": "MAT.28.3",
       "source_tokens": [
-        "TOK-SBLGNT-MAT-028-003-001"
+        "TOK-SBLGNT-MAT-028-003-001",
+        "TOK-SBLGNT-MAT-028-003-003",
+        "TOK-SBLGNT-MAT-028-003-004"
       ],
-      "source": "ἦν",
-      "target": "hät",
-      "kind": "lexical"
+      "source": "ἦν ἡ εἰδέα",
+      "target": "hät usgseh",
+      "kind": "phrase"
     },
     {
       "reference": "MAT.28.3",
@@ -346,18 +342,9 @@
         "TOK-SBLGNT-MAT-028-003-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
-    },
-    {
-      "reference": "MAT.28.3",
-      "source_tokens": [
-        "TOK-SBLGNT-MAT-028-003-003",
-        "TOK-SBLGNT-MAT-028-003-004"
-      ],
-      "source": "ἡ εἰδέα",
-      "target": "usgseh",
-      "kind": "phrase"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "MAT.28.3",
@@ -402,7 +389,7 @@
         "TOK-SBLGNT-MAT-028-003-010"
       ],
       "source": "τὸ ἔνδυμα",
-      "target": "Gwand",
+      "target": "Chleider",
       "kind": "phrase"
     },
     {
@@ -411,7 +398,7 @@
         "TOK-SBLGNT-MAT-028-003-011"
       ],
       "source": "αὐτοῦ",
-      "target": "sis",
+      "target": "sini",
       "kind": "lexical"
     },
     {
@@ -420,7 +407,7 @@
         "TOK-SBLGNT-MAT-028-003-012"
       ],
       "source": "λευκὸν",
-      "target": "isch wiiss gsii",
+      "target": "wiiss",
       "kind": "lexical"
     },
     {
@@ -447,7 +434,7 @@
         "TOK-SBLGNT-MAT-028-004-001"
       ],
       "source": "ἀπὸ",
-      "target": "Us",
+      "target": "so",
       "kind": "lexical"
     },
     {
@@ -456,8 +443,9 @@
         "TOK-SBLGNT-MAT-028-004-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "MAT.28.4",
@@ -484,7 +472,7 @@
         "TOK-SBLGNT-MAT-028-004-006"
       ],
       "source": "ἐσείσθησαν",
-      "target": "händ … zitteret",
+      "target": "zitteret händ",
       "kind": "lexical"
     },
     {
@@ -494,7 +482,7 @@
         "TOK-SBLGNT-MAT-028-004-008"
       ],
       "source": "οἱ τηροῦντες",
-      "target": "d Wächter",
+      "target": "D Wächter",
       "kind": "phrase"
     },
     {
@@ -512,7 +500,7 @@
         "TOK-SBLGNT-MAT-028-004-010"
       ],
       "source": "ἐγενήθησαν",
-      "target": "si sind … worde",
+      "target": "gsii sind",
       "kind": "lexical"
     },
     {
@@ -530,7 +518,7 @@
         "TOK-SBLGNT-MAT-028-004-012"
       ],
       "source": "νεκροί",
-      "target": "Toti",
+      "target": "tot",
       "kind": "lexical"
     },
     {
@@ -549,7 +537,7 @@
         "TOK-SBLGNT-MAT-028-005-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -559,7 +547,7 @@
         "TOK-SBLGNT-MAT-028-005-004"
       ],
       "source": "ὁ ἄγγελος",
-      "target": "De Ängel",
+      "target": "de Ängel",
       "kind": "phrase"
     },
     {
@@ -592,20 +580,12 @@
     {
       "reference": "MAT.28.5",
       "source_tokens": [
-        "TOK-SBLGNT-MAT-028-005-009"
-      ],
-      "source": "φοβεῖσθε",
-      "target": "Händ … Angscht",
-      "kind": "lexical"
-    },
-    {
-      "reference": "MAT.28.5",
-      "source_tokens": [
+        "TOK-SBLGNT-MAT-028-005-009",
         "TOK-SBLGNT-MAT-028-005-010"
       ],
-      "source": "ὑμεῖς",
-      "target": "ir",
-      "kind": "lexical"
+      "source": "φοβεῖσθε ὑμεῖς",
+      "target": "Händ … Angscht",
+      "kind": "phrase"
     },
     {
       "reference": "MAT.28.5",
@@ -695,7 +675,7 @@
         "TOK-SBLGNT-MAT-028-006-004"
       ],
       "source": "ἠγέρθη",
-      "target": "er isch uferweckt worde",
+      "target": "Er isch uferweckt worde",
       "kind": "lexical"
     },
     {
@@ -704,8 +684,9 @@
         "TOK-SBLGNT-MAT-028-006-005"
       ],
       "source": "γὰρ",
-      "target": "dänn",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Doppelpunkt widergää"
     },
     {
       "reference": "MAT.28.6",
@@ -722,7 +703,7 @@
         "TOK-SBLGNT-MAT-028-006-007"
       ],
       "source": "εἶπεν",
-      "target": "er gseit hät",
+      "target": "er s gseit hät",
       "kind": "lexical"
     },
     {
@@ -750,7 +731,7 @@
         "TOK-SBLGNT-MAT-028-006-011"
       ],
       "source": "τὸν τόπον",
-      "target": "de Ort",
+      "target": "de Platz",
       "kind": "phrase"
     },
     {
@@ -834,7 +815,7 @@
       "source": "ὅτι",
       "target": null,
       "kind": "untranslated",
-      "note": "ὅτι leitet d direkt Red ii"
+      "note": "leitet di direkt Red ii"
     },
     {
       "reference": "MAT.28.7",
@@ -870,8 +851,9 @@
         "TOK-SBLGNT-MAT-028-007-013"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "MAT.28.7",
@@ -879,8 +861,9 @@
         "TOK-SBLGNT-MAT-028-007-014"
       ],
       "source": "ἰδοὺ",
-      "target": "lueg",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "«siehe»; da zeigt niemer uf öppis"
     },
     {
       "reference": "MAT.28.7",
@@ -888,7 +871,7 @@
         "TOK-SBLGNT-MAT-028-007-015"
       ],
       "source": "προάγει",
-      "target": "er gaat … voruus",
+      "target": "Er gaat … voruus",
       "kind": "lexical"
     },
     {
@@ -906,7 +889,7 @@
         "TOK-SBLGNT-MAT-028-007-017"
       ],
       "source": "εἰς",
-      "target": "nach",
+      "target": "uf",
       "kind": "lexical"
     },
     {
@@ -925,7 +908,7 @@
         "TOK-SBLGNT-MAT-028-007-020"
       ],
       "source": "ἐκεῖ",
-      "target": "deet",
+      "target": "Deet",
       "kind": "lexical"
     },
     {
@@ -952,7 +935,7 @@
         "TOK-SBLGNT-MAT-028-007-023"
       ],
       "source": "ἰδοὺ",
-      "target": "Lueg",
+      "target": "Jetzt",
       "kind": "lexical"
     },
     {
@@ -961,7 +944,7 @@
         "TOK-SBLGNT-MAT-028-007-024"
       ],
       "source": "εἶπον",
-      "target": "ich han s … gseit",
+      "target": "han ich s … gseit",
       "kind": "lexical"
     },
     {
@@ -979,7 +962,7 @@
         "TOK-SBLGNT-MAT-028-008-001"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -988,7 +971,7 @@
         "TOK-SBLGNT-MAT-028-008-002"
       ],
       "source": "ἀπελθοῦσαι",
-      "target": "si sind … wäggange",
+      "target": "sind … wäggange",
       "kind": "lexical"
     },
     {
@@ -1025,7 +1008,7 @@
         "TOK-SBLGNT-MAT-028-008-007"
       ],
       "source": "μετὰ",
-      "target": "mit",
+      "target": "händ … ghaa",
       "kind": "lexical"
     },
     {
@@ -1061,7 +1044,7 @@
         "TOK-SBLGNT-MAT-028-008-011"
       ],
       "source": "μεγάλης",
-      "target": "grosser",
+      "target": "e grossi",
       "kind": "lexical"
     },
     {
@@ -1070,7 +1053,7 @@
         "TOK-SBLGNT-MAT-028-008-012"
       ],
       "source": "ἔδραμον",
-      "target": "sind grännt",
+      "target": "grännt",
       "kind": "lexical"
     },
     {
@@ -1079,18 +1062,26 @@
         "TOK-SBLGNT-MAT-028-008-013"
       ],
       "source": "ἀπαγγεῖλαι",
-      "target": "go … Bricht gää",
+      "target": "go s verzelle",
       "kind": "lexical"
     },
     {
       "reference": "MAT.28.8",
       "source_tokens": [
-        "TOK-SBLGNT-MAT-028-008-014",
+        "TOK-SBLGNT-MAT-028-008-014"
+      ],
+      "source": "τοῖς",
+      "target": "zu",
+      "kind": "lexical"
+    },
+    {
+      "reference": "MAT.28.8",
+      "source_tokens": [
         "TOK-SBLGNT-MAT-028-008-015"
       ],
-      "source": "τοῖς μαθηταῖς",
+      "source": "μαθηταῖς",
       "target": "Jünger",
-      "kind": "phrase"
+      "kind": "lexical"
     },
     {
       "reference": "MAT.28.8",
@@ -1116,7 +1107,7 @@
         "TOK-SBLGNT-MAT-028-009-002"
       ],
       "source": "ἰδοὺ",
-      "target": "lueg",
+      "target": "da",
       "kind": "lexical"
     },
     {
@@ -1181,7 +1172,7 @@
       "source": "δὲ",
       "target": null,
       "kind": "untranslated",
-      "note": "δέ verbindet nu locker; nöd eigens widergää"
+      "note": "als nöie Satz widergää"
     },
     {
       "reference": "MAT.28.9",
@@ -1189,7 +1180,7 @@
         "TOK-SBLGNT-MAT-028-009-010"
       ],
       "source": "προσελθοῦσαι",
-      "target": "sind härechoo",
+      "target": "sind zuen em choo",
       "kind": "lexical"
     },
     {
@@ -1198,7 +1189,7 @@
         "TOK-SBLGNT-MAT-028-009-011"
       ],
       "source": "ἐκράτησαν",
-      "target": "händ … umfasst",
+      "target": "händ sich a … feschtghebt",
       "kind": "lexical"
     },
     {
@@ -1207,7 +1198,7 @@
         "TOK-SBLGNT-MAT-028-009-012"
       ],
       "source": "αὐτοῦ",
-      "target": "sini",
+      "target": "sine",
       "kind": "lexical"
     },
     {
@@ -1235,7 +1226,7 @@
         "TOK-SBLGNT-MAT-028-009-016"
       ],
       "source": "προσεκύνησαν",
-      "target": "händ sich … nidergworfe",
+      "target": "sich … nidergworfe",
       "kind": "lexical"
     },
     {
@@ -1253,7 +1244,7 @@
         "TOK-SBLGNT-MAT-028-010-001"
       ],
       "source": "τότε",
-      "target": "Dänn",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -1262,7 +1253,7 @@
         "TOK-SBLGNT-MAT-028-010-002"
       ],
       "source": "λέγει",
-      "target": "seit",
+      "target": "hät … gseit",
       "kind": "lexical"
     },
     {
@@ -1317,7 +1308,7 @@
         "TOK-SBLGNT-MAT-028-010-009"
       ],
       "source": "ἀπαγγείλατε",
-      "target": "und säged",
+      "target": "säged",
       "kind": "lexical"
     },
     {
@@ -1363,7 +1354,7 @@
         "TOK-SBLGNT-MAT-028-010-015"
       ],
       "source": "εἰς",
-      "target": "nach",
+      "target": "uf",
       "kind": "lexical"
     },
     {
@@ -1382,7 +1373,7 @@
         "TOK-SBLGNT-MAT-028-010-018"
       ],
       "source": "κἀκεῖ",
-      "target": "und deet",
+      "target": "Deet",
       "kind": "lexical"
     },
     {
@@ -1409,7 +1400,7 @@
         "TOK-SBLGNT-MAT-028-011-001"
       ],
       "source": "Πορευομένων",
-      "target": "Während … underwägs gsii sind",
+      "target": "underwägs gsii sind",
       "kind": "lexical"
     },
     {
@@ -1418,8 +1409,9 @@
         "TOK-SBLGNT-MAT-028-011-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "MAT.28.11",
@@ -1427,7 +1419,7 @@
         "TOK-SBLGNT-MAT-028-011-003"
       ],
       "source": "αὐτῶν",
-      "target": "si",
+      "target": "d Fraue",
       "kind": "lexical"
     },
     {
@@ -1436,8 +1428,9 @@
         "TOK-SBLGNT-MAT-028-011-004"
       ],
       "source": "ἰδού",
-      "target": "lueg",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "erzählends «lueg»"
     },
     {
       "reference": "MAT.28.11",
@@ -1472,7 +1465,7 @@
         "TOK-SBLGNT-MAT-028-011-008"
       ],
       "source": "ἐλθόντες",
-      "target": "da sind … choo",
+      "target": "sind … gange",
       "kind": "lexical"
     },
     {
@@ -1500,7 +1493,7 @@
         "TOK-SBLGNT-MAT-028-011-012"
       ],
       "source": "ἀπήγγειλαν",
-      "target": "händ … gmäldet",
+      "target": "händ … verzellt",
       "kind": "lexical"
     },
     {
@@ -1525,20 +1518,12 @@
     {
       "reference": "MAT.28.11",
       "source_tokens": [
-        "TOK-SBLGNT-MAT-028-011-016"
-      ],
-      "source": "τὰ",
-      "target": "wo",
-      "kind": "lexical"
-    },
-    {
-      "reference": "MAT.28.11",
-      "source_tokens": [
+        "TOK-SBLGNT-MAT-028-011-016",
         "TOK-SBLGNT-MAT-028-011-017"
       ],
-      "source": "γενόμενα",
-      "target": "passiert isch",
-      "kind": "lexical"
+      "source": "τὰ γενόμενα",
+      "target": "was passiert isch",
+      "kind": "phrase"
     },
     {
       "reference": "MAT.28.12",
@@ -1546,8 +1531,9 @@
         "TOK-SBLGNT-MAT-028-012-001"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als nöie Satz widergää"
     },
     {
       "reference": "MAT.28.12",
@@ -1555,7 +1541,7 @@
         "TOK-SBLGNT-MAT-028-012-002"
       ],
       "source": "συναχθέντες",
-      "target": "die händ sich … versammlet",
+      "target": "Die sind … zämechoo",
       "kind": "lexical"
     },
     {
@@ -1584,8 +1570,8 @@
         "TOK-SBLGNT-MAT-028-012-008"
       ],
       "source": "συμβούλιόν λαβόντες",
-      "target": "händ sich berate",
-      "kind": "idiom"
+      "target": "händ berate",
+      "kind": "phrase"
     },
     {
       "reference": "MAT.28.12",
@@ -1611,7 +1597,7 @@
         "TOK-SBLGNT-MAT-028-012-010"
       ],
       "source": "ἱκανὰ",
-      "target": "rächt vil",
+      "target": "vil",
       "kind": "lexical"
     },
     {
@@ -1620,7 +1606,7 @@
         "TOK-SBLGNT-MAT-028-012-011"
       ],
       "source": "ἔδωκαν",
-      "target": "händ … gää",
+      "target": "händ si … gää",
       "kind": "lexical"
     },
     {
@@ -1639,7 +1625,7 @@
         "TOK-SBLGNT-MAT-028-013-001"
       ],
       "source": "λέγοντες",
-      "target": "und gseit",
+      "target": "und händ gseit",
       "kind": "lexical"
     },
     {
@@ -1659,7 +1645,7 @@
       "source": "ὅτι",
       "target": null,
       "kind": "untranslated",
-      "note": "ὅτι leitet d direkt Red ii"
+      "note": "leitet di direkt Red ii"
     },
     {
       "reference": "MAT.28.13",
@@ -1686,7 +1672,7 @@
         "TOK-SBLGNT-MAT-028-013-007"
       ],
       "source": "νυκτὸς",
-      "target": "znacht",
+      "target": "i de Nacht",
       "kind": "lexical"
     },
     {
@@ -1704,7 +1690,7 @@
         "TOK-SBLGNT-MAT-028-013-009"
       ],
       "source": "ἔκλεψαν",
-      "target": "händ … gstohle",
+      "target": "händ … gstole",
       "kind": "lexical"
     },
     {
@@ -1722,7 +1708,7 @@
         "TOK-SBLGNT-MAT-028-013-011"
       ],
       "source": "ἡμῶν",
-      "target": "während mir",
+      "target": "wo mer",
       "kind": "lexical"
     },
     {
@@ -1731,7 +1717,7 @@
         "TOK-SBLGNT-MAT-028-013-012"
       ],
       "source": "κοιμωμένων",
-      "target": "gschlafe händ",
+      "target": "am Schlafe gsii sind",
       "kind": "lexical"
     },
     {
@@ -1758,7 +1744,7 @@
         "TOK-SBLGNT-MAT-028-014-003"
       ],
       "source": "ἀκουσθῇ",
-      "target": "z Ohre chunnt",
+      "target": "chunnt",
       "kind": "lexical"
     },
     {
@@ -1773,12 +1759,20 @@
     {
       "reference": "MAT.28.14",
       "source_tokens": [
-        "TOK-SBLGNT-MAT-028-014-005",
+        "TOK-SBLGNT-MAT-028-014-005"
+      ],
+      "source": "ἐπὶ",
+      "target": "bis zum",
+      "kind": "lexical"
+    },
+    {
+      "reference": "MAT.28.14",
+      "source_tokens": [
         "TOK-SBLGNT-MAT-028-014-006",
         "TOK-SBLGNT-MAT-028-014-007"
       ],
-      "source": "ἐπὶ τοῦ ἡγεμόνος",
-      "target": "em Statthalter",
+      "source": "τοῦ ἡγεμόνος",
+      "target": "Statthalter",
       "kind": "phrase"
     },
     {
@@ -1796,7 +1790,7 @@
         "TOK-SBLGNT-MAT-028-014-009"
       ],
       "source": "πείσομεν",
-      "target": "dänn überzüüged",
+      "target": "beruehiged",
       "kind": "lexical"
     },
     {
@@ -1823,7 +1817,7 @@
         "TOK-SBLGNT-MAT-028-014-012"
       ],
       "source": "ὑμᾶς",
-      "target": "defür, dass ir",
+      "target": "dass ir",
       "kind": "lexical"
     },
     {
@@ -1832,7 +1826,7 @@
         "TOK-SBLGNT-MAT-028-014-013"
       ],
       "source": "ἀμερίμνους",
-      "target": "nüüt z befürchte händ",
+      "target": "öi kei Sorge müend mache",
       "kind": "lexical"
     },
     {
@@ -1841,7 +1835,7 @@
         "TOK-SBLGNT-MAT-028-014-014"
       ],
       "source": "ποιήσομεν",
-      "target": "sorged",
+      "target": "lueged",
       "kind": "lexical"
     },
     {
@@ -1850,7 +1844,7 @@
         "TOK-SBLGNT-MAT-028-015-001"
       ],
       "source": "οἱ",
-      "target": "si",
+      "target": "D Soldate",
       "kind": "lexical"
     },
     {
@@ -1859,8 +1853,9 @@
         "TOK-SBLGNT-MAT-028-015-002"
       ],
       "source": "δὲ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als nöie Satz widergää"
     },
     {
       "reference": "MAT.28.15",
@@ -1868,7 +1863,7 @@
         "TOK-SBLGNT-MAT-028-015-003"
       ],
       "source": "λαβόντες",
-      "target": "händ … gnoo",
+      "target": "gnoo",
       "kind": "lexical"
     },
     {
@@ -1887,7 +1882,7 @@
         "TOK-SBLGNT-MAT-028-015-006"
       ],
       "source": "ἐποίησαν",
-      "target": "händ s gmacht",
+      "target": "händ gmacht",
       "kind": "lexical"
     },
     {
@@ -1896,7 +1891,7 @@
         "TOK-SBLGNT-MAT-028-015-007"
       ],
       "source": "ὡς",
-      "target": "wie",
+      "target": "was",
       "kind": "lexical"
     },
     {
@@ -1905,7 +1900,7 @@
         "TOK-SBLGNT-MAT-028-015-008"
       ],
       "source": "ἐδιδάχθησαν",
-      "target": "me s ine gseit hät",
+      "target": "me ine gseit hät",
       "kind": "lexical"
     },
     {
@@ -1923,7 +1918,7 @@
         "TOK-SBLGNT-MAT-028-015-010"
       ],
       "source": "διεφημίσθη",
-      "target": "hät sich … verbreitet",
+      "target": "isch … wiiterverzellt worde",
       "kind": "lexical"
     },
     {
@@ -1951,7 +1946,7 @@
         "TOK-SBLGNT-MAT-028-015-014"
       ],
       "source": "παρὰ",
-      "target": "bi",
+      "target": "under",
       "kind": "lexical"
     },
     {
@@ -1989,7 +1984,7 @@
         "TOK-SBLGNT-MAT-028-016-001"
       ],
       "source": "Οἱ",
-      "target": "di",
+      "target": "Di",
       "kind": "lexical"
     },
     {
@@ -1998,8 +1993,9 @@
         "TOK-SBLGNT-MAT-028-016-002"
       ],
       "source": "δὲ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "MAT.28.16",
@@ -2034,7 +2030,7 @@
         "TOK-SBLGNT-MAT-028-016-006"
       ],
       "source": "εἰς",
-      "target": "nach",
+      "target": "uf",
       "kind": "lexical"
     },
     {
@@ -2109,8 +2105,9 @@
         "TOK-SBLGNT-MAT-028-017-001"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "verbindet nur; da fangt en neue Satz aa"
     },
     {
       "reference": "MAT.28.17",
@@ -2118,7 +2115,7 @@
         "TOK-SBLGNT-MAT-028-017-002"
       ],
       "source": "ἰδόντες",
-      "target": "wo si … gseh händ",
+      "target": "gseh händ",
       "kind": "lexical"
     },
     {
@@ -2136,7 +2133,7 @@
         "TOK-SBLGNT-MAT-028-017-004"
       ],
       "source": "προσεκύνησαν",
-      "target": "händ si sich nidergworfe",
+      "target": "händ si sich vor ihm nidergworfe",
       "kind": "lexical"
     },
     {
@@ -2154,7 +2151,7 @@
         "TOK-SBLGNT-MAT-028-017-006"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -2172,7 +2169,7 @@
         "TOK-SBLGNT-MAT-028-018-001"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -2181,7 +2178,7 @@
         "TOK-SBLGNT-MAT-028-018-002"
       ],
       "source": "προσελθὼν",
-      "target": "isch härechoo",
+      "target": "isch … choo",
       "kind": "lexical"
     },
     {
@@ -2197,11 +2194,12 @@
     {
       "reference": "MAT.28.18",
       "source_tokens": [
-        "TOK-SBLGNT-MAT-028-018-005"
+        "TOK-SBLGNT-MAT-028-018-005",
+        "TOK-SBLGNT-MAT-028-018-007"
       ],
-      "source": "ἐλάλησεν",
-      "target": "hät … gseit",
-      "kind": "lexical"
+      "source": "ἐλάλησεν λέγων",
+      "target": "hät gseit",
+      "kind": "phrase"
     },
     {
       "reference": "MAT.28.18",
@@ -2211,16 +2209,6 @@
       "source": "αὐτοῖς",
       "target": "zu ine",
       "kind": "lexical"
-    },
-    {
-      "reference": "MAT.28.18",
-      "source_tokens": [
-        "TOK-SBLGNT-MAT-028-018-007"
-      ],
-      "source": "λέγων",
-      "target": null,
-      "kind": "untranslated",
-      "note": "λέγων «sägend» leitet d direkt Red ii"
     },
     {
       "reference": "MAT.28.18",
@@ -2237,7 +2225,7 @@
         "TOK-SBLGNT-MAT-028-018-009"
       ],
       "source": "μοι",
-      "target": "Mir",
+      "target": "mir",
       "kind": "lexical"
     },
     {
@@ -2246,7 +2234,7 @@
         "TOK-SBLGNT-MAT-028-018-010"
       ],
       "source": "πᾶσα",
-      "target": "alli",
+      "target": "Alli",
       "kind": "lexical"
     },
     {
@@ -2328,7 +2316,7 @@
         "TOK-SBLGNT-MAT-028-019-003"
       ],
       "source": "μαθητεύσατε",
-      "target": "mached … zu Jünger",
+      "target": "mached si zu Jünger",
       "kind": "lexical"
     },
     {
@@ -2337,7 +2325,7 @@
         "TOK-SBLGNT-MAT-028-019-004"
       ],
       "source": "πάντα",
-      "target": "alli",
+      "target": "allne",
       "kind": "lexical"
     },
     {
@@ -2428,12 +2416,20 @@
     {
       "reference": "MAT.28.19",
       "source_tokens": [
-        "TOK-SBLGNT-MAT-028-019-018",
+        "TOK-SBLGNT-MAT-028-019-018"
+      ],
+      "source": "τοῦ",
+      "target": "vom",
+      "kind": "lexical"
+    },
+    {
+      "reference": "MAT.28.19",
+      "source_tokens": [
         "TOK-SBLGNT-MAT-028-019-019"
       ],
-      "source": "τοῦ ἁγίου",
-      "target": "vom Heilige",
-      "kind": "phrase"
+      "source": "ἁγίου",
+      "target": "Heilige",
+      "kind": "lexical"
     },
     {
       "reference": "MAT.28.19",
@@ -2468,7 +2464,7 @@
         "TOK-SBLGNT-MAT-028-020-003"
       ],
       "source": "τηρεῖν",
-      "target": "z halte",
+      "target": "dass si sich a … halted",
       "kind": "lexical"
     },
     {
@@ -2486,7 +2482,7 @@
         "TOK-SBLGNT-MAT-028-020-005"
       ],
       "source": "ὅσα",
-      "target": "wo",
+      "target": "was",
       "kind": "lexical"
     },
     {
@@ -2495,7 +2491,7 @@
         "TOK-SBLGNT-MAT-028-020-006"
       ],
       "source": "ἐνετειλάμην",
-      "target": "ich … befohle han",
+      "target": "ich … uftreit han",
       "kind": "lexical"
     },
     {
@@ -2522,7 +2518,7 @@
         "TOK-SBLGNT-MAT-028-020-009"
       ],
       "source": "ἰδοὺ",
-      "target": "lueg",
+      "target": "lueged",
       "kind": "lexical"
     },
     {
@@ -2596,7 +2592,7 @@
         "TOK-SBLGNT-MAT-028-020-019"
       ],
       "source": "τῆς συντελείας",
-      "target": "zur Volländig",
+      "target": "zum Änd",
       "kind": "phrase"
     },
     {
@@ -2612,9 +2608,16 @@
   ],
   "version": {
     "date": "2027-01-01",
-    "process": null,
-    "sources": null,
-    "change_de": "Mundartformen nach der Mundartprüfung vom 1.1.2027 angeglichen (docs/ZUERITUEUETSCH.md); «Dunkelheit» statt «Fiischteri» nach Entscheid Andi Neck 2027-01-01"
+    "process": [
+      "PROC-MUNDART@3.0"
+    ],
+    "sources": [
+      "SRC-CNTR-TRANSCRIPTIONS",
+      "SRC-MACULA-GREEK",
+      "SRC-SBLGNT-2010",
+      "SRC-SBLGNT-APPARATUS"
+    ],
+    "change_de": "Neu gefasst nach «Lesefluss zuerst» (docs/ZUERITUEUETSCH.md, Entscheide Andi Neck 2027-01-01), direkt aus dem griechischen Text, gegengelesen durch eine weitere Instanz"
   },
   "revision_log": [
     {

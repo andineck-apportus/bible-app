@@ -85,7 +85,7 @@ REFLECTIONS = [
      "question_de": "Wie würdest du den Satz «Für mich ist das Leben …» zu Ende führen?",
      "note_de": "Paulus schreibt: «Für mich ist das Leben Christus und das Sterben Gewinn» ([[PHP.1.21]]).",
      "gsw": {"question_de": "Wie würdsch du de Satz «Für mich isch s Läbe …» fertig mache?",
-             "note_de": "De Paulus schriibt: «Dänn für mich isch s Läbe Christus und s Sterbe Gwünn» ([[PHP.1.21]])."}},
+             "note_de": "De Paulus schriibt: «Für mich isch s Läbe Christus und s Sterbe Gwünn» ([[PHP.1.21]])."}},
     # 1,27–30
     {"id": "REFL-PHP-0014", "subject": "TU-PHP-001-027-030", "order": 1,
      "question_de": "Was heisst es, als «Bürger» zu leben, wie es dem Evangelium entspricht?",
@@ -118,7 +118,7 @@ REFLECTIONS = [
      "question_de": "Wer wirkt hier – die Philipper oder Gott?",
      "note_de": "«Wirkt eure Rettung aus … denn Gott ist es, der in euch wirkt» ([[PHP.2.12-PHP.2.13]]).",
      "gsw": {"question_de": "Wär würkt da – d Philipper oder Gott?",
-             "note_de": "«Schaffed mit Furcht und Zittere a öiere Rettig! … Dänn es isch Gott, wo in öi würkt» ([[PHP.2.12-PHP.2.13]])."}},
+             "note_de": "«Schaffed mit Furcht und Zittere a öiere Rettig! … Es isch nämli Gott, wo in öi würkt» ([[PHP.2.12-PHP.2.13]])."}},
     {"id": "REFL-PHP-0020", "subject": "TU-PHP-002-012-018", "order": 2,
      "question_de": "Warum ist ausgerechnet Murren so wichtig?",
      "note_de": "«Tut alles ohne Murren und Widerrede» ([[PHP.2.14]]) – erst dann folgt das Bild von den Lichtern in der Welt ([[PHP.2.15]]).",
