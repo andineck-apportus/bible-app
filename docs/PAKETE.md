@@ -31,6 +31,7 @@ flowchart LR
 | `u/<BUCH>.<Kapitel>` und `l/<Sprache>/u/…` | Wörter, Lesarten, Handschriften; dazu Wortzuordnung und Vergleich | Vers offen |
 | `n/<BUCH>.<Kapitel>` | Rollen vom Toten Meer (nicht kommerziell) | Vers offen |
 | `w/…` | Menschen, Orte, Zeit, Pläne, Arbeitsweise | wo sie vorkommen |
+| `w/zeiten` | «Menschen › Zeiten»: Könige, Propheten und das Programm der Ansicht selbst (11 kB) | Ansicht öffnen |
 | `o/pakete` | Grösse jedes Pakets | «Offline lesen» offen |
 
 **Kapitelgrenzen:** Ein Abschnitt liegt immer ganz im Kontext-Paket des Kapitels, in dem er **beginnt**. Der Urtext richtet sich nach dem Kapitel des Verses.

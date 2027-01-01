@@ -31,7 +31,7 @@ NEU_1227 = ("SRC-UBS-HOTTP", "SRC-UBS-REALIA", "SRC-STEP-TIPNR", "SRC-ACAI", "SR
             "SRC-PLEIADES", "SRC-AED", "SRC-JOSEPHUS-DE", "SRC-GRESSMANN-AOT", "SRC-IIP", "SRC-ATIQOT", "SRC-ACCORD-CHRONOLOGY",
             "SRC-WIBILEX")
 # Einträge, deren Angaben später geprüft bzw. geändert wurden (Prüfdatum je Eintrag; die übrigen behalten DATE)
-CHECKED = {**{k: "2026-12-27" for k in ("SRC-IGNTP", "SRC-LSJ", "SRC-ABBOTT-SMITH", "SRC-BDB", "SRC-VULGATA-CLEMENTINA", "SRC-COPTIC-SCRIPTORIUM", "SRC-CROSSWIRE-COPSAHHORNER", "SRC-CROSSWIRE-COPSAHBIBLE2", "SRC-SAMARITAN", "SRC-ETCBC-PESHITTA", "SRC-ANE-TEXTS", "SRC-PERSEUS", "SRC-PAPYRI-INFO", "SRC-OFFENE-BIBEL", "SRC-SEFARIA", *NEU_1227, "SRC-SWETE", "SRC-SWETE-MORPHEUS", "SRC-OTA-1101", "SRC-CATSS")}, "SRC-NATURAL-EARTH": "2026-12-26", "SRC-TWEMOJI": "2026-12-26", "SRC-OPENBIBLE-GEO": "2026-12-26", **{k: "2026-10-14" for k in ("SRC-SDBH", "SRC-STEP-TAHOT", "SRC-STEP-TBESH", "SRC-UBS-DBH", "SRC-STEP-TAGNT",
+CHECKED = {"SRC-THIELE": "2027-01-01", **{k: "2026-12-27" for k in ("SRC-IGNTP", "SRC-LSJ", "SRC-ABBOTT-SMITH", "SRC-BDB", "SRC-VULGATA-CLEMENTINA", "SRC-COPTIC-SCRIPTORIUM", "SRC-CROSSWIRE-COPSAHHORNER", "SRC-CROSSWIRE-COPSAHBIBLE2", "SRC-SAMARITAN", "SRC-ETCBC-PESHITTA", "SRC-ANE-TEXTS", "SRC-PERSEUS", "SRC-PAPYRI-INFO", "SRC-OFFENE-BIBEL", "SRC-SEFARIA", *NEU_1227, "SRC-SWETE", "SRC-SWETE-MORPHEUS", "SRC-OTA-1101", "SRC-CATSS")}, "SRC-NATURAL-EARTH": "2026-12-26", "SRC-TWEMOJI": "2026-12-26", "SRC-OPENBIBLE-GEO": "2026-12-26", **{k: "2026-10-14" for k in ("SRC-SDBH", "SRC-STEP-TAHOT", "SRC-STEP-TBESH", "SRC-UBS-DBH", "SRC-STEP-TAGNT",
                                      "SRC-MARBLE", "SRC-STEP-TBESG", "SRC-UBS-DGNT")}}
 AUTH = "Katalogangaben KI-Entwurf (Claude) vom 2026-10-13 nach docs/QUELLEN.md; Lizenzen vor jedem Import erneut prüfen."
 
@@ -96,6 +96,8 @@ C = [
  ("SRC-HALOT", "HALOT, Gesenius 18. Aufl., DCH", "at", "lexica", "prot", "©", "not_used", [], [], "", "Geschützt; nur zitieren."),
  ("SRC-ANE-TEXTS", "Altorientalische Texte, Inschriften (COS, ANET)", "at", "context", "prot", "©", "cited", [], [], "",
   "Im Hintergrund nur als Fundstelle genannt (z. B. Mescha-Stele). Gilt für diese Ausgaben; frei sind ORACC und Gressmann."),
+ ("SRC-THIELE", "E. R. Thiele, The Mysterious Numbers of the Hebrew Kings", "at", "context", "prot", "©", "cited", [], [], "",
+  "Verbreitete Rechnung der Königsjahre. Nur die ungefähren Jahreszahlen sind genannt (Menschen › Zeiten), kein Text übernommen; nicht am Buch nachgeprüft."),
  # --- Septuaginta
  ("SRC-LXX-UNCIALS", "Codex Vaticanus, Sinaiticus, Alexandrinus (Bilder)", "lxx", "manuscripts", "ask", "Anfrage", "not_used", [], [], "",
   "Bilder je Bibliothek, Weiterverwendung auf Anfrage."),
@@ -316,7 +318,7 @@ def run():
             rec = {"id": rid, "type": "source", "status": "draft", "tags": [], "kind": "catalog_entry", "title": title}
             if url:
                 rec["url"] = url
-            rec.update({"catalog": cat, "authorship_de": AUTH, "knowledge": {"asserted_at": DATE, "supersedes": None}})
+            rec.update({"catalog": cat, "authorship_de": AUTH.replace(DATE, CHECKED.get(rid, DATE)), "knowledge": {"asserted_at": CHECKED.get(rid, DATE), "supersedes": None}})
             n += write(path, rec, "Katalogangaben überarbeitet")
     print(f"PASS: Quellenkatalog mit {len(C)} Einträgen; {n} Dateien geschrieben")
 

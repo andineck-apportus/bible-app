@@ -33,6 +33,7 @@ Aussprache, Vorlesen und «Anwendungsideen zeigen» (Standard aus).
 | Andere Lesarten der Handschriften, bis zur Quelle | Versblatt | Wort gepunktet unterstrichen |
 | Hintergrund zum Vers | Versblatt | – |
 | Ältere Übersetzungen, Querverweise | Versblatt | – |
+| Könige und Propheten nebeneinander, wer zur gleichen Zeit lebte | Zugang «Menschen» › Zeiten ([LESEFLUSS.md](LESEFLUSS.md), Regel 69) | – |
 | Urtext Wort für Wort, Ausgabenvergleich, Quellen | Versblatt | – |
 | Stand dieser Stelle (was erfasst ist, was noch nicht) | Versblatt | – |
 | Kernaussage, Befunde («Was auffällt»), Hintergrund («Umfeld damals»), Deutungen, ähnliche Stellen, Wozu geschrieben | «Vertiefen» › Verstehen, am Titel jeder Ebene | – |

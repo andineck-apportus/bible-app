@@ -213,11 +213,28 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
 68. **Jeder Vers sagt, wie man ihn zitiert:** Stelle, Kurzname der Übersetzung, Datum der Fassung, z. B. «Mt 5,3 (LVL-DEU, 27.10.2026)». Es
     steht leise unter dem Hinweis auf die Übersetzung; «Vers kopieren» nimmt den Vers mit Zitat mit. Ist ein Abschnitt noch nicht
     veröffentlicht, fehlt das Datum ([VERSIONIERUNG.md](VERSIONIERUNG.md)).
+69. **Zeiten: wer zur gleichen Zeit lebte** (`#/menschen/zeiten[/<zeit>]`, Daten `app/lesefluss/welt/koenige.txt`, Ansicht `zeiten.js`;
+    Auftrag Andi Neck 2027-01-01). Zuerst die Tabelle: Was in derselben Zeile steht, ist gleichzeitig. Kräftig steht, wer in dieser Zeile
+    beginnt, blass, wer schon früher begonnen hat. Auf Wunsch die Karte: eine runde Landkarte, die durch die Zeit steigt; daneben immer
+    dieselben Menschen als Liste, denn nicht bei allen ist ein Ort erfasst. Farbe steht nie allein: Juda Kreis, Israel Quadrat,
+    Propheten Raute, die Linie zu Jesus golden. Schritte, Abspielen und Tasten wie überall (Regel 56).
+    **69a. Wer neben wem steht, sagt der Text.** Jeder König von Israel trägt die Stelle, die den König von Juda nennt; beim Bauen wird
+    geprüft, dass der Name dort steht. Wo die Stelle kein Jahr nennt, ist sie mit «~» gekennzeichnet. Jahreszahlen sind ungefähr, folgen einer
+    genannten Rechnung und stehen nie vor Saul.
+    **69b. Wer in mehreren Zeiten lebt, steht in jeder davon,** aber nur, wenn eine Stelle es erzählt (Petrus bei Jesus und in den ersten
+    Gemeinden). Wer später bloss erwähnt wird, zählt nicht. Ein König ist nur in seiner eigenen Zeile König; vorher und nachher steht er
+    unter den anderen. Wessen König der Text nicht nennt, steht in keiner Zeile, sondern gesammelt darunter.
+    **69c. Prophet heisst, wen die Bibel so nennt** (auch Seher, Mann Gottes) oder wen sie prophetisch reden lässt, mit Stelle. Nicht
+    aufgenommen ist, wem der Text selbst widerspricht (Hananja, [[JER.28.15]]).
 
 ## Inhalte zu Menschen, Orten und Zeit
 
 `app/lesefluss/welt/reisen.txt` (Reisen) und `app/lesefluss/welt/zusatzverse.txt` (Handschriften zu späteren Zusätzen) sind eigene Entwürfe,
 fachlich nicht geprüft.
+
+`app/lesefluss/welt/koenige.txt` (Könige, Propheten und wer in mehreren Zeiten lebt) ist ein eigener Entwurf, fachlich nicht geprüft. Die
+Jahre folgen der verbreiteten Rechnung von E. R. Thiele und sind nicht am Buch nachgeprüft. Der Bau prüft Reihenfolge, Kennungen und dass
+die genannten Stellen die Namen enthalten, nicht die Jahre.
 
 `app/lesefluss/welt/heute.txt` (heutige Länder und Städte) ist ein eigener Entwurf mit ungefähren Lagen. Der Bau prüft nur Form, Lage auf
 dem Land und den Abstand zu gleichnamigen Orten der Bibel.

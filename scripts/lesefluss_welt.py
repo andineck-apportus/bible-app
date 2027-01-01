@@ -385,6 +385,59 @@ def sprachen(O, epochen):
     return {"s": S, "z": Z}
 
 
+def zeiten(P, epochen, text):
+    """Paket w/zeiten für #/menschen/zeiten: Könige und Propheten nebeneinander und die Karte, die durch die Zeit steigt. Lädt erst beim Öffnen, samt Skript.
+    Geprüft: Jeder König von Israel steht bei dem König von Juda, den die Königsbücher selbst nennen; jede Stelle bei einem Propheten nennt ihn."""
+    namen = {"usija": ("Usija", "Asarja")}   # derselbe König, zwei Namen: 2Kön 15,1.13
+    nennt = lambda r, *w: any(re.search(rf"\b{x}", text[r[:3]][r]) for x in w)
+    Z = {k: [] for k in "gjipm!"}
+    for z in (ROOT / "app/lesefluss/welt/koenige.txt").read_text(encoding="utf-8").splitlines():
+        if z and z[0] != "#":
+            k, *f = z.split("|")
+            Z[k].append(f)
+    vor = [e for e in epochen if e["id"] not in ("koenige", "zwei")]
+    bruch = next(i for i, e in enumerate(vor) if e["id"] == "exil")
+    epo = lambda L: [{"id": e["id"], "n": e["n"], "e": e["id"]} | ({"v": -e["von"], "b": -e["bis"]} if e.get("von") and e["von"] < 0 and e["bis"] < 0 else {}) for e in L]
+    koen = lambda L, e: [{"id": k, "n": P[k]["n"].split(",")[0], "e": e, "k": k, "v": int(v), "b": int(b)} for k, v, b in L]
+    s = epo(vor[:bruch]) + koen(Z["g"], "koenige") + koen(Z["j"], "zwei") + epo(vor[bruch:])
+    nr, fehler = {x["id"]: i for i, x in enumerate(s)}, []
+    assert len(nr) == len(s), "koenige.txt: eine Zeit steht doppelt"
+    for a, b in zip(s, s[1:]):
+        if "k" in a and "k" in b and not (a["v"] >= b["v"] and a["b"] >= b["b"] and a["v"] >= a["b"]):
+            fehler.append(f"{b['id']}: Regierungsjahre laufen nicht der Reihe nach")
+    for t, x, r in Z["!"]:
+        s[nr[t]]["ev"] = [x, r]
+    juda, alt = {k for k, *_ in Z["j"]}, ""
+    for k, v, b, j, r, n in Z["i"]:
+        if k not in P or j not in juda or int(v) < int(b):
+            fehler.append(f"{k}: unbekannt, ohne König von Juda oder mit falschen Jahren")
+        elif r[-1] != "~" and not (nennt(r, *namen.get(j, (P[j]["n"].split(",")[0].split(" ")[0],))) and "Juda" in text[r[:3]][r]):
+            fehler.append(f"{k}: {r} nennt {j} nicht als König von Juda")
+        elif alt and nr[j] < nr[alt]:
+            fehler.append(f"{k}: steht vor seinem Vorgänger")
+        alt = j
+    lage = {e["id"]: i for i, e in enumerate(epochen)}
+    for art, k, a, b, refs in [("p", *x) for x in Z["p"]] + [("m", *x) for x in Z["m"]]:
+        name = P.get(k, {}).get("n", "?")
+        w = ["Mann Gottes"] if name[:4] == "Der " else [x[:4] for x in re.findall(r"[^\W\d_]{3,}", name) if x[0].isupper()]   # Ungenannte heissen im Text «Mann Gottes»; vier Buchstaben, weil die Ausgaben Namen verschieden schreiben (Kajafas, Kajaphas)
+        if k not in P or a not in nr or b not in nr or nr[a] > nr[b]:
+            fehler.append(f"{k}: unbekannt oder ohne gültige Zeit")
+        elif not lage[s[nr[a]]["e"]] <= lage.get(P[k]["e"], -1) <= lage[s[nr[b]]["e"]]:
+            fehler.append(f"{k}: Epoche {P[k]['e']} liegt nicht zwischen {a} und {b}")
+        elif k not in OHNE_NAMEN and not (any if art == "p" else all)(nennt(r, *w) for r in refs.split()):
+            fehler.append(f"{k}: {refs} nennt {w} nicht")
+    if d := {x[0] for x in Z["p"]} & {x[0] for x in Z["m"]}:
+        fehler.append(f"doppelt: {d}")
+    fehlt = [k for L in (Z["i"], Z["p"], Z["m"]) for k, *_ in L if P.get(k, {}).get("a")]
+    assert not fehler and not fehlt, "koenige.txt:\n" + "\n".join(fehler + fehlt)
+    lesefluss = ROOT / "app/lesefluss"
+    return {"s": s, "i": Z["i"], "p": Z["p"], "m": [x[:3] for x in Z["m"]], "js": (lesefluss / "zeiten.js").read_text(encoding="utf-8"), "css": (lesefluss / "zeiten.css").read_text(encoding="utf-8")}
+
+
+# Im eigenen Buch oder im Lied steht der Name nicht in jeder genannten Stelle: Dan 1,1 und Obd 11 nennen die Zeit, Lk 1,76 redet das Kind an, Offb 1,3 das Buch.
+OHNE_NAMEN = {"daniel", "obadja", "taeufer", "johannes4", "hesekiel", "abraham"}
+
+
 def frauen(P):
     """app/lesefluss/welt/frauen.txt: Themen der Ansicht «Frauen»."""
     out, da = [], set()
@@ -618,6 +671,7 @@ def baue(d):
     schreib("buecher", alle)
     g = schreib("welt", {"p": P, "z": zeit, "zo": {x["id"]: [x["de"], x["text"]] for x in zug["ohne_zeit"]}, "r": R, "g": G, "fr": frauen(P), "sp": sprachen(O, {e["id"] for e in zeit}), "bz": bauzeit(O), "o": {k: O[k] for k in ("orte", "verse", "namen")} | karte
                          | {"heute": heutige(O["orte"], karte), "t": ot, "ol": ohne, "sv": schau, "bg": oh, "hg": {t: hg[t] for t in sorted({t for L in oh.values() for t in L})}}})
+    schreib("zeiten", zeiten(P, zeit, text))
     art = collections.Counter(p.get("a", "") for p in P.values())
     print(f"PASS: Welt: {art['']} Menschen, {art['g']} Gruppen, {art['w']} Wesen (Mt 1: {mt} und Lk 3: {lk} Namen stimmen mit dem Text), {len(O['orte'])} Orte ({len(ot)} mit Text, {len(oh)} mit Hintergrund) und {len(ohne)} ohne bekannte Lage, {len(zeit)} Epochen, {len(R)} Reisen mit {sum(len(r['s']) for r in R)} Stationen, {g // 1000} kB; "
           f"Hintergrund aus Parallelstellen: {sum(1 for s in teile if nach[s])} Abschnitte verknüpft")

@@ -52,6 +52,7 @@ function parse(h){
   if(p[0]==='orte'&&p[1]==='bau')p.splice(0,2,'plaene');if(p[0]==='plaene')return {lv:0,z:'plaene',bau:p[1],st:parseInt(p[2],10)||0};
   if(p[0]==='wege')return {lv:0,z:'wege',id:p[1],pf:p[2]};if(p[0]==='weg')return {lv:0,z:'weg',art:p[1],ref:p[2]};
   if(p[0]==='arbeit')return {lv:0,z:'arbeit',id:p[1],fa:p[2]};
+  if(p[0]==='menschen'&&p[1]==='zeiten')return {lv:0,z:'menschen',alle:'zeiten',zt:p[2]};
   if(['menschen','orte','zeit'].includes(p[0]))return {lv:0,z:p[0],id:p[0]==='orte'?(/^\d+$/.test(p[1]||'')?+p[1]:undefined):p[1]};
   if(p[0]==='t'&&TEST[p[1]])return {lv:1,t:p[1]};if(p[0]==='g'&&GROUP[p[1]])return {lv:2,g:p[1]};
   const b=BOOK[p[0]];if(!b)return {lv:0};if(!p[1]||!hasText(b.code))return {lv:3,b:b.code};
@@ -406,6 +407,7 @@ function footNav(a,z){return `<nav class="weiter" aria-label="Weiter">${a?`<a hr
 const nachbarBuch=b=>{const i=LESBAR.indexOf(b);return [LESBAR[i-1],LESBAR[i+1]];};
 function sprungText(old,h){if(!old||!(old.lv>3)||old.z)return '';const x=neighbours(old).find(x=>x&&x.b&&x.h===h);if(!x)return '';const n=Math.abs(BOOK[x.b].i-BOOK[old.b].i)-1;return n?`${BOOK[x.b].de}. ${n===1?'Ein Buch':n+' Bücher'} dazwischen ${n===1?'hat':'haben'} noch keinen Text.`:BOOK[x.b].de;}
 function neighbours(r){
+  if(r.zt&&zeiten())return zeiten().nachbarn(r);
   if(r.bau&&welt()&&bau(r.bau)){const B=bau(r.bau),n=r.st||1,g=i=>B.s[i-1]?{h:`#/plaene/${B.id}/${i}`,t:B.s[i-1].j}:null;return [g(n-1),g(n+1)];}
   if(r.spr&&welt()&&sprachZeit(r.spr)){const Z=welt().sp.z,i=Z.indexOf(sprachZeit(r.spr)),g=x=>x&&{h:'#/orte/sprachen/'+x.id,t:x.n};return [g(Z[i-1]),g(Z[i+1])];}
   if(r.geb&&welt()&&gebiet(r.geb)){const Z=welt().g.z,i=Z.indexOf(gebiet(r.geb)),g=x=>x&&{h:'#/orte/gebiet/'+x.id,t:x.n};return [g(Z[i-1]),g(Z[i+1])];}
@@ -543,10 +545,10 @@ function openGross(){const g=$('#gross'),src=$('#bp').dataset.poster;if(!src)ret
   for(const n of ['pointerup','pointercancel'])g.addEventListener(n,e=>Z.p.delete(e.pointerId));}
 
 // ------------------------------------------------------------------ Leisten: oben der Ort (immer sichtbar), unten schmal die Werkzeuge
-const up=r=>r.z==='weg'?'#/wege':r.bau?'#/plaene':r.spr?(r.st?'#/orte/sprachen/'+r.spr:'#/orte'):r.geb?(r.st?'#/orte/gebiet/'+r.geb:'#/orte'):r.reise?(r.st?'#/orte/reise/'+r.reise:'#/orte'):r.z?(r.id!==undefined&&r.z!=='zeit'?'#/'+r.z:'#/'):r.lv===6?url.les(r.b,r.c,r.v):r.lv===4?'#/'+r.b:r.lv===3?'#/g/'+groupOf(r.b).id:r.lv===2?'#/t/'+GROUP[r.g].testament:r.lv===1?'#/':'';
+const up=r=>r.zt?'#/menschen/zeiten':r.z==='weg'?'#/wege':r.bau?'#/plaene':r.spr?(r.st?'#/orte/sprachen/'+r.spr:'#/orte'):r.geb?(r.st?'#/orte/gebiet/'+r.geb:'#/orte'):r.reise?(r.st?'#/orte/reise/'+r.reise:'#/orte'):r.z?(r.id!==undefined&&r.z!=='zeit'?'#/'+r.z:'#/'):r.lv===6?url.les(r.b,r.c,r.v):r.lv===4?'#/'+r.b:r.lv===3?'#/g/'+groupOf(r.b).id:r.lv===2?'#/t/'+GROUP[r.g].testament:r.lv===1?'#/':'';
 const ZN={menschen:'Menschen',orte:'Orte',plaene:'Pläne',zeit:'Zeit',wege:'Wege',weg:'Wege',arbeit:'So arbeiten wir'};
 const PAKET={arbeit:'w/arbeit'};
-function ort(r){return r.z==='weg'?wegName(r):r.z==='wege'&&r.id==='pfad'&&pfad(r.pf)?pfad(r.pf).n:r.z==='wege'&&r.id==='start'?'Dein Einstieg':r.z==='arbeit'&&r.id?r.id==='quellen'?'Quellen und Rechte':((PACK['w/arbeit']||{p:{}}).p[r.id]||{n:ZN.arbeit}).n:r.z?(r.z==='menschen'&&r.id&&welt()?mensch(r.id).n:r.reise&&welt()?reise(r.reise).n:r.bau&&welt()?bau(r.bau).n:r.spr&&welt()?'Sprachen':r.geb&&welt()?gebiet(r.geb).n:r.z==='orte'&&r.id!==undefined&&welt()?welt().o.orte[r.id][0]:ZN[r.z]):r.lv===0?'Die Bibel':r.lv===1?TEST[r.t].de:r.lv===2?GROUP[r.g].de:r.lv===3?BOOK[r.b].de:`${BOOK[r.b].de} ${r.lv===4?r.c:r.c+','+r.v}`;}
+function ort(r){return r.zt&&zeiten()?zeiten().name(r.zt):r.z==='weg'?wegName(r):r.z==='wege'&&r.id==='pfad'&&pfad(r.pf)?pfad(r.pf).n:r.z==='wege'&&r.id==='start'?'Dein Einstieg':r.z==='arbeit'&&r.id?r.id==='quellen'?'Quellen und Rechte':((PACK['w/arbeit']||{p:{}}).p[r.id]||{n:ZN.arbeit}).n:r.z?(r.z==='menschen'&&r.id&&welt()?mensch(r.id).n:r.reise&&welt()?reise(r.reise).n:r.bau&&welt()?bau(r.bau).n:r.spr&&welt()?'Sprachen':r.geb&&welt()?gebiet(r.geb).n:r.z==='orte'&&r.id!==undefined&&welt()?welt().o.orte[r.id][0]:ZN[r.z]):r.lv===0?'Die Bibel':r.lv===1?TEST[r.t].de:r.lv===2?GROUP[r.g].de:r.lv===3?BOOK[r.b].de:`${BOOK[r.b].de} ${r.lv===4?r.c:r.c+','+r.v}`;}
 // Ziel jeder Ebene: hinauf das, was über dir liegt; hinunter dorthin, wo du zuletzt gelesen hast, sonst an den Anfang
 const EN=['Bibel','Testament','Buchgruppe','Buch','Kapitel','','Vers'];   // 5 war der Abschnitt; er gehört jetzt zum Lesen (Aufbau im Kontext)
 function stufen(r){
@@ -675,9 +677,11 @@ async function show(first){
   const my=++zug,r=parse(ADR=location.hash),old=cur,uebers=sprungText(old,location.hash);for(const n in FEHL)delete FEHL[n];if($('#nav').open)$('#nav').close();clearTimeout(hashT);
   if(r.lv>3&&!PACK[SL+r.b]){if(old.b!==r.b||first)$('#main').innerHTML=ladeBuch('Text'),FLOW='';try{await load(SL+r.b);}catch(e){if(my===zug)$('#main').innerHTML=fehlHtml('Der Text','tief');return;}if(my!==zug)return;}
   if(r.z==='menschen'&&['alle','frauen'].includes(r.id)){r.alle=r.id;r.id=undefined;}
-  if(r.z){if(!welt()||r.z==='arbeit'&&!PACK['w/arbeit']){if(old===cur)$('#main').innerHTML=ladeBuch('Seite');try{await Promise.all([load('w/welt'),r.z==='arbeit'&&load('w/arbeit')]);}catch(e){if(my===zug)$('#main').innerHTML=fehlHtml('Diese Seite','tief');return;}if(my!==zug)return;}
+  const mehr=r.z==='arbeit'?'w/arbeit':r.alle==='zeiten'?'w/zeiten':'';   // eigenes Paket, das erst diese Seite braucht
+  if(r.z){if(!welt()||mehr&&!PACK[mehr]){if(old===cur)$('#main').innerHTML=ladeBuch('Seite');try{await Promise.all([load('w/welt'),mehr&&load(mehr)]);}catch(e){if(my===zug)$('#main').innerHTML=fehlHtml('Diese Seite','tief');return;}if(my!==zug)return;}
     if(r.z==='weg'){const s=r.art==='ueberblick'?r.ref&&secsOf(...r.ref.split('.').map((x,i)=>i?+x:x))[0]:WA[r.art]||r.art==='erinnern'?secVon(r.ref):null;if(!s){location.replace('#/wege');return;}const L=[SL+s.book,KN(s),KB(s.book)];if(!L.every(n=>PACK[n])){if(old===cur)$('#main').innerHTML=ladeBuch('Weg');try{await Promise.all(L.map(load));}catch(e){if(my===zug)$('#main').innerHTML=fehlHtml('Der Weg','tief');return;}if(my!==zug)return;}WVON=first?'':WVON0;wegAuf(r);}
     if(r.z==='menschen'&&!welt().p[r.id]||r.z==='orte'&&r.id!==undefined&&!welt().o.orte[r.id]||r.z==='zeit'&&!epoche(r.id))r.id=undefined;if(r.reise&&!reise(r.reise))r.reise=undefined;if(r.geb&&!gebiet(r.geb))r.geb=undefined;if(r.spr&&!sprachZeit(r.spr))r.spr=undefined;if(r.bau&&!bau(r.bau))r.bau=undefined;
+    if(r.zt&&!zeiten().gibt(r.zt))r.zt=undefined;if(!first&&r.zt&&old.zt&&$('.zt-r')){cur=r;zeiten().stand(r);chrome();document.title=`${ort(r)} · Level Bible`;return;}
     if(!first&&old.z===r.z&&r.bau&&old.bau){const y=scrollY;cur=r;drawSeite();chrome();scrollTo(0,r.bau===old.bau?y:0);document.title=`${ort(r)} · Level Bible`;return;}
     if(!first&&old.z===r.z&&r.z==='orte'&&$('#karte')){cur=r;karteStand(r);chrome();document.title=`${ort(r)} · Level Bible`;return;}
     if(!first&&old.z===r.z&&r.z==='menschen'&&!r.alle&&$('.reise')){cur=r;if(r.id)personHin(r.id);else TU.gpzu();chrome();document.title=`${ort(r)} · Level Bible`;return;}
