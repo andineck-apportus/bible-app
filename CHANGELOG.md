@@ -2,6 +2,13 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.78 — 2027-01-01 — Kontext-Blatt: Der Tipp nach einem schnellen Wisch geht nicht mehr verloren
+
+- **Was war:** Wer das Kontext-Blatt am Kopf sehr schnell zuwischte und etwa eine halbe Sekunde später tippte, musste in Chrome zweimal tippen. Gemessen mit Chrome auf Linux: 11 von 12 Tipps verloren, nach einer Sekunde Pause keiner.
+- **Jetzt:** Die App fängt die Wischbewegung auch am Kopf des Blatts selbst ab; in 180 Versuchen ging kein Tipp verloren. Auf einem Android-Gerät ist es nicht nachgemessen.
+- **Schwung auch auf langsamen Geräten** (ausgeliefert mit v1.76): Die Geschwindigkeit gilt ab dem Zeitpunkt der Berührung, nicht ab dem der Verarbeitung. War ein Gerät ausgelastet, blieb das Blatt vorher stehen.
+- **Browserprüfungen:** «neuer Umbruch» wartet, bis das Scrollen angekommen ist; der Testwisch läuft in Echtzeit und prüft den nächsten Tipp mit.
+
 ## v1.77 — 2027-01-01 — Züritüütsch: sieben Formen entschieden und angeglichen
 
 - **Sieben Formen stehen jetzt in allen Büchern gleich** (Entscheid Andi Neck 2027-01-01, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), «Sieben Formen»). Geändert sind 461 Verse in 48 Büchern, samt Wortzuordnung, Entscheiden, Lesarten, Zitaten, Zusammenfassungen und Erklärtexten. Das Hochdeutsche bleibt, wie es war. Ein Vers kann mehrfach zählen:
@@ -34,7 +41,6 @@
 - **Level Bible ist unter https://levelbible.app/ erreichbar** (Entscheid Andi Neck 2027-01-01). levelbible.com und levelbible.org leiten dorthin um. Auch der Baustein zum Einbinden, die Schnittstelle `/api/v1/` und ihre Anleitung nennen die neue Adresse.
 - **Die früheren Adressen bleiben:** levelbible.pages.dev und atmo-bible.pages.dev erhalten weiterhin denselben Stand und zeigen einen Hinweis. Markierungen und Notizen hängen im Browser an der Adresse; man nimmt sie als Datei mit.
 - Die App nennt den Suchmaschinen levelbible.app als massgebliche Adresse (`canonical`), weil dieselben Seiten an drei Adressen stehen.
-- **Schwung am Kontext-Blatt auch auf langsamen Geräten:** Die App misst die Geschwindigkeit am Zeitpunkt der Berührung statt an dem der Verarbeitung. War ein Gerät ausgelastet, blieb das Blatt bisher nach einem schnellen Wisch stehen.
 
 ## v1.74 — 2027-01-01 — Züritüütsch: Lesefluss zuerst
 
