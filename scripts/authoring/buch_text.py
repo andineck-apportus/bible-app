@@ -356,8 +356,8 @@ def verwaiste(code, kap, gilt):
 
 
 def sichere(pfad, rec):
-    """Schreibt nur, wenn sich am Inhalt etwas geändert hat, nicht allein wegen einer geänderten Vorlage."""
-    inhalt = lambda r: {"segmentation_note_de": SEG, **{k: v for k, v in r.items() if k not in VORLAGE}}
+    """Schreibt nur, wenn sich am Inhalt etwas geändert hat, nicht allein wegen einer geänderten Vorlage einer anderen Reihenfolge der befolgten Lesarten oder eines leeren Felds."""
+    inhalt = lambda r: {"segmentation_note_de": SEG, **{k: sorted(v) if k == "follows_readings" else v for k, v in r.items() if k not in VORLAGE and v not in (None, [])}}
     return False if pfad.exists() and inhalt(lies(pfad)) == inhalt(rec) else write(pfad, rec)
 
 

@@ -97,7 +97,7 @@ def check(e, errs, warns):
             warns.append(f"{e['core']}: mehr Listenpunkte ({l_de}) als Glieder in der Struktur ({glieder})")
     elif not lo <= n_de <= hi:
         errs.append(f"{e['core']}: {n_de} Sätze, erlaubt {lo}–{hi} ({core['level']})")
-    if abs(n_de - n_gsw) > 1:
+    if not -1 <= n_gsw - n_de <= 3:   # die Mundart teilt lange Sätze («Lesefluss zuerst»)
         errs.append(f"{e['core']}: Mundart hat {n_gsw} Sätze, Hochdeutsch {n_de}")
     for k in ("de", "gsw"):
         if "ß" in e[k]:
