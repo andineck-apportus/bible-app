@@ -135,7 +135,7 @@ RECEPTIONS = [
      "sources_de": ["Babylonischer Talmud, Megilla 29b"],
      "confidence": "high",
      "gsw": {"period_de": "sit de Antike, bis hüt",
-             "text_de": "I de Synagoge list mer d Tora, di föif Büecher Mose, i Abschnitt fortlaufend. Scho de Talmud kännt beides: z Babylonie di ganz Tora i eim Jahr, im Land Israel i drü Jahr. Hüt isch de Jahreszyklus üeblich; er fangt nach em Laubhüttefäscht wider vo vorne aa."}},
+             "text_de": "I de Synagoge list mer d Tora, di föif Büecher Mose, in Abschnitt fortlaufend. Scho de Talmud kännt beides: z Babylonie di ganz Tora i eim Jahr, im Land Israel i drü Jahr. Hüt isch de Jahreszyklus üeblich; er fangt nach em Laubhüttefäscht wider vo vorne aa."}},
     {"id": "RCPT-ALL-0007", "subject": "SUM-GROUP-02", "tradition": "modern_scholarship", "period_de": "seit 1943",
      "text_de": "Martin Noth fasste die Bücher Deuteronomium bis Könige als ein «deuteronomistisches Geschichtswerk» auf, das die Geschichte Israels bis zum Exil im Licht des Deuteronomiums deutet. Die Annahme ist seither viel diskutiert und abgewandelt worden. In der jüdischen Bibel heissen Josua bis Könige «frühere Propheten»; Rut, Chronik, Esra, Nehemia und Ester stehen dort unter den «Schriften».",
      "sources_de": ["Martin Noth, Überlieferungsgeschichtliche Studien (1943)", "Babylonischer Talmud, Bava Batra 14b"],

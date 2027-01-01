@@ -161,7 +161,7 @@ REFLECTIONS = [
      "question_de": "Darf man sagen: «Werdet miteinander meine Nachahmer»?",
      "note_de": "Paulus sagt es ([[PHP.3.17]]) – nachdem er gerade betont hat, er habe das Ziel noch nicht erreicht ([[PHP.3.12]]).",
      "gsw": {"question_de": "Darf me säge: «Mached mir s alli zäme nache»?",
-             "note_de": "De Paulus seit s ([[PHP.3.17]]) – nachdem er grad betont hät, er seig no nöd am Ziil ([[PHP.3.12]])."}},
+             "note_de": "De Paulus seit s ([[PHP.3.17]]) – nachdem er grad betont hät, er seig nonig am Ziil ([[PHP.3.12]])."}},
     {"id": "REFL-PHP-0028", "subject": "TU-PHP-003-012-021", "order": 3,
      "question_de": "Was bedeutet der Satz «unser Bürgerrecht ist im Himmel» für das Leben auf der Erde?",
      "note_de": "«Unser Bürgerrecht ist im Himmel, von wo wir auch den Retter erwarten» ([[PHP.3.20]]).",

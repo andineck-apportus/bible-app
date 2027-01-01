@@ -115,7 +115,7 @@ MT_ALTS = [
     alt("VAR-SBLGNTAPP-MAT-006-006-01", "R2", "Mt 6,6", "wird s dir vergälte", "wird s dir öffentlich vergälte", "bedeutsam", "Mit dem Zusatz steht dem verborgenen Beten ein öffentlicher Lohn gegenüber."),
     alt("VAR-SBLGNTAPP-MAT-006-008-01", "R2", "Mt 6,8", "eue Vatter weiss nämli", "Gott, eue Vatter, weiss nämli", "gering", "Westcott-Hort folgen einer Lesart mit «Gott»."),
     alt("VAR-SBLGNTAPP-MAT-006-012-01", "R2", "Mt 6,12", "wie au mir öise Schuldner vergää händ", "wie au mir öisne Schuldner vergänd", "bedeutsam", "Vergangenheit oder Gegenwart."),
-    alt("VAR-SBLGNTAPP-MAT-006-013-01", "R2", "Mt 6,13", "rett üs vor em Bööse", "rett öis vor em Bööse. Dänn diin isch s Riich und d Chraft und d Herrlichkeit i Ewigkeit. Amen", "bedeutsam", "Der vertraute Lobpreis fehlt in den ältesten Handschriften."),
+    alt("VAR-SBLGNTAPP-MAT-006-013-01", "R2", "Mt 6,13", "rett üs vor em Bööse", "rett öis vor em Bööse. Dänn diin isch s Riich und d Chraft und d Herrlichkeit in Ewigkeit. Amen", "bedeutsam", "Der vertraute Lobpreis fehlt in den ältesten Handschriften."),
     alt("VAR-SBLGNTAPP-MAT-006-015-01", "R2", "Mt 6,15", "de Lüüt nöd vergänd", "de Lüüt iri Fääler nöd vergänd", "gering", "Der Zusatz wiederholt 6,14."),
 ]
 w("translations", {"id": "TRANS-MAT-006-005-015-GSW-ZH-WORKING", **COMMON, "tags": ["TAG-MATTHEW", "TAG-LORDS-PRAYER"],
@@ -159,7 +159,7 @@ w("translations", {"id": "TRANS-LUK-011-001-004-GSW-ZH-WORKING", **COMMON, "tags
 
 # ---------------------------------------------------------------- Markus 3,20–35
 MK = {
-    20: "Und er chunnt i es Huus; und wider chunnt d Mängi zäme, so dass si nöd emal händ chöne Brot ässe.",
+    20: "Und er chunnt in es Huus; und wider chunnt d Mängi zäme, so dass si nöd emal händ chöne Brot ässe.",
     21: "Und wo das sini Lüüt ghört händ, sind si usegange, zum en feschthebe; si händ nämli gseit: «Er isch nüme bi Troscht.»",
     22: "Und d Schriftglehrte, wo vo Jerusalem abechoo sind, händ gseit: «Er hät de Beelzebul», und: «Dur de Herrscher vo de Dämone triibt er d Dämone uus.»",
     23: "Und er hät si zu sich grüeft und i Gliichnis zu ine gseit: «Wie cha de Satan de Satan ustriibe?",
@@ -168,7 +168,7 @@ MK = {
     26: "Und wänn de Satan gäge sich sälber ufgstande isch und gspalte worde isch, chan er nöd bestaa, sondern hät es Änd.",
     27: "Aber niemer cha is Huus vom Starche ine gaa und sin Huusraat plündere, wänn er nöd zerscht de Starch bindt; und dänn wird er sis Huus plündere.",
     28: "Amen, ich säg s öi: Alles wird de Söhn vo de Mänsche vergää, d Sünde und d Läschterige, so vil si au läschtered.",
-    29: "Wär aber gäge de Heilig Geischt läschteret, hät i Ewigkeit kei Vergäbig, sondern isch schuldig a ere ewige Sünd.»",
+    29: "Wär aber gäge de Heilig Geischt läschteret, hät in Ewigkeit kei Vergäbig, sondern isch schuldig a ere ewige Sünd.»",
     30: "Si händ nämli gseit: «Er hät en unreine Geischt.»",
     31: "Und sini Mueter und sini Brüeder chömed, und wo si dusse gstande sind, händ si zuen em gschickt und en la rüefe.",
     32: "Und e Mängi isch um en ume gsässe, und si säged zuen em: «Lueg, dini Mueter und dini Brüeder sind dusse und sueched dich.»",
@@ -186,7 +186,7 @@ MK_DEC = [
     dec("Mk 3,25", "wird das Huus nöd chöne bestaa", "literal", "οὐ δυνήσεται ἡ οἰκία ἐκείνη σταθῆναι", note="Futur wie im SBLGNT."),
     dec("Mk 3,26", "gspalte worde isch", "literal", "ἐμερίσθη", note="Aorist als Ereignis."),
     dec("Mk 3,28", "de Söhn vo de Mänsche", "literal", "τοῖς υἱοῖς τῶν ἀνθρώπων", others=["de Mänsche"], note="Hebraisierende Wendung für «die Menschen»; wörtlich belassen."),
-    dec("Mk 3,29", "hät i Ewigkeit kei Vergäbig", "literal", "οὐκ ἔχει ἄφεσιν εἰς τὸν αἰῶνα", others=["hät nie Vergäbig"]),
+    dec("Mk 3,29", "hät in Ewigkeit kei Vergäbig", "literal", "οὐκ ἔχει ἄφεσιν εἰς τὸν αἰῶνα", others=["hät nie Vergäbig"]),
     dec("Mk 3,29", "isch schuldig a ere ewige Sünd", "literal", "ἔνοχός ἐστιν αἰωνίου ἁμαρτήματος", note="ἁμάρτημα «Verfehlung, Sünde»; RP liest κρίσεως «Gericht»."),
     dec("Mk 3,31", "en la rüefe", "literal", "καλοῦντες αὐτόν", note="Partizip «ihn rufend» als «ihn rufen lassen»."),
     dec("Mk 3,33", "git ine zur Antwort", "adapted", "ἀποκριθεὶς αὐτοῖς λέγει", literal="antwortet ine und seit", note="Partizip und Verb zusammengezogen."),

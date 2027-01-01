@@ -512,7 +512,7 @@ _ENDE = r"(?![\w-])"
 _IN_NAMEN = ("Christus|Gott|JHWH|Jah|Jesus|Jakob|Juda|Judäa|Galiläa|Galatie|Kilikie|Kusch|Sefarad|Moab|Syrie|Makedonie|Ninive|Zion|Gilead|Basan|Benjamin|Seir|Kanaan|Babylonie|"
              "Samarie|Samaria|Haran|Mesopotamie|Midian|Naftali|Manasse|Sodom|Pamphylie|Phönizie|Lykaonie|Pisidie|Sebulon|Dütschland|Jordanie|Chliiasie")
 _IN_ZAHL = "zwei|drü|vier|föif|sächs|sibe|nüün|zäh|zwölf|drizäh|vierzäh|füfzäh|zwänzg|driissg|vierzg|füfzg|sächzg|sibezg|nüünzg|hundert|tuusig"
-_IN_BEGLEITER = (r"allem|alli|allere?|allne|all|[mds](?:im|is|ini|ine|inere)|öisem|öisere|öisi|öise|öises|öiem|öiere|öii|öie|öies|öine|irem|irere|iri|ires|eim|einere|eini|"
+_IN_BEGLEITER = (r"allem|alli|allere?|allne|all|de|[mds](?:in|im|is|ini|ine|inere)|öisem|öisere|öisi|öise|öises|öiem|öiere|öii|öie|öies|öine|irem|irere|iri|ires|eim|einere|eini|"
                  r"jedem|jedere|jede|jedes|däm|dere|dene")
 _IRE_BEGLEITER = rf"ire{_G}(?:(?!wie\b)[a-zäöü]{{2,}}e{_G})?[A-ZÄÖÜ]"   # «i ire Auge», «i ire eigene Auge»; als Fürwort: «wo in ire gwohnt händ»
 _IN = [

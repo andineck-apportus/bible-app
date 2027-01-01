@@ -123,7 +123,7 @@ def main(args):
     for p in dateien:
         for ziel, r in ((alt, json.loads(git("show", f"{gegen}:{p}"))), (neu, json.loads((root / p).read_text(encoding="utf-8")))):
             if r.get("status") != "deprecated":
-                ziel.setdefault((r.get("language") or "de").split("-")[0], []).extend(r["text_by_reference"].values())
+                ziel.setdefault((r.get("language") or "de").split("-")[0], []).extend((r.get("text_by_reference") or {}).values())
     alt, neu = ({k: norm(" ".join(v)) for k, v in x.items()} for x in (alt, neu))
     fremd = {"translations", "alignments", "versions", "annotations", "tokens", "apparatus", "witness-texts"}
     pfade = [p for o in sorted((root / "data").iterdir()) if o.is_dir() and o.name not in fremd for p in o.rglob("*.json")]

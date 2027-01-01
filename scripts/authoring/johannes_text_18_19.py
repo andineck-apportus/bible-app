@@ -133,7 +133,7 @@ GSW = {
  "JHN.18.12": "[D Kohorte]{1,3} und{4} [de Oberscht]{5,6} und{7} [d Diener]{8,9} [vo de Jude]{10,11} [händ]{12} [Jesus]{13,14} [also]{2} [feschtgnoo]{12} und{15} [händ]{16} [en]{17} [gfesslet]{16}",
  "JHN.18.13": "und{1} [händ]{2} en [zerscht]{5} [zum]{3} [Hannas]{4} [gfüert]{2}; [er isch]{6} [nämli]{7} [de Schwiegervatter]{8} [vom Kajafas]{9,10} [gsii]{6}, [wo]{11} [i]{14} [däm]{16} [Jahr]{15} [Hoheprieschter]{13} [gsii isch]{12}.",
  "JHN.18.14": "[De Kajafas]{3} [isch]{1} [aber]{2} dä [gsii]{1}, [wo]{4} [de Jude]{6,7} [grate hät]{5}, [es seig besser]{9}, [wänn]{8} [ein]{10} [Mänsch]{11} [für]{13} [s]{14} [Volk]{15} [stirbt]{12}.",
- "JHN.18.15": "[De Simon]{5} [Petrus]{6} und{7} [no en andere]{8} [Jünger]{9} [sind]{1} [aber]{2} [Jesus]{3,4} [nachegange]{1}. [Dä]{10,13} [Jünger]{12} [isch]{14} [aber]{11} [em Hoheprieschter]{16,17} [bekannt]{15} [gsii]{14} und{18} [isch]{19} [mit]{19} [Jesus]{20,21} [in]{22} [de]{23} [Hof]{24} [vom Hoheprieschter]{25,26} [ine gange]{19}.",
+ "JHN.18.15": "[De Simon]{5} [Petrus]{6} und{7} [no en andere]{8} [Jünger]{9} [sind]{1} [aber]{2} [Jesus]{3,4} [nachegange]{1}. [Dä]{10,13} [Jünger]{12} [isch]{14} [aber]{11} [em Hoheprieschter]{16,17} [bekannt]{15} [gsii]{14} und{18} [isch]{19} [mit]{19} [Jesus]{20,21} [i]{22} [de]{23} [Hof]{24} [vom Hoheprieschter]{25,26} [ine gange]{19}.",
  "JHN.18.16": "[De Petrus]{1,3} [isch]{4} [aber]{2} [dusse]{8} [a]{5} [de]{6} [Tür]{7} [gstande]{4}. [Da]{10} [isch]{9} [de ander]{13,14} [Jünger]{11,12}, [won]{15} [em Hoheprieschter]{17,18} [bekannt]{16} gsii isch, [usechoo]{9} und{19} [hät]{20} [mit de Türhüeteri]{21,22} [gredt]{20} und{23} [hät]{24} [de Petrus]{25,26} [ine gfüert]{24}.",
  "JHN.18.17": "[Da]{2} [seit]{1} [d Magd]{5,6}, [d Türhüeteri]{7,8}, [zum Petrus]{3,4}: «[Bisch]{15} [du]{11} [öppe]{9} [au]{10} [eine]{12} [vo de Jünger]{13,14} [vo däm]{16,18} [Mänsch]{17}?» [Er]{20} [seit]{19}: «[Ich bi s]{22} [nöd]{21}.»",
  "JHN.18.18": "[D Chnächt]{3,4} und{5} [d Diener]{6,7} [sind]{1} [aber]{2} da [gstande]{1}; [si händ]{9} [es Cholefüür]{8} [gmacht]{9}, [wil]{10} [es]{12} [chalt]{11} [gsii isch]{12}, und{13} [händ sich gwärmt]{14}. [De Petrus]{18,19} [isch]{15} [aber]{16} [au]{17} [bi]{20} [ine]{21} [gstande]{22} und{23} [hät sich gwärmt]{24}.",
@@ -305,7 +305,7 @@ DEC_GSW = [
  ("JHN.19.26", "Frau", "literal", "Γύναι", None, None, "E respektvolli Aared (vgl. [[JHN.2.4]]); uf Dütsch tönt si chüeler als uf Griechisch."),
  ("JHN.19.28", "volländet wird", "interpretive", "τελειωθῇ", None, ["erfüllt wird"], "Da staat τελειόω «vollände, as Ziil bringe», verwandt mit τετέλεσται, nöd s süsch üblich πληρόω «erfülle»."),
  ("JHN.19.30", "Es isch vollbracht", "traditional", "Τετέλεσται", "Es isch volländet worde", ["Es isch volländet", "Es isch erfüllt"], "Perfekt Passiv vo τελέω «z Änd füere, vollände»: öppis isch abgschlosse, und s Ergebnis bliibt. S Wort nimmt [[JHN.19.28]] uuf und erinneret as Wärch, wo Jesus söll vollände ([[JHN.4.34]], [[JHN.17.4]]). Es isch e Feschtstellig, kein Usruef vo Erschöpfig. Was gnau vollbracht isch, beantworted d Uslegigstraditione verschide. Redaktionelle Entscheid."),
- ("JHN.19.30", "hät de Geischt übergää", "literal", "παρέδωκεν τὸ πνεῦμα", None, ["isch gstorbe"], "S Verb isch παραδίδωμι, susch «uslifere»; da git Jesus sälber sis Läbe häre (vgl. [[JHN.10.18]])."),
+ ("JHN.19.30", "hät de Geischt übergää", "literal", "παρέδωκεν τὸ πνεῦμα", None, ["isch gstorbe"], "S Verb isch παραδίδωμι, suscht «uslifere»; da git Jesus sälber sis Läbe häre (vgl. [[JHN.10.18]])."),
  ("JHN.19.35", "glaubed", "interpretive", "πιστεύητε", None, ["zum Glaube chömed"], "Präsens: wiiter glaube. Anderi Handschrifte händ de Aorist (lueg d Alternative); vgl. [[JHN.20.31]]."),
  ("JHN.19.39", "Pfund", "interpretive", "λίτρας", "Litre", None, "E λίτρα (s römisch Pfund) hät nach gängiger Aagab öppe 327 Gramm gwoge; hundert wäred rund 33 Kilo. D Umrächnig isch nöd gnau und i de Projektdate nöd belegt."),
 ]
@@ -532,7 +532,7 @@ NOTES_DE = [
 ]
 NOTES_GSW = [
  "KI-Entwurf ohni fachlichi Prüefig.",
- ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
+ ("D Mundart isch nonig vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel («Jesus», «de Petrus»); Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; "

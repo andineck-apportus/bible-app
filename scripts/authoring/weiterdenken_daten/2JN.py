@@ -37,7 +37,7 @@ REFLECTIONS = [
     {"id": "REFL-2JN-0004", "subject": "TU-2JN-001-001-003", "order": 1,
      "question_de": "Warum nennt sich der Schreiber nur «der Älteste»?",
      "note_de": "Er nennt keinen Namen ([[2JN.1.1]]); die Empfänger wussten offenbar, wer gemeint war.",
-     "gsw": {"question_de": "Wieso nännt sich de Schriiber nu «De Ältischt»?",
+     "gsw": {"question_de": "Wieso nännt sich de Schriiber nur «De Ältischt»?",
              "note_de": "Er nännt kein Name ([[2JN.1.1]]); d Empfänger händ offebar gwüsst, wär gmeint isch."}},
     {"id": "REFL-2JN-0005", "subject": "TU-2JN-001-001-003", "order": 2,
      "question_de": "Was heisst es, jemanden «in Wahrheit» zu lieben?",
@@ -53,7 +53,7 @@ REFLECTIONS = [
     {"id": "REFL-2JN-0007", "subject": "TU-2JN-001-004-006", "order": 2,
      "question_de": "Kann man Liebe gebieten?",
      "note_de": "Der Älteste bittet, «dass wir einander lieben», und nennt es ein Gebot von Anfang an ([[2JN.1.5]]).",
-     "gsw": {"question_de": "Chan me Liebi befäle?",
+     "gsw": {"question_de": "Cha me Liebi befehle?",
              "note_de": "De Eltischt bittet, «dass mir enand liebed», und nännt s es Gebot vo Aafang aa ([[2JN.1.5]])."}},
     # 7–11
     {"id": "REFL-2JN-0008", "subject": "TU-2JN-001-007-011", "order": 1,

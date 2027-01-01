@@ -137,7 +137,7 @@ GSW = {
  "MAT.1.17": "[Alli]{1} [Generatione]{3,4} sind [also]{2}: [vom]{5} [Abraham]{6} [bis zum]{7} [David]{8} [vierzäh]{10} [Generatione]{9}, und{11} [vom]{12} [David]{13} [bis]{14} [zur]{15} [Wägfüerig]{16} [uf Babylon]{17} [vierzäh]{19} [Generatione]{18}, und{20} [vo]{21} [de]{22} [Wägfüerig]{23} [uf Babylon]{24} [bis]{25} [zum]{26} [Christus]{27} [vierzäh]{29} [Generatione]{28}.",
  "MAT.1.18": "[Mit em Ursprung]{5,6} [vo Jesus]{1,3} [Christus]{4} [isch es]{8} [aber]{2} [so]{7} [gsii]{8}: [Sini]{12} [Mueter]{10,11} [Maria]{13} [isch]{9} [mit em]{14} [Josef]{15} [verlobt gsii]{9}. No [bevor]{16,17} [di beide]{19} [zämechoo sind]{18}, [hät sich zeigt]{20}, dass si [vo]{24} [Heiligem]{26} [Geischt]{25} [schwanger isch]{21-23:idiom}.",
  "MAT.1.19": "[De Josef]{1}, [ire]{5} [Maa]{3,4}, [isch]{7} [aber]{2} [grächt]{6} [gsii]{7} und{8} [hät]{10} [si]{11} [nöd]{9} [wele]{10} [blossstelle]{12}. Er [hät sich vorgnoo]{13}, [sich]{15} [heimlich]{14} [vo ire]{16} [z tränne]{15}.",
- "MAT.1.20": "[Won]{4} [er]{3} [sich]{4} [das]{1} [aber]{2} [überleit hät]{4}, [lueg]{5}, da [isch]{10} [ihm]{11} [im]{8} [Traum]{9} [en Ängel]{6} [vom Herr]{7} [erschine]{10} und [hät gseit]{12}: «[Josef]{13}, [Sohn]{14} [vom David]{15}, [häb]{17} [kei]{16} [Angscht]{17}, [d Maria]{19} als [dini]{22} [Frau]{20,21} [zu dir z näh]{18}; [dänn]{24} [was]{23} [i]{25} [ire]{26} [empfange worde isch]{27}, [isch]{30} [vo]{28} [Heiligem]{31} [Geischt]{29}.",
+ "MAT.1.20": "[Won]{4} [er]{3} [sich]{4} [das]{1} [aber]{2} [überleit hät]{4}, [lueg]{5}, da [isch]{10} [ihm]{11} [im]{8} [Traum]{9} [en Ängel]{6} [vom Herr]{7} [erschine]{10} und [hät gseit]{12}: «[Josef]{13}, [Sohn]{14} [vom David]{15}, [häb]{17} [kei]{16} [Angscht]{17}, [d Maria]{19} als [dini]{22} [Frau]{20,21} [zu dir z näh]{18}; [dänn]{24} [was]{23} [in]{25} [ire]{26} [empfange worde isch]{27}, [isch]{30} [vo]{28} [Heiligem]{31} [Geischt]{29}.",
  "MAT.1.21": "[Si überchunnt]{1} [en Sohn]{3}, und{4} [du söllsch]{5} [ihm]{8} [de Name]{6,7} [Jesus]{9} [gää]{5}; [dänn]{11} [er isch es, wo]{10} [sis]{15} [Volk]{13,14} [vo]{16} [ire]{19} [Sünde]{17,18} [rettet]{12}.» ~2(δέ füert d Red wiiter; nöd eigens widergää)",
  "MAT.1.22": f"[Das]{{1}} [alles]{{3}} [isch]{{4}} [aber]{{2}} [gscheh]{{4}}, [damit]{{5}} [sich erfüllt]{{6}}, [was]{{7}} [vom]{{9}} [Herr]{{10}} [dur]{{11}} [de Prophet]{{12,13}} [gseit worde isch]{{8}}: ~14({LXN_G})",
  "MAT.1.23": "«[Lueg]{1}, [d Jungfrau]{2,3} [wird schwanger]{4-6:idiom} und{7} [überchunnt]{8} [en Sohn]{9}, und{10} [me git]{11} [ihm]{14} [de Name]{12,13} [Immanuel]{15}», [das]{16} [heisst]{17} [übersetzt]{18}: [Gott]{21,22} [mit]{19} [öis]{20}.",
@@ -479,7 +479,7 @@ ALTS = [
  ("VAR-SBLGNTAPP-MAT-002-017-01:R2", "MAT.2.17", "was durch Jeremia, den Propheten, gesagt ist", "was von Jeremia, dem Propheten, gesagt ist",
   "dur de Prophet Jeremia", "vom Prophet Jeremia", "gering",
   "Mit ὑπό ist Jeremia der Sprecher, nicht der Mittler; sonst nennt die Formel mit ὑπό den Herrn und mit διά den Propheten ([[MAT.1.22]], [[MAT.2.15]]).",
-  "Mit ὑπό isch de Jeremia de Sprächer, nöd de Mittler; susch nännt d Formle mit ὑπό de Herr und mit διά de Prophet ([[MAT.1.22]], [[MAT.2.15]]).",
+  "Mit ὑπό isch de Jeremia de Sprächer, nöd de Mittler; suscht nännt d Formle mit ὑπό de Herr und mit διά de Prophet ([[MAT.1.22]], [[MAT.2.15]]).",
   {"R1": [("διά", "durch", "WH, Treg, NA28")], "R2": [("ὑπό", "von", "RP")]},
   {"R1": [("διά", "dur", "WH, Treg, NA28")], "R2": [("ὑπό", "vo", "RP")]},
   ["Ein Wechsel der kurzen Präpositionen ist beim Abschreiben leicht möglich; διά entspricht der festen Formel des Evangeliums, ὑπό kann aus [[MAT.1.22]] und [[MAT.2.15]] eingedrungen sein.",
@@ -569,7 +569,7 @@ NOTES_DE = [
 ]
 NOTES_GSW = [
  "KI-Entwurf ohni fachlichi Prüefig.",
- ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
+ ("D Mundart isch nonig vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf de "
   "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte. I [[MAT.1.18]] und [[MAT.2.17]] widerspricht d "

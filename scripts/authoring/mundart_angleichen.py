@@ -45,6 +45,11 @@ EINZAHL = re.compile(rf"((?:minere{_M} Frau|zu{_M} ire|s Ässe|Amnon|für si|Hin
 MARKE = re.compile(r"(\w+\{[\d,-]+\}(?=[\[\w])|\[[^\]]*\]\{[\d,-]+\}|~[\d,-]+\([^)]*\))")
 
 
+# In den Python-Quellen: Zeichenketten, und das Mundartfeld «"gsw": {…}», dessen Texte auch ohne typisches Mundartwort Mundart sind («Bliibed in mir»)
+ZEICHENKETTE = re.compile(r'"(?:[^"\\]|\\.)*"')
+GSW_FELD = re.compile(r'(?<="gsw": )\{(?:"(?:[^"\\]|\\.)*"|[^{}"])*\}')
+
+
 def text(t, bindewort=False, ganz=True):
     """ganz=False: nur ein Stück eines Verses, Regeln mit Satzbezug (mundart.kontext) gelten dann nicht."""
     t = mundart.kontext(t) if ganz else mundart.en_vor_vokal(t)
@@ -357,7 +362,7 @@ def quellen():
         neu = "\n".join(eintrag(z) for z in roh.split("\n"))
         if neu != roh:
             yield f, neu
-    mda = re.compile(r"\b(?:isch|hät|händ|nöd|gseit|öi|öis|vo|wänn|mir händ|söll)\b")
+    mda = re.compile(r"\b(?:isch|hät|händ|nöd|gseit|öi|öis|vo|wänn|wärded|mir händ|söll)\b")
     for f in sorted([*A.glob("*.py"), *A.glob("weiterdenken_daten/*.py"), *A.glob("buecher/*.py")]):
         if f.name in ("mundart_angleichen.py", "nachtrag_handschriften_2026_12.py", "prozesse.py"):
             continue
@@ -366,8 +371,9 @@ def quellen():
             if not mda.search(z):
                 return z
             # nur Zeichenketten mit Mundart, damit hochdeutscher Text in derselben Zeile unberührt bleibt
-            return re.sub(r'"(?:[^"\\]|\\.)*"', lambda m: auszeichnung(m.group(0)) if mda.search(m.group(0)) else m.group(0), z)
-        neu = "\n".join(zeile(z) for z in roh.split("\n"))
+            return ZEICHENKETTE.sub(lambda m: auszeichnung(m.group(0)) if mda.search(m.group(0)) else m.group(0), z)
+        feld = GSW_FELD.sub(lambda m: ZEICHENKETTE.sub(lambda t: auszeichnung(t.group(0)), m.group(0)), roh)
+        neu = "\n".join(zeile(z) for z in feld.split("\n"))
         if neu != roh:
             yield f, neu
 

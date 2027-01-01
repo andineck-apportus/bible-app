@@ -273,7 +273,7 @@ GSW = {
  "MRK.6.11": "Und{1} [wänn]{2,3} [en Ort]{4} [öi]{7} [nöd]{5} [ufnimmt]{6} [und]{8} me [öi]{10} [nöd]{8} [zuelost]{9}, [dänn gönd]{11} [vo deet]{12} [furt]{11} und [schüttled]{13} [de Staub]{14-16} [under]{17} [öine]{20} [Füess]{18,19} [ab]{13}, [als]{21} [Züügnis]{22} [für si]{23}.»",
  "MRK.6.12": "Und{1} [si sind usezoge]{2} und [händ verchündet]{3}, [dass]{4} me [söll umchehre]{5}.",
  "MRK.6.13": "Und{1} [si händ]{4} [vil]{3} [Dämone]{2} [usgtribe]{4} und{5} [vil]{8} [Chranki]{9} [mit Öl]{7} [gsalbet]{6} und{10} [si gheilt]{11}.",
- "MRK.6.14": "Und{1} [de Chönig]{3,4} [Herodes]{5} [hät devo ghört]{2}, [dänn]{7} [sin]{11} [Name]{9,10} [isch]{8} [bekannt]{6} [worde]{8}; und{12} [me hät gseit]{13}: «[De Johannes]{15} [de Täufer]{16,17} [isch]{18} [vo de Tote]{19,20} [uferweckt worde]{18}, und{21} [drum]{22,23} [würked]{24} [d Chräft]{25,26} [i]{27} [ihm]{28}.» ~14(ὅτι leitet d direkt Red ii)",
+ "MRK.6.14": "Und{1} [de Chönig]{3,4} [Herodes]{5} [hät devo ghört]{2}, [dänn]{7} [sin]{11} [Name]{9,10} [isch]{8} [bekannt]{6} [worde]{8}; und{12} [me hät gseit]{13}: «[De Johannes]{15} [de Täufer]{16,17} [isch]{18} [vo de Tote]{19,20} [uferweckt worde]{18}, und{21} [drum]{22,23} [würked]{24} [d Chräft]{25,26} [in]{27} [ihm]{28}.» ~14(ὅτι leitet d direkt Red ii)",
  "MRK.6.15": "[Anderi]{1} [aber]{2} [händ gseit]{3}: «[Es isch]{6} [de Elija]{5}.» [Anderi]{7} [wider]{8} [händ gseit]{9}: «[En Prophet]{11} [wie]{12} [eine]{13} [vo de Prophete]{14,15}.» ~4(ὅτι leitet d direkt Red ii) ~10(ὅτι leitet d direkt Red ii)",
  "MRK.6.16": "[Wo]{1} [aber]{2} [de Herodes]{3,4} [das ghört hät]{1}, [hät er gseit]{5}: «[De Johannes]{9}, [wo]{6} [ich]{7} [gchöpft han]{8}, [dä]{10} [isch uferweckt worde]{11}.»",
  "MRK.6.17": "[De Herodes]{3,4} [sälber]{1} [hät]{6} [nämli]{2} [Lüüt gschickt]{5}, [de Johannes]{7,8} [feschtgnoo]{6} und{9} [en]{11} [im]{12} [Gfängnis]{13} [gfesslet]{10}. [Das isch wäge]{14} [de Herodias]{15} gsii, wo [d Frau]{16,17} [vo sim]{21} [Brüeder]{19,20} [Philippus]{18} gsii isch; [dänn]{22} [er hät]{24} [si]{23} [ghüraate]{24}.",
@@ -284,7 +284,7 @@ GSW = {
  "MRK.6.22": "Und{1} [wo]{2} [d Tochter]{3,4} [vo de Herodias]{6,7} [sälber]{5} [ine choo isch]{2} und{8} [tanzt hät]{9} und{10} [em Herodes]{12,13} und{14} [de]{15} [Gäscht]{16} [gfalle hät]{11}, [hät]{17} [de Chönig]{18,19} [zum]{20} [Meitli]{21} [gseit]{17}: «[Wünsch dir]{22} [vo mir]{23}, [was]{24} [immer]{25} [du wottsch]{26}, und{27} [ich gib]{28} [dir s]{29}.»",
  "MRK.6.23": "Und{1} [er hät]{2} [ere]{3} [gschwore]{2}: «[Was]{4,5} [immer]{6} du [vo mir]{7} [wünschisch]{8}, [gib ich]{9} [dir]{10}, [bis zur]{11} [Hälfti]{12} [vo mim]{15} [Chönigriich]{13,14}.»",
  "MRK.6.24": "Und{1} [si isch usegange]{2} und [hät]{3} [zu irere]{4,6} [Mueter]{5} [gseit]{3}: «[Was]{7} [söll ich mir wünsche]{8}?» [Und]{10} [die]{9} [hät gseit]{11}: «[De Chopf]{12,13} [vom Johannes]{14} [em Täufer]{15,16}.»",
- "MRK.6.25": "Und{1} [si isch]{2} [grad]{3} [in]{4} [aller Iil]{5} [zum]{6,7} [Chönig]{8} [ine]{2} [und hät verlangt]{9,10}: «[Ich wott]{11}, [dass]{12} du [mir]{15} [sofort]{13} [uf]{16} [ere Platte]{17} [de Chopf]{18,19} [vom Johannes]{20} [em Täufer]{21,22} [gisch]{14}.»",
+ "MRK.6.25": "Und{1} [si isch]{2} [grad]{3} [i]{4} [aller Iil]{5} [zum]{6,7} [Chönig]{8} [ine]{2} [und hät verlangt]{9,10}: «[Ich wott]{11}, [dass]{12} du [mir]{15} [sofort]{13} [uf]{16} [ere Platte]{17} [de Chopf]{18,19} [vom Johannes]{20} [em Täufer]{21,22} [gisch]{14}.»",
  "MRK.6.26": "Und{1} [de Chönig]{4,5} [isch]{3} [ganz truurig]{2} [worde]{3}; [wäge]{6} [de Eid]{7,8} und{9} [de Gäscht]{10,11} [hät er]{13} [si]{15} [nöd]{12} [wele]{13} [abwiise]{14}.",
  "MRK.6.27": "Und{1} [grad]{2} [hät]{3} [de Chönig]{4,5} [en Henker]{6} [gschickt]{3} [und befohle]{7}, [sin]{11} [Chopf]{9,10} [z bringe]{8}. Und{12} [dä isch gange]{13} und [hät]{14} [en]{15} [im]{16,17} [Gfängnis]{18} [gchöpft]{14}.",
  "MRK.6.28": "Und{1} [er hät]{2} [sin]{5} [Chopf]{3,4} [uf]{6} [ere Platte]{7} [bracht]{2} und{8} [en]{10} [em Meitli]{11,12} [gää]{9}, und{13} [s Meitli]{14,15} [hät]{16} [en]{17} [irere]{20} [Mueter]{18,19} [gää]{16}.",
@@ -497,10 +497,10 @@ ALTS = [
   "Händ er no kei Glaube", "Wie chunnt s, dass er kein Glaube händ", "gering",
   "Ohne «noch» fehlt der Gedanke, dass Glaube erst wachsen muss; der Vorwurf wird grundsätzlicher.", "Ohni «no» fehlt de Gedanke, dass de Glaube zerscht mues wachse; de Vorwurf wird grundsätzlicher.",
   {"R1": [("οὔπω", "noch nicht", None)], "R2": [("οὕτως Πῶς οὐκ", "so? Wie (habt ihr) nicht", "zwei Fragen")]},
-  {"R1": [("οὔπω", "no nöd", None)], "R2": [("οὕτως Πῶς οὐκ", "so? Wie (händ er) nöd", "zwei Frage")]},
+  {"R1": [("οὔπω", "nonig", None)], "R2": [("οὕτως Πῶς οὐκ", "so? Wie (händ er) nöd", "zwei Frage")]},
   ["«Noch nicht» kann als zu hart gegenüber den Jüngern empfunden und geglättet worden sein; umgekehrt kann οὔπω eine Verkürzung sein. Die Buchstaben der beiden Wörter sind sich ähnlich.",
    "Laut der automatischen Zuordnung lesen Sinaiticus, Vaticanus und Bezae οὔπω; Alexandrinus und Ephraemi haben die zwei Fragen; Washingtonianus liest οὕτως ohne «wie … nicht» und ist keiner Lesart zugeordnet."],
-  ["«No nöd» cha als z hert gägenüber de Jünger empfunde und glättet worde sii; umgekehrt cha οὔπω e Verchürzig sii.",
+  ["«Nonig» cha als z hert gägenüber de Jünger empfunde und glättet worde sii; umgekehrt cha οὔπω e Verchürzig sii.",
    "Nach de automatische Zueornig läsed de Sinaiticus, de Vaticanus und de Bezae οὔπω; de Alexandrinus und de Ephraemi händ di zwei Frage; de Washingtonianus list οὕτως ohni «wie … nöd» und isch keiner Läsart zueordnet."]),
  ("VAR-SBLGNTAPP-MRK-005-001-01:R2", "MRK.5.1", "der Gerasener", "der Gadarener", "vo de Gerasener", "vo de Gadarener", "mittel",
   "Der Ortsname ändert die Lage der Erzählung.", "De Ortsname änderet, wo d Gschicht spilt.",
@@ -541,7 +541,7 @@ ALTS = [
   {"R1": [("αὐτῆς τῆς Ἡρῳδιάδος", "vo de Herodias sälber", "Tochter vo de Herodias")], "R2": [("αὐτοῦ Ἡρῳδιάδος", "sini (Tochter) Herodias", "Tochter vom Herodes, wo Herodias heisst")]},
   ["R2 ist die schwierigere Lesart, weil sie der übrigen Überlieferung über die Familie des Herodes widerspricht; Abschreiber können sie deshalb zu R1 geglättet haben. Umgekehrt kann R2 durch einen Schreibfehler entstanden sein. SBLGNT entscheidet sich hier anders als WH und NA28.",
    "Laut der automatischen Zuordnung lesen Alexandrinus und Ephraemi wie SBLGNT (R1); Sinaiticus, Vaticanus und Bezae lesen «seine Tochter Herodias» (R2); Washingtonianus hat αὐτῆς ohne Artikel und ist keiner Lesart zugeordnet. 𝔓45 wird nicht genannt, weil das entscheidende Wort dort als ergänzt markiert ist."],
-  ["R2 isch di schwiriger Läsart, wil si däm widerspricht, was susch über d Familie vom Herodes überliferet isch; Abschriiber chönd si drum zu R1 glättet haa. Umgekehrt cha R2 dur en Schriibfehler entstande sii. SBLGNT entscheidet da andersch als WH und NA28.",
+  ["R2 isch di schwiriger Läsart, wil si däm widerspricht, was suscht über d Familie vom Herodes überliferet isch; Abschriiber chönd si drum zu R1 glättet haa. Umgekehrt cha R2 dur en Schriibfehler entstande sii. SBLGNT entscheidet da andersch als WH und NA28.",
    "Nach de automatische Zueornig läsed de Alexandrinus und de Ephraemi wie SBLGNT (R1); de Sinaiticus, de Vaticanus und de Bezae läsed «sini Tochter Herodias» (R2); de Washingtonianus hät αὐτῆς ohni Artikel und isch keiner Läsart zueordnet. 𝔓45 wird nöd gnännt, wil s entscheidend Wort deet als ergänzt markiert isch."]),
  ("VAR-SBLGNTAPP-MRK-006-023-01:R2", "MRK.6.23", "Und er schwor ihr", "Und er schwor ihr hoch und heilig", "Und er hät ere gschwore", "Und er hät ere höch und heilig gschwore", "gering",
   "πολλά verstärkt den Schwur («vielfach, inständig»).", "πολλά verstärcht de Schwur («vil, iiständig»).",
@@ -627,7 +627,7 @@ UNITS_GSW = {
  "TU-MRK-004-030-034": ("S Sänfchorn", "S chliinschte Samechorn wird di gröscht Gartepflanze, und d Vögel nischted i irem Schatte. De Markus schlüüsst d Gliichnisred ab: Jesus redt i Gliichnis und erchlärt sine Jünger alles, wänn si under sich sind."),
  "TU-MRK-004-035-041": ("De Sturm wird still", "Uf de Überfahrt chunnt s Boot in en Sturm, während Jesus schlaft. Er fahrt de Wind aa und seit zum See, er söll schwiige; es wird still, und er fröget nach em Glaube vo de Jünger. Si händ Angscht und fröged, wär dä isch."),
  "TU-MRK-005-001-043": ("Macht über Dämone, Chranket und Tod", "Im Gebiet vo de Gerasener befreit Jesus en Maa vo ere «Legion» unreine Geischter. Zrugg am andere Ufer bittet de Jairus für sis Töchterli, wo am Sterbe isch; understwägs wird e Frau gheilt, wo Jesus sis Gwand aarüert. Underdesse chunnt d Nachricht, s Meitli seig gstorbe, aber Jesus weckt s uuf."),
- "TU-MRK-005-001-020": ("De Bsässni im Gebiet vo de Gerasener", "En Maa, wo niemer cha bändige, läbt i de Gräber. D Geischter nänned sich «Legion» und fahred i e Herde Söi, wo im See vertrinkt. D Lüüt bitted Jesus z gaa; de Gheilt verchündet i de Dekapolis, was Jesus für ihn gmacht hät."),
+ "TU-MRK-005-001-020": ("De Bsässni im Gebiet vo de Gerasener", "En Maa, wo niemer cha bändige, läbt i de Gräber. D Geischter nänned sich «Legion» und fahred in e Herde Söi, wo im See vertrinkt. D Lüüt bitted Jesus z gaa; de Gheilt verchündet i de Dekapolis, was Jesus für ihn gmacht hät."),
  "TU-MRK-005-021-024": ("De Jairus bittet für sini Tochter", "De Synagogevorsteher Jairus gheit Jesus vor d Füess und bittet en, sim Töchterli, wo am Sterbe isch, d Händ ufzlegge. Jesus gaat mit, d Mängi drängt sich um en."),
  "TU-MRK-005-025-034": ("D Frau, wo sis Gwand aarüert", "E Frau, wo sit zwölf Jahr a Bluetfluss liidet, rüert Jesus sin Mantel aa und wird gheilt. Jesus gspüürt d Chraft, wo vo ihm usgange isch; d Frau chunnt füre, und er seit ere «Tochter»: Ire Glaube hät si grettet."),
  "TU-MRK-005-035-043": ("Talita kum", "D Nachricht chunnt, s Meitli seig gstorbe; Jesus seit: «Häb kei Angscht, glaub nu.» Mit drü Jünger und de Eltere gaat er ine, nimmt s Chind a de Hand und seit: «Talita kum!» – und es staat uuf."),
@@ -647,7 +647,7 @@ NOTES_DE = ["KI-Entwurf ohne fachliche Prüfung.",
             "Wo ὅτι nur die direkte Rede einleitet (ὅτι recitativum), ist es nicht eigens übersetzt und in der Wortzuordnung so vermerkt.",
             ("Die Lesart «der Sohn des Zimmermanns» in [[MRK.6.3]] ist im importierten SBLGNT-Apparat nicht als Variante erfasst; "
              "der Hinweis auf 𝔓45 in den Übersetzungsentscheidungen stützt sich allein auf die CNTR-Transkription.")]
-NOTES_GSW = ["KI-Entwurf ohni fachlichi Prüefig.", ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
+NOTES_GSW = ["KI-Entwurf ohni fachlichi Prüefig.", ("D Mundart isch nonig vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel («Jesus», «de Johannes»); Perfekt statt Präteritum, s historisch Präsens vom Markus bliibt; «wo» als Relativwort; "

@@ -151,7 +151,7 @@ with tempfile.TemporaryDirectory() as t:
                      # Sieben Formen nach Entscheid Andi Neck 2027-01-01: «in» vor Fürwort und Namen mit Vokal, «i» vor mir, sich und Begleitern
                      ("i{1} öis{2}, I{1} [ihm]{2}, i ine, i öi, i{3} [es Land]{4}, i en Mantel, i Israel, i{5} Ewigkeit{6}, i Christus, i Juda",
                       "in{1} öis{2}, In{1} [ihm]{2}, in ine, in öi, in{3} [es Land]{4}, in en Mantel, in Israel, in{5} Ewigkeit{6}, in Christus, in Juda"),
-                     ("in{1} mir{2}, in dir, in sich, in drü Täg, in{3} sim{4} Name{5}, in däm, in aller Eil", "i{1} mir{2}, i dir, i sich, i drü Täg, i{3} sim{4} Name{5}, i däm, i aller Eil"),
+                     ("in{1} mir{2}, in dir, in sich, in drü Täg, in{3} sim{4} Name{5}, in däm, in aller Eil, in de Hof, in{6} [sin Garte]{7}", "i{1} mir{2}, i dir, i sich, i drü Täg, i{3} sim{4} Name{5}, i däm, i aller Eil, i de Hof, i{6} [sin Garte]{7}"),
                      ("i irem Huus, i ire Auge, i ire eigene Städt, i irere Stadt, i öisem Land, i allem, i ere Stadt, in Himmel, in Tempel ine, i Jesaja 40", None),
                      ("di Wiise wo i ire wohned, zmitzt i{1} ire{2}. De Name i Jojakim gänderet", "di Wiise wo in ire wohned, zmitzt in{1} ire{2}. De Name i Jojakim gänderet"),
                      ("Er{1} isch{2} no{3} nöd{4} da{5}, no{6} [nöd gstorbe]{7}, No nöd, no lang nöd", "Er{1} isch{2} nonig{3,4} da{5}, nonig{6} [gstorbe]{7}, Nonig, no lang nöd"),
@@ -180,6 +180,9 @@ with tempfile.TemporaryDirectory() as t:
     # Eine andere Möglichkeit, die gleich lauten würde wie der Vers, behält ihren Wortlaut
     e = {"target": "De Liib", "other_options": ["De Körper", "de ganz Körper"]}
     assert mundart_angleichen._gsw(e, True) == {"target": "De Liib", "other_options": ["De Körper", "de ganz Liib"]}
+    # In den Python-Quellen zählt jeder Text im Mundartfeld, der hochdeutsche daneben bleibt
+    z = 'x = {"de": {"note_de": "Bleibt in mir! Körper"}, "gsw": {"note_de": "«Bliibed in mir»"}}'
+    assert mundart_angleichen.GSW_FELD.search(z).group(0) == '{"note_de": "«Bliibed in mir»"}'
     v = "de Jesaja, …, de Haschabja isch mitten drin"   # «…» im Vers ist eine Lücke im Urtext, kein Sprung in der Zuordnung
     w = mundart_angleichen.text(v)
     assert mundart_angleichen.nachgefuehrt("de Jesaja, …, de Haschabja", v, w, mundart_angleichen.abbildung(v, w)) == "de Jesaja, …, de Haschabja"

@@ -111,9 +111,9 @@ GSW = {
  "MAT.6.20": "[Sammled]{1} [öi]{3} aber{2} [Schätz]{4} [im]{5} [Himmel]{6}, wo{7} weder{8} [Schabe]{9} no{10} [Frass]{11} [öppis kaputt mached]{12} und{13} wo{14} [Dieb]{15} nöd{16} [iibräched]{17} [und nöd]{18} [stähled]{19}.",
  "MAT.6.21": "Dänn{2} wo{1} [din]{6} [Schatz]{4,5} [isch]{3}, deet{7} [wird]{8} au{9} [dis]{12} [Herz]{10,11} [sii]{8}.",
  "MAT.6.22": "[D Lampe]{1,2} [vom Liib]{3,4} [isch]{5} [s Aug]{6,7}. Wänn{8} also{9} [dis]{13} [Aug]{11,12} [klar]{14} [isch]{10}, [isch]{20} [din]{18} [ganze]{15} [Liib]{16,17} [hell]{19}.",
- "MAT.6.23": "Wänn{1} aber{2} [dis]{5} [Aug]{3,4} [schlächt]{6} [isch]{7}, [isch]{13} [din]{11} [ganze]{8} [Liib]{9,10} [fiischter]{12}. Wänn{14} also{15} [s Liecht]{16,17} [i dir]{18-20} [Dunkelheit]{21} [isch]{22}, [wie gross]{25} isch dänn [d Dunkelheit]{23,24}!",
+ "MAT.6.23": "Wänn{1} aber{2} [dis]{5} [Aug]{3,4} [schlächt]{6} [isch]{7}, [isch]{13} [din]{11} [ganze]{8} [Liib]{9,10} [dunkel]{12}. Wänn{14} also{15} [s Liecht]{16,17} [i dir]{18-20} [Dunkelheit]{21} [isch]{22}, [wie gross]{25} isch dänn [d Dunkelheit]{23,24}!",
  "MAT.6.24": "Niemer{1} [cha]{2} [zwei]{3} [Herre]{4} [diene]{5}; dänn{7} entweder{6} [hasst er]{10} [de eint]{8,9} und{11} [liebt]{14} [de ander]{12,13}, oder{15} [er hanget]{17} [am einte]{16} [aa]{17} und{18} [verachtet]{21} [de ander]{19,20}. [Ir chönd]{23} nöd{22} [Gott]{24} [diene]{25} und{26} [em Mammon]{27}.",
- "MAT.6.25": "[Drum]{1,2} [säge ich]{3} [öi]{4}: [Mached öi]{6} kei{5} [Sorge]{6} [um]{7} [öies]{9} [Läbe]{8}, was{10} [ir ässed]{11}, [und au nöd]{12} [um]{13} [öie]{15} [Liib]{14}, was{16} [ir aalegged]{17}. [Isch]{22} nöd{18} [s Läbe]{19,20} [meh]{21} [als]{23} [s Ässe]{24} und{25} [de Liib]{26,27} meh [als d Chleider]{28,29}?",
+ "MAT.6.25": "[Drum]{1,2} [säg ich]{3} [öi]{4}: [Mached öi]{6} kei{5} [Sorge]{6} [um]{7} [öies]{9} [Läbe]{8}, was{10} [ir ässed]{11}, [und au nöd]{12} [um]{13} [öie]{15} [Liib]{14}, was{16} [ir aalegged]{17}. [Isch]{22} nöd{18} [s Läbe]{19,20} [meh]{21} [als]{23} [s Ässe]{24} und{25} [de Liib]{26,27} meh [als d Chleider]{28,29}?",
  "MAT.6.26": "[Lueged]{1} [d Vögel]{3,4} [am Himmel]{5,6} [aa]{2}: [Si säied]{9} nöd{8}, [si ernted]{11} nöd{10} und [sammled]{13} [au nüüt]{12} [i]{14} [Schüüre]{15} [ii]{13}, und{16} [öie]{19} [himmlische]{20,21} [Vatter]{17,18} [git]{22} [ine]{23} [z ässe]{22}. [Sind]{27} [ir]{25} nöd{24} [vil meh]{26} [wärt]{27} [als si]{28}? ~7(«dass»; im Doppelpunkt ufgange)",
  "MAT.6.27": "Wär{1} [vo]{3} [öi]{4} [cha]{6} dänn{2} [sinere]{11} [Läbesziit]{9,10} [en einzigi]{13} [Elle]{12} [dezuetue]{7,8}, [wänn er sich Sorge macht]{5}?",
  "MAT.6.28": "Und{1} [wieso]{4} [mached ir öi Sorge]{5} [um]{2} [d Chleider]{3}? [Lueged]{6} [d Lilie]{7,8} [uf em Fäld]{9,10} [genau aa]{6}, wie{11} [si wachsed]{12}: [Si chrampfed]{14} nöd{13} und [spinned]{16} [au nöd]{15}.",
@@ -146,7 +146,7 @@ GSW = {
  "MAT.7.20": "[Also]{1,2} [a]{3} [ire]{6} [Frücht]{4,5} [wärded ir]{7} [si]{8} [erchänne]{7}.",
  "MAT.7.21": "[Nöd]{1} [jede]{2}, [wo]{3} [zu mir]{5} [seit]{4}: ‹Herr{6}, Herr{7}!›, [chunnt]{8} [is]{9,10} [Himmelriich]{11-13} [ine]{8}, sondern{14} [wär]{15} [de Wille]{17,18} [vo mim]{21} [Vatter]{19,20} [i de Himmel]{22-25} [tuet]{16}.",
  "MAT.7.22": "[A]{4} [däm]{5} [Tag]{6,7} [säged]{2} vil{1} [zu mir]{3}: ‹Herr{8}, Herr{9}, [händ mir]{14} nöd{10} [i dim]{11,12} [Name]{13} [prophezeit]{14} und{15} [i dim]{16,17} [Name]{18} [Dämone]{19} [usgtribe]{20} und{21} [i dim]{22,23} [Name]{24} [vil]{26} [Machttate]{25} [taa]{27}?›",
- "MAT.7.23": "Und{1} dänn{2} [säge ich]{3} [ine]{4} [offe]{3}: ‹[Ich han]{7} [öi]{8} [nie]{6} [kännt]{7}. [Gönd wäg]{9} [vo]{10} [mir]{11}, [ir, wo]{12,13} [Gsetzlosigkeit]{14,15} [tüend]{12,13}!› ~5(ὅτι leitet di direkt Red ii)",
+ "MAT.7.23": "Und{1} dänn{2} [säg ich]{3} [ine]{4} [offe]{3}: ‹[Ich han]{7} [öi]{8} [nie]{6} [kännt]{7}. [Gönd wäg]{9} [vo]{10} [mir]{11}, [ir, wo]{12,13} [Gsetzlosigkeit]{14,15} [tüend]{12,13}!› ~5(ὅτι leitet di direkt Red ii)",
  "MAT.7.24": "[Jede]{1} also{2}, [wo]{3} [die]{8} [Wort]{6,7} [vo mir]{5} [ghört]{4} und{9} [si]{11} [tuet]{10}, [isch wien]{12} [en gschiide]{14} [Maa]{13}, [wo]{15} [sis]{17} [Huus]{18,19} [uf]{20} [de Fels]{21,22} [baut hät]{16}.",
  "MAT.7.25": "Und{1} [de Räge]{3,4} [isch abechoo]{2}, und{5} [s Hochwasser]{7,8} [isch choo]{6}, und{9} [d Wind]{11,12} [händ blase]{10} und{13} [sind]{14} [gäge]{15} [das]{17} [Huus]{16} [prallt]{14}, und{18} [es isch]{20} nöd{19} [iigstürzt]{20}; [es isch]{21} nämli{22} [uf]{23} [de Fels]{24,25} [baut gsii]{21}.",
  "MAT.7.26": "Und{1} [jede]{2}, [wo]{3} [die]{8} [Wort]{6,7} [vo mir]{5} [ghört]{4} und{9} [si]{12} nöd{10} [tuet]{11}, [isch wien]{13} [en dumme]{15} [Maa]{14}, [wo]{16} [sis]{18} [Huus]{19,20} [uf]{21} [de Sand]{22,23} [baut hät]{17}.",
@@ -319,7 +319,7 @@ DEC_GSW = [
  ("MAT.6.2", "Si händ ire Lohn scho überchoo", "literal", "ἀπέχουσιν τὸν μισθὸν αὐτῶν", None, None, "ἀπέχω isch s Wort vo de Quittig: «vollständig überchoo». Wie i [[MAT.6.5]]."),
  ("MAT.6.4", "im Verborgne bliibt", "adapted", "ᾖ σου ἡ ἐλεημοσύνη ἐν τῷ κρυπτῷ", "im Verborgne isch", None, None),
  ("MAT.6.4", "vergälte", "literal", "ἀποδώσει", None, ["belohne"], "Zu de Läsarte «er sälber» und «öffentlich» lueg d Alternative."),
- ("MAT.6.16", "mached kei suurs Gsicht", "adapted", "μὴ γίνεσθε ὡς οἱ ὑποκριταὶ σκυθρωποί", "wärded nöd fiischter dreiluegend", None, None),
+ ("MAT.6.16", "mached kei suurs Gsicht", "adapted", "μὴ γίνεσθε ὡς οἱ ὑποκριταὶ σκυθρωποί", "wärded nöd truurig driiluegend", None, None),
  ("MAT.6.16", "ires Gsicht unkänntlich", "interpretive", "ἀφανίζουσιν τὰ πρόσωπα αὐτῶν", "lönd ires Gsicht verschwinde", ["verstelled ires Gsicht"],
   "ἀφανίζω heisst «unsichtbar mache»; Wortspil mit φανῶσιν («damit si gseh wärded»). Gmeint isch wohl Ungfleit-Sii, Äsche uf em Chopf oder Verhülle als Zeiche vo Truur."),
  ("MAT.6.17", "salb din Chopf", "literal", "ἄλειψαί σου τὴν κεφαλὴν", None, None, "Öl uf Chopf und Haar hät zur tägliche Pfleg ghört; i de Truur hät me s wägglaa."),
@@ -542,7 +542,7 @@ UNITS_GSW = {
  "TU-MAT-006-016-018": ("Vom Faschte",
   "Wär faschtet, söll keis suurs Gsicht mache wie d Hüüchler, wo ires Gsicht unkänntlich mached, damit d Lüüt gsehnd, dass si faschted; die händ ire Lohn scho überchoo. Wär faschtet, söll de Chopf salbe und s Gsicht wäsche, damit nöd d Lüüt s gsehnd, sondern de Vatter im Verborgne; er wird s vergälte."),
  "TU-MAT-006-019-024": ("Schätz im Himmel",
-  "Jesus fordered uuf, kei Schätz uf de Erde z sammle, wo Schabe und Frass alles kaputt mached und Dieb stääled, sondern im Himmel; dänn wo de Schatz isch, deet wird au s Herz sii. S Aug isch d Lampe vom Liib: Isch s klar, wird de ganz Liib hell sii, isch s schlächt, fiischter. Niemer cha zwei Herre diene; me cha nöd Gott diene und em Mammon."),
+  "Jesus fordered uuf, kei Schätz uf de Erde z sammle, wo Schabe und Frass alles kaputt mached und Dieb stääled, sondern im Himmel; dänn wo de Schatz isch, deet wird au s Herz sii. S Aug isch d Lampe vom Liib: Isch s klar, wird de ganz Liib hell sii, isch s schlächt, dunkel. Niemer cha zwei Herre diene; me cha nöd Gott diene und em Mammon."),
  "TU-MAT-006-025-034": ("Mached öi kei Sorge",
   "Jesus seit, si söled sich kei Sorge mache um Ässe und Chleider. De himmlisch Vatter git de Vögel z ässe, und nöd emal de Salomo isch aagleit gsii wie e Lilie; wänn Gott scho s Gras eso aaleit, wie vil meh wird er si aalegge, di Chliigläubige. Mit Sorge mache cha niemer sinere Läbesziit öppis dezuetue. All das sueched d Heide; de Vatter aber weiss, dass si s bruuched. Si söled zerscht s Riich und sini Grächtigkeit sueche, dänn wird ine das alles dezue gää, und sich kei Sorge um de morgig Tag mache: Jedem Tag längt sini eigeni Plag."),
  "TU-MAT-007-001-029": ("Richte, Bitte, di zwei Wäg und de Schluss vo de Bärgpredig",
@@ -589,7 +589,7 @@ NOTES_DE = [
 ]
 NOTES_GSW = [
  "KI-Entwurf ohni fachlichi Prüefig.",
- ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
+ ("D Mundart isch nonig vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) oder uf em erfasste Wortluut vo de "
   "CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),

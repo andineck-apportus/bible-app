@@ -141,7 +141,7 @@ DE = {
 
 GSW = {
  # ------------------------------------------------------------ Kapitel 10
- "JHN.10.1": "[Amen]{1}, [amen]{2}, [ich säge]{3} [öi]{4}: [Wär]{5} [nöd]{6} [dur]{8} [d Tür]{9,10} [in]{11} [de Pferch]{12,13} [vo de Schaf]{14,15} [ine gaat]{7}, [sondern]{16} [anderswo]{18} [überechlätteret]{17}, [dä]{19} [isch]{21} [en Dieb]{20} und{22} [en Röiber]{23}.",
+ "JHN.10.1": "[Amen]{1}, [amen]{2}, [ich säge]{3} [öi]{4}: [Wär]{5} [nöd]{6} [dur]{8} [d Tür]{9,10} [i]{11} [de Pferch]{12,13} [vo de Schaf]{14,15} [ine gaat]{7}, [sondern]{16} [anderswo]{18} [überechlätteret]{17}, [dä]{19} [isch]{21} [en Dieb]{20} und{22} [en Röiber]{23}.",
  "JHN.10.2": "[Wär]{1} [aber]{2} [dur]{4} [d Tür]{5,6} [ine gaat]{3}, [isch]{8} [Hirt]{7} [vo de Schaf]{9,10}.",
  "JHN.10.3": "[Ihm]{1} [macht]{4} [de Türhüeter]{2,3} [uuf]{4}, und{5} [d Schaf]{6,7} [losed]{11} uf [sini]{10} [Stimm]{8,9}, und{12} [er rüeft]{16} [sini eigene]{13,14} [Schaf]{15} [bim]{17} [Name]{18} und{19} [füert]{20} [si]{21} [use]{20}.",
  "JHN.10.4": "[Wänn]{1} [er]{5} [alli]{4} [sini eigene]{2,3} [usetribe hät]{5}, [gaat er]{8} [vor]{6} [ine]{7} [här]{6}, und{9} [d Schaf]{10,11} [folged]{13} [em]{12}, [wil]{14} [si]{15} [sini]{18} [Stimm]{16,17} [känned]{15}.",
@@ -178,7 +178,7 @@ GSW = {
  "JHN.10.35": "[Wänn]{1} [er]{3} [die]{2} [Götter]{4} [gnännt hät]{3}, [wo]{6} [s Wort]{7,8} [vo Gott]{9,10} [a]{5} [si]{6} [choo isch]{11} – und{12} [d Schrift]{16,17} [cha]{14} [nöd]{13} [ufghobe wärde]{15} –,",
  "JHN.10.36": "[säged]{11} [ir]{10} dänn [vo däm]{1}, wo [de Vatter]{2,3} [gheiliget]{4} und{5} [i]{7} [d Wält]{8,9} [gschickt hät]{6}: ‹[Du läschterisch Gott]{13}›, [wil]{14} [ich gseit han]{15}: ‹[Ich bi]{19} [de Sohn]{16} [vo Gott]{17,18}›? ~12(ὅτι leitet d direkt Red ii)",
  "JHN.10.37": "[Wänn]{1} [ich]{3} [d Wärch]{4,5} [vo mim]{8} [Vatter]{6,7} [nöd]{2} [tue]{3}, [dänn glaubed]{10} [mir]{11} [nöd]{9}.",
- "JHN.10.38": "[Wänn]{1} [ich si]{3} [aber]{2} [tue]{3}, [dänn glaubed]{10} [de Wärch]{8,9}, [au wänn]{4} [ir]{7} [mir]{5} [nöd]{6} [glaubed]{7}, [damit]{11} [ir erchänned]{12} und{13} [immer meh erchänned]{14}, [dass]{15} [de Vatter]{18,19} [in]{16} [mir]{17} isch [und ich]{20} [im]{21,22} [Vatter]{23}.»",
+ "JHN.10.38": "[Wänn]{1} [ich si]{3} [aber]{2} [tue]{3}, [dänn glaubed]{10} [de Wärch]{8,9}, [au wänn]{4} [ir]{7} [mir]{5} [nöd]{6} [glaubed]{7}, [damit]{11} [ir erchänned]{12} und{13} [immer meh erchänned]{14}, [dass]{15} [de Vatter]{18,19} [i]{16} [mir]{17} isch [und ich]{20} [im]{21,22} [Vatter]{23}.»",
  "JHN.10.39": "[Da]{2} [händ si]{1} [wider]{3} [probiert]{1}, [en]{4} [z verhafte]{5}; und{6} [er isch]{7} [ine]{11} [us]{8} [de Händ]{9,10} [entwütscht]{7}.",
  "JHN.10.40": "Und{1} [er isch]{2} [wider]{3} [ännet]{4} [de Jordan]{5,6} [gange]{2}, [a]{7} [de Ort]{8,9}, [wo]{10} [de Johannes]{12} [zerscht]{13,14} [tauft hät]{11,15}, und{16} [isch]{17} [deet]{18} [bliibe]{17}.",
  "JHN.10.41": "Und{1} [vili]{2} [sind]{3} [zuen]{4} [em]{5} [choo]{3} und{6} [händ gseit]{7}: «[De Johannes]{9} [hät]{12} [zwar]{10} [keis]{13} [Zeiche]{11} [gmacht]{12}, [aber]{15} [alles]{14}, [was]{16} [de Johannes]{18} [über]{19} [dä]{20} [gseit hät]{17}, [isch]{22} [wahr]{21} [gsii]{22}.» ~8(ὅτι leitet d direkt Red ii)",
@@ -213,7 +213,7 @@ GSW = {
  "JHN.11.27": "[Si seit]{1} [zuen em]{2}: «[Ja]{3}, [Herr]{4}, [ich]{5} [glaube]{6}, [dass]{7} [du]{8} [de Christus]{10,11} [bisch]{9}, [de Sohn]{12,13} [vo Gott]{14,15}, [wo]{16} [i]{17} [d Wält]{18,19} [chunnt]{20}.»",
  "JHN.11.28": "Und{1} [wo si]{3} [das]{2} [gseit hät]{3}, [isch si gange]{4} und{5} [hät]{6} [iri]{10} [Schwöschter]{8,9} [Maria]{7} [heimli]{11} [grüeft]{6} [und gseit]{12}: «[De Lehrer]{13,14} [isch da]{15} und{16} [rüeft]{17} [dich]{18}.»",
  "JHN.11.29": "[Wo]{3} [die]{1} [aber]{2} [das ghört hät]{4}, [isch si]{5} [schnell]{6} [ufgstande]{5} und{7} [isch]{8} [zuen]{9} [em]{10} [gange]{8}.",
- "JHN.11.30": "[Jesus]{4,5} [isch]{3} [aber]{2} [no nöd]{1} [is]{6,7} [Dorf]{8} [choo]{3}, [sondern]{9} [er isch]{10} [no]{11} [a]{12} [däm Ort]{13,14} [gsii]{10}, [wo]{15} [d Marta]{18,19} [em]{17} [entgägechoo isch]{16}.",
+ "JHN.11.30": "[Jesus]{4,5} [isch]{3} [aber]{2} [nonig]{1} [is]{6,7} [Dorf]{8} [choo]{3}, [sondern]{9} [er isch]{10} [no]{11} [a]{12} [däm Ort]{13,14} [gsii]{10}, [wo]{15} [d Marta]{18,19} [em]{17} [entgägechoo isch]{16}.",
  "JHN.11.31": "[D Jude]{1,3}, [wo]{4} [bi]{6} [ire]{7} [im]{8,9} [Huus]{10} [gsii sind]{5} und{11} [si]{13} [tröschtet händ]{12}, [händ]{14} [dänn]{2} [gseh]{14}, [dass]{17} [d Maria]{15,16} [schnell]{18} [ufgstande]{19} und{20} [usegange isch]{21}; [si sind]{22} [ire]{23} [nachegange]{22}, [wil si gmeint händ]{24}, [si göng]{26} [zum]{27,28} [Grab]{29}, [zum]{30} [deet]{32} [briegge]{31}. ~25(ὅτι leitet d indirekt Red ii)",
  "JHN.11.32": "[Wo]{4} [d Maria]{1,3} [dänn]{2} [deet ane choo isch]{5}, [wo]{6} [Jesus]{8} [gsii isch]{7}, und [en]{10} [gseh hät]{9}, [isch si]{11} [em]{12} [z]{13} [Füess]{14,15} [gfalle]{11} [und hät]{16} [zuen em]{17} [gseit]{16}: «[Herr]{18}, [wänn]{19} [du]{20} [da]{21} [gsii wärsch]{20}, [wär]{23} [min]{24} [Brüeder]{26,27} [nöd]{22} [gstorbe]{25}.»",
  "JHN.11.33": "[Wo]{3} [Jesus]{1} [dänn]{2} [gseh hät]{4}, wie [si]{5} [briegget]{6} und{7} wie [d Jude]{8,11}, wo [mit ire]{10} [choo sind]{9}, au [briegged]{12}, [isch er]{13} [im]{14} [Geischt]{15} [zornig worde]{13} und{16} [hät]{17} [sich]{18} [ufgwüehlt]{17}",
@@ -482,7 +482,7 @@ NOTES_DE = [
 ]
 NOTES_GSW = [
  "KI-Entwurf ohni fachlichi Prüefig.",
- ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
+ ("D Mundart isch nonig vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im "
