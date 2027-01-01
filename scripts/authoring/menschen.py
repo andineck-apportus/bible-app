@@ -392,6 +392,10 @@ def verwandt(e, D, K, s, teile=False):
 
     def von_eltern():
         erst = "" if w or not e["gender"] or not erstgeboren(D, e) else {"de": "Erstgeborener ", "gsw": "Erschtgeborene "}[s]
+        gewiss = [(i, x or sagt_vater(D, e, wert(i)[0])) for i, x in eltern]
+        if len(gewiss) == 2 and bool(gewiss[0][1]) != bool(gewiss[1][1]):   # «Sohn von Kaleb, wahrscheinlich von Asuba»
+            a, b = sorted(gewiss, key=lambda x: not x[1])
+            return f"{erst}{'Tochter' if w else 'Sohn' if e['gender'] else 'Kind' if s == 'de' else 'Chind'} {mit_von(*wert(a[0]), s)}, {klein(wohl)}{mit_von(*wert(b[0]), s)}"
         return satz(f"{erst}{'Tochter' if w else 'Sohn' if e['gender'] else 'Kind' if s == 'de' else 'Chind'} " + reihe([mit_von(*wert(i), s) for i, _ in eltern], und), [(i, x or sagt_vater(D, e, wert(i)[0])) for i, x in eltern])
 
     def von_kindern(kinder):
@@ -405,6 +409,7 @@ def verwandt(e, D, K, s, teile=False):
             n = len(L) - 3
             zahl = {"de": "zwei drei vier fünf sechs sieben acht neun zehn elf zwölf", "gsw": "zwei drü vier föif sächs sibe acht nüün zäh elf zwölf"}[s].split()
             L = [*L[:3], f"{zahl[n - 2] if 2 <= n <= 12 else n} {'weiteren' if s == 'de' else 'wiitere'}"]
+            L[3] = L[3] if s == "de" else "vo " + L[3]
         if s == "de":   # «Vater von A, B und C»
             L = ["von " + reihe([x.removeprefix("von ") for x in L], und)]
         return satz(f"{({'de': 'Mutter', 'gsw': 'Mueter'} if w else {'de': 'Vater', 'gsw': 'Vatter'} if e['gender'] else {'de': 'Vater oder Mutter', 'gsw': 'Vatter oder Mueter'})[s]} " + reihe(L, und), kinder)
@@ -484,13 +489,14 @@ def weitere(D, e, s):
             je.setdefault(t, (i, []))[1].append(r)
     for i, R in list(je.values())[:3]:
         x = teil_liste(D.stellen[i][3 if s == "de" else 4])
-        aus.append(f"{x if x.startswith('Torh') else klein(x)} ([[{R[0]}]])")
+        dort = next((o["name"] for o in e["other"] if R[0] in o["refs"] and not aehnlich(e["name"], o["name"])), "")
+        aus.append(f"{x if x.startswith('Torh') else klein(x)} ([[{R[0]}]]{dort and {'de': ', dort als ', 'gsw': ', deet als '}[s] + dort})")
     return ({"de": "Auch ", "gsw": "Au "}[s] + reihe(aus, "und") + ".") if aus else ""
 
 
 def teil_liste(t):
     """Nur die Liste: «Priester{sippe}, in der Liste der Männer, …» → «In der Liste der Männer, …»"""
-    t = re.sub(r"[{].*?[}]", "", t)
+    t = re.sub(r"[{].*?[}]", "", t).split(";")[0]
     m = re.match(r"[^,]+, ((?:in der Liste|i de Lischte|beim|bim) .*)", t)
     return gross(m[1]) if m else t
 
@@ -508,6 +514,8 @@ def stelle_satz(e, D, s):
         return "", []
     f = D.stellen[i]
     text = f[3 if s == "de" else 4]
+    if e["gender"] == "w":   # «Hodesch … seine Söhne, Oberhäupter»: das gilt den Söhnen
+        text = re.sub(r", (?:unter den|under de) Oberhäupter.*", "", text)
     if text == "-":   # die Zeile belegt nur die Zeit
         return "", []
     if "{stamm}" in text:
@@ -669,12 +677,15 @@ def text(e, D, K, s):
             da = set(K[i]["_alle"])
             if re.search(rf"(?<![\wäöü]){re.escape(rufname(K[i], e, D))}(?![\wäöü])", v) and not da & {*(verse if st else ()), *beleg}:
                 hier = [r for r in e["refs"] if r in da]   # zuerst ein Vers, in dem er selbst so heisst wie im Eintrag
-                if (p := next(((r, r) for r in sorted(hier, key=lambda r: not im_vers(D, e["name"], r))), None) or nahe(e["refs"], da)) and im_vers(D, rufname(K[i], e, D), p[1]):
+                neben = next(((e["refs"][0], x) for b, c, n in [e["refs"][0].split(".")] for x in (f"{b}.{c}.{int(n) - 1}", f"{b}.{c}.{int(n) + 1}") if x in da), None) if e["refs"][0] not in hier else None
+                if neben and not im_vers(D, rufname(K[i], e, D), neben[1]):
+                    neben = None
+                if (p := neben or next(((r, r) for r in sorted(hier, key=lambda r: not im_vers(D, e["name"], r))), None) or nahe(e["refs"], da)) and im_vers(D, rufname(K[i], e, D), p[1]):
                     beleg += [r for r in dict.fromkeys((p[1], *(() if st or z or set(beleg) & set(e["refs"]) else (p[0],)))) if r not in beleg]
         if (g := [x for x in e["siblings"] if e["_uid"] in D.regel["geschwister"]]) and not re.search(r"Bruder|Schwester|Brüeder|Schwöschter", v):   # von Hand: der Vers sagt es
             wort = {"de": ("Schwester", "Bruder"), "gsw": ("Schwöschter", "Brüeder")}[s][e["gender"] == "m"]
             v += f", {wort} " + reihe([mit_von(kurzname(K[i]["name"]), K[i]["gender"], s) for i, _ in g], "und")
-        L.append(v + (f" ({marken(sorted(beleg[:3], key=lage))})" if beleg else "" if st or z or not verse else wo) + ".")
+        L.append(v + ("" if beleg and z and not st and all(f"[[{r}]]" in z for r in beleg) else f" ({marken(sorted(beleg[:3], key=lage))})" if beleg else "" if st or z or not verse else wo) + ".")
     spaeter = st and z and re.match(r"(Wie|Ob|Der Vers|In|Nach|Bei den|Die Chronik|Das Königsbuch) |\[\[|«", D.zusatz[e["_uid"]][0])   # wovon die Rede ist, steht zuerst
     if z and not spaeter:
         L.append(z if st or not wo or "[[" in z else z.removesuffix(".") + f"{wo}.")
@@ -981,18 +992,18 @@ def liste(D):
             for i, k in enumerate(L):
                 E[k]["title"] = {s: zahl[s][i] for s in zahl}
                 mal = len(L) - 2
-                E[k]["text"]["de"] += f" Der Name steht dort {['zweimal', 'dreimal'][mal]}, für verschiedene Menschen."
-                E[k]["text"]["gsw"] += f" De Name staat deet {['zweimal', 'drümal'][mal]}, für verschideni Mänsche."
+                E[k]["text"]["de"] += f" In [[{r}]] steht der Name {['zweimal', 'dreimal'][mal]}, {'wohl ' * ('umstritten' in E[k]['text']['de'])}für verschiedene Menschen."
+                E[k]["text"]["gsw"] += f" I [[{r}]] staat de Name {['zweimal', 'drümal'][mal]}, {'wohl ' * ('umstritte' in E[k]['text']['gsw'])}für verschideni Mänsche."
     doppelt = collections.defaultdict(list)
     for k, e in E.items():
         for r in e["refs"]:
-            doppelt[e["name"], r].append(k)
+            doppelt[next((o["name"] for o in e["other"] if r in o["refs"] and not aehnlich(e["name"], o["name"])), e["name"]), r].append(k)
     for (n, r), L in doppelt.items():   # zwei Gleichnamige im selben Vers: beide sagen es, einmal
         for k in L if len(L) > 1 else ():
-            if not re.search(r"andere|Der Name steht dort|steht der Name zweimal", E[k]["text"]["de"]):
-                wohl = any(x["id"] in L for y in L for x in E[y].get("maybe", [])) or any(E[y]["_rollen"].get(r) == "sippe" for y in L)
-                E[k]["text"]["de"] += f" In [[{r}]] steht der Name zweimal, {'wohl ' if wohl else ''}für verschiedene Menschen."
-                E[k]["text"]["gsw"] += f" I [[{r}]] staat de Name zweimal, {'wohl ' if wohl else ''}für verschideni Mänsche."
+            if not re.search(r"andere|steht der Name|zweimal", E[k]["text"]["de"]):
+                wohl = "umstritten" in E[k]["text"]["de"] or any(x["id"] in L for y in L for x in E[y].get("maybe", [])) or any(E[y]["_rollen"].get(r) == "sippe" for y in L)
+                E[k]["text"]["de"] += f" In [[{r}]] steht der Name {'' if n == E[k]['name'] else n + ' '}zweimal, {'wohl ' if wohl else ''}für verschiedene Menschen."
+                E[k]["text"]["gsw"] += f" I [[{r}]] staat de Name {'' if n == E[k]['name'] else n + ' '}zweimal, {'wohl ' if wohl else ''}für verschideni Mänsche."
     return E, K, fehler, unsicher, eltern, rolle
 
 
@@ -1009,15 +1020,52 @@ def zu_weit(a, b):
     return bool(x and y) and min(abs(i - j) for i in x for j in y) > 70
 
 
+# Überschriften der Listen nach dem Exil: wer Priester, Levit oder aus dem Volk ist
+STAENDE = {"Priester": "NEH.10.2-NEH.10.8,NEH.11.10-NEH.11.14,NEH.12.1-NEH.12.7,NEH.12.12-NEH.12.21,NEH.12.41,EZR.10.18-EZR.10.22,1CH.9.10-1CH.9.13",
+           "Levit": "NEH.9.5,NEH.10.9-NEH.10.13,NEH.11.15-NEH.11.19,NEH.11.22-NEH.11.23,NEH.12.8-NEH.12.9,NEH.12.24-NEH.12.26,EZR.8.18-EZR.8.19,EZR.10.23-EZR.10.24,1CH.9.14-1CH.9.34",
+           "Volk": "EZR.8.3-EZR.8.14,EZR.10.25-EZR.10.44,NEH.10.14-NEH.10.27,NEH.11.3-NEH.11.9,NEH.11.24,1CH.9.3-1CH.9.9"}
+
+
 def stand(D, r, n):
     """Priester, Leviten oder Volk, soweit die Überschrift der Liste oder der Vers es sagt"""
+    for x, S in STAENDE.items():
+        if trifft(r, S):
+            return x
+    if r == "EZR.8.2":   # «von den Nachkommen Davids: Hattusch»; die zwei anderen sind Nachkommen Aarons
+        return "Volk" if n == "Hattusch" else "Priester"
     t, i = D.text["de"].get(r, ""), D.zeile(r)
     z = D.stellen[i][3] if i is not None else ""
-    if trifft(r, "EZR.10.25-EZR.10.44,NEH.10.14-NEH.10.27,NEH.11.3-NEH.11.9"):
-        return "Volk"
-    if z.startswith("Priester") or "Liste der Priester" in z or trifft(r, "NEH.11.10-NEH.11.14,EZR.10.18-EZR.10.22") or re.search(rf"{re.escape(n)}, der Priester|[Pp]riester {re.escape(n)}", t):
+    if z.startswith("Priester") or "Liste der Priester" in z or re.search(rf"{re.escape(n)}, der Priester|[Pp]riester {re.escape(n)}", t):
         return "Priester"
-    return "Levit" if re.search("Levit|Torhüter|Sänger", z) or trifft(r, "NEH.11.15-NEH.11.19,NEH.11.22-NEH.11.22,EZR.10.23-EZR.10.24") or re.search(rf"{re.escape(n)}, der Levit", t) else ""
+    return "Levit" if re.search("Levit|Torhüter|Sänger", z) or re.search(rf"{re.escape(n)}, der Levit|Levit {re.escape(n)}", t) else ""
+
+
+def herkunft(D, r, n):
+    """Die Sippe oder der Stamm, die der Vers oder die Überschrift davor nennt: «von den Nachkommen Meraris», «von den Nachkommen von Schefatja: Sebadja»"""
+    b, c, v = r.split(".")
+    for w in range(int(v), 0, -1):
+        t = D.text["de"].get(f"{b}.{c}.{w}", "")
+        if w == int(v) and (m := re.search(rf"(?<![\wäöü]){re.escape(n)}(?![\wäöü])", t)):
+            nach = re.match(r"[^;:]*?von den Nachkommen ([A-ZÄÖÜ][\wäöüëï-]+?)s?(?:,|;|\.|$)", t[m.end():])
+            if nach:
+                return nach[1]
+            t = t[:m.start()]
+        if D.zeile(f"{b}.{c}.{w}") != D.zeile(r):
+            return ""
+        L = list(re.finditer(r"([Vv]on den )?Nachkommen (?:von )?([A-ZÄÖÜ][\wäöüëï-]+?)s?(?=([:,;.]| |$))", t))
+        if L:   # eine Überschrift steht vor einem Doppelpunkt; «Sie alle waren Nachkommen Jediaëls» schliesst ab
+            return L[-1][2] if L[-1][3] == ":" or L[-1][1] and w == int(v) else ""
+    return ""
+
+
+def getrennt(D, x, y):
+    """Warum zwei Gleichnamige nicht derselbe Mensch sind: anderer Stand, andere Sippe, oder ihre Stellen liegen zu weit auseinander; sonst ''"""
+    kopf = [[r for r in e["refs"] if e["_rollen"][r] == "kopf"] for e in (x, y)]
+    for was, f in (("Stand", stand), ("Sippe", herkunft)):
+        a, b = ({z for r in R if (z := f(D, r, e["name"]))} for e, R in zip((x, y), kopf))
+        if a and b and not a & b:
+            return f"{was}: {', '.join(sorted(a))} und {', '.join(sorted(b))}"
+    return "Zeit" if zu_weit(x, y) else ""
 
 
 def vielleicht_derselbe(D, E, K):
@@ -1034,7 +1082,7 @@ def vielleicht_derselbe(D, E, K):
         for a, b in itertools.combinations(dict.fromkeys(k for k, _ in L), 2):
             x, y = E[a], E[b]
             vater = [e["father"] and kurzname(K[e["father"][0]]["name"]) for e in (x, y)]
-            if {i for k, i in L if k == a} & {i for k, i in L if k == b} or all(vater) and vater[0] != vater[1] or frozenset((x["_uid"], y["_uid"])) in D.zwei or zu_weit(x, y):
+            if {i for k, i in L if k == a} & {i for k, i in L if k == b} or all(vater) and vater[0] != vater[1] or frozenset((x["_uid"], y["_uid"])) in D.zwei or getrennt(D, x, y):
                 continue
             if b not in [z["id"] for z in x.get("maybe", [])] and a not in [z["id"] for z in y.get("maybe", [])]:
                 x.setdefault("maybe", []).append({"id": b})
@@ -1042,11 +1090,11 @@ def vielleicht_derselbe(D, E, K):
     for k, e in E.items():
         R = [r for r in e["refs"] if e["_rollen"][r] == "kopf" and trifft(r, SPAET)]
         if R and not any(trifft(r, FRUEH) for r in e["refs"]):
-            listen[e["name"]].append((k, {".".join(r.split(".")[:2]) for r in R}, {x for r in e["refs"] if e["_rollen"][r] == "kopf" and (x := stand(D, r, e["name"]))}, e["father"] and kurzname(K[e["father"][0]]["name"])))
+            listen[e["name"]].append((k, {".".join(r.split(".")[:2]) for r in R}, e["father"] and kurzname(K[e["father"][0]]["name"])))
     for L in listen.values():
         offen = collections.defaultdict(set)
-        for (a, c1, s1, v1), (b, c2, s2, v2) in itertools.combinations(L, 2):
-            if not (c1 & c2 or s1 and s2 and not s1 & s2 or v1 and v2 and v1 != v2 or frozenset((E[a]["_uid"], E[b]["_uid"])) in D.zwei):
+        for (a, c1, v1), (b, c2, v2) in itertools.combinations(L, 2):
+            if not (c1 & c2 or v1 and v2 and v1 != v2 or frozenset((E[a]["_uid"], E[b]["_uid"])) in D.zwei or getrennt(D, E[a], E[b])):
                 offen[a].add(b)
                 offen[b].add(a)
         for a, M in offen.items():
@@ -1300,7 +1348,10 @@ def pruefe(D, E, K):
                 nah = {f"{b}.{c}.{int(v) + d}" for b, c, v in (r.split(".") for r in e["refs"]) for d in range(-4, 4)}
                 if not any(im_vers(D, n, r) for r in nah):
                     fehler.append(f"{k}: {n} steht nicht in der Nähe, und der Eintrag sagt nicht, wie {n} dort heisst: {e['text']['de']}")
-        fehler += [f"{k}: «vielleicht derselbe» wie {z['id']}, aber mehr als siebzig Jahre auseinander" for z in e.get("maybe", []) if z["id"] in E and zu_weit(e, E[z["id"]])]
+        fehler += [f"{k}: «vielleicht derselbe» wie {z['id']}, aber getrennt ({g})" for z in e.get("maybe", []) if z["id"] in E and (g := getrennt(D, e, E[z["id"]]))]
+        for s in ("de", "gsw"):
+            wort = lambda w: r"(?:der|den|dem|des|de|em|en|vom)" if re.fullmatch("der|den|dem|des|de|em|vom", w) else re.escape(w if len(w) < 4 else w.removesuffix("e")) + r"[a-zäöü]{0,2}"   # «dem Aroëriter» zitiert als «der Aroëriter»
+            fehler += [f"{k}: «{x}» steht nicht so im Text" for x in re.findall(r"Im Text: «([^»]*)»", e["text"][s]) if not any(re.search(r"(?<!\w)" + r"\W+".join(wort(w) for w in re.findall(r"[\w-]+", x)) + r"(?!\w)", D.text[s].get(r, "")) for r in e["refs"])]
     fehler += abdeckung(D, E) + gleiche_reihe(D, E, K) + nur_vater(D, E) + zeitfolge(E, D) + belegt(D, E)
 
     def ahnen(k, weg):
