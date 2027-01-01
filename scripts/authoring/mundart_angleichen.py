@@ -69,6 +69,8 @@ def auszeichnung(t):
         return f"{w}{{{m.group(2)}}} [{m.group(4)}]{{{m.group(5)}}}" if m.group(4) else f"{w}{{{m.group(2)},{m.group(5)}}}"
     t = re.sub(r"\b([Aa]|[Ii]n?|[Vv]o|[Zz]u)\{([\d,-]+)\} \[(s|eme) ([^\]]+)\]\{([\d,-]+)\}",
                lambda m: verschmilz(m) if (m.group(1).lower(), m.group(3)) in VERSCHMELZUNG else m.group(0), t)
+    t = re.sub(r"\b([Nn])o\{([\d,-]+)\} (?:nöd\{([\d,-]+)\}|\[nöd ([^\]]+)\]\{([\d,-]+)\})",
+               lambda m: f"{m[1]}onig{{{m[2]},{m[3]}}}" if m[3] else f"{m[1]}onig{{{m[2]}}} [{m[4]}]{{{m[5]}}}", t)
     teile = MARKE.split(t)
     for i, s in enumerate(teile):
         if i % 2:
@@ -83,6 +85,14 @@ def auszeichnung(t):
 def im_vers(ziel, vers):
     """Steht dieses Stück der Zuordnung als ganzes Wort im Vers?"""
     return re.search(rf"(?<!\w){re.escape(ziel)}(?!\w)", vers)
+
+
+def moeglichkeiten(alt, neu):
+    """Eine andere Möglichkeit, die nach der Angleichung gleich lauten würde wie die Übersetzung («De Liib | De Körper»), behält ihren Wortlaut."""
+    gleich = lambda a, b: re.sub(r"\W+", " ", a).strip().lower() == re.sub(r"\W+", " ", b).strip().lower()
+    if alt.get("target") and alt.get("other_options"):
+        neu["other_options"] = [a if gleich(n, neu["target"]) and not gleich(a, alt["target"]) else n for a, n in zip(alt["other_options"], neu["other_options"])]
+    return neu
 
 
 def felder(o, f, alles=False):
@@ -135,7 +145,7 @@ def zuen_em(alt, neu, eintraege):
 
 def abbildung(alt, neu):
     """Zu jeder Stelle im alten Vers die Stelle im neuen; None, wo sich nur das ganze Wort entspricht («uf» → «uuf»)."""
-    a, b = (re.findall(r"\w+|\W", t) for t in (alt, neu))
+    a, b = (re.findall(r"\b[Nn]o nöd\b|\w+|\W", t) for t in (alt, neu))   # «no nöd» → «nonig»: beide Wörter entsprechen dem einen
     wo, x, y = {}, 0, 0
     for art, i, j, k, l in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
         A, B = a[i:j], b[k:l]
@@ -162,18 +172,55 @@ def abbildung(alt, neu):
     return wo
 
 
-def nachgefuehrt(ziel, alt, neu, wo):
-    """Wortlaut eines Eintrags im neuen Vers, Teil für Teil nach der Stelle im alten; None, wenn die Stelle nicht eindeutig ist."""
+def _stellen(t, alt):
+    """Anfänge aller Stellen, an denen das Stück als ganzes Wort im Vers steht; sonst alle Fundstellen."""
+    stellen = [m.start() for m in re.finditer(re.escape(t), alt)] if t else []
+    return [s for s in stellen if not re.match(r"\w", alt[s - 1:s]) and not re.match(r"\w", alt[s + len(t):s + len(t) + 1])] or stellen
+
+
+def _form(t, s, neu, wo):
+    return neu[wo[s][0]:wo[s + len(t) - 1][1]] if wo.get(s) and wo.get(s + len(t) - 1) else None
+
+
+def _stuecke(ziel, alt):
+    return [t.strip() for t in ([ziel] if ziel in alt else ziel.split("…"))]   # «…» kann auch im Vers selbst stehen, als Lücke im Urtext (1. Chronik 25,3)
+
+
+def nachgefuehrt(ziel, alt, neu, wo, wahl=None):
+    """Wortlaut eines Eintrags im neuen Vers, Teil für Teil nach der Stelle im alten; None, wenn die Stelle nicht eindeutig ist.
+    wahl: {Teil: Stelle}, von nachbarn() bestimmt."""
     out = []
-    teile = [ziel] if ziel in alt else ziel.split("…")   # «…» kann auch im Vers selbst stehen, als Lücke im Urtext (1. Chronik 25,3)
-    for t in (t.strip() for t in teile):
-        stellen = [m.start() for m in re.finditer(re.escape(t), alt)] if t else []
-        ganz = [s for s in stellen if not re.match(r"\w", alt[s - 1:s]) and not re.match(r"\w", alt[s + len(t):s + len(t) + 1])]
-        formen = {neu[wo[s][0]:wo[s + len(t) - 1][1]] if wo.get(s) and wo.get(s + len(t) - 1) else None for s in ganz or stellen}
+    for i, t in enumerate(_stuecke(ziel, alt)):
+        formen = {_form(t, s, neu, wo) for s in ([wahl[i]] if wahl and i in wahl else _stellen(t, alt))}
         if len(formen) != 1 or None in formen:
             return None
         out.append(formen.pop())
     return " … ".join(out)
+
+
+def nachbarn(eintraege, alt, neu, wo):
+    """Steht ein Wort mehrmals im Vers («i öis … i Gott») und ändert sich nicht überall gleich, entscheidet der Urtext: Jeder Eintrag gehört zu der Stelle,
+    deren nächstes Wort dem nächstgelegenen Urtextwort zugeordnet ist. eintraege: (Eintrag, Zieltext vorher). Gibt je Eintrag {Teil: Stelle} zurück."""
+    folge = {t: i for i, t in enumerate(sorted({t for e, _ in eintraege for t in e.get("source_tokens") or []}))}
+    lage = lambda e: [folge[t] for t in e.get("source_tokens") or []]
+    teile = [(e, _stuecke(z, alt)) for e, z in eintraege if z]
+    paare = []
+    for e, T in teile:
+        for i, t in enumerate(T):
+            stellen = _stellen(t, alt)
+            if len({_form(t, s, neu, wo) for s in stellen}) < 2 or not lage(e):
+                continue
+            for s in stellen:
+                for strafe, nachbar in ((0, re.match(r"[^\w.;:!?]*(\w+)", alt[s + len(t):])), (3, re.search(r"(\w+)[^\w.;:!?]*$", alt[:s]))):
+                    for f, U in teile if nachbar else []:
+                        if f is not e and lage(f) and any((re.match if not strafe else re.search)(rf"{re.escape(nachbar[1])}\b" if not strafe else rf"\b{re.escape(nachbar[1])}$", u) for u in U):
+                            paare.append((strafe + min(abs(a - b) for a in lage(e) for b in lage(f)), id(e), i, t, s))
+    wahl, belegt = {}, set()
+    for _, e, i, t, s in sorted(paare, key=lambda p: (p[0], p[4])):
+        if i not in wahl.get(e, {}) and (t, s) not in belegt:
+            wahl.setdefault(e, {})[i] = s
+            belegt.add((t, s))
+    return wahl
 
 
 def zuordnung(alt, neu, rec):
@@ -205,7 +252,7 @@ def zuordnung(alt, neu, rec):
                         break
     for v in {e["reference"] for e in E}:   # mehrere «kei» im Vers, aber nicht alle gleich: von Hand prüfen
         formen = set(re.findall(r"\bkei[ns]?\b", neu.get(v, "").lower()))
-        if alt.get(v) != neu.get(v) and len(formen) > 1:
+        if len(formen) > 1 and re.findall(r"\bkei[ns]?\b", alt.get(v, "").lower()) != re.findall(r"\bkei[ns]?\b", neu[v].lower()):
             fehlt += [(v, f"{e['target']} ({'/'.join(sorted(formen))}?)") for e in E if e["reference"] == v and re.search(r"\bkei\b", e.get("target") or "")
                       and sum(all(im_vers(t.strip(), neu[v]) for t in re.sub(r"\b([Kk])ei\b", rf"\1{w}", e["target"]).split("…")) for w in ("ei", "ein", "eis")) > 1]
     allein = re.compile(r"(?<![\w-])([Ee])$")   # «e» und das Wort danach stehen in zwei Einträgen: «en» vor Vokal
@@ -221,11 +268,14 @@ def zuordnung(alt, neu, rec):
             offen = zuen_em(alt[v], neu[v], [(e, vorher[id(e)]) for e in E if e["reference"] == v and e.get("target")])
             fehlt += [(v, "zuen em")] * max(offen, 0)
     wo = {v: abbildung(alt[v], neu[v]) for v in {e["reference"] for e in E} if v in neu and alt.get(v) != neu[v]}
+    wahl = {}
+    for v in wo:
+        wahl |= nachbarn([(e, vorher[id(e)]) for e in E if e["reference"] == v], alt[v], neu[v], wo[v])
     fertig = set()
     for e in E:   # Regeln mit Satzbezug («usechoo», «uuf», «di Ältischte»): nach der Stelle im Vers
         v = e["reference"]
         if v in wo and vorher[id(e)] and not any(re.search(rf"\b{p} {a}\b", alt[v], re.I) and re.search(rf"\b{w}\b", neu[v], re.I) for (p, a), w in VERSCHMELZUNG.items()):
-            ziel = nachgefuehrt(vorher[id(e)], alt[v], neu[v], wo[v])
+            ziel = nachgefuehrt(vorher[id(e)], alt[v], neu[v], wo[v], wahl.get(id(e)))
             if ziel:
                 e["target"] = ziel
                 fertig.add(id(e))
@@ -256,7 +306,7 @@ def _gsw(o, drin=False):
     if isinstance(o, dict):
         if o.get("wort") and o.get("de") == o.get("gsw"):   # Begriff eines Buchs, in beiden Sprachen gleich: fester Name («Jaar», [[PSA.132.6]])
             return o
-        return {k: v if k in OHNE else _gsw(v, drin or k == "gsw" or k.endswith("_gsw")) for k, v in o.items()}
+        return moeglichkeiten(o, {k: v if k in OHNE else _gsw(v, drin or k == "gsw" or k.endswith("_gsw")) for k, v in o.items()})
     return o
 
 
@@ -340,6 +390,7 @@ def uebersetzung(f):
             e["target"] = nachgefuehrt(a["target"], v, w, abbildung(v, w)) or e["target"]
         if "bliibe" in e.get("target", "") and "bliibe" not in neu["text_by_reference"].get(e.get("reference"), "bliibe"):
             e["target"] = e["target"].replace("bliibe", "blibe")
+        moeglichkeiten(a, e)
     return f, rec, neu
 
 

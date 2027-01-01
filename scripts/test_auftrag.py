@@ -138,7 +138,7 @@ with tempfile.TemporaryDirectory() as t:
                      ("händ das ghört und händ zu ihm gseit", "händ das ghört und händ zuen em gseit"),
                      ("De Verklärig vo Jesus erklärt er am sibete Tag, sibetuusig", "De Verklärig vo Jesus erchlärt er am sibte Tag, sibetuusig"),
                      # Angleichung vom 1.1.2027 samt «Dunkelheit» (Entscheid Andi Neck 2027-01-01)
-                     ("D{1} Fiischteri{2} isch{3} fiischter{4}, e{5} Sunnefinschternis{6} bringt{7} Finschternis{8}", "D{1} Dunkelheit{2} isch{3} fiischter{4}, e{5} Sunnefinschternis{6} bringt{7} Dunkelheit{8}"),
+                     ("D{1} Fiischteri{2} isch{3} fiischter{4}, e{5} Sunnefinschternis{6} bringt{7} Finschternis{8}", "D{1} Dunkelheit{2} isch{3} dunkel{4}, e{5} Sunnefinschternis{6} bringt{7} Dunkelheit{8}"),
                      ("isch{1} us{2} em{3} Huus{4} [use]{1} [gange]{1}, [häre choo]{5}, [zrugg]{6} z{7} [gaa]{6}.", "isch{1} us{2} em{3} Huus{4} [use]{1}[gange]{1}, [härechoo]{5}, [zrugg]{6}z{7}[gaa]{6}."),
                      ("isch vor ine häre gange und da häre choo. Abe fahrt iri Pracht, vorwärts oder zrugg gaat er, uf em Wäg zrugg gaat si.", None),
                      ("Das{1} dörf{2} nöd{3} passiere{4}. Er{5} bittet{6}, [dass er]{7} dörf{8} bliibe{9}.", "Das{1} darf{2} nöd{3} passiere{4}. Er{5} bittet{6}, [dass er]{7} dörf{8} bliibe{9}."),
@@ -148,6 +148,16 @@ with tempfile.TemporaryDirectory() as t:
                      ("De{1} da{2} isch{3} mitten{4} under{5} öi{6}, din{7} ganz{8} Liib{9}, am{10} eint{11}", "Dä{1} da{2} isch{3} zmitzt{4} under{5} öi{6}, din{7} ganze{8} Liib{9}, am{10} einte{11}"),
                      ("d{1} Ältischte{2} sind{3} Lugner{4}, vo{5} jeder{6} Sünd{7}; es{8} reut{9} mich{10}, hab{11} kei{12} Angscht{13}", "di{1} Ältischte{2} sind{3} Lügner{4}, vo{5} jedere{6} Sünd{7}; es{8} röit{9} mich{10}, häb{11} kei{12} Angscht{13}"),
                      ("füürechoo, überegfaare, gsündigt, er grüezt, s Füüre, d Mitti, Unchruut", "fürechoo, überegfahre, gsündiget, er grüesst, s Füüre, d Mitti, Uchruut"),
+                     # Sieben Formen nach Entscheid Andi Neck 2027-01-01: «in» vor Fürwort und Namen mit Vokal, «i» vor mir, sich und Begleitern
+                     ("i{1} öis{2}, I{1} [ihm]{2}, i ine, i öi, i{3} [es Land]{4}, i en Mantel, i Israel, i{5} Ewigkeit{6}, i Christus, i Juda",
+                      "in{1} öis{2}, In{1} [ihm]{2}, in ine, in öi, in{3} [es Land]{4}, in en Mantel, in Israel, in{5} Ewigkeit{6}, in Christus, in Juda"),
+                     ("in{1} mir{2}, in dir, in sich, in drü Täg, in{3} sim{4} Name{5}, in däm, in aller Eil", "i{1} mir{2}, i dir, i sich, i drü Täg, i{3} sim{4} Name{5}, i däm, i aller Eil"),
+                     ("i irem Huus, i ire Auge, i ire eigene Städt, i irere Stadt, i öisem Land, i allem, i ere Stadt, in Himmel, in Tempel ine, i Jesaja 40", None),
+                     ("di Wiise wo i ire wohned, zmitzt i{1} ire{2}. De Name i Jojakim gänderet", "di Wiise wo in ire wohned, zmitzt in{1} ire{2}. De Name i Jojakim gänderet"),
+                     ("Er{1} isch{2} no{3} nöd{4} da{5}, no{6} [nöd gstorbe]{7}, No nöd, no lang nöd", "Er{1} isch{2} nonig{3,4} da{5}, nonig{6} [gstorbe]{7}, Nonig, no lang nöd"),
+                     ("De{1} Körper{2}, iri{3} Körper{4}, d Körper, Körperteil, körperlich", "De{1} Liib{2}, iri{3} Liiber{4}, d Liiber, Körperteil, körperlich"),
+                     ("im Fiischtere, verfiischteret, Verfiischterige, finschteri Wolche, es{1} isch{2} fiischter{3} worde{4}", "im Dunkle, verdunklet, Verdunklige, dunkli Wolche, es{1} isch{2} dunkel{3} worde{4}"),
+                     ("Amen{1}, [säge ich]{2} öi{3}: ich säge, säge{4} ich{5}, susch{6}, du{7} darfsch{8}, er darf", "Amen{1}, [säg ich]{2} öi{3}: ich säge, säg{4} ich{5}, suscht{6}, du{7} dörfsch{8}, er darf"),
                      ("er befilt, ich gibe, das gschiet, er findet settigs Guldigs", "er befiehlt, ich gib, das gscheht, er findt söttigs Goldigs")):
         neu = neu or alt   # None: bleibt, wie es ist
         assert mundart_angleichen.auszeichnung(alt) == neu, mundart_angleichen.auszeichnung(alt)
@@ -160,6 +170,16 @@ with tempfile.TemporaryDirectory() as t:
     fehlt = mundart_angleichen.zuordnung({"GEN.1.1": alt}, {"GEN.1.1": neu}, E)
     assert [e["target"] for e in E["alignments"]] == ["isch … gange", "use", "us em Huus", "vom Dach uus", "di Ältischte", "d"], E
     assert fehlt == [("GEN.1.1", "d (Stelle nicht eindeutig)")], fehlt
+    # Steht «i» mehrmals im Vers und ändert sich nicht überall, entscheidet das nächstgelegene Urtextwort
+    alt = "Er isch i öis und i de Wält, no nöd i eim vo öi."
+    neu = mundart_angleichen.text(alt)
+    assert neu == "Er isch in öis und i de Wält, nonig i eim vo öi.", neu
+    E = {"alignments": [{"reference": "GEN.1.1", "target": z, "source_tokens": [f"T{n}"]} for n, z in enumerate(("Er", "isch", "i", "öis", "und", "i", "de Wält", "no nöd", "i", "eim", "vo öi"))]}
+    fehlt = mundart_angleichen.zuordnung({"GEN.1.1": alt}, {"GEN.1.1": neu}, E)
+    assert [e["target"] for e in E["alignments"]] == ["Er", "isch", "in", "öis", "und", "i", "de Wält", "nonig", "i", "eim", "vo öi"] and not fehlt, (E, fehlt)
+    # Eine andere Möglichkeit, die gleich lauten würde wie der Vers, behält ihren Wortlaut
+    e = {"target": "De Liib", "other_options": ["De Körper", "de ganz Körper"]}
+    assert mundart_angleichen._gsw(e, True) == {"target": "De Liib", "other_options": ["De Körper", "de ganz Liib"]}
     v = "de Jesaja, …, de Haschabja isch mitten drin"   # «…» im Vers ist eine Lücke im Urtext, kein Sprung in der Zuordnung
     w = mundart_angleichen.text(v)
     assert mundart_angleichen.nachgefuehrt("de Jesaja, …, de Haschabja", v, w, mundart_angleichen.abbildung(v, w)) == "de Jesaja, …, de Haschabja"

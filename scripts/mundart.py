@@ -22,6 +22,7 @@ ROOT = os.environ.get("BIBLE_APP_ROOT") or os.path.dirname(os.path.dirname(os.pa
 # Abgelöste Form -> gültige Form, je mit Regel (Abschnitt in docs/ZUERITUEUETSCH.md). Kleinschreibung; Gross am
 # Satzanfang wird mitgeprüft.
 WORTLISTE = {
+    "darfsch": ("dörfsch", "Entscheid 2027-01-01"),
     # 1.3 Dehnungs-h wie im Hochdeutschen
     "fäält": ("fehlt", "1.3"), "fääle": ("fehle", "1.3"), "jaar": ("jahr", "1.3"), "jaare": ("jahre", "1.3"),
     "oore": ("ohre", "1.3"), "oor": ("ohr", "1.3"), "loon": ("lohn", "1.3"), "söön": ("söhn", "1.3"),
@@ -238,7 +239,7 @@ STAEMME_ENTSCHEID = [
 ]
 # Angleichung vom 1.1.2027
 STAEMME_2027 = [
-    (r"\b(?:Fii|Fi)n?schter(?:i|nis)\b", "Dunkelheit", "Dunkelheit (Entscheid Andi Neck 2027-01-01; «Sunnefinschternis» und das Eigenschaftswort «fiischter» bleiben)"),
+    (r"\b(?:Fii|Fi)n?schter(?:i|nis)\b", "Dunkelheit", "Dunkelheit (Entscheid Andi Neck 2027-01-01; «Sunnefinschternis» bleibt)"),
     (r"\b([Ff])üüre(?=[a-zäöü])", r"\1üre", "fürechoo, fürenäh (aber: s Füüre = Feuern)"),
     (r"([Ff])aar(?=e|t|\b)", r"\1ahr", "überegfahre, Gfahr (Dehnungs-h)"),
     (r"\bhab\b", "häb", "häb kei Angscht"),
@@ -247,7 +248,21 @@ STAEMME_2027 = [
     (r"\breue\b", "röie", "röie (das Nomen Reue bleibt)"),
     (r"\bMitte(?= (?:im?|in|under|us|dur|drii)\b)", "Zmitzt", "zmitzt (das Nomen heisst d Mitti)"),
 ]
+# Entscheid Andi Neck 2027-01-01, zweite Runde: «nonig», «Liib», «dunkel», «suscht» («in öis» und «säg ich» stehen bei den satzabhängigen Regeln)
+_FI = r"(?:iischter|inschter|inster)"
+STAEMME_SIEBEN = [
+    (r"\b([Nn])o nöd\b", r"\1onig", "nonig (noch nicht)"),
+    (r"\b([Uu]mes|[Ss])usch\b", r"\1uscht", "suscht"),
+    (rf"\b([Vv])erf{_FI}t(?=er\b|e\b|i\b)", r"\1erdunklet", "verdunklet"),
+    (rf"\b([Vv])erf{_FI}", r"\1erdunkl", "verdunklet, Verdunklig"),
+    (rf"\bf{_FI}(?=(?:s?)\b)", "dunkel", "dunkel (bei Gesicht und Blick eine andere Wendung: truurig, bös)"),
+    (rf"\bF{_FI}(?=(?:s?)\b)", "Dunkel", "dunkel"),
+    (rf"\bf{_FI}(?=(?:e|i|er|em)\b)", "dunkl", "im Dunkle, dunkli Wolche"),
+    (rf"\bF{_FI}(?=(?:e|er|em)\b)", "Dunkl", "im Dunkle, dunkli Wolche"),
+    (r"\b([Ii])n? im\b", r"\1n ihm", "in ihm"),
+]
 ABGLEICH = [
+    *((re.compile(rx), neu, "Entscheid 2027-01-01", hinweis) for rx, neu, hinweis in STAEMME_SIEBEN),
     *((re.compile(rx), neu, "Angleichung 2027-01-01", hinweis) for rx, neu, hinweis in STAEMME_2027),
     *((re.compile(rx), neu, "Vergleich 2026-12-28", hinweis) for rx, neu, hinweis in STAEMME),
     *((re.compile(rx), neu, "Entscheid 2026-12-31", hinweis) for rx, neu, hinweis in STAEMME_ENTSCHEID),
@@ -490,6 +505,37 @@ _SATZ_2027 = [
 ]
 
 
+# Entscheid Andi Neck 2027-01-01: «in» vor Fürwörtern mit Vokal (in öis, in ihm), vor en, e, es, vor Namen und vor Hauptwörtern ohne Artikel mit Vokal
+# (in Israel, in Ewigkeit); «i» vor mir, dir, sich, vor Zahlen mit Mitlaut und vor Begleitern (i irem, i allem, i ere). «in» für «in den» bleibt (in Himmel).
+# Die Namen mit Mitlaut, die Begleiter mit «in» und «in däm» sind Anwendung des Entscheids, nicht sein Wortlaut.
+_ENDE = r"(?![\w-])"
+_IN_NAMEN = ("Christus|Gott|JHWH|Jah|Jesus|Jakob|Juda|Judäa|Galiläa|Galatie|Kilikie|Kusch|Sefarad|Moab|Syrie|Makedonie|Ninive|Zion|Gilead|Basan|Benjamin|Seir|Kanaan|Babylonie|"
+             "Samarie|Samaria|Haran|Mesopotamie|Midian|Naftali|Manasse|Sodom|Pamphylie|Phönizie|Lykaonie|Pisidie|Sebulon|Dütschland|Jordanie|Chliiasie")
+_IN_ZAHL = "zwei|drü|vier|föif|sächs|sibe|nüün|zäh|zwölf|drizäh|vierzäh|füfzäh|zwänzg|driissg|vierzg|füfzg|sächzg|sibezg|nüünzg|hundert|tuusig"
+_IN_BEGLEITER = (r"allem|alli|allere?|allne|all|[mds](?:im|is|ini|ine|inere)|öisem|öisere|öisi|öise|öises|öiem|öiere|öii|öie|öies|öine|irem|irere|iri|ires|eim|einere|eini|"
+                 r"jedem|jedere|jede|jedes|däm|dere|dene")
+_IRE_BEGLEITER = rf"ire{_G}(?:(?!wie\b)[a-zäöü]{{2,}}e{_G})?[A-ZÄÖÜ]"   # «i ire Auge», «i ire eigene Auge»; als Fürwort: «wo in ire gwohnt händ»
+_IN = [
+    (re.compile(rf"(?<![\w-])([Ii])(?={_G}(?:öis|öi|ihm|ihn|ine|em|en|es|e){_ENDE})"), r"\1n", "in öis, in ihm, in es Land"),
+    (re.compile(rf"(?<![\w-])([Ii])(?={_G}ire{_ENDE})(?!{_G}{_IRE_BEGLEITER})"), r"\1n", "in ire (in ihr; als Begleiter: i ire Auge)"),
+    (re.compile(rf"(?<![\w-])([Ii])(?={_G}[AEIOUÄÖÜ][a-zäöü])"), r"\1n", "in Israel, in Ewigkeit"),
+    (re.compile(rf"(?<![\w-])([Ii])(?={_G}(?:{_IN_NAMEN}){_ENDE}(?! \d))"), r"\1n", "in Christus, in Juda"),
+    (re.compile(rf"(?<![\w-])([Ii])n(?={_G}(?:mir|dir|sich|{_IN_ZAHL}|{_IN_BEGLEITER}){_ENDE})"), r"\1", "i mir, i drü Täg, i sim Huus"),
+    (re.compile(rf"(?<![\w-])([Ii])n(?={_G}{_IRE_BEGLEITER})"), r"\1", "i ire Auge (in ihren Augen)"),
+]
+_SAEG = re.compile(rf"(?<![\w-])([Ss]äg)e(?={_G}ich\b)")
+# «Liib» statt «Körper», auch in den Gesetzestexten; Zusammensetzungen (Körperteil) und «körperlich» bleiben. Lautet «Körper» gleich wie die Einzahl, zeigt das Wort davor die Mehrzahl.
+_KOERPER = re.compile(rf"(?P<mz>(?<![\w-])(?:d|di|iri|öisi|öii|mini|dini|sini|alli){_G}(?:[a-zäöü]+e{_G})?)?(?<![\w-])Körper{_ENDE}")
+
+
+def _sieben(text):
+    """Die satzabhängigen unter den sieben Formen, die Andi Neck am 1.1.2027 entschieden hat: (Anfang, Ende, neu, Hinweis)."""
+    for rx, neu, hinweis in _IN:
+        yield from ((m.start(), m.end(), m.expand(neu), hinweis) for m in rx.finditer(text))
+    yield from ((m.start(), m.end(), m[1], "säg ich (aber: ich säge)") for m in _SAEG.finditer(text))
+    yield from ((m.end() - 6, m.end(), "Liiber" if m["mz"] else "Liib", "Liib (Körperteil und körperlich bleiben)") for m in _KOERPER.finditer(text))
+
+
 def _angleichung(text):
     """Alle Fundstellen der satzabhängigen Regeln vom 1.1.2027: (Anfang, Ende, neu, Hinweis)."""
     yield from ((a, e, neu, "Richtungswort vor dem Verb zusammen: usegange, zruggzgaa") for a, e, neu in _richtung(text))
@@ -499,7 +545,7 @@ def _angleichung(text):
 
 
 def angleichung(text):
-    for a, e, neu, _ in sorted(_angleichung(text), reverse=True):
+    for a, e, neu, _ in sorted([*_sieben(text), *_angleichung(text)], reverse=True):
         text = text[:a] + neu + text[e:]
     return text
 
@@ -574,8 +620,8 @@ def pruefe(text):
         funde.append((text[a:e + 20].strip(), "Entscheid 2026-12-31 (kein, kei, keis)", neu + " …"))
     for a, e, w, neu in _rueefe(text or ""):
         funde.append((text[a:e + 20].strip(), "Entscheid 2026-12-31 (rüefe)", neu + " … (rüefe mit Wenfall)"))
-    for a, e, neu, hinweis in _angleichung(text or ""):
-        funde.append((text[a:e], "Angleichung 2027-01-01", f"{neu} ({hinweis})"))
+    for regel, suche in (("Entscheid 2027-01-01", _sieben), ("Angleichung 2027-01-01", _angleichung)):
+        funde += ((text[a:e], regel, f"{neu} ({hinweis})") for a, e, neu, hinweis in suche(text or ""))
     for m in _ZU_IHM.finditer(text or ""):
         if text[:m.start()].strip() and not betont(text, m):   # «zu ihm» allein (Zitat eines Wortes) kann betont sein
             funde.append((m.group(0), "Entscheid 2026-12-31", "zuen em (betont: zu ihm)"))
