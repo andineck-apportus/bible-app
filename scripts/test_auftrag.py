@@ -233,7 +233,8 @@ for r11 in auftrag.NEUFASSUNG:
     assert "PROC-" in t11 and "{" not in t11.replace("{n}", ""), (r11, t11)
 assert "--ohne-mundart" in auftrag.rolle("neufassung", "OBA.1") and "strittige" in auftrag.rolle("neufassung", "OBA.1")
 import arbeitsblatt  # noqa: E402
-w11 = [arbeitsblatt.wiedergaben("OBA", {"סְפָרַד"}, x)["סְפָרַד"] for x in (False, True)]   # das Wort steht nur in Obadja
-assert w11[0]["gsw"] and not w11[1]["gsw"] and w11[0]["de"] == w11[1]["de"], w11
+w11 = [arbeitsblatt.wiedergaben("OBA", {"אֱדוֹם", "יַעֲקֹב"}, x) for x in (False, True)]   # ohne die Mundart von Obadja: weniger Mundart, gleich viel Hochdeutsch
+z11 = lambda w, s: sum(sum(x[s].values()) for x in w.values())
+assert z11(w11[0], "gsw") > z11(w11[1], "gsw") and z11(w11[0], "de") == z11(w11[1], "de") > 0, w11
 
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")
