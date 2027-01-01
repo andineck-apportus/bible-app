@@ -103,7 +103,7 @@ FINDINGS = [
  ("FIND-PHP-0010", U(1, 19, 26), "argument_structure",
   "Paulus wägt Leben und Sterben gegeneinander ab: «Denn für mich ist das Leben Christus und das Sterben Gewinn» ([[PHP.1.21]]). Er hat Lust «aufzubrechen» (ἀναλῦσαι) und «bei Christus zu sein», was «bei weitem das Bessere» wäre, hält aber das Bleiben um der Gemeinde willen für nötiger ([[PHP.1.23-PHP.1.25]]). In [[PHP.3.20-PHP.3.21]] erwartet er den Retter vom Himmel, der den Leib verwandeln wird.",
   ["PHP.1.21-PHP.1.25", "PHP.3.20-PHP.3.21"], "high", "Beobachtung am Wortlaut.",
-  "De Paulus wägt Läbe und Sterbe gägenand ab: «Für mich isch nämli s Läbe Christus und s Sterbe Gwünn» ([[PHP.1.21]]). Am liebschte würd er «ufbräche» (ἀναλῦσαι) und «bi Christus sii», und das wär «vil, vil besser»; aber wäge de Gmeind findt er s nötiger, dass er am Läbe bliibt ([[PHP.1.23-PHP.1.25]]). I [[PHP.3.20-PHP.3.21]] erwartet er de Retter vom Himmel: Dä wird de Liib verwandle.",
+  "De Paulus wägt Läbe und Sterbe gägenand ab: «Für mich isch s Läbe Christus und s Sterbe Gwünn» ([[PHP.1.21]]). Am liebschte würd er «ufbräche» (ἀναλῦσαι) und «bi Christus sii», und das wär «vil, vil besser»; aber wäge de Gmeind findt er s nötiger, dass er am Läbe bliibt ([[PHP.1.23-PHP.1.25]]). I [[PHP.3.20-PHP.3.21]] erwartet er de Retter vom Himmel: Dä wird de Liib verwandle.",
   "Beobachtig am Wortluut."),
  ("FIND-PHP-0011", U(3, 7, 11), "terminology",
   "In [[PHP.3.9]] stehen zwei Wendungen nebeneinander: Gerechtigkeit «durch πίστις Χριστοῦ» und «die Gerechtigkeit aus Gott aufgrund der πίστις». Der Genitiv «Christi» ist grammatisch mehrdeutig: «Glaube an Christus» oder «Glaube, Treue Christi». Dieselbe Wendung steht in [[GAL.2.16]] und [[ROM.3.22]].",

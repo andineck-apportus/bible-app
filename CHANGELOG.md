@@ -2,6 +2,13 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.90 — 2027-01-01 — Mundart: «Dänn» und «Aber» am Satzanfang angeglichen
+
+- **Begründendes «Dänn» am Satzanfang** (Entscheid Andi Neck 2027-01-01, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Nr. 20): 25 Stellen in Rut, Philipper, Jona, Titus, Obadja, 2. und 3. Johannes einzeln umgeformt, je nach Satz ohne Bindewort, mit `nämli` oder mit `wil`. Zum Beispiel [[JON.4.3]] «Sterbe isch für mich besser als läbe» und [[PHP.1.7]] «wil ich öi im Herz han». Wo «Dänn» für «dann» steht, bleibt es, ebenso die festgelegten Wendungen in [[OBA.1.15]] und [[OBA.1.18]].
+- **«Aber» am Satzanfang** (Nr. 21) in [[JON.2.9]], [[PHP.1.17]], [[PHP.1.28]], [[TIT.1.15]] und [[TIT.2.1]].
+- **Klarer:** [[PHP.1.29]] «Öi isch nämli gschänkt worde, dass ir nöd nur a Christus dörfed glaube, sondern au für ihn liide»; vorher konnte man ein Geschenk für Christus verstehen.
+- Zitate und Zusammenfassungen sind nachgeführt. Eine weitere Instanz hat die geänderten Verse gegengelesen; muttersprachlich ist nichts geprüft. Das Hochdeutsche bleibt gleich.
+
 ## v1.89 — 2027-01-01 — Mundart: «Dänn», «Aber» und die kleinsten Münzen
 
 - **Entscheid Andi Neck 2027-01-01** ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Nr. 20 bis 22): Begründendes «Dänn» am Satzanfang fällt weg oder wird `nämli`, «Aber» steht am Satzanfang statt nach dem Fürwort, und As, Quadrans und Lepton heissen in der Mundart `e chliini Münze`.
