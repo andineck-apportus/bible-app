@@ -2,6 +2,11 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.81 — 2027-01-01 — «Wer steht dahinter?»: Träger und Werte auf einen Blick
+
+- **Neue Seite [«Wer steht dahinter?»](https://levelbible.app/#/ueber)** (Auftrag Andi Neck 2027-01-01, nach einer Rückmeldung): Sie sagt, dass die Christliche Lebensschulung CLS in Zürich Level Bible trägt, was uns wichtig ist (nah am Urtext, feste und offene Regeln, Sprache von heute, frei für alle) und wie weit der Text geprüft ist. Links führen zu clslife.org und zu Zakkai.
+- **Auf der Startseite steht es im ersten Satz,** in den Einstellungen gibt es einen Knopf dazu. Er ersetzt «Über dieses Projekt»; der Abschnitt «Ein eigenes, freies Werk» bleibt weiter unten auf der Startseite. Festgehalten in [LESEFLUSS.md](docs/LESEFLUSS.md), Regel 70.
+
 ## v1.80 — 2027-01-01 — Wer in welchem Vers steht: Zuordnungen geprüft und berichtigt
 
 - **Zwei Verwechslungen berichtigt:** In [[MAT.27.56]], [[MAT.27.61]] und [[MAT.28.1]], [[MRK.15.40]] und [[MRK.15.47]] und [[LUK.24.10]] stand Maria, die Mutter Jesu, wo Maria, die Mutter von Jakobus und Joses, gemeint ist. Sie hat jetzt einen eigenen Eintrag. Und Boas aus Betlehem steht nicht mehr bei der Säule Boas im Tempel ([[1KI.7.21]]).
