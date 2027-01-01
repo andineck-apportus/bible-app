@@ -495,7 +495,7 @@ NOTES = [
                   "[[2TI.1.16-2TI.1.17]]), rächnet mit sim nöche Tod ([[2TI.4.6-2TI.4.8]]) und bittet de Timotheus, vor em "
                   "Winter z choo und Mantel und Schriftrolle us Troas mitzbringe ([[2TI.4.13]]; [[2TI.4.21]]). Vili "
                   "Mitarbeiter händ en verlaa ([[2TI.4.10-2TI.4.11]]; [[2TI.4.16]]). Nach alter Überliferig isch de "
-                  "Paulus under em Kaiser Nero z Rom als Märtyrer gstorbe. Wär de Brief em Paulus zueschriibt, datiert en i "
+                  "Paulus under em Kaiser Nero z Rom als Märtyrer gstorbe. Wär de Brief em Paulus zueschriibt, datiert en in "
                   "e zweiti römischi Haft um 64–67 n. Chr. Anderi gsend en wie di andere Pastoralbrief als Schrift vo me "
                   "Schüeler (um 80–110 n. Chr.), wo s Erb vom Paulus i de Form vo me Teschtamänt bewahrt. E vermittlendi "
                   "These rächnet mit ächte persönliche Notize vom Paulus, wo in en spötere Brief iigarbeitet worde sind.",

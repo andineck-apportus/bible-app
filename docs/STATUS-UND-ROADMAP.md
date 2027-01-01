@@ -19,7 +19,6 @@ Offen, zum Entscheid für Andi Neck:
 - **Acht Zweifelsfälle** mit Satzbeispielen und Zahlen: [Mundartprüfung, «Neue Zweifelsfälle für Andi»](MUNDARTPRUEFUNG-2027-01.md#neue-zweifelsfälle-für-andi), zum Beispiel `mer` oder `mir`, `dient` oder `dienet`.
 - **Gemischte Formen:** am 1.1.2027 entschieden ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Formen und Wendungen für die Neufassung»); vier Fragen bleiben offen unter «Noch nicht entschieden». Die Bücher bekommen die Formen mit ihrer Neufassung.
 - **Zwei Verse, die man falsch verstehen kann,** beim Gegenlesen aufgefallen, schon älter: [[2KI.18.32]] «Und ir läbed und sterbed nöd» (gemeint: ihr werdet leben und nicht sterben) und [[JER.51.48]] «chömed d Verwüeschter über s» (gemeint ist Babylon).
-- **Strittige Stellen in Rut und Jona:** noch nicht nachgeführt (Obadja seit v1.76); sie kommen zusammen mit der Überarbeitung des Texts. Dazu gehört [[RUT.3.15]] «er ging»: Der Entscheid sagt noch, «sie ging» sei in den Daten nicht erfasst; inzwischen liegen der UBS-Bericht (`HOTTP-RUT:00973`) und die Vulgata mit «sie ging» vor.
 
 ### Aus der Probe mit Philipper und Obadja (v1.76, 2027-01-01)
 Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Ergebnis, Vergleich und Aufwand stehen in der [Mundartprobe](MUNDARTPROBE-2027-01.md). Muttersprachlich nicht geprüft. Offen für Andi Neck:
@@ -31,6 +30,25 @@ Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Erg
   - Kernanalysen der übrigen Propheten durchsehen: Eine Ankündigung steht auch in der Zusammenfassung in der Zukunft (in Obadja stand teils die Gegenwart).
 - **Regelverstoss in drei Versen anderer Bücher:** `verdrähti`, `verdrähed`, `umdrähe` mit Dehnungs-h statt «verdrääiti» ([[DEU.32.5]]), «verdrääed» ([[PSA.56.5]]), «umdrääie» ([[DEU.23.13]]). `scripts/mundart.py` findet sie noch nicht.
 - **Hochdeutsch:** «so dass» neben «sodass» (28 : 211 im Bibeltext; «so dass» auch in [[OBA.1.9]]); רָעָה heisst in [[OBA.1.13]] «Unglück», sonst oft «Unheil».
+
+### Aus der ersten Etappe: Titus, 2. und 3. Johannes, Jona, Rut (v1.86, 2027-01-01)
+Die fünf Bücher sind auf Züritüütsch neu gefasst, die strittigen Stellen in Rut und Jona in beiden Sprachen beurteilt. Muttersprachlich und fachlich nicht geprüft. Offen für Andi Neck:
+- **Mundart, nach der Regel «die häufigere Form gilt» angewendet,** aber noch nicht einzeln im Regelwerk: `Värs` (87) statt «Vers» (33), `dergäge` (59) statt «degäge» (31), `Schueh` (20) statt «Schue» (16), `ärnscht` (14) statt «ernscht» (8), `vo de Bärge` (45) statt «vo de Bärg» (12).
+- **Mundart, noch zu entscheiden:** `zweimal` ist festgelegt, im Bestand steht sonst aber meist «sächs Mal» (25) statt «sächsmal» (5); dazu `Seelüüt` oder `Matrose` (40 : 34), `Lehrerzählig` oder `Lehrverzellig`, `missgönne` oder `vergönne`.
+- **Mundart, beim Angleichen aufgefallen:**
+  - «Fründ» oder «Fründe» in der Mehrzahl: [[OBA.1.7]] hat nach dem Entscheid «Dini Fründe», [[3JN.1.14]] «d Fründ». Im Bestand steht meist «d Fründ» (132 : 7).
+  - `däm, wo` gilt hier gleich wie `das, wo` ([[TIT.2.1]]). Ausgenommen ist die Aufzählung in [[PHP.4.8]] («was wahr isch und was …»); auch `alles, was` bleibt.
+- **«Dröschplatz»** ([[RUT.3.2]], [[RUT.3.3]], [[RUT.3.6]], [[RUT.3.14]]) ist ein Vorschlag der leitenden Sitzung; ein anderes Wort lässt sich an diesen vier Versen und 15 Stellen in Erklärtexten leicht einsetzen.
+- **Gleicher Urtext, gleicher Wortlaut in mehreren Büchern,** zuerst festzulegen:
+  - Schwurformel «So söll JHWH mit mir mache, und no meh»: in [[RUT.1.17]] jetzt nach dem Sinn. Ebenso in [[1SA.3.17]], [[1SA.14.44]], [[1SA.25.22]], [[2SA.3.9]], [[1KI.2.23]], [[1KI.19.2]], [[2KI.6.31]]?
+  - «de Maa vo nur einere Frau» in [[TIT.1.6]], [[1TI.3.2]] und [[1TI.3.12]]; «die Ziit» ([[TIT.2.12]]) oder «Wältziit» ([[1TI.6.17]], [[2TI.4.10]]).
+  - «persönlich» für στόμα πρὸς στόμα ([[2JN.1.12]], [[3JN.1.14]]); «Min Liebe» für ἀγαπητέ.
+- **Hochdeutsch, gemeldet und nicht geändert:**
+  - Erklärtexte, die den Lesetext nicht wörtlich zitieren, vor allem in `johannesbriefe_study.py` («wandeln», «Tinte und Schreibrohr», «Brüder»), `jona_study.py` («drei Tagesreisen», «Kalach») und `ruth_study.py`.
+  - [[TIT.3.5]]: Die Zusammenfassung sagt «das Bad der Wiedergeburt und die Erneuerung», der Lesetext «und der Erneuerung». [[2JN.1.7]]: Der Buchhintergrund sagt «im Fleisch gekommen ist», der Lesetext «kommt».
+  - Befund 13 zu Rut beschreibt [[RUT.4.5]] noch als «mit dem Feld auch Rut übernehmen».
+  - Jona weicht in festen Formeln von anderen Propheten ab: [[JON.1.1]] «es erging das Wort» gegen «kam» ([[HAG.1.1]], [[ZEC.1.1]]), [[JON.3.9]] «Wer weiss, ob» gegen [[JOL.2.14]].
+
 
 ## Vorbereitung der ganzen Bibel (v1.13, 2026-12-27)
 Übersetzt ist die ganze Bibel, alle 66 Bücher in Hochdeutsch und Züritüütsch, 31 086 Verse in 4284 Abschnitten (nach dem ersten Bestand: 3. Mose, v1.25, 4. Mose, v1.26, Apostelgeschichte, v1.27, und 2. Mose, v1.28; dazu 1. und 2. Petrus, Judas und Offenbarung, v1.29; Römer, 1. und 2. Korinther, v1.30; Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus, v1.31; 1. Mose, v1.23 und v1.40; 5. Mose, v1.41; Josua und Richter, v1.43; 2. Samuel, v1.44; 1. Samuel, v1.45; 2. Könige, v1.46; 1. Könige, v1.47; Nehemia, Ester und Hiob, v1.48; 1. Chronik, v1.53; 2. Chronik und Esra, v1.56; Psalmen, v1.57; Sprüche, Prediger und Hohelied, v1.58; Daniel, Hosea und Joel, v1.63; Jesaja, v1.64; Hesekiel, v1.65; Jeremia, v1.61 und v1.66; Amos, v1.68; Klagelieder, v1.69; Micha, Nahum, Habakuk, Zefanja, Haggai, Sacharja und Maleachi, v1.70). Die übrigen 16 Verse der KJV-Zählung stehen nicht im Grundtext, aus dem wir übersetzen: [[NEH.7.68]] fehlt im hebräischen Text, 15 Verse wie [[MRK.9.44]] und [[ACT.8.37]] im SBLGNT. Entwurf, von weiteren Instanzen gegengelesen; fachlich und muttersprachlich nicht geprüft. Als Nächstes: Vertiefung (Hintergrund, Deutungen, Weiterdenken) für die Bücher, die sie noch nicht haben, und die Folgearbeiten unten.

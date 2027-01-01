@@ -13,8 +13,8 @@
   "target_translation": "TRANS-JON-002-001-010-GSW-ZH-WORKING",
   "coverage": "complete",
   "coverage_de": "Jedes der 152 Morphem-Tokens ist genau einer Zuordnung zugewiesen.",
-  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/jona_text.py).",
-  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-14 auf Wunsch von Andi Neck; am 2026-11-21 neu übersetzt (KI-Entwurf, Claude) aus dem hebräischen Text (WLC) nach docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt). Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
+  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/buch_text.py).",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-14 auf Wunsch von Andi Neck; am 2027-01-01 neu gefasst (KI-Entwurf, Claude), Lesefluss zuerst, aus dem hebräischen Text nach docs/ZUERITUEUETSCH.md. Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
   "knowledge": {
     "asserted_at": "2026-10-14",
     "supersedes": null
@@ -26,7 +26,7 @@
         "TOK-WLC-JON-002-001-001"
       ],
       "source": "וַ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -50,74 +50,42 @@
     {
       "reference": "JON.2.1",
       "source_tokens": [
-        "TOK-WLC-JON-002-001-004"
-      ],
-      "source": "אֶל",
-      "target": "zu",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.1",
-      "source_tokens": [
+        "TOK-WLC-JON-002-001-004",
         "TOK-WLC-JON-002-001-005"
       ],
-      "source": "יְהוָ֖ה",
-      "target": "JHWH",
-      "kind": "lexical"
+      "source": "אֶל יְהוָ֖ה",
+      "target": "zu JHWH",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.1",
       "source_tokens": [
-        "TOK-WLC-JON-002-001-006"
-      ],
-      "source": "אֱלֹהָ֑י",
-      "target": "Gott",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.1",
-      "source_tokens": [
+        "TOK-WLC-JON-002-001-006",
         "TOK-WLC-JON-002-001-007"
       ],
-      "source": "ו",
-      "target": "sim",
-      "kind": "lexical"
+      "source": "אֱלֹהָ֑י ו",
+      "target": "zu sim Gott",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.1",
       "source_tokens": [
-        "TOK-WLC-JON-002-001-008"
-      ],
-      "source": "מִ",
-      "target": "us",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.1",
-      "source_tokens": [
+        "TOK-WLC-JON-002-001-008",
         "TOK-WLC-JON-002-001-009"
       ],
-      "source": "מְּעֵ֖י",
-      "target": "em Buuch",
-      "kind": "lexical"
+      "source": "מִ מְּעֵ֖י",
+      "target": "us em Buuch",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.1",
       "source_tokens": [
-        "TOK-WLC-JON-002-001-010"
-      ],
-      "source": "הַ",
-      "target": "vom",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.1",
-      "source_tokens": [
+        "TOK-WLC-JON-002-001-010",
         "TOK-WLC-JON-002-001-011"
       ],
-      "source": "דָּגָֽה",
-      "target": "Fisch",
-      "kind": "lexical"
+      "source": "הַ דָּגָֽה",
+      "target": "vom Fisch",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.2",
@@ -125,8 +93,9 @@
         "TOK-WLC-JON-002-002-001"
       ],
       "source": "וַ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "JON.2.2",
@@ -134,7 +103,7 @@
         "TOK-WLC-JON-002-002-002"
       ],
       "source": "יֹּ֗אמֶר",
-      "target": "er hät gseit",
+      "target": "Er hät gseit",
       "kind": "lexical"
     },
     {
@@ -143,54 +112,30 @@
         "TOK-WLC-JON-002-002-003"
       ],
       "source": "קָ֠רָאתִי",
-      "target": "Ich han … grüeft",
+      "target": "han ich … grüeft",
       "kind": "lexical"
     },
     {
       "reference": "JON.2.2",
       "source_tokens": [
-        "TOK-WLC-JON-002-002-004"
-      ],
-      "source": "מִ",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.2",
-      "source_tokens": [
-        "TOK-WLC-JON-002-002-005"
-      ],
-      "source": "צָּ֥רָה",
-      "target": "Not",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.2",
-      "source_tokens": [
+        "TOK-WLC-JON-002-002-004",
+        "TOK-WLC-JON-002-002-005",
         "TOK-WLC-JON-002-002-006",
         "TOK-WLC-JON-002-002-007"
       ],
-      "source": "לִ֛ י",
-      "target": "minere",
+      "source": "מִ צָּ֥רָה לִ֛ י",
+      "target": "I minere Not",
       "kind": "phrase"
     },
     {
       "reference": "JON.2.2",
       "source_tokens": [
-        "TOK-WLC-JON-002-002-008"
-      ],
-      "source": "אֶל",
-      "target": "zu",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.2",
-      "source_tokens": [
+        "TOK-WLC-JON-002-002-008",
         "TOK-WLC-JON-002-002-009"
       ],
-      "source": "יְהוָ֖ה",
-      "target": "JHWH",
-      "kind": "lexical"
+      "source": "אֶל יְהוָ֖ה",
+      "target": "zu JHWH",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.2",
@@ -204,38 +149,22 @@
     {
       "reference": "JON.2.2",
       "source_tokens": [
-        "TOK-WLC-JON-002-002-011"
-      ],
-      "source": "יַּעֲנֵ֑",
-      "target": "er hät … gantwortet",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.2",
-      "source_tokens": [
+        "TOK-WLC-JON-002-002-011",
         "TOK-WLC-JON-002-002-012"
       ],
-      "source": "נִי",
-      "target": "mir",
-      "kind": "lexical"
+      "source": "יַּעֲנֵ֑ נִי",
+      "target": "er hät mir Antwort gää",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.2",
       "source_tokens": [
-        "TOK-WLC-JON-002-002-013"
-      ],
-      "source": "מִ",
-      "target": "Us",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.2",
-      "source_tokens": [
+        "TOK-WLC-JON-002-002-013",
         "TOK-WLC-JON-002-002-014"
       ],
-      "source": "בֶּ֧טֶן",
-      "target": "em Buuch",
-      "kind": "lexical"
+      "source": "מִ בֶּ֧טֶן",
+      "target": "Us em Buuch",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.2",
@@ -267,20 +196,12 @@
     {
       "reference": "JON.2.2",
       "source_tokens": [
-        "TOK-WLC-JON-002-002-018"
-      ],
-      "source": "קוֹלִֽ",
-      "target": "Stimm",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.2",
-      "source_tokens": [
+        "TOK-WLC-JON-002-002-018",
         "TOK-WLC-JON-002-002-019"
       ],
-      "source": "י",
-      "target": "mini",
-      "kind": "lexical"
+      "source": "קוֹלִֽ י",
+      "target": "mini Stimm",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.3",
@@ -288,8 +209,9 @@
         "TOK-WLC-JON-002-003-001"
       ],
       "source": "וַ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "JON.2.3",
@@ -297,7 +219,7 @@
         "TOK-WLC-JON-002-003-002"
       ],
       "source": "תַּשְׁלִיכֵ֤",
-      "target": "du häsch … gworfe",
+      "target": "Du häsch … gworfe",
       "kind": "lexical"
     },
     {
@@ -321,20 +243,12 @@
     {
       "reference": "JON.2.3",
       "source_tokens": [
-        "TOK-WLC-JON-002-003-005"
-      ],
-      "source": "בִּ",
-      "target": "zmitzt is",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.3",
-      "source_tokens": [
+        "TOK-WLC-JON-002-003-005",
         "TOK-WLC-JON-002-003-006"
       ],
-      "source": "לְבַ֣ב",
-      "target": "Herz",
-      "kind": "lexical"
+      "source": "בִּ לְבַ֣ב",
+      "target": "is Herz",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.3",
@@ -387,7 +301,7 @@
         "TOK-WLC-JON-002-003-012"
       ],
       "source": "כָּל",
-      "target": "all",
+      "target": "All",
       "kind": "lexical"
     },
     {
@@ -438,20 +352,12 @@
     {
       "reference": "JON.2.3",
       "source_tokens": [
-        "TOK-WLC-JON-002-003-018"
-      ],
-      "source": "עָלַ֥",
-      "target": "über",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.3",
-      "source_tokens": [
+        "TOK-WLC-JON-002-003-018",
         "TOK-WLC-JON-002-003-019"
       ],
-      "source": "י",
-      "target": "mich",
-      "kind": "lexical"
+      "source": "עָלַ֥ י",
+      "target": "über mich",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.3",
@@ -505,26 +411,18 @@
         "TOK-WLC-JON-002-004-006"
       ],
       "source": "מִ נֶּ֣גֶד",
-      "target": "wäg",
+      "target": "wäg vo",
       "kind": "phrase"
     },
     {
       "reference": "JON.2.4",
       "source_tokens": [
-        "TOK-WLC-JON-002-004-007"
-      ],
-      "source": "עֵינֶ֑י",
-      "target": "Auge",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.4",
-      "source_tokens": [
+        "TOK-WLC-JON-002-004-007",
         "TOK-WLC-JON-002-004-008"
       ],
-      "source": "ךָ",
-      "target": "vo dine",
-      "kind": "lexical"
+      "source": "עֵינֶ֑י ךָ",
+      "target": "dine Auge",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.4",
@@ -532,7 +430,7 @@
         "TOK-WLC-JON-002-004-009"
       ],
       "source": "אַ֚ךְ",
-      "target": "Doch",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -541,7 +439,7 @@
         "TOK-WLC-JON-002-004-010"
       ],
       "source": "אוֹסִ֣יף",
-      "target": "ich … wider",
+      "target": "ich wird wider",
       "kind": "lexical"
     },
     {
@@ -551,7 +449,7 @@
         "TOK-WLC-JON-002-004-012"
       ],
       "source": "לְ הַבִּ֔יט",
-      "target": "luege",
+      "target": "ufeluege",
       "kind": "phrase"
     },
     {
@@ -596,7 +494,7 @@
         "TOK-WLC-JON-002-005-001"
       ],
       "source": "אֲפָפ֤וּ",
-      "target": "hät … umschlosse",
+      "target": "isch … gstande",
       "kind": "lexical"
     },
     {
@@ -605,7 +503,7 @@
         "TOK-WLC-JON-002-005-002"
       ],
       "source": "נִי",
-      "target": "mich",
+      "target": "mir",
       "kind": "lexical"
     },
     {
@@ -620,20 +518,12 @@
     {
       "reference": "JON.2.5",
       "source_tokens": [
-        "TOK-WLC-JON-002-005-004"
-      ],
-      "source": "עַד",
-      "target": "bis an",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.5",
-      "source_tokens": [
+        "TOK-WLC-JON-002-005-004",
         "TOK-WLC-JON-002-005-005"
       ],
-      "source": "נֶ֔פֶשׁ",
-      "target": "Hals",
-      "kind": "lexical"
+      "source": "עַד נֶ֔פֶשׁ",
+      "target": "bis zum Hals",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.5",
@@ -641,7 +531,7 @@
         "TOK-WLC-JON-002-005-006"
       ],
       "source": "תְּה֖וֹם",
-      "target": "d Urflut",
+      "target": "d Urfluet",
       "kind": "lexical"
     },
     {
@@ -677,35 +567,19 @@
         "TOK-WLC-JON-002-005-010"
       ],
       "source": "חָב֥וּשׁ",
-      "target": "isch … gwicklet gsii",
+      "target": "hät sich … gwicklet",
       "kind": "lexical"
     },
     {
       "reference": "JON.2.5",
       "source_tokens": [
-        "TOK-WLC-JON-002-005-011"
-      ],
-      "source": "לְ",
-      "target": "um",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.5",
-      "source_tokens": [
-        "TOK-WLC-JON-002-005-012"
-      ],
-      "source": "רֹאשִֽׁ",
-      "target": "Chopf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.5",
-      "source_tokens": [
+        "TOK-WLC-JON-002-005-011",
+        "TOK-WLC-JON-002-005-012",
         "TOK-WLC-JON-002-005-013"
       ],
-      "source": "י",
-      "target": "min",
-      "kind": "lexical"
+      "source": "לְ רֹאשִֽׁ י",
+      "target": "um min Chopf",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.6",
@@ -731,7 +605,7 @@
         "TOK-WLC-JON-002-006-003"
       ],
       "source": "הָרִים֙",
-      "target": "vo de Bärg",
+      "target": "vo de Bärge",
       "kind": "lexical"
     },
     {
@@ -740,26 +614,18 @@
         "TOK-WLC-JON-002-006-004"
       ],
       "source": "יָרַ֔דְתִּי",
-      "target": "bin ich abechoo",
+      "target": "bin ich abegstige",
       "kind": "lexical"
     },
     {
       "reference": "JON.2.6",
       "source_tokens": [
-        "TOK-WLC-JON-002-006-005"
-      ],
-      "source": "הָ",
-      "target": "d",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.6",
-      "source_tokens": [
+        "TOK-WLC-JON-002-006-005",
         "TOK-WLC-JON-002-006-006"
       ],
-      "source": "אָ֛רֶץ",
-      "target": "Erde",
-      "kind": "lexical"
+      "source": "הָ אָ֛רֶץ",
+      "target": "D Erde",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.6",
@@ -767,7 +633,7 @@
         "TOK-WLC-JON-002-006-007"
       ],
       "source": "בְּרִחֶ֥י",
-      "target": "Riegel",
+      "target": "Rigel",
       "kind": "lexical"
     },
     {
@@ -782,38 +648,22 @@
     {
       "reference": "JON.2.6",
       "source_tokens": [
-        "TOK-WLC-JON-002-006-009"
-      ],
-      "source": "בַעֲדִ֖",
-      "target": "händ sich hinder … gschlosse",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.6",
-      "source_tokens": [
+        "TOK-WLC-JON-002-006-009",
         "TOK-WLC-JON-002-006-010"
       ],
-      "source": "י",
-      "target": "mir",
-      "kind": "lexical"
+      "source": "בַעֲדִ֖ י",
+      "target": "hinder mir zuegschobe",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.6",
       "source_tokens": [
-        "TOK-WLC-JON-002-006-011"
-      ],
-      "source": "לְ",
-      "target": "für",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.6",
-      "source_tokens": [
+        "TOK-WLC-JON-002-006-011",
         "TOK-WLC-JON-002-006-012"
       ],
-      "source": "עוֹלָ֑ם",
-      "target": "immer",
-      "kind": "lexical"
+      "source": "לְ עוֹלָ֑ם",
+      "target": "für immer",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.6",
@@ -821,7 +671,7 @@
         "TOK-WLC-JON-002-006-013"
       ],
       "source": "וַ",
-      "target": "Da",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -830,44 +680,28 @@
         "TOK-WLC-JON-002-006-014"
       ],
       "source": "תַּ֧עַל",
-      "target": "häsch du … ufegholt",
+      "target": "du häsch … ufegholt",
       "kind": "lexical"
     },
     {
       "reference": "JON.2.6",
       "source_tokens": [
-        "TOK-WLC-JON-002-006-015"
-      ],
-      "source": "מִ",
-      "target": "us",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.6",
-      "source_tokens": [
+        "TOK-WLC-JON-002-006-015",
         "TOK-WLC-JON-002-006-016"
       ],
-      "source": "שַּׁ֛חַת",
-      "target": "de Grueb",
-      "kind": "lexical"
+      "source": "מִ שַּׁ֛חַת",
+      "target": "us de Gruebe",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.6",
       "source_tokens": [
-        "TOK-WLC-JON-002-006-017"
-      ],
-      "source": "חַיַּ֖",
-      "target": "Läbe",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.6",
-      "source_tokens": [
+        "TOK-WLC-JON-002-006-017",
         "TOK-WLC-JON-002-006-018"
       ],
-      "source": "י",
-      "target": "mis",
-      "kind": "lexical"
+      "source": "חַיַּ֖ י",
+      "target": "mis Läbe",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.6",
@@ -881,20 +715,12 @@
     {
       "reference": "JON.2.6",
       "source_tokens": [
-        "TOK-WLC-JON-002-006-020"
-      ],
-      "source": "אֱלֹהָֽ",
-      "target": "Gott",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.6",
-      "source_tokens": [
+        "TOK-WLC-JON-002-006-020",
         "TOK-WLC-JON-002-006-021"
       ],
-      "source": "י",
-      "target": "min",
-      "kind": "lexical"
+      "source": "אֱלֹהָֽ י",
+      "target": "min Gott",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.7",
@@ -911,44 +737,28 @@
         "TOK-WLC-JON-002-007-002"
       ],
       "source": "הִתְעַטֵּ֤ף",
-      "target": "schwach worde isch",
+      "target": "verzagt isch",
       "kind": "lexical"
     },
     {
       "reference": "JON.2.7",
       "source_tokens": [
-        "TOK-WLC-JON-002-007-003"
-      ],
-      "source": "עָלַ",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.7",
-      "source_tokens": [
+        "TOK-WLC-JON-002-007-003",
         "TOK-WLC-JON-002-007-004"
       ],
-      "source": "י֙",
-      "target": "mir",
-      "kind": "lexical"
+      "source": "עָלַ י֙",
+      "target": "i mir",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.7",
       "source_tokens": [
-        "TOK-WLC-JON-002-007-005"
-      ],
-      "source": "נַפְשִׁ֔",
-      "target": "Seel",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.7",
-      "source_tokens": [
+        "TOK-WLC-JON-002-007-005",
         "TOK-WLC-JON-002-007-006"
       ],
-      "source": "י",
-      "target": "mini",
-      "kind": "lexical"
+      "source": "נַפְשִׁ֔ י",
+      "target": "mini Seel",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.7",
@@ -958,7 +768,7 @@
       "source": "אֶת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "JON.2.7",
@@ -966,7 +776,7 @@
         "TOK-WLC-JON-002-007-008"
       ],
       "source": "יְהוָ֖ה",
-      "target": "JHWH",
+      "target": "a JHWH",
       "kind": "lexical"
     },
     {
@@ -975,7 +785,7 @@
         "TOK-WLC-JON-002-007-009"
       ],
       "source": "זָכָ֑רְתִּי",
-      "target": "han ich a … dänkt",
+      "target": "han ich … dänkt",
       "kind": "lexical"
     },
     {
@@ -999,47 +809,32 @@
     {
       "reference": "JON.2.7",
       "source_tokens": [
-        "TOK-WLC-JON-002-007-012"
-      ],
-      "source": "אֵלֶ֨י",
-      "target": "zu",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.7",
-      "source_tokens": [
+        "TOK-WLC-JON-002-007-012",
         "TOK-WLC-JON-002-007-013"
       ],
-      "source": "ךָ֙",
-      "target": "dir",
-      "kind": "lexical"
+      "source": "אֵלֶ֨י ךָ֙",
+      "target": "zu dir",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.7",
       "source_tokens": [
-        "TOK-WLC-JON-002-007-014"
-      ],
-      "source": "תְּפִלָּתִ֔",
-      "target": "Gebät",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.7",
-      "source_tokens": [
+        "TOK-WLC-JON-002-007-014",
         "TOK-WLC-JON-002-007-015"
       ],
-      "source": "י",
-      "target": "mis",
-      "kind": "lexical"
+      "source": "תְּפִלָּתִ֔ י",
+      "target": "mis Gebät",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.7",
       "source_tokens": [
-        "TOK-WLC-JON-002-007-016"
+        "TOK-WLC-JON-002-007-016",
+        "TOK-WLC-JON-002-007-019"
       ],
-      "source": "אֶל",
-      "target": "i",
-      "kind": "lexical"
+      "source": "אֶל ךָ",
+      "target": "i din",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.7",
@@ -1060,21 +855,12 @@
       "kind": "lexical"
     },
     {
-      "reference": "JON.2.7",
-      "source_tokens": [
-        "TOK-WLC-JON-002-007-019"
-      ],
-      "source": "ךָ",
-      "target": "din",
-      "kind": "lexical"
-    },
-    {
       "reference": "JON.2.8",
       "source_tokens": [
         "TOK-WLC-JON-002-008-001"
       ],
       "source": "מְשַׁמְּרִ֖ים",
-      "target": "Die, wo sich a … halted",
+      "target": "Die, wo sich … halted",
       "kind": "lexical"
     },
     {
@@ -1092,26 +878,18 @@
         "TOK-WLC-JON-002-008-003"
       ],
       "source": "שָׁ֑וְא",
-      "target": "nüütigi",
+      "target": "a nüütigi",
       "kind": "lexical"
     },
     {
       "reference": "JON.2.8",
       "source_tokens": [
-        "TOK-WLC-JON-002-008-004"
-      ],
-      "source": "חַסְדָּ֖",
-      "target": "Tröii",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.8",
-      "source_tokens": [
+        "TOK-WLC-JON-002-008-004",
         "TOK-WLC-JON-002-008-005"
       ],
-      "source": "ם",
-      "target": "iri",
-      "kind": "lexical"
+      "source": "חַסְדָּ֖ ם",
+      "target": "iri Tröii",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.8",
@@ -1119,7 +897,7 @@
         "TOK-WLC-JON-002-008-006"
       ],
       "source": "יַעֲזֹֽבוּ",
-      "target": "verlönd",
+      "target": "gänd … uuf",
       "kind": "lexical"
     },
     {
@@ -1143,29 +921,13 @@
     {
       "reference": "JON.2.9",
       "source_tokens": [
-        "TOK-WLC-JON-002-009-003"
-      ],
-      "source": "בְּ",
-      "target": "mit",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.9",
-      "source_tokens": [
-        "TOK-WLC-JON-002-009-004"
-      ],
-      "source": "ק֤וֹל",
-      "target": "lutem",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.9",
-      "source_tokens": [
+        "TOK-WLC-JON-002-009-003",
+        "TOK-WLC-JON-002-009-004",
         "TOK-WLC-JON-002-009-005"
       ],
-      "source": "תּוֹדָה֙",
-      "target": "Dank",
-      "kind": "lexical"
+      "source": "בְּ ק֤וֹל תּוֹדָה֙",
+      "target": "mit luutem Dank",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.9",
@@ -1173,7 +935,7 @@
         "TOK-WLC-JON-002-009-006"
       ],
       "source": "אֶזְבְּחָה",
-      "target": "wott … opfere",
+      "target": "wott … es Opfer darbringe",
       "kind": "lexical"
     },
     {
@@ -1189,20 +951,12 @@
     {
       "reference": "JON.2.9",
       "source_tokens": [
-        "TOK-WLC-JON-002-009-009"
-      ],
-      "source": "אֲשֶׁ֥ר",
-      "target": "was",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.9",
-      "source_tokens": [
+        "TOK-WLC-JON-002-009-009",
         "TOK-WLC-JON-002-009-010"
       ],
-      "source": "נָדַ֖רְתִּי",
-      "target": "ich versproche han",
-      "kind": "lexical"
+      "source": "אֲשֶׁ֥ר נָדַ֖רְתִּי",
+      "target": "S Gelübd, wo ich abgleit han",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.9",
@@ -1210,7 +964,7 @@
         "TOK-WLC-JON-002-009-011"
       ],
       "source": "אֲשַׁלֵּ֑מָה",
-      "target": "das erfülle ich",
+      "target": "wott ich erfülle",
       "kind": "lexical"
     },
     {
@@ -1226,20 +980,12 @@
     {
       "reference": "JON.2.9",
       "source_tokens": [
-        "TOK-WLC-JON-002-009-014"
-      ],
-      "source": "לַ",
-      "target": "ghört",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.9",
-      "source_tokens": [
+        "TOK-WLC-JON-002-009-014",
         "TOK-WLC-JON-002-009-015"
       ],
-      "source": "יהוָֽה",
-      "target": "JHWH",
-      "kind": "lexical"
+      "source": "לַ יהוָֽה",
+      "target": "ghört JHWH",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.10",
@@ -1271,20 +1017,12 @@
     {
       "reference": "JON.2.10",
       "source_tokens": [
-        "TOK-WLC-JON-002-010-004"
-      ],
-      "source": "לַ",
-      "target": "zum",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JON.2.10",
-      "source_tokens": [
+        "TOK-WLC-JON-002-010-004",
         "TOK-WLC-JON-002-010-005"
       ],
-      "source": "דָּ֑ג",
-      "target": "Fisch",
-      "kind": "lexical"
+      "source": "לַ דָּ֑ג",
+      "target": "zum Fisch",
+      "kind": "phrase"
     },
     {
       "reference": "JON.2.10",
@@ -1312,7 +1050,7 @@
       "source": "אֶת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "JON.2.10",
@@ -1327,27 +1065,28 @@
       "reference": "JON.2.10",
       "source_tokens": [
         "TOK-WLC-JON-002-010-010",
-        "TOK-WLC-JON-002-010-011"
-      ],
-      "source": "אֶל הַ",
-      "target": "as",
-      "kind": "phrase"
-    },
-    {
-      "reference": "JON.2.10",
-      "source_tokens": [
+        "TOK-WLC-JON-002-010-011",
         "TOK-WLC-JON-002-010-012"
       ],
-      "source": "יַּבָּשָֽׁה",
-      "target": "troche Land",
-      "kind": "lexical"
+      "source": "אֶל הַ יַּבָּשָֽׁה",
+      "target": "uf s Trochene",
+      "kind": "phrase"
     }
   ],
   "version": {
-    "date": "2026-12-28",
-    "process": null,
-    "sources": null,
-    "change_de": "Mundartformen «deet», «bin ich», «chan ich» und «morn» nach dem Vergleich mit echten Züritüütsch-Texten (Entscheid Andi Neck; docs/ZUERITUEUETSCH.md)"
+    "date": "2027-01-01",
+    "process": [
+      "PROC-UEBERSETZUNG@1.5",
+      "PROC-MUNDART@3.0"
+    ],
+    "sources": [
+      "SRC-MACULA-HEBREW",
+      "SRC-SWETE",
+      "SRC-UBS-HOTTP",
+      "SRC-VULGATA-CLEMENTINA",
+      "SRC-WLC"
+    ],
+    "change_de": "Nach der Regel «Lesefluss zuerst» (docs/ZUERITUEUETSCH.md, Abschnitt 4) neu aus dem Urtext gefasst, drei strittige Stellen nach dem UBS-Bericht beurteilt; von einer weiteren Instanz nur gelesen und dann Vers für Vers mit dem Urtext verglichen"
   },
   "revision_log": [
     {
