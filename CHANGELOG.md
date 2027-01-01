@@ -2,12 +2,24 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
-## v1.81 — 2027-01-01 — Mundart neu fassen: Matthäus in der gemeinsamen Ablage
+## v1.83 — 2027-01-01 — Mundart neu fassen: Matthäus in der gemeinsamen Ablage
 
 - **Matthäus liegt jetzt in `texte_daten/`,** als Vorbereitung für die neue Mundartfassung. Am Bibeltext ändert sich nichts: Lesetext, Wortzuordnung, Entscheide, Lesarten und IDs aller 1068 Verse sind in beiden Sprachen nachgewiesen Zeichen für Zeichen gleich. Die 16 alten Textwerkzeuge (`matthaeus_text_*`) sind stillgelegt.
 - **Kapitel in mehreren Datensätzen:** Matthäus 6, Markus 3 und Lukas 11 sind in Teilen veröffentlicht. `buch_text.py` und `ueberfuehren.py` können das jetzt, und alle IDs bleiben ([UEBERSETZEN.md](docs/UEBERSETZEN.md), «Frühe Bücher überführen»).
 - **Nachweis mit Trockenlauf:** `ueberfuehren.py` zeigt jedes Feld, das sich beim ersten Schreiben in `data/` ändern würde. Dabei fiel auf, dass `buch_text.py` Lesarten über zwei Verse ([[MAT.1.7-MAT.1.8]], [[MAT.16.2-MAT.16.3]]) aus der Liste der befolgten gestrichen hätte; das ist behoben.
 - **Markus und Lukas** sind nur probeweise geprüft: Das Hochdeutsche besteht ganz. In [[MRK.8.17]], [[LUK.19.30]] und [[LUK.24.41]] hängen in der Mundart zwei griechische Wörter am selben Wort; das wird mit der Neufassung berichtigt.
+
+## v1.82 — 2027-01-01 — «Wer steht dahinter?»: Träger und Werte auf einen Blick
+
+- **Neue Seite [«Wer steht dahinter?»](https://levelbible.app/#/ueber)** (Auftrag Andi Neck 2027-01-01, nach einer Rückmeldung): Sie sagt, dass die Christliche Lebensschulung CLS in Zürich Level Bible trägt, was uns wichtig ist (nah am Urtext, feste und offene Regeln, Sprache von heute, frei für alle) und wie weit der Text geprüft ist. Links führen zu clslife.org und zu Zakkai.
+- **Auf der Startseite steht es im ersten Satz,** in den Einstellungen gibt es einen Knopf dazu. Er ersetzt «Über dieses Projekt»; der Abschnitt «Ein eigenes, freies Werk» bleibt weiter unten auf der Startseite. Festgehalten in [LESEFLUSS.md](docs/LESEFLUSS.md), Regel 70.
+
+## v1.81 — 2027-01-01 — Mundart neu fassen: Arbeitsregeln und fünf Bücher in der gemeinsamen Ablage
+
+- **Fünf Arbeitsregeln** zu «Lesefluss zuerst» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4), aus der Probe mit Philipper und Obadja: Anrede bleibt beim «du», ein Zweck wird nicht als Tat erzählt, ein offener Genitiv bleibt offen, ein überleitendes δέ darf wegfallen, «Spruch vo JHWH» darf an eine Satzteilgrenze rücken. Festlegung der leitenden Sitzung, bis Andi Neck anders entscheidet.
+- **Zusammenfassungen in Mundart** dürfen bis drei Sätze mehr haben als im Hochdeutschen (bisher einen), weil die Mundart lange Sätze teilt.
+- **Titus, 2. und 3. Johannes, Jona und Rut** liegen jetzt in der gemeinsamen Ablage `texte_daten/`, nachgewiesen Zeichen für Zeichen gleich. Die alten Werkzeuge dieser Bücher sind stillgelegt. Am Bibeltext ändert sich nichts.
+- **Keine neue Fassung ohne echte Änderung:** Eine andere Reihenfolge der befolgten Lesarten oder ein leeres Feld zählt beim Schreiben nicht mehr als Änderung.
 
 ## v1.80 — 2027-01-01 — Wer in welchem Vers steht: Zuordnungen geprüft und berichtigt
 
@@ -15,13 +27,6 @@
 - **Alle Zuordnungen ein zweites Mal bestimmt** (Auftrag Andi Neck 2027-01-01): Vers für Vers verglichen mit dem freien Namensverzeichnis TIPNR von STEPBible (CC BY 4.0). Berichtigt oder ergänzt sind rund 100 Einträge. Meist fehlten Verse, in denen derselbe Name anders geschrieben ist (Ornan für Arauna), die Stammbäume der Chronik bei den Söhnen Jakobs oder «Christus» ohne «Jesus» in den Briefen. Aus sechs Einträgen sind mitgezählte Väter und Söhne entfernt (Uri bei Bezalel, Salu bei Simri).
 - **Umstrittenes steht beim Menschen:** Wo offen ist, ob zwei Namen denselben Menschen meinen, sagt der Eintrag das mit Stelle: Matthäus und Levi, Thaddäus und Judas, Kleopas und Klopas, Scheschbazzar und Serubbabel, Jischwi und Abinadab.
 - **Neue Prüfung** `scripts/namensabgleich.py`: Weicht eine Zuordnung von TIPNR ab und ist der Grund nicht eingetragen, bricht der Bau der App ab. Die Regel steht in [DATENMODELL.md](docs/DATENMODELL.md), «Gegenprobe». Fachlich ist das nicht geprüft.
-
-## v1.80 — 2027-01-01 — Mundart neu fassen: Arbeitsregeln und fünf Bücher in der gemeinsamen Ablage
-
-- **Fünf Arbeitsregeln** zu «Lesefluss zuerst» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4), aus der Probe mit Philipper und Obadja: Anrede bleibt beim «du», ein Zweck wird nicht als Tat erzählt, ein offener Genitiv bleibt offen, ein überleitendes δέ darf wegfallen, «Spruch vo JHWH» darf an eine Satzteilgrenze rücken. Festlegung der leitenden Sitzung, bis Andi Neck anders entscheidet.
-- **Zusammenfassungen in Mundart** dürfen bis drei Sätze mehr haben als im Hochdeutschen (bisher einen), weil die Mundart lange Sätze teilt.
-- **Titus, 2. und 3. Johannes, Jona und Rut** liegen jetzt in der gemeinsamen Ablage `texte_daten/`, nachgewiesen Zeichen für Zeichen gleich. Die alten Werkzeuge dieser Bücher sind stillgelegt. Am Bibeltext ändert sich nichts.
-- **Keine neue Fassung ohne echte Änderung:** Eine andere Reihenfolge der befolgten Lesarten oder ein leeres Feld zählt beim Schreiben nicht mehr als Änderung.
 
 ## v1.79 — 2027-01-01 — Mundart neu fassen: Jedes Buch wird nur einmal vergeben
 
