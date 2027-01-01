@@ -110,12 +110,49 @@ Die Texte erzeugt `scripts/auftrag.py` aus den geltenden Prozessfassungen, für 
 | `start <AUFTRAG>` | Text, mit dem eine Sitzung gestartet wird |
 | `zeige <AUFTRAG>` | der ganze Auftrag für die leitende Sitzung |
 | `rolle text`, `rolle textpruefung`, `rolle verdichtung`, `rolle verdichtungspruefung` `<PAKET>` | die vier Bearbeiteraufträge |
+| `rolle neufassung`, `rolle neufassungspruefung`, `rolle nachfuehrung`, `rolle nachfuehrungspruefung` `<PAKET>` | Mundart eines fertigen Buchs neu fassen (unten) |
 | `schreibe <PAKET>` | prüfen und schreiben; mit dem ganzen Auftrag auch die Buchebene |
 | `fertig <AUFTRAG>` | Schlusskontrolle: Fehlt ein Text, eine Gegenlesung, eine Zusammenfassung? Hat sich der Text seit der Prüfung geändert? |
 | `pruefungen` | alle Prüfungen des Projekts nebeneinander, je Rechner immer nur eine Sitzung |
 | `pruefe` | Ist jeder Schritt der geltenden Prozesse einer Rolle zugeteilt? |
 
 Aufträge werden nicht von Hand angepasst. Ist etwas falsch oder fehlt etwas, wird die Regel geändert: der Prozess (neue Fassung), dieses Dokument oder das Werkzeug. Was nur ein Buch betrifft, steht in `BESONDERES` in `scripts/auftrag.py`.
+
+## Mundart neu fassen
+
+Für ein Buch, das schon online ist und dessen Züritüütsch nach der Regel «Lesefluss zuerst» ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Abschnitt 4) ganz neu entsteht. Das Hochdeutsche bleibt, samt Abschnitten und stabilen IDs. Erprobt an Philipper und Obadja ([MUNDARTPROBE-2027-01.md](MUNDARTPROBE-2027-01.md)).
+
+```mermaid
+flowchart LR
+  A["Vorgaben in buch.json,<br>alte Mundart aus<br>texte_daten/ nehmen"] --> N["neufassung<br>(A, sieht die alte<br>Mundart nicht)"]
+  N --> P["neufassungspruefung<br>(B: zuerst nur hören,<br>dann gegen den Urtext)"]
+  P --> V["Blindvergleich<br>alt gegen neu"] --> S["schreiben"] --> F["nachfuehrung<br>und deren Prüfung"]
+```
+
+1. **Vorbereiten:** In `buch.json` stehen Leitbegriffe, die Formeln, die in anderen Büchern gleich lauten, und `vorgaben_de` (nur für Bearbeiter, nicht in der App). Die bisherigen `<KKK>.gsw.json` werden mit einem eigenen Commit entfernt und die Mundarttitel auf «?» gesetzt, damit die neue Fassung ohne Blick auf die alte entsteht.
+2. **Aufträge:** `python3 scripts/auftrag.py rolle neufassung PHP.1-PHP.4`, danach `neufassungspruefung`, `nachfuehrung`, `nachfuehrungspruefung`. Grenzen wie oben: höchstens 2500 Wörter des Urtexts je Bearbeiter. Wer prüft, hat nichts davon geschrieben.
+3. **Blindvergleich:** alte und neue Fassung nebeneinander, ohne zu sagen, welche welche ist, zwei Instanzen mit vertauschter Reihenfolge. Ist die alte Wendung besser, wird sie übernommen und genannt.
+4. **Schreiben:** `BIBLE_PROCESS=PROC-MUNDART@<Fassung> BIBLE_REVISION_DATE=<Tag> BIBLE_REVISION_REASON="…" python3 scripts/authoring/buch_text.py <BUCH>`. `neu_gefasst` in `<KKK>.gsw.json` setzt `register_de` auf die neue Regel; das Hochdeutsche bleibt dabei ohne neue Fassung.
+5. **Nachführen:** `python3 scripts/zitate.py <BUCH>` zeigt jedes Zitat aus dem früheren Lesetext, das nicht mehr wörtlich dasteht, in allen Büchern. Dazu Kernanalysen, Zusammenfassungen aller Zoomstufen, Vertiefung, Menschen und Orte. Nacherzählungen ohne Anführungszeichen findet das Werkzeug nicht; sie liest die nachführende Instanz durch.
+
+## Frühe Bücher überführen
+
+Zwölf Bücher entstanden mit eigenen Werkzeugen (`scripts/authoring/<buch>_text*.py`), die nicht mehr über den Bestand laufen dürfen: Spätere Angleichungen stehen nur in `data/`. `ueberfuehren.py` leitet die Eingabedateien darum aus dem Bestand ab und weist nach, dass Text, Wortzuordnung, Entscheide und Lesarten Zeichen für Zeichen gleich bleiben.
+
+1. `python3 scripts/authoring/ueberfuehren.py <BUCH>` schreibt nichts, zeigt den Nachweis und was `buch_text.py` strenger verlangt («offen»).
+2. `… <BUCH> --schreibe` legt `texte_daten/<BUCH>/` an und teilt Kernanalysen und Zusammenfassungen je Kapitel auf. In den Sprachdateien steht `ueberfuehrt` mit dem Tag; `gegengelesen` fehlt zu Recht.
+3. Offenes beheben, dann `buch_text.py <BUCH>` schreiben lassen: `git status` darf in `data/` nichts zeigen. `kernanalyse.py <BUCH>` und `zusammenfassungen.py <BUCH>` ebenso.
+4. Das alte Werkzeug stilllegen (`sys.exit` im Aufruf) und README nachführen. Die Werkzeuge der Vertiefung (`<buch>_study.py`) einzeln auf Abweichungen vom Bestand prüfen, zuerst am Bestand angleichen, erst dann laufen lassen. Sie kennen kein `--help` und schreiben sofort.
+
+| Buch | Stand 2027-01-01 (Probelauf) | Vorher nötig |
+|---|---|---|
+| Philipper, Obadja | überführt | |
+| Titus, 2. Johannes, 3. Johannes | Nachweis besteht | nichts |
+| Jona | Nachweis besteht | 3 strittige Stellen je Sprache beurteilen, ältere Mundartformen |
+| Rut | Nachweis besteht | 15 strittige Stellen je Sprache beurteilen, ältere Mundartformen |
+| 1. Johannes | besteht nicht | In [[1JN.5.10]] passt die Wortzuordnung im Bestand nicht zum Vers; zuerst dort berichtigen |
+| Johannes | besteht nicht | Entscheide und Lesarten weichen im Format ab (Entscheide ohne `note`); [[JHN.7.53-JHN.8.11]] in ⟦ ⟧ |
+| Matthäus, Markus, Lukas | geht noch nicht | Ein Teil der Kapitel liegt in mehreren veröffentlichten Datensätzen; `buch_text.py` kennt nur ganze Kapitel. Das Werkzeug braucht eine Aufteilung je Kapitel, damit die IDs bleiben |
 
 ## Grundentscheide für alle Bücher
 

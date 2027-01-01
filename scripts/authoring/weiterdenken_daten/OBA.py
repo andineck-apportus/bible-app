@@ -26,7 +26,7 @@ REFLECTIONS = [
      "question_de": "Warum spricht ein Buch, das Edom anklagt, so oft vom «Bruder»?",
      "note_de": "Edom wird an der Gewalt gegen seinen Bruder Jakob gemessen ([[OBA.1.10]]; [[OBA.1.12]]); Esau und Jakob waren nach [[GEN.25.25-GEN.25.26]] Zwillinge.",
      "gsw": {"question_de": "Wieso redt es Buech, wo Edom aachlagt, so oft vom «Brüeder»?",
-             "note_de": "Edom wird a de Gwalt gäge sin Brueder Jakob gmässe ([[OBA.1.10]]; [[OBA.1.12]]); de Esau und de Jakob sind nach [[GEN.25.25-GEN.25.26]] Zwilling gsii."}},
+             "note_de": "Edom wird a de Gwalt gäge sin Brüeder Jakob gmässe ([[OBA.1.10]]; [[OBA.1.12]]); de Esau und de Jakob sind nach [[GEN.25.25-GEN.25.26]] Zwilling gsii."}},
     # Kapitel
     {"id": "REFL-OBA-0003", "subject": "SUM-CH-OBA-001", "order": 1,
      "question_de": "Ist «Wie du getan hast, wird dir getan werden» Drohung, Trost oder beides?",
@@ -38,11 +38,11 @@ REFLECTIONS = [
      "question_de": "Woran merkt man, dass Sicherheit in Übermut umschlägt?",
      "note_de": "Edom wohnt hoch in den Felsen und sagt in seinem Herzen: «Wer stürzt mich zu Boden?» ([[OBA.1.3]]).",
      "gsw": {"question_de": "Wora merkt me, dass Sicherheit i Übermuet umschlaat?",
-             "note_de": "Edom wont höch i de Fälse und seit i sim Herz: «Wär holt mich abe uf de Bode?» ([[OBA.1.3]])."}},
+             "note_de": "Edom wont höch i de Felse und seit i sim Herz: «Wär holt mich abe uf de Bode?» ([[OBA.1.3]])."}},
     {"id": "REFL-OBA-0005", "subject": "TU-OBA-001-001-004", "order": 2,
      "question_de": "Wer spricht in diesem Abschnitt eigentlich zu wem?",
      "note_de": "Ein «wir» hört eine Kunde, ein Bote ruft die Völker, und JHWH redet Edom direkt an ([[OBA.1.1-OBA.1.2]]).",
-     "gsw": {"question_de": "Wär redt i däm Abschnitt eigetli zu wem?",
+     "gsw": {"question_de": "Wär redt i däm Abschnitt eigentli zu wäm?",
              "note_de": "Es «mir» ghört e Nachricht, en Bote rüeft d Völker, und JHWH redt Edom direkt aa ([[OBA.1.1-OBA.1.2]])."}},
     # 5–9
     {"id": "REFL-OBA-0006", "subject": "TU-OBA-001-005-009", "order": 1,

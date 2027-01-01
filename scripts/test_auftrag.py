@@ -227,4 +227,13 @@ for w10 in ("kernanalyse.py", "zusammenfassungen.py"):   # das Werkzeug selbst; 
         r10 = subprocess.run([sys.executable, str(B.ROOT / "scripts/authoring" / w10)], capture_output=True, text=True, env={**os.environ, "BIBLE_CORE_SRC": leer, "BIBLE_SUMMARY_SRC": leer})
     assert r10.returncode == 1 and "Buch oder Kapitel nennen" in r10.stderr, (w10, r10)
 
+# 11. Mundart neu fassen (docs/UEBERSETZEN.md): Die Aufträge nennen nur Schritte, die es gibt, und verdecken die bisherige Mundart
+for r11 in auftrag.NEUFASSUNG:
+    t11 = auftrag.rolle(r11, "PHP.1-PHP.4")
+    assert "PROC-" in t11 and "{" not in t11.replace("{n}", ""), (r11, t11)
+assert "--ohne-mundart" in auftrag.rolle("neufassung", "OBA.1") and "strittige" in auftrag.rolle("neufassung", "OBA.1")
+import arbeitsblatt  # noqa: E402
+w11 = [arbeitsblatt.wiedergaben("OBA", {"סְפָרַד"}, x)["סְפָרַד"] for x in (False, True)]   # das Wort steht nur in Obadja
+assert w11[0]["gsw"] and not w11[1]["gsw"] and w11[0]["de"] == w11[1]["de"], w11
+
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")

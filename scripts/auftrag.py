@@ -532,7 +532,9 @@ def fertig(kennung, bereinigen):
             e = da(A / f"texte_daten/{b}/{c:03d}.{lang}.json") or {}
             if not (D / f"translations/TRANS-{b}-{c:03d}-001-{n:03d}-{kurz}-WORKING.json").exists():
                 fehlt.append(f"{wo} {lang}: Übersetzung nicht geschrieben")
-            if not all((e.get("gegengelesen") or {}).get(x) for x in ("inhalt", "sprache")):
+            if e.get("ueberfuehrt"):   # unverändert aus dem Bestand übernommen: nichts behaupten, aber auch nichts verlangen
+                print(f"HINWEIS: {wo} {lang}: am {e['ueberfuehrt']} unverändert überführt, nicht neu gegengelesen")
+            elif not all((e.get("gegengelesen") or {}).get(x) for x in ("inhalt", "sprache")):
                 fehlt.append(f"{wo} {lang}: nicht gegengelesen (gegengelesen.inhalt, .sprache)")
         einheiten = sorted(p.stem for p in (D / "text-units").glob(f"TU-{b}-{c:03d}-*.json"))
         for rid in [*einheiten, f"SUM-CH-{b}-{c:03d}"]:
