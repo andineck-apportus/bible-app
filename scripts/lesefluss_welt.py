@@ -420,7 +420,10 @@ def zeiten(P, epochen, text):
     for art, k, a, b, refs in [("p", *x) for x in Z["p"]] + [("m", *x) for x in Z["m"]]:
         name = P.get(k, {}).get("n", "?")
         w = ["Mann Gottes"] if name[:4] == "Der " else [x[:4] for x in re.findall(r"[^\W\d_]{3,}", name) if x[0].isupper()]   # Ungenannte heissen im Text «Mann Gottes»; vier Buchstaben, weil die Ausgaben Namen verschieden schreiben (Kajafas, Kajaphas)
-        if k not in P or a not in nr or b not in nr or nr[a] > nr[b]:
+        if art == "p" and not a and not b and P.get(k, {}).get("e") == "zwei":   # kein König genannt: unter der Tabelle
+            if not any(nennt(r, *w) for r in refs.split()):
+                fehler.append(f"{k}: {refs} nennt {w} nicht")
+        elif k not in P or a not in nr or b not in nr or nr[a] > nr[b]:
             fehler.append(f"{k}: unbekannt oder ohne gültige Zeit")
         elif not lage[s[nr[a]]["e"]] <= lage.get(P[k]["e"], -1) <= lage[s[nr[b]]["e"]]:
             fehler.append(f"{k}: Epoche {P[k]['e']} liegt nicht zwischen {a} und {b}")

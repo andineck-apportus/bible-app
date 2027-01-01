@@ -273,7 +273,7 @@ DEC_DE = [
  ("MAT.21.4", "damit erfüllt würde", "literal", "ἵνα πληρωθῇ", None, None,
   "Einheitliche Wiedergabe der matthäischen Erfüllungsformel (z. B. [[MAT.1.22]], [[MAT.2.15]])."),
  ("MAT.21.5", "Sagt der Tochter Zion", "literal", "Εἴπατε τῇ θυγατρὶ Σιών", None, None,
-  "Mischzitat: Der Anfang stammt aus [[ISA.62.11]], das Folgende aus [[ZEC.9.9]]. Matthäus lässt die Worte «gerecht und ein Retter» aus [[ZEC.9.9]] weg. «Tochter Zion» ist eine bildhafte Bezeichnung für Jerusalem und seine Bewohner."),
+  "Mischzitat: Der Anfang stammt aus [[ISA.62.11]], das Folgende aus [[ZEC.9.9]]. Matthäus lässt die Worte «gerecht und einer, dem geholfen ist» aus [[ZEC.9.9]] weg (in der Septuaginta «gerecht und rettend»). «Tochter Zion» ist eine bildhafte Bezeichnung für Jerusalem und seine Bewohner."),
  ("MAT.21.5", "sanftmütig", "literal", "πραῢς", None, ["demütig", "sanft", "gewaltlos"],
   "πραΰς heisst «sanft, freundlich, nicht gewalttätig»; das hebräische Wort in [[ZEC.9.9]] bedeutet eher «arm, gebeugt». Vgl. [[MAT.5.5]] und [[MAT.11.29]]."),
  ("MAT.21.5", "dem Jungen eines Lasttiers", "literal", "υἱὸν ὑποζυγίου", "dem Sohn eines Lasttiers", None,

@@ -258,6 +258,11 @@ Bibelausgaben von Weber und Boesch und Schobingers Grammatik). Fester Name, geht
 
 **Verneinung:** `nöd` (betont `nööd`), doppelte Verneinung ist Mundart und erlaubt (`er hät nie nüüt gseit`).
 
+**Aus Micha und Sacharja (2027-01-01):**
+- `hört mit … uuf` heisst «hört auf zu …» (`si hört mit Rede uuf`). Für «endet mit» steht `am Schluss staat …`; `hört s Buech uuf` geht, wo klar vom Ende des Buchs die Rede ist.
+- Ein Wunsch («er weise dich zurecht») steht mit `söll`: `JHWH söll dich zrächtwiise` ([[ZEC.3.2]]).
+- Nach `mich` und `dich` als Objekt heisst der Relativsatz `dä, wo …` (`uf mich luege, dä, wo si durbohrt händ`, [[ZEC.12.10]]), damit er nicht am falschen Wort hängt.
+
 ### Entscheide vom 31.12.2026 (Andi Neck)
 
 Zehn Formen standen im Bestand verschieden. Vorgelegt mit Satzbeispielen und einer Auszählung echter Texte (rund 300 000 Wörter, vor allem Alemannische
@@ -321,9 +326,10 @@ angewendet und dann in `scripts/mundart.py` geprüft. Gezählt mit `mundart.korp
 | `Läsart` | `Lesart` | 92 : 4 | nur in Vermerken; ebenso `Läsetext` oder `Lesetext` |
 | `laa mich … la ghöre` | `laa mich … ghöre` | nicht gezählt | `laa` mit oder ohne `la` vor der Grundform |
 | `de Eländ` | `de Elände` | nicht gezählt | Wemfall Mehrzahl, nach dem Muster `de Arme` |
+| `Züüge` | `Züüg` | 72 : 68 | Einzahl («der Zeuge»); in der Mehrzahl gilt `Züüge` |
 
 Klar häufiger und nur noch anzugleichen: `Chrankheit` (119 : 28 `Chranket`), `mängisch` (23 : 2 `mängmal`), `Büüt` (80 : 10 `Büüti`), `sit` (216 : 16 `siit`), `erchänne` (392 : 31 `erkänne`; das Nomen `Erkänntnis` bleibt),
-`Fiischteri` (207 : 6 `Finschternis`), `zwüsche` (528 : 11 `zwüsched`), `bsiegt` (29 : 2 `bsiigt`), `Lüge` (55 : 2 `Lugi`), `abgmüet` (16 : 2 `abgmüeht`).
+`Fiischteri` (207 : 6 `Finschternis`), `zwüsche` (528 : 11 `zwüsched`), `bsiegt` (29 : 2 `bsiigt`), `Lüge` (55 : 2 `Lugi`), `abgmüet` (16 : 2 `abgmüeht`), `wiit wäg vo` (206 : 24 `wiit ewäg vo`), `fangt … aa` (211 : 25 `faat … aa`).
 
 ### Gott, Jesus und der Heilige Geist (Entscheid Andi Neck 2026-11-24)
 

@@ -437,7 +437,7 @@ DEC_DE = [
  ("MRK.9.5", "ergreift das Wort", "adapted", "ἀποκριθεὶς", "antwortend", ["hebt an"], "ἀποκρίνομαι heisst bei Markus oft einfach «das Wort ergreifen», ohne vorangehende Frage."),
  ("MRK.9.5", "Hütten", "literal", "σκηνάς", None, ["Zelte", "Laubhütten"], "σκηνή «Zelt, Hütte»; manche hören einen Anklang an das Laubhüttenfest oder an das Zelt der Begegnung."),
  ("MRK.9.7", "Geliebte", "literal", "ἀγαπητός", None, ["Einzige"], "Wie bei der Taufe ([[MRK.1.11]]). In der griechischen Übersetzung des Alten Testaments steht ἀγαπητός auch für einen einzigen Sohn."),
- ("MRK.9.12", "stellt alles wieder her", "literal", "ἀποκαθιστάνει", "stellt wieder her", ["bringt in Ordnung"], "Anklang an die Erwartung des wiederkommenden Elija ([[MAL.4.5]]–[[MAL.4.6]] in KJV-Zählung)."),
+ ("MRK.9.12", "stellt alles wieder her", "literal", "ἀποκαθιστάνει", "stellt wieder her", ["bringt in Ordnung"], "Anklang an die Erwartung des wiederkommenden Elija ([[MAL.4.5]]–[[MAL.4.6]], im hebräischen Text 3,23–24)."),
  ("MRK.9.16", "untereinander", "interpretive", "αὑτούς", None, ["mit ihnen"], "Das SBLGNT liest mit rauem Hauchzeichen αὑτούς (= ἑαυτούς, «miteinander»); andere Ausgaben setzen αὐτούς «mit ihnen». Die alten Handschriften schreiben keine Hauchzeichen; es ist eine Entscheidung der Herausgeber."),
  ("MRK.9.18", "wird starr", "literal", "ξηραίνεται", "trocknet aus", ["wird steif", "zehrt ab"], None),
  ("MRK.9.19", "ungläubiges", "literal", "ἄπιστος", None, ["treuloses"], "ἄπιστος «ohne Glauben, ohne Vertrauen»; dasselbe Wortfeld wie ἀπιστία in [[MRK.9.24]]."),

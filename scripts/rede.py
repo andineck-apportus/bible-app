@@ -28,6 +28,7 @@ OHNE = {
     "1CO.7.1": "vielleicht eine Parole aus Korinth; der Grundtext kennzeichnet sie nicht (Entscheid beim Vers)",
     "AMO.1.2": "wo die Rede des Amos endet, zeigt der Text nicht: nach diesem Vers oder erst am Schluss des Buchs (Entscheid beim Vers)",
     "JOL.2.19": "die Antwort JHWHs geht ohne Schluss in weitere Worte über; wo sie endet, zeigt der Text nicht (Entscheid beim Vers)",
+    "MIC.6.9": "wo die Rede der Stimme endet, zeigt der Text nicht (Entscheid beim Vers)",
     "LUK.9.19": "Meinungen der Leute, kurz wiedergegeben",
     "LUK.24.46": "Inhalt der Schrift, kein wörtliches Zitat",
 }

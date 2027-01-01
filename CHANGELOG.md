@@ -2,6 +2,30 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.71 — 2027-01-01 — Menschen nach Zeiten: wer zur gleichen Zeit lebte
+
+- **Neue Ansicht «Menschen › Zeiten»** (`#/menschen/zeiten`, [LESEFLUSS.md](docs/LESEFLUSS.md), Regel 69): eine Tabelle mit den Königen von Juda, den Königen von Israel und den Propheten nebeneinander. Was in derselben Zeile steht, ist gleichzeitig.
+- **Karte durch die Zeit:** Eine runde Landkarte steigt von Adam bis zu den ersten Gemeinden. Darauf stehen die Menschen der gewählten Zeit an ihrem Ort, grösser, wer öfter genannt wird; golden ist die Linie zu Jesus, auf Wunsch kommen die Sprachen dazu. Dieselben Menschen stehen daneben als Liste, auch wenn kein Ort erfasst ist.
+- **Belegt:** Wer in Israel neben wem in Juda regiert, steht mit der Stelle da, die es sagt; der Bau prüft, dass sie den König nennt. Wer in mehreren Zeiten lebt, steht in jeder, mit je einer Stelle. Propheten ohne genannten König, etwa Nahum und Habakuk, stehen unter der Tabelle statt in einer Zeile.
+- **Zeit nur mit Beleg** (Regel 55): Wer keine Zeit hat, stand im Stammbaum still vor Adam, zum Beispiel Hiob. Jetzt hat jeder Mensch, jede Gruppe und jedes Wesen eine belegte Zeit oder einen genannten Grund, warum es keine gibt. Ein Eintrag ohne beides stoppt den Bau.
+- **Ahija aus Schilo** erfasst ([[1KI.11.29]]).
+- Die Ansicht lädt erst beim Öffnen (11 kB). Die Jahreszahlen sind ungefähr und folgen der Rechnung von E. R. Thiele, nicht am Buch nachgeprüft. Entwurf, fachlich nicht geprüft.
+
+## v1.70 — 2027-01-01 — Micha bis Maleachi übersetzt, die ganze Bibel liegt vor
+
+- **Micha, Nahum, Habakuk, Zefanja, Haggai, Sacharja und Maleachi aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 565 Verse in 95 Abschnitten, mit Wortzuordnung, 843 Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Damit ist der Auftrag Daniel bis Maleachi abgeschlossen, und **alle 66 Bücher sind in beiden Sprachen übersetzt** (31 102 Verse).
+- **Zusammenfassungen der Prophetenbücher und des Alten Testaments neu:** Bisher standen dort nur Themen. Jetzt sind sie aus den Zusammenfassungen der einzelnen Bücher geschrieben und von einer weiteren Instanz am übersetzten Text geprüft ([[ISA.9.7]], [[HOS.14.4]], [[MAL.4.5]] und andere).
+- **Wer redet, bleibt sichtbar:** In diesen Büchern wechseln die Stimmen oft ohne Hinweis. Wo der Text den Sprecher oder die Angeredeten nicht nennt, bleibt es auch in Titel, Zusammenfassung und Entscheid offen, zum Beispiel in [[MIC.7.1]] und [[ZEC.11.4]].
+- **Gleiches bleibt gleich:** Sätze, die mehrere Bücher teilen, lauten gleich, soweit der Urtext gleich ist, etwa [[MIC.4.1-MIC.4.3]] und [[ISA.2.2-ISA.2.4]], [[HAB.2.14]] und [[ISA.11.9]], «langsam zum Zorn» in [[NAM.1.3]] und [[JOL.2.13]].
+- **Strittige Stellen nach `PROC-UEBERSETZUNG@1.5`:** Der Lesetext folgt dem hebräischen Text. 188 Entscheide nennen eine andere Lesart oder Deutung mit Bewertung, 49 weitere Stellen des UBS-Berichts sind ohne Wirkung auf den Lesetext festgehalten.
+- **Offenes bleibt offen:** Wen Habakuk mit dem «überheblichen Mann» meint ([[HAB.2.5]]), wer der Durchbohrte ist ([[ZEC.12.10]]) und ob «Maleachi» ein Name ist oder «mein Bote» heisst ([[MAL.1.1]]), sagt der Text nicht; das steht im Entscheid beim Vers oder in der Kernanalyse.
+- **Menschen, Gruppen, Wesen und Orte:** 33 neue Einträge, mit den Kernanalysen verknüpft; bestehende sind ergänzt, etwa der Engel JHWHs, der Satan, die Tochter Zion, der Ölberg und Serubbabel. Im Stammbaum stehen Nahum bei Joschija und Habakuk bei Jojakim; das ist aus dem Inhalt erschlossen, die Bücher nennen keinen König.
+- **Andere Bücher angeglichen, Lesetext unverändert:** Entscheide und Hintergründe zu Stellen, die diese Propheten zitieren oder erklären, führen den übersetzten Wortlaut an, zum Beispiel zu [[ROM.1.17]], [[GAL.3.11]] und [[HEB.10.38]] (Habakuk 2,4), [[MAT.2.6]] (Micha 5,2) und [[MAT.21.5]] und [[JHN.12.15]] (Sacharja 9,9). Die Verweise auf Kapitel, die im Hebräischen anders gezählt werden (Micha 4–5, Nahum 1–2, Sacharja 1–2, Maleachi 3–4), sind durchgesehen: keine falsch gezählte Stelle. In der Mundart heisst es in [[HOS.13.8]] jetzt «wie e Bärin».
+- **App und README:** Der Abschnitt «Ein eigenes, freies Werk» sagt jetzt, dass alle 66 Bücher als Entwurf da sind.
+- **Schnittstelle:** Der Fall des Gottesnamens steht auch für die 248 Verse mit JHWH in diesen sieben Büchern.
+- **Regeln ergänzt** in [VERDICHTUNG.md](docs/VERDICHTUNG.md), [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md) und [UEBERSETZEN.md](docs/UEBERSETZEN.md): offene Rede bei den Propheten, Städte in Sprüchen über Völker, Satzzeichen vor «Spruch JHWHs», Mundartformen, Belege für Deutungen, Drohung nur mit ihrer Bedingung.
+- Entwurf, von weiteren Instanzen gegengelesen; nicht fachlich und nicht muttersprachlich geprüft. Hintergrund, Deutungen und Weiterdenken zu diesen Büchern fehlen noch.
+
 ## v1.69 — 2027-01-01 — Klagelieder übersetzt
 
 - **Klagelieder 1–5 aus dem Hebräischen übersetzt**, in Hochdeutsch und Züritüütsch: 154 Verse in 16 Abschnitten, mit Wortzuordnung, 146 Entscheiden beim Vers, Kernanalysen und Zusammenfassungen je Abschnitt, Kapitel und Buch. Die App zeigt das ganze Buch. Der Auftrag Jeremia 29 bis Klagelieder 5 ist damit abgeschlossen.

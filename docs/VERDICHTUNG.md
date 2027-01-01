@@ -146,7 +146,8 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
 20. **Ein Zweck bleibt bei seinem Verb** (2026-12-28, aus 1. Thessalonicher). Wird ein Satz gekürzt, bleibt ein «damit»- oder
    «denn»-Satz bei der Aussage, zu der er im Text gehört ([[1TH.5.9-1TH.5.10]]: Christus ist gestorben, damit wir mit ihm leben).
    Umgekehrt stellt die Kurzfassung keinen Zusammenhang her, den der Text nicht nennt: Beim Kürzen kommt kein «denn», «weil»,
-   «also», «darum», «dann», «trotzdem», «obwohl» oder «dabei» dazu, das der Text nicht hat ([[1SA.8.19]]); stehen Mahnungen nebeneinander, wird die
+   «also», «darum», «dann», «trotzdem», «obwohl» oder «dabei» dazu, das der Text nicht hat ([[1SA.8.19]]), auch kein «jetzt», «vorher» oder
+   «wieder» als Zeitfolge zwischen Sprüchen, die nur nebeneinanderstehen (aus Micha, 2027-01-01); stehen Mahnungen nebeneinander, wird die
    erste nicht mit einem Doppelpunkt zur Überschrift der übrigen ([[HEB.13.1-HEB.13.6]]).
 21. **Bedingung, Wahl und Angebot bleiben auch im Kurzsatz** (2026-12-28, aus Josua und Richter). Ein Gelübde, eine Drohung, ein
    Angebot oder eine Wahl steht mit allen Bedingungen und beiden Seiten, auch in Kurzsatz, Moment und Struktur: «Wenn JHWH die
@@ -162,6 +163,9 @@ Musterbruch, offenes Ende, Textfassungen, Deutung statt Text) und 20 Darstellung
 25. **Orte und Menschen der Einheit** (2026-12-28). `persons` und `places` nennen, wer im Abschnitt handelt oder spricht und wo er
    spielt. Ist der Ort dort nicht genannt, aber aus dem Kapitel klar, vermerkt die Struktur, woraus er erschlossen ist.
    Orte, die nur angekündigt oder in einer Rede genannt sind, zählen nicht ([[1SA.10.3-1SA.10.8]]).
+   Ein Eintrag wird nur verknüpft, wenn er denselben Ort meint wie der Text: «Berg Paran» ([[HAB.3.3]]) ist nicht die Wüste Paran.
+   Bei Sprüchen über Völker steht das Volk in `persons`; eine Stadt steht in `places` nur, wenn der Spruch ihr als Ganzes gilt
+   (Ninive in [[ZEP.2.13-ZEP.2.15]], nicht die Städte der Philister in [[AMO.1.6-AMO.1.8]] und [[ZEP.2.4]]).
 26. **Zweimal erzählt, einmal gezählt** (2026-12-28, aus Richter 20). Erzählt der Text dasselbe Ereignis zweimal, zuerst kurz und
    dann genauer, sagt die Zusammenfassung das ausdrücklich ([[JDG.20.29-JDG.20.48]]). Zahlen und Taten stehen nur einmal;
    abweichende Zahlen bleiben beide stehen und werden nicht ausgeglichen. Was doppelt vorkommt, steht in `omitted_de`.
@@ -246,6 +250,28 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
   Nennt der Text Gott nicht (Ester), ergänzt ihn auch der Kurzsatz nicht; ein vermuteter Bezug ([[EST.4.14]]) steht als Deutung mit Hinweis.
 - Einzelne Verse in ⟦ ⟧ stehen in `text_forms` und `omitted_de`, nicht in der Zusammenfassung (Regel 8). Grusslisten nennen im Abschnitt alle Namen in Gruppen,
   im Kapitel nur die ersten.
+- Offene Rede bei den Propheten (aus Joel, Amos und Nahum, 2027-01-01): Nennt der Text den Sprecher oder die Angeredeten nicht, nennt ihn auch die Zusammenfassung
+  nicht; `voice` beschreibt dann in einem Satz, was der Text zeigt («sonst nennt der Text keinen Sprecher»), und gibt bei einem Wechsel die Verse an. Ein «du», «ihr»
+  oder «sie» ohne genannten Bezug steht in der Rede selbst («Ich habe dich niedergedrückt», [[NAM.1.12]]), nicht als Satzglied («ein «du» hat JHWH niedergedrückt»),
+  weil Werfall und Wenfall gleich lauten. Ein «ich», das als Prophet redet (es gibt Worte JHWHs weiter, bekommt von ihm Antwort oder sagt, wozu es da ist; [[HAB.2.1-HAB.2.2]],
+  [[MIC.3.8]]), heisst wie in der Überschrift des Buchs; `voice` hält fest, dass nur die Überschrift den Namen nennt. Bleibt offen, wer «ich» sagt ([[MIC.1.8]]; [[MIC.7.1]]),
+  steht das höchstens einmal je Zusammenfassung («ein «ich», das der Text nicht nennt»); sonst wird unpersönlich gefasst («Eine Klage folgt: …»). Handelt ein ungenanntes «ich» ([[ZEC.11.4-ZEC.11.14]]), heisst es beim ersten Mal «einer, den der Text nicht nennt», danach nach seiner Rolle («der Hirt»); Einträge zu Menschen folgen derselben Lösung. Es darf JHWH heissen, wenn dasselbe Buch
+  dasselbe mit denselben Verben als «Spruch JHWHs» sagt ([[MIC.2.12]] und [[MIC.4.6]]); `voice` nennt die Stelle. Setzt eine Rede ohne Einleitung ein, heisst ihre
+  Rolle in `structure` nach dem Inhalt («Ankündigung»); «Antwort» heisst sie nur, wenn der Text es sagt ([[HAB.2.2]]). Geht ein angekündigter Spruch über die Abschnittsgrenze
+  ([[HAB.2.6-HAB.2.19]]), nennt der nächste Abschnitt erneut, wer ihn spricht. Eine Aufforderung, die kaum ernst gemeint ist ([[AMO.4.4]]), steht wörtlich in Anführungszeichen.
+- Eindeutige Bezüge (aus Zefanja, 2027-01-01): Steht vor «er», «ihm» oder «sein» ein anderes männliches Hauptwort (Tag, Baal, Rest), wird der Name wiederholt,
+  auch JHWH. Führt der Text jemanden erst ohne Namen ein («die gewalttätige Stadt», [[ZEP.3.1]]) und nennt den Namen später ([[ZEP.3.14]]), heisst er in der
+  Zusammenfassung bis dahin wie im Text; `voice` nennt den späteren Namen. Ein Name ohne Artikel steht nicht als Objekt am Satzanfang, wenn man ihn als Subjekt
+  lesen kann: «Man soll JHWH um Regen bitten», nicht «JHWH soll man um Regen bitten».
+- Belege (aus Sacharja, 2027-01-01): «Deutung:» mit «viele», «manche» oder «jüdische Ausleger» steht nur mit Quelle; ohne Quelle heisst es «kann verstanden werden als …»
+  mit der Stelle, die dafür spricht. «Dieselbe Verbform» steht bei Leitwörtern nur, wenn die Form nachgesehen ist, sonst «dasselbe Verb». Ein Leitwort darf andere Formen
+  desselben hebräischen Verbs einschliessen (kommen und bringen in Haggai); `role` nennt dann die Wiedergaben. «Auch dort …» in einem Querverweis gilt nur für das, was an beiden Stellen steht.
+- Befehl, Drohung, Teil einer Gruppe (aus Sacharja und Maleachi, 2027-01-01): Ein Befehl («Nehmt … weg!») wird nicht als ausgeführt erzählt, wenn der Text das nicht sagt.
+  Eine Drohung steht auch im Kurzsatz mit ihrer Bedingung («wenn sie es sich nicht zu Herzen nehmen, wird JHWH …», [[MAL.2.2]]), nie als «droht mit». Handelt nur ein Teil
+  einer Gruppe, wird dieser Teil genannt (nur die starken Pferde gehen umher, [[ZEC.6.7]]). Einwände, die das Buch selbst anführt («Ihr aber sagt: …»), heissen «Rückfrage».
+- «Die Angeredeten» klingt in Zusammenfassungen steif: Nennt der Text die Gruppe in der Nähe, wird sie genannt ([[HAG.1.2]], «das Volk»), sonst steht das Zitat mit «ihr»
+  ([[ZEC.6.15]]) oder «man»; `voice` gibt die Verse an. Nur wenn beides nicht geht, steht es einmal.
+- `omitted_de` nennt die Ebene, auf der das Weggelassene wirklich steht (Abschnitt, Kapitel oder nur Aufbau). Wird eine Zusammenfassung gekürzt, wird die Angabe nachgeführt.
 
 ## Umfang je Ebene
 

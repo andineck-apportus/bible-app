@@ -294,7 +294,7 @@ DEC_DE = [
  ("MAT.17.10", "die Schriftgelehrten", "traditional", "οἱ γραμματεῖς", None, ["die Schriftkundigen", "die Gesetzeslehrer"],
   "Einheitliche Wiedergabe für Matthäus: γραμματεῖς sind Kenner und Ausleger der Schrift."),
  ("MAT.17.11", "wird alles wiederherstellen", "literal", "ἀποκαταστήσει πάντα", None, ["wird alles in Ordnung bringen"],
-  "Anklang an die Erwartung des wiederkommenden Elija ([[MAL.4.5]]–[[MAL.4.6]] in KJV-Zählung). Futur, wo Markus Präsens hat ([[MRK.9.12]])."),
+  "Anklang an die Erwartung des wiederkommenden Elija ([[MAL.4.5]]–[[MAL.4.6]], im hebräischen Text 3,23–24). Futur, wo Markus Präsens hat ([[MRK.9.12]])."),
  ("MAT.17.12", "mit ihm gemacht, was sie wollten", "literal", "ἐποίησαν ἐν αὐτῷ ὅσα ἠθέλησαν", "an ihm getan, so viel sie wollten", None,
   "Anspielung auf die Hinrichtung Johannes des Täufers ([[MAT.14.3]]–[[MAT.14.12]]); der folgende Vers sagt das ausdrücklich."),
  ("MAT.17.12", "wird auch der Menschensohn durch sie leiden", "interpretive", "μέλλει πάσχειν ὑπʼ αὐτῶν", "ist im Begriff, von ihnen zu leiden", ["wird von ihnen leiden müssen"],
