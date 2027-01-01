@@ -269,23 +269,28 @@ In den frühen Büchern häufiger sind die Strichpunkte, «Und er hät gseit» u
 
 ## Neue Zweifelsfälle für Andi
 
-Nicht entschieden, nur gesammelt. Zahlen: früh + neu im Bibeltext.
+Nicht entschieden, nur gesammelt. Zahlen: früh + neu im Bibeltext, vor der Angleichung. Fünf der dreizehn Fragen sind inzwischen entschieden und stehen darunter.
 
 | Frage | Beispiel | Bestand |
 |---|---|---|
-| `in öis` oder `i öis` (ebenso ihm, mir, dir, öi) | d Wahrheit isch nöd in öis ([[1JN.1.8]]) | `in` 65 + 58, `i` 12 + 112 |
-| `in Israel` oder `i Israel` | Söll hüt öpper in Israel umbracht wärde? ([[2SA.19.22]]) | `in` 6 + 81, `i` 3 + 10 |
 | `uf em` oder `ufem` | uf em Bärg Zion ([[OBA.1.17]]) | `uf em` 62 + 630, `ufem` nie; das Regelwerk nennt `ufem` |
-| `nonig` oder `no nöd` | Mini Ziit isch no nöd da ([[JHN.7.6]]) | `nonig` 0 + 31, `no nöd` 20 + 21 |
-| `säge ich` oder `säg ich` | dänn säge ich öi ([[MRK.11.29]]) | `säge ich` 23 + 4, `säg ich` 0 + 24 |
 | `d Tänn` oder `s Tänn` | uf d Tänn abegange ([[RUT.3.6]]) | `d` 3 + 2, `s`/`em` 0 + 8 |
-| `Liib` oder `Körper` | D Lampe vom Liib isch s Aug ([[MAT.6.22]]) | `Liib` 38 + 159, `Körper` 0 + 47 |
 | unbetontes «wir»: `mer` oder immer `mir` | Was söled mer säge? ([[MRK.11.31]]) | `mer` 44 + 13; das Regelwerk erlaubt beides |
 | `tuusig Maa` oder `tuusig Manne` | tuusig Maa us Benjamin ([[2SA.19.17]]) | `Maa` 0 + 79, `Manne` 4 + 8 |
 | `dient` oder `dienet` (Mittelwort) | für s Evangelium dient hät ([[PHP.2.22]]) | ungefähr 3 + 4 gegen 4 + 76 |
 | Befehlsform `bis gnädig` | Gott, bis mir Sünder gnädig! ([[LUK.18.13]]) | eine Instanz hält «bis» für altertümlich; eine Regel fehlt |
 | Wortstellung mit `go` | dass mir s go zämeläse gönd / dass mir s gönd go zämeläse | nur in der Probe zu [[MAT.13.28]] |
 | `umesuscht` für «gratis» | Si wärded umesuscht grächt gsproche ([[ROM.3.24]]) | kann «vergeblich» heissen; 1 + 9 |
+
+**Entschieden am 1.1.2027 (Andi Neck), in allen Büchern angeglichen mit v1.77** ([Regelwerk](ZUERITUEUETSCH.md), «Sieben Formen»); dazu kamen `dunkel`, `suscht` und `dörfsch`:
+
+| Frage | Beispiel, vorher | Bestand vorher | Entscheid |
+|---|---|---|---|
+| `in öis` oder `i öis` (ebenso ihm, mir, dir, öi) | d Wahrheit isch nöd in öis ([[1JN.1.8]]) | `in` 65 + 58, `i` 12 + 112 | `in öis`, aber `i mir`, `i dir` |
+| `in Israel` oder `i Israel` | Söll hüt öpper in Israel umbracht wärde? ([[2SA.19.22]]) | `in` 6 + 81, `i` 3 + 10 | `in Israel` |
+| `nonig` oder `no nöd` | Mini Ziit isch no nöd da ([[JHN.7.6]]) | `nonig` 0 + 31, `no nöd` 20 + 21 | `nonig` |
+| `säge ich` oder `säg ich` | dänn säge ich öi ([[MRK.11.29]]) | `säge ich` 23 + 4, `säg ich` 0 + 24 | `säg ich` |
+| `Liib` oder `Körper` | D Lampe vom Liib isch s Aug ([[MAT.6.22]]) | `Liib` 38 + 159, `Körper` 0 + 47 | `Liib` |
 
 **Klare Mehrheit, nur anzugleichen:** `hab kei` → `häb kei` (1 gegen 62), `gsündigt` → `gsündiget` (1 gegen 110), `Lugner` → `Lügner` (1 gegen 14), `vo jeder Sünd` → `vo jedere Sünd` (12 gegen 68), `d Ältischte` → `di Ältischte` (19 gegen 49), `reut` → `röit` (5 gegen 31), `grüeze` → `grüesse` (1 gegen 74).
 
