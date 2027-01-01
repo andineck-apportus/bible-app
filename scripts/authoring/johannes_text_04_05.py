@@ -205,7 +205,7 @@ GSW = {
  "JHN.5.7": "[De Chrank]{3,4} [hät]{1} [em]{2} [gantwortet]{1}: «[Herr]{5}, [ich han]{8} [kein]{7} [Mänsch]{6}, [wo]{9} [mich]{15} [in]{16} [Teich]{17,18} [abebringt]{14}, [wänn]{10} [s Wasser]{12,13} [ufgwüehlt wird]{11}; [bis]{19,20} [ich]{23} [aber]{21} [deet bi]{22}, [gaat]{27} [en andere]{24} [vor]{25} [mir]{26} [abe]{27}.»",
  "JHN.5.8": "[Jesus]{3,4} [seit]{1} [zuen em]{2}: «[Stand uuf]{5}, [nimm]{6} [dini]{7,9} [Matte]{8} und{10} [lauf]{11}!»",
  "JHN.5.9": "Und{1} [sofort]{2} [isch]{3} [de Mänsch]{5,6} [gsund]{4} [worde]{3}, und{7} [er hät]{8} [sini]{9,11} [Matte]{10} [gnoo]{8} und{12} [isch gloffe]{13}. [A]{17} [däm]{18} [Tag]{19,20} [isch]{14} [aber]{15} [Sabbat]{16} [gsii]{14}.",
- "JHN.5.10": "[Da]{2} [händ]{1} [d Jude]{3,4} [zu däm]{5} [gseit]{1}, [wo gheilt worde isch]{6}: «[Es isch]{8} [Sabbat]{7}, und{9} [du]{12} [darfsch]{11} [d Matte]{14,15} [nöd]{10} [träge]{13}.»",
+ "JHN.5.10": "[Da]{2} [händ]{1} [d Jude]{3,4} [zu däm]{5} [gseit]{1}, [wo gheilt worde isch]{6}: «[Es isch]{8} [Sabbat]{7}, und{9} [du]{12} [dörfsch]{11} [d Matte]{14,15} [nöd]{10} [träge]{13}.»",
  "JHN.5.11": "[Er]{1} [hät]{3} [ine]{4} [aber]{2} [gantwortet]{3}: «[Dä, wo]{5} [mich]{7} [gsund]{8} [gmacht hät]{6}, [dä]{9} [hät]{11} [mer]{10} [gseit]{11}: ‹[Nimm]{12} [dini]{13,15} [Matte]{14} und{16} [lauf]{17}!›»",
  "JHN.5.12": "[Si händ]{1} [en]{3} [dänn]{2} [gfröget]{1}: «[Wär]{4} [isch]{5} [de Mänsch]{6,7}, [wo]{8} [zu dir]{10} [gseit hät]{9}: ‹[Nimm]{11} si und{12} [lauf]{13}›?»",
  "JHN.5.13": "[De Gheilt]{1,3} [hät]{5} [aber]{2} [nöd]{4} [gwüsst]{5}, [wär]{6} [es isch]{7}; [dänn]{9} [Jesus]{8,10} [hät sich verzoge]{11}, [wil]{13} [vil Lüüt]{12} [deet]{14-16} [gsii sind]{13}.",
@@ -221,7 +221,7 @@ GSW = {
  "JHN.5.23": "[damit]{1} [alli]{2} [de Sohn]{4,5} [ehred]{3}, [wie]{6} [si]{7} [de Vatter]{8,9} [ehred]{7}. [Wär]{10} [de Sohn]{13,14} [nöd]{11} [ehrt]{12}, [ehrt]{16} au [de Vatter]{17,18} [nöd]{15}, [won]{19} [en]{21} [gschickt hät]{20}.",
  "JHN.5.24": "[Amen]{1}, [amen]{2}, [ich säge]{3} [öi]{4}: [Wär]{6} [mis]{9} [Wort]{7,8} [ghört]{10} und{11} [däm]{13} [glaubt]{12}, [wo mich gschickt hät]{14,15}, [hät]{16} [ewigs]{18} [Läbe]{17}, und{19} [er chunnt]{23} [nöd]{22} [is]{20} [Gricht]{21}, [sondern]{24} [er isch]{25} [vom]{26,27} [Tod]{28} [is]{29,30} [Läbe]{31} [übere gange]{25}. ~5(ὅτι leitet d Red ii)",
  "JHN.5.25": "[Amen]{1}, [amen]{2}, [ich säge]{3} [öi]{4}: [Es chunnt]{6} [d Stund]{7}, und{8} [si isch]{10} [jetzt]{9} [scho da]{10}, [wo]{11} [d Tote]{12,13} [d Stimm]{15,16} [vom Sohn]{17,18} [vo Gott]{19,20} [ghöred]{14}, und{21} [die, wo]{22} [si ghört händ]{23}, [wärded läbe]{24}. ~5(ὅτι leitet d Red ii)",
- "JHN.5.26": "[Dänn]{2} [wie]{1} [de Vatter]{3,4} [s Läbe]{6} [in]{7} [sich sälber]{8} [hät]{5}, [so]{9} [hät er]{13} [au]{10} [em Sohn]{11,12} [gää]{13}, [s Läbe]{14} [in]{16} [sich sälber]{17} [z haa]{15}.",
+ "JHN.5.26": "[Dänn]{2} [wie]{1} [de Vatter]{3,4} [s Läbe]{6} [i]{7} [sich sälber]{8} [hät]{5}, [so]{9} [hät er]{13} [au]{10} [em Sohn]{11,12} [gää]{13}, [s Läbe]{14} [i]{16} [sich sälber]{17} [z haa]{15}.",
  "JHN.5.27": "Und{1} [er hät]{3} [em]{4} [d Vollmacht]{2} [gää]{3}, [Gricht]{5} [z halte]{6}, [wil]{7} [er]{10} [de Mänschesohn]{8,9} [isch]{10}.",
  "JHN.5.28": "[Stuuned]{2} [nöd]{1} [drüber]{3}; [dänn]{4} [es chunnt]{5} [d Stund]{6}, [wo]{7,8} [alli]{9}, [wo]{10} [i]{11} [de Gräber]{12,13} sind, [sini]{17} [Stimm]{15,16} [ghöred]{14}",
  "JHN.5.29": "und{1} [usechömed]{2}: [die, wo]{3} [s Gueti]{4,5} [gmacht händ]{6}, [zur]{7} [Uferstehig]{8} [vom Läbe]{9}, [die]{10} [aber]{11}, [wo]{10} [s Schlächti]{12,13} [taa händ]{14}, [zur]{15} [Uferstehig]{16} [vom Gricht]{17}.",
@@ -484,7 +484,7 @@ NOTES_DE = [
 ]
 NOTES_GSW = [
  "KI-Entwurf ohni fachlichi Prüefig.",
- ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
+ ("D Mundart isch nonig vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im "

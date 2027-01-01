@@ -198,7 +198,7 @@ GSW = {
  "MRK.2.19": "Und{1} [Jesus]{4,5} [hät]{2} [zu ine]{3} [gseit]{2}: «[Chönd]{7} [d Hochziitsgäscht]{8-11} [öppe]{6} [faschte]{19}, [solang]{12,13} [de Brüütigam]{14,15} [bi]{16} [ine]{17} [isch]{18}? [Solang]{20,21} [si]{22} [de Brüütigam]{23,24} [bi]{25} [sich]{26} [händ]{22}, [chönd si]{28} [nöd]{27} [faschte]{29}.",
  "MRK.2.20": "[Es chömed]{1} [aber]{2} [Täg]{3}, [wo]{4} [ine]{7} [de Brüütigam]{8,9} [wäggnoo wird]{5,6}; und{10} [a]{13} [däm]{14} [Tag]{15,16} [faschted si]{12} [dänn]{11}.",
  "MRK.2.21": "[Niemer]{1} [näht]{5} [en Blätz]{2} [us nöiem]{4} [Stoff]{3} [uf]{6} [es alts]{8} [Chleid]{7}; [susch]{9-11} [riisst]{12} [de nöi]{17,18} [Blätz]{13,14} [vom]{15} [alte]{19,20} [Chleid]{16} [ab]{12}, und{21} [de Riss]{23} [wird]{24} [no grösser]{22}.",
- "MRK.2.22": "Und{1} [niemer]{2} [füllt]{3} [nöie]{5} [Wii]{4} [i]{6} [alti]{8} [Schlüüch]{7}; [susch]{9-11} [verjagt]{12} [de Wii]{13,14} [d Schlüüch]{15,16}, und{17} [de Wii]{18,19} [isch verlore]{20} und{21} [d Schlüüch]{22,23} au. [Sondern]{24}: [Nöie]{26} [Wii]{25} [i]{27} [nöi]{29} [Schlüüch]{28}!»",
+ "MRK.2.22": "Und{1} [niemer]{2} [füllt]{3} [nöie]{5} [Wii]{4} [i]{6} [alti]{8} [Schlüüch]{7}; [suscht]{9-11} [verjagt]{12} [de Wii]{13,14} [d Schlüüch]{15,16}, und{17} [de Wii]{18,19} [isch verlore]{20} und{21} [d Schlüüch]{22,23} au. [Sondern]{24}: [Nöie]{26} [Wii]{25} [i]{27} [nöi]{29} [Schlüüch]{28}!»",
  "MRK.2.23": "Und{1} [es isch]{2} [eso gsii]{2}: [Er]{3} [isch]{7} [am Sabbat]{4-6} [dur]{8} [d Chornfälder]{9,10} [gange]{7}, und{11} [sini]{14} [Jünger]{12,13} [händ aagfange]{15}, [underwägs]{16,17:idiom} [Ähre]{19,20} [abzrupfe]{18}.",
  "MRK.2.24": "Und{1} [d Pharisäer]{2,3} [händ]{4} [zuen em]{5} [gseit]{4}: «[Lueg]{6}, [wieso]{7} [mached si]{8} [am Sabbat]{9,10} öppis, [wo]{11} [nöd]{12} [erlaubt isch]{13}?»",
  "MRK.2.25": "Und{1} [er seit]{2} [zu ine]{3}: «[Händ er]{5} [nie]{4} [gläse]{5}, [was]{6} [de David]{8} [gmacht hät]{7}, [won]{9} [er]{14} und{15} [sini Begleiter]{16-18} [i de Not gsii sind]{10,11} und{12} [Hunger ghaa händ]{13},",
@@ -376,7 +376,7 @@ DEC_GSW = [
  ("MRK.1.19", "d Netz gflickt", "interpretive", "καταρτίζοντας τὰ δίκτυα", "d Netz parat gmacht", ["d Netz in Ornig bracht"], "καταρτίζω heisst «in Ornig bringe, parat mache, flicke»."),
  ("MRK.1.31", "hät ere ufgholfe", "adapted", "ἤγειρεν αὐτὴν", "hät si ufgrichtet", ["hät si ufgweckt"], "ἐγείρω isch s gliich Verb wie für d Uferweckig ([[MRK.16.6]]); vom Ufstaa us em Bett seit d Mundart «ufhälfe»."),
  ("MRK.1.31", "ufgwartet", "adapted", "διηκόνει", "dienet", None, "διακονέω heisst «diene», am Tisch «ufwarte». S gliich Verb staat i [[MRK.1.13]] und [[MRK.10.45]]."),
- ("MRK.1.45", "vil z verzelle", "adapted", "κηρύσσειν πολλὰ", "vil z verchünde", None, "κηρύσσω isch susch «verchünde»; bim Gheilte, wo vo sinere Heilig redt, «verzelle»."),
+ ("MRK.1.45", "vil z verzelle", "adapted", "κηρύσσειν πολλὰ", "vil z verchünde", None, "κηρύσσω isch suscht «verchünde»; bim Gheilte, wo vo sinere Heilig redt, «verzelle»."),
  ("MRK.2.3", "vier händ en treit", "adapted", "αἰρόμενον ὑπὸ τεσσάρων", "wo vo vier treit wird", None, "Aktiv statt Passiv, wie s i de Mundart natürlich isch."),
 ]
 
@@ -459,7 +459,7 @@ ALTS = [
   ["Der Satz steht wörtlich in [[LUK.6.13]]; er kann von dort in Markus eingedrungen sein.",
    "Umgekehrt kann er beim Abschreiben ausgefallen sein; die Wiederholung «er setzte die Zwölf ein» in [[MRK.3.16]] wirkt wie eine Wiederaufnahme nach einem Einschub.",
    AUTO + " haben Sinaiticus, Vaticanus, Washingtonianus und Ephraemi den Zusatz, Alexandrinus nicht; Bezae liest anders als beide. 0315 ist nicht erhalten."],
-  ["De Satz staat wörtlich i [[LUK.6.13]]; er cha vo deet in de Markus iidrunge sii.",
+  ["De Satz staat wörtlich i [[LUK.6.13]]; er cha vo deet i de Markus iidrunge sii.",
    "Umgekehrt cha-n-er bim Abschriibe usgfalle sii; d Widerholig «er hät di Zwölf iigsetzt» i [[MRK.3.16]] würkt wie e Wideraanahm nach eme Iischub.",
    "Nach de automatische Zueornig händ de Sinaiticus, de Vaticanus, de Washingtonianus und de Ephraemi de Zuesatz, de Alexandrinus nöd; de Bezae list andersch. 0315 isch nöd erhalte."]),
  ("VAR-SBLGNTAPP-MRK-003-015-01:R2", "MRK.3.15", "die Dämonen auszutreiben", "die Krankheiten zu heilen und die Dämonen auszutreiben", "d Dämone usztriibe", "d Chrankete z heile und d Dämone usztriibe", "gering",
@@ -563,7 +563,7 @@ NOTES_DE = [
 ]
 NOTES_GSW = [
  "KI-Entwurf ohni fachlichi Prüefig.",
- ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
+ ("D Mundart isch nonig vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel («Jesus», «de Johannes»); Perfekt statt Präteritum, s historisch Präsens vom Markus bliibt; «wo» als Relativwort; "

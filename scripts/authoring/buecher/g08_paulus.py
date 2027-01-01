@@ -57,7 +57,7 @@ NOTES = [
   "terms": [T("lat", "Chrestus", "Chrestus (Personenname; oft als «Christus» gedeutet)", "chrestus")],
   "gsw": {"topic": "Jude und Nichtjude z Rom nach em Erlass vom Claudius",
           "text": "De römisch Schriftsteller Sueton bricht, de Kaiser Claudius heb Jude us Rom vertribe, wil si «uf "
-                  "Aastifte vom Chrestus» immer wider Unrueh gstiftet heged. Vili Forscher gsend drin en Striit i de "
+                  "Aastifte vom Chrestus» immer wider Unrue gstiftet heged. Vili Forscher gsend drin en Striit i de "
                   "Synagoge über Jesus als Christus. D Apostelgschicht erwähnt de Aquila und d Priszilla, wo wäge däm "
                   "Erlass uf Korinth choo sind ([[ACT.18.2]]); im Römerbrief grüesst de Paulus di beide wider z Rom "
                   "([[ROM.16.3]]). Nach em Tod vom Claudius (54 n. Chr.) händ Jude wahrschiinli wider chöne zruggchoo. Es paar läsed de Brief "
@@ -66,8 +66,8 @@ NOTES = [
                   "([[ROM.11.13-ROM.11.18]]; [[ROM.14.1]]; [[ROM.15.7]]).",
           "uncertain": "Öb «Chrestus» de Christus meint, isch nöd sicher; es isch au en gwöhnliche Personename gsii. S Jahr "
                        "vom Erlass (meischtens 49 n. Chr., nach em spötere Gschichtsschriiber Orosius) und sin Umfang (alli "
-                       "Jude oder nu einzelni Gruppe) sind umstritte. Wie stark die Lag de Römerbrief prägt, wird "
-                       "verschide beurteilt; anderi gsend i im vor allem e grundsätzlichi Darlegig vo de Botschaft vom "
+                       "Jude oder nur einzelni Gruppe) sind umstritte. Wie stark die Lag de Römerbrief prägt, wird "
+                       "verschide beurteilt; anderi gsend in ihm vor allem e grundsätzlichi Darlegig vo de Botschaft vom "
                        "Paulus.",
           "terms": ["Chrestus (Personename; oft als «Christus» düütet)"]}},
 
@@ -130,7 +130,7 @@ NOTES = [
                   "vom Paulus stammt, isch unbestritte.",
           "uncertain": "Öb de Tränebrief verlore isch oder i de Kapitel 10–13 erhalte blibe isch, isch umstritte (lueg di "
                        "zweit Notiz). Wär d Gägner gsii sind (judechristlichi Missionar, begeischtereti Wanderprediger oder "
-                       "anderi), cha me nu us de Polemik vom Paulus erschliesse. S Jahr schwankt zwüsche öppe 55 und 57 n. "
+                       "anderi), cha me nur us de Polemik vom Paulus erschliesse. S Jahr schwankt zwüsche öppe 55 und 57 n. "
                        "Chr.",
           "terms": []}},
  {"id": "BG-2CO-BOOK-0002", "book": "2CO", "context": EC, "confidence": "possible",
@@ -149,11 +149,11 @@ NOTES = [
   "sources": [], "terms": [],
   "gsw": {"topic": "En Brief oder mehreri?",
           "text": "Vili Usleger halted de 2. Korintherbrief für e Sammlig vo mehreri Brief oder Briefteil, wo spöter "
-                  "zämegfüegt worde sind. Gründ sind tüütlichi Brüch: Nach de Versöhnig i [[2CO.7.5-2CO.7.16]] schlaat de "
-                  "Ton i [[2CO.10.1-2CO.13.14]] plötzlich i e scharfi Verteidigig um; d Kapitel 8 und 9 behandled d "
+                  "zämegfüegt worde sind. Gründ sind düütlichi Brüch: Nach de Versöhnig i [[2CO.7.5-2CO.7.16]] schlaat de "
+                  "Ton i [[2CO.10.1-2CO.13.14]] plötzlich in e scharfi Verteidigig um; d Kapitel 8 und 9 behandled d "
                   "Sammlig zwei Mal, wie wänn si jedes für sich stüended; und [[2CO.6.14-2CO.7.1]] underbricht de "
                   "Gedankegang. Anderi halted de Brief für en Einheit: De Paulus chönnt über e längeri Ziit diktiert oder "
-                  "uf nöii Nachrichte reagiert haa, und au anderi antiki Brief kenned sonig Stimmigswächsel. Die App "
+                  "uf nöii Nachrichte reagiert haa, und au anderi antiki Brief känned sonig Stimmigswächsel. Die App "
                   "entscheidet d Frag nöd.",
           "uncertain": "D Teiligshypothese underscheided sich stark (zwei bis föif Teilbrief); kei alti Handschrift "
                        "bezüügt en anderi Form als di hütig. Öb d Kapitel 10–13 de Tränebrief sind oder nach de Kapitel 1–9 "
@@ -188,7 +188,7 @@ NOTES = [
                   "([[GAL.6.11]]). Dass er de Brief gschribe hät, isch unbestritte.",
           "uncertain": "Ort und Ziit, wo de Brief entstande isch, sind unsicher: Vorgschlage wärded under anderem "
                        "Antiochia, Ephesus, Makedonie und Korinth, Datierige zwüsche öppe 48 und 55 n. Chr. Si hanged devo "
-                       "ab, weli Galater gmeint sind (lueg di zweit Notiz). Wär d Gägner gnau gsii sind, cha me nu us em "
+                       "ab, weli Galater gmeint sind (lueg di zweit Notiz). Wär d Gägner gnau gsii sind, cha me nur us em "
                        "Brief sälber erschliesse.",
           "terms": []}},
  {"id": "BG-GAL-BOOK-0002", "book": "GAL", "context": EC, "confidence": "possible",
@@ -267,7 +267,7 @@ NOTES = [
   "evidence_refs": ["EPH.1.1", "EPH.1.15", "EPH.3.1-EPH.3.2", "EPH.6.20-EPH.6.22", "COL.4.7-COL.4.8", "COL.4.16"],
   "sources": [], "terms": [],
   "gsw": {"topic": "A wän und vo wäm?",
-          "text": "D Wort «z Ephesus» ([[EPH.1.1]]) fehled i es paar vo de ältischte Handschrifte. Zuedem tönt de Brief "
+          "text": "D Wort «z Ephesus» ([[EPH.1.1]]) fehled in es paar vo de ältischte Handschrifte. Zuedem tönt de Brief "
                   "uffällig unpersönlich für e Gmeind, wo de Paulus lang gwürkt ghaa hät ([[EPH.1.15]]; [[EPH.3.2]]); vili "
                   "dänked drum a es Rundschriibe a mehreri Gmeinde z Chliiasie. Als Verfasser nännt sich de Paulus im "
                   "Gfängnis ([[EPH.3.1]]; [[EPH.6.20]]). Wär im de Brief zueschriibt, datiert en meischtens i di römisch "
@@ -498,7 +498,7 @@ NOTES = [
                   "Paulus under em Kaiser Nero z Rom als Märtyrer gstorbe. Wär de Brief em Paulus zueschriibt, datiert en i "
                   "e zweiti römischi Haft um 64–67 n. Chr. Anderi gsend en wie di andere Pastoralbrief als Schrift vo me "
                   "Schüeler (um 80–110 n. Chr.), wo s Erb vom Paulus i de Form vo me Teschtamänt bewahrt. E vermittlendi "
-                  "These rächnet mit ächte persönliche Notize vom Paulus, wo i en spötere Brief iigarbeitet worde sind.",
+                  "These rächnet mit ächte persönliche Notize vom Paulus, wo in en spötere Brief iigarbeitet worde sind.",
           "uncertain": "Öb de Paulus nach de Haft, wo i [[ACT.28.30-ACT.28.31]] erwähnt isch, freicho isch und es zweits Mal "
                        "gfange gsii isch, bricht erscht e spöteri Überliferig (Eusebius); d Apostelgschicht schwiigt "
                        "drüber. Todesjahr und Umständ sind nöd gnau bekannt. Di persönliche Aagabe gälted de einte als "
@@ -528,7 +528,7 @@ NOTES = [
                   "hät ([[PHM.1.1-PHM.1.2]]), wahrschiinli z Kolossä, wie gliichi Näme im Kolosserbrief nahlegged "
                   "([[COL.4.9]]; [[COL.4.17]]). De Paulus schriibt als Gfangne ([[PHM.1.9-PHM.1.10]]). Bi im isch de "
                   "Onesimus, en Sklav vom Philemon, wo dur de Paulus Christ worde isch. De Paulus schickt en zrugg und "
-                  "bittet de Philemon, en als Brueder ufznäh ([[PHM.1.15-PHM.1.17]]); en allfällige Schade "
+                  "bittet de Philemon, en als Brüeder ufznäh ([[PHM.1.15-PHM.1.17]]); en allfällige Schade "
                   "wott er sälber ersetze ([[PHM.1.18-PHM.1.19]]). Debii spilt er mit em Name Onesimus, wo «nützlich» "
                   "heisst ([[PHM.1.11]]). Sklaverei isch im Römische Riich alltäglich gsii; au christlichi Huushält "
                   "händ Sklave ghaa. De Brief stammt unbestritte vom Paulus, je nach Haftort um 54/55 (Ephesus) oder um 60–62 n. Chr. (Rom).",

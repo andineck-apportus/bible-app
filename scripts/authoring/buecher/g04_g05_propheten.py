@@ -44,7 +44,7 @@ NOTES = [
                           "Forscher halted öppe [[ISA.13.1-ISA.14.23]] und [[ISA.24.1-ISA.27.13]] für spöteri "
                           "Teil, traditionelli Usleger schriibed si em Jesaja zue. Öb d Verzellige zerscht im "
                           "Chönigebuech oder im Jesajabuech gstande sind, isch offe. De Abzug vo de Assyrer 701 v. "
-                          "Chr. ([[ISA.37.36-ISA.37.37]]) erkläred d Bible und d assyrische Quälle verschide; de "
+                          "Chr. ([[ISA.37.36-ISA.37.37]]) erchläred d Bible und d assyrische Quelle verschide; de "
                           "Sanherib bricht vo Belagerig und Tribut, nöd vo Verluscht.",
              "terms": ["Jesaja: «JHWH isch Rettig»", "de Heilig vo Israel"]}},
     {"id": "BG-ISA-BOOK-0002", "book": "ISA", "context": IP, "confidence": "probable",
@@ -114,11 +114,11 @@ NOTES = [
                      "v. Chr. und d Zerstörig vo de Stadt. Brief uf Tonscherbe us Lachisch stammed us de letschte "
                      "Mönet vor em Fall; i eim heisst s, me passi uf d Füürzeiche vo Lachisch uuf, wott me Aseka nöd "
                      "gsäch – nach [[JER.34.7]] sind Lachisch und Aseka di letschte feschte Städt gsii. S Buech "
-                     "verzellt sälber, wie de Jeremia sim Schriiber Baruch diktiert und d Rolle nach irer "
+                     "verzellt sälber, wie de Jeremia sim Schriiber Baruch diktiert und d Rolle nach irere "
                      "Verbrännig erwiiteret nöi hät lah schriibe ([[JER.36.4]]; [[JER.36.32]]). Am Schluss "
                      "isch de Jeremia uf Ägypte mitgnoo worde ([[JER.43.6-JER.43.7]]).",
              "uncertain": "Öb de Jeremia würkli 627/626 v. Chr. aagfange hät, isch umstritte; es paar Forscher "
-                          "setzed de Aafang spöter aa, will chuum Wort sicher i d Ziit vom Joschija datiert sind. "
+                          "setzed de Aafang spöter aa, wott chuum Wort sicher i d Ziit vom Joschija datiert sind. "
                           "Wie vil vom Buech uf de Jeremia und de Baruch zruggaat und wie vil uf spöteri "
                           "Bearbeiter, wo iri Prosareden nöch bi de Sprach vom Deuteronomium sind, isch offe. Öb "
                           "de Lachisch-Brief heisst, dass Aseka scho gfalle gsii isch, wird verschide düütet.",
@@ -144,7 +144,7 @@ NOTES = [
              "text": "D griechisch Übersetzig (Septuaginta) vom Jeremiabuech isch öppe en Sibtel chürzer als de "
                      "hebräisch Täxt vo de mittelalterliche Handschrifte, wo di meischte Bibelübersetzige druf "
                      "baued. Es fehlt zum Biispiil [[JER.33.14-JER.33.26]], und d Sprüch gäge d Völker, im "
-                     "Hebräische [[JER.46.1-JER.51.64]], stönd dört nach [[JER.25.13]] und in ere andere "
+                     "Hebräische [[JER.46.1-JER.51.64]], stönd deet nach [[JER.25.13]] und i ere andere "
                      "Reihefolg. Das isch nöd nur Freiheit vo de Übersetzer: Under de hebräische "
                      "Jeremia-Fragmänt us Qumran entspräched es paar de chürzere Form, anderi de längere. Beid "
                      "Fassige sind also uf Hebräisch im Umlauf gsii. Vili Forscher halted di chürzer für en elteri "
@@ -152,7 +152,7 @@ NOTES = [
              "uncertain": "Öb di chürzer Fassig elter isch oder öb d griechisch Übersetzig oder iri hebräisch "
                           "Vorlag kürzt hät, isch umstritte; mögli isch au, dass sich beid Fassige trännt "
                           "wiiterentwicklet händ. Wie gross de Underschiid gnau isch, hangt vo de Zellwiis ab. D "
-                          "Qumran-Fragmänt sind chlii und decked nu weni Abschnitt ab.",
+                          "Qumran-Fragmänt sind chlii und decked nur weni Abschnitt ab.",
              "terms": []}},
     # ---------------------------------------------------------------- Klagelieder
     {"id": "BG-LAM-BOOK-0001", "book": "LAM", "context": IP, "confidence": "probable",
@@ -177,7 +177,7 @@ NOTES = [
                      "verlasse Stadt, de verworfe Tempel, de Hunger wäred de Belagerig und d Verschleppig "
                      "([[LAM.1.1-LAM.1.5]]; [[LAM.2.7]]; [[LAM.4.10]]). De hebräisch Name vom Buech isch sis erscht "
                      "Wort, «Echa», «Ach, wie!». D Lieder [[LAM.1.1-LAM.4.22]] sind Alphabet-Gedicht: D Strophe "
-                     "fanged dr Reie nach mit de 22 Buechstabe vom hebräische Alphabet aa, i [[LAM.3.1-LAM.3.66]] "
+                     "fanged dr Reihe nach mit de 22 Buechstabe vom hebräische Alphabet aa, i [[LAM.3.1-LAM.3.66]] "
                      "je drü Värs. S letscht Lied ([[LAM.5.1-LAM.5.22]]) hät au 22 Värs, folgt aber nöd em "
                      "Alphabet. S Buech nännt kei Verfasser. D griechisch Übersetzig und di jüdisch Überliferig "
                      "schriibed s em Jeremia zue (vgl. [[2CH.35.25]]). I de hebräische Bible staat s bi de "
@@ -219,10 +219,10 @@ NOTES = [
                      "vo me nöie Tempel ([[EZK.40.1-EZK.48.35]]). Gott redt de Ezechiel immer als «ben adam» aa, «Mänschesohn».",
              "uncertain": "Wie vil vom Buech uf de Ezechiel sälber zruggaat und wie vil uf e spöteri Schuel, isch "
                           "umstritte; vili Forscher rächned mit Fortschriibige, anderi läsed s Buech als "
-                          "wiitgehend einheitlich. Was s «driissigscht Jahr» i [[EZK.1.1]] meint (vilicht s Alter "
+                          "wiitgehend einheitlich. Was s «driissigscht Jahr» i [[EZK.1.1]] meint (villicht s Alter "
                           "vom Ezechiel), isch unklar. E früeni griechischi Handschrift (Papyrus 967) hät i "
                           "[[EZK.36.1-EZK.39.29]] en chürzere Täxt und en anderi Kapitelfolg.",
-             "terms": ["Menschesohn, Mänsch"]}},
+             "terms": ["Mänschesohn, Mänsch"]}},
     # ---------------------------------------------------------------- Daniel
     {"id": "BG-DAN-BOOK-0001", "book": "DAN", "context": IP, "confidence": "probable",
      "topic": "Daniel: Geschichten am Königshof und Visionen der Weltreiche",
@@ -257,7 +257,7 @@ NOTES = [
                           "Verzellfigur, isch umstritte. Traditionelli Usleger düüted de «Darius de Meder» als "
                           "andere Name vo me bekannte Herrscher (öppe de Kyros oder sin Statthalter Gubaru); "
                           "kritischi Forscher gsend drin es spöters Gschichtsbild mit eme Mederriich vor de Perser. "
-                          "Au s «dritt Jahr vom Jojakim» ([[DAN.1.1]]) laat sich mit [[JER.25.1]] nu über "
+                          "Au s «dritt Jahr vom Jojakim» ([[DAN.1.1]]) laat sich mit [[JER.25.1]] nur über "
                           "verschideni Zellwiise in Iiklang bringe.",
              "terms": []}},
     {"id": "BG-DAN-BOOK-0002", "book": "DAN", "context": "CTX-HIST-SECOND-TEMPLE", "confidence": "probable",
@@ -365,7 +365,7 @@ NOTES = [
                      "[[AMO.1.2]]; [[JOL.2.32]] mit [[OBA.1.17]]).",
              "uncertain": "Traditionell wird de Joel wäge sim Platz im Buech vo de Zwölf früe datiert, oft is 9. "
                           "Jahrhundert v. Chr. Vili Forscher setzed s Buech i persischi Ziit (um 400 v. Chr.): Es "
-                          "nännt kei Chönig, aber Prieschter und Ältischti, setzt en Tempel und d Zerstreuig vom "
+                          "nännt kein Chönig, aber Prieschter und Ältischti, setzt en Tempel und d Zerstreuig vom "
                           "Volk voruus ([[JOL.3.2]]) und erwähnt Grieche als Chäufer vo verkaufte Judäer "
                           "([[JOL.3.6]]). Wär bi de gmeinsame Sätz wär zitiert, isch offe. Öb d Höischrecke wörtlich "
                           "oder als Bild für es Heer gmeint sind, isch au umstritte.",
@@ -428,7 +428,7 @@ NOTES = [
      "sources": [],
      "terms": [T("heb", "יוֹנָה", "Jona: «Taube»", "jona")],
      "gsw": {"topic": "De Jona: e Verzellig über en Prophet",
-             "text": "Anders als di andere Prophetebüecher sammlet s Buech Jona chuum Prophetewort – es enthaltet nu "
+             "text": "Anders als di andere Prophetebüecher sammlet s Buech Jona chuum Prophetewort – es enthaltet nur "
                      "en einzige Spruch ([[JON.3.4]]) –, sondern verzellt vo me Prophet. En Jona, Sohn vom Amittai, "
                      "wird under em Jerobeam II. im 8. Jahrhundert v. Chr. erwähnt ([[2KI.14.25]]). Er sött Ninive "
                      "s Gricht aasäge, de grosse assyrische Stadt, wo um 700 v. Chr. Hauptstadt worde und 612 v. "
@@ -501,7 +501,7 @@ NOTES = [
      "gsw": {"topic": "De Nahum: de Fall vo Ninive",
              "text": "S Buech hät es einzigs Thema: de Undergang vo Ninive, de Hauptstadt vom Assyrerriich, wo Juda "
                      "über es Jahrhundert beherrscht und drückt hät ([[NAM.1.1]]; [[NAM.3.1-NAM.3.7]]). Über de Nahum "
-                     "vo Elkosch weiss me susch nüüt; wo Elkosch gläge isch, isch unsicher. De Name heisst «Troscht». "
+                     "vo Elkosch weiss me suscht nüüt; wo Elkosch gläge isch, isch unsicher. De Name heisst «Troscht». "
                      "En Ziitrahme gänd zwei Ereigniss: [[NAM.3.8-NAM.3.10]] erinneret a d Eroberig vo de "
                      "ägyptische Stadt No-Amon (Theben) dur d Assyrer um 663 v. Chr.; Ninive sälber isch 612 v. "
                      "Chr. a d Babylonier und d Meder gfalle, wie d Babylonisch Chronik bricht. Am Aafang staat en "
@@ -575,7 +575,7 @@ NOTES = [
                      "Chr. hät lah wägmache. I de Mitti staat de «Tag vo JHWH» als Tag vom Gricht "
                      "([[ZEP.1.14-ZEP.1.18]]); di latiinisch Übersetzig vo [[ZEP.1.15]], «dies irae», «Tag vom "
                      "Zorn», hät em mittelalterliche Hymnus vom Jüngschte Gricht de Name gää. S Buech hört mit "
-                     "Heilswort für en «demüetige und arme» Räscht uf ([[ZEP.3.12-ZEP.3.20]]).",
+                     "Heilswort für en «demüetige und arme» Räscht uuf ([[ZEP.3.12-ZEP.3.20]]).",
              "uncertain": "Öb de gnännt Hiskija de Chönig isch, bliibt offe. Umstritte isch, öb de Zefanja vor de "
                           "Reform vom Joschija gwürkt hät, wo d Kultkritik derfür spricht, oder dänach. Vili Forscher "
                           "halted de Schluss ([[ZEP.3.14-ZEP.3.20]]) und Teil vo de Völkersprüch für spöteri "
@@ -644,7 +644,7 @@ NOTES = [
                      "nächtlichi Visione, won en Ängel düütet: Jerusalem wird wider bewohnt, Tempel und Füerig, de "
                      "Statthalter Serubbabel und de Hoheprieschter Josua, wärded ernöieret "
                      "([[ZEC.3.1-ZEC.3.10]]; [[ZEC.4.6-ZEC.4.10]]). [[ZEC.9.1-ZEC.14.21]] isch anders: kei Date, "
-                     "kei Name vom Sacharja, Sprüch über d Völker und s chünftig Jerusalem, mit de Überschrift "
+                     "kein Name vom Sacharja, Sprüch über d Völker und s chünftig Jerusalem, mit de Überschrift "
                      "«Usspruch», hebräisch «massa» ([[ZEC.9.1]]; [[ZEC.12.1]]), wie i [[MAL.1.1]]. Us däm Teil "
                      "füered d Evangelie de Chönig uf em Esel aa ([[ZEC.9.9]]; [[MAT.21.5]]) und de "
                      "Durchbohrt ([[ZEC.12.10]]; [[JHN.19.37]]).",
@@ -653,7 +653,7 @@ NOTES = [
                           "Ziit; derfür wird under anderem d Erwähnig vo de Grieche ([[ZEC.9.13]]) aagfüert. "
                           "Traditionelli Usleger gsend s ganz Buech als Wärch vom Sacharja. Dass "
                           "[[MAT.27.9-MAT.27.10]] es Wort us [[ZEC.11.12-ZEC.11.13]] under em Name vom Jeremia "
-                          "aafüert, wird verschide erklärt.",
+                          "aafüert, wird verschide erchlärt.",
              "terms": ["Usspruch, Lascht"]}},
     # ---------------------------------------------------------------- Maleachi
     {"id": "BG-MAL-BOOK-0001", "book": "MAL", "context": IP, "confidence": "probable",

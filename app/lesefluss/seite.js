@@ -815,9 +815,9 @@ document.addEventListener('keydown',e=>{const k=e.key.length===1?e.key.toLowerCa
   c.addEventListener('pointermove',e=>{if(Y==null||e.pointerType==='touch'&&!e.target.closest('.kopf')&&!c.hasPointerCapture(e.pointerId))return;if(!zug&&Math.abs(e.clientY-Y)<6)return;if(!zug)c.setPointerCapture(e.pointerId);mit(e.clientY,e.timeStamp);});
   c.addEventListener('pointerup',los);c.addEventListener('pointercancel',e=>{if(e.target.closest('.kopf')||zug&&c.hasPointerCapture(e.pointerId))los(e);});
   c.addEventListener('click',e=>{if(ziel){e.stopPropagation();e.preventDefault();}},true);
-  let S=null;
+  let S=null;   // Auch am Kopf die Bewegung abfangen: Sonst hält Chrome einen schnellen Wisch für einen auslaufenden Schwung und verschluckt den nächsten Tipp
   c.addEventListener('touchstart',e=>{S=!wide.matches&&e.touches.length===1&&!e.target.closest('.kopf,textarea,input')&&c.scrollTop<=0?[e.touches[0].clientX,e.touches[0].clientY]:null;},{passive:true});
-  c.addEventListener('touchmove',e=>{if(!S)return;const x=e.touches[0].clientX-S[0],y=e.touches[0].clientY-S[1];if(Y==null){if(y<=0||Math.abs(x)>y){S=null;return;}an(S[1],e.timeStamp);}e.preventDefault();mit(e.touches[0].clientY,e.timeStamp);},{passive:false});
+  c.addEventListener('touchmove',e=>{if(!S){if(zug&&e.cancelable)e.preventDefault();return;}const x=e.touches[0].clientX-S[0],y=e.touches[0].clientY-S[1];if(Y==null){if(y<=0||Math.abs(x)>y){S=null;return;}an(S[1],e.timeStamp);}e.preventDefault();mit(e.touches[0].clientY,e.timeStamp);},{passive:false});
   for(const n of ['touchend','touchcancel'])c.addEventListener(n,e=>{if(S){S=null;los(e);}});
   let D=0;$('#dock').addEventListener('touchstart',e=>{D=e.touches[0].clientY;},{passive:true});   // von den Werkzeugen nach oben wischen öffnet das Blatt
   $('#dock').addEventListener('touchend',e=>{if(cur.lv>3&&!blatt&&D-e.changedTouches[0].clientY>30){e.preventDefault();setCtx(true);}});}

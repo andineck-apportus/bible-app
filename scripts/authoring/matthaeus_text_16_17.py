@@ -109,7 +109,7 @@ GSW = {
  "MAT.16.6": "[Jesus]{1,3} [hät]{4} [zu ine]{5} [gseit]{4}: «[Passed]{6} [uuf]{6} und{7} [hüeted öi]{8} [vor]{9} [em Suurteig]{10,11} [vo de Pharisäer]{12,13} und{14} [Sadduzäer]{15}!» ~2(δέ verbindet nu locker; nöd eigens widergää)",
  "MAT.16.7": "[Si]{1} [händ]{3} [under sich]{4,5} [überleit]{3} und [gseit]{6}: «[Mir händ]{10} [kei]{9} [Brot]{8} [mitgnoo]{10}.» ~2(δέ verbindet nu locker; nöd eigens widergää) ~7(ὅτι leitet d direkt Red ii)",
  "MAT.16.8": "[Jesus]{3,4} [hät s]{1} [aber]{2} [gmerkt]{1} und [gseit]{5}: «[Ir Chliigläubige]{10}, [was]{6} [überlegged ir]{7} [under öi]{8,9}, [dass]{11} [ir]{14} [kei]{13} [Brot]{12} [mitgnoo händ]{14}?",
- "MAT.16.9": "[Merked ir]{2} [immer no nöd]{1}? [Dänked ir]{4} [au nöd]{3} [a di]{5} [föif]{6} [Brot]{7} [für di]{8} [Föiftuusig]{9} und{10} [wie vil]{11} [Chörb]{12} [ir ufgläse händ]{13}?",
+ "MAT.16.9": "[Merked ir]{2} [immer nonig]{1}? [Dänked ir]{4} [au nöd]{3} [a di]{5} [föif]{6} [Brot]{7} [für di]{8} [Föiftuusig]{9} und{10} [wie vil]{11} [Chörb]{12} [ir ufgläse händ]{13}?",
  "MAT.16.10": "[Und au nöd]{1} [a di]{2} [sibe]{3} [Brot]{4} [für di]{5} [Viertuusig]{6} und{7} [wie vil]{8} [Chörb]{9} [ir ufgläse händ]{10}?",
  "MAT.16.11": "[Wieso]{1} [merked ir]{3} [nöd]{2}, [dass]{4} [ich]{8} [nöd]{5} [vo]{6} [Brot]{7} [zu öi]{9} [gredt han]{8}? [Hüeted öi]{10} [aber]{11} [vor]{12} [em Suurteig]{13,14} [vo de Pharisäer]{15,16} und{17} [Sadduzäer]{18}!»",
  "MAT.16.12": "[Dänn]{1} [händ si]{2} [verstande]{2}, [dass]{3} [er]{5} [nöd]{4} [gseit hät]{5}, [si söled sich]{6} [vor]{7} [em Suurteig]{8,9} [vo de Brot]{10,11} [hüete]{6}, [sondern]{12} [vor]{13} [de Lehr]{14,15} [vo de Pharisäer]{16,17} und{18} [Sadduzäer]{19}.",

@@ -49,7 +49,7 @@ REFLECTIONS = [
      "question_de": "Wie wird man «Mitarbeiter für die Wahrheit», ohne selbst zu reisen oder zu predigen?",
      "note_de": "Wer solche aufnimmt, die «für den Namen» unterwegs sind, wird Mitarbeiter für die Wahrheit ([[3JN.1.7-3JN.1.8]]).",
      "gsw": {"question_de": "Wie wird me «Mitarbeiter für d Wahrheit», ohni sälber z reise oder z predige?",
-             "note_de": "Wär settigi ufnimmt, wo «für de Name» understwägs sind, wird Mitarbeiter für d Wahrheit ([[3JN.1.7-3JN.1.8]])."}},
+             "note_de": "Wär söttigi ufnimmt, wo «für de Name» understwägs sind, wird Mitarbeiter für d Wahrheit ([[3JN.1.7-3JN.1.8]])."}},
     {"id": "REFL-3JN-0007", "subject": "TU-3JN-001-005-008", "order": 2,
      "question_de": "Was heisst es, jemanden so auszurüsten, «wie es Gottes würdig ist»?",
      "note_de": "Gaius soll die Reisenden für die Weiterreise ausrüsten, «wie es Gottes würdig ist» ([[3JN.1.6]]).",
@@ -70,7 +70,7 @@ REFLECTIONS = [
     {"id": "REFL-3JN-0010", "subject": "TU-3JN-001-011-012", "order": 1,
      "question_de": "Wen ahmst du nach?",
      "note_de": "«Ahme nicht das Böse nach, sondern das Gute!» ([[3JN.1.11]]) – zwischen dem Bericht über Diotrephes und dem Lob für Demetrius.",
-     "gsw": {"question_de": "Wem machsch du nache?",
+     "gsw": {"question_de": "Wäm machsch du nache?",
              "note_de": "«Mach nöd s Bös nache, sondern s Guet!» ([[3JN.1.11]]) – zwüsche em Bricht über de Diotrephes und em Lob für de Demetrius."}},
     {"id": "REFL-3JN-0011", "subject": "TU-3JN-001-011-012", "order": 2,
      "question_de": "Was ist ein gutes Zeugnis «von der Wahrheit selbst»?",
@@ -87,7 +87,7 @@ REFLECTIONS = [
      "question_de": "Warum nennt der Älteste die Glaubenden hier «Freunde»?",
      "note_de": "Zweimal heisst es «die Freunde» ([[3JN.1.14]]); sonst spricht der Brief von «Geschwistern» ([[3JN.1.3]]; [[3JN.1.5]]).",
      "gsw": {"question_de": "Wieso nännt de Eltischt d Gläubige da «Fründe»?",
-             "note_de": "Zwei Mal heisst s «d Fründe» ([[3JN.1.14]]); susch redt de Brief vo «Gschwüschterti» ([[3JN.1.3]]; [[3JN.1.5]])."}},
+             "note_de": "Zwei Mal heisst s «d Fründe» ([[3JN.1.14]]); suscht redt de Brief vo «Gschwüschterti» ([[3JN.1.3]]; [[3JN.1.5]])."}},
 ]
 
 RECEPTIONS = [

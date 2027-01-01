@@ -620,7 +620,7 @@ UNITS_GSW = {
  "TU-RUT-001-001-005": ("Hungersnot und Tod z Moab", "Wäg ere Hungersnot zieht de Elimelech mit de Noomi und de Söhn uf Moab. De Elimelech stirbt; d Söhn hürated Moabiterinne und sterbed öppe zäh Jahr spöter au. D Noomi bliibt ohni Maa und Chind zrugg."),
  "TU-RUT-001-006-018": ("Wo du anegaasch", "D Noomi wott iri Schwigertöchtere heischicke. D Orpa chehrt um, d Rut aber bindet sich mit eme Schwuer a d Noomi, ires Volk und ire Gott."),
  "TU-RUT-001-019-022": ("Säged mir Mara", "Z Betlehem chlagt d Noomi, JHWH heb si leer zruggbracht. Si chömed am Aafang vo de Gerschteernte aa."),
- "TU-RUT-002-001-023": ("Uf em Fäld vom Boas", "D Rut list Ähre uuf und chunnt uf s Fäld vom Boas, eme Verwandte vom Elimelech. De Boas behandlet di Frömd uffallend grosszügig; d Noomi erchännt in im en Löser vo de Familie."),
+ "TU-RUT-002-001-023": ("Uf em Fäld vom Boas", "D Rut list Ähre uuf und chunnt uf s Fäld vom Boas, eme Verwandte vom Elimelech. De Boas behandlet di Frömd uffallend grosszügig; d Noomi erchännt in ihm en Löser vo de Familie."),
  "TU-RUT-002-001-003": ("D Rut gaat go Ähre läse", "De Erzähler stellt de Boas vor. D Rut fragt, öb si dörf Ähre ufläse, und chunnt «zuefällig» uf sis Fäldstück."),
  "TU-RUT-002-004-017": ("Under de Flügel vo JHWH", "De Boas fragt nach de Rut und git ire Schutz, Wasser und Brot. Er wünscht ere, dass JHWH, de Gott vo Israel, under däm sine Flügel si Schutz suecht, ire vergälti, was si a de Noomi gmacht hät. Am Abig hät si öppe es Efa Gerschte binenand."),
  "TU-RUT-002-018-023": ("Eine vo öise Löser", "D Noomi ghört de Name Boas, wünscht im de Säge vo JHWH und seit, er seig eine vo ire Löser. D Rut bliibt bis am Änd vo de Ernt bi de Arbeiterinne vom Boas."),

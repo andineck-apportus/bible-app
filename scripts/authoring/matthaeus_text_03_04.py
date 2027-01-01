@@ -307,7 +307,7 @@ DEC_GSW = [
  ("MAT.3.8", "passt", "adapted", "ἄξιον", "wärt", ["entspricht"],
   "Wörtli «wo de Umkehr wärt isch»; Frucht isch es Bild fürs Tue. καρπός überall «Frucht»."),
  ("MAT.3.9", "Chind erwecke", "literal", "ἐγεῖραι τέκνα", None, ["Chind la entstaa"],
-  "ἐγείρω «ufrichte, erwecke» staat susch oft fürs Uferwecke vo Tote. Hebräisch und aramäisch tönt «Söhn» (banim) ähnlich wie «Stei» (abanim); öb da es Wortspil drhinder staat, cha me nöd nachwiise."),
+  "ἐγείρω «ufrichte, erwecke» staat suscht oft fürs Uferwecke vo Tote. Hebräisch und aramäisch tönt «Söhn» (banim) ähnlich wie «Stei» (abanim); öb da es Wortspil drhinder staat, cha me nöd nachwiise."),
  ("MAT.3.11", "zur Umkehr", "interpretive", "εἰς μετάνοιαν", None, ["wäge de Umkehr"],
   "εἰς cha s Zil oder de Grund aagää. Anders als [[MRK.1.4]] redt de Matthäus bim Johannes nöd vo «Vergäbig vo de Sünde»."),
  ("MAT.3.11", "mit Heiligem Geischt und Füür", "interpretive", "ἐν πνεύματι ἁγίῳ καὶ πυρί", None, ["im Heilige Geischt und im Füür", "mit em Heilige Geischt und Füür"],
@@ -602,7 +602,7 @@ NOTES_DE = [
 ]
 NOTES_GSW = [
  "KI-Entwurf ohni fachlichi Prüefig.",
- ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
+ ("D Mundart isch nonig vo ere muettersprachliche Person prüeft. Neu übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("D Zueornig vo Handschrifte zu Läsarte beruet uf maschineller Kollation (METHOD-AUTO-COLLATION-V1) und em deet erfasste "
   "Wortluut vo de CNTR-Transkriptione, nöd uf eigener Prüefig vo de Handschrifte."),

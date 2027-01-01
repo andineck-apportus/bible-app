@@ -37,7 +37,7 @@ REFLECTIONS = [
     {"id": "REFL-OBA-0004", "subject": "TU-OBA-001-001-004", "order": 1,
      "question_de": "Woran merkt man, dass Sicherheit in Übermut umschlägt?",
      "note_de": "Edom wohnt hoch in den Felsen und sagt in seinem Herzen: «Wer stürzt mich zu Boden?» ([[OBA.1.3]]).",
-     "gsw": {"question_de": "Wora merkt me, dass Sicherheit i Übermuet umschlaat?",
+     "gsw": {"question_de": "Wora merkt me, dass Sicherheit in Übermuet umschlaat?",
              "note_de": "Edom wohnt höch obe i de Felse und dänkt: «Wär holt mich uf de Bode abe?» ([[OBA.1.3]])."}},
     {"id": "REFL-OBA-0005", "subject": "TU-OBA-001-001-004", "order": 2,
      "question_de": "Wer spricht in diesem Abschnitt eigentlich zu wem?",

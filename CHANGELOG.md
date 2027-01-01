@@ -2,6 +2,25 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.77 — 2027-01-01 — Züritüütsch: sieben Formen entschieden und angeglichen
+
+- **Sieben Formen stehen jetzt in allen Büchern gleich** (Entscheid Andi Neck 2027-01-01, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), «Sieben Formen»). Geändert sind 461 Verse in 48 Büchern, samt Wortzuordnung, Entscheiden, Lesarten, Zitaten, Zusammenfassungen und Erklärtexten. Das Hochdeutsche bleibt, wie es war. Ein Vers kann mehrfach zählen:
+
+| Form | statt | Verse |
+|---|---|---|
+| «in öis», «in Israel», «in es Land»; «i mir», «i sim» | i öis, in mir | 264 |
+| «suscht» | susch | 55 |
+| «Liib», auch in den Gesetzestexten | Körper | 43 |
+| «nonig» | no nöd | 37 |
+| «dunkel», «verdunklet» | fiischter, verfiischteret | 36 |
+| «säg ich» | säge ich | 25 |
+| «du dörfsch» | du darfsch | 4 |
+
+- **Gesicht und Blick in heutigen Wendungen,** mit Entscheid beim Vers: «mis truurig Gsicht ablegge» ([[JOB.9.27]]), «Ich lueg öi nöd bös aa» ([[JER.3.12]]), «ganz bedrückt worde» ([[MRK.10.22]]). In [[MIC.3.6]] bleiben die zwei hebräischen Wörter für «dunkel werden» unterscheidbar.
+- **Gegengelesen:** Eine unbeteiligte Instanz hat alle 335 geänderten Verse zu «in/i», «nonig» und «dunkel» gelesen. Sie fand keine falsche Änderung, aber eine Lücke («in de Hof» statt «i de Hof», 14 Stellen), die jetzt als Regel geschlossen ist. Keine muttersprachliche Prüfung.
+- **Werkzeuge:** `scripts/mundart.py` prüft die sieben Formen. `mundart_angleichen.py` findet bei mehreren «i» im Vers das richtige über das nächste Urtextwort und zieht auch Mundart in den älteren Python-Quellen mit. `zitate.py` überspringt Datensätze ohne Lesetext.
+- **Offen für Andi Neck:** neu «i alti Schlüüch» oder «in alti Schlüüch», «i eis» oder «in eis», «a öis» oder «an öis», «immer nonig» ([STATUS-UND-ROADMAP.md](docs/STATUS-UND-ROADMAP.md)).
+
 ## v1.76 — 2027-01-01 — Philipper und Obadja auf Züritüütsch neu gefasst
 
 - **Beide Bücher auf Züritüütsch neu aus dem Urtext** nach «Lesefluss zuerst» (`PROC-MUNDART@3.0`), als Probe für die übrigen 64 Bücher. Im Blindvergleich zogen zwei Instanzen die neue Fassung in je 15 von 17 Abschnitten vor; in 33 Versen ist eine bessere Wendung der früheren Fassung übernommen. Zehn Gegenüberstellungen, Aufwand und was vor einem grossen Lauf zu ändern ist: [MUNDARTPROBE-2027-01.md](docs/MUNDARTPROBE-2027-01.md). Keine muttersprachliche Prüfung.

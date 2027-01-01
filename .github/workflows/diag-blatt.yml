@@ -8,7 +8,11 @@ permissions:
 jobs:
   diag:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        nr: [1, 2, 3]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,4 +31,9 @@ jobs:
       - run: |
           npm install --no-save --no-audit --no-fund playwright
           npx playwright install --with-deps chromium
-      - run: node scripts/diag_tipp.cjs 6
+      - run: |
+          rot=0
+          for i in $(seq 7); do echo "=== Teil 3/4 Durchgang $i"; node scripts/test_app.cjs 3/4 || rot=$((rot+1)); done
+          echo "ERGEBNIS Teil 3/4: $rot von 7 rot"; [ $rot = 0 ]
+      - if: always()
+        run: node scripts/diag_tipp.cjs 6

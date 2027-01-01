@@ -265,9 +265,9 @@ GSW = {
  # ------------------------------------------------------------ Kapitel 13
  "LUK.13.1": "[Zur]{4} [gliiche]{5,6} [Ziit]{7} [sind]{1} [aber]{2} [es paar]{3} [da gsii]{1}, [wo]{8} [ihm]{9} [vo]{10} [de]{11} [Galiläer]{12} [verzellt händ]{8}, [wo]{13} [de Pilatus]{16} [ires Bluet]{14,15} [mit]{18} [ire]{19,21} [Opfer]{20} [vermischt hät]{17}.",
  "LUK.13.2": "Und{1} [er hät]{3} [ine]{4} [gantwortet]{2}: «[Meined ir]{5}, [dass]{6} [die]{9} [Galiläer]{7,8} [grösseri Sünder]{10} [gsii sind]{15} [als]{11} [all di andere]{12,13} [Galiläer]{14}, [wil]{16} [si]{18} [das]{17} [händ müese erliide]{18}?",
- "LUK.13.3": "[Nei]{1}, [säge ich]{2} [öi]{3}; [aber]{4} [wänn]{5} [ir]{7} [nöd]{6} [umchehred]{7}, [gönd ir]{10} [alli]{8} [gliich]{9} [zgrund]{10}.",
+ "LUK.13.3": "[Nei]{1}, [säg ich]{2} [öi]{3}; [aber]{4} [wänn]{5} [ir]{7} [nöd]{6} [umchehred]{7}, [gönd ir]{10} [alli]{8} [gliich]{9} [zgrund]{10}.",
  "LUK.13.4": "[Oder]{1} [di]{2,3} [achtzäh]{4}, [wo]{6} [de Turm]{8,9} [z]{10,11} [Siloah]{12} [uf si]{5} [gheit isch]{7} und{13} [si]{15} [umbracht hät]{14}: [Meined ir]{16}, [dass]{17} [die]{18} [schuldiger]{19} [gsii sind]{20} [als]{21} [all di andere]{22,23} [Lüüt]{24}, [wo]{25} [z Jerusalem]{27} [wohned]{26}?",
- "LUK.13.5": "[Nei]{1}, [säge ich]{2} [öi]{3}; [aber]{4} [wänn]{5} [ir]{7} [nöd]{6} [umchehred]{7}, [gönd ir]{10} [alli]{8} [gnau eso]{9} [zgrund]{10}.»",
+ "LUK.13.5": "[Nei]{1}, [säg ich]{2} [öi]{3}; [aber]{4} [wänn]{5} [ir]{7} [nöd]{6} [umchehred]{7}, [gönd ir]{10} [alli]{8} [gnau eso]{9} [zgrund]{10}.»",
  "LUK.13.6": "[Er hät]{1} [aber]{2} [das]{3} [Gliichnis]{4,5} [verzellt]{1}: «[Öpper]{8} [hät]{7} [i]{10} [sim]{11,13} [Wiibärg]{12} [en Fiigebaum]{6} [pflanzt]{9} [ghaa]{7}; und{14} [er isch]{15} [choo]{15} [und hät]{16} [a]{18} [ihm]{19} [Frucht]{17} [gsuecht]{16} und{20} [hät]{22} [keini]{21} [gfunde]{22}.",
  "LUK.13.7": "[Da]{2} [hät er]{1} [zum]{3,4} [Wiigärtner]{5} [gseit]{1}: ‹[Lueg]{6}, [sit]{9,10} [drü]{7} [Jahr]{8} [chume ich]{11} [und sueche]{12} [Frucht]{13} [a]{14} [däm]{15,17} [Fiigebaum]{16} und{18} [finde]{20} [keini]{19}. [Hau]{21} [en]{22} [um]{21}! [Für was]{23} [nimmt er]{27} [au no]{24} [em Bode]{25,26} [d Chraft]{27} [wäg]{27}?›",
  "LUK.13.8": "[Er]{1} [git]{3,4} [em]{5} [aber]{2} [zur Antwort]{3,4}: ‹[Herr]{6}, [la]{7} [en]{8} [no]{9} [das]{10,11} [Jahr]{12} [staa]{7}, [bis]{13,14} [ich]{15} [rund um]{16} [en]{17} [umegrabe]{15} und{18} [Mischt]{20} [driitaa han]{19}.",
@@ -882,7 +882,7 @@ NOTES_DE = [
 NOTES_GSW = [
  "KI-Entwurf ohni fachlichi Prüefig.",
  ("KI-Gegeläsig dur e getrennti KI-Instanz (Claude) am 2026-10-26: Vers für Vers gäge de SBLGNT, Wortzueornig i Stichprobe, Sprach, Zämefassige und Handschrifte-Aagabe; Korrekture im revision_log. Kei fachlichi und kei muettersprachlichi Prüefig."),
- ("D Mundart isch no nöd vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
+ ("D Mundart isch nonig vo ere muettersprachliche Person prüeft. Nöi übersetzt am 2026-11-21 us em Griechische nach "
   "de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."),
  ("Mundart nach docs/ZUERITUEUETSCH.md: Schriibig nöch am Hochtüütsche (nu ä, ö, ü; ei und Dehnigs-h wie im Hochtüütsche); "
   "Näme mit Artikel; Perfekt statt Präteritum; «wo» als Relativwort; kein Genitiv; «öis», «öi»; Künftigs meischtens im "
