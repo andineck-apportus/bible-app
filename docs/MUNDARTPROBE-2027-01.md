@@ -53,12 +53,12 @@ Was abweicht:
 
 ## Aufwand
 
-Gemessen am 2027-01-01 von 11.02 bis {{ENDE}} Uhr. Die Anzeige `/usage` rundet auf ganze Prozent und zählt andere Sitzungen desselben Kontos mit; die Werte sind also eher zu hoch.
+Gemessen am 2027-01-01 von 11.02 bis 12.35 Uhr, mit den Schlussprüfungen und ohne die Auslieferung. Die Anzeige `/usage` rundet auf ganze Prozent und zählt andere Sitzungen desselben Kontos mit; die Werte sind also eher zu hoch.
 
 | | vorher | nachher |
 |---|---|---|
-| Wochenlimite | 71 % | {{WOCHE}} |
-| 5-Stunden-Fenster | 35 % | {{FENSTER}} |
+| Wochenlimite | 71 % | 74 % |
+| 5-Stunden-Fenster | 35 % | 45 % |
 
 | Arbeitsschritt (Instanzen) | Minuten | Tokens |
 |---|---|---|
