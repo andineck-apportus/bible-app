@@ -6,7 +6,8 @@ Lesarten und Wortzuordnung aus Datendateien. Ersetzt die eigenen Werkzeuge je Bu
     python3 scripts/authoring/buch_text.py ACT 1 2 --pruefen    # nur Kapitel 1 und 2
     python3 scripts/authoring/buch_text.py ACT 1 2              # prüfen und schreiben
     python3 scripts/authoring/buch_text.py PHP 2 --lesetext gsw # nur den Lesetext einer Sprache zeigen, mit Titeln und Verszahlen
-    python3 scripts/authoring/buch_text.py ACT --begriffe       # wo die Begriffe aus buch.json anders wiedergegeben sind
+    python3 scripts/authoring/buch_text.py ACT --begriffe       # wo die Begriffe aus buch.json anders wiedergegeben sind (in data/; mit
+                                                                # --ohne-mundart nur Hochdeutsch, für «Mundart neu fassen»)
 
 Eingabe: scripts/authoring/texte_daten/<BUCH>/, je Kapitel und Sprache eine Datei, damit mehrere gleichzeitig arbeiten können:
 
@@ -381,11 +382,13 @@ def schreibe(code, kap, B, G, k, je):
     return n
 
 
-def begriffe(code, G):
+def begriffe(code, G, ohne_mundart=False):
     """Für jeden Begriff aus buch.json: Stellen, deren Wiedergabe den festgelegten Wortlaut nicht enthält (von Hand beurteilen)."""
     B, nfc = buch(code), lambda w: unicodedata.normalize("NFC", w or "")   # Punkte und Vokalzeichen stehen je nach Quelle in anderer Reihenfolge
     for g in G.get("begriffe", []):
         for lang, (_, kurz) in LANG.items():
+            if ohne_mundart and lang == "gsw":
+                continue
             soll, ab, n = [x.strip().lower() for x in g[lang].split("/")], collections.defaultdict(list), 0
             for p in sorted((D / "alignments").glob(f"ALIGN-{code}-*-{kurz}-001.json")):
                 A = grammatik(code, int(p.name.split("-")[2]))
@@ -411,7 +414,7 @@ def lesetext(code, kapitel, lang):
 
 def main(args):
     pruefen = "--pruefen" in args
-    zeige = "--begriffe" in args
+    zeige, ohne_mundart = "--begriffe" in args, "--ohne-mundart" in args
     sprache = args[args.index("--lesetext") + 1:][:1] if "--lesetext" in args else None
     if sprache is not None:
         if sprache not in (["de"], ["gsw"]):
@@ -428,7 +431,7 @@ def main(args):
     if not re.fullmatch(r"\d{4}-\d\d-\d\d", G.get("datum", "")):
         raise SystemExit("buch.json: datum (JJJJ-MM-TT) fehlt")
     if zeige:
-        return begriffe(code, G)
+        return begriffe(code, G, ohne_mundart)
     kapitel = [int(a) for a in args[1:]] or sorted(int(p.stem) for p in ordner.glob("[0-9][0-9][0-9].json"))
     if sprache:
         return lesetext(code, kapitel, sprache[0])

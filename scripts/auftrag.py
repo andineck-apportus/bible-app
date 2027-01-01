@@ -303,7 +303,7 @@ def rolle_neufassung(was, kennung):
     if was == "neufassung":
         teile.append(f"""## So gehst du vor
 Der hochdeutsche Text bleibt. Neu ist nur das Züritüütsch; es entsteht direkt aus dem {'hebräischen' if at else 'griechischen'} Text.
-**Die bisherige Mundartfassung öffnest du nicht,** auch nicht über Umwege: nichts aus data/ mit «GSW-ZH» oder «gsw-u-sd-chzh» zu {code}, keine Mundart in kernanalysen_daten und zusammenfassungen_daten, keine alten Werkzeuge (<buch>_text.py, <buch>_study.py), keine frühere Fassung aus Git. Veröffentlichte Mundartbibeln ziehst du nicht bei.
+**Die bisherige Mundartfassung öffnest du nicht,** auch nicht über Umwege: nichts aus data/ mit «GSW-ZH» oder «gsw-u-sd-chzh» zu {code}, keine Mundart in kernanalysen_daten und zusammenfassungen_daten, keine alten Werkzeuge (<buch>_text.py, <buch>_study.py), keine frühere Fassung aus Git. Veröffentlichte Mundartbibeln ziehst du nicht bei. `buch_text.py {code} --begriffe` und `parallelen.py` zeigen die bisherige Mundart: nur mit `--ohne-mundart` bzw. ohne die gsw-Zeilen zu {code}.
 1. Lesen: docs/ZUERITUEUETSCH.md ganz (vor allem Abschnitt 4 «Lesefluss zuerst»), {T}/buch.json (Grundsätze, `vorgaben_de`, Leitbegriffe), docs/UEBERSETZEN.md «Grundentscheide für alle Bücher». Eingabeformat: `python3 scripts/authoring/buch_text.py` ohne Angaben.
 2. Arbeitsblätter holen (Urtext mit Wortnummern, {'strittige Stellen' if at else 'Lesarten'}, Wiedergaben in den anderen Büchern):
 ```
