@@ -1,0 +1,29 @@
+# Nur auf dem Branch diag-blatt: sucht die Ursache des roten Teils 3/4. Liefert nichts aus, wird danach gelöscht.
+name: diag-blatt
+on:
+  push:
+    branches: [diag-blatt]
+permissions:
+  contents: read
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        art: [zeit, ohne]
+        nr: [1, 2]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: python3 scripts/build_app.py
+      - run: |
+          npm install --no-save --no-audit --no-fund playwright
+          npx playwright install --with-deps chromium
+      - run: for i in 1 2 3 4; do echo "=== ${{ matrix.art }} Durchgang $i"; node scripts/diag_${{ matrix.art }}.cjs 3/4 || true; done
