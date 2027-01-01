@@ -1,6 +1,6 @@
 # Mundartprobe: Philipper und Obadja nach «Lesefluss zuerst»
 
-Stand 2027-01-01, veröffentlicht mit v1.75. Philipper (104 Verse) und Obadja (21 Verse) sind auf Züritüütsch neu aus dem Urtext gefasst ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Abschnitt 4). Nach dieser Probe entscheidet Andi Neck über die übrigen 64 Bücher. Geurteilt haben Instanzen, keine Person aus Zürich: **keine muttersprachliche Prüfung**.
+Stand 2027-01-01, veröffentlicht mit v1.76. Philipper (104 Verse) und Obadja (21 Verse) sind auf Züritüütsch neu aus dem Urtext gefasst ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Abschnitt 4). Nach dieser Probe entscheidet Andi Neck über die übrigen 64 Bücher. Geurteilt haben Instanzen, keine Person aus Zürich: **keine muttersprachliche Prüfung**.
 
 ## Ergebnis
 

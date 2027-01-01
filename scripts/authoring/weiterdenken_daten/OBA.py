@@ -203,7 +203,7 @@ CHECK = {"date": "2026-10-29", "by": "weitere Instanz (KI)", "limits_de": "Nicht
 # in der Prüfung (oder bei der Zitat-Prüfung am selben Tag) berichtigt
 CHECK_CORRECTED = ["RCPT-OBA-0001", "RCPT-OBA-0003", "REFL-OBA-0001", "REFL-OBA-0003", "REFL-OBA-0004", "REFL-OBA-0006", "REFL-OBA-0007", "REFL-OBA-0008", "REFL-OBA-0009", "REFL-OBA-0010", "REFL-OBA-0011", "REFL-OBA-0013", "REFL-OBA-0014"]
 
-# Fragen und Zusätze nach der neuen Fassung des Lesetexts (v1.75) erneut geprüft; die Rezeption behält den Vermerk von 2026-10-29
+# Fragen und Zusätze nach der neuen Fassung des Lesetexts (v1.76) erneut geprüft; die Rezeption behält den Vermerk von 2026-10-29
 RECHECK_2027 = {"date": "2027-01-01", "by": "weitere Instanz (KI)", "limits_de": "Nicht gegen den Urtext geprüft, sondern gegen die neue hochdeutsche und Mundart-Arbeitsübersetzung (Zitate per Skript wörtlich verglichen); keine fachliche und keine muttersprachliche Prüfung durch eine Person.", "process": "PROC-WEITERDENKEN@1.0"}
 for _x in REFLECTIONS:
     _x["check"] = {"date": RECHECK_2027["date"], "by": RECHECK_2027["by"], "result": "corrected" if _x["id"] in CHECK_CORRECTED else "confirmed",

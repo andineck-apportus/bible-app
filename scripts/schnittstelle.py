@@ -19,7 +19,7 @@ import zaehlung_de
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 QUELLE = ROOT / "app/schnittstelle"
-ADRESSE = "https://levelbible.pages.dev"
+ADRESSE = "https://levelbible.app"
 CC0 = {"id": "CC0-1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.de"}
 KOPFZEILEN = ("/api/*\n  Access-Control-Allow-Origin: *\n  Cache-Control: public, max-age=3600\n")
 _ref = lambda b, o: f"{b}.{o[0]}.{o[1]}"

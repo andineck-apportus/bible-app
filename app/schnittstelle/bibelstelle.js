@@ -1,4 +1,4 @@
-/* Bibelstellen aus Level Bible (https://levelbible.pages.dev), Version 1. Anleitung: https://levelbible.pages.dev/api/v1/  Lizenz: CC0
+/* Bibelstellen aus Level Bible (https://levelbible.app), Version 1. Anleitung: https://levelbible.app/api/v1/  Lizenz: CC0
    Jeder Link <a href="…" data-b="MRK.4.35-MRK.4.41"> öffnet die Stelle in einem Fenster auf der Seite. Ohne Skript, mit Ctrl- oder Cmd-Klick
    und in alten Browsern bleibt es ein gewöhnlicher Link. Keine Cookies, keine Zählung, keine weiteren Dateien ausser den Bibeltexten. */
 (() => {
@@ -15,7 +15,7 @@ const TEXTE = {
 const SKRIPT = document.currentScript, D = SKRIPT ? SKRIPT.dataset : {};
 const an = x => x !== undefined && x !== 'off' && x !== 'false';
 const S = {
-  base: new URL(D.base || '.', D.base ? document.baseURI : SKRIPT ? SKRIPT.src : 'https://levelbible.pages.dev/api/v1/').href,
+  base: new URL(D.base || '.', D.base ? document.baseURI : SKRIPT ? SKRIPT.src : 'https://levelbible.app/api/v1/').href,
   lang: D.lang || 'de',              // de Hochdeutsch, gsw Züritüütsch
   name: D.name || 'JHWH',            // Gottesname im Alten Testament: JHWH oder HERR
   study: an(D.study),                // Hintergrund und Urtext, für Erwachsene
@@ -238,7 +238,7 @@ function zeige(name, ...k) {
   d.scrollTop = 0;
 }
 const hinaus = (u, t, k = '') => el('a', {href: u, className: k}, t + '\u00a0', el('span', {'aria-hidden': 'true'}, '↗\ufe0e'));
-const APP = 'https://levelbible.pages.dev/';
+const APP = 'https://levelbible.app/';
 function zuLevelBible([{b, von, bis}, ...weitere], kapitelGanz) {
   return `${APP}#/${b}/${von[0]}` + (kapitelGanz ? '' : !weitere.length && !vor(von, bis) ? `/${von[1]}` : von[1] > 1 ? `,${von[1]}` : '');
 }
