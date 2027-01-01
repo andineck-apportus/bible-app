@@ -2,6 +2,11 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.74 — 2027-01-01 — Züritüütsch: Lesefluss zuerst
+
+- **Im Züritüütsch geht der Lesefluss vor der Wörtlichkeit** (Entscheid Andi Neck 2027-01-01, `PROC-MUNDART@3.0`): zuerst so, wie man es jemandem mündlich sagen würde, dann mit dem Urtext verglichen. Das Hochdeutsche bleibt nahe am Wortlaut. Was frei und was fest ist, steht in [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4. Grundlage ist der Blindvergleich in der [Mundartprüfung](docs/MUNDARTPRUEFUNG-2027-01.md).
+- Am Bibeltext ändert sich damit noch nichts. Philipper und Obadja werden als Probe nach der neuen Regel gefasst, danach folgt der Entscheid über die übrigen Bücher.
+
 ## v1.73 — 2027-01-01 — Züritüütsch angeglichen: «Dunkelheit» statt «Fiischteri», drei Stellen am Urtext berichtigt
 
 - **Geprüft, ob die früh übersetzten Bücher auf Züritüütsch schwächer sind** ([MUNDARTPRUEFUNG-2027-01.md](docs/MUNDARTPRUEFUNG-2027-01.md)): im Klang nicht, bei den Regeln schon. Geurteilt haben prüfende Instanzen, keine Person aus Zürich.
