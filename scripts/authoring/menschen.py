@@ -68,8 +68,8 @@ class Daten:
             for u in L:
                 self.eigen[u].append(pid)
         self.regel = collections.defaultdict(dict)
-        self.neu, self.vielleicht, self.zusatz = {}, collections.defaultdict(list), {}
-        arten = {"aus": 2, "nicht": 3, "auch": 2, "name": 2, "neu": 5, "vater": 2, "mutter": 2, "partner": 2, "geschwister": 2, "geschlecht": 2, "volk": 2, "gewiss": 1, "vielleicht": 2, "ort": 1, "zusatz": 3}
+        self.neu, self.vielleicht, self.zusatz, self.kein = {}, collections.defaultdict(list), {}, {}
+        arten = {"aus": 2, "nicht": 3, "auch": 2, "name": 2, "neu": 5, "vater": 2, "mutter": 2, "partner": 2, "geschwister": 2, "kind": 2, "geschlecht": 2, "volk": 2, "gewiss": 1, "vielleicht": 2, "ort": 1, "zusatz": 3, "kein": 1}
         for wo, f in ab.zeilen("berichtigt.txt"):
             art, u, *rest = f
             assert art in arten and len(f) > arten[art], f"{wo}: {f}"
@@ -80,6 +80,10 @@ class Daten:
                 self.vielleicht[u].append((rest[0], rest[1] if len(rest) > 1 else ""))
             elif art == "zusatz":
                 self.zusatz[u] = rest[:2]
+            elif art == "kein":
+                for x in u.split(","):
+                    assert (k := (*x.split("@"), "")[:2]) not in self.kein, f"{wo}: {x} doppelt"
+                    self.kein[k] = wo
             else:
                 assert u not in self.regel[art], f"{wo}: {art} {u} doppelt"
                 self.regel[art][u] = rest
@@ -109,9 +113,12 @@ class Daten:
                 for t, e in (d.get("entries") or {}).items():
                     if isinstance(e, dict) and e.get("dstrong"):
                         kennung.setdefault(t, e["dstrong"].rstrip("\\"))
-        for p in (ROOT / "data/annotations").glob("MACULA-SBLGNT-*.json"):
+        self.eigenname = set()   # Wörter, die nach MACULA Eigennamen sind
+        for p in (ROOT / "data/annotations").glob("MACULA-*.json"):
             for t, e in _json(p)["entries"].items():
-                if m := re.match(r"\d+", str(e.get("strong") or "")):
+                if "proper" in (e.get("type"), e.get("subtype")) or str(e.get("morph") or "").startswith("Np"):
+                    self.eigenname.add(t)
+                if "SBLGNT" in p.stem and (m := re.match(r"\d+", str(e.get("strong") or ""))):
                     kennung.setdefault(t, f"G{int(m[0]):04d}")
         for p in sorted((ROOT / "data/tokens").glob("*.json")):
             d = _json(p)
@@ -486,12 +493,23 @@ def liste(D):
         for v in (e["father"], e["mother"]):
             if v:
                 kinder[v[0]].append((k, v[1]))
-    for u, L in [(u, D.reg["persons"][u].get("children", [])) for u in kid if u in D.reg["persons"]]:   # Kinder mit eigenem Eintrag
-        for v, m in L:
-            if not m and D.eigen.get(v) and u not in {x for a in ("vater", "mutter") for x in D.regel[a]}:
-                pid = D.eigen[v][0]
-                if pid not in [i for i, _ in kinder[kid[u]]]:
-                    kinder[kid[u]].append((pid, True))
+    # Kinder, die schon bei uns stehen (data/figures/, personen.txt): nur, wo die Wortfolge im Vers es zeigt oder «kind» es mit Stelle sagt
+    vers_von = ab.verse_eigen()[0]
+    for u in kid:
+        gesagt = {x.lstrip("-"): x[0] != "-" for x in D.regel["kind"].get(u, [""])[0].split(",") if x}
+        fehler += [f"berichtigt.txt: kind {u}: {x} gibt es nicht" for x in gesagt if x not in D.P]
+        da = [x for x, ja in gesagt.items() if ja]
+        for v, m in D.reg["persons"].get(u, {}).get("children", []):
+            if m or not D.eigen.get(v):
+                continue
+            belege = eltern.get(v, {}).get(u, [])
+            pid = next((x for x in D.eigen[v] if vers_von[x] & set(belege)), None)
+            if pid and gesagt.get(pid, True):
+                da.append(pid)
+            elif not any(x in gesagt for x in D.eigen[v]):
+                fehler.append(f"{u}: Kind {' oder '.join(D.eigen[v])} ist im Vers nicht zu erkennen; «kind» in berichtigt.txt")
+        for pid in dict.fromkeys(da):
+            kinder[kid[u]].append((pid, True))
     for k, e in E.items():
         e["children"] = kinder[k]
     nachbar = collections.defaultdict(set)   # (Buch, Kapitel, Vers) → Genannte
@@ -522,11 +540,10 @@ def liste(D):
             e["undated"] = next((z[1:] for z in (D.stellen[i][2] for i in map(D.zeile, e["refs"]) if i is not None) if z[0] == "-" and z != "-offen"), "offen")
     # Gruppen, zu denen der Name schon gehört
     for k, e in E.items():
-        nr = nummern(D, e["_uid"]) if e["_uid"] in D.reg["persons"] else set()
         gr = collections.Counter()
         for r in e["refs"]:
             for _, _, c in D.wort.get(r, []):
-                if grund(c) in nr and wer(r, c)[:1] == [e["_uid"]]:
+                if e["_uid"] in wer(r, c):
                     for ort, pid in D.Z.kennung.get(c, []):
                         if D.P[pid].get("a") == "g" and (not ort or f"{r}.".startswith(f"{ort}.")):
                             gr[pid] += 1
@@ -624,6 +641,46 @@ def datensatz(E):
     return z + ',\n  "persons": {\n' + ",\n".join(f"    {json.dumps(k)}: {json.dumps(e, ensure_ascii=False, separators=(',', ':'))}" for k, e in P.items()) + "\n  }\n}\n"
 
 
+def abdeckung(D, E):
+    """Umgekehrt geprüft: Jeder Name im Urtext, der Menschen gehört, gehört in jedem Vers jemandem, der dort so heisst. Findet, was TIPNR auslässt oder unter einer
+    Schreibweise führt, die unser Urtext nicht hat. Wer schon bei uns ist, den prüft scripts/namensabgleich.py."""
+    fehler, gebraucht = [], set()
+    nummer, dort = set(), collections.defaultdict(set)
+    for u, e in D.reg["persons"].items():
+        for n in e["names"]:
+            B = {grund(k) for k in n["strong"]} | set(n["base"])
+            nummer |= B
+            if n["kind"] not in ("group", "unnamed"):
+                for r in n["refs"]:
+                    dort[r] |= {(b, u) for b in B}
+    gruppe = {(r, b) for e in (*D.reg["persons"].values(), *D.reg["groups"].values()) for n in e["names"] if e in D.reg["groups"].values() or n["kind"] == "group"
+              for r in n["refs"] for b in {grund(k) for k in n["strong"]} | set(n["base"])}
+    heisst, unsere = collections.defaultdict(set), collections.defaultdict(set)
+    for e in E.values():
+        for r in e["refs"]:
+            heisst[r] |= {e["name"], *(o["name"] for o in e["other"])}
+    for pid, R in ab.verse_eigen()[1].items():
+        for r in R if D.P[pid].get("a") != "g" else ():
+            heisst[r].add(kurzname(D.P[pid]["n"]))
+            unsere[r].add(pid)
+    for r, W in D.wort.items():
+        for _, t, c in W:
+            b = grund(c)
+            if t not in D.eigenname or b not in nummer:
+                continue
+            w = NAME.findall((D.ziel.get(t) or {}).get("de") or "")
+            if not w or any(w[-1].rstrip("’s") == x.rstrip("s") for x in heisst[r]):
+                continue
+            wer = {u for x, u in dort[r] if x == b}
+            if wer and wer <= set(D.eigen) or not wer and (r, b) in gruppe or any(p in unsere[r] for _, p in D.Z.kennung.get(c, [])):
+                continue
+            if k := next((k for k in ((c, ""), (c, r)) if k in D.kein), None):
+                gebraucht.add(k)
+            elif r in D.text["de"]:
+                fehler.append(f"{r}: {w[-1]} ({c}) gehört dort niemandem: {D.text['de'][r][:90]}")
+    return fehler + [f"{wo}: kein|{'@'.join(k).rstrip('@')} trifft nichts mehr" for k, wo in D.kein.items() if k not in gebraucht]
+
+
 def pruefe(D, E, K):
     """Was auch nach dem Erzeugen falsch sein kann"""
     import mundart
@@ -634,7 +691,7 @@ def pruefe(D, E, K):
         u = e["_uid"]
         for n, R in [(e["name"], [r for r in e["refs"] if not any(r in o["refs"] for o in e["other"])]), *((o["name"], o["refs"]) for o in e["other"] if not o.get("still"))]:
             for r in R:
-                if not im_vers(D, n, r) and u not in D.regel["name"]:
+                if not im_vers(D, n, r):
                     fehler.append(f"{k}: {n} steht nicht in {r}: {D.text['de'].get(r, '–')[:90]}")
                 plaetze[r, n].add(k)
         for art, g in (("father", "m"), ("mother", "w")):
@@ -653,6 +710,8 @@ def pruefe(D, E, K):
         for t in (e["text"]["gsw"], e["title"]["gsw"]):
             fehler += [f"{k}: Mundart «{a}» → «{c}»" for a, _, c in mundart.pruefe(re.sub(r"\[\[.*?\]\]", "", t))]
 
+    fehler += abdeckung(D, E)
+
     def ahnen(k, weg):
         if k in weg:
             fehler.append(f"Kreis im Stammbaum: {weg}")
@@ -662,6 +721,11 @@ def pruefe(D, E, K):
                 ahnen(v[0], (*weg, k))
     for k in E:
         ahnen(k, ())
+    for pid, R in ab.verse_eigen()[0].items():   # auch nicht zugleich in data/figures/ oder personen.txt
+        if not D.P[pid].get("a"):
+            for r in R:
+                if (r, n := kurzname(D.P[pid]["n"])) in plaetze:
+                    plaetze[r, n].add(pid)
     # Zwei Menschen mit demselben Namen im selben Vers brauchen den Namen zweimal
     for (r, n), ids in plaetze.items():
         if len(ids) > 1 and len(re.findall(rf"(?<![\wäöü]){re.escape(n)}", D.text["de"].get(r, ""))) < len(ids):

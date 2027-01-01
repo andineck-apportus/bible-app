@@ -134,7 +134,7 @@ Seit v0.6 sind die Typnamen kanonisch in `snake_case` (`study`, `text_unit`); da
 
 **Wer einen Eintrag bekommt:**
 1. Jeder Mensch, der handelt, spricht oder von dem einzeln erzählt wird, auch ohne Namen (die Tochter des Pharaos). Im Neuen Testament dazu jeder namentlich genannte Zeitgenosse.
-2. Namen, die nur in Listen stehen (Stammbäume, Musterung, Grüsse), kommen in einen Sammeleintrag.
+2. Wer nur in Listen steht (Stammbäume, Musterung, Grüsse), bekommt hier höchstens einen Sammeleintrag; einzeln steht er in der Liste der übrigen Menschen (unten).
 3. Gruppen und Völker, die handeln. «Israel» und «die Juden» sind Einträge, erscheinen aber nicht bei jedem Vers.
 4. Jeder Schauplatz und jedes Ziel eines Abschnitts.
 5. Gleichnamige sind getrennt und nennen einander in `distinct_from`. Ist offen, ob zwei dieselben sind, sagt der Text das; entschieden wird es nicht.
@@ -152,6 +152,22 @@ Seit v0.6 sind die Typnamen kanonisch in `snake_case` (`study`, `text_unit`); da
 - Setzt TIPNR zwei Menschen gleich und der Text sagt es nicht, bleiben es bei uns zwei, und beide Einträge nennen die Stelle und sagen, dass es derselbe sein könnte.
 
 TIPNR ist eine Gegenprobe, keine Vorlage: Wo der Bibeltext etwas anderes sagt, gilt der Text.
+
+### Alle namentlich genannten Menschen (Auftrag Andi Neck 2027-01-01)
+
+Wer mit Namen genannt ist und weder in `data/figures/` noch in `personen.txt` steht, steht in `data/name-registers/NAMEREG-MENSCHEN.json` (Typ `name_register`), erzeugt von `scripts/authoring/menschen.py`. **Warum eine eigene Liste:** `personen.txt` wird beim Öffnen von Menschen, Orten und Zeit ganz geladen und trägt Stammbaum, Tabelle und Karte; 2300 meist einmal genannte Namen würden beides überladen. Und die Liste ist erzeugt, `personen.txt` ist von Hand geschrieben: Erzeugtes und Geschriebenes bleiben getrennt. Jeder Mensch steht nur an einer Stelle (geprüft).
+
+**Felder** je Kennung: `tipnr` (Kennung der Quelle, hält die eigene Kennung stabil), `name`, `gender` (leer: der Text sagt es nicht), `refs` (alle Verse mit dem Namen), `other` (andere Schreibweise oder zweiter Name mit Stellen), `father`, `mother`, `partners`, `children`, `siblings` (`[Kennung]`, mit `"?"`: wahrscheinlich), `groups` (Gruppe in `data/figures/`, zu der er gehört), `epoch` oder `undated` (Regel 55), `maybe` (könnte derselbe sein wie), `identity: "inferred"` (dass alle Stellen denselben meinen, ist erschlossen), `title` und `text` in Hochdeutsch und Züritüütsch.
+
+**Regeln:**
+- **Name** aus unserer Übersetzung, über die Wortzuordnung des Namens im Vers, nie aus dem Englischen. Heisst jemand an zwei Stellen verschieden (Zohar und Serach), stehen beide da.
+- **Stellen:** nur Verse, in denen der Name in unserem Lesetext steht. Umgekehrt gehört jeder Personenname im Urtext in jedem Vers jemandem; Ausnahmen (Länder, Völker, Titel) stehen mit Grund in `berichtigt.txt`.
+- **Verwandtschaft:** «Vorfahr» in TIPNR ist kein Vater und wird nicht übernommen, ebenso wenig «Gründer» und Angaben mit «?». Was die Wortfolge im hebräischen Vers nicht zeigt, ist von Hand gelesen. Beziehungen stimmen in beide Richtungen.
+- **Beschreibung** nach festen Regeln: Verwandtschaft, dann Art der Liste oder Erzählung mit Stelle (`stellen.txt`). Nichts aus den Beschreibungen von TIPNR.
+- **Zeit** nur, wenn der Mensch an der Stelle selbst auftritt. Wer bloss als Vater oder Vorfahr genannt ist, hat keine.
+- **Gleichnamige** bleiben getrennt. Die App nennt sie unter «Nicht zu verwechseln mit» und sagt, dass der Text oft offen lässt, ob zwei derselbe sind.
+
+Berichtigungen stehen mit Grund in `scripts/authoring/menschen_daten/berichtigt.txt`, nie in der erzeugten Liste. `python3 scripts/authoring/menschen.py` schreibt sie neu, `--check` vergleicht, `--zeige NAME` zeigt einen Eintrag. `python3 scripts/test_menschen.py` prüft die Liste und baut Fehler ein, die gemeldet werden müssen. Fachlich ist die Liste nicht geprüft.
 
 **Kernanalysen** (`persons`, `places`, `voice`): Ein Eintrag wird verknüpft, wenn er in der Einheit vorkommt und die Analyse ihn nennt; beim Abschnitt auch, wenn er in mindestens zwei Versen vorkommt, bei Abschnitt und Kapitel, wenn er in einem Fünftel der Verse vorkommt; beim Buch nur, wenn die Analyse ihn nennt. Allgemeine Einträge wie `FIG-ROLLE-KOENIG` stehen nur, wo der Text offen lässt, wer gemeint ist.
 
