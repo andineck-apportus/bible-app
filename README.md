@@ -131,9 +131,9 @@ Bedienung der App prüfen (Node.js ≥ 18, Playwright mit Chromium): `node scrip
 
 ## Veröffentlichung
 
-GitHub Actions (`.github/workflows/deploy.yml`) baut und prüft bei jedem Pull Request; bei jedem Push auf `main` wird `build/bible/` zusätzlich auf **Cloudflare Pages** (Projekt `levelbible`) veröffentlicht, dazu auf die frühere Adresse https://atmo-bible.pages.dev/, die auf die neue hinweist. Der Branch `ui-zoom-lesefluss` geht ohne die langen Prüfungen auf die Vorschau https://atmo-bible-feature.pages.dev/ (`deploy-feature.yml`). Die Pakete tragen eine Prüfsumme in der Adresse (`?v=…`) und dürfen deshalb lange im Cache bleiben; `index.html` wird immer neu geprüft. `lesen.html` leitet auf die App weiter.
+GitHub Actions (`.github/workflows/deploy.yml`) baut und prüft bei jedem Pull Request; bei jedem Push auf `main` wird `build/bible/` zusätzlich auf **Cloudflare Pages** (Projekt `levelbible`) veröffentlicht, dazu auf die frühere Adresse https://atmo-bible.pages.dev/, die auf die neue hinweist. Derselbe Stand geht als Worker ins **Cloudflare-Konto CLS** (`wrangler.jsonc`), vorerst unter https://levelbible.cls-622.workers.dev/, nach der Umstellung der Domain unter https://levelbible.app/; Zakkai und die Website von CLS werden nach demselben Muster ausgeliefert. Der Branch `ui-zoom-lesefluss` geht ohne die langen Prüfungen auf die Vorschau https://atmo-bible-feature.pages.dev/ (`deploy-feature.yml`). Die Pakete tragen eine Prüfsumme in der Adresse (`?v=…`) und dürfen deshalb lange im Cache bleiben; `index.html` wird immer neu geprüft. `lesen.html` leitet auf die App weiter.
 
-Einmalig nötig: im Repo die Geheimnisse `CLOUDFLARE_API_TOKEN` (Recht «Cloudflare Pages: Edit») und `CLOUDFLARE_ACCOUNT_ID` hinterlegen.
+Einmalig nötig: im Repo die Geheimnisse `CLOUDFLARE_API_TOKEN` (Recht «Cloudflare Pages: Edit») und `CLOUDFLARE_ACCOUNT_ID` hinterlegen, für das Konto CLS `CLS_CLOUDFLARE_API_TOKEN` (Vorlage «Edit Cloudflare Workers») und `CLS_CLOUDFLARE_ACCOUNT_ID`.
 
 ## Ablage und Historie
 
