@@ -11,6 +11,12 @@
 - **Mitgezogen:** Kernanalysen, Zusammenfassungen aller Zoomstufen, Hintergrund, Befunde, Deutungen und Fragen zu den fünf Büchern.
 - **Werkzeuge:** Sieben Hintergrundnotizen anderer Bücher hätte ein Lauf auf alte Formen zurückgesetzt; `hintergrund_buecher.py` ist an den Bestand angeglichen. Aufwand in [UEBERSETZEN.md](docs/UEBERSETZEN.md), offene Formen in [STATUS-UND-ROADMAP.md](docs/STATUS-UND-ROADMAP.md).
 
+## v1.84 — 2027-01-01 — Mundart: Formen und Wendungen für die Neufassung entschieden
+
+- **17 Formen und Wendungen festgelegt** (Entscheid Andi Neck 2027-01-01, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), «Formen und Wendungen für die Neufassung»), darunter `wien e`, unbetontes `mer`, `Stroh`, `danket`, `gschänkt` für «gratis», `Truurgwand` statt «Sacktuech», «dänn JHWH hät s gseit» und «de Tag vo JHWH isch nöch». «Tänn» heisst `Dröschplatz`; dieses Wort ist ein Vorschlag der leitenden Sitzung.
+- **Kleine Schreibfragen:** Es gilt die häufigere Form. Vier Fragen bleiben offen.
+- Am Bibeltext ändert sich hier noch nichts: Jedes Buch bekommt die Formen mit seiner Neufassung.
+
 ## v1.83 — 2027-01-01 — Mundart neu fassen: Matthäus in der gemeinsamen Ablage
 
 - **Matthäus liegt jetzt in `texte_daten/`,** als Vorbereitung für die neue Mundartfassung. Am Bibeltext ändert sich nichts: Lesetext, Wortzuordnung, Entscheide, Lesarten und IDs aller 1068 Verse sind in beiden Sprachen nachgewiesen Zeichen für Zeichen gleich. Die 16 alten Textwerkzeuge (`matthaeus_text_*`) sind stillgelegt.

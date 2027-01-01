@@ -371,40 +371,51 @@ geprüft mit `scripts/mundart.py`:
 - **Zwei Dunkel-Wörter im Vers** bleiben unterscheidbar: `dunkel wird s für öi … de Tag verdunklet sich` ([[MIC.3.6]], חשׁך und קדר).
 - **Eine andere Möglichkeit** beim Vers, die sonst gleich lauten würde wie der Lesetext, behält ihren Wortlaut: `De Liib`, andere Möglichkeit `De Körper` ([[1CO.6.13]]).
 
+### Formen und Wendungen für die Neufassung (Entscheid Andi Neck 2027-01-01, dritte Runde)
+
+Andi Neck hat 17 Vorschläge mit Satzbeispielen entschieden: «ja alle ausser 4 und 11. bei 4 ist tänn an sich nicht üblich. 11 [Übermuet] ist klarer». Dazu gehört, dass in den übrigen kleinen Schreibfragen die häufigere Form gilt.
+
+**Wo das gilt** (Festlegung der leitenden Sitzung): in jedem Kapitel, das nach «Lesefluss zuerst» neu gefasst wird, samt Zitaten und Erklärtexten. Die übrigen Bücher werden nicht eigens vorher umgestellt; sie bekommen die Formen mit ihrer Neufassung. So wird kein Buch zweimal angefasst.
+
+| Nr. | Form | nicht | Regel |
+|---|---|---|---|
+| 1 | `wien e Blueme`, `chan e Frau` | wie e, cha e | vor dem Artikel `e` wie vor `en` und `es` |
+| 2 | `Was söled mer mache?` | Was söled mir mache? | unbetontes «wir» nach dem Verb und nach Bindewörtern (`damit mer`, `wänn mer`); betont und am Satzanfang `Mir`. «mir» für den Wemfall («gib mir») bleibt. Ebenso `wänd mer`, nicht `wämmer` |
+| 3 | `Stroh` | Strau | |
+| 4 | `Dröschplatz` | Tänn | siehe unten |
+| 5 | `danket`, `dienet`, `gsalbet` | dankt, dient, gsalbt | Mittelwort: `hät ihm danket`. Das Nomen bleibt: `de Gsalbti`, `mini Gsalbte` |
+| 6 | `wäge vile Sache` | vilne | Wemfall Mehrzahl |
+| 7 | `gschänkt` | umesuscht | wenn «gratis» gemeint ist: `Gschänkt händ ir s überchoo, gschänkt gänd s wiiter!` ([[MAT.10.8]], [[ROM.3.24]]); `umesuscht` nur für «vergeblich» |
+| 8 | `de Züüge` | de Züüg | Einzahl; «Züüg» ist das Zeug |
+| 9 | `böige`, `sich böige` | büüge | für «beugen» ([[GEN.16.9]], [[PHP.2.10]]); `büüge` nur für «biegen» |
+| 10 | `Bis mir gnädig!` | | Befehlsform von `sii`, bleibt ([[PSA.30.10]], [[LUK.18.13]]) |
+| 11 | `de Übermuet vo dim Herz` | Hochmuet | זָדוֹן in [[OBA.1.3]] und [[JER.49.16]]; bleibt. An anderen Stellen bleibt `Hochmuet`, wo es schon steht |
+| 12 | `dini Fründe` | d Manne, wo du mit ine im Fride gläbt häsch | [[OBA.1.7]], [[JER.38.22]], mit Entscheid beim Vers |
+| 13 | `dänn JHWH hät s gseit` | hät gredt | Schlussformel ([[OBA.1.18]], [[ISA.22.25]], [[ISA.25.8]], [[JOL.3.8]]). Folgt die Rede erst: `dänn JHWH hät gseit: …` ([[ISA.1.2]]; Festlegung der leitenden Sitzung). Wo «reden» selbst das Thema ist, bleibt es ([[AMO.3.8]]) |
+| 14 | `Was de Obadja gseh hät` | D Schau vom Obadja | Überschriften mit חָזוֹן: [[OBA.1.1]], [[ISA.1.1]], [[NAM.1.1]], [[2CH.32.32]], dem Satz angepasst |
+| 15 | `de Tag vo JHWH isch nöch` | nöch isch de Tag vo JHWH | [[OBA.1.15]], [[JOL.1.15]], [[JOL.3.14]], [[ISA.13.6]], [[ZEP.1.7]] |
+| 16 | `e verchehrti und verdrähti Generation` | chrummi | [[PHP.2.15]], [[DEU.32.5]]; mit Dehnungs-h wie `dräht` |
+| 17 | `Truurgwand` | Sacktuech | das raue Gewand zum Trauern (שַׂק, σάκκος): `es Truurgwand aalegge`. «Sacktuech» hört man als Taschentuch. Wo ein Sack für Getreide gemeint ist, bleibt `Sack` |
+
+**Zu Nr. 4:** «Tänn» ist nicht üblich (Andi Neck). `Dröschplatz` hat die leitende Sitzung gewählt, weil `drösche` und `Dröschschlitte` im Bestand stehen und [[LUK.3.17]] schon «Dreschplatz» hat; Andi Neck kann anders entscheiden. Beispiel: `So isch si uf de Dröschplatz abegange` ([[RUT.3.6]]). Betroffen sind 38 Verse, meist in Rut 3, 2. Samuel 24 und 1. Chronik 21.
+
+**Kleine Schreibfragen: die häufigere Form gilt.**
+
+- **Wörter:** `Röiber`, `zerstreut`, `bereue` und `Reue` (aber `es röit mich`), `kümmere`, `Herkunft`, `Muul`, `lingg`, `liechter`, `Freiglasseni`, `Läsart`, `Läsetext`, `Chrankheit`, `mängisch`, `Büüt`, `erchänne` (das Nomen `Erkänntnis` bleibt), `Lüge`, `unghorsam`, `widerspänschtig`, `zweimal`.
+- **Formen:** `graate`, `ratet`, `abgwändt`, `bsiegt`, `gspüürt`, `griife`, `abgmüet`, `sündiget`, `zwänzgscht` (`-zgscht-`), `vo de Sterne`, `tuusig Maa`, `bring ich`, aber `ich säge`, `fangt … aa`.
+- **Kleine Wörter:** `uf em`, `uf s Spiil`, `im Dunkle`, `bis zum Tod`, `das, wo`, `sit`, `zwüsche`, `wiit wäg vo`, `immer nonig`, `im Adam` ([[1CO.15.22]]); `häregange` in einem Wort, auch nach `vor`, `hinder`, `gäge`; am Satzanfang `Aber`.
+- **`i` und `a` vor Vokal,** wo die Regel zu `in` oben nichts anderes sagt: `i alti Schlüüch`, `i andere Sprache`, `i eis`, `i irgend ere`; `a öis`, `a ihm`.
+
 ### Noch nicht entschieden (Stand 2027-01-01)
 
-Diese Formen stehen im Bestand gemischt. Bis zum Entscheid von Andi Neck gilt für neue Texte die Form in der ersten Spalte. Entschiedenes wandert als Regel nach oben, wird über alle Bücher
-angewendet und dann in `scripts/mundart.py` geprüft. Gezählt mit `mundart.korpus()` über Bibeltext und erklärende Texte auf `main`.
+Bis zum Entscheid von Andi Neck gilt für neue Texte die Form in der ersten Spalte. Entschiedenes wandert als Regel nach oben.
 
-| Vorläufig | Andere Form | Anzahl | Frage |
-|---|---|---|---|
-| `wie e Frau` | `wien e Frau` | 53 : 29 | vor Mitlaut; vor Selbstlaut gilt `wien en` |
-| `gsalbt` | `gsalbet` | 98 : 76 | |
-| `vile` | `vilne` | 137 : 62 | Wemfall Mehrzahl: `mit vile Wort` oder `mit vilne Wort` |
-| `graate` | `grate` | 22 : 14 | |
-| `ratet` | `raatet` | 19 : 17 | |
-| `abgwändt` | `abgwändet` | 24 : 15 | |
-| `-zgscht-` | `-zgischt-` | 53 : 30 | |
-| `Fülli` (Menge), `Füli` (junges Pferd) | `Füli` für beides | 31 : 44 | `Füli` meint im Bestand meist die Menge; einzeln anzusehen |
-| `Läsart` | `Lesart` | 92 : 4 | nur in Vermerken; ebenso `Läsetext` oder `Lesetext` |
-| `laa mich … la ghöre` | `laa mich … ghöre` | nicht gezählt | `laa` mit oder ohne `la` vor der Grundform |
-| `de Eländ` | `de Elände` | nicht gezählt | Wemfall Mehrzahl, nach dem Muster `de Arme` |
-| `Züüge` | `Züüg` | 72 : 68 | Einzahl («der Zeuge»); in der Mehrzahl gilt `Züüge` |
-| `bereue` | `beröie` | 11 : 4 | neben `es röit mich`; ebenso das Nomen `Reue` |
-| `im Dunkle` | `im Dunkel` | 21 : 6 | `vor de Pescht, wo im Dunkle umegaat` ([[PSA.91.6]]) gegen `zmitzt i de Nacht und im Dunkel` ([[PRO.7.9]]), `s Gstei im Dunkel` ([[JOB.28.3]]). In [[ISA.59.9]] und [[JOB.30.3]] steht ein zweites Dunkel-Wort daneben oder ein Genitiv danach |
-| `i` vor Eigenschaftswort mit Vokal | `in` | 49 : 15 | ohne Artikel: `nöie Wii i alti Schlüüch` ([[MAT.9.17]]), `i andere Sprache` ([[ACT.2.4]]) gegen `in ewiger Fiindschaft` ([[EZK.25.15]]). Vereinzelt steht `in` auch vor Konsonant: `in wiisse Chleider` ([[JHN.20.12]]) |
-| `i eis`, `i eini`, `i irgend`, `i öppisem`, `i öpperem` | `in eis` … | 39 : 0 | Fürwörter und Zahlwörter mit Vokal, die nicht im Entscheid stehen: `i eis vo de Boot iigstige` ([[LUK.5.3]]), `i irgend ere Bedrängnis` ([[2CO.1.4]]) |
-| `a öis`, `a ihm` | `an öis`, `an ihm` | 492 : 52 | gleiche Frage wie bei `in öis`: `damit ir a öis das lehred` ([[1CO.4.6]]) gegen `bis Bluet an ine abegloffe isch` ([[1KI.18.28]]) |
-| `immer nonig` | `immer no nöd` | 11 : 0 | «immer noch nicht»; folgt der Regel `nonig`, eine prüfende Instanz fragt nach: `Verstönd ir immer nonig?` ([[MRK.8.21]]) |
-| `im Adam` | `in Adam` | 1 : 0 | Name mit Artikel, neben `in Christus` im gleichen Vers: `wie im Adam alli sterbed, eso wärded au in Christus alli läbig gmacht` ([[1CO.15.22]]) |
-| `zerstreut` | `zerströit` | 82 : 10 | |
-| `häregange` | `häre gange` | 45 : 18 | nur nach `vor`, `hinder`, `gäge`: `vor ine häre gange`; gezählt mit `gaa`, `gange`, `gaat`, `gönd` |
-| `cha e` | `chan e` | 5 : 1 | vor dem weiblichen Artikel: `Chan e Frau` ([[ISA.49.15]]) |
-
-Acht weitere Fragen mit Satzbeispielen und Zahlen stehen in der [Mundartprüfung vom 1.1.2027](MUNDARTPRUEFUNG-2027-01.md#neue-zweifelsfälle-für-andi), etwa `mer` oder `mir`, `dient` oder `dienet`, `d Tänn` oder `s Tänn`.
-
-Klar häufiger und nur noch anzugleichen: `Chrankheit` (119 : 28 `Chranket`), `mängisch` (23 : 2 `mängmal`), `Büüt` (80 : 10 `Büüti`), `sit` (216 : 16 `siit`), `erchänne` (392 : 31 `erkänne`; das Nomen `Erkänntnis` bleibt),
-`zwüsche` (528 : 11 `zwüsched`), `bsiegt` (29 : 2 `bsiigt`), `Lüge` (55 : 2 `Lugi`), `abgmüet` (16 : 2 `abgmüeht`), `wiit wäg vo` (206 : 24 `wiit ewäg vo`), `fangt … aa` (211 : 25 `faat … aa`), `ich säge` (150 : 2 `ich säg`).
+| Vorläufig | Andere Form | Frage |
+|---|---|---|
+| `Fülli` (Menge), `Füli` (junges Pferd) | `Füli` für beides | 31 : 44; `Füli` meint im Bestand meist die Menge, einzeln anzusehen |
+| `laa mich … la ghöre` | `laa mich … ghöre` | `laa` mit oder ohne `la` vor der Grundform, nicht gezählt |
+| `de Eländ` | `de Elände` | Wemfall Mehrzahl, nach dem Muster `de Arme`, nicht gezählt |
+| `dass mir s gönd go zämeläse` | `dass mir s go zämeläse gönd` | Wortstellung mit `go` |
 
 ### Gott, Jesus und der Heilige Geist (Entscheid Andi Neck 2026-11-24)
 

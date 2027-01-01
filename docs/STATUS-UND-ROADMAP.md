@@ -17,41 +17,17 @@ Die [Mundartprüfung](MUNDARTPRUEFUNG-2027-01.md) hat die früh übersetzten Bü
 
 Offen, zum Entscheid für Andi Neck:
 - **Acht Zweifelsfälle** mit Satzbeispielen und Zahlen: [Mundartprüfung, «Neue Zweifelsfälle für Andi»](MUNDARTPRUEFUNG-2027-01.md#neue-zweifelsfälle-für-andi), zum Beispiel `mer` oder `mir`, `dient` oder `dienet`.
-- **Gemischte Formen** in [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Noch nicht entschieden». Neu dazu aus v1.77: `i alti Schlüüch` oder `in alti Schlüüch`, `i eis` oder `in eis`, `a öis` oder `an öis`, `immer nonig`, `im Adam`.
+- **Gemischte Formen:** am 1.1.2027 entschieden ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Formen und Wendungen für die Neufassung»); vier Fragen bleiben offen unter «Noch nicht entschieden». Die Bücher bekommen die Formen mit ihrer Neufassung.
 - **Zwei Verse, die man falsch verstehen kann,** beim Gegenlesen aufgefallen, schon älter: [[2KI.18.32]] «Und ir läbed und sterbed nöd» (gemeint: ihr werdet leben und nicht sterben) und [[JER.51.48]] «chömed d Verwüeschter über s» (gemeint ist Babylon).
 
 ### Aus der Probe mit Philipper und Obadja (v1.76, 2027-01-01)
 Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Ergebnis, Vergleich und Aufwand stehen in der [Mundartprobe](MUNDARTPROBE-2027-01.md). Muttersprachlich nicht geprüft. Offen für Andi Neck:
-- **Ob die übrigen Bücher folgen,** und in welcher Reihenfolge.
-- **Wörter, die in zwei Büchern gleich lauten müssen.** In beiden Blindvergleichen gefiel die frühere Wendung besser; derselbe Urtext steht aber auch in einem anderen Buch. Ändern nur in beiden zusammen:
-
-| Stellen | steht jetzt | gefiel besser |
-|---|---|---|
-| [[OBA.1.3]], [[JER.49.16]] | de Übermuet vo dim Herz | de Hochmuet vo dim Herz («Übermuet» klingt nach Ausgelassenheit) |
-| [[OBA.1.7]], [[JER.38.22]] | d Manne, wo du mit ine im Fride gläbt häsch | dini Fründe |
-| [[OBA.1.18]], [[ISA.1.2]], [[ISA.22.25]], [[ISA.25.8]], [[JOL.3.8]] | dänn JHWH hät gredt | dänn JHWH hät s gseit |
-| [[OBA.1.1]], [[ISA.1.1]], [[NAM.1.1]], [[2CH.32.32]] | d Schau vom Obadja | keine der beiden Fassungen; «Schau» hört man als Show. Vorschlag: «Was de Obadja gseh hät» |
-| [[OBA.1.15]], [[JOL.1.15]], [[JOL.3.14]], [[ISA.13.6]], [[ZEP.1.7]] | Dänn nöch isch de Tag vo JHWH | Dänn de Tag vo JHWH isch nöch |
-| [[PHP.2.15]], [[DEU.32.5]] | e verchehrti und verdrähti Generation | e chrummi und verdrähti Generation |
-
+- **Entschieden (Andi Neck 2027-01-01):** Die ganze Bibel wird in Etappen neu gefasst (`python3 scripts/auftrag.py stand`). Die sechs Wendungen, die in zwei Büchern gleich lauten müssen, und die gemischten Formen stehen im Regelwerk ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Formen und Wendungen für die Neufassung»).
 - **Fünf Arbeitsregeln zu [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Abschnitt 4,** gelten seit dem 2027-01-01 als Festlegung der leitenden Sitzung; Andi Neck kann sie bestätigen oder ändern.
 - **Vorschläge zu den Erklärtexten:**
   - Ein Zitat aus der Bibel steht in Erklärtexten nach dem Lesetext; eine wörtlichere Wiedergabe nur mit dem Zusatz «wörtlich» und dem Urtextwort.
   - Nach einem Satz über Gott oder Christus steht in Zusammenfassungen wieder der Name statt «er».
   - Kernanalysen der übrigen Propheten durchsehen: Eine Ankündigung steht auch in der Zusammenfassung in der Zukunft (in Obadja stand teils die Gegenwart).
-- **Mundartformen ohne Regel,** im Bestand gemischt (gezählt mit `mundart.korpus()` über Bibeltext und erklärende Texte, ohne diese zwei Bücher):
-
-| Form | Anzahl | Form | Anzahl |
-|---|---|---|---|
-| `Röiber` / `Räuber` | 56 : 13 | `Strau` / `Stroh` | 32 : 5 |
-| `griife` / `griiffe` | 46 : 20 | `Freiglasseni` / `Freiglaasseni` | 6 : 2 |
-| `vo de Sterne` / `vo de Stern` | 19 : 3 | `das, wo` / `das, was` | 202 : 52 |
-| `büüge` / `böige` | 51 : 20 | `danket` / `dankt` (Mittelwort) | 3 : 6 |
-| `kümmere` / `chümmere` | 51 : 19 | `bis zum Tod` / `bis in Tod` | 24 : 14 |
-| `Herkunft` / `Härkunft` | 57 : 23 | `gspüürt` / `gspürt` | 13 : 4 |
-| `wänd mir` / `wämmer` | 84 : 33 | `uf s Spiil` / `ufs Spiil` | 10 : 7 |
-| | | `zweimal` / `zwei Mal` | 103 : 64 |
-
 - **Regelverstoss in drei Versen anderer Bücher:** `verdrähti`, `verdrähed`, `umdrähe` mit Dehnungs-h statt «verdrääiti» ([[DEU.32.5]]), «verdrääed» ([[PSA.56.5]]), «umdrääie» ([[DEU.23.13]]). `scripts/mundart.py` findet sie noch nicht.
 - **Hochdeutsch:** «so dass» neben «sodass» (28 : 211 im Bibeltext; «so dass» auch in [[OBA.1.9]]); רָעָה heisst in [[OBA.1.13]] «Unglück», sonst oft «Unheil».
 
