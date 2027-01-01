@@ -361,6 +361,9 @@ def schreibe(code, kap, B, G, k, je):
         pro = [x for x in (aussen["BIBLE_PROCESS"] or "").split(",") if x and (lang == "gsw" or not x.startswith("PROC-MUNDART"))]
         if not vorher.get("date") and not (vorher and neu):   # erste Fassung: Regelstand von heute
             pro = pro or regelstand(lang, at)
+        if lang == "de" and vorher and (je["daten"].get("gsw") or {}).get("neu_gefasst") and lies(alt).get("text_by_reference") == texte:
+            pro = []   # Lauf für die neue Mundart: Ein unveränderter Lesetext bekommt keinen neuen Regelstand
+            os.environ.pop("BIBLE_PROCESS", None)
         if neu and not any(x.startswith("PROC-MUNDART@") for x in pro or vorher.get("process") or []):
             raise SystemExit(f"{rid}: neu gefasst, aber ohne Regelstand: BIBLE_PROCESS={','.join(regelstand(lang, at))} setzen")
         if pro:
