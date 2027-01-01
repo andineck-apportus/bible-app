@@ -13,8 +13,8 @@
   "target_translation": "TRANS-PHP-004-001-023-GSW-ZH-WORKING",
   "coverage": "complete",
   "coverage_de": "Jedes der 357 SBLGNT-Tokens ist genau einer Zuordnung zugewiesen.",
-  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/philipper_text.py).",
-  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-13 auf Wunsch von Andi Neck; am 2026-11-21 neu übersetzt (KI-Entwurf, Claude) aus dem griechischen Text (SBLGNT) nach docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt). Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
+  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/buch_text.py).",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-13 auf Wunsch von Andi Neck; am 2027-01-01 neu gefasst (KI-Entwurf, Claude), Lesefluss zuerst, aus dem griechischen Text nach docs/ZUERITUEUETSCH.md. Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
   "knowledge": {
     "asserted_at": "2026-10-13",
     "supersedes": null
@@ -53,7 +53,7 @@
         "TOK-SBLGNT-PHP-004-001-004"
       ],
       "source": "ἀγαπητοὶ",
-      "target": "gliebte",
+      "target": "liebe",
       "kind": "lexical"
     },
     {
@@ -71,7 +71,7 @@
         "TOK-SBLGNT-PHP-004-001-006"
       ],
       "source": "ἐπιπόθητοι",
-      "target": "vermisste",
+      "target": "Ich han Sehnsucht nach öi",
       "kind": "lexical"
     },
     {
@@ -116,7 +116,7 @@
         "TOK-SBLGNT-PHP-004-001-011"
       ],
       "source": "οὕτως",
-      "target": "so",
+      "target": "eso",
       "kind": "lexical"
     },
     {
@@ -125,7 +125,7 @@
         "TOK-SBLGNT-PHP-004-001-012"
       ],
       "source": "στήκετε",
-      "target": "stönd … fescht",
+      "target": "Stönd … fescht",
       "kind": "lexical"
     },
     {
@@ -204,12 +204,20 @@
       "reference": "PHP.4.2",
       "source_tokens": [
         "TOK-SBLGNT-PHP-004-002-006",
-        "TOK-SBLGNT-PHP-004-002-007",
+        "TOK-SBLGNT-PHP-004-002-007"
+      ],
+      "source": "τὸ αὐτὸ",
+      "target": "s Gliich",
+      "kind": "phrase"
+    },
+    {
+      "reference": "PHP.4.2",
+      "source_tokens": [
         "TOK-SBLGNT-PHP-004-002-008"
       ],
-      "source": "τὸ αὐτὸ φρονεῖν",
-      "target": "einig z sii",
-      "kind": "phrase"
+      "source": "φρονεῖν",
+      "target": "Händ … im Sinn",
+      "kind": "lexical"
     },
     {
       "reference": "PHP.4.2",
@@ -317,7 +325,7 @@
         "TOK-SBLGNT-PHP-004-003-011"
       ],
       "source": "ἐν τῷ",
-      "target": "für s",
+      "target": "für",
       "kind": "phrase"
     },
     {
@@ -326,7 +334,7 @@
         "TOK-SBLGNT-PHP-004-003-012"
       ],
       "source": "εὐαγγελίῳ",
-      "target": "Evangelium",
+      "target": "s Evangelium",
       "kind": "lexical"
     },
     {
@@ -350,20 +358,12 @@
     {
       "reference": "PHP.4.3",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-003-015"
-      ],
-      "source": "μετὰ",
-      "target": "zäme",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.3",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-003-015",
         "TOK-SBLGNT-PHP-004-003-016"
       ],
-      "source": "καὶ",
-      "target": "mit",
-      "kind": "lexical"
+      "source": "μετὰ καὶ",
+      "target": "zäme mit",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.3",
@@ -417,7 +417,7 @@
         "TOK-SBLGNT-PHP-004-003-023"
       ],
       "source": "ὧν",
-      "target": "wo",
+      "target": "Iri",
       "kind": "lexical"
     },
     {
@@ -499,7 +499,7 @@
         "TOK-SBLGNT-PHP-004-004-005"
       ],
       "source": "πάλιν",
-      "target": "Nomal",
+      "target": "nomal",
       "kind": "lexical"
     },
     {
@@ -508,7 +508,7 @@
         "TOK-SBLGNT-PHP-004-004-006"
       ],
       "source": "ἐρῶ",
-      "target": "säge ich",
+      "target": "Ich säge s",
       "kind": "lexical"
     },
     {
@@ -527,7 +527,7 @@
         "TOK-SBLGNT-PHP-004-005-002"
       ],
       "source": "τὸ ἐπιεικὲς",
-      "target": "Güeti",
+      "target": "güetig",
       "kind": "phrase"
     },
     {
@@ -536,7 +536,7 @@
         "TOK-SBLGNT-PHP-004-005-003"
       ],
       "source": "ὑμῶν",
-      "target": "Öii",
+      "target": "ir",
       "kind": "lexical"
     },
     {
@@ -545,7 +545,7 @@
         "TOK-SBLGNT-PHP-004-005-004"
       ],
       "source": "γνωσθήτω",
-      "target": "söll … bekannt sii",
+      "target": "söled merke",
       "kind": "lexical"
     },
     {
@@ -554,7 +554,7 @@
         "TOK-SBLGNT-PHP-004-005-005"
       ],
       "source": "πᾶσιν",
-      "target": "allne",
+      "target": "Alli",
       "kind": "lexical"
     },
     {
@@ -599,7 +599,7 @@
         "TOK-SBLGNT-PHP-004-006-001"
       ],
       "source": "μηδὲν",
-      "target": "kei Sorge",
+      "target": "wäge nüüt",
       "kind": "lexical"
     },
     {
@@ -608,7 +608,7 @@
         "TOK-SBLGNT-PHP-004-006-002"
       ],
       "source": "μεριμνᾶτε",
-      "target": "Mached öi",
+      "target": "Mached öi … Sorge",
       "kind": "lexical"
     },
     {
@@ -617,7 +617,7 @@
         "TOK-SBLGNT-PHP-004-006-003"
       ],
       "source": "ἀλλʼ",
-      "target": "sondern",
+      "target": "Nei",
       "kind": "lexical"
     },
     {
@@ -635,26 +635,18 @@
         "TOK-SBLGNT-PHP-004-006-005"
       ],
       "source": "παντὶ",
-      "target": "allem",
+      "target": "jedere Lag",
       "kind": "lexical"
     },
     {
       "reference": "PHP.4.6",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-006-006"
-      ],
-      "source": "τῇ",
-      "target": "dur",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.6",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-006-006",
         "TOK-SBLGNT-PHP-004-006-007"
       ],
-      "source": "προσευχῇ",
-      "target": "Bätte",
-      "kind": "lexical"
+      "source": "τῇ προσευχῇ",
+      "target": "Bätted",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.6",
@@ -672,26 +664,18 @@
         "TOK-SBLGNT-PHP-004-006-010"
       ],
       "source": "τῇ δεήσει",
-      "target": "Flehe",
+      "target": "bitted",
       "kind": "phrase"
     },
     {
       "reference": "PHP.4.6",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-006-011"
-      ],
-      "source": "μετʼ",
-      "target": "mit",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.6",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-006-011",
         "TOK-SBLGNT-PHP-004-006-012"
       ],
-      "source": "εὐχαριστίας",
-      "target": "Dank",
-      "kind": "lexical"
+      "source": "μετʼ εὐχαριστίας",
+      "target": "danked em debii",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.6",
@@ -700,7 +684,7 @@
         "TOK-SBLGNT-PHP-004-006-014"
       ],
       "source": "τὰ αἰτήματα",
-      "target": "Aaliige",
+      "target": "uf em Herz händ",
       "kind": "phrase"
     },
     {
@@ -709,7 +693,7 @@
         "TOK-SBLGNT-PHP-004-006-015"
       ],
       "source": "ὑμῶν",
-      "target": "öii",
+      "target": "ir",
       "kind": "lexical"
     },
     {
@@ -718,25 +702,17 @@
         "TOK-SBLGNT-PHP-004-006-016"
       ],
       "source": "γνωριζέσθω",
-      "target": "bringed",
+      "target": "säged",
       "kind": "lexical"
     },
     {
       "reference": "PHP.4.6",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-006-017"
-      ],
-      "source": "πρὸς",
-      "target": "vor",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.6",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-006-017",
         "TOK-SBLGNT-PHP-004-006-018",
         "TOK-SBLGNT-PHP-004-006-019"
       ],
-      "source": "τὸν θεόν",
+      "source": "πρὸς τὸν θεόν",
       "target": "Gott",
       "kind": "phrase"
     },
@@ -746,7 +722,7 @@
         "TOK-SBLGNT-PHP-004-007-001"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Dänn",
       "kind": "lexical"
     },
     {
@@ -783,7 +759,7 @@
         "TOK-SBLGNT-PHP-004-007-006"
       ],
       "source": "ἡ",
-      "target": "wo",
+      "target": "Dä Fride",
       "kind": "lexical"
     },
     {
@@ -792,7 +768,7 @@
         "TOK-SBLGNT-PHP-004-007-007"
       ],
       "source": "ὑπερέχουσα",
-      "target": "übersteigt",
+      "target": "grösser als",
       "kind": "lexical"
     },
     {
@@ -801,7 +777,7 @@
         "TOK-SBLGNT-PHP-004-007-008"
       ],
       "source": "πάντα",
-      "target": "jede",
+      "target": "alles",
       "kind": "lexical"
     },
     {
@@ -810,7 +786,7 @@
         "TOK-SBLGNT-PHP-004-007-009"
       ],
       "source": "νοῦν",
-      "target": "Verstand",
+      "target": "wo me cha verstaa",
       "kind": "lexical"
     },
     {
@@ -819,7 +795,7 @@
         "TOK-SBLGNT-PHP-004-007-010"
       ],
       "source": "φρουρήσει",
-      "target": "bewacht",
+      "target": "wird … bewache",
       "kind": "lexical"
     },
     {
@@ -881,12 +857,20 @@
     {
       "reference": "PHP.4.7",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-007-019",
+        "TOK-SBLGNT-PHP-004-007-019"
+      ],
+      "source": "Χριστῷ",
+      "target": "Christus",
+      "kind": "lexical"
+    },
+    {
+      "reference": "PHP.4.7",
+      "source_tokens": [
         "TOK-SBLGNT-PHP-004-007-020"
       ],
-      "source": "Χριστῷ Ἰησοῦ",
-      "target": "Christus Jesus",
-      "kind": "phrase"
+      "source": "Ἰησοῦ",
+      "target": "Jesus",
+      "kind": "lexical"
     },
     {
       "reference": "PHP.4.8",
@@ -895,7 +879,7 @@
         "TOK-SBLGNT-PHP-004-008-002"
       ],
       "source": "Τὸ λοιπόν",
-      "target": "Im Übrige",
+      "target": "Und no öppis",
       "kind": "phrase"
     },
     {
@@ -913,7 +897,7 @@
         "TOK-SBLGNT-PHP-004-008-004"
       ],
       "source": "ὅσα",
-      "target": "Was",
+      "target": "was",
       "kind": "lexical"
     },
     {
@@ -949,7 +933,7 @@
         "TOK-SBLGNT-PHP-004-008-008"
       ],
       "source": "σεμνά",
-      "target": "ehrbar",
+      "target": "Achtig verdient",
       "kind": "lexical"
     },
     {
@@ -1027,20 +1011,12 @@
     {
       "reference": "PHP.4.8",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-008-017"
-      ],
-      "source": "εἴ",
-      "target": "wänn s … git",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.8",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-008-017",
         "TOK-SBLGNT-PHP-004-008-018"
       ],
-      "source": "τις",
-      "target": "irgend e",
-      "kind": "lexical"
+      "source": "εἴ τις",
+      "target": "alles, wo",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.8",
@@ -1048,7 +1024,7 @@
         "TOK-SBLGNT-PHP-004-008-019"
       ],
       "source": "ἀρετὴ",
-      "target": "Tugend",
+      "target": "guet isch",
       "kind": "lexical"
     },
     {
@@ -1063,29 +1039,13 @@
     {
       "reference": "PHP.4.8",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-008-021"
-      ],
-      "source": "εἴ",
-      "target": "wänn s … git",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.8",
-      "source_tokens": [
-        "TOK-SBLGNT-PHP-004-008-022"
-      ],
-      "source": "τις",
-      "target": "irgend es",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.8",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-008-021",
+        "TOK-SBLGNT-PHP-004-008-022",
         "TOK-SBLGNT-PHP-004-008-023"
       ],
-      "source": "ἔπαινος",
-      "target": "Lob",
-      "kind": "lexical"
+      "source": "εἴ τις ἔπαινος",
+      "target": "Lob verdient",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.8",
@@ -1093,7 +1053,7 @@
         "TOK-SBLGNT-PHP-004-008-024"
       ],
       "source": "ταῦτα",
-      "target": "das",
+      "target": "über das",
       "kind": "lexical"
     },
     {
@@ -1102,7 +1062,7 @@
         "TOK-SBLGNT-PHP-004-008-025"
       ],
       "source": "λογίζεσθε",
-      "target": "bedänked",
+      "target": "Dänked … naa",
       "kind": "lexical"
     },
     {
@@ -1111,7 +1071,7 @@
         "TOK-SBLGNT-PHP-004-009-001"
       ],
       "source": "ἃ",
-      "target": "Was",
+      "target": "was",
       "kind": "lexical"
     },
     {
@@ -1183,7 +1143,7 @@
         "TOK-SBLGNT-PHP-004-009-009"
       ],
       "source": "εἴδετε",
-      "target": "gseh händ",
+      "target": "gseh",
       "kind": "lexical"
     },
     {
@@ -1192,7 +1152,7 @@
         "TOK-SBLGNT-PHP-004-009-010"
       ],
       "source": "ἐν",
-      "target": "a",
+      "target": "bi",
       "kind": "lexical"
     },
     {
@@ -1219,7 +1179,7 @@
         "TOK-SBLGNT-PHP-004-009-013"
       ],
       "source": "πράσσετε",
-      "target": "tüend",
+      "target": "Mached",
       "kind": "lexical"
     },
     {
@@ -1228,7 +1188,7 @@
         "TOK-SBLGNT-PHP-004-009-014"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Dänn",
       "kind": "lexical"
     },
     {
@@ -1273,7 +1233,7 @@
         "TOK-SBLGNT-PHP-004-009-019"
       ],
       "source": "ἔσται",
-      "target": "isch",
+      "target": "wird … sii",
       "kind": "lexical"
     },
     {
@@ -1309,8 +1269,9 @@
         "TOK-SBLGNT-PHP-004-010-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "PHP.4.10",
@@ -1336,7 +1297,7 @@
         "TOK-SBLGNT-PHP-004-010-005"
       ],
       "source": "μεγάλως",
-      "target": "sehr",
+      "target": "fescht",
       "kind": "lexical"
     },
     {
@@ -1355,7 +1316,7 @@
         "TOK-SBLGNT-PHP-004-010-008"
       ],
       "source": "ἤδη ποτὲ",
-      "target": "ändlich",
+      "target": "äntli",
       "kind": "phrase"
     },
     {
@@ -1364,7 +1325,7 @@
         "TOK-SBLGNT-PHP-004-010-009"
       ],
       "source": "ἀνεθάλετε",
-      "target": "ir … wider ufblüet sind",
+      "target": "wider ufblüet isch",
       "kind": "lexical"
     },
     {
@@ -1374,7 +1335,7 @@
         "TOK-SBLGNT-PHP-004-010-013"
       ],
       "source": "τὸ φρονεῖν",
-      "target": "z sorge",
+      "target": "öii Sorg",
       "kind": "phrase"
     },
     {
@@ -1383,7 +1344,7 @@
         "TOK-SBLGNT-PHP-004-010-011"
       ],
       "source": "ὑπὲρ",
-      "target": "für",
+      "target": "um",
       "kind": "lexical"
     },
     {
@@ -1411,7 +1372,7 @@
         "TOK-SBLGNT-PHP-004-010-016"
       ],
       "source": "καὶ",
-      "target": "au",
+      "target": "scho",
       "kind": "lexical"
     },
     {
@@ -1420,7 +1381,7 @@
         "TOK-SBLGNT-PHP-004-010-017"
       ],
       "source": "ἐφρονεῖτε",
-      "target": "Ir händ … dra dänkt",
+      "target": "Ir händ … dänkt",
       "kind": "lexical"
     },
     {
@@ -1429,7 +1390,7 @@
         "TOK-SBLGNT-PHP-004-010-018"
       ],
       "source": "ἠκαιρεῖσθε",
-      "target": "es hät öi d Glägeheit gfehlt",
+      "target": "händ ir kei Glägeheit ghaa",
       "kind": "lexical"
     },
     {
@@ -1438,7 +1399,7 @@
         "TOK-SBLGNT-PHP-004-010-019"
       ],
       "source": "δέ",
-      "target": "aber",
+      "target": "nur",
       "kind": "lexical"
     },
     {
@@ -1447,26 +1408,18 @@
         "TOK-SBLGNT-PHP-004-011-001"
       ],
       "source": "οὐχ",
-      "target": "Nöd",
+      "target": "nöd",
       "kind": "lexical"
     },
     {
       "reference": "PHP.4.11",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-011-002"
-      ],
-      "source": "ὅτι",
-      "target": "dass",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.11",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-011-002",
         "TOK-SBLGNT-PHP-004-011-003"
       ],
-      "source": "καθʼ",
-      "target": "wäge",
-      "kind": "lexical"
+      "source": "ὅτι καθʼ",
+      "target": "wil",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.11",
@@ -1474,7 +1427,7 @@
         "TOK-SBLGNT-PHP-004-011-004"
       ],
       "source": "ὑστέρησιν",
-      "target": "Mangel",
+      "target": "mir öppis fehlt",
       "kind": "lexical"
     },
     {
@@ -1483,7 +1436,7 @@
         "TOK-SBLGNT-PHP-004-011-005"
       ],
       "source": "λέγω",
-      "target": "säg",
+      "target": "Ich säge das",
       "kind": "lexical"
     },
     {
@@ -1492,7 +1445,7 @@
         "TOK-SBLGNT-PHP-004-011-006"
       ],
       "source": "ἐγὼ",
-      "target": "ich",
+      "target": "Ich",
       "kind": "lexical"
     },
     {
@@ -1501,7 +1454,7 @@
         "TOK-SBLGNT-PHP-004-011-007"
       ],
       "source": "γὰρ",
-      "target": "dänn",
+      "target": "nämli",
       "kind": "lexical"
     },
     {
@@ -1510,27 +1463,19 @@
         "TOK-SBLGNT-PHP-004-011-008"
       ],
       "source": "ἔμαθον",
-      "target": "han glernt",
+      "target": "han … glernt",
       "kind": "lexical"
     },
     {
       "reference": "PHP.4.11",
       "source_tokens": [
         "TOK-SBLGNT-PHP-004-011-009",
-        "TOK-SBLGNT-PHP-004-011-010"
-      ],
-      "source": "ἐν οἷς",
-      "target": "wo",
-      "kind": "phrase"
-    },
-    {
-      "reference": "PHP.4.11",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-011-010",
         "TOK-SBLGNT-PHP-004-011-011"
       ],
-      "source": "εἰμι",
-      "target": "ich au bi",
-      "kind": "lexical"
+      "source": "ἐν οἷς εἰμι",
+      "target": "egal wie s mir gaat",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.11",
@@ -1554,20 +1499,12 @@
     {
       "reference": "PHP.4.12",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-012-002"
-      ],
-      "source": "καὶ",
-      "target": "au",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.12",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-012-002",
         "TOK-SBLGNT-PHP-004-012-003"
       ],
-      "source": "ταπεινοῦσθαι",
+      "source": "καὶ ταπεινοῦσθαι",
       "target": "mit wenig uschoo",
-      "kind": "lexical"
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.12",
@@ -1599,47 +1536,15 @@
     {
       "reference": "PHP.4.12",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-012-007"
-      ],
-      "source": "ἐν",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.12",
-      "source_tokens": [
-        "TOK-SBLGNT-PHP-004-012-008"
-      ],
-      "source": "παντὶ",
-      "target": "allem",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.12",
-      "source_tokens": [
-        "TOK-SBLGNT-PHP-004-012-009"
-      ],
-      "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.12",
-      "source_tokens": [
-        "TOK-SBLGNT-PHP-004-012-010"
-      ],
-      "source": "ἐν",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.12",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-012-007",
+        "TOK-SBLGNT-PHP-004-012-008",
+        "TOK-SBLGNT-PHP-004-012-009",
+        "TOK-SBLGNT-PHP-004-012-010",
         "TOK-SBLGNT-PHP-004-012-011"
       ],
-      "source": "πᾶσιν",
-      "target": "jedem",
-      "kind": "lexical"
+      "source": "ἐν παντὶ καὶ ἐν πᾶσιν",
+      "target": "für jedi Lag",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.12",
@@ -1647,7 +1552,7 @@
         "TOK-SBLGNT-PHP-004-012-012"
       ],
       "source": "μεμύημαι",
-      "target": "bin ich iigweiht",
+      "target": "Ich känne s Gheimnis",
       "kind": "lexical"
     },
     {
@@ -1675,7 +1580,7 @@
         "TOK-SBLGNT-PHP-004-012-016"
       ],
       "source": "πεινᾶν",
-      "target": "hungere",
+      "target": "Hunger haa",
       "kind": "lexical"
     },
     {
@@ -1685,7 +1590,7 @@
         "TOK-SBLGNT-PHP-004-012-018"
       ],
       "source": "καὶ περισσεύειν",
-      "target": "Überfluss haa",
+      "target": "meh als gnueg haa",
       "kind": "phrase"
     },
     {
@@ -1703,7 +1608,7 @@
         "TOK-SBLGNT-PHP-004-012-020"
       ],
       "source": "ὑστερεῖσθαι",
-      "target": "Mangel liide",
+      "target": "z wenig haa",
       "kind": "lexical"
     },
     {
@@ -1712,7 +1617,7 @@
         "TOK-SBLGNT-PHP-004-013-001"
       ],
       "source": "πάντα",
-      "target": "Alles",
+      "target": "alles",
       "kind": "lexical"
     },
     {
@@ -1721,7 +1626,7 @@
         "TOK-SBLGNT-PHP-004-013-002"
       ],
       "source": "ἰσχύω",
-      "target": "chan ich",
+      "target": "Ich cha",
       "kind": "lexical"
     },
     {
@@ -1736,20 +1641,12 @@
     {
       "reference": "PHP.4.13",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-013-004"
-      ],
-      "source": "τῷ",
-      "target": "dä",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.13",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-013-004",
         "TOK-SBLGNT-PHP-004-013-005"
       ],
-      "source": "ἐνδυναμοῦντί",
-      "target": "starch macht",
-      "kind": "lexical"
+      "source": "τῷ ἐνδυναμοῦντί",
+      "target": "dä, wo … starch macht",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.13",
@@ -1766,7 +1663,7 @@
         "TOK-SBLGNT-PHP-004-014-001"
       ],
       "source": "πλὴν",
-      "target": "Aber",
+      "target": "Und doch",
       "kind": "lexical"
     },
     {
@@ -1784,7 +1681,7 @@
         "TOK-SBLGNT-PHP-004-014-003"
       ],
       "source": "ἐποιήσατε",
-      "target": "ir händ … dra taa",
+      "target": "händ ir … dra taa",
       "kind": "lexical"
     },
     {
@@ -1793,7 +1690,7 @@
         "TOK-SBLGNT-PHP-004-014-004"
       ],
       "source": "συγκοινωνήσαντές",
-      "target": "dass ir … Aateil gnoo händ",
+      "target": "mit mir teilt händ",
       "kind": "lexical"
     },
     {
@@ -1802,26 +1699,18 @@
         "TOK-SBLGNT-PHP-004-014-005"
       ],
       "source": "μου",
-      "target": "minere",
+      "target": "mini",
       "kind": "lexical"
     },
     {
       "reference": "PHP.4.14",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-014-006"
-      ],
-      "source": "τῇ",
-      "target": "a",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.14",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-014-006",
         "TOK-SBLGNT-PHP-004-014-007"
       ],
-      "source": "θλίψει",
-      "target": "Not",
-      "kind": "lexical"
+      "source": "τῇ θλίψει",
+      "target": "Bedrängnis",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.15",
@@ -1829,7 +1718,7 @@
         "TOK-SBLGNT-PHP-004-015-001"
       ],
       "source": "Οἴδατε",
-      "target": "wüssed",
+      "target": "Ir wüssed s",
       "kind": "lexical"
     },
     {
@@ -1838,7 +1727,7 @@
         "TOK-SBLGNT-PHP-004-015-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "ja",
       "kind": "lexical"
     },
     {
@@ -1865,7 +1754,7 @@
         "TOK-SBLGNT-PHP-004-015-005"
       ],
       "source": "Φιλιππήσιοι",
-      "target": "Ir Philipper",
+      "target": "ir Philipper",
       "kind": "lexical"
     },
     {
@@ -1876,61 +1765,37 @@
       "source": "ὅτι",
       "target": null,
       "kind": "untranslated",
-      "note": "ὅτι leitet de Inhalt vom Wüsse ii; mit em Doppelpunkt widergää"
+      "note": "als Doppelpunkt widergää"
     },
     {
       "reference": "PHP.4.15",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-015-007"
-      ],
-      "source": "ἐν",
-      "target": "am",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.15",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-015-007",
         "TOK-SBLGNT-PHP-004-015-008"
       ],
-      "source": "ἀρχῇ",
-      "target": "Aafang",
-      "kind": "lexical"
+      "source": "ἐν ἀρχῇ",
+      "target": "Wo s … aagfange hät",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.15",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-015-009"
-      ],
-      "source": "τοῦ",
-      "target": "vom",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.15",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-015-009",
         "TOK-SBLGNT-PHP-004-015-010"
       ],
-      "source": "εὐαγγελίου",
-      "target": "Evangelium",
-      "kind": "lexical"
+      "source": "τοῦ εὐαγγελίου",
+      "target": "mit em Evangelium",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.15",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-015-011"
-      ],
-      "source": "ὅτε",
-      "target": "Wo",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.15",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-015-011",
         "TOK-SBLGNT-PHP-004-015-012"
       ],
-      "source": "ἐξῆλθον",
-      "target": "ufbroche bi",
-      "kind": "lexical"
+      "source": "ὅτε ἐξῆλθον",
+      "target": "ich … wiiterzoge bi",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.15",
@@ -1993,7 +1858,7 @@
         "TOK-SBLGNT-PHP-004-015-020"
       ],
       "source": "εἰς λόγον",
-      "target": "uf d Rächnig",
+      "target": "wänn s um … gange isch",
       "kind": "phrase"
     },
     {
@@ -2002,7 +1867,7 @@
         "TOK-SBLGNT-PHP-004-015-021"
       ],
       "source": "δόσεως",
-      "target": "vo Gää",
+      "target": "s Gää",
       "kind": "lexical"
     },
     {
@@ -2020,7 +1885,7 @@
         "TOK-SBLGNT-PHP-004-015-023"
       ],
       "source": "λήμψεως",
-      "target": "Näh",
+      "target": "s Näh",
       "kind": "lexical"
     },
     {
@@ -2030,7 +1895,7 @@
         "TOK-SBLGNT-PHP-004-015-025"
       ],
       "source": "εἰ μὴ",
-      "target": "usser",
+      "target": "nur",
       "kind": "phrase"
     },
     {
@@ -2057,7 +1922,7 @@
         "TOK-SBLGNT-PHP-004-016-001"
       ],
       "source": "ὅτι",
-      "target": "Dänn",
+      "target": "ja",
       "kind": "lexical"
     },
     {
@@ -2066,7 +1931,7 @@
         "TOK-SBLGNT-PHP-004-016-002"
       ],
       "source": "καὶ",
-      "target": "au",
+      "target": "Au",
       "kind": "lexical"
     },
     {
@@ -2102,29 +1967,13 @@
     {
       "reference": "PHP.4.16",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-016-009"
-      ],
-      "source": "εἰς",
-      "target": "für",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.16",
-      "source_tokens": [
-        "TOK-SBLGNT-PHP-004-016-010"
-      ],
-      "source": "τὴν",
-      "target": "das",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.16",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-016-009",
+        "TOK-SBLGNT-PHP-004-016-010",
         "TOK-SBLGNT-PHP-004-016-011"
       ],
-      "source": "χρείαν",
-      "target": "wo ich bruucht han",
-      "kind": "lexical"
+      "source": "εἰς τὴν χρείαν",
+      "target": "wo ich s nötig ghaa han",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.16",
@@ -2150,26 +1999,19 @@
         "TOK-SBLGNT-PHP-004-017-001"
       ],
       "source": "οὐχ",
-      "target": "Nöd",
+      "target": "nöd",
       "kind": "lexical"
     },
     {
       "reference": "PHP.4.17",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-017-002"
+        "TOK-SBLGNT-PHP-004-017-002",
+        "TOK-SBLGNT-PHP-004-017-003",
+        "TOK-SBLGNT-PHP-004-017-007"
       ],
-      "source": "ὅτι",
-      "target": "dass",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.17",
-      "source_tokens": [
-        "TOK-SBLGNT-PHP-004-017-003"
-      ],
-      "source": "ἐπιζητῶ",
-      "target": "uus wär",
-      "kind": "lexical"
+      "source": "ὅτι ἐπιζητῶ ἐπιζητῶ",
+      "target": "Es gaat mir",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.17",
@@ -2178,7 +2020,7 @@
         "TOK-SBLGNT-PHP-004-017-005"
       ],
       "source": "τὸ δόμα",
-      "target": "uf s Gschänk",
+      "target": "um s Gschänk",
       "kind": "phrase"
     },
     {
@@ -2193,29 +2035,12 @@
     {
       "reference": "PHP.4.17",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-017-007"
-      ],
-      "source": "ἐπιζητῶ",
-      "target": "ich bi uus uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.17",
-      "source_tokens": [
-        "TOK-SBLGNT-PHP-004-017-008"
-      ],
-      "source": "τὸν",
-      "target": "d",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.17",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-017-008",
         "TOK-SBLGNT-PHP-004-017-009"
       ],
-      "source": "καρπὸν",
-      "target": "Frucht",
-      "kind": "lexical"
+      "source": "τὸν καρπὸν",
+      "target": "d Frucht",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.17",
@@ -2232,7 +2057,7 @@
         "TOK-SBLGNT-PHP-004-017-011"
       ],
       "source": "πλεονάζοντα",
-      "target": "sich … vermehrt",
+      "target": "immer meh wird",
       "kind": "lexical"
     },
     {
@@ -2277,7 +2102,7 @@
         "TOK-SBLGNT-PHP-004-018-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "ja",
       "kind": "lexical"
     },
     {
@@ -2313,7 +2138,7 @@
         "TOK-SBLGNT-PHP-004-018-006"
       ],
       "source": "πεπλήρωμαι",
-      "target": "Ich han alles, wo ich bruuche",
+      "target": "Mir fehlt nüüt",
       "kind": "lexical"
     },
     {
@@ -2322,26 +2147,18 @@
         "TOK-SBLGNT-PHP-004-018-007"
       ],
       "source": "δεξάμενος",
-      "target": "sit ich … überchoo han",
+      "target": "sit mir … bracht hät",
       "kind": "lexical"
     },
     {
       "reference": "PHP.4.18",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-018-008"
-      ],
-      "source": "παρὰ",
-      "target": "vom",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.18",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-018-008",
         "TOK-SBLGNT-PHP-004-018-009"
       ],
-      "source": "Ἐπαφροδίτου",
-      "target": "Epaphroditus",
-      "kind": "lexical"
+      "source": "παρὰ Ἐπαφροδίτου",
+      "target": "de Epaphroditus",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.18",
@@ -2351,7 +2168,7 @@
         "TOK-SBLGNT-PHP-004-018-012"
       ],
       "source": "τὰ παρʼ ὑμῶν",
-      "target": "öii Gabe",
+      "target": "wo ir mir gschickt händ",
       "kind": "phrase"
     },
     {
@@ -2360,7 +2177,7 @@
         "TOK-SBLGNT-PHP-004-018-013"
       ],
       "source": "ὀσμὴν",
-      "target": "en Duft",
+      "target": "en … Duft",
       "kind": "lexical"
     },
     {
@@ -2369,7 +2186,7 @@
         "TOK-SBLGNT-PHP-004-018-014"
       ],
       "source": "εὐωδίας",
-      "target": "wo guet schmöckt",
+      "target": "feine",
       "kind": "lexical"
     },
     {
@@ -2396,7 +2213,7 @@
         "TOK-SBLGNT-PHP-004-018-017"
       ],
       "source": "εὐάρεστον",
-      "target": "und wo ihm gfallt",
+      "target": "wo ihm gfallt",
       "kind": "lexical"
     },
     {
@@ -2406,7 +2223,7 @@
         "TOK-SBLGNT-PHP-004-018-019"
       ],
       "source": "τῷ θεῷ",
-      "target": "wo Gott",
+      "target": "Gott",
       "kind": "phrase"
     },
     {
@@ -2425,7 +2242,7 @@
         "TOK-SBLGNT-PHP-004-019-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -2434,7 +2251,7 @@
         "TOK-SBLGNT-PHP-004-019-004"
       ],
       "source": "μου",
-      "target": "Min",
+      "target": "min",
       "kind": "lexical"
     },
     {
@@ -2443,7 +2260,7 @@
         "TOK-SBLGNT-PHP-004-019-005"
       ],
       "source": "πληρώσει",
-      "target": "git",
+      "target": "wird … gää",
       "kind": "lexical"
     },
     {
@@ -2461,7 +2278,7 @@
         "TOK-SBLGNT-PHP-004-019-007"
       ],
       "source": "χρείαν",
-      "target": "wo ir bruuched",
+      "target": "was ir bruuched",
       "kind": "lexical"
     },
     {
@@ -2479,7 +2296,7 @@
         "TOK-SBLGNT-PHP-004-019-009"
       ],
       "source": "κατὰ",
-      "target": "nach",
+      "target": "us",
       "kind": "lexical"
     },
     {
@@ -2504,20 +2321,12 @@
     {
       "reference": "PHP.4.19",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-019-013"
-      ],
-      "source": "ἐν",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.19",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-019-013",
         "TOK-SBLGNT-PHP-004-019-014"
       ],
-      "source": "δόξῃ",
-      "target": "Herrlichkeit",
-      "kind": "lexical"
+      "source": "ἐν δόξῃ",
+      "target": "herrliche",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.19",
@@ -2531,12 +2340,20 @@
     {
       "reference": "PHP.4.19",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-019-016",
+        "TOK-SBLGNT-PHP-004-019-016"
+      ],
+      "source": "Χριστῷ",
+      "target": "Christus",
+      "kind": "lexical"
+    },
+    {
+      "reference": "PHP.4.19",
+      "source_tokens": [
         "TOK-SBLGNT-PHP-004-019-017"
       ],
-      "source": "Χριστῷ Ἰησοῦ",
-      "target": "Christus Jesus",
-      "kind": "phrase"
+      "source": "Ἰησοῦ",
+      "target": "Jesus",
+      "kind": "lexical"
     },
     {
       "reference": "PHP.4.20",
@@ -2554,8 +2371,9 @@
         "TOK-SBLGNT-PHP-004-020-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "staat elei und hät i de Mundart keis eigets Wort"
     },
     {
       "reference": "PHP.4.20",
@@ -2587,20 +2405,12 @@
     {
       "reference": "PHP.4.20",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-020-007"
-      ],
-      "source": "ἡ",
-      "target": "d",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.20",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-020-007",
         "TOK-SBLGNT-PHP-004-020-008"
       ],
-      "source": "δόξα",
-      "target": "Ehr",
-      "kind": "lexical"
+      "source": "ἡ δόξα",
+      "target": "d Ehr",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.20",
@@ -2671,12 +2481,20 @@
     {
       "reference": "PHP.4.21",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-021-005",
+        "TOK-SBLGNT-PHP-004-021-005"
+      ],
+      "source": "Χριστῷ",
+      "target": "Christus",
+      "kind": "lexical"
+    },
+    {
+      "reference": "PHP.4.21",
+      "source_tokens": [
         "TOK-SBLGNT-PHP-004-021-006"
       ],
-      "source": "Χριστῷ Ἰησοῦ",
-      "target": "Christus Jesus",
-      "kind": "phrase"
+      "source": "Ἰησοῦ",
+      "target": "Jesus",
+      "kind": "lexical"
     },
     {
       "reference": "PHP.4.21",
@@ -2729,7 +2547,7 @@
         "TOK-SBLGNT-PHP-004-021-012"
       ],
       "source": "ἀδελφοί",
-      "target": "Gschwüschterti",
+      "target": "Brüeder und Schwöschtere",
       "kind": "lexical"
     },
     {
@@ -2772,20 +2590,12 @@
     {
       "reference": "PHP.4.22",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-022-006"
-      ],
-      "source": "μάλιστα",
-      "target": "bsunders",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.22",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-022-006",
         "TOK-SBLGNT-PHP-004-022-007"
       ],
-      "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "source": "μάλιστα δὲ",
+      "target": "bsunders",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.22",
@@ -2799,20 +2609,12 @@
     {
       "reference": "PHP.4.22",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-022-009"
-      ],
-      "source": "ἐκ",
-      "target": "us",
-      "kind": "lexical"
-    },
-    {
-      "reference": "PHP.4.22",
-      "source_tokens": [
+        "TOK-SBLGNT-PHP-004-022-009",
         "TOK-SBLGNT-PHP-004-022-010"
       ],
-      "source": "τῆς",
-      "target": "em",
-      "kind": "lexical"
+      "source": "ἐκ τῆς",
+      "target": "us em",
+      "kind": "phrase"
     },
     {
       "reference": "PHP.4.22",
@@ -2871,12 +2673,20 @@
     {
       "reference": "PHP.4.23",
       "source_tokens": [
-        "TOK-SBLGNT-PHP-004-023-005",
+        "TOK-SBLGNT-PHP-004-023-005"
+      ],
+      "source": "Ἰησοῦ",
+      "target": "Jesus",
+      "kind": "lexical"
+    },
+    {
+      "reference": "PHP.4.23",
+      "source_tokens": [
         "TOK-SBLGNT-PHP-004-023-006"
       ],
-      "source": "Ἰησοῦ Χριστοῦ",
-      "target": "Jesus Christus",
-      "kind": "phrase"
+      "source": "Χριστοῦ",
+      "target": "Christus",
+      "kind": "lexical"
     },
     {
       "reference": "PHP.4.23",
@@ -2908,10 +2718,19 @@
     }
   ],
   "version": {
-    "date": "2026-12-28",
-    "process": null,
-    "sources": null,
-    "change_de": "Mundartformen «deet», «bin ich», «chan ich» und «morn» nach dem Vergleich mit echten Züritüütsch-Texten (Entscheid Andi Neck; docs/ZUERITUEUETSCH.md)"
+    "date": null,
+    "process": [
+      "PROC-UEBERSETZUNG@1.5",
+      "PROC-MUNDART@3.0",
+      "PROC-LESARTEN@1.0"
+    ],
+    "sources": [
+      "SRC-CNTR-TRANSCRIPTIONS",
+      "SRC-MACULA-GREEK",
+      "SRC-SBLGNT-2010",
+      "SRC-SBLGNT-APPARATUS"
+    ],
+    "change_de": "Züritüütsch neu gefasst nach «Lesefluss zuerst» (Entscheid Andi Neck 2027-01-01): neu aus dem Urtext übersetzt, geprüft und mit der früheren Fassung blind verglichen"
   },
   "revision_log": [
     {

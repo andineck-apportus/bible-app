@@ -13,8 +13,8 @@
   "target_translation": "TRANS-OBA-001-001-021-GSW-ZH-WORKING",
   "coverage": "complete",
   "coverage_de": "Jedes der 435 Morphem-Tokens ist genau einer Zuordnung zugewiesen.",
-  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/obadja_text.py).",
-  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-13 auf Wunsch von Andi Neck; am 2026-11-21 neu übersetzt (KI-Entwurf, Claude) aus dem hebräischen Text (WLC) nach docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt). Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
+  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/buch_text.py).",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-13 auf Wunsch von Andi Neck; am 2027-01-01 neu gefasst (KI-Entwurf, Claude), Lesefluss zuerst, aus dem hebräischen Text nach docs/ZUERITUEUETSCH.md. Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
   "knowledge": {
     "asserted_at": "2026-10-13",
     "supersedes": null
@@ -26,7 +26,7 @@
         "TOK-WLC-OBA-001-001-001"
       ],
       "source": "חֲז֖וֹן",
-      "target": "D Schauig",
+      "target": "D Schau",
       "kind": "lexical"
     },
     {
@@ -99,7 +99,7 @@
         "TOK-WLC-OBA-001-001-010"
       ],
       "source": "שְׁמוּעָ֨ה",
-      "target": "e Nachricht",
+      "target": "E Nachricht",
       "kind": "lexical"
     },
     {
@@ -108,27 +108,19 @@
         "TOK-WLC-OBA-001-001-011"
       ],
       "source": "שָׁמַ֜עְנוּ",
-      "target": "Mir händ … ghört",
+      "target": "händ mir … ghört",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.1",
       "source_tokens": [
         "TOK-WLC-OBA-001-001-012",
-        "TOK-WLC-OBA-001-001-013"
-      ],
-      "source": "מֵ אֵ֤ת",
-      "target": "vo",
-      "kind": "phrase"
-    },
-    {
-      "reference": "OBA.1.1",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-001-013",
         "TOK-WLC-OBA-001-001-014"
       ],
-      "source": "יְהוָה֙",
-      "target": "JHWH",
-      "kind": "lexical"
+      "source": "מֵ אֵ֤ת יְהוָה֙",
+      "target": "vo JHWH",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.1",
@@ -151,20 +143,12 @@
     {
       "reference": "OBA.1.1",
       "source_tokens": [
-        "TOK-WLC-OBA-001-001-017"
-      ],
-      "source": "בַּ",
-      "target": "under",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.1",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-001-017",
         "TOK-WLC-OBA-001-001-018"
       ],
-      "source": "גּוֹיִ֣ם",
-      "target": "d Völker",
-      "kind": "lexical"
+      "source": "בַּ גּוֹיִ֣ם",
+      "target": "under d Natione",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.1",
@@ -190,8 +174,9 @@
         "TOK-WLC-OBA-001-001-021"
       ],
       "source": "וְ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.1",
@@ -205,38 +190,22 @@
     {
       "reference": "OBA.1.1",
       "source_tokens": [
-        "TOK-WLC-OBA-001-001-023"
-      ],
-      "source": "עָלֶי",
-      "target": "gäge",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.1",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-001-023",
         "TOK-WLC-OBA-001-001-024"
       ],
-      "source": "הָ",
-      "target": "Edom",
-      "kind": "lexical"
+      "source": "עָלֶי הָ",
+      "target": "gäge Edom",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.1",
       "source_tokens": [
-        "TOK-WLC-OBA-001-001-025"
-      ],
-      "source": "לַ",
-      "target": "in",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.1",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-001-025",
         "TOK-WLC-OBA-001-001-026"
       ],
-      "source": "מִּלְחָמָֽה",
-      "target": "Chrieg",
-      "kind": "lexical"
+      "source": "לַ מִּלְחָמָֽה",
+      "target": "in Kampf",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.2",
@@ -259,38 +228,22 @@
     {
       "reference": "OBA.1.2",
       "source_tokens": [
-        "TOK-WLC-OBA-001-002-003"
-      ],
-      "source": "נְתַתִּ֖י",
-      "target": "ich han … gmacht",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.2",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-002-003",
         "TOK-WLC-OBA-001-002-004"
       ],
-      "source": "ךָ",
-      "target": "dich",
-      "kind": "lexical"
+      "source": "נְתַתִּ֖י ךָ",
+      "target": "ich han dich … gmacht",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.2",
       "source_tokens": [
-        "TOK-WLC-OBA-001-002-005"
-      ],
-      "source": "בַּ",
-      "target": "under",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.2",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-002-005",
         "TOK-WLC-OBA-001-002-006"
       ],
-      "source": "גּוֹיִ֑ם",
-      "target": "de Völker",
-      "kind": "lexical"
+      "source": "בַּ גּוֹיִ֑ם",
+      "target": "under de Natione",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.2",
@@ -298,7 +251,7 @@
         "TOK-WLC-OBA-001-002-007"
       ],
       "source": "בָּז֥וּי",
-      "target": "verachtet",
+      "target": "bisch … verachtet",
       "kind": "lexical"
     },
     {
@@ -307,7 +260,7 @@
         "TOK-WLC-OBA-001-002-008"
       ],
       "source": "אַתָּ֖ה",
-      "target": "du bisch",
+      "target": "Du",
       "kind": "lexical"
     },
     {
@@ -316,7 +269,7 @@
         "TOK-WLC-OBA-001-002-009"
       ],
       "source": "מְאֹֽד",
-      "target": "sehr",
+      "target": "ganz und gar",
       "kind": "lexical"
     },
     {
@@ -325,26 +278,18 @@
         "TOK-WLC-OBA-001-003-001"
       ],
       "source": "זְד֤וֹן",
-      "target": "De Hochmuet",
+      "target": "De Übermuet",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.3",
       "source_tokens": [
-        "TOK-WLC-OBA-001-003-002"
-      ],
-      "source": "לִבְּ",
-      "target": "Herz",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.3",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-003-002",
         "TOK-WLC-OBA-001-003-003"
       ],
-      "source": "ךָ֙",
-      "target": "vo dim",
-      "kind": "lexical"
+      "source": "לִבְּ ךָ֙",
+      "target": "vo dim Herz",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.3",
@@ -370,26 +315,18 @@
         "TOK-WLC-OBA-001-003-006"
       ],
       "source": "שֹׁכְנִ֥י",
-      "target": "dich, wo … wohnt",
+      "target": "Du wohnsch",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.3",
       "source_tokens": [
-        "TOK-WLC-OBA-001-003-007"
-      ],
-      "source": "בְ",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.3",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-003-007",
         "TOK-WLC-OBA-001-003-008"
       ],
-      "source": "חַגְוֵי",
-      "target": "de Chlüft",
-      "kind": "lexical"
+      "source": "בְ חַגְוֵי",
+      "target": "i de Chlüft",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.3",
@@ -406,62 +343,30 @@
         "TOK-WLC-OBA-001-003-010"
       ],
       "source": "מְר֣וֹם",
-      "target": "höch obe",
+      "target": "ganz höch obe",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.3",
       "source_tokens": [
-        "TOK-WLC-OBA-001-003-011"
-      ],
-      "source": "שִׁבְתּ֑",
-      "target": "Daheim",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.3",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-003-011",
         "TOK-WLC-OBA-001-003-012"
       ],
-      "source": "וֹ",
-      "target": "sis",
-      "kind": "lexical"
+      "source": "שִׁבְתּ֑ וֹ",
+      "target": "bisch du dihei",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.3",
       "source_tokens": [
-        "TOK-WLC-OBA-001-003-013"
-      ],
-      "source": "אֹמֵ֣ר",
-      "target": "seit",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.3",
-      "source_tokens": [
-        "TOK-WLC-OBA-001-003-014"
-      ],
-      "source": "בְּ",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.3",
-      "source_tokens": [
-        "TOK-WLC-OBA-001-003-015"
-      ],
-      "source": "לִבּ֔",
-      "target": "Herz",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.3",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-003-013",
+        "TOK-WLC-OBA-001-003-014",
+        "TOK-WLC-OBA-001-003-015",
         "TOK-WLC-OBA-001-003-016"
       ],
-      "source": "וֹ",
-      "target": "sim",
-      "kind": "lexical"
+      "source": "אֹמֵ֣ר בְּ לִבּ֔ וֹ",
+      "target": "du dänksch",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.3",
@@ -478,7 +383,7 @@
         "TOK-WLC-OBA-001-003-018"
       ],
       "source": "יוֹרִדֵ֖",
-      "target": "holt",
+      "target": "holt … abe",
       "kind": "lexical"
     },
     {
@@ -496,7 +401,7 @@
         "TOK-WLC-OBA-001-003-020"
       ],
       "source": "אָֽרֶץ",
-      "target": "abe uf de Bode",
+      "target": "uf de Bode",
       "kind": "lexical"
     },
     {
@@ -514,26 +419,18 @@
         "TOK-WLC-OBA-001-004-002"
       ],
       "source": "תַּגְבִּ֣יהַּ",
-      "target": "du au so höch ufestiigsch",
+      "target": "du au so höch bausch",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.4",
       "source_tokens": [
-        "TOK-WLC-OBA-001-004-003"
-      ],
-      "source": "כַּ",
-      "target": "wie",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.4",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-004-003",
         "TOK-WLC-OBA-001-004-004"
       ],
-      "source": "נֶּ֔שֶׁר",
-      "target": "de Adler",
-      "kind": "lexical"
+      "source": "כַּ נֶּ֔שֶׁר",
+      "target": "wie de Adler",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.4",
@@ -556,20 +453,12 @@
     {
       "reference": "OBA.1.4",
       "source_tokens": [
-        "TOK-WLC-OBA-001-004-007"
-      ],
-      "source": "בֵּ֥ין",
-      "target": "zwüsche",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.4",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-004-007",
         "TOK-WLC-OBA-001-004-008"
       ],
-      "source": "כּֽוֹכָבִ֖ים",
-      "target": "de Sterne",
-      "kind": "lexical"
+      "source": "בֵּ֥ין כּֽוֹכָבִ֖ים",
+      "target": "zwüsche de Sterne",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.4",
@@ -577,62 +466,38 @@
         "TOK-WLC-OBA-001-004-009"
       ],
       "source": "שִׂ֣ים",
-      "target": "gsetzt isch",
+      "target": "isch",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.4",
       "source_tokens": [
-        "TOK-WLC-OBA-001-004-010"
-      ],
-      "source": "קִנֶּ֑",
-      "target": "Näscht",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.4",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-004-010",
         "TOK-WLC-OBA-001-004-011"
       ],
-      "source": "ךָ",
-      "target": "dis",
-      "kind": "lexical"
+      "source": "קִנֶּ֑ ךָ",
+      "target": "dis Näscht",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.4",
       "source_tokens": [
-        "TOK-WLC-OBA-001-004-012"
-      ],
-      "source": "מִ",
-      "target": "vo",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.4",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-004-012",
         "TOK-WLC-OBA-001-004-013"
       ],
-      "source": "שָּׁ֥ם",
-      "target": "deet",
-      "kind": "lexical"
+      "source": "מִ שָּׁ֥ם",
+      "target": "vo deet",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.4",
       "source_tokens": [
-        "TOK-WLC-OBA-001-004-014"
-      ],
-      "source": "אוֹרִֽידְ",
-      "target": "hole ich … abe",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.4",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-004-014",
         "TOK-WLC-OBA-001-004-015"
       ],
-      "source": "ךָ֖",
-      "target": "dich",
-      "kind": "lexical"
+      "source": "אוֹרִֽידְ ךָ֖",
+      "target": "hol ich dich abe",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.4",
@@ -682,20 +547,12 @@
     {
       "reference": "OBA.1.5",
       "source_tokens": [
-        "TOK-WLC-OBA-001-005-004"
-      ],
-      "source": "לְ",
-      "target": "zu",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.5",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-005-004",
         "TOK-WLC-OBA-001-005-005"
       ],
-      "source": "ךָ֙",
-      "target": "dir",
-      "kind": "lexical"
+      "source": "לְ ךָ֙",
+      "target": "zu dir",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.5",
@@ -703,7 +560,7 @@
         "TOK-WLC-OBA-001-005-006"
       ],
       "source": "אִם",
-      "target": "wänn",
+      "target": "oder",
       "kind": "lexical"
     },
     {
@@ -730,7 +587,7 @@
         "TOK-WLC-OBA-001-005-009"
       ],
       "source": "אֵ֣יךְ",
-      "target": "wie bisch du",
+      "target": "Wie",
       "kind": "lexical"
     },
     {
@@ -739,7 +596,7 @@
         "TOK-WLC-OBA-001-005-010"
       ],
       "source": "נִדְמֵ֔יתָה",
-      "target": "vernichtet worde",
+      "target": "bisch du vernichtet worde",
       "kind": "lexical"
     },
     {
@@ -750,7 +607,7 @@
       "source": "הֲ",
       "target": null,
       "kind": "untranslated",
-      "note": "Fragewort הֲ; dur d Satzstellig usdruckt"
+      "note": "הֲ; im Tüütsche dur d Wortstellig usdruckt"
     },
     {
       "reference": "OBA.1.5",
@@ -777,7 +634,7 @@
         "TOK-WLC-OBA-001-005-015"
       ],
       "source": "דַּיָּ֑ ם",
-      "target": "was si bruuched",
+      "target": "bis si gnueg händ",
       "kind": "phrase"
     },
     {
@@ -810,20 +667,12 @@
     {
       "reference": "OBA.1.5",
       "source_tokens": [
-        "TOK-WLC-OBA-001-005-019"
-      ],
-      "source": "לָ֔",
-      "target": "zu",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.5",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-005-019",
         "TOK-WLC-OBA-001-005-020"
       ],
-      "source": "ךְ",
-      "target": "dir",
-      "kind": "lexical"
+      "source": "לָ֔ ךְ",
+      "target": "zu dir",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.5",
@@ -833,7 +682,7 @@
       "source": "הֲ",
       "target": null,
       "kind": "untranslated",
-      "note": "Fragewort הֲ; dur d Satzstellig usdruckt"
+      "note": "הֲ; im Tüütsche dur d Wortstellig usdruckt"
     },
     {
       "reference": "OBA.1.5",
@@ -859,7 +708,7 @@
         "TOK-WLC-OBA-001-005-024"
       ],
       "source": "עֹלֵלֽוֹת",
-      "target": "e Nachläsi",
+      "target": "e Nachläs",
       "kind": "lexical"
     },
     {
@@ -877,7 +726,7 @@
         "TOK-WLC-OBA-001-006-002"
       ],
       "source": "נֶחְפְּשׂ֣וּ",
-      "target": "händ si … dursuecht",
+      "target": "hät me … dursuecht",
       "kind": "lexical"
     },
     {
@@ -904,7 +753,7 @@
         "TOK-WLC-OBA-001-006-005"
       ],
       "source": "מַצְפֻּנָֽי",
-      "target": "versteckte Schätz",
+      "target": "verborgene Schätz",
       "kind": "lexical"
     },
     {
@@ -922,44 +771,28 @@
         "TOK-WLC-OBA-001-007-001"
       ],
       "source": "עַֽד",
-      "target": "Bis",
+      "target": "bis a",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.7",
       "source_tokens": [
-        "TOK-WLC-OBA-001-007-002"
-      ],
-      "source": "הַ",
-      "target": "a",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.7",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-007-002",
         "TOK-WLC-OBA-001-007-003"
       ],
-      "source": "גְּב֣וּל",
+      "source": "הַ גְּב֣וּל",
       "target": "d Gränze",
-      "kind": "lexical"
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.7",
       "source_tokens": [
-        "TOK-WLC-OBA-001-007-004"
-      ],
-      "source": "שִׁלְּח֗וּ",
-      "target": "händ si … gjagt",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.7",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-007-004",
         "TOK-WLC-OBA-001-007-005"
       ],
-      "source": "ךָ",
-      "target": "dich",
-      "kind": "lexical"
+      "source": "שִׁלְּח֗וּ ךָ",
+      "target": "händ dich … abgschobe",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.7",
@@ -967,101 +800,69 @@
         "TOK-WLC-OBA-001-007-006"
       ],
       "source": "כֹּ֚ל",
-      "target": "alli",
+      "target": "Alli",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.7",
       "source_tokens": [
         "TOK-WLC-OBA-001-007-007",
-        "TOK-WLC-OBA-001-007-008"
+        "TOK-WLC-OBA-001-007-008",
+        "TOK-WLC-OBA-001-007-009"
       ],
-      "source": "אַנְשֵׁ֣י בְרִיתֶ֔",
-      "target": "Verbündete",
+      "source": "אַנְשֵׁ֣י בְרִיתֶ֔ ךָ",
+      "target": "wo mit dir im Bund sind",
       "kind": "phrase"
     },
     {
       "reference": "OBA.1.7",
       "source_tokens": [
-        "TOK-WLC-OBA-001-007-009"
-      ],
-      "source": "ךָ",
-      "target": "dini",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.7",
-      "source_tokens": [
-        "TOK-WLC-OBA-001-007-010"
-      ],
-      "source": "הִשִּׁיא֛וּ",
-      "target": "si händ … tüüscht",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.7",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-007-010",
         "TOK-WLC-OBA-001-007-011"
       ],
-      "source": "ךָ",
-      "target": "dich",
-      "kind": "lexical"
+      "source": "הִשִּׁיא֛וּ ךָ",
+      "target": "händ dich … tüüscht",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.7",
       "source_tokens": [
         "TOK-WLC-OBA-001-007-012",
-        "TOK-WLC-OBA-001-007-013"
-      ],
-      "source": "יָכְל֥וּ לְ",
-      "target": "si händ … überwältigt",
-      "kind": "phrase"
-    },
-    {
-      "reference": "OBA.1.7",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-007-013",
         "TOK-WLC-OBA-001-007-014"
       ],
-      "source": "ךָ֖",
-      "target": "dich",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.7",
-      "source_tokens": [
-        "TOK-WLC-OBA-001-007-015",
-        "TOK-WLC-OBA-001-007-016"
-      ],
-      "source": "אַנְשֵׁ֣י שְׁלֹמֶ֑",
-      "target": "Fründe",
+      "source": "יָכְל֥וּ לְ ךָ֖",
+      "target": "händ dich bezwunge",
       "kind": "phrase"
     },
     {
       "reference": "OBA.1.7",
       "source_tokens": [
+        "TOK-WLC-OBA-001-007-015"
+      ],
+      "source": "אַנְשֵׁ֣י",
+      "target": "D Manne",
+      "kind": "lexical"
+    },
+    {
+      "reference": "OBA.1.7",
+      "source_tokens": [
+        "TOK-WLC-OBA-001-007-016",
         "TOK-WLC-OBA-001-007-017"
       ],
-      "source": "ךָ",
-      "target": "dini",
-      "kind": "lexical"
+      "source": "שְׁלֹמֶ֑ ךָ",
+      "target": "wo du mit ine im Fride gläbt häsch",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.7",
       "source_tokens": [
-        "TOK-WLC-OBA-001-007-018"
-      ],
-      "source": "לַחְמְ",
-      "target": "Brot",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.7",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-007-018",
         "TOK-WLC-OBA-001-007-019"
       ],
-      "source": "ךָ֗",
-      "target": "dis",
-      "kind": "lexical"
+      "source": "לַחְמְ ךָ֗",
+      "target": "Mit dim Brot",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.7",
@@ -1069,7 +870,7 @@
         "TOK-WLC-OBA-001-007-020"
       ],
       "source": "יָשִׂ֤ימוּ",
-      "target": "legged si",
+      "target": "stelled si",
       "kind": "lexical"
     },
     {
@@ -1078,26 +879,18 @@
         "TOK-WLC-OBA-001-007-021"
       ],
       "source": "מָזוֹר֙",
-      "target": "als Falle",
+      "target": "e Falle",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.7",
       "source_tokens": [
-        "TOK-WLC-OBA-001-007-022"
-      ],
-      "source": "תַּחְתֶּ֔י",
-      "target": "under",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.7",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-007-022",
         "TOK-WLC-OBA-001-007-023"
       ],
-      "source": "ךָ",
-      "target": "dich",
-      "kind": "lexical"
+      "source": "תַּחְתֶּ֔י ךָ",
+      "target": "dir",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.7",
@@ -1105,7 +898,7 @@
         "TOK-WLC-OBA-001-007-024"
       ],
       "source": "אֵ֥ין",
-      "target": "hät kein",
+      "target": "fehlt",
       "kind": "lexical"
     },
     {
@@ -1114,7 +907,7 @@
         "TOK-WLC-OBA-001-007-025"
       ],
       "source": "תְּבוּנָ֖ה",
-      "target": "Verstand",
+      "target": "d Iisicht",
       "kind": "lexical"
     },
     {
@@ -1124,36 +917,29 @@
         "TOK-WLC-OBA-001-007-027"
       ],
       "source": "בּֽ וֹ",
-      "target": "Er",
+      "target": "Dir",
       "kind": "phrase"
     },
     {
       "reference": "OBA.1.8",
       "source_tokens": [
-        "TOK-WLC-OBA-001-008-001"
-      ],
-      "source": "הֲ",
-      "target": null,
-      "kind": "untranslated",
-      "note": "Fragewort הֲ; dur d Satzstellig usdruckt"
-    },
-    {
-      "reference": "OBA.1.8",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-008-001",
         "TOK-WLC-OBA-001-008-002"
       ],
-      "source": "ל֛וֹא",
-      "target": "nöd",
-      "kind": "lexical"
+      "source": "הֲ ל֛וֹא",
+      "target": "öppe nöd",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.8",
       "source_tokens": [
-        "TOK-WLC-OBA-001-008-003"
+        "TOK-WLC-OBA-001-008-003",
+        "TOK-WLC-OBA-001-008-005",
+        "TOK-WLC-OBA-001-008-006"
       ],
-      "source": "בַּ",
-      "target": "a",
-      "kind": "lexical"
+      "source": "בַּ הַ ה֖וּא",
+      "target": "a säbem",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.8",
@@ -1163,16 +949,6 @@
       "source": "יּ֥וֹם",
       "target": "Tag",
       "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.8",
-      "source_tokens": [
-        "TOK-WLC-OBA-001-008-005",
-        "TOK-WLC-OBA-001-008-006"
-      ],
-      "source": "הַ ה֖וּא",
-      "target": "däm",
-      "kind": "phrase"
     },
     {
       "reference": "OBA.1.8",
@@ -1200,7 +976,7 @@
       "source": "וְ",
       "target": null,
       "kind": "untranslated",
-      "note": "Verbindigswort וְ vor em Verb; nöd eigens widergää"
+      "note": "וְ vor em Verb; im Tüütsche nöd eige widergää"
     },
     {
       "reference": "OBA.1.8",
@@ -1208,7 +984,7 @@
         "TOK-WLC-OBA-001-008-010"
       ],
       "source": "הַאֲבַדְתִּ֤י",
-      "target": "Wird ich … vernichte",
+      "target": "Vernicht ich",
       "kind": "lexical"
     },
     {
@@ -1217,26 +993,18 @@
         "TOK-WLC-OBA-001-008-011"
       ],
       "source": "חֲכָמִים֙",
-      "target": "di Wiise",
+      "target": "di wiise Lüüt",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.8",
       "source_tokens": [
-        "TOK-WLC-OBA-001-008-012"
-      ],
-      "source": "מֵֽ",
-      "target": "us",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.8",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-008-012",
         "TOK-WLC-OBA-001-008-013"
       ],
-      "source": "אֱד֔וֹם",
-      "target": "Edom",
-      "kind": "lexical"
+      "source": "מֵֽ אֱד֔וֹם",
+      "target": "in Edom",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.8",
@@ -1253,26 +1021,18 @@
         "TOK-WLC-OBA-001-008-015"
       ],
       "source": "תְבוּנָ֖ה",
-      "target": "de Verstand",
+      "target": "d Iisicht",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.8",
       "source_tokens": [
-        "TOK-WLC-OBA-001-008-016"
-      ],
-      "source": "מֵ",
-      "target": "vom",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.8",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-008-016",
         "TOK-WLC-OBA-001-008-017"
       ],
-      "source": "הַ֥ר",
-      "target": "Gebirg",
-      "kind": "lexical"
+      "source": "מֵ הַ֥ר",
+      "target": "uf em Gebirg",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.8",
@@ -1280,7 +1040,7 @@
         "TOK-WLC-OBA-001-008-018"
       ],
       "source": "עֵשָֽׂו",
-      "target": "vo Esau",
+      "target": "Esau",
       "kind": "lexical"
     },
     {
@@ -1298,26 +1058,18 @@
         "TOK-WLC-OBA-001-009-002"
       ],
       "source": "חַתּ֥וּ",
-      "target": "verschräcked",
+      "target": "de Schrecke packt",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.9",
       "source_tokens": [
-        "TOK-WLC-OBA-001-009-003"
-      ],
-      "source": "גִבּוֹרֶ֖י",
-      "target": "Helde",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.9",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-009-003",
         "TOK-WLC-OBA-001-009-004"
       ],
-      "source": "ךָ",
-      "target": "dini",
-      "kind": "lexical"
+      "source": "גִבּוֹרֶ֖י ךָ",
+      "target": "dini Helde",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.9",
@@ -1334,7 +1086,7 @@
         "TOK-WLC-OBA-001-009-006"
       ],
       "source": "לְמַ֧עַן",
-      "target": "so dass",
+      "target": "und eso",
       "kind": "lexical"
     },
     {
@@ -1343,7 +1095,7 @@
         "TOK-WLC-OBA-001-009-007"
       ],
       "source": "יִכָּֽרֶת",
-      "target": "umchunnt",
+      "target": "wird … usgrottet",
       "kind": "lexical"
     },
     {
@@ -1358,20 +1110,12 @@
     {
       "reference": "OBA.1.9",
       "source_tokens": [
-        "TOK-WLC-OBA-001-009-009"
-      ],
-      "source": "מֵ",
-      "target": "vom",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.9",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-009-009",
         "TOK-WLC-OBA-001-009-010"
       ],
-      "source": "הַ֥ר",
-      "target": "Gebirg",
-      "kind": "lexical"
+      "source": "מֵ הַ֥ר",
+      "target": "uf em Gebirg",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.9",
@@ -1379,26 +1123,18 @@
         "TOK-WLC-OBA-001-009-011"
       ],
       "source": "עֵשָׂ֖ו",
-      "target": "vo Esau",
+      "target": "Esau",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.9",
       "source_tokens": [
-        "TOK-WLC-OBA-001-009-012"
-      ],
-      "source": "מִ",
-      "target": "im",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.9",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-009-012",
         "TOK-WLC-OBA-001-009-013"
       ],
-      "source": "קָּֽטֶל",
-      "target": "Gmetzel",
-      "kind": "lexical"
+      "source": "מִ קָּֽטֶל",
+      "target": "im Gmetzel",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.10",
@@ -1415,26 +1151,18 @@
         "TOK-WLC-OBA-001-010-002"
       ],
       "source": "חֲמַ֛ס",
-      "target": "de Gwalt",
+      "target": "de Gwalttat",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.10",
       "source_tokens": [
-        "TOK-WLC-OBA-001-010-003"
-      ],
-      "source": "אָחִ֥י",
-      "target": "Brüeder",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.10",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-010-003",
         "TOK-WLC-OBA-001-010-004"
       ],
-      "source": "ךָ",
-      "target": "a dim",
-      "kind": "lexical"
+      "source": "אָחִ֥י ךָ",
+      "target": "a dim Brüeder",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.10",
@@ -1448,20 +1176,12 @@
     {
       "reference": "OBA.1.10",
       "source_tokens": [
-        "TOK-WLC-OBA-001-010-006"
-      ],
-      "source": "תְּכַסְּ",
-      "target": "deckt … zue",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.10",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-010-006",
         "TOK-WLC-OBA-001-010-007"
       ],
-      "source": "ךָ֣",
-      "target": "dich",
-      "kind": "lexical"
+      "source": "תְּכַסְּ ךָ֣",
+      "target": "deckt dich … zue",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.10",
@@ -1493,38 +1213,22 @@
     {
       "reference": "OBA.1.10",
       "source_tokens": [
-        "TOK-WLC-OBA-001-010-011"
-      ],
-      "source": "לְ",
-      "target": "für",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.10",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-010-011",
         "TOK-WLC-OBA-001-010-012"
       ],
-      "source": "עוֹלָֽם",
-      "target": "immer",
-      "kind": "lexical"
+      "source": "לְ עוֹלָֽם",
+      "target": "für immer",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.11",
       "source_tokens": [
-        "TOK-WLC-OBA-001-011-001"
-      ],
-      "source": "בְּ",
-      "target": "am",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.11",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-011-001",
         "TOK-WLC-OBA-001-011-002"
       ],
-      "source": "יוֹם֙",
-      "target": "Tag",
-      "kind": "lexical"
+      "source": "בְּ יוֹם֙",
+      "target": "Am Tag",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.11",
@@ -1532,7 +1236,7 @@
         "TOK-WLC-OBA-001-011-003"
       ],
       "source": "עֲמָֽדְ",
-      "target": "bisch … gstande",
+      "target": "gstande bisch",
       "kind": "lexical"
     },
     {
@@ -1541,7 +1245,7 @@
         "TOK-WLC-OBA-001-011-004"
       ],
       "source": "ךָ֣",
-      "target": "Du",
+      "target": "wo du",
       "kind": "lexical"
     },
     {
@@ -1557,20 +1261,12 @@
     {
       "reference": "OBA.1.11",
       "source_tokens": [
-        "TOK-WLC-OBA-001-011-007"
-      ],
-      "source": "בְּ",
-      "target": "A däm",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.11",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-011-007",
         "TOK-WLC-OBA-001-011-008"
       ],
-      "source": "י֛וֹם",
-      "target": "Tag",
-      "kind": "lexical"
+      "source": "בְּ י֛וֹם",
+      "target": "am Tag",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.11",
@@ -1578,7 +1274,7 @@
         "TOK-WLC-OBA-001-011-009"
       ],
       "source": "שְׁב֥וֹת",
-      "target": "wäggfüert händ",
+      "target": "wäggschleppt händ",
       "kind": "lexical"
     },
     {
@@ -1593,20 +1289,12 @@
     {
       "reference": "OBA.1.11",
       "source_tokens": [
-        "TOK-WLC-OBA-001-011-011"
-      ],
-      "source": "חֵיל֑",
-      "target": "Vermöge",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.11",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-011-011",
         "TOK-WLC-OBA-001-011-012"
       ],
-      "source": "וֹ",
-      "target": "sis",
-      "kind": "lexical"
+      "source": "חֵיל֑ וֹ",
+      "target": "sis Vermöge",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.11",
@@ -1632,26 +1320,18 @@
         "TOK-WLC-OBA-001-011-015"
       ],
       "source": "בָּ֣אוּ",
-      "target": "iidrunge sind",
+      "target": "ine choo sind",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.11",
       "source_tokens": [
-        "TOK-WLC-OBA-001-011-016"
-      ],
-      "source": "שְׁעָרָ֗י",
-      "target": "Tor",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.11",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-011-016",
         "TOK-WLC-OBA-001-011-017"
       ],
-      "source": "ו",
-      "target": "sini",
-      "kind": "lexical"
+      "source": "שְׁעָרָ֗י ו",
+      "target": "dur sini Tor",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.11",
@@ -1665,20 +1345,12 @@
     {
       "reference": "OBA.1.11",
       "source_tokens": [
-        "TOK-WLC-OBA-001-011-019"
-      ],
-      "source": "עַל",
-      "target": "über",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.11",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-011-019",
         "TOK-WLC-OBA-001-011-020"
       ],
-      "source": "יְרוּשָׁלִַ֨ם֙",
-      "target": "Jerusalem",
-      "kind": "lexical"
+      "source": "עַל יְרוּשָׁלִַ֨ם֙",
+      "target": "über Jerusalem",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.11",
@@ -1722,7 +1394,7 @@
         "TOK-WLC-OBA-001-011-025"
       ],
       "source": "כְּ",
-      "target": "wie",
+      "target": "wien",
       "kind": "lexical"
     },
     {
@@ -1737,20 +1409,12 @@
     {
       "reference": "OBA.1.11",
       "source_tokens": [
-        "TOK-WLC-OBA-001-011-027"
-      ],
-      "source": "מֵ",
-      "target": "vo",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.11",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-011-027",
         "TOK-WLC-OBA-001-011-028"
       ],
-      "source": "הֶֽם",
-      "target": "ine",
-      "kind": "lexical"
+      "source": "מֵ הֶֽם",
+      "target": "vo ine",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.12",
@@ -1758,8 +1422,9 @@
         "TOK-WLC-OBA-001-012-001"
       ],
       "source": "וְ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.12",
@@ -1776,80 +1441,48 @@
         "TOK-WLC-OBA-001-012-003"
       ],
       "source": "תֵּ֤רֶא",
-      "target": "lueg … abe",
+      "target": "Lueg … schadefroh zue",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.12",
       "source_tokens": [
-        "TOK-WLC-OBA-001-012-004"
-      ],
-      "source": "בְ",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.12",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-012-004",
         "TOK-WLC-OBA-001-012-005"
       ],
-      "source": "יוֹם",
-      "target": "de Tag",
-      "kind": "lexical"
+      "source": "בְ יוֹם",
+      "target": "am Tag",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.12",
       "source_tokens": [
-        "TOK-WLC-OBA-001-012-006"
-      ],
-      "source": "אָחִ֨י",
-      "target": "Brüeder",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.12",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-012-006",
         "TOK-WLC-OBA-001-012-007"
       ],
-      "source": "ךָ֙",
-      "target": "vo dim",
-      "kind": "lexical"
+      "source": "אָחִ֨י ךָ֙",
+      "target": "vo dim Brüeder",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.12",
       "source_tokens": [
-        "TOK-WLC-OBA-001-012-008"
-      ],
-      "source": "בְּ",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.12",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-012-008",
         "TOK-WLC-OBA-001-012-009"
       ],
-      "source": "י֣וֹם",
-      "target": "de Tag",
-      "kind": "lexical"
+      "source": "בְּ י֣וֹם",
+      "target": "am Tag",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.12",
       "source_tokens": [
-        "TOK-WLC-OBA-001-012-010"
-      ],
-      "source": "נָכְר֔",
-      "target": "Unglück",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.12",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-012-010",
         "TOK-WLC-OBA-001-012-011"
       ],
-      "source": "וֹ",
-      "target": "vo sim",
-      "kind": "lexical"
+      "source": "נָכְר֔ וֹ",
+      "target": "vo sim Unglück",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.12",
@@ -1857,8 +1490,9 @@
         "TOK-WLC-OBA-001-012-012"
       ],
       "source": "וְ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.12",
@@ -1875,7 +1509,7 @@
         "TOK-WLC-OBA-001-012-014"
       ],
       "source": "תִּשְׂמַ֥ח",
-      "target": "fröi dich",
+      "target": "Fröi dich",
       "kind": "lexical"
     },
     {
@@ -1890,56 +1524,32 @@
     {
       "reference": "OBA.1.12",
       "source_tokens": [
-        "TOK-WLC-OBA-001-012-016"
-      ],
-      "source": "בְנֵֽי",
-      "target": "d Söhn",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.12",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-012-016",
         "TOK-WLC-OBA-001-012-017"
       ],
-      "source": "יְהוּדָ֖ה",
-      "target": "vo Juda",
-      "kind": "lexical"
+      "source": "בְנֵֽי יְהוּדָ֖ה",
+      "target": "d Judäer",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.12",
       "source_tokens": [
-        "TOK-WLC-OBA-001-012-018"
-      ],
-      "source": "בְּ",
-      "target": "am",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.12",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-012-018",
         "TOK-WLC-OBA-001-012-019"
       ],
-      "source": "י֣וֹם",
-      "target": "Tag",
-      "kind": "lexical"
+      "source": "בְּ י֣וֹם",
+      "target": "am Tag",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.12",
       "source_tokens": [
-        "TOK-WLC-OBA-001-012-020"
-      ],
-      "source": "אָבְדָ֑",
-      "target": "Undergang",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.12",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-012-020",
         "TOK-WLC-OBA-001-012-021"
       ],
-      "source": "ם",
-      "target": "vo irem",
-      "kind": "lexical"
+      "source": "אָבְדָ֑ ם",
+      "target": "vo irem Undergang",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.12",
@@ -1947,8 +1557,9 @@
         "TOK-WLC-OBA-001-012-022"
       ],
       "source": "וְ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.12",
@@ -1965,44 +1576,28 @@
         "TOK-WLC-OBA-001-012-024"
       ],
       "source": "תַּגְדֵּ֥ל",
-      "target": "riiss … uf",
+      "target": "Riiss … uuf",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.12",
       "source_tokens": [
-        "TOK-WLC-OBA-001-012-025"
-      ],
-      "source": "פִּ֖י",
-      "target": "Muul",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.12",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-012-025",
         "TOK-WLC-OBA-001-012-026"
       ],
-      "source": "ךָ",
-      "target": "dis",
-      "kind": "lexical"
+      "source": "פִּ֖י ךָ",
+      "target": "s Muul",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.12",
       "source_tokens": [
-        "TOK-WLC-OBA-001-012-027"
-      ],
-      "source": "בְּ",
-      "target": "am",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.12",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-012-027",
         "TOK-WLC-OBA-001-012-028"
       ],
-      "source": "י֥וֹם",
-      "target": "Tag",
-      "kind": "lexical"
+      "source": "בְּ י֥וֹם",
+      "target": "am Tag",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.12",
@@ -2028,80 +1623,48 @@
         "TOK-WLC-OBA-001-013-002"
       ],
       "source": "תָּב֤וֹא",
-      "target": "Chumm",
+      "target": "Gang … ine",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.13",
       "source_tokens": [
-        "TOK-WLC-OBA-001-013-003"
-      ],
-      "source": "בְ",
-      "target": "is",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.13",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-013-003",
         "TOK-WLC-OBA-001-013-004"
       ],
-      "source": "שַֽׁעַר",
-      "target": "Tor",
-      "kind": "lexical"
+      "source": "בְ שַֽׁעַר",
+      "target": "dur s Tor",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.13",
       "source_tokens": [
-        "TOK-WLC-OBA-001-013-005"
-      ],
-      "source": "עַמִּ",
-      "target": "Volk",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.13",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-013-005",
         "TOK-WLC-OBA-001-013-006"
       ],
-      "source": "י֙",
-      "target": "vo mim",
-      "kind": "lexical"
+      "source": "עַמִּ י֙",
+      "target": "vo mim Volk",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.13",
       "source_tokens": [
-        "TOK-WLC-OBA-001-013-007"
-      ],
-      "source": "בְּ",
-      "target": "am",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.13",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-013-007",
         "TOK-WLC-OBA-001-013-008"
       ],
-      "source": "י֣וֹם",
-      "target": "Tag",
-      "kind": "lexical"
+      "source": "בְּ י֣וֹם",
+      "target": "am Tag",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.13",
       "source_tokens": [
-        "TOK-WLC-OBA-001-013-009"
-      ],
-      "source": "אֵידָ֔",
-      "target": "Verderbe",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.13",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-013-009",
         "TOK-WLC-OBA-001-013-010"
       ],
-      "source": "ם",
-      "target": "vo irem",
-      "kind": "lexical"
+      "source": "אֵידָ֔ ם",
+      "target": "vo sim Verderbe",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.13",
@@ -2118,7 +1681,7 @@
         "TOK-WLC-OBA-001-013-012"
       ],
       "source": "תֵּ֧רֶא",
-      "target": "lueg … abe",
+      "target": "Lueg … schadefroh zue",
       "kind": "lexical"
     },
     {
@@ -2142,65 +1705,33 @@
     {
       "reference": "OBA.1.13",
       "source_tokens": [
-        "TOK-WLC-OBA-001-013-015"
-      ],
-      "source": "בְּ",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.13",
-      "source_tokens": [
-        "TOK-WLC-OBA-001-013-016"
-      ],
-      "source": "רָעָת֖",
-      "target": "Unglück",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.13",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-013-015",
+        "TOK-WLC-OBA-001-013-016",
         "TOK-WLC-OBA-001-013-017"
       ],
-      "source": "וֹ",
-      "target": "sis",
-      "kind": "lexical"
+      "source": "בְּ רָעָת֖ וֹ",
+      "target": "bi sim Unheil",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.13",
       "source_tokens": [
-        "TOK-WLC-OBA-001-013-018"
-      ],
-      "source": "בְּ",
-      "target": "am",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.13",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-013-018",
         "TOK-WLC-OBA-001-013-019"
       ],
-      "source": "י֣וֹם",
-      "target": "Tag",
-      "kind": "lexical"
+      "source": "בְּ י֣וֹם",
+      "target": "am Tag",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.13",
       "source_tokens": [
-        "TOK-WLC-OBA-001-013-020"
-      ],
-      "source": "אֵיד֑",
-      "target": "Verderbe",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.13",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-013-020",
         "TOK-WLC-OBA-001-013-021"
       ],
-      "source": "וֹ",
-      "target": "vo sim",
-      "kind": "lexical"
+      "source": "אֵיד֑ וֹ",
+      "target": "vo sim Verderbe",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.13",
@@ -2208,8 +1739,9 @@
         "TOK-WLC-OBA-001-013-022"
       ],
       "source": "וְ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.13",
@@ -2226,71 +1758,39 @@
         "TOK-WLC-OBA-001-013-024"
       ],
       "source": "תִּשְׁלַ֥חְנָה",
-      "target": "griiff",
+      "target": "Griif",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.13",
       "source_tokens": [
-        "TOK-WLC-OBA-001-013-025"
-      ],
-      "source": "בְ",
-      "target": "nach",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.13",
-      "source_tokens": [
-        "TOK-WLC-OBA-001-013-026"
-      ],
-      "source": "חֵיל֖",
-      "target": "Vermöge",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.13",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-013-025",
+        "TOK-WLC-OBA-001-013-026",
         "TOK-WLC-OBA-001-013-027"
       ],
-      "source": "וֹ",
-      "target": "sim",
-      "kind": "lexical"
+      "source": "בְ חֵיל֖ וֹ",
+      "target": "nach sim Vermöge",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.13",
       "source_tokens": [
-        "TOK-WLC-OBA-001-013-028"
-      ],
-      "source": "בְּ",
-      "target": "am",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.13",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-013-028",
         "TOK-WLC-OBA-001-013-029"
       ],
-      "source": "י֥וֹם",
-      "target": "Tag",
-      "kind": "lexical"
+      "source": "בְּ י֥וֹם",
+      "target": "am Tag",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.13",
       "source_tokens": [
-        "TOK-WLC-OBA-001-013-030"
-      ],
-      "source": "אֵידֽ",
-      "target": "Verderbe",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.13",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-013-030",
         "TOK-WLC-OBA-001-013-031"
       ],
-      "source": "וֹ",
-      "target": "vo sim",
-      "kind": "lexical"
+      "source": "אֵידֽ וֹ",
+      "target": "vo sim Verderbe",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.14",
@@ -2298,8 +1798,9 @@
         "TOK-WLC-OBA-001-014-001"
       ],
       "source": "וְ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.14",
@@ -2316,7 +1817,7 @@
         "TOK-WLC-OBA-001-014-003"
       ],
       "source": "תַּעֲמֹד֙",
-      "target": "stell dich",
+      "target": "Stell dich",
       "kind": "lexical"
     },
     {
@@ -2331,20 +1832,12 @@
     {
       "reference": "OBA.1.14",
       "source_tokens": [
-        "TOK-WLC-OBA-001-014-005"
-      ],
-      "source": "הַ",
-      "target": "d",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.14",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-014-005",
         "TOK-WLC-OBA-001-014-006"
       ],
-      "source": "פֶּ֔רֶק",
-      "target": "Wägchrüüzig",
-      "kind": "lexical"
+      "source": "הַ פֶּ֔רֶק",
+      "target": "d Wägchrüüzig",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.14",
@@ -2352,7 +1845,7 @@
         "TOK-WLC-OBA-001-014-007"
       ],
       "source": "לְ",
-      "target": "damit du",
+      "target": "zum",
       "kind": "lexical"
     },
     {
@@ -2361,7 +1854,7 @@
         "TOK-WLC-OBA-001-014-008"
       ],
       "source": "הַכְרִ֖ית",
-      "target": "umbringsch",
+      "target": "umbringe",
       "kind": "lexical"
     },
     {
@@ -2372,25 +1865,17 @@
       "source": "אֶת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "OBA.1.14",
       "source_tokens": [
-        "TOK-WLC-OBA-001-014-010"
-      ],
-      "source": "פְּלִיטָ֑י",
-      "target": "Flüchtling",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.14",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-014-010",
         "TOK-WLC-OBA-001-014-011"
       ],
-      "source": "ו",
-      "target": "sini",
-      "kind": "lexical"
+      "source": "פְּלִיטָ֑י ו",
+      "target": "sini Flüchtling",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.14",
@@ -2398,8 +1883,9 @@
         "TOK-WLC-OBA-001-014-012"
       ],
       "source": "וְ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.14",
@@ -2416,44 +1902,28 @@
         "TOK-WLC-OBA-001-014-014"
       ],
       "source": "תַּסְגֵּ֥ר",
-      "target": "lifer … us",
+      "target": "Lifer … uus",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.14",
       "source_tokens": [
-        "TOK-WLC-OBA-001-014-015"
-      ],
-      "source": "שְׂרִידָ֖י",
-      "target": "Überläbende",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.14",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-014-015",
         "TOK-WLC-OBA-001-014-016"
       ],
-      "source": "ו",
-      "target": "sini",
-      "kind": "lexical"
+      "source": "שְׂרִידָ֖י ו",
+      "target": "sini Überläbende",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.14",
       "source_tokens": [
-        "TOK-WLC-OBA-001-014-017"
-      ],
-      "source": "בְּ",
-      "target": "am",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.14",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-014-017",
         "TOK-WLC-OBA-001-014-018"
       ],
-      "source": "י֥וֹם",
-      "target": "Tag",
-      "kind": "lexical"
+      "source": "בְּ י֥וֹם",
+      "target": "am Tag",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.14",
@@ -2488,7 +1958,7 @@
         "TOK-WLC-OBA-001-015-003"
       ],
       "source": "יוֹם",
-      "target": "de Tag",
+      "target": "isch de Tag",
       "kind": "lexical"
     },
     {
@@ -2525,7 +1995,7 @@
         "TOK-WLC-OBA-001-015-008"
       ],
       "source": "הַ גּוֹיִ֑ם",
-      "target": "Völker",
+      "target": "Natione",
       "kind": "phrase"
     },
     {
@@ -2544,7 +2014,7 @@
         "TOK-WLC-OBA-001-015-011"
       ],
       "source": "עָשִׂ֨יתָ֙",
-      "target": "du gmacht häsch",
+      "target": "du s gmacht häsch",
       "kind": "lexical"
     },
     {
@@ -2553,7 +2023,7 @@
         "TOK-WLC-OBA-001-015-012"
       ],
       "source": "יֵעָ֣שֶׂה",
-      "target": "so wird … gmacht",
+      "target": "wird s … gmacht",
       "kind": "lexical"
     },
     {
@@ -2569,20 +2039,12 @@
     {
       "reference": "OBA.1.15",
       "source_tokens": [
-        "TOK-WLC-OBA-001-015-015"
-      ],
-      "source": "גְּמֻלְ",
-      "target": "Tue",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.15",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-015-015",
         "TOK-WLC-OBA-001-015-016"
       ],
-      "source": "ךָ֖",
-      "target": "dis",
-      "kind": "lexical"
+      "source": "גְּמֻלְ ךָ֖",
+      "target": "Dis Tue",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.15",
@@ -2596,29 +2058,13 @@
     {
       "reference": "OBA.1.15",
       "source_tokens": [
-        "TOK-WLC-OBA-001-015-018"
-      ],
-      "source": "בְּ",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.15",
-      "source_tokens": [
-        "TOK-WLC-OBA-001-015-019"
-      ],
-      "source": "רֹאשֶֽׁ",
-      "target": "Chopf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.15",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-015-018",
+        "TOK-WLC-OBA-001-015-019",
         "TOK-WLC-OBA-001-015-020"
       ],
-      "source": "ךָ",
-      "target": "din",
-      "kind": "lexical"
+      "source": "בְּ רֹאשֶֽׁ ךָ",
+      "target": "uf din Chopf",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.16",
@@ -2645,17 +2091,18 @@
         "TOK-WLC-OBA-001-016-004"
       ],
       "source": "שְׁתִיתֶם֙",
-      "target": "ir trunke händ",
+      "target": "ir … trunke händ",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.16",
       "source_tokens": [
-        "TOK-WLC-OBA-001-016-005"
+        "TOK-WLC-OBA-001-016-005",
+        "TOK-WLC-OBA-001-016-008"
       ],
-      "source": "עַל",
-      "target": "uf",
-      "kind": "lexical"
+      "source": "עַל י",
+      "target": "uf mim",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.16",
@@ -2678,19 +2125,10 @@
     {
       "reference": "OBA.1.16",
       "source_tokens": [
-        "TOK-WLC-OBA-001-016-008"
-      ],
-      "source": "י",
-      "target": "mim",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.16",
-      "source_tokens": [
         "TOK-WLC-OBA-001-016-009"
       ],
       "source": "יִשְׁתּ֥וּ",
-      "target": "so trinked",
+      "target": "wärded … trinke",
       "kind": "lexical"
     },
     {
@@ -2709,7 +2147,7 @@
         "TOK-WLC-OBA-001-016-012"
       ],
       "source": "הַ גּוֹיִ֖ם",
-      "target": "Völker",
+      "target": "Natione",
       "kind": "phrase"
     },
     {
@@ -2727,8 +2165,9 @@
         "TOK-WLC-OBA-001-016-014"
       ],
       "source": "וְ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.16",
@@ -2736,7 +2175,7 @@
         "TOK-WLC-OBA-001-016-015"
       ],
       "source": "שָׁת֣וּ",
-      "target": "si trinked",
+      "target": "Si trinked",
       "kind": "lexical"
     },
     {
@@ -2772,7 +2211,7 @@
         "TOK-WLC-OBA-001-016-019"
       ],
       "source": "הָי֖וּ",
-      "target": "wärded",
+      "target": "sind si",
       "kind": "lexical"
     },
     {
@@ -2781,7 +2220,7 @@
         "TOK-WLC-OBA-001-016-020"
       ],
       "source": "כְּ",
-      "target": "wie",
+      "target": "wie wänn si",
       "kind": "lexical"
     },
     {
@@ -2790,7 +2229,7 @@
         "TOK-WLC-OBA-001-016-021"
       ],
       "source": "ל֥וֹא",
-      "target": "wänn si nie",
+      "target": "nie",
       "kind": "lexical"
     },
     {
@@ -2814,20 +2253,12 @@
     {
       "reference": "OBA.1.17",
       "source_tokens": [
-        "TOK-WLC-OBA-001-017-002"
-      ],
-      "source": "בְ",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.17",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-017-002",
         "TOK-WLC-OBA-001-017-003"
       ],
-      "source": "הַ֥ר",
-      "target": "em Bärg",
-      "kind": "lexical"
+      "source": "בְ הַ֥ר",
+      "target": "uf em Bärg",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.17",
@@ -2853,7 +2284,7 @@
         "TOK-WLC-OBA-001-017-006"
       ],
       "source": "פְלֵיטָ֖ה",
-      "target": "Rettig",
+      "target": "Gretteti",
       "kind": "lexical"
     },
     {
@@ -2889,7 +2320,7 @@
         "TOK-WLC-OBA-001-017-010"
       ],
       "source": "וְ",
-      "target": "und",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -2898,7 +2329,7 @@
         "TOK-WLC-OBA-001-017-011"
       ],
       "source": "יָֽרְשׁוּ֙",
-      "target": "nimmt … in Bsitz",
+      "target": "nimmt in Bsitz",
       "kind": "lexical"
     },
     {
@@ -2927,25 +2358,17 @@
       "source": "אֵ֖ת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "OBA.1.17",
       "source_tokens": [
-        "TOK-WLC-OBA-001-017-015"
-      ],
-      "source": "מוֹרָֽשֵׁי",
-      "target": "Eigetum",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.17",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-017-015",
         "TOK-WLC-OBA-001-017-016"
       ],
-      "source": "הֶם",
-      "target": "sis",
-      "kind": "lexical"
+      "source": "מוֹרָֽשֵׁי הֶם",
+      "target": "was ihm ghört",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.18",
@@ -2953,8 +2376,9 @@
         "TOK-WLC-OBA-001-018-001"
       ],
       "source": "וְ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.18",
@@ -2962,7 +2386,7 @@
         "TOK-WLC-OBA-001-018-002"
       ],
       "source": "הָיָה֩",
-      "target": "wird … sii",
+      "target": "wird",
       "kind": "lexical"
     },
     {
@@ -2971,7 +2395,7 @@
         "TOK-WLC-OBA-001-018-003"
       ],
       "source": "בֵית",
-      "target": "s Huus",
+      "target": "S Huus",
       "kind": "lexical"
     },
     {
@@ -2989,7 +2413,7 @@
         "TOK-WLC-OBA-001-018-005"
       ],
       "source": "אֵ֜שׁ",
-      "target": "es Füür",
+      "target": "zum Füür",
       "kind": "lexical"
     },
     {
@@ -2998,8 +2422,9 @@
         "TOK-WLC-OBA-001-018-006"
       ],
       "source": "וּ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וּ «und»; im Tüütsche es Komma"
     },
     {
       "reference": "OBA.1.18",
@@ -3025,7 +2450,7 @@
         "TOK-WLC-OBA-001-018-009"
       ],
       "source": "לֶהָבָ֗ה",
-      "target": "e Flamme",
+      "target": "zur Flamme",
       "kind": "lexical"
     },
     {
@@ -3079,8 +2504,9 @@
         "TOK-WLC-OBA-001-018-015"
       ],
       "source": "וְ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.18",
@@ -3088,7 +2514,7 @@
         "TOK-WLC-OBA-001-018-016"
       ],
       "source": "דָלְק֥וּ",
-      "target": "si zünded … aa",
+      "target": "Si zünded … aa",
       "kind": "lexical"
     },
     {
@@ -3098,7 +2524,7 @@
         "TOK-WLC-OBA-001-018-018"
       ],
       "source": "בָ הֶ֖ם",
-      "target": "si",
+      "target": "s",
       "kind": "phrase"
     },
     {
@@ -3117,7 +2543,7 @@
         "TOK-WLC-OBA-001-018-021"
       ],
       "source": "אֲכָל֑וּ ם",
-      "target": "zehred si uuf",
+      "target": "fressed s uuf",
       "kind": "phrase"
     },
     {
@@ -3159,20 +2585,12 @@
     {
       "reference": "OBA.1.18",
       "source_tokens": [
-        "TOK-WLC-OBA-001-018-026"
-      ],
-      "source": "לְ",
-      "target": "em",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.18",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-018-026",
         "TOK-WLC-OBA-001-018-027"
       ],
-      "source": "בֵ֣ית",
-      "target": "Huus",
-      "kind": "lexical"
+      "source": "לְ בֵ֣ית",
+      "target": "vom Huus",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.18",
@@ -3189,7 +2607,7 @@
         "TOK-WLC-OBA-001-018-029"
       ],
       "source": "כִּ֥י",
-      "target": "dänn",
+      "target": "Dänn",
       "kind": "lexical"
     },
     {
@@ -3207,7 +2625,7 @@
         "TOK-WLC-OBA-001-018-031"
       ],
       "source": "דִּבֵּֽר",
-      "target": "hät s gseit",
+      "target": "hät gredt",
       "kind": "lexical"
     },
     {
@@ -3216,8 +2634,9 @@
         "TOK-WLC-OBA-001-019-001"
       ],
       "source": "וְ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.19",
@@ -3234,7 +2653,7 @@
         "TOK-WLC-OBA-001-019-003"
       ],
       "source": "הַ",
-      "target": "die im",
+      "target": "D Lüüt us em",
       "kind": "lexical"
     },
     {
@@ -3254,7 +2673,7 @@
       "source": "אֶת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "OBA.1.19",
@@ -3289,7 +2708,7 @@
         "TOK-WLC-OBA-001-019-009"
       ],
       "source": "הַ",
-      "target": "die i",
+      "target": "die us de",
       "kind": "lexical"
     },
     {
@@ -3298,7 +2717,7 @@
         "TOK-WLC-OBA-001-019-010"
       ],
       "source": "שְּׁפֵלָה֙",
-      "target": "de Schefela",
+      "target": "Schefela",
       "kind": "lexical"
     },
     {
@@ -3309,7 +2728,7 @@
       "source": "אֶת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "OBA.1.19",
@@ -3317,7 +2736,7 @@
         "TOK-WLC-OBA-001-019-012"
       ],
       "source": "פְּלִשְׁתִּ֔ים",
-      "target": "d Philister",
+      "target": "s Land vo de Philister",
       "kind": "lexical"
     },
     {
@@ -3326,8 +2745,9 @@
         "TOK-WLC-OBA-001-019-013"
       ],
       "source": "וְ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.19",
@@ -3335,7 +2755,7 @@
         "TOK-WLC-OBA-001-019-014"
       ],
       "source": "יָרְשׁוּ֙",
-      "target": "si nämed … in Bsitz",
+      "target": "Si nämed … in Bsitz",
       "kind": "lexical"
     },
     {
@@ -3346,7 +2766,7 @@
       "source": "אֶת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "OBA.1.19",
@@ -3363,7 +2783,7 @@
         "TOK-WLC-OBA-001-019-017"
       ],
       "source": "אֶפְרַ֔יִם",
-      "target": "Efraim",
+      "target": "vo Efraim",
       "kind": "lexical"
     },
     {
@@ -3383,7 +2803,7 @@
       "source": "אֵ֖ת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "OBA.1.19",
@@ -3400,7 +2820,7 @@
         "TOK-WLC-OBA-001-019-021"
       ],
       "source": "שֹׁמְר֑וֹן",
-      "target": "Samaria",
+      "target": "vo Samaria",
       "kind": "lexical"
     },
     {
@@ -3429,7 +2849,7 @@
       "source": "אֶת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "OBA.1.19",
@@ -3447,8 +2867,9 @@
         "TOK-WLC-OBA-001-020-001"
       ],
       "source": "וְ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.20",
@@ -3456,46 +2877,30 @@
         "TOK-WLC-OBA-001-020-002"
       ],
       "source": "גָלֻ֣ת",
-      "target": "di Verbannte",
+      "target": "Di Verbannte",
       "kind": "lexical"
     },
     {
       "reference": "OBA.1.20",
       "source_tokens": [
         "TOK-WLC-OBA-001-020-003",
-        "TOK-WLC-OBA-001-020-004"
-      ],
-      "source": "הַֽ חֵל",
-      "target": "Heer",
-      "kind": "phrase"
-    },
-    {
-      "reference": "OBA.1.20",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-020-004",
         "TOK-WLC-OBA-001-020-005",
         "TOK-WLC-OBA-001-020-006"
       ],
-      "source": "הַ֠ זֶּה",
-      "target": "vo däm",
+      "source": "הַֽ חֵל הַ֠ זֶּה",
+      "target": "us dere Feschtig",
       "kind": "phrase"
     },
     {
       "reference": "OBA.1.20",
       "source_tokens": [
-        "TOK-WLC-OBA-001-020-007"
-      ],
-      "source": "לִ",
-      "target": "vo de",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.20",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-020-007",
         "TOK-WLC-OBA-001-020-008",
         "TOK-WLC-OBA-001-020-009"
       ],
-      "source": "בְנֵ֨י יִשְׂרָאֵ֤ל",
-      "target": "Israelite",
+      "source": "לִ בְנֵ֨י יִשְׂרָאֵ֤ל",
+      "target": "vo de Israelite",
       "kind": "phrase"
     },
     {
@@ -3513,7 +2918,7 @@
         "TOK-WLC-OBA-001-020-011"
       ],
       "source": "כְּנַעֲנִים֙",
-      "target": "under de Kanaaniter",
+      "target": "bi de Kanaaniter",
       "kind": "lexical"
     },
     {
@@ -3522,7 +2927,7 @@
         "TOK-WLC-OBA-001-020-012"
       ],
       "source": "עַד",
-      "target": "bis",
+      "target": "bis uf",
       "kind": "lexical"
     },
     {
@@ -3573,20 +2978,12 @@
     {
       "reference": "OBA.1.20",
       "source_tokens": [
-        "TOK-WLC-OBA-001-020-018"
-      ],
-      "source": "בִּ",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.20",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-020-018",
         "TOK-WLC-OBA-001-020-019"
       ],
-      "source": "סְפָרַ֑ד",
-      "target": "Sefarad",
-      "kind": "lexical"
+      "source": "בִּ סְפָרַ֑ד",
+      "target": "z Sefarad",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.20",
@@ -3594,7 +2991,7 @@
         "TOK-WLC-OBA-001-020-020"
       ],
       "source": "יִֽרְשׁ֕וּ",
-      "target": "nämed … in Bsitz",
+      "target": "Die nämed … in Bsitz",
       "kind": "lexical"
     },
     {
@@ -3605,7 +3002,7 @@
       "source": "אֵ֖ת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "OBA.1.20",
@@ -3619,20 +3016,12 @@
     {
       "reference": "OBA.1.20",
       "source_tokens": [
-        "TOK-WLC-OBA-001-020-023"
-      ],
-      "source": "הַ",
-      "target": "vom",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.20",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-020-023",
         "TOK-WLC-OBA-001-020-024"
       ],
-      "source": "נֶּֽגֶב",
-      "target": "Negev",
-      "kind": "lexical"
+      "source": "הַ נֶּֽגֶב",
+      "target": "vom Negev",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.21",
@@ -3640,8 +3029,9 @@
         "TOK-WLC-OBA-001-021-001"
       ],
       "source": "וְ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "וְ «und»; im Tüütsche nöd widergää"
     },
     {
       "reference": "OBA.1.21",
@@ -3664,20 +3054,12 @@
     {
       "reference": "OBA.1.21",
       "source_tokens": [
-        "TOK-WLC-OBA-001-021-004"
-      ],
-      "source": "בְּ",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.21",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-021-004",
         "TOK-WLC-OBA-001-021-005"
       ],
-      "source": "הַ֣ר",
-      "target": "de Bärg",
-      "kind": "lexical"
+      "source": "בְּ הַ֣ר",
+      "target": "uf de Bärg",
+      "kind": "phrase"
     },
     {
       "reference": "OBA.1.21",
@@ -3694,7 +3076,7 @@
         "TOK-WLC-OBA-001-021-007"
       ],
       "source": "לִ",
-      "target": "damit si",
+      "target": "zum",
       "kind": "lexical"
     },
     {
@@ -3703,7 +3085,7 @@
         "TOK-WLC-OBA-001-021-008"
       ],
       "source": "שְׁפֹּ֖ט",
-      "target": "richted",
+      "target": "richte",
       "kind": "lexical"
     },
     {
@@ -3714,7 +3096,7 @@
       "source": "אֶת",
       "target": null,
       "kind": "untranslated",
-      "note": "Objektzeiche אֶת, nöd übersetzbar"
+      "note": "Objektzeiche אֵת, nöd übersetzbar"
     },
     {
       "reference": "OBA.1.21",
@@ -3740,7 +3122,7 @@
         "TOK-WLC-OBA-001-021-012"
       ],
       "source": "וְ",
-      "target": "und",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -3749,7 +3131,7 @@
         "TOK-WLC-OBA-001-021-013"
       ],
       "source": "הָיְתָ֥ה",
-      "target": "ghört",
+      "target": "wird … ghöre",
       "kind": "lexical"
     },
     {
@@ -3765,27 +3147,28 @@
     {
       "reference": "OBA.1.21",
       "source_tokens": [
-        "TOK-WLC-OBA-001-021-016"
-      ],
-      "source": "הַ",
-      "target": "d",
-      "kind": "lexical"
-    },
-    {
-      "reference": "OBA.1.21",
-      "source_tokens": [
+        "TOK-WLC-OBA-001-021-016",
         "TOK-WLC-OBA-001-021-017"
       ],
-      "source": "מְּלוּכָֽה",
-      "target": "Chönigsherrschaft",
-      "kind": "lexical"
+      "source": "הַ מְּלוּכָֽה",
+      "target": "d Chönigsherrschaft",
+      "kind": "phrase"
     }
   ],
   "version": {
-    "date": "2026-12-31",
-    "process": null,
-    "sources": null,
-    "change_de": "Entscheid Andi Neck 2026-12-31: «kein Maa», «kei Frau», «keis Huus» nach dem Geschlecht des Worts"
+    "date": null,
+    "process": [
+      "PROC-UEBERSETZUNG@1.5",
+      "PROC-MUNDART@3.0"
+    ],
+    "sources": [
+      "SRC-MACULA-HEBREW",
+      "SRC-SWETE",
+      "SRC-UBS-HOTTP",
+      "SRC-VULGATA-CLEMENTINA",
+      "SRC-WLC"
+    ],
+    "change_de": "Züritüütsch neu gefasst nach «Lesefluss zuerst» (Entscheid Andi Neck 2027-01-01): neu aus dem Urtext übersetzt, geprüft und mit der früheren Fassung blind verglichen; strittige Stellen nach dem UBS-Bericht beurteilt, Leitbegriffe an die Propheten angeglichen"
   },
   "revision_log": [
     {

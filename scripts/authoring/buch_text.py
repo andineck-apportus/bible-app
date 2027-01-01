@@ -34,7 +34,8 @@ buch.json       {"datum": "2026-12-28", "grundsaetze_de": ["…"], "grundsaetze_
   gegengelesen  trägt nur die prüfende Instanz ein: Tag je Durchgang und was sie geändert hat
   quellen       zusätzlich beigezogene Quellen (IDs aus data/sources/); Grundtext, Grammatik, Apparat bzw. UBS-Bericht setzt das Werkzeug
   neu_gefasst   nur Mundart: Tag, an dem ein schon veröffentlichtes Kapitel nach «Lesefluss zuerst» neu übersetzt wurde (docs/UEBERSETZEN.md, «Mundart
-                neu fassen»); beim Schreiben BIBLE_PROCESS und BIBLE_REVISION_REASON setzen
+                neu fassen»); beim Schreiben BIBLE_PROCESS und BIBLE_REVISION_REASON setzen; hat das Hochdeutsche einen
+                eigenen Grund, dazu BIBLE_REVISION_REASON_DE
   ueberfuehrt   Tag, an dem ueberfuehren.py den Text unverändert aus dem Bestand übernommen hat; «gegengelesen» fehlt dann zu Recht
 
 Geprüft wird alles auf einmal, die Fehler kommen gesammelt: jedes Wort des Grundtexts genau einmal zugeordnet, Abschnitte
@@ -321,7 +322,7 @@ def schreibe(code, kap, B, G, k, je):
     refs = [r for r in je["de"][1]] if "de" in je else []
     dazu = [] if at else [t for t, _ in aufgenommen.woerter(code, kap)]   # Wortlisten der aufgenommenen Verse
     stellen = ", ".join("–".join(f"[[{r}]]" for r in t["reference"].split("-")) for t in dazu)
-    aussen = {x: os.environ.get(x) for x in ("BIBLE_PROCESS", "BIBLE_SOURCES")}   # gilt für alle Kapitel und beide Sprachen des Laufs
+    aussen = {x: os.environ.get(x) for x in ("BIBLE_PROCESS", "BIBLE_SOURCES", "BIBLE_REVISION_REASON")}   # gilt für alle Kapitel und beide Sprachen des Laufs
     for lang in ("de", "gsw"):
         if lang not in je:
             continue
@@ -364,6 +365,8 @@ def schreibe(code, kap, B, G, k, je):
             raise SystemExit(f"{rid}: neu gefasst, aber ohne Regelstand: BIBLE_PROCESS={','.join(regelstand(lang, at))} setzen")
         if pro:
             os.environ["BIBLE_PROCESS"] = ",".join(pro)
+        if lang == "de" and os.environ.get("BIBLE_REVISION_REASON_DE"):
+            os.environ["BIBLE_REVISION_REASON"] = os.environ["BIBLE_REVISION_REASON_DE"]
         quellen = {*(("SRC-WLC", "SRC-MACULA-HEBREW", "SRC-UBS-HOTTP") if at else ("SRC-SBLGNT-2010", "SRC-MACULA-GREEK", "SRC-SBLGNT-APPARATUS")), *(t["bibliographic_source"] for t in dazu), *d.get("quellen", [])}
         os.environ["BIBLE_SOURCES"] = ",".join(sorted(quellen))
         n += sichere(alt, rec)
