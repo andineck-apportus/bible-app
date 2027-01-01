@@ -4,6 +4,7 @@
     python3 scripts/arbeitsblatt.py ACT.1            # ganzes Kapitel
     python3 scripts/arbeitsblatt.py GEN.4.1-GEN.4.8  # nur diese Verse
     python3 scripts/arbeitsblatt.py --begriffe ACT.1 # nur die bisherigen Wiedergaben der Wörter
+    python3 scripts/arbeitsblatt.py PHP.1 --ohne-mundart  # Mundart neu fassen: die Wiedergaben zeigen die Mundart dieses Buchs nicht
 
 Ist das Blatt länger als LANG Zeichen, steht es in build/arbeitsblatt/ (nicht in Git) und die Ausgabe nennt die Datei: Lange
 Befehlsausgaben werden sonst abgeschnitten.
@@ -77,8 +78,9 @@ def strittig(code, kap):
     return out
 
 
-def wiedergaben(code, lemmata):
-    """{Grundform: {Sprache: Counter der bisherigen Wiedergaben}} aus den Wortzuordnungen derselben Sprache des Urtexts."""
+def wiedergaben(code, lemmata, ohne_mundart=False):
+    """{Grundform: {Sprache: Counter der bisherigen Wiedergaben}} aus den Wortzuordnungen derselben Sprache des Urtexts.
+    ohne_mundart: ohne die Mundart des Buchs code (docs/UEBERSETZEN.md, «Mundart neu fassen»)."""
     vor, out = B.buch(code)["vor"], {l: {"de": collections.Counter(), "gsw": collections.Counter()} for l in lemmata}
     je = collections.defaultdict(list)
     for p in (D / "alignments").glob("ALIGN-*-001.json"):
@@ -89,6 +91,8 @@ def wiedergaben(code, lemmata):
         A = lies(D / "annotations" / f"MACULA-{vor}-{stelle}.json")["entries"]
         for a in al:
             lang = "gsw" if a["target_language"].startswith("gsw") else "de"
+            if ohne_mundart and lang == "gsw" and stelle.startswith(code + "-"):
+                continue
             for z in a["alignments"]:
                 if z.get("target") and len(z["source_tokens"]) == 1:
                     l = A.get(z["source_tokens"][0], {}).get("lemma")
@@ -97,10 +101,10 @@ def wiedergaben(code, lemmata):
     return out
 
 
-def begriffe(code, kap, nur=None):
+def begriffe(code, kap, ohne_mundart=False):
     A = grammatik(code, kap)
     L = collections.Counter(a["lemma"] for t, a in A.items() if a.get("lemma") and a.get("pos") not in FUNKTION and a.get("class") not in FUNKTION)
-    W, zeilen = wiedergaben(code, set(L)), []
+    W, zeilen = wiedergaben(code, set(L), ohne_mundart), []
     neu = []
     for l in sorted(L, key=lambda x: (-L[x], x)):
         teile = [f"{lang}: " + ", ".join(f"{w} {n}×" for w, n in W[l][lang].most_common(4)) for lang in ("de", "gsw") if W[l][lang]]
@@ -162,7 +166,7 @@ def blatt(args):
             print(zeilen_zu([wort(n, t, A.get(t["id"], {})) + (" (frei)" if n in frei.get(r, {}) else "") for n, t in w]))
             for z in zusatz.get(r, []):
                 print(z)
-    zeilen, neu = begriffe(code, kap)
+    zeilen, neu = begriffe(code, kap, "--ohne-mundart" in args)
     print("\n# Bisherige Wiedergaben in den übersetzten Büchern (nur Einzelwörter)\n" + "\n".join(zeilen))
     print("\n# Noch nie übersetzt: " + ", ".join(neu))
 

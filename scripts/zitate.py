@@ -98,3 +98,52 @@ def check(fields, lang, layers, subject=None):
                 continue
             out.append((f, q, "unübersetzt" if gap else "fehlt"))
     return out
+
+
+def main(args):
+    """Nach einer neuen Fassung: Welche Zitate im Bestand stammen aus dem früheren Lesetext und stehen so nicht mehr da?
+
+        python3 scripts/zitate.py PHP                  # Lesetext in data/ gegen den von origin/main
+        python3 scripts/zitate.py OBA --gegen v1.74    # gegen einen anderen Stand
+
+    Sucht in allen Datensätzen (ohne Lesetexte, Wortzuordnungen und Versionen) und allen Autorendaten die Stellen in «…» und ‹…›
+    ab drei Wörtern, die wörtlich im früheren Text des Buchs standen und im neuen fehlen. Kürzere Zitate und Nacherzählungen findet
+    das nicht, die prüft eine Person bzw. Instanz."""
+    import json
+    import pathlib
+    import subprocess
+    root = pathlib.Path(__file__).resolve().parent.parent
+    gegen = args[args.index("--gegen") + 1] if "--gegen" in args else "origin/main"
+    args = [a for i, a in enumerate(args) if a != "--gegen" and (i == 0 or args[i - 1] != "--gegen")]
+    if len(args) != 1 or not re.fullmatch(r"[1-3]?[A-Z]{2,3}", args[0].upper()):
+        raise SystemExit(main.__doc__)
+    code, alt, neu = args[0].upper(), {}, {}
+    git = lambda *a: subprocess.run(["git", "-C", str(root), *a], capture_output=True, text=True, check=True).stdout
+    dateien = [p for p in git("ls-tree", "--name-only", gegen, "data/translations/").split() if re.search(rf"/TRANS-{code}-.*-WORKING\.json$", p)]
+    for p in dateien:
+        for ziel, r in ((alt, json.loads(git("show", f"{gegen}:{p}"))), (neu, json.loads((root / p).read_text(encoding="utf-8")))):
+            if r.get("status") != "deprecated":
+                ziel.setdefault((r.get("language") or "de").split("-")[0], []).extend(r["text_by_reference"].values())
+    alt, neu = ({k: norm(" ".join(v)) for k, v in x.items()} for x in (alt, neu))
+    fremd = {"translations", "alignments", "versions", "annotations", "tokens", "apparatus", "witness-texts"}
+    pfade = [p for o in sorted((root / "data").iterdir()) if o.is_dir() and o.name not in fremd for p in o.rglob("*.json")]
+    pfade += [p for p in (root / "scripts/authoring").rglob("*") if p.suffix in (".py", ".json") and "texte_daten" not in p.parts]
+    n = 0
+    for p in pfade:
+        text = p.read_text(encoding="utf-8")
+        if "«" not in text and "\\u00ab" not in text:
+            continue
+        for q in dict.fromkeys(re.findall(r"[«‹]([^«»‹›]+)[»›]", text)):
+            teile = [norm(t) for t in re.split(r"…|\.\.\.", q) if norm(t).strip()]
+            if sum(len(t.split()) for t in teile) < 3:
+                continue
+            for lang in alt:
+                if all(t in alt[lang] for t in teile) and not all(t in neu.get(lang, "") for t in teile):
+                    n += 1
+                    print(f"{p.relative_to(root)} ({lang}): «{q}»")
+    print(f"{n} Zitate aus dem früheren Text von {code} ({gegen}) stehen nicht mehr wörtlich im neuen")
+
+
+if __name__ == "__main__":
+    import sys
+    main(sys.argv[1:])

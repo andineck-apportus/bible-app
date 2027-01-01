@@ -205,4 +205,4 @@ def run():
 
 
 if __name__ == "__main__":
-    run()
+    sys.exit("Stillgelegt am 2027-01-01: Der Text steht in scripts/authoring/texte_daten/OBA/, geschrieben wird mit buch_text.py OBA (docs/UEBERSETZEN.md, «Frühe Bücher überführen»)")

@@ -7,7 +7,8 @@
     python3 scripts/auftrag.py start ACT.1-ACT.28            Text, mit dem eine Sitzung gestartet wird
     python3 scripts/auftrag.py zeige ACT.1-ACT.28            der ganze Auftrag für die leitende Sitzung
     python3 scripts/auftrag.py rolle text ACT.3-ACT.4        der Auftrag für einen Bearbeiter; Rollen: text, textpruefung,
-                                                             verdichtung, verdichtungspruefung
+                                                             verdichtung, verdichtungspruefung; Mundart eines fertigen Buchs neu fassen:
+                                                             neufassung, neufassungspruefung, nachfuehrung, nachfuehrungspruefung
     python3 scripts/auftrag.py schreibe ACT.3-ACT.4          Text, Kernanalysen und Zusammenfassungen prüfen und schreiben, soweit da
     python3 scripts/auftrag.py fertig ACT.1-ACT.28           ist alles da und gegengelesen? Mit --bereinigen: Zwischenstände entfernen,
                                                              die nie veröffentlicht waren
@@ -51,6 +52,9 @@ ROLLEN = {
     "verdichtungspruefung": {"PROC-VERDICHTUNG": ["v3", "v5"]},
 }
 NUR_AT, NUR_NT = {"u8"}, {"l1", "l2", "l3", "l4", "l5"}
+# Mundart eines schon übersetzten Buchs neu fassen (docs/UEBERSETZEN.md, «Mundart neu fassen»): dieselben Prozesse, nur die Mundart
+NEUFASSUNG = {"neufassung": {"PROC-MUNDART": ["m1", "m6"]}, "neufassungspruefung": {"PROC-MUNDART": ["m4", "m3"]},
+              "nachfuehrung": {"PROC-VERDICHTUNG": ["v4"]}, "nachfuehrungspruefung": {"PROC-VERDICHTUNG": ["v5"]}}
 
 # Was ein einzelnes Buch zusätzlich braucht
 BESONDERES = {
@@ -258,7 +262,7 @@ def prozess(pid):
 
 def schritte(rolle, at):
     z = []
-    for pid, ids in ROLLEN[rolle].items():
+    for pid, ids in {**ROLLEN, **NEUFASSUNG}[rolle].items():
         v = prozess(pid)
         S = {s["id"]: s for s in v["steps"]}
         for i in ids:
@@ -285,7 +289,61 @@ GEMEINSAM = """## Für alle gilt
 - Antworte kurz (höchstens 15 Zeilen): was fertig ist, offene Zweifelsfälle mit Stelle, Regelvorschläge, neue Begriffe, die das ganze Buch betreffen. Keine Wiederholung des Inhalts, er steht in den Dateien."""
 
 
+def rolle_neufassung(was, kennung):
+    """Aufträge für «Mundart neu fassen»: Das Hochdeutsche bleibt, die Mundart entsteht neu aus dem Urtext."""
+    kapitel = bereich(kennung)
+    if len(je_buch(kapitel)) > 1:
+        raise SystemExit("Ein Paket umfasst nur Kapitel eines Buchs")
+    code, cs = next(iter(je_buch(kapitel).items()))
+    at, T, kap = B.buch(code)["at"], f"scripts/authoring/texte_daten/{code}", " ".join(map(str, cs))
+    kopf = {"neufassung": "Züritüütsch neu fassen", "neufassungspruefung": "Neue Mundartfassung prüfen", "nachfuehrung": "Mundart der Inhalte nachführen",
+            "nachfuehrungspruefung": "Nachgeführte Mundart der Inhalte prüfen"}[was]
+    blatt = "\n".join(f"python3 scripts/arbeitsblatt.py {code}.{c} --ohne-mundart" for c in cs)
+    teile = [f"# {kopf}: {lesbar(kapitel)} ({zahl(woerter(kapitel))} Wörter)", f"## Schritte nach den geltenden Prozessen\n{schritte(was, at)}"]
+    if was == "neufassung":
+        teile.append(f"""## So gehst du vor
+Der hochdeutsche Text bleibt. Neu ist nur das Züritüütsch; es entsteht direkt aus dem {'hebräischen' if at else 'griechischen'} Text.
+**Die bisherige Mundartfassung öffnest du nicht,** auch nicht über Umwege: nichts aus data/ mit «GSW-ZH» oder «gsw-u-sd-chzh» zu {code}, keine Mundart in kernanalysen_daten und zusammenfassungen_daten, keine alten Werkzeuge (<buch>_text.py, <buch>_study.py), keine frühere Fassung aus Git. Veröffentlichte Mundartbibeln ziehst du nicht bei.
+1. Lesen: docs/ZUERITUEUETSCH.md ganz (vor allem Abschnitt 4 «Lesefluss zuerst»), {T}/buch.json (Grundsätze, `vorgaben_de`, Leitbegriffe), docs/UEBERSETZEN.md «Grundentscheide für alle Bücher». Eingabeformat: `python3 scripts/authoring/buch_text.py` ohne Angaben.
+2. Arbeitsblätter holen (Urtext mit Wortnummern, {'strittige Stellen' if at else 'Lesarten'}, Wiedergaben in den anderen Büchern):
+```
+{blatt}
+```
+3. Je Abschnitt (Grenzen in {T}/<KKK>.json):
+   - den ganzen Abschnitt im Urtext verstehen: Wer redet, worauf will er hinaus, wie hängt es zusammen?
+   - ihn zuerst **ohne Wortnummern** aufschreiben, wie du ihn jemandem in Zürich mündlich sagen würdest; laut lesen, bis man es beim ersten Hören versteht. Diese Rohfassung in eine eigene Datei ausserhalb des Projekts.
+   - erst dann Vers für Vers mit dem Urtext vergleichen (alles da, nichts dazu, Handelnde, Zeitstufe, Satzart, Offenes offen), Verse abgrenzen und die Wortnummern setzen. Jedes Wort des Urtexts bleibt zugeordnet; geht es in einer Wendung auf, gehört seine Nummer zu dieser Wendung, sonst `~n(Grund)`.
+4. {T}/<KKK>.gsw.json schreiben: `neu_gefasst` (heute), `verse`, `entscheide`, {'`strittig_ohne_wirkung`' if at else '`lesarten`'}. Grundlage für Entscheide{'' if at else ' und Lesarten'} ist <KKK>.de.json: dieselben Stellen, neu in Mundart und auf deinen Wortlaut bezogen. Dazu ein Entscheid (`adapted`, mit `more_literal`) überall, wo der Sinn im Text steht und der Wortlaut nicht mehr zu sehen ist. In `note` nur sagen, was <KKK>.de.json oder das Arbeitsblatt belegt. Titel in <KKK>.json (`titel_gsw`) nach denselben Regeln neu setzen.
+5. `python3 scripts/authoring/buch_text.py {code} {kap} --pruefen`, bis alles besteht. `gegengelesen` bleibt leer.
+6. `python3 scripts/authoring/buch_text.py {code} {kap} --lesetext gsw` zeigt nur die Mundart: einmal ganz durchlesen und noch glätten, was stockt.""")
+    elif was == "neufassungspruefung":
+        teile.append(f"""## So gehst du vor
+Du hast diese Mundartfassung nicht geschrieben. Zwei getrennte Durchgänge, in dieser Reihenfolge:
+1. **Nur hören, ohne Urtext und ohne Hochdeutsch.** Lies docs/ZUERITUEUETSCH.md ganz, dann nur `python3 scripts/authoring/buch_text.py {code} {kap} --lesetext gsw`. Je Abschnitt: Versteht man es beim ersten Hören? Redet man so? Ist der Gedankengang klar? Notiere jede Stelle, die stockt, übersetzt klingt oder eine falsche Form hat, mit Vers, **bevor** du einen Urtext oder eine andere Fassung öffnest.
+2. **Vers für Vers gegen den Urtext.** Arbeitsblätter:
+```
+{blatt}
+```
+   Bedeutung, Handelnde, wer zu wem spricht, Zeitstufe, Satzart; alles Wesentliche da, nichts dazugekommen, Offenes offen, Leitwörter ({T}/buch.json) gleich wiedergegeben; Wortzuordnung, Entscheide und {'strittige Stellen' if at else 'Lesarten'} stimmen. Ein anderer Satzbau ist kein Mangel.
+3. Berichtige in {T}/<KKK>.gsw.json und in den Mundart-Titeln, samt Wortzuordnung und betroffenen Entscheiden. Was in Durchgang 1 stockte, muss danach fliessen; was in Durchgang 2 falsch war, stimmen. Kein Umschreiben nach Geschmack: Jede Änderung braucht einen Grund.
+4. In <KKK>.gsw.json `gegengelesen` eintragen: Tag von `inhalt` und `sprache` (heute) und `aenderungen` (Vers, vorher → nachher, Grund). Nur eintragen, was du wirklich geprüft hast.
+5. `python3 scripts/authoring/buch_text.py {code} {kap} --pruefen`, bis alles besteht, dann den Lesetext nochmals ganz lesen.""")
+    else:
+        dateien = f"""- Kernanalysen und Zusammenfassungen, nur die Mundartfelder (`gsw`): scripts/authoring/kernanalysen_daten/ und zusammenfassungen_daten/, {', '.join(f'{code}-{c:03d}.json' for c in cs)} und {code}.json
+- Vertiefung, nur die Mundart: scripts/authoring/<buch>_study.py (Hintergrund, Befunde, Deutungen, Grundsätze, Fragen) und weiterdenken_daten/{code}.py
+- `python3 scripts/zitate.py {code}` zeigt jedes Mundart-Zitat, das nicht mehr wörtlich im Lesetext steht, in allen Büchern, mit Datensatz"""
+        teile.append(f"""## So gehst du vor
+Der Lesetext in Züritüütsch ist neu ({T}/, geprüft und nach data/ geschrieben). {'Ziehe die Inhalte darüber nach' if was == 'nachfuehrung' else 'Eine andere Instanz hat die Inhalte darüber nachgezogen; du hast sie nicht geschrieben. Prüfe sie unabhängig'}. Das Hochdeutsche bleibt{'' if was == 'nachfuehrung' else '; ein Fehler dort wird gemeldet, nicht still geändert'}.
+{dateien}
+1. Lesen: docs/ZUERITUEUETSCH.md, docs/VERDICHTUNG.md, den neuen Lesetext (`python3 scripts/authoring/buch_text.py {code} --lesetext gsw`).
+2. Zitate in «…» stehen wörtlich im neuen Lesetext; Anspielungen und Leitwörter folgen ihm. Zusammenfassungen sagen dasselbe wie der Text (Handelnde, Zeitform, Ankündigung statt Bericht, nichts Wesentliches weg, keine Deutung als Text) und folgen selbst der Regel «Lesefluss zuerst»: lange Sätze teilen, Hauptwörter als Verben.
+3. {'Prüfe auch jeden nicht zitierten Satz, der den alten Wortlaut nacherzählt.' if was == 'nachfuehrung' else 'Eigener Durchgang nur für die Sprache: Versteht man es beim ersten Hören?'} Werkzeuge nur so aufrufen, wie es die leitende Sitzung sagt; ältere Werkzeuge kennen kein --help und schreiben sofort.{'' if was == 'nachfuehrung' else ' Fehler in der Mundart gleich berichtigen und melden, was geändert ist.'}""")
+    return "\n\n".join(teile + [GEMEINSAM.replace("{buch}", code)])
+
+
 def rolle(was, kennung):
+    if was in NEUFASSUNG:
+        return rolle_neufassung(was, kennung)
     kapitel = bereich(kennung)
     J = je_buch(kapitel)
     if len(J) > 1:
@@ -577,7 +635,7 @@ def main():
     ap.add_argument("--reservieren", action="store_true")
     ap.add_argument("--bereinigen", action="store_true")
     a = ap.parse_args()
-    if a.was in ("start", "zeige", "schreibe", "fertig") and len(a.rest) != 1 or a.was == "rolle" and (len(a.rest) != 2 or a.rest[0] not in set(ROLLEN) - {"leitung"}):
+    if a.was in ("start", "zeige", "schreibe", "fertig") and len(a.rest) != 1 or a.was == "rolle" and (len(a.rest) != 2 or a.rest[0] not in set(ROLLEN) - {"leitung"} | set(NEUFASSUNG)):
         raise SystemExit(__doc__)
     if a.was == "pruefungen":
         return pruefungen()
