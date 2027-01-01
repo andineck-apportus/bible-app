@@ -55,7 +55,7 @@ Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Erg
 - **Regelverstoss in drei Versen anderer Bücher:** `verdrähti`, `verdrähed`, `umdrähe` mit Dehnungs-h statt «verdrääiti» ([[DEU.32.5]]), «verdrääed» ([[PSA.56.5]]), «umdrääie» ([[DEU.23.13]]). `scripts/mundart.py` findet sie noch nicht.
 - **Hochdeutsch:** «so dass» neben «sodass» (28 : 211 im Bibeltext; «so dass» auch in [[OBA.1.9]]); רָעָה heisst in [[OBA.1.13]] «Unglück», sonst oft «Unheil».
 
-### Aus der ersten Etappe: Titus, 2. und 3. Johannes, Jona, Rut (v1.84, 2027-01-01)
+### Aus der ersten Etappe: Titus, 2. und 3. Johannes, Jona, Rut (v1.85, 2027-01-01)
 Die fünf Bücher sind auf Züritüütsch neu gefasst, die strittigen Stellen in Rut und Jona in beiden Sprachen beurteilt. Muttersprachlich und fachlich nicht geprüft. Offen für Andi Neck:
 - **Mundartformen ohne Regel,** im Bestand gemischt (Bibeltext und erklärende Texte, ohne Anspruch auf genaue Zahlen):
 
