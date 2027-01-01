@@ -1,11 +1,118 @@
 {
  "datum": "2026-10-13",
  "grundsaetze_de": [
-  "Textkritische Varianten (Qumran, Septuaginta, mittelalterliche Handschriften) sind für Obadja noch nicht als freie Daten erfasst; schwierige Stellen sind in den Entscheidungen vermerkt."
+  "KI-Entwurf ohne fachliche Prüfung.",
+  "Der Lesetext folgt dem hebräischen Text. Strittige Stellen sind nach dem UBS-Bericht und den alten Übersetzungen beurteilt; die Bewertung steht im Entscheid beim Vers.",
+  "Wo Obadja und Jeremia denselben hebräischen Wortlaut haben ([[OBA.1.1-OBA.1.5]] mit [[JER.49.9]] und [[JER.49.14-JER.49.16]]), lautet die Übersetzung gleich; Unterschiede des Urtexts bleiben sichtbar."
  ],
  "grundsaetze_gsw": [
-  "Textkritischi Variante (Qumran, Septuaginta, mittelalterlichi Handschrifte) sind für de Obadja no nöd als freii Date erfasst; schwierigi Stelle sind i de Entscheidige vermerkt.",
-  "Nöi übersetzt am 2026-11-21 us em Hebräische nach de Regle i docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt); di früener Fassig staat im revision_log."
+  "KI-Entwurf ohni fachlichi Prüefig. D Mundart isch no nöd vo ere muettersprachliche Person prüeft.",
+  "Nöi übersetzt us em Hebräische nach de Regel «Lesefluss zuerst» (docs/ZUERITUEUETSCH.md, Abschnitt 4); di früenere Fassige staat im revision_log.",
+  "De Läsetext folgt em hebräische Text. Strittigi Stelle sind nach em UBS-Bricht und de alte Übersetzige beurteilt; d Bewertig staat im Entscheid bim Värs."
  ],
- "begriffe": []
+ "begriffe": [
+  {
+   "wort": "חָזוֹן",
+   "de": "Schau",
+   "gsw": "Schau"
+  },
+  {
+   "wort": "שְׁמוּעָה",
+   "de": "Nachricht",
+   "gsw": "Nachricht"
+  },
+  {
+   "wort": "גּוֹי",
+   "de": "Nation",
+   "gsw": "Nation"
+  },
+  {
+   "wort": "עַם",
+   "de": "Volk",
+   "gsw": "Volk"
+  },
+  {
+   "wort": "פְּלֵיטָה",
+   "de": "Gerettete",
+   "gsw": "Gretteti",
+   "regel_de": "Wie [[JOL.2.32]], mit Entscheid («Rettung», «Entrinnen»)."
+  },
+  {
+   "wort": "שָׂרִיד",
+   "de": "Überlebender",
+   "gsw": "Überläbende"
+  },
+  {
+   "wort": "פָּלִיט",
+   "de": "Flüchtling",
+   "gsw": "Flüchtling"
+  },
+  {
+   "wort": "גָּלוּת",
+   "de": "Verbannte",
+   "gsw": "Verbannti"
+  },
+  {
+   "wort": "יָרַשׁ",
+   "de": "in Besitz nehmen",
+   "gsw": "in Bsitz näh"
+  },
+  {
+   "wort": "הַר",
+   "de": "Berg / Gebirge",
+   "gsw": "Bärg / Gebirg",
+   "regel_de": "«Berg Zion», «Gebirge Esau»."
+  },
+  {
+   "wort": "חַיִל",
+   "de": "Vermögen",
+   "gsw": "Vermöge"
+  },
+  {
+   "wort": "חָמָס",
+   "de": "Gewalttat",
+   "gsw": "Gwalttat"
+  },
+  {
+   "wort": "זָדוֹן",
+   "de": "Übermut",
+   "gsw": "Übermuet"
+  },
+  {
+   "wort": "אֵיד",
+   "de": "Verderben",
+   "gsw": "Verderbe"
+  },
+  {
+   "wort": "צָרָה",
+   "de": "Not",
+   "gsw": "Not"
+  },
+  {
+   "wort": "גִּבּוֹר",
+   "de": "Held",
+   "gsw": "Held",
+   "regel_de": "In [[JER.49.22]] «Kämpfer»; hier bleibt das Hochdeutsche «Helden»."
+  },
+  {
+   "wort": "בְּרִית",
+   "de": "Bund",
+   "gsw": "Bund"
+  },
+  {
+   "wort": "מְלוּכָה",
+   "de": "Königsherrschaft",
+   "gsw": "Chönigsherrschaft"
+  }
+ ],
+ "vorgaben_de": [
+  "Gemeinsame Regeln der Prophetenbücher: scripts/authoring/texte_daten/DAN/gemeinsam.json (Formeln, Völker und Ämter, Ankündigungen) und JER/buch.json. Sie gelten hier auch, samt Mundartformen; die neue Regel «Lesefluss zuerst» geht in der Mundart vor, Leitbegriffe und Formeln bleiben.",
+  "HOCHDEUTSCH, nur diese Änderungen, sonst kein Zeichen: a) Leitbegriffe nach der Liste unten; b) strittige Stellen nach PROC-UEBERSETZUNG@1.5; c) wo der hebräische Wortlaut mit [[JER.49.7-JER.49.22]], [[JER.38.22]] oder [[JOL.2.32]] gleich ist, derselbe Wortlaut. Jede Änderung mit Grund melden.",
+  "חָזוֹן als Überschrift «Die Schau Obadjas» / «D Schau vom Obadja» wie [[ISA.1.1]] und [[NAM.1.1]]; die Ausnahme «nicht angleichen» in DAN/gemeinsam.json galt nur, solange Obadja noch nicht überarbeitet war.",
+  "Gleicher Urtext, gleicher Wortlaut, soweit er wirklich gleich ist (python3 scripts/parallelen.py OBA.1 und --abgleich): [[OBA.1.1]] mit [[JER.49.14]], [[OBA.1.2]] mit [[JER.49.15]], [[OBA.1.3]] und [[OBA.1.4]] mit [[JER.49.16]], [[OBA.1.5]] mit [[JER.49.9]], [[OBA.1.7]] mit [[JER.38.22]], [[OBA.1.15]] mit [[JOL.3.14]], [[OBA.1.17]] mit [[JOL.2.32]] und [[JOL.3.17]]. Ist die Mundart dort nach «Lesefluss zuerst» klar besser anders zu sagen, den Vorschlag als Regelvorschlag melden statt abzuweichen; die anderen Bücher werden hier nicht geändert.",
+  "נְאֻם־יהוה «Spruch JHWHs» / «Spruch vo JHWH», [[OBA.1.8]] zwischen Gedankenstrichen, [[OBA.1.4]] mit Komma: so zitieren es die anderen Prophetenbücher als Muster; bleibt.",
+  "Wer spricht und wer angeredet ist, muss man hören: Edom ist «du», Juda «mis Volk», «din Brüeder»; der Wechsel in die dritte Person (1,3; 1,7 Ende) folgt in der Mundart der Anrede, mit Entscheid, der die hebräische Person nennt. [[OBA.1.16]] «ir»: offen, wer gemeint ist; offen lassen, mit Entscheid.",
+  "Dichtung: kurze Glieder. Die Reihe in [[OBA.1.11]] bis [[OBA.1.14]] («am Tag …», «nicht …») behält ihre Wucht durch die Wiederholung; am Schluss ([[OBA.1.19]] bis [[OBA.1.21]]) die Reihung der Gebiete und der letzte Satz als Ziel.",
+  "Ist ein Vers nach dem Hebräischen dunkel ([[OBA.1.7]] Ende, [[OBA.1.20]]), eine verständliche Wiedergabe wählen und im Entscheid sagen, was unsicher ist."
+ ]
 }
