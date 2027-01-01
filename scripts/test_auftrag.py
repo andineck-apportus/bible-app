@@ -260,4 +260,82 @@ w11 = [arbeitsblatt.wiedergaben("OBA", {"אֱדוֹם", "יַעֲקֹב"}, x) fo
 z11 = lambda w, s: sum(sum(x[s].values()) for x in w.values())
 assert z11(w11[0], "gsw") > z11(w11[1], "gsw") and z11(w11[0], "de") == z11(w11[1], "de") > 0, w11
 
+# 12. Mundart neu fassen, Aufträge: jedes Kapitel genau einmal, Erledigtes nie, gemeinsame Texte nacheinander, Grenzen eingehalten
+ganz12 = lambda *bs: {(b, c) for b in bs for c in range(1, auftrag.KAPITEL[b] + 1)}
+da12 = ganz12("PHP", "OBA")
+L12 = auftrag.auftraege_mundart(set(), da12)
+flach12 = [x for k in L12 for x in k]
+assert len(flach12) == len(set(flach12)) and set(flach12) == ganz12(*auftrag.ORDNUNG) - da12
+assert L12[0] == [(b, c) for b in auftrag.ERSTE for c in range(1, auftrag.KAPITEL[b] + 1)]
+for k12 in L12:
+    n12 = auftrag.name_mundart(k12)
+    assert auftrag.bereich(n12) == k12 and auftrag.woerter(k12) <= auftrag.SITZUNG, n12
+    for t12 in (auftrag.start_mundart(n12), auftrag.zeige_mundart(n12)):
+        assert n12 in t12 and f"{auftrag.ZWEIG_MUNDART}{n12}" in t12, n12
+    assert all(auftrag.name(x) in auftrag.zeige_mundart(n12) for x in auftrag.pakete(k12)), n12
+wartet12 = lambda b, da: auftrag.wartet([(b, 1)], da, auftrag.NACH_MUNDART)
+assert wartet12("LUK", da12) == ["MAT", "MRK"] and wartet12("LUK", da12 | ganz12("MAT", "MRK")) == [] and wartet12("ISA", da12) == ["2KI"] and wartet12("2CH", da12) == ["1KI", "2KI"]
+assert auftrag.wartet(next(k for k in L12 if ("JUD", 1) in k), da12, auftrag.NACH_MUNDART) == []   # 2. Petrus im gleichen Auftrag
+belegt12 = ganz12(*auftrag.ERSTE) | {("GEN", 1)}   # reserviert: nichts davon nochmals, auch nicht der zweite Teil von 1. Mose
+assert not {b for k in auftrag.auftraege_mundart(belegt12, da12) for b, _ in k} & {*auftrag.ERSTE, "GEN"}
+for falsch12 in ("TIT+TIT", "TIT+XYZ"):
+    try:
+        auftrag.bereich(falsch12)
+        raise AssertionError(falsch12)
+    except SystemExit:
+        pass
+
+# 12b. Zwei Sitzungen wollen denselben Auftrag: Eine bekommt ihn. Auf einem eigenen Repo, ohne GitHub
+with tempfile.TemporaryDirectory() as tmp12:
+    sh12 = lambda *a, wo=tmp12: subprocess.run(["git", "-c", "user.name=Test", "-c", "user.email=test@example.org", *a], cwd=wo, check=True, capture_output=True, text=True).stdout
+    sh12("init", "--quiet", "--bare", "haupt.git")
+    sh12("clone", "--quiet", "haupt.git", "a")
+    a12 = pathlib.Path(tmp12) / "a"
+
+    def fasse12(*stellen):
+        for b, c in stellen:
+            f = a12 / f"scripts/authoring/texte_daten/{b}/{c:03d}.gsw.json"
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text('{\n "neu_gefasst": "2027-01-01"\n}\n')
+        sh12("add", "-A", wo=a12)
+        sh12("commit", "--quiet", "-m", "Test", wo=a12)
+
+    fasse12(*sorted(da12))
+    sh12("push", "--quiet", "origin", "HEAD:refs/heads/main", wo=a12)
+    sh12("fetch", "--quiet", "origin", wo=a12)
+    wurzel12, auftrag.ROOT = auftrag.ROOT, a12
+    try:
+        def nimm12(*rest):
+            with contextlib.redirect_stdout(io.StringIO()) as aus:
+                auftrag.naechste_mundart(list(rest), True)
+            return aus.getvalue().split(":")[0].removeprefix("## ")
+        assert auftrag.neu_gefasst() == da12
+        erster12 = nimm12()
+        assert erster12 == "+".join(auftrag.ERSTE), erster12
+        for schritt12 in ("gleicher Stand", "main ist weiter"):   # die zweite Sitzung hat die Reservierung nicht gesehen und will denselben Zweig anlegen
+            try:
+                auftrag.reserviere(auftrag.ZWEIG_MUNDART + erster12)
+                raise AssertionError("doppelt reserviert: " + schritt12)
+            except SystemExit as e:
+                assert "schon vergeben" in str(e), e
+            if schritt12 == "gleicher Stand":
+                sh12("commit", "--quiet", "--allow-empty", "-m", "main geht weiter", wo=a12)
+                sh12("push", "--quiet", "origin", "HEAD:refs/heads/main", wo=a12)
+                sh12("fetch", "--quiet", "origin", wo=a12)
+        assert nimm12() == "MAT" and nimm12("GEN.28-50") == "GEN.28-50"   # danach der nächste freie, oder der genannte
+        for weg12 in ("MAT", "MRK", "GEN.1-27"):   # belegt, wartend, Buch schon in Arbeit
+            try:
+                nimm12(weg12)
+                raise AssertionError(weg12)
+            except SystemExit as e:
+                assert "kein freier Auftrag" in str(e), e
+        fasse12(("TIT", 1))   # Fortschritt auf dem Zweig zählt als «in Arbeit», auf main erst nach der Veröffentlichung
+        sh12("push", "--quiet", "origin", f"HEAD:refs/heads/{auftrag.ZWEIG_MUNDART}{erster12}", wo=a12)
+        assert auftrag.zweige(auftrag.ZWEIG_MUNDART, auftrag.neu_gefasst)[erster12][1] == [("TIT", 1)] and ("TIT", 1) not in auftrag.neu_gefasst()
+        fasse12(*sorted(ganz12(*auftrag.ERSTE)))
+        sh12("push", "--quiet", "origin", "HEAD:refs/heads/main", wo=a12)
+        assert erster12 not in auftrag.zweige(auftrag.ZWEIG_MUNDART, auftrag.neu_gefasst)   # auf main: erledigt, auch wenn der Zweig noch da ist
+    finally:
+        auftrag.ROOT = wurzel12
+
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")

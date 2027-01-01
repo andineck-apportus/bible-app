@@ -129,9 +129,24 @@ flowchart LR
   P --> V["Blindvergleich<br>alt gegen neu"] --> S["schreiben"] --> F["nachfuehrung<br>und deren Prüfung"]
 ```
 
+**Jedes Buch nur einmal:** Ein Zweig `mundart/<Kennung>` auf GitHub reserviert die Bücher eines Auftrags für genau eine Sitzung. Wollen zwei denselben, lehnt GitHub die zweite ab.
+
+```bash
+python3 scripts/auftrag.py stand                                   # unten: neu gefasst, in Arbeit, offen
+python3 scripts/auftrag.py naechste --mundart --reservieren        # genau ein Auftrag mit Starttext; eine Kennung aus «stand» wählt einen bestimmten
+python3 scripts/auftrag.py zeige TIT+2JN+3JN+JON+RUT --mundart     # der ganze Auftrag für die Sitzung
+```
+
+- **Als neu gefasst** zählt ein Kapitel, wenn `neu_gefasst` in seinem `<KKK>.gsw.json` auf `main` steht; auf dem Zweig gilt es als in Arbeit.
+- **Grösse:** höchstens 20 000 Wörter je Auftrag und 2500 je Paket, wie beim Übersetzen. Für die 64 Bücher nach Philipper und Obadja ergibt das 30 Aufträge.
+- **Gemeinsame Texte nacheinander** (`NACH_MUNDART`): Markus und Lukas nach Matthäus, Chronik nach Samuel und Könige, Jesaja und Jeremia nach 2. Könige, Klagelieder nach Jeremia, Judas nach 2. Petrus. Ein Auftrag wird erst vergeben, wenn das frühere Buch auf `main` ist oder im gleichen Auftrag steht.
+- **Zuerst die erste Etappe** (`ERSTE`): Titus, 2. und 3. Johannes, Jona, Rut. Danach wird der Aufwand nochmals gemessen. Wann ein Auftrag beginnt, entscheidet Andi Neck über die leitende Sitzung, nicht das Werkzeug.
+
+Ablauf eines Auftrags:
+
 1. **Vorbereiten:** In `buch.json` stehen Leitbegriffe, die Formeln, die in anderen Büchern gleich lauten, und `vorgaben_de` (nur für Bearbeiter, nicht in der App). Die bisherigen `<KKK>.gsw.json` werden mit einem eigenen Commit entfernt und die Mundarttitel auf «?» gesetzt, damit die neue Fassung ohne Blick auf die alte entsteht.
 2. **Aufträge:** `python3 scripts/auftrag.py rolle neufassung PHP.1-PHP.4`, danach `neufassungspruefung`, `nachfuehrung`, `nachfuehrungspruefung`. Grenzen wie oben: höchstens 2500 Wörter des Urtexts je Bearbeiter. Wer prüft, hat nichts davon geschrieben.
-3. **Blindvergleich:** alte und neue Fassung nebeneinander, ohne zu sagen, welche welche ist, zwei Instanzen mit vertauschter Reihenfolge. Ist die alte Wendung besser, wird sie übernommen und genannt, ausser derselbe Urtext steht in einem anderen Buch schon so wie in der neuen Fassung; dann kommt sie zu den offenen Fragen. Die übernommenen Wendungen liest eine weitere Instanz gegen. Beispiele «vorher / nachher» aus dem verglichenen Buch verraten die Herkunft; solche Stellen im Regelwerk nicht lesen lassen.
+3. **Blindvergleich,** als Stichprobe mit einem Abschnitt je Buch (Festlegung der leitenden Sitzung, 2027-01-01; er kostete in der Probe zwei Drittel so viel wie das Übersetzen): alte und neue Fassung nebeneinander, ohne zu sagen, welche welche ist, zwei Instanzen mit vertauschter Reihenfolge. Ist die alte Wendung besser, wird sie übernommen und genannt, ausser derselbe Urtext steht in einem anderen Buch schon so wie in der neuen Fassung; dann kommt sie zu den offenen Fragen. Die übernommenen Wendungen liest eine weitere Instanz gegen. Beispiele «vorher / nachher» aus dem verglichenen Buch verraten die Herkunft; solche Stellen im Regelwerk nicht lesen lassen.
 4. **Schreiben:** `BIBLE_PROCESS=PROC-MUNDART@<Fassung> BIBLE_REVISION_DATE=<Tag> BIBLE_REVISION_REASON="…" python3 scripts/authoring/buch_text.py <BUCH>`. `neu_gefasst` in `<KKK>.gsw.json` setzt `register_de` auf die neue Regel; das Hochdeutsche bleibt dabei ohne neue Fassung. Ändert sich auch das Hochdeutsche, bekommt es mit `BIBLE_REVISION_REASON_DE` einen eigenen Grund; einen neuen Regelstand nur, wenn sich sein Lesetext ändert.
 5. **Nachführen:** `python3 scripts/zitate.py <BUCH>` zeigt jedes Zitat aus dem früheren Lesetext, das nicht mehr wörtlich dasteht, in allen Büchern. Dazu Kernanalysen, Zusammenfassungen aller Zoomstufen, Vertiefung, Menschen und Orte. Nacherzählungen ohne Anführungszeichen findet das Werkzeug nicht; sie liest die nachführende Instanz durch.
 

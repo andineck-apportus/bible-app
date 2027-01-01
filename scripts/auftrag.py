@@ -4,6 +4,9 @@
     python3 scripts/auftrag.py stand                         was übersetzt ist, was läuft, was fehlt
     python3 scripts/auftrag.py naechste [--at 1] [--nt 1] [--reservieren]
                                                              die nächsten Aufträge; --reservieren legt je Auftrag den Zweig auf GitHub an
+    python3 scripts/auftrag.py naechste --mundart [KENNUNG] [--reservieren]
+                                                             der nächste Auftrag «Mundart neu fassen» (oder der genannte aus «stand»), immer nur einer;
+                                                             start und zeige ebenso mit --mundart, Kennung z. B. TIT+2JN
     python3 scripts/auftrag.py start ACT.1-ACT.28            Text, mit dem eine Sitzung gestartet wird
     python3 scripts/auftrag.py zeige ACT.1-ACT.28            der ganze Auftrag für die leitende Sitzung
     python3 scripts/auftrag.py rolle text ACT.3-ACT.4        der Auftrag für einen Bearbeiter; Rollen: text, textpruefung,
@@ -41,7 +44,7 @@ import ot_books  # noqa: E402
 
 D, A, lies = B.D, ROOT / "scripts/authoring", B.lies
 SITZUNG, PAKET, GLEICHZEITIG, SITZUNGEN = 20000, 2500, 4, 2   # Wörter des Grundtexts je Sitzung und je Paket; Bearbeiter je Sitzung; Sitzungen zugleich
-ZWEIG = "uebersetzung/"
+ZWEIG, ZWEIG_MUNDART = "uebersetzung/", "mundart/"   # je Auftrag ein Zweig auf GitHub; er ist die Reservierung
 
 # Welche Rolle führt welchen Schritt der Prozesse aus. «leitung» ist die Sitzung selbst.
 ROLLEN = {
@@ -55,6 +58,7 @@ NUR_AT, NUR_NT = {"u8"}, {"l1", "l2", "l3", "l4", "l5"}
 # Mundart eines schon übersetzten Buchs neu fassen (docs/UEBERSETZEN.md, «Mundart neu fassen»): dieselben Prozesse, nur die Mundart
 NEUFASSUNG = {"neufassung": {"PROC-MUNDART": ["m1", "m6"]}, "neufassungspruefung": {"PROC-MUNDART": ["m4", "m3"]},
               "nachfuehrung": {"PROC-VERDICHTUNG": ["v4"]}, "nachfuehrungspruefung": {"PROC-VERDICHTUNG": ["v5"]}}
+NEUFASSUNG_LEITUNG = {"neufassung_leitung": {"PROC-MUNDART": ["m2", "m5"], "PROC-UEBERSETZUNG": ["u6", "u7"], "PROC-VERDICHTUNG": ["v6"]}}
 
 # Was ein einzelnes Buch zusätzlich braucht
 BESONDERES = {
@@ -98,6 +102,14 @@ BESONDERES = {
 }
 
 
+# Was ein einzelnes Buch beim Neufassen der Mundart zusätzlich braucht
+BESONDERES_MUNDART = {
+    "RUT": ["Die strittigen Stellen (`python3 scripts/zeugen.py --strittig RUT`) nach PROC-UEBERSETZUNG@1.5 in beiden Sprachen beurteilen, auch [[RUT.3.15]] «er ging» / «sie ging». Sonst bleibt das Hochdeutsche."],
+    "JON": ["Die strittigen Stellen (`python3 scripts/zeugen.py --strittig JON`) nach PROC-UEBERSETZUNG@1.5 in beiden Sprachen beurteilen. Sonst bleibt das Hochdeutsche.",
+            "Leitbegriffe und Formeln an die Sprache des Zwölfprophetenbuchs angleichen (`python3 scripts/parallelen.py JON --liste`)."],
+}
+
+
 def nav():
     return lies(D / "navigation/NAV-PROT66-KJV.json")["books"]
 
@@ -117,7 +129,13 @@ def umfang(code):
 
 
 def bereich(kennung):
-    """«ACT.3-ACT.4», «ACT.3», «ROM.1-2CO.13» -> [(Buch, Kapitel)] ohne schon übersetzte Bücher dazwischen."""
+    """«ACT.3-ACT.4», «ACT.3», «ROM.1-2CO.13» -> [(Buch, Kapitel)] ohne schon übersetzte Bücher dazwischen.
+    «TIT», «TIT+2JN», «PSA.1-75+SNG» (Neufassungen): genau diese Bücher, in dieser Reihenfolge."""
+    if "+" in kennung or kennung.upper() in KAPITEL:
+        out = [x for t in kennung.upper().split("+") for x in ([(t, c) for c in range(1, KAPITEL[t] + 1)] if t in KAPITEL else bereich(t))]
+        if len(out) != len(set(out)):
+            raise SystemExit(f"{kennung}: ein Kapitel ist doppelt genannt")
+        return out
     m = re.fullmatch(r"([1-3]?[A-Z]{2,3})\.(\d+)(?:-(?:([1-3]?[A-Z]{2,3})\.)?(\d+))?", kennung.upper())
     if not m or m[1] not in ORDNUNG or (m[3] or m[1]) not in ORDNUNG:
         raise SystemExit(f"Kennung wie ACT.1-ACT.28 oder ROM.1-2CO.13, nicht «{kennung}»")
@@ -133,6 +151,11 @@ def bereich(kennung):
 
 def name(kapitel):
     return f"{kapitel[0][0]}.{kapitel[0][1]}-{kapitel[-1][0]}.{kapitel[-1][1]}"
+
+
+def name_mundart(kapitel):
+    """Kennung einer Neufassung: ganze Bücher nur mit dem Kürzel, weil sie in der Bibel nicht nebeneinander stehen müssen."""
+    return "+".join(b if len(cs) == KAPITEL[b] else f"{b}.{cs[0]}" + (f"-{cs[-1]}" if len(cs) > 1 else "") for b, cs in je_buch(kapitel).items())
 
 
 def je_buch(kapitel):
@@ -174,17 +197,28 @@ def git(*a, pruefen=True):
     return r.stdout.strip()
 
 
-def zweige():
+def auf_zweig(ref):
+    """Kapitel, die dort in beiden Sprachen übersetzt sind."""
+    return _aus_namen(git("ls-tree", "-r", "--name-only", ref, "data/translations/").splitlines())
+
+
+def neu_gefasst(ref="origin/main"):
+    """Kapitel, deren Mundart dort nach «Lesefluss zuerst» neu gefasst ist (`neu_gefasst` in texte_daten/<BUCH>/<KKK>.gsw.json)."""
+    z = git("grep", "-lE", '"neu_gefasst": *"[0-9]{4}-', ref, "--", "scripts/authoring/texte_daten/", pruefen=False)
+    return {(m[1], int(m[2])) for m in re.finditer(r"/([A-Z0-9]{3})/(\d{3})\.gsw\.json$", z, re.M)}
+
+
+def zweige(vor=ZWEIG, fertige=auf_zweig):
     """Reservierte Aufträge auf GitHub, die noch nicht ganz auf main sind: {Kennung: (letzter Stand, Kapitel fertig auf dem Zweig)}."""
-    git("fetch", "--quiet", "--prune", "origin", "+refs/heads/main:refs/remotes/origin/main", f"+refs/heads/{ZWEIG}*:refs/remotes/origin/{ZWEIG}*")
+    git("fetch", "--quiet", "--prune", "origin", "+refs/heads/main:refs/remotes/origin/main", f"+refs/heads/{vor}*:refs/remotes/origin/{vor}*")
     out = {}
-    for z in git("for-each-ref", "--format=%(refname:lstrip=3)|%(committerdate:format-local:%d.%m.%Y %H:%M)", f"refs/remotes/origin/{ZWEIG}").splitlines():
+    for z in git("for-each-ref", "--format=%(refname:lstrip=3)|%(committerdate:format-local:%d.%m.%Y %H:%M)", f"refs/remotes/origin/{vor}").splitlines():
         zweig, wann = z.split("|")
-        k = zweig.removeprefix(ZWEIG)
+        k = zweig.removeprefix(vor)
         kap = bereich(k)
-        if set(kap) <= _aus_namen(git("ls-tree", "-r", "--name-only", "origin/main", "data/translations/").splitlines()):
+        if set(kap) <= fertige("origin/main"):
             continue   # schon auf main
-        da = _aus_namen(git("ls-tree", "-r", "--name-only", f"origin/{zweig}", "data/translations/").splitlines())
+        da = fertige(f"origin/{zweig}")
         out[k] = (wann, [x for x in kap if x in da])
     return out
 
@@ -194,21 +228,34 @@ def zweige():
 NACH = {"1CH": ("1SA", "2SA"), "2CH": ("1KI", "2KI"), "LAM": ("JER",)}
 
 
-def wartet(kapitel):
+# Beim Neufassen der Mundart ebenso, weil dort der gleiche Text steht: Evangelien, 2. Könige 18–20 in Jesaja und 24–25 in Jeremia, 2. Petrus in Judas
+NACH_MUNDART = {**NACH, "MRK": ("MAT",), "LUK": ("MAT", "MRK"), "ISA": ("2KI",), "JER": ("2KI",), "JUD": ("2PE",)}
+ERSTE = ("TIT", "2JN", "3JN", "JON", "RUT")   # erste Etappe der Neufassung, ein Auftrag: kleine, früh übersetzte Bücher; danach wird der Aufwand nochmals gemessen
+
+
+def wartet(kapitel, da=None, nach=None):
     """Bücher, auf die ein Auftrag noch wartet (NACH)."""
-    da = uebersetzt()
-    return [v for b in dict.fromkeys(b for b, _ in kapitel) for v in NACH.get(b, ()) if any((v, c) not in da and (v, c) not in kapitel for c in range(1, KAPITEL[v] + 1))]
+    da, nach = uebersetzt() if da is None else da, NACH if nach is None else nach
+    return [v for b in dict.fromkeys(b for b, _ in kapitel) for v in nach.get(b, ()) if any((v, c) not in da and (v, c) not in kapitel for c in range(1, KAPITEL[v] + 1))]
 
 
-def auftraege(testament, belegt):
+def auftraege_mundart(belegt, da):
+    """Aufträge «Mundart neu fassen»: zuerst die erste Etappe, dann Neues und Altes Testament. da: schon neu gefasste Kapitel."""
+    erste = [(b, c) for b in ERSTE for c in range(1, KAPITEL[b] + 1)]
+    offen = [x for x in erste if x not in da]
+    return ([offen] if offen and not set(offen) & set(belegt) else []) + [x for t in ("nt", "at") for x in auftraege(t, belegt, da | set(erste), NACH_MUNDART)]
+
+
+def auftraege(testament, belegt, da=None, nach=None):
     """Offene Kapitel in Bibelreihenfolge zu Aufträgen bis SITZUNG Wörter: grosse Bücher teilen, kleine bündeln."""
+    da, nach = uebersetzt() if da is None else da, NACH if nach is None else nach
     out, sammel, summe = [], [], 0
     for b in ORDNUNG:
         if (b in ot_books.TAGS) != (testament == "at"):
             continue
-        if any(x == b or x in NACH.get(b, ()) for x, _ in belegt):
+        if any(x == b or x in nach.get(b, ()) for x, _ in belegt):
             continue   # der zweite Teil eines Buchs folgt erst, wenn der erste auf main ist: gemeinsame buch.json, gleiche Leitbegriffe; ebenso Bücher nach NACH
-        offen = [c for c in range(1, KAPITEL[b] + 1) if (b, c) not in uebersetzt()]
+        offen = [c for c in range(1, KAPITEL[b] + 1) if (b, c) not in da]
         if not offen:
             continue
         w = sum(umfang(b)[c] for c in offen)
@@ -262,7 +309,7 @@ def prozess(pid):
 
 def schritte(rolle, at):
     z = []
-    for pid, ids in {**ROLLEN, **NEUFASSUNG}[rolle].items():
+    for pid, ids in {**ROLLEN, **NEUFASSUNG, **NEUFASSUNG_LEITUNG}[rolle].items():
         v = prozess(pid)
         S = {s["id"]: s for s in v["steps"]}
         for i in ids:
@@ -481,6 +528,65 @@ def start(kennung):
             "Arbeite selbständig und mit Bearbeitern nebeneinander, wie im Auftrag beschrieben. Andere Sitzungen übersetzen gleichzeitig andere Bücher: Ändere nur die Dateien deiner Kapitel; was der Auftrag beim Abschluss ausserdem nennt, erst nach dem Zusammenführen mit `main`.")
 
 
+def start_mundart(kennung):
+    k = bereich(kennung)
+    n = name_mundart(k)
+    return (f"Auftrag «Mundart neu fassen» {n}: {lesbar(k)}, Züritüütsch nach «Lesefluss zuerst», für die App Level Bible.\n\n"
+            f"Hole zuerst in deinem eigenen Arbeitsordner den neusten Stand: `git fetch origin && git merge origin/main && git merge origin/{ZWEIG_MUNDART}{n}` (fremde Änderungen nie verwerfen). "
+            f"Führe dann `python3 scripts/auftrag.py zeige {n} --mundart` aus und erledige den Auftrag, der dort steht, vollständig bis zur Veröffentlichung auf `main`. "
+            f"Er folgt docs/UEBERSETZEN.md, «Mundart neu fassen»; AGENTS.md gilt. Der Zweig `{ZWEIG_MUNDART}{n}` auf GitHub reserviert diese Bücher für dich: Fasse keine anderen neu. "
+            f"Die Aufträge vergibt die Sitzung «{LEITUNG}»: Melde ihr mit SendMessage in einer Zeile, dass du angefangen hast, und am Schluss den Bericht; ist sie nicht erreichbar, arbeite ohne Meldung weiter. "
+            "Sieh vor jedem neuen Buch mit `claude -p \"/usage\"` das Limit an: Steht die Woche oder das 5-Stunden-Fenster bei 90 % oder mehr, beginne kein neues Buch, sichere alles auf dem Arbeitszweig und melde es.")
+
+
+def zeige_mundart(kennung):
+    kapitel = bereich(kennung)
+    J, P, n = je_buch(kapitel), pakete(kapitel), name_mundart(kapitel)
+    zweig, buecher = ZWEIG_MUNDART + n, " ".join(J)
+    frueh = [b for b in J if not (A / "texte_daten" / b).is_dir()]
+    nachbarn = [f"{B.buch(b)['name']} nach {', '.join(B.buch(v)['name'] for v in NACH_MUNDART[b])}" for b in J if b in NACH_MUNDART]
+    beson = [f"{B.buch(b)['name']}: {x}" for b in J for x in BESONDERES_MUNDART.get(b, [])]
+    vor = ([f"Zuerst nach texte_daten/ überführen (docs/UEBERSETZEN.md, «Frühe Bücher überführen»), mit Nachweis und eigenem Commit: {', '.join(B.buch(b)['name'] for b in frueh)}."] if frueh else []) \
+        + ([f"Gleicher Urtext, gleicher Wortlaut: {'; '.join(nachbarn)}. Die neue Mundart des früheren Buchs gilt."] if nachbarn else []) \
+        + ["Je Buch in buch.json die Leitbegriffe, Formeln und `vorgaben_de` nachführen; die bisherigen <KKK>.gsw.json mit eigenem Commit entfernen, Mundarttitel auf «?» setzen."] \
+        + [f"Besonderes zu {x}" for x in beson]
+    vorbereiten = "\n".join("   - " + x for x in vor)
+    zeilen = "\n".join(f"   | {i} | {lesbar(p)} | {name(p)} | {zahl(woerter(p))} |" for i, p in enumerate(P, 1))
+    return f"""# Auftrag «Mundart neu fassen» {n}: {lesbar(kapitel)}
+
+{zahl(woerter(kapitel))} Wörter des Grundtexts, {len(kapitel)} Kapitel, {len(P)} Pakete. Du leitest: Du bereitest vor, verteilst die Pakete an Bearbeiter (Agent), prüfst die Ergebnisse und bringst sie nach `main`. Grundlage ist docs/UEBERSETZEN.md, «Mundart neu fassen»; dort steht jeder Schritt genauer.
+
+**Fertig ist der Auftrag,** wenn die Mundart jedes Kapitels neu aus dem Urtext gefasst und von einer weiteren Instanz gegengelesen ist, jedes Zitat und jeder erklärende Text in Mundart dazu passt, alle Prüfungen bestehen und der Stand auf `main` und online ist. Das Hochdeutsche bleibt, ausser unter «Besonderes» steht etwas anderes.
+
+## Deine Schritte nach den geltenden Prozessen
+{schritte('neufassung_leitung', any(b in ot_books.TAGS for b in J))}
+
+## Ablauf
+1. **Vorbereiten**
+   - Eigener Arbeitsordner ab `origin/main`; gesichert wird auf dem reservierten Zweig: `git push origin HEAD:refs/heads/{zweig}`. Steht dort schon Arbeit, darauf aufsetzen.
+   - Lesen: docs/ZUERITUEUETSCH.md (Abschnitt 4; unter «Noch nicht entschieden» gilt bis zum Entscheid die vorläufige Form), docs/UEBERSETZEN.md, docs/VERSIONIERUNG.md.
+{vorbereiten}
+2. **Pakete bearbeiten lassen,** höchstens 3 Bearbeiter zugleich. Kleine Bücher nimmt derselbe Bearbeiter nacheinander, bis zusammen {zahl(PAKET)} Wörter erreicht sind (SendMessage): Jeder neue Bearbeiter liest zuerst das ganze Regelwerk.
+
+   | Stufe | Wer | Auftrag |
+   |---|---|---|
+   | Neufassung | Bearbeiter A, sieht die alte Mundart nicht | `python3 scripts/auftrag.py rolle neufassung <PAKET>` |
+   | Prüfung | Bearbeiter B, nicht A | `python3 scripts/auftrag.py rolle neufassungspruefung <PAKET>` |
+   | Inhalte nachführen | A, nachdem der Text geschrieben ist | `python3 scripts/auftrag.py rolle nachfuehrung <PAKET>` |
+   | Prüfung der Inhalte | B | `python3 scripts/auftrag.py rolle nachfuehrungspruefung <PAKET>` |
+
+   | Nr. | Kapitel | Paket | Wörter |
+   |---|---|---|---|
+{zeilen}
+3. **Blindvergleich als Stichprobe,** ein Abschnitt je Buch, zwei Instanzen mit vertauschter Reihenfolge. Gewinnt die alte Fassung, den Grund suchen und das ganze Buch darauf durchsehen.
+4. **Schreiben und nachführen** mit `BIBLE_PROCESS`, `BIBLE_REVISION_DATE` und `BIBLE_REVISION_REASON`; `python3 scripts/zitate.py {buecher}` zeigt Zitate, die nicht mehr stimmen, in allen Büchern.
+5. **Abschliessen:** jedes Buch einzeln veröffentlichen, sobald es fertig ist.
+   - `python3 scripts/auftrag.py fertig {n}`, dann `origin/main` zusammenführen (fremde Änderungen nie verwerfen), CHANGELOG.md mit der nächsten freien Version, `python3 scripts/fassungen.py veroeffentlichen`, `python3 scripts/auftrag.py pruefungen` (im Hintergrund).
+   - `git push origin HEAD:main`, den Durchlauf auf GitHub abwarten und je Buch zwei Verse auf https://levelbible.app nachlesen.
+   - Ist alles auf `main`: `git push origin --delete {zweig}`.
+6. **Berichten:** gemessener Aufwand je Buch, geänderte hochdeutsche Verse, offene Formen ohne Regel (nicht selbst entscheiden), was nicht geprüft ist (keine fachliche und keine muttersprachliche Prüfung)."""
+
+
 # --- Schreiben und Abschluss --------------------------------------------------------------------------------------------------------
 
 def lauf(*a, **env):
@@ -575,7 +681,7 @@ def fertig(kennung, bereinigen):
                             rec[k] = re.sub(r" Zuletzt überarbeitet am \d{4}-\d\d-\d\d: .*$", "", rec[k], flags=re.S)
                     p.write_text(json.dumps(rec, ensure_ascii=False, indent=1 if rec["type"] == "core_analysis" else 2) + "\n", encoding="utf-8")
                     n += 1
-    print(f"PASS: {name(kapitel)} – {len(kapitel)} Kapitel vollständig und gegengelesen" + (f"; {n} unveröffentlichte Zwischenstände entfernt" if bereinigen else ""))
+    print(f"PASS: {kennung} – {len(kapitel)} Kapitel vollständig und gegengelesen" + (f"; {n} unveröffentlichte Zwischenstände entfernt" if bereinigen else ""))
 
 
 def pruefungen():
@@ -618,6 +724,8 @@ def pruefe():
         ids, zu = [s["id"] for s in prozess(pid)["steps"]], [i for r in ROLLEN.values() for i in r.get(pid, [])]
         fehler += [f"{pid}@{prozess(pid)['version']}: Schritt {i} ist {'keiner' if i not in zu else 'mehreren'} Rolle(n) zugeteilt" for i in ids if zu.count(i) != 1]
         fehler += [f"{pid}: Schritt {i} gibt es nicht mehr" for i in zu if i not in ids]
+    neu = [i for r in {**NEUFASSUNG, **NEUFASSUNG_LEITUNG}.values() for i in r.get("PROC-MUNDART", [])]
+    fehler += [f"Mundart neu fassen: Schritt {s['id']} ist nicht genau einer Rolle zugeteilt" for s in prozess("PROC-MUNDART")["steps"] if neu.count(s["id"]) != 1]
     prf = {s["id"] for p in ("PROC-UEBERSETZUNG", "PROC-MUNDART", "PROC-LESARTEN", "PROC-VERDICHTUNG") for s in prozess(p)["steps"] if s["role"] == "pruefung"}
     falsch = prf & {i for r in ("text", "verdichtung", "leitung") for x in ROLLEN[r].values() for i in x}
     fehler += [f"Prüfschritt {i} liegt bei der bearbeitenden Instanz" for i in sorted(falsch)]
@@ -628,6 +736,42 @@ def pruefe():
     return fehler
 
 
+def reserviere(zweig):
+    """Legt den Zweig auf GitHub an. Besteht er schon, gilt er nicht als reserviert: Zwei Sitzungen können nie denselben Auftrag nehmen."""
+    aus = git("push", "--porcelain", f"--force-with-lease=refs/heads/{zweig}:", "origin", f"origin/main:refs/heads/{zweig}", pruefen=False)
+    if not re.search(r"^\*\t", aus, re.M):   # «*» heisst neu angelegt, «!» abgelehnt; steht der Zweig schon auf demselben Stand, meldet Git nur «up to date» und keinen Fehler
+        raise SystemExit(f"{zweig} ist nicht reserviert: " + ("schon vergeben" if re.search(r"^[!=]\t", aus, re.M) else "GitHub nicht erreichbar oder Push abgelehnt"))
+
+
+def stand_mundart():
+    offen = zweige(ZWEIG_MUNDART, neu_gefasst)   # holt zuerst origin/main
+    da, belegt = neu_gefasst(), {x for k in offen for x in bereich(k)}
+    print("\nMundart neu gefasst: " + (", ".join(b for b in ORDNUNG if all((b, c) in da for c in range(1, KAPITEL[b] + 1))) or "noch kein Buch"))
+    for k, (wann, fertige) in offen.items():
+        print(f"In Arbeit: {k} – {len(fertige)} von {len(bereich(k))} Kapiteln auf dem Zweig {ZWEIG_MUNDART}{k}, letzter Stand {wann}")
+    L = auftraege_mundart(belegt, da)
+    frei = {x for k in L for x in k} | belegt | da
+    rest = [b for b in ORDNUNG if any((b, c) not in frei for c in range(1, KAPITEL[b] + 1))]
+    if rest:
+        print("Folgt erst, wenn der reservierte Teil auf main ist: " + ", ".join(rest))
+    print(f"Mundart offen: {len(L)} Aufträge, {zahl(sum(map(woerter, L)))} Wörter: "
+          + ", ".join(name_mundart(x) + (f" (wartet auf {', '.join(w)})" if (w := wartet(x, da, NACH_MUNDART)) else "") for x in L))
+
+
+def naechste_mundart(rest, reservieren):
+    """Genau ein Auftrag: der erste freie oder der genannte."""
+    offen = zweige(ZWEIG_MUNDART, neu_gefasst)   # holt zuerst origin/main
+    da = neu_gefasst()
+    frei = [x for x in auftraege_mundart({x for k in offen for x in bereich(k)}, da) if not wartet(x, da, NACH_MUNDART)]
+    wahl = [x for x in frei if not rest or name_mundart(x) == rest[0].upper()]
+    if not wahl:
+        raise SystemExit(f"{rest[0] if rest else 'Mundart'}: kein freier Auftrag. Frei sind: " + (", ".join(map(name_mundart, frei)) or "keine"))
+    k = name_mundart(wahl[0])
+    if reservieren:
+        reserviere(ZWEIG_MUNDART + k)
+    print(f"## {k}: {lesbar(wahl[0])} ({zahl(woerter(wahl[0]))} Wörter, {len(pakete(wahl[0]))} Pakete){' – reserviert' if reservieren else ''}\n{start_mundart(k)}")
+
+
 def main():
     ap = argparse.ArgumentParser(formatter_class=argparse.RawDescriptionHelpFormatter, description=__doc__)
     ap.add_argument("was", choices=("stand", "naechste", "start", "zeige", "rolle", "schreibe", "fertig", "pruefungen", "pruefe"))
@@ -636,7 +780,8 @@ def main():
     ap.add_argument("--nt", type=int, default=1)
     ap.add_argument("--reservieren", action="store_true")
     ap.add_argument("--bereinigen", action="store_true")
-    a = ap.parse_args()
+    ap.add_argument("--mundart", action="store_true")
+    a = ap.parse_intermixed_args()   # Kennung vor oder nach den Schaltern
     if a.was in ("start", "zeige", "schreibe", "fertig") and len(a.rest) != 1 or a.was == "rolle" and (len(a.rest) != 2 or a.rest[0] not in set(ROLLEN) - {"leitung"} | set(NEUFASSUNG)):
         raise SystemExit(__doc__)
     if a.was == "pruefungen":
@@ -646,13 +791,15 @@ def main():
         print("\n".join("FEHLER: " + x for x in f) or "PASS: Aufträge decken jeden Schritt der geltenden Prozesse ab")
         raise SystemExit(bool(f))
     if a.was in ("start", "zeige"):
-        return print({"start": start, "zeige": zeige}[a.was](a.rest[0]))
+        return print(({"start": start_mundart, "zeige": zeige_mundart} if a.mundart else {"start": start, "zeige": zeige})[a.was](a.rest[0]))
     if a.was == "rolle":
         return print(rolle(*a.rest))
     if a.was == "schreibe":
         return schreibe(a.rest[0])
     if a.was == "fertig":
         return fertig(a.rest[0], a.bereinigen)
+    if a.was == "naechste" and a.mundart:
+        return naechste_mundart(a.rest, a.reservieren)
     offen = zweige()
     belegt = {x for k in offen for x in bereich(k)}
     if a.was == "stand":
@@ -671,7 +818,7 @@ def main():
         for t in ("at", "nt"):
             L = auftraege(t, belegt)
             print(f"Offen {t.upper()}: {len(L)} Aufträge, {zahl(sum(woerter(x) for x in L))} Wörter: " + ", ".join(name(x) + (f" (wartet auf {', '.join(wartet(x))})" if wartet(x) else "") for x in L))
-        return
+        return stand_mundart()
     for t, n in (("at", a.at), ("nt", a.nt)):
         wahl, buecher = [], set()
         for kap in auftraege(t, belegt):   # von einem geteilten Buch nur den ersten Teil
@@ -680,8 +827,8 @@ def main():
             buecher |= set(je_buch(kap))
         for kap in wahl:
             k = name(kap)
-            if a.reservieren:   # schlägt fehl, wenn der Zweig inzwischen besteht: zwei Sitzungen können nie denselben Auftrag nehmen
-                git("push", "--quiet", f"--force-with-lease=refs/heads/{ZWEIG}{k}:", "origin", f"origin/main:refs/heads/{ZWEIG}{k}")
+            if a.reservieren:
+                reserviere(ZWEIG + k)
             print(f"## {k}: {lesbar(kap)} ({zahl(woerter(kap))} Wörter, {len(pakete(kap))} Pakete){' – reserviert' if a.reservieren else ''}\n{start(k)}\n")
 
 
