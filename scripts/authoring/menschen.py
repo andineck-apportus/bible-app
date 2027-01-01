@@ -423,7 +423,7 @@ def verwandt(e, D, K, s, teile=False):
             teil.append(von_partnern())
         if teile and e["children"] and (w or e["_rolle"] == "ahne" or 2 * sum(x == "ahne" for x in e["_rollen"].values()) > len(e["refs"])):
             teil.append(von_kindern(e["children"]))
-        return ", ".join(teil)
+        return ", ".join(sorted(teil, key=lambda x: x.startswith(wohl)))   # was sicher ist, zuerst: «Nebenfrau von Elifas, wahrscheinlich Tochter von Seir»
     if e["partners"] and (w or not e["children"]):
         return von_partnern() + (f", {von_kindern(e['children'])}" if teile and e["children"] else "")
     if e["children"]:
@@ -536,7 +536,7 @@ def stelle_satz(e, D, s):
     text = teil_liste(text)
     in_liste = text.startswith(("In der Liste", "I de Lischte"))
     if rolle == "zeit":
-        return {"de": "Nach ihm ist die Zeit angegeben", "gsw": "Nach im isch d Ziit aaggä"}[s] + (", " + klein(text) if in_liste else ""), verse
+        return {"de": "Nach ihm ist die Zeit angegeben", "gsw": "Nach ihm isch d Ziit aaggä"}[s] + (", " + klein(text) if in_liste else ""), verse
     if rolle == "sippe":
         n = re.escape(e["name"])
         if f[1] != "haupt" and re.search(rf"(Söhne|Söhnen|Sohn|Töchter) (von |des )?{n}", D.text["de"].get(verse[0], "")):   # «die Söhne Haschems»: Söhne, keine Sippe
@@ -680,12 +680,21 @@ def text(e, D, K, s):
                 neben = next(((e["refs"][0], x) for b, c, n in [e["refs"][0].split(".")] for x in (f"{b}.{c}.{int(n) - 1}", f"{b}.{c}.{int(n) + 1}") if x in da), None) if e["refs"][0] not in hier else None
                 if neben and not im_vers(D, rufname(K[i], e, D), neben[1]):
                     neben = None
-                if (p := neben or next(((r, r) for r in sorted(hier, key=lambda r: not im_vers(D, e["name"], r))), None) or nahe(e["refs"], da)) and im_vers(D, rufname(K[i], e, D), p[1]):
+                if (p := neben or next(((r, r) for r in sorted(hier, key=lambda r: (not im_vers(D, rufname(K[i], e, D), r), not im_vers(D, e["name"], r)))), None) or nahe(e["refs"], da)) and im_vers(D, rufname(K[i], e, D), p[1]):
                     beleg += [r for r in dict.fromkeys((p[1], *(() if st or z or set(beleg) & set(e["refs"]) else (p[0],)))) if r not in beleg]
+                elif z and (r := next((r for r in hier if f"[[{r}]]" in z), None)) and r not in beleg:   # «In 1. Chronik 3,5 heisst die Mutter Batschua»
+                    beleg.append(r)
+        if beleg:   # steht eine Stelle da, gilt sie für den ganzen Satz: auch die übrigen Verwandten bekommen ihre
+            viele = re.search(r"weiteren|wiitere", v)   # «Vater von Adaja und acht weiteren»: auch die Ungenannten
+            for i in [x[0] for x in [y for y in (e["father"], e["mother"]) if y] + e["partners"] + (e["children"] if viele or "wahrscheinlich auch" in v or "wahrschinlich au" in v else e["children"][:3])]:
+                da = set(K[i]["_alle"])
+                im_satz = re.search(rf"(?<![\wäöü]){re.escape(rufname(K[i], e, D))}(?![\wäöü])", v) or viele
+                if im_satz and not da & set(beleg) and (r := next((r for r in verse if r in da), None) or next((r for r in K[i]["_alle"] if nahe([r], set(e["refs"]) | set(beleg)) and im_vers(D, rufname(K[i], e, D), r)), None)):
+                    beleg.append(r)
         if (g := [x for x in e["siblings"] if e["_uid"] in D.regel["geschwister"]]) and not re.search(r"Bruder|Schwester|Brüeder|Schwöschter", v):   # von Hand: der Vers sagt es
             wort = {"de": ("Schwester", "Bruder"), "gsw": ("Schwöschter", "Brüeder")}[s][e["gender"] == "m"]
             v += f", {wort} " + reihe([mit_von(kurzname(K[i]["name"]), K[i]["gender"], s) for i, _ in g], "und")
-        L.append(v + ("" if beleg and z and not st and all(f"[[{r}]]" in z for r in beleg) else f" ({marken(sorted(beleg[:3], key=lage))})" if beleg else "" if st or z or not verse else wo) + ".")
+        L.append(v + ("" if beleg and z and not st and all(f"[[{r}]]" in z for r in beleg) else f" ({marken(spanne(sorted(beleg, key=lage)))})" if beleg else "" if st or z or not verse else wo) + ".")
     spaeter = st and z and re.match(r"(Wie|Ob|Der Vers|In|Nach|Bei den|Die Chronik|Das Königsbuch) |\[\[|«", D.zusatz[e["_uid"]][0])   # wovon die Rede ist, steht zuerst
     if z and not spaeter:
         L.append(z if st or not wo or "[[" in z else z.removesuffix(".") + f"{wo}.")
@@ -738,8 +747,8 @@ def text(e, D, K, s):
     L += vater_anders(D, e, K, s, L[0])
     for n, r in e["_anders"]:
         L.append({"de": f"In [[{r}]] steht {n} als {'ihr' if e['gender'] == 'w' else 'sein'} Vater.", "gsw": f"I [[{r}]] staat de {n} als {'ire' if e['gender'] == 'w' else 'sin'} Vatter."}[s])
-    if e["_volk"]:
-        m = marken(e["_volk"][:2]).replace(", ", " und ")
+    if e["_volk"] and not (z and all(f"[[{r}]]" in z for r in e["_volk"][:3])):
+        m = reihe([f"[[{r}]]" for r in e["_volk"][:3]], "und")
         L.append({"de": f"In {m} steht der Name für das Volk oder die Sippe dieses Namens.", "gsw": f"I {m} staat de Name für s Volk oder d Sippe mit däm Name."}[s])
     if e["_uid"] in D.regel["ort"]:
         L.append({"de": "Vielleicht ist ein Ort gemeint: «Vater von» kann in diesen Listen auch «Gründer von» heissen.",
@@ -782,13 +791,27 @@ def text(e, D, K, s):
     return " ".join(L)
 
 
+def spanne(R):
+    """Drei und mehr Verse nacheinander als Spanne, höchstens sechs Angaben"""
+    L = []
+    for r in R:
+        b, c, v = r.split(".")
+        if L and L[-1][-1] == f"{b}.{c}.{int(v) - 1}":
+            L[-1].append(r)
+        else:
+            L.append([r])
+    return [x for g in L for x in ([f"{g[0]}-{g[-1]}"] if len(g) > 2 else g)][:6]
+
+
 def beiname(x, K, s, e=None):
     """Name im Satz eines anderen: «Hilkija ([[2KI.22.4]])»; stehen zwei Gleichnamige im selben Vers, hilft die Stelle nicht"""
     n = kurzname(x["name"])
-    if e and x["refs"][0] in e["refs"]:
+    fremd = {r for o in x.get("other", []) if not aehnlich(x["name"], o["name"]) for r in o["refs"]}
+    hier = next((r for r in x["refs"] if r not in fremd), x["refs"][0])   # Johanan heisst in Nehemia 12,11 Jonatan
+    if e and hier in e["refs"]:
         return {"de": f"{'die' if x['gender'] == 'w' else 'der'} andere {n} im selben Vers", "gsw": f"{'di' if x['gender'] == 'w' else 'de'} ander {n} im gliiche Värs"}[s]
     art = "" if s == "de" else "d " if x["gender"] == "w" else "de "
-    return f"{art}{n} ([[{x['refs'][0]}]])"
+    return f"{art}{n} ([[{hier}]])"
 
 
 # --- Liste ---------------------------------------------------------------------------------------------------------------------------------------
@@ -1265,8 +1288,9 @@ def zeitfolge(E, D):
             if c not in E and zeit(k) in L and zeit(c) in L and L.index(zeit(k)) > L.index(zeit(c))]
 
 
-def belegt(D, E):
-    """Steht hinter «Vater von Asarja» eine Stelle, nennt ihr Kapitel Asarja auch; sonst sagt ein weiterer Satz, wie er dort heisst."""
+def belegt(D, E, K):
+    """Steht hinter «Vater von Asarja» eine Stelle, nennt ihr Kapitel Asarja auch; sonst sagt ein weiterer Satz, wie er dort heisst. Nennt der Satz
+    mehrere Verwandte, steht für jeden eine Stelle da, an der er vorkommt."""
     fehler, kapitel = [], collections.defaultdict(str)
     for r, t in D.text["de"].items():
         kapitel[r.rsplit(".", 1)[0]] += t
@@ -1274,8 +1298,12 @@ def belegt(D, E):
         m = re.match(r"(?:Wahrscheinlich )?(?:Sohn|Tochter|Kind|Vater|Mutter|Mann|Frau|Bruder|Schwester) von ([^(.]+?) \(([^)]+)\)\.", e["text"]["de"])
         for r in re.findall(r"\[\[(.*?)\]\]", m[2]) if m else ():
             namen_ = [x for x in re.findall(r"[A-ZÄÖÜ][\wäöüëïé-]+", m[1]) if x not in ("Sohn", "Vater", "Mann", "Bruder", "Mutter", "Tochter", "Frau", "Schwester", "Nebenfrau")]
-            if not any(x in kapitel[r.rsplit(".", 1)[0]] for x in namen_) and e["text"]["de"].count(f"[[{r}]]") < 2:
+            if not any(x in kapitel[r.split("-")[0].rsplit(".", 1)[0]] for x in namen_) and e["text"]["de"].count(f"[[{r}]]") < 2:
                 fehler.append(f"{k}: [[{r}]] nennt {' oder '.join(namen_)} nicht ({D.text['de'].get(r, '')[:80]})")
+        da = re.findall(r"\[\[(.*?)\]\]", m[2]) if m else ()
+        for i in [x[0] for x in [y for y in (e["father"], e["mother"]) if y] + e["partners"] + e["children"]] if m else ():
+            if re.search(rf"(?<![\wäöü]){re.escape(rufname(K[i], e, D))}(?![\wäöü])", m[1]) and not any(trifft(r, x) for x in da for r in K[i]["_alle"]):
+                fehler.append(f"{k}: für {rufname(K[i], e, D)} steht keine Stelle im Satz ({', '.join(da)})")
     return fehler
 
 
@@ -1353,9 +1381,11 @@ def pruefe(D, E, K):
                     fehler.append(f"{k}: {n} steht nicht in der Nähe, und der Eintrag sagt nicht, wie {n} dort heisst: {e['text']['de']}")
         fehler += [f"{k}: «vielleicht derselbe» wie {z['id']}, aber getrennt ({g})" for z in e.get("maybe", []) if z["id"] in E and (g := getrennt(D, e, E[z["id"]]))]
         for s in ("de", "gsw"):
+            if s == "gsw" and (x := re.search(r"(?<![\wäöü])(?:(?:[Nn]ach|[Zz]u|[Uu]f|[Ff]ür|[Aa]n|[Bb]i|[Vv]o|[Mm]it|[Gg]äge) (?:im|in)|(?:[Vv]o de|[Dd]i|zwei|drü|vier|föif|wiiteri) Chönig)(?![\wäöü])", re.sub("«[^»]*»", "", e["text"][s]))):
+                fehler.append(f"{k}: Mundart «{x[0]}»: nach Vorwort «ihm, ihn», in der Mehrzahl «Chönige»")
             wort = lambda w: r"(?:der|den|dem|des|de|em|en|vom)" if re.fullmatch("der|den|dem|des|de|em|vom", w) else re.escape(w if len(w) < 4 else w.removesuffix("e")) + r"[a-zäöü]{0,2}"   # «dem Aroëriter» zitiert als «der Aroëriter»
-            fehler += [f"{k}: «{x}» steht nicht so im Text" for x in re.findall(r"Im Text: «([^»]*)»", e["text"][s]) if not any(re.search(r"(?<!\w)" + r"\W+".join(wort(w) for w in re.findall(r"[\w-]+", x)) + r"(?!\w)", D.text[s].get(r, "")) for r in e["refs"])]
-    fehler += abdeckung(D, E) + gleiche_reihe(D, E, K) + nur_vater(D, E) + zeitfolge(E, D) + belegt(D, E)
+            fehler += [f"{k}: «{x}» steht nicht so im Text" for x in re.findall(r"[Ii]m Text: «([^»]*)»", e["text"][s]) if not any(re.search(r"(?<!\w)" + r"\W+".join(wort(w) for w in re.findall(r"[\w-]+", x)) + r"(?!\w)", D.text[s].get(r, "")) for r in e["refs"])]
+    fehler += abdeckung(D, E) + gleiche_reihe(D, E, K) + nur_vater(D, E) + zeitfolge(E, D) + belegt(D, E, K)
 
     def ahnen(k, weg):
         if k in weg:

@@ -82,6 +82,10 @@ c = erst(lambda e: e["epoch"] == "koenige" and e["father"] and e["father"][0] in
 faelscht("Vater lebt nach dem Kind", lambda F: F[F[c]["father"][0]].update(epoch="gemeinden"), "steht in der späteren Zeit")
 g = erst(lambda e: re.match(r"Sohn von [^ ]+ \(\[\[2SA", e["text"]["de"]))
 faelscht("Stelle nennt den Vater nicht", lambda F: F[g]["text"].update(de=re.sub(r"\[\[.*?\]\]", "[[GEN.1.1]]", F[g]["text"]["de"], count=1)), "[[GEN.1.1]] nennt")
+x = erst(lambda e: e["text"]["de"].startswith("Sohn von Michael, Vater von Berechja ([[1CH.6.39]], [[1CH.6.40]])"))
+faelscht("Verwandter ohne Stelle", lambda F: F[x]["text"].update(de=F[x]["text"]["de"].replace("[[1CH.6.39]], ", "", 1)), "steht keine Stelle im Satz")
+faelscht("unbetontes Fürwort nach Vorwort", lambda F: F[a]["text"].update(gsw="Nach im heisst en Ort."), "nach Vorwort «ihm, ihn»")
+faelscht("Mehrzahl «Chönige»", lambda F: F[a]["text"].update(gsw="Eine vo de föif Chönig."), "in der Mehrzahl «Chönige»")
 
 # Die Gegenprobe meldet genau die zwei Verwechslungen, mit denen sie begonnen hat
 ok("Gegenprobe ohne Fehler", not (f := ab.pruefe()[0]), f[:3])
