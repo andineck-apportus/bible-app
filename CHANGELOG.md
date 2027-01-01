@@ -2,6 +2,18 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.88 — 2027-01-01 — Alle Menschen, die die Bibel mit Namen nennt
+
+- **2333 Menschen kommen dazu** (Auftrag Andi Neck 2027-01-01): 2260 Männer, 62 Frauen, bei 11 sagt der Text das Geschlecht nicht. Jeder hat Namen, Bibelstellen, einen kurzen Satz und, wo der Text sie nennt, Eltern, Kinder und Ehe, auf Hochdeutsch und Züritüütsch. Zusammen mit den bisherigen Einträgen sind es 3030 Menschen mit Namen und 160 ohne Namen.
+- **Grundlage** ist das freie Namensverzeichnis TIPNR von STEPBible (CC BY 4.0): Kennungen, Stellen, Geschlecht und Verwandtschaft. Namen kommen aus unserer Übersetzung, die Sätze aus festen Regeln. Die Beschreibungen, das Stammesfeld und die Zeitangaben von TIPNR sind nicht übernommen ([LIZENZEN.md](LIZENZEN.md)).
+- **Wo man sie findet:** unter «Alle Namen», in der Suche, im Stammbaum und beim Vers unter «Weitere Namen». Lange Namenslisten ([[1CH.1.1]], [[EZR.2.3]], [[NEH.7.8]]) bleiben beim Vers zugeklappt, und in Tabelle und 3D-Karte stehen weiterhin die Menschen, die im Text handeln ([LESEFLUSS.md](docs/LESEFLUSS.md), Regel 71).
+- **Ehrlich gezählt:** Die App sagt, wie viele Menschen mit und ohne Namen erfasst sind und warum andere Zählungen abweichen: Oft ist offen, ob zwei Stellen denselben Menschen meinen.
+- **Offenes bleibt offen:** Bei 245 Einträgen steht, dass jemand mit einem anderen derselbe sein könnte, mit Stelle. Was nur erschlossen ist, heisst «wahrscheinlich» oder «erschlossen». Eine Zeit hat nur, wer sie im Text hat (1241 Menschen).
+- **Neue Prüfungen** `scripts/authoring/menschen.py --check` und `scripts/test_menschen.py`: Jede Stelle enthält den Namen oder nennt den Grund, niemand steht doppelt, Verwandtschaft stimmt in beide Richtungen und mit der Zeit überein ([DATENMODELL.md](docs/DATENMODELL.md)).
+- **Gelesen:** Weitere Instanzen haben alle Einträge und alle 364 von Hand geschriebenen Sätze gegen den Text gelesen, dazu acht ausgeloste Stichproben von je 120. Die ersten sieben fanden 3 bis 12 Fehler; jedes Mal wurde die Ursache behoben, meist als Regel mit Prüfung, und neu gelost. Die achte fand 2 (1,7 Prozent). Auch diese sind behoben; die 80 Einträge, die sich dadurch änderten, sind noch einmal gelesen. Fachlich und muttersprachlich ist nichts geprüft.
+- **Beim Start lädt nichts davon.** Das Paket mit den Namen (87 kB) kommt erst bei Bedarf. Die Startdatei wächst nur um das Programm dafür, von 470 auf 473 kB.
+- **Erklärtexte zu Jona und zum König von Ninive** brauchen in der Mundart jetzt dieselben Wörter wie der neue Lesetext: «flüchtet» und «Truurgwand».
+
 ## v1.87 — 2027-01-01 — Mundart: «Fründe» und die Schwurformel festgelegt
 
 - **Mehrzahl `Fründe`, Einzahl `Fründ`** (Entscheid Andi Neck 2027-01-01, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Nr. 18). Angeglichen in den schon neu gefassten Büchern: [[3JN.1.14]] «D Fründe lönd dich grüesse» und Erklärtexte zu 3. Johannes, Obadja und Philipper.

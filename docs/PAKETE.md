@@ -32,7 +32,7 @@ flowchart LR
 | `n/<BUCH>.<Kapitel>` | Rollen vom Toten Meer (nicht kommerziell) | Vers offen |
 | `w/…` | Menschen, Orte, Zeit, Pläne, Arbeitsweise | wo sie vorkommen |
 | `w/zeiten` | «Menschen › Zeiten»: Könige, Propheten und das Programm der Ansicht selbst (11 kB) | Ansicht öffnen |
-| `w/namen` | Die übrigen Menschen mit Namen (`data/name-registers/NAMEREG-MENSCHEN.json`) und das Programm dazu (`namen.js`, 66 kB) | «Alle Namen», einer dieser Menschen, «Weitere Namen» beim Vers, Suche, Tafel eines Verwandten |
+| `w/namen` | Die übrigen Menschen mit Namen (`data/name-registers/NAMEREG-MENSCHEN.json`) und das Programm dazu (`namen.js`, 87 kB) | «Alle Namen», einer dieser Menschen, «Weitere Namen» beim Vers, Suche, Tafel eines Verwandten |
 | `o/pakete` | Grösse jedes Pakets | «Offline lesen» offen |
 
 **Kapitelgrenzen:** Ein Abschnitt liegt immer ganz im Kontext-Paket des Kapitels, in dem er **beginnt**. Der Urtext richtet sich nach dem Kapitel des Verses.
