@@ -33,14 +33,11 @@ Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Erg
 
 ### Aus der ersten Etappe: Titus, 2. und 3. Johannes, Jona, Rut (v1.86, 2027-01-01)
 Die fünf Bücher sind auf Züritüütsch neu gefasst, die strittigen Stellen in Rut und Jona in beiden Sprachen beurteilt. Muttersprachlich und fachlich nicht geprüft. Offen für Andi Neck:
-- **Mundart, nach der Regel «die häufigere Form gilt» angewendet,** aber noch nicht einzeln im Regelwerk: `Värs` (87) statt «Vers» (33), `dergäge` (59) statt «degäge» (31), `Schueh` (20) statt «Schue» (16), `ärnscht` (14) statt «ernscht» (8), `vo de Bärge` (45) statt «vo de Bärg» (12).
+- **Mundart, nach der Regel «die häufigere Form gilt» angewendet,** aber noch nicht einzeln im Regelwerk: `Värs` (94) statt «Vers» (26), `dergäge` (82) statt «degäge» (30), `Schueh` (20) statt «Schue» (16), `ärnscht` (14) statt «ernscht» (8), `vo de Bärge` (45) statt «vo de Bärg» (12).
 - **Mundart, noch zu entscheiden:** `zweimal` ist festgelegt, im Bestand steht sonst aber meist «sächs Mal» (25) statt «sächsmal» (5); dazu `Seelüüt` oder `Matrose` (40 : 34), `Lehrerzählig` oder `Lehrverzellig`, `missgönne` oder `vergönne`.
-- **Mundart, beim Angleichen aufgefallen:**
-  - «Fründ» oder «Fründe» in der Mehrzahl: [[OBA.1.7]] hat nach dem Entscheid «Dini Fründe», [[3JN.1.14]] «d Fründ». Im Bestand steht meist «d Fründ» (132 : 7).
-  - `däm, wo` gilt hier gleich wie `das, wo` ([[TIT.2.1]]). Ausgenommen ist die Aufzählung in [[PHP.4.8]] («was wahr isch und was …»); auch `alles, was` bleibt.
+- **Mundart, beim Angleichen aufgefallen:** `däm, wo` gilt hier gleich wie `das, wo` ([[TIT.2.1]]). Ausgenommen ist die Aufzählung in [[PHP.4.8]] («was wahr isch und was …»); auch `alles, was` bleibt.
 - **«Dröschplatz»** ([[RUT.3.2]], [[RUT.3.3]], [[RUT.3.6]], [[RUT.3.14]]) ist ein Vorschlag der leitenden Sitzung; ein anderes Wort lässt sich an diesen vier Versen und 15 Stellen in Erklärtexten leicht einsetzen.
 - **Gleicher Urtext, gleicher Wortlaut in mehreren Büchern,** zuerst festzulegen:
-  - Schwurformel «So söll JHWH mit mir mache, und no meh»: in [[RUT.1.17]] jetzt nach dem Sinn. Ebenso in [[1SA.3.17]], [[1SA.14.44]], [[1SA.25.22]], [[2SA.3.9]], [[1KI.2.23]], [[1KI.19.2]], [[2KI.6.31]]?
   - «de Maa vo nur einere Frau» in [[TIT.1.6]], [[1TI.3.2]] und [[1TI.3.12]]; «die Ziit» ([[TIT.2.12]]) oder «Wältziit» ([[1TI.6.17]], [[2TI.4.10]]).
   - «persönlich» für στόμα πρὸς στόμα ([[2JN.1.12]], [[3JN.1.14]]); «Min Liebe» für ἀγαπητέ.
 - **Hochdeutsch, gemeldet und nicht geändert:**

@@ -654,12 +654,14 @@ NEUFASSUNG = [(re.compile(rx), neu) for rx, neu in (
     (r"\b[Ss]iit (?=(?:em|de|ere|eme|mine|sine|sinere|minere|alter|Jahr|Aafang|hüt|wänn)\b)", "sit"),
     (r"\b[Ii]mmer (?:no|nöd) nöd\b", "immer nonig"),
     (r"\b(?:[Aa]n (?:öis|öi|ihm|ire|ine)|[Ii]n (?:eis|eim|einere|alti|alte|anderi|andere))\b", "a öis, a ihm, i eis, i alti, i andere"),
+    (r"\b(?:[Dd]|[Mm]ini|[Dd]ini|[Ss]ini|[Ii]ri|[Öö]isi|[Öö]ii|[Aa]lli|[Aa]llne|[Mm]ine|[Dd]ine|[Ss]ine|[Vv]ili|[Vv]ile|[Bb]eidi|[Bb]eide|[Zz]wee|[Dd]rü|(?:vo|bi|mit|zu|us) de) Fründ\b", "Mehrzahl: Fründe"),
 )]
-# Zum Ansehen, nicht eindeutig: «mir» kann «wir» oder «mir» heissen, `büüge` auch «biegen», `umesuscht` auch «vergeblich». Nur über `--neufassung`.
+# Zum Ansehen, nicht eindeutig: «mir» kann «wir» oder «mir» heissen, `büüge` auch «biegen», `umesuscht` auch «vergeblich», «öise Fründ» Einzahl oder Mehrzahl. Nur über `--neufassung`.
 NEUFASSUNG_ANSEHEN = [(re.compile(rx), neu) for rx, neu in (
     (r"\b(?:\w+ed|händ|sind|wänd|chönd|gönd|stönd|tüend|gänd|nänd|lönd|müend|gsehnd|[Dd]amit|[Dd]ass|[Ww]änn|[Ww]il|[Öö]b|[Bb]is|[Bb]evor|[Ww]ie|[Ww]o|[Ww]as) mir\b", "unbetontes «wir»: mer"),
     (r"\b(?:ver)?[Bb]üüg\w*", "für «beugen»: böige"),
     (r"\b[Uu]mesuscht\b", "wenn «gratis» gemeint ist: gschänkt"),
+    (r"(?<!\b[MmDdSs]in )(?<!\b[DdMmSs]im )(?<!\b[Ee]n )(?<!\b[Dd]e )(?<!\b[Vv]om )(?<!\b[Zz]um )(?<!\bme )(?<!\beim )\bFründ\b", "in der Mehrzahl: Fründe («öise Fründ» kann Einzahl sein)"),
 )]
 
 
