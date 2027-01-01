@@ -264,7 +264,13 @@ sagt; eine Deutung wird als Deutung gekennzeichnet.
   Zusammenfassung bis dahin wie im Text; `voice` nennt den späteren Namen. Ein Name ohne Artikel steht nicht als Objekt am Satzanfang, wenn man ihn als Subjekt
   lesen kann: «Man soll JHWH um Regen bitten», nicht «JHWH soll man um Regen bitten».
 - Belege (aus Sacharja, 2027-01-01): «Deutung:» mit «viele», «manche» oder «jüdische Ausleger» steht nur mit Quelle; ohne Quelle heisst es «kann verstanden werden als …»
-  mit der Stelle, die dafür spricht. «Dieselbe Verbform» steht bei Leitwörtern nur, wenn die Form nachgesehen ist, sonst «dasselbe Verb».
+  mit der Stelle, die dafür spricht. «Dieselbe Verbform» steht bei Leitwörtern nur, wenn die Form nachgesehen ist, sonst «dasselbe Verb». Ein Leitwort darf andere Formen
+  desselben hebräischen Verbs einschliessen (kommen und bringen in Haggai); `role` nennt dann die Wiedergaben. «Auch dort …» in einem Querverweis gilt nur für das, was an beiden Stellen steht.
+- Befehl, Drohung, Teil einer Gruppe (aus Sacharja und Maleachi, 2027-01-01): Ein Befehl («Nehmt … weg!») wird nicht als ausgeführt erzählt, wenn der Text das nicht sagt.
+  Eine Drohung steht auch im Kurzsatz mit ihrer Bedingung («wenn sie es sich nicht zu Herzen nehmen, wird JHWH …», [[MAL.2.2]]), nie als «droht mit». Handelt nur ein Teil
+  einer Gruppe, wird dieser Teil genannt (nur die starken Pferde gehen umher, [[ZEC.6.7]]). Einwände, die das Buch selbst anführt («Ihr aber sagt: …»), heissen «Rückfrage».
+- «Die Angeredeten» klingt in Zusammenfassungen steif: Nennt der Text die Gruppe in der Nähe, wird sie genannt ([[HAG.1.2]], «das Volk»), sonst steht das Zitat mit «ihr»
+  ([[ZEC.6.15]]) oder «man»; `voice` gibt die Verse an. Nur wenn beides nicht geht, steht es einmal.
 - `omitted_de` nennt die Ebene, auf der das Weggelassene wirklich steht (Abschnitt, Kapitel oder nur Aufbau). Wird eine Zusammenfassung gekürzt, wird die Angabe nachgeführt.
 
 ## Umfang je Ebene
