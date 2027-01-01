@@ -57,6 +57,8 @@ Beim Überführen von Matthäus und im Probelauf zu Markus und Lukas gefunden; d
 - **Wortzuordnung ergänzen:** In `<KKK>.json` unter `datensaetze` je Lücke einen eigenen Eintrag bei `zuordnungen` anlegen; die bestehenden IDs behalten ihren Bereich. Danach in `<KKK>.de.json` die Wörter dieser Verse auszeichnen.
 - **Befolgte Lesarten** ergänzt `buch_text.py` beim ersten Schreiben von selbst; `ueberfuehren.py <BUCH>` zeigt sie vorher an.
 - **Die Werkzeuge der Vertiefung** (`markus_study_*`, `lukas_study_*`) vor dem ersten Lauf im Trockenlauf mit dem Bestand vergleichen: Bei Matthäus hätten sie 24 Mundarttexte auf ältere Formen zurückgesetzt.
+- **Gleiche Wendung wie in Matthäus und Johannes, festgelegt (leitende Sitzung 2027-01-01):** Τί ἐμοὶ (ἡμῖν) καὶ σοί heisst «Was han ich mit dir z tue?» bzw. «Was händ mir mit dir z tue?» ([[MAT.8.29]], [[JHN.2.4]], auch [[JDG.11.12]] und [[1KI.17.18]]). [[MRK.1.24]], [[MRK.5.7]], [[LUK.4.34]] und [[LUK.8.28]] haben noch «Was wottsch vo öis/mir» und übernehmen es mit ihrer Neufassung, samt Entscheid.
+- **Titel mit dem Verb statt «D Heilig vo …»,** das man als «die Heilige» liest, festgelegt (leitende Sitzung 2027-01-01): «Jesus heilt …» oder «Jesus macht … gsund» wie in Matthäus. Betroffen sind noch [[LUK.9.37-LUK.9.42]], [[LUK.13.10-LUK.13.17]] und [[LUK.14.1-LUK.14.6]], dazu «Heilig am Sabbat» im Titel von [[MRK.3.1-MRK.3.19]] und von Lukas 13. Matthäus hat die Form seit v1.91 nicht mehr, Johannes ändert sie mit seiner Neufassung.
 
 ### Aus der Probe mit Philipper und Obadja (v1.76, 2027-01-01)
 Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Ergebnis, Vergleich und Aufwand stehen in der [Mundartprobe](MUNDARTPROBE-2027-01.md). Muttersprachlich nicht geprüft. Offen für Andi Neck:
