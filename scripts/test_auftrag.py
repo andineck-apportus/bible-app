@@ -391,6 +391,12 @@ for falsch, richtig in (("Si isch uf s Tänn gange.", "Si isch uf de Dröschplat
     assert not neu15(("RUT", "Bibeltext", "RUT.3.6", richtig)), richtig
     assert not neu15(("RUT", "Bibeltext", "RUT.2.6", falsch), ("2SA", "Bibeltext", "2SA.24.16", falsch), ("2SA", "Lokalisierung", "BG-2SA-0001", falsch)), falsch
 assert [g for _, g, *_ in mundart.neufassung((("RUT", "Bibeltext", "RUT.3.6", "Öise Fründ, min Fründ und ängi Fründ."),), {("RUT", 3)}, set(), mundart.NEUFASSUNG_ANSEHEN)] == ["Fründ", "Fründ"]
+ansehen15 = lambda text: [x[1] for x in mundart.neufassung((("RUT", "Bibeltext", "RUT.3.6", text),), {("RUT", 3)}, set(), mundart.NEUFASSUNG_ANSEHEN)]
+for alt, neu in (("Das chan ich nöd vergää.", "Das cha nöd ich bestimme. Chind, dini Sünde sind vergää. Vergib öis öisi Schuld!"),   # Nr. 30 bis 33
+                 ("Er hät ine s Wort gseit.", "Er hät ine s Wort wiitergää und s Evangelium verchündet."),
+                 ("Alles, um was ir bätted und bitted, chunnt.", "Alles, um was ir im Gebät bitted, chunnt."),
+                 ("Wehe em Mänsch, wo dur ihn de Mänschesohn usgliferet wird!", "Wehe em Mänsch, wo de Mänschesohn dur ihn usgliferet wird!")):
+    assert len(ansehen15(alt)) == 1 and not ansehen15(neu), (ansehen15(alt), ansehen15(neu))
 t15 = (("2SA", "Bibeltext", "2SA.24.18", "Bau en Altar uf em Tänn vom Arauna!"), ("RUT", "Lokalisierung", "BG-RUT-0005", "«Bau en Altar uf em Tänn» ([[2SA.24.18]])"),
        ("RUT", "Lokalisierung", "BG-RUT-0006", "«S Tänn isch leer», seit eine."))
 assert neu15(*t15) == [("BG-RUT-0006", "Tänn")]   # wörtliches Zitat aus einem noch nicht neu gefassten Kapitel behält die Form
@@ -407,5 +413,12 @@ assert ("OBA", 1) in da15 and "OBA" in ganz15 and not ("GEN", 1) in da15
 mh16 = lambda note: B.mundart_im_hochdeutschen("MAT 1 de", {"entscheide": [{"v": 20, "target": "siehe", "note": note}]})
 assert len(mh16("ἰδού «siehe» (Mundart «lueg»).")) == 1 and len(mh16("einheitlich «da», in der Mundart meist «dänn»")) == 1
 assert not mh16("ἰδού «siehe»; in der Mundart anders gelöst. Ebenso «da».")
+
+# 17. --begriffe: Eine Zuordnung, die in einer grösseren aufgegangen ist (Mk 3,29 in 3,22–30), bricht nicht ab und zählt nicht doppelt
+import contextlib, io
+aus17 = io.StringIO()
+with contextlib.redirect_stdout(aus17):
+    B.begriffe("MRK", {"begriffe": [{"wort": "βλασφημέω", "de": "(keine Wiedergabe)", "gsw": ""}]}, ohne_mundart=True)
+assert aus17.getvalue().count("3.29") == 1 and "2.7" in aus17.getvalue(), aus17.getvalue()
 
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")

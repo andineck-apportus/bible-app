@@ -431,7 +431,7 @@ def main():
         if r.get("type") == "background_note":
             # Übersichtsnotizen (scope bible/testament/book_group) haben keine einzelne Stelle
             scope = r.get("scope")
-            need = ("topic_de", "text_de", "context", "authorship_de") + (() if scope in ("bible", "testament", "book_group") else ("reference",))
+            need = ("topic_de", "text_de", "context", "authorship_de") + (() if scope in ("bible", "testament", "book_group") else ("references",) if scope == "word" else ("reference",))
             for f in need:
                 if not r.get(f):
                     errors.append(f"{rel}: background_note ohne {f}")
@@ -440,7 +440,13 @@ def main():
                 if not isinstance(sc, dict) or sc.get("result") not in ("confirmed", "corrected", "partly", "unverifiable") \
                         or not re.match(r"^\d{4}-\d{2}-\d{2}$", str(sc.get("date", ""))) or not sc.get("method_de") or not isinstance(sc.get("checked", []), list):
                     errors.append(f"{rel}: source_check braucht date, result (confirmed/corrected/partly/unverifiable), method_de, checked[]")
-            if scope not in (None, "bible", "testament", "book_group", "book"):
+            if scope == "word":   # Worterklärung: einzelne Verse, jeder einmal, das Wort auch im Urtext genannt
+                R = r.get("references") or []
+                if len(set(R)) != len(R) or any(not isinstance(x, str) or not re.fullmatch(r"[1-3A-Z]{3}\.\d+\.\d+", x) or not refs.is_canonical(x) for x in R):
+                    errors.append(f"{rel}: references braucht einzelne, gültige Verse, jeden nur einmal")
+                if not r.get("terms"):
+                    errors.append(f"{rel}: Worterklärung ohne terms (Wort im Urtext)")
+            if scope not in (None, "bible", "testament", "book_group", "book", "word"):
                 errors.append(f"{rel}: unbekannter scope {scope!r}")
             if scope == "testament" and r.get("testament") not in ("OT", "NT"):
                 errors.append(f"{rel}: testament muss OT oder NT sein")

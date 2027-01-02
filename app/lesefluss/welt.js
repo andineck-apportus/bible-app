@@ -29,10 +29,11 @@ const teil=(h,x)=>x?`<section class="teil"><h2>${h}</h2>${x}</section>`:'';
 const verwandt=p=>{const W=welt().p,q=[...p.v.map(v=>[v[0],W[v[0]].g==='w'?'Mutter':'Vater',v[1]]),...(p.m?[[p.m,'Mutter','']]:[]),...p.p.map(x=>[x,W[x].g==='w'?'Frau':'Mann',''])];
   return q.slice(0,5).map(([id,r,s])=>`<a href="#/menschen/${id}"><small>${r}${s==='Mt'?' (Matthäus)':s==='Lk'?' (Lukas)':''}</small>${esc(W[id].n)}</a>`).join('');};
 function menschZeile(id){const p=mensch(id);return `<details class="pe" name="pe"><summary><b>${esc(p.n)}</b><span>${esc(zeitName(id))}</span></summary><div class="in"><p>${rich(p.t)}</p><div class="verw">${verwandt(p)}</div><p><a class="kn2" href="#/menschen/${id}">${IC.baum}${familie(id).some?'Im Stammbaum':p.a?'Mehr dazu':'Mehr zur Person'}</a></p></div></details>`;}
+const einmal=L=>L.filter((x,i)=>L.findIndex(y=>y.id===x.id)===i);   // eine Worterklärung steht bei jedem Vers mit dem Wort, im Abschnitt nur einmal
 function damalsHtml(s,k){
   if(!welt())return ladeBuch('Der Hintergrund');
   const b=s.book,B=KON(s),ks=versesOf(s),e=epocheVon(b),im=(x,c,v)=>x.chapter===`${b}.${c}`&&x.from<=v&&x.to>=v;
-  const alle=(B.bg||[]).filter(x=>ks.some(q=>im(x,q.c,q.v))),hier=k?alle.filter(x=>im(x,k.c,k.v)&&!x.wide):[],rest=alle.filter(x=>!hier.includes(x)),fremd=(B.x||{})[s.id]||[];
+  const da=(B.bg||[]).filter(x=>ks.some(q=>im(x,q.c,q.v))),alle=einmal(da),hier=k?einmal(da.filter(x=>im(x,k.c,k.v)&&!x.wide)):[],rest=alle.filter(x=>!hier.some(y=>y.id===x.id)),fremd=(B.x||{})[s.id]||[];
   const kap=Array.from({length:BOOK[b].verses_per_chapter[s.c0-1]},(_,i)=>({c:s.c0,v:i+1}));   // nennt der Abschnitt niemanden beim Namen, hilft das Kapitel
   let ps=[...new Set([...menschenIn(b,ks),...((B.pa||{})[s.id]||[])])],os=orteIn(b,ks),oz=orteOhne(b,ks),pk=!ps.length,ok=!os.length&&!oz.length;if(pk)ps=menschenIn(b,kap);if(ok){os=orteIn(b,kap);oz=orteOhne(b,kap);}
   const pv=k?menschenIn(b,[k]):[],ov=k?orteIn(b,[k]):[],n=hier.length+rest.length+fremd.length;

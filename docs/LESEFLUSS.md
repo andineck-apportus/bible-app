@@ -229,10 +229,13 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     **69c. Prophet heisst, wen die Bibel so nennt** (auch Seher, Mann Gottes) oder wen sie prophetisch reden lässt, mit Stelle. Nicht
     aufgenommen ist, wem der Text selbst widerspricht (Hananja, [[JER.28.15]]).
 70. **Wer dahintersteht, sieht man auf der Startseite** (`#/ueber`; Auftrag Andi Neck 2027-01-01, nach der Rückmeldung, man erkenne nicht,
-    wer Level Bible macht). Der erste Satz nennt den Trägerverein, die Christliche Lebensschulung CLS in Zürich, und führt zur Seite
-    «Wer steht dahinter?»; auch die Einstellungen führen dorthin. Die Seite sagt kurz, wer der Verein ist, was uns wichtig ist und wie weit
-    der Text geprüft ist, und verlinkt auf clslife.org und Zakkai. Wir versprechen dort nichts, was man nicht nachprüfen kann: «nach festen,
+    wer Level Bible macht). Der erste Satz führt zur Seite «Wer steht dahinter?»; der Trägerverein, die Christliche Lebensschulung CLS
+    in Zürich, steht erst dort (Entscheid Andi Neck 2027-01-02: auf der Startseite genügt der Link); auch die Einstellungen führen
+    dorthin. Die Seite sagt kurz, wer der Verein ist, was uns wichtig ist und wie weit der Text geprüft ist, und verlinkt auf clslife.org und Zakkai. Wir versprechen dort nichts, was man nicht nachprüfen kann: «nach festen,
     offenen Regeln», nicht «ohne Vorurteile». Angaben zum Verein folgen dem, was CLS über sich selbst schreibt. Keine Mailadresse in der App.
+    **70a. KI steht dort in einem kurzen Satz,** nach den Regeln und ohne eigenen Titel (Entscheid Andi Neck 2027-01-02: «nicht allzu
+    prominent und nicht allzu ausführlich»). Im Vordergrund steht, dass nach festen Regeln übersetzt wird und nicht nach Vorliebe. Sonst
+    nennt die App weiterhin keine KI und keine Modelle.
 71. **Alle Namen sind da, aber nicht im Weg** (Auftrag Andi Neck 2027-01-01). Rund 2300 Menschen kommen nur mit Namen vor, meist ein
     einziges Mal. Sie stehen nicht in Stammbaum, Tabelle, Karte und «Frauen», sondern unter «Alle Namen» zugeklappt je Zeit, in der Suche
     nach den bekannteren Menschen, auf der Tafel ihrer Verwandten und beim Vers. Jeder hat eine eigene Seite mit Familie, Stellen, Zeit und
@@ -241,6 +244,28 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     beim Abschnitt immer zugeklappt.
     **71b. Sie laden erst bei Bedarf** (Paket `w/namen`). Der Start der App und das Lesen holen sie nicht.
     **71c. Die Zahl ist ehrlich:** mit Namen, ohne Namen und Gruppen getrennt, aus den Daten gezählt, mit dem Grund, warum andere anders zählen.
+72. **Im Urtext bleibt kein Wort ohne Angabe** (Auftrag Andi Neck 2027-01-02: man soll sehen, «was da weggelassen wurde» und ob es «vielleicht
+    trotzdem irgendwie eine Bedeutung hat»). Gilt für jede Sprache. Der Bibeltext selbst bekommt keinen Hinweis.
+
+    | Unter dem Wort steht | Das heisst |
+    |---|---|
+    | `wider` | So ist das Wort hier übersetzt. |
+    | `(dass)`, blasser und in Klammern | Kein eigenes Wort in der Übersetzung. So geben wir es sonst meistens wieder. |
+    | `(Objekt)`, `(?)`, `(möglich)`, dazu schräg | Zeichen ohne eigene Bedeutung: Objektzeichen, Fragezeichen, ἄν. |
+    | `de Mänschesohn` unter mehreren Wörtern in einem Feld | Sie sind zusammen übersetzt. |
+    | `… Jesus`, blasser | Das Wort gehört zu einem Ausdruck, der in der Nähe steht. |
+
+    **72a. Die Angabe ist ehrlich beschriftet:** «So geben wir es sonst meistens wieder», nicht «Das heisst hier». Sie kommt beim Bau aus unserer
+    eigenen Übersetzung derselben Sprache (`scripts/wortbedeutung.py`, [DATENMODELL.md](DATENMODELL.md)), nie aus einem fremden Wörterbuch. Führt sie in die Irre, ändert
+    man die Regel, nicht die Stelle. Gibt es oft auch eine andere Wiedergabe, steht sie dabei.
+    **72b. Beim Antippen** stehen Art des Worts in einem Satz für Laien (`app/lesefluss/wortarten.json`), die übliche Wiedergabe, bei Wörtern mit
+    Inhalt, Umstandswörtern und Verneinungen auch der Wortlaut einer anderen Sprache an derselben Stelle, und der Grund aus der Wortzuordnung.
+    **72c. Ein Feld statt einer Linie** (Rückmeldung Andi Neck 2027-01-02: die Klammer über mehreren Wörtern sah nicht gut aus). Zusammen übersetzte Nachbarn
+    stehen eng beisammen in einem Feld, die Übersetzung einmal darunter; ein Tipp wählt das ganze Feld, und es bricht nicht über die Zeile um, solange es Platz hat.
+    Unterbrechen fremde Wörter einen Ausdruck, steht er beim längsten Stück, bei den übrigen blasser mit «…». Keine Linien, Haken oder Rahmen.
+    **72d. Ein hebräisches Wort zeigt alle seine Teile** («Im Anfang», «und (Objekt)»), in der Folge der Übersetzung.
+    **72e. Nicht nur Farbe:** Klammern, Schrägschrift, «…» und der Abstand tragen die Unterscheidung; für Vorleseprogramme steht «ohne eigenes Wort, sonst meistens» bzw. «gehört zu» dabei.
+    Ist für einen Vers keine Wortzuordnung erfasst ([[LUK.11.1]]), sagt das die Zeile über den Wörtern.
 
 ## Inhalte zu Menschen, Orten und Zeit
 

@@ -84,7 +84,9 @@ Die App erhält die ausgearbeiteten Abschnitte über `scripts/project_study.py` 
 Ausgabe: `build/bible/` (`index.html` und Pakete als `.json.gz`, deterministisch). Eine neue Sprache oder ein neues Buch fügt nur Pakete hinzu.
 
 ## Hintergrund der oberen Ebenen
-`background_note` mit `scope`: `bible`, `testament` (+ `testament`: OT/NT), `book_group` (+ `group`: ID aus der Navigation) oder `book` (+ `reference` = Buchcode); ohne `scope` gehört eine Notiz zu einem Abschnitt (`subject`, `reference`). Kontexte für grosse Zeiträume: `CTX-HIST-BIBLE-FORMATION`, `CTX-HIST-ISRAEL-IRON-PERSIAN`, `CTX-HIST-SECOND-TEMPLE`, `CTX-HIST-EARLY-CHRISTIANITY`. In der App: Pakete `w/buecher` und `w/welt` ([PAKETE.md](PAKETE.md)).
+`background_note` mit `scope`: `bible`, `testament` (+ `testament`: OT/NT), `book_group` (+ `group`: ID aus der Navigation) oder `book` (+ `reference` = Buchcode); `word` ist eine Worterklärung (siehe unten); ohne `scope` gehört eine Notiz zu einem Abschnitt (`subject`, `reference`). Kontexte für grosse Zeiträume: `CTX-HIST-BIBLE-FORMATION`, `CTX-HIST-ISRAEL-IRON-PERSIAN`, `CTX-HIST-SECOND-TEMPLE`, `CTX-HIST-EARLY-CHRISTIANITY`. In der App: Pakete `w/buecher` und `w/welt` ([PAKETE.md](PAKETE.md)).
+
+**Worterklärung** (`scope: word`, `data/background/words/BG-WORT-nnnn.json`, seit 2027-01-02; nichts zu migrieren): erklärt eine Sache, die man heute kaum mehr kennt, bei jedem Vers, in dem das Wort steht. `references` nennt die Verse einzeln, `terms` das Wort im Urtext; `subject` und `reference` fehlen. Geschrieben mit `scripts/authoring/worterklaerungen.py` aus `worterklaerungen_daten.json`; das Werkzeug vergleicht die Verse mit dem hochdeutschen Lesetext (`sucht`) und nennt unter `nicht` die Verse, die eine eigene Notiz zum Abschnitt schon erklärt. Die App zeigt sie unter «Damals» beim Vers und im Abschnitt nur einmal; bei Parallelstellen steht sie nicht.
 
 ## Versifikation (`versification_map`)
 `data/versification/VRS-TVTMS-<BUCH>.json` enthält die Zuordnungen zwischen den Zähltraditionen (Hebräisch, Latein, Griechisch, Englisch KJV/NRSV und weitere) aus TVTMS (STEPBible, CC BY 4.0), wörtlich mit Handlung (`action`) und den Bedingungen (`tests`), unter denen eine Zeile gilt; wo eindeutig zusätzlich kanonisch (`source_ref`, `standard_ref`, Teilvers `source_sub`/`standard_sub`). Hebräisch → KJV ist umgesetzt (`scripts/versification.py`); umgerechnete `token_set` tragen `versification: "KJV"` und je Token `source_reference`/`source_word_no`, Psalmüberschriften `title: true`. Siehe [BIBELSTELLEN.md](BIBELSTELLEN.md).
@@ -107,6 +109,23 @@ Hebräische `token_set` (`TOKSET-WLC-<BUCH>-<KAP>`, Ausgabe `ED-WLC`) zerlegen n
 
 ## Autorenwerkzeuge
 `scripts/authoring/_lib.py` erzeugt Übersetzungstext und Wortzuordnung aus einer gemeinsamen Auszeichnung je Vers (`Wort{3}`, `[mehrere Wörter]{3,4}`, `{n:idiom}`, `~n(Hinweis)` für nicht eigens Wiedergegebenes); so können Text und Zuordnung nicht auseinanderlaufen. Fehlende oder doppelt zugeordnete Tokens brechen ab. Geschrieben wird nur bei inhaltlicher Änderung. Bei eigenen Übersetzungen und Wortzuordnungen kommt die veröffentlichte Fassung ins Archiv `data/versions/` und das Feld `version` nennt Datum, Regelstand, Quellen und Grund ([VERSIONIERUNG.md](VERSIONIERUNG.md)); bei allen anderen Datensätzen kommen die früheren Werte mit Datum und Grund ins `revision_log`. `hintergrund_buecher.py` schreibt den Hintergrund auf Buchebene aus Datenmodulen je Buchgruppe (`scripts/authoring/buecher/`). `_study.py` schreibt die Studieninhalte eines Buchs samt Züritüütsch-Lokalisierungen aus einer Konfiguration. Für neu übersetzte Bücher gilt `buch_text.py`: Es liest je Kapitel und Sprache eine Datei aus `scripts/authoring/texte_daten/<BUCH>/`, prüft sie und schreibt Abschnitte, Übersetzungen, Entscheide, Lesarten und Wortzuordnung ([UEBERSETZEN.md](UEBERSETZEN.md)). Die älteren Bücher behalten ihre eigenen Werkzeuge.
+
+**Wörter ohne eigenes Wort in der Übersetzung** (`kind: untranslated`, Grund in `note`): Was sie heissen, steht nicht in den Daten, sondern entsteht beim Bau der App (`scripts/wortbedeutung.py`, seit v1.95; [LESEFLUSS.md](LESEFLUSS.md), Regel 72). Gezählt wird unsere eigene Übersetzung derselben Sprache, und zwar nur Zuordnungen mit einem einzigen Wort des Urtexts. Die erste Stufe mit mindestens fünf Belegen gilt:
+
+| Stufe | Gleich sein muss | Beispiel |
+|---|---|---|
+| Schriftwort | alle Teile eines hebräischen Schriftworts, wenn keiner wiedergegeben ist (ab drei Belegen) | לוֹ «ihm», לֵאמֹר «zu sagen» |
+| Wortform | Grundform, grammatische Form, Buchstaben (ohne Akzente und Vortragszeichen) | ἤρξατο «hät aagfange» |
+| Grammatik | Grundform und grammatische Form, beim Verb danach ohne Genus bzw. Aktiv und Passiv | λέγοντες «sagten» |
+| Nennform | nur Verben, statt eine andere Person zu nennen; bei Infinitiven zuerst | λέγειν «säge» |
+| Grundform | irgendeine Form desselben Worts | |
+
+- **Kleine Wörter zählen nur im Satzinnern,** sobald es dort drei Belege gibt: Am Satzanfang wählt das Deutsche andere («Denn», «Da»). Darum heisst γάρ im Züritüütsch «nämli».
+- **Nicht gezählt** werden beim Verb das «und» davor und die Person («und er sagte» zählt wie «sagte»); beim Hauptwort gehen Wiedergaben mit einem Hauptwort vor («Name» vor «hiess»).
+- **Gleichstand:** mehr Belege samt Satzanfang, dann der kürzere, dann der im Alphabet frühere Wortlaut.
+- **Zeichen ohne eigene Bedeutung** sind eine feste Liste nach MACULA: das Objektzeichen (Form `To`: אֵת, aramäisch יָת und לְ), das Fragezeichen (Form `Ti`: הֲ) und ἄν (auch als ἐάν nach «wer»). אֵת «mit» hat die Form `R` und gehört nicht dazu. Mit Endung (אֹתוֹ «ihn») gilt die Stufe Schriftwort.
+- **Erklärungen** je Sprache der Bedienung: `app/lesefluss/wortarten.json` (Name, Erklärung, bei Zeichen die Kennung in der Klammer).
+- **Eine neue Sprache** braucht nichts. Für Nennform, «und» und Person gibt es kleine Listen in `wortbedeutung.py`; fehlen sie, gelten die übrigen Stufen.
 
 ## Wörterbücher, Ausgaben je Wort, Ketiv/Qere (seit v0.39)
 **Schemaänderung:** zwei neue Typen in `schema/record.schema.json` (Titel jetzt «v0.9»): `lexicon` und `tagged_text_alignment`. Bestehende Datensätze sind nicht betroffen; es gibt nichts zu migrieren.

@@ -25,6 +25,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import refs  # noqa: E402
 from project_study import project  # noqa: E402
 import localizations  # noqa: E402
+import wortbedeutung  # noqa: E402
 
 # Ausgearbeitete Abschnitte ergeben sich aus den Daten (Texteinheiten mit Arbeitsübersetzung), in Bibelreihenfolge
 study = project()
@@ -56,6 +57,20 @@ for sec in study["sections"]:
 merged_into = {m: sec["id"] for sec in study["sections"] for m in sec.get("merged", [])}  # Zwischenebenen (z. B. Mt 6,5–15)
 section_of.update(merged_into)
 background = []
+
+
+def versfolgen(R):
+    """Einzelne Verse zu Folgen im selben Kapitel: [(«1CH.21», 21, 22), …]"""
+    L = []
+    for b, c, v in sorted((r.split(".")[0], int(r.split(".")[1]), int(r.split(".")[2])) for r in R):
+        k = f"{b}.{c}"
+        if L and L[-1][0] == k and L[-1][2] == v - 1:
+            L[-1] = (k, L[-1][1], v)
+        else:
+            L.append((k, v, v))
+    return L
+
+
 overview = []  # Hintergrund der oberen Ebenen (Bibel, Testament, Buchgruppe, Buch)
 for b in bg_recs.values():
     if b.get("scope") in ("bible", "testament", "book_group", "book"):
@@ -67,6 +82,14 @@ for b in bg_recs.values():
                          "sources": b.get("sources_de", []), "status": b["status"], "terms": b.get("terms", []),
                          **({"check": {k: b["source_check"][k] for k in ("date", "result")}} if b.get("source_check") else {}),
                          "i18n": i18n(b["id"], {"topic_de": "topic", "text_de": "text", "uncertain_de": "uncertain", "terms": "terms"})})
+        continue
+    if b.get("scope") == "word":   # Worterklärung: derselbe Text bei jedem Vers, in dem das Wort steht
+        for k, v, z in versfolgen(b["references"]):
+            background.append({"id": b["id"], "topic": b["topic_de"], "text": b["text_de"], "uncertain": b.get("uncertain_de"), "confidence": b.get("confidence"),
+                               "subject": None, "section": None, "wide": False, "word": True, "chapter": k, "from": v, "to": z, "ref_de": refs.display_de(f"{k}.{v}"),
+                               "readers": False, "evidence": [refs.display_de(r) for r in b.get("evidence_refs", [])], "sources": b.get("sources_de", []),
+                               "status": b["status"], "terms": b.get("terms", []), "dated": (b.get("knowledge") or {}).get("asserted_at"),
+                               "i18n": i18n(b["id"], {"topic_de": "topic", "text_de": "text", "uncertain_de": "uncertain", "terms": "terms"})})
         continue
     if b["subject"] not in section_of:
         continue  # Notiz zu einem Abschnitt, der in der App noch nicht ausgearbeitet ist
@@ -169,6 +192,9 @@ for lg, L in study["layers"].items():
         bundle(f"l/{lg}/{ref_book(a['ref'])}").setdefault("layer", {}).setdefault("alternatives", []).append(a)
     for t, v in L["align"].items():
         bundle(f"l/{lg}/{word_book[t]}").setdefault("layer", {}).setdefault("align", {})[t] = v
+for lg, D in wortbedeutung.luecken(study["words"], study["layers"]).items():   # was Wörter ohne eigenes Wort heissen (docs/LESEFLUSS.md, Regel 72)
+    for t, x in D.items():
+        bundle(f"l/{lg}/{word_book[t]}")["layer"].setdefault("luecken", {})[t] = x
 for r, items in study["compare"].items():
     for c in items:
         bundle(f"l/{c['lang']}/{ref_book(r)}").setdefault("compare", {}).setdefault(r, []).append(c)

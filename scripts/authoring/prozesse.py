@@ -164,6 +164,10 @@ m30 = ersetze(ersetze(ersetze(m20,
     "m1", s("m1", "bearbeitung", "Aus dem Urtext übersetzen", "Jede Sprach- oder Mundartfassung entsteht als eigene Schicht direkt aus dem Urtext, mit Wortzuordnung; die hochdeutsche Fassung dient nur zur Kontrolle. Im Züritüütsch geht der Lesefluss vor der Wörtlichkeit: den ganzen Abschnitt verstehen, ihn so fassen, wie man ihn jemandem mündlich sagen würde, und danach mit dem Urtext vergleichen. Frei sind Satzbau, Bindewörter und Hauptwörter, die man als Verb sagt; fest bleiben Bedeutung, Handelnde, Zeitstufe, Leitwörter, verständliche Bilder und Offenes. Schreibung, Formen und Wortwahl nach dem Regelwerk.")),
     "m3", s("m3", "pruefung", "Inhalt prüfen", "Eine weitere Instanz vergleicht mit dem Urtext und der Kontrollübersetzung: Ist alles Wesentliche da, ist nichts dazugekommen, bleibt Offenes offen? Ein anderer Satzbau ist kein Mangel.", prueft=["gleiche Bedeutung wie der Urtext", "nichts Wesentliches weggelassen oder dazugedeutet"], zurueck=("m1", "Abweichung"))),
     "m4", s("m4", "pruefung", "Sprache prüfen", "Eine weitere Instanz liest nur die Mundart, ohne Urtext: Versteht man es beim ersten Hören, und redet man so? Danach Wortwahl und Formen gegen das Regelwerk. Ungeregelte Fälle werden als Regelvorschlag gemeldet, festgelegt und dann für alle Texte gleich angewendet.", prueft=["beim ersten Hören verständlich", "Regelwerk eingehalten", "keine Einzelkorrektur ohne Regel"], zurueck=("m1", "Mangel")))
+_m1 = next(x for x in m30 if x["id"] == "m1")
+m31 = ersetze(ersetze(m30,
+    "m1", s("m1", "bearbeitung", _m1["title_de"], _m1["do_de"].replace(" Schreibung, Formen und Wortwahl", " Ist der Sinn sicher, steht der heutige Ausdruck im Text; gibt es mehrere begründbare Deutungen, bleibt der Wortlaut des Urtexts, und die Deutungen stehen beim Vers. Was man heute nicht mehr kennt, erklärt der Kontext. Schreibung, Formen und Wortwahl"))),
+    "m3", s("m3", "pruefung", "Inhalt prüfen", "Eine weitere Instanz vergleicht mit dem Urtext und der Kontrollübersetzung: Ist alles Wesentliche da, ist nichts dazugekommen, bleibt Offenes offen? Sagt die Mundart etwas, das im Hochdeutschen offen ist, geht sie zurück zum Wortlaut. Ein anderer Satzbau ist kein Mangel.", prueft=["gleiche Bedeutung wie der Urtext", "nichts Wesentliches weggelassen oder dazugedeutet", "keine Deutung im Lesetext"], zurueck=("m1", "Abweichung")))
 P["PROC-MUNDART"] = {"names": {"de": "Weitere Sprachen und Mundarten", "en": "Further languages and dialects"}, "group": "text",
     "purpose_de": "Jede Sprache und Mundart eigenständig aus dem Urtext, nicht aus dem Hochdeutschen abgeleitet.",
     "versions": [fassung("1.0", "2026-10-13", "Erste Fassung (Züritüütsch).", m10, "Inhaltlich und sprachlich geprüft; muttersprachliche Prüfung vorgesehen.", ENTWURF),
@@ -172,6 +176,9 @@ P["PROC-MUNDART"] = {"names": {"de": "Weitere Sprachen und Mundarten", "en": "Fu
                          docs=["docs/ZUERITUEUETSCH.md"]),
                  fassung("3.0", "2027-01-01", "Im Züritüütsch geht der Lesefluss vor der Wörtlichkeit: zuerst so, wie man es mündlich sagen würde, dann gegen den Urtext geprüft. Das Hochdeutsche bleibt nahe am Wortlaut. Grundlage ist ein Blindvergleich von 22 Abschnitten (Entscheid Herausgeber).",
                          m30, "Beim ersten Hören verständlich, gleiche Bedeutung wie der Urtext, Regelwerk eingehalten (Werkzeug); muttersprachliche Prüfung vorgesehen.", ENTWURF,
+                         docs=["docs/ZUERITUEUETSCH.md"]),
+                 fassung("3.1", "2027-01-02", "Klar oder gedeutet: Was sicher ist, steht so da, wie man heute spricht (auch Tageszeiten und alte Masse); wo es eine Deutung würde, bleibt die Mundart nahe am Urtext, und der Kontext erklärt (Entscheid Herausgeber).",
+                         m31, "Beim ersten Hören verständlich, gleiche Bedeutung wie der Urtext, keine Deutung als Text, Regelwerk eingehalten (Werkzeug); muttersprachliche Prüfung vorgesehen.", ENTWURF,
                          docs=["docs/ZUERITUEUETSCH.md"])]}
 
 # ------------------------------------------------------------------ Studie

@@ -10,6 +10,11 @@ Texte unter `/api/v1/` und ein Skript zum Einbinden sind da ([SCHNITTSTELLE.md](
 - **App-Test «Buchgrenze»:** Beim ersten Lauf von v1.56 auf GitHub führte die Pfeiltaste nach links bei `#/LUK/1` nicht zu `#/MRK/16`. Die Ursache ist offen: Weder ein sehr langsamer Rechner noch ein verspäteter Eintrag der Leseposition (`track()`) erzeugen den Fehler; er trat in 106 gezielten Versuchen nie auf. Der Test wartet jetzt auf die Adresse statt auf eine feste Zeit und zeigt bei einem Fehler, ob die Taste ankam und wer die Adresse geändert hat.
 - **Prüfung** des Fensters auf echten Geräten und mit Bildschirmlesern.
 
+## Urtext: Angabe zu jedem Wort (v1.95, 2027-01-02)
+Wörter ohne eigenes Wort in der Übersetzung zeigen, wie wir sie sonst wiedergeben ([LESEFLUSS.md](LESEFLUSS.md), Regel 72). Noch zu tun:
+- **Wortzuordnung zu [[LUK.11.1]]** ergänzen, in beiden Sprachen: 30 Wörter ohne Zuordnung, die einzigen in der ganzen Bibel.
+- **Ladegrösse:** Bis zur Grenze der ersten Ansicht bleiben 1,6 kB ([PAKETE.md](PAKETE.md)).
+
 ## Züritüütsch (v1.73 und v1.77, 2027-01-01)
 Die [Mundartprüfung](MUNDARTPRUEFUNG-2027-01.md) hat die früh übersetzten Bücher mit den neuen verglichen. Ihre Regelverstösse und die Formen mit klarer Mehrheit sind über alle 66 Bücher angeglichen, «Dunkelheit» ersetzt «Fiischteri» ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Angleichung vom 1.1.2027»).
 
@@ -17,16 +22,16 @@ Die [Mundartprüfung](MUNDARTPRUEFUNG-2027-01.md) hat die früh übersetzten Bü
 
 Offen, zum Entscheid für Andi Neck:
 - **Acht Zweifelsfälle** mit Satzbeispielen und Zahlen: [Mundartprüfung, «Neue Zweifelsfälle für Andi»](MUNDARTPRUEFUNG-2027-01.md#neue-zweifelsfälle-für-andi), zum Beispiel `mer` oder `mir`, `dient` oder `dienet`.
-- **Gemischte Formen:** am 1.1.2027 entschieden ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Formen und Wendungen für die Neufassung»); vier Fragen bleiben offen unter «Noch nicht entschieden». Die Bücher bekommen die Formen mit ihrer Neufassung.
+- **Gemischte Formen:** am 1.1.2027 entschieden ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Formen und Wendungen für die Neufassung»); die letzten vier Fragen sind am 2.1.2027 entschieden (Nr. 25 bis 28). Die Bücher bekommen die Formen mit ihrer Neufassung.
 - **Zwei Verse, die man falsch verstehen kann,** beim Gegenlesen aufgefallen, schon älter: [[2KI.18.32]] «Und ir läbed und sterbed nöd» (gemeint: ihr werdet leben und nicht sterben) und [[JER.51.48]] «chömed d Verwüeschter über s» (gemeint ist Babylon).
 
 ### Aus der Neufassung von Matthäus (2027-01-01)
 Matthäus ist auf Züritüütsch ganz neu gefasst (v1.91), samt Zusammenfassungen und Erklärtexten; muttersprachlich und fachlich nicht geprüft. Beim Übersetzen und Gegenlesen aufgefallen; für andere Bücher ist davon nichts entschieden, wo nicht «entschieden» steht.
 
-- **Kleinste Münzen, entschieden (Andi Neck 2027-01-01):** As, Quadrans und Lepton heissen im Züritüütsch «e chliini Münze», mit dem Namen im Entscheid beim Vers ([[MAT.5.26]], [[MAT.10.29]]; Regel Nr. 22 in [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md)). Mit der Neufassung von Markus und Lukas folgen [[MRK.12.42]] (der Quadrans bleibt dort), [[LUK.12.6]], [[LUK.12.59]] und [[LUK.21.2]].
-- **Tageszeiten, Regelvorschlag, offen für Andi Neck:** Der Urtext zählt die Stunden ab Sonnenaufgang. In Matthäus steht vorläufig der Sinn («öppe am nüüni», [[MAT.20.3]]; «Gäge Morge», [[MAT.14.25]]) und die Zählung des Urtexts («i de dritte Stund», «i de vierte Nachtwach») im Entscheid, weil man sie beim Hören als Uhrzeit missversteht. Die übrigen Bücher haben die Zählung im Text (z. B. [[MRK.15.25]], [[ACT.3.1]], [[JHN.4.6]]) und würden es mit ihrer Neufassung übernehmen; das Hochdeutsche bleibt beim Wortlaut.
+- **Kleinste Münzen, entschieden (Andi Neck 2027-01-01):** As, Quadrans und Lepton heissen im Züritüütsch «e chliini Münze», mit dem Namen im Entscheid beim Vers ([[MAT.5.26]], [[MAT.10.29]]; Regel Nr. 22 in [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md)). In Markus ebenso ([[MRK.12.42]], v1.93; der Quadrans bleibt dort, weil der Vers ihn selbst erklärt). Mit der Neufassung von Lukas folgen [[LUK.12.6]], [[LUK.12.59]] und [[LUK.21.2]].
+- **Tageszeiten, entschieden (Andi Neck 2027-01-02, Nr. 23):** Der Urtext zählt die Stunden ab Sonnenaufgang. In Matthäus und Markus steht der Sinn («öppe am nüüni», [[MAT.20.3]]; «Gäge Morge», [[MAT.14.25]]; «am nüüni», [[MRK.15.25]]) und die Zählung des Urtexts («i de dritte Stund», «i de vierte Nachtwach») im Entscheid, weil man sie beim Hören als Uhrzeit missversteht. Die übrigen Bücher haben die Zählung im Text (z. B. [[ACT.3.1]], [[JHN.4.6]]) und übernehmen es mit ihrer Neufassung; das Hochdeutsche bleibt beim Wortlaut. Ebenso Ellen, Stadien, Klafter und Metreten (Nr. 24).
 - **«Landesfürscht» für τετραάρχης:** In [[MAT.14.1]] steht neu «Landesfürscht» statt «Tetrarch», mit dem Wortlaut im Entscheid. [[LUK.3.1]], [[LUK.3.19]], [[LUK.9.7]] und [[ACT.13.1]] haben bis zu ihrer Neufassung «Tetrarch» und übernehmen es dann.
-- **Formen, die `scripts/mundart.py` nicht meldet.** Vorschlag: in die Prüfung aufnehmen. Gezählt im Bibeltext aller Bücher in `data/`, vor der Neufassung von Matthäus:
+- **Formen, die `scripts/mundart.py` jetzt meldet** (seit v1.92, in neu gefassten Kapiteln; ohne die letzte Zeile). Gezählt im Bibeltext aller Bücher in `data/`, vor der Neufassung von Matthäus:
 
 | Falsch | Gültig | Anzahl falsch : gültig |
 |---|---|---|
@@ -42,16 +47,35 @@ Matthäus ist auf Züritüütsch ganz neu gefasst (v1.91), samt Zusammenfassunge
 - **Bindewörter am Satzanfang, entschieden (Andi Neck 2027-01-01)** nach dem Blindvergleich von [[MAT.23.1-MAT.23.12]]: begründendes «Dänn» weglassen oder durch «nämli» ersetzen, «Aber» an den Satzanfang. Umgesetzt in Matthäus und in den sieben früher neu gefassten Büchern (v1.90).
 - **Doppelte Schreibungen ohne Regel,** je im Bibeltext der übrigen Bücher gezählt; in Matthäus steht jetzt die erste: `gehrt` / `geehrt` (7 : 4), `dra` / `draa` (148 : 51, mit dem alten Matthäus), `hergää` / `häregää` (8 : 8), `s ewig Läbe` / `ewigs Läbe` (11 : 24; mit Artikel, weil es ohne steif klingt).
 - **Schreibungen in den Erklärtexten, Regelvorschlag:** In den Texten zu Matthäus einheitlich gesetzt, in anderen Büchern noch gemischt: `Vers` (nicht «Värs»), `viermal`, `föifmal` usw. zusammengeschrieben wie `drümal`, `während` (nicht «wäred», das heisst «wären»), `brichtet` für «berichtet» (`bricht` heisst «bricht»), `me` für «man» (nicht «mer»), `Vertroue`, `Wolche`, `Fels`, `Toteriich`, `nur no`, `Oschte`, `in Galiläa`, Ortsnamen wie im Lesetext (`Tyrus`). «Züüg» für erzählerische Züge und «Abfall» für Glaubensabfall meiden, weil man «Zeug» und «Müll» hört.
-- **Stellen im Lesetext von Matthäus zum Nachdenken,** je mit Entscheid beim Vers: [[MAT.5.3]] «vor Gott arm» und [[MAT.11.12]] legen sich auf eine Deutung fest; [[MAT.23.8]] hat in der Mundart «Brüeder und Schwöschtere», im Hochdeutschen «Brüder»; der Rahmen «Gott isch mit öis» ([[MAT.1.23]]) und «Ich bi alli Täg bi öi» ([[MAT.28.20]]) klingt nicht mehr gleich.
+- **Stellen im Lesetext von Matthäus zum Nachdenken,** je mit Entscheid beim Vers: [[MAT.5.3]] ist entschieden («di Arme im Geischt», v1.92); [[MAT.11.12]] legt sich wie das Hochdeutsche auf eine Deutung fest; [[MAT.23.8]] hat in der Mundart «Brüeder und Schwöschtere», im Hochdeutschen «Brüder»; der Rahmen «Gott isch mit öis» ([[MAT.1.23]]) und «Ich bi alli Täg bi öi» ([[MAT.28.20]]) klingt nicht mehr gleich.
 - **Redezeichen in [[MAT.13.50-MAT.13.51]]:** Jesus redet im Urtext ohne neue Einleitung weiter, beide Sprachen schliessen die Rede aber nach Vers 50. Eine Änderung beträfe auch das Hochdeutsche.
-- **Zitate aus Markus und Lukas in den Erklärtexten zu Matthäus** nach deren Neufassung nachführen (`python3 scripts/zitate.py MRK`), unter anderem [[MRK.2.27]], [[MRK.3.21]], [[LUK.7.35]], [[LUK.11.20]] und [[LUK.16.16]].
+- **Zitate aus Lukas in den Erklärtexten zu Matthäus** nach dessen Neufassung nachführen (`python3 scripts/zitate.py LUK`), unter anderem [[LUK.7.35]], [[LUK.11.20]] und [[LUK.16.16]]. Die Zitate aus Markus sind nachgeführt (v1.93).
 
-### Lücken in Markus und Lukas (v1.83, 2027-01-01)
-Beim Überführen von Matthäus und im Probelauf zu Markus und Lukas gefunden; die Lücken in Matthäus sind mit der Neufassung geschlossen (v1.91); der Lesetext ist nicht betroffen. Jeder Auftrag «Mundart neu fassen» schliesst die Lücken seines Buchs. Der hochdeutsche Lesetext bleibt dabei Zeichen für Zeichen gleich; die neue Fassung bekommt einen eigenen Grund (`BIBLE_REVISION_REASON_DE`).
+### Aus der Neufassung von Markus (2027-01-02)
+Markus ist auf Züritüütsch ganz neu gefasst (v1.93), samt Zusammenfassungen und Erklärtexten; muttersprachlich und fachlich nicht geprüft. Beim Übersetzen und Gegenlesen sind Formen aufgefallen, für die es noch keine Regel gibt. Fünf davon sind entschieden (Andi Neck 2027-01-02, [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Nr. 30 bis 34). Bei den übrigen stehen im Text die vorläufigen Formen; entscheidet Andi Neck anders, betrifft es meist auch Matthäus.
+
+| Stelle | Jetzt | Vorschlag oder Frage |
+|---|---|---|
+| [[MRK.1.44]], [[MAT.8.4]] | «als Züügnis für si» | offen lassen wie [[MRK.6.11]] («Das söll ine es Züügnis sii») |
+| [[MRK.1.10]] | «verriisst» | Grundform «verriisse», Mittelwort «verrisse» |
+| ganzes Buch | «aagluegt», «ghürate», «underenand», «de Gsalbti», «Vertraue», «känned» | als Regel festlegen; in Matthäus und im übrigen Bestand gemischt |
+
+- **Im hochdeutschen Lesetext nur aufgefallen, nichts geändert:** [[MRK.6.51]] hat «fassungslos», wo sonst das Leitwort «ausser sich» steht; «Tyros» (Markus, [[MAT.15.21]]) steht neben «Tyrus» ([[MAT.11.21]]).
+- **Erklärtexte zu Markus:** Die hochdeutschen Abweichungen vom Lesetext sind berichtigt (v1.94). Kleinere Funde der Gegenlesung sind noch nicht geändert:
+  - `CORE-MRK-012` «lobt die arme Witwe»: Jesus sagt nur, sie habe mehr gegeben ([[MRK.12.43]]).
+  - `CORE-MRK-004-001-009` «schnell», im Text «sogleich» ([[MRK.4.5]]); `CORE-MRK-005-001-020` kürzt ein Zitat ohne «…» ([[MRK.5.9]]).
+  - Zusammenfassung zu Kapitel 14 «auf dem Weg zum Ölberg»: Der Text lässt den Ort offen ([[MRK.14.26-MRK.14.27]]).
+  - `FIND-MRK-1013` zählt Einzahl und Mehrzahl nach dem Griechischen, ohne es zu sagen ([[MRK.7.21-MRK.7.22]]).
+  - `INT-MRK-2006` übersetzt dasselbe Fragewort einmal mit «wozu», einmal mit «warum» ([[MRK.15.34]]).
+  - «sie» ohne Namen in `CORE-MRK-011-015-019`, `CORE-MRK-011-020-025` und `CORE-MRK-012-001-012`.
+
+- **Schreibungen in den Erklärtexten zu Markus ohne Regel:** «Heilig» für Heilung ist überall umschrieben («wird gheilt», «D Gschicht …»), weil man «heilig» hört; Vorschlag: als Regel. Im Bestand gemischt: `gliichziitig` / `glichziitig`, `Ussändig` / `Ussendig`, `z Jerusalem` / `in Jerusalem` neben «in Galiläa», `haltet … für` / `hebt … für`, `verseit` / `versait`, `känni` / `kenni` (Möglichkeitsform).
+
+### Lücken in Lukas (v1.83, 2027-01-01)
+Beim Überführen von Matthäus und im Probelauf zu Markus und Lukas gefunden; die Lücken in Matthäus (v1.91) und Markus (v1.93) sind mit der Neufassung geschlossen; der Lesetext ist nicht betroffen. Jeder Auftrag «Mundart neu fassen» schliesst die Lücken seines Buchs. Der hochdeutsche Lesetext bleibt dabei Zeichen für Zeichen gleich; die neue Fassung bekommt einen eigenen Grund (`BIBLE_REVISION_REASON_DE`).
 
 | Auftrag | Wortzuordnung fehlt | Befolgte Lesarten fehlen in `follows_readings` | Wortzuordnung fehlerhaft (nur Mundart) |
 |---|---|---|---|
-| MRK | [[MRK.3.20-MRK.3.21]], [[MRK.3.31-MRK.3.35]], nur Hochdeutsch | [[MRK.3.20-MRK.3.21]] (3) und [[MRK.3.31-MRK.3.35]] (13), nur Hochdeutsch; [[MRK.7.21]] (1), beide Sprachen | [[MRK.8.17]] |
 | LUK | [[LUK.11.1]], beide Sprachen | [[LUK.24.40]], [[LUK.24.51]], [[LUK.24.52]] (je 1), beide Sprachen | [[LUK.19.30]], [[LUK.24.41]] |
 
 - **Wortzuordnung ergänzen:** In `<KKK>.json` unter `datensaetze` je Lücke einen eigenen Eintrag bei `zuordnungen` anlegen; die bestehenden IDs behalten ihren Bereich. Danach in `<KKK>.de.json` die Wörter dieser Verse auszeichnen.
@@ -74,9 +98,10 @@ Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Erg
 ### Aus der ersten Etappe: Titus, 2. und 3. Johannes, Jona, Rut (v1.86, 2027-01-01)
 Die fünf Bücher sind auf Züritüütsch neu gefasst, die strittigen Stellen in Rut und Jona in beiden Sprachen beurteilt. Muttersprachlich und fachlich nicht geprüft. Offen für Andi Neck:
 - **Mundart, nach der Regel «die häufigere Form gilt» angewendet,** aber noch nicht einzeln im Regelwerk: `Värs` (94) statt «Vers» (26), `dergäge` (82) statt «degäge» (30), `Schueh` (20) statt «Schue» (16), `ärnscht` (14) statt «ernscht» (8), `vo de Bärge` (45) statt «vo de Bärg» (12).
-- **Mundart, noch zu entscheiden:** `zweimal` ist festgelegt, im Bestand steht sonst aber meist «sächs Mal» (25) statt «sächsmal» (5); dazu `Seelüüt` oder `Matrose` (40 : 34), `Lehrerzählig` oder `Lehrverzellig`, `missgönne` oder `vergönne`.
+- **Mundart, noch zu entscheiden:** `zweimal` ist festgelegt, im Bestand steht sonst aber meist «sächs Mal» (25) statt «sächsmal» (5); (`Seelüüt` und `Matrose` gelten beide, Andi Neck 2027-01-02); `Lehrerzählig` oder `Lehrverzellig`, `missgönne` oder `vergönne`.
 - **Mundart, beim Angleichen aufgefallen:** `däm, wo` gilt hier gleich wie `das, wo` ([[TIT.2.1]]). Ausgenommen ist die Aufzählung in [[PHP.4.8]] («was wahr isch und was …»); auch `alles, was` bleibt.
-- **«Dröschplatz»** ([[RUT.3.2]], [[RUT.3.3]], [[RUT.3.6]], [[RUT.3.14]]) ist ein Vorschlag der leitenden Sitzung; ein anderes Wort lässt sich an diesen vier Versen und 15 Stellen in Erklärtexten leicht einsetzen.
+- **«Dröschplatz»** ([[RUT.3.2]], [[RUT.3.3]], [[RUT.3.6]], [[RUT.3.14]]) bleibt (Andi Neck 2027-01-02); was es ist, erklärt der Kontext bei allen 39 Versen mit diesem Wort (`BG-WORT-0001`, v1.92).
+- **Weitere Worterklärungen,** noch zu schreiben (Verse im hochdeutschen Lesetext): Kelter (28), Zisterne (29), worfeln und Worfschaufel (9), Dreschschlitten (6), Efod (40).
 - **Gleicher Urtext, gleicher Wortlaut in mehreren Büchern,** zuerst festzulegen:
   - «de Maa vo nur einere Frau» in [[TIT.1.6]], [[1TI.3.2]] und [[1TI.3.12]]; «die Ziit» ([[TIT.2.12]]) oder «Wältziit» ([[1TI.6.17]], [[2TI.4.10]]).
   - «persönlich» für στόμα πρὸς στόμα ([[2JN.1.12]], [[3JN.1.14]]); «Min Liebe» für ἀγαπητέ.
@@ -339,7 +364,6 @@ Die fünf Bücher sind auf Züritüütsch neu gefasst, die strittigen Stellen in
 **Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus sind übersetzt (v1.31):** Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund zu den Abschnitten, Deutungen, Weiterdenken) als eigener Auftrag; Hintergrund zu den Büchern als Ganzes gibt es schon.
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: «Glaube an Christus» oder «Treue Christi» ([[GAL.2.16]]), die «Elemente der Welt» ([[GAL.4.3]]; [[COL.2.8]]), «alles in Christus zusammenzufassen» ([[EPH.1.10]]), der Satz über die Juden ([[1TH.2.14-1TH.2.16]]), «mit seinem eigenen Leib» ([[1TH.4.4]]), der Mensch der Gesetzlosigkeit und was ihn aufhält ([[2TH.2.3-2TH.2.7]]), die Weisungen an Frauen ([[1TI.2.11-1TI.2.15]]), der Abfall ([[HEB.6.4-HEB.6.6]]), Sara oder Abraham ([[HEB.11.11]]), der Geist, der begehrt ([[JAS.4.5]]) und weitere Stellen.
-- **Mundart im Bestand angleichen:** In anderen Büchern stehen noch «emene» statt «eme» (1. Mose 24 und 25, Markus 4), «irer» statt «irere» (unter anderem Matthäus, Markus, Lukas, Rut) und «bin ich» statt «bi ich» (Lukas, Johannes); danach als Prüfung in `scripts/mundart.py`.
 
 **Danach Englisch, amerikanisch und britisch (vorgemerkt, 2026-12-27):** offene Entscheide, Regeln, Werkzeuge und App in [ENGLISCH.md](ENGLISCH.md).
 

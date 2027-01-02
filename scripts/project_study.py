@@ -220,7 +220,7 @@ def project(section_ids=None):
             if not in_scope(a["reference"]):
                 continue
             for i, t in enumerate(a["source_tokens"]):
-                tok_de[t] = {"target": a["target"], "kind": a["kind"], "note": a.get("note"), "first": i == 0}
+                tok_de[t] = {"target": a["target"], "kind": a["kind"], "note": a.get("note"), "first": i == 0, "head": a["source_tokens"][0]}
     base = layer("de")
 
     units = []

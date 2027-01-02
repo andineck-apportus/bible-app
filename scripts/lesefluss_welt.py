@@ -699,7 +699,7 @@ def baue(d):
             if teile[s]["range"][:3] != b:
                 continue
             eigen = {x["topic"] for x in bg[s]}
-            q = [{**kurz(x), "aus": teile[y]["range"]} for y in sorted(nach[s]) for x in bg[y] if x["topic"] not in eigen]
+            q = [{**kurz(x), "aus": teile[y]["range"]} for y in sorted(nach[s]) for x in bg[y] if x["topic"] not in eigen and not x.get("word")]
             if q:
                 fremd[s] = q[:8]
         nt = next(g["testament"] for g in d["nav"]["groups"] if b in g["books"])

@@ -98,7 +98,7 @@ const textHtml=(L,nr)=>`<div class="wgt">${L.map((x,i)=>`${i&&L[i-1].c!==x.c?'<b
 const hoerKnopf=()=>canSay?`<button class="kn2 hoer" data-wg="hoeren">${IC.ton}<span>Vorlesen</span></button>`:'';
 const datenVon=(s,k)=>(KON(s)[k]||[]).filter(x=>[s.id,s.unit].includes(x.subject)||(x.subjects||[]).includes(s.id));
 const trifft=(x,k)=>x.chapter===`${k.b}.${k.c}`&&x.from<=k.v&&x.to>=k.v;
-const hintergrund=(s,L)=>{const B=(KON(s).bg||[]).filter(x=>L.some(k=>trifft(x,k)));return [...B.map(x=>[x]),...((KON(s).x||{})[s.id]||[]).map(x=>[x,x.aus])];};
+const hintergrund=(s,L)=>{const B=einmal((KON(s).bg||[]).filter(x=>L.some(k=>trifft(x,k))));return [...B.map(x=>[x]),...((KON(s).x||{})[s.id]||[]).map(x=>[x,x.aus])];};
 const gistVon=s=>(coreOf(s)||{}).gist||satz(zusf(s));
 const PERS=/(^|[^\p{L}])(du|dich|dir|dein\w*|wir|uns|heute|hüt|di|eus)(?=[^\p{L}]|$)/iu;
 const fragenVon=(s,pers)=>{const L=datenVon(s,'reflections'),g=x=>PERS.test(x.q)?1:0;return [...L].sort((a,b)=>pers?g(b)-g(a):g(a)-g(b));};

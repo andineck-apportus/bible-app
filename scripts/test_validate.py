@@ -26,7 +26,7 @@ def run(root):
 
 # Was die Fälle lesen, ändern oder neu nennen. Wer einen Fall ergänzt, trägt seine Dateien hier ein; worauf sie verweisen, nimmt _vorlage() dazu.
 BEISPIELE = """
-annotations/MACULA-SBLGNT-MRK-001 assessments/edition-agreement-mrk/ASMSET-EDA-MRK-003 background/BG-MRK-0001
+annotations/MACULA-SBLGNT-MRK-001 assessments/edition-agreement-mrk/ASMSET-EDA-MRK-003 background/BG-MRK-0001 background/words/BG-WORT-0001
 core-analyses/CORE-LUK-015-011-032 findings/FIND-LP-0001 findings/FIND-LP-0004 findings/FIND-LUK-0508
 localizations/gsw-u-sd-chzh/FIND-LP-0001 localizations/gsw-u-sd-chzh/INT-LP-0001 localizations/gsw-u-sd-chzh/L10N-GSW-ZH-REFL-LUK-0018
 navigation/NAV-PROT66-KJV processes/PROC-UEBERSETZUNG processes/PROC-WEITERDENKEN receptions/RCPT-LUK-0001 receptions/RCPT-LUK-0002
@@ -181,6 +181,14 @@ def bad_background(root):
     write(p, d)
 
 
+def bad_word_note(root):
+    p = root / "data/background/words/BG-WORT-0001.json"
+    d = json.loads(p.read_text())
+    d["references"] = ["MAT.3.12", "MAT.3.12"]
+    del d["terms"]
+    write(p, d)
+
+
 def bad_decision(root):
     p = root / "data/translations/TRANS-MAT-006-005-015-DE-WORKING.json"
     d = json.loads(p.read_text())
@@ -247,6 +255,8 @@ case("Wörter nicht in der Folge des Texts", bad_order, "Reihenfolge der Tokens 
 case("Bewertung unbekannte Lesart", bad_assessment, "unbekannte Lesart")
 case("Bibelstelle nicht kanonisch", bad_ref, "to_ref")
 case("Hintergrundnotiz ohne Text", bad_background, "background_note ohne text_de")
+case("Worterklärung mit doppeltem Vers", bad_word_note, "references braucht einzelne, gültige Verse")
+case("Worterklärung ohne Wort im Urtext", bad_word_note, "Worterklärung ohne terms")
 case("Hintergrundnotiz ohne Kontext", bad_background, "ist kein context-Datensatz")
 case("Entscheidung ohne Zieltext", bad_decision, "Zieltext nicht in der Übersetzung")
 case("Entscheidung unbekannte Art", bad_decision, "unbekannte Art")
