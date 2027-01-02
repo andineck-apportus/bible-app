@@ -365,6 +365,11 @@ def verwaiste(code, kap, gilt):
     return n
 
 
+def bereich(code, kap, von, bis):
+    """Stelle eines Datensatzes; ein einzelner Vers hat keinen Bereich (LUK.11.1, nicht LUK.11.1-LUK.11.1)."""
+    return f"{code}.{kap}.{von}" + (f"-{code}.{kap}.{bis}" if bis != von else "")
+
+
 def sichere(pfad, rec):
     """Schreibt nur, wenn sich am Inhalt etwas geändert hat, nicht allein wegen einer geänderten Vorlage einer anderen Reihenfolge der befolgten Lesarten oder eines leeren Felds."""
     inhalt = lambda r: {"segmentation_note_de": SEG, **{k: sorted(v) if k == "follows_readings" else v for k, v in r.items() if k not in VORLAGE and v not in (None, [])}}
@@ -417,7 +422,7 @@ def schreibe(code, kap, B, G, k, je):
         frisch = neu or not alt.exists()   # nach «Lesefluss zuerst» entstanden
         if neu:
             au = au.replace(" auf Wunsch von Andi Neck, aus dem", f" auf Wunsch von Andi Neck; am {neu} neu gefasst (KI-Entwurf, Claude), Lesefluss zuerst, aus dem")
-        rec = {"id": rid, "type": "translation", "status": "draft", "tags": [B["tag"]], "reference": f"{code}.{kap}.{t['von']}-{code}.{kap}.{t['bis']}",
+        rec = {"id": rid, "type": "translation", "status": "draft", "tags": [B["tag"]], "reference": bereich(code, kap, t["von"], t["bis"]),
                "language": sprache, "translation_kind": "literal_original_working"}
         if lang == "gsw":
             rec.update(language_label_de="Züritüütsch", language_name_de="Zürichdeutsch", target_context="CTX-CH-ZH-GSW-2026",
@@ -460,7 +465,7 @@ def schreibe(code, kap, B, G, k, je):
             eintraege, extra = [e for e in zuordnung if im(e["reference"], z)], [x for x in dazu if im(x["reference"], z)]
             stellen = ", ".join("–".join(f"[[{r}]]" for r in x["reference"].split("-")) for x in extra)
             n += sichere(D / "alignments" / f"{z['id']}.json", {
-                "id": z["id"], "type": "alignment", "status": "draft", "tags": [B["tag"]], "reference": f"{code}.{kap}.{z['von']}-{code}.{kap}.{z['bis']}", "source_language": "he" if at else "grc",
+                "id": z["id"], "type": "alignment", "status": "draft", "tags": [B["tag"]], "reference": bereich(code, kap, z["von"], z["bis"]), "source_language": "he" if at else "grc",
                 "target_language": sprache, "source_basis": B["ausgabe"], "source_tokens_set": tid, **({"supplementary_tokens": [x["id"] for x in extra]} if extra else {}), "target_translation": rid, "coverage": "complete",
                 "coverage_de": f"Jedes der {sum(len(e['source_tokens']) for e in eintraege)} {'Morphem' if at else 'SBLGNT'}-Tokens ist genau einer Zuordnung zugewiesen."
                                + (f" Davon stammen {sum(len(x['tokens']) for x in extra)} Wörter ({stellen}) aus der Wortliste {', '.join(x['id'] for x in extra)}, weil der SBLGNT diese Verse nicht hat." if extra else ""),

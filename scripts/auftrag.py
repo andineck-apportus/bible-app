@@ -621,6 +621,17 @@ def schreibe(kennung):
                 lauf("scripts/authoring/zusammenfassungen.py", b)
 
 
+def ausgenommen(kern, cid):
+    """Nennt die Kernanalyse des Kapitels diesen Abschnitt am Anfang eines Eintrags unter omitted_de?
+
+    Beispiel: [[JHN.7.53]] gehört zu [[JHN.7.53-JHN.8.11]] und steht darum bewusst nicht unter den Teilen von Kapitel 7.
+    """
+    buch, kapitel, von, bis = cid.split("-")[1:5]
+    a = f"{buch}.{int(kapitel)}.{int(von)}"
+    stelle = a if von == bis else f"{a}-{buch}.{int(kapitel)}.{int(bis)}"
+    return any(x.startswith(f"[[{stelle}]]") for x in kern.get("omitted_de", []))
+
+
 def fertig(kennung, bereinigen):
     import kernanalyse
     kapitel, fehlt = bereich(kennung), []
@@ -646,7 +657,10 @@ def fertig(kennung, bereinigen):
             elif not all((e.get("gegengelesen") or {}).get(x) for x in ("inhalt", "sprache")):
                 fehlt.append(f"{wo} {lang}: nicht gegengelesen (gegengelesen.inhalt, .sprache)")
         einheiten = sorted(p.stem for p in (D / "text-units").glob(f"TU-{b}-{c:03d}-*.json"))
-        for rid in [*einheiten, f"SUM-CH-{b}-{c:03d}"]:
+        # Die Kapitelzusammenfassung steht dort, wohin die Kernanalyse des Kapitels zeigt: meist SUM-CH-…, in Lukas die
+        # Texteinheit des ganzen Kapitels (TU-LUK-001-001-080)
+        ziel = (da(D / f"core-analyses/CORE-{b}-{c:03d}.json") or {}).get("target") or f"SUM-CH-{b}-{c:03d}"
+        for rid in sorted({*einheiten, ziel}):
             ordner = "text-units" if rid.startswith("TU-") else "summaries"
             rec, loc = da(D / f"{ordner}/{rid}.json") or {}, da(D / f"localizations/gsw-u-sd-chzh/{rid}.json") or {}
             feld = "summary_de" if ordner == "text-units" else "text_de"
@@ -657,7 +671,7 @@ def fertig(kennung, bereinigen):
         k = da(D / f"core-analyses/CORE-{b}-{c:03d}.json") or {}
         ganz = f"TU-{b}-{c:03d}-001-{n:03d}"
         for cid in [f"CORE-{b}-{c:03d}"] + [x.replace("TU-", "CORE-", 1) for x in einheiten if x not in gruppen and (x != ganz or len(einheiten) == 1)]:
-            if kern_ok(cid) and cid != f"CORE-{b}-{c:03d}" and cid not in k.get("children", []):
+            if kern_ok(cid) and cid != f"CORE-{b}-{c:03d}" and cid not in k.get("children", []) and not ausgenommen(k, cid):
                 fehlt.append(f"{cid}: fehlt unter children des Kapitels")
     for b in je_buch(kapitel):
         if _ganz(b):

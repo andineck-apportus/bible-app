@@ -16,7 +16,41 @@
 - **Nahe am Urtext, wo es eine Deutung wäre:** In [[JHN.9.24]] steht nur «Gib Gott d Ehr!»; dass man es auch als Aufforderung zur Wahrheit versteht, steht beim Vers. Ebenso gingen in Kapitel 1 bis 13 achtzehn Verse zurück zum Wortlaut.
 - **Nachgeführt** sind 863 von 1251 Erklärtexten zu Johannes: Zusammenfassungen, Kernaussagen, Befunde, Deutungen, Hintergründe und Fragen zum Weiterdenken, dazu ein Zitat bei den Häusern (Orte).
 - **Im Hochdeutschen aufgefallen:** Einige Erklärtexte zu Johannes weichen vom Lesetext ab. Sie sind nicht geändert und stehen mit Fundstelle in der [Roadmap](docs/STATUS-UND-ROADMAP.md), ebenso die Mundartformen ohne Regel.
+- **Werkzeug:** `auftrag.py fertig` verlangt einen Abschnitt nicht mehr unter den Teilen des Kapitels, wenn die Kernanalyse ihn unter `omitted_de` ausnimmt ([[JHN.7.53]] gehört zu [[JHN.7.53-JHN.8.11]]).
 - **Geprüft:** Text und Erklärtexte hat je eine weitere Instanz gegengelesen; zwei Instanzen haben [[JHN.20.1-JHN.20.18]] blind mit der alten Fassung verglichen und die neue vorgezogen; drei genauere Wendungen der alten sind übernommen. Muttersprachlich und fachlich ist nichts geprüft.
+
+## v1.97 — 2027-01-02 — Lukas auf Züritüütsch neu gefasst
+
+- **Das ganze Lukasevangelium** ist auf Züritüütsch nach «Lesefluss zuerst» und «Klar oder gedeutet» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4) direkt aus dem griechischen Text neu entstanden: 1139 von 1149 Versen lauten anders. Der hochdeutsche Lesetext ist Zeichen für Zeichen gleich geblieben.
+
+| Stelle | vorher | jetzt |
+|---|---|---|
+| [[LUK.2.7]] | und si hät ire Sohn überchoo, de Erschtgebore. Und si hät en i Windle gwicklet und hät en in e Fuetterchrippe gleit … | Si hät ire Sohn uf d Wält bracht, de Erschtgebore. Si hät en i Windle gwicklet und in e Chrippe gleit … |
+| [[LUK.9.24]] | Wär nämli sis Läbe rette wott, dä verlüürt s; wär aber … | Wär sis Läbe wott rette, dä verlüürt s. Aber wär … |
+| [[LUK.15.17]] | Da isch er zue sich choo … Wie vili Taglöhner vo mim Vatter händ Brot im Überfluss, ich aber gaa da vor Hunger zgrund! | Da isch er i sich gange … Wie vil Taglöhner vo mim Vatter händ meh als gnueg Brot, und ich chume da vor Hunger um! |
+| [[LUK.23.44]] | Und es isch scho öppe di sächst Stund gsii … bis zur nüünte Stund | Es isch scho öppe am Mittag gsii … bis am drü |
+
+- **Nachgeführt** sind 1014 von 1649 Mundarttexten zu Lukas und zum Vaterunser: Zusammenfassungen, Kernaussagen, Befunde, Deutungen, Hintergründe und Fragen zum Weiterdenken. Dazu Zitate aus Lukas in vier Texten zu Matthäus und in den Anmerkungen zu [[MAT.11.19]], [[MAT.24.51]] und [[1CO.11.24]].
+- **Schreibungen nach bestehender Regel angeglichen:** `Biispil`, `nüünt` und `sächst` in den Anmerkungen zu Matthäus und Markus.
+- **Ergänzt im Hochdeutschen,** ohne Änderung am Text: die Wortzuordnung in [[LUK.11.1]] und die befolgten Lesarten in Kapitel 24. Damit hat in der ganzen Bibel jedes Wort des Urtexts eine Angabe ([LESEFLUSS.md](docs/LESEFLUSS.md), Regel 72).
+- **Im Hochdeutschen aufgefallen:** Einige Zusammenfassungen und Erklärtexte zu Lukas weichen vom Lesetext ab. Sie sind nicht geändert und stehen mit Fundstelle in der [Roadmap](docs/STATUS-UND-ROADMAP.md), ebenso die Mundartformen, für die noch eine Regel fehlt.
+- **Ladegrösse:** Die erste Ansicht von Markus 4 wächst auf 374,4 kB; die Grenze liegt bei 375 kB ([PAKETE.md](docs/PAKETE.md)).
+- **Werkzeuge:** Lukas liegt in `scripts/authoring/texte_daten/LUK/`. `buch_text.py` schreibt bei einem Datensatz mit einem einzigen Vers die Stelle ohne Bereich (`LUK.11.1`). `auftrag.py fertig` findet die Kapitelzusammenfassung auch dort, wo sie in der Texteinheit des ganzen Kapitels steht.
+- **Geprüft:** Text und Erklärtexte hat je eine weitere Instanz gegengelesen; zwei Instanzen haben [[LUK.10.25-LUK.10.37]] blind mit der alten Fassung verglichen und die neue vorgezogen. Muttersprachlich und fachlich ist nichts geprüft.
+
+## v1.96 — 2027-01-02 — Apostelgeschichte auf Züritüütsch neu gefasst
+
+- **Die ganze Apostelgeschichte** ist auf Züritüütsch nach «Lesefluss zuerst» und «Klar oder gedeutet» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4) direkt aus dem griechischen Text neu entstanden: 987 von 1003 Versen lauten anders. Der hochdeutsche Lesetext ist Zeichen für Zeichen gleich geblieben.
+
+| Stelle | vorher | jetzt |
+|---|---|---|
+| [[ACT.2.37]] | … «Was söled mer tue, ir Brüeder?» | … «Brüeder, was söled mer mache?» |
+| [[ACT.3.1]] | De Petrus und de Johannes sind aber zum Tempel ufegange, uf d Stund vom Gebät, di nüünt. | Am drü, zur Ziit vom Gebät, sind de Petrus und de Johannes in Tempel ufegange. |
+| [[ACT.10.34]] | De Petrus hät aber de Mund ufgmacht … dass Gott nöd uf s Aaseh vo de Person luegt. | De Petrus hät aagfange z rede: … dass Gott nöd druf luegt, wär öpper isch. |
+
+- **Nachgeführt** sind 329 von 415 Erklärtexten: Zusammenfassungen, Kernaussagen, Hintergrund zum Buch, Menschen und Orte. Dazu ein Zitat in den Fragen zum Weiterdenken über die ganze Bibel und eines in der Liste aller Menschen ([[ACT.1.8]], [[ACT.20.4]]). Fünf Mundartnamen heissen jetzt wie im Lesetext, zum Beispiel «Di wichtigschte Manne vo de Jude z Rom».
+- **Im Hochdeutschen aufgefallen:** Einige Zusammenfassungen und Einträge zu Menschen und Orten weichen vom Lesetext ab. Sie sind nicht geändert und stehen mit Fundstelle in der [Roadmap](docs/STATUS-UND-ROADMAP.md), ebenso die Mundartformen, für die noch eine Regel fehlt.
+- **Geprüft:** Text und Erklärtexte hat je eine weitere Instanz gegengelesen; zwei Instanzen haben [[ACT.16.25-ACT.16.34]] blind mit der alten Fassung verglichen und die neue vorgezogen. Muttersprachlich und fachlich ist nichts geprüft.
 
 ## v1.95 — 2027-01-02 — Urtext: auch weggelassene Wörter haben eine Angabe
 

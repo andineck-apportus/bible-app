@@ -13,8 +13,8 @@
   "target_translation": "TRANS-LUK-008-001-056-GSW-ZH-WORKING",
   "coverage": "complete",
   "coverage_de": "Jedes der 1086 SBLGNT-Tokens ist genau einer Zuordnung zugewiesen.",
-  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/lukas_text_05_08.py).",
-  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 auf Wunsch von Andi Neck; am 2026-11-21 neu übersetzt (KI-Entwurf, Claude) aus dem griechischen Text (SBLGNT) nach docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt). Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
+  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/buch_text.py).",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 auf Wunsch von Andi Neck; am 2027-01-02 neu gefasst (KI-Entwurf, Claude), Lesefluss zuerst, aus dem griechischen Text nach docs/ZUERITUEUETSCH.md. Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
   "knowledge": {
     "asserted_at": "2026-10-26",
     "supersedes": null
@@ -26,8 +26,9 @@
         "TOK-SBLGNT-LUK-008-001-001"
       ],
       "source": "Καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "Erzählformle"
     },
     {
       "reference": "LUK.8.1",
@@ -35,8 +36,9 @@
         "TOK-SBLGNT-LUK-008-001-002"
       ],
       "source": "ἐγένετο",
-      "target": "es isch gsii",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "Erzählformle"
     },
     {
       "reference": "LUK.8.1",
@@ -46,7 +48,7 @@
         "TOK-SBLGNT-LUK-008-001-005"
       ],
       "source": "ἐν τῷ καθεξῆς",
-      "target": "churz drufabe",
+      "target": "Dernach",
       "kind": "phrase"
     },
     {
@@ -55,8 +57,9 @@
         "TOK-SBLGNT-LUK-008-001-006"
       ],
       "source": "καὶ",
-      "target": "da",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "LUK.8.1",
@@ -64,7 +67,7 @@
         "TOK-SBLGNT-LUK-008-001-007"
       ],
       "source": "αὐτὸς",
-      "target": "er",
+      "target": "Jesus",
       "kind": "lexical"
     },
     {
@@ -79,20 +82,12 @@
     {
       "reference": "LUK.8.1",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-001-009"
-      ],
-      "source": "κατὰ",
-      "target": "vo",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.1",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-001-009",
         "TOK-SBLGNT-LUK-008-001-010"
       ],
-      "source": "πόλιν",
-      "target": "Stadt",
-      "kind": "lexical"
+      "source": "κατὰ πόλιν",
+      "target": "vo Stadt zu Stadt",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.1",
@@ -100,7 +95,7 @@
         "TOK-SBLGNT-LUK-008-001-011"
       ],
       "source": "καὶ",
-      "target": "zu",
+      "target": "und",
       "kind": "lexical"
     },
     {
@@ -109,7 +104,7 @@
         "TOK-SBLGNT-LUK-008-001-012"
       ],
       "source": "κώμην",
-      "target": "Dorf",
+      "target": "vo Dorf zu Dorf",
       "kind": "lexical"
     },
     {
@@ -118,7 +113,7 @@
         "TOK-SBLGNT-LUK-008-001-013"
       ],
       "source": "κηρύσσων",
-      "target": "hät prediget",
+      "target": "Er hät … verchündet",
       "kind": "lexical"
     },
     {
@@ -136,7 +131,7 @@
         "TOK-SBLGNT-LUK-008-001-015"
       ],
       "source": "εὐαγγελιζόμενος",
-      "target": "di gueti Botschaft … bracht",
+      "target": "di gueti Botschaft devo bracht",
       "kind": "lexical"
     },
     {
@@ -146,7 +141,7 @@
         "TOK-SBLGNT-LUK-008-001-017"
       ],
       "source": "τὴν βασιλείαν",
-      "target": "vom Riich",
+      "target": "s Riich",
       "kind": "phrase"
     },
     {
@@ -165,8 +160,9 @@
         "TOK-SBLGNT-LUK-008-001-020"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "LUK.8.1",
@@ -175,26 +171,18 @@
         "TOK-SBLGNT-LUK-008-001-022"
       ],
       "source": "οἱ δώδεκα",
-      "target": "di Zwölf",
+      "target": "Di Zwölf",
       "kind": "phrase"
     },
     {
       "reference": "LUK.8.1",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-001-023"
-      ],
-      "source": "σὺν",
-      "target": "mit",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.1",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-001-023",
         "TOK-SBLGNT-LUK-008-001-024"
       ],
-      "source": "αὐτῷ",
-      "target": "ihm",
-      "kind": "lexical"
+      "source": "σὺν αὐτῷ",
+      "target": "sind mit ihm gange",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.2",
@@ -299,29 +287,13 @@
     {
       "reference": "LUK.8.2",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-002-013"
-      ],
-      "source": "ἡ",
-      "target": "wo me",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.2",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-002-014"
-      ],
-      "source": "καλουμένη",
-      "target": "nännt",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.2",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-002-013",
+        "TOK-SBLGNT-LUK-008-002-014",
         "TOK-SBLGNT-LUK-008-002-015"
       ],
-      "source": "Μαγδαληνή",
-      "target": "d Magdalena",
-      "kind": "lexical"
+      "source": "ἡ καλουμένη Μαγδαληνή",
+      "target": "vo Magdala",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.2",
@@ -329,7 +301,7 @@
         "TOK-SBLGNT-LUK-008-002-016"
       ],
       "source": "ἀφʼ",
-      "target": "us",
+      "target": "us ere",
       "kind": "lexical"
     },
     {
@@ -338,7 +310,7 @@
         "TOK-SBLGNT-LUK-008-002-017"
       ],
       "source": "ἧς",
-      "target": "ire",
+      "target": "wo",
       "kind": "lexical"
     },
     {
@@ -365,7 +337,7 @@
         "TOK-SBLGNT-LUK-008-002-020"
       ],
       "source": "ἐξεληλύθει",
-      "target": "sind … usgfahre",
+      "target": "usegfahre sind",
       "kind": "lexical"
     },
     {
@@ -374,8 +346,9 @@
         "TOK-SBLGNT-LUK-008-003-001"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Komma widergää"
     },
     {
       "reference": "LUK.8.3",
@@ -401,7 +374,7 @@
         "TOK-SBLGNT-LUK-008-003-004"
       ],
       "source": "Χουζᾶ",
-      "target": "vom Chuza",
+      "target": "vom Chuzas",
       "kind": "lexical"
     },
     {
@@ -410,7 +383,7 @@
         "TOK-SBLGNT-LUK-008-003-005"
       ],
       "source": "ἐπιτρόπου",
-      "target": "em Verwalter",
+      "target": "wo Verwalter vom",
       "kind": "lexical"
     },
     {
@@ -419,7 +392,7 @@
         "TOK-SBLGNT-LUK-008-003-006"
       ],
       "source": "Ἡρῴδου",
-      "target": "vom Herodes",
+      "target": "Herodes",
       "kind": "lexical"
     },
     {
@@ -428,8 +401,9 @@
         "TOK-SBLGNT-LUK-008-003-007"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Komma widergää"
     },
     {
       "reference": "LUK.8.3",
@@ -452,20 +426,12 @@
     {
       "reference": "LUK.8.3",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-003-010"
-      ],
-      "source": "ἕτεραι",
-      "target": "anderi",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.3",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-003-010",
         "TOK-SBLGNT-LUK-008-003-011"
       ],
-      "source": "πολλαί",
-      "target": "vili",
-      "kind": "lexical"
+      "source": "ἕτεραι πολλαί",
+      "target": "vil anderi",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.3",
@@ -473,7 +439,7 @@
         "TOK-SBLGNT-LUK-008-003-012"
       ],
       "source": "αἵτινες",
-      "target": "wo",
+      "target": "Die",
       "kind": "lexical"
     },
     {
@@ -482,7 +448,7 @@
         "TOK-SBLGNT-LUK-008-003-013"
       ],
       "source": "διηκόνουν",
-      "target": "understützt händ",
+      "target": "händ … gsorget",
       "kind": "lexical"
     },
     {
@@ -491,7 +457,7 @@
         "TOK-SBLGNT-LUK-008-003-014"
       ],
       "source": "αὐτοῖς",
-      "target": "si",
+      "target": "für Jesus und di Zwölf",
       "kind": "lexical"
     },
     {
@@ -528,7 +494,7 @@
         "TOK-SBLGNT-LUK-008-004-001"
       ],
       "source": "Συνιόντος",
-      "target": "Wo … zämechoo isch",
+      "target": "Es sind … zämechoo",
       "kind": "lexical"
     },
     {
@@ -537,26 +503,19 @@
         "TOK-SBLGNT-LUK-008-004-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.4",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-004-003"
-      ],
-      "source": "ὄχλου",
-      "target": "Volk",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.4",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-004-003",
         "TOK-SBLGNT-LUK-008-004-004"
       ],
-      "source": "πολλοῦ",
-      "target": "vil",
-      "kind": "lexical"
+      "source": "ὄχλου πολλοῦ",
+      "target": "vil Lüüt",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.4",
@@ -564,35 +523,20 @@
         "TOK-SBLGNT-LUK-008-004-005"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Komma widergää"
     },
     {
       "reference": "LUK.8.4",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-004-006"
-      ],
-      "source": "τῶν",
-      "target": "d Lüüt",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.4",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-004-007"
-      ],
-      "source": "κατὰ",
-      "target": "us",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.4",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-004-006",
+        "TOK-SBLGNT-LUK-008-004-007",
         "TOK-SBLGNT-LUK-008-004-008"
       ],
-      "source": "πόλιν",
-      "target": "allne Städt",
-      "kind": "lexical"
+      "source": "τῶν κατὰ πόλιν",
+      "target": "us allne Städt",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.4",
@@ -600,26 +544,18 @@
         "TOK-SBLGNT-LUK-008-004-009"
       ],
       "source": "ἐπιπορευομένων",
-      "target": "choo sind",
+      "target": "sind si … choo",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.4",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-004-010"
-      ],
-      "source": "πρὸς",
-      "target": "zuen",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.4",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-004-010",
         "TOK-SBLGNT-LUK-008-004-011"
       ],
-      "source": "αὐτὸν",
-      "target": "em",
-      "kind": "lexical"
+      "source": "πρὸς αὐτὸν",
+      "target": "zu Jesus",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.4",
@@ -633,20 +569,12 @@
     {
       "reference": "LUK.8.4",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-004-013"
-      ],
-      "source": "διὰ",
-      "target": "es",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.4",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-004-013",
         "TOK-SBLGNT-LUK-008-004-014"
       ],
-      "source": "παραβολῆς",
-      "target": "Gliichnis",
-      "kind": "lexical"
+      "source": "διὰ παραβολῆς",
+      "target": "es Gliichnis",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.5",
@@ -654,7 +582,7 @@
         "TOK-SBLGNT-LUK-008-005-001"
       ],
       "source": "Ἐξῆλθεν",
-      "target": "isch go … gange",
+      "target": "isch usegange",
       "kind": "lexical"
     },
     {
@@ -664,18 +592,26 @@
         "TOK-SBLGNT-LUK-008-005-003"
       ],
       "source": "ὁ σπείρων",
-      "target": "De Puur",
+      "target": "En Sämaa",
       "kind": "phrase"
     },
     {
       "reference": "LUK.8.5",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-005-004",
+        "TOK-SBLGNT-LUK-008-005-004"
+      ],
+      "source": "τοῦ",
+      "target": "go",
+      "kind": "lexical"
+    },
+    {
+      "reference": "LUK.8.5",
+      "source_tokens": [
         "TOK-SBLGNT-LUK-008-005-005"
       ],
-      "source": "τοῦ σπεῖραι",
+      "source": "σπεῖραι",
       "target": "säie",
-      "kind": "phrase"
+      "kind": "lexical"
     },
     {
       "reference": "LUK.8.5",
@@ -702,36 +638,21 @@
         "TOK-SBLGNT-LUK-008-005-009"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "LUK.8.5",
       "source_tokens": [
         "TOK-SBLGNT-LUK-008-005-010",
-        "TOK-SBLGNT-LUK-008-005-011"
-      ],
-      "source": "ἐν τῷ",
-      "target": "won",
-      "kind": "phrase"
-    },
-    {
-      "reference": "LUK.8.5",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-005-012"
-      ],
-      "source": "σπείρειν",
-      "target": "am Säie gsii isch",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.5",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-005-011",
+        "TOK-SBLGNT-LUK-008-005-012",
         "TOK-SBLGNT-LUK-008-005-013"
       ],
-      "source": "αὐτὸν",
-      "target": "er",
-      "kind": "lexical"
+      "source": "ἐν τῷ σπείρειν αὐτὸν",
+      "target": "Bim Säie",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.5",
@@ -758,7 +679,7 @@
         "TOK-SBLGNT-LUK-008-005-017"
       ],
       "source": "παρὰ",
-      "target": "uf",
+      "target": "an",
       "kind": "lexical"
     },
     {
@@ -768,7 +689,7 @@
         "TOK-SBLGNT-LUK-008-005-019"
       ],
       "source": "τὴν ὁδόν",
-      "target": "de Wäg",
+      "target": "Wägrand",
       "kind": "phrase"
     },
     {
@@ -777,8 +698,9 @@
         "TOK-SBLGNT-LUK-008-005-020"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "LUK.8.5",
@@ -786,7 +708,7 @@
         "TOK-SBLGNT-LUK-008-005-021"
       ],
       "source": "κατεπατήθη",
-      "target": "isch vertrampet worde",
+      "target": "Er isch vertrampet worde",
       "kind": "lexical"
     },
     {
@@ -815,7 +737,7 @@
         "TOK-SBLGNT-LUK-008-005-026"
       ],
       "source": "τοῦ οὐρανοῦ",
-      "target": "vom Himmel",
+      "target": "am Himmel",
       "kind": "phrase"
     },
     {
@@ -833,7 +755,7 @@
         "TOK-SBLGNT-LUK-008-005-028"
       ],
       "source": "αὐτό",
-      "target": "s",
+      "target": "en",
       "kind": "lexical"
     },
     {
@@ -842,8 +764,9 @@
         "TOK-SBLGNT-LUK-008-006-001"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "LUK.8.6",
@@ -851,7 +774,7 @@
         "TOK-SBLGNT-LUK-008-006-002"
       ],
       "source": "ἕτερον",
-      "target": "en andere Teil",
+      "target": "En andere Teil",
       "kind": "lexical"
     },
     {
@@ -888,8 +811,9 @@
         "TOK-SBLGNT-LUK-008-006-007"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "LUK.8.6",
@@ -897,7 +821,7 @@
         "TOK-SBLGNT-LUK-008-006-008"
       ],
       "source": "φυὲν",
-      "target": "won er ufgange isch",
+      "target": "Er isch zwar ufgange",
       "kind": "lexical"
     },
     {
@@ -906,7 +830,7 @@
         "TOK-SBLGNT-LUK-008-006-009"
       ],
       "source": "ἐξηράνθη",
-      "target": "isch er verdorret",
+      "target": "verdorret",
       "kind": "lexical"
     },
     {
@@ -934,7 +858,7 @@
         "TOK-SBLGNT-LUK-008-006-013"
       ],
       "source": "ἔχειν",
-      "target": "er … ghaa hät",
+      "target": "ghaa hät",
       "kind": "lexical"
     },
     {
@@ -952,8 +876,9 @@
         "TOK-SBLGNT-LUK-008-007-001"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "LUK.8.7",
@@ -961,7 +886,7 @@
         "TOK-SBLGNT-LUK-008-007-002"
       ],
       "source": "ἕτερον",
-      "target": "en andere Teil",
+      "target": "En andere Teil",
       "kind": "lexical"
     },
     {
@@ -977,21 +902,21 @@
       "reference": "LUK.8.7",
       "source_tokens": [
         "TOK-SBLGNT-LUK-008-007-004",
-        "TOK-SBLGNT-LUK-008-007-005",
-        "TOK-SBLGNT-LUK-008-007-006"
+        "TOK-SBLGNT-LUK-008-007-005"
       ],
-      "source": "ἐν μέσῳ τῶν",
-      "target": "zmitzt under",
+      "source": "ἐν μέσῳ",
+      "target": "zmitzt i",
       "kind": "phrase"
     },
     {
       "reference": "LUK.8.7",
       "source_tokens": [
+        "TOK-SBLGNT-LUK-008-007-006",
         "TOK-SBLGNT-LUK-008-007-007"
       ],
-      "source": "ἀκανθῶν",
+      "source": "τῶν ἀκανθῶν",
       "target": "d Dorne",
-      "kind": "lexical"
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.7",
@@ -999,8 +924,9 @@
         "TOK-SBLGNT-LUK-008-007-008"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "LUK.8.7",
@@ -1008,7 +934,7 @@
         "TOK-SBLGNT-LUK-008-007-009"
       ],
       "source": "συμφυεῖσαι",
-      "target": "sind mitgwachse",
+      "target": "sind mit em ufgwachse",
       "kind": "lexical"
     },
     {
@@ -1018,7 +944,7 @@
         "TOK-SBLGNT-LUK-008-007-011"
       ],
       "source": "αἱ ἄκανθαι",
-      "target": "d Dorne",
+      "target": "D Dorne",
       "kind": "phrase"
     },
     {
@@ -1092,7 +1018,7 @@
         "TOK-SBLGNT-LUK-008-008-008"
       ],
       "source": "τὴν ἀγαθήν",
-      "target": "de guet",
+      "target": "guete",
       "kind": "phrase"
     },
     {
@@ -1110,7 +1036,7 @@
         "TOK-SBLGNT-LUK-008-008-010"
       ],
       "source": "φυὲν",
-      "target": "won er ufgange isch",
+      "target": "isch ufgange",
       "kind": "lexical"
     },
     {
@@ -1119,7 +1045,7 @@
         "TOK-SBLGNT-LUK-008-008-011"
       ],
       "source": "ἐποίησεν",
-      "target": "hät er … bracht",
+      "target": "hät … bracht",
       "kind": "lexical"
     },
     {
@@ -1143,20 +1069,12 @@
     {
       "reference": "LUK.8.8",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-008-014"
-      ],
-      "source": "ταῦτα",
-      "target": "das",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.8",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-008-014",
         "TOK-SBLGNT-LUK-008-008-015"
       ],
-      "source": "λέγων",
-      "target": "Won er … gseit hät",
-      "kind": "lexical"
+      "source": "ταῦτα λέγων",
+      "target": "Debii",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.8",
@@ -1200,7 +1118,7 @@
         "TOK-SBLGNT-LUK-008-008-020"
       ],
       "source": "ἀκούειν",
-      "target": "zum Ghöre",
+      "target": "zum Lose",
       "kind": "lexical"
     },
     {
@@ -1227,8 +1145,9 @@
         "TOK-SBLGNT-LUK-008-009-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.9",
@@ -1270,11 +1189,13 @@
     {
       "reference": "LUK.8.9",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-009-008"
+        "TOK-SBLGNT-LUK-008-009-008",
+        "TOK-SBLGNT-LUK-008-009-010",
+        "TOK-SBLGNT-LUK-008-009-011"
       ],
-      "source": "αὕτη",
-      "target": "das",
-      "kind": "lexical"
+      "source": "αὕτη ἡ παραβολή",
+      "target": "das Gliichnis",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.9",
@@ -1282,18 +1203,8 @@
         "TOK-SBLGNT-LUK-008-009-009"
       ],
       "source": "εἴη",
-      "target": "bedüüti",
+      "target": "bedüütet",
       "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.9",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-009-010",
-        "TOK-SBLGNT-LUK-008-009-011"
-      ],
-      "source": "ἡ παραβολή",
-      "target": "Gliichnis",
-      "kind": "phrase"
     },
     {
       "reference": "LUK.8.10",
@@ -1310,8 +1221,9 @@
         "TOK-SBLGNT-LUK-008-010-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.10",
@@ -1319,7 +1231,7 @@
         "TOK-SBLGNT-LUK-008-010-003"
       ],
       "source": "εἶπεν",
-      "target": "hät … gseit",
+      "target": "hät gseit",
       "kind": "lexical"
     },
     {
@@ -1346,7 +1258,7 @@
         "TOK-SBLGNT-LUK-008-010-006"
       ],
       "source": "γνῶναι",
-      "target": "z verstaa",
+      "target": "erchänned",
       "kind": "lexical"
     },
     {
@@ -1386,7 +1298,7 @@
         "TOK-SBLGNT-LUK-008-010-015"
       ],
       "source": "τοῖς λοιποῖς",
-      "target": "de andere",
+      "target": "di andere",
       "kind": "phrase"
     },
     {
@@ -1395,26 +1307,18 @@
         "TOK-SBLGNT-LUK-008-010-014"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.10",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-010-016"
-      ],
-      "source": "ἐν",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.10",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-010-016",
         "TOK-SBLGNT-LUK-008-010-017"
       ],
-      "source": "παραβολαῖς",
-      "target": "Gliichnis",
-      "kind": "lexical"
+      "source": "ἐν παραβολαῖς",
+      "target": "i Gliichnis",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.10",
@@ -1431,7 +1335,7 @@
         "TOK-SBLGNT-LUK-008-010-019"
       ],
       "source": "βλέποντες",
-      "target": "luege",
+      "target": "lueged",
       "kind": "lexical"
     },
     {
@@ -1440,7 +1344,7 @@
         "TOK-SBLGNT-LUK-008-010-020"
       ],
       "source": "μὴ",
-      "target": "nöd",
+      "target": "nüüt",
       "kind": "lexical"
     },
     {
@@ -1467,7 +1371,7 @@
         "TOK-SBLGNT-LUK-008-010-023"
       ],
       "source": "ἀκούοντες",
-      "target": "lose",
+      "target": "losed",
       "kind": "lexical"
     },
     {
@@ -1476,7 +1380,7 @@
         "TOK-SBLGNT-LUK-008-010-024"
       ],
       "source": "μὴ",
-      "target": "nöd",
+      "target": "nüüt",
       "kind": "lexical"
     },
     {
@@ -1503,18 +1407,27 @@
         "TOK-SBLGNT-LUK-008-011-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
+    },
+    {
+      "reference": "LUK.8.11",
+      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-011-003"
+      ],
+      "source": "αὕτη",
+      "target": "Das",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.11",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-011-003",
         "TOK-SBLGNT-LUK-008-011-004",
         "TOK-SBLGNT-LUK-008-011-005"
       ],
-      "source": "αὕτη ἡ παραβολή",
-      "target": "Das Gliichnis",
+      "source": "ἡ παραβολή",
+      "target": "Gliichnis",
       "kind": "phrase"
     },
     {
@@ -1559,11 +1472,14 @@
     {
       "reference": "LUK.8.12",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-012-001"
+        "TOK-SBLGNT-LUK-008-012-001",
+        "TOK-SBLGNT-LUK-008-012-003",
+        "TOK-SBLGNT-LUK-008-012-004",
+        "TOK-SBLGNT-LUK-008-012-005"
       ],
-      "source": "οἱ",
-      "target": "Die",
-      "kind": "lexical"
+      "source": "οἱ παρὰ τὴν ὁδόν",
+      "target": "Mit em Wägrand",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.12",
@@ -1571,27 +1487,9 @@
         "TOK-SBLGNT-LUK-008-012-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.12",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-012-003",
-        "TOK-SBLGNT-LUK-008-012-004"
-      ],
-      "source": "παρὰ τὴν",
-      "target": "am",
-      "kind": "phrase"
-    },
-    {
-      "reference": "LUK.8.12",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-012-005"
-      ],
-      "source": "ὁδόν",
-      "target": "Wäg",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.12",
@@ -1599,7 +1497,7 @@
         "TOK-SBLGNT-LUK-008-012-006"
       ],
       "source": "εἰσιν",
-      "target": "sind",
+      "target": "sind … gmeint",
       "kind": "lexical"
     },
     {
@@ -1617,7 +1515,7 @@
         "TOK-SBLGNT-LUK-008-012-008"
       ],
       "source": "ἀκούσαντες",
-      "target": "wo … s ghört händ",
+      "target": "wo s ghört händ",
       "kind": "lexical"
     },
     {
@@ -1682,7 +1580,7 @@
         "TOK-SBLGNT-LUK-008-012-017"
       ],
       "source": "ἀπὸ",
-      "target": "us",
+      "target": "us em",
       "kind": "lexical"
     },
     {
@@ -1701,7 +1599,7 @@
         "TOK-SBLGNT-LUK-008-012-020"
       ],
       "source": "αὐτῶν",
-      "target": "irem",
+      "target": "ine",
       "kind": "lexical"
     },
     {
@@ -1719,7 +1617,7 @@
         "TOK-SBLGNT-LUK-008-012-022"
       ],
       "source": "μὴ",
-      "target": "nöd",
+      "target": "nöd … nöd",
       "kind": "lexical"
     },
     {
@@ -1728,7 +1626,7 @@
         "TOK-SBLGNT-LUK-008-012-023"
       ],
       "source": "πιστεύσαντες",
-      "target": "si … glaubed",
+      "target": "glaubed",
       "kind": "lexical"
     },
     {
@@ -1743,11 +1641,14 @@
     {
       "reference": "LUK.8.13",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-013-001"
+        "TOK-SBLGNT-LUK-008-013-001",
+        "TOK-SBLGNT-LUK-008-013-003",
+        "TOK-SBLGNT-LUK-008-013-004",
+        "TOK-SBLGNT-LUK-008-013-005"
       ],
-      "source": "οἱ",
-      "target": "Die",
-      "kind": "lexical"
+      "source": "οἱ ἐπὶ τῆς πέτρας",
+      "target": "Mit em Fels",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.13",
@@ -1755,27 +1656,9 @@
         "TOK-SBLGNT-LUK-008-013-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.13",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-013-003"
-      ],
-      "source": "ἐπὶ",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.13",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-013-004",
-        "TOK-SBLGNT-LUK-008-013-005"
-      ],
-      "source": "τῆς πέτρας",
-      "target": "em Fels",
-      "kind": "phrase"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.13",
@@ -1847,7 +1730,7 @@
         "TOK-SBLGNT-LUK-008-013-014"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -1856,7 +1739,7 @@
         "TOK-SBLGNT-LUK-008-013-015"
       ],
       "source": "οὗτοι",
-      "target": "die",
+      "target": "si",
       "kind": "lexical"
     },
     {
@@ -1892,7 +1775,7 @@
         "TOK-SBLGNT-LUK-008-013-019"
       ],
       "source": "οἳ",
-      "target": "si",
+      "target": "Si",
       "kind": "lexical"
     },
     {
@@ -1926,20 +1809,12 @@
     {
       "reference": "LUK.8.13",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-013-024"
-      ],
-      "source": "ἐν",
-      "target": "wänn … chunnt",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.13",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-013-024",
         "TOK-SBLGNT-LUK-008-013-025",
         "TOK-SBLGNT-LUK-008-013-026"
       ],
-      "source": "καιρῷ πειρασμοῦ",
-      "target": "d Prüefig",
+      "source": "ἐν καιρῷ πειρασμοῦ",
+      "target": "wänn d Prüefig chunnt",
       "kind": "phrase"
     },
     {
@@ -1966,8 +1841,9 @@
         "TOK-SBLGNT-LUK-008-014-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.14",
@@ -1975,7 +1851,7 @@
         "TOK-SBLGNT-LUK-008-014-003"
       ],
       "source": "εἰς",
-      "target": "under",
+      "target": "i",
       "kind": "lexical"
     },
     {
@@ -2030,7 +1906,7 @@
         "TOK-SBLGNT-LUK-008-014-010"
       ],
       "source": "ἀκούσαντες",
-      "target": "wo … s ghört händ",
+      "target": "wo s ghört händ",
       "kind": "lexical"
     },
     {
@@ -2039,7 +1915,7 @@
         "TOK-SBLGNT-LUK-008-014-011"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -2066,8 +1942,9 @@
         "TOK-SBLGNT-LUK-008-014-014"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Komma widergää"
     },
     {
       "reference": "LUK.8.14",
@@ -2112,7 +1989,7 @@
         "TOK-SBLGNT-LUK-008-014-020"
       ],
       "source": "πορευόμενοι",
-      "target": "dänn",
+      "target": "uf irem Wäg",
       "kind": "lexical"
     },
     {
@@ -2121,7 +1998,7 @@
         "TOK-SBLGNT-LUK-008-014-021"
       ],
       "source": "συμπνίγονται",
-      "target": "verstickt wärded",
+      "target": "wärded si … verstickt",
       "kind": "lexical"
     },
     {
@@ -2148,7 +2025,7 @@
         "TOK-SBLGNT-LUK-008-014-024"
       ],
       "source": "τελεσφοροῦσιν",
-      "target": "si bringed … riifi Frucht",
+      "target": "bringed … riifi Frucht",
       "kind": "lexical"
     },
     {
@@ -2166,27 +2043,28 @@
         "TOK-SBLGNT-LUK-008-015-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.15",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-015-003"
+        "TOK-SBLGNT-LUK-008-015-003",
+        "TOK-SBLGNT-LUK-008-015-004"
       ],
-      "source": "ἐν",
-      "target": "uf",
-      "kind": "lexical"
+      "source": "ἐν τῇ",
+      "target": "im",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.15",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-015-004",
         "TOK-SBLGNT-LUK-008-015-005"
       ],
-      "source": "τῇ καλῇ",
-      "target": "em guete",
-      "kind": "phrase"
+      "source": "καλῇ",
+      "target": "guete",
+      "kind": "lexical"
     },
     {
       "reference": "LUK.8.15",
@@ -2221,7 +2099,7 @@
         "TOK-SBLGNT-LUK-008-015-009"
       ],
       "source": "οἵτινες",
-      "target": "wo",
+      "target": "die, wo",
       "kind": "lexical"
     },
     {
@@ -2248,7 +2126,7 @@
         "TOK-SBLGNT-LUK-008-015-012"
       ],
       "source": "καλῇ",
-      "target": "eme ufrichtige",
+      "target": "eme edle",
       "kind": "lexical"
     },
     {
@@ -2275,7 +2153,7 @@
         "TOK-SBLGNT-LUK-008-015-015"
       ],
       "source": "ἀκούσαντες",
-      "target": "ghöred",
+      "target": "ghört händ",
       "kind": "lexical"
     },
     {
@@ -2294,7 +2172,7 @@
         "TOK-SBLGNT-LUK-008-015-018"
       ],
       "source": "κατέχουσιν",
-      "target": "s feschthebed",
+      "target": "halted dra fescht",
       "kind": "lexical"
     },
     {
@@ -2312,26 +2190,18 @@
         "TOK-SBLGNT-LUK-008-015-020"
       ],
       "source": "καρποφοροῦσιν",
-      "target": "Frucht bringed",
+      "target": "bringed … Frucht",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.15",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-015-021"
-      ],
-      "source": "ἐν",
-      "target": "mit",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.15",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-015-021",
         "TOK-SBLGNT-LUK-008-015-022"
       ],
-      "source": "ὑπομονῇ",
-      "target": "Geduld",
-      "kind": "lexical"
+      "source": "ἐν ὑπομονῇ",
+      "target": "mit Geduld",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.16",
@@ -2348,8 +2218,9 @@
         "TOK-SBLGNT-LUK-008-016-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.16",
@@ -2438,7 +2309,7 @@
         "TOK-SBLGNT-LUK-008-016-012"
       ],
       "source": "ἀλλʼ",
-      "target": "nei",
+      "target": "Nei",
       "kind": "lexical"
     },
     {
@@ -2456,7 +2327,7 @@
         "TOK-SBLGNT-LUK-008-016-014"
       ],
       "source": "λυχνίας",
-      "target": "en Lüüchter",
+      "target": "de Lüüchter",
       "kind": "lexical"
     },
     {
@@ -2465,7 +2336,7 @@
         "TOK-SBLGNT-LUK-008-016-015"
       ],
       "source": "τίθησιν",
-      "target": "er stellt",
+      "target": "stellt si",
       "kind": "lexical"
     },
     {
@@ -2480,20 +2351,12 @@
     {
       "reference": "LUK.8.16",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-016-017"
-      ],
-      "source": "οἱ",
-      "target": "die",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.16",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-016-017",
         "TOK-SBLGNT-LUK-008-016-018"
       ],
-      "source": "εἰσπορευόμενοι",
-      "target": "wo ine chömed",
-      "kind": "lexical"
+      "source": "οἱ εἰσπορευόμενοι",
+      "target": "die, wo ine chömed",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.16",
@@ -2520,7 +2383,7 @@
         "TOK-SBLGNT-LUK-008-017-001"
       ],
       "source": "οὐ",
-      "target": "nüüt",
+      "target": "Nüüt",
       "kind": "lexical"
     },
     {
@@ -2529,8 +2392,9 @@
         "TOK-SBLGNT-LUK-008-017-002"
       ],
       "source": "γάρ",
-      "target": "nämli",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "d Begründig ghört me au ohni Bindewort"
     },
     {
       "reference": "LUK.8.17",
@@ -2538,7 +2402,7 @@
         "TOK-SBLGNT-LUK-008-017-003"
       ],
       "source": "ἐστιν",
-      "target": "Es git",
+      "target": "isch",
       "kind": "lexical"
     },
     {
@@ -2547,7 +2411,7 @@
         "TOK-SBLGNT-LUK-008-017-004"
       ],
       "source": "κρυπτὸν",
-      "target": "Verborges",
+      "target": "verborge",
       "kind": "lexical"
     },
     {
@@ -2574,7 +2438,7 @@
         "TOK-SBLGNT-LUK-008-017-007"
       ],
       "source": "φανερὸν",
-      "target": "a Tag",
+      "target": "sichtbar",
       "kind": "lexical"
     },
     {
@@ -2583,7 +2447,7 @@
         "TOK-SBLGNT-LUK-008-017-008"
       ],
       "source": "γενήσεται",
-      "target": "chunnt",
+      "target": "wird",
       "kind": "lexical"
     },
     {
@@ -2592,7 +2456,7 @@
         "TOK-SBLGNT-LUK-008-017-009"
       ],
       "source": "οὐδὲ",
-      "target": "und nüüt",
+      "target": "nüüt isch",
       "kind": "lexical"
     },
     {
@@ -2601,7 +2465,7 @@
         "TOK-SBLGNT-LUK-008-017-010"
       ],
       "source": "ἀπόκρυφον",
-      "target": "Gheims",
+      "target": "gheim",
       "kind": "lexical"
     },
     {
@@ -2629,7 +2493,7 @@
         "TOK-SBLGNT-LUK-008-017-014"
       ],
       "source": "γνωσθῇ",
-      "target": "me … erfahrt",
+      "target": "bekannt wird",
       "kind": "lexical"
     },
     {
@@ -2644,12 +2508,20 @@
     {
       "reference": "LUK.8.17",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-017-016",
+        "TOK-SBLGNT-LUK-008-017-016"
+      ],
+      "source": "εἰς",
+      "target": "as",
+      "kind": "lexical"
+    },
+    {
+      "reference": "LUK.8.17",
+      "source_tokens": [
         "TOK-SBLGNT-LUK-008-017-017"
       ],
-      "source": "εἰς φανερὸν",
-      "target": "wo nöd as Liecht",
-      "kind": "phrase"
+      "source": "φανερὸν",
+      "target": "Liecht",
+      "kind": "lexical"
     },
     {
       "reference": "LUK.8.17",
@@ -2693,7 +2565,7 @@
         "TOK-SBLGNT-LUK-008-018-004"
       ],
       "source": "ἀκούετε",
-      "target": "ir lösed",
+      "target": "ir losed",
       "kind": "lexical"
     },
     {
@@ -2703,7 +2575,7 @@
         "TOK-SBLGNT-LUK-008-018-006"
       ],
       "source": "ὃς ἂν",
-      "target": "wär",
+      "target": "Wär",
       "kind": "phrase"
     },
     {
@@ -2712,8 +2584,9 @@
         "TOK-SBLGNT-LUK-008-018-007"
       ],
       "source": "γὰρ",
-      "target": "Dänn",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "d Begründig ghört me au ohni Bindewort"
     },
     {
       "reference": "LUK.8.18",
@@ -2748,7 +2621,7 @@
         "TOK-SBLGNT-LUK-008-018-011"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -2794,7 +2667,7 @@
         "TOK-SBLGNT-LUK-008-018-017"
       ],
       "source": "ὃ",
-      "target": "das … won er",
+      "target": "das … won",
       "kind": "lexical"
     },
     {
@@ -2803,7 +2676,7 @@
         "TOK-SBLGNT-LUK-008-018-018"
       ],
       "source": "δοκεῖ",
-      "target": "meint",
+      "target": "er meint",
       "kind": "lexical"
     },
     {
@@ -2821,7 +2694,7 @@
         "TOK-SBLGNT-LUK-008-018-020"
       ],
       "source": "ἀρθήσεται",
-      "target": "wird … no gnoo",
+      "target": "wird … gnoo",
       "kind": "lexical"
     },
     {
@@ -2849,26 +2722,19 @@
         "TOK-SBLGNT-LUK-008-019-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.19",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-019-003"
-      ],
-      "source": "πρὸς",
-      "target": "zuen",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.19",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-019-003",
         "TOK-SBLGNT-LUK-008-019-004"
       ],
-      "source": "αὐτὸν",
-      "target": "em",
-      "kind": "lexical"
+      "source": "πρὸς αὐτὸν",
+      "target": "zuen em",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.19",
@@ -2877,7 +2743,7 @@
         "TOK-SBLGNT-LUK-008-019-006"
       ],
       "source": "ἡ μήτηρ",
-      "target": "Mueter",
+      "target": "D Mueter",
       "kind": "phrase"
     },
     {
@@ -2896,7 +2762,7 @@
         "TOK-SBLGNT-LUK-008-019-009"
       ],
       "source": "οἱ ἀδελφοὶ",
-      "target": "sini Brüeder",
+      "target": "d Brüeder",
       "kind": "phrase"
     },
     {
@@ -2905,7 +2771,7 @@
         "TOK-SBLGNT-LUK-008-019-010"
       ],
       "source": "αὐτοῦ",
-      "target": "Sini",
+      "target": "vo Jesus",
       "kind": "lexical"
     },
     {
@@ -2914,7 +2780,7 @@
         "TOK-SBLGNT-LUK-008-019-011"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -2932,7 +2798,7 @@
         "TOK-SBLGNT-LUK-008-019-013"
       ],
       "source": "ἠδύναντο",
-      "target": "si händ … chöne",
+      "target": "händ … chöne",
       "kind": "lexical"
     },
     {
@@ -2941,7 +2807,7 @@
         "TOK-SBLGNT-LUK-008-019-014"
       ],
       "source": "συντυχεῖν",
-      "target": "härechoo",
+      "target": "ane",
       "kind": "lexical"
     },
     {
@@ -2969,7 +2835,7 @@
         "TOK-SBLGNT-LUK-008-019-018"
       ],
       "source": "τὸν ὄχλον",
-      "target": "de Lüüt",
+      "target": "de vile Lüüt",
       "kind": "phrase"
     },
     {
@@ -2978,7 +2844,7 @@
         "TOK-SBLGNT-LUK-008-020-001"
       ],
       "source": "ἀπηγγέλη",
-      "target": "Me hät … gmäldet",
+      "target": "hät me … gseit",
       "kind": "lexical"
     },
     {
@@ -2987,7 +2853,7 @@
         "TOK-SBLGNT-LUK-008-020-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -2996,7 +2862,7 @@
         "TOK-SBLGNT-LUK-008-020-003"
       ],
       "source": "αὐτῷ",
-      "target": "ihm",
+      "target": "em",
       "kind": "lexical"
     },
     {
@@ -3106,8 +2972,9 @@
         "TOK-SBLGNT-LUK-008-021-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.21",
@@ -3245,7 +3112,7 @@
         "TOK-SBLGNT-LUK-008-021-021"
       ],
       "source": "ποιοῦντες",
-      "target": "tüend",
+      "target": "dernach handled",
       "kind": "lexical"
     },
     {
@@ -3254,8 +3121,9 @@
         "TOK-SBLGNT-LUK-008-022-001"
       ],
       "source": "Ἐγένετο",
-      "target": "Es isch … gsii",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "Erzählformle"
     },
     {
       "reference": "LUK.8.22",
@@ -3263,35 +3131,20 @@
         "TOK-SBLGNT-LUK-008-022-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.22",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-022-003"
-      ],
-      "source": "ἐν",
-      "target": "a",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.22",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-022-004"
-      ],
-      "source": "μιᾷ",
-      "target": "eim",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.22",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-022-003",
+        "TOK-SBLGNT-LUK-008-022-004",
         "TOK-SBLGNT-LUK-008-022-005",
         "TOK-SBLGNT-LUK-008-022-006"
       ],
-      "source": "τῶν ἡμερῶν",
-      "target": "vo dene Täg",
+      "source": "ἐν μιᾷ τῶν ἡμερῶν",
+      "target": "Emal",
       "kind": "phrase"
     },
     {
@@ -3300,8 +3153,9 @@
         "TOK-SBLGNT-LUK-008-022-007"
       ],
       "source": "καὶ",
-      "target": "da",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "LUK.8.22",
@@ -3309,7 +3163,7 @@
         "TOK-SBLGNT-LUK-008-022-008"
       ],
       "source": "αὐτὸς",
-      "target": "er",
+      "target": "Jesus",
       "kind": "lexical"
     },
     {
@@ -3318,7 +3172,7 @@
         "TOK-SBLGNT-LUK-008-022-009"
       ],
       "source": "ἐνέβη",
-      "target": "sind … gstige",
+      "target": "isch … gstige",
       "kind": "lexical"
     },
     {
@@ -3327,7 +3181,7 @@
         "TOK-SBLGNT-LUK-008-022-010"
       ],
       "source": "εἰς",
-      "target": "in",
+      "target": "in es",
       "kind": "lexical"
     },
     {
@@ -3336,7 +3190,7 @@
         "TOK-SBLGNT-LUK-008-022-011"
       ],
       "source": "πλοῖον",
-      "target": "es Boot",
+      "target": "Boot",
       "kind": "lexical"
     },
     {
@@ -3345,7 +3199,7 @@
         "TOK-SBLGNT-LUK-008-022-012"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "mit",
       "kind": "lexical"
     },
     {
@@ -3364,7 +3218,7 @@
         "TOK-SBLGNT-LUK-008-022-015"
       ],
       "source": "αὐτοῦ",
-      "target": "sini",
+      "target": "sine",
       "kind": "lexical"
     },
     {
@@ -3382,26 +3236,18 @@
         "TOK-SBLGNT-LUK-008-022-017"
       ],
       "source": "εἶπεν",
-      "target": "er hät … gseit",
+      "target": "hät … gseit",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.22",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-022-018"
-      ],
-      "source": "πρὸς",
-      "target": "zu",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.22",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-022-018",
         "TOK-SBLGNT-LUK-008-022-019"
       ],
-      "source": "αὐτούς",
-      "target": "ine",
-      "kind": "lexical"
+      "source": "πρὸς αὐτούς",
+      "target": "zu ine",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.22",
@@ -3409,27 +3255,19 @@
         "TOK-SBLGNT-LUK-008-022-020"
       ],
       "source": "Διέλθωμεν",
-      "target": "Mir fahred … übere",
+      "target": "Mir fahred übere",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.22",
       "source_tokens": [
         "TOK-SBLGNT-LUK-008-022-021",
-        "TOK-SBLGNT-LUK-008-022-022"
-      ],
-      "source": "εἰς τὸ",
-      "target": "as",
-      "kind": "phrase"
-    },
-    {
-      "reference": "LUK.8.22",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-022-022",
         "TOK-SBLGNT-LUK-008-022-023"
       ],
-      "source": "πέραν",
-      "target": "ander Ufer",
-      "kind": "lexical"
+      "source": "εἰς τὸ πέραν",
+      "target": "as ander Ufer",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.22",
@@ -3447,7 +3285,7 @@
         "TOK-SBLGNT-LUK-008-022-026"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -3456,17 +3294,18 @@
         "TOK-SBLGNT-LUK-008-022-027"
       ],
       "source": "ἀνήχθησαν",
-      "target": "si sind abgfahre",
+      "target": "sind si abgfahre",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.23",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-023-001"
+        "TOK-SBLGNT-LUK-008-023-001",
+        "TOK-SBLGNT-LUK-008-023-003"
       ],
-      "source": "πλεόντων",
-      "target": "Wo … gfahre sind",
-      "kind": "lexical"
+      "source": "πλεόντων αὐτῶν",
+      "target": "Uf de Fahrt",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.23",
@@ -3474,17 +3313,9 @@
         "TOK-SBLGNT-LUK-008-023-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.23",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-023-003"
-      ],
-      "source": "αὐτῶν",
-      "target": "si",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.23",
@@ -3501,7 +3332,7 @@
         "TOK-SBLGNT-LUK-008-023-005"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -3510,7 +3341,7 @@
         "TOK-SBLGNT-LUK-008-023-006"
       ],
       "source": "κατέβη",
-      "target": "isch … abegfahre",
+      "target": "isch … abechoo",
       "kind": "lexical"
     },
     {
@@ -3526,20 +3357,12 @@
     {
       "reference": "LUK.8.23",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-023-009"
-      ],
-      "source": "εἰς",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.23",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-023-009",
         "TOK-SBLGNT-LUK-008-023-010",
         "TOK-SBLGNT-LUK-008-023-011"
       ],
-      "source": "τὴν λίμνην",
-      "target": "de See",
+      "source": "εἰς τὴν λίμνην",
+      "target": "uf de See",
       "kind": "phrase"
     },
     {
@@ -3548,8 +3371,9 @@
         "TOK-SBLGNT-LUK-008-023-012"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "LUK.8.23",
@@ -3557,7 +3381,7 @@
         "TOK-SBLGNT-LUK-008-023-013"
       ],
       "source": "συνεπληροῦντο",
-      "target": "s Boot isch voll Wasser gloffe",
+      "target": "S Boot isch voll Wasser gloffe",
       "kind": "lexical"
     },
     {
@@ -3575,7 +3399,7 @@
         "TOK-SBLGNT-LUK-008-023-015"
       ],
       "source": "ἐκινδύνευον",
-      "target": "si sind i Gfahr gsii",
+      "target": "si sind i Gfahr choo",
       "kind": "lexical"
     },
     {
@@ -3584,7 +3408,7 @@
         "TOK-SBLGNT-LUK-008-024-001"
       ],
       "source": "προσελθόντες",
-      "target": "Si sind … anegange",
+      "target": "Si sind zuen em ane gange",
       "kind": "lexical"
     },
     {
@@ -3593,8 +3417,9 @@
         "TOK-SBLGNT-LUK-008-024-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.24",
@@ -3620,7 +3445,7 @@
         "TOK-SBLGNT-LUK-008-024-005"
       ],
       "source": "λέγοντες",
-      "target": "und grüeft",
+      "target": "gseit",
       "kind": "lexical"
     },
     {
@@ -3656,7 +3481,7 @@
         "TOK-SBLGNT-LUK-008-024-009"
       ],
       "source": "ὁ",
-      "target": "Er",
+      "target": "isch er",
       "kind": "lexical"
     },
     {
@@ -3665,7 +3490,7 @@
         "TOK-SBLGNT-LUK-008-024-010"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -3674,7 +3499,7 @@
         "TOK-SBLGNT-LUK-008-024-011"
       ],
       "source": "διεγερθεὶς",
-      "target": "isch … verwachet",
+      "target": "verwachet",
       "kind": "lexical"
     },
     {
@@ -3709,20 +3534,12 @@
       "reference": "LUK.8.24",
       "source_tokens": [
         "TOK-SBLGNT-LUK-008-024-016",
-        "TOK-SBLGNT-LUK-008-024-017"
-      ],
-      "source": "τῷ κλύδωνι",
-      "target": "d Wälle",
-      "kind": "phrase"
-    },
-    {
-      "reference": "LUK.8.24",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-024-017",
         "TOK-SBLGNT-LUK-008-024-018",
         "TOK-SBLGNT-LUK-008-024-019"
       ],
-      "source": "τοῦ ὕδατος",
-      "target": "vom Wasser",
+      "source": "τῷ κλύδωνι τοῦ ὕδατος",
+      "target": "d Wälle",
       "kind": "phrase"
     },
     {
@@ -3731,8 +3548,9 @@
         "TOK-SBLGNT-LUK-008-024-020"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "LUK.8.24",
@@ -3740,7 +3558,7 @@
         "TOK-SBLGNT-LUK-008-024-021"
       ],
       "source": "ἐπαύσαντο",
-      "target": "si händ sich gleit",
+      "target": "händ sich gleit",
       "kind": "lexical"
     },
     {
@@ -3767,7 +3585,7 @@
         "TOK-SBLGNT-LUK-008-024-024"
       ],
       "source": "γαλήνη",
-      "target": "ganz still",
+      "target": "still",
       "kind": "lexical"
     },
     {
@@ -3776,7 +3594,7 @@
         "TOK-SBLGNT-LUK-008-025-001"
       ],
       "source": "εἶπεν",
-      "target": "Er hät … gseit",
+      "target": "hät er … gseit",
       "kind": "lexical"
     },
     {
@@ -3785,7 +3603,7 @@
         "TOK-SBLGNT-LUK-008-025-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Dänn",
       "kind": "lexical"
     },
     {
@@ -3831,7 +3649,7 @@
         "TOK-SBLGNT-LUK-008-025-008"
       ],
       "source": "φοβηθέντες",
-      "target": "voll Angscht",
+      "target": "Si händ Angscht überchoo",
       "kind": "lexical"
     },
     {
@@ -3840,8 +3658,9 @@
         "TOK-SBLGNT-LUK-008-025-009"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.25",
@@ -3849,7 +3668,7 @@
         "TOK-SBLGNT-LUK-008-025-010"
       ],
       "source": "ἐθαύμασαν",
-      "target": "Si händ … gstuunt",
+      "target": "gstuunt",
       "kind": "lexical"
     },
     {
@@ -3996,7 +3815,7 @@
         "TOK-SBLGNT-LUK-008-026-001"
       ],
       "source": "Καὶ",
-      "target": "Und",
+      "target": "Dänn",
       "kind": "lexical"
     },
     {
@@ -4005,27 +3824,19 @@
         "TOK-SBLGNT-LUK-008-026-002"
       ],
       "source": "κατέπλευσαν",
-      "target": "si sind … gfahre",
+      "target": "sind si … aachoo",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.26",
       "source_tokens": [
         "TOK-SBLGNT-LUK-008-026-003",
-        "TOK-SBLGNT-LUK-008-026-004"
-      ],
-      "source": "εἰς τὴν",
-      "target": "is",
-      "kind": "phrase"
-    },
-    {
-      "reference": "LUK.8.26",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-026-004",
         "TOK-SBLGNT-LUK-008-026-005"
       ],
-      "source": "χώραν",
-      "target": "Gebiet",
-      "kind": "lexical"
+      "source": "εἰς τὴν χώραν",
+      "target": "im Gebiet",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.26",
@@ -4043,7 +3854,7 @@
         "TOK-SBLGNT-LUK-008-026-008"
       ],
       "source": "ἥτις",
-      "target": "wo",
+      "target": "Das",
       "kind": "lexical"
     },
     {
@@ -4061,7 +3872,7 @@
         "TOK-SBLGNT-LUK-008-026-010"
       ],
       "source": "ἀντιπέρα",
-      "target": "gägenüber vo",
+      "target": "gägenüber",
       "kind": "lexical"
     },
     {
@@ -4071,7 +3882,7 @@
         "TOK-SBLGNT-LUK-008-026-012"
       ],
       "source": "τῆς Γαλιλαίας",
-      "target": "Galiläa",
+      "target": "vo Galiläa",
       "kind": "phrase"
     },
     {
@@ -4080,7 +3891,7 @@
         "TOK-SBLGNT-LUK-008-027-001"
       ],
       "source": "ἐξελθόντι",
-      "target": "gange isch",
+      "target": "gstige isch",
       "kind": "lexical"
     },
     {
@@ -4089,8 +3900,9 @@
         "TOK-SBLGNT-LUK-008-027-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.27",
@@ -4098,26 +3910,18 @@
         "TOK-SBLGNT-LUK-008-027-003"
       ],
       "source": "αὐτῷ",
-      "target": "Won er … ihm",
+      "target": "Jesus",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.27",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-027-004"
-      ],
-      "source": "ἐπὶ",
-      "target": "a",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.27",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-027-004",
         "TOK-SBLGNT-LUK-008-027-005",
         "TOK-SBLGNT-LUK-008-027-006"
       ],
-      "source": "τὴν γῆν",
-      "target": "Land",
+      "source": "ἐπὶ τὴν γῆν",
+      "target": "as Land",
       "kind": "phrase"
     },
     {
@@ -4126,44 +3930,28 @@
         "TOK-SBLGNT-LUK-008-027-007"
       ],
       "source": "ὑπήντησεν",
-      "target": "isch … entgägechoo",
+      "target": "isch em … entgägechoo",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.27",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-027-008"
-      ],
-      "source": "ἀνήρ",
-      "target": "Maa",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.27",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-027-008",
         "TOK-SBLGNT-LUK-008-027-009"
       ],
-      "source": "τις",
-      "target": "en",
-      "kind": "lexical"
+      "source": "ἀνήρ τις",
+      "target": "en Maa",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.27",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-027-010"
-      ],
-      "source": "ἐκ",
-      "target": "us",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.27",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-027-010",
         "TOK-SBLGNT-LUK-008-027-011",
         "TOK-SBLGNT-LUK-008-027-012"
       ],
-      "source": "τῆς πόλεως",
-      "target": "de Stadt",
+      "source": "ἐκ τῆς πόλεως",
+      "target": "us de Stadt",
       "kind": "phrase"
     },
     {
@@ -4172,7 +3960,7 @@
         "TOK-SBLGNT-LUK-008-027-013"
       ],
       "source": "ἔχων",
-      "target": "wo … ghaa hät",
+      "target": "hät … ghaa",
       "kind": "lexical"
     },
     {
@@ -4190,26 +3978,19 @@
         "TOK-SBLGNT-LUK-008-027-015"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "LUK.8.27",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-027-016"
-      ],
-      "source": "χρόνῳ",
-      "target": "Ziit",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.27",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-027-016",
         "TOK-SBLGNT-LUK-008-027-017"
       ],
-      "source": "ἱκανῷ",
-      "target": "sit langer",
-      "kind": "lexical"
+      "source": "χρόνῳ ἱκανῷ",
+      "target": "Scho lang",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.27",
@@ -4217,7 +3998,7 @@
         "TOK-SBLGNT-LUK-008-027-018"
       ],
       "source": "οὐκ",
-      "target": "kei",
+      "target": "kei … meh",
       "kind": "lexical"
     },
     {
@@ -4226,7 +4007,7 @@
         "TOK-SBLGNT-LUK-008-027-019"
       ],
       "source": "ἐνεδύσατο",
-      "target": "hät er … meh aaghaa",
+      "target": "hät er … aaghaa",
       "kind": "lexical"
     },
     {
@@ -4250,20 +4031,12 @@
     {
       "reference": "LUK.8.27",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-027-022"
-      ],
-      "source": "ἐν",
-      "target": "imene",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.27",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-027-022",
         "TOK-SBLGNT-LUK-008-027-023"
       ],
-      "source": "οἰκίᾳ",
-      "target": "Huus",
-      "kind": "lexical"
+      "source": "ἐν οἰκίᾳ",
+      "target": "imene Huus",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.27",
@@ -4295,20 +4068,12 @@
     {
       "reference": "LUK.8.27",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-027-027"
-      ],
-      "source": "ἐν",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.27",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-027-027",
         "TOK-SBLGNT-LUK-008-027-028",
         "TOK-SBLGNT-LUK-008-027-029"
       ],
-      "source": "τοῖς μνήμασιν",
-      "target": "de Gräber",
+      "source": "ἐν τοῖς μνήμασιν",
+      "target": "i de Grabhöhline",
       "kind": "phrase"
     },
     {
@@ -4326,8 +4091,9 @@
         "TOK-SBLGNT-LUK-008-028-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.28",
@@ -4354,7 +4120,7 @@
         "TOK-SBLGNT-LUK-008-028-006"
       ],
       "source": "προσέπεσεν",
-      "target": "isch … uf d Chnü gfalle",
+      "target": "sich … nidergworfe",
       "kind": "lexical"
     },
     {
@@ -4391,27 +4157,19 @@
         "TOK-SBLGNT-LUK-008-028-011"
       ],
       "source": "εἶπεν",
-      "target": "hät … gseit",
+      "target": "Er hät … grüeft",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.28",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-028-012"
-      ],
-      "source": "Τί",
-      "target": "Was wottsch",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.28",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-028-012",
         "TOK-SBLGNT-LUK-008-028-013",
         "TOK-SBLGNT-LUK-008-028-014",
         "TOK-SBLGNT-LUK-008-028-015"
       ],
-      "source": "ἐμοὶ καὶ σοί",
-      "target": "vo mir",
+      "source": "Τί ἐμοὶ καὶ σοί",
+      "target": "Was han ich mit dir z tue",
       "kind": "phrase"
     },
     {
@@ -4436,21 +4194,21 @@
       "reference": "LUK.8.28",
       "source_tokens": [
         "TOK-SBLGNT-LUK-008-028-018",
-        "TOK-SBLGNT-LUK-008-028-019"
+        "TOK-SBLGNT-LUK-008-028-020",
+        "TOK-SBLGNT-LUK-008-028-021"
       ],
-      "source": "τοῦ θεοῦ",
-      "target": "vo Gott",
+      "source": "τοῦ τοῦ ὑψίστου",
+      "target": "vom höchschte",
       "kind": "phrase"
     },
     {
       "reference": "LUK.8.28",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-028-020",
-        "TOK-SBLGNT-LUK-008-028-021"
+        "TOK-SBLGNT-LUK-008-028-019"
       ],
-      "source": "τοῦ ὑψίστου",
-      "target": "vom Höchschte",
-      "kind": "phrase"
+      "source": "θεοῦ",
+      "target": "Gott",
+      "kind": "lexical"
     },
     {
       "reference": "LUK.8.28",
@@ -4503,7 +4261,7 @@
         "TOK-SBLGNT-LUK-008-029-001"
       ],
       "source": "παρήγγελλεν",
-      "target": "Er hät … befohle",
+      "target": "Jesus hät … befohle",
       "kind": "lexical"
     },
     {
@@ -4541,26 +4299,18 @@
         "TOK-SBLGNT-LUK-008-029-007"
       ],
       "source": "ἐξελθεῖν",
-      "target": "uszfahre",
+      "target": "er söll … usefahre",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.29",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-029-008"
-      ],
-      "source": "ἀπὸ",
-      "target": "us",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.29",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-029-008",
         "TOK-SBLGNT-LUK-008-029-009",
         "TOK-SBLGNT-LUK-008-029-010"
       ],
-      "source": "τοῦ ἀνθρώπου",
-      "target": "em Mänsch",
+      "source": "ἀπὸ τοῦ ἀνθρώπου",
+      "target": "us däm Maa",
       "kind": "phrase"
     },
     {
@@ -4570,7 +4320,7 @@
         "TOK-SBLGNT-LUK-008-029-013"
       ],
       "source": "πολλοῖς χρόνοις",
-      "target": "scho oft",
+      "target": "scho vil Mal",
       "kind": "phrase"
     },
     {
@@ -4579,8 +4329,9 @@
         "TOK-SBLGNT-LUK-008-029-012"
       ],
       "source": "γὰρ",
-      "target": "nämli",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "d Begründig ghört me au ohni Bindewort"
     },
     {
       "reference": "LUK.8.29",
@@ -4588,7 +4339,7 @@
         "TOK-SBLGNT-LUK-008-029-014"
       ],
       "source": "συνηρπάκει",
-      "target": "Dä hät … packt",
+      "target": "De Geischt hät … packt ghaa",
       "kind": "lexical"
     },
     {
@@ -4615,7 +4366,7 @@
         "TOK-SBLGNT-LUK-008-029-017"
       ],
       "source": "ἐδεσμεύετο",
-      "target": "me hät en … gfesslet",
+      "target": "Dänn hät me em … aagleit",
       "kind": "lexical"
     },
     {
@@ -4624,7 +4375,7 @@
         "TOK-SBLGNT-LUK-008-029-018"
       ],
       "source": "ἁλύσεσιν",
-      "target": "mit Chettene",
+      "target": "Chettene",
       "kind": "lexical"
     },
     {
@@ -4651,7 +4402,7 @@
         "TOK-SBLGNT-LUK-008-029-021"
       ],
       "source": "φυλασσόμενος",
-      "target": "und bewacht",
+      "target": "en bewachet",
       "kind": "lexical"
     },
     {
@@ -4660,7 +4411,7 @@
         "TOK-SBLGNT-LUK-008-029-022"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -4695,38 +4446,22 @@
       "reference": "LUK.8.29",
       "source_tokens": [
         "TOK-SBLGNT-LUK-008-029-027",
-        "TOK-SBLGNT-LUK-008-029-028"
+        "TOK-SBLGNT-LUK-008-029-028",
+        "TOK-SBLGNT-LUK-008-029-029"
       ],
-      "source": "ὑπὸ τοῦ",
-      "target": "de",
+      "source": "ὑπὸ τοῦ δαιμονίου",
+      "target": "de Dämon",
       "kind": "phrase"
     },
     {
       "reference": "LUK.8.29",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-029-029"
-      ],
-      "source": "δαιμονίου",
-      "target": "Dämon",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.29",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-029-030"
-      ],
-      "source": "εἰς",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.29",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-029-030",
         "TOK-SBLGNT-LUK-008-029-031",
         "TOK-SBLGNT-LUK-008-029-032"
       ],
-      "source": "τὰς ἐρήμους",
-      "target": "d Wüeschti",
+      "source": "εἰς τὰς ἐρήμους",
+      "target": "a einsami Ort",
       "kind": "phrase"
     },
     {
@@ -4744,8 +4479,9 @@
         "TOK-SBLGNT-LUK-008-030-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.30",
@@ -4769,29 +4505,13 @@
     {
       "reference": "LUK.8.30",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-030-006"
-      ],
-      "source": "Τί",
-      "target": "Wie",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.30",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-030-007"
-      ],
-      "source": "σοι",
-      "target": "du",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.30",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-030-006",
+        "TOK-SBLGNT-LUK-008-030-007",
         "TOK-SBLGNT-LUK-008-030-008",
         "TOK-SBLGNT-LUK-008-030-009"
       ],
-      "source": "ὄνομά ἐστιν",
-      "target": "heissisch",
+      "source": "Τί σοι ὄνομά ἐστιν",
+      "target": "Wie heissisch du",
       "kind": "phrase"
     },
     {
@@ -4809,8 +4529,9 @@
         "TOK-SBLGNT-LUK-008-030-011"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.30",
@@ -4818,7 +4539,7 @@
         "TOK-SBLGNT-LUK-008-030-012"
       ],
       "source": "εἶπεν",
-      "target": "hät … gseit",
+      "target": "hät gseit",
       "kind": "lexical"
     },
     {
@@ -4863,26 +4584,18 @@
         "TOK-SBLGNT-LUK-008-030-017"
       ],
       "source": "πολλὰ",
-      "target": "vili",
+      "target": "vil",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.30",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-030-018"
-      ],
-      "source": "εἰς",
-      "target": "in",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.30",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-030-018",
         "TOK-SBLGNT-LUK-008-030-019"
       ],
-      "source": "αὐτόν",
-      "target": "en",
-      "kind": "lexical"
+      "source": "εἰς αὐτόν",
+      "target": "in ihn",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.31",
@@ -4890,8 +4603,9 @@
         "TOK-SBLGNT-LUK-008-031-001"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "LUK.8.31",
@@ -4899,7 +4613,7 @@
         "TOK-SBLGNT-LUK-008-031-002"
       ],
       "source": "παρεκάλουν",
-      "target": "si händ … bätte",
+      "target": "Die händ … bätte",
       "kind": "lexical"
     },
     {
@@ -4908,7 +4622,7 @@
         "TOK-SBLGNT-LUK-008-031-003"
       ],
       "source": "αὐτὸν",
-      "target": "en",
+      "target": "Jesus",
       "kind": "lexical"
     },
     {
@@ -4950,20 +4664,12 @@
     {
       "reference": "LUK.8.31",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-031-008"
-      ],
-      "source": "εἰς",
-      "target": "in",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.31",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-031-008",
         "TOK-SBLGNT-LUK-008-031-009",
         "TOK-SBLGNT-LUK-008-031-010"
       ],
-      "source": "τὴν ἄβυσσον",
-      "target": "Abgrund",
+      "source": "εἰς τὴν ἄβυσσον",
+      "target": "i de Abgrund",
       "kind": "phrase"
     },
     {
@@ -4981,7 +4687,7 @@
         "TOK-SBLGNT-LUK-008-032-001"
       ],
       "source": "Ἦν",
-      "target": "Es isch … gsii",
+      "target": "isch … gsii",
       "kind": "lexical"
     },
     {
@@ -4990,8 +4696,9 @@
         "TOK-SBLGNT-LUK-008-032-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.32",
@@ -4999,7 +4706,7 @@
         "TOK-SBLGNT-LUK-008-032-003"
       ],
       "source": "ἐκεῖ",
-      "target": "deet",
+      "target": "Deet",
       "kind": "lexical"
     },
     {
@@ -5035,27 +4742,19 @@
         "TOK-SBLGNT-LUK-008-032-007"
       ],
       "source": "βοσκομένη",
-      "target": "wo … gweidet hät",
+      "target": "am Weide",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.32",
       "source_tokens": [
         "TOK-SBLGNT-LUK-008-032-008",
-        "TOK-SBLGNT-LUK-008-032-009"
-      ],
-      "source": "ἐν τῷ",
-      "target": "am",
-      "kind": "phrase"
-    },
-    {
-      "reference": "LUK.8.32",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-032-009",
         "TOK-SBLGNT-LUK-008-032-010"
       ],
-      "source": "ὄρει",
-      "target": "Bärg",
-      "kind": "lexical"
+      "source": "ἐν τῷ ὄρει",
+      "target": "am Bärg",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.32",
@@ -5063,8 +4762,9 @@
         "TOK-SBLGNT-LUK-008-032-011"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "LUK.8.32",
@@ -5072,7 +4772,7 @@
         "TOK-SBLGNT-LUK-008-032-012"
       ],
       "source": "παρεκάλεσαν",
-      "target": "si händ … bätte",
+      "target": "D Dämone händ … bätte",
       "kind": "lexical"
     },
     {
@@ -5081,7 +4781,7 @@
         "TOK-SBLGNT-LUK-008-032-013"
       ],
       "source": "αὐτὸν",
-      "target": "en",
+      "target": "Jesus",
       "kind": "lexical"
     },
     {
@@ -5114,20 +4814,12 @@
     {
       "reference": "LUK.8.32",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-032-017"
-      ],
-      "source": "εἰς",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.32",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-032-017",
         "TOK-SBLGNT-LUK-008-032-018"
       ],
-      "source": "ἐκείνους",
-      "target": "die",
-      "kind": "lexical"
+      "source": "εἰς ἐκείνους",
+      "target": "i die",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.32",
@@ -5135,7 +4827,7 @@
         "TOK-SBLGNT-LUK-008-032-019"
       ],
       "source": "εἰσελθεῖν",
-      "target": "ine z fahre",
+      "target": "ine z gaa",
       "kind": "lexical"
     },
     {
@@ -5153,7 +4845,7 @@
         "TOK-SBLGNT-LUK-008-032-021"
       ],
       "source": "ἐπέτρεψεν",
-      "target": "er hät … s erlaubt",
+      "target": "er hät … erlaubt",
       "kind": "lexical"
     },
     {
@@ -5171,7 +4863,7 @@
         "TOK-SBLGNT-LUK-008-033-001"
       ],
       "source": "ἐξελθόντα",
-      "target": "sind … usgfahre",
+      "target": "sind … usegfahre",
       "kind": "lexical"
     },
     {
@@ -5180,7 +4872,7 @@
         "TOK-SBLGNT-LUK-008-033-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -5190,26 +4882,18 @@
         "TOK-SBLGNT-LUK-008-033-004"
       ],
       "source": "τὰ δαιμόνια",
-      "target": "D Dämone",
+      "target": "d Dämone",
       "kind": "phrase"
     },
     {
       "reference": "LUK.8.33",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-033-005"
-      ],
-      "source": "ἀπὸ",
-      "target": "us",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.33",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-033-005",
         "TOK-SBLGNT-LUK-008-033-006",
         "TOK-SBLGNT-LUK-008-033-007"
       ],
-      "source": "τοῦ ἀνθρώπου",
-      "target": "em Mänsch",
+      "source": "ἀπὸ τοῦ ἀνθρώπου",
+      "target": "us em Maa",
       "kind": "phrase"
     },
     {
@@ -5218,26 +4902,18 @@
         "TOK-SBLGNT-LUK-008-033-008"
       ],
       "source": "εἰσῆλθον",
-      "target": "sind … ine gfahre",
+      "target": "ine gange",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.33",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-033-009"
-      ],
-      "source": "εἰς",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.33",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-033-009",
         "TOK-SBLGNT-LUK-008-033-010",
         "TOK-SBLGNT-LUK-008-033-011"
       ],
-      "source": "τοὺς χοίρους",
-      "target": "d Söi",
+      "source": "εἰς τοὺς χοίρους",
+      "target": "i d Söi",
       "kind": "phrase"
     },
     {
@@ -5246,7 +4922,7 @@
         "TOK-SBLGNT-LUK-008-033-012"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -5255,7 +4931,7 @@
         "TOK-SBLGNT-LUK-008-033-013"
       ],
       "source": "ὥρμησεν",
-      "target": "isch … gstürmt",
+      "target": "isch … grännt",
       "kind": "lexical"
     },
     {
@@ -5271,39 +4947,23 @@
     {
       "reference": "LUK.8.33",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-033-016"
-      ],
-      "source": "κατὰ",
-      "target": "abe",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.33",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-033-016",
         "TOK-SBLGNT-LUK-008-033-017",
         "TOK-SBLGNT-LUK-008-033-018"
       ],
-      "source": "τοῦ κρημνοῦ",
-      "target": "de Abhang",
+      "source": "κατὰ τοῦ κρημνοῦ",
+      "target": "de Abhang durab",
       "kind": "phrase"
     },
     {
       "reference": "LUK.8.33",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-033-019"
-      ],
-      "source": "εἰς",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.33",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-033-019",
         "TOK-SBLGNT-LUK-008-033-020",
         "TOK-SBLGNT-LUK-008-033-021"
       ],
-      "source": "τὴν λίμνην",
-      "target": "de See",
+      "source": "εἰς τὴν λίμνην",
+      "target": "in See",
       "kind": "phrase"
     },
     {
@@ -5330,7 +4990,7 @@
         "TOK-SBLGNT-LUK-008-034-001"
       ],
       "source": "Ἰδόντες",
-      "target": "Wo … gseh händ",
+      "target": "gseh händ",
       "kind": "lexical"
     },
     {
@@ -5339,8 +4999,9 @@
         "TOK-SBLGNT-LUK-008-034-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.34",
@@ -5368,7 +5029,7 @@
         "TOK-SBLGNT-LUK-008-034-007"
       ],
       "source": "ἔφυγον",
-      "target": "sind si devogrännt",
+      "target": "sind si devogsprunge",
       "kind": "lexical"
     },
     {
@@ -5392,20 +5053,12 @@
     {
       "reference": "LUK.8.34",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-034-010"
-      ],
-      "source": "εἰς",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.34",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-034-010",
         "TOK-SBLGNT-LUK-008-034-011",
         "TOK-SBLGNT-LUK-008-034-012"
       ],
-      "source": "τὴν πόλιν",
-      "target": "de Stadt",
+      "source": "εἰς τὴν πόλιν",
+      "target": "i de Stadt",
       "kind": "phrase"
     },
     {
@@ -5420,20 +5073,12 @@
     {
       "reference": "LUK.8.34",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-034-014"
-      ],
-      "source": "εἰς",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.34",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-034-014",
         "TOK-SBLGNT-LUK-008-034-015",
         "TOK-SBLGNT-LUK-008-034-016"
       ],
-      "source": "τοὺς ἀγρούς",
-      "target": "de Höf",
+      "source": "εἰς τοὺς ἀγρούς",
+      "target": "uf de Höf",
       "kind": "phrase"
     },
     {
@@ -5442,7 +5087,7 @@
         "TOK-SBLGNT-LUK-008-035-001"
       ],
       "source": "ἐξῆλθον",
-      "target": "sind … usegange",
+      "target": "sind d Lüüt usegange",
       "kind": "lexical"
     },
     {
@@ -5479,8 +5124,9 @@
         "TOK-SBLGNT-LUK-008-035-006"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "LUK.8.35",
@@ -5488,27 +5134,19 @@
         "TOK-SBLGNT-LUK-008-035-007"
       ],
       "source": "ἦλθον",
-      "target": "sind … choo",
+      "target": "Si sind … choo",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.35",
       "source_tokens": [
         "TOK-SBLGNT-LUK-008-035-008",
-        "TOK-SBLGNT-LUK-008-035-009"
-      ],
-      "source": "πρὸς τὸν",
-      "target": "zu",
-      "kind": "phrase"
-    },
-    {
-      "reference": "LUK.8.35",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-035-009",
         "TOK-SBLGNT-LUK-008-035-010"
       ],
-      "source": "Ἰησοῦν",
-      "target": "Jesus",
-      "kind": "lexical"
+      "source": "πρὸς τὸν Ἰησοῦν",
+      "target": "zu Jesus",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.35",
@@ -5525,7 +5163,7 @@
         "TOK-SBLGNT-LUK-008-035-012"
       ],
       "source": "εὗρον",
-      "target": "si händ … gfunde",
+      "target": "händ … gfunde",
       "kind": "lexical"
     },
     {
@@ -5534,7 +5172,7 @@
         "TOK-SBLGNT-LUK-008-035-013"
       ],
       "source": "καθήμενον",
-      "target": "gsässe",
+      "target": "Er isch … gsässe",
       "kind": "lexical"
     },
     {
@@ -5544,7 +5182,7 @@
         "TOK-SBLGNT-LUK-008-035-015"
       ],
       "source": "τὸν ἄνθρωπον",
-      "target": "de Mänsch",
+      "target": "de Maa",
       "kind": "phrase"
     },
     {
@@ -5553,7 +5191,7 @@
         "TOK-SBLGNT-LUK-008-035-016"
       ],
       "source": "ἀφʼ",
-      "target": "us",
+      "target": "us em",
       "kind": "lexical"
     },
     {
@@ -5581,7 +5219,7 @@
         "TOK-SBLGNT-LUK-008-035-020"
       ],
       "source": "ἐξῆλθεν",
-      "target": "usgfahre sind",
+      "target": "usegfahre sind",
       "kind": "lexical"
     },
     {
@@ -5608,7 +5246,7 @@
         "TOK-SBLGNT-LUK-008-035-023"
       ],
       "source": "σωφρονοῦντα",
-      "target": "vernünftig",
+      "target": "bi Verstand",
       "kind": "lexical"
     },
     {
@@ -5617,7 +5255,7 @@
         "TOK-SBLGNT-LUK-008-035-024"
       ],
       "source": "παρὰ",
-      "target": "zu",
+      "target": "bi",
       "kind": "lexical"
     },
     {
@@ -5646,7 +5284,7 @@
         "TOK-SBLGNT-LUK-008-035-029"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -5655,7 +5293,7 @@
         "TOK-SBLGNT-LUK-008-035-030"
       ],
       "source": "ἐφοβήθησαν",
-      "target": "si händ Angscht überchoo",
+      "target": "händ si Angscht überchoo",
       "kind": "lexical"
     },
     {
@@ -5673,8 +5311,9 @@
         "TOK-SBLGNT-LUK-008-036-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.36",
@@ -5700,7 +5339,7 @@
         "TOK-SBLGNT-LUK-008-036-005"
       ],
       "source": "ἰδόντες",
-      "target": "wo … s gseh händ",
+      "target": "wo s gseh händ",
       "kind": "lexical"
     },
     {
@@ -5728,7 +5367,7 @@
         "TOK-SBLGNT-LUK-008-036-009"
       ],
       "source": "ὁ δαιμονισθείς",
-      "target": "de Bsässnig",
+      "target": "de Bsässne",
       "kind": "phrase"
     },
     {
@@ -5737,7 +5376,7 @@
         "TOK-SBLGNT-LUK-008-037-001"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -5755,27 +5394,19 @@
         "TOK-SBLGNT-LUK-008-037-003"
       ],
       "source": "αὐτὸν",
-      "target": "en",
+      "target": "Jesus",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.37",
       "source_tokens": [
         "TOK-SBLGNT-LUK-008-037-004",
-        "TOK-SBLGNT-LUK-008-037-005"
-      ],
-      "source": "ἅπαν τὸ",
-      "target": "all",
-      "kind": "phrase"
-    },
-    {
-      "reference": "LUK.8.37",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-037-005",
         "TOK-SBLGNT-LUK-008-037-006"
       ],
-      "source": "πλῆθος",
-      "target": "d Lüüt",
-      "kind": "lexical"
+      "source": "ἅπαν τὸ πλῆθος",
+      "target": "alli Lüüt",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.37",
@@ -5784,7 +5415,7 @@
         "TOK-SBLGNT-LUK-008-037-008"
       ],
       "source": "τῆς περιχώρου",
-      "target": "us de Gäged",
+      "target": "us de Umgäbig",
       "kind": "phrase"
     },
     {
@@ -5809,20 +5440,12 @@
     {
       "reference": "LUK.8.37",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-037-012"
-      ],
-      "source": "ἀπʼ",
-      "target": "vo",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.37",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-037-012",
         "TOK-SBLGNT-LUK-008-037-013"
       ],
-      "source": "αὐτῶν",
-      "target": "ine",
-      "kind": "lexical"
+      "source": "ἀπʼ αὐτῶν",
+      "target": "vo ine",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.37",
@@ -5830,8 +5453,9 @@
         "TOK-SBLGNT-LUK-008-037-014"
       ],
       "source": "ὅτι",
-      "target": "dänn",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "d Begründig ghört me au ohni Bindewort"
     },
     {
       "reference": "LUK.8.37",
@@ -5848,7 +5472,7 @@
         "TOK-SBLGNT-LUK-008-037-016"
       ],
       "source": "μεγάλῳ",
-      "target": "grossi",
+      "target": "E grossi",
       "kind": "lexical"
     },
     {
@@ -5857,7 +5481,7 @@
         "TOK-SBLGNT-LUK-008-037-017"
       ],
       "source": "συνείχοντο",
-      "target": "si händ … ghaa",
+      "target": "hät si packt ghaa",
       "kind": "lexical"
     },
     {
@@ -5875,8 +5499,9 @@
         "TOK-SBLGNT-LUK-008-037-019"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.37",
@@ -5893,7 +5518,7 @@
         "TOK-SBLGNT-LUK-008-037-021"
       ],
       "source": "εἰς",
-      "target": "in",
+      "target": "in es",
       "kind": "lexical"
     },
     {
@@ -5902,7 +5527,7 @@
         "TOK-SBLGNT-LUK-008-037-022"
       ],
       "source": "πλοῖον",
-      "target": "es Boot",
+      "target": "Boot",
       "kind": "lexical"
     },
     {
@@ -5911,7 +5536,7 @@
         "TOK-SBLGNT-LUK-008-037-023"
       ],
       "source": "ὑπέστρεψεν",
-      "target": "isch zruggfahre",
+      "target": "zruggfahre",
       "kind": "lexical"
     },
     {
@@ -5929,8 +5554,9 @@
         "TOK-SBLGNT-LUK-008-038-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.38",
@@ -5957,7 +5583,7 @@
         "TOK-SBLGNT-LUK-008-038-006"
       ],
       "source": "ἀφʼ",
-      "target": "us",
+      "target": "us em",
       "kind": "lexical"
     },
     {
@@ -5975,7 +5601,7 @@
         "TOK-SBLGNT-LUK-008-038-008"
       ],
       "source": "ἐξεληλύθει",
-      "target": "usgfahre gsii sind",
+      "target": "usegfahre sind",
       "kind": "lexical"
     },
     {
@@ -5994,26 +5620,18 @@
         "TOK-SBLGNT-LUK-008-038-011"
       ],
       "source": "εἶναι",
-      "target": "öb er … dörf bliibe",
+      "target": "öb er dörf … sii",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.38",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-038-012"
-      ],
-      "source": "σὺν",
-      "target": "bi",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.38",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-038-012",
         "TOK-SBLGNT-LUK-008-038-013"
       ],
-      "source": "αὐτῷ",
-      "target": "ihm",
-      "kind": "lexical"
+      "source": "σὺν αὐτῷ",
+      "target": "bi ihm",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.38",
@@ -6021,7 +5639,7 @@
         "TOK-SBLGNT-LUK-008-038-014"
       ],
       "source": "ἀπέλυσεν",
-      "target": "er hät … hei gschickt",
+      "target": "Jesus hät … furtgschickt",
       "kind": "lexical"
     },
     {
@@ -6048,28 +5666,20 @@
         "TOK-SBLGNT-LUK-008-038-017"
       ],
       "source": "λέγων",
-      "target": "und gseit",
+      "target": "gseit",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.39",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-039-001"
-      ],
-      "source": "Ὑπόστρεφε",
-      "target": "Gang zrugg",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.39",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-039-001",
         "TOK-SBLGNT-LUK-008-039-002",
         "TOK-SBLGNT-LUK-008-039-003",
         "TOK-SBLGNT-LUK-008-039-004",
         "TOK-SBLGNT-LUK-008-039-005"
       ],
-      "source": "εἰς τὸν οἶκόν σου",
-      "target": "hei",
+      "source": "Ὑπόστρεφε εἰς τὸν οἶκόν σου",
+      "target": "Gang hei",
       "kind": "phrase"
     },
     {
@@ -6114,7 +5724,7 @@
         "TOK-SBLGNT-LUK-008-039-010"
       ],
       "source": "ἐποίησεν",
-      "target": "gmacht hät",
+      "target": "taa hät",
       "kind": "lexical"
     },
     {
@@ -6133,7 +5743,7 @@
         "TOK-SBLGNT-LUK-008-039-013"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -6142,26 +5752,18 @@
         "TOK-SBLGNT-LUK-008-039-014"
       ],
       "source": "ἀπῆλθεν",
-      "target": "er isch gange",
+      "target": "isch er gange",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.39",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-039-015"
-      ],
-      "source": "καθʼ",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.39",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-039-015",
         "TOK-SBLGNT-LUK-008-039-016",
         "TOK-SBLGNT-LUK-008-039-017"
       ],
-      "source": "ὅλην τὴν",
-      "target": "de ganze",
+      "source": "καθʼ ὅλην τὴν",
+      "target": "i de ganze",
       "kind": "phrase"
     },
     {
@@ -6179,7 +5781,7 @@
         "TOK-SBLGNT-LUK-008-039-019"
       ],
       "source": "κηρύσσων",
-      "target": "und hät … umeverzellt",
+      "target": "hät … verchündet",
       "kind": "lexical"
     },
     {
@@ -6197,7 +5799,7 @@
         "TOK-SBLGNT-LUK-008-039-021"
       ],
       "source": "ἐποίησεν",
-      "target": "gmacht hät",
+      "target": "taa hät",
       "kind": "lexical"
     },
     {
@@ -6235,8 +5837,9 @@
         "TOK-SBLGNT-LUK-008-040-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.40",
@@ -6301,8 +5904,9 @@
         "TOK-SBLGNT-LUK-008-040-012"
       ],
       "source": "γὰρ",
-      "target": "dänn",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "d Begründig ghört me au ohni Bindewort"
     },
     {
       "reference": "LUK.8.40",
@@ -6310,7 +5914,7 @@
         "TOK-SBLGNT-LUK-008-040-013"
       ],
       "source": "πάντες",
-      "target": "alli",
+      "target": "Alli",
       "kind": "lexical"
     },
     {
@@ -6319,26 +5923,18 @@
         "TOK-SBLGNT-LUK-008-040-015"
       ],
       "source": "αὐτόν",
-      "target": "uf en",
+      "target": "uf ihn",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.41",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-041-001"
-      ],
-      "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.41",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-041-001",
         "TOK-SBLGNT-LUK-008-041-002"
       ],
-      "source": "ἰδοὺ",
-      "target": "lueg",
-      "kind": "lexical"
+      "source": "καὶ ἰδοὺ",
+      "target": "Da",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.41",
@@ -6400,7 +5996,7 @@
         "TOK-SBLGNT-LUK-008-041-009"
       ],
       "source": "οὗτος",
-      "target": "dä",
+      "target": "Er",
       "kind": "lexical"
     },
     {
@@ -6428,7 +6024,7 @@
         "TOK-SBLGNT-LUK-008-041-013"
       ],
       "source": "ὑπῆρχεν",
-      "target": "isch … gsii",
+      "target": "gsii isch",
       "kind": "lexical"
     },
     {
@@ -6437,8 +6033,9 @@
         "TOK-SBLGNT-LUK-008-041-014"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "LUK.8.41",
@@ -6446,7 +6043,7 @@
         "TOK-SBLGNT-LUK-008-041-015"
       ],
       "source": "πεσὼν",
-      "target": "er isch … gfalle",
+      "target": "isch … gfalle",
       "kind": "lexical"
     },
     {
@@ -6502,17 +6099,18 @@
         "TOK-SBLGNT-LUK-008-041-023"
       ],
       "source": "εἰσελθεῖν",
-      "target": "z choo",
+      "target": "er söll … choo",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.41",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-041-024"
+        "TOK-SBLGNT-LUK-008-041-024",
+        "TOK-SBLGNT-LUK-008-041-027"
       ],
-      "source": "εἰς",
-      "target": "i",
-      "kind": "lexical"
+      "source": "εἰς αὐτοῦ",
+      "target": "zuen em",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.41",
@@ -6521,17 +6119,8 @@
         "TOK-SBLGNT-LUK-008-041-026"
       ],
       "source": "τὸν οἶκον",
-      "target": "Huus",
+      "target": "hei",
       "kind": "phrase"
-    },
-    {
-      "reference": "LUK.8.41",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-041-027"
-      ],
-      "source": "αὐτοῦ",
-      "target": "sis",
-      "kind": "lexical"
     },
     {
       "reference": "LUK.8.42",
@@ -6539,7 +6128,7 @@
         "TOK-SBLGNT-LUK-008-042-001"
       ],
       "source": "ὅτι",
-      "target": "dänn",
+      "target": "nämli",
       "kind": "lexical"
     },
     {
@@ -6557,7 +6146,7 @@
         "TOK-SBLGNT-LUK-008-042-003"
       ],
       "source": "μονογενὴς",
-      "target": "en einzigi",
+      "target": "einzigi",
       "kind": "lexical"
     },
     {
@@ -6566,7 +6155,7 @@
         "TOK-SBLGNT-LUK-008-042-004"
       ],
       "source": "ἦν",
-      "target": "hät … ghaa",
+      "target": "isch … gsii",
       "kind": "lexical"
     },
     {
@@ -6575,7 +6164,7 @@
         "TOK-SBLGNT-LUK-008-042-005"
       ],
       "source": "αὐτῷ",
-      "target": "er",
+      "target": "Sini",
       "kind": "lexical"
     },
     {
@@ -6584,26 +6173,18 @@
         "TOK-SBLGNT-LUK-008-042-006"
       ],
       "source": "ὡς",
-      "target": "vo öppe",
+      "target": "öppe",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.42",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-042-007"
-      ],
-      "source": "ἐτῶν",
-      "target": "Jahr",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.42",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-042-007",
         "TOK-SBLGNT-LUK-008-042-008"
       ],
-      "source": "δώδεκα",
-      "target": "zwölf",
-      "kind": "lexical"
+      "source": "ἐτῶν δώδεκα",
+      "target": "zwölfi",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.42",
@@ -6611,8 +6192,9 @@
         "TOK-SBLGNT-LUK-008-042-009"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Punkt widergää"
     },
     {
       "reference": "LUK.8.42",
@@ -6620,7 +6202,7 @@
         "TOK-SBLGNT-LUK-008-042-010"
       ],
       "source": "αὐτὴ",
-      "target": "die",
+      "target": "Si",
       "kind": "lexical"
     },
     {
@@ -6629,17 +6211,19 @@
         "TOK-SBLGNT-LUK-008-042-011"
       ],
       "source": "ἀπέθνῃσκεν",
-      "target": "isch am Sterbe gsii",
+      "target": "isch … im Sterbe gläge",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.42",
       "source_tokens": [
         "TOK-SBLGNT-LUK-008-042-012",
-        "TOK-SBLGNT-LUK-008-042-014"
+        "TOK-SBLGNT-LUK-008-042-014",
+        "TOK-SBLGNT-LUK-008-042-015",
+        "TOK-SBLGNT-LUK-008-042-016"
       ],
-      "source": "Ἐν τῷ",
-      "target": "Won",
+      "source": "Ἐν τῷ ὑπάγειν αὐτὸν",
+      "target": "Uf em Wäg deethii",
       "kind": "phrase"
     },
     {
@@ -6648,26 +6232,9 @@
         "TOK-SBLGNT-LUK-008-042-013"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.42",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-042-015"
-      ],
-      "source": "ὑπάγειν",
-      "target": "gange isch",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.42",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-042-016"
-      ],
-      "source": "αὐτὸν",
-      "target": "er",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.42",
@@ -6694,7 +6261,7 @@
         "TOK-SBLGNT-LUK-008-042-020"
       ],
       "source": "αὐτόν",
-      "target": "en",
+      "target": "Jesus",
       "kind": "lexical"
     },
     {
@@ -6703,7 +6270,7 @@
         "TOK-SBLGNT-LUK-008-043-001"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -6732,7 +6299,7 @@
         "TOK-SBLGNT-LUK-008-043-006"
       ],
       "source": "ἐν ῥύσει αἵματος",
-      "target": "Bluetfluss",
+      "target": "Bluetige",
       "kind": "phrase"
     },
     {
@@ -6741,26 +6308,18 @@
         "TOK-SBLGNT-LUK-008-043-007"
       ],
       "source": "ἀπὸ",
-      "target": "sit",
+      "target": "scho",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.43",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-043-008"
-      ],
-      "source": "ἐτῶν",
-      "target": "Jahr",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.43",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-043-008",
         "TOK-SBLGNT-LUK-008-043-009"
       ],
-      "source": "δώδεκα",
-      "target": "zwölf",
-      "kind": "lexical"
+      "source": "ἐτῶν δώδεκα",
+      "target": "zwölf Jahr",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.43",
@@ -6768,7 +6327,7 @@
         "TOK-SBLGNT-LUK-008-043-010"
       ],
       "source": "ἥτις",
-      "target": "si hät",
+      "target": "Si",
       "kind": "lexical"
     },
     {
@@ -6777,7 +6336,7 @@
         "TOK-SBLGNT-LUK-008-043-011"
       ],
       "source": "ἰατροῖς",
-      "target": "für Dökter",
+      "target": "für Ärzt",
       "kind": "lexical"
     },
     {
@@ -6786,18 +6345,26 @@
         "TOK-SBLGNT-LUK-008-043-012"
       ],
       "source": "προσαναλώσασα",
-      "target": "usgää",
+      "target": "hät … usgää",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.43",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-043-013",
+        "TOK-SBLGNT-LUK-008-043-013"
+      ],
+      "source": "ὅλον",
+      "target": "ganze",
+      "kind": "lexical"
+    },
+    {
+      "reference": "LUK.8.43",
+      "source_tokens": [
         "TOK-SBLGNT-LUK-008-043-014"
       ],
-      "source": "ὅλον τὸν",
-      "target": "ires ganze",
-      "kind": "phrase"
+      "source": "τὸν",
+      "target": "ires",
+      "kind": "lexical"
     },
     {
       "reference": "LUK.8.43",
@@ -6811,12 +6378,13 @@
     {
       "reference": "LUK.8.43",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-043-016"
+        "TOK-SBLGNT-LUK-008-043-016",
+        "TOK-SBLGNT-LUK-008-043-018",
+        "TOK-SBLGNT-LUK-008-043-019"
       ],
-      "source": "οὐκ",
-      "target": null,
-      "kind": "untranslated",
-      "note": "οὐκ vor οὐδενός: doppleti Verneinig, nume eimal usdruckt"
+      "source": "οὐκ ἀπʼ οὐδενὸς",
+      "target": "keine",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.43",
@@ -6824,26 +6392,16 @@
         "TOK-SBLGNT-LUK-008-043-017"
       ],
       "source": "ἴσχυσεν",
-      "target": "hät si … chöne",
+      "target": "hät si chöne",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.43",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-043-018",
         "TOK-SBLGNT-LUK-008-043-020"
       ],
-      "source": "ἀπʼ θεραπευθῆναι",
+      "source": "θεραπευθῆναι",
       "target": "heile",
-      "kind": "phrase"
-    },
-    {
-      "reference": "LUK.8.43",
-      "source_tokens": [
-        "TOK-SBLGNT-LUK-008-043-019"
-      ],
-      "source": "οὐδενὸς",
-      "target": "keine",
       "kind": "lexical"
     },
     {
@@ -6852,7 +6410,7 @@
         "TOK-SBLGNT-LUK-008-044-001"
       ],
       "source": "προσελθοῦσα",
-      "target": "isch … anegange",
+      "target": "zu Jesus choo",
       "kind": "lexical"
     },
     {
@@ -6887,19 +6445,19 @@
       "reference": "LUK.8.44",
       "source_tokens": [
         "TOK-SBLGNT-LUK-008-044-006",
-        "TOK-SBLGNT-LUK-008-044-007"
+        "TOK-SBLGNT-LUK-008-044-008"
       ],
-      "source": "τοῦ ἱματίου",
-      "target": "Mantel",
+      "source": "τοῦ αὐτοῦ",
+      "target": "vo sim",
       "kind": "phrase"
     },
     {
       "reference": "LUK.8.44",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-044-008"
+        "TOK-SBLGNT-LUK-008-044-007"
       ],
-      "source": "αὐτοῦ",
-      "target": "vo sim",
+      "source": "ἱματίου",
+      "target": "Mantel",
       "kind": "lexical"
     },
     {
@@ -6938,7 +6496,7 @@
         "TOK-SBLGNT-LUK-008-044-015"
       ],
       "source": "ἡ ῥύσις τοῦ αἵματος",
-      "target": "Bluetfluss",
+      "target": "d Bluetig",
       "kind": "phrase"
     },
     {
@@ -6947,8 +6505,9 @@
         "TOK-SBLGNT-LUK-008-044-016"
       ],
       "source": "αὐτῆς",
-      "target": "ire",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "ghört me scho us em Zämehang"
     },
     {
       "reference": "LUK.8.45",
@@ -6956,7 +6515,7 @@
         "TOK-SBLGNT-LUK-008-045-001"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -6965,7 +6524,7 @@
         "TOK-SBLGNT-LUK-008-045-002"
       ],
       "source": "εἶπεν",
-      "target": "hät gseit",
+      "target": "hät … gseit",
       "kind": "lexical"
     },
     {
@@ -6981,20 +6540,12 @@
     {
       "reference": "LUK.8.45",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-045-005"
-      ],
-      "source": "Τίς",
-      "target": "Wär",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.45",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-045-005",
         "TOK-SBLGNT-LUK-008-045-006"
       ],
-      "source": "ὁ",
-      "target": "isch es gsii, wo",
-      "kind": "lexical"
+      "source": "Τίς ὁ",
+      "target": "Wär",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.45",
@@ -7002,7 +6553,7 @@
         "TOK-SBLGNT-LUK-008-045-007"
       ],
       "source": "ἁψάμενός",
-      "target": "aagrüert hät",
+      "target": "hät … aagrüert",
       "kind": "lexical"
     },
     {
@@ -7020,7 +6571,7 @@
         "TOK-SBLGNT-LUK-008-045-009"
       ],
       "source": "ἀρνουμένων",
-      "target": "Wo … s abgstritte händ",
+      "target": "händ s abgstritte",
       "kind": "lexical"
     },
     {
@@ -7029,7 +6580,7 @@
         "TOK-SBLGNT-LUK-008-045-010"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "und",
       "kind": "lexical"
     },
     {
@@ -7038,7 +6589,7 @@
         "TOK-SBLGNT-LUK-008-045-011"
       ],
       "source": "πάντων",
-      "target": "alli",
+      "target": "Alli",
       "kind": "lexical"
     },
     {
@@ -7047,7 +6598,7 @@
         "TOK-SBLGNT-LUK-008-045-012"
       ],
       "source": "εἶπεν",
-      "target": "hät … gseit",
+      "target": "hät gseit",
       "kind": "lexical"
     },
     {
@@ -7085,7 +6636,7 @@
         "TOK-SBLGNT-LUK-008-045-018"
       ],
       "source": "συνέχουσίν",
-      "target": "drängled sich",
+      "target": "dränged sich um",
       "kind": "lexical"
     },
     {
@@ -7094,7 +6645,7 @@
         "TOK-SBLGNT-LUK-008-045-019"
       ],
       "source": "σε",
-      "target": "um dich",
+      "target": "dich",
       "kind": "lexical"
     },
     {
@@ -7131,7 +6682,7 @@
         "TOK-SBLGNT-LUK-008-046-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -7140,7 +6691,7 @@
         "TOK-SBLGNT-LUK-008-046-004"
       ],
       "source": "εἶπεν",
-      "target": "hät … gseit",
+      "target": "hät gseit",
       "kind": "lexical"
     },
     {
@@ -7176,7 +6727,7 @@
         "TOK-SBLGNT-LUK-008-046-008"
       ],
       "source": "ἐγὼ",
-      "target": "ich",
+      "target": "Ich",
       "kind": "lexical"
     },
     {
@@ -7185,8 +6736,9 @@
         "TOK-SBLGNT-LUK-008-046-009"
       ],
       "source": "γὰρ",
-      "target": "nämli",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "d Begründig ghört me au ohni Bindewort"
     },
     {
       "reference": "LUK.8.46",
@@ -7194,7 +6746,7 @@
         "TOK-SBLGNT-LUK-008-046-010"
       ],
       "source": "ἔγνων",
-      "target": "han … gmerkt",
+      "target": "han gmerkt",
       "kind": "lexical"
     },
     {
@@ -7218,20 +6770,12 @@
     {
       "reference": "LUK.8.46",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-046-013"
-      ],
-      "source": "ἀπʼ",
-      "target": "vo",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.46",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-046-013",
         "TOK-SBLGNT-LUK-008-046-014"
       ],
-      "source": "ἐμοῦ",
-      "target": "mir",
-      "kind": "lexical"
+      "source": "ἀπʼ ἐμοῦ",
+      "target": "vo mir",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.47",
@@ -7239,7 +6783,7 @@
         "TOK-SBLGNT-LUK-008-047-001"
       ],
       "source": "ἰδοῦσα",
-      "target": "Wo … gseh hät",
+      "target": "gseh hät",
       "kind": "lexical"
     },
     {
@@ -7248,8 +6792,9 @@
         "TOK-SBLGNT-LUK-008-047-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.47",
@@ -7285,7 +6830,7 @@
         "TOK-SBLGNT-LUK-008-047-007"
       ],
       "source": "ἔλαθεν",
-      "target": "si … unbemerkt bliibt",
+      "target": "si … unbemerkt blibe isch",
       "kind": "lexical"
     },
     {
@@ -7294,7 +6839,7 @@
         "TOK-SBLGNT-LUK-008-047-008"
       ],
       "source": "τρέμουσα",
-      "target": "zitterig",
+      "target": "zitternd",
       "kind": "lexical"
     },
     {
@@ -7321,7 +6866,7 @@
         "TOK-SBLGNT-LUK-008-047-011"
       ],
       "source": "προσπεσοῦσα",
-      "target": "isch … uf d Chnü gfalle",
+      "target": "hät sich … nidergworfe",
       "kind": "lexical"
     },
     {
@@ -7350,7 +6895,7 @@
         "TOK-SBLGNT-LUK-008-047-016"
       ],
       "source": "ἥψατο",
-      "target": "si … aagrüert hät",
+      "target": "aagrüert hät",
       "kind": "lexical"
     },
     {
@@ -7368,7 +6913,7 @@
         "TOK-SBLGNT-LUK-008-047-018"
       ],
       "source": "ἀπήγγειλεν",
-      "target": "hät … verzellt",
+      "target": "hät si … verzellt",
       "kind": "lexical"
     },
     {
@@ -7377,7 +6922,7 @@
         "TOK-SBLGNT-LUK-008-047-019"
       ],
       "source": "ἐνώπιον",
-      "target": "vor",
+      "target": "Vor",
       "kind": "lexical"
     },
     {
@@ -7423,7 +6968,7 @@
         "TOK-SBLGNT-LUK-008-047-025"
       ],
       "source": "ἰάθη",
-      "target": "si … gsund worde isch",
+      "target": "gsund worde isch",
       "kind": "lexical"
     },
     {
@@ -7450,8 +6995,9 @@
         "TOK-SBLGNT-LUK-008-048-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.48",
@@ -7468,7 +7014,7 @@
         "TOK-SBLGNT-LUK-008-048-004"
       ],
       "source": "αὐτῇ",
-      "target": "zu ire",
+      "target": "zuen ere",
       "kind": "lexical"
     },
     {
@@ -7523,26 +7069,18 @@
         "TOK-SBLGNT-LUK-008-048-011"
       ],
       "source": "πορεύου",
-      "target": "gang",
+      "target": "Gang",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.48",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-048-012"
-      ],
-      "source": "εἰς",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.48",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-048-012",
         "TOK-SBLGNT-LUK-008-048-013"
       ],
-      "source": "εἰρήνην",
-      "target": "Fride",
-      "kind": "lexical"
+      "source": "εἰς εἰρήνην",
+      "target": "im Fride",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.49",
@@ -7559,7 +7097,7 @@
         "TOK-SBLGNT-LUK-008-049-002"
       ],
       "source": "αὐτοῦ",
-      "target": "Won er",
+      "target": "Er",
       "kind": "lexical"
     },
     {
@@ -7568,7 +7106,7 @@
         "TOK-SBLGNT-LUK-008-049-003"
       ],
       "source": "λαλοῦντος",
-      "target": "gredt hät",
+      "target": "hät … gredt",
       "kind": "lexical"
     },
     {
@@ -7577,7 +7115,7 @@
         "TOK-SBLGNT-LUK-008-049-004"
       ],
       "source": "ἔρχεταί",
-      "target": "chunnt",
+      "target": "isch … choo",
       "kind": "lexical"
     },
     {
@@ -7614,7 +7152,7 @@
         "TOK-SBLGNT-LUK-008-049-009"
       ],
       "source": "λέγων",
-      "target": "und seit",
+      "target": "hät gseit",
       "kind": "lexical"
     },
     {
@@ -7625,7 +7163,7 @@
       "source": "ὅτι",
       "target": null,
       "kind": "untranslated",
-      "note": "ὅτι leitet di direkt Red ii"
+      "note": "als Doppelpunkt widergää"
     },
     {
       "reference": "LUK.8.49",
@@ -7670,7 +7208,7 @@
         "TOK-SBLGNT-LUK-008-049-016"
       ],
       "source": "σκύλλε",
-      "target": "plag",
+      "target": "Bemüeh",
       "kind": "lexical"
     },
     {
@@ -7699,8 +7237,9 @@
         "TOK-SBLGNT-LUK-008-050-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.50",
@@ -7708,7 +7247,7 @@
         "TOK-SBLGNT-LUK-008-050-004"
       ],
       "source": "ἀκούσας",
-      "target": "hät s … ghört",
+      "target": "hät das ghört",
       "kind": "lexical"
     },
     {
@@ -7717,7 +7256,7 @@
         "TOK-SBLGNT-LUK-008-050-005"
       ],
       "source": "ἀπεκρίθη",
-      "target": "hät … gantwortet",
+      "target": "hät … gseit",
       "kind": "lexical"
     },
     {
@@ -7726,7 +7265,7 @@
         "TOK-SBLGNT-LUK-008-050-006"
       ],
       "source": "αὐτῷ",
-      "target": "ihm",
+      "target": "zum Vatter",
       "kind": "lexical"
     },
     {
@@ -7771,7 +7310,7 @@
         "TOK-SBLGNT-LUK-008-050-011"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "dänn",
       "kind": "lexical"
     },
     {
@@ -7780,7 +7319,7 @@
         "TOK-SBLGNT-LUK-008-050-012"
       ],
       "source": "σωθήσεται",
-      "target": "si wird grettet",
+      "target": "wird si grettet",
       "kind": "lexical"
     },
     {
@@ -7798,27 +7337,20 @@
         "TOK-SBLGNT-LUK-008-051-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.51",
       "source_tokens": [
         "TOK-SBLGNT-LUK-008-051-003",
-        "TOK-SBLGNT-LUK-008-051-004"
-      ],
-      "source": "εἰς τὴν",
-      "target": "zum",
-      "kind": "phrase"
-    },
-    {
-      "reference": "LUK.8.51",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-051-004",
         "TOK-SBLGNT-LUK-008-051-005"
       ],
-      "source": "οἰκίαν",
-      "target": "Huus",
-      "kind": "lexical"
+      "source": "εἰς τὴν οἰκίαν",
+      "target": "zum Huus",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.51",
@@ -7836,7 +7368,7 @@
         "TOK-SBLGNT-LUK-008-051-007"
       ],
       "source": "ἀφῆκεν",
-      "target": "hät er … laa",
+      "target": "hät er … glaa",
       "kind": "lexical"
     },
     {
@@ -7845,7 +7377,7 @@
         "TOK-SBLGNT-LUK-008-051-008"
       ],
       "source": "εἰσελθεῖν",
-      "target": "ine gaa",
+      "target": "ine",
       "kind": "lexical"
     },
     {
@@ -7873,7 +7405,7 @@
         "TOK-SBLGNT-LUK-008-051-013"
       ],
       "source": "εἰ μὴ",
-      "target": "usser",
+      "target": "nur",
       "kind": "phrase"
     },
     {
@@ -7891,8 +7423,9 @@
         "TOK-SBLGNT-LUK-008-051-015"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als Komma widergää"
     },
     {
       "reference": "LUK.8.51",
@@ -7927,7 +7460,7 @@
         "TOK-SBLGNT-LUK-008-051-019"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "dezue",
       "kind": "lexical"
     },
     {
@@ -7975,7 +7508,7 @@
         "TOK-SBLGNT-LUK-008-052-001"
       ],
       "source": "ἔκλαιον",
-      "target": "händ … brüelet",
+      "target": "händ … briegget",
       "kind": "lexical"
     },
     {
@@ -7984,8 +7517,9 @@
         "TOK-SBLGNT-LUK-008-052-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über"
     },
     {
       "reference": "LUK.8.52",
@@ -8011,7 +7545,7 @@
         "TOK-SBLGNT-LUK-008-052-005"
       ],
       "source": "ἐκόπτοντο",
-      "target": "händ … chlagt",
+      "target": "gchlagt",
       "kind": "lexical"
     },
     {
@@ -8029,7 +7563,7 @@
         "TOK-SBLGNT-LUK-008-052-007"
       ],
       "source": "ὁ",
-      "target": "Er",
+      "target": "Jesus",
       "kind": "lexical"
     },
     {
@@ -8038,7 +7572,7 @@
         "TOK-SBLGNT-LUK-008-052-008"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -8047,7 +7581,7 @@
         "TOK-SBLGNT-LUK-008-052-009"
       ],
       "source": "εἶπεν",
-      "target": "hät … gseit",
+      "target": "hät gseit",
       "kind": "lexical"
     },
     {
@@ -8065,7 +7599,7 @@
         "TOK-SBLGNT-LUK-008-052-011"
       ],
       "source": "κλαίετε",
-      "target": "Brüeled",
+      "target": "Briegged",
       "kind": "lexical"
     },
     {
@@ -8083,8 +7617,9 @@
         "TOK-SBLGNT-LUK-008-052-013"
       ],
       "source": "γὰρ",
-      "target": "nämli",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "d Begründig ghört me au ohni Bindewort"
     },
     {
       "reference": "LUK.8.52",
@@ -8092,7 +7627,7 @@
         "TOK-SBLGNT-LUK-008-052-014"
       ],
       "source": "ἀπέθανεν",
-      "target": "Si isch … gstorbe",
+      "target": "Si … isch … gstorbe",
       "kind": "lexical"
     },
     {
@@ -8101,7 +7636,7 @@
         "TOK-SBLGNT-LUK-008-052-015"
       ],
       "source": "ἀλλὰ",
-      "target": "si",
+      "target": "sondern",
       "kind": "lexical"
     },
     {
@@ -8110,7 +7645,7 @@
         "TOK-SBLGNT-LUK-008-052-016"
       ],
       "source": "καθεύδει",
-      "target": "schlaft",
+      "target": "si schlaft",
       "kind": "lexical"
     },
     {
@@ -8119,7 +7654,7 @@
         "TOK-SBLGNT-LUK-008-053-001"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -8128,7 +7663,7 @@
         "TOK-SBLGNT-LUK-008-053-002"
       ],
       "source": "κατεγέλων",
-      "target": "si händ … usglachet",
+      "target": "händ si … usglachet",
       "kind": "lexical"
     },
     {
@@ -8173,7 +7708,7 @@
         "TOK-SBLGNT-LUK-008-054-001"
       ],
       "source": "αὐτὸς",
-      "target": "Er",
+      "target": "er",
       "kind": "lexical"
     },
     {
@@ -8182,7 +7717,7 @@
         "TOK-SBLGNT-LUK-008-054-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -8201,7 +7736,7 @@
         "TOK-SBLGNT-LUK-008-054-005"
       ],
       "source": "τῆς χειρὸς",
-      "target": "Hand",
+      "target": "a de Hand",
       "kind": "phrase"
     },
     {
@@ -8210,27 +7745,18 @@
         "TOK-SBLGNT-LUK-008-054-006"
       ],
       "source": "αὐτῆς",
-      "target": "iri",
+      "target": "si",
       "kind": "lexical"
     },
     {
       "reference": "LUK.8.54",
       "source_tokens": [
-        "TOK-SBLGNT-LUK-008-054-007"
-      ],
-      "source": "ἐφώνησεν",
-      "target": "und grüeft",
-      "kind": "lexical"
-    },
-    {
-      "reference": "LUK.8.54",
-      "source_tokens": [
+        "TOK-SBLGNT-LUK-008-054-007",
         "TOK-SBLGNT-LUK-008-054-008"
       ],
-      "source": "λέγων",
-      "target": null,
-      "kind": "untranslated",
-      "note": "λέγων leitet di direkt Red ii"
+      "source": "ἐφώνησεν λέγων",
+      "target": "grüeft",
+      "kind": "phrase"
     },
     {
       "reference": "LUK.8.54",
@@ -8257,7 +7783,7 @@
         "TOK-SBLGNT-LUK-008-055-001"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -8266,7 +7792,7 @@
         "TOK-SBLGNT-LUK-008-055-002"
       ],
       "source": "ἐπέστρεψεν",
-      "target": "isch zruggchoo",
+      "target": "isch … zruggchoo",
       "kind": "lexical"
     },
     {
@@ -8321,7 +7847,7 @@
         "TOK-SBLGNT-LUK-008-055-009"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -8339,7 +7865,7 @@
         "TOK-SBLGNT-LUK-008-055-011"
       ],
       "source": "αὐτῇ",
-      "target": "ire",
+      "target": "ere",
       "kind": "lexical"
     },
     {
@@ -8357,7 +7883,7 @@
         "TOK-SBLGNT-LUK-008-055-013"
       ],
       "source": "φαγεῖν",
-      "target": "z ässe",
+      "target": "öppis z ässe",
       "kind": "lexical"
     },
     {
@@ -8366,8 +7892,9 @@
         "TOK-SBLGNT-LUK-008-056-001"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "LUK.8.56",
@@ -8375,7 +7902,7 @@
         "TOK-SBLGNT-LUK-008-056-002"
       ],
       "source": "ἐξέστησαν",
-      "target": "sind ganz usser sich gsii",
+      "target": "sind usser sich gsii",
       "kind": "lexical"
     },
     {
@@ -8394,7 +7921,7 @@
         "TOK-SBLGNT-LUK-008-056-005"
       ],
       "source": "αὐτῆς",
-      "target": "iri",
+      "target": "Iri",
       "kind": "lexical"
     },
     {
@@ -8403,7 +7930,7 @@
         "TOK-SBLGNT-LUK-008-056-006"
       ],
       "source": "ὁ",
-      "target": "Er",
+      "target": "er",
       "kind": "lexical"
     },
     {
@@ -8412,7 +7939,7 @@
         "TOK-SBLGNT-LUK-008-056-007"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -8421,7 +7948,7 @@
         "TOK-SBLGNT-LUK-008-056-008"
       ],
       "source": "παρήγγειλεν",
-      "target": "hät … iigschärft",
+      "target": "hät … befohle",
       "kind": "lexical"
     },
     {
@@ -8448,7 +7975,7 @@
         "TOK-SBLGNT-LUK-008-056-011"
       ],
       "source": "εἰπεῖν",
-      "target": "z säge",
+      "target": "si söled … säge",
       "kind": "lexical"
     },
     {
@@ -8463,10 +7990,17 @@
     }
   ],
   "version": {
-    "date": "2027-01-01",
-    "process": null,
-    "sources": null,
-    "change_de": "Züritüütsch angeglichen: sieben Formen nach Entscheid Andi Neck 2027-01-01 (in öis, nonig, Liib, dunkel, säg ich, suscht, dörfsch)"
+    "date": "2027-01-02",
+    "process": [
+      "PROC-MUNDART@3.1"
+    ],
+    "sources": [
+      "SRC-CNTR-TRANSCRIPTIONS",
+      "SRC-MACULA-GREEK",
+      "SRC-SBLGNT-2010",
+      "SRC-SBLGNT-APPARATUS"
+    ],
+    "change_de": "Neu gefasst nach «Lesefluss zuerst» und «Klar oder gedeutet» (docs/ZUERITUEUETSCH.md, Entscheide Andi Neck 2027-01-01 und 2027-01-02), direkt aus dem griechischen Text, gegengelesen durch eine weitere Instanz"
   },
   "revision_log": [
     {

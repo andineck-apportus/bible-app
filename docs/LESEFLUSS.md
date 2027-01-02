@@ -265,7 +265,7 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     Unterbrechen fremde Wörter einen Ausdruck, steht er beim längsten Stück, bei den übrigen blasser mit «…». Keine Linien, Haken oder Rahmen.
     **72d. Ein hebräisches Wort zeigt alle seine Teile** («Im Anfang», «und (Objekt)»), in der Folge der Übersetzung.
     **72e. Nicht nur Farbe:** Klammern, Schrägschrift, «…» und der Abstand tragen die Unterscheidung; für Vorleseprogramme steht «ohne eigenes Wort, sonst meistens» bzw. «gehört zu» dabei.
-    Ist für einen Vers keine Wortzuordnung erfasst ([[LUK.11.1]]), sagt das die Zeile über den Wörtern.
+    Seit v1.97 ist für jeden Vers der Bibel eine Wortzuordnung erfasst, zuletzt für [[LUK.11.1]]. Fehlt sie bei einem neuen Text, sagt das die Zeile über den Wörtern.
 
 ## Inhalte zu Menschen, Orten und Zeit
 
