@@ -408,4 +408,11 @@ mh16 = lambda note: B.mundart_im_hochdeutschen("MAT 1 de", {"entscheide": [{"v":
 assert len(mh16("ἰδού «siehe» (Mundart «lueg»).")) == 1 and len(mh16("einheitlich «da», in der Mundart meist «dänn»")) == 1
 assert not mh16("ἰδού «siehe»; in der Mundart anders gelöst. Ebenso «da».")
 
+# 17. --begriffe: Eine Zuordnung, die in einer grösseren aufgegangen ist (Mk 3,29 in 3,22–30), bricht nicht ab und zählt nicht doppelt
+import contextlib, io
+aus17 = io.StringIO()
+with contextlib.redirect_stdout(aus17):
+    B.begriffe("MRK", {"begriffe": [{"wort": "βλασφημέω", "de": "(keine Wiedergabe)", "gsw": ""}]}, ohne_mundart=True)
+assert aus17.getvalue().count("3.29") == 1 and "2.7" in aus17.getvalue(), aus17.getvalue()
+
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")

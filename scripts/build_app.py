@@ -282,6 +282,7 @@ for f in schriften:   # auch die Schrift trägt ihre Fassung in der Adresse
 speicher = f"level{FORMAT}-"
 daten = {"v": versionen, "speicher": speicher, "sprachen": SPRACHEN, "pfade": pfade(), "nav": d["nav"], "videos": lies("app/lesefluss/videos.json"),
          "bp": {k: v for k, v in lies("app/lesefluss/bibleproject.json").items() if k != "source"}}
+stil = re.sub(r"/\*.*?\*/", "", stil, flags=re.S)   # Kommentare bleiben im Quelltext: Leser laden sie nicht mit (Grenze der ersten Ansicht, docs/PAKETE.md)
 seite = (QUELLE / "template.html").read_text(encoding="utf-8")
 for marke, inhalt in (("/*__STIL__*/", stil),
                       ("/*__SKRIPT__*/", "".join((QUELLE / f).read_text(encoding="utf-8") for f in ("welt.js", "wege.js", "offline.js", "seite.js"))),

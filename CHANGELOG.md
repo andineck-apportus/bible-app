@@ -2,6 +2,23 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.93 — 2027-01-02 — Markus auf Züritüütsch neu gefasst
+
+- **Das ganze Markusevangelium** ist auf Züritüütsch nach «Lesefluss zuerst» und «Klar oder gedeutet» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4) direkt aus dem griechischen Text neu entstanden: 667 von 673 Versen lauten anders. Der hochdeutsche Lesetext ist Zeichen für Zeichen gleich geblieben.
+
+| Stelle | vorher | jetzt |
+|---|---|---|
+| [[MRK.3.21]] | … si händ nämli gseit: «Er isch nüme bi Troscht.» | … Si händ nämli gseit: «Er isch vo Sinne.» |
+| [[MRK.5.34]] | … Tochter, din Glaube hät dich grettet; gang in Fride und bis gheilt vo dinere Plag! | … Tochter, din Glaube hät dich grettet. Gang im Fride und bis gsund, frei vo dinere Plag! |
+| [[MRK.15.34]] | Und i de nüünte Stund hät Jesus mit luuter Stimm grüeft: … für was häsch du mich verlaa? | Und am drü hät Jesus luut gschroue: … wieso häsch du mich verlaa? |
+
+- **Nachgeführt** sind 593 von 1032 Erklärtexten zu Markus: Zusammenfassungen, Kernaussagen, Befunde, Deutungen, Hintergründe und Fragen zum Weiterdenken. Dazu Zitate aus Markus in 14 Texten zu Matthäus und Johannes, bei einem Ort und in zwei Anmerkungen zu Sacharja und Maleachi.
+- **Ergänzt im Hochdeutschen,** ohne Änderung am Text: die Wortzuordnung in [[MRK.3.20-MRK.3.21]] und [[MRK.3.31-MRK.3.35]] und die befolgten Lesarten in Kapitel 3 und 7.
+- **Im Hochdeutschen aufgefallen:** Einige Zusammenfassungen und Erklärtexte zu Markus weichen vom Lesetext ab. Sie sind nicht geändert und stehen mit Fundstelle in der [Roadmap](docs/STATUS-UND-ROADMAP.md).
+- **Ladegrösse:** Die App lädt die Kommentare aus ihrem Stil nicht mehr mit (2,9 kB weniger); die erste Ansicht von Markus 4 bleibt damit unter der Grenze von 375 kB ([PAKETE.md](docs/PAKETE.md)).
+- **Werkzeuge:** Markus liegt in `scripts/authoring/texte_daten/MRK/`. `buch_text.py MRK --begriffe` bricht nicht mehr ab, wenn eine frühere Zuordnung in einer grösseren aufgegangen ist.
+- **Geprüft:** Text und Erklärtexte hat je eine weitere Instanz gegengelesen; zwei Instanzen haben [[MRK.5.25-MRK.5.34]] blind mit der alten Fassung verglichen und die neue vorgezogen. Muttersprachlich und fachlich ist nichts geprüft.
+
 ## v1.92 — 2027-01-02 — Klar oder gedeutet: im Zweifel nahe am Urtext
 
 - **Neue Grundregel für die Mundart** (Entscheid Andi Neck 2027-01-02, `PROC-MUNDART@3.1`, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4): Ist der Sinn sicher, steht der heutige Ausdruck. Wird es eine Deutung, bleibt der Text nahe am Urtext, und die Deutungen stehen beim Vers. Alle 233 als deutend bezeichneten Entscheide der acht neu gefassten Bücher sind daraufhin mit dem Hochdeutschen verglichen; vier Verse gingen zurück zum Wortlaut, dazu eine falsche Form:

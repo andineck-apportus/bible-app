@@ -80,6 +80,8 @@ Mehr braucht es nicht: Hat eine Sprache erst einzelne Bücher, zeigt die App nur
 
 **Nachgemessen am 31.12.2026** (30 221 von 31 102 Versen): Verzeichnis der Sprache 161 kB, Startseite 157 kB, erste Ansicht Markus 4 361 kB. Das Verzeichnis wächst mit jedem übersetzten Buch; für die ganze Bibel sind rund 367 kB zu erwarten. Die Grenze in `scripts/test_app.cjs` (Teil `laden`) liegt darum seit v1.66 bei 375 statt 360 kB. Kleiner würde die erste Ansicht, wenn die Buchzusammenfassungen (gepackt rund 40 kB) erst auf der Buchseite geladen würden.
 
+**Nachgemessen am 2.1.2027** (ganze Bibel): Markus 4 auf Züritüütsch lag nach der Neufassung bei 375,1 kB, weil dort mehr Anmerkungen beim Vers stehen. Der Bau lässt darum die Kommentare aus `stil.css` weg (2,9 kB); jetzt sind es rund 372 kB, die Grenze bleibt bei 375. Viel Platz ist das nicht: Als Nächstes kämen die Buchzusammenfassungen oder die Kommentare im Programm (28 kB ungepackt).
+
 Ohne Schriften (einmalig bis 250 kB). Hochgerechnet nach Versen (4215 von 31 102) bzw. Kapiteln (112 von 1189). Eine ganze Sprache offline wären rund 1,5 MB Lesetext, 11 MB Kontext und 12 MB Urtext.
 
 ## Grenzen
