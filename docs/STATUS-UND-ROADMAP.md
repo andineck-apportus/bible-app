@@ -47,38 +47,22 @@ Matthäus ist auf Züritüütsch ganz neu gefasst (v1.91), samt Zusammenfassunge
 - **Zitate aus Lukas in den Erklärtexten zu Matthäus** nach dessen Neufassung nachführen (`python3 scripts/zitate.py LUK`), unter anderem [[LUK.7.35]], [[LUK.11.20]] und [[LUK.16.16]]. Die Zitate aus Markus sind nachgeführt (v1.93).
 
 ### Aus der Neufassung von Markus (2027-01-02)
-Markus ist auf Züritüütsch ganz neu gefasst (v1.93), samt Zusammenfassungen und Erklärtexten; muttersprachlich und fachlich nicht geprüft. Beim Übersetzen und Gegenlesen sind Formen aufgefallen, für die es noch keine Regel gibt. Im Text stehen die vorläufigen Formen; entscheidet Andi Neck anders, betrifft es meist auch Matthäus.
+Markus ist auf Züritüütsch ganz neu gefasst (v1.93), samt Zusammenfassungen und Erklärtexten; muttersprachlich und fachlich nicht geprüft. Beim Übersetzen und Gegenlesen sind Formen aufgefallen, für die es noch keine Regel gibt. Fünf davon sind entschieden (Andi Neck 2027-01-02, [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Nr. 30 bis 34). Bei den übrigen stehen im Text die vorläufigen Formen; entscheidet Andi Neck anders, betrifft es meist auch Matthäus.
 
 | Stelle | Jetzt | Vorschlag oder Frage |
 |---|---|---|
-| [[MRK.10.40]], [[MAT.20.23]] | «das chan ich nöd vergää» | klingt nach «Sünden vergeben»; «das chan nöd ich bestimme» |
 | [[MRK.1.44]], [[MAT.8.4]] | «als Züügnis für si» | offen lassen wie [[MRK.6.11]] («Das söll ine es Züügnis sii») |
-| [[MRK.2.2]], [[MRK.4.33]] | «s Wort gseit» | «s Wort wiitergää» |
-| [[MRK.11.24]] | «um was ir bätted und bitted» | [[MAT.21.22]] hat «im Gebät bitted»; gemeinsam lösen |
-| [[MRK.14.21]], [[MAT.26.24]] | «wo dur ihn de Mänschesohn usgliferet wird» | «wo de Mänschesohn dur ihn usgliferet wird» |
-| [[MRK.6.6]], [[MRK.15.5]], [[MRK.15.44]] | «hät sich gwunderet» | «sich wundere» bei Befremden, sonst «stuune» |
 | [[MRK.1.10]] | «verriisst» | Grundform «verriisse», Mittelwort «verrisse» |
 | ganzes Buch | «aagluegt», «ghürate», «underenand», «de Gsalbti», «Vertraue», «känned» | als Regel festlegen; in Matthäus und im übrigen Bestand gemischt |
 
 - **Im hochdeutschen Lesetext nur aufgefallen, nichts geändert:** [[MRK.6.51]] hat «fassungslos», wo sonst das Leitwort «ausser sich» steht; «Tyros» (Markus, [[MAT.15.21]]) steht neben «Tyrus» ([[MAT.11.21]]).
-- **Hochdeutsche Zusammenfassungen und Erklärtexte, die vom Lesetext abweichen,** je von zwei Instanzen am Text bestätigt, noch nicht berichtigt. `CORE-…` meint die Kernaussage oder die Zusammenfassung dieser Stelle. Wo in der letzten Spalte «gleich» steht, muss die Mundart mitgehen:
-
-| Datensatz | Steht da | Im Text | Mundart |
-|---|---|---|---|
-| `CORE-MRK-001-040-045` | der Zorn fehlt | «von Zorn ergriffen» ([[MRK.1.41]]) | gleich |
-| `CORE-MRK-003-020-021`, `CORE-MRK-003-031-035` | «die Menge bedrängt Jesus», «die Menge sagt» | sie kommt zusammen ([[MRK.3.20]]); «sie sagen zu ihm», offen wer ([[MRK.3.32]]) | folgt dem Text |
-| `REFL-MRK-0082` | die Jünger wollen die Menge wegschicken | Jesus soll es tun ([[MRK.6.36]]) | gleich |
-| `CORE-MRK-008-014-021`, `CORE-MRK-008-022-026` | «sorgen sich um Brot»; «heilt in Betsaida» | sie überlegen ([[MRK.8.16]]); ausserhalb des Dorfs ([[MRK.8.23]]) | folgt dem Text |
-| `CORE-MRK-009-033-037`, `REFL-MRK-0112`, `FIND-MRK-2001` | «streiten» | «miteinander darüber gesprochen» ([[MRK.9.34]]) | in den zwei Erklärtexten gleich |
-| `CORE-MRK-009-014-029` | «eines kranken Jungen» | «hat einen stummen Geist» ([[MRK.9.17]]) | gleich |
-| `CORE-MRK-010`, `CORE-MRK-010-017-031` | «alles verlassen»; «die Kinder abweisen» | «Haus oder Brüder oder …» ([[MRK.10.29]]); «fuhren sie an», offen wen ([[MRK.10.13]]) | folgt dem Text |
-| `CORE-MRK-011` | «vergebt einander» | «wenn ihr etwas gegen jemanden habt» ([[MRK.11.25]]) | folgt dem Text |
-| `FIND-MRK-2005` | Schriftgelehrte zum ersten Mal Gegner in [[MRK.11.18]] | schon ab [[MRK.2.6]]; stimmt nur für die Hohepriester | gleich |
-| `CORE-MRK-012`, `CORE-MRK-012-018-027` | «das höchste Gebot»; «Ihr irrt» als Aussage | «das erste» ([[MRK.12.28]]); eine Frage ([[MRK.12.24]]) | das zweite gleich |
-| `CORE-MRK-013` | die Sterne verfinstern sich; das Wort zum Tempel fällt auf dem Ölberg | sie fallen ([[MRK.13.25]]); schon beim Tempel ([[MRK.13.2]]) | das zweite gleich |
-| `CORE-MRK-015-001-015`, `CORE-MRK-015-021-032` | die Bitte der Menge fehlt; «Sich selbst kann er nicht retten» auch von den Vorübergehenden | [[MRK.15.8]]; nur die Hohepriester ([[MRK.15.31]]) | das erste gleich |
-| `FIND-MRK-2010` | Verhör «im Hof» | Petrus ist im Hof ([[MRK.14.54]], [[MRK.14.66]]) | folgt dem Text |
-| Zitate nicht wörtlich | `INT-MRK-1001`, `INT-MRK-1004`, `FIND-MRK-1007`, `BG-MRK-1006`, `BG-MRK-BOOK-0002` | [[MRK.13.10]], [[JOB.9.8]] (folgt der Septuaginta), [[MRK.4.34]], [[EXO.34.21]], [[MRK.16.8]] | – |
+- **Erklärtexte zu Markus:** Die hochdeutschen Abweichungen vom Lesetext sind berichtigt (v1.94). Kleinere Funde der Gegenlesung sind noch nicht geändert:
+  - `CORE-MRK-012` «lobt die arme Witwe»: Jesus sagt nur, sie habe mehr gegeben ([[MRK.12.43]]).
+  - `CORE-MRK-004-001-009` «schnell», im Text «sogleich» ([[MRK.4.5]]); `CORE-MRK-005-001-020` kürzt ein Zitat ohne «…» ([[MRK.5.9]]).
+  - Zusammenfassung zu Kapitel 14 «auf dem Weg zum Ölberg»: Der Text lässt den Ort offen ([[MRK.14.26-MRK.14.27]]).
+  - `FIND-MRK-1013` zählt Einzahl und Mehrzahl nach dem Griechischen, ohne es zu sagen ([[MRK.7.21-MRK.7.22]]).
+  - `INT-MRK-2006` übersetzt dasselbe Fragewort einmal mit «wozu», einmal mit «warum» ([[MRK.15.34]]).
+  - «sie» ohne Namen in `CORE-MRK-011-015-019`, `CORE-MRK-011-020-025` und `CORE-MRK-012-001-012`.
 
 - **Schreibungen in den Erklärtexten zu Markus ohne Regel:** «Heilig» für Heilung ist überall umschrieben («wird gheilt», «D Gschicht …»), weil man «heilig» hört; Vorschlag: als Regel. Im Bestand gemischt: `gliichziitig` / `glichziitig`, `Ussändig` / `Ussendig`, `z Jerusalem` / `in Jerusalem` neben «in Galiläa», `haltet … für` / `hebt … für`, `verseit` / `versait`, `känni` / `kenni` (Möglichkeitsform).
 
@@ -373,7 +357,6 @@ Die fünf Bücher sind auf Züritüütsch neu gefasst, die strittigen Stellen in
 **Galater, Epheser, Kolosser, 1. und 2. Thessalonicher, 1. und 2. Timotheus, Philemon, Hebräer und Jakobus sind übersetzt (v1.31):** Text, Wortzuordnung, Entscheide, Lesarten, Kernanalysen und Zusammenfassungen bis zur Buchebene, gegengelesen; fachlich und muttersprachlich nicht geprüft. Noch zu tun:
 - **Vertiefung** (Hintergrund zu den Abschnitten, Deutungen, Weiterdenken) als eigener Auftrag; Hintergrund zu den Büchern als Ganzes gibt es schon.
 - **Fachlich zu klären,** im Entscheid beim Vers vermerkt: «Glaube an Christus» oder «Treue Christi» ([[GAL.2.16]]), die «Elemente der Welt» ([[GAL.4.3]]; [[COL.2.8]]), «alles in Christus zusammenzufassen» ([[EPH.1.10]]), der Satz über die Juden ([[1TH.2.14-1TH.2.16]]), «mit seinem eigenen Leib» ([[1TH.4.4]]), der Mensch der Gesetzlosigkeit und was ihn aufhält ([[2TH.2.3-2TH.2.7]]), die Weisungen an Frauen ([[1TI.2.11-1TI.2.15]]), der Abfall ([[HEB.6.4-HEB.6.6]]), Sara oder Abraham ([[HEB.11.11]]), der Geist, der begehrt ([[JAS.4.5]]) und weitere Stellen.
-- **Mundart im Bestand angleichen:** In anderen Büchern steht noch «bin ich» statt «bi ich» (Lukas, Johannes); danach als Prüfung in `scripts/mundart.py`. «emene» und «irer» kommen in Lesetexten und Erklärtexten nicht mehr vor (gezählt am 2.1.2027).
 
 **Danach Englisch, amerikanisch und britisch (vorgemerkt, 2026-12-27):** offene Entscheide, Regeln, Werkzeuge und App in [ENGLISCH.md](ENGLISCH.md).
 

@@ -2,6 +2,23 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.94 — 2027-01-02 — Markus: fünf Mundartformen und berichtigte Erklärtexte
+
+- **Fünf Formen für die Mundart entschieden** (Andi Neck 2027-01-02, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4, Nr. 30 bis 34) und in neun Versen angewendet, je mit Wortzuordnung und gegengelesen:
+
+| Stelle | vorher | jetzt |
+|---|---|---|
+| [[MRK.10.40]], [[MAT.20.23]] | das chan ich nöd vergää. Das ghört dene, wo … | das cha nöd ich bestimme. Deet sitzed die, wo … |
+| [[MRK.2.2]], [[MRK.4.33]] | s Wort gseit | s Wort wiitergää |
+| [[PHP.1.14]] | s Wort ohni Angscht z säge | s Wort ohni Angscht wiiterzgää |
+| [[MRK.11.24]] | um was ir bätted und bitted | um was ir im Gebät bitted |
+| [[MRK.14.21]], [[MAT.26.24]] | wo dur ihn de Mänschesohn usgliferet wird | wo de Mänschesohn dur ihn usgliferet wird |
+| [[MAT.18.7]] | wo dur ihn anderi z Fall chömed | wo anderi dur ihn z Fall chömed |
+
+- **Hochdeutsche Zusammenfassungen und Erklärtexte zu Markus berichtigt,** wo sie vom Lesetext abwichen, in der Mundart dort, wo sie denselben Fehler hatte. Zum Beispiel fallen die Sterne vom Himmel, statt sich zu verfinstern ([[MRK.13.25]]), die Jünger sprechen darüber, wer der Grösste sei, statt zu streiten ([[MRK.9.34]]), und der Zorn in [[MRK.1.41]] steht jetzt auch in der Zusammenfassung.
+- `python3 scripts/mundart.py --neufassung` nennt vier der fünf Formen zum Ansehen.
+- Der hochdeutsche Lesetext bleibt gleich. Muttersprachlich und fachlich ist nichts geprüft.
+
 ## v1.93 — 2027-01-02 — Markus auf Züritüütsch neu gefasst
 
 - **Das ganze Markusevangelium** ist auf Züritüütsch nach «Lesefluss zuerst» und «Klar oder gedeutet» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4) direkt aus dem griechischen Text neu entstanden: 667 von 673 Versen lauten anders. Der hochdeutsche Lesetext ist Zeichen für Zeichen gleich geblieben.

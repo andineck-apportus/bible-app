@@ -391,6 +391,12 @@ for falsch, richtig in (("Si isch uf s Tänn gange.", "Si isch uf de Dröschplat
     assert not neu15(("RUT", "Bibeltext", "RUT.3.6", richtig)), richtig
     assert not neu15(("RUT", "Bibeltext", "RUT.2.6", falsch), ("2SA", "Bibeltext", "2SA.24.16", falsch), ("2SA", "Lokalisierung", "BG-2SA-0001", falsch)), falsch
 assert [g for _, g, *_ in mundart.neufassung((("RUT", "Bibeltext", "RUT.3.6", "Öise Fründ, min Fründ und ängi Fründ."),), {("RUT", 3)}, set(), mundart.NEUFASSUNG_ANSEHEN)] == ["Fründ", "Fründ"]
+ansehen15 = lambda text: [x[1] for x in mundart.neufassung((("RUT", "Bibeltext", "RUT.3.6", text),), {("RUT", 3)}, set(), mundart.NEUFASSUNG_ANSEHEN)]
+for alt, neu in (("Das chan ich nöd vergää.", "Das cha nöd ich bestimme. Chind, dini Sünde sind vergää. Vergib öis öisi Schuld!"),   # Nr. 30 bis 33
+                 ("Er hät ine s Wort gseit.", "Er hät ine s Wort wiitergää und s Evangelium verchündet."),
+                 ("Alles, um was ir bätted und bitted, chunnt.", "Alles, um was ir im Gebät bitted, chunnt."),
+                 ("Wehe em Mänsch, wo dur ihn de Mänschesohn usgliferet wird!", "Wehe em Mänsch, wo de Mänschesohn dur ihn usgliferet wird!")):
+    assert len(ansehen15(alt)) == 1 and not ansehen15(neu), (ansehen15(alt), ansehen15(neu))
 t15 = (("2SA", "Bibeltext", "2SA.24.18", "Bau en Altar uf em Tänn vom Arauna!"), ("RUT", "Lokalisierung", "BG-RUT-0005", "«Bau en Altar uf em Tänn» ([[2SA.24.18]])"),
        ("RUT", "Lokalisierung", "BG-RUT-0006", "«S Tänn isch leer», seit eine."))
 assert neu15(*t15) == [("BG-RUT-0006", "Tänn")]   # wörtliches Zitat aus einem noch nicht neu gefassten Kapitel behält die Form

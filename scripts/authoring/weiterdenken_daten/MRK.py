@@ -317,9 +317,9 @@ _Q = [
      None, "Wie cha me öpperem gern zuelose und en trotzdem gfange halte?", None),
     # 6,30–44
     (82, _tu("006-030-044"), 1, "Warum sagt Jesus zu den Jüngern: «Gebt ihr ihnen zu essen!»?",
-     "Die Jünger wollen die Menge wegschicken; sie haben nur fünf Brote und zwei Fische ([[MRK.6.36-MRK.6.38]]).",
+     "Die Jünger wollen, dass Jesus die Menge wegschickt; sie haben nur fünf Brote und zwei Fische ([[MRK.6.36-MRK.6.38]]).",
      "Wieso seit Jesus zu de Jünger: «Gänd ir ine z ässe!»?",
-     "D Jünger wänd d Lüüt furtschicke; si händ nur föif Brot und zwei Fisch ([[MRK.6.36-MRK.6.38]])."),
+     "D Jünger wänd, dass Jesus d Lüüt furtschickt; si händ nur föif Brot und zwei Fisch ([[MRK.6.36-MRK.6.38]])."),
     (83, _tu("006-030-044"), 2, "Was heisst es, wie Schafe ohne Hirten zu sein?",
      None, "Was heisst s, wie Schaf ohni Hirt z sii?", None),
     (84, _tu("006-030-044"), 3, "Wann hast du erlebt, dass das Wenige genügte?",
@@ -422,9 +422,9 @@ _Q = [
 
     # ---------- Kapitel 9 ----------
     (112, _ch(9), 1, "Vom Berg, auf dem Jesus verwandelt wird, zurück in den Streit unten: Wie gehört beides zusammen?",
-     "Oben sagt die Stimme: «Hört auf ihn!», unten streiten die Jünger, wer der Grösste sei ([[MRK.9.7]], [[MRK.9.34]]).",
+     "Oben sagt die Stimme: «Hört auf ihn!», unten streiten Schriftgelehrte mit den Jüngern, und unterwegs sprechen die Jünger darüber, wer der Grösste sei ([[MRK.9.7]], [[MRK.9.14]], [[MRK.9.34]]).",
      "Vom Bärg, wo Jesus verwandlet wird, zrugg in Striit dunne: Wie ghört beides zäme?",
-     "Obe seit d Stimm: «Losed uf ihn!», dunne striited d Jünger, wär de Gröscht isch ([[MRK.9.7]], [[MRK.9.34]])."),
+     "Obe seit d Stimm: «Losed uf ihn!», dunne striited Schriftglehrti mit de Jünger, und underwägs reded d Jünger drüber, wär de Gröscht isch ([[MRK.9.7]], [[MRK.9.14]], [[MRK.9.34]])."),
     # 9,1
     (113, _tu("009-001-001"), 1, "Was heisst es, das Reich Gottes «in Kraft» kommen zu sehen?",
      "Jesus sagt, einige, die hier stehen, würden den Tod nicht schmecken, bis sie es sehen ([[MRK.9.1]]).",
@@ -491,9 +491,9 @@ _Q = [
      None, "Wie händ ächt Fraue und wie Manne dazmal die Antwort ghört?", None),
     # 10,13–16
     (131, _tu("010-013-016"), 1, "Warum wird Jesus unwillig über seine Jünger?",
-     "Sie fahren die an, die Kinder zu ihm bringen ([[MRK.10.13-MRK.10.14]]).",
+     "Man bringt Kinder zu ihm, und die Jünger fahren sie an ([[MRK.10.13-MRK.10.14]]).",
      "Wieso regt sich Jesus über sini Jünger uuf?",
-     "Si fahred die aa, wo Chind zuen em bringed ([[MRK.10.13-MRK.10.14]])."),
+     "D Lüüt bringed Chind zuen em, und d Jünger fahred si aa ([[MRK.10.13-MRK.10.14]])."),
     (132, _tu("010-013-016"), 2, "Was heisst es, etwas anzunehmen «wie ein Kind»?",
      None, "Was heisst s, öppis aaznäh «wien es Chind»?", None),
     # 10,17–31
