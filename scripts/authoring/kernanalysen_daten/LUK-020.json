@@ -1,0 +1,1009 @@
+[
+ {
+  "suffix": "LUK-020-001-008",
+  "level": "section",
+  "target": "TU-LUK-020-001-008",
+  "reference": "LUK.20.1-LUK.20.8",
+  "core_de": "Als Jesus im Tempel das Volk lehrt, fragen ihn die Hohepriester und die Schriftgelehrten mit den Ältesten: «Mit welcher Vollmacht tust du das?»; er stellt die Gegenfrage, ob die Taufe des Johannes vom Himmel oder von Menschen war; sie überlegen: Sagen sie «vom Himmel», wird er fragen, warum sie ihm nicht geglaubt haben, sagen sie «von Menschen», wird das Volk sie steinigen; so antworten sie, sie wüssten nicht, woher sie stamme, und Jesus sagt: «Dann sage auch ich euch nicht, mit welcher Vollmacht ich das tue.»",
+  "gist_de": "Auf die Frage nach seiner Vollmacht fragt Jesus zurück nach der Taufe des Johannes – und als sie ausweichen, antwortet er nicht.",
+  "gsw": {
+   "gist_de": "Uf d Frag nach sinere Vollmacht fröget Jesus zrugg nach de Tauf vom Johannes – und wo si uswiiched, antwortet er nöd."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "LUK.20.1-LUK.20.4",
+    "text_de": "«Mit welcher Vollmacht tust du das?» – Gegenfrage: die Taufe des Johannes, vom Himmel oder von Menschen?",
+    "reason_de": "Frage und Gegenfrage (Kriterien 1 und 2).",
+    "recognition_de": "Die Führenden fragen Jesus im Tempel.",
+    "keywords": [
+     "Mit welcher Vollmacht tust du das?",
+     "Die Taufe des Johannes, war sie vom Himmel oder von Menschen?"
+    ]
+   },
+   {
+    "reference": "LUK.20.5-LUK.20.8",
+    "text_de": "Ihre Überlegung in zwei Zweigen – «wir wissen nicht» – «Dann sage auch ich euch nicht».",
+    "reason_de": "Bedingung mit beiden Zweigen und Ausgang (Kriterien 1 und 3).",
+    "recognition_de": "Die Führenden beraten.",
+    "keywords": [
+     "sie wüssten nicht, woher sie stamme",
+     "Dann sage auch ich euch nicht, mit welcher Vollmacht ich das tue"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Was «das» meint, wofür er Vollmacht hat, sagt die Frage nicht; nicht ergänzt"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-HOHER-RAT"
+  ],
+  "places": [
+   "FIG-ORT-TEMPEL"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "dialogue",
+     "range": "LUK.20.1-LUK.20.8",
+     "elements": [
+      {
+       "label": "Hohepriester, Schriftgelehrte, Älteste: «Mit welcher Vollmacht tust du das? Oder wer … hat dir diese Vollmacht gegeben?»",
+       "ref": "LUK.20.1-LUK.20.2",
+       "role": "Frage"
+      },
+      {
+       "label": "Jesus: «Die Taufe des Johannes, war sie vom Himmel oder von Menschen?»",
+       "ref": "LUK.20.3-LUK.20.4",
+       "role": "Gegenfrage"
+      },
+      {
+       "label": "Sie überlegen miteinander",
+       "ref": "LUK.20.5-LUK.20.6",
+       "role": "Beratung",
+       "child": "s2"
+      },
+      {
+       "label": "Sie antworten, sie wüssten nicht, woher sie stamme",
+       "ref": "LUK.20.7",
+       "role": "Antwort"
+      },
+      {
+       "label": "Jesus: «Dann sage auch ich euch nicht, mit welcher Vollmacht ich das tue.»",
+       "ref": "LUK.20.8",
+       "role": "Schluss"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GRUPPE-HOHER-RAT",
+        "to": "FIG-JESUS",
+        "ref": "LUK.20.2"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-HOHER-RAT",
+        "ref": "LUK.20.3-LUK.20.4"
+       },
+       {
+        "who": "FIG-GRUPPE-HOHER-RAT",
+        "to": "einander",
+        "ref": "LUK.20.5-LUK.20.6"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-HOHER-RAT",
+        "ref": "LUK.20.8"
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "condition",
+     "range": "LUK.20.5-LUK.20.6",
+     "elements": [
+      {
+       "label": "Wenn wir sagen «Vom Himmel» → er wird sagen: «Warum habt ihr ihm nicht geglaubt?»",
+       "ref": "LUK.20.5",
+       "role": "Zweig 1"
+      },
+      {
+       "label": "Wenn wir sagen «Von Menschen» → das ganze Volk wird uns steinigen, denn es ist überzeugt, dass Johannes ein Prophet war",
+       "ref": "LUK.20.6",
+       "role": "Zweig 2"
+      }
+     ],
+     "visual": "switch",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 17–24 und Buch Lukas; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-27",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue, keine Angleichung an Mt/Mk/Joh, textkritische Stellen) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Frage und Gegenfrage, die Überlegung der Führenden mit beiden Zweigen; die indirekte Antwort im Bild als direkte Rede vermerkt.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "LUK-020-009-019",
+  "level": "section",
+  "target": "TU-LUK-020-009-019",
+  "reference": "LUK.20.9-LUK.20.19",
+  "core_de": "Jesus erzählt dem Volk: Ein Mensch verpachtet seinen Weinberg an Weinbauern; dreimal sendet er einen Knecht, um seinen Anteil am Ertrag zu holen, und sie schlagen, beschimpfen und verwunden ihn und schicken ihn mit leeren Händen fort; dann sendet er seinen geliebten Sohn – «vielleicht werden sie vor ihm Achtung haben» –, sie aber werfen ihn aus dem Weinberg hinaus und töten ihn, damit das Erbe ihnen gehört; der Herr wird kommen, die Weinbauern umbringen und den Weinberg anderen geben; die Zuhörer sagen: «Das darf nicht geschehen!», er aber nennt das Schriftwort: «Der Stein, den die Bauleute verworfen haben, der ist zum Eckstein geworden»; die Schriftgelehrten und Hohepriester wollen ihn sofort festnehmen, denn sie haben erkannt, dass er das Gleichnis im Blick auf sie erzählt hat, fürchten aber das Volk.",
+  "gist_de": "Weinbauern töten den geliebten Sohn des Besitzers; die Hohepriester und Schriftgelehrten erkennen, dass das Gleichnis ihnen gilt.",
+  "gsw": {
+   "gist_de": "Wiibuure bringed de gliebt Sohn vom Bsitzer um; d Hoheprieschter und d Schriftglehrte merked, dass s Gliichnis ine gilt."
+  },
+  "mode": "parable",
+  "voice": {
+   "speaker": "FIG-JESUS",
+   "addressee": "FIG-GRUPPE-VOLK"
+  },
+  "moments": [
+   {
+    "reference": "LUK.20.9-LUK.20.12",
+    "text_de": "Der Weinberg verpachtet – drei Knechte geschlagen, mit leeren Händen fortgeschickt.",
+    "reason_de": "Anfang und Staffel (Kriterien 3 und 4).",
+    "recognition_de": "Die Knechte werden fortgeschickt.",
+    "keywords": [
+     "Ein Mensch pflanzte einen Weinberg und verpachtete ihn an Weinbauern",
+     "schickten ihn mit leeren Händen fort"
+    ]
+   },
+   {
+    "reference": "LUK.20.13-LUK.20.16",
+    "text_de": "Der geliebte Sohn wird hinausgeworfen und getötet – der Herr wird kommen; «Das darf nicht geschehen!»",
+    "reason_de": "Höhepunkt und Urteil (Kriterien 1 und 2).",
+    "recognition_de": "Der Sohn wird getötet.",
+    "keywords": [
+     "Ich will meinen geliebten Sohn senden",
+     "warfen ihn aus dem Weinberg hinaus und töteten ihn",
+     "Das darf nicht geschehen!"
+    ]
+   },
+   {
+    "reference": "LUK.20.17-LUK.20.19",
+    "text_de": "Der verworfene Stein ist zum Eckstein geworden – die Führenden erkennen, dass das Gleichnis ihnen gilt.",
+    "reason_de": "Schriftwort und Reaktion (Kriterien 1 und 3).",
+    "recognition_de": "Der Eckstein.",
+    "keywords": [
+     "Der Stein, den die Bauleute verworfen haben, der ist zum Eckstein geworden",
+     "dass er dieses Gleichnis im Blick auf sie erzählt hatte"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Dass der Sohn für Jesus steht, sagt der Text nicht ausdrücklich; Deutung",
+   "Das Wort vom Stein, der zerschmettert und zermalmt ([[LUK.20.18]]) – in der Zusammenfassung knapp"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-VOLK",
+   "FIG-ROLLE-GUTSHERR",
+   "FIG-GRUPPE-WEINBAUERN",
+   "FIG-ROLLE-SOHN",
+   "FIG-GRUPPE-SCHRIFTGELEHRTE",
+   "FIG-GRUPPE-HOHEPRIESTER"
+  ],
+  "places": [
+   "FIG-ORT-WEINBERG"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "parable",
+     "range": "LUK.20.9-LUK.20.19",
+     "elements": [
+      {
+       "label": "Bild: Weinberg an Weinbauern verpachtet; die Sendungen",
+       "ref": "LUK.20.9-LUK.20.15",
+       "role": "Bildhälfte",
+       "child": "s2"
+      },
+      {
+       "label": "Frage und Antwort: «Was wird nun der Herr des Weinbergs mit ihnen tun? Er wird kommen und diese Weinbauern umbringen und den Weinberg anderen geben.»",
+       "ref": "LUK.20.15-LUK.20.16",
+       "role": "Urteil"
+      },
+      {
+       "label": "Die Zuhörer: «Das darf nicht geschehen!»",
+       "ref": "LUK.20.16",
+       "role": "Einwand"
+      },
+      {
+       "label": "Schriftwort: «Der Stein, den die Bauleute verworfen haben, der ist zum Eckstein geworden»; wer auf ihn fällt …",
+       "ref": "LUK.20.17-LUK.20.18",
+       "role": "Schriftwort"
+      },
+      {
+       "label": "Schriftgelehrte und Hohepriester erkennen, dass das Gleichnis ihnen gilt; sie wollen Hand an ihn legen, fürchten aber das Volk",
+       "ref": "LUK.20.19",
+       "role": "Reaktion"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-VOLK",
+        "ref": "LUK.20.9-LUK.20.18"
+       },
+       {
+        "who": "FIG-GRUPPE-VOLK",
+        "to": "FIG-JESUS",
+        "ref": "LUK.20.16"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "PSA.118.22",
+        "note": "der verworfene Stein, zum Eckstein geworden"
+       }
+      ],
+      "interpretation": [
+       {
+        "note": "Die Hörer im Text beziehen das Gleichnis auf die Führenden ([[LUK.20.19]]); dass der geliebte Sohn für Jesus steht, ist Deutung."
+       }
+      ]
+     },
+     "visual": "levels",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "climax",
+     "subtype": "Staffel der Sendungen",
+     "range": "LUK.20.10-LUK.20.15",
+     "elements": [
+      {
+       "label": "Erster Knecht: geschlagen, mit leeren Händen fortgeschickt",
+       "ref": "LUK.20.10",
+       "role": "1"
+      },
+      {
+       "label": "Zweiter Knecht: geschlagen, beschimpft, mit leeren Händen fortgeschickt",
+       "ref": "LUK.20.11",
+       "role": "2"
+      },
+      {
+       "label": "Dritter Knecht: verwundet und hinausgeworfen",
+       "ref": "LUK.20.12",
+       "role": "3"
+      },
+      {
+       "label": "Der geliebte Sohn – «vielleicht werden sie vor ihm Achtung haben» –: «lasst ihn uns töten» – hinausgeworfen und getötet",
+       "ref": "LUK.20.13-LUK.20.15",
+       "role": "Schlussglied"
+      }
+     ],
+     "visual": "stairs",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 17–24 und Buch Lukas; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-27",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue, keine Angleichung an Mt/Mk/Joh, textkritische Stellen) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Bildhälfte als Staffel der Sendungen, Urteil, Einwand, Schriftwort und Reaktion; dass der Sohn für Jesus steht, als Deutung gekennzeichnet.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "LUK-020-020-026",
+  "level": "section",
+  "target": "TU-LUK-020-020-026",
+  "reference": "LUK.20.20-LUK.20.26",
+  "core_de": "Die Gegner schicken Spitzel, die sich als Gerechte ausgeben, um Jesus bei einem Wort zu fassen und dem Statthalter auszuliefern; sie fragen: «Ist es uns erlaubt, dem Kaiser Steuer zu zahlen, oder nicht?»; er durchschaut ihre Verschlagenheit, lässt sich einen Denar zeigen und fragt, wessen Bild und Aufschrift er trägt – «Des Kaisers» –: «Dann gebt dem Kaiser zurück, was des Kaisers ist, und Gott, was Gottes ist!»; sie können ihn vor dem Volk nicht fassen, staunen über seine Antwort und schweigen.",
+  "gist_de": "Auf die Steuerfrage antwortet Jesus: «Gebt dem Kaiser zurück, was des Kaisers ist, und Gott, was Gottes ist!»",
+  "gsw": {
+   "gist_de": "Uf d Stüürfrag antwortet Jesus: «gänd em Kaiser zrugg, was em Kaiser ghört, und Gott, was Gott ghört!»"
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "LUK.20.20-LUK.20.22",
+    "text_de": "Spitzel wollen ihn bei einem Wort fassen: «Ist es uns erlaubt, dem Kaiser Steuer zu zahlen, oder nicht?»",
+    "reason_de": "Fangfrage (Kriterien 2 und 3).",
+    "recognition_de": "Die Spitzel fragen.",
+    "keywords": [
+     "um ihn bei einem Wort zu fassen",
+     "Ist es uns erlaubt, dem Kaiser Steuer zu zahlen, oder nicht?"
+    ]
+   },
+   {
+    "reference": "LUK.20.24-LUK.20.25",
+    "text_de": "Der Denar – «Dann gebt dem Kaiser zurück, was des Kaisers ist, und Gott, was Gottes ist!»",
+    "reason_de": "Antwort mit zwei Gliedern (Kriterien 1 und 4).",
+    "recognition_de": "Der Denar mit dem Bild des Kaisers.",
+    "keywords": [
+     "Zeigt mir einen Denar!",
+     "Dann gebt dem Kaiser zurück, was des Kaisers ist, und Gott, was Gottes ist!"
+    ]
+   },
+   {
+    "reference": "LUK.20.26",
+    "text_de": "Sie können ihn nicht fassen, staunen und schweigen.",
+    "reason_de": "Ausgang (Kriterium 3).",
+    "recognition_de": "Die Gegner schweigen.",
+    "keywords": [
+     "sie staunten über seine Antwort und schwiegen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Schmeichelei der Frager ([[LUK.20.21]]) – in der Zusammenfassung knapp",
+   "Was «was Gottes ist» im Einzelnen meint, deutet der Text nicht; nicht ausgelegt"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-GEGNER"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "dialogue",
+     "range": "LUK.20.20-LUK.20.26",
+     "elements": [
+      {
+       "label": "Spitzel, die sich als Gerechte ausgeben, sollen ihn bei einem Wort fassen, um ihn dem Statthalter auszuliefern",
+       "ref": "LUK.20.20",
+       "role": "Absicht"
+      },
+      {
+       "label": "«Lehrer, wir wissen, dass du … den Weg Gottes in Wahrheit lehrst. Ist es uns erlaubt, dem Kaiser Steuer zu zahlen, oder nicht?»",
+       "ref": "LUK.20.21-LUK.20.22",
+       "role": "Frage"
+      },
+      {
+       "label": "Er durchschaut ihre Verschlagenheit: «Zeigt mir einen Denar! Wessen Bild und Aufschrift trägt er?» – «Des Kaisers.»",
+       "ref": "LUK.20.23-LUK.20.24",
+       "role": "Gegenfrage"
+      },
+      {
+       "label": "Antwort in zwei Gliedern",
+       "ref": "LUK.20.25",
+       "role": "Antwort",
+       "child": "s2"
+      },
+      {
+       "label": "Sie können ihn vor dem Volk nicht fassen, staunen über seine Antwort und schweigen",
+       "ref": "LUK.20.26",
+       "role": "Ausgang"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GRUPPE-GEGNER",
+        "to": "FIG-JESUS",
+        "ref": "LUK.20.21-LUK.20.22"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-GEGNER",
+        "ref": "LUK.20.24-LUK.20.25"
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "balance",
+     "subtype": "zwei gültige Seiten",
+     "range": "LUK.20.25",
+     "elements": [
+      {
+       "label": "Gebt dem Kaiser zurück, was des Kaisers ist",
+       "ref": "LUK.20.25",
+       "role": "Seite 1"
+      },
+      {
+       "label": "und Gott, was Gottes ist",
+       "ref": "LUK.20.25",
+       "role": "Seite 2"
+      }
+     ],
+     "visual": "balance",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 17–24 und Buch Lukas; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-27",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue, keine Angleichung an Mt/Mk/Joh, textkritische Stellen) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Fangfrage, Gegenfrage mit dem Denar und Antwort in zwei gültigen Gliedern; Ausgang Staunen und Schweigen.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "LUK-020-027-040",
+  "level": "section",
+  "target": "TU-LUK-020-027-040",
+  "reference": "LUK.20.27-LUK.20.40",
+  "core_de": "Sadduzäer, die bestreiten, dass es eine Auferstehung gibt, fragen Jesus nach einer Frau, die nacheinander sieben Brüder zum Mann hatte, die alle kinderlos starben: «Wem von ihnen wird sie als Frau gehören?»; Jesus antwortet: Die Menschen dieser Weltzeit heiraten, die aber, die jene Weltzeit und die Auferstehung von den Toten erlangen, heiraten nicht, denn sie können nicht mehr sterben, sind den Engeln gleich und Söhne Gottes; dass die Toten auferweckt werden, hat auch Mose beim Dornbusch angezeigt, wo er den Herrn den Gott Abrahams, Isaaks und Jakobs nennt: «Er ist aber nicht ein Gott von Toten, sondern von Lebenden; denn für ihn leben alle»; einige Schriftgelehrte sagen: «Lehrer, du hast gut gesprochen», denn sie wagen nicht mehr, ihn etwas zu fragen.",
+  "gist_de": "Den Sadduzäern antwortet Jesus: In der Auferstehung heiratet man nicht, und Gott ist ein Gott von Lebenden.",
+  "gsw": {
+   "gist_de": "De Sadduzäer antwortet Jesus: I de Uferstehig hüratet me nöd, und Gott isch en Gott vo Läbige."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "LUK.20.27-LUK.20.33",
+    "text_de": "Sieben Brüder, eine Frau: «Wem von ihnen wird sie als Frau gehören?»",
+    "reason_de": "Fall der Sadduzäer (Kriterien 3 und 4).",
+    "recognition_de": "Die Sadduzäer fragen.",
+    "keywords": [
+     "die bestreiten, dass es eine Auferstehung gibt",
+     "Wem von ihnen wird sie als Frau gehören?"
+    ]
+   },
+   {
+    "reference": "LUK.20.34-LUK.20.38",
+    "text_de": "Diese Weltzeit ↔ jene Weltzeit; den Engeln gleich – Mose beim Dornbusch: «nicht ein Gott von Toten, sondern von Lebenden».",
+    "reason_de": "Antwort in zwei Teilen (Kriterien 1 und 2).",
+    "recognition_de": "Der Gott der Lebenden.",
+    "keywords": [
+     "Die Menschen dieser Weltzeit heiraten und werden verheiratet",
+     "sie sind nämlich den Engeln gleich",
+     "Er ist aber nicht ein Gott von Toten, sondern von Lebenden"
+    ],
+    "mode": "speech"
+   },
+   {
+    "reference": "LUK.20.39-LUK.20.40",
+    "text_de": "«Lehrer, du hast gut gesprochen» – sie wagen nicht mehr, ihn zu fragen.",
+    "reason_de": "Ausgang (Kriterium 3).",
+    "recognition_de": "Die Schriftgelehrten.",
+    "keywords": [
+     "Lehrer, du hast gut gesprochen",
+     "Denn sie wagten nicht mehr, ihn etwas zu fragen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die sieben Brüder im Bild nicht einzeln – im Text als Zahl genannt",
+   "Wie der Leib der Auferstandenen beschaffen ist, sagt der Text nicht; «den Engeln gleich» wird nicht ausgemalt"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-SADDUZAEER",
+   "FIG-GRUPPE-SCHRIFTGELEHRTE",
+   "FIG-MOSE"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "dialogue",
+     "range": "LUK.20.27-LUK.20.40",
+     "elements": [
+      {
+       "label": "Sadduzäer, die bestreiten, dass es eine Auferstehung gibt: Gesetz des Mose; sieben Brüder, eine Frau, alle kinderlos gestorben – «Wem von ihnen wird sie als Frau gehören?»",
+       "ref": "LUK.20.27-LUK.20.33",
+       "role": "Fall"
+      },
+      {
+       "label": "Jesus: diese Weltzeit ↔ jene Weltzeit",
+       "ref": "LUK.20.34-LUK.20.36",
+       "role": "Antwort 1",
+       "child": "s2"
+      },
+      {
+       "label": "Jesus: Beweis aus Mose",
+       "ref": "LUK.20.37-LUK.20.38",
+       "role": "Antwort 2",
+       "child": "s3"
+      },
+      {
+       "label": "Einige Schriftgelehrte: «Lehrer, du hast gut gesprochen.» – sie wagen nicht mehr, ihn zu fragen",
+       "ref": "LUK.20.39-LUK.20.40",
+       "role": "Ausgang"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GRUPPE-SADDUZAEER",
+        "to": "FIG-JESUS",
+        "ref": "LUK.20.28-LUK.20.33"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-SADDUZAEER",
+        "ref": "LUK.20.34-LUK.20.38"
+       },
+       {
+        "who": "FIG-GRUPPE-SCHRIFTGELEHRTE",
+        "to": "FIG-JESUS",
+        "ref": "LUK.20.39"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "DEU.25.5-DEU.25.6",
+        "note": "Schwagerehe"
+       },
+       {
+        "ref": "EXO.3.6",
+        "note": "Dornbusch"
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "range": "LUK.20.34-LUK.20.36",
+     "elements": [
+      {
+       "label": "Die Menschen dieser Weltzeit heiraten und werden verheiratet",
+       "ref": "LUK.20.34",
+       "role": "diese Weltzeit"
+      },
+      {
+       "label": "Die jene Weltzeit und die Auferstehung erlangen, heiraten nicht; denn sie können nicht mehr sterben, sind den Engeln gleich und Söhne Gottes, weil Söhne der Auferstehung",
+       "ref": "LUK.20.35-LUK.20.36",
+       "role": "jene Weltzeit"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "argument",
+     "range": "LUK.20.37-LUK.20.38",
+     "elements": [
+      {
+       "label": "Beleg: Mose beim Dornbusch nennt den Herrn «den Gott Abrahams und Gott Isaaks und Gott Jakobs»",
+       "ref": "LUK.20.37",
+       "role": "Beleg"
+      },
+      {
+       "label": "Schluss: «Er ist aber nicht ein Gott von Toten, sondern von Lebenden»",
+       "ref": "LUK.20.38",
+       "role": "Folgerung"
+      },
+      {
+       "label": "Begründung: «denn für ihn leben alle»",
+       "ref": "LUK.20.38",
+       "role": "denn"
+      }
+     ],
+     "visual": "arrows",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 17–24 und Buch Lukas; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-27",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue, keine Angleichung an Mt/Mk/Joh, textkritische Stellen) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Fall der Sadduzäer, Gegenüberstellung der zwei Weltzeiten und Beweis aus Mose mit Begründung; Ausgang bei den Schriftgelehrten.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "LUK-020-041-044",
+  "level": "section",
+  "target": "TU-LUK-020-041-044",
+  "reference": "LUK.20.41-LUK.20.44",
+  "core_de": "Jesus fragt: «Wie sagen sie, der Christus sei Davids Sohn?», denn David selbst sagt im Buch der Psalmen: «Der Herr sprach zu meinem Herrn: Setze dich zu meiner Rechten, bis ich deine Feinde zum Schemel deiner Füsse mache»; «David nennt ihn also ‹Herr›; und wie ist er dann sein Sohn?» – die Frage bleibt offen.",
+  "gist_de": "Jesus fragt: Wie kann der Christus Davids Sohn sein, wenn David ihn «Herr» nennt?",
+  "gsw": {
+   "gist_de": "Jesus fröget: Wie cha de Christus de Sohn vom David sii, wänn de David en «Herr» nännt?"
+  },
+  "mode": "speech",
+  "voice": {
+   "speaker": "FIG-JESUS",
+   "addressee": "FIG-GRUPPE-SCHRIFTGELEHRTE"
+  },
+  "moments": [
+   {
+    "reference": "LUK.20.41-LUK.20.44",
+    "text_de": "«Wie sagen sie, der Christus sei Davids Sohn?» – David nennt ihn ‹Herr› – «und wie ist er dann sein Sohn?»",
+    "reason_de": "Ganze Beweisfrage (Kriterien 1 und 2).",
+    "recognition_de": "David nennt ihn Herr.",
+    "keywords": [
+     "Wie sagen sie, der Christus sei Davids Sohn?",
+     "Der Herr sprach zu meinem Herrn: Setze dich zu meiner Rechten",
+     "und wie ist er dann sein Sohn?"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Eine Antwort gibt Jesus nicht; die Frage bleibt offen und wird nicht beantwortet"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-SCHRIFTGELEHRTE",
+   "FIG-DAVID"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "argument",
+     "range": "LUK.20.41-LUK.20.44",
+     "elements": [
+      {
+       "label": "Frage: «Wie sagen sie, der Christus sei Davids Sohn?»",
+       "ref": "LUK.20.41",
+       "role": "These der anderen"
+      },
+      {
+       "label": "Beleg: David im Buch der Psalmen: «Der Herr sprach zu meinem Herrn: Setze dich zu meiner Rechten, bis ich deine Feinde zum Schemel deiner Füsse mache»",
+       "ref": "LUK.20.42-LUK.20.43",
+       "role": "Schriftzitat"
+      },
+      {
+       "label": "Folgerung: «David nennt ihn also ‹Herr›»",
+       "ref": "LUK.20.44",
+       "role": "Folgerung"
+      },
+      {
+       "label": "Offene Frage: «und wie ist er dann sein Sohn?»",
+       "ref": "LUK.20.44",
+       "role": "offene Frage"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-SCHRIFTGELEHRTE",
+        "ref": "LUK.20.41-LUK.20.44"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "PSA.110.1",
+        "note": "zitierter Psalm"
+       }
+      ],
+      "open_end": [
+       {
+        "ref": "LUK.20.44",
+        "note": "Die Frage wird nicht beantwortet."
+       }
+      ]
+     },
+     "visual": "arrows",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 17–24 und Buch Lukas; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-27",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue, keine Angleichung an Mt/Mk/Joh, textkritische Stellen) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Beweisfrage mit Zitat und offener Schlussfrage; keine Antwort ergänzt.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "LUK-020-045-047",
+  "level": "section",
+  "target": "TU-LUK-020-045-047",
+  "reference": "LUK.20.45-LUK.20.47",
+  "core_de": "Während das ganze Volk zuhört, sagt Jesus zu den Jüngern: «Hütet euch vor den Schriftgelehrten», die gern in langen Gewändern umhergehen und Begrüssungen auf den Marktplätzen, Ehrensitze in den Synagogen und Ehrenplätze bei den Gastmählern lieben, die die Häuser der Witwen auffressen und zum Schein lange beten; sie werden ein umso härteres Urteil empfangen.",
+  "gist_de": "Jesus warnt vor Schriftgelehrten, die Ehrenplätze lieben, Witwen um ihre Häuser bringen und zum Schein lange beten.",
+  "gsw": {
+   "gist_de": "Jesus warnt vor Schriftglehrte, wo Ehreplätz gern händ, Witwe um iri Hüüser bringed und zum Schii lang bätted."
+  },
+  "mode": "speech",
+  "voice": {
+   "speaker": "FIG-JESUS",
+   "addressee": "FIG-GRUPPE-JUENGER"
+  },
+  "moments": [
+   {
+    "reference": "LUK.20.45-LUK.20.47",
+    "text_de": "«Hütet euch vor den Schriftgelehrten» – lange Gewänder, Ehrenplätze, Häuser der Witwen, zum Schein beten – ein umso härteres Urteil.",
+    "reason_de": "Ganze Reihe mit Folge (Kriterien 1 und 2).",
+    "recognition_de": "Warnung vor den Schriftgelehrten.",
+    "keywords": [
+     "Hütet euch vor den Schriftgelehrten",
+     "die die Häuser der Witwen auffressen und zum Schein lange beten",
+     "Die werden ein umso härteres Urteil empfangen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Warnung gilt den genannten Verhaltensweisen; das Bild zeigt keine Gruppe als Ganze verurteilt"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-JUENGER",
+   "FIG-GRUPPE-VOLK",
+   "FIG-ROLLE-SCHRIFTGELEHRTER"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "Merkmale, vor denen gewarnt wird",
+     "range": "LUK.20.45-LUK.20.47",
+     "elements": [
+      {
+       "label": "gern in langen Gewändern umhergehen",
+       "ref": "LUK.20.46"
+      },
+      {
+       "label": "Begrüssungen auf den Marktplätzen lieben",
+       "ref": "LUK.20.46"
+      },
+      {
+       "label": "Ehrensitze in den Synagogen",
+       "ref": "LUK.20.46"
+      },
+      {
+       "label": "Ehrenplätze bei den Gastmählern",
+       "ref": "LUK.20.46"
+      },
+      {
+       "label": "die Häuser der Witwen auffressen",
+       "ref": "LUK.20.47"
+      },
+      {
+       "label": "zum Schein lange beten",
+       "ref": "LUK.20.47"
+      },
+      {
+       "label": "Folge: «Die werden ein umso härteres Urteil empfangen»",
+       "ref": "LUK.20.47",
+       "role": "Folge"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-JUENGER",
+        "ref": "LUK.20.45-LUK.20.47",
+        "note": "während das ganze Volk zuhört"
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 17–24 und Buch Lukas; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-27",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue, keine Angleichung an Mt/Mk/Joh, textkritische Stellen) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Alle sechs Merkmale und die Folge als Raster; die Warnung gilt Verhaltensweisen, nicht einer Gruppe als Ganzer.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "LUK-020",
+  "level": "chapter",
+  "target": "TU-LUK-020-001-047",
+  "reference": "LUK.20.1-LUK.20.47",
+  "children": [
+   "LUK-020-001-008",
+   "LUK-020-009-019",
+   "LUK-020-020-026",
+   "LUK-020-027-040",
+   "LUK-020-041-044",
+   "LUK-020-045-047"
+  ],
+  "core_de": "Im Tempel wird Jesus von den Führenden befragt und auf die Probe gestellt: Auf die Frage nach seiner Vollmacht antwortet er mit der Gegenfrage nach der Taufe des Johannes; im Gleichnis von den Weinbauern, die den geliebten Sohn töten, erkennen die Hohepriester und Schriftgelehrten, dass es ihnen gilt; den Spitzeln antwortet er: «Gebt dem Kaiser zurück, was des Kaisers ist, und Gott, was Gottes ist!», den Sadduzäern, Gott sei nicht ein Gott von Toten, sondern von Lebenden; er fragt, wie der Christus Davids Sohn sein könne, wenn David ihn ‹Herr› nennt, und warnt die Jünger vor den Schriftgelehrten.",
+  "gist_de": "Im Tempel antwortet Jesus auf Fragen nach Vollmacht, Steuer und Auferstehung und stellt selbst die Frage nach Davids Sohn.",
+  "gsw": {
+   "gist_de": "Im Tempel antwortet Jesus uf Frage nach Vollmacht, Stüür und Uferstehig und stellt sälber d Frag nach em Sohn vom David."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "LUK.20.2-LUK.20.8",
+    "text_de": "«Mit welcher Vollmacht tust du das?» – die Gegenfrage nach Johannes.",
+    "reason_de": "Erster Abschnitt (Kriterium 1).",
+    "recognition_de": "Feld 1: die Frage nach der Vollmacht.",
+    "keywords": [
+     "Mit welcher Vollmacht tust du das?",
+     "Dann sage auch ich euch nicht, mit welcher Vollmacht ich das tue"
+    ]
+   },
+   {
+    "reference": "LUK.20.13-LUK.20.19",
+    "text_de": "Der geliebte Sohn getötet – der verworfene Stein wird Eckstein.",
+    "reason_de": "Zweiter Abschnitt (Kriterien 1 und 4).",
+    "recognition_de": "Feld 2: die Weinbauern.",
+    "keywords": [
+     "warfen ihn aus dem Weinberg hinaus und töteten ihn",
+     "Der Stein, den die Bauleute verworfen haben, der ist zum Eckstein geworden"
+    ],
+    "mode": "parable"
+   },
+   {
+    "reference": "LUK.20.25-LUK.20.38",
+    "text_de": "«Gebt dem Kaiser …, und Gott, was Gottes ist!» – «nicht ein Gott von Toten, sondern von Lebenden».",
+    "reason_de": "Dritter und vierter Abschnitt (Kriterium 1).",
+    "recognition_de": "Feld 3: Kaiser und Auferstehung.",
+    "keywords": [
+     "Dann gebt dem Kaiser zurück, was des Kaisers ist, und Gott, was Gottes ist!",
+     "Er ist aber nicht ein Gott von Toten, sondern von Lebenden"
+    ]
+   },
+   {
+    "reference": "LUK.20.41-LUK.20.47",
+    "text_de": "Davids Sohn und Herr – «Hütet euch vor den Schriftgelehrten».",
+    "reason_de": "Fünfter und sechster Abschnitt (Kriterium 1).",
+    "recognition_de": "Feld 4: Frage und Warnung.",
+    "keywords": [
+     "Wie sagen sie, der Christus sei Davids Sohn?",
+     "Hütet euch vor den Schriftgelehrten"
+    ],
+    "mode": "speech"
+   }
+  ],
+  "omitted_de": [
+   "Einzelheiten – stehen in den Abschnitten"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-HOHER-RAT",
+   "FIG-ROLLE-GUTSHERR",
+   "FIG-GRUPPE-WEINBAUERN",
+   "FIG-ROLLE-SOHN",
+   "FIG-GRUPPE-GEGNER",
+   "FIG-GRUPPE-SADDUZAEER",
+   "FIG-DAVID",
+   "FIG-GRUPPE-SCHRIFTGELEHRTE"
+  ],
+  "places": [
+   "FIG-ORT-TEMPEL"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Streitgespräche im Tempel: drei Fragen an Jesus, eine Gegenfrage von ihm",
+     "range": "LUK.20.1-LUK.20.47",
+     "elements": [
+      {
+       "label": "Die Frage nach der Vollmacht und die Gegenfrage nach Johannes",
+       "ref": "LUK.20.1-LUK.20.8",
+       "role": "1"
+      },
+      {
+       "label": "Gleichnis von den Weinbauern: der Sohn getötet; der verworfene Stein",
+       "ref": "LUK.20.9-LUK.20.19",
+       "role": "2"
+      },
+      {
+       "label": "Die Steuer für den Kaiser: «Gebt dem Kaiser …, und Gott, was Gottes ist!»",
+       "ref": "LUK.20.20-LUK.20.26",
+       "role": "3"
+      },
+      {
+       "label": "Die Frage nach der Auferstehung: Gott der Lebenden",
+       "ref": "LUK.20.27-LUK.20.40",
+       "role": "4"
+      },
+      {
+       "label": "Davids Sohn und Herr",
+       "ref": "LUK.20.41-LUK.20.44",
+       "role": "5"
+      },
+      {
+       "label": "Warnung vor den Schriftgelehrten",
+       "ref": "LUK.20.45-LUK.20.47",
+       "role": "6"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "fragen",
+        "refs": [
+         "LUK.20.3",
+         "LUK.20.21",
+         "LUK.20.27",
+         "LUK.20.40",
+         "LUK.20.41"
+        ]
+       }
+      ],
+      "interpretation": [
+       {
+        "note": "Dass nach [[LUK.20.40]] niemand mehr fragt und Jesus selbst die letzte Frage stellt ([[LUK.20.41-LUK.20.44]]), steht im Text; die Gliederung in Fragen und Gegenfrage ist eine redaktionelle Zusammenfassung."
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 17–24 und Buch Lukas; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-27",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue, keine Angleichung an Mt/Mk/Joh, textkritische Stellen) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden nach Korrektur",
+   "summary_de": "Alle sechs Abschnitte als Streitgespräche im Tempel; die Gliederung in Fragen und Gegenfrage als redaktionelle Zusammenfassung gekennzeichnet.",
+   "changes_de": [
+    "Zusammenfassung: Die Führenden antworten, sie wüssten es nicht ([[LUK.20.7]]), statt «weil sie nicht antworten»."
+   ]
+  }
+ }
+]

@@ -1087,4 +1087,4 @@ def run():
 
 
 if __name__ == "__main__":
-    run()
+    sys.exit("Stillgelegt am 2027-01-02: Der Text steht in scripts/authoring/texte_daten/LUK/, geschrieben wird mit buch_text.py LUK (docs/UEBERSETZEN.md, «Frühe Bücher überführen»)")

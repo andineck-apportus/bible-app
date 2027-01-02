@@ -1,0 +1,708 @@
+[
+ {
+  "suffix": "LUK-017-001-010",
+  "level": "section",
+  "target": "TU-LUK-017-001-010",
+  "reference": "LUK.17.1-LUK.17.10",
+  "core_de": "Jesus sagt seinen Jüngern: Verführungen kommen unvermeidlich, doch weh dem, durch den sie kommen; wenn der Bruder sündigt, soll man ihn zurechtweisen, und wenn er umkehrt, ihm vergeben, auch siebenmal am Tag; auf die Bitte der Apostel «Gib uns mehr Glauben!» sagt er, mit Glauben wie ein Senfkorn würden sie einem Maulbeerbaum gebieten, und er würde gehorchen; und wie ein Knecht, der getan hat, was ihm aufgetragen war, sollen sie sagen: «Wir sind unnütze Knechte; wir haben getan, was wir zu tun schuldig waren.»",
+  "gist_de": "Jesus spricht von Verführung, von Vergebung auch siebenmal am Tag, vom Glauben wie ein Senfkorn und von unnützen Knechten.",
+  "gsw": {
+   "gist_de": "Jesus redt vo Verfüerig, vo Vergäbig au sibemal am Tag, vom Glaube wien es Senfchorn und vo unnütze Chnächt."
+  },
+  "mode": "speech",
+  "voice": {
+   "speaker": "FIG-JESUS",
+   "addressee": "FIG-GRUPPE-JUENGER"
+  },
+  "moments": [
+   {
+    "reference": "LUK.17.1-LUK.17.4",
+    "text_de": "Weh dem, durch den Verführungen kommen; dem Bruder, der umkehrt, vergeben – auch siebenmal am Tag.",
+    "reason_de": "Erste zwei Worte der Reihe (Kriterien 1 und 2).",
+    "recognition_de": "Mühlstein und siebenmal vergeben.",
+    "keywords": [
+     "doch weh dem, durch den sie kommen",
+     "und wenn er umkehrt, vergib ihm"
+    ]
+   },
+   {
+    "reference": "LUK.17.5-LUK.17.6",
+    "text_de": "«Gib uns mehr Glauben!» – Glaube wie ein Senfkorn, und der Maulbeerbaum würde gehorchen.",
+    "reason_de": "Bitte der Apostel und Antwort (Kriterien 1 und 4).",
+    "recognition_de": "Senfkorn und Maulbeerbaum.",
+    "keywords": [
+     "Gib uns mehr Glauben!",
+     "Wenn ihr Glauben hättet wie ein Senfkorn"
+    ]
+   },
+   {
+    "reference": "LUK.17.7-LUK.17.10",
+    "text_de": "Der Knecht dient zuerst seinem Herrn – «Wir sind unnütze Knechte».",
+    "reason_de": "Schlussglied der Reihe (Kriterien 1 und 2).",
+    "recognition_de": "Der Knecht mit der Schürze.",
+    "keywords": [
+     "Wir sind unnütze Knechte"
+    ],
+    "mode": "parable"
+   }
+  ],
+  "omitted_de": [
+   "Die Einzelheiten der Bildworte (Pflügen, Vieh hüten, Abendessen) – nur so weit genannt, wie sie die Aussage tragen",
+   "Wie die vier Worte zusammenhängen, sagt der Text nicht; sie stehen als Reihe nebeneinander, ohne verbindendes «denn»",
+   "Das Senfkorn-Wort ist ein Bildwort im Irrealis; ein versetzter Baum wird nicht als Geschehen gezeigt"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-JUENGER",
+   "FIG-ROLLE-DIENER"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "series",
+     "subtype": "vier Worte an die Jünger",
+     "range": "LUK.17.1-LUK.17.10",
+     "elements": [
+      {
+       "label": "Verführungen kommen unvermeidlich – doch weh dem, durch den sie kommen; besser ein Mühlstein um den Hals, als einen dieser Kleinen zu Fall bringen",
+       "ref": "LUK.17.1-LUK.17.2",
+       "role": "1"
+      },
+      {
+       "label": "Der Bruder: zurechtweisen und vergeben",
+       "ref": "LUK.17.3-LUK.17.4",
+       "role": "2",
+       "child": "s2"
+      },
+      {
+       "label": "Die Apostel: «Gib uns mehr Glauben!» – Jesus: Glaube wie ein Senfkorn, und der Maulbeerbaum würde gehorchen",
+       "ref": "LUK.17.5-LUK.17.6",
+       "role": "3"
+      },
+      {
+       "label": "Der Knecht und die unnützen Knechte",
+       "ref": "LUK.17.7-LUK.17.10",
+       "role": "4",
+       "child": "s3"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-JUENGER",
+        "ref": "LUK.17.1-LUK.17.4"
+       },
+       {
+        "who": "die Apostel",
+        "to": "FIG-JESUS",
+        "ref": "LUK.17.5"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "die Apostel",
+        "ref": "LUK.17.6-LUK.17.10"
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Irrealis",
+        "ref": "LUK.17.6",
+        "note": "«Wenn ihr Glauben hättet …, würdet ihr … sagen» – ein Bildwort, kein Bericht."
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "condition",
+     "range": "LUK.17.3-LUK.17.4",
+     "elements": [
+      {
+       "label": "Wenn dein Bruder sündigt → weise ihn zurecht",
+       "ref": "LUK.17.3",
+       "role": "Bedingung → Folge"
+      },
+      {
+       "label": "Wenn er umkehrt → vergib ihm",
+       "ref": "LUK.17.3",
+       "role": "Bedingung → Folge"
+      },
+      {
+       "label": "Auch wenn er siebenmal am Tag sündigt und siebenmal sagt «Es tut mir leid» → sollst du ihm vergeben",
+       "ref": "LUK.17.4",
+       "role": "Steigerung"
+      }
+     ],
+     "visual": "switch",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "parable",
+     "range": "LUK.17.7-LUK.17.10",
+     "elements": [
+      {
+       "label": "Bild: Der Herr sagt dem Knecht nicht «setz dich zu Tisch», sondern «bediene mich»; er dankt ihm nicht dafür",
+       "ref": "LUK.17.7-LUK.17.9",
+       "role": "Bildhälfte"
+      },
+      {
+       "label": "Sache: «So auch ihr: … Wir sind unnütze Knechte; wir haben getan, was wir zu tun schuldig waren»",
+       "ref": "LUK.17.10",
+       "role": "Sachhälfte"
+      }
+     ],
+     "visual": "levels",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 17–24 und Buch Lukas; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-27",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue, keine Angleichung an Mt/Mk/Joh, textkritische Stellen) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Vier Worte an die Jünger als Reihe, ohne erfundene Verbindung; das Senfkorn-Wort als Irrealis gekennzeichnet; Bedingungen und Steigerung beim Vergeben vollständig.",
+   "changes_de": []
+  }
+ },
+ {
+  "suffix": "LUK-017-011-019",
+  "level": "section",
+  "target": "TU-LUK-017-011-019",
+  "reference": "LUK.17.11-LUK.17.19",
+  "core_de": "Auf dem Weg nach Jerusalem rufen zehn aussätzige Männer von fern: «Jesus, Meister, hab Erbarmen mit uns!»; Jesus schickt sie zu den Priestern, und während sie hingehen, werden sie rein; nur einer, ein Samaritaner, kehrt um, preist Gott, fällt Jesus zu Füssen und dankt; Jesus fragt: «Wo sind aber die neun?» – keiner ausser diesem Fremden ist zurückgekehrt, um Gott die Ehre zu geben –, und sagt zu ihm: «Steh auf und geh! Dein Glaube hat dich gerettet.»",
+  "gist_de": "Zehn Aussätzige werden rein, doch nur einer, ein Samaritaner, kehrt um und dankt; Jesus sagt zu ihm: «Dein Glaube hat dich gerettet.»",
+  "gsw": {
+   "gist_de": "Zäh Ussätzigi wärded rein, aber nur eine, en Samaritaner, chehrt um und dankt; Jesus seit zuen em: «Din Glaube hät dich grettet.»"
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "LUK.17.12-LUK.17.14",
+    "text_de": "Zehn Aussätzige rufen von fern um Erbarmen; «Geht und zeigt euch den Priestern!» – unterwegs werden sie rein.",
+    "reason_de": "Anfang und Heilung (Kriterien 2 und 3).",
+    "recognition_de": "Zehn Aussätzige in der Ferne.",
+    "keywords": [
+     "Jesus, Meister, hab Erbarmen mit uns!",
+     "Geht und zeigt euch den Priestern!",
+     "Und während sie hingingen, wurden sie rein"
+    ]
+   },
+   {
+    "reference": "LUK.17.15-LUK.17.16",
+    "text_de": "Einer kehrt um, preist Gott, fällt Jesus zu Füssen und dankt – ein Samaritaner.",
+    "reason_de": "Wendepunkt (Kriterien 1 und 4).",
+    "recognition_de": "Der eine kniet und dankt.",
+    "keywords": [
+     "kehrte um und pries Gott mit lauter Stimme",
+     "Und er war ein Samaritaner"
+    ]
+   },
+   {
+    "reference": "LUK.17.17-LUK.17.19",
+    "text_de": "«Wo sind aber die neun?» – «Steh auf und geh! Dein Glaube hat dich gerettet.»",
+    "reason_de": "Ausgang und Wort Jesu (Kriterien 1 und 2).",
+    "recognition_de": "Die Frage nach den neun.",
+    "keywords": [
+     "Wo sind aber die neun?",
+     "Dein Glaube hat dich gerettet"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Ortsangabe «mitten durch Samarien und Galiläa» – nur der Weg nach Jerusalem genannt",
+   "Die neun im Bild nicht einzeln: Die zehn erscheinen als zwei Aussätzige mit dem Band «zehn aussätzige Männer»; das Lexikon hat keine Gruppe der Aussätzigen"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-ROLLE-AUSSAETZIGER"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "range": "LUK.17.11-LUK.17.19",
+     "elements": [
+      {
+       "label": "Auf dem Weg nach Jerusalem: zehn aussätzige Männer bleiben in der Ferne stehen und rufen: «Jesus, Meister, hab Erbarmen mit uns!»",
+       "ref": "LUK.17.11-LUK.17.13",
+       "role": "Bitte"
+      },
+      {
+       "label": "«Geht und zeigt euch den Priestern!» – während sie hingehen, werden sie rein",
+       "ref": "LUK.17.14",
+       "role": "Weisung und Heilung"
+      },
+      {
+       "label": "Zehn rein – einer kehrt zurück",
+       "ref": "LUK.17.15-LUK.17.18",
+       "role": "Wende",
+       "child": "s2"
+      },
+      {
+       "label": "«Steh auf und geh! Dein Glaube hat dich gerettet.»",
+       "ref": "LUK.17.19",
+       "role": "Ausgang"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-ROLLE-AUSSAETZIGER",
+        "to": "FIG-JESUS",
+        "ref": "LUK.17.13"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-ROLLE-AUSSAETZIGER",
+        "ref": "LUK.17.14"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "ohne Angabe (Frage in die Runde)",
+        "ref": "LUK.17.17-LUK.17.18"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-ROLLE-AUSSAETZIGER",
+        "ref": "LUK.17.19"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "subtype": "zehn ↔ einer",
+     "range": "LUK.17.14-LUK.17.18",
+     "elements": [
+      {
+       "label": "Die zehn werden rein",
+       "ref": "LUK.17.14",
+       "role": "alle"
+      },
+      {
+       "label": "Einer sieht, dass er geheilt ist, kehrt um, preist Gott, fällt zu Jesu Füssen und dankt – ein Samaritaner",
+       "ref": "LUK.17.15-LUK.17.16",
+       "role": "einer"
+      },
+      {
+       "label": "«Wo sind aber die neun? … ausser diesem Fremden?»",
+       "ref": "LUK.17.17-LUK.17.18",
+       "role": "Frage Jesu"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 17–24 und Buch Lukas; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-27",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue, keine Angleichung an Mt/Mk/Joh, textkritische Stellen) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden nach Korrektur",
+   "summary_de": "Ablauf Bitte – Weisung – Heilung unterwegs – Rückkehr des einen – Frage nach den neun – Zuspruch vollständig; die zehn als zwei Figuren mit Band begründet.",
+   "changes_de": [
+    "Strukturanalyse: Angesprochene der Frage «Wo sind aber die neun?» ([[LUK.17.17-LUK.17.18]]) «ohne Angabe» statt «Umstehende» (der Text nennt sie nicht)."
+   ]
+  }
+ },
+ {
+  "suffix": "LUK-017-020-037",
+  "level": "section",
+  "target": "TU-LUK-017-020-037",
+  "reference": "LUK.17.20-LUK.17.37",
+  "core_de": "Auf die Frage der Pharisäer, wann das Reich Gottes kommt, antwortet Jesus: Es kommt nicht so, dass man es beobachten könnte, «denn seht, das Reich Gottes ist mitten unter euch»; den Jüngern kündigt er an: Man wird sagen «Seht, dort!», doch wie der Blitz wird der Menschensohn an seinem Tag sein, zuerst aber muss er viel leiden und verworfen werden; wie in den Tagen Noahs und Lots assen und tranken die Menschen, bis das Verderben kam, so wird es an dem Tag sein, an dem der Menschensohn offenbart wird: Wer sein Leben zu bewahren sucht, wird es verlieren, wer es aber verliert, wird es am Leben erhalten, und von zweien wird der eine mitgenommen und der andere zurückgelassen; auf die Frage «Wo, Herr?» antwortet er: «Wo der Leichnam ist, dort werden sich auch die Geier sammeln.»",
+  "gist_de": "Jesus sagt den Pharisäern, das Reich Gottes sei mitten unter ihnen, und den Jüngern, der Tag des Menschensohns komme plötzlich wie in den Tagen Noahs und Lots.",
+  "gsw": {
+   "gist_de": "Jesus seit de Pharisäer, s Riich vo Gott seig zmitzt under ine, und de Jünger, de Tag vom Mänschesohn chömi plötzlich wie i de Täg vom Noah und vom Lot."
+  },
+  "mode": "apocalyptic",
+  "voice": {
+   "speaker": "FIG-JESUS",
+   "addressee": "FIG-GRUPPE-JUENGER"
+  },
+  "moments": [
+   {
+    "reference": "LUK.17.20-LUK.17.21",
+    "text_de": "Das Reich Gottes kommt nicht so, dass man es beobachten könnte – «das Reich Gottes ist mitten unter euch».",
+    "reason_de": "Erste Frage und Antwort (Kriterien 1 und 2).",
+    "recognition_de": "Pharisäer fragen nach dem Wann.",
+    "keywords": [
+     "Das Reich Gottes kommt nicht so, dass man es beobachten könnte",
+     "das Reich Gottes ist mitten unter euch"
+    ]
+   },
+   {
+    "reference": "LUK.17.24-LUK.17.30",
+    "text_de": "Wie der Blitz – zuerst muss er viel leiden; wie in den Tagen Noahs und Lots, so am Tag des Menschensohns.",
+    "reason_de": "Kern der Ankündigung mit den zwei Beispielen (Kriterien 1 und 4).",
+    "recognition_de": "Noah und Lot.",
+    "keywords": [
+     "wie der Blitz",
+     "Zuerst aber muss er viel leiden",
+     "wie es in den Tagen Noahs war",
+     "wie es in den Tagen Lots war"
+    ]
+   },
+   {
+    "reference": "LUK.17.32-LUK.17.37",
+    "text_de": "«Denkt an die Frau Lots!» – der eine mitgenommen, der andere zurückgelassen – «Wo, Herr?»",
+    "reason_de": "Mahnung, Scheidung und Schlusswort (Kriterien 2 und 3).",
+    "recognition_de": "Zwei im Bett, zwei an der Mühle.",
+    "keywords": [
+     "Denkt an die Frau Lots!",
+     "der eine wird mitgenommen und der andere zurückgelassen",
+     "Wo der Leichnam ist, dort werden sich auch die Geier sammeln"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Mahnungen für Dach und Feld ([[LUK.17.31]]) – in der Zusammenfassung knapp, im Bild nicht eigens",
+   "Wohin «mitgenommen» wird und was «zurückgelassen» heisst, sagt der Text nicht; nicht gedeutet",
+   "Das Bildwort vom Leichnam und den Geiern bleibt ungedeutet",
+   "[[LUK.17.36]] fehlt in der Grundlage der Arbeitsübersetzung (siehe Textfassungen); nicht verdichtet"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-PHARISAEER",
+   "FIG-GRUPPE-JUENGER"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "dialogue",
+     "subtype": "zwei Fragen, zwei Antworten",
+     "range": "LUK.17.20-LUK.17.37",
+     "elements": [
+      {
+       "label": "Pharisäer: Wann kommt das Reich Gottes?",
+       "ref": "LUK.17.20",
+       "role": "Frage 1"
+      },
+      {
+       "label": "Jesus: nicht so, dass man es beobachten könnte; nicht «Seht, hier!» oder «Dort!» – «das Reich Gottes ist mitten unter euch»",
+       "ref": "LUK.17.20-LUK.17.21",
+       "role": "Antwort 1"
+      },
+      {
+       "label": "Zu den Jüngern: der Tag des Menschensohns",
+       "ref": "LUK.17.22-LUK.17.35",
+       "role": "Rede",
+       "child": "s2"
+      },
+      {
+       "label": "Jünger: «Wo, Herr?»",
+       "ref": "LUK.17.37",
+       "role": "Frage 2"
+      },
+      {
+       "label": "Jesus: «Wo der Leichnam ist, dort werden sich auch die Geier sammeln.»",
+       "ref": "LUK.17.37",
+       "role": "Antwort 2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GRUPPE-PHARISAEER",
+        "to": "FIG-JESUS",
+        "ref": "LUK.17.20"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-PHARISAEER",
+        "ref": "LUK.17.20-LUK.17.21"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-JUENGER",
+        "ref": "LUK.17.22-LUK.17.37"
+       }
+      ],
+      "modality": [
+       {
+        "kind": "Ankündigung",
+        "ref": "LUK.17.22-LUK.17.35",
+        "note": "Alles über den Tag des Menschensohns ist Ankündigung in der Zukunft, kein Bericht."
+       }
+      ],
+      "text_forms": [
+       {
+        "ref": "LUK.17.35",
+        "note": "[[LUK.17.36]] («Zwei werden auf dem Feld sein …», vgl. [[MAT.24.40]]) steht nicht im SBLGNT, der Grundlage der Arbeitsübersetzung; spätere Handschriften haben ihn. Verdichtet wird ohne ihn."
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "sequence",
+     "subtype": "Ablauf der Ankündigung",
+     "range": "LUK.17.22-LUK.17.35",
+     "elements": [
+      {
+       "label": "Tage kommen, da werdet ihr euch sehnen, einen der Tage des Menschensohns zu sehen; «Seht, dort!» – geht nicht hin",
+       "ref": "LUK.17.22-LUK.17.23",
+       "role": "Warnung"
+      },
+      {
+       "label": "Wie der Blitz von einem Ende des Himmels bis zum anderen – so der Menschensohn an seinem Tag",
+       "ref": "LUK.17.24",
+       "role": "Vergleich"
+      },
+      {
+       "label": "Zuerst aber muss er viel leiden und von diesem Geschlecht verworfen werden",
+       "ref": "LUK.17.25",
+       "role": "zuerst"
+      },
+      {
+       "label": "Wie in den Tagen Noahs und Lots",
+       "ref": "LUK.17.26-LUK.17.30",
+       "role": "Vergleich",
+       "child": "s3"
+      },
+      {
+       "label": "An jenem Tag nicht zurückkehren – «Denkt an die Frau Lots!» – wer sein Leben zu bewahren sucht, wird es verlieren; wer es verliert, wird es am Leben erhalten",
+       "ref": "LUK.17.31-LUK.17.33",
+       "role": "Mahnung"
+      },
+      {
+       "label": "Zwei und zwei: mitgenommen ↔ zurückgelassen",
+       "ref": "LUK.17.34-LUK.17.35",
+       "role": "Scheidung",
+       "child": "s4"
+      }
+     ],
+     "visual": "timeline",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "parallel",
+     "subtype": "zwei gleich gebaute Beispiele",
+     "range": "LUK.17.26-LUK.17.30",
+     "elements": [
+      {
+       "label": "Tage Noahs: sie assen, tranken, heirateten … bis Noah in die Arche ging; die Flut kam und vernichtete alle",
+       "ref": "LUK.17.26-LUK.17.27",
+       "role": "Beispiel 1"
+      },
+      {
+       "label": "Tage Lots: sie assen, tranken, kauften, verkauften, pflanzten, bauten; als Lot aus Sodom wegging, regnete es Feuer und Schwefel und vernichtete alle",
+       "ref": "LUK.17.28-LUK.17.29",
+       "role": "Beispiel 2"
+      },
+      {
+       "label": "«Genauso wird es an dem Tag sein, an dem der Menschensohn offenbart wird»",
+       "ref": "LUK.17.30",
+       "role": "Sache"
+      }
+     ],
+     "features": {
+      "crossref": [
+       {
+        "ref": "GEN.7",
+        "note": "Noah und die Flut"
+       },
+       {
+        "ref": "GEN.19",
+        "note": "Lot und Sodom"
+       }
+      ]
+     },
+     "visual": "columns",
+     "basis": "text"
+    },
+    {
+     "id": "s4",
+     "pattern": "contrast",
+     "subtype": "Paarreihe",
+     "range": "LUK.17.34-LUK.17.35",
+     "elements": [
+      {
+       "label": "Zwei in einem Bett: der eine mitgenommen ↔ der andere zurückgelassen",
+       "ref": "LUK.17.34"
+      },
+      {
+       "label": "Zwei Frauen mahlen Korn: die eine mitgenommen ↔ die andere zurückgelassen",
+       "ref": "LUK.17.35"
+      }
+     ],
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 17–24 und Buch Lukas; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-27",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue, keine Angleichung an Mt/Mk/Joh, textkritische Stellen) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden nach Korrektur",
+   "summary_de": "Zwei Fragen und zwei Antworten, die Rede als Ankündigung; Noah und Lot als gleich gebaute Beispiele, Scheidung als Paarreihe; [[LUK.17.36]] als fehlend in der Textgrundlage vermerkt.",
+   "changes_de": [
+    "Kernaussage, Zusammenfassung und Bild (Feld 3): die Antithese [[LUK.17.33]] vollständig – auch «wer es aber verliert, wird es am Leben erhalten».",
+    "Zusammenfassung: «beim Kornmahlen» statt «an der Mühle» ([[LUK.17.35]])."
+   ]
+  }
+ },
+ {
+  "suffix": "LUK-017",
+  "level": "chapter",
+  "target": "TU-LUK-017-001-037",
+  "reference": "LUK.17.1-LUK.17.37",
+  "children": [
+   "LUK-017-001-010",
+   "LUK-017-011-019",
+   "LUK-017-020-037"
+  ],
+  "core_de": "Jesus lehrt die Jünger, dem Bruder, der umkehrt, zu vergeben, auch siebenmal am Tag, spricht vom Glauben wie ein Senfkorn und von den unnützen Knechten; von zehn geheilten Aussätzigen kehrt nur einer, ein Samaritaner, zurück, um Gott die Ehre zu geben, und hört: «Dein Glaube hat dich gerettet»; den Pharisäern sagt er, das Reich Gottes sei mitten unter ihnen, und den Jüngern kündigt er den Tag des Menschensohns an, der kommen wird wie in den Tagen Noahs und Lots.",
+  "gist_de": "Jesus lehrt Vergebung und Glauben, ein geheilter Samaritaner dankt, und Jesus spricht vom Kommen des Reiches und des Menschensohns.",
+  "gsw": {
+   "gist_de": "Jesus lehrt Vergäbig und Glaube, en gheilte Samaritaner dankt, und Jesus redt vom Choo vom Riich und vom Mänschesohn."
+  },
+  "mode": "speech",
+  "voice": {
+   "speaker": "FIG-JESUS",
+   "addressee": "FIG-GRUPPE-JUENGER"
+  },
+  "moments": [
+   {
+    "reference": "LUK.17.3-LUK.17.10",
+    "text_de": "Vergeben, auch siebenmal am Tag – Glaube wie ein Senfkorn – «Wir sind unnütze Knechte».",
+    "reason_de": "Erster Abschnitt (Kriterium 1).",
+    "recognition_de": "Feld 1: vier Worte.",
+    "keywords": [
+     "und wenn er umkehrt, vergib ihm",
+     "Wir sind unnütze Knechte"
+    ]
+   },
+   {
+    "reference": "LUK.17.15-LUK.17.19",
+    "text_de": "Einer kehrt um und dankt, ein Samaritaner – «Dein Glaube hat dich gerettet».",
+    "reason_de": "Zweiter Abschnitt (Kriterien 1 und 4).",
+    "recognition_de": "Feld 2: der eine Samaritaner.",
+    "keywords": [
+     "Und er war ein Samaritaner",
+     "Dein Glaube hat dich gerettet"
+    ],
+    "mode": "narrative"
+   },
+   {
+    "reference": "LUK.17.20-LUK.17.30",
+    "text_de": "«das Reich Gottes ist mitten unter euch» – wie in den Tagen Noahs und Lots.",
+    "reason_de": "Dritter Abschnitt (Kriterien 1 und 2).",
+    "recognition_de": "Feld 3: Noah und Lot.",
+    "keywords": [
+     "das Reich Gottes ist mitten unter euch",
+     "wie es in den Tagen Noahs war"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Einzelheiten – stehen in den Abschnitten"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-JUENGER",
+   "FIG-ROLLE-AUSSAETZIGER",
+   "FIG-GRUPPE-PHARISAEER"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "drei Abschnitte auf dem Weg nach Jerusalem",
+     "range": "LUK.17.1-LUK.17.37",
+     "elements": [
+      {
+       "label": "Vier Worte an die Jünger: Verführung, Vergebung, Glaube, unnütze Knechte",
+       "ref": "LUK.17.1-LUK.17.10",
+       "role": "1"
+      },
+      {
+       "label": "Zehn Aussätzige werden rein, einer, ein Samaritaner, kehrt zurück und dankt",
+       "ref": "LUK.17.11-LUK.17.19",
+       "role": "2"
+      },
+      {
+       "label": "Das Reich Gottes mitten unter euch; der Tag des Menschensohns wie in den Tagen Noahs und Lots",
+       "ref": "LUK.17.20-LUK.17.37",
+       "role": "3"
+      }
+     ],
+     "features": {
+      "leitwort": [
+       {
+        "word": "Glaube",
+        "refs": [
+         "LUK.17.5",
+         "LUK.17.6",
+         "LUK.17.19"
+        ]
+       }
+      ],
+      "interpretation": [
+       {
+        "note": "Das Wort «Glaube» verbindet den ersten und den zweiten Abschnitt ([[LUK.17.5-LUK.17.6]], [[LUK.17.19]]); eine weitere Verbindung stellt der Text nicht her."
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 17–24 und Buch Lukas; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-27",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue, keine Angleichung an Mt/Mk/Joh, textkritische Stellen) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden nach Korrektur",
+   "summary_de": "Alle drei Abschnitte in Struktur, Zusammenfassung und Kapitelbild; das Leitwort «Glaube» als Beobachtung.",
+   "changes_de": [
+    "Zusammenfassung: Die Aussätzigen werden rein, während sie zu den Priestern gehen, nicht «auf sein Wort hin» (der Text verbindet beides nicht ursächlich); sprachlich geglättet («um, um»).",
+    "Kapitelbild Feld 3: Titel nach [[LUK.17.26]] statt «Das Reich Gottes ist mitten unter euch» – das Wort gilt den Pharisäern, die Spalten Noah und Lot der Rede an die Jünger; Legende Feld 2 sprachlich."
+   ]
+  }
+ }
+]

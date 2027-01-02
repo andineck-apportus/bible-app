@@ -1,0 +1,1020 @@
+[
+ {
+  "suffix": "LUK-010-001-012",
+  "level": "section",
+  "target": "TU-LUK-010-001-012",
+  "reference": "LUK.10.1-LUK.10.12",
+  "core_de": "Der Herr bestimmt zweiundsiebzig andere und sendet sie zu zweit vor sich her; er sagt: Die Ernte ist gross, die Arbeiter sind wenige, bittet den Herrn der Ernte um Arbeiter; er sendet sie wie Lämmer mitten unter Wölfe, ohne Geldbeutel, Tasche und Sandalen; wo ein Haus oder eine Stadt sie aufnimmt, sollen sie Frieden wünschen, bleiben, essen, die Kranken heilen und sagen: «Das Reich Gottes ist euch nahe gekommen»; wo man sie nicht aufnimmt, sollen sie den Staub abwischen und doch sagen, dass das Reich Gottes nahe gekommen ist – Sodom wird es an jenem Tag erträglicher ergehen als jener Stadt.",
+  "gist_de": "Jesus sendet zweiundsiebzig zu zweit aus wie Lämmer unter Wölfe, zu heilen und zu sagen: «Das Reich Gottes ist euch nahe gekommen.»",
+  "gsw": {
+   "gist_de": "Jesus schickt zweiesibezg zu zweit us wie Lämmer under Wölf, zum heile und säge: «S Riich vo Gott isch öi nöch choo.»"
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "LUK.10.1-LUK.10.3",
+    "text_de": "Zweiundsiebzig, zu zweit gesandt; «Die Ernte ist zwar gross, die Arbeiter aber sind wenige»; «wie Lämmer mitten unter Wölfe».",
+    "reason_de": "Anlass und Auftrag (Kriterien 2 und 3).",
+    "recognition_de": "Lämmer unter Wölfen.",
+    "keywords": [
+     "sandte sie zu zweit vor sich her",
+     "Die Ernte ist zwar gross, die Arbeiter aber sind wenige",
+     "ich sende euch wie Lämmer mitten unter Wölfe"
+    ]
+   },
+   {
+    "reference": "LUK.10.5-LUK.10.12",
+    "text_de": "Nimmt man euch auf: Friede, bleiben, essen, heilen, «Das Reich Gottes ist euch nahe gekommen»; nimmt man euch nicht auf: den Staub abwischen, «das Reich Gottes ist nahe gekommen»; Sodom erträglicher.",
+    "reason_de": "Beide Zweige der Weiche (Kriterium 1; Regel 1).",
+    "recognition_de": "Friede diesem Haus – Staub abwischen.",
+    "keywords": [
+     "Friede diesem Haus!",
+     "Das Reich Gottes ist euch nahe gekommen",
+     "Selbst den Staub aus eurer Stadt",
+     "Sodom wird es an jenem Tag erträglicher ergehen"
+    ],
+    "mode": "instruction"
+   }
+  ],
+  "omitted_de": [
+   "Einzelheiten (nicht grüssen, nicht von Haus zu Haus ziehen, der Arbeiter ist seines Lohnes wert) – in der Zusammenfassung knapp"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-JUENGER"
+  ],
+  "places": [
+   "FIG-ORT-HAUS",
+   "FIG-ORT-STADT"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Sendung – Rede",
+     "range": "LUK.10.1-LUK.10.12",
+     "elements": [
+      {
+       "label": "Zweiundsiebzig bestimmt und zu zweit vorausgesandt",
+       "ref": "LUK.10.1",
+       "role": "Sendung"
+      },
+      {
+       "label": "Ernte gross, Arbeiter wenige: bittet den Herrn der Ernte",
+       "ref": "LUK.10.2",
+       "role": "Bitte"
+      },
+      {
+       "label": "Wie Lämmer unter Wölfe; nichts mitnehmen, unterwegs niemanden grüssen",
+       "ref": "LUK.10.3-LUK.10.4",
+       "role": "Weisung"
+      },
+      {
+       "label": "Aufnahme oder Ablehnung",
+       "ref": "LUK.10.5-LUK.10.12",
+       "role": "Weiche",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-JUENGER",
+        "ref": "LUK.10.2-LUK.10.12"
+       }
+      ],
+      "text_forms": [
+       {
+        "ref": "LUK.10.1",
+        "note": "Die Handschriften lesen teils «siebzig», teils «zweiundsiebzig»; die Arbeitsübersetzung folgt «zweiundsiebzig»."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "condition",
+     "subtype": "aufgenommen ↔ nicht aufgenommen",
+     "range": "LUK.10.5-LUK.10.12",
+     "elements": [
+      {
+       "label": "Haus: «Friede diesem Haus!» – ist dort ein Sohn des Friedens, ruht der Friede auf ihm, sonst kehrt er zurück",
+       "ref": "LUK.10.5-LUK.10.7",
+       "role": "Bedingung 1"
+      },
+      {
+       "label": "Stadt nimmt euch auf → esst, heilt die Kranken, sagt: «Das Reich Gottes ist euch nahe gekommen»",
+       "ref": "LUK.10.8-LUK.10.9",
+       "role": "ja"
+      },
+      {
+       "label": "Stadt nimmt euch nicht auf → Staub abwischen; «doch … das Reich Gottes ist nahe gekommen»",
+       "ref": "LUK.10.10-LUK.10.11",
+       "role": "nein"
+      },
+      {
+       "label": "Sodom wird es an jenem Tag erträglicher ergehen als jener Stadt",
+       "ref": "LUK.10.12",
+       "role": "Folge"
+      }
+     ],
+     "visual": "switch",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 9–16; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Sendung, Bitte um Arbeiter, Weisungen und beide Zweige (aufgenommen / nicht aufgenommen) vollständig; Lesart siebzig / zweiundsiebzig vermerkt."
+  }
+ },
+ {
+  "suffix": "LUK-010-013-016",
+  "level": "section",
+  "target": "TU-LUK-010-013-016",
+  "reference": "LUK.10.13-LUK.10.16",
+  "core_de": "Jesus ruft Wehe über Chorazin und Betsaida, denn Tyrus und Sidon wären bei solchen Machttaten längst umgekehrt, und es wird ihnen im Gericht erträglicher ergehen; Kafarnaum wird nicht bis zum Himmel erhoben, sondern bis ins Totenreich hinabgestossen; und er sagt: Wer euch hört, hört mich, wer euch ablehnt, lehnt mich ab, wer mich ablehnt, lehnt den ab, der mich gesandt hat.",
+  "gist_de": "Jesus ruft Wehe über Chorazin, Betsaida und Kafarnaum, die trotz seiner Machttaten nicht umgekehrt sind.",
+  "gsw": {
+   "gist_de": "Jesus rüeft Weh über Chorazin, Betsaida und Kafarnaum, wo trotz sine Machttate nöd umgchehrt sind."
+  },
+  "mode": "speech",
+  "voice": {
+   "speaker": "FIG-JESUS",
+   "addressee": "FIG-GRUPPE-JUENGER"
+  },
+  "moments": [
+   {
+    "reference": "LUK.10.13-LUK.10.15",
+    "text_de": "Weh Chorazin und Betsaida – Tyrus und Sidon wären umgekehrt, ihnen wird es erträglicher ergehen; Kafarnaum bis ins Totenreich.",
+    "reason_de": "Reihe der Wehe mit Begründung (Kriterium 1; Regel 1).",
+    "recognition_de": "Weh dir, Chorazin!",
+    "keywords": [
+     "Weh dir, Chorazin! Weh dir, Betsaida!",
+     "wären sie längst umgekehrt",
+     "Bis ins Totenreich wirst du hinabgestossen werden"
+    ]
+   },
+   {
+    "reference": "LUK.10.16",
+    "text_de": "Wer euch hört, hört mich; wer euch ablehnt, lehnt mich ab, und den, der mich gesandt hat.",
+    "reason_de": "Schlusswort, Kette (Kriterium 1).",
+    "recognition_de": "Hören und ablehnen.",
+    "keywords": [
+     "Wer euch hört, hört mich",
+     "lehnt den ab, der mich gesandt hat"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Nichts Wesentliches"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-JUENGER"
+  ],
+  "places": [
+   "FIG-ORT-STADT"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "form",
+     "subtype": "Weheruf über drei Städte",
+     "form_type": "woe",
+     "range": "LUK.10.13-LUK.10.16",
+     "elements": [
+      {
+       "label": "Weh dir, Chorazin! Weh dir, Betsaida! – denn Tyrus und Sidon wären längst umgekehrt",
+       "ref": "LUK.10.13",
+       "role": "Wehe – Grund"
+      },
+      {
+       "label": "Tyrus und Sidon wird es im Gericht erträglicher ergehen als euch",
+       "ref": "LUK.10.14",
+       "role": "Folge"
+      },
+      {
+       "label": "Kafarnaum: nicht bis zum Himmel erhoben – bis ins Totenreich hinabgestossen",
+       "ref": "LUK.10.15",
+       "role": "Wehe – Folge"
+      },
+      {
+       "label": "Kette des Hörens und Ablehnens",
+       "ref": "LUK.10.16",
+       "role": "Schluss",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-JUENGER",
+        "ref": "LUK.10.13-LUK.10.16"
+       }
+      ],
+      "genre": [
+       {
+        "note": "Weheruf (Forschungsbegriff)"
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "cause",
+     "subtype": "Kette: ihr → ich → der mich gesandt hat",
+     "range": "LUK.10.16",
+     "elements": [
+      {
+       "label": "Wer euch hört, hört mich",
+       "ref": "LUK.10.16",
+       "role": "1"
+      },
+      {
+       "label": "wer euch ablehnt, lehnt mich ab",
+       "ref": "LUK.10.16",
+       "role": "2"
+      },
+      {
+       "label": "wer mich ablehnt, lehnt den ab, der mich gesandt hat",
+       "ref": "LUK.10.16",
+       "role": "3"
+      }
+     ],
+     "visual": "arrows",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 9–16; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Weherufe über drei Städte und die Kette hören – ablehnen vollständig."
+  }
+ },
+ {
+  "suffix": "LUK-010-017-020",
+  "level": "section",
+  "target": "TU-LUK-010-017-020",
+  "reference": "LUK.10.17-LUK.10.20",
+  "core_de": "Die Zweiundsiebzig kehren voll Freude zurück: «Herr, sogar die Dämonen unterwerfen sich uns in deinem Namen!»; Jesus sagt: «Ich sah den Satan wie einen Blitz vom Himmel fallen» und er hat ihnen Vollmacht gegeben über die ganze Macht des Feindes; doch sie sollen sich nicht darüber freuen, dass die Geister sich ihnen unterwerfen, sondern darüber, dass ihre Namen im Himmel aufgeschrieben sind.",
+  "gist_de": "Die Zweiundsiebzig kehren voll Freude zurück; Jesus sagt: Freut euch, dass eure Namen im Himmel aufgeschrieben sind.",
+  "gsw": {
+   "gist_de": "Di Zweiesibezg chömed voll Fröid zrugg; Jesus seit: Fröied öi, dass öii Näme im Himmel ufgschribe sind."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "LUK.10.17-LUK.10.18",
+    "text_de": "Freude: «sogar die Dämonen unterwerfen sich uns» – «Ich sah den Satan wie einen Blitz vom Himmel fallen.»",
+    "reason_de": "Anlass und Bildwort (Kriterien 2 und 4).",
+    "recognition_de": "Satan wie ein Blitz.",
+    "keywords": [
+     "kehrten mit Freude zurück",
+     "Ich sah den Satan wie einen Blitz vom Himmel fallen"
+    ]
+   },
+   {
+    "reference": "LUK.10.19-LUK.10.20",
+    "text_de": "Vollmacht über die Macht des Feindes; freut euch nicht darüber …, freut euch, dass eure Namen im Himmel aufgeschrieben sind.",
+    "reason_de": "Kernaussage als Gegensatz (Kriterium 1; Regel 2).",
+    "recognition_de": "Namen im Himmel.",
+    "keywords": [
+     "ich habe euch die Vollmacht gegeben",
+     "freut euch aber, dass eure Namen im Himmel aufgeschrieben sind"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Schlangen und Skorpione – nur in der Zusammenfassung (kein Zeichen für Skorpion)"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-JUENGER",
+   "FIG-SATAN"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Bericht – Antwort Jesu",
+     "range": "LUK.10.17-LUK.10.20",
+     "elements": [
+      {
+       "label": "Rückkehr mit Freude: «sogar die Dämonen unterwerfen sich uns»",
+       "ref": "LUK.10.17",
+       "role": "Bericht"
+      },
+      {
+       "label": "«Ich sah den Satan wie einen Blitz vom Himmel fallen»",
+       "ref": "LUK.10.18",
+       "role": "Bildwort"
+      },
+      {
+       "label": "Vollmacht über die Macht des Feindes; nichts wird euch schaden",
+       "ref": "LUK.10.19",
+       "role": "Zusage"
+      },
+      {
+       "label": "Worüber freuen?",
+       "ref": "LUK.10.20",
+       "role": "Weisung",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-GRUPPE-JUENGER",
+        "to": "FIG-JESUS",
+        "ref": "LUK.10.17"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-JUENGER",
+        "ref": "LUK.10.18-LUK.10.20"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "subtype": "nicht … sondern",
+     "range": "LUK.10.20",
+     "elements": [
+      {
+       "label": "nicht: dass die Geister sich euch unterwerfen",
+       "ref": "LUK.10.20",
+       "role": "nicht"
+      },
+      {
+       "label": "sondern: dass eure Namen im Himmel aufgeschrieben sind",
+       "ref": "LUK.10.20",
+       "role": "sondern"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 9–16; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Bericht der Zweiundsiebzig und Antwort Jesu; «nicht … sondern» als Spalten."
+  }
+ },
+ {
+  "suffix": "LUK-010-021-024",
+  "level": "section",
+  "target": "TU-LUK-010-021-024",
+  "reference": "LUK.10.21-LUK.10.24",
+  "core_de": "In dieser Stunde jubelt Jesus im Heiligen Geist und preist den Vater, dass er dies vor Weisen und Verständigen verborgen und Unmündigen offenbart hat; alles ist ihm vom Vater übergeben, und niemand kennt den Sohn ausser dem Vater und den Vater ausser dem Sohn und wem der Sohn es offenbaren will; zu den Jüngern sagt er: «Selig die Augen, die sehen, was ihr seht!», denn viele Propheten und Könige wollten sehen und hören, was sie sehen und hören, und haben es nicht.",
+  "gist_de": "Jesus jubelt und preist den Vater, der es den Unmündigen offenbart hat, und preist die Jünger selig, die es sehen.",
+  "gsw": {
+   "gist_de": "Jesus jublet und priist de Vatter, wo s de Unmündige offebart hät, und priist d Jünger selig, wo s gsehnd."
+  },
+  "mode": "prayer",
+  "voice": {
+   "speaker": "FIG-JESUS",
+   "addressee": "FIG-GOTT"
+  },
+  "moments": [
+   {
+    "reference": "LUK.10.21-LUK.10.22",
+    "text_de": "«Ich preise dich, Vater … dass du dies vor Weisen … verborgen hast und es Unmündigen offenbart hast»; Vater und Sohn kennen einander.",
+    "reason_de": "Gebet, Kernaussage (Kriterien 1 und 2).",
+    "recognition_de": "Jesus jubelt und preist den Vater.",
+    "keywords": [
+     "jubelte er im Heiligen Geist",
+     "Ich preise dich, Vater",
+     "es Unmündigen offenbart hast",
+     "Ja, Vater, denn so hat es dir gefallen"
+    ]
+   },
+   {
+    "reference": "LUK.10.23-LUK.10.24",
+    "text_de": "«Selig die Augen, die sehen, was ihr seht!» – Propheten und Könige wollten es sehen und hören und haben es nicht.",
+    "reason_de": "Seligpreisung als Gegensatz (Kriterium 1).",
+    "recognition_de": "Selig die Augen.",
+    "keywords": [
+     "Selig die Augen, die sehen, was ihr seht!",
+     "Viele Propheten und Könige wollten sehen, was ihr seht"
+    ],
+    "mode": "speech"
+   }
+  ],
+  "omitted_de": [
+   "Nichts Wesentliches; das Wort über Vater und Sohn ([[LUK.10.22]]) steht in Zusammenfassung und Bildlegende, im Bild nicht eigens"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GOTT",
+   "FIG-HEILIGER-GEIST",
+   "FIG-GRUPPE-JUENGER"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Gebet – Aussage – Seligpreisung",
+     "range": "LUK.10.21-LUK.10.24",
+     "elements": [
+      {
+       "label": "Lobpreis: verborgen vor Weisen ↔ offenbart den Unmündigen",
+       "ref": "LUK.10.21",
+       "role": "Gebet",
+       "child": "s2"
+      },
+      {
+       "label": "Alles ist mir übergeben; Vater und Sohn kennen einander",
+       "ref": "LUK.10.22",
+       "role": "Aussage"
+      },
+      {
+       "label": "Seligpreisung der Jünger",
+       "ref": "LUK.10.23-LUK.10.24",
+       "role": "Zuspruch",
+       "child": "s3"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GOTT",
+        "ref": "LUK.10.21-LUK.10.22"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GRUPPE-JUENGER",
+        "ref": "LUK.10.23-LUK.10.24"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "contrast",
+     "range": "LUK.10.21",
+     "elements": [
+      {
+       "label": "vor Weisen und Verständigen verborgen",
+       "ref": "LUK.10.21",
+       "role": "Seite 1"
+      },
+      {
+       "label": "Unmündigen offenbart",
+       "ref": "LUK.10.21",
+       "role": "Seite 2"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    },
+    {
+     "id": "s3",
+     "pattern": "contrast",
+     "subtype": "ihr ↔ Propheten und Könige",
+     "range": "LUK.10.23-LUK.10.24",
+     "elements": [
+      {
+       "label": "ihr seht und hört",
+       "ref": "LUK.10.23",
+       "role": "ihr"
+      },
+      {
+       "label": "viele Propheten und Könige wollten sehen und hören und haben es nicht",
+       "ref": "LUK.10.24",
+       "role": "sie"
+      }
+     ],
+     "visual": "columns",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 9–16; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Gebet an den Vater und Seligpreisung der Jünger getrennt; das Wort über Vater und Sohn steht in der Zusammenfassung."
+  }
+ },
+ {
+  "suffix": "LUK-010-025-037",
+  "level": "section",
+  "target": "TU-LUK-010-025-037",
+  "reference": "LUK.10.25-LUK.10.37",
+  "core_de": "Ein Gesetzeslehrer fragt, um Jesus zu prüfen: «Was muss ich tun, damit ich ewiges Leben erbe?»; er antwortet selbst mit dem Gesetz: Gott lieben aus ganzem Herzen, ganzer Seele, ganzer Kraft und ganzem Denken und den Nächsten wie sich selbst, und Jesus sagt: «Tu das, und du wirst leben»; auf die Frage «Und wer ist mein Nächster?» erzählt Jesus von einem Menschen, der unter die Räuber fällt: Ein Priester und ein Levit gehen vorbei, ein Samaritaner aber hat Erbarmen, verbindet ihn, bringt ihn in eine Herberge und sorgt für ihn; Jesus fragt, wer dem Überfallenen zum Nächsten geworden ist – «Der, der die Barmherzigkeit an ihm geübt hat» –, und sagt: «Geh, und handle du ebenso!»",
+  "gist_de": "Auf die Frage «Wer ist mein Nächster?» erzählt Jesus vom Samaritaner, der Erbarmen hat: «Geh, und handle du ebenso!»",
+  "gsw": {
+   "gist_de": "Uf d Frag «Und wär isch min Nächscht?» verzellt Jesus vom Samaritaner, wo Erbarme hät: «Gang, und mach du s gliich!»"
+  },
+  "mode": "parable",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "LUK.10.25-LUK.10.29",
+    "text_de": "«Was muss ich tun …?» – Gott lieben … und den Nächsten wie dich selbst – «Tu das, und du wirst leben» – «Und wer ist mein Nächster?»",
+    "reason_de": "Erste Runde des Dialogs (Kriterien 2 und 3).",
+    "recognition_de": "Der Gesetzeslehrer fragt.",
+    "keywords": [
+     "was muss ich tun, damit ich ewiges Leben erbe?",
+     "und deinen Nächsten wie dich selbst",
+     "Tu das, und du wirst leben",
+     "Und wer ist mein Nächster?"
+    ],
+    "mode": "speech"
+   },
+   {
+    "reference": "LUK.10.30-LUK.10.35",
+    "text_de": "Ein Mensch fällt unter die Räuber; Priester und Levit gehen vorbei; der Samaritaner hat Erbarmen, verbindet ihn, bringt ihn in die Herberge.",
+    "reason_de": "Gleichnis mit allen drei Gliedern (Kriterien 1 und 4; Regel 1).",
+    "recognition_de": "Der barmherzige Samaritaner.",
+    "keywords": [
+     "fiel Räubern in die Hände",
+     "ging er auf der anderen Seite vorbei",
+     "Ein Samaritaner aber",
+     "hatte er Erbarmen",
+     "verband seine Wunden"
+    ],
+    "mode": "parable"
+   },
+   {
+    "reference": "LUK.10.36-LUK.10.37",
+    "text_de": "«Wer … ist … zum Nächsten geworden?» – «Der, der die Barmherzigkeit an ihm geübt hat.» – «Geh, und handle du ebenso!»",
+    "reason_de": "Zweite Runde, Pointe (Kriterien 1 und 2).",
+    "recognition_de": "Geh, und handle ebenso.",
+    "keywords": [
+     "Der, der die Barmherzigkeit an ihm geübt hat",
+     "Geh, und handle du ebenso!"
+    ],
+    "mode": "speech"
+   }
+  ],
+  "omitted_de": [
+   "Einzelheiten der Pflege (Öl und Wein, Reittier, zwei Denare) – in der Zusammenfassung knapp",
+   "Das Gebot ist im Text ein Zitat aus dem Gesetz; die Fundstellen nennt der Text nicht"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-ROLLE-SCHRIFTGELEHRTER",
+   "FIG-ROLLE-PRIESTER",
+   "FIG-ROLLE-MENSCH",
+   "FIG-ROLLE-KRANKER"
+  ],
+  "places": [
+   "FIG-ORT-WEG"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "dialogue",
+     "subtype": "zwei Runden: Frage – Gegenfrage – Antwort – Weisung",
+     "range": "LUK.10.25-LUK.10.37",
+     "elements": [
+      {
+       "label": "Runde 1: «Was muss ich tun …?» – «Was steht im Gesetz?» – Gott lieben … den Nächsten wie dich selbst – «Tu das, und du wirst leben»",
+       "ref": "LUK.10.25-LUK.10.28",
+       "role": "Runde 1"
+      },
+      {
+       "label": "Runde 2: «Und wer ist mein Nächster?» – Gleichnis",
+       "ref": "LUK.10.29-LUK.10.35",
+       "role": "Runde 2",
+       "child": "s2"
+      },
+      {
+       "label": "«Wer … ist … zum Nächsten geworden?» – «Der, der die Barmherzigkeit an ihm geübt hat» – «Geh, und handle du ebenso!»",
+       "ref": "LUK.10.36-LUK.10.37",
+       "role": "Pointe"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-ROLLE-SCHRIFTGELEHRTER",
+        "to": "FIG-JESUS",
+        "ref": "LUK.10.25"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-ROLLE-SCHRIFTGELEHRTER",
+        "ref": "LUK.10.26"
+       },
+       {
+        "who": "FIG-ROLLE-SCHRIFTGELEHRTER",
+        "to": "FIG-JESUS",
+        "ref": "LUK.10.27"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-ROLLE-SCHRIFTGELEHRTER",
+        "ref": "LUK.10.28"
+       },
+       {
+        "who": "FIG-ROLLE-SCHRIFTGELEHRTER",
+        "to": "FIG-JESUS",
+        "ref": "LUK.10.29"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-ROLLE-SCHRIFTGELEHRTER",
+        "ref": "LUK.10.30-LUK.10.36"
+       },
+       {
+        "who": "FIG-ROLLE-SCHRIFTGELEHRTER",
+        "to": "FIG-JESUS",
+        "ref": "LUK.10.37"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-ROLLE-SCHRIFTGELEHRTER",
+        "ref": "LUK.10.37"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "LUK.10.27",
+        "kind": "Zitat",
+        "note": "Gebot der Gottesliebe und der Nächstenliebe; der Text nennt die Fundstellen im Gesetz nicht"
+       }
+      ]
+     },
+     "visual": "dialogue",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "parable",
+     "subtype": "drei Vorübergehende, das dritte Glied bricht das Muster",
+     "range": "LUK.10.30-LUK.10.35",
+     "elements": [
+      {
+       "label": "Ein Mensch fällt unter die Räuber, halbtot",
+       "ref": "LUK.10.30",
+       "role": "Not"
+      },
+      {
+       "label": "Ein Priester sieht ihn und geht auf der anderen Seite vorbei",
+       "ref": "LUK.10.31",
+       "role": "1"
+      },
+      {
+       "label": "Ebenso ein Levit",
+       "ref": "LUK.10.32",
+       "role": "2"
+      },
+      {
+       "label": "Ein Samaritaner sieht ihn, hat Erbarmen, verbindet ihn, bringt ihn in die Herberge und sorgt für ihn",
+       "ref": "LUK.10.33-LUK.10.35",
+       "role": "3 (Pointe)"
+      }
+     ],
+     "features": {
+      "pattern_break": [
+       {
+        "ref": "LUK.10.33",
+        "note": "Nicht der dritte Mann aus Israel, sondern ein Samaritaner hat Erbarmen."
+       }
+      ],
+      "interpretation": [
+       {
+        "note": "Die Frage wird umgekehrt: Der Gesetzeslehrer fragt «Wer ist mein Nächster?», Jesus fragt, wer zum Nächsten «geworden ist» ([[LUK.10.29]] ↔ [[LUK.10.36]]) – Beobachtung am Wortlaut."
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 9–16; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; Bild zusätzlich von einer weiteren KI-Instanz ohne Bildauftrag und ohne Legende beschrieben (Feld `check` im Bild); nicht gegen den griechischen Text geprüft; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Zwei Gesprächsrunden mit umgekehrter Frage, Priester – Levit – Samaritaner in der Reihenfolge, Musterbruch gekennzeichnet."
+  }
+ },
+ {
+  "suffix": "LUK-010-038-042",
+  "level": "section",
+  "target": "TU-LUK-010-038-042",
+  "reference": "LUK.10.38-LUK.10.42",
+  "core_de": "In einem Dorf nimmt eine Frau namens Marta Jesus gastlich auf; ihre Schwester Maria sitzt zu Jesu Füssen und hört seinem Wort zu, während Marta vom vielen Bedienen in Anspruch genommen ist und bittet: «Sag ihr doch, dass sie mir helfen soll!»; der Herr antwortet: «Marta, Marta, du sorgst dich und regst dich auf um vieles; weniges aber ist nötig – oder nur eines. Maria hat nämlich den guten Teil gewählt, der ihr nicht genommen werden wird.»",
+  "gist_de": "Marta bedient und sorgt sich um vieles; Jesus sagt, Maria, die ihm zuhört, habe den guten Teil gewählt.",
+  "gsw": {
+   "gist_de": "D Marta bedient und macht sich Sorge um vil; Jesus seit, d Maria, wo ihm zuelost, heb de guet Teil gwählt."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "LUK.10.39-LUK.10.40",
+    "text_de": "Maria sitzt zu Jesu Füssen und hört zu; Marta, vom Bedienen beansprucht: «Sag ihr doch, dass sie mir helfen soll!»",
+    "reason_de": "Gegensatz der Schwestern (Kriterien 2 und 4).",
+    "recognition_de": "Maria zu Füssen, Marta beim Bedienen.",
+    "keywords": [
+     "setzte sich auch zu den Füssen Jesu und hörte seinem Wort zu",
+     "Sag ihr doch, dass sie mir helfen soll!"
+    ]
+   },
+   {
+    "reference": "LUK.10.41-LUK.10.42",
+    "text_de": "«Marta, Marta, du sorgst dich … um vieles; weniges aber ist nötig … Maria hat … den guten Teil gewählt.»",
+    "reason_de": "Kernaussage (Kriterium 1).",
+    "recognition_de": "Der gute Teil.",
+    "keywords": [
+     "Marta, Marta, du sorgst dich und regst dich auf um vieles",
+     "Maria hat nämlich den guten Teil gewählt"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Wo das Dorf liegt, sagt Lukas nicht; dass es die Schwestern aus Betanien sind ([[JHN.11.1]]), ist eine Gleichsetzung über das Johannesevangelium hinweg und hier nicht Text"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-MARTA",
+   "FIG-MARIA-BETANIEN"
+  ],
+  "places": [
+   "FIG-ORT-HAUS"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "contrast",
+     "subtype": "Bedienen ↔ Zuhören; Bitte – Antwort",
+     "range": "LUK.10.38-LUK.10.42",
+     "elements": [
+      {
+       "label": "Marta nimmt ihn auf und ist vom vielen Bedienen in Anspruch genommen",
+       "ref": "LUK.10.38",
+       "role": "Seite 1",
+       "links": [
+        "LUK.10.40"
+       ]
+      },
+      {
+       "label": "Maria sitzt zu Jesu Füssen und hört seinem Wort zu",
+       "ref": "LUK.10.39",
+       "role": "Seite 2"
+      },
+      {
+       "label": "Marta: «Herr, kümmert es dich nicht …? Sag ihr doch, dass sie mir helfen soll!»",
+       "ref": "LUK.10.40",
+       "role": "Bitte"
+      },
+      {
+       "label": "«Marta, Marta, du sorgst dich … um vieles; weniges aber ist nötig – oder nur eines. Maria hat … den guten Teil gewählt»",
+       "ref": "LUK.10.41-LUK.10.42",
+       "role": "Urteil"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-MARTA",
+        "to": "FIG-JESUS",
+        "ref": "LUK.10.40"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-MARTA",
+        "ref": "LUK.10.41-LUK.10.42"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 9–16; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; Bild zusätzlich von einer weiteren KI-Instanz ohne Bildauftrag und ohne Legende beschrieben (Feld `check` im Bild); nicht gegen den griechischen Text geprüft; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Zuhören ↔ Bedienen, Bitte und Antwort richtig zugeordnet. Lukas nennt nur «ein Dorf»; die Lexikonfiguren der Schwestern aus Betanien sind als Gleichsetzung (Deutung) gekennzeichnet, Maria ohne Nardenfläschchen."
+  }
+ },
+ {
+  "suffix": "LUK-010",
+  "level": "chapter",
+  "target": "TU-LUK-010-001-042",
+  "reference": "LUK.10.1-LUK.10.42",
+  "children": [
+   "LUK-010-001-012",
+   "LUK-010-013-016",
+   "LUK-010-017-020",
+   "LUK-010-021-024",
+   "LUK-010-025-037",
+   "LUK-010-038-042"
+  ],
+  "core_de": "Jesus sendet zweiundsiebzig weitere zu zweit aus, wie Lämmer unter Wölfe, um zu heilen und zu sagen: «Das Reich Gottes ist euch nahe gekommen»; er ruft Wehe über die Städte, die trotz seiner Machttaten nicht umkehren; bei ihrer Rückkehr freuen sich die Zweiundsiebzig über ihre Macht, er aber sagt, sie sollen sich freuen, dass ihre Namen im Himmel aufgeschrieben sind, und preist den Vater, der dies den Unmündigen offenbart; einem Gesetzeslehrer zeigt er am Samaritaner, wer zum Nächsten wird: «Geh, und handle du ebenso!»; und bei Marta und Maria sagt er: «Maria hat den guten Teil gewählt.»",
+  "gist_de": "Jesus sendet zweiundsiebzig aus, preist den Vater, erzählt vom barmherzigen Samaritaner und sagt, Maria habe den guten Teil gewählt.",
+  "gsw": {
+   "gist_de": "Jesus schickt zweiesibezg uus, priist de Vatter, verzellt vom barmherzige Samaritaner und seit, d Maria heb de guet Teil gwählt."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "LUK.10.1-LUK.10.16",
+    "text_de": "Sendung der Zweiundsiebzig – «Das Reich Gottes ist euch nahe gekommen» – Wehe über Chorazin, Betsaida, Kafarnaum.",
+    "reason_de": "Erster und zweiter Abschnitt (Kriterium 1).",
+    "recognition_de": "Feld 1: Sendung und Wehe.",
+    "keywords": [
+     "ich sende euch wie Lämmer mitten unter Wölfe",
+     "Das Reich Gottes ist euch nahe gekommen",
+     "Weh dir, Chorazin! Weh dir, Betsaida!"
+    ]
+   },
+   {
+    "reference": "LUK.10.17-LUK.10.24",
+    "text_de": "«freut euch aber, dass eure Namen im Himmel aufgeschrieben sind» – «Ich preise dich, Vater» – «Selig die Augen».",
+    "reason_de": "Dritter und vierter Abschnitt (Kriterium 1).",
+    "recognition_de": "Feld 2: Freude und Lobpreis.",
+    "keywords": [
+     "freut euch aber, dass eure Namen im Himmel aufgeschrieben sind",
+     "Ich preise dich, Vater",
+     "Selig die Augen, die sehen, was ihr seht!"
+    ]
+   },
+   {
+    "reference": "LUK.10.30-LUK.10.37",
+    "text_de": "Der Samaritaner hat Erbarmen – «Geh, und handle du ebenso!»",
+    "reason_de": "Fünfter Abschnitt, Kernaussage (Kriterien 1 und 4).",
+    "recognition_de": "Feld 3: Samaritaner.",
+    "keywords": [
+     "hatte er Erbarmen",
+     "Geh, und handle du ebenso!"
+    ]
+   },
+   {
+    "reference": "LUK.10.39-LUK.10.42",
+    "text_de": "Maria hört zu Jesu Füssen – «Maria hat nämlich den guten Teil gewählt».",
+    "reason_de": "Sechster Abschnitt (Kriterium 1).",
+    "recognition_de": "Feld 4: Marta und Maria.",
+    "keywords": [
+     "Maria hat nämlich den guten Teil gewählt"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Einzelheiten – stehen in den Abschnitten"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GRUPPE-JUENGER",
+   "FIG-SATAN",
+   "FIG-GOTT",
+   "FIG-ROLLE-SCHRIFTGELEHRTER",
+   "FIG-ROLLE-MENSCH",
+   "FIG-ROLLE-KRANKER",
+   "FIG-MARTA",
+   "FIG-MARIA-BETANIEN"
+  ],
+  "places": [],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Sendung – Rückkehr – Lehre",
+     "range": "LUK.10.1-LUK.10.42",
+     "elements": [
+      {
+       "label": "Sendung der Zweiundsiebzig: Lämmer unter Wölfe; «Das Reich Gottes ist euch nahe gekommen»",
+       "ref": "LUK.10.1-LUK.10.12",
+       "role": "1"
+      },
+      {
+       "label": "Weh über Chorazin, Betsaida, Kafarnaum; wer euch hört, hört mich",
+       "ref": "LUK.10.13-LUK.10.16",
+       "role": "2"
+      },
+      {
+       "label": "Rückkehr: Freut euch, dass eure Namen im Himmel aufgeschrieben sind",
+       "ref": "LUK.10.17-LUK.10.20",
+       "role": "3"
+      },
+      {
+       "label": "Jubelruf: den Unmündigen offenbart; «Selig die Augen …»",
+       "ref": "LUK.10.21-LUK.10.24",
+       "role": "4"
+      },
+      {
+       "label": "Doppelgebot und Samaritaner: «Geh, und handle du ebenso!»",
+       "ref": "LUK.10.25-LUK.10.37",
+       "role": "5"
+      },
+      {
+       "label": "Marta und Maria: der gute Teil",
+       "ref": "LUK.10.38-LUK.10.42",
+       "role": "6"
+      }
+     ],
+     "features": {
+      "interpretation": [
+       {
+        "note": "Der Bogen vom Hören (Sendung, [[LUK.10.16]]) zum Hören Marias ([[LUK.10.39]]) ist eine Beobachtung der Auslegung."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Lk 9–16; keine fachliche Prüfung.",
+  "tags": [
+   "TAG-LUKE"
+  ],
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung, Züritüütsch gegen die Mundart-Übersetzungsschicht und die Schreibung nach scripts/authoring/lukas_einheitlich.py; Zusammenfassungen und Bildaufträge mitgeprüft, Bilder gerendert und angesehen; nicht gegen den griechischen Text geprüft, kein Blindtest ohne Legende; keine fachliche und keine muttersprachliche Prüfung durch eine Person",
+   "result": "bestanden nach Korrektur",
+   "summary_de": "Alle sechs Abschnitte in Struktur, Zusammenfassung und Kapitelbild.",
+   "changes_de": [
+    "Kernaussage und Kapitelzusammenfassung: «zweiundsiebzig weitere» statt «zweiundsiebzig Jünger» (der Text sagt «andere», [[LUK.10.1]]); kein «denn» mehr zwischen den Weherufen und dem Wort vom Hören ([[LUK.10.16]] ist keine Begründung der Weherufe).",
+    "Bildlegende Feld 3: Der Samaritaner steht beim Verletzten (das Bild zeigt kein Beugen)."
+   ]
+  }
+ }
+]
