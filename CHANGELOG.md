@@ -21,6 +21,20 @@
 - **Werkzeuge:** Lukas liegt in `scripts/authoring/texte_daten/LUK/`. `buch_text.py` schreibt bei einem Datensatz mit einem einzigen Vers die Stelle ohne Bereich (`LUK.11.1`). `auftrag.py fertig` findet die Kapitelzusammenfassung auch dort, wo sie in der Texteinheit des ganzen Kapitels steht.
 - **Geprüft:** Text und Erklärtexte hat je eine weitere Instanz gegengelesen; zwei Instanzen haben [[LUK.10.25-LUK.10.37]] blind mit der alten Fassung verglichen und die neue vorgezogen. Muttersprachlich und fachlich ist nichts geprüft.
 
+## v1.96 — 2027-01-02 — Apostelgeschichte auf Züritüütsch neu gefasst
+
+- **Die ganze Apostelgeschichte** ist auf Züritüütsch nach «Lesefluss zuerst» und «Klar oder gedeutet» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4) direkt aus dem griechischen Text neu entstanden: 987 von 1003 Versen lauten anders. Der hochdeutsche Lesetext ist Zeichen für Zeichen gleich geblieben.
+
+| Stelle | vorher | jetzt |
+|---|---|---|
+| [[ACT.2.37]] | … «Was söled mer tue, ir Brüeder?» | … «Brüeder, was söled mer mache?» |
+| [[ACT.3.1]] | De Petrus und de Johannes sind aber zum Tempel ufegange, uf d Stund vom Gebät, di nüünt. | Am drü, zur Ziit vom Gebät, sind de Petrus und de Johannes in Tempel ufegange. |
+| [[ACT.10.34]] | De Petrus hät aber de Mund ufgmacht … dass Gott nöd uf s Aaseh vo de Person luegt. | De Petrus hät aagfange z rede: … dass Gott nöd druf luegt, wär öpper isch. |
+
+- **Nachgeführt** sind 329 von 415 Erklärtexten: Zusammenfassungen, Kernaussagen, Hintergrund zum Buch, Menschen und Orte. Dazu ein Zitat in den Fragen zum Weiterdenken über die ganze Bibel und eines in der Liste aller Menschen ([[ACT.1.8]], [[ACT.20.4]]). Fünf Mundartnamen heissen jetzt wie im Lesetext, zum Beispiel «Di wichtigschte Manne vo de Jude z Rom».
+- **Im Hochdeutschen aufgefallen:** Einige Zusammenfassungen und Einträge zu Menschen und Orten weichen vom Lesetext ab. Sie sind nicht geändert und stehen mit Fundstelle in der [Roadmap](docs/STATUS-UND-ROADMAP.md), ebenso die Mundartformen, für die noch eine Regel fehlt.
+- **Geprüft:** Text und Erklärtexte hat je eine weitere Instanz gegengelesen; zwei Instanzen haben [[ACT.16.25-ACT.16.34]] blind mit der alten Fassung verglichen und die neue vorgezogen. Muttersprachlich und fachlich ist nichts geprüft.
+
 ## v1.95 — 2027-01-02 — Urtext: auch weggelassene Wörter haben eine Angabe
 
 - **Kein Wort im Urtext bleibt leer** (Auftrag Andi Neck 2027-01-02, [LESEFLUSS.md](docs/LESEFLUSS.md), Regel 72), in Züritüütsch und Hochdeutsch. Beispiel [[MRK.14.69]] auf Züritüütsch:
@@ -33,7 +47,7 @@
 
 - **Woher die Angabe kommt:** aus unserer eigenen Übersetzung derselben Sprache, beim Bau gezählt: wie wir dasselbe Wort sonst meistens wiedergeben ([DATENMODELL.md](docs/DATENMODELL.md)). Sie sagt nicht, was das Wort an dieser Stelle heissen muss. An den Daten und am Bibeltext ändert sich nichts.
 - **Zeichen ohne eigene Bedeutung** wie das hebräische אֵת sind als solche bezeichnet und erklärt.
-- **Zusammen übersetzte Wörter** verbindet eine Linie («de Mänschesohn» für vier griechische Wörter, [[MRK.10.45]]).
+- **Zusammen übersetzte Wörter** stehen in einem Feld, die Übersetzung einmal darunter («de Mänschesohn» für vier griechische Wörter, [[MRK.10.45]]). Die Linie aus dem ersten Wurf ist nach der Rückmeldung von Andi Neck noch am selben Tag weggefallen (Regel 72c).
 - **Hebräische Wörter zeigen alle ihre Teile.** Bisher stand bei zusammengesetzten Wörtern nur der erste da, in [[GEN.1.1]] «Im» statt «Im Anfang». Das betraf rund 83 000 Wörter je Sprache.
 - **Aufgefallen:** Zu [[LUK.11.1]] fehlt die Wortzuordnung in beiden Sprachen; die App sagt das jetzt ([Roadmap](docs/STATUS-UND-ROADMAP.md)).
 - **Geprüft:** alle verschiedenen Angaben je Testament und Sprache durchgelesen (41 bis 88), die Bedienung in Chromium. Nicht geprüft: fachlich, muttersprachlich, mit Bildschirmleser.

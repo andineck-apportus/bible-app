@@ -252,17 +252,19 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     | `wider` | So ist das Wort hier übersetzt. |
     | `(dass)`, blasser und in Klammern | Kein eigenes Wort in der Übersetzung. So geben wir es sonst meistens wieder. |
     | `(Objekt)`, `(?)`, `(möglich)`, dazu schräg | Zeichen ohne eigene Bedeutung: Objektzeichen, Fragezeichen, ἄν. |
-    | Linie über mehreren Wörtern | Sie sind zusammen übersetzt; der Ausdruck steht beim ersten. |
+    | `de Mänschesohn` unter mehreren Wörtern in einem Feld | Sie sind zusammen übersetzt. |
+    | `… Jesus`, blasser | Das Wort gehört zu einem Ausdruck, der in der Nähe steht. |
 
     **72a. Die Angabe ist ehrlich beschriftet:** «So geben wir es sonst meistens wieder», nicht «Das heisst hier». Sie kommt beim Bau aus unserer
     eigenen Übersetzung derselben Sprache (`scripts/wortbedeutung.py`, [DATENMODELL.md](DATENMODELL.md)), nie aus einem fremden Wörterbuch. Führt sie in die Irre, ändert
     man die Regel, nicht die Stelle. Gibt es oft auch eine andere Wiedergabe, steht sie dabei.
     **72b. Beim Antippen** stehen Art des Worts in einem Satz für Laien (`app/lesefluss/wortarten.json`), die übliche Wiedergabe, bei Wörtern mit
     Inhalt, Umstandswörtern und Verneinungen auch der Wortlaut einer anderen Sprache an derselben Stelle, und der Grund aus der Wortzuordnung.
-    **72c. Die Linie** ist offen, wo sie weitergeht, und hat ein Ende, wo der Ausdruck anfängt und aufhört. Geht er auf einer neuen Zeile oder nach fremden Wörtern
-    weiter, steht er dort nochmals blasser mit «…». Hebräisch läuft sie von rechts nach links.
+    **72c. Ein Feld statt einer Linie** (Rückmeldung Andi Neck 2027-01-02: die Klammer über mehreren Wörtern sah nicht gut aus). Zusammen übersetzte Nachbarn
+    stehen eng beisammen in einem Feld, die Übersetzung einmal darunter; ein Tipp wählt das ganze Feld, und es bricht nicht über die Zeile um, solange es Platz hat.
+    Unterbrechen fremde Wörter einen Ausdruck, steht er beim längsten Stück, bei den übrigen blasser mit «…». Keine Linien, Haken oder Rahmen.
     **72d. Ein hebräisches Wort zeigt alle seine Teile** («Im Anfang», «und (Objekt)»), in der Folge der Übersetzung.
-    **72e. Nicht nur Farbe:** Klammern, Schrägschrift und Linie tragen die Unterscheidung; für Vorleseprogramme steht «ohne eigenes Wort, sonst meistens» bzw. «gehört zu» dabei.
+    **72e. Nicht nur Farbe:** Klammern, Schrägschrift, «…» und der Abstand tragen die Unterscheidung; für Vorleseprogramme steht «ohne eigenes Wort, sonst meistens» bzw. «gehört zu» dabei.
     Seit v1.97 ist für jeden Vers der Bibel eine Wortzuordnung erfasst, zuletzt für [[LUK.11.1]]. Fehlt sie bei einem neuen Text, sagt das die Zeile über den Wörtern.
 
 ## Inhalte zu Menschen, Orten und Zeit
