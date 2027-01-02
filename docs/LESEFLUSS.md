@@ -244,6 +244,26 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     beim Abschnitt immer zugeklappt.
     **71b. Sie laden erst bei Bedarf** (Paket `w/namen`). Der Start der App und das Lesen holen sie nicht.
     **71c. Die Zahl ist ehrlich:** mit Namen, ohne Namen und Gruppen getrennt, aus den Daten gezählt, mit dem Grund, warum andere anders zählen.
+72. **Im Urtext bleibt kein Wort ohne Angabe** (Auftrag Andi Neck 2027-01-02: man soll sehen, «was da weggelassen wurde» und ob es «vielleicht
+    trotzdem irgendwie eine Bedeutung hat»). Gilt für jede Sprache. Der Bibeltext selbst bekommt keinen Hinweis.
+
+    | Unter dem Wort steht | Das heisst |
+    |---|---|
+    | `wider` | So ist das Wort hier übersetzt. |
+    | `(dass)`, blasser und in Klammern | Kein eigenes Wort in der Übersetzung. So geben wir es sonst meistens wieder. |
+    | `(Objekt)`, `(?)`, `(möglich)`, dazu schräg | Zeichen ohne eigene Bedeutung: Objektzeichen, Fragezeichen, ἄν. |
+    | Linie über mehreren Wörtern | Sie sind zusammen übersetzt; der Ausdruck steht beim ersten. |
+
+    **72a. Die Angabe ist ehrlich beschriftet:** «So geben wir es sonst meistens wieder», nicht «Das heisst hier». Sie kommt beim Bau aus unserer
+    eigenen Übersetzung derselben Sprache (`scripts/wortbedeutung.py`, [DATENMODELL.md](DATENMODELL.md)), nie aus einem fremden Wörterbuch. Führt sie in die Irre, ändert
+    man die Regel, nicht die Stelle. Gibt es oft auch eine andere Wiedergabe, steht sie dabei.
+    **72b. Beim Antippen** stehen Art des Worts in einem Satz für Laien (`app/lesefluss/wortarten.json`), die übliche Wiedergabe, bei Wörtern mit
+    Inhalt, Umstandswörtern und Verneinungen auch der Wortlaut einer anderen Sprache an derselben Stelle, und der Grund aus der Wortzuordnung.
+    **72c. Die Linie** ist offen, wo sie weitergeht, und hat ein Ende, wo der Ausdruck anfängt und aufhört. Geht er auf einer neuen Zeile oder nach fremden Wörtern
+    weiter, steht er dort nochmals blasser mit «…». Hebräisch läuft sie von rechts nach links.
+    **72d. Ein hebräisches Wort zeigt alle seine Teile** («Im Anfang», «und (Objekt)»), in der Folge der Übersetzung.
+    **72e. Nicht nur Farbe:** Klammern, Schrägschrift und Linie tragen die Unterscheidung; für Vorleseprogramme steht «ohne eigenes Wort, sonst meistens» bzw. «gehört zu» dabei.
+    Ist für einen Vers keine Wortzuordnung erfasst ([[LUK.11.1]]), sagt das die Zeile über den Wörtern.
 
 ## Inhalte zu Menschen, Orten und Zeit
 

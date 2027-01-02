@@ -35,6 +35,8 @@ flowchart LR
 | `w/namen` | Die übrigen Menschen mit Namen (`data/name-registers/NAMEREG-MENSCHEN.json`) und das Programm dazu (`namen.js`, 87 kB) | «Alle Namen», einer dieser Menschen, «Weitere Namen» beim Vers, Suche, Tafel eines Verwandten |
 | `o/pakete` | Grösse jedes Pakets | «Offline lesen» offen |
 
+**Wortzuordnung** in `l/<Sprache>/u/…`, je Vers und Wortnummer, hinten gekürzt: `[Wiedergabe, Nummer des Worts, zu dem es gehört (0: es selbst), Grund, Zeile in heisst, [andere Sprache, Wortlaut]]`. Was Wörter ohne eigenes Wort sonst heissen, steht einmal je Kapitel in `heisst`: `[Art, Wiedergabe, weitere …]`. Die Namen der Arten (`wortarten.json`) liegen in der Seite.
+
 **Kapitelgrenzen:** Ein Abschnitt liegt immer ganz im Kontext-Paket des Kapitels, in dem er **beginnt**. Der Urtext richtet sich nach dem Kapitel des Verses.
 
 ## Fassungen und Zwischenspeicher
@@ -81,6 +83,8 @@ Mehr braucht es nicht: Hat eine Sprache erst einzelne Bücher, zeigt die App nur
 **Nachgemessen am 31.12.2026** (30 221 von 31 102 Versen): Verzeichnis der Sprache 161 kB, Startseite 157 kB, erste Ansicht Markus 4 361 kB. Das Verzeichnis wächst mit jedem übersetzten Buch; für die ganze Bibel sind rund 367 kB zu erwarten. Die Grenze in `scripts/test_app.cjs` (Teil `laden`) liegt darum seit v1.66 bei 375 statt 360 kB. Kleiner würde die erste Ansicht, wenn die Buchzusammenfassungen (gepackt rund 40 kB) erst auf der Buchseite geladen würden.
 
 **Nachgemessen am 2.1.2027** (ganze Bibel): Markus 4 auf Züritüütsch lag nach der Neufassung bei 375,1 kB, weil dort mehr Anmerkungen beim Vers stehen. Der Bau lässt darum die Kommentare aus `stil.css` weg (2,9 kB); jetzt sind es rund 372 kB, die Grenze bleibt bei 375. Viel Platz ist das nicht: Als Nächstes kämen die Buchzusammenfassungen oder die Kommentare im Programm (28 kB ungepackt).
+
+**Urtext mit Angabe zu jedem Wort (v1.95, 2.1.2027):** alle Urtextpakete zusammen 3966 → 4069 kB (Hochdeutsch) und 3777 → 3881 kB (Züritüütsch), im Mittel 0,1 kB je Kapitel. Die erste Ansicht von Markus 4 wächst um 2,2 kB, auf 372,4 und 373,4 kB. Bis zur Grenze bleiben 1,6 kB: Vor der nächsten grösseren Ergänzung sollten die Kommentare im Programm wegfallen.
 
 Ohne Schriften (einmalig bis 250 kB). Hochgerechnet nach Versen (4215 von 31 102) bzw. Kapiteln (112 von 1189). Eine ganze Sprache offline wären rund 1,5 MB Lesetext, 11 MB Kontext und 12 MB Urtext.
 

@@ -10,6 +10,11 @@ Texte unter `/api/v1/` und ein Skript zum Einbinden sind da ([SCHNITTSTELLE.md](
 - **App-Test «Buchgrenze»:** Beim ersten Lauf von v1.56 auf GitHub führte die Pfeiltaste nach links bei `#/LUK/1` nicht zu `#/MRK/16`. Die Ursache ist offen: Weder ein sehr langsamer Rechner noch ein verspäteter Eintrag der Leseposition (`track()`) erzeugen den Fehler; er trat in 106 gezielten Versuchen nie auf. Der Test wartet jetzt auf die Adresse statt auf eine feste Zeit und zeigt bei einem Fehler, ob die Taste ankam und wer die Adresse geändert hat.
 - **Prüfung** des Fensters auf echten Geräten und mit Bildschirmlesern.
 
+## Urtext: Angabe zu jedem Wort (v1.95, 2027-01-02)
+Wörter ohne eigenes Wort in der Übersetzung zeigen, wie wir sie sonst wiedergeben ([LESEFLUSS.md](LESEFLUSS.md), Regel 72). Noch zu tun:
+- **Wortzuordnung zu [[LUK.11.1]]** ergänzen, in beiden Sprachen: 30 Wörter ohne Zuordnung, die einzigen in der ganzen Bibel.
+- **Ladegrösse:** Bis zur Grenze der ersten Ansicht bleiben 1,6 kB ([PAKETE.md](PAKETE.md)).
+
 ## Züritüütsch (v1.73 und v1.77, 2027-01-01)
 Die [Mundartprüfung](MUNDARTPRUEFUNG-2027-01.md) hat die früh übersetzten Bücher mit den neuen verglichen. Ihre Regelverstösse und die Formen mit klarer Mehrheit sind über alle 66 Bücher angeglichen, «Dunkelheit» ersetzt «Fiischteri» ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Angleichung vom 1.1.2027»).
 
