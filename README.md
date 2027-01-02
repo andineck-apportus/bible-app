@@ -108,6 +108,8 @@ python3 scripts/authoring/buch_text.py OBA; python3 scripts/authoring/obadja_stu
 # Rut und Philipper (v0.35): gleiche Importer (RUT über MACULA Hebrew, PHP über SBLGNT/MACULA/CNTR), dann
 python3 scripts/authoring/ruth_text.py; python3 scripts/authoring/ruth_study.py
 python3 scripts/authoring/buch_text.py PHP; python3 scripts/authoring/philipper_study.py   # Text seit 2027-01-01 in texte_daten/PHP/
+# Lukas: Text seit 2027-01-02 in texte_daten/LUK/, die früheren lukas_text_*.py sind stillgelegt
+python3 scripts/authoring/buch_text.py LUK; python3 scripts/authoring/lukas_study_a.py; python3 scripts/authoring/lukas_study_b.py
 # Johannes (v0.44): gleiche Importer, zusätzlich STEPBible TAGNT
 python3 scripts/import_sblgnt_book.py JHN --tag TAG-JOHN --sblgnt SBLGNT --sblgnt-commit c4d241a9c1c479a55b989ba35a4976c1d0b8052c \
   --macula macula-greek --macula-commit 8423afe47b9e8f24b7772e808af45c7159a6fe7e

@@ -12,8 +12,8 @@ Texte unter `/api/v1/` und ein Skript zum Einbinden sind da ([SCHNITTSTELLE.md](
 
 ## Urtext: Angabe zu jedem Wort (v1.95, 2027-01-02)
 Wörter ohne eigenes Wort in der Übersetzung zeigen, wie wir sie sonst wiedergeben ([LESEFLUSS.md](LESEFLUSS.md), Regel 72). Noch zu tun:
-- **Wortzuordnung zu [[LUK.11.1]]** ergänzen, in beiden Sprachen: 30 Wörter ohne Zuordnung, die einzigen in der ganzen Bibel.
-- **Ladegrösse:** Bis zur Grenze der ersten Ansicht bleiben 1,6 kB ([PAKETE.md](PAKETE.md)).
+- **Wortzuordnung:** seit v1.97 für jeden Vers der Bibel erfasst; die letzte Lücke, [[LUK.11.1]], ist in beiden Sprachen geschlossen.
+- **Ladegrösse:** Bis zur Grenze der ersten Ansicht bleiben 0,6 kB ([PAKETE.md](PAKETE.md)). Ohne die Kommentarzeilen im Programm wären es rund 9 kB mehr.
 
 ## Züritüütsch (v1.73 und v1.77, 2027-01-01)
 Die [Mundartprüfung](MUNDARTPRUEFUNG-2027-01.md) hat die früh übersetzten Bücher mit den neuen verglichen. Ihre Regelverstösse und die Formen mit klarer Mehrheit sind über alle 66 Bücher angeglichen, «Dunkelheit» ersetzt «Fiischteri» ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), «Angleichung vom 1.1.2027»).
@@ -28,9 +28,9 @@ Offen, zum Entscheid für Andi Neck:
 ### Aus der Neufassung von Matthäus (2027-01-01)
 Matthäus ist auf Züritüütsch ganz neu gefasst (v1.91), samt Zusammenfassungen und Erklärtexten; muttersprachlich und fachlich nicht geprüft. Beim Übersetzen und Gegenlesen aufgefallen; für andere Bücher ist davon nichts entschieden, wo nicht «entschieden» steht.
 
-- **Kleinste Münzen, entschieden (Andi Neck 2027-01-01):** As, Quadrans und Lepton heissen im Züritüütsch «e chliini Münze», mit dem Namen im Entscheid beim Vers ([[MAT.5.26]], [[MAT.10.29]]; Regel Nr. 22 in [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md)). In Markus ebenso ([[MRK.12.42]], v1.93; der Quadrans bleibt dort, weil der Vers ihn selbst erklärt). Mit der Neufassung von Lukas folgen [[LUK.12.6]], [[LUK.12.59]] und [[LUK.21.2]].
-- **Tageszeiten, entschieden (Andi Neck 2027-01-02, Nr. 23):** Der Urtext zählt die Stunden ab Sonnenaufgang. In Matthäus und Markus steht der Sinn («öppe am nüüni», [[MAT.20.3]]; «Gäge Morge», [[MAT.14.25]]; «am nüüni», [[MRK.15.25]]) und die Zählung des Urtexts («i de dritte Stund», «i de vierte Nachtwach») im Entscheid, weil man sie beim Hören als Uhrzeit missversteht. Die übrigen Bücher haben die Zählung im Text (z. B. [[ACT.3.1]], [[JHN.4.6]]) und übernehmen es mit ihrer Neufassung; das Hochdeutsche bleibt beim Wortlaut. Ebenso Ellen, Stadien, Klafter und Metreten (Nr. 24).
-- **«Landesfürscht» für τετραάρχης:** In [[MAT.14.1]] steht neu «Landesfürscht» statt «Tetrarch», mit dem Wortlaut im Entscheid. [[LUK.3.1]], [[LUK.3.19]], [[LUK.9.7]] und [[ACT.13.1]] haben bis zu ihrer Neufassung «Tetrarch» und übernehmen es dann.
+- **Kleinste Münzen, entschieden (Andi Neck 2027-01-01):** As, Quadrans und Lepton heissen im Züritüütsch «e chliini Münze», mit dem Namen im Entscheid beim Vers ([[MAT.5.26]], [[MAT.10.29]]; Regel Nr. 22 in [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md)). In Markus ebenso ([[MRK.12.42]], v1.93; der Quadrans bleibt dort, weil der Vers ihn selbst erklärt). In Lukas ebenso ([[LUK.12.6]], [[LUK.12.59]], [[LUK.21.2]], v1.97).
+- **Tageszeiten, entschieden (Andi Neck 2027-01-02, Nr. 23):** Der Urtext zählt die Stunden ab Sonnenaufgang. In Matthäus, Markus und Lukas steht der Sinn («öppe am nüüni», [[MAT.20.3]]; «Gäge Morge», [[MAT.14.25]]; «am nüüni», [[MRK.15.25]]) und die Zählung des Urtexts («i de dritte Stund», «i de vierte Nachtwach») im Entscheid, weil man sie beim Hören als Uhrzeit missversteht. Die übrigen Bücher haben die Zählung im Text (z. B. [[ACT.3.1]], [[JHN.4.6]]) und übernehmen es mit ihrer Neufassung; das Hochdeutsche bleibt beim Wortlaut. Ebenso Ellen, Stadien, Klafter und Metreten (Nr. 24).
+- **«Landesfürscht» für τετραάρχης:** In [[MAT.14.1]] steht neu «Landesfürscht» statt «Tetrarch», mit dem Wortlaut im Entscheid. In Lukas ebenso ([[LUK.3.1]], [[LUK.3.19]], [[LUK.9.7]], v1.97). [[ACT.13.1]] hat bis zur Neufassung «Tetrarch» und übernimmt es dann.
 - **Formen, die `scripts/mundart.py` jetzt meldet** (seit v1.92, in neu gefassten Kapiteln; ohne die letzte Zeile). Gezählt im Bibeltext aller Bücher in `data/`, vor der Neufassung von Matthäus:
 
 | Falsch | Gültig | Anzahl falsch : gültig |
@@ -49,7 +49,7 @@ Matthäus ist auf Züritüütsch ganz neu gefasst (v1.91), samt Zusammenfassunge
 - **Schreibungen in den Erklärtexten, Regelvorschlag:** In den Texten zu Matthäus einheitlich gesetzt, in anderen Büchern noch gemischt: `Vers` (nicht «Värs»), `viermal`, `föifmal` usw. zusammengeschrieben wie `drümal`, `während` (nicht «wäred», das heisst «wären»), `brichtet` für «berichtet» (`bricht` heisst «bricht»), `me` für «man» (nicht «mer»), `Vertroue`, `Wolche`, `Fels`, `Toteriich`, `nur no`, `Oschte`, `in Galiläa`, Ortsnamen wie im Lesetext (`Tyrus`). «Züüg» für erzählerische Züge und «Abfall» für Glaubensabfall meiden, weil man «Zeug» und «Müll» hört.
 - **Stellen im Lesetext von Matthäus zum Nachdenken,** je mit Entscheid beim Vers: [[MAT.5.3]] ist entschieden («di Arme im Geischt», v1.92); [[MAT.11.12]] legt sich wie das Hochdeutsche auf eine Deutung fest; [[MAT.23.8]] hat in der Mundart «Brüeder und Schwöschtere», im Hochdeutschen «Brüder»; der Rahmen «Gott isch mit öis» ([[MAT.1.23]]) und «Ich bi alli Täg bi öi» ([[MAT.28.20]]) klingt nicht mehr gleich.
 - **Redezeichen in [[MAT.13.50-MAT.13.51]]:** Jesus redet im Urtext ohne neue Einleitung weiter, beide Sprachen schliessen die Rede aber nach Vers 50. Eine Änderung beträfe auch das Hochdeutsche.
-- **Zitate aus Lukas in den Erklärtexten zu Matthäus** nach dessen Neufassung nachführen (`python3 scripts/zitate.py LUK`), unter anderem [[LUK.7.35]], [[LUK.11.20]] und [[LUK.16.16]]. Die Zitate aus Markus sind nachgeführt (v1.93).
+- **Zitate aus Markus und Lukas in den Erklärtexten zu Matthäus** sind nachgeführt (v1.93, v1.97).
 
 ### Aus der Neufassung von Markus (2027-01-02)
 Markus ist auf Züritüütsch ganz neu gefasst (v1.93), samt Zusammenfassungen und Erklärtexten; muttersprachlich und fachlich nicht geprüft. Beim Übersetzen und Gegenlesen sind Formen aufgefallen, für die es noch keine Regel gibt. Fünf davon sind entschieden (Andi Neck 2027-01-02, [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Nr. 30 bis 34). Bei den übrigen stehen im Text die vorläufigen Formen; entscheidet Andi Neck anders, betrifft es meist auch Matthäus.
@@ -71,16 +71,55 @@ Markus ist auf Züritüütsch ganz neu gefasst (v1.93), samt Zusammenfassungen u
 
 - **Schreibungen in den Erklärtexten zu Markus ohne Regel:** «Heilig» für Heilung ist überall umschrieben («wird gheilt», «D Gschicht …»), weil man «heilig» hört; Vorschlag: als Regel. Im Bestand gemischt: `gliichziitig` / `glichziitig`, `Ussändig` / `Ussendig`, `z Jerusalem` / `in Jerusalem` neben «in Galiläa», `haltet … für` / `hebt … für`, `verseit` / `versait`, `känni` / `kenni` (Möglichkeitsform).
 
-### Lücken in Lukas (v1.83, 2027-01-01)
-Beim Überführen von Matthäus und im Probelauf zu Markus und Lukas gefunden; die Lücken in Matthäus (v1.91) und Markus (v1.93) sind mit der Neufassung geschlossen; der Lesetext ist nicht betroffen. Jeder Auftrag «Mundart neu fassen» schliesst die Lücken seines Buchs. Der hochdeutsche Lesetext bleibt dabei Zeichen für Zeichen gleich; die neue Fassung bekommt einen eigenen Grund (`BIBLE_REVISION_REASON_DE`).
+### Aus der Neufassung von Lukas (2027-01-02)
+Lukas ist auf Züritüütsch ganz neu gefasst (v1.97), samt Zusammenfassungen und Erklärtexten; muttersprachlich und fachlich nicht geprüft. Die Formen in der ersten Tabelle haben noch keine Regel; im Text stehen die vorläufigen.
 
-| Auftrag | Wortzuordnung fehlt | Befolgte Lesarten fehlen in `follows_readings` | Wortzuordnung fehlerhaft (nur Mundart) |
+| Frage | Jetzt in Lukas | Andere Form, und wo |
+|---|---|---|
+| Anrede κράτιστε | «verehrte» ([[LUK.1.3]]) | «hochverehrte» ([[ACT.24.3]], [[ACT.26.25]]) |
+| verdient | «verdienet» | «verdient» ([[MAT.10.10]]) |
+| geheiratet | «ghürate» | «ghüratet» ([[MAT.24.38]]) |
+| fünfzig | «füfzg» | «föifzg» ([[MRK.6.40]]) |
+| eingetragen | «Iiträgig» ([[LUK.2.2]]) | «Iitragig» (meist in den Erklärtexten) |
+| vertraut | «vertrout» | «vertruut» (Entscheid zu [[LUK.2.7]]) |
+
+- **In den Erklärtexten zu Lukas gemischt, ohne Regel:** `di eigeni Schuld` / `di eige Schuld`, `Silbermünz` / `Silbermünze`, `Chöschte` / `Choschte`, `gang` / `göng` (Möglichkeitsform), `versait` / `verseit`, `Aachündigig` / `Aakündigig`, `glichziitig` / `gliichziitig`, `zuetrout` / `aavertraut`, `Süschtem` / `System`, `Schatzchammer` / `Schatzchammere`, `Lobgsang` / `Loblied`. «Heilig» für Heilung ist wie in Markus umschrieben.
+- **`Biispiil` in anderen Büchern:** Die Regel verlangt `Biispil` ([ZUERITUEUETSCH.md](ZUERITUEUETSCH.md)). In Matthäus, Markus und Lukas ist es angeglichen; in rund 35 Kapiteln anderer Bücher (unter anderem 1. Mose, 4. Mose, 1. Könige, 2. Chronik, Apostelgeschichte, Römer) steht noch die alte Form.
+- **Anmerkungen zur Apostelgeschichte,** die Wendungen aus dem alten Lukas nennen («es isch gsii» als Erzählformel «wie im Lukas», «Gaat verlore» in Kapitel 27), mit deren Neufassung nachführen.
+- **Buchzusammenfassung auf Züritüütsch:** 9 Sätze zu 31 bis 82 Wörtern, zum Vorlesen zu lang. Kürzer wird sie erst, wenn das Hochdeutsche nach den Teilen des Buchs als Liste gefasst ist.
+- **Hochdeutsche Zusammenfassungen und Erklärtexte, die vom Lesetext abweichen,** von der bearbeitenden und der prüfenden Instanz am Text festgestellt, noch nicht berichtigt. `CORE-…` meint die Kernaussage oder die Zusammenfassung dieser Stelle. Wo in der letzten Spalte «gleich» steht, muss die Mundart mitgehen:
+
+| Datensatz | Steht da | Im Text | Mundart |
 |---|---|---|---|
-| LUK | [[LUK.11.1]], beide Sprachen | [[LUK.24.40]], [[LUK.24.51]], [[LUK.24.52]] (je 1), beide Sprachen | [[LUK.19.30]], [[LUK.24.41]] |
-
-- **Wortzuordnung ergänzen:** In `<KKK>.json` unter `datensaetze` je Lücke einen eigenen Eintrag bei `zuordnungen` anlegen; die bestehenden IDs behalten ihren Bereich. Danach in `<KKK>.de.json` die Wörter dieser Verse auszeichnen.
-- **Befolgte Lesarten** ergänzt `buch_text.py` beim ersten Schreiben von selbst; `ueberfuehren.py <BUCH>` zeigt sie vorher an.
-- **Die Werkzeuge der Vertiefung** (`markus_study_*`, `lukas_study_*`) vor dem ersten Lauf im Trockenlauf mit dem Bestand vergleichen: Bei Matthäus hätten sie 24 Mundarttexte auf ältere Formen zurückgesetzt.
+| `CORE-LUK-002`, `CORE-LUK-002-021-040`, `REFL-LUK-0028` | Simeon preist das Kind; der «alte» Simeon | er preist Gott ([[LUK.2.28]]); ein Alter steht nur bei Hanna ([[LUK.2.36]]) | folgt dem Text |
+| `CORE-LUK-001-039-056`, `CORE-LUK-001-057-080` | «wie er es Abraham zugesagt hat»; Gott hat «an den Eid gedacht» als eigene Tat | «wie er zu den Vätern geredet hat» ([[LUK.1.55]]); der Eid ist der Zweck ([[LUK.1.72-LUK.1.73]]) | folgt dem Text |
+| `BG-LUK-0001`, `BG-LUK-0007` | «mit dem «ersten Buch»»; Simeon «spricht» vom Gesalbten | «Den ersten Bericht» ([[ACT.1.1]]); es steht im Erzähltext ([[LUK.2.26]]) | folgt dem Text |
+| `FIND-LUK-0003`, `CORE-LUK-004`, `CORE-LUK-004-001-013`, `REFL-LUK-0045` | «führt ihn in die Wüste»; drei Versuchungen in vierzig Tagen; «Abhang» | «im Geist umhergeführt» ([[LUK.4.1]]); vierzig Tage versucht, danach die drei ([[LUK.4.2-LUK.4.3]]); «Berg» ([[LUK.4.29]]) | folgt dem Text |
+| `CORE-LUK-004-014-030`, `CORE-LUK-004-031-044` | «gesandt, um Armen …»; das Wort befiehlt den Geistern | gehört zu «gesalbt» ([[LUK.4.18]]); er befiehlt ihnen ([[LUK.4.36]]) | folgt dem Text |
+| `FIND-LUK-0008`, `INT-LUK-0005` | «Tag der Vergeltung» | «Tag der Rache» ([[ISA.61.2]]) | gleich |
+| `CORE-LUK-005`, `REFL-LUK-0061`, `QUESTION-LUK-0006` | die Netze reissen; «neuer Wein» | sie beginnen zu reissen ([[LUK.5.6]]); «junger Wein» ([[LUK.5.37]]) | folgt dem Text |
+| `CORE-LUK-006-020-026` | Weh über «die Reichen und Satten» | auch über Lachende und Gelobte ([[LUK.6.24-LUK.6.26]]) | gleich |
+| `CORE-LUK-007-024-035` | die Kinder lehnen ab; Johannes, «der nicht ass und trank» | die Generation lehnt ab ([[LUK.7.31-LUK.7.34]]); kein Brot, kein Wein ([[LUK.7.33]]) | folgt dem Text |
+| `CORE-LUK-008`, `BG-LUK-0014` | die Dämonen ertrinken; «Chuza» | die Herde ([[LUK.8.33]]); «Chuzas» ([[LUK.8.3]]) | folgt dem Text |
+| `CORE-LUK-010`, `CORE-LUK-010-013-016`, Titel zu [[LUK.10.13]] | Wehe auch über Kafarnaum | Kafarnaum wird der Sturz angesagt ([[LUK.10.15]]) | gleich |
+| `CORE-LUK-010-001-012` | Aufträge als Bericht | Aufforderungen ([[LUK.10.5-LUK.10.11]]) | folgt dem Text |
+| `BG-LUK-0016`, `INT-LUK-0009`, `QUESTION-LUK-0004` | auch der Levit geht hinab; «Morgenstern»; «Barachias» | nur beim Priester ([[LUK.10.31-LUK.10.32]]); «du Glänzender» ([[ISA.14.12]]); «Berechja» ([[MAT.23.35]]) | das zweite gleich |
+| `FIND-LUK-0009`, `REFL-LUK-0161`, `REFL-LUK-0164`, `INT-LP-0001` | die Jünger bitten; Unverschämtheit «des Bittenden»; Zitat | einer bittet ([[LUK.11.1]]); offen, wessen ([[LUK.11.8]]); [[MAT.6.34]] | folgt dem Text |
+| `CORE-LUK-011-037-054` | die Gesetzeslehrer lauern ihm auf | Schriftgelehrte und Pharisäer ([[LUK.11.53]]) | folgt dem Text |
+| `CORE-LUK-012-035-048`, `REFL-LUK-0190` | wenige Schläge, ohne die Bedingung; «lässt … zu Tisch liegen» | «aber tat, was Schläge verdient» ([[LUK.12.48]]); er bittet sie zu Tisch ([[LUK.12.37]]) | das erste gleich |
+| `FIND-LUK-0501`, `CORE-LUK-013-006-009`, `CORE-LUK-013-010-017` | zweimal «ebenso»; «noch ein Jahr»; «kann sich nicht aufrichten» | «genauso» ([[LUK.13.5]]); «noch dieses Jahr» ([[LUK.13.8]]); «nicht ganz» ([[LUK.13.11]]) | das erste gleich |
+| `CORE-LUK-014`, `CORE-LUK-015`, `INT-LUK-0504` | der Hausherr holt die Armen selbst; mehr Freude «ist»; «gehasst» als Zitat | er lässt sie holen ([[LUK.14.21-LUK.14.23]]); «wird sein» ([[LUK.15.7]]); «ungeliebt» ([[GEN.29.31]]) | folgt dem Text |
+| `FIND-LUK-0510`, `FIND-LUK-0512`, `FIND-LUK-0517`, `APP-LUK-0506` | Zitate nicht wörtlich | [[LUK.16.25]], [[LUK.17.21]], [[LUK.21.37]], [[LUK.16.20]] | folgt dem Text |
+| `CORE-LUK-018`, `REFL-LUK-0250` | der Mann hat die Gebote gehalten | er sagt es von sich ([[LUK.18.21]]) | gleich |
+| `CORE-LUK-019` | «zieht in Jerusalem ein» | erzählt ist der Weg ([[LUK.19.28-LUK.19.44]]), dann der Tempel ([[LUK.19.45]]); mit den Titeln entscheiden | folgt dem Text |
+| `CORE-LUK-020` | er antwortet auf die Frage nach der Vollmacht | die Auskunft verweigert er ([[LUK.20.8]]) | gleich |
+| `CORE-LUK-021`, `CORE-LUK-021-025-028`, `REFL-LUK-0297` | Standhaftigkeit als Zusage; «Zeichen an Himmel und Erde»; das Kapitel «endet mit» [[LUK.21.33]] | Aufforderung ([[LUK.21.19]]); Sonne, Mond und Sterne ([[LUK.21.25]]); es folgen noch fünf Verse ([[LUK.21.34-LUK.21.38]]) | folgt dem Text |
+| `CORE-LUK-022`, `CORE-LUK-022-001-006` samt Titel, `CORE-LUK-022-047-053`, `BG-LUK-0521` | Judas kommt, «während die Jünger schlafen»; «bietet an»; Frage als Aussage; «zwei Jünger … ein Schwert dabeihaben» | Jesus hat sie geweckt ([[LUK.22.45-LUK.22.47]]); er bespricht sich ([[LUK.22.4]]); Frage ([[LUK.22.52]]); nur, dass zwei Schwerter da sind ([[LUK.22.38]]) | Titel und `BG-LUK-0521` gleich |
+| `CORE-LUK-020-001-008`, `CORE-LUK-020-027-040`, `CORE-LUK-021-029-033`, `FIND-LUK-0519`, `FIND-LUK-0522` | Zitate nicht wörtlich | [[LUK.20.2]], [[LUK.20.33]], [[LUK.21.30]], [[LUK.20.20]], [[LUK.21.20]] | folgt dem Text |
+| `CORE-LUK-023`, `CORE-LUK-023-013-025`, `REFL-LUK-0326` | «die Menge»; «viele aus dem Volk» klagen | Hohepriester, führende Männer und Volk ([[LUK.23.13]]); die Frauen ([[LUK.23.27]]) | folgt dem Text |
+| `FIND-LUK-0528`, `REFL-LUK-0332` | dreimal «Rette dich selbst» | einmal «er soll sich selbst retten» ([[LUK.23.35]]) | folgt dem Text |
+| `CORE-LUK-023-050-056`, `CORE-LUK-024-050-053` | «ihrem Beschluss» ohne Bezug; was in den Handschriften fehlt | [[LUK.23.51]]; das Emporheben und das Niederfallen ([[LUK.24.51-LUK.24.52]]) | folgt dem Text |
+| `CORE-LUK` (Buch) | «hören und tun»; «öffnet die Schriften»; Jesus lädt Arme ein | hören und festhalten ([[LUK.8.15]]); er öffnet den Verstand ([[LUK.24.45]]); im Gleichnis ([[LUK.14.21]]) | folgt dem Text |
 
 ### Aus der Probe mit Philipper und Obadja (v1.76, 2027-01-01)
 Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Ergebnis, Vergleich und Aufwand stehen in der [Mundartprobe](MUNDARTPROBE-2027-01.md). Muttersprachlich nicht geprüft. Offen für Andi Neck:
@@ -287,7 +326,7 @@ Die fünf Bücher sind auf Züritüütsch neu gefasst, die strittigen Stellen in
 - **2. Könige 25:** `kernanalyse.py --check 2KI-025` meldet beim Abschnitt [[2KI.25.18-2KI.25.21]] im Merkmal `numbers` eine Stelle ausserhalb der Einheit ([[JER.52.25]]). Den Vergleich mit Jeremia an die passende Stelle setzen.
 - **Rut 3,15, «er ging» oder «sie ging»:** Der Entscheid sagt «in den Daten nicht erfasst», UBS-Bericht und Vulgata liegen aber vor; zusammen mit den 15 strittigen Stellen in Rut beurteilen.
 - **Falsche Daten im Verlauf berichtigen:** Bis zum 2026-12-31 trug `_lib.write` eine Änderung ohne `BIBLE_REVISION_DATE` mit dem Tag der Entstehung ein statt mit dem Tag der Änderung (behoben). Erkennbar falsch sind 336 Einträge zu Menschen und Orten und 15 Übersetzungen dazu, weil ihre Daten nicht aufsteigen; weitere können betroffen sein. Das richtige Datum steht in der Git-Geschichte. Inhalt und frühere Werte stimmen.
-- **Ältere Autorenwerkzeuge nicht über den Bestand laufen lassen** (`matthaeus_*`, `markus_*`, `lukas_*`, `johannes_*`, `ruth_study`, `jona_study`, `weiterdenken` in `scripts/authoring/`): Im Probelauf vom 2026-12-31 brachen fünf ab, die übrigen hätten spätere Angleichungen der Mundart zurückgesetzt. Offen ist, sie auf den heutigen Stand zu bringen oder stillzulegen; bis dahin nur einzelne Datensätze ändern und das Werkzeug mitführen. Stillgelegt sind seit 2027-01-01 die Textwerkzeuge von Philipper, Obadja und Matthäus (`matthaeus_text_*`); ihr Text steht in `texte_daten/` ([UEBERSETZEN.md](UEBERSETZEN.md), «Frühe Bücher überführen»). Die Werkzeuge der Vertiefung zu Matthäus (`matthaeus_study_a` bis `_d`, `weiterdenken_daten/MAT.py`) sind am 2027-01-01 an den Bestand angeglichen; im Trockenlauf ändern sie nichts.
+- **Ältere Autorenwerkzeuge nicht über den Bestand laufen lassen** (`matthaeus_*`, `markus_*`, `lukas_*`, `johannes_*`, `ruth_study`, `jona_study`, `weiterdenken` in `scripts/authoring/`): Im Probelauf vom 2026-12-31 brachen fünf ab, die übrigen hätten spätere Angleichungen der Mundart zurückgesetzt. Offen ist, sie auf den heutigen Stand zu bringen oder stillzulegen; bis dahin nur einzelne Datensätze ändern und das Werkzeug mitführen. Stillgelegt sind seit 2027-01-01 die Textwerkzeuge von Philipper, Obadja und Matthäus (`matthaeus_text_*`); ihr Text steht in `texte_daten/` ([UEBERSETZEN.md](UEBERSETZEN.md), «Frühe Bücher überführen»). Die Werkzeuge der Vertiefung zu Matthäus (`matthaeus_study_a` bis `_d`, `weiterdenken_daten/MAT.py`) sind am 2027-01-01 an den Bestand angeglichen; im Trockenlauf ändern sie nichts. Ebenso seit 2027-01-02 die zu Lukas (`lukas_study_a`, `lukas_study_b`, `weiterdenken_daten/LUK.py`); dessen Textwerkzeuge (`lukas_text_*`) sind stillgelegt.
 - **Menschen und Orte:** Regel klären, ob Gruppen ohne Namen, die nur ein Psalm nennt, einen Eintrag bekommen («die Könige der Erde» [[PSA.2.2]], die Könige vor Zion [[PSA.48.4]], die Nachkommen Efraims [[PSA.78.9]]). Tarschisch, das Ziel Jonas ([[JON.1.3]]), hat noch keinen Eintrag. Ob der König in Psalm 34 Achisch ist, bleibt offen; er ist darum in der Kernanalyse nicht verknüpft.
 - **Verweise auf noch nicht übersetzte Bücher prüfen:** Jona 2. Nachgelesen sind Jesaja, auch [[ISA.27.1]] (Leviatan) und [[ISA.51.9]] (Rahab), v1.64, Jeremia, v1.66, und die Klagelieder, v1.69.
 - **App:** Die Überschrift eines Psalms steht im Lesetext als Teil von Vers 1, ohne eigene Darstellung; Gedichtzeilen sind nicht abgesetzt. Beides braucht einen Entscheid (Regel in [LESEFLUSS.md](LESEFLUSS.md)). Einzelne Psalmen heissen in der App «Psalmen 22», gebräuchlich ist «Psalm 22». Die Beispielseite der Schnittstelle zeigt Micha 6 als noch nicht übersetzte Stelle (bisher Psalm 23), ebenso `scripts/test_bibelstelle.cjs`; mit dem letzten Auftrag des Alten Testaments fällt das Beispiel weg.

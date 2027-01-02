@@ -421,4 +421,9 @@ with contextlib.redirect_stdout(aus17):
     B.begriffe("MRK", {"begriffe": [{"wort": "βλασφημέω", "de": "(keine Wiedergabe)", "gsw": ""}]}, ohne_mundart=True)
 assert aus17.getvalue().count("3.29") == 1 and "2.7" in aus17.getvalue(), aus17.getvalue()
 
+# 18. Ein Datensatz oder eine Wortzuordnung mit einem einzigen Vers nennt den Vers, keinen Bereich (Lk 11,1)
+assert B.bereich("LUK", 11, 1, 1) == "LUK.11.1" and B.bereich("LUK", 11, 1, 4) == "LUK.11.1-LUK.11.4"
+L11 = B.lies(B.D / "alignments/ALIGN-LUK-011-001-001-DE-001.json")
+assert L11["reference"] == "LUK.11.1" and {e["reference"] for e in L11["alignments"]} == {"LUK.11.1"}
+
 print(f"PASS: Aufträge ({sum(len(auftrag.auftraege(t, set())) for t in ('at', 'nt'))} offen) und gemeinsames Autorenwerkzeug")

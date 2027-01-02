@@ -427,7 +427,7 @@ Andi Neck hat 17 Vorschläge mit Satzbeispielen entschieden: «ja alle ausser 4 
 
 **Zu Nr. 23 bis 29** (Entscheid Andi Neck 2027-01-02):
 
-- **Tageszeiten (Nr. 23):** Der Urtext zählt die Stunden ab Sonnenaufgang: dritte Stunde `am nüüni`, sechste `am Mittag`, siebte `am eis`, neunte `am drü`, zehnte `am vieri`, elfte `am föifi`; dazu `öppe`, wo der Urtext «um» oder «etwa» sagt oder es nur ungefähr stimmt. Vierte Nachtwache: `gäge Morge` ([[MAT.14.25]], [[MRK.6.48]]). Andere Nachtwachen bleiben gezählt, wo nicht sicher ist, ob drei oder vier gemeint sind ([[JDG.7.19]], [[LUK.12.38]]). Bei Johannes zählen einige ab Mitternacht; das steht im Entscheid, der Lesetext zählt wie überall. `Stund` ohne Zahl bleibt (`d Stund isch nöch`).
+- **Tageszeiten (Nr. 23):** Der Urtext zählt die Stunden ab Sonnenaufgang: dritte Stunde `am nüüni`, sechste `am Mittag`, siebte `am eis`, neunte `am drü`, zehnte `am vieri`, elfte `am föifi`; dazu `öppe`, wo der Urtext «um» oder «etwa» sagt oder es nur ungefähr stimmt. Vierte Nachtwache: `gäge Morge` ([[MAT.14.25]], [[MRK.6.48]]). Andere Nachtwachen bleiben gezählt, wo nicht sicher ist, ob drei oder vier gemeint sind ([[JDG.7.19]]). In [[LUK.12.38]] steht der Sinn, weil er bei beiden Zählungen stimmt: `zmitzt i de Nacht oder no spöter`; die Zählung steht im Entscheid. Bei Johannes zählen einige ab Mitternacht; das steht im Entscheid, der Lesetext zählt wie überall. `Stund` ohne Zahl bleibt (`d Stund isch nöch`).
 - **Masse (Nr. 24):** «Dort, wo etwas einfach alte Masse sind … aber zu 100 % klar ist, was heute gemeint ist, … umrechnen». Gerundet wird so, wie man es sagen würde:
 
 | Mass | gerechnet mit | Beispiel |

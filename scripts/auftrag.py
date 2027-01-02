@@ -646,7 +646,10 @@ def fertig(kennung, bereinigen):
             elif not all((e.get("gegengelesen") or {}).get(x) for x in ("inhalt", "sprache")):
                 fehlt.append(f"{wo} {lang}: nicht gegengelesen (gegengelesen.inhalt, .sprache)")
         einheiten = sorted(p.stem for p in (D / "text-units").glob(f"TU-{b}-{c:03d}-*.json"))
-        for rid in [*einheiten, f"SUM-CH-{b}-{c:03d}"]:
+        # Die Kapitelzusammenfassung steht dort, wohin die Kernanalyse des Kapitels zeigt: meist SUM-CH-…, in Lukas die
+        # Texteinheit des ganzen Kapitels (TU-LUK-001-001-080)
+        ziel = (da(D / f"core-analyses/CORE-{b}-{c:03d}.json") or {}).get("target") or f"SUM-CH-{b}-{c:03d}"
+        for rid in sorted({*einheiten, ziel}):
             ordner = "text-units" if rid.startswith("TU-") else "summaries"
             rec, loc = da(D / f"{ordner}/{rid}.json") or {}, da(D / f"localizations/gsw-u-sd-chzh/{rid}.json") or {}
             feld = "summary_de" if ordner == "text-units" else "text_de"
