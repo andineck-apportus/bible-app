@@ -26,7 +26,7 @@ def run(root):
 
 # Was die Fälle lesen, ändern oder neu nennen. Wer einen Fall ergänzt, trägt seine Dateien hier ein; worauf sie verweisen, nimmt _vorlage() dazu.
 BEISPIELE = """
-annotations/MACULA-SBLGNT-MRK-001 assessments/edition-agreement-mrk/ASMSET-EDA-MRK-003 background/BG-MRK-0001
+annotations/MACULA-SBLGNT-MRK-001 assessments/edition-agreement-mrk/ASMSET-EDA-MRK-003 background/BG-MRK-0001 background/words/BG-WORT-0001
 core-analyses/CORE-LUK-015-011-032 findings/FIND-LP-0001 findings/FIND-LP-0004 findings/FIND-LUK-0508
 localizations/gsw-u-sd-chzh/FIND-LP-0001 localizations/gsw-u-sd-chzh/INT-LP-0001 localizations/gsw-u-sd-chzh/L10N-GSW-ZH-REFL-LUK-0018
 navigation/NAV-PROT66-KJV processes/PROC-UEBERSETZUNG processes/PROC-WEITERDENKEN receptions/RCPT-LUK-0001 receptions/RCPT-LUK-0002
