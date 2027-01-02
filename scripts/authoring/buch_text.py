@@ -476,16 +476,18 @@ def schreibe(code, kap, B, G, k, je):
 def begriffe(code, G, ohne_mundart=False):
     """Für jeden Begriff aus buch.json: Stellen, deren Wiedergabe den festgelegten Wortlaut nicht enthält (von Hand beurteilen)."""
     B, nfc = buch(code), lambda w: unicodedata.normalize("NFC", w or "")   # Punkte und Vokalzeichen stehen je nach Quelle in anderer Reihenfolge
+    dateien = {p: lies(p) for p in sorted((D / "alignments").glob(f"ALIGN-{code}-*.json"))}
+    aufgegangen = {x.get("incorporates") for x in dateien.values()}   # früherer Einzelvers (Mk 3,29) steht auch im grösseren Abschnitt: nicht doppelt zählen
     for g in G.get("begriffe", []):
         for lang, (sprache, _) in LANG.items():
             if ohne_mundart and lang == "gsw":
                 continue
             soll, ab, n = [x.strip().lower() for x in g[lang].split("/")], collections.defaultdict(list), 0
-            for p in sorted((D / "alignments").glob(f"ALIGN-{code}-*.json")):
-                if lies(p).get("target_language") != sprache:
+            for p, d in dateien.items():
+                if d.get("target_language") != sprache or d["id"] in aufgegangen:
                     continue
                 A = grammatik(code, int(p.name.split("-")[2]))
-                for z in lies(p)["alignments"]:
+                for z in d["alignments"]:
                     if any(nfc(A.get(t, {}).get("lemma")) == nfc(g["wort"]) for t in z["source_tokens"]):
                         n += 1
                         if not any(x[:max(4, len(x) - 2)] in (z["target"] or "").lower() for x in soll):

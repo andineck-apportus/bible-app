@@ -25,6 +25,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import refs  # noqa: E402
 from project_study import project  # noqa: E402
 import localizations  # noqa: E402
+import wortbedeutung  # noqa: E402
 
 # Ausgearbeitete Abschnitte ergeben sich aus den Daten (Texteinheiten mit Arbeitsübersetzung), in Bibelreihenfolge
 study = project()
@@ -191,6 +192,9 @@ for lg, L in study["layers"].items():
         bundle(f"l/{lg}/{ref_book(a['ref'])}").setdefault("layer", {}).setdefault("alternatives", []).append(a)
     for t, v in L["align"].items():
         bundle(f"l/{lg}/{word_book[t]}").setdefault("layer", {}).setdefault("align", {})[t] = v
+for lg, D in wortbedeutung.luecken(study["words"], study["layers"]).items():   # was Wörter ohne eigenes Wort heissen (docs/LESEFLUSS.md, Regel 72)
+    for t, x in D.items():
+        bundle(f"l/{lg}/{word_book[t]}")["layer"].setdefault("luecken", {})[t] = x
 for r, items in study["compare"].items():
     for c in items:
         bundle(f"l/{c['lang']}/{ref_book(r)}").setdefault("compare", {}).setdefault(r, []).append(c)

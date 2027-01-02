@@ -110,6 +110,23 @@ Hebräische `token_set` (`TOKSET-WLC-<BUCH>-<KAP>`, Ausgabe `ED-WLC`) zerlegen n
 ## Autorenwerkzeuge
 `scripts/authoring/_lib.py` erzeugt Übersetzungstext und Wortzuordnung aus einer gemeinsamen Auszeichnung je Vers (`Wort{3}`, `[mehrere Wörter]{3,4}`, `{n:idiom}`, `~n(Hinweis)` für nicht eigens Wiedergegebenes); so können Text und Zuordnung nicht auseinanderlaufen. Fehlende oder doppelt zugeordnete Tokens brechen ab. Geschrieben wird nur bei inhaltlicher Änderung. Bei eigenen Übersetzungen und Wortzuordnungen kommt die veröffentlichte Fassung ins Archiv `data/versions/` und das Feld `version` nennt Datum, Regelstand, Quellen und Grund ([VERSIONIERUNG.md](VERSIONIERUNG.md)); bei allen anderen Datensätzen kommen die früheren Werte mit Datum und Grund ins `revision_log`. `hintergrund_buecher.py` schreibt den Hintergrund auf Buchebene aus Datenmodulen je Buchgruppe (`scripts/authoring/buecher/`). `_study.py` schreibt die Studieninhalte eines Buchs samt Züritüütsch-Lokalisierungen aus einer Konfiguration. Für neu übersetzte Bücher gilt `buch_text.py`: Es liest je Kapitel und Sprache eine Datei aus `scripts/authoring/texte_daten/<BUCH>/`, prüft sie und schreibt Abschnitte, Übersetzungen, Entscheide, Lesarten und Wortzuordnung ([UEBERSETZEN.md](UEBERSETZEN.md)). Die älteren Bücher behalten ihre eigenen Werkzeuge.
 
+**Wörter ohne eigenes Wort in der Übersetzung** (`kind: untranslated`, Grund in `note`): Was sie heissen, steht nicht in den Daten, sondern entsteht beim Bau der App (`scripts/wortbedeutung.py`, seit v1.95; [LESEFLUSS.md](LESEFLUSS.md), Regel 72). Gezählt wird unsere eigene Übersetzung derselben Sprache, und zwar nur Zuordnungen mit einem einzigen Wort des Urtexts. Die erste Stufe mit mindestens fünf Belegen gilt:
+
+| Stufe | Gleich sein muss | Beispiel |
+|---|---|---|
+| Schriftwort | alle Teile eines hebräischen Schriftworts, wenn keiner wiedergegeben ist (ab drei Belegen) | לוֹ «ihm», לֵאמֹר «zu sagen» |
+| Wortform | Grundform, grammatische Form, Buchstaben (ohne Akzente und Vortragszeichen) | ἤρξατο «hät aagfange» |
+| Grammatik | Grundform und grammatische Form, beim Verb danach ohne Genus bzw. Aktiv und Passiv | λέγοντες «sagten» |
+| Nennform | nur Verben, statt eine andere Person zu nennen; bei Infinitiven zuerst | λέγειν «säge» |
+| Grundform | irgendeine Form desselben Worts | |
+
+- **Kleine Wörter zählen nur im Satzinnern,** sobald es dort drei Belege gibt: Am Satzanfang wählt das Deutsche andere («Denn», «Da»). Darum heisst γάρ im Züritüütsch «nämli».
+- **Nicht gezählt** werden beim Verb das «und» davor und die Person («und er sagte» zählt wie «sagte»); beim Hauptwort gehen Wiedergaben mit einem Hauptwort vor («Name» vor «hiess»).
+- **Gleichstand:** mehr Belege samt Satzanfang, dann der kürzere, dann der im Alphabet frühere Wortlaut.
+- **Zeichen ohne eigene Bedeutung** sind eine feste Liste nach MACULA: das Objektzeichen (Form `To`: אֵת, aramäisch יָת und לְ), das Fragezeichen (Form `Ti`: הֲ) und ἄν (auch als ἐάν nach «wer»). אֵת «mit» hat die Form `R` und gehört nicht dazu. Mit Endung (אֹתוֹ «ihn») gilt die Stufe Schriftwort.
+- **Erklärungen** je Sprache der Bedienung: `app/lesefluss/wortarten.json` (Name, Erklärung, bei Zeichen die Kennung in der Klammer).
+- **Eine neue Sprache** braucht nichts. Für Nennform, «und» und Person gibt es kleine Listen in `wortbedeutung.py`; fehlen sie, gelten die übrigen Stufen.
+
 ## Wörterbücher, Ausgaben je Wort, Ketiv/Qere (seit v0.39)
 **Schemaänderung:** zwei neue Typen in `schema/record.schema.json` (Titel jetzt «v0.9»): `lexicon` und `tagged_text_alignment`. Bestehende Datensätze sind nicht betroffen; es gibt nichts zu migrieren.
 

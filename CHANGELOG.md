@@ -2,6 +2,57 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.95 — 2027-01-02 — Urtext: auch weggelassene Wörter haben eine Angabe
+
+- **Kein Wort im Urtext bleibt leer** (Auftrag Andi Neck 2027-01-02, [LESEFLUSS.md](docs/LESEFLUSS.md), Regel 72), in Züritüütsch und Hochdeutsch. Beispiel [[MRK.14.69]] auf Züritüütsch:
+
+| Urtext | vorher | jetzt | beim Antippen |
+|---|---|---|---|
+| καὶ | leer | (und) | Bindewort; verbindet nur, da fangt en neue Satz aa |
+| ἤρξατο | leer | (hät aagfange) | Wort mit Inhalt; auf Hochdeutsch hier: «fing … an» |
+| ὅτι | leer | (dass) | Bindewort; leitet di direkt Red ii |
+
+- **Woher die Angabe kommt:** aus unserer eigenen Übersetzung derselben Sprache, beim Bau gezählt: wie wir dasselbe Wort sonst meistens wiedergeben ([DATENMODELL.md](docs/DATENMODELL.md)). Sie sagt nicht, was das Wort an dieser Stelle heissen muss. An den Daten und am Bibeltext ändert sich nichts.
+- **Zeichen ohne eigene Bedeutung** wie das hebräische אֵת sind als solche bezeichnet und erklärt.
+- **Zusammen übersetzte Wörter** verbindet eine Linie («de Mänschesohn» für vier griechische Wörter, [[MRK.10.45]]).
+- **Hebräische Wörter zeigen alle ihre Teile.** Bisher stand bei zusammengesetzten Wörtern nur der erste da, in [[GEN.1.1]] «Im» statt «Im Anfang». Das betraf rund 83 000 Wörter je Sprache.
+- **Aufgefallen:** Zu [[LUK.11.1]] fehlt die Wortzuordnung in beiden Sprachen; die App sagt das jetzt ([Roadmap](docs/STATUS-UND-ROADMAP.md)).
+- **Geprüft:** alle verschiedenen Angaben je Testament und Sprache durchgelesen (41 bis 88), die Bedienung in Chromium. Nicht geprüft: fachlich, muttersprachlich, mit Bildschirmleser.
+
+## v1.94 — 2027-01-02 — Markus: fünf Mundartformen und berichtigte Erklärtexte
+
+- **Fünf Formen für die Mundart entschieden** (Andi Neck 2027-01-02, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4, Nr. 30 bis 34) und in neun Versen angewendet, je mit Wortzuordnung und gegengelesen:
+
+| Stelle | vorher | jetzt |
+|---|---|---|
+| [[MRK.10.40]], [[MAT.20.23]] | das chan ich nöd vergää. Das ghört dene, wo … | das cha nöd ich bestimme. Deet sitzed die, wo … |
+| [[MRK.2.2]], [[MRK.4.33]] | s Wort gseit | s Wort wiitergää |
+| [[PHP.1.14]] | s Wort ohni Angscht z säge | s Wort ohni Angscht wiiterzgää |
+| [[MRK.11.24]] | um was ir bätted und bitted | um was ir im Gebät bitted |
+| [[MRK.14.21]], [[MAT.26.24]] | wo dur ihn de Mänschesohn usgliferet wird | wo de Mänschesohn dur ihn usgliferet wird |
+| [[MAT.18.7]] | wo dur ihn anderi z Fall chömed | wo anderi dur ihn z Fall chömed |
+
+- **Hochdeutsche Zusammenfassungen und Erklärtexte zu Markus berichtigt,** wo sie vom Lesetext abwichen, in der Mundart dort, wo sie denselben Fehler hatte. Zum Beispiel fallen die Sterne vom Himmel, statt sich zu verfinstern ([[MRK.13.25]]), die Jünger sprechen darüber, wer der Grösste sei, statt zu streiten ([[MRK.9.34]]), und der Zorn in [[MRK.1.41]] steht jetzt auch in der Zusammenfassung.
+- `python3 scripts/mundart.py --neufassung` nennt vier der fünf Formen zum Ansehen.
+- Der hochdeutsche Lesetext bleibt gleich. Muttersprachlich und fachlich ist nichts geprüft.
+
+## v1.93 — 2027-01-02 — Markus auf Züritüütsch neu gefasst
+
+- **Das ganze Markusevangelium** ist auf Züritüütsch nach «Lesefluss zuerst» und «Klar oder gedeutet» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4) direkt aus dem griechischen Text neu entstanden: 667 von 673 Versen lauten anders. Der hochdeutsche Lesetext ist Zeichen für Zeichen gleich geblieben.
+
+| Stelle | vorher | jetzt |
+|---|---|---|
+| [[MRK.3.21]] | … si händ nämli gseit: «Er isch nüme bi Troscht.» | … Si händ nämli gseit: «Er isch vo Sinne.» |
+| [[MRK.5.34]] | … Tochter, din Glaube hät dich grettet; gang in Fride und bis gheilt vo dinere Plag! | … Tochter, din Glaube hät dich grettet. Gang im Fride und bis gsund, frei vo dinere Plag! |
+| [[MRK.15.34]] | Und i de nüünte Stund hät Jesus mit luuter Stimm grüeft: … für was häsch du mich verlaa? | Und am drü hät Jesus luut gschroue: … wieso häsch du mich verlaa? |
+
+- **Nachgeführt** sind 593 von 1032 Erklärtexten zu Markus: Zusammenfassungen, Kernaussagen, Befunde, Deutungen, Hintergründe und Fragen zum Weiterdenken. Dazu Zitate aus Markus in 14 Texten zu Matthäus und Johannes, bei einem Ort und in zwei Anmerkungen zu Sacharja und Maleachi.
+- **Ergänzt im Hochdeutschen,** ohne Änderung am Text: die Wortzuordnung in [[MRK.3.20-MRK.3.21]] und [[MRK.3.31-MRK.3.35]] und die befolgten Lesarten in Kapitel 3 und 7.
+- **Im Hochdeutschen aufgefallen:** Einige Zusammenfassungen und Erklärtexte zu Markus weichen vom Lesetext ab. Sie sind nicht geändert und stehen mit Fundstelle in der [Roadmap](docs/STATUS-UND-ROADMAP.md).
+- **Ladegrösse:** Die App lädt die Kommentare aus ihrem Stil nicht mehr mit (2,9 kB weniger); die erste Ansicht von Markus 4 bleibt damit unter der Grenze von 375 kB ([PAKETE.md](docs/PAKETE.md)).
+- **Werkzeuge:** Markus liegt in `scripts/authoring/texte_daten/MRK/`. `buch_text.py MRK --begriffe` bricht nicht mehr ab, wenn eine frühere Zuordnung in einer grösseren aufgegangen ist.
+- **Geprüft:** Text und Erklärtexte hat je eine weitere Instanz gegengelesen; zwei Instanzen haben [[MRK.5.25-MRK.5.34]] blind mit der alten Fassung verglichen und die neue vorgezogen. Muttersprachlich und fachlich ist nichts geprüft.
+
 ## v1.92 — 2027-01-02 — Klar oder gedeutet: im Zweifel nahe am Urtext
 
 - **Neue Grundregel für die Mundart** (Entscheid Andi Neck 2027-01-02, `PROC-MUNDART@3.1`, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4): Ist der Sinn sicher, steht der heutige Ausdruck. Wird es eine Deutung, bleibt der Text nahe am Urtext, und die Deutungen stehen beim Vers. Alle 233 als deutend bezeichneten Entscheide der acht neu gefassten Bücher sind daraufhin mit dem Hochdeutschen verglichen; vier Verse gingen zurück zum Wortlaut, dazu eine falsche Form:

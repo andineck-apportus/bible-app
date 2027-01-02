@@ -408,6 +408,11 @@ Andi Neck hat 17 Vorschläge mit Satzbeispielen entschieden: «ja alle ausser 4 
 | 27 | `laa mich dini Stimm la ghöre` | laa mich dini Stimm ghöre | beides ist richtig; in neuen Texten mit `la` |
 | 28 | `mir gönd go jäte`, `mir gönd s go usriisse` | mir gönd s go jäte | `jäte` hat kein Objekt; `go` steht nach dem gebeugten Verb ([[MAT.13.28]]) |
 | 29 | `Matrose` oder `Seelüüt` | | beides ist richtig; im selben Buch eines |
+| 30 | `das cha nöd ich bestimme` | das chan ich nöd vergää | `vergää` nur für Schuld und Sünden; heisst δίδωμι «gewähren, zuteilen», der heutige Ausdruck ([[MRK.10.40]], [[MAT.20.23]]) |
+| 31 | `s Wort wiitergää` | s Wort säge | λαλεῖν τὸν λόγον, «das Wort reden»: `Und er hät ine s Wort wiitergää` ([[MRK.2.2]], [[MRK.4.33]], [[PHP.1.14]]); «verkünden» und «lehren» behalten ihr eigenes Wort. Nur, wo «s Wort» die Botschaft ist, nicht in [[MRK.8.32]] |
+| 32 | `um was ir im Gebät bitted` | um was ir bätted und bitted | «beten und bitten» für eine Sache ([[MRK.11.24]], [[MAT.21.22]]); ohne Sache bleiben beide Verben ([[PHP.4.6]]) |
+| 33 | `wo de Mänschesohn dur ihn usgliferet wird` | wo dur ihn de Mänschesohn usgliferet wird | im Nebensatz steht, wer oder was betroffen ist, vor `dur ihn` ([[MRK.14.21]], [[MAT.26.24]], [[MAT.18.7]]) |
+| 34 | `sich wundere` oder `stuune` | | θαυμάζω: bei Befremden `er hät sich gwunderet, dass d Lüüt nöd glaubt händ` ([[MRK.6.6]]), bei Bewunderung `alli händ gstuunt` ([[MRK.5.20]]); die Wahl folgt dem Zusammenhang |
 
 **Geprüft** wird, was ohne Zusammenhang eindeutig ist, und nur in neu gefassten Kapiteln (Merkmal `neu_gefasst`); Erklärtexte zählen, sobald das ganze Buch neu gefasst ist. `buch_text.py` und der Validator melden es als Fehler. Ein wörtliches Zitat aus einem Kapitel, das noch nicht neu gefasst ist, behält dessen Form. `python3 scripts/mundart.py --neufassung <BUCH>` nennt dazu unter «ansehen» die Stellen, die ein Mensch oder eine Instanz beurteilen muss, vor allem «mir» für «wir» (Nr. 2, 7 und 9).
 
@@ -434,6 +439,8 @@ Andi Neck hat 17 Vorschläge mit Satzbeispielen entschieden: «ja alle ausser 4 
 | Metretes | 40 Liter | `öppe hundert Liter` ([[JHN.2.6]]) |
 
 - **Nicht umgerechnet** (Festlegung der leitenden Sitzung nach demselben Grundsatz): Zahlen mit eigener Bedeutung ([[REV.14.20]], [[REV.21.16]], [[REV.21.17]]); Stellen, an denen der Text das Mass selbst erklärt ([[DEU.3.11]], [[2CH.3.3]], [[EZK.40.5]] und damit der ganze Plan in Ezechiel 40–48); die Hohlmasse des Alten Testaments (Efa, Hin, Bat, Gomer, Kor, Log), weil ihre Grösse nicht sicher ist; Geld und gewogenes Silber und Gold; Masse als Bild ([[MAT.6.27]]); `Meile` und `Tagreis`, die man versteht. Das alte Mass steht immer im Entscheid beim Vers, das Hochdeutsche bleibt wörtlich.
+
+**Zu Nr. 30 bis 34** (Entscheid Andi Neck 2027-01-02, nach der Neufassung von Markus): «ja das sind ganz klare verbesserungen». Die wörtliche Form steht im Entscheid beim Vers, wo der Text vom Griechischen abweicht; das Hochdeutsche bleibt. Nr. 30 bis 33 nennt `--neufassung` unter «ansehen», Nr. 34 findet nur, wer den Zusammenhang liest.
 
 **Zu Nr. 4:** «Tänn» ist nicht üblich (Andi Neck). `Dröschplatz` sagt, was das hebräische und das griechische Wort meinen: den Platz, wo man drischt. Weil viele die Arbeit nicht mehr kennen, steht die Erklärung im Kontext (Entscheid Andi Neck 2027-01-02: «nahe am Urtext … und im Kontext beschreibt»; `BG-WORT-0001`). Beispiel: `So isch si uf de Dröschplatz abegange` ([[RUT.3.6]]). Betroffen sind 38 Verse, meist in Rut 3, 2. Samuel 24 und 1. Chronik 21.
 
