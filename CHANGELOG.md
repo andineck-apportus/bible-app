@@ -2,6 +2,23 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.95 — 2027-01-02 — Urtext: auch weggelassene Wörter haben eine Angabe
+
+- **Kein Wort im Urtext bleibt leer** (Auftrag Andi Neck 2027-01-02, [LESEFLUSS.md](docs/LESEFLUSS.md), Regel 72), in Züritüütsch und Hochdeutsch. Beispiel [[MRK.14.69]] auf Züritüütsch:
+
+| Urtext | vorher | jetzt | beim Antippen |
+|---|---|---|---|
+| καὶ | leer | (und) | Bindewort; verbindet nur, da fangt en neue Satz aa |
+| ἤρξατο | leer | (hät aagfange) | Wort mit Inhalt; auf Hochdeutsch hier: «fing … an» |
+| ὅτι | leer | (dass) | Bindewort; leitet di direkt Red ii |
+
+- **Woher die Angabe kommt:** aus unserer eigenen Übersetzung derselben Sprache, beim Bau gezählt: wie wir dasselbe Wort sonst meistens wiedergeben ([DATENMODELL.md](docs/DATENMODELL.md)). Sie sagt nicht, was das Wort an dieser Stelle heissen muss. An den Daten und am Bibeltext ändert sich nichts.
+- **Zeichen ohne eigene Bedeutung** wie das hebräische אֵת sind als solche bezeichnet und erklärt.
+- **Zusammen übersetzte Wörter** verbindet eine Linie («de Mänschesohn» für vier griechische Wörter, [[MRK.10.45]]).
+- **Hebräische Wörter zeigen alle ihre Teile.** Bisher stand bei zusammengesetzten Wörtern nur der erste da, in [[GEN.1.1]] «Im» statt «Im Anfang». Das betraf rund 83 000 Wörter je Sprache.
+- **Aufgefallen:** Zu [[LUK.11.1]] fehlt die Wortzuordnung in beiden Sprachen; die App sagt das jetzt ([Roadmap](docs/STATUS-UND-ROADMAP.md)).
+- **Geprüft:** alle verschiedenen Angaben je Testament und Sprache durchgelesen (41 bis 88), die Bedienung in Chromium. Nicht geprüft: fachlich, muttersprachlich, mit Bildschirmleser.
+
 ## v1.94 — 2027-01-02 — Markus: fünf Mundartformen und berichtigte Erklärtexte
 
 - **Fünf Formen für die Mundart entschieden** (Andi Neck 2027-01-02, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4, Nr. 30 bis 34) und in neun Versen angewendet, je mit Wortzuordnung und gegengelesen:

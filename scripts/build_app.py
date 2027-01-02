@@ -25,6 +25,7 @@ import fassungen
 import lesefluss_welt
 import schnittstelle
 import versbestand
+import wortbedeutung
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 QUELLE, ZIEL, BUCH, ZWISCHEN = ROOT / "app/lesefluss", ROOT / "build/bible", ROOT / "build/buecher", ROOT / "build/app-daten.json"
@@ -194,13 +195,16 @@ def teilen():
                         A.setdefault(a["ref"], []).append({k: v for k, v in a.items() if k not in ("ref", "basis")})
                         if a["variant"] in x.get("alts", {}):
                             alts[a["variant"]] = nur(x["alts"][a["variant"]], "words", "origin")
-                align = {}
+                align, heisst = {}, {}
                 for t, a in T.get("align", {}).items():
                     r, n = wo[t]
-                    if kap(r) == c:   # [deutsch, setzt fort, Anmerkung], hinten gekürzt
-                        q = [a.get("target") or "", 1 if a.get("first") is False else 0, a.get("note") or ""]
-                        align.setdefault(r, {})[n] = q if q[2] else q[:2] if q[1] else q[:1]
-                P[f"l/{lg}/u/{b}.{c}"] = {"align": align, "alternatives": A, "alts": alts,
+                    if kap(r) == c:   # [Wiedergabe, Nummer des Worts, zu dem es gehört (0: es selbst), Anmerkung], hinten gekürzt
+                        kopf, sonst, art, dort = T["luecken"][t] if t in T.get("luecken", {}) else (a["head"], None, None, None)
+                        q = [a.get("target") or "", 0 if kopf == t else wo[kopf][1], a.get("note") or ""]
+                        if art and kopf == t:   # ohne eigenes Wort: dazu die Zeile in «heisst» und der Wortlaut einer anderen Sprache (docs/PAKETE.md)
+                            q += [heisst.setdefault((art, *sonst), len(heisst))] + ([dort] if dort else [])
+                        align.setdefault(r, {})[n] = q if len(q) > 3 or q[2] else q[:2] if q[1] else q[:1]
+                P[f"l/{lg}/u/{b}.{c}"] = {"align": align, **({"heisst": [list(x) for x in heisst]} if heisst else {}), "alternatives": A, "alts": alts,
                                           "compare": {r: [nur(q, "text", "title") for q in y] for r, y in x.get("compare", {}).items() if kap(r) == c}}
             if N:
                 P[f"n/{b}.{c}"] = {**nur(N["nc"], "attribution", "license"), "dss": {r: [nur(x, "name", "place") for x in y] for r, y in N["dss"].items() if kap(r) == c}}
@@ -280,7 +284,7 @@ for f in schriften:   # auch die Schrift trägt ihre Fassung in der Adresse
     versionen[f] = hashlib.sha256((ZIEL / f).read_bytes()).hexdigest()[:8]
     stil = stil.replace(f"url({f})", f"url({f}?v={versionen[f]})")
 speicher = f"level{FORMAT}-"
-daten = {"v": versionen, "speicher": speicher, "sprachen": SPRACHEN, "pfade": pfade(), "nav": d["nav"], "videos": lies("app/lesefluss/videos.json"),
+daten = {"v": versionen, "speicher": speicher, "sprachen": SPRACHEN, "arten": wortbedeutung.ARTEN["de"], "pfade": pfade(), "nav": d["nav"], "videos": lies("app/lesefluss/videos.json"),
          "bp": {k: v for k, v in lies("app/lesefluss/bibleproject.json").items() if k != "source"}}
 stil = re.sub(r"/\*.*?\*/", "", stil, flags=re.S)   # Kommentare bleiben im Quelltext: Leser laden sie nicht mit (Grenze der ersten Ansicht, docs/PAKETE.md)
 seite = (QUELLE / "template.html").read_text(encoding="utf-8")
