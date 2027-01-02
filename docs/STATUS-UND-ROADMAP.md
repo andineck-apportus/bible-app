@@ -29,7 +29,7 @@ Offen, zum Entscheid für Andi Neck:
 Matthäus ist auf Züritüütsch ganz neu gefasst (v1.91), samt Zusammenfassungen und Erklärtexten; muttersprachlich und fachlich nicht geprüft. Beim Übersetzen und Gegenlesen aufgefallen; für andere Bücher ist davon nichts entschieden, wo nicht «entschieden» steht.
 
 - **Kleinste Münzen, entschieden (Andi Neck 2027-01-01):** As, Quadrans und Lepton heissen im Züritüütsch «e chliini Münze», mit dem Namen im Entscheid beim Vers ([[MAT.5.26]], [[MAT.10.29]]; Regel Nr. 22 in [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md)). In Markus ebenso ([[MRK.12.42]], v1.93; der Quadrans bleibt dort, weil der Vers ihn selbst erklärt). Mit der Neufassung von Lukas folgen [[LUK.12.6]], [[LUK.12.59]] und [[LUK.21.2]].
-- **Tageszeiten, entschieden (Andi Neck 2027-01-02, Nr. 23):** Der Urtext zählt die Stunden ab Sonnenaufgang. In Matthäus und Markus steht der Sinn («öppe am nüüni», [[MAT.20.3]]; «Gäge Morge», [[MAT.14.25]]; «am nüüni», [[MRK.15.25]]) und die Zählung des Urtexts («i de dritte Stund», «i de vierte Nachtwach») im Entscheid, weil man sie beim Hören als Uhrzeit missversteht. Die übrigen Bücher haben die Zählung im Text (z. B. [[ACT.3.1]], [[JHN.4.6]]) und übernehmen es mit ihrer Neufassung; das Hochdeutsche bleibt beim Wortlaut. Ebenso Ellen, Stadien, Klafter und Metreten (Nr. 24).
+- **Tageszeiten, entschieden (Andi Neck 2027-01-02, Nr. 23):** Der Urtext zählt die Stunden ab Sonnenaufgang. In Matthäus, Markus und Johannes steht der Sinn («öppe am nüüni», [[MAT.20.3]]; «Gäge Morge», [[MAT.14.25]]; «am nüüni», [[MRK.15.25]]; «öppe am Mittag», [[JHN.4.6]]) und die Zählung des Urtexts («i de dritte Stund», «i de vierte Nachtwach») im Entscheid, in Johannes auch die andere Zählung ab Mitternacht, weil man sie beim Hören als Uhrzeit missversteht. Die übrigen Bücher haben die Zählung im Text (z. B. [[ACT.3.1]]) und übernehmen es mit ihrer Neufassung; das Hochdeutsche bleibt beim Wortlaut. Ebenso Ellen, Stadien, Klafter und Metreten (Nr. 24).
 - **«Landesfürscht» für τετραάρχης:** In [[MAT.14.1]] steht neu «Landesfürscht» statt «Tetrarch», mit dem Wortlaut im Entscheid. [[LUK.3.1]], [[LUK.3.19]], [[LUK.9.7]] und [[ACT.13.1]] haben bis zu ihrer Neufassung «Tetrarch» und übernehmen es dann.
 - **Formen, die `scripts/mundart.py` jetzt meldet** (seit v1.92, in neu gefassten Kapiteln; ohne die letzte Zeile). Gezählt im Bibeltext aller Bücher in `data/`, vor der Neufassung von Matthäus:
 
@@ -71,6 +71,43 @@ Markus ist auf Züritüütsch ganz neu gefasst (v1.93), samt Zusammenfassungen u
 
 - **Schreibungen in den Erklärtexten zu Markus ohne Regel:** «Heilig» für Heilung ist überall umschrieben («wird gheilt», «D Gschicht …»), weil man «heilig» hört; Vorschlag: als Regel. Im Bestand gemischt: `gliichziitig` / `glichziitig`, `Ussändig` / `Ussendig`, `z Jerusalem` / `in Jerusalem` neben «in Galiläa», `haltet … für` / `hebt … für`, `verseit` / `versait`, `känni` / `kenni` (Möglichkeitsform).
 
+### Aus der Neufassung von Johannes (2027-01-02)
+Johannes ist auf Züritüütsch ganz neu gefasst (v1.98), samt Zusammenfassungen und Erklärtexten; muttersprachlich und fachlich nicht geprüft. Beim Übersetzen und Gegenlesen sind Formen aufgefallen, für die es noch keine Regel gibt. Im Text stehen die vorläufigen Formen:
+
+| Stelle | Jetzt | Vorschlag oder Frage |
+|---|---|---|
+| [[JHN.12.47]], [[JHN.6.38]] | «Ich bi nämli nöd choo, zum d Wält richte» neben kurz «cho tröschte» ([[JHN.11.19]]) | bei Verneinung oder langem Satz «choo, zum …» wie in [[MAT.10.34]], sonst «cho …»; als Regel aufnehmen |
+| [[JHN.14.20]], [[JHN.16.23]], [[JHN.16.26]] | «a däm Tag» | Matthäus und Markus haben «a säbem Tag» ([[MAT.7.22]], [[MRK.4.35]]); eine Form für alle? |
+| [[JHN.12.3]], [[JHN.19.39]] | «es Pfund», «öppe hundert Pfund» | das römische Pfund hat 327 Gramm, «Pfund» hört man als 500; «es Drittel Kilo», «öppe driissg Kilo»? |
+| [[JHN.17.12]], [[JHN.19.15]] | «usser em Sohn vom Verderbe», «kein Chönig usser em Kaiser» | nach «usser» der Wemfall; als Regel festhalten |
+| [[JHN.13.18]] | «hät gäge mich d Färse glüpft» | «Färse» (13 Dateien) oder «Fersere» (2) |
+| [[JHN.5.20]], [[JHN.7.15]] | «damit ir öi wundered»; «D Jude händ gstuunt» | nach Nr. 34 ist beides vertretbar |
+| [[JHN.14.30]], [[JHN.15.19]], [[JHN.17.14]], [[JHN.17.16]] | «vo dere Wält» | im Griechischen steht hier kein «dieser»; die Redewendung verlangt es, der Entscheid beim Vers sagt es |
+| [[JHN.13.23]], [[JHN.20.2]], [[JHN.21.7]] | «dä Jünger, wo Jesus lieb ghaa hät» | kann man auch umgekehrt verstehen; aus dem Zusammenhang klar |
+| Erklärtexte | «Erzähler», «Erzählig», «glichziitig» | im übrigen Bestand gemischt mit «Verzeller», «Erzälig», «gliichziitig» |
+| Erklärtexte | «ärnscht», «Betroffne», «dergäge», «Hoche Donschtig», «i de Kapitel 15–17» | im übrigen Bestand gemischt mit «ernscht», «Betroffene», «degäge»; «Gründonnschtig»? |
+
+- **Erklärtexte zu Johannes, hochdeutsche Abweichungen vom Lesetext** (nur aufgefallen, nichts geändert; die Mundart folgt dem Lesetext, wo nicht anders vermerkt):
+
+| Datensatz | Dort steht | Lesetext |
+|---|---|---|
+| `INT-JHN-1003` | Jesus «stirbt um die sechste Stunde» | um die sechste Stunde steht er vor Pilatus ([[JHN.19.14]]) |
+| `TU-JHN-004-016-026`, `REFL-JHN-0040` | die Frau fragt | sie stellt fest ([[JHN.4.20]]) |
+| `SUM-CH-JHN-018`, `TU-JHN-018-001-040` | «Ich bin es nicht» dreimal; «die Menge schreit»; das Verhör bei Hannas als Tatsache | der Satz steht zweimal ([[JHN.18.17]], [[JHN.18.25]]), beim dritten Mal ohne Wortlaut ([[JHN.18.27]]); es schreien «sie» ([[JHN.18.40]]); der Text sagt «der Hohepriester» ([[JHN.18.19]]; offen, Mundart wie Hochdeutsch) |
+| `INT-JHN-3006` | «die Menge» | kommt in Kapitel 18 und 19 nicht vor |
+| `SUM-CH-JHN-019`, `TU-JHN-019-001-042` | Blut und Wasser, «wie die Schrift sagt» | die Schriftworte gelten den Knochen und dem Durchbohren ([[JHN.19.36-JHN.19.37]]; Mundart wie Hochdeutsch) |
+| `CORE-JHN-019-017-022`, `REFL-JHN-0219` | Tafel «darüber»; «Streit» um das Kleid | «am Kreuz» ([[JHN.19.19]]); die Soldaten einigen sich aufs Los ([[JHN.19.24]]; Mundart wie Hochdeutsch) |
+| `TU-JHN-016-016-024` | in seinem Namen bitten | «in meinem Namen» gehört zum Geben ([[JHN.16.23]]) |
+| `SUM-CH-JHN-012`, `TU-JHN-012-001-050`, `CORE-JHN-012-001-011` | «sie bewahre es» | eine Aufforderung ([[JHN.12.7]]) |
+| `REFL-JHN-0143` | Jesus betet «nicht um Rettung» | mit dem Wortlaut von [[JHN.12.27]] vergleichen |
+| `FIND-JHN-2004` | das Kapitel «endet mit der Frage der Pharisäer» ([[JHN.9.40]]) | danach antwortet Jesus noch ([[JHN.9.41]]) |
+| `FIND-JHN-3006` | Jesus sagt dreimal «Ich bin es» | zweimal ([[JHN.18.5]], [[JHN.18.8]]); in [[JHN.18.6]] wiederholt es der Erzähler |
+| `QUESTION-JHN-1006` | Johannes nenne Jesus «aus Nazaret» ([[JHN.19.19]]) | dort steht «der Nazoräer» |
+| `SUM-CH-JHN-004`, `TU-JHN-004-001-054`, `TU-JHN-004-039-042`, `TU-JHN-007-045-052`, `TU-JHN-011-045-053`, `TU-JHN-020-011-018`, `CORE-JHN-013-031-038`, `FIND-JHN-1013`, `FIND-JHN-3001`, `FIND-JHN-3003`, `FIND-JHN-3005`, `FIND-JHN-3016`, `FIND-JHN-3017`, `BG-JHN-1012`, `BG-JHN-3013`, `INT-JHN-1008` | Zitate in «…» | nicht wörtlich oder gebeugt ([[JHN.4.42]], [[JHN.7.52]], [[JHN.11.50]], [[JHN.20.17]], [[JHN.13.34]], [[JHN.15.16]], [[JHN.16.4]], [[JHN.17.15]], [[JHN.1.18]], [[ISA.65.2]]) |
+
+- **Weitere Funde in den Erklärtexten zu Johannes:** `QUESTION-JHN-1003` verweist auf `BG-JHN-1003` statt `BG-JHN-1004`; `BG-JHN-1003` rechnet mit 480 statt rund 470 Litern; «Clemens» (`BG-JHN-BOOK-0002`) neben «Klemens» (`RCPT-JHN-0002`); in `FIND-JHN-2013` (𝔓75), `FIND-JHN-2014` (μεῖζον/μείζων) und `FIND-JHN-3013` (NA28 zu [[JHN.20.31]]) die Angabe zu den Lesarten nachschlagen.
+- **Kernanalyse zu Johannes 7:** Der Abschnitt [[JHN.7.53]] steht bewusst nicht unter den Teilen des Kapitels (`omitted_de`), weil er zu [[JHN.7.53-JHN.8.11]] gehört. `auftrag.py fertig JHN` verlangt ihn. Zu entscheiden: ihn als Teil in Aufbau und Kernanalyse aufnehmen und neu prüfen, oder das Werkzeug lässt Abschnitte zu, die unter `omitted_de` mit Stelle genannt sind.
+
 ### Lücken in Lukas (v1.83, 2027-01-01)
 Beim Überführen von Matthäus und im Probelauf zu Markus und Lukas gefunden; die Lücken in Matthäus (v1.91) und Markus (v1.93) sind mit der Neufassung geschlossen; der Lesetext ist nicht betroffen. Jeder Auftrag «Mundart neu fassen» schliesst die Lücken seines Buchs. Der hochdeutsche Lesetext bleibt dabei Zeichen für Zeichen gleich; die neue Fassung bekommt einen eigenen Grund (`BIBLE_REVISION_REASON_DE`).
 
@@ -82,7 +119,7 @@ Beim Überführen von Matthäus und im Probelauf zu Markus und Lukas gefunden; d
 - **Befolgte Lesarten** ergänzt `buch_text.py` beim ersten Schreiben von selbst; `ueberfuehren.py <BUCH>` zeigt sie vorher an.
 - **Die Werkzeuge der Vertiefung** (`markus_study_*`, `lukas_study_*`) vor dem ersten Lauf im Trockenlauf mit dem Bestand vergleichen: Bei Matthäus hätten sie 24 Mundarttexte auf ältere Formen zurückgesetzt.
 - **Gleiche Wendung wie in Matthäus und Johannes, festgelegt (leitende Sitzung 2027-01-01):** Τί ἐμοὶ (ἡμῖν) καὶ σοί heisst «Was han ich mit dir z tue?» bzw. «Was händ mir mit dir z tue?» ([[MAT.8.29]], [[JHN.2.4]], auch [[JDG.11.12]] und [[1KI.17.18]]). [[MRK.1.24]], [[MRK.5.7]], [[LUK.4.34]] und [[LUK.8.28]] haben noch «Was wottsch vo öis/mir» und übernehmen es mit ihrer Neufassung, samt Entscheid.
-- **Titel mit dem Verb statt «D Heilig vo …»,** das man als «die Heilige» liest, festgelegt (leitende Sitzung 2027-01-01): «Jesus heilt …» oder «Jesus macht … gsund» wie in Matthäus. Betroffen sind noch [[LUK.9.37-LUK.9.42]], [[LUK.13.10-LUK.13.17]] und [[LUK.14.1-LUK.14.6]], dazu «Heilig am Sabbat» im Titel von [[MRK.3.1-MRK.3.19]] und von Lukas 13. Matthäus hat die Form seit v1.91 nicht mehr, Johannes ändert sie mit seiner Neufassung.
+- **Titel mit dem Verb statt «D Heilig vo …»,** das man als «die Heilige» liest, festgelegt (leitende Sitzung 2027-01-01): «Jesus heilt …» oder «Jesus macht … gsund» wie in Matthäus. Betroffen sind noch [[LUK.9.37-LUK.9.42]], [[LUK.13.10-LUK.13.17]] und [[LUK.14.1-LUK.14.6]], dazu «Heilig am Sabbat» im Titel von [[MRK.3.1-MRK.3.19]] und von Lukas 13. Matthäus hat die Form seit v1.91 nicht mehr, Johannes seit v1.98.
 
 ### Aus der Probe mit Philipper und Obadja (v1.76, 2027-01-01)
 Beide Bücher sind auf Züritüütsch nach «Lesefluss zuerst» neu gefasst; Ergebnis, Vergleich und Aufwand stehen in der [Mundartprobe](MUNDARTPROBE-2027-01.md). Muttersprachlich nicht geprüft. Offen für Andi Neck:

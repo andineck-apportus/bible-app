@@ -13,8 +13,8 @@
   "target_translation": "TRANS-JHN-007-001-053-GSW-ZH-WORKING",
   "coverage": "complete",
   "coverage_de": "Jedes der 857 SBLGNT-Tokens ist genau einer Zuordnung zugewiesen.",
-  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/johannes_text_06_07.py).",
-  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-14 auf Wunsch von Andi Neck; am 2026-11-21 neu übersetzt (KI-Entwurf, Claude) aus dem griechischen Text (SBLGNT) nach docs/ZUERITUEUETSCH.md (Gallmann, SRF-Merkblatt). Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
+  "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/buch_text.py).",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-14 auf Wunsch von Andi Neck; am 2027-01-01 neu gefasst (KI-Entwurf, Claude), Lesefluss zuerst, aus dem griechischen Text nach docs/ZUERITUEUETSCH.md. Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
   "knowledge": {
     "asserted_at": "2026-10-14",
     "supersedes": null
@@ -26,8 +26,9 @@
         "TOK-SBLGNT-JHN-007-001-001"
       ],
       "source": "Καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "nöie Satz, drum keis Bindewort"
     },
     {
       "reference": "JHN.7.1",
@@ -36,7 +37,7 @@
         "TOK-SBLGNT-JHN-007-001-003"
       ],
       "source": "μετὰ ταῦτα",
-      "target": "nachane",
+      "target": "Nachher",
       "kind": "phrase"
     },
     {
@@ -92,8 +93,9 @@
         "TOK-SBLGNT-JHN-007-001-011"
       ],
       "source": "γὰρ",
-      "target": "nämli",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "d Begründig ghört me au ohni Bindewort"
     },
     {
       "reference": "JHN.7.1",
@@ -101,7 +103,7 @@
         "TOK-SBLGNT-JHN-007-001-012"
       ],
       "source": "ἤθελεν",
-      "target": "er hät … wele",
+      "target": "hät er … wele",
       "kind": "lexical"
     },
     {
@@ -110,7 +112,7 @@
         "TOK-SBLGNT-JHN-007-001-013"
       ],
       "source": "ἐν",
-      "target": "in",
+      "target": "In",
       "kind": "lexical"
     },
     {
@@ -147,7 +149,7 @@
         "TOK-SBLGNT-JHN-007-001-018"
       ],
       "source": "ἐζήτουν",
-      "target": "druf us gsii sind",
+      "target": "händ wele",
       "kind": "lexical"
     },
     {
@@ -175,7 +177,7 @@
         "TOK-SBLGNT-JHN-007-001-022"
       ],
       "source": "ἀποκτεῖναι",
-      "target": "umzbringe",
+      "target": "umbringe",
       "kind": "lexical"
     },
     {
@@ -193,8 +195,9 @@
         "TOK-SBLGNT-JHN-007-002-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "JHN.7.2",
@@ -209,10 +212,12 @@
       "reference": "JHN.7.2",
       "source_tokens": [
         "TOK-SBLGNT-JHN-007-002-004",
-        "TOK-SBLGNT-JHN-007-002-005"
+        "TOK-SBLGNT-JHN-007-002-005",
+        "TOK-SBLGNT-JHN-007-002-008",
+        "TOK-SBLGNT-JHN-007-002-009"
       ],
-      "source": "ἡ ἑορτὴ",
-      "target": "S Fäscht",
+      "source": "ἡ ἑορτὴ ἡ σκηνοπηγία",
+      "target": "S Laubhüttefäscht",
       "kind": "phrase"
     },
     {
@@ -223,16 +228,6 @@
       ],
       "source": "τῶν Ἰουδαίων",
       "target": "vo de Jude",
-      "kind": "phrase"
-    },
-    {
-      "reference": "JHN.7.2",
-      "source_tokens": [
-        "TOK-SBLGNT-JHN-007-002-008",
-        "TOK-SBLGNT-JHN-007-002-009"
-      ],
-      "source": "ἡ σκηνοπηγία",
-      "target": "s Laubhüttefäscht",
       "kind": "phrase"
     },
     {
@@ -256,20 +251,12 @@
     {
       "reference": "JHN.7.3",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-003-003"
-      ],
-      "source": "πρὸς",
-      "target": "zuen",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.3",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-003-003",
         "TOK-SBLGNT-JHN-007-003-004"
       ],
-      "source": "αὐτὸν",
-      "target": "em",
-      "kind": "lexical"
+      "source": "πρὸς αὐτὸν",
+      "target": "zuen em",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.3",
@@ -296,7 +283,7 @@
         "TOK-SBLGNT-JHN-007-003-008"
       ],
       "source": "Μετάβηθι",
-      "target": "Gang … wäg",
+      "target": "Gang wäg",
       "kind": "lexical"
     },
     {
@@ -394,20 +381,12 @@
     {
       "reference": "JHN.7.3",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-003-021"
-      ],
-      "source": "σοῦ",
-      "target": "dini",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.3",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-003-021",
         "TOK-SBLGNT-JHN-007-003-022",
         "TOK-SBLGNT-JHN-007-003-023"
       ],
-      "source": "τὰ ἔργα",
-      "target": "Wärch",
+      "source": "σοῦ τὰ ἔργα",
+      "target": "d Wärch",
       "kind": "phrase"
     },
     {
@@ -425,7 +404,7 @@
         "TOK-SBLGNT-JHN-007-003-025"
       ],
       "source": "ποιεῖς",
-      "target": "du machsch",
+      "target": "du tuesch",
       "kind": "lexical"
     },
     {
@@ -434,7 +413,7 @@
         "TOK-SBLGNT-JHN-007-004-001"
       ],
       "source": "οὐδεὶς",
-      "target": "Niemer",
+      "target": "niemer",
       "kind": "lexical"
     },
     {
@@ -443,7 +422,7 @@
         "TOK-SBLGNT-JHN-007-004-002"
       ],
       "source": "γάρ",
-      "target": "nämli",
+      "target": "doch",
       "kind": "lexical"
     },
     {
@@ -462,7 +441,7 @@
         "TOK-SBLGNT-JHN-007-004-005"
       ],
       "source": "ἐν κρυπτῷ",
-      "target": "im Gheime",
+      "target": "heimlich",
       "kind": "phrase"
     },
     {
@@ -480,7 +459,7 @@
         "TOK-SBLGNT-JHN-007-004-007"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "wänn",
       "kind": "lexical"
     },
     {
@@ -498,7 +477,7 @@
         "TOK-SBLGNT-JHN-007-004-009"
       ],
       "source": "αὐτὸς",
-      "target": "glich sälber",
+      "target": "er",
       "kind": "lexical"
     },
     {
@@ -508,7 +487,7 @@
         "TOK-SBLGNT-JHN-007-004-011"
       ],
       "source": "ἐν παρρησίᾳ",
-      "target": "i de Öffentlichkeit",
+      "target": "bekannt",
       "kind": "phrase"
     },
     {
@@ -517,7 +496,7 @@
         "TOK-SBLGNT-JHN-007-004-012"
       ],
       "source": "εἶναι",
-      "target": "staa",
+      "target": "wärde",
       "kind": "lexical"
     },
     {
@@ -535,7 +514,7 @@
         "TOK-SBLGNT-JHN-007-004-014"
       ],
       "source": "ταῦτα",
-      "target": "die Sache",
+      "target": "das alles",
       "kind": "lexical"
     },
     {
@@ -581,7 +560,7 @@
         "TOK-SBLGNT-JHN-007-005-001"
       ],
       "source": "οὐδὲ",
-      "target": "au … nöd",
+      "target": "Au … nöd",
       "kind": "lexical"
     },
     {
@@ -590,7 +569,7 @@
         "TOK-SBLGNT-JHN-007-005-002"
       ],
       "source": "γὰρ",
-      "target": "Dänn",
+      "target": "nämli",
       "kind": "lexical"
     },
     {
@@ -645,7 +624,7 @@
         "TOK-SBLGNT-JHN-007-006-001"
       ],
       "source": "λέγει",
-      "target": "seit",
+      "target": "hät … gseit",
       "kind": "lexical"
     },
     {
@@ -740,7 +719,7 @@
         "TOK-SBLGNT-JHN-007-006-016"
       ],
       "source": "ὁ ὑμέτερος",
-      "target": "öii",
+      "target": "für öi",
       "kind": "phrase"
     },
     {
@@ -767,7 +746,7 @@
         "TOK-SBLGNT-JHN-007-006-019"
       ],
       "source": "ἕτοιμος",
-      "target": "parat",
+      "target": "di richtig",
       "kind": "lexical"
     },
     {
@@ -864,29 +843,13 @@
     {
       "reference": "JHN.7.7",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-007-012"
-      ],
-      "source": "μαρτυρῶ",
-      "target": "bezüüge",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.7",
-      "source_tokens": [
-        "TOK-SBLGNT-JHN-007-007-013"
-      ],
-      "source": "περὶ",
-      "target": "über",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.7",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-007-012",
+        "TOK-SBLGNT-JHN-007-007-013",
         "TOK-SBLGNT-JHN-007-007-014"
       ],
-      "source": "αὐτοῦ",
-      "target": "si",
-      "kind": "lexical"
+      "source": "μαρτυρῶ περὶ αὐτοῦ",
+      "target": "bezüüge",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.7",
@@ -901,20 +864,12 @@
       "reference": "JHN.7.7",
       "source_tokens": [
         "TOK-SBLGNT-JHN-007-007-016",
-        "TOK-SBLGNT-JHN-007-007-017"
-      ],
-      "source": "τὰ ἔργα",
-      "target": "Wärch",
-      "kind": "phrase"
-    },
-    {
-      "reference": "JHN.7.7",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-007-017",
         "TOK-SBLGNT-JHN-007-007-018"
       ],
-      "source": "αὐτοῦ",
-      "target": "iri",
-      "kind": "lexical"
+      "source": "τὰ ἔργα αὐτοῦ",
+      "target": "was si tuet",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.7",
@@ -931,7 +886,7 @@
         "TOK-SBLGNT-JHN-007-007-020"
       ],
       "source": "ἐστιν",
-      "target": "sind",
+      "target": "isch",
       "kind": "lexical"
     },
     {
@@ -1011,19 +966,19 @@
       "reference": "JHN.7.8",
       "source_tokens": [
         "TOK-SBLGNT-JHN-007-008-010",
-        "TOK-SBLGNT-JHN-007-008-011"
+        "TOK-SBLGNT-JHN-007-008-012"
       ],
-      "source": "τὴν ἑορτὴν",
-      "target": "Fäscht",
+      "source": "τὴν ταύτην",
+      "target": "das",
       "kind": "phrase"
     },
     {
       "reference": "JHN.7.8",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-008-012"
+        "TOK-SBLGNT-JHN-007-008-011"
       ],
-      "source": "ταύτην",
-      "target": "das",
+      "source": "ἑορτὴν",
+      "target": "Fäscht",
       "kind": "lexical"
     },
     {
@@ -1087,7 +1042,7 @@
         "TOK-SBLGNT-JHN-007-009-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "und",
       "kind": "lexical"
     },
     {
@@ -1096,7 +1051,7 @@
         "TOK-SBLGNT-JHN-007-009-003"
       ],
       "source": "εἰπὼν",
-      "target": "hät er … gseit",
+      "target": "hät er gseit",
       "kind": "lexical"
     },
     {
@@ -1105,7 +1060,7 @@
         "TOK-SBLGNT-JHN-007-009-004"
       ],
       "source": "αὐτὸς",
-      "target": "sälber",
+      "target": "er",
       "kind": "lexical"
     },
     {
@@ -1142,7 +1097,7 @@
         "TOK-SBLGNT-JHN-007-010-001"
       ],
       "source": "Ὡς",
-      "target": "Wo",
+      "target": "Nachdem",
       "kind": "lexical"
     },
     {
@@ -1151,8 +1106,9 @@
         "TOK-SBLGNT-JHN-007-010-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "JHN.7.10",
@@ -1207,8 +1163,9 @@
         "TOK-SBLGNT-JHN-007-010-010"
       ],
       "source": "τότε",
-      "target": "dänn",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "staat scho i «nachdem»"
     },
     {
       "reference": "JHN.7.10",
@@ -1270,7 +1227,7 @@
         "TOK-SBLGNT-JHN-007-010-017"
       ],
       "source": "ὡς",
-      "target": "wie",
+      "target": "eher",
       "kind": "lexical"
     },
     {
@@ -1280,7 +1237,7 @@
         "TOK-SBLGNT-JHN-007-010-019"
       ],
       "source": "ἐν κρυπτῷ",
-      "target": "im Gheime",
+      "target": "heimlich",
       "kind": "phrase"
     },
     {
@@ -1299,8 +1256,9 @@
         "TOK-SBLGNT-JHN-007-011-002"
       ],
       "source": "οὖν",
-      "target": "dänn",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "JHN.7.11",
@@ -1354,7 +1312,7 @@
         "TOK-SBLGNT-JHN-007-011-010"
       ],
       "source": "ἔλεγον",
-      "target": "händ gseit",
+      "target": "gfröget",
       "kind": "lexical"
     },
     {
@@ -1396,11 +1354,12 @@
     {
       "reference": "JHN.7.12",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-012-002"
+        "TOK-SBLGNT-JHN-007-012-002",
+        "TOK-SBLGNT-JHN-007-012-005"
       ],
-      "source": "γογγυσμὸς",
-      "target": "Gmurmel",
-      "kind": "lexical"
+      "source": "γογγυσμὸς ἦν",
+      "target": "händ … tuschlet",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.12",
@@ -1423,15 +1382,6 @@
     {
       "reference": "JHN.7.12",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-012-005"
-      ],
-      "source": "ἦν",
-      "target": "es hät … gää",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.12",
-      "source_tokens": [
         "TOK-SBLGNT-JHN-007-012-006"
       ],
       "source": "πολὺς",
@@ -1441,20 +1391,12 @@
     {
       "reference": "JHN.7.12",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-012-007"
-      ],
-      "source": "ἐν",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.12",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-012-007",
         "TOK-SBLGNT-JHN-007-012-008",
         "TOK-SBLGNT-JHN-007-012-009"
       ],
-      "source": "τοῖς ὄχλοις",
-      "target": "de Mängi",
+      "source": "ἐν τοῖς ὄχλοις",
+      "target": "d Lüüt",
       "kind": "phrase"
     },
     {
@@ -1484,7 +1426,7 @@
       "source": "ὅτι",
       "target": null,
       "kind": "untranslated",
-      "note": "ὅτι leitet d direkt Red ii"
+      "note": "als Doppelpunkt widergää"
     },
     {
       "reference": "JHN.7.12",
@@ -1492,7 +1434,7 @@
         "TOK-SBLGNT-JHN-007-012-014"
       ],
       "source": "Ἀγαθός",
-      "target": "guet",
+      "target": "en Guete",
       "kind": "lexical"
     },
     {
@@ -1519,8 +1461,9 @@
         "TOK-SBLGNT-JHN-007-012-017"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "de Gägesatz ghört me au ohni Bindewort"
     },
     {
       "reference": "JHN.7.12",
@@ -1528,27 +1471,18 @@
         "TOK-SBLGNT-JHN-007-012-018"
       ],
       "source": "ἔλεγον",
-      "target": "händ … gseit",
+      "target": "händ gseit",
       "kind": "lexical"
     },
     {
       "reference": "JHN.7.12",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-012-019"
-      ],
-      "source": "Οὔ",
-      "target": "Nei",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.12",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-012-019",
         "TOK-SBLGNT-JHN-007-012-020"
       ],
-      "source": "ἀλλὰ",
-      "target": null,
-      "kind": "untranslated",
-      "note": "ἀλλά «sondern» nöd eigens widergää"
+      "source": "Οὔ ἀλλὰ",
+      "target": "Nei",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.12",
@@ -1556,7 +1490,7 @@
         "TOK-SBLGNT-JHN-007-012-021"
       ],
       "source": "πλανᾷ",
-      "target": "er verfüert",
+      "target": "er füert … i d Irri",
       "kind": "lexical"
     },
     {
@@ -1566,7 +1500,7 @@
         "TOK-SBLGNT-JHN-007-012-023"
       ],
       "source": "τὸν ὄχλον",
-      "target": "s Volk",
+      "target": "d Lüüt",
       "kind": "phrase"
     },
     {
@@ -1584,7 +1518,7 @@
         "TOK-SBLGNT-JHN-007-013-002"
       ],
       "source": "μέντοι",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -1629,7 +1563,7 @@
         "TOK-SBLGNT-JHN-007-013-007"
       ],
       "source": "διὰ",
-      "target": "Us",
+      "target": "us",
       "kind": "lexical"
     },
     {
@@ -1667,8 +1601,9 @@
         "TOK-SBLGNT-JHN-007-014-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "JHN.7.14",
@@ -1677,7 +1612,7 @@
         "TOK-SBLGNT-JHN-007-014-004"
       ],
       "source": "τῆς ἑορτῆς",
-      "target": "s Fäscht",
+      "target": "S Fäscht",
       "kind": "phrase"
     },
     {
@@ -1686,7 +1621,7 @@
         "TOK-SBLGNT-JHN-007-014-005"
       ],
       "source": "μεσούσης",
-      "target": "Wo … halb verbii gsii isch",
+      "target": "isch … halb verbii gsii",
       "kind": "lexical"
     },
     {
@@ -1710,21 +1645,21 @@
     {
       "reference": "JHN.7.14",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-014-008"
+        "TOK-SBLGNT-JHN-007-014-008",
+        "TOK-SBLGNT-JHN-007-014-009"
       ],
-      "source": "εἰς",
-      "target": "i",
-      "kind": "lexical"
+      "source": "εἰς τὸ",
+      "target": "in",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.14",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-014-009",
         "TOK-SBLGNT-JHN-007-014-010"
       ],
-      "source": "τὸ ἱερὸν",
-      "target": "de Tempel",
-      "kind": "phrase"
+      "source": "ἱερὸν",
+      "target": "Tempel",
+      "kind": "lexical"
     },
     {
       "reference": "JHN.7.14",
@@ -1741,7 +1676,7 @@
         "TOK-SBLGNT-JHN-007-014-012"
       ],
       "source": "ἐδίδασκεν",
-      "target": "hät glehrt",
+      "target": "hät deet glehrt",
       "kind": "lexical"
     },
     {
@@ -1750,7 +1685,7 @@
         "TOK-SBLGNT-JHN-007-015-001"
       ],
       "source": "ἐθαύμαζον",
-      "target": "händ sich … gwunderet",
+      "target": "händ … gstuunt",
       "kind": "lexical"
     },
     {
@@ -1778,7 +1713,7 @@
         "TOK-SBLGNT-JHN-007-015-005"
       ],
       "source": "λέγοντες",
-      "target": "und gseit",
+      "target": "gseit",
       "kind": "lexical"
     },
     {
@@ -1787,7 +1722,7 @@
         "TOK-SBLGNT-JHN-007-015-006"
       ],
       "source": "Πῶς",
-      "target": "Wie",
+      "target": "Wie chunnt s",
       "kind": "lexical"
     },
     {
@@ -1832,17 +1767,19 @@
         "TOK-SBLGNT-JHN-007-015-011"
       ],
       "source": "μεμαθηκώς",
-      "target": "studiert hät",
+      "target": "hät s … glernt",
       "kind": "lexical"
     },
     {
       "reference": "JHN.7.16",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-016-001"
+        "TOK-SBLGNT-JHN-007-016-001",
+        "TOK-SBLGNT-JHN-007-016-006",
+        "TOK-SBLGNT-JHN-007-016-007"
       ],
-      "source": "ἀπεκρίθη",
+      "source": "ἀπεκρίθη καὶ εἶπεν",
       "target": "hät … gantwortet",
-      "kind": "lexical"
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.16",
@@ -1875,39 +1812,13 @@
     {
       "reference": "JHN.7.16",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-016-006"
-      ],
-      "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.16",
-      "source_tokens": [
-        "TOK-SBLGNT-JHN-007-016-007"
-      ],
-      "source": "εἶπεν",
-      "target": "gseit",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.16",
-      "source_tokens": [
         "TOK-SBLGNT-JHN-007-016-008",
-        "TOK-SBLGNT-JHN-007-016-009"
-      ],
-      "source": "Ἡ ἐμὴ",
-      "target": "Mini",
-      "kind": "phrase"
-    },
-    {
-      "reference": "JHN.7.16",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-016-009",
         "TOK-SBLGNT-JHN-007-016-010"
       ],
-      "source": "διδαχὴ",
-      "target": "Lehr",
-      "kind": "lexical"
+      "source": "Ἡ ἐμὴ διδαχὴ",
+      "target": "Was ich lehre",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.16",
@@ -1924,7 +1835,7 @@
         "TOK-SBLGNT-JHN-007-016-012"
       ],
       "source": "ἔστιν",
-      "target": "isch",
+      "target": "chunnt",
       "kind": "lexical"
     },
     {
@@ -1933,7 +1844,7 @@
         "TOK-SBLGNT-JHN-007-016-013"
       ],
       "source": "ἐμὴ",
-      "target": "mini",
+      "target": "vo mir",
       "kind": "lexical"
     },
     {
@@ -1951,7 +1862,7 @@
         "TOK-SBLGNT-JHN-007-016-015"
       ],
       "source": "τοῦ",
-      "target": "die vo däm",
+      "target": "vo däm, wo",
       "kind": "lexical"
     },
     {
@@ -1975,20 +1886,12 @@
     {
       "reference": "JHN.7.17",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-017-001"
-      ],
-      "source": "ἐάν",
-      "target": "Wänn",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.17",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-017-001",
         "TOK-SBLGNT-JHN-007-017-002"
       ],
-      "source": "τις",
-      "target": "öpper",
-      "kind": "lexical"
+      "source": "ἐάν τις",
+      "target": "Wär",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.17",
@@ -2003,20 +1906,12 @@
       "reference": "JHN.7.17",
       "source_tokens": [
         "TOK-SBLGNT-JHN-007-017-004",
-        "TOK-SBLGNT-JHN-007-017-005"
-      ],
-      "source": "τὸ θέλημα",
-      "target": "Wille",
-      "kind": "phrase"
-    },
-    {
-      "reference": "JHN.7.17",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-017-005",
         "TOK-SBLGNT-JHN-007-017-006"
       ],
-      "source": "αὐτοῦ",
-      "target": "sin",
-      "kind": "lexical"
+      "source": "τὸ θέλημα αὐτοῦ",
+      "target": "was Gott wott",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.17",
@@ -2024,7 +1919,7 @@
         "TOK-SBLGNT-JHN-007-017-007"
       ],
       "source": "ποιεῖν",
-      "target": "tue",
+      "target": "mache",
       "kind": "lexical"
     },
     {
@@ -2033,7 +1928,7 @@
         "TOK-SBLGNT-JHN-007-017-008"
       ],
       "source": "γνώσεται",
-      "target": "merkt er",
+      "target": "wird … merke",
       "kind": "lexical"
     },
     {
@@ -2042,7 +1937,7 @@
         "TOK-SBLGNT-JHN-007-017-009"
       ],
       "source": "περὶ",
-      "target": "a",
+      "target": "bi",
       "kind": "lexical"
     },
     {
@@ -2052,7 +1947,7 @@
         "TOK-SBLGNT-JHN-007-017-011"
       ],
       "source": "τῆς διδαχῆς",
-      "target": "de Lehr",
+      "target": "dere Lehr",
       "kind": "phrase"
     },
     {
@@ -2089,7 +1984,7 @@
         "TOK-SBLGNT-JHN-007-017-016"
       ],
       "source": "ἐστιν",
-      "target": "isch",
+      "target": "si … chunnt",
       "kind": "lexical"
     },
     {
@@ -2116,7 +2011,7 @@
         "TOK-SBLGNT-JHN-007-017-019"
       ],
       "source": "ἀπʼ",
-      "target": "vo … us",
+      "target": "us",
       "kind": "lexical"
     },
     {
@@ -2125,7 +2020,7 @@
         "TOK-SBLGNT-JHN-007-017-020"
       ],
       "source": "ἐμαυτοῦ",
-      "target": "mir",
+      "target": "mir sälber",
       "kind": "lexical"
     },
     {
@@ -2152,7 +2047,7 @@
         "TOK-SBLGNT-JHN-007-018-002"
       ],
       "source": "ἀφʼ",
-      "target": "vo … us",
+      "target": "us",
       "kind": "lexical"
     },
     {
@@ -2161,7 +2056,7 @@
         "TOK-SBLGNT-JHN-007-018-003"
       ],
       "source": "ἑαυτοῦ",
-      "target": "sich",
+      "target": "sich sälber",
       "kind": "lexical"
     },
     {
@@ -2186,20 +2081,12 @@
     {
       "reference": "JHN.7.18",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-018-007"
-      ],
-      "source": "τὴν",
-      "target": "sini",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.18",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-018-007",
         "TOK-SBLGNT-JHN-007-018-008"
       ],
-      "source": "ἰδίαν",
-      "target": "eigeni",
-      "kind": "lexical"
+      "source": "τὴν ἰδίαν",
+      "target": "sini eigeni",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.18",
@@ -2225,7 +2112,7 @@
         "TOK-SBLGNT-JHN-007-018-011"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -2286,20 +2173,12 @@
     {
       "reference": "JHN.7.18",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-018-019"
-      ],
-      "source": "ἀληθής",
-      "target": "wahrhaftig",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.18",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-018-019",
         "TOK-SBLGNT-JHN-007-018-020"
       ],
-      "source": "ἐστιν",
-      "target": "isch",
-      "kind": "lexical"
+      "source": "ἀληθής ἐστιν",
+      "target": "seit d Wahrheit",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.18",
@@ -2325,7 +2204,7 @@
         "TOK-SBLGNT-JHN-007-018-023"
       ],
       "source": "ἐν",
-      "target": "in",
+      "target": "bi",
       "kind": "lexical"
     },
     {
@@ -2352,7 +2231,7 @@
         "TOK-SBLGNT-JHN-007-018-026"
       ],
       "source": "ἔστιν",
-      "target": "isch",
+      "target": "git s",
       "kind": "lexical"
     },
     {
@@ -2440,20 +2319,12 @@
     {
       "reference": "JHN.7.19",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-019-011"
-      ],
-      "source": "ποιεῖ",
-      "target": "haltet",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.19",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-019-011",
         "TOK-SBLGNT-JHN-007-019-012",
         "TOK-SBLGNT-JHN-007-019-013"
       ],
-      "source": "τὸν νόμον",
-      "target": "s Gsetz",
+      "source": "ποιεῖ τὸν νόμον",
+      "target": "haltet sich dra",
       "kind": "phrase"
     },
     {
@@ -2498,7 +2369,7 @@
         "TOK-SBLGNT-JHN-007-020-001"
       ],
       "source": "ἀπεκρίθη",
-      "target": "hät gantwortet",
+      "target": "händ gantwortet",
       "kind": "lexical"
     },
     {
@@ -2508,7 +2379,7 @@
         "TOK-SBLGNT-JHN-007-020-003"
       ],
       "source": "ὁ ὄχλος",
-      "target": "D Mängi",
+      "target": "D Lüüt",
       "kind": "phrase"
     },
     {
@@ -2568,11 +2439,13 @@
     {
       "reference": "JHN.7.21",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-021-001"
+        "TOK-SBLGNT-JHN-007-021-001",
+        "TOK-SBLGNT-JHN-007-021-003",
+        "TOK-SBLGNT-JHN-007-021-004"
       ],
-      "source": "ἀπεκρίθη",
-      "target": "hät gantwortet",
-      "kind": "lexical"
+      "source": "ἀπεκρίθη καὶ εἶπεν",
+      "target": "hät … gantwortet",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.21",
@@ -2586,28 +2459,10 @@
     {
       "reference": "JHN.7.21",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-021-003"
-      ],
-      "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.21",
-      "source_tokens": [
-        "TOK-SBLGNT-JHN-007-021-004"
-      ],
-      "source": "εἶπεν",
-      "target": "gseit",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.21",
-      "source_tokens": [
         "TOK-SBLGNT-JHN-007-021-005"
       ],
       "source": "αὐτοῖς",
-      "target": "zu ine",
+      "target": "ine",
       "kind": "lexical"
     },
     {
@@ -2616,7 +2471,7 @@
         "TOK-SBLGNT-JHN-007-021-006"
       ],
       "source": "Ἓν",
-      "target": "Es einzigs",
+      "target": "Eis einzigs",
       "kind": "lexical"
     },
     {
@@ -2634,7 +2489,7 @@
         "TOK-SBLGNT-JHN-007-021-008"
       ],
       "source": "ἐποίησα",
-      "target": "han ich gmacht",
+      "target": "han ich taa",
       "kind": "lexical"
     },
     {
@@ -2652,7 +2507,7 @@
         "TOK-SBLGNT-JHN-007-021-010"
       ],
       "source": "πάντες",
-      "target": "ir alli",
+      "target": "alli",
       "kind": "lexical"
     },
     {
@@ -2661,7 +2516,7 @@
         "TOK-SBLGNT-JHN-007-021-011"
       ],
       "source": "θαυμάζετε",
-      "target": "stuuned",
+      "target": "ir wundered öi",
       "kind": "lexical"
     },
     {
@@ -2714,20 +2569,12 @@
     {
       "reference": "JHN.7.22",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-022-008"
-      ],
-      "source": "οὐχ",
-      "target": "nöd",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.22",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-022-008",
         "TOK-SBLGNT-JHN-007-022-009"
       ],
-      "source": "ὅτι",
-      "target": "dass",
-      "kind": "lexical"
+      "source": "οὐχ ὅτι",
+      "target": "nöd",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.22",
@@ -2782,7 +2629,7 @@
         "TOK-SBLGNT-JHN-007-022-017"
       ],
       "source": "τῶν πατέρων",
-      "target": "de Vätter",
+      "target": "de Vorfahre",
       "kind": "phrase"
     },
     {
@@ -2791,7 +2638,7 @@
         "TOK-SBLGNT-JHN-007-022-018"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -2928,7 +2775,7 @@
         "TOK-SBLGNT-JHN-007-023-013"
       ],
       "source": "ἐμοὶ",
-      "target": "dänn uf mich",
+      "target": "mich",
       "kind": "lexical"
     },
     {
@@ -2937,7 +2784,7 @@
         "TOK-SBLGNT-JHN-007-023-014"
       ],
       "source": "χολᾶτε",
-      "target": "sind ir … wüetig",
+      "target": "sind ir … bös uf",
       "kind": "lexical"
     },
     {
@@ -3036,7 +2883,7 @@
         "TOK-SBLGNT-JHN-007-024-004"
       ],
       "source": "ὄψιν",
-      "target": "em Aaschii",
+      "target": "em Üssere",
       "kind": "lexical"
     },
     {
@@ -3053,20 +2900,12 @@
       "source_tokens": [
         "TOK-SBLGNT-JHN-007-024-006",
         "TOK-SBLGNT-JHN-007-024-007",
-        "TOK-SBLGNT-JHN-007-024-008"
-      ],
-      "source": "τὴν δικαίαν κρίσιν",
-      "target": "grächt",
-      "kind": "phrase"
-    },
-    {
-      "reference": "JHN.7.24",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-024-008",
         "TOK-SBLGNT-JHN-007-024-009"
       ],
-      "source": "κρίνετε",
-      "target": "urteiled",
-      "kind": "lexical"
+      "source": "τὴν δικαίαν κρίσιν κρίνετε",
+      "target": "urteiled grächt",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.25",
@@ -3098,20 +2937,12 @@
     {
       "reference": "JHN.7.25",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-025-004"
-      ],
-      "source": "ἐκ",
-      "target": "vo",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.25",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-025-004",
         "TOK-SBLGNT-JHN-007-025-005",
         "TOK-SBLGNT-JHN-007-025-006"
       ],
-      "source": "τῶν Ἱεροσολυμιτῶν",
-      "target": "de Lüüt vo Jerusalem",
+      "source": "ἐκ τῶν Ἱεροσολυμιτῶν",
+      "target": "Lüüt vo Jerusalem",
       "kind": "phrase"
     },
     {
@@ -3147,7 +2978,7 @@
         "TOK-SBLGNT-JHN-007-025-010"
       ],
       "source": "ὃν",
-      "target": "wo",
+      "target": "dä, wo",
       "kind": "lexical"
     },
     {
@@ -3156,7 +2987,7 @@
         "TOK-SBLGNT-JHN-007-025-011"
       ],
       "source": "ζητοῦσιν",
-      "target": "si … wänd",
+      "target": "si wänd",
       "kind": "lexical"
     },
     {
@@ -3174,8 +3005,9 @@
         "TOK-SBLGNT-JHN-007-026-001"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "nöie Satz, drum keis Bindewort"
     },
     {
       "reference": "JHN.7.26",
@@ -3183,7 +3015,7 @@
         "TOK-SBLGNT-JHN-007-026-002"
       ],
       "source": "ἴδε",
-      "target": "lueg",
+      "target": "Lueged",
       "kind": "lexical"
     },
     {
@@ -3192,7 +3024,7 @@
         "TOK-SBLGNT-JHN-007-026-003"
       ],
       "source": "παρρησίᾳ",
-      "target": "offe",
+      "target": "ganz offe",
       "kind": "lexical"
     },
     {
@@ -3274,7 +3106,7 @@
         "TOK-SBLGNT-JHN-007-026-013"
       ],
       "source": "οἱ ἄρχοντες",
-      "target": "d Obere",
+      "target": "di Obere",
       "kind": "phrase"
     },
     {
@@ -3292,7 +3124,7 @@
         "TOK-SBLGNT-JHN-007-026-015"
       ],
       "source": "οὗτός",
-      "target": "dä",
+      "target": "er",
       "kind": "lexical"
     },
     {
@@ -3375,7 +3207,7 @@
         "TOK-SBLGNT-JHN-007-027-007"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -3435,11 +3267,13 @@
     {
       "reference": "JHN.7.28",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-028-001"
+        "TOK-SBLGNT-JHN-007-028-001",
+        "TOK-SBLGNT-JHN-007-028-009",
+        "TOK-SBLGNT-JHN-007-028-010"
       ],
-      "source": "ἔκραξεν",
-      "target": "hät er … luut grüeft",
-      "kind": "lexical"
+      "source": "ἔκραξεν καὶ λέγων",
+      "target": "hät … luut grüeft",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.28",
@@ -3447,7 +3281,7 @@
         "TOK-SBLGNT-JHN-007-028-002"
       ],
       "source": "οὖν",
-      "target": "dänn",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -3475,7 +3309,7 @@
         "TOK-SBLGNT-JHN-007-028-006"
       ],
       "source": "διδάσκων",
-      "target": "Wo … glehrt hät",
+      "target": "bim Lehre",
       "kind": "lexical"
     },
     {
@@ -3491,20 +3325,10 @@
     {
       "reference": "JHN.7.28",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-028-009",
-        "TOK-SBLGNT-JHN-007-028-010"
-      ],
-      "source": "καὶ λέγων",
-      "target": "und gseit",
-      "kind": "phrase"
-    },
-    {
-      "reference": "JHN.7.28",
-      "source_tokens": [
         "TOK-SBLGNT-JHN-007-028-011"
       ],
       "source": "Κἀμὲ",
-      "target": "Mich",
+      "target": "mich",
       "kind": "lexical"
     },
     {
@@ -3513,7 +3337,7 @@
         "TOK-SBLGNT-JHN-007-028-012"
       ],
       "source": "οἴδατε",
-      "target": "känned ir",
+      "target": "Ir känned",
       "kind": "lexical"
     },
     {
@@ -3558,7 +3382,7 @@
         "TOK-SBLGNT-JHN-007-028-017"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Und doch",
       "kind": "lexical"
     },
     {
@@ -3567,7 +3391,7 @@
         "TOK-SBLGNT-JHN-007-028-018"
       ],
       "source": "ἀπʼ",
-      "target": "vo … us",
+      "target": "vo",
       "kind": "lexical"
     },
     {
@@ -3576,7 +3400,7 @@
         "TOK-SBLGNT-JHN-007-028-019"
       ],
       "source": "ἐμαυτοῦ",
-      "target": "mir",
+      "target": "mir sälber us",
       "kind": "lexical"
     },
     {
@@ -3594,7 +3418,7 @@
         "TOK-SBLGNT-JHN-007-028-021"
       ],
       "source": "ἐλήλυθα",
-      "target": "ich bi … choo",
+      "target": "bin ich … choo",
       "kind": "lexical"
     },
     {
@@ -3603,26 +3427,18 @@
         "TOK-SBLGNT-JHN-007-028-022"
       ],
       "source": "ἀλλʼ",
-      "target": "sondern",
+      "target": "Nei",
       "kind": "lexical"
     },
     {
       "reference": "JHN.7.28",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-028-023"
-      ],
-      "source": "ἔστιν",
-      "target": "isch",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.28",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-028-023",
         "TOK-SBLGNT-JHN-007-028-024"
       ],
-      "source": "ἀληθινὸς",
-      "target": "wahrhaftig",
-      "kind": "lexical"
+      "source": "ἔστιν ἀληθινὸς",
+      "target": "wo wahr isch",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.28",
@@ -3639,7 +3455,7 @@
         "TOK-SBLGNT-JHN-007-028-026"
       ],
       "source": "πέμψας",
-      "target": "gschickt hät",
+      "target": "hät … gschickt",
       "kind": "lexical"
     },
     {
@@ -3720,7 +3536,7 @@
         "TOK-SBLGNT-JHN-007-029-004"
       ],
       "source": "ὅτι",
-      "target": "dänn",
+      "target": "wil",
       "kind": "lexical"
     },
     {
@@ -3747,7 +3563,7 @@
         "TOK-SBLGNT-JHN-007-029-007"
       ],
       "source": "εἰμι",
-      "target": "ich bi",
+      "target": "ich … chume",
       "kind": "lexical"
     },
     {
@@ -3783,7 +3599,7 @@
         "TOK-SBLGNT-JHN-007-030-001"
       ],
       "source": "ἐζήτουν",
-      "target": "händ si probiert",
+      "target": "händ si … wele",
       "kind": "lexical"
     },
     {
@@ -3810,7 +3626,7 @@
         "TOK-SBLGNT-JHN-007-030-004"
       ],
       "source": "πιάσαι",
-      "target": "z verhafte",
+      "target": "verhafte",
       "kind": "lexical"
     },
     {
@@ -3819,7 +3635,7 @@
         "TOK-SBLGNT-JHN-007-030-005"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "aber",
       "kind": "lexical"
     },
     {
@@ -3834,38 +3650,14 @@
     {
       "reference": "JHN.7.30",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-030-007"
-      ],
-      "source": "ἐπέβαλεν",
-      "target": "hät … gleit",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.30",
-      "source_tokens": [
-        "TOK-SBLGNT-JHN-007-030-008"
-      ],
-      "source": "ἐπʼ",
-      "target": "a",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.30",
-      "source_tokens": [
-        "TOK-SBLGNT-JHN-007-030-009"
-      ],
-      "source": "αὐτὸν",
-      "target": "ihn",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.30",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-030-007",
+        "TOK-SBLGNT-JHN-007-030-008",
+        "TOK-SBLGNT-JHN-007-030-009",
         "TOK-SBLGNT-JHN-007-030-010",
         "TOK-SBLGNT-JHN-007-030-011"
       ],
-      "source": "τὴν χεῖρα",
-      "target": "d Hand",
+      "source": "ἐπέβαλεν ἐπʼ αὐτὸν τὴν χεῖρα",
+      "target": "hät en aagrüert",
       "kind": "phrase"
     },
     {
@@ -3892,7 +3684,7 @@
         "TOK-SBLGNT-JHN-007-030-014"
       ],
       "source": "ἐληλύθει",
-      "target": "choo gsii isch",
+      "target": "da gsii isch",
       "kind": "lexical"
     },
     {
@@ -3920,7 +3712,7 @@
         "TOK-SBLGNT-JHN-007-031-001"
       ],
       "source": "ἐκ",
-      "target": "us",
+      "target": "vo",
       "kind": "lexical"
     },
     {
@@ -3930,7 +3722,7 @@
         "TOK-SBLGNT-JHN-007-031-003"
       ],
       "source": "τοῦ ὄχλου",
-      "target": "de Mängi",
+      "target": "de Lüüt",
       "kind": "phrase"
     },
     {
@@ -3939,7 +3731,7 @@
         "TOK-SBLGNT-JHN-007-031-004"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -3948,7 +3740,7 @@
         "TOK-SBLGNT-JHN-007-031-005"
       ],
       "source": "πολλοὶ",
-      "target": "Vili",
+      "target": "vil",
       "kind": "lexical"
     },
     {
@@ -3993,7 +3785,7 @@
         "TOK-SBLGNT-JHN-007-031-010"
       ],
       "source": "ἔλεγον",
-      "target": "händ gseit",
+      "target": "gseit",
       "kind": "lexical"
     },
     {
@@ -4030,7 +3822,7 @@
         "TOK-SBLGNT-JHN-007-031-015"
       ],
       "source": "μὴ",
-      "target": "dänn",
+      "target": "öppe",
       "kind": "lexical"
     },
     {
@@ -4039,7 +3831,7 @@
         "TOK-SBLGNT-JHN-007-031-016"
       ],
       "source": "πλείονα",
-      "target": "meh",
+      "target": "no meh",
       "kind": "lexical"
     },
     {
@@ -4075,7 +3867,7 @@
         "TOK-SBLGNT-JHN-007-031-020"
       ],
       "source": "οὗτος",
-      "target": "dä",
+      "target": "dä da",
       "kind": "lexical"
     },
     {
@@ -4093,7 +3885,7 @@
         "TOK-SBLGNT-JHN-007-032-001"
       ],
       "source": "Ἤκουσαν",
-      "target": "händ … ghört",
+      "target": "händ ghört",
       "kind": "lexical"
     },
     {
@@ -4113,7 +3905,7 @@
         "TOK-SBLGNT-JHN-007-032-005"
       ],
       "source": "τοῦ ὄχλου",
-      "target": "d Mängi",
+      "target": "d Lüüt",
       "kind": "phrase"
     },
     {
@@ -4122,7 +3914,7 @@
         "TOK-SBLGNT-JHN-007-032-006"
       ],
       "source": "γογγύζοντος",
-      "target": "wie … gmurmlet hät",
+      "target": "tuschled",
       "kind": "lexical"
     },
     {
@@ -4149,7 +3941,7 @@
         "TOK-SBLGNT-JHN-007-032-009"
       ],
       "source": "ταῦτα",
-      "target": "das",
+      "target": "was",
       "kind": "lexical"
     },
     {
@@ -4158,7 +3950,7 @@
         "TOK-SBLGNT-JHN-007-032-010"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Da",
       "kind": "lexical"
     },
     {
@@ -4214,7 +4006,7 @@
         "TOK-SBLGNT-JHN-007-032-018"
       ],
       "source": "ἵνα",
-      "target": "damit",
+      "target": "Die händ … söle",
       "kind": "lexical"
     },
     {
@@ -4223,7 +4015,7 @@
         "TOK-SBLGNT-JHN-007-032-019"
       ],
       "source": "πιάσωσιν",
-      "target": "verhafted",
+      "target": "verhafte",
       "kind": "lexical"
     },
     {
@@ -4269,7 +4061,7 @@
         "TOK-SBLGNT-JHN-007-033-005"
       ],
       "source": "Ἔτι",
-      "target": "No",
+      "target": "nur no",
       "kind": "lexical"
     },
     {
@@ -4278,7 +4070,7 @@
         "TOK-SBLGNT-JHN-007-033-006"
       ],
       "source": "χρόνον",
-      "target": "Wiili",
+      "target": "Ziit",
       "kind": "lexical"
     },
     {
@@ -4287,7 +4079,7 @@
         "TOK-SBLGNT-JHN-007-033-007"
       ],
       "source": "μικρὸν",
-      "target": "es chliises",
+      "target": "churzi",
       "kind": "lexical"
     },
     {
@@ -4314,7 +4106,7 @@
         "TOK-SBLGNT-JHN-007-033-010"
       ],
       "source": "εἰμι",
-      "target": "bin ich",
+      "target": "Ich bi",
       "kind": "lexical"
     },
     {
@@ -4323,7 +4115,7 @@
         "TOK-SBLGNT-JHN-007-033-011"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "dänn",
       "kind": "lexical"
     },
     {
@@ -4332,7 +4124,7 @@
         "TOK-SBLGNT-JHN-007-033-012"
       ],
       "source": "ὑπάγω",
-      "target": "gaa ich",
+      "target": "gaan ich",
       "kind": "lexical"
     },
     {
@@ -4350,7 +4142,7 @@
         "TOK-SBLGNT-JHN-007-033-014"
       ],
       "source": "τὸν",
-      "target": "däm",
+      "target": "däm, wo",
       "kind": "lexical"
     },
     {
@@ -4377,7 +4169,7 @@
         "TOK-SBLGNT-JHN-007-034-001"
       ],
       "source": "ζητήσετέ",
-      "target": "Ir sueched",
+      "target": "Ir wärded … sueche",
       "kind": "lexical"
     },
     {
@@ -4413,7 +4205,7 @@
         "TOK-SBLGNT-JHN-007-034-005"
       ],
       "source": "εὑρήσετε",
-      "target": "finded",
+      "target": "finde",
       "kind": "lexical"
     },
     {
@@ -4422,7 +4214,7 @@
         "TOK-SBLGNT-JHN-007-034-006"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -4485,7 +4277,7 @@
         "TOK-SBLGNT-JHN-007-034-013"
       ],
       "source": "ἐλθεῖν",
-      "target": "härechoo",
+      "target": "choo",
       "kind": "lexical"
     },
     {
@@ -4559,7 +4351,7 @@
         "TOK-SBLGNT-JHN-007-035-010"
       ],
       "source": "πορεύεσθαι",
-      "target": "häre",
+      "target": "ane",
       "kind": "lexical"
     },
     {
@@ -4577,7 +4369,7 @@
         "TOK-SBLGNT-JHN-007-035-012"
       ],
       "source": "ἡμεῖς",
-      "target": "mir",
+      "target": "mer",
       "kind": "lexical"
     },
     {
@@ -4622,18 +4414,26 @@
         "TOK-SBLGNT-JHN-007-035-017"
       ],
       "source": "εἰς",
-      "target": "i",
+      "target": "zu",
       "kind": "lexical"
     },
     {
       "reference": "JHN.7.35",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-035-018",
+        "TOK-SBLGNT-JHN-007-035-018"
+      ],
+      "source": "τὴν",
+      "target": "dene",
+      "kind": "lexical"
+    },
+    {
+      "reference": "JHN.7.35",
+      "source_tokens": [
         "TOK-SBLGNT-JHN-007-035-019"
       ],
-      "source": "τὴν διασπορὰν",
-      "target": "d Diaspora",
-      "kind": "phrase"
+      "source": "διασπορὰν",
+      "target": "wo zerstreut",
+      "kind": "lexical"
     },
     {
       "reference": "JHN.7.35",
@@ -4706,27 +4506,19 @@
         "TOK-SBLGNT-JHN-007-036-002"
       ],
       "source": "ἐστιν",
-      "target": "isch",
+      "target": "söll … heisse",
       "kind": "lexical"
     },
     {
       "reference": "JHN.7.36",
       "source_tokens": [
         "TOK-SBLGNT-JHN-007-036-003",
-        "TOK-SBLGNT-JHN-007-036-004"
-      ],
-      "source": "ὁ λόγος",
-      "target": "für es Wort",
-      "kind": "phrase"
-    },
-    {
-      "reference": "JHN.7.36",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-036-004",
         "TOK-SBLGNT-JHN-007-036-005"
       ],
-      "source": "οὗτος",
-      "target": "das",
-      "kind": "lexical"
+      "source": "ὁ λόγος οὗτος",
+      "target": "das Wort",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.36",
@@ -4752,7 +4544,7 @@
         "TOK-SBLGNT-JHN-007-036-008"
       ],
       "source": "Ζητήσετέ",
-      "target": "Ir sueched",
+      "target": "Ir wärded … sueche",
       "kind": "lexical"
     },
     {
@@ -4788,7 +4580,7 @@
         "TOK-SBLGNT-JHN-007-036-012"
       ],
       "source": "εὑρήσετε",
-      "target": "finded",
+      "target": "finde",
       "kind": "lexical"
     },
     {
@@ -4797,7 +4589,7 @@
         "TOK-SBLGNT-JHN-007-036-013"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -4860,7 +4652,7 @@
         "TOK-SBLGNT-JHN-007-036-020"
       ],
       "source": "ἐλθεῖν",
-      "target": "härechoo",
+      "target": "choo",
       "kind": "lexical"
     },
     {
@@ -4879,8 +4671,9 @@
         "TOK-SBLGNT-JHN-007-037-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "JHN.7.37",
@@ -4907,7 +4700,7 @@
         "TOK-SBLGNT-JHN-007-037-007"
       ],
       "source": "τῇ μεγάλῃ",
-      "target": "grosse",
+      "target": "am grosse",
       "kind": "phrase"
     },
     {
@@ -4926,7 +4719,7 @@
         "TOK-SBLGNT-JHN-007-037-010"
       ],
       "source": "εἱστήκει",
-      "target": "isch … dagstande",
+      "target": "isch … gstande",
       "kind": "lexical"
     },
     {
@@ -4951,39 +4744,22 @@
     {
       "reference": "JHN.7.37",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-037-014"
-      ],
-      "source": "ἔκραξεν",
-      "target": "hät luut grüeft",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.37",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-037-014",
         "TOK-SBLGNT-JHN-007-037-015"
       ],
-      "source": "λέγων",
-      "target": null,
-      "kind": "untranslated",
-      "note": "λέγων «sägend» leitet d direkt Red ii"
+      "source": "ἔκραξεν λέγων",
+      "target": "hät luut grüeft",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.37",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-037-016"
-      ],
-      "source": "Ἐάν",
-      "target": "Wänn",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.37",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-037-016",
         "TOK-SBLGNT-JHN-007-037-017"
       ],
-      "source": "τις",
-      "target": "öpper",
-      "kind": "lexical"
+      "source": "Ἐάν τις",
+      "target": "Wär",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.37",
@@ -5000,7 +4776,7 @@
         "TOK-SBLGNT-JHN-007-037-019"
       ],
       "source": "ἐρχέσθω",
-      "target": "söll er … choo",
+      "target": "söll … choo",
       "kind": "lexical"
     },
     {
@@ -5042,14 +4818,38 @@
     {
       "reference": "JHN.7.38",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-038-001",
-        "TOK-SBLGNT-JHN-007-038-002",
-        "TOK-SBLGNT-JHN-007-038-003",
+        "TOK-SBLGNT-JHN-007-038-001"
+      ],
+      "source": "ὁ",
+      "target": "Wär",
+      "kind": "lexical"
+    },
+    {
+      "reference": "JHN.7.38",
+      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-038-002"
+      ],
+      "source": "πιστεύων",
+      "target": "glaubt",
+      "kind": "lexical"
+    },
+    {
+      "reference": "JHN.7.38",
+      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-038-003"
+      ],
+      "source": "εἰς",
+      "target": "a",
+      "kind": "lexical"
+    },
+    {
+      "reference": "JHN.7.38",
+      "source_tokens": [
         "TOK-SBLGNT-JHN-007-038-004"
       ],
-      "source": "ὁ πιστεύων εἰς ἐμέ",
-      "target": "Wär a mich glaubt",
-      "kind": "phrase"
+      "source": "ἐμέ",
+      "target": "mich",
+      "kind": "lexical"
     },
     {
       "reference": "JHN.7.38",
@@ -5066,7 +4866,7 @@
         "TOK-SBLGNT-JHN-007-038-006"
       ],
       "source": "εἶπεν",
-      "target": "seit",
+      "target": "gseit hät",
       "kind": "lexical"
     },
     {
@@ -5101,19 +4901,19 @@
       "reference": "JHN.7.38",
       "source_tokens": [
         "TOK-SBLGNT-JHN-007-038-011",
-        "TOK-SBLGNT-JHN-007-038-013"
+        "TOK-SBLGNT-JHN-007-038-012"
       ],
-      "source": "τῆς αὐτοῦ",
-      "target": "sim",
+      "source": "τῆς κοιλίας",
+      "target": "Innerschte",
       "kind": "phrase"
     },
     {
       "reference": "JHN.7.38",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-038-012"
+        "TOK-SBLGNT-JHN-007-038-013"
       ],
-      "source": "κοιλίας",
-      "target": "Innere",
+      "source": "αὐτοῦ",
+      "target": "sim",
       "kind": "lexical"
     },
     {
@@ -5122,7 +4922,7 @@
         "TOK-SBLGNT-JHN-007-038-014"
       ],
       "source": "ῥεύσουσιν",
-      "target": "flüüssed",
+      "target": "wärded … flüüsse",
       "kind": "lexical"
     },
     {
@@ -5146,11 +4946,12 @@
     {
       "reference": "JHN.7.39",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-039-001"
+        "TOK-SBLGNT-JHN-007-039-001",
+        "TOK-SBLGNT-JHN-007-039-004"
       ],
-      "source": "τοῦτο",
-      "target": "Das",
-      "kind": "lexical"
+      "source": "τοῦτο περὶ",
+      "target": "Mit däm",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.39",
@@ -5158,8 +4959,9 @@
         "TOK-SBLGNT-JHN-007-039-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "JHN.7.39",
@@ -5167,16 +4969,7 @@
         "TOK-SBLGNT-JHN-007-039-003"
       ],
       "source": "εἶπεν",
-      "target": "hät er … gseit",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.39",
-      "source_tokens": [
-        "TOK-SBLGNT-JHN-007-039-004"
-      ],
-      "source": "περὶ",
-      "target": "über",
+      "target": "hät er … gmeint",
       "kind": "lexical"
     },
     {
@@ -5195,7 +4988,7 @@
         "TOK-SBLGNT-JHN-007-039-007"
       ],
       "source": "οὗ",
-      "target": "Dä",
+      "target": "dä",
       "kind": "lexical"
     },
     {
@@ -5222,7 +5015,7 @@
         "TOK-SBLGNT-JHN-007-039-010"
       ],
       "source": "οἱ",
-      "target": "die",
+      "target": "Die, wo",
       "kind": "lexical"
     },
     {
@@ -5249,7 +5042,7 @@
         "TOK-SBLGNT-JHN-007-039-013"
       ],
       "source": "αὐτόν",
-      "target": "ihn",
+      "target": "Jesus",
       "kind": "lexical"
     },
     {
@@ -5267,7 +5060,7 @@
         "TOK-SBLGNT-JHN-007-039-015"
       ],
       "source": "γὰρ",
-      "target": "dänn",
+      "target": "nämli",
       "kind": "lexical"
     },
     {
@@ -5285,7 +5078,7 @@
         "TOK-SBLGNT-JHN-007-039-017"
       ],
       "source": "πνεῦμα",
-      "target": "de Geischt",
+      "target": "De Geischt",
       "kind": "lexical"
     },
     {
@@ -5330,7 +5123,7 @@
         "TOK-SBLGNT-JHN-007-040-001"
       ],
       "source": "Ἐκ",
-      "target": "us",
+      "target": "Es paar vo",
       "kind": "lexical"
     },
     {
@@ -5340,7 +5133,7 @@
         "TOK-SBLGNT-JHN-007-040-003"
       ],
       "source": "τοῦ ὄχλου",
-      "target": "de Mängi",
+      "target": "de Lüüt",
       "kind": "phrase"
     },
     {
@@ -5349,8 +5142,9 @@
         "TOK-SBLGNT-JHN-007-040-004"
       ],
       "source": "οὖν",
-      "target": "dänn",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "JHN.7.40",
@@ -5365,20 +5159,12 @@
       "reference": "JHN.7.40",
       "source_tokens": [
         "TOK-SBLGNT-JHN-007-040-006",
-        "TOK-SBLGNT-JHN-007-040-007"
-      ],
-      "source": "τῶν λόγων",
-      "target": "Wort",
-      "kind": "phrase"
-    },
-    {
-      "reference": "JHN.7.40",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-040-007",
         "TOK-SBLGNT-JHN-007-040-008"
       ],
-      "source": "τούτων",
-      "target": "die",
-      "kind": "lexical"
+      "source": "τῶν λόγων τούτων",
+      "target": "die Wort",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.40",
@@ -5386,7 +5172,7 @@
         "TOK-SBLGNT-JHN-007-040-009"
       ],
       "source": "ἔλεγον",
-      "target": "und gseit",
+      "target": "gseit",
       "kind": "lexical"
     },
     {
@@ -5475,20 +5261,12 @@
     {
       "reference": "JHN.7.41",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-041-007"
-      ],
-      "source": "οἱ",
-      "target": "Wider anderi",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.41",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-041-007",
         "TOK-SBLGNT-JHN-007-041-008"
       ],
-      "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "source": "οἱ δὲ",
+      "target": "Wider anderi",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.41",
@@ -5496,7 +5274,7 @@
         "TOK-SBLGNT-JHN-007-041-009"
       ],
       "source": "ἔλεγον",
-      "target": "händ … gseit",
+      "target": "händ gseit",
       "kind": "lexical"
     },
     {
@@ -5580,7 +5358,7 @@
         "TOK-SBLGNT-JHN-007-042-004"
       ],
       "source": "εἶπεν",
-      "target": "Seit",
+      "target": "Hät … gseit",
       "kind": "lexical"
     },
     {
@@ -5595,20 +5373,12 @@
     {
       "reference": "JHN.7.42",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-042-006"
-      ],
-      "source": "ἐκ",
-      "target": "vo",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.42",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-042-006",
         "TOK-SBLGNT-JHN-007-042-007",
         "TOK-SBLGNT-JHN-007-042-008"
       ],
-      "source": "τοῦ σπέρματος",
-      "target": "de Nachkomme",
+      "source": "ἐκ τοῦ σπέρματος",
+      "target": "en Nachkomme",
       "kind": "phrase"
     },
     {
@@ -5654,7 +5424,7 @@
         "TOK-SBLGNT-JHN-007-042-014"
       ],
       "source": "τῆς κώμης",
-      "target": "em Dorf",
+      "target": "us em Dorf",
       "kind": "phrase"
     },
     {
@@ -5672,7 +5442,7 @@
         "TOK-SBLGNT-JHN-007-042-016"
       ],
       "source": "ἦν",
-      "target": "gsii isch",
+      "target": "dehei gsii isch",
       "kind": "lexical"
     },
     {
@@ -5709,7 +5479,7 @@
         "TOK-SBLGNT-JHN-007-043-001"
       ],
       "source": "σχίσμα",
-      "target": "e Spaltig",
+      "target": "zu ere Spaltig",
       "kind": "lexical"
     },
     {
@@ -5727,7 +5497,7 @@
         "TOK-SBLGNT-JHN-007-043-003"
       ],
       "source": "ἐγένετο",
-      "target": "isch … entstande",
+      "target": "isch es … choo",
       "kind": "lexical"
     },
     {
@@ -5736,7 +5506,7 @@
         "TOK-SBLGNT-JHN-007-043-004"
       ],
       "source": "ἐν",
-      "target": "i",
+      "target": "under",
       "kind": "lexical"
     },
     {
@@ -5746,18 +5516,26 @@
         "TOK-SBLGNT-JHN-007-043-006"
       ],
       "source": "τῷ ὄχλῳ",
-      "target": "de Mängi",
+      "target": "de Lüüt",
       "kind": "phrase"
     },
     {
       "reference": "JHN.7.43",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-043-007",
+        "TOK-SBLGNT-JHN-007-043-007"
+      ],
+      "source": "διʼ",
+      "target": "wäge",
+      "kind": "lexical"
+    },
+    {
+      "reference": "JHN.7.43",
+      "source_tokens": [
         "TOK-SBLGNT-JHN-007-043-008"
       ],
-      "source": "διʼ αὐτόν",
-      "target": "wäge ihm",
-      "kind": "phrase"
+      "source": "αὐτόν",
+      "target": "ihm",
+      "kind": "lexical"
     },
     {
       "reference": "JHN.7.44",
@@ -5774,8 +5552,9 @@
         "TOK-SBLGNT-JHN-007-044-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "JHN.7.44",
@@ -5828,7 +5607,7 @@
         "TOK-SBLGNT-JHN-007-044-008"
       ],
       "source": "ἀλλʼ",
-      "target": "doch",
+      "target": "aber",
       "kind": "lexical"
     },
     {
@@ -5843,38 +5622,14 @@
     {
       "reference": "JHN.7.44",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-044-010"
-      ],
-      "source": "ἐπέβαλεν",
-      "target": "hät … gleit",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.44",
-      "source_tokens": [
-        "TOK-SBLGNT-JHN-007-044-011"
-      ],
-      "source": "ἐπʼ",
-      "target": "a",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.44",
-      "source_tokens": [
-        "TOK-SBLGNT-JHN-007-044-012"
-      ],
-      "source": "αὐτὸν",
-      "target": "ihn",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.44",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-044-010",
+        "TOK-SBLGNT-JHN-007-044-011",
+        "TOK-SBLGNT-JHN-007-044-012",
         "TOK-SBLGNT-JHN-007-044-013",
         "TOK-SBLGNT-JHN-007-044-014"
       ],
-      "source": "τὰς χεῖρας",
-      "target": "d Händ",
+      "source": "ἐπέβαλεν ἐπʼ αὐτὸν τὰς χεῖρας",
+      "target": "hät en aagrüert",
       "kind": "phrase"
     },
     {
@@ -5892,8 +5647,9 @@
         "TOK-SBLGNT-JHN-007-045-002"
       ],
       "source": "οὖν",
-      "target": "dänn",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "JHN.7.45",
@@ -5939,7 +5695,7 @@
         "TOK-SBLGNT-JHN-007-045-009"
       ],
       "source": "Φαρισαίους",
-      "target": "Pharisäer",
+      "target": "de Pharisäer",
       "kind": "lexical"
     },
     {
@@ -5948,8 +5704,9 @@
         "TOK-SBLGNT-JHN-007-045-010"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "nöie Satz, drum keis Bindewort"
     },
     {
       "reference": "JHN.7.45",
@@ -5957,7 +5714,7 @@
         "TOK-SBLGNT-JHN-007-045-011"
       ],
       "source": "εἶπον",
-      "target": "händ … gseit",
+      "target": "händ … gfröget",
       "kind": "lexical"
     },
     {
@@ -5966,7 +5723,7 @@
         "TOK-SBLGNT-JHN-007-045-012"
       ],
       "source": "αὐτοῖς",
-      "target": "zu ine",
+      "target": "si",
       "kind": "lexical"
     },
     {
@@ -5975,7 +5732,7 @@
         "TOK-SBLGNT-JHN-007-045-013"
       ],
       "source": "ἐκεῖνοι",
-      "target": "die",
+      "target": "Die",
       "kind": "lexical"
     },
     {
@@ -6003,7 +5760,7 @@
         "TOK-SBLGNT-JHN-007-045-017"
       ],
       "source": "ἠγάγετε",
-      "target": "händ ir … bracht",
+      "target": "händ ir … mitbracht",
       "kind": "lexical"
     },
     {
@@ -6140,7 +5897,7 @@
         "TOK-SBLGNT-JHN-007-047-009"
       ],
       "source": "πεπλάνησθε",
-      "target": "Händ … öi la verfüere",
+      "target": "Händ … öi … la i d Irri füere",
       "kind": "lexical"
     },
     {
@@ -6248,20 +6005,12 @@
       "reference": "JHN.7.49",
       "source_tokens": [
         "TOK-SBLGNT-JHN-007-049-002",
-        "TOK-SBLGNT-JHN-007-049-003"
-      ],
-      "source": "ὁ ὄχλος",
-      "target": "Volk",
-      "kind": "phrase"
-    },
-    {
-      "reference": "JHN.7.49",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-049-003",
         "TOK-SBLGNT-JHN-007-049-004"
       ],
-      "source": "οὗτος",
-      "target": "das … da",
-      "kind": "lexical"
+      "source": "ὁ ὄχλος οὗτος",
+      "target": "die Lüüt",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.49",
@@ -6287,7 +6036,7 @@
         "TOK-SBLGNT-JHN-007-049-007"
       ],
       "source": "γινώσκων",
-      "target": "kännt",
+      "target": "känned",
       "kind": "lexical"
     },
     {
@@ -6315,7 +6064,7 @@
         "TOK-SBLGNT-JHN-007-049-011"
       ],
       "source": "εἰσιν",
-      "target": "sind si",
+      "target": "sind",
       "kind": "lexical"
     },
     {
@@ -6324,7 +6073,7 @@
         "TOK-SBLGNT-JHN-007-050-001"
       ],
       "source": "λέγει",
-      "target": "seit",
+      "target": "hät … gseit",
       "kind": "lexical"
     },
     {
@@ -6333,26 +6082,18 @@
         "TOK-SBLGNT-JHN-007-050-002"
       ],
       "source": "Νικόδημος",
-      "target": "De Nikodemus",
+      "target": "de Nikodemus",
       "kind": "lexical"
     },
     {
       "reference": "JHN.7.50",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-050-003"
-      ],
-      "source": "πρὸς",
-      "target": "zu",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.50",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-050-003",
         "TOK-SBLGNT-JHN-007-050-004"
       ],
-      "source": "αὐτούς",
-      "target": "ine",
-      "kind": "lexical"
+      "source": "πρὸς αὐτούς",
+      "target": "zu ine",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.50",
@@ -6378,7 +6119,7 @@
         "TOK-SBLGNT-JHN-007-050-007"
       ],
       "source": "πρὸς",
-      "target": "zuen",
+      "target": "zu",
       "kind": "lexical"
     },
     {
@@ -6387,7 +6128,7 @@
         "TOK-SBLGNT-JHN-007-050-008"
       ],
       "source": "αὐτὸν",
-      "target": "em",
+      "target": "Jesus",
       "kind": "lexical"
     },
     {
@@ -6396,7 +6137,7 @@
         "TOK-SBLGNT-JHN-007-050-009"
       ],
       "source": "πρότερον",
-      "target": "früener",
+      "target": "früener emal",
       "kind": "lexical"
     },
     {
@@ -6405,7 +6146,7 @@
         "TOK-SBLGNT-JHN-007-050-010"
       ],
       "source": "εἷς",
-      "target": "eine",
+      "target": "Eine",
       "kind": "lexical"
     },
     {
@@ -6414,7 +6155,7 @@
         "TOK-SBLGNT-JHN-007-050-011"
       ],
       "source": "ὢν",
-      "target": "gsii isch",
+      "target": "isch … gsii",
       "kind": "lexical"
     },
     {
@@ -6486,38 +6227,22 @@
       "reference": "JHN.7.51",
       "source_tokens": [
         "TOK-SBLGNT-JHN-007-051-008",
-        "TOK-SBLGNT-JHN-007-051-009"
+        "TOK-SBLGNT-JHN-007-051-009",
+        "TOK-SBLGNT-JHN-007-051-011"
       ],
-      "source": "ἐὰν μὴ",
-      "target": "ohni dass",
+      "source": "ἐὰν μὴ πρῶτον",
+      "target": "bevor",
       "kind": "phrase"
     },
     {
       "reference": "JHN.7.51",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-051-010"
-      ],
-      "source": "ἀκούσῃ",
-      "target": "aaghört hät",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.51",
-      "source_tokens": [
-        "TOK-SBLGNT-JHN-007-051-011"
-      ],
-      "source": "πρῶτον",
-      "target": "zerscht",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.51",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-051-010",
         "TOK-SBLGNT-JHN-007-051-012",
         "TOK-SBLGNT-JHN-007-051-013"
       ],
-      "source": "παρʼ αὐτοῦ",
-      "target": "en",
+      "source": "ἀκούσῃ παρʼ αὐτοῦ",
+      "target": "me en aaglost hät",
       "kind": "phrase"
     },
     {
@@ -6559,29 +6284,13 @@
     {
       "reference": "JHN.7.52",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-052-001"
-      ],
-      "source": "ἀπεκρίθησαν",
-      "target": "Si händ gantwortet",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.52",
-      "source_tokens": [
-        "TOK-SBLGNT-JHN-007-052-002"
-      ],
-      "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.52",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-052-001",
+        "TOK-SBLGNT-JHN-007-052-002",
         "TOK-SBLGNT-JHN-007-052-003"
       ],
-      "source": "εἶπαν",
-      "target": "gseit",
-      "kind": "lexical"
+      "source": "ἀπεκρίθησαν καὶ εἶπαν",
+      "target": "Si händ … gantwortet",
+      "kind": "phrase"
     },
     {
       "reference": "JHN.7.52",
@@ -6589,7 +6298,7 @@
         "TOK-SBLGNT-JHN-007-052-004"
       ],
       "source": "αὐτῷ",
-      "target": "zuen em",
+      "target": "em",
       "kind": "lexical"
     },
     {
@@ -6653,7 +6362,7 @@
         "TOK-SBLGNT-JHN-007-052-012"
       ],
       "source": "ἐραύνησον",
-      "target": "Forsch nache",
+      "target": "Lueg emal nache",
       "kind": "lexical"
     },
     {
@@ -6662,7 +6371,7 @@
         "TOK-SBLGNT-JHN-007-052-013"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "dänn",
       "kind": "lexical"
     },
     {
@@ -6671,7 +6380,7 @@
         "TOK-SBLGNT-JHN-007-052-014"
       ],
       "source": "ἴδε",
-      "target": "lueg",
+      "target": "gsehsch du",
       "kind": "lexical"
     },
     {
@@ -6682,7 +6391,7 @@
       "source": "ὅτι",
       "target": null,
       "kind": "untranslated",
-      "note": "ὅτι leitet de Inhalt ii"
+      "note": "als Doppelpunkt widergää"
     },
     {
       "reference": "JHN.7.52",
@@ -6727,7 +6436,7 @@
         "TOK-SBLGNT-JHN-007-052-021"
       ],
       "source": "ἐγείρεται",
-      "target": "staat … uuf",
+      "target": "chunnt",
       "kind": "lexical"
     },
     {
@@ -6760,37 +6469,28 @@
     {
       "reference": "JHN.7.53",
       "source_tokens": [
-        "TOK-SBLGNT-JHN-007-053-004"
-      ],
-      "source": "εἰς",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "JHN.7.53",
-      "source_tokens": [
+        "TOK-SBLGNT-JHN-007-053-004",
         "TOK-SBLGNT-JHN-007-053-005",
+        "TOK-SBLGNT-JHN-007-053-006",
         "TOK-SBLGNT-JHN-007-053-007"
       ],
-      "source": "τὸν αὐτοῦ",
-      "target": "sis",
+      "source": "εἰς τὸν οἶκον αὐτοῦ",
+      "target": "hei",
       "kind": "phrase"
-    },
-    {
-      "reference": "JHN.7.53",
-      "source_tokens": [
-        "TOK-SBLGNT-JHN-007-053-006"
-      ],
-      "source": "οἶκον",
-      "target": "Huus",
-      "kind": "lexical"
     }
   ],
   "version": {
-    "date": "2027-01-01",
-    "process": null,
-    "sources": null,
-    "change_de": "Züritüütsch angeglichen: sieben Formen nach Entscheid Andi Neck 2027-01-01 (in öis, nonig, Liib, dunkel, säg ich, suscht, dörfsch)"
+    "date": "2027-01-02",
+    "process": [
+      "PROC-MUNDART@3.1"
+    ],
+    "sources": [
+      "SRC-CNTR-TRANSCRIPTIONS",
+      "SRC-MACULA-GREEK",
+      "SRC-SBLGNT-2010",
+      "SRC-SBLGNT-APPARATUS"
+    ],
+    "change_de": "Johannes auf Züritüütsch neu gefasst nach «Lesefluss zuerst» und «Klar oder gedeutet» (docs/ZUERITUEUETSCH.md, Abschnitt 4), gegengelesen durch eine weitere Instanz"
   },
   "revision_log": [
     {

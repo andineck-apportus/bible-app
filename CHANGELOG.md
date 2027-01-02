@@ -2,6 +2,22 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.98 — 2027-01-02 — Johannes auf Züritüütsch neu gefasst
+
+- **Das ganze Johannesevangelium** ist auf Züritüütsch nach «Lesefluss zuerst» und «Klar oder gedeutet» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4) direkt aus dem griechischen Text neu entstanden: 857 von 878 Versen lauten anders. Der hochdeutsche Lesetext ist Zeichen für Zeichen gleich geblieben.
+
+| Stelle | vorher | jetzt |
+|---|---|---|
+| [[JHN.3.16]] | Dänn so hät Gott d Wält gliebt, dass er de einzig Sohn gää hät, damit jede, wo a ihn glaubt, nöd verlore gaat, sondern ewigs Läbe hät. | Gott hät d Wält eso gliebt, dass er de einzig Sohn gää hät: Jede, wo a ihn glaubt, söll nöd verlore gaa, sondern s ewig Läbe haa. |
+| [[JHN.6.19]] | … föifezwänzg oder driissg Stadie … | … öppe föif Kilometer … |
+| [[JHN.15.5]] | Ich bi de Wiistock, ir sind d Schoss. … dänn ohni mich chönd ir nüüt mache. | Ich bi de Wiistock, ir sind d Zweig. … Ohni mich chönd ir nämli nüüt tue. |
+
+- **Tageszeiten und Masse** stehen nach dem Sinn: «öppe am vieri» ([[JHN.1.39]]), «öppe am Mittag» ([[JHN.4.6]], [[JHN.19.14]]), «öppe hundert Liter» je Krug ([[JHN.2.6]]), «öppe hundert Meter» ([[JHN.21.8]]). Die Angabe des Urtexts und die andere Zählung der Stunden ab Mitternacht stehen beim Vers.
+- **Nahe am Urtext, wo es eine Deutung wäre:** In [[JHN.9.24]] steht nur «Gib Gott d Ehr!»; dass man es auch als Aufforderung zur Wahrheit versteht, steht beim Vers. Ebenso gingen in Kapitel 1 bis 13 achtzehn Verse zurück zum Wortlaut.
+- **Nachgeführt** sind 863 von 1251 Erklärtexten zu Johannes: Zusammenfassungen, Kernaussagen, Befunde, Deutungen, Hintergründe und Fragen zum Weiterdenken, dazu ein Zitat bei den Häusern (Orte).
+- **Im Hochdeutschen aufgefallen:** Einige Erklärtexte zu Johannes weichen vom Lesetext ab. Sie sind nicht geändert und stehen mit Fundstelle in der [Roadmap](docs/STATUS-UND-ROADMAP.md), ebenso die Mundartformen ohne Regel.
+- **Geprüft:** Text und Erklärtexte hat je eine weitere Instanz gegengelesen; zwei Instanzen haben [[JHN.20.1-JHN.20.18]] blind mit der alten Fassung verglichen und die neue vorgezogen; drei genauere Wendungen der alten sind übernommen. Muttersprachlich und fachlich ist nichts geprüft.
+
 ## v1.95 — 2027-01-02 — Urtext: auch weggelassene Wörter haben eine Angabe
 
 - **Kein Wort im Urtext bleibt leer** (Auftrag Andi Neck 2027-01-02, [LESEFLUSS.md](docs/LESEFLUSS.md), Regel 72), in Züritüütsch und Hochdeutsch. Beispiel [[MRK.14.69]] auf Züritüütsch:
