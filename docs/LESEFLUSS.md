@@ -233,6 +233,9 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     «Wer steht dahinter?»; auch die Einstellungen führen dorthin. Die Seite sagt kurz, wer der Verein ist, was uns wichtig ist und wie weit
     der Text geprüft ist, und verlinkt auf clslife.org und Zakkai. Wir versprechen dort nichts, was man nicht nachprüfen kann: «nach festen,
     offenen Regeln», nicht «ohne Vorurteile». Angaben zum Verein folgen dem, was CLS über sich selbst schreibt. Keine Mailadresse in der App.
+    **70a. KI steht dort in einem kurzen Satz,** nach den Regeln und ohne eigenen Titel (Entscheid Andi Neck 2027-01-02: «nicht allzu
+    prominent und nicht allzu ausführlich»). Im Vordergrund steht, dass nach festen Regeln übersetzt wird und nicht nach Vorliebe. Sonst
+    nennt die App weiterhin keine KI und keine Modelle.
 71. **Alle Namen sind da, aber nicht im Weg** (Auftrag Andi Neck 2027-01-01). Rund 2300 Menschen kommen nur mit Namen vor, meist ein
     einziges Mal. Sie stehen nicht in Stammbaum, Tabelle, Karte und «Frauen», sondern unter «Alle Namen» zugeklappt je Zeit, in der Suche
     nach den bekannteren Menschen, auf der Tafel ihrer Verwandten und beim Vers. Jeder hat eine eigene Seite mit Familie, Stellen, Zeit und

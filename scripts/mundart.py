@@ -654,6 +654,8 @@ NEUFASSUNG = [(re.compile(rx), neu) for rx, neu in (
     (r"\b[Ss]iit (?=(?:em|de|ere|eme|mine|sine|sinere|minere|alter|Jahr|Aafang|hüt|wänn)\b)", "sit"),
     (r"\b[Ii]mmer (?:no|nöd) nöd\b", "immer nonig"),
     (r"\b(?:[Aa]n (?:öis|öi|ihm|ire|ine)|[Ii]n (?:eis|eim|einere|alti|alte|anderi|andere))\b", "a öis, a ihm, i eis, i alti, i andere"),
+    (r"\bs (?:\w+ )?go jäte\b", "go jäte ohne Objekt, oder: s go usriisse"),
+    (r"\b(?:Schwiiger\w*|[Gg]rüezed|Gägend\w*|Some|Gspängscht\w*|useziehe|[Dd]änaa)\b", "Schwieger…, grüessed, Gäged, Same, Gspänscht, usezieh, dernach"),
     (r"\b(?:[Dd]|[Mm]ini|[Dd]ini|[Ss]ini|[Ii]ri|[Öö]isi|[Öö]ii|[Aa]lli|[Aa]llne|[Mm]ine|[Dd]ine|[Ss]ine|[Vv]ili|[Vv]ile|[Bb]eidi|[Bb]eide|[Zz]wee|[Dd]rü|(?:vo|bi|mit|zu|us) de) Fründ\b", "Mehrzahl: Fründe"),
 )]
 # Zum Ansehen, nicht eindeutig: «mir» kann «wir» oder «mir» heissen, `büüge` auch «biegen», `umesuscht` auch «vergeblich», «öise Fründ» Einzahl oder Mehrzahl. Nur über `--neufassung`.
@@ -663,6 +665,9 @@ NEUFASSUNG_ANSEHEN = [(re.compile(rx), neu) for rx, neu in (
     (r"\b[Uu]mesuscht\b", "wenn «gratis» gemeint ist: gschänkt"),
     (r"(?:^|(?<=[.!?:;»«‹] )|(?<=[«‹]))Dänn\b(?! (?:JHWH hät s gseit|de Tag vo JHWH isch nöch))", "begründendes «Dänn» am Satzanfang: weglassen oder nämli («dann» bleibt)"),
     (r"\b(?:[Ii]ch|[Dd]u|[Ee]r|[Ss]i|[Mm]ir|[Ii]r|[Dd]ie|[Dd]ä) aber\b", "Aber am Satzanfang («Aber ir …»)"),
+    (r"\b(?:dritt|viert|sächst|sibt|nüünt|zäht|elft)[ei]? (?:Stund|Nachtwach)\b", "Tageszeit nach heutiger Uhr: öppe am nüüni, am Mittag, am drü; vierti Nachtwach: gäge Morge"),
+    (r"\b(?:Stadie|Metrete|Klafter|Elle|Spanne)\b", "umrechnen (Elle = ½ Meter), Ausnahmen bei Nr. 24"),
+    (r"\bFüli\b", "die Menge: Fülli; Füli nur für das junge Pferd"),
     (r"\b(?:Asse?|Quadrans|Lept(?:a|on))\b", "e chliini Münze ([[MRK.12.42]]: Quadrans bleibt)"),
     (r"(?<!\b[MmDdSs]in )(?<!\b[DdMmSs]im )(?<!\b[Ee]n )(?<!\b[Dd]e )(?<!\b[Vv]om )(?<!\b[Zz]um )(?<!\bme )(?<!\beim )\bFründ\b", "in der Mehrzahl: Fründe («öise Fründ» kann Einzahl sein)"),
 )]

@@ -382,7 +382,7 @@ Andi Neck hat 17 Vorschläge mit Satzbeispielen entschieden: «ja alle ausser 4 
 | 1 | `wien e Blueme`, `chan e Frau` | wie e, cha e | vor dem Artikel `e` wie vor `en` und `es` |
 | 2 | `Was söled mer mache?` | Was söled mir mache? | unbetontes «wir» nach dem Verb und nach Bindewörtern (`damit mer`, `wänn mer`); betont und am Satzanfang `Mir`. «mir» für den Wemfall («gib mir») bleibt. Ebenso `wänd mer`, nicht `wämmer` |
 | 3 | `Stroh` | Strau | |
-| 4 | `Dröschplatz` | Tänn | siehe unten |
+| 4 | `Dröschplatz` | Tänn | nahe am Urtext, mit Erklärung im Kontext; siehe unten |
 | 5 | `danket`, `dienet`, `gsalbet` | dankt, dient, gsalbt | Mittelwort: `hät ihm danket`. Das Nomen bleibt: `de Gsalbti`, `mini Gsalbte` |
 | 6 | `wäge vile Sache` | vilne | Wemfall Mehrzahl |
 | 7 | `gschänkt` | umesuscht | wenn «gratis» gemeint ist: `Gschänkt händ ir s überchoo, gschänkt gänd s wiiter!` ([[MAT.10.8]], [[ROM.3.24]]); `umesuscht` nur für «vergeblich» |
@@ -401,6 +401,13 @@ Andi Neck hat 17 Vorschläge mit Satzbeispielen entschieden: «ja alle ausser 4 
 | 20 | `Jede, wo bittet, überchunnt nämli öppis.` | Dänn jede, wo bittet, … | begründendes «Dänn» am Satzanfang; siehe unten |
 | 21 | `Aber ir söled …` | Ir aber söled … | «Aber» steht am Satzanfang, nicht nach dem Fürwort |
 | 22 | `e chliini Münze` | en As, en Quadrans, es Lepton | nur die kleinsten Münzen; siehe unten |
+| 23 | `öppe am nüüni`, `öppe am Mittag`, `öppe am drü` | um di dritt, sächst, nüünt Stund | Tageszeiten nach heutiger Uhr; siehe unten |
+| 24 | `öppe föif Kilometer wiit`, `hundert Meter` | föifezwänzg oder driissg Stadie, zweihundert Elle | Längen und sicher bekannte Masse umgerechnet; siehe unten |
+| 25 | `d Fülli`, `Hülle und Fülli` | d Füli | die Menge mit zwei L; `es Füli` nur für das junge Pferd |
+| 26 | `s Gsicht vo de Elände` | vo de Eländ | Wemfall Mehrzahl ([[ISA.3.15]]); Einzahl im Wenfall bleibt `de Eländ` ([[PSA.10.9]]) |
+| 27 | `laa mich dini Stimm la ghöre` | laa mich dini Stimm ghöre | beides ist richtig; in neuen Texten mit `la` |
+| 28 | `mir gönd go jäte`, `mir gönd s go usriisse` | mir gönd s go jäte | `jäte` hat kein Objekt; `go` steht nach dem gebeugten Verb ([[MAT.13.28]]) |
+| 29 | `Matrose` oder `Seelüüt` | | beides ist richtig; im selben Buch eines |
 
 **Geprüft** wird, was ohne Zusammenhang eindeutig ist, und nur in neu gefassten Kapiteln (Merkmal `neu_gefasst`); Erklärtexte zählen, sobald das ganze Buch neu gefasst ist. `buch_text.py` und der Validator melden es als Fehler. Ein wörtliches Zitat aus einem Kapitel, das noch nicht neu gefasst ist, behält dessen Form. `python3 scripts/mundart.py --neufassung <BUCH>` nennt dazu unter «ansehen» die Stellen, die ein Mensch oder eine Instanz beurteilen muss, vor allem «mir» für «wir» (Nr. 2, 7 und 9).
 
@@ -413,7 +420,22 @@ Andi Neck hat 17 Vorschläge mit Satzbeispielen entschieden: «ja alle ausser 4 
 - **«Aber» (Nr. 21):** rückt an den Satzanfang, wenn es sonst vor dem gebeugten Verb stände (`Aber ich säge öi`, `Aber wär bis zum Schluss durehebt`). Nach dem Verb bleibt es (`Er hät aber gwüsst …`). Führt das griechische δέ nur weiter, steht `Da …` oder `Und …`. (Dieser und der vorige Punkt sind eine Festlegung der leitenden Sitzung aus der Arbeit an Matthäus.)
 - **Kleinste Münzen (Nr. 22):** As, Quadrans und Lepton heissen `e chliini Münze`: `zwei Spatze für e chliini Münze` ([[MAT.10.29]]), `bis du di letscht Münze zahlt häsch` ([[MAT.5.26]], [[LUK.12.59]]), `föif Spatze für zwei chliini Münze` ([[LUK.12.6]]), `zwei chliini Münze` ([[LUK.21.2]]). In [[MRK.12.42]] bleibt der Quadrans, weil der Vers damit den Wert der zwei kleinen Münzen erklärt. Denar, Drachme, Doppeldrachme, Stater, Talent und Mine bleiben im Text. Der genaue Name steht im Entscheid und in der Erklärung beim Vers und weiterhin im Hochdeutschen; insoweit ist der Entscheid vom 26.10.2026 (Münznamen im Text, [WEITERDENKEN.md](WEITERDENKEN.md)) für die Mundart eingeschränkt.
 
-**Zu Nr. 4:** «Tänn» ist nicht üblich (Andi Neck). `Dröschplatz` hat die leitende Sitzung gewählt, weil `drösche` und `Dröschschlitte` im Bestand stehen und [[LUK.3.17]] schon «Dreschplatz» hat; Andi Neck kann anders entscheiden. Beispiel: `So isch si uf de Dröschplatz abegange` ([[RUT.3.6]]). Betroffen sind 38 Verse, meist in Rut 3, 2. Samuel 24 und 1. Chronik 21.
+**Zu Nr. 23 bis 29** (Entscheid Andi Neck 2027-01-02):
+
+- **Tageszeiten (Nr. 23):** Der Urtext zählt die Stunden ab Sonnenaufgang: dritte Stunde `am nüüni`, sechste `am Mittag`, siebte `am eis`, neunte `am drü`, zehnte `am vieri`, elfte `am föifi`; dazu `öppe`, wo der Urtext «um» oder «etwa» sagt oder es nur ungefähr stimmt. Vierte Nachtwache: `gäge Morge` ([[MAT.14.25]], [[MRK.6.48]]). Andere Nachtwachen bleiben gezählt, wo nicht sicher ist, ob drei oder vier gemeint sind ([[JDG.7.19]], [[LUK.12.38]]). Bei Johannes zählen einige ab Mitternacht; das steht im Entscheid, der Lesetext zählt wie überall. `Stund` ohne Zahl bleibt (`d Stund isch nöch`).
+- **Masse (Nr. 24):** «Dort, wo etwas einfach alte Masse sind … aber zu 100 % klar ist, was heute gemeint ist, … umrechnen». Gerundet wird so, wie man es sagen würde:
+
+| Mass | gerechnet mit | Beispiel |
+|---|---|---|
+| Elle | ein halber Meter | `zweihundert Elle` → `hundert Meter` ([[JHN.21.8]]); anderthalb Ellen: `75 Santimeter` |
+| Spanne | 20 Zentimeter; `Handbreiti` bleibt | |
+| Stadion | knapp 200 Meter | 15 Stadien: `öppe drü Kilometer` ([[JHN.11.18]]); 60: `öppe elf Kilometer` ([[LUK.24.13]]) |
+| Klafter | knapp 2 Meter | 20 Klafter: `öppe vierzg Meter`, 15: `öppe driissg Meter` ([[ACT.27.28]]) |
+| Metretes | 40 Liter | `öppe hundert Liter` ([[JHN.2.6]]) |
+
+- **Nicht umgerechnet** (Festlegung der leitenden Sitzung nach demselben Grundsatz): Zahlen mit eigener Bedeutung ([[REV.14.20]], [[REV.21.16]], [[REV.21.17]]); Stellen, an denen der Text das Mass selbst erklärt ([[DEU.3.11]], [[2CH.3.3]], [[EZK.40.5]] und damit der ganze Plan in Ezechiel 40–48); die Hohlmasse des Alten Testaments (Efa, Hin, Bat, Gomer, Kor, Log), weil ihre Grösse nicht sicher ist; Geld und gewogenes Silber und Gold; Masse als Bild ([[MAT.6.27]]); `Meile` und `Tagreis`, die man versteht. Das alte Mass steht immer im Entscheid beim Vers, das Hochdeutsche bleibt wörtlich.
+
+**Zu Nr. 4:** «Tänn» ist nicht üblich (Andi Neck). `Dröschplatz` sagt, was das hebräische und das griechische Wort meinen: den Platz, wo man drischt. Weil viele die Arbeit nicht mehr kennen, steht die Erklärung im Kontext (Entscheid Andi Neck 2027-01-02: «nahe am Urtext … und im Kontext beschreibt»; `BG-WORT-0001`). Beispiel: `So isch si uf de Dröschplatz abegange` ([[RUT.3.6]]). Betroffen sind 38 Verse, meist in Rut 3, 2. Samuel 24 und 1. Chronik 21.
 
 **Kleine Schreibfragen: die häufigere Form gilt.**
 
@@ -422,16 +444,13 @@ Andi Neck hat 17 Vorschläge mit Satzbeispielen entschieden: «ja alle ausser 4 
 - **Kleine Wörter:** `uf em`, `uf s Spiil`, `im Dunkle`, `bis zum Tod`, `das, wo`, `sit`, `zwüsche`, `wiit wäg vo`, `immer nonig`, `im Adam` ([[1CO.15.22]]); `häregange` in einem Wort, auch nach `vor`, `hinder`, `gäge`; am Satzanfang `Aber`.
 - **`i` und `a` vor Vokal,** wo die Regel zu `in` oben nichts anderes sagt: `i alti Schlüüch`, `i andere Sprache`, `i eis`, `i irgend ere`; `a öis`, `a ihm`.
 
-### Noch nicht entschieden (Stand 2027-01-01)
+### Noch nicht entschieden (Stand 2027-01-02)
 
 Bis zum Entscheid von Andi Neck gilt für neue Texte die Form in der ersten Spalte. Entschiedenes wandert als Regel nach oben.
 
 | Vorläufig | Andere Form | Frage |
 |---|---|---|
-| `Fülli` (Menge), `Füli` (junges Pferd) | `Füli` für beides | 31 : 44; `Füli` meint im Bestand meist die Menge, einzeln anzusehen |
-| `laa mich … la ghöre` | `laa mich … ghöre` | `laa` mit oder ohne `la` vor der Grundform, nicht gezählt |
-| `de Eländ` | `de Elände` | Wemfall Mehrzahl, nach dem Muster `de Arme`, nicht gezählt |
-| `dass mir s gönd go zämeläse` | `dass mir s go zämeläse gönd` | Wortstellung mit `go` |
+| | | zurzeit nichts offen; die letzten vier Fragen sind als Nr. 25 bis 28 entschieden |
 
 ### Gott, Jesus und der Heilige Geist (Entscheid Andi Neck 2026-11-24)
 
@@ -482,7 +501,19 @@ gewollt: Wer ihn sucht, findet ihn im Hochdeutschen und in der Wortzuordnung.
 | Redewendungen des Urtexts, die hier niemand braucht («i sine Auge») | Bilder, die man versteht, und die Leitwörter eines Buchs |
 | | Offenes bleibt offen |
 
-Versteht man ein Bild oder einen Begriff in der Mundart nicht, steht der Sinn im Text und der Wortlaut im Entscheid beim Vers.
+Versteht man ein Bild oder einen Begriff in der Mundart nicht, **und ist der Sinn sicher**, steht der Sinn im Text und der Wortlaut im Entscheid beim Vers.
+
+**Klar oder gedeutet** (Entscheid Andi Neck 2027-01-02, `PROC-MUNDART@3.1`): Was sicher ist, sagen wir so, wie man heute spricht. Wird es eine Deutung, bleiben wir nahe am Urtext. Im Zweifel gilt der Urtext.
+
+| Fall | Im Lesetext | Beispiel |
+|---|---|---|
+| Der Sinn ist sicher, nur der Ausdruck ist alt oder fremd. | der heutige Ausdruck; der Wortlaut steht im Entscheid | Tageszeiten, Masse, kleinste Münzen (Nr. 22 bis 24) |
+| Es gibt mehrere begründbare Deutungen, oder der Ausdruck würde mehr sagen als der Urtext. | der Wortlaut; die Deutungen stehen im Entscheid und im Kontext | `di Arme im Geischt`, nicht «die, wo vor Gott arm sind» ([[MAT.5.3]]); `Gib Gott d Ehr!`, ohne «und säg d Wahrheit» ([[JHN.9.24]]) |
+| Die Sache selbst kennt man kaum mehr (Landwirtschaft, Handwerk, Tempel). | das Wort, das dem Urtext am nächsten ist; was es ist, erklärt der Kontext | `Dröschplatz` ([[MAT.3.12]], `BG-WORT-0001`) |
+
+- **Probe:** Sagt die Mundart etwas, das im Hochdeutschen offen ist? Dann zurück zum Wortlaut. So gefunden und zurückgestellt: [[MAT.5.3]], [[MAT.12.33]], [[MAT.17.20]], [[PHP.1.27]].
+- **Ergänzen darf man,** was die Grammatik verlangt (ein fehlendes Verb, den Namen statt «er»), nicht, was deutet. Ein freier Zusatz steht nie im Lesetext, auch nicht mit Entscheid.
+- **Die Erklärung gehört trotzdem dazu:** Wer den Wortlaut nicht versteht, findet beim Vers, was gemeint sein kann.
 
 | Stelle | vorher | nach dieser Regel |
 |---|---|---|

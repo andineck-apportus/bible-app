@@ -2,6 +2,24 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.92 — 2027-01-02 — Klar oder gedeutet: im Zweifel nahe am Urtext
+
+- **Neue Grundregel für die Mundart** (Entscheid Andi Neck 2027-01-02, `PROC-MUNDART@3.1`, [ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4): Ist der Sinn sicher, steht der heutige Ausdruck. Wird es eine Deutung, bleibt der Text nahe am Urtext, und die Deutungen stehen beim Vers. Alle 233 als deutend bezeichneten Entscheide der acht neu gefassten Bücher sind daraufhin mit dem Hochdeutschen verglichen; vier Verse gingen zurück zum Wortlaut, dazu eine falsche Form:
+
+| Stelle | vorher | jetzt |
+|---|---|---|
+| [[MAT.5.3]] | Selig sind die, wo vor Gott arm sind | Selig sind di Arme im Geischt |
+| [[MAT.12.33]] | Säged entweder, de Baum seig guet und sini Frucht au … | Mached entweder de Baum guet und sini Frucht guet … |
+| [[MAT.13.28]] | dass mer s gönd go jäte | dass mer gönd go jäte |
+| [[MAT.17.20]] | Wänn ir Glaube händ, nur so gross wien es Sänfchorn | Wänn ir en Glaube händ wien es Sänfchorn |
+| [[PHP.1.27]] | für de Glaube as Evangelium | für de Glaube vom Evangelium |
+
+- **Festgelegt für die Neufassung** (Nr. 23 bis 29): Tageszeiten nach heutiger Uhr, Längen in Meter und Kilometer, `Fülli` und `Füli`, `de Elände`, `la ghöre`, `go jäte`, `Matrose` oder `Seelüüt`. Die übrigen Bücher bekommen sie mit ihrer Neufassung.
+- **Was ist eine Tenne?** Eine Worterklärung steht neu unter «Damals» bei allen Versen mit Tenne oder Dreschplatz, in beiden Sprachen. Weitere Wörter folgen ([Roadmap](docs/STATUS-UND-ROADMAP.md)).
+- **«Wer steht dahinter?»** sagt neu in einem Satz, dass KI als Werkzeug hilft und die Regeln massgebend sind.
+- `scripts/mundart.py` meldet in neu gefassten Kapiteln sieben weitere falsche Formen und nennt Tageszeiten und alte Masse zum Ansehen.
+- Der hochdeutsche Lesetext bleibt gleich. Muttersprachlich und fachlich ist nichts geprüft.
+
 ## v1.91 — 2027-01-01 — Matthäus auf Züritüütsch neu gefasst
 
 - **Das ganze Matthäusevangelium** ist auf Züritüütsch nach «Lesefluss zuerst» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4) direkt aus dem griechischen Text neu entstanden: 1050 von 1068 Versen lauten anders. Der hochdeutsche Lesetext ist Zeichen für Zeichen gleich geblieben.

@@ -113,7 +113,7 @@ REFLECTIONS = [
      "question_de": "Boas wünscht, dass JHWH Rut belohnt – und tut dann selbst etwas. Wie hängt beides zusammen?",
      "note_de": "Er wünscht ihr Lohn von JHWH, zu dem sie gekommen ist, «um unter seinen Flügeln Zuflucht zu suchen» ([[RUT.2.12]]), und lässt für sie Ähren aus den Bündeln ziehen ([[RUT.2.16]]).",
      "gsw": {"question_de": "De Boas wünscht, dass JHWH d Rut belohnt, und macht dänn sälber öppis. Wie hanget das zäme?",
-             "note_de": "De Boas wünscht ire de Lohn vo JHWH. Zu ihm isch si choo, «zum under sine Flügel Zueflucht sueche» ([[RUT.2.12]]). Und dänn laat de Boas extra Ähre für si us de Bündel useziehe ([[RUT.2.16]])."}},
+             "note_de": "De Boas wünscht ire de Lohn vo JHWH. Zu ihm isch si choo, «zum under sine Flügel Zueflucht sueche» ([[RUT.2.12]]). Und dänn laat de Boas extra Ähre für si us de Bündel usezieh ([[RUT.2.16]])."}},
     {"id": "REFL-RUT-0019", "subject": "TU-RUT-002-004-017", "order": 3,
      "question_de": "Wovor muss Boas eine junge fremde Frau auf dem Feld schützen?",
      "note_de": "Boas hat den Knechten geboten, sie nicht anzurühren, und sagt: «Beschämt sie nicht» ([[RUT.2.9]]; [[RUT.2.15]]).",

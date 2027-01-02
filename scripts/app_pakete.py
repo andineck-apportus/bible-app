@@ -56,6 +56,20 @@ for sec in study["sections"]:
 merged_into = {m: sec["id"] for sec in study["sections"] for m in sec.get("merged", [])}  # Zwischenebenen (z. B. Mt 6,5–15)
 section_of.update(merged_into)
 background = []
+
+
+def versfolgen(R):
+    """Einzelne Verse zu Folgen im selben Kapitel: [(«1CH.21», 21, 22), …]"""
+    L = []
+    for b, c, v in sorted((r.split(".")[0], int(r.split(".")[1]), int(r.split(".")[2])) for r in R):
+        k = f"{b}.{c}"
+        if L and L[-1][0] == k and L[-1][2] == v - 1:
+            L[-1] = (k, L[-1][1], v)
+        else:
+            L.append((k, v, v))
+    return L
+
+
 overview = []  # Hintergrund der oberen Ebenen (Bibel, Testament, Buchgruppe, Buch)
 for b in bg_recs.values():
     if b.get("scope") in ("bible", "testament", "book_group", "book"):
@@ -67,6 +81,14 @@ for b in bg_recs.values():
                          "sources": b.get("sources_de", []), "status": b["status"], "terms": b.get("terms", []),
                          **({"check": {k: b["source_check"][k] for k in ("date", "result")}} if b.get("source_check") else {}),
                          "i18n": i18n(b["id"], {"topic_de": "topic", "text_de": "text", "uncertain_de": "uncertain", "terms": "terms"})})
+        continue
+    if b.get("scope") == "word":   # Worterklärung: derselbe Text bei jedem Vers, in dem das Wort steht
+        for k, v, z in versfolgen(b["references"]):
+            background.append({"id": b["id"], "topic": b["topic_de"], "text": b["text_de"], "uncertain": b.get("uncertain_de"), "confidence": b.get("confidence"),
+                               "subject": None, "section": None, "wide": False, "word": True, "chapter": k, "from": v, "to": z, "ref_de": refs.display_de(f"{k}.{v}"),
+                               "readers": False, "evidence": [refs.display_de(r) for r in b.get("evidence_refs", [])], "sources": b.get("sources_de", []),
+                               "status": b["status"], "terms": b.get("terms", []), "dated": (b.get("knowledge") or {}).get("asserted_at"),
+                               "i18n": i18n(b["id"], {"topic_de": "topic", "text_de": "text", "uncertain_de": "uncertain", "terms": "terms"})})
         continue
     if b["subject"] not in section_of:
         continue  # Notiz zu einem Abschnitt, der in der App noch nicht ausgearbeitet ist

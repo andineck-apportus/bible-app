@@ -137,6 +137,8 @@ python3 scripts/auftrag.py naechste --mundart --reservieren        # genau ein A
 python3 scripts/auftrag.py zeige TIT+2JN+3JN+JON+RUT --mundart     # der ganze Auftrag für die Sitzung
 ```
 
+- **Klar oder gedeutet** (`PROC-MUNDART@3.1`, Entscheid Andi Neck 2027-01-02, [ZUERITUEUETSCH.md](ZUERITUEUETSCH.md), Abschnitt 4): Ist der Sinn sicher, steht der heutige Ausdruck; wird es eine Deutung, bleibt der Wortlaut. Vor dem Schreiben jeden Entscheid der Art `interpretive` mit dem Hochdeutschen vergleichen: Sagt die Mundart mehr, geht sie zurück.
+- **Worterklärungen:** Dinge, die man heute kaum mehr kennt (Kelter, Zisterne, worfeln …), behalten ihr Wort. Fehlt die Erklärung in `scripts/authoring/worterklaerungen_daten.json`, meldet die Sitzung das Wort mit den Versen; angelegt wird sie einmal für die ganze Bibel.
 - **Als neu gefasst** zählt ein Kapitel, wenn `neu_gefasst` in seinem `<KKK>.gsw.json` auf `main` steht; auf dem Zweig gilt es als in Arbeit.
 - **Grösse:** höchstens 20 000 Wörter je Auftrag und 2500 je Paket, wie beim Übersetzen. Für die 64 Bücher nach Philipper und Obadja ergibt das 30 Aufträge.
 - **Gemeinsame Texte nacheinander** (`NACH_MUNDART`): Markus und Lukas nach Matthäus, Chronik nach Samuel und Könige, Jesaja und Jeremia nach 2. Könige, Klagelieder nach Jeremia, Judas nach 2. Petrus. Ein Auftrag wird erst vergeben, wenn das frühere Buch auf `main` ist oder im gleichen Auftrag steht.
