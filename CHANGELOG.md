@@ -16,7 +16,7 @@
 
 - **Festgelegt für die Neufassung** (Nr. 23 bis 29): Tageszeiten nach heutiger Uhr, Längen in Meter und Kilometer, `Fülli` und `Füli`, `de Elände`, `la ghöre`, `go jäte`, `Matrose` oder `Seelüüt`. Die übrigen Bücher bekommen sie mit ihrer Neufassung.
 - **Was ist eine Tenne?** Eine Worterklärung steht neu unter «Damals» bei allen Versen mit Tenne oder Dreschplatz, in beiden Sprachen. Weitere Wörter folgen ([Roadmap](docs/STATUS-UND-ROADMAP.md)).
-- **«Wer steht dahinter?»** sagt neu in einem Satz, dass KI als Werkzeug hilft und die Regeln massgebend sind.
+- **«Wer steht dahinter?»** sagt neu in einem Satz, dass KI als Werkzeug hilft und die Regeln massgebend sind. Der erste Satz der Startseite ist kürzer und führt dorthin; den Trägerverein nennt erst die Seite selbst.
 - `scripts/mundart.py` meldet in neu gefassten Kapiteln sieben weitere falsche Formen und nennt Tageszeiten und alte Masse zum Ansehen.
 - Der hochdeutsche Lesetext bleibt gleich. Muttersprachlich und fachlich ist nichts geprüft.
 

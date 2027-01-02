@@ -229,9 +229,9 @@ spielerischer und mit weniger Klicks; die beiden verschiedenen Linien zu Jesus s
     **69c. Prophet heisst, wen die Bibel so nennt** (auch Seher, Mann Gottes) oder wen sie prophetisch reden lässt, mit Stelle. Nicht
     aufgenommen ist, wem der Text selbst widerspricht (Hananja, [[JER.28.15]]).
 70. **Wer dahintersteht, sieht man auf der Startseite** (`#/ueber`; Auftrag Andi Neck 2027-01-01, nach der Rückmeldung, man erkenne nicht,
-    wer Level Bible macht). Der erste Satz nennt den Trägerverein, die Christliche Lebensschulung CLS in Zürich, und führt zur Seite
-    «Wer steht dahinter?»; auch die Einstellungen führen dorthin. Die Seite sagt kurz, wer der Verein ist, was uns wichtig ist und wie weit
-    der Text geprüft ist, und verlinkt auf clslife.org und Zakkai. Wir versprechen dort nichts, was man nicht nachprüfen kann: «nach festen,
+    wer Level Bible macht). Der erste Satz führt zur Seite «Wer steht dahinter?»; der Trägerverein, die Christliche Lebensschulung CLS
+    in Zürich, steht erst dort (Entscheid Andi Neck 2027-01-02: auf der Startseite genügt der Link); auch die Einstellungen führen
+    dorthin. Die Seite sagt kurz, wer der Verein ist, was uns wichtig ist und wie weit der Text geprüft ist, und verlinkt auf clslife.org und Zakkai. Wir versprechen dort nichts, was man nicht nachprüfen kann: «nach festen,
     offenen Regeln», nicht «ohne Vorurteile». Angaben zum Verein folgen dem, was CLS über sich selbst schreibt. Keine Mailadresse in der App.
     **70a. KI steht dort in einem kurzen Satz,** nach den Regeln und ohne eigenen Titel (Entscheid Andi Neck 2027-01-02: «nicht allzu
     prominent und nicht allzu ausführlich»). Im Vordergrund steht, dass nach festen Regeln übersetzt wird und nicht nach Vorliebe. Sonst
