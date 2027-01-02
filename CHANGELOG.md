@@ -2,6 +2,20 @@
 
 Änderungen am Bibel-Wissensfundus. Die Einträge v0.1–v0.5 sind aus den vorhandenen Paketen rekonstruiert; sie sind keine Behauptung über ursprüngliche Veröffentlichungsdaten. Alle fünf Pakete wurden am 8. Oktober 2026 nach GitHub übernommen. Der aktuelle Einstieg und die Bedienung stehen in [README.md](README.md), offene Arbeiten in [Status und Roadmap](docs/STATUS-UND-ROADMAP.md).
 
+## v1.96 — 2027-01-02 — Apostelgeschichte auf Züritüütsch neu gefasst
+
+- **Die ganze Apostelgeschichte** ist auf Züritüütsch nach «Lesefluss zuerst» und «Klar oder gedeutet» ([ZUERITUEUETSCH.md](docs/ZUERITUEUETSCH.md), Abschnitt 4) direkt aus dem griechischen Text neu entstanden: 987 von 1003 Versen lauten anders. Der hochdeutsche Lesetext ist Zeichen für Zeichen gleich geblieben.
+
+| Stelle | vorher | jetzt |
+|---|---|---|
+| [[ACT.2.37]] | … «Was söled mer tue, ir Brüeder?» | … «Brüeder, was söled mer mache?» |
+| [[ACT.3.1]] | De Petrus und de Johannes sind aber zum Tempel ufegange, uf d Stund vom Gebät, di nüünt. | Am drü, zur Ziit vom Gebät, sind de Petrus und de Johannes in Tempel ufegange. |
+| [[ACT.10.34]] | De Petrus hät aber de Mund ufgmacht … dass Gott nöd uf s Aaseh vo de Person luegt. | De Petrus hät aagfange z rede: … dass Gott nöd druf luegt, wär öpper isch. |
+
+- **Nachgeführt** sind 329 von 415 Erklärtexten: Zusammenfassungen, Kernaussagen, Hintergrund zum Buch, Menschen und Orte. Dazu ein Zitat in den Fragen zum Weiterdenken über die ganze Bibel und eines in der Liste aller Menschen ([[ACT.1.8]], [[ACT.20.4]]). Fünf Mundartnamen heissen jetzt wie im Lesetext, zum Beispiel «Di wichtigschte Manne vo de Jude z Rom».
+- **Im Hochdeutschen aufgefallen:** Einige Zusammenfassungen und Einträge zu Menschen und Orten weichen vom Lesetext ab. Sie sind nicht geändert und stehen mit Fundstelle in der [Roadmap](docs/STATUS-UND-ROADMAP.md), ebenso die Mundartformen, für die noch eine Regel fehlt.
+- **Geprüft:** Text und Erklärtexte hat je eine weitere Instanz gegengelesen; zwei Instanzen haben [[ACT.16.25-ACT.16.34]] blind mit der alten Fassung verglichen und die neue vorgezogen. Muttersprachlich und fachlich ist nichts geprüft.
+
 ## v1.95 — 2027-01-02 — Urtext: auch weggelassene Wörter haben eine Angabe
 
 - **Kein Wort im Urtext bleibt leer** (Auftrag Andi Neck 2027-01-02, [LESEFLUSS.md](docs/LESEFLUSS.md), Regel 72), in Züritüütsch und Hochdeutsch. Beispiel [[MRK.14.69]] auf Züritüütsch:

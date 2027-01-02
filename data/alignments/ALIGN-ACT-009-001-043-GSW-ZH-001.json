@@ -14,7 +14,7 @@
   "coverage": "complete",
   "coverage_de": "Jedes der 786 SBLGNT-Tokens ist genau einer Zuordnung zugewiesen.",
   "target_convention_de": "« … » trennt nicht zusammenhängende Teile des Wortlauts. Text und Zuordnung sind aus derselben Auszeichnung erzeugt (scripts/authoring/buch_text.py).",
-  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 auf Wunsch von Andi Neck, aus dem griechischen Text nach docs/ZUERITUEUETSCH.md. Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-12-27 auf Wunsch von Andi Neck; am 2027-01-02 neu gefasst (KI-Entwurf, Claude), Lesefluss zuerst, aus dem griechischen Text nach docs/ZUERITUEUETSCH.md. Prüfung der Mundart durch eine muttersprachliche Person (vorgesehen: Andi Neck) noch nicht erfolgt.",
   "knowledge": {
     "asserted_at": "2026-12-27",
     "supersedes": null
@@ -36,8 +36,9 @@
         "TOK-SBLGNT-ACT-009-001-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.1",
@@ -54,7 +55,7 @@
         "TOK-SBLGNT-ACT-009-001-005"
       ],
       "source": "ἐμπνέων",
-      "target": "hät … gschnuubet",
+      "target": "isch … voll … gsii",
       "kind": "lexical"
     },
     {
@@ -63,7 +64,7 @@
         "TOK-SBLGNT-ACT-009-001-006"
       ],
       "source": "ἀπειλῆς",
-      "target": "Drohig",
+      "target": "Drohige",
       "kind": "lexical"
     },
     {
@@ -81,7 +82,7 @@
         "TOK-SBLGNT-ACT-009-001-008"
       ],
       "source": "φόνου",
-      "target": "Mord",
+      "target": "Mordluscht",
       "kind": "lexical"
     },
     {
@@ -138,7 +139,7 @@
         "TOK-SBLGNT-ACT-009-002-001"
       ],
       "source": "ᾐτήσατο",
-      "target": "und hät … verlangt",
+      "target": "hät … bätte",
       "kind": "lexical"
     },
     {
@@ -148,7 +149,7 @@
         "TOK-SBLGNT-ACT-009-002-003"
       ],
       "source": "παρʼ αὐτοῦ",
-      "target": "vo ihm",
+      "target": "en",
       "kind": "phrase"
     },
     {
@@ -157,44 +158,28 @@
         "TOK-SBLGNT-ACT-009-002-004"
       ],
       "source": "ἐπιστολὰς",
-      "target": "Brief",
+      "target": "um Brief",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.2",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-002-005"
-      ],
-      "source": "εἰς",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.2",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-002-005",
         "TOK-SBLGNT-ACT-009-002-006"
       ],
-      "source": "Δαμασκὸν",
-      "target": "Damaskus",
-      "kind": "lexical"
+      "source": "εἰς Δαμασκὸν",
+      "target": "z Damaskus",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.2",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-002-007"
-      ],
-      "source": "πρὸς",
-      "target": "a",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.2",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-002-007",
         "TOK-SBLGNT-ACT-009-002-008",
         "TOK-SBLGNT-ACT-009-002-009"
       ],
-      "source": "τὰς συναγωγάς",
-      "target": "d Synagoge",
+      "source": "πρὸς τὰς συναγωγάς",
+      "target": "a d Synagoge",
       "kind": "phrase"
     },
     {
@@ -203,7 +188,7 @@
         "TOK-SBLGNT-ACT-009-002-010"
       ],
       "source": "ὅπως",
-      "target": "wott er si",
+      "target": "hät er si wele",
       "kind": "lexical"
     },
     {
@@ -212,7 +197,7 @@
         "TOK-SBLGNT-ACT-009-002-011"
       ],
       "source": "ἐάν",
-      "target": "Wänn er",
+      "target": "Wänn",
       "kind": "lexical"
     },
     {
@@ -237,12 +222,20 @@
       "reference": "ACT.9.2",
       "source_tokens": [
         "TOK-SBLGNT-ACT-009-002-014",
-        "TOK-SBLGNT-ACT-009-002-015",
+        "TOK-SBLGNT-ACT-009-002-015"
+      ],
+      "source": "τῆς ὁδοῦ",
+      "target": "wo zum Wäg",
+      "kind": "phrase"
+    },
+    {
+      "reference": "ACT.9.2",
+      "source_tokens": [
         "TOK-SBLGNT-ACT-009-002-016"
       ],
-      "source": "τῆς ὁδοῦ ὄντας",
-      "target": "wo zum Wäg ghöred",
-      "kind": "phrase"
+      "source": "ὄντας",
+      "target": "ghöred",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.2",
@@ -260,7 +253,7 @@
         "TOK-SBLGNT-ACT-009-002-019"
       ],
       "source": "τε καὶ",
-      "target": "und au",
+      "target": "und",
       "kind": "phrase"
     },
     {
@@ -293,20 +286,12 @@
     {
       "reference": "ACT.9.2",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-002-023"
-      ],
-      "source": "εἰς",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.2",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-002-023",
         "TOK-SBLGNT-ACT-009-002-024"
       ],
-      "source": "Ἰερουσαλήμ",
-      "target": "Jerusalem",
-      "kind": "lexical"
+      "source": "εἰς Ἰερουσαλήμ",
+      "target": "uf Jerusalem",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.3",
@@ -315,7 +300,7 @@
         "TOK-SBLGNT-ACT-009-003-003"
       ],
       "source": "ἐν τῷ",
-      "target": "Won er",
+      "target": "Won",
       "kind": "phrase"
     },
     {
@@ -324,8 +309,9 @@
         "TOK-SBLGNT-ACT-009-003-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.3",
@@ -333,7 +319,7 @@
         "TOK-SBLGNT-ACT-009-003-004"
       ],
       "source": "πορεύεσθαι",
-      "target": "underwägs",
+      "target": "underwägs gsii isch",
       "kind": "lexical"
     },
     {
@@ -344,7 +330,7 @@
       "source": "ἐγένετο",
       "target": null,
       "kind": "untranslated",
-      "note": "ἐγένετο «es isch gsii»: Erzählformle innerhalb vom Abschnitt; nöd eigens widergää"
+      "note": "Erzählformle"
     },
     {
       "reference": "ACT.9.3",
@@ -352,7 +338,7 @@
         "TOK-SBLGNT-ACT-009-003-006"
       ],
       "source": "αὐτὸν",
-      "target": "choo isch",
+      "target": "er",
       "kind": "lexical"
     },
     {
@@ -361,7 +347,7 @@
         "TOK-SBLGNT-ACT-009-003-007"
       ],
       "source": "ἐγγίζειν",
-      "target": "i d Nöchi",
+      "target": "i d Nöchi … choo isch",
       "kind": "lexical"
     },
     {
@@ -380,7 +366,7 @@
         "TOK-SBLGNT-ACT-009-003-010"
       ],
       "source": "ἐξαίφνης",
-      "target": "plötzlich",
+      "target": "uf eimal",
       "kind": "lexical"
     },
     {
@@ -389,8 +375,9 @@
         "TOK-SBLGNT-ACT-009-003-011"
       ],
       "source": "τε",
-      "target": "da",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "ACT.9.3",
@@ -398,7 +385,7 @@
         "TOK-SBLGNT-ACT-009-003-012"
       ],
       "source": "αὐτὸν",
-      "target": "ihn",
+      "target": "rund um ihn ume",
       "kind": "lexical"
     },
     {
@@ -407,7 +394,7 @@
         "TOK-SBLGNT-ACT-009-003-013"
       ],
       "source": "περιήστραψεν",
-      "target": "hät … rund um … blitzt",
+      "target": "hät … blitzt",
       "kind": "lexical"
     },
     {
@@ -423,20 +410,12 @@
       "reference": "ACT.9.3",
       "source_tokens": [
         "TOK-SBLGNT-ACT-009-003-015",
-        "TOK-SBLGNT-ACT-009-003-016"
-      ],
-      "source": "ἐκ τοῦ",
-      "target": "vom",
-      "kind": "phrase"
-    },
-    {
-      "reference": "ACT.9.3",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-003-016",
         "TOK-SBLGNT-ACT-009-003-017"
       ],
-      "source": "οὐρανοῦ",
-      "target": "Himmel",
-      "kind": "lexical"
+      "source": "ἐκ τοῦ οὐρανοῦ",
+      "target": "vom Himmel",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.4",
@@ -444,7 +423,7 @@
         "TOK-SBLGNT-ACT-009-004-001"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "und",
       "kind": "lexical"
     },
     {
@@ -453,18 +432,26 @@
         "TOK-SBLGNT-ACT-009-004-002"
       ],
       "source": "πεσὼν",
-      "target": "er isch … gfalle",
+      "target": "Er isch … gfalle",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.4",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-004-003",
+        "TOK-SBLGNT-ACT-009-004-003"
+      ],
+      "source": "ἐπὶ",
+      "target": "uf",
+      "kind": "lexical"
+    },
+    {
+      "reference": "ACT.9.4",
+      "source_tokens": [
         "TOK-SBLGNT-ACT-009-004-004",
         "TOK-SBLGNT-ACT-009-004-005"
       ],
-      "source": "ἐπὶ τὴν γῆν",
-      "target": "uf de Bode",
+      "source": "τὴν γῆν",
+      "target": "de Bode",
       "kind": "phrase"
     },
     {
@@ -473,7 +460,7 @@
         "TOK-SBLGNT-ACT-009-004-006"
       ],
       "source": "ἤκουσεν",
-      "target": "und hät … ghört",
+      "target": "hät … ghört",
       "kind": "lexical"
     },
     {
@@ -491,7 +478,7 @@
         "TOK-SBLGNT-ACT-009-004-008"
       ],
       "source": "λέγουσαν",
-      "target": "wo … gseit hät",
+      "target": "gseit hät",
       "kind": "lexical"
     },
     {
@@ -554,7 +541,7 @@
         "TOK-SBLGNT-ACT-009-005-001"
       ],
       "source": "εἶπεν",
-      "target": "Er hät … gseit",
+      "target": "Er hät gfröget",
       "kind": "lexical"
     },
     {
@@ -563,8 +550,9 @@
         "TOK-SBLGNT-ACT-009-005-002"
       ],
       "source": "δέ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "ACT.9.5",
@@ -608,8 +596,9 @@
         "TOK-SBLGNT-ACT-009-005-007"
       ],
       "source": "δέ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "ACT.9.5",
@@ -644,7 +633,7 @@
         "TOK-SBLGNT-ACT-009-005-011"
       ],
       "source": "ὃν",
-      "target": "wo",
+      "target": "dä, wo",
       "kind": "lexical"
     },
     {
@@ -671,7 +660,7 @@
         "TOK-SBLGNT-ACT-009-006-001"
       ],
       "source": "ἀλλὰ",
-      "target": "Aber",
+      "target": "jetzt",
       "kind": "lexical"
     },
     {
@@ -680,7 +669,7 @@
         "TOK-SBLGNT-ACT-009-006-002"
       ],
       "source": "ἀνάστηθι",
-      "target": "stand uuf",
+      "target": "Stand … uuf",
       "kind": "lexical"
     },
     {
@@ -726,7 +715,7 @@
         "TOK-SBLGNT-ACT-009-006-008"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Dänn",
       "kind": "lexical"
     },
     {
@@ -735,7 +724,7 @@
         "TOK-SBLGNT-ACT-009-006-009"
       ],
       "source": "λαληθήσεταί",
-      "target": "me seit",
+      "target": "wird … gseit",
       "kind": "lexical"
     },
     {
@@ -781,7 +770,7 @@
         "TOK-SBLGNT-ACT-009-006-015"
       ],
       "source": "ποιεῖν",
-      "target": "mache",
+      "target": "tue",
       "kind": "lexical"
     },
     {
@@ -800,18 +789,18 @@
         "TOK-SBLGNT-ACT-009-007-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.7",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-007-004",
-        "TOK-SBLGNT-ACT-009-007-006"
+        "TOK-SBLGNT-ACT-009-007-004"
       ],
-      "source": "οἱ αὐτῷ",
-      "target": "wo mit ihm",
-      "kind": "phrase"
+      "source": "οἱ",
+      "target": "wo",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.7",
@@ -819,7 +808,16 @@
         "TOK-SBLGNT-ACT-009-007-005"
       ],
       "source": "συνοδεύοντες",
-      "target": "greist sind",
+      "target": "underwägs gsii sind",
+      "kind": "lexical"
+    },
+    {
+      "reference": "ACT.9.7",
+      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-007-006"
+      ],
+      "source": "αὐτῷ",
+      "target": "mit ihm",
       "kind": "lexical"
     },
     {
@@ -846,7 +844,7 @@
         "TOK-SBLGNT-ACT-009-007-009"
       ],
       "source": "ἀκούοντες",
-      "target": "si händ … ghört",
+      "target": "Si händ … ghört",
       "kind": "lexical"
     },
     {
@@ -892,7 +890,7 @@
         "TOK-SBLGNT-ACT-009-007-015"
       ],
       "source": "θεωροῦντες",
-      "target": "händ … gseh",
+      "target": "gseh",
       "kind": "lexical"
     },
     {
@@ -910,8 +908,9 @@
         "TOK-SBLGNT-ACT-009-008-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.8",
@@ -939,7 +938,7 @@
         "TOK-SBLGNT-ACT-009-008-007"
       ],
       "source": "ἀνεῳγμένων",
-      "target": "obwohl … offe gsii sind",
+      "target": "sind offe gsii",
       "kind": "lexical"
     },
     {
@@ -948,7 +947,7 @@
         "TOK-SBLGNT-ACT-009-008-008"
       ],
       "source": "δὲ",
-      "target": "Aber",
+      "target": "aber",
       "kind": "lexical"
     },
     {
@@ -967,7 +966,7 @@
         "TOK-SBLGNT-ACT-009-008-011"
       ],
       "source": "αὐτοῦ",
-      "target": "sini",
+      "target": "Sini",
       "kind": "lexical"
     },
     {
@@ -985,7 +984,7 @@
         "TOK-SBLGNT-ACT-009-008-013"
       ],
       "source": "ἔβλεπεν",
-      "target": "hät er … gseh",
+      "target": "er hät … gseh",
       "kind": "lexical"
     },
     {
@@ -994,7 +993,7 @@
         "TOK-SBLGNT-ACT-009-008-014"
       ],
       "source": "χειραγωγοῦντες",
-      "target": "händ s … a de Hand … gnoo",
+      "target": "händ si … a de Hand gnoo",
       "kind": "lexical"
     },
     {
@@ -1021,26 +1020,18 @@
         "TOK-SBLGNT-ACT-009-008-017"
       ],
       "source": "εἰσήγαγον",
-      "target": "und händ en … ine gfüert",
+      "target": "ine gfüert",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.8",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-008-018"
-      ],
-      "source": "εἰς",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.8",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-008-018",
         "TOK-SBLGNT-ACT-009-008-019"
       ],
-      "source": "Δαμασκόν",
-      "target": "Damaskus",
-      "kind": "lexical"
+      "source": "εἰς Δαμασκόν",
+      "target": "uf Damaskus",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.9",
@@ -1048,8 +1039,9 @@
         "TOK-SBLGNT-ACT-009-009-001"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.9",
@@ -1066,7 +1058,7 @@
         "TOK-SBLGNT-ACT-009-009-003"
       ],
       "source": "ἡμέρας",
-      "target": "Täg",
+      "target": "Täg lang",
       "kind": "lexical"
     },
     {
@@ -1075,7 +1067,7 @@
         "TOK-SBLGNT-ACT-009-009-004"
       ],
       "source": "τρεῖς",
-      "target": "drü",
+      "target": "Drü",
       "kind": "lexical"
     },
     {
@@ -1102,8 +1094,9 @@
         "TOK-SBLGNT-ACT-009-009-007"
       ],
       "source": "καὶ",
-      "target": "und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als nöie Satz widergää"
     },
     {
       "reference": "ACT.9.9",
@@ -1120,18 +1113,26 @@
         "TOK-SBLGNT-ACT-009-009-009"
       ],
       "source": "ἔφαγεν",
-      "target": "er hät … gässe",
+      "target": "Er hät … gässe",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.9",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-009-010",
+        "TOK-SBLGNT-ACT-009-009-010"
+      ],
+      "source": "οὐδὲ",
+      "target": "nüüt",
+      "kind": "lexical"
+    },
+    {
+      "reference": "ACT.9.9",
+      "source_tokens": [
         "TOK-SBLGNT-ACT-009-009-011"
       ],
-      "source": "οὐδὲ ἔπιεν",
-      "target": "und nüüt trunke",
-      "kind": "phrase"
+      "source": "ἔπιεν",
+      "target": "trunke",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.10",
@@ -1139,7 +1140,7 @@
         "TOK-SBLGNT-ACT-009-010-001"
       ],
       "source": "Ἦν",
-      "target": "hät s … gää",
+      "target": "hät s … ghaa",
       "kind": "lexical"
     },
     {
@@ -1148,8 +1149,9 @@
         "TOK-SBLGNT-ACT-009-010-002"
       ],
       "source": "δέ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.10",
@@ -1177,7 +1179,7 @@
         "TOK-SBLGNT-ACT-009-010-007"
       ],
       "source": "ὀνόματι",
-      "target": "wo … gheisse hät",
+      "target": "gheisse hät",
       "kind": "lexical"
     },
     {
@@ -1195,8 +1197,9 @@
         "TOK-SBLGNT-ACT-009-010-009"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als nöie Satz widergää"
     },
     {
       "reference": "ACT.9.10",
@@ -1210,30 +1213,30 @@
     {
       "reference": "ACT.9.10",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-010-011"
-      ],
-      "source": "πρὸς",
-      "target": "zuen",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.10",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-010-011",
         "TOK-SBLGNT-ACT-009-010-012"
       ],
-      "source": "αὐτὸν",
-      "target": "em",
+      "source": "πρὸς αὐτὸν",
+      "target": "zuen em",
+      "kind": "phrase"
+    },
+    {
+      "reference": "ACT.9.10",
+      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-010-013"
+      ],
+      "source": "ἐν",
+      "target": "i ere",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.10",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-010-013",
         "TOK-SBLGNT-ACT-009-010-014"
       ],
-      "source": "ἐν ὁράματι",
-      "target": "i ere Vision",
-      "kind": "phrase"
+      "source": "ὁράματι",
+      "target": "Vision",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.10",
@@ -1242,7 +1245,7 @@
         "TOK-SBLGNT-ACT-009-010-016"
       ],
       "source": "ὁ κύριος",
-      "target": "de Herr",
+      "target": "De Herr",
       "kind": "phrase"
     },
     {
@@ -1269,8 +1272,9 @@
         "TOK-SBLGNT-ACT-009-010-019"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "ACT.9.10",
@@ -1278,7 +1282,7 @@
         "TOK-SBLGNT-ACT-009-010-020"
       ],
       "source": "εἶπεν",
-      "target": "hät … gseit",
+      "target": "hät gantwortet",
       "kind": "lexical"
     },
     {
@@ -1287,7 +1291,7 @@
         "TOK-SBLGNT-ACT-009-010-021"
       ],
       "source": "Ἰδοὺ",
-      "target": "Da",
+      "target": "Da bin",
       "kind": "lexical"
     },
     {
@@ -1296,7 +1300,7 @@
         "TOK-SBLGNT-ACT-009-010-022"
       ],
       "source": "ἐγώ",
-      "target": "bin ich",
+      "target": "ich",
       "kind": "lexical"
     },
     {
@@ -1315,7 +1319,7 @@
         "TOK-SBLGNT-ACT-009-011-003"
       ],
       "source": "ὁ κύριος",
-      "target": "de Herr",
+      "target": "De Herr",
       "kind": "phrase"
     },
     {
@@ -1324,26 +1328,19 @@
         "TOK-SBLGNT-ACT-009-011-002"
       ],
       "source": "δὲ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "ACT.9.11",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-011-004"
-      ],
-      "source": "πρὸς",
-      "target": "zuen",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.11",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-011-004",
         "TOK-SBLGNT-ACT-009-011-005"
       ],
-      "source": "αὐτόν",
-      "target": "em",
-      "kind": "lexical"
+      "source": "πρὸς αὐτόν",
+      "target": "zuen em",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.11",
@@ -1360,7 +1357,7 @@
         "TOK-SBLGNT-ACT-009-011-007"
       ],
       "source": "πορεύθητι",
-      "target": "und gang",
+      "target": "gang",
       "kind": "lexical"
     },
     {
@@ -1376,20 +1373,28 @@
       "reference": "ACT.9.11",
       "source_tokens": [
         "TOK-SBLGNT-ACT-009-011-009",
-        "TOK-SBLGNT-ACT-009-011-011",
-        "TOK-SBLGNT-ACT-009-011-012"
+        "TOK-SBLGNT-ACT-009-011-010"
       ],
-      "source": "τὴν τὴν καλουμένην",
-      "target": "di sogenannt",
+      "source": "τὴν ῥύμην",
+      "target": "d Strass",
       "kind": "phrase"
     },
     {
       "reference": "ACT.9.11",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-011-010"
+        "TOK-SBLGNT-ACT-009-011-011"
       ],
-      "source": "ῥύμην",
-      "target": "Strass",
+      "source": "τὴν",
+      "target": "wo",
+      "kind": "lexical"
+    },
+    {
+      "reference": "ACT.9.11",
+      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-011-012"
+      ],
+      "source": "καλουμένην",
+      "target": "heisst",
       "kind": "lexical"
     },
     {
@@ -1398,7 +1403,7 @@
         "TOK-SBLGNT-ACT-009-011-013"
       ],
       "source": "Εὐθεῖαν",
-      "target": "Gradi",
+      "target": "Gradi Strass",
       "kind": "lexical"
     },
     {
@@ -1407,7 +1412,7 @@
         "TOK-SBLGNT-ACT-009-011-014"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -1422,12 +1427,20 @@
     {
       "reference": "ACT.9.11",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-011-016",
+        "TOK-SBLGNT-ACT-009-011-016"
+      ],
+      "source": "ἐν",
+      "target": "im",
+      "kind": "lexical"
+    },
+    {
+      "reference": "ACT.9.11",
+      "source_tokens": [
         "TOK-SBLGNT-ACT-009-011-017"
       ],
-      "source": "ἐν οἰκίᾳ",
-      "target": "im Huus",
-      "kind": "phrase"
+      "source": "οἰκίᾳ",
+      "target": "Huus",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.11",
@@ -1453,7 +1466,7 @@
         "TOK-SBLGNT-ACT-009-011-020"
       ],
       "source": "ὀνόματι",
-      "target": "wo … heisst",
+      "target": "heisst",
       "kind": "lexical"
     },
     {
@@ -1480,8 +1493,9 @@
         "TOK-SBLGNT-ACT-009-011-023"
       ],
       "source": "γὰρ",
-      "target": "nämli",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "d Begründig ghört me au ohni Bindewort"
     },
     {
       "reference": "ACT.9.11",
@@ -1489,7 +1503,7 @@
         "TOK-SBLGNT-ACT-009-011-024"
       ],
       "source": "προσεύχεται",
-      "target": "er bättet",
+      "target": "er isch am Bätte",
       "kind": "lexical"
     },
     {
@@ -1522,12 +1536,20 @@
     {
       "reference": "ACT.9.12",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-012-004",
+        "TOK-SBLGNT-ACT-009-012-004"
+      ],
+      "source": "ἐν",
+      "target": "i ere",
+      "kind": "lexical"
+    },
+    {
+      "reference": "ACT.9.12",
+      "source_tokens": [
         "TOK-SBLGNT-ACT-009-012-005"
       ],
-      "source": "ἐν ὁράματι",
-      "target": "i ere Vision",
-      "kind": "phrase"
+      "source": "ὁράματι",
+      "target": "Vision",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.12",
@@ -1544,7 +1566,7 @@
         "TOK-SBLGNT-ACT-009-012-007"
       ],
       "source": "ὀνόματι",
-      "target": "wo … heisst",
+      "target": "heisst",
       "kind": "lexical"
     },
     {
@@ -1553,7 +1575,7 @@
         "TOK-SBLGNT-ACT-009-012-008"
       ],
       "source": "εἰσελθόντα",
-      "target": "Dä chunnt ine",
+      "target": "Dä isch ine choo",
       "kind": "lexical"
     },
     {
@@ -1571,7 +1593,7 @@
         "TOK-SBLGNT-ACT-009-012-010"
       ],
       "source": "ἐπιθέντα",
-      "target": "leit … uuf",
+      "target": "hät … ufgleit",
       "kind": "lexical"
     },
     {
@@ -1580,7 +1602,7 @@
         "TOK-SBLGNT-ACT-009-012-011"
       ],
       "source": "αὐτῷ",
-      "target": "ihm",
+      "target": "em",
       "kind": "lexical"
     },
     {
@@ -1607,7 +1629,7 @@
         "TOK-SBLGNT-ACT-009-012-014"
       ],
       "source": "ἀναβλέψῃ",
-      "target": "wider gseht",
+      "target": "wider cha gseh",
       "kind": "lexical"
     },
     {
@@ -1616,7 +1638,7 @@
         "TOK-SBLGNT-ACT-009-013-001"
       ],
       "source": "ἀπεκρίθη",
-      "target": "hät … gantwortet",
+      "target": "hät gantwortet",
       "kind": "lexical"
     },
     {
@@ -1625,8 +1647,9 @@
         "TOK-SBLGNT-ACT-009-013-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.13",
@@ -1670,36 +1693,20 @@
         "TOK-SBLGNT-ACT-009-013-007"
       ],
       "source": "πολλῶν",
-      "target": "vilne",
+      "target": "vile Lüüt",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.13",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-013-008"
-      ],
-      "source": "περὶ",
-      "target": "über",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.13",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-013-008",
         "TOK-SBLGNT-ACT-009-013-009",
+        "TOK-SBLGNT-ACT-009-013-010",
         "TOK-SBLGNT-ACT-009-013-011"
       ],
-      "source": "τοῦ τούτου",
-      "target": "dä",
+      "source": "περὶ τοῦ ἀνδρὸς τούτου",
+      "target": "dä Maa",
       "kind": "phrase"
-    },
-    {
-      "reference": "ACT.9.13",
-      "source_tokens": [
-        "TOK-SBLGNT-ACT-009-013-010"
-      ],
-      "source": "ἀνδρὸς",
-      "target": "Maa",
-      "kind": "lexical"
     },
     {
       "reference": "ACT.9.13",
@@ -1744,26 +1751,18 @@
         "TOK-SBLGNT-ACT-009-013-017"
       ],
       "source": "ἐποίησεν",
-      "target": "er … aataa hät",
+      "target": "aataa hät",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.13",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-013-018"
-      ],
-      "source": "ἐν",
-      "target": "z",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.13",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-013-018",
         "TOK-SBLGNT-ACT-009-013-019"
       ],
-      "source": "Ἰερουσαλήμ",
-      "target": "Jerusalem",
-      "kind": "lexical"
+      "source": "ἐν Ἰερουσαλήμ",
+      "target": "z Jerusalem",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.14",
@@ -1789,7 +1788,7 @@
         "TOK-SBLGNT-ACT-009-014-003"
       ],
       "source": "ἔχει",
-      "target": "hät er",
+      "target": "er hät",
       "kind": "lexical"
     },
     {
@@ -1798,27 +1797,27 @@
         "TOK-SBLGNT-ACT-009-014-004"
       ],
       "source": "ἐξουσίαν",
-      "target": "Vollmacht",
+      "target": "d Vollmacht",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.14",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-014-005"
+        "TOK-SBLGNT-ACT-009-014-005",
+        "TOK-SBLGNT-ACT-009-014-006"
       ],
-      "source": "παρὰ",
-      "target": "vo",
-      "kind": "lexical"
+      "source": "παρὰ τῶν",
+      "target": "vo de",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.14",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-014-006",
         "TOK-SBLGNT-ACT-009-014-007"
       ],
-      "source": "τῶν ἀρχιερέων",
-      "target": "de Hoheprieschter",
-      "kind": "phrase"
+      "source": "ἀρχιερέων",
+      "target": "Hoheprieschter",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.14",
@@ -1890,26 +1889,18 @@
         "TOK-SBLGNT-ACT-009-015-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.15",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-015-003"
-      ],
-      "source": "πρὸς",
-      "target": "zuen",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.15",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-015-003",
         "TOK-SBLGNT-ACT-009-015-004"
       ],
-      "source": "αὐτὸν",
-      "target": "em",
-      "kind": "lexical"
+      "source": "πρὸς αὐτὸν",
+      "target": "zuen em",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.15",
@@ -1918,7 +1909,7 @@
         "TOK-SBLGNT-ACT-009-015-006"
       ],
       "source": "ὁ κύριος",
-      "target": "De Herr",
+      "target": "de Herr",
       "kind": "phrase"
     },
     {
@@ -1936,8 +1927,9 @@
         "TOK-SBLGNT-ACT-009-015-008"
       ],
       "source": "ὅτι",
-      "target": "Dänn",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "d Begründig ghört me au ohni Bindewort"
     },
     {
       "reference": "ACT.9.15",
@@ -1945,7 +1937,7 @@
         "TOK-SBLGNT-ACT-009-015-009"
       ],
       "source": "σκεῦος",
-      "target": "Wärchzüüg",
+      "target": "es Werkzüüg",
       "kind": "lexical"
     },
     {
@@ -1954,7 +1946,7 @@
         "TOK-SBLGNT-ACT-009-015-010"
       ],
       "source": "ἐκλογῆς",
-      "target": "es userwählts",
+      "target": "usgwählt han",
       "kind": "lexical"
     },
     {
@@ -1972,7 +1964,7 @@
         "TOK-SBLGNT-ACT-009-015-012"
       ],
       "source": "μοι",
-      "target": "mir",
+      "target": "wo ich mir",
       "kind": "lexical"
     },
     {
@@ -1981,7 +1973,7 @@
         "TOK-SBLGNT-ACT-009-015-013"
       ],
       "source": "οὗτος",
-      "target": "dä",
+      "target": "Dä",
       "kind": "lexical"
     },
     {
@@ -2055,7 +2047,7 @@
         "TOK-SBLGNT-ACT-009-015-023"
       ],
       "source": "βασιλέων",
-      "target": "Chönig",
+      "target": "Chönige",
       "kind": "lexical"
     },
     {
@@ -2064,7 +2056,7 @@
         "TOK-SBLGNT-ACT-009-015-024"
       ],
       "source": "υἱῶν",
-      "target": "d Söhn",
+      "target": "vor d Söhn",
       "kind": "lexical"
     },
     {
@@ -2091,7 +2083,7 @@
         "TOK-SBLGNT-ACT-009-016-001"
       ],
       "source": "ἐγὼ",
-      "target": "Ich",
+      "target": "Ich sälber",
       "kind": "lexical"
     },
     {
@@ -2100,8 +2092,9 @@
         "TOK-SBLGNT-ACT-009-016-002"
       ],
       "source": "γὰρ",
-      "target": "nämli",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "d Begründig ghört me au ohni Bindewort"
     },
     {
       "reference": "ACT.9.16",
@@ -2109,7 +2102,7 @@
         "TOK-SBLGNT-ACT-009-016-003"
       ],
       "source": "ὑποδείξω",
-      "target": "zeige",
+      "target": "wird … zeige",
       "kind": "lexical"
     },
     {
@@ -2191,7 +2184,7 @@
         "TOK-SBLGNT-ACT-009-017-001"
       ],
       "source": "ἀπῆλθεν",
-      "target": "isch … gange",
+      "target": "isch … losgange",
       "kind": "lexical"
     },
     {
@@ -2227,19 +2220,27 @@
         "TOK-SBLGNT-ACT-009-017-005"
       ],
       "source": "εἰσῆλθεν",
-      "target": "isch … ine gange",
+      "target": "ine choo",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.17",
       "source_tokens": [
         "TOK-SBLGNT-ACT-009-017-006",
-        "TOK-SBLGNT-ACT-009-017-007",
+        "TOK-SBLGNT-ACT-009-017-007"
+      ],
+      "source": "εἰς τὴν",
+      "target": "is",
+      "kind": "phrase"
+    },
+    {
+      "reference": "ACT.9.17",
+      "source_tokens": [
         "TOK-SBLGNT-ACT-009-017-008"
       ],
-      "source": "εἰς τὴν οἰκίαν",
-      "target": "is Huus",
-      "kind": "phrase"
+      "source": "οἰκίαν",
+      "target": "Huus",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.17",
@@ -2247,7 +2248,7 @@
         "TOK-SBLGNT-ACT-009-017-009"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "und",
       "kind": "lexical"
     },
     {
@@ -2256,7 +2257,7 @@
         "TOK-SBLGNT-ACT-009-017-010"
       ],
       "source": "ἐπιθεὶς",
-      "target": "er hät … ufgleit",
+      "target": "Er hät … ufgleit",
       "kind": "lexical"
     },
     {
@@ -2266,7 +2267,7 @@
         "TOK-SBLGNT-ACT-009-017-012"
       ],
       "source": "ἐπʼ αὐτὸν",
-      "target": "ihm",
+      "target": "em Saulus",
       "kind": "phrase"
     },
     {
@@ -2285,7 +2286,7 @@
         "TOK-SBLGNT-ACT-009-017-015"
       ],
       "source": "εἶπεν",
-      "target": "und hät gseit",
+      "target": "gseit",
       "kind": "lexical"
     },
     {
@@ -2388,7 +2389,7 @@
         "TOK-SBLGNT-ACT-009-017-030"
       ],
       "source": "ᾗ ἤρχου",
-      "target": "da ane",
+      "target": "da häre",
       "kind": "phrase"
     },
     {
@@ -2406,7 +2407,7 @@
         "TOK-SBLGNT-ACT-009-017-032"
       ],
       "source": "ἀναβλέψῃς",
-      "target": "wider gseh",
+      "target": "wider chöne gseh",
       "kind": "lexical"
     },
     {
@@ -2430,12 +2431,20 @@
     {
       "reference": "ACT.9.17",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-017-035",
+        "TOK-SBLGNT-ACT-009-017-035"
+      ],
+      "source": "πνεύματος",
+      "target": "Geischt",
+      "kind": "lexical"
+    },
+    {
+      "reference": "ACT.9.17",
+      "source_tokens": [
         "TOK-SBLGNT-ACT-009-017-036"
       ],
-      "source": "πνεύματος ἁγίου",
-      "target": "mit Heiligem Geischt",
-      "kind": "phrase"
+      "source": "ἁγίου",
+      "target": "mit Heiligem",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.18",
@@ -2443,8 +2452,9 @@
         "TOK-SBLGNT-ACT-009-018-001"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.18",
@@ -2452,7 +2462,7 @@
         "TOK-SBLGNT-ACT-009-018-002"
       ],
       "source": "εὐθέως",
-      "target": "sofort",
+      "target": "Sofort",
       "kind": "lexical"
     },
     {
@@ -2461,7 +2471,7 @@
         "TOK-SBLGNT-ACT-009-018-003"
       ],
       "source": "ἀπέπεσαν",
-      "target": "isch öppis … abgfalle",
+      "target": "isch … abgfalle",
       "kind": "lexical"
     },
     {
@@ -2516,7 +2526,7 @@
         "TOK-SBLGNT-ACT-009-018-010"
       ],
       "source": "ἀνέβλεψέν",
-      "target": "er hät wider gseh",
+      "target": "er hät wider chöne gseh",
       "kind": "lexical"
     },
     {
@@ -2534,7 +2544,7 @@
         "TOK-SBLGNT-ACT-009-018-012"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "und",
       "kind": "lexical"
     },
     {
@@ -2543,7 +2553,7 @@
         "TOK-SBLGNT-ACT-009-018-013"
       ],
       "source": "ἀναστὰς",
-      "target": "er isch ufgstande",
+      "target": "Er isch ufgstande",
       "kind": "lexical"
     },
     {
@@ -2552,7 +2562,7 @@
         "TOK-SBLGNT-ACT-009-018-014"
       ],
       "source": "ἐβαπτίσθη",
-      "target": "und isch tauft worde",
+      "target": "isch tauft worde",
       "kind": "lexical"
     },
     {
@@ -2561,26 +2571,18 @@
         "TOK-SBLGNT-ACT-009-019-001"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Dänn",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.19",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-019-002"
-      ],
-      "source": "λαβὼν",
-      "target": "er hät … gässe",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.19",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-019-002",
         "TOK-SBLGNT-ACT-009-019-003"
       ],
-      "source": "τροφὴν",
-      "target": "öppis",
-      "kind": "lexical"
+      "source": "λαβὼν τροφὴν",
+      "target": "hät er öppis gässe",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.19",
@@ -2588,7 +2590,7 @@
         "TOK-SBLGNT-ACT-009-019-004"
       ],
       "source": "ἐνίσχυσεν",
-      "target": "und isch wider zu Chräft choo",
+      "target": "isch wider zu Chräfte choo",
       "kind": "lexical"
     },
     {
@@ -2606,8 +2608,9 @@
         "TOK-SBLGNT-ACT-009-019-006"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
     },
     {
       "reference": "ACT.9.19",
@@ -2631,30 +2634,30 @@
     {
       "reference": "ACT.9.19",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-019-009"
-      ],
-      "source": "ἐν",
-      "target": "z",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.19",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-019-009",
         "TOK-SBLGNT-ACT-009-019-010"
       ],
-      "source": "Δαμασκῷ",
-      "target": "Damaskus",
+      "source": "ἐν Δαμασκῷ",
+      "target": "z Damaskus",
+      "kind": "phrase"
+    },
+    {
+      "reference": "ACT.9.19",
+      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-019-012"
+      ],
+      "source": "ἡμέρας",
+      "target": "Täg",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.19",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-019-012",
         "TOK-SBLGNT-ACT-009-019-013"
       ],
-      "source": "ἡμέρας τινὰς",
-      "target": "es paar Täg",
-      "kind": "phrase"
+      "source": "τινὰς",
+      "target": "es paar",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.20",
@@ -2662,8 +2665,9 @@
         "TOK-SBLGNT-ACT-009-020-001"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.20",
@@ -2671,7 +2675,7 @@
         "TOK-SBLGNT-ACT-009-020-002"
       ],
       "source": "εὐθέως",
-      "target": "sofort",
+      "target": "Sofort",
       "kind": "lexical"
     },
     {
@@ -2706,9 +2710,10 @@
       "reference": "ACT.9.20",
       "source_tokens": [
         "TOK-SBLGNT-ACT-009-020-007",
-        "TOK-SBLGNT-ACT-009-020-008"
+        "TOK-SBLGNT-ACT-009-020-008",
+        "TOK-SBLGNT-ACT-009-020-010"
       ],
-      "source": "τὸν Ἰησοῦν",
+      "source": "τὸν Ἰησοῦν οὗτός",
       "target": "Jesus",
       "kind": "phrase"
     },
@@ -2719,15 +2724,6 @@
       ],
       "source": "ὅτι",
       "target": "dass",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.20",
-      "source_tokens": [
-        "TOK-SBLGNT-ACT-009-020-010"
-      ],
-      "source": "οὗτός",
-      "target": "dä",
       "kind": "lexical"
     },
     {
@@ -2765,7 +2761,7 @@
         "TOK-SBLGNT-ACT-009-021-001"
       ],
       "source": "ἐξίσταντο",
-      "target": "sind … usser sich gsii",
+      "target": "sind usser sich gsii",
       "kind": "lexical"
     },
     {
@@ -2774,8 +2770,9 @@
         "TOK-SBLGNT-ACT-009-021-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.21",
@@ -2801,7 +2798,7 @@
         "TOK-SBLGNT-ACT-009-021-005"
       ],
       "source": "ἀκούοντες",
-      "target": "s ghört händ",
+      "target": "das ghört händ",
       "kind": "lexical"
     },
     {
@@ -2864,26 +2861,18 @@
         "TOK-SBLGNT-ACT-009-021-012"
       ],
       "source": "πορθήσας",
-      "target": "die hät wele vernichte",
+      "target": "hät wele vernichte",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.21",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-021-013"
-      ],
-      "source": "ἐν",
-      "target": "z",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.21",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-021-013",
         "TOK-SBLGNT-ACT-009-021-014"
       ],
-      "source": "Ἰερουσαλὴμ",
-      "target": "Jerusalem",
-      "kind": "lexical"
+      "source": "ἐν Ἰερουσαλὴμ",
+      "target": "z Jerusalem",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.21",
@@ -2891,7 +2880,7 @@
         "TOK-SBLGNT-ACT-009-021-015"
       ],
       "source": "τοὺς",
-      "target": "wo",
+      "target": "die … wo",
       "kind": "lexical"
     },
     {
@@ -2937,7 +2926,7 @@
         "TOK-SBLGNT-ACT-009-021-021"
       ],
       "source": "ὧδε",
-      "target": "da ane",
+      "target": "da häre",
       "kind": "lexical"
     },
     {
@@ -2947,7 +2936,7 @@
         "TOK-SBLGNT-ACT-009-021-023"
       ],
       "source": "εἰς τοῦτο",
-      "target": "extra",
+      "target": "extra defür",
       "kind": "phrase"
     },
     {
@@ -2998,21 +2987,21 @@
     {
       "reference": "ACT.9.21",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-021-029"
+        "TOK-SBLGNT-ACT-009-021-029",
+        "TOK-SBLGNT-ACT-009-021-030"
       ],
-      "source": "ἐπὶ",
-      "target": "zu",
-      "kind": "lexical"
+      "source": "ἐπὶ τοὺς",
+      "target": "zu de",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.21",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-021-030",
         "TOK-SBLGNT-ACT-009-021-031"
       ],
-      "source": "τοὺς ἀρχιερεῖς",
-      "target": "de Hoheprieschter",
-      "kind": "phrase"
+      "source": "ἀρχιερεῖς",
+      "target": "Hoheprieschter",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.22",
@@ -3020,7 +3009,7 @@
         "TOK-SBLGNT-ACT-009-022-001"
       ],
       "source": "Σαῦλος",
-      "target": "De Saulus",
+      "target": "de Saulus",
       "kind": "lexical"
     },
     {
@@ -3029,7 +3018,7 @@
         "TOK-SBLGNT-ACT-009-022-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -3065,7 +3054,7 @@
         "TOK-SBLGNT-ACT-009-022-006"
       ],
       "source": "συνέχυννεν",
-      "target": "hät … durenand bracht",
+      "target": "hät … ganz durenand bracht",
       "kind": "lexical"
     },
     {
@@ -3099,20 +3088,12 @@
     {
       "reference": "ACT.9.22",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-022-011"
-      ],
-      "source": "ἐν",
-      "target": "z",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.22",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-022-011",
         "TOK-SBLGNT-ACT-009-022-012"
       ],
-      "source": "Δαμασκῷ",
-      "target": "Damaskus",
-      "kind": "lexical"
+      "source": "ἐν Δαμασκῷ",
+      "target": "z Damaskus",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.22",
@@ -3120,7 +3101,7 @@
         "TOK-SBLGNT-ACT-009-022-013"
       ],
       "source": "συμβιβάζων",
-      "target": "er hät bewise",
+      "target": "Er hät bewise",
       "kind": "lexical"
     },
     {
@@ -3138,7 +3119,7 @@
         "TOK-SBLGNT-ACT-009-022-015"
       ],
       "source": "οὗτός",
-      "target": "dä",
+      "target": "Jesus",
       "kind": "lexical"
     },
     {
@@ -3175,8 +3156,9 @@
         "TOK-SBLGNT-ACT-009-023-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.23",
@@ -3257,7 +3239,7 @@
         "TOK-SBLGNT-ACT-009-024-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -3267,7 +3249,7 @@
         "TOK-SBLGNT-ACT-009-024-004"
       ],
       "source": "τῷ Σαύλῳ",
-      "target": "De Saulus",
+      "target": "de Saulus",
       "kind": "phrase"
     },
     {
@@ -3301,12 +3283,21 @@
     {
       "reference": "ACT.9.24",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-024-009",
+        "TOK-SBLGNT-ACT-009-024-009"
+      ],
+      "source": "δὲ",
+      "target": null,
+      "kind": "untranslated",
+      "note": "füert nur wiiter"
+    },
+    {
+      "reference": "ACT.9.24",
+      "source_tokens": [
         "TOK-SBLGNT-ACT-009-024-010"
       ],
-      "source": "δὲ καὶ",
+      "source": "καὶ",
       "target": "sogar",
-      "kind": "phrase"
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.24",
@@ -3379,7 +3370,7 @@
         "TOK-SBLGNT-ACT-009-025-001"
       ],
       "source": "λαβόντες",
-      "target": "händ en … gnoo",
+      "target": "händ … gholt",
       "kind": "lexical"
     },
     {
@@ -3441,11 +3432,12 @@
     {
       "reference": "ACT.9.25",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-025-010"
+        "TOK-SBLGNT-ACT-009-025-010",
+        "TOK-SBLGNT-ACT-009-025-012"
       ],
-      "source": "καθῆκαν",
-      "target": "und händ",
-      "kind": "lexical"
+      "source": "καθῆκαν χαλάσαντες",
+      "target": "abeglaa",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.25",
@@ -3459,21 +3451,20 @@
     {
       "reference": "ACT.9.25",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-025-012"
+        "TOK-SBLGNT-ACT-009-025-013"
       ],
-      "source": "χαλάσαντες",
-      "target": "abeglaa",
+      "source": "ἐν",
+      "target": "imene",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.25",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-025-013",
         "TOK-SBLGNT-ACT-009-025-014"
       ],
-      "source": "ἐν σπυρίδι",
-      "target": "imene Chorb",
-      "kind": "phrase"
+      "source": "σπυρίδι",
+      "target": "Chorb",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.26",
@@ -3481,7 +3472,7 @@
         "TOK-SBLGNT-ACT-009-026-001"
       ],
       "source": "Παραγενόμενος",
-      "target": "Won er … choo isch",
+      "target": "choo isch",
       "kind": "lexical"
     },
     {
@@ -3490,26 +3481,19 @@
         "TOK-SBLGNT-ACT-009-026-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.26",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-026-003"
-      ],
-      "source": "εἰς",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.26",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-026-003",
         "TOK-SBLGNT-ACT-009-026-004"
       ],
-      "source": "Ἰερουσαλὴμ",
-      "target": "Jerusalem",
-      "kind": "lexical"
+      "source": "εἰς Ἰερουσαλὴμ",
+      "target": "uf Jerusalem",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.26",
@@ -3590,7 +3574,7 @@
         "TOK-SBLGNT-ACT-009-026-014"
       ],
       "source": "πιστεύοντες",
-      "target": "wil si … glaubt händ",
+      "target": "glaubt händ",
       "kind": "lexical"
     },
     {
@@ -3599,7 +3583,7 @@
         "TOK-SBLGNT-ACT-009-026-015"
       ],
       "source": "ὅτι",
-      "target": "dass",
+      "target": "dass er",
       "kind": "lexical"
     },
     {
@@ -3608,7 +3592,7 @@
         "TOK-SBLGNT-ACT-009-026-016"
       ],
       "source": "ἐστὶν",
-      "target": "er … isch",
+      "target": "isch",
       "kind": "lexical"
     },
     {
@@ -3626,7 +3610,7 @@
         "TOK-SBLGNT-ACT-009-027-001"
       ],
       "source": "Βαρναβᾶς",
-      "target": "De Barnabas",
+      "target": "de Barnabas",
       "kind": "lexical"
     },
     {
@@ -3635,7 +3619,7 @@
         "TOK-SBLGNT-ACT-009-027-002"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -3644,7 +3628,7 @@
         "TOK-SBLGNT-ACT-009-027-003"
       ],
       "source": "ἐπιλαβόμενος",
-      "target": "hät sich … kümmeret",
+      "target": "hät … mitgnoo",
       "kind": "lexical"
     },
     {
@@ -3653,7 +3637,7 @@
         "TOK-SBLGNT-ACT-009-027-004"
       ],
       "source": "αὐτὸν",
-      "target": "um ihn",
+      "target": "en",
       "kind": "lexical"
     },
     {
@@ -3662,27 +3646,27 @@
         "TOK-SBLGNT-ACT-009-027-005"
       ],
       "source": "ἤγαγεν",
-      "target": "und hät en … gfüert",
+      "target": "bracht",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.27",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-027-006"
+        "TOK-SBLGNT-ACT-009-027-006",
+        "TOK-SBLGNT-ACT-009-027-007"
       ],
-      "source": "πρὸς",
-      "target": "zu",
-      "kind": "lexical"
+      "source": "πρὸς τοὺς",
+      "target": "zu de",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.27",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-027-007",
         "TOK-SBLGNT-ACT-009-027-008"
       ],
-      "source": "τοὺς ἀποστόλους",
-      "target": "de Apostel",
-      "kind": "phrase"
+      "source": "ἀποστόλους",
+      "target": "Apostel",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.27",
@@ -3690,8 +3674,9 @@
         "TOK-SBLGNT-ACT-009-027-009"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "als nöie Satz widergää"
     },
     {
       "reference": "ACT.9.27",
@@ -3699,7 +3684,7 @@
         "TOK-SBLGNT-ACT-009-027-010"
       ],
       "source": "διηγήσατο",
-      "target": "er hät … verzellt",
+      "target": "Er hät … verzellt",
       "kind": "lexical"
     },
     {
@@ -3728,7 +3713,7 @@
         "TOK-SBLGNT-ACT-009-027-015"
       ],
       "source": "ἐν τῇ ὁδῷ",
-      "target": "uf em Wäg",
+      "target": "underwägs",
       "kind": "phrase"
     },
     {
@@ -3765,7 +3750,7 @@
         "TOK-SBLGNT-ACT-009-027-020"
       ],
       "source": "ὅτι",
-      "target": "dass",
+      "target": "dass dä",
       "kind": "lexical"
     },
     {
@@ -3774,7 +3759,7 @@
         "TOK-SBLGNT-ACT-009-027-021"
       ],
       "source": "ἐλάλησεν",
-      "target": "dä … gredt hät",
+      "target": "gredt hät",
       "kind": "lexical"
     },
     {
@@ -3792,7 +3777,7 @@
         "TOK-SBLGNT-ACT-009-027-023"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -3801,26 +3786,18 @@
         "TOK-SBLGNT-ACT-009-027-024"
       ],
       "source": "πῶς",
-      "target": "wien",
+      "target": "wie",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.27",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-027-025"
-      ],
-      "source": "ἐν",
-      "target": "z",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.27",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-027-025",
         "TOK-SBLGNT-ACT-009-027-026"
       ],
-      "source": "Δαμασκῷ",
-      "target": "Damaskus",
-      "kind": "lexical"
+      "source": "ἐν Δαμασκῷ",
+      "target": "z Damaskus",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.27",
@@ -3828,19 +3805,27 @@
         "TOK-SBLGNT-ACT-009-027-027"
       ],
       "source": "ἐπαρρησιάσατο",
-      "target": "er … frei und offe gredt hät",
+      "target": "frei und offe gredt hät",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.27",
       "source_tokens": [
         "TOK-SBLGNT-ACT-009-027-028",
-        "TOK-SBLGNT-ACT-009-027-029",
+        "TOK-SBLGNT-ACT-009-027-029"
+      ],
+      "source": "ἐν τῷ",
+      "target": "im",
+      "kind": "phrase"
+    },
+    {
+      "reference": "ACT.9.27",
+      "source_tokens": [
         "TOK-SBLGNT-ACT-009-027-030"
       ],
-      "source": "ἐν τῷ ὀνόματι",
-      "target": "im Name",
-      "kind": "phrase"
+      "source": "ὀνόματι",
+      "target": "Name",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.27",
@@ -3858,8 +3843,9 @@
         "TOK-SBLGNT-ACT-009-028-001"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.28",
@@ -3867,26 +3853,18 @@
         "TOK-SBLGNT-ACT-009-028-002"
       ],
       "source": "ἦν",
-      "target": "er isch",
+      "target": "De Saulus isch",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.28",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-028-003"
-      ],
-      "source": "μετʼ",
-      "target": "mit",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.28",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-028-003",
         "TOK-SBLGNT-ACT-009-028-004"
       ],
-      "source": "αὐτῶν",
-      "target": "ine",
-      "kind": "lexical"
+      "source": "μετʼ αὐτῶν",
+      "target": "mit ine",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.28",
@@ -3894,7 +3872,7 @@
         "TOK-SBLGNT-ACT-009-028-005"
       ],
       "source": "εἰσπορευόμενος",
-      "target": "ii … gange",
+      "target": "ii",
       "kind": "lexical"
     },
     {
@@ -3912,26 +3890,18 @@
         "TOK-SBLGNT-ACT-009-028-007"
       ],
       "source": "ἐκπορευόμενος",
-      "target": "uus",
+      "target": "uus gange",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.28",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-028-008"
-      ],
-      "source": "εἰς",
-      "target": "z",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.28",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-028-008",
         "TOK-SBLGNT-ACT-009-028-009"
       ],
-      "source": "Ἰερουσαλήμ",
-      "target": "Jerusalem",
-      "kind": "lexical"
+      "source": "εἰς Ἰερουσαλήμ",
+      "target": "z Jerusalem",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.28",
@@ -3939,7 +3909,7 @@
         "TOK-SBLGNT-ACT-009-028-010"
       ],
       "source": "παρρησιαζόμενος",
-      "target": "und hät … frei und offe gredt",
+      "target": "hät frei und offe … gredt",
       "kind": "lexical"
     },
     {
@@ -4010,21 +3980,21 @@
     {
       "reference": "ACT.9.29",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-029-005"
+        "TOK-SBLGNT-ACT-009-029-005",
+        "TOK-SBLGNT-ACT-009-029-006"
       ],
-      "source": "πρὸς",
-      "target": "mit",
-      "kind": "lexical"
+      "source": "πρὸς τοὺς",
+      "target": "mit de",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.29",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-029-006",
         "TOK-SBLGNT-ACT-009-029-007"
       ],
-      "source": "τοὺς Ἑλληνιστάς",
-      "target": "de Griechischsprachige",
-      "kind": "phrase"
+      "source": "Ἑλληνιστάς",
+      "target": "Griechischsprachige",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.29",
@@ -4032,7 +4002,7 @@
         "TOK-SBLGNT-ACT-009-029-008"
       ],
       "source": "οἱ",
-      "target": "Die",
+      "target": "die",
       "kind": "lexical"
     },
     {
@@ -4041,7 +4011,7 @@
         "TOK-SBLGNT-ACT-009-029-009"
       ],
       "source": "δὲ",
-      "target": "aber",
+      "target": "Aber",
       "kind": "lexical"
     },
     {
@@ -4050,7 +4020,7 @@
         "TOK-SBLGNT-ACT-009-029-010"
       ],
       "source": "ἐπεχείρουν",
-      "target": "händ … probiert",
+      "target": "händ probiert",
       "kind": "lexical"
     },
     {
@@ -4077,7 +4047,7 @@
         "TOK-SBLGNT-ACT-009-030-001"
       ],
       "source": "ἐπιγνόντες",
-      "target": "Wo … das … erfahre händ",
+      "target": "das erfahre händ",
       "kind": "lexical"
     },
     {
@@ -4086,8 +4056,9 @@
         "TOK-SBLGNT-ACT-009-030-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.30",
@@ -4105,7 +4076,7 @@
         "TOK-SBLGNT-ACT-009-030-005"
       ],
       "source": "κατήγαγον",
-      "target": "händ s … abebracht",
+      "target": "händ si … abebracht",
       "kind": "lexical"
     },
     {
@@ -4150,7 +4121,7 @@
         "TOK-SBLGNT-ACT-009-030-010"
       ],
       "source": "ἐξαπέστειλαν",
-      "target": "händ … vo deet … gschickt",
+      "target": "gschickt",
       "kind": "lexical"
     },
     {
@@ -4159,26 +4130,19 @@
         "TOK-SBLGNT-ACT-009-030-011"
       ],
       "source": "αὐτὸν",
-      "target": "en",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "s «en» langet eimal"
     },
     {
       "reference": "ACT.9.30",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-030-012"
-      ],
-      "source": "εἰς",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.30",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-030-012",
         "TOK-SBLGNT-ACT-009-030-013"
       ],
-      "source": "Ταρσόν",
-      "target": "Tarsus",
-      "kind": "lexical"
+      "source": "εἰς Ταρσόν",
+      "target": "uf Tarsus",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.31",
@@ -4198,7 +4162,7 @@
       "source": "μὲν",
       "target": null,
       "kind": "untranslated",
-      "note": "μέν ghört zu de Übergangsformle μὲν οὖν; nöd eigens widergää"
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.31",
@@ -4215,7 +4179,7 @@
         "TOK-SBLGNT-ACT-009-031-005"
       ],
       "source": "καθʼ",
-      "target": "i",
+      "target": "in",
       "kind": "lexical"
     },
     {
@@ -4240,11 +4204,12 @@
     {
       "reference": "ACT.9.31",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-031-009"
+        "TOK-SBLGNT-ACT-009-031-009",
+        "TOK-SBLGNT-ACT-009-031-011"
       ],
-      "source": "καὶ",
+      "source": "καὶ καὶ",
       "target": "und",
-      "kind": "lexical"
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.31",
@@ -4253,15 +4218,6 @@
       ],
       "source": "Γαλιλαίας",
       "target": "Galiläa",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.31",
-      "source_tokens": [
-        "TOK-SBLGNT-ACT-009-031-011"
-      ],
-      "source": "καὶ",
-      "target": "und",
       "kind": "lexical"
     },
     {
@@ -4325,7 +4281,7 @@
         "TOK-SBLGNT-ACT-009-031-019"
       ],
       "source": "τῷ φόβῳ",
-      "target": "i de Ehrfurcht",
+      "target": "in Ehrfurcht",
       "kind": "phrase"
     },
     {
@@ -4344,29 +4300,45 @@
         "TOK-SBLGNT-ACT-009-031-022"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Und",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.31",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-031-023",
+        "TOK-SBLGNT-ACT-009-031-023"
+      ],
+      "source": "τῇ",
+      "target": "dur de",
+      "kind": "lexical"
+    },
+    {
+      "reference": "ACT.9.31",
+      "source_tokens": [
         "TOK-SBLGNT-ACT-009-031-024"
       ],
-      "source": "τῇ παρακλήσει",
-      "target": "dur de Zuespruch",
-      "kind": "phrase"
+      "source": "παρακλήσει",
+      "target": "Zuespruch",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.31",
       "source_tokens": [
         "TOK-SBLGNT-ACT-009-031-025",
-        "TOK-SBLGNT-ACT-009-031-026",
+        "TOK-SBLGNT-ACT-009-031-026"
+      ],
+      "source": "τοῦ ἁγίου",
+      "target": "vom Heilige",
+      "kind": "phrase"
+    },
+    {
+      "reference": "ACT.9.31",
+      "source_tokens": [
         "TOK-SBLGNT-ACT-009-031-027"
       ],
-      "source": "τοῦ ἁγίου πνεύματος",
-      "target": "vom Heilige Geischt",
-      "kind": "phrase"
+      "source": "πνεύματος",
+      "target": "Geischt",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.31",
@@ -4374,7 +4346,7 @@
         "TOK-SBLGNT-ACT-009-031-028"
       ],
       "source": "ἐπληθύνετο",
-      "target": "isch si gwachse",
+      "target": "isch si immer grösser worde",
       "kind": "lexical"
     },
     {
@@ -4383,8 +4355,9 @@
         "TOK-SBLGNT-ACT-009-032-001"
       ],
       "source": "Ἐγένετο",
-      "target": "Es isch … gsii",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "Erzählformle"
     },
     {
       "reference": "ACT.9.32",
@@ -4392,8 +4365,9 @@
         "TOK-SBLGNT-ACT-009-032-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.32",
@@ -4401,7 +4375,7 @@
         "TOK-SBLGNT-ACT-009-032-003"
       ],
       "source": "Πέτρον",
-      "target": "de Petrus",
+      "target": "De Petrus",
       "kind": "lexical"
     },
     {
@@ -4410,7 +4384,7 @@
         "TOK-SBLGNT-ACT-009-032-004"
       ],
       "source": "διερχόμενον",
-      "target": "wo … umezoge isch",
+      "target": "isch … umezoge",
       "kind": "lexical"
     },
     {
@@ -4444,21 +4418,21 @@
     {
       "reference": "ACT.9.32",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-032-009"
+        "TOK-SBLGNT-ACT-009-032-009",
+        "TOK-SBLGNT-ACT-009-032-010"
       ],
-      "source": "πρὸς",
-      "target": "zu",
-      "kind": "lexical"
+      "source": "πρὸς τοὺς",
+      "target": "zu de",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.32",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-032-010",
         "TOK-SBLGNT-ACT-009-032-011"
       ],
-      "source": "τοὺς ἁγίους",
-      "target": "de Heilige",
-      "kind": "phrase"
+      "source": "ἁγίους",
+      "target": "Heilige",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.32",
@@ -4502,8 +4476,9 @@
         "TOK-SBLGNT-ACT-009-033-002"
       ],
       "source": "δὲ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.33",
@@ -4511,7 +4486,7 @@
         "TOK-SBLGNT-ACT-009-033-003"
       ],
       "source": "ἐκεῖ",
-      "target": "deet",
+      "target": "Deet",
       "kind": "lexical"
     },
     {
@@ -4530,7 +4505,7 @@
         "TOK-SBLGNT-ACT-009-033-006"
       ],
       "source": "ὀνόματι",
-      "target": "wo … gheisse hät",
+      "target": "gheisse hät",
       "kind": "lexical"
     },
     {
@@ -4575,26 +4550,18 @@
         "TOK-SBLGNT-ACT-009-033-011"
       ],
       "source": "κατακείμενον",
-      "target": "Dä isch … gläge",
+      "target": "gläge",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.33",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-033-012"
-      ],
-      "source": "ἐπὶ",
-      "target": "uf",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.33",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-033-012",
         "TOK-SBLGNT-ACT-009-033-013"
       ],
-      "source": "κραβάττου",
-      "target": "ere Matte",
-      "kind": "lexical"
+      "source": "ἐπὶ κραβάττου",
+      "target": "uf ere Matte",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.33",
@@ -4602,7 +4569,7 @@
         "TOK-SBLGNT-ACT-009-033-014"
       ],
       "source": "ὃς",
-      "target": "er",
+      "target": "Er",
       "kind": "lexical"
     },
     {
@@ -4629,8 +4596,9 @@
         "TOK-SBLGNT-ACT-009-034-001"
       ],
       "source": "καὶ",
-      "target": "Und",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.34",
@@ -4657,7 +4625,7 @@
         "TOK-SBLGNT-ACT-009-034-005"
       ],
       "source": "ὁ Πέτρος",
-      "target": "de Petrus",
+      "target": "De Petrus",
       "kind": "phrase"
     },
     {
@@ -4729,7 +4697,7 @@
         "TOK-SBLGNT-ACT-009-034-013"
       ],
       "source": "στρῶσον",
-      "target": "mach … s Bett",
+      "target": "mach dis Bett",
       "kind": "lexical"
     },
     {
@@ -4738,7 +4706,7 @@
         "TOK-SBLGNT-ACT-009-034-014"
       ],
       "source": "σεαυτῷ",
-      "target": "dir sälber",
+      "target": "sälber",
       "kind": "lexical"
     },
     {
@@ -4801,7 +4769,7 @@
         "TOK-SBLGNT-ACT-009-035-004"
       ],
       "source": "πάντες",
-      "target": "alli",
+      "target": "Alli",
       "kind": "lexical"
     },
     {
@@ -4856,7 +4824,7 @@
         "TOK-SBLGNT-ACT-009-035-011"
       ],
       "source": "οἵτινες",
-      "target": "und si",
+      "target": "si",
       "kind": "lexical"
     },
     {
@@ -4895,8 +4863,9 @@
         "TOK-SBLGNT-ACT-009-036-003"
       ],
       "source": "δέ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.36",
@@ -4914,7 +4883,7 @@
         "TOK-SBLGNT-ACT-009-036-005"
       ],
       "source": "ἦν",
-      "target": "hät s … gää",
+      "target": "hät s … ghaa",
       "kind": "lexical"
     },
     {
@@ -4923,7 +4892,7 @@
         "TOK-SBLGNT-ACT-009-036-007"
       ],
       "source": "ὀνόματι",
-      "target": "wo … gheisse hät",
+      "target": "gheisse hät",
       "kind": "lexical"
     },
     {
@@ -4950,7 +4919,7 @@
         "TOK-SBLGNT-ACT-009-036-010"
       ],
       "source": "διερμηνευομένη",
-      "target": "übersetzt",
+      "target": "Übersetzt",
       "kind": "lexical"
     },
     {
@@ -4986,7 +4955,7 @@
         "TOK-SBLGNT-ACT-009-036-014"
       ],
       "source": "ἦν",
-      "target": "isch … gsii",
+      "target": "hät",
       "kind": "lexical"
     },
     {
@@ -4995,26 +4964,18 @@
         "TOK-SBLGNT-ACT-009-036-015"
       ],
       "source": "πλήρης",
-      "target": "riich",
+      "target": "ganz vil",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.36",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-036-016"
-      ],
-      "source": "ἔργων",
-      "target": "Wärch",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.36",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-036-016",
         "TOK-SBLGNT-ACT-009-036-017"
       ],
-      "source": "ἀγαθῶν",
-      "target": "a guete",
-      "kind": "lexical"
+      "source": "ἔργων ἀγαθῶν",
+      "target": "Guets taa",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.36",
@@ -5031,26 +4992,18 @@
         "TOK-SBLGNT-ACT-009-036-019"
       ],
       "source": "ἐλεημοσυνῶν",
-      "target": "a Almose",
+      "target": "Almose",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.36",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-036-020"
-      ],
-      "source": "ὧν",
-      "target": "wo",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.36",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-036-020",
         "TOK-SBLGNT-ACT-009-036-021"
       ],
-      "source": "ἐποίει",
-      "target": "si gää hät",
-      "kind": "lexical"
+      "source": "ὧν ἐποίει",
+      "target": "gää",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.37",
@@ -5060,7 +5013,7 @@
       "source": "ἐγένετο",
       "target": null,
       "kind": "untranslated",
-      "note": "ἐγένετο «es isch gsii»: Erzählformle innerhalb vom Abschnitt; nöd eigens widergää"
+      "note": "Erzählformle"
     },
     {
       "reference": "ACT.9.37",
@@ -5068,8 +5021,9 @@
         "TOK-SBLGNT-ACT-009-037-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.37",
@@ -5097,7 +5051,7 @@
         "TOK-SBLGNT-ACT-009-037-007"
       ],
       "source": "ἀσθενήσασαν",
-      "target": "isch … chrank worde",
+      "target": "chrank worde",
       "kind": "lexical"
     },
     {
@@ -5106,7 +5060,7 @@
         "TOK-SBLGNT-ACT-009-037-008"
       ],
       "source": "αὐτὴν",
-      "target": "si",
+      "target": "isch si",
       "kind": "lexical"
     },
     {
@@ -5115,7 +5069,7 @@
         "TOK-SBLGNT-ACT-009-037-009"
       ],
       "source": "ἀποθανεῖν",
-      "target": "und gstorbe",
+      "target": "gstorbe",
       "kind": "lexical"
     },
     {
@@ -5124,7 +5078,7 @@
         "TOK-SBLGNT-ACT-009-037-010"
       ],
       "source": "λούσαντες",
-      "target": "hät me si gwäsche",
+      "target": "gwäsche",
       "kind": "lexical"
     },
     {
@@ -5142,7 +5096,7 @@
         "TOK-SBLGNT-ACT-009-037-012"
       ],
       "source": "ἔθηκαν",
-      "target": "und hät … gleit",
+      "target": "gleit",
       "kind": "lexical"
     },
     {
@@ -5151,7 +5105,7 @@
         "TOK-SBLGNT-ACT-009-037-013"
       ],
       "source": "αὐτὴν",
-      "target": "si",
+      "target": "hät me si",
       "kind": "lexical"
     },
     {
@@ -5161,7 +5115,7 @@
         "TOK-SBLGNT-ACT-009-037-015"
       ],
       "source": "ἐν ὑπερῴῳ",
-      "target": "is Zimmer im obere Stock",
+      "target": "in es Zimmer im obere Stock",
       "kind": "phrase"
     },
     {
@@ -5179,8 +5133,9 @@
         "TOK-SBLGNT-ACT-009-038-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.38",
@@ -5188,7 +5143,7 @@
         "TOK-SBLGNT-ACT-009-038-003"
       ],
       "source": "οὔσης",
-      "target": "liit",
+      "target": "isch",
       "kind": "lexical"
     },
     {
@@ -5226,7 +5181,7 @@
         "TOK-SBLGNT-ACT-009-038-009"
       ],
       "source": "ἀκούσαντες",
-      "target": "Wo … ghört händ",
+      "target": "ghört händ",
       "kind": "lexical"
     },
     {
@@ -5296,20 +5251,12 @@
     {
       "reference": "ACT.9.38",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-038-018"
-      ],
-      "source": "πρὸς",
-      "target": "zuen",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.38",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-038-018",
         "TOK-SBLGNT-ACT-009-038-019"
       ],
-      "source": "αὐτὸν",
-      "target": "em",
-      "kind": "lexical"
+      "source": "πρὸς αὐτὸν",
+      "target": "zuen em",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.38",
@@ -5317,26 +5264,18 @@
         "TOK-SBLGNT-ACT-009-038-020"
       ],
       "source": "παρακαλοῦντες",
-      "target": "und händ en bätte",
+      "target": "en bätte",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.38",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-038-021"
-      ],
-      "source": "Μὴ",
-      "target": "nöd",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.38",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-038-021",
         "TOK-SBLGNT-ACT-009-038-022"
       ],
-      "source": "ὀκνήσῃς",
-      "target": "Zöger",
-      "kind": "lexical"
+      "source": "Μὴ ὀκνήσῃς",
+      "target": "Wart nöd lang",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.38",
@@ -5344,7 +5283,7 @@
         "TOK-SBLGNT-ACT-009-038-023"
       ],
       "source": "διελθεῖν",
-      "target": "z choo",
+      "target": "chumm",
       "kind": "lexical"
     },
     {
@@ -5398,7 +5337,7 @@
         "TOK-SBLGNT-ACT-009-039-004"
       ],
       "source": "συνῆλθεν",
-      "target": "und isch … gange",
+      "target": "gange",
       "kind": "lexical"
     },
     {
@@ -5416,7 +5355,7 @@
         "TOK-SBLGNT-ACT-009-039-006"
       ],
       "source": "ὃν",
-      "target": "s en",
+      "target": "en",
       "kind": "lexical"
     },
     {
@@ -5434,19 +5373,27 @@
         "TOK-SBLGNT-ACT-009-039-008"
       ],
       "source": "ἀνήγαγον",
-      "target": "händ … ufegfüert",
+      "target": "händ si … ufegfüert",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.39",
       "source_tokens": [
         "TOK-SBLGNT-ACT-009-039-009",
-        "TOK-SBLGNT-ACT-009-039-010",
+        "TOK-SBLGNT-ACT-009-039-010"
+      ],
+      "source": "εἰς τὸ",
+      "target": "in",
+      "kind": "phrase"
+    },
+    {
+      "reference": "ACT.9.39",
+      "source_tokens": [
         "TOK-SBLGNT-ACT-009-039-011"
       ],
-      "source": "εἰς τὸ ὑπερῷον",
-      "target": "is Zimmer im obere Stock",
-      "kind": "phrase"
+      "source": "ὑπερῷον",
+      "target": "obere Stock",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.39",
@@ -5454,7 +5401,7 @@
         "TOK-SBLGNT-ACT-009-039-012"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "Deet",
       "kind": "lexical"
     },
     {
@@ -5463,7 +5410,7 @@
         "TOK-SBLGNT-ACT-009-039-013"
       ],
       "source": "παρέστησαν",
-      "target": "sind … häregstande",
+      "target": "sind … choo",
       "kind": "lexical"
     },
     {
@@ -5500,7 +5447,7 @@
         "TOK-SBLGNT-ACT-009-039-018"
       ],
       "source": "κλαίουσαι",
-      "target": "händ briegget",
+      "target": "Si händ briegget",
       "kind": "lexical"
     },
     {
@@ -5518,7 +5465,7 @@
         "TOK-SBLGNT-ACT-009-039-020"
       ],
       "source": "ἐπιδεικνύμεναι",
-      "target": "händ … zeigt",
+      "target": "zeigt",
       "kind": "lexical"
     },
     {
@@ -5527,7 +5474,7 @@
         "TOK-SBLGNT-ACT-009-039-021"
       ],
       "source": "χιτῶνας",
-      "target": "Hemder",
+      "target": "em d Hemder",
       "kind": "lexical"
     },
     {
@@ -5569,20 +5516,12 @@
     {
       "reference": "ACT.9.39",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-039-026"
-      ],
-      "source": "μετʼ",
-      "target": "bi",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.39",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-039-026",
         "TOK-SBLGNT-ACT-009-039-027"
       ],
-      "source": "αὐτῶν",
-      "target": "ine",
-      "kind": "lexical"
+      "source": "μετʼ αὐτῶν",
+      "target": "bi ine",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.39",
@@ -5590,7 +5529,7 @@
         "TOK-SBLGNT-ACT-009-039-028"
       ],
       "source": "οὖσα",
-      "target": "wo si no … gsii isch",
+      "target": "gsii isch",
       "kind": "lexical"
     },
     {
@@ -5619,8 +5558,9 @@
         "TOK-SBLGNT-ACT-009-040-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.40",
@@ -5647,7 +5587,7 @@
         "TOK-SBLGNT-ACT-009-040-007"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Dänn",
       "kind": "lexical"
     },
     {
@@ -5658,7 +5598,7 @@
         "TOK-SBLGNT-ACT-009-040-010"
       ],
       "source": "θεὶς τὰ γόνατα",
-      "target": "er isch abegchnület",
+      "target": "isch er uf d Chnü gange",
       "kind": "phrase"
     },
     {
@@ -5667,7 +5607,7 @@
         "TOK-SBLGNT-ACT-009-040-011"
       ],
       "source": "προσηύξατο",
-      "target": "und hät bättet",
+      "target": "hät bättet",
       "kind": "lexical"
     },
     {
@@ -5676,7 +5616,7 @@
         "TOK-SBLGNT-ACT-009-040-012"
       ],
       "source": "καὶ",
-      "target": "Und",
+      "target": "und",
       "kind": "lexical"
     },
     {
@@ -5685,7 +5625,7 @@
         "TOK-SBLGNT-ACT-009-040-013"
       ],
       "source": "ἐπιστρέψας",
-      "target": "er hät sich … umdräht",
+      "target": "Er hät sich … umdräht",
       "kind": "lexical"
     },
     {
@@ -5713,7 +5653,7 @@
         "TOK-SBLGNT-ACT-009-040-017"
       ],
       "source": "εἶπεν",
-      "target": "und hät gseit",
+      "target": "gseit",
       "kind": "lexical"
     },
     {
@@ -5737,11 +5677,12 @@
     {
       "reference": "ACT.9.40",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-040-020"
+        "TOK-SBLGNT-ACT-009-040-020",
+        "TOK-SBLGNT-ACT-009-040-022"
       ],
-      "source": "ἡ",
-      "target": "si",
-      "kind": "lexical"
+      "source": "ἡ ἤνοιξεν",
+      "target": "hät si … ufgmacht",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.40",
@@ -5755,30 +5696,13 @@
     {
       "reference": "ACT.9.40",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-040-022"
-      ],
-      "source": "ἤνοιξεν",
-      "target": "hät … ufgmacht",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.40",
-      "source_tokens": [
         "TOK-SBLGNT-ACT-009-040-023",
-        "TOK-SBLGNT-ACT-009-040-024"
-      ],
-      "source": "τοὺς ὀφθαλμοὺς",
-      "target": "Auge",
-      "kind": "phrase"
-    },
-    {
-      "reference": "ACT.9.40",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-040-024",
         "TOK-SBLGNT-ACT-009-040-025"
       ],
-      "source": "αὐτῆς",
-      "target": "iri",
-      "kind": "lexical"
+      "source": "τοὺς ὀφθαλμοὺς αὐτῆς",
+      "target": "d Auge",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.40",
@@ -5786,7 +5710,7 @@
         "TOK-SBLGNT-ACT-009-040-026"
       ],
       "source": "καὶ",
-      "target": "und",
+      "target": "Und",
       "kind": "lexical"
     },
     {
@@ -5832,8 +5756,9 @@
         "TOK-SBLGNT-ACT-009-041-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.41",
@@ -5859,7 +5784,7 @@
         "TOK-SBLGNT-ACT-009-041-005"
       ],
       "source": "ἀνέστησεν",
-      "target": "und hät … ufghulfe",
+      "target": "ufghulfe",
       "kind": "lexical"
     },
     {
@@ -5924,7 +5849,7 @@
         "TOK-SBLGNT-ACT-009-041-014"
       ],
       "source": "παρέστησεν",
-      "target": "und hät ine zeigt",
+      "target": "hät ine zeigt",
       "kind": "lexical"
     },
     {
@@ -5933,7 +5858,7 @@
         "TOK-SBLGNT-ACT-009-041-015"
       ],
       "source": "αὐτὴν",
-      "target": "dass si",
+      "target": "d Tabita",
       "kind": "lexical"
     },
     {
@@ -5948,11 +5873,12 @@
     {
       "reference": "ACT.9.42",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-042-001"
+        "TOK-SBLGNT-ACT-009-042-001",
+        "TOK-SBLGNT-ACT-009-042-003"
       ],
-      "source": "γνωστὸν",
-      "target": "bekannt worde",
-      "kind": "lexical"
+      "source": "γνωστὸν ἐγένετο",
+      "target": "Das händ … ghört",
+      "kind": "phrase"
     },
     {
       "reference": "ACT.9.42",
@@ -5960,44 +5886,20 @@
         "TOK-SBLGNT-ACT-009-042-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.42",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-042-003"
-      ],
-      "source": "ἐγένετο",
-      "target": "Das isch",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.42",
-      "source_tokens": [
-        "TOK-SBLGNT-ACT-009-042-004"
-      ],
-      "source": "καθʼ",
-      "target": "i",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.42",
-      "source_tokens": [
-        "TOK-SBLGNT-ACT-009-042-005"
-      ],
-      "source": "ὅλης",
-      "target": "ganz",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.42",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-042-004",
+        "TOK-SBLGNT-ACT-009-042-005",
         "TOK-SBLGNT-ACT-009-042-006",
         "TOK-SBLGNT-ACT-009-042-007"
       ],
-      "source": "τῆς Ἰόππης",
-      "target": "Jafo",
+      "source": "καθʼ ὅλης τῆς Ἰόππης",
+      "target": "alli z Jafo",
       "kind": "phrase"
     },
     {
@@ -6024,7 +5926,7 @@
         "TOK-SBLGNT-ACT-009-042-010"
       ],
       "source": "πολλοὶ",
-      "target": "vili",
+      "target": "vil",
       "kind": "lexical"
     },
     {
@@ -6054,7 +5956,7 @@
       "source": "ἐγένετο",
       "target": null,
       "kind": "untranslated",
-      "note": "ἐγένετο «es isch gsii»: Erzählformle innerhalb vom Abschnitt; nöd eigens widergää"
+      "note": "Erzählformle"
     },
     {
       "reference": "ACT.9.43",
@@ -6062,8 +5964,9 @@
         "TOK-SBLGNT-ACT-009-043-002"
       ],
       "source": "δὲ",
-      "target": "aber",
-      "kind": "lexical"
+      "target": null,
+      "kind": "untranslated",
+      "note": "leitet nur über; mündlich seit me da keis Bindewort"
     },
     {
       "reference": "ACT.9.43",
@@ -6089,36 +5992,36 @@
         "TOK-SBLGNT-ACT-009-043-005"
       ],
       "source": "μεῖναι",
-      "target": "Er isch … blibe",
+      "target": "isch … blibe",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.43",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-043-006"
-      ],
-      "source": "ἐν",
-      "target": "z",
-      "kind": "lexical"
-    },
-    {
-      "reference": "ACT.9.43",
-      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-043-006",
         "TOK-SBLGNT-ACT-009-043-007"
       ],
-      "source": "Ἰόππῃ",
-      "target": "Jafo",
+      "source": "ἐν Ἰόππῃ",
+      "target": "z Jafo",
+      "kind": "phrase"
+    },
+    {
+      "reference": "ACT.9.43",
+      "source_tokens": [
+        "TOK-SBLGNT-ACT-009-043-008"
+      ],
+      "source": "παρά",
+      "target": "bi",
       "kind": "lexical"
     },
     {
       "reference": "ACT.9.43",
       "source_tokens": [
-        "TOK-SBLGNT-ACT-009-043-008",
         "TOK-SBLGNT-ACT-009-043-009"
       ],
-      "source": "παρά τινι",
-      "target": "bi eme gwüsse",
-      "kind": "phrase"
+      "source": "τινι",
+      "target": "eme",
+      "kind": "lexical"
     },
     {
       "reference": "ACT.9.43",
@@ -6135,16 +6038,14 @@
         "TOK-SBLGNT-ACT-009-043-011"
       ],
       "source": "βυρσεῖ",
-      "target": "eme Gerber",
+      "target": "Gerber",
       "kind": "lexical"
     }
   ],
   "version": {
-    "date": "2026-12-31",
+    "date": "2027-01-02",
     "process": [
-      "PROC-UEBERSETZUNG@1.5",
-      "PROC-MUNDART@2.0",
-      "PROC-LESARTEN@1.0"
+      "PROC-MUNDART@3.1"
     ],
     "sources": [
       "SRC-CNTR-TRANSCRIPTIONS",
@@ -6153,6 +6054,6 @@
       "SRC-SBLGNT-APPARATUS",
       "SRC-SWETE"
     ],
-    "change_de": "Züritüütsch nach Entscheid Andi Neck 2026-12-31: goldig, findt, erchläre, eigeni, söttig, zuen em, gscheht, sibte, befiehlt, ich gib"
+    "change_de": "Neu gefasst nach «Lesefluss zuerst» und «Klar oder gedeutet» (docs/ZUERITUEUETSCH.md, Entscheide Andi Neck 2027-01-01 und 2027-01-02), direkt aus dem griechischen Text, gegengelesen durch eine weitere Instanz"
   }
 }

@@ -86,6 +86,8 @@ Mehr braucht es nicht: Hat eine Sprache erst einzelne Bücher, zeigt die App nur
 
 **Urtext mit Angabe zu jedem Wort (v1.95, 2.1.2027):** alle Urtextpakete zusammen 3966 → 4069 kB (Hochdeutsch) und 3777 → 3881 kB (Züritüütsch), im Mittel 0,1 kB je Kapitel. Die erste Ansicht von Markus 4 wächst um 2,2 kB, auf 372,4 und 373,4 kB. Bis zur Grenze bleiben 1,6 kB: Vor der nächsten grösseren Ergänzung sollten die Kommentare im Programm wegfallen.
 
+**Apostelgeschichte auf Züritüütsch neu (v1.96, 2.1.2027):** Die erste Ansicht von Markus 4 bleibt bei 372,4 kB (Hochdeutsch) und 373,4 kB (Züritüütsch), die Grenze von 375 kB ist eingehalten. Reicht der Platz einmal nicht mehr, sparen die reinen Kommentarzeilen im Programm gepackt rund 9 kB.
+
 Ohne Schriften (einmalig bis 250 kB). Hochgerechnet nach Versen (4215 von 31 102) bzw. Kapiteln (112 von 1189). Eine ganze Sprache offline wären rund 1,5 MB Lesetext, 11 MB Kontext und 12 MB Urtext.
 
 ## Grenzen
