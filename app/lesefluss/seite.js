@@ -347,7 +347,7 @@ function drawCtx(){
     (cur.lv===4&&tab!=='notizen'?`<p class="wo"><b>${esc(plain(s.title))}</b>${esc(BOOK[s.book].de)} ${secSpan(s)}</p>`:'')+
     (fehlt.length?fehlt.some(n=>FEHL[n])?fehlHtml(tab==='urtext'?'Der Urtext':'Der Kontext'):ladeBuch(tab==='urtext'?'Der Urtext':'Der Kontext'):tab==='urtext'?urtextHtml():tab==='aufbau'?aufbauHtml(s):tab==='damals'?damalsHtml(s,k):tab==='verweise'?verweiseHtml(s,k):tab==='verstehen'?verstehenHtml(s,k):notizenHtml());
   if(auf&&tab==='verweise')$$('details>summary',c).forEach(e=>{if(auf.includes(e.textContent))e.parentNode.open=true;});
-  $$('details.wn[open]',c).forEach(namenFuell);zeilenRO.disconnect();if($('.ur',c)){zeilen72();zeilenRO.observe($('.ur',c));}c.dataset.k=key;c.scrollTop=y;if(c.dataset.fehlt)nachladen(c.dataset.fehlt.split(' '));if(UT){if(tab==='urtext'&&UT.wo===location.hash)urKnopf();else urStop();}
+  $$('details.wn[open]',c).forEach(namenFuell);c.dataset.k=key;c.scrollTop=y;if(c.dataset.fehlt)nachladen(c.dataset.fehlt.split(' '));if(UT){if(tab==='urtext'&&UT.wo===location.hash)urKnopf();else urStop();}
 }
 
 // ------------------------------------------------------------------ Lesen: das ganze Buch als ein Strom
@@ -454,24 +454,22 @@ let WG=[],WU=[],pick=[];
 function wortgruppen(){
   const ref=`${cur.b}.${cur.c}.${cur.v}`,he=BOOK[cur.b].i<39,U=UR(cur.b,cur.c),al=(U.align||{})[ref]||{},N={};WG=[];WU=[];pick=[];
   for(const [n,wort,grund,um,nr] of (U.w||{})[ref]||[]){const [t='',kopf,note,h,dort]=al[n]||[],tr=he?um:trWord(um||wort);let gi=N[kopf||n],u=WU[WU.length-1];
-    if(gi==null){gi=N[kopf||n]=WG.length;WG.push({t,ws:[],u:[],noten:[],da:!!al[n],h:h!=null?U.heisst[h]:null,dort});}
+    if(gi==null){gi=N[kopf||n]=WG.length;WG.push({t,ws:[],noten:[],da:!!al[n],h:h!=null?U.heisst[h]:null,dort});}
     if(he&&u&&u.no===nr)u.o+=wort;else WU.push(u={no:he?nr:null,o:wort,g:[],tr});
-    const g=WG[gi],i=WU.length-1;if(!u.g.includes(gi))u.g.push(gi);if(g.u[g.u.length-1]!==i)g.u.push(i);
+    const g=WG[gi],i=WU.length-1;if(!u.g.includes(gi))u.g.push(gi);
     g.ws.push({o:wort,l:grund,i});if(note&&!g.noten.includes(note))g.noten.push(note);}
 }
-// Angabe unter dem Wort. Zeichen ohne eigene Bedeutung haben keine Wiedergabe, sondern eine feste Kennung (app/lesefluss/wortarten.json).
+// Felder: Nachbarn mit einem gemeinsamen Ausdruck stehen in einem Feld, die Übersetzung einmal darunter. Unterbrechen fremde Wörter einen Ausdruck,
+// steht er beim längsten Stück (g.f), bei den übrigen blass mit «…» (docs/LESEFLUSS.md, Regel 72c).
+function felder72(){const F=[];WU.forEach((u,i)=>{if(i&&u.g.some(g=>WU[i-1].g.includes(g)))F[F.length-1].w.push(u);else F.push({w:[u]});});F.forEach(f=>f.g=[...new Set(f.w.flatMap(u=>u.g))]);
+  WG.forEach((g,gi)=>{let m=0;for(const f of F.filter(f=>f.g.includes(gi))){const n=g.ws.reduce((s,w)=>s+(f.w.includes(WU[w.i])?w.o.length:0),0);if(n>m){m=n;g.f=f;}}});return F;}
+// Zeichen ohne eigene Bedeutung haben keine Wiedergabe, sondern eine feste Kennung (app/lesefluss/wortarten.json).
 const sonst=g=>g.h[1]||DATEN.arten[g.h[0]][2]||'–';
-function unterWort(gi,i){const g=WG[gi],k=g.u.indexOf(i),neu=!k||g.u[k-1]!==i-1;   // neu: hier beginnt der Ausdruck, oder er geht nach fremden Wörtern weiter
-  if(g.h)return k?'':`<em${g.h[1]?'':' class="ux-zei"'}><span class="nurohr">ohne eigenes Wort, ${g.h[1]?'sonst meistens':DATEN.arten[g.h[0]][0]} </span>(${esc(sonst(g))})</em>`;
-  return !g.t?'':!k?esc(g.t):`<span class="${neu?'ux-wd':'ux-wd ux-um'}"><span class="nurohr">gehört zu </span>… ${esc(g.t)}</span>`;}
-// Mehrere Angaben unter einem hebräischen Wort stehen in der Folge der Übersetzung: «deinen Sohn», nicht «Sohn deinen»
-function folge72(u,ort){let p=-1;const k=u.g.map(g=>p=ort[g]??p);return u.g.map((g,i)=>[g,k[i],i]).sort((a,b)=>a[1]-b[1]||a[2]-b[2]).map(x=>x[0]);}
-// Linie über den Wörtern eines gemeinsamen Ausdrucks: offen, wo sie weitergeht, mit Ende, wo er anfängt und aufhört. Zuerst, was vom Wort davor kommt, zuletzt, was zum nächsten führt.
-const linie72=u=>u.g.map(gi=>{const i=WU.indexOf(u),U=WG[gi].u,k=U.indexOf(i),m=U.length-1,v=k&&U[k-1]===i-1,n=k<m&&U[k+1]===i+1;
-  return [v&&!n?0:n&&!v?2:1,`<s${m?` class="ux-li${v?' ux-v':k?'':' ux-a'}${n?' ux-n':k<m?'':' ux-e'}"`:''}></s>`];}).sort((a,b)=>a[0]-b[0]).map(x=>x[1]).join('');
-// Am Anfang einer neuen Zeile steht der gemeinsame Ausdruck nochmals da, damit die Linie nicht ins Leere zeigt
-function zeilen72(){const B=$$('#ctx .ur>.u');B.forEach(b=>b.classList.remove('ux-za'));B.forEach((b,i)=>{if(i&&b.offsetTop>B[i-1].offsetTop+4)b.classList.add('ux-za');});}
-const zeilenRO=new ResizeObserver(zeilen72);
+function unterWort(g,f){const da=g.f===f;
+  if(g.h)return da?`<em${g.h[1]?'':' class="ux-zei"'}><span class="nurohr">ohne eigenes Wort, ${g.h[1]?'sonst meistens':DATEN.arten[g.h[0]][0]} </span>(${esc(sonst(g))})</em>`:'';
+  return !g.t?'':da?esc(g.t):`<span class="ux-wd"><span class="nurohr">gehört zu </span>… ${esc(g.t)}</span>`;}
+// Mehrere Angaben unter einem Feld stehen in der Folge der Übersetzung: «deinen Sohn», nicht «Sohn deinen»
+function folge72(f,ort){let p=-1;const k=f.g.map(g=>p=ort[g]??p);return f.g.map((g,i)=>[g,k[i],i]).sort((a,b)=>a[1]-b[1]||a[2]-b[2]).map(x=>x[0]);}
 function drawVers(){
   const {b,c,v,s}=cur,ref=`${b}.${c}.${v}`,t=text(b,c,v);selSec=s;
   const al=[...altsOf(b,c,v)].sort((x,y)=>RANG[x.effect]-RANG[y.effect]),big=al.filter(a=>a.effect!=='gering'),small=al.filter(a=>a.effect==='gering'),cmp=(UR(b,c).compare||{})[ref]||[],da=PACK[UN(b,c)];
@@ -499,10 +497,10 @@ function herkunftHtml(ref){const he=BOOK[cur.b].i<39,z=zeugenVon(ref),li=(L,c)=>
       det('Gedruckte Ausgaben',`${z.edja.length?`<h4>Mit dem Vers</h4><ul class="zg">${li(z.edja,'ja')}</ul>`:''}${z.ednein.length?`<h4>Ohne den Vers</h4><ul class="zg">${li(z.ednein,'nein')}</ul>`:''}`)+
       `<p class="leise">Verglichen sind Papyri, grosse Codices und kleinere Einzeltexte bis etwa zum 9. Jahrhundert. Tausende spätere Handschriften zählt die Liste nicht. «Steht hier» heisst, dass mindestens ein Teil des Verses erhalten ist. Abschriften: <a href="https://greekcntr.org/" target="_blank" rel="noopener">CNTR</a>, CC BY-SA 4.0, von uns nicht am Bild geprüft.</p>`:'')+wegHtml('LESARTEN','So gehen wir mit Lesarten um')+'</section>';}
 function urtextHtml(){const he=BOOK[cur.b].i<39,lg=he?'he':'el';const ref=`${cur.b}.${cur.c}.${cur.v}`;if(!WU.length){const x=(UR(cur.b,cur.c).ed_extra||{})[ref]||[];return x.map(e=>`<div class="les" style="margin-top:10px"><div class="w" lang="el">${esc(e.grc.replace('¶',''))}</div><p class="an">So in: ${esc(e.eds.map(n=>EDX[n]||n).join(', '))}</p></div>`).join('')+herkunftHtml(ref);}
-  const fehlt=WG.some(g=>g.h),linie=WG.some(g=>g.u.length>1),hell=s=>s.replace(/[⸀-⸅⟦⟧]/g,''),ort={};for(const x of placeGroups(text(cur.b,cur.c,cur.v),WG))ort[x.g]??=x.a;
+  const F=felder72(),fehlt=WG.some(g=>g.h),teil=F.some(f=>f.g.some(g=>WG[g].t&&WG[g].f!==f)),hell=s=>s.replace(/[⸀-⸅⟦⟧]/g,''),ort={};for(const x of placeGroups(text(cur.b,cur.c,cur.v),WG))ort[x.g]??=x.a;
   return `<div class="kopfz" style="align-items:center;margin-top:4px"><p class="leise" style="flex:1">${he?'Hebräisch':'Griechisch'}, Wort für Wort. Tippe ein Wort an.${WG.some(g=>g.da)?'':' Für diesen Vers ist nicht erfasst, welches Wort zu welchem gehört.'}</p>${canSay?`<button class="ib" data-do="urton" aria-label="Urtext anhören">${IC.ton}</button>`:''}</div>`+
-    `<div class="ur" dir="${he?'rtl':'ltr'}">${WU.map(u=>`<button class="u${u.g.some(g=>pick.includes(g))?' on':''}" data-g="${u.g.join(' ')}"><b lang="${lg}">${esc(hell(u.o))}</b><i dir="ltr">${esc(u.tr)||'&nbsp;'}</i><u>${linie?linie72(u):''}</u><span dir="ltr">${folge72(u,ort).map(g=>unterWort(g,WU.indexOf(u))).filter(Boolean).join(' ')||'&nbsp;'}</span></button>`).join('')}</div>`+
-    (fehlt||linie?`<p class="leise ux-h">${[fehlt&&'(In Klammern) steht, was in der Übersetzung kein eigenes Wort hat.',linie&&'Eine Linie verbindet Wörter, die zusammen übersetzt sind.'].filter(Boolean).join(' ')}</p>`:'')+
+    `<div class="ur" dir="${he?'rtl':'ltr'}">${F.map(f=>`<button class="u${f.g.some(g=>pick.includes(g))?' on':''}" data-g="${f.g.join(' ')}"><u>${f.w.map(u=>`<span><b lang="${lg}">${esc(hell(u.o))}</b><i dir="ltr">${esc(u.tr)||'&nbsp;'}</i></span>`).join('')}</u><span dir="ltr">${folge72(f,ort).map(g=>unterWort(WG[g],f)).filter(Boolean).join(' ')||'&nbsp;'}</span></button>`).join('')}</div>`+
+    (fehlt||teil?`<p class="leise ux-h">${[fehlt&&'(In Klammern) steht, was in der Übersetzung kein eigenes Wort hat.',teil&&'«…» heisst: Das Wort gehört zu einem Ausdruck, der in der Nähe steht.'].filter(Boolean).join(' ')}</p>`:'')+
     (pick.length?`<div class="wort" aria-live="polite">${pick.map(i=>wortHtml(WG[i],lg,hell)).join('')}</div>`:'')+herkunftHtml(ref);}
 function wortHtml(g,lg,hell){const o=g.ws.map((w,i)=>(i&&w.i!==g.ws[i-1].i?' ':'')+w.o).join(''),[art,...wie]=g.h||[],A=art&&DATEN.arten[art],zit=L=>L.map(x=>`«${esc(x)}»`);
   return `<div><b lang="${lg}">${esc(hell(o))}</b><p>${g.t?`Hier übersetzt mit «${esc(g.t)}».`:g.da?'In der Übersetzung ohne eigenes Wort.':'Die Wiedergabe ist für dieses Wort nicht erfasst.'}</p>`+

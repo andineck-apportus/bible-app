@@ -14,7 +14,7 @@
 
 - **Woher die Angabe kommt:** aus unserer eigenen Übersetzung derselben Sprache, beim Bau gezählt: wie wir dasselbe Wort sonst meistens wiedergeben ([DATENMODELL.md](docs/DATENMODELL.md)). Sie sagt nicht, was das Wort an dieser Stelle heissen muss. An den Daten und am Bibeltext ändert sich nichts.
 - **Zeichen ohne eigene Bedeutung** wie das hebräische אֵת sind als solche bezeichnet und erklärt.
-- **Zusammen übersetzte Wörter** verbindet eine Linie («de Mänschesohn» für vier griechische Wörter, [[MRK.10.45]]).
+- **Zusammen übersetzte Wörter** stehen in einem Feld, die Übersetzung einmal darunter («de Mänschesohn» für vier griechische Wörter, [[MRK.10.45]]). Die Linie aus dem ersten Wurf ist nach der Rückmeldung von Andi Neck noch am selben Tag weggefallen (Regel 72c).
 - **Hebräische Wörter zeigen alle ihre Teile.** Bisher stand bei zusammengesetzten Wörtern nur der erste da, in [[GEN.1.1]] «Im» statt «Im Anfang». Das betraf rund 83 000 Wörter je Sprache.
 - **Aufgefallen:** Zu [[LUK.11.1]] fehlt die Wortzuordnung in beiden Sprachen; die App sagt das jetzt ([Roadmap](docs/STATUS-UND-ROADMAP.md)).
 - **Geprüft:** alle verschiedenen Angaben je Testament und Sprache durchgelesen (41 bis 88), die Bedienung in Chromium. Nicht geprüft: fachlich, muttersprachlich, mit Bildschirmleser.
