@@ -1,0 +1,941 @@
+[
+ {
+  "suffix": "MRK-015-001-015",
+  "level": "section",
+  "target": "TU-MRK-015-001-015",
+  "reference": "MRK.15.1-MRK.15.15",
+  "core_de": "Am frühen Morgen fasst der Hohe Rat einen Beschluss, lässt Jesus fesseln und liefert ihn Pilatus aus; auf die Frage «Bist du der König der Juden?» antwortet Jesus: «Du sagst es», auf die vielen Anklagen aber nichts mehr, sodass Pilatus sich wundert; zum Fest bietet Pilatus an, den König der Juden freizulassen, doch die von den Hohepriestern aufgewiegelte Menge verlangt Barabbas und schreit zweimal: «Kreuzige ihn!», auch auf die Frage «Was hat er denn Böses getan?»; um die Menge zufriedenzustellen, lässt Pilatus Barabbas frei, lässt Jesus geisseln und liefert ihn zur Kreuzigung aus.",
+  "gist_de": "Pilatus fragt Jesus: «Bist du der König der Juden?»; die Menge schreit «Kreuzige ihn!», und er liefert ihn aus.",
+  "gsw": {
+   "gist_de": "De Pilatus fröget Jesus: «Bisch du de Chönig vo de Jude?»; d Mängi brüelet «Chrüüzig en!», und er liferet en uus."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MRK.15.1-MRK.15.5",
+    "text_de": "Der Hohe Rat fasst einen Beschluss und liefert Jesus Pilatus aus; «Bist du der König der Juden?» – «Du sagst es.»; zu den Anklagen schweigt er, Pilatus wundert sich.",
+    "reason_de": "Verhör vor Pilatus (Kriterien 1 und 2).",
+    "recognition_de": "Jesus gefesselt vor Pilatus.",
+    "keywords": [
+     "lieferten ihn Pilatus aus",
+     "Bist du der König der Juden?",
+     "Du sagst es"
+    ]
+   },
+   {
+    "reference": "MRK.15.9-MRK.15.14",
+    "text_de": "«Wollt ihr, dass ich euch den König der Juden freilasse?» – die Hohepriester wiegeln die Menge auf – «Kreuzige ihn!» – «Was hat er denn Böses getan?» – «Kreuzige ihn!»",
+    "reason_de": "Dialog mit der Menge (Kriterien 2 und 4).",
+    "recognition_de": "Pilatus vor der schreienden Menge.",
+    "keywords": [
+     "Was hat er denn Böses getan?",
+     "Kreuzige ihn!"
+    ]
+   },
+   {
+    "reference": "MRK.15.15",
+    "text_de": "Pilatus will die Menge zufriedenstellen, lässt Barabbas frei, lässt Jesus geisseln und liefert ihn aus, damit er gekreuzigt würde.",
+    "reason_de": "Ausgang (Kriterium 3).",
+    "recognition_de": "Barabbas geht frei, Jesus wird abgeführt.",
+    "keywords": [
+     "liess ihnen Barabbas frei",
+     "lieferte ihn aus, damit er gekreuzigt würde"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Der Brauch der Freilassung und die Herkunft des Barabbas (15,6–7) – in der Struktur"
+  ],
+  "persons": [
+   "FIG-GRUPPE-HOHER-RAT",
+   "FIG-JESUS",
+   "FIG-PILATUS",
+   "FIG-GRUPPE-HOHEPRIESTER",
+   "FIG-GRUPPE-MENGE",
+   "FIG-BARABBAS"
+  ],
+  "places": [
+   "FIG-ORT-PRAETORIUM"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Beschluss – Verhör – Schweigen – Barabbas – Volksdialog – Urteil",
+     "range": "MRK.15.1-MRK.15.15",
+     "elements": [
+      {
+       "label": "Am frühen Morgen: Beschluss des Hohen Rates; gefesselt, abgeführt, Pilatus ausgeliefert",
+       "ref": "MRK.15.1",
+       "role": "Beschluss"
+      },
+      {
+       "label": "«Bist du der König der Juden?» – «Du sagst es.»",
+       "ref": "MRK.15.2",
+       "role": "Verhör"
+      },
+      {
+       "label": "Viele Anklagen; «Antwortest du nichts?» – Jesus antwortet nichts mehr; Pilatus wundert sich",
+       "ref": "MRK.15.3-MRK.15.5",
+       "role": "Schweigen"
+      },
+      {
+       "label": "Zum Fest ein Gefangener frei; Barabbas, mit Aufständischen gefangen, die einen Mord begangen hatten; die Menge bittet",
+       "ref": "MRK.15.6-MRK.15.8",
+       "role": "Brauch"
+      },
+      {
+       "label": "Pilatus und die Menge",
+       "ref": "MRK.15.9-MRK.15.14",
+       "role": "Dialog",
+       "child": "s2"
+      },
+      {
+       "label": "Pilatus lässt Barabbas frei, lässt Jesus geisseln und liefert ihn zur Kreuzigung aus",
+       "ref": "MRK.15.15",
+       "role": "Urteil"
+      }
+     ],
+     "features": {
+      "speakers": [
+       {
+        "who": "FIG-PILATUS",
+        "to": "FIG-JESUS",
+        "ref": "MRK.15.2-MRK.15.4"
+       },
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-PILATUS",
+        "ref": "MRK.15.2"
+       },
+       {
+        "who": "FIG-PILATUS",
+        "to": "die Menge",
+        "ref": "MRK.15.9-MRK.15.14"
+       },
+       {
+        "who": "die Menge",
+        "to": "FIG-PILATUS",
+        "ref": "MRK.15.13-MRK.15.14"
+       }
+      ],
+      "chronology": [
+       {
+        "ref": "MRK.15.1",
+        "note": "gleich am frühen Morgen"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "dialogue",
+     "subtype": "Pilatus ↔ Menge: dreimal Frage, zweimal «Kreuzige ihn!»",
+     "range": "MRK.15.9-MRK.15.14",
+     "elements": [
+      {
+       "label": "Pilatus: «Wollt ihr, dass ich euch den König der Juden freilasse?» – er erkannte, dass die Hohepriester ihn aus Neid ausgeliefert hatten",
+       "ref": "MRK.15.9-MRK.15.10",
+       "role": "Pilatus"
+      },
+      {
+       "label": "Die Hohepriester wiegeln die Menge auf, damit er lieber Barabbas freilasse",
+       "ref": "MRK.15.11",
+       "role": "Hohepriester"
+      },
+      {
+       "label": "Pilatus: «Was wollt ihr nun, dass ich mit dem tue, den ihr den König der Juden nennt?»",
+       "ref": "MRK.15.12",
+       "role": "Pilatus"
+      },
+      {
+       "label": "Menge: «Kreuzige ihn!»",
+       "ref": "MRK.15.13",
+       "role": "Menge"
+      },
+      {
+       "label": "Pilatus: «Was hat er denn Böses getan?»",
+       "ref": "MRK.15.14",
+       "role": "Pilatus"
+      },
+      {
+       "label": "Menge, umso lauter: «Kreuzige ihn!»",
+       "ref": "MRK.15.14",
+       "role": "Menge"
+      }
+     ],
+     "visual": "dialogue",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mk 9–16 und Buch nach dem Pilot Mk 5 und dem Ausrollen Matthäus; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; Zusammenfassungen und Bildaufträge mitgeprüft; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden nach Korrektur",
+   "summary_de": "Beschluss (hier im Text, [[MRK.15.1]]) – Verhör – Schweigen – Dialog Pilatus ↔ Menge mit dreimal Frage, zweimal «Kreuzige ihn!» – Urteil; keine Handwaschung (so [[MAT.27.24]]).",
+   "changes_de": [
+    "Bildauftrag/Wortzeichen: «Du sagst es» war mit «Wahrheit» bezeichnet (deutet die offene Antwort als Bejahung); jetzt «sprechen» wie [[MAT.27.11]].",
+    "Herkunftsangabe korrigiert: «Ausrollen Mk 1–4 und 6–8» → «Ausrollen Mk 9–16 und Buch»."
+   ]
+  }
+ },
+ {
+  "suffix": "MRK-015-016-020",
+  "level": "section",
+  "target": "TU-MRK-015-016-020",
+  "reference": "MRK.15.16-MRK.15.20",
+  "core_de": "Die Soldaten führen Jesus in den Palast, rufen die ganze Kohorte zusammen, ziehen ihm einen Purpurmantel an, setzen ihm einen Dornenkranz auf und grüssen ihn zum Spott: «Sei gegrüsst, König der Juden!»; sie schlagen ihn mit einem Rohr auf den Kopf, spucken ihn an und beugen die Knie vor ihm; dann ziehen sie ihm seine Kleider wieder an und führen ihn hinaus, um ihn zu kreuzigen.",
+  "gist_de": "Die Soldaten verspotten Jesus als König mit Purpurmantel und Dornenkranz und führen ihn hinaus zur Kreuzigung.",
+  "gsw": {
+   "gist_de": "D Soldate verspotted Jesus als Chönig mit Purpurmantel und Dornechranz und füered en use zum Chrüüzige."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MRK.15.17-MRK.15.19",
+    "text_de": "Purpurmantel und Dornenkranz; «Sei gegrüsst, König der Juden!»; mit dem Rohr geschlagen, angespuckt, kniend verspottet.",
+    "reason_de": "Erkennungsmoment der Verspottung (Kriterien 1 und 4).",
+    "recognition_de": "Jesus mit Dornenkranz und Purpurmantel, Soldaten knien zum Spott.",
+    "keywords": [
+     "Sei gegrüsst, König der Juden!",
+     "flechten einen Dornenkranz"
+    ]
+   },
+   {
+    "reference": "MRK.15.20",
+    "text_de": "Nach dem Spott ziehen sie ihm den Purpurmantel aus und seine Kleider an und führen ihn hinaus, um ihn zu kreuzigen.",
+    "reason_de": "Übergang zur Kreuzigung (Kriterium 3).",
+    "recognition_de": "Soldaten führen Jesus hinaus.",
+    "keywords": [
+     "Und sie führen ihn hinaus, um ihn zu kreuzigen"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Kohorte als Zahl – nicht gezeichnet; Einzelheiten der Schläge nicht ausgemalt"
+  ],
+  "persons": [
+   "FIG-GRUPPE-SOLDATEN",
+   "FIG-JESUS"
+  ],
+  "places": [
+   "FIG-ORT-PRAETORIUM"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Palast – Verkleidung – Spottgruss – Schläge – Abführung",
+     "range": "MRK.15.16-MRK.15.20",
+     "elements": [
+      {
+       "label": "Die Soldaten führen ihn in den Palast (Prätorium) und rufen die ganze Kohorte zusammen",
+       "ref": "MRK.15.16",
+       "role": "Ort"
+      },
+      {
+       "label": "Purpurmantel; Dornenkranz aufgesetzt",
+       "ref": "MRK.15.17",
+       "role": "Verkleidung"
+      },
+      {
+       "label": "«Sei gegrüsst, König der Juden!»",
+       "ref": "MRK.15.18",
+       "role": "Spottgruss"
+      },
+      {
+       "label": "Mit einem Rohr auf den Kopf geschlagen, angespuckt; Knie gebeugt, niedergeworfen",
+       "ref": "MRK.15.19",
+       "role": "Spott"
+      },
+      {
+       "label": "Purpurmantel aus, eigene Kleider an; sie führen ihn hinaus, um ihn zu kreuzigen",
+       "ref": "MRK.15.20",
+       "role": "Abführung"
+      }
+     ],
+     "features": {
+      "stance": [
+       {
+        "note": "Spott: Königsgruss und Kniefall ironisch",
+        "ref": "MRK.15.18-MRK.15.19"
+       }
+      ],
+      "speakers": [
+       {
+        "who": "die Soldaten",
+        "to": "FIG-JESUS",
+        "ref": "MRK.15.18"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mk 9–16 und Buch nach dem Pilot Mk 5 und dem Ausrollen Matthäus; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; Zusammenfassungen und Bildaufträge mitgeprüft; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Ablauf der Verspottung mit Spottgruss; Rohr zum Schlagen, nicht in die Hand gegeben (so [[MAT.27.29]]); Ironie als Sprecherhaltung.",
+   "changes_de": [
+    "Herkunftsangabe korrigiert: «Ausrollen Mk 1–4 und 6–8» → «Ausrollen Mk 9–16 und Buch»."
+   ]
+  }
+ },
+ {
+  "suffix": "MRK-015-021-032",
+  "level": "section",
+  "target": "TU-MRK-015-021-032",
+  "reference": "MRK.15.21-MRK.15.32",
+  "core_de": "Die Soldaten zwingen Simon von Kyrene, das Kreuz Jesu zu tragen, und bringen Jesus nach Golgota; er nimmt den gewürzten Wein nicht; sie kreuzigen ihn in der dritten Stunde, verlosen seine Kleider, die Aufschrift lautet «Der König der Juden», und mit ihm werden zwei Räuber gekreuzigt; die Vorübergehenden lästern: «rette dich selbst und steig herab vom Kreuz!», die Hohepriester und Schriftgelehrten spotten: «Andere hat er gerettet, sich selbst kann er nicht retten … damit wir sehen und glauben!», und auch die Mitgekreuzigten beschimpfen ihn.",
+  "gist_de": "Jesus wird auf Golgota gekreuzigt; Vorübergehende und Hohepriester spotten: «Sich selbst kann er nicht retten.»",
+  "gsw": {
+   "gist_de": "Jesus wird uf Golgota gchrüüziget; Lüüt, wo verbiigönd, und d Hoheprieschter spotted: «sich sälber chan er nöd rette.»"
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MRK.15.21-MRK.15.22",
+    "text_de": "Sie zwingen Simon von Kyrene, sein Kreuz zu tragen, und bringen ihn nach Golgota, «Schädelstätte».",
+    "reason_de": "Weg zum Kreuz (Kriterium 4).",
+    "recognition_de": "Simon trägt das Kreuz; Jesus wird nach Golgota gebracht.",
+    "keywords": [
+     "Simon von Kyrene",
+     "sein Kreuz zu tragen"
+    ]
+   },
+   {
+    "reference": "MRK.15.24-MRK.15.27",
+    "text_de": "Sie kreuzigen ihn und verlosen seine Kleider; dritte Stunde; Aufschrift: «Der König der Juden»; zwei Räuber mit ihm, einer rechts, einer links.",
+    "reason_de": "Kreuzigung (Kriterien 1 und 4).",
+    "recognition_de": "Jesus am Kreuz mit der Aufschrift, Kleider werden verlost.",
+    "keywords": [
+     "Und sie kreuzigen ihn",
+     "Der König der Juden"
+    ]
+   },
+   {
+    "reference": "MRK.15.29-MRK.15.32",
+    "text_de": "Die Vorübergehenden: «rette dich selbst und steig herab vom Kreuz!»; die Hohepriester: «Andere hat er gerettet, sich selbst kann er nicht retten»; auch die Mitgekreuzigten beschimpfen ihn.",
+    "reason_de": "Dreifacher Spott (Kriterien 1 und 2).",
+    "recognition_de": "Spötter unter dem Kreuz.",
+    "keywords": [
+     "rette dich selbst und steig herab vom Kreuz!",
+     "Andere hat er gerettet, sich selbst kann er nicht retten"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "15,28 steht nur in einem Teil der Überlieferung (in der Arbeitsübersetzung ausgelassen)",
+   "Der Myrrhenwein und die Söhne des Simon – in der Struktur"
+  ],
+  "persons": [
+   "FIG-SIMON-KYRENE",
+   "FIG-JESUS",
+   "FIG-GRUPPE-SOLDATEN",
+   "FIG-GRUPPE-HOHEPRIESTER",
+   "FIG-GRUPPE-SCHRIFTGELEHRTE",
+   "FIG-GRUPPE-VOLK"
+  ],
+  "places": [
+   "FIG-ORT-GOLGOTA"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Kreuz tragen – Golgota – Kreuzigung – Aufschrift – Spott",
+     "range": "MRK.15.21-MRK.15.32",
+     "elements": [
+      {
+       "label": "Simon von Kyrene, Vater von Alexander und Rufus, wird gezwungen, sein Kreuz zu tragen",
+       "ref": "MRK.15.21",
+       "role": "Weg"
+      },
+      {
+       "label": "Golgota, «Schädelstätte»; mit Myrrhe gewürzter Wein – er nimmt ihn nicht",
+       "ref": "MRK.15.22-MRK.15.23",
+       "role": "Ort"
+      },
+      {
+       "label": "Sie kreuzigen ihn und verteilen seine Kleider durch das Los; es war die dritte Stunde",
+       "ref": "MRK.15.24-MRK.15.25",
+       "role": "Kreuzigung"
+      },
+      {
+       "label": "Aufschrift mit der Anklage: «Der König der Juden»",
+       "ref": "MRK.15.26",
+       "role": "Aufschrift"
+      },
+      {
+       "label": "Zwei Räuber mit ihm gekreuzigt, einer zur Rechten, einer zur Linken",
+       "ref": "MRK.15.27",
+       "role": "Räuber"
+      },
+      {
+       "label": "Dreifacher Spott",
+       "ref": "MRK.15.29-MRK.15.32",
+       "role": "Spott",
+       "child": "s2"
+      }
+     ],
+     "features": {
+      "chronology": [
+       {
+        "ref": "MRK.15.25",
+        "note": "die dritte Stunde"
+       }
+      ],
+      "text_forms": [
+       {
+        "ref": "MRK.15.27",
+        "note": "Nach 15,27 folgt in einem Teil der Überlieferung 15,28 (Schriftzitat «unter die Gesetzlosen gerechnet»); die Arbeitsübersetzung lässt ihn aus."
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "PSA.22.18",
+        "kind": "Anklang (Kleider verlost)"
+       },
+       {
+        "ref": "MRK.14.58",
+        "kind": "Wiederaufnahme (Tempelwort)"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    },
+    {
+     "id": "s2",
+     "pattern": "series",
+     "subtype": "Vorübergehende – Hohepriester mit Schriftgelehrten – Mitgekreuzigte",
+     "range": "MRK.15.29-MRK.15.32",
+     "elements": [
+      {
+       "label": "Die Vorübergehenden lästern und schütteln die Köpfe: «Ha, der du den Tempel niederreisst und in drei Tagen aufbaust, rette dich selbst und steig herab vom Kreuz!»",
+       "ref": "MRK.15.29-MRK.15.30",
+       "role": "1"
+      },
+      {
+       "label": "Die Hohepriester mit den Schriftgelehrten: «Andere hat er gerettet, sich selbst kann er nicht retten. Der Christus, der König Israels, steige jetzt vom Kreuz herab, damit wir sehen und glauben!»",
+       "ref": "MRK.15.31-MRK.15.32",
+       "role": "2"
+      },
+      {
+       "label": "Die mit ihm Gekreuzigten beschimpfen ihn",
+       "ref": "MRK.15.32",
+       "role": "3"
+      }
+     ],
+     "features": {
+      "stance": [
+       {
+        "note": "Spott, ironisch wahr: «Andere hat er gerettet»",
+        "ref": "MRK.15.31"
+       }
+      ]
+     },
+     "visual": "grid",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mk 9–16 und Buch nach dem Pilot Mk 5 und dem Ausrollen Matthäus; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; Zusammenfassungen und Bildaufträge mitgeprüft; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden nach Korrektur",
+   "summary_de": "Kreuz tragen – Golgota – Kreuzigung – Aufschrift – Spott am Kreuz in drei Gliedern (Vorübergehende, Hohepriester mit Schriftgelehrten, Mitgekreuzigte); 15,28 als Textfassung.",
+   "changes_de": [
+    "Erkennungsmoment und Bildlegende: «Simon trägt das Kreuz hinter Jesus» bzw. «Jesus geht voran» stammt aus [[LUK.23.26]]; jetzt «Jesus wird nach Golgota gebracht» ([[MRK.15.22]]).",
+    "Herkunftsangabe korrigiert: «Ausrollen Mk 1–4 und 6–8» → «Ausrollen Mk 9–16 und Buch»."
+   ]
+  }
+ },
+ {
+  "suffix": "MRK-015-033-041",
+  "level": "section",
+  "target": "TU-MRK-015-033-041",
+  "reference": "MRK.15.33-MRK.15.41",
+  "core_de": "Von der sechsten bis zur neunten Stunde kommt eine Finsternis über das ganze Land; zur neunten Stunde schreit Jesus: «Eloi, Eloi, lema sabachthani?» – «Mein Gott, mein Gott, wozu hast du mich verlassen?»; Umstehende meinen, er rufe Elija, einer gibt ihm Essig; Jesus stösst einen lauten Schrei aus und stirbt; der Vorhang des Tempels reisst von oben bis unten, und der Hauptmann, der ihm gegenübersteht, sagt: «Wahrhaftig, dieser Mensch war Gottes Sohn!»; Frauen schauen von ferne zu, darunter Maria aus Magdala, Maria, die Mutter von Jakobus dem Kleinen und Joses, und Salome, die ihm in Galiläa gefolgt waren.",
+  "gist_de": "Jesus schreit «Mein Gott, mein Gott, wozu hast du mich verlassen?» und stirbt; der Hauptmann sagt: «Wahrhaftig, dieser Mensch war Gottes Sohn!»",
+  "gsw": {
+   "gist_de": "Jesus schreit «Min Gott, min Gott, für was häsch du mich verlaa?» und stirbt; de Hauptmaa seit: «Dä Mänsch isch würkli Sohn vo Gott gsii!»"
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MRK.15.33-MRK.15.34",
+    "text_de": "Finsternis von der sechsten bis zur neunten Stunde; Jesus schreit: «Eloi, Eloi, lema sabachthani?», das heisst: «Mein Gott, mein Gott, wozu hast du mich verlassen?»",
+    "reason_de": "Tiefpunkt (Kriterien 1 und 2).",
+    "recognition_de": "Jesus am Kreuz in der Finsternis.",
+    "keywords": [
+     "kam eine Finsternis über das ganze Land",
+     "Mein Gott, mein Gott, wozu hast du mich verlassen?"
+    ]
+   },
+   {
+    "reference": "MRK.15.37-MRK.15.39",
+    "text_de": "Jesus stösst einen lauten Schrei aus und verscheidet; der Vorhang des Tempels reisst von oben bis unten; der Hauptmann: «Wahrhaftig, dieser Mensch war Gottes Sohn!»",
+    "reason_de": "Tod und Bekenntnis – Höhepunkt des Buches (Kriterien 1, 2 und 4).",
+    "recognition_de": "Der Hauptmann vor dem Gekreuzigten.",
+    "keywords": [
+     "Jesus aber stiess einen lauten Schrei aus und verschied",
+     "Wahrhaftig, dieser Mensch war Gottes Sohn!"
+    ]
+   },
+   {
+    "reference": "MRK.15.40-MRK.15.41",
+    "text_de": "Frauen schauen von ferne zu: Maria aus Magdala, Maria, die Mutter von Jakobus dem Kleinen und Joses, und Salome, die ihm in Galiläa gefolgt waren und gedient hatten.",
+    "reason_de": "Zeuginnen (Kriterium 3).",
+    "recognition_de": "Frauen in der Ferne.",
+    "keywords": [
+     "Es waren aber auch Frauen da, die von ferne zuschauten"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Das Missverständnis «er ruft Elija» und der Essigschwamm – in der Struktur"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-GOTT",
+   "FIG-GRUPPE-VOLK",
+   "FIG-ROLLE-HAUPTMANN",
+   "FIG-MARIA-MAGDALA",
+   "FIG-MARIA-MUTTER-JAKOBUS",
+   "FIG-SALOME",
+   "FIG-GRUPPE-FRAUEN"
+  ],
+  "places": [
+   "FIG-ORT-GOLGOTA",
+   "FIG-ORT-TEMPEL"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Finsternis – Schrei – Missverständnis – Tod – Vorhang – Bekenntnis – Frauen",
+     "range": "MRK.15.33-MRK.15.41",
+     "elements": [
+      {
+       "label": "Zur sechsten Stunde kommt eine Finsternis über das ganze Land bis zur neunten Stunde",
+       "ref": "MRK.15.33",
+       "role": "Finsternis"
+      },
+      {
+       "label": "Zur neunten Stunde: «Eloi, Eloi, lema sabachthani?» – «Mein Gott, mein Gott, wozu hast du mich verlassen?»",
+       "ref": "MRK.15.34",
+       "role": "Schrei"
+      },
+      {
+       "label": "«Seht, er ruft Elija!» – Essig am Rohr: «Lasst, wir wollen sehen, ob Elija kommt …»",
+       "ref": "MRK.15.35-MRK.15.36",
+       "role": "Missverständnis"
+      },
+      {
+       "label": "Jesus stösst einen lauten Schrei aus und verscheidet",
+       "ref": "MRK.15.37",
+       "role": "Tod"
+      },
+      {
+       "label": "Der Vorhang des Tempels reisst entzwei, von oben bis unten",
+       "ref": "MRK.15.38",
+       "role": "Zeichen"
+      },
+      {
+       "label": "Der Hauptmann, der ihm gegenüber stand: «Wahrhaftig, dieser Mensch war Gottes Sohn!»",
+       "ref": "MRK.15.39",
+       "role": "Bekenntnis"
+      },
+      {
+       "label": "Frauen schauen von ferne zu: Maria aus Magdala, Maria, die Mutter von Jakobus dem Kleinen und Joses, Salome und viele andere",
+       "ref": "MRK.15.40-MRK.15.41",
+       "role": "Zeuginnen"
+      }
+     ],
+     "features": {
+      "chronology": [
+       {
+        "ref": "MRK.15.33",
+        "note": "sechste bis neunte Stunde"
+       },
+       {
+        "ref": "MRK.15.34",
+        "note": "neunte Stunde"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "PSA.22.1",
+        "kind": "Zitat"
+       },
+       {
+        "ref": "MRK.1.11",
+        "kind": "Rahmen «Sohn»"
+       },
+       {
+        "ref": "MRK.9.7",
+        "kind": "Rahmen «Sohn»"
+       }
+      ],
+      "wordplay": [
+       {
+        "note": "Eloi – Elija: Missverständnis der Umstehenden",
+        "ref": "MRK.15.34-MRK.15.35"
+       }
+      ],
+      "speakers": [
+       {
+        "who": "FIG-JESUS",
+        "to": "FIG-GOTT",
+        "ref": "MRK.15.34"
+       },
+       {
+        "who": "einige der Umstehenden",
+        "to": "einander",
+        "ref": "MRK.15.35-MRK.15.36"
+       },
+       {
+        "who": "FIG-ROLLE-HAUPTMANN",
+        "to": "(nicht genannt)",
+        "ref": "MRK.15.39"
+       }
+      ],
+      "interpretation": [
+       {
+        "note": "«Gottes Sohn» ohne Artikel: «ein Sohn Gottes» oder «der Sohn Gottes» (Übersetzungsentscheid); im Erzählganzen nimmt das Wort [[MRK.1.11]] auf."
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mk 9–16 und Buch nach dem Pilot Mk 5 und dem Ausrollen Matthäus; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; Zusammenfassungen und Bildaufträge mitgeprüft; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden nach Korrektur",
+   "summary_de": "Finsternis – Schrei – Missverständnis – Tod – Vorhang – Bekenntnis – Frauen; kein Erdbeben, keine Furcht des Hauptmanns (so Mt); «Gottes Sohn» ohne Artikel als Übersetzungsfrage vermerkt.",
+   "changes_de": [
+    "Bildauftrag Feld 1: Der Schrei war an Jesus selbst adressiert; jetzt an Gott (ohne Gott im Bild), wie [[MAT.27.46]].",
+    "Herkunftsangabe korrigiert: «Ausrollen Mk 1–4 und 6–8» → «Ausrollen Mk 9–16 und Buch»."
+   ]
+  }
+ },
+ {
+  "suffix": "MRK-015-042-047",
+  "level": "section",
+  "target": "TU-MRK-015-042-047",
+  "reference": "MRK.15.42-MRK.15.47",
+  "core_de": "Am Abend vor dem Sabbat wagt es Josef von Arimatäa, ein angesehenes Ratsmitglied, das auf das Reich Gottes wartet, Pilatus um den Leib Jesu zu bitten; Pilatus wundert sich, dass er schon tot ist, lässt es sich vom Hauptmann bestätigen und überlässt Josef den Leichnam; Josef wickelt ihn in ein Leinentuch, legt ihn in ein Felsengrab und wälzt einen Stein vor den Eingang; Maria aus Magdala und Maria, die Mutter des Joses, sehen, wo er hingelegt wird.",
+  "gist_de": "Josef von Arimatäa legt Jesus in ein Felsengrab; zwei Frauen sehen, wo er hingelegt wird.",
+  "gsw": {
+   "gist_de": "De Josef vo Arimatäa leit Jesus in es Felsegrab; zwei Fraue gsehnd, won er anegleit wird."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MRK.15.43-MRK.15.45",
+    "text_de": "Josef von Arimatäa, ein angesehenes Ratsmitglied, das auf das Reich Gottes wartete, wagt es und bittet Pilatus um den Leib Jesu; Pilatus vergewissert sich beim Hauptmann, dass er tot ist, und überlässt ihm den Leichnam.",
+    "reason_de": "Bitte und Bestätigung des Todes (Kriterium 2).",
+    "recognition_de": "Josef vor Pilatus.",
+    "keywords": [
+     "Josef von Arimatäa",
+     "bat um den Leib Jesu"
+    ]
+   },
+   {
+    "reference": "MRK.15.46-MRK.15.47",
+    "text_de": "Er wickelt ihn in ein Leinentuch, legt ihn in ein Grab aus dem Felsen und wälzt einen Stein vor den Eingang; Maria aus Magdala und Maria, die Mutter des Joses, sehen, wo er hingelegt wird.",
+    "reason_de": "Begräbnis und Zeuginnen (Kriterien 3 und 4).",
+    "recognition_de": "Der Stein wird vor das Grab gewälzt, zwei Frauen schauen.",
+    "keywords": [
+     "wälzte einen Stein vor den Eingang des Grabes",
+     "sahen, wo er hingelegt worden war"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Zeitangabe «Rüsttag» – in der Struktur"
+  ],
+  "persons": [
+   "FIG-JOSEF-ARIMATAEA",
+   "FIG-PILATUS",
+   "FIG-ROLLE-HAUPTMANN",
+   "FIG-JESUS",
+   "FIG-MARIA-MAGDALA",
+   "FIG-MARIA-MUTTER-JAKOBUS"
+  ],
+  "places": [
+   "FIG-ORT-GRAB-VERSCHLOSSEN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Abend – Bitte – Bestätigung – Begräbnis – Zeuginnen",
+     "range": "MRK.15.42-MRK.15.47",
+     "elements": [
+      {
+       "label": "Am Abend, weil es Rüsttag war, der Tag vor dem Sabbat",
+       "ref": "MRK.15.42",
+       "role": "Zeit"
+      },
+      {
+       "label": "Josef von Arimatäa, angesehenes Ratsmitglied, wartet auf das Reich Gottes, wagt es und bittet Pilatus um den Leib Jesu",
+       "ref": "MRK.15.43",
+       "role": "Bitte"
+      },
+      {
+       "label": "Pilatus wundert sich, dass er schon tot sei, fragt den Hauptmann, überlässt den Leichnam dem Josef",
+       "ref": "MRK.15.44-MRK.15.45",
+       "role": "Bestätigung"
+      },
+      {
+       "label": "Leinentuch, herabgenommen, in ein Felsengrab gelegt, Stein vor den Eingang gewälzt",
+       "ref": "MRK.15.46",
+       "role": "Begräbnis"
+      },
+      {
+       "label": "Maria aus Magdala und Maria, die Mutter des Joses, sehen, wo er hingelegt worden war",
+       "ref": "MRK.15.47",
+       "role": "Zeuginnen"
+      }
+     ],
+     "features": {
+      "chronology": [
+       {
+        "ref": "MRK.15.42",
+        "note": "Abend des Rüsttags vor dem Sabbat"
+       }
+      ],
+      "crossref": [
+       {
+        "ref": "MRK.16.1-MRK.16.4",
+        "kind": "Vorausweis (Frauen und Stein)"
+       }
+      ]
+     },
+     "visual": "scenes",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mk 9–16 und Buch nach dem Pilot Mk 5 und dem Ausrollen Matthäus; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; Zusammenfassungen und Bildaufträge mitgeprüft; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Bitte – Bestätigung des Todes – Begräbnis – Zeuginnen; keine Grabwache (so [[MAT.27.62-MAT.27.66]]).",
+   "changes_de": [
+    "Herkunftsangabe korrigiert: «Ausrollen Mk 1–4 und 6–8» → «Ausrollen Mk 9–16 und Buch»."
+   ]
+  }
+ },
+ {
+  "suffix": "MRK-015",
+  "level": "chapter",
+  "target": "SUM-CH-MRK-015",
+  "reference": "MRK.15.1-MRK.15.47",
+  "children": [
+   "MRK-015-001-015",
+   "MRK-015-016-020",
+   "MRK-015-021-032",
+   "MRK-015-033-041",
+   "MRK-015-042-047"
+  ],
+  "core_de": "Der Hohe Rat liefert Jesus Pilatus aus; auf die Frage «Bist du der König der Juden?» sagt er: «Du sagst es», und als die Menge «Kreuzige ihn!» schreit, lässt Pilatus Barabbas frei und Jesus kreuzigen; die Soldaten verspotten ihn als König, Simon von Kyrene trägt sein Kreuz, auf Golgota wird er unter der Aufschrift «Der König der Juden» gekreuzigt und verspottet; in der Finsternis schreit er: «Mein Gott, mein Gott, wozu hast du mich verlassen?» und stirbt, und der Hauptmann sagt: «Wahrhaftig, dieser Mensch war Gottes Sohn!»; Josef von Arimatäa legt ihn ins Grab, und zwei Frauen sehen, wo er liegt.",
+  "gist_de": "Pilatus lässt Jesus kreuzigen; er stirbt mit einem Schrei, der Hauptmann nennt ihn Gottes Sohn, und er wird begraben.",
+  "gsw": {
+   "gist_de": "De Pilatus laat Jesus chrüüzige; er stirbt mit eme Schrei, de Hauptmaa nännt en Sohn vo Gott, und er wird beerdiget."
+  },
+  "mode": "narrative",
+  "voice": {
+   "speaker": "narrator"
+  },
+  "moments": [
+   {
+    "reference": "MRK.15.2-MRK.15.15",
+    "text_de": "«Bist du der König der Juden?» – «Du sagst es»; «Kreuzige ihn!»; Barabbas frei, Jesus ausgeliefert.",
+    "reason_de": "Urteil (Kriterien 1 und 2).",
+    "recognition_de": "Feld 1: Pilatus vor der Menge, Jesus gefesselt.",
+    "keywords": [
+     "Kreuzige ihn!"
+    ]
+   },
+   {
+    "reference": "MRK.15.17-MRK.15.32",
+    "text_de": "Verspottung als König; Simon trägt das Kreuz; Kreuzigung unter der Aufschrift «Der König der Juden»; Spott.",
+    "reason_de": "Kreuzigung (Kriterium 4).",
+    "recognition_de": "Feld 2: Jesus am Kreuz unter der Aufschrift.",
+    "keywords": [
+     "Der König der Juden"
+    ]
+   },
+   {
+    "reference": "MRK.15.33-MRK.15.39",
+    "text_de": "Finsternis; «Mein Gott, mein Gott, wozu hast du mich verlassen?»; Tod; «Wahrhaftig, dieser Mensch war Gottes Sohn!»",
+    "reason_de": "Höhepunkt (Kriterien 1 und 2).",
+    "recognition_de": "Feld 3: Der Hauptmann vor dem Gekreuzigten.",
+    "keywords": [
+     "Wahrhaftig, dieser Mensch war Gottes Sohn!"
+    ]
+   },
+   {
+    "reference": "MRK.15.43-MRK.15.47",
+    "text_de": "Josef von Arimatäa legt ihn ins Felsengrab; die Frauen sehen, wo er hingelegt wurde.",
+    "reason_de": "Begräbnis (Kriterium 3).",
+    "recognition_de": "Feld 4: Grab mit Stein, die Frauen schauen.",
+    "keywords": [
+     "wälzte einen Stein vor den Eingang des Grabes"
+    ]
+   }
+  ],
+  "omitted_de": [
+   "Die Einzelheiten des Prozesses und der Stunden – in den Abschnitten"
+  ],
+  "persons": [
+   "FIG-JESUS",
+   "FIG-PILATUS",
+   "FIG-GRUPPE-MENGE",
+   "FIG-BARABBAS",
+   "FIG-GRUPPE-SOLDATEN",
+   "FIG-SIMON-KYRENE",
+   "FIG-ROLLE-HAUPTMANN",
+   "FIG-JOSEF-ARIMATAEA",
+   "FIG-MARIA-MAGDALA",
+   "FIG-MARIA-MUTTER-JAKOBUS",
+   "FIG-SALOME"
+  ],
+  "places": [
+   "FIG-ORT-PRAETORIUM",
+   "FIG-ORT-GOLGOTA",
+   "FIG-ORT-GRAB-VERSCHLOSSEN"
+  ],
+  "structure": {
+   "root": "s1",
+   "units": [
+    {
+     "id": "s1",
+     "pattern": "sequence",
+     "subtype": "Pilatus – Verspottung – Kreuzigung – Tod – Begräbnis",
+     "range": "MRK.15.1-MRK.15.47",
+     "elements": [
+      {
+       "label": "Pilatus: «Du sagst es» – «Kreuzige ihn!» – Barabbas frei",
+       "ref": "MRK.15.1-MRK.15.15",
+       "role": "Urteil"
+      },
+      {
+       "label": "Die Soldaten verspotten ihn als König der Juden",
+       "ref": "MRK.15.16-MRK.15.20",
+       "role": "Spott"
+      },
+      {
+       "label": "Simon trägt das Kreuz; Kreuzigung; Aufschrift; dreifacher Spott",
+       "ref": "MRK.15.21-MRK.15.32",
+       "role": "Kreuzigung"
+      },
+      {
+       "label": "Finsternis; «Mein Gott, mein Gott …»; Tod; Vorhang; der Hauptmann; Frauen von ferne",
+       "ref": "MRK.15.33-MRK.15.41",
+       "role": "Tod"
+      },
+      {
+       "label": "Josef von Arimatäa; Grab; Stein; zwei Frauen sehen zu",
+       "ref": "MRK.15.42-MRK.15.47",
+       "role": "Begräbnis"
+      }
+     ],
+     "features": {
+      "chronology": [
+       {
+        "ref": "MRK.15.1",
+        "note": "früher Morgen"
+       },
+       {
+        "ref": "MRK.15.25",
+        "note": "dritte Stunde"
+       },
+       {
+        "ref": "MRK.15.33",
+        "note": "sechste bis neunte Stunde"
+       },
+       {
+        "ref": "MRK.15.42",
+        "note": "Abend"
+       }
+      ],
+      "leitwort": [
+       {
+        "word": "König der Juden",
+        "refs": [
+         "MRK.15.2",
+         "MRK.15.9",
+         "MRK.15.12",
+         "MRK.15.18",
+         "MRK.15.26"
+        ],
+        "role": "verklammernd"
+       }
+      ]
+     },
+     "visual": "timeline",
+     "basis": "text"
+    }
+   ]
+  },
+  "date": "2026-10-26",
+  "authorship_de": "KI-Entwurf (Claude) vom 2026-10-26 nach docs/VERDICHTUNG.md und docs/STRUKTURKATALOG.md («Struktur zuerst»), Ausrollen Mk 9–16 und Buch nach dem Pilot Mk 5 und dem Ausrollen Matthäus; keine fachliche Prüfung.",
+  "review": {
+   "date": "2026-10-26",
+   "by_de": "KI-Instanz (getrennt) (Claude), Prüfung «Struktur zuerst» (Kernaussage, Momente, Textart, Sprecher, Strukturtreue) gegen die hochdeutsche Arbeitsübersetzung; Zusammenfassungen und Bildaufträge mitgeprüft; keine fachliche Prüfung durch eine Person",
+   "result": "bestanden",
+   "summary_de": "Fünf Abschnitte in der Struktur, vier Momente; Leitwort «König der Juden» belegt; Zeitangaben als Zeitgerüst.",
+   "changes_de": [
+    "Herkunftsangabe korrigiert: «Ausrollen Mk 1–4 und 6–8» → «Ausrollen Mk 9–16 und Buch»."
+   ]
+  }
+ }
+]
