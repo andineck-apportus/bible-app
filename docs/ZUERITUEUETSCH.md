@@ -526,7 +526,7 @@ Versteht man ein Bild oder einen Begriff in der Mundart nicht, **und ist der Sin
 |---|---|---|
 | Der hebräische Text wechselt mitten in der Anrede von «du» zu «er» | Die Mundart bleibt beim «du»; ein Entscheid nennt die hebräische Person. | [[OBA.1.3]], [[OBA.1.7]] |
 | Zweck und Bedingung | Ein Zwecksatz («damit», ἵνα) wird nicht als geschehene Tat erzählt, ein Bedingungssatz nicht in Fragen aufgelöst. | [[PHP.2.30]], [[PHP.2.1]] |
-| Ein Genitiv, der im Urtext offen ist | Er bleibt offen («Frucht vo de Grächtigkeit»). Nur wo man ihn so nicht versteht, wird er aufgelöst, mit Entscheid. | [[PHP.1.11]] |
+| Ein Genitiv, der im Urtext offen ist | Er bleibt offen («Frucht vo de Grächtigkeit»). Aufgelöst wird er nur, wo man ihn so nicht versteht und der Sinn sicher ist, mit Entscheid. | [[PHP.1.11]], [[PHP.1.27]] |
 | Ein δέ, das nur überleitet | Es darf am Anfang eines Abschnitts wegfallen, mit Vermerk in der Wortzuordnung (`~n(leitet nur über)`). | |
 | «Spruch vo JHWH» mitten im Satz | Es darf an eine Satzteilgrenze rücken. | [[OBA.1.8]] |
 
